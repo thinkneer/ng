@@ -32,20 +32,17 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **prose-01 How I Taught My Grandmother to Read:** all six files. 9 sections; plot steps, story-within-story and role-reversal figures, 3 fills, 3 explains, 3 mnemonics (Avva DIGs in, LAMP themes, HAD = happened ahead), letter-to-the-editor format. 9 cards. 25 questions. 22 dictionary words.
 - **poem-01 Bharat Our Land:** all six files. Stanza steps, stanza-1 pattern figure, devices fill, 4 fills, 2 explains, 2 mnemonics (PRAISE, He Gave Us Sunshine), suffixes, descriptive paragraph. 7 cards. 25 questions. 24 dictionary words.
 - **prose-02 The Pot Maker (Temsula Ao):** all six files. 12 sections (Part I, the craft process, the council, a year of failure, Onula, the last day, the ending, characters, themes, language corner, reflective writing, before you write); plot and pot-making steps, two-rows figure, 3 compares (pot vs weave, characters, noun vs relative clause), 6 fills, 4 explains, 4 mnemonics (Did Sentila Pound? She Did, Finally!; WOMan; POTS themes; A Dog Pats Nine Idle Ducks for determiners). 9 cards. 25 questions. 25 dictionary words linked (23 new entries, 2 reused: narrator, rhetorical question) + 2 great lines (A new pot maker was born; it simply came to me). Reading taken: the open ending is taught as open (Arenla may have left Sentila alone on purpose; the text never says).
+- **poem-02 Gifts of Grace: Honouring Our Vocations (anonymous):** all six files. 12 sections (part by part, the frame, art and colour, skill and service, sea and road, everyday makers and the closing line, speaker/form/structure, devices, tone/mood/themes, language corner, poster, before you write); five-movement steps, poster-layout figure, compare with *Bharat Our Land*, 7 fills, 4 explains, 2 mnemonics (A PRISM devices; Clever Artists Can Easily Build Some Cosy Dream Mansions for the nine workers). 8 cards. 25 questions (one creative diary). 25 dictionary words linked (19 new entries, 6 reused: personification, refrain, metaphor, imagery, tone, mood) + 3 great lines (I hear Bharat celebrating; what belongs to them and to none else; the voice of their identity), all key phrases of ≤ 8 words since the poem's copyright status is unknown. Readings taken: the closing line changes *vocations* to *voices*, so it is taught as "almost the same line" (the book's question calls it the same); *delicious singing* is taught as a metaphor, as the book expects, with synaesthesia mentioned as an aside; the echo of Whitman's *I Hear America Singing* (1860) is noted as background only. The Lamplighter (self-reading) and the listening tasks are not covered.
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
 ## Corrections
 - none yet
 
-## Claimed
-- poem-02 · 2026-12-07 UTC 23:12 (re-claimed: the 20:11 claim was over 3 hours old with no chapter pushed)
-
 ## What's next (in this order)
-1. poem-02 Gifts of Grace: Honouring Our Vocations
-2. prose-03 Winds of Change · poem-03 Canvas of Soil
-3. prose-04 Vitamin-M · poem-04 I Cannot Remember My Mother
-4. prose-05 The World of Limitless Possibilities · poem-05 Nine Gold Medals
-5. prose-06 Twin Melodies · poem-06 A Friend Found in Music
-6. prose-07 Carrier of Words · poem-07 Words
-7. prose-08 Follow That Dream · poem-08 Believe in Yourself
-8. Then (after admin OK): Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.
+1. prose-03 Winds of Change · poem-03 Canvas of Soil
+2. prose-04 Vitamin-M · poem-04 I Cannot Remember My Mother
+3. prose-05 The World of Limitless Possibilities · poem-05 Nine Gold Medals
+4. prose-06 Twin Melodies · poem-06 A Friend Found in Music
+5. prose-07 Carrier of Words · poem-07 Words
+6. prose-08 Follow That Dream · poem-08 Believe in Yourself
+7. Then (after admin OK): Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.
