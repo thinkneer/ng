@@ -1,0 +1,178 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "english",
+  "name": "English",
+  "code": "184",
+  "class": "9",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 20,
+  "internal_note": "Internal assessment 20 (set by the school): listening and speaking assessment, periodic tests and subject enrichment (projects, portfolio). Check your school's split.",
+  "duration_minutes": 180,
+  "colour": "2B5C8A",
+  "units": [
+    {
+      "id": "u1",
+      "name": "Unit 1 · Learning and pride",
+      "colour": "1F5FAD",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-01",
+          "number": 1,
+          "title": "How I Taught My Grandmother to Read"
+        },
+        {
+          "id": "poem-01",
+          "number": 2,
+          "title": "Bharat Our Land"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Unit 2 · Craft and vocation",
+      "colour": "A4512B",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-02",
+          "number": 3,
+          "title": "The Pot Maker"
+        },
+        {
+          "id": "poem-02",
+          "number": 4,
+          "title": "Gifts of Grace: Honouring Our Vocations"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Unit 3 · Heritage and art",
+      "colour": "1E7B4F",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-03",
+          "number": 5,
+          "title": "Winds of Change"
+        },
+        {
+          "id": "poem-03",
+          "number": 6,
+          "title": "Canvas of Soil"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "name": "Unit 4 · Family and memory",
+      "colour": "6A3FA0",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-04",
+          "number": 7,
+          "title": "Vitamin-M"
+        },
+        {
+          "id": "poem-04",
+          "number": 8,
+          "title": "I Cannot Remember My Mother"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "name": "Unit 5 · Courage and empathy",
+      "colour": "B0204F",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-05",
+          "number": 9,
+          "title": "The World of Limitless Possibilities"
+        },
+        {
+          "id": "poem-05",
+          "number": 10,
+          "title": "Nine Gold Medals"
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "name": "Unit 6 · Music",
+      "colour": "C2571A",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-06",
+          "number": 11,
+          "title": "Twin Melodies"
+        },
+        {
+          "id": "poem-06",
+          "number": 12,
+          "title": "A Friend Found in Music"
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "name": "Unit 7 · Words that connect",
+      "colour": "2B6F8F",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-07",
+          "number": 13,
+          "title": "Carrier of Words"
+        },
+        {
+          "id": "poem-07",
+          "number": 14,
+          "title": "Words"
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "name": "Unit 8 · Dreams and self-belief",
+      "colour": "7A6A12",
+      "marks": 30,
+      "marks_group": "lit",
+      "chapters": [
+        {
+          "id": "prose-08",
+          "number": 15,
+          "title": "Follow That Dream"
+        },
+        {
+          "id": "poem-08",
+          "number": 16,
+          "title": "Believe in Yourself"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Beehive (old textbook, replaced by Kaveri from 2026-27)",
+    "Moments (old supplementary reader, replaced by Kaveri from 2026-27)",
+    "Words and Expressions 1 (old workbook)"
+  ],
+  "content_note": "Kaveri (NCERT, first edition 2026), 8 units, each a prose text and a poem on one theme. Our guides are summaries and analysis in our own words; the texts are in the textbook (ncert.nic.in). The 'For self-reading' pieces at the end of units are not covered. Reading skills and Writing & Grammar chapters come after the literature.",
+  "links": {
+    "ncert": "https://ncert.nic.in/textbook.php",
+    "syllabus": "https://cbseacademic.nic.in/"
+  }
+}

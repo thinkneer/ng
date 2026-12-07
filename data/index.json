@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-12-07",
   "classes": [
     {
       "id": "9",
@@ -333,9 +333,329 @@
               "id": "english",
               "name": "English",
               "short": "English",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "184",
+              "status": "live",
+              "path": "content/class-9/general/english",
+              "units": [
+                {
+                  "id": "u1",
+                  "name": "Unit 1 · Learning and pride",
+                  "colour": "1F5FAD",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-01",
+                      "number": 1,
+                      "title": "How I Taught My Grandmother to Read",
+                      "unit": "u1",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Extract (5) · 3-mark short answers · often the 5-mark character sketch (school papers; estimates)",
+                      "summary": "Sudha Murty · Avva, 62, cannot read the serial Kashi Yatre alone · tears, then 'I want to be independent' · deadline Dassara · touches her young teacher's feet · literacy, no age bar, respect for teachers",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "vsa2": 4,
+                        "case": 3,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 2,
+                        "fill": 3,
+                        "explain": 3,
+                        "mnemonic": 3,
+                        "compare": 1
+                      },
+                      "words": 3516,
+                      "read_minutes": 12,
+                      "cards": 9,
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "poem-01",
+                      "number": 2,
+                      "title": "Bharat Our Land",
+                      "unit": "u1",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (5) · 2–3-mark short answers on devices and the refrain (school papers; estimates)",
+                      "summary": "Subramania Bharati · ode to India · Himavant, Ganga, Upanishads, sunny golden land · warriors, sages, music · Brahma-knowledge, the Buddha, hoary antiquity · refrain, hyperbole, allusion, personification",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "vsa2": 4,
+                        "case": 3,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "fill": 4,
+                        "explain": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 2456,
+                      "read_minutes": 8,
+                      "cards": 7,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "u2",
+                  "name": "Unit 2 · Craft and vocation",
+                  "colour": "A4512B",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-02",
+                      "number": 1,
+                      "title": "The Pot Maker",
+                      "unit": "u2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-02",
+                      "number": 2,
+                      "title": "Gifts of Grace: Honouring Our Vocations",
+                      "unit": "u2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u3",
+                  "name": "Unit 3 · Heritage and art",
+                  "colour": "1E7B4F",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-03",
+                      "number": 1,
+                      "title": "Winds of Change",
+                      "unit": "u3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-03",
+                      "number": 2,
+                      "title": "Canvas of Soil",
+                      "unit": "u3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u4",
+                  "name": "Unit 4 · Family and memory",
+                  "colour": "6A3FA0",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-04",
+                      "number": 1,
+                      "title": "Vitamin-M",
+                      "unit": "u4",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-04",
+                      "number": 2,
+                      "title": "I Cannot Remember My Mother",
+                      "unit": "u4",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u5",
+                  "name": "Unit 5 · Courage and empathy",
+                  "colour": "B0204F",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-05",
+                      "number": 1,
+                      "title": "The World of Limitless Possibilities",
+                      "unit": "u5",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-05",
+                      "number": 2,
+                      "title": "Nine Gold Medals",
+                      "unit": "u5",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u6",
+                  "name": "Unit 6 · Music",
+                  "colour": "C2571A",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-06",
+                      "number": 1,
+                      "title": "Twin Melodies",
+                      "unit": "u6",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-06",
+                      "number": 2,
+                      "title": "A Friend Found in Music",
+                      "unit": "u6",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u7",
+                  "name": "Unit 7 · Words that connect",
+                  "colour": "2B6F8F",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-07",
+                      "number": 1,
+                      "title": "Carrier of Words",
+                      "unit": "u7",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-07",
+                      "number": 2,
+                      "title": "Words",
+                      "unit": "u7",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "u8",
+                  "name": "Unit 8 · Dreams and self-belief",
+                  "colour": "7A6A12",
+                  "marks": 30,
+                  "marks_group": "lit",
+                  "chapters": [
+                    {
+                      "id": "prose-08",
+                      "number": 1,
+                      "title": "Follow That Dream",
+                      "unit": "u8",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-08",
+                      "number": 2,
+                      "title": "Believe in Yourself",
+                      "unit": "u8",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "2B5C8A",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Beehive (old textbook, replaced by Kaveri from 2026-27)",
+                "Moments (old supplementary reader, replaced by Kaveri from 2026-27)",
+                "Words and Expressions 1 (old workbook)"
+              ],
+              "links": {
+                "ncert": "https://ncert.nic.in/textbook.php",
+                "syllabus": "https://cbseacademic.nic.in/"
+              },
+              "papers": [],
+              "counts": {
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
+                "chapters": 16
+              },
+              "exam_mode": null
             },
             {
               "id": "hindi",
@@ -4835,6 +5155,7 @@
     "12/english-core": "data/patterns/class-12/english-core.json",
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
+    "9/english": "data/patterns/class-9/english.json",
     "9/social-science": "data/patterns/class-9/social-science.json"
   }
 }

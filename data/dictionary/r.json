@@ -1,0 +1,75 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "r",
+ "entries": [
+  {
+   "id": "refrain",
+   "word": "refrain",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "ri-FRAYN",
+   "short": "a line repeated at intervals in a poem or song",
+   "senses": [
+    {
+     "meaning": "A line or group of lines repeated at regular points in a poem or song, often at the end of each stanza.",
+     "example": "Everyone joined in the refrain of the school song.",
+     "subject": "english"
+    },
+    {
+     "meaning": "As a verb: to stop yourself from doing something.",
+     "example": "Please refrain from talking during the exam."
+    }
+   ]
+  },
+  {
+   "id": "regret",
+   "word": "regret",
+   "kind": "word",
+   "pos": "verb / noun",
+   "say": "ri-GRET",
+   "short": "feel sorry about something that happened",
+   "senses": [
+    {
+     "meaning": "To feel sad or sorry about something you did or failed to do; also the feeling itself.",
+     "example": "She regretted not saying goodbye to her friend before he moved away."
+    }
+   ],
+   "forms": [
+    "regrets",
+    "regretted",
+    "regretting",
+    "regretful"
+   ],
+   "tip": "Spelling: regreTTed, regreTTing (double t)."
+  },
+  {
+   "id": "rhetorical-question",
+   "word": "rhetorical question",
+   "kind": "literary",
+   "pos": "noun phrase",
+   "short": "a question asked for effect, not for an answer",
+   "senses": [
+    {
+     "meaning": "A question asked to make a point or create an effect, not to get an answer; the answer is usually obvious.",
+     "example": "'Who doesn't love holidays?' is a rhetorical question.",
+     "subject": "english"
+    }
+   ]
+  },
+  {
+   "id": "rhyme-scheme",
+   "word": "rhyme scheme",
+   "kind": "literary",
+   "pos": "noun phrase",
+   "short": "the pattern of rhymes at the ends of lines",
+   "senses": [
+    {
+     "meaning": "The pattern of rhyming words at the ends of lines in a poem, shown with letters: lines that rhyme get the same letter (aabb, abab).",
+     "example": "A poem whose lines 1 and 3 rhyme, and 2 and 4 rhyme, has the rhyme scheme abab.",
+     "subject": "english"
+    }
+   ],
+   "tip": "If no lines rhyme in a regular way, write 'no fixed rhyme scheme (free verse)'."
+  }
+ ]
+}

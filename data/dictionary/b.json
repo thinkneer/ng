@@ -1,0 +1,28 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "b",
+ "entries": [
+  {
+   "id": "binomial",
+   "word": "binomial",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "by-NOH-mee-ul",
+   "short": "two words joined in a fixed order",
+   "senses": [
+    {
+     "meaning": "A fixed pair of words joined by 'and' or 'or', whose order cannot be swapped, such as 'hide and seek', 'bread and butter', 'sooner or later'.",
+     "example": "'Ups and downs' is a binomial: nobody says 'downs and ups'.",
+     "subject": "english"
+    },
+    {
+     "meaning": "In Maths, an expression with two terms, such as x + 3.",
+     "subject": "maths"
+    }
+   ],
+   "related": [
+    "idiom"
+   ]
+  }
+ ]
+}

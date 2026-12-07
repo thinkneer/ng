@@ -1,0 +1,45 @@
+# Class 9 · English — status
+
+_School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the school on the CBSE syllabus; internal assessment 20. Syllabus 2026–27, English Language and Literature (184)._
+
+## Syllabus and book
+- **New NCERT book from 2026–27: *Kaveri*, Textbook of English for Grade 9** (NCF-SE 2023, first edition January 2026). It replaces *Beehive*, *Moments* and *Words and Expressions 1* (listed in `subject.json → not_in_syllabus`).
+- 8 units, each one prose text + one poem on a theme. Our ids: `prose-01` … `prose-08`, `poem-01` … `poem-08`; units `u1` … `u8`, all in marks group `lit`. Chapter list checked against the book's contents page (7 Dec 2026):
+  1. How I Taught My Grandmother to Read (Sudha Murty) · Bharat Our Land (Subramania Bharati)
+  2. The Pot Maker (Temsula Ao) · Gifts of Grace: Honouring Our Vocations
+  3. Winds of Change (article, Gaatha) · Canvas of Soil (Maya Anthony)
+  4. Vitamin-M (Asha Nehemiah) · I Cannot Remember My Mother (Rabindranath Tagore)
+  5. The World of Limitless Possibilities (interview with Dr Deepa Malik) · Nine Gold Medals (David Roth)
+  6. Twin Melodies (play, Mitra Phukan) · A Friend Found in Music (Bryanna T. Perkins)
+  7. Carrier of Words (documentary article) · Words (Charles Swain)
+  8. Follow That Dream (letter, Irene Chua) · Believe in Yourself (Robert Langley)
+- The "for self-reading" pieces at the end of units (The Lamplighter, Quality, The Lost Child, The Last Leaf, etc.) are not covered.
+- **Marks are provisional.** Published summaries of the 2026-27 syllabus give Reading 20 · Writing Skills and Grammar 30 · Language through Literature 30 (+ internal 20). `data/patterns/class-9/english.json` uses that; recheck on cbseacademic.nic.in. English uses fixed papers in exam mode (none yet).
+- Source PDFs: the admin's Google Drive, folder NCERT / Class 9 / English (`iebe101`–`iebe108` = units 1–8, prose then poem in each file; `iebe1ps` = prelims and contents; `iebe1a1` = appendix with listening transcripts). Source material only: never copy their text into the repo.
+
+## Conventions used in this subject
+- Every text gets all six files. Read notes 2 000–3 200 words: opening + `:::tip You need from earlier`, a plot/stanza `ng-steps`, one `##` per part of the text, characters (prose) or devices (poem), themes, a **Language corner** (the unit's vocabulary and grammar), a **Writing skill from this unit** section (the unit's writing task as a format), and **Before you write answers**. A quick check (`ng-fill` / `ng-explain`) before each *In one breath*; at least two `ng-mnemonic`.
+- **Dictionary links** (§4e): 20–25 `[[word]]` links per text (hard words, literary terms, grammar terms, idioms). Every new word gets an entry in `data/dictionary/<letter>.json`; reuse existing entries (Unit 1 added 46).
+- Questions: ids `eng9-p<NN>-qNN` (prose) and `eng9-po<NN>-qNN` (poem); label `NCERT-based`. **25 per text**: 10 MCQ (facts → vocabulary → inference), 3 extract-based `case` of 5 × 1 mark (the extract is **described in our words**, never quoted), 4 `vsa2` (30–40 words), 5 `sa3` (40–60 words), 3 `la5` (100–120 words; one creative: diary / letter / paragraph). Answer-script style with the length line, `:::tip Your answer must contain`, **Marks are lost for**.
+- Quote at most a few words of a text at a time (refrains, key phrases); never a full line of a poem or a sentence of prose.
+- Cards: 7–9 per text (plot/stanzas, 3–4 key events as abstract poster-style drawings, a characters or devices card, 1–2 mnemonic cards).
+
+## Done
+- **Setup (7 Dec 2026):** English marked live in `data/classes.json` (code 184); `subject.json` with all 16 texts; provisional pattern.
+- **Dictionary (7 Dec 2026):** schema, build-index checks, `data/dictionary-index.json`, tap-to-define in notes and the Dictionary pages (`#/dictionary`). See CLAUDE.md §4e.
+- **prose-01 How I Taught My Grandmother to Read:** all six files. 9 sections; plot steps, story-within-story and role-reversal figures, 3 fills, 3 explains, 3 mnemonics (Avva DIGs in, LAMP themes, HAD = happened ahead), letter-to-the-editor format. 9 cards. 25 questions. 22 dictionary words.
+- **poem-01 Bharat Our Land:** all six files. Stanza steps, stanza-1 pattern figure, devices fill, 4 fills, 2 explains, 2 mnemonics (PRAISE, He Gave Us Sunshine), suffixes, descriptive paragraph. 7 cards. 25 questions. 24 dictionary words.
+- `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
+
+## Corrections
+- none yet
+
+## What's next (in this order)
+1. prose-02 The Pot Maker · poem-02 Gifts of Grace: Honouring Our Vocations
+2. prose-03 Winds of Change · poem-03 Canvas of Soil
+3. prose-04 Vitamin-M · poem-04 I Cannot Remember My Mother
+4. prose-05 The World of Limitless Possibilities · poem-05 Nine Gold Medals
+5. prose-06 Twin Melodies · poem-06 A Friend Found in Music
+6. prose-07 Carrier of Words · poem-07 Words
+7. prose-08 Follow That Dream · poem-08 Believe in Yourself
+8. Then (after admin OK): Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.

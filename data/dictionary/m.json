@@ -1,0 +1,75 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "m",
+ "entries": [
+  {
+   "id": "metaphor",
+   "word": "metaphor",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "MET-uh-for",
+   "short": "a direct comparison without 'like' or 'as'",
+   "senses": [
+    {
+     "meaning": "A figure of speech that describes one thing as if it were another, without using 'like' or 'as'.",
+     "example": "'Her smile was sunshine on a grey day' is a metaphor.",
+     "subject": "english"
+    }
+   ],
+   "tip": "With 'like' or 'as' it becomes a simile: 'her smile was like sunshine'.",
+   "related": [
+    "personification",
+    "imagery"
+   ]
+  },
+  {
+   "id": "mighty",
+   "word": "mighty",
+   "kind": "word",
+   "pos": "adjective",
+   "say": "MY-tee",
+   "short": "very strong and powerful; huge",
+   "senses": [
+    {
+     "meaning": "Very strong and powerful; also very large and impressive.",
+     "example": "The mighty river flooded its banks every monsoon."
+    }
+   ],
+   "synonyms": [
+    "powerful",
+    "strong"
+   ],
+   "opposites": [
+    "weak",
+    "feeble"
+   ],
+   "forms": [
+    "might",
+    "mightier",
+    "mightiest"
+   ]
+  },
+  {
+   "id": "mood",
+   "word": "mood",
+   "kind": "literary",
+   "pos": "noun",
+   "short": "the feeling a piece of writing gives the reader",
+   "senses": [
+    {
+     "meaning": "The feeling or atmosphere a poem or story creates in the reader, such as joyful, gloomy or patriotic.",
+     "example": "The mood of the poem is calm and peaceful.",
+     "subject": "english"
+    },
+    {
+     "meaning": "In everyday use, the way a person feels at a particular time.",
+     "example": "He was in a good mood after the match."
+    }
+   ],
+   "tip": "Mood is what the reader feels; tone is the writer's attitude.",
+   "related": [
+    "tone"
+   ]
+  }
+ ]
+}
