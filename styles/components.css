@@ -571,3 +571,5 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .dict-search input { flex: 1; min-width: 0; border: 0; background: transparent; color: inherit; font: inherit; padding: 0.7rem 0; outline: none; }
 .dict-search:focus-within { border-color: var(--accent); }
 .dict-chips .chip { white-space: nowrap; flex: 0 0 auto; }
+.dict-quote__line { margin: var(--s-3) 0 var(--s-2); padding: var(--s-1) 0 var(--s-1) var(--s-3); border-left: 4px solid var(--unit, var(--accent)); font-size: 1.25rem; line-height: 1.4; font-weight: 700; font-style: italic; }
+.dict-quote__by { margin: 0 0 var(--s-3); color: var(--text-2); font-size: var(--fs-footnote); }

@@ -79,7 +79,7 @@ lines: 3
 
 ## The decision: "I want to be independent"
 
-Part II begins with Avva explaining what happened. When the magazine came she opened it, looked at the picture with the story, and could not understand a single word. She rubbed her hands over the pages, wishing they could tell her what was written. She thought of going to the other village to find her granddaughter. She could have asked someone in her own village, but she was too [[embarrassed]]. She felt **dependent and helpless**, and she asks a question that is the heart of the story: *the family is well-off, but what use is money if you cannot be independent?*
+Part II begins with Avva explaining what happened. When the magazine came she opened it, looked at the picture with the story, and could not understand a single word. She rubbed her hands over the pages, wishing they could tell her what was written. She thought of going to the other village to find her granddaughter. She could have asked someone in her own village, but she was too [[embarrassed]]. She felt **dependent and helpless**. Her wish, in her own words, is simple: **[[I want to be independent]]**. And she asks a question that is the heart of the story: *the family is well-off, but what use is money if you cannot be independent?*
 
 So she makes a plan, the way a serious student does:
 
@@ -87,7 +87,7 @@ So she makes a plan, the way a serious student does:
 2. **Deadline:** Saraswati Puja during Dassara (fitting, because Saraswati is the goddess of learning).
 3. **Test of success:** on that day she should be able to read a novel by herself.
 
-The twelve-year-old **laughs** at her. At sixty-two, with grey hair, wrinkled hands and spectacles, and so much kitchen work? The narrator admits she made fun of the old lady "childishly". Avva simply smiles and answers that if you are determined about a good cause you can overcome any [[obstacle]], and that **learning has no age limit**.
+The twelve-year-old **laughs** at her. At sixty-two, with grey hair, wrinkled hands and spectacles, and so much kitchen work? The narrator admits she made fun of the old lady "childishly". Avva simply smiles and answers that if you are determined about a good cause you can overcome any [[obstacle]], and that **[[For learning there is no age bar]]**: the line to remember from this story.
 
 This is the turning point. The grandmother does not argue or get angry; her calm smile shows she is sure of herself. Her [[determination]] matters more than the narrator's doubts.
 

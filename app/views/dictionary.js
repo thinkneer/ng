@@ -10,8 +10,8 @@ export async function dictionary(route) {
   const kinds = Object.keys(KINDS).filter((k) => all.some((e) => e.k === k));
   return {
     title: 'Dictionary', largeTitle: true,
-    html: html`${largeTitle('Dictionary', { eyebrow: `${all.length} words and terms · every class` })}
-      <p class="t-2 mb-4">Every word you can tap in the notes, with its meaning, an example and where it appears. Write new words in your notebook and use five of them in sentences each week.</p>
+    html: html`${largeTitle('Dictionary', { eyebrow: `${all.length} words, terms and great lines · every class` })}
+      <p class="t-2 mb-4">Every word you can tap in the notes, with its meaning, an example and where it appears, plus great lines from the books you read. Write new words in your notebook and use five of them in sentences each week; open your next article or speech with a great line.</p>
       <label class="dict-search"><span class="sr-only">Search the Dictionary</span>${raw(icon('search'))}<input type="search" placeholder="Search a word or meaning" autocomplete="off" autocapitalize="none" spellcheck="false" data-q></label>
       <div class="chips chips--scroll dict-chips mt-2 mb-4" role="group" aria-label="Filter by kind">
         <button class="chip" type="button" aria-pressed="true" data-k="">All</button>
@@ -24,7 +24,7 @@ export async function dictionary(route) {
       let kind = '';
       const draw = () => {
         const term = q.value.trim().toLowerCase();
-        const hits = all.filter((e) => (!kind || e.k === kind) && (!term || e.w.toLowerCase().includes(term) || e.s.toLowerCase().includes(term)));
+        const hits = all.filter((e) => (!kind || e.k === kind) && (!term || [e.w, e.s, e.by, e.from].some((x) => x && x.toLowerCase().includes(term))));
         hits.sort((a, b) => (term ? (b.w.toLowerCase().startsWith(term) - a.w.toLowerCase().startsWith(term)) : 0) || a.w.localeCompare(b.w, 'en', { sensitivity: 'base' }));
         if (!hits.length) { listEl.innerHTML = `<p class="t-2">No word matches "${esc(q.value)}" yet.</p>`; return; }
         let last = '';
@@ -32,7 +32,7 @@ export async function dictionary(route) {
           const l = term ? '' : e.w[0].toUpperCase();
           const head = l && l !== last ? `${last ? '</div>' : ''}<div class="list__header">${esc(l)}</div><div class="list">` : '';
           if (l) last = l;
-          return head + listItem({ href: `#/dictionary/${e.id}`, title: e.w, sub: `${esc(KINDS[e.k] || '')} · ${esc(e.s)}` });
+          return head + listItem({ href: `#/dictionary/${e.id}`, title: e.k === 'quote' ? `“${e.w}”` : e.w, sub: e.k === 'quote' ? `${esc(KINDS.quote)} · ${esc(e.by || '')}, ${esc(e.from || '')}` : `${esc(KINDS[e.k] || '')} · ${esc(e.s)}` });
         }).join('') + (term ? '' : '</div>');
         if (term) listEl.innerHTML = `<div class="list">${listEl.innerHTML}</div>`;
       };
@@ -55,7 +55,7 @@ async function entryPage(id) {
   const byId = new Map(all.map((x) => [x.id, x]));
   const related = (e.related || []).map((r) => byId.get(r)).filter(Boolean);
   return {
-    title: e.word, back: '#/dictionary', backLabel: 'Dictionary',
+    title: e.kind === 'quote' ? 'Great line' : e.word, back: '#/dictionary', backLabel: 'Dictionary',
     html: html`<div class="card dict-page">${raw(entryHtml(e, { full: true }))}</div>
       ${meta.seen?.length ? html`<div class="list__header">In the notes</div><div class="list">${meta.seen.map((s) => listItem({ href: s.r, title: s.t, sub: `Class ${esc(s.c)} · ${esc(subjectName(s.s))}` }))}</div>` : ''}
       ${related.length ? html`<div class="list__header">Related</div><div class="chips">${related.map((r) => raw(`<a class="chip chip--outline" href="#/dictionary/${esc(r.id)}">${esc(r.w)}</a>`))}</div>` : ''}

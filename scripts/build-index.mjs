@@ -159,6 +159,7 @@ const dictSlug = (s) => s.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z
     for (const e of d.entries) {
       if (e.id[0] !== letter) err(f, `${e.id}: belongs in ${e.id[0]}.json`);
       if (dictionary.has(e.id)) err(f, `${e.id}: duplicate id`);
+      if (e.kind === 'quote' && !e.full_line && e.word.split(/\s+/).length > 8) err(f, `${e.id}: a quote from a work still in copyright is a key phrase of at most 8 words (set "full_line": true only for out-of-copyright works; CLAUDE.md §4e)`);
       dictionary.set(e.id, e);
     }
   }
@@ -458,7 +459,7 @@ for (const [dir, ids] of Object.entries(missingCards)) {
 // ---------- dictionary: every [[link]] must have an entry; write the search index ----------
 for (const r of dictRefs) if (!dictionary.has(r.id)) err(r.path, `line ${r.line}: [[${r.id}]] is not in data/dictionary/${r.id[0] || '?'}.json`);
 const dictIndex = [...dictionary.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })).map((e) => ({
-  id: e.id, w: e.word, k: e.kind, ...(e.pos ? { p: e.pos } : {}), s: e.short,
+  id: e.id, w: e.word, k: e.kind, ...(e.pos ? { p: e.pos } : {}), s: e.short, ...(e.kind === 'quote' ? { by: e.by, from: e.from } : {}),
   sub: [...new Set(e.senses.map((x) => x.subject).filter(Boolean))], cls: [...new Set(e.senses.flatMap((x) => x.classes || []))],
   ...(dictSeen.get(e.id) ? { seen: dictSeen.get(e.id) } : {}),
 }));

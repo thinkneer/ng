@@ -95,7 +95,7 @@ row: the Buddha's dhamma | [[his teaching of compassion, non-violence, enlighten
 
 ## The refrain and the ode
 
-**The refrain.** A refrain is a line repeated at intervals in a poem or song. Here it is a short cry of pride and an invitation to everyone: *she's peerless, let's praise her!* [[Peerless]] means having no equal (*peer* = equal, *-less* = without). Its effect:
+**The refrain.** A refrain is a line repeated at intervals in a poem or song. Here it is a short cry of pride and an invitation to everyone: *[[she's peerless, let's praise her!|shes-peerless-lets-praise-her]]* [[Peerless]] means having no equal (*peer* = equal, *-less* = without). Its effect:
 
 1. it **emphasises** the central idea: India has no equal;
 2. it gives the poem a **song-like, chant-like rhythm**, like a national song;

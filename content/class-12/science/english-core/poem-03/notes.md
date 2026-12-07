@@ -4,7 +4,7 @@ Text: NCERT *Flamingo*, Poem 3 ([ncert.nic.in](https://ncert.nic.in/textbook.php
 
 ## The opening claim: beauty is a joy for ever
 
-Keats begins with the line that has become proverbial: a thing of beauty is a joy for ever. He explains why. Its **loveliness increases** — the more we return to it, the more it gives — and it **never passes into nothingness**: the beautiful object may fade, but the joy it gave stays in the mind and keeps growing. Beauty, in other words, does not wear out like other pleasures.
+Keats begins with the line that has become proverbial: *[[a thing of beauty is a joy for ever]]*. He explains why. Its **loveliness increases** — the more we return to it, the more it gives — and it **never passes into nothingness**: the beautiful object may fade, but the joy it gave stays in the mind and keeps growing. Beauty, in other words, does not wear out like other pleasures.
 
 Then he describes what beauty does for us in three images: it keeps a **bower** (a shady, sheltered place in a garden) quiet for us; it gives us **sleep full of sweet dreams**; it gives us **health** and **quiet breathing**. Beauty is rest, peace and well-being.
 

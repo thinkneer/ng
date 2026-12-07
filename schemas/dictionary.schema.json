@@ -3,45 +3,183 @@
   "$id": "dictionary.schema.json",
   "title": "Dictionary letter file (data/dictionary/<letter>.json): one universal dictionary for every class and subject",
   "type": "object",
-  "required": ["letter", "entries"],
+  "required": [
+    "letter",
+    "entries"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "letter": { "type": "string", "pattern": "^[a-z]$" },
+    "$schema": {
+      "type": "string"
+    },
+    "letter": {
+      "type": "string",
+      "pattern": "^[a-z]$"
+    },
     "entries": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "word", "kind", "short", "senses"],
+        "required": [
+          "id",
+          "word",
+          "kind",
+          "short",
+          "senses"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "description": "Lower-case words joined by hyphens; never renamed (notes link to it)." },
-          "word": { "type": "string", "minLength": 1, "description": "As shown: 'ardent', 'taken aback', 'Personification'." },
-          "kind": { "type": "string", "enum": ["word", "phrase", "idiom", "literary", "grammar", "term"], "description": "word/phrase/idiom = vocabulary; literary = figure of speech, poetic device, genre; grammar = grammar term; term = a subject term (Physics, History…)." },
-          "pos": { "type": "string", "description": "Part of speech: noun, verb, adjective, adverb, phrase, idiom…" },
-          "say": { "type": "string", "description": "How to say it, in simple capitals for the stressed part: 'AR-dent'." },
-          "short": { "type": "string", "minLength": 3, "maxLength": 90, "description": "The pop-up line: the meaning in a few plain words." },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+            "description": "Lower-case words joined by hyphens; never renamed (notes link to it)."
+          },
+          "word": {
+            "type": "string",
+            "minLength": 1,
+            "description": "As shown: 'ardent', 'taken aback', 'Personification'; for a quote, the line itself (≤ 160 characters).",
+            "maxLength": 160
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "word",
+              "phrase",
+              "idiom",
+              "literary",
+              "grammar",
+              "term",
+              "quote"
+            ],
+            "description": "word/phrase/idiom = vocabulary; literary = figure of speech, poetic device, genre; grammar = grammar term; term = a subject term (Physics, History…). quote = a great line from a text students read (word = the line itself)."
+          },
+          "pos": {
+            "type": "string",
+            "description": "Part of speech: noun, verb, adjective, adverb, phrase, idiom…"
+          },
+          "say": {
+            "type": "string",
+            "description": "How to say it, in simple capitals for the stressed part: 'AR-dent'."
+          },
+          "short": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 90,
+            "description": "The pop-up line: the meaning in a few plain words."
+          },
           "senses": {
             "type": "array",
             "minItems": 1,
             "items": {
               "type": "object",
-              "required": ["meaning"],
+              "required": [
+                "meaning"
+              ],
               "additionalProperties": false,
               "properties": {
-                "meaning": { "type": "string", "minLength": 3, "maxLength": 320, "description": "Full definition in our own words." },
-                "example": { "type": "string", "maxLength": 220, "description": "Our own example sentence (never copied from the textbook)." },
-                "subject": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$", "description": "Subject id when the sense belongs to one subject (english, physics, social-science…); leave out for general meanings." },
-                "classes": { "type": "array", "items": { "type": "string", "enum": ["9", "10", "11", "12"] } }
+                "meaning": {
+                  "type": "string",
+                  "minLength": 3,
+                  "maxLength": 320,
+                  "description": "Full definition in our own words."
+                },
+                "example": {
+                  "type": "string",
+                  "maxLength": 220,
+                  "description": "Our own example sentence (never copied from the textbook)."
+                },
+                "subject": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]*$",
+                  "description": "Subject id when the sense belongs to one subject (english, physics, social-science…); leave out for general meanings."
+                },
+                "classes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "9",
+                      "10",
+                      "11",
+                      "12"
+                    ]
+                  }
+                }
               }
             }
           },
-          "synonyms": { "type": "array", "items": { "type": "string" }, "maxItems": 6 },
-          "opposites": { "type": "array", "items": { "type": "string" }, "maxItems": 4 },
-          "forms": { "type": "array", "items": { "type": "string" }, "maxItems": 8, "description": "Other forms worth knowing: savours, savoured, savouring." },
-          "tip": { "type": "string", "maxLength": 220, "description": "One usage tip or trap (spelling, confusable word, exam use)." },
-          "related": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$" }, "maxItems": 6, "description": "Ids of other entries." }
-        }
+          "synonyms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 6
+          },
+          "opposites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 4
+          },
+          "forms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8,
+            "description": "Other forms worth knowing: savours, savoured, savouring."
+          },
+          "tip": {
+            "type": "string",
+            "maxLength": 220,
+            "description": "One usage tip or trap (spelling, confusable word, exam use)."
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+            },
+            "maxItems": 6,
+            "description": "Ids of other entries."
+          },
+          "by": {
+            "type": "string",
+            "description": "Quotes: who wrote or said it ('John Keats')."
+          },
+          "from": {
+            "type": "string",
+            "description": "Quotes: where it comes from ('A Thing of Beauty (Endymion, 1818)', 'Kaveri · How I Taught My Grandmother to Read')."
+          },
+          "use": {
+            "type": "string",
+            "maxLength": 240,
+            "description": "Quotes: how to use the line in an exam answer (an article opening, a theme answer, a speech)."
+          },
+          "full_line": {
+            "type": "boolean",
+            "description": "Quotes: true only when the work is out of copyright (its author died long ago, e.g. before 1929) so the whole line may be quoted; otherwise the 'word' is a short key phrase of at most 8 words."
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "quote"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "by",
+                "from",
+                "use"
+              ]
+            }
+          }
+        ]
       }
     }
   }

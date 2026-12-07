@@ -10,7 +10,7 @@ const BASE = new URL('../data/', import.meta.url).href;
 const letters = new Map();
 let indexP = null;
 
-export const KINDS = { word: 'Word', phrase: 'Phrase', idiom: 'Idiom', literary: 'Literary term', grammar: 'Grammar', term: 'Subject term' };
+export const KINDS = { quote: 'Great line', word: 'Word', phrase: 'Phrase', idiom: 'Idiom', literary: 'Literary term', grammar: 'Grammar', term: 'Subject term' };
 
 /** All entries of one letter (cached). */
 async function letter(l) {
@@ -41,6 +41,7 @@ export const subjectName = (id) => SUBJECT_NAMES[id] || id;
 
 /** One entry as HTML: used by the sheet (compact) and the entry page (full). */
 export function entryHtml(e, { subject = null, full = false } = {}) {
+  if (e.kind === 'quote') return quoteHtml(e);
   const main = senseFor(e, subject);
   const senses = full ? e.senses : [main];
   const meta = [e.pos, e.say ? `say ${e.say}` : ''].filter(Boolean).map(esc).join(' · ');
@@ -55,6 +56,20 @@ export function entryHtml(e, { subject = null, full = false } = {}) {
       ${s.example ? `<p class="dict__example">${esc(s.example)}</p>` : ''}</div></div>`).join('')}
     ${!full && e.senses.length > 1 ? `<p class="dict__more">${e.senses.length - 1} more meaning${e.senses.length > 2 ? 's' : ''} in the Dictionary</p>` : ''}
     ${list('Similar:', e.synonyms)}${list('Opposite:', e.opposites)}${full ? list('Forms:', e.forms) : ''}
+    ${e.tip ? `<p class="dict__tip">${esc(e.tip)}</p>` : ''}
+  </div>`;
+}
+
+/** A great line: the line, who wrote it and where, what it means, how to use it in an answer. */
+function quoteHtml(e) {
+  const s = e.senses[0];
+  return `<div class="dict-entry dict-quote">
+    <span class="chip chip--outline dict__kind">${esc(KINDS.quote)}</span>
+    <blockquote class="dict-quote__line">${esc(e.word)}</blockquote>
+    <p class="dict-quote__by">${esc(e.by)} · <i>${esc(e.from)}</i></p>
+    <p class="dict__short">${esc(e.short)}</p>
+    <p>${esc(s.meaning)}</p>
+    ${e.use ? `<p class="dict__line"><span class="dict__label">In your exam:</span> ${esc(e.use)}</p>` : ''}
     ${e.tip ? `<p class="dict__tip">${esc(e.tip)}</p>` : ''}
   </div>`;
 }
