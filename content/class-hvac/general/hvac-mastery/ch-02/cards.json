@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ph-chart",
+    "kind": "figure",
+    "title": "The p–h chart skeleton",
+    "svg": "ref: notes#ch02-ph-chart",
+    "back": "Left: subcooled liquid. Inside: wet. Right: superheated. p flat, h vertical, s steep; isotherms flat only inside the dome.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "tv-dome",
+    "kind": "figure",
+    "title": "T–v dome with isobars",
+    "svg": "ref: notes#ch02-tv-dome",
+    "back": "Each isobar: steep liquid part, flat boiling part, rising vapour part. The flat part shrinks to zero at the critical point.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "pt-phase",
+    "kind": "figure",
+    "title": "Phase diagram on p–T",
+    "svg": "ref: notes#ch02-pt-phase",
+    "back": "Three phase lines meet at the triple point. The boiling (saturation) curve ends at the critical point.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ts-dome",
+    "kind": "figure",
+    "title": "T–s dome and latent heat",
+    "svg": "ref: notes#ch02-ts-dome",
+    "back": "Boiling is a flat line on T–s; the area under it is $h_{fg} = T s_{fg}$.",
+    "stars": 1,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "heating-curve",
+    "kind": "process",
+    "title": "Five states on heating",
+    "svg": "ref: notes#ch02-heating-steps",
+    "back": "Subcooled liquid → saturated liquid → wet mixture (boiling at constant T) → saturated vapour → superheated vapour.",
+    "stars": 3,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "wet-mixture",
+    "kind": "formula",
+    "title": "Wet-mixture property",
+    "tex": "\\begin{gathered}h=h_f+x\\,h_{fg}\\\\ v=v_f+x\\,v_{fg}\\end{gathered}",
+    "legend": [
+      "x = quality (vapour share)",
+      "f = saturated liquid",
+      "fg = g minus f"
+    ],
+    "back": "Floor plus x of the gap. Same line for v, u, h, s. Only for 0 ≤ x ≤ 1.",
+    "stars": 3
+  },
+  {
+    "id": "quality-after-valve",
+    "kind": "formula",
+    "title": "Quality after the valve",
+    "tex": "x_4=\\dfrac{h_3-h_f}{h_{fg}}",
+    "legend": [
+      "h₃ = liquid at valve inlet",
+      "h_f, h_fg = at evaporator t"
+    ],
+    "back": "$h_4 = h_3$ across the valve. $x_4$ is the flash gas: the share already vapour before it cools anything.",
+    "stars": 3
+  },
+  {
+    "id": "superheat-subcooling",
+    "kind": "formula",
+    "title": "Superheat and subcooling",
+    "tex": "\\begin{gathered}\\text{SH}=t_\\text{vap}-t_\\text{sat}\\\\ \\text{SC}=t_\\text{sat}-t_\\text{liq}\\end{gathered}",
+    "legend": [
+      "t_sat = from absolute p",
+      "SH = suction line",
+      "SC = liquid line"
+    ],
+    "back": "Add the atmosphere to the gauge reading first. For blends: dew point for SH, bubble point for SC.",
+    "stars": 3
+  },
+  {
+    "id": "interpolation",
+    "kind": "formula",
+    "title": "Linear interpolation",
+    "tex": "y=y_1+\\dfrac{x-x_1}{x_2-x_1}(y_2-y_1)",
+    "legend": [
+      "x = known property",
+      "y = wanted property"
+    ],
+    "back": "Works well for h; saturation pressure curves, so keep the rows close.",
+    "stars": 2
+  },
+  {
+    "id": "clapeyron",
+    "kind": "formula",
+    "title": "Clapeyron equation",
+    "tex": "h_{fg}=T\\,v_{fg}\\left(\\dfrac{dp}{dT}\\right)_\\text{sat}",
+    "legend": [
+      "T = saturation temp, K",
+      "v_fg = v_g − v_f"
+    ],
+    "back": "The slope of the saturation curve sets the latent heat. Check: R-134a at 0 °C gives about 199 kJ/kg.",
+    "stars": 1
+  },
+  {
+    "id": "super-above-sub-below",
+    "kind": "mnemonic",
+    "title": "SUPER is above, SUB is below",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Saturation line with superheat above it and subcooling below it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<path d=\"M30,80 H270\" stroke-dasharray=\"5 4\"/><path d=\"M150,76 V30\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M144,38 L150,28 L156,38\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M150,84 V130\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M144,122 L150,132 L156,122\" stroke=\"#E0B400\" stroke-width=\"2.5\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"72\">t sat</text><text x=\"164\" y=\"44\">superheat</text><text x=\"164\" y=\"60\" font-size=\"11\">(vapour)</text><text x=\"164\" y=\"116\">subcooling</text><text x=\"164\" y=\"132\" font-size=\"11\">(liquid)</text></g>\n</svg>",
+    "back": "Superheat: vapour above its boiling point (suction line). Subcooling: liquid below its boiling point (liquid line).",
+    "stars": 3
+  },
+  {
+    "id": "floor-gap",
+    "kind": "mnemonic",
+    "title": "Floor plus x of the gap",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Bar from h_f to h_g with the mixture point a fraction x along it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<path d=\"M40,90 H260\" class=\"u\" stroke-width=\"3\"/><path d=\"M40,80 V100 M260,80 V100\"/><circle cx=\"128\" cy=\"90\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"120\">h_f</text><text x=\"250\" y=\"120\">h_g</text><text x=\"104\" y=\"70\">h = h_f + x h_fg</text></g>\n</svg>",
+    "back": "Start at the floor ($h_f$) and climb a fraction x of the gap ($h_{fg}$). Works for v, u, h and s inside the dome.",
+    "stars": 2
+  },
+  {
+    "id": "azeotropic-vs-zeotropic",
+    "kind": "compare",
+    "title": "Azeotropic vs zeotropic blend",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Boiling temperature against heat added: flat for an azeotrope, rising from bubble to dew point for a zeotropic blend\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\">\n<path d=\"M30,20 V140 H280\"/><path d=\"M50,100 H250\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M50,120 L250,70\" stroke=\"#E0B400\" stroke-width=\"2.5\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"12\" y=\"28\">t</text><text x=\"200\" y=\"156\">heat added</text><text x=\"150\" y=\"122\">azeotrope: flat</text><text x=\"100\" y=\"66\">zeotrope: glides</text><text x=\"52\" y=\"136\" font-size=\"11\">bubble</text><text x=\"226\" y=\"60\" font-size=\"11\">dew</text></g>\n</svg>",
+    "back": "Azeotrope: one boiling temperature. Zeotropic: glides from bubble to dew (R-407C about 6 K). Charge zeotropes as liquid.",
+    "stars": 2
+  }
+]

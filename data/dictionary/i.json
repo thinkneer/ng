@@ -164,6 +164,25 @@
    ]
   },
   {
+   "id": "interpolation",
+   "word": "interpolation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ter-puh-LAY-shun",
+   "short": "estimating a value between two table rows",
+   "senses": [
+    {
+     "meaning": "Finding a value that lies between two listed entries by assuming a straight line between them: y = y₁ + (x − x₁)(y₂ − y₁)/(x₂ − x₁).",
+     "example": "Interpolate between the 50 °C and 60 °C rows to get the enthalpy at 57 °C.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "Interpolate between close rows; strongly curved properties like saturation pressure give larger errors."
+  },
+  {
    "id": "intuitively",
    "word": "intuitively",
    "kind": "word",
@@ -198,6 +217,28 @@
     "regardless of"
    ],
    "tip": "It is always followed by 'of'. Don't write 'irregardless'."
+  },
+  {
+   "id": "isentropic",
+   "word": "isentropic",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-sen-TROP-ik",
+   "short": "at constant entropy: reversible and adiabatic",
+   "senses": [
+    {
+     "meaning": "Describes a process in which entropy stays constant, which happens when it is both reversible and adiabatic. The ideal refrigeration compressor is isentropic.",
+     "example": "The outlet state of an isentropic compressor is found by keeping s₂ = s₁.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "entropy",
+    "adiabatic"
+   ]
   },
   {
    "id": "isobaric",

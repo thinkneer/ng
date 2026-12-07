@@ -39,6 +39,29 @@
    ]
   },
   {
+   "id": "temperature-glide",
+   "word": "temperature glide",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TEM-pruh-chur GLIDE",
+   "short": "dew point minus bubble point of a blend",
+   "senses": [
+    {
+     "meaning": "The rise in boiling temperature of a zeotropic blend at constant pressure, from the bubble point to the dew point.",
+     "example": "R-407C glides about 6 K, R-410A about 0.1 K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "zeotropic-blend",
+    "bubble-point",
+    "dew-point"
+   ]
+  },
+  {
    "id": "throttling",
    "word": "throttling",
    "kind": "term",
@@ -105,6 +128,27 @@
    "tip": "Tone is the writer's attitude; mood is the reader's feeling.",
    "related": [
     "mood"
+   ]
+  },
+  {
+   "id": "triple-point",
+   "word": "triple point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TRIP-ul POINT",
+   "short": "state where solid, liquid and vapour coexist",
+   "senses": [
+    {
+     "meaning": "The single pressure and temperature at which the solid, liquid and vapour phases of a pure substance are in equilibrium together. For water it is 0.01 °C and 0.612 kPa.",
+     "example": "Below its triple-point pressure, dry ice turns straight to vapour instead of melting.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "critical-point"
    ]
   }
  ]

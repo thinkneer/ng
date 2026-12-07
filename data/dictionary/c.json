@@ -3,6 +3,49 @@
  "letter": "c",
  "entries": [
   {
+   "id": "clapeyron-equation",
+   "word": "Clapeyron equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kla-PAY-ron i-KWAY-zhun",
+   "short": "links the saturation-curve slope to latent heat",
+   "senses": [
+    {
+     "meaning": "The relation (dp/dT)_sat = h_fg/(T·v_fg): the slope of the saturation pressure curve equals the latent heat divided by T times the volume change on boiling.",
+     "example": "From two table rows 10 K apart, the Clapeyron equation gives h_fg within about 1 %.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "latent-heat",
+    "saturation-temperature"
+   ]
+  },
+  {
+   "id": "compressibility-factor",
+   "word": "compressibility factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kum-pres-uh-BIL-i-tee FAK-ter",
+   "short": "z = pv/RT: how far a gas is from ideal",
+   "senses": [
+    {
+     "meaning": "The ratio z = pv/RT. It is 1 for an ideal gas and falls below 1 for a vapour near its saturation dome.",
+     "example": "Saturated R-134a vapour at 40 °C has z of about 0.8, so pv = RT would be a quarter out.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "ideal-gas"
+   ]
+  },
+  {
    "id": "concentration",
    "word": "concentration",
    "kind": "word",
@@ -49,6 +92,28 @@
    ],
    "related": [
     "steady-flow"
+   ]
+  },
+  {
+   "id": "critical-point",
+   "word": "critical point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KRIT-i-kul POINT",
+   "short": "where liquid and vapour become identical",
+   "senses": [
+    {
+     "meaning": "The top of the saturation dome. Above the critical pressure and temperature there is no separate boiling and the latent heat is zero.",
+     "example": "CO₂ has a critical point of only about 31 °C, so on a hot day it cannot condense in an air-cooled coil.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "triple-point",
+    "latent-heat"
    ]
   }
  ]

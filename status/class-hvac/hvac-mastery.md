@@ -109,20 +109,20 @@ About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters
 | 29–34 | F Air side | Coil + fan + duct design of one zone |
 | 35–40 | G Controls & applications | One 3-hour self-test paper written on paper |
 
-## Claimed
-- ch-02 · 2026-12-07 22:37 UTC
-
 ## Done
 - **Sources (7 Dec 2026, later):** admin made Sapali and ASHRAE Fundamentals top priority. Sapali split into 18 chapter PDFs with an OCR text layer in Drive (HVAC → Sapali chapters (for ng)); scheduled runs read the mapped chapter in full. ASHRAE checklist per chapter added above. ch-01 checked against Sapali ch 1 sections 1.1–1.11 (1.12–1.14 go to ch-02 and ch-03).
 - **Setup (7 Dec 2026):** `hvac` class live in `data/classes.json`; app taught the new class (router, `streamless`, `className()` labels, admin code check, schemas; `sw.js` dev41); `supabase/migrations/008_hvac_class.sql` (admin must run it once so *New member* and groups accept the HVAC class); `subject.json` with all 35 chapters; self-test pattern.
 
 - **ch-01 Units, energy and the first law (7 Dec 2026):** all six files. Read: 8 sections (units and TR, absolute vs gauge, systems, energy/work/heat, first law, ideal-gas and polytropic processes, SFEE, limits of the first law); figures: pressure levels, closed vs control volume, p–V work area; SFEE loop steps; polytropic `ng-graph`; 6 `ng-numerical`, 1 `ng-derive`, fill, compare, 2 explain, 3 mnemonics; 21 dictionary terms (kind `term`, subject `hvac-mastery`). 11 cards. 28 questions (10 MCQ, 4 A–R, 4 × 2, 4 × 3, 3 × 5, 3 case), every number checked by computation. build-index 0 warnings; content-check 0 FAIL 0 WARN.
 
+- **ch-02 Pure substances, property tables and the p–h chart (7 Dec 2026):** all six files. Sapali covered: S1.13 (pure substance, constant-pressure heating of ice/water with water's anomalies, T–v isobars, triple point, sublimation, critical point, normal substances) and S1.14 (p–v, T–s, h–s and p–h phase diagrams); Sapali's end-of-chapter R22 quality-type numerical done with our own R-134a numbers. Arora gap-fillers: saturation-curve fit ln p = A − B/T, equation of state and compressibility factor (R-K / Peng–Robinson named), Clapeyron equation with a table check, refrigerant reference state (h = 200, s = 1.00 at 0 °C). ASHRAE checklist topics added (own wording): computing pure-fluid properties from equations of state; phase equilibrium of blends (azeotropic vs zeotropic, bubble/dew point, glide, liquid charging). Read: 9 sections; figures: heating curve (`ng-steps`), T–v dome with isobars, p–T phase diagram, T–s dome, **p–h chart skeleton `ch02-ph-chart` (reuse in ch-08 with `svg: ref`)**; 7 `ng-numerical`, 1 `ng-graph` (saturation curve, presets R-134a/R-32/R-717), 1 `ng-derive`, 2 `ng-draw`, 3 `ng-compare`, 2 `ng-fill`, 2 `ng-explain`, 4 mnemonics; 2 On-site tips. R-134a property values computed from a standard equation of state (IIR reference) and rounded. 23 dictionary links; 22 new entries (pure-substance, sensible-heat, latent-heat, saturation-temperature, saturated-liquid, subcooled-liquid, superheated-vapour, critical-point, triple-point, vapour-quality, entropy, isentropic, interpolation, superheat, subcooling, compressibility-factor, clapeyron-equation, azeotrope, zeotropic-blend, bubble-point, dew-point, temperature-glide; new letter files v and z). 13 cards. 28 questions (10 MCQ, 4 A–R, 4 × 2, 4 × 3, 3 × 5, 3 case), every number checked by computation. build-index 0 warnings; content-check 0 FAIL 0 WARN; every figure and pin looked at on a phone-sized screenshot.
+
 ## Corrections
-- none yet
+- ch-02: `dew-point` entry has one hvac-mastery sense covering both blends and moist air; ch-18 may split it into two senses (refrigerant blend vs psychrometrics) if the pop-up reads too long.
+- ch-02 Read layer is at 3 499 words (cap 3 500): add nothing more there; extra practice goes into questions.json.
 
 ## What's next
-1. **ch-02 Pure substances, property tables and the p–h chart** (phases, saturation p–T, quality and wet-vapour properties, superheat and subcooling, reading saturated and superheated tables with interpolation, T–s and p–h charts drawn by hand, where the refrigeration cycle sits on the p–h chart). Needs: T–v dome figure, p–h chart skeleton with regions (reused by ch-08), ng-numerical on quality and interpolation.
-2. ch-03 The second law · ch-04 Heat transfer · ch-05 Fluid flow (finish Unit A).
-3. Then Unit B onward in roadmap order, one chapter per scheduled run.
+1. **ch-03 The second law: refrigerators, heat pumps and COP** (Sapali S1.12 and S3.5; Arora 2; Çengel 6–7): Kelvin–Planck and Clausius statements, PMM-II, heat engine / refrigerator / heat pump, COP and the relation COP_HP = COP_R + 1, reversible vs irreversible, Carnot cycle and reversed Carnot COP, entropy and the T–s area (Clausius inequality, entropy change of ideal gas and of a pure substance), why the reversed Carnot cycle is impractical with vapour. Needs: heat engine / refrigerator / heat pump reservoir figure, reversed Carnot cycle on T–s (reuse `ch02-ts-dome` with `svg: ref: notes#ch02-ts-dome` for the dome, or a new figure built on it), ng-graph of Carnot COP against evaporating temperature, ng-numerical on COP and minimum power (inventor's-claim check).
+2. ch-04 Heat transfer · ch-05 Fluid flow (finish Unit A).
+3. Then Unit B onward in roadmap order, one chapter per scheduled run. ch-08 reuses `ch02-ph-chart`.
 - Bank target for numbered papers: 16 MCQ + 4 A–R + 5 × 2 + 6 × 3 + 4 × 5 + 3 case per paper.

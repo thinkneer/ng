@@ -1,0 +1,33 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "z",
+ "entries": [
+  {
+   "id": "zeotropic-blend",
+   "word": "zeotropic blend",
+   "kind": "term",
+   "pos": "noun",
+   "say": "zee-uh-TROP-ik BLEND",
+   "short": "a blend whose boiling temperature glides",
+   "senses": [
+    {
+     "meaning": "A refrigerant blend whose components boil off at different rates, so at constant pressure its temperature rises from the bubble point to the dew point.",
+     "example": "R-407C is a zeotropic blend with a glide of about 6 K in the evaporator.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "azeotrope"
+   ],
+   "tip": "Charge it as liquid, or the mix in the system changes.",
+   "related": [
+    "temperature-glide",
+    "bubble-point",
+    "dew-point"
+   ]
+  }
+ ]
+}

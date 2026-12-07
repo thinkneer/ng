@@ -49,6 +49,51 @@
    ]
   },
   {
+   "id": "saturated-liquid",
+   "word": "saturated liquid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SACH-uh-ray-tid LIK-wid",
+   "short": "liquid exactly at its boiling point",
+   "senses": [
+    {
+     "meaning": "Liquid at the saturation temperature for its pressure, about to start boiling. On a chart it lies on the left line of the dome, quality 0; table values carry the subscript f.",
+     "example": "Refrigerant leaving an ideal condenser is saturated liquid.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "vapour-quality",
+    "subcooled-liquid"
+   ]
+  },
+  {
+   "id": "saturation-temperature",
+   "word": "saturation temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sach-uh-RAY-shun TEM-pruh-chur",
+   "short": "boiling point at a given pressure",
+   "senses": [
+    {
+     "meaning": "The temperature at which a pure substance boils or condenses at a given pressure. Raise the pressure and it rises; lower the pressure and it falls.",
+     "example": "At 200 kPa the saturation temperature of R-134a is about −10 °C, so the evaporator runs at that pressure.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "saturated-liquid",
+    "superheat",
+    "subcooling"
+   ]
+  },
+  {
    "id": "savour",
    "word": "savour",
    "kind": "word",
@@ -67,6 +112,28 @@
     "savouring"
    ],
    "tip": "British/Indian spelling 'savour'; American 'savor'."
+  },
+  {
+   "id": "sensible-heat",
+   "word": "sensible heat",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-suh-bul HEET",
+   "short": "heat that changes temperature, not phase",
+   "senses": [
+    {
+     "meaning": "Heat that raises or lowers the temperature of a substance without changing its phase, worked out as Q = mcΔT.",
+     "example": "Warming the vapour leaving an evaporator from −10 °C to −2 °C needs only sensible heat.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "latent-heat",
+    "specific-heat"
+   ]
   },
   {
    "id": "serial",
@@ -185,6 +252,53 @@
    ]
   },
   {
+   "id": "subcooled-liquid",
+   "word": "subcooled liquid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sub-KOOLD LIK-wid",
+   "short": "liquid colder than its boiling point",
+   "senses": [
+    {
+     "meaning": "Liquid below the saturation temperature for its pressure, also called compressed liquid. Its enthalpy is taken as the saturated-liquid value at the same temperature.",
+     "example": "Liquid R-134a at 34 °C in a line at 1017 kPa (saturation 40 °C) is subcooled by 6 K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "subcooling",
+    "saturated-liquid"
+   ]
+  },
+  {
+   "id": "subcooling",
+   "word": "subcooling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sub-KOO-ling",
+   "short": "how far a liquid is below its saturation temperature",
+   "senses": [
+    {
+     "meaning": "The saturation temperature at a liquid's pressure minus its actual temperature, in K. On site it is measured on the liquid line to prove solid liquid reaches the expansion valve.",
+     "example": "Condensing at 40 °C with a liquid line at 34 °C gives 6 K of subcooling.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "superheat"
+   ],
+   "related": [
+    "superheat",
+    "subcooled-liquid"
+   ]
+  },
+  {
    "id": "suffix",
    "word": "suffix",
    "kind": "grammar",
@@ -200,6 +314,52 @@
    ],
    "related": [
     "prefix"
+   ]
+  },
+  {
+   "id": "superheat",
+   "word": "superheat",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOO-per-heet",
+   "short": "how far a vapour is above its saturation temperature",
+   "senses": [
+    {
+     "meaning": "The temperature of a vapour minus the saturation temperature at its pressure, in K. On site it is measured on the suction line to prove no liquid reaches the compressor.",
+     "example": "Suction line at 2 °C with a saturation temperature of −10 °C means 12 K of superheat.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "subcooling"
+   ],
+   "related": [
+    "subcooling",
+    "superheated-vapour"
+   ]
+  },
+  {
+   "id": "superheated-vapour",
+   "word": "superheated vapour",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOO-per-hee-tid VAY-per",
+   "short": "vapour hotter than its boiling point",
+   "senses": [
+    {
+     "meaning": "Vapour at a temperature above the saturation temperature for its pressure. Its properties come from the superheated table, using pressure and temperature.",
+     "example": "The gas leaving a compressor is always superheated vapour.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "superheat"
    ]
   },
   {

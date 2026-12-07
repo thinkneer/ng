@@ -1,0 +1,682 @@
+[
+ {
+  "id": "hv-2-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "How many independent intensive properties fix the state of a simple pure substance in equilibrium?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) Two.** Any two *independent* intensive properties fix the state; every other property then follows."
+ },
+ {
+  "id": "hv-2-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "For a liquid–vapour mixture of a pure substance, which pair of properties does **not** fix the state?",
+  "options": [
+   "Pressure and quality",
+   "Temperature and specific volume",
+   "Pressure and temperature",
+   "Temperature and enthalpy"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) Pressure and temperature.** Inside the dome the saturation temperature is fixed by the pressure, so p and T are not independent."
+ },
+ {
+  "id": "hv-2-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "At the critical point, the latent heat of vaporisation is",
+  "options": [
+   "at its maximum",
+   "equal to $h_g$",
+   "zero",
+   "equal to $T s_g$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) zero.** Saturated liquid and vapour become identical, so $h_{fg} = 0$."
+ },
+ {
+  "id": "hv-2-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The quality (dryness fraction) of dry saturated vapour is",
+  "options": [
+   "0",
+   "0.5",
+   "1",
+   "greater than 1"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 1.** All the mass is vapour; saturated liquid has $x = 0$."
+ },
+ {
+  "id": "hv-2-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The triple point of water is at about",
+  "options": [
+   "0 °C and 101.3 kPa",
+   "0.01 °C and 0.612 kPa",
+   "100 °C and 101.3 kPa",
+   "374 °C and 22.06 MPa"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 0.01 °C and 0.612 kPa**, where ice, water and vapour coexist. (d) is the critical point."
+ },
+ {
+  "id": "hv-2-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "On a p–h chart, throttling through an expansion valve appears as a",
+  "options": [
+   "horizontal line",
+   "vertical line",
+   "line of constant entropy",
+   "line of constant temperature"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) vertical line**, because enthalpy stays constant while pressure falls."
+ },
+ {
+  "id": "hv-2-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "R-134a at 200.6 kPa and 0 °C (saturation temperature at 200.6 kPa is −10 °C) is",
+  "options": [
+   "subcooled liquid",
+   "a wet mixture",
+   "saturated vapour",
+   "superheated vapour"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) superheated vapour**: its temperature is 10 K above the saturation temperature for its pressure."
+ },
+ {
+  "id": "hv-2-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The enthalpy of a subcooled liquid is best approximated by",
+  "options": [
+   "$h_f$ at the saturation temperature of its pressure",
+   "$h_f$ at its own temperature",
+   "$h_g$ at its own temperature",
+   "$h_{fg}$ at its own temperature"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** A liquid barely notices pressure, so $h \\approx h_f(T)$ at the liquid's own temperature."
+ },
+ {
+  "id": "hv-2-q09",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "For a zeotropic blend such as R-407C, superheat at the evaporator outlet is measured from the",
+  "options": [
+   "bubble point",
+   "dew point",
+   "mean of bubble and dew",
+   "critical temperature"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) dew point**, the temperature at which the last liquid boils off. Subcooling is measured from the bubble point."
+ },
+ {
+  "id": "hv-2-q10",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The suction gauge on an R-134a system reads 99 kPa and the atmosphere is 101.3 kPa. The saturation temperature to use is about",
+  "options": [
+   "−26 °C",
+   "−10 °C",
+   "0 °C",
+   "+10 °C"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) −10 °C.** Absolute pressure $= 99 + 101.3 = 200.3$ kPa, the saturation pressure at −10 °C. Looking up 99 kPa directly gives the wrong answer (a)."
+ },
+ {
+  "id": "hv-2-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 1,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Water in a vessel held at 10 kPa absolute boils at about 46 °C.<br>**Reason (R):** The critical temperature of water is about 374 °C.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both statements are true, but the low boiling point comes from the low pressure (saturation curve), not from the critical temperature."
+ },
+ {
+  "id": "hv-2-q12",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** The ideal-gas equation gives the specific volume of saturated R-134a vapour at 40 °C to within 1 %.<br>**Reason (R):** Near the saturation dome the compressibility factor of a vapour is well below 1.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: with $z \\approx 0.80$ the ideal-gas volume is about 25 % too high. R is true."
+ },
+ {
+  "id": "hv-2-q13",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A CO₂ (R-744) system cannot condense its refrigerant in an air-cooled coil on a 35 °C day.<br>**Reason (R):** The critical temperature of CO₂ is about 31 °C.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Above its critical temperature CO₂ cannot exist as a separate liquid, so heat is rejected in a gas cooler; R explains A."
+ },
+ {
+  "id": "hv-2-q14",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** The refrigerant leaving an expansion valve is usually a wet mixture.<br>**Reason (R):** Throttling keeps the temperature of the refrigerant constant.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true (flash gas forms). R is false: throttling keeps the *enthalpy* constant; the temperature falls."
+ },
+ {
+  "id": "hv-2-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Define the critical point and the triple point of a pure substance. Give the approximate values for water.",
+  "model_answer": "*How much to write: four lines · 3 minutes*\n\n- <u>Critical point</u>: the top of the saturation dome, where saturated liquid and saturated vapour become identical and <mark>$h_{fg} = 0$</mark>. Water: about <u>374 °C, 22.06 MPa</u>.\n- <u>Triple point</u>: the one state where <u>solid, liquid and vapour</u> coexist in equilibrium. Water: <u>0.01 °C, 0.612 kPa</u>.\n\n:::tip Your answer must contain\n- the meaning of each point in one line\n- values with units for water\n:::\n\n**Marks are lost for:** mixing up the two sets of values; writing 0 °C instead of 0.01 °C.",
+  "scheme": [
+   {
+    "step": "Critical point defined with water values",
+    "marks": 1
+   },
+   {
+    "step": "Triple point defined with water values",
+    "marks": 1
+   }
+  ],
+  "hint": "One is the top of the dome; the other is where three phases meet."
+ },
+ {
+  "id": "hv-2-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "R-134a at 0 °C has $v = 0.030$ m³/kg. Using $v_f = 0.000772$, $v_g = 0.06931$ m³/kg, $h_f = 200.0$, $h_{fg} = 198.6$ kJ/kg, find its quality and enthalpy.",
+  "model_answer": "*How much to write: five lines · 3 minutes*\n\n**Given:** $v = 0.030$ m³/kg, between $v_f$ and $v_g$, so the state is wet.<br>**To find:** $x$, $h$\n\n**Formula:** $x = \\dfrac{v - v_f}{v_g - v_f}$, $h = h_f + x\\,h_{fg}$\n\n**Solution:**\n\n$$x = \\frac{0.030 - 0.000772}{0.06931 - 0.000772} = 0.426$$\n\n$$\\begin{aligned}h &= 200.0 + 0.426 \\times 198.6 \\\\ &= 284.7\\ \\text{kJ/kg}\\end{aligned}$$\n\n$$\\boxed{x \\approx 0.43,\\ h \\approx 285\\ \\text{kJ/kg}}$$\n\n:::tip Your answer must contain\n- the check that $v_f < v < v_g$ (so the state is <u>wet</u>)\n- <mark>$x = (v - v_f)/v_{fg}$</mark>, then $h = h_f + x\\,h_{fg}$\n:::\n\n**Marks are lost for:** using $x = v/v_g$, which ignores $v_f$ (small here, but wrong in method).",
+  "scheme": [
+   {
+    "step": "x = 0.426",
+    "marks": 1
+   },
+   {
+    "step": "h ≈ 284.7 kJ/kg",
+    "marks": 1
+   }
+  ],
+  "hint": "Find x from the volume first, then use floor plus x of the gap."
+ },
+ {
+  "id": "hv-2-q17",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On an R-134a system the suction gauge reads 191.5 kPa and the suction line is at 7 °C; the liquid-line gauge reads 668.9 kPa and the liquid line is at 25 °C. Atmosphere 101.3 kPa. Saturation pressures: 292.8 kPa at 0 °C, 770.2 kPa at 30 °C. Find the superheat and subcooling.",
+  "model_answer": "*How much to write: four lines · 3 minutes*\n\n**Suction:** $191.5 + 101.3 = 292.8$ kPa absolute, so $t_\\text{sat} = 0$ °C.<br>Superheat $= 7 - 0 =$ <mark>7 K</mark>\n\n**Liquid line:** $668.9 + 101.3 = 770.2$ kPa absolute, so $t_\\text{sat} = 30$ °C.<br>Subcooling $= 30 - 25 =$ <mark>5 K</mark>\n\n:::tip Your answer must contain\n- gauge + atmosphere = <u>absolute</u> before the table\n- SH = line temperature − $t_\\text{sat}$; SC = $t_\\text{sat}$ − line temperature\n:::\n\n**Marks are lost for:** looking up the gauge readings directly; giving a negative subcooling.",
+  "scheme": [
+   {
+    "step": "Superheat 7 K (with absolute pressure)",
+    "marks": 1
+   },
+   {
+    "step": "Subcooling 5 K (with absolute pressure)",
+    "marks": 1
+   }
+  ],
+  "hint": "Add the atmosphere to each gauge reading, then compare line temperatures with saturation."
+ },
+ {
+  "id": "hv-2-q18",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Give two reasons why the p–h chart is preferred to the T–s chart for analysing a vapour compression refrigeration cycle.",
+  "model_answer": "*How much to write: two points, two lines each · 3 minutes*\n\n1. Three of the four processes are simple lines: evaporation and condensation are <u>horizontal</u> (constant pressure) and throttling is <u>vertical</u> (constant enthalpy).\n2. <mark>Heat and work per kg are horizontal lengths $\\Delta h$</mark>, which the steady-flow energy equation turns straight into kW; on T–s they are areas.\n\n:::tip Your answer must contain\n- constant p = horizontal, constant h = vertical\n- quantities read as <u>enthalpy differences</u>\n:::\n\n**Marks are lost for:** saying that compression is vertical on p–h (it follows a steep isentrope).",
+  "scheme": [
+   {
+    "step": "Processes are straight horizontal/vertical lines",
+    "marks": 1
+   },
+   {
+    "step": "Heat and work read as Δh",
+    "marks": 1
+   }
+  ],
+  "hint": "Think about which properties stay constant in each of the four processes."
+ },
+ {
+  "id": "hv-2-q19",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "40 kg of ice at −8 °C is used to cool food in an insulated box. After 10 hours it has all melted and the water is at 6 °C. Find the average rate of cooling in kW and in TR. Take $c_\\text{ice} = 2.1$ kJ/kg K, latent heat of fusion 335 kJ/kg, $c_\\text{water} = 4.19$ kJ/kg K.",
+  "model_answer": "*How much to write: 8–10 lines · 6 minutes*\n\n**Given:** $m = 40$ kg; ice −8 °C → water 6 °C in 10 h<br>**To find:** average cooling rate, kW and TR\n\n**Formula:** $Q = m\\left[c_\\text{ice}\\Delta t_1 + h_{sf} + c_w\\Delta t_2\\right]$\n\n**Solution:**\n\n$$\\begin{aligned}Q &= 40\\,[2.1(8) + 335 + 4.19(6)] \\\\ &= 40\\,[16.8 + 335 + 25.14] \\\\ &= 15\\,078\\ \\text{kJ}\\end{aligned}$$\n\n$$\\dot Q = \\frac{15\\,078}{10 \\times 3600} = 0.419\\ \\text{kW}$$\n\n$$\\boxed{\\dot Q \\approx 0.42\\ \\text{kW} \\approx 0.12\\ \\text{TR}}$$\n\nNote: <mark>the latent part (335 kJ/kg) is about 89 % of the total</mark>.\n\n:::tip Your answer must contain\n- three terms: <u>sensible (ice)</u>, <u>latent</u>, <u>sensible (water)</u>\n- division by time in seconds, then by 3.517\n:::\n\n**Marks are lost for:** leaving out the warming of the ice; dividing by hours and calling it kW.",
+  "scheme": [
+   {
+    "step": "Three-part heat Q ≈ 15 078 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Rate 0.419 kW",
+    "marks": 1
+   },
+   {
+    "step": "≈ 0.12 TR",
+    "marks": 1
+   }
+  ],
+  "hint": "Warm the ice to 0 °C, melt it, then warm the water; divide by the time in seconds."
+ },
+ {
+  "id": "hv-2-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "From the R-134a table, at −10 °C: $p = 200.6$ kPa, $h_g = 392.7$ kJ/kg; at 0 °C: $p = 292.8$ kPa, $h_g = 398.6$ kJ/kg. (a) Interpolate both at −5 °C. (b) The true values are 243.3 kPa and 395.7 kJ/kg. Explain why one estimate is much better than the other.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a)** Halfway between the rows:\n\n$$\\begin{aligned}h_g &= 392.7 + 0.5(398.6 - 392.7) \\\\ &= 395.65\\ \\text{kJ/kg}\\end{aligned}$$\n\n$$\\begin{aligned}p &= 200.6 + 0.5(292.8 - 200.6) \\\\ &= 246.7\\ \\text{kPa}\\end{aligned}$$\n\n**(b)** $h_g$ is almost exact, but $p$ is 3.4 kPa (about 1.4 %) too high. <mark>Saturation pressure rises roughly exponentially with temperature</mark> (straight in $\\ln p$ against $1/T$), so a straight line between two points lies <u>above the curve</u>; $h_g$ varies almost linearly.\n\n:::tip Your answer must contain\n- both interpolated values\n- the reason: pressure is <u>curved</u>, enthalpy nearly <u>linear</u>\n:::\n\n**Marks are lost for:** saying the table is wrong; not stating which way the error goes.",
+  "scheme": [
+   {
+    "step": "h_g = 395.65 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "p = 246.7 kPa",
+    "marks": 1
+   },
+   {
+    "step": "Reason: p curves (exponential), h nearly linear",
+    "marks": 1
+   }
+  ],
+  "hint": "Interpolation assumes a straight line. Which property is curved?"
+ },
+ {
+  "id": "hv-2-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 1,
+  "label": "Textbook-style",
+  "stem": "For R-134a the saturation pressure is 414.6 kPa at 10 °C and 770.2 kPa at 30 °C. At 20 °C, $v_f = 0.000816$ and $v_g = 0.0360$ m³/kg. Use the Clapeyron equation to estimate $h_{fg}$ at 20 °C, and compare with the table value 182.3 kJ/kg.",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** two saturation points 20 K apart; $v_f$, $v_g$ at 20 °C<br>**To find:** $h_{fg}$ at 20 °C\n\n**Formula:** $h_{fg} = T\\,v_{fg}\\left(\\dfrac{dp}{dT}\\right)_\\text{sat}$\n\n**Solution:**\n\n$$\\frac{dp}{dT} \\approx \\frac{770.2 - 414.6}{20} = 17.78\\ \\text{kPa/K}$$\n\n$$\\begin{aligned}v_{fg} &= 0.0360 - 0.000816 \\\\ &= 0.03518\\ \\text{m}^3/\\text{kg}\\end{aligned}$$\n\n$$\\begin{aligned}h_{fg} &= 293.15 \\times 0.03518 \\times 17.78 \\\\ &= 183.4\\ \\text{kJ/kg}\\end{aligned}$$\n\n$$\\boxed{h_{fg} \\approx 183\\ \\text{kJ/kg}}$$ within about <mark>0.6 % of the table value</mark>.\n\n:::tip Your answer must contain\n- slope from the two rows (central difference)\n- <u>T in kelvin</u>; kPa × m³/kg gives kJ/kg\n:::\n\n**Marks are lost for:** using 20 instead of 293.15 K; using $v_g$ alone without subtracting $v_f$ (small error but wrong method).",
+  "scheme": [
+   {
+    "step": "dp/dT = 17.78 kPa/K",
+    "marks": 1
+   },
+   {
+    "step": "v_fg = 0.03518 m³/kg, T = 293.15 K",
+    "marks": 1
+   },
+   {
+    "step": "h_fg ≈ 183.4 kJ/kg with comparison",
+    "marks": 1
+   }
+  ],
+  "hint": "Estimate the slope from the two rows, then use T in kelvin."
+ },
+ {
+  "id": "hv-2-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Saturated liquid R-134a at 30 °C ($h = 241.7$ kJ/kg) is throttled to −20 °C, where $h_f = 173.6$ and $h_g = 386.6$ kJ/kg. Find (a) the quality after throttling and (b) the cooling per kg if the refrigerant leaves the evaporator as saturated vapour. (c) What fraction of the latent heat is lost to flash gas?",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** $h_3 = 241.7$; at −20 °C $h_f = 173.6$, $h_g = 386.6$ kJ/kg<br>**To find:** $x_4$, cooling per kg, fraction lost\n\n**Solution:** valve: <mark>$h_4 = h_3 = 241.7$ kJ/kg</mark>; $h_{fg} = 386.6 - 173.6 = 213.0$\n\n$$x_4 = \\frac{241.7 - 173.6}{213.0} = 0.320$$\n\n$$\\begin{aligned}q &= h_g - h_4 \\\\ &= 386.6 - 241.7 \\\\ &= 144.9\\ \\text{kJ/kg}\\end{aligned}$$\n\nThe latent heat available is 213.0 kJ/kg, so the fraction lost is $68.1/213.0 = x_4 =$ about 32 %.\n\n$$\\boxed{x_4 \\approx 0.32}$$\n\n$$\\boxed{q \\approx 145\\ \\text{kJ/kg};\\ 32\\ \\%\\ \\text{lost}}$$\n\n:::tip Your answer must contain\n- <u>$h_4 = h_3$</u> across the valve\n- $x = (h - h_f)/h_{fg}$; $q = h_g - h_4$\n:::\n\n**Marks are lost for:** taking $T_4 = T_3$; using $h_{fg}$ as the cooling effect.",
+  "scheme": [
+   {
+    "step": "x₄ = 0.320 using h₄ = h₃",
+    "marks": 1
+   },
+   {
+    "step": "q = 144.9 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "≈ 32 % of latent heat lost",
+    "marks": 1
+   }
+  ],
+  "hint": "Enthalpy is unchanged across the valve; the flash gas is the quality x."
+ },
+ {
+  "id": "hv-2-q23",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "(a) Show that the specific volume of a wet mixture is $v = v_f + x\\,v_{fg}$. (b) A rigid 0.08 m³ tank holds 2 kg of R-134a at 10 °C ($v_f = 0.000793$, $v_g = 0.0494$ m³/kg, $h_f = 213.6$, $h_{fg} = 190.7$ kJ/kg). Find the quality, the masses of liquid and vapour, and the total enthalpy.",
+  "model_answer": "*How much to write: 15 lines · 10 minutes*\n\n**(a)** Volume is shared between the phases:\n\n$$V = m_f v_f + m_g v_g$$\n\nDivide by $m$ with <u>$m_g/m = x$</u> and $m_f/m = 1 - x$:\n\n$$\\begin{aligned}v &= (1 - x)v_f + x\\,v_g \\\\ &= v_f + x\\,(v_g - v_f) \\\\ &= v_f + x\\,v_{fg}\\end{aligned}$$\n\n**(b) Given:** $V = 0.08$ m³, $m = 2$ kg, 10 °C<br>**To find:** $x$, $m_f$, $m_g$, $H$\n\n$v = 0.08/2 = 0.040$ m³/kg; since $v_f < v < v_g$ the tank holds a wet mixture.\n\n$$x = \\frac{0.040 - 0.000793}{0.0494 - 0.000793} = 0.807$$\n\n$m_g = 0.807 \\times 2 = 1.61$ kg; $m_f = 0.39$ kg\n\n$$\\begin{aligned}h &= 213.6 + 0.807 \\times 190.7 \\\\ &= 367.4\\ \\text{kJ/kg}\\end{aligned}$$\n\n$$H = 2 \\times 367.4 = 734.8\\ \\text{kJ}$$\n\n$$\\boxed{x \\approx 0.81,\\ m_g \\approx 1.61\\ \\text{kg}}$$\n\n$$\\boxed{H \\approx 735\\ \\text{kJ}}$$\n\n:::tip Your answer must contain\n- the volume split and division by mass\n- <mark>the check $v_f < v < v_g$ before using x</mark>\n- both masses and the total (not specific) enthalpy\n:::\n\n**Marks are lost for:** reporting h instead of H when total enthalpy is asked; skipping the wet-state check.",
+  "scheme": [
+   {
+    "step": "Derivation: V split, divide by m, v = v_f + x v_fg",
+    "marks": 2
+   },
+   {
+    "step": "v = 0.040, x = 0.807 with wet check",
+    "marks": 1
+   },
+   {
+    "step": "m_g = 1.61 kg, m_f = 0.39 kg",
+    "marks": 1
+   },
+   {
+    "step": "h = 367.4 kJ/kg, H ≈ 735 kJ",
+    "marks": 1
+   }
+  ],
+  "hint": "Find v = V/m first and check it lies between v_f and v_g."
+ },
+ {
+  "id": "hv-2-q24",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Saturated R-134a vapour at 0 °C ($h_1 = 398.6$ kJ/kg, $s_1 = 1.7271$ kJ/kg K) is compressed isentropically to 1.0 MPa ($t_\\text{sat} = 39.4$ °C). Superheated table at 1.0 MPa: 40 °C: $h = 419.86$, $s = 1.7135$; 50 °C: $h = 430.88$, $s = 1.7482$. Find (a) the outlet temperature and enthalpy, (b) the work per kg and the outlet superheat, (c) the cooling per kg and the ratio cooling/work if the liquid leaves the condenser saturated at 40 °C ($h = 256.4$ kJ/kg). Sketch the cycle on a p–h chart.",
+  "model_answer": "*How much to write: 15–18 lines with a sketch · 12 minutes*\n\n**Given:** $s_2 = s_1 = 1.7271$ at 1.0 MPa; table rows at 40 and 50 °C<br>**To find:** $t_2$, $h_2$, $w$, SH, $q$, $q/w$\n\n**Formula:** interpolate on s: $\\dfrac{s_2 - s_a}{s_b - s_a} = f$, then $t_2 = t_a + f\\,\\Delta t$, $h_2 = h_a + f\\,\\Delta h$\n\n**Solution:**\n\n$$f = \\frac{1.7271 - 1.7135}{1.7482 - 1.7135} = 0.392$$\n\n$$t_2 = 40 + 0.392 \\times 10 = 43.9\\ ^\\circ\\text{C}$$\n\n$$\\begin{aligned}h_2 &= 419.86 + 0.392 \\times 11.02 \\\\ &= 424.2\\ \\text{kJ/kg}\\end{aligned}$$\n\n$w = h_2 - h_1 = 424.2 - 398.6 = 25.6$ kJ/kg; SH $= 43.9 - 39.4 = 4.5$ K\n\n$q = h_1 - h_4 = 398.6 - 256.4 = 142.2$ kJ/kg (valve: $h_4 = h_3$)\n\n$$\\boxed{t_2 \\approx 43.9\\ ^\\circ\\text{C},\\ h_2 \\approx 424.2\\ \\text{kJ/kg}}$$\n\n$$\\boxed{w \\approx 25.6\\ \\text{kJ/kg},\\ q/w \\approx 5.6}$$\n\n<mark>The ratio $q/w \\approx 5.6$ is the cycle's coefficient of performance</mark> (Ch 3 and Ch 8).\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"p-h chart sketch with dome and the four-point refrigeration cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M30,10 V180 H290\"/><path d=\"M80,180 C90,120 120,60 160,35 C200,55 225,120 235,180\" class=\"u\" stroke-width=\"2\"/><path d=\"M124,140 H226 L265,70 H124 Z\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"12\" y=\"20\">p</text><text x=\"280\" y=\"196\">h</text><text x=\"230\" y=\"158\">1</text><text x=\"269\" y=\"66\">2</text><text x=\"110\" y=\"64\">3</text><text x=\"112\" y=\"158\">4</text><text x=\"130\" y=\"134\" font-size=\"10\">evaporator</text><text x=\"140\" y=\"64\" font-size=\"10\">condenser</text></g></svg>\n<figcaption>1→2 along an isentrope; 2→3 condense; 3→4 vertical (valve); 4→1 evaporate.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- <u>interpolation on entropy</u>, not on temperature\n- $w = h_2 - h_1$, $q = h_1 - h_4$ with $h_4 = h_3$\n- a labelled p–h sketch\n:::\n\n**Marks are lost for:** interpolating on temperature instead of entropy; drawing the valve as a slanted line.",
+  "scheme": [
+   {
+    "step": "Interpolation factor 0.392 on s",
+    "marks": 1
+   },
+   {
+    "step": "t₂ ≈ 43.9 °C, h₂ ≈ 424.2 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "w = 25.6 kJ/kg, SH = 4.5 K",
+    "marks": 1
+   },
+   {
+    "step": "q = 142.2 kJ/kg, q/w ≈ 5.6",
+    "marks": 1
+   },
+   {
+    "step": "Labelled p–h sketch",
+    "marks": 1
+   }
+  ],
+  "hint": "Keep s constant: find where s = 1.7271 falls between the two superheated rows."
+ },
+ {
+  "id": "hv-2-q25",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Sketch a p–h chart for a refrigerant showing the saturated liquid and vapour lines, the critical point and the three regions. Draw one isotherm and one isentrope and explain the shape of each line. State why throttling and evaporation are easy to draw on it.",
+  "model_answer": "*How much to write: a half-page sketch and 8 lines · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"p-h chart sketch with regions, isotherm and isentrope\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"10\"><path d=\"M35,10 V200 H310\"/><path d=\"M85,200 C95,140 125,70 165,42 C205,62 230,130 242,200\" class=\"u\" stroke-width=\"2\"/><path d=\"M118,22 L112,120 H228 C245,145 262,175 280,200\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M238,185 L270,40\" stroke-dasharray=\"6 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"16\" y=\"20\" font-size=\"11\">p</text><text x=\"300\" y=\"215\" font-size=\"11\">h</text><text x=\"40\" y=\"70\">subcooled</text><text x=\"150\" y=\"185\">wet</text><text x=\"266\" y=\"100\" font-size=\"9\">superheated</text><text x=\"125\" y=\"112\">isotherm</text><text x=\"212\" y=\"52\">isentrope</text></g></svg>\n<figcaption>Dome (unit colour), isotherm (yellow), isentrope (dashed).</figcaption>\n</figure>\n\n- <u>Saturated liquid line</u> (x = 0) on the left and <u>saturated vapour line</u> (x = 1) on the right meet at the <u>critical point</u>.\n- Regions: subcooled liquid (left), wet mixture (inside), superheated vapour (right).\n- **Isotherm:** nearly vertical in the liquid (h depends almost only on T), <mark>horizontal inside the dome because T is fixed by p while boiling</mark>, and falling steeply in the vapour.\n- **Isentrope:** a steep line climbing to the right in the vapour region: the path of ideal compression.\n- Evaporation is at constant p, so a <u>horizontal</u> line; throttling is at constant h, so a <u>vertical</u> line.\n\n:::tip Your answer must contain\n- dome, critical point and three labelled regions\n- isotherm shape in all three regions\n- isentrope; horizontal and vertical lines explained\n:::\n\n**Marks are lost for:** a straight horizontal isotherm through the vapour region; an unlabelled sketch.",
+  "scheme": [
+   {
+    "step": "Dome, critical point, three regions labelled",
+    "marks": 2
+   },
+   {
+    "step": "Isotherm shape explained in all regions",
+    "marks": 1
+   },
+   {
+    "step": "Isentrope drawn and explained",
+    "marks": 1
+   },
+   {
+    "step": "Evaporation horizontal, throttling vertical",
+    "marks": 1
+   }
+  ],
+  "hint": "Pressure is the vertical axis (log scale) and enthalpy the horizontal one."
+ },
+ {
+  "id": "hv-2-q26",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A technician services an R-407C system (a zeotropic blend). At the suction pressure the pressure–temperature card shows a bubble point of −4 °C and a dew point of 2 °C; the suction line is at 8 °C. At the liquid-line pressure it shows a bubble point of 39 °C and a dew point of 44 °C; the liquid line is at 34 °C.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What is the temperature glide in the evaporator?",
+    "marks": 1,
+    "model_answer": "Glide $= 2 - (-4) = 6$ K.",
+    "scheme": [
+     {
+      "step": "6 K",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the correct superheat, and the value the technician would get by mistake from the bubble point.",
+    "marks": 1,
+    "model_answer": "Correct: $8 - 2 = 6$ K from the dew point; mistaken: $8 - (-4) = 12$ K.",
+    "scheme": [
+     {
+      "step": "6 K correct, 12 K mistaken",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the subcooling.",
+    "marks": 1,
+    "model_answer": "From the bubble point: $39 - 34 = 5$ K.",
+    "scheme": [
+     {
+      "step": "5 K from the bubble point",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "The system is short of charge. How should the technician add R-407C, and why?",
+    "marks": 1,
+    "model_answer": "As liquid from the cylinder, metered slowly into the suction side; vapour from the cylinder would be rich in the volatile component and shift the blend.",
+    "scheme": [
+     {
+      "step": "Charge as liquid, with reason",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** Glide $=$ dew − bubble $= 2 - (-4) =$ <mark>6 K</mark>.\n\n**(ii)** Superheat is measured from the <u>dew point</u>: $8 - 2 = 6$ K. Using the bubble point gives $8 - (-4) = 12$ K, which would wrongly suggest a starved evaporator.\n\n**(iii)** Subcooling is measured from the <u>bubble point</u>: $39 - 34 = 5$ K.\n\n**(iv)** Charge <u>as liquid</u>: the vapour in the cylinder is richer in the more volatile component, so vapour charging changes the blend's composition.\n\n:::tip Your answer must contain\n- glide = dew − bubble\n- dew for superheat, bubble for subcooling\n- liquid charging with the reason\n:::\n\n**Marks are lost for:** measuring both from the same point; saying 'charge as vapour to protect the compressor' without metering liquid.",
+  "hint": "Dry side uses the dew point; liquid side uses the bubble point."
+ },
+ {
+  "id": "hv-2-q27",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A supermarket is replacing an R-404A rack with a CO₂ (R-744) system. The design outdoor temperature is 38 °C. The critical point of CO₂ is about 31 °C and 7.38 MPa; for R-134a it is about 101 °C and 4.06 MPa.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Can CO₂ condense in an air-cooled coil on the design day? Explain.",
+    "marks": 1,
+    "model_answer": "No: the air is above 31 °C, so the CO₂ must be cooled above its critical temperature, where no condensation happens.",
+    "scheme": [
+     {
+      "step": "No, with critical-temperature reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What is the high-side heat exchanger called, and what happens to the CO₂ in it?",
+    "marks": 1,
+    "model_answer": "A gas cooler: the supercritical CO₂ cools steadily without a phase change (no constant-temperature condensing).",
+    "scheme": [
+     {
+      "step": "Gas cooler; cooling without phase change",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Why must the high-side pipework and gauges be rated much higher than for R-134a?",
+    "marks": 1,
+    "model_answer": "The high side runs above the critical pressure of CO₂, over 7.4 MPa (often 9–12 MPa), against about 1 MPa for R-134a condensing at 40 °C.",
+    "scheme": [
+     {
+      "step": "Pressure above 7.4 MPa vs about 1 MPa",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Why does R-134a have no such problem at 38 °C?",
+    "marks": 1,
+    "model_answer": "Its critical temperature (101 °C) is far above any condensing temperature used, so it always condenses with a latent-heat plateau.",
+    "scheme": [
+     {
+      "step": "Critical temperature well above condensing",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** No. Air at 38 °C cannot cool CO₂ below its <u>critical temperature</u> of 31 °C, and <mark>above the critical point there is no condensation</mark>.\n\n**(ii)** A <u>gas cooler</u>: the CO₂ stays a dense supercritical fluid and its temperature falls steadily, with no latent plateau.\n\n**(iii)** The high side runs above 7.38 MPa (typically 9–12 MPa), roughly ten times an R-134a condenser at about 1 MPa.\n\n**(iv)** R-134a's critical temperature, 101 °C, is far above a 40–50 °C condensing temperature, so it condenses normally.\n\n:::tip Your answer must contain\n- the critical temperature as the reason\n- the term gas cooler\n- a pressure comparison\n:::\n\n**Marks are lost for:** saying CO₂ cannot be used in hot climates at all (transcritical systems work; they need high pressure).",
+  "hint": "Compare the outdoor temperature with each fluid's critical temperature."
+ },
+ {
+  "id": "hv-2-q28",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*An R-134a cold-room unit evaporates at −10 °C ($h_f = 186.7$, $h_{fg} = 206.0$, $h_g = 392.7$ kJ/kg) and condenses at 40 °C. The liquid currently leaves the condenser saturated ($h = 256.4$ kJ/kg). The contractor proposes adding a subcooler so the liquid reaches the valve at 30 °C ($h \\approx 241.7$ kJ/kg).*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the quality entering the evaporator, now and with the subcooler.",
+    "marks": 2,
+    "model_answer": "Now: $x = (256.4 - 186.7)/206.0 = 0.338$. With subcooler: $x = (241.7 - 186.7)/206.0 = 0.267$.",
+    "scheme": [
+     {
+      "step": "x = 0.338 now",
+      "marks": 1
+     },
+     {
+      "step": "x = 0.267 with subcooler",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the cooling per kg in each case (vapour leaves saturated) and the percentage gain.",
+    "marks": 2,
+    "model_answer": "Now: $392.7 - 256.4 = 136.3$ kJ/kg. With subcooler: $392.7 - 241.7 = 151.0$ kJ/kg. Gain $= 14.7/136.3 \\approx 10.8$ %.",
+    "scheme": [
+     {
+      "step": "136.3 and 151.0 kJ/kg",
+      "marks": 1
+     },
+     {
+      "step": "Gain ≈ 10.8 %",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: six lines · 7 minutes*\n\n**(i)** Across the valve <u>$h_4 = h_3$</u>:\n\n$$x_\\text{now} = \\frac{256.4 - 186.7}{206.0} = 0.338$$\n\n$$x_\\text{sub} = \\frac{241.7 - 186.7}{206.0} = 0.267$$\n\n**(ii)** $q = h_g - h_4$:\n\n$q_\\text{now} = 392.7 - 256.4 = 136.3$ kJ/kg; $q_\\text{sub} = 392.7 - 241.7 = 151.0$ kJ/kg\n\n$$\\boxed{\\text{gain} = \\frac{14.7}{136.3} \\approx 10.8\\ \\%}$$\n\n<mark>Subcooling cuts flash gas, so each kilogram pumped does more cooling.</mark>\n\n:::tip Your answer must contain\n- $h_4 = h_3$ and $x = (h - h_f)/h_{fg}$ for both cases\n- both cooling effects and the percentage\n:::\n\n**Marks are lost for:** using the saturation enthalpy at 40 °C for the subcooled liquid; finding the gain as a difference of qualities.",
+  "hint": "Less flash gas means more liquid left to boil in the evaporator."
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "v",
+ "entries": [
+  {
+   "id": "vapour-quality",
+   "word": "vapour quality (dryness fraction)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAY-per KWOL-i-tee",
+   "short": "mass share of vapour in a wet mixture, x",
+   "senses": [
+    {
+     "meaning": "The fraction of the mass of a liquid–vapour mixture that is vapour, written x. It is 0 for saturated liquid and 1 for saturated vapour, and any property is y_f + x·y_fg.",
+     "example": "After the expansion valve the refrigerant has a quality of about 0.3: a third is already vapour.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "dryness fraction",
+    "quality"
+   ],
+   "related": [
+    "saturated-liquid",
+    "latent-heat"
+   ]
+  }
+ ]
+}

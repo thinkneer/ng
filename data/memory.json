@@ -3154,5 +3154,65 @@
    ],
    "card": true
   }
+ ],
+ "hvac-mastery/ch-02": [
+  {
+   "id": "ch02-floor-gap",
+   "title": "Property of a wet mixture",
+   "trick": "\"**Floor plus x of the gap**\"",
+   "meaning": [
+    "Start at the **f**loor ($h_f$) and climb a fraction **x** of the gap ($h_{fg}$) to the vapour end.",
+    "The same line works for v, u, h and s: $y = y_f + x\\,y_{fg}$."
+   ],
+   "prompt": "How do you get the enthalpy of a wet mixture from table values?"
+  },
+  {
+   "id": "ch02-super-above-sub-below",
+   "title": "Superheat or subcooling?",
+   "trick": "\"**SUPER is above, SUB is below**\"",
+   "meaning": [
+    "**Superheat**: the vapour is above its boiling point (suction line, after the evaporator).",
+    "**Subcooling**: the liquid is below its boiling point (liquid line, after the condenser)."
+   ],
+   "prompt": "Which one is measured on the liquid line, superheat or subcooling?"
+  },
+  {
+   "id": "ch02-ph-lines",
+   "title": "How the lines run on a p–h chart",
+   "trick": "\"**Pressure lies flat, enthalpy stands up, entropy climbs steep**\"",
+   "meaning": [
+    "Constant **p**: horizontal lines. Constant **h**: vertical lines (the valve).",
+    "Constant **s**: steep lines up to the right (the compressor). Isotherms: flat only inside the dome."
+   ],
+   "prompt": "On a p–h chart, which way do lines of constant enthalpy run?"
+  },
+  {
+   "id": "ch02-dew-bubble",
+   "title": "Dew or bubble for a blend?",
+   "trick": "\"**Dry Dew, Bottom Bubble**\"",
+   "meaning": [
+    "Superheat (dry, vapour side): measure from the **dew** point.",
+    "Subcooling (liquid side): measure from the **bubble** point."
+   ],
+   "prompt": "For a zeotropic blend, which saturation temperature do you use for superheat?"
+  },
+  {
+   "id": "super-above-sub-below",
+   "title": "SUPER is above, SUB is below",
+   "trick": "SUPER is above, SUB is below",
+   "meaning": [
+    "Superheat: vapour above its boiling point (suction line). Subcooling: liquid below its boiling point (liquid line)."
+   ],
+   "card": true
+  },
+  {
+   "id": "floor-gap",
+   "title": "Floor plus x of the gap",
+   "trick": "Floor plus x of the gap",
+   "meaning": [
+    "Start at the floor ($h_f$) and climb a fraction x of the gap ($h_{fg}$). Works for v, u, h and s inside the dome."
+   ],
+   "card": true
+  }
  ]
 }
