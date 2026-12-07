@@ -19,7 +19,7 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 
 ## Conventions used in this subject
 - Every text gets all six files. Read notes 2 000–3 200 words: opening + `:::tip You need from earlier`, a plot/stanza `ng-steps`, one `##` per part of the text, characters (prose) or devices (poem), themes, a **Language corner** (the unit's vocabulary and grammar), a **Writing skill from this unit** section (the unit's writing task as a format), and **Before you write answers**. A quick check (`ng-fill` / `ng-explain`) before each *In one breath*; at least two `ng-mnemonic`.
-- **Dictionary links** (§4e): 20–25 `[[word]]` links per text (hard words, literary terms, grammar terms, idioms). Every new word gets an entry in `data/dictionary/<letter>.json`; reuse existing entries (Unit 1 added 46).
+- **Dictionary links** (§4e): 20–25 `[[word]]` links per text (hard words, literary terms, grammar terms, idioms). Every new word gets an entry in `data/dictionary/<letter>.json`; reuse existing entries (Unit 1 added 46; prose-02 added 23).
 - **Great lines:** 1–3 per text as dictionary `quote` entries (CLAUDE.md §4e), linked where they occur in the notes. Kaveri texts still in copyright (Sudha Murty, Temsula Ao, Asha Nehemiah, Mitra Phukan, the article and interview, the modern poems, translations): key phrases of at most 8 words. Out of copyright (e.g. Charles Swain's *Words*, 19th century): a full line is fine (`full_line: true`).
 - Questions: ids `eng9-p<NN>-qNN` (prose) and `eng9-po<NN>-qNN` (poem); label `NCERT-based`. **25 per text**: 10 MCQ (facts → vocabulary → inference), 3 extract-based `case` of 5 × 1 mark (the extract is **described in our words**, never quoted), 4 `vsa2` (30–40 words), 5 `sa3` (40–60 words), 3 `la5` (100–120 words; one creative: diary / letter / paragraph). Answer-script style with the length line, `:::tip Your answer must contain`, **Marks are lost for**.
 - Quote at most a few words of a text at a time (refrains, key phrases); never a full line of a poem or a sentence of prose.
@@ -31,16 +31,14 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **Dictionary (7 Dec 2026):** schema, build-index checks, `data/dictionary-index.json`, tap-to-define in notes and the Dictionary pages (`#/dictionary`). See CLAUDE.md §4e.
 - **prose-01 How I Taught My Grandmother to Read:** all six files. 9 sections; plot steps, story-within-story and role-reversal figures, 3 fills, 3 explains, 3 mnemonics (Avva DIGs in, LAMP themes, HAD = happened ahead), letter-to-the-editor format. 9 cards. 25 questions. 22 dictionary words.
 - **poem-01 Bharat Our Land:** all six files. Stanza steps, stanza-1 pattern figure, devices fill, 4 fills, 2 explains, 2 mnemonics (PRAISE, He Gave Us Sunshine), suffixes, descriptive paragraph. 7 cards. 25 questions. 24 dictionary words.
+- **prose-02 The Pot Maker (Temsula Ao):** all six files. 12 sections (Part I, the craft process, the council, a year of failure, Onula, the last day, the ending, characters, themes, language corner, reflective writing, before you write); plot and pot-making steps, two-rows figure, 3 compares (pot vs weave, characters, noun vs relative clause), 6 fills, 4 explains, 4 mnemonics (Did Sentila Pound? She Did, Finally!; WOMan; POTS themes; A Dog Pats Nine Idle Ducks for determiners). 9 cards. 25 questions. 25 dictionary words linked (23 new entries, 2 reused: narrator, rhetorical question) + 2 great lines (A new pot maker was born; it simply came to me). Reading taken: the open ending is taught as open (Arenla may have left Sentila alone on purpose; the text never says).
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
 ## Corrections
 - none yet
 
-## Claimed
-- prose-02 · 2026-12-07 19:12 UTC
-
 ## What's next (in this order)
-1. prose-02 The Pot Maker · poem-02 Gifts of Grace: Honouring Our Vocations
+1. poem-02 Gifts of Grace: Honouring Our Vocations
 2. prose-03 Winds of Change · poem-03 Canvas of Soil
 3. prose-04 Vitamin-M · poem-04 I Cannot Remember My Mother
 4. prose-05 The World of Limitless Possibilities · poem-05 Nine Gold Medals

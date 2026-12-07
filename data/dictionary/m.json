@@ -3,6 +3,33 @@
  "letter": "m",
  "entries": [
   {
+   "id": "malleable",
+   "word": "malleable",
+   "kind": "word",
+   "pos": "adjective",
+   "say": "MAL-ee-uh-bul",
+   "short": "soft enough to be shaped without breaking",
+   "senses": [
+    {
+     "meaning": "Soft enough to be pressed or moulded into a new shape without breaking or cracking.",
+     "example": "Warm wax is malleable, so you can press it into any shape."
+    },
+    {
+     "meaning": "Of a metal: able to be beaten into thin sheets without breaking. Most metals are malleable; non-metals are not.",
+     "example": "Gold is so malleable that it can be beaten into foil thinner than paper.",
+     "subject": "science",
+     "classes": [
+      "9",
+      "10"
+     ]
+    }
+   ],
+   "opposites": [
+    "brittle",
+    "rigid"
+   ]
+  },
+  {
    "id": "metaphor",
    "word": "metaphor",
    "kind": "literary",
@@ -50,6 +77,50 @@
    ]
   },
   {
+   "id": "momentous",
+   "word": "momentous",
+   "kind": "word",
+   "pos": "adjective",
+   "say": "moh-MEN-tus",
+   "short": "very important, with great effects",
+   "senses": [
+    {
+     "meaning": "Very important, especially because it will change what happens next.",
+     "example": "Landing on the Moon was a momentous event in human history."
+    }
+   ],
+   "tip": "Momentous = very important; momentum = moving force.",
+   "related": [
+    "momentum"
+   ]
+  },
+  {
+   "id": "momentum",
+   "word": "momentum",
+   "kind": "word",
+   "pos": "noun",
+   "say": "moh-MEN-tum",
+   "short": "the force that keeps something moving or growing",
+   "senses": [
+    {
+     "meaning": "The energy or drive that keeps something moving forward or getting stronger once it has started.",
+     "example": "After winning the first two matches, the team gained momentum."
+    },
+    {
+     "meaning": "In physics, the product of an object's mass and its velocity (p = mv); a heavier or faster object has more momentum.",
+     "example": "A loaded truck has more momentum than a bicycle at the same speed.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Don't confuse it with momentous (very important).",
+   "related": [
+    "momentous"
+   ]
+  },
+  {
    "id": "mood",
    "word": "mood",
    "kind": "literary",
@@ -69,6 +140,19 @@
    "tip": "Mood is what the reader feels; tone is the writer's attitude.",
    "related": [
     "tone"
+   ]
+  },
+  {
+   "id": "music-to-ones-ears",
+   "word": "music to one's ears",
+   "kind": "idiom",
+   "pos": "idiom",
+   "short": "a sound or news that makes you very happy",
+   "senses": [
+    {
+     "meaning": "Something you are delighted to hear: good news, praise, or a sound you love.",
+     "example": "The final bell on the last day of exams was music to our ears."
+    }
    ]
   }
  ]

@@ -427,11 +427,35 @@
                       "number": 1,
                       "title": "The Pot Maker",
                       "unit": "u2",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Extract (5) · 3-mark short answers on the process, the council and the ending · often a 5-mark character sketch of Sentila (school papers; estimates)",
+                      "summary": "Temsula Ao · Sentila longs to make pots; mother Arenla wants her to weave · the council: skills belong to all · a year of failure · Onula sees her tension · last day: pot after pot, mother dies · two identical rows · a new pot maker",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 3,
+                        "compare": 3,
+                        "fill": 6,
+                        "mnemonic": 4,
+                        "explain": 4
+                      },
+                      "words": 4068,
+                      "read_minutes": 15,
+                      "cards": 9,
+                      "mnemonics": 6
                     },
                     {
                       "id": "poem-02",
@@ -649,10 +673,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 16
               },
               "exam_mode": null
