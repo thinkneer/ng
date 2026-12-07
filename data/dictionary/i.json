@@ -21,6 +21,27 @@
    "use": "A strong opening for an article on literacy, women's education or why every person should be able to read."
   },
   {
+   "id": "ideal-gas",
+   "word": "ideal gas",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-DEE-ul GAS",
+   "short": "a gas that obeys pv = RT",
+   "senses": [
+    {
+     "meaning": "A model gas whose molecules take up no space and do not attract each other, so it obeys pv = RT and its internal energy depends only on temperature. Air at normal conditions is very close to ideal.",
+     "example": "Treat the air as an ideal gas with R = 0.287 kJ/kg K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "polytropic"
+   ]
+  },
+  {
    "id": "identify-with",
    "word": "identify with",
    "kind": "phrase",
@@ -80,6 +101,48 @@
    ]
   },
   {
+   "id": "intensive-property",
+   "word": "intensive property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-TEN-siv PROP-er-tee",
+   "short": "a property that does not depend on the amount",
+   "senses": [
+    {
+     "meaning": "A property that has the same value whatever the size of the system, such as pressure, temperature or density.",
+     "example": "Cut a tank of air in half and its temperature, an intensive property, stays the same.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "extensive-property"
+   ]
+  },
+  {
+   "id": "internal-energy",
+   "word": "internal energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-TUR-nul EN-er-jee",
+   "short": "the energy stored in a substance's molecules",
+   "senses": [
+    {
+     "meaning": "The energy held by the molecules of a substance as motion and attraction, written U (kJ) or u (kJ/kg). For an ideal gas it depends only on temperature.",
+     "example": "Stirring the gas raised its internal energy and its temperature.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "enthalpy"
+   ]
+  },
+  {
    "id": "irrespective",
    "word": "irrespective (of)",
    "kind": "word",
@@ -96,6 +159,48 @@
     "regardless of"
    ],
    "tip": "It is always followed by 'of'. Don't write 'irregardless'."
+  },
+  {
+   "id": "isobaric",
+   "word": "isobaric",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-BAR-ik",
+   "short": "at constant pressure",
+   "senses": [
+    {
+     "meaning": "Describes a process at constant pressure (n = 0 in pVⁿ = C). Condensing and evaporating refrigerant are close to isobaric.",
+     "example": "Heating in the condenser is treated as isobaric.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "polytropic"
+   ]
+  },
+  {
+   "id": "isothermal",
+   "word": "isothermal",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-THUR-mul",
+   "short": "at constant temperature",
+   "senses": [
+    {
+     "meaning": "Describes a process at constant temperature (n = 1 for an ideal gas). Isothermal compression needs the least work of all compression paths.",
+     "example": "Ideal isothermal compression would need continuous cooling of the cylinder.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "adiabatic"
+   ]
   }
  ]
 }

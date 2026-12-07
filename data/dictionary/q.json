@@ -1,0 +1,27 @@
+{
+ "$schema": "../../schemas/dictionary.schema.json",
+ "letter": "q",
+ "entries": [
+  {
+   "id": "quasi-static",
+   "word": "quasi-static",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "KWAY-zye STAT-ik",
+   "short": "so slow that every stage is in equilibrium",
+   "senses": [
+    {
+     "meaning": "Describes a process carried out so slowly that the system passes through a series of equilibrium states, so its path can be drawn on a property diagram.",
+     "example": "We assume quasi-static compression so we can find the work from the p–V curve.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "boundary-work"
+   ]
+  }
+ ]
+}

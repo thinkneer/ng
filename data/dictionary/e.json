@@ -53,6 +53,27 @@
    "tip": "Spelling trap: double r and double s, embaRRaSSed."
   },
   {
+   "id": "enthalpy",
+   "word": "enthalpy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee",
+   "short": "internal energy plus pv: the energy a flowing fluid carries",
+   "senses": [
+    {
+     "meaning": "A property defined as h = u + pv (kJ/kg). The pv part is the flow work needed to push the fluid in and out, so enthalpy is the natural energy measure for any flowing fluid.",
+     "example": "The refrigerant gains 150 kJ/kg of enthalpy in the evaporator.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "internal-energy"
+   ]
+  },
+  {
    "id": "episode",
    "word": "episode",
    "kind": "word",
@@ -67,6 +88,27 @@
    ],
    "related": [
     "serial"
+   ]
+  },
+  {
+   "id": "extensive-property",
+   "word": "extensive property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-STEN-siv PROP-er-tee",
+   "short": "a property that grows with the amount of matter",
+   "senses": [
+    {
+     "meaning": "A property whose value depends on the size of the system, such as volume, mass, internal energy or enthalpy. Dividing it by mass gives a specific property.",
+     "example": "Volume is an extensive property; specific volume (m³/kg) is not.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "intensive-property"
    ]
   }
  ]

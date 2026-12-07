@@ -20,6 +20,53 @@
    ]
   },
   {
+   "id": "throttling",
+   "word": "throttling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THROT-ling",
+   "short": "pressure drop through a valve with no heat or work",
+   "senses": [
+    {
+     "meaning": "Forcing a fluid through a narrow opening such as an expansion valve. No heat or work is exchanged, so the enthalpy before and after is the same while pressure and temperature fall.",
+     "example": "Throttling in the expansion valve drops the refrigerant to evaporator pressure.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "Throttling keeps enthalpy constant, not temperature.",
+   "related": [
+    "enthalpy"
+   ],
+   "forms": [
+    "throttle",
+    "throttled"
+   ]
+  },
+  {
+   "id": "ton-of-refrigeration",
+   "word": "ton of refrigeration (TR)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TUN uv ri-frij-uh-RAY-shun",
+   "short": "a cooling rate of 12 000 BTU/h, about 3.517 kW",
+   "senses": [
+    {
+     "meaning": "A rate of cooling equal to 12 000 BTU/h (3.517 kW or 211 kJ/min), the heat absorbed by one short ton of ice melting in 24 hours.",
+     "example": "The office needs a 40 TR chiller, about 141 kW of cooling.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "british-thermal-unit"
+   ]
+  },
+  {
    "id": "tone",
    "word": "tone",
    "kind": "literary",

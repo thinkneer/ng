@@ -5139,6 +5139,528 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "hvac-mastery",
+              "name": "HVAC Mastery",
+              "short": "Mastery",
+              "status": "live",
+              "path": "content/class-hvac/general/hvac-mastery",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "Foundations",
+                  "colour": "4A5568",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Units, energy and the first law",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Foundations, 12 marks in the self-test (estimate)",
+                      "summary": "SI and trade units (TR, BTU/h, cfm, in wg, psi) · absolute and gauge pressure · system, control volume, property, state, process, cycle · heat, work, boundary work, enthalpy · first law · ideal-gas and polytropic processes · steady-flow energy equation for compressor, condenser, valve and coil",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 4,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 3,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 1,
+                        "mnemonic": 3,
+                        "numerical": 6,
+                        "figure": 3,
+                        "compare": 1,
+                        "explain": 2,
+                        "graph": 1,
+                        "derive": 1,
+                        "steps": 1
+                      },
+                      "words": 3963,
+                      "read_minutes": 13,
+                      "cards": 11,
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Pure substances, property tables and the p–h chart",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "The second law: refrigerators, heat pumps and COP",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Heat transfer for HVAC engineers",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Fluid flow: pressure, Bernoulli and friction",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Refrigeration cycles",
+                  "colour": "1F6FB2",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Methods of refrigeration",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Air refrigeration and aircraft cooling",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "The simple vapour compression cycle",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "The real cycle: superheat, subcooling and pressures",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Refrigerants, the environment and lubricants",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Multipressure and cascade systems",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Vapour absorption and ejector systems",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Refrigeration components",
+                  "colour": "0E7C66",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Compressors",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Condensers and heat rejection",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Evaporators and liquid chillers",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Expansion devices",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "The complete system: matching, piping, charging and service",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "Psychrometrics and comfort",
+                  "colour": "7B4FB0",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Moist air and the psychrometric chart",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-19",
+                      "number": 19,
+                      "title": "Air-conditioning processes on the chart",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-20",
+                      "number": 20,
+                      "title": "Thermal comfort and design conditions",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-21",
+                      "number": 21,
+                      "title": "Ventilation and indoor air quality",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "E",
+                  "name": "Heating and cooling loads",
+                  "colour": "B5541C",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-22",
+                      "number": 22,
+                      "title": "Solar radiation and heat gain through glass",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-23",
+                      "number": 23,
+                      "title": "Heat flow through walls and roofs",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-24",
+                      "number": 24,
+                      "title": "Cooling and heating load calculation",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-25",
+                      "number": 25,
+                      "title": "Applied psychrometrics: SHF, bypass factor and supply air",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "F",
+                  "name": "Air-side systems and equipment",
+                  "colour": "1C7A8C",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-26",
+                      "number": 26,
+                      "title": "Air-conditioning systems: unitary to central",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-27",
+                      "number": 27,
+                      "title": "Coils, air washers, cooling towers, humidifiers and filters",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-28",
+                      "number": 28,
+                      "title": "Fans and fan laws",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-29",
+                      "number": 29,
+                      "title": "Duct design",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-30",
+                      "number": 30,
+                      "title": "Room air distribution and clean spaces",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "G",
+                  "name": "Controls, energy and applications",
+                  "colour": "8C6400",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-31",
+                      "number": 31,
+                      "title": "Controls for refrigeration and air conditioning",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-32",
+                      "number": 32,
+                      "title": "Water piping and insulation",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-33",
+                      "number": 33,
+                      "title": "Energy, sustainability and measurement",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-34",
+                      "number": 34,
+                      "title": "Sound and vibration in HVAC",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-35",
+                      "number": 35,
+                      "title": "Food refrigeration, cold storage and cryogenics",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F6FB2",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Compressible flow, gas dynamics and shock waves (thermodynamics texts) — not needed for HVAC practice",
+                "Combustion chemistry, chemical and phase equilibrium beyond what boilers and fuels need",
+                "Gas power cycles and steam power plants (Otto, Diesel, Rankine) except as contrast with refrigeration cycles",
+                "Finite-difference wall models and Newton–Raphson system simulation in full (only the idea is taught)"
+              ],
+              "links": {},
+              "papers": [],
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 35
+              },
+              "exam_mode": "built"
+            }
+          ]
+        }
+      ]
     }
   ],
   "exams": {
@@ -5156,6 +5678,7 @@
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",
-    "9/social-science": "data/patterns/class-9/social-science.json"
+    "9/social-science": "data/patterns/class-9/social-science.json",
+    "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json"
   }
 }

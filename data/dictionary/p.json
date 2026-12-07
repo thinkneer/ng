@@ -18,6 +18,27 @@
    "tip": "Use it only when another past action follows; for a single past action the simple past is enough."
   },
   {
+   "id": "path-function",
+   "word": "path function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PATH FUNK-shun",
+   "short": "a quantity that depends on the route taken",
+   "senses": [
+    {
+     "meaning": "A quantity, such as heat or work, whose value depends on how a process is carried out, not just on the end states. Properties are point (state) functions.",
+     "example": "Work is a path function: two routes between the same states can need different work.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "boundary-work"
+   ]
+  },
+  {
    "id": "peerless",
    "word": "peerless",
    "kind": "word",
@@ -40,6 +61,24 @@
    ]
   },
   {
+   "id": "perpetual-motion-machine",
+   "word": "perpetual motion machine",
+   "kind": "term",
+   "pos": "noun",
+   "say": "per-PET-yoo-ul MOH-shun muh-SHEEN",
+   "short": "an impossible machine that makes energy from nothing",
+   "senses": [
+    {
+     "meaning": "A device claimed to run for ever or give work without a matching energy input. One of the first kind would break the first law; one of the second kind would turn heat fully into work, breaking the second law.",
+     "example": "The inventor's fan-driven generator was a perpetual motion machine and could never work.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ]
+  },
+  {
    "id": "personification",
    "word": "personification",
    "kind": "literary",
@@ -55,6 +94,28 @@
    ],
    "related": [
     "metaphor"
+   ]
+  },
+  {
+   "id": "polytropic",
+   "word": "polytropic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "pol-ee-TROP-ik",
+   "short": "following pVⁿ = constant",
+   "senses": [
+    {
+     "meaning": "Describes a process obeying pVⁿ = constant. The exponent n picks the process: 0 constant pressure, 1 isothermal, γ adiabatic, infinity constant volume.",
+     "example": "Real compression is polytropic with n between 1 and γ.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "adiabatic",
+    "isothermal"
    ]
   },
   {

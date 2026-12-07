@@ -1,0 +1,124 @@
+[
+  {
+    "id": "pressure-levels",
+    "kind": "figure",
+    "title": "Absolute, gauge and vacuum",
+    "svg": "ref: notes#ch01-pressure-levels",
+    "back": "Absolute = gauge + atmosphere (≈ 101.3 kPa). Tables and equations need absolute; gauges read from the atmosphere.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "closed-vs-control-volume",
+    "kind": "figure",
+    "title": "Closed system vs control volume",
+    "svg": "ref: notes#ch01-closed-open",
+    "back": "Closed: fixed mass, only heat and work cross. Control volume: mass flows through too, so the fluid's enthalpy enters the balance.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "pv-area-work",
+    "kind": "figure",
+    "title": "Work = area under the p–V curve",
+    "svg": "ref: notes#ch01-pv-work",
+    "back": "$W = \\int p\\,dV$. Expansion: the gas does work. Compression back along the same path needs the same work in.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ton-of-refrigeration",
+    "kind": "formula",
+    "title": "One ton of refrigeration",
+    "tex": "\\begin{gathered}1\\ \\text{TR}=3.517\\ \\text{kW}\\\\ =12\\,000\\ \\text{BTU/h}\\end{gathered}",
+    "legend": [
+      "TR = ton of refrigeration",
+      "BTU/h = British thermal units per hour"
+    ],
+    "back": "From one short ton of ice melting in 24 h. Also 211 kJ/min. It is cooling kW, not electrical kW.",
+    "stars": 3,
+    "tags": [
+      "units"
+    ]
+  },
+  {
+    "id": "first-law-closed",
+    "kind": "formula",
+    "title": "First law, closed system",
+    "tex": "Q-W=\\Delta U",
+    "legend": [
+      "Q = heat into the system",
+      "W = work done by the system",
+      "ΔU = rise in internal energy"
+    ],
+    "back": "Heat in minus work out equals the change in stored energy. Over a cycle ΔU = 0, so net heat = net work.",
+    "stars": 3
+  },
+  {
+    "id": "sfee",
+    "kind": "formula",
+    "title": "Steady-flow energy equation",
+    "tex": "\\dot Q-\\dot W=\\dot m\\,(h_2-h_1)",
+    "legend": [
+      "\\dot m = mass flow, kg/s",
+      "h = specific enthalpy, kJ/kg"
+    ],
+    "back": "The HVAC workhorse: kinetic and potential terms dropped. kg/s × kJ/kg gives kW.",
+    "stars": 3
+  },
+  {
+    "id": "polytropic-work",
+    "kind": "formula",
+    "title": "Polytropic work",
+    "tex": "W=\\dfrac{p_1V_1-p_2V_2}{n-1}",
+    "legend": [
+      "n = polytropic exponent",
+      "p = pressure, kPa",
+      "V = volume, m³"
+    ],
+    "back": "Negative result = work done on the gas (compression). Use $p_1V_1\\ln(V_2/V_1)$ when n = 1.",
+    "stars": 3
+  },
+  {
+    "id": "sfee-loop",
+    "kind": "process",
+    "title": "Energy through the four devices",
+    "svg": "ref: notes#ch01-sfee-loop",
+    "back": "Compressor: W in. Condenser: Q out. Valve: h constant. Evaporator: Q in (the cooling). Q_cond = Q_evap + W.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "cycle"
+    ]
+  },
+  {
+    "id": "throttling",
+    "kind": "compare",
+    "title": "Throttling: what stays, what falls",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Expansion valve with enthalpy constant and pressure and temperature falling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\">\n<path d=\"M20,80 H120\"/><path d=\"M180,80 H280\"/><path d=\"M120,60 L150,80 L120,100 Z M180,60 L150,80 L180,100 Z\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"40\">3: high p, warm</text><text x=\"185\" y=\"40\">4: low p, cold</text><text x=\"150\" y=\"140\" text-anchor=\"middle\" fill=\"#E0B400\" font-size=\"16\">h₄ = h₃</text></g>\n</svg>",
+    "back": "Across an expansion valve no heat or work is exchanged, so enthalpy is unchanged. Pressure and temperature both drop: it is not isothermal.",
+    "stars": 2
+  },
+  {
+    "id": "polytropic-n",
+    "kind": "mnemonic",
+    "title": "0-1-γ-∞: Please Take Quick Vacations",
+    "svg": "<svg viewBox=\"0 0 300 170\" role=\"img\" aria-label=\"Exponent n and the matching process\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"36\">n = 0</text><text x=\"20\" y=\"72\">n = 1</text><text x=\"20\" y=\"108\">n = γ</text><text x=\"20\" y=\"144\">n = ∞</text><text x=\"110\" y=\"36\">P constant</text><text x=\"110\" y=\"72\">T constant</text><text x=\"110\" y=\"108\">Q = 0</text><text x=\"110\" y=\"144\">V constant</text></g>\n<path d=\"M80,31 H100 M80,67 H100 M80,103 H100 M80,139 H100\" class=\"u\"/>\n</svg>",
+    "back": "Please (pressure) Take (temperature) Quick (no heat) Vacations (volume) for n = 0, 1, γ, ∞ in $pV^n = C$.",
+    "stars": 2
+  },
+  {
+    "id": "sign-convention",
+    "kind": "mnemonic",
+    "title": "Heat In, Work Out: both are wins",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"System box with heat arrow in and work arrow out, both positive\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<rect x=\"105\" y=\"45\" width=\"90\" height=\"70\" rx=\"8\" class=\"u\"/><path d=\"M30,80 H100\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M92,74 L101,80 L92,86\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M200,80 H270\"/><path d=\"M262,74 L271,80 L262,86\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"70\">Q in: +</text><text x=\"208\" y=\"70\">W out: +</text><text x=\"150\" y=\"85\" text-anchor=\"middle\">system</text></g>\n</svg>",
+    "back": "Heat added to the system and work done by it are positive. Heat rejected and work put in (a compressor) are negative.",
+    "stars": 2
+  }
+]

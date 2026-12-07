@@ -3044,5 +3044,54 @@
    ],
    "card": true
   }
+ ],
+ "hvac-mastery/ch-01": [
+  {
+   "id": "ch01-twelve-three-five",
+   "title": "What is one ton of refrigeration?",
+   "trick": "**12 – 3.5 – 211**: \"twelve thousand, three and a half, two-eleven\"",
+   "meaning": [
+    "1 TR = **12** 000 BTU/h = **3.5** kW (3.517) = **211** kJ/min."
+   ],
+   "prompt": "Give 1 TR in BTU/h, kW and kJ/min."
+  },
+  {
+   "id": "ch01-sign-convention",
+   "title": "Signs of heat and work",
+   "trick": "\"**Heat In, Work Out: both are wins**\"",
+   "meaning": [
+    "Heat **into** the system is **+**; work done **by** the system is **+**.",
+    "So heat rejected and work put in (a compressor) are negative."
+   ],
+   "prompt": "In the usual sign convention, is work done on a gas positive or negative?"
+  },
+  {
+   "id": "ch01-polytropic-n",
+   "title": "Which process for which n?",
+   "trick": "\"**0-1-γ-∞ → P-T-Q-V**: *Please Take Quick Vacations*\"",
+   "meaning": [
+    "n = **0** constant **P**ressure; n = **1** constant **T**emperature.",
+    "n = **γ** no heat (**Q** = 0); n = **∞** constant **V**olume."
+   ],
+   "prompt": "What process does pVⁿ = constant describe when n = γ?"
+  },
+  {
+   "id": "polytropic-n",
+   "title": "0-1-γ-∞: Please Take Quick Vacations",
+   "trick": "0-1-γ-∞: Please Take Quick Vacations",
+   "meaning": [
+    "Please (pressure) Take (temperature) Quick (no heat) Vacations (volume) for n = 0, 1, γ, ∞ in $pV^n = C$."
+   ],
+   "card": true
+  },
+  {
+   "id": "sign-convention",
+   "title": "Heat In, Work Out: both are wins",
+   "trick": "Heat In, Work Out: both are wins",
+   "meaning": [
+    "Heat added to the system and work done by it are positive. Heat rejected and work put in (a compressor) are negative."
+   ],
+   "card": true
+  }
  ]
 }

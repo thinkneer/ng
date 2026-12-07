@@ -105,6 +105,48 @@
    "use": "Open or close a speech or article on Independence Day, Indian heritage or national pride, naming the poet."
   },
   {
+   "id": "specific-heat",
+   "word": "specific heat",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spuh-SIF-ik HEET",
+   "short": "energy to warm 1 kg by 1 K",
+   "senses": [
+    {
+     "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 K, in kJ/kg K. Gases have two values: cp at constant pressure and cv at constant volume.",
+     "example": "Take the specific heat of air as 1.005 kJ/kg K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "enthalpy"
+   ]
+  },
+  {
+   "id": "steady-flow",
+   "word": "steady flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STED-ee FLOH",
+   "short": "flow in which nothing changes with time",
+   "senses": [
+    {
+     "meaning": "Flow through a control volume in which the mass flow, pressures, temperatures and velocities at every point stay constant with time, so mass in equals mass out.",
+     "example": "A chiller running at a fixed load is a steady-flow device.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "control-volume"
+   ]
+  },
+  {
    "id": "suffix",
    "word": "suffix",
    "kind": "grammar",

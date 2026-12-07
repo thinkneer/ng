@@ -22,6 +22,51 @@
    "full_line": true
   },
   {
+   "id": "absolute-pressure",
+   "word": "absolute pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AB-suh-loot PRESH-er",
+   "short": "pressure measured from a perfect vacuum",
+   "senses": [
+    {
+     "meaning": "Pressure counted from zero (a perfect vacuum). It equals the gauge reading plus the local atmospheric pressure, and it is the value property tables and equations need.",
+     "example": "A gauge reading of 480 kPa means an absolute pressure of about 581 kPa.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "Never look up a gauge reading directly in a refrigerant table.",
+   "related": [
+    "gauge-pressure"
+   ]
+  },
+  {
+   "id": "adiabatic",
+   "word": "adiabatic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ad-ee-uh-BAT-ik",
+   "short": "with no heat crossing the boundary",
+   "senses": [
+    {
+     "meaning": "Describes a process in which no heat enters or leaves the system. A reversible adiabatic process of an ideal gas follows pV^γ = constant.",
+     "example": "Compression in a well-insulated compressor is close to adiabatic.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "Adiabatic means no heat transfer, not constant temperature.",
+   "related": [
+    "isothermal",
+    "polytropic"
+   ]
+  },
+  {
    "id": "affectionate",
    "word": "affectionate",
    "kind": "word",
