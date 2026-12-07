@@ -36,6 +36,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 ## Corrections
 - none yet
 
+## Claimed
+- prose-02 · 2026-12-07 19:12 UTC
+
 ## What's next (in this order)
 1. prose-02 The Pot Maker · poem-02 Gifts of Grace: Honouring Our Vocations
 2. prose-03 Winds of Change · poem-03 Canvas of Soil
