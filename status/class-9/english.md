@@ -38,7 +38,7 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - none yet
 
 ## Claimed
-- poem-02 · 2026-12-07 UTC 20:11
+- poem-02 · 2026-12-07 UTC 23:12 (re-claimed: the 20:11 claim was over 3 hours old with no chapter pushed)
 
 ## What's next (in this order)
 1. poem-02 Gifts of Grace: Honouring Our Vocations
