@@ -143,6 +143,40 @@ for (const f of listJSON(join(ROOT, 'data', 'progress'))) {
   validate('progress', f, readJSON(f));
 }
 
+// ---------- data/dictionary/<letter>.json (one dictionary for every class and subject) ----------
+// Notes link a word with [[word]] or [[shown text|entry-id]]; the app shows a pop-up and links to #/dictionary/<id>.
+const dictionary = new Map(); // id → entry
+const dictSeen = new Map();   // id → [{ r: route, t: chapter title, c: class, s: subject }]
+const dictRefs = [];          // { path, id, line } from notes, checked once every file is read
+const dictSlug = (s) => s.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+{
+  const dDir = join(ROOT, 'data', 'dictionary');
+  for (const f of listJSON(dDir)) {
+    const d = readJSON(f);
+    if (!validate('dictionary', f, d)) continue;
+    const letter = f.replace(/.*\//, '').replace('.json', '');
+    if (d.letter !== letter) err(f, `letter "${d.letter}" does not match the file name`);
+    for (const e of d.entries) {
+      if (e.id[0] !== letter) err(f, `${e.id}: belongs in ${e.id[0]}.json`);
+      if (dictionary.has(e.id)) err(f, `${e.id}: duplicate id`);
+      dictionary.set(e.id, e);
+    }
+  }
+  for (const e of dictionary.values()) for (const r of e.related || []) if (!dictionary.has(r)) err(join(ROOT, 'data', 'dictionary', `${e.id[0]}.json`), `${e.id}: related "${r}" is not in the dictionary`);
+}
+/** [[word]] / [[shown|id]] links in a notes file (outside blocks and drawings). */
+function collectWords(path, where) {
+  const src = readFileSync(path, 'utf8').replace(/^```ng-[a-z]+[\s\S]*?^```\s*$/gm, (m) => m.replace(/[^\n]/g, ' ')).replace(/<svg[\s\S]*?<\/svg>/g, (m) => m.replace(/[^\n]/g, ' '));
+  const lines = src.split('\n');
+  lines.forEach((line, i) => {
+    for (const m of line.matchAll(/\[\[([^\]\n|]+?)(?:\|([^\]\n]+?))?\]\]/g)) {
+      const id = dictSlug(m[2] || m[1]);
+      dictRefs.push({ path, id, line: i + 1 });
+      const list = dictSeen.get(id) || []; if (!list.some((x) => x.r === where.r)) list.push(where); dictSeen.set(id, list);
+    }
+  });
+}
+
 // ---------- content ----------
 const index = {
   generated: new Date().toISOString().slice(0, 10),
@@ -214,7 +248,8 @@ if (classes) {
                       outCh.items[item] = true;
                       counts[item]++;
                       if (item === 'mustknow') checkMustknow(p);
-                      if (item === 'notes') checkNotes(p);
+                      if (item === 'notes') { checkNotes(p); collectWords(p, { r: `#/${cls.id}${stream.id === 'general' ? '' : '/' + stream.id}/${subj.id}/${ch.id}`, t: ch.title, c: cls.id, s: subj.id }); }
+                      if (item !== 'notes' && /\[\[[^\]\n]+\]\]/.test(proseOf(readFileSync(p, 'utf8')))) err(p, 'dictionary links [[…]] go in notes.md only (flashcards and the formula sheet show them as plain text)');
                       const bl = checkBlocks(p, blockIds);
                       for (const b of bl) if (b.type === 'mnemonic' && b.spec.id && b.spec.trick && !b.errors.length) (memory[`${subj.id}/${ch.id}`] ||= []).push({ id: b.spec.id, title: b.spec.title, trick: b.spec.trick, meaning: [].concat(b.spec.meaning || []), ...(b.spec.prompt ? { prompt: b.spec.prompt } : {}) });
                       if (bl.length) outCh.blocks = { ...(outCh.blocks || {}), ...Object.fromEntries(Object.entries(bl.reduce((a, b) => { a[b.type] = (a[b.type] || 0) + 1; return a; }, {})).map(([k, v]) => [k, (outCh.blocks?.[k] || 0) + v])) };
@@ -355,7 +390,7 @@ function checkBlocks(path, seen) {
 function checkCards(path, cards, notesPath, subjectId) {
   const notes = existsSync(notesPath) ? readFileSync(notesPath, 'utf8') : '';
   const ids = new Set();
-  const [lo, hi] = subjectId === 'english-core' ? [6, 15] : [8, 15];
+  const [lo, hi] = /^english/.test(subjectId) ? [6, 15] : [8, 15];
   if (cards.length < lo || cards.length > hi) warn(path, `${cards.length} cards; aim for ${lo}–${hi} per chapter`);
   cards.forEach((c, i) => {
     const where = `card[${i}] ${c.id}`;
@@ -420,6 +455,14 @@ for (const [dir, ids] of Object.entries(missingCards)) {
   if (TODAY >= CARDS_REQUIRED_FROM) errors.push(`${dir}: ${msg}`); else warnings.push(`${dir}: ${msg}`);
 }
 
+// ---------- dictionary: every [[link]] must have an entry; write the search index ----------
+for (const r of dictRefs) if (!dictionary.has(r.id)) err(r.path, `line ${r.line}: [[${r.id}]] is not in data/dictionary/${r.id[0] || '?'}.json`);
+const dictIndex = [...dictionary.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })).map((e) => ({
+  id: e.id, w: e.word, k: e.kind, ...(e.pos ? { p: e.pos } : {}), s: e.short,
+  sub: [...new Set(e.senses.map((x) => x.subject).filter(Boolean))], cls: [...new Set(e.senses.flatMap((x) => x.classes || []))],
+  ...(dictSeen.get(e.id) ? { seen: dictSeen.get(e.id) } : {}),
+}));
+
 // ---------- report & write ----------
 for (const w of warnings) console.warn(`warn  ${w}`);
 for (const e of errors) console.error(`ERROR ${e}`);
@@ -444,6 +487,7 @@ if (errors.length) {
 if (!CHECK_ONLY) {
   writeFileSync(join(ROOT, 'data', 'index.json'), JSON.stringify(index, null, 2) + '\n');
   writeFileSync(join(ROOT, 'data', 'memory.json'), JSON.stringify(memory, null, 1) + '\n');
+  writeFileSync(join(ROOT, 'data', 'dictionary-index.json'), JSON.stringify({ generated: index.generated, count: dictIndex.length, entries: dictIndex }) + '\n');
   console.log(`wrote data/index.json (${warnings.length} warning(s))`);
 } else {
   console.log(`check passed (${warnings.length} warning(s))`);

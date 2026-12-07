@@ -15,3 +15,4 @@
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; color: #555; }
   .print-landscape { size: A4 landscape; }
 }
+@media print { .prose a.dw { text-decoration: none; color: inherit; } }

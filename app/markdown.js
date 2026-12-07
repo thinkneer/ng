@@ -85,6 +85,18 @@ function splitAtH2(md) {
   return out;
 }
 
+/** Dictionary links: [[word]] or [[shown text|entry-id]] → a tappable word (app/dictionary.js shows the meaning).
+ *  Runs after protectMath, on Markdown runs and boxes only (blocks are parsed separately). Inline code is left alone. */
+const WORD_LINK = /\[\[([^\]\n|]+?)(?:\|([^\]\n]+?))?\]\]/g;
+export const wordId = (s) => s.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+function wordLinks(src) {
+  if (!src.includes('[[')) return src;
+  return src.split(/(`[^`\n]*`)/).map((part, i) => (i % 2 ? part : part.replace(WORD_LINK, (m, shown, id) => {
+    const w = wordId(id || shown);
+    return w ? `<a class="dw" href="#/dictionary/${w}" data-w="${w}">${escapeHtml(shown.trim())}</a>` : m;
+  }))).join('');
+}
+
 function protectMath(src) {
   // Prevent marked from mangling underscores/asterisks inside math by escaping them temporarily.
   const stash = [];
@@ -120,10 +132,10 @@ export async function renderMarkdown(src, { unitColour, eager = false, ctx = nul
       // header + reserved height now, so nothing jumps when the block's module arrives
       await add(`<div class="ngb ngb--${p.ngb} hl-skip" data-ngb="${blocks.length - 1}"${spec.id ? ` id="ngb-${escapeHtml(spec.id)}"` : ''}>${blockHead(p.ngb, spec.title)}<div class="ngb__body ngb__body--wait"></div></div>`);
     } else if (p.md !== undefined) {
-      for (const sec of splitAtH2(p.md)) { const { s, restore } = protectMath(sec); await add(restore(marked.parse(s))); }
+      for (const sec of splitAtH2(p.md)) { const { s, restore } = protectMath(sec); await add(restore(marked.parse(wordLinks(s)))); }
     } else {
       const { s, restore } = protectMath(p.body);
-      const inner = restore(marked.parse(s));
+      const inner = restore(marked.parse(wordLinks(s)));
       const label = p.title || DIRECTIVES[p.box];
       await add(`<div class="box box--${p.box}"><div class="box__label">${escapeHtml(label)}</div>${inner}</div>`);
     }
@@ -133,6 +145,11 @@ export async function renderMarkdown(src, { unitColour, eager = false, ctx = nul
   if (unitColour) wrap.style.setProperty('--unit', `#${unitColour}`);
   wrap.innerHTML = clean;
   decorate(wrap);
+  if (wrap.querySelector('a.dw')) wrap.addEventListener('click', (e) => {
+    const a = e.target.closest('a.dw'); if (!a || e.metaKey || e.ctrlKey) return;
+    e.preventDefault();
+    import('./dictionary.js').then((m) => m.showWord(a.dataset.w)).catch(() => { location.hash = a.getAttribute('href'); });
+  });
   if (blocks.length) import('./blocks/engine.js').then((m) => m.mountBlocks(wrap, blocks, { src, ...(ctx || {}) }));
   // Typeset in chunks (per section) after the text is on screen, yielding between chunks so the page stays responsive.
   const sections = chunkBySection(wrap);
