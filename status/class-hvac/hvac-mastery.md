@@ -2,18 +2,16 @@
 
 _A class after Class 12 (admin decision, 7 Dec 2026): one combined book for mastery in HVAC, for engineering students, fresh graduates and working engineers. Not CBSE: no board paper. Self-test paper 80 marks, 3 hours (`data/patterns/class-hvac/hvac-mastery.json`). Class id `hvac`, stream `general` (no streams), route `#/hvac/hvac-mastery`._
 
-## The four source books (in the admin's Google Drive, folder HVAC)
-| Book | Role in our book | What could be read |
-|---|---|---|
-| S.N. Sapali, *Refrigeration and Air Conditioning*, 2nd ed. (PHI, 2014) — "Engg book" | **Spine**: the order of topics and the level of numericals | Full contents list (17 chapters) + opening chapters |
-| C.P. Arora, *Refrigeration and Air Conditioning*, 3rd ed. (Tata McGraw-Hill, 2009) | Depth: components, solar, building heat transfer, coil design, controls | Full contents list (24 chapters) + opening chapters |
-| Çengel & Boles, *Thermodynamics: An Engineering Approach*, 5th ed. (McGraw-Hill, 2006) | Foundations (Unit A) and psychrometrics checks | Chapter 1 only (the PDF has no contents pages); chapter list from the known 5th-edition layout |
-| ASHRAE Handbook—Fundamentals, 2021, SI | A checklist of practice topics only (comfort, IAQ, climate data, fenestration, load methods, duct and pipe design, insulation, sound, energy) | Not opened (file too large); **chapter titles only, from ashrae.org's public contents list**. ASHRAE's policy forbids putting Handbook content into AI tools, so **nothing from the Handbook text, tables or figures is used here** |
+## Source books — priority (admin decision, 7 Dec 2026: Sapali and ASHRAE Fundamentals are top priority)
+1. **S.N. Sapali, *Refrigeration and Air Conditioning*, 2nd ed. (PHI, 2014) — the spine.** Every chapter of our book maps to Sapali sections (table below), and every Sapali section must be covered somewhere, at least at Sapali's depth, with numericals of the same kind and level. Full chapter PDFs (with an OCR text layer) are in the admin's Drive: HVAC → *Sapali chapters (for ng)* (ids in the table at the end of this file).
+2. **ASHRAE Handbook—Fundamentals 2021, SI — the practice checklist.** Each chapter adds the practice topics ASHRAE Fundamentals covers for it (column "ASHRAE checklist" below: our own short topic notes from its chapter and section headings). **Nothing from the Handbook's text, tables, figures or examples goes into notes**, and the Handbook is not copied to Drive for the scheduled runs (ASHRAE's policy forbids putting its content into AI tools). Use standard engineering knowledge for the methods it names.
+3. C.P. Arora, *Refrigeration and Air Conditioning*, 3rd ed. (Tata McGraw-Hill, 2009) — only to fill gaps (solar geometry, building heat transfer, coil design, controls).
+4. Çengel & Boles, *Thermodynamics*, 5th ed. — only for Unit A foundations.
 
-**Copyright rule for this subject:** every line is our own wording and every drawing our own SVG. The books give the topic list; the explanations, examples and numbers are written fresh (standard engineering values, all numericals checked by computation).
+**Copyright rule for this subject:** every line is our own wording and every drawing our own SVG. The books give the topic list and the expected depth; the explanations, examples and numbers are written fresh (standard engineering values, all numericals checked by computation). Never copy a book's worked example with its numbers.
 
 ## Roadmap: 35 chapters in 7 units (source map)
-Units are A–G in the app. Sapali chapter numbers as **S**, Arora as **A**, Çengel as **Ç**, ASHRAE Fundamentals chapter titles as **AF**.
+Units are A–G in the app. Sapali chapter numbers as **S** (top priority: cover every listed section), ASHRAE Fundamentals as **AF** (top priority as a practice checklist), Arora as **A**, Çengel as **Ç** (gap-fillers).
 
 **Unit A · Foundations** (why: every cycle and every load calculation is the first law, a property chart and Q = UAΔT)
 | Ch | Title | Sources |
@@ -68,6 +66,31 @@ Units are A–G in the app. Sapali chapter numbers as **S**, Arora as **A**, Çe
 
 Left out on purpose: `subject.json → not_in_syllabus` (compressible flow, combustion chemistry, power cycles, full numerical simulation).
 
+## ASHRAE Fundamentals checklist per chapter (topics to cover; our own wording, no Handbook content)
+- ch-01–03: stored energy and energy in transit; first and second laws applied to refrigeration cycles; equations of state.
+- ch-02: computing properties of pure fluids; phase equilibrium and why mixtures glide.
+- ch-04: conduction, convection, radiation; heat exchangers (LMTD and effectiveness–NTU); fins and heat-transfer augmentation.
+- ch-05: fluid properties; Bernoulli and the energy equation; laminar vs turbulent flow; friction and fitting losses; noise in flow.
+- ch-08–09: Carnot vs theoretical single-stage cycle; real-system losses; the Lorenz cycle idea for gliding mixtures.
+- ch-10: refrigerant properties, performance, safety classes, leak detection, material compatibility; secondary coolants (brines, inhibited glycols); low-GWP options (R-32, R-1234yf/ze, R-290, R-744, R-717).
+- ch-11: multistage vapour-compression cycles.
+- ch-12: absorption (ideal thermal cycle, working-fluid pairs, glide, cycle diagrams) and adsorption systems.
+- ch-14–15: boiling and condensing heat transfer; two-phase pressure drop.
+- ch-18–19: moist-air composition, standard atmosphere and altitude, humidity parameters, thermodynamic wet bulb and dew point, chart construction, the standard processes incl. water injection and space heat/moisture gains.
+- ch-20: human thermoregulation and the body heat balance; comfort conditions (PMV/PPD idea, adaptive comfort); local discomfort (draught, radiant asymmetry, floor temperature); climatic design conditions (percentile design days, degree-days).
+- ch-21: contaminant classes (particles, gases), indoor health factors, odours and dilution, ventilation rate procedure idea, infiltration driving forces (stack, wind), airflow around buildings, tracer-gas measurement.
+- ch-22: fenestration components, U-factor, SHGC and visible transmittance, shading attachments, air leakage, daylighting; clear-sky solar radiation on tilted surfaces.
+- ch-23: heat, air and moisture in assemblies: R-values in series and parallel, thermal bridges, air barriers, vapour retarders, condensation risk (dew-point method).
+- ch-24: internal gains, infiltration and moisture gains, fenestration gains; heat-balance and radiant time series methods (concept and simplified use); CLTD/CLF as the older method students still meet; heating load; residential vs non-residential.
+- ch-25: system load effects (fan heat, duct gains, return plenum), supply-air quantity.
+- ch-27: simultaneous heat and mass transfer at wetted surfaces (coils, air washers, cooling towers); desiccant dehumidification.
+- ch-29: duct design (Bernoulli, system analysis, fitting resistance, fan–system interface, equal friction / static regain).
+- ch-30: jets, throw, terminal velocity, mixing vs displacement vs stratified distribution.
+- ch-31: control fundamentals (loops, P/PI/PID, sensors, actuators, valves and dampers), building automation networks (BACnet idea), commissioning.
+- ch-32: pipe design (sizing, materials, water hammer, expansion), insulation design (condensation control, economic thickness).
+- ch-33: energy estimating (degree-day and bin methods, simulation idea, calibration), energy resources, sustainability, measurement and instruments (temperature, humidity, pressure, flow, air velocity).
+- ch-34: sound power vs pressure, dB addition, NC/RC ratings, paths and control, vibration isolation.
+
 ## How each chapter is written
 - Same three layers as every ng subject (CLAUDE.md §4): Read (`notes.md`), Must know, Practice (~25 questions, warm-up → exam level → harder), formulas sheet, 8–15 cards, and the §4d checklist.
 - *Numerical subject*: every formula gets an `ng-numerical` with fresh numbers; every cycle a p–h sketch to draw (`ng-draw`); every process an `ng-steps`.
@@ -87,6 +110,7 @@ About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters
 | 35–40 | G Controls & applications | One 3-hour self-test paper written on paper |
 
 ## Done
+- **Sources (7 Dec 2026, later):** admin made Sapali and ASHRAE Fundamentals top priority. Sapali split into 18 chapter PDFs with an OCR text layer in Drive (HVAC → Sapali chapters (for ng)); scheduled runs read the mapped chapter in full. ASHRAE checklist per chapter added above. ch-01 checked against Sapali ch 1 sections 1.1–1.11 (1.12–1.14 go to ch-02 and ch-03).
 - **Setup (7 Dec 2026):** `hvac` class live in `data/classes.json`; app taught the new class (router, `streamless`, `className()` labels, admin code check, schemas; `sw.js` dev41); `supabase/migrations/008_hvac_class.sql` (admin must run it once so *New member* and groups accept the HVAC class); `subject.json` with all 35 chapters; self-test pattern.
 
 - **ch-01 Units, energy and the first law (7 Dec 2026):** all six files. Read: 8 sections (units and TR, absolute vs gauge, systems, energy/work/heat, first law, ideal-gas and polytropic processes, SFEE, limits of the first law); figures: pressure levels, closed vs control volume, p–V work area; SFEE loop steps; polytropic `ng-graph`; 6 `ng-numerical`, 1 `ng-derive`, fill, compare, 2 explain, 3 mnemonics; 21 dictionary terms (kind `term`, subject `hvac-mastery`). 11 cards. 28 questions (10 MCQ, 4 A–R, 4 × 2, 4 × 3, 3 × 5, 3 case), every number checked by computation. build-index 0 warnings; content-check 0 FAIL 0 WARN.
