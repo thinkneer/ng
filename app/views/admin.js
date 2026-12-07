@@ -1,6 +1,6 @@
 // Admin dashboard (#/admin): approve requests (always as students), pause / restore members.
 import { html, raw, icon, esc, toast, haptic, emptyState, openSheet } from '../ui.js';
-import { data } from '../data.js';
+import { data, className } from '../data.js';
 import { session, loadUsers, NICK_RE, isDbMode } from '../auth.js';
 import { db, errText } from '../db.js';
 import { token, updateUsers, testKey } from '../github.js';
@@ -17,7 +17,7 @@ function parseCode(text) {
   if (extra.length) throw new Error('This code has unexpected fields, so it was not accepted.');
   if (!NICK_RE.test(r.nickname || '')) throw new Error('The nickname in this code is not valid.');
   if (!/^[A-Za-z0-9+/=]{16,}$/.test(r.salt || '') || !/^[A-Za-z0-9+/=]{32,}$/.test(r.hash || '')) throw new Error('The code is incomplete. Ask them to create it again.');
-  if (!['9', '10', '11', '12'].includes(String(r.class))) throw new Error('Unknown class in this code.');
+  if (!['9', '10', '11', '12', 'hvac'].includes(String(r.class))) throw new Error('Unknown class in this code.');
   return r;
 }
 
@@ -30,7 +30,7 @@ export async function admin() {
   const hasKey = !!token.get();
   const row = (u) => `<div class="list__item has-leading" data-nick="${esc(u.nickname)}">
       <span class="list__leading" style="--unit:${u.status === 'approved' ? 'var(--accent)' : '#8795AB'}">${esc(u.nickname.slice(0, 2).toUpperCase())}</span>
-      <span class="list__body"><span class="list__title">${esc(u.nickname)}${u.role === 'admin' ? ' <span class="badge badge--new">admin</span>' : ''}${u.status !== 'approved' ? ' <span class="badge badge--soon">paused</span>' : ''}</span><span class="list__sub">Class ${esc(u.class)} · since ${esc(u.approved_on)}</span></span>
+      <span class="list__body"><span class="list__title">${esc(u.nickname)}${u.role === 'admin' ? ' <span class="badge badge--new">admin</span>' : ''}${u.status !== 'approved' ? ' <span class="badge badge--soon">paused</span>' : ''}</span><span class="list__sub">${esc(className(u.class))} · since ${esc(u.approved_on)}</span></span>
       ${u.role !== 'admin' ? `<span class="list__trailing"><button class="btn btn--sm ${u.status === 'approved' ? 'btn--plain' : 'btn--secondary'}" type="button" data-act="${u.status === 'approved' ? 'pause' : 'restore'}">${u.status === 'approved' ? 'Pause' : 'Restore'}</button></span>` : ''}
     </div>`;
   return {
@@ -320,7 +320,7 @@ const streamsOf = (idx) => idx.classes.flatMap((c) => c.streams.map((st) => ({ c
 function classLabel(idx, cls, stream) {
   if (cls === ANY) return 'Any class';
   const hit = streamsOf(idx).find((x) => x.c.id === String(cls) && (x.st.id === stream || x.st.id === 'general'));
-  return hit ? hit.label : `Class ${cls}`;
+  return hit ? hit.label : className(cls);
 }
 function subjectsOfChoice(idx, cls, stream) {
   if (cls === ANY) { const m = new Map(); for (const { st } of streamsOf(idx)) for (const s of st.subjects) if (!m.has(s.id)) m.set(s.id, s); return [...m.values()]; }

@@ -3,7 +3,7 @@
 // (like picking a team) and sees each one's progress summary (saved by the student's phone, app/sync.js) and the
 // live quizzes the teacher ran. The admin sees every teacher, group and student.
 import { raw, icon, esc, toast, haptic, emptyState, openSheet, largeTitle } from '../ui.js';
-import { data } from '../data.js';
+import { data, className } from '../data.js';
 import { session, isDbMode } from '../auth.js';
 import { db, errText } from '../db.js';
 
@@ -12,7 +12,7 @@ const setupErr = (e) => (/could not find the function|in the schema cache/i.test
 
 const streamsOf = (idx) => idx.classes.flatMap((c) => c.streams.map((st) => ({ c, st, key: `${c.id}|${st.id}`, label: st.id === 'general' ? c.name : `${c.name} ${st.name}` })));
 const findStream = (idx, cls, stream) => streamsOf(idx).find((x) => x.c.id === String(cls) && (x.st.id === stream || x.st.id === 'general'));
-const classLabel = (idx, cls, stream) => (cls === 'any' ? 'Any class' : findStream(idx, cls, stream)?.label || `Class ${cls}`);
+const classLabel = (idx, cls, stream) => (cls === 'any' ? 'Any class' : findStream(idx, cls, stream)?.label || className(cls));
 function subjectInfo(idx, id) {
   for (const { st } of streamsOf(idx)) { const s = st.subjects.find((x) => x.id === id); if (s) return s; }
   return { id, name: id, short: id, colour: '8795AB' };

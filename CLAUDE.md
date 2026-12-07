@@ -1,6 +1,6 @@
 # CLAUDE.md — standing rules for every chat connected to thinkneer/ng
 
-This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), served by GitHub Pages at https://thinkneer.github.io/ng.
+This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus an HVAC class after Class 12 (§1b), served by GitHub Pages at https://thinkneer.github.io/ng.
 Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file and the relevant `/status/<class>/<subject>.md` before doing anything.
 
 ## 1. Scope
@@ -10,6 +10,12 @@ Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file an
 - **Board years (Class 10, 12):** the current rationalised CBSE syllabus; that year's CBSE sample paper sets pattern and marks. **School years (Class 9, 11):** the CBSE syllabus with the school's annual-exam pattern; a pattern is marked provisional in its `source` until CBSE publishes one.
 - NCERT textbook + Exemplar are the base. New NCF-SE 2023 books are replacing the old ones class by class: check which book is current for the class and year before writing. Deleted or old-book topics are listed in `subject.json → not_in_syllabus`; say "not in boards" (board years) or "not in syllabus" (school years). If unsure about syllabus, book or pattern, check cbseacademic.nic.in / ncert.nic.in instead of guessing.
 - Honest labels: `PYQ (year)` only when verified; otherwise `PYQ-style`; `NCERT-based` where no past papers exist (new books, school years). Stars (★★★ most years / ★★ often / ★ sometimes) are estimates and the legend says so.
+
+### 1b. The HVAC class (admin decision, 7 Dec 2026)
+- A class **after Class 12**: id `hvac`, name "HVAC", stream `general` (no streams), route `#/hvac/<subject>`, folder `content/class-hvac/general/`. Not CBSE and not for exams of any board: the subject **HVAC Mastery** is one combined book for engineering students and working HVAC engineers. Its roadmap, sources and progress are in `status/class-hvac/hvac-mastery.md`.
+- Same three layers, blocks, cards, checklist (§4d) and answer-script style (§5). Labels `Textbook-style` / `Field-style` instead of PYQ/NCERT; stars estimate how often the idea matters in exams and on the job. Self-test pattern: `data/patterns/class-hvac/hvac-mastery.json`.
+- Sources are copyrighted engineering books in the admin's Google Drive (HVAC folder): use them only for the topic list and order; every line and drawing is our own. **Never put text, tables or figures from the ASHRAE Handbook into notes** (ASHRAE's policy forbids using its content with AI tools); its chapter titles are a checklist only.
+- App support: `streamless()` and `className()` in `app/data.js`, the router, schemas and `supabase/migrations/008_hvac_class.sql` accept `hvac`.
 
 ### 1a. Pen and paper (admin decision, 15 Nov 2026: the core of the product)
 The phone is for reading, recall, checking and planning; **paper is where students produce**. Every chapter, feature and plan is judged by how well it gets students writing.

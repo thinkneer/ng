@@ -63,7 +63,7 @@ export async function signIn(nick, pass) {
   const s = { nickname: u.nickname, hash: u.hash, role: u.role, class: u.class, stream: u.stream, subjects: u.subjects, at: new Date().toISOString() };
   store.set('session', s);
   // First sign-in on this device: use the class and subjects from the approval.
-  if (!store.settings.class && u.class) store.setSettings({ class: u.class, stream: u.stream || (u.class === '9' || u.class === '10' ? 'general' : 'science'), subjects: u.subjects || [] });
+  if (!store.settings.class && u.class) store.setSettings({ class: u.class, stream: u.stream || (u.class === '9' || u.class === '10' || u.class === 'hvac' ? 'general' : 'science'), subjects: u.subjects || [] });
   return s;
 }
 

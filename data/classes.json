@@ -337,6 +337,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "hvac-mastery",
+              "name": "HVAC Mastery",
+              "short": "Mastery",
+              "status": "live"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

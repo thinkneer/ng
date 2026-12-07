@@ -75,7 +75,10 @@ export const data = {
   },
 };
 
-export function streamless(classId) { return classId === '9' || classId === '10'; }
+export function streamless(classId) { return classId === '9' || classId === '10' || classId === 'hvac'; }
+// "Class 12" for school classes; the HVAC class (after Class 12, admin decision 7 Dec 2026) is just "HVAC".
+const CLASS_NAMES = { hvac: 'HVAC' };
+export function className(classId) { return CLASS_NAMES[classId] || `Class ${classId}`; }
 export function routeFor(classId, streamId, subjectId, chapterId, tab) {
   const parts = ['#', classId];
   if (!streamless(classId) && streamId) parts.push(streamId);

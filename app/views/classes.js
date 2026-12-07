@@ -16,8 +16,8 @@ export async function classes() {
       <p class="t-2 t-subhead mb-4">Your class sets the subjects and the plan you see. Change it any time in More → Settings.</p>
       <div class="option-grid">
         ${idx.classes.map((c) => raw(`<a class="option pressable" href="${c.status === 'live' ? `#/${c.id}` : `#/${c.id}`}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
-          <span class="num">${c.id}</span>
-          <span><span class="t-subhead" style="font-weight:600">${esc(c.name)}</span><br>
+          <span class="num">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
+          <span><span class="t-subhead" style="font-weight:600">${/^\d+$/.test(c.id) ? esc(c.name) : 'After Class 12'}</span><br>
           ${c.status === 'live' ? `<span class="badge badge--live">Live</span>` : `<span class="badge badge--soon">Coming soon</span>`}${c.board_year ? ` <span class="badge">Board year</span>` : ''}</span>
         </a>`))}
       </div>

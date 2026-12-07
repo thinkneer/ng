@@ -15,7 +15,7 @@
         "required": ["id", "name", "board_year", "status", "streams"],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "enum": ["9", "10", "11", "12"] },
+          "id": { "type": "string", "enum": ["9", "10", "11", "12", "hvac"] },
           "name": { "type": "string" },
           "board_year": { "type": "boolean" },
           "status": { "$ref": "#/definitions/status" },

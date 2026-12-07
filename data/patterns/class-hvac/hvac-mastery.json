@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "hvac",
+  "subject": "hvac-mastery",
+  "syllabus_year": "2026-27",
+  "source": "Our own self-test layout for HVAC Mastery (no board or university sets this paper). Modelled on a 3-hour engineering paper: quick concept checks, short numericals, longer design numericals and field cases.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "count": 20,
+      "marks_each": 1,
+      "types": [
+        "mcq",
+        "ar"
+      ],
+      "mix": {
+        "mcq": 16,
+        "ar": 4
+      },
+      "internal_choice": 0
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "count": 5,
+      "marks_each": 2,
+      "types": [
+        "vsa2"
+      ],
+      "internal_choice": 2,
+      "note": "Short answers or one-step numericals."
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "count": 6,
+      "marks_each": 3,
+      "types": [
+        "sa3"
+      ],
+      "internal_choice": 2,
+      "note": "Numericals with a sketch, or explain-with-reason."
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "count": 4,
+      "marks_each": 5,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 4,
+      "note": "Full numericals on the p–h or psychrometric chart, derivations, design steps."
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "count": 3,
+      "marks_each": 4,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 0,
+      "note": "Field cases: site readings, a selection or a fault, with parts."
+    }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "Use property tables or charts where a question says so; values given in the question win.",
+    "A self-test, not an official exam."
+  ]
+}

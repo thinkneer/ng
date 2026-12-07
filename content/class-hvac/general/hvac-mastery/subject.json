@@ -1,0 +1,253 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "hvac-mastery",
+  "name": "HVAC Mastery",
+  "class": "hvac",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. The paper practice is the real test: every chapter ends with numericals worked on paper, a p–h or psychrometric sketch drawn from memory and a field-style case.",
+  "duration_minutes": 180,
+  "colour": "1F6FB2",
+  "units": [
+    {
+      "id": "A",
+      "name": "Foundations",
+      "colour": "4A5568",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "Units, energy and the first law"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Pure substances, property tables and the p–h chart"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "The second law: refrigerators, heat pumps and COP"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Heat transfer for HVAC engineers"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Fluid flow: pressure, Bernoulli and friction"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Refrigeration cycles",
+      "colour": "1F6FB2",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Methods of refrigeration"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Air refrigeration and aircraft cooling"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "The simple vapour compression cycle"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "The real cycle: superheat, subcooling and pressures"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Refrigerants, the environment and lubricants"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Multipressure and cascade systems"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Vapour absorption and ejector systems"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Refrigeration components",
+      "colour": "0E7C66",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Compressors"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Condensers and heat rejection"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Evaporators and liquid chillers"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Expansion devices"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "The complete system: matching, piping, charging and service"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Psychrometrics and comfort",
+      "colour": "7B4FB0",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Moist air and the psychrometric chart"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Air-conditioning processes on the chart"
+        },
+        {
+          "id": "ch-20",
+          "number": 20,
+          "title": "Thermal comfort and design conditions"
+        },
+        {
+          "id": "ch-21",
+          "number": 21,
+          "title": "Ventilation and indoor air quality"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Heating and cooling loads",
+      "colour": "B5541C",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-22",
+          "number": 22,
+          "title": "Solar radiation and heat gain through glass"
+        },
+        {
+          "id": "ch-23",
+          "number": 23,
+          "title": "Heat flow through walls and roofs"
+        },
+        {
+          "id": "ch-24",
+          "number": 24,
+          "title": "Cooling and heating load calculation"
+        },
+        {
+          "id": "ch-25",
+          "number": 25,
+          "title": "Applied psychrometrics: SHF, bypass factor and supply air"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Air-side systems and equipment",
+      "colour": "1C7A8C",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-26",
+          "number": 26,
+          "title": "Air-conditioning systems: unitary to central"
+        },
+        {
+          "id": "ch-27",
+          "number": 27,
+          "title": "Coils, air washers, cooling towers, humidifiers and filters"
+        },
+        {
+          "id": "ch-28",
+          "number": 28,
+          "title": "Fans and fan laws"
+        },
+        {
+          "id": "ch-29",
+          "number": 29,
+          "title": "Duct design"
+        },
+        {
+          "id": "ch-30",
+          "number": 30,
+          "title": "Room air distribution and clean spaces"
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Controls, energy and applications",
+      "colour": "8C6400",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-31",
+          "number": 31,
+          "title": "Controls for refrigeration and air conditioning"
+        },
+        {
+          "id": "ch-32",
+          "number": 32,
+          "title": "Water piping and insulation"
+        },
+        {
+          "id": "ch-33",
+          "number": 33,
+          "title": "Energy, sustainability and measurement"
+        },
+        {
+          "id": "ch-34",
+          "number": 34,
+          "title": "Sound and vibration in HVAC"
+        },
+        {
+          "id": "ch-35",
+          "number": 35,
+          "title": "Food refrigeration, cold storage and cryogenics"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Compressible flow, gas dynamics and shock waves (thermodynamics texts) — not needed for HVAC practice",
+    "Combustion chemistry, chemical and phase equilibrium beyond what boilers and fuels need",
+    "Gas power cycles and steam power plants (Otto, Diesel, Rankine) except as contrast with refrigeration cycles",
+    "Finite-difference wall models and Newton–Raphson system simulation in full (only the idea is taught)"
+  ],
+  "content_note": "One combined book written in our own words from the topic lists of four reference books: S.N. Sapali, Refrigeration and Air Conditioning (2nd ed., PHI) as the spine; C.P. Arora, Refrigeration and Air Conditioning (3rd ed., Tata McGraw-Hill); Çengel & Boles, Thermodynamics: An Engineering Approach (5th ed.) for foundations; and the chapter titles of the ASHRAE Handbook—Fundamentals (2021, SI) as a checklist of practice topics. No text, tables or figures are copied from any of them; numbers used in examples are standard engineering values or worked here."
+}

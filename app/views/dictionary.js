@@ -1,6 +1,7 @@
 // Dictionary: every word and term linked from the notes, for all classes and subjects, in one book.
 // Routes: #/dictionary (search, A–Z, filter by kind) · #/dictionary/<id> (one entry, all its meanings, where it appears)
 import { html, raw, esc, icon, largeTitle, emptyState, listItem } from '../ui.js';
+import { className } from '../data.js';
 import { getIndex, getEntry, entryHtml, KINDS, subjectName } from '../dictionary.js';
 
 export async function dictionary(route) {
@@ -57,7 +58,7 @@ async function entryPage(id) {
   return {
     title: e.kind === 'quote' ? 'Great line' : e.word, back: '#/dictionary', backLabel: 'Dictionary',
     html: html`<div class="card dict-page">${raw(entryHtml(e, { full: true }))}</div>
-      ${meta.seen?.length ? html`<div class="list__header">In the notes</div><div class="list">${meta.seen.map((s) => listItem({ href: s.r, title: s.t, sub: `Class ${esc(s.c)} · ${esc(subjectName(s.s))}` }))}</div>` : ''}
+      ${meta.seen?.length ? html`<div class="list__header">In the notes</div><div class="list">${meta.seen.map((s) => listItem({ href: s.r, title: s.t, sub: `${esc(className(s.c))} · ${esc(subjectName(s.s))}` }))}</div>` : ''}
       ${related.length ? html`<div class="list__header">Related</div><div class="chips">${related.map((r) => raw(`<a class="chip chip--outline" href="#/dictionary/${esc(r.id)}">${esc(r.w)}</a>`))}</div>` : ''}
       <p class="t-footnote t-3 mt-6">Our own definitions and examples. On paper: write the word, its meaning and a sentence of your own.</p>`,
   };

@@ -1,6 +1,6 @@
 import { createRouter } from './router.js';
 import { store } from './store.js';
-import { data } from './data.js';
+import { data, className } from './data.js';
 import { initTheme } from './theme.js';
 import { initPWA } from './pwa.js';
 import { $, $$, html, raw, icon, esc, openSheet, emptyState } from './ui.js';
@@ -45,7 +45,7 @@ async function renderSidebar(active, route) {
     ${link('#/progress', 'Progress', 'progress', 'progress')}
     ${link('#/mind', 'Mind tools', 'mind', 'mind')}
     ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
-    <div class="sidebar__section">${s.class ? `Class ${esc(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Subjects'}</div>
+    <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Subjects'}</div>
     ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
     ${link('#/subjects', 'All subjects', 'subjects', 'subjects')}
     <div class="sidebar__section">More</div>
