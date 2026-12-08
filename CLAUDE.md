@@ -35,7 +35,7 @@ The phone is for reading, recall, checking and planning; **paper is where studen
 ## 2. How content is written
 - Write answers the way CBSE examiners award marks: given/to find, formula, steps, units, labelled diagram, boxed final answer, step marks.
 - Check every numerical answer by computation before committing. Step marks must add up to the question's marks (the build script checks this).
-- Our own wording only. **No copyrighted text in the repo:** no NCERT paragraphs, no full poems or prose, no copied CBSE sample papers or marking schemes. Summarise, analyse, and link to ncert.nic.in / cbseacademic.nic.in.
+- Our own wording only. **No copyrighted text in the repo:** no NCERT paragraphs, no full poems or prose, no copied CBSE sample papers or marking schemes. Summarise, analyse, and link to ncert.nic.in / cbseacademic.nic.in. (The one exception for literature: whole public-domain works in `fulltext.md`, §4f.)
 - Speak to a general student of that class: clear, direct, encouraging, like a senior who did well in the same exam. Explanations in English; language subjects (Hindi, Sanskrit…) are written in that language. No personal details of any student in content.
 - **Adapt to the subject:**
   - *Numerical* (Physics, Chemistry, Maths, Science, Accountancy, Economics numericals): worked examples in board format, `ng-numerical` and `ng-graph`, derivations, unit and sign traps.
@@ -54,6 +54,7 @@ content/<class>/<stream>/<subject>/<chapter-id>/
     formulas.md      the chapter's formula / facts sheet section (stitched into the subject formula page)
     questions.json   question bank (schemas/questions.schema.json)
     cards.json       swipe deck: 8–15 picture cards (schemas/cards.schema.json, see §4c)
+    fulltext.md      optional: the whole original work, public domain only (see §4f), pictures in art/
 content/<class>/<stream>/<subject>/papers/<id>.json    fixed full papers (exam mode)
 data/classes.json              classes, streams, subjects, live / coming-soon
 data/exams/<class>-<year>.json board dates (recheck cbse.gov.in; update date_checked)
@@ -262,6 +263,14 @@ One Dictionary serves every class and subject (route `#/dictionary`, `#/dictiona
 - **Our own words only:** definitions and examples are written fresh, simple enough for the youngest class that links them; never copied from a dictionary, NCERT's glossary or the textbook's sentences.
 - **Great lines** (admin decision, 7 Dec 2026): memorable lines from the texts students read are entries too (`kind: "quote"`, filter *Great line*). `word` = the line; required `by`, `from` (book · text, or poem and year), `use` (how to use it in an exam answer: an article or speech opening, a theme answer); `short` = what it means; `senses[0].meaning` = who says it, when, and why it matters. Link it in notes where the text says it: `[[For learning there is no age bar]]`. **Copyright:** a full line (up to two lines) only when the work is out of copyright (author long dead, e.g. Keats, Shakespeare, Wordsworth; set `"full_line": true`); for a work still in copyright, or a modern translation, only a short key phrase of at most **8 words** (build-index enforces it). If unsure of a work's status, treat it as in copyright. 1–3 great lines per text; never invent or misattribute a quote.
 - `node scripts/build-index.mjs` fails on a link without an entry, a duplicate id, an entry in the wrong letter file or a `related` id that doesn't exist, and writes `data/dictionary-index.json`.
+
+### 4f. Full texts (admin decision, 8 Dec 2026: language subjects, all classes)
+A chapter whose text is **free to copy** gets the whole original work: `fulltext.md` in the chapter folder + `chapter.json → full_text`. The chapter's Read tab then shows a **Full text** button beside *Read full screen* and *Cards*; it opens `#/…/<chapter>/text`, the reader in full screen (same Aa, Pages, highlights).
+- **Free means free in India and in the US** (the site is served from GitHub Pages in the US). India: the author (and translator) died more than 60 years ago (before 1966 for 2026), or an anonymous work first published more than 60 years ago. US: first published before 1931 (95 years). Or an open licence (CC BY / CC BY-SA, credited). A modern translation of an old work is **not** free; use an old translation or none. If unsure, it is not free: notes only.
+- **Full means the whole work** NCERT took the chapter from (the whole poem or book section, not the textbook extract), from a reliable edition: Project Gutenberg, Wikisource, Standard Ebooks. Copy it faithfully (spelling of the edition kept); drop the source's licence boilerplate. `full_text`: `title`, `author`, `author_died`, `translator`, `published`, `relation` (how the chapter relates, e.g. "The textbook prints lines 1–24 of Book I"), `source`, `source_url`, `licence`, `reason` (one line: why free in India and the US).
+- `fulltext.md` is plain Markdown: `##` for books / parts / chapters, verse inside `<div class="verse">` (blank line after the opening tag and before `</div>`) with a `\` at the end of each line inside a stanza, no `ng-` blocks, no `[[…]]`, no links (the source link is printed from `source_url`).
+- **Pictures:** public-domain paintings, portraits and historical photos tied to the text (Wikimedia Commons; check the file page says public domain in the US and the source country). Saved in the chapter's `art/` folder, about 1000 px wide, ≤ 400 KB; shown with `<figure class="art"><img src="art/<name>.jpg" alt="…"><figcaption>Title, creator, date. Public domain, via Wikimedia Commons.</figcaption></figure>` and listed in `full_text.images` (file, title, creator, date, licence, source_url). build-index checks all of this.
+- Texts still in copyright keep notes only. The audit of every chapter, with sources and reasons, is in `status/full-texts.md`.
 
 ## 5. questions.json (see schemas/questions.schema.json)
 `type`: mcq | ar | case | vsa2 | sa3 | la5. A–R uses the standard four options; Maths option D is "A is false but R is true". Case questions have `parts[]`, each with its own marks. Written answers need `model_answer` + `scheme[]` whose marks add up to `marks`. Every written and case question has a `hint` (one nudge, not the answer).

@@ -19,6 +19,7 @@ export async function chapter(route) {
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
   if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch }); }
+  if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch }); }
@@ -87,7 +88,7 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key));
       mountProgress(panel, key);
     } else {
-      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
+      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${fullTextButton(ctx)}${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -131,6 +132,13 @@ async function renderTab(tab, ctx) {
 }
 
 /** "Cards" button at the top of Read and Must know (only when the chapter has a deck). */
+// Full text: the whole original work, only where it is public domain or openly licensed (chapter.json → full_text).
+function fullTextButton({ cls, stream, sub, ch, unit }) {
+  if (!ch.items?.fulltext) return '';
+  const ft = ch.full_text || {};
+  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'text')}" style="--unit:#${unit.colour}" title="${esc(ft.title || 'Full text')}${ft.author ? ' · ' + esc(ft.author) : ''}">${icon('note')} Full text</a>`;
+}
+
 function cardsButton({ cls, stream, sub, ch, unit }) {
   if (!ch.items?.cards) return '';
   return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}" style="--unit:#${unit.colour}">${icon('cards')} Cards <span class="t-2 tnum">${ch.cards}</span></a>`;

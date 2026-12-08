@@ -49,6 +49,7 @@ export const data = {
   notes: (subject, chapterId) => getText(`${subject.path}/${chapterId}/notes.md`),
   mustknow: (subject, chapterId) => getText(`${subject.path}/${chapterId}/mustknow.md`),
   formulas: (subject, chapterId) => getText(`${subject.path}/${chapterId}/formulas.md`),
+  fulltext: (subject, chapterId) => getText(`${subject.path}/${chapterId}/fulltext.md`),
   questions: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/questions.json`),
   cards: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/cards.json`),
   mindTools: () => getJSON('data/mind-tools.json'),

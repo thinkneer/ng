@@ -1,5 +1,6 @@
 // Reading mode: full-screen, distraction-free view of a chapter's notes (+ formula sheet).
 // Route: #/<class>/<stream>/<subject>/<chapter>/read
+// Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
 import { html, raw, icon, esc, emptyState, haptic, openSheet } from '../ui.js';
 import { data, routeFor } from '../data.js';
@@ -11,20 +12,21 @@ const DEFAULTS = { size: 18, font: 'serif', paper: 'auto', mode: 'scroll' };
 const prefs = () => ({ ...DEFAULTS, ...store.get('reader', {}) });
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export async function reader({ cls, stream, sub, unit, ch }) {
+export async function reader({ cls, stream, sub, unit, ch, text = false }) {
   const all = data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
-  const posKey = `reader.pos.${sub.id}/${ch.id}`;
+  const posKey = `reader.pos.${sub.id}/${ch.id}${text ? '/text' : ''}`;
+  const ft = text ? (ch.full_text || {}) : null;
   const p = prefs();
 
   return {
-    title: `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
-    html: html`<div class="rd" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
+    title: text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
+    html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
       <header class="rd__top" id="rd-top">
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
-        <div class="rd__title truncate"><span class="rd__title-sub">Ch ${ch.number} · </span>${ch.title}</div>
+        <div class="rd__title truncate">${text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
           <button class="icon-btn" type="button" data-contents aria-label="Contents">${raw(icon('menu'))}</button>
           <button class="icon-btn" type="button" data-aa aria-label="Text and page settings"><span class="rd__aa">Aa</span></button>
@@ -32,10 +34,10 @@ export async function reader({ cls, stream, sub, unit, ch }) {
       </header>
       <div class="rd__stage" id="rd-stage">
         <article class="rd__book" id="rd-book">
-          <div class="rd__unit">${sub.name} · Unit ${unit.id} · ${unit.name}</div>
-          <h1 class="rd__h1">${ch.title}</h1>
+          ${text ? raw(fullTextHead(ft, ch)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
-          <nav class="rd__nav" aria-label="Chapters">
+          ${text ? raw(fullTextFoot(ft, routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'))) : ''}
+          <nav class="rd__nav" aria-label="Chapters"${text ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
             ${next ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, next.id, 'read')}"><span class="truncate">Ch ${next.number} · ${esc(next.title)}</span>${icon('chevronRight')}</a>`) : ''}
           </nav>
@@ -57,7 +59,7 @@ export async function reader({ cls, stream, sub, unit, ch }) {
       applyPaper(rd, prefs().paper);
 
       // ----- content -----
-      const [notes, formulas] = await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
+      const [notes, formulas] = text ? [await data.fulltext(sub, ch.id).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
       if (!notes && !formulas) {
         content.innerHTML = String(emptyState({ icon: 'book', title: 'Nothing to read yet', text: 'Notes for this chapter are on their way.', action: `<a class="btn btn--secondary" href="${base}">Back to chapter</a>` }));
       } else {
@@ -69,7 +71,12 @@ export async function reader({ cls, stream, sub, unit, ch }) {
           R.minutes = Math.max(1, Math.round((content.textContent.match(/\S+/g) || []).length / 200));
         };
         content.replaceChildren();
-        if (notes) { const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: `${sub.id}/${ch.id}`, base } }); content.appendChild(n); attach(n, `${sub.id}/${ch.id}/${ch.items?.notes ? 'notes' : 'mustknow'}`); }
+        if (notes) {
+          const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: `${sub.id}/${ch.id}`, base } });
+          // pictures in fulltext.md are written art/<file>; they live in the chapter folder
+          if (text) n.querySelectorAll('img').forEach((img) => { const src = img.getAttribute('src') || ''; if (/^art\/[\w.-]+$/.test(src)) { img.src = `${sub.path}/${ch.id}/${src}`; img.loading = 'lazy'; img.decoding = 'async'; } else img.remove(); });
+          content.appendChild(n); attach(n, `${sub.id}/${ch.id}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
+        }
         if (formulas) {
           const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = 'Formula sheet';
           const holder = document.createElement('div');
@@ -94,7 +101,7 @@ export async function reader({ cls, stream, sub, unit, ch }) {
         bar.style.width = (done * 100).toFixed(1) + '%';
       };
       let saveT;
-      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(posKey, f); store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
+      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(posKey, f); if (!text) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
       const goTo = (n, animate = true) => {
         R.page = Math.max(0, Math.min(R.pages - 1, n));
         book.style.transition = animate && !reduced() ? '' : 'none';
@@ -189,6 +196,8 @@ export async function reader({ cls, stream, sub, unit, ch }) {
       const leave = async () => { if (isFull()) { try { await (document.exitFullscreen?.() || document.webkitExitFullscreen?.()); } catch { /* ignore */ } } setImmersive(false); };
       fullBtn.addEventListener('click', () => (rd.classList.contains('is-full') ? leave() : enter()));
       exitBtn.addEventListener('click', leave);
+      // Full text opens full screen: the browser's full screen where the tap that opened it still allows it, the in-page view anyway.
+      if (text) enter();
       const onFsChange = () => { if (!isFull() && rd.classList.contains('is-full')) setImmersive(false); };
       document.addEventListener('fullscreenchange', onFsChange);
       document.addEventListener('webkitfullscreenchange', onFsChange);
@@ -202,8 +211,8 @@ export async function reader({ cls, stream, sub, unit, ch }) {
         if (e.key === 'Escape') { if (rd.classList.contains('is-full')) leave(); else location.hash = base; }
         else if (pages && ['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); goTo(R.page + 1); }
         else if (pages && ['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); goTo(R.page - 1); }
-        else if (!pages && e.key === 'ArrowRight' && next) location.hash = routeFor(cls.id, stream.id, sub.id, next.id, 'read');
-        else if (!pages && e.key === 'ArrowLeft' && prev) location.hash = routeFor(cls.id, stream.id, sub.id, prev.id, 'read');
+        else if (!pages && !text && e.key === 'ArrowRight' && next) location.hash = routeFor(cls.id, stream.id, sub.id, next.id, 'read');
+        else if (!pages && !text && e.key === 'ArrowLeft' && prev) location.hash = routeFor(cls.id, stream.id, sub.id, prev.id, 'read');
         else if (e.key === 'f') fullBtn.click();
       };
       document.addEventListener('keydown', onKey);
@@ -216,6 +225,16 @@ export async function reader({ cls, stream, sub, unit, ch }) {
       };
     },
   };
+}
+
+/* ---------- full text: title page and source note ---------- */
+function fullTextHead(ft, ch) {
+  const by = [ft.author, ft.translator ? `translated by ${ft.translator}` : '', ft.published].filter(Boolean).map(esc).join(' · ');
+  return `<div class="rd__unit">Full text</div><h1 class="rd__h1">${esc(ft.title || ch.title)}</h1>${by ? `<p class="rd__by">${by}</p>` : ''}${ft.relation ? `<p class="rd__rel">${esc(ft.relation)}</p>` : ''}`;
+}
+function fullTextFoot(ft, notesHref) {
+  const src = ft.source_url && /^https:\/\//.test(ft.source_url) ? `<a href="${esc(ft.source_url)}" target="_blank" rel="noopener">${esc(ft.source || 'source')}</a>` : esc(ft.source || '');
+  return `<footer class="rd__source"><p><strong>Source:</strong> ${src}.</p><p><strong>Why it is free to read:</strong> ${esc(ft.reason || '')}</p><p><a class="btn btn--plain btn--sm" href="${notesHref}">Back to the notes</a></p></footer>`;
 }
 
 /* ---------- Aa sheet: size · font · paper · layout ---------- */

@@ -85,6 +85,21 @@
 .rd .prose code, .rd .prose pre { font-family: var(--font-mono); }
 .rd .box__label, .rd .marks-tag, .rd .badge { font-family: var(--font-sans); }
 .rd__divider { font-size: 1.5em; font-weight: 700; margin: var(--s-12) 0 var(--s-4); padding-top: var(--s-6); border-top: 2px solid var(--sep); letter-spacing: -0.01em; }
+/* Full text (#/…/text): a book page. Verse keeps its line breaks; pictures sit in the text with a credit line. */
+.rd--text .rd__nav { display: none; }
+.rd__by { font-style: italic; color: var(--ink-2, var(--text-2)); margin: calc(-1 * var(--s-4)) 0 var(--s-3); }
+.rd__rel { font-family: var(--font-sans); font-size: 0.8rem; color: var(--ink-2, var(--text-2)); padding: var(--s-2) var(--s-3); border-left: 3px solid var(--unit, var(--accent)); background: var(--fill); border-radius: 0 var(--r-sm) var(--r-sm) 0; margin-bottom: var(--s-8); }
+.rd--text .prose h2 { font-size: 1.15em; letter-spacing: 0.06em; text-transform: uppercase; margin: var(--s-10) 0 var(--s-5); }
+.rd--text .prose h3 { text-align: center; font-style: italic; font-weight: 600; }
+.rd--text .prose p { hyphens: auto; }
+.rd--text .prose .verse p { text-indent: 0; margin: 0 0 1.1em; line-height: 1.55; }
+.rd--text .prose .line-no { float: right; font-family: var(--font-sans); font-size: 0.65em; color: var(--text-3); opacity: 0.6; }
+.rd--text .prose figure.art { margin: var(--s-8) 0; text-align: center; break-inside: avoid; }
+.rd--text .prose figure.art img { display: block; max-width: 100%; max-height: 70vh; height: auto; margin: 0 auto; border-radius: 4px; }
+.rd--text .prose figure.art figcaption { font-family: var(--font-sans); font-size: 0.72rem; line-height: 1.4; margin-top: var(--s-2); opacity: 0.8; }
+.rd[data-mode="pages"].rd--text .prose figure.art img { max-height: 55vh; }
+.rd__source { font-family: var(--font-sans); font-size: 0.8rem; margin-top: var(--s-12); padding-top: var(--s-5); border-top: 1px solid var(--sep); }
+.rd__source p { margin: 0 0 var(--s-2); }
 .rd__nav { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-3); margin-top: var(--s-12); padding-top: var(--s-6); border-top: 1px solid var(--sep); font-family: var(--font-sans); }
 .rd__nav .btn { min-width: 0; overflow: hidden; justify-content: flex-start; min-height: 3.25rem; font-size: 0.85rem; background: var(--fill); color: var(--ink); gap: var(--s-1); }
 .rd__nav .btn:last-child { justify-content: flex-end; text-align: right; }

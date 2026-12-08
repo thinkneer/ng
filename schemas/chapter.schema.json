@@ -28,7 +28,37 @@
         "questions": { "$ref": "#/definitions/itemStatus" }
       }
     },
-    "updated": { "type": "string", "format": "date" }
+    "updated": { "type": "string", "format": "date" },
+    "full_text": {
+      "type": "object",
+      "description": "The whole original work behind this chapter, shown by the Full text button (fulltext.md in the chapter folder). Only texts free in India and in the US (CLAUDE.md §4f).",
+      "required": ["title", "author", "source", "source_url", "licence", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "description": "Title of the full work, e.g. 'Endymion: A Poetic Romance'" },
+        "author": { "type": "string" },
+        "author_died": { "type": "integer", "description": "Year the author died (India: public domain from 1 January, 61 years after)" },
+        "translator": { "type": "string", "description": "Translator as the source credits them, or 'anonymous'" },
+        "published": { "type": "string", "description": "First publication of this text or translation, e.g. '1818'" },
+        "relation": { "type": "string", "maxLength": 300, "description": "How the textbook chapter relates to the full work (shown at the top)" },
+        "source": { "type": "string", "description": "e.g. 'Project Gutenberg eBook #24280'" },
+        "source_url": { "type": "string", "pattern": "^https://" },
+        "licence": { "type": "string", "enum": ["public-domain", "cc-by", "cc-by-sa"] },
+        "reason": { "type": "string", "description": "Why it is free in India and in the US (the site is served from the US)" },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["file", "title", "creator", "licence", "source_url"], "additionalProperties": false,
+            "properties": {
+              "file": { "type": "string", "pattern": "^art/[a-z0-9-]+\\.(jpg|png)$" },
+              "title": { "type": "string" }, "creator": { "type": "string" }, "date": { "type": "string" },
+              "licence": { "type": "string", "enum": ["public-domain", "cc0", "cc-by", "cc-by-sa"] },
+              "source_url": { "type": "string", "pattern": "^https://" }
+            }
+          }
+        }
+      }
+    }
   },
   "definitions": {
     "itemStatus": { "type": "string", "enum": ["draft", "ready", "reviewed"] }

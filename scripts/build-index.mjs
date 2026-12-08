@@ -231,6 +231,7 @@ if (classes) {
                 const outCh = { id: ch.id, number: perUnit ? chIdx + 1 : ch.number, title: ch.title, unit: unit.id, items: {}, marks_hint: null, summary: null, questions: 0, question_types: {} };
                 if (existsSync(chDir) && statSync(chDir).isDirectory()) {
                   const chJsonPath = join(chDir, 'chapter.json');
+                  let fullMeta = null;
                   if (existsSync(chJsonPath)) {
                     const c = readJSON(chJsonPath);
                     if (validate('chapter', chJsonPath, c)) {
@@ -239,6 +240,7 @@ if (classes) {
                       outCh.marks_hint = c.marks_hint ?? null;
                       outCh.summary = c.summary ?? null;
                       outCh.diagrams = c.diagrams ?? [];
+                      fullMeta = c.full_text ?? null;
                     }
                   } else {
                     warn(chDir, 'chapter folder without chapter.json');
@@ -260,6 +262,16 @@ if (classes) {
                       if (item === 'notes') outCh.read_minutes = Math.max(1, Math.round((text.match(/\S+/g) || []).length / 200));
                     }
                   }
+                  // Full text (CLAUDE.md §4f): the whole original work, public domain / open licence only
+                  const ftPath = join(chDir, 'fulltext.md');
+                  if (existsSync(ftPath)) {
+                    if (!fullMeta) err(ftPath, 'fulltext.md needs chapter.json → full_text (title, author, source, source_url, licence, reason)');
+                    else {
+                      const words = checkFullText(ftPath, chDir, fullMeta);
+                      outCh.items.fulltext = true;
+                      outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, minutes: Math.max(1, Math.round(words / 230)) };
+                    }
+                  } else if (fullMeta) err(chJsonPath, 'full_text is set but the chapter has no fulltext.md');
                   const cPath = join(chDir, 'cards.json');
                   if (existsSync(cPath)) {
                     const cards = readJSON(cPath);
@@ -363,6 +375,29 @@ function checkMustknow(path) {
   const words = (text.match(/\S+/g) || []).length;
   if (words > 1400) warn(path, `mustknow is ${words} words; the cap is about one screen per heading (~1200 words)`);
 }
+// fulltext.md: plain Markdown (headings, paragraphs, <div class="verse"> blocks, <figure class="art"> pictures).
+// No interactive blocks, no dictionary links, no links to other sites, pictures only from the chapter's art/ folder
+// and each one listed with its credit in full_text.images.
+function checkFullText(path, chDir, meta) {
+  const src = readFileSync(path, 'utf8');
+  if (/^```ng-/m.test(src)) err(path, 'no ng- blocks in fulltext.md (it is the original text only)');
+  if (/\[\[[^\]\n]+\]\]/.test(src)) err(path, 'no dictionary links [[…]] in fulltext.md');
+  if (/<script|<iframe|<object|<embed|\son\w+=/i.test(src)) err(path, 'scripts, frames and event attributes are not allowed');
+  if (/\]\(https?:|href="https?:/i.test(src)) err(path, 'no links in fulltext.md (the source link comes from full_text.source_url)');
+  const listed = new Map((meta.images || []).map((i) => [i.file, i]));
+  for (const m of src.matchAll(/<img\b[^>]*>/gi)) {
+    const tag = m[0], file = (tag.match(/\ssrc="([^"]+)"/) || [])[1];
+    if (!file || !/^art\/[a-z0-9-]+\.(jpg|png)$/.test(file)) { err(path, `picture src must be art/<name>.jpg|png: ${tag.slice(0, 80)}`); continue; }
+    if (!/\salt="[^"]{3,}"/.test(tag)) err(path, `picture ${file} needs alt text`);
+    if (!existsSync(join(chDir, file))) err(path, `picture ${file} not found in the chapter folder`);
+    else if (statSync(join(chDir, file)).size > 400 * 1024) err(path, `picture ${file} is over 400 KB; resize it (about 1000 px wide)`);
+    if (!listed.has(file)) err(path, `picture ${file} is not listed with its credit in chapter.json → full_text.images`);
+    listed.delete(file);
+  }
+  for (const f of listed.keys()) warn(path, `full_text.images lists ${f} but fulltext.md does not show it`);
+  return (src.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length;
+}
+
 function checkNotes(path, verbatim = false) {
   const text = proseOf(readFileSync(path, 'utf8'));
   checkDirectives(path, text);
