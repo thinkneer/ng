@@ -1,0 +1,1600 @@
+{
+ "$schema": "../schemas/library.schema.json",
+ "updated": "2026-12-08",
+ "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
+ "shelves": [
+  {
+   "id": "en-9",
+   "lang": "en",
+   "level": "9",
+   "title": "Class 9",
+   "note": "*Kaveri*, the new NCERT book (2026–27), and its self-reading pieces."
+  },
+  {
+   "id": "en-10",
+   "lang": "en",
+   "level": "10",
+   "title": "Class 10",
+   "note": "Being filled: the Class 10 English shelf comes with the subject."
+  },
+  {
+   "id": "en-11",
+   "lang": "en",
+   "level": "11",
+   "title": "Class 11",
+   "note": "Being filled."
+  },
+  {
+   "id": "en-12",
+   "lang": "en",
+   "level": "12",
+   "title": "Class 12",
+   "note": "*Flamingo* and *Vistas* (CBSE 2026–27)."
+  },
+  {
+   "id": "en-beyond",
+   "lang": "en",
+   "level": "beyond",
+   "title": "Beyond school",
+   "note": "Classics worth reading for their own sake."
+  },
+  {
+   "id": "hi-9",
+   "lang": "hi",
+   "level": "9",
+   "title": "Class 9",
+   "note": "*गंगा*, कक्षा 9 की नई NCERT पुस्तक (2026–27)।"
+  },
+  {
+   "id": "hi-10",
+   "lang": "hi",
+   "level": "10",
+   "title": "Class 10",
+   "note": "जल्द।"
+  },
+  {
+   "id": "hi-11",
+   "lang": "hi",
+   "level": "11",
+   "title": "Class 11",
+   "note": "जल्द।"
+  },
+  {
+   "id": "hi-12",
+   "lang": "hi",
+   "level": "12",
+   "title": "Class 12",
+   "note": "जल्द।"
+  },
+  {
+   "id": "hi-beyond",
+   "lang": "hi",
+   "level": "beyond",
+   "title": "Beyond school",
+   "note": "वे रचनाएँ जो हर पाठक को पढ़नी चाहिए।"
+  }
+ ],
+ "authors": [
+  {
+   "id": "william-shakespeare",
+   "name": "William Shakespeare",
+   "lang": "en",
+   "born": 1564,
+   "died": 1616,
+   "line": "The playwright of Stratford whose 37 plays and 154 sonnets shaped the English language.",
+   "bio": "Shakespeare grew up in Stratford-upon-Avon, a market town in England, and made his name in London as an actor, a poet and the main writer for the Globe theatre's company. In about twenty-five years he wrote tragedies such as *Hamlet*, *Macbeth* and *King Lear*, comedies such as *Twelfth Night*, history plays and 154 sonnets.\n\nHe gave English hundreds of words and phrases that people still use without knowing where they came from. Read him aloud: his lines were written to be spoken.",
+   "colour": "7A2E2E"
+  },
+  {
+   "id": "william-wordsworth",
+   "name": "William Wordsworth",
+   "lang": "en",
+   "born": 1770,
+   "died": 1850,
+   "line": "The poet of the Lake District who wrote of daffodils, mountains and the growth of a mind.",
+   "bio": "Wordsworth was born in Cockermouth in the Lake District of England and spent most of his life among its lakes and hills. In 1798 he and his friend Samuel Taylor Coleridge published *Lyrical Ballads*, which began the Romantic age in English poetry: plain words, ordinary people and nature as a teacher.\n\nHe said poetry is \"emotion recollected in tranquillity\": you feel something strongly, then write it down later in calm. He became Poet Laureate in 1843.",
+   "colour": "2E6B4F"
+  },
+  {
+   "id": "john-keats",
+   "name": "John Keats",
+   "lang": "en",
+   "born": 1795,
+   "died": 1821,
+   "line": "The Romantic poet of beauty who wrote his great odes in one year and died at 25.",
+   "bio": "Keats was the son of a London stable keeper and trained to be a surgeon before he gave his life to poetry. His long poem *Endymion* (1818) opens with the line Class 12 students know, \"A thing of beauty is a joy for ever\". Critics mocked it, and he kept writing.\n\nIn 1819 he wrote the odes that made him immortal: *To a Nightingale*, *On a Grecian Urn*, *To Autumn*. He fell ill with tuberculosis and died in Rome in 1821, aged 25.",
+   "colour": "8A3B6B"
+  },
+  {
+   "id": "rabindranath-tagore",
+   "name": "Rabindranath Tagore",
+   "lang": "en",
+   "born": 1861,
+   "died": 1941,
+   "line": "Poet, painter and teacher of Santiniketan; the first non-European Nobel laureate in literature.",
+   "bio": "Tagore was born in Kolkata into a family of thinkers and artists. He wrote poems, songs, stories, novels and plays mostly in Bengali, and composed the national anthems of India and Bangladesh.\n\nIn 1913 he won the Nobel Prize in Literature for *Gitanjali*, prose poems he translated into English himself: the first time the prize went outside Europe. He founded a school at Santiniketan that grew into Visva-Bharati University, where classes were often held under the trees.",
+   "colour": "B5651D"
+  },
+  {
+   "id": "arthur-conan-doyle",
+   "name": "Arthur Conan Doyle",
+   "lang": "en",
+   "born": 1859,
+   "died": 1930,
+   "line": "The Scottish doctor who created Sherlock Holmes, the most famous detective in fiction.",
+   "bio": "Conan Doyle was born in Edinburgh, studied medicine and wrote stories while waiting for patients. In 1887 *A Study in Scarlet* introduced Sherlock Holmes and his friend Dr Watson, who tells the stories.\n\nHolmes solves crimes by noticing small facts other people miss and reasoning step by step. Doyle wrote four novels and fifty-six short stories about him, and also history, adventure and science fiction.",
+   "colour": "34495E"
+  },
+  {
+   "id": "dh-lawrence",
+   "name": "D. H. Lawrence",
+   "lang": "en",
+   "born": 1885,
+   "died": 1930,
+   "line": "The miner's son from Nottinghamshire who wrote about families, desire and the pull of money.",
+   "bio": "David Herbert Lawrence grew up in Eastwood, a coal-mining town in England, the son of a miner and a former teacher. His novel *Sons and Lovers* (1913) drew on that childhood.\n\nHe wrote novels, poems, travel books and short stories, among them *The Rocking-Horse Winner* (1926), about a boy who tries to win the money his mother craves. He travelled widely and died in France in 1930.",
+   "colour": "5D4037"
+  },
+  {
+   "id": "anton-chekhov",
+   "name": "Anton Chekhov",
+   "lang": "en",
+   "born": 1860,
+   "died": 1904,
+   "line": "The Russian doctor whose quiet short stories and plays changed how stories are told.",
+   "bio": "Chekhov was born in Taganrog in southern Russia, the grandson of a serf. He trained as a doctor and wrote comic sketches to support his family, then hundreds of short stories and four great plays, among them *The Seagull* and *The Cherry Orchard*.\n\nHis stories often have no big plot: people talk, hope and misunderstand each other, and the meaning is left for the reader. The English translations of Constance Garnett (1861–1946) brought him to the English-speaking world.",
+   "colour": "3E5C76"
+  },
+  {
+   "id": "o-henry",
+   "name": "O. Henry",
+   "lang": "en",
+   "born": 1862,
+   "died": 1910,
+   "line": "The American master of the short story with a twist at the end.",
+   "bio": "O. Henry was the pen name of William Sydney Porter, born in North Carolina. He worked as a pharmacist, a bank clerk and a journalist, and began writing stories in prison after being convicted of taking bank money.\n\nIn New York he wrote hundreds of stories about clerks, shop girls and dreamers, famous for their surprise endings. *The Gift of the Magi* (1905) and *The Last Leaf* (1907) are two of the best loved.",
+   "colour": "6A4C93"
+  },
+  {
+   "id": "john-galsworthy",
+   "name": "John Galsworthy",
+   "lang": "en",
+   "born": 1867,
+   "died": 1933,
+   "line": "English novelist and playwright of *The Forsyte Saga*; Nobel laureate 1932.",
+   "bio": "Galsworthy was born into a wealthy family in Surrey, England, and trained as a lawyer before turning to writing. His novels about the Forsyte family show how money and property shape people's lives.\n\nHis short story *Quality* (1912) is about a bootmaker who refuses to cut corners even when it ruins him. He won the Nobel Prize in Literature in 1932.",
+   "colour": "4E6E5D"
+  },
+  {
+   "id": "sarojini-naidu",
+   "name": "Sarojini Naidu",
+   "lang": "en",
+   "born": 1879,
+   "died": 1949,
+   "line": "The Nightingale of India: poet, freedom fighter and India's first woman governor of a state.",
+   "bio": "Sarojini Naidu was born in Hyderabad and was writing poetry in English as a girl. Her collections *The Golden Threshold* (1905) and *The Bird of Time* (1912) are full of the colours and sounds of Indian life, as in *In the Bazaars of Hyderabad*.\n\nShe joined the freedom movement beside Gandhi, became President of the Indian National Congress in 1925 and, after independence, Governor of the United Provinces, the first woman to govern an Indian state.",
+   "colour": "B03A62"
+  },
+  {
+   "id": "toru-dutt",
+   "name": "Toru Dutt",
+   "lang": "en",
+   "born": 1856,
+   "died": 1877,
+   "line": "The young Bengali poet who wrote in English and French and died at 21.",
+   "bio": "Toru Dutt was born in Kolkata and studied in France and England, so she wrote in English and French as easily as in Bengali. She translated French poetry and retold Indian legends in English verse.\n\nShe died of tuberculosis at 21. Her *Ancient Ballads and Legends of Hindustan* (1882), with the much-loved *Our Casuarina Tree*, was published after her death.",
+   "colour": "7E5A9B"
+  },
+  {
+   "id": "thomas-hood",
+   "name": "Thomas Hood",
+   "lang": "en",
+   "born": 1799,
+   "died": 1845,
+   "line": "English poet of humour and feeling, remembered for *I Remember, I Remember*.",
+   "bio": "Hood was born in London and worked as an engraver and magazine editor. He was famous for comic verse full of puns, but also wrote serious poems about the poor, such as *The Song of the Shirt* (1843).\n\n*I Remember, I Remember* (1826) looks back at the house where he was born and asks why he feels further from heaven now than as a boy.",
+   "colour": "5B6770"
+  },
+  {
+   "id": "gabriel-garcia-marquez",
+   "name": "Gabriel García Márquez",
+   "lang": "en",
+   "born": 1927,
+   "died": 2014,
+   "line": "The Colombian storyteller of magical realism; Nobel laureate 1982.",
+   "bio": "García Márquez was born in Aracataca, Colombia, and was brought up by his grandparents, whose stories fed his books. He worked for years as a journalist.\n\n*One Hundred Years of Solitude* (1967) tells the story of a family and its town over a century, mixing the everyday and the magical. He won the Nobel Prize in Literature in 1982. His work is in copyright, so only our notes and the list of his books appear here.",
+   "colour": "C0392B"
+  },
+  {
+   "id": "alphonse-daudet",
+   "name": "Alphonse Daudet",
+   "lang": "en",
+   "born": 1840,
+   "died": 1897,
+   "line": "The French storyteller of Provence who wrote *The Last Lesson*.",
+   "bio": "Daudet was born in Nîmes in the south of France and went to Paris at 17 to become a writer. His *Letters from My Windmill* (1869) are gentle, funny stories of life in Provence.\n\nAfter France lost Alsace and Lorraine to Prussia in 1871, he wrote *The Last Lesson* (in *Contes du lundi*, 1873): a boy's last French class before German is ordered in the schools.",
+   "colour": "2C5F8A"
+  },
+  {
+   "id": "selma-lagerlof",
+   "name": "Selma Lagerlöf",
+   "lang": "en",
+   "born": 1858,
+   "died": 1940,
+   "line": "Swedish novelist of legends and farm life; the first woman to win the Nobel Prize in Literature.",
+   "bio": "Lagerlöf grew up on a farm called Mårbacka in Värmland, Sweden, listening to her grandmother's tales. She worked as a teacher until her first novel, *Gösta Berling's Saga* (1891), made her name.\n\nShe wrote *The Wonderful Adventures of Nils* to teach Swedish children geography, and in 1909 became the first woman to win the Nobel Prize in Literature. *The Rattrap* shows her belief that kindness can wake the good in anyone.",
+   "colour": "2E7D6B"
+  },
+  {
+   "id": "zitkala-sa",
+   "name": "Zitkála-Šá",
+   "lang": "en",
+   "born": 1876,
+   "died": 1938,
+   "line": "Yankton Dakota writer, musician and campaigner for the rights of Native Americans.",
+   "bio": "Zitkála-Šá (Red Bird) was born on the Yankton reservation in South Dakota. At eight she was taken to a missionary boarding school in Indiana, where her long hair was cut: the story in Class 12 *Memories of Childhood*.\n\nShe became a violinist, a teacher and a writer; her essays in *The Atlantic Monthly* (1900) were among the first by a Native American woman to tell her own story. She co-wrote an opera and founded the National Council of American Indians in 1926.",
+   "colour": "9C4A1A"
+  },
+  {
+   "id": "robert-frost",
+   "name": "Robert Frost",
+   "lang": "en",
+   "born": 1874,
+   "died": 1963,
+   "line": "The American poet of New England farms and hard choices; four Pulitzer Prizes.",
+   "bio": "Frost was born in San Francisco and spent most of his life farming and teaching in New England. His poems use the speech of ordinary people and simple country scenes to ask large questions.\n\nHe won four Pulitzer Prizes and read a poem at President Kennedy's inauguration in 1961. *A Roadside Stand* (1936) is in US copyright until the end of 2031, so it is listed here without the text.",
+   "colour": "4A6741"
+  },
+  {
+   "id": "kamala-das",
+   "name": "Kamala Das",
+   "lang": "en",
+   "born": 1934,
+   "died": 2009,
+   "line": "The Malayali poet whose honest English poems spoke of love, loss and a woman's inner life.",
+   "bio": "Kamala Das was born in Punnayurkulam, Kerala, into a family of writers. She wrote in English and, as Madhavikutty, in Malayalam.\n\nHer poems are direct and personal; *My Mother at Sixty-six* turns one drive to the airport into a poem about the fear of losing a parent. Her work is in copyright: our notes cover it, the text is in your NCERT book.",
+   "colour": "8E44AD"
+  },
+  {
+   "id": "pablo-neruda",
+   "name": "Pablo Neruda",
+   "lang": "en",
+   "born": 1904,
+   "died": 1973,
+   "line": "The Chilean poet of love and politics; Nobel laureate 1971.",
+   "bio": "Neruda was born in Parral, Chile, as Ricardo Eliécer Neftalí Reyes Basoalto and took his pen name as a teenager. He wrote love poems, odes to everyday things and great political poems, and served as a diplomat.\n\nHe won the Nobel Prize in Literature in 1971. *Keeping Quiet* asks the whole world to be still for a count of twelve.",
+   "colour": "1F6F8B"
+  },
+  {
+   "id": "pearl-s-buck",
+   "name": "Pearl S. Buck",
+   "lang": "en",
+   "born": 1892,
+   "died": 1973,
+   "line": "The American writer raised in China; Nobel laureate 1938.",
+   "bio": "Pearl Buck grew up in China, the daughter of missionaries, and spoke Chinese before English. Her novel *The Good Earth* (1931) about a Chinese farming family won the Pulitzer Prize.\n\nIn 1938 she became the first American woman to win the Nobel Prize in Literature. *The Enemy* sets a doctor's duty against his country's war.",
+   "colour": "A04E2E"
+  },
+  {
+   "id": "sudha-murty",
+   "name": "Sudha Murty",
+   "lang": "en",
+   "born": 1950,
+   "died": null,
+   "line": "Engineer, teacher and storyteller whose simple stories carry big values.",
+   "bio": "Sudha Murty was born in Shiggaon, Karnataka. She was the first woman engineer hired by the truck maker TELCO, later taught computer science and led the Infosys Foundation's work for schools and hospitals.\n\nShe writes in Kannada and English, often about her own family, as in *How I Taught My Grandmother to Read*. Her work is in copyright: our notes cover it.",
+   "colour": "C76B29"
+  },
+  {
+   "id": "subramania-bharati",
+   "name": "Subramania Bharati",
+   "lang": "en",
+   "born": 1882,
+   "died": 1921,
+   "line": "Mahakavi Bharati: the Tamil poet of freedom, women's rights and the motherland.",
+   "bio": "Bharati was born in Ettayapuram in Tamil Nadu. A poet, journalist and freedom fighter, he wrote fiery songs against British rule and for the equality of women and of all castes.\n\nHis poems in Tamil are free to read; the English version in Class 9 is a modern translation, so it is not shown here.",
+   "colour": "D35400"
+  },
+  {
+   "id": "kalki",
+   "name": "Kalki Krishnamurthy",
+   "lang": "en",
+   "born": 1899,
+   "died": 1954,
+   "line": "The Tamil novelist of *Ponniyin Selvan* and founder of *Kalki* magazine.",
+   "bio": "R. Krishnamurthy, who wrote as Kalki, was born near Mayavaram in Tamil Nadu. He left school to join the freedom movement, then became a journalist and founded the magazine *Kalki* in 1941.\n\nHis historical novels such as *Ponniyin Selvan* are still bestsellers. *The Tiger King* laughs at a Maharaja's vanity. The English version in Class 12 is a modern translation, so only notes appear here.",
+   "colour": "B8860B"
+  },
+  {
+   "id": "charles-swain",
+   "name": "Charles Swain",
+   "lang": "en",
+   "born": 1801,
+   "died": 1874,
+   "line": "The Manchester poet of simple, warm verse; author of *Words*.",
+   "bio": "Charles Swain was born in Manchester, England, and worked as an engraver while writing poems and songs. His verse is plain and musical, about home, kindness and everyday life.\n\nHis short poem *Words* (Class 9, Unit 7) reminds us that words can heal or hurt.",
+   "colour": "6D8B74"
+  },
+  {
+   "id": "kabir",
+   "name": "कबीर",
+   "lang": "hi",
+   "born": 1440,
+   "died": 1518,
+   "line": "काशी के जुलाहे संत-कवि, जिनके दोहे आज भी हर ज़बान पर हैं।",
+   "bio": "कबीर पंद्रहवीं सदी में काशी में रहे और जुलाहे का काम करते थे। वे निर्गुण भक्ति के कवि थे: ईश्वर मंदिर-मस्जिद में नहीं, मन के भीतर है। उन्होंने पाखंड, जात-पाँत और दिखावे पर सीधी, खरी बात कही।\n\nउनकी साखियाँ (दोहे), सबद और रमैनी *बीजक* में संकलित हैं; कई पद गुरु ग्रंथ साहिब में भी हैं। उनके जन्म और मृत्यु के वर्ष परंपरा से माने जाते हैं, पक्के नहीं।",
+   "colour": "8D5524",
+   "native": "Kabir"
+  },
+  {
+   "id": "raidas",
+   "name": "रैदास",
+   "lang": "hi",
+   "born": 1450,
+   "died": 1520,
+   "line": "काशी के संत-कवि, जिन्होंने भक्ति को हर जाति और हर घर तक पहुँचाया।",
+   "bio": "संत रैदास (रविदास) काशी में चमड़े का काम करने वाले परिवार में जन्मे। वे निर्गुण भक्ति के कवि थे और मानते थे कि सच्चा मन ही सबसे बड़ा तीर्थ है; उनकी प्रसिद्ध पंक्ति \"मन चंगा तो कठौती में गंगा\" इसी विचार को कहती है।\n\nउनके चालीस पद गुरु ग्रंथ साहिब में हैं। कक्षा 9 की *गंगा* में उनके पद हैं। उनके वर्ष परंपरा से माने जाते हैं, पक्के नहीं।",
+   "colour": "6E4B8B",
+   "native": "Raidas (Ravidas)"
+  },
+  {
+   "id": "tulsidas",
+   "name": "तुलसीदास",
+   "lang": "hi",
+   "born": 1532,
+   "died": 1623,
+   "line": "*रामचरितमानस* के रचयिता, जिन्होंने राम-कथा को घर-घर की भाषा अवधी में गाया।",
+   "bio": "गोस्वामी तुलसीदास ने संस्कृत की राम-कथा को जन-भाषा अवधी में *रामचरितमानस* के रूप में लिखा (आरंभ 1574 ई. के आसपास, काशी और अयोध्या में)। दोहा-चौपाई में लिखा यह ग्रंथ उत्तर भारत में सबसे अधिक पढ़ा और गाया जाने वाला काव्य है।\n\n*विनय पत्रिका*, *कवितावली*, *गीतावली* और *हनुमान चालीसा* भी उन्हीं की मानी जाती हैं। कक्षा 9 का पाठ *राम-लक्ष्मण-परशुराम संवाद* मानस के बालकांड से है। उनका जन्म-वर्ष विवादित है।",
+   "colour": "C0392B",
+   "native": "Tulsidas"
+  },
+  {
+   "id": "surdas",
+   "name": "सूरदास",
+   "lang": "hi",
+   "born": 1478,
+   "died": 1583,
+   "line": "कृष्ण-भक्ति के कवि, जिनके पदों में बालकृष्ण की लीलाएँ जीवित हो उठती हैं।",
+   "bio": "सूरदास ब्रजभाषा के महान कवि थे, वल्लभाचार्य के शिष्य और अष्टछाप के प्रमुख कवि। परंपरा कहती है कि वे नेत्रहीन थे।\n\nउनके *सूरसागर* में बालकृष्ण की शरारतें, यशोदा का वात्सल्य और गोपियों का विरह इतने सजीव हैं कि वात्सल्य रस के लिए सूर का नाम सबसे पहले लिया जाता है। उनके वर्ष परंपरा से माने जाते हैं।",
+   "colour": "1F618D",
+   "native": "Surdas"
+  },
+  {
+   "id": "mirabai",
+   "name": "मीराबाई",
+   "lang": "hi",
+   "born": 1498,
+   "died": 1547,
+   "line": "राजस्थान की राजकुमारी, जिन्होंने कृष्ण को ही अपना सब कुछ मान लिया।",
+   "bio": "मीरा मेड़ता (राजस्थान) के राठौड़ परिवार में जन्मीं और मेवाड़ के राजघराने में ब्याही गईं। बचपन से ही वे कृष्ण को अपना आराध्य और पति मानती थीं, और परिवार के विरोध के बावजूद भक्ति का मार्ग नहीं छोड़ा।\n\nराजस्थानी और ब्रजभाषा में लिखे उनके पद आज भी भजनों के रूप में गाए जाते हैं। उनके वर्ष परंपरा से माने जाते हैं।",
+   "colour": "AD1457",
+   "native": "Mirabai"
+  },
+  {
+   "id": "rahim",
+   "name": "रहीम",
+   "lang": "hi",
+   "born": 1556,
+   "died": 1627,
+   "line": "अकबर के नवरत्न और नीति के दोहों के कवि।",
+   "bio": "अब्दुर्रहीम ख़ानख़ाना बैरम ख़ाँ के पुत्र थे और अकबर के दरबार के नवरत्नों में गिने जाते थे: सेनापति, विद्वान और दानी।\n\nब्रज और अवधी में लिखे उनके दोहे जीवन की सीख छोटे-से उदाहरण में कह देते हैं, जैसे प्रेम का धागा और पानी का मोल। वे अरबी, फ़ारसी, संस्कृत और तुर्की भी जानते थे।",
+   "colour": "117A65",
+   "native": "Rahim"
+  },
+  {
+   "id": "bharatendu-harishchandra",
+   "name": "भारतेंदु हरिश्चंद्र",
+   "lang": "hi",
+   "born": 1850,
+   "died": 1885,
+   "line": "आधुनिक हिंदी साहित्य के जनक, जिन्होंने 34 वर्ष में युग बदल दिया।",
+   "bio": "भारतेंदु काशी के एक धनी परिवार में जन्मे और केवल 34 वर्ष जिए, पर इतने में ही नाटक, कविता, निबंध और पत्रकारिता से हिंदी को नई दिशा दे दी। इसीलिए उनके समय को *भारतेंदु युग* कहा जाता है।\n\nउनका व्यंग्य नाटक *अंधेर नगरी* (1881) मूर्ख राजा और \"टके सेर भाजी, टके सेर खाजा\" के लिए प्रसिद्ध है। *भारत दुर्दशा* में देश की हालत पर उनकी पीड़ा है।",
+   "colour": "D68910",
+   "native": "Bharatendu Harishchandra"
+  },
+  {
+   "id": "premchand",
+   "name": "प्रेमचंद",
+   "lang": "hi",
+   "born": 1880,
+   "died": 1936,
+   "line": "कथा-सम्राट: किसानों, मज़दूरों और आम घरों की कहानियों के लेखक।",
+   "bio": "प्रेमचंद (धनपत राय श्रीवास्तव) वाराणसी के पास लमही गाँव में जन्मे। उन्होंने पहले उर्दू में नवाब राय के नाम से लिखा; अंग्रेज़ सरकार ने उनका संग्रह *सोज़े वतन* (1908) ज़ब्त कर लिया, तो वे प्रेमचंद बन गए।\n\nउन्होंने लगभग तीन सौ कहानियाँ (*मानसरोवर*) और *सेवासदन*, *निर्मला*, *गबन*, *गोदान* जैसे उपन्यास लिखे। कक्षा 9 का पाठ *दो बैलों की कथा* उन्हीं का है। उनकी 1930 तक छपी रचनाएँ भारत और अमेरिका दोनों में मुक्त हैं; बाद की रचनाएँ अमेरिका में छपने के 95 वर्ष बाद मुक्त होंगी (*दो बैलों की कथा* 1 जनवरी 2027 से)।",
+   "colour": "A0522D",
+   "native": "Premchand"
+  },
+  {
+   "id": "jaishankar-prasad",
+   "name": "जयशंकर प्रसाद",
+   "lang": "hi",
+   "born": 1889,
+   "died": 1937,
+   "line": "छायावाद के स्तंभ और *कामायनी* के कवि।",
+   "bio": "प्रसाद काशी के एक प्रसिद्ध व्यापारी परिवार में जन्मे और घर पर ही संस्कृत, हिंदी, फ़ारसी पढ़ी। वे छायावाद के चार स्तंभों में गिने जाते हैं।\n\nउनका महाकाव्य *कामायनी* (1936) मनु और श्रद्धा की कथा के सहारे मन की यात्रा कहता है। *चंद्रगुप्त* और *स्कंदगुप्त* जैसे ऐतिहासिक नाटक और *आँसू* (1925) भी उनकी प्रसिद्ध रचनाएँ हैं।",
+   "colour": "5D6D7E",
+   "native": "Jaishankar Prasad"
+  },
+  {
+   "id": "nirala",
+   "name": "सूर्यकांत त्रिपाठी 'निराला'",
+   "lang": "hi",
+   "born": 1896,
+   "died": 1961,
+   "line": "छायावाद के विद्रोही कवि, जिन्होंने हिंदी कविता को छंद के बंधन से मुक्त किया।",
+   "bio": "निराला बंगाल के महिषादल (मेदिनीपुर) में जन्मे। जीवन भर ग़रीबी और दुख झेले, पर कविता में अदम्य स्वाभिमान रहा। वे छायावाद के चार स्तंभों में हैं और हिंदी में मुक्त छंद के अग्रदूत।\n\n*जूही की कली*, *सरोज स्मृति*, *राम की शक्ति पूजा* और *वह तोड़ती पत्थर* उनकी प्रसिद्ध रचनाएँ हैं। कक्षा 9 का पाठ *भारति, जय, विजयकरे!* उन्हीं का है।",
+   "colour": "283747",
+   "native": "Suryakant Tripathi Nirala"
+  },
+  {
+   "id": "maithili-sharan-gupt",
+   "name": "मैथिलीशरण गुप्त",
+   "lang": "hi",
+   "born": 1886,
+   "died": 1964,
+   "line": "राष्ट्रकवि, जिनकी *भारत-भारती* ने आज़ादी की लड़ाई में देश को जगाया।",
+   "bio": "गुप्त जी झाँसी के पास चिरगाँव में जन्मे। उनकी *भारत-भारती* (1912) ने भारत के अतीत, वर्तमान और भविष्य पर लिखकर लाखों लोगों में देशप्रेम जगाया; गांधी जी ने उन्हें *राष्ट्रकवि* कहा।\n\n*साकेत* (1932) में उन्होंने रामायण की उपेक्षित उर्मिला की कथा कही। वे राज्यसभा के सदस्य रहे और 1954 में पद्म भूषण से सम्मानित हुए।",
+   "colour": "1E8449",
+   "native": "Maithili Sharan Gupt"
+  },
+  {
+   "id": "subhadra-kumari-chauhan",
+   "name": "सुभद्रा कुमारी चौहान",
+   "lang": "hi",
+   "born": 1904,
+   "died": 1948,
+   "line": "*झाँसी की रानी* की कवयित्री और स्वयं स्वतंत्रता सेनानी।",
+   "bio": "सुभद्रा कुमारी चौहान प्रयागराज के पास निहालपुर में जन्मीं। वे बचपन से कविता लिखती थीं और असहयोग आंदोलन में कूद पड़ीं; सत्याग्रह में जेल जाने वाली पहली महिलाओं में थीं।\n\nउनकी कविता *झाँसी की रानी* (संग्रह *मुकुल*, 1930) देश की सबसे अधिक गाई जाने वाली वीर-रस की कविताओं में है। 1948 में एक सड़क दुर्घटना में उनका निधन हुआ। उनकी रचनाएँ अब भारत में मुक्त हैं।",
+   "colour": "B9770E",
+   "native": "Subhadra Kumari Chauhan"
+  },
+  {
+   "id": "ramdhari-singh-dinkar",
+   "name": "रामधारी सिंह 'दिनकर'",
+   "lang": "hi",
+   "born": 1908,
+   "died": 1974,
+   "line": "राष्ट्रकवि, वीर रस और ओज के कवि; *रश्मिरथी* के रचयिता।",
+   "bio": "दिनकर बिहार के सिमरिया गाँव में किसान परिवार में जन्मे। उनकी कविता में ओज, विद्रोह और राष्ट्रप्रेम है, इसीलिए उन्हें राष्ट्रकवि कहा जाता है।\n\n*रश्मिरथी* (1952) महाभारत के कर्ण की कथा है, *कुरुक्षेत्र* (1946) युद्ध और शांति पर विचार। *संस्कृति के चार अध्याय* पर साहित्य अकादमी और *उर्वशी* पर ज्ञानपीठ पुरस्कार मिला। उनकी रचनाएँ भारत में 2035 तक कॉपीराइट में हैं, इसलिए यहाँ केवल परिचय और रचनाओं के नाम हैं।",
+   "colour": "E67E22",
+   "native": "Ramdhari Singh Dinkar"
+  },
+  {
+   "id": "harivansh-rai-bachchan",
+   "name": "हरिवंश राय बच्चन",
+   "lang": "hi",
+   "born": 1907,
+   "died": 2003,
+   "line": "*मधुशाला* के कवि, जिनकी कविताएँ मंचों पर गूँजती रहीं।",
+   "bio": "बच्चन प्रयागराज में जन्मे, वहीं अंग्रेज़ी पढ़ाई और कैम्ब्रिज से कवि येट्स पर शोध किया। *मधुशाला* (1935) की रुबाइयों ने उन्हें घर-घर में प्रसिद्ध कर दिया।\n\nउन्होंने चार खंडों में आत्मकथा भी लिखी, जो हिंदी की सबसे अच्छी आत्मकथाओं में गिनी जाती है। उनकी रचनाएँ कॉपीराइट में हैं।",
+   "colour": "7D3C98",
+   "native": "Harivansh Rai Bachchan"
+  },
+  {
+   "id": "mahadevi-verma",
+   "name": "महादेवी वर्मा",
+   "lang": "hi",
+   "born": 1907,
+   "died": 1987,
+   "line": "छायावाद की कवयित्री, जिन्हें *आधुनिक मीरा* कहा गया।",
+   "bio": "महादेवी वर्मा फ़र्रुख़ाबाद में जन्मीं और प्रयाग महिला विद्यापीठ की प्रधानाचार्य रहीं। वे छायावाद के चार स्तंभों में हैं; उनकी कविता में वेदना और करुणा है।\n\n*यामा* पर उन्हें ज्ञानपीठ पुरस्कार मिला। *स्मृति की रेखाएँ* और *अतीत के चलचित्र* में उन्होंने आसपास के लोगों और पशु-पक्षियों के मार्मिक रेखाचित्र लिखे। उनकी रचनाएँ कॉपीराइट में हैं।",
+   "colour": "884EA0",
+   "native": "Mahadevi Verma"
+  }
+ ],
+ "works": [
+  {
+   "id": "how-i-taught-my-grandmother-to-read",
+   "title": "How I Taught My Grandmother to Read",
+   "lang": "en",
+   "kind": "story",
+   "year": 2004,
+   "shelves": [
+    "en-9"
+   ],
+   "by": "sudha-murty",
+   "chapter": "#/9/english/prose-01",
+   "note": "A girl reads a serial aloud to her grandmother, who decides at 62 to learn to read."
+  },
+  {
+   "id": "bharat-our-land",
+   "title": "Bharat Our Land",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1910,
+   "shelves": [
+    "en-9"
+   ],
+   "by": "subramania-bharati",
+   "chapter": "#/9/english/poem-01",
+   "note": "An ode to India, from the Himalayas to its sages and songs. Modern English translation.",
+   "rights": "translation"
+  },
+  {
+   "id": "the-pot-maker",
+   "title": "The Pot Maker",
+   "lang": "en",
+   "kind": "story",
+   "year": 2006,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Temsula Ao",
+   "died": 2022,
+   "chapter": "#/9/english/prose-02",
+   "note": "Sentila longs to make pots like her mother, who wants her to weave."
+  },
+  {
+   "id": "gifts-of-grace",
+   "title": "Gifts of Grace: Honouring Our Vocations",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Anonymous",
+   "chapter": "#/9/english/poem-02",
+   "note": "A free-verse song of India's craftspeople and workers.",
+   "rights": "unknown"
+  },
+  {
+   "id": "winds-of-change",
+   "title": "Winds of Change",
+   "lang": "en",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Gaatha",
+   "chapter": "#/9/english/prose-03",
+   "note": "An article on India's hand fans and the crafts that keep them alive.",
+   "rights": "unknown"
+  },
+  {
+   "id": "canvas-of-soil",
+   "title": "Canvas of Soil",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Maya Anthony",
+   "chapter": "#/9/english/poem-03",
+   "note": "A garden seen as a painting: earth the palette, seeds the brushstrokes.",
+   "rights": "unknown"
+  },
+  {
+   "id": "vitamin-m",
+   "title": "Vitamin-M",
+   "lang": "en",
+   "kind": "story",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Asha Nehemiah",
+   "chapter": "#/9/english/prose-04",
+   "note": "A boy trails his grandfather across town and learns who needs looking after.",
+   "rights": "unknown"
+  },
+  {
+   "id": "i-cannot-remember-my-mother",
+   "title": "I Cannot Remember My Mother",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1922,
+   "shelves": [
+    "en-9"
+   ],
+   "by": "rabindranath-tagore",
+   "chapter": "#/9/english/poem-04",
+   "note": "A child who cannot recall his mother's face finds her in a tune, a scent and the sky. From the Bengali *Shishu Bholanath*; the English version's translator is not named.",
+   "rights": "translation"
+  },
+  {
+   "id": "world-of-limitless-possibilities",
+   "title": "The World of Limitless Possibilities",
+   "lang": "en",
+   "kind": "interview",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Interview with Dr Deepa Malik",
+   "chapter": "#/9/english/prose-05",
+   "note": "India's first woman Paralympic medallist on choices, setbacks and sport.",
+   "rights": "unknown"
+  },
+  {
+   "id": "nine-gold-medals",
+   "title": "Nine Gold Medals",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "David Roth",
+   "chapter": "#/9/english/poem-05",
+   "note": "Nine runners at the Special Olympics stop to help one who falls.",
+   "rights": "unknown"
+  },
+  {
+   "id": "twin-melodies",
+   "title": "Twin Melodies",
+   "lang": "en",
+   "kind": "play",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Mitra Phukan",
+   "note": "A short play about music and two lives (notes coming).",
+   "rights": "unknown"
+  },
+  {
+   "id": "a-friend-found-in-music",
+   "title": "A Friend Found in Music",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Bryanna T. Perkins",
+   "note": "Music as a companion (notes coming).",
+   "rights": "unknown"
+  },
+  {
+   "id": "carrier-of-words",
+   "title": "Carrier of Words",
+   "lang": "en",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Documentary article",
+   "note": "Notes coming.",
+   "rights": "unknown"
+  },
+  {
+   "id": "words",
+   "title": "Words",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by": "charles-swain",
+   "note": "How kind and unkind words travel further than we think (notes coming)."
+  },
+  {
+   "id": "follow-that-dream",
+   "title": "Follow That Dream",
+   "lang": "en",
+   "kind": "letter",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Irene Chua",
+   "note": "A letter about chasing a dream (notes coming).",
+   "rights": "unknown"
+  },
+  {
+   "id": "believe-in-yourself",
+   "title": "Believe in Yourself",
+   "lang": "en",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "en-9"
+   ],
+   "by_name": "Robert Langley",
+   "note": "Notes coming.",
+   "rights": "unknown"
+  },
+  {
+   "id": "the-last-lesson",
+   "title": "The Last Lesson",
+   "lang": "en",
+   "kind": "story",
+   "year": 1873,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "alphonse-daudet",
+   "chapter": "#/12/science/english-core/flamingo-01",
+   "note": "Little Franz's last French class in an Alsace taken over by Prussia.",
+   "translator": "anonymous",
+   "t_year": 1910,
+   "text": true
+  },
+  {
+   "id": "lost-spring",
+   "title": "Lost Spring",
+   "lang": "en",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Anees Jung",
+   "chapter": "#/12/science/english-core/flamingo-02",
+   "note": "Ragpickers of Seemapuri and bangle makers of Firozabad: childhoods lost to poverty.",
+   "rights": "unknown"
+  },
+  {
+   "id": "deep-water",
+   "title": "Deep Water",
+   "lang": "en",
+   "kind": "memoir",
+   "year": 1950,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "William O. Douglas",
+   "died": 1980,
+   "chapter": "#/12/science/english-core/flamingo-03",
+   "note": "How a man who nearly drowned as a boy taught himself to swim. From *Of Men and Mountains*."
+  },
+  {
+   "id": "the-rattrap",
+   "title": "The Rattrap",
+   "lang": "en",
+   "kind": "story",
+   "year": 1915,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "selma-lagerlof",
+   "chapter": "#/12/science/english-core/flamingo-04",
+   "note": "A peddler who thinks the world is a rattrap is caught by kindness. No pre-1931 English translation found yet.",
+   "rights": "translation"
+  },
+  {
+   "id": "indigo",
+   "title": "Indigo",
+   "lang": "en",
+   "kind": "history",
+   "year": 1950,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Louis Fischer",
+   "died": 1970,
+   "chapter": "#/12/science/english-core/flamingo-05",
+   "note": "Gandhi at Champaran, 1917, from *The Life of Mahatma Gandhi*."
+  },
+  {
+   "id": "poets-and-pancakes",
+   "title": "Poets and Pancakes",
+   "lang": "en",
+   "kind": "memoir",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Asokamitran",
+   "died": 2017,
+   "chapter": "#/12/science/english-core/flamingo-06",
+   "note": "Life at Gemini Studios, from *My Years with Boss*."
+  },
+  {
+   "id": "the-interview",
+   "title": "The Interview",
+   "lang": "en",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Christopher Silvester; Mukund Padmanabhan",
+   "chapter": "#/12/science/english-core/flamingo-07",
+   "note": "What interviews are for, and Umberto Eco on writing.",
+   "rights": "unknown"
+  },
+  {
+   "id": "going-places",
+   "title": "Going Places",
+   "lang": "en",
+   "kind": "story",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "A. R. Barton",
+   "chapter": "#/12/science/english-core/flamingo-08",
+   "note": "Sophie's daydreams and the hard edges of real life.",
+   "rights": "unknown"
+  },
+  {
+   "id": "my-mother-at-sixty-six",
+   "title": "My Mother at Sixty-six",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1975,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "kamala-das",
+   "chapter": "#/12/science/english-core/poem-01",
+   "note": "A drive to the airport and the fear of losing a mother."
+  },
+  {
+   "id": "keeping-quiet",
+   "title": "Keeping Quiet",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1958,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "pablo-neruda",
+   "chapter": "#/12/science/english-core/poem-02",
+   "note": "Count to twelve and be still: a poem against haste and war. Translated by Alastair Reid.",
+   "rights": "translation"
+  },
+  {
+   "id": "endymion",
+   "title": "Endymion: A Poetic Romance",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1818,
+   "shelves": [
+    "en-12",
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "chapter": "#/12/science/english-core/poem-03",
+   "note": "The long romance of a shepherd and the moon goddess. Class 12 *A Thing of Beauty* is its opening.",
+   "text": true
+  },
+  {
+   "id": "a-roadside-stand",
+   "title": "A Roadside Stand",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1936,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "robert-frost",
+   "chapter": "#/12/science/english-core/poem-04",
+   "note": "A farm stand by the highway that the city cars rush past."
+  },
+  {
+   "id": "aunt-jennifers-tigers",
+   "title": "Aunt Jennifer's Tigers",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1951,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Adrienne Rich",
+   "died": 2012,
+   "chapter": "#/12/science/english-core/poem-05",
+   "note": "Proud embroidered tigers and the frightened hands that sew them."
+  },
+  {
+   "id": "the-third-level",
+   "title": "The Third Level",
+   "lang": "en",
+   "kind": "story",
+   "year": 1950,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Jack Finney",
+   "died": 1995,
+   "chapter": "#/12/science/english-core/vistas-01",
+   "note": "A man finds a lost platform at Grand Central that leads to 1894."
+  },
+  {
+   "id": "the-tiger-king",
+   "title": "The Tiger King",
+   "lang": "en",
+   "kind": "story",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "kalki",
+   "chapter": "#/12/science/english-core/vistas-02",
+   "note": "A Maharaja sets out to kill a hundred tigers to beat a prophecy.",
+   "rights": "translation"
+  },
+  {
+   "id": "journey-to-the-end-of-the-earth",
+   "title": "Journey to the End of the Earth",
+   "lang": "en",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Tishani Doshi",
+   "chapter": "#/12/science/english-core/vistas-03",
+   "note": "A voyage to Antarctica and what it tells us about the planet.",
+   "rights": "unknown"
+  },
+  {
+   "id": "the-enemy",
+   "title": "The Enemy",
+   "lang": "en",
+   "kind": "story",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "pearl-s-buck",
+   "chapter": "#/12/science/english-core/vistas-04",
+   "note": "A Japanese doctor saves a wounded American prisoner in wartime."
+  },
+  {
+   "id": "on-the-face-of-it",
+   "title": "On the Face of It",
+   "lang": "en",
+   "kind": "play",
+   "year": null,
+   "shelves": [
+    "en-12"
+   ],
+   "by_name": "Susan Hill",
+   "chapter": "#/12/science/english-core/vistas-05",
+   "note": "A scarred boy and an old man with a tin leg meet in a garden.",
+   "rights": "unknown"
+  },
+  {
+   "id": "school-days-of-an-indian-girl",
+   "title": "The School Days of an Indian Girl",
+   "lang": "en",
+   "kind": "memoir",
+   "year": 1900,
+   "shelves": [
+    "en-12"
+   ],
+   "by": "zitkala-sa",
+   "chapter": "#/12/science/english-core/vistas-06",
+   "note": "Zitkála-Šá's boarding-school years, the first half of *Memories of Childhood* (the second half, by Bama, is in copyright).",
+   "text": true
+  },
+  {
+   "id": "hamlet",
+   "title": "Hamlet",
+   "lang": "en",
+   "kind": "play",
+   "year": 1603,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-shakespeare",
+   "note": "A prince who must avenge his father, and cannot stop thinking."
+  },
+  {
+   "id": "macbeth",
+   "title": "Macbeth",
+   "lang": "en",
+   "kind": "play",
+   "year": 1623,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-shakespeare",
+   "note": "Ambition, three witches and a crown that costs everything."
+  },
+  {
+   "id": "shakespeare-sonnets",
+   "title": "Sonnets",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1609,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-shakespeare",
+   "note": "154 fourteen-line poems on love, time and beauty."
+  },
+  {
+   "id": "daffodils",
+   "title": "I Wandered Lonely as a Cloud",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1807,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-wordsworth",
+   "note": "The daffodils that \"flash upon that inward eye\"."
+  },
+  {
+   "id": "the-solitary-reaper",
+   "title": "The Solitary Reaper",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1807,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-wordsworth",
+   "note": "A girl singing alone in a Highland field."
+  },
+  {
+   "id": "ode-to-a-nightingale",
+   "title": "Ode to a Nightingale",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1819,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "A bird's song and the wish to escape a world of pain."
+  },
+  {
+   "id": "gitanjali",
+   "title": "Gitanjali (Song Offerings)",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1912,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "rabindranath-tagore",
+   "note": "Tagore's own English prose poems that won the 1913 Nobel Prize."
+  },
+  {
+   "id": "adventures-of-sherlock-holmes",
+   "title": "The Adventures of Sherlock Holmes",
+   "lang": "en",
+   "kind": "stories",
+   "year": 1892,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "arthur-conan-doyle",
+   "note": "Twelve cases, from *A Scandal in Bohemia* to *The Copper Beeches*."
+  },
+  {
+   "id": "three-garridebs",
+   "title": "The Adventure of the Three Garridebs",
+   "lang": "en",
+   "kind": "story",
+   "year": 1924,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "arthur-conan-doyle",
+   "note": "A man hunting for people with his rare surname, and a trap for Holmes."
+  },
+  {
+   "id": "rocking-horse-winner",
+   "title": "The Rocking-Horse Winner",
+   "lang": "en",
+   "kind": "story",
+   "year": 1926,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "dh-lawrence",
+   "note": "A boy rides his rocking horse to find winners, for a mother who never has enough."
+  },
+  {
+   "id": "lady-with-the-dog",
+   "title": "The Lady with the Dog",
+   "lang": "en",
+   "kind": "story",
+   "year": 1899,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "anton-chekhov",
+   "note": "A holiday meeting in Yalta that changes two lives. Garnett's 1917 translation.",
+   "translator": "Constance Garnett",
+   "t_year": 1917,
+   "t_died": 1946
+  },
+  {
+   "id": "gift-of-the-magi",
+   "title": "The Gift of the Magi",
+   "lang": "en",
+   "kind": "story",
+   "year": 1905,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "o-henry",
+   "note": "A poor young couple and two Christmas presents."
+  },
+  {
+   "id": "the-last-leaf",
+   "title": "The Last Leaf",
+   "lang": "en",
+   "kind": "story",
+   "year": 1907,
+   "shelves": [
+    "en-beyond",
+    "en-9"
+   ],
+   "by": "o-henry",
+   "note": "A sick girl counts the leaves on a vine. Kaveri self-reading, Class 9."
+  },
+  {
+   "id": "quality",
+   "title": "Quality",
+   "lang": "en",
+   "kind": "story",
+   "year": 1912,
+   "shelves": [
+    "en-beyond",
+    "en-9"
+   ],
+   "by": "john-galsworthy",
+   "note": "The bootmaker who would not make a bad boot. Kaveri self-reading, Class 9."
+  },
+  {
+   "id": "in-the-bazaars-of-hyderabad",
+   "title": "In the Bazaars of Hyderabad",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1912,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "sarojini-naidu",
+   "note": "Sellers, colours and songs of an Indian market."
+  },
+  {
+   "id": "our-casuarina-tree",
+   "title": "Our Casuarina Tree",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1882,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "toru-dutt",
+   "note": "A tree in the family garden, and the memory of childhood around it."
+  },
+  {
+   "id": "i-remember-i-remember",
+   "title": "I Remember, I Remember",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1826,
+   "shelves": [
+    "en-beyond",
+    "en-9"
+   ],
+   "by": "thomas-hood",
+   "note": "The house where he was born. Kaveri self-reading, Class 9."
+  },
+  {
+   "id": "one-hundred-years-of-solitude",
+   "title": "One Hundred Years of Solitude",
+   "lang": "en",
+   "kind": "novel",
+   "year": 1967,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "gabriel-garcia-marquez",
+   "note": "A century of the Buendía family in Macondo.",
+   "rights": "translation"
+  },
+  {
+   "id": "love-in-the-time-of-cholera",
+   "title": "Love in the Time of Cholera",
+   "lang": "en",
+   "kind": "novel",
+   "year": 1985,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "gabriel-garcia-marquez",
+   "note": "A love that waits more than fifty years.",
+   "rights": "translation"
+  },
+  {
+   "id": "do-bailon-ki-katha",
+   "title": "दो बैलों की कथा",
+   "lang": "hi",
+   "kind": "story",
+   "year": 1931,
+   "shelves": [
+    "hi-9",
+    "hi-beyond"
+   ],
+   "by": "premchand",
+   "note": "हीरा और मोती, दो बैलों की दोस्ती, आज़ादी और स्वाभिमान की कहानी।"
+  },
+  {
+   "id": "kya-likhoon",
+   "title": "क्या लिखूँ?",
+   "lang": "hi",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "पदुमलाल पुन्नालाल बख्शी",
+   "died": 1971,
+   "note": "निबंध।"
+  },
+  {
+   "id": "samvadheen",
+   "title": "संवादहीन",
+   "lang": "hi",
+   "kind": "story",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "शेखर जोशी",
+   "died": 2022,
+   "note": "कहानी।"
+  },
+  {
+   "id": "aisi-bhi-baatein",
+   "title": "ऐसी भी बातें होती हैं",
+   "lang": "hi",
+   "kind": "interview",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "यतींद्र मिश्र (लता मंगेशकर से साक्षात्कार)",
+   "note": "साक्षात्कार।",
+   "rights": "unknown"
+  },
+  {
+   "id": "aakhiri-chattan-tak",
+   "title": "आखिरी चट्टान तक",
+   "lang": "hi",
+   "kind": "travel",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "मोहन राकेश",
+   "died": 1972,
+   "note": "यात्रा-वृत्तांत।"
+  },
+  {
+   "id": "reedh-ki-haddi",
+   "title": "रीढ़ की हड्डी",
+   "lang": "hi",
+   "kind": "play",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "जगदीशचंद्र माथुर",
+   "died": 1978,
+   "note": "एकांकी।"
+  },
+  {
+   "id": "main-aur-mera-desh",
+   "title": "मैं और मेरा देश",
+   "lang": "hi",
+   "kind": "essay",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "कन्हैयालाल मिश्र 'प्रभाकर'",
+   "died": 1995,
+   "note": "निबंध।"
+  },
+  {
+   "id": "raidas-ke-pad",
+   "title": "पद",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1500,
+   "shelves": [
+    "hi-9",
+    "hi-beyond"
+   ],
+   "by": "raidas",
+   "note": "रैदास के भक्ति-पद।"
+  },
+  {
+   "id": "ram-lakshman-parshuram-samvad",
+   "title": "राम-लक्ष्मण-परशुराम संवाद",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1574,
+   "shelves": [
+    "hi-9"
+   ],
+   "by": "tulsidas",
+   "note": "रामचरितमानस, बालकांड: धनुष टूटने पर परशुराम का क्रोध और लक्ष्मण के व्यंग्य।"
+  },
+  {
+   "id": "bharati-jay-vijayakare",
+   "title": "भारति, जय, विजयकरे!",
+   "lang": "hi",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by": "nirala",
+   "note": "भारत माता की वंदना। प्रथम प्रकाशन-वर्ष की जाँच बाकी है।",
+   "rights": "unknown"
+  },
+  {
+   "id": "jhansi-ki-rani",
+   "title": "झाँसी की रानी",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1930,
+   "shelves": [
+    "hi-9",
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "रानी लक्ष्मीबाई की वीरता का गीत, संग्रह *मुकुल* (1930) से।"
+  },
+  {
+   "id": "ghar-ki-yaad",
+   "title": "घर की याद",
+   "lang": "hi",
+   "kind": "poem",
+   "year": null,
+   "shelves": [
+    "hi-9"
+   ],
+   "by_name": "भवानीप्रसाद मिश्र",
+   "died": 1985,
+   "note": "जेल में बैठे कवि को बरसात में घर और पिता की याद।"
+  },
+  {
+   "id": "kabir-ke-dohe",
+   "title": "कबीर के दोहे (साखी)",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1500,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "kabir",
+   "note": "गुरु, सत्य, प्रेम और पाखंड पर छोटे-छोटे दोहे।"
+  },
+  {
+   "id": "ramcharitmanas",
+   "title": "रामचरितमानस",
+   "lang": "hi",
+   "kind": "epic",
+   "year": 1574,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "tulsidas",
+   "note": "सात कांडों में राम-कथा, अवधी में।"
+  },
+  {
+   "id": "hanuman-chalisa",
+   "title": "हनुमान चालीसा",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1600,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "tulsidas",
+   "note": "हनुमान की स्तुति की चालीस चौपाइयाँ।"
+  },
+  {
+   "id": "sursagar",
+   "title": "सूरसागर (चुने हुए पद)",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1550,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "surdas",
+   "note": "बालकृष्ण, यशोदा और गोपियों के पद।"
+  },
+  {
+   "id": "mira-padavali",
+   "title": "मीरा पदावली",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1540,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "mirabai",
+   "note": "कृष्ण-प्रेम के पद, जो आज भी भजन बनकर गाए जाते हैं।"
+  },
+  {
+   "id": "rahim-ke-dohe",
+   "title": "रहीम के दोहे",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1600,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "rahim",
+   "note": "नीति और जीवन की सीख के दोहे।"
+  },
+  {
+   "id": "andher-nagari",
+   "title": "अंधेर नगरी",
+   "lang": "hi",
+   "kind": "play",
+   "year": 1881,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "bharatendu-harishchandra",
+   "note": "टके सेर भाजी, टके सेर खाजा: मूर्ख राजा पर व्यंग्य।"
+  },
+  {
+   "id": "panch-parmeshwar",
+   "title": "पंच परमेश्वर",
+   "lang": "hi",
+   "kind": "story",
+   "year": 1916,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "premchand",
+   "note": "दो मित्र, एक पंचायत, और न्याय की कुर्सी पर बैठा मन।"
+  },
+  {
+   "id": "idgah",
+   "title": "ईदगाह",
+   "lang": "hi",
+   "kind": "story",
+   "year": 1933,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "premchand",
+   "note": "हामिद का चिमटा: दादी के लिए एक छोटे बच्चे का बड़ा प्यार।"
+  },
+  {
+   "id": "godaan",
+   "title": "गोदान",
+   "lang": "hi",
+   "kind": "novel",
+   "year": 1936,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "premchand",
+   "note": "होरी की एक गाय की चाह और किसान-जीवन का संघर्ष।"
+  },
+  {
+   "id": "aansu",
+   "title": "आँसू",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1925,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "jaishankar-prasad",
+   "note": "विरह और स्मृति का लंबा गीत।"
+  },
+  {
+   "id": "kamayani",
+   "title": "कामायनी",
+   "lang": "hi",
+   "kind": "epic",
+   "year": 1936,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "jaishankar-prasad",
+   "note": "मनु, श्रद्धा और इड़ा: मन की यात्रा का महाकाव्य।"
+  },
+  {
+   "id": "juhi-ki-kali",
+   "title": "जूही की कली",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1922,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "nirala",
+   "note": "मुक्त छंद की पहली प्रसिद्ध कविताओं में। प्रथम प्रकाशन की जाँच बाकी।",
+   "rights": "unknown"
+  },
+  {
+   "id": "ram-ki-shakti-puja",
+   "title": "राम की शक्ति पूजा",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1936,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "nirala",
+   "note": "रावण से युद्ध से पहले राम का संशय और शक्ति की आराधना।"
+  },
+  {
+   "id": "bharat-bharati",
+   "title": "भारत-भारती",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1912,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "maithili-sharan-gupt",
+   "note": "भारत का अतीत, वर्तमान और भविष्य: स्वतंत्रता-संग्राम की प्रेरक कविता।"
+  },
+  {
+   "id": "saket",
+   "title": "साकेत",
+   "lang": "hi",
+   "kind": "epic",
+   "year": 1932,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "maithili-sharan-gupt",
+   "note": "उर्मिला की दृष्टि से राम-कथा।"
+  },
+  {
+   "id": "rashmirathi",
+   "title": "रश्मिरथी",
+   "lang": "hi",
+   "kind": "epic",
+   "year": 1952,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "ramdhari-singh-dinkar",
+   "note": "कर्ण की कथा: दान, मित्रता और अपमान से लड़ता स्वाभिमान।"
+  },
+  {
+   "id": "kurukshetra",
+   "title": "कुरुक्षेत्र",
+   "lang": "hi",
+   "kind": "epic",
+   "year": 1946,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "ramdhari-singh-dinkar",
+   "note": "युद्ध और शांति पर भीष्म और युधिष्ठिर का संवाद।"
+  },
+  {
+   "id": "madhushala",
+   "title": "मधुशाला",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1935,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "harivansh-rai-bachchan",
+   "note": "135 रुबाइयाँ, जीवन के प्रतीक के रूप में।"
+  },
+  {
+   "id": "yama",
+   "title": "यामा",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1940,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "mahadevi-verma",
+   "note": "चार संग्रहों की कविताएँ एक जिल्द में; ज्ञानपीठ से सम्मानित।"
+  }
+ ]
+}
