@@ -40,6 +40,28 @@
    ]
   },
   {
+   "id": "heat-exchanger-effectiveness",
+   "word": "heat exchanger effectiveness",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET eks-CHAYN-jer i-FEK-tiv-niss",
+   "short": "actual heat transfer divided by the maximum possible",
+   "senses": [
+    {
+     "meaning": "ε = Q/Qₘₐₓ, where Qₘₐₓ = Cₘᵢₙ × (hot inlet − cold inlet). It depends on NTU, the capacity ratio and the flow arrangement; with phase change on one side ε = 1 − e^(−NTU).",
+     "example": "A coil with an effectiveness of 0.86 cools air 86 % of the way from its inlet temperature to the refrigerant temperature.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "number-of-transfer-units",
+    "log-mean-temperature-difference"
+   ]
+  },
+  {
    "id": "heat-pump",
    "word": "heat pump",
    "kind": "term",
@@ -58,6 +80,33 @@
    ],
    "related": [
     "coefficient-of-performance"
+   ]
+  },
+  {
+   "id": "heat-transfer-coefficient",
+   "word": "heat transfer coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET TRANS-fer koh-i-FISH-unt",
+   "short": "convective heat flow per m² per kelvin, h in W/m² K",
+   "senses": [
+    {
+     "meaning": "The constant h in Newton's law of cooling, Q = hA(Tₛ − T∞). It depends on the flow (speed, laminar or turbulent), the fluid's properties and the geometry, not on the fluid alone.",
+     "example": "Air blown over a coil might have a heat transfer coefficient of 50 W/m² K; water in the tubes, several thousand.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "film coefficient",
+    "convection coefficient"
+   ],
+   "related": [
+    "natural-convection",
+    "forced-convection",
+    "nusselt-number"
    ]
   },
   {

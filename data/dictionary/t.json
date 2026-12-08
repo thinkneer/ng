@@ -94,6 +94,29 @@
    "use": "Use it as the closing line of an answer on the poem's message, or in an article on choosing a career you love."
   },
   {
+   "id": "thermal-conductivity",
+   "word": "thermal conductivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THER-mul kon-duk-TIV-i-tee",
+   "short": "how well a material conducts heat, in W/m K",
+   "senses": [
+    {
+     "meaning": "A material property, k: the heat flow per square metre for a temperature gradient of one kelvin per metre. Metals have high k; insulation, which is mostly trapped gas, has very low k.",
+     "example": "Copper has a thermal conductivity near 390 W/m K, polyurethane foam about 0.023 W/m K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "W/m K is conductivity; W/m² K is a heat transfer coefficient. Do not mix them.",
+   "related": [
+    "fouriers-law",
+    "thermal-resistance"
+   ]
+  },
+  {
    "id": "thermal-efficiency",
    "word": "thermal efficiency",
    "kind": "term",
@@ -133,6 +156,28 @@
    ],
    "related": [
     "heat-engine"
+   ]
+  },
+  {
+   "id": "thermal-resistance",
+   "word": "thermal resistance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THER-mul ri-ZIS-tunss",
+   "short": "temperature difference needed per watt of heat flow, in K/W",
+   "senses": [
+    {
+     "meaning": "The opposition a layer or a surface film offers to heat flow: L/kA for a flat layer, ln(r₂/r₁)/2πkL for a cylinder, 1/hA for a film. Resistances in series add, like electrical resistors.",
+     "example": "The insulation has the largest thermal resistance in the wall, so most of the temperature drop happens across it.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "fouriers-law",
+    "overall-heat-transfer-coefficient"
    ]
   },
   {

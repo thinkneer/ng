@@ -3474,5 +3474,65 @@
    ],
    "card": true
   }
+ ],
+ "hvac-mastery/ch-04": [
+  {
+   "id": "ch04-k-over-h",
+   "title": "Critical radius",
+   "trick": "\"**k over h for a pipe, twice that for a ball**\"",
+   "meaning": [
+    "Cylinder: $r_c = k/h_o$. Sphere: $r_c = 2k/h_o$.",
+    "Below $r_c$ insulation *raises* the heat flow; above it, insulation cuts it."
+   ],
+   "prompt": "What is the critical radius of insulation for a cylinder?"
+  },
+  {
+   "id": "ch04-rush-gravity",
+   "title": "Which number does what?",
+   "trick": "\"**Re** = Rush, **Gr** = Gravity, **Pr** = Property, **Nu** = the Number you need\"",
+   "meaning": [
+    "Re: how hard the fluid is pushed (forced). Gr: how hard buoyancy lifts it (natural).",
+    "Pr: fluid only. Nu: gives h, because $h = Nu\\,k/D$."
+   ],
+   "prompt": "Which dimensionless number replaces the Reynolds number in natural convection?"
+  },
+  {
+   "id": "ch04-log-of-the-ends",
+   "title": "Which ΔTs go into the LMTD?",
+   "trick": "\"**Log of the ends**\"",
+   "meaning": [
+    "$\\Delta T_1$ and $\\Delta T_2$ are hot minus cold at **each end** of the exchanger, never one fluid's inlet minus its outlet.",
+    "The formula is the same for parallel and counterflow; only the ends change."
+   ],
+   "prompt": "Which two temperature differences go into the LMTD?"
+  },
+  {
+   "id": "ch04-fins-where-h-thin",
+   "title": "Which side gets the fins?",
+   "trick": "\"**Fins go where h is thin**\"",
+   "meaning": [
+    "Put extended surface on the side with the low coefficient: air, not water or refrigerant.",
+    "Fins on the high-h side add cost and pressure drop for almost no gain."
+   ],
+   "prompt": "On which side of a coil should fins be added?"
+  },
+  {
+   "id": "fins-where-h-thin",
+   "title": "Fins go where h is thin",
+   "trick": "Fins go where h is thin",
+   "meaning": [
+    "Extended surface pays only on the low-h side (air). Fin efficiency $\\tanh(mL)/mL$."
+   ],
+   "card": true
+  },
+  {
+   "id": "log-of-the-ends",
+   "title": "Log of the ends",
+   "trick": "Log of the ends",
+   "meaning": [
+    "LMTD uses hot minus cold at each end, never one fluid's inlet minus outlet."
+   ],
+   "card": true
+  }
  ]
 }

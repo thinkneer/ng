@@ -74,6 +74,33 @@
     "outgrew",
     "outgrown"
    ]
+  },
+  {
+   "id": "overall-heat-transfer-coefficient",
+   "word": "overall heat transfer coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OH-ver-awl HEET TRANS-fer koh-i-FISH-unt",
+   "short": "U in Q = UAΔT between two fluids, W/m² K",
+   "senses": [
+    {
+     "meaning": "One coefficient that folds in every resistance between two fluids: both films, the wall and any fouling. 1/U is the sum of those resistances per unit area, all referred to one chosen area.",
+     "example": "A clean condenser tube might have an overall heat transfer coefficient of 1 900 W/m² K, falling to 1 750 with a fouling allowance.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "U-value",
+    "U-factor"
+   ],
+   "related": [
+    "thermal-resistance",
+    "fouling-factor",
+    "heat-transfer-coefficient"
+   ]
   }
  ]
 }

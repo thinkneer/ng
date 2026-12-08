@@ -25,6 +25,71 @@
    ]
   },
   {
+   "id": "biot-number",
+   "word": "Biot number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BEE-oh NUM-ber",
+   "short": "ratio of internal conduction resistance to surface film resistance, hL/k",
+   "senses": [
+    {
+     "meaning": "Bi = hL꜀/k with L꜀ = volume/surface area. Below about 0.1 the inside of a body stays nearly uniform in temperature, so it can be treated as one lump that cools exponentially.",
+     "example": "A small metal sensor bead has a tiny Biot number, so its whole body follows the air temperature with one time constant.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "thermal-conductivity",
+    "heat-transfer-coefficient"
+   ]
+  },
+  {
+   "id": "black-body",
+   "word": "black body",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BLAK BOD-ee",
+   "short": "an ideal surface that absorbs all radiation and emits the most possible",
+   "senses": [
+    {
+     "meaning": "A perfect absorber and emitter of radiation. It emits σT⁴ per square metre, with σ = 5.67 × 10⁻⁸ W/m² K⁴ and T in kelvin; real surfaces emit a fraction of this.",
+     "example": "Matt black paint behaves almost like a black body; polished foil does not.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "emissivity"
+   ]
+  },
+  {
+   "id": "boundary-layer",
+   "word": "boundary layer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOUN-duh-ree LAY-er",
+   "short": "the thin slow-moving fluid layer next to a surface",
+   "senses": [
+    {
+     "meaning": "The layer of fluid near a wall in which velocity (and temperature) change from the wall value to the free-stream value. Heat crosses it mainly by conduction, so a thinner boundary layer means a higher heat transfer coefficient.",
+     "example": "Louvred fins keep restarting the boundary layer, which raises the air-side coefficient.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "heat-transfer-coefficient",
+    "reynolds-number"
+   ]
+  },
+  {
    "id": "boundary-work",
    "word": "boundary work",
    "kind": "term",
@@ -107,6 +172,31 @@
    "related": [
     "dew-point",
     "temperature-glide"
+   ]
+  },
+  {
+   "id": "bulk-temperature",
+   "word": "bulk temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BULK TEM-pruh-cher",
+   "short": "the mixing-cup mean temperature of fluid in a duct or tube",
+   "senses": [
+    {
+     "meaning": "The temperature the flowing fluid at a section would reach if it were collected and mixed. Fluid properties for flow inside tubes are taken at the bulk temperature.",
+     "example": "Water entering at 30 °C and leaving at 35 °C has a mean bulk temperature of about 32.5 °C for property values.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "mixing-cup temperature"
+   ],
+   "related": [
+    "film-temperature",
+    "nusselt-number"
    ]
   },
   {

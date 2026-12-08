@@ -1,0 +1,147 @@
+[
+ {
+  "id": "composite-wall",
+  "kind": "figure",
+  "title": "Composite wall",
+  "svg": "ref: notes#ch04-composite-wall",
+  "back": "Films and layers in series: $\\sum R = 1/h_oA + \\sum L/kA + 1/h_iA$. The insulation takes most of the temperature drop.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "insulated-pipe",
+  "kind": "figure",
+  "title": "Insulated pipe",
+  "svg": "ref: notes#ch04-insulated-pipe",
+  "back": "Inside film, tube wall, insulation, outside film in series. Cylinder layer: $R = \\ln(r_2/r_1)/2\\pi kL$.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "tube-heat-path",
+  "kind": "process",
+  "title": "Heat path through a condenser tube",
+  "svg": "ref: notes#ch04-tube-heat-path",
+  "back": "Condensate film → copper wall → fouling → water film. $1/U$ is the sum; the largest term controls U.",
+  "stars": 2,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "hx-profiles",
+  "kind": "figure",
+  "title": "Parallel flow vs counterflow",
+  "svg": "ref: notes#ch04-hx-profiles",
+  "back": "Parallel: gap closes, cold out below hot out. Counter: gap even, cold out can exceed hot out; larger LMTD, smaller area.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "fin-coil",
+  "kind": "figure",
+  "title": "Plate-fin coil",
+  "svg": "ref: notes#ch04-fin-coil",
+  "back": "Tubes are primary area; fins are secondary area (10–20×) on the low-h air side. Far parts of the fin work least.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "fourier",
+  "kind": "formula",
+  "title": "Fourier's law, plane wall",
+  "tex": "Q=\\dfrac{kA\\,(T_1-T_2)}{L}",
+  "legend": [
+   "k = conductivity, W/m K",
+   "L = thickness, m"
+  ],
+  "back": "Resistance $R = L/kA$. Steady state: the same Q crosses every layer.",
+  "stars": 3
+ },
+ {
+  "id": "cylinder",
+  "kind": "formula",
+  "title": "Conduction through a cylinder",
+  "tex": "\\begin{gathered}Q=\\dfrac{2\\pi kL\\,\\Delta T}{\\ln(r_2/r_1)}\\end{gathered}",
+  "legend": [
+   "r_1, r_2 = radii",
+   "L = length"
+  ],
+  "back": "Critical radius of insulation $r_c = k/h_o$: below it, insulation raises the heat flow.",
+  "stars": 3
+ },
+ {
+  "id": "overall-u",
+  "kind": "formula",
+  "title": "Overall coefficient, thin wall",
+  "tex": "\\begin{aligned}\\tfrac{1}{U}&=\\tfrac{1}{h_o}+R_f\\\\&\\quad+\\tfrac{t}{k}+\\tfrac{1}{h_i}\\end{aligned}",
+  "legend": [
+   "R_f = fouling, m² K/W",
+   "t/k = wall"
+  ],
+  "back": "$Q = UA\\Delta T$ fluid to fluid. Attack the biggest resistance to raise U.",
+  "stars": 3
+ },
+ {
+  "id": "lmtd",
+  "kind": "formula",
+  "title": "LMTD",
+  "tex": "\\Delta T_\\text{lm}=\\dfrac{\\Delta T_1-\\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}",
+  "legend": [
+   "ΔT_1 = hot − cold, end 1",
+   "ΔT_2 = hot − cold, end 2"
+  ],
+  "back": "$Q = UA\\,\\Delta T_\\text{lm}$. The arithmetic mean is always larger, so it undersizes.",
+  "stars": 3
+ },
+ {
+  "id": "ntu",
+  "kind": "formula",
+  "title": "Effectiveness with phase change",
+  "tex": "\\begin{gathered}\\varepsilon=1-e^{-NTU}\\\\ NTU=\\dfrac{UA}{C_\\text{min}}\\end{gathered}",
+  "legend": [
+   "C_min = smaller ṁc_p",
+   "ε = Q/Q_max"
+  ],
+  "back": "Holds for any arrangement in evaporators and condensers. $1 - \\varepsilon$ = coil bypass factor.",
+  "stars": 2
+ },
+ {
+  "id": "dittus-boelter",
+  "kind": "formula",
+  "title": "Dittus–Boelter",
+  "tex": "Nu=0.023\\,Re^{0.8}Pr^{n}",
+  "legend": [
+   "n = 0.4 heating",
+   "n = 0.3 cooling"
+  ],
+  "back": "Turbulent tube flow, $Re > 10\\,000$. Then $h = Nu\\,k/D$; h rises as $V^{0.8}$.",
+  "stars": 2
+ },
+ {
+  "id": "fins-where-h-thin",
+  "kind": "mnemonic",
+  "title": "Fins go where h is thin",
+  "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"A tube wall with comb-like fins on the air side above and a smooth water side below\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<path d=\"M20,90 H280\" stroke-width=\"3\"/>\n<path d=\"M40,90 V40 M60,90 V40 M80,90 V40 M100,90 V40 M120,90 V40 M140,90 V40 M160,90 V40 M180,90 V40 M200,90 V40 M220,90 V40 M240,90 V40 M260,90 V40\" class=\"u\" stroke-width=\"2\"/>\n<path d=\"M20,104 H280\" stroke=\"#E0B400\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"26\">air side: low h, add fins</text><text x=\"30\" y=\"132\">water or refrigerant: high h</text><text x=\"30\" y=\"150\">leave it plain</text></g>\n</svg>",
+  "back": "Extended surface pays only on the low-h side (air). Fin efficiency $\\tanh(mL)/mL$.",
+  "stars": 2
+ },
+ {
+  "id": "log-of-the-ends",
+  "kind": "mnemonic",
+  "title": "Log of the ends",
+  "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"An exchanger with the temperature difference marked at the left end and at the right end\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<path d=\"M30,30 Q90,70 270,82\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M30,130 Q90,96 270,100\" class=\"u\" stroke-width=\"2.5\"/>\n<path d=\"M30,34 V126 M270,85 V97\" stroke-dasharray=\"4 3\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"38\" y=\"84\">ΔT₁ (this end)</text><text x=\"168\" y=\"124\">ΔT₂ (that end)</text><text x=\"70\" y=\"154\">LMTD = log of the ends</text></g>\n</svg>",
+  "back": "LMTD uses hot minus cold at each end, never one fluid's inlet minus outlet.",
+  "stars": 2
+ }
+]

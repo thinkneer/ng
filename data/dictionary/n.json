@@ -21,6 +21,31 @@
    ]
   },
   {
+   "id": "natural-convection",
+   "word": "natural convection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NACH-er-ul kun-VEK-shun",
+   "short": "convection driven only by buoyancy",
+   "senses": [
+    {
+     "meaning": "Heat carried by fluid that moves because warm fluid is lighter and rises while cool fluid sinks; no fan or pump. Its coefficients are low, and it is governed by the Grashof and Prandtl numbers.",
+     "example": "The wire-and-tube condenser at the back of a fridge rejects heat by natural convection.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "free convection"
+   ],
+   "related": [
+    "forced-convection",
+    "grashof-number"
+   ]
+  },
+  {
    "id": "natures-artwork",
    "word": "Nature’s artwork",
    "kind": "quote",
@@ -53,6 +78,53 @@
    ],
    "related": [
     "relative-clause"
+   ]
+  },
+  {
+   "id": "number-of-transfer-units",
+   "word": "number of transfer units",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NUM-ber uv TRANS-ferz YOO-nits",
+   "short": "NTU = UA/Cₘᵢₙ, the thermal size of an exchanger",
+   "senses": [
+    {
+     "meaning": "A dimensionless measure of how much heat-transfer area an exchanger has relative to the smaller heat capacity rate. A larger NTU gives a higher effectiveness, with diminishing returns.",
+     "example": "Adding rows to a cooling coil raises its number of transfer units and lowers the leaving air temperature.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "NTU"
+   ],
+   "related": [
+    "heat-exchanger-effectiveness"
+   ]
+  },
+  {
+   "id": "nusselt-number",
+   "word": "Nusselt number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NOO-sult NUM-ber",
+   "short": "dimensionless heat transfer coefficient, hD/k",
+   "senses": [
+    {
+     "meaning": "The ratio of convective heat transfer to pure conduction across a fluid layer of the same thickness. Correlations give Nu from Re and Pr (or Gr and Pr); then h = Nu·k/D.",
+     "example": "Dittus–Boelter gives a Nusselt number of about 217 for the condenser water, so h is about 8 300 W/m² K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "reynolds-number",
+    "prandtl-number",
+    "heat-transfer-coefficient"
    ]
   }
  ]

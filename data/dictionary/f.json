@@ -3,6 +3,50 @@
  "letter": "f",
  "entries": [
   {
+   "id": "film-temperature",
+   "word": "film temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FILM TEM-pruh-cher",
+   "short": "mean of surface and free-stream temperatures",
+   "senses": [
+    {
+     "meaning": "(Tₛ + T∞)/2, the temperature at which fluid properties are taken for flow over a surface, where the fluid near the wall is at a quite different temperature from the free stream.",
+     "example": "For air at 30 °C over a coil surface at 10 °C, properties are read at a film temperature of 20 °C.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "bulk-temperature",
+    "heat-transfer-coefficient"
+   ]
+  },
+  {
+   "id": "fin-efficiency",
+   "word": "fin efficiency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FIN i-FISH-un-see",
+   "short": "actual fin heat flow over that if the whole fin were at root temperature",
+   "senses": [
+    {
+     "meaning": "Because heat must conduct along a fin, its far parts are closer to the air temperature and pass less heat. For a thin straight fin, η = tanh(mL)/mL with m = √(2h/kt).",
+     "example": "Thin, long aluminium fins have a lower fin efficiency than short, thick copper ones.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "heat-transfer-coefficient",
+    "thermal-conductivity"
+   ]
+  },
+  {
    "id": "flush",
    "word": "flush",
    "kind": "word",
@@ -59,6 +103,75 @@
    "by": "Sudha Murty",
    "from": "Kaveri · How I Taught My Grandmother to Read",
    "use": "Quote it in a character sketch of the grandmother, or in an article on adult literacy or lifelong learning."
+  },
+  {
+   "id": "forced-convection",
+   "word": "forced convection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FORST kun-VEK-shun",
+   "short": "convection driven by a fan or a pump",
+   "senses": [
+    {
+     "meaning": "Heat carried by fluid that is pushed past the surface by a fan, blower or pump. It gives much higher coefficients than natural convection and is governed by the Reynolds and Prandtl numbers.",
+     "example": "A fan-coil unit cools room air by forced convection over its finned coil.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "natural-convection",
+    "reynolds-number"
+   ]
+  },
+  {
+   "id": "fouling-factor",
+   "word": "fouling factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOWL-ing FAK-ter",
+   "short": "extra thermal resistance of deposits on a surface, m² K/W",
+   "senses": [
+    {
+     "meaning": "The resistance added by scale, rust, silt, oil or biological growth on a heat-transfer surface in service. Designers add an allowance to 1/U, and chiller ratings state the allowance used.",
+     "example": "A condenser rated with a fouling factor of 0.000044 m² K/W keeps its capacity longer between tube cleanings.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "fouling resistance"
+   ],
+   "related": [
+    "overall-heat-transfer-coefficient",
+    "thermal-resistance"
+   ]
+  },
+  {
+   "id": "fouriers-law",
+   "word": "Fourier's law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOO-ree-ayz LAW",
+   "short": "conduction heat flow is proportional to area and temperature gradient",
+   "senses": [
+    {
+     "meaning": "The rule for heat conduction: the rate of heat flow through a material is proportional to the area it crosses and to the temperature gradient, Q = −kA dT/dx. For a flat layer it becomes Q = kAΔT/L.",
+     "example": "By Fourier's law, doubling the thickness of a cold-room panel halves the heat that leaks through it.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "thermal-conductivity",
+    "thermal-resistance"
+   ]
   },
   {
    "id": "frail",

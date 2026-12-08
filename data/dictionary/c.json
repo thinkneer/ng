@@ -315,6 +315,31 @@
    ]
   },
   {
+   "id": "counterflow",
+   "word": "counterflow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOUN-ter-floh",
+   "short": "heat exchanger in which the two fluids flow in opposite directions",
+   "senses": [
+    {
+     "meaning": "An arrangement where the hot and cold fluids enter at opposite ends. The temperature difference stays fairly even, the LMTD is the largest for given end temperatures, and the cold fluid can leave hotter than the hot fluid leaves.",
+     "example": "Coil circuits are piped in counterflow to the air so the coldest refrigerant meets the coldest air.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "counter-current flow"
+   ],
+   "related": [
+    "log-mean-temperature-difference",
+    "heat-exchanger-effectiveness"
+   ]
+  },
+  {
    "id": "couplet",
    "word": "couplet",
    "kind": "literary",
@@ -380,6 +405,28 @@
    "related": [
     "triple-point",
     "latent-heat"
+   ]
+  },
+  {
+   "id": "critical-radius-of-insulation",
+   "word": "critical radius of insulation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KRIT-i-kul RAY-dee-us",
+   "short": "the outer radius at which an insulated pipe loses the most heat",
+   "senses": [
+    {
+     "meaning": "For a cylinder, r = k/h (for a sphere, 2k/h). Below it, adding insulation increases heat flow because the outer surface grows faster than the conduction resistance; above it, insulation reduces heat flow.",
+     "example": "Foam on a refrigerant tube has a critical radius of only a few millimetres, so insulating the tube always cuts the heat gain.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "thermal-resistance",
+    "heat-transfer-coefficient"
    ]
   },
   {

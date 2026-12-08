@@ -1,0 +1,706 @@
+[
+ {
+  "id": "hv-4-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "For steady conduction through a plane wall, the heat flow is inversely proportional to the wall's",
+  "options": [
+   "area",
+   "thickness",
+   "thermal conductivity",
+   "temperature difference"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) Thickness.** $Q = kA\\Delta T/L$: doubling L halves Q; Q is directly proportional to the other three."
+ },
+ {
+  "id": "hv-4-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Which of these has the lowest thermal conductivity?",
+  "options": [
+   "Copper",
+   "Steel",
+   "Glass wool",
+   "Water"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) Glass wool**, about 0.04 W/m K: it is mostly trapped air. Water is about 0.6, steel 50, copper 390."
+ },
+ {
+  "id": "hv-4-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The SI unit of the convective heat transfer coefficient h is",
+  "options": [
+   "W/m K",
+   "W/m² K",
+   "W/m²",
+   "m² K/W"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) W/m² K.** From $Q = hA\\Delta T$: $h = Q/(A\\Delta T)$. W/m K is thermal conductivity; m² K/W is a resistance per unit area."
+ },
+ {
+  "id": "hv-4-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Which mode of heat transfer needs no material medium?",
+  "options": [
+   "Conduction",
+   "Natural convection",
+   "Radiation",
+   "Forced convection"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) Radiation.** It is electromagnetic energy and crosses a vacuum; the sun heats a roof this way."
+ },
+ {
+  "id": "hv-4-q05",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The critical radius of insulation for a cylinder with insulation conductivity k and outside coefficient $h_o$ is",
+  "options": [
+   "$h_o/k$",
+   "$k/h_o$",
+   "$2k/h_o$",
+   "$k/(2h_o)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) $k/h_o$.** Setting $dR_\\text{total}/dr = 0$ gives $r_c = k/h_o$; for a sphere it is $2k/h_o$."
+ },
+ {
+  "id": "hv-4-q06",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The Nusselt number represents the ratio of",
+  "options": [
+   "inertia forces to viscous forces",
+   "momentum diffusivity to thermal diffusivity",
+   "convective heat transfer to conduction across the same fluid layer",
+   "buoyancy forces to viscous forces"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $Nu = hD/k$ compares convection with pure conduction through a layer of thickness D. (a) is Re, (b) is Pr, (d) is Gr."
+ },
+ {
+  "id": "hv-4-q07",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "In an evaporator the refrigerant boils at constant temperature. The relation $\\varepsilon = 1 - e^{-NTU}$ then applies to",
+  "options": [
+   "parallel flow only",
+   "counterflow only",
+   "cross flow only",
+   "any flow arrangement"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) Any flow arrangement.** With phase change $C_r = 0$, and every ε–NTU relation reduces to $1 - e^{-NTU}$."
+ },
+ {
+  "id": "hv-4-q08",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On a fin-and-tube coil that cools air with chilled water, the fins are placed on",
+  "options": [
+   "the air side, because its h is the lowest",
+   "the water side, because its h is the highest",
+   "both sides equally, to balance the areas",
+   "the side with the higher pressure"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Fins go where h is thin: air-side h is about 50 W/m² K against thousands on the water side, so extra air-side area balances the resistances."
+ },
+ {
+  "id": "hv-4-q09",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "If the absolute temperature of a black body is doubled, its emissive power becomes",
+  "options": [
+   "2 times",
+   "4 times",
+   "8 times",
+   "16 times"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 16 times.** $E_b = \\sigma T^4$, and $2^4 = 16$."
+ },
+ {
+  "id": "hv-4-q10",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "An exchanger has temperature differences of 20 K at one end and 10 K at the other. Its LMTD is about",
+  "options": [
+   "15.0 K",
+   "14.4 K",
+   "12.5 K",
+   "10.0 K"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 14.4 K.** $\\Delta T_\\text{lm} = (20 - 10)/\\ln 2 = 14.4$ K. 15 K is the arithmetic mean, always a little too high."
+ },
+ {
+  "id": "hv-4-q11",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** For the same duty and the same terminal temperatures, a counterflow exchanger needs less area than a parallel-flow one.<br>**Reason (R):** Counterflow gives a larger LMTD for the same terminal temperatures.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true and R explains A: $A = Q/(U\\Delta T_\\text{lm})$, so a larger LMTD means a smaller area."
+ },
+ {
+  "id": "hv-4-q12",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Adding insulation to a thin electric cable can increase its heat loss.<br>**Reason (R):** Adding insulation always increases the conduction resistance.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true, but R alone does not explain A. The reason is that the outer surface grows, so the outside film resistance falls faster than the conduction resistance rises, up to $r_c = k/h_o$."
+ },
+ {
+  "id": "hv-4-q13",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A heavy layer of frost reduces the capacity of an evaporator coil.<br>**Reason (R):** Frost has a higher thermal conductivity than aluminium.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true; R is false. Frost is mostly air, about 0.1–0.5 W/m K against 205 for aluminium, so it adds resistance (and blocks the air path)."
+ },
+ {
+  "id": "hv-4-q14",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** The arithmetic mean temperature difference can be used to size any cooling coil without error.<br>**Reason (R):** The temperature difference between the two fluids varies exponentially along the exchanger.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the arithmetic mean is always larger than the LMTD and undersizes the coil. R is true; it is why the log mean is needed."
+ },
+ {
+  "id": "hv-4-q15",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "State Fourier's law of heat conduction and define thermal conductivity with its SI unit.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Fourier's law:** the rate of heat conduction through a material is <u>proportional to the area</u> normal to the flow and to the <u>temperature gradient</u> in the direction of flow:\n\n$$Q = -kA\\frac{dT}{dx}$$\n\nThe minus sign shows heat flows from hot to cold.\n\n**Thermal conductivity k** is <mark>the heat flow per unit area per unit temperature gradient</mark>, a property of the material; unit <u>W/m K</u>.\n\n:::tip Your answer must contain\n- proportional to area and temperature gradient\n- the equation with the minus sign\n- k defined, with W/m K\n:::\n\n**Marks are lost for:** giving the unit as W/m² K (that is h).",
+  "scheme": [
+   {
+    "step": "Statement with equation",
+    "marks": 1
+   },
+   {
+    "step": "Definition of k with W/m K",
+    "marks": 1
+   }
+  ],
+  "hint": "Write $Q$ in terms of area and $dT/dx$, then read off what k must mean."
+ },
+ {
+  "id": "hv-4-q16",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "What is a fouling factor? Why does a chiller selection sheet state the fouling factor it was rated at?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nA **fouling factor** $R_f$ (m² K/W) is the <u>extra thermal resistance of deposits</u> (scale, rust, silt, oil film, biological growth) that build up on a heat-transfer surface in service. It is added in series in $1/U$.\n\nThe rated capacity and kW/TR depend on U. <mark>A machine rated with zero or a small fouling allowance looks better than it will run</mark>, so offers must be compared at the <u>same, standard allowance</u> (typically about 0.000018 m² K/W evaporator, 0.000044 condenser).\n\n:::tip Your answer must contain\n- the definition with its unit\n- why it matters when comparing ratings\n:::\n\n**Marks are lost for:** calling fouling a 'factor of safety' on area without saying it is a resistance.",
+  "scheme": [
+   {
+    "step": "Definition as a resistance of deposits, m² K/W",
+    "marks": 1
+   },
+   {
+    "step": "Reason: rating depends on U; compare at equal allowance",
+    "marks": 1
+   }
+  ],
+  "hint": "Think of fouling as one more resistance in $1/U$."
+ },
+ {
+  "id": "hv-4-q17",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A cold-room door of area 2 m² has 40 mm of PUF ($k = 0.024$ W/m K). Its surfaces are at 30 °C and −20 °C. Find the heat gain through the door.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n**Given:** $A = 2$ m², $L = 0.04$ m, $k = 0.024$ W/m K, $\\Delta T = 30 - (-20) = 50$ K<br>**To find:** Q\n\n**Formula:** $Q = kA\\Delta T/L$\n\n**Solution:**\n\n$$Q = \\frac{0.024 \\times 2 \\times 50}{0.04}$$\n\n$$\\boxed{Q = 60\\ \\text{W}}$$\n\n<mark>Thickness in metres: 40 mm = 0.04 m.</mark>\n\n:::tip Your answer must contain\n- ΔT = 50 K (not 10 K)\n- L in metres and the boxed answer in W\n:::\n\n**Marks are lost for:** using 30 − 20 = 10 K; leaving L as 40.",
+  "scheme": [
+   {
+    "step": "Formula with ΔT = 50 K and L = 0.04 m",
+    "marks": 1
+   },
+   {
+    "step": "Q = 60 W",
+    "marks": 1
+   }
+  ],
+  "hint": "Watch the sign of −20 °C when you find ΔT."
+ },
+ {
+  "id": "hv-4-q18",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Distinguish between natural and forced convection, with one HVAC example of each.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Natural convection:** the fluid moves only because of <u>density differences (buoyancy)</u> caused by temperature differences; h is low (air about 2–25 W/m² K). Example: the <mark>wire-and-tube condenser behind a domestic refrigerator</mark>, or a chilled ceiling.\n\n**Forced convection:** a <u>fan or pump</u> drives the fluid; h is much higher (air about 25–250 W/m² K). Example: an air-cooled condenser with a fan, or water pumped through chiller tubes.\n\n:::tip Your answer must contain\n- what moves the fluid in each case\n- one correct example of each\n:::\n\n**Marks are lost for:** examples that do not say what moves the fluid.",
+  "scheme": [
+   {
+    "step": "Natural: buoyancy + example",
+    "marks": 1
+   },
+   {
+    "step": "Forced: fan or pump + example",
+    "marks": 1
+   }
+  ],
+  "hint": "Ask what makes the fluid move in each case."
+ },
+ {
+  "id": "hv-4-q19",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A cold-store wall has 200 mm of concrete ($k = 1.4$ W/m K) outside and 100 mm of PUF ($k = 0.024$ W/m K) inside. Outdoor air is at 38 °C with $h_o = 23$ W/m² K; store air is at −22 °C with $h_i = 9$ W/m² K. Find U, the heat flux and the concrete–PUF interface temperature.",
+  "model_answer": "*How much to write: 10 lines with a sketch · 6 minutes*\n\n**Given:** $L_1 = 0.2$ m, $k_1 = 1.4$; $L_2 = 0.1$ m, $k_2 = 0.024$; $h_o = 23$, $h_i = 9$; $\\Delta T = 60$ K; per m²<br>**To find:** U, q, interface temperature\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 70\" role=\"img\" aria-label=\"Four resistances in series from outdoor air to the cold store\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M10,30 H30 M70,30 H90 M130,30 H150 M190,30 H210 M250,30 H290\"/><rect x=\"30\" y=\"23\" width=\"40\" height=\"14\"/><rect x=\"90\" y=\"23\" width=\"40\" height=\"14\"/><rect x=\"150\" y=\"23\" width=\"40\" height=\"14\" class=\"u\" stroke-width=\"2.5\"/><rect x=\"210\" y=\"23\" width=\"40\" height=\"14\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"50\" y=\"58\" text-anchor=\"middle\">out film</text><text x=\"110\" y=\"58\" text-anchor=\"middle\">concrete</text><text x=\"170\" y=\"58\" text-anchor=\"middle\">PUF</text><text x=\"230\" y=\"58\" text-anchor=\"middle\">in film</text><text x=\"4\" y=\"18\">38 °C</text><text x=\"252\" y=\"18\">−22 °C</text></g></svg>\n<figcaption>Series chain per m²: films and layers add.</figcaption>\n</figure>\n\n**Formula:** $\\sum R = \\dfrac{1}{h_o} + \\dfrac{L_1}{k_1} + \\dfrac{L_2}{k_2} + \\dfrac{1}{h_i}$; $q = \\Delta T/\\sum R$\n\n**Solution:**\n\n$$\\begin{aligned}\\sum R &= 0.0435 + 0.1429 \\\\ &\\quad + 4.1667 + 0.1111 \\\\ &= 4.464\\ \\text{m}^2\\text{K/W}\\end{aligned}$$\n\n$$\\boxed{U = 1/4.464 = 0.224\\ \\text{W/m}^2\\text{K}}$$\n\n$$\\boxed{q = 60/4.464 = 13.4\\ \\text{W/m}^2}$$\n\n$$\\begin{aligned}T_x &= 38 - 13.44(0.0435 + 0.1429) \\\\ &= 35.5\\ °\\text{C}\\end{aligned}$$\n\n<mark>The PUF carries 93 % of the resistance, so almost all the drop is across it.</mark>\n\n:::tip Your answer must contain\n- all four resistances, including both <u>films</u>\n- U, q and the interface temperature with units\n:::\n\n**Marks are lost for:** leaving out the surface films; subtracting from the wrong side for the interface.",
+  "scheme": [
+   {
+    "step": "ΣR = 4.464 m² K/W and U = 0.224",
+    "marks": 1
+   },
+   {
+    "step": "q = 13.4 W/m²",
+    "marks": 1
+   },
+   {
+    "step": "Interface 35.5 °C",
+    "marks": 1
+   }
+  ],
+  "hint": "Per m², add $1/h_o$, $L/k$ for each layer and $1/h_i$; then walk the temperature down from the outside."
+ },
+ {
+  "id": "hv-4-q20",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Water at about 25 °C ($\\rho = 997$ kg/m³, $\\mu = 8.9 \\times 10^{-4}$ Pa s, $k = 0.607$ W/m K, $Pr = 6.1$) flows at 2.2 m/s through a 14 mm bore tube and is being heated. Using the Dittus–Boelter correlation, find Re, Nu and h.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $\\rho = 997$, $\\mu = 8.9\\times10^{-4}$, $k = 0.607$, $Pr = 6.1$, $V = 2.2$ m/s, $D = 0.014$ m; heating, so $n = 0.4$<br>**To find:** Re, Nu, h\n\n**Formula:** $Re = \\rho VD/\\mu$; $Nu = 0.023Re^{0.8}Pr^{0.4}$; $h = Nu\\,k/D$\n\n**Solution:**\n\n$$Re = \\frac{997 \\times 2.2 \\times 0.014}{8.9\\times10^{-4}} = 34\\,500$$\n\n<u>Turbulent</u> ($> 10\\,000$), so Dittus–Boelter applies.\n\n$$\\begin{aligned}Nu &= 0.023(34\\,500)^{0.8}(6.1)^{0.4} \\\\ &= 0.023 \\times 4269 \\times 2.061 \\\\ &= 202\\end{aligned}$$\n\n$$h = \\frac{202 \\times 0.607}{0.014}$$\n\n$$\\boxed{h \\approx 8\\,770\\ \\text{W/m}^2\\text{K}}$$\n\n<mark>n = 0.4 because the water is being heated.</mark>\n\n:::tip Your answer must contain\n- Re with a check that the flow is turbulent\n- the right exponent n\n- h with units\n:::\n\n**Marks are lost for:** using n = 0.3; D in mm.",
+  "scheme": [
+   {
+    "step": "Re = 34 500, turbulent",
+    "marks": 1
+   },
+   {
+    "step": "Nu ≈ 202 with n = 0.4",
+    "marks": 1
+   },
+   {
+    "step": "h ≈ 8 770 W/m² K",
+    "marks": 1
+   }
+  ],
+  "hint": "Find Re first and check it is above 10 000 before using the correlation."
+ },
+ {
+  "id": "hv-4-q21",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A cold supply duct with an outer surface at 12 °C and emissivity 0.9 runs through a roof space whose surfaces are at 45 °C. Find the radiant heat gain per m² of duct surface and the radiation coefficient. How much would foil wrap with ε = 0.05 reduce the gain?",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $T_s = 285.15$ K, $T_\\text{sur} = 318.15$ K, $\\varepsilon = 0.9$, $A = 1$ m²<br>**To find:** q, $h_r$, q with foil\n\n**Formula:** $q = \\varepsilon\\sigma(T_\\text{sur}^4 - T_s^4)$; $h_r = 4\\varepsilon\\sigma T_m^3$\n\n**Solution:**\n\n$$\\begin{aligned}q &= 0.9 \\times 5.67\\times10^{-8} \\\\ &\\quad \\times (318.15^4 - 285.15^4) \\\\ &= 185\\ \\text{W/m}^2\\end{aligned}$$\n\n$$\\begin{aligned}h_r &= 4(0.9)(5.67\\times10^{-8})(301.65)^3 \\\\ &= 5.6\\ \\text{W/m}^2\\text{K}\\end{aligned}$$\n\nWith foil, $q = 0.05 \\times 5.67\\times10^{-8}(318.15^4 - 285.15^4) = 10.3$ W/m².\n\n$$\\boxed{q \\approx 185\\ \\text{W/m}^2;\\ \\text{foil} \\approx 10\\ \\text{W/m}^2}$$\n\n<mark>Low emissivity cuts the radiant gain about eighteenfold.</mark>\n\n:::tip Your answer must contain\n- temperatures in <u>kelvin</u>\n- q, $h_r$ and the foil comparison\n:::\n\n**Marks are lost for:** putting °C into $T^4$.",
+  "scheme": [
+   {
+    "step": "q ≈ 185 W/m² with kelvin",
+    "marks": 1
+   },
+   {
+    "step": "h_r ≈ 5.6 W/m² K",
+    "marks": 1
+   },
+   {
+    "step": "Foil q ≈ 10 W/m²; large reduction",
+    "marks": 1
+   }
+  ],
+  "hint": "Radiant gain scales directly with ε; everything else stays the same."
+ },
+ {
+  "id": "hv-4-q22",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "An aluminium plate fin ($k = 205$ W/m K) is 0.12 mm thick with an effective length of 9 mm, and the air-side coefficient is 55 W/m² K. Find m, the fin efficiency and the overall surface efficiency if fins make up 90 % of the air-side area.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $t = 1.2\\times10^{-4}$ m, $L = 0.009$ m, $k = 205$, $h = 55$, $A_f/A = 0.9$<br>**To find:** m, $\\eta_f$, $\\eta_o$\n\n**Formula:** $m = \\sqrt{2h/kt}$; $\\eta_f = \\tanh(mL)/mL$; $\\eta_o = 1 - (A_f/A)(1 - \\eta_f)$\n\n**Solution:**\n\n$$m = \\sqrt{\\frac{2 \\times 55}{205 \\times 1.2\\times10^{-4}}} = 66.9\\ \\text{m}^{-1}$$\n\n$$mL = 66.9 \\times 0.009 = 0.602$$\n\n$$\\eta_f = \\frac{\\tanh 0.602}{0.602} = \\frac{0.538}{0.602} = 0.895$$\n\n$$\\boxed{\\eta_o = 1 - 0.9(0.105) = 0.905}$$\n\n<mark>About 10 % of the fin's ideal heat flow is lost to conduction along it.</mark>\n\n:::tip Your answer must contain\n- t and L in metres\n- tanh (not tan) of mL\n- both efficiencies\n:::\n\n**Marks are lost for:** using tan instead of tanh; forgetting the factor 2 in m.",
+  "scheme": [
+   {
+    "step": "m = 66.9 m⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "η_f ≈ 0.895",
+    "marks": 1
+   },
+   {
+    "step": "η_o ≈ 0.905",
+    "marks": 1
+   }
+  ],
+  "hint": "Work out mL first; for small mL the efficiency is close to 1."
+ },
+ {
+  "id": "hv-4-q23",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Derive an expression for steady radial heat conduction through a cylindrical wall of length L, inner radius $r_1$ at $T_1$ and outer radius $r_2$ at $T_2$. Hence write the heat flow from a fluid at $T_i$ (film $h_i$) inside an insulated tube to air at $T_\\infty$ (film $h_o$), the tube wall having radii $r_1, r_2$ (conductivity $k_1$) and the insulation radii $r_2, r_3$ (conductivity $k_2$).",
+  "model_answer": "*How much to write: 15 lines with a sketch · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 230 130\" role=\"img\" aria-label=\"Cross-section of a tube with inner radius r1, outer radius r2 and a thin shell of thickness dr at radius r\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><circle cx=\"65\" cy=\"65\" r=\"55\"/><circle cx=\"65\" cy=\"65\" r=\"22\"/><circle cx=\"65\" cy=\"65\" r=\"38\" class=\"u\" stroke-width=\"5\" opacity=\"0.5\"/><path d=\"M65,65 H120 M65,65 L49.4,49.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"130\" y=\"34\">inner: r₁, T₁</text><text x=\"130\" y=\"70\">outer: r₂, T₂</text><text x=\"130\" y=\"106\">shell: r, dr</text></g></svg>\n<figcaption>Thin shell of radius r and thickness dr inside the wall.</figcaption>\n</figure>\n\n**Derivation:** take a <u>thin shell</u> at radius r, area $2\\pi rL$. In steady state with no heat generation, the <u>same Q crosses every shell</u>:\n\n$$Q = -k(2\\pi rL)\\frac{dT}{dr}$$\n\n$$Q\\frac{dr}{r} = -2\\pi kL\\,dT$$\n\nIntegrate from $r_1$ ($T_1$) to $r_2$ ($T_2$):\n\n$$Q\\ln\\frac{r_2}{r_1} = 2\\pi kL(T_1 - T_2)$$\n\n$$\\boxed{Q = \\frac{2\\pi kL(T_1 - T_2)}{\\ln(r_2/r_1)}}$$\n\nso <mark>$R_\\text{cyl} = \\ln(r_2/r_1)/2\\pi kL$</mark>.\n\n**Insulated tube (resistances in series):**\n\n$$Q = \\frac{T_i - T_\\infty}{\\sum R}$$\n\n$$\\begin{aligned}\\sum R &= \\frac{1}{2\\pi r_1Lh_i} + \\frac{\\ln(r_2/r_1)}{2\\pi k_1L} \\\\ &\\quad + \\frac{\\ln(r_3/r_2)}{2\\pi k_2L} + \\frac{1}{2\\pi r_3Lh_o}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the shell and Fourier's law with area $2\\pi rL$\n- 'Q is constant with r' before integrating\n- the four series resistances with the correct radius in each film term\n:::\n\n**Marks are lost for:** using a constant area $2\\pi r_1L$; putting $r_1$ in the outer film term.",
+  "scheme": [
+   {
+    "step": "Shell, Fourier's law with area 2πrL",
+    "marks": 1
+   },
+   {
+    "step": "Separation with Q constant",
+    "marks": 1
+   },
+   {
+    "step": "Integration and result",
+    "marks": 1
+   },
+   {
+    "step": "R_cyl = ln(r₂/r₁)/2πkL",
+    "marks": 1
+   },
+   {
+    "step": "Four series resistances for the insulated tube",
+    "marks": 1
+   }
+  ],
+  "hint": "Start from a thin shell; the area depends on r, but Q does not."
+ },
+ {
+  "id": "hv-4-q24",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Derive the expression for the log mean temperature difference of a parallel-flow heat exchanger, stating your assumptions.",
+  "model_answer": "*How much to write: 15 lines with a sketch · 10 minutes*\n\n**Assumptions:** steady flow; <u>U constant</u> along the exchanger; constant specific heats; no heat loss to the surroundings; kinetic and potential energy changes neglected.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 220 120\" role=\"img\" aria-label=\"Parallel-flow temperature profiles: hot falling, cold rising, end differences ΔT1 and ΔT2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,8 V105 H210\"/><path d=\"M28,18 Q60,48 200,58\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M28,96 Q60,70 200,74\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M28,20 V94 M200,60 V72\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"62\">ΔT₁</text><text x=\"168\" y=\"92\">ΔT₂</text><text x=\"100\" y=\"118\">A (length)</text><text x=\"4\" y=\"14\">T</text></g></svg>\n<figcaption>Hot (yellow) falls and cold rises; ΔT₁ and ΔT₂ are the end differences.</figcaption>\n</figure>\n\n**Element dA:** with $\\Delta T = T_h - T_c$,\n\n$$dQ = U\\,dA\\,\\Delta T$$\n\n$$dQ = -C_h\\,dT_h = C_c\\,dT_c$$\n\nSo\n\n$$\\begin{aligned}d(\\Delta T) &= dT_h - dT_c \\\\ &= -dQ\\left(\\frac{1}{C_h} + \\frac{1}{C_c}\\right)\\end{aligned}$$\n\nSubstitute dQ and integrate from end 1 to end 2:\n\n$$\\ln\\frac{\\Delta T_2}{\\Delta T_1} = -UA\\left(\\frac{1}{C_h} + \\frac{1}{C_c}\\right)$$\n\n<u>Overall balance</u>: $Q = C_h(T_{h1} - T_{h2}) = C_c(T_{c2} - T_{c1})$, so\n\n$$\\frac{1}{C_h} + \\frac{1}{C_c} = \\frac{\\Delta T_1 - \\Delta T_2}{Q}$$\n\nTherefore\n\n$$\\boxed{Q = UA\\,\\frac{\\Delta T_1 - \\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}}$$\n\n<mark>$\\Delta T_\\text{lm} = (\\Delta T_1 - \\Delta T_2)/\\ln(\\Delta T_1/\\Delta T_2)$</mark>, built from the differences at the two ends.\n\n:::tip Your answer must contain\n- the assumptions (U constant at least)\n- both expressions for dQ\n- the overall balance used to remove $C_h$, $C_c$\n:::\n\n**Marks are lost for:** no sketch; skipping the overall balance step; using inlet and outlet of one fluid as ΔT₁ and ΔT₂.",
+  "scheme": [
+   {
+    "step": "Assumptions and sketch",
+    "marks": 1
+   },
+   {
+    "step": "dQ = U dA ΔT and dQ = −C_h dT_h = C_c dT_c",
+    "marks": 1
+   },
+   {
+    "step": "d(ΔT) and integration to ln(ΔT₂/ΔT₁)",
+    "marks": 1
+   },
+   {
+    "step": "Overall balance for 1/C_h + 1/C_c",
+    "marks": 1
+   },
+   {
+    "step": "Final LMTD result",
+    "marks": 1
+   }
+  ],
+  "hint": "Write dQ two ways, find d(ΔT), integrate, then use the overall energy balance."
+ },
+ {
+  "id": "hv-4-q25",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A water-cooled condenser rejects 210 kW. The refrigerant condenses at 41 °C; cooling water enters at 30 °C and leaves at 35.5 °C ($c_p = 4.18$ kJ/kg K). U based on the outer tube area is 1100 W/m² K, and each metre of tube has 0.0597 m² of outer area. Find (a) the water flow rate, (b) the LMTD, (c) the area and the total tube length, (d) the percentage by which the area would be undersized if the arithmetic mean temperature difference were used.",
+  "model_answer": "*How much to write: 12 lines · 10 minutes*\n\n**Given:** $Q = 210$ kW; $T_c = 41$ °C; water 30 → 35.5 °C; $U = 1100$ W/m² K; 0.0597 m² per metre<br>**To find:** $\\dot m_w$, $\\Delta T_\\text{lm}$, A, length, error with AMTD\n\n**Formula:** $\\dot m_w = Q/(c_p\\Delta T_w)$; $\\Delta T_\\text{lm} = (\\Delta T_1 - \\Delta T_2)/\\ln(\\Delta T_1/\\Delta T_2)$; $A = Q/(U\\Delta T_\\text{lm})$\n\n**Solution:**\n\n(a) $$\\dot m_w = \\frac{210}{4.18 \\times 5.5} = 9.13\\ \\text{kg/s}$$\n\n(b) Ends: $\\Delta T_1 = 41 - 30 = 11$ K, $\\Delta T_2 = 41 - 35.5 = 5.5$ K\n\n$$\\Delta T_\\text{lm} = \\frac{11 - 5.5}{\\ln 2} = 7.93\\ \\text{K}$$\n\n(c) $$A = \\frac{210\\,000}{1100 \\times 7.93} = 24.1\\ \\text{m}^2$$\n\n$$\\text{Length} = \\frac{24.1}{0.0597} = 403\\ \\text{m}$$\n\n(d) AMTD $= 8.25$ K gives $A = 23.1$ m², which is <mark>3.8 % too small</mark>.\n\n$$\\boxed{\\dot m_w = 9.13\\ \\text{kg/s}}$$\n\n$$\\boxed{A \\approx 24.1\\ \\text{m}^2,\\ L \\approx 403\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- the two <u>end differences</u> 11 K and 5.5 K\n- LMTD, area and length with units\n- the undersizing from the arithmetic mean\n:::\n\n**Marks are lost for:** using the water's 5.5 K rise as the LMTD; Q in kW with U in W.",
+  "scheme": [
+   {
+    "step": "Water flow 9.13 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "LMTD 7.93 K",
+    "marks": 1
+   },
+   {
+    "step": "Area 24.1 m²",
+    "marks": 1
+   },
+   {
+    "step": "Tube length 403 m",
+    "marks": 1
+   },
+   {
+    "step": "AMTD area 23.1 m², about 3.8 % small",
+    "marks": 1
+   }
+  ],
+  "hint": "With condensing refrigerant, both end differences are measured from 41 °C."
+ },
+ {
+  "id": "hv-4-q26",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A 35 mm OD suction line carries refrigerant at 4 °C through a plant room at 34 °C, where the dew point is 26 °C. It has 25 mm of elastomeric insulation ($k = 0.036$ W/m K), and $h_o = 8$ W/m² K outside. Ignore the inside film and the copper wall.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the heat gain per metre of insulated line.",
+    "marks": 1,
+    "model_answer": "$r_2 = 17.5$ mm, $r_3 = 42.5$ mm; $R_\\text{ins} = \\ln(42.5/17.5)/(2\\pi \\times 0.036) = 3.923$, $R_o = 1/(2\\pi \\times 0.0425 \\times 8) = 0.468$ K m/W; $Q/L = 30/4.391 = 6.83$ W/m.",
+    "scheme": [
+     {
+      "step": "6.83 W/m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the outer surface temperature of the insulation.",
+    "marks": 1,
+    "model_answer": "$T_s = 34 - 6.83 \\times 0.468 = 30.8$ °C.",
+    "scheme": [
+     {
+      "step": "30.8 °C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Will the insulation sweat? Explain.",
+    "marks": 1,
+    "model_answer": "No: the surface at 30.8 °C is above the 26 °C dew point, so no moisture condenses.",
+    "scheme": [
+     {
+      "step": "No, with the dew-point comparison",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Find the critical radius and say whether adding more insulation reduces the heat gain.",
+    "marks": 1,
+    "model_answer": "$r_c = k/h_o = 0.036/8 = 4.5$ mm. The bare tube (17.5 mm) is already above $r_c$, so more insulation always reduces the gain.",
+    "scheme": [
+     {
+      "step": "4.5 mm and correct conclusion",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $\\sum R = \\dfrac{\\ln(42.5/17.5)}{2\\pi(0.036)} + \\dfrac{1}{2\\pi(0.0425)(8)} = 3.923 + 0.468 = 4.391$ K m/W, so $Q/L = 30/4.391 =$ <mark>6.83 W/m</mark>.\n\n**(ii)** $T_s = 34 - 6.83 \\times 0.468 = 30.8$ °C.\n\n**(iii)** <u>No sweating</u>: 30.8 °C is above the 26 °C <u>dew point</u>.\n\n**(iv)** $r_c = k/h_o = 4.5$ mm, smaller than the 17.5 mm tube, so <u>every extra millimetre of insulation cuts the gain</u>.\n\n:::tip Your answer must contain\n- radii, not diameters, in the log and the film area\n- the dew-point comparison\n- $r_c$ compared with the tube radius\n:::\n\n**Marks are lost for:** using 35 mm as the radius; saying 'insulation can increase heat gain here'.",
+  "hint": "Two resistances in series per metre: insulation and outside film; then walk the temperature in from the air."
+ },
+ {
+  "id": "hv-4-q27",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A water-cooled condenser had a clean overall coefficient of 1800 W/m² K. After two years without water treatment the tubes carry scale with a fouling resistance of 0.00018 m² K/W. Cooling water still enters at 30 °C and leaves at 35 °C; when clean, the refrigerant condensed at 40 °C.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the fouled overall coefficient.",
+    "marks": 1,
+    "model_answer": "$1/U = 1/1800 + 0.00018 = 0.000736$; $U = 1360$ W/m² K.",
+    "scheme": [
+     {
+      "step": "1360 W/m² K",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "By what percentage has U fallen?",
+    "marks": 1,
+    "model_answer": "$(1800 - 1360)/1800 = 24.5$ %.",
+    "scheme": [
+     {
+      "step": "about 24.5 %",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "For the same heat rejection and area, what LMTD is now needed, and roughly what condensing temperature does that mean?",
+    "marks": 1,
+    "model_answer": "Clean LMTD $= 5/\\ln 2 = 7.21$ K. Needed $= 7.21 \\times 1800/1360 = 9.55$ K. Solving $5/\\ln[(T_c - 30)/(T_c - 35)] = 9.55$ gives $T_c \\approx 42.3$ °C.",
+    "scheme": [
+     {
+      "step": "LMTD 9.55 K and T_c about 42.3 °C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "What will the operator notice, and what is the remedy?",
+    "marks": 1,
+    "model_answer": "Higher head pressure and compressor power (roughly 3 % per K of condensing temperature, Ch 3), possible high-pressure trips. Remedy: brush or chemically clean the tubes and start water treatment.",
+    "scheme": [
+     {
+      "step": "Symptom and remedy",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 7 minutes*\n\n**(i)** $\\dfrac{1}{U} = \\dfrac{1}{1800} + 0.00018 = 0.000736$, so <mark>$U \\approx 1360$ W/m² K</mark>.\n\n**(ii)** Fall $= 440/1800 = 24.5$ %.\n\n**(iii)** $Q = UA\\Delta T_\\text{lm}$ with Q and A fixed: $\\Delta T_\\text{lm}$ must rise from $7.21$ to $7.21 \\times 1800/1360 = 9.55$ K. With water 30 → 35 °C this needs $T_c \\approx 42.3$ °C, about <u>2.3 K higher</u>.\n\n**(iv)** <u>Higher head pressure</u> and about 7 % more compressor power; risk of high-pressure trips. Remedy: <u>clean the tubes</u> (brushing or descaling) and treat the water.\n\n:::tip Your answer must contain\n- fouling added in series in $1/U$\n- the link from lower U to higher LMTD to higher condensing temperature\n- a practical remedy\n:::\n\n**Marks are lost for:** subtracting the fouling factor from U directly.",
+  "hint": "Fouling is one more resistance in $1/U$; with Q and A fixed, a lower U must be paid for with a bigger ΔT."
+ },
+ {
+  "id": "hv-4-q28",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A DX coil cools 1.5 kg/s of air ($c_p = 1.006$ kJ/kg K) entering at 28 °C; the refrigerant boils at 7 °C. Treat the coil as dry, with $UA = 3.0$ kW/K.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the NTU and the effectiveness.",
+    "marks": 1,
+    "model_answer": "$C = 1.509$ kW/K; $NTU = 3.0/1.509 = 1.99$; $\\varepsilon = 1 - e^{-1.99} = 0.863$.",
+    "scheme": [
+     {
+      "step": "NTU 1.99, ε 0.863",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the leaving air temperature.",
+    "marks": 1,
+    "model_answer": "$T_\\text{out} = 28 - 0.863 \\times 21 = 9.9$ °C.",
+    "scheme": [
+     {
+      "step": "9.9 °C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the capacity in kW and TR.",
+    "marks": 1,
+    "model_answer": "$Q = 1.509 \\times 21 \\times 0.863 = 27.3$ kW $= 7.8$ TR.",
+    "scheme": [
+     {
+      "step": "27.3 kW, 7.8 TR",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Dirty fins cut UA by 30 %. Find the new capacity.",
+    "marks": 1,
+    "model_answer": "$UA = 2.1$; $NTU = 1.39$; $\\varepsilon = 0.751$; $Q = 1.509 \\times 21 \\times 0.751 = 23.8$ kW, about 13 % less.",
+    "scheme": [
+     {
+      "step": "23.8 kW",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $C_\\text{min} = 1.5 \\times 1.006 = 1.509$ kW/K (refrigerant C is infinite); $NTU = 1.99$; <u>phase change</u>, so $\\varepsilon = 1 - e^{-NTU} = 0.863$.\n\n**(ii)** $T_\\text{out} = 28 - 0.863(28 - 7) = 9.9$ °C.\n\n**(iii)** $Q = \\varepsilon C_\\text{min}\\Delta T_\\text{max} =$ <mark>27.3 kW ≈ 7.8 TR</mark>.\n\n**(iv)** $NTU = 2.1/1.509 = 1.39$, $\\varepsilon = 0.751$, $Q = 23.8$ kW: a 30 % loss of UA costs only about 13 % of capacity, because ε flattens at high NTU.\n\n:::tip Your answer must contain\n- $C_\\text{min}$ = air, $C_r = 0$\n- ε, outlet temperature and Q in kW and TR\n- the dirty-coil recalculation\n:::\n\n**Marks are lost for:** using an LMTD with unknown outlet temperature; dividing kW by 3.517 the wrong way.",
+  "hint": "Refrigerant boiling means $C_r = 0$, so $\\varepsilon = 1 - e^{-NTU}$ whatever the arrangement."
+ }
+]

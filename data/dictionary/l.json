@@ -82,6 +82,32 @@
    ]
   },
   {
+   "id": "log-mean-temperature-difference",
+   "word": "log mean temperature difference",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOG MEEN TEM-pruh-cher DIF-er-unss",
+   "short": "the true mean ΔT of a heat exchanger, from its two end differences",
+   "senses": [
+    {
+     "meaning": "LMTD = (ΔT₁ − ΔT₂)/ln(ΔT₁/ΔT₂), where ΔT₁ and ΔT₂ are hot minus cold at each end. Then Q = UA × LMTD. It is always smaller than the arithmetic mean.",
+     "example": "A condenser at 40 °C with water 30 → 35 °C has end differences of 10 K and 5 K and a log mean temperature difference of 7.2 K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "synonyms": [
+    "LMTD"
+   ],
+   "tip": "ΔT₁ and ΔT₂ are end differences, not one fluid's inlet minus outlet.",
+   "related": [
+    "counterflow",
+    "overall-heat-transfer-coefficient"
+   ]
+  },
+  {
    "id": "lost-work",
    "word": "lost work",
    "kind": "term",
