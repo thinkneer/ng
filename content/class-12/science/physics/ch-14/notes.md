@@ -2,6 +2,13 @@
 
 Every phone, computer and charger runs on semiconductors. This chapter explains why some solids conduct and others don't (energy bands), how adding a trace of impurity turns pure silicon into a useful material (doping), what happens where p-type and n-type silicon meet (the p-n junction), and how a junction diode converts AC into DC (rectifiers). It carries 7 marks, mostly from a small set of well-known diagrams and explanations.
 
+:::tip You need from earlier
+- **Conductors and insulators** (Ch 1 and Ch 3).
+- **Energy levels of electrons in atoms** (Ch 12).
+- **Drift current and potential difference** (Ch 3).
+- **AC and its frequency** (Ch 7): rectifiers turn it into one-way current.
+:::
+
 ## Energy bands: conductors, insulators and semiconductors
 
 In an isolated atom, electrons occupy sharp energy levels. In a crystal, billions of atoms sit close together, and each level spreads into a **band** of very closely spaced levels. Two bands matter:

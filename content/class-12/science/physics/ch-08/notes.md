@@ -2,6 +2,12 @@
 
 Chapters 4 to 7 showed that a changing magnetic field makes an electric field (induction). Maxwell asked whether the reverse is true, and his answer led to one of the great predictions in physics: electric and magnetic fields can travel together through empty space as a wave, at the speed of light. Light, radio, X-rays and the rest are all such waves. This short chapter has three pieces: displacement current, the properties of EM waves, and the EM spectrum.
 
+:::tip You need from earlier
+- **Parallel-plate capacitor** (Ch 2): field between the plates $E=\sigma/\varepsilon_0$.
+- **Ampère's circuital law** (Ch 4).
+- **Wave speed, frequency and wavelength** (Class 11, Waves): $v=\nu\lambda$.
+:::
+
 ## Displacement current
 
 Ampère's law says $\oint\vec B\cdot d\vec l=\mu_0I$, where $I$ is the current through any surface bounded by the loop. Maxwell spotted a problem with a charging capacitor.

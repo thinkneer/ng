@@ -2,6 +2,13 @@
 
 In 1820 Oersted noticed that a compass needle swung when a nearby wire carried current. That one observation joined electricity and magnetism: moving charges create magnetic fields, and magnetic fields push on moving charges. This chapter covers both directions. First, the force a magnetic field exerts on a moving charge and on a wire. Then, the field a current produces (Biot–Savart and Ampère). Finally, the torque on a current loop, which is how a galvanometer works.
 
+:::tip You need from earlier
+- **Cross product** (Class 11, System of Particles and Rotational Motion): $|\vec A\times\vec B|=AB\sin\theta$, right-hand rule.
+- **Uniform circular motion** (Class 11, Motion in a Plane): centripetal force $mv^2/r$.
+- **Torque** (Class 11, rotational motion): $\tau=rF\sin\theta$.
+- **Current and drift** (Ch 3): $I=neAv_d$.
+:::
+
 ## The magnetic force on a moving charge
 
 A charge at rest feels no magnetic force. A moving charge in a magnetic field $\vec B$ feels a force that depends on its speed and direction, and is always perpendicular to both $\vec v$ and $\vec B$.

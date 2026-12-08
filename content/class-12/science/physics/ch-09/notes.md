@@ -2,6 +2,13 @@
 
 Ray optics treats light as rays travelling in straight lines, which works well whenever the objects are much bigger than the wavelength of light. With just two laws (reflection and refraction) and a sign convention, you can explain mirrors, lenses, prisms, sparkling diamonds and optical fibres, and design microscopes and telescopes. This is the highest-scoring chapter in the paper, so the formulas and ray diagrams here pay off directly.
 
+:::tip You need from earlier
+- **Laws of reflection and refraction, mirror and lens formulas** (Class 10, Light).
+- **Refractive index as a ratio of speeds** (Class 10, Light): $n=c/v$.
+- **Sign convention** (Class 10, Light): distances from the pole, along the incident light positive.
+- **Small-angle trigonometry** (Class 11 Maths): $\sin\theta\approx\tan\theta\approx\theta$ in radians.
+:::
+
 ## Mirrors and the sign convention
 
 The laws of reflection: the angle of incidence equals the angle of reflection, and the incident ray, reflected ray and normal lie in one plane.
@@ -457,21 +464,21 @@ step: Length $L=f_o+f_e={{fo + fe}}$ cm
 ```ng-compare
 id: microscope-vs-telescope
 title: Compound microscope vs astronomical telescope
-cols: Compound microscope | Astronomical telescope
+cols: Microscope | Telescope
 row: Used for | tiny objects nearby | distant objects
-row: Objective | short focal length, small aperture | long focal length, large aperture
+row: Objective | short $f$, small aperture | long $f$, wide aperture
 row: Focal lengths | $f_o<f_e$ (both short) | $f_o\gg f_e$
-row: Magnifying power (normal adjustment) | $\dfrac{L}{f_o}\cdot\dfrac{D}{f_e}$ | $\dfrac{f_o}{f_e}$
+row: $m$ (normal adj.) | $\dfrac{L}{f_o}\cdot\dfrac{D}{f_e}$ | $\dfrac{f_o}{f_e}$
 ```
 
 ```ng-compare
 id: refracting-vs-reflecting
 title: Refracting vs reflecting telescope
-cols: Refracting | Reflecting (Cassegrain)
+cols: Refracting | Reflecting
 row: Objective | large convex lens | large concave mirror
 row: Chromatic aberration | present | absent
-row: Spherical aberration | present | removed with a paraboloidal mirror
-row: Weight and support | heavy lens, held at the rim | lighter mirror, supported from behind
+row: Spherical aberration | present | removed (paraboloid mirror)
+row: Support | heavy lens, held at rim | lighter, held from behind
 ```
 
 ```ng-mnemonic

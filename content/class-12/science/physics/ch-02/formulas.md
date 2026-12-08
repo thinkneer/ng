@@ -35,7 +35,6 @@ Series $\dfrac1C=\sum\dfrac1{C_i}$ (same $Q$);   parallel $C=\sum C_i$ (same $V$
 $U=\dfrac{Q^2}{2C}=\dfrac12CV^2=\dfrac12QV$;   $u=\dfrac12\varepsilon_0E^2$
 :::
 
-| Dielectric inserted | $C$ | $Q$ | $V$ | $E$ | $U$ |
-|---|---|---|---|---|---|
-| battery connected ($V$ fixed) | × K | × K | same | same | × K |
-| battery removed ($Q$ fixed) | × K | same | ÷ K | ÷ K | ÷ K |
+**Dielectric slab filling the gap:**
+- **Battery connected ($V$ fixed):** $C$, $Q$, $U$ all × K; $V$, $E$ unchanged.
+- **Battery removed ($Q$ fixed):** $C$ × K; $V$, $E$, $U$ all ÷ K; $Q$ unchanged.

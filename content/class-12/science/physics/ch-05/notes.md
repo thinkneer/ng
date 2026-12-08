@@ -2,6 +2,12 @@
 
 Chapter 4 showed that currents make magnetic fields. This short chapter turns to magnets themselves and to materials. It explains why a bar magnet behaves exactly like a current-carrying solenoid, how a magnet sits in a field, and why some materials are pulled into a field, some are pushed out, and iron is grabbed strongly. For the board, most of this chapter is **qualitative**: know the ideas, the comparisons and the examples.
 
+:::tip You need from earlier
+- **Magnetic field of a loop and a solenoid** (Ch 4).
+- **Magnetic moment and torque on a loop** (Ch 4): $m=NIA$, $\tau=mB\sin\theta$.
+- **Electric dipole field lines** (Ch 1): the bar magnet behaves the same way.
+:::
+
 ## The bar magnet and its field lines
 
 Sprinkle iron filings around a bar magnet and they trace out its field lines. The pattern has a few features that matter:
@@ -139,11 +145,11 @@ part: 335, 80 | Ferromagnetic sample | Concentrates lines strongly; χ very larg
 id: dia-para-ferro
 title: Dia, para and ferromagnetic materials
 cols: Property | Dia | Para | Ferro
-row: $\chi$ | small, negative | [[small, positive]] | [[very large, positive]]
-row: $\mu_r$ | [[slightly < 1]] | slightly > 1 | ≫ 1
-row: In a non-uniform field | [[moves to weaker field]] | moves to stronger field (weakly) | [[strongly attracted]]
-row: Field lines | pushed out | [[drawn in slightly]] | strongly concentrated
-row: Effect of temperature | [[almost none]] | $\chi\propto1/T$ | [[becomes para above $T_c$]]
+row: $\chi$ | small, − | [[small, +]] | [[huge, +]]
+row: $\mu_r$ | [[just < 1]] | just > 1 | ≫ 1
+row: Non-uniform field | [[to weaker field]] | to stronger, weakly | [[strongly pulled in]]
+row: Field lines | pushed out | [[drawn in a little]] | crowd in
+row: Heating | [[no effect]] | $\chi\propto1/T$ | [[para above $T_c$]]
 ```
 
 ```ng-mnemonic

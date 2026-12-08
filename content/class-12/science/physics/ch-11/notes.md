@@ -2,6 +2,12 @@
 
 By 1900 light was firmly a wave: it interferes and diffracts. Then the photoelectric effect turned up results that no wave theory could explain, and Einstein solved them by treating light as a stream of particles, photons. A few years later de Broglie turned the idea around: if waves can behave like particles, particles should behave like waves. This chapter is about both halves of that "dual nature".
 
+:::tip You need from earlier
+- **Work done by a potential difference** (Ch 2): an electron gains $eV$.
+- **Electromagnetic spectrum** (Ch 8): $c=\nu\lambda$.
+- **Kinetic energy and momentum** (Class 11, Work, Energy and Power): $K=p^2/2m$.
+:::
+
 ## Electron emission and the photoelectric effect
 
 Metals have free electrons, but these cannot simply leave the surface: the positive ions hold them back. The minimum energy needed to pull an electron out of a metal is its **work function** $\phi_0$, usually quoted in electron volts (1 eV $=1.6\times10^{-19}$ J). Caesium has about 2.1 eV, zinc and copper around 4–5 eV. Electrons can get this energy by heating (thermionic emission), by a strong field (field emission) or from light (**photoelectric emission**).

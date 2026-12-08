@@ -2,6 +2,13 @@
 
 Chapter 12 found a tiny nucleus at the centre of every atom. This chapter looks inside it: what it is made of, how big and how dense it is, why it holds together at all when its protons repel each other, and how rearranging nuclei releases the enormous energy of nuclear reactors and the Sun.
 
+:::tip You need from earlier
+- **Structure of the atom** (Ch 12): a tiny, heavy nucleus.
+- **The electronvolt** (Ch 11): $1\ \text{eV}=1.6\times10^{-19}$ J; MeV for nuclei.
+- **Coulomb repulsion between protons** (Ch 1).
+- **Volume of a sphere** (Class 9 Maths): $\tfrac43\pi R^3$.
+:::
+
 ## Composition and size of the nucleus
 
 A nucleus contains **protons** (charge $+e$) and **neutrons** (no charge), together called **nucleons**. The atomic number $Z$ is the number of protons, the neutron number $N$ the number of neutrons, and the mass number $A=Z+N$ the total number of nucleons. A nucleus is written $^A_ZX$, for example $^{197}_{79}$Au.

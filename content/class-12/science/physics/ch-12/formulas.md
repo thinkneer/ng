@@ -17,11 +17,9 @@ $E_n=-\dfrac{13.6}{n^2}$ eV;   $K=-E$, $U=2E$<br>
 $\dfrac1\lambda=R\left(\dfrac1{n_f^2}-\dfrac1{n_i^2}\right)$, $R=1.097\times10^7$ m⁻¹
 :::
 
-| Series | $n_f$ | $n_i$ | Region |
-|---|---|---|---|
-| Lyman | 1 | 2, 3, … | UV (longest 121.6 nm; limit 91.2 nm) |
-| Balmer | 2 | 3, 4, … | visible (H$_\alpha$ 656.3 nm; limit 364.6 nm) |
-| Paschen / Brackett / Pfund | 3 / 4 / 5 | $n_f+1,\dots$ | infrared |
+- **Lyman** ($n_f=1$): UV; longest 121.6 nm, limit 91.2 nm.
+- **Balmer** ($n_f=2$): visible; H$_\alpha$ 656.3 nm, limit 364.6 nm.
+- **Paschen, Brackett, Pfund** ($n_f=3,4,5$): infrared.
 
 - Hydrogen: ionisation energy 13.6 eV; first excitation 10.2 eV; second 12.09 eV. De Broglie: $2\pi r_n=n\lambda$.
 - Bohr model limits: only H-like atoms; no line intensities.

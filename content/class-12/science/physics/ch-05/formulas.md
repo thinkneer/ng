@@ -17,10 +17,8 @@ $\vec B=\mu_0(\vec H+\vec M)$;   $\vec M=\chi\vec H$;   $\mu_r=1+\chi$;   $\mu=\
 Curie's law (para): $\chi=\dfrac{C\mu_0}{T}$;   ferro above $T_c$: $\chi\propto\dfrac1{T-T_c}$
 :::
 
-| | Dia | Para | Ferro |
-|---|---|---|---|
-| $\chi$ | small −ve | small +ve | ≫ 1 |
-| $\mu_r$ | < 1 | > 1 | ≫ 1 |
-| examples | Bi, Cu, Pb, H₂O, N₂ | Al, Na, Ca, O₂, CuCl₂ | Fe, Co, Ni, Gd |
+- **Diamagnetic:** $\chi$ small, negative; $\mu_r<1$. Bi, Cu, Pb, H₂O, N₂.
+- **Paramagnetic:** $\chi$ small, positive; $\mu_r>1$. Al, Na, Ca, O₂, CuCl₂.
+- **Ferromagnetic:** $\chi\gg1$; $\mu_r\gg1$. Fe, Co, Ni, Gd.
 
 - Superconductor: $\chi=-1$ (Meissner effect). Not in boards: Earth's magnetism, hysteresis.

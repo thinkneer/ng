@@ -2,6 +2,13 @@
 
 What does an atom look like inside? Thomson's model pictured a ball of positive charge with electrons stuck in it, like seeds in a watermelon. One experiment, Rutherford's alpha-particle scattering, overturned that and showed a tiny dense nucleus. But Rutherford's atom had a fatal flaw, and Bohr fixed it with a bold new rule that also explained the sharp lines of the hydrogen spectrum. This chapter follows that story.
 
+:::tip You need from earlier
+- **Coulomb's law** (Ch 1).
+- **Electric potential energy of two charges** (Ch 2): $U=kq_1q_2/r$.
+- **Uniform circular motion and angular momentum** (Class 11): $mv^2/r$ and $L=mvr$.
+- **Photon energy and de Broglie wavelength** (Ch 11): $E=h\nu$, $\lambda=h/mv$.
+:::
+
 ## Alpha-particle scattering and the nuclear atom
 
 In 1911 Geiger and Marsden, working with Rutherford, fired a narrow beam of alpha particles (helium nuclei, charge $+2e$, energy about 5.5 MeV) at a very thin gold foil. A movable zinc sulphide screen and microscope counted the alpha particles scattered at each angle.
@@ -189,12 +196,12 @@ Lines sharing the same lower level form a **series**:
 ```ng-fill
 id: hydrogen-series
 title: Spectral series of hydrogen
-cols: Series | Lower level $n_f$ | Upper levels $n_i$ | Region
-row: Lyman | 1 | 2, 3, 4, … | [[ultraviolet]]
-row: Balmer | [[2]] | 3, 4, 5, … | [[visible]]
-row: Paschen | 3 | [[4, 5, 6, …]] | infrared
-row: Brackett | [[4]] | 5, 6, … | infrared
-row: Pfund | 5 | 6, 7, … | [[infrared]]
+cols: Series | $n_f$ | $n_i$ | Region
+row: Lyman | 1 | 2, 3, … | [[UV]]
+row: Balmer | [[2]] | 3, 4, … | [[visible]]
+row: Paschen | 3 | [[4, 5, …]] | IR
+row: Brackett | [[4]] | 5, 6, … | IR
+row: Pfund | 5 | 6, 7, … | [[IR]]
 ```
 
 ```ng-mnemonic

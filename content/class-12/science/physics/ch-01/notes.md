@@ -2,6 +2,13 @@
 
 Comb your hair on a dry day and the comb picks up bits of paper. Pull off a woollen sweater in the dark and you hear crackles and see tiny sparks. Behind both is the same thing: electric charge, and the force one charge exerts on another. This chapter answers three questions in order. What is charge and how does it behave? How strong is the force between two charges (Coulomb's law)? And how do we describe that force without always naming the other charge (the electric field, and Gauss's law for working it out quickly)?
 
+:::tip You need from earlier
+- **Vectors** (Class 11, Motion in a Plane): adding by components; unit vectors $\hat i,\hat j,\hat k$.
+- **Dot product** (Class 11, Work, Energy and Power): $\vec A\cdot\vec B=AB\cos\theta$.
+- **Newton's second law** (Class 11, Laws of Motion): balance of forces on a body at rest.
+- **Area of a sphere and a cylinder** (Class 9–10 Maths): $4\pi r^2$ and $2\pi rl$.
+:::
+
 ## Electric charge and how bodies get charged
 
 Rub a glass rod with silk and it attracts small things. Rub a second glass rod and hang it near the first: they repel. A plastic rod rubbed with fur attracts the glass rod. Experiments like these show there are exactly **two kinds of charge**, which Benjamin Franklin named **positive** (glass rubbed with silk) and **negative** (plastic rubbed with fur). Like charges repel; unlike charges attract.

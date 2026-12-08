@@ -2,6 +2,12 @@
 
 In Chapter 1 we described charges with forces and fields, which are vectors. This chapter brings in an easier tool: **potential**, a scalar that tells you the energy story. It then uses that tool to understand conductors, insulators in a field, and the capacitor, a device that stores charge and energy and sits inside almost every circuit you use.
 
+:::tip You need from earlier
+- **Work and potential energy** (Class 11, Work, Energy and Power): work done against a conservative force is stored as PE.
+- **Electric field of a point charge and Gauss's law** (Ch 1).
+- **Integration of $1/r^2$** (Class 11 Maths, basic integrals): $\int dr/r^2=-1/r$.
+:::
+
 ## Potential energy and potential
 
 Lifting a stone against gravity stores energy in it; the work you do does not depend on the route you take. The electrostatic force behaves the same way: it is **conservative**, so the work done in moving a charge from one point to another depends only on the end points. That lets us define a potential energy, and from it a potential.

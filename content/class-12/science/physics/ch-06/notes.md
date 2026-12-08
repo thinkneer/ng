@@ -2,6 +2,13 @@
 
 If a current makes a magnetic field, can a magnetic field make a current? Faraday and Henry showed in the 1830s that it can, but only when the field is **changing**. That discovery, electromagnetic induction, is how every power station, transformer and induction cooker works. This chapter gives the two laws (Faraday's and Lenz's), applies them to a moving rod, and then looks at inductance: the way a coil reacts to changes in its own current or in a neighbour's.
 
+:::tip You need from earlier
+- **Magnetic flux idea** (Ch 1, electric flux): $\phi=BA\cos\theta$ works the same way.
+- **Force on a moving charge and a current** (Ch 4): $qvB$ and $IlB$.
+- **Field inside a solenoid** (Ch 4): $B=\mu_0nI$.
+- **Differentiation of $\sin$ and $\cos$** (Class 11 Maths).
+:::
+
 ## Magnetic flux
 
 Faraday's experiments all come down to one quantity. The **magnetic flux** through a surface measures how much magnetic field passes through it, just as electric flux did in Chapter 1.

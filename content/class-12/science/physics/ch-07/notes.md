@@ -2,6 +2,13 @@
 
 The mains supply in your home is not steady DC: its voltage swings back and forth fifty times a second. Alternating current won because its voltage can be stepped up and down easily with transformers, so power can travel long distances at high voltage with little loss. This chapter explains how to measure an alternating current, how resistors, inductors and capacitors behave in an AC circuit, what resonance is, how much power is actually used, and how generators and transformers work.
 
+:::tip You need from earlier
+- **Faraday's law and self-inductance** (Ch 6): $\varepsilon=-L\,dI/dt$.
+- **Capacitance** (Ch 2): $Q=CV$.
+- **Simple harmonic functions** (Class 11, Oscillations): $\sin\omega t$, phase, $\omega=2\pi\nu$.
+- **Power** (Class 10, Electricity): $P=VI=I^2R$.
+:::
+
 ## AC voltage and rms values
 
 An AC source gives a voltage that varies as a sine wave, and the current through a resistor follows it.
@@ -46,7 +53,7 @@ step: $P=V_\text{rms}I_\text{rms}={{V}}\times{{I}}=$ **{{V*I}} W** (resistor: in
 id: ch07-lag
 title: Current lags voltage in an inductor
 svg:
-<svg viewBox="0 0 400 158" role="img" aria-label="Voltage and current in a pure inductor: current lags by a quarter cycle" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,80L390,80"/><path d="M390,80L385.4,82L385.4,78Z" fill="currentColor" stroke="none"/><path class="u" d="M30,80L35.7,72.2L41.3,64.5L47,57.3L52.7,50.6L58.3,44.6L64,39.5L69.7,35.4L75.3,32.4L81,30.6L86.7,30L92.3,30.6L98,32.4L103.7,35.4L109.3,39.5L115,44.6L120.7,50.6L126.3,57.3L132,64.5L137.7,72.2L143.3,80L149,87.8L154.7,95.5L160.3,102.7L166,109.4L171.7,115.4L177.3,120.5L183,124.6L188.7,127.6L194.3,129.4L200,130L205.7,129.4L211.3,127.6L217,124.6L222.7,120.5L228.3,115.4L234,109.4L239.7,102.7L245.3,95.5L251,87.8L256.7,80L262.3,72.2L268,64.5L273.7,57.3L279.3,50.6L285,44.6L290.7,39.5L296.3,35.4L302,32.4L307.7,30.6L313.3,30L319,30.6L324.7,32.4L330.3,35.4L336,39.5L341.7,44.6L347.3,50.6L353,57.3L358.7,64.5L364.3,72.2L370,80" stroke-width="2"/><path d="M30,110L35.7,109.6L41.3,108.5L47,106.7L52.7,104.3L58.3,101.2L64,97.6L69.7,93.6L75.3,89.3L81,84.7L86.7,80L92.3,75.3L98,70.7L103.7,66.4L109.3,62.4L115,58.8L120.7,55.7L126.3,53.3L132,51.5L137.7,50.4L143.3,50L149,50.4L154.7,51.5L160.3,53.3L166,55.7L171.7,58.8L177.3,62.4L183,66.4L188.7,70.7L194.3,75.3L200,80L205.7,84.7L211.3,89.3L217,93.6L222.7,97.6L228.3,101.2L234,104.3L239.7,106.7L245.3,108.5L251,109.6L256.7,110L262.3,109.6L268,108.5L273.7,106.7L279.3,104.3L285,101.2L290.7,97.6L296.3,93.6L302,89.3L307.7,84.7L313.3,80L319,75.3L324.7,70.7L330.3,66.4L336,62.4L341.7,58.8L347.3,55.7L353,53.3L358.7,51.5L364.3,50.4L370,50" stroke="#E0B400" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="390" y="94" text-anchor="end" font-style="italic">ωt</text><text class="uf" x="76" y="22" font-style="italic">v</text><text x="126" y="42" fill="#E0B400" font-style="italic">i</text><text x="210" y="150" font-size="11">pure inductor: i lags v by π/2</text></g></svg>
+<svg viewBox="0 0 400 158" role="img" aria-label="Voltage and current in a pure inductor: current lags by a quarter cycle" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,80L390,80"/><path d="M390,80L385.4,82L385.4,78Z" fill="currentColor" stroke="none"/><path class="u" d="M30,80L35.7,72.2L41.3,64.5L47,57.3L52.7,50.6L58.3,44.6L64,39.5L69.7,35.4L75.3,32.4L81,30.6L86.7,30L92.3,30.6L98,32.4L103.7,35.4L109.3,39.5L115,44.6L120.7,50.6L126.3,57.3L132,64.5L137.7,72.2L143.3,80L149,87.8L154.7,95.5L160.3,102.7L166,109.4L171.7,115.4L177.3,120.5L183,124.6L188.7,127.6L194.3,129.4L200,130L205.7,129.4L211.3,127.6L217,124.6L222.7,120.5L228.3,115.4L234,109.4L239.7,102.7L245.3,95.5L251,87.8L256.7,80L262.3,72.2L268,64.5L273.7,57.3L279.3,50.6L285,44.6L290.7,39.5L296.3,35.4L302,32.4L307.7,30.6L313.3,30L319,30.6L324.7,32.4L330.3,35.4L336,39.5L341.7,44.6L347.3,50.6L353,57.3L358.7,64.5L364.3,72.2L370,80" stroke-width="2"/><path d="M30,110L35.7,109.6L41.3,108.5L47,106.7L52.7,104.3L58.3,101.2L64,97.6L69.7,93.6L75.3,89.3L81,84.7L86.7,80L92.3,75.3L98,70.7L103.7,66.4L109.3,62.4L115,58.8L120.7,55.7L126.3,53.3L132,51.5L137.7,50.4L143.3,50L149,50.4L154.7,51.5L160.3,53.3L166,55.7L171.7,58.8L177.3,62.4L183,66.4L188.7,70.7L194.3,75.3L200,80L205.7,84.7L211.3,89.3L217,93.6L222.7,97.6L228.3,101.2L234,104.3L239.7,106.7L245.3,108.5L251,109.6L256.7,110L262.3,109.6L268,108.5L273.7,106.7L279.3,104.3L285,101.2L290.7,97.6L296.3,93.6L302,89.3L307.7,84.7L313.3,80L319,75.3L324.7,70.7L330.3,66.4L336,62.4L341.7,58.8L347.3,55.7L353,53.3L358.7,51.5L364.3,50.4L370,50" stroke="#E0B400" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="390" y="94" text-anchor="end" font-style="italic">ωt</text><text class="uf" x="76" y="22" font-style="italic">v</text><text x="126" y="42" fill="#E0B400" font-style="italic">i</text><text x="200" y="152" font-size="13">i lags v by π/2</text></g></svg>
 caption: In a pure inductor the current reaches its peak a quarter cycle after the voltage. In a pure capacitor it is the other way round: current leads by π/2.
 part: 86.7, 30 | Voltage peak | v = $v_{m}$ sin ωt.
 part: 143.3, 50 | Current peak | Comes a quarter cycle later: lags by π/2.
@@ -94,10 +101,10 @@ prompt: In a pure inductor, does the current lead or lag the voltage, and by how
 ```ng-fill
 id: rlc-in-ac
 title: R, L and C on an AC supply
-cols: Element | Opposition | Phase of current | Average power
-row: Resistor | $R$ | [[in phase with V]] | $V_\text{rms}I_\text{rms}$
-row: Inductor | [[$X_L=\omega L$]] | lags by $\pi/2$ | [[zero]]
-row: Capacitor | $X_C=1/\omega C$ | [[leads by $\pi/2$]] | zero
+cols: Element | Opposes by | Current | Power
+row: R | $R$ | [[in phase]] | $V I$
+row: L | [[$\omega L$]] | lags $\pi/2$ | [[zero]]
+row: C | $1/\omega C$ | [[leads $\pi/2$]] | zero
 ```
 
 **In one breath:** In R, current and voltage are in phase. In L the current lags by $\pi/2$ with $X_L=\omega L$; in C it leads by $\pi/2$ with $X_C=1/\omega C$. Pure L or C use no average power.

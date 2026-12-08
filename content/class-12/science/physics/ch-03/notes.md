@@ -2,6 +2,12 @@
 
 Chapters 1 and 2 dealt with charges at rest. Now the charges move. This chapter explains what an electric current really is inside a wire, why a wire resists it, what a cell does to keep it going, and the two rules (Kirchhoff's) that let you solve any circuit made of cells and resistors.
 
+:::tip You need from earlier
+- **Charge and electric field** (Ch 1): force on a charge is $qE$.
+- **Potential difference** (Ch 2): work per unit charge.
+- **Ohm's law and series/parallel resistors** (Class 10, Electricity).
+:::
+
 ## Electric current and drift velocity
 
 Current is the rate at which charge flows through a cross-section. If a net charge $\Delta q$ crosses in time $\Delta t$:

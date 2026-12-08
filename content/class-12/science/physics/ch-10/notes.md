@@ -2,6 +2,12 @@
 
 Ray optics explains mirrors and lenses but not why light passing through two slits makes stripes, or why the edge of a shadow is never perfectly sharp. For that, light must be treated as a wave. This chapter starts with Huygens' picture of how a wave moves forward, uses it to re-derive the laws of reflection and refraction, and then explains interference (Young's double slit) and diffraction (a single slit).
 
+:::tip You need from earlier
+- **Wave terms** (Class 11, Waves): wavelength, phase, superposition.
+- **Refraction and Snell's law** (Ch 9).
+- **Path difference and phase difference** (Class 11, Waves): $\Delta\phi=\dfrac{2\pi}{\lambda}\Delta x$.
+:::
+
 ## Wavefronts and Huygens' principle
 
 Drop a stone in a pond and circular ripples spread out. Every point on one ripple is moving up and down in step with every other point on it. A surface joining points that vibrate in the same phase is a **wavefront**. The direction in which the wave travels, the ray, is always perpendicular to the wavefront.

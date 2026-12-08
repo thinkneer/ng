@@ -65,6 +65,16 @@ Boards only. Board paper: **Tue 16 Feb 2027** (first paper of the season). Pract
 - Numerical templates show 3 significant figures (no fixed decimals), so tiny SI answers never print as 0.000.
 - Numericals use fresh numbers; each answer expression was checked by hand against one random draw.
 
+## Quality test (8 Dec 2026, CLAUDE.md §6 content-check + §4d learning-quality checklist)
+- **content-check** (whole subject, 360 px): 0 FAIL · 8 WARN → 0 FAIL · 3 WARN. Fixed: 3 wide formula-sheet tables (ch 2, 5, 12, now lists), small label in the ch 7 inductor graph, wide compare cells in ch 9. Left: 4-column `ng-fill` tables in ch 5, 7, 12 still render ~345 px after shortening every cell (column minimum width in the block, a Site-chat question).
+- **§4d checklist, per chapter:**
+  - (5) *You need from earlier* box: was missing in all 14 → added to all 14 (Class 11 / Class 10 / earlier-chapter ideas each chapter leans on).
+  - (7) Crowded tips: none found (no tip with more than two fractions or over 70 words).
+  - (1) Practice ladder: banks hold 9–15 questions a chapter against the ~25 target (about 190 short). Next batches add warm-up → board → harder questions at the end of each `questions.json`, answer-script style with hints.
+  - (6) Quick check per `##` section: 50 of 87 sections have an `ng-numerical` / `ng-fill` / `ng-explain`; 37 still need one before their *In one breath*.
+  - (4) Pins near labels: about 95 `part:` pins sit within 20 viewBox units of a `<text>` label across the 52 figures; each needs a look on a phone and a nudge.
+  - (2) Easy before hard and (3) a picture for every geometric idea: to be judged by reading, chapter by chapter, with the batches above.
+
 ## Pre-board pass (17 Nov 2026; school pre-board 18 Nov)
 - **Fixed papers** in `papers/` (Exam mode → Set papers): `preboard-sample-1` and `preboard-sample-2`, both "Sample pre-board · full syllabus", SQP-style, 70 marks, CBSE unit weights (I+II 16, III+IV 17, V+VI 18, VII+VIII 12, IX 7), 2 ORs in B, 2 in C, 3 in E. The two papers share no question.
 - **Answer key:** the app still unlocks model answers to students after a timed sitting; a request to make fixed-paper keys teacher-only went to the Site chat (app code, not a subject-chat job). Until it lands, both papers count as practice papers, not secret tests.
