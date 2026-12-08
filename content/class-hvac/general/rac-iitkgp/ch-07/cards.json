@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fourier",
+    "kind": "formula",
+    "title": "Fourier's law of conduction",
+    "tex": "Q=-kA\\dfrac{dT}{dx}",
+    "legend": [
+      "k = thermal conductivity",
+      "A = area"
+    ],
+    "back": "Heat flows down the temperature gradient.",
+    "stars": 3
+  },
+  {
+    "id": "convection",
+    "kind": "formula",
+    "title": "Newton's law of cooling",
+    "tex": "Q=hA\\,(T_s-T_\\infty)",
+    "legend": [
+      "h = heat transfer coefficient"
+    ],
+    "back": "Convective heat transfer between a surface and a fluid.",
+    "stars": 3
+  },
+  {
+    "id": "radiation",
+    "kind": "formula",
+    "title": "Stefan–Boltzmann law",
+    "tex": "Q=\\varepsilon\\sigma A\\,T^4",
+    "legend": [
+      "ε = emissivity",
+      "σ = 5.67×10⁻⁸ W/m²K⁴"
+    ],
+    "back": "Radiation from a surface; T in kelvin.",
+    "stars": 2
+  },
+  {
+    "id": "wall-resistance",
+    "kind": "formula",
+    "title": "Conduction resistance of a wall",
+    "tex": "R=\\dfrac{L}{kA}",
+    "legend": [
+      "L = thickness"
+    ],
+    "back": "Resistances in series add, like electric resistances.",
+    "stars": 3
+  },
+  {
+    "id": "overall-u",
+    "kind": "formula",
+    "title": "Overall heat transfer coefficient",
+    "tex": "\\dfrac{1}{UA}=\\dfrac{1}{h_iA}+\\dfrac{L}{kA}+\\dfrac{1}{h_oA}",
+    "legend": [
+      "U = overall coefficient"
+    ],
+    "back": "Multimode heat transfer through a wall.",
+    "stars": 3
+  },
+  {
+    "id": "lmtd",
+    "kind": "formula",
+    "title": "Log mean temperature difference",
+    "tex": "\\Delta T_{lm}=\\dfrac{\\Delta T_1-\\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}",
+    "legend": [
+      "ΔT₁ = difference at one end",
+      "ΔT₂ = difference at other end"
+    ],
+    "back": "Heat exchanger duty Q = UA ΔT_lm.",
+    "stars": 3
+  },
+  {
+    "id": "fick",
+    "kind": "formula",
+    "title": "Fick's law of diffusion",
+    "tex": "\\dot m_A=-D_{AB}A\\dfrac{dC_A}{dx}",
+    "legend": [
+      "D_AB = diffusion coefficient"
+    ],
+    "back": "Mass diffuses down a concentration gradient.",
+    "stars": 2
+  },
+  {
+    "id": "analogy",
+    "kind": "compare",
+    "title": "Transport analogies",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Transport analogies\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Heat · mass · momentum</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">Reynolds and Colburn analogies</text></g></svg>",
+    "back": "Similar equations let one transfer coefficient be estimated from another.",
+    "stars": 2
+  }
+]

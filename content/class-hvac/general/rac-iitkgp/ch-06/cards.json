@@ -1,0 +1,92 @@
+[
+  {
+    "id": "continuity",
+    "kind": "formula",
+    "title": "Conservation of mass",
+    "tex": "\\dot m=\\rho AV",
+    "legend": [
+      "ρ = density",
+      "A = flow area",
+      "V = velocity"
+    ],
+    "back": "In steady flow the mass flow rate is the same at every section.",
+    "stars": 3
+  },
+  {
+    "id": "bernoulli",
+    "kind": "formula",
+    "title": "Bernoulli's equation",
+    "tex": "\\dfrac{P}{\\rho}+\\dfrac{V^2}{2}+gz=\\text{const}",
+    "legend": [
+      "P = static pressure",
+      "z = height"
+    ],
+    "back": "Steady, incompressible, frictionless flow along a streamline.",
+    "stars": 3
+  },
+  {
+    "id": "darcy",
+    "kind": "formula",
+    "title": "Pressure loss in a pipe",
+    "tex": "\\Delta P=f\\,\\dfrac{L}{D}\\,\\dfrac{\\rho V^2}{2}",
+    "legend": [
+      "f = friction factor",
+      "L, D = length, diameter"
+    ],
+    "back": "Darcy–Weisbach equation for frictional loss.",
+    "stars": 3
+  },
+  {
+    "id": "reynolds",
+    "kind": "formula",
+    "title": "Reynolds number",
+    "tex": "Re=\\dfrac{\\rho VD}{\\mu}",
+    "legend": [
+      "μ = dynamic viscosity"
+    ],
+    "back": "Ratio of inertia to viscous forces; decides laminar or turbulent flow.",
+    "stars": 3
+  },
+  {
+    "id": "laminar-f",
+    "kind": "formula",
+    "title": "Laminar friction factor",
+    "tex": "f=\\dfrac{64}{Re}",
+    "legend": [
+      "Re = Reynolds number"
+    ],
+    "back": "Fully developed laminar pipe flow.",
+    "stars": 2
+  },
+  {
+    "id": "total-pressure",
+    "kind": "formula",
+    "title": "Total pressure",
+    "tex": "P_t=P_s+\\dfrac{\\rho V^2}{2}",
+    "legend": [
+      "P_s = static pressure",
+      "ρV²/2 = velocity pressure"
+    ],
+    "back": "Used for fans and ducts; total pressure falls along the flow.",
+    "stars": 2
+  },
+  {
+    "id": "minor-loss",
+    "kind": "formula",
+    "title": "Loss in a fitting",
+    "tex": "\\Delta P=K\\,\\dfrac{\\rho V^2}{2}",
+    "legend": [
+      "K = loss coefficient"
+    ],
+    "back": "Bends, valves and fittings add dynamic losses.",
+    "stars": 2
+  },
+  {
+    "id": "fan-energy",
+    "kind": "compare",
+    "title": "Fan in a duct",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Fan in a duct\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Fan = control volume</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">work raises total pressure</text></g></svg>",
+    "back": "Apply the energy equation between fan inlet and outlet to find the power.",
+    "stars": 2
+  }
+]

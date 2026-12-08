@@ -1,0 +1,77 @@
+[
+  {
+    "id": "comp-classes",
+    "kind": "compare",
+    "title": "Classification of compressors",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Classification of compressors\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Positive displacement · dynamic</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two families</text></g></svg>",
+    "back": "Reciprocating, rotary, screw, scroll vs centrifugal.",
+    "stars": 3
+  },
+  {
+    "id": "hermetic",
+    "kind": "compare",
+    "title": "Compressor construction",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Compressor construction\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Open · semi · hermetic</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">how the motor is housed</text></g></svg>",
+    "back": "Hermetic seals motor and compressor in a welded shell; open drives through a shaft seal.",
+    "stars": 3
+  },
+  {
+    "id": "vol-eff-clearance",
+    "kind": "formula",
+    "title": "Clearance volumetric efficiency",
+    "tex": "\\eta_{V,cl}=1+\\varepsilon-\\varepsilon\\left(\\dfrac{P_c}{P_e}\\right)^{1/n}",
+    "legend": [
+      "ε = clearance ratio",
+      "n = polytropic index"
+    ],
+    "back": "Falls as the pressure ratio rises; zero at the limiting ratio.",
+    "stars": 3
+  },
+  {
+    "id": "mass-flow-comp",
+    "kind": "formula",
+    "title": "Mass flow of a compressor",
+    "tex": "\\dot m=\\dfrac{\\eta_V\\,\\dot V_{sw}}{v_1}",
+    "legend": [
+      "V_sw = swept volume rate",
+      "v₁ = suction specific volume"
+    ],
+    "back": "Capacity follows volumetric efficiency and suction density.",
+    "stars": 3
+  },
+  {
+    "id": "poly-work",
+    "kind": "formula",
+    "title": "Polytropic compression work",
+    "tex": "w=\\dfrac{n}{n-1}P_1v_1\\left[\\left(\\dfrac{P_2}{P_1}\\right)^{\\frac{n-1}{n}}-1\\right]",
+    "legend": [
+      "n = polytropic index"
+    ],
+    "back": "Work per kg; clearance does not change it in the ideal case.",
+    "stars": 2
+  },
+  {
+    "id": "clearance",
+    "kind": "compare",
+    "title": "Effect of clearance",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of clearance\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Clearance volume</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">re-expands each stroke</text></g></svg>",
+    "back": "Trapped gas re-expands and reduces the volume drawn in.",
+    "stars": 2
+  },
+  {
+    "id": "pv-diagram",
+    "kind": "compare",
+    "title": "Ideal compressor cycle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ideal compressor cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">P–V diagram</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">suction, compression, discharge</text></g></svg>",
+    "back": "Area of the P–V diagram is the work per cycle.",
+    "stars": 2
+  },
+  {
+    "id": "ref-compressors",
+    "kind": "compare",
+    "title": "Role of the compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Role of the compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Heart of the system</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">maintains pressures, circulates</text></g></svg>",
+    "back": "Keeps evaporator pressure low, condenser pressure high and circulates refrigerant.",
+    "stars": 2
+  }
+]

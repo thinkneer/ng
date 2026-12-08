@@ -1,0 +1,69 @@
+[
+  {
+    "id": "libr-water",
+    "kind": "compare",
+    "title": "Water–LiBr system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Water–LiBr system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Water is the refrigerant</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">LiBr is the absorbent</text></g></svg>",
+    "back": "Works under vacuum; evaporator above 0 °C, so used for air conditioning.",
+    "stars": 3
+  },
+  {
+    "id": "libr-cop",
+    "kind": "compare",
+    "title": "COP of LiBr systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"COP of LiBr systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">0.6–0.8</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">single effect COP</text></g></svg>",
+    "back": "Single effect 0.6–0.8; double effect as high as 1.2 to 1.4.",
+    "stars": 3
+  },
+  {
+    "id": "crystallization",
+    "kind": "compare",
+    "title": "Crystallization risk",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Crystallization risk\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Crystallization</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">LiBr solidifies</text></g></svg>",
+    "back": "At high concentration and low temperature the salt solidifies and blocks the flow.",
+    "stars": 3
+  },
+  {
+    "id": "duhring",
+    "kind": "compare",
+    "title": "Dühring plot",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dühring plot\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Dühring plot</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">P–T–ξ chart</text></g></svg>",
+    "back": "Vapour pressure against temperature for lines of constant concentration.",
+    "stars": 2
+  },
+  {
+    "id": "lambda",
+    "kind": "formula",
+    "title": "Circulation ratio",
+    "tex": "\\lambda=\\dfrac{\\dot m_{weak}}{\\dot m_{ref}}",
+    "legend": [
+      "weak = solution returning to absorber"
+    ],
+    "back": "Solution flow per unit refrigerant flow; appears in the energy balances.",
+    "stars": 2
+  },
+  {
+    "id": "double-effect",
+    "kind": "compare",
+    "title": "Double-effect cycle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Double-effect cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Double effect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two generators</text></g></svg>",
+    "back": "Vapour from the high-pressure generator heats a second generator, raising COP.",
+    "stars": 2
+  },
+  {
+    "id": "heat-sources",
+    "kind": "compare",
+    "title": "Driving heat",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Driving heat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Steam · hot water · gas</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">heat sources</text></g></svg>",
+    "back": "Steam, hot water, exhaust heat, direct firing or solar collectors.",
+    "stars": 2
+  },
+  {
+    "id": "practical",
+    "kind": "compare",
+    "title": "Practical problems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Practical problems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Air leaks · corrosion</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">practical problems</text></g></svg>",
+    "back": "Vacuum operation, crystallization and corrosion need purging, inhibitors and controls.",
+    "stars": 2
+  }
+]

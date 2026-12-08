@@ -1,0 +1,76 @@
+[
+  {
+    "id": "gas-carnot",
+    "kind": "formula",
+    "title": "Reversed Carnot cycle with a gas",
+    "tex": "COP=\\dfrac{T_l}{T_h-T_l}",
+    "legend": [
+      "T_l, T_h = sink and source"
+    ],
+    "back": "Ideal but impractical: isothermal heat transfer with a gas is too slow.",
+    "stars": 3
+  },
+  {
+    "id": "brayton-cop",
+    "kind": "formula",
+    "title": "Reverse Brayton cycle COP",
+    "tex": "COP=\\dfrac{1}{r_p^{(\\gamma-1)/\\gamma}-1}",
+    "legend": [
+      "r_p = pressure ratio",
+      "γ = cp/cv"
+    ],
+    "back": "COP falls as the pressure ratio rises.",
+    "stars": 3
+  },
+  {
+    "id": "ram",
+    "kind": "formula",
+    "title": "Ram temperature rise",
+    "tex": "T_0=T+\\dfrac{V^2}{2c_p}",
+    "legend": [
+      "V = aircraft speed"
+    ],
+    "back": "Ram air is heated by its kinetic energy before entering the system.",
+    "stars": 2
+  },
+  {
+    "id": "air-cycle-why",
+    "kind": "compare",
+    "title": "Air cycle in aircraft",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Air cycle in aircraft\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Light · safe · air</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">why air cycle in aircraft</text></g></svg>",
+    "back": "Low weight and volume, air is safe and free, and compressed air is already available.",
+    "stars": 3
+  },
+  {
+    "id": "simple-system",
+    "kind": "compare",
+    "title": "Simple aircraft refrigeration",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Simple aircraft refrigeration\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Simple system</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ram air + one turbine</text></g></svg>",
+    "back": "Bleed air cooled in a heat exchanger by ram air, then expanded in a cooling turbine.",
+    "stars": 2
+  },
+  {
+    "id": "bootstrap",
+    "kind": "compare",
+    "title": "Bootstrap system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Bootstrap system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Bootstrap system</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">turbine drives a compressor</text></g></svg>",
+    "back": "The cooling turbine drives a secondary compressor; suited to aircraft with low ram air.",
+    "stars": 2
+  },
+  {
+    "id": "dart",
+    "kind": "compare",
+    "title": "DART",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"DART\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">DART</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">dry air rated temperature</text></g></svg>",
+    "back": "Temperature of air at the exit of the cooling turbine; systems are rated by mass flow at design DART.",
+    "stars": 2
+  },
+  {
+    "id": "reduced-ambient",
+    "kind": "compare",
+    "title": "Reduced ambient system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Reduced ambient system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Reduced ambient</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">high Mach numbers</text></g></svg>",
+    "back": "Best suited for very high Mach number, supersonic aircraft.",
+    "stars": 2
+  }
+]

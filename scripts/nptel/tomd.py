@@ -29,6 +29,7 @@ def fix(t):
     t = re.sub(r'<sup>o</sup>', '°', t)
     t = t.replace('ThÝvenot', 'Thévenot').replace('L(cid:0)f', 'Löf')
     t = re.sub(r'\(cid:0\)\s?(?=\d)', '−', t)
+    t = re.sub(r'\s*\(cid:\d+\)', '', t)
     t = re.sub(r'<(sub|sup)>(\w+)([\.,;:])</\1>', r'<\1>\2</\1>\3', t)
     t = re.sub(r'(\w)- (\w)', r'\1-\2', t)
     return t
@@ -36,7 +37,7 @@ def fix(t):
 
 def is_heading(r):
     m = H.match(r['t'])
-    return bool(m) and len(r['t']) < 110 and not r['t'].rstrip().endswith('.') and r['x1'] < 520
+    return bool(m) and m.group(1).split('.')[0] == str(L) and len(r['t']) < 110 and not r['t'].rstrip().endswith('.') and r['x1'] < 520
 
 
 # 1. attach captions to figures, drop the cover page and anything before the objectives
@@ -78,6 +79,12 @@ def close():
 
 
 for it in items:
+    if it['kind'] == 'line' and it['t'].startswith('[[EQ '):
+        m = re.match(r'\[\[EQ (\S+) \| (.*)\]\]$', it['t'])
+        close()
+        blocks.append(dict(kind='eq', name=m.group(1), alt=m.group(2)))
+        prev = it
+        continue
     if it['kind'] == 'line' and it['t'].startswith('[[TABLE '):
         close()
         import json
@@ -101,10 +108,11 @@ for it in items:
         continue
     starts_q = re.match(r'^(Q\s*\d*\s*[\.:]|Ans\s*[\.:])', t)
     starts_item = OPT.match(t) or NUM.match(t) or re.match(r'^\d+\.\d+(\.\d+)*\.?\s*[A-Z][a-z]', t)
-    new_para = (cur is None or starts_q or starts_item or gap > 7
-                or re.match(r'^(Objectives of the lesson|At the end of the lesson|Questions\s*:?$|Answers?\s*:?$)', t)
+    new_para = (cur is None or starts_q or starts_item or gap > 7 or (cur and cur['lines'][0].startswith('Table') and gap > 2)
+                or re.match(r'^(Objectives of the lesson|At the end of the lesson|Questions(\s+and\s+Answers)?\s*:?$|Answers?\s*:?$)', t, re.I)
                 or (cur and cur['kind'] == 'p' and cur['lines'][-1].endswith(('.', ':', '?')) and 100 < it['x0'] < 140))
-    if gap == 99 and cur and cur['kind'] == 'p' and not (starts_q or starts_item) and not cur['lines'][-1].endswith(('.', ':', '?')):
+    if gap == 99 and cur and cur['kind'] == 'p' and not (starts_q or starts_item) and not cur['lines'][-1].endswith(('.', ':', '?')) \
+            and not re.match(r'^(Questions|Table\s*\d|Fig)', t, re.I) and not cur['lines'][0].startswith('Table'):
         new_para = False            # a paragraph running on to the next page
     if new_para:
         close()
@@ -142,6 +150,10 @@ for b in blocks:
             out.append(f'<figcaption>{b["cap"]}</figcaption>')
         out += ['</figure>', '']
         continue
+    if b['kind'] == 'eq':
+        alt = re.sub(r'["<>]', '', b['alt'])[:200]
+        out += [f'<figure class="fig eq" id="{b["name"][:-4]}"><img src="{imgurl}/{b["name"]}" alt="Equation: {alt}" loading="lazy"></figure>', '']
+        continue
     if b['kind'] == 'table':
         if inq:
             out += [':::', '']
@@ -161,14 +173,14 @@ for b in blocks:
         continue
     text = join(b['lines'])
     m = re.match(r'^(\d+(?:\.\d+)+)\.?\s*([A-Z][^.:]{3,150}):?$', text)
-    if m and len(b['lines']) <= 2:
+    if m and len(b['lines']) <= 2 and m.group(1).split('.')[0] == str(L):
         if inq:
             out += [':::', '']
             inq = False
         out += ['#' * min(4, m.group(1).count('.') + 1) + f" {m.group(1)} {m.group(2).rstrip(':')}", '']
         continue
     m = re.match(r'^(\d+\.\d+\.\d+)\.?\s*([A-Z][^:]{2,70}):\s+(.*)$', text)
-    if m:
+    if m and m.group(1).split('.')[0] == str(L):
         if inq:
             out += [':::', '']
             inq = False
@@ -177,7 +189,7 @@ for b in blocks:
     if re.match(r'^(Objectives of the lesson|At the end of the lesson)', text):
         out += [f'**{text}**', '']
         continue
-    if re.match(r'^Questions\s*:?$', text):
+    if re.match(r'^Questions(\s+and\s+Answers)?\s*:?\s*$', text, re.I):
         if inq:
             out += [':::', '']
             inq = False

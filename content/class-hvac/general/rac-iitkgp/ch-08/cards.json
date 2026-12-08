@@ -1,0 +1,73 @@
+[
+  {
+    "id": "jt-coefficient",
+    "kind": "formula",
+    "title": "Joule–Thomson coefficient",
+    "tex": "\\mu_{JT}=\\left(\\dfrac{\\partial T}{\\partial P}\\right)_h",
+    "legend": [
+      "h = constant enthalpy"
+    ],
+    "back": "Throttling cools a gas only where μ_JT > 0 (below the inversion curve).",
+    "stars": 3
+  },
+  {
+    "id": "inversion",
+    "kind": "compare",
+    "title": "Inversion temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Inversion temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Inversion curve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">μ_JT = 0</text></g></svg>",
+    "back": "Above the maximum inversion temperature throttling heats a gas instead of cooling it.",
+    "stars": 3
+  },
+  {
+    "id": "phase-change",
+    "kind": "compare",
+    "title": "Cooling by phase change",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Cooling by phase change\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Phase change</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">latent heat at low T</text></g></svg>",
+    "back": "Melting, sublimation or evaporation absorb latent heat: ice, dry ice, boiling refrigerant.",
+    "stars": 2
+  },
+  {
+    "id": "endothermic-mixing",
+    "kind": "compare",
+    "title": "Mixing substances",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Mixing substances\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Endothermic mixing</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">salt + water</text></g></svg>",
+    "back": "Dissolving some salts absorbs heat and lowers the solution temperature.",
+    "stars": 2
+  },
+  {
+    "id": "expansion",
+    "kind": "compare",
+    "title": "Expansion of gases",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Expansion of gases\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Turbine vs valve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">work vs throttling</text></g></svg>",
+    "back": "Expansion with work output always cools a gas; throttling cools only below the inversion curve.",
+    "stars": 2
+  },
+  {
+    "id": "peltier",
+    "kind": "compare",
+    "title": "Thermoelectric cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Thermoelectric cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Peltier effect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">current pumps heat</text></g></svg>",
+    "back": "Direct current through a junction of dissimilar materials absorbs heat at one junction.",
+    "stars": 3
+  },
+  {
+    "id": "te-cop",
+    "kind": "formula",
+    "title": "Maximum COP of a thermoelectric cooler",
+    "tex": "\\begin{gathered}COP_{max}=\\dfrac{T_1}{T_2-T_1}\\\\\\times\\dfrac{\\sqrt{1+ZT_m}-T_2/T_1}{\\sqrt{1+ZT_m}+1}\\end{gathered}",
+    "legend": [
+      "Z = figure of merit",
+      "T_m = mean temperature"
+    ],
+    "back": "Higher ZT, better performance; limited by materials.",
+    "stars": 2
+  },
+  {
+    "id": "demagnetization",
+    "kind": "compare",
+    "title": "Magnetic cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Magnetic cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Adiabatic demagnetization</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">below 1 K</text></g></svg>",
+    "back": "A paramagnetic salt is magnetised, cooled, isolated and demagnetised to reach very low temperatures.",
+    "stars": 2
+  }
+]

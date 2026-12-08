@@ -14,17 +14,18 @@ Admin's Google Drive: HVAC → **IIT K lectures** → `1.pdf` … `20.pdf` (less
 
 ## How a lesson is converted (scripts/nptel/)
 ```
-python3 -I scripts/nptel/extract.py <lesson.pdf> /tmp/nptel/out/NN N      # figure PNGs + draft.txt (lines with positions, tables, figure markers)
-python3 -I scripts/nptel/tomd.py /tmp/nptel/out/NN/draft.txt N "<title>" content/class-hvac/general/rac-iitkgp/ch-NN > /tmp/nptel/out/NN/notes.md
-python3 -I scripts/nptel/post.py /tmp/nptel/out/NN/notes.md
-python3 -I scripts/nptel/sheet.py NN                                         # contact sheet of the figure crops to check
+scripts/nptel/runall.sh <dir with NN.pdf> /tmp/nptel/out 21 22     # from the repo root: extract.py → tomd.py → post.py per lesson
+python3 -I scripts/nptel/sheet.py NN                                  # contact sheet of the figure and equation crops to check
 ```
-Then check by eye against the rendered PDF pages (`pdftoppm -r 60`): every figure present and uncut, captions right, tables right, headings complete, no text lost at page breaks; quantise PNGs to 16 greys; copy into `ch-NN/` with `chapter.json`, the attribution footer and `cards.json`. **Equations (lessons 4 onward) must be retyped by hand in KaTeX** (`$$ … \tag{10.1} $$`), checked symbol by symbol against the page image; the converter only gives their raw text.
+`extract.py` crops figures (caption-anchored, 200 dpi, whitespace trimmed), finds tables (`find_tables`, false tables inside figures dropped) and **display equations, which it crops from the page as PNG images** (`eq-LL-PP-NN.png`, shown in a `<figure class="fig eq">` with alt "Equation (12.3), as printed in the lesson"). Equations stay exactly as printed: no retyping. Inline symbols in sentences are kept as text with `<sub>`/`<sup>`.
+Then check by eye against the rendered PDF pages (`pdftoppm -r 60`): every figure and equation present and uncut, captions right, tables right, headings complete, no text lost at page breaks; quantise PNGs to 16 greys; copy into `ch-NN/` with `chapter.json`, the attribution footer and `cards.json` (`cards_01_03.py`, `cards_04_20.py` hold the decks; add a new file for 21–40). **Do not re-copy lessons 1–3 from the converter**: they carry manual fixes.
 
 ## Done
 - **Lessons 1–3 (8 Dec 2026):** History of Refrigeration; History – Development of Refrigerants and Compressors; Applications of Refrigeration & Air Conditioning. Full text, all in-text and end questions, 8 + 7 + 6 figures, tables 3.1, 3.2 and the 1910–1975 compressor table retyped (Table 2.1 kept as the lesson's own image). Cards 10 + 9 + 8. build-index 0 warnings; content-check 0 FAIL, 3 WARN (wide source tables, accepted).
 - App: `verbatim` subjects show "book" instead of marks, hide unit marks and the star legend, show a Source and licence card instead of NCERT/CBSE links; the HVAC class page no longer says "CBSE syllabus".
 
+- **Lessons 4–20 (8 Dec 2026):** Review of fundamentals (4–7), refrigeration cycles and systems (8–13), vapour absorption systems (14–17) and compressors (18–20), in full: text, in-text and end questions with answers, figures, tables, and 479 display equations as cropped images. 8 cards each (facts and formulas from the lesson). build-index 0 warnings; content-check 0 FAIL, 12 WARN (all wide source tables, accepted).
+- Known small blemishes to tidy when touched: a stray text line inside a few figure crops (e.g. 06-04, 18-04), the bottom of 13-09 slightly tight, some table header cells that were fractions in the source.
+
 ## What's next
-1. Lessons 4–7 (Review of fundamentals): equation-heavy, KaTeX by hand.
-2. Lessons 8–20, then 21–40 when uploaded.
+1. Lessons 21–40 when the admin uploads their PDFs to Drive → HVAC → IIT K lectures (add them to `subject.json` with the title from each cover page, new units as in the course).

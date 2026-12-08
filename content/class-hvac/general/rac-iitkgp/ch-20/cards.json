@@ -1,0 +1,66 @@
+[
+  {
+    "id": "rolling-piston",
+    "kind": "compare",
+    "title": "Rolling piston compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Rolling piston compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Rolling piston</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">fixed vane</text></g></svg>",
+    "back": "An eccentric roller with one spring-loaded vane; common in small units.",
+    "stars": 3
+  },
+  {
+    "id": "multi-vane",
+    "kind": "compare",
+    "title": "Multiple-vane compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Multiple-vane compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Multiple vane</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">vanes slide in a rotor</text></g></svg>",
+    "back": "Vanes in an off-centre rotor form shrinking pockets.",
+    "stars": 2
+  },
+  {
+    "id": "rotary-traits",
+    "kind": "compare",
+    "title": "Rotary vane characteristics",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Rotary vane characteristics\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Few parts · balanced</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">rotary vane traits</text></g></svg>",
+    "back": "Compact and smooth but need close clearances.",
+    "stars": 2
+  },
+  {
+    "id": "twin-screw",
+    "kind": "compare",
+    "title": "Twin-screw compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Twin-screw compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Twin screw</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">male and female rotors</text></g></svg>",
+    "back": "Helical rotors trap and compress gas; for medium to large capacities.",
+    "stars": 3
+  },
+  {
+    "id": "single-screw",
+    "kind": "compare",
+    "title": "Single-screw compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Single-screw compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Single screw</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">one screw, two gate rotors</text></g></svg>",
+    "back": "One helical screw meshes with two gate rotors.",
+    "stars": 2
+  },
+  {
+    "id": "built-in-vr",
+    "kind": "compare",
+    "title": "Built-in volume ratio",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Built-in volume ratio\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Built-in volume ratio</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">fixed by port position</text></g></svg>",
+    "back": "Efficiency is best when system pressure ratio matches the built-in ratio.",
+    "stars": 3
+  },
+  {
+    "id": "scroll",
+    "kind": "compare",
+    "title": "Scroll compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Scroll compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Scroll</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">orbiting and fixed spirals</text></g></svg>",
+    "back": "Gas pockets move inward and shrink; quiet and efficient for small systems.",
+    "stars": 3
+  },
+  {
+    "id": "pd-rotary",
+    "kind": "compare",
+    "title": "Rotary compressors",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Rotary compressors\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Positive displacement</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">but rotary</text></g></svg>",
+    "back": "Trap a fixed volume and reduce it, with rotary rather than reciprocating motion.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "te-effect",
+    "kind": "compare",
+    "title": "Effect of evaporator temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of evaporator temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Te up, COP up</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">evaporator temperature</text></g></svg>",
+    "back": "COP rises sharply as the evaporator temperature increases.",
+    "stars": 3
+  },
+  {
+    "id": "tc-effect",
+    "kind": "compare",
+    "title": "Effect of condenser temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of condenser temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Tc up, COP down</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">condenser temperature</text></g></svg>",
+    "back": "A higher condensing temperature lowers COP and raises discharge temperature.",
+    "stars": 3
+  },
+  {
+    "id": "subcooling",
+    "kind": "compare",
+    "title": "Liquid subcooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Liquid subcooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Subcooling</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">more refrigeration effect</text></g></svg>",
+    "back": "Cooling the liquid below saturation increases refrigeration effect with no extra work.",
+    "stars": 3
+  },
+  {
+    "id": "superheat",
+    "kind": "compare",
+    "title": "Useful superheat",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Useful superheat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Superheat</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">helps some refrigerants</text></g></svg>",
+    "back": "Superheat inside the evaporator raises COP for some refrigerants and lowers it for others.",
+    "stars": 2
+  },
+  {
+    "id": "lshx",
+    "kind": "formula",
+    "title": "Liquid–suction heat exchanger",
+    "tex": "h_3-h_4=h_1-h_6",
+    "legend": [
+      "3→4 = liquid cooled",
+      "6→1 = vapour heated"
+    ],
+    "back": "Heat lost by the liquid equals heat gained by the suction vapour.",
+    "stars": 2
+  },
+  {
+    "id": "lshx-use",
+    "kind": "compare",
+    "title": "Why use an LSHX?",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why use an LSHX?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">LSHX</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">subcool liquid, protect compressor</text></g></svg>",
+    "back": "Subcools liquid and ensures dry vapour at the compressor; COP gain depends on refrigerant.",
+    "stars": 2
+  },
+  {
+    "id": "actual-cycle",
+    "kind": "compare",
+    "title": "Real VCRS cycle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Real VCRS cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Actual cycle</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">pressure drops, heat transfer</text></g></svg>",
+    "back": "Pressure drops, non-isentropic compression, superheat and subcooling make the real cycle differ.",
+    "stars": 2
+  },
+  {
+    "id": "sss-cycle",
+    "kind": "compare",
+    "title": "Standard SSS cycle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Standard SSS cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">SSS cycle</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">saturated–saturated–standard</text></g></svg>",
+    "back": "Saturated vapour at suction and saturated liquid at condenser exit.",
+    "stars": 2
+  }
+]

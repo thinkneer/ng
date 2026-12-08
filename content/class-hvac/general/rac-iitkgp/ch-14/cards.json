@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ideal-vars-cop",
+    "kind": "formula",
+    "title": "Maximum COP of an absorption system",
+    "tex": "COP_{max}=\\left(1-\\dfrac{T_o}{T_g}\\right)\\dfrac{T_e}{T_o-T_e}",
+    "legend": [
+      "T_g = generator",
+      "T_o = ambient",
+      "T_e = evaporator"
+    ],
+    "back": "Ideal heat engine driving an ideal refrigerator.",
+    "stars": 3
+  },
+  {
+    "id": "vars-principle",
+    "kind": "compare",
+    "title": "Absorption principle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Absorption principle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Absorber + generator</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">replace the compressor</text></g></svg>",
+    "back": "Vapour is absorbed into a liquid, pumped to high pressure and driven off by heat.",
+    "stars": 3
+  },
+  {
+    "id": "raoult",
+    "kind": "formula",
+    "title": "Raoult's law",
+    "tex": "P=x_1P_1^{sat}+x_2P_2^{sat}",
+    "legend": [
+      "x = mole fraction"
+    ],
+    "back": "Vapour pressure of an ideal binary solution.",
+    "stars": 2
+  },
+  {
+    "id": "real-mix",
+    "kind": "compare",
+    "title": "Real refrigerant–absorbent mixtures",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Real refrigerant–absorbent mixtures\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Negative deviation</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">strong affinity</text></g></svg>",
+    "back": "Good pairs show negative deviation from Raoult's law and release heat on mixing.",
+    "stars": 2
+  },
+  {
+    "id": "heat-of-mixing",
+    "kind": "compare",
+    "title": "Heat of mixing",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Heat of mixing\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Δh mixing</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">heat released in absorber</text></g></svg>",
+    "back": "Absorption is exothermic, so the absorber must be cooled.",
+    "stars": 2
+  },
+  {
+    "id": "pair-requirements",
+    "kind": "compare",
+    "title": "Refrigerant–absorbent requirements",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Refrigerant–absorbent requirements\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Good pair</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">affinity · volatility · safety</text></g></svg>",
+    "back": "Strong affinity, large boiling-point difference, stability, safety and low cost.",
+    "stars": 2
+  },
+  {
+    "id": "pump-work",
+    "kind": "compare",
+    "title": "Why absorption saves work",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why absorption saves work\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Pump work ≈ 0</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">liquid is pumped</text></g></svg>",
+    "back": "Pumping liquid needs far less work than compressing vapour; heat is the main input.",
+    "stars": 2
+  },
+  {
+    "id": "pairs",
+    "kind": "compare",
+    "title": "Common working pairs",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Common working pairs\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">NH₃–H₂O · H₂O–LiBr</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">the two common pairs</text></g></svg>",
+    "back": "Ammonia–water for refrigeration; water–lithium bromide for air conditioning.",
+    "stars": 3
+  }
+]

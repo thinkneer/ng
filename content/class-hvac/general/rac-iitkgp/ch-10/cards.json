@@ -1,0 +1,84 @@
+[
+  {
+    "id": "carnot-vcrs",
+    "kind": "formula",
+    "title": "Carnot refrigeration COP",
+    "tex": "COP_{Carnot}=\\dfrac{T_e}{T_c-T_e}",
+    "legend": [
+      "T_e = evaporator temperature",
+      "T_c = condenser temperature"
+    ],
+    "back": "Raise T_e and lower T_c to improve any cycle.",
+    "stars": 3
+  },
+  {
+    "id": "vcrs-cop",
+    "kind": "formula",
+    "title": "COP of the standard VCRS cycle",
+    "tex": "COP=\\dfrac{h_1-h_4}{h_2-h_1}",
+    "legend": [
+      "1 = compressor inlet",
+      "2 = compressor outlet"
+    ],
+    "back": "Refrigeration effect over compressor work, from the P–h chart.",
+    "stars": 3
+  },
+  {
+    "id": "mass-flow",
+    "kind": "formula",
+    "title": "Refrigerant mass flow rate",
+    "tex": "\\dot m_r=\\dfrac{\\dot Q_e}{h_1-h_4}",
+    "legend": [
+      "Q_e = refrigeration capacity"
+    ],
+    "back": "Capacity divided by refrigeration effect per kg.",
+    "stars": 3
+  },
+  {
+    "id": "throttle",
+    "kind": "formula",
+    "title": "Throttling in the expansion valve",
+    "tex": "h_3=h_4",
+    "legend": [
+      "3 = condenser exit",
+      "4 = evaporator inlet"
+    ],
+    "back": "Isenthalpic expansion replaces the Carnot turbine.",
+    "stars": 3
+  },
+  {
+    "id": "vol-ref-effect",
+    "kind": "formula",
+    "title": "Volumetric refrigeration effect",
+    "tex": "\\dfrac{h_1-h_4}{v_1}",
+    "legend": [
+      "v₁ = specific volume at suction"
+    ],
+    "back": "kJ/m³; decides compressor size for a given capacity.",
+    "stars": 2
+  },
+  {
+    "id": "evans-perkins",
+    "kind": "compare",
+    "title": "Standard VCRS cycle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Standard VCRS cycle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Evans–Perkins cycle</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">reverse Rankine</text></g></svg>",
+    "back": "Carnot cycle with dry compression and throttling instead of a turbine.",
+    "stars": 2
+  },
+  {
+    "id": "dry-compression",
+    "kind": "compare",
+    "title": "Why dry compression?",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why dry compression?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Dry compression</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">saturated vapour at suction</text></g></svg>",
+    "back": "Wet compression risks liquid damage to the compressor; dry compression is used in practice.",
+    "stars": 3
+  },
+  {
+    "id": "cycle-losses",
+    "kind": "compare",
+    "title": "VCRS vs Carnot",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"VCRS vs Carnot\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Areas A₁ and A₂</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">superheat and throttling losses</text></g></svg>",
+    "back": "Superheat horn adds work (A₁); throttling loses refrigeration effect (A₂).",
+    "stars": 2
+  }
+]

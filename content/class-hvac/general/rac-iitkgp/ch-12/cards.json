@@ -1,0 +1,73 @@
+[
+  {
+    "id": "pi-opt",
+    "kind": "formula",
+    "title": "Optimum intermediate pressure",
+    "tex": "P_{i,opt}=\\sqrt{P_e\\,P_c}",
+    "legend": [
+      "P_e, P_c = evaporator and condenser"
+    ],
+    "back": "Geometric mean for minimum total work (ideal gas, equal efficiencies).",
+    "stars": 3
+  },
+  {
+    "id": "flash-gas",
+    "kind": "compare",
+    "title": "Removing flash gas",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Removing flash gas\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Flash gas removal</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">flash tank at P_i</text></g></svg>",
+    "back": "Flash vapour formed in expansion is removed at an intermediate pressure, so it is not compressed from P_e.",
+    "stars": 3
+  },
+  {
+    "id": "intercooling",
+    "kind": "compare",
+    "title": "Intercooling between stages",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Intercooling between stages\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Intercooling</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">less compression work</text></g></svg>",
+    "back": "Cooling vapour between stages brings compression closer to isothermal and lowers discharge temperature.",
+    "stars": 3
+  },
+  {
+    "id": "why-multistage",
+    "kind": "compare",
+    "title": "When multi-stage?",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"When multi-stage?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Large P_c / P_e</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">why multi-stage</text></g></svg>",
+    "back": "High pressure ratios give high discharge temperature and low volumetric efficiency in one stage.",
+    "stars": 3
+  },
+  {
+    "id": "flash-balance",
+    "kind": "formula",
+    "title": "Flash tank energy balance",
+    "tex": "\\sum \\dot m\\,h_{in}=\\sum \\dot m\\,h_{out}",
+    "legend": [
+      "ṁ = mass flow",
+      "h = enthalpy"
+    ],
+    "back": "Adiabatic flash tank: mass and energy balances fix the high-stage flow.",
+    "stars": 2
+  },
+  {
+    "id": "water-intercooler",
+    "kind": "compare",
+    "title": "Water-cooled intercooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Water-cooled intercooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Water intercooler</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">limited by water temperature</text></g></svg>",
+    "back": "Cannot cool vapour below the cooling water temperature; flash-tank intercooling can.",
+    "stars": 2
+  },
+  {
+    "id": "two-stage-cop",
+    "kind": "compare",
+    "title": "Two-stage benefit",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Two-stage benefit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">COP 2.52 → 2.55</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">worked example</text></g></svg>",
+    "back": "Lesson example: two-stage compression with intercooling lowers work and raises COP slightly.",
+    "stars": 2
+  },
+  {
+    "id": "float-valve",
+    "kind": "compare",
+    "title": "Expansion to P_i",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Expansion to P_i\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Low-side float valve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">feeds the flash tank</text></g></svg>",
+    "back": "Liquid from the condenser expands to the flash tank pressure, then again to the evaporator.",
+    "stars": 2
+  }
+]

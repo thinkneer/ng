@@ -51,7 +51,7 @@ C['ch-03'] = [
  fact("industrial-ac", "Industrial AC", "conditions for products and processes", "Industrial air conditioning", "Conditions that products and processes need: textiles, printing, computer rooms, power plants."),
  fact("comfort-ac", "Comfort AC", "conditions for people", "Comfort air conditioning", "Conditions for people in homes, offices and shops; energy efficiency and IAQ are key issues.", stars=3),
 ]
-base = '/home/claude/ng/content/class-hvac/general/rac-iitkgp'
+base = 'content/class-hvac/general/rac-iitkgp'
 for ch, cs in C.items():
     json.dump(cs, open(f'{base}/{ch}/cards.json', 'w'), indent=2, ensure_ascii=False)
 print({k: len(v) for k, v in C.items()})

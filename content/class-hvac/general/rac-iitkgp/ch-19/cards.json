@@ -1,0 +1,69 @@
+[
+  {
+    "id": "te-mass-flow",
+    "kind": "compare",
+    "title": "Effect of evaporator temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of evaporator temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Te up, flow up</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">denser suction gas</text></g></svg>",
+    "back": "Mass flow and capacity rise sharply as the evaporator temperature increases.",
+    "stars": 3
+  },
+  {
+    "id": "power-peak",
+    "kind": "compare",
+    "title": "Compressor power vs Te",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Compressor power vs Te\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Power peak</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">at an intermediate Te</text></g></svg>",
+    "back": "Power rises then falls; the motor must handle the peak during pull-down.",
+    "stars": 3
+  },
+  {
+    "id": "tc-capacity",
+    "kind": "compare",
+    "title": "Effect of condenser temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of condenser temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Tc up, capacity down</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">condenser temperature</text></g></svg>",
+    "back": "Higher condensing temperature lowers volumetric efficiency and capacity.",
+    "stars": 2
+  },
+  {
+    "id": "discharge-temp",
+    "kind": "formula",
+    "title": "Compressor discharge temperature",
+    "tex": "T_2=T_1\\left(\\dfrac{P_c}{P_e}\\right)^{\\frac{n-1}{n}}",
+    "legend": [
+      "n = polytropic index"
+    ],
+    "back": "High discharge temperature breaks down oil; ammonia runs hottest.",
+    "stars": 3
+  },
+  {
+    "id": "actual-losses",
+    "kind": "compare",
+    "title": "Actual compression losses",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Actual compression losses\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Heat · ΔP · leakage</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">actual compression</text></g></svg>",
+    "back": "Heat transfer, valve pressure drops and leakage reduce volumetric efficiency.",
+    "stars": 2
+  },
+  {
+    "id": "capacity-control",
+    "kind": "compare",
+    "title": "Capacity control methods",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Capacity control methods\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">On-off · bypass · unloading · speed</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">capacity control</text></g></svg>",
+    "back": "Speed control is among the most efficient; hot gas bypass allows control down to 0 %.",
+    "stars": 3
+  },
+  {
+    "id": "hot-gas-bypass",
+    "kind": "compare",
+    "title": "Hot gas bypass",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Hot gas bypass\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Hot gas bypass</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">discharge gas to suction</text></g></svg>",
+    "back": "Hot discharge gas flows back to the suction side when evaporator pressure falls too low.",
+    "stars": 2
+  },
+  {
+    "id": "lubrication",
+    "kind": "compare",
+    "title": "Compressor lubrication",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Compressor lubrication\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Splash · forced feed</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">lubrication methods</text></g></svg>",
+    "back": "Small compressors use splash lubrication; large ones a forced-feed oil pump.",
+    "stars": 2
+  }
+]

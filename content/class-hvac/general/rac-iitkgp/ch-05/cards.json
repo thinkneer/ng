@@ -1,0 +1,85 @@
+[
+  {
+    "id": "tds-1",
+    "kind": "formula",
+    "title": "First Tds relation",
+    "tex": "Tds=du+P\\,dv",
+    "legend": [
+      "s = specific entropy",
+      "u = internal energy"
+    ],
+    "back": "Relates property changes; valid for any process between equilibrium states.",
+    "stars": 3
+  },
+  {
+    "id": "tds-2",
+    "kind": "formula",
+    "title": "Second Tds relation",
+    "tex": "Tds=dh-v\\,dP",
+    "legend": [
+      "h = enthalpy",
+      "v = specific volume"
+    ],
+    "back": "At constant pressure, Tds = dh.",
+    "stars": 3
+  },
+  {
+    "id": "ideal-gas",
+    "kind": "formula",
+    "title": "Ideal gas equation",
+    "tex": "Pv=RT",
+    "legend": [
+      "R = gas constant",
+      "v = specific volume"
+    ],
+    "back": "For an ideal gas u and h depend on temperature only.",
+    "stars": 2
+  },
+  {
+    "id": "wet-enthalpy",
+    "kind": "formula",
+    "title": "Enthalpy of wet vapour",
+    "tex": "h=h_f+x\\,h_{fg}",
+    "legend": [
+      "x = dryness fraction",
+      "h_fg = latent heat"
+    ],
+    "back": "Same form for v and s: mix liquid and vapour values by quality.",
+    "stars": 3
+  },
+  {
+    "id": "polytropic",
+    "kind": "formula",
+    "title": "Polytropic process",
+    "tex": "Pv^n=\\text{constant}",
+    "legend": [
+      "n = polytropic index"
+    ],
+    "back": "n = 0 isobaric, 1 isothermal (ideal gas), γ isentropic, ∞ isochoric.",
+    "stars": 2
+  },
+  {
+    "id": "property-charts",
+    "kind": "compare",
+    "title": "Property diagrams",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Property diagrams\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">T–s · P–h</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">charts of a pure substance</text></g></svg>",
+    "back": "Refrigeration cycles are drawn on T–s and P–h diagrams; P–h is the working chart.",
+    "stars": 3
+  },
+  {
+    "id": "regions",
+    "kind": "compare",
+    "title": "Regions of a pure substance",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Regions of a pure substance\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">Subcooled · wet · superheated</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">three regions</text></g></svg>",
+    "back": "Left of the saturated-liquid line subcooled; inside the dome wet; right of it superheated.",
+    "stars": 2
+  },
+  {
+    "id": "isentropic",
+    "kind": "compare",
+    "title": "Isentropic process",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Isentropic process\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Δs = 0</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">reversible and adiabatic</text></g></svg>",
+    "back": "Ideal compression in a refrigeration cycle is taken as isentropic.",
+    "stars": 2
+  }
+]

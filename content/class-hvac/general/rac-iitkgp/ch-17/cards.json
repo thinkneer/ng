@@ -1,0 +1,66 @@
+[
+  {
+    "id": "rectification",
+    "kind": "compare",
+    "title": "Rectification",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Rectification\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Rectification column</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">strips water from vapour</text></g></svg>",
+    "back": "Vapour rising through the column meets reflux and is enriched in ammonia.",
+    "stars": 3
+  },
+  {
+    "id": "dephlegmator",
+    "kind": "compare",
+    "title": "Dephlegmator",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dephlegmator\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Dephlegmator</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">partial condenser at the top</text></g></svg>",
+    "back": "Cools vapour so water condenses and returns as reflux.",
+    "stars": 3
+  },
+  {
+    "id": "nh3-system",
+    "kind": "compare",
+    "title": "Ammonia–water system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ammonia–water system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Generator · rectifier · absorber</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">the NH₃–H₂O system</text></g></svg>",
+    "back": "Heat exchangers between streams improve COP.",
+    "stars": 2
+  },
+  {
+    "id": "platen-munters",
+    "kind": "compare",
+    "title": "Triple-fluid system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Triple-fluid system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Platen–Munters</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">triple fluid, no pump</text></g></svg>",
+    "back": "Hydrogen keeps total pressure uniform; a bubble pump circulates solution.",
+    "stars": 3
+  },
+  {
+    "id": "bubble-pump",
+    "kind": "compare",
+    "title": "Bubble pump",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Bubble pump\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Bubble pump</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">heat lifts liquid</text></g></svg>",
+    "back": "Vapour bubbles raise solution in a small tube, replacing a mechanical pump.",
+    "stars": 2
+  },
+  {
+    "id": "compare-abs",
+    "kind": "compare",
+    "title": "Compression or absorption?",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Compression or absorption?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Compression vs absorption</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">work vs heat</text></g></svg>",
+    "back": "Absorption runs on low-grade heat with few moving parts but has a lower COP.",
+    "stars": 3
+  },
+  {
+    "id": "water-carryover",
+    "kind": "compare",
+    "title": "Why remove water",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why remove water\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Water carry-over</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">raises evaporator temperature</text></g></svg>",
+    "back": "Water reaching the evaporator raises its temperature and lowers capacity.",
+    "stars": 2
+  },
+  {
+    "id": "hotel-rooms",
+    "kind": "compare",
+    "title": "Uses of triple-fluid units",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Uses of triple-fluid units\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Hotel-room fridges</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">silent, no moving parts</text></g></svg>",
+    "back": "Small silent refrigerators in hotel rooms and caravans.",
+    "stars": 2
+  }
+]

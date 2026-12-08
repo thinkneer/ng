@@ -2,6 +2,14 @@
 import statistics
 def build_lines(page):
     chars = [c for c in page.chars if c['text'].strip() or c['text'] == ' ']
+    # fake-bold text is drawn twice with a tiny offset: keep one copy
+    seen = {}
+    uniq = []
+    for c in chars:
+        k = (c['text'], round(c['x0'] / 1.5), round(c['top'] / 1.5))
+        if k in seen: continue
+        seen[k] = 1; uniq.append(c)
+    chars = uniq
     if not chars: return []
     sizes = [round(c['size'], 1) for c in chars if c['text'].strip()]
     main = statistics.mode(sizes) if sizes else 12
@@ -47,5 +55,6 @@ def build_lines(page):
             text += c['text']; prev = c
         if mode: text += f'</{mode}>'
         text = ' '.join(text.split())
-        if text: out.append({'text': text, 'x0': min(c['x0'] for c in cs), 'x1': max(c['x1'] for c in cs), 'top': L['top'], 'bottom': L['bottom']})
+        vis = [c for c in cs if c['text'].strip()] or cs
+        if text: out.append({'text': text, 'x0': min(c['x0'] for c in vis), 'x1': max(c['x1'] for c in vis), 'top': min(c['top'] for c in vis), 'bottom': max(c['bottom'] for c in vis), 'chars': vis})
     return out

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "multi-evap",
+    "kind": "compare",
+    "title": "Multi-evaporator systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Multi-evaporator systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Multi-evaporator</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">different temperatures</text></g></svg>",
+    "back": "One plant serving loads at different temperatures with one or more compressors.",
+    "stars": 3
+  },
+  {
+    "id": "bpv",
+    "kind": "compare",
+    "title": "Individual expansion valves",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Individual expansion valves\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Back-pressure valve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">keeps high-temp evaporator pressure</text></g></svg>",
+    "back": "A pressure-regulating valve holds the warmer evaporator at its pressure before vapour mixes.",
+    "stars": 2
+  },
+  {
+    "id": "individual-comp",
+    "kind": "compare",
+    "title": "Multi-evaporator, individual compressors",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Multi-evaporator, individual compressors\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Individual compressors</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">each evaporator its own</text></g></svg>",
+    "back": "Each evaporator has its own compressor, avoiding throttling losses of back-pressure valves.",
+    "stars": 2
+  },
+  {
+    "id": "cascade",
+    "kind": "compare",
+    "title": "Cascade refrigeration",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Cascade refrigeration\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Cascade system</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two refrigerants, two loops</text></g></svg>",
+    "back": "A low-temperature loop rejects heat to a high-temperature loop in a cascade condenser.",
+    "stars": 3
+  },
+  {
+    "id": "cascade-why",
+    "kind": "compare",
+    "title": "When to use cascade",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"When to use cascade\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Very low T</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">why cascade</text></g></svg>",
+    "back": "No single refrigerant suits both very low evaporator and normal condenser temperatures.",
+    "stars": 3
+  },
+  {
+    "id": "cascade-condenser",
+    "kind": "compare",
+    "title": "Cascade heat exchanger",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Cascade heat exchanger\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Cascade condenser</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">evaporator of the high stage</text></g></svg>",
+    "back": "Condenses the low-stage refrigerant while evaporating the high-stage refrigerant.",
+    "stars": 2
+  },
+  {
+    "id": "auto-cascade",
+    "kind": "compare",
+    "title": "Auto-cascade systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Auto-cascade systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Auto-cascade</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">one compressor, a mixture</text></g></svg>",
+    "back": "A refrigerant mixture is partly condensed and separated to reach low temperatures with one compressor.",
+    "stars": 2
+  },
+  {
+    "id": "nh3-co2",
+    "kind": "compare",
+    "title": "Example cascade",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Example cascade\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">NH₃ – CO₂</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">a common cascade pair</text></g></svg>",
+    "back": "Lesson example: NH₃ high-temperature loop with a CO₂ low-temperature loop.",
+    "stars": 2
+  }
+]

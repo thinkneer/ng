@@ -1,0 +1,86 @@
+[
+  {
+    "id": "first-law-closed",
+    "kind": "formula",
+    "title": "First law, closed system",
+    "tex": "Q-W=\\Delta E",
+    "legend": [
+      "Q = heat added",
+      "W = work done by system",
+      "ΔE = change in energy"
+    ],
+    "back": "Energy is conserved: heat in minus work out equals the rise in stored energy.",
+    "stars": 3
+  },
+  {
+    "id": "sfee",
+    "kind": "formula",
+    "title": "Steady-flow energy equation",
+    "tex": "\\begin{gathered}\\dot Q-\\dot W=\\\\\\dot m\\,\\Delta\\!\\left(h+\\tfrac{V^2}{2}+gz\\right)\\end{gathered}",
+    "legend": [
+      "h = specific enthalpy",
+      "V = velocity",
+      "z = height"
+    ],
+    "back": "First law for an open system in steady flow.",
+    "stars": 3
+  },
+  {
+    "id": "cop-refrigerator",
+    "kind": "formula",
+    "title": "COP of a refrigerator",
+    "tex": "COP_R=\\dfrac{Q_L}{W}",
+    "legend": [
+      "Q_L = heat removed from cold space",
+      "W = work input"
+    ],
+    "back": "Useful output is the heat extracted at low temperature.",
+    "stars": 3
+  },
+  {
+    "id": "cop-heat-pump",
+    "kind": "formula",
+    "title": "COP of a heat pump",
+    "tex": "COP_{HP}=\\dfrac{Q_H}{W}=COP_R+1",
+    "legend": [
+      "Q_H = heat delivered"
+    ],
+    "back": "Useful output is the heat rejected at high temperature.",
+    "stars": 3
+  },
+  {
+    "id": "carnot-cop",
+    "kind": "formula",
+    "title": "Carnot refrigerator COP",
+    "tex": "COP_{Carnot}=\\dfrac{T_L}{T_H-T_L}",
+    "legend": [
+      "T_L, T_H = absolute temperatures"
+    ],
+    "back": "Upper limit for any refrigerator working between two temperatures.",
+    "stars": 3
+  },
+  {
+    "id": "heat-work-path",
+    "kind": "compare",
+    "title": "Heat and work",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Heat and work\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Path functions</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">heat and work</text></g></svg>",
+    "back": "Both are energy in transit across a boundary; they depend on the path, not on the state.",
+    "stars": 2
+  },
+  {
+    "id": "state-postulate",
+    "kind": "compare",
+    "title": "State postulate",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"State postulate\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Two properties</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">fix the state</text></g></svg>",
+    "back": "The state of a simple compressible system is fixed by two independent intensive properties.",
+    "stars": 2
+  },
+  {
+    "id": "second-law-statements",
+    "kind": "compare",
+    "title": "Second law statements",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Second law statements\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Kelvin–Planck · Clausius</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two statements, one law</text></g></svg>",
+    "back": "No engine turns all heat into work; heat cannot flow from cold to hot without work input.",
+    "stars": 3
+  }
+]

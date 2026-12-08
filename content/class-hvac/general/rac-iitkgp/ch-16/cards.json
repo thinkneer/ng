@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bubble-dew",
+    "kind": "compare",
+    "title": "Binary mixtures boil over a range",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Binary mixtures boil over a range\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Bubble and dew points</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">boiling over a range</text></g></svg>",
+    "back": "At fixed pressure the mixture starts boiling at the bubble point and ends at the dew point.",
+    "stars": 3
+  },
+  {
+    "id": "h-xi",
+    "kind": "compare",
+    "title": "Enthalpy–composition chart",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Enthalpy–composition chart\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">h–ξ diagram</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">enthalpy–composition</text></g></svg>",
+    "back": "The working chart for ammonia–water processes.",
+    "stars": 3
+  },
+  {
+    "id": "adiabatic-mixing",
+    "kind": "compare",
+    "title": "Adiabatic mixing",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Adiabatic mixing\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Straight line</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">mixing on h–ξ</text></g></svg>",
+    "back": "The mixed state lies on the straight line joining the two streams on the h–ξ chart.",
+    "stars": 2
+  },
+  {
+    "id": "throttling-mix",
+    "kind": "compare",
+    "title": "Throttling of a mixture",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Throttling of a mixture\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">h and ξ constant</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">throttling a mixture</text></g></svg>",
+    "back": "Enthalpy and composition stay the same; the state point does not move on h–ξ.",
+    "stars": 2
+  },
+  {
+    "id": "vapour-not-pure",
+    "kind": "compare",
+    "title": "Ammonia vapour is not pure",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ammonia vapour is not pure\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Vapour has water</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">unlike LiBr</text></g></svg>",
+    "back": "Water is volatile, so generator vapour carries water and needs rectification.",
+    "stars": 3
+  },
+  {
+    "id": "aux-lines",
+    "kind": "compare",
+    "title": "Auxiliary lines on h–ξ",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Auxiliary lines on h–ξ\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Auxiliary lines</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">find vapour composition</text></g></svg>",
+    "back": "Used to find the vapour in equilibrium with a given liquid.",
+    "stars": 2
+  },
+  {
+    "id": "nh3-low-t",
+    "kind": "compare",
+    "title": "Why ammonia–water?",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why ammonia–water?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Below 0 °C</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ammonia–water can</text></g></svg>",
+    "back": "Ammonia as refrigerant allows evaporator temperatures below 0 °C.",
+    "stars": 2
+  },
+  {
+    "id": "steady-flow-mix",
+    "kind": "compare",
+    "title": "Steady-flow processes",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Steady-flow processes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Mass, species, energy</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">balances on h–ξ</text></g></svg>",
+    "back": "Mixing, heating, cooling and throttling are analysed with three balances.",
+    "stars": 2
+  }
+]
