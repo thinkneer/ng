@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "classes": [
     {
       "id": "9",
@@ -360,6 +360,39 @@
               "name": "Refrigeration and Air Conditioning (IIT Kharagpur)",
               "short": "IIT KGP RAC",
               "status": "live"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feynman",
+      "name": "Feynman Lectures",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "feynman-1",
+              "name": "Feynman Lectures Vol I: Mechanics, Radiation and Heat",
+              "short": "Vol I",
+              "status": "live"
+            },
+            {
+              "id": "feynman-2",
+              "name": "Feynman Lectures Vol II: Electromagnetism and Matter",
+              "short": "Vol II",
+              "status": "coming-soon"
+            },
+            {
+              "id": "feynman-3",
+              "name": "Feynman Lectures Vol III: Quantum Mechanics",
+              "short": "Vol III",
+              "status": "coming-soon"
             }
           ]
         }

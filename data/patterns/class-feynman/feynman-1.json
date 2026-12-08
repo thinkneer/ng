@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "feynman",
+  "subject": "feynman-1",
+  "syllabus_year": "2026-27",
+  "source": "Our own self-test layout for Feynman Lectures Vol I (no board or university sets this paper). Modelled on a 3-hour first-year university physics paper: quick concept checks, short estimates, longer derivations and problems, and cases built on real situations.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "count": 20,
+      "marks_each": 1,
+      "types": [
+        "mcq",
+        "ar"
+      ],
+      "mix": {
+        "mcq": 16,
+        "ar": 4
+      },
+      "internal_choice": 0
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "count": 5,
+      "marks_each": 2,
+      "types": [
+        "vsa2"
+      ],
+      "internal_choice": 2,
+      "note": "Short answers, one-line estimates or one-step problems."
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "count": 6,
+      "marks_each": 3,
+      "types": [
+        "sa3"
+      ],
+      "internal_choice": 2,
+      "note": "Problems with a sketch, order-of-magnitude estimates, or explain-with-reason."
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "count": 4,
+      "marks_each": 5,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 4,
+      "note": "Derivations, multi-step problems, or explain an idea fully with a drawing."
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "count": 3,
+      "marks_each": 4,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 0,
+      "note": "Cases: an everyday situation or a real experiment, with parts."
+    }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "Use the constants a question gives; round sensibly and keep units.",
+    "A self-test, not an official exam."
+  ]
+}

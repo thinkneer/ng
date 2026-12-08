@@ -1,0 +1,356 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "feynman-1",
+  "name": "Feynman Lectures Vol I: Mechanics, Radiation and Heat",
+  "class": "feynman",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. The real test is on paper: every lecture ends with an estimate worked by hand, a sketch drawn from memory and an idea explained in your own words to someone else.",
+  "duration_minutes": 180,
+  "colour": "B8322A",
+  "units": [
+    {
+      "id": "A",
+      "name": "Physics and the atom",
+      "colour": "4A5568",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "Atoms in Motion"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Basic Physics"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "The Relation of Physics to Other Sciences"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Conservation of Energy"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Time and Distance"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Probability"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Mechanics",
+      "colour": "1F6FB2",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "The Theory of Gravitation"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Motion"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Newton's Laws of Dynamics"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Conservation of Momentum"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Vectors"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Characteristics of Force"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Work and Potential Energy (A)"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Work and Potential Energy (conclusion)"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Relativity",
+      "colour": "7B3FA0",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "The Special Theory of Relativity"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Relativistic Energy and Momentum"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Space-Time"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Rotation",
+      "colour": "2F855A",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Rotation in Two Dimensions"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Center of Mass; Moment of Inertia"
+        },
+        {
+          "id": "ch-20",
+          "number": 20,
+          "title": "Rotation in Space"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Oscillations and linear systems",
+      "colour": "B7791F",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-21",
+          "number": 21,
+          "title": "The Harmonic Oscillator"
+        },
+        {
+          "id": "ch-22",
+          "number": 22,
+          "title": "Algebra"
+        },
+        {
+          "id": "ch-23",
+          "number": 23,
+          "title": "Resonance"
+        },
+        {
+          "id": "ch-24",
+          "number": 24,
+          "title": "Transients"
+        },
+        {
+          "id": "ch-25",
+          "number": 25,
+          "title": "Linear Systems and Review"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Light and radiation",
+      "colour": "C05621",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-26",
+          "number": 26,
+          "title": "Optics: The Principle of Least Time"
+        },
+        {
+          "id": "ch-27",
+          "number": 27,
+          "title": "Geometrical Optics"
+        },
+        {
+          "id": "ch-28",
+          "number": 28,
+          "title": "Electromagnetic Radiation"
+        },
+        {
+          "id": "ch-29",
+          "number": 29,
+          "title": "Interference"
+        },
+        {
+          "id": "ch-30",
+          "number": 30,
+          "title": "Diffraction"
+        },
+        {
+          "id": "ch-31",
+          "number": 31,
+          "title": "The Origin of the Refractive Index"
+        },
+        {
+          "id": "ch-32",
+          "number": 32,
+          "title": "Radiation Damping. Light Scattering"
+        },
+        {
+          "id": "ch-33",
+          "number": 33,
+          "title": "Polarization"
+        },
+        {
+          "id": "ch-34",
+          "number": 34,
+          "title": "Relativistic Effects in Radiation"
+        },
+        {
+          "id": "ch-35",
+          "number": 35,
+          "title": "Color Vision"
+        },
+        {
+          "id": "ch-36",
+          "number": 36,
+          "title": "Mechanisms of Seeing"
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Quantum behaviour",
+      "colour": "2B6CB0",
+      "marks": 4,
+      "chapters": [
+        {
+          "id": "ch-37",
+          "number": 37,
+          "title": "Quantum Behavior"
+        },
+        {
+          "id": "ch-38",
+          "number": 38,
+          "title": "The Relation of Wave and Particle Viewpoints"
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Heat and statistical mechanics",
+      "colour": "9B2C2C",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-39",
+          "number": 39,
+          "title": "The Kinetic Theory of Gases"
+        },
+        {
+          "id": "ch-40",
+          "number": 40,
+          "title": "The Principles of Statistical Mechanics"
+        },
+        {
+          "id": "ch-41",
+          "number": 41,
+          "title": "The Brownian Movement"
+        },
+        {
+          "id": "ch-42",
+          "number": 42,
+          "title": "Applications of Kinetic Theory"
+        },
+        {
+          "id": "ch-43",
+          "number": 43,
+          "title": "Diffusion"
+        },
+        {
+          "id": "ch-44",
+          "number": 44,
+          "title": "The Laws of Thermodynamics"
+        },
+        {
+          "id": "ch-45",
+          "number": 45,
+          "title": "Illustrations of Thermodynamics"
+        },
+        {
+          "id": "ch-46",
+          "number": 46,
+          "title": "Ratchet and Pawl"
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "name": "Waves, sound and symmetry",
+      "colour": "276749",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-47",
+          "number": 47,
+          "title": "Sound. The Wave Equation"
+        },
+        {
+          "id": "ch-48",
+          "number": 48,
+          "title": "Beats"
+        },
+        {
+          "id": "ch-49",
+          "number": 49,
+          "title": "Modes"
+        },
+        {
+          "id": "ch-50",
+          "number": 50,
+          "title": "Harmonics"
+        },
+        {
+          "id": "ch-51",
+          "number": 51,
+          "title": "Waves"
+        },
+        {
+          "id": "ch-52",
+          "number": 52,
+          "title": "Symmetry in Physical Laws"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Feynman's own wording, figures and tables (read them in the free original; our notes only point to them)",
+    "Exercises from the separate Exercises book and Feynman's Tips on Physics (copyrighted; our questions are written fresh)",
+    "Lectures 37–38 return as Vol III lectures 1–2: written once, here"
+  ],
+  "content_note": "Our own study notes, lecture by lecture, on The Feynman Lectures on Physics, Volume I, by Richard P. Feynman, Robert B. Leighton and Matthew Sands (Caltech, 1963; New Millennium Edition 2010). The lectures are copyrighted by the California Institute of Technology and are free to read online at feynmanlectures.caltech.edu. We follow each lecture's order and ideas but write every explanation, example, drawing and question ourselves; nothing is copied. Read the original lecture alongside our notes: each chapter links to it.",
+  "links": {
+    "source": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+  }
+}

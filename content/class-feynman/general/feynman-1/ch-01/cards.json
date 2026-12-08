@@ -1,0 +1,142 @@
+[
+  {
+    "id": "three-states",
+    "kind": "figure",
+    "title": "Ice, water and steam as molecules",
+    "svg": "ref: notes#l01-three-states",
+    "back": "Solid: locked in an open pattern, vibrating. Liquid: touching, rolling past each other. Gas: far apart, flying free; their hits make pressure.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "water-molecule",
+    "kind": "figure",
+    "title": "One water molecule",
+    "svg": "ref: notes#l01-water-molecule",
+    "back": "One oxygen, two hydrogens at about 104.5°; about 0.3 nm across. Molecules in liquid water are about 3 × 10⁻¹⁰ m apart.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "evaporation-traffic",
+    "kind": "figure",
+    "title": "Traffic at a water surface",
+    "svg": "ref: notes#l01-evaporation",
+    "back": "Fast molecules escape, vapour returns. Sealed jar: equal rates. Wind removes vapour, so drying speeds up.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "piston-heats-gas",
+    "kind": "process",
+    "title": "Why pushing a piston heats a gas",
+    "svg": "ref: notes#l01-piston",
+    "back": "Molecules bounce back faster off an incoming piston (ball off a moving bat): the gas heats. A retreating piston slows them: the gas cools.",
+    "stars": 3,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "salt-dissolves",
+    "kind": "process",
+    "title": "How salt dissolves",
+    "svg": "ref: notes#l01-salt-dissolves",
+    "back": "Water molecules surround edge ions and pull Na⁺ and Cl⁻ loose; ions also return. Equal rates = saturated solution.",
+    "stars": 2,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "carbon-burns",
+    "kind": "process",
+    "title": "Carbon burns, atom by atom",
+    "svg": "ref: notes#l01-carbon-burns",
+    "back": "$\\ce{C + O2 -> CO2}$, about 4 eV per molecule, roughly 100 × thermal energy: the kick heats neighbours, so the fire feeds itself.",
+    "stars": 2,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "vrms",
+    "kind": "formula",
+    "title": "Root-mean-square speed",
+    "tex": "v_\\text{rms}=\\sqrt{\\dfrac{3RT}{M}}",
+    "legend": [
+      "R = 8.314 J/mol K",
+      "T = temperature in K",
+      "M = molar mass in kg/mol"
+    ],
+    "back": "Air at 300 K: about 500 m/s. Lighter molecules are faster: $v\\propto1/\\sqrt M$.",
+    "stars": 3
+  },
+  {
+    "id": "kinetic-pressure",
+    "kind": "formula",
+    "title": "Pressure from molecular hits",
+    "tex": "p=\\tfrac13\\,\\rho\\,v_\\text{rms}^2",
+    "legend": [
+      "p = pressure in Pa",
+      "ρ = gas density in kg/m³"
+    ],
+    "back": "From momentum change $2mv_x$ per hit, time $2L/v_x$ between hits and $\\overline{v_x^2}=\\tfrac13v_\\text{rms}^2$.",
+    "stars": 3
+  },
+  {
+    "id": "molecule-spacing",
+    "kind": "formula",
+    "title": "Spacing of molecules in a liquid",
+    "tex": "d\\approx\\left(\\dfrac{M}{\\rho N_A}\\right)^{1/3}",
+    "legend": [
+      "M = molar mass in kg/mol",
+      "ρ = density in kg/m³",
+      "N_A = 6.02 × 10²³ mol⁻¹"
+    ],
+    "back": "Volume per molecule, then cube root. Water: about 3.1 × 10⁻¹⁰ m.",
+    "stars": 2
+  },
+  {
+    "id": "evaporation-heat",
+    "kind": "formula",
+    "title": "Heat carried by evaporation",
+    "tex": "Q=mL",
+    "legend": [
+      "m = mass evaporated in kg",
+      "L = latent heat in J/kg"
+    ],
+    "back": "Water: about 2.4 MJ/kg near body temperature. 300 g of sweat an hour carries away about 200 W.",
+    "stars": 2
+  },
+  {
+    "id": "jiggle-hug-shove",
+    "kind": "mnemonic",
+    "title": "Jiggle, hug, shove",
+    "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Three pairs of atoms: one jiggling, one pair close and attracting, one pair squeezed and pushing apart\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"50\" cy=\"60\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M70,52 q6,8 0,16 M78,48 q8,12 0,24\"/><circle cx=\"130\" cy=\"60\" r=\"14\" class=\"u\"/><circle cx=\"170\" cy=\"60\" r=\"14\" class=\"u\"/><path d=\"M146,60 H154\" stroke=\"#E0B400\" stroke-width=\"3\"/><circle cx=\"235\" cy=\"60\" r=\"14\" class=\"u\"/><circle cx=\"257\" cy=\"60\" r=\"14\" class=\"u\"/><path d=\"M222,90 H205 M211,84 L205,90 L211,96 M270,90 H287 M281,84 L287,90 L281,96\" stroke=\"#E0B400\" stroke-width=\"2\"/></svg>",
+    "back": "Atoms **jiggle** for ever, **hug** (attract) when a little apart and **shove** (repel) when squeezed: the atomic hypothesis.",
+    "stars": 3
+  },
+  {
+    "id": "fastest-flee",
+    "kind": "mnemonic",
+    "title": "The fastest flee first",
+    "svg": "ref: notes#l01-evaporation",
+    "back": "Only the fastest molecules escape, so the average energy of the rest falls: evaporation cools (sweat, matka, blowing on tea).",
+    "stars": 3
+  },
+  {
+    "id": "states-compare",
+    "kind": "compare",
+    "title": "Solid, liquid, gas: locked, rolling, flying",
+    "svg": "ref: notes#l01-three-states",
+    "back": "Solid: fixed places, keeps shape. Liquid: sliding, keeps volume. Gas: far apart, keeps neither. Ice floats: less dense.",
+    "stars": 2
+  }
+]

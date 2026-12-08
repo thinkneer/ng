@@ -313,6 +313,27 @@
    ]
   },
   {
+   "id": "approximation",
+   "word": "approximation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-prok-si-MAY-shun",
+   "short": "a rule or value that is very nearly, but not exactly, right",
+   "senses": [
+    {
+     "meaning": "A law or number that works very well over some range and needs correcting outside it. In physics every law is an approximation of this kind.",
+     "example": "Treating mass as fixed is an excellent approximation for a car, and a poor one for an electron near light speed.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "the-test-of-all-knowledge-is-experiment"
+   ]
+  },
+  {
    "id": "art-and-life-coincide",
    "word": "art and life coincide",
    "kind": "quote",
@@ -366,6 +387,51 @@
    "synonyms": [
     "craftsperson",
     "craftsman"
+   ]
+  },
+  {
+   "id": "atom",
+   "word": "atom",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AT-um",
+   "short": "the smallest particle of an element, about 10⁻¹⁰ m across",
+   "senses": [
+    {
+     "meaning": "The smallest particle of a chemical element that still behaves as that element: a tiny nucleus with electrons around it, about one ångström across."
+    }
+   ],
+   "forms": [
+    "atoms",
+    "atomic"
+   ],
+   "related": [
+    "molecule",
+    "angstrom",
+    "atomic-hypothesis"
+   ]
+  },
+  {
+   "id": "atomic-hypothesis",
+   "word": "atomic hypothesis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-TOM-ik hy-POTH-uh-sis",
+   "short": "all things are made of atoms that move for ever, attract a little apart, repel close up",
+   "senses": [
+    {
+     "meaning": "The idea that everything is made of atoms in endless motion, which attract each other at a little distance and push apart when squeezed. Feynman calls it the most useful single sentence in science.",
+     "example": "The atomic hypothesis explains why steam pushes a lid and why ice melts.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "atom",
+    "molecule",
+    "thermal-agitation"
    ]
   },
   {
@@ -433,6 +499,27 @@
    "related": [
     "zeotropic-blend",
     "temperature-glide"
+   ]
+  },
+  {
+   "id": "angstrom",
+   "word": "ångström",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ANG-strum",
+   "short": "a length of 10⁻¹⁰ m, about the size of an atom",
+   "senses": [
+    {
+     "meaning": "A unit of length equal to 10⁻¹⁰ m (0.1 nm), written Å. Handy because atoms are one or two ångströms across.",
+     "example": "Water molecules in a glass are about 3 Å apart.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "atom"
    ]
   }
  ]

@@ -6303,6 +6303,751 @@
           ]
         }
       ]
+    },
+    {
+      "id": "feynman",
+      "name": "Feynman Lectures",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "feynman-1",
+              "name": "Feynman Lectures Vol I: Mechanics, Radiation and Heat",
+              "short": "Vol I",
+              "status": "live",
+              "path": "content/class-feynman/general/feynman-1",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "Physics and the atom",
+                  "colour": "4A5568",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Atoms in Motion",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Physics and the atom, 8 marks in the self-test (estimate)",
+                      "summary": "Laws as approximations · the atomic hypothesis · sizes of atoms and molecules · heat as jiggling · pressure from molecular hits · compression heats, expansion cools · ice as an open crystal · evaporation and dynamic equilibrium · dissolving salt · burning and conservation of atoms",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 4,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 3,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 6,
+                        "mnemonic": 4,
+                        "figure": 3,
+                        "fill": 2,
+                        "steps": 3,
+                        "graph": 1,
+                        "derive": 1,
+                        "compare": 1,
+                        "draw": 2,
+                        "explain": 4
+                      },
+                      "words": 3406,
+                      "read_minutes": 12,
+                      "cards": 13,
+                      "mnemonics": 6
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Basic Physics",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "The Relation of Physics to Other Sciences",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Conservation of Energy",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Time and Distance",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Probability",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Mechanics",
+                  "colour": "1F6FB2",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "The Theory of Gravitation",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Motion",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Newton's Laws of Dynamics",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Conservation of Momentum",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Vectors",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Characteristics of Force",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Work and Potential Energy (A)",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Work and Potential Energy (conclusion)",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Relativity",
+                  "colour": "7B3FA0",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "The Special Theory of Relativity",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Relativistic Energy and Momentum",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Space-Time",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "Rotation",
+                  "colour": "2F855A",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Rotation in Two Dimensions",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-19",
+                      "number": 19,
+                      "title": "Center of Mass; Moment of Inertia",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-20",
+                      "number": 20,
+                      "title": "Rotation in Space",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "E",
+                  "name": "Oscillations and linear systems",
+                  "colour": "B7791F",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-21",
+                      "number": 21,
+                      "title": "The Harmonic Oscillator",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-22",
+                      "number": 22,
+                      "title": "Algebra",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-23",
+                      "number": 23,
+                      "title": "Resonance",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-24",
+                      "number": 24,
+                      "title": "Transients",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-25",
+                      "number": 25,
+                      "title": "Linear Systems and Review",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "F",
+                  "name": "Light and radiation",
+                  "colour": "C05621",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-26",
+                      "number": 26,
+                      "title": "Optics: The Principle of Least Time",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-27",
+                      "number": 27,
+                      "title": "Geometrical Optics",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-28",
+                      "number": 28,
+                      "title": "Electromagnetic Radiation",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-29",
+                      "number": 29,
+                      "title": "Interference",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-30",
+                      "number": 30,
+                      "title": "Diffraction",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-31",
+                      "number": 31,
+                      "title": "The Origin of the Refractive Index",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-32",
+                      "number": 32,
+                      "title": "Radiation Damping. Light Scattering",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-33",
+                      "number": 33,
+                      "title": "Polarization",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-34",
+                      "number": 34,
+                      "title": "Relativistic Effects in Radiation",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-35",
+                      "number": 35,
+                      "title": "Color Vision",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-36",
+                      "number": 36,
+                      "title": "Mechanisms of Seeing",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "G",
+                  "name": "Quantum behaviour",
+                  "colour": "2B6CB0",
+                  "marks": 4,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-37",
+                      "number": 37,
+                      "title": "Quantum Behavior",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-38",
+                      "number": 38,
+                      "title": "The Relation of Wave and Particle Viewpoints",
+                      "unit": "G",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "H",
+                  "name": "Heat and statistical mechanics",
+                  "colour": "9B2C2C",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-39",
+                      "number": 39,
+                      "title": "The Kinetic Theory of Gases",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-40",
+                      "number": 40,
+                      "title": "The Principles of Statistical Mechanics",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-41",
+                      "number": 41,
+                      "title": "The Brownian Movement",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-42",
+                      "number": 42,
+                      "title": "Applications of Kinetic Theory",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-43",
+                      "number": 43,
+                      "title": "Diffusion",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-44",
+                      "number": 44,
+                      "title": "The Laws of Thermodynamics",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-45",
+                      "number": 45,
+                      "title": "Illustrations of Thermodynamics",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-46",
+                      "number": 46,
+                      "title": "Ratchet and Pawl",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "I",
+                  "name": "Waves, sound and symmetry",
+                  "colour": "276749",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-47",
+                      "number": 47,
+                      "title": "Sound. The Wave Equation",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-48",
+                      "number": 48,
+                      "title": "Beats",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-49",
+                      "number": 49,
+                      "title": "Modes",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-50",
+                      "number": 50,
+                      "title": "Harmonics",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-51",
+                      "number": 51,
+                      "title": "Waves",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-52",
+                      "number": 52,
+                      "title": "Symmetry in Physical Laws",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "B8322A",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Feynman's own wording, figures and tables (read them in the free original; our notes only point to them)",
+                "Exercises from the separate Exercises book and Feynman's Tips on Physics (copyrighted; our questions are written fresh)",
+                "Lectures 37–38 return as Vol III lectures 1–2: written once, here"
+              ],
+              "links": {
+                "source": "https://www.feynmanlectures.caltech.edu/I_toc.html"
+              },
+              "papers": [],
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 52
+              },
+              "exam_mode": "built"
+            },
+            {
+              "id": "feynman-2",
+              "name": "Feynman Lectures Vol II: Electromagnetism and Matter",
+              "short": "Vol II",
+              "status": "coming-soon",
+              "path": null,
+              "units": []
+            },
+            {
+              "id": "feynman-3",
+              "name": "Feynman Lectures Vol III: Quantum Mechanics",
+              "short": "Vol III",
+              "status": "coming-soon",
+              "path": null,
+              "units": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "exams": {
@@ -6321,6 +7066,7 @@
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
+    "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json"
   }
 }
