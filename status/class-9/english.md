@@ -40,6 +40,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 ## Corrections
 - none yet
 
+## Claimed
+- prose-04 · 2026-12-08 02:12 UTC
+
 ## What's next (in this order)
 1. prose-04 Vitamin-M · poem-04 I Cannot Remember My Mother (Units 1–3 done)
 2. prose-05 The World of Limitless Possibilities · poem-05 Nine Gold Medals
