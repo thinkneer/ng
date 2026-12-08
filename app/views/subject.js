@@ -21,7 +21,7 @@ export async function subject(route) {
 
   return {
     title: sub.name, largeTitle: true, tab: 'subjects', back, backLabel: streamless(cls.id) ? cls.name : stream.name, unitColour: sub.colour, wide: true,
-    html: html`${largeTitle(sub.name, { eyebrow: `${cls.name} · ${sub.theory_marks} + ${sub.internal_marks} marks`, trailing: `<button class="chip ${store.isMine(sub.id) ? 'is-on' : 'chip--outline'}" type="button" data-mine aria-pressed="${store.isMine(sub.id)}">${icon(store.isMine(sub.id) ? 'check' : 'plusSquare')}<span>${store.isMine(sub.id) ? 'My subject' : 'Add to my subjects'}</span></button>` })}
+    html: html`${largeTitle(sub.name, { eyebrow: sub.verbatim ? `${cls.name} · book` : `${cls.name} · ${sub.theory_marks} + ${sub.internal_marks} marks`, trailing: `<button class="chip ${store.isMine(sub.id) ? 'is-on' : 'chip--outline'}" type="button" data-mine aria-pressed="${store.isMine(sub.id)}">${icon(store.isMine(sub.id) ? 'check' : 'plusSquare')}<span>${store.isMine(sub.id) ? 'My subject' : 'Add to my subjects'}</span></button>` })}
       <div class="stats mb-4">
         ${days != null && days >= 0 ? raw(`<div class="stat"><div class="stat__value tnum" style="color:#${sub.colour}">${days}</div><div class="stat__label">days to paper · ${fmtDate(sub.exam_date, { day: 'numeric', month: 'short' })}</div></div>`) : ''}
         ${raw(`<div class="stat"><div class="stat__value tnum">${totalChapters}</div><div class="stat__label">chapters</div></div>`)}
@@ -31,7 +31,7 @@ export async function subject(route) {
       ${data.allChapters(sub).some((c) => c.items?.mustknow) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'exam-eve')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('bolt')}</span><span class="continue__main"><span class="continue__title">Exam eve</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Every chapter's must-know lines, formula boxes and traps in one calm scroll</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${examOk ? raw(examCard(cls, stream, sub)) : ''}
       ${sub.units.map((u) => raw(`
-        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `Unit ${esc(u.id)} · ${esc(u.name)}`, marks: `${u.marks_group ? `Units ${esc(u.marks_group)} · ` : ''}${u.marks} marks` })}
+        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `Unit ${esc(u.id)} · ${esc(u.name)}`, marks: sub.verbatim ? '' : `${u.marks_group ? `Units ${esc(u.marks_group)} · ` : ''}${u.marks} marks` })}
         <div class="list">
           ${u.chapters.map((c) => {
             const key = `${sub.id}/${c.id}`;
@@ -49,11 +49,12 @@ export async function subject(route) {
           }).join('')}
         </div>`))}
       ${sub.not_in_syllabus?.length ? raw(`<div class="card mt-6"><div class="t-headline">Not in boards (2026–27)</div><p class="t-2 t-footnote mt-2">${sub.not_in_syllabus.map(esc).join(' · ')}</p></div>`) : ''}
-      <div class="list mt-6">
+      ${sub.verbatim ? raw(`<div class="card mt-6"><div class="t-headline">Source and licence</div><p class="t-2 t-footnote mt-2">${esc(sub.content_note || '')}</p></div>`) : ''}
+      <div class="list mt-6"${/^\d+$/.test(cls.id) ? '' : ' hidden'}>
         ${raw(`<a class="list__item has-leading" href="${esc(sub.links?.ncert || 'https://ncert.nic.in/textbook.php')}" target="_blank" rel="noopener"><span class="list__leading list__leading--soft">${icon('book')}</span><span class="list__body"><span class="list__title">NCERT textbook</span><span class="list__sub">ncert.nic.in</span></span><span class="list__trailing">${icon('external', { class: 'chev' })}</span></a>`)}
         ${raw(`<a class="list__item has-leading" href="${esc(sub.links?.sample_paper || 'https://cbseacademic.nic.in/')}" target="_blank" rel="noopener"><span class="list__leading list__leading--soft">${icon('pdf')}</span><span class="list__body"><span class="list__title">CBSE syllabus & sample paper</span><span class="list__sub">cbseacademic.nic.in</span></span><span class="list__trailing">${icon('external', { class: 'chev' })}</span></a>`)}
       </div>
-      <p class="legend">${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
+      <p class="legend"${sub.verbatim ? ' hidden' : ''}>${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
     mount(el) {
       const b = el.querySelector('[data-mine]'); if (!b) return;
       const liveIds = stream.subjects.filter((x) => x.status === 'live' && subjectAllowed(cls.id, stream.id, x.id)).map((x) => x.id);

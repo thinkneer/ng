@@ -213,6 +213,7 @@ if (classes) {
             outSubj.exam_date = s.exam_date ?? null;
             outSubj.syllabus_year = s.syllabus_year;
             outSubj.not_in_syllabus = s.not_in_syllabus ?? [];
+            if (s.verbatim) { outSubj.verbatim = true; outSubj.content_note = s.content_note ?? ''; }
             outSubj.links = s.links ?? {};
             const chapterIds = new Set();
             const qByRef = new Map(); // "<chapter>/<question id>" → question, for fixed papers
@@ -249,7 +250,7 @@ if (classes) {
                       outCh.items[item] = true;
                       counts[item]++;
                       if (item === 'mustknow') checkMustknow(p);
-                      if (item === 'notes') { checkNotes(p); collectWords(p, { r: `#/${cls.id}${stream.id === 'general' ? '' : '/' + stream.id}/${subj.id}/${ch.id}`, t: ch.title, c: cls.id, s: subj.id }); }
+                      if (item === 'notes') { checkNotes(p, s.verbatim === true); collectWords(p, { r: `#/${cls.id}${stream.id === 'general' ? '' : '/' + stream.id}/${subj.id}/${ch.id}`, t: ch.title, c: cls.id, s: subj.id }); }
                       if (item !== 'notes' && /\[\[[^\]\n]+\]\]/.test(proseOf(readFileSync(p, 'utf8')))) err(p, 'dictionary links [[…]] go in notes.md only (flashcards and the formula sheet show them as plain text)');
                       const bl = checkBlocks(p, blockIds);
                       for (const b of bl) if (b.type === 'mnemonic' && b.spec.id && b.spec.trick && !b.errors.length) (memory[`${subj.id}/${ch.id}`] ||= []).push({ id: b.spec.id, title: b.spec.title, trick: b.spec.trick, meaning: [].concat(b.spec.meaning || []), ...(b.spec.prompt ? { prompt: b.spec.prompt } : {}) });
@@ -362,7 +363,7 @@ function checkMustknow(path) {
   const words = (text.match(/\S+/g) || []).length;
   if (words > 1400) warn(path, `mustknow is ${words} words; the cap is about one screen per heading (~1200 words)`);
 }
-function checkNotes(path) {
+function checkNotes(path, verbatim = false) {
   const text = proseOf(readFileSync(path, 'utf8'));
   checkDirectives(path, text);
   const h2 = (text.match(/^## /gm) || []).length;
@@ -370,7 +371,7 @@ function checkNotes(path) {
   if (/^## (Most-repeated board questions|Must-know lines and definitions|Quick 1-mark facts)/m.test(text)) warn(path, 'notes.md looks like a Must-know file; the Read layer should be explanatory prose (move this to mustknow.md)');
   if (/★/.test(text)) warn(path, 'notes (Read layer) contains ★ ratings; stars belong in mustknow.md / questions.json');
   const words = (text.match(/\S+/g) || []).length;
-  if (words > 3600) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
+  if (words > 3600 && !verbatim) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
 }
 
 /** Validate every ```ng-<type> block in a Markdown file; ids must be unique within the chapter. */
