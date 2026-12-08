@@ -1,6 +1,6 @@
 # CLAUDE.md — standing rules for every chat connected to thinkneer/ng
 
-This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus an HVAC class after Class 12 (§1b), served by GitHub Pages at https://thinkneer.github.io/ng.
+This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus two classes after Class 12: HVAC (§1b) and Feynman Lectures (§1c), served by GitHub Pages at https://thinkneer.github.io/ng.
 Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file and the relevant `/status/<class>/<subject>.md` before doing anything.
 
 ## 1. Scope
@@ -17,6 +17,12 @@ Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file an
 - Sources are copyrighted engineering books in the admin's Google Drive (HVAC folder). **Top priority (admin, 7 Dec 2026): Sapali's *Refrigeration and Air Conditioning* is the spine (every section covered, at its depth; chapter PDFs in Drive → HVAC → *Sapali chapters (for ng)*) and ASHRAE Fundamentals is the practice checklist**; Arora and Çengel only fill gaps. Use the books for topics, order and depth; every line, example and drawing is our own. **Never put text, tables or figures from the ASHRAE Handbook into notes** (ASHRAE's policy forbids using its content with AI tools); its chapter titles are a checklist only.
 - **Second HVAC book (admin decision, 8 Dec 2026): `rac-iitkgp`, the NPTEL web course *Refrigeration and Air Conditioning*, IIT Kharagpur (Prof. M. Ramgopal, Prof. R.C. Arora), reproduced as it is** under its CC BY-SA licence (`"verbatim": true`): lesson text, questions, figures and display equations as cropped PNGs, and tables; attribution footer on every lesson; no Must know / questions.json. This is the one exception to "our own words and drawings". Rules and the converter (`scripts/nptel/`) in `status/class-hvac/rac-iitkgp.md`.
 - App support: `streamless()` and `className()` in `app/data.js`, the router, schemas and `supabase/migrations/008_hvac_class.sql` accept `hvac`.
+
+### 1c. The Feynman Lectures class (admin decision, 8 Dec 2026)
+- A second class **after Class 12**: id `feynman`, name "Feynman Lectures", stream `general`, route `#/feynman/<subject>`, folder `content/class-feynman/general/`. Subjects are the three volumes: `feynman-1` (Vol I, live), `feynman-2`, `feynman-3` (coming soon). One chapter per lecture (`ch-01` = Lecture 1). Not CBSE; self-test pattern `data/patterns/class-feynman/feynman-1.json`. Roadmap, rules and progress: `status/class-feynman/feynman-1.md`.
+- **Copyright:** the lectures are © Caltech, free to read online but not openly licensed. These are **our own notes** following each lecture's sections and ideas (not `verbatim`): no text, figures, tables or worked examples copied; at most one attributed phrase of ≤ 8 words per chapter. Every `notes.md` opens with a **Read the lecture** link to `https://www.feynmanlectures.caltech.edu/I_NN.html` (II_, III_ for the other volumes). Questions are written fresh (never from the *Exercises* book or *Tips on Physics*), labelled `Lecture-style` or `Estimate-style`.
+- Same three layers, blocks, cards, checklist (§4d) and answer-script style (§5); each chapter adds an order-of-magnitude estimate on paper and ends with an `ng-explain` *Explain it to a friend*.
+- App support: `AFTER_12`, `afterTwelve()`, `streamless()` and `className()` in `app/data.js`, the router, schemas and `supabase/migrations/009_feynman_class.sql` accept `feynman`. A new class after Class 12 goes in the same places.
 
 ### 1a. Pen and paper (admin decision, 15 Nov 2026: the core of the product)
 The phone is for reading, recall, checking and planning; **paper is where students produce**. Every chapter, feature and plan is judged by how well it gets students writing.

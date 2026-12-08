@@ -17,7 +17,7 @@ function parseCode(text) {
   if (extra.length) throw new Error('This code has unexpected fields, so it was not accepted.');
   if (!NICK_RE.test(r.nickname || '')) throw new Error('The nickname in this code is not valid.');
   if (!/^[A-Za-z0-9+/=]{16,}$/.test(r.salt || '') || !/^[A-Za-z0-9+/=]{32,}$/.test(r.hash || '')) throw new Error('The code is incomplete. Ask them to create it again.');
-  if (!['9', '10', '11', '12', 'hvac'].includes(String(r.class))) throw new Error('Unknown class in this code.');
+  if (!['9', '10', '11', '12', 'hvac', 'feynman'].includes(String(r.class))) throw new Error('Unknown class in this code.');
   return r;
 }
 

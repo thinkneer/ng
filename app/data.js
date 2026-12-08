@@ -75,9 +75,12 @@ export const data = {
   },
 };
 
-export function streamless(classId) { return classId === '9' || classId === '10' || classId === 'hvac'; }
-// "Class 12" for school classes; the HVAC class (after Class 12, admin decision 7 Dec 2026) is just "HVAC".
-const CLASS_NAMES = { hvac: 'HVAC' };
+// Classes after Class 12 (admin decisions: HVAC 7 Dec 2026, Feynman Lectures 8 Dec 2026) have no streams and no CBSE syllabus.
+export const AFTER_12 = ['hvac', 'feynman'];
+export function afterTwelve(classId) { return AFTER_12.includes(String(classId)); }
+export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
+// "Class 12" for school classes; a class after Class 12 is just its name.
+const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures' };
 export function className(classId) { return CLASS_NAMES[classId] || `Class ${classId}`; }
 export function routeFor(classId, streamId, subjectId, chapterId, tab) {
   const parts = ['#', classId];

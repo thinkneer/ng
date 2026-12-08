@@ -7,7 +7,7 @@
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
-    "class": { "type": "string", "enum": ["9", "10", "11", "12", "hvac"] },
+    "class": { "type": "string", "enum": ["9", "10", "11", "12", "hvac", "feynman"] },
     "subject": { "type": "string" },
     "syllabus_year": { "type": "string" },
     "source": { "type": "string" },

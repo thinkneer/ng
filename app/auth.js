@@ -63,7 +63,7 @@ export async function signIn(nick, pass) {
   const s = { nickname: u.nickname, hash: u.hash, role: u.role, class: u.class, stream: u.stream, subjects: u.subjects, at: new Date().toISOString() };
   store.set('session', s);
   // First sign-in on this device: use the class and subjects from the approval.
-  if (!store.settings.class && u.class) store.setSettings({ class: u.class, stream: u.stream || (u.class === '9' || u.class === '10' || u.class === 'hvac' ? 'general' : 'science'), subjects: u.subjects || [] });
+  if (!store.settings.class && u.class) store.setSettings({ class: u.class, stream: u.stream || (/^(9|10|hvac|feynman)$/.test(String(u.class)) ? 'general' : 'science'), subjects: u.subjects || [] });
   return s;
 }
 
@@ -98,7 +98,7 @@ const PROFILE_COLS = '*'; // own row only (RLS); '*' so newer columns (must_chan
 export const USER_DOMAIN = 'users.ng.local';
 export const signInEmail = (v) => { const t = String(v || '').trim().toLowerCase(); return t.includes('@') ? t : `${t}@${USER_DOMAIN}`; };
 
-const streamOf = (cls, stream) => stream || (cls === '9' || cls === '10' ? 'general' : 'science');
+const streamOf = (cls, stream) => stream || (/^(9|10|hvac|feynman)$/.test(String(cls)) ? 'general' : 'science');
 function mirror(p) {
   const s = { nickname: p.nickname, role: p.role, status: p.status, class: p.class, stream: p.stream, subjects: p.subjects || [], uid: p.id, db: true, must_change: !!p.must_change_password, at: new Date().toISOString() };
   store.set('session', s);

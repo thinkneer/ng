@@ -3,6 +3,12 @@ import { data, routeFor, streamless } from '../data.js';
 import { store } from '../store.js';
 import { access, classLocked, subjectAllowed } from '../access.js';
 
+// Footnote under the subject shelf of each class after Class 12.
+const AFTER_12_NOTES = {
+  hvac: 'Books for HVAC engineers and students. Each book names its sources on its subject page.',
+  feynman: 'Our own study notes on The Feynman Lectures on Physics, lecture by lecture. Every chapter links to the free original on Caltech\'s site.',
+};
+
 const streamName = (id) => ({ general: 'All subjects', science: 'Science', commerce: 'Commerce', humanities: 'Humanities' }[id] || id);
 
 /** #/classes — pick a class. */
@@ -69,7 +75,7 @@ export async function subjectsOf(route) {
         })}
       </div>
       ${hidden ? raw(`<p class="t-footnote t-2 mt-4">${hidden} more subject${hidden > 1 ? 's are' : ' is'} not open for you yet. Your admin decides which subjects you see.</p>`) : ''}
-      ${/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Books for HVAC engineers and students. Each book names its sources on its subject page.</p>`)}${!/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Syllabus: rationalised CBSE ${esc(stream.subjects.find((s) => s.syllabus_year)?.syllabus_year || '')}. Links to NCERT and CBSE are on each subject page.</p>`)}`,
+      ${/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">${esc(AFTER_12_NOTES[cls.id] || 'Books after Class 12. Each book names its sources on its subject page.')}</p>`)}${!/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Syllabus: rationalised CBSE ${esc(stream.subjects.find((s) => s.syllabus_year)?.syllabus_year || '')}. Links to NCERT and CBSE are on each subject page.</p>`)}`,
     mount(el) {
       const liveIds = shown.filter((x) => x.status === 'live').map((x) => x.id);
       el.addEventListener('click', (e) => {

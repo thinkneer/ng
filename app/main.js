@@ -1,6 +1,6 @@
 import { createRouter } from './router.js';
 import { store } from './store.js';
-import { data, className } from './data.js';
+import { data, className, streamless } from './data.js';
 import { initTheme } from './theme.js';
 import { initPWA } from './pwa.js';
 import { $, $$, html, raw, icon, esc, openSheet, emptyState } from './ui.js';
@@ -80,7 +80,7 @@ setInterval(async () => {
   try { (await import('./timetable.js')).logMinute(r.subjectId); } catch { /* ignore */ }
 }, 60000);
 
-function routeOf(cls, stream, subject) { return `#/${cls}${cls === '9' || cls === '10' ? '' : '/' + stream}/${subject}`; }
+function routeOf(cls, stream, subject) { return `#/${cls}${streamless(cls) ? '' : '/' + stream}/${subject}`; }
 
 let titleObserver = null;
 let currentCleanup = null;
