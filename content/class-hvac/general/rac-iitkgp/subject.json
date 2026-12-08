@@ -1,0 +1,160 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "rac-iitkgp",
+  "name": "Refrigeration and Air Conditioning (IIT Kharagpur)",
+  "class": "hvac",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 1,
+  "internal_marks": 0,
+  "duration_minutes": 180,
+  "colour": "8C2D19",
+  "units": [
+    {
+      "id": "A",
+      "name": "Introduction",
+      "colour": "4A5568",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "History of Refrigeration"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "History of Refrigeration – Development of Refrigerants and Compressors"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Applications of Refrigeration & Air Conditioning"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Review of fundamentals",
+      "colour": "1F6FB2",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Review of Fundamental Principles – Thermodynamics: Part I"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Review of Fundamental Principles – Thermodynamics: Part II"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Review of Fundamentals: Fluid Flow"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Review of Fundamentals: Heat and Mass Transfer"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Refrigeration cycles and systems",
+      "colour": "0E7C66",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Methods of Producing Low Temperatures"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Air Cycle Refrigeration Systems"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Vapour Compression Refrigeration Systems"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Vapour Compression Refrigeration Systems: Performance Aspects and Cycle Modifications"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Multi-Stage Vapour Compression Refrigeration Systems"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Multi-Evaporator and Cascade Systems"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Vapour absorption systems",
+      "colour": "7B4FB0",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Vapour Absorption Refrigeration Systems"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Vapour Absorption Refrigeration Systems Based on Water–Lithium Bromide Pair"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Vapour Absorption Refrigeration Systems Based on Ammonia–Water Pair"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Vapour Absorption Refrigeration Systems Based on Ammonia–Water Pair (continued)"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Refrigeration system components",
+      "colour": "B5541C",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Refrigeration System Components: Compressors"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Performance of Reciprocating Compressors"
+        },
+        {
+          "id": "ch-20",
+          "number": 20,
+          "title": "Rotary, Positive Displacement Type Compressors"
+        }
+      ]
+    }
+  ],
+  "internal_note": "A book to read, not an exam subject: each lesson keeps its own in-text questions (Check yourself) and the questions with answers at its end.",
+  "content_note": "The NPTEL web course Refrigeration and Air Conditioning, IIT Kharagpur (course coordinators Prof. M. Ramgopal and Prof. R.C. Arora; Version 1 ME), reproduced lesson by lesson as published. NPTEL content is licensed under Creative Commons Attribution-ShareAlike (CC BY-SA); copyright is held jointly by the Ministry of Education, Government of India and the IITs/IISc. Changes made for this app: text reflowed for phones, figures cropped from the lesson pages, tables retyped, headings and question boxes formatted; nothing added to or cut from the lessons' content. This adaptation is shared under the same licence, free and non-commercial.",
+  "links": {
+    "NPTEL course page: Refrigeration and Air Conditioning (Web), IIT Kharagpur": "https://archive.nptel.ac.in/courses/112/105/112105129"
+  },
+  "verbatim": true
+}
