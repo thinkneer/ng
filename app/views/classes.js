@@ -27,6 +27,7 @@ export async function classes() {
           ${c.status === 'live' ? `<span class="badge badge--live">Live</span>` : `<span class="badge badge--soon">Coming soon</span>`}${c.board_year ? ` <span class="badge">Board year</span>` : ''}</span>
         </a>`))}
       </div>
+      <a class="lb-tile pressable" href="#/library"><span class="lb-tile__books" aria-hidden="true"><span style="--c:#8A3B6B"></span><span style="--c:#2E6B4F"></span><span style="--c:#B5651D"></span><span style="--c:#2C5F8A"></span><span style="--c:#C0392B"></span></span><span><span class="lb-tile__t">Library</span><br><span class="lb-tile__s">English and हिन्दी books, poets and writers, Class 9 to beyond school</span></span></a>
       <p class="t-footnote t-3 mt-6">Classes and subjects open as their material is ready; the ones marked Live have content now.</p>`,
   };
 }

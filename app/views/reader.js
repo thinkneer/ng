@@ -12,13 +12,16 @@ const DEFAULTS = { size: 18, font: 'serif', paper: 'auto', mode: 'scroll' };
 const prefs = () => ({ ...DEFAULTS, ...store.get('reader', {}) });
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export async function reader({ cls, stream, sub, unit, ch, text = false }) {
-  const all = data.allChapters(sub);
+// lib (Library books, #/library/read/<id>): { key, title, ft, load, artBase, back, colour } in place of a chapter.
+export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null }) {
+  if (lib) { text = true; unit = { colour: lib.colour, id: '', name: '' }; ch = { id: lib.key, title: lib.title, number: '' }; }
+  const all = lib ? [] : data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
-  const base = routeFor(cls.id, stream.id, sub.id, ch.id);
-  const posKey = `reader.pos.${sub.id}/${ch.id}${text ? '/text' : ''}`;
-  const ft = text ? (ch.full_text || {}) : null;
+  const base = lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id);
+  const K = lib ? `library/${lib.key}` : `${sub.id}/${ch.id}`;
+  const posKey = `reader.pos.${K}${text ? '/text' : ''}`;
+  const ft = lib ? lib.ft : text ? (ch.full_text || {}) : null;
   const p = prefs();
 
   return {
@@ -36,7 +39,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false }) {
         <article class="rd__book" id="rd-book">
           ${text ? raw(fullTextHead(ft, ch)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
-          ${text ? raw(fullTextFoot(ft, routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'))) : ''}
+          ${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
           <nav class="rd__nav" aria-label="Chapters"${text ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
             ${next ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, next.id, 'read')}"><span class="truncate">Ch ${next.number} · ${esc(next.title)}</span>${icon('chevronRight')}</a>`) : ''}
@@ -59,7 +62,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false }) {
       applyPaper(rd, prefs().paper);
 
       // ----- content -----
-      const [notes, formulas] = text ? [await data.fulltext(sub, ch.id).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
+      const [notes, formulas] = text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
       if (!notes && !formulas) {
         content.innerHTML = String(emptyState({ icon: 'book', title: 'Nothing to read yet', text: 'Notes for this chapter are on their way.', action: `<a class="btn btn--secondary" href="${base}">Back to chapter</a>` }));
       } else {
@@ -72,10 +75,10 @@ export async function reader({ cls, stream, sub, unit, ch, text = false }) {
         };
         content.replaceChildren();
         if (notes) {
-          const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: `${sub.id}/${ch.id}`, base } });
+          const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: K, base } });
           // pictures in fulltext.md are written art/<file>; they live in the chapter folder
-          if (text) n.querySelectorAll('img').forEach((img) => { const src = img.getAttribute('src') || ''; if (/^art\/[\w.-]+$/.test(src)) { img.src = `${sub.path}/${ch.id}/${src}`; img.loading = 'lazy'; img.decoding = 'async'; } else img.remove(); });
-          content.appendChild(n); attach(n, `${sub.id}/${ch.id}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
+          if (text) n.querySelectorAll('img').forEach((img) => { const src = img.getAttribute('src') || ''; if (/^art\/[\w.-]+$/.test(src)) { img.src = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/${src}`; img.loading = 'lazy'; img.decoding = 'async'; } else img.remove(); });
+          content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
           const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = 'Formula sheet';
@@ -232,9 +235,9 @@ function fullTextHead(ft, ch) {
   const by = [ft.author, ft.translator ? `translated by ${ft.translator}` : '', ft.published].filter(Boolean).map(esc).join(' · ');
   return `<div class="rd__unit">Full text</div><h1 class="rd__h1">${esc(ft.title || ch.title)}</h1>${by ? `<p class="rd__by">${by}</p>` : ''}${ft.relation ? `<p class="rd__rel">${esc(ft.relation)}</p>` : ''}`;
 }
-function fullTextFoot(ft, notesHref) {
+function fullTextFoot(ft, notesHref, backLabel = 'Back to the notes') {
   const src = ft.source_url && /^https:\/\//.test(ft.source_url) ? `<a href="${esc(ft.source_url)}" target="_blank" rel="noopener">${esc(ft.source || 'source')}</a>` : esc(ft.source || '');
-  return `<footer class="rd__source"><p><strong>Source:</strong> ${src}.</p><p><strong>Why it is free to read:</strong> ${esc(ft.reason || '')}</p><p><a class="btn btn--plain btn--sm" href="${notesHref}">Back to the notes</a></p></footer>`;
+  return `<footer class="rd__source"><p><strong>Source:</strong> ${src}.</p><p><strong>Why it is free to read:</strong> ${esc(ft.reason || '')}</p><p><a class="btn btn--plain btn--sm" href="${notesHref}">${backLabel}</a></p></footer>`;
 }
 
 /* ---------- Aa sheet: size · font · paper · layout ---------- */

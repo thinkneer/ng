@@ -94,6 +94,40 @@ function validate(schemaName, path, data) {
   }
 }
 
+// ---------- data/library.json (Library: English and Hindi shelves, writers, works; CLAUDE.md §4g) ----------
+// Chapter links are checked after the content walk (libraryChapterRoutes), when every chapter route is known.
+const libraryChecks = [];
+{
+  const path = join(ROOT, 'data', 'library.json');
+  if (existsSync(path)) {
+    const d = readJSON(path);
+    if (validate('library', path, d)) {
+      const shelfIds = new Set(d.shelves.map((s) => s.id));
+      const authors = new Map();
+      for (const a of d.authors) {
+        if (authors.has(a.id)) err(path, `duplicate author id ${a.id}`); authors.set(a.id, a);
+        const words = (a.bio.match(/\S+/g) || []).length;
+        if (words < 40 || words > 170) warn(path, `author ${a.id}: bio is ${words} words (aim for 60–150)`);
+        if (a.portrait && !existsSync(join(ROOT, a.portrait.file))) err(path, `author ${a.id}: portrait ${a.portrait.file} not found`);
+      }
+      const ids = new Set();
+      for (const w of d.works) {
+        if (ids.has(w.id)) err(path, `duplicate work id ${w.id}`); ids.add(w.id);
+        if (!w.by && !w.by_name) err(path, `work ${w.id}: needs "by" (author id) or "by_name"`);
+        if (w.by && !authors.has(w.by)) err(path, `work ${w.id}: no author "${w.by}"`);
+        for (const s of w.shelves) if (!shelfIds.has(s)) err(path, `work ${w.id}: no shelf "${s}"`);
+        const ft = join(ROOT, 'content', 'library', w.id, 'fulltext.md');
+        if (existsSync(ft)) {
+          if (!w.full_text) err(path, `work ${w.id}: content/library/${w.id}/fulltext.md needs "full_text" (title, author, source, source_url, licence, reason)`);
+          else { validate('chapter', path, { id: 'x', number: 1, title: 'x', unit: 'x', full_text: w.full_text }); checkFullText(ft, join(ROOT, 'content', 'library', w.id), w.full_text); }
+          if (!w.text) err(path, `work ${w.id}: has a full text, so set "text": true`);
+        } else if (w.text && !w.chapter) err(path, `work ${w.id}: "text": true but content/library/${w.id}/fulltext.md is missing`);
+        if (w.chapter) libraryChecks.push({ path, w });
+      }
+    }
+  }
+}
+
 // ---------- data/classes.json ----------
 const classesPath = join(ROOT, 'data', 'classes.json');
 const classes = readJSON(classesPath);
@@ -499,6 +533,17 @@ const dictIndex = [...dictionary.values()].sort((a, b) => a.word.localeCompare(b
   sub: [...new Set(e.senses.map((x) => x.subject).filter(Boolean))], cls: [...new Set(e.senses.flatMap((x) => x.classes || []))],
   ...(dictSeen.get(e.id) ? { seen: dictSeen.get(e.id) } : {}),
 }));
+
+// ---------- library: chapter links point at real chapters; "text" matches the chapter's full text ----------
+{
+  const routes = new Map();
+  for (const c of index.classes) for (const st of c.streams) for (const sb of st.subjects) for (const u of sb.units || []) for (const ch of u.chapters) routes.set(`#/${c.id}${st.id === 'general' ? '' : '/' + st.id}/${sb.id}/${ch.id}`, ch);
+  for (const { path, w } of libraryChecks) {
+    const ch = routes.get(w.chapter);
+    if (!ch) { err(path, `work ${w.id}: chapter ${w.chapter} does not exist`); continue; }
+    if (!!ch.items?.fulltext !== !!w.text && !existsSync(join(ROOT, 'content', 'library', w.id, 'fulltext.md'))) err(path, `work ${w.id}: "text" must be ${!!ch.items?.fulltext} (its chapter ${ch.items?.fulltext ? 'has' : 'has no'} full text)`);
+  }
+}
 
 // ---------- report & write ----------
 for (const w of warnings) console.warn(`warn  ${w}`);

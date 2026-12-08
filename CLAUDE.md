@@ -55,6 +55,8 @@ content/<class>/<stream>/<subject>/<chapter-id>/
     questions.json   question bank (schemas/questions.schema.json)
     cards.json       swipe deck: 8–15 picture cards (schemas/cards.schema.json, see §4c)
     fulltext.md      optional: the whole original work, public domain only (see §4f), pictures in art/
+content/library/<work-id>/fulltext.md   full texts of free Library works that are not chapters (§4g)
+data/library.json              the Library: shelves, writers, works (§4g)
 content/<class>/<stream>/<subject>/papers/<id>.json    fixed full papers (exam mode)
 data/classes.json              classes, streams, subjects, live / coming-soon
 data/exams/<class>-<year>.json board dates (recheck cbse.gov.in; update date_checked)
@@ -271,6 +273,12 @@ A chapter whose text is **free to copy** gets the whole original work: `fulltext
 - `fulltext.md` is plain Markdown: `##` for books / parts / chapters, verse inside `<div class="verse">` (blank line after the opening tag and before `</div>`) with a `\` at the end of each line inside a stanza, no `ng-` blocks, no `[[…]]`, no links (the source link is printed from `source_url`).
 - **Pictures:** public-domain paintings, portraits and historical photos tied to the text (Wikimedia Commons; check the file page says public domain in the US and the source country). Saved in the chapter's `art/` folder, about 1000 px wide, ≤ 400 KB; shown with `<figure class="art"><img src="art/<name>.jpg" alt="…"><figcaption>Title, creator, date. Public domain, via Wikimedia Commons.</figcaption></figure>` and listed in `full_text.images` (file, title, creator, date, licence, source_url). build-index checks all of this.
 - Texts still in copyright keep notes only. The audit of every chapter, with sources and reasons, is in `status/full-texts.md`.
+
+### 4g. The Library (admin decision, 8 Dec 2026: English and Hindi)
+`#/library` (tile on Choose your class, More, side panel): shelves per language (`en-9` … `en-12`, `en-beyond`, same for `hi-`), decorated book covers, a page per writer and per work, and the full-screen reader for free works (`#/library/read/<id>`). Data: `data/library.json` (`schemas/library.schema.json`): `authors` (`id`, `name`, `native`, `lang`, `born`, `died` (null = living), `line`, `bio` in our own words, 60–150 words, written in the work's language, `colour`, optional `portrait` from `library/art/`) and `works` (`id`, `title`, `lang`, `kind`, `year`, `shelves`, `by` or `by_name` + `died`, optional `translator`/`t_year`/`t_died`, `rights` (`unknown` | `translation`), `chapter` (the route of our notes), `note`, `text`, `full_text`).
+- Not limited to NCERT: classics worth reading belong on *Beyond school*. A syllabus work links to its chapter (`chapter`), and its full text lives in that chapter (§4f); any other free work keeps its text in `content/library/<id>/fulltext.md` (+ `art/`) with `full_text` on the work.
+- Copyright is worked out in the app from the years (§4f rule: India died + 60, US published + 95), so a work frees itself on 1 January. Protected works show the writer's page, our note and the years, **never the text, even with credit**; works without notes on the site are listed without a link.
+- Writers are added one a day by the scheduled Library run (English Mon · Tue · Thu · Sat, Hindi Wed · Fri · Sun); its queue and progress are in `status/library.md`.
 
 ## 5. questions.json (see schemas/questions.schema.json)
 `type`: mcq | ar | case | vsa2 | sa3 | la5. A–R uses the standard four options; Maths option D is "A is false but R is true". Case questions have `parts[]`, each with its own marks. Written answers need `model_answer` + `scheme[]` whose marks add up to `marks`. Every written and case question has a `hint` (one nudge, not the answer).
