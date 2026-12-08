@@ -114,6 +114,28 @@
    "tip": "British/Indian spelling 'savour'; American 'savor'."
   },
   {
+   "id": "second-law-efficiency",
+   "word": "second-law efficiency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-und LAW ih-FISH-un-see",
+   "short": "actual COP divided by the Carnot COP",
+   "senses": [
+    {
+     "meaning": "How close a real machine comes to the reversible ideal: actual COP divided by Carnot COP between the same temperatures, or minimum work divided by actual work.",
+     "example": "A chiller with COP 5.4 where Carnot allows 7.95 has a second-law efficiency of 0.68.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "coefficient-of-performance",
+    "lost-work"
+   ]
+  },
+  {
    "id": "sensible-heat",
    "word": "sensible heat",
    "kind": "term",
@@ -339,6 +361,27 @@
    "related": [
     "subcooling",
     "superheated-vapour"
+   ]
+  },
+  {
+   "id": "superheat-horn",
+   "word": "superheat horn",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOO-per-heet HORN",
+   "short": "extra cycle area above the condensing temperature from dry compression",
+   "senses": [
+    {
+     "meaning": "The small region of a vapour cycle on the T–s chart that lies above the condensing temperature, because dry compression ends in superheated vapour. It is extra work compared with the Carnot cycle.",
+     "example": "Compressing dry vapour adds a superheat horn to the top right of the cycle.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "wet-compression"
    ]
   },
   {

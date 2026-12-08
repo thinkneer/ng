@@ -3,6 +3,28 @@
  "letter": "c",
  "entries": [
   {
+   "id": "carnot-principle",
+   "word": "Carnot principle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kar-NOH PRIN-suh-pul",
+   "short": "reversible machines are the best, and all share one COP",
+   "senses": [
+    {
+     "meaning": "Two results of the second law: no machine between two reservoirs beats a reversible one, and all reversible machines between the same reservoirs perform equally, whatever the working fluid.",
+     "example": "By the Carnot principle, changing the refrigerant cannot lift the COP above the Carnot value.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "reversed-carnot-cycle",
+    "thermodynamic-temperature-scale"
+   ]
+  },
+  {
    "id": "catalogue",
    "word": "catalogue",
    "kind": "literary",
@@ -59,6 +81,73 @@
    "related": [
     "latent-heat",
     "saturation-temperature"
+   ]
+  },
+  {
+   "id": "clausius-inequality",
+   "word": "Clausius inequality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLOW-zee-us in-ih-KWOL-ih-tee",
+   "short": "round any cycle, the sum of δQ/T is never positive",
+   "senses": [
+    {
+     "meaning": "The result that the cyclic integral of δQ/T is zero for a reversible cycle and negative for an irreversible one. It leads to the definition of entropy.",
+     "example": "The Clausius inequality shows why every real refrigerator rejects more heat than a reversible one would.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "entropy"
+   ]
+  },
+  {
+   "id": "clausius-statement",
+   "word": "Clausius statement",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLOW-zee-us STATE-ment",
+   "short": "heat cannot flow from cold to hot by itself",
+   "senses": [
+    {
+     "meaning": "The form of the second law about refrigerators: no device working in a cycle can have, as its only effect, the transfer of heat from a colder body to a hotter one. Work or another input must be supplied.",
+     "example": "A fridge with its compressor unplugged cannot cool, as the Clausius statement predicts.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "kelvin-planck-statement",
+    "coefficient-of-performance"
+   ]
+  },
+  {
+   "id": "coefficient-of-performance",
+   "word": "coefficient of performance (COP)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-ih-FISH-unt uv per-FOR-muns",
+   "short": "useful heat divided by work input; often above 1",
+   "senses": [
+    {
+     "meaning": "For a refrigerator, heat removed from the cold space divided by work input; for a heat pump, heat delivered divided by work input. It is not an efficiency and is usually above 1.",
+     "example": "A split unit giving 5.3 kW of cooling for 1.65 kW of input has a COP of 3.2.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "tip": "COP of a heat pump = COP of the same machine as a refrigerator + 1.",
+   "related": [
+    "heat-pump",
+    "energy-efficiency-ratio",
+    "second-law-efficiency"
    ]
   },
   {

@@ -5323,11 +5323,40 @@
                       "number": 3,
                       "title": "The second law: refrigerators, heat pumps and COP",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Foundations, 12 marks in the self-test (estimate)",
+                      "summary": "Limits of the first law · reservoirs · heat engine and Kelvin–Planck · refrigerator, heat pump, COP, EER, kW/TR, Clausius · reversibility · Carnot principle and COP · real temperatures, second-law efficiency · reversed Carnot to vapour cycle · entropy, entropy generation, lost work",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 4,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 3,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "numerical": 7,
+                        "figure": 2,
+                        "draw": 1,
+                        "mnemonic": 3,
+                        "fill": 1,
+                        "derive": 3,
+                        "graph": 1,
+                        "steps": 1
+                      },
+                      "words": 4511,
+                      "read_minutes": 17,
+                      "cards": 13,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-04",
@@ -5752,10 +5781,10 @@
               "links": {},
               "papers": [],
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 35
               },
               "exam_mode": "built"

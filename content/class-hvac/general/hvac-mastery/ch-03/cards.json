@@ -1,0 +1,144 @@
+[
+ {
+  "id": "three-devices",
+  "kind": "figure",
+  "title": "Engine vs refrigerator",
+  "svg": "ref: notes#ch03-three-devices",
+  "back": "Engine: $Q_H$ in, W out, $Q_L$ to the sink. Refrigerator or heat pump: $Q_L$ in from the cold side, W in, $Q_H = Q_L + W$ out.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "carnot-pv-ts",
+  "kind": "figure",
+  "title": "Reversed Carnot on p–v and T–s",
+  "svg": "ref: notes#ch03-carnot-pv-ts",
+  "back": "1–2 isentropic compression, 2–3 isothermal rejection at $T_H$, 3–4 isentropic expansion, 4–1 isothermal absorption at $T_L$. On T–s: a rectangle.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "carnot-to-vcr",
+  "kind": "process",
+  "title": "From Carnot to the real cycle",
+  "svg": "ref: notes#ch03-carnot-to-vcr",
+  "back": "Carnot in the dome → dry compression (superheat horn) → throttle valve instead of expander → the vapour compression cycle of Ch 8.",
+  "stars": 2,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "cop-r-hp",
+  "kind": "formula",
+  "title": "COP of refrigerator and heat pump",
+  "tex": "\\begin{gathered}\\text{COP}_R=\\dfrac{Q_L}{W}\\\\ \\text{COP}_{HP}=\\dfrac{Q_H}{W}\\end{gathered}",
+  "legend": [
+   "Q_L = heat from cold side",
+   "Q_H = heat to warm side",
+   "W = work input"
+  ],
+  "back": "$Q_H = Q_L + W$, so $\\text{COP}_{HP} = \\text{COP}_R + 1$.",
+  "stars": 3
+ },
+ {
+  "id": "carnot-cop",
+  "kind": "formula",
+  "title": "Carnot COP",
+  "tex": "\\begin{gathered}\\text{COP}_{R,C}=\\dfrac{T_L}{T_H-T_L}\\\\ \\text{COP}_{HP,C}=\\dfrac{T_H}{T_H-T_L}\\end{gathered}",
+  "legend": [
+   "T_L = cold side, K",
+   "T_H = warm side, K"
+  ],
+  "back": "Cold (or hot) over the gap, in kelvin. Depends on the temperatures only. No real machine can beat it.",
+  "stars": 3
+ },
+ {
+  "id": "thermal-efficiency",
+  "kind": "formula",
+  "title": "Thermal efficiency",
+  "tex": "\\eta=\\dfrac{W}{Q_H}=1-\\dfrac{Q_L}{Q_H}",
+  "legend": [
+   "Q_H = heat from source",
+   "Q_L = heat to sink"
+  ],
+  "back": "Always below 1: every engine needs a sink (Kelvin–Planck). Carnot limit $1 - T_L/T_H$.",
+  "stars": 2
+ },
+ {
+  "id": "trade-ratings",
+  "kind": "formula",
+  "title": "EER and kW/TR",
+  "tex": "\\begin{gathered}\\text{EER}=3.412\\,\\text{COP}\\\\ \\text{kW/TR}=\\dfrac{3.517}{\\text{COP}}\\end{gathered}",
+  "legend": [
+   "EER = BTU/h per W",
+   "kW/TR = input per ton"
+  ],
+  "back": "Split AC: COP about 3, EER about 10. Water-cooled chiller: COP 5–6, about 0.6 kW/TR.",
+  "stars": 2
+ },
+ {
+  "id": "second-law-efficiency",
+  "kind": "formula",
+  "title": "Second-law efficiency",
+  "tex": "\\eta_{II}=\\dfrac{\\text{COP}}{\\text{COP}_C}",
+  "legend": [
+   "COP_C = Carnot, same temps"
+  ],
+  "back": "How close a real machine gets to Carnot. Good chillers about 0.6–0.7.",
+  "stars": 2
+ },
+ {
+  "id": "entropy-ideal-gas",
+  "kind": "formula",
+  "title": "Entropy change of an ideal gas",
+  "tex": "\\begin{aligned}\\Delta s&=c_p\\ln\\tfrac{T_2}{T_1}\\\\&\\quad-R\\ln\\tfrac{p_2}{p_1}\\end{aligned}",
+  "legend": [
+   "c_p = 1.005 (air)",
+   "R = 0.287 (air)"
+  ],
+  "back": "Phase change: $\\Delta s = h_{fg}/T$. Adiabatic compression with $\\Delta s > 0$ means friction.",
+  "stars": 1
+ },
+ {
+  "id": "lost-work",
+  "kind": "formula",
+  "title": "Lost work",
+  "tex": "\\begin{gathered}W=W_\\text{min}+T_0S_\\text{gen}\\end{gathered}",
+  "legend": [
+   "T_0 = surroundings, K",
+   "S_gen = entropy generated"
+  ],
+  "back": "Each kW/K of entropy generated costs $T_0$ kW of extra power. Zero only if reversible.",
+  "stars": 1
+ },
+ {
+  "id": "kp-clausius",
+  "kind": "mnemonic",
+  "title": "Kelvin–Planck runs the Plant, Clausius keeps it Cool",
+  "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Left: engine with a chimney labelled Kelvin–Planck. Right: snowflake labelled Clausius\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<rect x=\"30\" y=\"60\" width=\"90\" height=\"60\" rx=\"4\" class=\"u\" stroke-width=\"2\"/><path d=\"M95,60 V30 H110 V60\" class=\"u\" stroke-width=\"2\"/><path d=\"M200,50 V110 M174,65 L226,95 M174,95 L226,65\" stroke=\"#E0B400\" stroke-width=\"2.5\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"52\" y=\"95\">plant</text><text x=\"20\" y=\"145\">Kelvin–Planck</text><text x=\"172\" y=\"145\">Clausius</text></g>\n</svg>",
+  "back": "Kelvin–Planck: no engine runs off one reservoir. Clausius: no refrigerator lifts heat from cold to hot without work.",
+  "stars": 3
+ },
+ {
+  "id": "cold-over-gap",
+  "kind": "mnemonic",
+  "title": "Cold over the gap",
+  "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Thermometer scale with a cold line, a hot line and the gap between them\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\">\n<path d=\"M60,20 V140\" stroke-width=\"2\"/><path d=\"M50,40 H200\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M50,110 H200\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M180,46 V104 M174,54 L180,44 L186,54 M174,96 L180,106 L186,96\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"210\" y=\"45\">T hot</text><text x=\"210\" y=\"115\">T cold</text><text x=\"192\" y=\"80\">gap</text></g>\n</svg>",
+  "back": "Refrigerator: $T_L$ over the gap $T_H - T_L$. Heat pump: hot over the gap. Kelvin, always.",
+  "stars": 3
+ },
+ {
+  "id": "kp-vs-clausius",
+  "kind": "compare",
+  "title": "Kelvin–Planck vs Clausius",
+  "svg": "ref: notes#ch03-three-devices",
+  "back": "K–P: engines need a sink ($\\eta < 1$). Clausius: refrigerators need work. Break one and you break the other.",
+  "stars": 2
+ }
+]

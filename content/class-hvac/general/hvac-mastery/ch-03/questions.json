@@ -1,0 +1,706 @@
+[
+ {
+  "id": "hv-3-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The Kelvin–Planck statement of the second law is mainly about which kind of device?",
+  "options": [
+   "Refrigerators",
+   "Heat engines",
+   "Heat pumps",
+   "Throttling valves"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) Heat engines.** It says no cyclic device can take heat from a single reservoir and turn all of it into work: every engine needs a sink."
+ },
+ {
+  "id": "hv-3-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Which of these would be a perpetual motion machine of the second kind (PMM-II)?",
+  "options": [
+   "A motor that gives more work than the electricity it takes",
+   "An engine that turns all the heat from one reservoir into work",
+   "A refrigerator with a COP of 4",
+   "A heat pump with a COP of 3"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Turning heat from a single reservoir fully into work breaks the Kelvin–Planck statement. Option (a) breaks the first law (PMM-I); COPs of 3 or 4 are normal."
+ },
+ {
+  "id": "hv-3-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "For the same machine working between the same conditions, $\\text{COP}_{HP} - \\text{COP}_R$ equals:",
+  "options": [
+   "0",
+   "1",
+   "$T_H/T_L$",
+   "$W/Q_L$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 1.** $Q_H = Q_L + W$; dividing by $W$ gives $\\text{COP}_{HP} = \\text{COP}_R + 1$."
+ },
+ {
+  "id": "hv-3-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A reversed Carnot refrigerator works between −13 °C and 37 °C. Its COP is about:",
+  "options": [
+   "5.2",
+   "6.2",
+   "0.35",
+   "4.2"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 5.2.** $\\text{COP} = T_L/(T_H - T_L) = 260.15/50 = 5.20$. Option (b) is the heat-pump COP; (c) uses °C on top."
+ },
+ {
+  "id": "hv-3-q05",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The COP of a reversible refrigerator between two reservoirs depends on:",
+  "options": [
+   "the refrigerant used",
+   "the compressor type",
+   "only the two reservoir temperatures",
+   "the mass flow rate"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** By the Carnot principle all reversible refrigerators between the same reservoirs have the same COP, $T_L/(T_H - T_L)$."
+ },
+ {
+  "id": "hv-3-q06",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Which of these is **not** a source of irreversibility?",
+  "options": [
+   "Friction in a compressor",
+   "Heat transfer across a 15 K temperature difference",
+   "Throttling through an expansion valve",
+   "Quasi-static heat transfer across a vanishingly small temperature difference"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Heat transfer across an infinitesimal temperature difference, done quasi-statically, is the reversible limit. The other three generate entropy."
+ },
+ {
+  "id": "hv-3-q07",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "On a T–s diagram, the area under the line of a reversible process represents:",
+  "options": [
+   "the work done",
+   "the heat transferred",
+   "the change in enthalpy",
+   "the change in pressure"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) The heat transferred,** because $\\delta Q_\\text{rev} = T\\,dS$."
+ },
+ {
+  "id": "hv-3-q08",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "Textbook-style",
+  "stem": "2 kg of water freezes to ice at 0 °C (latent heat of fusion 333.5 kJ/kg). The entropy change of the water is about:",
+  "options": [
+   "−2.44 kJ/K",
+   "+2.44 kJ/K",
+   "−0.244 kJ/K",
+   "−667 kJ/K"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) −2.44 kJ/K.** $\\Delta S = -mh_{sf}/T = -2 \\times 333.5/273.15 = -2.44$ kJ/K; heat leaves, so entropy falls."
+ },
+ {
+  "id": "hv-3-q09",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A chiller is rated at 0.6 kW/TR. Its COP is about:",
+  "options": [
+   "5.86",
+   "1.67",
+   "2.11",
+   "0.17"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 5.86.** $\\text{COP} = 3.517/0.6 = 5.86$."
+ },
+ {
+  "id": "hv-3-q10",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A room air conditioner has an EER of 12 (BTU/h per W). Its COP is about:",
+  "options": [
+   "3.52",
+   "12.0",
+   "40.9",
+   "0.28"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 3.52.** $\\text{COP} = \\text{EER}/3.412 = 12/3.412 = 3.52$."
+ },
+ {
+  "id": "hv-3-q11",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** The COP of a refrigerator can be greater than 1.<br>**Reason (R):** A refrigerator moves heat rather than converting it, so the heat it removes can exceed the work it uses.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true and R explains A: $Q_L$ is lifted, not created, so $Q_L/W$ is often 3–6."
+ },
+ {
+  "id": "hv-3-q12",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Practical refrigerators work on the reversed Carnot cycle using a vapour.<br>**Reason (R):** Inside the saturation dome, lines of constant temperature and constant pressure coincide.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: wet compression and the two-phase expander make the Carnot cycle impractical, so real systems use dry compression and a throttle valve. R is true."
+ },
+ {
+  "id": "hv-3-q13",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A water-cooled chiller usually needs less power per TR than an air-cooled one of the same capacity.<br>**Reason (R):** Cooling-tower water is near the wet-bulb temperature and carries heat well, so the condensing temperature can be lower.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true and R explains A: a lower $T_H$ shrinks the gap $T_H - T_L$ and raises the COP."
+ },
+ {
+  "id": "hv-3-q14",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 1,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** In theory the COP of a heat pump is always greater than 1.<br>**Reason (R):** The thermal efficiency of a heat engine is always less than 1.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true, but A follows from $\\text{COP}_{HP} = \\text{COP}_R + 1$ with $\\text{COP}_R > 0$, not from the engine efficiency."
+ },
+ {
+  "id": "hv-3-q15",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "State the Kelvin–Planck and the Clausius statements of the second law of thermodynamics.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Kelvin–Planck:** it is impossible for a device working in a <u>cycle</u> to receive heat from a <u>single reservoir</u> and convert <mark>all of it into work</mark>; every heat engine must reject heat to a sink.\n\n**Clausius:** it is impossible for a device working in a <u>cycle</u> to have as its <u>only effect</u> the transfer of heat from a <u>colder body to a hotter body</u>; a refrigerator needs work input.\n\n:::tip Your answer must contain\n- the words 'cycle' and 'single reservoir' (K–P)\n- 'only effect' or 'without work' and cold → hot (Clausius)\n:::\n\n**Marks are lost for:** leaving out 'in a cycle' (a single process can do these things).",
+  "scheme": [
+   {
+    "step": "Kelvin–Planck with cycle and single reservoir",
+    "marks": 1
+   },
+   {
+    "step": "Clausius with cycle, cold → hot, no other effect",
+    "marks": 1
+   }
+  ],
+  "hint": "One is about engines needing a sink, the other about refrigerators needing work."
+ },
+ {
+  "id": "hv-3-q16",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Show that for the same machine $\\text{COP}_{HP} = \\text{COP}_R + 1$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nFirst law for the cycle:\n\n$$Q_H = Q_L + W$$\n\nDivide by $W$:\n\n$$\\frac{Q_H}{W} = \\frac{Q_L}{W} + 1$$\n\n$$\\boxed{\\text{COP}_{HP} = \\text{COP}_R + 1}$$\n\n<mark>The heat pump delivers the heat it lifts plus the work put in.</mark>\n\n:::tip Your answer must contain\n- $Q_H = Q_L + W$ (first law)\n- both <u>COP definitions</u>\n:::\n\n**Marks are lost for:** writing the result without the energy balance.",
+  "scheme": [
+   {
+    "step": "Q_H = Q_L + W",
+    "marks": 1
+   },
+   {
+    "step": "Divide by W, definitions, result",
+    "marks": 1
+   }
+  ],
+  "hint": "Start from the first law for the whole cycle."
+ },
+ {
+  "id": "hv-3-q17",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A 2 TR split air conditioner draws 2.4 kW. Find its COP and EER.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** 2 TR; $W = 2.4$ kW<br>**To find:** COP, EER\n\n**Formula:** $\\text{COP} = Q_L/W$; $\\text{EER} = $ BTU/h ÷ W\n\n**Solution:** $Q_L = 2 \\times 3.517 = 7.034$ kW\n\n$$\\text{COP} = \\frac{7.034}{2.4} = 2.93$$\n\n$$\\text{EER} = \\frac{24\\,000}{2400} = 10.0$$\n\n$$\\boxed{\\text{COP} \\approx 2.93,\\ \\text{EER} = 10.0}$$\n\n:::tip Your answer must contain\n- <u>TR converted</u> to kW (or BTU/h)\n- <mark>EER = 3.412 × COP</mark> as a check\n:::\n\n**Marks are lost for:** dividing TR by kW directly.",
+  "scheme": [
+   {
+    "step": "COP ≈ 2.93",
+    "marks": 1
+   },
+   {
+    "step": "EER = 10.0",
+    "marks": 1
+   }
+  ],
+  "hint": "1 TR = 3.517 kW = 12 000 BTU/h."
+ },
+ {
+  "id": "hv-3-q18",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "An inventor claims a freezer that keeps food at −20 °C in a 30 °C kitchen with a COP of 6. Is the claim possible?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** $T_L = 253.15$ K, $T_H = 303.15$ K, claimed COP 6<br>**To find:** whether possible\n\n$$\\text{COP}_C = \\frac{253.15}{50} = 5.06$$\n\n<mark>Claimed 6 > 5.06, the Carnot limit</mark>, so $\\boxed{\\text{the claim is impossible}}$.\n\n:::tip Your answer must contain\n- temperatures in <u>kelvin</u>\n- comparison with the Carnot COP and a clear verdict\n:::\n\n**Marks are lost for:** using °C; giving no verdict.",
+  "scheme": [
+   {
+    "step": "Carnot COP = 5.06",
+    "marks": 1
+   },
+   {
+    "step": "Verdict: impossible, with comparison",
+    "marks": 1
+   }
+  ],
+  "hint": "No refrigerator can beat the Carnot COP between the same temperatures."
+ },
+ {
+  "id": "hv-3-q19",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "An engine receives 1800 kW from a source at 1000 K, produces 650 kW of work and rejects heat to surroundings at 300 K. Find its thermal efficiency, the heat rejected and the Carnot efficiency. Is the engine possible?",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $Q_H = 1800$ kW, $W = 650$ kW, $T_H = 1000$ K, $T_L = 300$ K<br>**To find:** $\\eta$, $Q_L$, $\\eta_C$\n\n**Formula:** $\\eta = W/Q_H$; $Q_L = Q_H - W$; $\\eta_C = 1 - T_L/T_H$\n\n**Solution:**\n\n$$\\eta = \\frac{650}{1800} = 0.361$$\n\n$$Q_L = 1800 - 650 = 1150\\ \\text{kW}$$\n\n$$\\eta_C = 1 - \\frac{300}{1000} = 0.70$$\n\n$$\\boxed{\\eta \\approx 36.1\\ \\%,\\ Q_L = 1150\\ \\text{kW}}$$\n\n<mark>36.1 % < 70 %, so the engine is possible.</mark>\n\n:::tip Your answer must contain\n- the actual and the <u>Carnot</u> efficiency\n- a verdict from comparing them\n:::\n\n**Marks are lost for:** forgetting to find $Q_L$; no verdict.",
+  "scheme": [
+   {
+    "step": "η = 36.1 %",
+    "marks": 1
+   },
+   {
+    "step": "Q_L = 1150 kW",
+    "marks": 1
+   },
+   {
+    "step": "η_C = 70 %, possible",
+    "marks": 1
+   }
+  ],
+  "hint": "Compare the actual efficiency with $1 - T_L/T_H$."
+ },
+ {
+  "id": "hv-3-q20",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A reversed Carnot refrigerator of 8 TR capacity works between −15 °C and 40 °C. Find the COP, the power input and the heat rejected in kW.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $Q_L = 8 \\times 3.517 = 28.14$ kW; $T_L = 258.15$ K; $T_H = 313.15$ K<br>**To find:** COP, $W$, $Q_H$\n\n**Formula:** $\\text{COP} = T_L/(T_H - T_L)$; $W = Q_L/\\text{COP}$; $Q_H = Q_L + W$\n\n**Solution:**\n\n$$\\text{COP} = \\frac{258.15}{55} = 4.69$$\n\n$$W = \\frac{28.14}{4.69} = 5.99\\ \\text{kW}$$\n\n$$Q_H = 28.14 + 5.99 = 34.13\\ \\text{kW}$$\n\n$$\\boxed{\\begin{aligned}\\text{COP} &\\approx 4.69 \\\\ W &\\approx 6.0\\ \\text{kW} \\\\ Q_H &\\approx 34.1\\ \\text{kW}\\end{aligned}}$$\n\n:::tip Your answer must contain\n- TR to kW and °C to K\n- <mark>$Q_H = Q_L + W$</mark>\n:::\n\n**Marks are lost for:** leaving the capacity in TR when finding kW of power.",
+  "scheme": [
+   {
+    "step": "COP = 4.69",
+    "marks": 1
+   },
+   {
+    "step": "W ≈ 6.0 kW",
+    "marks": 1
+   },
+   {
+    "step": "Q_H ≈ 34.1 kW",
+    "marks": 1
+   }
+  ],
+  "hint": "Convert 8 TR to kW first."
+ },
+ {
+  "id": "hv-3-q21",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A house kept at 21 °C loses 15 kW when it is 2 °C outside. Find the least power a heat pump would need, the power of a real heat pump with $\\text{COP}_{HP} = 3.0$, and the power of an electric heater doing the same job.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** $Q_H = 15$ kW; $T_H = 294.15$ K; $T_L = 275.15$ K<br>**To find:** $W_\\text{min}$, $W_\\text{real}$, $W_\\text{heater}$\n\n**Formula:** $\\text{COP}_{HP,C} = T_H/(T_H - T_L)$; $W = Q_H/\\text{COP}_{HP}$\n\n**Solution:**\n\n$$\\text{COP}_{HP,C} = \\frac{294.15}{19} = 15.48$$\n\n$$W_\\text{min} = \\frac{15}{15.48} = 0.97\\ \\text{kW}$$\n\n$$W_\\text{real} = \\frac{15}{3.0} = 5.0\\ \\text{kW}$$\n\n$$\\boxed{\\begin{aligned}W_\\text{min} &\\approx 0.97\\ \\text{kW} \\\\ W_\\text{real} &= 5.0\\ \\text{kW} \\\\ W_\\text{heater} &= 15\\ \\text{kW}\\end{aligned}}$$\n\n<mark>The heater uses three times the power of the real heat pump.</mark>\n\n:::tip Your answer must contain\n- the <u>heat-pump</u> Carnot COP (hot over the gap)\n- all three powers compared\n:::\n\n**Marks are lost for:** using the refrigerator formula $T_L/(T_H - T_L)$.",
+  "scheme": [
+   {
+    "step": "COP_HP,C = 15.48, W_min ≈ 0.97 kW",
+    "marks": 1
+   },
+   {
+    "step": "W_real = 5.0 kW",
+    "marks": 1
+   },
+   {
+    "step": "Heater 15 kW, comparison",
+    "marks": 1
+   }
+  ],
+  "hint": "For heating, the useful heat is $Q_H$: hot over the gap."
+ },
+ {
+  "id": "hv-3-q22",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A 300 TR plant evaporates at 4 °C. An air-cooled design would condense at 55 °C and a water-cooled one at 38 °C. Taking a second-law efficiency of 0.55 for both, find the compressor power of each and the saving.",
+  "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**Given:** $Q_L = 300 \\times 3.517 = 1055.1$ kW; $T_L = 277.15$ K; $\\eta_{II} = 0.55$<br>**To find:** power, air- and water-cooled\n\n**Formula:** $\\text{COP} = \\eta_{II}\\,T_L/(T_H - T_L)$; $W = Q_L/\\text{COP}$\n\n**Solution:** air-cooled, $T_H = 328.15$ K:\n\n$$\\text{COP} = 0.55 \\times \\frac{277.15}{51} = 2.99$$\n\n$$W = \\frac{1055.1}{2.99} = 353\\ \\text{kW}$$\n\nWater-cooled, $T_H = 311.15$ K:\n\n$$\\text{COP} = 0.55 \\times \\frac{277.15}{34} = 4.48$$\n\n$$W = \\frac{1055.1}{4.48} = 235\\ \\text{kW}$$\n\n$$\\boxed{\\text{saving} \\approx 118\\ \\text{kW} \\approx 33\\ \\%}$$\n\n<mark>The lower condensing temperature shrinks the gap from 51 K to 34 K.</mark>\n\n:::tip Your answer must contain\n- both Carnot COPs scaled by $\\eta_{II}$\n- power in kW and the saving\n:::\n\n**Marks are lost for:** multiplying the power by $\\eta_{II}$ instead of the COP.",
+  "scheme": [
+   {
+    "step": "Air-cooled COP 2.99, W ≈ 353 kW",
+    "marks": 1
+   },
+   {
+    "step": "Water-cooled COP 4.48, W ≈ 235 kW",
+    "marks": 1
+   },
+   {
+    "step": "Saving ≈ 118 kW (33 %)",
+    "marks": 1
+   }
+  ],
+  "hint": "Real COP = second-law efficiency × Carnot COP."
+ },
+ {
+  "id": "hv-3-q23",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "State the Carnot principle for refrigerators and prove, using the Kelvin–Planck statement, that no refrigerator working between two reservoirs can have a higher COP than a reversible one.",
+  "model_answer": "*How much to write: 15 lines with a sketch · 10 minutes*\n\n**Statement:** <u>no refrigerator</u> working between two reservoirs has a higher COP than a <u>reversible</u> one between the same reservoirs; all reversible ones have the same COP.\n\n**Proof (by contradiction):** let an irreversible refrigerator I and a reversible one R both take $Q_L$ from the cold reservoir at $T_L$. Suppose $\\text{COP}_I > \\text{COP}_R$. Then\n\n$$\\begin{aligned}W_I &< W_R \\\\ Q_{H,I} = Q_L + W_I &< Q_L + W_R = Q_{H,R}\\end{aligned}$$\n\nRun R <u>backwards as an engine</u>: it takes $Q_{H,R}$ from the hot reservoir, gives $W_R$ and rejects $Q_L$ to the cold one. Use $W_I$ of that work to drive I.\n\nThe cold reservoir gains $Q_L$ and loses $Q_L$: it is unchanged. The combined device takes $Q_{H,R} - Q_{H,I}$ from the hot reservoir alone and delivers net work $W_R - W_I$.\n\n<mark>That is a single-reservoir engine, which breaks Kelvin–Planck</mark>, so $\\boxed{\\text{COP}_I \\le \\text{COP}_R}$.\n\n:::tip Your answer must contain\n- the statement of both corollaries\n- same $Q_L$ for both machines and the reversed R driving I\n- the net effect and the Kelvin–Planck contradiction\n:::\n\n**Marks are lost for:** not showing that the cold reservoir is unchanged; reversing the irreversible machine (only a reversible one can be run backwards).",
+  "scheme": [
+   {
+    "step": "Statement of the principle",
+    "marks": 1
+   },
+   {
+    "step": "Assume COP_I > COP_R; W_I < W_R, Q_H,I < Q_H,R",
+    "marks": 1
+   },
+   {
+    "step": "Reverse R as engine driving I",
+    "marks": 1
+   },
+   {
+    "step": "Cold reservoir unchanged; net heat from hot reservoir → net work",
+    "marks": 1
+   },
+   {
+    "step": "Contradiction with Kelvin–Planck; conclusion",
+    "marks": 1
+   }
+  ],
+  "hint": "Assume the opposite and reverse the reversible machine so that it drives the other one."
+ },
+ {
+  "id": "hv-3-q24",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "(a) Sketch the reversed Carnot cycle on a T–s diagram and derive expressions for its COP as a refrigerator and as a heat pump. (b) Such a cycle removes 12 kW from a space at −10 °C and rejects heat at 35 °C. Find the COP, power and heat rejected.",
+  "model_answer": "*How much to write: 15 lines with a sketch · 10 minutes*\n\n**(a)** 1–2 isentropic compression, 2–3 isothermal rejection at $T_H$, 3–4 isentropic expansion, 4–1 isothermal absorption at $T_L$:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Reversed Carnot cycle as a rectangle on T–s\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M30,10 V130 H210\"/><rect x=\"70\" y=\"35\" width=\"100\" height=\"60\" fill=\"#E0B400\" opacity=\"0.25\" stroke=\"none\"/><path d=\"M170,95 V35 H70 V95 Z\" stroke-width=\"2\"/><path d=\"M30,35 H70 M30,95 H70\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"12\" y=\"16\">T</text><text x=\"200\" y=\"145\">s</text><text x=\"174\" y=\"106\">1</text><text x=\"174\" y=\"32\">2</text><text x=\"58\" y=\"32\">3</text><text x=\"58\" y=\"106\">4</text><text x=\"6\" y=\"39\">T<tspan font-size=\"8\" dy=\"3\">H</tspan></text><text x=\"6\" y=\"99\">T<tspan font-size=\"8\" dy=\"3\">L</tspan></text><text x=\"114\" y=\"70\">W</text><text x=\"108\" y=\"118\">Q<tspan font-size=\"8\" dy=\"3\">L</tspan></text></g></svg>\n<figcaption>Reversed Carnot cycle on T–s: the rectangle is W, the area under 4–1 is Q<sub>L</sub>.</figcaption>\n</figure>\n\n$$\\begin{aligned}Q_L &= T_L(s_1 - s_4) \\\\ W &= (T_H - T_L)(s_1 - s_4)\\end{aligned}$$\n\n$$\\text{COP}_R = \\frac{T_L}{T_H - T_L}$$\n\n$$\\text{COP}_{HP} = \\frac{T_H}{T_H - T_L}$$\n\n**(b) Given:** $Q_L = 12$ kW, $T_L = 263.15$ K, $T_H = 308.15$ K<br>**To find:** COP, $W$, $Q_H$\n\n$$\\text{COP} = \\frac{263.15}{45} = 5.85$$\n\n$$W = \\frac{12}{5.85} = 2.05\\ \\text{kW}$$\n\n$$\\boxed{\\begin{aligned}\\text{COP} &\\approx 5.85 \\\\ W &\\approx 2.05\\ \\text{kW} \\\\ Q_H &\\approx 14.05\\ \\text{kW}\\end{aligned}}$$\n\n:::tip Your answer must contain\n- a <u>rectangle</u> on T–s with points 1–4 and $T_H$, $T_L$\n- <mark>areas: $Q_L$ under 4–1, W inside the rectangle</mark>\n- both COP expressions and the numbers in kelvin\n:::\n\n**Marks are lost for:** drawing the rectangle with no isotherm labels; using °C in the COP.",
+  "scheme": [
+   {
+    "step": "T–s rectangle with the four processes named",
+    "marks": 1
+   },
+   {
+    "step": "Q_L and W as areas",
+    "marks": 1
+   },
+   {
+    "step": "COP_R and COP_HP expressions",
+    "marks": 1
+   },
+   {
+    "step": "COP = 5.85, W = 2.05 kW",
+    "marks": 1
+   },
+   {
+    "step": "Q_H = 14.05 kW",
+    "marks": 1
+   }
+  ],
+  "hint": "On T–s, heat is area: $Q_L$ is the strip under the bottom line."
+ },
+ {
+  "id": "hv-3-q25",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A cold store at −20 °C needs 15 kW of cooling. Its refrigeration plant draws 6 kW and rejects heat to surroundings at 30 °C. Find (a) the heat rejected, (b) the entropy generated, (c) the lost work, (d) the minimum power and the second-law efficiency. Show that the minimum power plus the lost work equals the actual power.",
+  "model_answer": "*How much to write: 12 lines · 9 minutes*\n\n**Given:** $Q_L = 15$ kW, $W = 6$ kW, $T_L = 253.15$ K, $T_0 = 303.15$ K<br>**To find:** $Q_H$, $S_\\text{gen}$, $W_\\text{lost}$, $W_\\text{min}$, $\\eta_{II}$\n\n**Formula:** $Q_H = Q_L + W$; $S_\\text{gen} = Q_H/T_0 - Q_L/T_L$; $W_\\text{lost} = T_0 S_\\text{gen}$\n\n**Solution:** (a) $Q_H = 15 + 6 = 21$ kW\n\n(b)\n\n$$\\begin{aligned}S_\\text{gen} &= \\frac{21}{303.15} - \\frac{15}{253.15} \\\\ &= 0.06927 - 0.05925 \\\\ &= 0.01002\\ \\text{kW/K}\\end{aligned}$$\n\n(c) $W_\\text{lost} = 303.15 \\times 0.01002 = 3.04$ kW\n\n(d)\n\n$$W_\\text{min} = 15\\left(\\frac{303.15}{253.15} - 1\\right) = 2.96\\ \\text{kW}$$\n\n$$\\boxed{\\eta_{II} = \\frac{2.96}{6} \\approx 0.49}$$\n\nCheck: <mark>$2.96 + 3.04 = 6.0$ kW = actual power</mark>.\n\n:::tip Your answer must contain\n- the <u>entropy balance</u> with both heats over their own temperatures\n- lost work $= T_0 S_\\text{gen}$ and the closing check\n:::\n\n**Marks are lost for:** dividing heats by °C values; forgetting that $Q_H$ includes the work.",
+  "scheme": [
+   {
+    "step": "Q_H = 21 kW",
+    "marks": 1
+   },
+   {
+    "step": "S_gen ≈ 0.0100 kW/K",
+    "marks": 1
+   },
+   {
+    "step": "W_lost ≈ 3.04 kW",
+    "marks": 1
+   },
+   {
+    "step": "W_min ≈ 2.96 kW, η_II ≈ 0.49",
+    "marks": 1
+   },
+   {
+    "step": "Check W_min + W_lost = 6 kW",
+    "marks": 1
+   }
+  ],
+  "hint": "Entropy generated = entropy given to the surroundings minus entropy taken from the cold store."
+ },
+ {
+  "id": "hv-3-q26",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A trainee asks why the plant room's R-134a chiller does not use the reversed Carnot cycle, which the textbook calls the best possible. The chiller evaporates at 0 °C and condenses at 40 °C; its measured COP at these conditions is 4.6.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the Carnot COP between these temperatures.",
+    "marks": 1,
+    "model_answer": "$\\text{COP}_C = 273.15/40 = 6.83$.",
+    "scheme": [
+     {
+      "step": "6.83",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the chiller's second-law efficiency.",
+    "marks": 1,
+    "model_answer": "$\\eta_{II} = 4.6/6.83 = 0.67$.",
+    "scheme": [
+     {
+      "step": "0.67",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Give two reasons why the compressor is not allowed to compress a wet mixture.",
+    "marks": 1,
+    "model_answer": "Liquid trapped by the piston can break valves (slugging); liquid washes oil off the cylinder walls (wear). Also the end state is unpredictable.",
+    "scheme": [
+     {
+      "step": "Any two valid reasons",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Why is the Carnot expansion turbine replaced by a valve, and what does that cost?",
+    "marks": 1,
+    "model_answer": "The work from expanding a liquid is small and a two-phase turbine is hard to build and lubricate; the valve throttles at constant enthalpy, losing that work and a little refrigerating effect.",
+    "scheme": [
+     {
+      "step": "Reason and cost",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $\\text{COP}_C = \\dfrac{273.15}{40} = 6.83$\n\n**(ii)** $\\eta_{II} = 4.6/6.83 =$ <mark>0.67</mark>: a good chiller.\n\n**(iii)** <u>Wet compression</u>: liquid slugs can break valves; liquid washes the oil film off the walls; the discharge state is unpredictable. So compression starts from dry vapour, at the cost of the <u>superheat horn</u>.\n\n**(iv)** Recovering work from a liquid gives little, and a two-phase expander is hard to build and lubricate. A <u>throttle valve</u> is simple but irreversible: the expansion work and some refrigerating effect are lost.\n\n:::tip Your answer must contain\n- the Carnot COP in kelvin and $\\eta_{II}$\n- two wet-compression problems\n- the throttle's loss\n:::\n\n**Marks are lost for:** saying 'Carnot is impossible because it breaks the second law' (it is the limit, not a violation).",
+  "hint": "The Carnot cycle is the ceiling; ask what makes its compressor and expander impractical."
+ },
+ {
+  "id": "hv-3-q27",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A hostel needs 24 kW of heating for 10 hours a day in winter. The choice is between electric resistance heaters and an air-source heat pump with a design $\\text{COP}_{HP}$ of 2.8.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the electrical input of the heat pump.",
+    "marks": 1,
+    "model_answer": "$W = 24/2.8 = 8.57$ kW.",
+    "scheme": [
+     {
+      "step": "8.57 kW",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the input of the resistance heaters.",
+    "marks": 1,
+    "model_answer": "24 kW: a heater turns each kW of electricity into exactly 1 kW of heat.",
+    "scheme": [
+     {
+      "step": "24 kW with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the electrical energy saved per day.",
+    "marks": 1,
+    "model_answer": "$(24 - 8.57) \\times 10 = 154$ kWh.",
+    "scheme": [
+     {
+      "step": "≈ 154 kWh",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Why does the heat pump's COP fall on colder days?",
+    "marks": 1,
+    "model_answer": "Colder outdoor air lowers $T_L$, so the gap $T_H - T_L$ grows and $T_H/(T_H - T_L)$ falls; frost on the outdoor coil also needs defrost energy.",
+    "scheme": [
+     {
+      "step": "Gap grows (Carnot) and defrost",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $W = Q_H/\\text{COP}_{HP} = 24/2.8 = 8.57$ kW\n\n**(ii)** Heater: $W = Q_H = 24$ kW (COP exactly 1)\n\n**(iii)** Saving $= (24 - 8.57) \\times 10 =$ <mark>154 kWh per day</mark>\n\n**(iv)** The <u>lift</u> $T_H - T_L$ grows as the outdoor air gets colder, so the Carnot heating COP $T_H/(T_H - T_L)$ falls; the outdoor coil also <u>frosts</u> and must be defrosted.\n\n:::tip Your answer must contain\n- $W = Q_H/\\text{COP}_{HP}$\n- energy = power × time in kWh\n- the temperature-gap reason\n:::\n\n**Marks are lost for:** using $\\text{COP}_R$ in place of $\\text{COP}_{HP}$; giving the saving in kW instead of kWh.",
+  "hint": "Useful output of a heat pump is the heat delivered, $Q_H$."
+ },
+ {
+  "id": "hv-3-q28",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*During commissioning, a water-cooled chiller evaporating at 4 °C and condensing at 40 °C is measured at 0.72 kW/TR. A year later the condenser tubes are fouled and the condensing temperature has risen to 44 °C.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the chiller's COP at commissioning.",
+    "marks": 1,
+    "model_answer": "$\\text{COP} = 3.517/0.72 = 4.88$.",
+    "scheme": [
+     {
+      "step": "4.88",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the Carnot COP at commissioning.",
+    "marks": 1,
+    "model_answer": "$277.15/36 = 7.70$.",
+    "scheme": [
+     {
+      "step": "7.70",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the second-law efficiency.",
+    "marks": 1,
+    "model_answer": "$4.88/7.70 = 0.63$.",
+    "scheme": [
+     {
+      "step": "0.63",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "If the second-law efficiency stays the same, estimate the new kW/TR with fouled tubes.",
+    "marks": 1,
+    "model_answer": "New $\\text{COP}_C = 277.15/40 = 6.93$; COP $= 0.634 \\times 6.93 = 4.40$; kW/TR $= 3.517/4.40 = 0.80$.",
+    "scheme": [
+     {
+      "step": "≈ 0.80 kW/TR",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines per part · 7 minutes*\n\n**(i)** $\\text{COP} = 3.517/0.72 = 4.88$\n\n**(ii)** $\\text{COP}_C = \\dfrac{277.15}{40 - 4} = 7.70$\n\n**(iii)** $\\eta_{II} = 4.88/7.70 = 0.63$\n\n**(iv)** Fouled: $\\text{COP}_C = 277.15/40 = 6.93$; $\\text{COP} = 0.634 \\times 6.93 = 4.40$\n\n$$\\boxed{\\text{kW/TR} = 3.517/4.40 \\approx 0.80}$$\n\n<mark>4 K of fouling costs about 11 % more power.</mark> Clean the tubes.\n\n:::tip Your answer must contain\n- kW/TR ↔ COP conversion\n- Carnot COP with the <u>temperature gap</u> in the denominator\n- the new kW/TR with $\\eta_{II}$ held constant\n:::\n\n**Marks are lost for:** keeping the old Carnot COP after the condensing temperature changes.",
+  "hint": "kW/TR = 3.517/COP; hold $\\eta_{II}$ fixed and recompute the Carnot COP."
+ }
+]

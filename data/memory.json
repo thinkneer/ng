@@ -3317,5 +3317,55 @@
    ],
    "card": true
   }
+ ],
+ "hvac-mastery/ch-03": [
+  {
+   "id": "ch03-one-more",
+   "title": "COP of a heat pump",
+   "trick": "\"**The heat pump gets one more**\"",
+   "meaning": [
+    "It delivers the heat it lifted **plus** the compressor work, so $\\text{COP}_{HP} = \\text{COP}_R + 1$.",
+    "So a heat pump always beats an electric heater, whose \"COP\" is exactly 1."
+   ],
+   "prompt": "How is the COP of a heat pump related to the COP of the same machine as a refrigerator?"
+  },
+  {
+   "id": "ch03-kp-clausius",
+   "title": "Which statement is which?",
+   "trick": "\"**Kelvin–Planck runs the Plant, Clausius keeps it Cool**\"",
+   "meaning": [
+    "**Kelvin–Planck** is about heat engines (power plants): no engine with a single reservoir.",
+    "**Clausius** is about refrigerators: no heat lifted from cold to hot without work."
+   ],
+   "prompt": "Which statement of the second law is about refrigerators?"
+  },
+  {
+   "id": "ch03-cold-over-gap",
+   "title": "Carnot COP in three words",
+   "trick": "\"**Cold over the gap**\"",
+   "meaning": [
+    "Refrigerator: $T_L$ (the cold one) over the gap $T_H - T_L$.",
+    "Heat pump: **hot over the gap**, $T_H/(T_H - T_L)$. Both in kelvin."
+   ],
+   "prompt": "What is the Carnot COP of a refrigerator in terms of $T_L$ and $T_H$?"
+  },
+  {
+   "id": "kp-clausius",
+   "title": "Kelvin–Planck runs the Plant, Clausius keeps it Cool",
+   "trick": "Kelvin–Planck runs the Plant, Clausius keeps it Cool",
+   "meaning": [
+    "Kelvin–Planck: no engine runs off one reservoir. Clausius: no refrigerator lifts heat from cold to hot without work."
+   ],
+   "card": true
+  },
+  {
+   "id": "cold-over-gap",
+   "title": "Cold over the gap",
+   "trick": "Cold over the gap",
+   "meaning": [
+    "Refrigerator: $T_L$ over the gap $T_H - T_L$. Heat pump: hot over the gap. Kelvin, always."
+   ],
+   "card": true
+  }
  ]
 }

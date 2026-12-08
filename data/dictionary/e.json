@@ -70,6 +70,27 @@
    ]
   },
   {
+   "id": "energy-efficiency-ratio",
+   "word": "energy efficiency ratio (EER)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-er-jee ih-FISH-un-see RAY-shee-oh",
+   "short": "cooling in BTU/h per watt of input; 3.412 × COP",
+   "senses": [
+    {
+     "meaning": "A trade rating of air conditioners: cooling output in BTU/h divided by electrical input in watts. EER = 3.412 × COP.",
+     "example": "A unit with an EER of 12 has a COP of about 3.5.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "coefficient-of-performance"
+   ]
+  },
+  {
    "id": "enthalpy",
    "word": "enthalpy",
    "kind": "term",
@@ -96,10 +117,10 @@
    "kind": "term",
    "pos": "noun",
    "say": "EN-truh-pee",
-   "short": "a property that stays constant in ideal compression",
+   "short": "a property: heat added reversibly divided by temperature",
    "senses": [
     {
-     "meaning": "A property, s in kJ/kg K, that measures how spread out a system's energy is. It stays constant in a reversible adiabatic process and its full meaning comes with the second law.",
+     "meaning": "A property, s in kJ/kg K, defined by ds = δq/T for a reversible process. Heat in a reversible process is the area under its line on a T–s chart; entropy stays constant in a reversible adiabatic process and grows in every irreversible one.",
      "example": "An ideal compressor follows a line of constant entropy on the p–h chart.",
      "subject": "hvac-mastery",
      "classes": [
@@ -108,7 +129,32 @@
     }
    ],
    "related": [
-    "isentropic"
+    "isentropic",
+    "clausius-inequality",
+    "entropy-generation"
+   ]
+  },
+  {
+   "id": "entropy-generation",
+   "word": "entropy generation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-truh-pee jen-uh-RAY-shun",
+   "short": "entropy created by irreversibilities; never negative",
+   "senses": [
+    {
+     "meaning": "The entropy created inside a system or process by friction, finite temperature differences, throttling and mixing. It is zero only for a reversible process and is never negative.",
+     "example": "Bigger coil temperature differences mean more entropy generation and more compressor power.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "lost-work",
+    "irreversibility",
+    "entropy"
    ]
   },
   {

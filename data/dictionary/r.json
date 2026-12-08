@@ -116,6 +116,51 @@
    ]
   },
   {
+   "id": "reversed-carnot-cycle",
+   "word": "reversed Carnot cycle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "rih-VURST kar-NOH SY-kul",
+   "short": "the ideal refrigeration cycle: two isentropes, two isotherms",
+   "senses": [
+    {
+     "meaning": "The reversible refrigeration cycle of isentropic compression, isothermal heat rejection, isentropic expansion and isothermal heat absorption. Its COP, T_L/(T_H − T_L), is the upper limit.",
+     "example": "On a T–s chart the reversed Carnot cycle is a simple rectangle.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "carnot-principle",
+    "superheat-horn",
+    "wet-compression"
+   ]
+  },
+  {
+   "id": "reversible-process",
+   "word": "reversible process",
+   "kind": "term",
+   "pos": "noun",
+   "say": "rih-VUR-suh-bul PROH-ses",
+   "short": "an ideal process that can be undone leaving no trace",
+   "senses": [
+    {
+     "meaning": "A process that can be run backwards so that both the system and its surroundings return exactly to their first states. It must be quasi-static and free of friction and other losses; real processes only approach it.",
+     "example": "Very slow compression with no friction is close to a reversible process.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "irreversibility",
+    "quasi-static"
+   ]
+  },
+  {
    "id": "rhetorical-question",
    "word": "rhetorical question",
    "kind": "literary",

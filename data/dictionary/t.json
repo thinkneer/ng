@@ -80,6 +80,69 @@
    "use": "Use it as the closing line of an answer on the poem's message, or in an article on choosing a career you love."
   },
   {
+   "id": "thermal-efficiency",
+   "word": "thermal efficiency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul ih-FISH-un-see",
+   "short": "work out divided by heat in, for an engine",
+   "senses": [
+    {
+     "meaning": "For a heat engine, the net work output divided by the heat supplied, η = W/Q_H. The second law keeps it below 1.",
+     "example": "An engine giving 900 kW from 2400 kW of fuel heat has a thermal efficiency of 37.5 %.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "heat-engine"
+   ]
+  },
+  {
+   "id": "thermal-reservoir",
+   "word": "thermal reservoir",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul REZ-er-vwahr",
+   "short": "a body so large its temperature stays fixed as heat flows",
+   "senses": [
+    {
+     "meaning": "An idealised body with so much heat capacity that it can give or take heat without its temperature changing. One that gives heat is a source; one that takes heat is a sink.",
+     "example": "The outdoor air acts as a thermal reservoir for an air-cooled condenser.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "heat-engine"
+   ]
+  },
+  {
+   "id": "thermodynamic-temperature-scale",
+   "word": "thermodynamic temperature scale",
+   "kind": "term",
+   "pos": "noun",
+   "say": "thur-moh-dy-NAM-ik TEM-pruh-chur SKALE",
+   "short": "the kelvin scale, defined by Q_H/Q_L = T_H/T_L",
+   "senses": [
+    {
+     "meaning": "An absolute temperature scale, independent of any substance, defined so that for a reversible cycle the ratio of heats equals the ratio of temperatures. It is the kelvin scale.",
+     "example": "Carnot COPs use the thermodynamic temperature scale, so −10 °C goes in as 263.15 K.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "carnot-principle"
+   ]
+  },
+  {
    "id": "throttling",
    "word": "throttling",
    "kind": "term",
