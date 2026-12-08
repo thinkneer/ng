@@ -71,7 +71,7 @@ Boards only. Board paper: **Tue 16 Feb 2027** (first paper of the season). Pract
   - (5) *You need from earlier* box: was missing in all 14 → added to all 14 (Class 11 / Class 10 / earlier-chapter ideas each chapter leans on).
   - (7) Crowded tips: none found (no tip with more than two fractions or over 70 words).
   - (1) Practice ladder: banks hold 9–15 questions a chapter against the ~25 target (about 190 short). Next batches add warm-up → board → harder questions at the end of each `questions.json`, answer-script style with hints.
-  - (6) Quick check per `##` section: 50 of 87 sections have an `ng-numerical` / `ng-fill` / `ng-explain`; 37 still need one before their *In one breath*.
+  - (6) Quick check per `##` section: 52 of 87 sections have an `ng-numerical` / `ng-fill` / `ng-explain`; 35 still need one before their *In one breath*.
   - (4) Pins near labels: about 95 `part:` pins sit within 20 viewBox units of a `<text>` label across the 52 figures; each needs a look on a phone and a nudge.
   - (2) Easy before hard and (3) a picture for every geometric idea: to be judged by reading, chapter by chapter, with the batches above.
 
