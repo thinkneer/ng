@@ -36,6 +36,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **prose-03 Winds of Change (informative article, credited to Gaatha):** all six files. 12 sections (at a glance, reading an article: fact vs opinion, the word pankh/pankha/pankhi, trade routes and variety, Rajasthan and Gujarat, east/north/tribes, the threat, keeping the craft alive, title and themes, language corner, factual description, before you write); six-moves steps, regional fan figure, 2 compares (fact vs opinion, then vs now), 7 fills, 3 explains, 4 mnemonics (All Zebras Trot Proudly for Rajasthan's fans; Celebrate, Showcase, Workshop; FANS themes; PP = Past action, Present effect). 8 cards. 25 questions (one creative diary; one cross-text answer with *The Pot Maker*). 23 dictionary words linked (20 new entries, 3 reused: antiquity, idiom, binomial) + 3 great lines (reflects the cultural core of the region; runs the risk of slowly losing its presence; to preserve the essence of the craft), key phrases of ≤ 8 words. Readings taken: the article is credited to Gaatha, as recorded from the contents page, so the great lines give "by": "Gaatha"; the fixed-expression rule is taught as "often the shorter word comes first" (the book says the shortest comes first, which does not hold for every pair); the collocation item *take/have a seat* is left out because both are correct. The Last Leaf (self-reading), the listening task and the speaking activity beyond a short note are not covered.
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
+## Claimed
+- poem-03 · 2026-12-08 01:11 UTC
+
 ## Corrections
 - none yet
 
