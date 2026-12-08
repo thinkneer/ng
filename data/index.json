@@ -585,11 +585,35 @@
                       "number": 1,
                       "title": "Vitamin-M",
                       "unit": "u4",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Extract (5) · 3-mark answers on Grandpa's sharp memory, Ravi's detective day and the title · often a 5-mark character sketch of Grandpa or an answer on caring for the elderly (school papers; estimates)",
+                      "summary": "Asha Nehemiah · Mother wishes for a memory vitamin for Grandpa · rule: never out alone · Grandpa tricks Ravi and walks out · Ravi trails him: park, tea stall, barber, bus · a stranger in Grandpa's cap · Grandpa asleep at home · gifts on his forgotten birthday",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 3,
+                        "fill": 7,
+                        "explain": 3,
+                        "mnemonic": 3,
+                        "compare": 2
+                      },
+                      "words": 4208,
+                      "read_minutes": 16,
+                      "cards": 9,
+                      "mnemonics": 5
                     },
                     {
                       "id": "poem-04",
@@ -745,10 +769,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 16
               },
               "exam_mode": null
