@@ -39,10 +39,8 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
 ## Corrections
+- 8 Dec 2026: the 03:11 UTC run for poem-04 stopped at a usage limit before writing anything; its claim was removed so the next run takes poem-04.
 - none yet
-
-## Claimed
-- poem-04 · 2026-12-08 03:11 UTC
 
 ## What's next (in this order)
 1. poem-04 I Cannot Remember My Mother (Units 1–3 and prose-04 done)
@@ -50,4 +48,4 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 3. prose-06 Twin Melodies · poem-06 A Friend Found in Music
 4. prose-07 Carrier of Words · poem-07 Words
 5. prose-08 Follow That Dream · poem-08 Believe in Yourself
-6. Then (after admin OK): Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.
+6. Then the Class 9 queue moves on to Maths (`status/class-9/roadmap.md`). Later, after admin OK: Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.

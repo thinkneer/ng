@@ -4,11 +4,13 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 
 ## Syllabus and book
 - **New NCERT book from 2026–27: *Understanding Society: India and Beyond*** (NCF-SE 2023). It replaces the four old books (India and the Contemporary World – I, Contemporary India – I, Democratic Politics – I, Economics); those chapters are listed in `subject.json → not_in_syllabus`.
-- Part 1 (9 chapters) = our ch-01 … ch-09. Part 2 (released 29–30 Sep 2026, 6 chapters) = our ch-10 … ch-15 (book numbers 1–6). Chapter list checked 15 Nov 2026 against several published chapter lists; **recheck titles against ncert.nic.in** when convenient (the official site was not reachable from the chat).
+- Part 1 (9 chapters) = our ch-01 … ch-09. Part 2 (released 29–30 Sep 2026, 6 chapters) = our ch-10 … ch-15 (book numbers 1–6). Chapter titles **verified 8 Dec 2026 against both books' contents pages** (PDFs in the admin's Drive, folder NCERT / Class 9 / SST 1 = iest101–109 and SST 2 = iest201–206): all 15 match. Part 2 replaced a planned chapter 'Authority' with 'Governance and Public Policy' and moved 'India and the World Part 1' to Grade 10.
 - Units are by discipline: Foundations (ch-01), Geography (ch-02, 03, 10, 11), History (ch-04, 05, 12), Political Science (ch-06, 07, 13), Economics (ch-08, 09, 14, 15).
 - **Marks are placeholders.** CBSE had not published theme-wise weightage or a question paper design for the new book (15 Nov 2026). `subject.json` uses 20 per discipline, 0 for Foundations (so ch-01 questions appear in chapter practice but not in numbered papers). `data/patterns/class-9/social-science.json` is a provisional 80-mark layout (20 × 1, 4 × 2, 5 × 3, 5 × 5, 3 × 4 case). Replace both when CBSE publishes.
 
 ## Conventions used in this subject
+- **Read the chapter from the book first** (Drive: SST 1 / SST 2, see the roadmap) and cover every section at the book's depth; summaries in our own words, our own maps and drawings.
+- Dictionary links (§4e): 15–25 per chapter, terms with sense `subject: "social-science"`, `classes: ["9"]`.
 - Question ids `sst9-<chapter number>-qNN`; labels `NCERT-based` (new book, no past papers). Stars = our estimate of likelihood in school papers; the Must-know legend says so.
 - Block ids `ch<NN>-<name>`.
 - `formulas.md` holds titled `:::formula` fact boxes plus one summary table (Drill formulas uses the boxes).
@@ -29,7 +31,8 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 3. ch-06 Democracy · ch-07 Elections.
 4. ch-08 Building Blocks in Economics: The Problem of Choice · ch-09 The Price Puzzle: What Drives the Market (demand/supply graphs).
 5. Part 2: ch-10 Oceans and Life · ch-11 Life on Earth · ch-12 Resistance and Resilience: 1000–1700 CE · ch-13 Governance and Public Policy · ch-14 Managing Your Personal Finances · ch-15 From Ideas to Startups.
-6. Map work (outline maps of India and the world) once the book's map list is confirmed.
+6. **Quality pass on ch-01 and ch-02** (scheduled after ch-15; roadmap 8 Dec 2026): 15–25 dictionary links each (§4e; none yet, they predate the Dictionary), questions up to about 25 each (now 17 and 20; add at the end, ids unchanged), the §4d checklist (a `:::tip You need from earlier` box, a quick check in every `##` section), ch-01 notes are short (≈1 300 words): deepen to ~2 000.
+7. Map work (outline maps of India and the world) once the book's map list is confirmed.
 - Bank target for numbered papers: 16 MCQ + 4 A–R + 4 × 2 + 5 × 3 + 5 × 5 + 3 case per paper, spread over the four disciplines.
 
 ## Site-chat notes (not done here: app/tooling code)
