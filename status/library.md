@@ -1,0 +1,65 @@
+# Library — status, queue and the daily run
+
+_The Library (`#/library`, CLAUDE.md §4g) is filled one writer a day by a scheduled run: **English on Mon · Tue · Thu · Sat, Hindi on Wed · Fri · Sun**, 05:23 Dubai time. Admin decision, 8 Dec 2026._
+
+## What one run does
+1. Read CLAUDE.md §4f–§4g, this file and `status/full-texts.md`. Pick today's language from the weekday (Asia/Dubai). Take the writer marked **in progress** in that language's queue; if none, the first **next** writer.
+2. For that writer:
+   - **Author entry** in `data/library.json`: check the dates; bio of 60–150 words in our own words (Hindi writers in Hindi), `line`, `colour`. Never copy a bio from Wikipedia or elsewhere.
+   - **Portrait**: a public-domain portrait from Wikimedia Commons (licence must say public domain in the US and the source country, or CC0). Save about 600 px wide to `library/art/<author-id>.jpg` (≤ 150 KB, `convert -resize 600x -quality 82`), set `portrait`. Commons rate-limits hard: one request every 4–5 s, back off on 429. Skip the portrait rather than use a doubtful one.
+   - **Must-reads**: list the writer's 4–8 most important works in `works` (titles, year, kind, shelf, our one-line note). For each one that is **free** (India: writer and translator died 60+ years ago; US: published before 1931 for 2026, before 1932 for 2027), add the full text from Project Gutenberg, Wikisource or Standard Ebooks to `content/library/<work-id>/fulltext.md` (format in §4f; keep the edition's spelling; convert `--` to —) with `full_text` on the work and `"text": true`. If the work is a syllabus chapter, put the text in that chapter instead (§4f). Up to 3 matching public-domain paintings or illustrations per text (`art/`, credited in `full_text.images`).
+   - **Protected works**: title, year and note only; never the text, not even with credit.
+3. `node scripts/build-index.mjs` must pass with no warnings; look at the writer page, one book page and one full text on a 390 px screen (Playwright, `node scripts/serve.mjs 4173 --test`, `?autologin#/library/writer/<id>`).
+4. Commit `library: <writer> (<what>)`, push to main. Update the queue below: **done** with what was added, or keep **in progress** with what is left. A writer stays in progress across runs until every must-read is listed and every free one has its text.
+5. End with a short summary: writer, works added, full texts added, what is left.
+
+## Queue: English (Mon · Tue · Thu · Sat)
+| # | Writer | Status | Must-reads to add (free = full text) |
+|---|---|---|---|
+| 1 | John Keats | next | portrait (Severn 1819); odes: *To a Nightingale*, *On a Grecian Urn*, *To Autumn*, *La Belle Dame sans Merci*, *Bright Star*; Girodet / Watts *Endymion* paintings for the Endymion text |
+| 2 | William Shakespeare | next | portrait (Droeshout / Chandos); *Sonnets* (all 154), *Macbeth*, *Hamlet*, *Julius Caesar*, *The Merchant of Venice* |
+| 3 | William Wordsworth | next | *I Wandered Lonely as a Cloud*, *The Solitary Reaper*, *Composed upon Westminster Bridge*, *Tintern Abbey*, *Lucy Gray* |
+| 4 | Rabindranath Tagore | next | *Gitanjali* (1912), *The Crescent Moon* (1913), *Stray Birds* (1916), *The Hungry Stones and Other Stories* (1916, with *Kabuliwala*) |
+| 5 | Arthur Conan Doyle | next | *The Adventures of Sherlock Holmes* (1892), *The Hound of the Baskervilles* (1902), *The Adventure of the Three Garridebs* (1924) |
+| 6 | Robert Frost | next | early poems now free in India (died 1963) and the US (before 1931): *The Road Not Taken*, *Stopping by Woods on a Snowy Evening*, *Mending Wall*, *Fire and Ice*; *A Roadside Stand* stays © until 2032 |
+| 7 | O. Henry | next | *The Gift of the Magi*, *The Last Leaf*, *After Twenty Years*, *The Cop and the Anthem* |
+| 8 | Rudyard Kipling | new writer | *If—*, *The Jungle Book*, *Kim*, *Just So Stories* |
+| 9 | Oscar Wilde | new writer | *The Happy Prince*, *The Selfish Giant*, *The Importance of Being Earnest* |
+| 10 | Leo Tolstoy (Maude translations) | new writer | *How Much Land Does a Man Need?*, *Where Love Is, God Is*, *The Death of Ivan Ilyich* (translators died 1938/1939) |
+| 11 | Anton Chekhov (Garnett) | next | *The Lady with the Dog*, *The Bet*, *The Bishop*, *Gooseberries* |
+| 12 | D. H. Lawrence | next | *The Rocking-Horse Winner*, *Snake*, *Odour of Chrysanthemums* |
+| 13 | Sarojini Naidu | next | *In the Bazaars of Hyderabad*, *Palanquin Bearers*, *Indian Weavers*, *The Gift of India* |
+| 14 | Toru Dutt | next | *Our Casuarina Tree*, *Lakshman*, *Sita* |
+| 15 | Kahlil Gibran | new writer | *The Prophet* (1923; Gibran died 1931) |
+| 16 | Robert Louis Stevenson | new writer | *Treasure Island*, *Strange Case of Dr Jekyll and Mr Hyde*, *A Child's Garden of Verses* |
+| 17 | Charles Dickens | new writer | *A Christmas Carol*, *Great Expectations*, *Oliver Twist* |
+| 18 | Jane Austen | new writer | *Pride and Prejudice*, *Emma* |
+| 19 | Edgar Allan Poe | new writer | *The Raven*, *The Tell-Tale Heart*, *Annabel Lee* |
+| 20 | Walt Whitman · Emily Dickinson | new writers | *O Captain! My Captain!*, *I Hear America Singing*; *Hope is the thing with feathers* |
+| 21 | P. B. Shelley · Lord Byron · Alfred Tennyson · William Blake | new writers | *Ozymandias*, *Ode to the West Wind*; *She Walks in Beauty*; *Ulysses*, *Crossing the Bar*; *The Tyger* |
+| 22 | Alphonse Daudet · Zitkála-Šá · Galsworthy · Thomas Hood | next | portraits; *Old Indian Legends*; *Quality*; *I Remember, I Remember*; Henner's *L'Alsace. Elle attend* for *The Last Lesson* |
+| 23 | Selma Lagerlöf | next | portrait; *The Rattrap*: our own translation from the Swedish only if the admin agrees |
+
+## Queue: Hindi (Wed · Fri · Sun)
+| # | Writer | Status | Must-reads to add (free = full text) |
+|---|---|---|---|
+| 1 | सुभद्रा कुमारी चौहान | next | portrait if PD; *झाँसी की रानी* (1930), *वीरों का कैसा हो वसंत*, *मुकुल* की अन्य कविताएँ (1930) |
+| 2 | कबीर | next | चुने हुए दोहे (साखी), सबद; Wikisource |
+| 3 | प्रेमचंद | next | 1930 तक की कहानियाँ: *पंच परमेश्वर* (1916), *बड़े घर की बेटी* (1910), *नमक का दारोगा*, *शतरंज के खिलाड़ी* (1924); *दो बैलों की कथा* 1 Jan 2027 से; *ईदगाह*, *गोदान* बाद में |
+| 4 | तुलसीदास | next | *रामचरितमानस* (कांड-दर-कांड, कई दिन), *हनुमान चालीसा*, *विनय पत्रिका* के पद |
+| 5 | सूरदास | next | *सूरसागर* के प्रसिद्ध पद (मैया मोहि दाऊ बहुत खिझायो …) |
+| 6 | मीराबाई | next | प्रसिद्ध पद |
+| 7 | रहीम | next | दोहे |
+| 8 | रैदास | next | पद |
+| 9 | भारतेंदु हरिश्चंद्र | next | *अंधेर नगरी* (1881), *भारत दुर्दशा* |
+| 10 | मैथिलीशरण गुप्त | next | *भारत-भारती* (1912), *जयद्रथ वध* (1910); *साकेत* 2028 से |
+| 11 | चंद्रधर शर्मा 'गुलेरी' | new writer | *उसने कहा था* (1915) |
+| 12 | अयोध्या सिंह उपाध्याय 'हरिऔध' | new writer | *प्रियप्रवास* (1914), *एक बूँद* |
+| 13 | जयशंकर प्रसाद | next | *आँसू* (1925), 1930 तक की कहानियाँ; *कामायनी* 2032 से |
+| 14 | निराला | next | 1930 तक की कविताएँ (*परिमल*, 1929); *राम की शक्ति पूजा* 2032 से |
+| 15 | बिहारी · रसखान · विद्यापति · अमीर ख़ुसरो | new writers | दोहे, सवैये, पद |
+| 16 | आचार्य रामचंद्र शुक्ल · महावीर प्रसाद द्विवेदी | new writers | निबंध (1930 तक) |
+| 17 | दिनकर · बच्चन · महादेवी · पंत · अज्ञेय · रेणु | listed only | परिचय और रचनाओं के नाम; कोई पाठ नहीं (कॉपीराइट) |
+
+## Done
+- **8 Dec 2026:** Library built: 10 shelves, 39 writers with bios (no portraits yet), 86 works. Full texts: *Endymion* (Class 12 poem-03), *The Last Lesson* (flamingo-01), Zitkála-Šá's three essays (vistas-06).

@@ -8,9 +8,9 @@ Audit done 8 Dec 2026 for every literature chapter on the site (Class 12 English
 
 | Chapter | Full work and edition | Why free | Pictures (public domain, Wikimedia Commons) | State |
 |---|---|---|---|---|
-| Class 12 · poem-03 A Thing of Beauty | John Keats, *Endymion: A Poetic Romance* (1818), all four books with the preface; the textbook prints the opening of Book I. [Gutenberg #24280](https://www.gutenberg.org/ebooks/24280) | Keats died 1821; published 1818 | Keats by Joseph Severn (1819 miniature); Girodet, *The Sleep of Endymion* (1791, Louvre); G. F. Watts, *Endymion* (1872) | waiting for the text download |
-| Class 12 · flamingo-01 The Last Lesson | Alphonse Daudet, "The Last Lesson" (*Contes du lundi*, 1873), whole story in the anonymous English translation in *International Short Stories: French* (1910). [Gutenberg #10577](https://www.gutenberg.org/ebooks/10577) | Daudet died 1897; this translation published 1910, translator not named | Jean-Jacques Henner, *L'Alsace. Elle attend* (1871); Daudet portrait photo (Nadar studio) | waiting for the text download |
-| Class 12 · vistas-06 Memories of Childhood (part 1) | Zitkála-Šá, "Impressions of an Indian Childhood", "The School Days of an Indian Girl" (the haircut episode) and "An Indian Teacher Among Indians" (*Atlantic Monthly*, 1900; *American Indian Stories*, 1921). [Gutenberg #10376](https://www.gutenberg.org/ebooks/10376) | Author died 1938; published 1900/1921 | Zitkála-Šá photographed by Gertrude Käsebier (1898); Carlisle Indian School photographs (1880s) | waiting for the text download |
+| Class 12 · poem-03 A Thing of Beauty | John Keats, *Endymion: A Poetic Romance* (1818), all four books with the preface; the textbook prints the opening of Book I. [Gutenberg #24280](https://www.gutenberg.org/ebooks/24280) | Keats died 1821; published 1818 | Keats by Joseph Severn (1819 miniature); Girodet, *The Sleep of Endymion* (1791, Louvre); G. F. Watts, *Endymion* (1872) | **done 8 Dec 2026** |
+| Class 12 · flamingo-01 The Last Lesson | Alphonse Daudet, "The Last Lesson" (*Contes du lundi*, 1873), whole story in the anonymous English translation in *International Short Stories: French* (1910). [Gutenberg #10577](https://www.gutenberg.org/ebooks/10577) | Daudet died 1897; this translation published 1910, translator not named | Jean-Jacques Henner, *L'Alsace. Elle attend* (1871); Daudet portrait photo (Nadar studio) | **done 8 Dec 2026** |
+| Class 12 · vistas-06 Memories of Childhood (part 1) | Zitkála-Šá, "Impressions of an Indian Childhood", "The School Days of an Indian Girl" (the haircut episode) and "An Indian Teacher Among Indians" (*Atlantic Monthly*, 1900; *American Indian Stories*, 1921). [Gutenberg #10376](https://www.gutenberg.org/ebooks/10376) | Author died 1938; published 1900/1921 | Zitkála-Šá photographed by Gertrude Käsebier (1898); Carlisle Indian School photographs (1880s) | **done 8 Dec 2026** |
 | Class 9 · poem-07 Words (chapter not written yet) | Charles Swain, "Words" (19th century) | Swain died 1874 | — | add when the chapter is written |
 
 ## Possible: needs a decision or more sourcing
@@ -62,5 +62,5 @@ The six Class 12 reading and writing-skills chapters have no literary text.
 ## Ideas: Kaveri's "for self-reading" pieces that are free
 O. Henry, *The Last Leaf* (1907); John Galsworthy, *Quality* (1912); Thomas Hood, *I Remember, I Remember* (1826); Toru Dutt, *A Sea of Foliage* (1882). These aren't chapters on the site; each could be added as full text beside the unit it belongs to.
 
-## Blocker (8 Dec 2026)
-The cloud editing sessions can't reach gutenberg.org, wikisource.org or commons.wikimedia.org (blocked by the network policy), so the texts and pictures above are not in the repo yet. The app side is done: once a chapter has `fulltext.md` + `full_text`, the button appears.
+## Access (8 Dec 2026)
+The environment now allows gutenberg.org, wikisource.org, wikipedia.org, commons/upload.wikimedia.org and standardebooks.org. Wikimedia rate-limits hard (HTTP 429): one request every 4–5 s with a descriptive User-Agent, back off on 429. Pictures for these three texts are queued in `status/library.md`.
