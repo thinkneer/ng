@@ -22,6 +22,12 @@
 खूब लड़ी मर्दानी वह तो\
 झाँसीवाली रानी थी॥
 
+</div>
+
+<figure class="art"><img src="art/rani-portrait.jpg" alt="रानी लक्ष्मीबाई का चित्र: सिर पर साफ़ा, गले में मोतियों की माला, कंधे पर भाला और हाथ में ढाल" width="700" height="1029"><figcaption>Lakshmibai, the Rani of Jhansi, with spear and shield, unknown Indian painter (British Library), probably soon after 1858. Public domain, via Wikimedia Commons.</figcaption></figure>
+
+<div class="verse">
+
 लक्ष्मी थी या दुर्गा थी वह स्वयं वीरता की अवतार,\
 देख मराठे पुलकित होते उसकी तलवारों के वार,\
 नकली युद्ध, व्यूह की रचना और खेलना खूब शिकार,\
