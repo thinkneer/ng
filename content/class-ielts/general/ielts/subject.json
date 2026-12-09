@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "ielts",
+  "name": "IELTS: A Guide for Study Abroad",
+  "class": "ielts",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 40,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. Your real score comes from the IELTS test itself. Here, practise on paper and against the clock: plan every essay on paper, time every reading passage, and record yourself speaking.",
+  "duration_minutes": 60,
+  "colour": "0F6E6E",
+  "units": [
+    {
+      "id": "A",
+      "name": "The test and the plan",
+      "colour": "2E6B4F",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "What IELTS Is"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Your IELTS Roadmap"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Listening and Reading",
+      "colour": "2C5F8A",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Listening"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Reading"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Writing and Speaking",
+      "colour": "8A3B6B",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Writing: Task 1 and Task 2"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Speaking"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Official IELTS test papers, recordings and marking material (copyrighted; use the free official practice tests on ielts.org)",
+    "Visa and immigration rules of any country (they change; check the official site of the university or country you apply to)"
+  ],
+  "content_note": "Our own intro guide to IELTS (International English Language Testing System) for students planning to study abroad. Format facts were checked on ielts.org in December 2026; IELTS can change its format, so check ielts.org before booking. Every explanation, example and practice question here is written by us: nothing is copied from official IELTS material. IELTS is jointly owned by the British Council, IDP: IELTS Australia and Cambridge University Press & Assessment; this guide is not made or endorsed by them.",
+  "links": {
+    "source": "https://ielts.org"
+  }
+}
