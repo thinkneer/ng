@@ -43,6 +43,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **poem-06 A Friend Found in Music (Bryanna T. Perkins):** all six files. 12 sections (three stanzas, stanza 1 ocean and rhythm, stanza 2 therapy, stanza 3 the needed friend, four faces of music, form/sound/repetition, speaker/tone/mood/message, language corner, invitation letter, Unit 6 together, before you write); three-move steps, four-metaphors `ng-figure` with 5 pins, metaphor-to-simile fill, compare with *Twin Melodies*, 7 fills, 4 explains, 2 mnemonics (Only Real Tunes Friend us, A Dear Song Brings Cheer Now). 9 cards. 25 questions (10 mcq, 4 vsa2, 3 case, 5 sa3, 3 la5; diary creative). Dictionary: 15 new words + 2 great lines (Perkins, short phrase; Walter de la Mare's *Music* opening line as a full line, PD: died 1956, published 1918), 10 reused. The poem is modern: notes quote part-lines only. Readings taken: *moves me* = a pun (body and feelings); the book's mood option = thoughtful.
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
+## Claimed
+- prose-07 · 2026-12-09 12:45 UTC
+
 ## Corrections
 - 8 Dec 2026: the 03:11 UTC run for poem-04 stopped at a usage limit before writing anything; its claim was removed so the next run takes poem-04.
 - none yet
