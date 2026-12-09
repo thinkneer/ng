@@ -43,7 +43,7 @@ _The Library (`#/library`, CLAUDE.md §4g) is filled one writer a day by a sched
 ## Queue: Hindi (Wed · Fri · Sun)
 | # | Writer | Status | Must-reads to add (free = full text) |
 |---|---|---|---|
-| 1 | सुभद्रा कुमारी चौहान | next | portrait if PD; *झाँसी की रानी* (1930), *वीरों का कैसा हो वसंत*, *मुकुल* की अन्य कविताएँ (1930) |
+| 1 | सुभद्रा कुमारी चौहान | **in progress** | **Done 9 Dec:** bio rewritten (dates checked), 7 works added (*मुकुल* 1930, *वीरों का कैसा हो वसंत*, *यह कदंब का पेड़*, *मेरा नया बचपन*, *बिखरे मोती* 1932, *उन्मादिनी* 1934, *सीधे-सादे चित्र* 1947). No PD portrait exists on Commons (only the 1976 stamp, © until 2036): skip. **Left:** full text of *झाँसी की रानी* and *मुकुल* (free: died 1948, published 1930), but no reliable edition is reachable: hi.wikisource has only *बिखरे मोती*; archive.org (DLI scans) and kavitakosh are blocked by this environment's network. Needs archive.org allowed, or a scan on Wikisource. Then confirm which poems are in *मुकुल* and give the three poems (now `rights: unknown`, year null) their year. *बिखरे मोती* is on hi.wikisource: add its text from 1 Jan 2028 (US). |
 | 2 | कबीर | next | चुने हुए दोहे (साखी), सबद; Wikisource |
 | 3 | प्रेमचंद | next | 1930 तक की कहानियाँ: *पंच परमेश्वर* (1916), *बड़े घर की बेटी* (1910), *नमक का दारोगा*, *शतरंज के खिलाड़ी* (1924); *दो बैलों की कथा* 1 Jan 2027 से; *ईदगाह*, *गोदान* बाद में |
 | 4 | तुलसीदास | next | *रामचरितमानस* (कांड-दर-कांड, कई दिन), *हनुमान चालीसा*, *विनय पत्रिका* के पद |
@@ -63,3 +63,4 @@ _The Library (`#/library`, CLAUDE.md §4g) is filled one writer a day by a sched
 
 ## Done
 - **8 Dec 2026:** Library built: 10 shelves, 39 writers with bios (no portraits yet), 86 works. Full texts: *Endymion* (Class 12 poem-03), *The Last Lesson* (flamingo-01), Zitkála-Šá's three essays (vistas-06).
+- **9 Dec 2026 (Hindi run):** सुभद्रा कुमारी चौहान: bio + 7 works; no text or portrait yet (see queue).

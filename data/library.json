@@ -1,6 +1,6 @@
 {
  "$schema": "../schemas/library.schema.json",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
@@ -443,7 +443,7 @@
    "born": 1904,
    "died": 1948,
    "line": "*झाँसी की रानी* की कवयित्री और स्वयं स्वतंत्रता सेनानी।",
-   "bio": "सुभद्रा कुमारी चौहान प्रयागराज के पास निहालपुर में जन्मीं। वे बचपन से कविता लिखती थीं और असहयोग आंदोलन में कूद पड़ीं; सत्याग्रह में जेल जाने वाली पहली महिलाओं में थीं।\n\nउनकी कविता *झाँसी की रानी* (संग्रह *मुकुल*, 1930) देश की सबसे अधिक गाई जाने वाली वीर-रस की कविताओं में है। 1948 में एक सड़क दुर्घटना में उनका निधन हुआ। उनकी रचनाएँ अब भारत में मुक्त हैं।",
+   "bio": "सुभद्रा कुमारी चौहान का जन्म 16 अगस्त 1904 को प्रयागराज के पास निहालपुर गाँव में हुआ। स्कूल के दिनों से ही वे कविता लिखने लगी थीं। विवाह के बाद वे जबलपुर आ गईं और 1921 में पति के साथ असहयोग आंदोलन में कूद पड़ीं। नागपुर में गिरफ़्तारी देने वाली वे पहली महिला सत्याग्रही थीं; आज़ादी की लड़ाई में दो बार जेल गईं और बाद में मध्य प्रांत की विधानसभा की सदस्य बनीं।\n\nउनकी कविता *झाँसी की रानी* (संग्रह *मुकुल*, 1930) देश की सबसे अधिक गाई जाने वाली वीर-रस की कविता है। *यह कदंब का पेड़* जैसी कविताओं में बचपन की मिठास है, और *बिखरे मोती*, *उन्मादिनी* और *सीधे-सादे चित्र* की कहानियों में घर-परिवार और स्त्रियों का जीवन। 15 फ़रवरी 1948 को एक सड़क दुर्घटना में उनका निधन हुआ।",
    "colour": "B9770E",
    "native": "Subhadra Kumari Chauhan"
   },
@@ -1341,6 +1341,93 @@
    ],
    "by": "subhadra-kumari-chauhan",
    "note": "रानी लक्ष्मीबाई की वीरता का गीत, संग्रह *मुकुल* (1930) से।"
+  },
+  {
+   "id": "mukul",
+   "title": "मुकुल",
+   "lang": "hi",
+   "kind": "poem",
+   "year": 1930,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "पहला कविता-संग्रह; *झाँसी की रानी* इसी में छपी। देशप्रेम, बचपन और घर-आँगन की कविताएँ।"
+  },
+  {
+   "id": "veeron-ka-kaisa-ho-vasant",
+   "title": "वीरों का कैसा हो वसंत",
+   "lang": "hi",
+   "kind": "poem",
+   "year": null,
+   "rights": "unknown",
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "देश के लिए लड़ने वालों का वसंत कैसा हो: वीर रस की प्रसिद्ध कविता।"
+  },
+  {
+   "id": "yah-kadamb-ka-ped",
+   "title": "यह कदंब का पेड़",
+   "lang": "hi",
+   "kind": "poem",
+   "year": null,
+   "rights": "unknown",
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "बच्चे का सपना कि वह कदंब पर चढ़कर कन्हैया बन जाए: बच्चों की प्रिय कविता।"
+  },
+  {
+   "id": "mera-naya-bachpan",
+   "title": "मेरा नया बचपन",
+   "lang": "hi",
+   "kind": "poem",
+   "year": null,
+   "rights": "unknown",
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "बेटी की किलकारी में अपना खोया बचपन फिर पा लेने की कविता।"
+  },
+  {
+   "id": "bikhre-moti",
+   "title": "बिखरे मोती",
+   "lang": "hi",
+   "kind": "stories",
+   "year": 1932,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "पहला कहानी-संग्रह: 15 कहानियाँ, घर-परिवार और स्त्रियों के जीवन की।"
+  },
+  {
+   "id": "unmadini",
+   "title": "उन्मादिनी",
+   "lang": "hi",
+   "kind": "stories",
+   "year": 1934,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "दूसरा कहानी-संग्रह: 9 कहानियाँ।"
+  },
+  {
+   "id": "seedhe-saade-chitra",
+   "title": "सीधे-सादे चित्र",
+   "lang": "hi",
+   "kind": "stories",
+   "year": 1947,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "subhadra-kumari-chauhan",
+   "note": "तीसरा कहानी-संग्रह: 14 कहानियाँ।"
   },
   {
    "id": "ghar-ki-yaad",
