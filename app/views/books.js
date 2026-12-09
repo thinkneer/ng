@@ -1,0 +1,295 @@
+// My books (#/books, #/books/<id>) and a chapter's book (#/…/<chapter>/book[/<where>]).
+// The student adds their own NCERT chapter PDF; it is read on this device and kept only here (app/books.js).
+// The book opens in the same reader as the notes, with "In one breath" from our notes after each matching section
+// and one tap to switch between the book and our notes at the same place.
+import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
+import { data, routeFor, className } from '../data.js';
+import { books, bookHref, readPdf, guessChapter, allChapters, notesSections, matchSections, slug, openPdf } from '../books.js';
+
+const NCERT = 'https://ncert.nic.in/textbook.php';
+const MB = (n) => `${(n / 1048576).toFixed(n < 10485760 ? 1 : 0)} MB`;
+const SCHOOL = /^(9|10|11|12)$/;
+
+/* ---------- #/books ---------- */
+export async function booksRoute(route) {
+  if (route.sub) return openStandalone(route.sub, route.seg[2]);
+  const list = await books.list();
+  const idx = await data.index();
+  const name = (b) => { const L = b.link; if (!L) return null; const c = idx.classes.find((x) => x.id === L.cls); const st = c?.streams.find((s) => s.id === L.stream); const sub = st?.subjects.find((s) => s.id === L.sub); if (!sub) return null; for (const u of sub.units) { const ch = u.chapters.find((x) => x.id === L.ch); if (ch) return { c, sub, ch, u }; } return null; };
+  let est = '';
+  try { const e = await navigator.storage?.estimate?.(); if (e?.usage) est = `${MB(e.usage)} used on this phone`; } catch { /* ignore */ }
+  return {
+    title: 'My books', largeTitle: true, tab: 'more', back: '#/more', backLabel: 'More',
+    html: html`${largeTitle('My books', { eyebrow: 'Your NCERT chapters, read inside ng' })}
+      <div class="card bk-intro">
+        <p>Download a chapter PDF from NCERT, then add it here. ng turns it into clean pages in the reader you know (text size, dark mode, full screen) and puts our <strong>In one breath</strong>, Must know and practice beside each section.</p>
+        <p class="t-footnote t-2">${raw(icon('lock'))} The PDF stays on this phone. Nothing is uploaded or shared, and it works offline.</p>
+        <div class="row mt-3" style="gap:var(--s-2);flex-wrap:wrap"><button class="btn btn--unit" type="button" data-add style="--unit:#2F6FDE">${raw(icon('plusSquare'))} Add a chapter PDF</button><a class="btn btn--plain" href="${NCERT}" target="_blank" rel="noopener">${raw(icon('external'))} Get PDFs from NCERT</a></div>
+      </div>
+      ${list.length ? raw(`<div class="list__header">On this phone</div><div class="list" data-shelf>${list.map((b) => { const n = name(b); return listItem({ href: bookHref(b), title: n ? n.ch.title : b.title || b.name, sub: esc([n ? `${className(n.c.id)} · ${n.sub.name} · Ch ${n.ch.number}` : 'Not linked to a chapter', `${b.pages} pages`, MB(b.size)].join(' · ')), leading: n ? String(n.ch.number) : icon('book'), leadingStyle: `background:#${n?.u.colour || '5A3A22'};color:#fff`, trailing: `<button class="icon-btn" type="button" data-menu="${esc(b.id)}" aria-label="Options for ${esc(b.title || b.name)}">${icon('more')}</button>`, chevron: false }); }).join('')}</div>${est ? `<p class="t-footnote t-3 mt-2">${esc(est)}</p>` : ''}`) : ''}
+      <p class="t-footnote t-3 mt-6">Tip: on NCERT's site pick your class, subject and book, then download one chapter at a time (or the whole book and add the chapters you need). Scanned PDFs with no text can still be read page by page.</p>
+      <input type="file" accept="application/pdf,.pdf" multiple hidden data-file>`,
+    mount(el) {
+      wireAdd(el);
+      el.querySelector('[data-shelf]')?.addEventListener('click', (e) => {
+        const m = e.target.closest('[data-menu]'); if (!m) return;
+        e.preventDefault(); e.stopPropagation();
+        const b = list.find((x) => x.id === m.dataset.menu); if (b) bookMenu(b);
+      });
+    },
+  };
+}
+
+const go = (h) => { if (location.hash === h) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = h; };
+
+function wireAdd(el, preset = null) {
+  const input = el.querySelector('[data-file]');
+  el.querySelectorAll('[data-add]').forEach((btn) => btn.addEventListener('click', () => input.click()));
+  input.addEventListener('change', async () => {
+    const files = [...input.files]; input.value = '';
+    let last = null;
+    for (const f of files) last = (await addOne(f, files.length === 1 ? preset : null)) || last;
+    if (last) go(bookHref(last));
+  });
+}
+
+/** Read one PDF, ask which chapter it is, save it. Returns the saved meta (or null). */
+async function addOne(file, preset) {
+  if (!/pdf$/i.test(file.type) && !/\.pdf$/i.test(file.name)) { toast(`${file.name} is not a PDF`); return null; }
+  const s = openSheet({ title: 'Adding your book', content: `<p class="t-subhead"><strong>${esc(file.name)}</strong> · ${MB(file.size)}</p><div class="bk-prog mt-3"><span></span></div><p class="t-footnote t-2 mt-2" data-msg>Opening the PDF on this phone…</p>` });
+  const bar = s.body.querySelector('.bk-prog span'), msg = s.body.querySelector('[data-msg]');
+  let parsed;
+  try {
+    parsed = await readPdf(file, (n, N) => { bar.style.width = `${Math.round((n / N) * 100)}%`; msg.textContent = `Reading page ${n} of ${N}…`; });
+  } catch (e) {
+    console.error(e);
+    msg.textContent = /password/i.test(e?.message || '') ? 'This PDF is locked with a password.' : navigator.onLine ? 'This PDF could not be opened.' : 'The PDF reader is not saved on this phone yet. Open My books once while online.';
+    return null;
+  }
+  s.close();
+  const chars = parsed.blocks.reduce((n, b) => n + b.t.length, 0);
+  const guesses = await guessChapter(parsed, file.name);
+  if (preset && !guesses.some((g) => g.link.ch === preset.ch && g.link.sub === preset.sub)) {
+    const all = await allChapters(); const p = all.find((g) => g.link.ch === preset.ch && g.link.sub === preset.sub); if (p) guesses.unshift(p);
+  } else if (preset) guesses.sort((a, b) => (b.link.ch === preset.ch && b.link.sub === preset.sub) - (a.link.ch === preset.ch && a.link.sub === preset.sub));
+  const link = await pickChapter({ title: parsed.title || file.name, guesses, scanned: chars < 300 });
+  if (link === undefined) return null; // closed without choosing
+  const meta = { id: 'b' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), name: file.name, size: file.size, pages: parsed.pages, added: Date.now(), title: parsed.title || file.name.replace(/\.pdf$/i, ''), label: parsed.label, chars, link };
+  try {
+    if (link) for (const old of await books.list()) if (old.link?.sub === link.sub && old.link?.ch === link.ch) await books.relink(old.id, null);
+    await books.save(meta, parsed.blocks, file);
+  } catch (e) { console.error(e); toast('Not enough space on this phone to keep this PDF'); return null; }
+  haptic('success');
+  return meta;
+}
+
+/** Sheet: "Which chapter is this?" Resolves to a link, null (not one of ours) or undefined (closed). */
+function pickChapter({ title, guesses, scanned }) {
+  return new Promise((done) => {
+    let result;
+    const row = (g, i) => `<button class="list__item has-leading" type="button" data-i="${i}"><span class="list__leading" style="background:#${g.unit.colour};color:#fff">${esc(g.ch.number)}</span><span class="list__body"><span class="list__title">${esc(g.ch.title)}</span><span class="list__sub">${esc(className(g.cls.id))} · ${esc(g.sub.name)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></button>`;
+    const s = openSheet({
+      title: 'Which chapter is this?',
+      onClose: () => done(result),
+      content: `${scanned ? `<div class="notice notice--warn mb-3">${icon('alert')}<div>This PDF has little or no text (a scan), so it opens page by page.</div></div>` : ''}<p class="t-footnote t-2 mb-3">Found: <strong>${esc(title)}</strong>. Link it to our chapter to get In one breath, Must know and practice beside the book.</p>
+        <div class="list" data-list>${guesses.map(row).join('') || '<div class="list__item t-2">No close match. Pick it from the list below.</div>'}</div>
+        <div class="list mt-3"><button class="list__item" type="button" data-other><span class="list__body"><span class="list__title">Another chapter…</span></span></button><button class="list__item" type="button" data-none><span class="list__body"><span class="list__title">Not one of ng's chapters</span><span class="list__sub">Keep it in My books only</span></span></button></div>`,
+    });
+    let pool = guesses;
+    s.body.addEventListener('click', async (e) => {
+      const b = e.target.closest('[data-i]');
+      if (b) { result = pool[Number(b.dataset.i)].link; s.close(); return; }
+      if (e.target.closest('[data-none]')) { result = null; s.close(); return; }
+      if (e.target.closest('[data-other]')) {
+        pool = await allChapters();
+        const box = s.body.querySelector('[data-list]');
+        box.insertAdjacentHTML('beforebegin', '<input type="search" placeholder="Search chapter or subject…" aria-label="Search chapters" data-q class="mb-2">');
+        const q = s.body.querySelector('[data-q]');
+        const show = () => { const w = q.value.toLowerCase().split(/\s+/).filter(Boolean); box.innerHTML = pool.map((g, i) => [g, i]).filter(([g]) => w.every((x) => `${g.ch.title} ${g.sub.name} ${className(g.cls.id)} ${g.ch.number}`.toLowerCase().includes(x))).slice(0, 40).map(([g, i]) => row(g, i)).join('') || '<div class="list__item t-2">No chapter matches</div>'; };
+        q.addEventListener('input', show); show(); q.focus();
+        e.target.closest('[data-other]').remove();
+      }
+    });
+  });
+}
+
+function bookMenu(b) {
+  const s = openSheet({
+    title: b.title || b.name,
+    content: `<div class="list"><a class="list__item" href="${bookHref(b)}" data-close><span class="list__body"><span class="list__title">Open</span></span></a><button class="list__item" type="button" data-relink><span class="list__body"><span class="list__title">Link to another chapter</span></span></button><button class="list__item" type="button" data-del><span class="list__body"><span class="list__title" style="color:var(--danger)">Remove from this phone</span><span class="list__sub">Your highlights in it stay; add the PDF again to see them</span></span></button></div>`,
+  });
+  s.body.querySelector('[data-relink]').addEventListener('click', async () => {
+    s.close();
+    const all = await allChapters();
+    const head = { blocks: [{ t: b.title }, { t: b.label || '' }], title: b.title, chapterNo: null };
+    const guesses = await guessChapter(head, b.name);
+    const link = await pickChapter({ title: b.title, guesses: guesses.length ? guesses : all.slice(0, 0) });
+    if (link === undefined) return;
+    await books.relink(b.id, link); toast('Linked'); go('#/books');
+  });
+  s.body.querySelector('[data-del]').addEventListener('click', async () => {
+    s.close(); await books.remove(b.id); toast('Removed from this phone'); go('#/books');
+  });
+}
+
+/* ---------- a book not linked to a chapter: #/books/<id> ---------- */
+async function openStandalone(id, where) {
+  const meta = await books.meta(id).catch(() => null);
+  if (!meta) return { title: 'Not on this phone', tab: 'more', back: '#/books', html: emptyState({ icon: 'book', title: 'This book is not on this phone', text: 'Books you add stay on the phone you added them on.', action: '<a class="btn btn--secondary" href="#/books">My books</a>' }) };
+  if (meta.link) { location.replace(bookHref(meta, where)); return { title: '', html: '' }; }
+  return bookReader({ meta, where });
+}
+
+/* ---------- a chapter's book: #/…/<chapter>/book[/<where>] ---------- */
+export async function chapterBook({ cls, stream, sub, unit, ch, where }) {
+  const meta = await books.forChapter(sub.id, ch.id).catch(() => null);
+  const base = routeFor(cls.id, stream.id, sub.id, ch.id);
+  if (!meta) {
+    return {
+      title: `Ch ${ch.number} · NCERT book`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
+      html: html`<div class="bk-empty" style="--unit:#${unit.colour}">
+        ${raw(emptyState({ icon: 'book', title: `Read the NCERT chapter here`, text: `Add the PDF of “${ch.title}” from NCERT. ng reads it on this phone, in the same reader as our notes, with In one breath after each section. The file is never uploaded.`, action: `<div class="row" style="gap:var(--s-2);flex-wrap:wrap;justify-content:center"><button class="btn btn--unit" type="button" data-add>${icon('plusSquare')} Add the PDF</button><a class="btn btn--plain" href="${NCERT}" target="_blank" rel="noopener">${icon('external')} Get it from NCERT</a></div>` }))}
+        <input type="file" accept="application/pdf,.pdf" hidden data-file></div>`,
+      mount(el) { wireAdd(el, { sub: sub.id, ch: ch.id }); },
+    };
+  }
+  return bookReader({ meta, where, cls, stream, sub, unit, ch });
+}
+
+/* ---------- the reader, with the book's text ---------- */
+async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
+  const [{ reader }, blocks] = await Promise.all([import('./reader.js'), books.text(meta.id)]);
+  const linked = !!(sub && ch);
+  const notesSrc = linked && ch.items?.notes ? await data.notes(sub, ch.id).catch(() => null) : null;
+  const sections = notesSections(notesSrc);
+  const match = matchSections(blocks, sections); // book block index → notes section index
+  const notesHref = (j) => routeFor(cls.id, stream.id, sub.id, ch.id, 'read') + (j != null && sections[j] ? '/' + encodeURIComponent(sections[j].slug) : '');
+  // where: "n-<notes slug>" = the book section that matches that notes section; a number = a block
+  let jump = null;
+  if (where && where.startsWith('n-')) { const j = sections.findIndex((s) => s.slug === where.slice(2)); for (const [i, jj] of match) if (jj === j) jump = `bk-${i}`; }
+  else if (where && /^\d+$/.test(where)) jump = `bk-${where}`;
+  const colour = unit?.colour || '5A3A22';
+  const back = linked ? routeFor(cls.id, stream.id, sub.id, ch.id) : '#/books';
+
+  const book = {
+    key: linked ? `${sub.id}/${ch.id}` : `books/${meta.id}`,
+    back, colour,
+    title: linked ? ch.title : meta.title,
+    topLabel: 'Book · ',
+    head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc([meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
+    foot: linked ? `<footer class="bk-end hl-skip"><div class="bk-end__k">Done reading? Now on paper</div><p>Close the book, write what you remember on a blank page, then check it.</p><div class="bk-end__row">
+        <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Must know · recall</a>
+        ${ch.items?.cards ? `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}">${icon('cards')} Cards</a>` : ''}
+        <a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'practice')}">${icon('practice')} Practice</a>
+        <a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'paper')}">${icon('paper')} Practice on paper</a>
+        ${notesSrc ? `<a class="btn btn--plain btn--sm" href="${notesHref(null)}">${icon('book')} Our notes</a>` : ''}</div></footer>`
+      : `<footer class="bk-end hl-skip"><p class="t-2">Link this PDF to one of our chapters (My books → ⋯) to see In one breath, Must know and practice beside it.</p></footer>`,
+    switch: notesSrc ? {
+      label: 'Notes',
+      href: (headEl) => {
+        // the notes section that matches the book section on screen (or the nearest one before it)
+        let i = headEl ? Number(headEl.id.replace('bk-', '')) : -1;
+        for (; i >= 0; i--) if (match.has(i)) return notesHref(match.get(i));
+        return notesHref(null);
+      },
+    } : null,
+    jump,
+    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour }); },
+  };
+  return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
+}
+
+/** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
+async function renderBlocks(blocks, { meta, sections, match, notesHref, colour }) {
+  const root = document.createElement('div');
+  root.className = 'prose bk';
+  root.style.setProperty('--unit', `#${colour}`);
+  if (!blocks.length || meta.chars < 300) {
+    root.innerHTML = `<div class="notice">${icon('info')}<div>This PDF is a scan with no text to reflow. Read it page by page: <button class="bk-see" type="button" data-page="1">open page 1</button>.</div></div>`;
+    wirePages(root, meta);
+    return root;
+  }
+  let chunk = 0, page = 0, html = '';
+  const skipTitle = blocks.findIndex((b) => b.k === 'h1');
+  // where each matched book heading's section ends: before the next heading of the same or a higher level
+  const ends = new Map();
+  for (const i of match.keys()) {
+    const lvl = blocks[i].k === 'h2' ? 2 : 3;
+    let e = i + 1; while (e < blocks.length && !((blocks[e].k === 'h2') || (lvl === 3 && blocks[e].k === 'h3') || blocks[e].k === 'h1')) e++;
+    ends.set(e, [...(ends.get(e) || []), i]);
+  }
+  const breathNodes = [];
+  const aside = (j) => { const s = sections[j]; if (!s?.breath) return ''; breathNodes.push(s.breath); return `<aside class="bk-link hl-skip" data-chunk="${chunk}"><div class="bk-link__k">${icon('bolt')} Our notes · in one breath</div><div class="bk-link__t" data-breath="${breathNodes.length - 1}"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">${esc(s.heading)} in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; };
+  blocks.forEach((b, i) => {
+    for (const m of ends.get(i) || []) html += aside(match.get(m));
+    if (i === skipTitle || b.k === 'label') return;
+    if (b.k === 'h2' || b.k === 'h1') chunk++;
+    if (b.p !== page) { const first = !page; page = b.p; if (!first) html += `<div class="bk-pg hl-skip" data-chunk="${chunk}"><button type="button" data-page="${page}">p. ${page}</button></div>`; }
+    const t = esc(b.t), c = ` data-chunk="${chunk}"`;
+    if (b.k === 'h1' || b.k === 'h2') html += `<h2 id="bk-${i}"${c}>${t}</h2>`;
+    else if (b.k === 'h3') html += `<h3 id="bk-${i}"${c}>${t}</h3>`;
+    else if (b.k === 'fig') html += `<button type="button" class="bk-fig hl-skip" data-page="${b.p}"${c}>${icon('eye')}<span><span class="bk-fig__t">${t}</span><span class="bk-fig__s">See the figure on page ${b.p}</span></span></button>`;
+    else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
+    else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
+    else html += `<p${c}>${t}</p>`;
+  });
+  for (const m of ends.get(blocks.length) || []) html += aside(match.get(m));
+  root.innerHTML = html;
+  // In one breath lines are our Markdown (maths, bold): rendered small and safe
+  if (breathNodes.length) {
+    const { inlineHTML } = await import('../markdown.js');
+    await Promise.all([...root.querySelectorAll('[data-breath]')].map(async (n) => { const el = await inlineHTML(breathNodes[Number(n.dataset.breath)].replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1')); n.replaceChildren(...el.childNodes); }));
+  }
+  root._chunks = chunk + 1; root._done = new Set(Array.from({ length: chunk + 1 }, (_, k) => k));
+  wirePages(root, meta);
+  return root;
+}
+
+function wirePages(root, meta) {
+  root.addEventListener('click', (e) => { const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page)); });
+}
+
+/* ---------- a page as printed (figures, tables, equations) ---------- */
+let docCache = null; // { id, doc }
+export async function openPage(meta, n) {
+  const dlg = document.createElement('dialog');
+  dlg.className = 'pv';
+  dlg.innerHTML = `<header class="pv__top"><button class="icon-btn" type="button" data-x aria-label="Close">${icon('x')}</button><span class="pv__n tnum" aria-live="polite"></span><span class="row" style="gap:0"><button class="icon-btn" type="button" data-prev aria-label="Previous page">${icon('chevronLeft')}</button><button class="icon-btn" type="button" data-next aria-label="Next page">${icon('chevronRight')}</button><button class="icon-btn" type="button" data-zoom aria-label="Zoom">${icon('expand')}</button></span></header><div class="pv__scroll"><div class="pv__msg t-2">Opening page…</div><canvas hidden></canvas></div>`;
+  document.body.appendChild(dlg);
+  dlg.showModal();
+  const close = () => setTimeout(() => { dlg.close(); dlg.remove(); }, 0); // after this key press has finished, so the reader under it stays open
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+  dlg.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } });
+  dlg.querySelector('[data-x]').addEventListener('click', close);
+  const canvas = dlg.querySelector('canvas'), scroller = dlg.querySelector('.pv__scroll'), msg = dlg.querySelector('.pv__msg'), label = dlg.querySelector('.pv__n');
+  let zoom = 1, cur = n, task = null;
+  try {
+    if (docCache?.id !== meta.id) { docCache?.doc.destroy(); const blob = await books.pdf(meta.id); if (!blob) throw new Error('missing'); docCache = { id: meta.id, doc: await openPdf(blob) }; }
+  } catch (e) { msg.textContent = navigator.onLine ? 'The original PDF is not on this phone any more.' : 'The page viewer is not saved on this phone yet. Open it once while online.'; return; }
+  const doc = docCache.doc;
+  const show = async (k) => {
+    cur = Math.max(1, Math.min(doc.numPages, k));
+    label.textContent = `Page ${cur} of ${doc.numPages}`;
+    const page = await doc.getPage(cur);
+    const w = scroller.clientWidth - 16, dpr = Math.min(3, window.devicePixelRatio || 1);
+    const base = page.getViewport({ scale: 1 });
+    const scale = (w * zoom) / base.width;
+    const vp = page.getViewport({ scale: scale * dpr });
+    task?.cancel?.();
+    canvas.width = vp.width; canvas.height = vp.height;
+    canvas.style.width = `${Math.round(base.width * scale)}px`; canvas.style.height = `${Math.round(base.height * scale)}px`;
+    task = page.render({ canvasContext: canvas.getContext('2d'), viewport: vp });
+    try { await task.promise; msg.hidden = true; canvas.hidden = false; } catch { /* cancelled by a newer page */ }
+    dlg.querySelector('[data-prev]').disabled = cur <= 1; dlg.querySelector('[data-next]').disabled = cur >= doc.numPages;
+  };
+  dlg.querySelector('[data-prev]').addEventListener('click', () => { show(cur - 1); scroller.scrollTo(0, 0); });
+  dlg.querySelector('[data-next]').addEventListener('click', () => { show(cur + 1); scroller.scrollTo(0, 0); });
+  dlg.querySelector('[data-zoom]').addEventListener('click', (e) => { zoom = zoom === 1 ? 2 : 1; e.currentTarget.innerHTML = icon(zoom === 1 ? 'expand' : 'collapse'); show(cur); });
+  dlg.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); });
+  let sx = null;
+  scroller.addEventListener('touchstart', (e) => { sx = zoom === 1 && e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  scroller.addEventListener('touchend', (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 60) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
+  await show(n);
+}
+
+export { slug };

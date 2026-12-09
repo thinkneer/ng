@@ -25,6 +25,7 @@ const L = {
   mind: () => import('./mind.js'),
   dictionary: () => import('./dictionary.js'),
   library: () => import('./library.js'),
+  books: () => import('./books.js'),
   students: () => import('./students.js'),
 };
 
@@ -55,6 +56,7 @@ export const views = {
   mind: lazy(L.mind, 'mind'),
   dictionary: lazy(L.dictionary, 'dictionary'),
   library: lazy(L.library, 'library'),
+  books: lazy(L.books, 'booksRoute'),
   students: lazy(L.students, 'students'),
   timetable: async (r, ctx) => { const m = await L.timetable(); return r.sub === 'setup' ? m.timetableSetup(r, ctx) : m.timetable(r, ctx); },
   'not-found': async () => ({
