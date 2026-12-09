@@ -272,7 +272,23 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
 }
 
 function wirePages(root, meta) {
-  root.addEventListener('click', (e) => { const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page)); });
+  root.insertAdjacentHTML('beforeend', `<p class="bk-remove hl-skip"><button type="button" class="btn btn--plain btn--sm" data-remove>${icon('trash')} Remove this PDF from this phone</button></p>`);
+  root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-remove]')) { e.preventDefault(); e.stopPropagation(); confirmRemove(meta); return; }
+    const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page));
+  });
+}
+/** Remove a book (to add it again later, or a newer PDF). Other chapters that share the file keep it. */
+async function confirmRemove(meta) {
+  const shared = (await books.list()).filter((b) => b.id !== meta.id && (b.pdf || b.id) === (meta.pdf || meta.id));
+  const s = openSheet({
+    title: 'Remove this PDF?',
+    content: `<p class="t-subhead">It comes off this phone. You can add it again any time from the chapter's <strong>Add NCERT book</strong> button.${shared.length ? ` The same file stays for ${esc(shared.map((b) => b.title).join(', '))}.` : ''} Your highlights stay and come back when you add it again.</p><div class="row mt-4" style="gap:var(--s-2)"><button class="btn btn--plain" type="button" data-close>Keep it</button><button class="btn" type="button" data-yes style="background:var(--danger);color:#fff">Remove</button></div>`,
+  });
+  s.body.querySelector('[data-yes]').addEventListener('click', async () => {
+    s.close(); await books.remove(meta.id); toast('Removed from this phone');
+    go(meta.link ? location.hash.replace(/\/book\/.*$/, '/book') : '#/books');
+  });
 }
 
 /* ---------- a page as printed (figures, tables, equations) ---------- */

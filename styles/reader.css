@@ -256,3 +256,5 @@
 .bk h2.bk-sec::before { display: none; }
 .bk .bk-part { text-align: center; font-weight: 700; letter-spacing: 0.1em; margin: var(--s-8) 0 var(--s-4); text-indent: 0; }
 .bk .bk-stanza { text-align: left; hyphens: manual; -webkit-hyphens: manual; margin-bottom: 1.1em; }
+.bk-remove { margin: var(--s-8) 0 0; text-align: center; }
+.bk-remove .btn { color: var(--ink-2, var(--text-2)); font-family: var(--font-sans); }
