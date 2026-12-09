@@ -1,5 +1,5 @@
 import { html, raw, icon, largeTitle, esc, fmtDate, parseDate, daysBetween, today, toast, haptic, unitBar } from '../ui.js';
-import { data, routeFor, streamless } from '../data.js';
+import { data, routeFor, streamless, patternWord, afterTwelve } from '../data.js';
 import { store } from '../store.js';
 import { subjectAllowed } from '../access.js';
 
@@ -21,7 +21,7 @@ export async function subject(route) {
 
   return {
     title: sub.name, largeTitle: true, tab: 'subjects', back, backLabel: streamless(cls.id) ? cls.name : stream.name, unitColour: sub.colour, wide: true,
-    html: html`${largeTitle(sub.name, { eyebrow: sub.verbatim ? `${cls.name} · book` : `${cls.name} · ${sub.theory_marks} + ${sub.internal_marks} marks`, trailing: `<button class="chip ${store.isMine(sub.id) ? 'is-on' : 'chip--outline'}" type="button" data-mine aria-pressed="${store.isMine(sub.id)}">${icon(store.isMine(sub.id) ? 'check' : 'plusSquare')}<span>${store.isMine(sub.id) ? 'My subject' : 'Add to my subjects'}</span></button>` })}
+    html: html`${largeTitle(sub.name, { eyebrow: sub.verbatim || afterTwelve(cls.id) ? `${cls.name} · book` : `${cls.name} · ${sub.theory_marks} + ${sub.internal_marks} marks`, trailing: `<button class="chip ${store.isMine(sub.id) ? 'is-on' : 'chip--outline'}" type="button" data-mine aria-pressed="${store.isMine(sub.id)}">${icon(store.isMine(sub.id) ? 'check' : 'plusSquare')}<span>${store.isMine(sub.id) ? 'My subject' : 'Add to my subjects'}</span></button>` })}
       <div class="stats mb-4">
         ${days != null && days >= 0 ? raw(`<div class="stat"><div class="stat__value tnum" style="color:#${sub.colour}">${days}</div><div class="stat__label">days to paper · ${fmtDate(sub.exam_date, { day: 'numeric', month: 'short' })}</div></div>`) : ''}
         ${raw(`<div class="stat"><div class="stat__value tnum">${withNotes === totalChapters ? totalChapters : `${withNotes}<span class="t-3" style="font-size:.6em">/${totalChapters}</span>`}</div><div class="stat__label">${withNotes === totalChapters ? 'chapters, all with notes' : 'chapters with notes so far'}</div></div>`)}
@@ -74,5 +74,5 @@ function examCard(cls, stream, sub) {
   const run = store.examSession();
   const mine = run && run.subject === sub.id && Date.now() < (run.endedAt || run.endsAt);
   const href = mine ? run.route : routeFor(cls.id, stream.id, sub.id, 'exam');
-  return `<a class="card continue pressable mb-4" href="${esc(href)}" style="--unit:${mine ? 'var(--danger)' : '#' + sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">${mine ? `Resume paper ${esc(run.paper)}` : 'Exam mode'}</span><span class="continue__sec" style="${mine ? '' : 'color:var(--text-2);font-weight:500'}">${mine ? 'Running · the clock is on' : 'A full 3-hour paper in the board pattern · write on paper'}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+  return `<a class="card continue pressable mb-4" href="${esc(href)}" style="--unit:${mine ? 'var(--danger)' : '#' + sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">${mine ? `Resume paper ${esc(run.paper)}` : 'Exam mode'}</span><span class="continue__sec" style="${mine ? '' : 'color:var(--text-2);font-weight:500'}">${mine ? 'Running · the clock is on' : `A full 3-hour paper in the ${patternWord(cls.id)} pattern · write on paper`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
 }

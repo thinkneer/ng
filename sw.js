@@ -1,11 +1,14 @@
 /* ng service worker.
    - App shell: precached, versioned by CACHE_VERSION (stamped at deploy by scripts/stamp-sw.mjs).
-   - Content (content/**, data/**): stale-while-revalidate so notes, plan and practice work offline once opened.
+   - Content (content/**, data/**): stale-while-revalidate so notes, plan and practice work offline once opened;
+     the lists in FRESH (data/index.json …) are network-first with a 3 s limit, so new chapters show at once.
    - Vendored libraries (vendor/**: KaTeX, marked, DOMPurify, fonts): cache-first, version-pinned.
    Updates: the new worker waits; the page shows "New version available" and posts SKIP_WAITING. */
-const CACHE_VERSION = 'dev51';
+const CACHE_VERSION = 'dev52';
 const SHELL = `ng-shell-${CACHE_VERSION}`;
-const CONTENT = 'ng-content-v1';
+const CONTENT = 'ng-content-v2'; // v2 (Dec 2026): drops the old content cache once
+// Lists that say what exists (chapters, Library, Dictionary): always try the network first so a new chapter shows at once.
+const FRESH = new Set(['data/index.json', 'data/classes.json', 'data/library.json', 'data/dictionary-index.json', 'data/memory.json']);
 const LIBS = 'ng-libs-v1';
 const KEEP = new Set([SHELL, CONTENT, LIBS]);
 
@@ -54,6 +57,7 @@ self.addEventListener('fetch', (event) => {
   // Navigations: serve the cached shell (hash routing means one HTML document)
   if (request.mode === 'navigate') { event.respondWith(shellFirst(request)); return; }
   if (path === 'data/users.json') { event.respondWith(networkFirst(request, CONTENT)); return; } // approvals must show up at once
+  if (FRESH.has(path)) { event.respondWith(freshFirst(request, CONTENT)); return; }
   if (path.startsWith('vendor/')) { event.respondWith(cacheFirst(request, LIBS)); return; }
   if (path.startsWith('content/') || path.startsWith('data/')) { event.respondWith(staleWhileRevalidate(request, CONTENT)); return; }
   // Everything else in the shell: cache, falling back to network (and cache it for next time)
@@ -75,6 +79,18 @@ async function networkFirst(request, cacheName) {
   const cache = await caches.open(cacheName);
   try { const res = await fetch(request, { cache: 'no-store' }); if (res.ok) cache.put(request, res.clone()); return res; }
   catch { return (await cache.match(request, { ignoreSearch: true })) || new Response('{"users":[]}', { headers: { 'Content-Type': 'application/json' } }); }
+}
+
+/** Network first with a 3-second limit; then the saved copy (offline or slow network). */
+async function freshFirst(request, cacheName) {
+  const cache = await caches.open(cacheName);
+  const network = fetch(request, { cache: 'no-cache' }).then((res) => { if (res.ok) cache.put(request, res.clone()); return res; }).catch(() => null);
+  const timeout = new Promise((r) => setTimeout(() => r(null), 3000));
+  const res = await Promise.race([network, timeout]);
+  if (res && res.ok) return res;
+  const cached = await cache.match(request, { ignoreSearch: true });
+  if (cached) return cached;
+  return (await network) || new Response(JSON.stringify({ error: 'offline' }), { status: 504, headers: { 'Content-Type': 'application/json' } });
 }
 
 async function cacheFirst(request, cacheName) {

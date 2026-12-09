@@ -106,7 +106,7 @@ export async function subjectsTab() {
   if (!s.class) return classes();
   const r = await subjectsOf({ classId: s.class, streamId: s.stream || 'general' });
   r.back = null;
-  r.actions = `${classLocked() ? '' : `<a class="icon-btn" href="#/classes" aria-label="Change class">${icon('layers')}</a>`}<button class="icon-btn" type="button" data-search aria-label="Search chapters">${icon('search')}</button>`;
+  r.actions = `${classLocked() ? '' : `<a class="icon-btn" href="#/classes" aria-label="Change class">${icon('layers')}</a>`}<button class="icon-btn" type="button" data-search aria-label="Search">${icon('search')}</button>`;
   return r;
 }
 
