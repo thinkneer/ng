@@ -197,7 +197,10 @@ export function reflow(pages, recipe = null) {
   }
 
   // 3 · reading order on two-column pages: things above the columns, the left column, the right column, the rest
+  //     (a recipe page that mixes the story with an exercise table is not two columns: only "columns": true asks for it,
+  //     otherwise the lines stay in top-to-bottom order, margin lines in their place)
   for (const pg of pages) {
+    if (recipe && !recipe.columns) break;
     const mid = pg.W / 2, segs = pg.segs.filter((s) => !s.side);
     const left = segs.filter((s) => s.x1 < mid + 4), right = segs.filter((s) => s.x0 > mid - 4);
     if (left.length >= 6 && right.length >= 6) {
