@@ -4,6 +4,7 @@
 // content/library/<id>/fulltext.md. Copyright is worked out here from the years, so a work frees itself on 1 January.
 import { html, raw, esc, icon, largeTitle, emptyState, ensureCss } from '../ui.js';
 import { store } from '../store.js';
+import { rights as sharedRights } from '../library-rights.js';
 
 let LIB = null;
 const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
@@ -13,33 +14,15 @@ const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).th
 }).catch((e) => { LIB = null; throw e; }));
 
 const T = {
-  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves' },
-  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में' },
+  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work' },
+  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में' },
 };
 const KIND = {
   en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
   hi: { poem: 'कविता', story: 'कहानी', stories: 'कहानियाँ', novel: 'उपन्यास', play: 'नाटक', essay: 'निबंध', memoir: 'संस्मरण', history: 'इतिहास', interview: 'साक्षात्कार', letter: 'पत्र', travel: 'यात्रा-वृत्तांत', epic: 'महाकाव्य' },
 };
 
-/** Is this work free to show in full? India: 60 years after the author's (and translator's) death; US: 95 years after publication. */
-export function rights(w, lib) {
-  const a = w.by ? lib.authorById.get(w.by) : null;
-  const year = new Date().getFullYear();
-  if (w.rights === 'unknown') return { free: false, why: 'Its source and date are not clear, so we treat it as in copyright.' };
-  if (w.rights === 'translation') return { free: false, why: 'The original may be old, but the English version used in class is a modern translation, which is in copyright.' };
-  const died = a ? a.died : w.died;
-  if (died === null || (died === undefined && w.by_name && !w.year)) return { free: false, why: 'The writer is living or recent, so the work is in copyright.' };
-  const india = Math.max(died != null ? died + 61 : 0, w.t_died ? w.t_died + 61 : 0);
-  const pub = w.t_year || w.year;
-  const us = pub ? pub + 96 : (died != null && died < 1930 ? 0 : Infinity);
-  const from = Math.max(india, us);
-  if (from <= year) return { free: true };
-  if (from === Infinity) return { free: false, why: 'In copyright.' };
-  const parts = [];
-  if (india > year) parts.push(`in India until the end of ${india - 1}`);
-  if (us > year) parts.push(us === Infinity ? 'in the US' : `in the US (where this site is served) until the end of ${us - 1}`);
-  return { free: false, from, why: `In copyright ${parts.join(' and ')}.${from !== Infinity ? ` It can be read in full here from 1 January ${from}.` : ''}` };
-}
+export const rights = (w, lib) => sharedRights(w, lib.authorById);
 
 const initials = (name) => name.replace(/['‘’"]/g, '').split(/[\s.]+/).filter(Boolean).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
 const years = (a) => `${a.born < 1500 ? 'c. ' : ''}${a.born}–${a.died == null ? '' : a.died}`;
@@ -47,7 +30,23 @@ const authorName = (w, lib) => (w.by ? lib.authorById.get(w.by)?.name : w.by_nam
 const colourOf = (w, lib) => (w.by && lib.authorById.get(w.by)?.colour) || (w.lang === 'hi' ? '8D5524' : '34495E');
 const hasText = (w) => !!w.text;
 const textHref = (w) => (w.chapter && !w.full_text ? `${w.chapter}/text` : `#/library/read/${w.id}`);
-const linked = (w) => hasText(w) || !!w.chapter;
+const linked = (w) => hasText(w) || !!w.chapter || !!w.read_on || !!w.lines;
+const inline = (t) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+/** "Read on Hindwi ↗": the best legitimate reading of the whole work on another site (CLAUDE.md §4g). */
+function readOnButtons(w, lib, { first = false } = {}) {
+  const t = T[w.lang];
+  const list = first ? (w.read_on || []).slice(0, 1) : (w.read_on || []);
+  return list.map((r, i) => `<a class="btn ${i === 0 ? 'btn--unit' : 'btn--secondary'} lb-readon" style="--unit:#${colourOf(w, lib)}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" title="${esc(host(r.url))}">${w.lang === 'hi' ? `${esc(r.site)} पर ${t.readOn}` : `${t.readOn} ${esc(r.site)}`} ${icon('external')}${r.what ? `<span class="lb-readon__what">${esc(r.what)}</span>` : ''}</a>`).join('');
+}
+
+/** One famous line, Goodreads-quotes style, always credited to the writer and the work. */
+function quote(q, w, lib, { credit = true } = {}) {
+  const lines = esc(q.text).split('\n').join('<br>');
+  const cite = `— ${esc(authorName(w, lib))}, <cite>${esc(w.title)}</cite>${q.where ? ` (${esc(q.where)})` : ''}`;
+  return `<figure class="lb-q${w.lang === 'hi' ? ' lb-q--hi' : ''}" style="--c:#${colourOf(w, lib)}"><blockquote lang="${w.lang}">${lines}</blockquote>${credit ? `<figcaption>${cite}</figcaption>` : ''}${q.note ? `<p class="lb-q__note">${inline(q.note)}</p>` : ''}</figure>`;
+}
 
 function bookCover(w, lib, { big = false } = {}) {
   const r = rights(w, lib);
@@ -91,7 +90,7 @@ function shelves(lib, forced) {
   return {
     title: 'Library', largeTitle: true, back: '#/classes',
     html: html`${largeTitle('Library', { eyebrow: `${lib.works.length} works · ${lib.authors.length} poets and writers · ${free} to read in full` })}
-      <p class="t-2 mb-4">Books and poems worth reading for their own sake, beside the ones in your syllabus. Works that are free of copyright open in full; the rest have the writer's story and our notes.</p>
+      <p class="t-2 mb-4">Books and poems worth reading for their own sake, beside the ones in your syllabus. Works that are free of copyright open in full; the rest have the writer's story, our notes, their famous lines and a link to read them on a trusted site.</p>
       <div class="segmented mb-6" role="tablist" aria-label="Language">
         ${['en', 'hi'].map((l) => raw(`<a class="segmented__btn" role="tab" href="#/library/${l}" data-lang="${l}" aria-selected="${l === lang}">${T[l].lang}</a>`))}
       </div>
@@ -117,9 +116,11 @@ function bookPage(lib, id) {
   const shelfNames = w.shelves.map((s) => lib.shelves.find((x) => x.id === s)).filter(Boolean).map((s) => `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${s.title}`);
   const actions = [
     hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${t.read}</a>` : '',
+    readOnButtons(w, lib),
     w.chapter ? `<a class="btn btn--secondary" href="${w.chapter}">${icon('note')} ${t.notes}</a>` : '',
   ].join('');
-  const status = hasText(w) ? '' : r.free ? `<p class="lb-status lb-status--free">${t.soon}</p>` : `<p class="lb-status">© ${esc(r.why)}${w.chapter ? ' Our own notes are open.' : ''}</p>`;
+  const famous = w.lines ? `<section class="lb-lines" aria-label="${t.lines}"><h2 class="t-title3 mt-6 mb-3">${t.lines}</h2>${w.lines.map((q) => quote(q, w, lib)).join('')}</section>` : '';
+  const status = hasText(w) ? '' : r.free ? (w.read_on ? '' : `<p class="lb-status lb-status--free">${t.soon}</p>`) : `<p class="lb-status">© ${esc(r.why)}${w.chapter ? ' Our own notes are open.' : ''}${w.read_on ? ' Read it in full on the site below.' : ''}</p>`;
   return {
     title: w.title, back: '#/library/' + w.lang, backLabel: 'Library',
     html: html`<div class="lb-bookpage">
@@ -131,6 +132,8 @@ function bookPage(lib, id) {
         ${w.note ? raw(`<div class="lb-note" data-note></div>`) : ''}
         ${raw(status)}
         <div class="row mt-4" style="gap:var(--s-2);flex-wrap:wrap">${raw(actions)}</div>
+        ${w.read_on && !hasText(w) ? raw(`<p class="t-footnote t-3 mt-2">${t.away}</p>`) : ''}
+        ${raw(famous)}
         <p class="t-footnote t-3 mt-6">${t.shelf}: ${shelfNames.join(' · ')}</p>
       </div></div>`,
     async mount(el) { const n = el.querySelector('[data-note]'); if (n) n.appendChild(await md(w.note)); },
@@ -145,9 +148,18 @@ function writerPage(lib, id) {
   const item = (w) => {
     const r = rights(w, lib);
     const tag = hasText(w) ? `<span class="lb-tag lb-tag--text">${a.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-tag">${a.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : `<span class="lb-tag lb-tag--c">©${r.from && r.from !== Infinity ? ' ' + r.from : ''}</span>`;
-    const body = `<span class="lb-wk__title">${esc(w.title)}</span><span class="lb-wk__meta t-footnote t-2">${esc(KIND[a.lang][w.kind] || w.kind)}${w.year ? ' · ' + w.year : ''}</span>`;
-    // Protected works without our notes are listed without a link for now (admin decision, 8 Dec 2026).
-    return linked(w) || r.free ? `<a class="lb-wk pressable" href="#/library/book/${w.id}">${body}${tag}</a>` : `<div class="lb-wk lb-wk--plain">${body}${tag}</div>`;
+    const head = `<span class="lb-wk__title">${esc(w.title)}</span><span class="lb-wk__meta t-footnote t-2">${esc(KIND[a.lang][w.kind] || w.kind)}${w.year ? ' · ' + w.year : ''}</span>${tag}`;
+    if (!w.read_on && !w.lines) return linked(w) || r.free ? `<a class="lb-wk pressable" href="#/library/book/${w.id}">${head}</a>` : `<div class="lb-wk lb-wk--plain">${head}</div>`;
+    // A "Read on …" card: title, our note, one or two famous lines, the link out (admin decision, 9 Dec 2026).
+    const lines = (w.lines || []).slice(0, 2).map((q) => quote(q, w, lib, { credit: false })).join('');
+    const more = (w.lines || []).length > 2 ? `<a class="lb-card__more t-footnote" href="#/library/book/${w.id}">${t.all} (${w.lines.length}) ›</a>` : '';
+    return `<article class="lb-card" style="--c:#${colourOf(w, lib)}">
+      <a class="lb-wk lb-card__head" href="#/library/book/${w.id}">${head}</a>
+      ${w.note ? `<p class="lb-card__note">${inline(w.note)}</p>` : ''}
+      ${lines}${more}
+      ${!hasText(w) && !w.read_on && !w.chapter ? `<p class="lb-card__off t-footnote t-3">${t.offline}</p>` : ''}
+      <div class="lb-card__actions">${hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${t.read}</a>` : readOnButtons(w, lib, { first: true })}${w.chapter ? `<a class="btn btn--secondary" href="${w.chapter}">${icon('note')} ${a.lang === 'hi' ? 'नोट्स' : 'Notes'}</a>` : ''}</div>
+    </article>`;
   };
   return {
     title: a.name, back: '#/library/' + a.lang, backLabel: 'Library',
@@ -159,7 +171,8 @@ function writerPage(lib, id) {
       <div class="lb-bio" data-bio></div>
       ${a.portrait ? raw(`<p class="t-footnote t-3">Portrait: ${esc(a.portrait.title)}, ${esc(a.portrait.creator)}${a.portrait.date ? ', ' + esc(a.portrait.date) : ''}. Public domain, via Wikimedia Commons.</p>`) : ''}
       <h2 class="t-title3 mt-6 mb-2">${t.works}</h2>
-      <div class="lb-wks">${raw(works.map(item).join(''))}</div>`,
+      <div class="lb-wks">${raw(works.map(item).join(''))}</div>
+      ${works.some((w) => w.read_on) ? raw(`<p class="t-footnote t-3 mt-4">${t.away}</p>`) : ''}`,
     async mount(el) { el.querySelector('[data-bio]').appendChild(await md(a.bio)); },
   };
 }
