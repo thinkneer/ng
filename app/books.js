@@ -308,7 +308,7 @@ export function reflow(pages, recipe = null) {
         else { push(); cur = { k, t: s.t, p: pg.n, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0 }; prev = s; pageStart = false; continue; }
       } else if (cur && cur.k === k && (k === 'p' || k === 'small')) {
         const gap = s.y - prev.y;
-        if (pageStart || gap < 0) join = !ends(cur.t); // a new page or column: carry on a sentence that did not finish
+        if (pageStart || gap < 0) join = !ends(cur.t) || (play && !!cur.who); // a new page or column: carry on a sentence that did not finish (a play: the speech, until the next speaker)
         else {
           // a short line ends a paragraph, unless this line is as narrow (text set beside a picture)
           const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : Math.min(right, s.x1) - 3 * body) && ends(prev.t);
