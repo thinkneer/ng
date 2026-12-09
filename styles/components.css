@@ -612,3 +612,12 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 }
 .prose:has(.ce-plate) .breath-line { padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: color-mix(in srgb, #E0B400 10%, var(--surface)); border: 1px dashed color-mix(in srgb, #E0B400 60%, transparent); }
 .prose:has(.ce-plate) .breath-line strong:first-child { display: block; font: 700 var(--fs-caption)/1.3 var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--tip-text, inherit); }
+
+/* ---------- Home ---------- */
+.home-search { display: flex; align-items: center; gap: var(--s-3); width: 100%; padding: 0.8rem var(--s-4); margin-bottom: var(--s-2);
+  border: 1px solid var(--separator-strong); border-radius: var(--r-lg, 18px); background: var(--surface); box-shadow: var(--shadow-1);
+  color: var(--text-2); font: inherit; font-size: var(--fs-body); text-align: left; cursor: pointer; }
+.home-search:hover { border-color: var(--accent); }
+.home-search svg { width: 1.2rem; height: 1.2rem; color: var(--accent-text); flex: 0 0 auto; }
+.home-search .kbd { margin-left: auto; }
+.option .badge svg { width: 0.75rem; height: 0.75rem; vertical-align: -1px; }

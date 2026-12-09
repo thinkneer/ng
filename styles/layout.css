@@ -133,7 +133,13 @@
   .side-link[aria-current="page"] svg { color: var(--accent-text); }
   .side-link .dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--unit, var(--text-3)); flex: 0 0 auto; margin-left: 0.3rem; margin-right: 0.3rem; }
   .side-link .kbd { margin-left: auto; }
-  .sidebar__foot { margin-top: auto; padding: var(--s-3) var(--s-2) 0; font-size: var(--fs-caption); color: var(--text-3); }
+  .side-search { display: flex; align-items: center; gap: var(--s-2); width: 100%; margin: 0 0 var(--s-3); padding: 0.5rem var(--s-3); min-height: 2.5rem;
+    border: 1px solid var(--separator-strong); border-radius: var(--r-md, 12px); background: var(--surface); color: var(--text-2); font: inherit; font-size: var(--fs-subhead); cursor: pointer; text-align: left; }
+  .side-search:hover { border-color: var(--accent); }
+  .side-search svg { width: 1.05rem; height: 1.05rem; }
+  .side-search .kbd { margin-left: auto; }
+  .sidebar__spacer { flex: 1 1 auto; min-height: var(--s-4); }
+  .sidebar__foot { padding: var(--s-3) var(--s-2) 0; font-size: var(--fs-caption); color: var(--text-3); }
   .topbar { height: var(--topbar-h); padding-top: 0; }
   .topbar__start .back { display: inline-flex; }
   .view { max-width: 50rem; }

@@ -88,7 +88,7 @@ function shelves(lib, forced) {
   }).join('');
   const writers = lib.authors.filter((a) => a.lang === lang);
   return {
-    title: 'Library', largeTitle: true, back: '#/classes',
+    title: 'Library', largeTitle: true, back: '#/home',
     html: html`${largeTitle('Library', { eyebrow: `${lib.works.length} works · ${lib.authors.length} poets and writers · ${free} to read in full` })}
       <p class="t-2 mb-4">Books and poems worth reading for their own sake, beside the ones in your syllabus. Works that are free of copyright open in full; the rest have the writer's story, our notes, their famous lines and a link to read them on a trusted site.</p>
       <div class="segmented mb-6" role="tablist" aria-label="Language">

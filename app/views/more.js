@@ -26,12 +26,9 @@ async function hub() {
     html: html`${largeTitle('More')}
       <div class="list">
         ${listItem({ href: '#/more/settings', title: 'Class, subjects & appearance', sub: cls, leading: icon('settings'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
+        ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Chapters read, recall cards learnt; export or import', leading: icon('progress'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/timetable', title: 'Timetable', sub: 'Your study week, sessions kept and streak', leading: icon('calendar'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ href: '#/mind', title: 'Mind tools', sub: 'Ideas that change how you study, with a task on paper', leading: icon('mind'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ href: '#/library', title: 'Library', sub: 'English and Hindi books, poets and writers; free classics in full', leading: icon('layers'), leadingStyle: 'background:#5A3A22;color:#FBF4E4' })}
         ${listItem({ href: '#/books', title: 'My books', sub: 'Your NCERT chapter PDFs, read inside ng; kept only on this phone', leading: icon('book'), leadingStyle: 'background:#2F6FDE;color:#fff' })}
-        ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes, for all classes', leading: icon('book'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ href: '#/plan', title: 'Board plan', sub: 'Days left to each paper', leading: icon('plan'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${pwa.installable ? listItem({ href: '#/more/install', title: 'Install app', sub: 'Full-screen, works offline', leading: icon('install'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }) : ''}
       </div>
       ${session()?.role === 'admin' ? html`<div class="list__header">Admin</div><div class="list">${listItem({ href: '#/admin', title: 'Admin dashboard', sub: 'Approve requests · pause members', leading: icon('lock'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}${listItem({ href: '#/students', title: 'Teachers & students', sub: 'Groups · each student’s papers, marks and streak', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}</div>`
@@ -44,7 +41,7 @@ async function hub() {
       <div class="list">
         ${listItem({ href: '#/more/about', title: 'About ng & privacy', sub: 'What is stored, and where', leading: icon('info'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
       </div>
-      <p class="t-footnote t-3 mt-6 center">ng · CBSE board prep · members only</p>`,
+      <p class="t-footnote t-3 mt-6 center">ng · free study app · members only</p>`,
   };
 }
 
@@ -69,7 +66,7 @@ async function settings() {
       </div>
       <div class="list__header">Data</div>
       <div class="list">
-        ${listItem({ href: '#/progress', title: 'Export or import progress', sub: 'JSON file, works without an account', leading: icon('download'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
+        ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Export or import your progress as a file', leading: icon('download'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ title: 'Clear everything on this device', sub: 'Settings, tracker and your notes', leading: icon('trash'), leadingStyle: 'background:var(--danger-soft);color:var(--danger)', attrs: 'data-reset', chevron: false })}
       </div>`,
     mount(el) {
@@ -87,7 +84,7 @@ async function settings() {
         const backup = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('ng.')) backup[k] = localStorage.getItem(k); }
         for (const k of Object.keys(backup)) localStorage.removeItem(k);
         toast('Cleared this device', { action: 'Undo', duration: 6000, onAction: () => { for (const [k, v] of Object.entries(backup)) localStorage.setItem(k, v); location.reload(); } });
-        setTimeout(() => { if (!localStorage.getItem('ng.settings')) location.hash = '#/today'; }, 6100);
+        setTimeout(() => { if (!localStorage.getItem('ng.settings')) location.hash = '#/home'; }, 6100);
       });
     },
   };

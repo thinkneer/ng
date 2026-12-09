@@ -21,37 +21,36 @@ const topbarStart = $('#topbar-start');
 const topbarEnd = $('#topbar-end');
 
 const TABS = [
+  { id: 'home', label: 'Home', href: '#/home', icon: 'home' },
   { id: 'today', label: 'Today', href: '#/today', icon: 'today' },
-  { id: 'subjects', label: 'Subjects', href: '#/subjects', icon: 'subjects' },
   { id: 'practice', label: 'Practice', href: '#/practice', icon: 'practice' },
-  { id: 'progress', label: 'Progress', href: '#/progress', icon: 'progress' },
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
+/** Which tab / side link a screen belongs to. */
+const TAB_OF = { subjects: 'today', timetable: 'today', plan: 'today', recall: 'today', cards: 'today', progress: 'more', mind: 'home', library: 'library', dictionary: 'dictionary', books: 'home', classes: 'home' };
 
 function renderTabbar(active) {
-  $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${active === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
+  const a = { library: 'home', dictionary: 'home' }[active] || active;
+  $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${a === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
 }
 
 async function renderSidebar(active, route) {
   const s = store.settings;
-  const subjects = s.class ? await data.liveSubjects(s.class, s.stream) : [];
+  const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
   const link = (href, label, ic, id, extra = '') => `<a class="side-link" href="${href}" ${active === id ? 'aria-current="page"' : ''} ${extra}>${icon(ic)}<span>${esc(label)}</span></a>`;
   $('#sidebar').innerHTML = `
-    <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">CBSE board prep</div></div></div>
-    ${link('#/today', 'Today', 'today', 'today')}
-    <a class="side-link" href="#/timetable" ${active === 'timetable' ? 'aria-current="page"' : ''}>${icon('calendar')}<span class="side-link__two"><span>Timetable</span><span class="side-link__sub" data-tt-side></span></span></a>
-    ${link('#/plan', 'Board plan', 'plan', 'plan')}
+    <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">Study app · read, recall, write</div></div></div>
+    <button class="side-search" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
+    ${link('#/home', 'Home', 'home', 'home')}
+    <a class="side-link" href="#/today" ${active === 'today' && !route?.subjectId ? 'aria-current="page"' : ''}>${icon('today')}<span class="side-link__two"><span>Today</span><span class="side-link__sub" data-tt-side></span></span></a>
     ${link('#/practice', 'Practice', 'practice', 'practice')}
-    ${link('#/progress', 'Progress', 'progress', 'progress')}
-    ${link('#/mind', 'Mind tools', 'mind', 'mind')}
-    ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
     ${link('#/library', 'Library', 'layers', 'library')}
-    <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Subjects'}</div>
+    ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
+    <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
     ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
-    ${link('#/subjects', 'All subjects', 'subjects', 'subjects')}
-    <div class="sidebar__section">More</div>
-    <button class="side-link" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
-    ${link('#/more', 'Settings & about', 'settings', 'more')}
+    ${s.class ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
+    <div class="sidebar__spacer"></div>
+    ${link('#/more', 'Settings & account', 'settings', 'more')}
     <div class="sidebar__foot">Free · members only · no ads</div>`;
   fillSideTimetable();
 }
@@ -61,7 +60,7 @@ async function fillSideTimetable() {
   try {
     const T = await import('./timetable.js');
     const tt = T.getTimetable();
-    if (!tt) { slot.textContent = 'Make yours · 1 min'; return; }
+    if (!tt) { slot.textContent = ''; return; }
     const ctx = await T.context();
     const { now, next } = T.nowAndNext(tt, ctx);
     const sc = T.score(tt, ctx);
@@ -96,13 +95,13 @@ async function render(route) {
   const check = () => (sessionChecked ||= dbMode ? verifyDbSession() : verifySession());
   if (!PUBLIC_ROUTES.has(route.name)) {
     const s = await check();
-    if (!s) { sessionChecked = null; route = { name: 'signin', next: location.hash || '#/today', seg: [] }; }
+    if (!s) { sessionChecked = null; route = { name: 'signin', next: location.hash || '#/home', seg: [] }; }
     else if (s.pending) { sessionChecked = null; route = { name: 'awaiting', profile: s.pending, seg: [] }; }
     else if (s.must_change) { location.replace('#/reset'); return; } // temporary password from the admin: choose your own first
     else if (dbMode && !syncStarted) { syncStarted = true; import('./sync.js').then((m) => m.startSync()).catch(() => {}); } // progress summary for teachers
   } else if (['signin', 'login', 'request', 'access', 'awaiting'].includes(route.name) && (dbMode || store.get('session', null))) {
     const s = await check();
-    if (s && !s.pending) { location.replace('#/today'); return; }
+    if (s && !s.pending) { location.replace('#/home'); return; }
     if (s?.pending && route.name !== 'awaiting') { sessionChecked = null; route = { name: 'awaiting', profile: s.pending, seg: [] }; }
     if (!s) sessionChecked = null;
   }
@@ -124,8 +123,8 @@ async function render(route) {
   currentCleanup?.();
   currentCleanup = null;
   // Tab / sidebar
-  const tab = result.tab || route.name;
-  renderTabbar(tab === 'timetable' || tab === 'mind' ? 'today' : tab);
+  const tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  renderTabbar(tab);
   renderSidebar(tab, route);
   // Top bar
   topbarTitle.textContent = result.title || '';

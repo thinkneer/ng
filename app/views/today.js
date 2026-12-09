@@ -3,9 +3,7 @@ import { data, routeFor, className } from '../data.js';
 import { store } from '../store.js';
 import { pwa } from '../pwa.js';
 import { summary as recallSummary } from '../recall.js';
-import { isDbMode, session } from '../auth.js';
 import * as T from '../timetable.js';
-import { mindTools, toolOfTheDay } from './mind.js';
 
 /** Today's timetable at a glance: the session now or next, with one tap to start or to say it's done. */
 async function timetableCard(tt, s) {
@@ -30,8 +28,7 @@ function greeting() {
 export async function today() {
   const s = store.settings;
   if (!s.class) return welcome();
-  const [subjects, exams, tools] = await Promise.all([data.liveSubjects(s.class, s.stream), data.examsFor(s.class, s.stream).catch(() => null), mindTools().catch(() => [])]);
-  const tool = toolOfTheDay(tools);
+  const [subjects, exams] = await Promise.all([data.liveSubjects(s.class, s.stream), data.examsFor(s.class, s.stream).catch(() => null)]);
   const order = (id) => { const p = exams?.papers?.find((x) => x.subject === id); return p ? p.date : '9999'; };
   const mine = subjects.filter((x) => store.isMine(x.id)).sort((a, b) => order(a.id).localeCompare(order(b.id)));
   const t0 = todayDate();
@@ -43,8 +40,6 @@ export async function today() {
   const todayStr = fmtDate(t0, { weekday: 'long', day: 'numeric', month: 'long' });
   const last = store.get('reader.last', null);
   const rs = recallSummary();
-  const dbMode = await isDbMode();
-  const staff = ['admin', 'teacher'].includes(session()?.role);
   // Cards for today: the chapter being read + picture cards due on the Leitner schedule
   const lastSub = last && mine.find((m) => m.id === last.sub);
   const lastCh = lastSub && data.chapterOf(lastSub, last.ch).chapter;
@@ -59,7 +54,7 @@ export async function today() {
     html: html`${largeTitle(greeting(), { eyebrow: todayStr })}
       ${raw(ttCard)}
       ${next ? raw(`
-      <a class="card card--hero pressable" href="#/plan" style="--unit:#${nextSubj?.colour || '1F5FAD'}">
+      <a class="card card--hero pressable" href="${routeFor(s.class, s.stream, next.subject)}" style="--unit:#${nextSubj?.colour || '1F5FAD'}">
         <div class="row row--between">
           <div>
             <div class="t-footnote" style="opacity:.85;font-weight:600;text-transform:uppercase;letter-spacing:.04em">Next paper · ${esc(next.name)}</div>
@@ -70,6 +65,8 @@ export async function today() {
         </div>
       </a>`) : (boardYear ? raw(`<div class="card"><div class="t-headline">No upcoming papers</div><p class="t-2 t-subhead mt-2">Your board papers are done, or this year's date sheet is not out yet.</p></div>`) : '')}
 
+      ${papers.length > 1 || exams?.practical_window ? raw(`<div class="card card--pad-0 mt-3"><div class="list" style="box-shadow:none;border:0">${papers.slice(1).map((p) => `<a class="list__item has-leading" href="${routeFor(s.class, s.stream, p.subject)}" style="--unit:#${mine.find((m) => m.id === p.subject)?.colour || '8795AB'}"><span class="list__leading">${icon('calendar')}</span><span class="list__body"><span class="list__title">${esc(p.name)}</span><span class="list__sub">${fmtDate(p.date, { weekday: 'short', day: 'numeric', month: 'short' })}${p.start ? ' · ' + esc(p.start) : ''}</span></span><span class="list__trailing tnum" style="font-weight:700;color:var(--unit)">${p.days} d</span></a>`).join('')}${exams?.practical_window ? `<div class="list__item t-2 t-footnote">Practical window: ${fmtDate(exams.practical_window.start, { day: 'numeric', month: 'short' })} – ${fmtDate(exams.practical_window.end, { day: 'numeric', month: 'short' })}. The gap days before each paper belong to that subject.</div>` : ''}</div></div>`) : ''}
+
       <div class="section-head"><h2>Recall</h2></div>
       <a class="card continue pressable" href="#/recall">
         <span class="list__leading" style="--unit:${rs.due ? 'var(--accent)' : '#8795AB'}">${raw(icon('bolt'))}</span>
@@ -78,7 +75,6 @@ export async function today() {
       </a>
       ${curCards || rs.cardsDue ? raw(`<a class="card continue pressable mt-3" href="#/cards/today" style="--unit:#${curCards ? last.colour : '0E8A7E'}"><span class="list__leading">${icon('cards')}</span><span class="continue__main"><span class="continue__title">Cards for today</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${[rs.cardsDue ? `${rs.cardsDue} due` : '', curCards ? `Ch ${lastCh.number} · ${esc(lastCh.title)}` : ''].filter(Boolean).join(' · ')} · swipe through</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${saved ? raw(`<a class="card continue pressable mt-3" href="#/cards/mine" style="--unit:#B0204F"><span class="list__leading">${icon('heart')}</span><span class="continue__main"><span class="continue__title">My cards</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${saved} saved</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
-      ${tool ? raw(`<a class="card mind-day pressable mt-3" href="#/mind/${esc(tool.id)}" style="--unit:#${esc(tool.colour)}"><span class="mind-day__art" id="mind-day-art" aria-hidden="true"></span><span class="mind-day__main"><span class="mind-day__head">${icon('mind')}<span>Mind tool of the day</span></span><span class="mind-day__title">${esc(tool.title)}</span><span class="mind-day__line">${esc(tool.line)}</span><span class="mind-day__more">For your exams ${icon('chevronRight')}</span></span></a>`) : ''}
       ${trick ? raw(`<div class="card trick mt-3" id="trick" style="--unit:#${trick.colour}"><div class="trick__head">${icon('sparkle')}<span>Trick of the day</span><span class="trick__ch">${esc(trick.sub.short || trick.sub.name)} · Ch ${trick.ch.number}</span></div><div class="trick__body" aria-live="polite"><span class="skeleton" style="display:block;height:1.4em;width:70%"></span><span class="skeleton mt-2" style="display:block;height:1em;width:90%"></span></div></div>`) : ''}
       ${last ? raw(`<div class="section-head"><h2>Continue reading</h2></div>
       <a class="card continue pressable" href="${routeFor(last.cls, last.stream, last.sub, last.ch, 'read')}" style="--unit:#${last.colour}">
@@ -101,7 +97,6 @@ export async function today() {
       <p class="t-footnote t-3 mt-8">Board dates from the CBSE date sheet${exams?.date_checked ? `, checked ${fmtDate(exams.date_checked, { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}. Recheck on cbse.gov.in.</p>`,
     mount(el) {
       if (trick) fillTrick(el.querySelector('#trick'), trick);
-      if (tool) import('../markdown.js').then((m) => m.cleanSvg(tool.svg)).then((svg) => { const box = el.querySelector('#mind-day-art'); if (box) box.innerHTML = svg; }).catch(() => {});
       el.querySelector('[data-install]')?.addEventListener('click', () => pwa.promptInstall());
       el.querySelector('[data-install-later]')?.addEventListener('click', () => { store.setFlag('install-dismissed', true); el.querySelector('#install-card')?.remove(); });
     },

@@ -1,5 +1,5 @@
 // Hash router. Routes:
-//   #/  #/today  #/subjects  #/classes  #/plan  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/library[/book|writer|read/<id>]  #/books[/<id>]
+//   #/ = #/home (everything, every class)  #/today (the member's class)  #/subjects  #/classes  #/plan (→ Today)  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/library[/book|writer|read/<id>]  #/books[/<id>]
 //   #/<class>                        class 9–10, hvac and feynman → subject list; 11–12 → stream picker
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>[/<stream>]/<subject>   chapter list
@@ -9,7 +9,8 @@ import { streamless } from './data.js';
 export function parseHash(hash = location.hash) {
   const raw = hash.replace(/^#\/?/, '').replace(/\/+$/, '');
   const seg = raw.split('/').filter(Boolean).map(decodeURIComponent);
-  if (seg.length === 0 || seg[0] === 'today') return { name: 'today', seg };
+  if (seg.length === 0 || seg[0] === 'home') return { name: 'home', seg };
+  if (seg[0] === 'today') return { name: 'today', seg };
   const top = seg[0];
   if (/^(9|10|11|12|hvac|feynman)$/.test(top)) {
     const classId = top;
