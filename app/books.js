@@ -153,7 +153,7 @@ const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4}
 // plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
 const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
 const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))?:$/;
-const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Za-z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
 /** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
 /** a stage direction printed with the name ("Iqbal (a little loudly):") goes before the speech */
 const direction = (t) => (String(t).match(/\(([^()]{1,40})\)\s*:?$/) || [])[1] || '';
