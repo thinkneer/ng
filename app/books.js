@@ -150,6 +150,13 @@ function segments(items, vp, Util) {
 const NUM_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
 const FIG = /^(fig(ure)?\.?|FIGURE)\s*\d+(\.\d+)*[a-z]?\b/i;
 const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4})?$|^\d{4}\s*[-–]\s*\d{2,4}$|^not to be republished$|^©\s*ncert|\.indd\b|^\d{1,2}-[a-z]{3}-\d{2}/i;
+// plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
+const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
+const WHO = /^[A-Za-z][A-Za-z. ]{0,28}:$/;
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Z](?: ?[A-Za-z]){1,18}):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+/** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
+const speaker = (t) => t.replace(/:$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
+  .toLowerCase().replace(/(^|[\s.])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 const LABEL = /^(chapter|unit|lesson)\s+([a-z]+|\d+)$/i;
 const SIDE_HEAD = /^(summary|exercises?|points to ponder|additional exercises|activity\s*[\d.]*|example\s*[\d.]+|solution|what you have learnt|questions|in-?text questions|think and act|let us recall|keywords?|key terms|glossary)\s*:?$/i;
 
@@ -177,7 +184,7 @@ export function reflow(pages, recipe = null) {
   const edge = (s, pg) => s.y < pg.H * 0.1 || s.y > pg.H * 0.82;
   for (const pg of pages) pg.segs = pg.segs.filter((s) => !BOILER.test(s.t)
     && !(/^[\divxlc]{1,4}$/i.test(s.t) && /\d/.test(s.t) && (edge(s, pg) || s.size < body * 0.95))
-    && !(N > 3 && seen.get(key(s.t)) >= repeat && s.t.length < 60 && (edge(s, pg) || s.size < body * 0.95)));
+    && !(N > 3 && !(recipe?.play && WHO.test(s.t)) && seen.get(key(s.t)) >= repeat && s.t.length < 60 && (edge(s, pg) || s.size < body * 0.95)));
 
   // 2 · side notes (margin glossaries, "Did you know" strips): lines wholly outside the page's main text column
   for (const pg of pages) {
@@ -207,10 +214,11 @@ export function reflow(pages, recipe = null) {
     // a line matches an anchor when it starts with it and the anchor ends a word ("II" is not "II Would…" … unless it is the whole line)
     const at = (s, a) => { if (!a) return false; const t = normLine(s.t), n = normLine(a); return t === n || (n.length > 3 && t.startsWith(n)); };
     let on = !recipe.start_after && !recipe.start_at, done = false, skipping = null, nextSkip = 0;
+    const play = !!recipe.play; // a play: speaker names and "ACT II" sit outside the text column, so anchors are tested on them too
     for (const pg of pages) {
       const inRange = pg.n >= p0 && pg.n <= p1;
       pg.segs = pg.segs.filter((s) => {
-        if (!inRange || done || s.side) return false;
+        if (!inRange || done || (s.side && !play)) return false;
         if (!on) { if (at(s, recipe.start_at)) on = true; else if (at(s, recipe.start_after)) { on = true; return false; } else return false; }
         if (at(s, recipe.end_before)) { done = true; return false; }
         if (at(s, recipe.end_after)) { done = true; return true; }
@@ -220,6 +228,7 @@ export function reflow(pages, recipe = null) {
         const k = list.findIndex((x, i) => i >= nextSkip && at(s, x.from));
         if (k >= 0) { skipping = list[k]; nextSkip = k + 1; return false; }
         if ((recipe.drop || []).some((d) => at(s, d))) return false;
+        if (s.side) { if (play && (WHO.test(s.t) || ACT.test(s.t))) s.side = false; else return false; } // a play keeps its speakers and acts
         return true;
       });
     }
@@ -234,10 +243,12 @@ export function reflow(pages, recipe = null) {
   }
 
   // 5 · classify each line
-  const verse = !!recipe?.verse;
+  const verse = !!recipe?.verse, play = !!recipe?.play;
   const kindOf = (s, body) => {
     const t = s.t, r = s.size / body;
     if (/^[IVX]{1,5}$/.test(t)) return 'h2'; // part numbers of a story: I, II, III
+    if (play && ACT.test(t)) return 'h2';
+    if (play && WHO.test(t)) return 'who';
     if (FIG.test(t)) return 'fig';
     if (LABEL.test(t)) return 'label';
     if (r >= 1.45 && t.length < 140) return 'h1';
@@ -255,17 +266,20 @@ export function reflow(pages, recipe = null) {
 
   // 6 · join lines into paragraphs (verse: one line each, a stanza break where the gap is wide)
   const blocks = [];
-  let cur = null, prev = null;
+  let cur = null, prev = null, who = null;
   const ends = (t) => /[.?!:;”"’')\]]$/.test(t);
-  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, ...(cur.gap ? { gap: true } : {}) }); } cur = null; };
+  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, ...(cur.gap ? { gap: true } : {}), ...(cur.who ? { who: cur.who } : {}) }); } cur = null; };
   for (const pg of pages) {
     const rights = pg.segs.filter((s) => s.t.length > 30).map((s) => s.x1).sort((a, b) => a - b);
     const right = rights.length ? rights[Math.floor(rights.length * 0.9)] : pg.W;
     let pageStart = true;
-    for (const s of pg.segs) {
+    for (let s of pg.segs) {
       const k = kindOf(s, pg.body);
       const body = pg.body;
       let join = false;
+      const inline = play && k === 'p' && s.t.match(WHO_INLINE); // a label printed on the same line as its speech
+      if (inline) { push(); who = speaker(inline[1]); s = { ...s, t: inline[2] }; }
+      else if (k === 'who') { push(); who = speaker(s.t); prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
       if (k === 'v') {
         // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
         const gap = prev && !pageStart ? s.y - prev.y : 0;
@@ -279,12 +293,12 @@ export function reflow(pages, recipe = null) {
           const indent = s.x0 > prev.x0 + 1.2 * body && !short && ends(prev.t); // text wrapped round a picture shifts its edge without starting a paragraph
           join = gap < (recipe?.stanzas ? 1.45 : 2.0) * Math.max(s.size, prev.size) && !short && !indent; // stanzas: a slightly wider gap is a new stanza
         }
-      } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart && !/^[IVX]{1,5}$/.test(s.t)) {
+      } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart && !/^[IVX]{1,5}$/.test(s.t) && !(play && ACT.test(s.t))) {
         join = s.y - prev.y < 1.8 * s.size && !/^\d+(\.\d+)+\s/.test(s.t);
       }
       if (join) {
         cur.t = /[a-z]-$/.test(cur.t) && /^[a-z]/.test(s.t) ? cur.t.slice(0, -1) + s.t : `${cur.t} ${s.t}`;
-      } else { push(); cur = { k, t: s.t, p: pg.n }; }
+      } else { push(); cur = { k, t: s.t, p: pg.n }; if (who && k === 'p') cur.who = who; who = null; }
       prev = s; pageStart = false;
       if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3' && k !== 'v') { push(); }
     }

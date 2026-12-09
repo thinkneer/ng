@@ -257,6 +257,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     else if (b.k === 'fig') html += `<button type="button" class="bk-fig hl-skip" data-page="${b.p}"${c}>${icon('eye')}<span><span class="bk-fig__t">${t}</span><span class="bk-fig__s">See the figure on page ${b.p}</span></span></button>`;
     else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
     else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
+    else if (b.who) html += `<p class="bk-speech"${c}><b class="bk-who hl-skip">${esc(b.who)}</b> ${t}</p>`; // a play: who speaks, then the speech
     else html += `<p${stanzas ? ' class="bk-stanza"' : ''}${c}>${t}</p>`;
   });
   for (const m of ends.get(blocks.length) || []) html += aside(match.get(m));

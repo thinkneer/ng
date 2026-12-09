@@ -15,7 +15,8 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
    in the book (may be inside a paragraph) and the start of the notes heading. Skip notes sections that are not part of
    the text (characters, themes, language corner).
 5. Poems: `"stanzas": true` when stanzas are set as wrapped lines (Kaveri), `"verse": true` when each printed line is a verse line.
-6. Check it: `node scripts/build-index.mjs`, then add the PDF in the app (`node scripts/serve.mjs 4173 --test`, open
+6. Plays: `"play": true`. Speaker names in the left margin ("Peter:", or a label on the same line as the speech) become a bold name before the speech, and "ACT II" / "SCENE 1" lines become headings. Anchors are also tested on margin lines, so `skip` and `end_before` can use "ACT II" or "Check Your Understanding". A `sections` anchor is the first words of the speech, not the speaker's name. Skip the cast list with `start_at` (e.g. the first ACT line) or a `skip` box.
+7. Check it: `node scripts/build-index.mjs`, then add the PDF in the app (`node scripts/serve.mjs 4173 --test`, open
    `#/<class>/…/<chapter>/book`) and read it on a 390 px screen. Set `checked` to today.
 
 ## Recipes
