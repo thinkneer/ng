@@ -25,5 +25,23 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 |---|---|---|---|
 | Class 9 English · prose-02 The Pot Maker | iebe102 | 2–9 | 2026-12-09 |
 | Class 9 English · poem-02 Gifts of Grace | iebe102 | 26–27 | 2026-12-09 |
+| Class 9 English · prose-01 How I Taught My Grandmother to Read | iebe101 | 2–9 | 2026-12-09 |
+| Class 9 English · poem-01 Bharat Our Land | iebe101 | 24–25 | 2026-12-09 |
+| Class 9 English · prose-03 Winds of Change | iebe103 | 2–5 | 2026-12-09 |
+| Class 9 English · poem-03 Canvas of Soil | iebe103 | 19 | 2026-12-09 |
+| Class 9 English · prose-04 Vitamin-M | iebe104 | 2–13 | 2026-12-09 |
+| Class 9 English · poem-04 I Cannot Remember My Mother | iebe104 | 31 | 2026-12-09 |
+| Class 9 English · prose-05 The World of Limitless Possibilities | iebe105 | 2–7 | 2026-12-09 |
+| Class 9 English · poem-05 Nine Gold Medals | iebe105 | 20–22 | 2026-12-09 |
+| Class 9 English · poem-06 A Friend Found in Music | iebe106 | 26 | 2026-12-09 |
+| Class 9 English · prose-06 Twin Melodies (play mode) | iebe106 | 2–13 | 2026-12-09 |
+| Class 9 English · prose-07 Carrier of Words | iebe107 | 2–8 | 2026-12-09 |
 
-Next: the other Class 9 Kaveri units (iebe101, iebe103 … iebe108) once Niyaz attaches the PDFs; then Class 12 subjects.
+Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with the real `reflow()` and in the app at 390 px):
+- A text with several *Check Your Understanding* boxes lists one skip per box, in order (Vitamin-M: to `II`, then to `III`).
+- Interviews and plays: `"play": true` keeps speaker labels; a section anchor is then the first words of the speech, not the name.
+- Units hold more than our chapters: *The Last Leaf* (iebe103), *Words* (iebe107) and all of iebe108 have no notes chapter yet, so no recipe.
+- Still open (reader, not recipes): on a page where a recipe keeps under 300 characters the body size is not recomputed,
+  so a few Twin Melodies speeches (p2, p6) show as headings; a picture that narrows the text (iebe104 p3) breaks paragraphs.
+
+Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if Niyaz wants them; then Class 12 subjects.

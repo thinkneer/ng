@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "iebe106",
+  "book": "Kaveri (NCERT, Class 9 English), Unit 6",
+  "pages": [
+    2,
+    13
+  ],
+  "end_after": "CURTAIN DOWN",
+  "skip": [
+    {
+      "from": "Check Your Understanding",
+      "to": "ACT II"
+    },
+    {
+      "from": "Check Your Understanding",
+      "to": "ACT III"
+    }
+  ],
+  "sections": [
+    {
+      "at": "ACT I",
+      "notes": "Act I: the rehearsal and the secret"
+    },
+    {
+      "at": "ACT II",
+      "notes": "Act II: the dinner-table clash"
+    },
+    {
+      "at": "ACT III",
+      "notes": "Act III: the rehearsal and the surprise"
+    },
+    {
+      "at": "Thank you for coming papa",
+      "notes": "The reveal: a father who was once a rebel"
+    }
+  ],
+  "checked": "2026-12-09",
+  "play": true,
+  "start_at": "ACT I"
+}
