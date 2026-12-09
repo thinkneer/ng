@@ -44,6 +44,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **prose-07 Carrier of Words (feature article; the book gives no author with the text):** all six files. 13 sections (at a glance, beyond the last railhead, the desert's furies, GDS and India Post, why the GDS rules differ, a postman the village trusts, the letter he dreads, still ready, Khetaram/title/themes, language corner, condolence message, before you write); mail-journey steps, distances `ng-figure` with 5 pins (not to scale), British vs India Post compare, 8 fills, 4 explains, 2 mnemonics (Just Take Bags Safely Down, DUTY). 9 cards. 25 questions (10 mcq, 3 case, 4 vsa2, 5 sa3, 3 la5; diary creative). Dictionary: 24 new words + 2 great lines (Bad news must be destroyed; Main tayyar hoon), 5 reused. Readings taken: the sender tears the envelope's corner; Khetaram reads the death letter twice so the family takes it in. Not covered: the listening (Daakroom) and speaking activities, beyond a line on telegrams and philately.
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
+## Claimed
+- poem-07 · 2026-12-09 18:45 UTC
+
 ## Corrections
 - 8 Dec 2026: the 03:11 UTC run for poem-04 stopped at a usage limit before writing anything; its claim was removed so the next run takes poem-04.
 - none yet
