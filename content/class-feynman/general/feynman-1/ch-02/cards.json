@@ -1,0 +1,130 @@
+[
+  {
+    "id": "spectrum",
+    "kind": "figure",
+    "title": "The electromagnetic spectrum",
+    "svg": "ref: notes#l02-spectrum",
+    "back": "Radio, microwave, infrared, visible, UV, X-rays, gamma: one kind of wave, rising frequency. All travel at c in vacuum.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "atom-scale",
+    "kind": "figure",
+    "title": "Atom and nucleus",
+    "svg": "ref: notes#l02-atom-scale",
+    "back": "Atom about 10⁻¹⁰ m, nucleus about 10⁻¹⁵ m, yet the nucleus holds nearly all the mass. Electrons set the atom's size.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "shaken-charge",
+    "kind": "process",
+    "title": "How a shaken charge sends a wave",
+    "svg": "ref: notes#l02-shaken-charge",
+    "back": "Shake a charge; the change in its field travels out at c; a far charge is shaken a time r/c later. That ripple is light, radio or X-rays.",
+    "stars": 2,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "force-ratio",
+    "kind": "formula",
+    "title": "Electric against gravity",
+    "tex": "\\dfrac{F_e}{F_g}=\\dfrac{ke^2}{Gm^2}",
+    "legend": [
+      "k = 8.99 × 10⁹ N m²/C²",
+      "G = 6.674 × 10⁻¹¹ N m²/kg²",
+      "m = particle mass"
+    ],
+    "back": "Electrons: 4.2 × 10⁴². Protons: 1.2 × 10³⁶. Distance cancels.",
+    "stars": 3
+  },
+  {
+    "id": "wave-speed",
+    "kind": "formula",
+    "title": "Wave speed relation",
+    "tex": "c=f\\lambda",
+    "legend": [
+      "c = 3.00 × 10⁸ m/s",
+      "f = frequency in Hz",
+      "λ = wavelength in m"
+    ],
+    "back": "100 MHz radio: λ = 3 m. Visible light: 400–700 nm.",
+    "stars": 2
+  },
+  {
+    "id": "photon-energy",
+    "kind": "formula",
+    "title": "Photon energy",
+    "tex": "E=hf=\\dfrac{hc}{\\lambda}",
+    "legend": [
+      "h = 6.626 × 10⁻³⁴ J s",
+      "λ = wavelength"
+    ],
+    "back": "Quick form: E in eV ≈ 1240 / λ in nm. Green light about 2.5 eV.",
+    "stars": 3
+  },
+  {
+    "id": "uncertainty",
+    "kind": "formula",
+    "title": "Uncertainty principle",
+    "tex": "\\Delta x\\,\\Delta p\\gtrsim\\dfrac{\\hbar}{2}",
+    "legend": [
+      "ħ = 1.055 × 10⁻³⁴ J s",
+      "Δx = spread in position",
+      "Δp = spread in momentum"
+    ],
+    "back": "Squeeze position, momentum spreads. For estimates p ≈ ħ/a.",
+    "stars": 3
+  },
+  {
+    "id": "atom-size",
+    "kind": "formula",
+    "title": "Size of the hydrogen atom",
+    "tex": "a=\\dfrac{\\hbar^2}{mke^2}",
+    "legend": [
+      "m = electron mass",
+      "ke² = 2.31 × 10⁻²⁸ J m"
+    ],
+    "back": "a ≈ 0.53 × 10⁻¹⁰ m, energy ≈ −13.6 eV: where squeezing cost balances the pull of the proton.",
+    "stars": 3
+  },
+  {
+    "id": "spectrum-order",
+    "kind": "mnemonic",
+    "title": "Raging Martians Invaded Venus Using X-ray Guns",
+    "svg": "ref: notes#l02-spectrum",
+    "back": "Radio, Microwave, Infrared, Visible, Ultraviolet, X-rays, Gamma: rising frequency and photon energy.",
+    "stars": 2
+  },
+  {
+    "id": "four-forces-order",
+    "kind": "mnemonic",
+    "title": "Strong Elephants Walk Gently",
+    "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Four bars of falling height for the strong, electromagnetic, weak and gravitational interactions\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M20,100 H280\"/><rect x=\"35\" y=\"15\" width=\"40\" height=\"85\" class=\"uf\" fill-opacity=\"0.6\" stroke=\"none\"/><rect x=\"100\" y=\"45\" width=\"40\" height=\"55\" class=\"uf\" fill-opacity=\"0.45\" stroke=\"none\"/><rect x=\"165\" y=\"72\" width=\"40\" height=\"28\" class=\"uf\" fill-opacity=\"0.3\" stroke=\"none\"/><rect x=\"230\" y=\"95\" width=\"40\" height=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"55\" y=\"116\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"120\" y=\"116\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"185\" y=\"116\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">W</text><text x=\"250\" y=\"116\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">G</text></svg>",
+    "back": "Strong nuclear, Electromagnetic, Weak, Gravity: strongest to weakest. Gravity is about 10⁴⁰ times weaker than the strong force.",
+    "stars": 3
+  },
+  {
+    "id": "squeeze-and-squirm",
+    "kind": "mnemonic",
+    "title": "Squeeze it and it squirms",
+    "svg": "ref: notes#l02-atom-scale",
+    "back": "Confine an electron and its momentum and kinetic energy rise. The atom sits where that balances the pull of the nucleus.",
+    "stars": 2
+  },
+  {
+    "id": "electric-vs-nuclear",
+    "kind": "compare",
+    "title": "Electric force against nuclear force",
+    "svg": "ref: notes#l02-atom-scale",
+    "back": "Electric: charges, unlimited range, eV energies. Nuclear: nucleons, about 10⁻¹⁵ m range, MeV energies, about a million times larger.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,682 @@
+[
+ {
+  "id": "fy1-2-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Feynman compares learning physics to watching a game. What makes a guessed rule acceptable?",
+  "options": [
+   "It is simple and beautiful.",
+   "Every move we observe obeys it.",
+   "A famous scientist proposed it.",
+   "It explains one experiment very well."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A rule survives only while every observation agrees with it; one clear disagreement is enough to change it."
+ },
+ {
+  "id": "fy1-2-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Roughly how many times stronger is the electric repulsion between two electrons than their gravitational attraction?",
+  "options": [
+   "$10^{6}$",
+   "$10^{20}$",
+   "$10^{42}$",
+   "It depends on how far apart they are."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $ke^2/Gm_e^2 \\approx 4.2\\times10^{42}$. Both forces fall as $1/r^2$, so the ratio does not depend on distance."
+ },
+ {
+  "id": "fy1-2-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Why do we feel gravity every day but hardly notice electrical forces between objects?",
+  "options": [
+   "Electric forces are weaker than gravity.",
+   "Matter is almost exactly neutral, so electric forces cancel.",
+   "Electric forces act only inside atoms.",
+   "Gravity is not an inverse-square force."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Positive and negative charges balance almost perfectly in bulk matter; gravity only attracts, so it adds up."
+ },
+ {
+  "id": "fy1-2-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "An FM station broadcasts at 100 MHz. The wavelength of its waves is about",
+  "options": [
+   "3 cm",
+   "30 cm",
+   "3 m",
+   "300 m"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\lambda = c/f = 3\\times10^8/10^8 = 3$ m."
+ },
+ {
+  "id": "fy1-2-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Which list is in order of increasing frequency?",
+  "options": [
+   "Radio, infrared, visible, X-rays",
+   "X-rays, visible, infrared, radio",
+   "Visible, radio, infrared, X-rays",
+   "Infrared, radio, visible, X-rays"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Radio, microwave, infrared, visible, ultraviolet, X-rays, gamma: frequency rises, wavelength falls."
+ },
+ {
+  "id": "fy1-2-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "A photon of red light has wavelength 620 nm. Its energy is about",
+  "options": [
+   "0.5 eV",
+   "2.0 eV",
+   "6.2 eV",
+   "620 eV"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $E \\approx 1240/620 = 2.0$ eV."
+ },
+ {
+  "id": "fy1-2-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "When a charge is suddenly shaken, a far-away charge first feels the change",
+  "options": [
+   "at the same instant",
+   "after a time equal to distance divided by c",
+   "only if they are joined by a wire",
+   "never, fields do not change"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The change in the field travels outward at the speed of light, so it arrives after a time $r/c$."
+ },
+ {
+  "id": "fy1-2-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "According to the uncertainty principle, squeezing an electron into a smaller region",
+  "options": [
+   "lowers its momentum",
+   "leaves its momentum unchanged",
+   "raises the spread of its momentum",
+   "makes it stop moving"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\Delta x\\,\\Delta p \\gtrsim \\hbar/2$: smaller $\\Delta x$ forces a larger $\\Delta p$, and so more kinetic energy."
+ },
+ {
+  "id": "fy1-2-q09",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "The diameter of an atomic nucleus is about",
+  "options": [
+   "$10^{-5}$ m",
+   "$10^{-10}$ m",
+   "$10^{-15}$ m",
+   "$10^{-20}$ m"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** About $10^{-15}$ m, a hundred thousand times smaller than the atom ($10^{-10}$ m)."
+ },
+ {
+  "id": "fy1-2-q10",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Which interaction is by far the weakest between two protons?",
+  "options": [
+   "Strong nuclear",
+   "Electromagnetic",
+   "Weak",
+   "Gravitational"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Gravity is about $10^{36}$ times weaker than the electric force between two protons, and weaker still than the nuclear force."
+ },
+ {
+  "id": "fy1-2-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** The ratio of the electric to the gravitational force between two protons is the same at 1 nm and at 1 m.<br>**Reason (R):** Both forces fall off as the inverse square of the distance.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both forces carry $1/r^2$, so it cancels in the ratio; R is exactly why A is true."
+ },
+ {
+  "id": "fy1-2-q12",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** Radio waves travel through vacuum more slowly than X-rays.<br>**Reason (R):** X-rays have a much higher frequency than radio waves.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** All electromagnetic waves travel at $c$ in vacuum, so A is false; R is true."
+ },
+ {
+  "id": "fy1-2-q13",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** An electron in an atom does not spiral into the nucleus.<br>**Reason (R):** Confining the electron to a smaller region raises its kinetic energy.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The atom settles where the rise in kinetic energy balances the fall in electric energy; R explains A."
+ },
+ {
+  "id": "fy1-2-q14",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** Nuclei are very small compared with atoms.<br>**Reason (R):** The nuclear force is much weaker than the electric force.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true, but the nuclear force is much stronger than the electric force; nuclei are small because its range is short (about $10^{-15}$ m). R is false."
+ },
+ {
+  "id": "fy1-2-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Why does gravity, the weakest force, control the motion of planets and stars while the far stronger electric force does not?",
+  "model_answer": "*How much to write: three lines · 2 minutes*\n\nBulk matter contains <u>almost exactly equal positive and negative charge</u>, so the electric pushes and pulls between two large bodies <mark>cancel almost completely</mark>.\n\nGravity has only one sign: it <u>always attracts</u>, so every atom's tiny pull adds up over a planet.\n\n\n:::tip Your answer must contain\n- neutral matter: electric forces cancel\n- gravity only attracts, so it adds up\n:::\n\n**Marks are lost for:** saying the electric force is weaker.",
+  "scheme": [
+   {
+    "step": "Electric forces cancel in neutral matter",
+    "marks": 1
+   },
+   {
+    "step": "Gravity always attracts and adds up",
+    "marks": 1
+   }
+  ],
+  "hint": "Think about the two signs of charge, and how many signs of mass there are."
+ },
+ {
+  "id": "fy1-2-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "A radio station broadcasts at 98.3 MHz. Find the wavelength of its waves. ($c = 3.00\\times10^8$ m/s)",
+  "model_answer": "*How much to write: three lines · 2 minutes*\n\n**Given:** $f = 98.3\\times10^6$ Hz, $c = 3.00\\times10^8$ m/s<br>**To find:** $\\lambda$\n\n$$\\lambda = \\frac{c}{f} = \\frac{3.00\\times10^8}{98.3\\times10^6}$$\n\n$$\\boxed{\\lambda \\approx 3.05\\ \\text{m}}$$\n\n\n:::tip Your answer must contain\n- $c = f\\lambda$\n- MHz changed to Hz\n- answer with unit\n:::\n\n**Marks are lost for:** leaving MHz as Hz (answer $10^6$ times too big).",
+  "scheme": [
+   {
+    "step": "λ = c/f with f in Hz",
+    "marks": 1
+   },
+   {
+    "step": "λ ≈ 3.05 m",
+    "marks": 1
+   }
+  ],
+  "hint": "Change MHz to Hz first."
+ },
+ {
+  "id": "fy1-2-q17",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Find the energy of a photon of violet light of wavelength 400 nm, in joules and in electronvolts. ($h = 6.626\\times10^{-34}$ J s, $c = 3.00\\times10^8$ m/s)",
+  "model_answer": "*How much to write: four lines · 2 minutes*\n\n**Given:** $\\lambda = 400\\times10^{-9}$ m<br>**To find:** $E$\n\n$$E = \\frac{hc}{\\lambda} = \\frac{6.626\\times10^{-34}\\times3.00\\times10^8}{400\\times10^{-9}}$$\n\n$$E = 4.97\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 3.1\\ \\text{eV}}$$\n\n\n:::tip Your answer must contain\n- $E = hc/\\lambda$ with λ in metres\n- conversion with $1$ eV $= 1.602\\times10^{-19}$ J\n:::\n\n**Marks are lost for:** nm left as m.",
+  "scheme": [
+   {
+    "step": "E = hc/λ ≈ 4.97 × 10⁻¹⁹ J",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ 3.1 eV",
+    "marks": 1
+   }
+  ],
+  "hint": "Use $E = hc/\\lambda$, then divide by $1.602\\times10^{-19}$."
+ },
+ {
+  "id": "fy1-2-q18",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "What is meant by the electric field of a charge? Why did physicists come to treat the field as something real?",
+  "model_answer": "*How much to write: three lines · 2 minutes*\n\nThe electric field at a point is the <u>force per unit charge</u> that a small test charge would feel there.\n\nIt is treated as real because <mark>a change in it travels through empty space at the speed of light</mark> and carries energy: a shaken charge sends a wave that arrives later, even with nothing in between.\n\n\n:::tip Your answer must contain\n- force per unit charge\n- changes travel at c and carry energy\n:::\n\n**Marks are lost for:** a definition with no reason for calling it real.",
+  "scheme": [
+   {
+    "step": "Force per unit charge at a point",
+    "marks": 1
+   },
+   {
+    "step": "Changes travel at c and carry energy",
+    "marks": 1
+   }
+  ],
+  "hint": "What does a far charge feel when the first one is shaken, and when?"
+ },
+ {
+  "id": "fy1-2-q19",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Find the ratio of the electric repulsion to the gravitational attraction between two protons. ($k = 8.99\\times10^9$ N m²/C², $e = 1.602\\times10^{-19}$ C, $G = 6.674\\times10^{-11}$ N m²/kg², $m_p = 1.673\\times10^{-27}$ kg)",
+  "model_answer": "*How much to write: six lines · 4 minutes*\n\n**Given:** $k, e, G, m_p$ as above<br>**To find:** $F_e/F_g$\n\n**Formula:** both forces go as $1/r^2$, so\n\n$$\\frac{F_e}{F_g} = \\frac{ke^2}{Gm_p^2}$$\n\n**Solution:**\n\n$$\\frac{F_e}{F_g} = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{6.674\\times10^{-11}\\times(1.673\\times10^{-27})^2}$$\n\n$$\\boxed{\\frac{F_e}{F_g} \\approx 1.2\\times10^{36}}$$\n\n<mark>The distance cancels</mark>, so this holds at every separation.\n\n\n:::tip Your answer must contain\n- the ratio with $r$ cancelled\n- correct substitution\n- about $10^{36}$\n:::\n\n**Marks are lost for:** picking a distance and not noticing it cancels; using the electron mass.",
+  "scheme": [
+   {
+    "step": "Ratio ke²/Gm² with r cancelled",
+    "marks": 1
+   },
+   {
+    "step": "Correct substitution",
+    "marks": 1
+   },
+   {
+    "step": "≈ 1.2 × 10³⁶",
+    "marks": 1
+   }
+  ],
+  "hint": "Write both forces; what happens to $r^2$ when you divide?"
+ },
+ {
+  "id": "fy1-2-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Explain, in steps, how shaking a charge sends an electromagnetic wave, and why radio and X-rays are the same kind of wave.",
+  "model_answer": "*How much to write: six lines · 4 minutes*\n\n1. A still charge has a <u>steady electric field</u> around it.\n2. When the charge is shaken, the field near it changes at once.\n3. That change <mark>travels outward at the speed of light</mark>, as a ripple in the field: an electromagnetic wave.\n4. A far charge is shaken a time $r/c$ later.\n5. Shaken slowly (millions of times a second) the source sends radio; shaken $10^{18}$ times a second it sends X-rays. <u>Only the frequency differs</u>; both travel at $c$.\n\n:::tip Your answer must contain\n- field changes travel at c\n- the far charge responds later\n- radio and X-rays differ only in frequency\n:::\n\n**Marks are lost for:** saying the wave needs a medium.",
+  "scheme": [
+   {
+    "step": "Changing field spreads out at c",
+    "marks": 1
+   },
+   {
+    "step": "Far charge shaken after r/c",
+    "marks": 1
+   },
+   {
+    "step": "Spectrum differs only in frequency",
+    "marks": 1
+   }
+  ],
+  "hint": "Picture a kink running along a field line."
+ },
+ {
+  "id": "fy1-2-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "A 1.0 mW laser pointer emits red light of wavelength 650 nm. How many photons does it emit each second? ($h = 6.626\\times10^{-34}$ J s, $c = 3.00\\times10^8$ m/s)",
+  "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $P = 1.0\\times10^{-3}$ W, $\\lambda = 650\\times10^{-9}$ m<br>**To find:** photons per second $N$\n\n**Energy of one photon:**\n\n$$E = \\frac{hc}{\\lambda} = 3.06\\times10^{-19}\\ \\text{J}$$\n\n**Photons per second:**\n\n$$N = \\frac{P}{E} = \\frac{1.0\\times10^{-3}}{3.06\\times10^{-19}}$$\n\n$$\\boxed{N \\approx 3.3\\times10^{15}\\ \\text{per second}}$$\n\n<mark>So many photons that the beam looks perfectly smooth</mark>: the lumps are far too small to notice.\n\n\n:::tip Your answer must contain\n- energy of one photon\n- $N = P/E$\n- answer with a comment\n:::\n\n**Marks are lost for:** mW left as W.",
+  "scheme": [
+   {
+    "step": "E = hc/λ ≈ 3.06 × 10⁻¹⁹ J",
+    "marks": 1
+   },
+   {
+    "step": "N = P/E",
+    "marks": 1
+   },
+   {
+    "step": "N ≈ 3.3 × 10¹⁵ s⁻¹",
+    "marks": 1
+   }
+  ],
+  "hint": "Power is energy per second; divide by the energy of one photon."
+ },
+ {
+  "id": "fy1-2-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Estimate-style",
+  "stem": "An electron is confined to a region $1.0\\times10^{-10}$ m across. Estimate its momentum and its kinetic energy in eV, using $p \\approx \\hbar/a$. ($\\hbar = 1.055\\times10^{-34}$ J s, $m = 9.11\\times10^{-31}$ kg)",
+  "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $a = 1.0\\times10^{-10}$ m<br>**To find:** $p$ and $KE$\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-24}\\ \\text{kg m/s}$$\n\n$$KE = \\frac{p^2}{2m} = \\frac{(1.055\\times10^{-24})^2}{2\\times9.11\\times10^{-31}}$$\n\n$$KE = 6.1\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{KE \\approx 3.8\\ \\text{eV}}$$\n\n<mark>A few eV, the size of chemical energies</mark>: confinement alone gives an atom's electron the right energy scale.\n\n\n:::tip Your answer must contain\n- $p \\approx \\hbar/a$\n- $KE = p^2/2m$\n- answer in eV with a comment\n:::\n\n**Marks are lost for:** using $h$ instead of $\\hbar$ without saying so.",
+  "scheme": [
+   {
+    "step": "p ≈ ħ/a ≈ 1.06 × 10⁻²⁴ kg m/s",
+    "marks": 1
+   },
+   {
+    "step": "KE = p²/2m ≈ 6.1 × 10⁻¹⁹ J",
+    "marks": 1
+   },
+   {
+    "step": "KE ≈ 3.8 eV",
+    "marks": 1
+   }
+  ],
+  "hint": "Momentum first, then $p^2/2m$."
+ },
+ {
+  "id": "fy1-2-q23",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Using the uncertainty principle in the form $p \\approx \\hbar/a$, show that the hydrogen atom has a lowest-energy size $a = \\hbar^2/mke^2$. Evaluate $a$ and the energy there. ($\\hbar = 1.055\\times10^{-34}$ J s, $m = 9.11\\times10^{-31}$ kg, $ke^2 = 2.307\\times10^{-28}$ J m)",
+  "model_answer": "*How much to write: about one page · 12 minutes*\n\n**Idea:** an electron within distance $a$ of the proton has momentum $p \\approx \\hbar/a$.\n\n**Kinetic energy:**\n\n$$K = \\frac{p^2}{2m} \\approx \\frac{\\hbar^2}{2ma^2}$$\n\n**Potential energy:**\n\n$$U = -\\frac{ke^2}{a}$$\n\n**Total:**\n\n$$E(a) = \\frac{\\hbar^2}{2ma^2} - \\frac{ke^2}{a}$$\n\nSmall $a$: $K$ blows up. Large $a$: little attraction. The <u>minimum</u> is where $dE/da = 0$:\n\n$$-\\frac{\\hbar^2}{ma^3} + \\frac{ke^2}{a^2} = 0$$\n\n$$\\boxed{a = \\frac{\\hbar^2}{mke^2}}$$\n\n**Numbers:**\n\n$$a = \\frac{(1.055\\times10^{-34})^2}{9.11\\times10^{-31}\\times2.307\\times10^{-28}}$$\n\n$$\\boxed{a \\approx 5.3\\times10^{-11}\\ \\text{m}}$$\n\nAt this $a$, $E = -\\dfrac{ke^2}{2a}$:\n\n$$E = -2.18\\times10^{-18}\\ \\text{J} \\approx -13.6\\ \\text{eV}$$\n\n<mark>Both match the measured hydrogen atom</mark>: the atom is as small as the uncertainty principle allows.\n\n\n:::tip Your answer must contain\n- kinetic and potential energy in terms of $a$\n- minimum by $dE/da = 0$\n- $a$ and $E$ with units\n:::\n\n**Marks are lost for:** a sign slip in $U$; no reason why there is a minimum.",
+  "scheme": [
+   {
+    "step": "K ≈ ħ²/2ma²",
+    "marks": 1
+   },
+   {
+    "step": "U = −ke²/a and total E(a)",
+    "marks": 1
+   },
+   {
+    "step": "dE/da = 0 gives a = ħ²/mke²",
+    "marks": 1
+   },
+   {
+    "step": "a ≈ 5.3 × 10⁻¹¹ m",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ −13.6 eV",
+    "marks": 1
+   }
+  ],
+  "hint": "Write E(a) as kinetic minus electric energy and find its minimum."
+ },
+ {
+  "id": "fy1-2-q24",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Estimate-style",
+  "stem": "(a) Estimate the electric potential energy of two protons $1.0\\times10^{-15}$ m apart, in MeV. (b) Compare it with the energy released when one carbon atom burns (about 4 eV). (c) What does this tell you about the nuclear force? ($k = 8.99\\times10^9$ N m²/C², $e = 1.602\\times10^{-19}$ C)",
+  "model_answer": "*How much to write: about one page · 10 minutes*\n\n**(a) Given:** $r = 1.0\\times10^{-15}$ m<br>**To find:** $U$ in MeV\n\n$$U = \\frac{ke^2}{r}$$\n\n$$U = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{1.0\\times10^{-15}}$$\n\n$$U = 2.31\\times10^{-13}\\ \\text{J}$$\n\n$$\\boxed{U \\approx 1.44\\ \\text{MeV}}$$\n\n**(b)** Ratio to a chemical energy:\n\n$$\\frac{1.44\\times10^6\\ \\text{eV}}{4\\ \\text{eV}} \\approx 3.6\\times10^5$$\n\n<mark>Nuclear energies are about a million times chemical ones.</mark>\n\n**(c)** The protons repel with this huge energy, yet nuclei hold together. So the <u>nuclear force must be stronger</u> than the electric force at this distance, and since nuclei are only $10^{-15}$ m across, it must have a <u>very short range</u>.\n\n\n:::tip Your answer must contain\n- $U = ke^2/r$ converted to MeV\n- ratio of about $10^5$ to $10^6$\n- conclusion: stronger and short-ranged\n:::\n\n**Marks are lost for:** using $1/r^2$ (that is force, not energy).",
+  "scheme": [
+   {
+    "step": "U = ke²/r substituted",
+    "marks": 1
+   },
+   {
+    "step": "U ≈ 2.31 × 10⁻¹³ J",
+    "marks": 1
+   },
+   {
+    "step": "U ≈ 1.44 MeV",
+    "marks": 1
+   },
+   {
+    "step": "Ratio ≈ 3.6 × 10⁵",
+    "marks": 1
+   },
+   {
+    "step": "Nuclear force stronger and short-ranged",
+    "marks": 1
+   }
+  ],
+  "hint": "Energy goes as $1/r$, not $1/r^2$. Divide by $1.602\\times10^{-13}$ to get MeV."
+ },
+ {
+  "id": "fy1-2-q25",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Estimate-style",
+  "stem": "Could an electron live inside a nucleus? Estimate its momentum if confined to $1.0\\times10^{-15}$ m, then its energy using $E \\approx pc$ (it would be moving at nearly the speed of light). Compare with typical nuclear energies of a few MeV and conclude. ($\\hbar = 1.055\\times10^{-34}$ J s)",
+  "model_answer": "*How much to write: about one page · 10 minutes*\n\n**Given:** $a = 1.0\\times10^{-15}$ m<br>**To find:** $p$, $E$\n\n**Momentum:**\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-19}\\ \\text{kg m/s}$$\n\n**Energy:** at such momentum the electron is ultra-fast, so $E \\approx pc$:\n\n$$E \\approx 1.055\\times10^{-19}\\times3.00\\times10^8$$\n\n$$E = 3.17\\times10^{-11}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 200\\ \\text{MeV}}$$\n\n**Compare:** nuclear binding is a few MeV per particle, about <u>50 to 100 times smaller</u>.\n\n**Conclusion:** <mark>nothing in the nucleus could hold an electron that energetic</mark>, so electrons are not nuclear residents. Electrons in beta decay are created at the moment of decay.\n\n\n:::tip Your answer must contain\n- $p \\approx \\hbar/a$\n- $E \\approx pc$ in MeV\n- comparison and conclusion\n:::\n\n**Marks are lost for:** using $p^2/2m$ here (it gives an absurd speed above $c$).",
+  "scheme": [
+   {
+    "step": "p ≈ ħ/a ≈ 1.06 × 10⁻¹⁹ kg m/s",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ pc",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ 3.2 × 10⁻¹¹ J",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ 200 MeV",
+    "marks": 1
+   },
+   {
+    "step": "Far above nuclear energies: no electrons inside",
+    "marks": 1
+   }
+  ],
+  "hint": "Same estimate as for the atom, but with a size $10^5$ times smaller."
+ },
+ {
+  "id": "fy1-2-q26",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "*A kitchen microwave oven runs at 2.45 GHz. It heats food by making water molecules swing back and forth. A doctor tells a patient that sunburn comes from ultraviolet light of about 300 nm, not from the visible light of the same Sun.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the wavelength of the oven's waves. ($c = 3.00\\times10^8$ m/s)",
+    "marks": 1,
+    "model_answer": "$\\lambda = c/f = 3.00\\times10^8/2.45\\times10^9 \\approx 0.12$ m, about 12 cm.",
+    "scheme": [
+     {
+      "step": "λ ≈ 12 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the energy of one 300 nm photon in eV.",
+    "marks": 1,
+    "model_answer": "$E \\approx 1240/300 \\approx 4.1$ eV.",
+    "scheme": [
+     {
+      "step": "E ≈ 4.1 eV",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "A microwave photon carries about $10^{-5}$ eV. Use photon energies to explain why ultraviolet can damage skin molecules while microwaves only warm food.",
+    "marks": 2,
+    "model_answer": "Breaking a chemical bond needs a few eV, delivered by one photon. A UV photon (about 4 eV) can do it alone; a microwave photon ($10^{-5}$ eV) cannot, however many arrive; they only shake molecules, which is heat.",
+    "scheme": [
+     {
+      "step": "Bonds need a few eV per photon",
+      "marks": 1
+     },
+     {
+      "step": "UV photon enough; microwave photon far too small, only heats",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $\\lambda = c/f \\approx$ <mark>12 cm</mark>.\n\n**(ii)** $E = hc/\\lambda \\approx 4.1$ eV.\n\n**(iii)** A molecule's bond breaks only if <u>one photon</u> brings a few eV. A UV photon has about 4 eV, <mark>enough to break a bond</mark>; a microwave photon has about $10^{-5}$ eV, so microwaves can only make molecules swing, which warms the food.\n\n:::tip Your answer must contain\n- wavelength in cm\n- photon energy in eV\n- one photon at a time: energy per photon decides damage\n:::\n\n**Marks are lost for:** saying microwaves are dangerous because they are \"radiation\" without comparing energies.",
+  "hint": "Damage is decided photon by photon."
+ },
+ {
+  "id": "fy1-2-q27",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "*Two small balls, each of mass 1.0 g, hang 10 cm apart. A student says: \"Gravity between them is far too weak to see, so they cannot affect each other at all.\" The teacher removes one electron in every $10^{12}$ from each ball and the balls swing apart.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Which force pushes the balls apart, and why does removing so few electrons matter?",
+    "marks": 1,
+    "model_answer": "The electric force: it is about $10^{36}$ to $10^{42}$ times stronger than gravity, so a tiny imbalance of charge gives a visible force.",
+    "scheme": [
+     {
+      "step": "Electric force, vastly stronger than gravity",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Why did the balls not repel before the electrons were removed?",
+    "marks": 1,
+    "model_answer": "Each ball was neutral: equal positive and negative charge, so electric forces cancelled.",
+    "scheme": [
+     {
+      "step": "Neutral balls: forces cancel",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Is the student right that the gravitational force between the balls is zero? Explain.",
+    "marks": 2,
+    "model_answer": "No: every pair of masses attracts; the force is $Gm^2/r^2 \\approx 6.7\\times10^{-15}$ N, too small to see but not zero.",
+    "scheme": [
+     {
+      "step": "Gravity is never zero between masses",
+      "marks": 1
+     },
+     {
+      "step": "Value about 10⁻¹⁴ N, tiny",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** The <u>electric force</u>. It is so much stronger than gravity that <mark>a charge imbalance of one part in a million million</mark> is enough to swing the balls.\n\n**(ii)** Before, each ball was <u>neutral</u>; the electric pushes and pulls cancelled.\n\n**(iii)** No. Gravity acts between every pair of masses:\n\n$$F = \\frac{Gm^2}{r^2} = \\frac{6.674\\times10^{-11}\\times(10^{-3})^2}{(0.1)^2}$$\n\n$$F \\approx 6.7\\times10^{-15}\\ \\text{N}$$\n\ntiny but not zero.\n\n:::tip Your answer must contain\n- electric force with the comparison to gravity\n- neutral matter cancels\n- gravity small but non-zero\n:::\n\n**Marks are lost for:** calling gravity zero.",
+  "hint": "Two forces act: which one cancels in neutral matter?"
+ },
+ {
+  "id": "fy1-2-q28",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Estimate-style",
+  "stem": "*A science club builds a scale model of a hydrogen atom on a football ground. They put a 1 cm bead in the centre circle for the nucleus. A member argues that the atom must therefore be \"mostly empty\" and asks why we cannot then walk through walls.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "If the nucleus is $10^5$ times smaller than the atom, how far from the bead should the edge of the electron cloud be?",
+    "marks": 1,
+    "model_answer": "$10^5\\times1$ cm $= 10^5$ cm $= 1$ km: well beyond the ground.",
+    "scheme": [
+     {
+      "step": "About 1 km",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Which particle gives the atom its size?",
+    "marks": 1,
+    "model_answer": "The electron, through its spread-out cloud (and the uncertainty principle).",
+    "scheme": [
+     {
+      "step": "The electron cloud",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Explain why we cannot walk through walls although atoms are mostly empty.",
+    "marks": 2,
+    "model_answer": "Atoms of our hand and the wall have electron clouds that repel electrically when pushed together, and squeezing electrons raises their energy (uncertainty principle); so the clouds act as firm, hard surfaces.",
+    "scheme": [
+     {
+      "step": "Electron clouds repel electrically",
+      "marks": 1
+     },
+     {
+      "step": "Squeezing electrons costs energy: atoms resist compression",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $10^5\\times1$ cm $=$ <mark>1 km</mark> from the bead.\n\n**(ii)** The <u>electrons</u>: their cloud sets the size.\n\n**(iii)** Mostly empty is not the same as soft. When two atoms are pushed together their <u>electron clouds repel</u>, and squeezing electrons into less room <u>raises their energy</u> (uncertainty principle). So solid matter resists strongly.\n\n:::tip Your answer must contain\n- scale-up by $10^5$\n- electrons give the size\n- electric repulsion and the cost of squeezing electrons\n:::\n\n**Marks are lost for:** \"the nuclei collide\".",
+  "hint": "The nuclei never get near each other; think about what does meet."
+ }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "neuron",
+    "kind": "figure",
+    "title": "A nerve cell",
+    "svg": "ref: notes#l03-neuron",
+    "back": "Dendrites receive, the cell body adds up, the axon (wrapped in myelin) carries the signal at 1–100 m/s, terminals pass it on.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "earth-inside",
+    "kind": "figure",
+    "title": "Inside the Earth",
+    "svg": "ref: notes#l03-earth-inside",
+    "back": "Thin crust, churning mantle, liquid iron outer core, solid inner core. Mantle convection moves the plates.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "dna-to-protein",
+    "kind": "process",
+    "title": "From DNA to a working protein",
+    "svg": "ref: notes#l03-dna-to-protein",
+    "back": "Gene copied into a messenger strand; a ribosome reads it three bases at a time, joining amino acids; the chain folds.",
+    "stars": 3,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "sun-fusion",
+    "kind": "process",
+    "title": "How the Sun makes its energy",
+    "svg": "ref: notes#l03-sun-fusion",
+    "back": "In the 10⁷ K core, four hydrogen nuclei fuse into one helium nucleus; 0.7 % of the mass becomes energy.",
+    "stars": 3,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "boltzmann",
+    "kind": "formula",
+    "title": "Boltzmann factor",
+    "tex": "\\text{fraction}\\propto e^{-E/kT}",
+    "legend": [
+      "E = activation energy",
+      "k = 8.617 × 10⁻⁵ eV/K",
+      "T = temperature in K"
+    ],
+    "back": "kT = 0.026 eV at 300 K. With E ≈ 0.5 eV, 10 K warmer nearly doubles a reaction's rate.",
+    "stars": 3
+  },
+  {
+    "id": "mass-to-energy",
+    "kind": "formula",
+    "title": "Mass a star turns into energy",
+    "tex": "\\dfrac{\\Delta m}{\\Delta t}=\\dfrac{L}{c^2}",
+    "legend": [
+      "L = power in W",
+      "c = 3.00 × 10⁸ m/s"
+    ],
+    "back": "Sun: 3.83 × 10²⁶ W gives 4.3 × 10⁹ kg every second.",
+    "stars": 3
+  },
+  {
+    "id": "star-lifetime",
+    "kind": "formula",
+    "title": "Lifetime of a star",
+    "tex": "t=\\dfrac{f\\varepsilon Mc^2}{L}",
+    "legend": [
+      "f = fraction that burns",
+      "ε = fraction of mass to energy",
+      "M = mass, L = power"
+    ],
+    "back": "Sun: f = 0.1, ε = 0.007, gives about 10¹⁰ years; it is about halfway.",
+    "stars": 3
+  },
+  {
+    "id": "radio-age",
+    "kind": "formula",
+    "title": "Radioactive age",
+    "tex": "t=T_{1/2}\\,\\dfrac{\\ln(N_0/N)}{\\ln 2}",
+    "legend": [
+      "T½ = half-life",
+      "N/N₀ = fraction left"
+    ],
+    "back": "A quarter left: two half-lives. Carbon-14: 5730 years.",
+    "stars": 2
+  },
+  {
+    "id": "copy-carry-build",
+    "kind": "mnemonic",
+    "title": "Copy, carry, build, fold",
+    "svg": "ref: notes#l03-dna-to-protein",
+    "back": "DNA copied into a messenger, carried to a ribosome, read three letters at a time to build a chain, which folds into a protein.",
+    "stars": 2
+  },
+  {
+    "id": "four-three-sixtyfour",
+    "kind": "mnemonic",
+    "title": "4 letters, 3 a word, 64 words",
+    "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Three boxes, each holding one of four letters A, T, G, C, making 64 possible words\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"16\"><rect x=\"40\" y=\"30\" width=\"60\" height=\"50\" rx=\"6\" class=\"u\"/><rect x=\"120\" y=\"30\" width=\"60\" height=\"50\" rx=\"6\" class=\"u\"/><rect x=\"200\" y=\"30\" width=\"60\" height=\"50\" rx=\"6\" class=\"u\"/><text x=\"70\" y=\"61\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ATGC</text><text x=\"150\" y=\"61\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ATGC</text><text x=\"230\" y=\"61\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ATGC</text><text x=\"150\" y=\"108\" text-anchor=\"middle\" fill=\"#E0B400\" stroke=\"none\">4 × 4 × 4 = 64</text></svg>",
+    "back": "Three bases per codon give 4³ = 64 words, enough for 20 amino acids; two give only 16.",
+    "stars": 3
+  },
+  {
+    "id": "four-in-one-out",
+    "kind": "mnemonic",
+    "title": "Four in, one out, 0.7 off",
+    "svg": "ref: notes#l03-sun-fusion",
+    "back": "Four hydrogen nuclei in, one helium out, 0.7 % of the mass off as energy.",
+    "stars": 3
+  },
+  {
+    "id": "earth-layers",
+    "kind": "mnemonic",
+    "title": "Curd Makes Our Idli",
+    "svg": "ref: notes#l03-earth-inside",
+    "back": "Crust, Mantle, Outer core (liquid), Inner core (solid): from the surface inwards.",
+    "stars": 1
+  }
+]
