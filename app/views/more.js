@@ -12,7 +12,6 @@ export async function more(route) {
   const sub = route.sub || null;
   if (sub === 'settings') return settings();
   if (sub === 'about') return about();
-  if (sub === 'request') return request();
   if (sub === 'access' || sub === 'account') return access();
   if (sub === 'install') { pwa.promptInstall(); return hub(); }
   return hub();
@@ -33,14 +32,12 @@ async function hub() {
         ${listItem({ href: '#/books', title: 'My books', sub: 'Your NCERT chapter PDFs, read inside ng; kept only on this phone', leading: icon('book'), leadingStyle: 'background:#2F6FDE;color:#fff' })}
         ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes, for all classes', leading: icon('book'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/plan', title: 'Board plan', sub: 'Days left to each paper', leading: icon('plan'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${dbMode ? listItem({ href: '#/live', title: 'Live quiz', sub: session()?.role === 'student' ? 'Join with the code from your teacher' : 'Host a quiz, or join one', leading: icon('bolt'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }) : ''}
         ${pwa.installable ? listItem({ href: '#/more/install', title: 'Install app', sub: 'Full-screen, works offline', leading: icon('install'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }) : ''}
       </div>
-      ${session()?.role === 'admin' ? html`<div class="list__header">Admin</div><div class="list">${listItem({ href: '#/admin', title: 'Admin dashboard', sub: 'Approve requests · pause members', leading: icon('lock'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}${listItem({ href: '#/students', title: 'Teachers & students', sub: 'Groups · each student’s papers, quizzes and streak', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}</div>`
-        : session()?.role === 'teacher' && session()?.db ? html`<div class="list__header">Teaching</div><div class="list">${listItem({ href: '#/students', title: 'My students', sub: 'Your groups · papers, quizzes, streak, mistakes', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}</div>` : ''}
-      <div class="list__header">Community</div>
+      ${session()?.role === 'admin' ? html`<div class="list__header">Admin</div><div class="list">${listItem({ href: '#/admin', title: 'Admin dashboard', sub: 'Approve requests · pause members', leading: icon('lock'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}${listItem({ href: '#/students', title: 'Teachers & students', sub: 'Groups · each student’s papers, marks and streak', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}</div>`
+        : session()?.role === 'teacher' && session()?.db ? html`<div class="list__header">Teaching</div><div class="list">${listItem({ href: '#/students', title: 'My students', sub: 'Your groups · papers, marks, streak, mistakes', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}</div>` : ''}
+      <div class="list__header">Account</div>
       <div class="list">
-        ${listItem({ href: '#/more/request', title: 'Request something', sub: 'A topic, a chapter, a kind of question, a mistake', leading: icon('message'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/more/account', title: `Signed in as ${session()?.nickname || 'member'}`, sub: session()?.role === 'admin' ? 'Admin · account and sign out' : 'Account and sign out', leading: icon('user'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
       </div>
       <div class="list__header">About</div>
@@ -92,30 +89,6 @@ async function settings() {
         toast('Cleared this device', { action: 'Undo', duration: 6000, onAction: () => { for (const [k, v] of Object.entries(backup)) localStorage.setItem(k, v); location.reload(); } });
         setTimeout(() => { if (!localStorage.getItem('ng.settings')) location.hash = '#/today'; }, 6100);
       });
-    },
-  };
-}
-
-async function request() {
-  const s = store.settings;
-  const fallback = `Request for ng (${s.class ? `${className(s.class)} ${s.stream || ''}` : 'class not set'})\nSubject: \nChapter: \nWhat I want: \nWhy: \nNickname: ${session()?.nickname || ''}`;
-  return {
-    title: 'Request something', tab: 'more', back: '#/more',
-    html: html`<h1 class="t-title" style="margin:var(--s-4) 0">Request something</h1>
-      <p class="t-2 t-subhead mb-4">Want a topic, a chapter, more questions of one kind, or found a wrong answer? Fill this in and send it to the admin. Requests are done in order of the nearest paper.</p>
-      <div class="card">
-        <label for="req-text">Your request</label>
-        <textarea id="req-text" rows="8" class="t-mono" style="font-size:0.9rem">${fallback}</textarea>
-        <div class="hl-actions"><button class="btn" type="button" data-share>${raw(icon('share'))} Send to admin</button><button class="btn btn--plain" type="button" data-copy>${raw(icon('copy'))} Copy</button></div>
-      </div>
-      <p class="t-footnote t-3 mt-4">Please don\u2019t add your real name, phone number or school.</p>`,
-    mount(el) {
-      const t = el.querySelector('#req-text');
-      el.querySelector('[data-share]').addEventListener('click', async () => {
-        if (navigator.share) { try { await navigator.share({ title: 'ng request', text: t.value }); return; } catch (e) { if (e?.name === 'AbortError') return; } }
-        try { await navigator.clipboard.writeText(t.value); toast('Copied \u2014 paste it in a message to the admin'); } catch { t.select(); toast('Select the text and copy it'); }
-      });
-      el.querySelector('[data-copy]').addEventListener('click', async () => { try { await navigator.clipboard.writeText(t.value); toast('Copied'); } catch { t.select(); toast('Select the text and copy it'); } });
     },
   };
 }
@@ -172,7 +145,7 @@ async function about() {
         <h3>Honest labels</h3>
         <ul><li>Stars (★★★ / ★★ / ★) are <em>estimates</em> of how often a question type appears, not counts.</li><li>"PYQ (year)" only when verified; otherwise "PYQ-style".</li><li>Syllabus: the current rationalised CBSE syllabus for each class. Deleted topics are left out or marked "not in syllabus".</li><li>Board dates come from the CBSE date sheet; always recheck on cbse.gov.in.</li></ul>
         <h3>Privacy</h3>
-        <ul><li><strong>Sign-in email and password:</strong> kept only by our sign-in service (Supabase Auth), to sign you in and reset your password. The app never shows it to anyone; the admin can see it in Supabase only to help with sign-in.</li><li><strong>Nickname, role and class:</strong> stored in our database. Other members see your nickname and role, for example in live quiz scores.</li><li><strong>Live quiz answers and scores:</strong> stored in the database for that quiz.</li><li><strong>Your study data</strong> (highlights, notes, recall, practice, mistakes, tracker, papers and marks): saved on this device. Clearing the browser deletes it; export it from Progress to move it.</li><li><strong>Progress summary for your teachers:</strong> while you use the app, your phone saves a summary (papers and marks, timetable streak and points, chapters read, recall cards, mistakes and minutes of study) to our database. Only the teachers whose groups you are in and the admin can see it. Highlights and notes are never included.</li><li><strong>My books:</strong> textbook PDFs you add are read and kept only on this phone. They are never uploaded, synced or shown to anyone.</li><li>Photos of answer sheets sent for marking are used only to mark them and are never saved.</li><li>No ads, no tracking, no analytics. We never ask for your real name, phone, school or photo.</li></ul>
+        <ul><li><strong>Sign-in email and password:</strong> kept only by our sign-in service (Supabase Auth), to sign you in and reset your password. The app never shows it to anyone; the admin can see it in Supabase only to help with sign-in.</li><li><strong>Nickname, role and class:</strong> stored in our database. Your teachers see your nickname, role and class.</li><li><strong>Live quiz answers and scores:</strong> stored in the database for that quiz.</li><li><strong>Your study data</strong> (highlights, notes, recall, practice, mistakes, tracker, papers and marks): saved on this device. Clearing the browser deletes it; export it from Progress to move it.</li><li><strong>Progress summary for your teachers:</strong> while you use the app, your phone saves a summary (papers and marks, timetable streak and points, chapters read, recall cards, mistakes and minutes of study) to our database. Only the teachers whose groups you are in and the admin can see it. Highlights and notes are never included.</li><li><strong>My books:</strong> textbook PDFs you add are read and kept only on this phone. They are never uploaded, synced or shown to anyone.</li><li>Photos of answer sheets sent for marking are used only to mark them and are never saved.</li><li>No ads, no tracking, no analytics. We never ask for your real name, phone, school or photo.</li></ul>
         <h3>Sources and copyright</h3>
         <p>Nothing here copies NCERT or CBSE text. We write our own notes, summaries and questions and link to <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">ncert.nic.in</a> and <a href="https://cbseacademic.nic.in/" target="_blank" rel="noopener">cbseacademic.nic.in</a> for the originals.</p>
         <h3>Keyboard</h3>

@@ -1,7 +1,7 @@
 // My students (#/students, #/students/<id>): teachers and the admin (db mode; supabase/migrations/004).
 // Admin → teachers → groups → students. Students join themselves; a teacher picks existing students into a group
-// (like picking a team) and sees each one's progress summary (saved by the student's phone, app/sync.js) and the
-// live quizzes the teacher ran. The admin sees every teacher, group and student.
+// (like picking a team) and sees each one's progress summary (saved by the student’s phone, app/sync.js).
+// The admin sees every teacher, group and student.
 import { raw, icon, esc, toast, haptic, emptyState, openSheet, largeTitle } from '../ui.js';
 import { data, className } from '../data.js';
 import { session, isDbMode } from '../auth.js';
@@ -91,7 +91,7 @@ async function overview() {
     body += un.length ? `<div class="list">${un.map(studentRow).join('')}</div>` : '<p class="t-subhead t-2">Every student is in a group.</p>';
   } else {
     body = groups.length ? groups.map((g) => groupCard(idx, g, true)).join('')
-      : `<div class="card"><div class="t-headline">Start with a group</div><p class="t-subhead t-2 mt-1">A group is the students you teach, for example <em>Class 12 Physics</em>. Students join the app themselves; you pick them into your group and then see their papers, quiz results, study streak and mistakes.</p></div>`;
+      : `<div class="card"><div class="t-headline">Start with a group</div><p class="t-subhead t-2 mt-1">A group is the students you teach, for example <em>Class 12 Physics</em>. Students join the app themselves; you pick them into your group and then see their papers, marks, study streak and mistakes.</p></div>`;
   }
   const teacherCount = admin ? (o.teachers || []).filter((t) => t.role === 'teacher').length : 0;
   return {
@@ -99,7 +99,7 @@ async function overview() {
     html: raw(`${largeTitle(title, { eyebrow: admin ? `${teacherCount} teacher${teacherCount === 1 ? '' : 's'} · ${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} in groups` : `${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} student${nStudents === 1 ? '' : 's'}` })}
       <button class="btn btn--block mb-4" type="button" id="new-group">${icon('plusSquare')} New group</button>
       <div id="groups">${body}</div>
-      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, timetable streak, chapters read, recall cards, mistakes and study minutes. Highlights and notes stay private on their phone. Quiz results show the live quizzes ${admin ? 'anyone' : 'you'} ran.</p>`),
+      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, timetable streak, chapters read, recall cards, mistakes and study minutes. Highlights and notes stay private on their phone.</p>`),
     mount(el) {
       el.querySelector('#new-group').addEventListener('click', () => editGroup(c, idx, null, o.teachers || []));
       el.querySelector('#groups').addEventListener('click', (e) => {
@@ -237,11 +237,6 @@ async function detail(id) {
       return `<div class="list__item has-leading"><span class="list__leading" style="--unit:#${esc(s.colour)}">${esc((s.short || s.name).slice(0, 2))}</span><span class="list__body"><span class="list__title">${esc(s.short || s.name)} · ${esc(String(p.id).toUpperCase())}</span><span class="list__sub">${esc(dateShort(p.at))}${p.minutes ? ` · ${p.minutes} min` : ''}${p.code ? ` · code ${esc(p.code)}` : ''}</span></span><span class="list__trailing t-subhead" style="font-weight:600">${esc(score)}</span></div>`;
     }).join('')}</div>` : '<p class="t-subhead t-2 mb-4">No 3-hour papers sat yet.</p>';
   }
-  // live quizzes (from the database, not the phone)
-  const qz = d.quizzes || [];
-  html += `<div class="list__header" style="padding-left:0">Live quizzes <span class="count">${qz.length}</span></div>`;
-  html += qz.length ? `<div class="list mb-4">${qz.map((q) => `<div class="list__item"><span class="list__body"><span class="list__title">${esc(q.title || (q.subject ? sub(q.subject).name : 'Quiz'))}</span><span class="list__sub">${esc(dateShort(q.at))} · by ${esc(q.host)} · answered ${q.answered} of ${q.total}</span></span><span class="list__trailing t-subhead" style="font-weight:600">${q.score} / ${q.total}</span></div>`).join('')}</div>`
-    : `<p class="t-subhead t-2 mb-4">No live quizzes ${session().role === 'admin' ? '' : 'of yours '}joined yet.</p>`;
   if (sm) {
     // subjects
     html += `<div class="list__header" style="padding-left:0">Subjects</div><div class="list mb-4">${(sm.subjects || []).map((s) => {

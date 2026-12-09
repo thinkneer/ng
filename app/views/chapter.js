@@ -67,7 +67,7 @@ export async function chapter(route) {
 
 async function renderTab(tab, ctx) {
   const { panel, rail, sub, ch, unit, key } = ctx;
-  const requestLink = `<a class="btn btn--secondary" href="#/more/request">Request it</a>`;
+  const requestLink = ''; // empty chapters just say they are coming
   if (tab === 'notes' || tab === 'mustknow') {
     const exists = tab === 'notes' ? ch.items?.notes : ch.items?.mustknow;
     const src = !exists ? null : tab === 'notes' ? await data.notes(sub, ch.id) : await data.mustknow(sub, ch.id);
