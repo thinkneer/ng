@@ -4,7 +4,7 @@
 // and one tap to switch between the book and our notes at the same place.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
-import { books, bookHref, readPdf, guessChapter, allChapters, notesSections, matchSections, slug, openPdf } from '../books.js';
+import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf } from '../books.js';
 
 const NCERT = 'https://ncert.nic.in/textbook.php';
 const MB = (n) => `${(n / 1048576).toFixed(n < 10485760 ? 1 : 0)} MB`;
@@ -53,34 +53,51 @@ function wireAdd(el, preset = null) {
   });
 }
 
-/** Read one PDF, ask which chapter it is, save it. Returns the saved meta (or null). */
+/** Read one PDF, find which of our chapters it holds (a recipe names its file, or ask), save it. Returns the meta to open (or null). */
 async function addOne(file, preset) {
   if (!/pdf$/i.test(file.type) && !/\.pdf$/i.test(file.name)) { toast(`${file.name} is not a PDF`); return null; }
   const s = openSheet({ title: 'Adding your book', content: `<p class="t-subhead"><strong>${esc(file.name)}</strong> · ${MB(file.size)}</p><div class="bk-prog mt-3"><span></span></div><p class="t-footnote t-2 mt-2" data-msg>Opening the PDF on this phone…</p>` });
   const bar = s.body.querySelector('.bk-prog span'), msg = s.body.querySelector('[data-msg]');
-  let parsed;
+  let pages;
   try {
-    parsed = await readPdf(file, (n, N) => { bar.style.width = `${Math.round((n / N) * 100)}%`; msg.textContent = `Reading page ${n} of ${N}…`; });
+    pages = await readPdf(file, (n, N) => { bar.style.width = `${Math.round((n / N) * 100)}%`; msg.textContent = `Reading page ${n} of ${N}…`; });
   } catch (e) {
     console.error(e);
     msg.textContent = /password/i.test(e?.message || '') ? 'This PDF is locked with a password.' : navigator.onLine ? 'This PDF could not be opened.' : 'The PDF reader is not saved on this phone yet. Open My books once while online.';
     return null;
   }
   s.close();
+  const parsed = reflow(pages);
   const chars = parsed.blocks.reduce((n, b) => n + b.t.length, 0);
+  const code = fileCode(file.name);
+  const pdfId = 'f' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  const base = { pdf: pdfId, file: code, name: file.name, size: file.size, pages: parsed.pages, added: Date.now(), label: parsed.label, chars };
+  const newId = (k) => 'b' + Date.now().toString(36) + k + Math.random().toString(36).slice(2, 5);
+  // An NCERT unit PDF our recipes know: link every chapter it holds (a story and its poem) without asking
+  const known = code ? (await allChapters()).filter((g) => g.ch.book?.file === code) : [];
+  if (known.length) {
+    const metas = known.map((g, k) => ({ ...base, id: newId(k), title: g.ch.title, link: g.link }));
+    if (!await keep(metas, pdfId, pages, file)) return null;
+    if (known.length > 1) toast(`Added to ${known.length} chapters: ${known.map((g) => g.ch.title).join(' · ')}`, { duration: 6000 });
+    return metas.find((m) => preset && m.link.ch === preset.ch && m.link.sub === preset.sub) || metas[0];
+  }
   const guesses = await guessChapter(parsed, file.name);
   if (preset && !guesses.some((g) => g.link.ch === preset.ch && g.link.sub === preset.sub)) {
     const all = await allChapters(); const p = all.find((g) => g.link.ch === preset.ch && g.link.sub === preset.sub); if (p) guesses.unshift(p);
   } else if (preset) guesses.sort((a, b) => (b.link.ch === preset.ch && b.link.sub === preset.sub) - (a.link.ch === preset.ch && a.link.sub === preset.sub));
   const link = await pickChapter({ title: parsed.title || file.name, guesses, scanned: chars < 300 });
   if (link === undefined) return null; // closed without choosing
-  const meta = { id: 'b' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), name: file.name, size: file.size, pages: parsed.pages, added: Date.now(), title: parsed.title || file.name.replace(/\.pdf$/i, ''), label: parsed.label, chars, link };
+  const meta = { ...base, id: newId(0), title: parsed.title || file.name.replace(/\.pdf$/i, ''), link };
+  return (await keep([meta], pdfId, pages, file)) ? meta : null;
+}
+async function keep(metas, pdfId, pages, file) {
   try {
-    if (link) for (const old of await books.list()) if (old.link?.sub === link.sub && old.link?.ch === link.ch) await books.relink(old.id, null);
-    await books.save(meta, parsed.blocks, file);
-  } catch (e) { console.error(e); toast('Not enough space on this phone to keep this PDF'); return null; }
+    const old = await books.list();
+    for (const m of metas) if (m.link) for (const o of old) if (o.link?.sub === m.link.sub && o.link?.ch === m.link.ch) { if (o.file && o.file === m.file) await books.remove(o.id); else await books.relink(o.id, null); } // the same file again replaces it
+    await books.save(metas, pdfId, pages, file);
+  } catch (e) { console.error(e); toast('Not enough space on this phone to keep this PDF'); return false; }
   haptic('success');
-  return meta;
+  return true;
 }
 
 /** Sheet: "Which chapter is this?" Resolves to a link, null (not one of ours) or undefined (closed). */
@@ -158,11 +175,18 @@ export async function chapterBook({ cls, stream, sub, unit, ch, where }) {
 
 /* ---------- the reader, with the book's text ---------- */
 async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
-  const [{ reader }, blocks] = await Promise.all([import('./reader.js'), books.text(meta.id)]);
+  const [{ reader }, T] = await Promise.all([import('./reader.js'), books.text(meta)]);
   const linked = !!(sub && ch);
+  // the chapter's recipe, when this is the NCERT file it was written for: only the chapter's own text, in our sections
+  const recipe = linked && ch.book && meta.file === ch.book.file ? ch.book : null;
+  const flow = T.pages ? reflow(T.pages, recipe) : { blocks: T.blocks || [] };
+  const blocks = flow.blocks;
   const notesSrc = linked && ch.items?.notes ? await data.notes(sub, ch.id).catch(() => null) : null;
   const sections = notesSections(notesSrc);
-  const match = matchSections(blocks, sections); // book block index → notes section index
+  // book heading block index → notes section index: the recipe's sections when it has them, else headings that share words
+  let match = new Map();
+  if (blocks.some((b) => b.k === 'sec')) blocks.forEach((b, i) => { if (b.k !== 'sec') return; const j = sections.findIndex((s) => s.heading.toLowerCase().startsWith(b.t.toLowerCase())); if (j >= 0) match.set(i, j); });
+  else match = matchSections(blocks, sections);
   const notesHref = (j) => routeFor(cls.id, stream.id, sub.id, ch.id, 'read') + (j != null && sections[j] ? '/' + encodeURIComponent(sections[j].slug) : '');
   // where: "n-<notes slug>" = the book section that matches that notes section; a number = a block
   let jump = null;
@@ -176,7 +200,7 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
     back, colour,
     title: linked ? ch.title : meta.title,
     topLabel: 'Book · ',
-    head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc([meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
+    head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc(recipe ? `${ch.book.verse || ch.book.stanzas ? 'The poem' : 'The text'} from pages ${recipe.pages[0]}–${recipe.pages[1]} of your PDF` : [meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
     foot: linked ? `<footer class="bk-end hl-skip"><div class="bk-end__k">Done reading? Now on paper</div><p>Close the book, write what you remember on a blank page, then check it.</p><div class="bk-end__row">
         <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Must know · recall</a>
         ${ch.items?.cards ? `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}">${icon('cards')} Cards</a>` : ''}
@@ -194,17 +218,17 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
       },
     } : null,
     jump,
-    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour }); },
+    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe }); },
   };
   return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
 }
 
 /** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
-async function renderBlocks(blocks, { meta, sections, match, notesHref, colour }) {
+async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false }) {
   const root = document.createElement('div');
   root.className = 'prose bk';
   root.style.setProperty('--unit', `#${colour}`);
-  if (!blocks.length || meta.chars < 300) {
+  if (!blocks.length || (!recipe && meta.chars < 300)) {
     root.innerHTML = `<div class="notice">${icon('info')}<div>This PDF is a scan with no text to reflow. Read it page by page: <button class="bk-see" type="button" data-page="1">open page 1</button>.</div></div>`;
     wirePages(root, meta);
     return root;
@@ -214,8 +238,8 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour }
   // where each matched book heading's section ends: before the next heading of the same or a higher level
   const ends = new Map();
   for (const i of match.keys()) {
-    const lvl = blocks[i].k === 'h2' ? 2 : 3;
-    let e = i + 1; while (e < blocks.length && !((blocks[e].k === 'h2') || (lvl === 3 && blocks[e].k === 'h3') || blocks[e].k === 'h1')) e++;
+    const lvl = blocks[i].k === 'h3' ? 3 : 2;
+    let e = i + 1; while (e < blocks.length && !(['h1', 'h2', 'sec'].includes(blocks[e].k) || (lvl === 3 && blocks[e].k === 'h3'))) e++;
     ends.set(e, [...(ends.get(e) || []), i]);
   }
   const breathNodes = [];
@@ -223,15 +247,18 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour }
   blocks.forEach((b, i) => {
     for (const m of ends.get(i) || []) html += aside(match.get(m));
     if (i === skipTitle || b.k === 'label') return;
-    if (b.k === 'h2' || b.k === 'h1') chunk++;
+    if (b.k === 'h2' || b.k === 'h1' || b.k === 'sec') chunk++;
     if (b.p !== page) { const first = !page; page = b.p; if (!first) html += `<div class="bk-pg hl-skip" data-chunk="${chunk}"><button type="button" data-page="${page}">p. ${page}</button></div>`; }
     const t = esc(b.t), c = ` data-chunk="${chunk}"`;
-    if (b.k === 'h1' || b.k === 'h2') html += `<h2 id="bk-${i}"${c}>${t}</h2>`;
+    if (b.k === 'sec') html += `<h2 id="bk-${i}" class="bk-sec hl-skip"${c}>${t}</h2>`; // our section name, from the recipe
+    else if (b.k === 'h2' && /^[IVX]{1,5}$/.test(b.t)) html += `<p class="bk-part"${c}>${t}</p>`; // the story's own part number
+    else if (b.k === 'h1' || b.k === 'h2') html += `<h2 id="bk-${i}"${c}>${t}</h2>`;
     else if (b.k === 'h3') html += `<h3 id="bk-${i}"${c}>${t}</h3>`;
     else if (b.k === 'fig') html += `<button type="button" class="bk-fig hl-skip" data-page="${b.p}"${c}>${icon('eye')}<span><span class="bk-fig__t">${t}</span><span class="bk-fig__s">See the figure on page ${b.p}</span></span></button>`;
     else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
     else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
-    else html += `<p${c}>${t}</p>`;
+    else if (b.who) html += `<p class="bk-speech"${c}><b class="bk-who hl-skip">${esc(b.who)}</b> ${t}</p>`; // a play: who speaks, then the speech
+    else html += `<p${stanzas ? ' class="bk-stanza"' : ''}${c}>${t}</p>`;
   });
   for (const m of ends.get(blocks.length) || []) html += aside(match.get(m));
   root.innerHTML = html;
@@ -246,7 +273,23 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour }
 }
 
 function wirePages(root, meta) {
-  root.addEventListener('click', (e) => { const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page)); });
+  root.insertAdjacentHTML('beforeend', `<p class="bk-remove hl-skip"><button type="button" class="btn btn--plain btn--sm" data-remove>${icon('trash')} Remove this PDF from this phone</button></p>`);
+  root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-remove]')) { e.preventDefault(); e.stopPropagation(); confirmRemove(meta); return; }
+    const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page));
+  });
+}
+/** Remove a book (to add it again later, or a newer PDF). Other chapters that share the file keep it. */
+async function confirmRemove(meta) {
+  const shared = (await books.list()).filter((b) => b.id !== meta.id && (b.pdf || b.id) === (meta.pdf || meta.id));
+  const s = openSheet({
+    title: 'Remove this PDF?',
+    content: `<p class="t-subhead">It comes off this phone. You can add it again any time from the chapter's <strong>Add NCERT book</strong> button.${shared.length ? ` The same file stays for ${esc(shared.map((b) => b.title).join(', '))}.` : ''} Your highlights stay and come back when you add it again.</p><div class="row mt-4" style="gap:var(--s-2)"><button class="btn btn--plain" type="button" data-close>Keep it</button><button class="btn" type="button" data-yes style="background:var(--danger);color:#fff">Remove</button></div>`,
+  });
+  s.body.querySelector('[data-yes]').addEventListener('click', async () => {
+    s.close(); await books.remove(meta.id); toast('Removed from this phone');
+    go(meta.link ? location.hash.replace(/\/book\/.*$/, '/book') : '#/books');
+  });
 }
 
 /* ---------- a page as printed (figures, tables, equations) ---------- */
@@ -264,7 +307,8 @@ export async function openPage(meta, n) {
   const canvas = dlg.querySelector('canvas'), scroller = dlg.querySelector('.pv__scroll'), msg = dlg.querySelector('.pv__msg'), label = dlg.querySelector('.pv__n');
   let zoom = 1, cur = n, task = null;
   try {
-    if (docCache?.id !== meta.id) { docCache?.doc.destroy(); const blob = await books.pdf(meta.id); if (!blob) throw new Error('missing'); docCache = { id: meta.id, doc: await openPdf(blob) }; }
+    const fid = meta.pdf || meta.id;
+    if (docCache?.id !== fid) { docCache?.doc.destroy(); const blob = await books.pdf(meta); if (!blob) throw new Error('missing'); docCache = { id: fid, doc: await openPdf(blob) }; }
   } catch (e) { msg.textContent = navigator.onLine ? 'The original PDF is not on this phone any more.' : 'The page viewer is not saved on this phone yet. Open it once while online.'; return; }
   const doc = docCache.doc;
   const show = async (k) => {

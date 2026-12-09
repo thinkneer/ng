@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "book.schema.json",
+  "title": "Book recipe (book.json in a chapter folder): where this chapter's text sits in the student's own NCERT PDF. Only the file code, pages and short anchors (at most 6 words each); never NCERT text.",
+  "type": "object",
+  "required": ["file", "pages", "checked"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "file": { "type": "string", "pattern": "^[a-z]{4}\\d{3}$", "description": "NCERT file name without .pdf, e.g. iebe102" },
+    "book": { "type": "string", "description": "Which book and unit, for people (not shown to students)" },
+    "pages": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "minItems": 2, "maxItems": 2, "description": "First and last PDF page (1-based) that hold the text" },
+    "start_after": { "type": "string", "description": "The text starts after the line that begins with this (e.g. a 'Reading for Meaning' label)" },
+    "start_at": { "type": "string", "description": "The text starts with the line that begins with this" },
+    "end_after": { "type": "string", "description": "The text ends with the line that begins with this" },
+    "end_before": { "type": "string", "description": "The text ends before the line that begins with this" },
+    "skip": { "type": "array", "items": { "type": "object", "required": ["from", "to"], "additionalProperties": false, "properties": { "from": { "type": "string" }, "to": { "type": "string" } } }, "description": "Boxes inside the text to leave out: from the line starting 'from' up to (not including) the line starting 'to'" },
+    "drop": { "type": "array", "items": { "type": "string" }, "description": "Single lines to leave out" },
+    "stanzas": { "type": "boolean", "description": "A poem set as wrapped stanzas: a slightly wider gap starts a new stanza" },
+    "columns": { "type": "boolean", "description": "The text is set in two columns: read the left column, then the right (without it, lines are read top to bottom)" },
+    "play": { "type": "boolean", "description": "A play: speaker names and ACT / SCENE lines outside the text column are kept (speech set with the speaker in bold) and anchors are tested on them" },
+    "speakers": { "type": "array", "items": { "type": "string" }, "description": "A play's speaker names as printed (optional; without it a label counts as a speaker when it appears at least twice)" },
+    "verse": { "type": "boolean", "description": "A poem with one printed line per verse line" },
+    "sections": { "type": "array", "items": { "type": "object", "required": ["at", "notes"], "additionalProperties": false, "properties": { "at": { "type": "string", "description": "First words of the section in the book (may be inside a paragraph)" }, "notes": { "type": "string", "description": "Start of the notes.md ## heading this section goes with" } } } },
+    "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the recipe was checked against the PDF" }
+  }
+}

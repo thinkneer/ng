@@ -1,7 +1,12 @@
 // My books: a student's own textbook PDFs (NCERT chapters), read inside ng.
 // The PDF is opened on the device with pdf.js, its text is reflowed into clean paragraphs and headings, and both
 // are kept only on this device (IndexedDB). Nothing is uploaded, synced or shared: the app never sends a byte of it.
-// Stores: meta (title, size, link to our chapter), text (the reflowed blocks), pdf (the original file, for "see the page").
+// Stores: meta (one per chapter: title, size, link, pdf = the id of its file), text (the PDF's lines with their
+// positions, keyed by pdf id) and pdf (the original file, for "see the page"). One NCERT unit PDF can hold several of
+// our chapters (a story and a poem): each gets a meta, all share one file.
+// Recipes (content/…/<chapter>/book.json, in data/index.json as chapter.book) say where a chapter's text sits in the
+// NCERT PDF: no NCERT text, only the file code, pages and short anchors. They are applied when the book opens, so a
+// better recipe improves books students already added.
 import { data, routeFor } from './data.js';
 import { store } from './store.js';
 import { classAllowed, subjectAllowed } from './access.js';
@@ -33,17 +38,24 @@ export const books = {
   /** All books on this device, newest first (meta only). */
   async list() { try { const d = await db(); return (await req(d.transaction('meta').objectStore('meta').getAll())).sort((a, b) => b.added - a.added); } catch { return []; } },
   async meta(id) { const d = await db(); return req(d.transaction('meta').objectStore('meta').get(id)); },
-  async text(id) { const d = await db(); return (await req(d.transaction('text').objectStore('text').get(id)))?.blocks || []; },
-  async pdf(id) { const d = await db(); return (await req(d.transaction('pdf').objectStore('pdf').get(id)))?.blob || null; },
+  /** The PDF's lines ({ pages }) or, for books added before 10 Dec 2026, ready blocks ({ blocks }). */
+  async text(meta) { const d = await db(); return (await req(d.transaction('text').objectStore('text').get(meta.pdf || meta.id))) || {}; },
+  async pdf(meta) { const d = await db(); return (await req(d.transaction('pdf').objectStore('pdf').get(meta.pdf || meta.id)))?.blob || null; },
   /** The book linked to one of our chapters, if this device has one. */
   async forChapter(subId, chId) { return (await this.list()).find((b) => b.link?.sub === subId && b.link?.ch === chId) || null; },
-  async save(meta, blocks, blob) {
+  /** Save one file and the chapter(s) it holds. metas all carry pdf = pdfId. */
+  async save(metas, pdfId, pages, blob) {
     try { await navigator.storage?.persist?.(); } catch { /* ask once; the browser decides */ }
-    await tx(STORES, 'readwrite', (m, t, p) => { m.put(meta); t.put({ id: meta.id, blocks }); p.put({ id: meta.id, blob }); });
-    return meta;
+    await tx(STORES, 'readwrite', (m, t, p) => { for (const x of metas) m.put(x); t.put({ id: pdfId, pages }); p.put({ id: pdfId, blob }); });
+    return metas;
   },
   async relink(id, link) { const m = await this.meta(id); if (!m) return; m.link = link; await tx(['meta'], 'readwrite', (s) => s.put(m)); return m; },
-  async remove(id) { await tx(STORES, 'readwrite', (...ss) => ss.forEach((s) => s.delete(id))); },
+  /** Remove one chapter's book; the file goes too once no other chapter uses it. */
+  async remove(id) {
+    const all = await this.list(); const me = all.find((b) => b.id === id); if (!me) return;
+    const file = me.pdf || me.id, shared = all.some((b) => b.id !== id && (b.pdf || b.id) === file);
+    await tx(STORES, 'readwrite', (m, t, p) => { m.delete(id); if (!shared) { t.delete(file); p.delete(file); } });
+  },
 };
 
 /** Where a book opens: inside its chapter (…/<chapter>/book) when linked, else #/books/<id>. */
@@ -79,12 +91,12 @@ export async function readPdf(file, onProgress) {
       const page = await doc.getPage(n);
       const vp = page.getViewport({ scale: 1 });
       const tc = await page.getTextContent();
-      pages.push({ n, W: vp.width, H: vp.height, segs: segments(tc.items, vp, lib.Util) });
+      pages.push({ n, W: Math.round(vp.width), H: Math.round(vp.height), segs: segments(tc.items, vp, lib.Util).map((x) => ({ t: x.t, x0: +x.x0.toFixed(1), x1: +x.x1.toFixed(1), y: +x.y.toFixed(1), size: +x.size.toFixed(2) })) });
       page.cleanup();
       onProgress?.(n, doc.numPages);
     }
   } finally { doc.destroy(); }
-  return reflow(pages);
+  return pages;
 }
 
 // Text items → line segments (a line split where a wide gap shows a second column), in reading order.
@@ -94,6 +106,8 @@ function segments(items, vp, Util) {
     if (typeof it.str !== 'string' || !it.str) continue;
     const t = Util.transform(vp.transform, it.transform);
     const size = Math.hypot(t[2], t[3]) || it.height || 10;
+    if (Math.abs(t[1]) > 0.05 * size || Math.abs(t[2]) > 0.05 * size) continue; // rotated: a watermark or a spine label
+    if (t[4] < -2 || t[4] > vp.width + 2 || t[5] < 0 || t[5] > vp.height + 2) continue; // printer's marks outside the page
     its.push({ s: it.str, x: t[4], y: t[5], w: (it.width || 0) * vp.scale, size });
   }
   its.sort((a, b) => a.y - b.y || a.x - b.x);
@@ -114,10 +128,11 @@ function segments(items, vp, Util) {
     for (const it of xs) {
       if (!it.s.trim()) { if (cur) cur.space = true; continue; }
       const gap = cur ? it.x - cur.x1 : 0;
-      if (cur && gap > 3.2 * L.size) { segs.push(cur); cur = null; }
+      // a wide gap, or a change of type size across a gap (a margin note beside the text), starts a new segment
+      if (cur && (gap > 2 * L.size || (gap > 0.6 * it.size && Math.abs(it.size - cur.lastSize) > 0.12 * cur.lastSize))) { segs.push(cur); cur = null; }
       if (!cur) { cur = { t: '', x0: it.x, x1: it.x, y: L.y, size: 0, chars: 0, space: false }; }
       if (cur.t && (cur.space || gap > wordGap * it.size) && !/\s$/.test(cur.t) && !/^\s/.test(it.s)) cur.t += ' ';
-      cur.t += it.s; cur.space = false;
+      cur.t += it.s; cur.space = false; cur.lastSize = it.size;
       cur.x1 = Math.max(cur.x1, it.x + it.w);
       // the size of a line is the size most of its letters have (a superscript does not make it a heading)
       const n = it.s.trim().length; cur.size = (cur.size * cur.chars + it.size * n) / (cur.chars + n); cur.chars += n;
@@ -134,43 +149,131 @@ function segments(items, vp, Util) {
 
 const NUM_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
 const FIG = /^(fig(ure)?\.?|FIGURE)\s*\d+(\.\d+)*[a-z]?\b/i;
-const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4})?$|^\d{4}\s*[-–]\s*\d{2,4}$|^not to be republished$|^©\s*ncert/i;
+const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4})?$|^\d{4}\s*[-–]\s*\d{2,4}$|^not to be republished$|^©\s*ncert|\.indd\b|^\d{1,2}-[a-z]{3}-\d{2}/i;
+// plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
+const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
+const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))?:$/;
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Za-z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+/** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
+/** a stage direction printed with the name ("Iqbal (a little loudly):") goes before the speech */
+const direction = (t) => (String(t).match(/\(([^()]{1,40})\)\s*:?$/) || [])[1] || '';
+const speaker = (t) => t.replace(/:$/, '').replace(/\s*\([^()]*\)\s*$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
+  .toLowerCase().replace(/(^|[\s.])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 const LABEL = /^(chapter|unit|lesson)\s+([a-z]+|\d+)$/i;
 const SIDE_HEAD = /^(summary|exercises?|points to ponder|additional exercises|activity\s*[\d.]*|example\s*[\d.]+|solution|what you have learnt|questions|in-?text questions|think and act|let us recall|keywords?|key terms|glossary)\s*:?$/i;
 
-function reflow(pages) {
+/** Lines of the PDF → blocks. recipe (optional, from book.json) keeps only the chapter's own text. */
+export function reflow(pages, recipe = null) {
+  pages = pages.map((pg) => ({ ...pg, segs: pg.segs.slice() }));
   const N = pages.length;
-  // 1 · running heads, page numbers and print notes: short lines near the top or bottom that repeat across pages
-  const key = (t) => t.toLowerCase().replace(/\d+/g, '#').replace(/\s+/g, ' ').trim();
-  const edge = (s, pg) => s.y < pg.H * 0.08 || s.y > pg.H * 0.93;
-  const seen = new Map();
-  for (const pg of pages) for (const k of new Set(pg.segs.filter((s) => edge(s, pg) && s.t.length < 90).map((s) => key(s.t)))) seen.set(k, (seen.get(k) || 0) + 1);
-  const repeat = Math.max(2, Math.ceil(N * 0.3));
-  for (const pg of pages) pg.segs = pg.segs.filter((s) => !BOILER.test(s.t) && !(edge(s, pg) && (/^[\divxlc\s.]+$/i.test(s.t) || (N > 2 && seen.get(key(s.t)) >= repeat))));
+  const sizeOf = new Map();
+  for (const pg of pages) for (const s of pg.segs) { const k = Math.round(s.size * 2) / 2; sizeOf.set(k, (sizeOf.get(k) || 0) + s.t.length); }
+  const body = [...sizeOf.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || 10;
+  // each page's own body size (a unit PDF mixes a story set large with exercises set small)
+  let lastBody = body;
+  for (const pg of pages) {
+    const h = new Map();
+    for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
+    const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
+    pg.body = lastBody = top && top[1] > 300 ? top[0] : lastBody; // a page with little text keeps the page before's size
+  }
 
-  // 2 · the body text size (most letters), the body left edge
-  const hist = new Map();
-  for (const pg of pages) for (const s of pg.segs) { const k = Math.round(s.size * 2) / 2; hist.set(k, (hist.get(k) || 0) + s.t.length); }
-  const body = [...hist.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || 10;
+  // 1 · running heads, page numbers and print notes: short lines that repeat on many pages, page numbers anywhere
+  const key = (t) => t.toLowerCase().replace(/\d+/g, '#').replace(/\s+/g, ' ').trim();
+  const seen = new Map();
+  for (const pg of pages) for (const k of new Set(pg.segs.filter((s) => s.t.length < 60).map((s) => key(s.t)))) seen.set(k, (seen.get(k) || 0) + 1);
+  const repeat = Math.max(3, Math.ceil(N * 0.3));
+  const edge = (s, pg) => s.y < pg.H * 0.1 || s.y > pg.H * 0.82;
+  for (const pg of pages) pg.segs = pg.segs.filter((s) => !BOILER.test(s.t)
+    && !(/^[\divxlc]{1,4}$/i.test(s.t) && /\d/.test(s.t) && (edge(s, pg) || s.size < body * 0.95))
+    && !(N > 3 && !(recipe?.play && WHO.test(s.t)) && seen.get(key(s.t)) >= repeat && s.t.length < 60 && (edge(s, pg) || s.size < body * 0.95)));
+
+  // 2 · side notes (margin glossaries, "Did you know" strips): lines wholly outside the page's main text column
+  for (const pg of pages) {
+    const main = pg.segs.filter((s) => s.t.length > 25 && Math.abs(s.size - pg.body) < pg.body * 0.08);
+    if (main.length < 3) continue;
+    const xs0 = main.map((s) => s.x0).sort((a, b) => a - b), xs1 = main.map((s) => s.x1).sort((a, b) => a - b);
+    const L = xs0[Math.floor(xs0.length * 0.15)], R = xs1[Math.floor(xs1.length * 0.85)];
+    if (R - L < pg.W * 0.3) continue;
+    for (const s of pg.segs) if (s.x1 < L - 4 || s.x0 > R + 4) s.side = true;
+  }
+
+  // a play's speakers: names given by the recipe, or labels that come back (a margin glossary word ending ':' shows up once)
+  let isWho = () => false;
+  if (recipe?.play) {
+    const [p0, p1] = recipe.pages || [1, N], n = new Map();
+    const nameOf = (t) => { const m = WHO.test(t) ? [0, t] : t.match(WHO_INLINE); return m ? speaker(m[1]).toLowerCase() : null; };
+    for (const pg of pages) if (pg.n >= p0 && pg.n <= p1) for (const s of pg.segs) { const k = nameOf(s.t); if (k) n.set(k, (n.get(k) || 0) + 1); }
+    const given = recipe.speakers?.map((x) => speaker(x).toLowerCase());
+    isWho = (name) => { const k = speaker(name).toLowerCase(); return given ? given.includes(k) : (n.get(k) || 0) >= 2; };
+  }
 
   // 3 · reading order on two-column pages: things above the columns, the left column, the right column, the rest
+  //     (a recipe page that mixes the story with an exercise table is not two columns: only "columns": true asks for it,
+  //     otherwise the lines stay in top-to-bottom order, margin lines in their place)
   for (const pg of pages) {
-    const mid = pg.W / 2;
-    const left = pg.segs.filter((s) => s.x1 < mid + 4), right = pg.segs.filter((s) => s.x0 > mid - 4);
+    if (recipe && !recipe.columns) break;
+    const mid = pg.W / 2, segs = pg.segs.filter((s) => !s.side);
+    const left = segs.filter((s) => s.x1 < mid + 4), right = segs.filter((s) => s.x0 > mid - 4);
     if (left.length >= 6 && right.length >= 6) {
       const top = Math.min(...[...left, ...right].map((s) => s.y));
-      const span = pg.segs.filter((s) => !left.includes(s) && !right.includes(s));
-      pg.segs = [...span.filter((s) => s.y < top), ...left, ...right, ...span.filter((s) => s.y >= top)];
+      const span = segs.filter((s) => !left.includes(s) && !right.includes(s));
+      pg.segs = [...span.filter((s) => s.y < top), ...left, ...right, ...span.filter((s) => s.y >= top), ...pg.segs.filter((s) => s.side)];
       pg.cols = true;
     }
   }
 
-  // 4 · classify each line
-  const kindOf = (s) => {
+  // 4 · the recipe: only the chapter's pages, from its start to its end, without the boxes it names
+  if (recipe) {
+    const [p0, p1] = recipe.pages || [1, N];
+    // a line matches an anchor when it starts with it and the anchor ends a word ("II" is not "II Would…" … unless it is the whole line)
+    const at = (s, a) => { if (!a) return false; const t = normLine(s.t), n = normLine(a); return t === n || (n.length > 3 && t.startsWith(n)); };
+    let on = !recipe.start_after && !recipe.start_at, done = false, skipping = null, nextSkip = 0;
+    const play = !!recipe.play; // a play: speaker names and "ACT II" sit outside the text column, so anchors are tested on them too
+    for (const pg of pages) {
+      const inRange = pg.n >= p0 && pg.n <= p1;
+      pg.segs = pg.segs.filter((s) => {
+        if (!inRange || done || (s.side && !play)) return false;
+        if (!on) { if (at(s, recipe.start_at)) on = true; else if (at(s, recipe.start_after)) { on = true; return false; } else return false; }
+        if (at(s, recipe.end_before)) { done = true; return false; }
+        if (at(s, recipe.end_after)) { done = true; return true; }
+        if (skipping) { if (at(s, skipping.to)) skipping = null; else return false; }
+        // skip boxes are used once each, in order (two "Check Your Understanding" boxes can end at "II" and "III")
+        const list = recipe.skip || [];
+        const k = list.findIndex((x, i) => i >= nextSkip && at(s, x.from));
+        if (k >= 0) { skipping = list[k]; nextSkip = k + 1; return false; }
+        if ((recipe.drop || []).some((d) => at(s, d))) return false;
+        if (s.side) { if (play && ((WHO.test(s.t) && isWho(s.t)) || ACT.test(s.t))) s.side = false; else return false; } // a play keeps its speakers and acts
+        return true;
+      });
+    }
+  } else for (const pg of pages) pg.segs = pg.segs.filter((s) => !s.side);
+
+  // the recipe may have dropped exercises set small: each page's body size from the text it kept
+  //     (a page that keeps only a few lines takes the size of all the text the recipe kept)
+  if (recipe) {
+    const all = new Map();
+    for (const pg of pages) for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; all.set(k, (all.get(k) || 0) + s.t.length); }
+    const kept = [...all.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+    for (const pg of pages) {
+      const h = new Map();
+      for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
+      const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
+      if (top && top[1] > 300) pg.body = top[0]; else if (kept) pg.body = kept;
+    }
+  }
+
+  // 5 · classify each line
+  const verse = !!recipe?.verse, play = !!recipe?.play;
+  const kindOf = (s, body) => {
     const t = s.t, r = s.size / body;
+    if (/^[IVX]{1,5}$/.test(t)) return 'h2'; // part numbers of a story: I, II, III
+    if (play && ACT.test(t)) return 'h2';
+    if (play && WHO.test(t) && isWho(t)) return 'who';
     if (FIG.test(t)) return 'fig';
     if (LABEL.test(t)) return 'label';
     if (r >= 1.45 && t.length < 140) return 'h1';
+    if (verse) return r < 0.86 ? 'small' : 'v';
     const num = t.match(/^(\d{1,2}(?:\.\d{1,2}){1,3})\s+\S/);
     const caps = (t.match(/[A-Z]/g) || []).length / Math.max(1, (t.match(/[a-zA-Z]/g) || []).length);
     if (r >= 1.1 && t.length < 120 && /[a-z]/i.test(t)) return num && num[1].split('.').length > 2 ? 'h3' : 'h2';
@@ -182,42 +285,77 @@ function reflow(pages) {
     return 'p';
   };
 
-  // 5 · join lines into paragraphs and headings
+  // 6 · join lines into paragraphs (verse: one line each, a stanza break where the gap is wide)
   const blocks = [];
-  let cur = null, prev = null;
-  const ends = (t) => /[.?!:;”"')\]]$/.test(t);
-  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p }); } cur = null; };
+  let cur = null, prev = null, who = null, dir = '';
+  const ends = (t) => /[.?!:;”"’')\]]$/.test(t);
+  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, ...(cur.gap ? { gap: true } : {}), ...(cur.who ? { who: cur.who } : {}) }); } cur = null; };
   for (const pg of pages) {
     const rights = pg.segs.filter((s) => s.t.length > 30).map((s) => s.x1).sort((a, b) => a - b);
     const right = rights.length ? rights[Math.floor(rights.length * 0.9)] : pg.W;
     let pageStart = true;
-    for (const s of pg.segs) {
-      const k = kindOf(s);
+    for (let s of pg.segs) {
+      const k = kindOf(s, pg.body);
+      const body = pg.body;
       let join = false;
-      if (cur && cur.k === k && (k === 'p' || k === 'small')) {
+      const inline = play && k === 'p' && s.t.match(WHO_INLINE), inl = inline && isWho(inline[1]) ? inline : null; // a label printed on the same line as its speech
+      if (inl) { push(); who = speaker(inl[1]); dir = direction(inl[1]); s = { ...s, t: inl[2] }; }
+      else if (k === 'who') { push(); who = speaker(s.t); dir = direction(s.t); prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
+      if (k === 'v') {
+        // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
+        const gap = prev && !pageStart ? s.y - prev.y : 0;
+        if (cur?.k === 'v' && gap > 0 && gap < 1.5 * s.size && /^[a-z]/.test(s.t) && s.x0 > prev.x0 + 3 * body) join = true;
+        else { push(); cur = { k, t: s.t, p: pg.n, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0 }; prev = s; pageStart = false; continue; }
+      } else if (cur && cur.k === k && (k === 'p' || k === 'small')) {
         const gap = s.y - prev.y;
-        if (pageStart || gap < 0) join = !ends(cur.t); // a new page or column: carry on a sentence that did not finish
+        if (pageStart || gap < 0) join = !ends(cur.t) || (play && !!cur.who); // a new page or column: carry on a sentence that did not finish (a play: the speech, until the next speaker)
         else {
-          const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : right - 3 * body) && ends(prev.t);
-          const indent = s.x0 > prev.x0 + 1.2 * body && !short;
-          join = gap < 2.0 * Math.max(s.size, prev.size) && !short && !indent;
+          // a short line ends a paragraph, unless this line is as narrow (text set beside a picture)
+          const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : Math.min(right, s.x1) - 3 * body) && ends(prev.t);
+          const indent = s.x0 > prev.x0 + 1.2 * body && !short && ends(prev.t); // text wrapped round a picture shifts its edge without starting a paragraph
+          join = gap < (recipe?.stanzas ? 1.45 : 2.0) * Math.max(s.size, prev.size) && !short && !indent; // stanzas: a slightly wider gap is a new stanza
         }
-      } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart) {
+      } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart && !/^[IVX]{1,5}$/.test(s.t) && !(play && ACT.test(s.t))) {
         join = s.y - prev.y < 1.8 * s.size && !/^\d+(\.\d+)+\s/.test(s.t);
       }
       if (join) {
         cur.t = /[a-z]-$/.test(cur.t) && /^[a-z]/.test(s.t) ? cur.t.slice(0, -1) + s.t : `${cur.t} ${s.t}`;
-      } else { push(); cur = { k, t: s.t, p: pg.n }; }
+      } else { push(); cur = { k, t: s.t, p: pg.n }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; } who = null; dir = ''; }
       prev = s; pageStart = false;
-      if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3') { push(); }
+      if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3' && k !== 'v') { push(); }
     }
   }
   push();
-  // tidy: a lone "CHAPTER ONE" label and the title that follows it
+  // 7 · the recipe's sections: a marker before the line (or the words inside a paragraph) where each starts,
+  //     naming the notes section it goes with
+  if (recipe?.sections?.length) {
+    let from = 0;
+    for (const sec of recipe.sections) {
+      const a = normLine(sec.at);
+      for (let i = from; i < blocks.length; i++) {
+        const b = blocks[i]; const t = normLine(b.t); const at = t.indexOf(a);
+        if (at < 0) continue;
+        if (at > 0) {
+          // split the paragraph where the section starts (positions agree: normLine only drops quotes and squeezes spaces)
+          const cut = splitAt(b.t, a);
+          if (cut > 0) { blocks.splice(i, 1, { ...b, t: b.t.slice(0, cut).trim() }, { ...b, t: b.t.slice(cut).trim() }); i++; }
+        }
+        blocks.splice(i, 0, { k: 'sec', t: sec.notes, p: blocks[i].p });
+        from = i + 2; // past the marker and the block it marks, so a repeated anchor finds the next one
+        break;
+      }
+    }
+  }
   const first = blocks.findIndex((b) => b.k === 'h1');
   const label = blocks.find((b) => b.k === 'label');
-  return { blocks, pages: N, title: first >= 0 ? blocks[first].t : (blocks.find((b) => b.k === 'h2')?.t || ''), label: label?.t || '', chapterNo: chapterNumber(label?.t || blocks.slice(0, 6).map((b) => b.t).join(' ')) };
+  return { blocks, stanzas: !!recipe?.stanzas, pages: N, title: first >= 0 ? blocks[first].t : (blocks.find((b) => b.k === 'h2')?.t || ''), label: label?.t || '', chapterNo: chapterNumber(label?.t || blocks.slice(0, 6).map((b) => b.t).join(' ')) };
 }
+/** Index in t where the (normalised) anchor a starts, or -1. */
+function splitAt(t, a) {
+  for (let i = 0; i < t.length; i++) if (/\S/.test(t[i]) && (i === 0 || /\s/.test(t[i - 1])) && normLine(t.slice(i, i + a.length + 12)).startsWith(a)) return i;
+  return -1;
+}
+const normLine = (t) => String(t || '').toLowerCase().replace(/[‘’“”"'`]/g, '').replace(/\s+/g, ' ').trim();
 
 function chapterNumber(t) {
   const m = String(t).match(/\b(?:chapter|unit|lesson)\s+([a-z]+|\d+)\b/i);
@@ -233,7 +371,9 @@ const stem = (w) => w.length > 4 ? w.replace(/(ies)$/, 'y').replace(/(es|s)$/, '
 export const words = (s) => norm(s).split(' ').filter((w) => w.length > 2 && !STOP.has(w)).map(stem);
 // NCERT file names: <class letter><language><subject><part><chapter>.pdf, e.g. leph101 = Class 12 Physics Part 1 Ch 1.
 const CLASS_LETTER = { i: '9', j: '10', k: '11', l: '12' };
-function classFromName(name) { const m = String(name).toLowerCase().match(/^([ijkl])[eh][a-z]{2}\d{3}/); return m ? CLASS_LETTER[m[1]] : null; }
+function classFromName(name) { const c = fileCode(name); return c ? CLASS_LETTER[c[0]] || null : null; }
+/** The NCERT file code in a file name ("iebe102 (1).pdf" → "iebe102"), or null. */
+export function fileCode(name) { const m = String(name).toLowerCase().match(/(?:^|[^a-z])([a-l][eh][a-z]{2}\d{3})(?![0-9])/); return m ? m[1] : null; }
 
 /** Our chapters this PDF most likely is, best first (at most 6). */
 export async function guessChapter(parsed, fileName) {
