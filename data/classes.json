@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "classes": [
     {
       "id": "9",
@@ -393,6 +393,27 @@
               "name": "Feynman Lectures Vol III: Quantum Mechanics",
               "short": "Vol III",
               "status": "coming-soon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "ielts",
+              "name": "IELTS: A Guide for Study Abroad",
+              "short": "IELTS",
+              "status": "live"
             }
           ]
         }

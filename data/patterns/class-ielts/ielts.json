@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "ielts",
+  "subject": "ielts",
+  "syllabus_year": "2026-27",
+  "source": "Our own self-test on this guide (not an IELTS paper): checks that you know the test's rules and can plan answers. Real IELTS practice means the free official practice tests on ielts.org, done against the clock.",
+  "total_marks": 40,
+  "duration_minutes": 60,
+  "reading_time_minutes": 5,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "count": 10,
+      "marks_each": 1,
+      "types": [
+        "mcq"
+      ],
+      "mix": {
+        "mcq": 10
+      },
+      "internal_choice": 0
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "count": 4,
+      "marks_each": 2,
+      "types": [
+        "vsa2"
+      ],
+      "internal_choice": 1,
+      "note": "Short answers: a rule, a fact or a fix in two lines."
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "count": 3,
+      "marks_each": 3,
+      "types": [
+        "sa3"
+      ],
+      "internal_choice": 1,
+      "note": "Plan or correct a short answer."
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "count": 1,
+      "marks_each": 5,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 1,
+      "note": "Write a full Task 1 or Task 2 answer, or a study plan, on paper."
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "count": 2,
+      "marks_each": 4,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 0,
+      "note": "A short situation with parts, like an IELTS task."
+    }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "Write every answer on paper.",
+    "A self-test on this guide, not an IELTS test."
+  ]
+}

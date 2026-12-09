@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ie-4-q01",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "IELTS-style",
+    "stem": "How long is the Reading module, and does it include time to write answers?",
+    "options": [
+      "60 minutes, plus 10 minutes to transfer",
+      "60 minutes including answers",
+      "45 minutes including answers",
+      "90 minutes including answers"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The 60 minutes include writing your answers; answer as you go."
+  },
+  {
+    "id": "ie-4-q02",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "IELTS-style",
+    "stem": "Passage: \"The bridge was completed in 1998.\" Statement: \"The bridge took ten years to build.\" The answer is:",
+    "options": [
+      "True",
+      "False",
+      "Not Given",
+      "Yes"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** The passage gives the finish date but nothing about how long building took."
+  },
+  {
+    "id": "ie-4-q03",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "IELTS-style",
+    "stem": "Passage: \"Only a few residents supported the plan.\" Statement: \"Most residents supported the plan.\" The answer is:",
+    "options": [
+      "True",
+      "False",
+      "Not Given",
+      "No"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** \"Only a few\" contradicts \"most\"."
+  },
+  {
+    "id": "ie-4-q04",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "You need to find the year a company was founded. Which reading move is fastest?",
+    "options": [
+      "Skimming",
+      "Scanning for a four-digit number",
+      "Reading every line closely",
+      "Reading the last paragraph only"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Scanning finds a specific item, and digits stand out."
+  },
+  {
+    "id": "ie-4-q05",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "Which version of IELTS Reading needs more correct answers for the same band?",
+    "options": [
+      "Academic",
+      "General Training",
+      "Both need exactly the same",
+      "It depends on the test centre"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** General Training texts are easier, so the score table asks for more correct answers."
+  },
+  {
+    "id": "ie-4-q06",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "Yes / No / Not Given questions are about:",
+    "options": [
+      "Numbers in the passage",
+      "The writer's views or claims",
+      "Diagrams",
+      "Spelling"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** True/False/Not Given is about facts; Yes/No/Not Given is about the writer's views."
+  },
+  {
+    "id": "ie-4-q07",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "Explain the difference between False and Not Given in one example of your own.",
+    "model_answer": "*How much to write: three lines · 2 minutes*\n\nPassage (ours): \"The museum is closed on Mondays.\"<br>\"The museum opens every day\" is <mark>False</mark>: the passage <u>contradicts</u> it.<br>\"The museum is free on Sundays\" is <mark>Not Given</mark>: the passage <u>says nothing</u> about it.\n\n:::tip Your answer must contain\n- a False statement that contradicts\n- a Not Given statement that is never mentioned\n:::\n\n**Marks are lost for:** calling an unmentioned fact False.",
+    "scheme": [
+      {
+        "step": "False = contradicts, with example",
+        "marks": 1
+      },
+      {
+        "step": "Not Given = not mentioned, with example",
+        "marks": 1
+      }
+    ],
+    "hint": "One passage line, two statements."
+  },
+  {
+    "id": "ie-4-q08",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "After 25 minutes you have answered 13 Reading questions. Are you on pace for 60 minutes? Show your working.",
+    "model_answer": "*How much to write: two lines · 1 minute*\n\n**Given:** 13 questions in 25 min<br>**To find:** time for 40\n\n$\\dfrac{25}{13} \\approx 1.92$ min per question; $40 \\times 1.92 \\approx \\boxed{77\\ \\text{minutes}}$\n\n<mark>Not on pace</mark>: speed up, scanning instead of reading every line.\n\n:::tip Your answer must contain\n- time per question\n- time for 40 and the verdict\n:::\n\n**Marks are lost for:** not comparing with 60 minutes.",
+    "scheme": [
+      {
+        "step": "About 1.9 min a question",
+        "marks": 1
+      },
+      {
+        "step": "About 77 min, not on pace",
+        "marks": 1
+      }
+    ],
+    "hint": "Minutes per question first."
+  },
+  {
+    "id": "ie-4-q09",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "Describe the skim → scan → read closely method for answering one Reading question.",
+    "model_answer": "*How much to write: four lines · 3 minutes*\n\n1. <u>Skim</u> the passage first (about two minutes): title, first sentence of each paragraph, the end. You learn the gist and where topics sit.\n2. <u>Scan</u> for the question's key word, a name, number or its <mark>paraphrase</mark>.\n3. <u>Read closely</u> only the sentences around it, then write the answer at once.\n\n:::tip Your answer must contain\n- skim for gist and layout\n- scan for key word or paraphrase\n- read closely around it\n:::\n\n**Marks are lost for:** reading the whole passage slowly first.",
+    "scheme": [
+      {
+        "step": "Skim",
+        "marks": 1
+      },
+      {
+        "step": "Scan for key word or paraphrase",
+        "marks": 1
+      },
+      {
+        "step": "Close reading of the few sentences",
+        "marks": 1
+      }
+    ],
+    "hint": "Three speeds, three jobs."
+  },
+  {
+    "id": "ie-4-q10",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "Passage (ours): \"Since the city added cycle lanes in 2015, the number of people cycling to work has more than doubled, although many still find the roads unsafe at night.\" Answer True, False or Not Given, with a reason: (a) Cycling to work has increased. (b) Everyone now feels safe cycling. (c) The cycle lanes cost a lot of money.",
+    "model_answer": "*How much to write: three lines · 3 minutes*\n\n(a) <mark>True</mark>: \"more than doubled\" means it increased.<br>(b) <u>False</u>: many still find the roads unsafe at night.<br>(c) <u>Not Given</u>: cost is never mentioned.\n\n:::tip Your answer must contain\n- three answers\n- a reason for each from the passage\n:::\n\n**Marks are lost for:** answering (c) False because it seems unlikely.",
+    "scheme": [
+      {
+        "step": "(a) True with reason",
+        "marks": 1
+      },
+      {
+        "step": "(b) False with reason",
+        "marks": 1
+      },
+      {
+        "step": "(c) Not Given with reason",
+        "marks": 1
+      }
+    ],
+    "hint": "Agrees, contradicts or silent?"
+  },
+  {
+    "id": "ie-4-q11",
+    "chapter": "ch-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "A student scores 24/40 in Academic Reading and runs out of time with 8 questions blank. Write, on paper, a plan to improve over two weeks: pacing, reading method, True/False/Not Given practice and review.",
+    "model_answer": "*How much to write: a half-page plan · 10 minutes*\n\n**Problem:** slow reading and <u>8 blanks</u>; at least 8 marks lost to time alone.\n\n**Pacing:** <mark>20 minutes a section</mark>, about 17 for section 1; a clock check after each section; never leave a blank (no negative marking).\n\n**Method:** skim each passage in two minutes, then scan for key words and read closely only around them.\n\n**T/F/NG:** ten statements a day; for each, mark the exact line, then decide agree / contradict / silent.\n\n**Review:** after each passage, find the line for every wrong answer and log the reason in the mistakes notebook.\n\n**Week 2:** three full timed tests; compare blanks and score.\n\n:::tip Your answer must contain\n- diagnosis\n- pacing rule\n- skim-scan method\n- T/F/NG practice\n- review\n:::\n\n**Marks are lost for:** \"read more books\" with no method or timing.",
+    "scheme": [
+      {
+        "step": "Diagnosis: time and blanks",
+        "marks": 1
+      },
+      {
+        "step": "Pacing rule and no blanks",
+        "marks": 1
+      },
+      {
+        "step": "Skim, scan, read closely",
+        "marks": 1
+      },
+      {
+        "step": "T/F/NG daily practice",
+        "marks": 1
+      },
+      {
+        "step": "Review and timed tests",
+        "marks": 1
+      }
+    ],
+    "hint": "Fix time first: blanks score zero."
+  },
+  {
+    "id": "ie-4-q12",
+    "chapter": "ch-04",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "IELTS-style",
+    "stem": "*Passage (ours): \"Paragraph A explains how honeybees find flowers using the sun. Paragraph B describes the waggle dance bees use to tell others where food is. Paragraph C reports that pesticide use has reduced bee numbers in some farming areas.\"*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Choose the best heading for Paragraph B: (1) Bees in danger (2) Sharing directions (3) Using the sun.",
+        "marks": 1,
+        "model_answer": "(2) Sharing directions.",
+        "scheme": [
+          {
+            "step": "(2)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "True, False or Not Given: \"Bee numbers have fallen everywhere.\" Give the reason.",
+        "marks": 2,
+        "model_answer": "False: the passage says only in some farming areas.",
+        "scheme": [
+          {
+            "step": "False",
+            "marks": 1
+          },
+          {
+            "step": "Reason: some areas only",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "True, False or Not Given: \"Bees can see colours.\"",
+        "marks": 1,
+        "model_answer": "Not Given: colour vision is never mentioned.",
+        "scheme": [
+          {
+            "step": "Not Given",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line a part · 4 minutes*\n\n**(i)** <u>(2) Sharing directions</u>: the waggle dance tells other bees where food is.\n\n**(ii)** <mark>False</mark>: the fall is only \"in some farming areas\", not everywhere.\n\n**(iii)** <u>Not Given</u>: the passage says nothing about colour.\n\n:::tip Your answer must contain\n- main-idea heading\n- False with the \"some\" reason\n- Not Given\n:::\n\n**Marks are lost for:** answering (iii) True from general knowledge.",
+    "hint": "Main idea for headings; agree, contradict or silent for the rest."
+  }
+]
