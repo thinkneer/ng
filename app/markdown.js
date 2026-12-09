@@ -194,6 +194,8 @@ function decorate(root) {
     }
     n.replaceWith(frag);
   }
+  // "In one breath" summary lines get a class (styled only in collector's-edition chapters)
+  for (const p of root.querySelectorAll('p')) { const b = p.firstElementChild; if (b && b.tagName === 'STRONG' && p.firstChild === b && /^In one breath:/.test(b.textContent)) p.classList.add('breath-line'); }
   // heading ids for the right rail
   let i = 0;
   for (const h of root.querySelectorAll('h2, h3')) {
