@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import { refId, resolveRef, svgProblems, extractBlocks, validate as validateBlock } from '../app/blocks/parse.js';
 import addFormats from 'ajv-formats';
+import { rights as libraryRights, QUOTE_LIMITS, quoteWords } from '../app/library-rights.js';
 
 // hoisted: used during the top-level scan below
 const MUSTKNOW_HEADINGS = [
@@ -123,6 +124,19 @@ const libraryChecks = [];
           if (!w.text) err(path, `work ${w.id}: has a full text, so set "text": true`);
         } else if (w.text && !w.chapter) err(path, `work ${w.id}: "text": true but content/library/${w.id}/fulltext.md is missing`);
         if (w.chapter) libraryChecks.push({ path, w });
+        if (w.lines) {
+          const free = libraryRights(w, authors).free, lim = QUOTE_LIMITS[free ? 'free' : 'protected'];
+          const what = free ? 'a free work' : 'a work in copyright';
+          if (w.lines.length > lim.count) err(path, `work ${w.id}: ${w.lines.length} famous lines; ${what} may have at most ${lim.count}`);
+          const seen = new Set();
+          for (const q of w.lines) {
+            const n = q.text.split('\n').length, words = quoteWords(q.text);
+            if (n > lim.lines || words > lim.words) err(path, `work ${w.id}: famous line "${q.text.slice(0, 40)}…" is ${n} lines / ${words} words; ${what} allows ${lim.lines} lines / ${lim.words} words`);
+            if (seen.has(q.text)) err(path, `work ${w.id}: famous line repeated`); seen.add(q.text);
+            if (/\[\[|\]\]/.test(q.text + (q.note || ''))) err(path, `work ${w.id}: no [[…]] links in famous lines`);
+          }
+        }
+        for (const r of w.read_on || []) if (/github\./i.test(r.url)) err(path, `work ${w.id}: read_on must not link to GitHub`);
       }
     }
   }

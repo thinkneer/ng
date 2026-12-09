@@ -64,6 +64,23 @@
    ]
   },
   {
+   "id": "elation",
+   "word": "elation",
+   "kind": "word",
+   "pos": "noun",
+   "say": "i-LAY-shun",
+   "short": "great happiness and excitement",
+   "senses": [
+    {
+     "meaning": "A feeling of great joy and excitement.",
+     "example": "There was elation in the dressing room after the last-ball win."
+    }
+   ],
+   "opposites": [
+    "despondence"
+   ]
+  },
+  {
    "id": "ellipsis",
    "word": "ellipsis",
    "kind": "grammar",
@@ -189,6 +206,20 @@
    ]
   },
   {
+   "id": "entail",
+   "word": "entail",
+   "kind": "word",
+   "pos": "verb",
+   "say": "in-TAYL",
+   "short": "to involve as a necessary part",
+   "senses": [
+    {
+     "meaning": "To involve something as a necessary part or result.",
+     "example": "The project will entail weeks of careful work."
+    }
+   ]
+  },
+  {
    "id": "enthalpy",
    "word": "enthalpy",
    "kind": "term",
@@ -273,6 +304,49 @@
    ]
   },
   {
+   "id": "equivalent-diameter",
+   "word": "equivalent diameter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt dy-AM-i-ter",
+   "short": "round duct with the same airflow and friction as a rectangular one",
+   "senses": [
+    {
+     "meaning": "The diameter of the round duct that carries the same airflow with the same friction loss per metre as a given rectangular duct, about 1.30(ab)^0.625/(a+b)^0.25; used to read round-duct friction charts.",
+     "example": "A 600 × 300 mm duct has an equivalent diameter of about 457 mm.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "hydraulic-diameter"
+   ]
+  },
+  {
+   "id": "equivalent-length",
+   "word": "equivalent length",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt LENGTH",
+   "short": "straight duct or pipe that loses as much as a fitting",
+   "senses": [
+    {
+     "meaning": "The length of straight duct or pipe that would have the same pressure loss as a fitting, L_e = KD/f; it is added to the real length to use one friction rate.",
+     "example": "With K = 0.3, D = 0.4 m and f = 0.02, the elbow's equivalent length is 6 m.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "loss-coefficient",
+    "friction-factor"
+   ]
+  },
+  {
    "id": "etymology",
    "word": "etymology",
    "kind": "term",
@@ -287,6 +361,23 @@
     }
    ],
    "tip": "Don't confuse it with entomology, the study of insects."
+  },
+  {
+   "id": "euphoric",
+   "word": "euphoric",
+   "kind": "word",
+   "pos": "adjective",
+   "say": "yoo-FOR-ik",
+   "short": "intensely, overwhelmingly happy",
+   "senses": [
+    {
+     "meaning": "Feeling a sudden, very strong happiness, often more than the moment needs.",
+     "example": "She felt euphoric when her name topped the results list."
+    }
+   ],
+   "forms": [
+    "euphoria (noun)"
+   ]
   },
   {
    "id": "evaporation",

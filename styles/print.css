@@ -16,3 +16,10 @@
   .print-landscape { size: A4 landscape; }
 }
 @media print { .prose a.dw { text-decoration: none; color: inherit; } }
+@media print {
+  .prose .ce-plate { max-width: 130mm; margin: 0 auto 4mm; box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; break-inside: avoid; }
+  .prose .ce-scene, .prose .breath-line { background: none !important; break-inside: avoid; }
+  .prose .ce-portrait { float: right; width: 38mm; margin: 0 0 3mm 4mm; break-inside: avoid; }
+  .prose .ce-portrait img { box-shadow: none; border: 0; outline: 0; }
+  .prose .ce-margin { float: right; clear: right; width: 55mm; margin: 0 0 3mm 4mm; color: #333; }
+}

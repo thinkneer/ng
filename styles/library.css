@@ -67,3 +67,26 @@
 .lb-status { margin-top: var(--s-3); padding: var(--s-3); border-radius: var(--r-sm); background: var(--surface-2); color: var(--text-2); font-size: var(--fs-subhead); }
 .lb-status--free { background: color-mix(in srgb, var(--success) 14%, transparent); color: var(--text); }
 
+
+/* "Read on …" cards and Famous lines (admin decision, 9 Dec 2026). */
+.lb-wks:has(.lb-card) { border-top: 0; gap: var(--s-3); }
+.lb-card { padding: var(--s-1) var(--s-4) var(--s-4); border-radius: var(--r-md, 14px); background: var(--surface); box-shadow: inset 4px 0 0 var(--c), 0 0 0 1px var(--separator); }
+.lb-card .lb-card__head { border-bottom: 0; padding-bottom: var(--s-1); }
+.lb-card__note { margin: 0 0 var(--s-3); color: var(--text-2); font-size: var(--fs-subhead); line-height: 1.45; }
+.lb-card__actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+.lb-card__more { display: inline-block; margin-top: var(--s-1); color: var(--text-2); }
+.lb-readon { flex-wrap: wrap; }
+.lb-readon .icon, .lb-readon svg { width: 1em; height: 1em; }
+.lb-readon__what { flex-basis: 100%; text-align: center; font-size: .72rem; font-weight: 500; opacity: .85; margin-top: -2px; }
+
+.lb-q { --serif: ui-serif, "New York", "Iowan Old Style", Charter, Georgia, "Noto Serif Devanagari", serif; position: relative; margin: var(--s-3) 0 0; padding: var(--s-3) var(--s-3) var(--s-3) 2.4rem; border-radius: var(--r-sm); background: color-mix(in srgb, var(--c) 7%, var(--surface-2)); }
+.lb-q::before { content: "“"; position: absolute; left: .55rem; top: -.15rem; font: 700 3rem/1 var(--serif); color: color-mix(in srgb, var(--c) 70%, #E8C878); opacity: .85; }
+.lb-q blockquote { margin: 0; font-family: var(--serif); font-size: 1.06rem; line-height: 1.55; font-style: italic; color: var(--text); }
+.lb-q--hi blockquote { font-style: normal; font-size: 1.12rem; line-height: 1.75; }
+.lb-q figcaption { margin-top: var(--s-2); font-size: var(--fs-footnote); color: var(--text-2); }
+.lb-q figcaption cite { font-style: italic; }
+.lb-q__note { margin: var(--s-2) 0 0; font-size: var(--fs-footnote); color: var(--text-2); line-height: 1.45; }
+.lb-lines .lb-q { margin-top: var(--s-3); }
+@media print { .lb-q { break-inside: avoid; background: none; border-left: 2px solid currentColor; } .lb-readon { display: none; } }
+.lb-card__actions:empty { display: none; }
+.lb-card__off { margin: var(--s-3) 0 0; }

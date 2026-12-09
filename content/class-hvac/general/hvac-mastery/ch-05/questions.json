@@ -1,0 +1,706 @@
+[
+  {
+    "id": "hv-5-q01",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "At a constant airflow, a duct's cross-section is halved. The air velocity",
+    "options": [
+      "halves",
+      "stays the same",
+      "doubles",
+      "becomes four times"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) Doubles.** Continuity: $Q = AV$ is fixed, so halving A doubles V."
+  },
+  {
+    "id": "hv-5-q02",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A pressure of 1 inch of water gauge is about",
+    "options": [
+      "9.81 Pa",
+      "25 Pa",
+      "249 Pa",
+      "6895 Pa"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) 249 Pa.** $\\rho gh = 1000 \\times 9.81 \\times 0.0254 \\approx 249$ Pa. (9.81 Pa is 1 mm wg; 6895 Pa is 1 psi.)"
+  },
+  {
+    "id": "hv-5-q03",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "The velocity pressure of standard air (ρ = 1.2 kg/m³) moving at 8 m/s is",
+    "options": [
+      "4.8 Pa",
+      "9.6 Pa",
+      "38.4 Pa",
+      "76.8 Pa"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) 38.4 Pa.** $p_v = \\rho V^2/2 = 0.6 \\times 64 = 38.4$ Pa."
+  },
+  {
+    "id": "hv-5-q04",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "The hole at the nose of a pitot-static tube, facing the flow, reads",
+    "options": [
+      "static pressure",
+      "velocity pressure",
+      "total pressure",
+      "atmospheric pressure"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) Total pressure.** The air is brought to rest at the nose, so it reads $p_s + p_v$; the side holes read static; the difference is velocity pressure."
+  },
+  {
+    "id": "hv-5-q05",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "Oil flows in a tube with Re = 1600. The Darcy friction factor is",
+    "options": [
+      "0.010",
+      "0.020",
+      "0.040",
+      "0.064"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) 0.040.** Laminar flow: $f = 64/Re = 64/1600 = 0.04$, whatever the roughness."
+  },
+  {
+    "id": "hv-5-q06",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "In turbulent duct flow with the friction factor taken constant, doubling the velocity changes the friction loss by a factor of",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) 4.** $\\Delta p_f = f(L/D)\\rho V^2/2$, so the loss goes as $V^2$."
+  },
+  {
+    "id": "hv-5-q07",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "The Darcy friction factor $f_D$ and the Fanning friction factor $f_F$ are related by",
+    "options": [
+      "$f_D = f_F$",
+      "$f_D = 2f_F$",
+      "$f_D = 4f_F$",
+      "$f_D = f_F/4$"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) $f_D = 4f_F$.** Laminar: $64/Re$ (Darcy) and $16/Re$ (Fanning)."
+  },
+  {
+    "id": "hv-5-q08",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "The hydraulic diameter of a 400 mm × 200 mm rectangular duct is",
+    "options": [
+      "200 mm",
+      "267 mm",
+      "300 mm",
+      "400 mm"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) 267 mm.** $D_h = 2ab/(a+b) = 2(0.4)(0.2)/0.6 = 0.267$ m."
+  },
+  {
+    "id": "hv-5-q09",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "When air leaves a duct freely into a room, the loss coefficient (on the duct velocity) at the exit is about",
+    "options": [
+      "0",
+      "0.2",
+      "0.5",
+      "1.0"
+    ],
+    "answer": "D",
+    "model_answer": "**(d) 1.0.** The whole velocity pressure is lost as the jet mixes into the still room air."
+  },
+  {
+    "id": "hv-5-q10",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A duct system needs 300 Pa at 1.5 m³/s. At 3.0 m³/s it needs about",
+    "options": [
+      "300 Pa",
+      "600 Pa",
+      "900 Pa",
+      "1200 Pa"
+    ],
+    "answer": "D",
+    "model_answer": "**(d) 1200 Pa.** System curve $\\Delta p \\propto Q^2$: doubling Q gives $4 \\times 300 = 1200$ Pa."
+  },
+  {
+    "id": "hv-5-q11",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "**Assertion (A):** In a gradually diverging duct, the static pressure can rise in the direction of flow.<br>**Reason (R):** In a gradually diverging duct, the total pressure rises in the direction of flow.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** A is true: velocity pressure turns into static pressure (static regain). R is false: total pressure always falls in the flow direction unless a fan adds energy."
+  },
+  {
+    "id": "hv-5-q12",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "**Assertion (A):** In fully developed laminar pipe flow, the friction factor does not depend on wall roughness.<br>**Reason (R):** In laminar flow the friction factor is $64/Re$, set by viscous shear across the whole section.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true and R explains A: laminar friction comes from viscous shear in the smooth layers, giving $f = 64/Re$ with no roughness term."
+  },
+  {
+    "id": "hv-5-q13",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "**Assertion (A):** Turning vanes in a square duct elbow reduce its pressure loss.<br>**Reason (R):** Turning vanes split the turn into narrow, gently curved passages, so the flow separates much less.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true and R explains A: less separation means fewer eddies; K falls from about 1.2 to about 0.2–0.3."
+  },
+  {
+    "id": "hv-5-q14",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "**Assertion (A):** Air in low-pressure HVAC ducts is treated as incompressible.<br>**Reason (R):** The density of a gas does not change with pressure.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** A is true because duct pressures change by under 1 % of atmospheric, so density hardly changes. R is false: by $p = \\rho RT$, gas density is proportional to pressure."
+  },
+  {
+    "id": "hv-5-q15",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Define static, velocity and total pressure for air flowing in a duct and write the relation between them.",
+    "model_answer": "*How much to write: 5 lines with a small sketch · 3 minutes*\n\n**Static pressure** $p_s$: the pressure the air exerts on the duct wall, <u>measured at right angles to the flow</u>.\n\n**Velocity pressure** $p_v$: the pressure equivalent of the air's kinetic energy, <u>$p_v = \\rho V^2/2$</u>, gained if the air is brought to rest.\n\n**Total pressure** $p_t$: the sum of the two:\n\n$$p_t = p_s + p_v$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Pitot-static tube in a duct facing the flow, with a manometer across the nose and side holes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M10,50 H290 M10,100 H290\" stroke-width=\"2\"/><path d=\"M20,75 H60 M52,70 L60,75 L52,80\" class=\"u\" stroke-width=\"2\"/><path d=\"M90,70 H170 V20 M90,80 H180 V20\"/><circle cx=\"120\" cy=\"70\" r=\"2\" fill=\"currentColor\"/><path d=\"M200,10 V40 H240 V10\" /><path d=\"M200,40 H240 V30 H200 Z\" class=\"uf\" opacity=\"0.4\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"80\" y=\"96\">nose: p<tspan font-size=\"9\" dy=\"3\">t</tspan></text><text x=\"120\" y=\"64\">side: p<tspan font-size=\"9\" dy=\"3\">s</tspan></text><text x=\"246\" y=\"30\">h = p<tspan font-size=\"9\" dy=\"3\">v</tspan></text></g></svg>\n<figcaption>Nose reads total, side holes static; the manometer reads velocity pressure.</figcaption>\n</figure>\n\n<mark>A pitot tube's nose reads $p_t$, its side holes read $p_s$, and the difference is $p_v$.</mark>\n\n:::tip Your answer must contain\n- all three definitions\n- $p_v = \\rho V^2/2$ and $p_t = p_s + p_v$\n:::\n\n**Marks are lost for:** defining velocity pressure without $\\rho V^2/2$.",
+    "scheme": [
+      {
+        "step": "Static and velocity pressure defined, with ρV²/2",
+        "marks": 1
+      },
+      {
+        "step": "Total pressure and p_t = p_s + p_v",
+        "marks": 1
+      }
+    ],
+    "hint": "Think of what a hole facing the flow and a hole in the side of the duct would each read."
+  },
+  {
+    "id": "hv-5-q16",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A water manometer across a filter bank shows a level difference of 15 mm. Find the pressure drop in Pa and in inches of water gauge.",
+    "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n**Given:** $h = 15$ mm $= 0.015$ m of water, $\\rho_w = 1000$ kg/m³<br>**To find:** $\\Delta p$ in Pa and in wg\n\n**Formula:** $\\Delta p = \\rho_w g h$\n\n**Solution:**\n\n$$\\Delta p = 1000 \\times 9.81 \\times 0.015$$\n\n$$\\boxed{\\Delta p = 147\\ \\text{Pa}}$$\n\n$$147.2/249 = \\boxed{0.59\\ \\text{in wg}}$$\n\n<mark>1 in wg = 249 Pa.</mark>\n\n:::tip Your answer must contain\n- h converted to metres\n- both answers with units\n:::\n\n**Marks are lost for:** using 15 instead of 0.015 m.",
+    "scheme": [
+      {
+        "step": "Δp = 147 Pa",
+        "marks": 1
+      },
+      {
+        "step": "0.59 in wg",
+        "marks": 1
+      }
+    ],
+    "hint": "Use $\\rho g h$ with the manometer liquid's density, then divide by 249."
+  },
+  {
+    "id": "hv-5-q17",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Differentiate between laminar and turbulent flow in a pipe (any four points).",
+    "model_answer": "*How much to write: a four-row table · 3 minutes*\n\n| Point | Laminar | Turbulent |\n|---|---|---|\n| Re | below about 2300 | above about 4000 |\n| Motion | smooth layers | eddies, mixing |\n| Friction factor | $64/Re$ | Re and roughness |\n| Loss ∝ | $V$ | about $V^2$ |\n\n<mark>Almost every HVAC duct and pipe flow is <u>turbulent</u>, Re of order $10^5$.</mark>\n\n:::tip Your answer must contain\n- the Reynolds number limits\n- four clear contrasts\n:::\n\n**Marks are lost for:** giving points for one kind of flow only.",
+    "scheme": [
+      {
+        "step": "Two correct contrasts including Re limits",
+        "marks": 1
+      },
+      {
+        "step": "Two more correct contrasts",
+        "marks": 1
+      }
+    ],
+    "hint": "Start with the Reynolds number, then compare motion, friction factor and how loss varies with V."
+  },
+  {
+    "id": "hv-5-q18",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "A 500 mm × 300 mm duct carries 0.9 m³/s of standard air. Find the air velocity and the velocity pressure.",
+    "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n**Given:** $Q = 0.9$ m³/s, $A = 0.5 \\times 0.3 = 0.15$ m², $\\rho = 1.2$ kg/m³<br>**To find:** V and $p_v$\n\n**Formula:** $V = Q/A$; $p_v = \\rho V^2/2$\n\n**Solution:**\n\n$$\\boxed{V = 0.9/0.15 = 6.0\\ \\text{m/s}}$$\n\n$$\\boxed{p_v = 0.6 \\times 36 = 21.6\\ \\text{Pa}}$$\n\n<mark>Continuity gives V; velocity pressure goes as $V^2$.</mark>\n\n:::tip Your answer must contain\n- area in m²\n- both values with units\n:::\n\n**Marks are lost for:** writing $p_v = \\rho V/2$.",
+    "scheme": [
+      {
+        "step": "V = 6.0 m/s",
+        "marks": 1
+      },
+      {
+        "step": "p_v = 21.6 Pa",
+        "marks": 1
+      }
+    ],
+    "hint": "Area first, in m²; then $Q = AV$."
+  },
+  {
+    "id": "hv-5-q19",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A pitot traverse of a 600 mm × 400 mm duct gives velocity pressures of 64, 81, 100 and 49 Pa at four equal-area points. Air density is 1.2 kg/m³. Find the mean velocity and the airflow. What airflow would you get by wrongly averaging the pressures?",
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** $p_v$ = 64, 81, 100, 49 Pa; $\\rho = 1.2$ kg/m³; $A = 0.24$ m²<br>**To find:** $\\bar V$, Q, and Q from the mean pressure\n\n**Formula:** $V = \\sqrt{2p_v/\\rho}$ at each point; $Q = A\\bar V$\n\n**Solution:**\n\n$$V = 10.33,\\ 11.62,\\ 12.91,\\ 9.04\\ \\text{m/s}$$\n\n$$\\bar V = 43.89/4 = 10.97\\ \\text{m/s}$$\n\n$$\\boxed{Q = 0.24 \\times 10.97 = 2.63\\ \\text{m}^3/\\text{s}}$$\n\nWrong way: $\\bar p_v = 73.5$ Pa gives $V = 11.07$ m/s and $Q = 2.66$ m³/s, about 1 % high.\n\n<mark>Average the velocities (square roots), never the pressures.</mark>\n\n:::tip Your answer must contain\n- a velocity at each point\n- Q with unit\n- the comparison with the pressure average\n:::\n\n**Marks are lost for:** averaging pressures first.",
+    "scheme": [
+      {
+        "step": "Four velocities from √(2p_v/ρ)",
+        "marks": 1
+      },
+      {
+        "step": "Mean 10.97 m/s and Q = 2.63 m³/s",
+        "marks": 1
+      },
+      {
+        "step": "Pressure-average 2.66 m³/s, shown higher",
+        "marks": 1
+      }
+    ],
+    "hint": "Turn each reading into a velocity first."
+  },
+  {
+    "id": "hv-5-q20",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Chilled water ($\\nu = 1.4 \\times 10^{-6}$ m²/s) flows at 3 L/s through 40 m of 50 mm bore steel pipe ($\\varepsilon = 0.045$ mm). Find the Reynolds number, the friction factor (Swamee–Jain) and the friction loss in m of water and in kPa.",
+    "model_answer": "*How much to write: 10 lines · 7 minutes*\n\n**Given:** $Q = 0.003$ m³/s, $D = 0.05$ m, $L = 40$ m, $\\varepsilon/D = 0.0009$<br>**To find:** Re, f, $h_f$\n\n**Formula:** $Re = VD/\\nu$; Swamee–Jain; $h_f = f\\dfrac{L}{D}\\dfrac{V^2}{2g}$\n\n**Solution:**\n\n$$V = \\frac{0.003}{\\pi(0.05)^2/4} = 1.53\\ \\text{m/s}$$\n\n$$Re = \\frac{1.53 \\times 0.05}{1.4\\times10^{-6}} = 54\\,600$$\n\n$$\\begin{aligned}f &= \\frac{0.25}{[\\log(0.000243 + 0.000313)]^2} \\\\ &= 0.0236\\end{aligned}$$\n\n$$\\begin{aligned}h_f &= 0.0236 \\times 800 \\times 0.119 \\\\ &= 2.25\\ \\text{m}\\end{aligned}$$\n\n$$\\boxed{h_f \\approx 2.25\\ \\text{m} \\approx 22\\ \\text{kPa}}$$\n\n<mark>Re is far above 4000, so the flow is <u>turbulent</u> and roughness matters.</mark>\n\n:::tip Your answer must contain\n- V from continuity\n- Re with the flow regime\n- f and $h_f$ with units\n:::\n\n**Marks are lost for:** using $64/Re$ for turbulent flow.",
+    "scheme": [
+      {
+        "step": "V = 1.53 m/s and Re ≈ 54 600, turbulent",
+        "marks": 1
+      },
+      {
+        "step": "f ≈ 0.0236",
+        "marks": 1
+      },
+      {
+        "step": "h_f ≈ 2.25 m ≈ 22 kPa",
+        "marks": 1
+      }
+    ],
+    "hint": "Find V from Q, then Re, then f; the loss is in metres of water."
+  },
+  {
+    "id": "hv-5-q21",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "For an 800 mm × 400 mm rectangular duct find (a) the hydraulic diameter, (b) the equivalent round diameter for the same airflow and friction, and (c) its aspect ratio, commenting on it.",
+    "model_answer": "*How much to write: 7 lines with a sketch · 5 minutes*\n\n**Given:** $a = 0.8$ m, $b = 0.4$ m<br>**To find:** $D_h$, $D_e$, aspect ratio\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A rectangular duct a by b beside its equivalent round duct of diameter D\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"30\" width=\"120\" height=\"60\" class=\"u\"/><circle cx=\"220\" cy=\"60\" r=\"40\"/><path d=\"M180,60 H260\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"70\" y=\"22\">a</text><text x=\"146\" y=\"64\">b</text><text x=\"212\" y=\"54\">D</text></g></svg>\n<figcaption>Same airflow and same friction per metre.</figcaption>\n</figure>\n\n**Formula:** $D_h = \\dfrac{2ab}{a+b}$; $D_e = 1.30\\dfrac{(ab)^{0.625}}{(a+b)^{0.25}}$\n\n**Solution:**\n\n$$\\boxed{D_h = \\frac{0.64}{1.2} = 0.533\\ \\text{m}}$$\n\n$$\\boxed{D_e = 1.30\\,\\frac{0.32^{0.625}}{1.2^{0.25}} = 0.609\\ \\text{m}}$$\n\nAspect ratio $a/b = 2$: <mark>well below 4, so sheet metal and friction stay reasonable.</mark>\n\n:::tip Your answer must contain\n- both diameters with units\n- which one is for <u>Re</u> and which for the <u>friction chart</u>\n:::\n\n**Marks are lost for:** calling $D_h$ the equal-airflow diameter.",
+    "scheme": [
+      {
+        "step": "D_h = 533 mm",
+        "marks": 1
+      },
+      {
+        "step": "D_e = 609 mm",
+        "marks": 1
+      },
+      {
+        "step": "Aspect ratio 2 with comment",
+        "marks": 1
+      }
+    ],
+    "hint": "Two formulas: one for equal velocity, one for equal airflow."
+  },
+  {
+    "id": "hv-5-q22",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "A 250 mm round duct opens suddenly into a 400 mm duct. Air ($\\rho = 1.2$ kg/m³) enters at 9 m/s. Find the loss coefficient, the pressure loss, and the equivalent length of 250 mm duct ($f = 0.025$).",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** $D_1 = 250$ mm, $D_2 = 400$ mm, $V_1 = 9$ m/s, $f = 0.025$<br>**To find:** K, $\\Delta p$, $L_e$\n\n**Formula:** $K = (1 - A_1/A_2)^2$; $\\Delta p = K\\rho V_1^2/2$; $L_e = KD/f$\n\n**Solution:**\n\n$$A_1/A_2 = (250/400)^2 = 0.391$$\n\n$$\\boxed{K = (1 - 0.391)^2 = 0.371}$$\n\n$$\\boxed{\\Delta p = 0.371 \\times 0.6 \\times 81 = 18.0\\ \\text{Pa}}$$\n\n$$\\boxed{L_e = \\frac{0.371 \\times 0.25}{0.025} = 3.7\\ \\text{m}}$$\n\n<mark>K uses the <u>area ratio</u>, on the upstream velocity.</mark>\n\n:::tip Your answer must contain\n- area ratio squared from diameters\n- K, Δp and $L_e$ with units\n:::\n\n**Marks are lost for:** putting 250/400 straight into K.",
+    "scheme": [
+      {
+        "step": "K = 0.371",
+        "marks": 1
+      },
+      {
+        "step": "Δp = 18.0 Pa",
+        "marks": 1
+      },
+      {
+        "step": "L_e = 3.7 m",
+        "marks": 1
+      }
+    ],
+    "hint": "Areas go as diameter squared; the loss uses the faster, upstream velocity."
+  },
+  {
+    "id": "hv-5-q23",
+    "chapter": "ch-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Derive the energy equation in head form for steady incompressible flow through a pipe containing a pump, starting from the steady-flow energy equation. A pump lifts water 20 m from a sump open to the air into a tank at 150 kPa gauge. Velocities are negligible and friction is 3 m. Find the pump head.",
+    "model_answer": "*How much to write: 15 lines · 10 minutes*\n\n**Derivation:** SFEE per kg between sections 1 and 2:\n\n$$\\begin{aligned}&h_1 + \\frac{V_1^2}{2} + gz_1 + q \\\\ &= h_2 + \\frac{V_2^2}{2} + gz_2 + w\\end{aligned}$$\n\nWrite $h = u + p/\\rho$ and put the pump work in as $w = -gH_p$. For an <u>incompressible</u> fluid, friction only warms it: $(u_2 - u_1) - q = gh_L$, the <u>head loss</u>. Then\n\n$$\\begin{aligned}&\\frac{p_1}{\\rho} + \\frac{V_1^2}{2} + gz_1 + gH_p \\\\ &= \\frac{p_2}{\\rho} + \\frac{V_2^2}{2} + gz_2 + gh_L\\end{aligned}$$\n\nDivide by g:\n\n$$\\begin{aligned}&\\frac{p_1}{\\rho g} + \\frac{V_1^2}{2g} + z_1 + H_p \\\\ &= \\frac{p_2}{\\rho g} + \\frac{V_2^2}{2g} + z_2 + h_L\\end{aligned}$$\n\n<mark>With no pump and no friction this is Bernoulli's equation.</mark>\n\n**Numerical. Given:** $p_1 = 0$, $p_2 = 150$ kPa gauge, $z_2 - z_1 = 20$ m, $h_L = 3$ m<br>**To find:** $H_p$\n\n$$\\frac{p_2}{\\rho g} = \\frac{150\\,000}{9810} = 15.3\\ \\text{m}$$\n\n$$\\boxed{H_p = 15.3 + 20 + 3 = 38.3\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- SFEE, $h = u + p/\\rho$ and the meaning of $h_L$\n- the head form, units in metres\n- the pressure converted to a head\n:::\n\n**Marks are lost for:** leaving the 150 kPa as a pressure while adding metres.",
+    "scheme": [
+      {
+        "step": "SFEE with h = u + p/ρ and pump work",
+        "marks": 1
+      },
+      {
+        "step": "Head loss identified from u rise",
+        "marks": 1
+      },
+      {
+        "step": "Head form of the equation",
+        "marks": 1
+      },
+      {
+        "step": "Pressure head 15.3 m",
+        "marks": 1
+      },
+      {
+        "step": "H_p = 38.3 m",
+        "marks": 1
+      }
+    ],
+    "hint": "Start from the SFEE per kg; then every term divided by g is a height of fluid."
+  },
+  {
+    "id": "hv-5-q24",
+    "chapter": "ch-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "Derive the equivalent round diameter of a rectangular duct $a \\times b$ that carries the same airflow with the same friction loss per metre (take the friction factor equal). Use it for a 500 mm × 250 mm duct and compare with $1.30(ab)^{0.625}/(a+b)^{0.25}$.",
+    "model_answer": "*How much to write: 14 lines with a sketch · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A rectangular duct a by b beside its equivalent round duct of diameter D\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"30\" width=\"120\" height=\"60\" class=\"u\"/><circle cx=\"220\" cy=\"60\" r=\"40\"/><path d=\"M180,60 H260\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"70\" y=\"22\">a</text><text x=\"146\" y=\"64\">b</text><text x=\"212\" y=\"54\">D</text></g></svg>\n<figcaption>Same airflow and same friction per metre.</figcaption>\n</figure>\n\n**Derivation:** Darcy–Weisbach with the <u>hydraulic diameter</u> $D_h = 4A/P$ and $V = Q/A$:\n\n$$\\frac{\\Delta p}{L} = f\\,\\frac{P}{4A}\\,\\frac{\\rho Q^2}{2A^2}$$\n\nFor the <u>same Q, f and $\\Delta p/L$</u>, $A^3/P$ must be equal.\n\nRound: $\\dfrac{A^3}{P} = \\dfrac{(\\pi D^2/4)^3}{\\pi D} = \\dfrac{\\pi^2D^5}{64}$\n\nRectangle: $\\dfrac{A^3}{P} = \\dfrac{(ab)^3}{2(a+b)}$\n\n$$D^5 = \\frac{32}{\\pi^2}\\,\\frac{(ab)^3}{a+b}$$\n\n$$\\boxed{D = 1.265\\left[\\frac{(ab)^3}{a+b}\\right]^{1/5}}$$\n\n**Numerical:** $a = 0.5$, $b = 0.25$ m:\n\n$$D = 1.265\\left[\\frac{0.125^3}{0.75}\\right]^{0.2} = 0.385\\ \\text{m}$$\n\n$$1.30\\,\\frac{0.125^{0.625}}{0.75^{0.25}} = 0.381\\ \\text{m}$$\n\n<mark>The two agree within about 1 %.</mark>\n\n:::tip Your answer must contain\n- the statement 'same Q, f, $\\Delta p/L$ → $A^3/P$ equal'\n- both $A^3/P$ expressions\n- the numerical comparison\n:::\n\n**Marks are lost for:** using equal velocity, which gives $2ab/(a+b)$ instead.",
+    "scheme": [
+      {
+        "step": "Darcy with D_h and V = Q/A",
+        "marks": 1
+      },
+      {
+        "step": "A³/P equal for both ducts",
+        "marks": 1
+      },
+      {
+        "step": "Round and rectangle A³/P",
+        "marks": 1
+      },
+      {
+        "step": "D = 1.265[(ab)³/(a+b)]^(1/5)",
+        "marks": 1
+      },
+      {
+        "step": "385 mm vs 381 mm compared",
+        "marks": 1
+      }
+    ],
+    "hint": "Write the loss in terms of Q, A and P only; then see which group must match."
+  },
+  {
+    "id": "hv-5-q25",
+    "chapter": "ch-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "An AHU supplies 1.5 m³/s through an index run of 40 m of 450 mm round duct ($f = 0.018$) with two elbows ($K = 0.25$ each) and a free outlet. The filter loses 120 Pa and the coil 150 Pa. Air density is 1.2 kg/m³. Find (a) the fan total pressure and (b) the shaft power at a fan efficiency of 0.62. (c) If the airflow is raised to 1.8 m³/s, find the new pressure and power.",
+    "model_answer": "*How much to write: 14 lines · 10 minutes*\n\n**Given:** $Q = 1.5$ m³/s, $D = 0.45$ m, $L = 40$ m, $f = 0.018$, $2 \\times K = 0.25$, exit K = 1, filter 120 Pa, coil 150 Pa, $\\eta = 0.62$<br>**To find:** $\\Delta p_t$, P, then both at 1.8 m³/s\n\n**Formula:** $\\Delta p = f\\dfrac{L}{D}p_v + \\sum K\\,p_v + \\text{components}$; $P = Q\\Delta p_t/\\eta$; $\\Delta p \\propto Q^2$\n\n**Solution:**\n\n$$V = \\frac{1.5}{\\pi(0.45)^2/4} = 9.43\\ \\text{m/s}$$\n\n$$p_v = 0.6 \\times 9.43^2 = 53.4\\ \\text{Pa}$$\n\n$$\\begin{aligned}\\Delta p_t &= 0.018 \\times 88.9 \\times 53.4 \\\\ &\\quad + (0.5 + 1)(53.4) + 270 \\\\ &= 85.4 + 80.1 + 270\\end{aligned}$$\n\n$$\\boxed{\\Delta p_t \\approx 435\\ \\text{Pa}}$$\n\n$$\\boxed{P = \\frac{1.5 \\times 435}{0.62} \\approx 1.05\\ \\text{kW}}$$\n\n(c)\n\n$$\\Delta p_2 = 435 \\times 1.2^2 = 627\\ \\text{Pa}$$\n\n$$\\boxed{P_2 = \\frac{1.8 \\times 627}{0.62} \\approx 1.82\\ \\text{kW}}$$\n\n<mark>20 % more air costs 44 % more pressure and 73 % more power.</mark>\n\n:::tip Your answer must contain\n- friction, fittings, exit and components all added\n- the $Q^2$ scaling for the new pressure\n- powers in kW\n:::\n\n**Marks are lost for:** forgetting the exit loss; scaling power with $Q^2$ instead of $Q^3$.",
+    "scheme": [
+      {
+        "step": "V = 9.43 m/s and p_v = 53.4 Pa",
+        "marks": 1
+      },
+      {
+        "step": "Friction 85 Pa and fittings plus exit 80 Pa",
+        "marks": 1
+      },
+      {
+        "step": "Δp_t ≈ 435 Pa",
+        "marks": 1
+      },
+      {
+        "step": "P ≈ 1.05 kW",
+        "marks": 1
+      },
+      {
+        "step": "627 Pa and 1.82 kW at 1.8 m³/s",
+        "marks": 1
+      }
+    ],
+    "hint": "List every loss on the index run in terms of $p_v$, then add the component drops."
+  },
+  {
+    "id": "hv-5-q26",
+    "chapter": "ch-05",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "*A balancer checks an AHU rated 5.0 m³/s. A pitot traverse of its 900 mm × 500 mm supply duct gives an average velocity pressure (worked out from the square roots) of 0.25 in wg. Air density 1.2 kg/m³.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Convert the velocity pressure to Pa.",
+        "marks": 1,
+        "model_answer": "$0.25 \\times 249 = 62.3$ Pa.",
+        "scheme": [
+          {
+            "step": "62.3 Pa",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the mean air velocity.",
+        "marks": 1,
+        "model_answer": "$V = \\sqrt{2 \\times 62.3/1.2} = 10.2$ m/s.",
+        "scheme": [
+          {
+            "step": "10.2 m/s",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the airflow in m³/s and cfm.",
+        "marks": 1,
+        "model_answer": "$Q = 0.45 \\times 10.19 = 4.58$ m³/s ≈ 9 710 cfm.",
+        "scheme": [
+          {
+            "step": "4.58 m³/s ≈ 9 710 cfm",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iv",
+        "stem": "Is the unit short of air? Name two checks before changing the fan speed.",
+        "marks": 1,
+        "model_answer": "Yes, about 8 % short. Check the filter manometer (loaded filters) and dampers, belt tension or slip; then compare total static with the fan curve.",
+        "scheme": [
+          {
+            "step": "8 % short with two sensible checks",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $p_v = 0.25 \\times 249 = 62.3$ Pa.\n\n**(ii)** $V = \\sqrt{2p_v/\\rho} = \\sqrt{103.8} = 10.2$ m/s.\n\n**(iii)** $Q = AV = 0.45 \\times 10.19 =$ <mark>4.58 m³/s</mark>, about 9 710 cfm.\n\n**(iv)** It is about <u>8 % below</u> the 5.0 m³/s rating. Before touching the fan, check the <u>filter pressure drop</u>, damper positions and belt slip, and plot the measured static on the fan curve.\n\n:::tip Your answer must contain\n- in wg converted to Pa\n- Q in m³/s from A × V\n- a percentage shortfall and two checks\n:::\n\n**Marks are lost for:** using $p_v$ in in wg inside $\\sqrt{2p_v/\\rho}$.",
+    "hint": "Convert to Pa first; then $V = \\sqrt{2p_v/\\rho}$ and $Q = AV$."
+  },
+  {
+    "id": "hv-5-q27",
+    "chapter": "ch-05",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "*A condenser-water pump must lift water 15 m from the cooling-tower basin to the top of the tower, where the spray nozzles need 3 m of water pressure. Pipe and fitting friction is 6 m. Flow 12 L/s; pump efficiency 0.70; velocity heads negligible.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the pump head.",
+        "marks": 1,
+        "model_answer": "$H_p = 15 + 3 + 6 = 24$ m.",
+        "scheme": [
+          {
+            "step": "24 m",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the water (hydraulic) power.",
+        "marks": 1,
+        "model_answer": "$\\rho gQH = 1000 \\times 9.81 \\times 0.012 \\times 24 = 2.83$ kW.",
+        "scheme": [
+          {
+            "step": "2.83 kW",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the shaft power.",
+        "marks": 1,
+        "model_answer": "$2.83/0.70 = 4.04$ kW.",
+        "scheme": [
+          {
+            "step": "4.04 kW",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iv",
+        "stem": "The pump is crackling like gravel and the flow is low. What is happening and what is one fix?",
+        "marks": 1,
+        "model_answer": "Cavitation: the suction pressure has fallen below the water's vapour pressure, so it boils at the impeller eye. Fix: raise the suction head (keep the basin level up, pump lower), clean the suction strainer or shorten the suction line.",
+        "scheme": [
+          {
+            "step": "Cavitation explained with one fix",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one or two lines per part · 6 minutes*\n\n**(i)** $H_p = 15 + 3 + 6 =$ <mark>24 m</mark> (lift + nozzle pressure + friction).\n\n**(ii)** $\\rho gQH_p = 9810 \\times 0.012 \\times 24 = 2.83$ kW.\n\n**(iii)** Shaft power $= 2.83/0.70 = 4.04$ kW.\n\n**(iv)** <u>Cavitation</u>: suction pressure below the <u>vapour pressure</u>, so bubbles form and collapse. Raise the suction head, clean the strainer or shorten the suction pipe.\n\n:::tip Your answer must contain\n- all three head terms\n- power in kW with the efficiency dividing\n- cavitation with a cause and a fix\n:::\n\n**Marks are lost for:** multiplying by the efficiency.",
+    "hint": "Add every head the pump must supply; power is $\\rho gQH/\\eta$."
+  },
+  {
+    "id": "hv-5-q28",
+    "chapter": "ch-05",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "*Occupants complain of a whistle from a branch duct 300 mm × 250 mm carrying 0.6 m³/s near an office. The designer wants the branch at about 4 m/s. Air density 1.2 kg/m³.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the present velocity and velocity pressure.",
+        "marks": 1,
+        "model_answer": "$V = 0.6/0.075 = 8.0$ m/s; $p_v = 0.6 \\times 64 = 38.4$ Pa.",
+        "scheme": [
+          {
+            "step": "8.0 m/s and 38.4 Pa",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the duct area needed for 4 m/s and suggest a size.",
+        "marks": 1,
+        "model_answer": "$A = 0.6/4 = 0.15$ m², for example 500 mm × 300 mm.",
+        "scheme": [
+          {
+            "step": "0.15 m² with a sensible size",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "By what factor does the velocity pressure fall?",
+        "marks": 1,
+        "model_answer": "$(8/4)^2 = 4$: from 38.4 to 9.6 Pa.",
+        "scheme": [
+          {
+            "step": "Factor 4",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iv",
+        "stem": "Why does the larger duct also cut fan energy?",
+        "marks": 1,
+        "model_answer": "Friction and fitting losses go as $V^2$, so the branch loses about a quarter of the pressure, and fan power is $Q\\Delta p/\\eta$.",
+        "scheme": [
+          {
+            "step": "Losses ∝ V² link to fan power",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one or two lines per part · 5 minutes*\n\n**(i)** $V = 0.6/(0.3 \\times 0.25) = 8.0$ m/s; $p_v = 38.4$ Pa: <u>too fast</u> for a branch near rooms.\n\n**(ii)** $A = Q/V = 0.15$ m², e.g. <mark>500 mm × 300 mm</mark> (aspect ratio 1.7).\n\n**(iii)** $p_v \\propto V^2$: halving V cuts it 4 times, to 9.6 Pa.\n\n**(iv)** Every loss is $K\\,p_v$ or $f(L/D)p_v$, so the branch needs about a quarter of the pressure; less fan pressure means less fan power.\n\n:::tip Your answer must contain\n- continuity for V and A\n- the $V^2$ scaling\n- the link to fan power\n:::\n\n**Marks are lost for:** saying the velocity pressure halves.",
+    "hint": "Continuity first; then remember every loss scales with velocity squared."
+  }
+]

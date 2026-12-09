@@ -51,6 +51,29 @@
    ]
   },
   {
+   "id": "velocity-pressure",
+   "word": "velocity pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "vuh-LOS-i-tee PRESH-er",
+   "short": "pressure equivalent of the air's speed, ρV²/2",
+   "senses": [
+    {
+     "meaning": "The kinetic energy of a flowing fluid per unit volume, ρV²/2 in Pa; about 0.6V² for standard air. It is the pressure gained if the flow is brought to rest.",
+     "example": "At 5 m/s the velocity pressure of air is about 15 Pa.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "total-pressure",
+    "pitot-tube"
+   ]
+  },
+  {
    "id": "vibrant",
    "word": "vibrant",
    "kind": "word",
@@ -71,6 +94,28 @@
    "opposites": [
     "dull",
     "faded"
+   ]
+  },
+  {
+   "id": "viscosity",
+   "word": "viscosity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "vis-KOS-i-tee",
+   "short": "a fluid's resistance to flowing or sliding over itself",
+   "senses": [
+    {
+     "meaning": "How strongly a fluid resists layers sliding past each other, in Pa s. Dividing by density gives the kinematic viscosity in m²/s, used in the Reynolds number.",
+     "example": "Cold glycol has a high viscosity, so a chilled-water pump works harder on a cold start.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "reynolds-number",
+    "laminar-flow"
    ]
   },
   {

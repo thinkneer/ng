@@ -1,0 +1,136 @@
+[
+  {
+    "id": "pitot-tube",
+    "kind": "figure",
+    "title": "Pitot-static tube",
+    "svg": "ref: notes#ch05-pitot",
+    "back": "Nose faces the flow: total pressure. Side holes: static. Manometer difference: $p_v = \\rho V^2/2$, so $V = \\sqrt{2p_v/\\rho}$.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "diverging-duct",
+    "kind": "figure",
+    "title": "Static regain in a diverging duct",
+    "svg": "ref: notes#ch05-diverging-duct",
+    "back": "Area up, velocity down (continuity); velocity pressure turns into static pressure. Total pressure still falls a little.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "pressure-line",
+    "kind": "process",
+    "title": "Pressure along an air system",
+    "svg": "ref: notes#ch05-pressure-line",
+    "back": "Return and filter pull below zero → fan jump → friction slope → elbow drop → regain at enlargement → exit loss.",
+    "stars": 2,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "continuity",
+    "kind": "formula",
+    "title": "Continuity",
+    "tex": "Q=A_1V_1=A_2V_2",
+    "legend": [
+      "Q = airflow, m³/s",
+      "A = area, m²",
+      "V = velocity, m/s"
+    ],
+    "back": "Narrower duct, faster air. 1 m³/s ≈ 2119 cfm.",
+    "stars": 3
+  },
+  {
+    "id": "three-pressures",
+    "kind": "formula",
+    "title": "Total, static and velocity pressure",
+    "tex": "\\begin{gathered}p_t=p_s+p_v\\\\ p_v=\\tfrac{1}{2}\\rho V^2\\end{gathered}",
+    "legend": [
+      "p_v = about 0.6V² Pa",
+      "1 in wg = 249 Pa"
+    ],
+    "back": "Total pressure falls along a duct; static can rise where the air slows.",
+    "stars": 3
+  },
+  {
+    "id": "energy-equation",
+    "kind": "formula",
+    "title": "Energy equation with a pump",
+    "tex": "\\begin{aligned}&\\tfrac{p_1}{\\rho g}+\\tfrac{V_1^2}{2g}+z_1+H_p\\\\&=\\tfrac{p_2}{\\rho g}+\\tfrac{V_2^2}{2g}+z_2+h_L\\end{aligned}",
+    "legend": [
+      "H_p = pump head, m",
+      "h_L = head loss, m"
+    ],
+    "back": "Shaft power $P = \\rho gQH_p/\\eta$. No pump, no loss: Bernoulli.",
+    "stars": 3
+  },
+  {
+    "id": "darcy",
+    "kind": "formula",
+    "title": "Darcy–Weisbach",
+    "tex": "\\Delta p_f=f\\,\\dfrac{L}{D}\\,\\dfrac{\\rho V^2}{2}",
+    "legend": [
+      "f = Darcy factor",
+      "D = (hydraulic) diameter"
+    ],
+    "back": "Laminar $f = 64/Re$; turbulent f from Re and $\\varepsilon/D$ (Moody, Swamee–Jain). Ducts: about 1 Pa/m.",
+    "stars": 3
+  },
+  {
+    "id": "equivalent-diameter",
+    "kind": "formula",
+    "title": "Equivalent round duct",
+    "tex": "D_e=1.30\\,\\dfrac{(ab)^{0.625}}{(a+b)^{0.25}}",
+    "legend": [
+      "a, b = duct sides",
+      "D_h = 2ab/(a+b)"
+    ],
+    "back": "$D_e$: same airflow, same friction. $D_h$: for Re and Darcy. Keep aspect ratio below 4.",
+    "stars": 2
+  },
+  {
+    "id": "fitting-loss",
+    "kind": "formula",
+    "title": "Fitting loss",
+    "tex": "\\begin{gathered}\\Delta p=K\\,\\tfrac{1}{2}\\rho V^2\\\\ L_e=KD/f\\end{gathered}",
+    "legend": [
+      "K = loss coefficient",
+      "L_e = equivalent length"
+    ],
+    "back": "Sudden enlargement $K = (1 - A_1/A_2)^2$; free exit K = 1; vaned square elbow about 0.2.",
+    "stars": 2
+  },
+  {
+    "id": "system-curve",
+    "kind": "formula",
+    "title": "System curve",
+    "tex": "\\dfrac{\\Delta p_2}{\\Delta p_1}=\\left(\\dfrac{Q_2}{Q_1}\\right)^2",
+    "legend": [
+      "Δp = pressure needed",
+      "Q = airflow"
+    ],
+    "back": "Air power $Q\\Delta p$; 20 % more air needs 44 % more pressure and about 73 % more power.",
+    "stars": 2
+  },
+  {
+    "id": "face-side-difference",
+    "kind": "mnemonic",
+    "title": "Face = Full, Side = Static",
+    "svg": "ref: notes#ch05-pitot",
+    "back": "Hole facing the flow reads total; side holes read static; difference = dynamic (velocity) pressure.",
+    "stars": 2
+  },
+  {
+    "id": "darcy-four-fanning",
+    "kind": "mnemonic",
+    "title": "Darcy is four times Fanning",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"A large block labelled Darcy made of four small blocks labelled Fanning\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"14\">\n<rect x=\"30\" y=\"30\" width=\"100\" height=\"100\" class=\"u\" stroke-width=\"2.5\"/>\n<path d=\"M80,30 V130 M30,80 H130\"/>\n<rect x=\"200\" y=\"55\" width=\"50\" height=\"50\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"52\" y=\"150\">Darcy f</text><text x=\"190\" y=\"125\">Fanning f</text><text x=\"145\" y=\"86\">= 4 ×</text></g>\n</svg>",
+    "back": "$f_D = 4f_F$. Laminar: $64/Re$ Darcy, $16/Re$ Fanning. Check the chart before you use it.",
+    "stars": 2
+  }
+]

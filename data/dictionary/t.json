@@ -80,6 +80,20 @@
    ]
   },
   {
+   "id": "telegram",
+   "word": "telegram",
+   "kind": "word",
+   "pos": "noun",
+   "say": "TEL-i-gram",
+   "short": "a short message sent by telegraph",
+   "senses": [
+    {
+     "meaning": "A short written message sent over a wire and delivered on paper; charged by the word, so it was kept very brief.",
+     "example": "The telegram said only: 'Arriving Monday. Love.'"
+    }
+   ]
+  },
+  {
    "id": "temperature-glide",
    "word": "temperature glide",
    "kind": "term",
@@ -209,6 +223,24 @@
    "by": "Anonymous",
    "from": "Kaveri · Gifts of Grace: Honouring Our Vocations",
    "use": "Use it as the closing line of an answer on the poem's message, or in an article on choosing a career you love."
+  },
+  {
+   "id": "therapy",
+   "word": "therapy",
+   "kind": "word",
+   "pos": "noun",
+   "say": "THER-uh-pee",
+   "short": "treatment that helps someone heal",
+   "senses": [
+    {
+     "meaning": "Treatment that helps a person recover from an illness or a problem of the body or mind.",
+     "example": "After the injury, he needed weeks of therapy to walk easily again."
+    }
+   ],
+   "forms": [
+    "therapist (noun)",
+    "therapeutic (adjective)"
+   ]
   },
   {
    "id": "thermal-agitation",
@@ -341,6 +373,20 @@
    ]
   },
   {
+   "id": "threshold",
+   "word": "threshold",
+   "kind": "word",
+   "pos": "noun",
+   "say": "THRESH-hohld",
+   "short": "the doorway or entrance of a home",
+   "senses": [
+    {
+     "meaning": "The strip of floor at the entrance of a house; the doorway.",
+     "example": "Grandmother drew a rangoli at the threshold."
+    }
+   ]
+  },
+  {
    "id": "throttling",
    "word": "throttling",
    "kind": "term",
@@ -408,6 +454,20 @@
    "use": "Use it to begin the solution part of an answer or article on saving crafts, then list celebration, workshops and a market."
   },
   {
+   "id": "to-the-core",
+   "word": "to the core",
+   "kind": "idiom",
+   "pos": "idiom",
+   "say": "to the KOR",
+   "short": "completely; deep inside",
+   "senses": [
+    {
+     "meaning": "Right to the centre of a person's feelings or being; completely.",
+     "example": "The news of the flood shook the whole village to the core."
+    }
+   ]
+  },
+  {
    "id": "ton-of-refrigeration",
    "word": "ton of refrigeration (TR)",
    "kind": "term",
@@ -448,6 +508,28 @@
    "tip": "Tone is the writer's attitude; mood is the reader's feeling.",
    "related": [
     "mood"
+   ]
+  },
+  {
+   "id": "total-pressure",
+   "word": "total pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TOH-tul PRESH-er",
+   "short": "static pressure plus velocity pressure",
+   "senses": [
+    {
+     "meaning": "The sum of static and velocity pressure: the whole mechanical energy per cubic metre of the flowing air. It always falls along a duct unless a fan adds energy.",
+     "example": "The fan raises the total pressure by 400 Pa to pay for every loss in the system.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "velocity-pressure"
    ]
   },
   {
@@ -504,6 +586,53 @@
    ],
    "related": [
     "critical-point"
+   ]
+  },
+  {
+   "id": "turbulent-flow",
+   "word": "turbulent flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TUR-byoo-lunt FLOH",
+   "short": "churning, mixing flow, Re above about 4000 in a pipe",
+   "senses": [
+    {
+     "meaning": "Flow full of eddies that mix the fluid across the section; in a pipe it holds above a Reynolds number of about 4000, and friction depends on both Re and wall roughness.",
+     "example": "Air in almost every supply duct is in turbulent flow.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "laminar flow"
+   ],
+   "related": [
+    "laminar-flow",
+    "reynolds-number",
+    "friction-factor"
+   ]
+  },
+  {
+   "id": "two-phase-flow",
+   "word": "two-phase flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TOO-fayz FLOH",
+   "short": "liquid and vapour flowing together in one pipe",
+   "senses": [
+    {
+     "meaning": "Flow of a liquid and its vapour together, as in an evaporator tube or a condenser; it forms patterns such as bubbly, slug, annular and mist flow, and loses more pressure than liquid alone.",
+     "example": "Refrigerant leaving the expansion valve enters the evaporator as two-phase flow.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "vapour-quality"
    ]
   }
  ]
