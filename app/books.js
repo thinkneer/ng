@@ -152,10 +152,12 @@ const FIG = /^(fig(ure)?\.?|FIGURE)\s*\d+(\.\d+)*[a-z]?\b/i;
 const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4})?$|^\d{4}\s*[-–]\s*\d{2,4}$|^not to be republished$|^©\s*ncert|\.indd\b|^\d{1,2}-[a-z]{3}-\d{2}/i;
 // plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
 const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
-const WHO = /^[A-Za-z][A-Za-z. ]{0,28}:$/;
-const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Z](?: ?[A-Za-z]){1,18}):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))?:$/;
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
 /** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
-const speaker = (t) => t.replace(/:$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
+/** a stage direction printed with the name ("Iqbal (a little loudly):") goes before the speech */
+const direction = (t) => (String(t).match(/\(([^()]{1,40})\)\s*:?$/) || [])[1] || '';
+const speaker = (t) => t.replace(/:$/, '').replace(/\s*\([^()]*\)\s*$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
   .toLowerCase().replace(/(^|[\s.])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 const LABEL = /^(chapter|unit|lesson)\s+([a-z]+|\d+)$/i;
 const SIDE_HEAD = /^(summary|exercises?|points to ponder|additional exercises|activity\s*[\d.]*|example\s*[\d.]+|solution|what you have learnt|questions|in-?text questions|think and act|let us recall|keywords?|key terms|glossary)\s*:?$/i;
@@ -248,11 +250,17 @@ export function reflow(pages, recipe = null) {
   } else for (const pg of pages) pg.segs = pg.segs.filter((s) => !s.side);
 
   // the recipe may have dropped exercises set small: each page's body size from the text it kept
-  if (recipe) for (const pg of pages) {
-    const h = new Map();
-    for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
-    const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
-    if (top && top[1] > 300) pg.body = top[0];
+  //     (a page that keeps only a few lines takes the size of all the text the recipe kept)
+  if (recipe) {
+    const all = new Map();
+    for (const pg of pages) for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; all.set(k, (all.get(k) || 0) + s.t.length); }
+    const kept = [...all.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+    for (const pg of pages) {
+      const h = new Map();
+      for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
+      const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
+      if (top && top[1] > 300) pg.body = top[0]; else if (kept) pg.body = kept;
+    }
   }
 
   // 5 · classify each line
@@ -279,7 +287,7 @@ export function reflow(pages, recipe = null) {
 
   // 6 · join lines into paragraphs (verse: one line each, a stanza break where the gap is wide)
   const blocks = [];
-  let cur = null, prev = null, who = null;
+  let cur = null, prev = null, who = null, dir = '';
   const ends = (t) => /[.?!:;”"’')\]]$/.test(t);
   const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, ...(cur.gap ? { gap: true } : {}), ...(cur.who ? { who: cur.who } : {}) }); } cur = null; };
   for (const pg of pages) {
@@ -291,8 +299,8 @@ export function reflow(pages, recipe = null) {
       const body = pg.body;
       let join = false;
       const inline = play && k === 'p' && s.t.match(WHO_INLINE), inl = inline && isWho(inline[1]) ? inline : null; // a label printed on the same line as its speech
-      if (inl) { push(); who = speaker(inl[1]); s = { ...s, t: inl[2] }; }
-      else if (k === 'who') { push(); who = speaker(s.t); prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
+      if (inl) { push(); who = speaker(inl[1]); dir = direction(inl[1]); s = { ...s, t: inl[2] }; }
+      else if (k === 'who') { push(); who = speaker(s.t); dir = direction(s.t); prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
       if (k === 'v') {
         // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
         const gap = prev && !pageStart ? s.y - prev.y : 0;
@@ -302,7 +310,8 @@ export function reflow(pages, recipe = null) {
         const gap = s.y - prev.y;
         if (pageStart || gap < 0) join = !ends(cur.t); // a new page or column: carry on a sentence that did not finish
         else {
-          const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : right - 3 * body) && ends(prev.t);
+          // a short line ends a paragraph, unless this line is as narrow (text set beside a picture)
+          const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : Math.min(right, s.x1) - 3 * body) && ends(prev.t);
           const indent = s.x0 > prev.x0 + 1.2 * body && !short && ends(prev.t); // text wrapped round a picture shifts its edge without starting a paragraph
           join = gap < (recipe?.stanzas ? 1.45 : 2.0) * Math.max(s.size, prev.size) && !short && !indent; // stanzas: a slightly wider gap is a new stanza
         }
@@ -311,7 +320,7 @@ export function reflow(pages, recipe = null) {
       }
       if (join) {
         cur.t = /[a-z]-$/.test(cur.t) && /^[a-z]/.test(s.t) ? cur.t.slice(0, -1) + s.t : `${cur.t} ${s.t}`;
-      } else { push(); cur = { k, t: s.t, p: pg.n }; if (who && k === 'p') cur.who = who; who = null; }
+      } else { push(); cur = { k, t: s.t, p: pg.n }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; } who = null; dir = ''; }
       prev = s; pageStart = false;
       if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3' && k !== 'v') { push(); }
     }
