@@ -9,13 +9,13 @@ const { chromium } = require('playwright');
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
   '/mind', '/mind/pareto', '/dictionary', '/library', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin',
-  '/9', '/10', '/12', '/12/science', '/hvac', '/feynman', '/no-such-page'];
+  '/9', '/10', '/12', '/12/science', '/hvac', '/feynman', '/ielts', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/english'],
   '12|science': ['/12/science/physics', '/12/science/physics/ch-09', '/12/science/physics/ch-09/read', '/12/science/physics/ch-09/mustknow',
     '/12/science/physics/ch-09/practice', '/12/science/physics/ch-09/paper', '/12/science/physics/ch-09/cards', '/12/science/physics/ch-09/recall',
     '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01', '/plan'],
-  'hvac|general': ['/hvac/hvac-mastery', '/feynman/feynman-1', '/feynman/feynman-1/ch-01'],
+  'hvac|general': ['/hvac/hvac-mastery', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice'],
 };
 
 const browser = await chromium.launch();
