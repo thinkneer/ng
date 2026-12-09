@@ -49,7 +49,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       </header>
       <div class="rd__stage" id="rd-stage">
         <article class="rd__book" id="rd-book">
-          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
+          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
           ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
           <nav class="rd__nav" aria-label="Chapters"${text || book ? ' hidden' : ''}>
@@ -93,9 +93,10 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         };
         content.replaceChildren();
         if (notes) {
-          const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: K, base } });
+          const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: K, base }, imgBase: text ? (lib ? lib.artBase : `${sub.path}/${ch.id}`) : null });
           // pictures in fulltext.md are written art/<file>; they live in the chapter folder
-          if (text) n.querySelectorAll('img').forEach((img) => { const src = img.getAttribute('src') || ''; if (/^art\/[\w.-]+$/.test(src)) { img.src = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/${src}`; img.loading = 'lazy'; img.decoding = 'async'; } else img.remove(); });
+          if (text) { const ab = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/art/`; n.querySelectorAll('img').forEach((img) => { if (!(img.getAttribute('src') || '').startsWith(ab)) img.remove(); }); }
+          if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
@@ -263,13 +264,75 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
 const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
 
 /* ---------- full text: title page and source note ---------- */
-function fullTextHead(ft, ch) {
-  const by = [ft.author, ft.translator ? `translated by ${ft.translator}` : '', ft.published].filter(Boolean).map(esc).join(' · ');
-  return `<div class="rd__unit">Full text</div><h1 class="rd__h1">${esc(ft.title || ch.title)}</h1>${by ? `<p class="rd__by">${by}</p>` : ''}${ft.relation ? `<p class="rd__rel">${esc(ft.relation)}</p>` : ''}`;
+/* ---------- Full text: a collector's edition (CLAUDE.md §4f) ----------
+   An opening plate (framed title, the plate picture with its credit), the writer's medallion (portrait from the Library,
+   or a monogram), "About this poem" in our own words, then the text with drop caps, stanza ornaments and a tailpiece. */
+const HI = (s) => /[ऀ-ॿ]/.test(s || '');
+const FORMS = { poem: ['poem', 'कविता'], story: ['story', 'कहानी'], essays: ['essays', 'संस्मरण'], book: ['book', 'पुस्तक'], play: ['play', 'नाटक'] };
+const credit = (i) => i ? `${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. ${i.licence === 'public-domain' ? 'Public domain' : i.licence === 'cc0' ? 'CC0' : esc(i.licence.toUpperCase())}, via Wikimedia Commons.` : '';
+const corner = (c) => `<svg class="ce-ft__corner ce-ft__corner--${c}" viewBox="0 0 40 40" aria-hidden="true"><path d="M2 38V14C2 7 7 2 14 2h24M8 38V18c0-6 4-10 10-10h20" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="14" cy="14" r="2.4" fill="currentColor"/></svg>`;
+export const fleuron = (cls = 'ce-orn-rule') => `<div class="${cls}" aria-hidden="true"><svg viewBox="0 0 120 16"><path d="M0 8h44M76 8h44" stroke="currentColor" stroke-width="0.8"/><path d="M60 2c4 3 8 4 12 6-4 2-8 3-12 6-4-3-8-4-12-6 4-2 8-3 12-6z" fill="currentColor"/><circle cx="40" cy="8" r="1.6" fill="currentColor"/><circle cx="80" cy="8" r="1.6" fill="currentColor"/></svg></div>`;
+
+function fullTextHead(ft, ch, artBase) {
+  const hi = HI(ft.title);
+  const by = [ft.translator ? (ft.translator === 'anonymous' ? 'anonymous translation' : `translated by ${ft.translator}`) : '', ft.published].filter(Boolean).map(esc).join(' · ');
+  const plateImg = ft.plate && (ft.images || []).find((i) => i.file === ft.plate);
+  const plate = ft.plate && /^art\/[\w.-]+$/.test(ft.plate) ? `<figure class="ce-ft__art"><img src="${esc(artBase)}/${esc(ft.plate)}" alt="${esc(plateImg?.title || '')}"${plateImg?.width ? ` width="${plateImg.width}" height="${plateImg.height}"` : ''} decoding="async" fetchpriority="high"><figcaption>${credit(plateImg)}</figcaption></figure>` : '';
+  const form = FORMS[ft.form] || FORMS.book;
+  const about = (ft.about || []).length ? `<section class="ce-ft__about"${hi ? ' lang="hi"' : ''}><h2 class="ce-ft__label">${hi ? `इस ${form[1]} के बारे में` : `About this ${form[0]}`}</h2>${ft.about.map((p) => `<p>${esc(p).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`).join('')}${ft.relation ? `<p class="ce-ft__rel">${esc(ft.relation)}</p>` : ''}</section>` : (ft.relation ? `<p class="rd__rel">${esc(ft.relation)}</p>` : '');
+  return `<header class="ce-ft"${hi ? ' lang="hi"' : ''}>
+    <div class="ce-ft__plate">${corner('tl')}${corner('tr')}${corner('bl')}${corner('br')}
+      <p class="ce-ft__kicker">${hi ? 'पूरा पाठ · संग्रह संस्करण' : 'Full text · Collector’s edition'}</p>
+      ${(() => { const parts = String(ft.title || ch.title).split(' · '); return parts.length > 1 ? `<h1 class="ce-ft__title ce-ft__title--parts">${parts.map((x) => `<span>${esc(x)}</span>`).join('')}</h1>` : `<h1 class="ce-ft__title">${esc(parts[0])}</h1>`; })()}
+      ${fleuron()}
+      <p class="ce-ft__by">${esc(ft.author || '')}</p>
+      ${by ? `<p class="ce-ft__pub">${by}</p>` : ''}
+      ${plate}
+    </div>
+    <div class="ce-ft__poet" data-poet hidden></div>
+    ${about}
+    ${fleuron('ce-orn-rule ce-orn-rule--big')}
+  </header>`;
 }
 function fullTextFoot(ft, notesHref, backLabel = 'Back to the notes') {
+  const hi = HI(ft.title);
   const src = ft.source_url && /^https:\/\//.test(ft.source_url) ? `<a href="${esc(ft.source_url)}" target="_blank" rel="noopener">${esc(ft.source || 'source')}</a>` : esc(ft.source || '');
-  return `<footer class="rd__source"><p><strong>Source:</strong> ${src}.</p><p><strong>Why it is free to read:</strong> ${esc(ft.reason || '')}</p><p><a class="btn btn--plain btn--sm" href="${notesHref}">${backLabel}</a></p></footer>`;
+  const pics = (ft.images || []).length ? `<p><strong>Pictures:</strong> ${ft.images.map(credit).join(' ')}</p>` : '';
+  return `<div class="ce-tail" aria-hidden="true">❧</div><footer class="rd__source"><p><strong>${hi ? 'स्रोत' : 'Source'}:</strong> ${src}.</p><p><strong>${hi ? 'यह पाठ मुक्त क्यों है' : 'Why it is free to read'}:</strong> ${esc(ft.reason || '')}</p>${pics}<p><a class="btn btn--plain btn--sm" href="${notesHref}">${backLabel}</a></p></footer>`;
+}
+
+// The writer's medallion under the plate: portrait from the Library (data/library.json), else a monogram.
+async function poetCard(el, { lib, chRoute }) {
+  const box = el.querySelector('[data-poet]'); if (!box) return;
+  const L = await fetch('data/library.json').then((r) => r.json()).catch(() => null); if (!L) return;
+  const w = L.works.find((x) => (lib ? x.id === lib.key : x.chapter === chRoute)); const a = w && L.authors.find((x) => x.id === w.by);
+  if (!a) return;
+  const hi = a.lang === 'hi', name = a.name;
+  const years = `${a.born || ''}–${a.died || ''}`;
+  const g1 = (x) => (window.Intl?.Segmenter ? [...new Intl.Segmenter().segment(x)][0]?.segment : [...x][0]) || '';
+  const mono = a.name.split(/\s+/).filter(Boolean).slice(0, 2).map(g1).join('');
+  const face = a.portrait ? `<img src="${esc(a.portrait.file)}" alt="${esc(a.name)}" loading="lazy" decoding="async">` : `<span class="ce-ft__mono" aria-hidden="true">${esc(mono)}</span>`;
+  box.innerHTML = `<a class="ce-ft__medal" href="#/library/writer/${esc(a.id)}" style="--c:#${esc(a.colour || '8A6D3B')}">${face}</a><div class="ce-ft__who"${hi ? ' lang="hi"' : ''}><p class="ce-ft__label">${hi ? 'रचनाकार' : 'The writer'}</p><p class="ce-ft__name"><a href="#/library/writer/${esc(a.id)}">${esc(name)}</a> <span class="tnum">${esc(years)}</span></p><p class="ce-ft__line">${esc((a.line || '').replace(/\*([^*]+)\*/g, '$1'))}</p>${a.portrait ? `<p class="ce-ft__credit">Portrait: ${credit(a.portrait)}</p>` : ''}</div>`;
+  box.hidden = false;
+}
+
+// Drop caps: the first paragraph of the text and of every section. Latin script gets a three-line initial;
+// Devanagari (where a letter is a cluster) gets its first word set large in the unit colour.
+function dropCaps(root) {
+  const firsts = new Set();
+  const isDedication = (p) => p.children.length === 1 && p.firstElementChild.tagName === 'EM' && p.textContent.trim() === p.firstElementChild.textContent.trim();
+  const firstP = (from) => { for (let n = from; n; n = n.nextElementSibling) { if (/^H[23]$/.test(n.tagName) && n !== from) return null; const p = n.matches('p') ? n : n.matches('.verse') ? n.querySelector('p') : null; if (p && !isDedication(p) && p.textContent.trim().length > 20) return p; } return null; };
+  const top = root.firstElementChild; const f0 = top && firstP(top); if (f0) firsts.add(f0);
+  root.querySelectorAll(':scope > h2, :scope > h3').forEach((h) => { const p = firstP(h); if (p) firsts.add(p); });
+  for (const p of firsts) {
+    const tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); let t = tw.nextNode(); while (t && !t.nodeValue.trim()) t = tw.nextNode(); if (!t) continue;
+    const v = t.nodeValue, lead = v.match(/^\s*/)[0].length;
+    const m = HI(v) ? v.slice(lead).match(/^[^\s,।]+/) : v.slice(lead).match(/^[“"‘'(]*[A-Za-z]/);
+    if (!m) continue;
+    const span = document.createElement('span'); span.className = HI(v) ? 'ce-dw' : 'ce-dc';
+    const rest = t.splitText(lead); rest.splitText(m[0].length); span.textContent = rest.nodeValue; rest.replaceWith(span);
+    p.classList.add('ce-first');
+  }
 }
 
 /* ---------- Aa sheet: size · font · paper · layout ---------- */

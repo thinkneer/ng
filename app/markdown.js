@@ -107,7 +107,7 @@ function protectMath(src) {
   return { s, restore: (htmlStr) => htmlStr.replace(/\u0000M(\d+)\u0000/g, (_, n) => stash[Number(n)].replace(/&/g, '&amp;').replace(/</g, '&lt;')) };
 }
 
-export async function renderMarkdown(src, { unitColour, eager = false, ctx = null } = {}) {
+export async function renderMarkdown(src, { unitColour, eager = false, ctx = null, imgBase = null } = {}) {
   let marked, DOMPurify;
   try { ({ marked, DOMPurify } = await loadText()); } catch (e) {
     // Rendering libraries unavailable (first visit offline, blocked network): show the raw notes rather than nothing.
@@ -143,6 +143,8 @@ export async function renderMarkdown(src, { unitColour, eager = false, ctx = nul
   const wrap = document.createElement('div');
   wrap.className = 'prose';
   if (unitColour) wrap.style.setProperty('--unit', `#${unitColour}`);
+  // full texts write pictures as art/<file>: point them at their folder before the browser starts fetching
+  if (imgBase) clean = clean.replace(/<img\b([^>]*?)\ssrc="(art\/[\w.-]+)"/g, (m, a, f) => `<img loading="lazy" decoding="async"${a} src="${imgBase}/${f}"`);
   wrap.innerHTML = clean;
   decorate(wrap);
   if (wrap.querySelector('a.dw')) wrap.addEventListener('click', (e) => {

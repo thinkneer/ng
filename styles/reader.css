@@ -98,6 +98,66 @@
 .rd--text .prose figure.art img { display: block; max-width: 100%; max-height: 70vh; height: auto; margin: 0 auto; border-radius: 4px; }
 .rd--text .prose figure.art figcaption { font-family: var(--font-sans); font-size: 0.72rem; line-height: 1.4; margin-top: var(--s-2); opacity: 0.8; }
 .rd[data-mode="pages"].rd--text .prose figure.art img { max-height: 55vh; }
+/* Full text as a collector's edition: plate, medallion, about, drop caps, ornaments, framed pictures (reader.js) */
+.rd--text { --orn: color-mix(in srgb, var(--unit, var(--accent)) 70%, var(--ink)); --hi-serif: "Noto Serif Devanagari", "Tiro Devanagari Hindi", "Kohinoor Devanagari", "Kokila", "Mangal", var(--serif); }
+.rd.rd--text[data-paper="auto"] { --paper: #FBF7EF; --sep: rgba(70,50,20,0.12); --fill: rgba(70,50,20,0.05); --glass: rgba(251,247,239,0.9); }
+.rd--text [lang="hi"], .rd--text:lang(hi) { font-family: var(--hi-serif); }
+.rd[data-font="sans"].rd--text [lang="hi"] { font-family: var(--font-sans); }
+.ce-ft { margin-bottom: var(--s-6); }
+.ce-ft__plate { position: relative; text-align: center; padding: var(--s-8) var(--s-5) var(--s-6); margin: var(--s-2) 0 var(--s-6); border: 1px solid var(--orn); outline: 1px solid color-mix(in srgb, var(--orn) 45%, transparent); outline-offset: -7px; border-radius: 2px; color: var(--ink); break-inside: avoid; }
+.ce-ft__corner { position: absolute; width: 30px; height: 30px; color: var(--orn); }
+.ce-ft__corner--tl { top: 10px; left: 10px; } .ce-ft__corner--tr { top: 10px; right: 10px; transform: scaleX(-1); }
+.ce-ft__corner--bl { bottom: 10px; left: 10px; transform: scaleY(-1); } .ce-ft__corner--br { bottom: 10px; right: 10px; transform: scale(-1); }
+.ce-ft__kicker { font: 700 0.66rem/1.3 var(--font-sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--orn); margin: 0 0 var(--s-3); }
+.ce-ft__title { font-size: 2.05em; line-height: 1.12; font-weight: 600; letter-spacing: -0.01em; margin: 0 var(--s-4); text-wrap: balance; }
+.ce-ft__title--parts { font-size: 1.4em; } .ce-ft__title--parts span { display: block; } .ce-ft__title--parts span + span::before { content: "✦"; display: block; font-size: 0.45em; color: var(--orn); margin: 0.35em 0; }
+.ce-ft[lang="hi"] .ce-ft__title { font-weight: 700; line-height: 1.3; }
+.ce-ft__by { font-size: 1.1em; font-style: italic; margin: var(--s-1) 0 0; }
+.ce-ft[lang="hi"] .ce-ft__by { font-style: normal; font-weight: 600; }
+.ce-ft__pub { font-family: var(--font-sans); font-size: 0.75rem; color: var(--ink-2); margin: var(--s-1) 0 0; }
+.ce-ft__art { margin: var(--s-6) auto 0; max-width: 30rem; }
+.ce-ft__art img { display: block; width: 100%; height: auto; max-height: 62vh; object-fit: contain; margin: 0 auto; padding: 6px; background: var(--paper); border: 1px solid var(--sep); box-shadow: 0 1px 0 var(--sep), 0 8px 24px -14px rgba(0,0,0,0.45); }
+.ce-ft__art figcaption, .ce-ft__credit { font: italic 0.7rem/1.4 var(--font-sans); color: var(--ink-2); margin-top: var(--s-2); }
+.ce-orn-rule { color: var(--orn); display: flex; justify-content: center; margin: var(--s-3) auto; }
+.ce-orn-rule svg { width: 7.5rem; height: 1rem; }
+.ce-orn-rule--big { margin: var(--s-8) auto; } .ce-orn-rule--big svg { width: 10rem; height: 1.3rem; }
+.ce-orn-rule--h { margin: var(--s-12) auto calc(-1 * var(--s-6)); }
+.ce-ft__poet { display: flex; gap: var(--s-4); align-items: center; padding: var(--s-4) 0; border-top: 1px solid var(--sep); border-bottom: 1px solid var(--sep); margin-bottom: var(--s-6); }
+.ce-ft__medal { flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; overflow: hidden; display: grid; place-items: center; box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--c); background: color-mix(in srgb, var(--c) 18%, var(--paper)); text-decoration: none; }
+.ce-ft__medal img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.ce-ft__mono { font-size: 1.5rem; font-weight: 700; color: var(--c); }
+.ce-ft__who p { margin: 0; }
+.ce-ft__label { font: 700 0.66rem/1.3 var(--font-sans) !important; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orn); margin: 0 0 var(--s-2) !important; }
+.ce-ft__name { font-size: 1.05em; font-weight: 600; } .ce-ft__name a { color: inherit; text-decoration: none; } .ce-ft__name .tnum { font-family: var(--font-sans); font-size: 0.75rem; font-weight: 500; color: var(--ink-2); }
+.ce-ft__line { font-size: 0.85em; color: var(--ink-2); line-height: 1.45; }
+.ce-ft__about { font-size: 0.92em; line-height: 1.6; }
+.ce-ft__about p { margin: 0 0 var(--s-3); }
+.ce-ft__rel { font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-2); }
+/* drop caps */
+.rd--text .prose .ce-dc { float: left; font-size: 3.4em; line-height: 0.82; padding: 0.06em 0.08em 0 0; margin-right: 0.04em; color: var(--orn); font-weight: 600; }
+.rd--text .prose .ce-dw { font-size: 1.45em; font-weight: 700; color: var(--orn); line-height: 1; }
+.rd--text .prose p.ce-first { text-indent: 0; }
+.rd--text .prose h2 { justify-content: center; text-align: center; border-top: 0; padding-top: 0; margin-top: var(--s-5); color: var(--orn); font-weight: 600; letter-spacing: 0.14em; }
+.rd--text .prose h2::before { display: none; }
+.rd--text .prose h3 { margin-top: var(--s-8); }
+/* verse: centred block, stanza ornaments for poems (full_text.ornaments) */
+.rd--text .prose [lang="hi"] .verse p, .rd--text .prose:lang(hi) .verse p { line-height: 1.95; }
+.rd--text .prose.ce-orn .verse { width: fit-content; max-width: 100%; margin-inline: auto; }
+.rd--text .prose.ce-orn .verse p + p::before { content: "✦"; display: block; text-align: center; font-size: 0.6em; letter-spacing: 1.2em; color: var(--orn); opacity: 0.75; margin: -0.3em 0 0.9em; }
+.ce-tail { text-align: center; font-size: 1.8em; color: var(--orn); margin: var(--s-10) 0 0; line-height: 1; }
+/* pictures in the text: framed, credited; "art--side" floats beside the stanzas on wide screens */
+.rd--text .prose figure.art img { padding: 6px; background: var(--paper); border: 1px solid var(--sep); box-shadow: 0 8px 24px -14px rgba(0,0,0,0.45); border-radius: 1px; }
+.rd--text .prose figure.art figcaption { font-style: italic; color: var(--ink-2); opacity: 1; }
+@media (min-width: 760px) { .rd[data-mode="scroll"].rd--text .prose:not(.ce-orn) figure.art--side { float: right; width: 42%; margin: 0.3em 0 var(--s-4) var(--s-6); } }
+.rd--text .prose.ce-orn figure.art { max-width: 26rem; margin-inline: auto; }
+@media print {
+  .rd.rd--text { --paper: #fff !important; --ink: #000 !important; background: #fff; }
+  .ce-ft__plate { break-after: avoid; } .ce-ft__art img { max-height: 11cm; box-shadow: none; }
+  .rd--text .prose figure.art { break-inside: avoid; } .rd--text .prose figure.art img { max-height: 9cm; box-shadow: none; }
+  .rd--text .prose:not(.ce-orn) figure.art--side { float: right; width: 40%; margin: 0 0 0.4cm 0.6cm; }
+  .rd--text .prose .verse p { break-inside: avoid; }
+  .ce-ft__medal { box-shadow: none; border: 1px solid #000; }
+}
 .rd__source { font-family: var(--font-sans); font-size: 0.8rem; margin-top: var(--s-12); padding-top: var(--s-5); border-top: 1px solid var(--sep); }
 .rd__source p { margin: 0 0 var(--s-2); }
 .rd__nav { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-3); margin-top: var(--s-12); padding-top: var(--s-6); border-top: 1px solid var(--sep); font-family: var(--font-sans); }
@@ -252,3 +312,4 @@
 .bk-prog span { display: block; height: 100%; width: 0; background: var(--accent); transition: width 120ms linear; }
 .bk-empty .empty p { max-width: 30rem; margin-inline: auto; }
 @media print { .bk-pg, .bk-see, .bk-fig__s, .rd__switch { display: none !important; } }
+.rd[data-mode="pages"] .ce-ft__plate { break-inside: auto; } .rd[data-mode="pages"] .ce-ft__art img { max-height: 38vh; }

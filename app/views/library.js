@@ -58,6 +58,13 @@ function bookCover(w, lib, { big = false } = {}) {
     <span class="lb-cover__by">${esc(authorName(w, lib))}</span></span>${badge}</span>`;
 }
 
+// The opening plate of a full text kept in content/library/<id>/ (CLAUDE.md §4f), shown on the book page too.
+function platePic(w) {
+  const ft = w.full_text, i = ft?.plate && (ft.images || []).find((x) => x.file === ft.plate);
+  if (!i || !/^art\/[\w.-]+$/.test(i.file)) return '';
+  return `<a class="lb-plate" href="#/library/read/${esc(w.id)}"><img src="content/library/${esc(w.id)}/${esc(i.file)}" alt="${esc(i.title)}"${i.width ? ` width="${i.width}" height="${i.height}"` : ''} loading="lazy" decoding="async"><span>${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. Public domain, via Wikimedia Commons.</span></a>`;
+}
+
 function avatar(a, size = '') {
   if (a.portrait) return `<span class="lb-av ${size}" style="--c:#${a.colour}"><img src="${esc(a.portrait.file)}" alt="${esc(a.name)}" loading="lazy" decoding="async"></span>`;
   return `<span class="lb-av ${size}" style="--c:#${a.colour}" aria-hidden="true">${esc(initials(a.native && a.lang === 'hi' ? a.native : a.name))}</span>`;
@@ -133,6 +140,7 @@ function bookPage(lib, id) {
         ${raw(status)}
         <div class="row mt-4" style="gap:var(--s-2);flex-wrap:wrap">${raw(actions)}</div>
         ${w.read_on && !hasText(w) ? raw(`<p class="t-footnote t-3 mt-2">${t.away}</p>`) : ''}
+        ${raw(platePic(w))}
         ${raw(famous)}
         <p class="t-footnote t-3 mt-6">${t.shelf}: ${shelfNames.join(' · ')}</p>
       </div></div>`,
