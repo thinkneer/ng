@@ -9,15 +9,15 @@ import { store } from '../store.js';
 /** Navigate after sign-in. If the address is already the target (the gate shows Sign in without changing
  *  the URL), assigning the same hash fires nothing, so force the router to redraw. */
 function goAfterSignIn(hash) {
-  const h = !hash || hash === '#/signin' || hash === '#/login' || hash === '#/request' ? '#/today' : hash;
-  if (location.hash === h || (!location.hash && h === '#/today')) window.dispatchEvent(new HashChangeEvent('hashchange'));
+  const h = !hash || hash === '#/signin' || hash === '#/login' || hash === '#/request' ? '#/home' : hash;
+  if (location.hash === h || (!location.hash && h === '#/home')) window.dispatchEvent(new HashChangeEvent('hashchange'));
   else location.hash = h;
 }
 
 
 function shell(inner) {
   return html`<div class="auth"><div class="auth__inner">
-    <div class="auth__brand"><img src="assets/icons/icon-192.png" alt="" width="64" height="64"><div class="auth__name">ng</div><div class="auth__tag">CBSE board prep · members only</div></div>
+    <div class="auth__brand"><img src="assets/icons/icon-192.png" alt="" width="64" height="64"><div class="auth__name">ng</div><div class="auth__tag">study app · members only</div></div>
     ${raw(String(inner))}
   </div></div>`;
 }
@@ -39,7 +39,7 @@ function unreachable() {
 export async function signin(route) {
   if (await isDbMode()) return emailSignin(route);
   if (!STATIC_OK) return unreachable();
-  const next = route?.next || '#/today';
+  const next = route?.next || '#/home';
   let q = randomQuote();
   return {
     title: 'Sign in', tab: 'today', fullscreen: true,
@@ -150,7 +150,7 @@ export async function request(route) {
    ====================================================================== */
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 async function emailSignin(route) {
-  const next = route?.next && !/^#\/(signin|request|login|access|awaiting|reset)/.test(route.next) ? route.next : '#/today';
+  const next = route?.next && !/^#\/(signin|request|login|access|awaiting|reset)/.test(route.next) ? route.next : '#/home';
   const signup = !!route?.signup;
   let q = randomQuote();
   const idx = await data.index();
@@ -277,7 +277,7 @@ export async function reset() {
         if (!/[A-Za-z]/.test(a) || !/\d/.test(a)) { err.textContent = 'Use letters and at least one number.'; err.hidden = false; return; }
         if (a !== b) { err.textContent = 'The two passwords don’t match.'; err.hidden = false; return; }
         go.disabled = true;
-        try { await setNewPassword(a); toast('Password saved'); goAfterSignIn('#/today'); }
+        try { await setNewPassword(a); toast('Password saved'); goAfterSignIn('#/home'); }
         catch (ex) { err.textContent = /session|auth/i.test(ex.message) ? 'This link has expired or was opened in a different browser. Ask for a new one from Sign in → Forgot password.' : errText(ex); err.hidden = false; go.disabled = false; }
       });
     },

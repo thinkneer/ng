@@ -7,6 +7,7 @@ export function prefetchView(name) { const load = L[ROUTE_MODULE[name] || name];
 
 const lazy = (load, name) => async (r, ctx) => (await load())[name](r, ctx);
 const L = {
+  home: () => import('./home.js'),
   today: () => import('./today.js'),
   classes: () => import('./classes.js'),
   subject: () => import('./subject.js'),
@@ -14,21 +15,21 @@ const L = {
   chapter: () => { import('../markdown.js').then((m) => m.preloadMarkdown()).catch(() => {}); return import('./chapter.js'); },
   practice: () => import('./practice.js'),
   progress: () => import('./progress.js'),
-  plan: () => import('./plan.js'),
   more: () => import('./more.js'),
   recall: () => import('./recall.js'),
   signin: () => import('./signin.js'),
   admin: () => import('./admin.js'),
-  live: () => import('./live.js'),
   cards: () => import('./cards.js'),
   timetable: () => import('./timetable.js'),
   mind: () => import('./mind.js'),
   dictionary: () => import('./dictionary.js'),
   library: () => import('./library.js'),
+  books: () => import('./books.js'),
   students: () => import('./students.js'),
 };
 
 export const views = {
+  home: lazy(L.home, 'home'),
   today: lazy(L.today, 'today'),
   classes: lazy(L.classes, 'classes'),
   streams: lazy(L.classes, 'streams'),
@@ -39,7 +40,7 @@ export const views = {
   chapter: lazy(L.chapter, 'chapter'),
   practice: lazy(L.practice, 'practice'),
   progress: lazy(L.progress, 'progress'),
-  plan: lazy(L.plan, 'plan'),
+  plan: lazy(L.today, 'today'), // Board plan now lives on Today
   more: lazy(L.more, 'more'),
   recall: lazy(L.recall, 'recallDue'),
   about: async (r) => (await L.more()).more({ ...r, sub: 'about' }),
@@ -50,15 +51,15 @@ export const views = {
   awaiting: lazy(L.signin, 'awaiting'),
   reset: lazy(L.signin, 'reset'),
   admin: lazy(L.admin, 'admin'),
-  live: lazy(L.live, 'live'),
   cards: lazy(L.cards, 'cardsRoute'),
   mind: lazy(L.mind, 'mind'),
   dictionary: lazy(L.dictionary, 'dictionary'),
   library: lazy(L.library, 'library'),
+  books: lazy(L.books, 'booksRoute'),
   students: lazy(L.students, 'students'),
   timetable: async (r, ctx) => { const m = await L.timetable(); return r.sub === 'setup' ? m.timetableSetup(r, ctx) : m.timetable(r, ctx); },
   'not-found': async () => ({
     title: 'Not found', tab: 'today',
-    html: emptyState({ icon: 'alert', title: 'That page does not exist', text: 'Check the link, or start from Today.', action: '<a class="btn btn--secondary" href="#/today">Go to Today</a>' }),
+    html: emptyState({ icon: 'alert', title: 'That page does not exist', text: 'Check the link, or start from Home.', action: '<a class="btn btn--secondary" href="#/home">Go to Home</a>' }),
   }),
 };

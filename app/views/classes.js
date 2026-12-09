@@ -17,9 +17,9 @@ export async function classes() {
   const idx = await data.index();
   const chosen = store.settings.class;
   return {
-    title: 'Choose your class', largeTitle: true, tab: 'subjects', back: chosen ? '#/subjects' : null,
+    title: 'Choose your class', largeTitle: true, tab: 'classes', back: '#/home',
     html: html`${largeTitle('Choose your class', { eyebrow: 'CBSE' })}
-      <p class="t-2 t-subhead mb-4">Your class sets the subjects and the plan you see. Change it any time in More → Settings.</p>
+      <p class="t-2 t-subhead mb-4">Your class sets Today, your subjects and your plan. You can still open every class from Home.</p>
       <div class="option-grid">
         ${idx.classes.map((c) => raw(`<a class="option pressable" href="${c.status === 'live' ? `#/${c.id}` : `#/${c.id}`}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
           <span class="num">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
@@ -38,7 +38,7 @@ export async function streams(route) {
   if (!cls) return notFound();
   if (streamless(cls.id)) return subjectsOf({ ...route, streamId: 'general' });
   return {
-    title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/classes',
+    title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/home',
     html: html`${largeTitle(cls.name, { eyebrow: 'Choose your stream' })}
       <div class="list">
         ${cls.streams.map((s) => listItem({
@@ -63,7 +63,7 @@ export async function subjectsOf(route) {
   const hidden = stream.subjects.length - shown.length;
   const title = streamless(cls.id) ? cls.name : `${cls.name} ${stream.name}`;
   return {
-    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/classes' : `#/${cls.id}`,
+    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/home' : `#/${cls.id}`,
     html: html`${largeTitle(title, { eyebrow: live ? 'Subjects' : 'Coming soon' })}
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}
@@ -72,7 +72,7 @@ export async function subjectsOf(route) {
           const paper = exams?.papers?.find((p) => p.subject === s.id);
           const chapters = s.units?.reduce((n, u) => n + u.chapters.length, 0) || 0;
           const liveS = s.status === 'live';
-          return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '#/more/request', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
+          return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
         })}
       </div>
       ${hidden ? raw(`<p class="t-footnote t-2 mt-4">${hidden} more subject${hidden > 1 ? 's are' : ' is'} not open for you yet. Your admin decides which subjects you see.</p>`) : ''}
@@ -106,7 +106,7 @@ export async function subjectsTab() {
   if (!s.class) return classes();
   const r = await subjectsOf({ classId: s.class, streamId: s.stream || 'general' });
   r.back = null;
-  r.actions = `${classLocked() ? '' : `<a class="icon-btn" href="#/classes" aria-label="Change class">${icon('layers')}</a>`}<button class="icon-btn" type="button" data-search aria-label="Search chapters">${icon('search')}</button>`;
+  r.actions = `${classLocked() ? '' : `<a class="icon-btn" href="#/classes" aria-label="Change class">${icon('layers')}</a>`}<button class="icon-btn" type="button" data-search aria-label="Search">${icon('search')}</button>`;
   return r;
 }
 

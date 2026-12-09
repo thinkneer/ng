@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+// Smoke test of the app shell: every main route opens on a phone-sized screen, as Class 9, Class 12 Science and HVAC,
+// with no page error, no console error and no "This page could not load".
+// Usage: node scripts/serve.mjs 4173 --test & node tests/smoke.mjs [baseUrl]   (default http://localhost:4173/ng/)
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+
+const BASE = process.argv[2] || 'http://localhost:4173/ng/';
+const COMMON = ['/home', '/today', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin',
+  '/9', '/10', '/12', '/12/science', '/hvac', '/feynman', '/no-such-page'];
+const AS = {
+  '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/english'],
+  '12|science': ['/12/science/physics', '/12/science/physics/ch-09', '/12/science/physics/ch-09/read', '/12/science/physics/ch-09/mustknow',
+    '/12/science/physics/ch-09/practice', '/12/science/physics/ch-09/paper', '/12/science/physics/ch-09/cards', '/12/science/physics/ch-09/recall',
+    '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01', '/plan'],
+  'hvac|general': ['/hvac/hvac-mastery', '/feynman/feynman-1', '/feynman/feynman-1/ch-01'],
+};
+
+const browser = await chromium.launch();
+const problems = [];
+let count = 0;
+for (const [who, routes] of Object.entries(AS)) {
+  const [cls, stream] = who.split('|');
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const page = await ctx.newPage();
+  let at = '';
+  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource.*(favicon|supabase)/i.test(m.text())) problems.push(`${who} ${at}: console: ${m.text()}`); });
+  page.on('pageerror', (e) => problems.push(`${who} ${at}: page error: ${e.message}`));
+  await page.goto(BASE + '?autologin#/today');
+  await page.waitForFunction(() => !location.hash.includes('signin'), null, { timeout: 15000 }).catch(() => {});
+  await page.evaluate(([c, s]) => localStorage.setItem('ng.settings', JSON.stringify({ class: c, stream: s, subjects: [] })), [cls, stream]);
+  for (const r of [...COMMON, ...routes]) {
+    at = r; count++;
+    await page.goto(BASE + '#' + r);
+    await page.waitForTimeout(700);
+    const text = await page.locator('#view').innerText().catch(() => '');
+    if (/This page could not load|Something went wrong/.test(text)) problems.push(`${who} ${r}: shows "could not load"`);
+    if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
+    if (!text.trim()) problems.push(`${who} ${r}: blank page`);
+  }
+  await ctx.close();
+}
+await browser.close();
+if (problems.length) { console.error(`FAIL ${problems.length} problem(s) in ${count} pages:\n` + problems.join('\n')); process.exit(1); }
+console.log(`OK ${count} pages opened with no errors`);

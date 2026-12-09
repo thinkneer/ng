@@ -13,34 +13,46 @@ const prefs = () => ({ ...DEFAULTS, ...store.get('reader', {}) });
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // lib (Library books, #/library/read/<id>): { key, title, ft, load, artBase, back, colour } in place of a chapter.
-export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null }) {
+// book (My books, the student's own PDF read on this device; app/views/books.js): { key, back, title, topLabel, head, foot, render, switch, jump }.
+// jump: where to open instead of the saved place (an element id, or the slug of a notes heading).
+export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null, book = null, jump = null }) {
   if (lib) { text = true; unit = { colour: lib.colour, id: '', name: '' }; ch = { id: lib.key, title: lib.title, number: '' }; }
-  const all = lib ? [] : data.allChapters(sub);
+  if (book) jump = book.jump;
+  const BOOK = book; // (inside mount, `book` is the page element)
+  // Our notes ↔ the student's NCERT book: one tap switches, at the same section
+  let sw = book?.switch || null;
+  if (!book && !lib && !text && /^(9|10|11|12)$/.test(cls.id)) {
+    const B = await import('../books.js').catch(() => null);
+    const bk = B && await B.books.forChapter(sub.id, ch.id).catch(() => null);
+    if (bk) sw = { label: 'Book', href: (h) => B.bookHref(bk, h ? 'n-' + B.slug(h.textContent) : null) };
+  }
+  const all = lib || book ? [] : data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
-  const base = lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id);
-  const K = lib ? `library/${lib.key}` : `${sub.id}/${ch.id}`;
-  const posKey = `reader.pos.${K}${text ? '/text' : ''}`;
+  const base = lib ? lib.back : book ? book.back : routeFor(cls.id, stream.id, sub.id, ch.id);
+  const K = lib ? `library/${lib.key}` : book ? book.key : `${sub.id}/${ch.id}`;
+  const posKey = `reader.pos.${K}${text ? '/text' : book ? '/book' : ''}`;
   const ft = lib ? lib.ft : text ? (ch.full_text || {}) : null;
   const p = prefs();
 
   return {
-    title: text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
+    title: book ? `${book.title} · book` : text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
     html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
       <header class="rd__top" id="rd-top">
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
-        <div class="rd__title truncate">${text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
+        <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
+          ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Same section in the ${sw.label === 'Book' ? 'NCERT book' : 'notes'}">${icon(sw.label === 'Book' ? 'book' : 'note')}<span>${sw.label}</span></button>`) : ''}
           <button class="icon-btn" type="button" data-contents aria-label="Contents">${raw(icon('menu'))}</button>
           <button class="icon-btn" type="button" data-aa aria-label="Text and page settings"><span class="rd__aa">Aa</span></button>
         </div>
       </header>
       <div class="rd__stage" id="rd-stage">
         <article class="rd__book" id="rd-book">
-          ${text ? raw(fullTextHead(ft, ch)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
+          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
-          ${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
-          <nav class="rd__nav" aria-label="Chapters"${text ? ' hidden' : ''}>
+          ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
+          <nav class="rd__nav" aria-label="Chapters"${text || book ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
             ${next ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, next.id, 'read')}"><span class="truncate">Ch ${next.number} · ${esc(next.title)}</span>${icon('chevronRight')}</a>`) : ''}
           </nav>
@@ -62,8 +74,14 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       applyPaper(rd, prefs().paper);
 
       // ----- content -----
-      const [notes, formulas] = text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
-      if (!notes && !formulas) {
+      const [notes, formulas] = BOOK ? [null, null] : text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
+      if (BOOK) {
+        const { attach } = await import('../highlights.js');
+        const n = await BOOK.render();
+        content.replaceChildren(n); attach(n, `${K}/book`);
+        R.headings = [...content.querySelectorAll('h2')].map((h) => ({ id: h.id, text: h.textContent }));
+        R.minutes = Math.max(1, Math.round((content.textContent.match(/\S+/g) || []).length / 200));
+      } else if (!notes && !formulas) {
         content.innerHTML = String(emptyState({ icon: 'book', title: 'Nothing to read yet', text: 'Notes for this chapter are on their way.', action: `<a class="btn btn--secondary" href="${base}">Back to chapter</a>` }));
       } else {
         const [{ renderMarkdown, typesetAll }, { attach }] = await Promise.all([import('../markdown.js'), import('../highlights.js')]);
@@ -131,11 +149,13 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         goTo(Math.round(f * (R.pages - 1)), false);
       };
       const pageOf = (node) => Math.max(0, Math.floor((node.getBoundingClientRect().left - book.getBoundingClientRect().left + 2) / (R.W || 1)));
-      const jumpTo = (id) => { const node = el.querySelector('#' + CSS.escape(id)); if (!node) return; if (prefs().mode === 'pages') goTo(pageOf(node)); else node.scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' }); };
+      const jumpTo = (id, now = false) => { const node = el.querySelector('#' + CSS.escape(id)); if (!node) return; if (prefs().mode === 'pages') goTo(pageOf(node), !now); else node.scrollIntoView({ block: 'start', behavior: now || reduced() ? 'auto' : 'smooth' }); };
+      // a notes heading named by its slug (from the book's "Notes" switch or an In one breath link)
+      const jumpId = !jump ? null : el.querySelector('#' + CSS.escape(jump)) ? jump : [...content.querySelectorAll('h2')].find((h) => slugOf(h.textContent) === jump)?.id || null;
 
       // first layout at the remembered position; again when fonts / maths settle and on resize
-      const saved = store.get(posKey, 0);
-      requestAnimationFrame(() => layout(saved));
+      const saved = jumpId ? 0 : store.get(posKey, 0);
+      requestAnimationFrame(() => { layout(saved); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId, true)); });
       // fonts still arriving (KaTeX, a web font): lay out again once they are in, in a frame, not mid-task
       if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(() => requestAnimationFrame(() => layout()));
       let rt; const onResize = () => { clearTimeout(rt); rt = setTimeout(() => layout(), 120); };
@@ -176,6 +196,16 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         if (!R.headings.length) return;
         const s = openSheet({ title: 'Contents', content: `<div class="list">${R.headings.map((h) => `<button class="list__item" type="button" data-id="${esc(h.id)}"><span class="list__body"><span class="list__title">${esc(h.text)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></button>`).join('')}</div>` });
         s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-id]'); if (!b) return; s.close(); setTimeout(() => jumpTo(b.dataset.id), 60); });
+      });
+      // Book ⇄ Notes: the section heading on screen now decides where the other one opens
+      el.querySelector('[data-switch]')?.addEventListener('click', () => {
+        const top = (rd.querySelector('#rd-top')?.getBoundingClientRect().bottom || 0) + 8;
+        const hs = [...content.querySelectorAll('h2, h3')].filter((h) => h.id);
+        let cur = null;
+        if (prefs().mode === 'pages') { for (const h of hs) if (pageOf(h) <= R.page) cur = h; }
+        else for (const h of hs) if (h.getBoundingClientRect().top <= top + rd.clientHeight / 3) cur = h;
+        if (!BOOK) cur = cur && cur.tagName === 'H3' ? [...content.querySelectorAll('h2')].filter((h) => h.compareDocumentPosition(cur) & Node.DOCUMENT_POSITION_FOLLOWING).pop() || null : cur;
+        location.hash = sw.href(cur);
       });
       el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()) }));
 
@@ -229,6 +259,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
     },
   };
 }
+
+const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
 
 /* ---------- full text: title page and source note ---------- */
 function fullTextHead(ft, ch) {

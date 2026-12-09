@@ -21,37 +21,36 @@ const topbarStart = $('#topbar-start');
 const topbarEnd = $('#topbar-end');
 
 const TABS = [
+  { id: 'home', label: 'Home', href: '#/home', icon: 'home' },
   { id: 'today', label: 'Today', href: '#/today', icon: 'today' },
-  { id: 'subjects', label: 'Subjects', href: '#/subjects', icon: 'subjects' },
   { id: 'practice', label: 'Practice', href: '#/practice', icon: 'practice' },
-  { id: 'progress', label: 'Progress', href: '#/progress', icon: 'progress' },
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
+/** Which tab / side link a screen belongs to. */
+const TAB_OF = { subjects: 'today', timetable: 'today', plan: 'today', recall: 'today', cards: 'today', progress: 'more', mind: 'home', library: 'library', dictionary: 'dictionary', books: 'home', classes: 'home' };
 
 function renderTabbar(active) {
-  $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${active === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
+  const a = { library: 'home', dictionary: 'home' }[active] || active;
+  $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${a === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
 }
 
 async function renderSidebar(active, route) {
   const s = store.settings;
-  const subjects = s.class ? await data.liveSubjects(s.class, s.stream) : [];
+  const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
   const link = (href, label, ic, id, extra = '') => `<a class="side-link" href="${href}" ${active === id ? 'aria-current="page"' : ''} ${extra}>${icon(ic)}<span>${esc(label)}</span></a>`;
   $('#sidebar').innerHTML = `
-    <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">CBSE board prep</div></div></div>
-    ${link('#/today', 'Today', 'today', 'today')}
-    <a class="side-link" href="#/timetable" ${active === 'timetable' ? 'aria-current="page"' : ''}>${icon('calendar')}<span class="side-link__two"><span>Timetable</span><span class="side-link__sub" data-tt-side></span></span></a>
-    ${link('#/plan', 'Board plan', 'plan', 'plan')}
+    <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">Study app · read, recall, write</div></div></div>
+    <button class="side-search" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
+    ${link('#/home', 'Home', 'home', 'home')}
+    <a class="side-link" href="#/today" ${active === 'today' && !route?.subjectId ? 'aria-current="page"' : ''}>${icon('today')}<span class="side-link__two"><span>Today</span><span class="side-link__sub" data-tt-side></span></span></a>
     ${link('#/practice', 'Practice', 'practice', 'practice')}
-    ${link('#/progress', 'Progress', 'progress', 'progress')}
-    ${link('#/mind', 'Mind tools', 'mind', 'mind')}
-    ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
     ${link('#/library', 'Library', 'layers', 'library')}
-    <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Subjects'}</div>
+    ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
+    <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
     ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
-    ${link('#/subjects', 'All subjects', 'subjects', 'subjects')}
-    <div class="sidebar__section">More</div>
-    <button class="side-link" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
-    ${link('#/more', 'Settings & about', 'settings', 'more')}
+    ${s.class ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
+    <div class="sidebar__spacer"></div>
+    ${link('#/more', 'Settings & account', 'settings', 'more')}
     <div class="sidebar__foot">Free · members only · no ads</div>`;
   fillSideTimetable();
 }
@@ -61,7 +60,7 @@ async function fillSideTimetable() {
   try {
     const T = await import('./timetable.js');
     const tt = T.getTimetable();
-    if (!tt) { slot.textContent = 'Make yours · 1 min'; return; }
+    if (!tt) { slot.textContent = ''; return; }
     const ctx = await T.context();
     const { now, next } = T.nowAndNext(tt, ctx);
     const sc = T.score(tt, ctx);
@@ -96,13 +95,13 @@ async function render(route) {
   const check = () => (sessionChecked ||= dbMode ? verifyDbSession() : verifySession());
   if (!PUBLIC_ROUTES.has(route.name)) {
     const s = await check();
-    if (!s) { sessionChecked = null; route = { name: 'signin', next: location.hash || '#/today', seg: [] }; }
+    if (!s) { sessionChecked = null; route = { name: 'signin', next: location.hash || '#/home', seg: [] }; }
     else if (s.pending) { sessionChecked = null; route = { name: 'awaiting', profile: s.pending, seg: [] }; }
     else if (s.must_change) { location.replace('#/reset'); return; } // temporary password from the admin: choose your own first
     else if (dbMode && !syncStarted) { syncStarted = true; import('./sync.js').then((m) => m.startSync()).catch(() => {}); } // progress summary for teachers
   } else if (['signin', 'login', 'request', 'access', 'awaiting'].includes(route.name) && (dbMode || store.get('session', null))) {
     const s = await check();
-    if (s && !s.pending) { location.replace('#/today'); return; }
+    if (s && !s.pending) { location.replace('#/home'); return; }
     if (s?.pending && route.name !== 'awaiting') { sessionChecked = null; route = { name: 'awaiting', profile: s.pending, seg: [] }; }
     if (!s) sessionChecked = null;
   }
@@ -124,13 +123,13 @@ async function render(route) {
   currentCleanup?.();
   currentCleanup = null;
   // Tab / sidebar
-  const tab = result.tab || route.name;
-  renderTabbar(tab === 'timetable' || tab === 'mind' ? 'today' : tab);
+  const tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  renderTabbar(tab);
   renderSidebar(tab, route);
   // Top bar
   topbarTitle.textContent = result.title || '';
   topbarStart.innerHTML = result.back ? `<a class="back" href="${esc(result.back)}" aria-label="Back">${icon('chevronLeft')}<span class="hide-phone">${esc(result.backLabel || 'Back')}</span></a>` : '';
-  topbarEnd.innerHTML = result.actions || `<button class="icon-btn" type="button" data-search aria-label="Search chapters">${icon('search')}</button>`;
+  topbarEnd.innerHTML = result.actions || `<button class="icon-btn" type="button" data-search aria-label="Search">${icon('search')}</button>`;
   topbar.classList.toggle('no-large-title', !result.largeTitle);
   topbar.classList.remove('is-scrolled');
   topbar.style.setProperty('--unit', result.unitColour ? `#${result.unitColour}` : '');
@@ -160,20 +159,39 @@ async function render(route) {
   if (!document.activeElement || document.activeElement === document.body || viewEl.contains(document.activeElement) === false) main.focus({ preventScroll: true });
 }
 
-/* ---------- Search (chapters of the chosen class) ---------- */
+/* ---------- Search: chapters of every class (yours first), Library books and writers, Dictionary words ---------- */
 async function openSearch() {
   const s = store.settings;
-  if (!s.class) { location.hash = '#/classes'; return; }
-  const subjects = await data.liveSubjects(s.class, s.stream);
-  const items = subjects.flatMap((sub) => data.allChapters(sub).map((c) => ({ sub, c })));
+  const idx = await data.index();
+  const [lib, dict] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null)]);
+  const items = [];
+  for (const c of idx.classes) for (const st of c.streams) {
+    if (!classAllowed(c.id, st.id)) continue;
+    const own = c.id === s.class && (streamless(c.id) || st.id === s.stream);
+    for (const sub of st.subjects) {
+      if (sub.status !== 'live' || !subjectAllowed(c.id, st.id, sub.id) || !sub.units) continue;
+      const where = own ? sub.name : `${className(c.id)}${streamless(c.id) ? '' : ' ' + st.name} · ${sub.short || sub.name}`;
+      for (const ch of data.allChapters(sub)) items.push({ own, kind: 'ch', href: `${routeOf(c.id, st.id, sub.id)}/${ch.id}`, lead: String(ch.number), colour: ch.unitObj.colour, title: ch.title, sub: `${where} · ${ch.unitObj.name}`, hay: `${sub.name} ${sub.short || ''} ${ch.title} ${ch.unitObj.name} ${className(c.id)}`.toLowerCase() });
+    }
+  }
+  for (const w of lib?.works || []) { const a = lib.authors.find((x) => x.id === w.by); items.push({ kind: 'lib', href: `#/library/book/${w.id}`, icon: 'layers', colour: a?.colour || '5A3A22', title: w.title, sub: `Library · ${a?.name || w.by_name || ''}`, hay: `${w.title} ${a?.name || w.by_name || ''} ${a?.native || ''}`.toLowerCase() }); }
+  for (const a of lib?.authors || []) items.push({ kind: 'lib', href: `#/library/writer/${a.id}`, icon: 'user', colour: a.colour || '5A3A22', title: a.name, sub: `Library · writer${a.native ? ' · ' + a.native : ''}`, hay: `${a.name} ${a.native || ''}`.toLowerCase() });
+  for (const e of dict?.entries || []) items.push({ kind: 'word', href: `#/dictionary/${e.id}`, icon: 'book', colour: '1F5FAD', title: e.k === 'quote' ? `“${e.w}”` : e.w, sub: `Dictionary · ${e.s || ''}`, hay: `${e.w}`.toLowerCase() });
   const panel = document.createElement('div');
-  panel.innerHTML = `<input type="search" placeholder="Search chapters…" aria-label="Search chapters" autocomplete="off"><div class="list mt-4" id="search-results"></div>`;
+  panel.innerHTML = `<input type="search" placeholder="Chapters, books, writers, words…" aria-label="Search everything" autocomplete="off"><div class="list mt-4" id="search-results"></div>`;
   const input = panel.querySelector('input');
   const results = panel.querySelector('#search-results');
+  const row = (x) => `<a class="list__item has-leading" href="${esc(x.href)}"><span class="list__leading" style="--unit:#${esc(x.colour || '8795AB')}">${x.lead ? esc(x.lead) : icon(x.icon)}</span><span class="list__body"><span class="list__title">${esc(x.title)}</span><span class="list__sub">${esc(x.sub)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`;
   const show = (q) => {
     const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const hits = items.filter(({ sub, c }) => { const hay = `${sub.name} ${c.title} ${c.number} ${c.unitObj.name}`.toLowerCase(); return words.every((w) => hay.includes(w)); }).slice(0, 12);
-    results.innerHTML = hits.length ? hits.map(({ sub, c }) => `<a class="list__item has-leading" href="${routeOf(s.class, s.stream, sub.id)}/${c.id}"><span class="list__leading" style="--unit:#${c.unitObj.colour}">${c.number}</span><span class="list__body"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${esc(sub.name)} · ${esc(c.unitObj.name)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('') : `<div class="list__item t-2">No chapters match</div>`;
+    let hits;
+    if (!words.length) hits = items.filter((x) => x.own).slice(0, 12);
+    else {
+      const all = items.filter((x) => words.every((w) => x.hay.includes(w)));
+      const rank = (x) => (x.title.toLowerCase().startsWith(words[0]) ? 0 : 2) + (x.own ? 0 : 1) + (x.kind === 'ch' ? 0 : 0.5);
+      hits = all.sort((a, b) => rank(a) - rank(b)).slice(0, 20);
+    }
+    results.innerHTML = hits.length ? hits.map(row).join('') : `<div class="list__item t-2">${words.length ? 'Nothing matches' : 'Type to search every class, the Library and the Dictionary'}</div>`;
   };
   show('');
   input.addEventListener('input', () => show(input.value));

@@ -1,0 +1,27 @@
+name: Smoke test (every page opens)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs']
+  push:
+    branches: [main]
+    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs']
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.49.1-noble
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci
+      - run: npm install --no-save playwright@1.49.1
+      - run: node scripts/build-index.mjs
+      - name: Open every route as Class 9, Class 12 and HVAC
+        run: |
+          node scripts/serve.mjs 4173 --test & sleep 1
+          node tests/smoke.mjs http://localhost:4173/ng/

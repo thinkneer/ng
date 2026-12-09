@@ -1,15 +1,16 @@
 // Hash router. Routes:
-//   #/  #/today  #/subjects  #/classes  #/plan  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/library[/book|writer|read/<id>]
+//   #/ = #/home (everything, every class)  #/today (the member's class)  #/subjects  #/classes  #/plan (→ Today)  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/library[/book|writer|read/<id>]  #/books[/<id>]
 //   #/<class>                        class 9–10, hvac and feynman → subject list; 11–12 → stream picker
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>[/<stream>]/<subject>   chapter list
-//   #/<class>[/<stream>]/<subject>/<chapter>[/<tab>[/<extra>]]   (quiz/<type>)
+//   #/<class>[/<stream>]/<subject>/<chapter>[/<tab>[/<extra>]]   (quiz/<type>, read/<notes heading>, book/<where>)
 import { streamless } from './data.js';
 
 export function parseHash(hash = location.hash) {
   const raw = hash.replace(/^#\/?/, '').replace(/\/+$/, '');
   const seg = raw.split('/').filter(Boolean).map(decodeURIComponent);
-  if (seg.length === 0 || seg[0] === 'today') return { name: 'today', seg };
+  if (seg.length === 0 || seg[0] === 'home') return { name: 'home', seg };
+  if (seg[0] === 'today') return { name: 'today', seg };
   const top = seg[0];
   if (/^(9|10|11|12|hvac|feynman)$/.test(top)) {
     const classId = top;
@@ -26,7 +27,7 @@ export function parseHash(hash = location.hash) {
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }
   if (top === 'more') return { name: 'more', sub: seg[1] || null, seg };
-  if (['subjects', 'classes', 'plan', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'live', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'library'].includes(top)) return { name: top, sub: seg[1] || null, seg };
+  if (['subjects', 'classes', 'plan', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'library', 'books'].includes(top)) return { name: top, sub: seg[1] || null, seg };
   return { name: 'not-found', seg };
 }
 

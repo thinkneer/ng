@@ -18,7 +18,8 @@ export async function chapter(route) {
   if (route.chapterId === 'exam-eve') { const { examEve } = await import('./exameve.js'); return examEve({ cls, stream, sub }); }
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
-  if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch }); }
+  if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, jump: route.extra }); }
+  if (route.tab === 'book') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra }); }
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
@@ -66,7 +67,7 @@ export async function chapter(route) {
 
 async function renderTab(tab, ctx) {
   const { panel, rail, sub, ch, unit, key } = ctx;
-  const requestLink = `<a class="btn btn--secondary" href="#/more/request">Request it</a>`;
+  const requestLink = ''; // empty chapters just say they are coming
   if (tab === 'notes' || tab === 'mustknow') {
     const exists = tab === 'notes' ? ch.items?.notes : ch.items?.mustknow;
     const src = !exists ? null : tab === 'notes' ? await data.notes(sub, ch.id) : await data.mustknow(sub, ch.id);
@@ -88,7 +89,8 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key));
       mountProgress(panel, key);
     } else {
-      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${fullTextButton(ctx)}${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
+      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
+      bookButton(ctx, panel.querySelector('[data-bookbtn]'));
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -139,6 +141,13 @@ function fullTextButton({ cls, stream, sub, ch, unit }) {
   return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'text')}" style="--unit:#${unit.colour}" title="${esc(ft.title || 'Full text')}${ft.author ? ' · ' + esc(ft.author) : ''}">${icon('note')} Full text</a>`;
 }
 
+/** NCERT book button: "Book" when this phone has the chapter's PDF, "Add NCERT book" otherwise (Classes 9–12). */
+async function bookButton({ cls, stream, sub, ch, unit }, slot) {
+  if (!slot || !/^(9|10|11|12)$/.test(cls.id)) return;
+  const bk = await import('../books.js').then((m) => m.books.forChapter(sub.id, ch.id)).catch(() => null);
+  slot.outerHTML = `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'book')}" style="--unit:#${unit.colour}" title="${bk ? 'The NCERT chapter, on this phone' : 'Read the NCERT chapter PDF inside ng'}">${icon(bk ? 'book' : 'plusSquare')} ${bk ? 'NCERT book' : 'Add NCERT book'}</a>`;
+}
+
 function cardsButton({ cls, stream, sub, ch, unit }) {
   if (!ch.items?.cards) return '';
   return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}" style="--unit:#${unit.colour}">${icon('cards')} Cards <span class="t-2 tnum">${ch.cards}</span></a>`;
@@ -179,7 +188,7 @@ function mountProgress(panel, key) {
 async function openHighlights({ key, sub, ch, cls, stream }) {
   const { listForChapter, jumpTo } = await import('../highlights.js');
   const hs = listForChapter(key);
-  const layerName = { notes: 'Read', mustknow: 'Must know', formulas: 'Formula sheet', breath: '2-minute version', exameve: 'Exam eve' };
+  const layerName = { notes: 'Read', mustknow: 'Must know', formulas: 'Formula sheet', breath: '2-minute version', exameve: 'Exam eve', book: 'NCERT book (on this phone)' };
   const list = hs.length
     ? `<div class="list">${hs.map((h) => { const layer = h.layer.split('/').pop(); const target = layer === 'formulas' ? routeFor(cls.id, stream.id, sub.id, 'formulas') : layer === 'exameve' ? routeFor(cls.id, stream.id, sub.id, 'exam-eve') : routeFor(cls.id, stream.id, sub.id, ch.id, layer === 'breath' ? 'notes' : layer); return `<a class="list__item hl-item" href="${target}" data-jump="${esc(h.id)}"><span class="hl-item__bar hl-bg--${h.color}"></span><span class="list__body"><span class="list__title hl-item__q">${esc(h.exact)}</span>${h.note ? `<span class="list__sub hl-item__n">${esc(h.note)}</span>` : ''}<span class="list__sub">${layerName[layer] || layer}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`; }).join('')}</div>`
     : `<div class="notice">${icon('highlight')}<div>Select any words in Read, Must know or the formula sheet, then pick a colour. Add a note if you like. They collect here.</div></div>`;

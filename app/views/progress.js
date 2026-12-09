@@ -22,7 +22,7 @@ export async function progress() {
   const totals = rows.reduce((a, r) => ({ read: a.read + r.read, chapters: a.chapters + r.chapters, learnt: a.learnt + r.learnt }), { read: 0, chapters: 0, learnt: 0 });
 
   return {
-    title: 'Progress', largeTitle: true, tab: 'progress',
+    title: 'Progress', largeTitle: true, tab: 'progress', back: '#/more',
     actions: `<button class="icon-btn" type="button" data-export aria-label="Export progress" title="Export progress JSON">${icon('download')}</button><button class="icon-btn" type="button" data-import aria-label="Import progress" title="Import progress JSON">${icon('upload')}</button>`,
     html: html`${largeTitle('Progress', { eyebrow: `${totals.read} of ${totals.chapters} chapters read · ${totals.learnt} recall cards learnt` })}
       <div class="list">

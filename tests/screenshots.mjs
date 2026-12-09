@@ -33,7 +33,7 @@ const SCREENS = [
   { name: 'exam-paper', hash: '#/12/science/physics/exam/P-01' },
   { name: 'practice', hash: '#/practice' },
   { name: 'progress', hash: '#/progress' },
-  { name: 'plan', hash: '#/plan' },
+  { name: 'home', hash: '#/home' },
   { name: 'more', hash: '#/more' },
 ];
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=exam,exam-paper
