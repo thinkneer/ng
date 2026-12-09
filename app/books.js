@@ -206,7 +206,7 @@ export function reflow(pages, recipe = null) {
     const [p0, p1] = recipe.pages || [1, N];
     // a line matches an anchor when it starts with it and the anchor ends a word ("II" is not "II Would…" … unless it is the whole line)
     const at = (s, a) => { if (!a) return false; const t = normLine(s.t), n = normLine(a); return t === n || (n.length > 3 && t.startsWith(n)); };
-    let on = !recipe.start_after && !recipe.start_at, done = false, skipping = null;
+    let on = !recipe.start_after && !recipe.start_at, done = false, skipping = null, nextSkip = 0;
     for (const pg of pages) {
       const inRange = pg.n >= p0 && pg.n <= p1;
       pg.segs = pg.segs.filter((s) => {
@@ -215,13 +215,23 @@ export function reflow(pages, recipe = null) {
         if (at(s, recipe.end_before)) { done = true; return false; }
         if (at(s, recipe.end_after)) { done = true; return true; }
         if (skipping) { if (at(s, skipping.to)) skipping = null; else return false; }
-        const sk = (recipe.skip || []).find((x) => at(s, x.from));
-        if (sk) { skipping = sk; return false; }
+        // skip boxes are used once each, in order (two "Check Your Understanding" boxes can end at "II" and "III")
+        const list = recipe.skip || [];
+        const k = list.findIndex((x, i) => i >= nextSkip && at(s, x.from));
+        if (k >= 0) { skipping = list[k]; nextSkip = k + 1; return false; }
         if ((recipe.drop || []).some((d) => at(s, d))) return false;
         return true;
       });
     }
   } else for (const pg of pages) pg.segs = pg.segs.filter((s) => !s.side);
+
+  // the recipe may have dropped exercises set small: each page's body size from the text it kept
+  if (recipe) for (const pg of pages) {
+    const h = new Map();
+    for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
+    const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
+    if (top && top[1] > 300) pg.body = top[0];
+  }
 
   // 5 · classify each line
   const verse = !!recipe?.verse;
@@ -266,7 +276,7 @@ export function reflow(pages, recipe = null) {
         if (pageStart || gap < 0) join = !ends(cur.t); // a new page or column: carry on a sentence that did not finish
         else {
           const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : right - 3 * body) && ends(prev.t);
-          const indent = s.x0 > prev.x0 + 1.2 * body && !short;
+          const indent = s.x0 > prev.x0 + 1.2 * body && !short && ends(prev.t); // text wrapped round a picture shifts its edge without starting a paragraph
           join = gap < (recipe?.stanzas ? 1.45 : 2.0) * Math.max(s.size, prev.size) && !short && !indent; // stanzas: a slightly wider gap is a new stanza
         }
       } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart && !/^[IVX]{1,5}$/.test(s.t)) {
@@ -295,7 +305,7 @@ export function reflow(pages, recipe = null) {
           if (cut > 0) { blocks.splice(i, 1, { ...b, t: b.t.slice(0, cut).trim() }, { ...b, t: b.t.slice(cut).trim() }); i++; }
         }
         blocks.splice(i, 0, { k: 'sec', t: sec.notes, p: blocks[i].p });
-        from = i + 1;
+        from = i + 2; // past the marker and the block it marks, so a repeated anchor finds the next one
         break;
       }
     }
