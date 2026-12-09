@@ -3709,6 +3709,55 @@
    "card": true
   }
  ],
+ "hvac-mastery/ch-05": [
+  {
+   "id": "ch05-face-side-difference",
+   "title": "What does each hole of a pitot tube read?",
+   "trick": "\"**Face = Full, Side = Static, Difference = Dynamic**\"",
+   "meaning": [
+    "The hole facing the flow reads total pressure; the side holes read static.",
+    "Total minus static is velocity pressure, $\\rho V^2/2$."
+   ],
+   "prompt": "Which pitot hole reads total pressure?"
+  },
+  {
+   "id": "ch05-sixty-four",
+   "title": "Laminar friction factor",
+   "trick": "\"**Slow and steady scores sixty-four**\"",
+   "meaning": [
+    "Laminar flow: $f = 64/Re$, whatever the roughness.",
+    "Turbulent flow needs Re *and* roughness (Moody chart or Swamee–Jain)."
+   ],
+   "prompt": "What is the Darcy friction factor in laminar flow?"
+  },
+  {
+   "id": "ch05-darcy-four-fanning",
+   "title": "Darcy vs Fanning",
+   "trick": "\"**Darcy is the big brother: four times Fanning**\"",
+   "meaning": [
+    "$f_\\text{Darcy} = 4f_\\text{Fanning}$. Laminar: $64/Re$ (Darcy) $= 16/Re$ (Fanning)."
+   ],
+   "prompt": "How is the Darcy friction factor related to the Fanning factor?"
+  },
+  {
+   "id": "face-side-difference",
+   "title": "Face = Full, Side = Static",
+   "trick": "Face = Full, Side = Static",
+   "meaning": [
+    "Hole facing the flow reads total; side holes read static; difference = dynamic (velocity) pressure."
+   ],
+   "card": true
+  },
+  {
+   "id": "darcy-four-fanning",
+   "title": "Darcy is four times Fanning",
+   "trick": "Darcy is four times Fanning",
+   "meaning": [
+    "$f_D = 4f_F$. Laminar: $64/Re$ Darcy, $16/Re$ Fanning. Check the chart before you use it."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",

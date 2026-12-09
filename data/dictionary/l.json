@@ -3,6 +3,31 @@
  "letter": "l",
  "entries": [
   {
+   "id": "laminar-flow",
+   "word": "laminar flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LAM-i-ner FLOH",
+   "short": "smooth flow in layers, Re below about 2300 in a pipe",
+   "senses": [
+    {
+     "meaning": "Flow in which the fluid moves in smooth parallel layers with no mixing; in a pipe it holds below a Reynolds number of about 2300, and the Darcy friction factor is 64/Re.",
+     "example": "Thick oil creeping through a narrow passage is in laminar flow.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "turbulent flow"
+   ],
+   "related": [
+    "turbulent-flow",
+    "reynolds-number"
+   ]
+  },
+  {
    "id": "latent-heat",
    "word": "latent heat",
    "kind": "term",
@@ -113,6 +138,28 @@
    "related": [
     "counterflow",
     "overall-heat-transfer-coefficient"
+   ]
+  },
+  {
+   "id": "loss-coefficient",
+   "word": "loss coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOS koh-i-FISH-unt",
+   "short": "number that multiplies velocity pressure to give a fitting's loss",
+   "senses": [
+    {
+     "meaning": "A dimensionless K (or C) for a fitting such as an elbow, tee or damper: its pressure loss is K times the velocity pressure. A free exit has K = 1.",
+     "example": "An elbow with turning vanes has a loss coefficient of about 0.2.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "equivalent-length",
+    "velocity-pressure"
    ]
   },
   {

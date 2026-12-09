@@ -451,6 +451,28 @@
    ]
   },
   {
+   "id": "total-pressure",
+   "word": "total pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TOH-tul PRESH-er",
+   "short": "static pressure plus velocity pressure",
+   "senses": [
+    {
+     "meaning": "The sum of static and velocity pressure: the whole mechanical energy per cubic metre of the flowing air. It always falls along a duct unless a fan adds energy.",
+     "example": "The fan raises the total pressure by 400 Pa to pay for every loss in the system.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "velocity-pressure"
+   ]
+  },
+  {
    "id": "trailblazer",
    "word": "trailblazer",
    "kind": "word",
@@ -504,6 +526,53 @@
    ],
    "related": [
     "critical-point"
+   ]
+  },
+  {
+   "id": "turbulent-flow",
+   "word": "turbulent flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TUR-byoo-lunt FLOH",
+   "short": "churning, mixing flow, Re above about 4000 in a pipe",
+   "senses": [
+    {
+     "meaning": "Flow full of eddies that mix the fluid across the section; in a pipe it holds above a Reynolds number of about 4000, and friction depends on both Re and wall roughness.",
+     "example": "Air in almost every supply duct is in turbulent flow.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "opposites": [
+    "laminar flow"
+   ],
+   "related": [
+    "laminar-flow",
+    "reynolds-number",
+    "friction-factor"
+   ]
+  },
+  {
+   "id": "two-phase-flow",
+   "word": "two-phase flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TOO-fayz FLOH",
+   "short": "liquid and vapour flowing together in one pipe",
+   "senses": [
+    {
+     "meaning": "Flow of a liquid and its vapour together, as in an evaporator tube or a condenser; it forms patterns such as bubbly, slug, annular and mist flow, and loses more pressure than liquid alone.",
+     "example": "Refrigerant leaving the expansion valve enters the evaporator as two-phase flow.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "vapour-quality"
    ]
   }
  ]

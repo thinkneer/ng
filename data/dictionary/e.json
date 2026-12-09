@@ -273,6 +273,49 @@
    ]
   },
   {
+   "id": "equivalent-diameter",
+   "word": "equivalent diameter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt dy-AM-i-ter",
+   "short": "round duct with the same airflow and friction as a rectangular one",
+   "senses": [
+    {
+     "meaning": "The diameter of the round duct that carries the same airflow with the same friction loss per metre as a given rectangular duct, about 1.30(ab)^0.625/(a+b)^0.25; used to read round-duct friction charts.",
+     "example": "A 600 × 300 mm duct has an equivalent diameter of about 457 mm.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "hydraulic-diameter"
+   ]
+  },
+  {
+   "id": "equivalent-length",
+   "word": "equivalent length",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt LENGTH",
+   "short": "straight duct or pipe that loses as much as a fitting",
+   "senses": [
+    {
+     "meaning": "The length of straight duct or pipe that would have the same pressure loss as a fitting, L_e = KD/f; it is added to the real length to use one friction rate.",
+     "example": "With K = 0.3, D = 0.4 m and f = 0.02, the elbow's equivalent length is 6 m.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "loss-coefficient",
+    "friction-factor"
+   ]
+  },
+  {
    "id": "etymology",
    "word": "etymology",
    "kind": "term",

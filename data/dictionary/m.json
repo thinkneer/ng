@@ -30,6 +30,28 @@
    ]
   },
   {
+   "id": "manometer",
+   "word": "manometer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "muh-NOM-i-ter",
+   "short": "a liquid-filled tube whose level difference measures pressure",
+   "senses": [
+    {
+     "meaning": "A U-shaped or inclined tube holding water or light oil; the difference in liquid levels between its legs gives the pressure difference, Δp = ρgh.",
+     "example": "The manometer across the filter read 20 mm of water, about 196 Pa.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "pitot-tube"
+   ]
+  },
+  {
    "id": "mason",
    "word": "mason",
    "kind": "word",
@@ -211,6 +233,28 @@
    "tip": "Mood is what the reader feels; tone is the writer's attitude.",
    "related": [
     "tone"
+   ]
+  },
+  {
+   "id": "moody-chart",
+   "word": "Moody chart",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOO-dee CHART",
+   "short": "chart of friction factor against Re for different roughness",
+   "senses": [
+    {
+     "meaning": "A log–log chart of the Darcy friction factor against Reynolds number, with one curve per relative roughness; it plots the Colebrook equation and the laminar line 64/Re.",
+     "example": "Read the Moody chart at Re = 50 000 and ε/D = 0.001 to get f.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "friction-factor",
+    "relative-roughness"
    ]
   },
   {

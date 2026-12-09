@@ -587,6 +587,51 @@
    ]
   },
   {
+   "id": "static-pressure",
+   "word": "static pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAT-ik PRESH-er",
+   "short": "pressure a moving fluid exerts on the duct wall",
+   "senses": [
+    {
+     "meaning": "The pressure exerted sideways on the wall by a flowing fluid, measured through a hole at right angles to the flow. Fan and duct static pressures are quoted in Pa or in wg.",
+     "example": "The duct static pressure at the far branch was 75 Pa.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "velocity-pressure",
+    "total-pressure",
+    "static-regain"
+   ]
+  },
+  {
+   "id": "static-regain",
+   "word": "static regain",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAT-ik ree-GAYN",
+   "short": "rise in static pressure when moving air slows down",
+   "senses": [
+    {
+     "meaning": "When a duct widens or air leaves at a branch, velocity falls and part of the velocity pressure turns into static pressure, so static pressure rises downstream though total pressure still falls.",
+     "example": "Static regain after each branch kept the static pressure nearly even along the main duct.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "velocity-pressure"
+   ]
+  },
+  {
    "id": "steady-flow",
    "word": "steady flow",
    "kind": "term",
@@ -897,6 +942,28 @@
     "antonym"
    ],
    "tip": "Check that a 'synonym' fits the same sentence; 'drawing' is not a synonym of 'hue' though both relate to art."
+  },
+  {
+   "id": "system-curve",
+   "word": "system curve",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIS-tum KURV",
+   "short": "pressure a duct or pipe system needs at each flow",
+   "senses": [
+    {
+     "meaning": "The graph of pressure needed against flow for a duct or pipe system; since every loss goes as velocity squared it is a parabola, Δp = kQ². The fan or pump runs where its curve crosses it.",
+     "example": "Loaded filters made the system curve steeper and the airflow fell.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "loss-coefficient",
+    "darcy-weisbach-equation"
+   ]
   }
  ]
 }

@@ -274,6 +274,29 @@
    ]
   },
   {
+   "id": "friction-factor",
+   "word": "friction factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FRIK-shun FAK-ter",
+   "short": "dimensionless number giving friction loss in a pipe or duct",
+   "senses": [
+    {
+     "meaning": "The dimensionless f in the Darcy–Weisbach equation; 64/Re in laminar flow, and a function of Reynolds number and relative roughness in turbulent flow. The Fanning factor is one quarter of it.",
+     "example": "Galvanised duct at Re = 200 000 has a friction factor near 0.017.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "darcy-weisbach-equation",
+    "relative-roughness",
+    "moody-chart"
+   ]
+  },
+  {
    "id": "fusion",
    "word": "fusion",
    "kind": "word",

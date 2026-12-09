@@ -85,6 +85,27 @@
    "tip": "Outside poetry, a catalogue is a list of goods or books, like a shop's or a library's."
   },
   {
+   "id": "cavitation",
+   "word": "cavitation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kav-i-TAY-shun",
+   "short": "bubbles forming and collapsing where liquid pressure falls too low",
+   "senses": [
+    {
+     "meaning": "Local boiling of a liquid where its pressure falls below its vapour pressure, usually at a pump's impeller eye; the bubbles collapse violently, making noise and pitting the metal.",
+     "example": "Low basin level caused cavitation in the condenser-water pump.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "vapour-pressure"
+   ]
+  },
+  {
    "id": "celebratory",
    "word": "celebratory",
    "kind": "word",
@@ -353,6 +374,28 @@
    ],
    "related": [
     "combustion"
+   ]
+  },
+  {
+   "id": "continuity-equation",
+   "word": "continuity equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kon-ti-NYOO-i-tee i-KWAY-zhun",
+   "short": "mass flow in = mass flow out, so Q = AV stays the same",
+   "senses": [
+    {
+     "meaning": "In steady flow no mass collects inside a pipe or duct, so the mass flow ρAV is the same at every section; with constant density the volume flow AV is the same too.",
+     "example": "Halve the duct area at the same airflow and the continuity equation says the velocity doubles.",
+     "subject": "hvac-mastery",
+     "classes": [
+      "hvac"
+     ]
+    }
+   ],
+   "related": [
+    "incompressible-flow",
+    "steady-flow"
    ]
   },
   {
