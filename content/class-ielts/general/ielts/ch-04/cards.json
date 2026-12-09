@@ -1,0 +1,82 @@
+[
+  {
+    "id": "reading-shape",
+    "kind": "event",
+    "title": "Reading at a glance",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Reading 3 · 40 · 60\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Reading</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">3 · 40 · 60</text></svg>",
+    "back": "3 sections, 40 questions, 60 minutes including answers. No extra transfer time.",
+    "stars": 3
+  },
+  {
+    "id": "ac-vs-gt-reading",
+    "kind": "compare",
+    "title": "Academic vs GT Reading",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A vs GT passages · notices\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">A vs GT</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">passages · notices</text></svg>",
+    "back": "Academic: long passages from books and journals. GT: everyday, work and one longer text; needs more correct answers per band.",
+    "stars": 2
+  },
+  {
+    "id": "skim",
+    "kind": "event",
+    "title": "Skimming",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Skim the skeleton\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Skim</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">the skeleton</text></svg>",
+    "back": "Read fast for the main idea and layout: title, first lines, the end. About two minutes a passage.",
+    "stars": 3
+  },
+  {
+    "id": "scan",
+    "kind": "event",
+    "title": "Scanning",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Scan the scrap\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Scan</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">the scrap</text></svg>",
+    "back": "Search fast for one name, number or word; capitals and digits jump out.",
+    "stars": 3
+  },
+  {
+    "id": "tfng",
+    "kind": "compare",
+    "title": "True / False / Not Given",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"T · F · NG agree · fight · silent\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">T · F · NG</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">agree · fight · silent</text></svg>",
+    "back": "Agrees → True. Says the opposite → False. Says nothing → Not Given.",
+    "stars": 3
+  },
+  {
+    "id": "ynng",
+    "kind": "event",
+    "title": "Yes / No / Not Given",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Y · N · NG the writer's views\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Y · N · NG</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">the writer's views</text></svg>",
+    "back": "The same logic as T/F/NG, but about the writer's views and claims.",
+    "stars": 2
+  },
+  {
+    "id": "small-words",
+    "kind": "event",
+    "title": "Watch the small words",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"some ≠ all False\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">some ≠ all</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">False</text></svg>",
+    "back": "All, only, never, some: passage \"some\", statement \"all\" → False.",
+    "stars": 3
+  },
+  {
+    "id": "headings",
+    "kind": "event",
+    "title": "Matching headings",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Headings main idea\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Headings</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">main idea</text></svg>",
+    "back": "Match each paragraph's main idea, not one shared word.",
+    "stars": 2
+  },
+  {
+    "id": "reading-pace",
+    "kind": "event",
+    "title": "Reading pace",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"20 min per section\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">20 min</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">per section</text></svg>",
+    "back": "About 20 min a section, 1.5 min a question; faster in section 1.",
+    "stars": 3
+  },
+  {
+    "id": "no-blanks",
+    "kind": "event",
+    "title": "Never leave a blank",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"No blanks no minus marks\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">No blanks</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">no minus marks</text></svg>",
+    "back": "There is no negative marking: guess every unanswered question.",
+    "stars": 2
+  }
+]

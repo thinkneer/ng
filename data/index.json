@@ -7339,6 +7339,293 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "ielts",
+              "name": "IELTS: A Guide for Study Abroad",
+              "short": "IELTS",
+              "status": "live",
+              "path": "content/class-ielts/general/ielts",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "The test and the plan",
+                  "colour": "2E6B4F",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "What IELTS Is",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "The test and the plan, 12 marks in the self-test",
+                      "summary": "Why universities abroad ask for IELTS · Academic vs General Training · the four modules and timings · band scores and the overall band · booking, results and One Skill Retake",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "fill": 2,
+                        "figure": 1,
+                        "numerical": 1,
+                        "steps": 1
+                      },
+                      "words": 1902,
+                      "read_minutes": 7,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Your IELTS Roadmap",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "The test and the plan, 12 marks in the self-test",
+                      "summary": "Finding your target band · the baseline test · an eight-week plan in four phases · a study hour that ends on paper · what to read, listen to and watch · the last week and test day",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "numerical": 1,
+                        "steps": 2,
+                        "mnemonic": 2,
+                        "fill": 2
+                      },
+                      "words": 1811,
+                      "read_minutes": 6,
+                      "cards": 10,
+                      "mnemonics": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Listening and Reading",
+                  "colour": "2C5F8A",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Listening",
+                      "unit": "B",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Listening and Reading, 14 marks in the self-test",
+                      "summary": "Four parts from everyday chat to lecture · six question types · paraphrase and distractors · word limits, spelling and numbers · how to practise and review",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "mnemonic": 2,
+                        "fill": 2,
+                        "steps": 1,
+                        "compare": 1,
+                        "explain": 2
+                      },
+                      "words": 1451,
+                      "read_minutes": 5,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Reading",
+                      "unit": "B",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Listening and Reading, 14 marks in the self-test",
+                      "summary": "Academic vs General Training Reading · skim, scan and read closely · True / False / Not Given and Yes / No / Not Given · the eleven question types · pacing 60 minutes",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "compare": 1,
+                        "fill": 2,
+                        "steps": 1,
+                        "mnemonic": 2,
+                        "explain": 2,
+                        "numerical": 1
+                      },
+                      "words": 1630,
+                      "read_minutes": 6,
+                      "cards": 10,
+                      "mnemonics": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Writing and Speaking",
+                  "colour": "8A3B6B",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Writing: Task 1 and Task 2",
+                      "unit": "C",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Writing and Speaking, 14 marks in the self-test",
+                      "summary": "The four Writing criteria · Academic Task 1: describing a chart with an overview · General Training Task 1: formal, semi-formal and informal letters · Task 2 essay types and the four-paragraph shape · rules that cost bands",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "mnemonic": 2,
+                        "fill": 2,
+                        "figure": 1,
+                        "explain": 2,
+                        "compare": 1,
+                        "steps": 2,
+                        "numerical": 1
+                      },
+                      "words": 1655,
+                      "read_minutes": 5,
+                      "cards": 11,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Speaking",
+                      "unit": "C",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Writing and Speaking, 14 marks in the self-test",
+                      "summary": "The three parts and timings · the four Speaking criteria · answer, reason, example · Part 2: using the one minute · Part 3: opinions with balance · practising alone with a recorder and paper",
+                      "questions": 12,
+                      "question_types": {
+                        "mcq": 6,
+                        "vsa2": 2,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 2,
+                        "mnemonic": 2,
+                        "fill": 2,
+                        "explain": 3,
+                        "compare": 1
+                      },
+                      "words": 1438,
+                      "read_minutes": 5,
+                      "cards": 10,
+                      "mnemonics": 3
+                    }
+                  ]
+                }
+              ],
+              "colour": "0F6E6E",
+              "theory_marks": 40,
+              "internal_marks": 0,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Official IELTS test papers, recordings and marking material (copyrighted; use the free official practice tests on ielts.org)",
+                "Visa and immigration rules of any country (they change; check the official site of the university or country you apply to)"
+              ],
+              "links": {
+                "source": "https://ielts.org"
+              },
+              "papers": [],
+              "counts": {
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
+                "chapters": 6
+              },
+              "exam_mode": "built"
+            }
+          ]
+        }
+      ]
     }
   ],
   "exams": {
@@ -7358,6 +7645,7 @@
     "9/english": "data/patterns/class-9/english.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
-    "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json"
+    "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",
+    "ielts/ielts": "data/patterns/class-ielts/ielts.json"
   }
 }

@@ -76,14 +76,14 @@ export const data = {
   },
 };
 
-// Classes after Class 12 (admin decisions: HVAC 7 Dec 2026, Feynman Lectures 8 Dec 2026) have no streams and no CBSE syllabus.
-export const AFTER_12 = ['hvac', 'feynman'];
+// Classes after Class 12 (admin decisions: HVAC 7 Dec 2026, Feynman Lectures 8 Dec 2026, IELTS 9 Dec 2026) have no streams and no CBSE syllabus.
+export const AFTER_12 = ['hvac', 'feynman', 'ielts'];
 export function afterTwelve(classId) { return AFTER_12.includes(String(classId)); }
 /** What a full paper follows: the board pattern (Class 10, 12), the school's (9, 11) or a self-test (after Class 12). */
 export function patternWord(classId) { return afterTwelve(classId) ? 'self-test' : ['10', '12'].includes(String(classId)) ? 'board' : 'school exam'; }
 export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
 // "Class 12" for school classes; a class after Class 12 is just its name.
-const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures' };
+const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS' };
 export function className(classId) { return CLASS_NAMES[classId] || `Class ${classId}`; }
 export function routeFor(classId, streamId, subjectId, chapterId, tab) {
   const parts = ['#', classId];

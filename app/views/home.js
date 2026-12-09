@@ -7,7 +7,7 @@ import { classAllowed } from '../access.js';
 import { summary as recallSummary } from '../recall.js';
 import { mindTools, toolOfTheDay } from './mind.js';
 
-const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture' };
+const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad' };
 const soft = 'background:var(--accent-soft);color:var(--accent-text)';
 
 function classTile(c, mine) {

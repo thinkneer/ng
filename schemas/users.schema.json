@@ -18,7 +18,7 @@
           "nickname": { "type": "string", "pattern": "^[A-Za-z0-9_]{3,20}$" },
           "salt": { "type": "string", "minLength": 16, "description": "base64, random per user" },
           "hash": { "type": "string", "minLength": 32, "description": "base64 PBKDF2-SHA256, 100000 iterations, of the passphrase" },
-          "class": { "type": "string", "enum": ["9", "10", "11", "12", "hvac", "feynman"] },
+          "class": { "type": "string", "enum": ["9", "10", "11", "12", "hvac", "feynman", "ielts"] },
           "stream": { "type": "string" },
           "subjects": { "type": "array", "items": { "type": "string" } },
           "github": { "type": "string", "pattern": "^[A-Za-z0-9-]{1,39}$" },

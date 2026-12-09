@@ -1,6 +1,6 @@
 # CLAUDE.md — standing rules for every chat connected to thinkneer/ng
 
-This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus two classes after Class 12: HVAC (§1b) and Feynman Lectures (§1c), served by GitHub Pages at https://thinkneer.github.io/ng.
+This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus three classes after Class 12: HVAC (§1b), Feynman Lectures (§1c) and IELTS (§1d), served by GitHub Pages at https://thinkneer.github.io/ng.
 Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file and the relevant `/status/<class>/<subject>.md` before doing anything.
 
 ## 1. Scope
@@ -23,6 +23,11 @@ Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file an
 - **Copyright:** the lectures are © Caltech, free to read online but not openly licensed. These are **our own notes** following each lecture's sections and ideas (not `verbatim`): no text, figures, tables or worked examples copied; at most one attributed phrase of ≤ 8 words per chapter. Every `notes.md` opens with a **Read the lecture** link to `https://www.feynmanlectures.caltech.edu/I_NN.html` (II_, III_ for the other volumes). Questions are written fresh (never from the *Exercises* book or *Tips on Physics*), labelled `Lecture-style` or `Estimate-style`.
 - Same three layers, blocks, cards, checklist (§4d) and answer-script style (§5); each chapter adds an order-of-magnitude estimate on paper and ends with an `ng-explain` *Explain it to a friend*.
 - App support: `AFTER_12`, `afterTwelve()`, `streamless()` and `className()` in `app/data.js`, the router, schemas and `supabase/migrations/009_feynman_class.sql` accept `feynman`. A new class after Class 12 goes in the same places.
+
+### 1d. The IELTS class (admin decision, 9 Dec 2026)
+- A third class **after Class 12**: id `ielts`, name "IELTS", stream `general`, route `#/ielts/ielts`, folder `content/class-ielts/general/ielts/`. One book, *IELTS: A Guide for Study Abroad*: overview, roadmap and one chapter per module (intro level for now). Rules and progress: `status/class-ielts/ielts.md`.
+- **Study abroad in general: never name a particular country.** Format facts only from ielts.org, rechecked before editing; no official test material (link it). Labels `IELTS-style`; self-test pattern `data/patterns/class-ielts/ielts.json` (40 marks, 60 min).
+- IELTS vocabulary goes into the one Dictionary (`subject: "ielts"`); the book carries the what-to-read lists and rules guide. App support as for §1c, plus `supabase/migrations/011_ielts_class.sql`.
 
 ### 1a. Pen and paper (admin decision, 15 Nov 2026: the core of the product)
 The phone is for reading, recall, checking and planning; **paper is where students produce**. Every chapter, feature and plan is judged by how well it gets students writing.

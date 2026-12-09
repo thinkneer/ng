@@ -1,6 +1,6 @@
 // Hash router. Routes:
 //   #/ = #/home (everything, every class)  #/today (the member's class)  #/subjects  #/classes  #/plan (→ Today)  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/library[/book|writer|read/<id>]  #/books[/<id>]
-//   #/<class>                        class 9–10, hvac and feynman → subject list; 11–12 → stream picker
+//   #/<class>                        class 9–10, hvac, feynman and ielts → subject list; 11–12 → stream picker
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>[/<stream>]/<subject>   chapter list
 //   #/<class>[/<stream>]/<subject>/<chapter>[/<tab>[/<extra>]]   (quiz/<type>, read/<notes heading>, book/<where>)
@@ -12,7 +12,7 @@ export function parseHash(hash = location.hash) {
   if (seg.length === 0 || seg[0] === 'home') return { name: 'home', seg };
   if (seg[0] === 'today') return { name: 'today', seg };
   const top = seg[0];
-  if (/^(9|10|11|12|hvac|feynman)$/.test(top)) {
+  if (/^(9|10|11|12|hvac|feynman|ielts)$/.test(top)) {
     const classId = top;
     let i = 1;
     let streamId = 'general';
