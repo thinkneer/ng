@@ -14,7 +14,7 @@ _The admin asked for every Class 9 subject to be built from the NCERT books in h
 Each file name ends in the chapter number (iemh2**03** = Part II chapter 3 = book chapter 11 = our `ch-11`). Prelims files (`…ps.pdf`) hold the contents pages. Drive file ids live only in the scheduled task's prompt, never in this repo.
 
 ## The queue (one item per run, in this order)
-1. **English** (4 left): prose-07 · poem-07 · prose-08 · poem-08. Status: `status/class-9/english.md`.
+1. **English** (3 left): poem-07 · prose-08 · poem-08. Status: `status/class-9/english.md`.
 2. **Mathematics** (14): setup + ch-01 in the first run, then ch-02 … ch-14 in book order. Status: `status/class-9/maths.md`.
 3. **Science** (13): setup + ch-01, then ch-02 … ch-13. Status: `status/class-9/science.md`.
 4. **Social Science** (13 + 1): ch-03 … ch-15, then one **quality pass** on ch-01 and ch-02 (dictionary links, questions up to ~25, §4d checklist). Status: `status/class-9/social-science.md`.
