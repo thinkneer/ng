@@ -1,0 +1,82 @@
+[
+  {
+    "id": "listening-parts",
+    "kind": "process",
+    "title": "The four Listening parts",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"2 · 1 · many · 1 chat to class\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">2 · 1 · many · 1</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">chat to class</text></svg>",
+    "back": "1: two people, everyday. 2: one speaker, everyday. 3: up to four, study. 4: one speaker, lecture.",
+    "stars": 3
+  },
+  {
+    "id": "heard-once",
+    "kind": "event",
+    "title": "Heard once only",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"×1 one play only\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">×1</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">one play only</text></svg>",
+    "back": "Each recording plays once. Read ahead in the time before each part.",
+    "stars": 3
+  },
+  {
+    "id": "six-types",
+    "kind": "event",
+    "title": "Six Listening question types",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"6 types choose · match · label · fill\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">6 types</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">choose · match · label · fill</text></svg>",
+    "back": "Multiple choice, matching, labelling, completion (form, note, table, flow chart, summary), sentence completion, short answer.",
+    "stars": 2
+  },
+  {
+    "id": "paraphrase-ear",
+    "kind": "event",
+    "title": "Listen for paraphrase",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"cost = price same idea\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">cost = price</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">same idea</text></svg>",
+    "back": "The recording rarely uses the question's words: \"cost\" becomes \"price\" or \"you'll pay\".",
+    "stars": 3
+  },
+  {
+    "id": "distractor-card",
+    "kind": "event",
+    "title": "The distractor",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Tue → Thu last answer counts\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Tue → Thu</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">last answer counts</text></svg>",
+    "back": "A wrong answer said first, then corrected. Write the final, confirmed one.",
+    "stars": 3
+  },
+  {
+    "id": "word-limit",
+    "kind": "event",
+    "title": "The word limit",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"≤ 2 words no extra \"the\"\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">≤ 2 words</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">no extra \"the\"</text></svg>",
+    "back": "More words than allowed is wrong. \"the city library\" breaks a two-word limit.",
+    "stars": 3
+  },
+  {
+    "id": "spelling-counts",
+    "kind": "event",
+    "title": "Spelling counts",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"library not libary\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">library</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">not libary</text></svg>",
+    "back": "A misspelt answer scores zero. Learn accommodation, environment, government, library.",
+    "stars": 3
+  },
+  {
+    "id": "fifteen-fifty",
+    "kind": "event",
+    "title": "15 or 50?",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"15 vs 50 listen to the stress\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">15 vs 50</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">listen to the stress</text></svg>",
+    "back": "fif-TEEN stresses the end; FIF-ty stresses the start.",
+    "stars": 2
+  },
+  {
+    "id": "four-checks",
+    "kind": "mnemonic",
+    "title": "Four checks per answer",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"W S N G write smart, not guesses\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">W S N G</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">write smart, not guesses</text></svg>",
+    "back": "Words, spelling, number, grammar: Write Smart, Not Guesses.",
+    "stars": 2
+  },
+  {
+    "id": "listening-review",
+    "kind": "process",
+    "title": "Reviewing a test",
+    "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Review transcript · reason\" fill=\"none\" stroke=\"currentColor\"><rect x=\"8\" y=\"8\" width=\"224\" height=\"104\" rx=\"10\" class=\"u\"/><text x=\"120\" y=\"55\" text-anchor=\"middle\" font-size=\"22\" fill=\"#E0B400\" stroke=\"none\">Review</text><text x=\"120\" y=\"81\" text-anchor=\"middle\" font-size=\"15\" fill=\"currentColor\" stroke=\"none\">transcript · reason</text></svg>",
+    "back": "Replay with the transcript, find the words for each wrong answer, log the reason.",
+    "stars": 2
+  }
+]

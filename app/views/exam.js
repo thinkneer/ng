@@ -15,6 +15,7 @@ const LIST_PAPERS = 20;
 const ALERTS = [[60, '1 hour left'], [30, '30 minutes left'], [10, '10 minutes left · start checking'], [5, '5 minutes left']];
 const KEYS = 'ABCDEF';
 const MIN = 60000;
+const hrs = (min = 180) => (min % 60 ? `${min} minutes` : min === 60 ? '1 hour' : `${min / 60} hours`);
 
 /* ---------- data ---------- */
 const bankCache = new Map();
@@ -131,16 +132,16 @@ async function examHome({ cls, stream, sub, home, pattern }) {
   const marked = store.papersDone(sub.id).filter((p) => p.marks).slice(-5);
   if (!papers.length && !fixed.length) {
     return { title: 'Exam mode', tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
-      html: html`${largeTitle('Exam mode', { eyebrow: `${sub.name} · 3-hour paper` })}${emptyState({ icon: 'timer', title: 'Full papers are on their way', text: canBuild(pattern) ? 'Papers are built from the chapter question banks, which are still being written.' : `${sub.name} papers do not fit a fixed grid (reading passages, writing tasks, extracts), so they come as complete set papers. They will appear here as they are written.`, action: `<a class="btn btn--secondary" href="${back}">Back to ${esc(sub.name)}</a>` })}` };
+      html: html`${largeTitle('Exam mode', { eyebrow: `${sub.name} · ${hrs(pattern?.duration_minutes)} paper` })}${emptyState({ icon: 'timer', title: 'Full papers are on their way', text: canBuild(pattern) ? 'Papers are built from the chapter question banks, which are still being written.' : `${sub.name} papers do not fit a fixed grid (reading passages, writing tasks, extracts), so they come as complete set papers. They will appear here as they are written.`, action: `<a class="btn btn--secondary" href="${back}">Back to ${esc(sub.name)}</a>` })}` };
   }
   return {
     title: 'Exam mode', largeTitle: true, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
-    html: html`${largeTitle('Exam mode', { eyebrow: `${sub.name} · ${pattern?.total_marks || sub.theory_marks} marks · 3 hours` })}
+    html: html`${largeTitle('Exam mode', { eyebrow: `${sub.name} · ${pattern?.total_marks || sub.theory_marks} marks · ${hrs(pattern?.duration_minutes)}` })}
       ${justEnded ? raw(`<div class="notice mb-4">${icon('check')}<div><strong>Time’s up on ${esc(justEnded.paper)}.</strong> Hand in your answer sheet to your teacher. <a href="${routeFor(cls.id, stream.id, justEnded.subject, 'exam')}/${esc(justEnded.paper)}/review">Check answers</a></div></div>`) : ''}
       ${running ? raw(resumeCard(running)) : ''}
       ${marked.length ? raw(`<div class="stats mb-4">${marked.map((p) => `<a class="stat" href="${home}/${esc(p.id)}/review" style="text-decoration:none;color:inherit"><div class="stat__value tnum" style="color:#${sub.colour}">${p.score}<span class="t-3" style="font-size:.55em">/${p.out_of}</span></div><div class="stat__label">${esc(p.id)} · ${fmtDate(p.at.slice(0, 10), { day: 'numeric', month: 'short' })}</div></a>`).join('')}</div>`) : ''}
-      <p class="t-subhead t-2 mb-4">Sit a full paper the way ${cls.id === '10' || cls.id === '12' ? 'the board runs it' : 'a 3-hour exam runs'}: 15 minutes to read, then 3 hours on the clock. One question per screen. Write every answer on paper.</p>
-      ${next && !(running && running.subject === sub.id) ? raw(`<a class="card continue pressable mb-4" href="${home}/${next.id}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">Next: Paper ${next.id}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${countOf(next)} questions · ${next.total} marks · 3 h + 15 min reading</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
+      <p class="t-subhead t-2 mb-4">Sit a full paper the way ${cls.id === '10' || cls.id === '12' ? 'the board runs it' : 'a timed exam runs'}: ${pattern?.reading_time_minutes ?? 15} minutes to read, then ${hrs(pattern?.duration_minutes)} on the clock. One question per screen. Write every answer on paper.</p>
+      ${next && !(running && running.subject === sub.id) ? raw(`<a class="card continue pressable mb-4" href="${home}/${next.id}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">Next: Paper ${next.id}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${countOf(next)} questions · ${next.total} marks · ${hrs(pattern?.duration_minutes)} + ${pattern?.reading_time_minutes ?? 15} min reading</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${fixed.length ? raw(`<div class="list__header"><span>Set papers</span><span class="count">${fixed.length}</span></div><div class="list">${fixed.map((p) => row(p.id, p.title, 'Complete paper')).join('')}</div>`) : ''}
       ${papers.length ? raw(`<div class="list__header"><span>Built papers</span><span class="count">${done.size ? `${[...done.keys()].filter((k) => paperNumber(k)).length} sat` : ''}</span></div><div class="list">${papers.map((p) => row(p.id, `Paper ${p.id}`, `${countOf(p)} questions · ${p.total} marks`)).join('')}</div>
         <button class="btn btn--plain btn--block mt-6" type="button" data-paste>${raw(icon('download'))} Add marks from your teacher</button>
@@ -182,7 +183,7 @@ function intro({ cls, stream, sub, home, pattern, paper, base, ready = Promise.r
   }).join('');
   return {
     title: `Paper ${paper.id}`, tab: 'subjects', back: home, backLabel: 'Papers', unitColour: sub.colour,
-    html: html`${largeTitle(paper.title || `Paper ${paper.id}`, { eyebrow: `${sub.name} · ${paper.total} marks · 3 hours` })}
+    html: html`${largeTitle(paper.title || `Paper ${paper.id}`, { eyebrow: `${sub.name} · ${paper.total} marks · ${hrs(pattern?.duration_minutes)}` })}
       ${sat ? raw(`<div class="notice mb-4">${icon('check')}<div>You sat this paper on ${fmtDate(sat.at.slice(0, 10))}. <a href="${base}/review">Check answers</a></div></div>`) : ''}
       <div class="card ex-rules">
         <div class="t-headline">Before you start</div>
