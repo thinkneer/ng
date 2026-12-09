@@ -19,6 +19,7 @@
     "stanzas": { "type": "boolean", "description": "A poem set as wrapped stanzas: a slightly wider gap starts a new stanza" },
     "columns": { "type": "boolean", "description": "The text is set in two columns: read the left column, then the right (without it, lines are read top to bottom)" },
     "play": { "type": "boolean", "description": "A play: speaker names and ACT / SCENE lines outside the text column are kept (speech set with the speaker in bold) and anchors are tested on them" },
+    "speakers": { "type": "array", "items": { "type": "string" }, "description": "A play's speaker names as printed (optional; without it a label counts as a speaker when it appears at least twice)" },
     "verse": { "type": "boolean", "description": "A poem with one printed line per verse line" },
     "sections": { "type": "array", "items": { "type": "object", "required": ["at", "notes"], "additionalProperties": false, "properties": { "at": { "type": "string", "description": "First words of the section in the book (may be inside a paragraph)" }, "notes": { "type": "string", "description": "Start of the notes.md ## heading this section goes with" } } } },
     "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the recipe was checked against the PDF" }

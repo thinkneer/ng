@@ -196,6 +196,16 @@ export function reflow(pages, recipe = null) {
     for (const s of pg.segs) if (s.x1 < L - 4 || s.x0 > R + 4) s.side = true;
   }
 
+  // a play's speakers: names given by the recipe, or labels that come back (a margin glossary word ending ':' shows up once)
+  let isWho = () => false;
+  if (recipe?.play) {
+    const [p0, p1] = recipe.pages || [1, N], n = new Map();
+    const nameOf = (t) => { const m = WHO.test(t) ? [0, t] : t.match(WHO_INLINE); return m ? speaker(m[1]).toLowerCase() : null; };
+    for (const pg of pages) if (pg.n >= p0 && pg.n <= p1) for (const s of pg.segs) { const k = nameOf(s.t); if (k) n.set(k, (n.get(k) || 0) + 1); }
+    const given = recipe.speakers?.map((x) => speaker(x).toLowerCase());
+    isWho = (name) => { const k = speaker(name).toLowerCase(); return given ? given.includes(k) : (n.get(k) || 0) >= 2; };
+  }
+
   // 3 · reading order on two-column pages: things above the columns, the left column, the right column, the rest
   //     (a recipe page that mixes the story with an exercise table is not two columns: only "columns": true asks for it,
   //     otherwise the lines stay in top-to-bottom order, margin lines in their place)
@@ -231,7 +241,7 @@ export function reflow(pages, recipe = null) {
         const k = list.findIndex((x, i) => i >= nextSkip && at(s, x.from));
         if (k >= 0) { skipping = list[k]; nextSkip = k + 1; return false; }
         if ((recipe.drop || []).some((d) => at(s, d))) return false;
-        if (s.side) { if (play && (WHO.test(s.t) || ACT.test(s.t))) s.side = false; else return false; } // a play keeps its speakers and acts
+        if (s.side) { if (play && ((WHO.test(s.t) && isWho(s.t)) || ACT.test(s.t))) s.side = false; else return false; } // a play keeps its speakers and acts
         return true;
       });
     }
@@ -251,7 +261,7 @@ export function reflow(pages, recipe = null) {
     const t = s.t, r = s.size / body;
     if (/^[IVX]{1,5}$/.test(t)) return 'h2'; // part numbers of a story: I, II, III
     if (play && ACT.test(t)) return 'h2';
-    if (play && WHO.test(t)) return 'who';
+    if (play && WHO.test(t) && isWho(t)) return 'who';
     if (FIG.test(t)) return 'fig';
     if (LABEL.test(t)) return 'label';
     if (r >= 1.45 && t.length < 140) return 'h1';
@@ -280,8 +290,8 @@ export function reflow(pages, recipe = null) {
       const k = kindOf(s, pg.body);
       const body = pg.body;
       let join = false;
-      const inline = play && k === 'p' && s.t.match(WHO_INLINE); // a label printed on the same line as its speech
-      if (inline) { push(); who = speaker(inline[1]); s = { ...s, t: inline[2] }; }
+      const inline = play && k === 'p' && s.t.match(WHO_INLINE), inl = inline && isWho(inline[1]) ? inline : null; // a label printed on the same line as its speech
+      if (inl) { push(); who = speaker(inl[1]); s = { ...s, t: inl[2] }; }
       else if (k === 'who') { push(); who = speaker(s.t); prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
       if (k === 'v') {
         // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
