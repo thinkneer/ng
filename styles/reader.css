@@ -252,3 +252,7 @@
 .bk-prog span { display: block; height: 100%; width: 0; background: var(--accent); transition: width 120ms linear; }
 .bk-empty .empty p { max-width: 30rem; margin-inline: auto; }
 @media print { .bk-pg, .bk-see, .bk-fig__s, .rd__switch { display: none !important; } }
+.rd .bk h2.bk-sec, .bk h2.bk-sec { font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--unit, var(--accent)); margin: var(--s-6) 0 var(--s-2); padding: 0; border: 0; }
+.bk h2.bk-sec::before { display: none; }
+.bk .bk-part { text-align: center; font-weight: 700; letter-spacing: 0.1em; margin: var(--s-8) 0 var(--s-4); text-indent: 0; }
+.bk .bk-stanza { text-align: left; hyphens: manual; -webkit-hyphens: manual; margin-bottom: 1.1em; }

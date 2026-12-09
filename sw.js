@@ -4,7 +4,7 @@
      the lists in FRESH (data/index.json …) are network-first with a 3 s limit, so new chapters show at once.
    - Vendored libraries (vendor/**: KaTeX, marked, DOMPurify, fonts): cache-first, version-pinned.
    Updates: the new worker waits; the page shows "New version available" and posts SKIP_WAITING. */
-const CACHE_VERSION = 'dev52';
+const CACHE_VERSION = 'dev53';
 const SHELL = `ng-shell-${CACHE_VERSION}`;
 const CONTENT = 'ng-content-v2'; // v2 (Dec 2026): drops the old content cache once
 // Lists that say what exists (chapters, Library, Dictionary): always try the network first so a new chapter shows at once.

@@ -320,6 +320,20 @@ if (classes) {
                       outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, minutes: Math.max(1, Math.round(words / 230)) };
                     }
                   } else if (fullMeta) err(chJsonPath, 'full_text is set but the chapter has no fulltext.md');
+                  // Book recipe (CLAUDE.md §9 My books): where this chapter sits in the student's own NCERT PDF
+                  const bkPath = join(chDir, 'book.json');
+                  if (existsSync(bkPath)) {
+                    const r = readJSON(bkPath);
+                    if (r && validate('book', bkPath, r)) {
+                      const anchors = [r.start_after, r.start_at, r.end_after, r.end_before, ...(r.drop || []), ...(r.skip || []).flatMap((x) => [x.from, x.to]), ...(r.sections || []).map((x) => x.at)].filter(Boolean);
+                      for (const a of anchors) if (a.trim().split(/\s+/).length > 6) err(bkPath, `anchor "${a}" is longer than 6 words (anchors point at the book; they never copy it)`);
+                      if (r.pages[1] < r.pages[0]) err(bkPath, 'pages: the last page comes before the first');
+                      const heads = existsSync(join(chDir, 'notes.md')) ? [...readFileSync(join(chDir, 'notes.md'), 'utf8').matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].replace(/\*\*/g, '').trim().toLowerCase()) : [];
+                      for (const sec of r.sections || []) if (!heads.some((h) => h.startsWith(sec.notes.toLowerCase()))) err(bkPath, `section "${sec.notes}" matches no ## heading in notes.md`);
+                      const { $schema, book, checked, ...app } = r;
+                      outCh.book = app;
+                    }
+                  }
                   const cPath = join(chDir, 'cards.json');
                   if (existsSync(cPath)) {
                     const cards = readJSON(cPath);
