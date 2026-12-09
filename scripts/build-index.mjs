@@ -317,7 +317,7 @@ if (classes) {
                     else {
                       const words = checkFullText(ftPath, chDir, fullMeta);
                       outCh.items.fulltext = true;
-                      outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, minutes: Math.max(1, Math.round(words / 230)) };
+                      outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, ...Object.fromEntries(['form', 'about', 'plate', 'ornaments', 'images'].filter((k) => fullMeta[k] != null).map((k) => [k, fullMeta[k]])), minutes: Math.max(1, Math.round(words / 230)) };
                     }
                   } else if (fullMeta) err(chJsonPath, 'full_text is set but the chapter has no fulltext.md');
                   // Book recipe (CLAUDE.md §9 My books): where this chapter sits in the student's own NCERT PDF
@@ -456,7 +456,10 @@ function checkFullText(path, chDir, meta) {
     if (!listed.has(file)) err(path, `picture ${file} is not listed with its credit in chapter.json → full_text.images`);
     listed.delete(file);
   }
+  if (meta.plate) { if (!listed.has(meta.plate)) err(path, `full_text.plate ${meta.plate} must be one of full_text.images`); else if (!existsSync(join(chDir, meta.plate))) err(path, `plate ${meta.plate} not found`); listed.delete(meta.plate); }
   for (const f of listed.keys()) warn(path, `full_text.images lists ${f} but fulltext.md does not show it`);
+  if (!(meta.images || []).length) warn(path, 'full text without pictures: add an opening plate and 1–3 public-domain paintings (CLAUDE.md §4f)');
+  if (!meta.about) warn(path, 'full text without "about" (About this poem, in our own words)');
   return (src.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length;
 }
 

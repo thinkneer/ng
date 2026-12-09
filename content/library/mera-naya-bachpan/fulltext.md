@@ -35,6 +35,12 @@
 धुली हुई मुसकान देखकर\
 सबके चेहरे चमक उठे॥
 
+</div>
+
+<figure class="art art--side"><img src="art/yasoda-and-krishna.jpg" alt="यशोदा की गोद में नन्हे कृष्ण, आभूषण पहने, पीछे पेड़ और साँझ का आकाश" width="800" height="970"><figcaption>Yashoda and Krishna, Raja Ravi Varma, before 1906. Public domain, via Wikimedia Commons.</figcaption></figure>
+
+<div class="verse">
+
 वह सुख का साम्राज्य छोड़कर\
 मैं मतवाली बड़ी हुई।\
 लुटी हुई, कुछ ठगी हुई-सी\
