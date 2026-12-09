@@ -153,7 +153,7 @@ const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4}
 // plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
 const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
 const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))?:$/;
-const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Za-z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
 /** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
 /** a stage direction printed with the name ("Iqbal (a little loudly):") goes before the speech */
 const direction = (t) => (String(t).match(/\(([^()]{1,40})\)\s*:?$/) || [])[1] || '';
@@ -308,7 +308,7 @@ export function reflow(pages, recipe = null) {
         else { push(); cur = { k, t: s.t, p: pg.n, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0 }; prev = s; pageStart = false; continue; }
       } else if (cur && cur.k === k && (k === 'p' || k === 'small')) {
         const gap = s.y - prev.y;
-        if (pageStart || gap < 0) join = !ends(cur.t); // a new page or column: carry on a sentence that did not finish
+        if (pageStart || gap < 0) join = !ends(cur.t) || (play && !!cur.who); // a new page or column: carry on a sentence that did not finish (a play: the speech, until the next speaker)
         else {
           // a short line ends a paragraph, unless this line is as narrow (text set beside a picture)
           const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : Math.min(right, s.x1) - 3 * body) && ends(prev.t);
