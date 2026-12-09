@@ -1,0 +1,134 @@
+[
+  {
+    "id": "peltier-couple",
+    "kind": "figure",
+    "title": "Peltier couple",
+    "svg": "ref: notes#ch06-peltier",
+    "back": "n and p legs in series; current pumps heat from the cold strap to the hot plate. Reverse the current and the sides swap.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "vortex-tube",
+    "kind": "figure",
+    "title": "Vortex tube",
+    "svg": "ref: notes#ch06-vortex",
+    "back": "Tangential nozzle → outer swirl heats and leaves past the cone valve; reversed core cools and leaves through the diaphragm.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "steam-jet",
+    "kind": "figure",
+    "title": "Steam-jet refrigeration",
+    "svg": "ref: notes#ch06-steam-jet",
+    "back": "Steam ejector holds the flash chamber at about 1 kPa; a little water boils off and chills the rest; condenser returns condensate.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "inversion-curve",
+    "kind": "figure",
+    "title": "Inversion curve",
+    "svg": "ref: notes#ch06-inversion",
+    "back": "Joins the peaks of constant-enthalpy lines. Inside: throttling cools ($\\mu_{JT} > 0$). Outside: it warms.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "desert-cooler",
+    "kind": "process",
+    "title": "How a desert cooler cools",
+    "svg": "ref: notes#ch06-desert-cooler",
+    "back": "Hot dry air → wet pads → water evaporates, taking latent heat from the air → cool humid air, near the wet bulb.",
+    "stars": 2,
+    "tags": [
+      "process"
+    ]
+  },
+  {
+    "id": "ice-capacity",
+    "kind": "formula",
+    "title": "Ice refrigeration",
+    "tex": "\\dot Q=\\dot m_\\text{ice}\\,h_{sf}",
+    "legend": [
+      "h_sf = 334 kJ/kg",
+      "1 TR = about 910 kg/day"
+    ],
+    "back": "Cannot go below 0 °C, cannot be controlled, must be replaced.",
+    "stars": 2
+  },
+  {
+    "id": "cooler-effectiveness",
+    "kind": "formula",
+    "title": "Evaporative cooler",
+    "tex": "\\varepsilon=\\dfrac{T_1-T_2}{T_1-T_{wb}}",
+    "legend": [
+      "T_wb = wet bulb",
+      "ε = about 0.7–0.9"
+    ],
+    "back": "Big dry-bulb minus wet-bulb gap, big cooling: dry climates only.",
+    "stars": 2
+  },
+  {
+    "id": "peltier-cooling",
+    "kind": "formula",
+    "title": "Thermoelectric cooling",
+    "tex": "\\begin{aligned}Q_c&=\\alpha IT_c-\\tfrac12I^2R\\\\&\\quad-K\\Delta T\\end{aligned}",
+    "legend": [
+      "α = Seebeck coeff., V/K",
+      "K = conductance, W/K"
+    ],
+    "back": "$P = \\alpha I\\Delta T + I^2R$; best current $\\alpha T_c/R$; low COP.",
+    "stars": 3
+  },
+  {
+    "id": "vortex-balance",
+    "kind": "formula",
+    "title": "Vortex tube balance",
+    "tex": "T_\\text{in}=yT_c+(1-y)T_h",
+    "legend": [
+      "y = cold fraction"
+    ],
+    "back": "Cooling $= y\\dot mc_p(T_\\text{in} - T_c)$. The valve sets y.",
+    "stars": 2
+  },
+  {
+    "id": "isentropic-expansion",
+    "kind": "formula",
+    "title": "Expander outlet",
+    "tex": "T_2=T_1\\left(\\dfrac{p_2}{p_1}\\right)^{\\frac{\\gamma-1}{\\gamma}}",
+    "legend": [
+      "γ = 1.4 for air"
+    ],
+    "back": "Work out cools even an ideal gas. A throttle only gives $\\mu_{JT}\\Delta p$.",
+    "stars": 2
+  },
+  {
+    "id": "seebeck-peltier",
+    "kind": "mnemonic",
+    "title": "Seebeck Sees, Peltier Pushes",
+    "svg": "ref: notes#ch06-peltier",
+    "back": "Seebeck: ΔT between junctions gives volts. Peltier: current through junctions gives hot and cold.",
+    "stars": 2
+  },
+  {
+    "id": "throttle-vs-turbine",
+    "kind": "mnemonic",
+    "title": "Throttle trickles, turbine tumbles",
+    "svg": "ref: notes#ch06-inversion",
+    "back": "Throttle: small drop, real gas inside the inversion curve only. Turbine: big drop, any gas.",
+    "stars": 2
+  }
+]

@@ -3887,6 +3887,46 @@
    "card": true
   }
  ],
+ "hvac-mastery/ch-06": [
+  {
+   "id": "ch06-throttle-vs-turbine",
+   "title": "Throttle or turbine?",
+   "trick": "\"**Throttle trickles, turbine tumbles**\"",
+   "meaning": [
+    "Throttling (no work): a small drop, $\\mu_{JT}\\Delta p$, and only for a real gas inside the inversion curve.",
+    "Expansion through a turbine (work out): a big drop, $T_1(p_2/p_1)^{(\\gamma-1)/\\gamma}$, even for an ideal gas."
+   ],
+   "prompt": "Which gives the bigger temperature drop, throttling or expansion through a turbine?"
+  },
+  {
+   "id": "ch06-seebeck-peltier",
+   "title": "Seebeck or Peltier?",
+   "trick": "\"**Seebeck Sees heat, gives volts; Peltier Pushes current, gives cold**\"",
+   "meaning": [
+    "Seebeck: a temperature difference between junctions makes an emf (thermocouple).",
+    "Peltier: a current through the junctions makes one cold and one hot (thermoelectric cooler)."
+   ],
+   "prompt": "Which effect makes a thermoelectric cooler work?"
+  },
+  {
+   "id": "seebeck-peltier",
+   "title": "Seebeck Sees, Peltier Pushes",
+   "trick": "Seebeck Sees, Peltier Pushes",
+   "meaning": [
+    "Seebeck: ΔT between junctions gives volts. Peltier: current through junctions gives hot and cold."
+   ],
+   "card": true
+  },
+  {
+   "id": "throttle-vs-turbine",
+   "title": "Throttle trickles, turbine tumbles",
+   "trick": "Throttle trickles, turbine tumbles",
+   "meaning": [
+    "Throttle: small drop, real gas inside the inversion curve only. Turbine: big drop, any gas."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",
