@@ -35,7 +35,7 @@ export async function home() {
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
 
   return {
-    title: 'Home', largeTitle: true, tab: 'home', wide: true, actions: ' ',
+    title: 'Home', largeTitle: true, tab: 'home', wide: true, actions: `<button class="icon-btn" type="button" data-share="app" aria-label="Share ng with friends" title="Share ng with friends">${icon('share')}</button>`,
     html: html`${largeTitle('Home', { eyebrow: 'Everything to read, for every class' })}
       <button class="home-search pressable" type="button" data-search data-search-all>${raw(icon('search'))}<span>Search chapters, books and words</span><span class="kbd hide-phone">/</span></button>
 
@@ -62,6 +62,9 @@ export async function home() {
         ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes, for all classes', leading: icon('book'), leadingStyle: soft })}
         ${listItem({ href: tool ? `#/mind/${tool.id}` : '#/mind', title: 'How to study', sub: tool ? `Today: ${tool.title} · ${tools.length} ideas, each with a task on paper` : 'Ideas that change how you study, each with a task on paper', leading: icon('mind'), leadingStyle: soft })}
         ${listItem({ href: '#/books', title: 'My books', sub: 'Read your own NCERT chapter PDF beside our notes', leading: icon('layers'), leadingStyle: soft })}
+      </div>
+      <div class="list mt-4">
+        ${listItem({ title: 'Share ng with friends', sub: 'Free for every student · send the link on WhatsApp or any app', leading: icon('share'), leadingStyle: 'background:#25A35A;color:#fff', attrs: 'data-share="app"', chevron: false })}
       </div>
       <p class="t-footnote t-3 mt-6">Opening another class here only lets you look around. Your class changes only when you tap “Make this my class” on its page.</p>`,
   };
