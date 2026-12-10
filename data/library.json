@@ -1,6 +1,6 @@
 {
  "$schema": "../schemas/library.schema.json",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
@@ -1208,7 +1208,7 @@
     "en-beyond"
    ],
    "by": "john-keats",
-   "note": "A bird's song and the wish to escape a world of pain.",
+   "note": "A bird's song in the dark, and a poet who longs to fade away with it from a world of pain. Written in May 1819.",
    "read_on": [
     {
      "site": "Standard Ebooks",
@@ -1230,10 +1230,408 @@
      "note": "The bird dies, but its song has been heard for ages: art outlives the artist."
     },
     {
-     "text": "Fled is that music:—Do I wake or sleep?",
-     "note": "The last line: was it a vision or a dream?"
+     "text": "The weariness, the fever, and the fret\nHere, where men sit and hear each other groan;",
+     "where": "Stanza 3",
+     "note": "The world he wants to escape: illness, old age and grief, which the bird has never known."
+    },
+    {
+     "text": "Fled is that music:—do I wake or sleep?",
+     "note": "The last line: was it a vision or a dream?",
+     "where": "Stanza 8"
     }
-   ]
+   ],
+   "text": true,
+   "full_text": {
+    "title": "Ode to a Nightingale",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "1819 (Annals of the Fine Arts); then in Lamia, Isabella, The Eve of St. Agnes, and Other Poems, 1820",
+    "relation": "The whole ode, all eight stanzas.",
+    "source": "Standard Ebooks edition of John Keats's *Poetry* (from the Project Gutenberg transcriptions of the 1884 and later editions)",
+    "source_url": "https://standardebooks.org/ebooks/john-keats/poetry",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1819, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/keats-listening-nightingale.jpg",
+    "images": [
+     {
+      "file": "art/keats-listening-nightingale.jpg",
+      "title": "Keats Listening to a Nightingale on Hampstead Heath",
+      "creator": "Joseph Severn",
+      "date": "1845",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Severn_(1793-1879)_-_Keats_Listening_to_a_Nightingale_on_Hampstead_Heath_-_KH0043_-_Guildhall_Art_Gallery.jpg",
+      "width": 800,
+      "height": 959
+     }
+    ],
+    "about": [
+     "In the spring of 1819 a nightingale built its nest near the house in Hampstead, London, where Keats was living. His friend Charles Brown remembered him sitting under a plum tree in the garden one morning for two or three hours and coming back with scraps of paper: this ode. Keats was 23, had just nursed his younger brother Tom through tuberculosis until he died, and was not well himself.",
+     "The poem moves like a journey. The song makes him long to escape, first through wine, then on the \"wings of Poesy\"; in the dark he even feels that death would be easy. Then one word, \"forlorn\", calls him back to himself, the music fades, and he is left asking whether it was a vision or a dream.",
+     "What to notice: the bird stands for art and beauty that outlive any one person (\"Thou wast not born for death, immortal Bird!\"), while the poet is mortal. The painting is by Joseph Severn, the friend who stayed with Keats in Rome until he died."
+    ]
+   }
+  },
+  {
+   "id": "ode-on-a-grecian-urn",
+   "title": "Ode on a Grecian Urn",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1820,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "A poet talks to an ancient Greek vase whose painted lovers and music are frozen for ever: art stays, life passes.",
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/john-keats/poetry/text/poetry#ode-on-a-grecian-urn",
+     "what": "in Keats's collected poems"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Thou still unravish’d bride of quietness,\nThou foster-child of Silence and slow Time,",
+     "where": "Stanza 1",
+     "note": "The opening: the urn is still and silent, yet it has lasted through centuries."
+    },
+    {
+     "text": "Heard melodies are sweet, but those unheard\nAre sweeter;",
+     "where": "Stanza 2",
+     "note": "Music we only imagine is sweeter than music we hear, because the mind makes it perfect."
+    },
+    {
+     "text": "Bold Lover, never, never canst thou kiss,\nThough winning near the goal—yet, do not grieve;",
+     "where": "Stanza 2",
+     "note": "The painted lover will never reach his love, but she will never grow old either."
+    },
+    {
+     "text": "“Beauty is truth, truth beauty,”—that is all\nYe know on earth, and all ye need to know.",
+     "where": "Stanza 5",
+     "note": "The most quoted and most argued-over ending in English poetry: the urn's own message to us."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "Ode on a Grecian Urn",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "January 1820 (Annals of the Fine Arts); then in Lamia, Isabella, The Eve of St. Agnes, and Other Poems, 1820",
+    "relation": "The whole ode, all five stanzas.",
+    "source": "Standard Ebooks edition of John Keats's *Poetry* (from the Project Gutenberg transcriptions of the 1884 and later editions)",
+    "source_url": "https://standardebooks.org/ebooks/john-keats/poetry",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1820, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/keats-sosibios-vase.jpg",
+    "images": [
+     {
+      "file": "art/keats-sosibios-vase.jpg",
+      "title": "Drawing of the Sosibios Vase, traced from an engraving",
+      "creator": "John Keats",
+      "date": "about 1819",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keats_urn.jpg",
+      "width": 700,
+      "height": 1045
+     }
+    ],
+    "about": [
+     "Keats wrote this ode in May 1819, the same spring as the Nightingale ode. No single real urn is the one in the poem: he had seen Greek vases and the Elgin Marbles in the British Museum in London, and he traced the drawing shown here himself, from an engraving of a marble vase now in the Louvre.",
+     "The poet asks the urn questions it can never answer. Who are these figures? What is the music? He envies the painted lovers and trees, which will never grow old, then sees the other side: the little town emptied for the sacrifice will be silent for ever. The urn is a \"Cold Pastoral\", perfect but lifeless.",
+     "What to notice: the questions in the first stanza, the word \"happy\" repeated in the third, and the famous last two lines. Readers still argue over who speaks them, the urn or the poet; try to say in one sentence what they mean to you."
+    ]
+   }
+  },
+  {
+   "id": "to-autumn",
+   "title": "To Autumn",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1820,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "Three stanzas on the season of ripe fruit, harvest and the year's last music. Often called the most perfect short poem in English.",
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/john-keats/poetry/text/poetry#to-autumn",
+     "what": "in Keats's collected poems"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;",
+     "where": "Stanza 1",
+     "note": "The opening: autumn as a friend of the sun, working with it to ripen everything."
+    },
+    {
+     "text": "Thou watchest the last oozings, hours by hours.",
+     "where": "Stanza 2",
+     "note": "Autumn as a patient person by the cider-press: notice how slow the line is to read."
+    },
+    {
+     "text": "Where are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,—",
+     "where": "Stanza 3",
+     "note": "Do not mourn spring: the end of the year has its own beauty and sound."
+    },
+    {
+     "text": "And gathering swallows twitter in the skies.",
+     "where": "Stanza 3",
+     "note": "The last line: birds getting ready to leave, a quiet hint that winter is coming."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "To Autumn",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "1820, in Lamia, Isabella, The Eve of St. Agnes, and Other Poems",
+    "relation": "The whole poem, all three stanzas.",
+    "source": "Standard Ebooks edition of John Keats's *Poetry* (from the Project Gutenberg transcriptions of the 1884 and later editions)",
+    "source_url": "https://standardebooks.org/ebooks/john-keats/poetry",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1820, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/constable-wheat-field.jpg",
+    "images": [
+     {
+      "file": "art/constable-wheat-field.jpg",
+      "title": "The Wheat Field",
+      "creator": "John Constable",
+      "date": "1816",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Constable_-_The_Wheat_Field,_1816,_2007.8.27.jpg",
+      "width": 1000,
+      "height": 702
+     }
+    ],
+    "about": [
+     "Keats wrote this ode on 19 September 1819 after a Sunday walk near Winchester. In a letter he said the stubble fields looked warm, the way some pictures look warm, and that this struck him so much that he composed upon it. It was the last of his great odes.",
+     "Each stanza has a different part of autumn. The first is ripeness, all fruit swelling and bees fooled into thinking summer will never end. The second shows autumn as a person at harvest: asleep in a half-reaped field, gleaning, watching the cider-press. The third is evening, with the sounds of the season: gnats, lambs, crickets, a robin, swallows.",
+     "What to notice: the morning-to-evening movement across the three stanzas, and how much you can see, taste and hear. Constable's painting shows English harvesters at work only three years before the poem."
+    ]
+   }
+  },
+  {
+   "id": "la-belle-dame-sans-merci",
+   "title": "La Belle Dame sans Merci",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1820,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "A ballad of a knight left pale and alone on a cold hillside after loving a mysterious fairy lady. The title means \"the beautiful lady without pity\".",
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/john-keats/poetry/text/poetry#la-belle-dame-sans-merci",
+     "what": "in Keats's collected poems"
+    },
+    {
+     "site": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Poetical_Works_of_John_Keats/La_Belle_Dame_sans_Merci",
+     "what": "the 1884 edition"
+    }
+   ],
+   "lines": [
+    {
+     "text": "O what can ail thee, knight-at-arms,\nAlone and palely loitering?",
+     "where": "Stanza 1",
+     "note": "The opening question: someone finds a sick, wandering knight and asks what is wrong."
+    },
+    {
+     "text": "The sedge has wither'd from the lake,\nAnd no birds sing.",
+     "where": "Stanza 1",
+     "note": "The dead landscape mirrors the knight's empty heart; the short last line falls like a sigh."
+    },
+    {
+     "text": "I met a lady in the meads,\nFull beautiful—a faery's child,",
+     "where": "Stanza 4",
+     "note": "The knight begins his story: the meeting that changed everything."
+    },
+    {
+     "text": "They cried—\"La Belle Dame sans Merci\nHath thee in thrall!\"",
+     "where": "Stanza 10",
+     "note": "In his dream, pale kings and warriors warn him that he too is under her spell."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "La Belle Dame sans Merci",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "written April 1819; first printed in The Indicator, May 1820; this version in Life, Letters, and Literary Remains of John Keats, 1848",
+    "relation": "The whole ballad, all twelve stanzas, in the version from Keats's letter that most readers know (\"knight-at-arms\"). The 1820 printing begins \"Ah, what can ail thee, wretched wight\".",
+    "source": "The Poetical Works of John Keats (Boston: DeWolfe, Fiske & Co., 1884), Wikisource transcription; one slip in the transcription (a doubled \"is\" in the last stanza) corrected",
+    "source_url": "https://en.wikisource.org/wiki/The_Poetical_Works_of_John_Keats/La_Belle_Dame_sans_Merci",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1820, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/dicksee-belle-dame.jpg",
+    "images": [
+     {
+      "file": "art/dicksee-belle-dame.jpg",
+      "title": "La Belle Dame sans Merci",
+      "creator": "Frank Dicksee",
+      "date": "1902",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frank_Dicksee_-_La_Belle_Dame_sans_Merci_-_Bristol_Museums,_Galleries_and_Archives.jpg",
+      "width": 1000,
+      "height": 730
+     }
+    ],
+    "about": [
+     "Keats copied this ballad into a long letter to his brother George in April 1819. He took the title from an old French poem by Alain Chartier, and the form from the folk ballads of the Middle Ages: short four-line stanzas, plain words, a story told in question and answer.",
+     "In the first three stanzas someone asks a knight why he is wandering, pale and ill, by a lake where nothing grows. In the rest the knight answers: he met a lady of the fairies, rode with her, was fed and loved by her, and fell asleep in her cave, where he dreamt of pale kings and warriors who had also been her captives. He woke alone on the cold hill.",
+     "What to notice: the last stanza repeats the first, so the poem ends where it began, the knight trapped in a circle. The short fourth line of each stanza is the poem's heartbeat. Frank Dicksee's painting shows the moment in the fifth stanza."
+    ]
+   }
+  },
+  {
+   "id": "bright-star",
+   "title": "Bright Star",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1838,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "A sonnet wishing to be as steadfast as a star, but close to the one he loves rather than alone in the sky. Written in 1819 for Fanny Brawne.",
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/john-keats/poetry/text/poetry#the-last-sonnet",
+     "what": "in Keats's collected poems"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Bright star, would I were steadfast as thou art!",
+     "where": "Line 1",
+     "note": "The famous opening wish: to be constant and unchanging like a star."
+    },
+    {
+     "text": "Not in lone splendour hung aloft the night,",
+     "where": "Line 2",
+     "note": "But not lonely and far away, as the star is: he wants constancy with closeness."
+    },
+    {
+     "text": "And so live ever—or else swoon to death.",
+     "where": "Line 14",
+     "note": "The last line: live for ever in this moment, or let it end in death."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "Bright Star",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "written 1819; first printed in 1838; titled “The Last Sonnet” in this edition",
+    "relation": "The whole sonnet, fourteen lines.",
+    "source": "Standard Ebooks edition of John Keats's *Poetry* (from the Project Gutenberg transcriptions of the 1884 and later editions)",
+    "source_url": "https://standardebooks.org/ebooks/john-keats/poetry",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1838, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/friedrich-moonrise-sea.jpg",
+    "images": [
+     {
+      "file": "art/friedrich-moonrise-sea.jpg",
+      "title": "Moonrise over the Sea",
+      "creator": "Caspar David Friedrich",
+      "date": "1822",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Mondaufgang_am_Meer_-_Google_Art_Project.jpg",
+      "width": 1000,
+      "height": 765
+     }
+    ],
+    "about": [
+     "Keats wrote this sonnet in 1819, the year he fell in love with Fanny Brawne, his neighbour in Hampstead. For a long time people believed it was his last poem, because he copied it into a book of Shakespeare's poems on his voyage to Italy in 1820; that is why older editions call it \"The Last Sonnet\".",
+     "The first eight lines describe a star watching the world without sleeping: the tides washing the shores, fresh snow on mountains and moors. Then comes the turn with \"No\": he wants the star's steadfastness, but not its loneliness. He would rather stay near the one he loves for ever.",
+     "What to notice: the whole sonnet is a single sentence, a wish that keeps going, and the turn in line 9. Friedrich's painting, from the same years, has the same mood of quiet watching under an evening sky."
+    ]
+   }
+  },
+  {
+   "id": "on-first-looking-into-chapmans-homer",
+   "title": "On First Looking into Chapman's Homer",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1816,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "john-keats",
+   "note": "A sonnet about the thrill of discovering a great book, written at 20 after a night reading Homer in George Chapman's translation.",
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/john-keats/poetry/text/poetry#on-first-looking-into-chapmans-homer",
+     "what": "in Keats's collected poems"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Much have I travell’d in the realms of gold,",
+     "where": "Line 1",
+     "note": "Reading as travel: he has explored many great books already."
+    },
+    {
+     "text": "Then felt I like some watcher of the skies\nWhen a new planet swims into his ken;",
+     "where": "Lines 9–10",
+     "note": "Finding a great book feels like an astronomer spotting a new planet."
+    },
+    {
+     "text": "Silent, upon a peak in Darien.",
+     "where": "Line 14",
+     "note": "The last line: speechless wonder, like explorers seeing the Pacific Ocean for the first time."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "On First Looking into Chapman's Homer",
+    "author": "John Keats",
+    "author_died": 1821,
+    "published": "December 1816 (The Examiner); then in Poems, 1817",
+    "relation": "The whole sonnet, fourteen lines.",
+    "source": "Standard Ebooks edition of John Keats's *Poetry* (from the Project Gutenberg transcriptions of the 1884 and later editions)",
+    "source_url": "https://standardebooks.org/ebooks/john-keats/poetry",
+    "licence": "public-domain",
+    "reason": "Keats died in 1821, so the poem is free in India (60 years after death); it was first published in 1816, so it is free in the US (before 1931).",
+    "form": "poem",
+    "ornaments": true,
+    "plate": "art/chapman-homer-1616.jpg",
+    "images": [
+     {
+      "file": "art/chapman-homer-1616.jpg",
+      "title": "George Chapman, from the title page of his Whole Works of Homer",
+      "creator": "William Hole (engraver)",
+      "date": "1616",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:George_Chapman.jpg",
+      "width": 700,
+      "height": 775
+     }
+    ],
+    "about": [
+     "In October 1816 Keats's friend Charles Cowden Clarke showed him an old copy of Homer's epics in the English of George Chapman, an Elizabethan poet. They read aloud until dawn. Keats walked home and had the sonnet on Clarke's breakfast table by ten that morning.",
+     "The first eight lines say that he had read many great poets, but never breathed Homer's air until he heard Chapman \"speak out loud and bold\". The last six give two pictures of discovery: an astronomer seeing a new planet (Uranus had been found in 1781) and explorers looking at the Pacific for the first time.",
+     "What to notice: Keats wrote \"Cortez\", but it was Balboa who first saw the Pacific from Darien in Panama, a slip the poem is famous for. The picture is Chapman himself, from his 1616 Homer."
+    ]
+   }
   },
   {
    "id": "gitanjali",
