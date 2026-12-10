@@ -45,6 +45,9 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **poem-07 Words (Charles Swain, 1801–1874):** all six files. 12 sections (six stanzas, stanzas 1–2 words fly away, 3–4 a little truly said, 5–6 feast and gaudy plants, pictures for words, form/rhyme/rhythm, devices, tone/theme/message, language corner, essay on a quotation, words without words, before you write); six-step argument steps, five-pictures `ng-figure` with 5 pins, devices fill, 9 fills, 5 explains, 3 mnemonics (Birds Pass While Homes Pray, A Final Disappointment, I Build Bridges Cross Calm rivers). 9 cards. 25 questions (10 mcq, 4 vsa2, 3 case, 5 sa3, 3 la5; an essay as the creative la5); the poem is public domain, so case extracts print the stanza. Dictionary: 18 new words + 2 great lines as full lines (PD), 10 reused. Readings taken: the exclamations of stanzas 4–6 are admiration, frustration, disillusionment; the long lines have four beats and the short lines three. **Full text not added yet:** no pre-1931 edition of the poem could be reached from the scheduled run (Gutenberg, Wikisource and archive.org are blocked by the network), and the textbook's own printing is not a source edition (see `status/full-texts.md`).
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs english` 0 FAIL, 0 WARN.
 
+## Claimed
+- prose-08 · 2026-12-10 00:45 UTC
+
 ## Corrections
 - 8 Dec 2026: the 03:11 UTC run for poem-04 stopped at a usage limit before writing anything; its claim was removed so the next run takes poem-04.
 - none yet
