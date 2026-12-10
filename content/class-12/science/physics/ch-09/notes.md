@@ -1,36 +1,6 @@
 # Ch 9 · Ray Optics and Optical Instruments
 
-<figure class="ce-plate" id="ch09-plate">
-<svg viewBox="0 0 360 210" role="img" aria-label="Painted plate: a glass prism on a seashore at dusk splits a beam of sunlight into a rainbow fan, while the setting sun's reflection shimmers on the sea">
-<defs>
-<linearGradient id="ce9-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14203A"/><stop offset="0.55" stop-color="#5A1E4A"/><stop offset="0.85" stop-color="#B0204F"/><stop offset="1" stop-color="#E8A13A"/></linearGradient>
-<linearGradient id="ce9-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1838"/><stop offset="1" stop-color="#0E1424"/></linearGradient>
-<radialGradient id="ce9-sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFF3C4"/><stop offset="0.45" stop-color="#F6C445"/><stop offset="1" stop-color="#F6C445" stop-opacity="0"/></radialGradient>
-<linearGradient id="ce9-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#9FC8E8" stop-opacity="0.18"/></linearGradient>
-<linearGradient id="ce9-b0" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#E53935"/><stop offset="0.55" stop-color="#E53935" stop-opacity="0.85"/><stop offset="1" stop-color="#E53935" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b1" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#FB8C00"/><stop offset="0.55" stop-color="#FB8C00" stop-opacity="0.85"/><stop offset="1" stop-color="#FB8C00" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b2" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#FDD835"/><stop offset="0.55" stop-color="#FDD835" stop-opacity="0.85"/><stop offset="1" stop-color="#FDD835" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b3" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#43A047"/><stop offset="0.55" stop-color="#43A047" stop-opacity="0.85"/><stop offset="1" stop-color="#43A047" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b4" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#1E88E5"/><stop offset="0.55" stop-color="#1E88E5" stop-opacity="0.85"/><stop offset="1" stop-color="#1E88E5" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b5" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#3949AB"/><stop offset="0.55" stop-color="#3949AB" stop-opacity="0.85"/><stop offset="1" stop-color="#3949AB" stop-opacity="0"/></linearGradient><linearGradient id="ce9-b6" gradientUnits="userSpaceOnUse" x1="84" y1="0" x2="236" y2="0"><stop offset="0" stop-color="#8E24AA"/><stop offset="0.55" stop-color="#8E24AA" stop-opacity="0.85"/><stop offset="1" stop-color="#8E24AA" stop-opacity="0"/></linearGradient></defs>
-<rect width="360" height="150" fill="url(#ce9-sky)"/>
-<g fill="#FFF7DD"><circle cx="30" cy="22" r="0.9"/><circle cx="74" cy="12" r="0.7"/><circle cx="118" cy="30" r="1"/><circle cx="160" cy="16" r="0.6"/><circle cx="214" cy="9" r="0.9"/><circle cx="250" cy="28" r="0.7"/><circle cx="300" cy="14" r="1"/><circle cx="338" cy="34" r="0.7"/><circle cx="96" cy="48" r="0.6"/><circle cx="276" cy="46" r="0.6"/></g>
-<circle cx="272" cy="146" r="46" fill="url(#ce9-sun)"/>
-<circle cx="272" cy="150" r="15" fill="#FFE9A8"/>
-<rect y="150" width="360" height="60" fill="url(#ce9-sea)"/>
-<g fill="#F6C445"><rect x="254" y="155" width="36" height="1.6" rx="0.8" opacity="0.9"/><rect x="246" y="161" width="52" height="1.4" rx="0.7" opacity="0.7"/><rect x="258" y="167" width="30" height="1.3" rx="0.6" opacity="0.65"/><rect x="240" y="174" width="62" height="1.2" rx="0.6" opacity="0.45"/><rect x="252" y="182" width="40" height="1.1" rx="0.5" opacity="0.4"/><rect x="236" y="191" width="72" height="1" rx="0.5" opacity="0.28"/><rect x="250" y="200" width="44" height="1" rx="0.5" opacity="0.22"/></g>
-<path d="M0,150 L360,150" stroke="#F6C445" stroke-opacity="0.5" stroke-width="0.8"/>
-<path d="M0,182 Q40,170 96,176 L130,210 L0,210 Z" fill="#0A0E18"/>
-<path d="M4,128 L68,112" stroke="#FFF7DD" stroke-width="3.2" stroke-linecap="round" opacity="0.95"/>
-<g><path d="M84.0,124.0 L236.0,175.6 L236.0,187.1 Z" fill="url(#ce9-b0)"/><path d="M84.0,124.0 L236.0,187.1 L236.0,198.6 Z" fill="url(#ce9-b1)"/><path d="M84.0,124.0 L236.0,198.6 L236.0,210.0 Z" fill="url(#ce9-b2)"/><path d="M84.0,124.0 L236.0,210.0 L236.0,210.0 L218.1,210.0 Z" fill="url(#ce9-b3)"/><path d="M84.0,124.0 L218.1,210.0 L203.9,210.0 Z" fill="url(#ce9-b4)"/><path d="M84.0,124.0 L203.9,210.0 L192.5,210.0 Z" fill="url(#ce9-b5)"/><path d="M84.0,124.0 L192.5,210.0 L183.1,210.0 Z" fill="url(#ce9-b6)"/></g>
-<path d="M68,112 L84,124" stroke="#FFF7DD" stroke-width="2.4" opacity="0.8"/>
-<path d="M74,86 L50,176 L100,176 Z" fill="url(#ce9-glass)" stroke="#FFF7DD" stroke-width="1.2" stroke-linejoin="round"/>
-<path d="M74,86 L62,128" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="0.8"/>
-<g font-family="ui-serif, Georgia, serif" fill="#FFF7DD" text-anchor="end">
-<text x="344" y="40" font-size="11" letter-spacing="2.5">CHAPTER 9 · COLLECTOR'S EDITION</text>
-<text x="344" y="76" font-size="31" font-weight="700">Ray Optics</text>
-<text x="344" y="98" font-size="13.5" font-style="italic">and Optical Instruments</text>
-</g>
-</svg>
-<figcaption>Plate I. A prism on the shore at dusk: one beam in, seven colours out. Painted in code for ng.</figcaption>
-</figure>
-
-<p class="ce-story">On a hot May afternoon on the highway to Jaipur, the road ahead turns into a lake. You can see the sky shining in it and even the cars reflected upside down. Drive closer and the water is gone. Nobody lied to your eyes: light really did come up from that road, bent along a curved path by layers of hot air. Your brain simply assumed, as it always does, that light travels in straight lines. This chapter is about that assumption: when it is true, when light bends, and how people learnt to bend it on purpose to see moons, cells and fleas.</p>
+On a hot May afternoon on the highway to Jaipur, the road ahead turns into a lake. You can see the sky shining in it and even the cars reflected upside down. Drive closer and the water is gone. Nobody lied to your eyes: light really did come up from that road, bent along a curved path by layers of hot air. Your brain simply assumed, as it always does, that light travels in straight lines. This chapter is about that assumption: when it is true, when light bends, and how people learnt to bend it on purpose to see moons, cells and fleas.
 
 Ray optics treats light as **rays** travelling in straight lines. That works whenever the things light meets (mirrors, lenses, raindrops) are far bigger than its wavelength, about half a micrometre. With two laws, reflection and refraction, and one careful sign convention, you can explain mirrors, lenses, prisms, sparkling diamonds and optical fibres, and design microscopes and telescopes. It is one of the highest-scoring chapters in the paper, so every formula and ray diagram here pays off directly.
 
@@ -43,15 +13,15 @@ Ray optics treats light as **rays** travelling in straight lines. That works whe
 
 ## Mirrors and the sign convention
 
-<div class="ce-scene"><span class="ce-kicker">A story · Syracuse, 212 BCE (a legend)</span><p>As Roman ships closed in on the harbour, Archimedes is said to have lined up polished bronze shields so that their sunlight met on one hull, and set it on fire. Historians doubt it, and modern tests only managed it on still, cloudless days with a ship that held still. But the idea is sound, and today large solar kitchens in India use curved mirrors in exactly this way to cook for thousands of people.</p></div>
-
 Reflection follows two rules you met in Class 10: the angle of incidence equals the angle of reflection, and the incident ray, the reflected ray and the normal all lie in one plane. A curved mirror obeys the same rules at every point; it is only the normal that changes direction from point to point. That is why a curved mirror can gather light to a point or spread it out.
 
 To use formulas we need a fixed way of giving signs, the **Cartesian sign convention**. Measure every distance from the pole P along the principal axis. Distances in the direction of the incident light are positive; distances against it are negative. Heights above the axis are positive, heights below are negative. Draw the light coming from the left and three things follow at once: the object distance $u$ is always negative, a concave mirror has a negative $f$, and a convex mirror has a positive $f$.
 
-<aside class="ce-margin"><b>In the margin</b>Paraxial means "beside the axis". Rays far from the axis meet a little nearer the mirror, so a wide spherical mirror gives a blurred focus. That flaw is called spherical aberration.</aside>
+<aside class="side-note"><b>Side note:</b> Paraxial means "beside the axis". Rays far from the axis meet a little nearer the mirror, so a wide spherical mirror gives a blurred focus. That flaw is called spherical aberration.</aside>
 
 Rays close to the axis (**paraxial rays**) that arrive parallel to it all meet at one point, the focus F, which sits halfway between the pole and the centre of curvature C. So $f=R/2$.
+
+<aside class="side-note"><b>Side note:</b> Large solar kitchens in India use big concave mirrors to bring sunlight to a focus and cook for thousands of people a day.</aside>
 
 :::formula Mirror formula
 $\dfrac1v+\dfrac1u=\dfrac1f$,   $f=\dfrac R2$
@@ -135,13 +105,11 @@ time: 3
 
 ## Refraction and refractive index
 
-<figure class="ce-portrait"><img src="content/class-12/science/physics/ch-09/art/ibn-sahl.jpg" alt="A page of an Arabic manuscript with a geometric drawing of rays and a curved lens surface above lines of handwritten text" loading="lazy"><figcaption>A page of Ibn Sahl's treatise on burning mirrors and lenses (about 984).<i>Milli Library, Tehran, MS 867. Public domain, via Wikimedia Commons.</i></figcaption></figure>
-
-<div class="ce-scene"><span class="ce-kicker">A story · Baghdad, 984 and Leiden, 1621</span><p>A thousand years ago the mathematician Ibn Sahl, working out how to shape a lens that would focus sunlight, drew the rule that a ray follows as it enters glass. His work was then forgotten. Six centuries later the Dutch astronomer Willebrord Snell found the same rule again but never printed it. Today it carries Snell's name, and it is the whole of this section.</p></div>
-
 When light crosses from one medium into another, it changes speed, and if it arrives at a slant, it changes direction. A neat way to picture it: a wide marching band crosses from a road onto sand at an angle. The rows that touch the sand first slow down first, so each row swings round. Light does the same.
 
-<aside class="ce-margin"><b>In the margin</b>In glass light travels at about $2\times10^8$ m s⁻¹, two-thirds of its speed in air. In diamond it drops to about $1.24\times10^8$ m s⁻¹.</aside>
+<aside class="discovery"><span class="discovery__kicker">Discovery · Baghdad, 984 and Leiden, 1621</span><b class="discovery__title">The law of refraction, found twice</b><figure><img src="content/class-12/science/physics/ch-09/art/ibn-sahl.jpg" alt="A page of an Arabic manuscript with a geometric drawing of rays and a curved lens surface above lines of handwritten text" loading="lazy" width="200"><figcaption>A page of Ibn Sahl's treatise on burning mirrors and lenses (about 984). Milli Library, Tehran, MS 867. Public domain, via Wikimedia Commons.</figcaption></figure><p>A thousand years ago the mathematician Ibn Sahl, working out how to shape a lens that would focus sunlight, drew the rule that a ray follows as it enters glass. His work was then forgotten. Six centuries later the Dutch astronomer Willebrord Snell found the same rule again but never printed it. Today it carries Snell's name, and it is the whole of this section.</p><p class="discovery__why"><b>Why it matters here:</b> $n_1\sin i=n_2\sin r$ is where every refraction question in this chapter starts.</p></aside>
+
+<aside class="side-note"><b>Side note:</b> In glass light travels at about $2\times10^8$ m s⁻¹, two-thirds of its speed in air. In diamond it drops to about $1.24\times10^8$ m s⁻¹.</aside>
 
 The **refractive index** of a medium is $n=c/v$, how many times slower light is there than in vacuum. **Snell's law** links the angles: $n_1\sin i=n_2\sin r$. Going into a denser medium (larger $n$), light bends **towards** the normal; going into a rarer one, it bends away. The frequency never changes (the source sets it), so the wavelength shrinks inside a denser medium: $\lambda_\text{medium}=\lambda/n$.
 
@@ -193,9 +161,9 @@ step: Rise $={{d}}-{{a:1}}=$ **{{d - a:1}} cm**
 
 ## Total internal reflection
 
-<div class="ce-scene"><span class="ce-kicker">A story · Geneva, 1842 and London, 1953</span><p>Daniel Colladon lit a jet of water from behind in a dark lecture hall, and the light followed the curving jet all the way down into the basin. A century later Narinder Singh Kapany, a young man from Moga in Punjab, sent a picture down a bundle of glass fibres at Imperial College London, and later gave the field its name, fibre optics. Both used the trick in this section.</p></div>
-
 Send light from a denser medium towards a rarer one, from glass towards air, and it bends away from the normal. Now tilt the incoming ray more and more. The refracted ray swings closer and closer to the surface until, at one angle, the **critical angle** $c$, it just grazes along it ($r=90^\circ$). Tilt it any further and no light gets out at all: every bit is reflected back inside. This is **total internal reflection** (TIR), and unlike an ordinary mirror it loses no light.
+
+<aside class="discovery"><span class="discovery__kicker">Discovery · Geneva, 1842 and London, 1953</span><b class="discovery__title">Light that follows a curve</b><p>Daniel Colladon lit a jet of water from behind in a dark lecture hall, and the light followed the curving jet all the way down into the basin. A century later Narinder Singh Kapany, a young man from Moga in Punjab, sent a picture down a bundle of glass fibres at Imperial College London, and later gave the field its name, fibre optics. Both used the trick in this section.</p><p class="discovery__why"><b>Why it matters here:</b> Every bounce inside the jet or the fibre is total internal reflection, so almost no light leaks out.</p></aside>
 
 ```ng-figure
 id: ch09-tir
@@ -238,7 +206,7 @@ part: 262, 130 | Cladding | Lower refractive index, so TIR can happen at the bou
 part: 148, 80 | Total internal reflection | Angle of incidence greater than the critical angle.
 ```
 
-<aside class="ce-margin"><b>In the margin</b>Most of the world's internet traffic between continents runs through glass fibres laid on the sea floor, guided all the way by total internal reflection.</aside>
+<aside class="side-note"><b>Side note:</b> Most of the world's internet traffic between continents runs through glass fibres laid on the sea floor, guided all the way by total internal reflection.</aside>
 
 ```ng-graph
 id: critical-angle-graph
@@ -269,9 +237,9 @@ time: 3
 
 ## Refraction at a spherical surface and lenses
 
-<div class="ce-scene"><span class="ce-kicker">A story · Northern Italy, around 1286</span><p>For most of history, people whose eyes failed with age simply stopped reading. Then craftsmen in northern Italy began grinding pairs of small convex glass discs and mounting them in a frame on the nose. Spectacles gave scholars twenty more years of work, and the same lens-grinding trade later produced the first microscopes and telescopes.</p></div>
-
 A lens is just two curved refracting surfaces back to back, so we start with one surface. For refraction at a single spherical surface of radius $R$ between media $n_1$ (object side) and $n_2$, the sign convention gives:
+
+<aside class="side-note"><b>Side note:</b> Spectacles first appeared in northern Italy around 1286: two small convex lenses in a frame. The same lens-grinding trade later made the first microscopes and telescopes.</aside>
 
 :::formula Refraction at a spherical surface
 $\dfrac{n_2}{v}-\dfrac{n_1}{u}=\dfrac{n_2-n_1}{R}$
@@ -317,6 +285,13 @@ part: 149, 95 | Image | Virtual, erect, diminished.
 part: 60, 75 | Object | Any distance: the image is always virtual.
 ```
 
+```ng-lab
+id: lab-lens-bench
+title: The optical bench in your hand
+kind: lens-bench
+note: Drag the object from far away towards the lens and watch the image run out to infinity at F, then flip to the same side, upright and virtual. Switch to the mirrors and do the same. Then close the page and draw the six convex-lens cases on paper.
+```
+
 :::skeleton Answer skeleton: lens maker's formula (3 marks)
 First surface: $\dfrac{n_2}{v_1}-\dfrac{n_1}{u}=\dfrac{n_2-n_1}{R_1}$ [1]
 
@@ -329,7 +304,7 @@ Put $u=\infty$, $v=f$: **$\dfrac1f=(n_{21}-1)\left(\dfrac1{R_1}-\dfrac1{R_2}\rig
 
 The **power** of a lens says how strongly it bends light: a short focal length means a strong lens.
 
-<aside class="ce-margin"><b>In the margin</b>An eye prescription of −2.5 D means $f=1/(-2.5)$ m $=-40$ cm: a concave lens for a short-sighted eye.</aside>
+<aside class="side-note"><b>Side note:</b> An eye prescription of −2.5 D means $f=1/(-2.5)$ m $=-40$ cm: a concave lens for a short-sighted eye.</aside>
 
 :::formula Power and combination of lenses
 $P=\dfrac{1}{f}$ ($f$ in metres; unit dioptre, D)
@@ -403,11 +378,9 @@ row: Converging one has | $f$ negative (concave) | [[$f$ positive (convex)]]
 
 ## Refraction through a prism
 
-<figure class="ce-portrait"><img src="content/class-12/science/physics/ch-09/art/newton.jpg" alt="Oil portrait of Isaac Newton aged 46, with long grey hair, in a dark robe" loading="lazy"><figcaption>Isaac Newton in 1689.<i>Portrait by Godfrey Kneller. Public domain, via Wikimedia Commons.</i></figcaption></figure>
-
-<div class="ce-scene"><span class="ce-kicker">A story · Cambridge, 1666</span><p>The story goes that young Isaac Newton bought a glass prism at a country fair. He darkened his room, let in one thin beam through a hole in the shutter, and threw a long band of colours on the far wall. Then came his clever step: he picked out one colour and sent it through a second prism. It bent again, but stayed the same colour. White light, he concluded, is a mixture, and the prism only sorts it.</p></div>
-
 A ray passing through a triangular prism is bent twice, at the face it enters and the face it leaves, and both times towards the base. The angle between the direction it came in and the direction it goes out is the **angle of deviation** $\delta$.
+
+<aside class="discovery"><span class="discovery__kicker">Discovery · Cambridge, 1666</span><b class="discovery__title">Newton splits white light</b><figure><img src="content/class-12/science/physics/ch-09/art/newton.jpg" alt="Oil portrait of Isaac Newton aged 46, with long grey hair, in a dark robe" loading="lazy" width="200"><figcaption>Isaac Newton in 1689. Portrait by Godfrey Kneller. Public domain, via Wikimedia Commons.</figcaption></figure><p>The story goes that young Isaac Newton bought a glass prism at a country fair. He darkened his room, let in one thin beam through a hole in the shutter, and threw a long band of colours on the far wall. Then came his clever step: he picked out one colour and sent it through a second prism. It bent again, but stayed the same colour. White light, he concluded, is a mixture, and the prism only sorts it.</p><p class="discovery__why"><b>Why it matters here:</b> Each colour has its own refractive index, so each bends by its own angle. That is dispersion.</p></aside>
 
 ```ng-figure
 id: ch09-prism
@@ -433,7 +406,7 @@ Thin prism (small $A$): $\delta=(n-1)A$
 
 As you increase $i$, $\delta$ first falls, reaches a smallest value $\delta_m$, then rises again: the $\delta$–$i$ graph is a U. At minimum deviation the ray passes through symmetrically, and inside an equilateral prism it runs parallel to the base.
 
-<aside class="ce-margin"><b>In the margin</b>Exam favourite: sketch the $\delta$–$i$ curve as a U with one lowest point at $i=e$. A straight line or a V loses the mark.</aside>
+<aside class="side-note"><b>Side note:</b> Exam favourite: sketch the $\delta$–$i$ curve as a U with one lowest point at $i=e$. A straight line or a V loses the mark.</aside>
 
 Each colour has its own refractive index ($n_\text{violet}>n_\text{red}$), so a prism deviates violet most and red least, and white light fans out into a spectrum. That spreading is **dispersion**, Newton's band of colours.
 
@@ -478,13 +451,11 @@ time: 3
 
 ## Microscopes
 
-<figure class="ce-portrait"><img src="content/class-12/science/physics/ch-09/art/hooke.jpg" alt="Detailed engraving of a flea seen under a microscope, showing its armoured body and hairy legs" loading="lazy"><figcaption>A flea, drawn through a microscope.<i>Robert Hooke, Micrographia, 1665. Public domain, via Wikimedia Commons.</i></figcaption></figure>
-
-<div class="ce-scene"><span class="ce-kicker">A story · London, 1665 and Delft, 1676</span><p>Robert Hooke's book <em>Micrographia</em> opened with a fold-out flea nearly half a metre long, and readers were astonished that a pest had armour plates and hairy joints. In Delft, the cloth merchant Antonie van Leeuwenhoek did even better with a single tiny bead of glass, a simple microscope, and became the first person to see bacteria.</p></div>
-
 How big a thing looks depends on the **angle** it makes at your eye, not its real size. Bring it closer and the angle grows, but your eye cannot focus closer than its **near point**, about $D=25$ cm. A lens lets you cheat that limit.
 
-<aside class="ce-margin"><b>In the margin</b>Why 25 cm? It is the nearest distance at which a young, healthy eye sees clearly without strain. It is a standard, not a law of nature.</aside>
+<aside class="discovery"><span class="discovery__kicker">Discovery · London, 1665 and Delft, 1676</span><b class="discovery__title">The first look at the very small</b><figure><img src="content/class-12/science/physics/ch-09/art/hooke.jpg" alt="Detailed engraving of a flea seen under a microscope, showing its armoured body and hairy legs" loading="lazy" width="200"><figcaption>A flea, drawn through a microscope. Robert Hooke, Micrographia, 1665. Public domain, via Wikimedia Commons.</figcaption></figure><p>Robert Hooke's book <em>Micrographia</em> opened with a fold-out flea nearly half a metre long, and readers were astonished that a pest had armour plates and hairy joints. In Delft, the cloth merchant Antonie van Leeuwenhoek did even better with a single tiny bead of glass, a simple microscope, and became the first person to see bacteria.</p><p class="discovery__why"><b>Why it matters here:</b> Leeuwenhoek's bead was a simple microscope and Hooke's a compound one: the two instruments of this section.</p></aside>
+
+<aside class="side-note"><b>Side note:</b> Why 25 cm? It is the nearest distance at which a young, healthy eye sees clearly without strain. It is a standard, not a law of nature.</aside>
 
 A **simple microscope** is a convex lens of short focal length held close to the eye, with the object just inside its focus. The image is virtual, erect and enlarged, and can sit at the near point for the biggest view.
 
@@ -570,11 +541,9 @@ time: 3
 
 ## Telescopes
 
-<figure class="ce-portrait"><img src="content/class-12/science/physics/ch-09/art/galileo.jpg" alt="Oil portrait of Galileo Galilei as an old man with a white beard, in a dark coat" loading="lazy"><figcaption>Galileo Galilei in 1636.<i>Portrait by Justus Sustermans. Public domain, via Wikimedia Commons.</i></figcaption></figure>
-
-<div class="ce-scene"><span class="ce-kicker">A story · Padua, January 1610</span><p>Galileo pointed a home-made telescope, a tube with two lenses that magnified about twenty times, at Jupiter. Over a few nights he watched four small "stars" beside it shuffle from side to side. They were moons going round Jupiter, the first proof that not everything in the sky circles the Earth.</p></div>
-
 A telescope makes a distant object look bigger by widening the angle it makes at your eye. In a **refracting (astronomical) telescope**, a large objective of long focal length forms a real image of the distant object at its focus, and the eyepiece magnifies that image. In normal adjustment the final image is at infinity and the lenses are $f_o+f_e$ apart.
+
+<aside class="discovery"><span class="discovery__kicker">Discovery · Padua, January 1610</span><b class="discovery__title">Moons around Jupiter</b><figure><img src="content/class-12/science/physics/ch-09/art/galileo.jpg" alt="Oil portrait of Galileo Galilei as an old man with a white beard, in a dark coat" loading="lazy" width="200"><figcaption>Galileo Galilei in 1636. Portrait by Justus Sustermans. Public domain, via Wikimedia Commons.</figcaption></figure><p>Galileo pointed a home-made telescope, a tube with two lenses that magnified about twenty times, at Jupiter. Over a few nights he watched four small "stars" beside it shuffle from side to side. They were moons going round Jupiter, the first proof that not everything in the sky circles the Earth.</p><p class="discovery__why"><b>Why it matters here:</b> Angular magnification, $m=f_o/f_e$ for a telescope, is what turned four faint dots into a discovery.</p></aside>
 
 ```ng-figure
 id: ch09-telescope
@@ -595,7 +564,7 @@ Final image at the near point: $m=\dfrac{f_o}{f_e}\left(1+\dfrac{f_e}{D}\right)$
 
 So the objective should have a long focal length and a wide aperture, which collects more light and shows finer detail; the eyepiece should have a short focal length. The final image is upside down, which does not matter for stars.
 
-<aside class="ce-margin"><b>In the margin</b>India's largest optical telescope, the 3.6 m Devasthal telescope near Nainital, is a reflector with a Cassegrain-type design.</aside>
+<aside class="side-note"><b>Side note:</b> India's largest optical telescope, the 3.6 m Devasthal telescope near Nainital, is a reflector with a Cassegrain-type design.</aside>
 
 Big lenses are heavy, hard to make without flaws and suffer from chromatic aberration (each colour focuses at a slightly different point). Newton's answer, in 1668, was to collect the light with a curved mirror instead. Every large modern telescope is a **reflecting telescope**. In the **Cassegrain** design, light reflects from a large concave primary to a small convex secondary and back through a hole in the primary to the eyepiece.
 

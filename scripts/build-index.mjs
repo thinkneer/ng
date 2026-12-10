@@ -310,6 +310,9 @@ if (classes) {
                       if (item === 'notes') outCh.read_minutes = Math.max(1, Math.round((text.match(/\S+/g) || []).length / 200));
                     }
                   }
+                  // Sheets (technical extras, 10 Dec 2026): derivation sheets + famous problems, printable, no blocks
+                  const shPath = join(chDir, 'sheets.md');
+                  if (existsSync(shPath)) { outCh.items.sheets = true; outCh.sheets = checkSheets(shPath); }
                   // Full text (CLAUDE.md §4f): the whole original work, public domain / open licence only
                   const ftPath = join(chDir, 'fulltext.md');
                   if (existsSync(ftPath)) {
@@ -386,6 +389,20 @@ if (classes) {
                 }
                 if (pat && Math.abs(total - pat.total_marks) > 0.001) err(f, `questions add up to ${total} marks; the paper pattern says ${pat.total_marks}`);
                 outSubj.papers.push({ id: p.id, title: p.title, path: rel(f) });
+              }
+            }
+            // Big ideas timeline (technical extras): content/<class>/<stream>/<subject>/timeline.json
+            const tlPath = join(dir, 'timeline.json');
+            if (existsSync(tlPath)) {
+              const tl = readJSON(tlPath);
+              if (tl && validate('timeline', tlPath, tl)) {
+                tl.events.forEach((e, i) => {
+                  if (e.chapter && !chapterIds.has(e.chapter)) err(tlPath, `events[${i}] (${e.who}): chapter "${e.chapter}" is not in subject.json`);
+                  if (i && e.year < tl.events[i - 1].year) err(tlPath, `events[${i}] (${e.who}): years must run in order (${e.year} after ${tl.events[i - 1].year})`);
+                  if (e.further && !/^(https:\/\/|#\/)/.test(e.further.url)) err(tlPath, `events[${i}]: further.url must be https://… or an app route #/…`);
+                  if (e.further && /github/i.test(e.further.url)) err(tlPath, `events[${i}]: no GitHub links for students`);
+                });
+                outSubj.timeline = true;
               }
             }
             outSubj.counts = counts;
@@ -470,8 +487,25 @@ function checkNotes(path, verbatim = false) {
   if (h2 < 2) warn(path, 'notes (Read layer): fewer than 2 "## " sections');
   if (/^## (Most-repeated board questions|Must-know lines and definitions|Quick 1-mark facts)/m.test(text)) warn(path, 'notes.md looks like a Must-know file; the Read layer should be explanatory prose (move this to mustknow.md)');
   if (/★/.test(text)) warn(path, 'notes (Read layer) contains ★ ratings; stars belong in mustknow.md / questions.json');
-  const words = (text.match(/\S+/g) || []).length;
+  // discovery cards and side notes (CLAUDE.md §4h) sit beside the explanation, like blocks: not counted as reading words
+  const words = (text.replace(/<aside class="(?:discovery|side-note)">[\s\S]*?<\/aside>/g, ' ').match(/\S+/g) || []).length;
   if (words > 3600 && !verbatim) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
+}
+
+/** sheets.md: "## Derivation sheet: …" / "## Famous problem: …" sections, plain Markdown + own SVG, prints cleanly. */
+function checkSheets(path) {
+  const src = readFileSync(path, 'utf8');
+  if (/^```ng-/m.test(src)) err(path, 'no ng- blocks in sheets.md (a sheet is a printable page)');
+  if (/\[\[[^\]\n]+\]\]/.test(proseOf(src))) err(path, 'dictionary links [[…]] go in notes.md only');
+  if (/^:::/m.test(src)) err(path, 'no ::: boxes in sheets.md (write the sheet as plain lines)');
+  const heads = [...src.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim());
+  if (!heads.length) err(path, 'sheets.md needs at least one "## Derivation sheet: …" or "## Famous problem: …" section');
+  for (const h of heads) if (!/^(Derivation sheet|Famous problem): \S/.test(h)) err(path, `heading "## ${h}" must start "Derivation sheet: " or "Famous problem: "`);
+  if (/\$/.test(heads.join(' '))) err(path, 'no $…$ in ## headings');
+  for (const m of src.matchAll(/<svg[\s\S]*?<\/svg>/g)) for (const pr of svgProblems(m[0])) err(path, pr);
+  const opens = (src.match(/<details>/g) || []).length, closes = (src.match(/<\/details>/g) || []).length;
+  if (opens !== closes) err(path, `<details> opened ${opens} times but closed ${closes} times`);
+  return { derivations: heads.filter((h) => h.startsWith('Derivation')).length, problems: heads.filter((h) => h.startsWith('Famous')).length };
 }
 
 /** Validate every ```ng-<type> block in a Markdown file; ids must be unique within the chapter. */

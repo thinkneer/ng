@@ -17,7 +17,11 @@ Comb your hair on a dry day and the comb picks up bits of paper. Pull off a wool
 
 Rub a glass rod with silk and it attracts small things. Rub a second glass rod and hang it near the first: they repel. A plastic rod rubbed with fur attracts the glass rod. Experiments like these show there are exactly **two kinds of charge**, which Benjamin Franklin named **positive** (glass rubbed with silk) and **negative** (plastic rubbed with fur). Like charges repel; unlike charges attract.
 
+<aside class="discovery"><span class="discovery__kicker">Discovery · Chicago, 1909 to 1913</span><b class="discovery__title">Charge comes in whole steps</b><p>Robert Millikan sprayed a fine mist of oil between two metal plates and watched single droplets through a small telescope. By adjusting the voltage he could hold a charged drop still in mid-air, with the electric force balancing its weight. Drop after drop, every charge he measured was a whole-number multiple of one tiny amount, about $1.6\times10^{-19}$ C.</p><p class="discovery__why"><b>Why it matters here:</b> That tiny amount is $e$. It is why we write $q=ne$: charge is quantised.</p></aside>
+
 What actually moves during rubbing is electrons. Atoms are neutral, with equal numbers of protons and electrons. When glass is rubbed with silk, some electrons pass from the glass to the silk. The glass is left short of electrons, so it is positive; the silk has extra electrons, so it is equally negative. Protons never move in rubbing: they are locked in nuclei.
+
+<aside class="side-note"><b>Side note:</b> The names "positive" and "negative" come from Benjamin Franklin, who in 1747 pictured electricity as one fluid that a body could have too much or too little of. He also saw that charge is never made or destroyed, only moved.</aside>
 
 Materials differ in how freely they let charge move. In **conductors** (metals, the human body, the earth, salty water) some electrons are free to move through the whole material, so charge placed on them spreads over the surface. In **insulators** (glass, plastic, dry wood) charge stays where it is put. Connecting a charged conductor to the earth so that it loses its charge is called **earthing** or grounding.
 
@@ -101,6 +105,8 @@ step: In years: $\dfrac{ {{secs}} }{365\times24\times3600}=$ **{{secs/(365*24*36
 *NCERT 1.5–1.6 · Figures 1.3–1.7 · Examples 1.3–1.6 · Exercise Q1.1, Q1.2, Q1.3, Q1.6, Q1.12*
 
 How strong is the force between two charges? In 1785 Coulomb measured it with a torsion balance and found that for two point charges it is proportional to the product of the charges and inversely proportional to the square of the distance between them. It acts along the line joining them.
+
+<aside class="discovery"><span class="discovery__kicker">Discovery · Paris, 1785</span><b class="discovery__title">Coulomb weighs a force with a twisted wire</b><p>Charles-Augustin de Coulomb hung a light rod from a very thin wire inside a glass case and put a small charged ball on one end. When a second charged ball pushed it away, the wire twisted, and the angle of twist told him the force. Halve the distance between the balls and the force became about four times as large.</p><p class="discovery__why"><b>Why it matters here:</b> That is the inverse-square law, $F\propto1/r^2$, the backbone of this whole chapter.</p></aside>
 
 :::formula Coulomb's law
 $F=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r^2}$, with $\dfrac{1}{4\pi\varepsilon_0}=9\times10^{9}$ N m² C⁻²
@@ -186,6 +192,8 @@ In a uniform field a charge $q$ of mass $m$ has a steady acceleration $a=qE/m$, 
 
 A neat way to see a field is to draw **electric field lines**: curves whose tangent at every point gives the direction of $\vec E$, drawn closer together where the field is stronger.
 
+<aside class="discovery"><span class="discovery__kicker">Discovery · London, 1830s to 1850s</span><b class="discovery__title">Faraday draws the field</b><p>Michael Faraday had little formal mathematics, so he thought in pictures. He imagined "lines of force" filling the space around charges and magnets, crowding together where the force was strong. Many scientists of his day saw them as a mere drawing aid; Faraday treated them as real. A generation later James Clerk Maxwell turned his pictures into equations.</p><p class="discovery__why"><b>Why it matters here:</b> The rules of field lines below are Faraday's picture, made exact.</p></aside>
+
 ```ng-figure
 id: ch01-field-lines
 title: Field lines: point charge and dipole
@@ -211,10 +219,17 @@ Field lines follow a few rules that are asked again and again:
 
 Both charges are positive, so the fields cancel only **between** them, nearer the smaller charge [½]
 
-$\dfrac{k(4\text{ µC})}{x^2}=\dfrac{k(1\text{ µC})}{(0.3-x)^2}\Rightarrow\dfrac{2}{x}=\dfrac{1}{0.3-x}$ [1]
+$\dfrac{k(4\,\mu\text{C})}{x^2}=\dfrac{k(1\,\mu\text{C})}{(0.3-x)^2}\Rightarrow\dfrac{2}{x}=\dfrac{1}{0.3-x}$ [1]
 
 $x=0.2$ m: **20 cm from the $+4$ µC charge** (10 cm from $+1$ µC) [½]
 :::
+
+```ng-lab
+id: lab-field-lines
+title: Field lines you can move
+kind: field-lines
+note: Start with the dipole and drag the charges apart and together. Then pick *Two equal + charges* and find the point marked $E=0$. Set the second charge to $+3$: does the neutral point move towards the bigger or the smaller charge? Check your answer with the worked example above, then sketch both patterns on paper.
+```
 
 ```ng-graph
 id: point-charge-field
@@ -475,6 +490,8 @@ step: $\phi=$ **{{E*(s/100)^2*cos(th*pi/180)}} N m² C⁻¹**
 
 Here is the big result. Take any **closed** surface. The total flux out of it depends only on the charge enclosed inside it, and nothing else.
 
+<aside class="side-note"><b>Side note:</b> Carl Friedrich Gauss worked this theorem out in 1835, but it was published only after his death. Maxwell later made it the first of his four equations of electromagnetism.</aside>
+
 :::formula Gauss's law
 $\displaystyle\oint\vec E\cdot d\vec S=\dfrac{q_\text{enclosed}}{\varepsilon_0}$
 :::
@@ -518,6 +535,8 @@ row: "A charge $q$ at a corner of a cube sends $q/\varepsilon_0$ through the cub
 *NCERT 1.14 · Figures 1.26–1.29 · Example 1.12 · Exercise Q1.20–Q1.23*
 
 Gauss's law always holds, but it gives the field easily only when symmetry tells you the direction of $\vec E$ and that its size is the same over parts of a cleverly chosen surface. The board asks three cases.
+
+<aside class="discovery"><span class="discovery__kicker">Discovery · London, 1836</span><b class="discovery__title">Faraday sits inside a metal box</b><p>Faraday covered a wooden room, about 3.7 m on each side, with metal foil and stepped inside with his most sensitive instruments. Outside, a powerful machine charged the walls until sparks flew from them. Inside, his instruments showed nothing at all: the charge stayed on the outer surface and the field inside was zero.</p><p class="discovery__why"><b>Why it matters here:</b> That is the shell result of this section: $E=0$ inside a charged conducting shell. Today we call it a Faraday cage.</p></aside>
 
 ```ng-figure
 id: ch01-gauss

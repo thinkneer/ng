@@ -2642,6 +2642,7 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "cards": true,
                         "questions": true
                       },
@@ -2662,6 +2663,7 @@
                         "steps": 1,
                         "compare": 1,
                         "numerical": 6,
+                        "lab": 1,
                         "graph": 3,
                         "mnemonic": 3,
                         "draw": 2,
@@ -2669,8 +2671,12 @@
                         "explain": 2,
                         "fill": 2
                       },
-                      "words": 4751,
-                      "read_minutes": 18,
+                      "words": 5175,
+                      "read_minutes": 20,
+                      "sheets": {
+                        "derivations": 4,
+                        "problems": 2
+                      },
                       "book": {
                         "file": "leph101",
                         "pages": [
@@ -3051,6 +3057,7 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "cards": true,
                         "questions": true
                       },
@@ -3073,12 +3080,17 @@
                         "draw": 7,
                         "graph": 2,
                         "fill": 2,
+                        "lab": 1,
                         "derive": 1,
                         "steps": 1,
                         "compare": 2
                       },
-                      "words": 4312,
+                      "words": 4314,
                       "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 2
+                      },
                       "cards": 13,
                       "mnemonics": 3
                     },
@@ -3344,6 +3356,7 @@
                   "path": "content/class-12/science/physics/papers/preboard-sample-2.json"
                 }
               ],
+              "timeline": true,
               "counts": {
                 "notes": 14,
                 "mustknow": 14,

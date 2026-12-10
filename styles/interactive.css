@@ -285,3 +285,32 @@ svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
 .dk__text--dense { font-size: var(--fs-subhead); line-height: 1.5; text-align: left; }
 .dk__text--dense p + p { margin-top: 0.7em; }
 .dk__text--dense strong { color: color-mix(in srgb, var(--unit, var(--accent)) 72%, var(--text)); }
+
+/* ng-lab: living diagrams (lens bench, field lines) */
+.ngl .chips { margin-bottom: var(--s-2); }
+.ngl__stage svg { display: block; width: 100%; max-width: 34rem; height: auto; margin: 0 auto; color: var(--text); overflow: hidden; touch-action: pan-y; font-family: var(--font-sans); user-select: none; -webkit-user-select: none; }
+.ngl__hint { text-align: center; margin: var(--s-1) 0 0; }
+.ngl__axis { stroke-dasharray: 2 3; opacity: .55; }
+.ngl__lab { font-size: 10px; fill: var(--text-2); stroke: none; }
+.ngl__glass { fill: color-mix(in srgb, var(--unit, var(--accent)) 16%, transparent); stroke: var(--unit, var(--accent)); stroke-width: 1.5; }
+.ngl__mirror { stroke: var(--unit, var(--accent)); stroke-width: 2.6; fill: none; }
+.ngl__ray { stroke: #E0B400; stroke-width: 1.6; fill: none; }
+.ngl__back { stroke: #E0B400; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: .85; fill: none; }
+.ngl__obj { cursor: grab; fill: var(--unit, var(--accent)); stroke: var(--unit, var(--accent)); touch-action: none; }
+.ngl__img { stroke: currentColor; stroke-width: 3; }
+.ngl__imghead { stroke: currentColor; stroke-width: 2; fill: none; }
+.ngl__img.is-virtual, .ngl__imghead.is-virtual { stroke-dasharray: 3 2.5; opacity: .75; }
+.ngl__read { margin-top: var(--s-2); text-align: center; }
+.ngl__nums { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-1) var(--s-4); font-size: var(--fs-subhead); }
+.ngl__nums b { color: var(--unit, var(--accent)); }
+.ngl__read p { margin: var(--s-1) 0 0; }
+.ngl__line { stroke: currentColor; stroke-width: 1; opacity: .7; fill: none; }
+.ngl__arrow { stroke: currentColor; stroke-width: 1.3; fill: none; opacity: .8; }
+.ngl__q { cursor: grab; touch-action: none; }
+.ngl__q circle:first-child { stroke: var(--surface); stroke-width: 2; }
+.ngl__q.is-pos circle:first-child { fill: #C8372D; }
+.ngl__q.is-neg circle:first-child { fill: #1F5FAD; }
+.ngl__q text { fill: #fff; font-size: 13px; font-weight: 700; pointer-events: none; }
+.ngl__neutral path { stroke: #E0B400; stroke-width: 2.2; }
+.ngl__neutral text { fill: var(--text); font-size: 10px; font-weight: 700; }
+.ngl__probe { stroke: var(--unit, var(--accent)); fill: var(--unit, var(--accent)); stroke-width: 2; }
