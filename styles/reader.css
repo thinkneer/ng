@@ -322,3 +322,6 @@
 .bk-remove { margin: var(--s-8) 0 0; text-align: center; }
 .bk-remove .btn { color: var(--ink-2, var(--text-2)); font-family: var(--font-sans); }
 .rd[data-mode="pages"] .ce-ft__plate { break-inside: auto; } .rd[data-mode="pages"] .ce-ft__art img { max-height: 38vh; }
+/* My books: the two-tap way to get a book from NCERT */
+.bk-steps { margin: 0; padding-left: 1.4em; display: grid; gap: var(--s-3); }
+.bk-steps li { display: grid; gap: var(--s-1); justify-items: start; }

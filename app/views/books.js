@@ -4,7 +4,9 @@
 // and one tap to switch between the book and our notes at the same place.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
-import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf } from '../books.js';
+import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert } from '../books.js';
+import { session } from '../auth.js';
+import { db, errText } from '../db.js';
 
 const NCERT = 'https://ncert.nic.in/textbook.php';
 const MB = (n) => `${(n / 1048576).toFixed(n < 10485760 ? 1 : 0)} MB`;
@@ -26,11 +28,13 @@ export async function booksRoute(route) {
         <p class="t-footnote t-2">${raw(icon('lock'))} The PDF stays on this phone. Nothing is uploaded or shared, and it works offline.</p>
         <div class="row mt-3" style="gap:var(--s-2);flex-wrap:wrap"><button class="btn btn--unit" type="button" data-add style="--unit:#2F6FDE">${raw(icon('plusSquare'))} Add a chapter PDF</button><a class="btn btn--plain" href="${NCERT}" target="_blank" rel="noopener">${raw(icon('external'))} Get PDFs from NCERT</a></div>
       </div>
+      <div data-shares></div>
       ${list.length ? raw(`<div class="list__header">On this phone</div><div class="list" data-shelf>${list.map((b) => { const n = name(b); return listItem({ href: bookHref(b), title: n ? n.ch.title : b.title || b.name, sub: esc([n ? `${className(n.c.id)} · ${n.sub.name} · Ch ${n.ch.number}` : 'Not linked to a chapter', `${b.pages} pages`, MB(b.size)].join(' · ')), leading: n ? String(n.ch.number) : icon('book'), leadingStyle: `background:#${n?.u.colour || '5A3A22'};color:#fff`, trailing: `<button class="icon-btn" type="button" data-menu="${esc(b.id)}" aria-label="Options for ${esc(b.title || b.name)}">${icon('more')}</button>`, chevron: false }); }).join('')}</div>${est ? `<p class="t-footnote t-3 mt-2">${esc(est)}</p>` : ''}`) : ''}
       <p class="t-footnote t-3 mt-6">Tip: on NCERT's site pick your class, subject and book, then download one chapter at a time (or the whole book and add the chapters you need). Scanned PDFs with no text can still be read page by page.</p>
       <input type="file" accept="application/pdf,.pdf" multiple hidden data-file>`,
     mount(el) {
       wireAdd(el);
+      showShares(el.querySelector('[data-shares]'), list);
       el.querySelector('[data-shelf]')?.addEventListener('click', (e) => {
         const m = e.target.closest('[data-menu]'); if (!m) return;
         e.preventDefault(); e.stopPropagation();
@@ -133,8 +137,9 @@ function pickChapter({ title, guesses, scanned }) {
 function bookMenu(b) {
   const s = openSheet({
     title: b.title || b.name,
-    content: `<div class="list"><a class="list__item" href="${bookHref(b)}" data-close><span class="list__body"><span class="list__title">Open</span></span></a><button class="list__item" type="button" data-relink><span class="list__body"><span class="list__title">Link to another chapter</span></span></button><button class="list__item" type="button" data-del><span class="list__body"><span class="list__title" style="color:var(--danger)">Remove from this phone</span><span class="list__sub">Your highlights in it stay; add the PDF again to see them</span></span></button></div>`,
+    content: `<div class="list"><a class="list__item" href="${bookHref(b)}" data-close><span class="list__body"><span class="list__title">Open</span></span></a>${canShare(b) ? '<button class="list__item" type="button" data-bkshare><span class="list__body"><span class="list__title">Share with members</span><span class="list__sub">Sends NCERT’s link, not your file</span></span></button>' : ''}<button class="list__item" type="button" data-relink><span class="list__body"><span class="list__title">Link to another chapter</span></span></button><button class="list__item" type="button" data-del><span class="list__body"><span class="list__title" style="color:var(--danger)">Remove from this phone</span><span class="list__sub">Your highlights in it stay; add the PDF again to see them</span></span></button></div>`,
   });
+  s.body.querySelector('[data-bkshare]')?.addEventListener('click', () => { s.close(); shareSheet(b.file, b.title || b.name); });
   s.body.querySelector('[data-relink]').addEventListener('click', async () => {
     s.close();
     const all = await allChapters();
@@ -162,12 +167,16 @@ export async function chapterBook({ cls, stream, sub, unit, ch, where }) {
   const meta = await books.forChapter(sub.id, ch.id).catch(() => null);
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
   if (!meta) {
+    const code = ch.book?.file;
+    const buttons = code
+      ? `<button class="btn btn--unit" type="button" data-get>${icon('download')} Get it from NCERT</button><button class="btn btn--plain" type="button" data-add>${icon('plusSquare')} Add a PDF you have</button>`
+      : `<button class="btn btn--unit" type="button" data-add>${icon('plusSquare')} Add the PDF</button><a class="btn btn--plain" href="${NCERT}" target="_blank" rel="noopener">${icon('external')} Get it from NCERT</a>`;
     return {
       title: `Ch ${ch.number} · NCERT book`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
       html: html`<div class="bk-empty" style="--unit:#${unit.colour}">
-        ${raw(emptyState({ icon: 'book', title: `Read the NCERT chapter here`, text: `Add the PDF of “${ch.title}” from NCERT. ng reads it on this phone, in the same reader as our notes, with In one breath after each section. The file is never uploaded.`, action: `<div class="row" style="gap:var(--s-2);flex-wrap:wrap;justify-content:center"><button class="btn btn--unit" type="button" data-add>${icon('plusSquare')} Add the PDF</button><a class="btn btn--plain" href="${NCERT}" target="_blank" rel="noopener">${icon('external')} Get it from NCERT</a></div>` }))}
+        ${raw(emptyState({ icon: 'book', title: `Read the NCERT chapter here`, text: `${code ? `Get “${ch.title}” from NCERT` : `Add the PDF of “${ch.title}” from NCERT`}. ng reads it on this phone, in the same reader as our notes, with In one breath after each section. The file is never uploaded.`, action: `<div class="row" style="gap:var(--s-2);flex-wrap:wrap;justify-content:center">${buttons}</div>` }))}
         <input type="file" accept="application/pdf,.pdf" hidden data-file></div>`,
-      mount(el) { wireAdd(el, { sub: sub.id, ch: ch.id }); },
+      mount(el) { wireAdd(el, { sub: sub.id, ch: ch.id }); el.querySelector('[data-get]')?.addEventListener('click', () => getFromNcert(code, { sub: sub.id, ch: ch.id })); },
     };
   }
   return bookReader({ meta, where, cls, stream, sub, unit, ch });
@@ -337,3 +346,100 @@ export async function openPage(meta, n) {
 }
 
 export { slug };
+
+/* ---------- get a book from NCERT on this phone ---------- */
+/** Fetch the NCERT file straight to this phone and add it; if NCERT's site does not allow that, the two-tap way. */
+async function getFromNcert(code, preset = null) {
+  if (!ncertDirect()) return downloadSheet(code, preset);
+  const s = openSheet({ title: 'Getting the book from NCERT', content: `<p class="t-subhead">${esc(code)}.pdf from ncert.nic.in</p><div class="bk-prog mt-3"><span></span></div><p class="t-footnote t-2 mt-2" data-msg>Asking NCERT…</p>` });
+  const bar = s.body.querySelector('.bk-prog span'), msg = s.body.querySelector('[data-msg]');
+  let file;
+  try {
+    file = await fetchNcert(code, (got, total) => { if (total) bar.style.width = `${Math.round((got / total) * 100)}%`; msg.textContent = `Downloading ${MB(got)}${total ? ` of ${MB(total)}` : ''}…`; });
+  } catch (e) {
+    s.close();
+    if (e.blocked) return downloadSheet(code, preset);
+    toast(e.message || 'Could not get the book', { duration: 5000 }); return;
+  }
+  s.close();
+  const meta = await addOne(file, preset);
+  if (meta) go(bookHref(meta));
+}
+/** NCERT's site does not let other sites download its files, so: open the PDF on NCERT, save it, add it here. */
+function downloadSheet(code, preset) {
+  const s = openSheet({
+    title: 'Two taps to get this book',
+    content: `<p class="t-subhead t-2">NCERT’s site doesn’t let apps download its books directly, so get it this way:</p>
+      <ol class="bk-steps mt-3"><li><a class="btn btn--unit btn--sm" href="${esc(ncertPdfUrl(code))}" target="_blank" rel="noopener" download>${icon('download')} Download from NCERT</a><span class="t-footnote t-2">Opens ${esc(code)}.pdf on ncert.nic.in. Save or download it to your phone.</span></li>
+      <li><button class="btn btn--plain btn--sm" type="button" data-pick>${icon('plusSquare')} Open it here</button><span class="t-footnote t-2">Pick the file you just saved (usually in Downloads).</span></li></ol>
+      <p class="t-footnote t-3 mt-3">The book stays on this phone. ng lays it out with its reading recipe, so you see just the chapter’s text.</p>
+      <input type="file" accept="application/pdf,.pdf" hidden data-file>`,
+  });
+  const input = s.body.querySelector('[data-file]');
+  s.body.querySelector('[data-pick]').addEventListener('click', () => input.click());
+  input.addEventListener('change', async () => {
+    const f = input.files[0]; if (!f) return;
+    s.close();
+    const meta = await addOne(f, preset);
+    if (meta) go(bookHref(meta));
+  });
+}
+
+/* ---------- sharing a book with members (admin and teachers; only NCERT's file code is shared) ---------- */
+const canShare = (b) => !!(b.file && session()?.db && /^(admin|teacher)$/.test(session()?.role || ''));
+const codeTitle = async (code, fallback = '') => { const g = (await allChapters()).filter((x) => x.ch.book?.file === code); return g.length ? g.map((x) => x.ch.title).join(' · ') : fallback || code; };
+
+async function shareSheet(code, title) {
+  const panel = document.createElement('div');
+  panel.innerHTML = '<p class="t-subhead t-2">Loading members…</p>';
+  const sheet = openSheet({ title: 'Share this book', content: panel });
+  const c = await db();
+  const { data: list, error } = c ? await c.rpc('book_share_pick', { p_file: code }) : { error: new Error('Sharing needs the online database') };
+  if (error) { panel.innerHTML = `<p class="auth__err">${esc(/book_share_pick/.test(error.message || '') ? 'Run migration 012 (book shares) in Supabase first.' : errText(error))}</p>`; return; }
+  const name = await codeTitle(code, title);
+  const chosen = new Set();
+  panel.innerHTML = `<p class="t-subhead t-2">The members you tick see <strong>${esc(name)}</strong> under My books. Their phone gets the book from NCERT and lays it out the same way. Your file is not sent, and nobody else sees the share.</p>
+    ${list.length > 8 ? '<input type="search" data-q placeholder="Find a nickname" aria-label="Find a nickname" class="mt-4">' : ''}
+    <div data-list class="mt-2">${list.length ? list.map((m) => `<label class="check" data-nick="${esc(m.nickname.toLowerCase())}"><input type="checkbox" value="${esc(m.id)}" ${m.shared ? 'checked disabled' : ''}><span class="grow">${esc(m.nickname)}</span><span class="t-footnote t-3">${m.shared ? 'shared' : esc(m.role === 'student' ? className(m.class) : m.role)}</span></label>`).join('') : '<p class="t-footnote t-2">No other approved members yet.</p>'}</div>
+    <button class="btn btn--block mt-4" type="button" data-go disabled>Share</button>`;
+  const btn = panel.querySelector('[data-go]');
+  panel.querySelector('[data-q]')?.addEventListener('input', (e) => { const q = e.target.value.trim().toLowerCase(); for (const r of panel.querySelectorAll('[data-nick]')) r.hidden = !!q && !r.dataset.nick.includes(q); });
+  panel.querySelector('[data-list]').addEventListener('change', (e) => {
+    if (e.target.type !== 'checkbox') return;
+    if (e.target.checked) chosen.add(e.target.value); else chosen.delete(e.target.value);
+    btn.disabled = !chosen.size; btn.textContent = chosen.size ? `Share with ${chosen.size}` : 'Share';
+  });
+  btn.addEventListener('click', async () => {
+    btn.disabled = true; btn.textContent = 'Sharing…';
+    const { data: n, error: err } = await c.rpc('book_share', { p_file: code, p_title: name.slice(0, 120), p_to: [...chosen] });
+    if (err) { toast(errText(err), { duration: 6000 }); btn.disabled = false; btn.textContent = 'Share'; return; }
+    haptic('success'); sheet.close(); toast(`Shared with ${n} member${n === 1 ? '' : 's'}`);
+  });
+}
+
+/** My books: books the admin or a teacher shared with this member (fetched from NCERT on tap). */
+async function showShares(box, onPhone) {
+  if (!box || !session()?.db) return;
+  try {
+    const c = await db(); if (!c) return;
+    const me = session().uid;
+    const { data: rows, error } = await c.from('book_shares').select('id, from_id, file, title, created_at').eq('to_id', me).order('created_at', { ascending: false });
+    if (error || !rows?.length) return;
+    const { data: who } = await c.from('members').select('id, nickname').in('id', [...new Set(rows.map((r) => r.from_id))]);
+    const nick = new Map((who || []).map((m) => [m.id, m.nickname]));
+    const items = await Promise.all(rows.map(async (r) => {
+      const have = onPhone.find((b) => b.file === r.file);
+      const t = await codeTitle(r.file, r.title);
+      const sub = `From ${nick.get(r.from_id) || 'your teacher'} · ${have ? 'on this phone' : 'tap Get to download it from NCERT'}`;
+      return `<div class="list__item has-leading"><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon('book')}</span><span class="list__body"><span class="list__title">${esc(t)}</span><span class="list__sub">${esc(sub)}</span></span><span class="list__trailing row" style="gap:var(--s-1)">${have ? `<a class="btn btn--plain btn--sm" href="${bookHref(have)}">Open</a>` : `<button class="btn btn--unit btn--sm" type="button" data-get="${esc(r.file)}" style="--unit:#2F6FDE">Get</button>`}<button class="icon-btn" type="button" data-drop="${esc(r.id)}" aria-label="Remove from Shared with you">${icon('x')}</button></span></div>`;
+    }));
+    box.innerHTML = `<div class="list__header">Shared with you</div><div class="list">${items.join('')}</div>`;
+    box.addEventListener('click', async (e) => {
+      const g = e.target.closest('[data-get]'); if (g) return getFromNcert(g.dataset.get);
+      const d = e.target.closest('[data-drop]'); if (!d) return;
+      const { error: err } = await c.from('book_shares').delete().eq('id', d.dataset.drop);
+      if (err) { toast(errText(err)); return; }
+      d.closest('.list__item').remove(); if (!box.querySelector('.list__item')) box.innerHTML = '';
+    });
+  } catch (e) { console.warn('shares', e); }
+}

@@ -484,3 +484,37 @@ export function matchSections(blocks, sections) {
   for (const p of pairs) if (!byBook.has(p.i) && !usedNotes.has(p.j)) { byBook.set(p.i, p.j); usedNotes.add(p.j); }
   return byBook; // book block index → notes section index
 }
+
+/* ---------- getting a book straight from NCERT ---------- */
+// The book comes from NCERT to this phone; ng never stores or serves it. A share between members carries only the
+// file code (book_shares, migration 012): each phone fetches its own copy from ncert.nic.in.
+export const ncertPdfUrl = (code) => `https://ncert.nic.in/textbook/pdf/${code}.pdf`;
+const DIRECT = 'ng.ncert.direct';
+/** false once NCERT's site has refused a direct fetch (asked again after a week). */
+export function ncertDirect() {
+  try { const v = JSON.parse(localStorage.getItem(DIRECT) || 'null'); return !(v && v.ok === false && Date.now() - v.at < 7 * 864e5); } catch { return true; }
+}
+/** Fetch one NCERT chapter PDF on this phone. Throws { blocked: true } when the site does not allow it. */
+export async function fetchNcert(code, onProgress) {
+  const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 60000);
+  let r;
+  try { r = await fetch(ncertPdfUrl(code), { mode: 'cors', credentials: 'omit', cache: 'no-store', signal: ac.signal }); }
+  catch (e) {
+    clearTimeout(t);
+    // a TypeError while online = the browser refused it (no CORS permission from ncert.nic.in)
+    if (navigator.onLine && !ac.signal.aborted) { try { localStorage.setItem(DIRECT, JSON.stringify({ ok: false, at: Date.now() })); } catch { /* ignore */ } throw Object.assign(new Error('NCERT does not allow direct downloads'), { blocked: true }); }
+    throw new Error(navigator.onLine ? 'NCERT took too long to answer' : 'You are offline');
+  }
+  try {
+    if (!r.ok) throw new Error(r.status === 404 ? 'NCERT has no file with this name' : `NCERT answered ${r.status}`);
+    const total = Number(r.headers.get('content-length')) || 0;
+    const parts = []; let got = 0;
+    const rd = r.body?.getReader?.();
+    if (rd) for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; onProgress?.(got, total); }
+    const blob = rd ? new Blob(parts, { type: 'application/pdf' }) : await r.blob();
+    const head = new Uint8Array(await blob.slice(0, 5).arrayBuffer());
+    if (String.fromCharCode(...head) !== '%PDF-') throw new Error('NCERT sent a page, not the PDF');
+    try { localStorage.setItem(DIRECT, JSON.stringify({ ok: true, at: Date.now() })); } catch { /* ignore */ }
+    return new File([blob], `${code}.pdf`, { type: 'application/pdf' });
+  } finally { clearTimeout(t); }
+}
