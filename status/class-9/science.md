@@ -38,14 +38,15 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 ## Done
 - **Setup (10 Dec 2026):** `data/classes.json` Science live (code 086); `subject.json` with all 13 chapters in strand units (Nature of science 0, Biology 24, Physics 24, Chemistry 20, Earth science 12: placeholders); provisional 80-mark pattern `data/patterns/class-9/science.json` (A 20×1 incl. 4 A–R, B 6×2, C 7×3, D 3×5, E 3×4 case).
 - **ch-07 Work, Energy, and Simple Machines (10 Dec 2026):** 13 sections in book order (work by a constant force + area under F–s graph; zero/positive/negative work; energy and the work-energy theorem; forms of energy; kinetic energy with derivation; potential energy incl. elastic and system PE, mgh; conservation of mechanical energy with free fall, pendulum, slide and escape ramp; power, watt, hp; simple machines, MA, pulley; inclined plane; lever, law of the lever, three classes; In the lab: law of the lever (beam balance); machines do not make energy, gharat, perpetual motion). Blocks: 7 ng-numerical, ng-graph (KE vs v), ng-derive (KE), 2 ng-figure (pendulum, lever) + 2 ng-draw, ng-steps (gharat), ng-compare, 5 ng-fill, 2 ng-explain, 2 ng-mnemonic; 2 plain figures + F–s graph figure. 26 questions (9 MCQ, 3 A–R, 5 vsa2, 5 sa3, 2 la5, 2 case), 11 cards, 20 new dictionary terms + a science sense on perpetual-motion-machine. Book enrichment boxes (Ready to Go Beyond) are covered briefly where they help (movable pulleys, energy transfer by heat/radiation).
+- **ch-09 Atomic Foundations of Matter (10 Dec 2026):** 11 sections in book order (mass in physical and chemical changes; law of conservation of mass; law of constant proportions incl. cinnabar; Dalton's atomic theory; how atoms combine; covalent bonds H₂, Cl₂, O₂, HCl, H₂O and naming with prefixes; ionic bonds, ions, NaCl crystal, naming, ion table; writing formulae by criss-cross; ionic vs covalent properties; In the lab: conservation of mass in a closed flask; molecular and formula unit mass + nuclear energy note). Blocks: 2 ng-numerical, ng-figure (water dot-and-cross) + ng-draw, 3 ng-steps (Dalton, NaCl with drawing, criss-cross), ng-compare, 7 ng-fill, 3 ng-explain, 3 ng-mnemonic; 3 plain figures (open vs closed flask, NaCl lattice, criss-cross). 26 questions (9 MCQ, 3 A–R, 5 vsa2, 5 sa3, 2 la5, 2 case), 10 cards, 16 new dictionary terms + links to atom, molecule, ion, precipitate and a science sense on crystal-lattice.
 
 ## Corrections
 - none yet
 
 ## Claimed
-- ch-09 · 2026-12-10 03:56 UTC
+- ch-11 · 2026-12-10 04:02 UTC
 
 ## What's next (in this order)
-1. ch-09 Atomic Foundations of Matter, then ch-11 Reproduction (Unit Test 2 on 11 Dec: ch-07, 09, 11)
+1. ch-11 Reproduction (Unit Test 2 on 11 Dec: ch-07, 09, 11)
 2. ch-08, ch-10, ch-12, ch-13, one per run
 3. ch-01 … ch-06 in book order.

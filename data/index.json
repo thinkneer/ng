@@ -218,11 +218,39 @@
                       "number": 9,
                       "title": "Atomic Foundations of Matter",
                       "unit": "chem",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Chemistry (placeholder 20 marks, shared by Ch 5, 8, 9); conservation-of-mass and constant-proportion numericals, dot-and-cross diagrams, criss-cross formulae and molecular / formula unit masses are favourite questions (estimate)",
+                      "summary": "Mass in changes · conservation of mass (Lavoisier) · constant proportions (Proust) · Dalton's atomic theory · molecules, octet, chemical bond · covalent bonds, naming · ionic bonds, ions, NaCl crystal · criss-cross formulae · ionic vs covalent · molecular and formula unit mass",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "numerical": 2,
+                        "steps": 3,
+                        "mnemonic": 3,
+                        "fill": 6,
+                        "figure": 1,
+                        "draw": 1,
+                        "compare": 1
+                      },
+                      "words": 3595,
+                      "read_minutes": 14,
+                      "cards": 10,
+                      "mnemonics": 3
                     }
                   ]
                 },
@@ -261,10 +289,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 13
               },
               "exam_mode": "built"

@@ -85,6 +85,30 @@
    "tip": "Outside poetry, a catalogue is a list of goods or books, like a shop's or a library's."
   },
   {
+   "id": "cation",
+   "word": "cation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAT-eye-un",
+   "short": "a positively charged ion",
+   "senses": [
+    {
+     "meaning": "An ion with a positive charge, formed when an atom loses one or more electrons.",
+     "example": "Na⁺ and Ca²⁺ are cations.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "opposites": [
+    "anion"
+   ],
+   "related": [
+    "ion"
+   ]
+  },
+  {
    "id": "cavitation",
    "word": "cavitation",
    "kind": "term",
@@ -124,6 +148,28 @@
    ],
    "related": [
     "tone"
+   ]
+  },
+  {
+   "id": "chemical-bond",
+   "word": "chemical bond",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEM-i-kul BOND",
+   "short": "the force that holds atoms together",
+   "senses": [
+    {
+     "meaning": "The force of attraction that holds atoms (or ions) together in a substance.",
+     "example": "Covalent and ionic bonds are two kinds of chemical bond.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "covalent-bond",
+    "ionic-bond"
    ]
   },
   {
@@ -667,6 +713,29 @@
    ]
   },
   {
+   "id": "covalent-bond",
+   "word": "covalent bond",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-VAY-lunt BOND",
+   "short": "a bond made by sharing electrons",
+   "senses": [
+    {
+     "meaning": "A chemical bond in which two atoms share one or more pairs of electrons.",
+     "example": "The two hydrogen atoms in H₂ are held by a covalent bond.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "chemical-bond",
+    "double-bond",
+    "ionic-bond"
+   ]
+  },
+  {
    "id": "coveted",
    "word": "coveted",
    "kind": "word",
@@ -847,6 +916,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The regular, repeating 3-D pattern of ions in an ionic crystal, drawn with the ions as points.",
+     "example": "In the sodium chloride lattice each ion has six neighbours of opposite charge.",
+     "subject": "science",
+     "classes": [
+      "9"
      ]
     }
    ],

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "conservation-mass",
+  "kind": "formula",
+  "title": "Law of conservation of mass",
+  "tex": "m_\\text{reactants}=m_\\text{products}",
+  "legend": [
+   "1789 = Lavoisier's law",
+   "gas = count it too"
+  ],
+  "back": "Mass is neither created nor destroyed in a reaction. An open flask loses mass only because gas escapes.",
+  "stars": 3
+ },
+ {
+  "id": "closed-flask",
+  "kind": "figure",
+  "title": "Open vs closed flask",
+  "svg": "ref: notes#closed-flask",
+  "back": "Open: CO₂ escapes, reading falls. Balloon tied on: gas trapped, reading same → mass conserved.",
+  "stars": 2,
+  "tags": [
+   "diagram",
+   "lab"
+  ]
+ },
+ {
+  "id": "constant-proportions",
+  "kind": "formula",
+  "title": "Law of constant proportions",
+  "tex": "\\text{H}:\\text{O}=1:8",
+  "legend": [
+   "Proust = gave it",
+   "ratio = by mass"
+  ],
+  "back": "A compound always has the same mass ratio of elements, whatever its source. Water 1 : 8, CO₂ 3 : 8.",
+  "stars": 3
+ },
+ {
+  "id": "dalton-postulates",
+  "kind": "process",
+  "title": "Dalton's atomic theory (1808)",
+  "back": "Matter is atoms; atoms are never made or destroyed in reactions; atoms join in fixed whole-number ratios.",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Atoms drawn as solid balls rearranging: two grey and one coloured ball before, the same balls joined after\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"40\" cy=\"55\" r=\"16\" class=\"uf\" fill-opacity=\"0.4\"/><circle cx=\"80\" cy=\"40\" r=\"10\"/><circle cx=\"80\" cy=\"72\" r=\"10\"/><path d=\"M110,55 H170 M162,49 L171,55 L162,61\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"55\" r=\"16\" class=\"uf\" fill-opacity=\"0.4\"/><circle cx=\"255\" cy=\"40\" r=\"10\"/><circle cx=\"255\" cy=\"70\" r=\"10\"/><text x=\"112\" y=\"96\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">atoms only rearrange</text></svg>"
+ },
+ {
+  "id": "water-covalent",
+  "kind": "figure",
+  "title": "Covalent bonds in water",
+  "svg": "ref: notes#water-covalent",
+  "back": "Two shared pairs (H–O–H) and two lone pairs on O. Oxygen gets 8 outer electrons, each H gets 2.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "nacl-formation",
+  "kind": "figure",
+  "title": "Ionic bond in NaCl",
+  "svg": "ref: notes#nacl-formation",
+  "back": "Na (2,8,1) gives 1 e⁻ → Na⁺; Cl (2,8,7) takes it → Cl⁻. Opposite charges attract: ionic bond.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "criss-cross",
+  "kind": "figure",
+  "title": "Criss-cross for Al₂O₃",
+  "svg": "ref: notes#criss-cross",
+  "back": "Cross the charge numbers, simplify, bracket repeated polyatomic ions: Al₂(SO₄)₃, Mg(OH)₂, MgO.",
+  "stars": 3
+ },
+ {
+  "id": "ionic-covalent",
+  "kind": "compare",
+  "title": "Ionic vs covalent",
+  "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Left: alternating plus and minus ions in a grid. Right: two atoms sharing a pair of electrons\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g font-size=\"16\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"40\">+</text><text x=\"50\" y=\"40\">−</text><text x=\"80\" y=\"40\">+</text><text x=\"20\" y=\"70\">−</text><text x=\"50\" y=\"70\">+</text><text x=\"80\" y=\"70\">−</text></g><circle cx=\"190\" cy=\"55\" r=\"26\" class=\"u\"/><circle cx=\"236\" cy=\"55\" r=\"26\" class=\"u\"/><circle cx=\"213\" cy=\"49\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"213\" cy=\"61\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"20\" y=\"108\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">ionic: transfer</text><text x=\"170\" y=\"108\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">covalent: share</text></svg>",
+  "back": "Ionic: crystals, dissolve in water, conduct when dissolved, high m.p. Covalent: molecules, don't conduct, low m.p.",
+  "stars": 3
+ },
+ {
+  "id": "prefix-ladder",
+  "kind": "mnemonic",
+  "title": "My Dog Tried To Pick Hay",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Six steps labelled 1 to 6 with prefixes mono to hexa\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,90 H50 V75 H95 V60 H140 V45 H185 V30 H230 V15 H290\" class=\"u\"/><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"14\" y=\"84\">mono</text><text x=\"60\" y=\"69\">di</text><text x=\"104\" y=\"54\">tri</text><text x=\"146\" y=\"39\">tetra</text><text x=\"190\" y=\"24\">penta</text><text x=\"238\" y=\"10\">hexa</text></g></svg>",
+  "back": "Mono 1, di 2, tri 3, tetra 4, penta 5, hexa 6. N₂O₅ = dinitrogen pentoxide; CO = carbon monoxide."
+ },
+ {
+  "id": "molecular-mass",
+  "kind": "formula",
+  "title": "Molecular / formula unit mass",
+  "tex": "\\begin{gathered}\\text{H}_2\\text{SO}_4\\\\=2+32+64=98\\,\\text{u}\\end{gathered}",
+  "legend": [
+   "u = atomic mass unit",
+   "brackets = multiply first"
+  ],
+  "back": "Add atomic masses of all atoms. Covalent: molecular mass. Ionic (NaCl, CaCO₃): formula unit mass.",
+  "stars": 3
+ }
+]
