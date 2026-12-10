@@ -133,7 +133,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         bar.style.width = (done * 100).toFixed(1) + '%';
       };
       let saveT;
-      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(posKey, f); if (!text) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
+      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(posKey, f); if (!text && cls) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
       const goTo = (n, animate = true) => {
         R.page = Math.max(0, Math.min(R.pages - 1, n));
         book.style.transition = animate && !reduced() ? '' : 'none';

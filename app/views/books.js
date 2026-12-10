@@ -4,7 +4,7 @@
 // and one tap to switch between the book and our notes at the same place.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
-import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert } from '../books.js';
+import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes } from '../books.js';
 import { session } from '../auth.js';
 import { db, errText } from '../db.js';
 
@@ -228,13 +228,13 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
       },
     } : null,
     jump,
-    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe, mixed: view === 'mixed' && notesSrc ? { src: notesSrc, colour, key: `${sub.id}/${ch.id}`, base: routeFor(cls.id, stream.id, sub.id, ch.id) } : null }); },
+    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe, segsOf: T.pages ? (n) => T.pages.find((pg) => pg.n === n)?.segs || [] : null, mixed: view === 'mixed' && notesSrc ? { src: notesSrc, colour, key: `${sub.id}/${ch.id}`, base: routeFor(cls.id, stream.id, sub.id, ch.id) } : null }); },
   };
   return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
 }
 
 /** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
-async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mixed = null }) {
+async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mixed = null, segsOf = null }) {
   const root = document.createElement('div');
   root.className = 'prose bk';
   root.style.setProperty('--unit', `#${colour}`);
@@ -245,6 +245,10 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
   }
   let chunk = 0, page = 0, html = '';
   const skipTitle = blocks.findIndex((b) => b.k === 'h1');
+  // NCERT's own pictures: found in the PDF on this phone and drawn in where they stand on the page
+  const pics = await findPictures(blocks, meta, segsOf).catch((e) => { console.warn('pictures', e); return new Map(); });
+  const picHtml = (q) => `<figure class="bk-img hl-skip" data-chunk="${chunk}" data-page="${q.p}" data-box="${[q.x0, q.y0, q.x1, q.y1].map((v) => v.toFixed(1)).join(',')}"${q.mask?.length ? ` data-mask="${q.mask.map((r) => r.map((v) => v.toFixed(0)).join(',')).join(';')}"` : ''}><button type="button" class="bk-img__ph" data-page="${q.p}" aria-label="${q.kind === 'eq' ? 'Equation' : 'Picture'} from page ${q.p}" style="aspect-ratio:${(q.x1 - q.x0).toFixed(0)}/${(q.y1 - q.y0).toFixed(0)}"></button></figure>`;
+  const flush = (p, y = Infinity) => { const list = pics.get(p) || []; while (list.length && list[0].y1 <= y + 2) html += picHtml(list.shift()); };
   // where each matched book heading's section ends: before the next heading of the same or a higher level
   const ends = new Map();
   for (const i of match.keys()) {
@@ -257,6 +261,8 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
   const aside = (j) => { const s = sections[j]; if (mixed && s) { used.add(j); return `<aside class="bk-mix hl-skip" data-chunk="${chunk}" data-mix="${j}"><div class="bk-mix__k">${icon('note')} Our notes · ${esc(s.heading)}</div><div class="bk-mix__body"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">Open in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; } if (!s?.breath) return ''; breathNodes.push(s.breath); return `<aside class="bk-link hl-skip" data-chunk="${chunk}"><div class="bk-link__k">${icon('bolt')} Our notes · in one breath</div><div class="bk-link__t" data-breath="${breathNodes.length - 1}"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">${esc(s.heading)} in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; };
   blocks.forEach((b, i) => {
     for (const m of ends.get(i) || []) html += aside(match.get(m));
+    if (b.p !== page && page) flush(page);
+    if (b.y != null && !(b.k === 'v' && !b.gap)) flush(b.p, b.y); // never inside a stanza
     if (i === skipTitle || b.k === 'label') return;
     if (b.k === 'h2' || b.k === 'h1' || b.k === 'sec') chunk++;
     if (b.p !== page) { const first = !page; page = b.p; if (!first) html += `<div class="bk-pg hl-skip" data-chunk="${chunk}"><button type="button" data-page="${page}">p. ${page}</button></div>`; }
@@ -266,11 +272,13 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     else if (b.k === 'h1' || b.k === 'h2') html += `<h2 id="bk-${i}"${c}>${t}</h2>`;
     else if (b.k === 'h3') html += `<h3 id="bk-${i}"${c}>${t}</h3>`;
     else if (b.k === 'fig') html += `<button type="button" class="bk-fig hl-skip" data-page="${b.p}"${c}>${icon('eye')}<span><span class="bk-fig__t">${t}</span><span class="bk-fig__s">See the figure on page ${b.p}</span></span></button>`;
+    else if (b.k === 'eq' && b.crop) html += picHtml({ ...b.crop, p: b.p, kind: 'eq' }).replace('<figure class="bk-img', '<figure class="bk-img bk-img--eq').replace('</figure>', `<figcaption class="sr-only">${t}</figcaption></figure>`);
     else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
     else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
     else if (b.who) html += `<p class="bk-speech"${c}><b class="bk-who hl-skip">${esc(b.who)}</b> ${t}</p>`; // a play: who speaks, then the speech
     else html += `<p${stanzas ? ' class="bk-stanza"' : ''}${c}>${t}</p>`;
   });
+  if (page) flush(page);
   for (const m of ends.get(blocks.length) || []) html += aside(match.get(m));
   // Mixed: our notes sections the textbook has no part for (characters, themes…) come after the text
   if (mixed) { const rest = sections.map((_, j) => j).filter((j) => !used.has(j)); if (rest.length) { html += `<h2 id="bk-more" class="bk-sec hl-skip" data-chunk="${++chunk}">More in our notes</h2>`; for (const j of rest) html += aside(j); } }
@@ -281,6 +289,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     const { inlineHTML } = await import('../markdown.js');
     await Promise.all([...root.querySelectorAll('[data-breath]')].map(async (n) => { const el = await inlineHTML(breathNodes[Number(n.dataset.breath)].replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1')); n.replaceChildren(...el.childNodes); }));
   }
+  if (root.querySelector('.bk-img')) drawPictures(root, meta);
   root._chunks = chunk + 1; root._done = new Set(Array.from({ length: chunk + 1 }, (_, k) => k));
   wirePages(root, meta);
   return root;
@@ -322,7 +331,7 @@ export async function openPage(meta, n) {
   let zoom = 1, cur = n, task = null;
   try {
     const fid = meta.pdf || meta.id;
-    if (docCache?.id !== fid) { docCache?.doc.destroy(); const blob = await books.pdf(meta); if (!blob) throw new Error('missing'); docCache = { id: fid, doc: await openPdf(blob) }; }
+    await getDoc(meta);
   } catch (e) { msg.textContent = navigator.onLine ? 'The original PDF is not on this phone any more.' : 'The page viewer is not saved on this phone yet. Open it once while online.'; return; }
   const doc = docCache.doc;
   const show = async (k) => {
@@ -571,4 +580,64 @@ function blockAt(h) {
     if (el.classList?.contains('prose')) break;
   }
   return -1;
+}
+
+/* ---------- NCERT's pictures and equations, cropped from the PDF on this phone ---------- */
+async function getDoc(meta) {
+  const fid = meta.pdf || meta.id;
+  if (docCache?.id !== fid) { docCache?.doc.destroy(); const blob = await books.pdf(meta); if (!blob) throw new Error('missing'); docCache = { id: fid, doc: await openPdf(blob) }; }
+  return docCache.doc;
+}
+/** Page → pictures to draw (sorted top to bottom), and a crop box on each equation block. */
+async function findPictures(blocks, meta, segsOf) {
+  const byPage = new Map();
+  for (const b of blocks) if (b.y != null) { const r = byPage.get(b.p) || { top: Infinity, bottom: -Infinity, list: [] }; r.top = Math.min(r.top, b.y - (b.z || 10)); r.bottom = Math.max(r.bottom, b.y1 ?? b.y); r.list.push(b); byPage.set(b.p, r); }
+  if (!byPage.size) return new Map();
+  const doc = await getDoc(meta);
+  const imgs = await pageImages(doc, [...byPage.keys()]);
+  // not a picture: a box with lines of text inside it (a page's background panel), or the same box on several pages (decoration)
+  const key = (q) => [q.x0, q.y0, q.x1, q.y1].map((v) => Math.round(v / 8)).join(',');
+  const seen = new Map(); for (const list of imgs.values()) for (const q of list) seen.set(key(q), (seen.get(key(q)) || 0) + 1);
+  const texty = (q, p) => (segsOf ? segsOf(p) : []).filter((g) => g.t.length > 15 && g.x0 >= q.x0 - 2 && g.x1 <= q.x1 + 2 && g.y >= q.y0 && g.y <= q.y1).length > 2;
+  for (const [p, list] of imgs) imgs.set(p, mergeBoxes(list.filter((q) => seen.get(key(q)) < 3 && !texty(q, p))));
+  const out = new Map();
+  for (const [p, r] of byPage) {
+    const page = await doc.getPage(p); const { width: W } = page.getViewport({ scale: 1 });
+    // only pictures between the chapter's first and last line on this page (not the exercises' pictures)
+    const list = (imgs.get(p) || []).filter((q) => q.y1 > r.top - 40 && q.y0 < r.bottom + 40).map((q) => ({ ...q, p }));
+    // a figure drawn with lines (no picture inside): the empty band above its caption
+    for (const f of r.list.filter((b) => b.k === 'fig')) {
+      if (list.some((q) => q.y1 <= f.y && q.y1 > f.y - 60)) continue;
+      const above = r.list.filter((b) => b !== f && (b.y1 ?? b.y) < f.y).map((b) => b.y1 ?? b.y);
+      const y0 = (above.length ? Math.max(...above) : r.top) + 6, y1 = f.y - (f.z || 10) - 2;
+      if (y1 - y0 > 50) list.push({ x0: W * 0.06, x1: W * 0.94, y0, y1, p });
+    }
+    // equations: the printed line itself, never the extracted text (symbols come out wrong)
+    for (const e of r.list.filter((b) => b.k === 'eq')) { const z = e.z || 10; e.crop = { x0: W * 0.06, x1: W * 0.94, y0: e.y - 1.25 * z, y1: (e.y1 ?? e.y) + 0.55 * z }; }
+    // the book's own text beside a picture is painted out of the crop (it is already in the reflowed text)
+    const segs = segsOf ? segsOf(p) : [];
+    for (const q of list) q.mask = segs.filter((g) => g.x1 > q.x0 && g.x0 < q.x1 && g.y + 0.35 * g.size > q.y0 && g.y - g.size < q.y1).map((g) => [g.x0 - 1, g.y - 1.05 * g.size, g.x1 + 1, g.y + 0.4 * g.size]);
+    if (list.length) out.set(p, list.sort((a, b) => a.y1 - b.y1));
+  }
+  return out;
+}
+/** Draw each picture when it comes near the screen (one page render per picture, kept as a small JPEG). */
+function drawPictures(root, meta) {
+  const draw = async (fig) => {
+    if (fig.dataset.drawn) return; fig.dataset.drawn = '1';
+    const [x0, y0, x1, y1] = fig.dataset.box.split(',').map(Number);
+    try {
+      const doc = await getDoc(meta);
+      const mask = (fig.dataset.mask || '').split(';').filter(Boolean).map((r) => r.split(',').map(Number));
+      const url = await cropPage(doc, Number(fig.dataset.page), { x0, y0, x1, y1 }, Math.min(720, root.clientWidth || 360), mask);
+      if (!url) return;
+      const img = new Image(); img.alt = fig.classList.contains('bk-img--eq') ? (fig.querySelector('figcaption')?.textContent || 'Equation') : `Picture from page ${fig.dataset.page}`;
+      img.src = url; img.decoding = 'async';
+      fig.querySelector('.bk-img__ph').replaceChildren(img); fig.classList.add('is-drawn');
+    } catch (e) { console.warn('crop', e); }
+  };
+  const figs = [...root.querySelectorAll('.bk-img')];
+  if (!('IntersectionObserver' in window)) { figs.forEach(draw); return; }
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); draw(e.target); } }), { rootMargin: '1200px 0px' });
+  figs.forEach((f) => io.observe(f));
 }

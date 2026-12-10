@@ -333,3 +333,11 @@
 .bk-mix__body .prose > :first-child { margin-top: 0; }
 .bk-mix .bk-link__a { margin-top: var(--s-2); }
 .rd__switch svg:last-child { width: 0.9em; height: 0.9em; opacity: .7; }
+/* NCERT's own pictures and equations, cropped from the student's PDF on the phone */
+.bk-img { margin: var(--s-5) 0; text-align: center; break-inside: avoid; }
+.bk-img__ph { display: block; width: 100%; max-width: 34rem; margin: 0 auto; padding: 0; border: 0; border-radius: var(--r-md); background: var(--fill); overflow: hidden; cursor: zoom-in; }
+.bk-img__ph img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.bk-img.is-drawn .bk-img__ph { background: #fff; }
+.bk-img--eq { margin: var(--s-3) 0; }
+.bk-img--eq .bk-img__ph { border-radius: var(--r-sm); }
+.rd[data-paper="dark"] .bk-img.is-drawn .bk-img__ph img, .rd[data-paper="night"] .bk-img.is-drawn .bk-img__ph img { filter: brightness(.88); }

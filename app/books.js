@@ -291,7 +291,7 @@ export function reflow(pages, recipe = null) {
   const blocks = [];
   let cur = null, prev = null, who = null, dir = '';
   const ends = (t) => /[.?!:;”"’')\]]$/.test(t);
-  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, ...(cur.gap ? { gap: true } : {}), ...(cur.who ? { who: cur.who } : {}) }); } cur = null; };
+  const push = () => { if (cur) { cur.t = cur.t.replace(/\s+/g, ' ').trim(); if (cur.t) blocks.push({ k: cur.k, t: cur.t, p: cur.p, y: cur.y, y1: cur.y1, z: cur.z, ...(cur.gap ? { gap: true } : {}), ...(cur.who ? { who: cur.who } : {}) }); } cur = null; };
   for (const pg of pages) {
     const rights = pg.segs.filter((s) => s.t.length > 30).map((s) => s.x1).sort((a, b) => a - b);
     const right = rights.length ? rights[Math.floor(rights.length * 0.9)] : pg.W;
@@ -307,7 +307,7 @@ export function reflow(pages, recipe = null) {
         // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
         const gap = prev && !pageStart ? s.y - prev.y : 0;
         if (cur?.k === 'v' && gap > 0 && gap < 1.5 * s.size && /^[a-z]/.test(s.t) && s.x0 > prev.x0 + 3 * body) join = true;
-        else { push(); cur = { k, t: s.t, p: pg.n, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0 }; prev = s; pageStart = false; continue; }
+        else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0 }; prev = s; pageStart = false; continue; }
       } else if (cur && cur.k === k && (k === 'p' || k === 'small')) {
         const gap = s.y - prev.y;
         if (pageStart || gap < 0) join = !ends(cur.t) || (play && !!cur.who); // a new page or column: carry on a sentence that did not finish (a play: the speech, until the next speaker)
@@ -322,7 +322,8 @@ export function reflow(pages, recipe = null) {
       }
       if (join) {
         cur.t = /[a-z]-$/.test(cur.t) && /^[a-z]/.test(s.t) ? cur.t.slice(0, -1) + s.t : `${cur.t} ${s.t}`;
-      } else { push(); cur = { k, t: s.t, p: pg.n }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; } who = null; dir = ''; }
+        if (pg.n === cur.p && s.y > cur.y1) cur.y1 = s.y; // (a paragraph that runs onto the next page keeps its first page’s lines)
+      } else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; } who = null; dir = ''; }
       prev = s; pageStart = false;
       if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3' && k !== 'v') { push(); }
     }
@@ -517,4 +518,65 @@ export async function fetchNcert(code, onProgress) {
     try { localStorage.setItem(DIRECT, JSON.stringify({ ok: true, at: Date.now() })); } catch { /* ignore */ }
     return new File([blob], `${code}.pdf`, { type: 'application/pdf' });
   } finally { clearTimeout(t); }
+}
+
+/* ---------- NCERT's own pictures, found and cropped on this phone ---------- */
+/** Where each image is painted on the given pages: Map(page → [{x0, y0, x1, y1}]) in page units (y down). Join pieces with mergeBoxes. */
+export async function pageImages(doc, pageNums) {
+  const lib = await pdfjs(), O = lib.OPS, U = lib.Util;
+  const out = new Map();
+  for (const n of pageNums) {
+    if (n < 1 || n > doc.numPages) continue;
+    const page = await doc.getPage(n);
+    const vp = page.getViewport({ scale: 1 });
+    let ops;
+    try { ops = await page.getOperatorList(); } catch { continue; }
+    const boxes = [], stack = [];
+    let m = vp.transform.slice();
+    const paint = () => {
+      const pts = [[0, 0], [1, 0], [0, 1], [1, 1]].map((q) => U.applyTransform(q, m));
+      const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
+      const b = { x0: Math.max(0, Math.min(...xs)), x1: Math.min(vp.width, Math.max(...xs)), y0: Math.max(0, Math.min(...ys)), y1: Math.min(vp.height, Math.max(...ys)) };
+      const w = b.x1 - b.x0, h = b.y1 - b.y0;
+      if (w >= 45 && h >= 45 && w * h < vp.width * vp.height * 0.85) boxes.push(b); // not specks, not a page background
+    };
+    for (let i = 0; i < ops.fnArray.length; i++) {
+      const f = ops.fnArray[i], a = ops.argsArray[i];
+      if (f === O.save) stack.push(m);
+      else if (f === O.restore) m = stack.pop() || m;
+      else if (f === O.transform) m = U.transform(m, a);
+      else if (f === O.paintFormXObjectBegin) { stack.push(m); if (a?.[0]) m = U.transform(m, a[0]); }
+      else if (f === O.paintFormXObjectEnd) m = stack.pop() || m;
+      else if (f === O.paintImageXObject || f === O.paintInlineImageXObject || f === O.paintImageMaskXObject || f === O.paintJpegXObject || f === O.paintImageXObjectRepeat) paint();
+    }
+    if (boxes.length) out.set(n, boxes.map((b) => ({ ...b, W: vp.width, H: vp.height })));
+    page.cleanup();
+  }
+  return out;
+}
+/** A part of a page as an image (object URL), drawn sharp for the screen. */
+export async function cropPage(doc, n, box, cssWidth = 360, mask = []) {
+  const page = await doc.getPage(n);
+  const w = box.x1 - box.x0, h = box.y1 - box.y0;
+  const scale = Math.min(4, Math.max(1.5, (cssWidth * (window.devicePixelRatio || 2)) / w));
+  const vp = page.getViewport({ scale });
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(w * scale); c.height = Math.ceil(h * scale);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+  ctx.translate(-box.x0 * scale, -box.y0 * scale);
+  await page.render({ canvasContext: ctx, viewport: vp }).promise;
+  ctx.fillStyle = '#fff'; for (const [a, b, c2, d] of mask) ctx.fillRect(a * scale, b * scale, (c2 - a) * scale, (d - b) * scale); // (still translated: page units × scale)
+  const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.86));
+  c.width = c.height = 0;
+  return blob ? URL.createObjectURL(blob) : null;
+}
+/** Pieces of one picture (tiles, a photo and its frame) become one box. */
+export function mergeBoxes(boxes) {
+  const merged = [];
+  for (const b of [...boxes].sort((p, q) => p.y0 - q.y0)) {
+    const o = merged.find((c) => b.x0 < c.x1 + 6 && b.x1 > c.x0 - 6 && b.y0 < c.y1 + 6 && b.y1 > c.y0 - 6);
+    if (o) { o.x0 = Math.min(o.x0, b.x0); o.y0 = Math.min(o.y0, b.y0); o.x1 = Math.max(o.x1, b.x1); o.y1 = Math.max(o.y1, b.y1); } else merged.push({ ...b });
+  }
+  return merged;
 }
