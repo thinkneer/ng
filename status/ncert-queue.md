@@ -13,9 +13,10 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Rotation (until the Class 12 boards, 27 Feb 2027):** A → B → A → C. Class 12 gets half the runs because its boards come first; Class 9 and Class 10 share the rest.
 **After 27 Feb 2027, or once lane A is empty:** B → C → D.
 
-**Next lane:** B
+**Next lane:** A
 
 ## Claimed
+- class-9 science ch-10 · 2026-12-10 13:50 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
