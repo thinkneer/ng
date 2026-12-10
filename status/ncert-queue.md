@@ -11,6 +11,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 - Skip an item listed under **Claimed** less than 3 hours ago; an older claim belongs to a failed run, so take it.
 - An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same class.
 - **Scope for now (Niyaz, 10 Dec 2026):** Class 9 → Class 10 → Class 11 **Science stream** → Class 12 **Science stream**. No Commerce or Humanities.
+- **Science and Maths focus:** see the standing rules at the top of `status/ncert-lessons.md` (Science written silently for a future doctor; Maths strong).
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 

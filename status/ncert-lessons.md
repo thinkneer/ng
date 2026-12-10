@@ -2,6 +2,10 @@
 
 _Niyaz: "on the go learn and improve note taking … leave notes for AI … so that when it comes to Class 10 the quality of notes improves." The NCERT task (`status/ncert-queue.md`) goes class by class, 9 → 10 → 11 → 12. Every run **reads this file first and applies it**, and **writes to it last**. CLAUDE.md always wins over a lesson; a lesson that seems to clash with CLAUDE.md goes under "Ideas for the Site chat" in the queue file instead._
 
+## Standing rules from Niyaz (apply every run; never move or condense these away)
+- **Science is written for a future doctor, silently** (10 Dec 2026). Class 9–10 Science and Class 11–12 Physics, Chemistry and Biology: write as if the student will one day study medicine. Deep concepts, not just exam lines; strong Biology and Chemistry foundations; links to the human body, health, disease, medicines and lab practice wherever they genuinely fit (e.g. sound → hearing and ultrasound, atoms → isotopes in scans, reproduction → human health). **Never say this on the site:** no mention of doctors, medicine as a career, NEET or entrance exams as the goal (CLAUDE.md §1 keeps entrance prep paused). It shows in the depth and the examples, not in words.
+- **Maths stays strong too.** Clear reasoning, enough worked examples and practice; it is not second to Science.
+
 ## Rules for this file
 - **Run notes:** 3–6 short lines per run, dated, under the newest-first list below. Write what you can now do better and why, in plain words, e.g. "I can now tell when a Class 9 student needs a worked example before the definition: …", "The Exploration books put the key activity in a box that pdftotext splits; anchor on the box title", "Students lose marks on …; a quick check right after the formula catches it".
 - Good notes are about: what made a section click (order, picture, analogy, story), what the book's layout needed in the recipe, mistakes you made and fixed (build, content-check, numbers), what a student of this class finds hard, which innovation worked, and what to carry into the next class.
