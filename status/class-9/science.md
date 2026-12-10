@@ -1,6 +1,6 @@
 # Class 9 · Science — status
 
-_School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the school on the CBSE syllabus; internal assessment 20 (practicals and lab work, as the school sets). Syllabus 2026–27. Not started yet: the scheduled Class 9 run sets the subject up and writes ch-01 when Maths is finished (see `status/class-9/roadmap.md`)._
+_School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the school on the CBSE syllabus; internal assessment 20 (practicals and lab work, as the school sets). Syllabus 2026–27. Moved to the front of the queue on 10 Dec 2026 (school exam 11 Dec covers ch-07 to ch-13): setup + ch-07 first (see `status/class-9/roadmap.md`)._
 
 ## Book (contents checked 8 Dec 2026 against the PDF)
 **New NCERT book from 2026–27: *Exploration*, Textbook of Science for Grade 9** (first edition April 2026), 13 chapters integrating physics, chemistry, biology and earth science. It replaces the old Class 9 *Science* book; put the old book in `subject.json → not_in_syllabus`.
@@ -41,6 +41,10 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 ## Corrections
 - none yet
 
+## Claimed
+- ch-07 · 2026-12-10 03:45 UTC
+
 ## What's next (in this order)
-1. Setup + ch-01 Exploration: Entering the World of Secondary Science
-2. ch-02 … ch-13 in book order, one per run.
+1. Setup + ch-07 Work, Energy, and Simple Machines (exam chapters first)
+2. ch-08, ch-09, ch-10, ch-11, ch-12, ch-13, one per run
+3. ch-01 … ch-06 in book order.
