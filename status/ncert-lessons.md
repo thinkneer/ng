@@ -1,0 +1,25 @@
+# NCERT lessons · notes from each run to the next (admin decision, 10 Dec 2026)
+
+_Niyaz: "on the go learn and improve note taking … leave notes for AI … so that when it comes to Class 10 the quality of notes improves." The NCERT task (`status/ncert-queue.md`) goes class by class, 9 → 10 → 11 → 12. Every run **reads this file first and applies it**, and **writes to it last**. CLAUDE.md always wins over a lesson; a lesson that seems to clash with CLAUDE.md goes under "Ideas for the Site chat" in the queue file instead._
+
+## Rules for this file
+- **Run notes:** 3–6 short lines per run, dated, under the newest-first list below. Write what you can now do better and why, in plain words, e.g. "I can now tell when a Class 9 student needs a worked example before the definition: …", "The Exploration books put the key activity in a box that pdftotext splits; anchor on the box title", "Students lose marks on …; a quick check right after the formula catches it".
+- Good notes are about: what made a section click (order, picture, analogy, story), what the book's layout needed in the recipe, mistakes you made and fixed (build, content-check, numbers), what a student of this class finds hard, which innovation worked, and what to carry into the next class.
+- No book text, no Drive ids, no personal details. One idea per line.
+- **Condense** every 8th run, or when Run notes pass about 40 lines: fold them into **Lessons** (merge repeats, drop what is now routine, keep the sharpest wording), then delete the folded notes. Keep the whole file under about 6 KB.
+- Before moving to a new class, write a short **Carry into Class N** block under Lessons: what changes for older students (depth, pace, board weighting, derivations) and what stays.
+
+## Lessons (condensed; apply every run)
+### Sources and tools
+- Drive's download limit is about 10 MB: big Science PDFs (Exploration, Class 9) fail `download_file_content`. Then read with `read_file_content` (text only) and say in the recipe row that `reflow()` was not run; try again when a smaller copy exists.
+- Maths and Science books: use the recipe flag `"maths": true` (Reader changes, 10 Dec) so pieces of printed equations become one *Equation (n)* line.
+
+### Writing notes
+- Innovations now have homes (CLAUDE.md §4h, 10 Dec): discovery cards and side notes in notes.md, `ng-lab` living diagrams (lens-bench, field-lines), `sheets.md` derivation sheets and famous problems, the subject's `timeline.json`. Use these before inventing a new format.
+- Error-clinic boxes (three wrong answers and why) and living graphs (`ng-graph` with sliders) were the first two innovations tried (Class 12 Physics ch-01, Class 9 Science ch-10); judge them in later runs and say which students would use.
+
+### Carry into Class 10
+_(write when Class 9 is finished)_
+
+## Run notes (newest first)
+- 2026-12-10 · seeded from the first two runs (Class 12 Physics ch-01 NCERT pass, Class 9 Science ch-10 new chapter); see the Run log in `status/ncert-queue.md`.

@@ -2,31 +2,62 @@
 
 _Niyaz, 10 Dec 2026: NCERT class and subject content gets most of the effort. **One** scheduled task, "ng: NCERT notes, Classes 9–12", runs **every 3 hours** and always moves forward through this file. It replaces the Class 9 task. Library, Feynman, HVAC and IELTS run on their own weekly tasks and are not in this queue._
 
-Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google Drive (folder NCERT → Class 9 / 10 / 11 / 12), write the chapter or upgrade it, find what is missing and add something new, and write the chapter's PDF-to-text recipe (`book.json`) for that book's layout. Then tick the item, set **Next lane** and push.
+Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google Drive (folder NCERT → Class 9 / 10 / 11 / 12), write the chapter or upgrade it, find what is missing and add something new, and write the chapter's PDF-to-text recipe (`book.json`) for that book's layout. Then tick the item, write what it learnt in `status/ncert-lessons.md`, and push.
+
+**Class by class (Niyaz, 10 Dec 2026, evening):** finish all of Class 9, then Class 10, then Class 11, then Class 12. No more alternating. The point is to learn on the way: every run reads `status/ncert-lessons.md` first and leaves notes for the next run, so the notes get better as the queue climbs from Class 9 to Class 12.
 
 ## How a run picks its item
-- Lanes take turns in the order of **Rotation**; the run takes the first unticked item of the lane named in **Next lane**, then sets Next lane to the following lane of the rotation. An empty lane is skipped.
+- **Lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
 - Skip an item listed under **Claimed** less than 3 hours ago; an older claim belongs to a failed run, so take it.
-- An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same lane.
+- An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same class.
 - When every lane is empty, the task switches itself off and says so.
+- (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Rotation (until the Class 12 boards, 27 Feb 2027):** A → B → A → C. Class 12 gets half the runs because its boards come first; Class 9 and Class 10 share the rest.
-**After 27 Feb 2027, or once lane A is empty:** B → C → D.
-
-**Next lane:** A
+**Next lane:** Class 9
 
 ## Claimed
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
+0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
 2. **Read our notes** (the chapter if it exists, and the chapter before it). Write down what is missing against the book (sections, figures, activities, exercise questions) and against CLAUDE.md §4d. Fill every gap.
-3. **New chapter** (lanes B, C, D): all six files, as the subject's status file "Conventions" say. **Existing chapter** (lane A): a detailed NCERT pass like Biology ch-01/02 and Chemistry ch-04/05: an NCERT map line under every `##` (sections, figures, exercise questions pointed to), the missing ideas in our own words, own figures with pins, `ng-draw`/`ng-derive`/`ng-explain` where the book asks students to draw, derive or explain, questions to about 25 with answer-script answers, deck kept at 8–15 cards.
-4. **Innovate once per chapter**, inside the blocks the app already has: a living diagram (`ng-steps` or `ng-graph` that shows the idea moving), a discovery card (where the idea came from), a printable derivation or diagram sheet, a common-error clinic (three wrong answers and why), a famous problem, a big-ideas timeline. Technical pages stay clean (no ornate decoration; that look is only for poems and literature). Say in the status file what was tried. An idea that needs new app code goes under **Ideas for the Site chat** below, not into the app.
+3. **New chapter** (Classes 9, 10, 11): all six files, as the subject's status file "Conventions" say. **Existing chapter** (Class 12, and Class 10 Maths): a detailed NCERT pass like Biology ch-01/02 and Chemistry ch-04/05: an NCERT map line under every `##` (sections, figures, exercise questions pointed to), the missing ideas in our own words, own figures with pins, `ng-draw`/`ng-derive`/`ng-explain` where the book asks students to draw, derive or explain, questions to about 25 with answer-script answers, deck kept at 8–15 cards.
+4. **Innovate once per chapter**, inside what the app already has (CLAUDE.md §4h technical extras first: discovery cards, `ng-lab`, `sheets.md`, `timeline.json`; or): a living diagram (`ng-steps` or `ng-graph` that shows the idea moving), a discovery card (where the idea came from), a printable derivation or diagram sheet, a common-error clinic (three wrong answers and why), a famous problem, a big-ideas timeline. Technical pages stay clean (no ornate decoration; that look is only for poems and literature). Say in the status file what was tried. An idea that needs new app code goes under **Ideas for the Site chat** below, not into the app.
 5. **Recipe** (`book.json`, `status/ncert-books.md`): pages, start/end anchors (≤ 6 words), `skip` boxes, `sections` mapped to our `##` headings, `columns` / `verse` / `stanzas` / `play` as the layout needs. Check it with the real `reflow()` on the downloaded PDF and on a 390 px screen. Add the row to the Recipes table there.
 6. **Extraction logic** (admin decision, 10 Dec 2026: an exception to CLAUDE.md §6 for this task only). When a book's layout cannot be expressed in `book.json` (two columns with side boxes, Hindi conjuncts, tables, margin notes, equations), the run may improve `reflow()` / `fileCode()` in `app/books.js` and `schemas/book.schema.json`, keeping the change small: output for the earlier recipes of that book family must not change (compare before/after), `node tests/smoke.mjs` passes, `CACHE_VERSION` in `sw.js` is bumped. Record the change under **Reader changes** in `status/ncert-books.md`. Nothing else in `/app`, `/styles`, `index.html` is touched.
 7. `build-index` 0 warnings; `content-check <subject> <chapter> --class=<N>` 0 FAIL / 0 WARN; commit `<subject> (class N): <chapter> …`; update the subject's status file and tick the item here.
+8. **Leave notes for the next run** in `status/ncert-lessons.md` (rules at the top of that file): 3–6 short lines under **Run notes**, what this chapter taught you about writing better notes. Every 8th run (or when Run notes pass about 40 lines) condense them into **Lessons**, so the file stays under about 6 KB.
 
-## Lane A · Class 12 Science: detailed NCERT pass + recipe (boards from 16 Feb)
+## Class 9 (lane B): new chapters, every subject
+Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap.md`.
+- [x] science ch-07 · [x] ch-08 · [x] ch-09 · [x] ch-11
+- [x] science ch-10
+- [ ] science ch-12
+- [ ] science ch-13
+- [ ] science ch-01
+- [ ] science ch-02
+- [ ] science ch-03
+- [ ] science ch-04
+- [ ] science ch-05
+- [ ] science ch-06
+- [ ] english poem-08
+- [ ] maths setup + ch-01
+- [ ] maths ch-02 … ch-14, one per run (split into items when reached)
+- [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
+- [ ] hindi setup + ch-01, then ch-02 … ch-12
+
+## Class 10 (lane C): every subject
+Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`.
+- [ ] science setup + ch-01 (then one chapter per run in book order; split into items when reached)
+- [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
+- [ ] social-science setup + every chapter, one per run (split into items when reached)
+- [ ] english setup (First Flight + Footprints without Feet) + every text, one per run
+- [ ] hindi setup + every chapter, one per run
+
+## Class 11 (lane D): every subject
+- [ ] physics setup + ch-01, then chemistry, maths, biology, english-core (one chapter per run, book order)
+
+## Class 12 (lane A): detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
 - [x] physics ch-01
 - [ ] physics ch-02
@@ -79,35 +110,6 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] biology ch-12
 - [ ] biology ch-13
 - [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
-
-## Lane B · Class 9: new chapters (school exams; Unit Test 2 chapters done)
-Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap.md`.
-- [x] science ch-07 · [x] ch-08 · [x] ch-09 · [x] ch-11
-- [x] science ch-10
-- [ ] science ch-12
-- [ ] science ch-13
-- [ ] science ch-01
-- [ ] science ch-02
-- [ ] science ch-03
-- [ ] science ch-04
-- [ ] science ch-05
-- [ ] science ch-06
-- [ ] english poem-08
-- [ ] maths setup + ch-01
-- [ ] maths ch-02 … ch-14, one per run (split into items when reached)
-- [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
-- [ ] hindi setup + ch-01, then ch-02 … ch-12
-
-## Lane C · Class 10: boards (Maths 17 Feb; others from late Feb)
-Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`.
-- [ ] science setup + ch-01 (then one chapter per run in book order; split into items when reached)
-- [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
-- [ ] social-science setup + first chapter
-- [ ] english setup (First Flight + Footprints without Feet) + first chapter
-- [ ] hindi setup + first chapter
-
-## Lane D · Class 11 (joins after 27 Feb 2027)
-- [ ] physics setup + ch-01, then chemistry, maths, biology, english-core (one chapter per run, book order)
 
 ## Ideas for the Site chat
 _(ideas a run had that need new app code; the Site chat picks them up)_
