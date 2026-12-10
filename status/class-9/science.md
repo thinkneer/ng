@@ -44,6 +44,9 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 ## Corrections
 - none yet
 
+## Claimed
+- ch-08 · 2026-12-10 06:45 UTC
+
 ## What's next (in this order)
 Unit Test 2 chapters (ch-07, 09, 11) are done.
 1. ch-08, ch-10, ch-12, ch-13, one per run
