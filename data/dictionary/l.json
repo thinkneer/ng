@@ -100,6 +100,28 @@
    ]
   },
   {
+   "id": "lepton",
+   "word": "lepton",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LEP-ton",
+   "short": "a light particle such as the electron or neutrino",
+   "senses": [
+    {
+     "meaning": "A member of the family of light particles that includes the electron and the neutrino; the number of leptons minus antileptons never changes.",
+     "example": "In beta decay a neutron gives out a lepton (an electron) and an antineutrino.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "baryon",
+    "conserved-quantity"
+   ]
+  },
+  {
    "id": "lever",
    "word": "lever",
    "kind": "term",
@@ -113,6 +135,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A bar on a pivot; tipping it moves each end in proportion to its distance from the pivot, so weight × height balances when W₁a = W₂b.",
+     "example": "A 2 kg load 1 m from the pivot balances a 1 kg load 2 m away on a lever.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],
@@ -175,6 +205,29 @@
      "meaning": "To make a person feel happier or more hopeful.",
      "example": "A call from an old friend lifted my spirits after a long day."
     }
+   ]
+  },
+  {
+   "id": "light-year",
+   "word": "light-year",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LYT-yeer",
+   "short": "the distance light travels in a year, 9.46 × 10¹⁵ m",
+   "senses": [
+    {
+     "meaning": "A unit of distance, not of time: how far light travels in one year, about 9.46 × 10¹⁵ m.",
+     "example": "Light from a star 100 light-years away left it a century ago.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "tip": "A light-year measures distance, not time.",
+   "related": [
+    "parsec",
+    "astronomical-unit"
    ]
   },
   {

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pendulum",
+    "kind": "figure",
+    "title": "A simple pendulum",
+    "svg": "ref: notes#l05-pendulum",
+    "back": "One swing there and back is the period T. It depends on L and g, not on the mass or a small swing's size.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "parallax",
+    "kind": "figure",
+    "title": "Parallax of a nearby star",
+    "svg": "ref: notes#l05-parallax",
+    "back": "Seen from opposite sides of the orbit, a near star shifts against far stars. Half the shift is p; d = 1/p parsecs.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "distance-ladder",
+    "kind": "process",
+    "title": "The ladder of distances",
+    "tex": "\\begin{gathered}\\text{ruler}\\to\\text{echo}\\\\\\to\\text{parallax}\\\\\\to\\text{brightness}\\end{gathered}",
+    "back": "Surveying, then radar and laser echoes, then parallax, then standard candles. Each rung is calibrated on the one below.",
+    "stars": 2
+  },
+  {
+    "id": "pendulum-period",
+    "kind": "formula",
+    "title": "Period of a pendulum",
+    "tex": "T=2\\pi\\sqrt{L/g}",
+    "legend": [
+      "L = length in m",
+      "g = 9.8 m/s²"
+    ],
+    "back": "1 m gives 2.0 s on Earth. Four times the length, twice the period.",
+    "stars": 3
+  },
+  {
+    "id": "decay-left",
+    "kind": "formula",
+    "title": "Fraction of an isotope left",
+    "tex": "\\dfrac{N}{N_0}=\\left(\\tfrac12\\right)^{t/T_{1/2}}",
+    "legend": [
+      "t = time passed",
+      "T₁/₂ = half-life"
+    ],
+    "back": "Uranium-238 (4.5 billion years) dates the oldest rocks; carbon-14 dates wood and bone.",
+    "stars": 3
+  },
+  {
+    "id": "parsec-rule",
+    "kind": "formula",
+    "title": "Distance from parallax",
+    "tex": "d=\\dfrac{1}{p}",
+    "legend": [
+      "d = distance in parsecs",
+      "p = parallax in arcsec"
+    ],
+    "back": "1 parsec = 3.09 × 10¹⁶ m = 3.26 light-years.",
+    "stars": 3
+  },
+  {
+    "id": "beam-fraction",
+    "kind": "formula",
+    "title": "Fraction of a beam stopped",
+    "tex": "\\text{fraction}\\approx n\\sigma x",
+    "legend": [
+      "n = nuclei per m³",
+      "σ = πr², target area",
+      "x = thickness"
+    ],
+    "back": "Measure the fraction, find σ and so the nuclear radius: a few femtometres.",
+    "stars": 2
+  },
+  {
+    "id": "caesium",
+    "kind": "compare",
+    "title": "Earth vs caesium as a clock",
+    "tex": "1\\ \\text{s}=9\\,192\\,631\\,770\\ \\text{cycles}",
+    "back": "The Earth slows (tides) and wobbles. Caesium atoms are identical everywhere and never age: the standard since 1967.",
+    "stars": 2
+  },
+  {
+    "id": "time-ladder",
+    "kind": "compare",
+    "title": "A ladder of times",
+    "tex": "\\begin{gathered}10^{-24}\\ \\text{s}\\ \\text{(nucleus)}\\\\1\\ \\text{s}\\ \\text{(heartbeat)}\\\\10^{10}\\ \\text{yr}\\ \\text{(universe)}\\end{gathered}",
+    "back": "About 40 powers of ten, from light crossing a nucleus to the age of the universe.",
+    "stars": 2
+  },
+  {
+    "id": "size-ladder",
+    "kind": "compare",
+    "title": "A ladder of sizes",
+    "tex": "\\begin{gathered}10^{-15}\\ \\text{m}\\ \\text{(nucleus)}\\\\10^{-10}\\ \\text{m}\\ \\text{(atom)}\\\\10^{26}\\ \\text{m}\\ \\text{(galaxies)}\\end{gathered}",
+    "back": "Nuclei by scattering, atoms by X-ray diffraction, stars by parallax, galaxies by brightness.",
+    "stars": 2
+  },
+  {
+    "id": "nanosecond-ruler",
+    "kind": "mnemonic",
+    "title": "One nanosecond, one ruler",
+    "tex": "c\\times1\\ \\text{ns}\\approx30\\ \\text{cm}",
+    "back": "Light goes about 30 cm, a school ruler, in a billionth of a second.",
+    "stars": 2
+  },
+  {
+    "id": "parsec-mnemonic",
+    "kind": "mnemonic",
+    "title": "Small shift, far star",
+    "svg": "ref: notes#l05-parallax",
+    "back": "Distance in parsecs is one over the parallax in arcseconds; 1 parsec ≈ 3.26 light-years.",
+    "stars": 2
+  }
+]

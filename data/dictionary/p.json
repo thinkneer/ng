@@ -58,6 +58,28 @@
    "use": "Quote it in answers on the poem's extended metaphor, or to open a descriptive piece or article on gardens and nature as art."
   },
   {
+   "id": "parallax",
+   "word": "parallax",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PA-ruh-laks",
+   "short": "the apparent shift of a near object seen from two places",
+   "senses": [
+    {
+     "meaning": "The apparent shift in the position of a nearby object against a far background when it is seen from two different places; a star's parallax gives its distance.",
+     "example": "Your finger shows parallax when you look at it with one eye and then the other.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "parsec",
+    "triangulation"
+   ]
+  },
+  {
    "id": "paraphrase",
    "word": "paraphrase",
    "kind": "word",
@@ -76,6 +98,29 @@
    ],
    "related": [
     "synonym"
+   ]
+  },
+  {
+   "id": "parsec",
+   "word": "parsec",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAR-sek",
+   "short": "the distance of a star with a parallax of one arcsecond, 3.26 light-years",
+   "senses": [
+    {
+     "meaning": "A unit of distance: how far away a star must be for its parallax, using the Sun–Earth distance as baseline, to be one second of arc; 3.09 × 10¹⁶ m or 3.26 light-years.",
+     "example": "The nearest star beyond the Sun is about 1.3 parsecs away.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "parallax",
+    "light-year",
+    "astronomical-unit"
    ]
   },
   {
@@ -206,6 +251,53 @@
    ]
   },
   {
+   "id": "pendulum",
+   "word": "pendulum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PEN-dyoo-lum",
+   "short": "a weight on a string or rod that swings to and fro",
+   "senses": [
+    {
+     "meaning": "A weight hung from a fixed point so that it can swing freely; for small swings its period, 2π√(L/g), hardly depends on the size of the swing, which makes it a good clock.",
+     "example": "A pendulum about 99 cm long takes one second for each swing.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "period"
+   ]
+  },
+  {
+   "id": "period",
+   "word": "period",
+   "kind": "word",
+   "pos": "noun",
+   "say": "PEER-ee-ud",
+   "short": "a length of time; in physics, the time of one full repeat",
+   "senses": [
+    {
+     "meaning": "A length of time, or one of the timed lessons in a school day.",
+     "example": "We have physics in the third period."
+    },
+    {
+     "meaning": "In physics, the time taken for one complete cycle of a repeating motion, such as one swing of a pendulum there and back.",
+     "example": "A 1 m pendulum has a period of about 2 s.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "pendulum",
+    "frequency"
+   ]
+  },
+  {
    "id": "permittivity",
    "word": "permittivity",
    "kind": "term",
@@ -248,6 +340,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A machine that would lift weights or do work for ever with no input; because none exists, no machine can beat a reversible one.",
+     "example": "If one pulley could lift more than a reversible one, the two together would make a perpetual motion machine.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ]

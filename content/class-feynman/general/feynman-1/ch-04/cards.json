@@ -1,0 +1,132 @@
+[
+  {
+    "id": "lever",
+    "kind": "figure",
+    "title": "A balanced lever",
+    "svg": "ref: notes#l04-lever",
+    "back": "Tip it: the 2 kg end rises h, the 1 kg end falls 2h. Weight × height is unchanged, so W₁a = W₂b.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ramp",
+    "kind": "figure",
+    "title": "A smooth ramp",
+    "svg": "ref: notes#l04-ramp",
+    "back": "F × L = W × h, so a 10 m ramp rising 2 m needs only one fifth of the weight.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "no-free-lift",
+    "kind": "process",
+    "title": "Why no machine beats a reversible one",
+    "svg": "ref: notes#l04-lever",
+    "back": "If A lifted higher, run A forwards and reversible B backwards: a weight is raised for nothing. That is perpetual motion, so A is impossible.",
+    "stars": 2,
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "conservation",
+    "kind": "formula",
+    "title": "Conservation of energy",
+    "tex": "\\begin{gathered}\\text{KE}+\\text{PE}+\\ldots\\\\=\\text{constant}\\end{gathered}",
+    "legend": [
+      "KE = energy of motion",
+      "PE = stored energy"
+    ],
+    "back": "For a closed system the total never changes. A missing amount means an uncounted form.",
+    "stars": 3
+  },
+  {
+    "id": "pe",
+    "kind": "formula",
+    "title": "Gravitational potential energy",
+    "tex": "\\text{PE}=mgh",
+    "legend": [
+      "m = mass in kg",
+      "g = 9.8 m/s²",
+      "h = height in m"
+    ],
+    "back": "Weight × height. The zero level is your choice; only changes matter.",
+    "stars": 3
+  },
+  {
+    "id": "ke",
+    "kind": "formula",
+    "title": "Kinetic energy",
+    "tex": "\\text{KE}=\\tfrac12mv^2",
+    "legend": [
+      "m = mass in kg",
+      "v = speed in m/s"
+    ],
+    "back": "From mgh with v² = 2gh. Twice the speed, four times the energy.",
+    "stars": 3
+  },
+  {
+    "id": "fall-speed",
+    "kind": "formula",
+    "title": "Speed after a fall",
+    "tex": "v=\\sqrt{2gh}",
+    "legend": [
+      "h = height fallen",
+      "g = 9.8 m/s²"
+    ],
+    "back": "Mass cancels: a 5 m drop gives 9.9 m/s for a coconut or a pebble.",
+    "stars": 3
+  },
+  {
+    "id": "spring",
+    "kind": "formula",
+    "title": "Energy in a spring",
+    "tex": "\\text{PE}=\\tfrac12kx^2",
+    "legend": [
+      "k = spring constant, N/m",
+      "x = stretch in m"
+    ],
+    "back": "Double the stretch, four times the stored energy.",
+    "stars": 2
+  },
+  {
+    "id": "mass-energy",
+    "kind": "formula",
+    "title": "Mass-energy",
+    "tex": "E=mc^2",
+    "legend": [
+      "m = mass in kg",
+      "c = 3.00 × 10⁸ m/s"
+    ],
+    "back": "One gram of mass is 9 × 10¹³ J. Mass is one more hiding place of energy.",
+    "stars": 2
+  },
+  {
+    "id": "forms",
+    "kind": "mnemonic",
+    "title": "Nine forms of energy",
+    "back": "Good Kids Share Hot Chai; Every Relative Must Nod: gravitational, kinetic, spring, heat, chemical, electrical, radiant, mass, nuclear.",
+    "stars": 2,
+    "tex": "\\text{G K S H C · E R M N}"
+  },
+  {
+    "id": "conserved",
+    "kind": "mnemonic",
+    "title": "The conserved quantities",
+    "back": "Every Monday, Aunty Counts Bangles Lightly: energy, momentum, angular momentum, charge, baryon number, lepton number.",
+    "stars": 2,
+    "tex": "\\text{E M A C B L}"
+  },
+  {
+    "id": "pe-ke",
+    "kind": "compare",
+    "title": "PE and KE as a stone falls",
+    "svg": "<svg viewBox=\"0 0 300 130\" role=\"img\" aria-label=\"As a body falls, a falling straight line for potential energy and a rising straight line for kinetic energy cross, under a flat line for the total\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M30,110 H280 M30,110 V10\"/><path d=\"M30,20 H270\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M30,24 L270,108\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M30,108 L270,24\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"14\" text-anchor=\"middle\">total</text><text x=\"60\" y=\"56\">PE</text><text x=\"225\" y=\"56\">KE</text><text x=\"155\" y=\"127\" text-anchor=\"middle\">distance fallen</text></g></svg>",
+    "back": "PE falls in a straight line, KE rises in a straight line, the total stays flat. KE is never negative; PE can be.",
+    "stars": 3
+  }
+]

@@ -211,6 +211,28 @@
    ]
   },
   {
+   "id": "elastic-potential-energy",
+   "word": "elastic potential energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LAS-tik puh-TEN-shul EN-er-jee",
+   "short": "energy stored in a stretched or squeezed spring, ½kx²",
+   "senses": [
+    {
+     "meaning": "Energy stored in a body that has been stretched, squeezed or bent; for a spring stretched by x it is ½kx².",
+     "example": "A drawn bowstring holds elastic potential energy that becomes the arrow's kinetic energy.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "potential-energy",
+    "energy"
+   ]
+  },
+  {
    "id": "elation",
    "word": "elation",
    "kind": "word",
@@ -225,6 +247,27 @@
    ],
    "opposites": [
     "despondence"
+   ]
+  },
+  {
+   "id": "electric-charge",
+   "word": "electric charge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trik CHARJ",
+   "short": "the property that makes a particle feel electric forces",
+   "senses": [
+    {
+     "meaning": "The property of a particle that makes it push or pull other charges, positive or negative; the total charge of a closed system never changes.",
+     "example": "An electron carries a negative electric charge.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "conserved-quantity"
    ]
   },
   {
@@ -581,6 +624,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In Feynman's lectures, a number worked out by a different formula for each form (motion, height, heat, mass and more) whose total for a closed system never changes; nobody can say what energy is in itself.",
+     "example": "When the stone falls, energy moves from the height formula to the motion formula, and the sum stays the same.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],
