@@ -325,3 +325,11 @@
 /* My books: the two-tap way to get a book from NCERT */
 .bk-steps { margin: 0; padding-left: 1.4em; display: grid; gap: var(--s-3); }
 .bk-steps li { display: grid; gap: var(--s-1); justify-items: start; }
+/* Mixed view: the textbook part, then our notes on it (a calm card, sans text, so the two never blur) */
+.bk-mix { margin: var(--s-5) 0 var(--s-8); padding: var(--s-4) var(--s-4) var(--s-3); border: 1px solid color-mix(in srgb, var(--unit, var(--accent)) 30%, transparent); border-left: 4px solid var(--unit, var(--accent)); border-radius: var(--r-md); background: var(--fill); font-family: var(--font-sans); }
+.bk-mix__k { display: flex; align-items: center; gap: 6px; font-size: 0.72em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--unit, var(--accent)); margin-bottom: var(--s-2); }
+.bk-mix__k svg { width: 0.85rem; height: 0.85rem; }
+.bk-mix__body .prose { font-size: 0.9em; line-height: 1.55; }
+.bk-mix__body .prose > :first-child { margin-top: 0; }
+.bk-mix .bk-link__a { margin-top: var(--s-2); }
+.rd__switch svg:last-child { width: 0.9em; height: 0.9em; opacity: .7; }

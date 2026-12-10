@@ -31,7 +31,7 @@ export async function booksRoute(route) {
       <div data-shares></div>
       ${list.length ? raw(`<div class="list__header">On this phone</div><div class="list" data-shelf>${list.map((b) => { const n = name(b); return listItem({ href: bookHref(b), title: n ? n.ch.title : b.title || b.name, sub: esc([n ? `${className(n.c.id)} · ${n.sub.name} · Ch ${n.ch.number}` : 'Not linked to a chapter', `${b.pages} pages`, MB(b.size)].join(' · ')), leading: n ? String(n.ch.number) : icon('book'), leadingStyle: `background:#${n?.u.colour || '5A3A22'};color:#fff`, trailing: `<button class="icon-btn" type="button" data-menu="${esc(b.id)}" aria-label="Options for ${esc(b.title || b.name)}">${icon('more')}</button>`, chevron: false }); }).join('')}</div>${est ? `<p class="t-footnote t-3 mt-2">${esc(est)}</p>` : ''}`) : ''}
       <p class="t-footnote t-3 mt-6">Tip: on NCERT's site pick your class, subject and book, then download one chapter at a time (or the whole book and add the chapters you need). Scanned PDFs with no text can still be read page by page.</p>
-      <input type="file" accept="application/pdf,.pdf" multiple hidden data-file>`,
+      <input type="file" accept="application/pdf,.pdf,application/zip,.zip" multiple hidden data-file>`,
     mount(el) {
       wireAdd(el);
       showShares(el.querySelector('[data-shares]'), list);
@@ -51,6 +51,7 @@ function wireAdd(el, preset = null) {
   el.querySelectorAll('[data-add]').forEach((btn) => btn.addEventListener('click', () => input.click()));
   input.addEventListener('change', async () => {
     const files = [...input.files]; input.value = '';
+    if (files.some(isZip) || files.length > 3) { const last = await importFiles(files); if (last) go(preset ? bookHref(last) : '#/books'); return; }
     let last = null;
     for (const f of files) last = (await addOne(f, files.length === 1 ? preset : null)) || last;
     if (last) go(bookHref(last));
@@ -80,8 +81,8 @@ async function addOne(file, preset) {
   // An NCERT unit PDF our recipes know: link every chapter it holds (a story and its poem) without asking
   const known = code ? (await allChapters()).filter((g) => g.ch.book?.file === code) : [];
   if (known.length) {
-    const metas = known.map((g, k) => ({ ...base, id: newId(k), title: g.ch.title, link: g.link }));
-    if (!await keep(metas, pdfId, pages, file)) return null;
+    const metas = await saveKnown(file, pages, parsed, code, known);
+    if (!metas) return null;
     if (known.length > 1) toast(`Added to ${known.length} chapters: ${known.map((g) => g.ch.title).join(' · ')}`, { duration: 6000 });
     return metas.find((m) => preset && m.link.ch === preset.ch && m.link.sub === preset.sub) || metas[0];
   }
@@ -163,7 +164,7 @@ async function openStandalone(id, where) {
 }
 
 /* ---------- a chapter's book: #/…/<chapter>/book[/<where>] ---------- */
-export async function chapterBook({ cls, stream, sub, unit, ch, where }) {
+export async function chapterBook({ cls, stream, sub, unit, ch, where, view = 'book' }) {
   const meta = await books.forChapter(sub.id, ch.id).catch(() => null);
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
   if (!meta) {
@@ -179,11 +180,11 @@ export async function chapterBook({ cls, stream, sub, unit, ch, where }) {
       mount(el) { wireAdd(el, { sub: sub.id, ch: ch.id }); el.querySelector('[data-get]')?.addEventListener('click', () => getFromNcert(code, { sub: sub.id, ch: ch.id })); },
     };
   }
-  return bookReader({ meta, where, cls, stream, sub, unit, ch });
+  return bookReader({ meta, where, cls, stream, sub, unit, ch, view });
 }
 
 /* ---------- the reader, with the book's text ---------- */
-async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
+async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'book' }) {
   const [{ reader }, T] = await Promise.all([import('./reader.js'), books.text(meta)]);
   const linked = !!(sub && ch);
   // the chapter's recipe, when this is the NCERT file it was written for: only the chapter's own text, in our sections
@@ -208,7 +209,7 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
     key: linked ? `${sub.id}/${ch.id}` : `books/${meta.id}`,
     back, colour,
     title: linked ? ch.title : meta.title,
-    topLabel: 'Book · ',
+    topLabel: view === 'mixed' && notesSrc ? 'Mixed · ' : 'Book · ',
     head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc(recipe ? `${ch.book.verse || ch.book.stanzas ? 'The poem' : 'The text'} from pages ${recipe.pages[0]}–${recipe.pages[1]} of your PDF` : [meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
     foot: linked ? `<footer class="bk-end hl-skip"><div class="bk-end__k">Done reading? Now on paper</div><p>Close the book, write what you remember on a blank page, then check it.</p><div class="bk-end__row">
         <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Must know · recall</a>
@@ -218,22 +219,22 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch }) {
         ${notesSrc ? `<a class="btn btn--plain btn--sm" href="${notesHref(null)}">${icon('book')} Our notes</a>` : ''}</div></footer>`
       : `<footer class="bk-end hl-skip"><p class="t-2">Link this PDF to one of our chapters (My books → ⋯) to see In one breath, Must know and practice beside it.</p></footer>`,
     switch: notesSrc ? {
-      label: 'Notes',
-      href: (headEl) => {
+      current: view,
+      views: {
         // the notes section that matches the book section on screen (or the nearest one before it)
-        let i = headEl ? Number(headEl.id.replace('bk-', '')) : -1;
-        for (; i >= 0; i--) if (match.has(i)) return notesHref(match.get(i));
-        return notesHref(null);
+        notes: (headEl) => { let i = blockAt(headEl); for (; i >= 0; i--) if (match.has(i)) return notesHref(match.get(i)); return notesHref(null); },
+        book: (headEl) => routeFor(cls.id, stream.id, sub.id, ch.id, 'book') + (blockAt(headEl) >= 0 ? `/${blockAt(headEl)}` : ''),
+        mixed: (headEl) => routeFor(cls.id, stream.id, sub.id, ch.id, 'mixed') + (blockAt(headEl) >= 0 ? `/${blockAt(headEl)}` : ''),
       },
     } : null,
     jump,
-    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe }); },
+    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe, mixed: view === 'mixed' && notesSrc ? { src: notesSrc, colour, key: `${sub.id}/${ch.id}`, base: routeFor(cls.id, stream.id, sub.id, ch.id) } : null }); },
   };
   return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
 }
 
 /** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
-async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false }) {
+async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mixed = null }) {
   const root = document.createElement('div');
   root.className = 'prose bk';
   root.style.setProperty('--unit', `#${colour}`);
@@ -252,7 +253,8 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     ends.set(e, [...(ends.get(e) || []), i]);
   }
   const breathNodes = [];
-  const aside = (j) => { const s = sections[j]; if (!s?.breath) return ''; breathNodes.push(s.breath); return `<aside class="bk-link hl-skip" data-chunk="${chunk}"><div class="bk-link__k">${icon('bolt')} Our notes · in one breath</div><div class="bk-link__t" data-breath="${breathNodes.length - 1}"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">${esc(s.heading)} in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; };
+  const used = new Set();
+  const aside = (j) => { const s = sections[j]; if (mixed && s) { used.add(j); return `<aside class="bk-mix hl-skip" data-chunk="${chunk}" data-mix="${j}"><div class="bk-mix__k">${icon('note')} Our notes · ${esc(s.heading)}</div><div class="bk-mix__body"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">Open in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; } if (!s?.breath) return ''; breathNodes.push(s.breath); return `<aside class="bk-link hl-skip" data-chunk="${chunk}"><div class="bk-link__k">${icon('bolt')} Our notes · in one breath</div><div class="bk-link__t" data-breath="${breathNodes.length - 1}"></div>${notesHref ? `<a class="bk-link__a" href="${notesHref(j)}">${esc(s.heading)} in our notes ${icon('chevronRight')}</a>` : ''}</aside>`; };
   blocks.forEach((b, i) => {
     for (const m of ends.get(i) || []) html += aside(match.get(m));
     if (i === skipTitle || b.k === 'label') return;
@@ -270,7 +272,10 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     else html += `<p${stanzas ? ' class="bk-stanza"' : ''}${c}>${t}</p>`;
   });
   for (const m of ends.get(blocks.length) || []) html += aside(match.get(m));
+  // Mixed: our notes sections the textbook has no part for (characters, themes…) come after the text
+  if (mixed) { const rest = sections.map((_, j) => j).filter((j) => !used.has(j)); if (rest.length) { html += `<h2 id="bk-more" class="bk-sec hl-skip" data-chunk="${++chunk}">More in our notes</h2>`; for (const j of rest) html += aside(j); } }
   root.innerHTML = html;
+  if (mixed) await fillMixed(root, mixed);
   // In one breath lines are our Markdown (maths, bold): rendered small and safe
   if (breathNodes.length) {
     const { inlineHTML } = await import('../markdown.js');
@@ -442,4 +447,128 @@ async function showShares(box, onPhone) {
       d.closest('.list__item').remove(); if (!box.querySelector('.list__item')) box.innerHTML = '';
     });
   } catch (e) { console.warn('shares', e); }
+}
+
+/* ---------- a whole NCERT book at once ---------- */
+const isZip = (f) => /zip$/i.test(f.type) || /\.zip$/i.test(f.name);
+const newMetaId = (k) => 'b' + Date.now().toString(36) + k + Math.random().toString(36).slice(2, 5);
+/** Keep one NCERT file for every chapter whose recipe names it. Returns the metas, or null. */
+async function saveKnown(file, pages, parsed, code, known) {
+  const pdfId = 'f' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  const chars = parsed.blocks.reduce((n, b) => n + b.t.length, 0);
+  const base = { pdf: pdfId, file: code, name: file.name, size: file.size, pages: parsed.pages, added: Date.now(), label: parsed.label, chars };
+  const metas = known.map((g, k) => ({ ...base, id: newMetaId(k), title: g.ch.title, link: g.link }));
+  return (await keep(metas, pdfId, pages, file)) ? metas : null;
+}
+/** Read one NCERT file quietly and keep it for the chapters our recipes give it. Returns the metas (empty if none). */
+async function importKnown(file, all) {
+  const code = fileCode(file.name);
+  const known = code ? all.filter((g) => g.ch.book?.file === code) : [];
+  if (!known.length) return [];
+  const pages = await readPdf(file);
+  return (await saveKnown(file, pages, reflow(pages), code, known)) || [];
+}
+/** Many PDFs, or NCERT's whole-book zip: every chapter ng has a recipe for, with one progress sheet. */
+async function importFiles(files) {
+  const s = openSheet({ title: 'Adding the book', content: `<div class="bk-prog mt-1"><span></span></div><p class="t-footnote t-2 mt-2" data-msg>Opening…</p>` });
+  const bar = s.body.querySelector('.bk-prog span'), msg = s.body.querySelector('[data-msg]');
+  const all = await allChapters();
+  const pdfs = [];
+  try {
+    for (const f of files) {
+      if (!isZip(f)) { pdfs.push(f); continue; }
+      msg.textContent = `Opening ${f.name}…`;
+      const { unzip } = await import('../unzip.js');
+      for (const e of await unzip(f)) { const nm = e.name.split('/').pop(); if (/\.pdf$/i.test(nm) && all.some((g) => g.ch.book?.file === fileCode(nm))) pdfs.push({ lazy: e, name: nm }); }
+    }
+  } catch (e) { msg.textContent = e.message || 'Could not open the zip'; return null; }
+  if (!pdfs.length) { msg.textContent = 'None of these files is an NCERT chapter ng has a reading recipe for yet.'; return null; }
+  let last = null, done = 0, chapters = 0;
+  for (const p of pdfs) {
+    msg.textContent = `Reading ${p.name} (${done + 1} of ${pdfs.length})…`;
+    try {
+      const file = p.lazy ? new File([await p.lazy.read()], p.name, { type: 'application/pdf' }) : p;
+      const metas = await importKnown(file, all);
+      if (metas.length) { chapters += metas.length; last = metas[0]; }
+    } catch (e) { console.warn(p.name, e); }
+    done++; bar.style.width = `${Math.round((done / pdfs.length) * 100)}%`;
+  }
+  s.close();
+  toast(chapters ? `Added ${chapters} chapter${chapters === 1 ? '' : 's'} to this phone` : 'Nothing could be added', { duration: 5000 });
+  return last;
+}
+
+/** Subject page: "Get the NCERT book" for every chapter of this subject that has a reading recipe. */
+export async function subjectBookCard(slot, { cls, stream, sub }) {
+  const chs = (await allChapters()).filter((g) => g.sub.id === sub.id && g.cls.id === cls.id && g.ch.book?.file);
+  if (!chs.length) return;
+  const codes = [...new Set(chs.map((g) => g.ch.book.file))].sort();
+  const onPhone = new Set((await books.list()).filter((b) => b.link?.sub === sub.id).map((b) => b.file));
+  const missing = codes.filter((c) => !onPhone.has(c));
+  const n = chs.length;
+  slot.outerHTML = `<button class="card continue pressable mb-4" type="button" data-getbook style="--unit:#${sub.colour};width:100%;text-align:left"><span class="list__leading">${icon('book')}</span><span class="continue__main"><span class="continue__title">${missing.length ? 'Get the NCERT book' : 'NCERT book on this phone'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${missing.length ? (missing.length < codes.length ? `${codes.length - missing.length} of ${codes.length} files on this phone · tap to get the rest` : `${n} chapters, read here as clean text beside our notes · stays on this phone`) : `${n} chapters · open any chapter and switch Notes · Textbook · Mixed`}</span></span>${icon(missing.length ? 'download' : 'check', { size: 20 })}</button>`;
+  document.querySelector('[data-getbook]')?.addEventListener('click', () => { if (missing.length) getWholeBook(missing); else toast('Open a chapter, then tap Notes to switch to the textbook'); });
+}
+/** Fetch every file of the book from NCERT on this phone; if NCERT refuses, the zip way. */
+async function getWholeBook(codes) {
+  const zips = [...new Set(codes.map((c) => c.slice(0, 5)))];
+  if (!ncertDirect()) return zipSheet(zips);
+  const s = openSheet({ title: 'Getting the book from NCERT', content: `<div class="bk-prog mt-1"><span></span></div><p class="t-footnote t-2 mt-2" data-msg>Asking NCERT…</p>` });
+  const bar = s.body.querySelector('.bk-prog span'), msg = s.body.querySelector('[data-msg]');
+  const all = await allChapters();
+  let chapters = 0, done = 0;
+  for (const code of codes) {
+    msg.textContent = `Downloading ${code}.pdf (${done + 1} of ${codes.length})…`;
+    try { chapters += (await importKnown(await fetchNcert(code), all)).length; }
+    catch (e) { if (e.blocked) { s.close(); return zipSheet(zips); } console.warn(code, e); }
+    done++; bar.style.width = `${Math.round((done / codes.length) * 100)}%`;
+  }
+  s.close();
+  toast(`Added ${chapters} chapter${chapters === 1 ? '' : 's'} to this phone`, { duration: 5000 });
+  go(location.hash);
+}
+/** NCERT's site doesn't let other sites download its files: download the whole book (one zip), then open it here. */
+function zipSheet(zips) {
+  const s = openSheet({
+    title: 'Get the whole book in two taps',
+    content: `<p class="t-subhead t-2">NCERT’s site doesn’t let apps download its books directly. This way takes two taps:</p>
+      <ol class="bk-steps mt-3"><li>${zips.map((z) => `<a class="btn btn--unit btn--sm" href="${esc(`https://ncert.nic.in/textbook/pdf/${z}dd.zip`)}" target="_blank" rel="noopener">${icon('download')} Download the book from NCERT</a>`).join('')}<span class="t-footnote t-2">One zip file with every chapter (${zips.map((z) => esc(z + 'dd.zip')).join(', ')}). Save it to your phone.</span></li>
+      <li><button class="btn btn--plain btn--sm" type="button" data-pick>${icon('plusSquare')} Open it here</button><span class="t-footnote t-2">Pick the zip you just saved (usually in Downloads). ng adds every chapter at once.</span></li></ol>
+      <p class="t-footnote t-3 mt-3">The book stays on this phone. Nothing is uploaded.</p>
+      <input type="file" accept="application/zip,.zip,application/pdf,.pdf" multiple hidden data-file>`,
+  });
+  const input = s.body.querySelector('[data-file]');
+  s.body.querySelector('[data-pick]').addEventListener('click', () => input.click());
+  input.addEventListener('change', async () => { const files = [...input.files]; if (!files.length) return; s.close(); if (await importFiles(files)) go(location.hash); });
+}
+
+/** Mixed view: each "Our notes" box gets the whole notes section (blocks, maths, figures), rendered like the notes. */
+async function fillMixed(root, { src, colour, key, base }) {
+  const bodies = notesBodies(src);
+  const { renderMarkdown, typesetAll } = await import('../markdown.js');
+  for (const box of root.querySelectorAll('[data-mix]')) {
+    const md = bodies[Number(box.dataset.mix)];
+    if (!md) continue;
+    const n = await renderMarkdown(md, { unitColour: colour, ctx: { key, base } });
+    n.querySelectorAll('h2[id], h3[id]').forEach((h) => h.removeAttribute('id')); // the reader's contents and switch use the book's headings
+    box.querySelector('.bk-mix__body').replaceChildren(n);
+    typesetAll(n).catch(() => {});
+  }
+}
+/** The Markdown under each "## " heading of notes.md, in order (same order as notesSections). */
+function notesBodies(src) {
+  const out = []; let cur = null;
+  for (const line of String(src || '').replace(/\r\n/g, '\n').split('\n')) {
+    if (/^##\s+/.test(line)) { cur = []; out.push(cur); continue; }
+    if (cur) cur.push(line);
+  }
+  return out.map((l) => l.join('\n').trim());
+}
+/** The book block a heading on screen belongs to (-1 when none). */
+function blockAt(h) {
+  for (let el = h; el; el = el.previousElementSibling || el.parentElement?.closest('.bk-mix')?.previousElementSibling) {
+    const m = /^bk-(\d+)$/.exec(el.id || ''); if (m) return Number(m[1]);
+    if (el.classList?.contains('prose')) break;
+  }
+  return -1;
 }

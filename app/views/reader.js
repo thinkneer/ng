@@ -15,6 +15,12 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // lib (Library books, #/library/read/<id>): { key, title, ft, load, artBase, back, colour } in place of a chapter.
 // book (My books, the student's own PDF read on this device; app/views/books.js): { key, back, title, topLabel, head, foot, render, switch, jump }.
 // jump: where to open instead of the saved place (an element id, or the slug of a notes heading).
+// The three ways to read a chapter that has its NCERT book: our notes, the textbook itself, or both together
+const VIEWS = {
+  notes: { label: 'Notes', icon: 'note', sub: 'Our notes, explained like a friend' },
+  book: { label: 'Textbook', icon: 'book', sub: 'The NCERT text, with In one breath after each part' },
+  mixed: { label: 'Mixed', icon: 'layers', sub: 'Each part of the textbook, then our notes on it' },
+};
 export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null, book = null, jump = null }) {
   if (lib) { text = true; unit = { colour: lib.colour, id: '', name: '' }; ch = { id: lib.key, title: lib.title, number: '' }; }
   if (book) jump = book.jump;
@@ -24,7 +30,11 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   if (!book && !lib && !text && /^(9|10|11|12)$/.test(cls.id)) {
     const B = await import('../books.js').catch(() => null);
     const bk = B && await B.books.forChapter(sub.id, ch.id).catch(() => null);
-    if (bk) sw = { label: 'Book', href: (h) => B.bookHref(bk, h ? 'n-' + B.slug(h.textContent) : null) };
+    // Notes · Textbook · Mixed when the chapter has a reading recipe or the book is on this phone
+    if (bk || ch.book) {
+      const at = (tab) => (h) => routeFor(cls.id, stream.id, sub.id, ch.id, tab) + (h && bk ? '/n-' + B.slug(h.textContent) : '');
+      sw = { current: 'notes', views: { notes: () => null, book: at('book'), mixed: at('mixed') } };
+    }
   }
   const all = lib || book ? [] : data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
@@ -42,7 +52,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
         <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
-          ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Same section in the ${sw.label === 'Book' ? 'NCERT book' : 'notes'}">${icon(sw.label === 'Book' ? 'book' : 'note')}<span>${sw.label}</span></button>`) : ''}
+          ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon(VIEWS[sw.current].icon)}<span>${VIEWS[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
           <button class="icon-btn" type="button" data-contents aria-label="Contents">${raw(icon('menu'))}</button>
           <button class="icon-btn" type="button" data-aa aria-label="Text and page settings"><span class="rd__aa">Aa</span></button>
         </div>
@@ -206,7 +216,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         if (prefs().mode === 'pages') { for (const h of hs) if (pageOf(h) <= R.page) cur = h; }
         else for (const h of hs) if (h.getBoundingClientRect().top <= top + rd.clientHeight / 3) cur = h;
         if (!BOOK) cur = cur && cur.tagName === 'H3' ? [...content.querySelectorAll('h2')].filter((h) => h.compareDocumentPosition(cur) & Node.DOCUMENT_POSITION_FOLLOWING).pop() || null : cur;
-        location.hash = sw.href(cur);
+        const s = openSheet({ title: 'Read as', content: `<div class="list">${Object.entries(VIEWS).map(([k, v]) => `<button class="list__item has-leading" type="button" data-view="${k}"${k === sw.current ? ' aria-current="true"' : ''}><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon(v.icon)}</span><span class="list__body"><span class="list__title">${v.label}</span><span class="list__sub">${v.sub}</span></span>${k === sw.current ? `<span class="list__trailing">${icon('check')}</span>` : ''}</button>`).join('')}</div>` });
+        s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-view]'); if (!b) return; s.close(); if (b.dataset.view !== sw.current) location.hash = sw.views[b.dataset.view](cur); });
       });
       el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()) }));
 
