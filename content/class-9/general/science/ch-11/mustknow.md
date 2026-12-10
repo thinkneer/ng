@@ -1,12 +1,12 @@
 # Ch 11 · Reproduction: How Life Continues · Must know
 
 ## Most-repeated board questions
-- ★★★ Draw and label the long section of a flower · la5 / sa3 · NCERT-based
-- ★★★ Fertilisation in plants: pollen tube, zygote, ovule → seed, ovary → fruit · sa3 · NCERT-based
-- ★★★ Self- vs cross-pollination; features of wind- and insect-pollinated flowers · sa3 · NCERT-based
-- ★★ Mitosis vs meiosis; why gametes are haploid · vsa2 / sa3 · NCERT-based
-- ★★ Human reproductive organs and their functions; menstrual cycle · la5 · NCERT-based
-- ★★ Vegetative propagation methods and their advantages · sa3 / case · NCERT-based
+- ★★★ Draw and label the long section of a flower · 5 marks / 3 marks · NCERT-based
+- ★★★ Fertilisation in plants: pollen tube, zygote, ovule → seed, ovary → fruit · 3 marks · NCERT-based
+- ★★★ Self- vs cross-pollination; features of wind- and insect-pollinated flowers · 3 marks · NCERT-based
+- ★★ Mitosis vs meiosis; why gametes are haploid · 2 marks / 3 marks · NCERT-based
+- ★★ Human reproductive organs and their functions; menstrual cycle · 5 marks · NCERT-based
+- ★★ Vegetative propagation methods and their advantages · 3 marks / case · NCERT-based
 
 ## Must-know lines and definitions
 - **Reproduction meaning:** making new individuals of one's own kind.

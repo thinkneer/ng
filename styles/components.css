@@ -109,6 +109,8 @@ a.card:hover, button.card:hover { text-decoration: none; }
 .segmented {
   display: flex; gap: 2px; padding: 3px; border-radius: var(--r-md); background: var(--surface-2);
   position: sticky; top: calc(var(--topbar-h) + var(--sat) + var(--s-2)); z-index: 10;
+  /* fills the gap under the top bar while stuck, so text never shows through above the tabs */
+  box-shadow: 0 calc(-1 * var(--s-2) - 2px) 0 2px var(--bar-bg-solid);
   overflow-x: auto; scrollbar-width: none;
 }
 .segmented::-webkit-scrollbar { display: none; }
