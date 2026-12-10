@@ -1,0 +1,130 @@
+[
+  {
+    "id": "thomson-pudding",
+    "kind": "figure",
+    "title": "Thomson's model (1897)",
+    "svg": "ref: notes#thomson-model",
+    "back": "A positive sphere with electrons stuck in it like dry fruit in a pudding. Explained neutral atoms; failed the gold foil test.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "gold-foil",
+    "kind": "process",
+    "title": "Gold foil experiment",
+    "svg": "ref: notes#gold-foil",
+    "back": "Most alpha particles go straight (empty space), a few deflect, very few bounce back (tiny dense positive nucleus).",
+    "stars": 3,
+    "tags": [
+      "5-mark"
+    ]
+  },
+  {
+    "id": "bohr-sodium",
+    "kind": "figure",
+    "title": "Bohr model of sodium",
+    "svg": "ref: notes#bohr-sodium",
+    "back": "Nucleus 11 p, 12 n. Shells K 2, L 8, M 1. Electrons in allowed shells do not lose energy.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "3-mark"
+    ]
+  },
+  {
+    "id": "rutherford-bohr",
+    "kind": "compare",
+    "title": "Rutherford vs Bohr",
+    "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Left: an electron spiralling into a nucleus. Right: electrons on fixed circular shells\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"70\" cy=\"55\" r=\"6\" class=\"uf\"/><path d=\"M70,15 A40,40 0 1 1 30,55 A32,32 0 0 1 70,23 A24,24 0 0 1 92,55\" stroke-dasharray=\"4 3\"/><circle cx=\"220\" cy=\"55\" r=\"6\" class=\"uf\"/><circle cx=\"220\" cy=\"55\" r=\"20\"/><circle cx=\"220\" cy=\"55\" r=\"38\"/><circle cx=\"240\" cy=\"55\" r=\"3.5\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"220\" cy=\"17\" r=\"3.5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"18\" y=\"112\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">should collapse</text><text x=\"178\" y=\"112\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">fixed shells</text></svg>",
+    "back": "Rutherford: electrons anywhere, should lose energy and fall in. Bohr: fixed shells, no energy lost, so the atom is stable.",
+    "stars": 2
+  },
+  {
+    "id": "three-particles",
+    "kind": "formula",
+    "title": "The three particles",
+    "tex": "\\begin{gathered}e^-:\\,-1\\\\ p^+:\\,+1,\\ 1\\,\\text{u}\\\\ n^0:\\,0,\\ 1\\,\\text{u}\\end{gathered}",
+    "legend": [
+      "e = Thomson 1897",
+      "p = Rutherford",
+      "n = Chadwick 1932"
+    ],
+    "back": "Protons and neutrons sit in the nucleus and carry almost all the mass; electrons move in shells.",
+    "stars": 3
+  },
+  {
+    "id": "z-and-a",
+    "kind": "formula",
+    "title": "Atomic number and mass number",
+    "tex": "\\begin{gathered}^{A}_{Z}\\text{X}\\\\ n=A-Z\\end{gathered}",
+    "legend": [
+      "Z = protons",
+      "A = protons + neutrons",
+      "n = neutrons"
+    ],
+    "back": "Sodium-23 (Z = 11): 11 protons, 11 electrons, 12 neutrons. A on top, Z at the bottom.",
+    "stars": 3
+  },
+  {
+    "id": "shell-capacity",
+    "kind": "formula",
+    "title": "Maximum electrons in a shell",
+    "tex": "2n^2",
+    "legend": [
+      "K = 2",
+      "L = 8",
+      "M = 18"
+    ],
+    "back": "Fill shells in order; the outermost shell holds at most 8. Potassium is 2, 8, 8, 1.",
+    "stars": 3
+  },
+  {
+    "id": "valency-rule",
+    "kind": "formula",
+    "title": "Valency from the outer shell",
+    "tex": "\\begin{gathered}1\\text{–}4:\\ v=e_v\\\\ 5\\text{–}7:\\ v=8-e_v\\end{gathered}",
+    "legend": [
+      "v = valency",
+      "e_v = valence electrons"
+    ],
+    "back": "Na (2, 8, 1) → 1; Mg → 2; N (2, 5) → 3; S (2, 8, 6) → 2; noble gases → 0.",
+    "stars": 3
+  },
+  {
+    "id": "isotopes-isobars",
+    "kind": "compare",
+    "title": "Isotopes vs isobars",
+    "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Isotopes: same Z, different A. Isobars: different Z, same A\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g font-size=\"15\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"50\">³⁵₁₇Cl</text><text x=\"80\" y=\"50\">³⁷₁₇Cl</text><text x=\"170\" y=\"50\">⁴⁰₁₈Ar</text><text x=\"230\" y=\"50\">⁴⁰₂₀Ca</text></g><path d=\"M150,15 V95\"/><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"86\">isotopes: same Z</text><text x=\"170\" y=\"86\">isobars: same A</text></g></svg>",
+    "back": "Isotopes: one element, different neutrons, same chemistry. Isobars: different elements, same nucleons, different chemistry.",
+    "stars": 2
+  },
+  {
+    "id": "average-mass",
+    "kind": "formula",
+    "title": "Average atomic mass",
+    "tex": "\\begin{gathered}35\\times0.75\\\\+\\,37\\times0.25\\\\=35.5\\ \\text{u}\\end{gathered}",
+    "legend": [
+      "0.75 = share of Cl-35",
+      "0.25 = share of Cl-37"
+    ],
+    "back": "Weight each isotope's mass by how common it is. The simple average (36 u) is wrong.",
+    "stars": 2
+  },
+  {
+    "id": "model-order",
+    "kind": "mnemonic",
+    "title": "Don't Touch Raw Bananas",
+    "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Timeline: Dalton 1808, Thomson 1897, Rutherford 1911, Bohr 1913\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M15,50 H285\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"35\" cy=\"50\" r=\"5\"/><circle cx=\"110\" cy=\"50\" r=\"5\"/><circle cx=\"190\" cy=\"50\" r=\"5\"/><circle cx=\"265\" cy=\"50\" r=\"5\"/></g><g font-size=\"13\" fill=\"currentColor\" stroke=\"none\"><text x=\"29\" y=\"35\">D</text><text x=\"104\" y=\"35\">T</text><text x=\"184\" y=\"35\">R</text><text x=\"259\" y=\"35\">B</text></g><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"76\">1808</text><text x=\"95\" y=\"76\">1897</text><text x=\"175\" y=\"76\">1911</text><text x=\"250\" y=\"76\">1913</text></g></svg>",
+    "back": "Dalton (solid ball) → Thomson (pudding) → Rutherford (nucleus) → Bohr (shells). Chadwick adds the neutron in 1932."
+  },
+  {
+    "id": "isotope-uses",
+    "kind": "event",
+    "title": "Isotopes at work",
+    "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Four labels: U-235 power, Co-60 cancer, I-131 goitre, C-14 dating\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g class=\"u\"><rect x=\"10\" y=\"15\" width=\"130\" height=\"30\" rx=\"6\"/><rect x=\"160\" y=\"15\" width=\"130\" height=\"30\" rx=\"6\"/><rect x=\"10\" y=\"58\" width=\"130\" height=\"30\" rx=\"6\"/><rect x=\"160\" y=\"58\" width=\"130\" height=\"30\" rx=\"6\"/></g><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\"><text x=\"22\" y=\"35\">U-235 · power</text><text x=\"172\" y=\"35\">Co-60 · cancer</text><text x=\"22\" y=\"78\">I-131 · goitre</text><text x=\"172\" y=\"78\">C-14 · dating</text></g></svg>",
+    "back": "Uranium-235 fuels nuclear reactors; cobalt-60 treats cancer; iodine-131 treats goitre; carbon-14 dates fossils.",
+    "stars": 2
+  }
+]

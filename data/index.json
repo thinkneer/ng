@@ -235,11 +235,39 @@
                       "number": 8,
                       "title": "Journey Inside the Atom",
                       "unit": "chem",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Chemistry (placeholder 20 marks, shared by Ch 5, 8, 9); electronic configuration, valency, Bohr diagrams, Z and A numericals, isotopes vs isobars and average atomic mass are favourite questions (estimate)",
+                      "summary": "Kanada to Dalton · electron and Thomson's model · gold foil and Rutherford's nucleus · proton · Bohr's shells · neutron · symbols · atomic number and mass number · filling shells (2n²) · valency · isotopes, uses, average atomic mass · isobars",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 12,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 4,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "explain": 2,
+                        "steps": 1,
+                        "numerical": 4,
+                        "figure": 1,
+                        "draw": 1,
+                        "compare": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 3660,
+                      "read_minutes": 13,
+                      "cards": 12,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-09",
@@ -317,10 +345,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 13
               },
               "exam_mode": "built"
