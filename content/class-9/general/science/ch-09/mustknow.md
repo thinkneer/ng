@@ -1,12 +1,12 @@
 # Ch 9 · Atomic Foundations of Matter · Must know
 
 ## Most-repeated board questions
-- ★★★ Verify the law of conservation of mass from given masses · sa3 · NCERT-based
-- ★★★ Write formulae by criss-cross (ions with brackets) · vsa2 / mcq · NCERT-based
-- ★★★ Molecular mass / formula unit mass calculations · vsa2 / sa3 · NCERT-based
-- ★★★ Dot-and-cross formation of NaCl, H₂O, O₂, Cl₂ · sa3 / la5 · NCERT-based
-- ★★ Constant proportions numericals (water 1 : 8) · sa3 · NCERT-based
-- ★★ Ionic vs covalent properties; why salt solution conducts · la5 / case · NCERT-based
+- ★★★ Verify the law of conservation of mass from given masses · 3 marks · NCERT-based
+- ★★★ Write formulae by criss-cross (ions with brackets) · 2 marks / MCQ · NCERT-based
+- ★★★ Molecular mass / formula unit mass calculations · 2 marks / 3 marks · NCERT-based
+- ★★★ Dot-and-cross formation of NaCl, H₂O, O₂, Cl₂ · 3 marks / 5 marks · NCERT-based
+- ★★ Constant proportions numericals (water 1 : 8) · 3 marks · NCERT-based
+- ★★ Ionic vs covalent properties; why salt solution conducts · 5 marks / case · NCERT-based
 
 ## Must-know lines and definitions
 - **Law of conservation of mass:** mass is neither created nor destroyed in a chemical reaction.

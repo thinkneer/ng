@@ -3,7 +3,7 @@
 // Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
 import { html, raw, icon, esc, emptyState, haptic, openSheet } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, unitTag } from '../data.js';
 import { store } from '../store.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
@@ -49,7 +49,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       </header>
       <div class="rd__stage" id="rd-stage">
         <article class="rd__book" id="rd-book">
-          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
+          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
           ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
           <nav class="rd__nav" aria-label="Chapters"${text || book ? ' hidden' : ''}>

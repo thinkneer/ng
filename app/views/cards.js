@@ -2,7 +2,7 @@
 // Recall mode on the same deck: swipe right = got it, left = again (same Leitner store and ids as Recall).
 // Routes: …/<subject>/<chapter>/cards · …/<subject>/cards/<unitId> · #/cards/today · #/cards/mine
 import { html, raw, icon, esc, emptyState, haptic, toast, ensureCss } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, unitTag } from '../data.js';
 import { store } from '../store.js';
 import { chapterCards, unitCards, cardsByUid, isMine, toggleMine, myCards } from '../cards.js';
 import { answer, session, summary, cardState } from '../recall.js';
@@ -15,7 +15,7 @@ export async function unitDeck({ cls, stream, sub, unitId }) {
   const unit = sub.units.find((u) => u.id === unitId);
   if (!unit) return deck({ title: 'Cards', cards: [], back: routeFor(cls.id, stream.id, sub.id) });
   const cards = await unitCards(sub, unit);
-  return deck({ title: `Unit ${unit.id} · ${unit.name}`, cards, back: routeFor(cls.id, stream.id, sub.id), colour: unit.colour, empty: 'Cards for this unit are being drawn' });
+  return deck({ title: `${unitTag(unit)}${unit.name}`, cards, back: routeFor(cls.id, stream.id, sub.id), colour: unit.colour, empty: 'Cards for this unit are being drawn' });
 }
 /** #/cards/today (the chapter being read + due cards, Recall mode) and #/cards/mine (hearted). */
 export async function cardsRoute(route) {

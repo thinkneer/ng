@@ -135,7 +135,8 @@ export async function renderMarkdown(src, { unitColour, eager = false, ctx = nul
       for (const sec of splitAtH2(p.md)) { const { s, restore } = protectMath(sec); await add(restore(marked.parse(wordLinks(s)))); }
     } else {
       const { s, restore } = protectMath(p.body);
-      const inner = restore(marked.parse(wordLinks(s)));
+      // a skeleton is a line-by-line answer script: a single newline is a new line (Given / To find / … / Answer)
+      const inner = restore(marked.parse(wordLinks(s), p.box === 'skeleton' ? { breaks: true } : undefined));
       const label = p.title || DIRECTIVES[p.box];
       await add(`<div class="box box--${p.box}"><div class="box__label">${escapeHtml(label)}</div>${inner}</div>`);
     }

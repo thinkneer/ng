@@ -1,12 +1,12 @@
 # Ch 7 · Work, Energy, and Simple Machines · Must know
 
 ## Most-repeated board questions
-- ★★★ Derive $K=\tfrac12mv^2$ using $W=Fs$, $F=ma$ and $v^2=u^2+2as$ · la5 / sa3 · NCERT-based
-- ★★★ Show that mechanical energy is conserved for a freely falling body · la5 · NCERT-based
-- ★★★ KE / PE / power numericals with km/h to convert · sa3 · NCERT-based
-- ★★ Positive, negative or zero work: give examples with reasons · vsa2 · NCERT-based
-- ★★ Law of the lever, MA, classes of levers with examples · sa3 · NCERT-based
-- ★★ MA of an inclined plane = L/h; why hill roads wind · vsa2 · NCERT-based
+- ★★★ Derive $K=\tfrac12mv^2$ using $W=Fs$, $F=ma$ and $v^2=u^2+2as$ · 5 marks / 3 marks · NCERT-based
+- ★★★ Show that mechanical energy is conserved for a freely falling body · 5 marks · NCERT-based
+- ★★★ KE / PE / power numericals with km/h to convert · 3 marks · NCERT-based
+- ★★ Positive, negative or zero work: give examples with reasons · 2 marks · NCERT-based
+- ★★ Law of the lever, MA, classes of levers with examples · 3 marks · NCERT-based
+- ★★ MA of an inclined plane = L/h; why hill roads wind · 2 marks · NCERT-based
 
 ## Must-know lines and definitions
 - **Work by a constant force:** force × displacement in the direction of the force.

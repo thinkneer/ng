@@ -84,6 +84,14 @@ export function patternWord(classId) { return afterTwelve(classId) ? 'self-test'
 export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
 // "Class 12" for school classes; a class after Class 12 is just its name.
 const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS' };
+/** "Unit II · " for a real unit number (II, B, C2, 3, u3 → 3); nothing for a short code id (phy, bio, nos), so codes never show. */
+export function unitTag(u) {
+  const id = String(u?.id ?? '');
+  if (/^unit\s/i.test(String(u?.name || ''))) return ''; // the name already says "Unit 1 · …"
+  if (/^([IVXLC]+|[A-Z]\d?|\d+)$/.test(id)) return `Unit ${id} · `;
+  const n = id.match(/^u(\d+)$/);
+  return n ? `Unit ${n[1]} · ` : '';
+}
 export function className(classId) { return CLASS_NAMES[classId] || `Class ${classId}`; }
 export function routeFor(classId, streamId, subjectId, chapterId, tab) {
   const parts = ['#', classId];

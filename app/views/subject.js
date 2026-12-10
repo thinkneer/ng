@@ -1,5 +1,5 @@
 import { html, raw, icon, largeTitle, esc, fmtDate, parseDate, daysBetween, today, toast, haptic, unitBar } from '../ui.js';
-import { data, routeFor, streamless, patternWord, afterTwelve } from '../data.js';
+import { data, routeFor, unitTag, streamless, patternWord, afterTwelve } from '../data.js';
 import { store } from '../store.js';
 import { subjectAllowed } from '../access.js';
 
@@ -30,7 +30,7 @@ export async function subject(route) {
       ${data.allChapters(sub).some((c) => c.items?.mustknow) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'exam-eve')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('bolt')}</span><span class="continue__main"><span class="continue__title">Exam eve</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Every chapter's must-know lines, formula boxes and traps in one calm scroll</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${examOk ? raw(examCard(cls, stream, sub)) : ''}
       ${sub.units.map((u) => raw(`
-        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `Unit ${esc(u.id)} · ${esc(u.name)}`, marks: sub.verbatim ? '' : `${u.marks_group ? `Units ${esc(u.marks_group)} · ` : ''}${u.marks} marks` })}
+        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `${esc(unitTag(u))}${esc(u.name)}`, marks: sub.verbatim ? '' : `${!u.marks_group ? '' : /^[IVXLC0-9A-Z][IVXLC0-9A-Z,–\- ]*$/.test(u.marks_group) ? `Units ${esc(u.marks_group)} · ` : 'Shared · '}${u.marks} marks` })}
         <div class="list">
           ${u.chapters.map((c) => {
             const key = `${sub.id}/${c.id}`;
@@ -43,7 +43,7 @@ export async function subject(route) {
               : `<span class="list__leading" style="--unit:#${u.colour}">${c.number}</span>`;
             return `<div class="list__item has-leading pressable row-link">
               ${badge}
-              <a class="list__body row-link__main" href="${routeFor(cls.id, stream.id, sub.id, c.id)}"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${avail.length ? avail.join(' · ') : 'Content coming'}${c.marks_hint ? ' · ' + esc(c.marks_hint) : ''}</span></a>
+              <a class="list__body row-link__main" href="${routeFor(cls.id, stream.id, sub.id, c.id)}"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${avail.length ? avail.join(' · ') : 'Content coming'}${shortHint(c.marks_hint, u) ? ' · ' + esc(shortHint(c.marks_hint, u)) : ''}</span></a>
               <span class="list__trailing">${tr.R1 ? `<span class="badge badge--live" title="Revised once">R1</span>` : ''}${conf}${icon('chevronRight', { class: 'chev' })}</span></div>`;
           }).join('')}
         </div>`))}
@@ -76,4 +76,12 @@ function examCard(cls, stream, sub) {
   const mine = run && run.subject === sub.id && Date.now() < (run.endedAt || run.endsAt);
   const href = mine ? run.route : routeFor(cls.id, stream.id, sub.id, 'exam');
   return `<a class="card continue pressable mb-4" href="${esc(href)}" style="--unit:${mine ? 'var(--danger)' : '#' + sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">${mine ? `Resume paper ${esc(run.paper)}` : 'Exam mode'}</span><span class="continue__sec" style="${mine ? '' : 'color:var(--text-2);font-weight:500'}">${mine ? 'Running · the clock is on' : `A full ${hoursWord(sub.duration_minutes)} paper in the ${patternWord(cls.id)} pattern · write on paper`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+}
+
+/** The chapter list shows a marks hint only when it is short: its first clause, without editors' notes in brackets
+ *  ("placeholder", "estimate"), and not when it only repeats the unit name or runs past one line on a phone. */
+function shortHint(hint, unit) {
+  if (!hint) return '';
+  const h = String(hint).split(';')[0].replace(/\s*\([^)]*(placeholder|estimate|shared)[^)]*\)/gi, '').trim();
+  return h.length > 70 || h.toLowerCase() === String(unit?.name || '').toLowerCase() ? '' : h;
 }

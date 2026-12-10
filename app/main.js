@@ -188,7 +188,8 @@ async function openSearch() {
     if (!words.length) hits = items.filter((x) => x.own).slice(0, 12);
     else {
       const all = items.filter((x) => words.every((w) => x.hay.includes(w)));
-      const rank = (x) => (x.title.toLowerCase().startsWith(words[0]) ? 0 : 2) + (x.own ? 0 : 1) + (x.kind === 'ch' ? 0 : 0.5);
+      // your own class's chapters first, then Dictionary and Library, then other classes; a title that starts with the word wins inside each group
+      const rank = (x) => (x.own ? 0 : x.kind === 'ch' ? 2 : 1) + (x.title.toLowerCase().startsWith(words[0]) ? 0 : 0.5);
       hits = all.sort((a, b) => rank(a) - rank(b)).slice(0, 20);
     }
     results.innerHTML = hits.length ? hits.map(row).join('') : `<div class="list__item t-2">${words.length ? 'Nothing matches' : 'Type to search every class, the Library and the Dictionary'}</div>`;

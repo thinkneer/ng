@@ -1,5 +1,5 @@
 import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openSheet, unitBar } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, unitTag } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 
@@ -40,7 +40,7 @@ export async function chapter(route) {
     title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, unitColour: unit.colour, wide: true,
     actions: `<a class="icon-btn" href="${base}/read" aria-label="Reading mode" title="Reading mode">${icon('book')}</a>${['figure', 'draw', 'derive', 'numerical'].some((t) => ch.blocks?.[t]) ? `<a class="icon-btn" href="${base}/paper" aria-label="Practice on paper" title="Practice on paper">${icon('paper')}</a>` : ''}<button class="icon-btn" type="button" data-highlights aria-label="Highlights and my notes" title="Highlights and my notes">${icon('highlight')}</button><button class="icon-btn hide-phone" type="button" data-print aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`
-      ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · Unit ${esc(unit.id)} · ${esc(unit.name)}`, style: 'margin-top:var(--s-3)' }))}
+      ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, style: 'margin-top:var(--s-3)' }))}
       <h1 class="t-title" style="margin:var(--s-2) 0 var(--s-3)"><span class="t-2" style="font-weight:600">${ch.number}.</span> ${ch.title}</h1>
       <div class="segmented" role="tablist" aria-label="Chapter sections" style="--unit:#${unit.colour}">
         ${TABS.map((t) => raw(`<a class="segmented__btn" role="tab" href="${base}/${t.id}" aria-selected="${t.id === tab}" ${t.id === tab ? 'aria-current="page"' : ''}>${t.label}</a>`))}
