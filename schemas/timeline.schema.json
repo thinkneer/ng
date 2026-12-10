@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Big ideas timeline of a subject (technical extras, 10 Dec 2026)",
+  "type": "object",
+  "required": ["title", "events"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string" },
+    "intro": { "type": "string", "maxLength": 400 },
+    "paper": { "type": "string", "maxLength": 400, "description": "A task on paper shown at the end" },
+    "events": {
+      "type": "array", "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["year", "who", "idea"],
+        "additionalProperties": false,
+        "properties": {
+          "year": { "type": "integer", "description": "Negative for BCE" },
+          "circa": { "type": "boolean" },
+          "who": { "type": "string" },
+          "where": { "type": "string" },
+          "idea": { "type": "string", "maxLength": 200, "description": "What they found, in our own words" },
+          "then": { "type": "string", "maxLength": 200, "description": "Why it mattered / what it led to" },
+          "chapter": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "further": { "type": "object", "required": ["label", "url"], "additionalProperties": false, "properties": { "label": { "type": "string" }, "url": { "type": "string" } } }
+        }
+      }
+    }
+  }
+}

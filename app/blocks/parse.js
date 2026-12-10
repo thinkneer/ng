@@ -17,7 +17,10 @@ export const BLOCKS = {
   compare: { keys: { id: one, title: one, cols: one, row: many }, required: ['id', 'title', 'cols', 'row'] },
   fill: { keys: { id: one, title: one, cols: one, row: many }, required: ['id', 'title', 'cols', 'row'] },
   video: { keys: { id: one, title: one, youtube: one, channel: one, start: one, end: one, note: one }, required: ['id', 'title', 'youtube', 'channel'] },
+  lab: { keys: { id: one, title: one, kind: one, note: one }, required: ['id', 'title', 'kind'] },
 };
+/** Ready-made living diagrams (app/blocks/lab.js draws them). */
+export const LAB_KINDS = ['lens-bench', 'field-lines'];
 export const TYPES = Object.keys(BLOCKS);
 const KEY = /^([a-z][a-z0-9-]*):(?:\s(.*))?$/;
 const FENCE = /^```ng-([a-z]+)\s*$/;
@@ -121,6 +124,7 @@ export function normalise(type, s) {
     case 'draw': return { ...s, minutes: Number(s.time) || 0 };
     case 'compare': return { ...s, heads: cells(s.cols), rows: lines(s.row).map(cells) };
     case 'fill': return { ...s, heads: cells(s.cols), rows: lines(s.row).map(cells) };
+    case 'lab': return { ...s, kind: String(s.kind || '').trim() };
     case 'video': return { ...s, vid: youtubeId(s.youtube), from: seconds(s.start), to: seconds(s.end) };
   }
   return s;
@@ -160,6 +164,7 @@ export function validate(block, ctx = {}) {
     else errs.push(...svgProblems(svg));
   }
   const tryExpr = (e, allowed, what) => { try { const ast = parseExpr(e); const bad = [...exprNames(ast)].filter((x) => !allowed.has(x)); if (bad.length) errs.push(`${what}: unknown name(s) ${bad.join(', ')} in "${e}" (defined: ${[...allowed].join(', ') || 'none'})`); return ast; } catch (er) { errs.push(`${what}: cannot read "${e}": ${er.message}`); return null; } };
+  if (type === 'lab' && !LAB_KINDS.includes(String(spec.kind).trim())) errs.push(`kind "${spec.kind}" is not a living diagram (allowed: ${LAB_KINDS.join(', ')})`);
   switch (type) {
     case 'figure': {
       const vb = svg && viewBox(svg);

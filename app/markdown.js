@@ -197,8 +197,6 @@ function decorate(root) {
     }
     n.replaceWith(frag);
   }
-  // "In one breath" summary lines get a class (styled only in collector's-edition chapters)
-  for (const p of root.querySelectorAll('p')) { const b = p.firstElementChild; if (b && b.tagName === 'STRONG' && p.firstChild === b && /^In one breath:/.test(b.textContent)) p.classList.add('breath-line'); }
   // heading ids for the right rail
   let i = 0;
   for (const h of root.querySelectorAll('h2, h3')) {
@@ -295,7 +293,7 @@ export async function typeset(el) {
 export function headings(el) {
   return [...el.querySelectorAll('h2')].map((h) => ({ id: h.id, text: h.textContent }));
 }
-const BLOCK_KIND = { figure: ['eye', 'Diagram'], graph: ['progress', 'Graph'], steps: ['play', 'Step by step'], numerical: ['formula', 'Numerical'], mnemonic: ['sparkle', 'Memory trick'], draw: ['paper', 'Draw it'], derive: ['timer', 'Derivation'], explain: ['message', 'Explain it'], compare: ['layers', 'Compare'], fill: ['note', 'Fill the table'], video: ['play', 'Video'] };
+const BLOCK_KIND = { figure: ['eye', 'Diagram'], graph: ['progress', 'Graph'], steps: ['play', 'Step by step'], numerical: ['formula', 'Numerical'], mnemonic: ['sparkle', 'Memory trick'], draw: ['paper', 'Draw it'], derive: ['timer', 'Derivation'], explain: ['message', 'Explain it'], compare: ['layers', 'Compare'], fill: ['note', 'Fill the table'], video: ['play', 'Video'], lab: ['sparkle', 'Living diagram'] };
 function blockHead(type, title) {
   const [ic, label] = BLOCK_KIND[type] || ['info', type];
   return `<div class="ngb__head"><span class="ngb__kind">${icon(ic)}${label}</span>${title ? `<h3 class="ngb__title">${escapeHtml(title)}</h3>` : ''}</div>`;

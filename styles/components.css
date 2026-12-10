@@ -586,34 +586,64 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .lb-tile__t { font-family: ui-serif, Georgia, serif; font-size: 1.35rem; font-weight: 700; }
 .lb-tile__s { font-size: var(--fs-footnote); opacity: .85; }
 
-/* ---------- Collector's edition chapter (pilot: Class 12 Physics ch 9, 9 Dec 2026) ----------
-   Raw HTML in notes.md: <figure class="ce-plate"> opener, <p class="ce-story"> drop-cap story,
-   <div class="ce-scene"> story card with a .ce-kicker, <aside class="ce-margin"> side note,
-   <figure class="ce-portrait"> public-domain picture with credit. Only chapters that open with a plate
-   get the styled "In one breath" line (class added in markdown.js). */
-.prose .ce-plate { margin: 0 0 var(--s-5); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-1); background: #14203A; }
-.prose .ce-plate svg { display: block; width: 100%; height: auto; }
-.prose .ce-plate figcaption { font: italic var(--fs-caption)/1.4 ui-serif, Georgia, serif; color: #F3E9D2; background: #0E1424; padding: var(--s-2) var(--s-3); text-align: right; }
-.prose .ce-story, .prose .ce-scene p { font-family: ui-serif, "New York", "Iowan Old Style", Charter, Georgia, serif; font-size: 1.06em; line-height: 1.62; }
-.prose .ce-story::first-letter { float: left; font: 700 3.3em/0.82 ui-serif, Georgia, serif; color: var(--unit, var(--accent)); margin: 0.06em 0.1em 0 0; }
-.prose .ce-scene { position: relative; margin-top: 1em; padding: var(--s-3) var(--s-4) var(--s-3) var(--s-5); border-radius: var(--r-md);
-  background: color-mix(in srgb, var(--unit, var(--accent)) 6%, var(--surface)); border: 1px solid color-mix(in srgb, var(--unit, var(--accent)) 22%, transparent); }
-.prose .ce-scene::before { content: ""; position: absolute; left: 0; top: var(--s-3); bottom: var(--s-3); width: 3px; border-radius: 3px; background: var(--unit, var(--accent)); }
-.prose .ce-scene p { margin: 0.4em 0 0; font-style: italic; }
-.prose .ce-kicker { display: block; font: 700 var(--fs-caption)/1.3 var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--unit, var(--accent)); }
-.prose .ce-margin { margin-top: 1em; padding: var(--s-2) var(--s-3); border-left: 2px dotted var(--unit, var(--accent)); font-size: var(--fs-footnote); line-height: 1.45; color: var(--text-2); }
-.prose .ce-margin b:first-child { display: block; font: 700 var(--fs-caption)/1.3 var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--unit, var(--accent)); }
-.prose .ce-portrait { margin: 1em auto; max-width: 15rem; text-align: center; }
-.prose .ce-portrait img { display: block; width: 100%; height: auto; border-radius: 4px; border: 5px solid var(--surface); outline: 1px solid color-mix(in srgb, var(--unit, var(--accent)) 45%, transparent); box-shadow: var(--shadow-1); }
-.prose .ce-portrait figcaption { font-size: var(--fs-caption); line-height: 1.4; color: var(--text-2); margin-top: var(--s-2); }
-.prose .ce-portrait figcaption i { display: block; font-size: 0.92em; opacity: 0.85; }
-@media (min-width: 600px) {
-  .prose .ce-margin { float: right; clear: right; width: 36%; margin: 0.3em 0 0.8em var(--s-4); }
-  .prose .ce-portrait { float: right; clear: right; width: 38%; max-width: 14rem; margin: 0.3em 0 0.8em var(--s-4); }
+/* ---------- Technical extras (admin decision, 10 Dec 2026: ornate collector's look is for literature only) ----------
+   Raw HTML in a technical notes.md, kept plain: <aside class="discovery"> a small "who found it" card set off to
+   the side (kicker, title, optional public-domain picture with its credit, two or three lines, "Why it matters here");
+   <aside class="side-note"> a one-fact note. Styles follow the app tokens: no serif, no frames, no ornaments. */
+.prose .discovery { margin: 1em 0; padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--surface-2); border: 1px solid var(--separator); font-size: var(--fs-footnote); line-height: 1.5; }
+.prose .discovery::after { content: ""; display: table; clear: both; }
+.prose .discovery__kicker { display: block; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); }
+.prose .discovery__title { display: block; font-size: var(--fs-subhead); font-weight: 700; margin: 2px 0 var(--s-2); color: var(--text); }
+.prose .discovery p { margin: 0 0 0.5em; }
+.prose .discovery p:last-child { margin-bottom: 0; }
+.prose .discovery__why b { color: var(--unit, var(--accent)); }
+.prose .discovery figure { float: right; width: 6.5rem; margin: 0 0 var(--s-2) var(--s-3); }
+.prose .discovery figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.prose .discovery figcaption { font-size: 0.68rem; line-height: 1.3; color: var(--text-2); margin-top: 3px; }
+.prose .side-note { margin: 1em 0; padding: var(--s-1) var(--s-3); border-left: 3px solid var(--separator-strong); font-size: var(--fs-footnote); line-height: 1.45; color: var(--text-2); }
+.prose .side-note b:first-child { color: var(--text); }
+@media (min-width: 720px) {
+  .prose .discovery { float: right; clear: right; width: 40%; margin: 0.2em 0 1em var(--s-5); }
   .prose h2 { clear: both; }
 }
-.prose:has(.ce-plate) .breath-line { padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: color-mix(in srgb, #E0B400 10%, var(--surface)); border: 1px dashed color-mix(in srgb, #E0B400 60%, transparent); }
-.prose:has(.ce-plate) .breath-line strong:first-child { display: block; font: 700 var(--fs-caption)/1.3 var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--tip-text, inherit); }
+
+/* Sheets page (…/<chapter>/sheets): a derivation laid out like a neat notebook page on faint graph paper */
+.nb { position: relative; margin: 0 0 var(--s-5); padding: var(--s-4) var(--s-4) var(--s-4) calc(var(--s-4) + 14px); border-radius: var(--r-md);
+  border: 1px solid var(--separator); background-color: var(--surface);
+  background-image: linear-gradient(color-mix(in srgb, var(--unit, var(--accent)) 7%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--unit, var(--accent)) 7%, transparent) 1px, transparent 1px);
+  background-size: 100% 1.5rem, 1.5rem 100%; }
+.nb::before { content: ""; position: absolute; top: 0; bottom: 0; left: 18px; width: 1.5px; background: color-mix(in srgb, #C8372D 45%, transparent); }
+.nb--intro { background-image: none; }
+.nb--intro::before { display: none; }
+.nb__head { border-bottom: 1.5px solid var(--text); padding-bottom: var(--s-2); margin-bottom: var(--s-3); }
+.nb__kind { display: block; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--unit, var(--accent)); }
+.nb__title { font-size: var(--fs-title3); margin: 2px 0 0; }
+.nb__body.prose { max-width: none; }
+.nb__body ol > li, .nb__body ul > li { margin-bottom: 0.35em; }
+.nb__body details { margin-top: var(--s-3); border-top: 1px dashed var(--separator-strong); padding-top: var(--s-2); }
+.nb__body summary { cursor: pointer; font-weight: 700; color: var(--unit, var(--accent)); min-height: var(--tap); display: flex; align-items: center; }
+.nb__done { margin-top: var(--s-3); }
+@media print {
+  .nb { break-before: page; border: 0; padding: 0 0 0 9mm; background-size: 100% 6mm, 6mm 100%; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .nb--intro, .nb:first-child { break-before: auto; }
+  .nb::before { left: 4mm; }
+  .nb__body summary { min-height: 0; }
+}
+
+/* Big ideas timeline (…/<subject>/timeline) */
+.tl { list-style: none; margin: 0; padding: 0 0 0 var(--s-2); }
+.tl__era { margin: var(--s-5) 0 var(--s-2) calc(-1 * var(--s-2)); font-size: var(--fs-footnote); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); }
+.tl__item { display: grid; grid-template-columns: 4.6rem 1fr; gap: var(--s-3); position: relative; padding: 0 0 var(--s-4); }
+.tl__item::before { content: ""; position: absolute; left: 5.05rem; top: 0.45rem; width: 9px; height: 9px; border-radius: 50%; background: var(--unit, var(--accent)); }
+.tl__item::after { content: ""; position: absolute; left: calc(5.05rem + 4px); top: 1.1rem; bottom: 0; width: 1px; background: var(--separator-strong); }
+.tl__year { font-weight: 700; text-align: right; padding-right: var(--s-1); font-size: var(--fs-subhead); }
+.tl__main { padding-left: var(--s-4); min-width: 0; }
+.tl__who { font-weight: 700; }
+.tl__idea { margin-top: 2px; line-height: 1.45; }
+.tl__then { font-size: var(--fs-footnote); margin-top: 2px; line-height: 1.4; }
+.tl__links { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-top: var(--s-2); }
+.tl__links .chip { font-size: var(--fs-caption); }
+@media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } }
 
 /* ---------- Home ---------- */
 .home-search { display: flex; align-items: center; gap: var(--s-3); width: 100%; padding: 0.8rem var(--s-4); margin-bottom: var(--s-2);

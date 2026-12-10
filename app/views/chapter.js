@@ -15,12 +15,14 @@ export async function chapter(route) {
   if (route.chapterId === 'formulas') { const { formulaSheet } = await import('./formulas.js'); return formulaSheet({ cls, stream, sub }); }
   if (route.chapterId === 'cards') { const { unitDeck } = await import('./cards.js'); return unitDeck({ cls, stream, sub, unitId: route.tab }); }
   if (route.chapterId === 'exam') { const [{ examRoute }] = await Promise.all([import('./exam.js'), import('../exam-builder.js'), data.pattern(cls.id, sub.id).catch(() => null)]); return examRoute({ cls, stream, sub, paperId: route.tab, extra: route.extra }); }
+  if (route.chapterId === 'timeline' && sub.timeline) { const { subjectTimeline } = await import('./extras.js'); return subjectTimeline({ cls, stream, sub }); }
   if (route.chapterId === 'exam-eve') { const { examEve } = await import('./exameve.js'); return examEve({ cls, stream, sub }); }
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
   if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, jump: route.extra }); }
   if (route.tab === 'book') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra }); }
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
+  if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch }); }
@@ -89,7 +91,7 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key));
       mountProgress(panel, key);
     } else {
-      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
+      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${sheetsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
       bookButton(ctx, panel.querySelector('[data-bookbtn]'));
       const breath = breathMarkdown(src);
       if (breath.count) {
@@ -146,6 +148,11 @@ async function bookButton({ cls, stream, sub, ch, unit }, slot) {
   if (!slot || !/^(9|10|11|12)$/.test(cls.id)) return;
   const bk = await import('../books.js').then((m) => m.books.forChapter(sub.id, ch.id)).catch(() => null);
   slot.outerHTML = `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'book')}" style="--unit:#${unit.colour}" title="${bk ? 'The NCERT chapter, on this phone' : 'Read the NCERT chapter PDF inside ng'}">${icon(bk ? 'book' : 'plusSquare')} ${bk ? 'NCERT book' : 'Add NCERT book'}</a>`;
+}
+
+function sheetsButton({ cls, stream, sub, ch, unit }) {
+  if (!ch.items?.sheets) return '';
+  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'sheets')}" style="--unit:#${unit.colour}" title="Derivation sheets and famous problems, ready to print">${icon('paper')} Sheets</a>`;
 }
 
 function cardsButton({ cls, stream, sub, ch, unit }) {
