@@ -136,6 +136,7 @@ async function render(route) {
   topbar.style.setProperty('--unit', result.unitColour ? `#${result.unitColour}` : '');
   // View
   $('#app').classList.toggle('is-reading', !!result.fullscreen);
+  $('#app').classList.toggle('no-topbar', !!result.noTopbar); // Home: no bar at all, its own large title and search box
   viewEl.className = 'view' + (result.wide ? ' view--wide' : '');
   viewEl.innerHTML = String(result.html || '');
   document.title = (result.title ? result.title + ' · ' : '') + 'ng';

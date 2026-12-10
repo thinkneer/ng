@@ -35,7 +35,7 @@ export async function home() {
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
 
   return {
-    title: 'Home', largeTitle: true, tab: 'home', wide: true, actions: ' ',
+    title: 'Home', largeTitle: true, tab: 'home', wide: true, noTopbar: true,
     html: html`${largeTitle('Home', { eyebrow: 'Everything to read, for every class' })}
       <button class="home-search pressable" type="button" data-search data-search-all>${raw(icon('search'))}<span>Search chapters, books and words</span><span class="kbd hide-phone">/</span></button>
 

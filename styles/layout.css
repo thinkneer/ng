@@ -38,6 +38,8 @@
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
   .topbar { background: var(--bar-bg); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
 }
+.app.no-topbar .topbar { display: none; }
+.app.no-topbar .view { padding-top: calc(var(--sat) + var(--s-4)); }
 .topbar.is-scrolled { border-bottom-color: var(--separator); }
 .topbar__title {
   grid-column: 2; text-align: center;
