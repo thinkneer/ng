@@ -341,3 +341,6 @@
 .bk-img--eq { margin: var(--s-3) 0; }
 .bk-img--eq .bk-img__ph { border-radius: var(--r-sm); }
 .rd[data-paper="dark"] .bk-img.is-drawn .bk-img__ph img, .rd[data-paper="night"] .bk-img.is-drawn .bk-img__ph img { filter: brightness(.88); }
+.bk-img + .bk-cap { margin-top: calc(-1 * var(--s-3)); }
+.bk-cap { margin: 0 0 var(--s-5); font-family: var(--font-sans); font-size: 0.82em; line-height: 1.4; color: var(--ink-2, var(--ink)); text-align: center; font-style: italic; }
+.bk-img--tab .bk-img__ph { max-width: 40rem; }

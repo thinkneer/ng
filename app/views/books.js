@@ -4,7 +4,7 @@
 // and one tap to switch between the book and our notes at the same place.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
-import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes } from '../books.js';
+import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes, applyMap } from '../books.js';
 import { session } from '../auth.js';
 import { db, errText } from '../db.js';
 
@@ -188,14 +188,26 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
   const [{ reader }, T] = await Promise.all([import('./reader.js'), books.text(meta)]);
   const linked = !!(sub && ch);
   // the chapter's recipe, when this is the NCERT file it was written for: only the chapter's own text, in our sections
-  const recipe = linked && ch.book && meta.file === ch.book.file ? ch.book : null;
-  const flow = T.pages ? reflow(T.pages, recipe) : { blocks: T.blocks || [] };
-  const blocks = flow.blocks;
+  const ours = linked && ch.book && meta.file === ch.book.file;
+  const recipe = ours && ch.book.pages ? ch.book : null;
   const notesSrc = linked && ch.items?.notes ? await data.notes(sub, ch.id).catch(() => null) : null;
   const sections = notesSections(notesSrc);
-  // book heading block index → notes section index: the recipe's sections when it has them, else headings that share words
+  // the chapter's layout map, made once from this very file (same SHA-256): every paragraph, picture and equation
+  // where the map says, at once; otherwise the recipe and the reflow's own reading of the page
+  let flow = null, mapped = false;
+  if (ours && ch.book.map && T.pages) {
+    const map = await data.bookmap(sub, ch.id).catch(() => null);
+    if (map && map.pages === meta.pages && map.sha256 === await books.sha(meta).catch(() => null)) { flow = applyMap(T.pages, map); mapped = true; }
+  }
+  flow ||= T.pages ? reflow(T.pages, recipe) : { blocks: T.blocks || [] };
+  const blocks = flow.blocks;
+  // book heading block index → notes section index: the map's or recipe's sections when it has them, else headings that share words
   let match = new Map();
-  if (blocks.some((b) => b.k === 'sec')) blocks.forEach((b, i) => { if (b.k !== 'sec') return; const j = sections.findIndex((s) => s.heading.toLowerCase().startsWith(b.t.toLowerCase())); if (j >= 0) match.set(i, j); });
+  const noteOf = (t) => sections.findIndex((s) => s.heading.toLowerCase().startsWith(String(t).toLowerCase()));
+  if (mapped) {
+    blocks.forEach((b, i) => { if (b.k === 'sec') { const j = noteOf(b.t); if (j >= 0) match.set(i, j); } });
+    for (const [i, nj] of flow.match) { const j = noteOf(flow.notes?.[nj] ?? ''); if (j >= 0) match.set(i, j); }
+  } else if (blocks.some((b) => b.k === 'sec')) blocks.forEach((b, i) => { if (b.k !== 'sec') return; const j = sections.findIndex((s) => s.heading.toLowerCase().startsWith(b.t.toLowerCase())); if (j >= 0) match.set(i, j); });
   else match = matchSections(blocks, sections);
   const notesHref = (j) => routeFor(cls.id, stream.id, sub.id, ch.id, 'read') + (j != null && sections[j] ? '/' + encodeURIComponent(sections[j].slug) : '');
   // where: "n-<notes slug>" = the book section that matches that notes section; a number = a block
@@ -228,15 +240,16 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
       },
     } : null,
     jump,
-    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe, segsOf: T.pages ? (n) => T.pages.find((pg) => pg.n === n)?.segs || [] : null, mixed: view === 'mixed' && notesSrc ? { src: notesSrc, colour, key: `${sub.id}/${ch.id}`, base: routeFor(cls.id, stream.id, sub.id, ch.id) } : null }); },
+    async render() { return renderBlocks(blocks, { meta, sections, match, notesHref: linked ? notesHref : null, colour, stanzas: flow.stanzas, recipe: !!recipe || mapped, mapped, segsOf: T.pages ? (n) => T.pages.find((pg) => pg.n === n)?.segs || [] : null, mixed: view === 'mixed' && notesSrc ? { src: notesSrc, colour, key: `${sub.id}/${ch.id}`, base: routeFor(cls.id, stream.id, sub.id, ch.id) } : null }); },
   };
   return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
 }
 
 /** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
-async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mixed = null, segsOf = null }) {
+async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mapped = false, mixed = null, segsOf = null }) {
   const root = document.createElement('div');
   root.className = 'prose bk';
+  if (mapped) root.dataset.mapped = '1';
   root.style.setProperty('--unit', `#${colour}`);
   if (!blocks.length || (!recipe && meta.chars < 300)) {
     root.innerHTML = `<div class="notice">${icon('info')}<div>This PDF is a scan with no text to reflow. Read it page by page: <button class="bk-see" type="button" data-page="1">open page 1</button>.</div></div>`;
@@ -246,8 +259,9 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
   let chunk = 0, page = 0, html = '';
   const skipTitle = blocks.findIndex((b) => b.k === 'h1');
   // NCERT's own pictures: found in the PDF on this phone and drawn in where they stand on the page
-  const pics = await findPictures(blocks, meta, segsOf).catch((e) => { console.warn('pictures', e); return new Map(); });
-  const picHtml = (q) => `<figure class="bk-img hl-skip" data-chunk="${chunk}" data-page="${q.p}" data-box="${[q.x0, q.y0, q.x1, q.y1].map((v) => v.toFixed(1)).join(',')}"${q.mask?.length ? ` data-mask="${q.mask.map((r) => r.map((v) => v.toFixed(0)).join(',')).join(';')}"` : ''}><button type="button" class="bk-img__ph" data-page="${q.p}" aria-label="${q.kind === 'eq' ? 'Equation' : 'Picture'} from page ${q.p}" style="aspect-ratio:${(q.x1 - q.x0).toFixed(0)}/${(q.y1 - q.y0).toFixed(0)}"></button></figure>`;
+  // (a layout map already placed them: blocks of kind "pic")
+  const pics = mapped ? new Map() : await findPictures(blocks, meta, segsOf).catch((e) => { console.warn('pictures', e); return new Map(); });
+  const picHtml = (q) => `<figure class="bk-img hl-skip" data-chunk="${chunk}" data-page="${q.p}" data-box="${[q.x0, q.y0, q.x1, q.y1].map((v) => v.toFixed(1)).join(',')}"${q.mask?.length ? ` data-mask="${q.mask.map((r) => r.map((v) => v.toFixed(0)).join(',')).join(';')}"` : ''}><button type="button" class="bk-img__ph" data-page="${q.p}" aria-label="${q.kind === 'eq' ? 'Equation' : 'Picture'} from page ${q.p}" style="aspect-ratio:${(q.x1 - q.x0).toFixed(0)}/${(q.y1 - q.y0).toFixed(0)};max-width:${q.kind === 'eq' ? `min(100%,${Math.round((q.x1 - q.x0) * 1.25)}px)` : `min(100%,max(62%,${Math.round((q.x1 - q.x0) * 1.1)}px))`}"></button></figure>`;
   const flush = (p, y = Infinity) => { const list = pics.get(p) || []; while (list.length && list[0].y1 <= y + 2) html += picHtml(list.shift()); };
   // where each matched book heading's section ends: before the next heading of the same or a higher level
   const ends = new Map();
@@ -267,12 +281,14 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     if (b.k === 'h2' || b.k === 'h1' || b.k === 'sec') chunk++;
     if (b.p !== page) { const first = !page; page = b.p; if (!first) html += `<div class="bk-pg hl-skip" data-chunk="${chunk}"><button type="button" data-page="${page}">p. ${page}</button></div>`; }
     const t = esc(b.t), c = ` data-chunk="${chunk}"`;
-    if (b.k === 'sec') html += `<h2 id="bk-${i}" class="bk-sec hl-skip"${c}>${t}</h2>`; // our section name, from the recipe
+    if (b.k === 'pic') html += picHtml({ ...b.crop, p: b.p, mask: b.mask, kind: b.tab ? 'table' : 'pic' }).replace('<figure class="bk-img', `<figure class="bk-img${b.tab ? ' bk-img--tab' : ''}`);
+    else if (b.k === 'fig' && mapped) html += `<p class="bk-cap"${c}>${t}</p>`; // the caption, under its picture
+    else if (b.k === 'sec') html += `<h2 id="bk-${i}" class="bk-sec hl-skip"${c}>${t}</h2>`; // our section name, from the recipe
     else if (b.k === 'h2' && /^[IVX]{1,5}$/.test(b.t)) html += `<p class="bk-part"${c}>${t}</p>`; // the story's own part number
     else if (b.k === 'h1' || b.k === 'h2') html += `<h2 id="bk-${i}"${c}>${t}</h2>`;
     else if (b.k === 'h3') html += `<h3 id="bk-${i}"${c}>${t}</h3>`;
     else if (b.k === 'fig') html += `<button type="button" class="bk-fig hl-skip" data-page="${b.p}"${c}>${icon('eye')}<span><span class="bk-fig__t">${t}</span><span class="bk-fig__s">See the figure on page ${b.p}</span></span></button>`;
-    else if (b.k === 'eq' && b.crop) html += picHtml({ ...b.crop, p: b.p, kind: 'eq' }).replace('<figure class="bk-img', '<figure class="bk-img bk-img--eq').replace('</figure>', `<figcaption class="sr-only">${t}</figcaption></figure>`);
+    else if (b.k === 'eq' && b.crop) html += picHtml({ ...b.crop, p: b.p, kind: 'eq', mask: b.mask }).replace('<figure class="bk-img', '<figure class="bk-img bk-img--eq').replace('</figure>', `<figcaption class="sr-only">${t}</figcaption></figure>`);
     else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
     else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
     else if (b.who) html += `<p class="bk-speech"${c}><b class="bk-who hl-skip">${esc(b.who)}</b> ${t}</p>`; // a play: who speaks, then the speech
