@@ -14,6 +14,7 @@ _The admin asked for every Class 9 subject to be built from the NCERT books in h
 Each file name ends in the chapter number (iemh2**03** = Part II chapter 3 = book chapter 11 = our `ch-11`). Prelims files (`…ps.pdf`) hold the contents pages. Drive file ids live only in the scheduled task's prompt, never in this repo.
 
 ## The queue (one item per run, in this order)
+**Since 10 Dec 2026 the single NCERT task follows `status/ncert-queue.md` (lane B is Class 9, in the order below).** This list keeps the Class 9 order and details.
 1. **Science first** (admin, 10 Dec 2026: Unit Test 2 on 11 Dec covers ch-07, ch-09 and ch-11): setup + ch-07, then ch-09, ch-11; then ch-08, ch-10, ch-12, ch-13; then ch-01 … ch-06. Status: `status/class-9/science.md`.
 2. **English** (1 left): poem-08. Status: `status/class-9/english.md`.
 3. **Mathematics** (14): setup + ch-01 in the first run, then ch-02 … ch-14 in book order. Status: `status/class-9/maths.md`.

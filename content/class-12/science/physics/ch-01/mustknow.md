@@ -26,6 +26,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Field lines:** start on +, end on −, never cross, never form closed loops.
 - **Field lines never cross:** the field cannot have two directions at one point.
 - **Uniform field:** equally spaced parallel field lines.
+- **Gold-leaf electroscope:** detects charge; like charges on the two leaves make them diverge.
+- **Polar molecule:** permanent dipole moment, charge centres apart (water, HCl).
+- **Non-polar molecule:** zero dipole moment until a field induces one ($\ce{CO2}$, $\ce{CH4}$).
 
 ## Key formulas
 
@@ -90,6 +93,9 @@ Forces $+q\vec E$ and $-q\vec E$: net force zero [½] → couple arm $2a\sin\the
 - **Closed surface around a dipole:** total flux zero.
 - **Doubling the radius of a Gaussian sphere:** flux unchanged.
 - **Dipole field at large r:** falls as $1/r^3$; point charge as $1/r^2$.
+- **Identical spheres touched together:** each ends with half the total charge.
+- **Electric to gravitational force ratio:** about $10^{39}$ for an electron and a proton.
+- **Electron vs proton in one field:** same force; electron's acceleration about 1836 times larger.
 - **Same distance, short dipole:** $E_\text{axial}=2E_\text{equatorial}$.
 - **Dipole in a non-uniform field:** feels both a net force and a torque.
 - **Stable equilibrium of a dipole:** $\vec p$ parallel to $\vec E$ ($\theta=0^\circ$).

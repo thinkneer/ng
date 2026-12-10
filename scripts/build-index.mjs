@@ -487,7 +487,8 @@ function checkNotes(path, verbatim = false) {
   if (h2 < 2) warn(path, 'notes (Read layer): fewer than 2 "## " sections');
   if (/^## (Most-repeated board questions|Must-know lines and definitions|Quick 1-mark facts)/m.test(text)) warn(path, 'notes.md looks like a Must-know file; the Read layer should be explanatory prose (move this to mustknow.md)');
   if (/★/.test(text)) warn(path, 'notes (Read layer) contains ★ ratings; stars belong in mustknow.md / questions.json');
-  const words = (text.match(/\S+/g) || []).length;
+  // discovery cards and side notes (CLAUDE.md §4h) sit beside the explanation, like blocks: not counted as reading words
+  const words = (text.replace(/<aside class="(?:discovery|side-note)">[\s\S]*?<\/aside>/g, ' ').match(/\S+/g) || []).length;
   if (words > 3600 && !verbatim) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
 }
 

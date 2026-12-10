@@ -352,5 +352,325 @@
     ],
     "hint": "Write the two fields separately, note their directions, then subtract.",
     "topic": "Dipole"
+  },
+  {
+    "id": "phy-01-q14",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "A plastic rod carries a charge of $-3.2\\,\\mu$C. How many extra electrons does it hold?",
+    "options": [
+      "$2\\times10^{12}$",
+      "$5\\times10^{12}$",
+      "$2\\times10^{13}$",
+      "$5\\times10^{24}$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $n=\\dfrac{q}{e}=\\dfrac{3.2\\times10^{-6}}{1.6\\times10^{-19}}=2\\times10^{13}$ electrons.",
+    "topic": "Charge"
+  },
+  {
+    "id": "phy-01-q15",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Two identical metal spheres carry $+6\\,\\mu$C and $-2\\,\\mu$C. They are touched together and then separated. The charge on each is now",
+    "options": [
+      "$+4\\,\\mu$C",
+      "$+2\\,\\mu$C",
+      "$+3\\,\\mu$C and $-1\\,\\mu$C",
+      "$+8\\,\\mu$C"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** Total charge $+4\\,\\mu$C is conserved and, the spheres being identical, shared equally: $+2\\,\\mu$C each.",
+    "topic": "Charge"
+  },
+  {
+    "id": "phy-01-q16",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "The ratio of the electric force to the gravitational force between an electron and a proton is of the order of",
+    "options": [
+      "$10^{19}$",
+      "$10^{29}$",
+      "$10^{39}$",
+      "$10^{49}$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $\\dfrac{F_e}{F_g}=\\dfrac{ke^2}{Gm_em_p}$; with $ke^2=2.3\\times10^{-28}$ and $Gm_em_p=1.0\\times10^{-67}$ (SI), the ratio is $\\approx2.3\\times10^{39}$, whatever the distance.",
+    "topic": "Coulomb law"
+  },
+  {
+    "id": "phy-01-q17",
+    "chapter": "ch-01",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** A charged comb attracts small bits of neutral paper.<br>**Reason (R):** The comb polarises the paper, and in the comb's non-uniform field the induced dipoles feel a net force.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** Both are true and R explains A: the near side of each bit gets the opposite charge, and because the field is stronger there, the attraction beats the repulsion on the far side.",
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-01-q18",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An electron and a proton are released from rest in the same uniform electric field. The ratio of their accelerations, $a_e/a_p$, is about",
+    "options": [
+      "1",
+      "1/1836",
+      "1836",
+      "$1836^2$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** Equal forces $eE$; $a=F/m$, so $a_e/a_p=m_p/m_e\\approx1836$.",
+    "topic": "Electric field"
+  },
+  {
+    "id": "phy-01-q19",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "A polythene strip rubbed with wool gets a charge of $-4.8\\times10^{-7}$ C. (a) How many electrons moved, and from which body to which? (b) Is any mass transferred? Estimate it.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $q=-4.8\\times10^{-7}$ C on polythene<br>\n**To find:** number of electrons, mass transferred\n\n**(a)** The polythene is <u>negative</u>, so electrons moved <u>from wool to polythene</u>.\n\n$$n=\\frac{|q|}{e}=\\frac{4.8\\times10^{-7}}{1.6\\times10^{-19}}$$\n\n$$\\boxed{n=3\\times10^{12}\\ \\text{electrons}}$$\n\n**(b)** Yes, electrons have mass:\n\n$$m=n\\,m_e=3\\times10^{12}\\times9.11\\times10^{-31}$$\n\n$$\\boxed{m\\approx2.7\\times10^{-18}\\ \\text{kg}}$$\n\n<mark>Tiny, but not zero: charging by rubbing moves mass.</mark>\n\n:::tip Your answer must contain\n- the direction of transfer (wool → polythene)\n- $n=q/e$ with the number\n- $m=nm_e$ with the number\n:::\n\n**Marks are lost for:** saying protons move; answering \"no mass is transferred\".",
+    "scheme": [
+      {
+        "step": "Electrons move from wool to polythene (polythene becomes negative).",
+        "marks": 0.5
+      },
+      {
+        "step": "$n=\\dfrac{4.8\\times10^{-7}}{1.6\\times10^{-19}}=3\\times10^{12}$",
+        "marks": 0.5
+      },
+      {
+        "step": "Yes, mass moves with the electrons.",
+        "marks": 0.5
+      },
+      {
+        "step": "$m=nm_e\\approx2.7\\times10^{-18}$ kg",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Which body ends up with extra electrons? Then $n=q/e$ and $m=n\\,m_e$.",
+    "topic": "Charge"
+  },
+  {
+    "id": "phy-01-q20",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Why can an electrostatic field line not have a sudden break? (b) Why do two field lines never cross?",
+    "model_answer": "*How much to write: 2 short answers, about 4 lines · 3 minutes*\n\n**(a)** A field line traces the path a small positive test charge would follow. The <u>field exists at every point</u> between the charges, so a test charge moves continuously and the line has <mark>no break where the field would suddenly vanish</mark>.\n\n**(b)** The <u>tangent</u> to a field line gives the direction of $\\vec E$ at that point. If two lines crossed, the field at the crossing would have <u>two directions</u>, which is impossible: a test charge there would not know which way to move.\n\n:::tip Your answer must contain\n- (a) the field is continuous / defined at every point\n- (b) tangent = direction of $\\vec E$; two directions at one point is impossible\n:::\n\n**Marks are lost for:** saying \"lines repel each other\" in (b); no mention of the tangent.",
+    "scheme": [
+      {
+        "step": "(a) The field is present at every point in the region, so a test charge moves continuously: no gaps.",
+        "marks": 1
+      },
+      {
+        "step": "(b) Tangent gives the direction of E; crossing would give two directions at one point, impossible.",
+        "marks": 1
+      }
+    ],
+    "hint": "What does a field line show, and what does its tangent tell you?",
+    "topic": "Field lines"
+  },
+  {
+    "id": "phy-01-q21",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Charges $+2\\,\\mu$C, $+2\\,\\mu$C, $-2\\,\\mu$C and $-2\\,\\mu$C sit at the corners A, B, C and D of a square ABCD of side 10 cm (A top left, B top right, C bottom right, D bottom left). Find the net force on a charge of $+1\\,\\mu$C at the centre O.",
+    "model_answer": "*How much to write: about 8 lines with a square sketch · 6 minutes*\n\n**Given:** side $a=0.10$ m, corner charges $\\pm2\\,\\mu$C, $q_0=+1\\,\\mu$C at O<br>\n**To find:** net force on $q_0$\n\nDistance of each corner from O:\n\n$$r=\\frac{a}{\\sqrt2}=0.0707\\ \\text{m},\\quad r^2=0.005\\ \\text{m}^2$$\n\nEach force has the <u>same size</u>:\n\n$$F=\\frac{9\\times10^9\\times2\\times10^{-6}\\times10^{-6}}{0.005}$$\n\n$$F=3.6\\ \\text{N}$$\n\n<u>Directions</u>: A and B (positive) push $q_0$ away from them, both with a downward part; C and D (negative) pull $q_0$ towards them, also downward. The sideways parts cancel in pairs (A's with B's, C's with D's), and the four downward parts add:\n\n$$F_\\text{net}=4F\\cos45^\\circ=2\\sqrt2\\,F$$\n\n$$\\boxed{F_\\text{net}\\approx10.2\\ \\text{N}}$$\n\n<mark>directed from O towards the midpoint of side CD (perpendicular to AB, towards the negative charges).</mark>\n\n:::tip Your answer must contain\n- $r=a/\\sqrt2$ and the force from one charge\n- a sketch with the four forces and the reason the sideways parts cancel\n- the magnitude and the direction\n:::\n\n**Marks are lost for:** using $r=a$; adding the four forces as numbers ($4F$); no direction.",
+    "scheme": [
+      {
+        "step": "$r=a/\\sqrt2$; each force $F=\\dfrac{k(2\\,\\mu\\text{C})(1\\,\\mu\\text{C})}{0.005}=3.6$ N",
+        "marks": 1
+      },
+      {
+        "step": "Directions: horizontal components cancel; vertical components all point towards CD",
+        "marks": 1
+      },
+      {
+        "step": "$F_\\text{net}=4F\\cos45^\\circ=2\\sqrt2F\\approx10.2$ N, towards the midpoint of CD",
+        "marks": 1
+      }
+    ],
+    "hint": "All four forces have the same size. Resolve each along and across the square: which parts cancel?",
+    "topic": "Coulomb law"
+  },
+  {
+    "id": "phy-01-q22",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "An electron is released from rest in a uniform electric field of $3.0\\times10^4$ N C⁻¹ and falls through 2.0 cm. (a) Find the time it takes. (b) A proton falls through the same distance in a field of the same size pointing the other way: find its time. (c) Why can gravity be ignored? ($m_e=9.11\\times10^{-31}$ kg, $m_p=1.67\\times10^{-27}$ kg)",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**Given:** $E=3.0\\times10^4$ N C⁻¹, $h=0.020$ m, start from rest<br>\n**To find:** $t_e$, $t_p$\n\n**Formula:** $a=\\dfrac{eE}{m}$ and $h=\\tfrac12at^2$, so\n\n$$t=\\sqrt{\\frac{2hm}{eE}}$$\n\n**(a)** Electron:\n\n$$t_e=\\sqrt{\\frac{2\\times0.02\\times9.11\\times10^{-31}}{1.6\\times10^{-19}\\times3\\times10^4}}$$\n\n$$\\boxed{t_e\\approx2.8\\times10^{-9}\\ \\text{s}}$$\n\n**(b)** Proton (same force, mass 1836 times larger):\n\n$$t_p=\\sqrt{\\frac{2\\times0.02\\times1.67\\times10^{-27}}{1.6\\times10^{-19}\\times3\\times10^4}}$$\n\n$$\\boxed{t_p\\approx1.2\\times10^{-7}\\ \\text{s}}$$\n\n<mark>The heavier particle takes longer: $t\\propto\\sqrt m$.</mark>\n\n**(c)** The electric acceleration of the electron, $eE/m_e\\approx5\\times10^{15}$ m s⁻², is about $10^{14}$ times <u>g</u>, so gravity is negligible.\n\n:::tip Your answer must contain\n- $a=eE/m$ and $t=\\sqrt{2h/a}$\n- both times with units\n- a comparison of $eE/m$ with $g$\n:::\n\n**Marks are lost for:** using $g$ instead of $eE/m$; forgetting to change cm to m.",
+    "scheme": [
+      {
+        "step": "$a=eE/m$, $t=\\sqrt{2hm/(eE)}$; $t_e\\approx2.8\\times10^{-9}$ s",
+        "marks": 1.5
+      },
+      {
+        "step": "$t_p\\approx1.2\\times10^{-7}$ s",
+        "marks": 1
+      },
+      {
+        "step": "$eE/m\\gg g$ (about $10^{14}$ times), so gravity is negligible",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Constant force, so constant acceleration $a=eE/m$. Use $h=\\tfrac12at^2$ from rest.",
+    "topic": "Electric field"
+  },
+  {
+    "id": "phy-01-q23",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "**A gold-leaf electroscope.** A metal rod passes through an insulating stopper into a glass case. A metal knob sits on top; two thin gold leaves hang from the bottom. A student touches the knob with different charged bodies and watches the leaves.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The leaves spread apart when a charged rod touches the knob because",
+        "marks": 1,
+        "options": [
+          "the leaves get opposite charges and attract the case",
+          "both leaves get charge of the same sign and repel",
+          "the gold becomes magnetic",
+          "air between the leaves is heated"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** Charge spreads to both leaves with the same sign, so they repel."
+      },
+      {
+        "id": "ii",
+        "stem": "The charged electroscope is touched on its knob with a finger. The leaves",
+        "marks": 1,
+        "options": [
+          "spread wider",
+          "stay as they are",
+          "collapse",
+          "spread and then stick to the case"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** The body conducts the charge to the earth (earthing), so the leaves lose charge and collapse."
+      },
+      {
+        "id": "iii",
+        "stem": "A negatively charged rod is brought near, but not touching, the knob of an uncharged electroscope. The leaves",
+        "marks": 1,
+        "options": [
+          "stay closed, since there is no contact",
+          "diverge with negative charge",
+          "diverge with positive charge",
+          "diverge, one positive and one negative"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** Induction: electrons are pushed down from the knob to the leaves, so both leaves become negative and diverge."
+      },
+      {
+        "id": "iv",
+        "stem": "The electroscope is given a positive charge. A positively charged rod is then brought near the knob. The leaves",
+        "marks": 1,
+        "options": [
+          "diverge further",
+          "close a little",
+          "close completely",
+          "do not move"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** The positive rod pulls electrons up into the knob, leaving the leaves more positive, so they diverge further."
+      }
+    ],
+    "topic": "Charge",
+    "hint": "Charge on a conductor moves freely: ask where the electrons go in each case.",
+    "model_answer": "*How much to write: 4 one-line answers: option letter + reason · 4 minutes*\n\n**(i) (B).** Both leaves receive charge of the <u>same sign</u>, so they <mark>repel and diverge</mark>.\n\n**(ii) (C).** The body and the earth conduct the charge away (<u>earthing</u>), so the leaves collapse.\n\n**(iii) (B).** By <u>induction</u> the negative rod repels electrons from the knob down to the leaves: both leaves negative, so they diverge.\n\n**(iv) (A).** The positive rod attracts electrons up into the knob; the leaves are left more positive and diverge further.\n\n:::tip Your answer must contain\n- the option letter for each part\n- one line on where the electrons move\n:::\n\n**Marks are lost for:** saying the leaves carry opposite charges; saying nothing happens without contact in (iii)."
+  },
+  {
+    "id": "phy-01-q24",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) State Gauss's law. Use it to find the electric field due to an infinite plane sheet with uniform surface charge density $\\sigma$. [3]<br>(b) Two large, thin parallel metal plates carry surface charge densities $+2.0\\times10^{-6}$ C m⁻² and $-2.0\\times10^{-6}$ C m⁻² on their inner faces. Find the field between the plates and outside them. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻²) [2]",
+    "model_answer": "*How much to write: about 14 lines with a pillbox sketch · 10 minutes*\n\n**(a) Gauss's law:** the total electric flux through any <u>closed surface</u> is $1/\\varepsilon_0$ times the <u>charge enclosed</u>:\n\n$$\\oint\\vec E\\cdot d\\vec S=\\frac{q_\\text{enc}}{\\varepsilon_0}$$\n\n**Gaussian surface:** a <u>cylinder (pillbox)</u> of end area $A$ piercing the sheet, ends parallel to it.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Pillbox Gaussian surface through a charged sheet\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M115,10L150,30L150,140L115,120Z\"/><ellipse cx=\"95\" cy=\"75\" rx=\"7\" ry=\"20\" stroke-dasharray=\"4 3\"/><ellipse cx=\"170\" cy=\"75\" rx=\"7\" ry=\"20\" stroke-dasharray=\"4 3\"/><path d=\"M95,55L170,55\" stroke-dasharray=\"4 3\"/><path d=\"M95,95L170,95\" stroke-dasharray=\"4 3\"/><path d=\"M177,75L222,75\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M222,75L216.5,77.4L216.5,72.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M88,75L43,75\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M43,75L48.5,72.6L48.5,77.4Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"200\" y=\"66\">E</text><text x=\"62\" y=\"66\">E</text><text x=\"158\" y=\"22\" text-anchor=\"start\" font-style=\"italic\">σ</text><text x=\"132\" y=\"146\">end area A each side</text></g></svg>\n<figcaption>Pillbox through the sheet: flux leaves only through the two flat ends.</figcaption>\n</figure>\n\nBy <u>symmetry</u> $\\vec E$ is perpendicular to the sheet, pointing away on both sides (for $\\sigma>0$). Curved surface: $\\vec E\\perp d\\vec S$, flux zero. Two ends: flux $EA$ each.\n\n$$\\phi=2EA,\\qquad q_\\text{enc}=\\sigma A$$\n\n$$2EA=\\frac{\\sigma A}{\\varepsilon_0}$$\n\n$$\\boxed{E=\\frac{\\sigma}{2\\varepsilon_0}}$$\n\n<mark>independent of the distance from the sheet.</mark>\n\n**(b) Given:** $\\sigma=2.0\\times10^{-6}$ C m⁻² on each plate, opposite signs<br>\n**To find:** $E$ between and outside\n\nBetween the plates the two fields ($\\sigma/2\\varepsilon_0$ each) point the <u>same way</u> and add:\n\n$$E=\\frac{\\sigma}{\\varepsilon_0}=\\frac{2.0\\times10^{-6}}{8.85\\times10^{-12}}$$\n\n$$\\boxed{E\\approx2.26\\times10^{5}\\ \\text{N C}^{-1}}$$\n\nfrom the positive plate to the negative plate. Outside, the two fields are opposite and cancel: $\\boxed{E=0}$.\n\n:::tip Your answer must contain\n- the statement with \"closed surface\" and \"charge enclosed\"\n- a sketch of the pillbox and why only the ends carry flux\n- $E=\\sigma/2\\varepsilon_0$ with the remark on distance\n- (b) adding between, cancelling outside\n:::\n\n**Marks are lost for:** taking flux through one end only ($E=\\sigma/\\varepsilon_0$ for a single sheet); no Gaussian surface drawn; no direction in (b).",
+    "scheme": [
+      {
+        "step": "Statement of Gauss's law with $\\oint\\vec E\\cdot d\\vec S=q_\\text{enc}/\\varepsilon_0$",
+        "marks": 1
+      },
+      {
+        "step": "Pillbox drawn; curved surface carries no flux; ends give $2EA$; $q_\\text{enc}=\\sigma A$",
+        "marks": 1.5
+      },
+      {
+        "step": "$E=\\sigma/2\\varepsilon_0$, independent of distance",
+        "marks": 0.5
+      },
+      {
+        "step": "Between: $E=\\sigma/\\varepsilon_0\\approx2.26\\times10^5$ N C⁻¹, from + to − plate",
+        "marks": 1.5
+      },
+      {
+        "step": "Outside: $E=0$ (fields cancel)",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Pick a cylinder that pierces the sheet. Which faces does the field actually cross?",
+    "topic": "Gauss law"
+  },
+  {
+    "id": "phy-01-q25",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A point charge of $+5\\,\\mu$C sits 10 cm directly above the centre of a square of side 20 cm. Find the electric flux through the square. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻²)",
+    "model_answer": "*How much to write: about 7 lines with a cube sketch · 5 minutes*\n\n**Given:** $q=+5\\,\\mu$C, height 10 cm above a 20 cm square<br>\n**To find:** flux through the square\n\nThe charge is at half the side's distance above the centre, so the square can be one face of an <u>imaginary cube of side 20 cm with the charge at its centre</u>.\n\nBy Gauss's law the whole cube gets $q/\\varepsilon_0$, and by <u>symmetry</u> each of the six faces gets an equal share:\n\n$$\\phi_\\text{square}=\\frac{q}{6\\varepsilon_0}$$\n\n$$\\phi=\\frac{5\\times10^{-6}}{6\\times8.85\\times10^{-12}}$$\n\n$$\\boxed{\\phi\\approx9.4\\times10^{4}\\ \\text{N m}^2\\ \\text{C}^{-1}}$$\n\n<mark>The flux through one face is one-sixth of $q/\\varepsilon_0$.</mark>\n\n:::tip Your answer must contain\n- the imaginary cube and why the charge is at its centre\n- the symmetry argument for $1/6$\n- the number with its unit\n:::\n\n**Marks are lost for:** trying to integrate $E\\cos\\theta$ over the square; using $q/\\varepsilon_0$ for one face.",
+    "scheme": [
+      {
+        "step": "Square = one face of a cube of side 20 cm with the charge at its centre",
+        "marks": 1
+      },
+      {
+        "step": "Gauss + symmetry: $\\phi=q/6\\varepsilon_0$",
+        "marks": 1
+      },
+      {
+        "step": "$\\phi\\approx9.4\\times10^4$ N m² C⁻¹",
+        "marks": 1
+      }
+    ],
+    "hint": "The charge is half a side above the centre. Imagine a cube around it: which face is the square?",
+    "topic": "Gauss law"
   }
 ]

@@ -9,7 +9,11 @@ Comb your hair on a dry day and the comb picks up bits of paper. Pull off a wool
 - **Area of a sphere and a cylinder** (Class 9–10 Maths): $4\pi r^2$ and $2\pi rl$.
 :::
 
+*Read alongside NCERT Physics Part I, Chapter 1 (in your textbook, or [ncert.nic.in/textbook/pdf/leph101.pdf](https://ncert.nic.in/textbook/pdf/leph101.pdf)). Each section below names the NCERT sections, figures, examples and exercise questions it explains.*
+
 ## Electric charge and how bodies get charged
+
+*NCERT 1.1–1.4 · Figures 1.1–1.2 · Examples 1.1–1.2 · Exercise Q1.4, Q1.5, Q1.11*
 
 Rub a glass rod with silk and it attracts small things. Rub a second glass rod and hang it near the first: they repel. A plastic rod rubbed with fur attracts the glass rod. Experiments like these show there are exactly **two kinds of charge**, which Benjamin Franklin named **positive** (glass rubbed with silk) and **negative** (plastic rubbed with fur). Like charges repel; unlike charges attract.
 
@@ -21,13 +25,30 @@ What actually moves during rubbing is electrons. Atoms are neutral, with equal n
 
 Materials differ in how freely they let charge move. In **conductors** (metals, the human body, the earth, salty water) some electrons are free to move through the whole material, so charge placed on them spreads over the surface. In **insulators** (glass, plastic, dry wood) charge stays where it is put. Connecting a charged conductor to the earth so that it loses its charge is called **earthing** or grounding.
 
-There are three ways to charge a body: friction (rubbing), conduction (touching a charged body) and **induction**. Induction needs no contact. Bring a charged rod near a metal sphere on an insulating stand: the free electrons shift, leaving the near side oppositely charged and the far side with the same sign as the rod. Earth the far side, remove the earth connection, then take the rod away, and the sphere keeps a charge opposite to the rod. This is also why a charged comb attracts neutral paper: it induces opposite charge on the near side of the paper, and the attraction to the near side beats the repulsion from the far side.
+A metal rod rubbed while held in the hand shows no charge: the charge runs through your body to the earth ([[earthing]]). Give it a plastic handle and it stays charged. (**[[Semiconductors|semiconductor]]**, between [[conductors|conductor]] and [[insulators|insulator]], come in Chapter 14.)
+
+The **gold-leaf [[electroscope]]** detects charge. Touch a charged body to its knob: charge spreads down the rod to two leaves, which get the same sign and spread apart, wider for more charge.
+
+```ng-figure
+id: ch01-electroscope
+title: Gold-leaf electroscope
+svg:
+<svg viewBox="0 0 330 205" role="img" aria-label="Gold-leaf electroscope: metal knob, rod through an insulating stopper, two gold leaves inside a glass case" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50,72L50,195L170,195L170,72Z"/><path d="M96,58L124,58L124,72L96,72Z" fill="currentColor" fill-opacity="0.18"/><circle class="u" cx="110" cy="28" r="13" stroke-width="2"/><path class="u" d="M110,41L110,140" stroke-width="2.4"/><path d="M110,140L90,180" stroke="#E0B400" stroke-width="3"/><path d="M110,140L130,180" stroke="#E0B400" stroke-width="3"/><path d="M124,28L196,28" stroke-dasharray="3 3"/><path d="M124,64L196,64" stroke-dasharray="3 3"/><path d="M112,104L196,104" stroke-dasharray="3 3"/><path d="M170,140L196,140" stroke-dasharray="3 3"/><path d="M130,176L196,176" stroke-dasharray="3 3"/><g fill="currentColor" stroke="none"><text x="200" y="32">Metal knob</text><text x="200" y="68">Insulating stopper</text><text x="200" y="108">Metal rod</text><text x="200" y="144">Glass case</text><text x="200" y="180">Gold leaves</text></g></svg>
+caption: Charge on the knob spreads to the leaves; like charges on the two leaves make them diverge.
+part: 110, 28 | Metal knob | A charged body touches it here.
+part: 110, 65 | Insulating stopper | Keeps the charge from leaking to the case.
+part: 110, 110 | Metal rod | Carries charge from the knob to the leaves.
+part: 58, 120 | Glass case | Shields the leaves from draughts.
+part: 100, 160 | Gold leaves | Same sign on both, so they repel and diverge.
+```
+
+There are three ways to charge a body: friction (rubbing), conduction (touching a charged body) and **[[induction]]**. Induction needs no contact. Bring a charged rod near a metal sphere on an insulating stand: the free electrons shift, leaving the near side oppositely charged and the far side with the same sign as the rod. Earth the far side, remove the earth connection, then take the rod away, and the sphere keeps a charge opposite to the rod. This is also why a charged comb attracts neutral paper: it induces opposite charge on the near side of the paper, and the attraction to the near side beats the repulsion from the far side.
 
 Charge has three basic properties:
 
-- **Additivity.** Charge is a scalar, so the total charge of a body is the algebraic sum: $+2q$, $-5q$ and $+q$ together make $-2q$.
+- **Additivity.** Charge is a [[scalar]], so the total charge of a body is the algebraic sum: $+2q$, $-5q$ and $+q$ together make $-2q$.
 - **Conservation.** Charge is neither created nor destroyed in an isolated system; it only moves from one body to another. Even when particles are created (an electron–positron pair from a gamma photon), the total charge stays the same.
-- **Quantisation.** Every free charge is a whole-number multiple of the electron's charge $e$.
+- **[[Quantisation|quantisation]].** Every free charge is a whole-number multiple of the [[electron's|electron]] charge $e$.
 
 :::formula Quantisation of charge
 $q=\pm ne$, where $n=1,2,3,\dots$ and $e=1.6\times10^{-19}$ C
@@ -60,9 +81,28 @@ row: Sign of charge gained | same as the charged body | opposite to the charged 
 row: Charge on the charging body | shared, so it decreases | unchanged
 ```
 
+How big is a coulomb? At a billion electrons a second, collecting 1 C takes about two hundred years.
+
+```ng-numerical
+id: years-for-a-coulomb
+title: How long to collect one coulomb?
+question: Electrons leave a body at {{r}} × 10⁹ per second. How many years does it take to give the body a charge of 1 C?
+var: r | 1 | 9 | 1
+let: n = 1/1.6e-19
+let: secs = n/(r*1e9)
+answer: secs/(365*24*3600)
+unit: years
+tol: 2
+step: Electrons needed: $n=\dfrac{q}{e}=\dfrac{1}{1.6\times10^{-19}}=6.25\times10^{18}$
+step: Time $=\dfrac{n}{\text{rate}}=\dfrac{6.25\times10^{18}}{ {{r}}\times10^{9}}$ s $={{secs}}$ s
+step: In years: $\dfrac{ {{secs}} }{365\times24\times3600}=$ **{{secs/(365*24*3600)}} years**
+```
+
 **In one breath:** There are two kinds of charge; rubbing and induction only move electrons. Charge adds as a scalar, is conserved, and always comes in whole multiples of $e$.
 
 ## Coulomb's law
+
+*NCERT 1.5–1.6 · Figures 1.3–1.7 · Examples 1.3–1.6 · Exercise Q1.1, Q1.2, Q1.3, Q1.6, Q1.12*
 
 How strong is the force between two charges? In 1785 Coulomb measured it with a torsion balance and found that for two point charges it is proportional to the product of the charges and inversely proportional to the square of the distance between them. It acts along the line joining them.
 
@@ -71,20 +111,26 @@ How strong is the force between two charges? In 1785 Coulomb measured it with a 
 :::formula Coulomb's law
 $F=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r^2}$, with $\dfrac{1}{4\pi\varepsilon_0}=9\times10^{9}$ N m² C⁻²
 
-$\varepsilon_0=8.854\times10^{-12}$ C² N⁻¹ m⁻² is the permittivity of free space.
+$\varepsilon_0=8.854\times10^{-12}$ C² N⁻¹ m⁻² is the [[permittivity]] of free space.
 
 Vector form: $\vec F_{21}=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r_{21}^2}\,\hat r_{21}$ (force on 2 due to 1, $\hat r_{21}$ pointing from 1 to 2)
 :::
 
 The vector form carries the sign automatically: for like charges $q_1q_2>0$ and the force on 2 points away from 1 (repulsion). It also shows that $\vec F_{12}=-\vec F_{21}$, so Coulomb forces obey Newton's third law.
 
-In a medium the force is weaker. The medium becomes polarised and partly shields each charge from the other. The ratio by which the force drops is the **dielectric constant** $K$ (also called relative permittivity $\varepsilon_r=\varepsilon/\varepsilon_0$). Water has $K\approx80$, which is why salts fall apart into ions in water.
+The law is for **point charges**: bodies tiny compared with the distance between them. It also defines the unit: 1 C repels an equal charge 1 m away in vacuum with $9\times10^9$ N, so everyday charges are in µC and nC.
+
+Between an electron and a proton the electric force is about $2\times10^{39}$ times the gravitational one, at any distance, since both fall as $1/r^2$ (the ratio $ke^2/Gm_em_p$ has no units). Gravity still rules the sky because matter is neutral: electric forces cancel, gravity only adds.
+
+In a medium the force is weaker. The medium becomes polarised and partly shields each charge from the other. The ratio by which the force drops is the **[[dielectric constant|dielectric-constant]]** $K$ (also called relative permittivity $\varepsilon_r=\varepsilon/\varepsilon_0$). Water has $K\approx80$, which is why salts fall apart into ions in water.
 
 :::formula Coulomb's law in a medium
 $F_\text{medium}=\dfrac{1}{4\pi\varepsilon_0K}\dfrac{q_1q_2}{r^2}=\dfrac{F_\text{vacuum}}{K}$
 :::
 
-When more than two charges are present, the **principle of superposition** applies: the force on any one charge is the vector sum of the forces from each of the others taken one at a time, as if the rest were absent.
+When more than two charges are present, the **principle of [[superposition]]** applies: the force on any one charge is the vector sum of the forces from each of the others taken one at a time, as if the rest were absent.
+
+Look for symmetry before you calculate. Equal charges at the corners of an equilateral triangle or a square push a charge at the centre equally from every side, so the net force there is zero.
 
 :::skeleton Worked example: force from two charges
 *Charges $+2$ µC at A, $-2$ µC at B and $+1$ µC at C sit at the corners of an equilateral triangle of side 10 cm. Find the net force on the charge at C.*
@@ -100,6 +146,10 @@ $F=\sqrt{F^2+F^2+2F^2\cos120^\circ}=F$ [1]
 
 :::tip Forgetting the direction
 Force is a vector. A numerical that asks for "the force" wants magnitude **and** direction; the direction alone is usually worth ½ mark.
+:::
+
+:::tip Touching identical spheres
+Two identical metal spheres that touch end up with equal charges, each half the total: $+6$ µC and $-2$ µC become $+2$ µC each. Touching an uncharged twin halves a sphere's charge.
 :::
 
 ```ng-numerical
@@ -120,7 +170,9 @@ step: $F=$ **{{9e9*q1*1e-6*q2*1e-6/(r/100)^2}} N**, repulsive (like charges)
 
 ## The electric field
 
-Coulomb's law describes a force between two charges at a distance. A more useful picture is that a charge changes the space around it, setting up an **electric field**, and any other charge placed there feels a force from the field at its own location. The field exists whether or not you put a test charge there.
+*NCERT 1.7–1.8 · Figures 1.8–1.14 · Examples 1.7–1.8 · Exercise Q1.7, Q1.8, Q1.13*
+
+Coulomb's law describes a force between two charges at a distance. A more useful picture is that a charge changes the space around it, setting up an **[[electric field|electric-field]]**, and any other charge placed there feels a force from the field at its own location. The field exists whether or not you put a test charge there.
 
 The field at a point is the force per unit positive charge placed at that point. We imagine a very small test charge $q_0$ so that it does not disturb the charges that make the field.
 
@@ -133,6 +185,10 @@ Unit: N C⁻¹ (equivalently V m⁻¹)
 :::
 
 The field of several charges is again found by superposition: $\vec E=\vec E_1+\vec E_2+\dots$
+
+The field is more than a bookkeeping trick. When a charge moves, its effect reaches a distant charge only later, at the speed of light; the field carries it (and energy) across the gap.
+
+In a uniform field a charge $q$ of mass $m$ has a steady acceleration $a=qE/m$, like a ball under gravity. An electron and a [[proton]] feel equal forces, but the electron, 1836 times lighter, accelerates 1836 times more. So the more a track bends in a field, the larger the particle's $q/m$.
 
 A neat way to see a field is to draw **electric field lines**: curves whose tangent at every point gives the direction of $\vec E$, drawn closer together where the field is stronger.
 
@@ -156,6 +212,7 @@ Field lines follow a few rules that are asked again and again:
 - Two field lines never cross: at a crossing point the field would have two directions, which is impossible.
 - In electrostatics they never form closed loops, because the electrostatic field is conservative.
 - Their density shows the strength: lines spread out as $1/r^2$ around a point charge, just like the field.
+- For two equal positive charges the lines push away from each other, leaving a point midway where $E=0$.
 
 :::skeleton Worked example: where is the field zero?
 *Charges $+4$ µC and $+1$ µC are 30 cm apart. Find the point on the line joining them where the field is zero.*
@@ -200,11 +257,28 @@ svg: ref: notes#ch01-field-lines
 time: 3
 ```
 
+```ng-numerical
+id: electron-falls-in-field
+title: An electron falling through a field
+question: An electron starts from rest in a uniform field of {{E}} × 10⁴ N/C pointing up, so the force on it points down. How long does it take to fall {{h}} cm? ($m_e=9.11\times10^{-31}$ kg, $e=1.6\times10^{-19}$ C)
+var: E | 1 | 9 | 1
+var: h | 0.5 | 3 | 0.5
+let: a = 1.6e-19*E*1e4/9.11e-31
+answer: sqrt(2*(h/100)/a)
+unit: s
+tol: 2
+step: $a=\dfrac{eE}{m_e}=\dfrac{1.6\times10^{-19}\times{{E}}\times10^{4}}{9.11\times10^{-31}}={{a}}$ m s⁻²
+step: From rest, $h=\tfrac12at^2$, so $t=\sqrt{\dfrac{2h}{a}}=\sqrt{\dfrac{2\times{{h/100}}}{ {{a}} }}$
+step: $t=$ **{{sqrt(2*(h/100)/a)}} s**: a few nanoseconds, because $a$ is over $10^{14}$ times $g$
+```
+
 **In one breath:** A charge fills space with a field $\vec E=\vec F/q_0$; for a point charge $E=kq/r^2$. Field lines run from $+$ to $-$, never cross, never close, and crowd where $E$ is strong.
 
 ## The electric dipole
 
-Many molecules, such as water, have their positive and negative charge centres slightly apart. The simplest model is an **electric dipole**: charges $+q$ and $-q$ a small distance $2a$ apart. Its strength is measured by the **dipole moment**.
+*NCERT 1.10 · Figures 1.17–1.18 · Example 1.9 · Exercise Q1.9*
+
+Many [[molecules|molecule]], such as water, have their positive and negative charge centres slightly apart. The simplest model is an **[[electric dipole|electric-dipole]]**: charges $+q$ and $-q$ a small distance $2a$ apart. Its strength is measured by the **dipole moment**.
 
 :::formula Dipole moment
 $\vec p=q\times2\vec a$, directed from $-q$ to $+q$ along the axis
@@ -257,6 +331,10 @@ $E=\dfrac{2\times9\times10^9\times4\times10^{-12}}{(0.1)^3}$ [½]
 In the dipole formulas $r$ is measured from the **centre** of the dipole, not from one of the charges. And $2a$ is the full separation, so $a$ is half of it.
 :::
 
+Far away the field depends only on $p$. Shrink $2a$ to zero while $q$ grows to keep $p$ fixed and you get an **ideal (point) dipole**, whose field is exactly $2kp/r^3$ and $kp/r^3$ everywhere.
+
+**Polar molecules** (water, HCl) have their charge centres apart: a permanent dipole moment. In **non-polar molecules** ($\ce{CO2}$, $\ce{CH4}$) the centres coincide and $p=0$, until an external field pulls them apart and **induces** one.
+
 ```ng-graph
 id: dipole-vs-point-charge
 title: Dipole field falls faster than a point charge's
@@ -288,9 +366,27 @@ check: Subtract: $E=\dfrac{4kqar}{(r^2-a^2)^2}=\dfrac{2kpr}{(r^2-a^2)^2}$ | 1
 check: For $r\gg a$: $E=\dfrac{2kp}{r^3}$, direction along $\vec p$ | 0.5
 ```
 
+```ng-numerical
+id: dipole-axial-numbers
+title: Field on the axis of a short dipole
+question: Charges $\pm{{q}}\ \mu$C sit {{d}} mm apart. Find the electric field on the dipole's axis, {{r}} cm from its centre.
+var: q | 1 | 10 | 1
+var: d | 1 | 5 | 1
+var: r | 10 | 30 | 5
+let: p = q*1e-6*d*1e-3
+answer: 2*9e9*p/(r/100)^3
+unit: N/C
+tol: 2
+step: $p=q\times2a={{q}}\times10^{-6}\times{{d}}\times10^{-3}={{p}}$ C m
+step: $r={{r}}$ cm is far more than $a$, so $E=\dfrac{2kp}{r^3}=\dfrac{2\times9\times10^9\times{{p}}}{({{r/100}})^3}$
+step: $E=$ **{{2*9e9*p/(r/100)^3}} N/C**, along $\vec p$ (from $-q$ towards $+q$)
+```
+
 **In one breath:** A dipole is $\pm q$ separated by $2a$, with $p=2qa$ from $-$ to $+$. Its field falls as $1/r^3$: $2kp/r^3$ along $\vec p$ on the axis and $kp/r^3$ opposite $\vec p$ on the equatorial line.
 
 ## A dipole in a uniform field
+
+*NCERT 1.11 · Figures 1.19–1.20 · Exercise Q1.10*
 
 Put a dipole in a uniform field $\vec E$ with $\vec p$ at angle $\theta$ to $\vec E$. The $+q$ end feels a force $q\vec E$ along the field and the $-q$ end feels $-q\vec E$. The two forces are equal and opposite, so the **net force is zero**. But they act along different lines, so they form a couple that turns the dipole.
 
@@ -306,7 +402,7 @@ part: 190, 80 | Angle θ | Between p and E; torque = pE sin θ.
 part: 295, 25 | Uniform field E | Forces cancel, so there is no net force, only a couple.
 ```
 
-The torque is one force times the perpendicular distance between the two lines of action: $\tau=qE\times2a\sin\theta=pE\sin\theta$.
+The [[torque]] is one force times the perpendicular distance between the two lines of action: $\tau=qE\times2a\sin\theta=pE\sin\theta$.
 
 :::formula Torque on a dipole
 $\vec\tau=\vec p\times\vec E$, magnitude $\tau=pE\sin\theta$
@@ -337,9 +433,17 @@ slider: E0 | $E$ (×10⁴ N/C) | 1 | 10 | 1 | 5
 note: Zero at 0° (stable) and 180° (unstable); largest, $pE$, at 90°.
 ```
 
+```ng-explain
+id: why-no-net-force
+prompt: In three lines, explain why a dipole in a uniform field turns but does not move off as a whole.
+lines: 3
+```
+
 **In one breath:** In a uniform field a dipole feels no net force but a torque $\vec p\times\vec E$ that aligns it with the field; in a non-uniform field it also feels a net force.
 
 ## Continuous charge and electric flux
+
+*NCERT 1.9 and 1.12 · Figures 1.15, 1.16, 1.21 · Exercise Q1.14*
 
 Real charged objects are not points; charge is spread along wires, over sheets or through volumes. We describe it with charge densities:
 
@@ -347,7 +451,7 @@ Real charged objects are not points; charge is spread along wires, over sheets o
 Linear $\lambda=\dfrac{dq}{dl}$ (C m⁻¹) · surface $\sigma=\dfrac{dq}{dA}$ (C m⁻²) · volume $\rho=\dfrac{dq}{dV}$ (C m⁻³)
 :::
 
-To handle such shapes quickly we need one more idea, **electric flux**. Think of field lines as something flowing through a surface: the flux counts how many lines pass through it. For a small flat area $\Delta S$ with its outward normal at angle $\theta$ to $\vec E$, only the component of $\vec E$ along the normal counts.
+To handle such shapes quickly we need one more idea, **[[electric flux|electric-flux]]**. Think of field lines as something flowing through a surface: the flux counts how many lines pass through it. For a small flat area $\Delta S$ with its outward normal at angle $\theta$ to $\vec E$, only the component of $\vec E$ along the normal counts.
 
 :::formula Electric flux
 $\Delta\phi=\vec E\cdot\Delta\vec S=E\,\Delta S\cos\theta$; over a surface $\phi=\oint\vec E\cdot d\vec S$
@@ -382,6 +486,8 @@ step: $\phi=$ **{{E*(s/100)^2*cos(th*pi/180)}} N m² C⁻¹**
 
 ## Gauss's law
 
+*NCERT 1.13 · Figures 1.22–1.25 · Examples 1.10–1.11 · Exercise Q1.15–Q1.19*
+
 Here is the big result. Take any **closed** surface. The total flux out of it depends only on the charge enclosed inside it, and nothing else.
 
 <aside class="side-note"><b>Side note:</b> Carl Friedrich Gauss worked this theorem out in 1835, but it was published only after his death. Maxwell later made it the first of his four equations of electromagnetism.</aside>
@@ -392,11 +498,13 @@ $\displaystyle\oint\vec E\cdot d\vec S=\dfrac{q_\text{enclosed}}{\varepsilon_0}$
 
 Why is it true? For a single charge at the centre of a sphere of radius $r$, $E=kq/r^2$ is the same everywhere on the sphere and points straight out, so the flux is $E\times4\pi r^2=q/\varepsilon_0$, independent of $r$. The $1/r^2$ of the field exactly cancels the $r^2$ of the area. Change the shape of the surface and the same field lines still cross it, so the flux is unchanged. A charge outside sends in as many lines as it sends out, so it adds nothing.
 
-Keep three consequences straight:
+Keep these consequences straight:
 
 - The flux depends only on charge **inside**. But the field at any point of the surface depends on **all** charges, inside and outside.
 - A closed surface around a dipole, or around equal and opposite charges, has zero total flux.
-- Shape and size of the closed surface do not matter.
+- Shape and size of the closed surface do not matter. A closed surface in a uniform field has zero net flux: every line that enters also leaves.
+- The Gaussian surface must not pass through a point charge, where the field is not defined. It may pass through a spread-out charge.
+- The law works because the field follows an [[inverse-square law|inverse-square-law]]; it would fail for any other power of $r$.
 
 :::tip Charge at the corner of a cube
 A charge $q$ at the **centre** of a cube gives $q/\varepsilon_0$ through the cube and $q/6\varepsilon_0$ through each face. A charge at a **corner** is shared by 8 cubes that meet there, so the flux through one cube is $q/8\varepsilon_0$, and $q/24\varepsilon_0$ through each of the three far faces (the three faces that touch the corner get none).
@@ -411,9 +519,20 @@ meaning: But the **field** on the surface still depends on every charge, inside 
 prompt: Does a charge outside a closed surface change the total flux through it?
 ```
 
+```ng-fill
+id: gauss-error-clinic
+title: Error clinic: three wrong answers
+cols: What a student wrote | What is wrong
+row: "Net flux out of the box is zero, so there is no charge inside." | [[Only the net charge is zero: equal + and − charges can both be inside.]]
+row: "A charge just outside the sphere changes the flux through it." | [[It changes the field on the sphere, but every line it sends in also comes out: net flux unchanged.]]
+row: "A charge $q$ at a corner of a cube sends $q/\varepsilon_0$ through the cube." | [[Eight cubes share that corner, so this cube gets only $q/8\varepsilon_0$.]]
+```
+
 **In one breath:** Total flux out of any closed surface is $q_\text{enclosed}/\varepsilon_0$, whatever its shape; charges outside contribute zero net flux, though they still affect the field.
 
 ## Using Gauss's law: wire, sheet and shell
+
+*NCERT 1.14 · Figures 1.26–1.29 · Example 1.12 · Exercise Q1.20–Q1.23*
 
 Gauss's law always holds, but it gives the field easily only when symmetry tells you the direction of $\vec E$ and that its size is the same over parts of a cleverly chosen surface. The board asks three cases.
 
@@ -433,11 +552,13 @@ part: 355, 85 | Inside the shell | No charge enclosed, so E = 0.
 part: 355, 35 | Gaussian sphere | Encloses q, so E = kq/r² outside the shell.
 ```
 
-**Infinitely long straight wire** (charge $\lambda$ per metre). By symmetry the field points radially outward and has the same size at the same distance $r$. Choose a coaxial cylinder of radius $r$ and length $l$. On the flat ends $\vec E$ lies along the surface, so their flux is zero. On the curved surface $\vec E$ is along the normal everywhere, so the flux is $E\times2\pi rl$. The charge enclosed is $\lambda l$. So $E\,2\pi rl=\lambda l/\varepsilon_0$.
+**Infinitely long straight wire** (charge $\lambda$ per metre). By [[symmetry]] the field points radially outward and has the same size at the same distance $r$. Choose a coaxial cylinder of radius $r$ and length $l$. On the flat ends $\vec E$ lies along the surface, so their flux is zero. On the curved surface $\vec E$ is along the normal everywhere, so the flux is $E\times2\pi rl$. The charge enclosed is $\lambda l$. So $E\,2\pi rl=\lambda l/\varepsilon_0$.
 
 **Infinite plane sheet** (charge $\sigma$ per m²). The field is perpendicular to the sheet on both sides. Choose a pillbox (cylinder) of end area $A$ that pierces the sheet. Only the two ends carry flux, $2EA$, and the enclosed charge is $\sigma A$. So $2EA=\sigma A/\varepsilon_0$. The answer does not depend on distance: the field of an infinite sheet is uniform.
 
 **Thin spherical shell** (charge $q$, radius $R$). The field is radial. A concentric sphere of radius $r>R$ encloses $q$, so $E\times4\pi r^2=q/\varepsilon_0$: outside, the shell acts as if all its charge were at the centre. A sphere with $r<R$ encloses no charge, so $E=0$ everywhere inside.
+
+Against $r$, the shell's field is zero up to $R$, jumps to $kq/R^2$ at the surface, then falls as $1/r^2$. A charged **conducting** sphere behaves the same, since a conductor's charge sits on its surface ($q=\sigma\cdot4\pi R^2$ if $\sigma$ is given).
 
 :::formula Fields from Gauss's law
 Long straight wire: $E=\dfrac{\lambda}{2\pi\varepsilon_0r}$ (radial)

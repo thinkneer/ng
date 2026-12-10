@@ -260,6 +260,7 @@ export function reflow(pages, recipe = null) {
       for (const s of pg.segs) if (s.t.length > 25) { const k = Math.round(s.size * 2) / 2; h.set(k, (h.get(k) || 0) + s.t.length); }
       const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
       if (top && top[1] > 300) pg.body = top[0]; else if (kept) pg.body = kept;
+      if (recipe.maths && kept && (h.get(kept) || 0) > 300) pg.body = kept; // maths books: worked examples set smaller do not shrink the page's body
     }
   }
 
@@ -272,6 +273,7 @@ export function reflow(pages, recipe = null) {
     if (play && WHO.test(t) && isWho(t)) return 'who';
     if (FIG.test(t)) return 'fig';
     if (LABEL.test(t)) return 'label';
+    if (recipe?.maths && !/[a-z]{2,}/i.test(t)) return r < 0.86 ? 'small' : 'eq'; // maths books: a line without a word is part of an equation
     if (r >= 1.45 && t.length < 140) return 'h1';
     if (verse) return r < 0.86 ? 'small' : 'v';
     const num = t.match(/^(\d{1,2}(?:\.\d{1,2}){1,3})\s+\S/);
@@ -326,6 +328,7 @@ export function reflow(pages, recipe = null) {
     }
   }
   push();
+  if (recipe?.maths) mathsPass(blocks);
   // 7 · the recipe's sections: a marker before the line (or the words inside a paragraph) where each starts,
   //     naming the notes section it goes with
   if (recipe?.sections?.length) {
@@ -349,6 +352,34 @@ export function reflow(pages, recipe = null) {
   const first = blocks.findIndex((b) => b.k === 'h1');
   const label = blocks.find((b) => b.k === 'label');
   return { blocks, stanzas: !!recipe?.stanzas, pages: N, title: first >= 0 ? blocks[first].t : (blocks.find((b) => b.k === 'h2')?.t || ''), label: label?.t || '', chapterNo: chapterNumber(label?.t || blocks.slice(0, 6).map((b) => b.t).join(' ')) };
+}
+/** Maths books (recipe "maths": true): a printed equation comes out of the PDF as scattered pieces ("4π", "q1 q2",
+ *  "F12 =", "(1.3)"). A run of such pieces becomes one line, "Equation (1.3)", that opens the printed page; a lone
+ *  clean equation line ("r21 = r2 – r1") stays as it is. The symbol-font bullet "∑" becomes "•". */
+function mathsPass(blocks) {
+  const NUM = /\(([1-9]\d?\.\d{1,2}(?:\s*\([a-z]\))?)\)/;
+  const piece = (b) => (b.k === 'eq' || b.k === 'small' || b.k === 'p') && b.t.length < 48
+    && ((b.t.match(/[a-zA-Z]{3,}/g) || []).length <= (b.k === 'eq' ? 3 : 1)) && !/^\*/.test(b.t);
+  const out = [];
+  for (let i = 0; i < blocks.length;) {
+    if (!piece(blocks[i])) {
+      const b = blocks[i++];
+      if (b.k === 'p') {
+        b.t = b.t.replace(/^∑\s+/, '• ');
+        // a paragraph that starts with the tail of an equation: "(1.1) r How did…" → "Equation (1.1)" + "How did…"
+        const m = b.t.match(/^\((\d{1,2}\.\d{1,3})\)((?:\s+\S{1,4})*?)\s+(?=[A-Z][a-z])/);
+        if (m) { out.push({ k: 'eq', t: `Equation (${m[1]})`, p: b.p }); b.t = b.t.slice(m[0].length); }
+      }
+      out.push(b); continue;
+    }
+    let j = i; while (j < blocks.length && piece(blocks[j])) j++;
+    const run = blocks.slice(i, j), all = run.map((b) => b.t).join(' ');
+    if (run.length === 1 && run[0].k !== 'small' && (run[0].k === 'p' || /=/.test(run[0].t) || run[0].t.length > 5)) out.push(run[0]);
+    else if (run.some((b) => b.k === 'eq' || b.k === 'small')) { const n = all.match(NUM); out.push({ k: 'eq', t: n ? `Equation (${n[1]})` : 'Equation', p: run[0].p }); }
+    else out.push(...run);
+    i = j;
+  }
+  blocks.splice(0, blocks.length, ...out);
 }
 /** Index in t where the (normalised) anchor a starts, or -1. */
 function splitAt(t, a) {
