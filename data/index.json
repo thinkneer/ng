@@ -40,11 +40,101 @@
                       "number": 1,
                       "title": "Exploration: Entering the World of Secondary Science",
                       "unit": "nos",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Nature of science (no marks set aside yet; the ideas are asked inside other chapters and as 1–3-mark reasoning questions): model and assumption, law vs theory vs principle, testable prediction, SI units, estimation (estimate)",
+                      "summary": "How we know · models and assumptions · terms, symbols, SI units · maths as a language · laws, theories, principles · predictions · evidence and fair tests · checking claims · estimation · science without walls · reaction-time lab",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "figure": 2,
+                        "fill": 6,
+                        "numerical": 4,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "graph": 1,
+                        "steps": 1,
+                        "draw": 1
+                      },
+                      "words": 3944,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iesc101",
+                        "pages": [
+                          1,
+                          7
+                        ],
+                        "start_at": "In the middle stage, science",
+                        "drop": [
+                          "Exploration|Grade 9",
+                          "Exploration: Entering the World",
+                          "y"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "In the middle stage, science",
+                            "notes": "How we know, not only what we know"
+                          },
+                          {
+                            "at": "The natural world is complex,",
+                            "notes": "Models: keep what matters, ignore the rest"
+                          },
+                          {
+                            "at": "As you explore science more",
+                            "notes": "The language of science: terms, symbols and units"
+                          },
+                          {
+                            "at": "To make this even more precise,",
+                            "notes": "Mathematics: a language for thinking"
+                          },
+                          {
+                            "at": "As observations are repeated, measurements",
+                            "notes": "Laws, theories and principles"
+                          },
+                          {
+                            "at": "One of the most remarkable strengths",
+                            "notes": "Predictions and how to test them"
+                          },
+                          {
+                            "at": "Even the most successful scientific",
+                            "notes": "When ideas fail: evidence decides"
+                          },
+                          {
+                            "at": "As you continue your journey",
+                            "notes": "Estimation: is the answer sensible?"
+                          },
+                          {
+                            "at": "After Grade 10, if you",
+                            "notes": "Science without walls"
+                          },
+                          {
+                            "at": "Finally, as we have mentioned",
+                            "notes": "Science as a human journey"
+                          }
+                        ]
+                      },
+                      "cards": 12,
+                      "mnemonics": 3
                     }
                   ]
                 },
@@ -680,10 +770,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 7,
-                "mustknow": 7,
-                "formulas": 7,
-                "questions": 7,
+                "notes": 8,
+                "mustknow": 8,
+                "formulas": 8,
+                "questions": 8,
                 "chapters": 13
               },
               "exam_mode": "built"

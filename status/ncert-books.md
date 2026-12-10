@@ -40,6 +40,7 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 9 Science · ch-10 Sound Waves (`maths`; anchors from the Drive text only, reflow() not yet run: PDF over the 10 MB download limit) | iesc110 | 1–24 (estimate) | 2026-12-10 |
 | Class 9 Science · ch-12 Patterns in Life (`maths`, skip Table 12.3, drop table ticks "X"; tested with the real `reflow()` on the NCERT PDF: all 17 sections matched) | iesc112 | 1–24 (printed pp. 228–251) | 2026-12-10 |
 | Class 9 Science · ch-13 Earth as a System (`maths`, skip Activity 13.2 and Table 13.2, drop running heads incl. the letter-spaced one and the "y" bullet glyph; tested with the real `reflow()` on the NCERT PDF: all 15 sections matched; one-letter figure-label pieces still show as *Equation*) | iesc113 | 1–17 (printed pp. 252–268) | 2026-12-10 |
+| Class 9 Science · ch-01 Exploration (`maths`, drop running heads and the "y" bullet glyph; tested with the real `reflow()` on the NCERT PDF: 9 of 10 sections matched; the margin panels on pp. 2 and 4 are read into the main text line by line, so *Mathematics* is not found; no layout map yet for the same reason) | iesc101 | 1–7 (printed pp. 1–7) | 2026-12-10 |
 
 Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with the real `reflow()` and in the app at 390 px):
 - A text with several *Check Your Understanding* boxes lists one skip per box, in order (Vitamin-M: to `II`, then to `III`).

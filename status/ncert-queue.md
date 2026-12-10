@@ -18,7 +18,6 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Next lane:** Class 9
 
 ## Claimed
-- class 9 science ch-01 · 2026-12-10 23:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -38,7 +37,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] science ch-10
 - [x] science ch-12
 - [x] science ch-13
-- [ ] science ch-01
+- [x] science ch-01
 - [ ] science ch-02
 - [ ] science ch-03
 - [ ] science ch-04
@@ -122,6 +121,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 ## Ideas for the Site chat
 _(ideas a run had that need new app code; the Site chat picks them up)_
 - 2026-12-10 · Sheets: allow a third heading kind, `## Diagram sheet:` (draw-from-memory list + "marks examiners look for"), for biology and earth-science chapters whose 5-markers are diagrams (carbon and nitrogen cycles, ch-13), not derivations. build-index now rejects it.
+- 2026-12-10 · Reader (`app/bookflow.js`): (1) `readPages` joins a margin-panel line and the main-column line beside it into one segment when they share a baseline (Exploration Science pp. with *Meet a Scientist* / *Pause and Ponder* panels, iesc101 pp. 2 and 4), so neither the recipe nor a layout map can separate them; split a line at a gap wider than about 3 × the font size. (2) Section matching moves past the whole block after a match (`from = i + 2`), so a second anchor inside the same paragraph is never found (iesc101 *Mathematics*); search the rest of the marked block once more before moving on. Check every earlier recipe before and after.
 
 ## Run log
 _(one line per run: UTC time · lane · item · what was added · what the next run takes)_
@@ -129,3 +129,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-10 14:55 UTC · B · Class 9 science ch-10 Sound Waves · new chapter: 13 sections, living wave graph + piston steps innovation, 26 questions, 12 cards, 20 new dictionary terms (+2 senses), recipe iesc110 (PDF > 10 MB Drive limit: anchors from the text extract, reflow() not run) · next: lane A, Class 12 physics ch-02
 - 2026-12-10 17:56 UTC · Class 9 · science ch-12 Patterns in Life · new chapter: 18 sections, five-kingdom key figure + yeast walk-through, water-to-land living diagram, Class 9 Science big-ideas timeline started (18 events), 26 questions, 13 cards, 29 new dictionary terms, recipe iesc112 (PDF > 10 MB: anchors from the text extract, reflow() not run) · next: Class 9 science ch-13
 - 2026-12-10 20:59 UTC · Class 9 · science ch-13 Earth as a System · new chapter: 16 sections, living sunlight-by-latitude graph, first Class 9 Sheets page (Thar solar estimate), 6 timeline events, 26 questions, 13 cards, 26 new dictionary terms (+1 sense), recipe iesc113 tested with the real reflow() (15/15 sections) · next: Class 9 science ch-01
+- 2026-12-10 23:56 UTC · Class 9 · science ch-01 Exploration (nature of science) · new chapter: 11 sections, reaction-time lab with living ruler-fall graph, Sheets page (heartbeats in a lifetime, rice for a month), 3 timeline events, 3 discovery cards, 26 questions, 12 cards, 21 new dictionary terms (+2 senses), recipe iesc101 tested with the real reflow() (9/10 sections; margin panels merge into the text) · next: Class 9 science ch-02

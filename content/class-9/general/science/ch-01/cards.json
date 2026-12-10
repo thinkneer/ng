@@ -1,0 +1,120 @@
+[
+ {
+  "id": "science-loop",
+  "kind": "process",
+  "title": "The loop of science",
+  "svg": "ref: notes#science-loop",
+  "back": "Observe → question → model → predict → test; if the test fails, revise and go round again.",
+  "stars": 3
+ },
+ {
+  "id": "cricket-model",
+  "kind": "figure",
+  "title": "A model keeps what matters",
+  "svg": "ref: notes#cricket-model",
+  "back": "Ball = a dot with mass, speed and direction. Ignored on purpose: colour, bat brand, grass.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "law-what-theory-why",
+  "kind": "mnemonic",
+  "title": "Law says What, Theory says Why",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Two boxes: law with the word what, theory with the word why\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"20\" width=\"120\" height=\"60\" rx=\"8\" class=\"u\"/><rect x=\"166\" y=\"20\" width=\"120\" height=\"60\" rx=\"8\" stroke=\"#E0B400\"/><g font-size=\"16\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"74\" y=\"46\">LAW</text><text x=\"74\" y=\"68\">what</text><text x=\"226\" y=\"46\">THEORY</text><text x=\"226\" y=\"68\">why</text></g></svg>",
+  "back": "Law: describes what happens (Newton's laws). Theory: explains why (atomic theory). Principle: an idea you apply.",
+  "stars": 3
+ },
+ {
+  "id": "theory-not-guess",
+  "kind": "compare",
+  "title": "Theory in daily talk vs in science",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Left: a question mark for a guess. Right: a tick for a tested explanation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M60,30 q0,-14 16,-14 q16,0 16,14 q0,10 -16,16 v10\"/><circle cx=\"76\" cy=\"70\" r=\"2.5\" fill=\"currentColor\"/><path d=\"M200,50 l16,16 l34,-40\" stroke=\"#E0B400\" stroke-width=\"3\"/><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"76\" y=\"94\">daily: a guess</text><text x=\"222\" y=\"94\">science: tested</text></g></svg>",
+  "back": "A scientific theory is an explanation that has passed careful tests. It can still be improved when new evidence arrives.",
+  "stars": 3
+ },
+ {
+  "id": "si-units-card",
+  "kind": "formula",
+  "title": "Quantities, symbols, SI units",
+  "tex": "\\begin{gathered}m\\to\\text{kg}\\quad v\\to\\text{m/s}\\\\F\\to\\text{N}\\quad I\\to\\text{A}\\end{gathered}",
+  "legend": [
+   "m = mass",
+   "v = velocity",
+   "F = force",
+   "I = electric current"
+  ],
+  "back": "Every number needs a unit. Change to SI first: mixed units once lost a Mars spacecraft.",
+  "stars": 2
+ },
+ {
+  "id": "speed-of-light-c",
+  "kind": "formula",
+  "title": "Why the speed of light is c",
+  "tex": "c = 299\\,792\\,458\\ \\text{m/s}",
+  "legend": [
+   "c = celeritas, Latin for swiftness"
+  ],
+  "back": "A physical constant, now exact by definition. Symbols often come from history, not English.",
+  "stars": 1
+ },
+ {
+  "id": "testable-prediction",
+  "kind": "compare",
+  "title": "Guess or testable prediction?",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"A dark cloud on the left labelled clouds look dark; a gauge on the right labelled humidity 90 per cent\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M30,60 q-14,0 -12,-12 q2,-12 16,-8 q6,-14 22,-6 q16,-2 16,12 q8,4 2,14 Z\" class=\"uf\" fill-opacity=\"0.4\"/><path d=\"M190,64 a34,34 0 0 1 68,0\"/><path d=\"M224,64 L250,40\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"50\" y=\"92\">clouds look dark</text><text x=\"224\" y=\"92\">humidity 90 %</text></g></svg>",
+  "back": "A prediction asks for measurements and past patterns (humidity, wind, pressure), so a result can prove it wrong.",
+  "stars": 2
+ },
+ {
+  "id": "fair-test-lind",
+  "kind": "event",
+  "title": "Lind's fair test, 1747",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Six pairs of figures; one pair, given citrus, is highlighted\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g><circle cx=\"30\" cy=\"40\" r=\"7\"/><circle cx=\"50\" cy=\"40\" r=\"7\"/><circle cx=\"80\" cy=\"40\" r=\"7\"/><circle cx=\"100\" cy=\"40\" r=\"7\"/><circle cx=\"130\" cy=\"40\" r=\"7\"/><circle cx=\"150\" cy=\"40\" r=\"7\"/><circle cx=\"180\" cy=\"40\" r=\"7\"/><circle cx=\"200\" cy=\"40\" r=\"7\"/><circle cx=\"230\" cy=\"40\" r=\"7\"/><circle cx=\"250\" cy=\"40\" r=\"7\"/></g><g stroke=\"#E0B400\" stroke-width=\"2.5\"><circle cx=\"270\" cy=\"40\" r=\"7\"/><circle cx=\"290\" cy=\"40\" r=\"7\"/></g><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"80\">six treatments, all else the same</text></g></svg>",
+  "back": "Twelve scurvy patients, six treatments, everything else equal: the citrus pair recovered. Change one thing; let evidence decide.",
+  "stars": 2
+ },
+ {
+  "id": "sqe-estimate",
+  "kind": "mnemonic",
+  "title": "S-Q-E: See, Quantify, Estimate",
+  "svg": "<svg viewBox=\"0 0 300 90\" role=\"img\" aria-label=\"Three boxes S, Q, E joined by arrows\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"20\" width=\"70\" height=\"44\" rx=\"8\"/><rect x=\"115\" y=\"20\" width=\"70\" height=\"44\" rx=\"8\"/><rect x=\"216\" y=\"20\" width=\"70\" height=\"44\" rx=\"8\" stroke=\"#E0B400\"/><path d=\"M84,42 H115 M185,42 H216\"/><g font-size=\"22\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"49\" y=\"50\">S</text><text x=\"150\" y=\"50\">Q</text><text x=\"251\" y=\"50\">E</text></g></svg>",
+  "back": "See the situation, put round numbers with units on the quantities, estimate, then ask: too big or too small?",
+  "stars": 2
+ },
+ {
+  "id": "blood-per-day",
+  "kind": "formula",
+  "title": "Blood pumped in a day",
+  "tex": "\\begin{gathered}70\\times70\\ \\text{mL}\\approx5\\ \\text{L/min}\\\\5\\times1440\\approx7\\,000\\ \\text{L}\\end{gathered}",
+  "legend": [
+   "70 = beats per min",
+   "70 mL = per beat",
+   "1440 = min per day"
+  ],
+  "back": "About 5 L of blood goes round the body once a minute, over a thousand times a day.",
+  "stars": 2
+ },
+ {
+  "id": "ruler-reaction",
+  "kind": "formula",
+  "title": "Reaction time from a falling ruler",
+  "tex": "t=\\sqrt{\\dfrac{2d}{g}}",
+  "legend": [
+   "d = fall, in m",
+   "g = 9.8 m/s²",
+   "t = reaction time, s"
+  ],
+  "back": "20 cm fall ≈ 0.20 s. Repeat five times and take the mean.",
+  "stars": 2
+ },
+ {
+  "id": "mask-branches",
+  "kind": "process",
+  "title": "One mask, four branches",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A mask in the centre with four labels: physics, chemistry, biology, maths\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M110,40 q40,-14 80,0 v30 q-40,18 -80,0 Z\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M110,46 l-20,-6 M190,46 l20,-6\"/><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\"><text x=\"6\" y=\"20\">physics: charge</text><text x=\"196\" y=\"20\">chemistry: fibre</text><text x=\"6\" y=\"104\">biology: virus</text><text x=\"200\" y=\"104\">maths: airflow</text></g></svg>",
+  "back": "Real problems need several branches together; the branches are our labels, not nature's walls.",
+  "stars": 1
+ }
+]
