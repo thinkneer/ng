@@ -45,3 +45,6 @@ Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with
   so a few Twin Melodies speeches (p2, p6) show as headings; a picture that narrows the text (iebe104 p3) breaks paragraphs.
 
 Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if Niyaz wants them; then Class 12 subjects.
+
+## Reader changes
+_The NCERT task (`status/ncert-queue.md`, step 6) may improve `reflow()` in `app/books.js` when a book's layout cannot be expressed in a recipe. One line per change: date · book family · what changed · how earlier recipes were checked._
