@@ -17,11 +17,11 @@ Comb your hair on a dry day and the comb picks up bits of paper. Pull off a wool
 
 Rub a glass rod with silk and it attracts small things. Rub a second glass rod and hang it near the first: they repel. A plastic rod rubbed with fur attracts the glass rod. Experiments like these show there are exactly **two kinds of charge**, which Benjamin Franklin named **positive** (glass rubbed with silk) and **negative** (plastic rubbed with fur). Like charges repel; unlike charges attract.
 
-What actually moves during rubbing is [[electrons|electron]]. Atoms are neutral, with equal numbers of protons and electrons. When glass is rubbed with silk, some electrons pass from the glass to the silk. The glass is left short of electrons, so it is positive; the silk has extra electrons, so it is equally negative. [[Protons|proton]] never move in rubbing: they are locked in nuclei.
+What actually moves during rubbing is electrons. Atoms are neutral, with equal numbers of protons and electrons. When glass is rubbed with silk, some electrons pass from the glass to the silk. The glass is left short of electrons, so it is positive; the silk has extra electrons, so it is equally negative. Protons never move in rubbing: they are locked in nuclei.
 
-Materials differ in how freely they let charge move. In **[[conductors|conductor]]** (metals, the human body, the earth, salty water) some electrons are free to move through the whole material, so charge placed on them spreads over the surface. In **[[insulators|insulator]]** (glass, plastic, dry wood) charge stays where it is put. Connecting a charged conductor to the earth so that it loses its charge is called **[[earthing]]** or grounding.
+Materials differ in how freely they let charge move. In **conductors** (metals, the human body, the earth, salty water) some electrons are free to move through the whole material, so charge placed on them spreads over the surface. In **insulators** (glass, plastic, dry wood) charge stays where it is put. Connecting a charged conductor to the earth so that it loses its charge is called **earthing** or grounding.
 
-A metal rod rubbed while held in the hand shows no charge: the charge runs through your body to the earth. Give it a plastic handle and it stays charged. (**[[Semiconductors|semiconductor]]**, in between, come in Chapter 14.)
+A metal rod rubbed while held in the hand shows no charge: the charge runs through your body to the earth ([[earthing]]). Give it a plastic handle and it stays charged. (**[[Semiconductors|semiconductor]]**, between [[conductors|conductor]] and [[insulators|insulator]], come in Chapter 14.)
 
 The **gold-leaf [[electroscope]]** detects charge. Touch a charged body to its knob: charge spreads down the rod to two leaves, which get the same sign and spread apart, wider for more charge.
 
@@ -44,7 +44,7 @@ Charge has three basic properties:
 
 - **Additivity.** Charge is a [[scalar]], so the total charge of a body is the algebraic sum: $+2q$, $-5q$ and $+q$ together make $-2q$.
 - **Conservation.** Charge is neither created nor destroyed in an isolated system; it only moves from one body to another. Even when particles are created (an electron–positron pair from a gamma photon), the total charge stays the same.
-- **[[Quantisation|quantisation]].** Every free charge is a whole-number multiple of the electron's charge $e$.
+- **[[Quantisation|quantisation]].** Every free charge is a whole-number multiple of the [[electron's|electron]] charge $e$.
 
 :::formula Quantisation of charge
 $q=\pm ne$, where $n=1,2,3,\dots$ and $e=1.6\times10^{-19}$ C
@@ -182,7 +182,7 @@ The field of several charges is again found by superposition: $\vec E=\vec E_1+\
 
 The field is more than a bookkeeping trick. When a charge moves, its effect reaches a distant charge only later, at the speed of light; the field carries it (and energy) across the gap.
 
-In a uniform field a charge $q$ of mass $m$ has a steady acceleration $a=qE/m$, like a ball under gravity. An electron and a proton feel equal forces, but the electron, 1836 times lighter, accelerates 1836 times more. So the more a track bends in a field, the larger the particle's $q/m$.
+In a uniform field a charge $q$ of mass $m$ has a steady acceleration $a=qE/m$, like a ball under gravity. An electron and a [[proton]] feel equal forces, but the electron, 1836 times lighter, accelerates 1836 times more. So the more a track bends in a field, the larger the particle's $q/m$.
 
 A neat way to see a field is to draw **electric field lines**: curves whose tangent at every point gives the direction of $\vec E$, drawn closer together where the field is stronger.
 
