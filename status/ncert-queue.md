@@ -16,7 +16,6 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Next lane:** B
 
 ## Claimed
-- class 12 physics ch-01 · 2026-12-10 11:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
@@ -29,7 +28,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 
 ## Lane A · Class 12 Science: detailed NCERT pass + recipe (boards from 16 Feb)
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
-- [ ] physics ch-01
+- [x] physics ch-01
 - [ ] physics ch-02
 - [ ] physics ch-03
 - [ ] physics ch-04
@@ -115,3 +114,4 @@ _(ideas a run had that need new app code; the Site chat picks them up)_
 
 ## Run log
 _(one line per run: UTC time · lane · item · what was added · what the next run takes)_
+- 2026-12-10 11:57 UTC · A · Class 12 physics ch-01 · NCERT map lines, electroscope figure, 5 quick checks, error-clinic innovation, questions 13→25, 15 new dictionary words (20 links), recipe with the new `maths` reader mode · next: lane B, Class 9 science ch-10

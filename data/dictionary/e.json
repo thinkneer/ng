@@ -46,6 +46,30 @@
    ]
   },
   {
+   "id": "earthing",
+   "word": "earthing",
+   "kind": "term",
+   "pos": "noun",
+   "say": "URTH-ing",
+   "short": "connecting a body to the earth so its charge flows away",
+   "senses": [
+    {
+     "meaning": "Joining a charged conductor to the ground by a conductor, so that its extra charge flows into the huge earth and it becomes neutral.",
+     "example": "Earthing the metal body of a washing machine keeps it safe to touch.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "grounding"
+   ],
+   "related": [
+    "conductor"
+   ]
+  },
+  {
    "id": "easel",
    "word": "easel",
    "kind": "word",
@@ -159,6 +183,28 @@
    ]
   },
   {
+   "id": "electric-dipole",
+   "word": "electric dipole",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trik DY-pohl",
+   "short": "two equal and opposite charges a small distance apart",
+   "senses": [
+    {
+     "meaning": "A pair of charges +q and −q separated by a small distance 2a; its strength is the dipole moment p = q × 2a, from −q to +q.",
+     "example": "A water molecule behaves like a tiny electric dipole.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "torque",
+    "electric-field"
+   ]
+  },
+  {
    "id": "electric-field",
    "word": "electric field",
    "kind": "term",
@@ -173,11 +219,40 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The force per unit positive charge at a point; a charge q there feels F = qE. Unit N C⁻¹.",
+     "example": "Between two oppositely charged plates the electric field is uniform.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
     "magnetic-field",
     "inverse-square-law"
+   ]
+  },
+  {
+   "id": "electric-flux",
+   "word": "electric flux",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trik FLUKS",
+   "short": "how much electric field passes through a surface",
+   "senses": [
+    {
+     "meaning": "The field component along the normal times the area, summed over a surface; it counts the field lines crossing it and is a scalar.",
+     "example": "Through any closed surface, the electric flux equals the charge inside divided by ε₀.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electric-field"
    ]
   },
   {
@@ -268,6 +343,28 @@
    "related": [
     "electron",
     "valency"
+   ]
+  },
+  {
+   "id": "electroscope",
+   "word": "electroscope",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-truh-skohp",
+   "short": "an instrument that shows whether a body is charged",
+   "senses": [
+    {
+     "meaning": "A device with a metal rod and two light leaves in a case; charge on the rod makes the leaves repel and spread apart.",
+     "example": "The leaves of the electroscope diverged when the charged rod touched its knob.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "conductor",
+    "induction"
    ]
   },
   {

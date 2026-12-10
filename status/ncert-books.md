@@ -36,6 +36,7 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 9 English · poem-06 A Friend Found in Music | iebe106 | 26 | 2026-12-09 |
 | Class 9 English · prose-06 Twin Melodies (play mode) | iebe106 | 2–13 | 2026-12-09 |
 | Class 9 English · prose-07 Carrier of Words | iebe107 | 2–8 | 2026-12-09 |
+| Class 12 Physics · ch-01 Electric Charges and Fields (`maths`) | leph101 | 1–37 | 2026-12-10 |
 
 Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with the real `reflow()` and in the app at 390 px):
 - A text with several *Check Your Understanding* boxes lists one skip per box, in order (Vitamin-M: to `II`, then to `III`).
@@ -48,3 +49,4 @@ Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if 
 
 ## Reader changes
 _The NCERT task (`status/ncert-queue.md`, step 6) may improve `reflow()` in `app/books.js` when a book's layout cannot be expressed in a recipe. One line per change: date · book family · what changed · how earlier recipes were checked._
+- 2026-12-10 · Class 12 Physics (leph1xx; any maths/science book) · new recipe flag `"maths": true`: pieces of a printed equation ("4π", "q1 q2", "(1.3)") collapse into one *Equation (1.3)* line that opens the printed page; a page full of worked examples set smaller keeps the chapter's body size (body lines were becoming headings); a line with no word (∑, "E r( ) =") is never a heading; the symbol-font bullet ∑ becomes •. Every change is behind the flag, so earlier recipes (Kaveri) cannot change. Recipes for these books also `drop` the running heads ("Physics", "Electric Charges", "and Fields"), which sit just below the 10 % page edge. Known limits: Greek letters set in a symbol font (ε, π in some places) and exponents come out flat ("10–12"), so equations are best seen on the printed page. smoke: 111 pages, no errors.
