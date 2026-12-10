@@ -1,5 +1,5 @@
 import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openSheet, unitBar } from '../ui.js';
-import { data, routeFor, unitTag } from '../data.js';
+import { data, routeFor, unitTag, className } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 
@@ -91,7 +91,7 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key));
       mountProgress(panel, key);
     } else {
-      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${sheetsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
+      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${sheetsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span><button class="btn btn--plain btn--sm" type="button" data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(ctx.cls.id)})`)}" title="Send this chapter to a friend">${icon('share')} Share</button>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
       bookButton(ctx, panel.querySelector('[data-bookbtn]'));
       const breath = breathMarkdown(src);
       if (breath.count) {

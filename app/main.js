@@ -50,6 +50,7 @@ async function renderSidebar(active, route) {
     ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
     ${s.class ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
     <div class="sidebar__spacer"></div>
+    <a class="side-link" href="#/more" data-share="app" role="button">${icon('share')}<span>Share ng with friends</span></a>
     ${link('#/more', 'Settings & account', 'settings', 'more')}
     <div class="sidebar__foot">Free · members only · no ads</div>`;
   fillSideTimetable();
@@ -204,6 +205,8 @@ async function openSearch() {
 
 document.addEventListener('click', (e) => {
   if (e.target.closest('[data-search]')) { e.preventDefault(); openSearch(); }
+  const sh = e.target.closest('[data-share]');
+  if (sh) { e.preventDefault(); import('./share.js').then((m) => m.share({ what: sh.dataset.share, title: sh.dataset.shareTitle || '' })); }
 });
 document.addEventListener('keydown', (e) => {
   const typing = /^(input|textarea|select)$/i.test(e.target.tagName) || e.target.isContentEditable;
