@@ -46,5 +46,6 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 
 ## What's next (in this order)
 1. Setup + ch-07 Work, Energy, and Simple Machines (exam chapters first)
-2. ch-08, ch-09, ch-10, ch-11, ch-12, ch-13, one per run
-3. ch-01 … ch-06 in book order.
+2. ch-09 Atomic Foundations of Matter, then ch-11 Reproduction (Unit Test 2 on 11 Dec: ch-07, 09, 11)
+3. ch-08, ch-10, ch-12, ch-13, one per run
+4. ch-01 … ch-06 in book order.
