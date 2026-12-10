@@ -1,0 +1,99 @@
+[
+ {
+  "id": "veg-propagation",
+  "kind": "figure",
+  "title": "Vegetative propagation",
+  "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"A potato with sprouting eyes and a Bryophyllum leaf with plantlets on its edge\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><ellipse cx=\"70\" cy=\"70\" rx=\"48\" ry=\"32\" fill=\"#8C6400\" fill-opacity=\"0.25\"/><path d=\"M50,46 Q46,30 54,22 M86,44 Q92,28 100,26\" stroke=\"#2E8B3A\" stroke-width=\"2\"/><path d=\"M170,80 Q220,20 280,60 Q230,100 170,80 Z\" fill=\"#2E8B3A\" fill-opacity=\"0.3\"/><g stroke=\"#2E8B3A\" stroke-width=\"2\"><path d=\"M210,40 V28 M240,40 V26 M268,54 L278,44\"/></g><text x=\"40\" y=\"116\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">potato</text><text x=\"190\" y=\"116\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">Bryophyllum</text></svg>",
+  "back": "New plants from stem, root or leaf of one parent: potato eyes, ginger, sugarcane cuttings, Bryophyllum leaf. Offspring identical.",
+  "stars": 2
+ },
+ {
+  "id": "field-methods",
+  "kind": "process",
+  "title": "Cutting, grafting, layering, tissue culture",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A shoot fitted into a slit on a rooted stem and tied\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M140,105 V40\" stroke-width=\"6\" stroke=\"#8C6400\"/><path d=\"M140,40 L160,10\" stroke=\"#2E8B3A\" stroke-width=\"4\"/><rect x=\"132\" y=\"34\" width=\"16\" height=\"14\" fill=\"#E0B400\" fill-opacity=\"0.6\" stroke=\"none\"/><text x=\"170\" y=\"20\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">scion</text><text x=\"150\" y=\"90\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">stock</text></svg>",
+  "back": "Cutting: stem piece roots. Grafting: scion on a rooted stock. Layering: buried branch roots. Tissue culture: plantlets from shoot tips."
+ },
+ {
+  "id": "budding-spores",
+  "kind": "figure",
+  "title": "Budding and spores",
+  "svg": "ref: notes#budding-fig",
+  "back": "Yeast and hydra grow buds that separate. Bread mould makes millions of light spores in sacs. All by mitosis → clones.",
+  "stars": 2
+ },
+ {
+  "id": "chromosome-maths",
+  "kind": "formula",
+  "title": "Meiosis halves, fertilisation restores",
+  "tex": "\\begin{gathered}23+23=46\\\\2^{n}\\ \\text{kinds of gamete}\\end{gathered}",
+  "legend": [
+   "n = pairs of chromosomes",
+   "46 = human body cell"
+  ],
+  "back": "Meiosis makes haploid gametes (23) so the zygote has 46, not 92. Random shuffling gives variation.",
+  "stars": 3
+ },
+ {
+  "id": "flower-ls",
+  "kind": "figure",
+  "title": "Parts of a flower",
+  "svg": "ref: notes#flower-ls",
+  "back": "Stamen (male) = anther + filament. Pistil (female) = stigma + style + ovary with ovules. Sepals protect, petals attract.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "self-cross",
+  "kind": "compare",
+  "title": "Self- vs cross-pollination",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Left: pollen moves within one flower. Right: pollen moves between flowers on two plants\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"60\" cy=\"50\" r=\"24\" class=\"uf\" fill-opacity=\"0.3\"/><path class=\"u\" d=\"M50,40 Q40,20 62,30\"/><circle cx=\"190\" cy=\"50\" r=\"20\" class=\"uf\" fill-opacity=\"0.3\"/><circle cx=\"260\" cy=\"50\" r=\"20\" class=\"uf\" fill-opacity=\"0.3\"/><path class=\"u\" d=\"M196,34 Q225,4 254,34\"/><text x=\"40\" y=\"100\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">self</text><text x=\"210\" y=\"100\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">cross</text></svg>",
+  "back": "Self: same flower or plant (pea). Cross: another plant of the same kind (maize, apple); needs wind, water, insects or birds; more variation.",
+  "stars": 3
+ },
+ {
+  "id": "fertilisation-plant",
+  "kind": "figure",
+  "title": "From pollen to seed",
+  "svg": "ref: notes#fertilisation-plant",
+  "back": "Pollen on stigma → pollen tube down style → male gamete fuses with egg in ovule → zygote. Ovule → seed, ovary → fruit.",
+  "stars": 3
+ },
+ {
+  "id": "external-internal",
+  "kind": "compare",
+  "title": "External vs internal fertilisation",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Left: many small eggs in water. Right: one large egg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,70 Q40,60 70,70 T130,70\" class=\"u\"/><g fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"none\"><circle cx=\"30\" cy=\"50\" r=\"5\"/><circle cx=\"46\" cy=\"44\" r=\"5\"/><circle cx=\"62\" cy=\"52\" r=\"5\"/><circle cx=\"78\" cy=\"42\" r=\"5\"/><circle cx=\"94\" cy=\"50\" r=\"5\"/></g><ellipse cx=\"220\" cy=\"50\" rx=\"20\" ry=\"26\" fill=\"#E0B400\" fill-opacity=\"0.4\"/><text x=\"30\" y=\"94\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">frog: thousands</text><text x=\"190\" y=\"94\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">bird: a few</text></svg>",
+  "back": "External (fish, frog): in water, thousands of eggs, low survival. Internal (reptiles, birds, mammals): few eggs, protected, better survival."
+ },
+ {
+  "id": "female-system",
+  "kind": "figure",
+  "title": "Female reproductive system",
+  "svg": "ref: notes#female-system",
+  "back": "Ovary (egg, hormones) → oviduct (fertilisation) → uterus (foetus grows) → cervix → vagina.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "menstrual-cycle",
+  "kind": "process",
+  "title": "The 28-day cycle",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A circle divided into four parts: period, lining thickens, ovulation, lining thick\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"80\" cy=\"55\" r=\"42\"/><path d=\"M80,13 V55 L122,55\"/><circle cx=\"80\" cy=\"13\" r=\"5\" fill=\"#C0392B\" stroke=\"none\"/><circle cx=\"122\" cy=\"55\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"140\" y=\"30\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">day 1: period</text><text x=\"140\" y=\"60\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">~day 14: ovulation</text><text x=\"140\" y=\"90\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">21–35 day cycle</text></svg>",
+  "back": "Days 1–5 period; lining thickens; about day 14 ovulation; no fertilisation → lining shed and the cycle repeats.",
+  "stars": 2
+ },
+ {
+  "id": "xy-decides",
+  "kind": "mnemonic",
+  "title": "Mum gives X, Dad gives the choice",
+  "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Egg X plus sperm X gives XX girl; egg X plus sperm Y gives XY boy\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g font-size=\"16\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"40\">X + X → XX girl</text><text x=\"20\" y=\"80\">X + Y → XY boy</text></g></svg>",
+  "back": "Every egg carries X. A sperm carries X or Y, so the father's sperm decides the baby's sex.",
+  "stars": 2
+ }
+]
