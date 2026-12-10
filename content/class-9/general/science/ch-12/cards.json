@@ -1,0 +1,120 @@
+[
+ {
+  "id": "kingdom-key-card",
+  "kind": "figure",
+  "title": "Five kingdoms key",
+  "svg": "ref: notes#kingdom-key",
+  "back": "Nucleus? One cell or many? Wall of chitin, cellulose or none? Makes food or not? Monera, Protista, Fungi, Plantae, Animalia.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "cell-types-card",
+  "kind": "figure",
+  "title": "Prokaryote vs eukaryote",
+  "svg": "ref: notes#pro-eu-cell",
+  "back": "Prokaryote: DNA loose, no nuclear membrane (bacteria). Eukaryote: true nucleus with membrane, mitochondria (Amoeba, plants, animals).",
+  "stars": 3
+ },
+ {
+  "id": "monera-card",
+  "kind": "compare",
+  "title": "Monera",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A rod-shaped bacterium with a tail and a chain of round cyanobacteria cells\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"30\" y=\"40\" width=\"90\" height=\"34\" rx=\"17\" class=\"u\"/><path d=\"M120,57 q14,-12 28,0 t28,0\"/><g class=\"uf\" fill-opacity=\"0.35\"><circle cx=\"200\" cy=\"57\" r=\"11\"/><circle cx=\"223\" cy=\"57\" r=\"11\"/><circle cx=\"246\" cy=\"57\" r=\"11\"/><circle cx=\"269\" cy=\"57\" r=\"11\"/></g><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"40\" y=\"100\">bacterium</text><text x=\"196\" y=\"100\">cyanobacteria</text></g></svg>",
+  "back": "Single-celled prokaryotes. Lactobacillus makes curd, Rhizobium fixes nitrogen; some cause TB and cholera.",
+  "stars": 2
+ },
+ {
+  "id": "protista-card",
+  "kind": "figure",
+  "title": "Protista",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Amoeba with false feet, slipper-shaped Paramecium with cilia, spindle-shaped Euglena with a flagellum\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,60 q10,-30 30,-20 q20,-18 30,6 q16,12 0,26 q-10,20 -30,10 q-26,4 -30,-22 Z\" class=\"u\"/><ellipse cx=\"150\" cy=\"56\" rx=\"36\" ry=\"16\" class=\"u\"/><path d=\"M118,46 l-6,-4 M130,41 l-3,-6 M150,40 v-6 M170,41 l3,-6 M182,46 l6,-4 M118,66 l-6,4 M150,72 v6 M182,66 l6,4\"/><path d=\"M222,56 q30,-18 56,0 q-26,18 -56,0 Z\" class=\"uf\" fill-opacity=\"0.35\"/><path d=\"M278,56 q8,-10 16,-4\"/><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"104\">Amoeba</text><text x=\"118\" y=\"104\">Paramecium</text><text x=\"230\" y=\"104\">Euglena</text></g></svg>",
+  "back": "Single-celled eukaryotes: Amoeba (false feet), Paramecium (cilia), Euglena (flagellum).",
+  "stars": 2
+ },
+ {
+  "id": "fungi-card",
+  "kind": "figure",
+  "title": "Fungi",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"A mushroom with cap and stalk and threads of mycelium spreading in the soil\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M100,50 Q150,0 200,50 Z\" class=\"uf\" fill-opacity=\"0.35\"/><path d=\"M140,50 V80 M160,50 V80\"/><path d=\"M60,80 H240\"/><path d=\"M150,80 q-20,10 -50,12 M150,80 q20,12 60,10 M150,80 q-6,14 -24,22 M150,80 q8,14 30,20\" stroke-width=\"0.8\"/><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"212\" y=\"40\">mushroom</text><text x=\"222\" y=\"104\">mycelium</text></g></svg>",
+  "back": "Chitin walls, no chlorophyll; a mycelium absorbs food from dead matter. Yeast, mushroom.",
+  "stars": 3
+ },
+ {
+  "id": "plant-groups",
+  "kind": "process",
+  "title": "Plant groups, water to land",
+  "svg": "ref: notes#water-to-land",
+  "back": "Algae (thallus) → mosses (rhizoids) → ferns (xylem) → gymnosperms (naked seeds) → angiosperms (fruits).",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "gymno-angio",
+  "kind": "compare",
+  "title": "Gymnosperm vs angiosperm",
+  "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Left: a pine cone with seeds on its scales; right: a fruit cut open showing seeds inside\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><ellipse cx=\"80\" cy=\"55\" rx=\"24\" ry=\"38\" fill=\"#8C6400\" fill-opacity=\"0.3\"/><path d=\"M58,40 H102 M56,56 H104 M60,72 H100\"/><circle cx=\"220\" cy=\"55\" r=\"36\" class=\"uf\" fill-opacity=\"0.25\"/><g fill=\"currentColor\" stroke=\"none\"><ellipse cx=\"208\" cy=\"50\" rx=\"4\" ry=\"6\"/><ellipse cx=\"232\" cy=\"50\" rx=\"4\" ry=\"6\"/><ellipse cx=\"220\" cy=\"66\" rx=\"4\" ry=\"6\"/></g><g font-size=\"11\" fill=\"currentColor\" stroke=\"none\"><text x=\"44\" y=\"106\">naked seeds</text><text x=\"184\" y=\"106\">seeds in fruit</text></g></svg>",
+  "back": "Gymnosperms: naked seeds on cones, no flowers (pine, cycas). Angiosperms: flowers, seeds enclosed in fruits (mango, wheat).",
+  "stars": 2
+ },
+ {
+  "id": "body-plans-card",
+  "kind": "figure",
+  "title": "Sponge, hydra, roundworm",
+  "svg": "ref: notes#body-plans",
+  "back": "Sponge: pores, no tissues. Hydra: tissues, one opening. Roundworm: tube gut with mouth and anus.",
+  "stars": 2
+ },
+ {
+  "id": "phyla-mnemonic",
+  "kind": "mnemonic",
+  "title": "Pretty Cats Play Nicely…",
+  "svg": "<svg viewBox=\"0 0 300 80\" role=\"img\" aria-label=\"Eight letters P C P N A A M E in a row\" fill=\"none\" stroke=\"currentColor\"><g font-size=\"22\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\"><text x=\"10\" y=\"50\">P C P N A A M E</text></g></svg>",
+  "back": "Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata.",
+  "stars": 2
+ },
+ {
+  "id": "vertebrate-groups",
+  "kind": "compare",
+  "title": "Five vertebrate groups",
+  "svg": "<svg viewBox=\"0 0 300 90\" role=\"img\" aria-label=\"A backbone drawn as a row of small blocks\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g class=\"uf\" fill-opacity=\"0.3\"><rect x=\"20\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"52\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"84\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"116\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"148\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"180\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"212\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/><rect x=\"244\" y=\"36\" width=\"26\" height=\"18\" rx=\"4\"/></g><text x=\"110\" y=\"80\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">backbone</text></svg>",
+  "back": "Fish (scales, gills), amphibians (moist skin), reptiles (dry scales, shelled eggs), birds (feathers), mammals (hair, milk).",
+  "stars": 2
+ },
+ {
+  "id": "hierarchy-card",
+  "kind": "figure",
+  "title": "Hierarchy for the tiger",
+  "svg": "ref: notes#tiger-hierarchy",
+  "back": "Kingdom to species: lower ranks have fewer members sharing more features.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "kpcofgs-card",
+  "kind": "mnemonic",
+  "title": "King Philip Came Over For Good Soup",
+  "svg": "<svg viewBox=\"0 0 300 80\" role=\"img\" aria-label=\"Seven letters K P C O F G S\" fill=\"none\" stroke=\"currentColor\"><g font-size=\"24\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\"><text x=\"30\" y=\"50\">K P C O F G S</text></g></svg>",
+  "back": "Kingdom, Phylum, Class, Order, Family, Genus, Species: the seven ranks, broadest first.",
+  "stars": 2
+ },
+ {
+  "id": "sci-name",
+  "kind": "formula",
+  "title": "Scientific name",
+  "tex": "\\textit{Panthera tigris}",
+  "legend": [
+   "1st = genus, capital",
+   "2nd = species, small"
+  ],
+  "back": "Two parts, genus then species; italic in print, each word underlined by hand. Linnaeus.",
+  "stars": 3
+ }
+]

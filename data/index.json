@@ -121,11 +121,122 @@
                       "number": 12,
                       "title": "Patterns in Life: Diversity and Classification",
                       "unit": "bio",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Biology (placeholder 24 marks, shared by Ch 2, 3, 11, 12); the five-kingdom key, features of plant groups and animal phyla, the hierarchy and rules of scientific names are favourite 2-, 3- and 5-mark questions, and case studies often use an unknown organism to classify (estimate)",
+                      "summary": "Biodiversity, endemic species, hotspots · criteria for grouping · why classify · systems over time · five kingdoms: Monera, Protista, Fungi, Plantae, Animalia · algae to angiosperms · sponges to echinoderms, chordates, vertebrates · hierarchy · binomial names · fossils and threats",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 14,
+                        "explain": 4,
+                        "numerical": 2,
+                        "figure": 2,
+                        "steps": 2,
+                        "draw": 2,
+                        "compare": 3,
+                        "mnemonic": 3
+                      },
+                      "words": 5160,
+                      "read_minutes": 21,
+                      "book": {
+                        "file": "iesc112",
+                        "pages": [
+                          1,
+                          24
+                        ],
+                        "start_at": "12.1 India as a Biodiversity",
+                        "end_before": "At a Glance",
+                        "drop": [
+                          "Textbook of Science for Grade 9",
+                          "Patterns in Life: Diversity and Classification"
+                        ],
+                        "sections": [
+                          {
+                            "at": "12.1 India as a Biodiversity",
+                            "notes": "India, a biodiversity hotspot"
+                          },
+                          {
+                            "at": "12.2 How has the Biodiversity",
+                            "notes": "How today's diversity arose"
+                          },
+                          {
+                            "at": "12.3 How to Classify Organisms",
+                            "notes": "Grouping living things"
+                          },
+                          {
+                            "at": "12.4 The Need for Classification",
+                            "notes": "Why we classify"
+                          },
+                          {
+                            "at": "12.5 Biological Classification Systems",
+                            "notes": "Classification systems over time"
+                          },
+                          {
+                            "at": "12.6 Five Kingdom Classification",
+                            "notes": "Five kingdoms in four questions"
+                          },
+                          {
+                            "at": "12.6.1. Kingdom Monera",
+                            "notes": "Kingdom Monera"
+                          },
+                          {
+                            "at": "12.6.2 Kingdom Protista",
+                            "notes": "Kingdom Protista"
+                          },
+                          {
+                            "at": "12.6.3 Kingdom Fungi",
+                            "notes": "Kingdom Fungi"
+                          },
+                          {
+                            "at": "12.6.4 Kingdom Plantae",
+                            "notes": "Plants without seeds"
+                          },
+                          {
+                            "at": "Gymnosperms — Reproduction without water",
+                            "notes": "Seed plants"
+                          },
+                          {
+                            "at": "12.6.5 Kingdom Animalia",
+                            "notes": "Animals: from sponges"
+                          },
+                          {
+                            "at": "Annelida (segmented worms)",
+                            "notes": "Animals: from earthworms"
+                          },
+                          {
+                            "at": "Protochordates — The appearance",
+                            "notes": "Chordates"
+                          },
+                          {
+                            "at": "12.7.1 The hierarchical nature",
+                            "notes": "The hierarchy of classification"
+                          },
+                          {
+                            "at": "12.8 Scientific Naming",
+                            "notes": "Scientific names"
+                          },
+                          {
+                            "at": "12.9 Fossils as Evidence",
+                            "notes": "Fossils, and biodiversity under threat"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 5
                     }
                   ]
                 },
@@ -437,11 +548,12 @@
                 "CBSE curriculum": "https://cbseacademic.nic.in/"
               },
               "papers": [],
+              "timeline": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 13
               },
               "exam_mode": "built"

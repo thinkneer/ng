@@ -18,7 +18,6 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Next lane:** Class 9
 
 ## Claimed
-- Class 9 science ch-12 · 2026-12-10 17:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -35,7 +34,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap.md`.
 - [x] science ch-07 · [x] ch-08 · [x] ch-09 · [x] ch-11
 - [x] science ch-10
-- [ ] science ch-12
+- [x] science ch-12
 - [ ] science ch-13
 - [ ] science ch-01
 - [ ] science ch-02
@@ -125,3 +124,4 @@ _(ideas a run had that need new app code; the Site chat picks them up)_
 _(one line per run: UTC time · lane · item · what was added · what the next run takes)_
 - 2026-12-10 11:57 UTC · A · Class 12 physics ch-01 · NCERT map lines, electroscope figure, 5 quick checks, error-clinic innovation, questions 13→25, 15 new dictionary words (20 links), recipe with the new `maths` reader mode · next: lane B, Class 9 science ch-10
 - 2026-12-10 14:55 UTC · B · Class 9 science ch-10 Sound Waves · new chapter: 13 sections, living wave graph + piston steps innovation, 26 questions, 12 cards, 20 new dictionary terms (+2 senses), recipe iesc110 (PDF > 10 MB Drive limit: anchors from the text extract, reflow() not run) · next: lane A, Class 12 physics ch-02
+- 2026-12-10 17:56 UTC · Class 9 · science ch-12 Patterns in Life · new chapter: 18 sections, five-kingdom key figure + yeast walk-through, water-to-land living diagram, Class 9 Science big-ideas timeline started (18 events), 26 questions, 13 cards, 29 new dictionary terms, recipe iesc112 (PDF > 10 MB: anchors from the text extract, reflow() not run) · next: Class 9 science ch-13

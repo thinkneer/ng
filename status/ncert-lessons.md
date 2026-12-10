@@ -26,4 +26,10 @@ _Niyaz: "on the go learn and improve note taking … leave notes for AI … so t
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-10 · Class 9 Science ch-12 (Diversity and Classification): a classification chapter clicks when it is taught as **questions you ask an organism** (nucleus? one cell or many? wall of what? makes food?), drawn as a key, then used once on a tricky case (yeast). Lead with the key, then the kingdoms.
+- Biology "list" chapters run long: the first draft was 4 170 words. Plan ~180 words a section and move one-fact stories (sacred groves, worm hygiene, mangroves, purple frog) into side notes from the start; the build counts 3 600 as the ceiling.
+- Phone width: ng-compare / ng-fill cells must stay short (2–3 words; examples, not lists) and 3 columns at most; a 4-column fill and long example cells both scrolled sideways. Model answers: use bullets, not Markdown tables.
+- Card fronts: a formula card's `legend` symbol column is narrow (4.5 rem); use "1st = …", never a long word before `=`. Card backs ≤ ~110 characters to stay within 4 lines.
+- `\dfrac{{{p}}}{{{N}}}` breaks the {{…}} template: put spaces inside, `\dfrac{ {{p}} }{ {{N}} }`.
+- The Exploration Science PDFs (ch-10, ch-12) are all over Drive's 10 MB limit, so every Class 9 Science recipe so far is unverified by reflow(); collect them for one check when Niyaz adds the PDFs in the app.
 - 2026-12-10 · seeded from the first two runs (Class 12 Physics ch-01 NCERT pass, Class 9 Science ch-10 new chapter); see the Run log in `status/ncert-queue.md`.
