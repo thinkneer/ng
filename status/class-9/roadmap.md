@@ -1,6 +1,6 @@
 # Class 9 · roadmap to the whole class (admin decision, 8 Dec 2026)
 
-_The admin asked for every Class 9 subject to be built from the NCERT books in his Google Drive (folder NCERT / Class 9), one chapter per scheduled run (every 2 hours since 10 Dec 2026, for the Science exam; was every 6 hours), subject after subject until the class is complete. This file is the queue the scheduled task follows; each subject's status file holds its details and is updated after every run._
+_The admin asked for every Class 9 subject to be built from the NCERT books in his Google Drive (folder NCERT / Class 9), one chapter per scheduled run (every 6 hours; it ran every 2 hours on the morning of 10 Dec 2026 for the Science unit test), subject after subject until the class is complete. This file is the queue the scheduled task follows; each subject's status file holds its details and is updated after every run._
 
 ## Books (2026–27, all new NCF-SE 2023 books; contents pages checked 8 Dec 2026 against the PDFs)
 | Subject (id) | Book | Chapters | Drive folder · files |
@@ -21,7 +21,7 @@ Each file name ends in the chapter number (iemh2**03** = Part II chapter 3 = boo
 5. **Hindi** (12): setup + ch-01, then ch-02 … ch-12. Status: `status/class-9/hindi.md`.
 6. When every item is done: the scheduled task switches itself off and reports. Reading / Writing & Grammar chapters for English and mock papers wait for the admin's OK.
 
-Runs every 2 hours (12 a day) from 10 Dec 2026; go back to every 6 hours once the Science exam chapters are done if the admin wants. A failed run (for example a usage limit) leaves its claim; a run after the claim is 3 hours old takes the same item again.
+Runs every 6 hours (4 a day); back to 6 hours on 10 Dec 2026 after the Unit Test 2 chapters were done. A failed run (for example a usage limit) leaves its claim; a run after the claim is 3 hours old takes the same item again.
 
 ## Rules every run follows
 - CLAUDE.md in full (§1a pen and paper, §2, §4a–4e, §5) and the subject's status file ("Conventions" are binding).
