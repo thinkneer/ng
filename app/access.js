@@ -1,4 +1,5 @@
-// What a member may open (db mode only; the local test server is never limited). Since 10 Dec 2026 every class is readable by everyone.
+// What a member may open (db mode only; the local test server is never limited). Since 10 Dec 2026 every class and subject is open to everyone;
+// the admin's class only sets the member's own class (Today, plan, practice, hidden class picker).
 //   profiles.class / stream : the member's class. "any" lets the member pick a class themselves (teachers).
 //   profiles.subjects       : subject ids the member may open; empty = every subject of the class.
 // Admins are never limited. Honest scope: this is access control for the app; the content files are public
@@ -17,19 +18,9 @@ export function access() {
  *  practice, the hidden class picker), not what they may read. */
 export function classAllowed() { return true; }
 
-/** Is this the member's own class as the admin set it? */
-function ownClass(classId, streamId) {
-  const a = access();
-  if (!a.cls || String(classId) !== a.cls) return false;
-  return !streamId || !a.stream || a.stream === 'general' || streamId === a.stream;
-}
-
-/** May this member open this subject? The admin's subject list limits the member's own class only. */
-export function subjectAllowed(classId, streamId, subjectId) {
-  const { subjects } = access();
-  if (!subjects.length || !ownClass(classId, streamId)) return true;
-  return subjects.includes(subjectId);
-}
+/** May this member open this subject? Yes: every member may open every subject of every class (admin decision,
+ *  10 Dec 2026: "it's for education"). The admin's class still sets the member's own class. */
+export function subjectAllowed() { return true; }
 
 /** True when the admin fixed the member's class (the class picker is then hidden). */
 export const classLocked = () => !!access().cls;
