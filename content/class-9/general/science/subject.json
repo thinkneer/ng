@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "science",
+  "name": "Science",
+  "code": "086",
+  "class": "9",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 20,
+  "internal_note": "Internal assessment 20 (set by the school): practical work and the lab record (the book's activities done as experiments, with aim, observation table and result), periodic tests, notebook and subject enrichment such as projects.",
+  "duration_minutes": 180,
+  "colour": "1F7A6B",
+  "units": [
+    {
+      "id": "nos",
+      "name": "Nature of science",
+      "colour": "5A6B7B",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "Exploration: Entering the World of Secondary Science"
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "name": "Biology",
+      "colour": "2E8B3A",
+      "marks": 24,
+      "chapters": [
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Cell: The Building Block of Life"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Tissues in Action"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Reproduction: How Life Continues"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Patterns in Life: Diversity and Classification"
+        }
+      ]
+    },
+    {
+      "id": "phy",
+      "name": "Physics",
+      "colour": "2F5DA8",
+      "marks": 24,
+      "chapters": [
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Describing Motion Around Us"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "How Forces Affect Motion"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Work, Energy, and Simple Machines"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Sound Waves: Characteristics and Applications"
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "colour": "B5452B",
+      "marks": 20,
+      "chapters": [
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Exploring Mixtures and their Separation"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Journey Inside the Atom"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Atomic Foundations of Matter"
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earth science",
+      "colour": "8C6400",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Earth as a System: Energy, Matter, and Life"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Old NCERT Class 9 Science book (replaced from 2026-27): Matter in Our Surroundings, Is Matter Around Us Pure, Atoms and Molecules, Structure of the Atom, The Fundamental Unit of Life, Tissues, Motion, Force and Laws of Motion, Gravitation, Work and Energy, Sound, Improvement in Food Resources. Several ideas return in the new book under new chapters; follow the new chapters here."
+  ],
+  "content_note": "Book: NCERT 'Exploration', Textbook of Science for Grade 9 (new from 2026-27), 13 chapters across physics, chemistry, biology and earth science. Class 9 has no board exam: the annual exam (80 marks, 3 hours) is set by the school on the CBSE syllabus. CBSE had not published strand-wise marks for the new book when this was written; the unit marks here are placeholders. Recheck cbseacademic.nic.in.",
+  "links": {
+    "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+    "CBSE curriculum": "https://cbseacademic.nic.in/"
+  }
+}

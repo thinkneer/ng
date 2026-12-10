@@ -36,16 +36,16 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 - `:::tip You need from earlier` names Grade 6–8 *Curiosity* ideas (the book itself points to them).
 
 ## Done
-- nothing yet
+- **Setup (10 Dec 2026):** `data/classes.json` Science live (code 086); `subject.json` with all 13 chapters in strand units (Nature of science 0, Biology 24, Physics 24, Chemistry 20, Earth science 12: placeholders); provisional 80-mark pattern `data/patterns/class-9/science.json` (A 20×1 incl. 4 A–R, B 6×2, C 7×3, D 3×5, E 3×4 case).
+- **ch-07 Work, Energy, and Simple Machines (10 Dec 2026):** 13 sections in book order (work by a constant force + area under F–s graph; zero/positive/negative work; energy and the work-energy theorem; forms of energy; kinetic energy with derivation; potential energy incl. elastic and system PE, mgh; conservation of mechanical energy with free fall, pendulum, slide and escape ramp; power, watt, hp; simple machines, MA, pulley; inclined plane; lever, law of the lever, three classes; In the lab: law of the lever (beam balance); machines do not make energy, gharat, perpetual motion). Blocks: 7 ng-numerical, ng-graph (KE vs v), ng-derive (KE), 2 ng-figure (pendulum, lever) + 2 ng-draw, ng-steps (gharat), ng-compare, 5 ng-fill, 2 ng-explain, 2 ng-mnemonic; 2 plain figures + F–s graph figure. 26 questions (9 MCQ, 3 A–R, 5 vsa2, 5 sa3, 2 la5, 2 case), 11 cards, 20 new dictionary terms + a science sense on perpetual-motion-machine. Book enrichment boxes (Ready to Go Beyond) are covered briefly where they help (movable pulleys, energy transfer by heat/radiation).
 
 ## Corrections
 - none yet
 
 ## Claimed
-- ch-07 · 2026-12-10 03:45 UTC
+- ch-09 · 2026-12-10 03:56 UTC
 
 ## What's next (in this order)
-1. Setup + ch-07 Work, Energy, and Simple Machines (exam chapters first)
-2. ch-09 Atomic Foundations of Matter, then ch-11 Reproduction (Unit Test 2 on 11 Dec: ch-07, 09, 11)
-3. ch-08, ch-10, ch-12, ch-13, one per run
-4. ch-01 … ch-06 in book order.
+1. ch-09 Atomic Foundations of Matter, then ch-11 Reproduction (Unit Test 2 on 11 Dec: ch-07, 09, 11)
+2. ch-08, ch-10, ch-12, ch-13, one per run
+3. ch-01 … ch-06 in book order.

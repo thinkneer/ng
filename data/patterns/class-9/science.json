@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "9",
+  "subject": "science",
+  "syllabus_year": "2026-27",
+  "source": "Provisional. CBSE had not published a Class 9 Science question paper design for the new 2026-27 book (checked 10 Dec 2026); this follows the usual CBSE Science layout (as in the Class 10 sample paper). Schools set the annual paper, so check your school's blueprint.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "count": 20,
+      "marks_each": 1,
+      "types": [
+        "mcq",
+        "ar"
+      ],
+      "mix": {
+        "mcq": 16,
+        "ar": 4
+      },
+      "internal_choice": 0
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "count": 6,
+      "marks_each": 2,
+      "types": [
+        "vsa2"
+      ],
+      "internal_choice": 2,
+      "note": "Very short answers, 30–50 words."
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "count": 7,
+      "marks_each": 3,
+      "types": [
+        "sa3"
+      ],
+      "internal_choice": 1,
+      "note": "Short answers, 50–80 words."
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "count": 3,
+      "marks_each": 5,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 3,
+      "note": "Long answers, 80–120 words; numericals and labelled diagrams."
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "count": 3,
+      "marks_each": 4,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 0,
+      "note": "Case-based, with parts."
+    }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "A–R uses the standard four options.",
+    "Provisional pattern: replace with CBSE's design when it is published."
+  ]
+}

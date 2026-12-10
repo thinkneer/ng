@@ -24,9 +24,250 @@
               "id": "science",
               "name": "Science",
               "short": "Science",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "086",
+              "status": "live",
+              "path": "content/class-9/general/science",
+              "units": [
+                {
+                  "id": "nos",
+                  "name": "Nature of science",
+                  "colour": "5A6B7B",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Exploration: Entering the World of Secondary Science",
+                      "unit": "nos",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "bio",
+                  "name": "Biology",
+                  "colour": "2E8B3A",
+                  "marks": 24,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Cell: The Building Block of Life",
+                      "unit": "bio",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Tissues in Action",
+                      "unit": "bio",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Reproduction: How Life Continues",
+                      "unit": "bio",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Patterns in Life: Diversity and Classification",
+                      "unit": "bio",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "phy",
+                  "name": "Physics",
+                  "colour": "2F5DA8",
+                  "marks": 24,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Describing Motion Around Us",
+                      "unit": "phy",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "How Forces Affect Motion",
+                      "unit": "phy",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Work, Energy, and Simple Machines",
+                      "unit": "phy",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Physics (placeholder 24 marks, shared by Ch 4, 6, 7, 10); KE/PE numericals, the KE derivation, conservation of energy in free fall or a pendulum and the law of the lever are favourite 3- and 5-mark questions (estimate)",
+                      "summary": "Work W = Fs (zero, positive, negative; area under F–s graph) · work-energy theorem · forms of energy · KE ½mv² (derivation) · PE mgh · conservation of mechanical energy, v = √(2gh) · power, watt, hp · MA · pulley, inclined plane, lever and its classes · gharat",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 7,
+                        "fill": 4,
+                        "explain": 2,
+                        "derive": 1,
+                        "graph": 1,
+                        "figure": 2,
+                        "draw": 2,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "steps": 1
+                      },
+                      "words": 4530,
+                      "read_minutes": 18,
+                      "cards": 11,
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Sound Waves: Characteristics and Applications",
+                      "unit": "phy",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "chem",
+                  "name": "Chemistry",
+                  "colour": "B5452B",
+                  "marks": 20,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Exploring Mixtures and their Separation",
+                      "unit": "chem",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Journey Inside the Atom",
+                      "unit": "chem",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Atomic Foundations of Matter",
+                      "unit": "chem",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "earth",
+                  "name": "Earth science",
+                  "colour": "8C6400",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Earth as a System: Energy, Matter, and Life",
+                      "unit": "earth",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F7A6B",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Old NCERT Class 9 Science book (replaced from 2026-27): Matter in Our Surroundings, Is Matter Around Us Pure, Atoms and Molecules, Structure of the Atom, The Fundamental Unit of Life, Tissues, Motion, Force and Laws of Motion, Gravitation, Work and Energy, Sound, Improvement in Food Resources. Several ideas return in the new book under new chapters; follow the new chapters here."
+              ],
+              "links": {
+                "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+                "CBSE curriculum": "https://cbseacademic.nic.in/"
+              },
+              "papers": [],
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 13
+              },
+              "exam_mode": "built"
             },
             {
               "id": "social-science",
@@ -8225,6 +8466,7 @@
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",
+    "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",

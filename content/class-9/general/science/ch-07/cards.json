@@ -1,0 +1,122 @@
+[
+ {
+  "id": "work-formula",
+  "kind": "formula",
+  "title": "Work done",
+  "tex": "W=F\\times s",
+  "legend": [
+   "F = force (N)",
+   "s = displacement along F (m)"
+  ],
+  "back": "Unit joule: 1 J = 1 N m. Zero if no force, no displacement, or force ⟂ motion; negative if force opposes motion.",
+  "stars": 3
+ },
+ {
+  "id": "work-energy-theorem",
+  "kind": "formula",
+  "title": "Work-energy theorem",
+  "tex": "W=\\Delta E",
+  "legend": [
+   "W = work done on object",
+   "ΔE = change in its energy"
+  ],
+  "back": "Positive work gives an object energy; negative work takes energy away. Works even for changing forces."
+ },
+ {
+  "id": "kinetic-energy",
+  "kind": "formula",
+  "title": "Kinetic energy",
+  "tex": "K=\\tfrac12mv^2",
+  "legend": [
+   "m = mass (kg)",
+   "v = speed (m/s)"
+  ],
+  "back": "Double the speed → 4× the energy. Convert km/h ÷ 3.6 first.",
+  "stars": 3
+ },
+ {
+  "id": "potential-energy",
+  "kind": "formula",
+  "title": "Gravitational PE",
+  "tex": "U=mgh",
+  "legend": [
+   "g = 10 m/s² (about)",
+   "h = height gained (m)"
+  ],
+  "back": "Stored in the Earth–object system. Depends only on height, not on the path taken.",
+  "stars": 3
+ },
+ {
+  "id": "drop-speed",
+  "kind": "formula",
+  "title": "Speed after a smooth drop",
+  "tex": "v=\\sqrt{2gh}",
+  "legend": [
+   "h = height fallen",
+   "g = 10 m/s² (about)"
+  ],
+  "back": "From ½mv² = mgh. Same for every mass and every smooth path of that height (the slide puzzle).",
+  "stars": 2
+ },
+ {
+  "id": "pendulum-energy",
+  "kind": "figure",
+  "title": "Energy in a pendulum",
+  "svg": "ref: notes#pendulum-energy",
+  "back": "P and R: only PE, speed zero. Q (lowest): only KE, fastest. K + U stays the same; friction slowly turns it into heat.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "power",
+  "kind": "formula",
+  "title": "Power",
+  "tex": "P=\\dfrac{W}{t}",
+  "legend": [
+   "W = work (J)",
+   "t = time (s)"
+  ],
+  "back": "1 W = 1 J/s; 1 kW = 1000 W; 1 hp = 746 W.",
+  "stars": 2
+ },
+ {
+  "id": "mech-advantage",
+  "kind": "formula",
+  "title": "Mechanical advantage",
+  "tex": "\\begin{gathered}\\text{MA}=\\dfrac{\\text{load}}{\\text{effort}}\\\\ \\text{ramp: }L/h\\end{gathered}",
+  "legend": [
+   "L = slope length",
+   "h = height"
+  ],
+  "back": "Fixed pulley MA = 1 (direction only). Machines cut the effort, never the work.",
+  "stars": 2
+ },
+ {
+  "id": "lever-parts",
+  "kind": "figure",
+  "title": "Parts of a lever",
+  "svg": "ref: notes#lever-parts",
+  "back": "Effort × effort arm = load × load arm. MA = effort arm ÷ load arm.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "fle-123",
+  "kind": "mnemonic",
+  "title": "Lever classes: F-L-E, 1-2-3",
+  "back": "Class I: fulcrum middle (seesaw, scissors). Class II: load middle (wheelbarrow, nutcracker). Class III: effort middle (tongs, tweezers).",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Three small levers: fulcrum in the middle, load in the middle, effort in the middle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,50 H90 M110,50 H190 M210,50 H290\" stroke-width=\"3\"/><path d=\"M50,50 L42,66 H58 Z\" class=\"uf\"/><path d=\"M110,50 L102,66 H118 Z\" class=\"uf\"/><path d=\"M210,50 L202,66 H218 Z\" class=\"uf\"/><rect x=\"12\" y=\"34\" width=\"14\" height=\"16\" fill=\"#E0B400\"/><rect x=\"143\" y=\"34\" width=\"14\" height=\"16\" fill=\"#E0B400\"/><rect x=\"274\" y=\"34\" width=\"14\" height=\"16\" fill=\"#E0B400\"/><path d=\"M86,22 V46 M82,40 L86,48 L90,40 M186,22 V46 M182,40 L186,48 L190,40 M250,22 V46 M246,40 L250,48 L254,40\" class=\"u\" stroke-width=\"2\"/><text x=\"40\" y=\"96\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\">I · F</text><text x=\"136\" y=\"96\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\">II · L</text><text x=\"230\" y=\"96\" font-size=\"16\" fill=\"currentColor\" stroke=\"none\">III · E</text></svg>"
+ },
+ {
+  "id": "gharat",
+  "kind": "process",
+  "title": "How a gharat works",
+  "back": "Water up high (PE) → rushes down the chute (KE) → spins the wheel → turns the millstone → flour. Dams do the same to make electricity.",
+  "svg": "<svg viewBox=\"0 0 300 140\" role=\"img\" aria-label=\"Water flows from a high channel down a sloping chute onto a wheel whose shaft turns a millstone\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,20 H80 L190,95\" class=\"u\" stroke-width=\"3\"/><path d=\"M14,14 H76\" class=\"u\" stroke-dasharray=\"4 3\"/><circle cx=\"210\" cy=\"105\" r=\"22\"/><path d=\"M210,83 V127 M188,105 H232 M195,90 L225,120 M225,90 L195,120\"/><path d=\"M210,83 V40\" stroke-width=\"2\"/><rect x=\"185\" y=\"26\" width=\"50\" height=\"14\" fill=\"#E0B400\"/><text x=\"20\" y=\"48\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">PE</text><text x=\"110\" y=\"92\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">KE</text><text x=\"242\" y=\"36\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">millstone</text></svg>"
+ }
+]
