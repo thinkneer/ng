@@ -16,6 +16,7 @@ _Niyaz: "on the go learn and improve note taking … leave notes for AI … so t
 ## Lessons (condensed; apply every run)
 ### Sources and tools
 - Drive's download limit is about 10 MB: big Science PDFs (Exploration, Class 9) fail `download_file_content`. Then read with `read_file_content` (text only) and say in the recipe row that `reflow()` was not run; try again when a smaller copy exists.
+- **ncert.nic.in is allowed (Niyaz, 10 Dec 2026, evening).** When Drive's 10 MB limit blocks a PDF, fetch it from NCERT instead: `https://ncert.nic.in/textbook/pdf/<code>.pdf` (e.g. iesc112), into /tmp only, then `pdftotext -layout` and test the recipe with the real `reflow()`. Also recheck the earlier unverified recipes (Class 9 Science ch-10 iesc110, ch-12 iesc112). Known snag on 10 Dec: the site's certificate chains to Let's Encrypt's new *ISRG Root YE*, which this container does not trust, so curl fails with "unable to get local issuer certificate". Never switch off verification (-k); if it still fails, fall back to Drive `read_file_content`, say "reflow() not run" in the recipe row, and note it in the run log.
 - Maths and Science books: use the recipe flag `"maths": true` (Reader changes, 10 Dec) so pieces of printed equations become one *Equation (n)* line.
 
 ### Writing notes
