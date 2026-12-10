@@ -337,6 +337,22 @@ if (classes) {
                       outCh.book = app;
                     }
                   }
+                  // Layout map (CLAUDE.md §9 My books): positions and kinds per paragraph and picture, made by scripts/bookmap.mjs
+                  const mapPath = join(chDir, 'bookmap.json');
+                  if (existsSync(mapPath)) {
+                    const m = readJSON(mapPath);
+                    if (m && validate('bookmap', mapPath, m)) {
+                      if (outCh.book && outCh.book.file !== m.file) err(mapPath, `file ${m.file} is not the recipe's file ${outCh.book.file}`);
+                      const heads = existsSync(join(chDir, 'notes.md')) ? [...readFileSync(join(chDir, 'notes.md'), 'utf8').matchAll(/^##\s+(.+)$/gm)].map((x) => x[1].replace(/\*\*/g, '').replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1').trim().toLowerCase()) : [];
+                      for (const n of m.notes) if (!heads.some((h) => h.startsWith(n.toLowerCase()))) err(mapPath, `notes "${n}" matches no ## heading in notes.md`);
+                      for (const it of m.items) {
+                        const j = it[0] === 'sec' ? it[1] : it[7];
+                        if (j != null && j >= m.notes.length) err(mapPath, `item ${JSON.stringify(it)} points at notes ${j}, past the end of notes`);
+                        if (it[0] !== 'sec' && (it[0] > m.pages || it[3] <= it[1] || it[4] <= it[2])) err(mapPath, `item ${JSON.stringify(it)} is not a box on a page of the PDF`);
+                      }
+                      outCh.book = { ...(outCh.book || { file: m.file }), map: true };
+                    }
+                  }
                   const cPath = join(chDir, 'cards.json');
                   if (existsSync(cPath)) {
                     const cards = readJSON(cPath);

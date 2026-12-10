@@ -20,7 +20,7 @@ export async function chapter(route) {
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
   if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, jump: route.extra }); }
-  if (route.tab === 'book') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra }); }
+  if (route.tab === 'book' || route.tab === 'mixed') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra, view: route.tab }); }
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
   if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }

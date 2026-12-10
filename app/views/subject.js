@@ -27,6 +27,7 @@ export async function subject(route) {
         ${raw(`<div class="stat"><div class="stat__value tnum">${withNotes === totalChapters ? totalChapters : `${withNotes}<span class="t-3" style="font-size:.6em">/${totalChapters}</span>`}</div><div class="stat__label">${withNotes === totalChapters ? 'chapters, all with notes' : 'chapters with notes so far'}</div></div>`)}
       </div>
       ${data.allChapters(sub).some((c) => c.items?.formulas) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'formulas')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('formula')}</span><span class="continue__main"><span class="continue__title">Formula sheet</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">All chapters on one page · read the day before the paper</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
+      ${/^(9|10|11|12)$/.test(cls.id) && data.allChapters(sub).some((c) => c.book) ? raw('<div data-ncertbook></div>') : ''}
       ${sub.timeline ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'timeline')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('clock')}</span><span class="continue__main"><span class="continue__title">Big ideas timeline</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Who found what, and which chapter it lives in</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${data.allChapters(sub).some((c) => c.items?.mustknow) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'exam-eve')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('bolt')}</span><span class="continue__main"><span class="continue__title">Exam eve</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Every chapter's must-know lines, formula boxes and traps in one calm scroll</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${examOk ? raw(examCard(cls, stream, sub)) : ''}
@@ -56,6 +57,8 @@ export async function subject(route) {
       </div>
       <p class="legend"${sub.verbatim ? ' hidden' : ''}>${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
     mount(el) {
+      const nb = el.querySelector('[data-ncertbook]');
+      if (nb) import('./books.js').then((m) => m.subjectBookCard(nb, { cls, stream, sub })).catch(() => {});
       const b = el.querySelector('[data-mine]'); if (!b) return;
       const liveIds = stream.subjects.filter((x) => x.status === 'live' && subjectAllowed(cls.id, stream.id, x.id)).map((x) => x.id);
       b.addEventListener('click', () => {

@@ -49,6 +49,29 @@ Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with
 
 Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if Niyaz wants them; then Class 12 subjects.
 
+## Layout maps (bookmap.json, 10 Dec 2026)
+A recipe says *where* the chapter is; a layout map says *what every box on the page is*. It is made once, here, from the
+NCERT PDF and checked by eye, then the phone applies it to the student's own copy of the same file (same SHA-256):
+Textbook and Mixed open at once, with NCERT's pictures, equations as crops of the page, and each heading tied to our
+notes section. No NCERT text goes in the map (positions, kinds and our own headings only). Without a map, or for a
+different printing of the PDF, the phone falls back to the recipe and its own guesses.
+1. Write or check the recipe first (`book.json`, above). For a science or maths chapter add `"maths": true`.
+2. `node scripts/bookmap.mjs /tmp/<code>.pdf content/class-<N>/<stream>/<subject>/<chapter> --review`
+   prints a summary and draws every page with numbered boxes into `/tmp/bookmap/<code>/` (blue text, green picture,
+   orange equation, purple table) plus `items.txt` (item, page, kind, first words; never committed).
+3. Look at every page picture. Fix what is wrong, then run again with `--write`:
+   - wrong notes section on a heading → add or fix a `sections` entry in the recipe (the map follows the recipe);
+   - text read as paragraphs that is really a table, a margin panel or a labelled diagram → after `--write`, edit
+     `bookmap.json`: replace those items with one `[page, x0, y0, x1, y1, "tab"]` or `"pic"` box (coordinates are the
+     page in PDF points, y down; read them off the picture: pixels ÷ 1.6);
+   - items in the wrong reading order → move them in `items`.
+4. Set `"checked"` to today once you have looked at every page. The script never overwrites a checked map
+   (`--force` to replace it). `build-index` validates the map and that every `notes` entry is a `##` heading.
+5. Look at it on the phone: test server, add the PDF on the chapter's NCERT book button, open Textbook and Mixed.
+Maps so far: Class 9 English prose-02, poem-02 (iebe102), prose-04, poem-04 (iebe104); made by the script, read back
+exactly, pictures checked; not yet hand-checked. Science ch-07 (iesc107) was tried and needs a recipe with sections
+and a hand check first (auto-matched sections were wrong; margin panels of Fig 7.10 split into icons).
+
 ## Reader changes
 _The NCERT task (`status/ncert-queue.md`, step 6) may improve `reflow()` in `app/books.js` when a book's layout cannot be expressed in a recipe. One line per change: date · book family · what changed · how earlier recipes were checked._
 - 2026-12-10 · Class 12 Physics (leph1xx; any maths/science book) · new recipe flag `"maths": true`: pieces of a printed equation ("4π", "q1 q2", "(1.3)") collapse into one *Equation (1.3)* line that opens the printed page; a page full of worked examples set smaller keeps the chapter's body size (body lines were becoming headings); a line with no word (∑, "E r( ) =") is never a heading; the symbol-font bullet ∑ becomes •. Every change is behind the flag, so earlier recipes (Kaveri) cannot change. Recipes for these books also `drop` the running heads ("Physics", "Electric Charges", "and Fields"), which sit just below the 10 % page edge. Known limits: Greek letters set in a symbol font (ε, π in some places) and exponents come out flat ("10–12"), so equations are best seen on the printed page. smoke: 111 pages, no errors.

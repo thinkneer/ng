@@ -322,3 +322,25 @@
 .bk-remove { margin: var(--s-8) 0 0; text-align: center; }
 .bk-remove .btn { color: var(--ink-2, var(--text-2)); font-family: var(--font-sans); }
 .rd[data-mode="pages"] .ce-ft__plate { break-inside: auto; } .rd[data-mode="pages"] .ce-ft__art img { max-height: 38vh; }
+/* My books: the two-tap way to get a book from NCERT */
+.bk-steps { margin: 0; padding-left: 1.4em; display: grid; gap: var(--s-3); }
+.bk-steps li { display: grid; gap: var(--s-1); justify-items: start; }
+/* Mixed view: the textbook part, then our notes on it (a calm card, sans text, so the two never blur) */
+.bk-mix { margin: var(--s-5) 0 var(--s-8); padding: var(--s-4) var(--s-4) var(--s-3); border: 1px solid color-mix(in srgb, var(--unit, var(--accent)) 30%, transparent); border-left: 4px solid var(--unit, var(--accent)); border-radius: var(--r-md); background: var(--fill); font-family: var(--font-sans); }
+.bk-mix__k { display: flex; align-items: center; gap: 6px; font-size: 0.72em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--unit, var(--accent)); margin-bottom: var(--s-2); }
+.bk-mix__k svg { width: 0.85rem; height: 0.85rem; }
+.bk-mix__body .prose { font-size: 0.9em; line-height: 1.55; }
+.bk-mix__body .prose > :first-child { margin-top: 0; }
+.bk-mix .bk-link__a { margin-top: var(--s-2); }
+.rd__switch svg:last-child { width: 0.9em; height: 0.9em; opacity: .7; }
+/* NCERT's own pictures and equations, cropped from the student's PDF on the phone */
+.bk-img { margin: var(--s-5) 0; text-align: center; break-inside: avoid; }
+.bk-img__ph { display: block; width: 100%; max-width: 34rem; margin: 0 auto; padding: 0; border: 0; border-radius: var(--r-md); background: var(--fill); overflow: hidden; cursor: zoom-in; }
+.bk-img__ph img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.bk-img.is-drawn .bk-img__ph { background: #fff; }
+.bk-img--eq { margin: var(--s-3) 0; }
+.bk-img--eq .bk-img__ph { border-radius: var(--r-sm); }
+.rd[data-paper="dark"] .bk-img.is-drawn .bk-img__ph img, .rd[data-paper="night"] .bk-img.is-drawn .bk-img__ph img { filter: brightness(.88); }
+.bk-img + .bk-cap { margin-top: calc(-1 * var(--s-3)); }
+.bk-cap { margin: 0 0 var(--s-5); font-family: var(--font-sans); font-size: 0.82em; line-height: 1.4; color: var(--ink-2, var(--ink)); text-align: center; font-style: italic; }
+.bk-img--tab .bk-img__ph { max-width: 40rem; }

@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "bookmap.schema.json",
+  "title": "Layout map (bookmap.json in a chapter folder): where each paragraph, heading, picture, equation and table of this chapter sits in one NCERT PDF, made by scripts/bookmap.mjs. Positions, kinds and our notes headings only; never NCERT text.",
+  "type": "object",
+  "required": ["file", "sha256", "pages", "made", "notes", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "file": { "type": "string", "pattern": "^[a-z]{4}\\d{3}$", "description": "NCERT file name without .pdf" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the PDF the map was made from; the phone applies the map only to the same file" },
+    "pages": { "type": "integer", "minimum": 1, "description": "Number of pages in that PDF" },
+    "made": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "checked": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date someone looked at the review pictures and corrected the map (null = not yet)" },
+    "notes": { "type": "array", "items": { "type": "string", "maxLength": 120 }, "description": "Start of the notes.md ## headings the items point at" },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "anyOf": [
+          { "minItems": 2, "maxItems": 3, "items": [{ "const": "sec" }, { "type": "integer", "minimum": 0 }, { "type": "integer", "minimum": 1, "description": "words at the end of the block before that open this section (it starts inside a line)" }] },
+          { "minItems": 6, "maxItems": 8, "items": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "number" }, { "type": "number" }, { "type": "number" }, { "type": "number" },
+            { "enum": ["h1", "label", "h2", "h3", "p", "small", "v", "fig", "eq", "pic", "tab"] },
+            { "type": "string", "pattern": "^[+|w]{0,3}$" },
+            { "type": "integer", "minimum": 0 }
+          ] }
+        ]
+      }
+    }
+  }
+}

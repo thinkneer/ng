@@ -51,6 +51,7 @@ export const data = {
   formulas: (subject, chapterId) => getText(`${subject.path}/${chapterId}/formulas.md`),
   fulltext: (subject, chapterId) => getText(`${subject.path}/${chapterId}/fulltext.md`),
   sheets: (subject, chapterId) => getText(`${subject.path}/${chapterId}/sheets.md`),
+  bookmap: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/bookmap.json`),
   timeline: (subject) => getJSON(`${subject.path}/timeline.json`),
   questions: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/questions.json`),
   cards: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/cards.json`),
