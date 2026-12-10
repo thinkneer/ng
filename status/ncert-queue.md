@@ -10,7 +10,8 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 - **Lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
 - Skip an item listed under **Claimed** less than 3 hours ago; an older claim belongs to a failed run, so take it.
 - An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same class.
-- When every lane is empty, the task switches itself off and says so.
+- **Scope for now (Niyaz, 10 Dec 2026):** Class 9 → Class 10 → Class 11 **Science stream** → Class 12 **Science stream**. No Commerce or Humanities.
+- When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
 **Next lane:** Class 9
@@ -54,10 +55,14 @@ Check which book is current for 2026–27 before the first chapter of each subje
 - [ ] english setup (First Flight + Footprints without Feet) + every text, one per run
 - [ ] hindi setup + every chapter, one per run
 
-## Class 11 (lane D): every subject
-- [ ] physics setup + ch-01, then chemistry, maths, biology, english-core (one chapter per run, book order)
+## Class 11 (lane D): Science stream only
+- [ ] physics setup + every chapter, one per run (book order)
+- [ ] chemistry setup + every chapter, one per run
+- [ ] maths setup + every chapter, one per run
+- [ ] biology setup + every chapter, one per run
+- [ ] english-core setup + every text, one per run
 
-## Class 12 (lane A): detailed NCERT pass + recipe on every chapter
+## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
 - [x] physics ch-01
 - [ ] physics ch-02
