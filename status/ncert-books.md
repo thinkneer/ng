@@ -37,6 +37,7 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 9 English · prose-06 Twin Melodies (play mode) | iebe106 | 2–13 | 2026-12-09 |
 | Class 9 English · prose-07 Carrier of Words | iebe107 | 2–8 | 2026-12-09 |
 | Class 12 Physics · ch-01 Electric Charges and Fields (`maths`) | leph101 | 1–37 | 2026-12-10 |
+| Class 9 Science · ch-10 Sound Waves (`maths`; anchors from the Drive text only, reflow() not yet run: PDF over the 10 MB download limit) | iesc110 | 1–24 (estimate) | 2026-12-10 |
 
 Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with the real `reflow()` and in the app at 390 px):
 - A text with several *Check Your Understanding* boxes lists one skip per box, in order (Vitamin-M: to `II`, then to `III`).

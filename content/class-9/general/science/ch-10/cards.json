@@ -1,0 +1,128 @@
+[
+ {
+  "id": "sound-from-vibrations",
+  "kind": "process",
+  "title": "How sound is made",
+  "svg": "ref: notes#piston-wave",
+  "back": "A vibrating source pushes the air into compressions and rarefactions; strings, membranes, air columns and vocal cords all vibrate.",
+  "stars": 2,
+  "tags": [
+   "concept"
+  ]
+ },
+ {
+  "id": "bell-jar",
+  "kind": "figure",
+  "title": "Vacuum bell jar",
+  "svg": "ref: notes#bell-jar",
+  "back": "Pump the air out: the ringing fades though the bell is still seen. Sound needs a medium; it cannot cross a vacuum.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "3-mark"
+  ]
+ },
+ {
+  "id": "compression-rarefaction",
+  "kind": "figure",
+  "title": "Compressions and rarefactions",
+  "svg": "ref: notes#piston-wave",
+  "back": "C = denser than average, R = less dense. The pattern travels; each particle only vibrates about its own place.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "longitudinal-transverse",
+  "kind": "compare",
+  "title": "Longitudinal vs transverse",
+  "back": "Longitudinal: particles vibrate along the travel (sound). Transverse: across it (rope, light). Sound is longitudinal and mechanical.",
+  "stars": 2,
+  "tex": "\\begin{gathered}\\text{L: vibration}\\parallel\\text{travel}\\\\\\text{T: vibration}\\perp\\text{travel}\\end{gathered}"
+ },
+ {
+  "id": "density-graph",
+  "kind": "figure",
+  "title": "Density–distance graph",
+  "svg": "ref: notes#density-graph",
+  "back": "Crest = compression, trough = rarefaction; λ crest to crest; amplitude = largest change from average density.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "graph"
+  ]
+ },
+ {
+  "id": "freq-period",
+  "kind": "formula",
+  "title": "Frequency and time period",
+  "tex": "\\nu=\\dfrac{1}{T}",
+  "legend": [
+   "ν = frequency (Hz)",
+   "T = time period (s)"
+  ],
+  "back": "Frequency = oscillations ÷ time. 1 Hz = one oscillation per second.",
+  "stars": 3
+ },
+ {
+  "id": "wave-speed",
+  "kind": "formula",
+  "title": "Speed of a wave",
+  "tex": "v=\\lambda\\nu",
+  "legend": [
+   "v = speed (m/s)",
+   "λ = wavelength (m)",
+   "ν = frequency (Hz)"
+  ],
+  "back": "The medium sets v: steel ≈ 5000, water ≈ 1500, air ≈ 340 m/s. New frequency → new wavelength, same speed.",
+  "stars": 3
+ },
+ {
+  "id": "echo-distance",
+  "kind": "formula",
+  "title": "Echo and sonar distance",
+  "tex": "d=\\dfrac{v\\,t}{2}",
+  "legend": [
+   "t = round-trip time (s)",
+   "v = speed of sound (m/s)"
+  ],
+  "back": "Halve it: the sound goes there and back. Echo needs ≥ 0.1 s, so ≥ 17 m in air.",
+  "stars": 3
+ },
+ {
+  "id": "hearing-words",
+  "kind": "compare",
+  "title": "Pitch, loudness, timbre",
+  "back": "Pitch ↔ frequency. Loudness ↔ amplitude. Timbre ↔ mix of overtones. Humans hear 20 Hz to 20 kHz.",
+  "stars": 2,
+  "tex": "\\begin{gathered}\\text{pitch}\\leftrightarrow\\nu\\\\\\text{loudness}\\leftrightarrow A\\end{gathered}"
+ },
+ {
+  "id": "echo-vs-reverb",
+  "kind": "compare",
+  "title": "Echo vs reverberation",
+  "back": "Echo: one distinct repeat, gap ≥ 0.1 s. Reverberation: many quick reflections (< 0.05 s) that make sound linger; cut with soft panels.",
+  "stars": 2,
+  "tex": "\\begin{gathered}\\text{echo: }\\ge0.1\\text{ s}\\\\\\text{reverb: }<0.05\\text{ s}\\end{gathered}"
+ },
+ {
+  "id": "sonar",
+  "kind": "figure",
+  "title": "Sonar and echolocation",
+  "svg": "ref: notes#sonar-fig",
+  "back": "Send ultrasound, time the echo, d = vt/2. Bats, dolphins (echolocation); ships (sonar); parking sensors.",
+  "stars": 2,
+  "tags": [
+   "diagram",
+   "application"
+  ]
+ },
+ {
+  "id": "speed-order",
+  "kind": "mnemonic",
+  "title": "Steel Sprints, Water Walks, Air Ambles",
+  "back": "Sound speed: steel ≈ 5000 > water ≈ 1500 > air ≈ 340 m/s. Warmer air is faster.",
+  "tex": "\\begin{gathered}v_\\text{steel}>v_\\text{water}\\\\>v_\\text{air}\\end{gathered}"
+ }
+]

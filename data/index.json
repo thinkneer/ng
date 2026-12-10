@@ -204,11 +204,104 @@
                       "number": 10,
                       "title": "Sound Waves: Characteristics and Applications",
                       "unit": "phy",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Physics (placeholder 24 marks, shared by Ch 4, 6, 7, 10); v = λν, echo and sonar distance (÷ 2), frequency–time period, the bell jar experiment, compressions and rarefactions and the density–distance graph are favourite questions (estimate)",
+                      "summary": "Vibrations make sound · bell jar and the medium · compressions, rarefactions, longitudinal waves · energy · density graph · wavelength, frequency, time period · amplitude · v = λν · pitch, loudness, timbre · echo (17 m) · reverberation · ultrasound, sonar, echolocation",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 6,
+                        "figure": 2,
+                        "draw": 2,
+                        "explain": 3,
+                        "steps": 1,
+                        "compare": 2,
+                        "numerical": 5,
+                        "mnemonic": 3,
+                        "graph": 1
+                      },
+                      "words": 4906,
+                      "read_minutes": 19,
+                      "book": {
+                        "file": "iesc110",
+                        "pages": [
+                          1,
+                          24
+                        ],
+                        "start_at": "10.1 Production of Sound",
+                        "end_before": "At a Glance",
+                        "drop": [
+                          "Exploration|Grade 9",
+                          "Sound Waves: Characteristics and Applications"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "10.1 Production of Sound",
+                            "notes": "How sound is produced"
+                          },
+                          {
+                            "at": "10.2 Propagation of Sound",
+                            "notes": "Sound needs a medium"
+                          },
+                          {
+                            "at": "10.3 Sound Waves",
+                            "notes": "Sound travels as a wave"
+                          },
+                          {
+                            "at": "10.4 Energy of Sound",
+                            "notes": "Sound carries energy"
+                          },
+                          {
+                            "at": "10.5 Graphical Representation",
+                            "notes": "Drawing a sound wave"
+                          },
+                          {
+                            "at": "10.6 Characteristics of a",
+                            "notes": "Wavelength, frequency and time period"
+                          },
+                          {
+                            "at": "10.6.2 Amplitude and intensity",
+                            "notes": "Amplitude and intensity"
+                          },
+                          {
+                            "at": "10.6.3 Speed of Sound",
+                            "notes": "Speed of sound"
+                          },
+                          {
+                            "at": "10.6.4 Human perception",
+                            "notes": "How we hear"
+                          },
+                          {
+                            "at": "10.7 Reflection of Sound",
+                            "notes": "Reflection of sound and the echo"
+                          },
+                          {
+                            "at": "10.7.2 Reverberation",
+                            "notes": "Reverberation and hall design"
+                          },
+                          {
+                            "at": "10.8 Ultrasonic and Infrasonic",
+                            "notes": "Ultrasound, infrasound and echolocation"
+                          }
+                        ]
+                      },
+                      "cards": 12,
+                      "mnemonics": 4
                     }
                   ]
                 },
@@ -345,10 +438,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 4,
-                "mustknow": 4,
-                "formulas": 4,
-                "questions": 4,
+                "notes": 5,
+                "mustknow": 5,
+                "formulas": 5,
+                "questions": 5,
                 "chapters": 13
               },
               "exam_mode": "built"
