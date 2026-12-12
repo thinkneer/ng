@@ -190,45 +190,6 @@
    "tip": "Use it only when another past action follows; for a single past action the simple past is enough."
   },
   {
-   "id": "patent",
-   "word": "patent",
-   "kind": "word",
-   "pos": "noun",
-   "say": "PAY-tunt or PAT-unt",
-   "short": "a government grant giving an inventor sole rights for some years",
-   "senses": [
-    {
-     "meaning": "A legal grant from a government that lets only the inventor make, use or sell an invention for a fixed number of years, in exchange for publishing how it works.",
-     "example": "Jacob Perkins took out a British patent for his ice machine in 1834.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "path-function",
-   "word": "path function",
-   "kind": "term",
-   "pos": "noun",
-   "say": "PATH FUNK-shun",
-   "short": "a quantity that depends on the route taken",
-   "senses": [
-    {
-     "meaning": "A quantity, such as heat or work, whose value depends on how a process is carried out, not just on the end states. Properties are point (state) functions.",
-     "example": "Work is a path function: two routes between the same states can need different work.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "boundary-work"
-   ]
-  },
-  {
    "id": "pathogen",
    "word": "pathogen",
    "kind": "term",
@@ -266,28 +227,6 @@
    ],
    "related": [
     "suffix"
-   ]
-  },
-  {
-   "id": "peltier-effect",
-   "word": "Peltier effect",
-   "kind": "term",
-   "pos": "noun",
-   "say": "PEL-tee-ay i-FEKT",
-   "short": "current through a junction of two materials cools or heats it",
-   "senses": [
-    {
-     "meaning": "When current flows through a junction of two dissimilar conductors, heat is absorbed at one junction and released at the other; reversing the current swaps them. It is the basis of thermoelectric coolers.",
-     "example": "A car cool box uses the Peltier effect to chill drinks.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "seebeck-effect",
-    "figure-of-merit"
    ]
   },
   {
@@ -366,14 +305,6 @@
    "say": "per-PET-yoo-ul MOH-shun muh-SHEEN",
    "short": "an impossible machine that makes energy from nothing",
    "senses": [
-    {
-     "meaning": "A device claimed to run for ever or give work without a matching energy input. One of the first kind would break the first law; one of the second kind would turn heat fully into work, breaking the second law.",
-     "example": "The inventor's fan-driven generator was a perpetual motion machine and could never work.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    },
     {
      "meaning": "An imagined machine that would keep running and doing work forever without any fuel; impossible, because friction always turns some energy into heat.",
      "example": "Every perpetual motion machine design slows down and stops.",
@@ -519,24 +450,6 @@
    ]
   },
   {
-   "id": "photovoltaic",
-   "word": "photovoltaic",
-   "kind": "term",
-   "pos": "noun",
-   "say": "FOH-toh-vol-TAY-ik",
-   "short": "turning sunlight directly into electricity",
-   "senses": [
-    {
-     "meaning": "Producing direct-current electricity from sunlight in semiconductor cells; photovoltaic panels can run a DC compressor for solar refrigeration.",
-     "example": "The clinic's vaccine fridge runs on photovoltaic panels.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ]
-  },
-  {
    "id": "phrasal-verb",
    "word": "phrasal verb",
    "kind": "grammar",
@@ -611,28 +524,6 @@
    "related": [
     "stamen",
     "ovule"
-   ]
-  },
-  {
-   "id": "pitot-tube",
-   "word": "pitot tube",
-   "kind": "term",
-   "pos": "noun",
-   "say": "PEE-toh TYOOB",
-   "short": "a tube facing the flow that measures air velocity",
-   "senses": [
-    {
-     "meaning": "An L-shaped probe whose nose hole faces the flow and reads total pressure, with side holes reading static pressure; the difference is the velocity pressure, from which V = √(2p_v/ρ).",
-     "example": "The balancer pushed the pitot tube through test holes to traverse the duct.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "velocity-pressure",
-    "manometer"
    ]
   },
   {
@@ -894,28 +785,6 @@
    ]
   },
   {
-   "id": "polytropic",
-   "word": "polytropic",
-   "kind": "term",
-   "pos": "adjective",
-   "say": "pol-ee-TROP-ik",
-   "short": "following pVⁿ = constant",
-   "senses": [
-    {
-     "meaning": "Describes a process obeying pVⁿ = constant. The exponent n picks the process: 0 constant pressure, 1 isothermal, γ adiabatic, infinity constant volume.",
-     "example": "Real compression is polytropic with n between 1 and γ.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "adiabatic",
-    "isothermal"
-   ]
-  },
-  {
    "id": "position",
    "word": "position",
    "kind": "term",
@@ -1025,28 +894,6 @@
    "related": [
     "watt",
     "horsepower"
-   ]
-  },
-  {
-   "id": "prandtl-number",
-   "word": "Prandtl number",
-   "kind": "term",
-   "pos": "noun",
-   "say": "PRANT-ul NUM-ber",
-   "short": "ratio of momentum diffusivity to heat diffusivity, μcₚ/k",
-   "senses": [
-    {
-     "meaning": "A dimensionless property of a fluid alone, linking its velocity and temperature fields. About 0.7 for air and 5–7 for water near room temperature.",
-     "example": "Because water's Prandtl number is high, its thermal boundary layer is thinner than its velocity boundary layer.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "reynolds-number",
-    "nusselt-number"
    ]
   },
   {
@@ -1313,29 +1160,6 @@
    ]
   },
   {
-   "id": "psychrometrics",
-   "word": "psychrometrics",
-   "kind": "term",
-   "pos": "noun",
-   "say": "sy-kroh-MET-riks",
-   "short": "the science of moist air: temperature, humidity and their heat",
-   "senses": [
-    {
-     "meaning": "The study of air mixed with water vapour: its temperature, humidity, dew point and heat content, and how they change when air is heated, cooled, wetted or dried.",
-     "example": "Carrier's 1911 paper put psychrometrics on a firm footing for engineers.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "humidity",
-    "dew-point",
-    "wet-bulb-temperature"
-   ]
-  },
-  {
    "id": "pull-through",
    "word": "pull through",
    "kind": "phrase",
@@ -1411,46 +1235,6 @@
    "opposites": [
     "mild",
     "bland"
-   ]
-  },
-  {
-   "id": "punkah",
-   "word": "punkah",
-   "kind": "word",
-   "pos": "noun",
-   "say": "PUNG-kuh",
-   "short": "a large cloth fan hung from the ceiling and pulled by a rope",
-   "senses": [
-    {
-     "meaning": "A large fan of cloth on a frame, hung from the ceiling and swung back and forth by a rope, used in India before electric fans.",
-     "example": "The punkah-puller sat outside the door, tugging the rope all afternoon.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "pure-substance",
-   "word": "pure substance",
-   "kind": "term",
-   "pos": "noun",
-   "say": "PYOOR SUB-stunss",
-   "short": "one fixed chemical make-up in every phase",
-   "senses": [
-    {
-     "meaning": "A substance whose chemical composition is the same throughout and stays the same as it changes phase, such as water or a single refrigerant like R-134a.",
-     "example": "A mixture of liquid and vapour R-134a is still a pure substance, because both phases are the same chemical.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "saturation-temperature",
-    "critical-point"
    ]
   }
  ]

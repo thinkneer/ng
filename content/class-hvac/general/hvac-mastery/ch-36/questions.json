@@ -1,0 +1,647 @@
+[
+ {
+  "id": "hv-36-q01",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On the Gulf coast, which design condition usually sizes a fresh-air handling unit's cooling coil?",
+  "options": [
+   "The highest dry-bulb day",
+   "The most humid (highest dew point) day",
+   "The coldest winter night",
+   "The indoor design condition"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The humid day carries more enthalpy per kg of outdoor air, mostly as water vapour, so it sets the coil load and the condensate."
+ },
+ {
+  "id": "hv-36-q02",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Outdoor air at 35 °C with a 30 °C dew point has an enthalpy of about 105 kJ/kg; air at 46 °C and 29 °C wet-bulb about 94 kJ/kg. The cooler air has more enthalpy because it",
+  "options": [
+   "is denser",
+   "holds more water vapour, each kg carrying about 2.5 MJ of latent heat",
+   "has a higher specific heat of dry air",
+   "is closer to the room temperature"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** About 27 g/kg against 18 g/kg of vapour: the extra 9 g/kg carries roughly 22 kJ/kg of latent heat."
+ },
+ {
+  "id": "hv-36-q03",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "By the ASHRAE 62.1 ventilation rate procedure, an office zone of 80 m² with 12 people and $E_z = 1.0$ needs",
+  "options": [
+   "30 L/s",
+   "24 L/s",
+   "54 L/s",
+   "96 L/s"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 54 L/s.** $2.5 \\times 12 + 0.3 \\times 80 = 30 + 24 = 54$ L/s."
+ },
+ {
+  "id": "hv-36-q04",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A chiller plant runs at 0.85 kW/TR. Its COP is about",
+  "options": [
+   "2.4",
+   "3.0",
+   "4.1",
+   "5.9"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $3.517/0.85 = 4.14$."
+ },
+ {
+  "id": "hv-36-q05",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Which is mandatory for every new building in Dubai under Al Sa'fat?",
+  "options": [
+   "Bronze Sa'fa",
+   "Silver Sa'fa",
+   "Golden Sa'fa",
+   "Platinum Sa'fa"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Silver is mandatory; Golden and Platinum are optional for owners who want more (Dubai Municipality)."
+ },
+ {
+  "id": "hv-36-q06",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Who regulates district cooling providers in Dubai under Executive Council Resolution No. 6 of 2021?",
+  "options": [
+   "Dubai Municipality",
+   "The Regulatory and Supervisory Bureau (RSB)",
+   "The federal ministry that issues UAE.S 5010",
+   "Civil defence"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) RSB**, which licenses providers and approves the tariff system."
+ },
+ {
+  "id": "hv-36-q07",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does a supertall tower split its chilled water into zones with plate heat exchangers?",
+  "options": [
+   "To raise the chilled-water temperature on purpose",
+   "To keep each loop's static pressure within the rating of pipes, valves and coils",
+   "To meter each tenant",
+   "To remove air from the water"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Each 100 m of water adds about 9.8 bar; a single loop would overload the equipment at the bottom."
+ },
+ {
+  "id": "hv-36-q08",
+  "chapter": "ch-36",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Qatar 2022's stadium cooling worked mainly by",
+  "options": [
+   "chilling the whole bowl volume for a day before each match",
+   "cooling the occupied zone through stand grilles and pitch-side nozzles, with recirculation",
+   "evaporative misting of the pitch",
+   "radiant cooling panels in the roof"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Spot cooling of stands and pitch, air drawn back, re-cooled, filtered and supplied again (FIFA)."
+ },
+ {
+  "id": "hv-36-q09",
+  "chapter": "ch-36",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A FAHU sized on the hottest Gulf day can be undersized on a humid day.<br>**Reason (R):** On the coast the humid design day carries higher enthalpy than the hot design day.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** R explains A: the coil load is mass flow times enthalpy drop."
+ },
+ {
+  "id": "hv-36-q10",
+  "chapter": "ch-36",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A chiller rated 0.55 kW/TR gives a plant of 0.55 kW/TR.<br>**Reason (R):** Plant kW/TR includes chilled-water pumps, condenser pumps and cooling-tower fans as well as the chillers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the plant figure is always higher. R is true."
+ },
+ {
+  "id": "hv-36-q11",
+  "chapter": "ch-36",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Condensate from Gulf cooling coils is worth collecting for reuse.<br>**Reason (R):** Coil condensate is distilled-quality water produced in large volumes on humid days.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** About 70 L/h per 1000 L/s of fresh air on a humid day; Burj Khalifa irrigates its park with it."
+ },
+ {
+  "id": "hv-36-q12",
+  "chapter": "ch-36",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give two reasons why part-load efficiency matters more than full-load efficiency for a Gulf chiller plant.",
+  "hint": "Think about how many hours a year the plant runs and how many of those are at the peak.",
+  "model_answer": "**Approach:** count hours, not peaks.\n\n1. Cooling runs <u>nearly all year</u>, so most of the energy is used in the many hours away from the peak.\n2. Plants have several chillers and are sized for the design day plus standby, so each machine spends <mark>most of its hours at part load</mark>.\n\n**Check:** the IPLV weighting (Ch 37) gives only 1 % to full load.\n\n**Where people slip:** comparing brochures only at 100 % load.\n\n:::tip A complete answer shows\n- cooling runs nearly all year, so hours matter more than the peak\n- most of those hours are at part load because of design-day sizing, standby and staging\n:::",
+  "scheme": [
+   {
+    "step": "Cooling runs nearly all year",
+    "marks": 1
+   },
+   {
+    "step": "Most hours are at part load because of sizing and staging",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q13",
+  "chapter": "ch-36",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "State the ASHRAE 62.1 ventilation rate procedure for one zone and say what $E_z$ allows for.",
+  "hint": "Two contributions, one divisor.",
+  "model_answer": "$$V_{bz} = R_pP_z + R_aA_z$$\n\n$$V_{oz} = V_{bz}/E_z$$\n\n<u>$R_p$</u> per person and <u>$R_a$</u> per m² cover pollutants from people and from the building. <mark>$E_z$ is the zone air-distribution effectiveness</mark>: how well supply air reaches the breathing zone (1.0 for cool air from the ceiling).\n\n**Where people slip:** forgetting $E_z$ for warm air supplied from the ceiling, where it falls below 1.\n\n:::tip A complete answer shows\n- $V_{bz}=R_pP_z+R_aA_z$ and $V_{oz}=V_{bz}/E_z$\n- $E_z$ as air-distribution effectiveness, with the warm-air case\n:::",
+  "scheme": [
+   {
+    "step": "Both equations",
+    "marks": 1
+   },
+   {
+    "step": "Meaning of Ez",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q14",
+  "chapter": "ch-36",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Convert 0.60 kW/TR to COP and EER.",
+  "hint": "1 TR = 3.517 kW = 12 000 Btu/h.",
+  "model_answer": "**Approach:** both are cooling out over power in.\n\n$$\\text{COP} = \\frac{3.517}{0.60} = 5.86$$\n\n$$\\text{EER} = \\frac{12}{0.60} = 20.0\\ \\text{Btu/Wh}$$\n\n**Check:** EER/COP = 3.412 (Btu/h per W): $20.0/5.86 = 3.41$. ✓\n\n:::tip A complete answer shows\n- COP = 3.517 / (kW/TR) and EER = 12 / (kW/TR)\n- both answers with units\n:::\n\n**Where people slip:** using 3.412 in place of 3.517 (that converts EER to COP, not kW/TR).",
+  "scheme": [
+   {
+    "step": "COP 5.86",
+    "marks": 1
+   },
+   {
+    "step": "EER 20.0",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q15",
+  "chapter": "ch-36",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Name the authority or rule that answers each: (a) the minimum green rating of a new Dubai building, (b) the minimum rating of a new Abu Dhabi building.",
+  "hint": "One is Dubai Municipality's, one is Abu Dhabi's Pearl system.",
+  "model_answer": "(a) <u>Al Sa'fat</u>: <mark>Silver Sa'fa</mark> is mandatory for all new buildings (it replaced the Green Building Regulations from 19 October 2020).\n\n(b) <u>Estidama Pearl Rating System</u>: <mark>1 Pearl</mark> for all new development; 2 Pearls for government buildings.\n\n:::tip A complete answer shows\n- Al Sa'fat, Silver, mandatory for new Dubai buildings\n- Estidama Pearl Rating, 1 Pearl (2 for government)\n:::\n\n**Where people slip:** naming the old Green Building Regulations, replaced in October 2020.",
+  "scheme": [
+   {
+    "step": "Al Sa'fat Silver",
+    "marks": 1
+   },
+   {
+    "step": "Estidama 1 Pearl",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q16",
+  "chapter": "ch-36",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A FAHU takes 2500 L/s of outdoor air at 35 °C with a 30 °C dew point (h = 105.0 kJ/kg, W = 27.2 g/kg, v = 0.911 m³/kg) and delivers it at 13 °C saturated (h = 36.6 kJ/kg, W = 9.3 g/kg). Find the coil load and the condensate in L/h.",
+  "hint": "Mass flow first, then the enthalpy and humidity-ratio differences.",
+  "model_answer": "**Given:** $\\dot V = 2.5$ m³/s, $v = 0.911$, $h_1 = 105.0$, $h_2 = 36.6$ kJ/kg, $W_1 = 0.0272$, $W_2 = 0.0093$<br>**To find:** $\\dot Q$, condensate\n\n$$\\dot m_a = \\frac{2.5}{0.911} = 2.744\\ \\text{kg/s}$$\n\n$$\\dot Q = 2.744 \\times 68.4 = 187.7\\ \\text{kW}$$\n\n$$\\boxed{\\dot Q \\approx 188\\ \\text{kW} = 53.4\\ \\text{TR}}$$\n\n$$\\dot m_w = 2.744 \\times 0.0179 = 0.0491\\ \\text{kg/s}$$\n\n$$\\boxed{\\approx 177\\ \\text{L/h}}$$\n\n**Check:** about 70 L/h per 1000 L/s, as the notes found. ✓\n\n**Where people slip:** using 1.2 kg/m³ (gives 3.0 kg/s, 9 % too high).\n\n:::tip A complete answer shows\n- mass flow from volume over specific volume\n- load from the enthalpy drop, in kW and TR\n- condensate from the moisture drop, in L/h\n:::",
+  "scheme": [
+   {
+    "step": "Mass flow 2.744 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Load about 188 kW (53 TR)",
+    "marks": 1
+   },
+   {
+    "step": "Condensate about 177 L/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q17",
+  "chapter": "ch-36",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The same 2500 L/s FAHU is checked on the hot design day: 46 °C, W = 18.4 g/kg, h = 93.7 kJ/kg, v = 0.931 m³/kg, leaving at 36.6 kJ/kg. Find the load and say by what percentage a coil sized on this day would be short on the humid day (188 kW).",
+  "hint": "Same method; then compare.",
+  "model_answer": "$$\\dot m_a = \\frac{2.5}{0.931} = 2.686\\ \\text{kg/s}$$\n\n$$\\dot Q = 2.686 \\times (93.7 - 36.6) = 153.4\\ \\text{kW}$$\n\nShortfall on the humid day:\n\n$$\\frac{188 - 153}{188} = 0.18$$\n\n<mark>About 18 % short</mark>, on the stickiest days of the year.\n\n**Where people slip:** assuming the hotter day must be the bigger load.\n\n:::tip A complete answer shows\n- mass flow at the hot day's specific volume\n- load from 93.7 − 36.6 kJ/kg\n- the shortfall as a percentage of the humid-day load\n:::",
+  "scheme": [
+   {
+    "step": "Mass flow 2.686 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Load about 153 kW",
+    "marks": 1
+   },
+   {
+    "step": "About 18 % short",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q18",
+  "chapter": "ch-36",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A closed chilled-water riser in a tower is 250 m high. Find the static pressure at its foot and explain, with one design response, why this matters.",
+  "hint": "$\\rho g H$, then compare with a 10.3 bar water box.",
+  "model_answer": "$$p = 1000 \\times 9.81 \\times 250 = 2.45\\ \\text{MPa}$$\n\n$$\\boxed{p \\approx 24.5\\ \\text{bar}}$$\n\nThat is more than twice a <u>standard 10.3 bar (150 psig) chiller water box</u>, before the pump head. Response: <mark>pressure-break heat exchangers</mark> split the riser into zones, as in Burj Khalifa (three elevations), or high-pressure-rated equipment is specified for the low zone.\n\n**Where people slip:** using gauge pump head alone and forgetting the static column.\n\n:::tip A complete answer shows\n- $p=\\rho gH$ worked to about 24.5 bar\n- a comparison with equipment pressure ratings\n- one design response: pressure-break exchangers or rated equipment\n:::",
+  "scheme": [
+   {
+    "step": "24.5 bar",
+    "marks": 1
+   },
+   {
+    "step": "Compared with equipment rating",
+    "marks": 1
+   },
+   {
+    "step": "Pressure break or rated equipment",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q19",
+  "chapter": "ch-36",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain how a district cooling customer meets the network at the energy transfer station and why return temperature matters to the bill.",
+  "hint": "What is in the ETS room, and what does the provider pay for?",
+  "model_answer": "1. The <u>energy transfer station</u> has plate heat exchangers, control valves and energy meters; the provider's water cools the building loop without mixing.\n2. The provider sizes pumps and pipes on flow. For a given load, flow is $\\dot Q/(c\\,\\Delta T)$, so <mark>a small ΔT (cold return) means more flow for the same cooling</mark>.\n3. Contracts therefore set a minimum return temperature or ΔT and may charge for poor performance; dirty coils, open bypasses and three-way valves are the usual causes.\n\n:::tip A complete answer shows\n- what the ETS holds: plate exchangers, control valve, energy meter\n- flow $=\\dot Q/(c\\,\\Delta T)$ linking ΔT to flow\n- the contract consequence and the usual causes of low ΔT\n:::\n\n**Where people slip:** blaming the district cooling plant for a low ΔT caused inside the building.",
+  "scheme": [
+   {
+    "step": "What the ETS contains",
+    "marks": 1
+   },
+   {
+    "step": "Flow = Q/(cΔT)",
+    "marks": 1
+   },
+   {
+    "step": "Contract consequence and causes",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q20",
+  "chapter": "ch-36",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 12-storey coastal office (each floor 1200 m², 120 people) uses one roof FAHU and FCUs. Using office rates $R_p = 2.5$, $R_a = 0.3$, $E_z = 1.0$ and the humid design point (105.0 kJ/kg, 27.2 g/kg, v 0.911) to coil-leaving 36.6 kJ/kg, 9.3 g/kg: (a) find the outdoor air for the building, (b) the FAHU coil load in kW and TR, (c) the condensate per day if the humid conditions held for 10 hours, (d) suggest one use for it.",
+  "hint": "Per floor first, then the building.",
+  "model_answer": "**(a)** Per floor: $2.5 \\times 120 + 0.3 \\times 1200 = 300 + 360 = 660$ L/s.\n\n$$\\text{Building} = 12 \\times 660 = 7920\\ \\text{L/s}$$\n\n**(b)**\n\n$$\\dot m_a = \\frac{7.92}{0.911} = 8.69\\ \\text{kg/s}$$\n\n$$\\dot Q = 8.69 \\times 68.4 = 594.6\\ \\text{kW}$$\n\n$$\\boxed{\\dot Q \\approx 595\\ \\text{kW} \\approx 169\\ \\text{TR}}$$\n\n**(c)**\n\n$$\\dot m_w = 8.69 \\times 0.0179 = 0.1556\\ \\text{kg/s}$$\n\nOver 10 h: $0.1556 \\times 36\\,000 = 5600$ kg, <mark>about 5.6 m³ a day</mark>.\n\n**(d)** Landscape irrigation or cooling-tower make-up (with treatment); green-building rules reward condensate recovery.\n\n**Check:** 7920 L/s × 70 L/h per 1000 L/s ≈ 554 L/h ≈ 5.5 m³ in 10 h. ✓\n\n:::tip A complete answer shows\n- outdoor air per floor from $R_pP_z+R_aA_z$, then for 12 floors\n- mass flow and coil load in kW and TR\n- daily condensate in m³\n- one sensible reuse of the condensate\n:::\n\n**Where people slip:** forgetting the area term $R_aA_z$, which is about a third of the air here.",
+  "scheme": [
+   {
+    "step": "660 L/s per floor, 7920 L/s total",
+    "marks": 1
+   },
+   {
+    "step": "Mass flow 8.69 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Load about 595 kW / 169 TR",
+    "marks": 1
+   },
+   {
+    "step": "About 5.6 m³ condensate",
+    "marks": 1
+   },
+   {
+    "step": "A sensible reuse",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q21",
+  "chapter": "ch-36",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain the five layers of rules a Gulf HVAC design answers to, with one example of a requirement or decision that belongs to each.",
+  "hint": "Standards, city codes, federal products, utility/district cooling, fire.",
+  "model_answer": "1. **Standards** (method): <u>ASHRAE 90.1</u> minimum efficiencies, <u>ASHRAE 62.1</u> outdoor air; AHRI equipment ratings; SMACNA ductwork. Use the edition the authority adopts.\n2. **City codes** (approval): Dubai's <u>Al Sa'fat</u> (Silver mandatory since 19 Oct 2020) and the Dubai Building Code 2021; Abu Dhabi's <u>Estidama</u> (1 Pearl, 2 for government).\n3. **Federal product rules**: <u>UAE.S 5010</u> energy labels, Part 1 small and Part 5 large air conditioners; an unregistered product cannot be supplied.\n4. **Utility and district cooling**: DEWA for power and water; <mark>RSB licenses district cooling in Dubai</mark> (Resolution 6 of 2021); DoE in Abu Dhabi.\n5. **Fire and life safety**: civil defence approves smoke control, stair pressurisation and fire dampers.\n\n**Where people slip:** treating a green rating as optional when its base level is mandatory.\n\n:::tip A complete answer shows\n- five layers: standards, city codes, federal product rules, utility regulators, fire and life safety\n- one real requirement or decision under each\n:::",
+  "scheme": [
+   {
+    "step": "Standards with example",
+    "marks": 1
+   },
+   {
+    "step": "City codes with example",
+    "marks": 1
+   },
+   {
+    "step": "Federal product rules",
+    "marks": 1
+   },
+   {
+    "step": "Utility / district cooling regulator",
+    "marks": 1
+   },
+   {
+    "step": "Fire and life safety",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q22",
+  "chapter": "ch-36",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "From the Burj Khalifa case, explain three engineering decisions in its cooling system and the principle behind each.",
+  "hint": "Plant, pressure, storage, water.",
+  "model_answer": "1. **A dedicated 42 000 TR district plant with 20 water-cooled centrifugal chillers** (Gulf News): large water-cooled machines run at low lift and high efficiency, and shared standby is cheaper than per-floor equipment.\n2. **Heat exchangers at three elevations**, each with its own pumps: <mark>static pressure is $\\rho g H$</mark>, about 10 bar per 100 m; zoning keeps each loop within equipment ratings, at the cost of about 1 K approach per break.\n3. **Ice-slurry thermal storage**: ice is made at night off-peak and melted at the afternoon peak or if a chiller fails (Alfa Laval), so the plant can be smaller and has a backup.\n\nA fourth worth naming: **condensate recovery**, about 15 million gallons a year for the park.\n\n**Where people slip:** saying the heat exchangers 'add cooling'; they only pass it, a little warmer.\n\n:::tip A complete answer shows\n- the central water-cooled plant and why it beats unitary units at that scale\n- pressure zones from $\\rho gH$\n- thermal storage and what it buys the plant\n:::",
+  "scheme": [
+   {
+    "step": "Central water-cooled plant and why",
+    "marks": 2
+   },
+   {
+    "step": "Pressure zones with ρgH",
+    "marks": 2
+   },
+   {
+    "step": "Thermal storage purpose",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q23",
+  "chapter": "ch-36",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A consultant's design basis for a coastal hotel lists one outdoor condition, 46 °C DB / 29 °C WB, for all equipment. The FAHUs serve 6000 L/s of outdoor air. A colleague says the humid design day is 35 °C with a 30 °C dew point (h = 105.0 kJ/kg, v = 0.911).*",
+  "hint": "Same air flow, two enthalpies, two specific volumes.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the FAHU load on the hot day (h = 93.7, v = 0.931) to 36.6 kJ/kg.",
+    "marks": 1,
+    "model_answer": "$6/0.931 = 6.445$ kg/s; $6.445 \\times 57.1 = 368$ kW.",
+    "scheme": [
+     {
+      "step": "368 kW",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the load on the humid day.",
+    "marks": 1,
+    "model_answer": "$6/0.911 = 6.586$ kg/s; $6.586 \\times 68.4 = 450$ kW.",
+    "scheme": [
+     {
+      "step": "450 kW",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "By how much is the design basis short?",
+    "marks": 1,
+    "model_answer": "$450 - 368 = 82$ kW, about 18 %.",
+    "scheme": [
+     {
+      "step": "82 kW, 18 %",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "What should the engineer ask for?",
+    "marks": 1,
+    "model_answer": "A second, humid design point (highest dew point with coincident dry-bulb) for all fresh-air equipment and drains, written into the design basis.",
+    "scheme": [
+     {
+      "step": "Two design points",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "**(i)** $\\dot m_a = 6/0.931 = 6.445$ kg/s; $\\dot Q = 6.445 \\times 57.1 = 368$ kW.\n\n**(ii)** $\\dot m_a = 6/0.911 = 6.586$ kg/s; $\\dot Q = 6.586 \\times 68.4 =$ <mark>450 kW</mark>.\n\n**(iii)** 82 kW short, about 18 %.\n\n**(iv)** Add the humid design point to the design basis for FAHUs, dehumidification and condensate drains.\n\n:::tip A complete answer shows\n- the load at the hot design point\n- the load at the humid design point\n- the shortfall in kW and percent\n- a fix to the design basis\n:::\n\n**Where people slip:** treating the hottest day as the largest load for outdoor-air equipment."
+ },
+ {
+  "id": "hv-36-q24",
+  "chapter": "ch-36",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A facility manager compares two quotations for a 1000 TR chiller: A at 0.62 kW/TR, B at 0.52 kW/TR (both at the same rating conditions). The plant runs 4000 equivalent full-load hours a year and electricity costs 0.38 AED/kWh (assumed).*",
+  "hint": "Power = TR × kW/TR; energy = power × hours.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the power of each chiller at full load.",
+    "marks": 1,
+    "model_answer": "A: 620 kW; B: 520 kW.",
+    "scheme": [
+     {
+      "step": "620 and 520 kW",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the yearly energy difference.",
+    "marks": 1,
+    "model_answer": "$100 \\times 4000 = 400\\,000$ kWh.",
+    "scheme": [
+     {
+      "step": "400 MWh",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the yearly cost difference.",
+    "marks": 1,
+    "model_answer": "$400\\,000 \\times 0.38 = 152\\,000$ AED.",
+    "scheme": [
+     {
+      "step": "AED 152 000",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Why might the comparison still be wrong?",
+    "marks": 1,
+    "model_answer": "Full-load kW/TR only; most hours are at part load (compare IPLV at Gulf conditions) and plant pumps and towers differ.",
+    "scheme": [
+     {
+      "step": "Part load and plant effects",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "**(i)** A: $1000 \\times 0.62 = 620$ kW; B: 520 kW.\n\n**(ii)** $100\\ \\text{kW} \\times 4000\\ \\text{h} = 400$ MWh a year.\n\n**(iii)** $400\\,000 \\times 0.38 =$ <mark>AED 152 000 a year</mark> (at the assumed tariff).\n\n**(iv)** Gulf plants spend most hours at part load: compare part-load values (IPLV/NPLV at local conditions) and the whole plant, not one full-load number.\n\n:::tip A complete answer shows\n- the kW drawn by each machine at full load\n- annual kWh difference over the equivalent full-load hours\n- the cost at the stated tariff\n- why part-load values decide the choice\n:::\n\n**Where people slip:** comparing quotations at different rating conditions."
+ },
+ {
+  "id": "hv-36-q25",
+  "chapter": "ch-36",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A 300 m mixed-use tower is to be served from a basement plant. Pipes, valves and coils are rated 16 bar; chiller water boxes 10.3 bar. The pump adds 4 bar.*",
+  "hint": "0.0981 bar per metre of water.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the static pressure from 300 m of water.",
+    "marks": 1,
+    "model_answer": "$9810 \\times 300 = 2.94$ MPa ≈ 29.4 bar.",
+    "scheme": [
+     {
+      "step": "29.4 bar",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What maximum zone height keeps the 16 bar components safe with the pump head?",
+    "marks": 1,
+    "model_answer": "$(16 - 4)/0.0981 \\approx 122$ m.",
+    "scheme": [
+     {
+      "step": "About 120 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How many pressure zones would you propose?",
+    "marks": 1,
+    "model_answer": "Three zones of about 100 m each, with heat-exchanger stations.",
+    "scheme": [
+     {
+      "step": "Three zones",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iv",
+    "stem": "Name the penalty of each pressure break and one design response.",
+    "marks": 1,
+    "model_answer": "About 1 K approach per exchanger; select upper-zone coils for warmer chilled water or lower the plant supply temperature.",
+    "scheme": [
+     {
+      "step": "Approach penalty and response",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "**(i)** 29.4 bar static.\n\n**(ii)** $(16-4)/0.0981 \\approx 122$ m per zone.\n\n**(iii)** <mark>Three zones</mark> of roughly 100 m.\n\n**(iv)** Each plate heat exchanger costs about 1 K; upper coils are selected for the warmer water. Chillers in the basement stay on the lowest zone, within 10.3 bar if the static over them is kept low.\n\n:::tip A complete answer shows\n- static pressure at the foot of the riser\n- a comparison with the 16 bar and 10.3 bar ratings\n- a zoning scheme with pressure-break exchangers\n- the temperature penalty of each exchanger\n:::\n\n**Where people slip:** adding pump pressure only at the top of the riser instead of at the foot."
+ }
+]

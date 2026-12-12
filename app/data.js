@@ -1,6 +1,17 @@
 // Data access: index.json (built), classes.json and chapter content. All relative to the app root.
-import { subjectAllowed } from './access.js';
+import { subjectAllowed, classVisible } from './access.js';
 const cache = new Map();
+const visibleCache = new WeakMap();
+/** The built index without the classes this member may not see (admin-only classes, CLAUDE.md §1b). */
+function visibleIndex(idx) {
+  if (idx.classes.every((c) => classVisible(c.id))) return idx;
+  const key = idx.classes.filter((c) => !classVisible(c.id)).map((c) => c.id).join();
+  const hit = visibleCache.get(idx);
+  if (hit?.key === key) return hit.idx;
+  const out = { ...idx, classes: idx.classes.filter((c) => classVisible(c.id)) };
+  visibleCache.set(idx, { key, idx: out });
+  return out;
+}
 
 async function getJSON(path) {
   if (cache.has(path)) return cache.get(path);
@@ -21,7 +32,7 @@ async function getText(path) {
 }
 
 export const data = {
-  index: () => getJSON('data/index.json'),
+  index: () => getJSON('data/index.json').then(visibleIndex),
   classes: () => getJSON('data/classes.json'),
   exams: (cls, year) => getJSON(`data/exams/class-${cls}-${year}.json`),
   plan: (cls, year) => getJSON(`data/plans/class-${cls}-${year}.json`),

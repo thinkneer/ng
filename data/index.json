@@ -7261,6 +7261,7 @@
       "name": "HVAC",
       "board_year": false,
       "status": "live",
+      "visibility": "admin",
       "streams": [
         {
           "id": "general",
@@ -7898,6 +7899,205 @@
                       "question_types": {}
                     }
                   ]
+                },
+                {
+                  "id": "H",
+                  "name": "Gulf practice: products, plants and site",
+                  "colour": "0E7C86",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-36",
+                      "number": 36,
+                      "title": "Designing for the Gulf: climate, codes and landmark projects",
+                      "unit": "H",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Gulf practice: depth, not marks",
+                      "summary": "Hot vs humid design days · FAHU load and condensate · ASHRAE 62.1 outdoor air · Al Sa'fat, Estidama, UAE.S 5010, RSB · kW/TR and COP · Burj Khalifa pressure zones · Empower, Tabreed, Expo 2020 · Qatar stadium spot cooling · the project chain",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 3,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "figure": 2,
+                        "numerical": 4,
+                        "fill": 1,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "graph": 1,
+                        "draw": 1,
+                        "steps": 1
+                      },
+                      "words": 4212,
+                      "read_minutes": 16,
+                      "cards": 11,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-37",
+                      "number": 37,
+                      "title": "Chillers for 50 °C: air- and water-cooled, screw, centrifugal and magnetic-bearing",
+                      "unit": "H",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Gulf practice: depth, not marks",
+                      "summary": "Data sheets and AHRI 550/590 · IPLV · lift and Carnot COP · air- vs water-cooled in the Gulf · tower make-up and TSE · scroll, screw, centrifugal, surge · magnetic-bearing chillers · low-GWP refrigerants and safety classes · selection steps · summer faults",
+                      "questions": 22,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 4,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 3,
+                        "figure": 2,
+                        "graph": 1,
+                        "compare": 2,
+                        "derive": 1,
+                        "mnemonic": 2,
+                        "explain": 2,
+                        "fill": 1,
+                        "steps": 2
+                      },
+                      "words": 3156,
+                      "read_minutes": 12,
+                      "cards": 11,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-38",
+                      "number": 38,
+                      "title": "Chilled-water plants: pumping, ΔT, thermal storage and optimisation",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-39",
+                      "number": 39,
+                      "title": "District cooling in the GCC: plants, networks, ETS and tariffs",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-40",
+                      "number": 40,
+                      "title": "AHUs and FAHUs: anatomy, selection and heat recovery for humid fresh air",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-41",
+                      "number": 41,
+                      "title": "FCUs, VAV and terminal units: selection, control and noise",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-42",
+                      "number": 42,
+                      "title": "Fans and ductwork in practice: selection, leakage and fan arrays",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-43",
+                      "number": 43,
+                      "title": "BMS and BACnet: architecture, points lists and integration",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-44",
+                      "number": 44,
+                      "title": "Sequences of operation and chiller-plant optimisation",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-45",
+                      "number": 45,
+                      "title": "Submittals, factory tests and technical compliance",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-46",
+                      "number": 46,
+                      "title": "Testing, adjusting, balancing and commissioning",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-47",
+                      "number": 47,
+                      "title": "Site problems and failures: a Gulf casebook",
+                      "unit": "H",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
                 }
               ],
               "colour": "1F6FB2",
@@ -7915,11 +8115,11 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
-                "chapters": 35
+                "notes": 8,
+                "mustknow": 8,
+                "formulas": 8,
+                "questions": 8,
+                "chapters": 47
               },
               "exam_mode": "built"
             },

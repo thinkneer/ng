@@ -8,35 +8,47 @@ import { parseHash } from './router.js';
 
 const BASE = new URL('../data/', import.meta.url).href;
 const letters = new Map();
-let indexP = null;
+const indexes = new Map();
+/** Word books: the one Dictionary, and the HVAC glossary (admin only, admin decision 12 Dec 2026; built from
+ *  data/glossary/hvac/<letter>.json). Pages of the HVAC class link their [[words]] to the glossary. */
+export const BOOKS = {
+  dictionary: { dir: 'dictionary', index: 'dictionary-index.json', route: '#/dictionary', title: 'Dictionary' },
+  hvac: { dir: 'glossary/hvac', index: 'glossary/hvac-index.json', route: '#/glossary', title: 'HVAC glossary' },
+};
+/** Which word book a class's notes link to. */
+export const bookFor = (classId) => (String(classId) === 'hvac' ? 'hvac' : 'dictionary');
 
 export const KINDS = { quote: 'Great line', word: 'Word', phrase: 'Phrase', idiom: 'Idiom', literary: 'Literary term', grammar: 'Grammar', term: 'Subject term' };
 
 /** All entries of one letter (cached). */
-async function letter(l) {
-  if (!letters.has(l)) {
-    const p = fetch(`${BASE}dictionary/${l}.json`).then((r) => (r.ok ? r.json() : { entries: [] })).then((d) => d.entries || []);
-    p.catch(() => letters.delete(l));
-    letters.set(l, p);
+async function letter(l, book = 'dictionary') {
+  const key = `${book}/${l}`;
+  if (!letters.has(key)) {
+    const p = fetch(`${BASE}${BOOKS[book].dir}/${l}.json`).then((r) => (r.ok ? r.json() : { entries: [] })).then((d) => d.entries || []);
+    p.catch(() => letters.delete(key));
+    letters.set(key, p);
   }
-  return letters.get(l);
+  return letters.get(key);
 }
-export async function getEntry(id) {
+export async function getEntry(id, book = 'dictionary') {
   if (!/^[a-z]/.test(id || '')) return null;
-  return (await letter(id[0]).catch(() => [])).find((e) => e.id === id) || null;
+  return (await letter(id[0], book).catch(() => [])).find((e) => e.id === id) || null;
 }
-/** The search index: every entry, small fields only. */
-export function getIndex() {
-  indexP ||= fetch(`${BASE}dictionary-index.json`).then((r) => r.json()).then((d) => d.entries || []);
-  indexP.catch(() => { indexP = null; });
-  return indexP;
+/** The search index of a word book: every entry, small fields only. */
+export function getIndex(book = 'dictionary') {
+  if (!indexes.has(book)) {
+    const p = fetch(`${BASE}${BOOKS[book].index}`).then((r) => r.json()).then((d) => d.entries || []);
+    p.catch(() => indexes.delete(book));
+    indexes.set(book, p);
+  }
+  return indexes.get(book);
 }
 /** The sense that fits the page the student is on (same subject), else the first. */
 export function senseFor(e, subject) {
   return e.senses.find((s) => s.subject && s.subject === subject) || e.senses.find((s) => !s.subject) || e.senses[0];
 }
 
-const SUBJECT_NAMES = { english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi' };
+const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi' };
 export const subjectName = (id) => SUBJECT_NAMES[id] || id;
 
 /** One entry as HTML: used by the sheet (compact) and the entry page (full). */
@@ -76,11 +88,13 @@ function quoteHtml(e) {
 
 /** Tap on a linked word in the notes. */
 export async function showWord(id) {
-  const subject = parseHash().subjectId;
-  const e = await getEntry(id).catch(() => null);
+  const { subjectId: subject, classId } = parseHash();
+  const book = bookFor(classId);
+  const B = BOOKS[book];
+  const e = await getEntry(id, book).catch(() => null);
   const content = e
-    ? `${entryHtml(e, { subject })}<a class="btn btn--secondary btn--block mt-4" href="#/dictionary/${esc(e.id)}">${icon('book')}<span>Open in Dictionary</span></a>`
-    : `<p class="t-2">${navigator.onLine ? 'This word is not in the Dictionary yet.' : 'You are offline and this word is not saved yet.'}</p><a class="btn btn--secondary btn--block mt-4" href="#/dictionary">${icon('book')}<span>Open the Dictionary</span></a>`;
-  const sheet = openSheet({ title: 'Dictionary', content });
-  sheet.el.addEventListener('click', (ev) => { if (ev.target.closest('a[href^="#/dictionary"]')) sheet.close(); });
+    ? `${entryHtml(e, { subject })}<a class="btn btn--secondary btn--block mt-4" href="${B.route}/${esc(e.id)}">${icon('book')}<span>Open in ${esc(B.title)}</span></a>`
+    : `<p class="t-2">${navigator.onLine ? `This word is not in the ${esc(B.title)} yet.` : 'You are offline and this word is not saved yet.'}</p><a class="btn btn--secondary btn--block mt-4" href="${B.route}">${icon('book')}<span>Open the ${esc(B.title)}</span></a>`;
+  const sheet = openSheet({ title: B.title, content });
+  sheet.el.addEventListener('click', (ev) => { if (ev.target.closest(`a[href^="${B.route}"]`)) sheet.close(); });
 }

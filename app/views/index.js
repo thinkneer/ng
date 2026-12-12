@@ -1,7 +1,7 @@
 // Views load on demand: a chapter page fetches chapter.js and what it uses, not all twenty screens.
 import { emptyState } from '../ui.js';
 
-const ROUTE_MODULE = { streams: 'classes', 'subjects-of': 'classes', locked: 'classes', subjects: 'classes', about: 'more', request: 'signin', access: 'signin', login: 'signin', awaiting: 'signin', reset: 'signin' };
+const ROUTE_MODULE = { streams: 'classes', 'subjects-of': 'classes', locked: 'classes', subjects: 'classes', about: 'more', glossary: 'dictionary', request: 'signin', access: 'signin', login: 'signin', awaiting: 'signin', reset: 'signin' };
 /** Start fetching a route's code now (while the session is checked), without running it. */
 export function prefetchView(name) { const load = L[ROUTE_MODULE[name] || name]; if (load) load().catch(() => {}); }
 
@@ -54,6 +54,7 @@ export const views = {
   cards: lazy(L.cards, 'cardsRoute'),
   mind: lazy(L.mind, 'mind'),
   dictionary: lazy(L.dictionary, 'dictionary'),
+  glossary: lazy(L.dictionary, 'glossary'),
   library: lazy(L.library, 'library'),
   books: lazy(L.books, 'booksRoute'),
   students: lazy(L.students, 'students'),

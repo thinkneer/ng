@@ -130,7 +130,39 @@
         "Why one room in a building is always too cold, traced to air distribution or control"
       ],
       "checkpoint": "Design the air side for the room in the previous checkpoint: coil, fan, main duct and two branches, diffuser throw. Then estimate annual energy use and name the one change you would make first to cut it."
+    },
+    {
+      "id": "gulf-practice",
+      "title": "Gulf practice: products, plants and site",
+      "goal": "You can select, specify, commission and troubleshoot the chillers, air-side equipment and controls of a Gulf project, for 50 °C design days, dust, humidity and district cooling.",
+      "chapters": [
+        "ch-36",
+        "ch-37",
+        "ch-38",
+        "ch-39",
+        "ch-40",
+        "ch-41",
+        "ch-42",
+        "ch-43",
+        "ch-44",
+        "ch-45",
+        "ch-46",
+        "ch-47"
+      ],
+      "learn": [
+        "Gulf design conditions, Al Sa'fat, Estidama and the UAE rules, and what landmark projects did about them",
+        "Chillers at high ambient: lift, surge, part load, refrigerants, condenser water quality and treated sewage effluent",
+        "Air side for humid outdoor air: fresh-air units, heat recovery, FCUs, VAV, fans and ducts",
+        "District cooling, BMS and BACnet, sequences of operation and chiller-plant optimisation",
+        "Submittals, testing and balancing, commissioning and the faults that show up on site"
+      ],
+      "solve": [
+        "Whether a chiller selection still holds its capacity and efficiency on a 50 °C afternoon",
+        "The latent load a fresh-air unit must take out before the space ever sees the air",
+        "Why a plant runs at a low delta-T, traced to valves, coils and control sequences"
+      ],
+      "checkpoint": "A tower in Dubai is served by district cooling through an energy-transfer station. On a humid August evening the upper floors are warm and the plant reports a low delta-T. From first principles, list what you would check from the plate heat exchanger to the room, in order, and show with a calculation how a 2 K fall in delta-T changes the chilled-water flow the building draws."
     }
-  ],
+],
   "paper": "Keep one notebook for this book only. Every deep problem you solve goes in it with its one-line approach at the top. Once a month, pick one at random and solve it again from a blank page."
 }

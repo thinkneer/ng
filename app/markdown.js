@@ -91,9 +91,10 @@ const WORD_LINK = /\[\[([^\]\n|]+?)(?:\|([^\]\n]+?))?\]\]/g;
 export const wordId = (s) => s.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 function wordLinks(src) {
   if (!src.includes('[[')) return src;
+  const base = /^#\/hvac(\/|$)/.test(location.hash) ? '#/glossary' : '#/dictionary'; // HVAC pages link to the HVAC glossary
   return src.split(/(`[^`\n]*`)/).map((part, i) => (i % 2 ? part : part.replace(WORD_LINK, (m, shown, id) => {
     const w = wordId(id || shown);
-    return w ? `<a class="dw" href="#/dictionary/${w}" data-w="${w}">${escapeHtml(shown.trim())}</a>` : m;
+    return w ? `<a class="dw" href="${base}/${w}" data-w="${w}">${escapeHtml(shown.trim())}</a>` : m;
   }))).join('');
 }
 

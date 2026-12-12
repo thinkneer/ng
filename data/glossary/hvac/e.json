@@ -1,0 +1,287 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "e",
+ "entries": [
+  {
+   "id": "ejector",
+   "word": "ejector",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-JEK-ter",
+   "short": "a jet pump that uses a fast fluid jet to suck and compress another fluid",
+   "senses": [
+    {
+     "meaning": "A device with no moving parts in which a high-velocity jet from a nozzle entrains a second fluid and then slows in a diffuser, raising its pressure.",
+     "example": "The steam ejector kept the flash chamber at about 1 kPa.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "steam-jet-refrigeration"
+   ]
+  },
+  {
+   "id": "electromagnetic-spectrum",
+   "word": "electromagnetic spectrum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-lek-troh-mag-NET-ik SPEK-trum",
+   "short": "the whole family of light-like waves, from radio to gamma rays",
+   "senses": [
+    {
+     "meaning": "All electromagnetic waves in order of frequency: radio, microwave, infrared, visible, ultraviolet, X-rays and gamma rays. They differ only in frequency and all travel at c.",
+     "example": "Visible light is a thin strip in the middle of the electromagnetic spectrum.",
+     "subject": "feynman-1"
+    },
+    {
+     "meaning": "The family of waves that travel through empty space at the speed of light: gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves and radio waves. Sunlight is mostly ultraviolet, visible and infrared.",
+     "example": "Visible light is only a narrow band of the electromagnetic spectrum.",
+     "subject": "science"
+    }
+   ]
+  },
+  {
+   "id": "emissivity",
+   "word": "emissivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "em-i-SIV-i-tee",
+   "short": "fraction of black-body radiation a surface emits, from 0 to 1",
+   "senses": [
+    {
+     "meaning": "The ratio of the radiation a real surface emits to that of a black body at the same temperature. About 0.9 for paint, brick, plaster and glass; below 0.1 for polished aluminium foil.",
+     "example": "Foil-faced duct wrap has a low emissivity, so it picks up little radiant heat in a hot roof space.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "tip": "Use kelvin in σT⁴; °C gives nonsense.",
+   "related": [
+    "black-body"
+   ]
+  },
+  {
+   "id": "energy-efficiency-ratio",
+   "word": "energy efficiency ratio (EER)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-er-jee ih-FISH-un-see RAY-shee-oh",
+   "short": "cooling in BTU/h per watt of input; 3.412 × COP",
+   "senses": [
+    {
+     "meaning": "A trade rating of air conditioners: cooling output in BTU/h divided by electrical input in watts. EER = 3.412 × COP.",
+     "example": "A unit with an EER of 12 has a COP of about 3.5.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "coefficient-of-performance"
+   ]
+  },
+  {
+   "id": "energy-transfer-station",
+   "word": "energy transfer station (ETS)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-ur-jee TRANS-fur STAY-shun",
+   "short": "the building's interface with a district cooling network",
+   "senses": [
+    {
+     "meaning": "The room where district chilled water hands its cooling to the building loop through plate heat exchangers, with control valves, energy meters and the provider's instruments.",
+     "example": "Low return temperature at the ETS raises a district cooling bill.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "district-cooling",
+    "pressure-break-heat-exchanger"
+   ]
+  },
+  {
+   "id": "enthalpy",
+   "word": "enthalpy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee",
+   "short": "internal energy plus pv: the energy a flowing fluid carries",
+   "senses": [
+    {
+     "meaning": "A property defined as h = u + pv (kJ/kg). The pv part is the flow work needed to push the fluid in and out, so enthalpy is the natural energy measure for any flowing fluid.",
+     "example": "The refrigerant gains 150 kJ/kg of enthalpy in the evaporator.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "internal-energy"
+   ]
+  },
+  {
+   "id": "entropy",
+   "word": "entropy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-truh-pee",
+   "short": "a property: heat added reversibly divided by temperature",
+   "senses": [
+    {
+     "meaning": "A property, s in kJ/kg K, defined by ds = δq/T for a reversible process. Heat in a reversible process is the area under its line on a T–s chart; entropy stays constant in a reversible adiabatic process and grows in every irreversible one.",
+     "example": "An ideal compressor follows a line of constant entropy on the p–h chart.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "isentropic",
+    "clausius-inequality",
+    "entropy-generation"
+   ]
+  },
+  {
+   "id": "entropy-generation",
+   "word": "entropy generation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-truh-pee jen-uh-RAY-shun",
+   "short": "entropy created by irreversibilities; never negative",
+   "senses": [
+    {
+     "meaning": "The entropy created inside a system or process by friction, finite temperature differences, throttling and mixing. It is zero only for a reversible process and is never negative.",
+     "example": "Bigger coil temperature differences mean more entropy generation and more compressor power.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "lost-work",
+    "irreversibility",
+    "entropy"
+   ]
+  },
+  {
+   "id": "equivalent-diameter",
+   "word": "equivalent diameter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt dy-AM-i-ter",
+   "short": "round duct with the same airflow and friction as a rectangular one",
+   "senses": [
+    {
+     "meaning": "The diameter of the round duct that carries the same airflow with the same friction loss per metre as a given rectangular duct, about 1.30(ab)^0.625/(a+b)^0.25; used to read round-duct friction charts.",
+     "example": "A 600 × 300 mm duct has an equivalent diameter of about 457 mm.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "hydraulic-diameter"
+   ]
+  },
+  {
+   "id": "equivalent-length",
+   "word": "equivalent length",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunt LENGTH",
+   "short": "straight duct or pipe that loses as much as a fitting",
+   "senses": [
+    {
+     "meaning": "The length of straight duct or pipe that would have the same pressure loss as a fitting, L_e = KD/f; it is added to the real length to use one friction rate.",
+     "example": "With K = 0.3, D = 0.4 m and f = 0.02, the elbow's equivalent length is 6 m.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "loss-coefficient",
+    "friction-factor"
+   ]
+  },
+  {
+   "id": "estidama",
+   "word": "Estidama",
+   "kind": "term",
+   "pos": "noun",
+   "say": "es-ti-DAA-ma",
+   "short": "Abu Dhabi's sustainability programme and its Pearl Rating System",
+   "senses": [
+    {
+     "meaning": "Abu Dhabi's sustainable-building programme; its Pearl Rating System has required at least 1 Pearl for all new development since 2010 and 2 Pearls for government buildings.",
+     "example": "An Abu Dhabi school project targets 2 Pearls.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "al-safat"
+   ]
+  },
+  {
+   "id": "evaporation",
+   "word": "evaporation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-vap-uh-RAY-shun",
+   "short": "the fastest molecules escaping from a liquid's surface into the air",
+   "senses": [
+    {
+     "meaning": "Liquid turning into vapour at its surface, at any temperature below boiling, as the fastest molecules break free.",
+     "example": "Evaporation of sweat cools the skin."
+    }
+   ],
+   "forms": [
+    "evaporate",
+    "evaporates"
+   ],
+   "tip": "Evaporation happens only at the surface and at any temperature; boiling happens throughout the liquid at one temperature."
+  },
+  {
+   "id": "evaporative-cooling",
+   "word": "evaporative cooling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-VAP-uh-ruh-tiv KOO-ling",
+   "short": "cooling air or water by letting water evaporate into the air",
+   "senses": [
+    {
+     "meaning": "Cooling in which water evaporates into air and takes its latent heat from the air or the remaining water; the air can be cooled towards, never below, its wet-bulb temperature.",
+     "example": "A clay matka keeps drinking water cool by evaporative cooling.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "wet-bulb-temperature"
+   ]
+  },
+  {
+   "id": "expendable-refrigerant",
+   "word": "expendable refrigerant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ik-SPEN-duh-bul ri-FRIJ-er-unt",
+   "short": "a cooling substance used once and then thrown away or vented",
+   "senses": [
+    {
+     "meaning": "A substance such as ice, dry ice or liquid nitrogen that absorbs heat as it melts, sublimes or boils and is not recovered, so it must be replaced.",
+     "example": "The truck carried liquid nitrogen as an expendable refrigerant and vented the gas.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "dry-ice",
+    "cryogen"
+   ]
+  },
+  {
+   "id": "extensive-property",
+   "word": "extensive property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-STEN-siv PROP-er-tee",
+   "short": "a property that grows with the amount of matter",
+   "senses": [
+    {
+     "meaning": "A property whose value depends on the size of the system, such as volume, mass, internal energy or enthalpy. Dividing it by mass gives a specific property.",
+     "example": "Volume is an extensive property; specific volume (m³/kg) is not.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "intensive-property"
+   ]
+  }
+ ]
+}

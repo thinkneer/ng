@@ -127,28 +127,6 @@
    ]
   },
   {
-   "id": "saturated-liquid",
-   "word": "saturated liquid",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SACH-uh-ray-tid LIK-wid",
-   "short": "liquid exactly at its boiling point",
-   "senses": [
-    {
-     "meaning": "Liquid at the saturation temperature for its pressure, about to start boiling. On a chart it lies on the left line of the dome, quality 0; table values carry the subscript f.",
-     "example": "Refrigerant leaving an ideal condenser is saturated liquid.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "vapour-quality",
-    "subcooled-liquid"
-   ]
-  },
-  {
    "id": "saturated-solution",
    "word": "saturated solution",
    "kind": "term",
@@ -165,29 +143,6 @@
     "dynamic-equilibrium",
     "precipitate",
     "ion"
-   ]
-  },
-  {
-   "id": "saturation-temperature",
-   "word": "saturation temperature",
-   "kind": "term",
-   "pos": "noun",
-   "say": "sach-uh-RAY-shun TEM-pruh-chur",
-   "short": "boiling point at a given pressure",
-   "senses": [
-    {
-     "meaning": "The temperature at which a pure substance boils or condenses at a given pressure. Raise the pressure and it rises; lower the pressure and it falls.",
-     "example": "At 200 kPa the saturation temperature of R-134a is about −10 °C, so the evaporator runs at that pressure.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "saturated-liquid",
-    "superheat",
-    "subcooling"
    ]
   },
   {
@@ -389,49 +344,6 @@
    ]
   },
   {
-   "id": "second-law-efficiency",
-   "word": "second-law efficiency",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SEK-und LAW ih-FISH-un-see",
-   "short": "actual COP divided by the Carnot COP",
-   "senses": [
-    {
-     "meaning": "How close a real machine comes to the reversible ideal: actual COP divided by Carnot COP between the same temperatures, or minimum work divided by actual work.",
-     "example": "A chiller with COP 5.4 where Carnot allows 7.95 has a second-law efficiency of 0.68.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "coefficient-of-performance",
-    "lost-work"
-   ]
-  },
-  {
-   "id": "seebeck-effect",
-   "word": "Seebeck effect",
-   "kind": "term",
-   "pos": "noun",
-   "say": "ZAY-bek i-FEKT",
-   "short": "an emf produced when two junctions are at different temperatures",
-   "senses": [
-    {
-     "meaning": "The appearance of a voltage in a circuit of two dissimilar conductors whose junctions are at different temperatures; it is how a thermocouple measures temperature.",
-     "example": "A thermocouple in the duct works by the Seebeck effect.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "peltier-effect"
-   ]
-  },
-  {
    "id": "seep",
    "word": "seep",
    "kind": "word",
@@ -497,28 +409,6 @@
    "related": [
     "conductor",
     "insulator"
-   ]
-  },
-  {
-   "id": "sensible-heat",
-   "word": "sensible heat",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SEN-suh-bul HEET",
-   "short": "heat that changes temperature, not phase",
-   "senses": [
-    {
-     "meaning": "Heat that raises or lowers the temperature of a substance without changing its phase, worked out as Q = mcΔT.",
-     "example": "Warming the vapour leaving an evaporator from −10 °C to −2 °C needs only sensible heat.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "latent-heat",
-    "specific-heat"
    ]
   },
   {
@@ -1027,27 +917,6 @@
    ]
   },
   {
-   "id": "specific-heat",
-   "word": "specific heat",
-   "kind": "term",
-   "pos": "noun",
-   "say": "spuh-SIF-ik HEET",
-   "short": "energy to warm 1 kg by 1 K",
-   "senses": [
-    {
-     "meaning": "The energy needed to raise the temperature of 1 kg of a substance by 1 K, in kJ/kg K. Gases have two values: cp at constant pressure and cv at constant volume.",
-     "example": "Take the specific heat of air as 1.005 kJ/kg K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "enthalpy"
-   ]
-  },
-  {
    "id": "spectator",
    "word": "spectator",
    "kind": "word",
@@ -1170,29 +1039,6 @@
    ]
   },
   {
-   "id": "stack-effect",
-   "word": "stack effect",
-   "kind": "term",
-   "pos": "noun",
-   "say": "STAK i-FEKT",
-   "short": "warm air rising up a tall shaft and drawing air in below",
-   "senses": [
-    {
-     "meaning": "The movement of air up a tall shaft, chimney or tower because warm air inside is lighter than the cooler air outside, so it rises out of the top and draws fresh air in at the bottom.",
-     "example": "On still days the stack effect keeps a windcatcher working.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "The warm air goes out of the top; fresh air comes in at the bottom.",
-   "related": [
-    "windcatcher",
-    "convection"
-   ]
-  },
-  {
    "id": "stage-direction",
    "word": "stage direction",
    "kind": "literary",
@@ -1310,51 +1156,6 @@
    ]
   },
   {
-   "id": "static-pressure",
-   "word": "static pressure",
-   "kind": "term",
-   "pos": "noun",
-   "say": "STAT-ik PRESH-er",
-   "short": "pressure a moving fluid exerts on the duct wall",
-   "senses": [
-    {
-     "meaning": "The pressure exerted sideways on the wall by a flowing fluid, measured through a hole at right angles to the flow. Fan and duct static pressures are quoted in Pa or in wg.",
-     "example": "The duct static pressure at the far branch was 75 Pa.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "velocity-pressure",
-    "total-pressure",
-    "static-regain"
-   ]
-  },
-  {
-   "id": "static-regain",
-   "word": "static regain",
-   "kind": "term",
-   "pos": "noun",
-   "say": "STAT-ik ree-GAYN",
-   "short": "rise in static pressure when moving air slows down",
-   "senses": [
-    {
-     "meaning": "When a duct widens or air leaves at a branch, velocity falls and part of the velocity pressure turns into static pressure, so static pressure rises downstream though total pressure still falls.",
-     "example": "Static regain after each branch kept the static pressure nearly even along the main duct.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "static-pressure",
-    "velocity-pressure"
-   ]
-  },
-  {
    "id": "statistical-mechanics",
    "word": "statistical mechanics",
    "kind": "term",
@@ -1373,48 +1174,6 @@
    ],
    "related": [
     "boltzmann-factor"
-   ]
-  },
-  {
-   "id": "steady-flow",
-   "word": "steady flow",
-   "kind": "term",
-   "pos": "noun",
-   "say": "STED-ee FLOH",
-   "short": "flow in which nothing changes with time",
-   "senses": [
-    {
-     "meaning": "Flow through a control volume in which the mass flow, pressures, temperatures and velocities at every point stay constant with time, so mass in equals mass out.",
-     "example": "A chiller running at a fixed load is a steady-flow device.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "control-volume"
-   ]
-  },
-  {
-   "id": "steam-jet-refrigeration",
-   "word": "steam-jet refrigeration",
-   "kind": "term",
-   "pos": "noun",
-   "say": "STEEM-jet ri-frij-uh-RAY-shun",
-   "short": "chilling water by flashing it under a vacuum made by a steam ejector",
-   "senses": [
-    {
-     "meaning": "A system in which a steam ejector holds water under a deep vacuum, so part of it boils at a low temperature and chills the rest; water is the refrigerant.",
-     "example": "The chemical plant used spare steam for steam-jet refrigeration.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "ejector"
    ]
   },
   {
@@ -1607,75 +1366,6 @@
    ]
   },
   {
-   "id": "subcooled-liquid",
-   "word": "subcooled liquid",
-   "kind": "term",
-   "pos": "noun",
-   "say": "sub-KOOLD LIK-wid",
-   "short": "liquid colder than its boiling point",
-   "senses": [
-    {
-     "meaning": "Liquid below the saturation temperature for its pressure, also called compressed liquid. Its enthalpy is taken as the saturated-liquid value at the same temperature.",
-     "example": "Liquid R-134a at 34 °C in a line at 1017 kPa (saturation 40 °C) is subcooled by 6 K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "subcooling",
-    "saturated-liquid"
-   ]
-  },
-  {
-   "id": "subcooling",
-   "word": "subcooling",
-   "kind": "term",
-   "pos": "noun",
-   "say": "sub-KOO-ling",
-   "short": "how far a liquid is below its saturation temperature",
-   "senses": [
-    {
-     "meaning": "The saturation temperature at a liquid's pressure minus its actual temperature, in K. On site it is measured on the liquid line to prove solid liquid reaches the expansion valve.",
-     "example": "Condensing at 40 °C with a liquid line at 34 °C gives 6 K of subcooling.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "opposites": [
-    "superheat"
-   ],
-   "related": [
-    "superheat",
-    "subcooled-liquid"
-   ]
-  },
-  {
-   "id": "sublimation",
-   "word": "sublimation",
-   "kind": "term",
-   "pos": "noun",
-   "say": "sub-li-MAY-shun",
-   "short": "a solid turning straight into a gas without melting",
-   "senses": [
-    {
-     "meaning": "The change of a solid directly to vapour, absorbing heat; it happens below the substance's triple-point pressure.",
-     "example": "Dry ice cools by sublimation, so it leaves no puddle behind.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "dry-ice",
-    "triple-point"
-   ]
-  },
-  {
    "id": "suffix",
    "word": "suffix",
    "kind": "grammar",
@@ -1728,73 +1418,6 @@
    "opposites": [
     "deep",
     "sincere"
-   ]
-  },
-  {
-   "id": "superheat",
-   "word": "superheat",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SOO-per-heet",
-   "short": "how far a vapour is above its saturation temperature",
-   "senses": [
-    {
-     "meaning": "The temperature of a vapour minus the saturation temperature at its pressure, in K. On site it is measured on the suction line to prove no liquid reaches the compressor.",
-     "example": "Suction line at 2 °C with a saturation temperature of −10 °C means 12 K of superheat.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "opposites": [
-    "subcooling"
-   ],
-   "related": [
-    "subcooling",
-    "superheated-vapour"
-   ]
-  },
-  {
-   "id": "superheat-horn",
-   "word": "superheat horn",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SOO-per-heet HORN",
-   "short": "extra cycle area above the condensing temperature from dry compression",
-   "senses": [
-    {
-     "meaning": "The small region of a vapour cycle on the T–s chart that lies above the condensing temperature, because dry compression ends in superheated vapour. It is extra work compared with the Carnot cycle.",
-     "example": "Compressing dry vapour adds a superheat horn to the top right of the cycle.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "wet-compression"
-   ]
-  },
-  {
-   "id": "superheated-vapour",
-   "word": "superheated vapour",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SOO-per-hee-tid VAY-per",
-   "short": "vapour hotter than its boiling point",
-   "senses": [
-    {
-     "meaning": "Vapour at a temperature above the saturation temperature for its pressure. Its properties come from the superheated table, using pressure and temperature.",
-     "example": "The gas leaving a compressor is always superheated vapour.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "superheat"
    ]
   },
   {
@@ -1947,28 +1570,6 @@
     "antonym"
    ],
    "tip": "Check that a 'synonym' fits the same sentence; 'drawing' is not a synonym of 'hue' though both relate to art."
-  },
-  {
-   "id": "system-curve",
-   "word": "system curve",
-   "kind": "term",
-   "pos": "noun",
-   "say": "SIS-tum KURV",
-   "short": "pressure a duct or pipe system needs at each flow",
-   "senses": [
-    {
-     "meaning": "The graph of pressure needed against flow for a duct or pipe system; since every loss goes as velocity squared it is a parabola, Δp = kQ². The fan or pump runs where its curve crosses it.",
-     "example": "Loaded filters made the system curve steeper and the airflow fell.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "loss-coefficient",
-    "darcy-weisbach-equation"
-   ]
   }
  ]
 }

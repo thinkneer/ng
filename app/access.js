@@ -22,5 +22,19 @@ export function classAllowed() { return true; }
  *  10 Dec 2026: "it's for education"). The admin's class still sets the member's own class. */
 export function subjectAllowed() { return true; }
 
+/** Classes only the admin account sees (admin decision, 12 Dec 2026: HVAC is Niyaz's own area of work). Keep in step
+ *  with data/classes.json → "visibility": "admin" (build-index checks it). Everyone else gets "page not found" for their
+ *  routes and never sees them on Home, in search, the side panel or the Dictionary; their words live in an admin-only
+ *  glossary (data/glossary/<class>/, #/glossary). The local test server is never limited.
+ *  Honest scope: this is the app's view (the role comes from Supabase profiles, which members cannot change); the
+ *  content files themselves are public in the repo and on GitHub Pages. */
+export const ADMIN_ONLY_CLASSES = ['hvac'];
+/** May this member see the class at all? */
+export function classVisible(classId) {
+  if (!ADMIN_ONLY_CLASSES.includes(String(classId))) return true;
+  const s = store.get('session', null) || {};
+  return !s.db || s.role === 'admin';
+}
+
 /** True when the admin fixed the member's class (the class picker is then hidden). */
 export const classLocked = () => !!access().cls;

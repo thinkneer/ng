@@ -1,0 +1,158 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "v",
+ "entries": [
+  {
+   "id": "vacuum",
+   "word": "vacuum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAK-yoom",
+   "short": "a space with no matter in it, not even air",
+   "senses": [
+    {
+     "meaning": "A space with no matter in it; sound cannot travel through it, but light can.",
+     "example": "Pump the air out of a bell jar to make a near vacuum, and the bell goes silent.",
+     "subject": "science"
+    }
+   ]
+  },
+  {
+   "id": "vapour-quality",
+   "word": "vapour quality (dryness fraction)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAY-per KWOL-i-tee",
+   "short": "mass share of vapour in a wet mixture, x",
+   "senses": [
+    {
+     "meaning": "The fraction of the mass of a liquid–vapour mixture that is vapour, written x. It is 0 for saturated liquid and 1 for saturated vapour, and any property is y_f + x·y_fg.",
+     "example": "After the expansion valve the refrigerant has a quality of about 0.3: a third is already vapour.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "dryness fraction",
+    "quality"
+   ],
+   "related": [
+    "saturated-liquid",
+    "latent-heat"
+   ]
+  },
+  {
+   "id": "vapour-compression-cycle",
+   "word": "vapour-compression cycle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAY-per kum-PRESH-un SY-kul",
+   "short": "evaporate, compress, condense, expand: the cycle in most cooling machines",
+   "senses": [
+    {
+     "meaning": "The closed loop used in most refrigerators and air conditioners: refrigerant evaporates at low pressure (taking heat), is compressed, condenses at high pressure (giving out heat) and passes through an expansion device back to the evaporator.",
+     "example": "Oliver Evans described a vapour-compression cycle in 1805; Perkins built one in 1834.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "compressor",
+    "refrigerant",
+    "absorption-refrigeration"
+   ]
+  },
+  {
+   "id": "variable-speed-drive",
+   "word": "variable-speed drive (VSD)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAIR-ee-uh-bul SPEED DRYV",
+   "short": "electronics that change a motor's speed by changing its frequency",
+   "senses": [
+    {
+     "meaning": "A power-electronic drive that varies the frequency and voltage to a motor so a compressor, fan or pump runs only as fast as the load needs.",
+     "example": "A VSD centrifugal saves most at night when tower water is cool and lift is low.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "harmonics",
+    "surge"
+   ]
+  },
+  {
+   "id": "velocity-pressure",
+   "word": "velocity pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "vuh-LOS-i-tee PRESH-er",
+   "short": "pressure equivalent of the air's speed, ρV²/2",
+   "senses": [
+    {
+     "meaning": "The kinetic energy of a flowing fluid per unit volume, ρV²/2 in Pa; about 0.6V² for standard air. It is the pressure gained if the flow is brought to rest.",
+     "example": "At 5 m/s the velocity pressure of air is about 15 Pa.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "total-pressure",
+    "pitot-tube"
+   ]
+  },
+  {
+   "id": "ventilation-rate-procedure",
+   "word": "ventilation rate procedure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ven-ti-LAY-shun RAYT pruh-SEE-jur",
+   "short": "ASHRAE 62.1's recipe for outdoor air: per person plus per area",
+   "senses": [
+    {
+     "meaning": "The ASHRAE 62.1 method that sets a zone's outdoor air as Rp times people plus Ra times floor area, divided by the air-distribution effectiveness.",
+     "example": "Office: 2.5 L/s per person plus 0.3 L/s per m².",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "fresh-air-handling-unit"
+   ]
+  },
+  {
+   "id": "viscosity",
+   "word": "viscosity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "vis-KOS-i-tee",
+   "short": "a fluid's resistance to flowing or sliding over itself",
+   "senses": [
+    {
+     "meaning": "How strongly a fluid resists layers sliding past each other, in Pa s. Dividing by density gives the kinematic viscosity in m²/s, used in the Reynolds number.",
+     "example": "Cold glycol has a high viscosity, so a chilled-water pump works harder on a cold start.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "reynolds-number",
+    "laminar-flow"
+   ]
+  },
+  {
+   "id": "vortex-tube",
+   "word": "vortex tube",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VOR-teks TYOOB",
+   "short": "a tube that splits compressed air into hot and cold streams",
+   "senses": [
+    {
+     "meaning": "A device with no moving parts in which compressed air swirls along a tube; the outer flow leaves hot past a valve and the reversed core flow leaves cold through a diaphragm.",
+     "example": "The machinist clipped a vortex tube to the lathe to cool the cutting tool.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "cold-fraction"
+   ]
+  }
+ ]
+}

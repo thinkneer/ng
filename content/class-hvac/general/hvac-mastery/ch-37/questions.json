@@ -1,0 +1,551 @@
+[
+ {
+  "id": "hv-37-q01",
+  "chapter": "ch-37",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Under AHRI 550/590, a water-cooled chiller is rated at",
+  "options": [
+   "7 °C leaving chilled water and 35 °C air",
+   "6.7 °C leaving chilled water and 29.4 °C entering condenser water",
+   "12 °C leaving chilled water and 46 °C entering condenser water",
+   "4 °C leaving chilled water and 32 °C entering condenser water"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 44 °F leaving chilled water and 85 °F entering condenser water."
+ },
+ {
+  "id": "hv-37-q02",
+  "chapter": "ch-37",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "The standard 2.4 gpm per ton of chilled water corresponds to a ΔT of about",
+  "options": [
+   "3 K",
+   "5.6 K",
+   "8 K",
+   "10 K"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $3.517/(0.151 \\times 4.19) = 5.56$ K, which is 10 °F."
+ },
+ {
+  "id": "hv-37-q03",
+  "chapter": "ch-37",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which change raises the lift of a water-cooled chiller?",
+  "options": [
+   "Raising the chilled-water setpoint",
+   "Cleaning the condenser tubes",
+   "A hotter, more humid afternoon raising tower water temperature",
+   "Lowering the load at night"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Warmer tower water raises the condensing temperature, so lift rises."
+ },
+ {
+  "id": "hv-37-q04",
+  "chapter": "ch-37",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A magnetic-bearing chiller has no",
+  "options": [
+   "variable-speed drive",
+   "refrigerant",
+   "oil system",
+   "condenser"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The shaft floats on magnetic bearings: no oil sump, pump, heater or separator."
+ },
+ {
+  "id": "hv-37-q05",
+  "chapter": "ch-37",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A centrifugal chiller saves less with a VSD in a Gulf summer than in a mild climate.<br>**Reason (R):** VSD savings come mainly when lift falls, and warm tower water keeps lift high.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** R explains A: speed can only fall if the head needed falls."
+ },
+ {
+  "id": "hv-37-q06",
+  "chapter": "ch-37",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** R-1234ze(E) can be used in a plant room exactly as R-134a was.<br>**Reason (R):** R-1234ze(E) is classed A2L, mildly flammable.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: A2L brings ventilation, detection and electrical rules. R is true."
+ },
+ {
+  "id": "hv-37-q07",
+  "chapter": "ch-37",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain why IPLV in kW/TR is a weighted harmonic mean rather than a weighted average of the four kW/TR values.",
+  "hint": "kW/TR is power per unit cooling; what is being averaged?",
+  "model_answer": "**Approach:** the weights apply to hours at each load, so average the efficiency that adds up: cooling per unit power (COP).\n\nIPLV is defined as $0.01A + 0.42B + 0.45C + 0.12D$ with A–D as <u>COP or EER</u>. kW/TR is the reciprocal of COP (times 3.517), so averaging COPs and inverting gives\n\n$$\\text{IPLV}_\\text{kW/TR} = \\frac{1}{\\sum w_i/x_i}$$\n\n<mark>a weighted harmonic mean</mark>.\n\n**Check:** for 0.60/0.52/0.45/0.48 kW/TR the harmonic form gives 0.482, the plain weighted average 0.484: close here, but wrong whenever the spread is large.\n\n**Where people slip:** averaging kW/TR directly.\n\n:::tip A complete answer shows\n- IPLV weights apply to efficiency (COP or EER), not to kW/TR\n- taking the reciprocal gives the weighted harmonic mean\n:::",
+  "scheme": [
+   {
+    "step": "Weights apply to COP (efficiency) form",
+    "marks": 1
+   },
+   {
+    "step": "Reciprocal gives harmonic mean",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q08",
+  "chapter": "ch-37",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A 1000 TR chiller is selected for 6.7 °C supply and 12.2 °C return. Find the chilled-water flow.",
+  "hint": "$\\dot m = \\dot Q/(c_p\\Delta T)$.",
+  "model_answer": "**Approach:** energy balance on the water.\n\n$$\\dot Q = 1000 \\times 3.517 = 3517\\ \\text{kW}$$\n\n$$\\dot m = \\frac{3517}{4.19 \\times 5.5} = 152.6\\ \\text{kg/s}$$\n\n$$\\boxed{\\approx 153\\ \\text{L/s}}$$\n\n**Check:** 2.4 gpm per ton × 1000 = 2400 gpm = 151 L/s. ✓\n\n:::tip A complete answer shows\n- the load in kW from TR\n- flow $=\\dot Q/(c\\,\\Delta T)$ with ΔT = 5.5 K\n- the answer in L/s\n:::\n\n**Where people slip:** using a 5 K ΔT from habit instead of the 5.5 K given.",
+  "scheme": [
+   {
+    "step": "Load 3517 kW and ΔT 5.5 K",
+    "marks": 1
+   },
+   {
+    "step": "About 153 L/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q09",
+  "chapter": "ch-37",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "State two Gulf-specific weak points of air-cooled chillers and the check for each.",
+  "hint": "Heat, sand, salt, still air.",
+  "model_answer": "1. <u>Hot-air recirculation and sand-clogged coils</u> raise the air-on temperature and condenser approach: check clearances and coil condition, and log air-on temperature against ambient.\n2. <u>Salt corrosion</u> of coil fins near the coast: check that the coil coating specified (and submitted) is suited to coastal exposure, and inspect fins annually.\n\n**Where people slip:** reading ambient from the weather report, not at the coil face.\n\n:::tip A complete answer shows\n- hot-air recirculation or sand loading, with a check for it\n- salt corrosion near the coast, with a check for it\n:::",
+  "scheme": [
+   {
+    "step": "Recirculation or sand with check",
+    "marks": 1
+   },
+   {
+    "step": "Salt corrosion with check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q10",
+  "chapter": "ch-37",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Why do many air-cooled chillers in the Gulf use screw rather than centrifugal compressors?",
+  "hint": "Think about lift and what limits a centrifugal.",
+  "model_answer": "Air-cooled lift on a 46 °C day is large (about 56 K). A <u>centrifugal's pressure rise is limited by impeller tip speed</u>, so at high lift and part load it is near surge. <mark>Screws are positive-displacement</mark>: they make whatever pressure ratio the system needs, at some efficiency cost, so they ride out hot afternoons.\n\n**Going further:** this is why magnetic-bearing (centrifugal) machines need their lift envelope checked before air-cooled use.\n\n:::tip A complete answer shows\n- the high lift of air-cooled machines on hot days\n- positive displacement against the tip-speed limit of a centrifugal impeller\n:::\n\n**Where people slip:** saying screws are simply more efficient; at high lift they are more robust, not more efficient.",
+  "scheme": [
+   {
+    "step": "High air-cooled lift",
+    "marks": 1
+   },
+   {
+    "step": "Positive displacement vs tip-speed limit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q11",
+  "chapter": "ch-37",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Carnot limit",
+  "stem": "Find the Carnot COP of an air-cooled chiller with a 4 °C evaporator when the condenser runs 14 K above ambient, at ambients of 35 °C and 46 °C. By what fraction does the ideal COP fall?",
+  "hint": "$T_c$ = ambient + 14; use kelvin.",
+  "model_answer": "**Approach:** Carnot COP depends only on the two temperatures.\n\n**Given:** $T_e = 277.15$ K; $T_c = 322.15$ K (35 °C ambient) and 333.15 K (46 °C)<br>**To find:** both COPs, fractional fall\n\n$$\\text{COP}_{35} = \\frac{277.15}{45} = 6.16$$\n\n$$\\text{COP}_{46} = \\frac{277.15}{56} = 4.95$$\n\n$$\\frac{6.16 - 4.95}{6.16} = 0.20$$\n\n$$\\boxed{\\text{about 20 \\% lower}}$$\n\n**Check:** lift up 11 K on 45 K is about 24 %; COP falls by 1 − 45/56 = 20 %. ✓\n\n**Where people slip:** using °C in the Carnot formula.\n\n:::tip A complete answer shows\n- temperatures in kelvin\n- Carnot COP at both ambients\n- the fractional fall\n:::",
+  "scheme": [
+   {
+    "step": "COP at 35 °C: 6.16",
+    "marks": 1
+   },
+   {
+    "step": "COP at 46 °C: 4.95",
+    "marks": 1
+   },
+   {
+    "step": "About 20 % fall",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q12",
+  "chapter": "ch-37",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A chiller gives 0.58, 0.50, 0.42 and 0.40 kW/TR at 100, 75, 50 and 25 % load. Find its IPLV in kW/TR and COP.",
+  "hint": "Weighted harmonic mean.",
+  "model_answer": "**Approach:** IPLV weights 1/42/45/12 %, harmonic for kW/TR.\n\n$$\\sum \\frac{w}{x} = \\frac{0.01}{0.58} + \\frac{0.42}{0.50} + \\frac{0.45}{0.42} + \\frac{0.12}{0.40}$$\n\n$$\\begin{aligned}&= 0.0172 + 0.840 \\\\ &\\quad + 1.071 + 0.300 \\\\ &= 2.229\\end{aligned}$$\n\n$$\\boxed{\\text{IPLV} = 0.449\\ \\text{kW/TR}}$$\n\nCOP $= 3.517/0.449 = 7.84$.\n\n**Check:** lies between the best (0.40) and worst (0.58) points, near the 50 % value as the weights suggest. ✓\n\n:::tip A complete answer shows\n- the IPLV weights 0.01, 0.42, 0.45, 0.12\n- the sum of weight over kW/TR\n- IPLV in kW/TR and as COP\n:::\n\n**Where people slip:** averaging the four kW/TR values with the weights directly.",
+  "scheme": [
+   {
+    "step": "Sum of w/x = 2.229",
+    "marks": 1
+   },
+   {
+    "step": "IPLV 0.449 kW/TR",
+    "marks": 1
+   },
+   {
+    "step": "COP 7.84",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q13",
+  "chapter": "ch-37",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: water and solids balance",
+  "stem": "A 1000 TR water-cooled plant runs at COP 6. Find the cooling-tower evaporation, the blowdown at 4 cycles and the daily make-up at full load.",
+  "hint": "Heat rejected first.",
+  "model_answer": "**Approach:** the tower rejects evaporator load plus compressor work, by evaporation.\n\n$$\\dot Q_\\text{rej} = 3517\\,(1 + 1/6) = 4103\\ \\text{kW}$$\n\n$$E = \\frac{4103}{2400} = 1.71\\ \\text{kg/s}$$\n\n$$B = \\frac{1.71}{4 - 1} = 0.57\\ \\text{kg/s}$$\n\n$$M = 2.28\\ \\text{kg/s} = 8.2\\ \\text{m}^3/\\text{h}$$\n\n$$\\boxed{\\approx 197\\ \\text{m}^3\\ \\text{a day}}$$\n\n**Check:** about 1.8 % of a typical 3 gpm/TR condenser flow (190 L/s) is evaporated: tower rules of thumb say 1–2 %. ✓\n\n:::tip A complete answer shows\n- heat rejected = cooling × (1 + 1/COP)\n- evaporation from $h_{fg}$ and blowdown from the cycles\n- daily make-up in m³\n:::\n\n**Where people slip:** forgetting that the tower rejects the compressor work as well as the cooling load.",
+  "scheme": [
+   {
+    "step": "Heat rejected 4103 kW",
+    "marks": 1
+   },
+   {
+    "step": "E 1.71 and B 0.57 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "About 197 m³ a day",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q14",
+  "chapter": "ch-37",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain surge in a centrifugal chiller and give three operating conditions that push a machine towards it.",
+  "hint": "What sets the pressure a centrifugal can make?",
+  "model_answer": "A centrifugal impeller gives gas a pressure rise set by its <u>tip speed</u> (head ∝ $U^2$). When the system asks for more lift than the impeller can make at the flow passing through it, <mark>flow reverses briefly and repeatedly</mark>: surge, heard as knocking, with vibration and protective unloading.\n\nConditions: (1) high entering condenser water (hot weather, tower fans off); (2) fouled condenser tubes raising the condenser approach; (3) low load at high lift, so little flow passes the impeller; (also a low chilled-water setpoint, which lowers the evaporating temperature).\n\n**Where people slip:** blaming the controls; surge is physics.\n\n:::tip A complete answer shows\n- the mechanism: lift beyond the head the impeller can make\n- the symptoms on site\n- three conditions that push the machine towards surge\n:::",
+  "scheme": [
+   {
+    "step": "Mechanism: lift vs tip-speed head",
+    "marks": 1
+   },
+   {
+    "step": "Symptoms",
+    "marks": 1
+   },
+   {
+    "step": "Three conditions",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q15",
+  "chapter": "ch-37",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy and water balance",
+  "stem": "A designer must choose between a 500 TR air-cooled plant (average 1.15 kW/TR over the year, whole units) and a water-cooled plant (average 0.85 kW/TR including pumps and towers; chillers at COP 5.5) for 3500 equivalent full-load hours. Find the yearly energy difference and the tower make-up water at 4 cycles. Then argue a choice for a coastal Dubai office.",
+  "hint": "Energy from kW/TR × TR × hours; water from heat rejected.",
+  "model_answer": "**Approach:** compare running energy and water, then weigh the site.\n\n**Given:** 500 TR, 3500 h, 1.15 and 0.85 kW/TR, chiller COP 5.5, CoC 4<br>**To find:** ΔE, make-up\n\n**Model:** average kW/TR stands for the year; drift neglected.\n\n$$\\Delta E = (1.15 - 0.85) \\times 500 \\times 3500$$\n\n$$\\boxed{\\Delta E = 525\\ \\text{MWh a year}}$$\n\n$$\\dot Q_\\text{rej} = 1758.5\\,(1 + 1/5.5) = 2078\\ \\text{kW}$$\n\n$$E = 2078/2400 = 0.866\\ \\text{kg/s}$$\n\n$$M = 0.866 \\times \\tfrac{4}{3} = 1.155\\ \\text{kg/s}$$\n\n$$\\boxed{M \\approx 14\\,500\\ \\text{m}^3\\ \\text{a year}}$$\n\n**Choice:** if district cooling is not available, water-cooled saves about a quarter of the energy; it needs plant space, treatment and a water source (TSE or recycled water if possible). Air-cooled suits a small or space-starved roof and avoids Legionella risk. <mark>On energy alone water-cooled wins; the water price and space decide the rest.</mark>\n\n**Check:** 525 MWh is 0.3 kW/TR × 1.75 GWh-equivalent cooling: about 26 % of the air-cooled energy (2013 MWh). ✓\n\n:::tip A complete answer shows\n- Energy difference with units\n- Heat rejected = load × (1 + 1/COP)\n- Make-up = evaporation + blowdown\n- A decision that names water, space and maintenance\n:::\n\n**Where people slip:** comparing a unit kW/TR with a chiller-only kW/TR.\n\n**Going further:** what tariff for water would make the two plants cost the same?",
+  "scheme": [
+   {
+    "step": "Energy difference 525 MWh",
+    "marks": 1
+   },
+   {
+    "step": "Heat rejected 2078 kW",
+    "marks": 1
+   },
+   {
+    "step": "Evaporation and make-up",
+    "marks": 1
+   },
+   {
+    "step": "About 14 500 m³ a year",
+    "marks": 1
+   },
+   {
+    "step": "Reasoned choice",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q16",
+  "chapter": "ch-37",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Carnot limit",
+  "stem": "Using Carnot COP and assuming real chillers reach 55 % of it, estimate the kW/TR of an air-cooled chiller (4 °C evaporator, condenser 14 K above ambient) at 35, 46 and 52 °C ambient. Explain what this means for selecting chillers for a 52 °C roof.",
+  "hint": "Carnot → real COP → kW/TR.",
+  "model_answer": "**Approach:** Carnot COP from lift, scaled by a constant fraction, then converted.\n\n| Ambient | Carnot COP | kW/TR (55 %) |\n|---|---|---|\n| 35 °C | 6.16 | 1.04 |\n| 46 °C | 4.95 | 1.29 |\n| 52 °C | 4.47 | 1.43 |\n\nCondensing at 49, 60 and 66 °C; real COP = 0.55 × Carnot (3.39, 2.72, 2.46).\n\n$$\\text{kW/TR} = 3.517/\\text{COP}$$\n\n$$\\boxed{1.04 \\to 1.43\\ \\text{kW/TR}}$$\n\nFrom the rating point to a 52 °C afternoon the power per ton rises about <mark>40 %</mark>, while the compressor's capacity also falls. Select on the site's design ambient and confirm the <u>maximum running ambient</u>; size the electrical supply for the hot-day kW; avoid recirculation that adds several degrees more.\n\n**Check:** the trend matches makers' high-ambient tables qualitatively; the 55 % factor is an assumption.\n\n:::tip A complete answer shows\n- Kelvin temperatures in Carnot\n- A constant real/ideal ratio stated as an assumption\n- kW/TR = 3.517/COP\n- The selection consequences: capacity, power, max ambient\n:::\n\n**Where people slip:** treating the 35 °C data as the summer performance.\n\n**Going further:** how much would 4 K of hot-air recirculation add at 52 °C?",
+  "scheme": [
+   {
+    "step": "Carnot at three ambients",
+    "marks": 2
+   },
+   {
+    "step": "Real COP and kW/TR",
+    "marks": 1
+   },
+   {
+    "step": "About 40 % rise",
+    "marks": 1
+   },
+   {
+    "step": "Selection consequences",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q17",
+  "chapter": "ch-37",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A 2000 TR district-cooled building was designed for a 5.5 K ΔT but runs at 3.5 K. Find the design and actual flows, the pump power ratio for the same piping (power ∝ flow³), and three likely causes and fixes.",
+  "hint": "Flow ∝ 1/ΔT at the same load.",
+  "model_answer": "**Approach:** energy balance on the water, then pump affinity.\n\n$$\\dot Q = 2000 \\times 3.517 = 7034\\ \\text{kW}$$\n\n$$\\dot m_\\text{des} = \\frac{7034}{4.19 \\times 5.5} = 305\\ \\text{L/s}$$\n\n$$\\dot m_\\text{act} = \\frac{7034}{4.19 \\times 3.5} = 480\\ \\text{L/s}$$\n\n$$\\frac{P_\\text{act}}{P_\\text{des}} = \\left(\\frac{480}{305}\\right)^3$$\n\n$$\\boxed{\\approx 3.9\\ \\text{times the pump power}}$$\n\nCauses and fixes: (1) <u>three-way valves or open bypasses</u> sending supply water straight back: convert to two-way, close bypasses; (2) <u>fouled or undersized coils</u> that need more water for the same load: clean, check selections; (3) <u>setpoints</u> pushed too low by occupants or a lower supply temperature than the coils were selected for: reset.\n\n**Check:** 1.57 × the flow, cubed: 3.9. ✓\n\n:::tip A complete answer shows\n- Same load, flow inversely proportional to ΔT\n- Cube law for pump power on the same system\n- Causes on the building side, not the chiller\n:::\n\n**Where people slip:** blaming the provider's supply temperature.\n\n**Going further:** what does the low ΔT do to the number of chillers the district plant must run?",
+  "scheme": [
+   {
+    "step": "Load 7034 kW",
+    "marks": 1
+   },
+   {
+    "step": "Flows 305 and 480 L/s",
+    "marks": 1
+   },
+   {
+    "step": "Pump power about 3.9×",
+    "marks": 1
+   },
+   {
+    "step": "Three causes with fixes",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q18",
+  "chapter": "ch-37",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water and solids balance",
+  "stem": "From first principles, derive the cooling-tower make-up equation, then show how much make-up a 3000 TR plant at COP 6 saves per day by raising cycles of concentration from 3 to 6 with TSE treatment.",
+  "hint": "Water balance and solids balance; then numbers.",
+  "model_answer": "**Approach:** two conservation laws on the tower basin: water and dissolved solids.\n\n**Model:** steady state, drift neglected, solids enter only with make-up and leave only with blowdown.\n\n$$M = E + B$$\n\n$$M c_M = B c_B \\Rightarrow \\text{CoC} = \\frac{c_B}{c_M} = \\frac{M}{B}$$\n\n$$M = E + \\frac{M}{\\text{CoC}} \\Rightarrow M = E\\,\\frac{\\text{CoC}}{\\text{CoC} - 1}$$\n\nNumbers: $\\dot Q_\\text{rej} = 10\\,551 \\times 7/6 = 12\\,310$ kW; $E = 5.13$ kg/s.\n\n$$\\begin{aligned}M_3 &= 5.13 \\times 1.5 = 7.69\\ \\text{kg/s} \\\\ &\\approx 665\\ \\text{m}^3/\\text{day}\\end{aligned}$$\n\n$$\\begin{aligned}M_6 &= 5.13 \\times 1.2 = 6.15\\ \\text{kg/s} \\\\ &\\approx 532\\ \\text{m}^3/\\text{day}\\end{aligned}$$\n\n$$\\boxed{\\text{saves} \\approx 133\\ \\text{m}^3\\ \\text{a day}}$$\n\n**Check:** evaporation (443 m³/day) is untouched; only blowdown falls, from 222 to 89 m³/day. ✓\n\n:::tip A complete answer shows\n- Both balances stated\n- CoC defined as a concentration ratio\n- Evaporation unchanged; only blowdown falls\n:::\n\n**Where people slip:** thinking higher cycles reduce evaporation.\n\n**Going further:** what limits how high CoC can go with TSE make-up?",
+  "scheme": [
+   {
+    "step": "Water balance",
+    "marks": 1
+   },
+   {
+    "step": "Solids balance and CoC",
+    "marks": 1
+   },
+   {
+    "step": "Make-up equation",
+    "marks": 1
+   },
+   {
+    "step": "Make-up at 3 and 6 cycles",
+    "marks": 1
+   },
+   {
+    "step": "About 133 m³/day saved",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-37-q19",
+  "chapter": "ch-37",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: lift and COP",
+  "stem": "*An air-cooled screw chiller on a Dubai roof trips on high head pressure most afternoons in July. Selection: 46 °C ambient, condensing 60 °C (14 K approach). Measured at 3 pm: ambient 45 °C, air entering the coil 50 °C, condensing 69 °C.*",
+  "hint": "Two differences: ambient to air-on, and air-on to condensing.",
+  "parts": [
+   {
+    "stem": "Find the condenser approach measured from the air actually entering the coil, and compare with the selection.",
+    "marks": 1,
+    "model_answer": "69 − 50 = 19 K against 14 K: the coil is not transferring heat as designed."
+   },
+   {
+    "stem": "What does the 5 K difference between ambient and air-on tell you?",
+    "marks": 1,
+    "model_answer": "Hot discharge air is recirculating into the coil (layout, wind, screens)."
+   },
+   {
+    "stem": "Estimate the change in Carnot COP from the selection (4 °C evaporator) to today.",
+    "marks": 1,
+    "model_answer": "277.15/56 = 4.95 vs 277.15/65 = 4.26: about 14 % worse."
+   },
+   {
+    "stem": "Give an action plan.",
+    "marks": 1,
+    "model_answer": "Fix recirculation (clearances, baffles, raise discharge), clean coils, check fans, check charge and non-condensables, trend next afternoon."
+   }
+  ],
+  "model_answer": "**Approach:** separate the two effects: air arriving hotter than ambient (recirculation) and a larger approach (dirty coil or fan, charge).\n\n**(i)** Approach $69 - 50 = 19$ K vs 14 K design.\n\n**(ii)** Air-on 5 K above ambient: <mark>recirculation</mark>.\n\n**(iii)** $\\text{COP}_C$: 4.95 → 4.26, about 14 % lower, before any capacity loss.\n\n**(iv)** Fix recirculation first, then clean coils, check every fan, then the refrigerant side; trend head pressure next afternoon.\n\n:::tip A complete answer shows\n- Both temperature differences named and separated\n- Carnot effect in kelvin\n- An ordered plan that ends with trending\n:::\n\n**Where people slip:** recharging refrigerant first.\n\n**Going further:** how would you prove recirculation with two thermometers and a tape?"
+ },
+ {
+  "id": "hv-37-q20",
+  "chapter": "ch-37",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Two 800 TR water-cooled chillers are offered. X: 0.58/0.50/0.42/0.40 kW/TR at 100/75/50/25 %. Y: 0.55/0.52/0.48/0.50 kW/TR. The plant mostly runs between 40 and 75 % load.*",
+  "hint": "Weighted harmonic mean for each.",
+  "parts": [
+   {
+    "stem": "Find X's IPLV.",
+    "marks": 1,
+    "model_answer": "0.449 kW/TR."
+   },
+   {
+    "stem": "Find Y's IPLV.",
+    "marks": 1,
+    "model_answer": "$1/(0.01/0.55 + 0.42/0.52 + 0.45/0.48 + 0.12/0.50) = 0.499$ kW/TR."
+   },
+   {
+    "stem": "Which has the better full-load figure, and which would you favour here?",
+    "marks": 1,
+    "model_answer": "Y at full load (0.55); X for this plant, because it lives at part load."
+   },
+   {
+    "stem": "What else must the submittal show before deciding?",
+    "marks": 1,
+    "model_answer": "Part-load values (NPLV) at the site's real condenser water, not AHRI's relief; price, refrigerant, sound, service."
+   }
+  ],
+  "model_answer": "**(i)** X: <mark>0.449 kW/TR</mark>.\n\n**(ii)** Y: 0.499 kW/TR.\n\n**(iii)** Y wins at full load, X across the year: about 10 % less energy at the loads this plant sees.\n\n**(iv)** Ask for NPLV at Gulf condenser conditions; the AHRI relief to 65 °F condenser water rarely happens in summer.\n\n:::tip A complete answer shows\n- Harmonic weighting\n- Full-load vs part-load reasoning\n- The site-condition caveat\n:::\n\n**Where people slip:** choosing on the headline 100 % figure.\n\n**Going further:** recompute with weights that match this plant's own load profile."
+ },
+ {
+  "id": "hv-37-q21",
+  "chapter": "ch-37",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A new 1200 TR water-cooled plant must choose a refrigerant. Offers: centrifugal on R-1233zd(E), centrifugal on R-514A, and screws on R-1234ze(E). The plant room is in a basement.*",
+  "hint": "Letter for lungs, number for fire.",
+  "parts": [
+   {
+    "stem": "Give each refrigerant's safety class.",
+    "marks": 1,
+    "model_answer": "R-1233zd(E) A1; R-514A B1; R-1234ze(E) A2L."
+   },
+   {
+    "stem": "Which needs toxicity monitoring and why?",
+    "marks": 1,
+    "model_answer": "R-514A (B: higher toxicity): refrigerant monitors, alarms and emergency ventilation in the plant room."
+   },
+   {
+    "stem": "Which brings flammability rules, and what changes?",
+    "marks": 1,
+    "model_answer": "R-1234ze(E) (A2L): leak detection, ventilation rates and electrical equipment rules from the applicable safety standard."
+   },
+   {
+    "stem": "Which would you propose for a basement, and what must the supplier confirm?",
+    "marks": 1,
+    "model_answer": "R-1233zd(E) (A1, low GWP) if efficiency is comparable; confirm refrigerant availability and service support for the plant's life."
+   }
+  ],
+  "model_answer": "**Approach:** read the safety class first, then the room.\n\n**(i)** A1, B1, A2L.\n\n**(ii)** R-514A: <u>toxicity monitoring</u>.\n\n**(iii)** R-1234ze(E): <u>flammability rules</u>.\n\n**(iv)** <mark>R-1233zd(E)</mark> for a basement, subject to efficiency and service support.\n\n:::tip A complete answer shows\n- Letter = toxicity, number = flammability\n- Plant-room consequences for each\n- A reasoned choice with a supplier question\n:::\n\n**Where people slip:** choosing on GWP alone.\n\n**Going further:** how does the basement change ventilation compared with a roof plant?"
+ },
+ {
+  "id": "hv-37-q22",
+  "chapter": "ch-37",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A 1000 TR chiller's submittal shows 151 L/s evaporator flow at 55 kPa pressure drop. On site the balancer measures 181 L/s.*",
+  "hint": "Square law for Δp; ΔT ∝ 1/flow.",
+  "parts": [
+   {
+    "stem": "By how much is the flow over the design?",
+    "marks": 1,
+    "model_answer": "181/151 = 1.20: 20 % over."
+   },
+   {
+    "stem": "Estimate the new evaporator pressure drop (Δp ∝ flow²).",
+    "marks": 1,
+    "model_answer": "$55 \\times 1.2^2 = 79$ kPa."
+   },
+   {
+    "stem": "What happens to the chilled-water ΔT at the same load?",
+    "marks": 1,
+    "model_answer": "ΔT falls to 5.56/1.2 = 4.6 K."
+   },
+   {
+    "stem": "What would you do?",
+    "marks": 1,
+    "model_answer": "Trim the pump (VSD setpoint or impeller) to design flow, check the balancing valves, and confirm the evaporator's maximum flow limit."
+   }
+  ],
+  "model_answer": "**(i)** 20 % over design.\n\n**(ii)** $\\Delta p \\approx 55 \\times 1.44 =$ <mark>79 kPa</mark>.\n\n**(iii)** ΔT ≈ 4.6 K at the same load: the low-ΔT problem starts here.\n\n**(iv)** Trim the pump to design flow, recheck balancing, and keep within the maker's tube-velocity limit (erosion).\n\n:::tip A complete answer shows\n- Square law for pressure drop\n- ΔT inversely proportional to flow\n- A pump-side fix\n:::\n\n**Where people slip:** thinking more flow always means more cooling.\n\n**Going further:** what tube velocity would that flow give, and why does erosion matter?"
+ }
+]

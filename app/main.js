@@ -6,7 +6,7 @@ import { initPWA } from './pwa.js';
 import { $, $$, html, raw, icon, esc, openSheet, emptyState } from './ui.js';
 import { views, prefetchView } from './views/index.js';
 import { verifySession, verifyDbSession, isDbMode } from './auth.js';
-import { classAllowed, subjectAllowed } from './access.js';
+import { classAllowed, subjectAllowed, classVisible } from './access.js';
 import { parseHash } from './router.js';
 
 const PUBLIC_ROUTES = new Set(['signin', 'request', 'access', 'login', 'awaiting', 'reset']);
@@ -27,7 +27,7 @@ const TABS = [
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
 /** Which tab / side link a screen belongs to. */
-const TAB_OF = { subjects: 'today', timetable: 'today', plan: 'today', recall: 'today', cards: 'today', progress: 'more', mind: 'home', library: 'library', dictionary: 'dictionary', books: 'home', classes: 'home' };
+const TAB_OF = { subjects: 'today', timetable: 'today', plan: 'today', recall: 'today', cards: 'today', progress: 'more', mind: 'home', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'home', classes: 'home' };
 
 function renderTabbar(active) {
   const a = { library: 'home', dictionary: 'home' }[active] || active;
@@ -106,8 +106,10 @@ async function render(route) {
     if (s?.pending && route.name !== 'awaiting') { sessionChecked = null; route = { name: 'awaiting', profile: s.pending, seg: [] }; }
     if (!s) sessionChecked = null;
   }
+  // Admin-only classes (HVAC) and their glossary do not exist for anyone else
+  if ((route.classId && !classVisible(route.classId)) || (route.name === 'glossary' && !classVisible('hvac'))) route = { name: 'not-found', seg: route.seg };
   // Class and subject access set by the admin (db mode; admins are never limited)
-  if (route.classId && !PUBLIC_ROUTES.has(route.name)
+  else if (route.classId && !PUBLIC_ROUTES.has(route.name)
     && (!classAllowed(route.classId, route.streamId) || (route.subjectId && !subjectAllowed(route.classId, route.streamId, route.subjectId)))) {
     route = { name: 'locked', classId: route.classId, streamId: route.streamId, subjectId: route.subjectId, seg: [] };
   }
@@ -165,10 +167,11 @@ async function render(route) {
 async function openSearch() {
   const s = store.settings;
   const idx = await data.index();
-  const [lib, dict] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null)]);
+  const [lib, dict, glossary] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null),
+    classVisible('hvac') ? fetch('data/glossary/hvac-index.json').then((r) => r.json()).catch(() => null) : null]);
   const items = [];
   for (const c of idx.classes) for (const st of c.streams) {
-    if (!classAllowed(c.id, st.id)) continue;
+    if (!classAllowed(c.id, st.id) || !classVisible(c.id)) continue;
     const own = c.id === s.class && (streamless(c.id) || st.id === s.stream);
     for (const sub of st.subjects) {
       if (sub.status !== 'live' || !subjectAllowed(c.id, st.id, sub.id) || !sub.units) continue;
@@ -179,6 +182,7 @@ async function openSearch() {
   for (const w of lib?.works || []) { const a = lib.authors.find((x) => x.id === w.by); items.push({ kind: 'lib', href: `#/library/book/${w.id}`, icon: 'layers', colour: a?.colour || '5A3A22', title: w.title, sub: `Library · ${a?.name || w.by_name || ''}`, hay: `${w.title} ${a?.name || w.by_name || ''} ${a?.native || ''}`.toLowerCase() }); }
   for (const a of lib?.authors || []) items.push({ kind: 'lib', href: `#/library/writer/${a.id}`, icon: 'user', colour: a.colour || '5A3A22', title: a.name, sub: `Library · writer${a.native ? ' · ' + a.native : ''}`, hay: `${a.name} ${a.native || ''}`.toLowerCase() });
   for (const e of dict?.entries || []) items.push({ kind: 'word', href: `#/dictionary/${e.id}`, icon: 'book', colour: '1F5FAD', title: e.k === 'quote' ? `“${e.w}”` : e.w, sub: `Dictionary · ${e.s || ''}`, hay: `${e.w}`.toLowerCase() });
+  for (const e of glossary?.entries || []) items.push({ kind: 'word', href: `#/glossary/${e.id}`, icon: 'book', colour: '0E7C86', title: e.w, sub: `HVAC glossary · ${e.s || ''}`, hay: `${e.w}`.toLowerCase() });
   const panel = document.createElement('div');
   panel.innerHTML = `<input type="search" placeholder="Chapters, books, writers, words…" aria-label="Search everything" autocomplete="off"><div class="list mt-4" id="search-results"></div>`;
   const input = panel.querySelector('input');

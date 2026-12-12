@@ -1,0 +1,110 @@
+[
+  {
+    "id": "lift-ladder",
+    "kind": "figure",
+    "title": "Lift: air- vs water-cooled",
+    "svg": "ref: notes#ch37-lift",
+    "back": "Air-cooled at 46 °C condenses near 60 °C; water-cooled near 38 °C. Lift 56 K vs 34 K: Carnot COP 4.9 vs 8.2.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "surge-map",
+    "kind": "figure",
+    "title": "Centrifugal map and surge",
+    "svg": "ref: notes#ch37-surge-map",
+    "back": "Run right of the surge line. High lift plus low flow pushes it left: knocking, unloading, trips.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "iplv",
+    "kind": "formula",
+    "title": "IPLV in kW/TR",
+    "tex": "\\dfrac{1}{\\frac{0.01}{A}+\\frac{0.42}{B}+\\frac{0.45}{C}+\\frac{0.12}{D}}",
+    "legend": [
+      "A–D = kW/TR at 100, 75, 50, 25 %"
+    ],
+    "back": "Weights 1/42/45/12 %: plants live at part load. Harmonic mean for kW/TR.",
+    "stars": 3
+  },
+  {
+    "id": "flow-dt",
+    "kind": "formula",
+    "title": "Chilled-water flow",
+    "tex": "\\dot m=\\dfrac{\\dot Q}{c_p\\,\\Delta T}",
+    "legend": [
+      "cp = 4.19 kJ/kg K",
+      "ΔT = return minus supply"
+    ],
+    "back": "2.4 gpm per ton is a 5.56 K ΔT. Low ΔT means more flow and more pump power.",
+    "stars": 2
+  },
+  {
+    "id": "carnot-lift",
+    "kind": "formula",
+    "title": "Carnot COP from lift",
+    "tex": "\\text{COP}_C=\\dfrac{T_e}{T_c-T_e}",
+    "legend": [
+      "Te, Tc = evaporating, condensing (K)"
+    ],
+    "back": "Every kelvin of lift costs COP. Real chillers reach about half to two-thirds of Carnot.",
+    "stars": 3
+  },
+  {
+    "id": "makeup",
+    "kind": "formula",
+    "title": "Tower make-up water",
+    "tex": "\\begin{gathered}E=\\dot Q_\\text{rej}/h_{fg}\\\\ M=E\\,\\dfrac{\\text{CoC}}{\\text{CoC}-1}\\end{gathered}",
+    "legend": [
+      "CoC = cycles of concentration",
+      "hfg = about 2400 kJ/kg"
+    ],
+    "back": "1000 TR at COP 6: about 6.2 m³/h evaporated, about 8.2 m³/h make-up at 4 cycles.",
+    "stars": 2
+  },
+  {
+    "id": "air-vs-water",
+    "kind": "compare",
+    "title": "Air-cooled vs water-cooled",
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Sun over an air-cooled unit and a cooling tower over a water-cooled unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><circle cx=\"40\" cy=\"30\" r=\"12\" class=\"u\"/><rect x=\"20\" y=\"70\" width=\"80\" height=\"45\" rx=\"4\"/><path d=\"M150,115 L160,60 H200 L210,115 Z\"/><path d=\"M165,45 q5,-10 0,-20 M185,45 q5,-10 0,-20\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"22\" y=\"132\">air-cooled</text><text x=\"140\" y=\"132\">water-cooled</text></g></svg>",
+    "back": "Air: no water, high lift, hurt by sand, salt and recirculation. Water: low lift and power, but towers, treatment and water (TSE).",
+    "stars": 3
+  },
+  {
+    "id": "compressors",
+    "kind": "compare",
+    "title": "Scroll, screw, centrifugal, magnetic",
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Four compressor sizes from small scroll to large centrifugal\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"15\" y=\"90\" width=\"30\" height=\"30\"/><rect x=\"65\" y=\"70\" width=\"40\" height=\"50\"/><rect x=\"125\" y=\"40\" width=\"50\" height=\"80\"/><rect x=\"190\" y=\"55\" width=\"40\" height=\"65\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"12\" y=\"135\">scroll</text><text x=\"68\" y=\"135\">screw</text><text x=\"125\" y=\"135\">centrif.</text><text x=\"190\" y=\"135\">mag.</text></g></svg>",
+    "back": "Scroll small and modular; screw tolerates lift; centrifugal most efficient but surges; magnetic-bearing oil-free with VSD.",
+    "stars": 2
+  },
+  {
+    "id": "safety-class",
+    "kind": "mnemonic",
+    "title": "Letter for lungs, number for fire",
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Letters A and B for toxicity, numbers 1 to 3 for flammability\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"30\"><text x=\"40\" y=\"80\">A B</text><text x=\"130\" y=\"80\" class=\"uf\">1 2L 3</text></g></svg>",
+    "back": "A lower, B higher toxicity. 1 no flame spread, 2L mild, 2 flammable, 3 highly flammable. R-1234ze(E) is A2L; R-514A is B1.",
+    "stars": 2
+  },
+  {
+    "id": "head-pressure",
+    "kind": "process",
+    "title": "Head-pressure trip, step by step",
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Gauge needle in the red zone\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M40,110 A80,80 0 0 1 200,110\"/><path d=\"M170,55 A80,80 0 0 1 200,110\" stroke=\"#E0B400\" stroke-width=\"5\"/><path d=\"M120,110 L180,62\" class=\"u\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"currentColor\"/></svg>",
+    "back": "Alarm history → condenser approach → fans, coils, recirculation → charge and non-condensables → fix and trend.",
+    "stars": 3
+  },
+  {
+    "id": "magnetic-bearing",
+    "kind": "event",
+    "title": "Magnetic-bearing chillers in the Gulf",
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Shaft floating between two magnets\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"40\" y=\"60\" width=\"160\" height=\"16\" class=\"u\"/><path d=\"M60,40 h30 M150,40 h30 M60,98 h30 M150,98 h30\" stroke-width=\"6\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"70\" y=\"130\">no oil, VSD</text></g></svg>",
+    "back": "Excellent part load, no oil. Check air-cooled lift envelope, harmonics against utility limits, and power-loss ride-through.",
+    "stars": 2
+  }
+]

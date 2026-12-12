@@ -1,0 +1,176 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "h",
+ "entries": [
+  {
+   "id": "harmonics",
+   "word": "harmonics",
+   "kind": "term",
+   "pos": "noun",
+   "say": "har-MON-iks",
+   "short": "distorted current drawn by drives, at multiples of 50 Hz",
+   "senses": [
+    {
+     "meaning": "Currents at whole multiples of the supply frequency drawn by rectifiers in drives; they heat cables and transformers and utilities limit them at the connection.",
+     "example": "Specify active filters or low-harmonic drives for a plant of magnetic-bearing chillers.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "variable-speed-drive"
+   ]
+  },
+  {
+   "id": "heat-engine",
+   "word": "heat engine",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET EN-jin",
+   "short": "a cyclic device that turns part of the heat it receives into work",
+   "senses": [
+    {
+     "meaning": "A device working in a cycle that takes heat from a hot source, delivers work and rejects the rest of the heat to a cold sink.",
+     "example": "A gas-engine generator is a heat engine whose rejected heat can drive an absorption chiller.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "thermal-efficiency",
+    "kelvin-planck-statement"
+   ]
+  },
+  {
+   "id": "heat-exchanger-effectiveness",
+   "word": "heat exchanger effectiveness",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET eks-CHAYN-jer i-FEK-tiv-niss",
+   "short": "actual heat transfer divided by the maximum possible",
+   "senses": [
+    {
+     "meaning": "ε = Q/Qₘₐₓ, where Qₘₐₓ = Cₘᵢₙ × (hot inlet − cold inlet). It depends on NTU, the capacity ratio and the flow arrangement; with phase change on one side ε = 1 − e^(−NTU).",
+     "example": "A coil with an effectiveness of 0.86 cools air 86 % of the way from its inlet temperature to the refrigerant temperature.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "number-of-transfer-units",
+    "log-mean-temperature-difference"
+   ]
+  },
+  {
+   "id": "heat-pump",
+   "word": "heat pump",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET PUMP",
+   "short": "a refrigerating machine used for the heat it delivers",
+   "senses": [
+    {
+     "meaning": "A machine that uses work to move heat from a cold place to a warm one, valued for the heat it gives to the warm side. Same cycle as a refrigerator.",
+     "example": "In winter the split unit runs as a heat pump, taking heat from outdoor air to warm the room.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "coefficient-of-performance"
+   ]
+  },
+  {
+   "id": "heat-transfer-coefficient",
+   "word": "heat transfer coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET TRANS-fer koh-i-FISH-unt",
+   "short": "convective heat flow per m² per kelvin, h in W/m² K",
+   "senses": [
+    {
+     "meaning": "The constant h in Newton's law of cooling, Q = hA(Tₛ − T∞). It depends on the flow (speed, laminar or turbulent), the fluid's properties and the geometry, not on the fluid alone.",
+     "example": "Air blown over a coil might have a heat transfer coefficient of 50 W/m² K; water in the tubes, several thousand.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "film coefficient",
+    "convection coefficient"
+   ],
+   "related": [
+    "natural-convection",
+    "forced-convection",
+    "nusselt-number"
+   ]
+  },
+  {
+   "id": "humidity",
+   "word": "humidity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "hyoo-MID-i-tee",
+   "short": "the amount of water vapour in the air",
+   "senses": [
+    {
+     "meaning": "The amount of water vapour in the air, often given as a percentage of the most the air could hold at that temperature.",
+     "example": "On a sticky monsoon day the humidity can be above 90 per cent.",
+     "subject": "science"
+    }
+   ]
+  },
+  {
+   "id": "hydraulic-diameter",
+   "word": "hydraulic diameter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "hy-DROL-ik dy-AM-i-ter",
+   "short": "4 × area ÷ wetted perimeter of a non-round duct",
+   "senses": [
+    {
+     "meaning": "Four times the flow area divided by the wetted perimeter; for a rectangle a × b it is 2ab/(a+b). It replaces D in the Reynolds number and the Darcy–Weisbach equation.",
+     "example": "A 400 × 200 mm duct has a hydraulic diameter of 267 mm.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "equivalent-diameter",
+    "darcy-weisbach-equation"
+   ]
+  },
+  {
+   "id": "hydrofluorocarbon",
+   "word": "hydrofluorocarbon (HFC)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HY-droh-FLOR-oh-kar-bun",
+   "short": "a refrigerant with no chlorine: safe for ozone but a strong greenhouse gas",
+   "senses": [
+    {
+     "meaning": "A compound of hydrogen, fluorine and carbon, such as R-134a or R-410A. It does not harm the ozone layer, but many HFCs trap heat thousands of times more strongly than carbon dioxide, so the Kigali Amendment phases them down.",
+     "example": "Most split ACs sold in India in the 2010s used HFC refrigerants.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "chlorofluorocarbon",
+    "global-warming-potential",
+    "kigali-amendment"
+   ]
+  },
+  {
+   "id": "hypocaust",
+   "word": "hypocaust",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HY-poh-kawst",
+   "short": "Roman heating: hot gas flowing under a raised floor",
+   "senses": [
+    {
+     "meaning": "A Roman heating system in which hot gases from a furnace flowed through a space under a floor raised on stacks of tiles, then up hollow flues in the walls.",
+     "example": "The baths were warmed by a hypocaust, so no smoke entered the room.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "ondol"
+   ]
+  }
+ ]
+}

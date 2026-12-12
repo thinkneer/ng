@@ -191,27 +191,32 @@ for (const f of listJSON(join(ROOT, 'data', 'progress'))) {
   validate('progress', f, readJSON(f));
 }
 
-// ---------- data/dictionary/<letter>.json (one dictionary for every class and subject) ----------
-// Notes link a word with [[word]] or [[shown text|entry-id]]; the app shows a pop-up and links to #/dictionary/<id>.
-const dictionary = new Map(); // id → entry
-const dictSeen = new Map();   // id → [{ r: route, t: chapter title, c: class, s: subject }]
-const dictRefs = [];          // { path, id, line } from notes, checked once every file is read
+// ---------- word books: data/dictionary/<letter>.json (one dictionary for every class and subject) and
+// data/glossary/<class>/<letter>.json (a class's own glossary: HVAC, admin decision 12 Dec 2026, shown to the admin only).
+// Notes link a word with [[word]] or [[shown text|entry-id]]; the app shows a pop-up and links to #/dictionary/<id>
+// (or #/glossary/<id> on the pages of a class that has its own glossary).
+const GLOSSARY_CLASSES = ['hvac'];           // these classes link [[words]] to data/glossary/<class>/, never to the Dictionary
+const bookOf = (classId) => (GLOSSARY_CLASSES.includes(classId) ? classId : 'dictionary');
+const books = new Map();                     // 'dictionary' | <class> → { dir, entries: Map(id → entry), seen: Map(id → [{ r, t, c, s }]) }
+const dictRefs = [];                         // { path, id, line, book } from notes, checked once every file is read
 const dictSlug = (s) => s.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-{
-  const dDir = join(ROOT, 'data', 'dictionary');
-  for (const f of listJSON(dDir)) {
+for (const book of ['dictionary', ...GLOSSARY_CLASSES]) {
+  const dDir = book === 'dictionary' ? join(ROOT, 'data', 'dictionary') : join(ROOT, 'data', 'glossary', book);
+  const entries = new Map();
+  books.set(book, { dir: dDir, entries, seen: new Map() });
+  for (const f of existsSync(dDir) ? listJSON(dDir) : []) {
     const d = readJSON(f);
     if (!validate('dictionary', f, d)) continue;
     const letter = f.replace(/.*\//, '').replace('.json', '');
     if (d.letter !== letter) err(f, `letter "${d.letter}" does not match the file name`);
     for (const e of d.entries) {
       if (e.id[0] !== letter) err(f, `${e.id}: belongs in ${e.id[0]}.json`);
-      if (dictionary.has(e.id)) err(f, `${e.id}: duplicate id`);
+      if (entries.has(e.id)) err(f, `${e.id}: duplicate id`);
       if (e.kind === 'quote' && !e.full_line && e.word.split(/\s+/).length > 8) err(f, `${e.id}: a quote from a work still in copyright is a key phrase of at most 8 words (set "full_line": true only for out-of-copyright works; CLAUDE.md §4e)`);
-      dictionary.set(e.id, e);
+      entries.set(e.id, e);
     }
   }
-  for (const e of dictionary.values()) for (const r of e.related || []) if (!dictionary.has(r)) err(join(ROOT, 'data', 'dictionary', `${e.id[0]}.json`), `${e.id}: related "${r}" is not in the dictionary`);
+  for (const e of entries.values()) for (const r of e.related || []) if (!entries.has(r)) err(join(dDir, `${e.id[0]}.json`), `${e.id}: related "${r}" is not in ${book === 'dictionary' ? 'the dictionary' : `the ${book} glossary`}`);
 }
 /** [[word]] / [[shown|id]] links in a notes file (outside blocks and drawings). */
 function collectWords(path, where) {
@@ -220,8 +225,10 @@ function collectWords(path, where) {
   lines.forEach((line, i) => {
     for (const m of line.matchAll(/\[\[([^\]\n|]+?)(?:\|([^\]\n]+?))?\]\]/g)) {
       const id = dictSlug(m[2] || m[1]);
-      dictRefs.push({ path, id, line: i + 1 });
-      const list = dictSeen.get(id) || []; if (!list.some((x) => x.r === where.r)) list.push(where); dictSeen.set(id, list);
+      const book = bookOf(where.c);
+      dictRefs.push({ path, id, line: i + 1, book });
+      const seen = books.get(book).seen;
+      const list = seen.get(id) || []; if (!list.some((x) => x.r === where.r)) list.push(where); seen.set(id, list);
     }
   });
 }
@@ -238,7 +245,7 @@ const index = {
 if (classes) {
   for (const cls of classes.classes) {
     const classDirName = `class-${cls.id}`;
-    const outClass = { id: cls.id, name: cls.name, board_year: cls.board_year, status: cls.status, streams: [] };
+    const outClass = { id: cls.id, name: cls.name, board_year: cls.board_year, status: cls.status, ...(cls.visibility ? { visibility: cls.visibility } : {}), streams: [] };
     for (const stream of cls.streams) {
       const outStream = { id: stream.id, name: stream.name, status: stream.status, subjects: [] };
       for (const subj of stream.subjects) {
@@ -624,12 +631,24 @@ for (const [dir, ids] of Object.entries(missingCards)) {
 }
 
 // ---------- dictionary: every [[link]] must have an entry; write the search index ----------
-for (const r of dictRefs) if (!dictionary.has(r.id)) err(r.path, `line ${r.line}: [[${r.id}]] is not in data/dictionary/${r.id[0] || '?'}.json`);
-const dictIndex = [...dictionary.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })).map((e) => ({
+for (const r of dictRefs) {
+  const bk = books.get(r.book);
+  if (!bk.entries.has(r.id)) err(r.path, `line ${r.line}: [[${r.id}]] is not in ${rel(bk.dir)}/${r.id[0] || '?'}.json`);
+}
+const wordIndex = (bk) => [...bk.entries.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })).map((e) => ({
   id: e.id, w: e.word, k: e.kind, ...(e.pos ? { p: e.pos } : {}), s: e.short, ...(e.kind === 'quote' ? { by: e.by, from: e.from } : {}),
   sub: [...new Set(e.senses.map((x) => x.subject).filter(Boolean))], cls: [...new Set(e.senses.flatMap((x) => x.classes || []))],
-  ...(dictSeen.get(e.id) ? { seen: dictSeen.get(e.id) } : {}),
+  ...(bk.seen.get(e.id) ? { seen: bk.seen.get(e.id) } : {}),
 }));
+const dictIndex = wordIndex(books.get('dictionary'));
+
+// ---------- admin-only classes: data/classes.json "visibility": "admin" must match ADMIN_ONLY_CLASSES in app/access.js ----------
+{
+  const m = readFileSync(join(ROOT, 'app', 'access.js'), 'utf8').match(/ADMIN_ONLY_CLASSES\s*=\s*\[([^\]]*)\]/);
+  const inApp = (m ? m[1].match(/'([^']+)'/g) || [] : []).map((x) => x.slice(1, -1)).sort().join();
+  const inData = index.classes.filter((c) => c.visibility === 'admin').map((c) => c.id).sort().join();
+  if (inApp !== inData) err(join(ROOT, 'data', 'classes.json'), `admin-only classes [${inData}] must match ADMIN_ONLY_CLASSES [${inApp}] in app/access.js`);
+}
 
 // ---------- library: chapter links point at real chapters; "text" matches the chapter's full text ----------
 {
@@ -667,6 +686,7 @@ if (!CHECK_ONLY) {
   writeFileSync(join(ROOT, 'data', 'index.json'), JSON.stringify(index, null, 2) + '\n');
   writeFileSync(join(ROOT, 'data', 'memory.json'), JSON.stringify(memory, null, 1) + '\n');
   writeFileSync(join(ROOT, 'data', 'dictionary-index.json'), JSON.stringify({ generated: index.generated, count: dictIndex.length, entries: dictIndex }) + '\n');
+  for (const c of GLOSSARY_CLASSES) { const gi = wordIndex(books.get(c)); writeFileSync(join(ROOT, 'data', 'glossary', `${c}-index.json`), JSON.stringify({ generated: index.generated, count: gi.length, entries: gi }) + '\n'); }
   console.log(`wrote data/index.json (${warnings.length} warning(s))`);
 } else {
   console.log(`check passed (${warnings.length} warning(s))`);
