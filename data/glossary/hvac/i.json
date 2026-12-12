@@ -75,6 +75,26 @@
    ]
   },
   {
+   "id": "integrated-part-load-value",
+   "word": "integrated part load value (IPLV)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-tuh-gray-tid PART LOHD VAL-yoo",
+   "short": "one number for chiller efficiency across 100, 75, 50 and 25 % load",
+   "senses": [
+    {
+     "meaning": "A weighted average of chiller efficiency at four loads (weights 1, 42, 45 and 12 %) with the condenser relieved at lower loads; NPLV is the same at non-standard conditions.",
+     "example": "Full load 0.60 kW/TR but IPLV 0.48 kW/TR.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "tip": "For kW/TR take the weighted harmonic mean, not the plain average.",
+   "related": [
+    "ahri-550-590",
+    "kw-per-ton"
+   ]
+  },
+  {
    "id": "intensive-property",
    "word": "intensive property",
    "kind": "term",

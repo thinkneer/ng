@@ -64,6 +64,25 @@
    ]
   },
   {
+   "id": "lift",
+   "word": "lift",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIFT",
+   "short": "condensing minus evaporating temperature: the work a chiller must do",
+   "senses": [
+    {
+     "meaning": "The temperature (or pressure) difference a compressor must raise refrigerant through, from the evaporator to the condenser. Higher lift means lower COP and, for centrifugals, a surge risk.",
+     "example": "Air-cooled on a 46 °C day: lift about 56 K; water-cooled: about 34 K.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "surge",
+    "chiller"
+   ]
+  },
+  {
    "id": "log-mean-temperature-difference",
    "word": "log mean temperature difference",
    "kind": "term",

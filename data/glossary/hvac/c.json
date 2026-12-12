@@ -55,6 +55,26 @@
    ]
   },
   {
+   "id": "chiller",
+   "word": "chiller",
+   "kind": "term",
+   "pos": "noun",
+   "say": "CHIL-ur",
+   "short": "a packaged machine that cools water for a building's coils",
+   "senses": [
+    {
+     "meaning": "A factory-built refrigeration machine (vapour-compression or absorption) that cools water or glycol, which pumps then carry to air handlers and fan coils.",
+     "example": "The plant has four 1000 TR water-cooled chillers, one on standby.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "lift",
+    "integrated-part-load-value",
+    "kw-per-ton"
+   ]
+  },
+  {
    "id": "chlorofluorocarbon",
    "word": "chlorofluorocarbon (CFC)",
    "kind": "term",
@@ -240,6 +260,24 @@
    ]
   },
   {
+   "id": "condenser-approach",
+   "word": "condenser approach",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-DEN-sur uh-PROHCH",
+   "short": "condensing temperature minus the air or water entering the condenser",
+   "senses": [
+    {
+     "meaning": "How far the refrigerant's condensing temperature sits above the cooling medium; it grows as tubes foul, coils clog or air recirculates, so it is the first number to check in a head-pressure fault.",
+     "example": "Design approach 2 K; today 6 K: the condenser tubes need cleaning.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "lift"
+   ]
+  },
+  {
    "id": "conservation-of-energy",
    "word": "conservation of energy",
    "kind": "term",
@@ -375,6 +413,25 @@
    ],
    "related": [
     "expendable-refrigerant"
+   ]
+  },
+  {
+   "id": "cycles-of-concentration",
+   "word": "cycles of concentration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SY-kulz uv kon-sun-TRAY-shun",
+   "short": "how many times more concentrated tower water is than its make-up",
+   "senses": [
+    {
+     "meaning": "The ratio of dissolved solids in cooling-tower water to those in the make-up water; equal to make-up divided by blowdown when drift is ignored.",
+     "example": "Raising cycles from 3 to 6 cuts blowdown by more than half.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "blowdown",
+    "treated-sewage-effluent"
    ]
   }
  ]
