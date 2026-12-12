@@ -952,11 +952,140 @@
                       "number": 5,
                       "title": "Exploring Mixtures and their Separation",
                       "unit": "chem",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Chemistry (placeholder 20 marks, shared by Ch 5, 8, 9); concentration numericals, solution vs suspension vs colloid, the labelled distillation set-up and choosing a separation method are favourite 2-, 3- and 5-mark questions (estimate)",
+                      "summary": "Homogeneous and heterogeneous mixtures · concentration (% m/m, m/v, v/v) · solubility curves · crystallization · distillation · chromatography · separating funnel · sublimation · alloys · suspensions, centrifugation, coagulation · colloids · Tyndall effect · lab",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 10,
+                        "explain": 2,
+                        "numerical": 8,
+                        "graph": 1,
+                        "steps": 1,
+                        "figure": 2,
+                        "draw": 2,
+                        "mnemonic": 4
+                      },
+                      "words": 5011,
+                      "read_minutes": 21,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iesc105",
+                        "pages": [
+                          1,
+                          22
+                        ],
+                        "start_at": "Have you ever wondered how",
+                        "end_before": "At a Glance",
+                        "skip": [
+                          {
+                            "from": "Table 5.1: Properties of different",
+                            "to": "We use various properties, such"
+                          }
+                        ],
+                        "drop": [
+                          "Exploration|Grade 9",
+                          "Exploring Mixtures and their Separation",
+                          "y",
+                          "Curiosity",
+                          "Grade 6",
+                          "Grade 8",
+                          "Chapter 6",
+                          "Chapter 9"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "5.1 How Can We Classify",
+                            "notes": "Homogeneous and heterogeneous mixtures"
+                          },
+                          {
+                            "at": "5.2 Solutions",
+                            "notes": "Solutions and concentration"
+                          },
+                          {
+                            "at": "A. Mass by mass percentage",
+                            "notes": "Mass by mass percentage"
+                          },
+                          {
+                            "at": "B. Mass by volume percentage",
+                            "notes": "Mass by volume and volume by volume"
+                          },
+                          {
+                            "at": "5.2.3 Solubility of substances",
+                            "notes": "Solubility and solubility curves"
+                          },
+                          {
+                            "at": "5.3.1 Crystallization",
+                            "notes": "Crystallization"
+                          },
+                          {
+                            "at": "5.3.2 Distillation",
+                            "notes": "Distillation"
+                          },
+                          {
+                            "at": "5.3.3 Paper Chromatography",
+                            "notes": "Paper chromatography"
+                          },
+                          {
+                            "at": "5.4.1 Separation of two immiscible",
+                            "notes": "Separating immiscible liquids"
+                          },
+                          {
+                            "at": "5.4.2 Sublimation",
+                            "notes": "Sublimation"
+                          },
+                          {
+                            "at": "Is it possible to dissolve",
+                            "notes": "Alloys: mixtures you cannot pull apart"
+                          },
+                          {
+                            "at": "5.4.3 Suspensions",
+                            "notes": "Suspensions, and cleaning muddy water"
+                          },
+                          {
+                            "at": "A. Centrifugation",
+                            "notes": "Centrifugation"
+                          },
+                          {
+                            "at": "B. Coagulation",
+                            "notes": "Coagulation"
+                          },
+                          {
+                            "at": "5.4.4 Colloids",
+                            "notes": "Colloids"
+                          },
+                          {
+                            "at": "5.5 Tyndall Effect",
+                            "notes": "The Tyndall effect"
+                          },
+                          {
+                            "at": "We use various properties, such",
+                            "notes": "Choosing a method, in the lab and in life"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-08",
@@ -1196,10 +1325,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 11,
-                "mustknow": 11,
-                "formulas": 11,
-                "questions": 11,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 13
               },
               "exam_mode": "built"

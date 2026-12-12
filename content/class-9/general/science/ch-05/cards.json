@@ -1,0 +1,132 @@
+[
+ {
+  "id": "mass-percent",
+  "kind": "formula",
+  "title": "Mass by mass percentage",
+  "tex": "\\%\\,\\text{m/m}=\\dfrac{m_\\text{solute}}{m_\\text{solution}}\\times100",
+  "legend": [
+   "solution = solute + solvent"
+  ],
+  "back": "15 g sugar in 135 g water: 15 ÷ 150 × 100 = 10 %.",
+  "stars": 3
+ },
+ {
+  "id": "mass-volume-percent",
+  "kind": "formula",
+  "title": "Mass by volume percentage",
+  "tex": "\\%\\,\\text{m/v}=\\dfrac{\\text{g solute}}{\\text{mL solution}}\\times100",
+  "legend": [
+   "0.9 % = saline drip"
+  ],
+  "back": "Grams in every 100 mL of solution: a 500 mL saline drip holds 4.5 g salt.",
+  "stars": 3
+ },
+ {
+  "id": "volume-percent",
+  "kind": "formula",
+  "title": "Volume by volume percentage",
+  "tex": "\\%\\,\\text{v/v}=\\dfrac{\\text{mL solute}}{\\text{mL solution}}\\times100",
+  "legend": [
+   "v/v = two miscible liquids"
+  ],
+  "back": "Sanitiser, vinegar. Make up to the final volume; never just add solvent.",
+  "stars": 2
+ },
+ {
+  "id": "solubility-curve",
+  "kind": "formula",
+  "title": "Crystals on cooling",
+  "tex": "\\begin{gathered}m=\\dfrac{(S_\\text{hot}-S_\\text{cold})\\,w}{100}\\end{gathered}",
+  "legend": [
+   "S = g per 100 g water",
+   "w = water (g)"
+  ],
+  "back": "Potassium nitrate 60 → 20 °C: 78 g per 100 g water. Salt: about 1 g, so salt comes from evaporation.",
+  "stars": 2
+ },
+ {
+  "id": "crystallization-steps",
+  "kind": "process",
+  "title": "Purifying by crystallization",
+  "svg": "ref: notes#copper-sulfate-crystals",
+  "back": "Saturate hot → filter hot → cool slowly → filter, rinse, dry. Impurities stay in the liquid.",
+  "stars": 2
+ },
+ {
+  "id": "distillation",
+  "kind": "figure",
+  "title": "Distillation set-up",
+  "svg": "ref: notes#distillation-setup",
+  "back": "Lower-boiling liquid vaporises, condenses, is collected. Water in low, out high. Needs ≥ 25 °C gap.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "chromatography",
+  "kind": "figure",
+  "title": "Paper chromatography",
+  "svg": "ref: notes#chromatography-strip",
+  "back": "Pencil start line, small spot, solvent below the spot; each dye travels a different distance.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "separating-funnel",
+  "kind": "figure",
+  "title": "Separating funnel",
+  "svg": "ref: notes#separating-funnel",
+  "back": "Less dense oil on top; run the water off first through the stopcock.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "sublimation",
+  "kind": "figure",
+  "title": "Sublimation of camphor",
+  "svg": "ref: notes#sublimation-setup",
+  "back": "Solid → vapour without melting; deposits on the cool funnel. Sand stays in the dish.",
+  "stars": 2
+ },
+ {
+  "id": "blood-spun",
+  "kind": "figure",
+  "title": "Blood after centrifugation",
+  "svg": "ref: notes#blood-tube",
+  "back": "Plasma on top, thin white cells and platelets, red cells at the bottom: haematocrit about 45 %.",
+  "stars": 2
+ },
+ {
+  "id": "particle-sizes",
+  "kind": "compare",
+  "title": "Solution, colloid, suspension",
+  "svg": "ref: notes#particle-size-ladder",
+  "back": "Under 1 nm · 1–1000 nm · over 1000 nm. Only a suspension settles; only a solution hides a beam.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "tyndall",
+  "kind": "figure",
+  "title": "Tyndall effect",
+  "svg": "ref: notes#tyndall-beakers",
+  "back": "Colloids and suspensions scatter a beam, so its path shows; true solutions do not.",
+  "stars": 3
+ },
+ {
+  "id": "low-in-high-out",
+  "kind": "mnemonic",
+  "title": "Condenser water",
+  "svg": "ref: notes#distillation-setup",
+  "back": "Low In, High Out: cooling water enters at the lower end so the jacket stays full.",
+  "stars": 1
+ }
+]
