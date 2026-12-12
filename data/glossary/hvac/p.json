@@ -3,6 +3,25 @@
  "letter": "p",
  "entries": [
   {
+   "id": "partial-storage",
+   "word": "partial storage",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAR-shul STOR-ij",
+   "short": "thermal storage that covers part of the peak while chillers keep running",
+   "senses": [
+    {
+     "meaning": "A thermal storage strategy in which the chillers run through the peak and the store covers only the load above their output. Load levelling, its simplest form, sizes the chillers at the day's average load.",
+     "example": "With partial storage the 3000 TR peak was met by 2000 TR of chillers and 1000 TR from the tank.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "thermal-energy-storage",
+    "stratified-tank"
+   ]
+  },
+  {
    "id": "patent",
    "word": "patent",
    "kind": "word",
@@ -199,6 +218,46 @@
    ]
   },
   {
+   "id": "pressure-independent-control-valve",
+   "word": "pressure-independent control valve",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PRESH-er in-dee-PEN-dent kun-TROHL VALV",
+   "short": "a coil valve that holds its set flow whatever the pressure around it",
+   "senses": [
+    {
+     "meaning": "A two-way control valve with a built-in regulator that keeps the flow at each opening constant as the system pressure changes. It stops coils overflowing near the pump and is a standard cure for low ΔT. Often called a PICV.",
+     "example": "After the PICVs were fitted, the tower's chilled-water ΔT rose from 4 K to 7 K.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "PICV"
+   ],
+   "related": [
+    "low-delta-t-syndrome"
+   ]
+  },
+  {
+   "id": "primary-secondary-pumping",
+   "word": "primary–secondary pumping",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PRY-mair-ee SEK-un-dair-ee PUMP-ing",
+   "short": "separate pumps for the chillers and for the building, joined by a decoupler",
+   "senses": [
+    {
+     "meaning": "A chilled-water layout in which constant-flow primary pumps serve the chillers and variable-speed secondary pumps serve the building, the two loops meeting at a decoupler so each set of pumps works independently.",
+     "example": "The 1990s hotel plant used primary–secondary pumping with one primary pump per chiller.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "decoupler",
+    "variable-primary-flow"
+   ]
+  },
+  {
    "id": "psychrometrics",
    "word": "psychrometrics",
    "kind": "term",
@@ -216,6 +275,25 @@
     "humidity",
     "dew-point",
     "wet-bulb-temperature"
+   ]
+  },
+  {
+   "id": "pump-curve",
+   "word": "pump curve",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PUMP KURV",
+   "short": "the head a pump makes at each flow, at one speed",
+   "senses": [
+    {
+     "meaning": "The maker's graph of head against flow for a pump at a given speed and impeller, usually with efficiency and power. Where it crosses the system curve is the operating point.",
+     "example": "The pump curve showed 32 m at 400 L/s, just where the system curve crossed it.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "system-curve",
+    "affinity-laws"
    ]
   },
   {

@@ -8050,13 +8050,13 @@
                       },
                       "marks_hint": "Gulf practice: depth, not marks",
                       "summary": "Hot vs humid design days · FAHU load and condensate · ASHRAE 62.1 outdoor air · Al Sa'fat, Estidama, UAE.S 5010, RSB · kW/TR and COP · Burj Khalifa pressure zones · Empower, Tabreed, Expo 2020 · Qatar stadium spot cooling · the project chain",
-                      "questions": 25,
+                      "questions": 27,
                       "question_types": {
                         "mcq": 8,
                         "ar": 3,
                         "vsa2": 4,
                         "sa3": 4,
-                        "la5": 3,
+                        "la5": 5,
                         "case": 3
                       },
                       "diagrams": [],
@@ -8121,11 +8121,41 @@
                       "number": 38,
                       "title": "Chilled-water plants: pumping, ΔT, thermal storage and optimisation",
                       "unit": "H",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Gulf practice: depth, not marks",
+                      "summary": "Q = ṁcpΔT and whole-plant kW/TR · primary–secondary and the decoupler · variable primary flow and minimum-flow bypass · pump power, affinity laws and control head · low ΔT syndrome · chilled-water and ice storage, load levelling · CHW reset, condenser water and chiller staging",
+                      "questions": 23,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 5,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 6,
+                        "figure": 2,
+                        "draw": 2,
+                        "mnemonic": 3,
+                        "compare": 1,
+                        "explain": 1,
+                        "graph": 1,
+                        "derive": 1,
+                        "steps": 1,
+                        "fill": 1
+                      },
+                      "words": 4072,
+                      "read_minutes": 16,
+                      "cards": 12,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-39",
@@ -8244,10 +8274,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 8,
-                "mustknow": 8,
-                "formulas": 8,
-                "questions": 8,
+                "notes": 9,
+                "mustknow": 9,
+                "formulas": 9,
+                "questions": 9,
                 "chapters": 47
               },
               "exam_mode": "built"

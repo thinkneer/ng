@@ -4481,6 +4481,54 @@
    "card": true
   }
  ],
+ "hvac-mastery/ch-38": [
+  {
+   "id": "ch38-decoupler-direction",
+   "title": "Which way is the decoupler flowing?",
+   "trick": "**Down is dull, up is trouble**",
+   "meaning": [
+    "Supply → return (down the bridge): surplus primary flow, only a waste of pumping.",
+    "Return → supply (up the bridge): deficit flow, warm water mixes into the coils' supply."
+   ],
+   "prompt": "What does flow from return to supply in the decoupler mean?"
+  },
+  {
+   "id": "ch38-affinity",
+   "title": "The affinity laws",
+   "trick": "**One, two, three: flow, head, power**",
+   "meaning": [
+    "Flow goes with speed to the power **1**, head with speed to the power **2**, power with speed to the power **3**."
+   ],
+   "prompt": "How do flow, head and power change with pump speed?"
+  },
+  {
+   "id": "ch38-low-dt-causes",
+   "title": "Where low ΔT comes from",
+   "trick": "**Three-way, wide open, wrong coil, too cold**",
+   "meaning": [
+    "**Three-way** valves and bypasses; valves **wide open** (oversized, cannot close, setpoints unreachable); the **wrong coil** (fouled or selected for another ΔT); supply water **too cold**."
+   ],
+   "prompt": "Name four causes of low ΔT syndrome."
+  },
+  {
+   "id": "low-dt",
+   "title": "Where low ΔT comes from",
+   "trick": "Where low ΔT comes from",
+   "meaning": [
+    "Three-way valves and bypasses; valves wide open or unable to close; wrong or fouled coils; supply water too cold."
+   ],
+   "card": true
+  },
+  {
+   "id": "affinity",
+   "title": "One, two, three",
+   "trick": "One, two, three",
+   "meaning": [
+    "Flow, head, power go with speed to the 1, 2, 3. Only on a pure-friction system curve."
+   ],
+   "card": true
+  }
+ ],
  "hvac-history/ch-01": [
   {
    "id": "h01-four-old-tricks",

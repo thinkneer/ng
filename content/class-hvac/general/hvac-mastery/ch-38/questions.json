@@ -1,0 +1,595 @@
+[
+  {
+    "id": "hv-38-q01",
+    "chapter": "ch-38",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A 1000 TR load is carried by chilled water with an 8 K ΔT. The flow is about",
+    "options": [
+      "53 L/s",
+      "105 L/s",
+      "153 L/s",
+      "210 L/s"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $3517/(4.19 \\times 8) = 105$ L/s. At 5.5 K it would be 153 L/s."
+  },
+  {
+    "id": "hv-38-q02",
+    "chapter": "ch-38",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "In a primary–secondary plant, water flowing up the decoupler from the return header to the supply header means",
+    "options": [
+      "the chillers make more flow than the building needs",
+      "the building draws more flow than the primary pumps make, so return water warms the supply",
+      "a chiller has tripped on low flow",
+      "the secondary pumps have stopped"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Deficit flow: return water mixes into the supply. Surplus flows the other way, supply to return."
+  },
+  {
+    "id": "hv-38-q03",
+    "chapter": "ch-38",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "A variable-speed pump in a pure-friction system is slowed to half speed. Its power falls to about",
+    "options": [
+      "one half",
+      "one quarter",
+      "one eighth",
+      "one sixteenth"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** Power goes with speed cubed: $0.5^3 = 0.125$. A control head keeps the real figure higher."
+  },
+  {
+    "id": "hv-38-q04",
+    "chapter": "ch-38",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "Per kilogram, ice storage holds about how much more cooling than chilled water stored with an 8 K ΔT?",
+    "options": [
+      "the same",
+      "about 2 times",
+      "about 10 times",
+      "about 100 times"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $334/(4.19 \\times 8) = 334/33.5 \\approx 10$."
+  },
+  {
+    "id": "hv-38-q05",
+    "chapter": "ch-38",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "**Assertion (A):** A variable-primary-flow plant needs a minimum-flow bypass valve.<br>**Reason (R):** Each chiller has a lowest evaporator flow below which it risks freezing or tripping.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** R explains A: the bypass keeps flow through the running chillers above their minimum at low building load."
+  },
+  {
+    "id": "hv-38-q06",
+    "chapter": "ch-38",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "**Assertion (A):** Lowering the chilled-water supply temperature cures a low ΔT.<br>**Reason (R):** A coil limited by its air side cannot take much more heat per litre from colder water.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** A is false: colder supply usually makes the ΔT smaller still, because the coil's heat pick-up is set by its air side. R is true."
+  },
+  {
+    "id": "hv-38-q07",
+    "chapter": "ch-38",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A chiller supplier quotes 0.55 kW/TR and the client says the plant will run at 0.55 kW/TR. Explain in two points why that is wrong.",
+    "hint": "What else draws power to deliver the same cooling?",
+    "model_answer": "**Approach:** whole-plant kW/TR counts every machine that delivers the cooling.\n\n1. The plant also runs <u>chilled-water pumps, condenser-water pumps and tower fans</u>; together they are often 0.15–0.2 kW/TR (*typical*), so the plant sits near 0.7–0.75.\n2. The chiller figure is at <u>rating conditions</u>; at the site's warmer condenser water and real part loads it differs. <mark>Plant kW/TR = all four powers ÷ cooling delivered, measured together.</mark>\n\n**Where people slip:** comparing a chiller-only figure with a whole-plant target.\n\n:::tip A complete answer shows\n- the auxiliaries named and their rough size\n- rating vs site conditions\n:::",
+    "scheme": [
+      {
+        "step": "Auxiliaries named with rough size",
+        "marks": 1
+      },
+      {
+        "step": "Rating vs site conditions",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q08",
+    "chapter": "ch-38",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "Where should the differential-pressure sensor for a variable-speed secondary pump be placed, and why?",
+    "hint": "Think about the control head at low flow.",
+    "model_answer": "**Approach:** the DP setpoint becomes the control head that the pump must hold even at low flow.\n\n1. Place it <u>near the hydraulically most remote coil</u> (or use several and control to the worst), not across the pump in the plant room.\n2. Then the setpoint covers only that coil and its valve, so the <mark>control head is small and part-flow pump power falls closer to the cube law</mark>; a plant-room sensor must cover the whole pipe run at design, wasting power at part load.\n\n**Where people slip:** setting the DP far above what the design flow needs; ASHRAE 90.1 caps it at 110 %.\n\n:::tip A complete answer shows\n- remote location\n- control head explained\n:::",
+    "scheme": [
+      {
+        "step": "Remote location",
+        "marks": 1
+      },
+      {
+        "step": "Reason: smaller control head, less pump power",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q09",
+    "chapter": "ch-38",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "Give two checks you would make when commissioning a variable-primary-flow plant, and why each matters.",
+    "hint": "Minimum flow, rate of change, staging.",
+    "model_answer": "**Approach:** VPF puts the building's flow swings straight through the chillers.\n\n1. <u>Minimum-flow bypass</u>: its flow meter reads correctly, it opens only near each chiller's minimum flow and is shut at moderate load; otherwise the chillers trip at low load or the plant wastes pump energy.\n2. <u>Staging transient</u>: when a second chiller's valve opens, the first chiller's flow must not fall below its minimum or change faster than the maker allows; <mark>open the valve slowly and stage on load and flow</mark>.\n\n**Where people slip:** testing only at full load.\n\n:::tip A complete answer shows\n- the bypass check and its reason\n- the staging or rate-of-change check and its reason\n:::",
+    "scheme": [
+      {
+        "step": "Bypass check with reason",
+        "marks": 1
+      },
+      {
+        "step": "Staging or rate check with reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q10",
+    "chapter": "ch-38",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "Distinguish full storage from partial storage, with one advantage of each.",
+    "hint": "Who carries the afternoon peak?",
+    "model_answer": "**Approach:** ask whether the chillers run during the peak.\n\n1. <u>Full storage</u>: the store carries the whole peak with chillers off; it removes chiller demand from the grid at the peak entirely.\n2. <u>Partial storage</u> (load levelling at its simplest): chillers run all day at a steady output and the store covers only the excess; <mark>smallest chillers and smallest store</mark>, so lowest capital cost.\n\n**Where people slip:** thinking storage saves energy; it shifts it, and ice charging often uses more.\n\n:::tip A complete answer shows\n- both definitions\n- one advantage each\n:::",
+    "scheme": [
+      {
+        "step": "Full storage defined with advantage",
+        "marks": 1
+      },
+      {
+        "step": "Partial storage defined with advantage",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q11",
+    "chapter": "ch-38",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: energy balance at a mixing point",
+    "stem": "Chillers in a primary–secondary plant deliver 200 L/s at 5.5 °C. The building pulls 240 L/s and returns water at 12 °C. Find the decoupler flow and its direction, and the supply temperature the coils receive.",
+    "hint": "Energy balance on the mixing point at the supply header.",
+    "model_answer": "**Approach:** a mixing energy balance at the supply header; $c_p$ cancels.\n\n**Given:** $\\dot m_p = 200$ L/s at 5.5 °C, $\\dot m_s = 240$ L/s, $T_r = 12$ °C<br>**To find:** decoupler flow, $T_s$\n\n**Model:** steady, adiabatic mixing, constant $c_p$.\n\n$$\\dot m_d = 240 - 200 = 40\\ \\text{L/s}$$\n\nflowing <u>from return to supply</u> (deficit).\n\n$$T_s = \\frac{200 \\times 5.5 + 40 \\times 12}{240}$$\n\n$$\\boxed{T_s = 6.58\\ ^\\circ\\text{C}}$$\n\n**Check:** the answer lies between 5.5 and 12 °C, close to 5.5 because most of the water is chiller water. ✓\n\n:::tip A complete answer shows\n- deficit flow and its direction\n- mass-weighted mixing\n- supply temperature with unit\n:::\n\n**Where people slip:** averaging 5.5 and 12 without weighting by flow.",
+    "scheme": [
+      {
+        "step": "Decoupler 40 L/s, return to supply",
+        "marks": 1
+      },
+      {
+        "step": "Mixing balance set up",
+        "marks": 1
+      },
+      {
+        "step": "Supply 6.58 °C",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q12",
+    "chapter": "ch-38",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: pump power and system curve",
+    "stem": "A secondary pump moves 300 L/s against 30 m at 78 % efficiency. Find its design power, and its power at 60 % flow if the control head is 25 % of design head (same efficiency). Compare with the cube law.",
+    "hint": "$P = \\rho g H Q/\\eta$; $H/H_d = h_0 + (1-h_0)x^2$.",
+    "model_answer": "**Approach:** pump power from head and flow; the system curve with control head gives the part-flow head.\n\n**Given:** $Q = 0.3$ m³/s, $H = 30$ m, $\\eta = 0.78$, $x = 0.6$, $h_0 = 0.25$<br>**To find:** $P_d$, $P_{0.6}$\n\n$$\\begin{aligned}P_d &= \\frac{1000 \\times 9.81 \\times 30 \\times 0.3}{0.78}\\\\ &= 113.2\\ \\text{kW}\\end{aligned}$$\n\n$$\\frac{H}{H_d} = 0.25 + 0.75 \\times 0.36 = 0.52$$\n\n$$\\frac{P}{P_d} = 0.6 \\times 0.52 = 0.312$$\n\n$$\\boxed{P_{0.6} \\approx 35.3\\ \\text{kW}}$$\n\nThe cube law would give $0.216 \\times 113.2 = 24.4$ kW.\n\n**Check:** $0.312$ lies between the cube law $0.216$ and the linear $0.6$. ✓\n\n:::tip A complete answer shows\n- design power with units\n- part-flow head from the system curve\n- the comparison with the cube law\n:::\n\n**Where people slip:** applying $x^3$ to a system with a DP setpoint.",
+    "scheme": [
+      {
+        "step": "Design power 113 kW",
+        "marks": 1
+      },
+      {
+        "step": "Head fraction 0.52",
+        "marks": 1
+      },
+      {
+        "step": "Power 35 kW and comparison",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q13",
+    "chapter": "ch-38",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: measurement uncertainty",
+    "stem": "A plant's cooling is measured with a flow meter (±2 %) and two temperature sensors (±0.1 K each) at a 5.5 K ΔT. Estimate the uncertainty in the measured cooling, and say what it means for an optimisation claim of 2 %.",
+    "hint": "Independent errors add as the root of the sum of squares.",
+    "model_answer": "**Approach:** $\\dot Q = \\dot m c_p \\Delta T$, so relative errors of flow and ΔT combine in quadrature.\n\n**Given:** flow ±2 %, each sensor ±0.1 K, ΔT = 5.5 K<br>**To find:** uncertainty of $\\dot Q$\n\n$$u_{\\Delta T} = \\frac{\\sqrt{0.1^2 + 0.1^2}}{5.5} = 2.6\\ \\%$$\n\n$$u_Q = \\sqrt{2^2 + 2.6^2}$$\n\n$$\\boxed{u_Q \\approx 3.3\\ \\%}$$\n\nA claimed 2 % saving is <mark>smaller than the measurement uncertainty</mark>, so it cannot be proved with these instruments; use matched, calibrated sensors (ASHRAE Guideline 22 covers plant monitoring).\n\n**Check:** at an 8 K ΔT the ΔT error falls to 1.8 %: bigger ΔT also helps measurement. ✓\n\n:::tip A complete answer shows\n- the ΔT error from two sensors\n- root-sum-square combination\n- the consequence for the claim\n:::\n\n**Where people slip:** adding errors linearly, or forgetting that the ΔT has two sensors.",
+    "scheme": [
+      {
+        "step": "ΔT error 2.6 %",
+        "marks": 1
+      },
+      {
+        "step": "Combined about 3.3 %",
+        "marks": 1
+      },
+      {
+        "step": "Consequence for the claim",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q14",
+    "chapter": "ch-38",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "A hotel wants 6000 TR-h of chilled-water storage with a 9 K ΔT and 90 % of the tank usable. Find the tank volume, and the mass of ice that would store the same energy (all of it usable).",
+    "hint": "1 TR-h = 12 660 kJ; water $c_p \\Delta T$, ice 334 kJ/kg.",
+    "model_answer": "**Approach:** stored energy divided by what each kilogram can hold.\n\n**Given:** $E = 6000$ TR-h, ΔT = 9 K, ε = 0.9<br>**To find:** tank volume, ice mass\n\n$$E = 6000 \\times 12\\,660 = 75.96 \\times 10^6\\ \\text{kJ}$$\n\n$$m_w = \\frac{75.96 \\times 10^6}{4.19 \\times 9 \\times 0.9} = 2.24 \\times 10^6\\ \\text{kg}$$\n\n$$\\boxed{V \\approx 2240\\ \\text{m}^3}$$\n\n$$m_\\text{ice} = \\frac{75.96 \\times 10^6}{334} \\approx 227\\ \\text{t}$$\n\n**Check:** water holds $4.19 \\times 9 \\times 0.9 = 34$ kJ/kg against 334 for ice: about ten times more mass, as expected. ✓\n\n:::tip A complete answer shows\n- energy in kJ\n- water mass and volume\n- ice mass for comparison\n:::\n\n**Where people slip:** using kWh in one place and kJ in another.",
+    "scheme": [
+      {
+        "step": "Energy in kJ",
+        "marks": 1
+      },
+      {
+        "step": "Tank about 2240 m³",
+        "marks": 1
+      },
+      {
+        "step": "Ice about 227 t",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q15",
+    "chapter": "ch-38",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: energy balance",
+    "stem": "A Dubai office plant has four 1200 TR chillers in primary–secondary, each primary pump giving the chiller's design flow at an 8 K ΔT. One July afternoon the building needs 2800 TR but returns water only 5 K above supply, at 10.5 °C, while the chillers leave 5.5 °C water. (a) How many chillers does the load need, and how many does the flow need? (b) With three chillers running, find the deficit flow and the supply temperature the coils get. (c) Explain the spiral that follows and two fixes.",
+    "hint": "Each chiller's flow: $\\dot Q/(c_p \\Delta T)$ at 8 K. Then a mixing balance.",
+    "model_answer": "**Approach:** energy balance for flow, then a mixing balance at the supply header.\n\n**Given:** 4 × 1200 TR, design ΔT 8 K; load 2800 TR at ΔT 5 K; $T_\\text{ch} = 5.5$ °C, $T_r = 10.5$ °C<br>**To find:** chillers by load and by flow, deficit, $T_s$\n\n**Model:** steady; water $c_p$ = 4.19 kJ/kg K, 1 L ≈ 1 kg.\n\n**Solution:**\n\n$$\\dot m_\\text{ch} = \\frac{1200 \\times 3.517}{4.19 \\times 8} = 125.9\\ \\text{L/s}$$\n\n$$\\dot m_\\text{bldg} = \\frac{2800 \\times 3.517}{4.19 \\times 5} = 470.1\\ \\text{L/s}$$\n\nBy load: $2800/1200 = 2.33$, so 3 chillers. By flow: $470.1/125.9 = 3.73$, so 4.\n\nWith three: $\\dot m_p = 377.7$ L/s.\n\n$$\\dot m_d = 470.1 - 377.7 = 92.3\\ \\text{L/s}$$\n\n$$T_s = \\frac{377.7 \\times 5.5 + 92.3 \\times 10.5}{470.1}$$\n\n$$\\boxed{T_s \\approx 6.5\\ ^\\circ\\text{C}}$$\n\n**(c)** Warmer supply makes coil valves open wider, the building draws even more water, the deficit grows and the supply warms further, until the fourth chiller starts. Then <mark>four chillers run at 58 % load for a load three could carry</mark>. Fixes: find and remove the low-ΔT causes (three-way valves, open bypasses, valves that cannot close; PICVs), and correct air-side setpoints the coils cannot reach.\n\n**Check:** flow ratio $8/5 = 1.6$; $2.33 \\times 1.6 = 3.73$ chillers' worth of flow. ✓\n\n:::tip A complete answer shows\n- design flow per chiller and building flow\n- chillers needed by load vs by flow\n- deficit flow and the mixed supply temperature\n- the spiral and two real fixes\n:::\n\n**Where people slip:** blaming the chillers; they deliver exactly their design flow and temperature.\n\n**Going further:** if the same plant were variable primary flow, what would change, and what would not?",
+    "scheme": [
+      {
+        "step": "Flows 125.9 and 470.1 L/s",
+        "marks": 1
+      },
+      {
+        "step": "3 by load, 4 by flow",
+        "marks": 1
+      },
+      {
+        "step": "Deficit 92 L/s",
+        "marks": 1
+      },
+      {
+        "step": "Supply about 6.5 °C",
+        "marks": 1
+      },
+      {
+        "step": "Spiral and two fixes",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q16",
+    "chapter": "ch-38",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: pump power and system curve",
+    "stem": "A secondary pump is designed for 400 L/s at 35 m with 75 % efficiency. It runs 4000 h a year at an average of 60 % flow. Its DP sensor is in the plant room, giving a control head of 45 % of design head; moving it to the far riser would cut that to 15 %. Find the yearly pump energy in both cases (constant efficiency) and the saving.",
+    "hint": "$P/P_d = x[h_0 + (1-h_0)x^2]$.",
+    "model_answer": "**Approach:** pump power from the system curve with control head; energy = power × hours.\n\n**Given:** $Q_d = 0.4$ m³/s, $H_d = 35$ m, $\\eta = 0.75$, $x = 0.6$, 4000 h, $h_0 = 0.45$ or $0.15$<br>**To find:** yearly energy both ways, saving\n\n**Model:** constant pump and motor efficiency; the average flow stands for the year.\n\n**Solution:**\n\n$$\\begin{aligned}P_d &= \\frac{1000 \\times 9.81 \\times 35 \\times 0.4}{0.75}\\\\ &= 183.1\\ \\text{kW}\\end{aligned}$$\n\nPlant-room sensor:\n\n$$\\frac{P}{P_d} = 0.6\\,(0.45 + 0.55 \\times 0.36) = 0.389$$\n\n$$P = 71.2\\ \\text{kW} \\Rightarrow 285\\ \\text{MWh a year}$$\n\nRemote sensor:\n\n$$\\frac{P}{P_d} = 0.6\\,(0.15 + 0.85 \\times 0.36) = 0.274$$\n\n$$P = 50.1\\ \\text{kW} \\Rightarrow 200\\ \\text{MWh a year}$$\n\n$$\\boxed{\\text{Saving} \\approx 84\\ \\text{MWh a year}}$$\n\n**Check:** both fractions sit between the cube law ($0.216$) and linear ($0.6$); the lower control head is closer to the cube law. ✓\n\n:::tip A complete answer shows\n- design power from $\\rho g H Q/\\eta$\n- part-flow power for each control head\n- yearly energies and the difference\n:::\n\n**Where people slip:** using the cube law, which would predict the same energy for both and hide the saving.\n\n**Going further:** at low speed pump and motor efficiencies fall; would the real saving be bigger or smaller?",
+    "scheme": [
+      {
+        "step": "Design power 183 kW",
+        "marks": 1
+      },
+      {
+        "step": "Fraction 0.389 and 71 kW",
+        "marks": 1
+      },
+      {
+        "step": "Fraction 0.274 and 50 kW",
+        "marks": 1
+      },
+      {
+        "step": "Yearly energies",
+        "marks": 1
+      },
+      {
+        "step": "Saving about 84 MWh",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q17",
+    "chapter": "ch-38",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: daily energy balance",
+    "stem": "A mall's daily cooling profile is 1500 TR for 10 night hours, 2500 TR for 8 hours (morning and evening) and 3500 TR for 6 afternoon hours. Design a load-levelling chilled-water storage system: chiller capacity, storage in TR-h, proof that the night can recharge it, and the tank volume at an 8 K ΔT with 90 % usable. Compare with ice.",
+    "hint": "Average load first; storage is the area above the average.",
+    "model_answer": "**Approach:** daily energy balance: chillers at the average load make all the cooling; the store carries what lies above it.\n\n**Given:** 10 h × 1500, 8 h × 2500, 6 h × 3500 TR; ΔT 8 K; ε 0.9<br>**To find:** $\\dot Q_\\text{ch}$, storage, tank volume\n\n**Model:** chillers run 24 h at constant output; no tank losses.\n\n**Solution:**\n\n$$\\begin{aligned}E_\\text{day} &= 15\\,000 + 20\\,000 + 21\\,000\\\\ &= 56\\,000\\ \\text{TR-h}\\end{aligned}$$\n\n$$\\dot Q_\\text{ch} = 56\\,000/24 = 2333\\ \\text{TR}$$\n\nStore:\n\n$$8 \\times 167 + 6 \\times 1167 = 8333\\ \\text{TR-h}$$\n\nNight spare: $10 \\times (2333 - 1500) = 8333$ TR-h, exactly the store. ✓\n\n$$m = \\frac{8333 \\times 12\\,660}{4.19 \\times 8 \\times 0.9} = 3.50 \\times 10^6\\ \\text{kg}$$\n\n$$\\boxed{V \\approx 3500\\ \\text{m}^3,\\ \\dot Q_\\text{ch} \\approx 2330\\ \\text{TR}}$$\n\nIce: about $8333 \\times 12\\,660/(334 \\times 0.9) \\approx 351$ t, a tenth of the mass, but the chillers must make it at sub-zero temperatures and lose capacity doing so.\n\n**Check:** chillers are $2333/3500 = 67$ % of a no-storage plant. ✓\n\n:::tip A complete answer shows\n- daily energy and the levelled chiller size\n- storage as the energy above the level\n- the night recharge balance\n- tank volume and the ice comparison\n:::\n\n**Where people slip:** sizing the store as peak minus level for one hour instead of over all the hours above the level.\n\n**Going further:** if the chillers can only make 1800 TR of ice at night, does load levelling still close the balance?",
+    "scheme": [
+      {
+        "step": "Daily 56 000 TR-h",
+        "marks": 1
+      },
+      {
+        "step": "Chillers 2333 TR",
+        "marks": 1
+      },
+      {
+        "step": "Store 8333 TR-h with recharge check",
+        "marks": 1
+      },
+      {
+        "step": "Tank about 3500 m³",
+        "marks": 1
+      },
+      {
+        "step": "Ice comparison",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q18",
+    "chapter": "ch-38",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: energy balance",
+    "stem": "A hotel considers ice storage. Its 1000 TR chiller would make ice at 65 % of its rated capacity (an assumed figure for this exercise) during 10 night hours at COP 3.5; in the day it runs at COP 5.5. (a) Can it build 6000 TR-h of ice? (b) What mass of ice is that? (c) Compare the electricity to make 6000 TR-h at night with making the same cooling in the day. (d) Why might the hotel still choose ice?",
+    "hint": "Charging capacity × hours; energy = cooling ÷ COP.",
+    "model_answer": "**Approach:** capacity and energy balances for night charging against day running.\n\n**Given:** 1000 TR × 0.65 for 10 h; COP 3.5 night, 5.5 day; 6000 TR-h<br>**To find:** ice made, mass, electricity both ways\n\n**Solution:**\n\n$$650 \\times 10 = 6500\\ \\text{TR-h} > 6000 \\quad\\checkmark$$\n\n$$m = \\frac{6000 \\times 12\\,660}{334} \\approx 227\\ \\text{t}$$\n\n$$W_\\text{night} = \\frac{6000 \\times 3.517}{3.5} = 6029\\ \\text{kWh}$$\n\n$$W_\\text{day} = \\frac{6000 \\times 3.517}{5.5} = 3837\\ \\text{kWh}$$\n\n$$\\boxed{\\text{Ice uses about } 57\\ \\%\\ \\text{more electricity}}$$\n\n**(d)** Storage shifts demand, not energy: <mark>it cuts the afternoon peak kW</mark>, so smaller chillers, transformers and connection; it rewards a tariff or demand charge that prices the peak, and gives a reserve if a chiller trips. If none of those is valued, ice costs more to run.\n\n**Check:** the energy ratio is just $5.5/3.5 = 1.57$. ✓\n\n:::tip A complete answer shows\n- charging capacity against the need\n- ice mass from the latent heat\n- night vs day electricity\n- the reason storage can still pay\n:::\n\n**Where people slip:** claiming that storage saves energy because night air is cooler; in the Gulf the night wet-bulb stays high and ice-making lift is large.\n\n**Going further:** how would a chilled-water tank (charged at normal temperatures) change the energy comparison?",
+    "scheme": [
+      {
+        "step": "6500 TR-h is enough",
+        "marks": 1
+      },
+      {
+        "step": "Ice about 227 t",
+        "marks": 1
+      },
+      {
+        "step": "Night 6029 kWh",
+        "marks": 1
+      },
+      {
+        "step": "Day 3837 kWh and 57 % more",
+        "marks": 1
+      },
+      {
+        "step": "Why ice may still pay",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q19",
+    "chapter": "ch-38",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: energy balance",
+    "stem": "A 1500 TR plant runs its chillers at 0.6 kW/TR with 5.5 °C supply and 13.5 °C return. The operator wants to raise supply to 7 °C, expecting 2 % chiller saving per kelvin (assumed). The coils' return stays at 13.5 °C. The secondary pump's design power is 120 kW; it runs at 70 % flow with a control head of 20 %. Is the reset worth it?",
+    "hint": "Chiller saving first; then the new flow from $\\dot m \\propto 1/\\Delta T$ and the pump curve.",
+    "model_answer": "**Approach:** compare the chiller saving with the extra pump power; the coils need more water when ΔT shrinks.\n\n**Given:** 1500 TR, 0.6 kW/TR, +1.5 K, 2 %/K; ΔT 8 → 6.5 K; pump 120 kW, $x = 0.7$, $h_0 = 0.2$<br>**To find:** net change in plant power\n\n**Model:** same load; return temperature fixed by the coils; constant pump efficiency.\n\n**Solution:**\n\n$$\\begin{aligned}\\Delta P_\\text{ch} &= 1500 \\times 0.6 \\times 0.02 \\times 1.5\\\\ &= 27\\ \\text{kW saved}\\end{aligned}$$\n\n$$x_\\text{new} = 0.7 \\times \\frac{8}{6.5} = 0.862$$\n\n$$\\begin{aligned}P_\\text{old} &= 120 \\times 0.7\\,(0.2 + 0.8 \\times 0.49)\\\\ &= 49.7\\ \\text{kW}\\end{aligned}$$\n\n$$\\begin{aligned}P_\\text{new} &= 120 \\times 0.862\\\\ &\\quad \\times (0.2 + 0.8 \\times 0.743)\\\\ &= 82.1\\ \\text{kW}\\end{aligned}$$\n\n$$\\boxed{\\text{Net} \\approx +5\\ \\text{kW: the reset loses}}$$\n\nPumps add 32.4 kW against 27 kW saved. In the humid Gulf, warmer water also dries the air less. Reset pays when the load is light (coil valves far from open), not at this point; that is why trim-and-respond resets from valve positions.\n\n**Check:** flow up 23 % at 70 % flow raises pump power by about 65 %, a cube-like rise. ✓\n\n:::tip A complete answer shows\n- chiller saving in kW\n- new flow from the smaller ΔT\n- old and new pump power from the system curve\n- a decision with the humidity caveat\n:::\n\n**Where people slip:** counting only the chiller side of a reset.\n\n**Going further:** at 40 % flow, with the same numbers, does the reset win?",
+    "scheme": [
+      {
+        "step": "Chiller saving 27 kW",
+        "marks": 1
+      },
+      {
+        "step": "New flow fraction 0.862",
+        "marks": 1
+      },
+      {
+        "step": "Pump power 49.7 and 82.1 kW",
+        "marks": 1
+      },
+      {
+        "step": "Net loss about 5 kW",
+        "marks": 1
+      },
+      {
+        "step": "Decision with humidity and load caveat",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-38-q20",
+    "chapter": "ch-38",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "*A tower's BMS shows, every afternoon from 1 pm, about 40 L/s flowing up the decoupler from return to supply. The plant has three chillers with constant primary pumps; two are running. Top-floor tenants complain it is humid.*",
+    "hint": "Which way is the decoupler flowing, and what does that do to the supply?",
+    "parts": [
+      {
+        "stem": "What does the decoupler flow tell you?",
+        "marks": 1,
+        "model_answer": "Deficit flow: the building draws more water than the two primary pumps supply."
+      },
+      {
+        "stem": "Why are the top floors humid?",
+        "marks": 1,
+        "model_answer": "Return water mixes into the supply, so the coils get warmer water and dry the air less; the far floors feel it most."
+      },
+      {
+        "stem": "Name two causes to look for in the building.",
+        "marks": 1,
+        "model_answer": "Three-way valves or open bypasses; coil valves wide open (setpoints unreachable, oversized or unable to close); fouled coils."
+      },
+      {
+        "stem": "What do you do today, and what next week?",
+        "marks": 1,
+        "model_answer": "Today: start the third chiller and pump (or check staging). Next week: trend coil return temperatures and fix the low-ΔT causes."
+      }
+    ],
+    "model_answer": "**Approach:** read the decoupler first; it tells you who is short of water.\n\n**(i)** <mark>Deficit flow</mark>: building flow > primary flow.\n\n**(ii)** Warm return water mixes into the supply; the coils <u>dry the air less</u>.\n\n**(iii)** Three-way valves, open bypasses, valves wide open or unable to close, fouled coils.\n\n**(iv)** Stage on the third chiller now; then hunt the low ΔT coil by coil.\n\n:::tip A complete answer shows\n- the deficit read correctly\n- the link to humidity\n- causes in the building, not the chillers\n- a short-term and a real fix\n:::\n\n**Where people slip:** lowering the chiller setpoint, which hides the deficit and makes the ΔT worse.\n\n**Going further:** what would a temperature sensor in the decoupler read in surplus and in deficit?"
+  },
+  {
+    "id": "hv-38-q21",
+    "chapter": "ch-38",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "*A VPF plant has two chillers, each designed for 150 L/s with a minimum evaporator flow of 45 % and a maximum rate of change of 10 % of design flow per minute (maker's data). At night the building draws 50 L/s with one chiller running.*",
+    "hint": "Minimum flow; then think about what happens when a valve opens.",
+    "parts": [
+      {
+        "stem": "What is each chiller's minimum flow?",
+        "marks": 1,
+        "model_answer": "$0.45 \\times 150 = 67.5$ L/s."
+      },
+      {
+        "stem": "How much must the bypass carry at night?",
+        "marks": 1,
+        "model_answer": "$67.5 - 50 = 17.5$ L/s."
+      },
+      {
+        "stem": "In the day one chiller carries 140 L/s and the second starts. What flow does each then see, and is it safe?",
+        "marks": 1,
+        "model_answer": "About 70 L/s each, just above 67.5 L/s: safe only if the pumps or bypass hold the total."
+      },
+      {
+        "stem": "How fast may the first chiller's flow fall from 140 to 70 L/s?",
+        "marks": 1,
+        "model_answer": "10 % of 150 = 15 L/s per minute, so about 4.7 minutes: open the new chiller's valve slowly."
+      }
+    ],
+    "model_answer": "**Approach:** apply the maker's minimum flow and rate limit to each step.\n\n**(i)** 67.5 L/s.\n\n**(ii)** <mark>17.5 L/s through the bypass</mark>.\n\n**(iii)** 70 L/s each, barely above the minimum.\n\n**(iv)** $70/15 \\approx 4.7$ minutes at least.\n\n:::tip A complete answer shows\n- minimum flow from the percentage\n- bypass flow by difference\n- the staging split\n- the time from the rate limit\n:::\n\n**Where people slip:** snapping the new chiller's isolation valve open.\n\n**Going further:** why might it be better to stage the second chiller at 120 L/s instead of 140?"
+  },
+  {
+    "id": "hv-38-q22",
+    "chapter": "ch-38",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: energy balance and measurement",
+    "stem": "*At handover of a water-cooled plant, the meters read at one moment: chilled water 310 L/s, supply 5.6 °C, return 12.9 °C; chillers 1600 kW, chilled-water pumps 110 kW, condenser-water pumps 130 kW, tower fans 80 kW. The contract promises 0.75 kW/TR whole plant.*",
+    "hint": "$\\dot Q = \\dot m c_p \\Delta T$, then divide total kW by TR.",
+    "parts": [
+      {
+        "stem": "Find the cooling delivered in kW and TR.",
+        "marks": 1,
+        "model_answer": "$310 \\times 4.19 \\times 7.3 = 9482$ kW = 2696 TR."
+      },
+      {
+        "stem": "Find the whole-plant and chiller-only kW/TR.",
+        "marks": 1,
+        "model_answer": "Plant $1920/2696 = 0.712$; chillers $1600/2696 = 0.593$ kW/TR."
+      },
+      {
+        "stem": "Estimate the measurement uncertainty (flow ±2 %, each sensor ±0.1 K).",
+        "marks": 1,
+        "model_answer": "ΔT error $\\sqrt{2} \\times 0.1/7.3 = 1.9$ %; combined about 2.8 %."
+      },
+      {
+        "stem": "Is the promise met?",
+        "marks": 1,
+        "model_answer": "0.712 × 1.028 = 0.73 at worst, under 0.75: met at this load, but one reading proves little; trend over weeks and loads."
+      }
+    ],
+    "model_answer": "**Approach:** cooling from the water side, power from all four meters, then the uncertainty.\n\n**(i)** <mark>2696 TR</mark>.\n\n**(ii)** 0.712 plant, 0.593 chillers.\n\n**(iii)** about ±2.8 %.\n\n**(iv)** Met even at the top of the uncertainty band, at this one point.\n\n:::tip A complete answer shows\n- cooling from flow and ΔT\n- all four powers in the plant figure\n- the uncertainty\n- a judgement that asks for trended data\n:::\n\n**Where people slip:** proving a contract on one reading at one load.\n\n**Going further:** which loads and weather should the trend cover in a Gulf summer?"
+  },
+  {
+    "id": "hv-38-q23",
+    "chapter": "ch-38",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: stored energy balance",
+    "stem": "*A hotel's stratified chilled-water tank holds 3000 m³ and is designed for an 8 K ΔT with 90 % usable. In its first summer, the tank's outlet temperature climbs after only 3 hours of discharge at 1200 TR.*",
+    "hint": "Design capacity from mass × $c_p$ × ΔT; then compare.",
+    "parts": [
+      {
+        "stem": "What is the design usable capacity in TR-h?",
+        "marks": 1,
+        "model_answer": "$3 \\times 10^6 \\times 4.19 \\times 8 \\times 0.9/12\\,660 \\approx 7150$ TR-h."
+      },
+      {
+        "stem": "What fraction of the tank's full theoretical capacity did it deliver?",
+        "marks": 1,
+        "model_answer": "$3600/7943 \\approx 45$ %."
+      },
+      {
+        "stem": "Name two causes.",
+        "marks": 1,
+        "model_answer": "A thick thermocline (diffuser velocity or charging flow too high); charging water warmer than design so the cold layer is not cold; sensors misplaced."
+      },
+      {
+        "stem": "How would you prove which?",
+        "marks": 1,
+        "model_answer": "Trend the tank's vertical temperature sensors through a full charge and discharge, and compare charging supply temperature and flow with design."
+      }
+    ],
+    "model_answer": "**Approach:** compare what a tank can hold with what it delivered.\n\n**(i)** About <mark>7150 TR-h</mark> usable.\n\n**(ii)** About 45 %.\n\n**(iii)** Thick thermocline, warm charging, misplaced sensors.\n\n**(iv)** Vertical temperature profile through a full cycle.\n\n:::tip A complete answer shows\n- design capacity from the energy balance\n- the delivered fraction\n- causes rooted in stratification\n- a measurement that separates them\n:::\n\n**Where people slip:** blaming the tank size before checking stratification.\n\n**Going further:** how does charging flow above design thicken the thermocline?"
+  }
+]
