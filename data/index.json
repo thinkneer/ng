@@ -10280,11 +10280,37 @@
                       "number": 4,
                       "title": "संधि",
                       "unit": "B",
-                      "items": {},
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
                       "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "summary": "संधि और संधि-विच्छेद · स्वर संधि: दीर्घ, गुण, वृद्धि, यण, अयादि · व्यंजन संधि: घोष, नासिक्य, त् और म् के नियम · विसर्ग संधि · विच्छेद करने का तरीक़ा",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "explain": 2,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "fill": 3,
+                        "steps": 1
+                      },
+                      "words": 2315,
+                      "read_minutes": 8,
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-05",
@@ -10484,10 +10510,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 17
               },
               "exam_mode": "built"
