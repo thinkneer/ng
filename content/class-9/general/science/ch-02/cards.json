@@ -1,0 +1,128 @@
+[
+  {
+    "id": "plant-cell-card",
+    "kind": "figure",
+    "title": "Plant cell",
+    "svg": "ref: notes#plant-cell",
+    "back": "Wall, large central vacuole, chloroplasts; nucleus pushed to one side.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "animal-cell-card",
+    "kind": "figure",
+    "title": "Animal cell",
+    "svg": "ref: notes#animal-cell",
+    "back": "No wall, no plastids, small vacuoles, lysosomes; nucleus central.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
+  },
+  {
+    "id": "microscope-card",
+    "kind": "figure",
+    "title": "Compound microscope",
+    "svg": "ref: notes#microscope",
+    "back": "Mirror → slide → objective → eyepiece. Coarse knob first, then fine.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "magnification-card",
+    "kind": "formula",
+    "title": "Magnification and cell size",
+    "tex": "\\begin{gathered}M=E\\times O\\\\ \\text{size}=\\dfrac{\\text{field}}{n}\\end{gathered}",
+    "legend": [
+      "E = eyepiece power",
+      "O = objective power",
+      "n = cells across"
+    ],
+    "back": "10X × 40X = 400X. A 5000 µm field with 25 cells: one cell ≈ 200 µm.",
+    "stars": 2
+  },
+  {
+    "id": "tonicity-card",
+    "kind": "compare",
+    "title": "Hypo-, iso-, hypertonic",
+    "svg": "ref: notes#tonicity-fig",
+    "back": "Hypotonic: water in, swells. Isotonic: no change. Hypertonic: water out, shrinks.",
+    "stars": 3
+  },
+  {
+    "id": "membrane-card",
+    "kind": "figure",
+    "title": "Fluid-mosaic membrane",
+    "svg": "ref: notes#membrane-fig",
+    "back": "Lipid bilayer, 7–10 nm, with proteins as gates. Fluid: molecules move. Mosaic: proteins like tiles.",
+    "stars": 2
+  },
+  {
+    "id": "plasmolysis-card",
+    "kind": "figure",
+    "title": "Plasmolysis",
+    "svg": "ref: notes#plasmolysis-fig",
+    "back": "In strong sugar the membrane shrinks from the wall; the rigid wall keeps its shape.",
+    "stars": 3
+  },
+  {
+    "id": "pro-eu-card",
+    "kind": "compare",
+    "title": "Prokaryotic vs eukaryotic",
+    "svg": "<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Left: small bacterium with loose DNA. Right: larger cell with a nucleus in a membrane\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"20\" y=\"35\" width=\"90\" height=\"44\" rx=\"22\" class=\"u\"/><path d=\"M40,57 q8,-12 16,0 t16,0 t16,0\" stroke=\"#E0B400\" stroke-width=\"2\"/><rect x=\"160\" y=\"15\" width=\"120\" height=\"80\" rx=\"24\" class=\"u\"/><circle cx=\"220\" cy=\"55\" r=\"20\" class=\"uf\" fill-opacity=\"0.25\"/><circle cx=\"220\" cy=\"55\" r=\"20\"/><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"104\">nucleoid</text><text x=\"180\" y=\"108\">true nucleus</text></g></svg>",
+    "back": "Prokaryote: nucleoid, no membrane organelles, 1–10 µm (bacteria). Eukaryote: true nucleus, organelles, 10–100 µm.",
+    "stars": 3
+  },
+  {
+    "id": "protein-path-card",
+    "kind": "process",
+    "title": "Protein's way out",
+    "svg": "ref: notes#protein-path",
+    "back": "Nucleus → ribosome on RER → vesicle → Golgi → vesicle → membrane. No Rider Ever Gets Very Muddy.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "mitochondrion-card",
+    "kind": "figure",
+    "title": "Mitochondrion",
+    "svg": "ref: notes#mitochondrion",
+    "back": "Two membranes; cristae give a large surface. Releases energy as ATP; has its own DNA.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "plastids-card",
+    "kind": "mnemonic",
+    "title": "Chloro cooks, Chromo colours, Leuco locks away",
+    "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Three plastids: green, orange and white\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><ellipse cx=\"55\" cy=\"45\" rx=\"38\" ry=\"20\" fill=\"#2E8B3A\" fill-opacity=\"0.4\"/><ellipse cx=\"150\" cy=\"45\" rx=\"38\" ry=\"20\" fill=\"#E0B400\" fill-opacity=\"0.6\"/><ellipse cx=\"245\" cy=\"45\" rx=\"38\" ry=\"20\"/><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"55\" y=\"88\">food</text><text x=\"150\" y=\"88\">colour</text><text x=\"245\" y=\"88\">store</text></g></svg>",
+    "back": "Chloroplast: photosynthesis. Chromoplast: yellow-red colour. Leucoplast: stores starch, oil, protein.",
+    "stars": 2
+  },
+  {
+    "id": "division-card",
+    "kind": "compare",
+    "title": "Mitosis vs meiosis",
+    "svg": "ref: notes#division-fig",
+    "back": "Mitosis: 1 → 2 identical, same number. Meiosis: 1 → 4, half number, only in reproductive organs.",
+    "stars": 3
+  },
+  {
+    "id": "cell-theory-card",
+    "kind": "event",
+    "title": "Cell theory, 1838–1855",
+    "svg": "<svg viewBox=\"0 0 300 100\" role=\"img\" aria-label=\"Three dates on a line: 1838, 1839, 1855\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,50 H280\" class=\"u\"/><g fill=\"currentColor\"><circle cx=\"50\" cy=\"50\" r=\"5\"/><circle cx=\"150\" cy=\"50\" r=\"5\"/><circle cx=\"250\" cy=\"50\" r=\"5\"/></g><g font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"50\" y=\"35\">1838</text><text x=\"150\" y=\"35\">1839</text><text x=\"250\" y=\"35\">1855</text><text x=\"50\" y=\"78\">plants</text><text x=\"150\" y=\"78\">animals</text><text x=\"250\" y=\"78\">cells from cells</text></g></svg>",
+    "back": "Schleiden: plants are cells. Schwann: animals too. Virchow: all cells come from cells.",
+    "stars": 2
+  }
+]

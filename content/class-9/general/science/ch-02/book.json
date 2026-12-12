@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "iesc102",
+  "book": "Exploration, Textbook of Science for Grade 9 (NCERT, 2026), Chapter 2, printed pages 8–27",
+  "pages": [
+    1,
+    20
+  ],
+  "start_at": "It is widely accepted amongst",
+  "end_before": "At a Glance",
+  "skip": [
+    { "from": "Solute concentration of extracellular", "to": "Fig. 2.6: Effect of solutions" },
+    { "from": "Table 2.1: Comparison of different", "to": "Which of the cells given" }
+  ],
+  "drop": [
+    "Exploration|Grade 9",
+    "Cell: The Building Block of Life",
+    "y"
+  ],
+  "maths": true,
+  "sections": [
+    { "at": "It is widely accepted amongst", "notes": "Cells: where life begins" },
+    { "at": "2.1 How to Study Cells?", "notes": "Seeing cells: the microscope" },
+    { "at": "2.2.1 Cell membrane", "notes": "The cell membrane and osmosis" },
+    { "at": "Structurally, the cell membrane is", "notes": "Inside the membrane" },
+    { "at": "2.2.2 Cell wall", "notes": "Cell wall: the plant cell's box" },
+    { "at": "2.3 The Cell Interior", "notes": "Prokaryotic and eukaryotic cells" },
+    { "at": "2.3.1 Why do eukaryotic cells", "notes": "Inside a eukaryotic cell" },
+    { "at": "Nucleus — House of coded", "notes": "Nucleus: the instruction centre" },
+    { "at": "Ribosomes — The protein factories", "notes": "Ribosomes, ER and Golgi" },
+    { "at": "Lysosomes — The clean-up system", "notes": "Lysosomes: the clean-up crew" },
+    { "at": "Mitochondria — The powerhouse of", "notes": "Mitochondria: the powerhouse" },
+    { "at": "Plastids — Centre for food", "notes": "Plastids: food, colour and storage" },
+    { "at": "Vacuoles — The organelles for", "notes": "Vacuoles: storage and firmness" },
+    { "at": "2.4 How do Normal Cells", "notes": "Cell division: mitosis and meiosis" },
+    { "at": "2.5 Cell Theory", "notes": "Cell theory" },
+    { "at": "2.5.1 Do cells grow", "notes": "How long does a cell live?" }
+  ],
+  "checked": "2026-12-12"
+}
