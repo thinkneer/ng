@@ -110,7 +110,7 @@
   "label": "Field-style",
   "stem": "Explain why IPLV in kW/TR is a weighted harmonic mean rather than a weighted average of the four kW/TR values.",
   "hint": "kW/TR is power per unit cooling; what is being averaged?",
-  "model_answer": "**Approach:** the weights apply to hours at each load, so average the efficiency that adds up: cooling per unit power (COP).\n\nIPLV is defined as $0.01A + 0.42B + 0.45C + 0.12D$ with A–D as <u>COP or EER</u>. kW/TR is the reciprocal of COP (times 3.517), so averaging COPs and inverting gives\n\n$$\\text{IPLV}_\\text{kW/TR} = \\frac{1}{\\sum w_i/x_i}$$\n\n<mark>a weighted harmonic mean</mark>.\n\n**Check:** for 0.60/0.52/0.45/0.48 kW/TR the harmonic form gives 0.482, the plain weighted average 0.484: close here, but wrong whenever the spread is large.\n\n**Where people slip:** averaging kW/TR directly.",
+  "model_answer": "**Approach:** the weights apply to hours at each load, so average the efficiency that adds up: cooling per unit power (COP).\n\nIPLV is defined as $0.01A + 0.42B + 0.45C + 0.12D$ with A–D as <u>COP or EER</u>. kW/TR is the reciprocal of COP (times 3.517), so averaging COPs and inverting gives\n\n$$\\text{IPLV}_\\text{kW/TR} = \\frac{1}{\\sum w_i/x_i}$$\n\n<mark>a weighted harmonic mean</mark>.\n\n**Check:** for 0.60/0.52/0.45/0.48 kW/TR the harmonic form gives 0.482, the plain weighted average 0.484: close here, but wrong whenever the spread is large.\n\n**Where people slip:** averaging kW/TR directly.\n\n:::tip A complete answer shows\n- IPLV weights apply to efficiency (COP or EER), not to kW/TR\n- taking the reciprocal gives the weighted harmonic mean\n:::",
   "scheme": [
    {
     "step": "Weights apply to COP (efficiency) form",
@@ -131,7 +131,7 @@
   "label": "Field-style",
   "stem": "A 1000 TR chiller is selected for 6.7 °C supply and 12.2 °C return. Find the chilled-water flow.",
   "hint": "$\\dot m = \\dot Q/(c_p\\Delta T)$.",
-  "model_answer": "**Approach:** energy balance on the water.\n\n$$\\dot Q = 1000 \\times 3.517 = 3517\\ \\text{kW}$$\n\n$$\\dot m = \\frac{3517}{4.19 \\times 5.5} = 152.6\\ \\text{kg/s}$$\n\n$$\\boxed{\\approx 153\\ \\text{L/s}}$$\n\n**Check:** 2.4 gpm per ton × 1000 = 2400 gpm = 151 L/s. ✓",
+  "model_answer": "**Approach:** energy balance on the water.\n\n$$\\dot Q = 1000 \\times 3.517 = 3517\\ \\text{kW}$$\n\n$$\\dot m = \\frac{3517}{4.19 \\times 5.5} = 152.6\\ \\text{kg/s}$$\n\n$$\\boxed{\\approx 153\\ \\text{L/s}}$$\n\n**Check:** 2.4 gpm per ton × 1000 = 2400 gpm = 151 L/s. ✓\n\n:::tip A complete answer shows\n- the load in kW from TR\n- flow $=\\dot Q/(c\\,\\Delta T)$ with ΔT = 5.5 K\n- the answer in L/s\n:::\n\n**Where people slip:** using a 5 K ΔT from habit instead of the 5.5 K given.",
   "scheme": [
    {
     "step": "Load 3517 kW and ΔT 5.5 K",
@@ -152,7 +152,7 @@
   "label": "Field-style",
   "stem": "State two Gulf-specific weak points of air-cooled chillers and the check for each.",
   "hint": "Heat, sand, salt, still air.",
-  "model_answer": "1. <u>Hot-air recirculation and sand-clogged coils</u> raise the air-on temperature and condenser approach: check clearances and coil condition, and log air-on temperature against ambient.\n2. <u>Salt corrosion</u> of coil fins near the coast: check that the coil coating specified (and submitted) is suited to coastal exposure, and inspect fins annually.\n\n**Where people slip:** reading ambient from the weather report, not at the coil face.",
+  "model_answer": "1. <u>Hot-air recirculation and sand-clogged coils</u> raise the air-on temperature and condenser approach: check clearances and coil condition, and log air-on temperature against ambient.\n2. <u>Salt corrosion</u> of coil fins near the coast: check that the coil coating specified (and submitted) is suited to coastal exposure, and inspect fins annually.\n\n**Where people slip:** reading ambient from the weather report, not at the coil face.\n\n:::tip A complete answer shows\n- hot-air recirculation or sand loading, with a check for it\n- salt corrosion near the coast, with a check for it\n:::",
   "scheme": [
    {
     "step": "Recirculation or sand with check",
@@ -173,7 +173,7 @@
   "label": "Field-style",
   "stem": "Why do many air-cooled chillers in the Gulf use screw rather than centrifugal compressors?",
   "hint": "Think about lift and what limits a centrifugal.",
-  "model_answer": "Air-cooled lift on a 46 °C day is large (about 56 K). A <u>centrifugal's pressure rise is limited by impeller tip speed</u>, so at high lift and part load it is near surge. <mark>Screws are positive-displacement</mark>: they make whatever pressure ratio the system needs, at some efficiency cost, so they ride out hot afternoons.\n\n**Going further:** this is why magnetic-bearing (centrifugal) machines need their lift envelope checked before air-cooled use.",
+  "model_answer": "Air-cooled lift on a 46 °C day is large (about 56 K). A <u>centrifugal's pressure rise is limited by impeller tip speed</u>, so at high lift and part load it is near surge. <mark>Screws are positive-displacement</mark>: they make whatever pressure ratio the system needs, at some efficiency cost, so they ride out hot afternoons.\n\n**Going further:** this is why magnetic-bearing (centrifugal) machines need their lift envelope checked before air-cooled use.\n\n:::tip A complete answer shows\n- the high lift of air-cooled machines on hot days\n- positive displacement against the tip-speed limit of a centrifugal impeller\n:::\n\n**Where people slip:** saying screws are simply more efficient; at high lift they are more robust, not more efficient.",
   "scheme": [
    {
     "step": "High air-cooled lift",
@@ -195,7 +195,7 @@
   "topic": "First principles: Carnot limit",
   "stem": "Find the Carnot COP of an air-cooled chiller with a 4 °C evaporator when the condenser runs 14 K above ambient, at ambients of 35 °C and 46 °C. By what fraction does the ideal COP fall?",
   "hint": "$T_c$ = ambient + 14; use kelvin.",
-  "model_answer": "**Approach:** Carnot COP depends only on the two temperatures.\n\n**Given:** $T_e = 277.15$ K; $T_c = 322.15$ K (35 °C ambient) and 333.15 K (46 °C)<br>**To find:** both COPs, fractional fall\n\n$$\\text{COP}_{35} = \\frac{277.15}{45} = 6.16$$\n\n$$\\text{COP}_{46} = \\frac{277.15}{56} = 4.95$$\n\n$$\\frac{6.16 - 4.95}{6.16} = 0.20$$\n\n$$\\boxed{\\text{about 20 \\% lower}}$$\n\n**Check:** lift up 11 K on 45 K is about 24 %; COP falls by 1 − 45/56 = 20 %. ✓\n\n**Where people slip:** using °C in the Carnot formula.",
+  "model_answer": "**Approach:** Carnot COP depends only on the two temperatures.\n\n**Given:** $T_e = 277.15$ K; $T_c = 322.15$ K (35 °C ambient) and 333.15 K (46 °C)<br>**To find:** both COPs, fractional fall\n\n$$\\text{COP}_{35} = \\frac{277.15}{45} = 6.16$$\n\n$$\\text{COP}_{46} = \\frac{277.15}{56} = 4.95$$\n\n$$\\frac{6.16 - 4.95}{6.16} = 0.20$$\n\n$$\\boxed{\\text{about 20 \\% lower}}$$\n\n**Check:** lift up 11 K on 45 K is about 24 %; COP falls by 1 − 45/56 = 20 %. ✓\n\n**Where people slip:** using °C in the Carnot formula.\n\n:::tip A complete answer shows\n- temperatures in kelvin\n- Carnot COP at both ambients\n- the fractional fall\n:::",
   "scheme": [
    {
     "step": "COP at 35 °C: 6.16",
@@ -220,7 +220,7 @@
   "label": "Field-style",
   "stem": "A chiller gives 0.58, 0.50, 0.42 and 0.40 kW/TR at 100, 75, 50 and 25 % load. Find its IPLV in kW/TR and COP.",
   "hint": "Weighted harmonic mean.",
-  "model_answer": "**Approach:** IPLV weights 1/42/45/12 %, harmonic for kW/TR.\n\n$$\\sum \\frac{w}{x} = \\frac{0.01}{0.58} + \\frac{0.42}{0.50} + \\frac{0.45}{0.42} + \\frac{0.12}{0.40}$$\n\n$$\\begin{aligned}&= 0.0172 + 0.840 \\\\ &\\quad + 1.071 + 0.300 \\\\ &= 2.229\\end{aligned}$$\n\n$$\\boxed{\\text{IPLV} = 0.449\\ \\text{kW/TR}}$$\n\nCOP $= 3.517/0.449 = 7.84$.\n\n**Check:** lies between the best (0.40) and worst (0.58) points, near the 50 % value as the weights suggest. ✓",
+  "model_answer": "**Approach:** IPLV weights 1/42/45/12 %, harmonic for kW/TR.\n\n$$\\sum \\frac{w}{x} = \\frac{0.01}{0.58} + \\frac{0.42}{0.50} + \\frac{0.45}{0.42} + \\frac{0.12}{0.40}$$\n\n$$\\begin{aligned}&= 0.0172 + 0.840 \\\\ &\\quad + 1.071 + 0.300 \\\\ &= 2.229\\end{aligned}$$\n\n$$\\boxed{\\text{IPLV} = 0.449\\ \\text{kW/TR}}$$\n\nCOP $= 3.517/0.449 = 7.84$.\n\n**Check:** lies between the best (0.40) and worst (0.58) points, near the 50 % value as the weights suggest. ✓\n\n:::tip A complete answer shows\n- the IPLV weights 0.01, 0.42, 0.45, 0.12\n- the sum of weight over kW/TR\n- IPLV in kW/TR and as COP\n:::\n\n**Where people slip:** averaging the four kW/TR values with the weights directly.",
   "scheme": [
    {
     "step": "Sum of w/x = 2.229",
@@ -246,7 +246,7 @@
   "topic": "First principles: water and solids balance",
   "stem": "A 1000 TR water-cooled plant runs at COP 6. Find the cooling-tower evaporation, the blowdown at 4 cycles and the daily make-up at full load.",
   "hint": "Heat rejected first.",
-  "model_answer": "**Approach:** the tower rejects evaporator load plus compressor work, by evaporation.\n\n$$\\dot Q_\\text{rej} = 3517\\,(1 + 1/6) = 4103\\ \\text{kW}$$\n\n$$E = \\frac{4103}{2400} = 1.71\\ \\text{kg/s}$$\n\n$$B = \\frac{1.71}{4 - 1} = 0.57\\ \\text{kg/s}$$\n\n$$M = 2.28\\ \\text{kg/s} = 8.2\\ \\text{m}^3/\\text{h}$$\n\n$$\\boxed{\\approx 197\\ \\text{m}^3\\ \\text{a day}}$$\n\n**Check:** about 1.8 % of a typical 3 gpm/TR condenser flow (190 L/s) is evaporated: tower rules of thumb say 1–2 %. ✓",
+  "model_answer": "**Approach:** the tower rejects evaporator load plus compressor work, by evaporation.\n\n$$\\dot Q_\\text{rej} = 3517\\,(1 + 1/6) = 4103\\ \\text{kW}$$\n\n$$E = \\frac{4103}{2400} = 1.71\\ \\text{kg/s}$$\n\n$$B = \\frac{1.71}{4 - 1} = 0.57\\ \\text{kg/s}$$\n\n$$M = 2.28\\ \\text{kg/s} = 8.2\\ \\text{m}^3/\\text{h}$$\n\n$$\\boxed{\\approx 197\\ \\text{m}^3\\ \\text{a day}}$$\n\n**Check:** about 1.8 % of a typical 3 gpm/TR condenser flow (190 L/s) is evaporated: tower rules of thumb say 1–2 %. ✓\n\n:::tip A complete answer shows\n- heat rejected = cooling × (1 + 1/COP)\n- evaporation from $h_{fg}$ and blowdown from the cycles\n- daily make-up in m³\n:::\n\n**Where people slip:** forgetting that the tower rejects the compressor work as well as the cooling load.",
   "scheme": [
    {
     "step": "Heat rejected 4103 kW",
@@ -271,7 +271,7 @@
   "label": "Field-style",
   "stem": "Explain surge in a centrifugal chiller and give three operating conditions that push a machine towards it.",
   "hint": "What sets the pressure a centrifugal can make?",
-  "model_answer": "A centrifugal impeller gives gas a pressure rise set by its <u>tip speed</u> (head ∝ $U^2$). When the system asks for more lift than the impeller can make at the flow passing through it, <mark>flow reverses briefly and repeatedly</mark>: surge, heard as knocking, with vibration and protective unloading.\n\nConditions: (1) high entering condenser water (hot weather, tower fans off); (2) fouled condenser tubes raising the condenser approach; (3) low load at high lift, so little flow passes the impeller; (also a low chilled-water setpoint, which lowers the evaporating temperature).\n\n**Where people slip:** blaming the controls; surge is physics.",
+  "model_answer": "A centrifugal impeller gives gas a pressure rise set by its <u>tip speed</u> (head ∝ $U^2$). When the system asks for more lift than the impeller can make at the flow passing through it, <mark>flow reverses briefly and repeatedly</mark>: surge, heard as knocking, with vibration and protective unloading.\n\nConditions: (1) high entering condenser water (hot weather, tower fans off); (2) fouled condenser tubes raising the condenser approach; (3) low load at high lift, so little flow passes the impeller; (also a low chilled-water setpoint, which lowers the evaporating temperature).\n\n**Where people slip:** blaming the controls; surge is physics.\n\n:::tip A complete answer shows\n- the mechanism: lift beyond the head the impeller can make\n- the symptoms on site\n- three conditions that push the machine towards surge\n:::",
   "scheme": [
    {
     "step": "Mechanism: lift vs tip-speed head",
