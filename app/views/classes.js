@@ -7,6 +7,7 @@ import { access, classLocked, subjectAllowed } from '../access.js';
 const AFTER_12_NOTES = {
   hvac: 'Books for HVAC engineers and students. Each book names its sources on its subject page.',
   feynman: 'Our own study notes on The Feynman Lectures on Physics, lecture by lecture. Every chapter links to the free original on Caltech\'s site.',
+  languages: 'Grammar and the craft of a language, step by step: letters and sounds, words, rules, sentences, style and poetry. Every example is our own; every step links to Library works that show it in use.',
   ielts: 'Our own guide to the IELTS test for study abroad: the format, a study roadmap and every module explained. Official practice material is on ielts.org.',
 };
 

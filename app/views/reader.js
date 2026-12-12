@@ -110,7 +110,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
-          const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = depthFirst(cls.id) ? 'Key equations' : 'Formula sheet';
+          const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = depthFirst(cls.id) ? (cls.id === 'languages' ? 'Key rules' : 'Key equations') : 'Formula sheet';
           const holder = document.createElement('div');
           content.append(h, holder);
           const build = async () => { const fm = await renderMarkdown(formulas, { unitColour: unit.colour }); holder.replaceWith(fm); attach(fm, `${sub.id}/${ch.id}/formulas`); measure(); };

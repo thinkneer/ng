@@ -384,7 +384,7 @@ export function notesSections(src) {
   for (const line of String(src || '').replace(/\r\n/g, '\n').split('\n')) {
     const h = line.match(/^##\s+(.+)$/);
     if (h) { cur = { heading: h[1].replace(/\*\*/g, '').replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1').trim(), breath: '' }; cur.slug = slug(cur.heading); out.push(cur); continue; }
-    const m = line.match(/^\*\*In one breath:\*\*\s*(.+)$/);
+    const m = line.match(/^\*\*(?:In one breath|एक साँस में):\*\*\s*(.+)$/);
     if (m && cur) cur.breath = m[1].trim();
   }
   return out;

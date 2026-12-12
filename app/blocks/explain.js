@@ -9,7 +9,7 @@ function breathFor(src, id) {
   if (at < 0) return null;
   for (let i = at; i < lines.length; i++) {
     if (i > at && /^##\s/.test(lines[i])) break;
-    const m = lines[i].match(/^\*\*In one breath:\*\*\s*(.+)$/); if (m) return m[1];
+    const m = lines[i].match(/^\*\*(?:In one breath|एक साँस में):\*\*\s*(.+)$/); if (m) return m[1];
   }
   return null;
 }

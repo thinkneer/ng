@@ -6,6 +6,7 @@
   "required": ["title", "stages"],
   "additionalProperties": false,
   "properties": {
+    "lang": { "enum": ["en", "hi"], "description": "Language of the book: the roadmap page's own words follow it (default en)" },
     "title": { "type": "string" },
     "intro": { "type": "string", "maxLength": 500 },
     "how": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "description": "How to work through each stage, one line each" },

@@ -172,7 +172,7 @@ function breathMarkdown(src) {
   const out = []; let heading = '';
   for (const raw of src.replace(/\r\n/g, '\n').split('\n')) {
     const h = raw.match(/^##\s+(.+)$/); if (h) { heading = h[1].trim(); continue; }
-    const m = raw.match(/^\*\*In one breath:\*\*\s*(.+)$/);
+    const m = raw.match(/^\*\*(?:In one breath|एक साँस में):\*\*\s*(.+)$/);
     if (m) out.push(`- **${heading.replace(/\*\*/g, '')}** — ${m[1].trim()}`);
   }
   return { md: out.join('\n'), count: out.length };

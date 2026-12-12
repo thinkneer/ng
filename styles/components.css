@@ -663,6 +663,11 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .rm__soon { opacity: 0.6; cursor: default; }
 .rm__check { margin-top: var(--s-3); }
 .rm__check p { margin: var(--s-1) 0 0; }
+.rm__stage.is-done .rm__num { background: var(--success); }
+.rm__stage.is-here .rm__main { box-shadow: 0 0 0 2px var(--unit, var(--accent)); }
+.rm__here { display: inline-block; margin-bottom: var(--s-1); padding: 1px 8px; border-radius: 999px; font-size: var(--fs-caption); font-weight: 700; color: #fff; background: var(--unit, var(--accent)); }
+.rm__bar { height: 8px; border-radius: 999px; background: var(--separator-strong); overflow: hidden; }
+.rm__bar span { display: block; height: 100%; background: var(--unit, var(--accent)); border-radius: inherit; }
 @media print { .rm__stage { break-inside: avoid; } .rm__chips { display: none; } }
 
 /* ---------- Home ---------- */
