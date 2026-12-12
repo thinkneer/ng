@@ -218,6 +218,46 @@
    "card": true
   }
  ],
+ "science/ch-04": [
+  {
+   "id": "slope-down-area-back",
+   "title": "Slopes and areas between the three graphs",
+   "trick": "**Slope steps down, area steps back**",
+   "meaning": [
+    "Position → (slope) → velocity → (slope) → acceleration.",
+    "Area under velocity-time → back to displacement."
+   ],
+   "prompt": "What does the area under a velocity-time graph give?"
+  },
+  {
+   "id": "suvat-missing",
+   "title": "Which equation do I use?",
+   "trick": "**SUVAT: each equation leaves one letter out**",
+   "meaning": [
+    "$v=u+at$ has **no s**; $s=ut+\\tfrac12at^2$ has **no v**; $v^2=u^2+2as$ has **no t**.",
+    "List the three you know and the one you want; pick the equation that skips the fifth."
+   ],
+   "prompt": "Which equation of motion has no time in it?"
+  },
+  {
+   "id": "five-eighteenths",
+   "title": "km/h to m/s",
+   "trick": "**\"Eighteen kilometres an hour is five metres a second\"**",
+   "meaning": [
+    "Multiply km h⁻¹ by $\\tfrac{5}{18}$ to get m s⁻¹; multiply m s⁻¹ by $\\tfrac{18}{5}$ (3.6) to go back."
+   ],
+   "prompt": "How do you change km/h into m/s?"
+  },
+  {
+   "id": "suvat-card",
+   "title": "SUVAT: which equation?",
+   "trick": "SUVAT: which equation?",
+   "meaning": [
+    "Each equation leaves one letter out: no s → v = u + at; no v → s = ut + ½at²; no t → v² = u² + 2as."
+   ],
+   "card": true
+  }
+ ],
  "science/ch-07": [
   {
    "id": "fle-123",

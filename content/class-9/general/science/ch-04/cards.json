@@ -1,0 +1,142 @@
+[
+ {
+  "id": "distance-displacement",
+  "kind": "compare",
+  "title": "Distance vs displacement",
+  "svg": "ref: notes#track-line",
+  "back": "Distance: whole path, no direction (130 m). Displacement: start to end, with direction (+30 m).",
+  "stars": 3,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "average-speed-velocity",
+  "kind": "formula",
+  "title": "Average speed and velocity",
+  "tex": "\\begin{gathered}\\text{speed}=\\dfrac{d}{t}\\\\ v_\\text{av}=\\dfrac{s}{t}\\end{gathered}",
+  "legend": [
+   "d = total distance",
+   "s = displacement"
+  ],
+  "back": "A round trip: speed > 0 but average velocity = 0.",
+  "stars": 3
+ },
+ {
+  "id": "acceleration",
+  "kind": "formula",
+  "title": "Average acceleration",
+  "tex": "a=\\dfrac{v-u}{t}",
+  "legend": [
+   "u = initial velocity",
+   "v = final velocity"
+  ],
+  "back": "Unit m s⁻². Negative when slowing down (against the velocity).",
+  "stars": 3
+ },
+ {
+  "id": "speed-up-slow-down",
+  "kind": "figure",
+  "title": "Which way does acceleration point?",
+  "svg": "ref: notes#speed-up-slow-down",
+  "back": "Speeding up: a along v. Slowing down: a against v, so a is negative.",
+  "stars": 2
+ },
+ {
+  "id": "pt-shapes",
+  "kind": "figure",
+  "title": "Position-time shapes",
+  "svg": "ref: notes#pt-shapes",
+  "back": "Flat: rest. Straight: constant v (steeper = faster). Curving up: speeding up. Slope = velocity.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "vt-shapes",
+  "kind": "figure",
+  "title": "Velocity-time shapes",
+  "svg": "ref: notes#vt-shapes",
+  "back": "Flat: a = 0. Rising: a > 0. Falling: a < 0. Slope = acceleration.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "vt-area",
+  "kind": "figure",
+  "title": "Area = displacement",
+  "svg": "ref: notes#vt-area",
+  "back": "Rectangle ut + triangle ½t(v − u) = s. The graph behind every derivation.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "first-equation",
+  "kind": "formula",
+  "title": "First equation of motion",
+  "tex": "v=u+at",
+  "legend": [
+   "u = initial velocity",
+   "t = time taken"
+  ],
+  "back": "No s in it. From the slope of the velocity-time graph; constant a only.",
+  "stars": 3
+ },
+ {
+  "id": "second-equation",
+  "kind": "formula",
+  "title": "Second equation of motion",
+  "tex": "s=ut+\\tfrac12at^2",
+  "legend": [
+   "u = initial velocity",
+   "s = displacement"
+  ],
+  "back": "No v in it. From the area: rectangle ut + triangle ½at².",
+  "stars": 3
+ },
+ {
+  "id": "third-equation",
+  "kind": "formula",
+  "title": "Third equation of motion",
+  "tex": "v^2=u^2+2as",
+  "legend": [
+   "v = final velocity",
+   "s = displacement"
+  ],
+  "back": "No t in it. Braking to rest: s = u²/2b, so double speed → 4× braking distance.",
+  "stars": 3
+ },
+ {
+  "id": "stopping-distance",
+  "kind": "process",
+  "title": "Stopping distance",
+  "tex": "\\begin{gathered}d=u\\,t_r\\\\ +\\dfrac{u^2}{2b}\\end{gathered}",
+  "back": "Reaction distance (grows with u) + braking distance (grows with u²). At 72 km/h: 16 + 40 = 56 m.",
+  "stars": 2
+ },
+ {
+  "id": "circle-velocity",
+  "kind": "figure",
+  "title": "Uniform circular motion",
+  "svg": "ref: notes#circle-velocity",
+  "back": "Constant speed, velocity along the tangent, direction always turning: accelerated. v = 2πR/T.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "suvat-card",
+  "kind": "mnemonic",
+  "title": "SUVAT: which equation?",
+  "tex": "s\\;u\\;v\\;a\\;t",
+  "back": "Each equation leaves one letter out: no s → v = u + at; no v → s = ut + ½at²; no t → v² = u² + 2as.",
+  "stars": 2
+ }
+]

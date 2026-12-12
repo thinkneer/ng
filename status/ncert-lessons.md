@@ -40,6 +40,11 @@ _Condensed on 12 Dec 2026 (run 7) from the run notes of Class 12 Physics ch-01 a
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-12 · Class 9 Science ch-04 (Motion): a definitions-heavy physics chapter clicks when one chain runs through it (where is it → how fast does that change → how fast does *that* change) and the opening question (gap behind a braking truck) is answered with numbers near the end; the same equation then explains seat belts (b = u²/2s), a silent body link that fits physics.
+- Graph chapters: give each graph type one labelled `ng-figure` (shapes with pins) plus one `ng-graph` with sliders; the v-t area figure doubles as the derivation figure, the `ng-draw` target, the card and the Sheets derivation, so draw it once with u, v, t and the two areas marked.
+- Pins on line graphs: never put a pin where two lines cross; look for a spot where the nearest other line is ≥ 15 units away (screenshot after every move).
+- Build: `ng-compare` rows need an aspect cell first (`row: aspect | col1 | col2`); card `legend` items must contain "=". Display formulas with \text{…} words overflow 294 px: shorten the words, not just stack.
+- Recipe: Exploration cross-reference tags (Grade 6 / Chapter 5) come out as *Equation* and label items; dropping them merges the broken body lines back into paragraphs. Side-by-side tables (Tables 4.5–4.6 beside text) cannot be skipped without losing body lines; leave them.
 - 2026-12-12 · Class 9 Science ch-03 (Tissues): a "list of tissues" chapter clicks when one question repeats in every section (*shape suits job*) and each tissue has an object the student can touch or picture; the quick checks that worked were short fills built from the book's own body activities.
 - Cross-chapter numbers made biology solid: the forearm as a ch-07 lever (biceps pulls 8 × the load, gains 8 × the speed), nerve signal time, red cells made per second (~2.4 million) in Sheets. Look for one such link in every biology chapter.
 - Recipe: `bookmap.mjs --review` gave the real `reflow()` result in one command (18/18 sections); dropping the carrot-figure label segments one by one moved them into the picture block without losing body lines. Compare items.txt before and after every drop.

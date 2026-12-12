@@ -651,11 +651,136 @@
                       "number": 4,
                       "title": "Describing Motion Around Us",
                       "unit": "phy",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Physics (placeholder 24 marks, shared by Ch 4, 6, 7, 10); the graph derivation of the equations of motion, braking and stopping-distance numericals, distance vs displacement and reading slopes and areas of motion graphs are favourite 3-, 4- and 5-mark questions (estimate)",
+                      "summary": "Position and reference point · distance and displacement · average speed and velocity · acceleration · plotting graphs · slopes of position-time and velocity-time graphs · area = displacement · equations of motion · stopping distance · uniform circular motion · ramp lab",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "compare": 1,
+                        "numerical": 9,
+                        "steps": 2,
+                        "figure": 3,
+                        "draw": 3,
+                        "graph": 2,
+                        "mnemonic": 3,
+                        "derive": 2,
+                        "explain": 1
+                      },
+                      "words": 4483,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iesc104",
+                        "pages": [
+                          1,
+                          24
+                        ],
+                        "start_at": "Everything in nature is in",
+                        "end_before": "At a Glance",
+                        "skip": [
+                          {
+                            "from": "Table 4.1: Distance travelled and",
+                            "to": "3. Analyse the data filled"
+                          },
+                          {
+                            "from": "Table 4.2: The magnitude of",
+                            "to": "Example 4.3: A bus is"
+                          },
+                          {
+                            "from": "Table 4.3: Positions of vehicle",
+                            "to": "Activity 4.3: Let us plot"
+                          },
+                          {
+                            "from": "Table 4.4: Positions of vehicle",
+                            "to": "Choosing the scale to be"
+                          }
+                        ],
+                        "drop": [
+                          "Exploration|Grade 9",
+                          "Describing Motion Around Us",
+                          "y",
+                          "Curiosity",
+                          "Grade 6",
+                          "Grade 7",
+                          "Grade 8",
+                          "Chapter 5",
+                          "Chapter 7",
+                          "Chapter 8"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "Everything in nature is in",
+                            "notes": "Motion and rest: where is it?"
+                          },
+                          {
+                            "at": "4.1.2 Distance travelled and displacement",
+                            "notes": "Distance travelled and displacement"
+                          },
+                          {
+                            "at": "4.1.3 Average speed and average",
+                            "notes": "Average speed and uniform motion"
+                          },
+                          {
+                            "at": "Let us define another physical",
+                            "notes": "Average velocity"
+                          },
+                          {
+                            "at": "4.1.4 Average acceleration",
+                            "notes": "Average acceleration"
+                          },
+                          {
+                            "at": "4.2 Graphical Representation of Motion",
+                            "notes": "Plotting a motion graph"
+                          },
+                          {
+                            "at": "4.2.2 Position-time graphs",
+                            "notes": "Position-time graphs: slope is velocity"
+                          },
+                          {
+                            "at": "4.2.3 Velocity-time graphs",
+                            "notes": "Velocity-time graphs: slope is acceleration"
+                          },
+                          {
+                            "at": "Area enclosed by the line",
+                            "notes": "Area under a velocity-time graph"
+                          },
+                          {
+                            "at": "4.3 Kinematic Equations for Motion",
+                            "notes": "The equations of motion"
+                          },
+                          {
+                            "at": "Example 4.8: Suppose a car",
+                            "notes": "Stopping distance and road safety"
+                          },
+                          {
+                            "at": "4.4 Motion in a Plane",
+                            "notes": "Motion in a plane: uniform circular motion"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-06",
@@ -1071,10 +1196,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
-                "questions": 10,
+                "notes": 11,
+                "mustknow": 11,
+                "formulas": 11,
+                "questions": 11,
                 "chapters": 13
               },
               "exam_mode": "built"

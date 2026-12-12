@@ -225,6 +225,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "A quantity that needs only a number and a unit, with no direction, such as distance, speed or time.",
+     "example": "Distance travelled (130 m) is a scalar; displacement (30 m east) is not.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
     }
    ],
    "opposites": [
@@ -810,6 +818,27 @@
    ]
   },
   {
+   "id": "slope",
+   "word": "slope",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SLOHP",
+   "short": "how steep a line on a graph is: rise ÷ run",
+   "senses": [
+    {
+     "meaning": "The steepness of a line on a graph: change on the Y-axis divided by change on the X-axis. On a position-time graph it gives velocity.",
+     "example": "A position-time line rising 60 m in 20 s has a slope of 3 m/s.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "synonyms": [
+    "gradient"
+   ]
+  },
+  {
    "id": "slump",
    "word": "slump",
    "kind": "word",
@@ -1055,6 +1084,49 @@
    ],
    "forms": [
     "spectral lines"
+   ]
+  },
+  {
+   "id": "speed",
+   "word": "speed",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPEED",
+   "short": "how fast something moves, with no direction",
+   "senses": [
+    {
+     "meaning": "Distance travelled divided by the time taken; a scalar measured in m/s or km/h.",
+     "example": "A runner covering 100 m in 20 s has an average speed of 5 m/s.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "velocity"
+   ],
+   "tip": "Average speed is total distance ÷ total time, not the mean of two speeds."
+  },
+  {
+   "id": "speedometer",
+   "word": "speedometer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spee-DOM-i-tur",
+   "short": "the dial that shows a vehicle's speed at each moment",
+   "senses": [
+    {
+     "meaning": "An instrument in a vehicle that shows its speed at each instant, nearly the size of its instantaneous velocity.",
+     "example": "The speedometer read 40 km/h as the bus passed the school.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "odometer"
    ]
   },
   {
@@ -1403,6 +1475,27 @@
    "related": [
     "transpiration",
     "epidermis"
+   ]
+  },
+  {
+   "id": "stopping-distance",
+   "word": "stopping distance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STOP-ing DIS-tuns",
+   "short": "how far a vehicle goes from seeing danger to stopping",
+   "senses": [
+    {
+     "meaning": "Reaction distance (covered before the brakes act) plus braking distance (covered while braking).",
+     "example": "At 72 km/h a car may need 16 m to react and 40 m to brake: a stopping distance of 56 m.",
+     "subject": "science",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "reaction-time"
    ]
   },
   {
