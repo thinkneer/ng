@@ -1,0 +1,89 @@
+[
+ {
+  "id": "gorrie-air-cycle",
+  "kind": "process",
+  "title": "Gorrie's air cycle",
+  "svg": "ref: notes#h03-gorrie-air-cycle",
+  "back": "Compress air (hot), cool it with water, expand it doing work: very cold air freezes water. US patent 1851.",
+  "stars": 3,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "perkins",
+  "kind": "event",
+  "title": "Perkins's machine",
+  "back": "London, 1834: ether, hand pump, condenser, valve. First working vapour-compression machine; never sold.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1834, London · ether\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1834</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">London · ether</text></svg>"
+ },
+ {
+  "id": "harrison",
+  "kind": "event",
+  "title": "Harrison in Geelong",
+  "back": "1850s: ether ice machines for brewing. His 1873 Norfolk beef shipment failed when the ice ran out.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1851–56, Geelong · ether\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1851–56</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Geelong · ether</text></svg>"
+ },
+ {
+  "id": "carre",
+  "kind": "event",
+  "title": "Carré's absorption machine",
+  "back": "Ammonia–water, driven by heat. French patent 1859, US 1860. New Orleans made ice with them by 1865.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1859–60, France · ammonia–water\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1859–60</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">France · ammonia–water</text></svg>"
+ },
+ {
+  "id": "linde",
+  "kind": "event",
+  "title": "Linde's ammonia machine",
+  "back": "Munich: methyl ether 1873 (Spaten), ammonia 1876. Designed from thermodynamics; breweries first.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1873–76, Munich · ammonia\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1873–76</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Munich · ammonia</text></svg>"
+ },
+ {
+  "id": "dunedin",
+  "kind": "event",
+  "title": "The Dunedin",
+  "back": "1882: frozen mutton, New Zealand to London in 98 days, Bell-Coleman air machine. Start of the cold chain.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1882, New Zealand → London\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1882</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">New Zealand → London</text></svg>"
+ },
+ {
+  "id": "midgley-cfc",
+  "kind": "event",
+  "title": "Midgley's CFC-12",
+  "back": "1928 for Frigidaire, shown 1930 (breathed in, blew out a candle). Safe at home; later found to destroy ozone.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1928–30, Dayton · CFC-12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1928–30</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Dayton · CFC-12</text></svg>"
+ },
+ {
+  "id": "compression-vs-absorption",
+  "kind": "compare",
+  "title": "Compression vs absorption",
+  "svg": "ref: notes#h03-gorrie-air-cycle",
+  "back": "Compression: driven by work (compressor). Absorption: driven by heat, a liquid soaks up the vapour.",
+  "stars": 3
+ },
+ {
+  "id": "adiabatic-air",
+  "kind": "formula",
+  "title": "Air cooling as it expands",
+  "tex": "T_2=T_1\\left(\\dfrac{p_2}{p_1}\\right)^{0.2857}",
+  "legend": [
+   "T = temperature, K",
+   "p = pressure"
+  ],
+  "back": "300 K air expanding from 4 atm to 1 atm: about 202 K.",
+  "stars": 2
+ },
+ {
+  "id": "easc",
+  "kind": "mnemonic",
+  "title": "Every Ammonia System Changed",
+  "tex": "\\begin{gathered}\\text{Ether}\\to\\text{Ammonia}\\\\\\to\\text{SO}_2\\to\\text{CFC-12}\\end{gathered}",
+  "back": "Four refrigerant eras from Perkins (1834) to Midgley (1930).",
+  "stars": 2
+ }
+]

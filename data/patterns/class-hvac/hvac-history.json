@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "hvac",
+  "subject": "hvac-history",
+  "syllabus_year": "2026-27",
+  "source": "Our own self-test on this history book (no board or university sets this paper): quick recall of milestones and inventors, short explanations of how each invention worked, one long answer with a sketch and one case.",
+  "total_marks": 40,
+  "duration_minutes": 60,
+  "reading_time_minutes": 5,
+  "sections": [
+    { "id": "A", "name": "Section A", "count": 17, "marks_each": 1, "types": ["mcq", "ar"], "mix": { "mcq": 14, "ar": 3 }, "internal_choice": 0 },
+    { "id": "B", "name": "Section B", "count": 4, "marks_each": 2, "types": ["vsa2"], "internal_choice": 1, "note": "Short answers: what an invention did and why it mattered." },
+    { "id": "C", "name": "Section C", "count": 2, "marks_each": 3, "types": ["sa3"], "internal_choice": 1, "note": "Explain with a sketch, or a short estimate with numbers." },
+    { "id": "D", "name": "Section D", "count": 1, "marks_each": 5, "types": ["la5"], "internal_choice": 1, "note": "One long answer with a labelled drawing." },
+    { "id": "E", "name": "Section E", "count": 1, "marks_each": 4, "types": ["case"], "internal_choice": 0, "note": "A case: a real place or situation, with parts." }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "Dates within a few years are accepted where historians differ.",
+    "A self-test, not an official exam."
+  ]
+}

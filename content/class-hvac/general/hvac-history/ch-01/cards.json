@@ -1,0 +1,98 @@
+[
+ {
+  "id": "matka",
+  "kind": "figure",
+  "title": "Why a matka cools water",
+  "svg": "ref: notes#h01-matka",
+  "back": "Water seeps through the porous clay and evaporates outside, taking about 2400 kJ per kg from the water inside.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "yakhchal",
+  "kind": "figure",
+  "title": "The yakhchal",
+  "svg": "ref: notes#h01-yakhchal",
+  "back": "Pools froze by night-sky radiation behind a shade wall; ice kept all summer in a deep pit under a thick, tall, vented dome.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "windcatcher",
+  "kind": "process",
+  "title": "Windcatcher and qanat",
+  "svg": "ref: notes#h01-windcatcher-qanat",
+  "back": "Catches high wind and sends it down; on still days the stack effect pulls warm air out the top. A qanat below cools the air further.",
+  "stars": 3,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "hypocaust",
+  "kind": "figure",
+  "title": "Roman hypocaust",
+  "svg": "ref: notes#h01-hypocaust",
+  "back": "Furnace gases flow under a floor raised on tile stacks (pilae) and up hollow wall flues. Warm floor, no smoke in the room.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "akbar-saltpetre",
+  "kind": "event",
+  "title": "Akbar's saltpetre-cooled water, about 1586",
+  "back": "Ain-i-Akbari: a sealed flask turned in saltpetre solution. Dissolving saltpetre absorbs heat. Ice also came to Lahore from the hills.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"c. 1586, Lahore · Ain-i-Akbari\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">c. 1586</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Lahore · Ain-i-Akbari</text></svg>"
+ },
+ {
+  "id": "ding-huan-fan",
+  "kind": "event",
+  "title": "Ding Huan's rotary fan, about 180 CE",
+  "back": "Han China: seven large wheels turned by one person cooled a hall. Moving air, the oldest comfort cooling.",
+  "stars": 1,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"c. 180 CE, Han China\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">c. 180 CE</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Han China</text></svg>"
+ },
+ {
+  "id": "ice-latent-heat",
+  "kind": "formula",
+  "title": "Ice absorbing a heat load",
+  "tex": "m=\\dfrac{Q}{L_f}",
+  "legend": [
+   "Q = heat to absorb",
+   "L_f = 334 kJ/kg"
+  ],
+  "back": "A 1 kW load for 4 h needs about 43 kg of ice.",
+  "stars": 2
+ },
+ {
+  "id": "old-tricks-compare",
+  "kind": "compare",
+  "title": "Windcatcher vs courtyard",
+  "back": "Windcatcher: catch high wind, stack effect. Courtyard + jali + water: night cool air, shade, evaporation.",
+  "stars": 2,
+  "svg": "ref: notes#h01-windcatcher-qanat"
+ },
+ {
+  "id": "wise-builders",
+  "kind": "mnemonic",
+  "title": "WISE builders",
+  "back": "Water evaporating, Ice stored, Shade and thick walls, Exhaust warm air upwards.",
+  "stars": 2,
+  "tex": "\\begin{gathered}\\textbf{W}\\text{ater}\\cdot\\textbf{I}\\text{ce}\\\\\\textbf{S}\\text{hade}\\cdot\\textbf{E}\\text{xhaust}\\end{gathered}"
+ },
+ {
+  "id": "ondol",
+  "kind": "event",
+  "title": "Korean ondol",
+  "back": "Kitchen smoke runs through channels under a stone floor, then out a chimney: one fire cooks and warms the floor.",
+  "stars": 1,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"Ondol, Korea · warm stone floor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">Ondol</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Korea · warm stone floor</text></svg>"
+ }
+]

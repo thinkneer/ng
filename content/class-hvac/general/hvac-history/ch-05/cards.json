@@ -1,0 +1,100 @@
+[
+ {
+  "id": "chlorine-chain",
+  "kind": "process",
+  "title": "How chlorine destroys ozone",
+  "svg": "ref: notes#h05-chlorine-cycle",
+  "back": "UV frees Cl from a CFC. Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Chlorine comes back: a chain of thousands.",
+  "stars": 3,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "molina-rowland",
+  "kind": "event",
+  "title": "Molina and Rowland",
+  "back": "Nature, June 1974: CFCs drift to the stratosphere and release ozone-destroying chlorine. Nobel Prize 1995 with Crutzen.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1974, Irvine · Nature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1974</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Irvine · Nature</text></svg>"
+ },
+ {
+  "id": "ozone-hole",
+  "kind": "event",
+  "title": "The ozone hole",
+  "back": "May 1985: Farman, Gardiner and Shanklin report spring ozone loss over Antarctica.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1985, Antarctica\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1985</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Antarctica</text></svg>"
+ },
+ {
+  "id": "montreal",
+  "kind": "event",
+  "title": "Montreal Protocol",
+  "back": "16 September 1987: CFCs phased out (developed 1996, developing 2010). Joined by every UN country.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1987, Montreal · 16 September\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1987</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Montreal · 16 September</text></svg>"
+ },
+ {
+  "id": "kigali",
+  "kind": "event",
+  "title": "Kigali Amendment",
+  "back": "15 October 2016: HFCs phased down. India freezes in 2028, cuts from 2032 to 2047.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"2016, Kigali · 15 October\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">2016</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Kigali · 15 October</text></svg>"
+ },
+ {
+  "id": "co2e",
+  "kind": "formula",
+  "title": "CO₂-equivalent of a leak",
+  "tex": "m_{\\text{CO}_2\\text{-eq}}=m\\times\\text{GWP}",
+  "legend": [
+   "m = charge, kg",
+   "GWP = per kg vs CO₂"
+  ],
+  "back": "1.5 kg of R-410A ≈ 3.1 t CO₂-eq; the same of R-32 ≈ 1.0 t.",
+  "stars": 3
+ },
+ {
+  "id": "onoff-vs-inverter",
+  "kind": "figure",
+  "title": "On–off vs inverter",
+  "svg": "ref: notes#h05-onoff-vs-inverter",
+  "back": "On–off: saw-tooth around the set point. Inverter: slows down and holds it. First inverter splits: Toshiba, 1980–81.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "vrf",
+  "kind": "event",
+  "title": "VRV / VRF",
+  "back": "Daikin, 1982: one inverter outdoor unit, many indoor units each with its own control.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1982, Japan · Daikin\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1982</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Japan · Daikin</text></svg>"
+ },
+ {
+  "id": "cfc-hcfc-hfc",
+  "kind": "compare",
+  "title": "CFC vs HCFC vs HFC",
+  "tex": "\\begin{gathered}\\text{CFC: ozone}\\times\\ \\text{climate}\\times\\\\\\text{HCFC: ozone}\\downarrow\\ \\text{climate}\\times\\\\\\text{HFC: ozone}\\checkmark\\ \\text{climate}\\times\\end{gathered}",
+  "back": "CFCs: Montreal 1987. HCFCs: phase-out (India 2030). HFCs: Kigali 2016.",
+  "stars": 3
+ },
+ {
+  "id": "india-cooling",
+  "kind": "event",
+  "title": "India's cooling steps",
+  "back": "BEE star labels 2006; GIFT City district cooling 2015; India Cooling Action Plan 2019; 24 °C default 2020.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"2006–2020, India\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">2006–2020</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">India</text></svg>"
+ },
+ {
+  "id": "sivs",
+  "kind": "mnemonic",
+  "title": "S-I-V-S",
+  "tex": "\\begin{gathered}\\text{Scroll}\\to\\text{Inverter}\\\\\\to\\text{VRF}\\to\\text{Smart}\\end{gathered}",
+  "back": "Scroll compressors (1980s), inverters (1980–81), VRF (1982), smart thermostats (2010s).",
+  "stars": 2
+ }
+]

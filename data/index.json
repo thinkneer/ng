@@ -8230,6 +8230,290 @@
                 "chapters": 20
               },
               "exam_mode": null
+            },
+            {
+              "id": "hvac-history",
+              "name": "HVAC History: Milestones and Inventions",
+              "short": "History",
+              "status": "live",
+              "path": "content/class-hvac/general/hvac-history",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "Before machines",
+                  "colour": "8A5A2B",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Keeping cool and warm before machines",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Before machines, 12 marks in the self-test (estimate)",
+                      "summary": "Evaporative cooling (matka, khus, wet mats) · thermal mass and shade · fans and punkahs · ice pits and the yakhchal · Akbar's saltpetre cooling · windcatchers, qanats and the stack effect · courtyards, jalis and stepwells · hypocaust, ondol and the chimney",
+                      "questions": 21,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 4,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 3,
+                        "numerical": 2,
+                        "draw": 1,
+                        "steps": 1,
+                        "compare": 1,
+                        "explain": 1,
+                        "mnemonic": 2,
+                        "fill": 1
+                      },
+                      "words": 2432,
+                      "read_minutes": 8,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Ice, evaporation and the science of cold",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Before machines, 12 marks in the self-test (estimate)",
+                      "summary": "Thermoscope and thermometers (Galileo, Fahrenheit, Celsius) · Cullen's vacuum ice, 1755 · Franklin and Hadley, 1758 · Black's latent heat · Tudor's ice trade and Calcutta, 1833 · Evans's closed cycle, 1805 · Faraday liquefies gases, 1823 · Carnot, 1824",
+                      "questions": 20,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 3,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 3,
+                        "steps": 1,
+                        "compare": 1,
+                        "figure": 1,
+                        "draw": 1,
+                        "mnemonic": 2,
+                        "explain": 1
+                      },
+                      "words": 2192,
+                      "read_minutes": 7,
+                      "cards": 10,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Machines that make cold and comfort",
+                  "colour": "1F6FB2",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Machines that make cold",
+                      "unit": "B",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Machines and comfort, 14 marks in the self-test (estimate)",
+                      "summary": "Perkins, 1834 · Gorrie's air cycle, 1851 · Harrison in Geelong · Carré absorption, 1859–60 · Linde's ammonia machines · the Dunedin, 1882 · home fridges and toxic leaks · Einstein–Szilard and Electrolux · Midgley's CFC-12, 1928–30",
+                      "questions": 20,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 3,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "numerical": 2,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "fill": 1,
+                        "explain": 1
+                      },
+                      "words": 2310,
+                      "read_minutes": 8,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Air conditioning and heating come indoors",
+                      "unit": "B",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Machines and comfort, 14 marks in the self-test (estimate)",
+                      "summary": "Carrier's Brooklyn printing plant, 1902 · Apparatus for Treating Air, 1906 · psychrometrics, 1911 · Cramer names air conditioning · centrifugal chiller and the Rivoli · Frontier Mail, 1934 · window and central AC · radiators, Parker's zoned furnace, thermostats · Kelvin's heat pump, 1852",
+                      "questions": 21,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 3,
+                        "sa3": 2,
+                        "la5": 2,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "numerical": 2,
+                        "compare": 1,
+                        "figure": 1,
+                        "draw": 1,
+                        "mnemonic": 2,
+                        "explain": 1
+                      },
+                      "words": 2310,
+                      "read_minutes": 8,
+                      "cards": 11,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Climate, efficiency and the future",
+                  "colour": "2F7D4F",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Ozone, climate and smarter machines",
+                      "unit": "C",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Climate, efficiency and the future, 14 marks in the self-test (estimate)",
+                      "summary": "Molina and Rowland, 1974 · the ozone hole, 1985 · Montreal Protocol, 1987 · HCFCs, HFCs and GWP · Kigali Amendment, 2016 · scroll compressors · Toshiba inverter ACs, 1980–81 · Daikin VRF, 1982 · smart thermostats · BEE stars, GIFT City, India Cooling Action Plan, 24 °C default",
+                      "questions": 21,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 4,
+                        "sa3": 2,
+                        "la5": 1,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "explain": 1,
+                        "fill": 2,
+                        "numerical": 2,
+                        "figure": 1,
+                        "mnemonic": 1
+                      },
+                      "words": 2102,
+                      "read_minutes": 7,
+                      "cards": 11,
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "What may come next",
+                      "unit": "C",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Climate, efficiency and the future, 14 marks in the self-test (estimate)",
+                      "summary": "Fact vs outlook · the cooling boom (IEA 2018) · humid heat and health · low-GWP refrigerants and heat pumps · the Global Cooling Prize, 2021 · radiative sky cooling, 2014 · caloric and thermoelectric cooling · storing cold · passive design, smart control and fair cooling",
+                      "questions": 21,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 3,
+                        "sa3": 2,
+                        "la5": 2,
+                        "case": 1
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "graph": 1,
+                        "explain": 1,
+                        "numerical": 1,
+                        "figure": 1,
+                        "draw": 1,
+                        "fill": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 1945,
+                      "read_minutes": 6,
+                      "cards": 9,
+                      "mnemonics": 4
+                    }
+                  ]
+                }
+              ],
+              "colour": "8A5A2B",
+              "theory_marks": 40,
+              "internal_marks": 0,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Detailed design calculations (they live in HVAC Mastery)",
+                "Company histories and brand comparisons",
+                "Predictions presented as facts: every future idea here is marked as outlook"
+              ],
+              "links": {},
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
+                "chapters": 6
+              },
+              "exam_mode": "built"
             }
           ]
         }
@@ -9405,6 +9689,7 @@
     "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
+    "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",
     "ielts/ielts": "data/patterns/class-ielts/ielts.json"
   }

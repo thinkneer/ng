@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "hvac-history",
+  "name": "HVAC History: Milestones and Inventions",
+  "class": "hvac",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 40,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. The paper work is the real test: draw each invention from memory, place the milestones on a timeline by hand, and explain in your own words what each one changed.",
+  "duration_minutes": 60,
+  "colour": "8A5A2B",
+  "not_in_syllabus": [
+    "Detailed design calculations (they live in HVAC Mastery)",
+    "Company histories and brand comparisons",
+    "Predictions presented as facts: every future idea here is marked as outlook"
+  ],
+  "units": [
+    { "id": "A", "name": "Before machines", "colour": "8A5A2B", "marks": 12, "chapters": [
+      { "id": "ch-01", "number": 1, "title": "Keeping cool and warm before machines" },
+      { "id": "ch-02", "number": 2, "title": "Ice, evaporation and the science of cold" } ] },
+    { "id": "B", "name": "Machines that make cold and comfort", "colour": "1F6FB2", "marks": 14, "chapters": [
+      { "id": "ch-03", "number": 3, "title": "Machines that make cold" },
+      { "id": "ch-04", "number": 4, "title": "Air conditioning and heating come indoors" } ] },
+    { "id": "C", "name": "Climate, efficiency and the future", "colour": "2F7D4F", "marks": 14, "chapters": [
+      { "id": "ch-05", "number": 5, "title": "Ozone, climate and smarter machines" },
+      { "id": "ch-06", "number": 6, "title": "What may come next" } ] }
+  ]
+}

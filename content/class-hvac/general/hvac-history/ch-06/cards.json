@@ -1,0 +1,85 @@
+[
+ {
+  "id": "cooling-boom",
+  "kind": "event",
+  "title": "The cooling boom",
+  "back": "IEA 2018: 1.6 billion ACs, about 10 % of world electricity. Outlook: about 5.6 billion by 2050.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1.6 bn, ACs in use · IEA 2018\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1.6 bn</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">ACs in use · IEA 2018</text></svg>"
+ },
+ {
+  "id": "ac-growth",
+  "kind": "formula",
+  "title": "Growth of the AC stock",
+  "tex": "S=S_0F^{(t-t_0)/n}",
+  "legend": [
+   "S₀ = 1.6 bn (2016)",
+   "F = 3.5 in n = 34 yr"
+  ],
+  "back": "About 3.8 % a year in the IEA baseline: an outlook, not a fact.",
+  "stars": 2
+ },
+ {
+  "id": "radiative-film",
+  "kind": "figure",
+  "title": "Radiative cooling film",
+  "svg": "ref: notes#h06-radiative-film",
+  "back": "Reflects sunlight, radiates infrared through the 8–13 µm window to space. 4.9 °C below air in full sun (Stanford, 2014).",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cooling-prize",
+  "kind": "event",
+  "title": "Global Cooling Prize",
+  "back": "AC with five times less climate impact. Tested near Delhi and in Ahmedabad; joint winners Daikin and Gree, April 2021.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"2021, Global Cooling Prize\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">2021</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Global Cooling Prize</text></svg>"
+ },
+ {
+  "id": "new-ways",
+  "kind": "compare",
+  "title": "Cooling without refrigerant gases",
+  "svg": "ref: notes#h06-radiative-film",
+  "back": "Radiative: on sale. Caloric: lab prototypes. Thermoelectric: small loads, low COP.",
+  "stars": 2
+ },
+ {
+  "id": "electricity-cop",
+  "kind": "formula",
+  "title": "Electricity for cooling",
+  "tex": "E=\\dfrac{Q}{\\text{COP}}",
+  "legend": [
+   "Q = heat removed",
+   "E = electricity"
+  ],
+  "back": "Doubling COP halves the electricity.",
+  "stars": 3
+ },
+ {
+  "id": "wet-bulb-limit",
+  "kind": "event",
+  "title": "The humid-heat limit",
+  "back": "Sherwood and Huber, 2010: sustained wet-bulb about 35 °C is unsurvivable; for many people the limit is lower.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"35 °C, wet-bulb limit · 2010\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">35 °C</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">wet-bulb limit · 2010</text></svg>"
+ },
+ {
+  "id": "old-sky-ice-shade",
+  "kind": "mnemonic",
+  "title": "Old sky, old ice, old shade",
+  "tex": "\\begin{gathered}\\text{radiative}=\\text{night sky}\\\\\\text{storage}=\\text{stored ice}\\\\\\text{passive}=\\text{shade}\\end{gathered}",
+  "back": "Many future ideas are Chapter 1 tricks with better materials.",
+  "stars": 2
+ },
+ {
+  "id": "www",
+  "kind": "mnemonic",
+  "title": "WWW: reading a forecast",
+  "tex": "\\text{Who}\\cdot\\text{When}\\cdot\\text{What if}",
+  "back": "Ask who made a prediction, when, and which assumptions it depends on.",
+  "stars": 2
+ }
+]

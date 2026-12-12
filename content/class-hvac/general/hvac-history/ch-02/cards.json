@@ -1,0 +1,92 @@
+[
+ {
+  "id": "cullen-experiment",
+  "kind": "process",
+  "title": "Cullen's vacuum ice, 1755",
+  "svg": "ref: notes#h02-cullen-experiment",
+  "back": "Air pump lowers the pressure; ether boils at room temperature, taking latent heat; water touching it freezes.",
+  "stars": 3,
+  "tags": [
+   "process"
+  ]
+ },
+ {
+  "id": "closed-cycle",
+  "kind": "figure",
+  "title": "Evans's closed cycle, 1805",
+  "svg": "ref: notes#h02-closed-cycle",
+  "back": "Evaporate at low pressure, compress, condense at high pressure, pass back through a valve. Designed, never built.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "franklin-hadley",
+  "kind": "event",
+  "title": "Franklin and Hadley, 1758",
+  "back": "Ether evaporated from a thermometer bulb with bellows: about −14 °C and ice on a warm day.",
+  "stars": 1,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1758, Cambridge · ether on a bulb\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1758</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Cambridge · ether on a bulb</text></svg>"
+ },
+ {
+  "id": "black-latent",
+  "kind": "event",
+  "title": "Black's latent heat",
+  "back": "About 1761, Glasgow: melting ice soaks up heat without warming. The number in every cooling calculation.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"c. 1761, Glasgow · latent heat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">c. 1761</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Glasgow · latent heat</text></svg>"
+ },
+ {
+  "id": "tuscany",
+  "kind": "event",
+  "title": "Ice reaches Calcutta",
+  "back": "Tuscany, 1833: about 180 t of Boston pond ice in sawdust, about 100 t arrived after four months.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1833, Boston → Calcutta\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1833</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Boston → Calcutta</text></svg>"
+ },
+ {
+  "id": "carnot",
+  "kind": "event",
+  "title": "Carnot's limit, 1824",
+  "back": "An engine's efficiency is limited by its two temperatures. Reversed: the best COP of any refrigerator.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1824, Paris · motive power of fire\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1824</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">Paris · motive power of fire</text></svg>"
+ },
+ {
+  "id": "faraday-liquefies",
+  "kind": "event",
+  "title": "Faraday liquefies chlorine",
+  "back": "1823, London: pressure turns a gas to liquid; the liquid turns cold as it boils back. Both halves of the cycle.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 130\" role=\"img\" aria-label=\"1823, London · liquid chlorine\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"100\" rx=\"12\" class=\"u\"/><path d=\"M40,95 H200\" stroke-dasharray=\"3 4\"/><circle cx=\"120\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">1823</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">London · liquid chlorine</text></svg>"
+ },
+ {
+  "id": "f-to-c",
+  "kind": "formula",
+  "title": "Fahrenheit to Celsius",
+  "tex": "T_C=\\dfrac59(T_F-32)",
+  "legend": [
+   "T_F = °F reading",
+   "T_C = °C value"
+  ],
+  "back": "32 °F = 0 °C; 212 °F = 100 °C.",
+  "stars": 1
+ },
+ {
+  "id": "ebcp",
+  "kind": "mnemonic",
+  "title": "Every Boy Can Play",
+  "tex": "\\begin{gathered}\\text{Evaporate}\\\\\\text{Boost}\\\\\\text{Condense}\\\\\\text{Pass back}\\end{gathered}",
+  "back": "The four steps of the closed vapour-compression cycle, in order.",
+  "stars": 3
+ },
+ {
+  "id": "natural-vs-machine",
+  "kind": "compare",
+  "title": "Natural vs machine ice",
+  "svg": "ref: notes#h02-closed-cycle",
+  "back": "Natural: pond ice cut in winter, shipped, melts on the way. Machine: frozen any time, near the customer, from clean water.",
+  "stars": 2
+ }
+]
