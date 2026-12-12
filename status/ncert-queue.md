@@ -18,7 +18,6 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Next lane:** Class 9
 
 ## Claimed
-- Class 9 science ch-03 · 2026-12-12 11:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -40,7 +39,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] science ch-13
 - [x] science ch-01
 - [x] science ch-02
-- [ ] science ch-03
+- [x] science ch-03
 - [ ] science ch-04
 - [ ] science ch-05
 - [ ] science ch-06
@@ -133,3 +132,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-10 20:59 UTC · Class 9 · science ch-13 Earth as a System · new chapter: 16 sections, living sunlight-by-latitude graph, first Class 9 Sheets page (Thar solar estimate), 6 timeline events, 26 questions, 13 cards, 26 new dictionary terms (+1 sense), recipe iesc113 tested with the real reflow() (15/15 sections) · next: Class 9 science ch-01
 - 2026-12-10 23:56 UTC · Class 9 · science ch-01 Exploration (nature of science) · new chapter: 11 sections, reaction-time lab with living ruler-fall graph, Sheets page (heartbeats in a lifetime, rice for a month), 3 timeline events, 3 discovery cards, 26 questions, 12 cards, 21 new dictionary terms (+2 senses), recipe iesc101 tested with the real reflow() (9/10 sections; margin panels merge into the text) · next: Class 9 science ch-02
 - 2026-12-12 09:00 UTC · Class 9 · science ch-02 Cell · new chapter: 17 sections, labelled microscope / plant / animal cell / mitochondrion figures with pins, protein-path living drawing, living graph of mitochondria area (∛n × folds), Sheets page (cells in a body; why a cell can't be a football), 3 discovery cards, 7 timeline events, 26 questions, 13 cards, 24 new dictionary terms, recipe iesc102 tested with the real reflow() (16/16 sections) · the claim of 11 Dec 02:44 UTC had failed with nothing pushed · next: Class 9 science ch-03
+- 2026-12-12 12:02 UTC · Class 9 · science ch-03 Tissues in Action · new chapter: 19 sections, meristem / sunflower-stem / knee / neuron figures with pins, onion-root living graph (cut tips stop growing), Sheets page (biceps pull as a lever; red cells made per second), 3 discovery cards, 4 timeline events, 26 questions, 14 cards, 26 new dictionary terms + a Class 9 sense on neuron, recipe iesc103 tested with the real reflow() (18/18 sections); lessons condensed (run 7) · next: Class 9 science ch-04
