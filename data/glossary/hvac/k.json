@@ -39,6 +39,26 @@
     "montreal-protocol",
     "hydrofluorocarbon"
    ]
+  },
+  {
+   "id": "kw-per-ton",
+   "word": "kW/TR (kilowatts per ton)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KIL-uh-wots per TUN",
+   "short": "electric power drawn per ton of cooling delivered; lower is better",
+   "senses": [
+    {
+     "meaning": "The efficiency measure used in chiller plants: electrical kW divided by refrigeration tons delivered. COP = 3.517 divided by kW/TR.",
+     "example": "A chiller at 0.55 kW/TR has a COP of about 6.4.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "tip": "Ask whether a figure is for the chiller alone or for the whole plant with pumps and towers.",
+   "related": [
+    "coefficient-of-performance",
+    "ton-of-refrigeration"
+   ]
   }
  ]
 }

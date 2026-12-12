@@ -1,0 +1,108 @@
+[
+  {
+    "id": "two-design-days",
+    "kind": "figure",
+    "title": "Hot day or humid day?",
+    "svg": "ref: notes#ch36-two-design-days",
+    "back": "Hot day sizes envelope and air-cooled condensers. Humid day (higher enthalpy on the coast) sizes FAHU coils and condensate drains.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "fahu-load",
+    "kind": "formula",
+    "title": "Fresh-air coil load",
+    "tex": "\\begin{gathered}\\dot Q=\\dot m_a\\,\\Delta h\\\\ \\dot m_a=\\dot V/v\\end{gathered}",
+    "legend": [
+      "v = specific volume, about 0.91 m³/kg",
+      "Δh = outdoor minus coil-leaving enthalpy"
+    ],
+    "back": "1000 L/s on a 105 kJ/kg day to 36.6 kJ/kg: about 75 kW (21 TR).",
+    "stars": 3
+  },
+  {
+    "id": "vrp",
+    "kind": "formula",
+    "title": "Ventilation rate procedure",
+    "tex": "\\begin{gathered}V_{bz}=R_pP_z+R_aA_z\\\\ V_{oz}=V_{bz}/E_z\\end{gathered}",
+    "legend": [
+      "Rp = 2.5 L/s per person (office)",
+      "Ra = 0.3 L/s per m² (office)",
+      "Ez = 1.0 for cool ceiling supply"
+    ],
+    "back": "People and floor area both pollute, so outdoor air has a part for each.",
+    "stars": 3
+  },
+  {
+    "id": "kwtr-cop",
+    "kind": "formula",
+    "title": "kW/TR and COP",
+    "tex": "\\text{COP}=\\dfrac{3.517}{\\text{kW/TR}}",
+    "legend": [
+      "kW/TR = power per ton, lower is better"
+    ],
+    "back": "0.60 kW/TR is COP 5.9. Never compare a chiller's kW/TR with a whole plant's.",
+    "stars": 2
+  },
+  {
+    "id": "pressure-zones",
+    "kind": "figure",
+    "title": "Pressure zones in a tall tower",
+    "svg": "ref: notes#ch36-pressure-zones",
+    "back": "Plate heat exchangers at three heights in Burj Khalifa: each loop carries only its own column of water (about 10 bar per 100 m).",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "rule-layers",
+    "kind": "mnemonic",
+    "title": "Five layers of Gulf rules",
+    "back": "Standards · city codes · federal product rules · utility and district cooling · fire and life safety.",
+    "stars": 2,
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Five stacked layers of rules\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"30\" y=\"10\" width=\"180\" height=\"20\" rx=\"3\" class=\"u\"/><text x=\"40\" y=\"25\" fill=\"currentColor\" stroke=\"none\">Standards: ASHRAE, AHRI</text><rect x=\"30\" y=\"35\" width=\"180\" height=\"20\" rx=\"3\"/><text x=\"40\" y=\"50\" fill=\"currentColor\" stroke=\"none\">City: Al Sa'fat, Estidama</text><rect x=\"30\" y=\"60\" width=\"180\" height=\"20\" rx=\"3\"/><text x=\"40\" y=\"75\" fill=\"currentColor\" stroke=\"none\">Federal: UAE.S 5010</text><rect x=\"30\" y=\"85\" width=\"180\" height=\"20\" rx=\"3\"/><text x=\"40\" y=\"100\" fill=\"currentColor\" stroke=\"none\">Utility: DEWA, RSB</text><rect x=\"30\" y=\"110\" width=\"180\" height=\"20\" rx=\"3\"/><text x=\"40\" y=\"125\" fill=\"currentColor\" stroke=\"none\">Fire: civil defence</text></svg>"
+  },
+  {
+    "id": "safat-estidama",
+    "kind": "compare",
+    "title": "Al Sa'fat vs Estidama",
+    "back": "Dubai: Silver Sa'fa mandatory (since 19 Oct 2020). Abu Dhabi: 1 Pearl, 2 for government (since 2010).",
+    "stars": 2,
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Dubai Silver Sa'fa against Abu Dhabi one Pearl\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"15\" y=\"25\" width=\"95\" height=\"90\" rx=\"6\"/><rect x=\"130\" y=\"25\" width=\"95\" height=\"90\" rx=\"6\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"35\" y=\"55\">Dubai</text><text x=\"30\" y=\"85\">Silver</text><text x=\"150\" y=\"55\">Abu Dhabi</text><text x=\"150\" y=\"85\">1 Pearl</text></g></svg>"
+  },
+  {
+    "id": "burj-khalifa",
+    "kind": "event",
+    "title": "Burj Khalifa's cooling",
+    "back": "42 000 TR plant, 20 centrifugal chillers, ice storage, heat exchangers at three heights.",
+    "stars": 2,
+    "svg": "ref: notes#ch36-pressure-zones"
+  },
+  {
+    "id": "district-scale",
+    "kind": "event",
+    "title": "District cooling at Gulf scale",
+    "back": "End of 2025: Empower about 1.7 million RT; Tabreed 1.57 million RT in 99 plants. Expo 2020: a 60 000 TR plant in two phases.",
+    "stars": 2,
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Bars comparing Empower about 1.7 million RT and Tabreed 1.57 million RT\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"40\" y=\"30\" width=\"60\" height=\"90\" class=\"u\"/><rect x=\"140\" y=\"38\" width=\"60\" height=\"82\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"38\" y=\"22\">1.7 M RT</text><text x=\"136\" y=\"30\">1.57 M RT</text><text x=\"36\" y=\"136\">Empower</text><text x=\"142\" y=\"136\">Tabreed</text></g></svg>"
+  },
+  {
+    "id": "qatar-stadiums",
+    "kind": "event",
+    "title": "Qatar's cooled stadiums",
+    "back": "Grilles in the stands, pitch-side nozzles, recirculation: a cool bubble at 18–24 °C. Cool people, not the bowl.",
+    "stars": 2,
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Stadium bowl with cool air nozzles aimed at the stands and pitch\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M20,40 Q120,140 220,40\" stroke-width=\"2\"/><path d=\"M70,95 l15,-10 M170,95 l-15,-10 M110,108 h20\" class=\"u\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"80\" y=\"30\">cool bubble</text><text x=\"88\" y=\"130\">18–24 °C</text></g></svg>"
+  },
+  {
+    "id": "project-chain",
+    "kind": "process",
+    "title": "From specification to handover",
+    "back": "Design basis → submittal → approval → factory test → installation → commissioning and TAB → handover.",
+    "stars": 2,
+    "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Seven linked steps from design basis to handover\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M20,70 H220\"/><circle cx=\"20\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"53\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"86\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"119\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"152\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"185\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><circle cx=\"218\" cy=\"70\" r=\"7\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"8\" y=\"50\">Design</text><text x=\"180\" y=\"50\">Handover</text></g></svg>"
+  }
+]
