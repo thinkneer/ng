@@ -2,6 +2,9 @@
 
 _A class after Class 12 (admin decision, 7 Dec 2026): one combined book for mastery in HVAC, for engineering students, fresh graduates and working engineers. Not CBSE: no board paper. Self-test paper 80 marks, 3 hours (`data/patterns/class-hvac/hvac-mastery.json`). Class id `hvac`, stream `general` (no streams), route `#/hvac/hvac-mastery`._
 
+
+> **Depth first (admin decision, 12 Dec 2026; CLAUDE.md §1e).** This book is not an exam book: no Formula sheet, Exam eve, Exam mode or marks on its pages. It opens with its **Roadmap** (`roadmap.json`: 7 stages, each with the first principles it builds, the problems you can then solve and a checkpoint on paper), chapters have a **Problems** tab (Check the idea · Reason it out · Deep problems), and every question and answer serves deep understanding. New questions: about 24 a chapter as a ladder with at least 8 deep problems; worked solutions with **Approach / Check / A complete answer shows / Where people slip / Going further**, never minutes or marks. Where the lines below still say "exam", "self-test" or "answer-script", §1e wins.
+
 ## Source books — priority (admin decision, 7 Dec 2026: Sapali and ASHRAE Fundamentals are top priority)
 1. **S.N. Sapali, *Refrigeration and Air Conditioning*, 2nd ed. (PHI, 2014) — the spine.** Every chapter of our book maps to Sapali sections (table below), and every Sapali section must be covered somewhere, at least at Sapali's depth, with numericals of the same kind and level. Full chapter PDFs (with an OCR text layer) are in the admin's Drive: HVAC → *Sapali chapters (for ng)* (ids in the table at the end of this file).
 2. **ASHRAE Handbook—Fundamentals 2021, SI — the practice checklist.** Each chapter adds the practice topics ASHRAE Fundamentals covers for it (column "ASHRAE checklist" below: our own short topic notes from its chapter and section headings). **Nothing from the Handbook's text, tables, figures or examples goes into notes**, and the Handbook is not copied to Drive for the scheduled runs (ASHRAE's policy forbids putting its content into AI tools). Use standard engineering knowledge for the methods it names.
@@ -92,7 +95,7 @@ Left out on purpose: `subject.json → not_in_syllabus` (compressible flow, comb
 - ch-34: sound power vs pressure, dB addition, NC/RC ratings, paths and control, vibration isolation.
 
 ## How each chapter is written
-- Same three layers as every ng subject (CLAUDE.md §4): Read (`notes.md`), Must know, Practice (~25 questions, warm-up → exam level → harder), formulas sheet, 8–15 cards, and the §4d checklist.
+- Same three layers as every ng subject (CLAUDE.md §4): Read (`notes.md`), Must know, Problems (~24, a ladder: checks → reason it out → at least 8 deep first-principles problems; §1e), formulas sheet, 8–15 cards, and the §4d checklist.
 - *Numerical subject*: every formula gets an `ng-numerical` with fresh numbers; every cycle a p–h sketch to draw (`ng-draw`); every process an `ng-steps`.
 - Field focus: each chapter adds one **"On site"** tip (how the idea shows up in selection sheets, submittals, commissioning or a fault) and practical units (TR, BTU/h, cfm, in wg next to SI).
 - Question ids `hv-<chapter number>-qNN`; block ids `ch<NN>-<name>`; labels: no PYQ tags (no board), stars = how often the idea matters in practice and exams (estimate).
@@ -107,7 +110,7 @@ About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters
 | 20–23 | D Psychrometrics | Plot any process on a blank chart by hand |
 | 24–28 | E Loads | Full cooling load of one room by hand |
 | 29–34 | F Air side | Coil + fan + duct design of one zone |
-| 35–40 | G Controls & applications | One 3-hour self-test paper written on paper |
+| 35–40 | G Controls & applications | One whole-building problem solved end to end on paper, no clock |
 
 ## Done
 - **Sources (7 Dec 2026, later):** admin made Sapali and ASHRAE Fundamentals top priority. Sapali split into 18 chapter PDFs with an OCR text layer in Drive (HVAC → Sapali chapters (for ng)); scheduled runs read the mapped chapter in full. ASHRAE checklist per chapter added above. ch-01 checked against Sapali ch 1 sections 1.1–1.11 (1.12–1.14 go to ch-02 and ch-03).
@@ -135,3 +138,5 @@ About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters
 1. **ch-07 Air refrigeration and aircraft cooling** (Sapali S3 in full, including S3.6.3 modified reversed Carnot with air; Arora 11): Bell–Coleman (reversed Brayton) cycle on p–v and T–s, COP in terms of pressure ratio, effect of compressor and expander efficiencies, open vs closed (dense-air) systems, aircraft cooling systems (simple, bootstrap, regenerative, reduced ambient), ram air and DART. Needs: Bell–Coleman p–v and T–s figure (`ng-figure` + `ng-draw`), simple and bootstrap aircraft-system schematics, `ng-steps` for the bootstrap system, `ng-graph` COP vs pressure ratio, `ng-derive` for Bell–Coleman COP, `ng-numerical` for cycle COP and air mass flow per TR.
 2. Then Unit B onward in roadmap order, one chapter per scheduled run. ch-07 teaches Sapali S3.6.3 in full; ch-08 reuses `ch02-ph-chart` and builds on `ch03-carnot-to-vcr`; ch-14/15 reuse `ch04-hx-profiles`, `ch04-tube-heat-path` and `ch04-fin-coil`; ch-28/29 reuse `ch05-pitot`, `ch05-pressure-line` and the `ch05-system-curve` idea with `svg: ref`.
 - Bank target for numbered papers: 16 MCQ + 4 A–R + 5 × 2 + 6 × 3 + 4 × 5 + 3 case per paper.
+
+- **Depth first (12 Dec 2026, admin decision):** the app no longer shows Formula sheet, Exam eve, Exam mode or marks for this book (CLAUDE.md §1e). `roadmap.json` added (7 stages from energy balances to a whole zone designed end to end, each with a checkpoint problem). Every existing written answer reframed: "How much to write · N minutes" removed, "Your answer must contain" → "A complete answer shows", "Marks are lost for" → "Where people slip". One deep first-principles problem added at the end of each chapter (hv-1-q29 … hv-6-q29: coil load and chilled-water flow; refrigerating effect and compressor volume; second-law split of an AC's lost work; insulation against sweating; duct pressure and fan power; the wet-bulb limit of a desert cooler), every number checked in Python. **Next:** bring each chapter's ladder to at least 8 deep problems (rework la5/case, add new ones at the end).

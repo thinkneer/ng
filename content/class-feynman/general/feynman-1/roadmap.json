@@ -1,0 +1,123 @@
+{
+  "title": "Feynman Lectures, Volume I: the road to understanding",
+  "intro": "Feynman taught to make ideas click, not to prepare anyone for a test. Work through the lectures the same way: slowly, with paper, asking why at every step. Each stage ends with something you can now reason about from scratch, and one problem to prove it.",
+  "how": [
+    "Read the lecture on the Caltech site once, straight through, without stopping.",
+    "Read our notes with pen and paper; redo every estimate and derivation yourself.",
+    "Work the problems in order: quick checks, then reason-it-out, then the deep problems. No clock.",
+    "Close the book and explain the lecture's big idea to a friend in your own words. Where you stumble is what to reread.",
+    "Before each deep problem, guess the answer to within a factor of ten. Afterwards, ask why your guess was off."
+  ],
+  "stages": [
+    {
+      "id": "atoms-and-the-world",
+      "title": "Atoms, the basic laws and what they explain",
+      "goal": "You can explain heat, pressure, evaporation, energy and measurement in terms of atoms and conservation laws, and estimate sizes and numbers of things.",
+      "chapters": ["ch-01", "ch-02", "ch-03", "ch-04", "ch-05", "ch-06"],
+      "learn": [
+        "The atomic hypothesis as the most useful single sentence in science",
+        "Conservation of energy as a bookkeeping rule that never fails",
+        "How to estimate any quantity to the nearest power of ten",
+        "Probability and the limits of prediction"
+      ],
+      "solve": [
+        "Why a wet cloth cools, and roughly how fast, from molecules leaving the surface",
+        "The size of an atom from the uncertainty principle",
+        "How long the Sun can shine on fusion, to the nearest power of ten"
+      ],
+      "checkpoint": "Estimate, with every assumption written down, how many molecules of air you breathe in during one day, and how many of them were once breathed by someone who lived a thousand years ago."
+    },
+    {
+      "id": "mechanics",
+      "title": "Motion, forces and the conservation laws",
+      "goal": "You can predict motion from forces and from conservation of momentum and energy, and know when each approach is the easier one.",
+      "chapters": ["ch-07", "ch-08", "ch-09", "ch-10", "ch-11", "ch-12", "ch-13", "ch-14"],
+      "solve": [
+        "Orbits and tides from the law of gravitation",
+        "Collisions from momentum alone, without knowing the forces",
+        "Motion in a potential from energy alone"
+      ],
+      "checkpoint": "Find the speed needed to leave the Earth for good, first from forces and then from energy, and explain why the energy way is so much shorter."
+    },
+    {
+      "id": "relativity",
+      "title": "Relativity",
+      "goal": "You can work out what moving observers measure, and why mass and energy are one thing.",
+      "chapters": ["ch-15", "ch-16", "ch-17"],
+      "solve": [
+        "Time dilation for a fast particle and why it reaches the ground",
+        "The energy released when a small mass disappears"
+      ],
+      "checkpoint": "Starting only from the constancy of the speed of light, derive the time-dilation factor with a light clock, then use it to explain why cosmic-ray muons reach sea level."
+    },
+    {
+      "id": "rotation",
+      "title": "Rotation",
+      "goal": "You can treat spinning bodies with torque, angular momentum and moment of inertia, and explain the surprising behaviour of tops and gyroscopes.",
+      "chapters": ["ch-18", "ch-19", "ch-20"],
+      "solve": [
+        "Which shape rolls down a slope first, and why",
+        "Why a spinning top does not fall over"
+      ],
+      "checkpoint": "Race a ring, a disc and a solid ball down the same slope on paper: predict the order and the speeds at the bottom from energy, then check your reasoning by rolling real objects."
+    },
+    {
+      "id": "oscillations",
+      "title": "Oscillators and linear systems",
+      "goal": "You can see the harmonic oscillator inside springs, circuits, atoms and bridges, and predict resonance and decay.",
+      "chapters": ["ch-21", "ch-22", "ch-23", "ch-24", "ch-25"],
+      "solve": [
+        "The response of a driven, damped oscillator near resonance",
+        "How quickly a disturbed system settles"
+      ],
+      "checkpoint": "Show that a mass on a spring and an LC circuit obey the same equation, match each term, and predict the circuit's resonant frequency from the spring analogy."
+    },
+    {
+      "id": "light",
+      "title": "Light and radiation",
+      "goal": "You can explain reflection, refraction, interference, diffraction, scattering and colour from waves and from the principle of least time.",
+      "chapters": ["ch-26", "ch-27", "ch-28", "ch-29", "ch-30", "ch-31", "ch-32", "ch-33", "ch-34", "ch-35", "ch-36"],
+      "solve": [
+        "Snell's law from least time",
+        "Why the sky is blue and sunsets are red",
+        "The resolving limit of an eye or a telescope"
+      ],
+      "checkpoint": "Derive the law of refraction from the principle of least time, then use it to explain why a straw looks bent in water and how deep a pool looks from above."
+    },
+    {
+      "id": "quantum",
+      "title": "Quantum behaviour",
+      "goal": "You can describe the two-slit experiment honestly and say what probability amplitudes are for.",
+      "chapters": ["ch-37", "ch-38"],
+      "solve": [
+        "The interference pattern of electrons through two slits",
+        "Why watching which slit destroys the pattern"
+      ],
+      "checkpoint": "Explain the two-slit experiment with bullets, water waves and electrons to a friend on one page, and say exactly where electrons behave like each of the other two."
+    },
+    {
+      "id": "heat-and-statistics",
+      "title": "Heat and statistical mechanics",
+      "goal": "You can derive gas laws from molecules, explain diffusion and Brownian motion, and see the second law as a statement about probability.",
+      "chapters": ["ch-39", "ch-40", "ch-41", "ch-42", "ch-43", "ch-44", "ch-45", "ch-46"],
+      "solve": [
+        "Pressure of a gas from molecular collisions",
+        "How far a molecule wanders by diffusion in a given time",
+        "Why the ratchet and pawl cannot make work from one temperature"
+      ],
+      "checkpoint": "Derive pV = NkT from molecules hitting a wall, then use it to estimate the average speed of air molecules in the room you are sitting in."
+    },
+    {
+      "id": "waves-and-symmetry",
+      "title": "Waves, sound and symmetry",
+      "goal": "You can treat sound as a wave, explain beats, modes and harmonics, and see how symmetries give conservation laws.",
+      "chapters": ["ch-47", "ch-48", "ch-49", "ch-50", "ch-51", "ch-52"],
+      "solve": [
+        "The notes a string or a pipe can play",
+        "The speed of sound from the properties of air"
+      ],
+      "checkpoint": "Find the first three notes of a guitar string from its length, tension and mass per length, and explain why a flute and a clarinet of the same length sound different."
+    }
+  ],
+  "paper": "Keep a Feynman notebook: for each lecture, one page with the big idea in three lines, one estimate, and one thing you still do not understand. Come back to that last line a month later."
+}

@@ -1,0 +1,75 @@
+{
+  "title": "The IIT Kharagpur course: how to work through it",
+  "intro": "This is the full NPTEL course, lesson by lesson, as its authors wrote it. Read it as a second voice beside HVAC Mastery: the same ideas from a different angle, with the course's own questions at the end of each lesson. Go slowly and work every question on paper.",
+  "how": [
+    "Read a lesson straight through once, then again with pen and paper, redoing every derivation and worked example.",
+    "Answer the lesson's own questions on paper before you look at the given answers.",
+    "Open the matching HVAC Mastery chapter (linked under each stage) for our explanations, figures and deep problems.",
+    "A stage is done when you can explain its central idea to a friend and solve its checkpoint from a blank page."
+  ],
+  "stages": [
+    {
+      "id": "why-and-where",
+      "title": "Why refrigeration matters and where it is used",
+      "goal": "You know how refrigeration grew, which refrigerants and machines came and went and why, and where cooling is used today.",
+      "chapters": ["ch-01", "ch-02", "ch-03"],
+      "solve": [
+        "Explain why each generation of refrigerants was replaced, from safety to ozone to climate",
+        "Name the right kind of system for a given application and say why"
+      ],
+      "checkpoint": "On one page, draw a timeline of refrigerants from the first machines to today, with one line each on why it was adopted and why it was dropped.",
+      "also": [{ "label": "HVAC History: Milestones and Inventions", "url": "#/hvac/hvac-history" }]
+    },
+    {
+      "id": "fundamentals",
+      "title": "The fundamentals, reviewed",
+      "goal": "Thermodynamics, fluid flow and heat and mass transfer are ready to use on any refrigeration problem.",
+      "chapters": ["ch-04", "ch-05", "ch-06", "ch-07"],
+      "solve": [
+        "Energy and entropy balances on compressors, valves and heat exchangers",
+        "Pressure drop in a pipe or duct, and heat transfer through a wall or a coil"
+      ],
+      "checkpoint": "Write the steady-flow energy and entropy balances for a throttling valve and prove from them that throttling keeps enthalpy constant and always generates entropy.",
+      "also": [
+        { "label": "HVAC Mastery · Unit A Foundations", "url": "#/hvac/hvac-mastery/ch-01" },
+        { "label": "HVAC Mastery · Heat transfer", "url": "#/hvac/hvac-mastery/ch-04" }
+      ]
+    },
+    {
+      "id": "cycles",
+      "title": "Cycles: air, vapour compression, multistage and cascade",
+      "goal": "You can solve any compression cycle state by state and judge its modifications.",
+      "chapters": ["ch-08", "ch-09", "ch-10", "ch-11", "ch-12", "ch-13"],
+      "solve": [
+        "COP, mass flow and power of a real vapour-compression system",
+        "When intercooling, flash gas removal or a cascade pays off"
+      ],
+      "checkpoint": "Solve one single-stage and one two-stage cycle for the same duty and temperatures on paper, and explain the difference in power from the cycle diagram.",
+      "also": [{ "label": "HVAC Mastery · Refrigeration cycles", "url": "#/hvac/hvac-mastery/ch-06" }]
+    },
+    {
+      "id": "absorption",
+      "title": "Absorption systems",
+      "goal": "You understand how heat instead of work can drive refrigeration, with water–lithium bromide and ammonia–water.",
+      "chapters": ["ch-14", "ch-15", "ch-16", "ch-17"],
+      "solve": [
+        "The ideal COP of a heat-driven refrigerator from three temperatures",
+        "Mass and energy balances on an absorber and a generator"
+      ],
+      "checkpoint": "Derive the COP of an ideal absorption system from the first and second laws, then put in the numbers for a 90 °C heat source, 35 °C surroundings and 5 °C cooling."
+    },
+    {
+      "id": "compressors",
+      "title": "Compressors",
+      "goal": "You can explain how each type of compressor works and predict how its capacity and power change with operating conditions.",
+      "chapters": ["ch-18", "ch-19", "ch-20"],
+      "solve": [
+        "Volumetric efficiency and capacity of a reciprocating compressor at a new suction pressure",
+        "Which compressor type suits a given duty, and why"
+      ],
+      "checkpoint": "For a reciprocating compressor with 4 % clearance, find how its volumetric efficiency and refrigerating capacity change when the evaporator falls from 0 °C to −15 °C, and explain the physics of the drop.",
+      "also": [{ "label": "HVAC Mastery · Compressors", "url": "#/hvac/hvac-mastery/ch-13" }]
+    }
+  ],
+  "paper": "For every lesson, write the one idea you would teach a friend in three lines at the top of a fresh page, then the lesson's questions solved underneath."
+}

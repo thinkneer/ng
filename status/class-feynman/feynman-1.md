@@ -2,6 +2,9 @@
 
 _A class after Class 12 (admin decision, 8 Dec 2026): study notes on **The Feynman Lectures on Physics** by Richard P. Feynman, Robert B. Leighton and Matthew Sands, one chapter per lecture. Vol I first, then Vol II and Vol III. Class id `feynman`, stream `general` (no streams), routes `#/feynman/feynman-1`, `#/feynman/feynman-2`, `#/feynman/feynman-3`. Not CBSE: no board paper. Self-test paper 80 marks, 3 hours (`data/patterns/class-feynman/feynman-1.json`). This file holds the roadmap for all three volumes._
 
+
+> **Depth first (admin decision, 12 Dec 2026; CLAUDE.md §1e).** This book is not an exam book: no Formula sheet, Exam eve, Exam mode or marks on its pages. It opens with its **Roadmap** (`roadmap.json`: 9 stages following the units), chapters have a **Problems** tab (Check the idea · Reason it out · Deep problems), and every question and answer serves deep understanding. New questions: about 24 a chapter as a ladder with at least 8 deep problems; worked solutions with **Approach / Check / A complete answer shows / Where people slip / Going further**, never minutes or marks. Where the lines below still say "exam", "self-test" or "answer-script", §1e wins.
+
 ## Who it is for
 Students who finished Class 12 (or strong Class 11–12 students) and anyone who wants physics the way Feynman taught it at Caltech: ideas first, then numbers. Notes say what Class 11–12 chapter the idea was first met in, and then go further.
 
@@ -16,7 +19,7 @@ Students who finished Class 12 (or strong Class 11–12 students) and anyone who
 - `notes.md` (Read): one `##` per section of the lecture (e.g. 1-1, 1-2 …) in the lecture's order, explained like a friend, "why" before "what"; `:::tip You need from earlier` with the Class 11–12 chapters it builds on; our own SVG figures (`ng-figure` with parts, `ng-draw` for what learners should draw); every formula boxed and used in an `ng-numerical` or `ng-graph`; processes as `ng-steps`; at least two `ng-mnemonic`; a quick check per section; **In one breath** at the end of every section. Close with an `ng-explain` **Explain it to a friend** (the Feynman technique). 1 500–3 000 prose words.
 - Feynman-style extras, where they fit: an **order-of-magnitude estimate** worked on paper (`:::skeleton Estimate: …`), and a `:::tip Where Feynman goes next` line naming the later lecture that picks the idea up.
 - `mustknow.md`: the exact six headings; the first heading's stars estimate how often the idea matters in university physics exams (no board).
-- `questions.json`: about 28 (10 MCQ, 4 A–R, 4 × 2, 4 × 3, 3 × 5, 3 case), warm-up → exam → harder; labels `Lecture-style` (from the lecture's ideas) or `Estimate-style` (order-of-magnitude); ids `fy1-<lecture>-qNN` (Vol II `fy2-…`, Vol III `fy3-…`); every number checked by computation; model answers in answer-script style (§5).
+- `questions.json`: about 24 as a ladder (about 6 checks → 8 reason-it-out → at least 8 deep problems: derive, estimate, follow an idea to its consequence; CLAUDE.md §1e). Older chapters have 28 (10 MCQ, 4 A–R, 4 × 2, 4 × 3, 3 × 5, 3 case); labels `Lecture-style` (from the lecture's ideas) or `Estimate-style` (order-of-magnitude); ids `fy1-<lecture>-qNN` (Vol II `fy2-…`, Vol III `fy3-…`); every number checked by computation; model answers in answer-script style (§5).
 - `cards.json` 10–14 cards; `formulas.md`; Dictionary terms with `subject: "feynman-1"` and `classes: ["feynman"]` (add a sense to an existing entry rather than a new entry).
 - Block ids `l<NN>-<name>` (e.g. `l01-water-drop`), never renamed.
 
@@ -63,3 +66,5 @@ One lecture every 3–4 days: day 1 read the original lecture once straight thro
 
 ## What's next
 Lectures 6–7 (Probability; The Theory of Gravitation), then 8–9, 10–11, … two per scheduled run (weekly, Fridays), in order.
+
+- **Depth first (12 Dec 2026, admin decision):** no Formula sheet, Exam eve, Exam mode or marks on this book's pages (CLAUDE.md §1e); `roadmap.json` added (9 stages, each with what you can then reason about and a checkpoint problem). All existing answers reframed (no minutes, "A complete answer shows", "Where people slip"). One deep problem added to each of lectures 1–5 (fy1-1-q29 … fy1-5-q29: tea cooled by evaporation; eV vs MeV and why nuclear fuel wins by millions; the Boltzmann factor and the fridge; a chocolate bar in storeys climbed; lunar laser ranging and the Moon's drift), every number checked in Python. The weekly task was replaced by "Feynman Lectures: 2 lectures a week (depth first)". **Next:** bring lectures 1–5 to at least 8 deep problems each.

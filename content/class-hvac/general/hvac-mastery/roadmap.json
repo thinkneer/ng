@@ -1,0 +1,136 @@
+{
+  "title": "HVAC Mastery: the road to solving any air-conditioning problem",
+  "intro": "This book is not about racing through questions against a clock. It is about being able to sit with any real refrigeration or air-conditioning problem, a room that will not cool, a chiller to size, a duct that whistles, and solve it from first principles. Seven stages, each building the tools the next one needs.",
+  "how": [
+    "Read the chapter once for the story, then again with pen and paper, re-deriving every boxed equation yourself.",
+    "Work the problems in order: quick checks, then reason-it-out, then the deep problems. Take as long as a problem needs.",
+    "Before you open a worked solution, write your approach in one line: which law, which control volume, which assumptions.",
+    "After each solution, change one number or one assumption and predict the new answer before you compute it.",
+    "A stage is done when you can solve its checkpoint on a blank page and explain every step to a friend."
+  ],
+  "stages": [
+    {
+      "id": "energy-and-properties",
+      "title": "Energy, properties and the two laws",
+      "goal": "You can draw a boundary around any HVAC device, write its energy balance, and say what the second law allows and forbids.",
+      "chapters": ["ch-01", "ch-02", "ch-03"],
+      "learn": [
+        "Conservation of energy for closed systems and for steady-flow devices (the SFEE)",
+        "Reading property tables and the p–h chart: saturation, quality, superheat, subcooling",
+        "The second law as a limit: Carnot COP, entropy generation and lost work"
+      ],
+      "solve": [
+        "The heat a room AC must reject outdoors, from its cooling output and power input",
+        "The state of refrigerant at any point in a circuit from two measured properties",
+        "Whether a manufacturer's claimed COP is possible at given indoor and outdoor temperatures"
+      ],
+      "checkpoint": "A split AC removes 3.5 kW from a room at 24 °C while it is 40 °C outside and draws 1.1 kW. Find the heat rejected outdoors, the actual COP, the Carnot COP between those temperatures, and the entropy generated per second. Then explain in three lines where the lost work goes."
+    },
+    {
+      "id": "heat-and-flow",
+      "title": "How heat and air move",
+      "goal": "You can turn any wall, pipe, coil or duct into a resistance and predict heat flow and pressure drop from physics, not from tables alone.",
+      "chapters": ["ch-04", "ch-05"],
+      "learn": [
+        "Conduction, convection and radiation as thermal resistances in series and parallel",
+        "LMTD and effectiveness–NTU for heat exchangers; fins and fouling",
+        "Bernoulli, the energy equation, friction factor and fitting losses"
+      ],
+      "solve": [
+        "Heat gain through a composite wall and the insulation thickness that stops a cold pipe sweating",
+        "The outlet temperatures of a coil or condenser from its UA and flow rates",
+        "The pressure a fan must make to push air through a duct run with bends"
+      ],
+      "checkpoint": "A chilled-water pipe at 7 °C runs through a plant room at 35 °C and 60 % RH. From first principles, find the insulation thickness that keeps its outer surface above the dew point, and the heat gain per metre with that insulation."
+    },
+    {
+      "id": "refrigeration-cycles",
+      "title": "Making cold: the refrigeration cycles",
+      "goal": "You can draw any vapour-compression, air or absorption cycle on its chart, solve it state by state, and say what each change to the cycle does to capacity and COP.",
+      "chapters": ["ch-06", "ch-07", "ch-08", "ch-09", "ch-10", "ch-11", "ch-12"],
+      "learn": [
+        "The simple and the real vapour-compression cycle on the p–h chart",
+        "Superheat, subcooling, pressure drops and compressor efficiency as departures from the ideal",
+        "Choosing a refrigerant: pressures, glide, safety and environmental limits",
+        "Multipressure, cascade, air-cycle and absorption systems as answers to particular problems"
+      ],
+      "solve": [
+        "Mass flow, compressor power and COP of a real system from its operating pressures and temperatures",
+        "Why a system loses capacity on a hot day, worked out from the cycle, not guessed",
+        "Whether a two-stage or cascade system is worth it for a given low temperature"
+      ],
+      "checkpoint": "A cold room needs 20 kW at −25 °C evaporating, with 45 °C condensing. Solve a single-stage R-404A-like cycle and a two-stage cycle with flash intercooling on paper, compare power and discharge temperature, and argue which you would build."
+    },
+    {
+      "id": "components",
+      "title": "The machines: compressor, condenser, evaporator, valve",
+      "goal": "You can size each component from the load and the cycle, and predict where a system will balance when the components are put together.",
+      "chapters": ["ch-13", "ch-14", "ch-15", "ch-16", "ch-17"],
+      "learn": [
+        "Volumetric efficiency, swept volume and compressor maps",
+        "Condenser and evaporator heat transfer with phase change",
+        "Expansion devices and how superheat control works",
+        "Balance points: where compressor and heat-exchanger curves cross"
+      ],
+      "solve": [
+        "The compressor displacement a given duty needs, and how capacity falls with suction pressure",
+        "The condenser area for an air-cooled unit at a given ambient",
+        "Why a system with a fouled condenser trips on high pressure, traced through the balance"
+      ],
+      "checkpoint": "For a 10 TR air-cooled system, size the compressor displacement, estimate the condenser face area and fan airflow, and find the new balance point when the outdoor air rises by 8 K."
+    },
+    {
+      "id": "moist-air",
+      "title": "Moist air and comfort",
+      "goal": "You can place any air state on the psychrometric chart by hand and follow it through cooling, dehumidifying, mixing, heating and humidifying.",
+      "chapters": ["ch-18", "ch-19", "ch-20", "ch-21"],
+      "learn": [
+        "Moist air as a mixture: humidity ratio, relative humidity, dew point, wet bulb, enthalpy",
+        "Each air-conditioning process as a straight line and a mass and energy balance",
+        "What comfort means for the body, and how much outdoor air a space needs"
+      ],
+      "solve": [
+        "The cooling and the water removed when outdoor air is cooled to a supply state",
+        "The state after mixing return and fresh air, and the coil load it creates",
+        "Why a room feels clammy at 24 °C and what to change to fix it"
+      ],
+      "checkpoint": "Plot, on a blank chart you draw yourself, the path of 1 kg/s of outdoor air at 38 °C and 50 % RH cooled to 13 °C saturated and reheated to 17 °C. Find the coil load, the water condensed and the reheat, and explain why the reheat is wasteful and how to avoid it."
+    },
+    {
+      "id": "loads",
+      "title": "Loads: how much cooling a building really needs",
+      "goal": "You can build up the cooling and heating load of a room from sun, walls, glass, people, lights and fresh air, and turn it into a supply airflow and coil selection.",
+      "chapters": ["ch-22", "ch-23", "ch-24", "ch-25"],
+      "learn": [
+        "Solar geometry and heat gain through glass",
+        "Heat flow through walls and roofs with thermal storage",
+        "Sensible and latent loads, sensible heat factor and bypass factor"
+      ],
+      "solve": [
+        "The full cooling load of an office room, line by line, with every assumption stated",
+        "The supply airflow and supply temperature that meet both the sensible and the latent load",
+        "Which change cuts the load most: shading, insulation or less fresh air"
+      ],
+      "checkpoint": "Take a real room you know. Measure it, list its windows, people and equipment, and work out its peak cooling load, sensible heat factor and supply airflow by hand. Then compare with the tonnage of the AC actually installed and explain the difference."
+    },
+    {
+      "id": "air-side-and-beyond",
+      "title": "Air side, water side, controls and energy",
+      "goal": "You can design one zone end to end: coil, fan, duct, diffusers, piping, controls, and say what it will cost to run and how loud it will be.",
+      "chapters": ["ch-26", "ch-27", "ch-28", "ch-29", "ch-30", "ch-31", "ch-32", "ch-33", "ch-34", "ch-35"],
+      "learn": [
+        "System types and when each fits",
+        "Coils, cooling towers, fans and fan laws",
+        "Duct and pipe design, room air distribution",
+        "Control loops, energy estimating, sound and vibration, cold storage"
+      ],
+      "solve": [
+        "A duct layout sized by equal friction, with the fan selected at its operating point",
+        "The energy saved by a variable-speed fan, from the fan laws",
+        "Why one room in a building is always too cold, traced to air distribution or control"
+      ],
+      "checkpoint": "Design the air side for the room in the previous checkpoint: coil, fan, main duct and two branches, diffuser throw. Then estimate annual energy use and name the one change you would make first to cut it."
+    }
+  ],
+  "paper": "Keep one notebook for this book only. Every deep problem you solve goes in it with its one-line approach at the top. Once a month, pick one at random and solve it again from a blank page."
+}

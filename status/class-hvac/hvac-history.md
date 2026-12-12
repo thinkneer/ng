@@ -2,6 +2,9 @@
 
 _A third book in the HVAC class (requested by the admin, 12 Dec 2026): the history of heating, cooling and air conditioning, its milestones, great inventions and inventors, the technology of each era, and where the field may go next. Route `#/hvac/hvac-history`. Self-test paper 40 marks, 60 minutes (`data/patterns/class-hvac/hvac-history.json`)._
 
+
+> **Depth first (admin decision, 12 Dec 2026; CLAUDE.md §1e).** This book is not an exam book: no Formula sheet, Exam eve, Exam mode or marks on its pages. It opens with its **Timeline guide** (`timeline.json`, shown first on the book page), chapters have a **Problems** tab (Check the idea · Reason it out · Deep problems), and every question and answer serves deep understanding. New questions: about 24 a chapter as a ladder with at least 8 deep problems; worked solutions with **Approach / Check / A complete answer shows / Where people slip / Going further**, never minutes or marks. Where the lines below still say "exam", "self-test" or "answer-script", §1e wins.
+
 ## Look and rules (admin decisions)
 - **Technical book, clean look** (decision of 10 Dec 2026, CLAUDE.md §4h): no ornate frames, plates or drop caps. The "collector's" feel comes from content: **discovery cards** with public-domain pictures, a **Big ideas timeline** (`timeline.json`, 30 milestones), our own SVG drawings with label-it-yourself pins, and dates on every event card.
 - **Facts vs outlook:** every date and number was checked against a source before writing (list below). Anything about the future is in a `:::tip Outlook, not fact` box or labelled as a projection with its source and year. Chapter 6 teaches students to ask who, when and what if.
@@ -29,3 +32,5 @@ ASHRAE Air-Conditioning and Refrigeration Chronology (dates only) · Wikipedia p
 - Add the Cullen and Perkins portraits when Commons allows the download.
 - Optional `sheets.md` "famous problems" (e.g. how much ice a yakhchal could store; Gorrie's air temperature) on the §4h pattern.
 - Exam bank: 124 questions, 4 fresh self-test papers (bank-check target met).
+
+- **Timeline guide first (12 Dec 2026, admin decision):** the book page now opens with the *Timeline guide* card (the timeline.json page) and drops Formula sheet, Exam eve, Exam mode and marks (CLAUDE.md §1e). Existing answers reframed (no minutes or marks talk). **Next:** make each chapter's questions lean on the timeline (place, compare and explain inventions) rather than recall of dates.
