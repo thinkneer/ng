@@ -40,6 +40,11 @@ _Condensed on 12 Dec 2026 (run 7) from the run notes of Class 12 Physics ch-01 a
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-13 · Class 9 English poem-08 (Believe in Yourself): a 16-line motivational poem clicks as **one picture** (a person at the foot of a staircase) with a label per stanza; one `ng-figure` + `ng-draw` then carries the whole poem, and the stanza mnemonic (Small Climbers Conquer Fear) climbs the same stairs on the card.
+- Short modern poems: teach each book exercise (central idea per stanza, symbols, imagery, antithesis) as our own quick-check fill, and answer the "is it realistic?" question both ways (belief is needed, effort and support too) with the book's own Learning Beyond the Text lives as evidence.
+- The common-error clinic fits literature well: three titled `:::tip Wrong: …` boxes plus a 2-column "wrong → right" fill; the titles become recall cards for free.
+- Dictionary: insert new entries at their sorted place without re-sorting the file (a full sort reorders Hindi and other entries and bloats the diff). The six Latin phrases make good entries with a `tip` (e.g. before examples, etc. after a list).
+- Kaveri poem recipe = one page, `verse`, start after *Reading for Appreciation*, end after the poet's name, one section per stanza; `bookmap.mjs --review` confirms it in seconds. Card text at font 12 must stay under ~30 characters on a 240-wide card.
 - 2026-12-12 · Class 9 Science ch-06 (Forces): a "three laws" chapter clicks when the opening puzzle (the canoe) is answered by all three laws in one paragraph near the end, and when every law gets one object the student can feel: a bus braking (1st), a cart you push (2nd), your own foot on the floor (3rd).
 - The two errors students make most are using the applied force instead of the net force in F = ma, and cancelling a third-law pair; put a trap tip at each and an A–R or compare that tests it.
 - Living graphs with a threshold work well: `max(0, x - f)/m` shows "nothing moves until the push beats friction" without words; a hyperbola (force vs stopping time) shows soft stops at a glance.

@@ -36,6 +36,7 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 9 English · poem-06 A Friend Found in Music | iebe106 | 26 | 2026-12-09 |
 | Class 9 English · prose-06 Twin Melodies (play mode) | iebe106 | 2–13 | 2026-12-09 |
 | Class 9 English · prose-07 Carrier of Words | iebe107 | 2–8 | 2026-12-09 |
+| Class 9 English · poem-08 Believe in Yourself (`verse`; tested with the real `reflow()` via `scripts/bookmap.mjs --review`: 4/4 stanzas; bookmap.json written, page pictures not yet checked by eye) | iebe108 | 16 | 2026-12-12 |
 | Class 12 Physics · ch-01 Electric Charges and Fields (`maths`) | leph101 | 1–37 | 2026-12-10 |
 | Class 9 Science · ch-10 Sound Waves (`maths`; anchors from the Drive text only, reflow() not yet run: PDF over the 10 MB download limit) | iesc110 | 1–24 (estimate) | 2026-12-10 |
 | Class 9 Science · ch-12 Patterns in Life (`maths`, skip Table 12.3, drop table ticks "X"; tested with the real `reflow()` on the NCERT PDF: all 17 sections matched) | iesc112 | 1–24 (printed pp. 228–251) | 2026-12-10 |

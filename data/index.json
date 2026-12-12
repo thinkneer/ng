@@ -2805,11 +2805,67 @@
                       "number": 2,
                       "title": "Believe in Yourself",
                       "unit": "u8",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (5) · 2–3-mark answers on no crowd, pull or push, the comfort trap, the first step, antithesis and symbols · is self-belief enough? · assembly speech (school papers; estimates)",
+                      "summary": "Robert Langley · four quatrains, abcb · step up alone; hope pulls, fear pushes; comfort and the status quo stop growth; the first step is the hardest · guide's direct address · metaphor, antithesis, symbols · Latin phrases, rhetorical questions · assembly speech",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "case": 3,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "fill": 8,
+                        "explain": 3,
+                        "figure": 1,
+                        "mnemonic": 3,
+                        "draw": 1,
+                        "compare": 1
+                      },
+                      "words": 3540,
+                      "read_minutes": 13,
+                      "book": {
+                        "file": "iebe108",
+                        "pages": [
+                          16,
+                          16
+                        ],
+                        "start_after": "Reading for Appreciation",
+                        "end_after": "Robert Langley",
+                        "verse": true,
+                        "sections": [
+                          {
+                            "at": "Step up to the challenge",
+                            "notes": "Stanza 1: just you and the future"
+                          },
+                          {
+                            "at": "Will it pull you forward",
+                            "notes": "Stanza 2: pulled forward or pushed back"
+                          },
+                          {
+                            "at": "There is such ease in",
+                            "notes": "Stanza 3: the comfort trap"
+                          },
+                          {
+                            "at": "The first step is the",
+                            "notes": "Stanza 4: the first step"
+                          }
+                        ],
+                        "map": true
+                      },
+                      "cards": 9,
+                      "mnemonics": 5
                     }
                   ]
                 }
@@ -2830,10 +2886,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 15,
-                "mustknow": 15,
-                "formulas": 15,
-                "questions": 15,
+                "notes": 16,
+                "mustknow": 16,
+                "formulas": 16,
+                "questions": 16,
                 "chapters": 16
               },
               "exam_mode": null
