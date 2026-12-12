@@ -40,6 +40,12 @@ _Condensed on 12 Dec 2026 (run 7) from the run notes of Class 12 Physics ch-01 a
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-12 · Class 9 Science ch-06 (Forces): a "three laws" chapter clicks when the opening puzzle (the canoe) is answered by all three laws in one paragraph near the end, and when every law gets one object the student can feel: a bus braking (1st), a cart you push (2nd), your own foot on the floor (3rd).
+- The two errors students make most are using the applied force instead of the net force in F = ma, and cancelling a third-law pair; put a trap tip at each and an A–R or compare that tests it.
+- Living graphs with a threshold work well: `max(0, x - f)/m` shows "nothing moves until the push beats friction" without words; a hyperbola (force vs stopping time) shows soft stops at a glance.
+- Body numbers for physics: grip dynamometer, whiplash, bent knees (≈ 100 × vs ≈ 3.5 × body weight), helmet foam, the heart's recoil; one sentence each, at the concept.
+- Recipe: `sections` must be in **book** order (reflow searches forward); the notes may teach in another order. Pins: on a crowded figure, put pins at the far ends of arrows, not where two arrows meet (box and walking figures needed one move each).
+- Timeline file is one event per line: insert lines by year as text; re-dumping the JSON reformats the whole file.
 - 2026-12-12 · Class 9 Science ch-05 (Mixtures): a "list of methods" chapter clicks when one question picks the tool (*how are the parts different?*) and the chapter ends with a table that maps each method to the difference it uses; open with the book's laser-in-three-beakers puzzle and solve it in the Tyndall section.
 - Give chemistry numbers a body or a hospital: saline 0.9 % m/v (4.5 g in a 500 mL bag), 5 % glucose drip, haematocrit from a spun tube, kidneys filtering 180 L a day. Use rounded data-table values (not the book's table) for solubility and say so.
 - A third ng-graph curve can show a *difference* of two curves with `max(0, …)` (crystals formed on cooling to Tc); it makes the "why salt comes from evaporation" point without words.
