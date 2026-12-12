@@ -245,7 +245,7 @@
     "stars": 2,
     "label": "Field-style",
     "stem": "Convert (a) an airflow of 2.5 m³/s into cfm and (b) a fan static pressure of 250 Pa into inches of water gauge.",
-    "model_answer": "*How much to write: two lines · 2 minutes*\n\n**(a)** $2.5 \\times 2119 = $ <mark>$\\approx 5297$ cfm</mark>\n\n**(b)** $250 / 249 = $ <mark>$\\approx 1.0$ in wg</mark>\n\n:::tip Your answer must contain\n- the factors <u>1 m³/s = 2119 cfm</u> and <u>1 in wg = 249 Pa</u>\n- answers with units\n:::\n\n**Marks are lost for:** multiplying where you should divide (250 × 249).",
+    "model_answer": "**(a)** $2.5 \\times 2119 = $ <mark>$\\approx 5297$ cfm</mark>\n\n**(b)** $250 / 249 = $ <mark>$\\approx 1.0$ in wg</mark>\n\n:::tip A complete answer shows\n- the factors <u>1 m³/s = 2119 cfm</u> and <u>1 in wg = 249 Pa</u>\n- answers with units\n:::\n\n**Where people slip:** multiplying where you should divide (250 × 249).",
     "scheme": [
       {
         "step": "Airflow ≈ 5297 cfm",
@@ -266,7 +266,7 @@
     "stars": 2,
     "label": "Textbook-style",
     "stem": "Distinguish between a closed system and a control volume. Give one HVAC example of each.",
-    "model_answer": "*How much to write: four short lines · 3 minutes*\n\n- A <u>closed system</u> has a <mark>fixed mass</mark>: only heat and work cross its boundary. Example: refrigerant held in a sealed cylinder behind a piston.\n- A <u>control volume</u> is a region that <mark>mass flows into and out of</mark>; heat, work and the energy of the flow cross it. Example: a compressor or a cooling coil.\n\n:::tip Your answer must contain\n- the words <u>fixed mass</u> vs <u>mass crosses the boundary</u>\n- one correct example for each\n:::\n\n**Marks are lost for:** calling a running compressor a closed system.",
+    "model_answer": "- A <u>closed system</u> has a <mark>fixed mass</mark>: only heat and work cross its boundary. Example: refrigerant held in a sealed cylinder behind a piston.\n- A <u>control volume</u> is a region that <mark>mass flows into and out of</mark>; heat, work and the energy of the flow cross it. Example: a compressor or a cooling coil.\n\n:::tip A complete answer shows\n- the words <u>fixed mass</u> vs <u>mass crosses the boundary</u>\n- one correct example for each\n:::\n\n**Where people slip:** calling a running compressor a closed system.",
     "scheme": [
       {
         "step": "Closed system: fixed mass, only heat and work cross + example",
@@ -287,7 +287,7 @@
     "stars": 2,
     "label": "Textbook-style",
     "stem": "A gas in a closed vessel loses 25 kJ of heat while 60 kJ of work is done on it by a stirrer. Find the change in its internal energy.",
-    "model_answer": "*How much to write: four lines · 3 minutes*\n\n**Given:** $Q = -25$ kJ (heat lost), $W = -60$ kJ (work done on the gas)<br>**To find:** $\\Delta U$\n\n$$\\Delta U = Q - W$$\n\n$$\\Delta U = -25 - (-60)$$\n\n$$\\boxed{\\Delta U = +35\\ \\text{kJ}}$$\n\nThe internal energy <mark>rises</mark> by 35 kJ.\n\n:::tip Your answer must contain\n- <u>signs fixed first</u>: heat lost negative, work done on negative\n- boxed answer with sign and unit\n:::\n\n**Marks are lost for:** writing $\\Delta U = 25 - 60 = -35$ kJ.",
+    "model_answer": "**Given:** $Q = -25$ kJ (heat lost), $W = -60$ kJ (work done on the gas)<br>**To find:** $\\Delta U$\n\n$$\\Delta U = Q - W$$\n\n$$\\Delta U = -25 - (-60)$$\n\n$$\\boxed{\\Delta U = +35\\ \\text{kJ}}$$\n\nThe internal energy <mark>rises</mark> by 35 kJ.\n\n:::tip A complete answer shows\n- <u>signs fixed first</u>: heat lost negative, work done on negative\n- boxed answer with sign and unit\n:::\n\n**Where people slip:** writing $\\Delta U = 25 - 60 = -35$ kJ.",
     "scheme": [
       {
         "step": "Correct signs: Q = −25 kJ, W = −60 kJ",
@@ -308,7 +308,7 @@
     "stars": 2,
     "label": "Textbook-style",
     "stem": "Why is throttling through an expansion valve called isenthalpic but not isothermal?",
-    "model_answer": "*How much to write: three lines · 2 minutes*\n\nIn the valve there is <u>no heat transfer</u>, <u>no work</u> and a negligible change of kinetic and potential energy, so the steady-flow equation gives <mark>$h_\\text{out} = h_\\text{in}$</mark> (isenthalpic). But the pressure drops sharply, part of the liquid flashes to vapour and the <u>temperature falls</u> to the evaporator saturation temperature, so it is not isothermal.\n\n:::tip Your answer must contain\n- SFEE with Q = 0, W = 0 ⇒ h constant\n- temperature falls with pressure\n:::\n\n**Marks are lost for:** saying temperature stays constant because enthalpy does.",
+    "model_answer": "In the valve there is <u>no heat transfer</u>, <u>no work</u> and a negligible change of kinetic and potential energy, so the steady-flow equation gives <mark>$h_\\text{out} = h_\\text{in}$</mark> (isenthalpic). But the pressure drops sharply, part of the liquid flashes to vapour and the <u>temperature falls</u> to the evaporator saturation temperature, so it is not isothermal.\n\n:::tip A complete answer shows\n- SFEE with Q = 0, W = 0 ⇒ h constant\n- temperature falls with pressure\n:::\n\n**Where people slip:** saying temperature stays constant because enthalpy does.",
     "scheme": [
       {
         "step": "Q = 0, W = 0, ΔKE ≈ 0 ⇒ h constant",
@@ -329,7 +329,7 @@
     "stars": 3,
     "label": "Textbook-style",
     "stem": "0.5 kg of air at 100 kPa and 27 °C is heated at constant pressure to 127 °C in a piston–cylinder. Find the work done, the change in internal energy and the heat added. Take $R = 0.287$, $c_v = 0.718$, $c_p = 1.005$ kJ/kg K.",
-    "model_answer": "*How much to write: 8–10 lines · 6 minutes*\n\n**Given:** $m = 0.5$ kg, $p$ constant, $\\Delta T = 127 - 27 = 100$ K<br>**To find:** $W$, $\\Delta U$, $Q$\n\n**Work** (constant pressure, ideal gas):\n\n$$W = p(V_2 - V_1) = mR\\Delta T$$\n\n$$W = 0.5 \\times 0.287 \\times 100 = 14.35\\ \\text{kJ}$$\n\n**Internal energy:**\n\n$$\\begin{aligned}\\Delta U &= mc_v\\Delta T \\\\ &= 0.5 \\times 0.718 \\times 100 \\\\ &= 35.9\\ \\text{kJ}\\end{aligned}$$\n\n**Heat** (first law):\n\n$$Q = \\Delta U + W = 35.9 + 14.35$$\n\n$$\\boxed{Q = 50.25\\ \\text{kJ}}$$\n\nCheck: <mark>$mc_p\\Delta T = 0.5 \\times 1.005 \\times 100 = 50.25$ kJ</mark> ✓\n\n:::tip Your answer must contain\n- $W = p\\Delta V = mR\\Delta T$\n- $\\Delta U$ with <u>$c_v$</u>, not $c_p$\n- $Q$ from the first law (or $mc_p\\Delta T$) with units\n:::\n\n**Marks are lost for:** using $c_p$ for $\\Delta U$; converting ΔT to 373 K.",
+    "model_answer": "**Given:** $m = 0.5$ kg, $p$ constant, $\\Delta T = 127 - 27 = 100$ K<br>**To find:** $W$, $\\Delta U$, $Q$\n\n**Work** (constant pressure, ideal gas):\n\n$$W = p(V_2 - V_1) = mR\\Delta T$$\n\n$$W = 0.5 \\times 0.287 \\times 100 = 14.35\\ \\text{kJ}$$\n\n**Internal energy:**\n\n$$\\begin{aligned}\\Delta U &= mc_v\\Delta T \\\\ &= 0.5 \\times 0.718 \\times 100 \\\\ &= 35.9\\ \\text{kJ}\\end{aligned}$$\n\n**Heat** (first law):\n\n$$Q = \\Delta U + W = 35.9 + 14.35$$\n\n$$\\boxed{Q = 50.25\\ \\text{kJ}}$$\n\nCheck: <mark>$mc_p\\Delta T = 0.5 \\times 1.005 \\times 100 = 50.25$ kJ</mark> ✓\n\n:::tip A complete answer shows\n- $W = p\\Delta V = mR\\Delta T$\n- $\\Delta U$ with <u>$c_v$</u>, not $c_p$\n- $Q$ from the first law (or $mc_p\\Delta T$) with units\n:::\n\n**Where people slip:** using $c_p$ for $\\Delta U$; converting ΔT to 373 K.",
     "scheme": [
       {
         "step": "W = mRΔT = 14.35 kJ",
@@ -354,7 +354,7 @@
     "stars": 3,
     "label": "Textbook-style",
     "stem": "A refrigerant compressor handles 0.08 kg/s. The enthalpy rises from 402 kJ/kg at inlet to 438 kJ/kg at outlet, and the casing loses 0.3 kW of heat to the room. Find the power input. Neglect kinetic and potential energy changes.",
-    "model_answer": "*How much to write: 6–8 lines with a sketch · 5 minutes*\n\n**Given:** $\\dot m = 0.08$ kg/s, $h_1 = 402$, $h_2 = 438$ kJ/kg, $\\dot Q = -0.3$ kW (heat lost)<br>**To find:** power input\n\n**SFEE:**\n\n$$\\dot Q - \\dot W = \\dot m(h_2 - h_1)$$\n\n$$-0.3 - \\dot W = 0.08 \\times (438 - 402) = 2.88$$\n\n$$\\dot W = -3.18\\ \\text{kW}$$\n\n$$\\boxed{\\text{Power input} = 3.18\\ \\text{kW}}$$\n\nThe negative sign of $\\dot W$ means <mark>work is done on the refrigerant</mark>; the heat loss adds 0.3 kW to what an adiabatic compressor would need.\n\n:::tip Your answer must contain\n- the <u>SFEE</u> written in full first\n- heat <u>lost</u> taken as negative\n- the answer as a positive power input in kW\n:::\n\n**Marks are lost for:** subtracting the heat loss (getting 2.58 kW).",
+    "model_answer": "**Given:** $\\dot m = 0.08$ kg/s, $h_1 = 402$, $h_2 = 438$ kJ/kg, $\\dot Q = -0.3$ kW (heat lost)<br>**To find:** power input\n\n**SFEE:**\n\n$$\\dot Q - \\dot W = \\dot m(h_2 - h_1)$$\n\n$$-0.3 - \\dot W = 0.08 \\times (438 - 402) = 2.88$$\n\n$$\\dot W = -3.18\\ \\text{kW}$$\n\n$$\\boxed{\\text{Power input} = 3.18\\ \\text{kW}}$$\n\nThe negative sign of $\\dot W$ means <mark>work is done on the refrigerant</mark>; the heat loss adds 0.3 kW to what an adiabatic compressor would need.\n\n:::tip A complete answer shows\n- the <u>SFEE</u> written in full first\n- heat <u>lost</u> taken as negative\n- the answer as a positive power input in kW\n:::\n\n**Where people slip:** subtracting the heat loss (getting 2.58 kW).",
     "scheme": [
       {
         "step": "SFEE written with correct signs",
@@ -379,7 +379,7 @@
     "stars": 3,
     "label": "Field-style",
     "stem": "An air-handling unit cools 3 kg/s of air from 28 °C to 14 °C with no moisture removed. Find (a) the coil load in kW and TR, and (b) the chilled-water flow if the water warms by 5.5 K ($c_{p,w} = 4.19$ kJ/kg K). Take $c_p$ of air as 1.005 kJ/kg K.",
-    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** $\\dot m_a = 3$ kg/s, $\\Delta t_a = 28 - 14 = 14$ K, $\\Delta t_w = 5.5$ K<br>**To find:** coil load; water flow\n\n**(a)** Sensible cooling:\n\n$$\\dot Q = \\dot m_a c_p\\Delta t = 3 \\times 1.005 \\times 14$$\n\n$$\\boxed{\\dot Q = 42.2\\ \\text{kW} = 12.0\\ \\text{TR}}$$\n\n**(b)** The heat lost by the air is gained by the water:\n\n$$\\dot m_w = \\frac{\\dot Q}{c_{p,w}\\,\\Delta t_w}$$\n\n$$\\dot m_w = \\frac{42.21}{4.19 \\times 5.5}$$\n\n$$\\boxed{\\dot m_w = 1.83\\ \\text{kg/s}} \\approx 1.83\\ \\text{L/s}$$\n\n:::tip Your answer must contain\n- $\\dot Q = \\dot m c_p\\Delta t$ for the air\n- <u>energy balance</u>: heat from air = heat to water\n- kW converted to TR (÷ 3.517)\n:::\n\n**Marks are lost for:** using the water ΔT for the air side.",
+    "model_answer": "**Given:** $\\dot m_a = 3$ kg/s, $\\Delta t_a = 28 - 14 = 14$ K, $\\Delta t_w = 5.5$ K<br>**To find:** coil load; water flow\n\n**(a)** Sensible cooling:\n\n$$\\dot Q = \\dot m_a c_p\\Delta t = 3 \\times 1.005 \\times 14$$\n\n$$\\boxed{\\dot Q = 42.2\\ \\text{kW} = 12.0\\ \\text{TR}}$$\n\n**(b)** The heat lost by the air is gained by the water:\n\n$$\\dot m_w = \\frac{\\dot Q}{c_{p,w}\\,\\Delta t_w}$$\n\n$$\\dot m_w = \\frac{42.21}{4.19 \\times 5.5}$$\n\n$$\\boxed{\\dot m_w = 1.83\\ \\text{kg/s}} \\approx 1.83\\ \\text{L/s}$$\n\n:::tip A complete answer shows\n- $\\dot Q = \\dot m c_p\\Delta t$ for the air\n- <u>energy balance</u>: heat from air = heat to water\n- kW converted to TR (÷ 3.517)\n:::\n\n**Where people slip:** using the water ΔT for the air side.",
     "scheme": [
       {
         "step": "Coil load 42.2 kW",
@@ -408,7 +408,7 @@
     "stars": 2,
     "label": "Textbook-style",
     "stem": "0.2 m³ of air at 100 kPa is compressed isothermally to 0.05 m³. Find the final pressure, the work done and the heat transferred.",
-    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\n**Given:** $p_1 = 100$ kPa, $V_1 = 0.2$ m³, $V_2 = 0.05$ m³, T constant<br>**To find:** $p_2$, $W$, $Q$\n\n$$p_2 = p_1\\frac{V_1}{V_2} = 100 \\times \\frac{0.2}{0.05} = 400\\ \\text{kPa}$$\n\n$$\\begin{aligned}W &= p_1V_1\\ln\\frac{V_2}{V_1} \\\\ &= 100 \\times 0.2 \\times \\ln 0.25\\end{aligned}$$\n\n$$\\boxed{W = -27.7\\ \\text{kJ}}$$\n\nFor an ideal gas at constant T, $\\Delta U = 0$, so <mark>$Q = W = -27.7$ kJ</mark>: 27.7 kJ of heat must be removed.\n\n:::tip Your answer must contain\n- $pV$ = constant for $p_2$\n- $W = p_1V_1\\ln(V_2/V_1)$ with its sign\n- $\\Delta U = 0$ ⇒ $Q = W$\n:::\n\n**Marks are lost for:** using $\\ln(V_1/V_2)$ and calling the result work done by the gas.",
+    "model_answer": "**Given:** $p_1 = 100$ kPa, $V_1 = 0.2$ m³, $V_2 = 0.05$ m³, T constant<br>**To find:** $p_2$, $W$, $Q$\n\n$$p_2 = p_1\\frac{V_1}{V_2} = 100 \\times \\frac{0.2}{0.05} = 400\\ \\text{kPa}$$\n\n$$\\begin{aligned}W &= p_1V_1\\ln\\frac{V_2}{V_1} \\\\ &= 100 \\times 0.2 \\times \\ln 0.25\\end{aligned}$$\n\n$$\\boxed{W = -27.7\\ \\text{kJ}}$$\n\nFor an ideal gas at constant T, $\\Delta U = 0$, so <mark>$Q = W = -27.7$ kJ</mark>: 27.7 kJ of heat must be removed.\n\n:::tip A complete answer shows\n- $pV$ = constant for $p_2$\n- $W = p_1V_1\\ln(V_2/V_1)$ with its sign\n- $\\Delta U = 0$ ⇒ $Q = W$\n:::\n\n**Where people slip:** using $\\ln(V_1/V_2)$ and calling the result work done by the gas.",
     "scheme": [
       {
         "step": "p₂ = 400 kPa",
@@ -433,7 +433,7 @@
     "stars": 3,
     "label": "Textbook-style",
     "stem": "Show that the work done in a quasi-static polytropic process $pV^n = C$ is $W = (p_1V_1 - p_2V_2)/(n-1)$. Then, 0.15 m³ of air at 120 kPa and 300 K is compressed to 0.03 m³ following $pV^{1.25} = C$. Find the final pressure and temperature, the work done and the heat transferred. ($R = 0.287$, $c_v = 0.718$ kJ/kg K)",
-    "model_answer": "*How much to write: about one page · 12 minutes*\n\n**Derivation.** $W = \\int_1^2 p\\,dV$ with $p = CV^{-n}$:\n\n$$W = C\\,\\frac{V_2^{1-n} - V_1^{1-n}}{1-n}$$\n\nSince $C = p_1V_1^n = p_2V_2^n$, $CV_2^{1-n} = p_2V_2$ and $CV_1^{1-n} = p_1V_1$:\n\n$$W = \\frac{p_2V_2 - p_1V_1}{1-n} = \\frac{p_1V_1 - p_2V_2}{n-1}$$\n\n**Given:** $p_1 = 120$ kPa, $V_1 = 0.15$ m³, $T_1 = 300$ K, $V_2 = 0.03$ m³, $n = 1.25$<br>**To find:** $p_2$, $T_2$, $W$, $Q$\n\n$$p_2 = 120 \\times 5^{1.25} = 897\\ \\text{kPa}$$\n\n$$T_2 = 300 \\times 5^{0.25} = 448.6\\ \\text{K}$$\n\n$$\\begin{aligned}W &= \\frac{120(0.15) - 897.2(0.03)}{0.25} \\\\ &= -35.7\\ \\text{kJ}\\end{aligned}$$\n\n$$\\begin{aligned}m &= \\frac{p_1V_1}{RT_1} = \\frac{18}{0.287 \\times 300} \\\\ &= 0.209\\ \\text{kg}\\end{aligned}$$\n\n$$\\begin{aligned}\\Delta U &= mc_v\\Delta T \\\\ &= 0.209 \\times 0.718 \\times 148.6 \\\\ &= 22.3\\ \\text{kJ}\\end{aligned}$$\n\n$$Q = \\Delta U + W = 22.3 - 35.7$$\n\n$$\\boxed{Q = -13.4\\ \\text{kJ}}$$\n\nSo <mark>35.7 kJ of work goes in and 13.4 kJ of heat leaves</mark>; the rest raises the internal energy.\n\n:::tip Your answer must contain\n- the integral with $p = CV^{-n}$ and the substitution $C = p_1V_1^n = p_2V_2^n$\n- $p_2$ and $T_2$ from the polytropic relations\n- $W$ with its sign; $Q$ from the first law\n:::\n\n**Marks are lost for:** $T$ in °C; using $n$ instead of $n-1$ in the temperature ratio.",
+    "model_answer": "**Derivation.** $W = \\int_1^2 p\\,dV$ with $p = CV^{-n}$:\n\n$$W = C\\,\\frac{V_2^{1-n} - V_1^{1-n}}{1-n}$$\n\nSince $C = p_1V_1^n = p_2V_2^n$, $CV_2^{1-n} = p_2V_2$ and $CV_1^{1-n} = p_1V_1$:\n\n$$W = \\frac{p_2V_2 - p_1V_1}{1-n} = \\frac{p_1V_1 - p_2V_2}{n-1}$$\n\n**Given:** $p_1 = 120$ kPa, $V_1 = 0.15$ m³, $T_1 = 300$ K, $V_2 = 0.03$ m³, $n = 1.25$<br>**To find:** $p_2$, $T_2$, $W$, $Q$\n\n$$p_2 = 120 \\times 5^{1.25} = 897\\ \\text{kPa}$$\n\n$$T_2 = 300 \\times 5^{0.25} = 448.6\\ \\text{K}$$\n\n$$\\begin{aligned}W &= \\frac{120(0.15) - 897.2(0.03)}{0.25} \\\\ &= -35.7\\ \\text{kJ}\\end{aligned}$$\n\n$$\\begin{aligned}m &= \\frac{p_1V_1}{RT_1} = \\frac{18}{0.287 \\times 300} \\\\ &= 0.209\\ \\text{kg}\\end{aligned}$$\n\n$$\\begin{aligned}\\Delta U &= mc_v\\Delta T \\\\ &= 0.209 \\times 0.718 \\times 148.6 \\\\ &= 22.3\\ \\text{kJ}\\end{aligned}$$\n\n$$Q = \\Delta U + W = 22.3 - 35.7$$\n\n$$\\boxed{Q = -13.4\\ \\text{kJ}}$$\n\nSo <mark>35.7 kJ of work goes in and 13.4 kJ of heat leaves</mark>; the rest raises the internal energy.\n\n:::tip A complete answer shows\n- the integral with $p = CV^{-n}$ and the substitution $C = p_1V_1^n = p_2V_2^n$\n- $p_2$ and $T_2$ from the polytropic relations\n- $W$ with its sign; $Q$ from the first law\n:::\n\n**Where people slip:** $T$ in °C; using $n$ instead of $n-1$ in the temperature ratio.",
     "scheme": [
       {
         "step": "Derivation of W = (p₁V₁ − p₂V₂)/(n − 1)",
@@ -466,7 +466,7 @@
     "stars": 3,
     "label": "Textbook-style",
     "stem": "In a refrigeration plant 0.12 kg/s of refrigerant enters the compressor at $h_1 = 405$ kJ/kg and leaves at $h_2 = 440$ kJ/kg. It leaves the condenser as liquid at $h_3 = 255$ kJ/kg and is throttled to the evaporator. Sketch the plant and find (a) the compressor power, (b) the refrigerating capacity in kW and TR, (c) the heat rejected in the condenser, (d) the COP, and (e) the heat rejection ratio. Show that the first law holds for the cycle.",
-    "model_answer": "*How much to write: a sketch and 10–12 lines · 10 minutes*\n\n<figure class=\"fig\"><svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Refrigeration loop sketch with states 1 to 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"80\" y=\"10\" width=\"100\" height=\"26\" rx=\"4\"/><rect x=\"80\" y=\"114\" width=\"100\" height=\"26\" rx=\"4\"/><circle cx=\"220\" cy=\"75\" r=\"18\"/><path d=\"M30,65 L45,75 L30,85 Z M60,65 L45,75 L60,85 Z\"/><path d=\"M180,127 H220 V93 M220,57 V23 H180 M80,23 H45 V65 M45,85 V127 H80\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"130\" y=\"27\" text-anchor=\"middle\">condenser</text><text x=\"130\" y=\"131\" text-anchor=\"middle\">evaporator</text><text x=\"220\" y=\"79\" text-anchor=\"middle\" font-size=\"9\">comp</text><text x=\"228\" y=\"115\">1</text><text x=\"228\" y=\"40\">2</text><text x=\"30\" y=\"40\">3</text><text x=\"30\" y=\"115\">4</text></g></svg><figcaption>States: 1 compressor inlet, 2 outlet, 3 condenser outlet, 4 evaporator inlet.</figcaption></figure>\n\n**Given:** $\\dot m = 0.12$ kg/s; $h_1 = 405$, $h_2 = 440$, $h_3 = 255$ kJ/kg<br>**To find:** $\\dot W$, $\\dot Q_e$, $\\dot Q_c$, COP, HRR\n\nThrottling: <mark>$h_4 = h_3 = 255$ kJ/kg</mark>\n\n**(a)** $\\dot W = \\dot m(h_2 - h_1) = 0.12 \\times 35 = 4.2$ kW\n\n**(b)** $\\dot Q_e = \\dot m(h_1 - h_4) = 0.12 \\times 150 = 18$ kW $= 18/3.517 = 5.12$ TR\n\n**(c)** $\\dot Q_c = \\dot m(h_2 - h_3) = 0.12 \\times 185 = 22.2$ kW\n\n**(d)** $\\text{COP} = \\dot Q_e/\\dot W = 18/4.2 = 4.29$\n\n**(e)** $\\text{HRR} = \\dot Q_c/\\dot Q_e = 22.2/18 = 1.23$\n\n**Check:** $\\dot Q_e + \\dot W = 18 + 4.2 = 22.2$ kW $= \\dot Q_c$ ✓\n\n$$\\boxed{\\begin{aligned}&\\dot W = 4.2\\ \\text{kW}\\\\ &\\dot Q_e = 18\\ \\text{kW} = 5.12\\ \\text{TR}\\\\ &\\dot Q_c = 22.2\\ \\text{kW}\\\\ &\\text{COP} = 4.29,\\ \\text{HRR} = 1.23\\end{aligned}}$$\n\n:::tip Your answer must contain\n- a labelled loop with states 1–4\n- <u>$h_4 = h_3$</u> stated for the valve\n- each device's SFEE in one line, with kW units\n- the first-law check $\\dot Q_c = \\dot Q_e + \\dot W$\n:::\n\n**Marks are lost for:** forgetting $h_4 = h_3$; dividing by 3.517 the wrong way.",
+    "model_answer": "<figure class=\"fig\"><svg viewBox=\"0 0 260 150\" role=\"img\" aria-label=\"Refrigeration loop sketch with states 1 to 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"80\" y=\"10\" width=\"100\" height=\"26\" rx=\"4\"/><rect x=\"80\" y=\"114\" width=\"100\" height=\"26\" rx=\"4\"/><circle cx=\"220\" cy=\"75\" r=\"18\"/><path d=\"M30,65 L45,75 L30,85 Z M60,65 L45,75 L60,85 Z\"/><path d=\"M180,127 H220 V93 M220,57 V23 H180 M80,23 H45 V65 M45,85 V127 H80\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"130\" y=\"27\" text-anchor=\"middle\">condenser</text><text x=\"130\" y=\"131\" text-anchor=\"middle\">evaporator</text><text x=\"220\" y=\"79\" text-anchor=\"middle\" font-size=\"9\">comp</text><text x=\"228\" y=\"115\">1</text><text x=\"228\" y=\"40\">2</text><text x=\"30\" y=\"40\">3</text><text x=\"30\" y=\"115\">4</text></g></svg><figcaption>States: 1 compressor inlet, 2 outlet, 3 condenser outlet, 4 evaporator inlet.</figcaption></figure>\n\n**Given:** $\\dot m = 0.12$ kg/s; $h_1 = 405$, $h_2 = 440$, $h_3 = 255$ kJ/kg<br>**To find:** $\\dot W$, $\\dot Q_e$, $\\dot Q_c$, COP, HRR\n\nThrottling: <mark>$h_4 = h_3 = 255$ kJ/kg</mark>\n\n**(a)** $\\dot W = \\dot m(h_2 - h_1) = 0.12 \\times 35 = 4.2$ kW\n\n**(b)** $\\dot Q_e = \\dot m(h_1 - h_4) = 0.12 \\times 150 = 18$ kW $= 18/3.517 = 5.12$ TR\n\n**(c)** $\\dot Q_c = \\dot m(h_2 - h_3) = 0.12 \\times 185 = 22.2$ kW\n\n**(d)** $\\text{COP} = \\dot Q_e/\\dot W = 18/4.2 = 4.29$\n\n**(e)** $\\text{HRR} = \\dot Q_c/\\dot Q_e = 22.2/18 = 1.23$\n\n**Check:** $\\dot Q_e + \\dot W = 18 + 4.2 = 22.2$ kW $= \\dot Q_c$ ✓\n\n$$\\boxed{\\begin{aligned}&\\dot W = 4.2\\ \\text{kW}\\\\ &\\dot Q_e = 18\\ \\text{kW} = 5.12\\ \\text{TR}\\\\ &\\dot Q_c = 22.2\\ \\text{kW}\\\\ &\\text{COP} = 4.29,\\ \\text{HRR} = 1.23\\end{aligned}}$$\n\n:::tip A complete answer shows\n- a labelled loop with states 1–4\n- <u>$h_4 = h_3$</u> stated for the valve\n- each device's SFEE in one line, with kW units\n- the first-law check $\\dot Q_c = \\dot Q_e + \\dot W$\n:::\n\n**Where people slip:** forgetting $h_4 = h_3$; dividing by 3.517 the wrong way.",
     "scheme": [
       {
         "step": "Sketch with states and h₄ = h₃",
@@ -499,7 +499,7 @@
     "stars": 2,
     "label": "Textbook-style",
     "stem": "1 kg of air at 300 K is heated to 400 K (a) at constant volume and (b) at constant pressure. Find the heat needed in each case and explain the difference. Show the two processes on a p–V sketch. ($c_v = 0.718$, $c_p = 1.005$, $R = 0.287$ kJ/kg K)",
-    "model_answer": "*How much to write: a sketch and 8–10 lines · 8 minutes*\n\n<figure class=\"fig\"><svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"p-V sketch: vertical constant-volume line and horizontal constant-pressure line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M30,10 V130 H230\"/><path d=\"M70,110 V40\" class=\"u\" stroke-width=\"2\"/><path d=\"M70,110 H180\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M70,110 V130 M180,110 V130\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"14\" y=\"16\">p</text><text x=\"222\" y=\"146\">V</text><text x=\"76\" y=\"48\">(a) V const</text><text x=\"120\" y=\"104\">(b) p const</text><text x=\"58\" y=\"124\">1</text></g></svg><figcaption>(a) rises vertically: no boundary work. (b) moves right: work = shaded strip p ΔV.</figcaption></figure>\n\n**Given:** $m = 1$ kg, $\\Delta T = 100$ K<br>**To find:** $Q_v$, $Q_p$\n\n**(a)** Constant volume: $W = 0$, so\n\n$$Q_v = \\Delta U = mc_v\\Delta T = 71.8\\ \\text{kJ}$$\n\n**(b)** Constant pressure:\n\n$$Q_p = mc_p\\Delta T = 100.5\\ \\text{kJ}$$\n\n**Difference:**\n\n$$\\begin{aligned}Q_p - Q_v &= m(c_p - c_v)\\Delta T \\\\ &= mR\\Delta T = 28.7\\ \\text{kJ}\\end{aligned}$$\n\nThe internal energy rise is the <u>same in both</u> (it depends only on T for an ideal gas). At constant pressure the gas also <mark>expands and does boundary work $p\\Delta V = mR\\Delta T = 28.7$ kJ</mark>, which must be supplied as extra heat.\n\n:::tip Your answer must contain\n- $Q_v = mc_v\\Delta T$ and $Q_p = mc_p\\Delta T$ with values\n- the difference equals the boundary work $mR\\Delta T$\n- the p–V sketch with both paths\n:::\n\n**Marks are lost for:** saying ΔU is larger at constant pressure.",
+    "model_answer": "<figure class=\"fig\"><svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"p-V sketch: vertical constant-volume line and horizontal constant-pressure line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M30,10 V130 H230\"/><path d=\"M70,110 V40\" class=\"u\" stroke-width=\"2\"/><path d=\"M70,110 H180\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M70,110 V130 M180,110 V130\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"14\" y=\"16\">p</text><text x=\"222\" y=\"146\">V</text><text x=\"76\" y=\"48\">(a) V const</text><text x=\"120\" y=\"104\">(b) p const</text><text x=\"58\" y=\"124\">1</text></g></svg><figcaption>(a) rises vertically: no boundary work. (b) moves right: work = shaded strip p ΔV.</figcaption></figure>\n\n**Given:** $m = 1$ kg, $\\Delta T = 100$ K<br>**To find:** $Q_v$, $Q_p$\n\n**(a)** Constant volume: $W = 0$, so\n\n$$Q_v = \\Delta U = mc_v\\Delta T = 71.8\\ \\text{kJ}$$\n\n**(b)** Constant pressure:\n\n$$Q_p = mc_p\\Delta T = 100.5\\ \\text{kJ}$$\n\n**Difference:**\n\n$$\\begin{aligned}Q_p - Q_v &= m(c_p - c_v)\\Delta T \\\\ &= mR\\Delta T = 28.7\\ \\text{kJ}\\end{aligned}$$\n\nThe internal energy rise is the <u>same in both</u> (it depends only on T for an ideal gas). At constant pressure the gas also <mark>expands and does boundary work $p\\Delta V = mR\\Delta T = 28.7$ kJ</mark>, which must be supplied as extra heat.\n\n:::tip A complete answer shows\n- $Q_v = mc_v\\Delta T$ and $Q_p = mc_p\\Delta T$ with values\n- the difference equals the boundary work $mR\\Delta T$\n- the p–V sketch with both paths\n:::\n\n**Where people slip:** saying ΔU is larger at constant pressure.",
     "scheme": [
       {
         "step": "Q_v = 71.8 kJ",
@@ -574,7 +574,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one line each for (i) and (ii); three lines for (iii) · 6 minutes*\n\n**(i)** $60\\,000/12\\,000 = 5$ TR; $5 \\times 3.517 =$ <mark>17.6 kW</mark> of cooling.\n\n**(ii)** Gauges read above the atmosphere, but tables use <u>absolute pressure</u>: $830 + 101.3 =$ <mark>931.3 kPa</mark>.\n\n**(iii)** By the <u>first law</u> for the cycle the condenser rejects what the evaporator picked up plus the work put in:\n\n$$\\dot Q_c = 17.6 + 5.2 = 22.8\\ \\text{kW}$$\n\n:::tip Your answer must contain\n- 1 TR = 12 000 BTU/h = 3.517 kW\n- gauge + atmosphere\n- $\\dot Q_c = \\dot Q_e + \\dot W$ with the law named\n:::\n\n**Marks are lost for:** subtracting the power input in (iii).",
+    "model_answer": "**(i)** $60\\,000/12\\,000 = 5$ TR; $5 \\times 3.517 =$ <mark>17.6 kW</mark> of cooling.\n\n**(ii)** Gauges read above the atmosphere, but tables use <u>absolute pressure</u>: $830 + 101.3 =$ <mark>931.3 kPa</mark>.\n\n**(iii)** By the <u>first law</u> for the cycle the condenser rejects what the evaporator picked up plus the work put in:\n\n$$\\dot Q_c = 17.6 + 5.2 = 22.8\\ \\text{kW}$$\n\n:::tip A complete answer shows\n- 1 TR = 12 000 BTU/h = 3.517 kW\n- gauge + atmosphere\n- $\\dot Q_c = \\dot Q_e + \\dot W$ with the law named\n:::\n\n**Where people slip:** subtracting the power input in (iii).",
     "hint": "Tables use absolute pressure; the condenser rejects cooling plus input."
   },
   {
@@ -627,7 +627,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one line each for (i), (ii); three lines for (iii) · 6 minutes*\n\n**(i)** $300 \\times 3.517 =$ <mark>1055 kW</mark> of cooling.\n\n**(ii)** In a hermetic machine the motor sits in the refrigerant stream, so all 210 kW ends up in the condenser: $1055 + 210 =$ <mark>1265 kW</mark>.\n\n**(iii)** $\\text{HRR} = 1265/1055 = 1.20$. The tower must reject <u>cooling plus input</u>, about 20 % more than 300 TR. Sized for 300 TR it is <mark>undersized</mark>; condensing pressure and power would rise on hot days.\n\n:::tip Your answer must contain\n- TR to kW\n- condenser heat = cooling + input (first law)\n- a clear verdict on the sizing\n:::\n\n**Marks are lost for:** a verdict without the ratio.",
+    "model_answer": "**(i)** $300 \\times 3.517 =$ <mark>1055 kW</mark> of cooling.\n\n**(ii)** In a hermetic machine the motor sits in the refrigerant stream, so all 210 kW ends up in the condenser: $1055 + 210 =$ <mark>1265 kW</mark>.\n\n**(iii)** $\\text{HRR} = 1265/1055 = 1.20$. The tower must reject <u>cooling plus input</u>, about 20 % more than 300 TR. Sized for 300 TR it is <mark>undersized</mark>; condensing pressure and power would rise on hot days.\n\n:::tip A complete answer shows\n- TR to kW\n- condenser heat = cooling + input (first law)\n- a clear verdict on the sizing\n:::\n\n**Where people slip:** a verdict without the ratio.",
     "hint": "The tower handles the condenser heat, not the cooling capacity."
   },
   {
@@ -680,7 +680,59 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: a line each · 5 minutes*\n\n**(i)** $\\dot V = 10\\,000/2119 =$ <mark>4.72 m³/s</mark>\n\n**(ii)** $\\dot m = \\rho\\dot V = 1.2 \\times 4.72 =$ <mark>5.66 kg/s</mark>\n\n**(iii)**\n\n$$\\dot Q = \\dot m c_p\\Delta t = 5.66 \\times 1.005 \\times 12$$\n\n$$\\boxed{\\dot Q = 68.3\\ \\text{kW}}$$\n\n:::tip Your answer must contain\n- cfm → m³/s (÷ 2119)\n- <u>mass flow</u> from density, not volume flow, in $\\dot m c_p\\Delta t$\n- answer in kW\n:::\n\n**Marks are lost for:** multiplying cfm by $c_p\\Delta t$ directly.",
+    "model_answer": "**(i)** $\\dot V = 10\\,000/2119 =$ <mark>4.72 m³/s</mark>\n\n**(ii)** $\\dot m = \\rho\\dot V = 1.2 \\times 4.72 =$ <mark>5.66 kg/s</mark>\n\n**(iii)**\n\n$$\\dot Q = \\dot m c_p\\Delta t = 5.66 \\times 1.005 \\times 12$$\n\n$$\\boxed{\\dot Q = 68.3\\ \\text{kW}}$$\n\n:::tip A complete answer shows\n- cfm → m³/s (÷ 2119)\n- <u>mass flow</u> from density, not volume flow, in $\\dot m c_p\\Delta t$\n- answer in kW\n:::\n\n**Where people slip:** multiplying cfm by $c_p\\Delta t$ directly.",
     "hint": "Energy equations need mass flow: ṁ = ρ × volume flow."
+  },
+  {
+    "id": "hv-1-q29",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "An air-handling unit draws **1.2 m³/s** of air at **30 °C** and **101.3 kPa** and cools it to **15 °C** with no condensation (a dry coil). Chilled water enters the coil at **7 °C** and leaves at **12 °C**. Work out, from the first law alone, what the coil does.",
+    "parts": [
+      {
+        "stem": "Draw the control volume and say which energy terms you keep and which you drop, and why.",
+        "marks": 1,
+        "model_answer": "One control volume around the coil, two streams (air, water), steady flow. Keep enthalpy changes; drop work (none), kinetic and potential energy (tiny) and heat to the room (insulated casing)."
+      },
+      {
+        "stem": "Find the mass flow of air and the heat removed from it, in kW and in TR.",
+        "marks": 1,
+        "model_answer": "$\\rho = p/RT = 1.165$ kg/m³, $\\dot m_a = 1.40$ kg/s; $\\dot Q = 21.1$ kW $\\approx 6.0$ TR."
+      },
+      {
+        "stem": "Find the chilled-water flow the coil needs.",
+        "marks": 1,
+        "model_answer": "$\\dot m_w = \\dot Q/(c_w\\Delta T_w) = 1.01$ kg/s, about 1.0 L/s."
+      },
+      {
+        "stem": "Check your answer, then say what happens to the water flow if the air load halves but the water still warms by 5 K.",
+        "marks": 1,
+        "model_answer": "Energy lost by the air equals energy gained by the water; 1 TR per about 0.17 kg/s of water at 5 K rise is the usual rule, and 6 × 0.17 ≈ 1.0. Half the load at the same rise needs half the water."
+      }
+    ],
+    "model_answer": "**Approach:** one steady-flow control volume around the coil; the first law says the heat leaving the air is the heat entering the water.\n\n**Given:** $\\dot V = 1.2$ m³/s, air 30 → 15 °C, $p = 101.3$ kPa; water 7 → 12 °C<br>**To find:** $\\dot m_a$, $\\dot Q$, $\\dot m_w$\n\n**Model:** steady flow, no work, no heat to the room, kinetic and potential energy neglected, dry air with $c_p = 1.005$ kJ/kg K, water $c_w = 4.18$ kJ/kg K.\n\n**Solution:**\n\n$$\\begin{aligned}\\rho &= \\frac{p}{RT} \\\\ &= \\frac{101\\,325}{287 \\times 303.15} \\\\ &= 1.165\\ \\text{kg/m}^3\\end{aligned}$$\n\n$$\\begin{aligned}\\dot m_a &= \\rho \\dot V \\\\ &= 1.165 \\times 1.2 \\\\ &= 1.40\\ \\text{kg/s}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot Q &= \\dot m_a c_p (T_1 - T_2) \\\\ &= 1.40 \\times 1.005 \\times 15 \\\\ &= 21.1\\ \\text{kW}\\end{aligned}$$\n\n$$\\frac{21.1}{3.517} = 6.0\\ \\text{TR}$$\n\n$$\\begin{aligned}\\dot m_w &= \\frac{\\dot Q}{c_w \\Delta T_w} \\\\ &= \\frac{21.1}{4.18 \\times 5} \\\\ &= 1.01\\ \\text{kg/s}\\end{aligned}$$\n\n$$\\boxed{\\begin{gathered}\\dot Q \\approx 21\\ \\text{kW} \\approx 6\\ \\text{TR}\\\\ \\dot m_w \\approx 1.0\\ \\text{L/s}\\end{gathered}}$$\n\n**Check:** units: kg/s × kJ/kg K × K = kW. Sanity: the field rule of about 0.17 L/s of chilled water per TR at a 5 K rise gives 6 × 0.17 ≈ 1.0 L/s.\n\n:::tip A complete answer shows\n- one control volume with both streams and the terms dropped, with reasons\n- <u>density from the ideal-gas law</u> before the mass flow\n- <mark>heat lost by the air = heat gained by the water</mark>\n:::\n\n**Where people slip:** using 1.2 m³/s as if it were kg/s, or taking density 1.2 kg/m³ at 30 °C without checking.\n\n**Going further:** if the coil were wet (air cooled below its dew point), the air would also give up latent heat; the same energy balance holds, but with moist-air enthalpies instead of $c_p\\Delta T$ (Unit D).",
+    "scheme": [
+      {
+        "step": "Control volume drawn, terms kept and dropped with reasons",
+        "marks": 1
+      },
+      {
+        "step": "Air density and mass flow; heat removed 21 kW ≈ 6 TR",
+        "marks": 1
+      },
+      {
+        "step": "Water flow ≈ 1.0 kg/s from the same energy balance",
+        "marks": 1
+      },
+      {
+        "step": "Check by units or rule of thumb; half load → half water",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the air density from $p = \\rho RT$ first: volume flow is not mass flow.",
+    "topic": "First principles: the load on an air-handling coil"
   }
 ]

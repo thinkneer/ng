@@ -228,7 +228,7 @@
   "stars": 3,
   "label": "Textbook-style",
   "stem": "State the difference between the Montreal Protocol and the Kigali Amendment.",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\n<u>Montreal Protocol (1987)</u>: phases out chemicals that <mark>destroy the ozone layer</mark> (CFCs, then HCFCs).<br><u>Kigali Amendment (2016)</u>: phases down <mark>HFCs, which warm the climate</mark> but do not harm ozone.\n\n:::tip Your answer must contain\n- Montreal: ozone, CFCs/HCFCs, 1987\n- Kigali: climate, HFCs, 2016\n:::\n\n**Marks are lost for:** saying Kigali is about ozone.",
+  "model_answer": "<u>Montreal Protocol (1987)</u>: phases out chemicals that <mark>destroy the ozone layer</mark> (CFCs, then HCFCs).<br><u>Kigali Amendment (2016)</u>: phases down <mark>HFCs, which warm the climate</mark> but do not harm ozone.\n\n:::tip A complete answer shows\n- Montreal: ozone, CFCs/HCFCs, 1987\n- Kigali: climate, HFCs, 2016\n:::\n\n**Where people slip:** saying Kigali is about ozone.",
   "scheme": [
    {
     "step": "Montreal",
@@ -249,7 +249,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "Why does an inverter AC use less energy than an on–off AC of the same size?",
-  "model_answer": "*How much to write: three lines · 2 minutes*\n\nAn on–off AC runs its compressor <u>at full speed and then stops</u>, overshooting and restarting.<br>An inverter <mark>slows the compressor to match the load</mark>, running steadily at part speed, where it is more efficient and avoids start-up losses.\n\n:::tip Your answer must contain\n- on–off cycling\n- speed matched to load\n:::\n\n**Marks are lost for:** saying the inverter uses a different refrigerant.",
+  "model_answer": "An on–off AC runs its compressor <u>at full speed and then stops</u>, overshooting and restarting.<br>An inverter <mark>slows the compressor to match the load</mark>, running steadily at part speed, where it is more efficient and avoids start-up losses.\n\n:::tip A complete answer shows\n- on–off cycling\n- speed matched to load\n:::\n\n**Where people slip:** saying the inverter uses a different refrigerant.",
   "scheme": [
    {
     "step": "On–off cycling explained",
@@ -270,7 +270,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "Name two steps India has taken to make room ACs more efficient.",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\n1. <u>BEE star labels</u> (from 2006), now based on the seasonal ISEER rating.<br>2. <mark>24 °C default setting</mark> on new ACs from 1 January 2020.\n\n:::tip Your answer must contain\n- two correct steps with dates\n:::\n\n**Marks are lost for:** general advice like \"switch off\".",
+  "model_answer": "1. <u>BEE star labels</u> (from 2006), now based on the seasonal ISEER rating.<br>2. <mark>24 °C default setting</mark> on new ACs from 1 January 2020.\n\n:::tip A complete answer shows\n- two correct steps with dates\n:::\n\n**Where people slip:** general advice like \"switch off\".",
   "scheme": [
    {
     "step": "Step 1",
@@ -291,7 +291,7 @@
   "stars": 3,
   "label": "Textbook-style",
   "stem": "Explain, with equations, how one chlorine atom can destroy thousands of ozone molecules.",
-  "model_answer": "*How much to write: five lines · 4 minutes*\n\n1. UV light in the stratosphere splits a CFC, freeing a <u>chlorine atom</u>.\n2. $\\ce{Cl + O3 -> ClO + O2}$\n3. $\\ce{ClO + O -> Cl + O2}$\n\n<mark>The chlorine atom comes out unchanged</mark>, free to attack another ozone molecule: a <u>chain reaction</u> that runs thousands of times before the chlorine is locked away.\n\n:::tip Your answer must contain\n- chlorine freed by UV\n- both equations\n- chlorine regenerated: chain\n:::\n\n**Marks are lost for:** writing only one equation.",
+  "model_answer": "1. UV light in the stratosphere splits a CFC, freeing a <u>chlorine atom</u>.\n2. $\\ce{Cl + O3 -> ClO + O2}$\n3. $\\ce{ClO + O -> Cl + O2}$\n\n<mark>The chlorine atom comes out unchanged</mark>, free to attack another ozone molecule: a <u>chain reaction</u> that runs thousands of times before the chlorine is locked away.\n\n:::tip A complete answer shows\n- chlorine freed by UV\n- both equations\n- chlorine regenerated: chain\n:::\n\n**Where people slip:** writing only one equation.",
   "scheme": [
    {
     "step": "Cl freed by UV",
@@ -316,7 +316,7 @@
   "stars": 2,
   "label": "Estimate-style",
   "stem": "A shop has 20 split ACs, each with 1.2 kg of R-410A (GWP 2088). Find the total CO₂-equivalent of their charge. What would it be with R-32 (GWP 675)?",
-  "model_answer": "*How much to write: five lines · 3 minutes*\n\n**Given:** 20 units × 1.2 kg = 24 kg; GWP 2088 and 675<br>**To find:** CO₂-equivalent\n\n**Formula:** $m_{\\ce{CO2}\\text{-eq}} = m\\times\\text{GWP}$\n\n**Solution:**\n\n$$24\\times2088 = 50\\,112\\ \\text{kg}$$\n\n$$\\boxed{\\approx 50\\ \\text{t CO}_2\\text{-eq (R-410A)}}$$\n\n$$24\\times675 = 16\\,200\\ \\text{kg} \\approx 16\\ \\text{t}$$\n\n<mark>R-32 cuts it to about a third.</mark>\n\n:::tip Your answer must contain\n- total mass\n- both products\n- tonnes with comparison\n:::\n\n**Marks are lost for:** forgetting to multiply by 20 units.",
+  "model_answer": "**Given:** 20 units × 1.2 kg = 24 kg; GWP 2088 and 675<br>**To find:** CO₂-equivalent\n\n**Formula:** $m_{\\ce{CO2}\\text{-eq}} = m\\times\\text{GWP}$\n\n**Solution:**\n\n$$24\\times2088 = 50\\,112\\ \\text{kg}$$\n\n$$\\boxed{\\approx 50\\ \\text{t CO}_2\\text{-eq (R-410A)}}$$\n\n$$24\\times675 = 16\\,200\\ \\text{kg} \\approx 16\\ \\text{t}$$\n\n<mark>R-32 cuts it to about a third.</mark>\n\n:::tip A complete answer shows\n- total mass\n- both products\n- tonnes with comparison\n:::\n\n**Where people slip:** forgetting to multiply by 20 units.",
   "scheme": [
    {
     "step": "Total 24 kg",
@@ -341,7 +341,7 @@
   "stars": 3,
   "label": "Textbook-style",
   "stem": "Describe the story of refrigerants and the atmosphere from 1974 to today: the discovery, the treaties and the replacements. Give dates.",
-  "model_answer": "*How much to write: about one page · 10 minutes*\n\n1. <u>1974</u>: Molina and Rowland show CFCs reach the stratosphere, where UV frees chlorine that destroys ozone in a chain.\n2. <u>1985</u>: Farman, Gardiner and Shanklin report the <u>Antarctic ozone hole</u>.\n3. <u>16 September 1987</u>: <mark>Montreal Protocol</mark>; CFCs ended (developed countries 1996, developing 2010). Nobel Prize 1995.\n4. <u>Replacements</u>: HCFCs (R-22), less harmful, phase-out in India by 2030; then HFCs (R-134a, R-410A), no ozone harm but high GWP.\n5. <u>15 October 2016</u>: <mark>Kigali Amendment</mark> phases down HFCs; India freezes in 2028, cuts from 2032. Now: R-32, R-290, CO₂, ammonia; ozone layer expected back to 1980 levels around mid-century.\n\n:::tip Your answer must contain\n- 1974 discovery\n- 1985 hole\n- 1987 Montreal\n- HCFC and HFC replacements\n- 2016 Kigali and today\n:::\n\n**Marks are lost for:** no dates; confusing ozone harm with GWP.",
+  "model_answer": "1. <u>1974</u>: Molina and Rowland show CFCs reach the stratosphere, where UV frees chlorine that destroys ozone in a chain.\n2. <u>1985</u>: Farman, Gardiner and Shanklin report the <u>Antarctic ozone hole</u>.\n3. <u>16 September 1987</u>: <mark>Montreal Protocol</mark>; CFCs ended (developed countries 1996, developing 2010). Nobel Prize 1995.\n4. <u>Replacements</u>: HCFCs (R-22), less harmful, phase-out in India by 2030; then HFCs (R-134a, R-410A), no ozone harm but high GWP.\n5. <u>15 October 2016</u>: <mark>Kigali Amendment</mark> phases down HFCs; India freezes in 2028, cuts from 2032. Now: R-32, R-290, CO₂, ammonia; ozone layer expected back to 1980 levels around mid-century.\n\n:::tip A complete answer shows\n- 1974 discovery\n- 1985 hole\n- 1987 Montreal\n- HCFC and HFC replacements\n- 2016 Kigali and today\n:::\n\n**Where people slip:** no dates; confusing ozone harm with GWP.",
   "scheme": [
    {
     "step": "1974 discovery",
@@ -424,7 +424,7 @@
     ]
    }
   ],
-  "model_answer": "*How much to write: one line per part · 4 minutes*\n\n**(i)** <u>Neither</u>: R-410A and R-32 are HFCs with no chlorine.\n\n**(ii)** <mark>R-32</mark>: GWP 675 against 2088, about a third.\n\n**(iii)** Y has an <u>inverter</u> (speed follows the load) and a higher <u>star rating</u> (higher ISEER).\n\n**(iv)** A <u>BEE rule since 1 January 2020</u>: each degree higher saves several per cent of electricity.\n\n:::tip Your answer must contain\n- ozone answer\n- GWP comparison\n- inverter and stars\n- 24 °C reason\n:::\n\n**Marks are lost for:** saying R-410A destroys ozone.",
+  "model_answer": "**(i)** <u>Neither</u>: R-410A and R-32 are HFCs with no chlorine.\n\n**(ii)** <mark>R-32</mark>: GWP 675 against 2088, about a third.\n\n**(iii)** Y has an <u>inverter</u> (speed follows the load) and a higher <u>star rating</u> (higher ISEER).\n\n**(iv)** A <u>BEE rule since 1 January 2020</u>: each degree higher saves several per cent of electricity.\n\n:::tip A complete answer shows\n- ozone answer\n- GWP comparison\n- inverter and stars\n- 24 °C reason\n:::\n\n**Where people slip:** saying R-410A destroys ozone.",
   "hint": "Separate ozone from climate."
  },
  {
@@ -435,7 +435,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "Why did the first oil crisis of 1973 change the design of air conditioners?",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\nElectricity and fuel became expensive, so <mark>running cost and efficiency started to matter</mark> to buyers and governments.<br>That pushed efficient compressors (scroll), variable speed (inverter, 1980–81) and energy standards and labels.\n\n:::tip Your answer must contain\n- energy became costly\n- efficiency advances that followed\n:::\n\n**Marks are lost for:** just naming the year.",
+  "model_answer": "Electricity and fuel became expensive, so <mark>running cost and efficiency started to matter</mark> to buyers and governments.<br>That pushed efficient compressors (scroll), variable speed (inverter, 1980–81) and energy standards and labels.\n\n:::tip A complete answer shows\n- energy became costly\n- efficiency advances that followed\n:::\n\n**Where people slip:** just naming the year.",
   "scheme": [
    {
     "step": "Cost of energy",

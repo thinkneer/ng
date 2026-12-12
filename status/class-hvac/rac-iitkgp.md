@@ -2,6 +2,9 @@
 
 _A second HVAC book (admin decision, 8 Dec 2026): the NPTEL web course **Refrigeration and Air Conditioning**, IIT Kharagpur (Version 1 ME; course coordinators Prof. M. Ramgopal and Prof. R.C. Arora), added **as it is**, lesson by lesson. Subject id `rac-iitkgp`, route `#/hvac/rac-iitkgp`, chapters `ch-01` … = Lesson 1 …._
 
+
+> **Depth first (admin decision, 12 Dec 2026; CLAUDE.md §1e).** This book is not an exam book: no Formula sheet, Exam eve, Exam mode or marks on its pages. It opens with its **Roadmap** (`roadmap.json`: 5 stages, each linked to the matching HVAC Mastery chapters), chapters have a **Problems** tab (Check the idea · Reason it out · Deep problems), and every question and answer serves deep understanding. New questions: about 24 a chapter as a ladder with at least 8 deep problems; worked solutions with **Approach / Check / A complete answer shows / Where people slip / Going further**, never minutes or marks. Where the lines below still say "exam", "self-test" or "answer-script", §1e wins.
+
 ## Licence and rules (different from every other subject)
 - NPTEL content is licensed **CC BY-SA**; copyright is held jointly by the Ministry of Education and the IITs/IISc. So this book is reproduced **verbatim** (`"verbatim": true` in subject.json): the lesson text, its in-text questions with answers, its end questions with answers, its figures (cropped from the lesson pages as PNG images) and its tables (retyped as Markdown tables, or kept as an image when the lesson's table is itself a picture).
 - Every lesson ends with the attribution line (source, licence link, changes made, course page). The subject page shows the "Source and licence" card from `content_note`. Keep both on every lesson.
@@ -29,3 +32,5 @@ Then check by eye against the rendered PDF pages (`pdftoppm -r 60`): every figur
 
 ## What's next
 1. Lessons 21–40 when the admin uploads their PDFs to Drive → HVAC → IIT K lectures (add them to `subject.json` with the title from each cover page, new units as in the course).
+
+- **Roadmap (12 Dec 2026, admin decision, depth first):** `roadmap.json` with 5 stages over the 20 lessons, each with a checkpoint problem and links to the matching HVAC Mastery chapters (CLAUDE.md §1e).

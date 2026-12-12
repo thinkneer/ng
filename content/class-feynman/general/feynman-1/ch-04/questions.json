@@ -245,7 +245,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "A child's swing is pulled back so that its seat rises 0.2 m and is then let go. How fast does the seat move at the lowest point? ($g = 9.8$ m/s²)",
-    "model_answer": "*How much to write: three lines · 2 minutes*\n\n**Given:** $h = 0.2$ m<br>**To find:** $v$ at the bottom\n\n**Formula:** PE lost = KE gained, so $v = \\sqrt{2gh}$\n\n$$v = \\sqrt{2\\times9.8\\times0.2}$$\n\n$$\\boxed{v \\approx 1.98\\ \\text{m/s}}$$\n\n:::tip Your answer must contain\n- $mgh = \\tfrac12mv^2$\n- answer with unit\n:::\n\n**Marks are lost for:** using the swing's length instead of the height it rises.",
+    "model_answer": "**Given:** $h = 0.2$ m<br>**To find:** $v$ at the bottom\n\n**Formula:** PE lost = KE gained, so $v = \\sqrt{2gh}$\n\n$$v = \\sqrt{2\\times9.8\\times0.2}$$\n\n$$\\boxed{v \\approx 1.98\\ \\text{m/s}}$$\n\n:::tip A complete answer shows\n- $mgh = \\tfrac12mv^2$\n- answer with unit\n:::\n\n**Where people slip:** using the swing's length instead of the height it rises.",
     "scheme": [
       {
         "step": "v = √(2gh) from energy",
@@ -266,7 +266,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "State the law of conservation of energy and explain what an apparent loss of energy tells a physicist.",
-    "model_answer": "*How much to write: three lines · 2 minutes*\n\nThe <u>total energy of a closed system stays constant</u>; it changes form but is never created or destroyed.\n\nIf some energy seems to vanish, <mark>a form has not yet been counted</mark>, such as heat from friction; the physicist looks for the new hiding place rather than giving up the law.\n\n:::tip Your answer must contain\n- total constant in a closed system\n- apparent loss = uncounted form\n:::\n\n**Marks are lost for:** leaving out \"closed system\".",
+    "model_answer": "The <u>total energy of a closed system stays constant</u>; it changes form but is never created or destroyed.\n\nIf some energy seems to vanish, <mark>a form has not yet been counted</mark>, such as heat from friction; the physicist looks for the new hiding place rather than giving up the law.\n\n:::tip A complete answer shows\n- total constant in a closed system\n- apparent loss = uncounted form\n:::\n\n**Where people slip:** leaving out \"closed system\".",
     "scheme": [
       {
         "step": "Statement with closed system",
@@ -287,7 +287,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "A 1000 kg car moves at 20 m/s. Find its kinetic energy and the height from which it would have to fall to gain that energy. ($g = 9.8$ m/s²)",
-    "model_answer": "*How much to write: four lines · 3 minutes*\n\n**Given:** $m = 1000$ kg, $v = 20$ m/s<br>**To find:** KE and equivalent height $h$\n\n$$\\text{KE} = \\tfrac12\\times1000\\times20^2 = 2.0\\times10^5\\ \\text{J}$$\n\n$$h = \\frac{v^2}{2g} = \\frac{400}{19.6}$$\n\n$$\\boxed{h \\approx 20.4\\ \\text{m}}$$\n\n<mark>A crash at 20 m/s is like falling off a six-storey building.</mark>\n\n:::tip Your answer must contain\n- KE $= 2\\times10^5$ J\n- $h = v^2/2g \\approx 20$ m\n:::\n\n**Marks are lost for:** forgetting the ½ in KE.",
+    "model_answer": "**Given:** $m = 1000$ kg, $v = 20$ m/s<br>**To find:** KE and equivalent height $h$\n\n$$\\text{KE} = \\tfrac12\\times1000\\times20^2 = 2.0\\times10^5\\ \\text{J}$$\n\n$$h = \\frac{v^2}{2g} = \\frac{400}{19.6}$$\n\n$$\\boxed{h \\approx 20.4\\ \\text{m}}$$\n\n<mark>A crash at 20 m/s is like falling off a six-storey building.</mark>\n\n:::tip A complete answer shows\n- KE $= 2\\times10^5$ J\n- $h = v^2/2g \\approx 20$ m\n:::\n\n**Where people slip:** forgetting the ½ in KE.",
     "scheme": [
       {
         "step": "KE = 2.0 × 10⁵ J",
@@ -308,7 +308,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "Name the six conserved quantities from the lecture.",
-    "model_answer": "*How much to write: two lines · 1 minute*\n\n<u>Energy</u>, <u>momentum</u>, <u>angular momentum</u>, <u>electric charge</u>, <mark>baryon number and lepton number</mark>.\n\n:::tip Your answer must contain\n- all six names\n:::\n\n**Marks are lost for:** listing kinetic energy or mass as separately conserved.",
+    "model_answer": "<u>Energy</u>, <u>momentum</u>, <u>angular momentum</u>, <u>electric charge</u>, <mark>baryon number and lepton number</mark>.\n\n:::tip A complete answer shows\n- all six names\n:::\n\n**Where people slip:** listing kinetic energy or mass as separately conserved.",
     "scheme": [
       {
         "step": "Energy, momentum, angular momentum",
@@ -329,7 +329,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "Starting from $v^2 = 2gh$ for a body falling from rest, show that the energy of motion it gains is $\\tfrac12mv^2$.",
-    "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** mass $m$ falls from rest through $h$ with acceleration $g$<br>**To find:** the kinetic energy gained\n\n**Solution:**\n\n$$v^2 = 2gh \\;\\Rightarrow\\; h = \\frac{v^2}{2g}$$\n\nPotential energy lost:\n\n$$mgh = mg\\cdot\\frac{v^2}{2g}$$\n\nBy <u>conservation of energy</u>, this equals the kinetic energy gained:\n\n$$\\boxed{\\text{KE} = \\tfrac12mv^2}$$\n\n<mark>The kinetic energy formula is just the falling energy written in terms of speed.</mark>\n\n:::tip Your answer must contain\n- $h = v^2/2g$\n- PE lost $= mgh$\n- equate and simplify to $\\tfrac12mv^2$\n:::\n\n**Marks are lost for:** starting from $\\tfrac12mv^2$ and working backwards.",
+    "model_answer": "**Given:** mass $m$ falls from rest through $h$ with acceleration $g$<br>**To find:** the kinetic energy gained\n\n**Solution:**\n\n$$v^2 = 2gh \\;\\Rightarrow\\; h = \\frac{v^2}{2g}$$\n\nPotential energy lost:\n\n$$mgh = mg\\cdot\\frac{v^2}{2g}$$\n\nBy <u>conservation of energy</u>, this equals the kinetic energy gained:\n\n$$\\boxed{\\text{KE} = \\tfrac12mv^2}$$\n\n<mark>The kinetic energy formula is just the falling energy written in terms of speed.</mark>\n\n:::tip A complete answer shows\n- $h = v^2/2g$\n- PE lost $= mgh$\n- equate and simplify to $\\tfrac12mv^2$\n:::\n\n**Where people slip:** starting from $\\tfrac12mv^2$ and working backwards.",
     "scheme": [
       {
         "step": "h = v²/2g",
@@ -354,7 +354,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "A load of 60 kg is to be raised 3 m by pushing it up a smooth ramp 12 m long. Using energy only (no force components), find the force needed and the work done. Why does the ramp not save any work? ($g = 9.8$ m/s²)",
-    "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $m = 60$ kg, $h = 3$ m, $L = 12$ m<br>**To find:** force $F$ and work $W$\n\n**Formula:** $F\\times L = mg\\times h$\n\n$$F = \\frac{60\\times9.8\\times3}{12} = 147\\ \\text{N}$$\n\n$$\\boxed{W = F L = 147\\times12 = 1764\\ \\text{J}}$$\n\nThis equals $mgh = 1764$ J. <mark>The ramp lowers the force but lengthens the distance; the work, weight × height, is the same.</mark>\n\n:::tip Your answer must contain\n- $F = mgh/L = 147$ N\n- work $= 1764$ J $= mgh$\n- force traded for distance\n:::\n\n**Marks are lost for:** dividing by the height instead of the length.",
+    "model_answer": "**Given:** $m = 60$ kg, $h = 3$ m, $L = 12$ m<br>**To find:** force $F$ and work $W$\n\n**Formula:** $F\\times L = mg\\times h$\n\n$$F = \\frac{60\\times9.8\\times3}{12} = 147\\ \\text{N}$$\n\n$$\\boxed{W = F L = 147\\times12 = 1764\\ \\text{J}}$$\n\nThis equals $mgh = 1764$ J. <mark>The ramp lowers the force but lengthens the distance; the work, weight × height, is the same.</mark>\n\n:::tip A complete answer shows\n- $F = mgh/L = 147$ N\n- work $= 1764$ J $= mgh$\n- force traded for distance\n:::\n\n**Where people slip:** dividing by the height instead of the length.",
     "scheme": [
       {
         "step": "F = mgh/L = 147 N",
@@ -379,7 +379,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "Explain why a pendulum, once set swinging, keeps rising to nearly the same height, and why it slowly stops. Where does its energy go?",
-    "model_answer": "*How much to write: five lines · 4 minutes*\n\nAt the top of the swing the bob is at rest: all its energy is <u>potential</u>. At the bottom it is moving fastest: all is <u>kinetic</u>. In between they share it, and the <mark>sum stays the same</mark>, so it climbs back to nearly the same height.\n\nIt slowly stops because air drag and friction at the pivot turn a little energy each swing into <u>heat</u>: random jiggling of air molecules and pivot atoms. The total energy is still conserved.\n\n:::tip Your answer must contain\n- PE at the ends, KE at the bottom\n- total constant, so same height\n- losses as heat, total still conserved\n:::\n\n**Marks are lost for:** saying energy is destroyed by friction.",
+    "model_answer": "At the top of the swing the bob is at rest: all its energy is <u>potential</u>. At the bottom it is moving fastest: all is <u>kinetic</u>. In between they share it, and the <mark>sum stays the same</mark>, so it climbs back to nearly the same height.\n\nIt slowly stops because air drag and friction at the pivot turn a little energy each swing into <u>heat</u>: random jiggling of air molecules and pivot atoms. The total energy is still conserved.\n\n:::tip A complete answer shows\n- PE at the ends, KE at the bottom\n- total constant, so same height\n- losses as heat, total still conserved\n:::\n\n**Where people slip:** saying energy is destroyed by friction.",
     "scheme": [
       {
         "step": "PE ↔ KE exchange",
@@ -404,7 +404,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "A car of 1 tonne burns 1 kg of petrol (about $4.6\\times10^7$ J of chemical energy). By how much does the mass of the car-plus-exhaust system change? Comment on whether we could ever weigh this.",
-    "model_answer": "*How much to write: four lines · 3 minutes*\n\n**Given:** $E = 4.6\\times10^7$ J<br>**To find:** $\\Delta m$\n\n**Formula:** $\\Delta m = E/c^2$\n\n$$\\Delta m = \\frac{4.6\\times10^7}{9.0\\times10^{16}}$$\n\n$$\\boxed{\\Delta m \\approx 5\\times10^{-10}\\ \\text{kg}}$$\n\nAbout half a microgram out of more than a tonne: <mark>far too small to weigh</mark>, which is why chemistry seems to conserve mass exactly.\n\n:::tip Your answer must contain\n- $\\Delta m = E/c^2$\n- $5\\times10^{-10}$ kg\n- too small to detect\n:::\n\n**Marks are lost for:** using $c$ instead of $c^2$.",
+    "model_answer": "**Given:** $E = 4.6\\times10^7$ J<br>**To find:** $\\Delta m$\n\n**Formula:** $\\Delta m = E/c^2$\n\n$$\\Delta m = \\frac{4.6\\times10^7}{9.0\\times10^{16}}$$\n\n$$\\boxed{\\Delta m \\approx 5\\times10^{-10}\\ \\text{kg}}$$\n\nAbout half a microgram out of more than a tonne: <mark>far too small to weigh</mark>, which is why chemistry seems to conserve mass exactly.\n\n:::tip A complete answer shows\n- $\\Delta m = E/c^2$\n- $5\\times10^{-10}$ kg\n- too small to detect\n:::\n\n**Where people slip:** using $c$ instead of $c^2$.",
     "scheme": [
       {
         "step": "Δm = E/c²",
@@ -429,7 +429,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "Explain Feynman's argument that no machine can lift a weight higher than a reversible machine can, with the same falling weight. Then use it to show that a reversible lever with arms 1 m and 3 m can balance 300 N against 100 N.",
-    "model_answer": "*How much to write: about one page · 10 minutes*\n\n**The argument:**\n\n1. Suppose machine A lifts a weight <u>higher</u> than reversible machine B does, using the same falling weight.\n2. Run A forwards: the weight goes up extra high.\n3. Run B <u>backwards</u>: lowering the lifted weight by B's amount restores the falling weight to where it started.\n4. Now everything is as at the start except one weight is left higher: <mark>height has been gained for nothing</mark>.\n5. Repeating this gives <u>perpetual motion</u>, which never happens. So A cannot exist.\n\n**The lever:** tip it so that the 300 N end (1 m arm) rises $h$; the 100 N end (3 m arm) falls $3h$.\n\n$$300\\times h = 100\\times3h$$\n\nWeight × height is unchanged, so <u>the lever balances</u>.\n\n:::tip Your answer must contain\n- suppose a better machine\n- run it forwards, the reversible one backwards\n- net lift for nothing = perpetual motion\n- conclusion\n- lever: $300h = 100\\times3h$\n:::\n\n**Marks are lost for:** using torques instead of the energy argument asked for.",
+    "model_answer": "**The argument:**\n\n1. Suppose machine A lifts a weight <u>higher</u> than reversible machine B does, using the same falling weight.\n2. Run A forwards: the weight goes up extra high.\n3. Run B <u>backwards</u>: lowering the lifted weight by B's amount restores the falling weight to where it started.\n4. Now everything is as at the start except one weight is left higher: <mark>height has been gained for nothing</mark>.\n5. Repeating this gives <u>perpetual motion</u>, which never happens. So A cannot exist.\n\n**The lever:** tip it so that the 300 N end (1 m arm) rises $h$; the 100 N end (3 m arm) falls $3h$.\n\n$$300\\times h = 100\\times3h$$\n\nWeight × height is unchanged, so <u>the lever balances</u>.\n\n:::tip A complete answer shows\n- suppose a better machine\n- run it forwards, the reversible one backwards\n- net lift for nothing = perpetual motion\n- conclusion\n- lever: $300h = 100\\times3h$\n:::\n\n**Where people slip:** using torques instead of the energy argument asked for.",
     "scheme": [
       {
         "step": "Suppose a better machine A",
@@ -462,7 +462,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "A spring of constant 800 N/m is compressed 10 cm and used to fire a 50 g ball straight up. Ignoring air and friction, find (a) the energy stored, (b) the launch speed, (c) the greatest height, (d) the speed at half that height. ($g = 9.8$ m/s²)",
-    "model_answer": "*How much to write: about one page · 10 minutes*\n\n**Given:** $k = 800$ N/m, $x = 0.10$ m, $m = 0.050$ kg<br>**To find:** $E$, $v_0$, $H$, $v$ at $H/2$\n\n**(a)** $$E = \\tfrac12kx^2 = \\tfrac12\\times800\\times0.10^2 = 4.0\\ \\text{J}$$\n\n**(b)** $$\\tfrac12mv_0^2 = 4.0$$\n\n$$v_0 = \\sqrt{\\frac{2\\times4.0}{0.050}} = 12.6\\ \\text{m/s}$$\n\n**(c)** $$mgH = 4.0$$\n\n$$H = \\frac{4.0}{0.050\\times9.8} = 8.2\\ \\text{m}$$\n\n**(d)** At $H/2$, half the energy is still kinetic:\n\n$$\\tfrac12mv^2 = 2.0\\ \\text{J}$$\n\n$$\\boxed{v = \\frac{v_0}{\\sqrt2} \\approx 8.9\\ \\text{m/s}}$$\n\n<mark>Spring energy becomes kinetic, then potential: one total all the way.</mark>\n\n:::tip Your answer must contain\n- $E = 4.0$ J\n- $v_0 \\approx 12.6$ m/s\n- $H \\approx 8.2$ m\n- half the energy kinetic at $H/2$\n- $v \\approx 8.9$ m/s\n:::\n\n**Marks are lost for:** leaving x in cm or m in grams.",
+    "model_answer": "**Given:** $k = 800$ N/m, $x = 0.10$ m, $m = 0.050$ kg<br>**To find:** $E$, $v_0$, $H$, $v$ at $H/2$\n\n**(a)** $$E = \\tfrac12kx^2 = \\tfrac12\\times800\\times0.10^2 = 4.0\\ \\text{J}$$\n\n**(b)** $$\\tfrac12mv_0^2 = 4.0$$\n\n$$v_0 = \\sqrt{\\frac{2\\times4.0}{0.050}} = 12.6\\ \\text{m/s}$$\n\n**(c)** $$mgH = 4.0$$\n\n$$H = \\frac{4.0}{0.050\\times9.8} = 8.2\\ \\text{m}$$\n\n**(d)** At $H/2$, half the energy is still kinetic:\n\n$$\\tfrac12mv^2 = 2.0\\ \\text{J}$$\n\n$$\\boxed{v = \\frac{v_0}{\\sqrt2} \\approx 8.9\\ \\text{m/s}}$$\n\n<mark>Spring energy becomes kinetic, then potential: one total all the way.</mark>\n\n:::tip A complete answer shows\n- $E = 4.0$ J\n- $v_0 \\approx 12.6$ m/s\n- $H \\approx 8.2$ m\n- half the energy kinetic at $H/2$\n- $v \\approx 8.9$ m/s\n:::\n\n**Where people slip:** leaving x in cm or m in grams.",
     "scheme": [
       {
         "step": "E = ½kx² = 4.0 J",
@@ -495,7 +495,7 @@
     "stars": 2,
     "label": "Estimate-style",
     "stem": "Estimate how many rotis (about 100 kcal each) a 70 kg trekker must eat to supply the work of climbing 1000 m, if muscles turn 25 % of food energy into work. State your assumptions. (1 kcal = 4184 J, $g = 9.8$ m/s²)",
-    "model_answer": "*How much to write: about one page · 8 minutes*\n\n**Given:** $m = 70$ kg, $h = 1000$ m, efficiency 25 %, one roti 100 kcal<br>**To find:** number of rotis\n\n**Assumptions:** only the work against gravity counts; walking on the level and body heat at rest are ignored.\n\n**Work against gravity:**\n\n$$W = mgh = 70\\times9.8\\times1000$$\n\n$$W = 6.86\\times10^5\\ \\text{J}$$\n\n**Food energy needed:**\n\n$$E = \\frac{W}{0.25} = 2.74\\times10^6\\ \\text{J}$$\n\n$$E = \\frac{2.74\\times10^6}{4184} \\approx 656\\ \\text{kcal}$$\n\n$$\\boxed{\\text{about 7 rotis}}$$\n\n<mark>A real trek needs more, because walking and keeping warm also use energy.</mark>\n\n:::tip Your answer must contain\n- assumptions stated\n- $mgh \\approx 6.9\\times10^5$ J\n- divide by 0.25\n- convert to kcal\n- about 7 rotis\n:::\n\n**Marks are lost for:** forgetting the efficiency.",
+    "model_answer": "**Given:** $m = 70$ kg, $h = 1000$ m, efficiency 25 %, one roti 100 kcal<br>**To find:** number of rotis\n\n**Assumptions:** only the work against gravity counts; walking on the level and body heat at rest are ignored.\n\n**Work against gravity:**\n\n$$W = mgh = 70\\times9.8\\times1000$$\n\n$$W = 6.86\\times10^5\\ \\text{J}$$\n\n**Food energy needed:**\n\n$$E = \\frac{W}{0.25} = 2.74\\times10^6\\ \\text{J}$$\n\n$$E = \\frac{2.74\\times10^6}{4184} \\approx 656\\ \\text{kcal}$$\n\n$$\\boxed{\\text{about 7 rotis}}$$\n\n<mark>A real trek needs more, because walking and keeping warm also use energy.</mark>\n\n:::tip A complete answer shows\n- assumptions stated\n- $mgh \\approx 6.9\\times10^5$ J\n- divide by 0.25\n- convert to kcal\n- about 7 rotis\n:::\n\n**Where people slip:** forgetting the efficiency.",
     "scheme": [
       {
         "step": "Assumptions stated",
@@ -570,7 +570,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $mgh = 1000\\times9.8\\times50 =$ <mark>$4.9\\times10^5$ J</mark>.\n\n**(ii)** $P = \\dfrac{mgh}{t} = 2\\times10^5\\times9.8\\times50 = 9.8\\times10^7$ W $\\approx 98$ MW.\n\n**(iii)** The rest becomes <u>heat</u> in the machinery and water, <u>sound</u>, and the <u>kinetic energy</u> of water leaving the turbines. Energy is conserved in total; only part ends up electrical.\n\n:::tip Your answer must contain\n- $4.9\\times10^5$ J\n- about 98 MW\n- named losses and conservation of the total\n:::\n\n**Marks are lost for:** saying the lost energy is destroyed.",
+    "model_answer": "**(i)** $mgh = 1000\\times9.8\\times50 =$ <mark>$4.9\\times10^5$ J</mark>.\n\n**(ii)** $P = \\dfrac{mgh}{t} = 2\\times10^5\\times9.8\\times50 = 9.8\\times10^7$ W $\\approx 98$ MW.\n\n**(iii)** The rest becomes <u>heat</u> in the machinery and water, <u>sound</u>, and the <u>kinetic energy</u> of water leaving the turbines. Energy is conserved in total; only part ends up electrical.\n\n:::tip A complete answer shows\n- $4.9\\times10^5$ J\n- about 98 MW\n- named losses and conservation of the total\n:::\n\n**Where people slip:** saying the lost energy is destroyed.",
     "hint": "Power is the PE lost by the water each second."
   },
   {
@@ -623,7 +623,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $v = \\sqrt{2gh} = \\sqrt{2\\times9.8\\times0.8} =$ <mark>3.96 m/s</mark>.\n\n**(ii)** The seat has fallen 0.4 m: $v = \\sqrt{2\\times9.8\\times0.4} = 2.8$ m/s.\n\n**(iii)** Height falls from 0.8 m to 0.6 m, so $\\dfrac{0.2}{0.8} = 25\\%$ of the energy has gone, into <u>heat</u> from air drag and friction at the pivots.\n\n:::tip Your answer must contain\n- 3.96 m/s\n- 2.8 m/s, using the height fallen\n- 25 % into heat\n:::\n\n**Marks are lost for:** using 0.4 m measured from the top in part (ii).",
+    "model_answer": "**(i)** $v = \\sqrt{2gh} = \\sqrt{2\\times9.8\\times0.8} =$ <mark>3.96 m/s</mark>.\n\n**(ii)** The seat has fallen 0.4 m: $v = \\sqrt{2\\times9.8\\times0.4} = 2.8$ m/s.\n\n**(iii)** Height falls from 0.8 m to 0.6 m, so $\\dfrac{0.2}{0.8} = 25\\%$ of the energy has gone, into <u>heat</u> from air drag and friction at the pivots.\n\n:::tip A complete answer shows\n- 3.96 m/s\n- 2.8 m/s, using the height fallen\n- 25 % into heat\n:::\n\n**Where people slip:** using 0.4 m measured from the top in part (ii).",
     "hint": "Use the height fallen from the release point each time."
   },
   {
@@ -676,7 +676,59 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $\\text{KE} = \\tfrac12\\times1200\\times25^2 = 3.75\\times10^5$ J.\n\n**(ii)** The brakes turn it into <u>heat</u>: the discs get hot.\n\n**(iii)** $h = \\dfrac{v^2}{2g} = \\dfrac{625}{19.6} \\approx$ <mark>31.9 m</mark>, a ten-storey fall. At 50 m/s the KE is <u>four times</u> as large, $1.5\\times10^6$ J.\n\n:::tip Your answer must contain\n- $3.75\\times10^5$ J\n- heat in the brakes\n- 31.9 m and four times\n:::\n\n**Marks are lost for:** saying twice the speed doubles the energy.",
+    "model_answer": "**(i)** $\\text{KE} = \\tfrac12\\times1200\\times25^2 = 3.75\\times10^5$ J.\n\n**(ii)** The brakes turn it into <u>heat</u>: the discs get hot.\n\n**(iii)** $h = \\dfrac{v^2}{2g} = \\dfrac{625}{19.6} \\approx$ <mark>31.9 m</mark>, a ten-storey fall. At 50 m/s the KE is <u>four times</u> as large, $1.5\\times10^6$ J.\n\n:::tip A complete answer shows\n- $3.75\\times10^5$ J\n- heat in the brakes\n- 31.9 m and four times\n:::\n\n**Where people slip:** saying twice the speed doubles the energy.",
     "hint": "KE = ½mv²; for the height, mass cancels."
+  },
+  {
+    "id": "fy1-4-q29",
+    "chapter": "ch-04",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Estimate-style",
+    "stem": "A **60 kg** student eats a chocolate bar labelled **240 kcal** (about **1000 kJ**). Muscles turn about **25 %** of food energy into mechanical work; the rest becomes heat. One storey is **3 m**. Use conservation of energy to find out what that bar is worth.",
+    "parts": [
+      {
+        "stem": "Find the gravitational potential energy gained in climbing one storey.",
+        "marks": 1,
+        "model_answer": "$mgh = 60 \\times 9.8 \\times 3 = 1764$ J."
+      },
+      {
+        "stem": "How many storeys could the bar lift you, and how high is that?",
+        "marks": 1,
+        "model_answer": "$0.25 \\times 1.0\\times10^6/1764 \\approx 140$ storeys, about 430 m."
+      },
+      {
+        "stem": "Where does the other 75 % go, and what does that tell you about how you feel after climbing?",
+        "marks": 1,
+        "model_answer": "Into heat in the body, which is why you get hot and sweat long before you run out of energy."
+      },
+      {
+        "stem": "What does conservation of energy say, and not say, about losing weight by climbing stairs?",
+        "marks": 1,
+        "model_answer": "The books must balance, but the exchange rate is poor: one bar ≈ 140 storeys. It says nothing about appetite or how the body stores energy."
+      }
+    ],
+    "model_answer": "**Approach:** energy bookkeeping: chemical energy in → mechanical work out (25 %) plus heat (75 %).\n\n**Given:** $m = 60$ kg, 1000 kJ, efficiency 0.25, $h = 3$ m per storey<br>**To find:** storeys and height\n\n**Model:** $g = 9.8$ m/s²; ignore the energy of moving legs and arms (it also becomes heat).\n\n**Solution:**\n\n$$\\begin{aligned}E_\\text{storey} &= mgh \\\\ &= 60 \\times 9.8 \\times 3 \\\\ &= 1764\\ \\text{J}\\end{aligned}$$\n\n$$\\begin{aligned}W &= 0.25 \\times 1.0\\times10^6 \\\\ &= 2.5\\times10^5\\ \\text{J}\\end{aligned}$$\n\n$$n = \\frac{2.5\\times10^5}{1764} = 142$$\n\n$$\\boxed{\\approx 140\\ \\text{storeys} \\approx 430\\ \\text{m}}$$\n\n**Check:** taller than most skyscrapers, from one snack: food energy is concentrated, as the eV-scale chemistry of Lecture 2 suggests.\n\n:::tip A complete answer shows\n- $mgh$ per storey with units\n- <mark>only a quarter of food energy becomes work; the rest is heat</mark>\n- a check that the answer is the right size\n:::\n\n**Where people slip:** using all 1000 kJ as work, or mixing kcal and kJ (1 kcal = 4.18 kJ).\n\n**Going further:** a resting body uses about 100 W. How long does the same bar keep you alive sitting still? (About three hours.) Compare with the climb.",
+    "scheme": [
+      {
+        "step": "mgh = 1764 J per storey",
+        "marks": 1
+      },
+      {
+        "step": "About 140 storeys, about 430 m",
+        "marks": 1
+      },
+      {
+        "step": "75 % as heat; link to getting hot",
+        "marks": 1
+      },
+      {
+        "step": "What energy conservation does and does not say",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the work in one storey, then ask how much of the bar actually becomes work.",
+    "topic": "First principles: how far a chocolate bar can lift you"
   }
 ]

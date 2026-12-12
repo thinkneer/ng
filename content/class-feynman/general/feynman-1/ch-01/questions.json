@@ -245,7 +245,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "State the atomic hypothesis. Why did Feynman choose it as the single most useful sentence to pass on?",
-    "model_answer": "*How much to write: three lines · 2 minutes*\n\n<u>All things are made of atoms</u>, small particles in <u>perpetual motion</u>, that <u>attract</u> each other when a little distance apart and <u>repel</u> when squeezed together.\n\n<mark>It packs the most information into the fewest words</mark>: with a little imagination and thinking it explains heat, pressure, the states of matter, evaporation, dissolving and chemistry.\n\n:::tip Your answer must contain\n- all three parts: motion, attraction at a distance, repulsion when squeezed\n- why it is so useful: it explains many everyday facts\n:::\n\n**Marks are lost for:** leaving out the repulsion or the perpetual motion.",
+    "model_answer": "<u>All things are made of atoms</u>, small particles in <u>perpetual motion</u>, that <u>attract</u> each other when a little distance apart and <u>repel</u> when squeezed together.\n\n<mark>It packs the most information into the fewest words</mark>: with a little imagination and thinking it explains heat, pressure, the states of matter, evaporation, dissolving and chemistry.\n\n:::tip A complete answer shows\n- all three parts: motion, attraction at a distance, repulsion when squeezed\n- why it is so useful: it explains many everyday facts\n:::\n\n**Where people slip:** leaving out the repulsion or the perpetual motion.",
     "scheme": [
       {
         "step": "Hypothesis with motion, attraction and repulsion",
@@ -266,7 +266,7 @@
     "stars": 2,
     "label": "Estimate-style",
     "stem": "Estimate the number of molecules in a raindrop of mass 0.05 g. ($M = 18$ g/mol, $N_A = 6.02\\times10^{23}$ mol⁻¹)",
-    "model_answer": "*How much to write: two lines · 2 minutes*\n\n$$n = \\frac{0.05}{18} = 2.78\\times10^{-3}\\ \\text{mol}$$\n\n$$N = nN_A = 2.78\\times10^{-3}\\times6.02\\times10^{23}$$\n\n$$\\boxed{N \\approx 1.7\\times10^{21}\\ \\text{molecules}}$$\n\n:::tip Your answer must contain\n- moles from mass ÷ molar mass\n- multiply by Avogadro's number\n:::\n\n**Marks are lost for:** dividing by $N_A$ instead of multiplying.",
+    "model_answer": "$$n = \\frac{0.05}{18} = 2.78\\times10^{-3}\\ \\text{mol}$$\n\n$$N = nN_A = 2.78\\times10^{-3}\\times6.02\\times10^{23}$$\n\n$$\\boxed{N \\approx 1.7\\times10^{21}\\ \\text{molecules}}$$\n\n:::tip A complete answer shows\n- moles from mass ÷ molar mass\n- multiply by Avogadro's number\n:::\n\n**Where people slip:** dividing by $N_A$ instead of multiplying.",
     "scheme": [
       {
         "step": "n = 2.78 × 10⁻³ mol",
@@ -287,7 +287,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "Why does blowing on a cup of hot tea cool it faster? Give two reasons in terms of molecules.",
-    "model_answer": "*How much to write: two to three lines · 2 minutes*\n\n1. Blowing <u>carries away the vapour</u> above the tea, so fewer water molecules return to the surface and <mark>net evaporation increases</mark>.\n2. Each escaping molecule is one of the <u>fastest</u>; losing more of them lowers the average energy of those left, so the tea cools faster.\n\n:::tip Your answer must contain\n- vapour removed, so less return\n- fastest molecules leave, average energy falls\n:::\n\n**Marks are lost for:** \"the breath is cold\" as the only reason.",
+    "model_answer": "1. Blowing <u>carries away the vapour</u> above the tea, so fewer water molecules return to the surface and <mark>net evaporation increases</mark>.\n2. Each escaping molecule is one of the <u>fastest</u>; losing more of them lowers the average energy of those left, so the tea cools faster.\n\n:::tip A complete answer shows\n- vapour removed, so less return\n- fastest molecules leave, average energy falls\n:::\n\n**Where people slip:** \"the breath is cold\" as the only reason.",
     "scheme": [
       {
         "step": "Vapour removed, less return, more net evaporation",
@@ -308,7 +308,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "Find the rms speed of oxygen molecules ($M = 32$ g/mol) at 300 K. ($R = 8.314$ J/mol K)",
-    "model_answer": "*How much to write: two lines · 2 minutes*\n\n$$v_\\text{rms} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3\\times8.314\\times300}{0.032}}$$\n\n$$\\boxed{v_\\text{rms} \\approx 484\\ \\text{m/s}}$$\n\n:::tip Your answer must contain\n- $M$ in <u>kg/mol</u> (0.032)\n- answer with unit\n:::\n\n**Marks are lost for:** using $M = 32$, which gives about 15 m/s.",
+    "model_answer": "$$v_\\text{rms} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3\\times8.314\\times300}{0.032}}$$\n\n$$\\boxed{v_\\text{rms} \\approx 484\\ \\text{m/s}}$$\n\n:::tip A complete answer shows\n- $M$ in <u>kg/mol</u> (0.032)\n- answer with unit\n:::\n\n**Where people slip:** using $M = 32$, which gives about 15 m/s.",
     "scheme": [
       {
         "step": "Formula with M = 0.032 kg/mol",
@@ -329,7 +329,7 @@
     "stars": 3,
     "label": "Estimate-style",
     "stem": "Estimate the distance between neighbouring molecules in liquid water. (Density 1000 kg/m³, $M = 18$ g/mol, $N_A = 6.02\\times10^{23}$ mol⁻¹)",
-    "model_answer": "*How much to write: six lines · 4 minutes*\n\n**Given:** $\\rho = 1000$ kg/m³, $M = 0.018$ kg/mol, $N_A = 6.02\\times10^{23}$ mol⁻¹<br>**To find:** spacing $d$\n\n**Idea:** each molecule occupies a small cube of side $d$, so $d^3$ is the <u>volume per molecule</u>.\n\n$$d^3 = \\frac{M}{\\rho N_A} = \\frac{0.018}{1000\\times6.02\\times10^{23}}$$\n\n$$d^3 = 2.99\\times10^{-29}\\ \\text{m}^3$$\n\n$$\\boxed{d \\approx 3.1\\times10^{-10}\\ \\text{m}}$$\n\n<mark>About 3 ångströms</mark>, which matches the size of a water molecule: in a liquid the molecules touch.\n\n:::tip Your answer must contain\n- volume per molecule $= M/(\\rho N_A)$\n- the cube root\n- answer in m (or Å) with a comment\n:::\n\n**Marks are lost for:** forgetting the cube root; M in grams.",
+    "model_answer": "**Given:** $\\rho = 1000$ kg/m³, $M = 0.018$ kg/mol, $N_A = 6.02\\times10^{23}$ mol⁻¹<br>**To find:** spacing $d$\n\n**Idea:** each molecule occupies a small cube of side $d$, so $d^3$ is the <u>volume per molecule</u>.\n\n$$d^3 = \\frac{M}{\\rho N_A} = \\frac{0.018}{1000\\times6.02\\times10^{23}}$$\n\n$$d^3 = 2.99\\times10^{-29}\\ \\text{m}^3$$\n\n$$\\boxed{d \\approx 3.1\\times10^{-10}\\ \\text{m}}$$\n\n<mark>About 3 ångströms</mark>, which matches the size of a water molecule: in a liquid the molecules touch.\n\n:::tip A complete answer shows\n- volume per molecule $= M/(\\rho N_A)$\n- the cube root\n- answer in m (or Å) with a comment\n:::\n\n**Where people slip:** forgetting the cube root; M in grams.",
     "scheme": [
       {
         "step": "Volume per molecule = M/(ρN_A)",
@@ -354,7 +354,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "With a labelled sketch, explain why pushing a piston quickly into a cylinder of gas heats the gas, and why letting the piston move out slowly cools it.",
-    "model_answer": "*How much to write: six to eight lines and a sketch · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Cylinder with gas molecules and a piston being pushed in\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M15,20 H220 M15,100 H220 M15,20 V100\" stroke-width=\"2\"/><rect x=\"200\" y=\"21\" width=\"10\" height=\"78\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M210,60 H260 M240,52 L232,60 L240,68\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"60\" cy=\"45\" r=\"4\"/><circle cx=\"110\" cy=\"80\" r=\"4\"/><circle cx=\"170\" cy=\"50\" r=\"4\"/></g><path d=\"M170,50 L195,58 M195,64 L160,80\" class=\"u\"/><text x=\"265\" y=\"40\" fill=\"currentColor\" stroke=\"none\">push</text><text x=\"20\" y=\"115\" fill=\"currentColor\" stroke=\"none\">molecule leaves faster</text></svg>\n<figcaption>Piston pushed in: a molecule bounces back faster.</figcaption>\n</figure>\n\n- The gas presses on the piston because <u>molecules keep hitting it</u> and bouncing back.\n- If the piston is <u>moving in</u>, each molecule that hits it bounces back <mark>faster than it came</mark>, like a ball off a moving bat.\n- Faster molecules mean a larger average kinetic energy, which is a <u>higher temperature</u>.\n- If the piston moves <u>out</u> slowly, molecules bounce off a retreating surface and come back slower, so the gas cools.\n\n:::tip Your answer must contain\n- pressure as molecular hits\n- moving piston changes the rebound speed\n- speed linked to temperature, both directions\n:::\n\n**Marks are lost for:** saying \"squeezing makes friction\"; no link between speed and temperature.",
+    "model_answer": "<figure class=\"fig\">\n<svg viewBox=\"0 0 300 120\" role=\"img\" aria-label=\"Cylinder with gas molecules and a piston being pushed in\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M15,20 H220 M15,100 H220 M15,20 V100\" stroke-width=\"2\"/><rect x=\"200\" y=\"21\" width=\"10\" height=\"78\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M210,60 H260 M240,52 L232,60 L240,68\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"60\" cy=\"45\" r=\"4\"/><circle cx=\"110\" cy=\"80\" r=\"4\"/><circle cx=\"170\" cy=\"50\" r=\"4\"/></g><path d=\"M170,50 L195,58 M195,64 L160,80\" class=\"u\"/><text x=\"265\" y=\"40\" fill=\"currentColor\" stroke=\"none\">push</text><text x=\"20\" y=\"115\" fill=\"currentColor\" stroke=\"none\">molecule leaves faster</text></svg>\n<figcaption>Piston pushed in: a molecule bounces back faster.</figcaption>\n</figure>\n\n- The gas presses on the piston because <u>molecules keep hitting it</u> and bouncing back.\n- If the piston is <u>moving in</u>, each molecule that hits it bounces back <mark>faster than it came</mark>, like a ball off a moving bat.\n- Faster molecules mean a larger average kinetic energy, which is a <u>higher temperature</u>.\n- If the piston moves <u>out</u> slowly, molecules bounce off a retreating surface and come back slower, so the gas cools.\n\n:::tip A complete answer shows\n- pressure as molecular hits\n- moving piston changes the rebound speed\n- speed linked to temperature, both directions\n:::\n\n**Where people slip:** saying \"squeezing makes friction\"; no link between speed and temperature.",
     "scheme": [
       {
         "step": "Pressure from molecular hits, with sketch",
@@ -379,7 +379,7 @@
     "stars": 2,
     "label": "Estimate-style",
     "stem": "At 100 °C and 1 atm, liquid water has a density of 958 kg/m³ and steam 0.598 kg/m³. How many times larger is the volume of steam than the same mass of water, and how many times farther apart are the molecules in steam?",
-    "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $\\rho_\\text{w} = 958$, $\\rho_\\text{s} = 0.598$ kg/m³<br>**To find:** volume ratio and spacing ratio\n\nSame mass, so volume $\\propto 1/\\rho$:\n\n$$\\frac{V_\\text{s}}{V_\\text{w}} = \\frac{958}{0.598} \\approx 1600$$\n\nSpacing $\\propto$ (volume per molecule)$^{1/3}$:\n\n$$\\frac{d_\\text{s}}{d_\\text{w}} = 1600^{1/3}$$\n\n$$\\boxed{d_\\text{s} \\approx 11.7\\,d_\\text{w}}$$\n\n<mark>Steam molecules are about 12 molecule-widths apart</mark>, so they fly freely between collisions.\n\n:::tip Your answer must contain\n- volume ratio from the density ratio\n- spacing ratio as the cube root\n:::\n\n**Marks are lost for:** giving 1600 as the spacing ratio.",
+    "model_answer": "**Given:** $\\rho_\\text{w} = 958$, $\\rho_\\text{s} = 0.598$ kg/m³<br>**To find:** volume ratio and spacing ratio\n\nSame mass, so volume $\\propto 1/\\rho$:\n\n$$\\frac{V_\\text{s}}{V_\\text{w}} = \\frac{958}{0.598} \\approx 1600$$\n\nSpacing $\\propto$ (volume per molecule)$^{1/3}$:\n\n$$\\frac{d_\\text{s}}{d_\\text{w}} = 1600^{1/3}$$\n\n$$\\boxed{d_\\text{s} \\approx 11.7\\,d_\\text{w}}$$\n\n<mark>Steam molecules are about 12 molecule-widths apart</mark>, so they fly freely between collisions.\n\n:::tip A complete answer shows\n- volume ratio from the density ratio\n- spacing ratio as the cube root\n:::\n\n**Where people slip:** giving 1600 as the spacing ratio.",
     "scheme": [
       {
         "step": "Volume ratio = 958/0.598 ≈ 1600",
@@ -404,7 +404,7 @@
     "stars": 2,
     "label": "Lecture-style",
     "stem": "A runner loses 300 g of sweat by evaporation in one hour. Taking $L = 2.4\\times10^6$ J/kg, find the rate of heat loss by evaporation and explain why evaporation cools.",
-    "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $m = 0.3$ kg, $L = 2.4\\times10^6$ J/kg, $t = 3600$ s<br>**To find:** cooling power $P$\n\n$$\\begin{aligned}Q &= mL = 0.3\\times2.4\\times10^6 \\\\ &= 7.2\\times10^5\\ \\text{J}\\end{aligned}$$\n\n$$P = \\frac{Q}{t} = \\frac{7.2\\times10^5}{3600}$$\n\n$$\\boxed{P = 200\\ \\text{W}}$$\n\n**Why it cools:** only the <u>fastest</u> water molecules escape from the skin; <mark>the average energy of those left falls</mark>, so the skin and remaining sweat are cooler.\n\n:::tip Your answer must contain\n- $Q = mL$ with m in kg\n- power = energy ÷ time in seconds\n- the fastest-molecules reason\n:::\n\n**Marks are lost for:** time in minutes or hours; m in grams.",
+    "model_answer": "**Given:** $m = 0.3$ kg, $L = 2.4\\times10^6$ J/kg, $t = 3600$ s<br>**To find:** cooling power $P$\n\n$$\\begin{aligned}Q &= mL = 0.3\\times2.4\\times10^6 \\\\ &= 7.2\\times10^5\\ \\text{J}\\end{aligned}$$\n\n$$P = \\frac{Q}{t} = \\frac{7.2\\times10^5}{3600}$$\n\n$$\\boxed{P = 200\\ \\text{W}}$$\n\n**Why it cools:** only the <u>fastest</u> water molecules escape from the skin; <mark>the average energy of those left falls</mark>, so the skin and remaining sweat are cooler.\n\n:::tip A complete answer shows\n- $Q = mL$ with m in kg\n- power = energy ÷ time in seconds\n- the fastest-molecules reason\n:::\n\n**Where people slip:** time in minutes or hours; m in grams.",
     "scheme": [
       {
         "step": "Q = mL = 7.2 × 10⁵ J",
@@ -429,7 +429,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "Show that the pressure of a gas is $p = \\tfrac13\\rho\\,v_\\text{rms}^2$, starting from molecules bouncing in a cube of side $L$. Then find $v_\\text{rms}$ for nitrogen at 1 atm (101 325 Pa) where its density is 1.14 kg/m³.",
-    "model_answer": "*How much to write: about one page · 12 minutes*\n\n**Derivation.** A molecule of mass $m$ with x-velocity $v_x$ hits the wall and bounces back, so its momentum changes by $2mv_x$. It returns to the same wall after travelling $2L$:\n\n$$\\Delta t = \\frac{2L}{v_x}$$\n\n$$F_1 = \\frac{2mv_x}{2L/v_x} = \\frac{mv_x^2}{L}$$\n\nFor $N$ molecules, $F = \\dfrac{Nm\\overline{v_x^2}}{L}$ and pressure $p = F/L^2$:\n\n$$p = \\frac{Nm\\,\\overline{v_x^2}}{V}$$\n\nNo direction is special, so $\\overline{v_x^2} = \\overline{v_y^2} = \\overline{v_z^2} = \\tfrac13 v_\\text{rms}^2$, and $Nm/V = \\rho$:\n\n$$\\boxed{p = \\tfrac13\\rho\\,v_\\text{rms}^2}$$\n\n**Given:** $p = 101\\,325$ Pa, $\\rho = 1.14$ kg/m³<br>**To find:** $v_\\text{rms}$\n\n$$v_\\text{rms} = \\sqrt{\\frac{3p}{\\rho}} = \\sqrt{\\frac{3\\times101\\,325}{1.14}}$$\n\n$$\\boxed{v_\\text{rms} \\approx 516\\ \\text{m/s}}$$\n\n<mark>Faster than sound in air</mark>, as the jiggling picture suggests.\n\n:::tip Your answer must contain\n- momentum change $2mv_x$ and time $2L/v_x$\n- sum over N molecules and divide by area\n- $\\overline{v_x^2} = \\tfrac13 v_\\text{rms}^2$\n- the number with units\n:::\n\n**Marks are lost for:** momentum change $mv_x$ (forgetting the rebound); skipping the one-third step.",
+    "model_answer": "**Derivation.** A molecule of mass $m$ with x-velocity $v_x$ hits the wall and bounces back, so its momentum changes by $2mv_x$. It returns to the same wall after travelling $2L$:\n\n$$\\Delta t = \\frac{2L}{v_x}$$\n\n$$F_1 = \\frac{2mv_x}{2L/v_x} = \\frac{mv_x^2}{L}$$\n\nFor $N$ molecules, $F = \\dfrac{Nm\\overline{v_x^2}}{L}$ and pressure $p = F/L^2$:\n\n$$p = \\frac{Nm\\,\\overline{v_x^2}}{V}$$\n\nNo direction is special, so $\\overline{v_x^2} = \\overline{v_y^2} = \\overline{v_z^2} = \\tfrac13 v_\\text{rms}^2$, and $Nm/V = \\rho$:\n\n$$\\boxed{p = \\tfrac13\\rho\\,v_\\text{rms}^2}$$\n\n**Given:** $p = 101\\,325$ Pa, $\\rho = 1.14$ kg/m³<br>**To find:** $v_\\text{rms}$\n\n$$v_\\text{rms} = \\sqrt{\\frac{3p}{\\rho}} = \\sqrt{\\frac{3\\times101\\,325}{1.14}}$$\n\n$$\\boxed{v_\\text{rms} \\approx 516\\ \\text{m/s}}$$\n\n<mark>Faster than sound in air</mark>, as the jiggling picture suggests.\n\n:::tip A complete answer shows\n- momentum change $2mv_x$ and time $2L/v_x$\n- sum over N molecules and divide by area\n- $\\overline{v_x^2} = \\tfrac13 v_\\text{rms}^2$\n- the number with units\n:::\n\n**Where people slip:** momentum change $mv_x$ (forgetting the rebound); skipping the one-third step.",
     "scheme": [
       {
         "step": "Momentum change 2mv_x and time 2L/v_x",
@@ -462,7 +462,7 @@
     "stars": 3,
     "label": "Lecture-style",
     "stem": "A jar of water is first sealed, then opened on a windy day. Using the atomic picture and a sketch, explain (a) what happens at the surface in the sealed jar after a long time, (b) what changes when the lid is removed and the wind blows, and (c) why the water cools as it evaporates.",
-    "model_answer": "*How much to write: about one page with a sketch · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 260 130\" role=\"img\" aria-label=\"Jar of water with molecules leaving and returning at the surface\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M40,15 V120 H200 V15\" stroke-width=\"2\"/><path d=\"M40,70 H200\" class=\"u\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"70\" cy=\"90\" r=\"4\"/><circle cx=\"110\" cy=\"100\" r=\"4\"/><circle cx=\"160\" cy=\"88\" r=\"4\"/><circle cx=\"90\" cy=\"40\" r=\"4\"/><circle cx=\"150\" cy=\"35\" r=\"4\"/></g><path d=\"M90,66 V46 M86,52 L90,46 L94,52\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M150,41 V64 M146,58 L150,64 L154,58\" class=\"u\" stroke-width=\"2\"/><text x=\"205\" y=\"40\" fill=\"currentColor\" stroke=\"none\">vapour</text><text x=\"205\" y=\"100\" fill=\"currentColor\" stroke=\"none\">water</text></svg>\n<figcaption>Molecules leave (gold) and return (blue) at the surface.</figcaption>\n</figure>\n\n**(a)** Fast surface molecules <u>escape</u> into the space above; vapour molecules hit the surface and <u>stick back</u>. As vapour builds up, the return rate rises until <mark>leaving and returning rates are equal</mark>: a <u>dynamic equilibrium</u>. The level stops falling though traffic continues; the vapour's pressure is now the vapour pressure.\n\n**(b)** Open on a windy day: the <u>wind sweeps the vapour away</u>, so few molecules return. Escape now beats return and the water level falls steadily.\n\n**(c)** Only molecules with <u>unusually high energy</u> can break free of their neighbours' attraction. Removing the fastest lowers the <u>average jiggling</u> of those left, and average jiggling is temperature, so the water cools.\n\n:::tip Your answer must contain\n- two-way traffic and equal rates in the sealed jar\n- wind removes vapour, less return\n- fastest molecules leave, average energy falls\n- a labelled sketch\n:::\n\n**Marks are lost for:** \"no molecules leave in the sealed jar\"; cooling explained without the fastest molecules.",
+    "model_answer": "<figure class=\"fig\">\n<svg viewBox=\"0 0 260 130\" role=\"img\" aria-label=\"Jar of water with molecules leaving and returning at the surface\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M40,15 V120 H200 V15\" stroke-width=\"2\"/><path d=\"M40,70 H200\" class=\"u\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"70\" cy=\"90\" r=\"4\"/><circle cx=\"110\" cy=\"100\" r=\"4\"/><circle cx=\"160\" cy=\"88\" r=\"4\"/><circle cx=\"90\" cy=\"40\" r=\"4\"/><circle cx=\"150\" cy=\"35\" r=\"4\"/></g><path d=\"M90,66 V46 M86,52 L90,46 L94,52\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M150,41 V64 M146,58 L150,64 L154,58\" class=\"u\" stroke-width=\"2\"/><text x=\"205\" y=\"40\" fill=\"currentColor\" stroke=\"none\">vapour</text><text x=\"205\" y=\"100\" fill=\"currentColor\" stroke=\"none\">water</text></svg>\n<figcaption>Molecules leave (gold) and return (blue) at the surface.</figcaption>\n</figure>\n\n**(a)** Fast surface molecules <u>escape</u> into the space above; vapour molecules hit the surface and <u>stick back</u>. As vapour builds up, the return rate rises until <mark>leaving and returning rates are equal</mark>: a <u>dynamic equilibrium</u>. The level stops falling though traffic continues; the vapour's pressure is now the vapour pressure.\n\n**(b)** Open on a windy day: the <u>wind sweeps the vapour away</u>, so few molecules return. Escape now beats return and the water level falls steadily.\n\n**(c)** Only molecules with <u>unusually high energy</u> can break free of their neighbours' attraction. Removing the fastest lowers the <u>average jiggling</u> of those left, and average jiggling is temperature, so the water cools.\n\n:::tip A complete answer shows\n- two-way traffic and equal rates in the sealed jar\n- wind removes vapour, less return\n- fastest molecules leave, average energy falls\n- a labelled sketch\n:::\n\n**Where people slip:** \"no molecules leave in the sealed jar\"; cooling explained without the fastest molecules.",
     "scheme": [
       {
         "step": "Labelled sketch of the surface traffic",
@@ -495,7 +495,7 @@
     "stars": 2,
     "label": "Estimate-style",
     "stem": "Burning carbon, $\\ce{C + O2 -> CO2}$, releases 394 kJ per mole of CO₂. (a) Find the energy released per molecule in joules and in electron-volts. (b) Compare it with the average thermal energy $\\tfrac32 kT$ of a molecule at 300 K. (c) Use your answer to explain why a fire, once lit, keeps burning. ($N_A = 6.022\\times10^{23}$, $k = 1.381\\times10^{-23}$ J/K, 1 eV $= 1.602\\times10^{-19}$ J)",
-    "model_answer": "*How much to write: about two-thirds of a page · 10 minutes*\n\n**Given:** $\\Delta H = 394$ kJ/mol, $T = 300$ K<br>**To find:** energy per molecule, ratio to $\\tfrac32kT$\n\n**(a)**\n\n$$E = \\frac{394\\times10^3}{6.022\\times10^{23}} = 6.54\\times10^{-19}\\ \\text{J}$$\n\n$$E = \\frac{6.54\\times10^{-19}}{1.602\\times10^{-19}} \\approx 4.1\\ \\text{eV}$$\n\n**(b)**\n\n$$\\begin{aligned}\\tfrac32kT &= 1.5\\times1.381\\times10^{-23}\\times300 \\\\ &= 6.21\\times10^{-21}\\ \\text{J}\\end{aligned}$$\n\n$$\\frac{E}{\\tfrac32kT} = \\frac{6.54\\times10^{-19}}{6.21\\times10^{-21}}$$\n\n$$\\boxed{\\approx 105\\ \\text{times}}$$\n\n**(c)** Each new CO₂ molecule is born with <mark>about a hundred times the energy of ordinary thermal jiggling</mark>. It shakes its neighbours hard, heating nearby carbon and oxygen enough to react too, so the reaction <u>feeds itself</u> as long as fuel and oxygen last.\n\n:::tip Your answer must contain\n- divide by $N_A$ (per molecule), convert to eV\n- thermal energy $\\tfrac32kT$ and the ratio\n- the self-sustaining argument\n:::\n\n**Marks are lost for:** leaving ΔH in kJ when dividing; no conclusion in (c).",
+    "model_answer": "**Given:** $\\Delta H = 394$ kJ/mol, $T = 300$ K<br>**To find:** energy per molecule, ratio to $\\tfrac32kT$\n\n**(a)**\n\n$$E = \\frac{394\\times10^3}{6.022\\times10^{23}} = 6.54\\times10^{-19}\\ \\text{J}$$\n\n$$E = \\frac{6.54\\times10^{-19}}{1.602\\times10^{-19}} \\approx 4.1\\ \\text{eV}$$\n\n**(b)**\n\n$$\\begin{aligned}\\tfrac32kT &= 1.5\\times1.381\\times10^{-23}\\times300 \\\\ &= 6.21\\times10^{-21}\\ \\text{J}\\end{aligned}$$\n\n$$\\frac{E}{\\tfrac32kT} = \\frac{6.54\\times10^{-19}}{6.21\\times10^{-21}}$$\n\n$$\\boxed{\\approx 105\\ \\text{times}}$$\n\n**(c)** Each new CO₂ molecule is born with <mark>about a hundred times the energy of ordinary thermal jiggling</mark>. It shakes its neighbours hard, heating nearby carbon and oxygen enough to react too, so the reaction <u>feeds itself</u> as long as fuel and oxygen last.\n\n:::tip A complete answer shows\n- divide by $N_A$ (per molecule), convert to eV\n- thermal energy $\\tfrac32kT$ and the ratio\n- the self-sustaining argument\n:::\n\n**Where people slip:** leaving ΔH in kJ when dividing; no conclusion in (c).",
     "scheme": [
       {
         "step": "E = 6.54 × 10⁻¹⁹ J",
@@ -570,7 +570,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** The piston moves <u>towards</u> the molecules, so they <mark>bounce back faster</mark>; faster molecules mean hotter air, which warms the barrel.\n\n**(ii)** The air <u>expands</u> as it leaves and pushes the outside air aside; its molecules lose speed, so it is cooler.\n\n**(iii)** The pressure <mark>doubles</mark>: at the same temperature each molecule hits just as hard, but there are <u>twice as many hits</u> per second.\n\n:::tip Your answer must contain\n- compression heats, expansion cools, in molecular terms\n- pressure ∝ number of molecules at fixed V and T, with the reason\n:::\n\n**Marks are lost for:** \"friction in the pump\" as the only reason in (i).",
+    "model_answer": "**(i)** The piston moves <u>towards</u> the molecules, so they <mark>bounce back faster</mark>; faster molecules mean hotter air, which warms the barrel.\n\n**(ii)** The air <u>expands</u> as it leaves and pushes the outside air aside; its molecules lose speed, so it is cooler.\n\n**(iii)** The pressure <mark>doubles</mark>: at the same temperature each molecule hits just as hard, but there are <u>twice as many hits</u> per second.\n\n:::tip A complete answer shows\n- compression heats, expansion cools, in molecular terms\n- pressure ∝ number of molecules at fixed V and T, with the reason\n:::\n\n**Where people slip:** \"friction in the pump\" as the only reason in (i).",
     "hint": "Think of the piston as a bat hitting balls."
   },
   {
@@ -623,7 +623,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: two lines each for (i) and (ii); three lines for (iii) · 6 minutes*\n\n**(i)** Only the <u>fastest</u> water molecules escape from the wet outer surface, so the <mark>average energy of the water left falls</mark>: it cools.\n\n**(ii)** Humid air is full of vapour, so many molecules <u>return</u> to the surface; net evaporation, and so cooling, is small.\n\n**(iii)**\n\n$$\\begin{aligned}Q &= mL = 0.05\\times2.4\\times10^6 \\\\ &= 1.2\\times10^5\\ \\text{J}\\end{aligned}$$\n\n$$\\boxed{P = \\frac{1.2\\times10^5}{3600} \\approx 33\\ \\text{W}}$$\n\n:::tip Your answer must contain\n- fastest-molecule reason\n- return traffic in humid air\n- $Q = mL$ and power with t in seconds\n:::\n\n**Marks are lost for:** \"clay is a cold material\"; time left in hours.",
+    "model_answer": "**(i)** Only the <u>fastest</u> water molecules escape from the wet outer surface, so the <mark>average energy of the water left falls</mark>: it cools.\n\n**(ii)** Humid air is full of vapour, so many molecules <u>return</u> to the surface; net evaporation, and so cooling, is small.\n\n**(iii)**\n\n$$\\begin{aligned}Q &= mL = 0.05\\times2.4\\times10^6 \\\\ &= 1.2\\times10^5\\ \\text{J}\\end{aligned}$$\n\n$$\\boxed{P = \\frac{1.2\\times10^5}{3600} \\approx 33\\ \\text{W}}$$\n\n:::tip A complete answer shows\n- fastest-molecule reason\n- return traffic in humid air\n- $Q = mL$ and power with t in seconds\n:::\n\n**Where people slip:** \"clay is a cold material\"; time left in hours.",
     "hint": "Evaporation is a two-way traffic: what does humid air do to the return traffic?"
   },
   {
@@ -676,7 +676,59 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** <u>Na⁺ and Cl⁻ ions</u>, each wrapped in water molecules: oxygen ends face Na⁺, hydrogen ends face Cl⁻.\n\n**(ii)** Yes. Ions still <u>leave</u> the crystal while others <u>rejoin</u> it, <mark>at equal rates</mark>: the solution is saturated, a dynamic equilibrium.\n\n**(iii)** As water evaporates, the ions are crowded into less water, so they <u>hit the crystals more often</u> than ions leave. The return traffic wins and salt <mark>settles out as crystals</mark>.\n\n:::tip Your answer must contain\n- ions, not molecules or atoms\n- equal rates at saturation\n- less water → more return → crystals\n:::\n\n**Marks are lost for:** \"salt molecules\"; \"nothing happens at saturation\".",
+    "model_answer": "**(i)** <u>Na⁺ and Cl⁻ ions</u>, each wrapped in water molecules: oxygen ends face Na⁺, hydrogen ends face Cl⁻.\n\n**(ii)** Yes. Ions still <u>leave</u> the crystal while others <u>rejoin</u> it, <mark>at equal rates</mark>: the solution is saturated, a dynamic equilibrium.\n\n**(iii)** As water evaporates, the ions are crowded into less water, so they <u>hit the crystals more often</u> than ions leave. The return traffic wins and salt <mark>settles out as crystals</mark>.\n\n:::tip A complete answer shows\n- ions, not molecules or atoms\n- equal rates at saturation\n- less water → more return → crystals\n:::\n\n**Where people slip:** \"salt molecules\"; \"nothing happens at saturation\".",
     "hint": "Saturation is a balance of two rates; what does evaporating the water do to one of them?"
+  },
+  {
+    "id": "fy1-1-q29",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Estimate-style",
+    "stem": "A cup holds **250 g** of tea at **80 °C**. Suppose all its cooling to **60 °C** came from evaporation (take $c = 4.18$ kJ/kg K and $h_{fg} \\approx 2330$ kJ/kg near 70 °C). Use the atomic picture to work out what is happening and how much tea is lost.",
+    "parts": [
+      {
+        "stem": "Explain, in terms of molecules, why evaporation cools what is left behind.",
+        "marks": 1,
+        "model_answer": "Only the fastest molecules escape the surface; the average energy of those left falls, so the temperature falls."
+      },
+      {
+        "stem": "Find the mass that must evaporate, and how many molecules that is.",
+        "marks": 1,
+        "model_answer": "$m = 0.25 \\times 4.18 \\times 20/2330 = 9.0$ g, 0.50 mol, $3.0\\times10^{23}$ molecules."
+      },
+      {
+        "stem": "Explain why blowing on the tea speeds this up, and a lid slows it.",
+        "marks": 1,
+        "model_answer": "Molecules that leave can also come back. Blowing carries away the vapour so fewer return; a lid traps it so return balances escape."
+      },
+      {
+        "stem": "Is \"all cooling by evaporation\" a good assumption? What else takes heat away?",
+        "marks": 1,
+        "model_answer": "No: conduction into the cup and the air, and radiation, also matter. Evaporation is a large share for an open cup of hot tea, so 9 g is an upper estimate."
+      }
+    ],
+    "model_answer": "**Approach:** conservation of energy (heat lost by the liquid = latent heat carried off) plus the atomic picture of escape and return at the surface.\n\n**Given:** 0.25 kg, 80 → 60 °C, $c = 4.18$ kJ/kg K, $h_{fg} = 2330$ kJ/kg<br>**To find:** mass and number of molecules evaporated\n\n**Model:** all cooling by evaporation (an upper limit), properties constant.\n\n**Solution:**\n\n$$\\begin{aligned}Q &= mc\\Delta T \\\\ &= 0.25 \\times 4.18 \\times 20 \\\\ &= 20.9\\ \\text{kJ}\\end{aligned}$$\n\n$$\\begin{aligned}m_\\text{ev} &= \\frac{Q}{h_{fg}} \\\\ &= \\frac{20.9}{2330} \\\\ &= 9.0\\times10^{-3}\\ \\text{kg}\\end{aligned}$$\n\n$$\\begin{aligned}N &= \\frac{9.0}{18} \\times 6.02\\times10^{23} \\\\ &= 3.0\\times10^{23}\\end{aligned}$$\n\n$$\\boxed{\\begin{gathered}\\approx 9\\ \\text{g}\\\\ \\sim 3\\times10^{23}\\ \\text{molecules}\\end{gathered}}$$\n\n**Check:** about 4 % of the tea: a small sip, which matches the slight drop in level you see in a cup left to cool.\n\n:::tip A complete answer shows\n- <mark>the fastest molecules leave, so the average energy left behind falls</mark>\n- energy balance with latent heat\n- escape and return at the surface to explain blowing and lids\n:::\n\n**Where people slip:** saying the tea cools because \"heat rises\"; the point is which molecules leave and which come back.\n\n**Going further:** at 25 °C the vapour pressure of water is about one-fifteenth of its value at 80 °C. Estimate how much slower evaporative cooling becomes, and connect it to why sweat works poorly in humid air.",
+    "scheme": [
+      {
+        "step": "Fastest molecules escape; average energy left falls",
+        "marks": 1
+      },
+      {
+        "step": "≈ 9 g evaporated, ≈ 3 × 10²³ molecules",
+        "marks": 1
+      },
+      {
+        "step": "Escape vs return explains blowing and lids",
+        "marks": 1
+      },
+      {
+        "step": "Assumption judged; other heat paths named",
+        "marks": 1
+      }
+    ],
+    "hint": "Each kilogram that escapes carries away its latent heat. How many kilojoules must the cup lose to drop 20 K?",
+    "topic": "First principles: how much tea leaves the cup"
   }
 ]

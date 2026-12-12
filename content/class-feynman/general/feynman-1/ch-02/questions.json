@@ -245,7 +245,7 @@
   "stars": 3,
   "label": "Lecture-style",
   "stem": "Why does gravity, the weakest force, control the motion of planets and stars while the far stronger electric force does not?",
-  "model_answer": "*How much to write: three lines · 2 minutes*\n\nBulk matter contains <u>almost exactly equal positive and negative charge</u>, so the electric pushes and pulls between two large bodies <mark>cancel almost completely</mark>.\n\nGravity has only one sign: it <u>always attracts</u>, so every atom's tiny pull adds up over a planet.\n\n\n:::tip Your answer must contain\n- neutral matter: electric forces cancel\n- gravity only attracts, so it adds up\n:::\n\n**Marks are lost for:** saying the electric force is weaker.",
+  "model_answer": "Bulk matter contains <u>almost exactly equal positive and negative charge</u>, so the electric pushes and pulls between two large bodies <mark>cancel almost completely</mark>.\n\nGravity has only one sign: it <u>always attracts</u>, so every atom's tiny pull adds up over a planet.\n\n\n:::tip A complete answer shows\n- neutral matter: electric forces cancel\n- gravity only attracts, so it adds up\n:::\n\n**Where people slip:** saying the electric force is weaker.",
   "scheme": [
    {
     "step": "Electric forces cancel in neutral matter",
@@ -266,7 +266,7 @@
   "stars": 2,
   "label": "Lecture-style",
   "stem": "A radio station broadcasts at 98.3 MHz. Find the wavelength of its waves. ($c = 3.00\\times10^8$ m/s)",
-  "model_answer": "*How much to write: three lines · 2 minutes*\n\n**Given:** $f = 98.3\\times10^6$ Hz, $c = 3.00\\times10^8$ m/s<br>**To find:** $\\lambda$\n\n$$\\lambda = \\frac{c}{f} = \\frac{3.00\\times10^8}{98.3\\times10^6}$$\n\n$$\\boxed{\\lambda \\approx 3.05\\ \\text{m}}$$\n\n\n:::tip Your answer must contain\n- $c = f\\lambda$\n- MHz changed to Hz\n- answer with unit\n:::\n\n**Marks are lost for:** leaving MHz as Hz (answer $10^6$ times too big).",
+  "model_answer": "**Given:** $f = 98.3\\times10^6$ Hz, $c = 3.00\\times10^8$ m/s<br>**To find:** $\\lambda$\n\n$$\\lambda = \\frac{c}{f} = \\frac{3.00\\times10^8}{98.3\\times10^6}$$\n\n$$\\boxed{\\lambda \\approx 3.05\\ \\text{m}}$$\n\n\n:::tip A complete answer shows\n- $c = f\\lambda$\n- MHz changed to Hz\n- answer with unit\n:::\n\n**Where people slip:** leaving MHz as Hz (answer $10^6$ times too big).",
   "scheme": [
    {
     "step": "λ = c/f with f in Hz",
@@ -287,7 +287,7 @@
   "stars": 2,
   "label": "Lecture-style",
   "stem": "Find the energy of a photon of violet light of wavelength 400 nm, in joules and in electronvolts. ($h = 6.626\\times10^{-34}$ J s, $c = 3.00\\times10^8$ m/s)",
-  "model_answer": "*How much to write: four lines · 2 minutes*\n\n**Given:** $\\lambda = 400\\times10^{-9}$ m<br>**To find:** $E$\n\n$$E = \\frac{hc}{\\lambda} = \\frac{6.626\\times10^{-34}\\times3.00\\times10^8}{400\\times10^{-9}}$$\n\n$$E = 4.97\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 3.1\\ \\text{eV}}$$\n\n\n:::tip Your answer must contain\n- $E = hc/\\lambda$ with λ in metres\n- conversion with $1$ eV $= 1.602\\times10^{-19}$ J\n:::\n\n**Marks are lost for:** nm left as m.",
+  "model_answer": "**Given:** $\\lambda = 400\\times10^{-9}$ m<br>**To find:** $E$\n\n$$E = \\frac{hc}{\\lambda} = \\frac{6.626\\times10^{-34}\\times3.00\\times10^8}{400\\times10^{-9}}$$\n\n$$E = 4.97\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 3.1\\ \\text{eV}}$$\n\n\n:::tip A complete answer shows\n- $E = hc/\\lambda$ with λ in metres\n- conversion with $1$ eV $= 1.602\\times10^{-19}$ J\n:::\n\n**Where people slip:** nm left as m.",
   "scheme": [
    {
     "step": "E = hc/λ ≈ 4.97 × 10⁻¹⁹ J",
@@ -308,7 +308,7 @@
   "stars": 2,
   "label": "Lecture-style",
   "stem": "What is meant by the electric field of a charge? Why did physicists come to treat the field as something real?",
-  "model_answer": "*How much to write: three lines · 2 minutes*\n\nThe electric field at a point is the <u>force per unit charge</u> that a small test charge would feel there.\n\nIt is treated as real because <mark>a change in it travels through empty space at the speed of light</mark> and carries energy: a shaken charge sends a wave that arrives later, even with nothing in between.\n\n\n:::tip Your answer must contain\n- force per unit charge\n- changes travel at c and carry energy\n:::\n\n**Marks are lost for:** a definition with no reason for calling it real.",
+  "model_answer": "The electric field at a point is the <u>force per unit charge</u> that a small test charge would feel there.\n\nIt is treated as real because <mark>a change in it travels through empty space at the speed of light</mark> and carries energy: a shaken charge sends a wave that arrives later, even with nothing in between.\n\n\n:::tip A complete answer shows\n- force per unit charge\n- changes travel at c and carry energy\n:::\n\n**Where people slip:** a definition with no reason for calling it real.",
   "scheme": [
    {
     "step": "Force per unit charge at a point",
@@ -329,7 +329,7 @@
   "stars": 3,
   "label": "Lecture-style",
   "stem": "Find the ratio of the electric repulsion to the gravitational attraction between two protons. ($k = 8.99\\times10^9$ N m²/C², $e = 1.602\\times10^{-19}$ C, $G = 6.674\\times10^{-11}$ N m²/kg², $m_p = 1.673\\times10^{-27}$ kg)",
-  "model_answer": "*How much to write: six lines · 4 minutes*\n\n**Given:** $k, e, G, m_p$ as above<br>**To find:** $F_e/F_g$\n\n**Formula:** both forces go as $1/r^2$, so\n\n$$\\frac{F_e}{F_g} = \\frac{ke^2}{Gm_p^2}$$\n\n**Solution:**\n\n$$\\frac{F_e}{F_g} = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{6.674\\times10^{-11}\\times(1.673\\times10^{-27})^2}$$\n\n$$\\boxed{\\frac{F_e}{F_g} \\approx 1.2\\times10^{36}}$$\n\n<mark>The distance cancels</mark>, so this holds at every separation.\n\n\n:::tip Your answer must contain\n- the ratio with $r$ cancelled\n- correct substitution\n- about $10^{36}$\n:::\n\n**Marks are lost for:** picking a distance and not noticing it cancels; using the electron mass.",
+  "model_answer": "**Given:** $k, e, G, m_p$ as above<br>**To find:** $F_e/F_g$\n\n**Formula:** both forces go as $1/r^2$, so\n\n$$\\frac{F_e}{F_g} = \\frac{ke^2}{Gm_p^2}$$\n\n**Solution:**\n\n$$\\frac{F_e}{F_g} = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{6.674\\times10^{-11}\\times(1.673\\times10^{-27})^2}$$\n\n$$\\boxed{\\frac{F_e}{F_g} \\approx 1.2\\times10^{36}}$$\n\n<mark>The distance cancels</mark>, so this holds at every separation.\n\n\n:::tip A complete answer shows\n- the ratio with $r$ cancelled\n- correct substitution\n- about $10^{36}$\n:::\n\n**Where people slip:** picking a distance and not noticing it cancels; using the electron mass.",
   "scheme": [
    {
     "step": "Ratio ke²/Gm² with r cancelled",
@@ -354,7 +354,7 @@
   "stars": 2,
   "label": "Lecture-style",
   "stem": "Explain, in steps, how shaking a charge sends an electromagnetic wave, and why radio and X-rays are the same kind of wave.",
-  "model_answer": "*How much to write: six lines · 4 minutes*\n\n1. A still charge has a <u>steady electric field</u> around it.\n2. When the charge is shaken, the field near it changes at once.\n3. That change <mark>travels outward at the speed of light</mark>, as a ripple in the field: an electromagnetic wave.\n4. A far charge is shaken a time $r/c$ later.\n5. Shaken slowly (millions of times a second) the source sends radio; shaken $10^{18}$ times a second it sends X-rays. <u>Only the frequency differs</u>; both travel at $c$.\n\n:::tip Your answer must contain\n- field changes travel at c\n- the far charge responds later\n- radio and X-rays differ only in frequency\n:::\n\n**Marks are lost for:** saying the wave needs a medium.",
+  "model_answer": "1. A still charge has a <u>steady electric field</u> around it.\n2. When the charge is shaken, the field near it changes at once.\n3. That change <mark>travels outward at the speed of light</mark>, as a ripple in the field: an electromagnetic wave.\n4. A far charge is shaken a time $r/c$ later.\n5. Shaken slowly (millions of times a second) the source sends radio; shaken $10^{18}$ times a second it sends X-rays. <u>Only the frequency differs</u>; both travel at $c$.\n\n:::tip A complete answer shows\n- field changes travel at c\n- the far charge responds later\n- radio and X-rays differ only in frequency\n:::\n\n**Where people slip:** saying the wave needs a medium.",
   "scheme": [
    {
     "step": "Changing field spreads out at c",
@@ -379,7 +379,7 @@
   "stars": 2,
   "label": "Lecture-style",
   "stem": "A 1.0 mW laser pointer emits red light of wavelength 650 nm. How many photons does it emit each second? ($h = 6.626\\times10^{-34}$ J s, $c = 3.00\\times10^8$ m/s)",
-  "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $P = 1.0\\times10^{-3}$ W, $\\lambda = 650\\times10^{-9}$ m<br>**To find:** photons per second $N$\n\n**Energy of one photon:**\n\n$$E = \\frac{hc}{\\lambda} = 3.06\\times10^{-19}\\ \\text{J}$$\n\n**Photons per second:**\n\n$$N = \\frac{P}{E} = \\frac{1.0\\times10^{-3}}{3.06\\times10^{-19}}$$\n\n$$\\boxed{N \\approx 3.3\\times10^{15}\\ \\text{per second}}$$\n\n<mark>So many photons that the beam looks perfectly smooth</mark>: the lumps are far too small to notice.\n\n\n:::tip Your answer must contain\n- energy of one photon\n- $N = P/E$\n- answer with a comment\n:::\n\n**Marks are lost for:** mW left as W.",
+  "model_answer": "**Given:** $P = 1.0\\times10^{-3}$ W, $\\lambda = 650\\times10^{-9}$ m<br>**To find:** photons per second $N$\n\n**Energy of one photon:**\n\n$$E = \\frac{hc}{\\lambda} = 3.06\\times10^{-19}\\ \\text{J}$$\n\n**Photons per second:**\n\n$$N = \\frac{P}{E} = \\frac{1.0\\times10^{-3}}{3.06\\times10^{-19}}$$\n\n$$\\boxed{N \\approx 3.3\\times10^{15}\\ \\text{per second}}$$\n\n<mark>So many photons that the beam looks perfectly smooth</mark>: the lumps are far too small to notice.\n\n\n:::tip A complete answer shows\n- energy of one photon\n- $N = P/E$\n- answer with a comment\n:::\n\n**Where people slip:** mW left as W.",
   "scheme": [
    {
     "step": "E = hc/λ ≈ 3.06 × 10⁻¹⁹ J",
@@ -404,7 +404,7 @@
   "stars": 2,
   "label": "Estimate-style",
   "stem": "An electron is confined to a region $1.0\\times10^{-10}$ m across. Estimate its momentum and its kinetic energy in eV, using $p \\approx \\hbar/a$. ($\\hbar = 1.055\\times10^{-34}$ J s, $m = 9.11\\times10^{-31}$ kg)",
-  "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $a = 1.0\\times10^{-10}$ m<br>**To find:** $p$ and $KE$\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-24}\\ \\text{kg m/s}$$\n\n$$KE = \\frac{p^2}{2m} = \\frac{(1.055\\times10^{-24})^2}{2\\times9.11\\times10^{-31}}$$\n\n$$KE = 6.1\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{KE \\approx 3.8\\ \\text{eV}}$$\n\n<mark>A few eV, the size of chemical energies</mark>: confinement alone gives an atom's electron the right energy scale.\n\n\n:::tip Your answer must contain\n- $p \\approx \\hbar/a$\n- $KE = p^2/2m$\n- answer in eV with a comment\n:::\n\n**Marks are lost for:** using $h$ instead of $\\hbar$ without saying so.",
+  "model_answer": "**Given:** $a = 1.0\\times10^{-10}$ m<br>**To find:** $p$ and $KE$\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-24}\\ \\text{kg m/s}$$\n\n$$KE = \\frac{p^2}{2m} = \\frac{(1.055\\times10^{-24})^2}{2\\times9.11\\times10^{-31}}$$\n\n$$KE = 6.1\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{KE \\approx 3.8\\ \\text{eV}}$$\n\n<mark>A few eV, the size of chemical energies</mark>: confinement alone gives an atom's electron the right energy scale.\n\n\n:::tip A complete answer shows\n- $p \\approx \\hbar/a$\n- $KE = p^2/2m$\n- answer in eV with a comment\n:::\n\n**Where people slip:** using $h$ instead of $\\hbar$ without saying so.",
   "scheme": [
    {
     "step": "p ≈ ħ/a ≈ 1.06 × 10⁻²⁴ kg m/s",
@@ -429,7 +429,7 @@
   "stars": 3,
   "label": "Lecture-style",
   "stem": "Using the uncertainty principle in the form $p \\approx \\hbar/a$, show that the hydrogen atom has a lowest-energy size $a = \\hbar^2/mke^2$. Evaluate $a$ and the energy there. ($\\hbar = 1.055\\times10^{-34}$ J s, $m = 9.11\\times10^{-31}$ kg, $ke^2 = 2.307\\times10^{-28}$ J m)",
-  "model_answer": "*How much to write: about one page · 12 minutes*\n\n**Idea:** an electron within distance $a$ of the proton has momentum $p \\approx \\hbar/a$.\n\n**Kinetic energy:**\n\n$$K = \\frac{p^2}{2m} \\approx \\frac{\\hbar^2}{2ma^2}$$\n\n**Potential energy:**\n\n$$U = -\\frac{ke^2}{a}$$\n\n**Total:**\n\n$$E(a) = \\frac{\\hbar^2}{2ma^2} - \\frac{ke^2}{a}$$\n\nSmall $a$: $K$ blows up. Large $a$: little attraction. The <u>minimum</u> is where $dE/da = 0$:\n\n$$-\\frac{\\hbar^2}{ma^3} + \\frac{ke^2}{a^2} = 0$$\n\n$$\\boxed{a = \\frac{\\hbar^2}{mke^2}}$$\n\n**Numbers:**\n\n$$a = \\frac{(1.055\\times10^{-34})^2}{9.11\\times10^{-31}\\times2.307\\times10^{-28}}$$\n\n$$\\boxed{a \\approx 5.3\\times10^{-11}\\ \\text{m}}$$\n\nAt this $a$, $E = -\\dfrac{ke^2}{2a}$:\n\n$$E = -2.18\\times10^{-18}\\ \\text{J} \\approx -13.6\\ \\text{eV}$$\n\n<mark>Both match the measured hydrogen atom</mark>: the atom is as small as the uncertainty principle allows.\n\n\n:::tip Your answer must contain\n- kinetic and potential energy in terms of $a$\n- minimum by $dE/da = 0$\n- $a$ and $E$ with units\n:::\n\n**Marks are lost for:** a sign slip in $U$; no reason why there is a minimum.",
+  "model_answer": "**Idea:** an electron within distance $a$ of the proton has momentum $p \\approx \\hbar/a$.\n\n**Kinetic energy:**\n\n$$K = \\frac{p^2}{2m} \\approx \\frac{\\hbar^2}{2ma^2}$$\n\n**Potential energy:**\n\n$$U = -\\frac{ke^2}{a}$$\n\n**Total:**\n\n$$E(a) = \\frac{\\hbar^2}{2ma^2} - \\frac{ke^2}{a}$$\n\nSmall $a$: $K$ blows up. Large $a$: little attraction. The <u>minimum</u> is where $dE/da = 0$:\n\n$$-\\frac{\\hbar^2}{ma^3} + \\frac{ke^2}{a^2} = 0$$\n\n$$\\boxed{a = \\frac{\\hbar^2}{mke^2}}$$\n\n**Numbers:**\n\n$$a = \\frac{(1.055\\times10^{-34})^2}{9.11\\times10^{-31}\\times2.307\\times10^{-28}}$$\n\n$$\\boxed{a \\approx 5.3\\times10^{-11}\\ \\text{m}}$$\n\nAt this $a$, $E = -\\dfrac{ke^2}{2a}$:\n\n$$E = -2.18\\times10^{-18}\\ \\text{J} \\approx -13.6\\ \\text{eV}$$\n\n<mark>Both match the measured hydrogen atom</mark>: the atom is as small as the uncertainty principle allows.\n\n\n:::tip A complete answer shows\n- kinetic and potential energy in terms of $a$\n- minimum by $dE/da = 0$\n- $a$ and $E$ with units\n:::\n\n**Where people slip:** a sign slip in $U$; no reason why there is a minimum.",
   "scheme": [
    {
     "step": "K ≈ ħ²/2ma²",
@@ -462,7 +462,7 @@
   "stars": 2,
   "label": "Estimate-style",
   "stem": "(a) Estimate the electric potential energy of two protons $1.0\\times10^{-15}$ m apart, in MeV. (b) Compare it with the energy released when one carbon atom burns (about 4 eV). (c) What does this tell you about the nuclear force? ($k = 8.99\\times10^9$ N m²/C², $e = 1.602\\times10^{-19}$ C)",
-  "model_answer": "*How much to write: about one page · 10 minutes*\n\n**(a) Given:** $r = 1.0\\times10^{-15}$ m<br>**To find:** $U$ in MeV\n\n$$U = \\frac{ke^2}{r}$$\n\n$$U = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{1.0\\times10^{-15}}$$\n\n$$U = 2.31\\times10^{-13}\\ \\text{J}$$\n\n$$\\boxed{U \\approx 1.44\\ \\text{MeV}}$$\n\n**(b)** Ratio to a chemical energy:\n\n$$\\frac{1.44\\times10^6\\ \\text{eV}}{4\\ \\text{eV}} \\approx 3.6\\times10^5$$\n\n<mark>Nuclear energies are about a million times chemical ones.</mark>\n\n**(c)** The protons repel with this huge energy, yet nuclei hold together. So the <u>nuclear force must be stronger</u> than the electric force at this distance, and since nuclei are only $10^{-15}$ m across, it must have a <u>very short range</u>.\n\n\n:::tip Your answer must contain\n- $U = ke^2/r$ converted to MeV\n- ratio of about $10^5$ to $10^6$\n- conclusion: stronger and short-ranged\n:::\n\n**Marks are lost for:** using $1/r^2$ (that is force, not energy).",
+  "model_answer": "**(a) Given:** $r = 1.0\\times10^{-15}$ m<br>**To find:** $U$ in MeV\n\n$$U = \\frac{ke^2}{r}$$\n\n$$U = \\frac{8.99\\times10^9\\times(1.602\\times10^{-19})^2}{1.0\\times10^{-15}}$$\n\n$$U = 2.31\\times10^{-13}\\ \\text{J}$$\n\n$$\\boxed{U \\approx 1.44\\ \\text{MeV}}$$\n\n**(b)** Ratio to a chemical energy:\n\n$$\\frac{1.44\\times10^6\\ \\text{eV}}{4\\ \\text{eV}} \\approx 3.6\\times10^5$$\n\n<mark>Nuclear energies are about a million times chemical ones.</mark>\n\n**(c)** The protons repel with this huge energy, yet nuclei hold together. So the <u>nuclear force must be stronger</u> than the electric force at this distance, and since nuclei are only $10^{-15}$ m across, it must have a <u>very short range</u>.\n\n\n:::tip A complete answer shows\n- $U = ke^2/r$ converted to MeV\n- ratio of about $10^5$ to $10^6$\n- conclusion: stronger and short-ranged\n:::\n\n**Where people slip:** using $1/r^2$ (that is force, not energy).",
   "scheme": [
    {
     "step": "U = ke²/r substituted",
@@ -495,7 +495,7 @@
   "stars": 2,
   "label": "Estimate-style",
   "stem": "Could an electron live inside a nucleus? Estimate its momentum if confined to $1.0\\times10^{-15}$ m, then its energy using $E \\approx pc$ (it would be moving at nearly the speed of light). Compare with typical nuclear energies of a few MeV and conclude. ($\\hbar = 1.055\\times10^{-34}$ J s)",
-  "model_answer": "*How much to write: about one page · 10 minutes*\n\n**Given:** $a = 1.0\\times10^{-15}$ m<br>**To find:** $p$, $E$\n\n**Momentum:**\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-19}\\ \\text{kg m/s}$$\n\n**Energy:** at such momentum the electron is ultra-fast, so $E \\approx pc$:\n\n$$E \\approx 1.055\\times10^{-19}\\times3.00\\times10^8$$\n\n$$E = 3.17\\times10^{-11}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 200\\ \\text{MeV}}$$\n\n**Compare:** nuclear binding is a few MeV per particle, about <u>50 to 100 times smaller</u>.\n\n**Conclusion:** <mark>nothing in the nucleus could hold an electron that energetic</mark>, so electrons are not nuclear residents. Electrons in beta decay are created at the moment of decay.\n\n\n:::tip Your answer must contain\n- $p \\approx \\hbar/a$\n- $E \\approx pc$ in MeV\n- comparison and conclusion\n:::\n\n**Marks are lost for:** using $p^2/2m$ here (it gives an absurd speed above $c$).",
+  "model_answer": "**Given:** $a = 1.0\\times10^{-15}$ m<br>**To find:** $p$, $E$\n\n**Momentum:**\n\n$$p \\approx \\frac{\\hbar}{a} = 1.06\\times10^{-19}\\ \\text{kg m/s}$$\n\n**Energy:** at such momentum the electron is ultra-fast, so $E \\approx pc$:\n\n$$E \\approx 1.055\\times10^{-19}\\times3.00\\times10^8$$\n\n$$E = 3.17\\times10^{-11}\\ \\text{J}$$\n\n$$\\boxed{E \\approx 200\\ \\text{MeV}}$$\n\n**Compare:** nuclear binding is a few MeV per particle, about <u>50 to 100 times smaller</u>.\n\n**Conclusion:** <mark>nothing in the nucleus could hold an electron that energetic</mark>, so electrons are not nuclear residents. Electrons in beta decay are created at the moment of decay.\n\n\n:::tip A complete answer shows\n- $p \\approx \\hbar/a$\n- $E \\approx pc$ in MeV\n- comparison and conclusion\n:::\n\n**Where people slip:** using $p^2/2m$ here (it gives an absurd speed above $c$).",
   "scheme": [
    {
     "step": "p ≈ ħ/a ≈ 1.06 × 10⁻¹⁹ kg m/s",
@@ -570,7 +570,7 @@
     ]
    }
   ],
-  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $\\lambda = c/f \\approx$ <mark>12 cm</mark>.\n\n**(ii)** $E = hc/\\lambda \\approx 4.1$ eV.\n\n**(iii)** A molecule's bond breaks only if <u>one photon</u> brings a few eV. A UV photon has about 4 eV, <mark>enough to break a bond</mark>; a microwave photon has about $10^{-5}$ eV, so microwaves can only make molecules swing, which warms the food.\n\n:::tip Your answer must contain\n- wavelength in cm\n- photon energy in eV\n- one photon at a time: energy per photon decides damage\n:::\n\n**Marks are lost for:** saying microwaves are dangerous because they are \"radiation\" without comparing energies.",
+  "model_answer": "**(i)** $\\lambda = c/f \\approx$ <mark>12 cm</mark>.\n\n**(ii)** $E = hc/\\lambda \\approx 4.1$ eV.\n\n**(iii)** A molecule's bond breaks only if <u>one photon</u> brings a few eV. A UV photon has about 4 eV, <mark>enough to break a bond</mark>; a microwave photon has about $10^{-5}$ eV, so microwaves can only make molecules swing, which warms the food.\n\n:::tip A complete answer shows\n- wavelength in cm\n- photon energy in eV\n- one photon at a time: energy per photon decides damage\n:::\n\n**Where people slip:** saying microwaves are dangerous because they are \"radiation\" without comparing energies.",
   "hint": "Damage is decided photon by photon."
  },
  {
@@ -623,7 +623,7 @@
     ]
    }
   ],
-  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** The <u>electric force</u>. It is so much stronger than gravity that <mark>a charge imbalance of one part in a million million</mark> is enough to swing the balls.\n\n**(ii)** Before, each ball was <u>neutral</u>; the electric pushes and pulls cancelled.\n\n**(iii)** No. Gravity acts between every pair of masses:\n\n$$F = \\frac{Gm^2}{r^2} = \\frac{6.674\\times10^{-11}\\times(10^{-3})^2}{(0.1)^2}$$\n\n$$F \\approx 6.7\\times10^{-15}\\ \\text{N}$$\n\ntiny but not zero.\n\n:::tip Your answer must contain\n- electric force with the comparison to gravity\n- neutral matter cancels\n- gravity small but non-zero\n:::\n\n**Marks are lost for:** calling gravity zero.",
+  "model_answer": "**(i)** The <u>electric force</u>. It is so much stronger than gravity that <mark>a charge imbalance of one part in a million million</mark> is enough to swing the balls.\n\n**(ii)** Before, each ball was <u>neutral</u>; the electric pushes and pulls cancelled.\n\n**(iii)** No. Gravity acts between every pair of masses:\n\n$$F = \\frac{Gm^2}{r^2} = \\frac{6.674\\times10^{-11}\\times(10^{-3})^2}{(0.1)^2}$$\n\n$$F \\approx 6.7\\times10^{-15}\\ \\text{N}$$\n\ntiny but not zero.\n\n:::tip A complete answer shows\n- electric force with the comparison to gravity\n- neutral matter cancels\n- gravity small but non-zero\n:::\n\n**Where people slip:** calling gravity zero.",
   "hint": "Two forces act: which one cancels in neutral matter?"
  },
  {
@@ -676,7 +676,59 @@
     ]
    }
   ],
-  "model_answer": "*How much to write: one to three lines per part · 6 minutes*\n\n**(i)** $10^5\\times1$ cm $=$ <mark>1 km</mark> from the bead.\n\n**(ii)** The <u>electrons</u>: their cloud sets the size.\n\n**(iii)** Mostly empty is not the same as soft. When two atoms are pushed together their <u>electron clouds repel</u>, and squeezing electrons into less room <u>raises their energy</u> (uncertainty principle). So solid matter resists strongly.\n\n:::tip Your answer must contain\n- scale-up by $10^5$\n- electrons give the size\n- electric repulsion and the cost of squeezing electrons\n:::\n\n**Marks are lost for:** \"the nuclei collide\".",
+  "model_answer": "**(i)** $10^5\\times1$ cm $=$ <mark>1 km</mark> from the bead.\n\n**(ii)** The <u>electrons</u>: their cloud sets the size.\n\n**(iii)** Mostly empty is not the same as soft. When two atoms are pushed together their <u>electron clouds repel</u>, and squeezing electrons into less room <u>raises their energy</u> (uncertainty principle). So solid matter resists strongly.\n\n:::tip A complete answer shows\n- scale-up by $10^5$\n- electrons give the size\n- electric repulsion and the cost of squeezing electrons\n:::\n\n**Where people slip:** \"the nuclei collide\".",
   "hint": "The nuclei never get near each other; think about what does meet."
+ },
+ {
+  "id": "fy1-2-q29",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Estimate-style",
+  "stem": "Chemistry happens at the scale of a few **electron-volts** per atom; nuclear changes at a few **million electron-volts**. Use this one idea to explain three everyday facts.",
+  "parts": [
+   {
+    "stem": "Find the energy of a photon of green light (500 nm) and of ultraviolet light (300 nm), in eV ($hc \\approx 1240$ eV nm).",
+    "marks": 1,
+    "model_answer": "2.5 eV and 4.1 eV."
+   },
+   {
+    "stem": "A carbon–carbon bond holds about 3.6 eV. Explain why UV, not visible light, damages skin.",
+    "marks": 1,
+    "model_answer": "A 4.1 eV photon can break such a bond in one hit; a 2.5 eV photon cannot, however many arrive."
+   },
+   {
+    "stem": "Burning 1 kg of coal gives about 30 MJ. Find the energy per carbon atom in eV.",
+    "marks": 1,
+    "model_answer": "$30\\times10^6/(83.3 \\times 6.02\\times10^{23}) \\approx 3.7$ eV per atom: chemistry scale."
+   },
+   {
+    "stem": "Fission of one U-235 nucleus gives about 200 MeV. Find the energy from 1 kg and compare with coal.",
+    "marks": 1,
+    "model_answer": "$8.2\\times10^{13}$ J per kg, about 2.7 million times coal."
+   }
+  ],
+  "model_answer": "**Approach:** compare energies per atom. Chemistry rearranges electrons (eV); nuclear changes rearrange the nucleus (MeV). The million-fold gap explains everything else.\n\n**Solution:**\n\n$$E = \\frac{hc}{\\lambda} = \\frac{1240\\ \\text{eV nm}}{\\lambda}$$\n\n$$E_{500} = \\frac{1240}{500} = 2.5\\ \\text{eV}$$\n\n$$E_{300} = \\frac{1240}{300} = 4.1\\ \\text{eV}$$\n\nPer carbon atom in coal:\n\n$$N_C = \\frac{1000}{12}\\times6.02\\times10^{23} = 5.0\\times10^{25}$$\n\n$$\\begin{aligned}E_C &= \\frac{30\\times10^6\\ \\text{J}}{5.0\\times10^{25}} \\\\ &= 6.0\\times10^{-19}\\ \\text{J} \\\\ &= 3.7\\ \\text{eV}\\end{aligned}$$\n\nPer kilogram of U-235:\n\n$$\\begin{aligned}N &= \\frac{1000}{235}\\times6.02\\times10^{23} \\\\ &= 2.56\\times10^{24}\\end{aligned}$$\n\n$$\\begin{aligned}E &= N \\times 200\\ \\text{MeV} \\\\ &= 2.56\\times10^{24} \\times 3.2\\times10^{-11}\\ \\text{J} \\\\ &= 8.2\\times10^{13}\\ \\text{J}\\end{aligned}$$\n\n$$\\boxed{\\frac{8.2\\times10^{13}}{3\\times10^{7}} \\approx 3\\times10^{6}}$$\n\n**Check:** 200 MeV / 3.7 eV ≈ 5 × 10⁷ per atom; uranium atoms are 20 times heavier than carbon, so per kilogram the ratio falls to a few million. Consistent.\n\n:::tip A complete answer shows\n- photon energies in eV from $hc/\\lambda$\n- <mark>one photon must carry enough energy on its own to break a bond</mark>\n- energy per atom for coal at the eV scale, uranium at the MeV scale\n:::\n\n**Where people slip:** thinking that more visible light (brighter) could do what UV does; energy per photon, not total energy, decides whether a bond breaks.\n\n**Going further:** why does sunscreen work by absorbing UV rather than reflecting all light? And why is a nuclear reactor’s fuel replaced only every year or two?",
+  "scheme": [
+   {
+    "step": "Photon energies 2.5 eV and 4.1 eV",
+    "marks": 1
+   },
+   {
+    "step": "Single-photon bond breaking explains UV damage",
+    "marks": 1
+   },
+   {
+    "step": "Coal ≈ 3.7 eV per atom",
+    "marks": 1
+   },
+   {
+    "step": "U-235 ≈ 8 × 10¹³ J/kg, about 3 million × coal",
+    "marks": 1
+   }
+  ],
+  "hint": "Everything follows from energy per atom: a few eV for chemistry, a few hundred MeV for fission.",
+  "topic": "First principles: why nuclear fuel beats chemical fuel by a million"
  }
 ]

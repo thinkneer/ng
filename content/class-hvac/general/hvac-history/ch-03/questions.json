@@ -228,7 +228,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "Why were breweries the first big customers for refrigerating machines?",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\nLager beer must <u>ferment and age at low temperature</u>, so breweries depended on winter ice. <mark>A machine gave steady cold all year</mark>, so brewing no longer stopped in summer.\n\n:::tip Your answer must contain\n- cold fermentation\n- all-year cold instead of seasonal ice\n:::\n\n**Marks are lost for:** just saying \"beer is drunk cold\".",
+  "model_answer": "Lager beer must <u>ferment and age at low temperature</u>, so breweries depended on winter ice. <mark>A machine gave steady cold all year</mark>, so brewing no longer stopped in summer.\n\n:::tip A complete answer shows\n- cold fermentation\n- all-year cold instead of seasonal ice\n:::\n\n**Where people slip:** just saying \"beer is drunk cold\".",
   "scheme": [
    {
     "step": "Lager needs cold",
@@ -249,7 +249,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "State two ways in which inventors of the 1920s tried to make home fridges safe.",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\n1. <u>No moving parts</u>: absorption fridges (von Platen and Munters 1922; Einstein and Szilard, patent 1930) had no seals to leak.<br>2. <mark>A safe refrigerant</mark>: Midgley's CFC-12 (1928), non-toxic and non-flammable.\n\n:::tip Your answer must contain\n- no moving parts / absorption\n- safe fluid CFC-12\n:::\n\n**Marks are lost for:** naming only one approach.",
+  "model_answer": "1. <u>No moving parts</u>: absorption fridges (von Platen and Munters 1922; Einstein and Szilard, patent 1930) had no seals to leak.<br>2. <mark>A safe refrigerant</mark>: Midgley's CFC-12 (1928), non-toxic and non-flammable.\n\n:::tip A complete answer shows\n- no moving parts / absorption\n- safe fluid CFC-12\n:::\n\n**Where people slip:** naming only one approach.",
   "scheme": [
    {
     "step": "Absorption, no moving parts",
@@ -270,7 +270,7 @@
   "stars": 2,
   "label": "Textbook-style",
   "stem": "What is the cold chain, and which voyage is taken as its start?",
-  "model_answer": "*How much to write: two lines · 2 minutes*\n\nThe cold chain is <u>keeping food cold all the way from farm to plate</u>: freezing, storage, transport and sale. <mark>The *Dunedin*'s 1882 frozen-meat voyage from New Zealand to London</mark> is taken as its start.\n\n:::tip Your answer must contain\n- definition\n- Dunedin 1882\n:::\n\n**Marks are lost for:** naming the Norfolk (it failed).",
+  "model_answer": "The cold chain is <u>keeping food cold all the way from farm to plate</u>: freezing, storage, transport and sale. <mark>The *Dunedin*'s 1882 frozen-meat voyage from New Zealand to London</mark> is taken as its start.\n\n:::tip A complete answer shows\n- definition\n- Dunedin 1882\n:::\n\n**Where people slip:** naming the Norfolk (it failed).",
   "scheme": [
    {
     "step": "Definition",
@@ -291,7 +291,7 @@
   "stars": 2,
   "label": "Estimate-style",
   "stem": "Air at 300 K and 4 atm expands adiabatically in Gorrie's cylinder to 1 atm. Find its final temperature ($\\gamma = 1.4$).",
-  "model_answer": "*How much to write: five lines · 4 minutes*\n\n**Given:** $T_1 = 300$ K, $p_1/p_2 = 4$, $\\gamma = 1.4$<br>**To find:** $T_2$\n\n**Formula:**\n\n$$\\frac{T_2}{T_1} = \\left(\\frac{p_2}{p_1}\\right)^{(\\gamma-1)/\\gamma}$$\n\n**Solution:** $(\\gamma-1)/\\gamma = 0.2857$\n\n$$T_2 = \\frac{300}{4^{0.2857}} = \\frac{300}{1.486}$$\n\n$$\\boxed{T_2 \\approx 202\\ \\text{K} \\approx -71\\ ^\\circ\\text{C}}$$\n\n<mark>Far below freezing</mark>, so the air easily froze water in Gorrie's brine tank.\n\n:::tip Your answer must contain\n- adiabatic relation\n- exponent 0.2857\n- answer in K (and °C)\n:::\n\n**Marks are lost for:** using °C in the formula; inverting the pressure ratio.",
+  "model_answer": "**Given:** $T_1 = 300$ K, $p_1/p_2 = 4$, $\\gamma = 1.4$<br>**To find:** $T_2$\n\n**Formula:**\n\n$$\\frac{T_2}{T_1} = \\left(\\frac{p_2}{p_1}\\right)^{(\\gamma-1)/\\gamma}$$\n\n**Solution:** $(\\gamma-1)/\\gamma = 0.2857$\n\n$$T_2 = \\frac{300}{4^{0.2857}} = \\frac{300}{1.486}$$\n\n$$\\boxed{T_2 \\approx 202\\ \\text{K} \\approx -71\\ ^\\circ\\text{C}}$$\n\n<mark>Far below freezing</mark>, so the air easily froze water in Gorrie's brine tank.\n\n:::tip A complete answer shows\n- adiabatic relation\n- exponent 0.2857\n- answer in K (and °C)\n:::\n\n**Where people slip:** using °C in the formula; inverting the pressure ratio.",
   "scheme": [
    {
     "step": "Correct relation",
@@ -316,7 +316,7 @@
   "stars": 3,
   "label": "Textbook-style",
   "stem": "Compare a vapour-compression machine with an absorption machine (three points).",
-  "model_answer": "*How much to write: a short table · 4 minutes*\n\n**Driven by:** compression by <u>work</u> (a compressor); absorption by <u>heat</u> (flame, steam).\n\n**Moving parts:** compression has a compressor; absorption has almost none.\n\n**Pioneers:** Perkins 1834 and Linde 1876 (compression); <mark>Carré, ammonia–water, 1859–60</mark> (absorption).\n\n:::tip Your answer must contain\n- what drives each\n- moving parts\n- a pioneer of each\n:::\n\n**Marks are lost for:** saying absorption needs no refrigerant.",
+  "model_answer": "**Driven by:** compression by <u>work</u> (a compressor); absorption by <u>heat</u> (flame, steam).\n\n**Moving parts:** compression has a compressor; absorption has almost none.\n\n**Pioneers:** Perkins 1834 and Linde 1876 (compression); <mark>Carré, ammonia–water, 1859–60</mark> (absorption).\n\n:::tip A complete answer shows\n- what drives each\n- moving parts\n- a pioneer of each\n:::\n\n**Where people slip:** saying absorption needs no refrigerant.",
   "scheme": [
    {
     "step": "Driven by work vs heat",
@@ -341,7 +341,7 @@
   "stars": 3,
   "label": "Textbook-style",
   "stem": "Tell the story of the first working refrigerating machines from 1834 to 1876. Name four inventors, their places, years and fluids, and say what each one achieved.",
-  "model_answer": "*How much to write: about one page · 10 minutes*\n\n1. <u>Jacob Perkins, London, 1834</u>: ether, hand pump; <mark>first working vapour-compression machine</mark>, built by John Hague; never sold.\n2. <u>John Gorrie, Florida, patent 1851</u>: <u>air cycle</u>; made ice to cool fever patients; failed commercially, died 1855.\n3. <u>James Harrison, Geelong, 1851–56</u>: ether vapour compression; practical ice machines for a brewery; later lost money on the *Norfolk* (1873).\n4. <u>Ferdinand Carré, France, 1859–60</u>: ammonia–water <u>absorption</u>, driven by heat; New Orleans made ice with his machines by 1865.\n5. <u>Carl von Linde, Munich, 1873–76</u>: methyl ether, then <u>ammonia</u>; designed from thermodynamics; reliable machines for breweries.\n\n:::tip Your answer must contain\n- four or five inventors\n- place, year, fluid for each\n- what each achieved\n:::\n\n**Marks are lost for:** mixing up who used air and who used ether.",
+  "model_answer": "1. <u>Jacob Perkins, London, 1834</u>: ether, hand pump; <mark>first working vapour-compression machine</mark>, built by John Hague; never sold.\n2. <u>John Gorrie, Florida, patent 1851</u>: <u>air cycle</u>; made ice to cool fever patients; failed commercially, died 1855.\n3. <u>James Harrison, Geelong, 1851–56</u>: ether vapour compression; practical ice machines for a brewery; later lost money on the *Norfolk* (1873).\n4. <u>Ferdinand Carré, France, 1859–60</u>: ammonia–water <u>absorption</u>, driven by heat; New Orleans made ice with his machines by 1865.\n5. <u>Carl von Linde, Munich, 1873–76</u>: methyl ether, then <u>ammonia</u>; designed from thermodynamics; reliable machines for breweries.\n\n:::tip A complete answer shows\n- four or five inventors\n- place, year, fluid for each\n- what each achieved\n:::\n\n**Where people slip:** mixing up who used air and who used ether.",
   "scheme": [
    {
     "step": "Perkins",
@@ -424,7 +424,7 @@
     ]
    }
   ],
-  "model_answer": "*How much to write: one line per part · 4 minutes*\n\n**(i)** <u>CFC-12</u>, dichlorodifluoromethane (Freon-12).\n\n**(ii)** <mark>Not poisonous and not flammable.</mark>\n\n**(iii)** Ammonia, sulphur dioxide and methyl chloride were <u>toxic</u>; leaks in homes had killed people.\n\n**(iv)** Its chlorine <u>destroys stratospheric ozone</u>, found in 1974.\n\n:::tip Your answer must contain\n- name\n- two properties\n- why needed\n- later problem\n:::\n\n**Marks are lost for:** saying CFCs warm the planet only, without ozone.",
+  "model_answer": "**(i)** <u>CFC-12</u>, dichlorodifluoromethane (Freon-12).\n\n**(ii)** <mark>Not poisonous and not flammable.</mark>\n\n**(iii)** Ammonia, sulphur dioxide and methyl chloride were <u>toxic</u>; leaks in homes had killed people.\n\n**(iv)** Its chlorine <u>destroys stratospheric ozone</u>, found in 1974.\n\n:::tip A complete answer shows\n- name\n- two properties\n- why needed\n- later problem\n:::\n\n**Where people slip:** saying CFCs warm the planet only, without ozone.",
   "hint": "Breath and candle: two tests at once."
  }
 ]
