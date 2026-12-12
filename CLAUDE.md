@@ -1,6 +1,6 @@
 # CLAUDE.md — standing rules for every chat connected to thinkneer/ng
 
-This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus three classes after Class 12: HVAC (§1b), Feynman Lectures (§1c) and IELTS (§1d), served by GitHub Pages at https://thinkneer.github.io/ng. The classes after Class 12 except IELTS are depth-first, not exam-shaped (§1e).
+This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus three classes after Class 12: HVAC (§1b), Feynman Lectures (§1c) and IELTS (§1d), and Language Foundations for every reader (§1f), served by GitHub Pages at https://thinkneer.github.io/ng. The classes after Class 12 except IELTS are depth-first, not exam-shaped (§1e).
 Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file and the relevant `/status/<class>/<subject>.md` before doing anything.
 
 ## 1. Scope
@@ -40,6 +40,11 @@ Higher study is not a board exam. The HVAC books (§1b) and the Feynman Lectures
 - **Questions** keep the schema (`type`, `marks`, `scheme` that adds up: the app hides the numbers) but are written for understanding: about 24 a chapter as a ladder in file order (about 6 checks → 8 reason-it-out → at least 8 deep problems). Deep problems are a real plant, room, machine or phenomenon with realistic numbers, solved from conservation laws and property relations; mark first-principles ones with `"topic": "First principles: …"`; a case builds one problem part by part (model → assumptions → solve → check → what if).
 - **Worked solutions** replace §5's answer-script layout: **Approach:** (one line: which law, which control volume, which assumptions) → Given / To find / Model / Solution → boxed answer → **Check:** (units, limits, an order of magnitude) → `:::tip A complete answer shows` → **Where people slip:** → **Going further:** (one what-if) on deep problems. Never "How much to write · N minutes", "Marks are lost for", exam or board talk (content-check warns).
 - `mustknow.md` keeps its six headings (the site parses them); its first section lists the problem types the chapter teaches, without marks. Self-test patterns stay in `data/patterns/` for now but nothing links to them.
+
+### 1f. Language Foundations (admin request, 12 Dec 2026)
+- A class for **every reader** (shown on Home under *Read for its own sake* and from the Library, not as an after-12 tile): id `languages`, name "Language Foundations", stream `general`, route `#/languages/<subject>`, folder `content/class-languages/general/`. First book **`hindi-foundations` — हिन्दी भाषा की नींव** (written in Hindi): grammar and language craft in six steps (वर्ण-ध्वनि → शब्द → व्याकरण के नियम → वाक्य → मुहावरे-अलंकार → छंद-रस), 17 chapters. `english-foundations` is coming soon. Rules, plan and progress: `status/class-languages/hindi-foundations.md`.
+- **Depth-first** (§1e): roadmap first; `roadmap.json → "lang": "hi"` puts the roadmap page in Hindi and it shows **where the reader has reached** (a stage is done when each written chapter has its L tick). Every stage links to Library works that show the idea in use. Sections end with `**एक साँस में:**`; worked answers use `**तरीका:**`, `:::tip पूरे उत्तर में ये बातें हों`, `**यहाँ चूक होती है:**`, `**आगे सोचिए:**`. Label `Usage-style`.
+- Our own examples and lines only; quote poetry only from poets long out of copyright, briefly and credited; link protected works in the Library instead. App support: `AFTER_12`, `DEPTH_FIRST`, router, auth, schemas, `supabase/migrations/013_languages_class.sql`.
 
 ### 1a. Pen and paper (admin decision, 15 Nov 2026: the core of the product)
 The phone is for reading, recall, checking and planning; **paper is where students produce**. Every chapter, feature and plan is judged by how well it gets students writing.

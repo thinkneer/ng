@@ -9997,6 +9997,383 @@
           ]
         }
       ]
+    },
+    {
+      "id": "languages",
+      "name": "Language Foundations",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "hindi-foundations",
+              "name": "हिन्दी भाषा की नींव",
+              "short": "हिन्दी",
+              "status": "live",
+              "path": "content/class-languages/general/hindi-foundations",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "क़दम 1 · वर्ण और ध्वनि",
+                  "colour": "8D5524",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "भाषा, बोली और लिपि",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "भाषा क्या है और उसके तीन रूप · व्याकरण के चार अंग · बोली, उपभाषा और मानक भाषा · हिन्दी की पाँच उपभाषाएँ · संस्कृत से हिन्दी तक की यात्रा · देवनागरी लिपि की पहचान · राजभाषा और हिन्दी दिवस",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 5,
+                        "fill": 2,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "steps": 1,
+                        "figure": 1,
+                        "draw": 1
+                      },
+                      "words": 2588,
+                      "read_minutes": 9,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "वर्णमाला: स्वर और व्यंजन",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "वर्ण और वर्णमाला की गिनती · ह्रस्व, दीर्घ, प्लुत; मूल और संधि स्वर · अयोगवाह अं, अः · स्पर्श, अंतःस्थ, ऊष्म, संयुक्त और उत्क्षिप्त व्यंजन · उच्चारण-स्थान · घोष-अघोष, अल्पप्राण-महाप्राण",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 4,
+                        "mnemonic": 3,
+                        "explain": 2,
+                        "figure": 1,
+                        "draw": 1,
+                        "steps": 1,
+                        "compare": 1
+                      },
+                      "words": 2499,
+                      "read_minutes": 9,
+                      "cards": 12,
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "मात्रा, संयुक्ताक्षर और उच्चारण",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "स्वर और मात्रा, बारहखड़ी · हलंत और संयुक्ताक्षर, द्वित्व · र के चार रूप: रेफ, पदेन · अनुस्वार और चंद्रबिंदु · नुक्ता · शब्द के अंत का अ-लोप · वर्तनी की आम भूलें",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "mnemonic": 2,
+                        "fill": 4,
+                        "steps": 1,
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 3,
+                        "compare": 1
+                      },
+                      "words": 2402,
+                      "read_minutes": 9,
+                      "cards": 12,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "क़दम 2 · शब्द",
+                  "colour": "2E6B4F",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "संधि",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "समास",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "उपसर्ग और प्रत्यय",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "शब्द-भंडार: स्रोत और अर्थ",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "क़दम 3 · व्याकरण के नियम",
+                  "colour": "2C5F8A",
+                  "marks": 20,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "संज्ञा, सर्वनाम और विशेषण",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "लिंग, वचन और कारक",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "क्रिया, काल और वाच्य",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "अव्यय",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "क़दम 4 · वाक्य",
+                  "colour": "6B4C9A",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "वाक्य: अंग और भेद",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "विराम चिह्न और वाक्य-शुद्धि",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "E",
+                  "name": "क़दम 5 · शैली",
+                  "colour": "B5651D",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "मुहावरे और लोकोक्तियाँ",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "अलंकार",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "F",
+                  "name": "क़दम 6 · काव्य-शिल्प",
+                  "colour": "A23B3B",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "छंद",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "रस",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "8D5524",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "किसी पाठ्यपुस्तक या व्याकरण-पुस्तक के अनुच्छेद, तालिकाएँ या अभ्यास (हर नियम, उदाहरण और चित्र हमारा अपना है)",
+                "कॉपीराइट वाली कविताओं की पूरी पंक्तियाँ: उनकी जगह पुस्तकालय का लिंक और हमारी अपनी बनाई पंक्तियाँ",
+                "प्रतियोगी परीक्षाओं की ख़ास तरकीबें"
+              ],
+              "links": {
+                "source": "https://ncert.nic.in/textbook.php"
+              },
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
+                "chapters": 17
+              },
+              "exam_mode": "built"
+            },
+            {
+              "id": "english-foundations",
+              "name": "Foundations of English",
+              "short": "English",
+              "status": "coming-soon",
+              "path": null,
+              "units": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "exams": {
@@ -10019,6 +10396,7 @@
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",
-    "ielts/ielts": "data/patterns/class-ielts/ielts.json"
+    "ielts/ielts": "data/patterns/class-ielts/ielts.json",
+    "languages/hindi-foundations": "data/patterns/class-languages/hindi-foundations.json"
   }
 }

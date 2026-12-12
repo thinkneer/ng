@@ -7,7 +7,7 @@ import { classAllowed } from '../access.js';
 import { summary as recallSummary } from '../recall.js';
 import { mindTools, toolOfTheDay } from './mind.js';
 
-const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad' };
+const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad', languages: 'Grammar, style and poetry craft' };
 const soft = 'background:var(--accent-soft);color:var(--accent-text)';
 
 function classTile(c, mine) {
@@ -28,7 +28,8 @@ export async function home() {
   const [idx, tools] = await Promise.all([data.index(), mindTools().catch(() => [])]);
   const tool = toolOfTheDay(tools);
   const school = idx.classes.filter((c) => /^\d+$/.test(c.id));
-  const after = idx.classes.filter((c) => !/^\d+$/.test(c.id));
+  const after = idx.classes.filter((c) => !/^\d+$/.test(c.id) && c.id !== 'languages');
+  const lang = idx.classes.find((c) => c.id === 'languages' && c.status === 'live');
   const last = store.get('reader.last', null);
   const rs = recallSummary();
   const mineName = s.class ? `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}` : '';
@@ -59,6 +60,7 @@ export async function home() {
       <div class="section-head"><h2>Read for its own sake</h2></div>
       <a class="lb-tile pressable" href="#/library" style="margin-top:0"><span class="lb-tile__books" aria-hidden="true"><span style="--c:#8A3B6B"></span><span style="--c:#2E6B4F"></span><span style="--c:#B5651D"></span><span style="--c:#2C5F8A"></span><span style="--c:#C0392B"></span></span><span><span class="lb-tile__t">Library</span><br><span class="lb-tile__s">English and हिन्दी books, poets and writers, Class 9 to beyond school</span></span></a>
       <div class="list mt-4">
+        ${lang ? listItem({ href: '#/languages', title: 'Language Foundations', sub: 'हिन्दी: वर्णमाला से रस तक, with a roadmap of where you have reached', leading: icon('layers'), leadingStyle: soft }) : ''}
         ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes, for all classes', leading: icon('book'), leadingStyle: soft })}
         ${listItem({ href: tool ? `#/mind/${tool.id}` : '#/mind', title: 'How to study', sub: tool ? `Today: ${tool.title} · ${tools.length} ideas, each with a task on paper` : 'Ideas that change how you study, each with a task on paper', leading: icon('mind'), leadingStyle: soft })}
         ${listItem({ href: '#/books', title: 'My books', sub: 'Read your own NCERT chapter PDF beside our notes', leading: icon('layers'), leadingStyle: soft })}

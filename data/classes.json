@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "classes": [
     {
       "id": "9",
@@ -422,6 +422,33 @@
               "name": "IELTS: A Guide for Study Abroad",
               "short": "IELTS",
               "status": "live"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "Language Foundations",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "hindi-foundations",
+              "name": "हिन्दी भाषा की नींव",
+              "short": "हिन्दी",
+              "status": "live"
+            },
+            {
+              "id": "english-foundations",
+              "name": "Foundations of English",
+              "short": "English",
+              "status": "coming-soon"
             }
           ]
         }

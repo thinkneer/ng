@@ -101,6 +101,7 @@ function shelves(lib, forced) {
       <div class="segmented mb-6" role="tablist" aria-label="Language">
         ${['en', 'hi'].map((l) => raw(`<a class="segmented__btn" role="tab" href="#/library/${l}" data-lang="${l}" aria-selected="${l === lang}">${T[l].lang}</a>`))}
       </div>
+      ${lang === 'hi' ? raw(`<a class="card continue pressable mb-6" href="#/languages/hindi-foundations/roadmap"><span class="list__leading" style="--unit:#8D5524">${icon('layers')}</span><span class="continue__main"><span class="continue__title">पहले भाषा की नींव</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">वर्णमाला, शब्द, व्याकरण, वाक्य, अलंकार, छंद और रस: छह क़दम, हर क़दम पर यहाँ की रचनाएँ</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${raw(shelfHtml)}
       <section class="lb-writers" aria-label="${t.writers}">
         <h2 class="t-title3 mb-3">${t.writers}</h2>
