@@ -2,6 +2,9 @@
 
 _A class after Class 12 (admin decision, 7 Dec 2026): one combined book for mastery in HVAC, for engineering students, fresh graduates and working engineers. Not CBSE: no board paper. Self-test paper 80 marks, 3 hours (`data/patterns/class-hvac/hvac-mastery.json`). Class id `hvac`, stream `general` (no streams), route `#/hvac/hvac-mastery`._
 
+
+> **Depth first (admin decision, 12 Dec 2026; CLAUDE.md §1e).** This book is not an exam book: no Formula sheet, Exam eve, Exam mode or marks on its pages. It opens with its **Roadmap** (`roadmap.json`: 7 stages, each with the first principles it builds, the problems you can then solve and a checkpoint on paper), chapters have a **Problems** tab (Check the idea · Reason it out · Deep problems), and every question and answer serves deep understanding. New questions: about 24 a chapter as a ladder with at least 8 deep problems; worked solutions with **Approach / Check / A complete answer shows / Where people slip / Going further**, never minutes or marks. Where the lines below still say "exam", "self-test" or "answer-script", §1e wins.
+
 ## Source books — priority (admin decision, 7 Dec 2026: Sapali and ASHRAE Fundamentals are top priority)
 1. **S.N. Sapali, *Refrigeration and Air Conditioning*, 2nd ed. (PHI, 2014) — the spine.** Every chapter of our book maps to Sapali sections (table below), and every Sapali section must be covered somewhere, at least at Sapali's depth, with numericals of the same kind and level. Full chapter PDFs (with an OCR text layer) are in the admin's Drive: HVAC → *Sapali chapters (for ng)* (ids in the table at the end of this file).
 2. **ASHRAE Handbook—Fundamentals 2021, SI — the practice checklist.** Each chapter adds the practice topics ASHRAE Fundamentals covers for it (column "ASHRAE checklist" below: our own short topic notes from its chapter and section headings). **Nothing from the Handbook's text, tables, figures or examples goes into notes**, and the Handbook is not copied to Drive for the scheduled runs (ASHRAE's policy forbids putting its content into AI tools). Use standard engineering knowledge for the methods it names.
@@ -92,7 +95,7 @@ Left out on purpose: `subject.json → not_in_syllabus` (compressible flow, comb
 - ch-34: sound power vs pressure, dB addition, NC/RC ratings, paths and control, vibration isolation.
 
 ## How each chapter is written
-- Same three layers as every ng subject (CLAUDE.md §4): Read (`notes.md`), Must know, Practice (~25 questions, warm-up → exam level → harder), formulas sheet, 8–15 cards, and the §4d checklist.
+- Same three layers as every ng subject (CLAUDE.md §4): Read (`notes.md`), Must know, Problems (~24, a ladder: checks → reason it out → at least 8 deep first-principles problems; §1e), formulas sheet, 8–15 cards, and the §4d checklist.
 - *Numerical subject*: every formula gets an `ng-numerical` with fresh numbers; every cycle a p–h sketch to draw (`ng-draw`); every process an `ng-steps`.
 - Field focus: each chapter adds one **"On site"** tip (how the idea shows up in selection sheets, submittals, commissioning or a fault) and practical units (TR, BTU/h, cfm, in wg next to SI).
 - Question ids `hv-<chapter number>-qNN`; block ids `ch<NN>-<name>`; labels: no PYQ tags (no board), stars = how often the idea matters in practice and exams (estimate).
@@ -107,7 +110,7 @@ About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters
 | 20–23 | D Psychrometrics | Plot any process on a blank chart by hand |
 | 24–28 | E Loads | Full cooling load of one room by hand |
 | 29–34 | F Air side | Coil + fan + duct design of one zone |
-| 35–40 | G Controls & applications | One 3-hour self-test paper written on paper |
+| 35–40 | G Controls & applications | One whole-building problem solved end to end on paper, no clock |
 
 ## GCC practice track: Unit H (admin decision, 12 Dec 2026)
 Niyaz asked for more than notes: the book must make a working engineer in the Middle East an expert on the **products** of the air side, chillers and controls, with theory, practice and the site problems of a technical role, taught through publicly documented regional projects. Unit H (ch 36–47) does that. It is written **before** the rest of the Sapali spine (ch 07–35); the spine continues after Unit H.
@@ -170,3 +173,5 @@ After Unit H, add a Unit H stage to `roadmap.json` (once the depth-first PR #10 
 - Bank target for numbered papers: 16 MCQ + 4 A–R + 5 × 2 + 6 × 3 + 4 × 5 + 3 case per paper.
 - ch-36 has 6 deep problems (depth-first asks for 8): add two at the end of questions.json in the next Unit H run.
 - Glossary (12 Dec 2026): HVAC terms moved from data/dictionary to data/glossary/hvac; new HVAC chapters link only the glossary.
+
+- **Depth first (12 Dec 2026, admin decision):** the app no longer shows Formula sheet, Exam eve, Exam mode or marks for this book (CLAUDE.md §1e). `roadmap.json` added (7 stages from energy balances to a whole zone designed end to end, each with a checkpoint problem). Every existing written answer reframed: "How much to write · N minutes" removed, "Your answer must contain" → "A complete answer shows", "Marks are lost for" → "Where people slip". One deep first-principles problem added at the end of each chapter (hv-1-q29 … hv-6-q29: coil load and chilled-water flow; refrigerating effect and compressor volume; second-law split of an AC's lost work; insulation against sweating; duct pressure and fan power; the wet-bulb limit of a desert cooler), every number checked in Python. **Next:** bring each chapter's ladder to at least 8 deep problems (rework la5/case, add new ones at the end).

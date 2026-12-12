@@ -2,7 +2,7 @@
 // step-mark scheme with tick boxes so the student marks themselves. MCQ / A–R are marked automatically.
 // Wrong or low self-marked questions go to the Mistakes list (Practice tab). No timers, no exam builder.
 import { html, raw, icon, esc, emptyState, haptic } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, depthFirst, LEVELS, levelOf } from '../data.js';
 import { store } from '../store.js';
 
 export const TYPE_LABEL = { mcq: 'MCQ', ar: 'A–R', case: 'Case', vsa2: '2 marks', sa3: '3 marks', la5: '5 marks' };
@@ -13,8 +13,13 @@ const KEYS = 'ABCDEF';
 /** …/<chapter>/quiz/<type|all> */
 export async function quizChapter({ cls, stream, sub, unit, ch, type }) {
   const all = ch.items?.questions ? await data.questions(sub, ch.id).catch(() => []) : [];
-  const list = (type && type !== 'all' ? all.filter((q) => q.type === type) : all).map((q) => ({ ...q, _sub: sub, _ch: ch, _colour: unit.colour }));
-  return build({ title: `Practice · Ch ${ch.number}`, questions: list, back: routeFor(cls.id, stream.id, sub.id, ch.id, 'practice'), colour: unit.colour, cls, stream });
+  const deep = depthFirst(cls.id);
+  const level = deep && LEVELS.find((l) => l.id === type);
+  // Depth-first books: a ladder from quick checks to deep problems, in that order.
+  const ladder = (qs) => (deep ? LEVELS.flatMap((l) => qs.filter((q) => l.types.includes(q.type))) : qs);
+  const picked = level ? all.filter((q) => level.types.includes(q.type)) : type && type !== 'all' ? all.filter((q) => q.type === type) : ladder(all);
+  const list = picked.map((q) => ({ ...q, _sub: sub, _ch: ch, _colour: unit.colour, _deep: deep }));
+  return build({ title: `${deep ? 'Problems' : 'Practice'} · Ch ${ch.number}`, questions: list, back: routeFor(cls.id, stream.id, sub.id, ch.id, 'practice'), colour: unit.colour, cls, stream });
 }
 
 /** #/practice/retry — every question in the Mistakes list, for the student's subjects. */
@@ -29,7 +34,7 @@ export async function quizMistakes() {
     const sub = subjects.find((x) => x.id === subId); if (!sub) continue;
     const { unit, chapter: ch } = data.chapterOf(sub, chId); if (!ch?.items?.questions) continue;
     const qs = await data.questions(sub, chId).catch(() => []);
-    for (const id of ids) { const q = qs.find((x) => x.id === id); if (q) list.push({ ...q, _sub: sub, _ch: ch, _colour: unit.colour }); }
+    for (const id of ids) { const q = qs.find((x) => x.id === id); if (q) list.push({ ...q, _sub: sub, _ch: ch, _colour: unit.colour, _deep: depthFirst(s.class) }); }
   }
   return build({ title: 'Practice · mistakes', questions: list, back: '#/practice', colour: null, cls: s.class, stream: s.stream, emptyTitle: 'Your mistakes list is empty', emptyText: 'Questions you get wrong, or mark yourself low on, collect here for a second go.' });
 }
@@ -62,7 +67,7 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
         count.textContent = `${i + 1} of ${questions.length}`;
         bar.style.width = (i / questions.length * 100).toFixed(1) + '%';
         stage.innerHTML = `<div class="rc__card pq__card" style="--unit:#${q._colour}">
-            <div class="rc__meta"><span class="chip chip--unit">${esc(q._ch.title)}</span><span class="t-footnote t-3">${typeMarks(q)} · <span class="stars">${'★'.repeat(q.stars || 1)}</span> · ${esc(q.label)}</span></div>
+            <div class="rc__meta"><span class="chip chip--unit">${esc(q._ch.title)}</span><span class="t-footnote t-3">${q._deep ? `${levelOf(q.type).label} · ${esc(q.topic && /^First principles/i.test(q.topic) ? 'First principles' : q.label)}` : `${typeMarks(q)} · <span class="stars">${'★'.repeat(q.stars || 1)}</span> · ${esc(q.label)}`}</span></div>
             <div class="pq__stem" id="pq-stem"></div>
             <div id="pq-parts"></div>
             <div class="pq__opts" id="pq-opts"></div>
@@ -74,7 +79,7 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
           const host = stage.querySelector('#pq-parts');
           for (const [k, p] of q.parts.entries()) {
             const row = document.createElement('div'); row.className = 'pq__part';
-            row.innerHTML = `<span class="pq__part-key">(${esc(p.id || k + 1)})</span><div class="grow"></div><span class="marks-tag">${p.marks}</span>`;
+            row.innerHTML = `<span class="pq__part-key">(${esc(p.id || k + 1)})</span><div class="grow"></div>${q._deep ? '' : `<span class="marks-tag">${p.marks}</span>`}`;
             host.appendChild(row); await md(p.stem + (p.options?.length ? '\n\n' + p.options.map((o, j) => `(${KEYS[j]}) ${o}`).join('  \n') : ''), row.querySelector('.grow'));
           }
         }
@@ -111,16 +116,17 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
         const q = state.q; state.revealed = true;
         const ans = stage.querySelector('#pq-answer'); ans.hidden = false;
         const scheme = schemeOf(q);
-        ans.innerHTML = `<div class="box box--skeleton"><div class="box__label">Model answer</div><div id="pq-model"></div></div>
-          <div class="pq__scheme"><div class="list__header" style="padding-left:0">Mark yourself <span class="count tnum" id="pq-score">0 / ${q.marks}</span></div>
-          ${scheme.map((s, k) => `<label class="pq__step"><input type="checkbox" data-step="${k}" data-marks="${s.marks}"><span class="pq__step-text"></span><span class="marks-tag">${s.marks}</span></label>`).join('')}
-          <p class="t-footnote t-3 mt-2">Tick each step you actually wrote. Under half goes to your Mistakes list.</p></div>`;
+        const dq = q._deep; // depth-first: checkpoints of understanding, no marks on screen
+        ans.innerHTML = `<div class="box box--skeleton"><div class="box__label">${dq ? 'Worked solution' : 'Model answer'}</div><div id="pq-model"></div></div>
+          <div class="pq__scheme"><div class="list__header" style="padding-left:0">${dq ? 'Check your working' : 'Mark yourself'} <span class="count tnum" id="pq-score">${dq ? `0 of ${scheme.length}` : `0 / ${q.marks}`}</span></div>
+          ${scheme.map((s, k) => `<label class="pq__step"><input type="checkbox" data-step="${k}" data-marks="${s.marks}"><span class="pq__step-text"></span>${dq ? '' : `<span class="marks-tag">${s.marks}</span>`}</label>`).join('')}
+          <p class="t-footnote t-3 mt-2">${dq ? 'Tick each checkpoint your own working reached. Under half goes to Revisit, for another go another day.' : 'Tick each step you actually wrote. Under half goes to your Mistakes list.'}</p></div>`;
         await md(q.model_answer || (q.parts || []).map((p, k) => `**(${p.id || k + 1})** ${p.answer ? `(${p.answer}) ` : ''}${p.model_answer || ''}`).join('<br>'), ans.querySelector('#pq-model'));
         for (const [k, s] of scheme.entries()) await md(s.step, ans.querySelectorAll('.pq__step-text')[k]);
         state.got = 0; haptic();
         ans.addEventListener('change', () => {
           let got = 0; for (const c of ans.querySelectorAll('input:checked')) got += Number(c.dataset.marks);
-          state.got = Math.min(q.marks, got); ans.querySelector('#pq-score').textContent = `${state.got} / ${q.marks}`;
+          state.got = Math.min(q.marks, got); ans.querySelector('#pq-score').textContent = dq ? `${ans.querySelectorAll('input:checked').length} of ${scheme.length}` : `${state.got} / ${q.marks}`;
         });
         footer();
         setTimeout(() => ans.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
@@ -135,6 +141,16 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
       const finish = () => {
         bar.style.width = '100%'; count.textContent = 'Done';
         const total = results.reduce((n, r) => n + r.q.marks, 0), got = results.reduce((n, r) => n + r.got, 0), low = results.filter((r) => r.low);
+        if (results.some((r) => r.q._deep)) {
+          stage.innerHTML = `<div class="rc__card center">
+              <div class="rc__big tnum">${results.length - low.length}<span class="t-2" style="font-size:.5em"> of ${results.length} solid</span></div>
+              <div class="t-headline mt-2">${low.length === 0 ? 'Solid all the way down.' : 'Good work. Some are worth another go.'}</div>
+              <p class="t-2 t-subhead mt-2">${low.length ? `${low.length} problem${low.length === 1 ? '' : 's'} saved to Revisit. Come back to ${low.length === 1 ? 'it' : 'them'} on another day, from a blank page.` : 'Next: explain the hardest one to a friend, on paper, without looking.'}</p>
+              ${low.length ? `<ul class="pq__lowlist">${low.map((r) => `<li>${esc(r.q._ch.title)} · ${levelOf(r.q.type).label}</li>`).join('')}</ul>` : ''}
+            </div>`;
+          foot.innerHTML = `<div class="rc__btns">${low.length ? `<a class="btn btn--plain" href="#/practice/retry">Revisit</a>` : ''}<a class="btn" href="${back}">Done</a></div>`;
+          return;
+        }
         stage.innerHTML = `<div class="rc__card center">
             <div class="rc__big tnum">${got}<span class="t-2" style="font-size:.5em"> / ${total}</span></div>
             <div class="t-headline mt-2">${low.length === 0 ? 'All good.' : low.length <= 2 ? 'Nearly there.' : 'Worth a second go.'}</div>

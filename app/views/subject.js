@@ -1,5 +1,5 @@
 import { html, raw, icon, largeTitle, esc, fmtDate, parseDate, daysBetween, today, toast, haptic, unitBar } from '../ui.js';
-import { data, routeFor, unitTag, streamless, patternWord, afterTwelve } from '../data.js';
+import { data, routeFor, unitTag, streamless, patternWord, afterTwelve, depthFirst } from '../data.js';
 import { store } from '../store.js';
 import { subjectAllowed } from '../access.js';
 
@@ -14,7 +14,8 @@ export async function subject(route) {
   const days = sub.exam_date ? daysBetween(t0, parseDate(sub.exam_date)) : null;
   const totalChapters = data.allChapters(sub).length;
   const withNotes = data.allChapters(sub).filter((c) => c.items?.notes).length;
-  const examOk = !!sub.exam_mode;
+  const deep = depthFirst(cls.id); // books after Class 12: roadmap / timeline guide and worked problems, no exam framing
+  const examOk = !!sub.exam_mode && !deep;
   const back = streamless(cls.id) ? `#/${cls.id}` : `#/${cls.id}/${stream.id}`;
   const groups = {};
   for (const u of sub.units) { const g = u.marks_group || u.id; (groups[g] ||= []).push(u); }
@@ -23,21 +24,22 @@ export async function subject(route) {
     title: sub.name, largeTitle: true, tab: 'subjects', back, backLabel: streamless(cls.id) ? cls.name : stream.name, unitColour: sub.colour, wide: true,
     html: html`${largeTitle(sub.name, { eyebrow: sub.verbatim || afterTwelve(cls.id) ? `${cls.name} · book` : `${cls.name} · ${sub.theory_marks} + ${sub.internal_marks} marks`, trailing: `<button class="chip ${store.isMine(sub.id) ? 'is-on' : 'chip--outline'}" type="button" data-mine aria-pressed="${store.isMine(sub.id)}">${icon(store.isMine(sub.id) ? 'check' : 'plusSquare')}<span>${store.isMine(sub.id) ? 'My subject' : 'Add to my subjects'}</span></button>` })}
       <div class="stats mb-4">
-        ${days != null && days >= 0 ? raw(`<div class="stat"><div class="stat__value tnum" style="color:#${sub.colour}">${days}</div><div class="stat__label">days to paper · ${fmtDate(sub.exam_date, { day: 'numeric', month: 'short' })}</div></div>`) : ''}
+        ${!deep && days != null && days >= 0 ? raw(`<div class="stat"><div class="stat__value tnum" style="color:#${sub.colour}">${days}</div><div class="stat__label">days to paper · ${fmtDate(sub.exam_date, { day: 'numeric', month: 'short' })}</div></div>`) : ''}
         ${raw(`<div class="stat"><div class="stat__value tnum">${withNotes === totalChapters ? totalChapters : `${withNotes}<span class="t-3" style="font-size:.6em">/${totalChapters}</span>`}</div><div class="stat__label">${withNotes === totalChapters ? 'chapters, all with notes' : 'chapters with notes so far'}</div></div>`)}
       </div>
-      ${data.allChapters(sub).some((c) => c.items?.formulas) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'formulas')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('formula')}</span><span class="continue__main"><span class="continue__title">Formula sheet</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">All chapters on one page · read the day before the paper</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
+      ${deep ? raw(guideCards(cls, stream, sub)) : ''}
+      ${!deep && data.allChapters(sub).some((c) => c.items?.formulas) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'formulas')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('formula')}</span><span class="continue__main"><span class="continue__title">Formula sheet</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">All chapters on one page · read the day before the paper</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${/^(9|10|11|12)$/.test(cls.id) && data.allChapters(sub).some((c) => c.book) ? raw('<div data-ncertbook></div>') : ''}
-      ${sub.timeline ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'timeline')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('clock')}</span><span class="continue__main"><span class="continue__title">Big ideas timeline</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Who found what, and which chapter it lives in</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
-      ${data.allChapters(sub).some((c) => c.items?.mustknow) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'exam-eve')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('bolt')}</span><span class="continue__main"><span class="continue__title">Exam eve</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Every chapter's must-know lines, formula boxes and traps in one calm scroll</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
+      ${!deep && sub.timeline ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'timeline')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('clock')}</span><span class="continue__main"><span class="continue__title">Big ideas timeline</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Who found what, and which chapter it lives in</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
+      ${!deep && data.allChapters(sub).some((c) => c.items?.mustknow) ? raw(`<a class="card continue pressable mb-4" href="${routeFor(cls.id, stream.id, sub.id, 'exam-eve')}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('bolt')}</span><span class="continue__main"><span class="continue__title">Exam eve</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">Every chapter's must-know lines, formula boxes and traps in one calm scroll</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${examOk ? raw(examCard(cls, stream, sub)) : ''}
       ${sub.units.map((u) => raw(`
-        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `${esc(unitTag(u))}${esc(u.name)}`, marks: sub.verbatim ? '' : `${!u.marks_group ? '' : /^[IVXLC0-9A-Z][IVXLC0-9A-Z,–\- ]*$/.test(u.marks_group) ? `Units ${esc(u.marks_group)} · ` : 'Shared · '}${u.marks} marks` })}
+        ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `${esc(unitTag(u))}${esc(u.name)}`, marks: sub.verbatim || deep ? '' : `${!u.marks_group ? '' : /^[IVXLC0-9A-Z][IVXLC0-9A-Z,–\- ]*$/.test(u.marks_group) ? `Units ${esc(u.marks_group)} · ` : 'Shared · '}${u.marks} marks` })}
         <div class="list">
           ${u.chapters.map((c) => {
             const key = `${sub.id}/${c.id}`;
             const tr = progress.tracker?.[key] || {};
-            const avail = [c.items?.notes && 'Read', c.items?.mustknow && 'Must know', c.items?.cards && `${c.cards} cards`, c.items?.questions && `${c.questions} Qs`, c.blocks?.video && `${c.blocks.video} video${c.blocks.video > 1 ? 's' : ''}`].filter(Boolean);
+            const avail = [c.items?.notes && 'Read', c.items?.mustknow && 'Must know', c.items?.cards && `${c.cards} cards`, c.items?.questions && (deep ? `${c.questions} problems` : `${c.questions} Qs`), c.blocks?.video && `${c.blocks.video} video${c.blocks.video > 1 ? 's' : ''}`].filter(Boolean);
             const conf = tr.confidence ? `<span class="badge" title="Your confidence">${tr.confidence}/5</span>` : '';
             // The coloured number opens the chapter's card deck; the rest of the row opens the chapter.
             const badge = c.items?.cards
@@ -45,7 +47,7 @@ export async function subject(route) {
               : `<span class="list__leading" style="--unit:#${u.colour}">${c.number}</span>`;
             return `<div class="list__item has-leading pressable row-link">
               ${badge}
-              <a class="list__body row-link__main" href="${routeFor(cls.id, stream.id, sub.id, c.id)}"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${avail.length ? avail.join(' · ') : 'Content coming'}${shortHint(c.marks_hint, u) ? ' · ' + esc(shortHint(c.marks_hint, u)) : ''}</span></a>
+              <a class="list__body row-link__main" href="${routeFor(cls.id, stream.id, sub.id, c.id)}"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${avail.length ? avail.join(' · ') : 'Content coming'}${!deep && shortHint(c.marks_hint, u) ? ' · ' + esc(shortHint(c.marks_hint, u)) : ''}</span></a>
               <span class="list__trailing">${tr.R1 ? `<span class="badge badge--live" title="Revised once">R1</span>` : ''}${conf}${icon('chevronRight', { class: 'chev' })}</span></div>`;
           }).join('')}
         </div>`))}
@@ -55,7 +57,7 @@ export async function subject(route) {
         ${raw(`<a class="list__item has-leading" href="${esc(sub.links?.ncert || 'https://ncert.nic.in/textbook.php')}" target="_blank" rel="noopener"><span class="list__leading list__leading--soft">${icon('book')}</span><span class="list__body"><span class="list__title">NCERT textbook</span><span class="list__sub">ncert.nic.in</span></span><span class="list__trailing">${icon('external', { class: 'chev' })}</span></a>`)}
         ${raw(`<a class="list__item has-leading" href="${esc(sub.links?.sample_paper || 'https://cbseacademic.nic.in/')}" target="_blank" rel="noopener"><span class="list__leading list__leading--soft">${icon('pdf')}</span><span class="list__body"><span class="list__title">CBSE syllabus & sample paper</span><span class="list__sub">cbseacademic.nic.in</span></span><span class="list__trailing">${icon('external', { class: 'chev' })}</span></a>`)}
       </div>
-      <p class="legend"${sub.verbatim ? ' hidden' : ''}>${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
+      <p class="legend"${sub.verbatim || deep ? ' hidden' : ''}>${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
     mount(el) {
       const nb = el.querySelector('[data-ncertbook]');
       if (nb) import('./books.js').then((m) => m.subjectBookCard(nb, { cls, stream, sub })).catch(() => {});
@@ -70,6 +72,15 @@ export async function subject(route) {
       });
     },
   };
+}
+
+/** Depth-first books: the way in. A timeline guide (HVAC History) and/or a roadmap (HVAC Mastery, the IIT KGP course, Feynman). */
+function guideCards(cls, stream, sub) {
+  const card = (href, ic, title, line) => `<a class="card continue pressable mb-4" href="${href}" style="--unit:#${sub.colour}"><span class="list__leading">${icon(ic)}</span><span class="continue__main"><span class="continue__title">${title}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${line}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+  return [
+    sub.timeline ? card(routeFor(cls.id, stream.id, sub.id, 'timeline'), 'clock', 'Timeline guide', 'Start here: the whole story in order, each milestone linked to its chapter') : '',
+    sub.roadmap ? card(routeFor(cls.id, stream.id, sub.id, 'roadmap'), 'route', 'Roadmap', 'Start here: what to learn in what order, and the problems you will be able to solve') : '',
+  ].join('');
 }
 
 const hoursWord = (min = 180) => (min % 60 ? `${min}-minute` : `${min / 60}-hour`);

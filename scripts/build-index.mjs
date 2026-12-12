@@ -428,6 +428,22 @@ if (classes) {
                 outSubj.timeline = true;
               }
             }
+            // Roadmap of a depth-first book (admin decision, 12 Dec 2026): content/<class>/<stream>/<subject>/roadmap.json
+            const rmPath = join(dir, 'roadmap.json');
+            if (existsSync(rmPath)) {
+              const rm = readJSON(rmPath);
+              if (rm && validate('roadmap', rmPath, rm)) {
+                const seen = new Set();
+                rm.stages.forEach((st, i) => {
+                  if (seen.has(st.id)) err(rmPath, `stages[${i}]: duplicate id "${st.id}"`); seen.add(st.id);
+                  for (const c of st.chapters || []) if (!chapterIds.has(c)) err(rmPath, `stages[${i}] (${st.title}): chapter "${c}" is not in subject.json`);
+                  for (const a of st.also || []) { if (!/^(https:\/\/|#\/)/.test(a.url)) err(rmPath, `stages[${i}]: also.url must be https://… or an app route #/…`); if (/github/i.test(a.url)) err(rmPath, `stages[${i}]: no GitHub links for students`); }
+                });
+                const txt = JSON.stringify(rm);
+                if (/\b(minutes?|marks?|exam|board)\b/i.test(txt)) warn(rmPath, 'a roadmap is depth-first: no minutes, marks, exams or boards');
+                outSubj.roadmap = true;
+              }
+            }
             outSubj.counts = counts;
             // exam mode: numbered papers need a count × marks pattern and a question bank; fixed papers always work
             {

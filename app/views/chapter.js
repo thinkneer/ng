@@ -1,5 +1,5 @@
 import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openSheet, unitBar } from '../ui.js';
-import { data, routeFor, unitTag, className } from '../data.js';
+import { data, routeFor, unitTag, className, depthFirst, LEVELS } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 
@@ -11,6 +11,10 @@ export async function chapter(route) {
   preloadMarkdown(); // fetch the renderer in parallel with the index lookup
   const { cls, stream, subject: sub } = await data.resolve(route.classId, route.streamId, route.subjectId);
   if (!sub) return { title: 'Not found', tab: 'subjects', html: emptyState({ icon: 'alert', title: 'No such subject' }) };
+  const deep = depthFirst(cls.id);
+  // Depth-first books (after Class 12) have no exam pages: old links land on the book's page.
+  if (deep && ['exam', 'exam-eve'].includes(route.chapterId)) { const { subject } = await import('./subject.js'); return subject(route); }
+  if (route.chapterId === 'roadmap' && sub.roadmap) { const { subjectRoadmap } = await import('./extras.js'); return subjectRoadmap({ cls, stream, sub }); }
   if (route.chapterId === 'formulas' && route.tab === 'drill') { const { recallFormulas } = await import('./recall.js'); return recallFormulas({ cls, stream, sub }); }
   if (route.chapterId === 'formulas') { const { formulaSheet } = await import('./formulas.js'); return formulaSheet({ cls, stream, sub }); }
   if (route.chapterId === 'cards') { const { unitDeck } = await import('./cards.js'); return unitDeck({ cls, stream, sub, unitId: route.tab }); }
@@ -36,19 +40,20 @@ export async function chapter(route) {
   const all = data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
-  const ctx = { sub, ch, unit, key, cls, stream, base };
+  const ctx = { sub, ch, unit, key, cls, stream, base, deep };
+  const tabs = deep ? TABS.map((t) => (t.id === 'practice' ? { ...t, label: 'Problems' } : t)) : TABS;
 
   return {
     title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, unitColour: unit.colour, wide: true,
     actions: `<a class="icon-btn" href="${base}/read" aria-label="Reading mode" title="Reading mode">${icon('book')}</a>${['figure', 'draw', 'derive', 'numerical'].some((t) => ch.blocks?.[t]) ? `<a class="icon-btn" href="${base}/paper" aria-label="Practice on paper" title="Practice on paper">${icon('paper')}</a>` : ''}<button class="icon-btn" type="button" data-highlights aria-label="Highlights and my notes" title="Highlights and my notes">${icon('highlight')}</button><button class="icon-btn hide-phone" type="button" data-print aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`
-      ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, style: 'margin-top:var(--s-3)' }))}
+      ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, ...(deep || sub.verbatim ? { marks: '' } : {}), style: 'margin-top:var(--s-3)' }))}
       <h1 class="t-title" style="margin:var(--s-2) 0 var(--s-3)"><span class="t-2" style="font-weight:600">${ch.number}.</span> ${ch.title}</h1>
       <div class="segmented" role="tablist" aria-label="Chapter sections" style="--unit:#${unit.colour}">
-        ${TABS.map((t) => raw(`<a class="segmented__btn" role="tab" href="${base}/${t.id}" aria-selected="${t.id === tab}" ${t.id === tab ? 'aria-current="page"' : ''}>${t.label}</a>`))}
+        ${tabs.map((t) => raw(`<a class="segmented__btn" role="tab" href="${base}/${t.id}" aria-selected="${t.id === tab}" ${t.id === tab ? 'aria-current="page"' : ''}>${t.label}</a>`))}
       </div>
       <div class="with-rail mt-4">
-        <section id="tab-content" role="tabpanel" aria-label="${TABS.find((t) => t.id === tab).label}" style="--unit:#${unit.colour};min-height:100vh">${skeletonList(3)}</section>
+        <section id="tab-content" role="tabpanel" aria-label="${tabs.find((t) => t.id === tab).label}" style="--unit:#${unit.colour};min-height:100vh">${skeletonList(3)}</section>
         <aside class="rail only-desktop" id="rail"></aside>
       </div>
       <div class="row row--between mt-8" style="gap:var(--s-3)">
@@ -86,9 +91,10 @@ async function renderTab(tab, ctx) {
       const n = cardsFrom(src, { subject: sub.id, chapter: ch.id }).length;
       const due = summary().byChapter[key]?.due || 0;
       panel.innerHTML = `<div class="card card--tint row mb-4" style="--unit:#${unit.colour}"><span class="list__leading">${icon('bolt')}</span><div class="grow"><div class="t-headline">Recall this chapter</div><div class="t-2 t-footnote">${n} lines${n > 25 ? ', 25 a round' : ''}${due ? ` · <strong>${due} due today</strong>` : ''} · about ${Math.max(1, Math.ceil(Math.min(n, 25) / 4))} min</div></div><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'recall')}">Start</a></div>${ch.items?.cards ? `<div class="row mb-4" style="gap:var(--s-2)">${cardsButton(ctx)}</div>` : ''}`;
+      if (ctx.deep) dropSection(node, /^Most-repeated/i);
       panel.appendChild(node);
-      panel.insertAdjacentHTML('beforeend', '<p class="legend"><span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· estimates</span></p>');
-      panel.insertAdjacentHTML('beforeend', progressSection(key));
+      if (!ctx.deep) panel.insertAdjacentHTML('beforeend', '<p class="legend"><span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· estimates</span></p>');
+      panel.insertAdjacentHTML('beforeend', progressSection(key, ctx.deep));
       mountProgress(panel, key);
     } else {
       panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${sheetsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span><button class="btn btn--plain btn--sm" type="button" data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(ctx.cls.id)})`)}" title="Send this chapter to a friend">${icon('share')} Share</button>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
@@ -119,6 +125,7 @@ async function renderTab(tab, ctx) {
   if (tab === 'practice') {
     const q = ch.items?.questions ? await data.questions(sub, ch.id).catch(() => null) : null;
     if (!q?.length) { panel.innerHTML = String(emptyState({ icon: 'practice', title: 'No practice questions yet', text: 'Each question comes with a hint, a model answer and a step-mark scheme so you can mark yourself.', action: requestLink })); return; }
+    if (ctx.deep) { problemsPanel(ctx, q); return; }
     const { TYPE_LABEL } = await import('./quiz.js');
     const counts = {}; for (const x of q) counts[x.type] = (counts[x.type] || 0) + 1;
     const order = ['mcq', 'ar', 'case', 'vsa2', 'sa3', 'la5'].filter((t) => counts[t]);
@@ -171,14 +178,41 @@ function breathMarkdown(src) {
   return { md: out.join('\n'), count: out.length };
 }
 
+/* ---------- Depth-first books: problems by level, no marks or types ---------- */
+function problemsPanel(ctx, q) {
+  const { panel, sub, ch, unit, key } = ctx;
+  const attempts = store.progress().attempts || [];
+  const done = new Set(attempts.filter((a) => a.key === key).map((a) => a.id)).size;
+  const wrong = store.mistakes().filter((m) => m.key === key).length;
+  const quiz = (t) => routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'quiz') + '/' + t;
+  const levels = LEVELS.map((l) => ({ ...l, n: q.filter((x) => l.types.includes(x.type)).length })).filter((l) => l.n);
+  panel.innerHTML = `<div class="card card--tint mb-4" style="--unit:#${unit.colour}">
+      <div class="row"><span class="list__leading">${icon('practice')}</span><div class="grow"><div class="t-headline">${q.length} problems, easy to deep</div><div class="t-2 t-footnote">${done ? `${done} worked through` : 'No clock. Work each one on paper, then compare with the worked solution'}${wrong ? ` · <strong>${wrong} to revisit</strong>` : ''}</div></div><a class="btn btn--unit btn--sm" href="${quiz('all')}">Start</a></div>
+    </div>
+    <div class="list__header" style="padding-left:0">By depth</div>
+    <div class="list">${levels.map((l) => `<a class="list__item has-leading pressable" href="${quiz(l.id)}" style="--unit:#${unit.colour}"><span class="list__leading">${l.n}</span><span class="list__body"><span class="list__title">${l.label}</span><span class="list__sub">${l.sub}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('')}</div>
+    ${wrong ? `<div class="list mt-4"><a class="list__item has-leading pressable" href="#/practice/retry" style="--unit:var(--danger)"><span class="list__leading">${icon('flag')}</span><span class="list__body"><span class="list__title">Revisit</span><span class="list__sub">Problems you checked off at under half</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a></div>` : ''}`;
+}
+
+/** Remove a "## …" section (heading and everything up to the next h2) from rendered Markdown. */
+function dropSection(node, re) {
+  const h = [...node.querySelectorAll('h2')].find((x) => re.test(x.textContent.trim()));
+  if (!h) return;
+  let n = h.nextSibling;
+  while (n && !(n.nodeType === 1 && n.tagName === 'H2')) { const nx = n.nextSibling; n.remove(); n = nx; }
+  h.remove();
+}
+
 /* ---------- Progress (small section at the foot of Must know) ---------- */
-function progressSection(key) {
+// Depth-first books keep the same keys (saved progress stays) but name the steps for understanding.
+const TRACK_DEEP = { PYQ: 'Problems worked', E: 'Can explain it' };
+function progressSection(key, deep) {
   const t = store.tracker(key);
   return `<div class="card mt-6" data-tracker>
     <div class="t-headline">Progress</div>
-    <div class="row mt-3" style="gap:var(--s-1);flex-wrap:wrap">${TRACK.map(([k, label]) => `<button class="chip" type="button" data-track="${k}" aria-pressed="${!!t[k]}" title="${label}">${k}</button>`).join('')}<span class="grow"></span>
+    <div class="row mt-3" style="gap:var(--s-1);flex-wrap:wrap">${TRACK.map(([k, label]) => `<button class="chip" type="button" data-track="${k}" aria-pressed="${!!t[k]}" title="${deep ? TRACK_DEEP[k] || label : label}">${deep && k === 'PYQ' ? 'P' : k}</button>`).join('')}<span class="grow"></span>
       <label class="row t-footnote t-2" style="margin:0;gap:var(--s-2)">Confidence <select data-conf aria-label="Confidence 1 to 5" style="width:auto;min-height:2rem;padding:0.2rem 1.6rem 0.2rem 0.6rem;font-size:0.875rem"><option value="">–</option>${[1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${t.confidence === n ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
-    <p class="t-footnote t-3 mt-2">L learnt · R1, R2 revised · PYQ past-paper set done · E exam-ready</p>
+    <p class="t-footnote t-3 mt-2">${deep ? 'L learnt · R1, R2 revised · P problems worked on paper · E can explain it to a friend' : 'L learnt · R1, R2 revised · PYQ past-paper set done · E exam-ready'}</p>
   </div>`;
 }
 function mountProgress(panel, key) {

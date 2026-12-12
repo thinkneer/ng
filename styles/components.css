@@ -645,6 +645,26 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .tl__links .chip { font-size: var(--fs-caption); }
 @media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } }
 
+/* Roadmap of a depth-first book (…/<subject>/roadmap; books after Class 12) */
+.rm__how { margin: var(--s-2) 0 0; padding-left: 1.3rem; line-height: 1.45; font-size: var(--fs-footnote); }
+.rm__how li + li { margin-top: 4px; }
+.rm__stages { list-style: none; margin: 0; padding: 0; }
+.rm__stage { display: grid; grid-template-columns: 2.2rem 1fr; gap: var(--s-3); position: relative; padding-bottom: var(--s-4); }
+.rm__stage:not(:last-child)::after { content: ""; position: absolute; left: 1.1rem; top: 2.4rem; bottom: 0; width: 2px; background: var(--separator-strong); }
+.rm__num { width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: #fff; background: var(--unit, var(--accent)); }
+.rm__main { min-width: 0; }
+.rm__title { font-size: var(--fs-headline); font-weight: 700; margin: 0; line-height: 1.3; }
+.rm__goal { margin: var(--s-1) 0 0; line-height: 1.45; color: var(--text-2); }
+.rm__label { margin-top: var(--s-3); font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-2); }
+.rm__list { margin: var(--s-1) 0 0; padding-left: 1.2rem; line-height: 1.45; }
+.rm__list li + li { margin-top: 3px; }
+.rm__chips { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-top: var(--s-1); }
+.rm__chips .chip { font-size: var(--fs-caption); }
+.rm__soon { opacity: 0.6; cursor: default; }
+.rm__check { margin-top: var(--s-3); }
+.rm__check p { margin: var(--s-1) 0 0; }
+@media print { .rm__stage { break-inside: avoid; } .rm__chips { display: none; } }
+
 /* ---------- Home ---------- */
 .home-search { display: flex; align-items: center; gap: var(--s-3); width: 100%; padding: 0.8rem var(--s-4); margin-bottom: var(--s-2);
   border: 1px solid var(--separator-strong); border-radius: var(--r-lg, 18px); background: var(--surface); box-shadow: var(--shadow-1);

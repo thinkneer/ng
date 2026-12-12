@@ -4,7 +4,7 @@
 //                                  our own worked solutions (folded until the student has tried on paper).
 //   …/<subject>/timeline           the subject's timeline.json: big ideas in order, each linked to its chapter.
 import { html, raw, icon, esc, emptyState, haptic } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, depthFirst } from '../data.js';
 import { paperDone, setPaperDone } from '../blocks/kit.js';
 
 const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '').slice(0, 48);
@@ -76,13 +76,55 @@ export async function subjectTimeline({ cls, stream, sub }) {
     </li>`;
   }).join('');
   return {
-    title: `${sub.name} · Big ideas`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
+    title: `${sub.name} · ${depthFirst(cls.id) ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
     actions: `<button class="icon-btn hide-phone" type="button" onclick="window.print()" aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`<div style="--unit:#${sub.colour}">
       <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(tl?.title || 'Big ideas timeline')}</h1>
       ${tl?.intro ? raw(`<p class="t-2 t-subhead mb-4">${esc(tl.intro)}</p>`) : ''}
       ${items ? raw(`<ol class="tl">${items}</ol>`) : emptyState({ icon: 'clock', title: 'No timeline yet' })}
       ${tl?.paper ? raw(`<div class="card card--tint mt-6"><div class="t-headline">${icon('paper')} On paper</div><p class="t-footnote mt-2" style="margin-bottom:0">${esc(tl.paper)}</p></div>`) : ''}
+    </div>`,
+  };
+}
+
+/** …/<subject>/roadmap: a depth-first book's way through, stage by stage (admin decision, 12 Dec 2026).
+ *  Each stage: what you will understand, the chapters, the first principles it builds, the real problems you can then
+ *  solve, and one checkpoint problem worked on paper with no clock. */
+export async function subjectRoadmap({ cls, stream, sub }) {
+  const back = routeFor(cls.id, stream.id, sub.id);
+  const rm = await data.roadmap(sub).catch(() => null);
+  const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
+  const list = (title, items) => (items?.length ? `<div class="rm__label">${title}</div><ul class="rm__list">${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
+  const stages = (rm?.stages || []).map((st, i) => {
+    const chips = (st.chapters || []).map((id) => {
+      const c = chapters.get(id); if (!c) return '';
+      const ready = c.items?.notes;
+      return ready ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">Ch ${c.number} · ${esc(c.title)}</a>` : `<span class="chip rm__soon" title="Being written">Ch ${c.number} · ${esc(c.title)} · soon</span>`;
+    }).join('');
+    const written = (st.chapters || []).filter((id) => chapters.get(id)?.items?.notes).length;
+    const also = (st.also || []).map((a) => `<a class="chip chip--outline" href="${esc(a.url)}"${/^https?:/.test(a.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(a.label)}</a>`).join('');
+    return `<li class="rm__stage" id="stage-${esc(st.id)}">
+      <div class="rm__num tnum">${i + 1}</div>
+      <div class="rm__main card">
+        <h2 class="rm__title">${esc(st.title)}</h2>
+        <p class="rm__goal">${esc(st.goal)}</p>
+        ${st.chapters?.length ? `<div class="rm__label">Chapters${written < st.chapters.length ? ` <span class="t-3">· ${written} of ${st.chapters.length} written</span>` : ''}</div><div class="rm__chips">${chips}</div>` : ''}
+        ${list('First principles you build', st.learn)}
+        ${list('Problems you will be able to solve', st.solve)}
+        ${st.checkpoint ? `<div class="box box--tip rm__check"><div class="box__label">${icon('paper')} Checkpoint on paper · no clock</div><p>${esc(st.checkpoint)}</p></div>` : ''}
+        ${also ? `<div class="rm__label">Read alongside</div><div class="rm__chips">${also}</div>` : ''}
+      </div>
+    </li>`;
+  }).join('');
+  return {
+    title: `${sub.name} · Roadmap`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
+    actions: `<button class="icon-btn hide-phone" type="button" onclick="window.print()" aria-label="Print" title="Print">${icon('print')}</button>`,
+    html: html`<div class="rm" style="--unit:#${sub.colour}">
+      <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(rm?.title || 'Roadmap')}</h1>
+      ${rm?.intro ? raw(`<p class="t-2 t-subhead mb-4">${esc(rm.intro)}</p>`) : ''}
+      ${rm?.how?.length ? raw(`<div class="card card--tint mb-4"><div class="t-headline">How to work through a stage</div><ol class="rm__how">${rm.how.map((h) => `<li>${esc(h)}</li>`).join('')}</ol></div>`) : ''}
+      ${stages ? raw(`<ol class="rm__stages">${stages}</ol>`) : emptyState({ icon: 'route', title: 'No roadmap yet' })}
+      ${rm?.paper ? raw(`<div class="card card--tint mt-6"><div class="t-headline">${icon('paper')} On paper</div><p class="t-footnote mt-2" style="margin-bottom:0">${esc(rm.paper)}</p></div>`) : ''}
     </div>`,
   };
 }
