@@ -1853,6 +1853,76 @@
     "sandhi",
     "gun-sandhi"
    ]
+  },
+  {
+   "id": "samas",
+   "word": "समास",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAAS",
+   "short": "दो या अधिक शब्दों का बीच के शब्द छोड़कर एक होना",
+   "senses": [
+    {
+     "meaning": "दो या अधिक शब्द अपने बीच के जोड़ने वाले शब्द (का, और, के लिए…) छोड़कर एक नया छोटा शब्द बना लें; \"समास\" का अर्थ ही संक्षेप है।",
+     "example": "\"राजा का पुत्र\" समास से \"राजपुत्र\" बनता है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "समास अर्थ का मेल है, संधि ध्वनि का।",
+   "related": [
+    "samast-pad",
+    "samas-vigrah",
+    "sandhi"
+   ]
+  },
+  {
+   "id": "samast-pad",
+   "word": "समस्त पद",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAST PAD",
+   "short": "समास से बना नया शब्द",
+   "senses": [
+    {
+     "meaning": "समास से बना शब्द, जैसे राजपुत्र, माता-पिता, प्रतिदिन; इसके पहले हिस्से को पूर्वपद और दूसरे को उत्तरपद कहते हैं।",
+     "example": "\"गंगाजल\" एक समस्त पद है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "samas",
+    "purvapad",
+    "uttarpad"
+   ]
+  },
+  {
+   "id": "samas-vigrah",
+   "word": "समास-विग्रह",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAAS VIG-rah",
+   "short": "समस्त पद को खोलकर छिपे शब्द लौटाना",
+   "senses": [
+    {
+     "meaning": "समस्त पद को उसके मूल शब्दों में खोलना, बीच का छिपा शब्द लौटाकर: राजपुत्र = राजा का पुत्र।",
+     "example": "\"चौराहा\" का विग्रह है: चार राहों का समाहार।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "विग्रह में \"+\" नहीं लगता; वह संधि-विच्छेद का निशान है।",
+   "related": [
+    "samas",
+    "sandhi-vichchhed"
+   ]
   }
  ]
 }
