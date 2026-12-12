@@ -141,6 +141,9 @@ Niyaz asked for more than notes: the book must make a working engineer in the Mi
 NEOM: only facts from official or reputable public sources, checked at the time of writing (plans have changed since 2024); say "announced" vs "built" honestly.
 After Unit H, add a Unit H stage to `roadmap.json` (once the depth-first PR #10 has merged) and return to ch-07 of the Sapali spine.
 
+## Claimed
+- ch-38 · 2026-12-12 19:41 UTC
+
 ## Done
 - **Sources (7 Dec 2026, later):** admin made Sapali and ASHRAE Fundamentals top priority. Sapali split into 18 chapter PDFs with an OCR text layer in Drive (HVAC → Sapali chapters (for ng)); scheduled runs read the mapped chapter in full. ASHRAE checklist per chapter added above. ch-01 checked against Sapali ch 1 sections 1.1–1.11 (1.12–1.14 go to ch-02 and ch-03).
 - **Setup (7 Dec 2026):** `hvac` class live in `data/classes.json`; app taught the new class (router, `streamless`, `className()` labels, admin code check, schemas; `sw.js` dev41); `supabase/migrations/008_hvac_class.sql` (admin must run it once so *New member* and groups accept the HVAC class); `subject.json` with all 35 chapters; self-test pattern.
