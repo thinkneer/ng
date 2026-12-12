@@ -21,27 +21,6 @@
    ]
   },
   {
-   "id": "caloric-cooling",
-   "word": "caloric cooling",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kuh-LOR-ik KOO-ling",
-   "short": "cooling from solids that heat and cool when a field or stress is applied",
-   "senses": [
-    {
-     "meaning": "Cooling that uses a solid material which warms up when a magnetic field, an electric field or a mechanical stress is applied and cools when it is removed (magnetocaloric, electrocaloric, elastocaloric effects). Still mostly in research.",
-     "example": "Caloric cooling could one day replace refrigerant gases, but it is not yet common.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "magnetocaloric-effect"
-   ]
-  },
-  {
    "id": "canvas",
    "word": "canvas",
    "kind": "word",
@@ -83,28 +62,6 @@
       "9"
      ]
     }
-   ]
-  },
-  {
-   "id": "carnot-principle",
-   "word": "Carnot principle",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kar-NOH PRIN-suh-pul",
-   "short": "reversible machines are the best, and all share one COP",
-   "senses": [
-    {
-     "meaning": "Two results of the second law: no machine between two reservoirs beats a reversible one, and all reversible machines between the same reservoirs perform equally, whatever the working fluid.",
-     "example": "By the Carnot principle, changing the refrigerant cannot lift the COP above the Carnot value.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "reversed-carnot-cycle",
-    "thermodynamic-temperature-scale"
    ]
   },
   {
@@ -167,27 +124,6 @@
    ],
    "related": [
     "ion"
-   ]
-  },
-  {
-   "id": "cavitation",
-   "word": "cavitation",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kav-i-TAY-shun",
-   "short": "bubbles forming and collapsing where liquid pressure falls too low",
-   "senses": [
-    {
-     "meaning": "Local boiling of a liquid where its pressure falls below its vapour pressure, usually at a pump's impeller eye; the bubbles collapse violently, making noise and pitting the metal.",
-     "example": "Low basin level caused cavitation in the condenser-water pump.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "vapour-pressure"
    ]
   },
   {
@@ -364,29 +300,6 @@
    ]
   },
   {
-   "id": "chlorofluorocarbon",
-   "word": "chlorofluorocarbon (CFC)",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KLOR-oh-FLOR-oh-kar-bun",
-   "short": "a chlorine-fluorine-carbon compound once used as a safe refrigerant",
-   "senses": [
-    {
-     "meaning": "A compound of chlorine, fluorine and carbon, such as CFC-12. Non-toxic and non-flammable, it replaced dangerous refrigerants from 1930, but its chlorine destroys stratospheric ozone, so it was phased out under the Montreal Protocol.",
-     "example": "CFC-12 cooled cars and fridges for sixty years.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "ozone-layer",
-    "montreal-protocol",
-    "hydrofluorocarbon"
-   ]
-  },
-  {
    "id": "chromatin",
    "word": "chromatin",
    "kind": "term",
@@ -466,71 +379,6 @@
    ]
   },
   {
-   "id": "clapeyron-equation",
-   "word": "Clapeyron equation",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kla-PAY-ron i-KWAY-zhun",
-   "short": "links the saturation-curve slope to latent heat",
-   "senses": [
-    {
-     "meaning": "The relation (dp/dT)_sat = h_fg/(T·v_fg): the slope of the saturation pressure curve equals the latent heat divided by T times the volume change on boiling.",
-     "example": "From two table rows 10 K apart, the Clapeyron equation gives h_fg within about 1 %.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "latent-heat",
-    "saturation-temperature"
-   ]
-  },
-  {
-   "id": "clausius-inequality",
-   "word": "Clausius inequality",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KLOW-zee-us in-ih-KWOL-ih-tee",
-   "short": "round any cycle, the sum of δQ/T is never positive",
-   "senses": [
-    {
-     "meaning": "The result that the cyclic integral of δQ/T is zero for a reversible cycle and negative for an irreversible one. It leads to the definition of entropy.",
-     "example": "The Clausius inequality shows why every real refrigerator rejects more heat than a reversible one would.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "entropy"
-   ]
-  },
-  {
-   "id": "clausius-statement",
-   "word": "Clausius statement",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KLOW-zee-us STATE-ment",
-   "short": "heat cannot flow from cold to hot by itself",
-   "senses": [
-    {
-     "meaning": "The form of the second law about refrigerators: no device working in a cycle can have, as its only effect, the transfer of heat from a colder body to a hotter one. Work or another input must be supplied.",
-     "example": "A fridge with its compressor unplugged cannot cool, as the Clausius statement predicts.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "kelvin-planck-statement",
-    "coefficient-of-performance"
-   ]
-  },
-  {
    "id": "clone",
    "word": "clone",
    "kind": "term",
@@ -546,30 +394,6 @@
       "9"
      ]
     }
-   ]
-  },
-  {
-   "id": "coefficient-of-performance",
-   "word": "coefficient of performance (COP)",
-   "kind": "term",
-   "pos": "noun",
-   "say": "koh-ih-FISH-unt uv per-FOR-muns",
-   "short": "useful heat divided by work input; often above 1",
-   "senses": [
-    {
-     "meaning": "For a refrigerator, heat removed from the cold space divided by work input; for a heat pump, heat delivered divided by work input. It is not an efficiency and is usually above 1.",
-     "example": "A split unit giving 5.3 kW of cooling for 1.65 kW of input has a COP of 3.2.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "COP of a heat pump = COP of the same machine as a refrigerator + 1.",
-   "related": [
-    "heat-pump",
-    "energy-efficiency-ratio",
-    "second-law-efficiency"
    ]
   },
   {
@@ -639,27 +463,6 @@
     "meet",
     "match",
     "happen together"
-   ]
-  },
-  {
-   "id": "cold-fraction",
-   "word": "cold fraction",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KOHLD FRAK-shun",
-   "short": "share of a vortex tube's air that leaves from the cold end",
-   "senses": [
-    {
-     "meaning": "The mass flow leaving the cold end of a vortex tube divided by the inlet mass flow; a small cold fraction gives colder but less cold air.",
-     "example": "Closing the hot-end valve raised the cold fraction to 0.6.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "vortex-tube"
    ]
   },
   {
@@ -772,27 +575,6 @@
    ]
   },
   {
-   "id": "compressibility-factor",
-   "word": "compressibility factor",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kum-pres-uh-BIL-i-tee FAK-ter",
-   "short": "z = pv/RT: how far a gas is from ideal",
-   "senses": [
-    {
-     "meaning": "The ratio z = pv/RT. It is 1 for an ideal gas and falls below 1 for a vapour near its saturation dome.",
-     "example": "Saturated R-134a vapour at 40 °C has z of about 0.8, so pv = RT would be a quarter out.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "ideal-gas"
-   ]
-  },
-  {
    "id": "compression",
    "word": "compression",
    "kind": "term",
@@ -812,28 +594,6 @@
    "related": [
     "rarefaction",
     "longitudinal-wave"
-   ]
-  },
-  {
-   "id": "compressor",
-   "word": "compressor",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kum-PRES-er",
-   "short": "the pump that raises the pressure of refrigerant vapour",
-   "senses": [
-    {
-     "meaning": "The machine that sucks in low-pressure refrigerant vapour and squeezes it to a higher pressure and temperature, so it can give up heat in the condenser. It drives the vapour-compression cycle.",
-     "example": "Perkins' 1834 machine had a hand-worked compressor.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "refrigerant",
-    "vapour-compression-cycle"
    ]
   },
   {
@@ -1016,28 +776,6 @@
    ]
   },
   {
-   "id": "continuity-equation",
-   "word": "continuity equation",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kon-ti-NYOO-i-tee i-KWAY-zhun",
-   "short": "mass flow in = mass flow out, so Q = AV stays the same",
-   "senses": [
-    {
-     "meaning": "In steady flow no mass collects inside a pipe or duct, so the mass flow ρAV is the same at every section; with constant density the volume flow AV is the same too.",
-     "example": "Halve the duct area at the same airflow and the continuity equation says the velocity doubles.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "incompressible-flow",
-    "steady-flow"
-   ]
-  },
-  {
    "id": "contraception",
    "word": "contraception",
    "kind": "term",
@@ -1056,30 +794,6 @@
    ],
    "forms": [
     "contraceptive (adjective, noun)"
-   ]
-  },
-  {
-   "id": "control-volume",
-   "word": "control volume",
-   "kind": "term",
-   "pos": "noun",
-   "say": "kun-TROHL VOL-yoom",
-   "short": "a region in space that mass flows through",
-   "senses": [
-    {
-     "meaning": "A chosen region in space whose boundary mass can cross, also called an open system. Compressors, coils, valves and fans are analysed as control volumes.",
-     "example": "Draw a control volume round the cooling coil and balance the air entering and leaving.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "synonyms": [
-    "open system"
-   ],
-   "related": [
-    "steady-flow"
    ]
   },
   {
@@ -1152,31 +866,6 @@
      "meaning": "A point against your own view, which you state fairly and then answer.",
      "example": "Her essay ended with a counterargument and a strong reply."
     }
-   ]
-  },
-  {
-   "id": "counterflow",
-   "word": "counterflow",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KOUN-ter-floh",
-   "short": "heat exchanger in which the two fluids flow in opposite directions",
-   "senses": [
-    {
-     "meaning": "An arrangement where the hot and cold fluids enter at opposite ends. The temperature difference stays fairly even, the LMTD is the largest for given end temperatures, and the cold fluid can leave hotter than the hot fluid leaves.",
-     "example": "Coil circuits are piped in counterflow to the air so the coldest refrigerant meets the coldest air.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "synonyms": [
-    "counter-current flow"
-   ],
-   "related": [
-    "log-mean-temperature-difference",
-    "heat-exchanger-effectiveness"
    ]
   },
   {
@@ -1315,50 +1004,6 @@
    ]
   },
   {
-   "id": "critical-point",
-   "word": "critical point",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KRIT-i-kul POINT",
-   "short": "where liquid and vapour become identical",
-   "senses": [
-    {
-     "meaning": "The top of the saturation dome. Above the critical pressure and temperature there is no separate boiling and the latent heat is zero.",
-     "example": "CO₂ has a critical point of only about 31 °C, so on a hot day it cannot condense in an air-cooled coil.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "triple-point",
-    "latent-heat"
-   ]
-  },
-  {
-   "id": "critical-radius-of-insulation",
-   "word": "critical radius of insulation",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KRIT-i-kul RAY-dee-us",
-   "short": "the outer radius at which an insulated pipe loses the most heat",
-   "senses": [
-    {
-     "meaning": "For a cylinder, r = k/h (for a sphere, 2k/h). Below it, adding insulation increases heat flow because the outer surface grows faster than the conduction resistance; above it, insulation reduces heat flow.",
-     "example": "Foam on a refrigerant tube has a critical radius of only a few millimetres, so insulating the tube always cuts the heat gain.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "thermal-resistance",
-    "heat-transfer-coefficient"
-   ]
-  },
-  {
    "id": "cross-section",
    "word": "cross-section",
    "kind": "term",
@@ -1397,27 +1042,6 @@
     "squat",
     "stoop",
     "hunch"
-   ]
-  },
-  {
-   "id": "cryogen",
-   "word": "cryogen",
-   "kind": "term",
-   "pos": "noun",
-   "say": "KRY-oh-jen",
-   "short": "a liquefied gas that is very cold, such as liquid nitrogen",
-   "senses": [
-    {
-     "meaning": "A substance used to produce very low temperatures, usually a liquefied gas such as nitrogen (77 K), oxygen, argon or helium.",
-     "example": "Liquid nitrogen is the cheapest cryogen for freezing food quickly.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "expendable-refrigerant"
    ]
   },
   {

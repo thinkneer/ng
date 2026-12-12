@@ -1,0 +1,172 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "b",
+ "entries": [
+  {
+   "id": "bernoulli-equation",
+   "word": "Bernoulli equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ber-NOO-lee i-KWAY-zhun",
+   "short": "pressure + kinetic + potential energy stays constant without friction",
+   "senses": [
+    {
+     "meaning": "For steady, frictionless, incompressible flow, p/ρ + V²/2 + gz is the same at every point along a streamline. Adding pump head and head loss makes it the energy equation used for pumps and fans.",
+     "example": "By the Bernoulli equation, air speeding up through a narrow section shows a lower static pressure.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "velocity-pressure"
+   ]
+  },
+  {
+   "id": "biot-number",
+   "word": "Biot number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BEE-oh NUM-ber",
+   "short": "ratio of internal conduction resistance to surface film resistance, hL/k",
+   "senses": [
+    {
+     "meaning": "Bi = hL꜀/k with L꜀ = volume/surface area. Below about 0.1 the inside of a body stays nearly uniform in temperature, so it can be treated as one lump that cools exponentially.",
+     "example": "A small metal sensor bead has a tiny Biot number, so its whole body follows the air temperature with one time constant.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "thermal-conductivity",
+    "heat-transfer-coefficient"
+   ]
+  },
+  {
+   "id": "black-body",
+   "word": "black body",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BLAK BOD-ee",
+   "short": "an ideal surface that absorbs all radiation and emits the most possible",
+   "senses": [
+    {
+     "meaning": "A perfect absorber and emitter of radiation. It emits σT⁴ per square metre, with σ = 5.67 × 10⁻⁸ W/m² K⁴ and T in kelvin; real surfaces emit a fraction of this.",
+     "example": "Matt black paint behaves almost like a black body; polished foil does not.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "emissivity"
+   ]
+  },
+  {
+   "id": "boundary-layer",
+   "word": "boundary layer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOUN-duh-ree LAY-er",
+   "short": "the thin slow-moving fluid layer next to a surface",
+   "senses": [
+    {
+     "meaning": "The layer of fluid near a wall in which velocity (and temperature) change from the wall value to the free-stream value. Heat crosses it mainly by conduction, so a thinner boundary layer means a higher heat transfer coefficient.",
+     "example": "Louvred fins keep restarting the boundary layer, which raises the air-side coefficient.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "heat-transfer-coefficient",
+    "reynolds-number"
+   ]
+  },
+  {
+   "id": "boundary-work",
+   "word": "boundary work",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOWN-dree wurk",
+   "short": "work done when a system's boundary moves",
+   "senses": [
+    {
+     "meaning": "Work done by or on a system when its boundary moves, such as gas pushing a piston. It equals the integral of p dV, the area under the process line on a p–V diagram.",
+     "example": "As the gas expanded, the boundary work equalled the shaded area under its p–V curve.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "quasi-static"
+   ]
+  },
+  {
+   "id": "breakthrough",
+   "word": "breakthrough",
+   "kind": "word",
+   "pos": "noun",
+   "say": "BRAYK-throo",
+   "short": "a sudden important success or discovery",
+   "senses": [
+    {
+     "meaning": "An important step forward or success that comes after a long effort, opening the way to more.",
+     "example": "Scoring her first century was the breakthrough of her career."
+    }
+   ]
+  },
+  {
+   "id": "british-thermal-unit",
+   "word": "British thermal unit (BTU)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BRIT-ish THUR-mul YOO-nit",
+   "short": "an old heat unit, about 1.055 kJ",
+   "senses": [
+    {
+     "meaning": "The heat needed to warm one pound of water by one degree Fahrenheit, about 1.055 kJ. HVAC equipment is still often rated in BTU per hour (1 kW = 3412 BTU/h).",
+     "example": "An 18 000 BTU/h split unit gives about 5.3 kW of cooling.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "ton-of-refrigeration"
+   ]
+  },
+  {
+   "id": "bubble-point",
+   "word": "bubble point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BUB-ul POINT",
+   "short": "where a liquid blend starts to boil",
+   "senses": [
+    {
+     "meaning": "The temperature at which the first bubble of vapour forms when a liquid blend is heated at constant pressure. Subcooling of a blend is measured from it.",
+     "example": "For R-407C at 500 kPa the bubble point is about −4 °C.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "dew-point",
+    "temperature-glide"
+   ]
+  },
+  {
+   "id": "bulk-temperature",
+   "word": "bulk temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BULK TEM-pruh-cher",
+   "short": "the mixing-cup mean temperature of fluid in a duct or tube",
+   "senses": [
+    {
+     "meaning": "The temperature the flowing fluid at a section would reach if it were collected and mixed. Fluid properties for flow inside tubes are taken at the bulk temperature.",
+     "example": "Water entering at 30 °C and leaving at 35 °C has a mean bulk temperature of about 32.5 °C for property values.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "mixing-cup temperature"
+   ],
+   "related": [
+    "film-temperature",
+    "nusselt-number"
+   ]
+  }
+ ]
+}

@@ -109,50 +109,6 @@
    "use": "Title or opening line for an article or speech on inclusion, the Paralympics or the International Day of Persons with Disabilities (3 December)."
   },
   {
-   "id": "absolute-pressure",
-   "word": "absolute pressure",
-   "kind": "term",
-   "pos": "noun",
-   "say": "AB-suh-loot PRESH-er",
-   "short": "pressure measured from a perfect vacuum",
-   "senses": [
-    {
-     "meaning": "Pressure counted from zero (a perfect vacuum). It equals the gauge reading plus the local atmospheric pressure, and it is the value property tables and equations need.",
-     "example": "A gauge reading of 480 kPa means an absolute pressure of about 581 kPa.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "Never look up a gauge reading directly in a refrigerant table.",
-   "related": [
-    "gauge-pressure"
-   ]
-  },
-  {
-   "id": "absorption-refrigeration",
-   "word": "absorption refrigeration",
-   "kind": "term",
-   "pos": "noun",
-   "say": "ub-ZORP-shun ri-frij-uh-RAY-shun",
-   "short": "cooling driven by heat, using a liquid that absorbs the refrigerant",
-   "senses": [
-    {
-     "meaning": "A cooling cycle that replaces the compressor with a liquid that absorbs refrigerant vapour (water absorbing ammonia, or lithium bromide absorbing water) and a heater that drives it out again, so heat rather than work powers the machine.",
-     "example": "Carré's ammonia–water absorption machine made ice in 1860.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "vapour-compression-cycle",
-    "refrigerant"
-   ]
-  },
-  {
    "id": "acceleration",
    "word": "acceleration",
    "kind": "term",
@@ -210,29 +166,6 @@
     "honour",
     "award",
     "praise"
-   ]
-  },
-  {
-   "id": "adiabatic",
-   "word": "adiabatic",
-   "kind": "term",
-   "pos": "adjective",
-   "say": "ad-ee-uh-BAT-ik",
-   "short": "with no heat crossing the boundary",
-   "senses": [
-    {
-     "meaning": "Describes a process in which no heat enters or leaves the system. A reversible adiabatic process of an ideal gas follows pV^γ = constant.",
-     "example": "Compression in a well-insulated compressor is close to adiabatic.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "Adiabatic means no heat transfer, not constant temperature.",
-   "related": [
-    "isothermal",
-    "polytropic"
    ]
   },
   {
@@ -1189,31 +1122,6 @@
    "related": [
     "neuron",
     "dendrite"
-   ]
-  },
-  {
-   "id": "azeotrope",
-   "word": "azeotrope",
-   "kind": "term",
-   "pos": "noun",
-   "say": "ay-ZEE-uh-trohp",
-   "short": "a blend that boils at one temperature like a pure fluid",
-   "senses": [
-    {
-     "meaning": "A refrigerant blend whose liquid and vapour keep the same composition, so it boils and condenses at a single temperature at each pressure. Near-azeotropes, like R-410A, glide by a fraction of a kelvin.",
-     "example": "R-507A is an azeotrope; R-410A behaves almost like one.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "opposites": [
-    "zeotropic blend"
-   ],
-   "related": [
-    "zeotropic-blend",
-    "temperature-glide"
    ]
   },
   {

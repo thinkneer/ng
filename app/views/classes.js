@@ -76,6 +76,7 @@ export async function subjectsOf(route) {
           return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
         })}
       </div>
+      ${cls.id === 'hvac' ? raw(`<div class="list mt-4">${String(listItem({ href: '#/glossary', title: 'HVAC glossary', sub: 'Every term you can tap in the HVAC books · only you see it', leading: icon('book'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }))}</div>`) : ''}
       ${hidden ? raw(`<p class="t-footnote t-2 mt-4">${hidden} more subject${hidden > 1 ? 's are' : ' is'} not open for you yet. Your admin decides which subjects you see.</p>`) : ''}
       ${/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">${esc(AFTER_12_NOTES[cls.id] || 'Books after Class 12. Each book names its sources on its subject page.')}</p>`)}${!/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Syllabus: rationalised CBSE ${esc(stream.subjects.find((s) => s.syllabus_year)?.syllabus_year || '')}. Links to NCERT and CBSE are on each subject page.</p>`)}`,
     mount(el) {

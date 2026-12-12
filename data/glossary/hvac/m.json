@@ -1,0 +1,79 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "m",
+ "entries": [
+  {
+   "id": "magnetocaloric-effect",
+   "word": "magnetocaloric effect",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NEE-toh-kuh-LOR-ik i-FEKT",
+   "short": "a material warming when magnetised and cooling when the field is removed",
+   "senses": [
+    {
+     "meaning": "The temperature change of some materials, such as gadolinium, when a magnetic field is applied or removed adiabatically; it drives magnetic refrigeration.",
+     "example": "Magnetic fridges rely on the magnetocaloric effect instead of a refrigerant gas.",
+     "subject": "hvac-mastery"
+    }
+   ]
+  },
+  {
+   "id": "manometer",
+   "word": "manometer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "muh-NOM-i-ter",
+   "short": "a liquid-filled tube whose level difference measures pressure",
+   "senses": [
+    {
+     "meaning": "A U-shaped or inclined tube holding water or light oil; the difference in liquid levels between its legs gives the pressure difference, Δp = ρgh.",
+     "example": "The manometer across the filter read 20 mm of water, about 196 Pa.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "static-pressure",
+    "pitot-tube"
+   ]
+  },
+  {
+   "id": "montreal-protocol",
+   "word": "Montreal Protocol",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mon-tree-AWL PROH-tuh-kol",
+   "short": "the 1987 treaty that phased out ozone-destroying chemicals",
+   "senses": [
+    {
+     "meaning": "The international treaty signed on 16 September 1987 to phase out CFCs and other chemicals that destroy the ozone layer. Every country in the world has joined it.",
+     "example": "World Ozone Day, 16 September, marks the signing of the Montreal Protocol.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "chlorofluorocarbon",
+    "ozone-layer",
+    "kigali-amendment"
+   ]
+  },
+  {
+   "id": "moody-chart",
+   "word": "Moody chart",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOO-dee CHART",
+   "short": "chart of friction factor against Re for different roughness",
+   "senses": [
+    {
+     "meaning": "A log–log chart of the Darcy friction factor against Reynolds number, with one curve per relative roughness; it plots the Colebrook equation and the laminar line 64/Re.",
+     "example": "Read the Moody chart at Re = 50 000 and ε/D = 0.001 to get f.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "friction-factor",
+    "relative-roughness"
+   ]
+  }
+ ]
+}

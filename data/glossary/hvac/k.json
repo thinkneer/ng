@@ -1,0 +1,44 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "k",
+ "entries": [
+  {
+   "id": "kelvin-planck-statement",
+   "word": "Kelvin–Planck statement",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEL-vin PLAHNK STATE-ment",
+   "short": "no cycle turns heat from one reservoir fully into work",
+   "senses": [
+    {
+     "meaning": "The form of the second law about engines: no device working in a cycle can take heat from a single reservoir and convert all of it into work. Every engine needs a sink.",
+     "example": "A ship that drives itself by cooling the sea alone would break the Kelvin–Planck statement.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "clausius-statement",
+    "perpetual-motion-machine"
+   ]
+  },
+  {
+   "id": "kigali-amendment",
+   "word": "Kigali Amendment",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ki-GAA-lee uh-MEND-munt",
+   "short": "the 2016 change to the Montreal Protocol that phases down HFCs",
+   "senses": [
+    {
+     "meaning": "An amendment agreed in Kigali, Rwanda, on 15 October 2016 that adds hydrofluorocarbons to the Montreal Protocol and cuts their use step by step in every country.",
+     "example": "Under the Kigali Amendment, India freezes HFC use in 2028 and cuts it in steps from 2032.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "montreal-protocol",
+    "hydrofluorocarbon"
+   ]
+  }
+ ]
+}

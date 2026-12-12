@@ -3,31 +3,6 @@
  "letter": "l",
  "entries": [
   {
-   "id": "laminar-flow",
-   "word": "laminar flow",
-   "kind": "term",
-   "pos": "noun",
-   "say": "LAM-i-ner FLOH",
-   "short": "smooth flow in layers, Re below about 2300 in a pipe",
-   "senses": [
-    {
-     "meaning": "Flow in which the fluid moves in smooth parallel layers with no mixing; in a pipe it holds below a Reynolds number of about 2300, and the Darcy friction factor is 64/Re.",
-     "example": "Thick oil creeping through a narrow passage is in laminar flow.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "opposites": [
-    "turbulent flow"
-   ],
-   "related": [
-    "turbulent-flow",
-    "reynolds-number"
-   ]
-  },
-  {
    "id": "latent-heat",
    "word": "latent heat",
    "kind": "term",
@@ -36,14 +11,6 @@
    "short": "heat that changes phase at constant temperature",
    "senses": [
     {
-     "meaning": "Heat that changes the phase of a substance (melting, boiling, condensing) without changing its temperature. For boiling it is written h_fg = h_g − h_f, in kJ/kg.",
-     "example": "Each kilogram of R-134a boiling at −10 °C absorbs about 206 kJ of latent heat.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    },
-    {
      "meaning": "The energy taken away by each kilogram of liquid that evaporates (or given out when it condenses), with no change of temperature: it is the energy the escaping molecules need to break free.",
      "example": "Evaporating 1 kg of sweat carries away about 2.4 MJ.",
      "subject": "feynman-1",
@@ -51,10 +18,6 @@
       "feynman"
      ]
     }
-   ],
-   "related": [
-    "sensible-heat",
-    "saturation-temperature"
    ]
   },
   {
@@ -374,32 +337,6 @@
    ]
   },
   {
-   "id": "log-mean-temperature-difference",
-   "word": "log mean temperature difference",
-   "kind": "term",
-   "pos": "noun",
-   "say": "LOG MEEN TEM-pruh-cher DIF-er-unss",
-   "short": "the true mean ΔT of a heat exchanger, from its two end differences",
-   "senses": [
-    {
-     "meaning": "LMTD = (ΔT₁ − ΔT₂)/ln(ΔT₁/ΔT₂), where ΔT₁ and ΔT₂ are hot minus cold at each end. Then Q = UA × LMTD. It is always smaller than the arithmetic mean.",
-     "example": "A condenser at 40 °C with water 30 → 35 °C has end differences of 10 K and 5 K and a log mean temperature difference of 7.2 K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "synonyms": [
-    "LMTD"
-   ],
-   "tip": "ΔT₁ and ΔT₂ are end differences, not one fluid's inlet minus outlet.",
-   "related": [
-    "counterflow",
-    "overall-heat-transfer-coefficient"
-   ]
-  },
-  {
    "id": "longitudinal-wave",
    "word": "longitudinal wave",
    "kind": "term",
@@ -420,50 +357,6 @@
     "transverse-wave",
     "compression",
     "rarefaction"
-   ]
-  },
-  {
-   "id": "loss-coefficient",
-   "word": "loss coefficient",
-   "kind": "term",
-   "pos": "noun",
-   "say": "LOS koh-i-FISH-unt",
-   "short": "number that multiplies velocity pressure to give a fitting's loss",
-   "senses": [
-    {
-     "meaning": "A dimensionless K (or C) for a fitting such as an elbow, tee or damper: its pressure loss is K times the velocity pressure. A free exit has K = 1.",
-     "example": "An elbow with turning vanes has a loss coefficient of about 0.2.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "equivalent-length",
-    "velocity-pressure"
-   ]
-  },
-  {
-   "id": "lost-work",
-   "word": "lost work",
-   "kind": "term",
-   "pos": "noun",
-   "say": "LOST WURK",
-   "short": "extra work caused by irreversibilities: T₀ times entropy generated",
-   "senses": [
-    {
-     "meaning": "The work wasted because a process is irreversible, equal to the surroundings temperature times the entropy generated. In a refrigerator, actual power = minimum (Carnot) power + lost work.",
-     "example": "A cold store needing 3 kW at the Carnot limit but drawing 6 kW has 3 kW of lost work.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "entropy-generation",
-    "second-law-efficiency"
    ]
   },
   {

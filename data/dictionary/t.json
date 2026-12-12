@@ -112,29 +112,6 @@
    ]
   },
   {
-   "id": "temperature-glide",
-   "word": "temperature glide",
-   "kind": "term",
-   "pos": "noun",
-   "say": "TEM-pruh-chur GLIDE",
-   "short": "dew point minus bubble point of a blend",
-   "senses": [
-    {
-     "meaning": "The rise in boiling temperature of a zeotropic blend at constant pressure, from the bubble point to the dew point.",
-     "example": "R-407C glides about 6 K, R-410A about 0.1 K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "zeotropic-blend",
-    "bubble-point",
-    "dew-point"
-   ]
-  },
-  {
    "id": "tendon",
    "word": "tendon",
    "kind": "term",
@@ -326,50 +303,6 @@
    ]
   },
   {
-   "id": "thermal-conductivity",
-   "word": "thermal conductivity",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THER-mul kon-duk-TIV-i-tee",
-   "short": "how well a material conducts heat, in W/m K",
-   "senses": [
-    {
-     "meaning": "A material property, k: the heat flow per square metre for a temperature gradient of one kelvin per metre. Metals have high k; insulation, which is mostly trapped gas, has very low k.",
-     "example": "Copper has a thermal conductivity near 390 W/m K, polyurethane foam about 0.023 W/m K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "W/m K is conductivity; W/m² K is a heat transfer coefficient. Do not mix them.",
-   "related": [
-    "fouriers-law",
-    "thermal-resistance"
-   ]
-  },
-  {
-   "id": "thermal-efficiency",
-   "word": "thermal efficiency",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THUR-mul ih-FISH-un-see",
-   "short": "work out divided by heat in, for an engine",
-   "senses": [
-    {
-     "meaning": "For a heat engine, the net work output divided by the heat supplied, η = W/Q_H. The second law keeps it below 1.",
-     "example": "An engine giving 900 kW from 2400 kW of fuel heat has a thermal efficiency of 37.5 %.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "heat-engine"
-   ]
-  },
-  {
    "id": "thermal-energy",
    "word": "thermal energy",
    "kind": "term",
@@ -389,109 +322,6 @@
    "related": [
     "energy",
     "kinetic-energy"
-   ]
-  },
-  {
-   "id": "thermal-mass",
-   "word": "thermal mass",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THER-mul MASS",
-   "short": "heavy material that soaks up heat slowly and gives it back later",
-   "senses": [
-    {
-     "meaning": "The ability of heavy walls, floors or water to store heat, so that outside temperature swings reach the inside hours later and much smaller.",
-     "example": "The thick stone walls' thermal mass kept the fort cool until evening.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "thermal-energy"
-   ]
-  },
-  {
-   "id": "thermal-reservoir",
-   "word": "thermal reservoir",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THUR-mul REZ-er-vwahr",
-   "short": "a body so large its temperature stays fixed as heat flows",
-   "senses": [
-    {
-     "meaning": "An idealised body with so much heat capacity that it can give or take heat without its temperature changing. One that gives heat is a source; one that takes heat is a sink.",
-     "example": "The outdoor air acts as a thermal reservoir for an air-cooled condenser.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "heat-engine"
-   ]
-  },
-  {
-   "id": "thermal-resistance",
-   "word": "thermal resistance",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THER-mul ri-ZIS-tunss",
-   "short": "temperature difference needed per watt of heat flow, in K/W",
-   "senses": [
-    {
-     "meaning": "The opposition a layer or a surface film offers to heat flow: L/kA for a flat layer, ln(r₂/r₁)/2πkL for a cylinder, 1/hA for a film. Resistances in series add, like electrical resistors.",
-     "example": "The insulation has the largest thermal resistance in the wall, so most of the temperature drop happens across it.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "fouriers-law",
-    "overall-heat-transfer-coefficient"
-   ]
-  },
-  {
-   "id": "thermodynamic-temperature-scale",
-   "word": "thermodynamic temperature scale",
-   "kind": "term",
-   "pos": "noun",
-   "say": "thur-moh-dy-NAM-ik TEM-pruh-chur SKALE",
-   "short": "the kelvin scale, defined by Q_H/Q_L = T_H/T_L",
-   "senses": [
-    {
-     "meaning": "An absolute temperature scale, independent of any substance, defined so that for a reversible cycle the ratio of heats equals the ratio of temperatures. It is the kelvin scale.",
-     "example": "Carnot COPs use the thermodynamic temperature scale, so −10 °C goes in as 263.15 K.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "carnot-principle"
-   ]
-  },
-  {
-   "id": "thermostat",
-   "word": "thermostat",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THER-muh-stat",
-   "short": "a device that switches heating or cooling to hold a set temperature",
-   "senses": [
-    {
-     "meaning": "A device that senses temperature and switches a heater, boiler or air conditioner on and off (or up and down) to hold the temperature at a chosen set point.",
-     "example": "Warren Johnson patented an electric room thermostat in 1883.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
    ]
   },
   {
@@ -527,32 +357,6 @@
      "meaning": "The strip of floor at the entrance of a house; the doorway.",
      "example": "Grandmother drew a rangoli at the threshold."
     }
-   ]
-  },
-  {
-   "id": "throttling",
-   "word": "throttling",
-   "kind": "term",
-   "pos": "noun",
-   "say": "THROT-ling",
-   "short": "pressure drop through a valve with no heat or work",
-   "senses": [
-    {
-     "meaning": "Forcing a fluid through a narrow opening such as an expansion valve. No heat or work is exchanged, so the enthalpy before and after is the same while pressure and temperature fall.",
-     "example": "Throttling in the expansion valve drops the refrigerant to evaporator pressure.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "tip": "Throttling keeps enthalpy constant, not temperature.",
-   "related": [
-    "enthalpy"
-   ],
-   "forms": [
-    "throttle",
-    "throttled"
    ]
   },
   {
@@ -738,27 +542,6 @@
    ]
   },
   {
-   "id": "ton-of-refrigeration",
-   "word": "ton of refrigeration (TR)",
-   "kind": "term",
-   "pos": "noun",
-   "say": "TUN uv ri-frij-uh-RAY-shun",
-   "short": "a cooling rate of 12 000 BTU/h, about 3.517 kW",
-   "senses": [
-    {
-     "meaning": "A rate of cooling equal to 12 000 BTU/h (3.517 kW or 211 kJ/min), the heat absorbed by one short ton of ice melting in 24 hours.",
-     "example": "The office needs a 40 TR chiller, about 141 kW of cooling.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "british-thermal-unit"
-   ]
-  },
-  {
    "id": "tone",
    "word": "tone",
    "kind": "literary",
@@ -820,28 +603,6 @@
    ],
    "related": [
     "electric-dipole"
-   ]
-  },
-  {
-   "id": "total-pressure",
-   "word": "total pressure",
-   "kind": "term",
-   "pos": "noun",
-   "say": "TOH-tul PRESH-er",
-   "short": "static pressure plus velocity pressure",
-   "senses": [
-    {
-     "meaning": "The sum of static and velocity pressure: the whole mechanical energy per cubic metre of the flowing air. It always falls along a duct unless a fan adds energy.",
-     "example": "The fan raises the total pressure by 400 Pa to pay for every loss in the system.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "static-pressure",
-    "velocity-pressure"
    ]
   },
   {
@@ -1002,27 +763,6 @@
    ]
   },
   {
-   "id": "triple-point",
-   "word": "triple point",
-   "kind": "term",
-   "pos": "noun",
-   "say": "TRIP-ul POINT",
-   "short": "state where solid, liquid and vapour coexist",
-   "senses": [
-    {
-     "meaning": "The single pressure and temperature at which the solid, liquid and vapour phases of a pure substance are in equilibrium together. For water it is 0.01 °C and 0.612 kPa.",
-     "example": "Below its triple-point pressure, dry ice turns straight to vapour instead of melting.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "critical-point"
-   ]
-  },
-  {
    "id": "troposphere",
    "word": "troposphere",
    "kind": "term",
@@ -1073,14 +813,6 @@
    "short": "churning, mixing flow, Re above about 4000 in a pipe",
    "senses": [
     {
-     "meaning": "Flow full of eddies that mix the fluid across the section; in a pipe it holds above a Reynolds number of about 4000, and friction depends on both Re and wall roughness.",
-     "example": "Air in almost every supply duct is in turbulent flow.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    },
-    {
      "meaning": "In physics, swirling flow in which small eddies grow into big ones; its laws are known but its details cannot be predicted, a famous unsolved problem.",
      "example": "Smoke from an incense stick breaks into turbulent flow a few centimetres up.",
      "subject": "feynman-1",
@@ -1091,32 +823,6 @@
    ],
    "opposites": [
     "laminar flow"
-   ],
-   "related": [
-    "laminar-flow",
-    "reynolds-number",
-    "friction-factor"
-   ]
-  },
-  {
-   "id": "two-phase-flow",
-   "word": "two-phase flow",
-   "kind": "term",
-   "pos": "noun",
-   "say": "TOO-fayz FLOH",
-   "short": "liquid and vapour flowing together in one pipe",
-   "senses": [
-    {
-     "meaning": "Flow of a liquid and its vapour together, as in an evaporator tube or a condenser; it forms patterns such as bubbly, slug, annular and mist flow, and loses more pressure than liquid alone.",
-     "example": "Refrigerant leaving the expansion valve enters the evaporator as two-phase flow.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "vapour-quality"
    ]
   }
  ]

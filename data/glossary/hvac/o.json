@@ -1,0 +1,66 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "o",
+ "entries": [
+  {
+   "id": "ondol",
+   "word": "ondol",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ON-dol",
+   "short": "Korean floor heating with smoke channels under stone",
+   "senses": [
+    {
+     "meaning": "A Korean way of heating a room: smoke from the kitchen fire runs through channels under a stone floor before leaving by a chimney.",
+     "example": "In winter the family slept on the warm ondol floor.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "hypocaust"
+   ]
+  },
+  {
+   "id": "overall-heat-transfer-coefficient",
+   "word": "overall heat transfer coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OH-ver-awl HEET TRANS-fer koh-i-FISH-unt",
+   "short": "U in Q = UAΔT between two fluids, W/m² K",
+   "senses": [
+    {
+     "meaning": "One coefficient that folds in every resistance between two fluids: both films, the wall and any fouling. 1/U is the sum of those resistances per unit area, all referred to one chosen area.",
+     "example": "A clean condenser tube might have an overall heat transfer coefficient of 1 900 W/m² K, falling to 1 750 with a fouling allowance.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "U-value",
+    "U-factor"
+   ],
+   "related": [
+    "thermal-resistance",
+    "fouling-factor",
+    "heat-transfer-coefficient"
+   ]
+  },
+  {
+   "id": "ozone-layer",
+   "word": "ozone layer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OH-zohn LAY-ur",
+   "short": "the layer of ozone gas high in the air that absorbs UV",
+   "senses": [
+    {
+     "meaning": "A region of the stratosphere rich in ozone gas that absorbs most of the Sun's harmful ultraviolet rays.",
+     "example": "CFCs once thinned the ozone layer over Antarctica.",
+     "subject": "science"
+    }
+   ],
+   "related": [
+    "stratosphere"
+   ]
+  }
+ ]
+}

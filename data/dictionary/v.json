@@ -128,55 +128,6 @@
    ]
   },
   {
-   "id": "vapour-quality",
-   "word": "vapour quality (dryness fraction)",
-   "kind": "term",
-   "pos": "noun",
-   "say": "VAY-per KWOL-i-tee",
-   "short": "mass share of vapour in a wet mixture, x",
-   "senses": [
-    {
-     "meaning": "The fraction of the mass of a liquid–vapour mixture that is vapour, written x. It is 0 for saturated liquid and 1 for saturated vapour, and any property is y_f + x·y_fg.",
-     "example": "After the expansion valve the refrigerant has a quality of about 0.3: a third is already vapour.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "synonyms": [
-    "dryness fraction",
-    "quality"
-   ],
-   "related": [
-    "saturated-liquid",
-    "latent-heat"
-   ]
-  },
-  {
-   "id": "vapour-compression-cycle",
-   "word": "vapour-compression cycle",
-   "kind": "term",
-   "pos": "noun",
-   "say": "VAY-per kum-PRESH-un SY-kul",
-   "short": "evaporate, compress, condense, expand: the cycle in most cooling machines",
-   "senses": [
-    {
-     "meaning": "The closed loop used in most refrigerators and air conditioners: refrigerant evaporates at low pressure (taking heat), is compressed, condenses at high pressure (giving out heat) and passes through an expansion device back to the evaporator.",
-     "example": "Oliver Evans described a vapour-compression cycle in 1805; Perkins built one in 1834.",
-     "subject": "hvac-history",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "compressor",
-    "refrigerant",
-    "absorption-refrigeration"
-   ]
-  },
-  {
    "id": "vascular-tissue",
    "word": "vascular tissue",
    "kind": "term",
@@ -260,29 +211,6 @@
    "related": [
     "speed",
     "acceleration"
-   ]
-  },
-  {
-   "id": "velocity-pressure",
-   "word": "velocity pressure",
-   "kind": "term",
-   "pos": "noun",
-   "say": "vuh-LOS-i-tee PRESH-er",
-   "short": "pressure equivalent of the air's speed, ρV²/2",
-   "senses": [
-    {
-     "meaning": "The kinetic energy of a flowing fluid per unit volume, ρV²/2 in Pa; about 0.6V² for standard air. It is the pressure gained if the flow is brought to rest.",
-     "example": "At 5 m/s the velocity pressure of air is about 15 Pa.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "static-pressure",
-    "total-pressure",
-    "pitot-tube"
    ]
   },
   {
@@ -374,28 +302,6 @@
    ]
   },
   {
-   "id": "viscosity",
-   "word": "viscosity",
-   "kind": "term",
-   "pos": "noun",
-   "say": "vis-KOS-i-tee",
-   "short": "a fluid's resistance to flowing or sliding over itself",
-   "senses": [
-    {
-     "meaning": "How strongly a fluid resists layers sliding past each other, in Pa s. Dividing by density gives the kinematic viscosity in m²/s, used in the Reynolds number.",
-     "example": "Cold glycol has a high viscosity, so a chilled-water pump works harder on a cold start.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "reynolds-number",
-    "laminar-flow"
-   ]
-  },
-  {
    "id": "vocation",
    "word": "vocation",
    "kind": "word",
@@ -415,27 +321,6 @@
    ],
    "related": [
     "dignity-of-labour"
-   ]
-  },
-  {
-   "id": "vortex-tube",
-   "word": "vortex tube",
-   "kind": "term",
-   "pos": "noun",
-   "say": "VOR-teks TYOOB",
-   "short": "a tube that splits compressed air into hot and cold streams",
-   "senses": [
-    {
-     "meaning": "A device with no moving parts in which compressed air swirls along a tube; the outer flow leaves hot past a valve and the reversed core flow leaves cold through a diaphragm.",
-     "example": "The machinist clipped a vortex tube to the lathe to cool the cutting tool.",
-     "subject": "hvac-mastery",
-     "classes": [
-      "hvac"
-     ]
-    }
-   ],
-   "related": [
-    "cold-fraction"
    ]
   }
  ]

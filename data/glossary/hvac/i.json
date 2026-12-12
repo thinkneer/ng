@@ -1,0 +1,240 @@
+{
+ "$schema": "../../../schemas/dictionary.schema.json",
+ "letter": "i",
+ "entries": [
+  {
+   "id": "ice-house",
+   "word": "ice house",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ICE howss",
+   "short": "a building for storing natural ice through the warm months",
+   "senses": [
+    {
+     "meaning": "A building, often partly underground and thickly insulated, for storing ice cut in winter or shipped from abroad so that it lasts into summer.",
+     "example": "Ice shipped from Boston was kept in the Calcutta ice house.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "yakhchal"
+   ]
+  },
+  {
+   "id": "ideal-gas",
+   "word": "ideal gas",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-DEE-ul GAS",
+   "short": "a gas that obeys pv = RT",
+   "senses": [
+    {
+     "meaning": "A model gas whose molecules take up no space and do not attract each other, so it obeys pv = RT and its internal energy depends only on temperature. Air at normal conditions is very close to ideal.",
+     "example": "Treat the air as an ideal gas with R = 0.287 kJ/kg K.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "polytropic"
+   ]
+  },
+  {
+   "id": "incompressible-flow",
+   "word": "incompressible flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-kum-PRES-i-bul FLOH",
+   "short": "flow in which the fluid's density stays constant",
+   "senses": [
+    {
+     "meaning": "Flow treated as having constant density. Water always is, and air in HVAC ducts nearly is, because duct pressures change by less than 1 % of atmospheric pressure.",
+     "example": "Treating duct air as incompressible lets us write Q = AV at every section.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "continuity-equation"
+   ]
+  },
+  {
+   "id": "insulator",
+   "word": "insulator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-syuh-lay-tur",
+   "short": "a material in which charge stays where it is put",
+   "senses": [
+    {
+     "meaning": "A material with almost no free charges, so charge placed on it does not spread.",
+     "example": "The plastic coating on a wire is an insulator.",
+     "subject": "physics"
+    }
+   ],
+   "opposites": [
+    "conductor"
+   ]
+  },
+  {
+   "id": "intensive-property",
+   "word": "intensive property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-TEN-siv PROP-er-tee",
+   "short": "a property that does not depend on the amount",
+   "senses": [
+    {
+     "meaning": "A property that has the same value whatever the size of the system, such as pressure, temperature or density.",
+     "example": "Cut a tank of air in half and its temperature, an intensive property, stays the same.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "extensive-property"
+   ]
+  },
+  {
+   "id": "internal-energy",
+   "word": "internal energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-TUR-nul EN-er-jee",
+   "short": "the energy stored in a substance's molecules",
+   "senses": [
+    {
+     "meaning": "The energy held by the molecules of a substance as motion and attraction, written U (kJ) or u (kJ/kg). For an ideal gas it depends only on temperature.",
+     "example": "Stirring the gas raised its internal energy and its temperature.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "enthalpy"
+   ]
+  },
+  {
+   "id": "interpolation",
+   "word": "interpolation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ter-puh-LAY-shun",
+   "short": "estimating a value between two table rows",
+   "senses": [
+    {
+     "meaning": "Finding a value that lies between two listed entries by assuming a straight line between them: y = y₁ + (x − x₁)(y₂ − y₁)/(x₂ − x₁).",
+     "example": "Interpolate between the 50 °C and 60 °C rows to get the enthalpy at 57 °C.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "tip": "Interpolate between close rows; strongly curved properties like saturation pressure give larger errors."
+  },
+  {
+   "id": "inversion-temperature",
+   "word": "inversion temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-VUR-zhun TEM-pruh-cher",
+   "short": "temperature above which throttling warms a gas instead of cooling it",
+   "senses": [
+    {
+     "meaning": "The temperature, at a given pressure, at which the Joule–Thomson coefficient is zero; joining these points gives the inversion curve. Inside it throttling cools a gas; outside it, throttling warms it.",
+     "example": "Helium must be cooled below its inversion temperature before throttling can liquefy it.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "joule-thomson-effect"
+   ]
+  },
+  {
+   "id": "inverter-compressor",
+   "word": "inverter compressor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-VER-ter kum-PRES-er",
+   "short": "a compressor whose speed changes to match the cooling needed",
+   "senses": [
+    {
+     "meaning": "A compressor driven through electronics that change the motor's speed, so it runs slowly at part load instead of switching fully on and off. It saves energy and holds the room temperature steadier.",
+     "example": "Toshiba sold the first inverter split air conditioners in Japan in 1980–81.",
+     "subject": "hvac-history"
+    }
+   ],
+   "related": [
+    "compressor"
+   ]
+  },
+  {
+   "id": "irreversibility",
+   "word": "irreversibility",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ir-ih-vur-suh-BIL-ih-tee",
+   "short": "any effect that makes a process impossible to undo fully",
+   "senses": [
+    {
+     "meaning": "A feature such as friction, heat transfer across a finite temperature difference, throttling or mixing that stops a process from being reversible and generates entropy.",
+     "example": "Throttling in the expansion valve is the largest irreversibility in many small systems.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "reversible-process",
+    "entropy-generation"
+   ]
+  },
+  {
+   "id": "isentropic",
+   "word": "isentropic",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-sen-TROP-ik",
+   "short": "at constant entropy: reversible and adiabatic",
+   "senses": [
+    {
+     "meaning": "Describes a process in which entropy stays constant, which happens when it is both reversible and adiabatic. The ideal refrigeration compressor is isentropic.",
+     "example": "The outlet state of an isentropic compressor is found by keeping s₂ = s₁.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "entropy",
+    "adiabatic"
+   ]
+  },
+  {
+   "id": "isobaric",
+   "word": "isobaric",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-BAR-ik",
+   "short": "at constant pressure",
+   "senses": [
+    {
+     "meaning": "Describes a process at constant pressure (n = 0 in pVⁿ = C). Condensing and evaporating refrigerant are close to isobaric.",
+     "example": "Heating in the condenser is treated as isobaric.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "polytropic"
+   ]
+  },
+  {
+   "id": "isothermal",
+   "word": "isothermal",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-THUR-mul",
+   "short": "at constant temperature",
+   "senses": [
+    {
+     "meaning": "Describes a process at constant temperature (n = 1 for an ideal gas). Isothermal compression needs the least work of all compression paths.",
+     "example": "Ideal isothermal compression would need continuous cooling of the cylinder.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "adiabatic"
+   ]
+  }
+ ]
+}
