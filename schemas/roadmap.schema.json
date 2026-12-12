@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Roadmap of a depth-first book (books after Class 12, admin decision 12 Dec 2026)",
+  "description": "content/<class>/<stream>/<subject>/roadmap.json: the way through the book in stages, from first principles to the real problems a learner will be able to solve. No times, no marks.",
+  "type": "object",
+  "required": ["title", "stages"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string" },
+    "intro": { "type": "string", "maxLength": 500 },
+    "how": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "description": "How to work through each stage, one line each" },
+    "stages": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "goal", "solve"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "title": { "type": "string" },
+          "goal": { "type": "string", "maxLength": 300, "description": "What the learner understands at the end, in one or two lines" },
+          "chapters": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }, "description": "Chapters of this subject, in order (written or still to come)" },
+          "learn": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "description": "First principles this stage builds" },
+          "solve": { "type": "array", "minItems": 1, "items": { "type": "string", "maxLength": 220 }, "description": "Real problems the learner can solve from first principles after this stage" },
+          "checkpoint": { "type": "string", "maxLength": 400, "description": "One problem worked on paper, untimed, that proves the stage" },
+          "also": { "type": "array", "items": { "type": "object", "required": ["label", "url"], "additionalProperties": false, "properties": { "label": { "type": "string" }, "url": { "type": "string" } } }, "description": "Other books or lessons to read alongside (app routes #/… or https)" }
+        }
+      }
+    },
+    "paper": { "type": "string", "maxLength": 400, "description": "A standing task on paper shown at the end" }
+  }
+}

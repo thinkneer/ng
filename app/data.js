@@ -53,6 +53,7 @@ export const data = {
   sheets: (subject, chapterId) => getText(`${subject.path}/${chapterId}/sheets.md`),
   bookmap: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/bookmap.json`),
   timeline: (subject) => getJSON(`${subject.path}/timeline.json`),
+  roadmap: (subject) => getJSON(`${subject.path}/roadmap.json`),
   questions: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/questions.json`),
   cards: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/cards.json`),
   mindTools: () => getJSON('data/mind-tools.json'),
@@ -84,6 +85,18 @@ export const AFTER_12 = ['hvac', 'feynman', 'ielts'];
 export function afterTwelve(classId) { return AFTER_12.includes(String(classId)); }
 /** What a full paper follows: the board pattern (Class 10, 12), the school's (9, 11) or a self-test (after Class 12). */
 export function patternWord(classId) { return afterTwelve(classId) ? 'self-test' : ['10', '12'].includes(String(classId)) ? 'board' : 'school exam'; }
+// Depth-first books (admin decision, 12 Dec 2026): HVAC and Feynman are for understanding, not for timed papers.
+// Their pages show a roadmap / timeline guide and untimed worked problems; no Formula sheet, Exam eve, Exam mode or marks.
+// IELTS stays exam-shaped: it is a timed test.
+export const DEPTH_FIRST = ['hvac', 'feynman'];
+export function depthFirst(classId) { return DEPTH_FIRST.includes(String(classId)); }
+/** Problem levels used by depth-first books instead of marks and question types. */
+export const LEVELS = [
+  { id: 'check', label: 'Check the idea', sub: 'Quick checks · answered for you', types: ['mcq', 'ar'] },
+  { id: 'reason', label: 'Reason it out', sub: 'Short explanations and worked steps', types: ['vsa2', 'sa3'] },
+  { id: 'deep', label: 'Deep problems', sub: 'From first principles · take your time', types: ['la5', 'case'] },
+];
+export const levelOf = (type) => LEVELS.find((l) => l.types.includes(type)) || LEVELS[1];
 export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
 // "Class 12" for school classes; a class after Class 12 is just its name.
 const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS' };

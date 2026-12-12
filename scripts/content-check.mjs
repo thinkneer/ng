@@ -38,6 +38,7 @@ for (const c of classDirs) for (const s of readdirSync(join(ROOT, 'content', c))
 if (!subjectHits.length) { console.error(`No subject "${subject}" under content/${WANT_CLASS ? `class-${WANT_CLASS}/` : ''}`); process.exit(2); }
 if (subjectHits.length > 1) { console.error(`"${subject}" exists in more than one class (${subjectHits.map((f) => `class ${f.cls}`).join(', ')}): add --class=<N>`); process.exit(2); }
 const { dir: subDir, cls, stream } = subjectHits[0];
+const DEEP = ['hvac', 'feynman'].includes(cls); // depth-first books after Class 12 (CLAUDE.md §1e)
 const subjectJson = JSON.parse(readFileSync(join(subDir, 'subject.json'), 'utf8'));
 const allChapters = (subjectJson.units || []).flatMap((u) => (u.chapters || []).map((c) => (typeof c === 'string' ? c : c.id))).filter((id) => existsSync(join(subDir, id)));
 const chapters = chapterArgs.length ? chapterArgs : allChapters;
@@ -74,9 +75,13 @@ for (const ch of chapters) {
       if (!['vsa2', 'sa3', 'la5', 'case'].includes(q.type)) continue;
       if (!q.hint) add('WARN', ch, `question ${q.id}`, 'no hint');
       const txt = JSON.stringify(q);
-      if (!/How much to write/i.test(txt) || !/answer must contain/i.test(txt) || !/Marks are lost for/i.test(txt)) notScript++;
+      if (DEEP) {
+        // Depth-first books (CLAUDE.md §1e): worked solutions, no clock and no marks talk.
+        if (/How much to write|Marks are lost for|\bminutes?\b.{0,3}\*/i.test(txt)) add('WARN', ch, `question ${q.id}`, 'exam framing in a depth-first book: drop "How much to write · N minutes" and "Marks are lost for" (CLAUDE.md §1e)');
+        if (!/A complete answer shows/i.test(txt) || !/Where people slip/i.test(txt)) notScript++;
+      } else if (!/How much to write/i.test(txt) || !/answer must contain/i.test(txt) || !/Marks are lost for/i.test(txt)) notScript++;
     }
-    if (notScript) add('INFO', ch, 'answers', `${notScript} written answer(s) not yet in answer-script style (CLAUDE.md §5)`);
+    if (notScript) add('INFO', ch, 'answers', DEEP ? `${notScript} written answer(s) without "A complete answer shows" / "Where people slip" (CLAUDE.md §1e)` : `${notScript} written answer(s) not yet in answer-script style (CLAUDE.md §5)`);
   }
 }
 

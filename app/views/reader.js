@@ -3,7 +3,7 @@
 // Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
 import { html, raw, icon, esc, emptyState, haptic, openSheet } from '../ui.js';
-import { data, routeFor, unitTag } from '../data.js';
+import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
@@ -110,7 +110,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
-          const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = 'Formula sheet';
+          const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = depthFirst(cls.id) ? 'Key equations' : 'Formula sheet';
           const holder = document.createElement('div');
           content.append(h, holder);
           const build = async () => { const fm = await renderMarkdown(formulas, { unitColour: unit.colour }); holder.replaceWith(fm); attach(fm, `${sub.id}/${ch.id}/formulas`); measure(); };
