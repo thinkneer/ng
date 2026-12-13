@@ -6,8 +6,38 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 
 **Class by class (Niyaz, 10 Dec 2026, evening):** finish all of Class 9, then Class 10, then Class 11, then Class 12. No more alternating. The point is to learn on the way: every run reads `status/ncert-lessons.md` first and leaves notes for the next run, so the notes get better as the queue climbs from Class 9 to Class 12.
 
+## Priority first: Class 12 question banks (Niyaz, 13 Dec 2026)
+Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are thin (13 Dec: Physics about 12 questions a chapter, Chemistry about 16; bank-check gives Physics 3 fresh papers and Chemistry 2, target 4). **Until this list is empty, every run takes its first unticked item before any class lane.**
+- Each item: one chapter. Bring `questions.json` to **about 25 questions** as a ladder (warm-up → board level → harder), every type the pattern uses, new questions added **at the end** (ids never change), each with a hint, an answer-script model answer (CLAUDE.md §5) and a scheme that adds up; check every number by computation. Fix any old question in that chapter that lacks a hint or script-style answer. No other files need touching unless a question exposes a gap in the notes.
+- Then run `node scripts/bank-check.mjs <subject> --class 12` and write its "fresh papers" line in the run line. When a subject reaches 4 fresh papers, tick its remaining items `- [x] (bank full)` and move on.
+- Order: thinnest chapter first, as listed. A Priority item skips the recipe and innovation steps; reading the NCERT chapter is still done, so new questions follow its exercises and examples (never copied).
+- [ ] physics ch-08 (9 Qs)
+- [ ] physics ch-13 (9 Qs)
+- [ ] physics ch-04 (10 Qs)
+- [ ] physics ch-05 (10 Qs)
+- [ ] physics ch-06 (10 Qs)
+- [ ] physics ch-07 (10 Qs)
+- [ ] physics ch-11 (10 Qs)
+- [ ] physics ch-10 (11 Qs)
+- [ ] physics ch-12 (11 Qs)
+- [ ] physics ch-09 (12 Qs)
+- [ ] physics ch-03 (13 Qs)
+- [ ] physics ch-14 (13 Qs)
+- [ ] physics ch-02 (15 Qs)
+- [ ] chemistry ch-10 (12 Qs)
+- [ ] chemistry ch-06 (13 Qs)
+- [ ] chemistry ch-07 (13 Qs)
+- [ ] chemistry ch-05 (14 Qs)
+- [ ] chemistry ch-09 (14 Qs)
+- [ ] chemistry ch-04 (15 Qs)
+- [ ] chemistry ch-03 (17 Qs)
+- [ ] chemistry ch-01 (18 Qs)
+- [ ] chemistry ch-08 (19 Qs)
+- [ ] chemistry ch-02 (21 Qs)
+- [ ] english-core: chapters under 10 questions (lowest 3), one per run, after Physics and Chemistry
+
 ## How a run picks its item
-- **Lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
+- **First the Priority list above** while it has unticked items. Then **lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
 - Skip an item listed under **Claimed** less than 3 hours ago; an older claim belongs to a failed run, so take it.
 - An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same class.
 - **Scope for now (Niyaz, 10 Dec 2026):** Class 9 → Class 10 → Class 11 **Science stream** → Class 12 **Science stream**. No Commerce or Humanities.
@@ -15,7 +45,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Next lane:** Class 9
+**Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
 
