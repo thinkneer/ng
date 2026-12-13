@@ -59,6 +59,7 @@ No "(to be added as SVG)" placeholders remain in any file.
 - Every written and case question has a `hint`.
 - All labelled `PYQ-style` (own wording; none verified against a year). Step marks are estimates of the usual CBSE split and add up (build check). The one new numerical (Ch 1 case, π = 4.93 atm) was computed by script.
 - Stars were assigned by matching each question to the star rating of its question type; estimates.
+- **Ch 10 question bank (Priority run, 13 Dec 2026, from NCERT lech205):** 12 → 25 questions as a ladder: 3 MCQ (fat-soluble vitamin, amylose link, glycogen unit count), 1 A–R (pentaacetate and hydroxylamine), 2 × 2-mark (glycogen/starch/cellulose; zwitter ion vs halo acids), 3 × 3-mark (glucose with HI/Br₂/HNO₃; fibrous vs globular + boiled egg; DNA base percentages + RNA single strand), a blood-glucose hormones case (OR: steroid hormones), 3 × 5-mark (sucrose hydrolysis masses + invert sugar rotation ≈ −20°; glucose pentaacetate 19.5 g from 9.0 g; enzyme Eₐ 6.22 vs 2.15 kJ mol⁻¹ → ≈ 4.9× at 310 K + Gly–Ala). Old written answers s5-q11, q16, q17, q19 rewritten in answer-script style; q16 and q17 schemes repaired. DNA card labels enlarged (content-check WARN). Numbers computed in python3. bank-check: 3 fresh papers (add next: 5-mark +4, 3-mark +1).
 
 ### Board answers, topper style (started 14 Nov)
 - Six questions per chapter (2 × 2-mark, 2 × 3-mark, one 4-mark case, one 5-mark), ids `chem-tNN-qNN`, `topic: "Board answer, topper style"`, in `questions.json` so they appear in Practice with self-marking.

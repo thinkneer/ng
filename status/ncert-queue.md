@@ -24,7 +24,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] (bank full) physics ch-03 (13 Qs)
 - [x] (bank full) physics ch-14 (13 Qs)
 - [x] (bank full) physics ch-02 (15 Qs)
-- [ ] chemistry ch-10 (12 Qs)
+- [x] chemistry ch-10 (12 → 25 Qs)
 - [ ] chemistry ch-06 (13 Qs)
 - [ ] chemistry ch-07 (13 Qs)
 - [ ] chemistry ch-05 (14 Qs)
@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- Class 12 chemistry ch-10 · 2026-12-13 14:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -174,3 +173,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-13 05:58 UTC · Class 9 · maths ch-02 Introduction to Linear Polynomials · new chapter: 13 sections, own machine / matchstick / line-graph / slopes / parallel-lines figures with pins, living graph with slope and intercept sliders, Sheets page (two-point derivation sheet; Diophantus' age; where °C = °F), 3 discovery cards, 3 timeline events (+1 picture), 27 questions, 13 cards, 18 new dictionary terms + a maths sense on slope, recipe iemh102 tested with the real reflow() (12/12 sections); lessons condensed (run 13) · next: Class 9 maths ch-03
 - 2026-12-13 08:49 UTC · Priority · Class 12 physics ch-08 question bank · 9 → 25 questions (5 MCQ, 2 A–R, 3 × 2-mark, 3 × 3-mark, a wave-equation case, 2 × 5-mark), hints added to the 4 old MCQ/A–R, broken LaTeX escapes fixed in the old 5-marker's scheme · bank-check: 3 fresh papers (3-mark gap closed; add next: 5-mark +3, III–IV, VII–VIII, IX) · next: physics ch-13
 - 2026-12-13 11:49 UTC · Priority · Class 12 physics ch-13 question bank · 9 → 25 questions (4 MCQ, 2 A–R, 3 × 2-mark incl. a nucleon potential-energy sketch, 3 × 3-mark: O-16 binding energy, two Q values, 1 g of U-235 vs coal; a fusion-barrier case; 3 × 5-mark: fission BE/A estimate, nuclear density + neutron-star radius, p–p cycle + deuterium heater), hints added to the 4 old MCQ/A–R · bank-check: **4 fresh papers (target met)**, so the other Physics Priority items are ticked (bank full) · next: chemistry ch-10
+- 2026-12-13 14:48 UTC · Priority · Class 12 chemistry ch-10 Biomolecules question bank · 12 → 25 questions (3 MCQ, 1 A–R, 2 × 2-mark, 3 × 3-mark incl. DNA base percentages, a blood-glucose hormones case, 3 × 5-mark: sucrose → invert sugar with masses and rotation, glucose pentaacetate yield, enzyme Eₐ rate ratio + Gly–Ala), 4 old written answers rewritten in script style with schemes repaired · bank-check: 3 fresh papers (add next: 5-mark +4, 3-mark +1) · next: chemistry ch-06

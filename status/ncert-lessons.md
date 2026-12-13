@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-13 · Class 12 Chemistry ch-10 (question bank, Priority): **lech205 (Part 2) came straight from ncert.nic.in** with the Root YE bundle; Chemistry Part 2 is lech201–205 (ch-06 = lech201).
+- A descriptive chapter still gives honest numericals from the book's own data: hydrolysis masses (water adds in: 34.2 g sucrose → 18.0 g + 18.0 g), invert-sugar rotation as the average of +52.5° and −92.4°, pentaacetate +42 per OH, glycogen units at 162 g mol⁻¹, and NCERT's enzyme Eₐ values in an Arrhenius ratio (a cross-chapter 5-marker).
+- Check what the book actually says before building a number on it: mutarotation rotations (+112°/+18.7°) are not in the current NCERT, so they stayed out.
+- Old Expert-sheet schemes were split badly by an earlier script ("(a) Any two" as a step); read every old scheme, not just the answer, when a chapter comes up.
+- `\underline` inside `\ce{}` is risky; break long `\ce` chains with `aligned` after a bond (`…CO-NH}\\&\ce{-CH(CH3)…`) and name the bond in words.
 - 2026-12-13 · Class 12 Physics ch-13 (question bank, Priority): **Class 12 Part 2 PDFs (leph2xx) are not in Drive**; fetch them from ncert.nic.in with the Root YE bundle (works). Drive holds leph104–108 only.
 - KaTeX rejects a superscript on a spacing command: `\,^1_1\text{H}` fails; write `{}^1_1\text{H}`. Long nuclear equations go in `aligned`, one break after the arrow.
 - A short, mostly-descriptive chapter still gives three 5-markers by joining two ideas: definition + a BE/A estimate; a derivation + an order-of-magnitude (neutron-star radius); a mechanism + a practical number (fuel running a heater). Students remember the surprising number.

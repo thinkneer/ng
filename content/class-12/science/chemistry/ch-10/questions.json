@@ -79,14 +79,14 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "What are reducing sugars? What happens when glucose is treated with bromine water?",
-    "model_answer": "Reducing sugars are carbohydrates that reduce Fehling's solution and Tollens' reagent; they have a free aldehydic or ketonic group (e.g. glucose, maltose). [1]<br>\nBromine water (a mild oxidising agent) oxidises glucose to gluconic acid, showing that the carbonyl group is an aldehyde:<br>\n$\\begin{gathered}\\ce{HOCH2(CHOH)4CHO}\\\\ \\ce{->[Br2 water] HOCH2(CHOH)4COOH}\\end{gathered}$ [1]",
+    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\n<u>Reducing sugars</u> are carbohydrates that <mark>reduce Fehling's solution and Tollens' reagent</mark>, because they have a free aldehyde or ketone group (or a free hemiacetal OH). Examples: glucose, maltose, lactose.\n\nBromine water, a <u>mild oxidising agent</u>, oxidises the –CHO of glucose to –COOH, giving <u>gluconic acid</u>:\n\n$$\\begin{aligned}&\\ce{HOCH2(CHOH)4CHO}\\\\&\\ce{->[Br2\\ water] HOCH2(CHOH)4COOH}\\end{aligned}$$\n\nThis shows the carbonyl group of glucose is an aldehyde.\n\n:::tip Your answer must contain\n- reduces Fehling's / Tollens' because of a free carbonyl group\n- gluconic acid as the product, with the equation\n:::\n\n**Marks are lost for:** writing saccharic acid (that needs nitric acid); calling sucrose a reducing sugar.",
     "scheme": [
       {
-        "step": "Reducing sugars are carbohydrates that reduce Fehling's solution and Tollens' reagent; they have a free aldehydic or ketonic group (e.g. glucose, maltose).",
+        "step": "Definition: reduces Fehling's/Tollens' reagent; free aldehyde or ketone group, with an example",
         "marks": 1
       },
       {
-        "step": "Bromine water (a mild oxidising agent) oxidises glucose to gluconic acid, showing that the carbonyl group is an aldehyde: $\\begin{gathered}\\ce{HOCH2(CHOH)4CHO}\\\\ \\ce{->[Br2 water] HOCH2(CHOH)4COOH}\\end{gathered}$",
+        "step": "Bromine water oxidises glucose to gluconic acid (equation)",
         "marks": 1
       }
     ],
@@ -101,14 +101,18 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "(a) Give two differences between DNA and RNA. [2]<br>\n(b) What type of bonding stabilises the $\\alpha$-helix structure of a protein? [1]",
-    "model_answer": "(a) Any two [1 each]: sugar is 2-deoxyribose in DNA, ribose in RNA; DNA has thymine, RNA has uracil; DNA is double-stranded (double helix), RNA is usually single-stranded; DNA carries heredity, RNA helps in protein synthesis.<br>\n(b) Hydrogen bonds between the $\\ce{-NH}$ group of one amino acid residue and the $>$ $\\ce{C=O}$ group of a residue in the adjacent turn of the helix. [1]",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\n**(a)** Any two differences:\n\n| | DNA | RNA |\n|---|---|---|\n| Sugar | <u>2-deoxyribose</u> | <u>ribose</u> |\n| Bases | A, G, C, <u>thymine</u> | A, G, C, <u>uracil</u> |\n| Strands | double helix | single strand |\n\n**(b)** <mark>Hydrogen bonds</mark> between the N–H group of one amino acid residue and the C=O group of a residue on the next turn of the <u>same chain</u> hold the α-helix.\n\n:::tip Your answer must contain\n- two differences, each with both sides (DNA and RNA)\n- hydrogen bonds between N–H and C=O in (b)\n:::\n\n**Marks are lost for:** naming only one side of a difference; writing \"disulphide bonds\" for the α-helix.",
     "scheme": [
       {
-        "step": "(a) Any two",
-        "marks": 2
+        "step": "(a) First difference (sugar, base, strands or function), both sides",
+        "marks": 1
       },
       {
-        "step": ": sugar is 2-deoxyribose in DNA, ribose in RNA; DNA has thymine, RNA has uracil; DNA is double-stranded (double helix), RNA is usually single-stranded; DNA carries heredity, RNA helps in protein synthesis. (b) Hydrogen bonds between the $\\ce{-NH}$ group of one amino acid residue and the $>$ $\\ce{C=O}$ group of a residue in the adjacent turn of the helix.",
+        "step": "(a) Second difference, both sides",
+        "marks": 1
+      },
+      {
+        "step": "(b) Hydrogen bonds between N–H and C=O of residues in the same chain",
         "marks": 1
       }
     ],
@@ -155,14 +159,19 @@
         "model_answer": "Any two [1 each]: glucose does not give the 2,4-DNP test or Schiff's test and does not form an addition product with $\\ce{NaHSO3}$, although it has an aldehyde group; glucose pentaacetate does not react with hydroxylamine (no free $\\ce{-CHO}$); glucose exists in two crystalline forms, $\\alpha$ and $\\beta$.\n\n**OR**\n\nAnomers are the two cyclic forms of a sugar that differ only in configuration at C-1, the anomeric carbon. [1] In $\\alpha$-glucose the $\\ce{-OH}$ at C-1 is on the right (below the ring in the Haworth structure); in $\\beta$-glucose it is on the left (above the ring). [1]",
         "scheme": [
           {
-            "step": "Any two",
-            "marks": 2
+            "step": "First observation the open chain cannot explain (or: anomers defined, differ at C-1)",
+            "marks": 1
+          },
+          {
+            "step": "Second observation (or: α has C-1 OH on the right / below the ring, β on the left / above)",
+            "marks": 1
           }
         ]
       }
     ],
     "hint": "Match each reagent to the one structural feature it proves.",
-    "source_note": "Expert Q&A Sheet 5 (Organic C), Q17"
+    "source_note": "Expert Q&A Sheet 5 (Organic C), Q17",
+    "model_answer": "*How much to write: 7–8 lines · 6 minutes*\n\n**(i)** HI reduces glucose to <u>n-hexane</u>: all <mark>six carbons are in a straight chain</mark>.\n\n**(ii)** Acetic anhydride gives a <u>pentaacetate</u>: five –OH groups, on different carbons.\n\n**(iii)** Any two: glucose gives <u>no 2,4-DNP test and no Schiff's test</u>; it forms <u>no adduct with NaHSO₃</u>; its pentaacetate does not react with hydroxylamine; it exists in two crystalline forms, α and β.\n\n**OR** <u>Anomers</u> are the two cyclic forms that differ only at <u>C-1, the anomeric carbon</u>. In α-D-glucose the C-1 OH is on the right in the Fischer ring (below the ring in Haworth); in β-D-glucose it is on the left (above).\n\n:::tip Your answer must contain\n- one feature proved by each reagent in (i) and (ii)\n- two named tests the aldehyde fails, or anomers defined at C-1\n:::\n\n**Marks are lost for:** \"HI shows an aldehyde\"; defining anomers as mirror images."
   },
   {
     "id": "chem-s5-q19",
@@ -172,7 +181,7 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "(a) Name the vitamins whose deficiency causes (i) scurvy, (ii) rickets. Why can't vitamin C be stored in the body? [2]<br>\n(b) Define with one example or feature each: (i) essential amino acids, (ii) peptide linkage. [2]<br>\n(c) Write the hydrolysis products of lactose. [1]",
-    "model_answer": "(a) (i) Vitamin C; (ii) vitamin D. [½ + ½] Vitamin C is water-soluble, so it is readily excreted in urine and cannot be stored. [1]<br>\n(b)(i) Amino acids that the body cannot synthesise and that must be supplied in the diet, e.g. valine, lysine. [1]<br>\n(ii) The amide bond $\\ce{-CO-NH-}$ formed between the $\\ce{-COOH}$ group of one amino acid and the $\\ce{-NH2}$ group of another with loss of a water molecule. [1]<br>\n(c) $\\beta$-D-galactose and $\\beta$-D-glucose. [1]",
+    "model_answer": "*How much to write: 9–10 lines · 7 minutes*\n\n**(a)** (i) Scurvy: <u>vitamin C</u>. (ii) Rickets: <u>vitamin D</u>.\nVitamin C is <mark>water-soluble, so it is excreted in urine</mark> and cannot be stored; it must be eaten regularly.\n\n**(b)** (i) <u>Essential amino acids</u> cannot be made in the body and must come from the diet, e.g. valine, lysine.\n(ii) <u>Peptide linkage</u>: the amide bond –CO–NH– formed between the –COOH of one amino acid and the –NH₂ of the next, with loss of water:\n\n$$\\begin{aligned}&\\ce{H2N-CH2-COOH}\\\\&\\ce{+ H2N-CH(CH3)-COOH}\\\\&\\ce{-> H2N-CH2-CO-NH}\\\\&\\ce{-CH(CH3)-COOH + H2O}\\end{aligned}$$\n\n**(c)** Lactose $\\ce{->[H2O]}$ <u>β-D-galactose + β-D-glucose</u>.\n\n:::tip Your answer must contain\n- vitamin C and D matched correctly, and \"water-soluble, excreted\"\n- essential = not made in the body, with an example\n- –CO–NH– with loss of water; both products of lactose\n:::\n\n**Marks are lost for:** \"glucose + fructose\" for lactose (that is sucrose); a peptide bond drawn as –CO–O–.",
     "scheme": [
       {
         "step": "(a) (i) Vitamin C; (ii) vitamin D.",
@@ -281,5 +290,358 @@
     ],
     "hint": "Ask which of the two has a phosphate group attached.",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
+  },
+  {
+    "id": "chem-c10-q03",
+    "chapter": "ch-10",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Which vitamin is fat-soluble and stored in the liver and adipose tissue?",
+    "options": [
+      "Vitamin B$_1$",
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin B$_6$"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) Vitamin K.** A, D, E and K are fat-soluble and stored; B-group and C are water-soluble and excreted.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q04",
+    "chapter": "ch-10",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "In amylose, the glucose units are joined by",
+    "options": [
+      "α-glycosidic C1–C4 links only",
+      "β-glycosidic C1–C4 links only",
+      "α C1–C4 links with C1–C6 branches",
+      "a C1–C2 link"
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Amylose is an unbranched chain of α-D-glucose with C1–C4 links; amylopectin adds C1–C6 branches; cellulose uses β C1–C4.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q05",
+    "chapter": "ch-10",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "A glycogen molecule has a molar mass of about $6.48\\times10^{5}$ g mol⁻¹. It contains roughly how many glucose units? (C = 12, H = 1, O = 16)",
+    "options": [
+      "3 600",
+      "4 000",
+      "6 480",
+      "360"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) 4 000.** Each unit in the chain is $\\ce{C6H10O5}$ = 162 g mol⁻¹ (glucose minus one water lost per link): $6.48\\times10^5/162=4000$.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q06",
+    "chapter": "ch-10",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Glucose pentaacetate does not react with hydroxylamine.<br>**Reason (R):** In the pentaacetate the C-1 hydroxyl is acetylated, so the ring cannot open to give a free –CHO group.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** With the anomeric OH locked as an acetate, the cyclic form cannot open, so there is no free aldehyde to form an oxime.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q07",
+    "chapter": "ch-10",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "What is glycogen? Give one way it differs from starch and the basic structural difference between starch and cellulose.",
+    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\n<u>Glycogen</u> is the <mark>storage polysaccharide of animals</mark> (liver, muscles; also yeast and fungi), a polymer of α-D-glucose. It is like amylopectin but <u>more highly branched</u>; starch is the storage form in <u>plants</u>.\n\n<u>Starch</u> is made of <u>α-D-glucose</u> units, <u>cellulose</u> of <u>β-D-glucose</u> units joined C1–C4, giving straight chains held together in fibres.\n\n:::tip Your answer must contain\n- glycogen = animal storage carbohydrate, more branched than starch\n- α-glucose in starch, β-glucose in cellulose\n:::\n\n**Marks are lost for:** \"cellulose is made of fructose\"; leaving out α and β.",
+    "scheme": [
+      {
+        "step": "Glycogen: animal storage polysaccharide; more branched than starch / plants store starch",
+        "marks": 1
+      },
+      {
+        "step": "Starch from α-D-glucose, cellulose from β-D-glucose (C1–C4)",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask who stores it (plant or animal) and which anomer of glucose builds each polymer.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q08",
+    "chapter": "ch-10",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Amino acids have much higher melting points and are more soluble in water than the corresponding halo acids. Explain.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nIn water and in the solid, an amino acid exists as a <u>zwitter ion</u>: the –COOH gives up a proton to the –NH₂ of the same molecule.\n\n$$\\begin{aligned}&\\ce{H2N-CHR-COOH}\\\\&\\ce{<=> H3N^+-CHR-COO^-}\\end{aligned}$$\n\nSo amino acids are held by <mark>strong ionic (dipolar) attractions</mark>, like salts: high melting points, and the ions are well hydrated by water. Halo acids are not ionic; only weaker dipole forces and H-bonds act.\n\n:::tip Your answer must contain\n- the zwitter ion with its equation\n- salt-like / ionic attractions → high m.p. and solubility\n:::\n\n**Marks are lost for:** saying only \"amino acids form hydrogen bonds\".",
+    "scheme": [
+      {
+        "step": "Zwitter ion formed (internal proton transfer), with structure",
+        "marks": 1
+      },
+      {
+        "step": "Salt-like ionic attraction explains high m.p.; ions hydrated so soluble",
+        "marks": 1
+      }
+    ],
+    "hint": "What happens when the acid group and the basic group sit in the same molecule?",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q09",
+    "chapter": "ch-10",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "What happens when D-glucose is treated with (i) HI, (ii) bromine water, (iii) nitric acid? Write the equations and what each tells us about glucose.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(i)** Prolonged heating with HI gives <u>n-hexane</u>: <mark>six carbons in a straight chain</mark>.\n$$\\begin{aligned}&\\ce{CHO(CHOH)4CH2OH}\\\\&\\ce{->[HI,\\ \\Delta] CH3(CH2)4CH3}\\end{aligned}$$\n\n**(ii)** Bromine water gives <u>gluconic acid</u>: the carbonyl is an <u>aldehyde</u>.\n$$\\begin{aligned}&\\ce{CHO(CHOH)4CH2OH}\\\\&\\ce{->[Br2\\ water] COOH(CHOH)4CH2OH}\\end{aligned}$$\n\n**(iii)** Nitric acid gives <u>saccharic acid</u>: glucose also has a <u>primary alcohol</u> group (–CH₂OH).\n$$\\begin{aligned}&\\ce{CHO(CHOH)4CH2OH}\\\\&\\ce{->[HNO3] COOH(CHOH)4COOH}\\end{aligned}$$\n\n:::tip Your answer must contain\n- n-hexane, gluconic acid, saccharic acid with equations\n- what each proves: straight chain, aldehyde, primary alcohol\n:::\n\n**Marks are lost for:** swapping gluconic and saccharic acid; writing only the product name with no inference.",
+    "scheme": [
+      {
+        "step": "HI → n-hexane; straight chain of six C",
+        "marks": 1
+      },
+      {
+        "step": "Br₂ water → gluconic acid; aldehyde group",
+        "marks": 1
+      },
+      {
+        "step": "HNO₃ → saccharic acid; primary alcohol group",
+        "marks": 1
+      }
+    ],
+    "hint": "One reagent reduces, one is a mild oxidant, one a strong oxidant that also attacks –CH₂OH.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q10",
+    "chapter": "ch-10",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Differentiate between fibrous and globular proteins, with one example of each. [2]<br>(b) Where does the water present in an egg go when the egg is boiled? [1]",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)**\n\n| | Fibrous | Globular |\n|---|---|---|\n| Shape | parallel chains, fibre-like | chains coiled into a sphere |\n| Held by | H-bonds, disulphide links | folding (H-bonds etc.) |\n| In water | <u>insoluble</u> | <u>soluble</u> |\n| Example | keratin, myosin | insulin, albumins |\n\n**(b)** Boiling <mark>denatures</mark> the egg proteins: the helices uncoil and the protein coagulates. The water gets <u>trapped (absorbed or adsorbed) in the coagulated protein</u> network, partly held by H-bonds.\n\n:::tip Your answer must contain\n- shape and solubility contrast, with one named example each\n- denaturation/coagulation and water held in the protein in (b)\n:::\n\n**Marks are lost for:** \"the water evaporates\"; examples on the wrong side.",
+    "scheme": [
+      {
+        "step": "Shape/solubility contrast, both sides",
+        "marks": 1
+      },
+      {
+        "step": "One correct example each",
+        "marks": 1
+      },
+      {
+        "step": "Denaturation; water held in coagulated protein",
+        "marks": 1
+      }
+    ],
+    "hint": "Think of hair versus egg white. In (b), the protein changes, the water does not leave.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q11",
+    "chapter": "ch-10",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A sample of double-stranded DNA contains 22 % adenine. (a) Find the percentage of thymine, guanine and cytosine. [2] (b) When RNA is hydrolysed there is no fixed relation among the amounts of its bases. What does this suggest about RNA's structure? [1]",
+    "model_answer": "*How much to write: 6 lines · 4 minutes*\n\n**(a) Given:** A = 22 %<br>\n**To find:** T, G, C\n\nThe strands are <u>complementary</u>: A pairs only with T, and G only with C, so <mark>A = T and G = C</mark>.\n\n$$T=22\\%$$\n$$G+C=100-(22+22)=56\\%$$\n$$\\boxed{G=C=28\\%}$$\n\n**(b)** RNA is <u>single-stranded</u>: its bases are not paired, so their amounts need not match.\n\n:::tip Your answer must contain\n- A = T and G = C from base pairing\n- T 22 %, G 28 %, C 28 %\n- single strand in (b)\n:::\n\n**Marks are lost for:** splitting 78 % equally among T, G and C.",
+    "scheme": [
+      {
+        "step": "A = T and G = C from complementary pairing; T = 22 %",
+        "marks": 1
+      },
+      {
+        "step": "G = C = 28 %",
+        "marks": 1
+      },
+      {
+        "step": "RNA single-stranded, so no pairing rule",
+        "marks": 1
+      }
+    ],
+    "hint": "In a double helix every A faces a T and every G faces a C.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q12",
+    "chapter": "ch-10",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "*Blood glucose is held in a narrow range by two hormones from the pancreas. Insulin, a polypeptide of 51 amino acids, is released when blood glucose rises after a meal; glucagon acts the other way. Hormones are carried by the blood from the gland that makes them to the site of action. Some are polypeptides, some steroids and some amino-acid derivatives; thyroxine from the thyroid is an iodinated derivative of tyrosine.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "To which chemical class of hormones does insulin belong?",
+        "marks": 1,
+        "model_answer": "<u>Polypeptide</u> (protein) hormone. [1]",
+        "scheme": [
+          {
+            "step": "Polypeptide hormone",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "What does glucagon do to blood glucose, and why are two opposing hormones needed?",
+        "marks": 1,
+        "model_answer": "Glucagon <u>raises</u> blood glucose; with insulin lowering it, the pair <u>keeps the level within narrow limits</u>. [1]",
+        "scheme": [
+          {
+            "step": "Glucagon raises glucose; the two together regulate it",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Why is low iodine in the diet linked to an enlarged thyroid, and how is this prevented on a large scale?<br>**OR**<br>Name the glands that make steroid hormones and give one role of glucocorticoids.",
+        "marks": 2,
+        "model_answer": "Thyroxine needs <u>iodine</u>; too little iodine → <u>hypothyroidism</u> and an enlarged thyroid (goitre). [1] Prevented by adding sodium iodide to table salt (<u>iodised salt</u>). [1]\n\n**OR**\n\n<u>Adrenal cortex</u> and the <u>gonads</u> (testes, ovaries). [1] Glucocorticoids control carbohydrate metabolism, modulate inflammation, help in stress. [1]",
+        "scheme": [
+          {
+            "step": "Iodine needed for thyroxine; low iodine → hypothyroidism/enlarged gland (or: adrenal cortex and gonads)",
+            "marks": 1
+          },
+          {
+            "step": "Iodised salt (or: one role of glucocorticoids)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(i)** Insulin is a <u>polypeptide</u> hormone.\n\n**(ii)** Glucagon <u>raises</u> blood glucose. Insulin lowers it, so the two together <mark>keep blood glucose within narrow limits</mark>.\n\n**(iii)** Thyroxine is made from tyrosine and <u>iodine</u>. Too little iodine → <u>hypothyroidism</u> (lethargy, obesity) and an enlarged thyroid. Sodium iodide is added to table salt: <u>iodised salt</u>.\n\n**OR** Steroid hormones come from the <u>adrenal cortex</u> and the <u>gonads</u>. Glucocorticoids control carbohydrate metabolism, modulate inflammation and help the body respond to stress.\n\n:::tip Your answer must contain\n- polypeptide; glucagon raises glucose\n- iodine → thyroxine, with iodised salt (or the two glands + one glucocorticoid role)\n:::\n\n**Marks are lost for:** calling insulin a steroid; \"glucagon lowers glucose\".",
+    "hint": "Match each hormone to its chemical family and to the direction it pushes blood glucose.",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q13",
+    "chapter": "ch-10",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) 34.2 g of sucrose is completely hydrolysed by dilute acid. Write the equation and find the mass of each product. [2]<br>(b) The specific rotations are glucose +52.5° and fructose −92.4°. Show why the product is called invert sugar, estimating the specific rotation of the mixture. [2]<br>(c) Sucrose is non-reducing but maltose is reducing. Why? [1] (C = 12, H = 1, O = 16)",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a) Given:** 34.2 g sucrose, $M=342$ g mol⁻¹<br>\n**To find:** mass of glucose and fructose\n\n$$\\begin{aligned}&\\ce{C12H22O11 + H2O}\\\\&\\ce{->[H+] C6H12O6 + C6H12O6}\\end{aligned}$$\n\n(D-glucose + D-fructose)\n\n$$n=\\frac{34.2}{342}=0.100\\ \\text{mol}$$\n\nEach product: $0.100\\times180=$ <mark>18.0 g glucose and 18.0 g fructose</mark>.\n\n**(b)** Sucrose is <u>dextrorotatory</u>. The products are equal amounts of glucose and fructose, so the mixture's rotation is about their average:\n\n$$\\frac{+52.5+(-92.4)}{2}\\approx-20^\\circ$$\n\nThe sign changes from (+) to (−): the rotation is <u>inverted</u>, so the mixture is <u>invert sugar</u>, because fructose's laevorotation is larger.\n\n**(c)** In sucrose the link is <u>C1 of glucose to C2 of fructose</u>: both anomeric carbons are used, so no free carbonyl. In maltose the link is C1–C4, so the <u>second glucose keeps a free C1</u> (hemiacetal) and reduces Fehling's solution.\n\n:::tip Your answer must contain\n- balanced hydrolysis; 0.100 mol; 18.0 g each\n- (+) → (−) shown with the average ≈ −20°\n- both anomeric carbons tied up in sucrose; free C1 in maltose\n:::\n\n**Marks are lost for:** 34.2 g ÷ 2 = 17.1 g each (forgetting the water that adds in); \"invert\" explained as \"turns into a different sugar\".",
+    "scheme": [
+      {
+        "step": "Equation with glucose + fructose; n = 0.100 mol",
+        "marks": 1
+      },
+      {
+        "step": "18.0 g glucose and 18.0 g fructose",
+        "marks": 1
+      },
+      {
+        "step": "Average rotation ≈ −20°",
+        "marks": 1
+      },
+      {
+        "step": "Sign changes from + to −, hence invert sugar",
+        "marks": 1
+      },
+      {
+        "step": "Sucrose: both anomeric C linked; maltose: free C1 on second glucose",
+        "marks": 1
+      }
+    ],
+    "hint": "Water adds in the hydrolysis, so the products weigh more than the sucrose. Equal moles of the two sugars: average their rotations.",
+    "topic": "Disaccharides",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q14",
+    "chapter": "ch-10",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Write the reactions of glucose with (i) hydroxylamine and (ii) acetic anhydride, and what each shows about its structure. [2]<br>(b) 9.0 g of glucose is fully acetylated. Find the moles of acetic anhydride used and the mass of glucose pentaacetate formed. [2]<br>(c) Why does glucose pentaacetate not react with hydroxylamine? [1] (C = 12, H = 1, O = 16)",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)** (i) An <u>oxime</u> forms: glucose has a <mark>carbonyl group</mark>.\n$$\\begin{aligned}&\\ce{CHO(CHOH)4CH2OH}\\\\&\\ce{->[NH2OH] CH=NOH(CHOH)4CH2OH}\\end{aligned}$$\n(ii) A <u>pentaacetate</u> forms: glucose has <u>five –OH groups</u>, on five different carbons, since the pentaacetate is stable.\n$$\\begin{aligned}&\\ce{C6H7O(OH)5 + 5(CH3CO)2O}\\\\&\\ce{-> C6H7O(OCOCH3)5}\\\\&\\ce{+ 5CH3COOH}\\end{aligned}$$\n\n**(b) Given:** 9.0 g glucose, $M=180$<br>\n**To find:** moles of anhydride, mass of pentaacetate\n\n$$n_\\text{glucose}=\\frac{9.0}{180}=0.050\\ \\text{mol}$$\n$$n_\\text{anhydride}=5\\times0.050=0.25\\ \\text{mol}$$\n\nPentaacetate $\\ce{C16H22O11}$: $M=180+5\\times42=390$ g mol⁻¹\n\n$$\\boxed{m=0.050\\times390=19.5\\ \\text{g}}$$\n\n**(c)** In the pentaacetate the <u>C-1 OH is acetylated</u>, so the ring <mark>cannot open to a free –CHO</mark>: no oxime. This supports the <u>cyclic structure</u>.\n\n:::tip Your answer must contain\n- oxime → carbonyl; pentaacetate → five OH\n- 0.050 mol glucose, 0.25 mol anhydride, M = 390, 19.5 g\n- C-1 OH locked, no open-chain form\n:::\n\n**Marks are lost for:** using M = 180 + 5 × 60 (adding whole acetic acid instead of CH₃CO − H = 42).",
+    "scheme": [
+      {
+        "step": "Oxime equation: carbonyl group",
+        "marks": 1
+      },
+      {
+        "step": "Pentaacetate equation: five –OH groups",
+        "marks": 1
+      },
+      {
+        "step": "0.050 mol glucose; 0.25 mol anhydride",
+        "marks": 1
+      },
+      {
+        "step": "M = 390; 19.5 g pentaacetate",
+        "marks": 1
+      },
+      {
+        "step": "C-1 OH acetylated, ring cannot open; cyclic structure",
+        "marks": 1
+      }
+    ],
+    "hint": "Each acetylation swaps an H for CH₃CO, adding 42 g mol⁻¹. Five OH groups need five anhydride molecules.",
+    "topic": "Glucose structure",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c10-q15",
+    "chapter": "ch-10",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) What are enzymes? Name the enzyme that hydrolyses maltose and write the equation. [2]<br>(b) The activation energy for acid hydrolysis of sucrose is 6.22 kJ mol⁻¹, and 2.15 kJ mol⁻¹ with the enzyme sucrase. Assuming the same Arrhenius factor $A$, how many times faster is the enzyme route at body temperature, 310 K? [2]<br>(c) Write the structure of the dipeptide glycylalanine (Gly–Ala) and mark the peptide bond. [1] ($R$ = 8.314 J K⁻¹ mol⁻¹)",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)** <u>Enzymes</u> are <mark>biological catalysts, almost all globular proteins</mark>, very specific to one reaction and one substrate; they lower the activation energy. Maltose is hydrolysed by <u>maltase</u>:\n$$\\ce{C12H22O11 + H2O ->[maltase] 2C6H12O6}$$\n(maltose → two glucose)\n\n**(b) Given:** $E_1=6220$, $E_2=2150$ J mol⁻¹, $T=310$ K<br>\n**To find:** $k_2/k_1$\n\n**Formula:** $k=Ae^{-E_a/RT}$\n\n$$\\frac{k_2}{k_1}=e^{(E_1-E_2)/RT}$$\n$$=e^{4070/(8.314\\times310)}$$\n$$=e^{1.58}$$\n$$\\boxed{\\frac{k_2}{k_1}\\approx4.9}$$\n\n**(c)** $$\\begin{aligned}&\\ce{H2N-CH2-CO-NH}\\\\&\\ce{-CH(CH3)-COOH}\\end{aligned}$$\nThe –CO–NH– joining the two units is the <u>peptide bond</u>; glycine's –COOH joined alanine's –NH₂.\n\n:::tip Your answer must contain\n- biocatalyst, protein, specific; maltase equation\n- ratio = e^(ΔEₐ/RT) with Eₐ in J; ≈ 4.9\n- Gly–Ala with the –CO–NH– marked, Gly on the N-end\n:::\n\n**Marks are lost for:** using kJ with $R$ in J (ratio ≈ 1); writing Ala–Gly (alanine's carbonyl first).",
+    "scheme": [
+      {
+        "step": "Enzymes: biocatalysts, proteins, specific",
+        "marks": 1
+      },
+      {
+        "step": "Maltase with equation maltose → 2 glucose",
+        "marks": 1
+      },
+      {
+        "step": "k₂/k₁ = e^{(E₁−E₂)/RT} with J",
+        "marks": 1
+      },
+      {
+        "step": "≈ 4.9",
+        "marks": 1
+      },
+      {
+        "step": "Gly–Ala structure with peptide bond marked",
+        "marks": 1
+      }
+    ],
+    "hint": "Divide the two Arrhenius equations: A cancels. Keep Eₐ in joules. In Gly–Ala, glycine's carbonyl forms the bond.",
+    "topic": "Enzymes and peptides",
+    "source_note": "Question-bank run 2026-12-13 (own wording, NCERT-based)"
   }
 ]
