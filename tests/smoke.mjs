@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write',
   '/9', '/10', '/12', '/12/science', '/hvac', '/feynman', '/ielts', '/languages', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/english'],
