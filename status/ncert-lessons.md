@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-13 · Class 12 Physics ch-08 (question bank, Priority): **write JSON with raw strings.** In Python, a non-raw `"…\nu…"` becomes a newline + `u`, and `\b`/`\v` vanish (that is exactly how old Physics schemes broke: ch-05, ch-10 and ch-12 la5 schemes still show `\x08oxed`, `chi`, `lambda`, `Rightarrow`; fix them when those chapters come up). Use `r"…"` for every string with LaTeX and scan for control characters before writing.
+- A thin, mostly-qualitative chapter still fills a 25-question ladder from the book's own shape: each exercise idea once with fresh numbers, each worked example turned round (read a given wave equation instead of writing one), plus the spectrum's production / detection / use table as a 3-marker.
+- Direction questions are the cheapest hard questions: E along +k̂ with travel along +x gives B along −ĵ, which most students get wrong by guessing +ĵ. Put the cross product in the answer, not just the result.
+- Long sinusoid expressions (`E_x=60\sin(0.52z-1.57\times10^8t)`) overflow 288 px even unboxed: stack them with `aligned` after `\sin(…z` and put the unit in a line of text below.
+- SVG labels with subscripts: `i<tspan dy="4" font-size="10.5">c</tspan>`; leave ~10 units below the lowest baseline or content-check reports the drawing outside its viewBox.
 - 2026-12-13 · Class 9 Maths ch-02 (Linear Polynomials): the chapter clicks as one thread, *start + step × how many*: the same two numbers are the fee and the rate in a bill, the patch and the step in a pattern, and $b$ and $a$ on the graph. Say it in every section and the slope stops being a new idea.
 - "a tilts, b lifts" plus one `ng-graph` with an `a` and a `b` slider (and $y=x$ as a fixed reference curve) teaches slope, intercept and parallel lines in one place; presets for growth and decay tie it back to the earlier sections.
 - Famous problems for algebra: Diophantus' age (one linear equation with four fractions; LCM 84) and "where Celsius = Fahrenheit" (−40, two non-parallel lines must meet). Both are short, old and ours to retell.

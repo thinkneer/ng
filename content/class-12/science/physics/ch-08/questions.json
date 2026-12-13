@@ -15,7 +15,8 @@
     ],
     "answer": "D",
     "model_answer": "**(D) gamma rays** Gamma rays have the highest frequency, so the shortest wavelength.",
-    "topic": "EM spectrum"
+    "topic": "EM spectrum",
+    "hint": "Shortest wavelength means highest frequency: which band comes from nuclei?"
   },
   {
     "id": "phy-08-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A) $6$ V m⁻¹** $E_0=cB_0=3\\times10^8\\times2\\times10^{-8}=6$ V m⁻¹.",
-    "topic": "EM wave properties"
+    "topic": "EM wave properties",
+    "hint": "In an EM wave the two amplitudes are linked by the speed of light."
   },
   {
     "id": "phy-08-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) 0.1 A** $i_d=i_c=\\dfrac{dQ}{dt}=C\\dfrac{dV}{dt}=2\\times10^{-6}\\times5\\times10^4=0.1$ A.",
-    "topic": "Displacement current"
+    "topic": "Displacement current",
+    "hint": "Between the plates the displacement current equals the charging current $C\\,dV/dt$."
   },
   {
     "id": "phy-08-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** A changing E creates B (displacement current) and a changing B creates E (induction), so the wave sustains itself without a medium.",
-    "topic": "EM wave properties"
+    "topic": "EM wave properties",
+    "hint": "Ask what keeps an EM wave going when there is no medium to vibrate."
   },
   {
     "id": "phy-08-q05",
@@ -227,18 +231,447 @@
         "marks": 1
       },
       {
-        "step": "(b)(i) $E_0=cB_0Rightarrow B_0=\boxed{4\times10^{-8}\text{ T}}$",
+        "step": "(b)(i) $E_0=cB_0\\Rightarrow B_0=4\\times10^{-8}$ T",
         "marks": 1
       },
       {
-        "step": "(b)(ii) $u=\u000barepsilon_0E_0^2/2$ (formula)",
+        "step": "(b)(ii) $u=\\varepsilon_0E_0^2/2$ (formula)",
         "marks": 1
       },
       {
-        "step": "(b)(ii) $u=\boxed{6.4\times10^{-10}\text{ J m}^{-3}}$",
+        "step": "(b)(ii) $u=6.4\\times10^{-10}$ J m⁻³",
         "marks": 1
       }
     ],
     "topic": "Properties of EM waves"
+  },
+  {
+    "id": "phy-08-q10",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "X-rays of wavelength 0.1 nm, red light of wavelength 680 nm and radio waves of wavelength 300 m travel through vacuum. What do they have in common?",
+    "options": [
+      "frequency",
+      "wavelength",
+      "speed",
+      "energy of each photon"
+    ],
+    "answer": "C",
+    "hint": "Which property of an EM wave does not depend on where it sits in the spectrum?",
+    "model_answer": "**(C) speed.** Every EM wave travels through vacuum at $c=3\\times10^8$ m s⁻¹; frequency, wavelength and photon energy all differ.",
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q11",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A charged particle oscillates about its mean position $2\\times10^{8}$ times a second. The wavelength of the EM waves it radiates is",
+    "options": [
+      "0.67 m",
+      "1.5 m",
+      "6 m",
+      "15 m"
+    ],
+    "answer": "B",
+    "hint": "The wave has the same frequency as the oscillating charge; then use $c=\\nu\\lambda$.",
+    "model_answer": "**(B) 1.5 m.** The wave's frequency equals the charge's: $\\nu=2\\times10^8$ Hz, so $\\lambda=\\dfrac{c}{\\nu}=\\dfrac{3\\times10^8}{2\\times10^8}=1.5$ m.",
+    "topic": "Sources of EM waves"
+  },
+  {
+    "id": "phy-08-q12",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A plane EM wave travels along the $+z$ direction. At one instant its electric field at a point is along $+x$. The magnetic field at that point is along",
+    "options": [
+      "$+x$",
+      "$-y$",
+      "$+y$",
+      "$+z$"
+    ],
+    "answer": "C",
+    "hint": "$\\vec E\\times\\vec B$ points along the direction of travel.",
+    "model_answer": "**(C) $+y$.** $\\vec E\\times\\vec B$ must point along $+z$, and $\\hat i\\times\\hat j=\\hat k$.",
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q13",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Which of these does **not** radiate electromagnetic waves?",
+    "options": [
+      "an electron oscillating in an aerial",
+      "an electron moving in a straight line at constant speed",
+      "an electron going round a circle at constant speed",
+      "an electron slowing down as it hits a metal target"
+    ],
+    "answer": "B",
+    "hint": "Only an accelerated charge radiates. Which one has zero acceleration?",
+    "model_answer": "**(B)** A charge at constant velocity has no acceleration; it makes a steady magnetic field but no wave. Circular motion and slowing down are both accelerations.",
+    "topic": "Sources of EM waves"
+  },
+  {
+    "id": "phy-08-q14",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "Light enters a transparent medium of relative permittivity 4 and relative permeability 1. Its speed in the medium is",
+    "options": [
+      "$0.75\\times10^8$ m s⁻¹",
+      "$1.5\\times10^8$ m s⁻¹",
+      "$3\\times10^8$ m s⁻¹",
+      "$6\\times10^8$ m s⁻¹"
+    ],
+    "answer": "B",
+    "hint": "In a medium, $\\mu_0\\varepsilon_0$ is replaced by $\\mu\\varepsilon$.",
+    "model_answer": "**(B)** $v=\\dfrac{1}{\\sqrt{\\mu\\varepsilon}}=\\dfrac{c}{\\sqrt{\\mu_r\\varepsilon_r}}=\\dfrac{3\\times10^8}{\\sqrt4}=1.5\\times10^8$ m s⁻¹.",
+    "topic": "EM waves in a medium"
+  },
+  {
+    "id": "phy-08-q15",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** You cannot get a sunburn through a closed glass window.<br>**Reason (R):** Ordinary glass absorbs most of the ultraviolet in sunlight.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "Which part of sunlight causes tanning and sunburn, and what does glass do to it?",
+    "model_answer": "**(A)** Both are true and R explains A: sunburn is caused by UV, and ordinary glass absorbs UV while letting visible light through.",
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q16",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Infrared waves are often called heat waves.<br>**Reason (R):** Infrared waves have a higher frequency than visible light.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "Where does infrared sit next to visible light, on the long-wavelength or short-wavelength side?",
+    "model_answer": "**(C)** A is true: water and other molecules absorb infrared and vibrate faster, so the body warms up. R is false: infrared has a **lower** frequency (longer wavelength) than visible light.",
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q17",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The FM radio band runs from 88 MHz to 108 MHz. Find the corresponding band of wavelengths. Which end of the band has the shorter wavelength?",
+    "hint": "$\\lambda=c/\\nu$ for each end; a higher frequency gives a shorter wavelength.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $\\nu_1=88$ MHz, $\\nu_2=108$ MHz, $c=3\\times10^8$ m s⁻¹<br>\n**To find:** the wavelength band\n\n**Formula:** $c=\\nu\\lambda$, so $\\lambda=\\dfrac{c}{\\nu}$\n\n**Solution:**\n\n$$\\lambda_1=\\frac{3\\times10^8}{88\\times10^6}=3.41\\ \\text{m}$$\n\n$$\\lambda_2=\\frac{3\\times10^8}{108\\times10^6}=2.78\\ \\text{m}$$\n\n$$\\boxed{\\text{band: }2.78\\ \\text{m to }3.41\\ \\text{m}}$$\n\n<mark>The 108 MHz end has the shorter wavelength: $\\lambda\\propto1/\\nu$.</mark>\n\n:::tip Your answer must contain\n- $\\lambda=c/\\nu$ with MHz turned into Hz\n- both wavelengths with units\n- which end is shorter, with the reason\n:::\n\n**Marks are lost for:** forgetting the $10^6$ in MHz; pairing 88 MHz with the shorter wavelength.",
+    "scheme": [
+      {
+        "step": "$\\lambda=c/\\nu$; $\\lambda_1=3\\times10^8/88\\times10^6=3.41$ m",
+        "marks": 1
+      },
+      {
+        "step": "$\\lambda_2=2.78$ m; the 108 MHz end is shorter",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q18",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A plane EM wave of frequency 40 MHz travels in vacuum along the $+x$ direction. At a certain point and instant its electric field is $\\vec E=9.0\\,\\hat k$ V m⁻¹. Find the magnitude and direction of $\\vec B$ there.",
+    "hint": "Size from $B=E/c$; direction from $\\vec E\\times\\vec B$ pointing along the direction of travel.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $E=9.0$ V m⁻¹ along $+z$, travel along $+x$<br>\n**To find:** $\\vec B$\n\n**Magnitude:**\n\n$$B=\\frac{E}{c}=\\frac{9.0}{3\\times10^8}=3.0\\times10^{-8}\\ \\text{T}$$\n\n**Direction:** $\\vec E\\times\\vec B$ must point along $+x$. With $\\vec E$ along $\\hat k$:\n\n$$\\hat k\\times(-\\hat j)=\\hat i$$\n\n$$\\boxed{\\vec B=-3.0\\times10^{-8}\\,\\hat j\\ \\text{T}}$$\n\n<mark>$\\vec B$ is along $-y$: perpendicular to both $\\vec E$ and the direction of travel.</mark>\n\n(The frequency is not needed: $B=E/c$ holds at every instant.)\n\n:::tip Your answer must contain\n- $B=E/c$ with the number and unit\n- the rule $\\vec E\\times\\vec B$ along the direction of travel\n- the direction $-\\hat j$\n:::\n\n**Marks are lost for:** writing $+\\hat j$ without checking the cross product; using $B=cE$.",
+    "scheme": [
+      {
+        "step": "$B=E/c=3.0\\times10^{-8}$ T",
+        "marks": 1
+      },
+      {
+        "step": "$\\vec E\\times\\vec B$ along $+x$ gives $\\vec B$ along $-\\hat j$",
+        "marks": 1
+      }
+    ],
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q19",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "(a) Why do welders wear goggles with special glass? (b) Why is the thinning of the ozone layer a matter of worldwide concern?",
+    "hint": "Both answers are about one band of the spectrum: which one, and what does it do to living cells?",
+    "model_answer": "*How much to write: two short answers, about 4 lines · 3 minutes*\n\n**(a)** A welding arc gives out a large amount of <u>ultraviolet</u> radiation. The special glass <u>absorbs UV</u>, so it protects the eyes (the cornea and retina) from damage.\n\n**(b)** The <u>ozone layer</u> (about 40–50 km up) absorbs most of the Sun's UV. If it thins, more UV reaches the ground, and <mark>large doses of UV harm living tissue: sunburn, eye damage and skin cancer</mark>. CFCs released anywhere thin it everywhere, so it is an international problem.\n\n:::tip Your answer must contain\n- (a) welding arcs emit UV; the glass absorbs it\n- (b) ozone absorbs UV; more UV reaching us harms skin and eyes\n:::\n\n**Marks are lost for:** saying the goggles block \"bright light\" or \"heat\" only; not naming UV.",
+    "scheme": [
+      {
+        "step": "(a) Welding arc emits UV; special glass absorbs it and protects the eyes",
+        "marks": 1
+      },
+      {
+        "step": "(b) Ozone absorbs the Sun's UV; depletion lets harmful UV reach people (skin, eyes)",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q20",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A capacitor has two circular plates of radius 8.0 cm, 2.0 mm apart, with air between them. It is charged by a constant current of 0.20 A. (a) Find its capacitance and the rate at which the voltage across it rises. (b) What is the displacement current between the plates? (c) Is Kirchhoff's junction rule valid at each plate? Explain. ($\\varepsilon_0=8.85\\times10^{-12}$ F m⁻¹)",
+    "hint": "$C=\\varepsilon_0A/d$ and $i=C\\,dV/dt$. Inside the gap, which current carries on where the wire stops?",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**Given:** $r=0.080$ m, $d=2.0\\times10^{-3}$ m, $i_c=0.20$ A<br>\n**To find:** $C$, $dV/dt$, $i_d$\n\n**(a) Formula:** $C=\\dfrac{\\varepsilon_0A}{d}$ with $A=\\pi r^2$\n\n$$C=\\frac{8.85\\times10^{-12}\\times\\pi\\times0.08^2}{2.0\\times10^{-3}}$$\n\n$$\\boxed{C\\approx8.9\\times10^{-11}\\ \\text{F}\\ (89\\ \\text{pF})}$$\n\nSince $Q=CV$, $i=C\\,\\dfrac{dV}{dt}$:\n\n$$\\frac{dV}{dt}=\\frac{0.20}{8.9\\times10^{-11}}$$\n\n$$\\boxed{\\frac{dV}{dt}\\approx2.2\\times10^{9}\\ \\text{V s}^{-1}}$$\n\n**(b)** Between the plates the <u>electric flux changes</u>, and\n\n$$i_d=\\varepsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}$$\n\n$$\\boxed{i_d=0.20\\ \\text{A}}$$\n\n**(c)** Yes, <mark>if the displacement current is counted: the conduction current arriving at a plate continues across the gap as an equal displacement current</mark>, so current in = current out at each plate.\n\n:::tip Your answer must contain\n- $C=\\varepsilon_0\\pi r^2/d$ and $dV/dt=i/C$ with units\n- $i_d=i_c=0.20$ A\n- junction rule holds with $i_c+i_d$\n:::\n\n**Marks are lost for:** using diameter for radius; mm left unconverted; saying the junction rule fails.",
+    "scheme": [
+      {
+        "step": "$C=\\varepsilon_0\\pi r^2/d\\approx8.9\\times10^{-11}$ F and $dV/dt=i/C\\approx2.2\\times10^9$ V s⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$i_d=\\varepsilon_0\\,d\\Phi_E/dt=dQ/dt=0.20$ A",
+        "marks": 1
+      },
+      {
+        "step": "Junction rule holds when the displacement current is included (current in = current out)",
+        "marks": 1
+      }
+    ],
+    "topic": "Displacement current"
+  },
+  {
+    "id": "phy-08-q21",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The electric field of a plane EM wave in vacuum has amplitude 60 N C⁻¹ and frequency 25 MHz. The wave travels along $+z$ with $\\vec E$ along $x$. (a) Find $B_0$, $\\omega$, $k$ and $\\lambda$. (b) Write expressions for $E_x$ and $B_y$.",
+    "hint": "$B_0=E_0/c$, $\\omega=2\\pi\\nu$, $\\lambda=c/\\nu$, $k=2\\pi/\\lambda$. Both fields share the same $\\sin(kz-\\omega t)$.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**Given:** $E_0=60$ N C⁻¹, $\\nu=25\\times10^6$ Hz, travel along $+z$<br>\n**To find:** $B_0$, $\\omega$, $k$, $\\lambda$; $E_x$, $B_y$\n\n**(a)**\n\n$$B_0=\\frac{E_0}{c}=\\frac{60}{3\\times10^8}=2.0\\times10^{-7}\\ \\text{T}$$\n\n$$\\omega=2\\pi\\nu=2\\pi\\times25\\times10^6$$\n\n$$\\omega\\approx1.57\\times10^{8}\\ \\text{rad s}^{-1}$$\n\n$$\\lambda=\\frac{c}{\\nu}=\\frac{3\\times10^8}{25\\times10^6}=12\\ \\text{m}$$\n\n$$k=\\frac{2\\pi}{\\lambda}=\\frac{2\\pi}{12}\\approx0.52\\ \\text{rad m}^{-1}$$\n\n**(b)** Both fields are <u>in phase</u>:\n\n$$\\boxed{\\begin{aligned}E_x&=60\\sin(0.52z\\\\&\\quad-1.57\\times10^{8}t)\\end{aligned}}$$\n\n(in N C⁻¹)\n\n$$\\boxed{\\begin{aligned}B_y&=2.0\\times10^{-7}\\sin(0.52z\\\\&\\quad-1.57\\times10^{8}t)\\end{aligned}}$$\n\n(in tesla)\n\n<mark>Check: $\\omega/k=1.57\\times10^8/0.52\\approx3\\times10^8$ m s⁻¹ $=c$.</mark>\n\n:::tip Your answer must contain\n- $B_0$, $\\omega$, $\\lambda$, $k$ each with its unit\n- the same phase $(kz-\\omega t)$ in both expressions\n:::\n\n**Marks are lost for:** $\\omega=\\nu$ (missing $2\\pi$); $(kz+\\omega t)$, which travels the wrong way; different phases for E and B.",
+    "scheme": [
+      {
+        "step": "$B_0=E_0/c=2.0\\times10^{-7}$ T; $\\lambda=c/\\nu=12$ m",
+        "marks": 1
+      },
+      {
+        "step": "$\\omega=2\\pi\\nu\\approx1.57\\times10^8$ rad s⁻¹; $k=2\\pi/\\lambda\\approx0.52$ rad m⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$E_x=60\\sin(0.52z-1.57\\times10^8t)$, $B_y=2.0\\times10^{-7}\\sin(0.52z-1.57\\times10^8t)$",
+        "marks": 1
+      }
+    ],
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q22",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "For each of (i) infrared, (ii) X-rays and (iii) microwaves, state how the waves are produced, one way to detect them, and one use.",
+    "hint": "Think of what is moving: whole molecules, inner-shell electrons hit by fast electrons, or electrons in a special vacuum tube.",
+    "model_answer": "*How much to write: three lines, one per band · 5 minutes*\n\n**(i) Infrared:** produced by <u>vibrating atoms and molecules</u> of hot bodies; detected by a thermopile, bolometer or IR film; used in TV remotes, physiotherapy heat lamps and crop-watching satellites.\n\n**(ii) X-rays:** produced when <u>high-energy electrons strike a metal target</u> (X-ray tube; inner-shell electrons drop to lower levels); detected by photographic film or a Geiger tube; used to image bones and to treat some cancers.\n\n**(iii) Microwaves:** produced by special vacuum tubes such as the <u>klystron and magnetron</u>; detected by point-contact diodes; used in radar and microwave ovens.\n\n<mark>Each band is made by a different kind of moving charge, which is why each needs a different detector.</mark>\n\n:::tip Your answer must contain\n- a source, a detector and a use for each band (one mark each)\n:::\n\n**Marks are lost for:** \"X-rays are made by radioactive nuclei\" (that is gamma); naming a use with no source or detector.",
+    "scheme": [
+      {
+        "step": "(i) Infrared: vibrating molecules / hot bodies; thermopile or bolometer; remote controls or physiotherapy",
+        "marks": 1
+      },
+      {
+        "step": "(ii) X-rays: fast electrons on a metal target; photographic film or Geiger tube; medical imaging",
+        "marks": 1
+      },
+      {
+        "step": "(iii) Microwaves: klystron or magnetron; point-contact diode; radar or microwave oven",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q23",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Reading a wave equation.** A radar unit sends out a plane EM wave. In a lab report its magnetic field is written as $B_y=(4.0\\times10^{-8}\\ \\text{T})\\sin(2.0\\times10^{2}x+6.0\\times10^{10}t)$, with $x$ in metres and $t$ in seconds.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The wavelength of the wave is about",
+        "marks": 1,
+        "options": [
+          "0.5 cm",
+          "1.0 cm",
+          "3.1 cm",
+          "200 m"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $\\lambda=2\\pi/k=2\\pi/200\\approx0.031$ m $=3.1$ cm."
+      },
+      {
+        "id": "ii",
+        "stem": "Its frequency is about",
+        "marks": 1,
+        "options": [
+          "$6.0\\times10^{10}$ Hz",
+          "$9.5\\times10^{9}$ Hz",
+          "$3.0\\times10^{8}$ Hz",
+          "$1.9\\times10^{12}$ Hz"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $\\nu=\\omega/2\\pi=6.0\\times10^{10}/2\\pi\\approx9.5\\times10^9$ Hz (microwaves, as radar uses)."
+      },
+      {
+        "id": "iii",
+        "stem": "The amplitude of its electric field is",
+        "marks": 1,
+        "options": [
+          "12 V m⁻¹",
+          "$1.3\\times10^{-16}$ V m⁻¹",
+          "120 V m⁻¹",
+          "1.2 V m⁻¹"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** $E_0=cB_0=3\\times10^8\\times4.0\\times10^{-8}=12$ V m⁻¹."
+      },
+      {
+        "id": "iv",
+        "stem": "The wave travels along, and its electric field points along,",
+        "marks": 1,
+        "options": [
+          "$+x$; $z$",
+          "$-x$; $z$",
+          "$-x$; $y$",
+          "$+x$; $y$"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $(kx+\\omega t)$ means travel along $-x$; $\\vec E$ is perpendicular to both $x$ and $\\vec B$ (along $y$), so it lies along $z$."
+      }
+    ],
+    "hint": "Compare with $B_0\\sin(kx\\pm\\omega t)$: $k=2\\pi/\\lambda$, $\\omega=2\\pi\\nu$, $E_0=cB_0$; a plus sign means the wave moves towards $-x$.",
+    "model_answer": "*How much to write: 4 short answers with one line of working each · 5 minutes*\n\n**Given:** $B_0=4.0\\times10^{-8}$ T, $k=2.0\\times10^2$ rad m⁻¹, $\\omega=6.0\\times10^{10}$ rad s⁻¹\n\n**(i) (C)** $\\lambda=\\dfrac{2\\pi}{k}=\\dfrac{2\\pi}{200}\\approx3.1\\times10^{-2}$ m $=3.1$ cm.\n\n**(ii) (B)** $\\nu=\\dfrac{\\omega}{2\\pi}\\approx9.5\\times10^{9}$ Hz, a <u>microwave</u>, as radar needs.\n\n**(iii) (A)** $E_0=cB_0=12$ V m⁻¹.\n\n**(iv) (B)** <mark>The phase $(kx+\\omega t)$ stays constant only if $x$ decreases as $t$ grows, so the wave moves along $-x$</mark>; $\\vec E$ is <u>perpendicular</u> to $x$ and to $\\vec B$ (along $y$), so it is along $z$.\n\nCheck: $\\omega/k=3\\times10^8$ m s⁻¹ $=c$.\n\n:::tip Your answer must contain\n- the option letter for each part\n- the one-line working: $2\\pi/k$, $\\omega/2\\pi$, $cB_0$, and the sign of the phase\n:::\n\n**Marks are lost for:** taking $\\lambda=1/k$ or $\\nu=\\omega$; reading $+\\omega t$ as travel along $+x$.",
+    "scheme": [
+      {
+        "step": "(i) $\\lambda=2\\pi/k\\approx3.1$ cm",
+        "marks": 1
+      },
+      {
+        "step": "(ii) $\\nu=\\omega/2\\pi\\approx9.5\\times10^9$ Hz",
+        "marks": 1
+      },
+      {
+        "step": "(iii) $E_0=cB_0=12$ V m⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "(iv) Travels along $-x$; $\\vec E$ along $z$",
+        "marks": 1
+      }
+    ],
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q24",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) A parallel-plate capacitor is being charged. Using the electric flux between the plates, show that the displacement current there equals the conduction current in the wires, and write the Ampère–Maxwell law. [3]<br>(b) A capacitor of 200 pF with circular plates of radius 5.0 cm is connected to a 220 V ac supply of angular frequency 500 rad s⁻¹. Find the rms conduction current, and the amplitude of the magnetic field between the plates 2.0 cm from their axis. [2]",
+    "hint": "(a) $E=Q/(\\varepsilon_0A)$ gives $\\Phi_E=Q/\\varepsilon_0$. (b) $I_\\text{rms}=V_\\text{rms}\\,\\omega C$; inside the plates the loop of radius $r$ encloses only the fraction $r^2/R^2$ of the displacement current.",
+    "model_answer": "*How much to write: about 15 lines with a sketch · 10 minutes*\n\n**(a)** Let the plates have area $A$ and charge $Q$. Between them the field is uniform:\n\n$$E=\\frac{\\sigma}{\\varepsilon_0}=\\frac{Q}{\\varepsilon_0A}$$\n\nThe <u>electric flux</u> through a surface S between the plates is\n\n$$\\Phi_E=EA=\\frac{Q}{\\varepsilon_0}$$\n\nAs the capacitor charges, $Q$ changes:\n\n$$\\varepsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}=i_c$$\n\nSo the <u>displacement current</u> $i_d=\\varepsilon_0\\,d\\Phi_E/dt$ in the gap equals the conduction current $i_c$ in the wires. **Ampère–Maxwell law:**\n\n$$\\boxed{\\oint\\vec B\\cdot d\\vec l=\\mu_0\\Big(i_c+\\varepsilon_0\\frac{d\\Phi_E}{dt}\\Big)}$$\n\n<mark>A loop round the wire and a surface through the gap now give the same $B$, as they must.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 260 130\" role=\"img\" aria-label=\"Charging capacitor: conduction current in the wires, displacement current between the plates\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M10,60H105M155,60H250\"/><path class=\"u\" d=\"M105,20V100M155,20V100\" stroke-width=\"3\"/><path d=\"M115,40H145M115,60H145M115,80H145\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><path d=\"M145,40l-5,-3v6zM145,60l-5,-3v6zM145,80l-5,-3v6z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,60l-6,-3v6zM210,60l-6,-3v6z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"50\" y=\"48\" font-style=\"italic\">i<tspan dy=\"4\" font-size=\"10.5\">c</tspan></text><text x=\"130\" y=\"116\"><tspan font-style=\"italic\">i</tspan><tspan dy=\"4\" font-size=\"10.5\">d</tspan><tspan dy=\"-4\"> (changing E)</tspan></text><text x=\"210\" y=\"48\" font-style=\"italic\">i<tspan dy=\"4\" font-size=\"10.5\">c</tspan></text></g></svg>\n<figcaption>Conduction current in the wires continues as displacement current in the gap.</figcaption>\n</figure>\n\n**(b) Given:** $C=200\\times10^{-12}$ F, $V_\\text{rms}=220$ V, $\\omega=500$ rad s⁻¹, $R=0.050$ m, $r=0.020$ m<br>\n**To find:** $I_\\text{rms}$, $B_0$ at $r$\n\n$$I_\\text{rms}=V_\\text{rms}\\,\\omega C$$\n\n$$I_\\text{rms}=220\\times500\\times200\\times10^{-12}$$\n\n$$\\boxed{I_\\text{rms}=2.2\\times10^{-5}\\ \\text{A}\\ (22\\ \\mu\\text{A})}$$\n\nPeak current $i_0=\\sqrt2\\,I_\\text{rms}=3.1\\times10^{-5}$ A. A loop of radius $r$ between the plates encloses the fraction $r^2/R^2$ of $i_d$ (which equals $i_c$):\n\n$$B(2\\pi r)=\\mu_0\\,i_0\\frac{r^2}{R^2}\\ \\Rightarrow\\ B_0=\\frac{\\mu_0\\,r\\,i_0}{2\\pi R^2}$$\n\n$$B_0=\\frac{4\\pi\\times10^{-7}\\times0.02\\times3.1\\times10^{-5}}{2\\pi\\times0.05^2}$$\n\n$$\\boxed{B_0\\approx5.0\\times10^{-11}\\ \\text{T}}$$\n\n:::tip Your answer must contain\n- $\\Phi_E=Q/\\varepsilon_0$ and $\\varepsilon_0\\,d\\Phi_E/dt=dQ/dt$\n- the Ampère–Maxwell law with both currents\n- $I_\\text{rms}=V\\omega C$ and the $r^2/R^2$ share of the current, with units\n:::\n\n**Marks are lost for:** writing $i_d=d\\Phi_E/dt$ without $\\varepsilon_0$; using the rms current for an amplitude; taking the whole current inside a loop smaller than the plates.",
+    "scheme": [
+      {
+        "step": "$E=Q/\\varepsilon_0A$, so $\\Phi_E=Q/\\varepsilon_0$",
+        "marks": 1
+      },
+      {
+        "step": "$\\varepsilon_0\\,d\\Phi_E/dt=dQ/dt=i_c$, so $i_d=i_c$",
+        "marks": 1
+      },
+      {
+        "step": "Ampère–Maxwell law $\\oint\\vec B\\cdot d\\vec l=\\mu_0(i_c+\\varepsilon_0\\,d\\Phi_E/dt)$",
+        "marks": 1
+      },
+      {
+        "step": "$I_\\text{rms}=V\\omega C=2.2\\times10^{-5}$ A",
+        "marks": 1
+      },
+      {
+        "step": "$B_0=\\mu_0ri_0/2\\pi R^2\\approx5.0\\times10^{-11}$ T",
+        "marks": 1
+      }
+    ],
+    "topic": "Displacement current"
+  },
+  {
+    "id": "phy-08-q25",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Explain, in words, how an oscillating charge sends out an electromagnetic wave, and why Hertz demonstrated EM waves with radio waves rather than visible light. [2]<br>(b) A plane EM wave travelling along $+z$ has its electric field along $x$, with frequency $3.0\\times10^{10}$ Hz and amplitude 30 V m⁻¹. Find its wavelength, the amplitude of its magnetic field, and its $k$ and $\\omega$; write the expression for $B_y$. [3]",
+    "hint": "(a) Changing E makes B, changing B makes E. Compare the frequency of yellow light with what a circuit can reach. (b) $\\lambda=c/\\nu$, $B_0=E_0/c$, $k=2\\pi/\\lambda$, $\\omega=2\\pi\\nu$.",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** An oscillating charge is <u>accelerating</u>. It makes an electric field that changes in time; by the <u>displacement current</u>, a changing E makes a changing B, and by <u>Faraday's law</u> a changing B makes a changing E. <mark>The two fields keep regenerating each other and travel outward as a wave of the same frequency as the charge</mark>, carrying energy taken from the source.\n\nVisible light has a frequency of about $6\\times10^{14}$ Hz, but electric circuits reach only about $10^{11}$ Hz. So the first test (Hertz, 1887) had to use <u>low-frequency radio waves</u> made by sparks in a circuit.\n\n**(b) Given:** $\\nu=3.0\\times10^{10}$ Hz, $E_0=30$ V m⁻¹, travel along $+z$<br>\n**To find:** $\\lambda$, $B_0$, $k$, $\\omega$, $B_y$\n\n$$\\lambda=\\frac{c}{\\nu}=\\frac{3\\times10^8}{3.0\\times10^{10}}$$\n\n$$\\boxed{\\lambda=1.0\\times10^{-2}\\ \\text{m}=1.0\\ \\text{cm}}$$\n\n$$\\boxed{B_0=\\frac{E_0}{c}=\\frac{30}{3\\times10^8}=1.0\\times10^{-7}\\ \\text{T}}$$\n\n$$k=\\frac{2\\pi}{\\lambda}=200\\pi\\approx628\\ \\text{rad m}^{-1}$$\n\n$$\\omega=2\\pi\\nu\\approx1.9\\times10^{11}\\ \\text{rad s}^{-1}$$\n\n$$\\boxed{\\begin{aligned}B_y&=1.0\\times10^{-7}\\sin(628z\\\\&\\quad-1.9\\times10^{11}t)\\end{aligned}}$$\n\n(in tesla)\n\n:::tip Your answer must contain\n- (a) accelerated charge; changing E and changing B regenerate each other; same frequency as the charge\n- (a) light's frequency is far above what a circuit can make\n- (b) $\\lambda$, $B_0$, $k$, $\\omega$ with units and the expression in $(kz-\\omega t)$\n:::\n\n**Marks are lost for:** \"a moving charge radiates\" (it must accelerate); $B_0=cE_0$; $\\omega=\\nu$.",
+    "scheme": [
+      {
+        "step": "(a) Accelerated charge: changing E and changing B regenerate each other; wave has the charge's frequency",
+        "marks": 1
+      },
+      {
+        "step": "(a) Light $\\sim6\\times10^{14}$ Hz is far above circuit frequencies ($\\sim10^{11}$ Hz), so radio waves were used",
+        "marks": 1
+      },
+      {
+        "step": "(b) $\\lambda=c/\\nu=1.0$ cm",
+        "marks": 1
+      },
+      {
+        "step": "(b) $B_0=E_0/c=1.0\\times10^{-7}$ T",
+        "marks": 1
+      },
+      {
+        "step": "(b) $k\\approx628$ rad m⁻¹, $\\omega\\approx1.9\\times10^{11}$ rad s⁻¹, $B_y=B_0\\sin(kz-\\omega t)$",
+        "marks": 1
+      }
+    ],
+    "topic": "Sources of EM waves"
   }
 ]
