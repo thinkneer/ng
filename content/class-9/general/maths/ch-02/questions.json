@@ -1,0 +1,696 @@
+[
+ {
+  "id": "maths9-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The degree of the polynomial $7-4y+2y^3$ is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "7"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The highest power of $y$ is 3.",
+  "stars": 3,
+  "topic": "Degree",
+  "hint": "Look for the highest power, not the biggest number.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these is a linear polynomial?",
+  "options": [
+   "$x^2+1$",
+   "$5-3x$",
+   "$4$",
+   "$x^3-x$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $5-3x$ has degree 1. $x^2+1$ is quadratic, $4$ is constant, $x^3-x$ is cubic.",
+  "stars": 3,
+  "topic": "Linear polynomials",
+  "hint": "Degree 1 means the highest power is 1.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The coefficient of $x^2$ in $3x^4-x^3+5x-2$ is",
+  "options": [
+   "5",
+   "−1",
+   "0",
+   "3"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** There is no $x^2$ term, so its coefficient is 0.",
+  "stars": 2,
+  "topic": "Coefficients",
+  "hint": "Is there an $x^2$ term at all?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The value of $3x^2-2x+1$ at $x=-2$ is",
+  "options": [
+   "9",
+   "17",
+   "−7",
+   "13"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $3(-2)^2-2(-2)+1=12+4+1=17$. (9 comes from losing the sign of $-2(-2)$.)",
+  "stars": 3,
+  "topic": "Value of a polynomial",
+  "hint": "Bracket the $-2$ every time you substitute.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The $n$th term of the linear pattern $5,\\,9,\\,13,\\,17,\\,\\dots$ is",
+  "options": [
+   "$4n+5$",
+   "$5n$",
+   "$4n+1$",
+   "$n+4$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Step 4, so $4n$; at $n=1$ that gives 4, but the first term is 5, so add 1: $4n+1$.",
+  "stars": 3,
+  "topic": "Linear patterns",
+  "hint": "Step times n, then patch the start.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "For the line $y=7-2x$, the slope and the y-intercept are",
+  "options": [
+   "2 and 7",
+   "−2 and 7",
+   "7 and −2",
+   "−2 and −7"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Rewrite as $y=-2x+7$: slope $a=-2$, y-intercept $b=7$.",
+  "stars": 2,
+  "topic": "Slope and intercept",
+  "hint": "Write it as $y=ax+b$ first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which line is parallel to $y=3x-4$?",
+  "options": [
+   "$y=-3x-4$",
+   "$y=4x-3$",
+   "$y=3x+5$",
+   "$y=\\tfrac13x$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Parallel lines have the same slope; only $y=3x+5$ has slope 3.",
+  "stars": 2,
+  "topic": "Parallel lines",
+  "hint": "Compare the numbers in front of $x$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The line $y=-4x$ passes through",
+  "options": [
+   "$(1,\\,4)$",
+   "$(-1,\\,4)$",
+   "$(4,\\,1)$",
+   "$(0,\\,-4)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $x=-1$ gives $y=-4(-1)=4$. ✓",
+  "stars": 2,
+  "topic": "Points on a line",
+  "hint": "Put each $x$ in and see if you get the $y$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q09",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The water in a tank is $h=6-0.4t$ metres after $t$ months. The tank is empty after",
+  "options": [
+   "6 months",
+   "12 months",
+   "15 months",
+   "24 months"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Empty when $h=0$: $0.4t=6$, $t=15$ months.",
+  "stars": 2,
+  "topic": "Linear decay",
+  "hint": "Set $h=0$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q10",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The values of $2x+5$ at $x=1,2,3,4$ go up by 2 each time.<br>**Reason (R):** For a linear polynomial $ax+b$, each increase of 1 in $x$ changes the value by $a$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Values 7, 9, 11, 13 rise by 2 (A true); R is the general fact, and with $a=2$ it explains A.",
+  "stars": 2,
+  "topic": "Linear polynomials",
+  "hint": "Work out the four values.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The line $y=5x$ is steeper than the line $y=2x$.<br>**Reason (R):** Every line of the form $y=ax$ passes through the origin.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A is true: a bigger slope means a steeper line. R is true, but passing through the origin says nothing about steepness.",
+  "stars": 2,
+  "topic": "Slope",
+  "hint": "Does R talk about steepness?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q12",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** $3x-x^2$ is a linear polynomial.<br>**Reason (R):** A polynomial of degree 1 is called a linear polynomial.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $3x-x^2$ has degree 2, so it is quadratic: A is false. R is the correct definition.",
+  "stars": 2,
+  "topic": "Degree",
+  "hint": "What is the highest power in A?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q13",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the degree of each polynomial and name it (constant, linear, quadratic or cubic): (i) $6$ (ii) $2y-7$ (iii) $x^2-5x$ (iv) $3t^3+t$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n- (i) $6=6x^0$: <u>degree 0</u>, constant.\n- (ii) $2y-7$: <u>degree 1</u>, linear.\n- (iii) $x^2-5x$: <u>degree 2</u>, quadratic.\n- (iv) $3t^3+t$: <mark>highest power 3</mark>, so <u>degree 3</u>, cubic.\n\n:::tip Your answer must contain\n- a degree and a name for each\n- degree 0 for the plain number\n:::\n\n**Marks are lost for:** calling $6$ \"degree 1\" or \"no degree\".",
+  "stars": 3,
+  "topic": "Degree",
+  "hint": "Highest power of the variable; a plain number has degree 0.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "(i) 0, constant",
+    "marks": 0.5
+   },
+   {
+    "step": "(ii) 1, linear",
+    "marks": 0.5
+   },
+   {
+    "step": "(iii) 2, quadratic",
+    "marks": 0.5
+   },
+   {
+    "step": "(iv) 3, cubic",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q14",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Two numbers add up to 90, and one of them is 14 more than the other. Find the numbers.",
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\n**Let** the smaller number be $x$; the larger is $x+14$.\n\n$$x+(x+14)=90$$\n$$2x=76,\\quad x=38$$\n\n$$\\boxed{38\\text{ and }52}$$\n\n<mark>Check: $38+52=90$ and $52-38=14$</mark> ✓\n\n:::tip Your answer must contain\n- \"Let … be $x$\"\n- one equation, solved\n- both numbers\n:::\n\n**Marks are lost for:** giving only $x=38$.",
+  "stars": 3,
+  "topic": "Linear equations",
+  "hint": "Call the smaller one $x$.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Equation $x+(x+14)=90$",
+    "marks": 1
+   },
+   {
+    "step": "Numbers 38 and 52",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "For $p(x)=5-3x$, find (i) $p(-2)$ (ii) the value of $x$ for which $p(x)=-10$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**(i)** $p(-2)=5-3(-2)=5+6=\\boxed{11}$\n\n**(ii)** $5-3x=-10$, so $-3x=-15$ and <mark>$x=5$</mark>.\n\n<u>Check:</u> $p(5)=5-15=-10$ ✓\n\n:::tip Your answer must contain\n- the bracket round $-2$\n- the equation $5-3x=-10$ solved\n:::\n\n**Marks are lost for:** $5-6=-1$ in (i) (sign lost).",
+  "stars": 3,
+  "topic": "Value of a polynomial",
+  "hint": "In (ii) set the polynomial equal to $-10$.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "$p(-2)=11$",
+    "marks": 1
+   },
+   {
+    "step": "$x=5$",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Check whether the points (i) $(3,\\,7)$ and (ii) $(-2,\\,-7)$ lie on the line $y=3x-2$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**(i)** $x=3$: $3(3)-2=7=y$, so <u>$(3,\\,7)$ lies on the line</u>.\n\n**(ii)** $x=-2$: $3(-2)-2=-8\\neq-7$, so <u>$(-2,\\,-7)$ does not lie on it</u>.\n\n<mark>A point is on a line exactly when its coordinates satisfy the equation.</mark>\n\n:::tip Your answer must contain\n- the substitution for each point\n- a yes or no with the reason\n:::\n\n**Marks are lost for:** a yes or no without working.",
+  "stars": 2,
+  "topic": "Points on a line",
+  "hint": "Put $x$ in and compare with $y$.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "(i) $7=7$, lies on it",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $-8\\neq-7$, does not",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q17",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the slope and the y-intercept of (i) $y=-2x+5$ (ii) $y=\\tfrac12x-3$. Which of them shows linear growth?",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n- (i) slope $-2$, y-intercept $5$.\n- (ii) slope $\\tfrac12$, y-intercept $-3$.\n\n<mark>Line (ii) has a positive slope, so it shows linear growth</mark>; line (i) falls, which is decay.\n\n:::tip Your answer must contain\n- slope and intercept with signs\n- growth linked to a positive slope\n:::\n\n**Marks are lost for:** dropping the minus signs.",
+  "stars": 2,
+  "topic": "Slope and intercept",
+  "hint": "In $y=ax+b$, $a$ is the slope and $b$ the intercept.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Slopes and intercepts of both",
+    "marks": 1
+   },
+   {
+    "step": "(ii) is growth, because its slope is positive",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q18",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A mother is four times as old as her daughter. In 6 years their ages will add up to 72 years. Find their present ages.",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n**Let** the daughter's present age be $x$ years; the mother's is $4x$ years.\n\nIn 6 years: <u>$(x+6)+(4x+6)=72$</u>\n\n$$5x+12=72$$\n$$5x=60$$\n$$x=12$$\n\n$$\\boxed{\\text{Daughter }12\\text{ years, mother }48\\text{ years}}$$\n\n<mark>Check: in 6 years, $18+54=72$</mark> ✓\n\n:::tip Your answer must contain\n- 6 added to **both** ages\n- both ages in the answer, with \"years\"\n- a check\n:::\n\n**Marks are lost for:** writing $x+4x+6=72$.",
+  "stars": 3,
+  "topic": "Linear equations",
+  "hint": "Both people are 6 years older.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Ages as $x$ and $4x$",
+    "marks": 0.5
+   },
+   {
+    "step": "Equation $(x+6)+(4x+6)=72$",
+    "marks": 1
+   },
+   {
+    "step": "$x=12$",
+    "marks": 1
+   },
+   {
+    "step": "Both ages with check",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q19",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Asha has four times as many ₹2 coins as ₹5 coins. Together they make ₹78. How many coins of each kind does she have?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Let** the number of ₹5 coins be $c$; then there are $4c$ two-rupee coins.\n\nValue: <u>$5c+2(4c)=78$</u>\n\n$$13c=78$$\n$$c=6$$\n\n$$\\boxed{\\begin{aligned}&6\\text{ five-rupee coins}\\\\&24\\text{ two-rupee coins}\\end{aligned}}$$\n\n<mark>Check: $30+48=78$</mark> ✓\n\n:::tip Your answer must contain\n- the **value** equation (rupees), not the count\n- both numbers of coins\n:::\n\n**Marks are lost for:** writing $c+4c=78$ (counting coins instead of rupees).",
+  "stars": 3,
+  "topic": "Linear equations",
+  "hint": "Add up rupees, not coins.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Coins as $c$ and $4c$",
+    "marks": 0.5
+   },
+   {
+    "step": "Value equation $5c+8c=78$",
+    "marks": 1
+   },
+   {
+    "step": "$c=6$",
+    "marks": 1
+   },
+   {
+    "step": "6 and 24 with check",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Matchsticks make triangles in a row: stage 1 uses 3 sticks, stage 2 uses 5, stage 3 uses 7. (i) Find the rule for the number of sticks at stage $n$. (ii) How many sticks does stage 20 need? (iii) Which stage uses 61 sticks?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** The step is 2, so start with $2n$; stage 1 gives 2 but has 3, so add 1:\n$$\\text{sticks}=2n+1$$\n\n**(ii)** $2(20)+1=\\boxed{41}$ sticks.\n\n**(iii)** $2n+1=61$, $2n=60$, <mark>$n=30$</mark>: stage 30.\n\n:::tip Your answer must contain\n- the step found from the terms\n- the rule checked at stage 1\n- an equation for (iii)\n:::\n\n**Marks are lost for:** writing $3n$ (using the first term as the step).",
+  "stars": 2,
+  "topic": "Linear patterns",
+  "hint": "The step is the difference between stages.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Rule $2n+1$",
+    "marks": 1
+   },
+   {
+    "step": "Stage 20: 41",
+    "marks": 1
+   },
+   {
+    "step": "Stage 30",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A phone bought for ₹12,000 loses ₹1,500 of its value every year. (i) Write its value $v$ after $t$ years. (ii) Find its value after 3 years. (iii) After how many years is it worth nothing, and why is this linear decay?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** $v=12000-1500t$\n\n**(ii)** $v=12000-4500=\\boxed{₹7{,}500}$\n\n**(iii)** $12000-1500t=0$ gives $t=8$ years.\n\n<mark>The value falls by the same ₹1,500 every year</mark>, so it is <u>linear decay</u> (negative slope $-1500$).\n\n:::tip Your answer must contain\n- the rule with a minus sign\n- ₹ in the answer\n- \"same amount each year\" as the reason\n:::\n\n**Marks are lost for:** a reason like \"it goes down\" without \"by the same amount\".",
+  "stars": 2,
+  "topic": "Linear decay",
+  "hint": "Decay means the same amount taken away each year.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "$v=12000-1500t$",
+    "marks": 1
+   },
+   {
+    "step": "₹7,500",
+    "marks": 1
+   },
+   {
+    "step": "8 years with the reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Draw the graph of $y=2x-3$. Write where it cuts the y-axis, and check from your graph whether $(4,\\,5)$ lies on it.",
+  "model_answer": "*How much to write: a table, a graph and 2 lines · 5 minutes.*\n\n| $x$ | $y=2x-3$ |\n|---|---|\n| 0 | −3 |\n| 2 | 1 |\n| 4 | 5 |\n\nPlot $(0,-3)$, $(2,1)$, $(4,5)$, join with a ruler and extend; label the line $y=2x-3$.\n\n<svg viewBox='0 0 200 160' role='img' aria-label='Line y = 2x − 3 through (0, −3), (2, 1) and (4, 5)' fill='none' stroke='currentColor' stroke-width='1.5'><path d='M10,100 H190 M40,155 V5' stroke-width='1'/><path d='M30,150 L130,10' class='u' stroke-width='2'/><g fill='currentColor' stroke='none'><circle cx='40' cy='136' r='3'/><circle cx='80' cy='80' r='3'/><circle cx='120' cy='24' r='3'/></g><g fill='currentColor' stroke='none' font-size='11'><text x='48' y='146'>(0, −3)</text><text x='88' y='92'>(2, 1)</text><text x='128' y='30'>(4, 5)</text><text x='186' y='94' text-anchor='end'>x</text><text x='46' y='14'>y</text></g></svg>\n\n<mark>It cuts the y-axis at $(0,\\,-3)$.</mark> $(4,\\,5)$ lies on the line: $2(4)-3=5$ ✓.\n\n:::tip Your answer must contain\n- a table of at least three points\n- a ruled line, extended and labelled\n- the intercept as a point $(0,\\,-3)$\n:::\n\n**Marks are lost for:** joining the points freehand or stopping the line at the end points.",
+  "stars": 2,
+  "topic": "Drawing lines",
+  "hint": "Take $x=0,\\,2,\\,4$.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Table of three correct points",
+    "marks": 1
+   },
+   {
+    "step": "Points plotted and line ruled, labelled",
+    "marks": 1
+   },
+   {
+    "step": "Intercept $(0,-3)$; $(4,5)$ on the line",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q23",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stem": "A phone plan charges a fixed monthly fee plus a charge per GB of data. One month 5 GB cost ₹275; another month 12 GB cost ₹436. The bill $y$ (₹) for $x$ GB is $y=ax+b$. (i) Find $a$ and $b$. (ii) Say what $a$ and $b$ mean. (iii) Find the bill for 20 GB. (iv) How many GB give a bill of ₹597?",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Given:** $y=ax+b$; $(5,\\,275)$ and $(12,\\,436)$.<br>\n**To find:** $a$, $b$, the bill for 20 GB and the data for ₹597.\n\n**(i)**\n$$275=5a+b$$\n$$436=12a+b$$\nSubtracting: $161=7a$, so $a=23$; then $b=275-115=160$.\n$$\\boxed{y=23x+160}$$\n\n**(ii)** <mark>$a=₹23$ is the charge per GB</mark> (the slope); $b=₹160$ is the <u>fixed monthly fee</u> (the bill for 0 GB).\n\n**(iii)** $y=23(20)+160=\\boxed{₹620}$\n\n**(iv)** $23x+160=597$, $23x=437$, $\\boxed{x=19\\text{ GB}}$\n\n**Check:** $23(12)+160=436$ ✓\n\n:::tip Your answer must contain\n- two equations from the two months\n- subtraction to remove $b$\n- the meaning of both numbers\n- ₹ and GB in the answers\n:::\n\n**Marks are lost for:** swapping $a$ and $b$ in the meaning.",
+  "stars": 3,
+  "topic": "Finding y = ax + b",
+  "hint": "Subtract the two equations so the fee cancels.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "$a=23$",
+    "marks": 1
+   },
+   {
+    "step": "$b=160$ and the rule",
+    "marks": 1
+   },
+   {
+    "step": "Meaning of $a$ and $b$",
+    "marks": 1
+   },
+   {
+    "step": "₹620 and 19 GB",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q24",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Water freezes at 0 °C, which is 32 °F, and boils at 100 °C, which is 212 °F. The two scales are linked by $F=aC+b$. (i) Find $a$ and $b$. (ii) Convert a normal body temperature of 37 °C to °F. (iii) A thermometer reads 102.2 °F; what is this in °C? (iv) At what temperature do both scales show the same number?",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Given:** $(C,\\,F)=(0,\\,32)$ and $(100,\\,212)$.<br>\n**To find:** $a$, $b$ and three conversions.\n\n**(i)** $C=0$: $32=b$. $C=100$: $212=100a+32$, so $a=1.8$.\n$$\\boxed{F=1.8\\,C+32}$$\n\n**(ii)** $F=1.8(37)+32=66.6+32=\\boxed{98.6\\text{ °F}}$\n\n**(iii)** $102.2=1.8C+32$, $1.8C=70.2$, $\\boxed{C=39\\text{ °C}}$ (a fever).\n\n**(iv)** Put $F=C$: <mark>$C=1.8C+32$</mark>, so $-0.8C=32$ and $\\boxed{C=-40}$: $-40$ °C $=-40$ °F.\n\n:::tip Your answer must contain\n- $b$ from the freezing point, $a$ from the boiling point\n- the units °C and °F\n- the equation $C=1.8C+32$ in (iv)\n:::\n\n**Marks are lost for:** $a=\\tfrac{100}{180}$ (the fraction upside down).",
+  "stars": 2,
+  "topic": "Finding y = ax + b",
+  "hint": "Which fact gives $b$ at once?",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "$b=32$",
+    "marks": 1
+   },
+   {
+    "step": "$a=1.8$",
+    "marks": 1
+   },
+   {
+    "step": "98.6 °F",
+    "marks": 1
+   },
+   {
+    "step": "39 °C",
+    "marks": 1
+   },
+   {
+    "step": "$-40$",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q25",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stem": "On one pair of axes draw $y=x$, $y=3x$ and $y=-x$ for $-3\\le x\\le3$. (i) Which line is steepest? (ii) Which shows decay, and how can you tell from the graph? (iii) Without a table, describe the line $y=3x+2$ compared with $y=3x$.",
+  "model_answer": "*How much to write: a table, a graph and 5 lines · 8 minutes.*\n\n| Line | Points at $x=-2,\\,0,\\,2$ |\n|---|---|\n| $y=x$ | (−2, −2), (0, 0), (2, 2) |\n| $y=3x$ | (−2, −6), (0, 0), (2, 6) |\n| $y=-x$ | (−2, 2), (0, 0), (2, −2) |\n\n<svg viewBox='0 0 200 200' role='img' aria-label='Lines y = x, y = 3x and y = −x through the origin' fill='none' stroke='currentColor' stroke-width='1.5'><path d='M10,100 H190 M100,190 V10' stroke-width='1'/><path d='M40,160 L160,40' class='u' stroke-width='2'/><path d='M70,190 L130,10' class='u' stroke-width='2'/><path d='M40,40 L160,160' stroke-dasharray='5 3' stroke-width='2'/><g fill='currentColor' stroke='none' font-size='11'><text x='164' y='40'>y = x</text><text x='134' y='18'>y = 3x</text><text x='164' y='166'>y = −x</text></g></svg>\n\nAll three pass through the origin.\n\n**(i)** <u>$y=3x$</u> is steepest: its slope 3 is the largest.\n\n**(ii)** <mark>$y=-x$ shows decay: it falls from left to right because its slope is negative</mark>.\n\n**(iii)** $y=3x+2$ has the same slope 3, so it is <u>parallel to $y=3x$</u>, lifted 2 units: it cuts the y-axis at $(0,\\,2)$.\n\n:::tip Your answer must contain\n- one table with three lines\n- all lines through the origin, labelled\n- slope as the reason in (i) and (ii)\n- \"parallel\" and $(0,\\,2)$ in (iii)\n:::\n\n**Marks are lost for:** (iii) answers that say \"steeper\" instead of \"parallel\".",
+  "stars": 2,
+  "topic": "Slope and intercept",
+  "hint": "Same slope means parallel.",
+  "label": "NCERT-based",
+  "scheme": [
+   {
+    "step": "Table of points",
+    "marks": 1
+   },
+   {
+    "step": "Three lines drawn and labelled",
+    "marks": 1
+   },
+   {
+    "step": "(i) $y=3x$, largest slope",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $y=-x$, negative slope, falls",
+    "marks": 1
+   },
+   {
+    "step": "(iii) parallel, intercept $(0,2)$",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths9-02-q26",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stem": "**The auto ride.** An auto-rickshaw charges ₹30 for the first 2 km and then ₹14 for every further kilometre.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What is the fare for a 10 km ride?",
+    "marks": 1,
+    "model_answer": "$30+14\\times8=₹142$.",
+    "scheme": [
+     {
+      "step": "₹142",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the fare for $n$ km ($n\\ge2$) as a linear polynomial.",
+    "marks": 1,
+    "model_answer": "$30+14(n-2)=14n+2$.",
+    "scheme": [
+     {
+      "step": "$14n+2$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "A fare was ₹184. How far was the ride? **OR** Is the fare linear growth or linear decay? What is the slope of the fare line?",
+    "marks": 2,
+    "model_answer": "$14n+2=184$, $n=13$ km.<br>**OR:** linear growth; slope 14 (₹ per km).",
+    "scheme": [
+     {
+      "step": "Equation $14n+2=184$ (OR: growth, same ₹14 each km)",
+      "marks": 1
+     },
+     {
+      "step": "13 km (OR: slope 14)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 7 lines · 6 minutes in all.*\n\n**(i)** $30+14\\times8=\\boxed{₹142}$\n\n**(ii)** Charged km $=n-2$: $30+14(n-2)=$ <mark>$14n+2$</mark> for $n\\ge2$.\n\n**(iii)** $14n+2=184$, $14n=182$, $\\boxed{n=13\\text{ km}}$.\n\n**OR:** <u>Linear growth</u>: each extra km adds the same ₹14, so the slope of the fare line is 14.\n\n:::tip Your answer must contain\n- only $(n-2)$ km at ₹14\n- ₹ and km in the answers\n:::\n\n**Marks are lost for:** $30+14\\times10=170$ in (i).",
+  "stars": 3,
+  "topic": "Linear patterns",
+  "hint": "Only the kilometres after the first 2 cost ₹14 each.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-02-q27",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stem": "**The drip.** A drip bag holds 500 mL of saline and empties at a steady 2.5 mL every minute.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the volume $V$ (mL) left after $t$ minutes.",
+    "marks": 1,
+    "model_answer": "$V=500-2.5t$.",
+    "scheme": [
+     {
+      "step": "$V=500-2.5t$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How much is left after one hour?",
+    "marks": 1,
+    "model_answer": "$500-2.5\\times60=350$ mL.",
+    "scheme": [
+     {
+      "step": "350 mL",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "When will the bag be empty? **OR** When will 100 mL be left?",
+    "marks": 2,
+    "model_answer": "$2.5t=500$, $t=200$ minutes.<br>**OR:** $2.5t=400$, $t=160$ minutes.",
+    "scheme": [
+     {
+      "step": "Equation $500-2.5t=0$ (OR: $=100$)",
+      "marks": 1
+     },
+     {
+      "step": "200 minutes (OR: 160 minutes)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 7 lines · 6 minutes in all.*\n\n**(i)** $V=500-2.5t$\n\n**(ii)** $V(60)=500-150=\\boxed{350\\text{ mL}}$\n\n**(iii)** $500-2.5t=0$, $\\boxed{t=200\\text{ minutes}}$ (3 h 20 min).\n\n**OR:** $500-2.5t=100$, $2.5t=400$, $\\boxed{t=160\\text{ minutes}}$.\n\n<mark>Linear decay: the same 2.5 mL leaves every minute</mark>, so the slope is $-2.5$.\n\n:::tip Your answer must contain\n- the rule with a minus sign\n- mL and minutes in the answers\n:::\n\n**Marks are lost for:** $t=500\\div2.5\\times60$ (mixing minutes and hours).",
+  "stars": 2,
+  "topic": "Linear decay",
+  "hint": "Volume left = start − rate × time.",
+  "label": "NCERT-based"
+ }
+]

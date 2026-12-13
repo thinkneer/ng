@@ -65,12 +65,126 @@
                       "number": 2,
                       "title": "Introduction to Linear Polynomials",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 3
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II Algebra: 20 marks shared with ch-04, ch-08 and ch-13 (CBSE 2026-27); degree and coefficients (1 mark), word problems as linear equations (2–3 marks), finding y = ax + b and drawing its line (3–5 marks) are favourites (estimate)",
+                      "summary": "Letters for numbers · terms, variables, coefficients · polynomials and their degree · equal steps · solving linear equations · input–output machines · linear patterns · growth and decay · a rule from two facts · drawing y = ax + b · slope · y-intercept and parallel lines",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 9,
+                        "mnemonic": 4,
+                        "numerical": 4,
+                        "figure": 5,
+                        "derive": 1,
+                        "steps": 1,
+                        "draw": 1,
+                        "graph": 1
+                      },
+                      "words": 3648,
+                      "read_minutes": 14,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh102",
+                        "pages": [
+                          1,
+                          25
+                        ],
+                        "start_at": "2.1 Introduction",
+                        "end_before": "Chapter summary",
+                        "skip": [
+                          {
+                            "from": "(4, 12)",
+                            "to": "For each point, the value"
+                          },
+                          {
+                            "from": "3y = 2x y = x",
+                            "to": "First of all, we observe"
+                          },
+                          {
+                            "from": "y=3x",
+                            "to": "Fig. 2.11 shows all the"
+                          },
+                          {
+                            "from": "y = –3x",
+                            "to": "Think and Reflect"
+                          }
+                        ],
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "Introduction to Linear Polynomials"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "2.1 Introduction",
+                            "notes": "Expressions: terms, variables and coefficients"
+                          },
+                          {
+                            "at": "Note that the algebraic expressions",
+                            "notes": "Polynomials in one variable, and their degree"
+                          },
+                          {
+                            "at": "2.2 Linear Polynomials",
+                            "notes": "Linear polynomials: equal steps"
+                          },
+                          {
+                            "at": "When we equate a linear",
+                            "notes": "Solving a linear equation"
+                          },
+                          {
+                            "at": "Polynomials can also be thought",
+                            "notes": "A polynomial as an input–output machine"
+                          },
+                          {
+                            "at": "2.3 Exploring linear patterns",
+                            "notes": "Linear patterns: finding the rule"
+                          },
+                          {
+                            "at": "2.4. Linear growth and linear",
+                            "notes": "Linear growth and linear decay"
+                          },
+                          {
+                            "at": "2.5 Linear Relationships",
+                            "notes": "Finding the rule from two facts"
+                          },
+                          {
+                            "at": "2.6 Visualising linear relationships",
+                            "notes": "Drawing the line y = ax + b"
+                          },
+                          {
+                            "at": "Fig. 2.9 shows all the",
+                            "notes": "Slope: how steep, and which way"
+                          },
+                          {
+                            "at": "Example 16: Let us now",
+                            "notes": "The y-intercept and parallel lines"
+                          },
+                          {
+                            "at": "*6. The digits of a",
+                            "notes": "Going further (enrichment, not assessed)"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-04",
@@ -355,10 +469,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -3362,7 +3476,7 @@
                       "words": 1832,
                       "read_minutes": 5,
                       "cards": 9,
-                      "mnemonics": 3
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-03",
@@ -4441,8 +4555,8 @@
                         "derive": 2,
                         "compare": 1
                       },
-                      "words": 2262,
-                      "read_minutes": 7,
+                      "words": 2491,
+                      "read_minutes": 8,
                       "cards": 10,
                       "mnemonics": 3
                     },
@@ -4481,8 +4595,8 @@
                         "steps": 1,
                         "explain": 1
                       },
-                      "words": 2448,
-                      "read_minutes": 8,
+                      "words": 2692,
+                      "read_minutes": 9,
                       "cards": 13,
                       "mnemonics": 3
                     }
@@ -4670,8 +4784,8 @@
                         "draw": 1,
                         "fill": 1
                       },
-                      "words": 2033,
-                      "read_minutes": 6,
+                      "words": 2251,
+                      "read_minutes": 7,
                       "cards": 9,
                       "mnemonics": 3
                     }
@@ -4839,6 +4953,26 @@
                 "syllabus": "https://cbseacademic.nic.in/",
                 "sample_paper": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Physics-SQP.pdf"
               },
+              "stories": [
+                {
+                  "id": "story-faraday",
+                  "chapter": "ch-06",
+                  "kicker": "True story · London, 1805 to 1831",
+                  "title": "The bookbinder's boy who made current from magnets"
+                },
+                {
+                  "id": "story-tesla",
+                  "chapter": "ch-07",
+                  "kicker": "True story · Budapest 1882 to Niagara 1896",
+                  "title": "Tesla, Edison and the war of the currents"
+                },
+                {
+                  "id": "story-einstein",
+                  "chapter": "ch-11",
+                  "kicker": "True story · Bern, 1905",
+                  "title": "The patent clerk who said light comes in packets"
+                }
+              ],
               "papers": [
                 {
                   "id": "preboard-sample-1",
@@ -4961,8 +5095,8 @@
                         "explain": 1,
                         "derive": 1
                       },
-                      "words": 5415,
-                      "read_minutes": 15,
+                      "words": 5649,
+                      "read_minutes": 16,
                       "cards": 15,
                       "mnemonics": 2
                     }
@@ -5293,8 +5427,8 @@
                         "fill": 3,
                         "compare": 1
                       },
-                      "words": 5474,
-                      "read_minutes": 12,
+                      "words": 5707,
+                      "read_minutes": 13,
                       "cards": 14,
                       "mnemonics": 3
                     }
@@ -5340,8 +5474,8 @@
                         "compare": 3,
                         "numerical": 1
                       },
-                      "words": 5950,
-                      "read_minutes": 14,
+                      "words": 6194,
+                      "read_minutes": 15,
                       "cards": 15,
                       "mnemonics": 3
                     }
@@ -5366,6 +5500,26 @@
                 "syllabus": "https://cbseacademic.nic.in/",
                 "sample_paper": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Chemistry-SQP.pdf"
               },
+              "stories": [
+                {
+                  "id": "story-volta",
+                  "chapter": "ch-02",
+                  "kicker": "True story · Bologna and Pavia, 1780 to 1800",
+                  "title": "Twitching frogs and the first battery"
+                },
+                {
+                  "id": "story-perkin",
+                  "chapter": "ch-09",
+                  "kicker": "True story · London, 1856",
+                  "title": "The failed medicine that turned the world purple"
+                },
+                {
+                  "id": "story-franklin",
+                  "chapter": "ch-10",
+                  "kicker": "True story · London, 1952 to 1953",
+                  "title": "Photo 51 and the double helix"
+                }
+              ],
               "papers": [],
               "timeline": true,
               "counts": {
@@ -5464,7 +5618,7 @@
                       "words": 1790,
                       "read_minutes": 5,
                       "cards": 10,
-                      "mnemonics": 3
+                      "mnemonics": 7
                     }
                   ]
                 },
@@ -6140,8 +6294,8 @@
                         "steps": 2,
                         "mnemonic": 3
                       },
-                      "words": 3598,
-                      "read_minutes": 12,
+                      "words": 3810,
+                      "read_minutes": 13,
                       "cards": 11,
                       "mnemonics": 3
                     },
@@ -6263,8 +6417,8 @@
                         "compare": 4,
                         "steps": 1
                       },
-                      "words": 3712,
-                      "read_minutes": 13,
+                      "words": 4158,
+                      "read_minutes": 15,
                       "cards": 11,
                       "mnemonics": 6
                     },
@@ -6711,6 +6865,26 @@
                 "syllabus": "https://cbseacademic.nic.in/",
                 "sample_paper": "https://cbseacademic.nic.in/"
               },
+              "stories": [
+                {
+                  "id": "story-mendel",
+                  "chapter": "ch-04",
+                  "kicker": "True story · Brno, 1856 to 1900",
+                  "title": "The monk whose paper slept for 34 years"
+                },
+                {
+                  "id": "story-marshall",
+                  "chapter": "ch-07",
+                  "kicker": "True story · Perth, Australia, 1984",
+                  "title": "The doctor who drank the germ"
+                },
+                {
+                  "id": "story-ross",
+                  "chapter": "ch-07",
+                  "kicker": "True story · Secunderabad, 1897",
+                  "title": "The speck inside the mosquito"
+                }
+              ],
               "papers": [
                 {
                   "id": "board-2023",

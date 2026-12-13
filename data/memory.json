@@ -1,4 +1,72 @@
 {
+ "maths/ch-02": [
+  {
+   "id": "clqc",
+   "title": "Names by degree, 0 to 3",
+   "trick": "**C**an **L**ions **Q**uietly **C**limb? (0, 1, 2, 3)",
+   "meaning": [
+    "**C**onstant (0) · **L**inear (1) · **Q**uadratic (2) · **C**ubic (3)."
+   ],
+   "prompt": "Name polynomials of degree 0, 1, 2 and 3."
+  },
+  {
+   "id": "step-then-patch",
+   "title": "Finding the rule of a linear pattern",
+   "trick": "**Step times n, then patch the start**",
+   "meaning": [
+    "Multiply $n$ by the **step** (the constant difference), then add or subtract whatever makes stage 1 come out right."
+   ],
+   "prompt": "How do you find the rule of a linear pattern from its first few terms?"
+  },
+  {
+   "id": "a-tilts-b-lifts",
+   "title": "What a and b do in y = ax + b",
+   "trick": "**a tilts, b lifts**",
+   "meaning": [
+    "Changing $a$ **tilts** the line about its y-axis point (steeper, flatter, rising or falling). Changing $b$ **lifts** the whole line up or down without tilting it."
+   ],
+   "prompt": "In y = ax + b, what does changing a do, and what does changing b do?"
+  },
+  {
+   "id": "clqc-recall",
+   "title": "Names by degree, 0 to 3",
+   "trick": "**C**an **L**ions **Q**uietly **C**limb?",
+   "meaning": [
+    "Constant 0 · Linear 1 · Quadratic 2 · Cubic 3."
+   ],
+   "prompt": "Name polynomials of degree 0, 1, 2 and 3."
+  },
+  {
+   "id": "sum-sad-product-plain",
+   "title": "Sum and product of zeros",
+   "trick": "**S**um is **s**ad (it has the minus): $-\\dfrac ba$. **P**roduct is **p**lain: $\\dfrac ca$.",
+   "meaning": [
+    "Both are divided by $a$, the coefficient of $x^2$.",
+    "Quick check with $x^2-5x+6=(x-2)(x-3)$: sum $=5=-\\dfrac{-5}{1}$, product $=6=\\dfrac61$."
+   ],
+   "prompt": "For ax² + bx + c, what are the sum and the product of the zeros?"
+  },
+  {
+   "id": "minus-sign-out-or-pi",
+   "title": "What happens to a minus sign inside",
+   "trick": "**sin, tan, cosec** throw the minus **out**; **cos, cot, sec** turn it into **π −**",
+   "meaning": [
+    "$\\sin^{-1}(-x)=-\\sin^{-1}x$, and the same for $\\tan^{-1}$ and $\\operatorname{cosec}^{-1}$: their branch is centred on 0.",
+    "$\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, and the same for $\\cot^{-1}$ and $\\sec^{-1}$: their branch runs from 0 to $\\pi$."
+   ],
+   "prompt": "Which inverse functions give π − (…) for a negative input?"
+  },
+  {
+   "id": "bring-the-angle-home",
+   "title": "sin⁻¹(sin θ) is not always θ",
+   "trick": "**Bring the angle home first**",
+   "meaning": [
+    "$\\sin^{-1}(\\sin\\theta)=\\theta$ only when $\\theta$ is \"at home\" in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$.",
+    "If it is not, replace $\\theta$ by an angle in the branch with the same sine, such as $\\pi-\\theta$, and then cancel."
+   ],
+   "prompt": "When is sin⁻¹(sin θ) equal to θ?"
+  }
+ ],
  "maths/ch-01": [
   {
    "id": "write-a-c",
@@ -1384,38 +1452,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-02": [
-  {
-   "id": "sum-sad-product-plain",
-   "title": "Sum and product of zeros",
-   "trick": "**S**um is **s**ad (it has the minus): $-\\dfrac ba$. **P**roduct is **p**lain: $\\dfrac ca$.",
-   "meaning": [
-    "Both are divided by $a$, the coefficient of $x^2$.",
-    "Quick check with $x^2-5x+6=(x-2)(x-3)$: sum $=5=-\\dfrac{-5}{1}$, product $=6=\\dfrac61$."
-   ],
-   "prompt": "For ax² + bx + c, what are the sum and the product of the zeros?"
-  },
-  {
-   "id": "minus-sign-out-or-pi",
-   "title": "What happens to a minus sign inside",
-   "trick": "**sin, tan, cosec** throw the minus **out**; **cos, cot, sec** turn it into **π −**",
-   "meaning": [
-    "$\\sin^{-1}(-x)=-\\sin^{-1}x$, and the same for $\\tan^{-1}$ and $\\operatorname{cosec}^{-1}$: their branch is centred on 0.",
-    "$\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, and the same for $\\cot^{-1}$ and $\\sec^{-1}$: their branch runs from 0 to $\\pi$."
-   ],
-   "prompt": "Which inverse functions give π − (…) for a negative input?"
-  },
-  {
-   "id": "bring-the-angle-home",
-   "title": "sin⁻¹(sin θ) is not always θ",
-   "trick": "**Bring the angle home first**",
-   "meaning": [
-    "$\\sin^{-1}(\\sin\\theta)=\\theta$ only when $\\theta$ is \"at home\" in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$.",
-    "If it is not, replace $\\theta$ by an angle in the branch with the same sine, such as $\\pi-\\theta$, and then cancel."
-   ],
-   "prompt": "When is sin⁻¹(sin θ) equal to θ?"
   }
  ],
  "maths/ch-03": [

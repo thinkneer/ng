@@ -294,6 +294,120 @@
    ]
   },
   {
+   "id": "linear-decay",
+   "word": "linear decay",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur di-KAY",
+   "short": "falling by the same amount in each equal interval",
+   "senses": [
+    {
+     "meaning": "A pattern in which a quantity decreases by a fixed amount over equal intervals; its graph is a line with negative slope.",
+     "example": "A 500 mL drip bag running at 2.5 mL a minute: V = 500 − 2.5t.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "opposites": [
+    "linear-growth"
+   ],
+   "related": [
+    "slope"
+   ]
+  },
+  {
+   "id": "linear-equation",
+   "word": "linear equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur i-KWAY-zhun",
+   "short": "a linear polynomial set equal to a number",
+   "senses": [
+    {
+     "meaning": "An equation in which the variable appears only to the first power, such as 2x + 14 = 90; it has exactly one solution.",
+     "example": "2x + 14 = 90 gives x = 38.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Always check by putting the answer back into the equation.",
+   "related": [
+    "linear-polynomial"
+   ]
+  },
+  {
+   "id": "linear-growth",
+   "word": "linear growth",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur GROHTH",
+   "short": "rising by the same amount in each equal interval",
+   "senses": [
+    {
+     "meaning": "A pattern in which a quantity increases by a fixed amount over equal intervals; its graph is a line with positive slope.",
+     "example": "A cab fare of ₹50 plus ₹18 a km: C = 50 + 18d.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "opposites": [
+    "linear-decay"
+   ],
+   "related": [
+    "slope"
+   ]
+  },
+  {
+   "id": "linear-pattern",
+   "word": "linear pattern",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur PAT-urn",
+   "short": "a list of numbers that goes up or down by a fixed step",
+   "senses": [
+    {
+     "meaning": "A sequence of numbers in which the difference between consecutive terms is always the same; its nth term is a linear expression in n.",
+     "example": "4, 7, 10, 13, … has step 3 and nth term 3n + 1.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "linear-polynomial"
+   ]
+  },
+  {
+   "id": "linear-polynomial",
+   "word": "linear polynomial",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur pol-ee-NOH-mee-ul",
+   "short": "a polynomial of degree 1, like ax + b",
+   "senses": [
+    {
+     "meaning": "A polynomial whose highest power of the variable is 1, written ax + b with a ≠ 0; its graph is a straight line.",
+     "example": "3z + 7 and 5 − 4y are linear polynomials.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Equal steps in x give equal steps in the value: that is how to spot one in a table.",
+   "related": [
+    "polynomial",
+    "degree"
+   ]
+  },
+  {
    "id": "lineation",
    "word": "lineation",
    "kind": "literary",
