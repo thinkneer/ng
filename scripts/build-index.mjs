@@ -459,10 +459,10 @@ if (classes) {
               const grid = !!pat?.sections?.every((x) => x.count && x.marks_each && x.types?.length);
               outSubj.exam_mode = (grid && counts.questions > 0) ? 'built' : outSubj.papers.length ? 'fixed' : null;
             }
-            // orphan chapter folders
+            // orphan chapter folders (papers/ holds fixed papers, art/ the timeline pictures)
             for (const entry of readdirSync(dir)) {
               const p = join(dir, entry);
-              if (statSync(p).isDirectory() && entry !== 'papers' && !chapterIds.has(entry)) {
+              if (statSync(p).isDirectory() && entry !== 'papers' && entry !== 'art' && !chapterIds.has(entry)) {
                 err(p, `chapter folder "${entry}" is not listed in subject.json`);
               }
             }
