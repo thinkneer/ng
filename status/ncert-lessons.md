@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-13 · Class 12 Physics ch-13 (question bank, Priority): **Class 12 Part 2 PDFs (leph2xx) are not in Drive**; fetch them from ncert.nic.in with the Root YE bundle (works). Drive holds leph104–108 only.
+- KaTeX rejects a superscript on a spacing command: `\,^1_1\text{H}` fails; write `{}^1_1\text{H}`. Long nuclear equations go in `aligned`, one break after the arrow.
+- A short, mostly-descriptive chapter still gives three 5-markers by joining two ideas: definition + a BE/A estimate; a derivation + an order-of-magnitude (neutron-star radius); a mechanism + a practical number (fuel running a heater). Students remember the surprising number.
+- The classic traps are worth a whole question each: halve the deuterons (two per reaction), sum of radii for the barrier, atomic masses cancel electrons, sign of Q.
+- Physics bank reached 4 fresh papers with this chapter: the next Priority runs are Chemistry, thinnest first.
 - 2026-12-13 · Class 12 Physics ch-08 (question bank, Priority): **write JSON with raw strings.** In Python, a non-raw `"…\nu…"` becomes a newline + `u`, and `\b`/`\v` vanish (that is exactly how old Physics schemes broke: ch-05, ch-10 and ch-12 la5 schemes still show `\x08oxed`, `chi`, `lambda`, `Rightarrow`; fix them when those chapters come up). Use `r"…"` for every string with LaTeX and scan for control characters before writing.
 - A thin, mostly-qualitative chapter still fills a 25-question ladder from the book's own shape: each exercise idea once with fresh numbers, each worked example turned round (read a given wave equation instead of writing one), plus the spectrum's production / detection / use table as a 3-marker.
 - Direction questions are the cheapest hard questions: E along +k̂ with travel along +x gives B along −ĵ, which most students get wrong by guessing +ĵ. Put the cross product in the answer, not just the result.

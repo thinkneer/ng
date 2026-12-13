@@ -12,18 +12,18 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - Then run `node scripts/bank-check.mjs <subject> --class 12` and write its "fresh papers" line in the run line. When a subject reaches 4 fresh papers, tick its remaining items `- [x] (bank full)` and move on.
 - Order: thinnest chapter first, as listed. A Priority item skips the recipe and innovation steps; reading the NCERT chapter is still done, so new questions follow its exercises and examples (never copied).
 - [x] physics ch-08 (9 → 25 Qs)
-- [ ] physics ch-13 (9 Qs)
-- [ ] physics ch-04 (10 Qs)
-- [ ] physics ch-05 (10 Qs)
-- [ ] physics ch-06 (10 Qs)
-- [ ] physics ch-07 (10 Qs)
-- [ ] physics ch-11 (10 Qs)
-- [ ] physics ch-10 (11 Qs)
-- [ ] physics ch-12 (11 Qs)
-- [ ] physics ch-09 (12 Qs)
-- [ ] physics ch-03 (13 Qs)
-- [ ] physics ch-14 (13 Qs)
-- [ ] physics ch-02 (15 Qs)
+- [x] physics ch-13 (9 → 25 Qs; physics bank reached 4 fresh papers)
+- [x] (bank full) physics ch-04 (10 Qs)
+- [x] (bank full) physics ch-05 (10 Qs)
+- [x] (bank full) physics ch-06 (10 Qs)
+- [x] (bank full) physics ch-07 (10 Qs)
+- [x] (bank full) physics ch-11 (10 Qs)
+- [x] (bank full) physics ch-10 (11 Qs)
+- [x] (bank full) physics ch-12 (11 Qs)
+- [x] (bank full) physics ch-09 (12 Qs)
+- [x] (bank full) physics ch-03 (13 Qs)
+- [x] (bank full) physics ch-14 (13 Qs)
+- [x] (bank full) physics ch-02 (15 Qs)
 - [ ] chemistry ch-10 (12 Qs)
 - [ ] chemistry ch-06 (13 Qs)
 - [ ] chemistry ch-07 (13 Qs)
@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- Class 12 physics ch-13 · 2026-12-13 11:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -173,3 +172,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-13 02:57 UTC · Class 9 · maths setup + ch-01 Coordinates · subject live (CBSE 2026-27 unit marks, provisional pattern, Advanced-level note), new chapter: 12 sections, own room-plan / quadrant / distance figures with pins, closest-point + Heron living graph, Sheets page (distance-formula derivation; Heron's walk to the river), 3 discovery cards, maths timeline started (6 events), 27 questions, 13 cards, 22 new dictionary terms, recipe iemh101 tested with the real reflow() (12/12 sections) · next: Class 9 maths ch-02
 - 2026-12-13 05:58 UTC · Class 9 · maths ch-02 Introduction to Linear Polynomials · new chapter: 13 sections, own machine / matchstick / line-graph / slopes / parallel-lines figures with pins, living graph with slope and intercept sliders, Sheets page (two-point derivation sheet; Diophantus' age; where °C = °F), 3 discovery cards, 3 timeline events (+1 picture), 27 questions, 13 cards, 18 new dictionary terms + a maths sense on slope, recipe iemh102 tested with the real reflow() (12/12 sections); lessons condensed (run 13) · next: Class 9 maths ch-03
 - 2026-12-13 08:49 UTC · Priority · Class 12 physics ch-08 question bank · 9 → 25 questions (5 MCQ, 2 A–R, 3 × 2-mark, 3 × 3-mark, a wave-equation case, 2 × 5-mark), hints added to the 4 old MCQ/A–R, broken LaTeX escapes fixed in the old 5-marker's scheme · bank-check: 3 fresh papers (3-mark gap closed; add next: 5-mark +3, III–IV, VII–VIII, IX) · next: physics ch-13
+- 2026-12-13 11:49 UTC · Priority · Class 12 physics ch-13 question bank · 9 → 25 questions (4 MCQ, 2 A–R, 3 × 2-mark incl. a nucleon potential-energy sketch, 3 × 3-mark: O-16 binding energy, two Q values, 1 g of U-235 vs coal; a fusion-barrier case; 3 × 5-mark: fission BE/A estimate, nuclear density + neutron-star radius, p–p cycle + deuterium heater), hints added to the 4 old MCQ/A–R · bank-check: **4 fresh papers (target met)**, so the other Physics Priority items are ticked (bank full) · next: chemistry ch-10

@@ -14,6 +14,7 @@
       "13 : 30"
     ],
     "answer": "B",
+    "hint": "$R=R_0A^{1/3}$: take the cube root of each mass number.",
     "model_answer": "**(B) 3 : 4** $R\\propto A^{1/3}$: $27^{1/3}:64^{1/3}=3:4$.",
     "topic": "Nuclear size"
   },
@@ -32,6 +33,7 @@
       "2.35 : 1"
     ],
     "answer": "B",
+    "hint": "Mass grows as $A$ and volume as $R^3\\propto A$. What happens to mass ÷ volume?",
     "model_answer": "**(B) 1 : 1** Nuclear density is independent of mass number.",
     "topic": "Nuclear size"
   },
@@ -50,6 +52,7 @@
       "0.93 MeV"
     ],
     "answer": "B",
+    "hint": "1 u of mass defect is worth 931.5 MeV.",
     "model_answer": "**(B) 93.15 MeV** $E_b=0.1\\times931.5=93.15$ MeV.",
     "topic": "Binding energy"
   },
@@ -68,6 +71,7 @@
       "Both A and R are false."
     ],
     "answer": "A",
+    "hint": "Is the binding energy per nucleon of the fragments higher or lower than that of uranium?",
     "model_answer": "**(A)** The fragments are more tightly bound, so total binding energy increases and the difference is released.",
     "topic": "Fission"
   },
@@ -232,5 +236,427 @@
       }
     ],
     "topic": "Binding energy per nucleon"
+  },
+  {
+    "id": "phy-13-q10",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Which pair of nuclides are **isotones** (same number of neutrons)?",
+    "options": [
+      "$^{12}_{6}$C and $^{14}_{6}$C",
+      "$^{3}_{1}$H and $^{3}_{2}$He",
+      "$^{14}_{6}$C and $^{16}_{8}$O",
+      "$^{14}_{6}$C and $^{14}_{7}$N"
+    ],
+    "answer": "C",
+    "hint": "Neutron number $N=A-Z$. Work it out for both nuclides in each pair.",
+    "model_answer": "**(C)** $N=14-6=8$ for carbon-14 and $N=16-8=8$ for oxygen-16. (A) are isotopes (same $Z$); (B) and (D) are isobars (same $A$).",
+    "topic": "Composition of nucleus"
+  },
+  {
+    "id": "phy-13-q11",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "The nucleus $^{235}_{92}$U contains",
+    "options": [
+      "92 neutrons and 143 protons",
+      "92 protons and 143 neutrons",
+      "92 protons and 235 neutrons",
+      "235 nucleons and 92 electrons"
+    ],
+    "answer": "B",
+    "hint": "$Z$ counts protons; $A=Z+N$ counts all nucleons.",
+    "model_answer": "**(B)** $Z=92$ protons; $N=A-Z=235-92=143$ neutrons. Electrons are outside the nucleus.",
+    "topic": "Composition of nucleus"
+  },
+  {
+    "id": "phy-13-q12",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Which statement about the nuclear force is **not** true?",
+    "options": [
+      "It is much stronger than the Coulomb force at about 1 fm.",
+      "It falls to almost zero beyond a few femtometres.",
+      "It is strongly repulsive when two nucleons are closer than about 0.8 fm.",
+      "It acts only between protons, because it depends on charge."
+    ],
+    "answer": "D",
+    "hint": "Compare the force between two neutrons, two protons and a proton and a neutron.",
+    "model_answer": "**(D)** The nuclear force is **charge-independent**: n–n, p–p and n–p pairs feel about the same force. (A), (B) and (C) are all true.",
+    "topic": "Nuclear force"
+  },
+  {
+    "id": "phy-13-q13",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "In $\\beta^+$ decay a nucleus emits",
+    "options": [
+      "a helium nucleus",
+      "an electron",
+      "a positron",
+      "a high-energy photon only"
+    ],
+    "answer": "C",
+    "hint": "β decay sends out a particle with the mass of an electron. Which sign of charge does the + mean?",
+    "model_answer": "**(C) a positron:** same mass as an electron, charge $+e$. α decay emits $^4_2$He, $\\beta^-$ an electron, γ decay a photon. (Positron emitters are the tracers used in PET scans.)",
+    "topic": "Radioactivity"
+  },
+  {
+    "id": "phy-13-q14",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** In the core of a star, fusion cannot build nuclei much heavier than iron while releasing energy.<br>**Reason (R):** The binding energy per nucleon is largest near $A=56$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "Energy is released only when the products are more tightly bound per nucleon. Where is the peak of the curve?",
+    "model_answer": "**(A)** Both true and R explains A: fusing nuclei beyond the peak would give products with **lower** BE per nucleon, so it would absorb energy, not release it.",
+    "topic": "Fusion"
+  },
+  {
+    "id": "phy-13-q15",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The mass of a nucleus is less than the total mass of its separate protons and neutrons.<br>**Reason (R):** The nucleons in a nucleus are held together by the Coulomb force.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "A is the mass defect. Which force attracts protons to protons?",
+    "model_answer": "**(C)** A is true (mass defect $\\Delta M=E_b/c^2$). R is false: the Coulomb force **repels** protons; the nucleus is held by the short-range nuclear force.",
+    "topic": "Binding energy"
+  },
+  {
+    "id": "phy-13-q16",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Boron has two isotopes: $^{10}$B (mass 10.013 u, abundance 19.9 %) and $^{11}$B (mass 11.009 u, abundance 80.1 %). Find the atomic mass of boron. Why do the two isotopes behave the same chemically?",
+    "hint": "Atomic mass is the abundance-weighted average. Chemistry depends on the electrons.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $m_1=10.013$ u (19.9 %), $m_2=11.009$ u (80.1 %)<br>\n**To find:** average atomic mass of boron\n\n**Formula:** weighted average\n\n$$\\bar m=\\frac{19.9\\times10.013+80.1\\times11.009}{100}$$\n\n$$\\boxed{\\bar m\\approx10.81\\ \\text{u}}$$\n\n<mark>Isotopes have the same $Z$, so the same number and arrangement of electrons</mark>; chemical behaviour depends only on the electrons, so they react alike.\n\n:::tip Your answer must contain\n- the weighted average with both abundances\n- the answer in u\n- same <u>atomic number</u>, same electronic structure\n:::\n\n**Marks are lost for:** a plain average (10.51 u); saying isotopes have the same number of neutrons.",
+    "scheme": [
+      {
+        "step": "$\\bar m=(19.9\\times10.013+80.1\\times11.009)/100\\approx10.81$ u",
+        "marks": 1
+      },
+      {
+        "step": "Same Z, so same electronic structure; chemistry depends on electrons",
+        "marks": 1
+      }
+    ],
+    "topic": "Atomic masses"
+  },
+  {
+    "id": "phy-13-q17",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Find the ratio of the nuclear radii of $^{125}_{52}$Te and $^{27}_{13}$Al. Taking $R_0=1.2$ fm, find the radius of the tellurium nucleus.",
+    "hint": "$R=R_0A^{1/3}$, so the ratio is $(A_1/A_2)^{1/3}$. Both mass numbers are perfect cubes.",
+    "model_answer": "*How much to write: about 4 lines · 3 minutes*\n\n**Given:** $A_1=125$, $A_2=27$, $R_0=1.2$ fm<br>\n**To find:** $R_1:R_2$ and $R_1$\n\n**Formula:** $R=R_0A^{1/3}$\n\n$$\\frac{R_1}{R_2}=\\Big(\\frac{125}{27}\\Big)^{1/3}=\\frac53$$\n\n$$\\boxed{R_\\text{Te}:R_\\text{Al}=5:3}$$\n\n$$R_\\text{Te}=1.2\\times125^{1/3}=1.2\\times5$$\n\n$$\\boxed{R_\\text{Te}=6.0\\ \\text{fm}}$$\n\n<mark>The radius depends on $A$ only, not on $Z$.</mark>\n\n:::tip Your answer must contain\n- $R=R_0A^{1/3}$\n- the ratio 5 : 3 and the radius with unit fm\n:::\n\n**Marks are lost for:** using $Z$ (52 and 13) instead of $A$; giving the ratio of volumes (125 : 27).",
+    "scheme": [
+      {
+        "step": "$R\\propto A^{1/3}$: $R_1/R_2=(125/27)^{1/3}=5/3$",
+        "marks": 1
+      },
+      {
+        "step": "$R_\\text{Te}=1.2\\times5=6.0$ fm",
+        "marks": 1
+      }
+    ],
+    "topic": "Nuclear size"
+  },
+  {
+    "id": "phy-13-q18",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Sketch the potential energy of a pair of nucleons as a function of their separation. What does the graph tell you about the nuclear force for separations above and below $r_0$?",
+    "hint": "The curve has a minimum at $r_0\\approx0.8$ fm. Force is minus the slope of $U$.",
+    "model_answer": "*How much to write: a sketch and 2 lines · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 180\" role=\"img\" aria-label=\"Potential energy of two nucleons against their separation\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,170V12\"/><path d=\"M40,12l-2,5h4z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,70H300\"/><path d=\"M300,70l-5,-2v4z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M52,14C60,90 70,140 92,146C120,152 150,100 200,76S260,70 290,70\" stroke-width=\"2\"/><path d=\"M92,70V146\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"20\" text-anchor=\"end\" font-style=\"italic\">U</text><text x=\"292\" y=\"88\" text-anchor=\"end\" font-style=\"italic\">r (fm)</text><text x=\"86\" y=\"62\" text-anchor=\"end\">r₀</text><text x=\"70\" y=\"30\">repulsive</text><text x=\"150\" y=\"134\">attractive</text><text x=\"130\" y=\"163\">r₀ ≈ 0.8 fm</text></g></svg>\n<figcaption>Potential energy of a pair of nucleons: minimum at r₀ ≈ 0.8 fm.</figcaption>\n</figure>\n\n- For $r>r_0$ ($\\approx0.8$ fm) $U$ rises as $r$ grows, so the force is <u>attractive</u>; it dies out beyond a few fm (<u>short range</u>).\n- For $r<r_0$ the curve shoots up: <mark>the force is strongly repulsive, so nucleons cannot be squeezed closer than about 0.8 fm.</mark>\n\n:::tip Your answer must contain\n- axes $U$ and $r$, a minimum marked $r_0\\approx0.8$ fm\n- attractive above $r_0$, repulsive below\n:::\n\n**Marks are lost for:** a curve with no minimum; calling the force attractive at all distances.",
+    "scheme": [
+      {
+        "step": "Sketch: steep rise at small $r$, minimum at $r_0\\approx0.8$ fm, rising to zero by a few fm",
+        "marks": 1
+      },
+      {
+        "step": "Attractive for $r>r_0$ (short range); strongly repulsive for $r<r_0$",
+        "marks": 1
+      }
+    ],
+    "topic": "Nuclear force"
+  },
+  {
+    "id": "phy-13-q19",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Find the binding energy and the binding energy per nucleon of $^{16}_{8}$O. Atomic mass of $^{16}$O $=15.994915$ u, $m_\\text{H}=1.007825$ u, $m_n=1.008665$ u, 1 u $=931.5$ MeV/$c^2$.",
+    "hint": "Using the hydrogen-atom mass for each proton brings along 8 electrons, which cancel the 8 electrons inside the oxygen atom's mass.",
+    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $m(^{16}\\text{O})=15.994915$ u, $m_\\text{H}=1.007825$ u, $m_n=1.008665$ u<br>\n**To find:** $E_b$ and $E_b/A$\n\n**Formula:** $\\Delta M=Z\\,m_\\text{H}+N\\,m_n-m_\\text{atom}$, $E_b=\\Delta M\\times931.5$ MeV\n\n**Solution:** $Z=8$, $N=16-8=8$\n\n$$\\Delta M=8(1.007825)+8(1.008665)$$\n\n$$\\qquad-15.994915$$\n\n$$\\Delta M=0.137005\\ \\text{u}$$\n\n$$E_b=0.137005\\times931.5$$\n\n$$\\boxed{E_b\\approx127.6\\ \\text{MeV}}$$\n\n$$\\boxed{E_b/A=\\tfrac{127.6}{16}\\approx7.98\\ \\text{MeV}}$$\n\n<mark>Atomic masses work because the 8 electrons in the hydrogen masses cancel the 8 electrons in the oxygen atom.</mark>\n\n:::tip Your answer must contain\n- $Z=8$, $N=8$ and the <u>mass defect</u> to six decimal places\n- × 931.5 MeV per u\n- both answers with units\n:::\n\n**Marks are lost for:** mixing the proton mass with the oxygen atomic mass; rounding masses before subtracting.",
+    "scheme": [
+      {
+        "step": "$\\Delta M=8\\times1.007825+8\\times1.008665-15.994915=0.137005$ u",
+        "marks": 1
+      },
+      {
+        "step": "$E_b=0.137005\\times931.5\\approx127.6$ MeV",
+        "marks": 1
+      },
+      {
+        "step": "$E_b/A=127.6/16\\approx7.98$ MeV per nucleon",
+        "marks": 1
+      }
+    ],
+    "topic": "Binding energy"
+  },
+  {
+    "id": "phy-13-q20",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "The Q value of a reaction is $Q=(\\text{mass before}-\\text{mass after})c^2$. Find Q and say whether each reaction is exothermic or endothermic:<br>(i) $^2_1$H + $^3_1$H → $^4_2$He + $^1_0$n<br>(ii) $^{14}_{7}$N + $^4_2$He → $^{17}_{8}$O + $^1_1$H<br>Atomic masses (u): $^2$H 2.014102, $^3$H 3.016049, $^4$He 4.002603, $n$ 1.008665, $^{14}$N 14.003074, $^{17}$O 16.999132, $^1$H 1.007825.",
+    "hint": "Add the masses on each side, subtract after from before, then × 931.5 MeV per u. A negative Q means energy must be supplied.",
+    "model_answer": "*How much to write: about 8 lines · 6 minutes*\n\n**Given:** the atomic masses above, 1 u = 931.5 MeV<br>\n**To find:** Q of (i) and (ii)\n\n**Formula:** $Q=(\\Sigma m_\\text{before}-\\Sigma m_\\text{after})\\times931.5$ MeV\n\n**(i)** before $=2.014102+3.016049=5.030151$ u<br>\nafter $=4.002603+1.008665=5.011268$ u\n\n$$Q=0.018883\\times931.5$$\n\n$$\\boxed{Q_1\\approx+17.6\\ \\text{MeV: exothermic}}$$\n\n**(ii)** before $=14.003074+4.002603=18.005677$ u<br>\nafter $=16.999132+1.007825=18.006957$ u\n\n$$Q=-0.001280\\times931.5$$\n\n$$\\boxed{Q_2\\approx-1.19\\ \\text{MeV: endothermic}}$$\n\n<mark>Positive Q releases energy; negative Q needs at least that much kinetic energy brought in.</mark>\n\n:::tip Your answer must contain\n- the mass sums on both sides for each reaction\n- Q in MeV with its sign\n- exothermic / endothermic for each\n:::\n\n**Marks are lost for:** dropping the minus sign in (ii); subtracting before minus after the wrong way round.",
+    "scheme": [
+      {
+        "step": "(i) $\\Delta m=5.030151-5.011268=0.018883$ u",
+        "marks": 1
+      },
+      {
+        "step": "$Q_1\\approx+17.6$ MeV, exothermic",
+        "marks": 1
+      },
+      {
+        "step": "(ii) $\\Delta m=18.005677-18.006957=-0.001280$ u, $Q_2\\approx-1.19$ MeV, endothermic",
+        "marks": 1
+      }
+    ],
+    "topic": "Q value"
+  },
+  {
+    "id": "phy-13-q21",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Each fission of a $^{235}$U nucleus releases about 200 MeV. Find (a) the number of nuclei in 1.0 g of $^{235}$U, (b) the energy released if all of them undergo fission, and (c) the mass of coal (heat of combustion $3.0\\times10^7$ J kg⁻¹) that gives the same energy. ($N_A=6.023\\times10^{23}$ mol⁻¹, 1 MeV $=1.6\\times10^{-13}$ J)",
+    "hint": "Number of nuclei = (mass ÷ molar mass) × Avogadro number. Convert MeV to joules before comparing with coal.",
+    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $m=1.0$ g, $M=235$ g mol⁻¹, 200 MeV per fission<br>\n**To find:** $N$, $E$, mass of coal\n\n**(a)**\n\n$$N=\\frac{1.0}{235}\\times6.023\\times10^{23}$$\n\n$$\\boxed{N\\approx2.56\\times10^{21}}$$\n\n**(b)**\n\n$$E=2.56\\times10^{21}\\times200\\times1.6\\times10^{-13}$$\n\n$$\\boxed{E\\approx8.2\\times10^{10}\\ \\text{J}}$$\n\n**(c)**\n\n$$m_\\text{coal}=\\frac{8.2\\times10^{10}}{3.0\\times10^7}$$\n\n$$\\boxed{m_\\text{coal}\\approx2.7\\times10^3\\ \\text{kg}}$$\n\n<mark>One gram of uranium does the work of nearly three tonnes of coal</mark>: nuclear energies are MeV per nucleus, chemical ones only a few eV per atom.\n\n:::tip Your answer must contain\n- number of nuclei from moles × $N_A$\n- MeV → J conversion\n- the coal mass with unit\n:::\n\n**Marks are lost for:** using 238 for the molar mass; leaving the energy in MeV and dividing by J kg⁻¹.",
+    "scheme": [
+      {
+        "step": "$N=(1/235)\\times6.023\\times10^{23}\\approx2.56\\times10^{21}$",
+        "marks": 1
+      },
+      {
+        "step": "$E=N\\times200\\times1.6\\times10^{-13}\\approx8.2\\times10^{10}$ J",
+        "marks": 1
+      },
+      {
+        "step": "$m_\\text{coal}=8.2\\times10^{10}/3.0\\times10^7\\approx2.7\\times10^3$ kg",
+        "marks": 1
+      }
+    ],
+    "topic": "Fission"
+  },
+  {
+    "id": "phy-13-q22",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**A star in a bottle.** Fusion reactors try to join deuterons ($^2_1$H). Two deuterons, each treated as a hard sphere of radius 1.5 fm, must come close enough to touch before the nuclear force can pull them together. The fuel is heated until it becomes a plasma of nuclei and electrons, which is held away from the walls. ($\\frac{1}{4\\pi\\varepsilon_0}=9\\times10^9$ N m² C⁻², $e=1.6\\times10^{-19}$ C, $k=1.38\\times10^{-23}$ J K⁻¹)",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The Coulomb barrier for two touching deuterons (centres 3.0 fm apart) is about",
+        "marks": 1,
+        "options": [
+          "48 keV",
+          "480 keV",
+          "4.8 MeV",
+          "4.8 keV"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $U=\\dfrac{ke^2}{r}=\\dfrac{9\\times10^9\\times(1.6\\times10^{-19})^2}{3.0\\times10^{-15}}=7.7\\times10^{-14}$ J $\\approx480$ keV."
+      },
+      {
+        "id": "ii",
+        "stem": "If an average deuteron, with kinetic energy $\\frac32kT$, had to climb this barrier, the temperature would be about",
+        "marks": 1,
+        "options": [
+          "$3.7\\times10^{6}$ K",
+          "$3.7\\times10^{7}$ K",
+          "$3.7\\times10^{9}$ K",
+          "$3.7\\times10^{12}$ K"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $T=\\dfrac{2U}{3k}=\\dfrac{2\\times7.68\\times10^{-14}}{3\\times1.38\\times10^{-23}}\\approx3.7\\times10^9$ K."
+      },
+      {
+        "id": "iii",
+        "stem": "The Sun's core is only about $1.5\\times10^7$ K, yet fusion happens there because",
+        "marks": 1,
+        "options": [
+          "the Sun's gravity removes the Coulomb repulsion",
+          "a few nuclei move much faster than the average",
+          "the nuclear force has a long range inside stars",
+          "hydrogen nuclei carry no charge in the core"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** Fusion is carried by the few protons whose energies are far above the average."
+      },
+      {
+        "id": "iv",
+        "stem": "No solid container is used to hold the plasma because",
+        "marks": 1,
+        "options": [
+          "the plasma is too light",
+          "plasma conducts no electricity",
+          "any wall would melt and cool the plasma at about $10^8$ K",
+          "walls absorb all the neutrons"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** At about $10^8$ K any wall would melt, and touching it would cool the plasma below fusion temperature; magnetic fields hold it instead."
+      }
+    ],
+    "hint": "Barrier = Coulomb potential energy $ke^2/r$ with $r$ = sum of radii. Then set $\\frac32kT$ equal to it.",
+    "model_answer": "*How much to write: 4 short answers with working · 5 minutes*\n\n**(i) (B) 480 keV.**\n\n$$U=\\frac{9\\times10^9\\times(1.6\\times10^{-19})^2}{3.0\\times10^{-15}}$$\n\n$$U=7.68\\times10^{-14}\\ \\text{J}\\approx480\\ \\text{keV}$$\n\n**(ii) (C)** $\\tfrac32kT=U$:\n\n$$T=\\frac{2\\times7.68\\times10^{-14}}{3\\times1.38\\times10^{-23}}\\approx3.7\\times10^9\\ \\text{K}$$\n\n**(iii) (B)** <mark>a few nuclei move much faster than the average</mark>, so some cross the barrier even at $1.5\\times10^7$ K.\n\n**(iv) (C)** a wall would melt and cool the plasma; it is held by <u>magnetic fields</u>.\n\n:::tip Your answer must contain\n- $r$ = sum of the two radii (3.0 fm)\n- J → keV: divide by $1.6\\times10^{-16}$\n- $\\tfrac32kT=U$ for the temperature\n:::\n\n**Marks are lost for:** using one radius (1.5 fm) as the separation; forgetting the 3/2.",
+    "topic": "Controlled fusion"
+  },
+  {
+    "id": "phy-13-q23",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Define mass defect and binding energy, and explain using the binding-energy-per-nucleon curve why both fission of heavy nuclei and fusion of light nuclei release energy. [3]<br>(b) In one fission, $^1_0$n + $^{235}_{92}$U → $^{140}_{54}$Xe + $^{94}_{38}$Sr + 2$^1_0$n. The binding energies per nucleon are about 7.59 MeV (U-235), 8.29 MeV (Xe-140) and 8.59 MeV (Sr-94). Estimate the energy released. [2]",
+    "hint": "(b) Total BE = BE per nucleon × A for each nucleus. Free neutrons have no binding energy. Energy released = total BE after − total BE before.",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** The <u>mass defect</u> of a nucleus is the difference between the total mass of its separate nucleons and its actual mass:\n\n$$\\Delta M=Zm_p+(A-Z)m_n-M$$\n\nThe <u>binding energy</u> is the energy needed to pull the nucleus completely apart into free nucleons:\n\n$$E_b=\\Delta M\\,c^2$$\n\nOn the BE/A curve the value rises steeply for light nuclei, stays near 8 MeV for $30<A<170$, peaks at about 8.75 MeV near $A=56$, and falls to about 7.6 MeV for uranium.\n\n- <u>Fission</u>: a heavy nucleus (7.6 MeV per nucleon) splits into middle nuclei (about 8.5 MeV per nucleon).\n- <u>Fusion</u>: light nuclei on the steep part join into one higher up the curve.\n\n<mark>In both, the products are more tightly bound per nucleon, so total binding energy rises and the difference is released.</mark>\n\n**(b) Given:** BE/A = 7.59, 8.29, 8.59 MeV; $A$ = 235, 140, 94<br>\n**To find:** energy released $Q$\n\n$$E_\\text{before}=235\\times7.59=1783.7\\ \\text{MeV}$$\n\n$$E_\\text{after}=140\\times8.29+94\\times8.59$$\n\n$$E_\\text{after}=1160.6+807.5=1968.1\\ \\text{MeV}$$\n\n$$Q=1968.1-1783.7$$\n\n$$\\boxed{Q\\approx184\\ \\text{MeV}}$$\n\n:::tip Your answer must contain\n- both definitions with $E_b=\\Delta Mc^2$\n- the curve's peak near $A=56$ and \"higher BE per nucleon\" for both processes\n- total BE = (BE/A) × A for each nucleus; neutrons count as zero\n:::\n\n**Marks are lost for:** saying binding energy is released because it decreases; multiplying uranium's BE/A by 236 or adding BE for the free neutrons.",
+    "scheme": [
+      {
+        "step": "Mass defect $\\Delta M=Zm_p+(A-Z)m_n-M$; binding energy $E_b=\\Delta Mc^2$",
+        "marks": 1
+      },
+      {
+        "step": "BE/A curve: peak ≈ 8.75 MeV near A = 56; heavy and light nuclei less tightly bound",
+        "marks": 1
+      },
+      {
+        "step": "Fission and fusion both give products with higher BE per nucleon, so the gain is released",
+        "marks": 1
+      },
+      {
+        "step": "$E_\\text{before}=235\\times7.59=1783.7$ MeV; $E_\\text{after}=1160.6+807.5=1968.1$ MeV",
+        "marks": 1
+      },
+      {
+        "step": "$Q\\approx184$ MeV released",
+        "marks": 1
+      }
+    ],
+    "topic": "Fission"
+  },
+  {
+    "id": "phy-13-q24",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Using $R=R_0A^{1/3}$, show that the density of nuclear matter does not depend on the mass number, and find it for $R_0=1.2$ fm and nucleon mass $1.67\\times10^{-27}$ kg. [3]<br>(b) How many times denser is nuclear matter than water (1000 kg m⁻³)? A neutron star is roughly a giant nucleus. Estimate the radius of a neutron star of mass $2.0\\times10^{30}$ kg (about the Sun's mass) with this density. [2]",
+    "hint": "(a) Mass $\\approx Am$, volume $\\tfrac43\\pi R_0^3A$: $A$ cancels. (b) Volume = mass ÷ density, then $R=(3V/4\\pi)^{1/3}$.",
+    "model_answer": "*How much to write: about 12 lines · 8 minutes*\n\n**(a)** Mass of a nucleus $M\\approx Am$; radius $R=R_0A^{1/3}$.\n\n$$V=\\tfrac43\\pi R^3=\\tfrac43\\pi R_0^3A$$\n\n$$\\rho=\\frac{Am}{\\tfrac43\\pi R_0^3A}=\\frac{3m}{4\\pi R_0^3}$$\n\n<mark>$A$ cancels, so every nucleus has the same density.</mark>\n\n$$\\rho=\\frac{3\\times1.67\\times10^{-27}}{4\\pi(1.2\\times10^{-15})^3}$$\n\n$$\\boxed{\\rho\\approx2.3\\times10^{17}\\ \\text{kg m}^{-3}}$$\n\n**(b)**\n\n$$\\frac{\\rho}{\\rho_\\text{water}}=\\frac{2.3\\times10^{17}}{10^3}\\approx2.3\\times10^{14}$$\n\n$$V=\\frac{2.0\\times10^{30}}{2.3\\times10^{17}}\\approx8.7\\times10^{12}\\ \\text{m}^3$$\n\n$$R=\\Big(\\frac{3V}{4\\pi}\\Big)^{1/3}$$\n\n$$\\boxed{R\\approx1.3\\times10^4\\ \\text{m}\\ (\\text{about }13\\ \\text{km})}$$\n\nA whole Sun's mass squeezed into a ball the size of a city.\n\n:::tip Your answer must contain\n- $M\\approx Am$ and $V\\propto A$, so $A$ cancels\n- $\\rho$ with unit kg m⁻³\n- volume = mass ÷ density, then the cube root\n:::\n\n**Marks are lost for:** cubing $R_0$ wrongly ($10^{-45}$ is $(10^{-15})^3$); forgetting the cube root in (b).",
+    "scheme": [
+      {
+        "step": "$M\\approx Am$, $V=\\tfrac43\\pi R_0^3A$",
+        "marks": 1
+      },
+      {
+        "step": "$\\rho=3m/4\\pi R_0^3$: independent of $A$",
+        "marks": 1
+      },
+      {
+        "step": "$\\rho\\approx2.3\\times10^{17}$ kg m⁻³",
+        "marks": 1
+      },
+      {
+        "step": "Ratio to water $\\approx2.3\\times10^{14}$",
+        "marks": 1
+      },
+      {
+        "step": "$V\\approx8.7\\times10^{12}$ m³, $R\\approx13$ km",
+        "marks": 1
+      }
+    ],
+    "topic": "Nuclear size"
+  },
+  {
+    "id": "phy-13-q25",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Write the net result of the proton–proton cycle in the Sun and find the mass converted into energy in each cycle if 26.7 MeV is released. Why does fusion need very high temperatures? [2]<br>(b) In a reactor, deuterium fuses by $^2_1$H + $^2_1$H → $^3_2$He + $^1_0$n + 3.27 MeV. For how long could 1.0 g of deuterium run a 1.0 kW heater? What fraction of the reacting mass becomes energy? [3] ($N_A=6.023\\times10^{23}$ mol⁻¹, 1 MeV $=1.6\\times10^{-13}$ J, 1 year $=3.15\\times10^7$ s, mass of 2 deuterons $=4.028$ u)",
+    "hint": "(b) Moles of deuterium = 1.0 g ÷ 2 g mol⁻¹. Each reaction uses **two** deuterons, so halve the number of nuclei.",
+    "model_answer": "*How much to write: about 13 lines · 9 minutes*\n\n**(a)** Net p–p cycle:\n\n$$\\begin{aligned}&4\\,{}^1_1\\text{H}+2e^-\\rightarrow\\\\&{}^4_2\\text{He}+2\\nu+6\\gamma\\\\&\\quad+26.7\\ \\text{MeV}\\end{aligned}$$\n\n$$\\Delta m=\\frac{26.7}{931.5}\\approx0.0287\\ \\text{u}$$\n\nNuclei are positive, so they must be fast enough to <u>overcome the Coulomb barrier</u> before the short-range nuclear force can act: hence very high temperatures (<u>thermonuclear</u> fusion).\n\n**(b) Given:** 1.0 g of $^2$H, 3.27 MeV per reaction, $P=1.0$ kW<br>\n**To find:** time $t$, fraction converted\n\n$$N_\\text{D}=\\frac{1.0}{2}\\times6.023\\times10^{23}=3.01\\times10^{23}$$\n\n<mark>Each reaction uses two deuterons:</mark> reactions $=1.51\\times10^{23}$\n\n$$E=1.51\\times10^{23}\\times3.27\\times1.6\\times10^{-13}$$\n\n$$E\\approx7.9\\times10^{10}\\ \\text{J}$$\n\n$$t=\\frac{E}{P}=\\frac{7.9\\times10^{10}}{1000}=7.9\\times10^{7}\\ \\text{s}$$\n\n$$\\boxed{t\\approx2.5\\ \\text{years}}$$\n\n$$\\text{fraction}=\\frac{3.27/931.5}{4.028}$$\n\n$$\\boxed{\\text{fraction}\\approx8.7\\times10^{-4}\\ (0.087\\,\\%)}$$\n\n:::tip Your answer must contain\n- the net p–p equation and $\\Delta m=E/931.5$\n- the Coulomb barrier as the reason for high temperature\n- halving the number of deuterons; MeV → J; time in s and years\n:::\n\n**Marks are lost for:** not halving the number of deuterons (5 years); using 1 g mol⁻¹ for deuterium.",
+    "scheme": [
+      {
+        "step": "Net cycle $4\\,{}^1\\text{H}\\to{}^4\\text{He}+\\ldots+26.7$ MeV; $\\Delta m\\approx0.0287$ u; high $T$ to overcome Coulomb repulsion",
+        "marks": 2
+      },
+      {
+        "step": "$N_\\text{D}=3.01\\times10^{23}$, reactions $=1.51\\times10^{23}$",
+        "marks": 1
+      },
+      {
+        "step": "$E\\approx7.9\\times10^{10}$ J; $t\\approx7.9\\times10^7$ s $\\approx2.5$ years",
+        "marks": 1
+      },
+      {
+        "step": "Fraction $=(3.27/931.5)/4.028\\approx8.7\\times10^{-4}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Fusion"
   }
 ]
