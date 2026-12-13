@@ -102,9 +102,10 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key, ctx.deep));
       mountProgress(panel, key);
     } else {
-      // One row: read, cards, paper work, and everything else behind "More" (review 13 Dec 2026: no wall of buttons).
-      panel.innerHTML = `<div class="row mb-4 ch-actions" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read${ch.read_minutes ? ` · ${ch.read_minutes} min` : ' full screen'}</a>${cardsButton(ctx)}${paperButton(ctx)}${fullTextButton(ctx)}<button class="btn btn--plain btn--sm" type="button" data-chmore aria-haspopup="dialog">${icon('more')} More</button></div>`;
-      panel.querySelector('[data-chmore]').addEventListener('click', () => moreSheet(ctx));
+      // The chapter's doors as small tiles, like the subject page (Niyaz, 13 Dec 2026: no wall of buttons, no More sheet).
+      panel.innerHTML = chapterTiles(ctx);
+      bookButton(ctx, panel.querySelector('[data-bookbtn]'));
+      panel.querySelector('[data-hl]')?.addEventListener('click', () => openHighlights(ctx));
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -150,42 +151,32 @@ async function renderTab(tab, ctx) {
 
 /** "Cards" button at the top of Read and Must know (only when the chapter has a deck). */
 // Full text: the whole original work, only where it is public domain or openly licensed (chapter.json → full_text).
-function fullTextButton({ cls, stream, sub, ch, unit }) {
-  if (!ch.items?.fulltext) return '';
-  const ft = ch.full_text || {};
-  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'text')}" style="--unit:#${unit.colour}" title="${esc(ft.title || 'Full text')}${ft.author ? ' · ' + esc(ft.author) : ''}">${icon('note')} Full text</a>`;
-}
-
 /** NCERT book button: "Book" when this phone has the chapter's PDF, "Add NCERT book" otherwise (Classes 9–12). */
 async function bookButton({ cls, stream, sub, ch, unit }, slot) {
   if (!slot || !/^(9|10|11|12)$/.test(cls.id)) return;
   const bk = await import('../books.js').then((m) => m.books.forChapter(sub.id, ch.id)).catch(() => null);
-  slot.outerHTML = `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'book')}" style="--unit:#${unit.colour}" title="${bk ? 'The NCERT chapter, on this phone' : 'Read the NCERT chapter PDF inside ng'}">${icon(bk ? 'book' : 'plusSquare')} ${bk ? 'NCERT book' : 'Add NCERT book'}</a>`;
+  slot.outerHTML = chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'book'), bk ? 'book' : 'plusSquare', 'NCERT book', bk ? 'On this phone' : 'Add the chapter PDF', unit);
 }
 
-function sheetsButton({ cls, stream, sub, ch, unit }) {
-  if (!ch.items?.sheets) return '';
-  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'sheets')}" style="--unit:#${unit.colour}" title="Derivation sheets and famous problems, ready to print">${icon('paper')} Sheets</a>`;
-}
+const chTile = (href, ic, title, line, unit, extra = '') => `<${href ? `a href="${href}"` : 'button type="button"'} class="tool pressable" style="--unit:#${unit.colour}" ${extra}><span class="tool__ic">${icon(ic, { size: 18 })}</span><span class="tool__txt"><span class="tool__t">${title}</span><span class="tool__s">${line}</span></span></${href ? 'a' : 'button'}>`;
 
-function paperButton({ cls, stream, sub, ch, unit }) {
-  if (!['figure', 'draw', 'derive', 'numerical', 'explain'].some((t) => ch.blocks?.[t])) return '';
-  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'paper')}" style="--unit:#${unit.colour}" title="Draw, derive and solve on paper">${icon('paper')} On paper</a>`;
-}
-
-/** The chapter's other doors, in one sheet: sheets, the NCERT book, highlights, share. */
-function moreSheet(ctx) {
-  const { cls, sub, ch } = ctx;
-  const row = (inner) => `<div class="mb-2">${inner}</div>`;
-  const sh = openSheet({ title: `Ch ${ch.number} · ${ch.title}`, content: `<div class="ch-more">
-    ${ch.items?.sheets ? row(sheetsButton(ctx).replace('btn--sm', 'btn--block')) : ''}
-    ${/^(9|10|11|12)$/.test(cls.id) ? row('<span data-bookbtn></span>') : ''}
-    ${row(`<button class="btn btn--plain btn--block" type="button" data-hl>${icon('highlight')} Highlights and my notes</button>`)}
-    ${row(`<button class="btn btn--plain btn--block" type="button" data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}">${icon('share')} Share this chapter</button>`)}
-  </div>` });
-  const slot = sh.body.querySelector('[data-bookbtn]');
-  if (slot) bookButton(ctx, slot).then(() => sh.body.querySelector('[href$="/book"]')?.classList.replace('btn--sm', 'btn--block'));
-  sh.body.querySelector('[data-hl]').addEventListener('click', () => { sh.close(); openHighlights(ctx); });
+/** Read, cards, paper work, full text, sheets, the NCERT book, highlights and share as one grid of small tiles. */
+function chapterTiles(ctx) {
+  const { cls, stream, sub, ch, unit } = ctx;
+  const r = (tab) => routeFor(cls.id, stream.id, sub.id, ch.id, tab);
+  const hi = hindiBook(sub);
+  const ft = ch.full_text || {};
+  const t = [
+    chTile(r('read'), 'book', hi ? 'पढ़ें' : 'Read', ch.read_minutes ? (hi ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min, full screen`) : (hi ? 'पूरे पन्ने पर' : 'Full screen'), unit),
+    ch.items?.cards ? chTile(r('cards'), 'cards', hi ? 'कार्ड' : 'Cards', hi ? `${ch.cards} कार्ड` : `${ch.cards} to swipe`, unit) : '',
+    ['figure', 'draw', 'derive', 'numerical', 'explain'].some((k) => ch.blocks?.[k]) ? chTile(r('paper'), 'paper', hi ? 'काग़ज़ पर' : 'On paper', hi ? 'बनाइए, लिखिए, हल कीजिए' : 'Draw, derive, solve', unit) : '',
+    ch.items?.fulltext ? chTile(r('text'), 'note', 'Full text', esc(ft.author || 'The whole work'), unit) : '',
+    ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
+    /^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : '',
+    chTile(null, 'highlight', hi ? 'हाइलाइट' : 'My highlights', hi ? 'आपके नोट्स' : 'And my notes', unit, 'data-hl'),
+    chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
+  ].filter(Boolean);
+  return `<div class="tools mb-4">${t.join('')}</div>`;
 }
 
 function cardsButton({ cls, stream, sub, ch, unit }) {
