@@ -38,7 +38,7 @@ export async function paperChapter({ cls, stream, sub, unit, ch }) {
     actions: total ? `<button class="icon-btn" type="button" data-print aria-label="Print worksheet" title="Print worksheet (A4)">${icon('print')}</button>` : '',
     html: html`<div class="ngp" style="--unit:#${unit.colour}">
       <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">Practice on paper</h1>
-      <p class="t-2 t-subhead mb-4">${ch.number}. ${ch.title} · pen and paper beside you. Draw each diagram, write each derivation against the clock, solve the numericals, then tick Done.</p>
+      <p class="t-2 t-subhead mb-4">${ch.number}. ${ch.title} · pen and paper beside you. Do each task on paper first, then use the screen only to check: compare your drawing, mark your derivation, enter your answer. Tick Done when it is on paper.</p>
       ${total ? raw(`<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><button class="btn btn--unit btn--sm" type="button" data-print>${icon('print')} Print worksheet (A4)</button><span class="t-footnote t-2" data-count></span></div>
         <div id="ngp-items">${section('Draw it', 0, nF)}${section('Derivations', nF, nF + nD)}${section('Numericals · fresh numbers', nF + nD, list.length)}</div>`)
         : emptyState({ icon: 'paper', title: 'Nothing for paper practice yet', text: 'Diagrams, derivations and numericals appear here as the chapter gets its interactive blocks.', action: `<a class="btn btn--secondary" href="${base}">Back to the chapter</a>` })}

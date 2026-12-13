@@ -46,12 +46,19 @@ export async function today() {
   const curCards = lastCh?.items?.cards ? lastCh.cards : 0;
   const saved = (progress.mycards || []).length;
   const trick = trickOfTheDay(mine, progress, last, t0);
+  if (!subjects.length) return nothingYet(s);
   const tt = T.getTimetable();
   const ttCard = await timetableCard(tt, s);
+  // First visit: one tap to the first chapter instead of instructions (review 13 Dec 2026).
+  const started = last || mine.some((m) => Object.keys(progress.tracker || {}).some((k) => k.startsWith(`${m.id}/`)));
+  const firstSub = !started && mine.find((m) => data.allChapters(m).some((c) => c.items?.notes));
+  const firstCh = firstSub && data.bookOrder(firstSub).find((c) => c.items?.notes);
+  const startCard = firstCh ? `<a class="card continue pressable mb-4" href="${routeFor(s.class, s.stream, firstSub.id, firstCh.id, 'read')}" style="--unit:#${firstCh.unitObj.colour}"><span class="list__leading">${icon('book')}</span><span class="continue__main"><span class="continue__title">Start here · ${esc(firstSub.short || firstSub.name)} Ch ${esc(String(firstCh.number))}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${esc(firstCh.title)}. Read it once${firstCh.read_minutes ? ` (about ${firstCh.read_minutes} min)` : ''}, then close the phone and write what you remember on paper.</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>` : '';
 
   return {
     title: 'Today', largeTitle: true, tab: 'today',
     html: html`${largeTitle(greeting(), { eyebrow: todayStr })}
+      ${raw(startCard)}
       ${raw(ttCard)}
       ${next ? raw(`
       <a class="card card--hero pressable" href="${routeFor(s.class, s.stream, next.subject)}" style="--unit:#${nextSubj?.colour || '1F5FAD'}">
@@ -70,7 +77,7 @@ export async function today() {
       <div class="section-head"><h2>Recall</h2></div>
       <a class="card continue pressable" href="#/recall">
         <span class="list__leading" style="--unit:${rs.due ? 'var(--accent)' : '#8795AB'}">${raw(icon('bolt'))}</span>
-        <span class="continue__main"><span class="continue__title">${rs.due ? `${rs.due} lines due today` : rs.seen ? 'Nothing due today' : 'Start recalling'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${rs.due ? `about ${rs.minutes} min · tap to go` : rs.seen ? `${rs.seen} cards on your schedule · come back tomorrow` : 'Open a chapter → Must know → Recall. Missed lines come back tomorrow.'}</span></span>
+        <span class="continue__main"><span class="continue__title">${rs.due ? `${rs.due} lines due today` : rs.seen ? 'Nothing due today' : 'Start recalling'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${rs.due ? `about ${rs.minutes} min · tap to go` : rs.seen ? `${rs.seen} cards on your schedule · come back tomorrow` : 'After a chapter: Must know → Recall. Missed lines come back tomorrow.'}</span></span>
         ${raw(icon('chevronRight', { class: 'chev', size: 20 }))}
       </a>
       ${curCards || rs.cardsDue ? raw(`<a class="card continue pressable mt-3" href="#/cards/today" style="--unit:#${curCards ? last.colour : '0E8A7E'}"><span class="list__leading">${icon('cards')}</span><span class="continue__main"><span class="continue__title">Cards for today</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${[rs.cardsDue ? `${rs.cardsDue} due` : '', curCards ? `Ch ${lastCh.number} · ${esc(lastCh.title)}` : ''].filter(Boolean).join(' · ')} · swipe through</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
@@ -121,6 +128,35 @@ async function fillTrick(box, trick) {
   const m = (await data.memory())[trick.key]?.[trick.k];
   if (!m) { box.remove(); return; }
   body.innerHTML = `<div class="trick__trick">${lite(m.trick)}</div><div class="trick__meaning">${m.meaning.map(lite).join(' ')}</div>`;
+}
+
+/** A class whose subjects are not written yet: say so plainly, then offer what helps now (review 13 Dec 2026). */
+async function nothingYet(s) {
+  const idx = await data.index();
+  const cls = idx.classes.find((c) => c.id === s.class);
+  const n = Number(s.class);
+  const near = [];
+  for (const [id, why] of [[String(n - 1), 'Make the base solid'], [String(n + 1), 'See where it leads']]) {
+    const c = idx.classes.find((x) => x.id === id);
+    if (!c) continue;
+    const st = c.streams.find((x) => x.id === s.stream) || c.streams.find((x) => x.status === 'live') || c.streams[0];
+    for (const sub of st?.subjects || []) if (sub.status === 'live') near.push({ href: routeFor(c.id, st.id, sub.id), title: `${c.name} ${sub.name}`, line: why, colour: sub.colour });
+  }
+  const more = [
+    { href: '#/mind', title: 'How to study', line: 'One idea a day, each with a task on paper', ic: 'sparkle' },
+    { href: '#/library', title: 'Library', line: 'English and Hindi books worth reading', ic: 'book' },
+    { href: '#/languages/hindi-foundations', title: 'Language Foundations', line: 'Hindi grammar, step by step', ic: 'note' },
+  ];
+  const item = (x) => `<a class="list__item has-leading" href="${x.href}"${x.colour ? ` style="--unit:#${x.colour}"` : ''}><span class="list__leading${x.colour ? '' : ' list__leading--soft'}">${icon(x.ic || 'book')}</span><span class="list__body"><span class="list__title">${esc(x.title)}</span><span class="list__sub">${esc(x.line)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`;
+  return {
+    title: 'Today', largeTitle: true, tab: 'today',
+    html: html`${largeTitle(greeting(), { eyebrow: fmtDate(todayDate(), { weekday: 'long', day: 'numeric', month: 'long' }) })}
+      <div class="notice mb-4">${raw(icon('clock'))}<div><strong>${esc(cls?.name || 'Your class')} notes are not written yet.</strong> They are added subject by subject. Until then, these help: every class stays open to you.</div></div>
+      ${near.length ? raw(`<div class="section-head"><h2>Nearby classes</h2></div><div class="list">${near.slice(0, 6).map(item).join('')}</div>`) : ''}
+      <div class="section-head"><h2>Read and think</h2></div>
+      <div class="list">${raw(more.map(item).join(''))}</div>
+      <p class="t-footnote t-3 mt-6">Picked the wrong class? Change it under More → Class, subjects &amp; appearance.</p>`,
+  };
 }
 
 async function welcome() {

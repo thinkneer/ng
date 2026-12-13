@@ -87,6 +87,7 @@ function shelves(lib, forced) {
   const free = lib.works.filter((w) => hasText(w)).length;
   const shelfHtml = lib.shelves.filter((s) => s.lang === lang).map((s) => {
     const works = lib.works.filter((w) => w.shelves.includes(s.id));
+    if (!works.length) return ''; // an empty shelf waits off-screen until its first book (review 13 Dec 2026)
     return `<section class="lb-shelf" aria-label="${esc(s.title)}">
       <div class="lb-shelf__head"><h2 class="t-title3">${esc(lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title)}</h2><span class="t-footnote t-2">${works.length || ''}</span></div>
       ${s.note ? `<p class="t-footnote t-2 lb-shelf__note">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>` : ''}

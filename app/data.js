@@ -57,6 +57,36 @@ export const data = {
   allChapters(subject) {
     return subject.units.flatMap((u) => u.chapters.map((c) => ({ ...c, unitObj: u })));
   },
+  /** Every chapter in the book's own order (chapter number), whatever unit it sits in. */
+  bookOrder(subject) {
+    return data.allChapters(subject).map((c, i) => ({ c, i })).sort((a, b) => (Number(a.c.number) - Number(b.c.number)) || (a.i - b.i)).map((x) => x.c);
+  },
+  /** Does the unit order differ from the book's chapter order (new NCERT books: units ≠ chapters in sequence)? */
+  unitsOutOfBookOrder(subject) {
+    const nums = data.allChapters(subject).map((c) => Number(c.number));
+    return nums.some((n, i) => i && !(n > nums[i - 1]));
+  },
+  /** How much of the paper's unit weightage the question bank can reach: marks of the units (or shared marks groups)
+   *  that have at least one chapter with questions, out of the subject's theory marks. */
+  /** How much of the paper's unit weightage the question bank reaches: marks of the units (or shared marks groups) with at
+   *  least one chapter of questions, out of the theory marks; `full` when that is at least 80 %. */
+  blueprintCover(sub) {
+    const groups = new Map();
+    for (const u of sub.units || []) {
+      const g = u.marks_group || u.id;
+      const cur = groups.get(g) || { marks: Number(u.marks) || 0, names: [], has: false };
+      cur.names.push(u.name);
+      if (u.chapters.some((c) => c.items?.questions)) cur.has = true;
+      groups.set(g, cur);
+    }
+    let total = 0, covered = 0; const missing = [];
+    for (const g of groups.values()) { total += g.marks; if (g.has) covered += g.marks; else if (g.marks) missing.push(...g.names); }
+    return { total, covered, missing, full: !total || covered / total >= 0.8 };
+  },
+  /** Has the chapter anything to open yet? */
+  chapterReady(c) {
+    return !!(c.items?.notes || c.items?.mustknow || c.items?.questions || c.items?.cards);
+  },
   notes: (subject, chapterId) => getText(`${subject.path}/${chapterId}/notes.md`),
   mustknow: (subject, chapterId) => getText(`${subject.path}/${chapterId}/mustknow.md`),
   formulas: (subject, chapterId) => getText(`${subject.path}/${chapterId}/formulas.md`),
@@ -113,9 +143,11 @@ export function streamless(classId) { return classId === '9' || classId === '10'
 // "Class 12" for school classes; a class after Class 12 is just its name.
 const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS', languages: 'Language Foundations' };
 /** "Unit II · " for a real unit number (II, B, C2, 3, u3 → 3); nothing for a short code id (phy, bio, nos), so codes never show. */
+/** A book written in Hindi (its name in Devanagari): the app's own labels on its pages switch to Hindi. */
+export const hindiBook = (sub) => /[\u0900-\u097F]/.test(String(sub?.name || ''));
 export function unitTag(u) {
   const id = String(u?.id ?? '');
-  if (/^unit\s/i.test(String(u?.name || ''))) return ''; // the name already says "Unit 1 · …"
+  if (/^(unit\s|क़दम|कदम)/i.test(String(u?.name || ''))) return ''; // the name already says "Unit 1 · …" (or "क़दम 1 · …")
   if (/^([IVXLC]+|[A-Z]\d?|\d+)$/.test(id)) return `Unit ${id} · `;
   const n = id.match(/^u(\d+)$/);
   return n ? `Unit ${n[1]} · ` : '';

@@ -531,7 +531,9 @@ export async function subjectBookCard(slot, { cls, stream, sub }) {
   const onPhone = new Set((await books.list()).filter((b) => b.link?.sub === sub.id).map((b) => b.file));
   const missing = codes.filter((c) => !onPhone.has(c));
   const n = chs.length;
-  slot.outerHTML = `<button class="card continue pressable mb-4" type="button" data-getbook style="--unit:#${sub.colour};width:100%;text-align:left"><span class="list__leading">${icon('book')}</span><span class="continue__main"><span class="continue__title">${missing.length ? 'Get the NCERT book' : 'NCERT book on this phone'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${missing.length ? (missing.length < codes.length ? `${codes.length - missing.length} of ${codes.length} files on this phone · tap to get the rest` : `${n} chapters, read here as clean text beside our notes · stays on this phone`) : `${n} chapters · open any chapter and switch Notes · Textbook · Mixed`}</span></span>${icon(missing.length ? 'download' : 'check', { size: 20 })}</button>`;
+  const chW = `${n} chapter${n === 1 ? '' : 's'}`;
+  // A small tile in the subject page's tool grid.
+  slot.outerHTML = `<button class="tool pressable" type="button" data-getbook style="--unit:#${sub.colour}"><span class="tool__ic">${icon(missing.length ? 'download' : 'book', { size: 18 })}</span><span class="tool__txt"><span class="tool__t">${missing.length ? 'NCERT book' : 'NCERT book ✓'}</span><span class="tool__s">${missing.length ? (missing.length < codes.length ? `${codes.length - missing.length} of ${codes.length} files here` : `Get ${chW}, on this phone`) : `${chW} on this phone`}</span></span></button>`;
   document.querySelector('[data-getbook]')?.addEventListener('click', () => { if (missing.length) getWholeBook(missing); else toast('Open a chapter, then tap Notes to switch to the textbook'); });
 }
 /** Fetch every file of the book from NCERT on this phone; if NCERT refuses, the zip way. */
