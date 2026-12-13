@@ -7,7 +7,7 @@
 // The running paper (questions, clock, flags, position) is saved on the device, so a refresh or a dead
 // battery does not reset the clock. Papers sat are kept in progress.papers.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, ensureCss, fmtDate, ring } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, patternWord } from '../data.js';
 import { store } from '../store.js';
 import { canBuild, prepareBank, buildPapers, bankCheck, shapeFixed, paceOf, paperNumber, paperId, paperCode, slotsOf, TYPE_NAME } from '../exam-builder.js';
 
@@ -115,9 +115,15 @@ export async function examRoute({ cls, stream, sub, paperId: id, extra }) {
 async function examHome({ cls, stream, sub, home, pattern }) {
   const justEnded = settle();
   const running = store.examSession();
-  const papers = canBuild(pattern) && data.allChapters(sub).some((c) => c.items?.questions) ? Array.from({ length: LIST_PAPERS }, (_, i) => outlineOf(pattern, i + 1)) : [];
+  const buildable = canBuild(pattern) && data.allChapters(sub).some((c) => c.items?.questions);
   const fixed = sub.papers || [];
   const done = new Map(store.papersDone(sub.id).map((p) => [p.id, p]));
+  // List only the papers the bank fills without repeating questions (at least one, and any the student already sat):
+  // more papers would reuse the same questions in new mixes. Later numbers still open by link (a teacher's "P-07").
+  const fresh = buildable ? await loadBank(sub).then(({ bank }) => bankCheck(pattern, bank).fresh).catch(() => LIST_PAPERS) : 0;
+  const satMax = Math.max(0, ...[...done.keys()].map((k) => paperNumber(k) || 0));
+  const papers = buildable ? Array.from({ length: Math.min(LIST_PAPERS, Math.max(1, fresh, satMax)) }, (_, i) => outlineOf(pattern, i + 1)) : [];
+  const cov = data.blueprintCover(sub);
   const next = papers.find((p) => !done.has(p.id));
   const back = routeFor(cls.id, stream.id, sub.id);
   const last = (id) => store.lastSitting(sub.id, id);
@@ -140,15 +146,16 @@ async function examHome({ cls, stream, sub, home, pattern }) {
       ${justEnded ? raw(`<div class="notice mb-4">${icon('check')}<div><strong>Time’s up on ${esc(justEnded.paper)}.</strong> Hand in your answer sheet to your teacher. <a href="${routeFor(cls.id, stream.id, justEnded.subject, 'exam')}/${esc(justEnded.paper)}/review">Check answers</a></div></div>`) : ''}
       ${running ? raw(resumeCard(running)) : ''}
       ${marked.length ? raw(`<div class="stats mb-4">${marked.map((p) => `<a class="stat" href="${home}/${esc(p.id)}/review" style="text-decoration:none;color:inherit"><div class="stat__value tnum" style="color:#${sub.colour}">${p.score}<span class="t-3" style="font-size:.55em">/${p.out_of}</span></div><div class="stat__label">${esc(p.id)} · ${fmtDate(p.at.slice(0, 10), { day: 'numeric', month: 'short' })}</div></a>`).join('')}</div>`) : ''}
-      <p class="t-subhead t-2 mb-4">Sit a full paper the way ${cls.id === '10' || cls.id === '12' ? 'the board runs it' : 'a timed exam runs'}: ${pattern?.reading_time_minutes ?? 15} minutes to read, then ${hrs(pattern?.duration_minutes)} on the clock. One question per screen. Write every answer on paper.</p>
+      ${!cov.full && papers.length ? raw(`<div class="notice notice--warn mb-4">${icon('alert')}<div><strong>Not a full paper yet.</strong> Questions are written for ${cov.covered} of ${cov.total} marks so far, so these papers test only the chapters that are ready, and test them harder than the real paper would. Still to come: ${esc(cov.missing.join(', '))}.</div></div>`) : ''}
+      <p class="t-subhead t-2 mb-4">Sit a ${cov.full ? "full " : ""}paper the way ${cls.id === '10' || cls.id === '12' ? 'the board runs it' : 'a timed exam runs'}: ${pattern?.reading_time_minutes ?? 15} minutes to read, then ${hrs(pattern?.duration_minutes)} on the clock. One question per screen. Write every answer on paper.</p>
       ${next && !(running && running.subject === sub.id) ? raw(`<a class="card continue pressable mb-4" href="${home}/${next.id}" style="--unit:#${sub.colour}"><span class="list__leading">${icon('timer')}</span><span class="continue__main"><span class="continue__title">Next: Paper ${next.id}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${countOf(next)} questions · ${next.total} marks · ${hrs(pattern?.duration_minutes)} + ${pattern?.reading_time_minutes ?? 15} min reading</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${fixed.length ? raw(`<div class="list__header"><span>Set papers</span><span class="count">${fixed.length}</span></div><div class="list">${fixed.map((p) => row(p.id, p.title, 'Complete paper')).join('')}</div>`) : ''}
       ${papers.length ? raw(`<div class="list__header"><span>Built papers</span><span class="count">${done.size ? `${[...done.keys()].filter((k) => paperNumber(k)).length} sat` : ''}</span></div><div class="list">${papers.map((p) => row(p.id, `Paper ${p.id}`, `${countOf(p)} questions · ${p.total} marks`)).join('')}</div>
         <button class="btn btn--plain btn--block mt-6" type="button" data-paste>${raw(icon('download'))} Add marks from your teacher</button>
-        <p class="t-footnote t-3 mt-4">Every paper follows the CBSE 2026–27 sample-paper pattern and the unit weightage. Same number, same paper on every phone, so a teacher can set “${esc(sub.name)} P-07 on Sunday”. <span data-bank></span> More questions arrive every week.</p>`) : ''}`,
+        <p class="t-footnote t-3 mt-4">Every paper follows the ${/^\d+$/.test(cls.id) ? 'CBSE 2026–27 sample-paper' : esc(patternWord(cls.id))} pattern${cov.full ? ' and the unit weightage' : ''}. Same number, same paper on every phone, so a teacher can set “${esc(sub.name)} ${papers[papers.length - 1]?.id || 'P-01'} on Sunday”. <span data-bank></span> More papers appear here as the question bank grows.</p>`) : ''}`,
     async mount(el) {
       const bankNote = el.querySelector('[data-bank]');
-      if (bankNote) setTimeout(() => builtPapers(cls, sub, 0).then(({ check, bankSize }) => { bankNote.textContent = `Built from ${bankSize} questions${check?.fresh ? `; about ${check.fresh} paper${check.fresh === 1 ? '' : 's'} before questions start to repeat in new mixes` : ''}.`; }).catch(() => {}), 50);
+      if (bankNote) setTimeout(() => builtPapers(cls, sub, 0).then(({ check, bankSize }) => { bankNote.textContent = `Built from ${bankSize} questions${check?.fresh ? `: enough for ${check.fresh} paper${check.fresh === 1 ? '' : 's'} with no repeated question` : ': too few yet for a paper with no repeated question'}.`; }).catch(() => {}), 50);
       el.querySelector('[data-paste]')?.addEventListener('click', () => {
         const sh = openSheet({ title: 'Add marks', content: `<p class="t-subhead t-2">Paste the marks link your teacher sent. (Tapping the link works too; on iPhone, if the app opens in Safari instead, paste it here.)</p><input type="url" class="mt-4" placeholder="Paste the marks link" aria-label="Marks link" autocomplete="off" style="width:100%"><button class="btn btn--block mt-4" type="button" data-go>Open</button><p class="t-footnote mt-2" style="color:var(--danger)" data-err hidden>That doesn’t look like a marks link.</p>` });
         const input = sh.body.querySelector('input');

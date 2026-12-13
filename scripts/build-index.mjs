@@ -265,6 +265,7 @@ if (classes) {
             outSubj.colour = s.colour;
             outSubj.theory_marks = s.theory_marks;
             outSubj.internal_marks = s.internal_marks;
+            outSubj.duration_minutes = s.duration_minutes;
             outSubj.exam_date = s.exam_date ?? null;
             outSubj.syllabus_year = s.syllabus_year;
             outSubj.not_in_syllabus = s.not_in_syllabus ?? [];

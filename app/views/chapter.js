@@ -1,5 +1,5 @@
 import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openSheet, unitBar } from '../ui.js';
-import { data, routeFor, unitTag, className, depthFirst, LEVELS } from '../data.js';
+import { data, routeFor, unitTag, className, depthFirst, LEVELS, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 
@@ -38,15 +38,17 @@ export async function chapter(route) {
   const tab = TABS.some((t) => t.id === route.tab) ? route.tab : defaultTab;
   const key = `${sub.id}/${ch.id}`;
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
-  const all = data.allChapters(sub);
+  // Previous / next follow the book's order and skip chapters that are not written yet.
+  const all = data.bookOrder(sub).filter((c) => c.id === ch.id || data.chapterReady(c));
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
   const ctx = { sub, ch, unit, key, cls, stream, base, deep };
-  const tabs = deep ? TABS.map((t) => (t.id === 'practice' ? { ...t, label: 'Problems' } : t)) : TABS;
+  const HI = { notes: 'पढ़ें', mustknow: 'ज़रूरी बातें', practice: 'प्रश्न' };
+  const tabs = hindiBook(sub) ? TABS.map((t) => ({ ...t, label: HI[t.id] })) : deep ? TABS.map((t) => (t.id === 'practice' ? { ...t, label: 'Problems' } : t)) : TABS;
 
   return {
     title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, unitColour: unit.colour, wide: true,
-    actions: `<a class="icon-btn" href="${base}/read" aria-label="Reading mode" title="Reading mode">${icon('book')}</a>${['figure', 'draw', 'derive', 'numerical'].some((t) => ch.blocks?.[t]) ? `<a class="icon-btn" href="${base}/paper" aria-label="Practice on paper" title="Practice on paper">${icon('paper')}</a>` : ''}<button class="icon-btn" type="button" data-highlights aria-label="Highlights and my notes" title="Highlights and my notes">${icon('highlight')}</button><button class="icon-btn hide-phone" type="button" data-print aria-label="Print" title="Print">${icon('print')}</button>`,
+    actions: `<button class="icon-btn" type="button" data-highlights aria-label="Highlights and my notes" title="Highlights and my notes">${icon('highlight')}</button><button class="icon-btn hide-phone" type="button" data-print aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`
       ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, ...(deep || sub.verbatim ? { marks: '' } : {}), style: 'margin-top:var(--s-3)' }))}
       <h1 class="t-title" style="margin:var(--s-2) 0 var(--s-3)"><span class="t-2" style="font-weight:600">${ch.number}.</span> ${ch.title}</h1>
@@ -93,13 +95,16 @@ async function renderTab(tab, ctx) {
       const due = summary().byChapter[key]?.due || 0;
       panel.innerHTML = `<div class="card card--tint row mb-4" style="--unit:#${unit.colour}"><span class="list__leading">${icon('bolt')}</span><div class="grow"><div class="t-headline">Recall this chapter</div><div class="t-2 t-footnote">${n} lines${n > 25 ? ', 25 a round' : ''}${due ? ` · <strong>${due} due today</strong>` : ''} · about ${Math.max(1, Math.ceil(Math.min(n, 25) / 4))} min</div></div><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'recall')}">Start</a></div>${ch.items?.cards ? `<div class="row mb-4" style="gap:var(--s-2)">${cardsButton(ctx)}</div>` : ''}`;
       if (ctx.deep) dropSection(node, /^Most-repeated/i);
+      // School years (Class 9, 11) have no board paper: the same section reads "Most-asked questions" there.
+      else if (/^(9|11)$/.test(ctx.cls.id)) for (const h of node.querySelectorAll('h2')) if (/^Most-repeated board questions/i.test(h.textContent)) h.textContent = 'Most-asked questions';
       panel.appendChild(node);
       if (!ctx.deep) panel.insertAdjacentHTML('beforeend', '<p class="legend"><span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· estimates</span></p>');
       panel.insertAdjacentHTML('beforeend', progressSection(key, ctx.deep));
       mountProgress(panel, key);
     } else {
-      panel.innerHTML = `<div class="row mb-4" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read full screen</a>${cardsButton(ctx)}${sheetsButton(ctx)}${fullTextButton(ctx)}<span data-bookbtn></span><button class="btn btn--plain btn--sm" type="button" data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(ctx.cls.id)})`)}" title="Send this chapter to a friend">${icon('share')} Share</button>${ch.read_minutes ? `<span class="t-footnote t-2">about ${ch.read_minutes} min</span>` : ''}</div>`;
-      bookButton(ctx, panel.querySelector('[data-bookbtn]'));
+      // One row: read, cards, paper work, and everything else behind "More" (review 13 Dec 2026: no wall of buttons).
+      panel.innerHTML = `<div class="row mb-4 ch-actions" style="gap:var(--s-2);flex-wrap:wrap"><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'read')}" style="--unit:#${unit.colour}">${icon('book')} Read${ch.read_minutes ? ` · ${ch.read_minutes} min` : ' full screen'}</a>${cardsButton(ctx)}${paperButton(ctx)}${fullTextButton(ctx)}<button class="btn btn--plain btn--sm" type="button" data-chmore aria-haspopup="dialog">${icon('more')} More</button></div>`;
+      panel.querySelector('[data-chmore]').addEventListener('click', () => moreSheet(ctx));
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -161,6 +166,26 @@ async function bookButton({ cls, stream, sub, ch, unit }, slot) {
 function sheetsButton({ cls, stream, sub, ch, unit }) {
   if (!ch.items?.sheets) return '';
   return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'sheets')}" style="--unit:#${unit.colour}" title="Derivation sheets and famous problems, ready to print">${icon('paper')} Sheets</a>`;
+}
+
+function paperButton({ cls, stream, sub, ch, unit }) {
+  if (!['figure', 'draw', 'derive', 'numerical', 'explain'].some((t) => ch.blocks?.[t])) return '';
+  return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'paper')}" style="--unit:#${unit.colour}" title="Draw, derive and solve on paper">${icon('paper')} On paper</a>`;
+}
+
+/** The chapter's other doors, in one sheet: sheets, the NCERT book, highlights, share. */
+function moreSheet(ctx) {
+  const { cls, sub, ch } = ctx;
+  const row = (inner) => `<div class="mb-2">${inner}</div>`;
+  const sh = openSheet({ title: `Ch ${ch.number} · ${ch.title}`, content: `<div class="ch-more">
+    ${ch.items?.sheets ? row(sheetsButton(ctx).replace('btn--sm', 'btn--block')) : ''}
+    ${/^(9|10|11|12)$/.test(cls.id) ? row('<span data-bookbtn></span>') : ''}
+    ${row(`<button class="btn btn--plain btn--block" type="button" data-hl>${icon('highlight')} Highlights and my notes</button>`)}
+    ${row(`<button class="btn btn--plain btn--block" type="button" data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}">${icon('share')} Share this chapter</button>`)}
+  </div>` });
+  const slot = sh.body.querySelector('[data-bookbtn]');
+  if (slot) bookButton(ctx, slot).then(() => sh.body.querySelector('[href$="/book"]')?.classList.replace('btn--sm', 'btn--block'));
+  sh.body.querySelector('[data-hl]').addEventListener('click', () => { sh.close(); openHighlights(ctx); });
 }
 
 function cardsButton({ cls, stream, sub, ch, unit }) {

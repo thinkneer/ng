@@ -126,7 +126,9 @@ async function render(route) {
   currentCleanup?.();
   currentCleanup = null;
   // Tab / sidebar
-  const tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  const tab0 = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  // Browsing a class that is not the member's own belongs to Home, not Today.
+  const tab = tab0 === 'today' && route.classId && String(route.classId) !== String(store.settings.class || '') ? 'home' : tab0;
   renderTabbar(tab);
   renderSidebar(tab, route);
   // Top bar
@@ -175,7 +177,7 @@ async function openSearch() {
     const own = c.id === s.class && (streamless(c.id) || st.id === s.stream);
     for (const sub of st.subjects) {
       if (sub.status !== 'live' || !subjectAllowed(c.id, st.id, sub.id) || !sub.units) continue;
-      const where = own ? sub.name : `${className(c.id)}${streamless(c.id) ? '' : ' ' + st.name} · ${sub.short || sub.name}`;
+      const where = own ? `${className(c.id)} · ${sub.name}` : `${className(c.id)}${streamless(c.id) ? '' : ' ' + st.name} · ${sub.short || sub.name}`;
       for (const ch of data.allChapters(sub)) items.push({ own, kind: 'ch', href: `${routeOf(c.id, st.id, sub.id)}/${ch.id}`, lead: String(ch.number), colour: ch.unitObj.colour, title: ch.title, sub: `${where} · ${ch.unitObj.name}`, hay: `${sub.name} ${sub.short || ''} ${ch.title} ${ch.unitObj.name} ${className(c.id)}`.toLowerCase() });
     }
   }
