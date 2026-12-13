@@ -53,3 +53,5 @@ Admin decision, 22 Nov 2026: Maths notes for real students of Classes 9–12, wr
 4. Check the pattern and the unit marks against the official CBSE PDFs; decide whether Basic needs its own easier question tags.
 5. Look at every chapter once on a real phone (figures were checked as rendered pictures and by content-check at 360 px, not on a device).
 6. Class 9 and Class 11 Maths when asked, following `maths-9-12-continuity-map.md`; note for the map: completing the square is no longer examined in Class 10.
+
+- **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 23 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).

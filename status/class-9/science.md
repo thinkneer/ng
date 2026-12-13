@@ -72,3 +72,5 @@ Unit Test 2 chapters (ch-07, 09, 11) are done.
 4. ch-10 recipe: run `reflow()` on the real iesc110 PDF from ncert.nic.in (see status/ncert-lessons.md) and fix the page range and anchors.
 5. Timeline: done for every chapter (ch-13 added 6, ch-01 added 3, ch-02 added 7, ch-03 added 4, ch-04 added 4, ch-05 added 4, ch-06 added 4); add events in later passes only where a chapter gains a discovery card.
 6. Nucleus in the Dictionary: its only Class 9 science sense is the atom's, so biology chapters cannot link it; a cell sense needs a separate entry id (e.g. `cell-nucleus`) or a per-chapter sense choice (Site chat idea).
+
+- **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 50 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).

@@ -38,3 +38,5 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 ## Site-chat notes (not done here: app/tooling code)
 - Fixed 15 Nov 2026: `scripts/bank-check.mjs` now covers every live class (`node scripts/bank-check.mjs social-science`, or `--class 9` if another class gets the same subject); exam mode no longer crashes when the bank is too thin to fill a paper (it shows "short in the bank" notes instead). Current bank: 0 fresh papers; add MCQ +51, 5-mark +36, 3-mark +22, 2-mark +18, A–R +11, case +9 as chapters are written.
 - With two classes live, Join now shows a class picker; existing Class 12 members are unaffected (each member's class comes from their profile).
+
+- **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 31 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).
