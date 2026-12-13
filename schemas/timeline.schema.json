@@ -22,6 +22,17 @@
           "idea": { "type": "string", "maxLength": 200, "description": "What they found, in our own words" },
           "then": { "type": "string", "maxLength": 200, "description": "Why it mattered / what it led to" },
           "chapter": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "image": { "type": "object", "required": ["file", "alt", "credit", "title", "creator", "licence", "source_url", "width", "height"], "additionalProperties": false,
+            "description": "A public-domain picture (Wikimedia Commons), saved in the subject's art/ folder, about 400 px wide",
+            "properties": {
+              "file": { "type": "string", "pattern": "^art/[a-z0-9-]+\\.(jpg|png)$" },
+              "alt": { "type": "string", "maxLength": 160 },
+              "credit": { "type": "string", "maxLength": 90, "description": "Short line under the picture, e.g. 'Portrait, 1689. Public domain.'" },
+              "title": { "type": "string" }, "creator": { "type": "string" }, "date": { "type": "string" },
+              "licence": { "type": "string" },
+              "source_url": { "type": "string", "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:" },
+              "width": { "type": "integer" }, "height": { "type": "integer" }
+            } },
           "further": { "type": "object", "required": ["label", "url"], "additionalProperties": false, "properties": { "label": { "type": "string" }, "url": { "type": "string" } } }
         }
       }

@@ -3,7 +3,7 @@
 //                                  (graph-paper ground, one sheet per page when printed) and famous problems with
 //                                  our own worked solutions (folded until the student has tried on paper).
 //   …/<subject>/timeline           the subject's timeline.json: big ideas in order, each linked to its chapter.
-import { html, raw, icon, esc, emptyState, haptic } from '../ui.js';
+import { html, raw, icon, esc, emptyState, haptic, paperBox } from '../ui.js';
 import { data, routeFor, depthFirst } from '../data.js';
 import { paperDone, setPaperDone } from '../blocks/kit.js';
 import { store } from '../store.js';
@@ -62,7 +62,9 @@ export async function subjectTimeline({ cls, stream, sub }) {
   const back = routeFor(cls.id, stream.id, sub.id);
   const tl = await data.timeline(sub).catch(() => null);
   const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
-  const era = (y) => (y < 1600 ? 'Before 1600' : y < 1800 ? '1600 – 1799' : y < 1900 ? '1800 – 1899' : '1900 onwards');
+  const era = (y) => (y < 0 ? 'Before the Common Era' : y < 1000 ? '1 – 999 CE' : y < 1600 ? '1000 – 1599' : y < 1800 ? '1600 – 1799' : y < 1900 ? '1800 – 1899' : y < 1950 ? '1900 – 1949' : '1950 onwards');
+  const pic = (im) => (im ? `<figure class="tl__pic"><img src="${esc(`${sub.path}/${im.file}`)}" alt="${esc(im.alt)}" loading="lazy" width="${im.width}" height="${im.height}"><figcaption>${esc(im.credit)}</figcaption></figure>` : '');
+  const chLabel = (c) => (/^ch-/.test(c.id) ? `Ch ${c.number} · ${c.title}` : c.title); // English chapters have named ids
   let lastEra = null;
   const items = (tl?.events || []).map((e) => {
     const c = e.chapter ? chapters.get(e.chapter) : null;
@@ -70,10 +72,10 @@ export async function subjectTimeline({ cls, stream, sub }) {
     const year = e.year < 0 ? `${-e.year} BCE` : `${e.circa ? 'c. ' : ''}${e.year}`;
     return `${head}<li class="tl__item" style="--unit:#${c?.unitObj.colour || sub.colour}">
       <div class="tl__year tnum">${esc(year)}</div>
-      <div class="tl__main"><div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
+      <div class="tl__main">${pic(e.image)}<div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
         <div class="tl__idea">${esc(e.idea)}</div>
         ${e.then ? `<div class="tl__then t-2">${esc(e.then)}</div>` : ''}
-        <div class="tl__links">${c ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">Ch ${c.number} · ${esc(c.title)}</a>` : ''}${e.further ? `<a class="chip chip--outline" href="${esc(e.further.url)}"${/^https?:/.test(e.further.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(e.further.label)}</a>` : ''}</div></div>
+        <div class="tl__links">${c ? (c.items?.notes ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">${esc(chLabel(c))}</a>` : `<span class="chip tl__soon" title="Being written">${esc(chLabel(c))} · soon</span>`) : ''}${e.further ? `<a class="chip chip--outline" href="${esc(e.further.url)}"${/^https?:/.test(e.further.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(e.further.label)}</a>` : ''}</div></div>
     </li>`;
   }).join('');
   return {
@@ -83,15 +85,15 @@ export async function subjectTimeline({ cls, stream, sub }) {
       <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(tl?.title || 'Big ideas timeline')}</h1>
       ${tl?.intro ? raw(`<p class="t-2 t-subhead mb-4">${esc(tl.intro)}</p>`) : ''}
       ${items ? raw(`<ol class="tl">${items}</ol>`) : emptyState({ icon: 'clock', title: 'No timeline yet' })}
-      ${tl?.paper ? raw(`<div class="card card--tint mt-6"><div class="t-headline">${icon('paper')} On paper</div><p class="t-footnote mt-2" style="margin-bottom:0">${esc(tl.paper)}</p></div>`) : ''}
+      ${tl?.paper ? raw(paperBox(tl.paper, { cls: 'mt-6' })) : ''}
     </div>`,
   };
 }
 
 // Words on the roadmap page; roadmap.json → lang picks the set (Hindi books are read in Hindi).
 const RM_WORDS = {
-  en: { title: 'Roadmap', ch: 'Ch', soon: 'soon', being: 'Being written', chapters: 'Chapters', written: (a, b) => `${a} of ${b} written`, learn: 'First principles you build', solve: 'Problems you will be able to solve', check: 'Checkpoint on paper · no clock', also: 'Read alongside', howTitle: 'How to work through a stage', paper: 'On paper', here: 'You are here', reached: (n, t) => `You are on stage ${n} of ${t}.`, all: 'Every stage is done.', how: 'A stage is done when you have ticked L (learnt) on each of its chapters.' },
-  hi: { title: 'रोडमैप', ch: 'पाठ', soon: 'जल्द', being: 'लिखा जा रहा है', chapters: 'पाठ', written: (a, b) => `${b} में से ${a} लिखे गए`, learn: 'इस क़दम पर आप सीखेंगे', solve: 'इसके बाद आप कर सकेंगे', check: 'काग़ज़ पर जाँच · कोई घड़ी नहीं', also: 'साथ में पढ़ें (पुस्तकालय)', howTitle: 'हर क़दम पर कैसे चलें', paper: 'काग़ज़ पर', here: 'आप यहाँ हैं', reached: (n, t) => `आप ${t} में से क़दम ${n} पर हैं।`, all: 'सारे क़दम पूरे हो गए।', how: 'किसी क़दम के हर पाठ पर L (सीख लिया) लगाते ही वह क़दम पूरा माना जाता है।' },
+  en: { title: 'Roadmap', ch: 'Ch', soon: 'soon', being: 'Being written', chapters: 'Chapters', written: (a, b) => `${a} of ${b} written`, learn: 'First principles you build', solve: 'Problems you will be able to solve', check: 'Checkpoint on paper · no clock', also: 'Read alongside', howTitle: 'How to work through a stage', paper: 'Try this on paper', here: 'You are here', reached: (n, t) => `You are on stage ${n} of ${t}.`, all: 'Every stage is done.', how: 'A stage is done when you have ticked L (learnt) on each of its chapters.' },
+  hi: { title: 'रोडमैप', ch: 'पाठ', soon: 'जल्द', being: 'लिखा जा रहा है', chapters: 'पाठ', written: (a, b) => `${b} में से ${a} लिखे गए`, learn: 'इस क़दम पर आप सीखेंगे', solve: 'इसके बाद आप कर सकेंगे', check: 'काग़ज़ पर जाँच · कोई घड़ी नहीं', also: 'साथ में पढ़ें (पुस्तकालय)', howTitle: 'हर क़दम पर कैसे चलें', paper: 'काग़ज़ पर करके देखिए', here: 'आप यहाँ हैं', reached: (n, t) => `आप ${t} में से क़दम ${n} पर हैं।`, all: 'सारे क़दम पूरे हो गए।', how: 'किसी क़दम के हर पाठ पर L (सीख लिया) लगाते ही वह क़दम पूरा माना जाता है।' },
 };
 
 /** …/<subject>/roadmap: a depth-first book's way through, stage by stage (admin decision, 12 Dec 2026).
@@ -124,7 +126,7 @@ export async function subjectRoadmap({ cls, stream, sub }) {
         ${st.chapters?.length ? `<div class="rm__label">${L.chapters}${written < st.chapters.length ? ` <span class="t-3">· ${L.written(written, st.chapters.length)}</span>` : ''}</div><div class="rm__chips">${chips}</div>` : ''}
         ${list(L.learn, st.learn)}
         ${list(L.solve, st.solve)}
-        ${st.checkpoint ? `<div class="box box--tip rm__check"><div class="box__label">${icon('paper')} ${L.check}</div><p>${esc(st.checkpoint)}</p></div>` : ''}
+        ${st.checkpoint ? paperBox(st.checkpoint, { label: L.check, cls: 'rm__check' }) : ''}
         ${also ? `<div class="rm__label">${L.also}</div><div class="rm__chips">${also}</div>` : ''}
       </div>
     </li>`;
@@ -139,7 +141,7 @@ export async function subjectRoadmap({ cls, stream, sub }) {
       ${reached ? raw(`<div class="rm__progress mb-4"><div class="rm__bar" role="progressbar" aria-valuemin="0" aria-valuemax="${rm.stages.length}" aria-valuenow="${done.filter(Boolean).length}" aria-label="${esc(reached)}"><span style="width:${Math.round(100 * done.filter(Boolean).length / rm.stages.length)}%"></span></div><p class="t-footnote t-2 mt-2" style="margin-bottom:0">${esc(reached)} ${esc(L.how)}</p></div>`) : ''}
       ${rm?.how?.length ? raw(`<div class="card card--tint mb-4"><div class="t-headline">${L.howTitle}</div><ol class="rm__how">${rm.how.map((h) => `<li>${esc(h)}</li>`).join('')}</ol></div>`) : ''}
       ${stages ? raw(`<ol class="rm__stages">${stages}</ol>`) : emptyState({ icon: 'route', title: 'No roadmap yet' })}
-      ${rm?.paper ? raw(`<div class="card card--tint mt-6"><div class="t-headline">${icon('paper')} ${L.paper}</div><p class="t-footnote mt-2" style="margin-bottom:0">${esc(rm.paper)}</p></div>`) : ''}
+      ${rm?.paper ? raw(paperBox(rm.paper, { label: L.paper, cls: 'mt-6' })) : ''}
     </div>`,
   };
 }

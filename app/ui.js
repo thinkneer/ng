@@ -55,6 +55,12 @@ export function listItem({ href, title, sub, leading, leadingStyle, trailing, ch
   </${tag}>`);
 }
 
+/** A task to do on paper, shown the way a textbook shows "Try this" / "Think and reflect": a compact tinted box with a
+ *  coloured edge and a small label, never a big icon (admin decision, 13 Dec 2026). `text` is plain text (escaped here). */
+export function paperBox(text, { label = 'Try this on paper', cls = '' } = {}) {
+  return `<aside class="paperbox ${cls}" role="note"><div class="paperbox__label">${icon('paper', { size: 14 })} ${esc(label)}</div><p class="paperbox__text">${esc(text)}</p></aside>`;
+}
+
 export function emptyState({ icon: ic = 'sparkle', title, text, action }) {
   return html`<div class="empty">${raw(icon(ic))}<h2 class="t-headline" style="color:var(--text)">${title}</h2>${text ? html`<p class="t-subhead mt-2">${text}</p>` : ''}${action ? raw(action) : ''}</div>`;
 }
