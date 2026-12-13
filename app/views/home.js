@@ -63,6 +63,7 @@ export async function home() {
         ${lang ? listItem({ href: '#/languages', title: 'Language Foundations', sub: 'हिन्दी: वर्णमाला से रस तक, with a roadmap of where you have reached', leading: icon('layers'), leadingStyle: soft }) : ''}
         ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes, for all classes', leading: icon('book'), leadingStyle: soft })}
         ${listItem({ href: tool ? `#/mind/${tool.id}` : '#/mind', title: 'How to study', sub: tool ? `Today: ${tool.title} · ${tools.length} ideas, each with a task on paper` : 'Ideas that change how you study, each with a task on paper', leading: icon('mind'), leadingStyle: soft })}
+        ${store.get('session', null)?.role === 'admin' ? listItem({ href: '#/write', title: 'Writing', sub: 'Your own book: roadmap, chapters, ideas. Only you can see this', leading: icon('note'), leadingStyle: soft }) : ''}
         ${listItem({ href: '#/books', title: 'My books', sub: 'Read your own NCERT chapter PDF beside our notes', leading: icon('layers'), leadingStyle: soft })}
       </div>
       <p class="t-footnote t-3 mt-6">Opening another class here only lets you look around. Your class changes only when you tap “Make this my class” on its page.</p>`,

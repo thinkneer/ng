@@ -26,6 +26,7 @@ const L = {
   library: () => import('./library.js'),
   books: () => import('./books.js'),
   students: () => import('./students.js'),
+  write: () => import('./write.js'),
 };
 
 export const views = {
@@ -58,6 +59,7 @@ export const views = {
   library: lazy(L.library, 'library'),
   books: lazy(L.books, 'booksRoute'),
   students: lazy(L.students, 'students'),
+  write: lazy(L.write, 'write'),
   timetable: async (r, ctx) => { const m = await L.timetable(); return r.sub === 'setup' ? m.timetableSetup(r, ctx) : m.timetable(r, ctx); },
   'not-found': async () => ({
     title: 'Not found', tab: 'today',
