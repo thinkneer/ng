@@ -1,5 +1,28 @@
 {
  "$schema": "../../schemas/dictionary.schema.json",
  "letter": "y",
- "entries": []
+ "entries": [
+  {
+   "id": "yan-sandhi",
+   "word": "यण संधि",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "YAN SAN-dhi",
+   "short": "इ, उ, ऋ का दूसरे स्वर से पहले य, व, र बनना",
+   "senses": [
+    {
+     "meaning": "इ/ई, उ/ऊ या ऋ के बाद कोई दूसरा स्वर आए तो वे अपने ही स्थान के अंतःस्थ य, व, र में बदल जाते हैं: इति + आदि = इत्यादि।",
+     "example": "\"स्वागत\" (सु + आगत) यण संधि है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "antahsth",
+    "svar-sandhi"
+   ]
+  }
+ ]
 }

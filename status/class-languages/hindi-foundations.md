@@ -22,11 +22,11 @@ _A class for any reader (admin request, 12 Dec 2026: "in language first and fore
 | 1 वर्ण और ध्वनि | 1 | भाषा, बोली और लिपि | ✓ 12 Dec |
 | | 2 | वर्णमाला: स्वर और व्यंजन | ✓ 12 Dec |
 | | 3 | मात्रा, संयुक्ताक्षर और उच्चारण | ✓ 12 Dec |
-| 2 शब्द | 4 | संधि | next |
-| | 5 | समास | |
-| | 6 | उपसर्ग और प्रत्यय | |
-| | 7 | शब्द-भंडार: स्रोत और अर्थ (तत्सम, तद्भव, पर्यायवाची, विलोम) | |
-| 3 व्याकरण के नियम | 8 | संज्ञा, सर्वनाम और विशेषण | |
+| 2 शब्द | 4 | संधि | ✓ 12 Dec |
+| | 5 | समास | ✓ 12 Dec |
+| | 6 | उपसर्ग और प्रत्यय | ✓ 12 Dec |
+| | 7 | शब्द-भंडार: स्रोत और अर्थ (तत्सम, तद्भव, पर्यायवाची, विलोम) | ✓ 12 Dec |
+| 3 व्याकरण के नियम | 8 | संज्ञा, सर्वनाम और विशेषण | next |
 | | 9 | लिंग, वचन और कारक | |
 | | 10 | क्रिया, काल और वाच्य | |
 | | 11 | अव्यय | |
@@ -39,8 +39,9 @@ _A class for any reader (admin request, 12 Dec 2026: "in language first and fore
 
 ## Done
 - 12 Dec 2026, batch 1: class and app support (router, auth, data, schemas, migration `013_languages_class.sql`, smoke routes), Hindi roadmap with "where you have reached", Library and Home entry points; Step 1 complete: ch-01–03 with notes (≈1 750–1 850 words each), Must know, नियम-सार, 24 problems and 10–12 cards each; 35 Dictionary entries. build-index 0 warnings; content-check 0 FAIL / 0 WARN.
+- 12 Dec 2026, batch 2: Step 2 complete: ch-04 संधि, ch-05 समास, ch-06 उपसर्ग और प्रत्यय, ch-07 शब्द-भंडार, each with notes, Must know, नियम-सार, 24 problems and 11–12 cards; 62 more Dictionary entries (संधि and समास types, उपसर्ग, प्रत्यय, धातु, तत्सम, तद्भव, पर्यायवाची…). Some already link ahead (संज्ञा, क्रिया, विशेषण, अव्यय): ch-08 and ch-11 can reuse them. Quoted lines: Kabir, Rahim, Tulsi only. build-index 0 warnings; content-check 0 FAIL / 0 WARN.
 
 ## What's next
-- Step 2 (ch-04 संधि, ch-05 समास, ch-06 उपसर्ग-प्रत्यय, ch-07 शब्द-भंडार), then steps 3–6 in order, one step a batch.
+- Step 3 (ch-08 संज्ञा-सर्वनाम-विशेषण, ch-09 लिंग-वचन-कारक, ch-10 क्रिया-काल-वाच्य, ch-11 अव्यय), then steps 4–6 in order, one step a batch.
 - When ch-15 अलंकार and ch-16–17 छंद/रस are written, add `lines` notes in `data/library.json` that point back to them where a Library line shows the device.
 - English foundations: same plan, after the Hindi book is through step 3 or when the admin asks.

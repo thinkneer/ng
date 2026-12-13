@@ -1902,6 +1902,225 @@
    "related": [
     "halant"
    ]
+  },
+  {
+   "id": "sandhi-vichchhed",
+   "word": "संधि-विच्छेद",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "SAN-dhi vich-CHHED",
+   "short": "संधि से बने शब्द को मूल शब्दों में खोलना",
+   "senses": [
+    {
+     "meaning": "संधि से बने शब्द को वापस उन शब्दों में तोड़ना जिनसे वह बना है; जैसे सूर्योदय = सूर्य + उदय।",
+     "example": "\"हिमालय\" का संधि-विच्छेद है: हिम + आलय।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "दोनों हिस्से सचमुच शब्द होने चाहिए: विद्या + आलय, विद्या + लय नहीं।",
+   "related": [
+    "sandhi"
+   ]
+  },
+  {
+   "id": "svar-sandhi",
+   "word": "स्वर संधि",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "SVAR SAN-dhi",
+   "short": "जोड़ पर दो स्वरों के मिलने से होने वाली संधि",
+   "senses": [
+    {
+     "meaning": "जब पहले शब्द का अंतिम स्वर और दूसरे का पहला स्वर मिलकर बदल जाएँ; इसके पाँच भेद हैं: दीर्घ, गुण, वृद्धि, यण, अयादि।",
+     "example": "\"नरेश\" (नर + ईश) स्वर संधि है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "sandhi",
+    "gun-sandhi"
+   ]
+  },
+  {
+   "id": "samas",
+   "word": "समास",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAAS",
+   "short": "दो या अधिक शब्दों का बीच के शब्द छोड़कर एक होना",
+   "senses": [
+    {
+     "meaning": "दो या अधिक शब्द अपने बीच के जोड़ने वाले शब्द (का, और, के लिए…) छोड़कर एक नया छोटा शब्द बना लें; \"समास\" का अर्थ ही संक्षेप है।",
+     "example": "\"राजा का पुत्र\" समास से \"राजपुत्र\" बनता है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "समास अर्थ का मेल है, संधि ध्वनि का।",
+   "related": [
+    "samast-pad",
+    "samas-vigrah",
+    "sandhi"
+   ]
+  },
+  {
+   "id": "samast-pad",
+   "word": "समस्त पद",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAST PAD",
+   "short": "समास से बना नया शब्द",
+   "senses": [
+    {
+     "meaning": "समास से बना शब्द, जैसे राजपुत्र, माता-पिता, प्रतिदिन; इसके पहले हिस्से को पूर्वपद और दूसरे को उत्तरपद कहते हैं।",
+     "example": "\"गंगाजल\" एक समस्त पद है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "samas",
+    "purvapad",
+    "uttarpad"
+   ]
+  },
+  {
+   "id": "samas-vigrah",
+   "word": "समास-विग्रह",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "sa-MAAS VIG-rah",
+   "short": "समस्त पद को खोलकर छिपे शब्द लौटाना",
+   "senses": [
+    {
+     "meaning": "समस्त पद को उसके मूल शब्दों में खोलना, बीच का छिपा शब्द लौटाकर: राजपुत्र = राजा का पुत्र।",
+     "example": "\"चौराहा\" का विग्रह है: चार राहों का समाहार।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "विग्रह में \"+\" नहीं लगता; वह संधि-विच्छेद का निशान है।",
+   "related": [
+    "samas",
+    "sandhi-vichchhed"
+   ]
+  },
+  {
+   "id": "shabdansh",
+   "word": "शब्दांश",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "shab-DAANSH",
+   "short": "शब्द का ऐसा टुकड़ा जो अकेले नहीं बोला जाता",
+   "senses": [
+    {
+     "meaning": "शब्द का अंश या टुकड़ा, जैसे उपसर्ग और प्रत्यय, जो अपने-आप में पूरा शब्द नहीं, किसी शब्द से जुड़कर ही काम करता है।",
+     "example": "\"ता\", \"पन\", \"प्र\" शब्दांश हैं।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "upsarg",
+    "pratyay"
+   ]
+  },
+  {
+   "id": "sangya",
+   "word": "संज्ञा",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "SAN-gya",
+   "short": "किसी व्यक्ति, जगह, चीज़ या भाव का नाम",
+   "senses": [
+    {
+     "meaning": "वह शब्द जो किसी व्यक्ति, जगह, चीज़ या भाव का नाम बताए: मीरा, दिल्ली, किताब, ख़ुशी।",
+     "example": "\"गंगा बहती है\" में \"गंगा\" संज्ञा है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "visheshan",
+    "kriya"
+   ]
+  },
+  {
+   "id": "shabd-bhandar",
+   "word": "शब्द-भंडार",
+   "kind": "term",
+   "pos": "संज्ञा",
+   "say": "SHABD bhan-DAAR",
+   "short": "किसी भाषा या व्यक्ति के सारे शब्दों का ख़ज़ाना",
+   "senses": [
+    {
+     "meaning": "किसी भाषा के सारे शब्द, या किसी व्यक्ति को आने वाले सारे शब्द; पढ़ने से यह बढ़ता है।",
+     "example": "रोज़ अख़बार पढ़ने से शब्द-भंडार बढ़ता है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sankar-shabd",
+   "word": "संकर शब्द",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "SAN-kar SHABD",
+   "short": "दो भाषाओं के टुकड़ों से बना शब्द",
+   "senses": [
+    {
+     "meaning": "ऐसा शब्द जिसके टुकड़े दो अलग भाषाओं से आए हों: रेलगाड़ी (अंग्रेज़ी + हिन्दी), टिकटघर।",
+     "example": "\"सिनेमाघर\" एक संकर शब्द है।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "videshi"
+   ]
+  },
+  {
+   "id": "shrutisam",
+   "word": "श्रुतिसम-भिन्नार्थक",
+   "kind": "grammar",
+   "pos": "संज्ञा",
+   "say": "SHRU-ti-sam bhinn-AR-thak",
+   "short": "सुनने में एक जैसे, अर्थ में अलग शब्द",
+   "senses": [
+    {
+     "meaning": "ऐसे शब्द-जोड़े जो सुनने में लगभग एक जैसे हों पर अर्थ अलग हो: अनल-अनिल, दिन-दीन, ग्रह-गृह।",
+     "example": "\"सुत\" (बेटा) और \"सूत\" (धागा) श्रुतिसम-भिन्नार्थक हैं।",
+     "subject": "hindi-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "tip": "एक मात्रा की भूल से अर्थ बदल जाता है।",
+   "related": [
+    "anekarthi"
+   ]
   }
  ]
 }
