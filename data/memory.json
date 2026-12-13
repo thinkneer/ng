@@ -1,4 +1,76 @@
 {
+ "maths/ch-01": [
+  {
+   "id": "write-a-c",
+   "title": "The order of the quadrants",
+   "trick": "**Write a capital C**",
+   "meaning": [
+    "Your pen starts at the top right (I), sweeps over the top to the left (II), down to the bottom left (III) and ends at the bottom right (IV): **anticlockwise**."
+   ],
+   "prompt": "In which direction are the quadrants numbered, and where is Quadrant I?"
+  },
+  {
+   "id": "corridor-stairs",
+   "title": "Which number comes first?",
+   "trick": "**Along the corridor, then up the stairs**",
+   "meaning": [
+    "First move **along** (x, left or right), then **up or down** (y). $(x,y)$ is always in that order."
+   ],
+   "prompt": "In the pair (x, y), which move do you make first?"
+  },
+  {
+   "id": "across-up-pythagoras",
+   "title": "The distance formula is Pythagoras",
+   "trick": "**Across, up, Pythagoras**",
+   "meaning": [
+    "Find the change **across** ($x_2-x_1$) and the change **up** ($y_2-y_1$); square, add, take the square root."
+   ],
+   "prompt": "Which theorem gives the distance formula, and what are its two legs?"
+  },
+  {
+   "id": "hcf-humble-lcm-lavish",
+   "title": "Which powers go where?",
+   "trick": "**HCF is humble, LCM is lavish**",
+   "meaning": [
+    "**HCF**: only the common primes, each with its smallest power.",
+    "**LCM**: every prime that appears anywhere, each with its greatest power."
+   ],
+   "prompt": "Which primes and which powers make the HCF, and which make the LCM?"
+  },
+  {
+   "id": "proof-four-moves",
+   "title": "The four moves of the proof",
+   "trick": "**A S D C: Assume, Square, Divide twice, Contradict**",
+   "meaning": [
+    "**A**ssume it equals $\\dfrac ab$ with $a$, $b$ coprime.",
+    "**S**quare both sides.",
+    "**D**ivide twice: the prime divides $a$, then it divides $b$.",
+    "**C**ontradict \"coprime\" and conclude."
+   ],
+   "prompt": "What are the four moves in the proof that a square root is irrational?"
+  },
+  {
+   "id": "rst-self-swap-chain",
+   "title": "The three properties of a relation",
+   "trick": "**R S T** = **self, swap, chain**",
+   "meaning": [
+    "**R**eflexive: every element is related to it**self**, $(a,a)\\in R$.",
+    "**S**ymmetric: **swap** the pair and it is still there, $(a,b)\\Rightarrow(b,a)$.",
+    "**T**ransitive: a **chain** closes, $(a,b)$ and $(b,c)\\Rightarrow(a,c)$."
+   ],
+   "prompt": "What do reflexive, symmetric and transitive each ask you to check?"
+  },
+  {
+   "id": "one-one-onto-arrows",
+   "title": "One-one or onto? Look at the arrows",
+   "trick": "One-one: **no sharing**. Onto: **no one left out**.",
+   "meaning": [
+    "**One-one:** no two arrows land on the same element of the codomain.",
+    "**Onto:** no element of the codomain is left without an arrow, so range = codomain."
+   ],
+   "prompt": "In an arrow diagram, how do you spot one-one and onto?"
+  }
+ ],
  "science/ch-01": [
   {
    "id": "law-what-theory-why",
@@ -1312,51 +1384,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-01": [
-  {
-   "id": "hcf-humble-lcm-lavish",
-   "title": "Which powers go where?",
-   "trick": "**HCF is humble, LCM is lavish**",
-   "meaning": [
-    "**HCF**: only the common primes, each with its smallest power.",
-    "**LCM**: every prime that appears anywhere, each with its greatest power."
-   ],
-   "prompt": "Which primes and which powers make the HCF, and which make the LCM?"
-  },
-  {
-   "id": "proof-four-moves",
-   "title": "The four moves of the proof",
-   "trick": "**A S D C: Assume, Square, Divide twice, Contradict**",
-   "meaning": [
-    "**A**ssume it equals $\\dfrac ab$ with $a$, $b$ coprime.",
-    "**S**quare both sides.",
-    "**D**ivide twice: the prime divides $a$, then it divides $b$.",
-    "**C**ontradict \"coprime\" and conclude."
-   ],
-   "prompt": "What are the four moves in the proof that a square root is irrational?"
-  },
-  {
-   "id": "rst-self-swap-chain",
-   "title": "The three properties of a relation",
-   "trick": "**R S T** = **self, swap, chain**",
-   "meaning": [
-    "**R**eflexive: every element is related to it**self**, $(a,a)\\in R$.",
-    "**S**ymmetric: **swap** the pair and it is still there, $(a,b)\\Rightarrow(b,a)$.",
-    "**T**ransitive: a **chain** closes, $(a,b)$ and $(b,c)\\Rightarrow(a,c)$."
-   ],
-   "prompt": "What do reflexive, symmetric and transitive each ask you to check?"
-  },
-  {
-   "id": "one-one-onto-arrows",
-   "title": "One-one or onto? Look at the arrows",
-   "trick": "One-one: **no sharing**. Onto: **no one left out**.",
-   "meaning": [
-    "**One-one:** no two arrows land on the same element of the codomain.",
-    "**Onto:** no element of the codomain is left without an arrow, so range = codomain."
-   ],
-   "prompt": "In an arrow diagram, how do you spot one-one and onto?"
   }
  ],
  "maths/ch-02": [

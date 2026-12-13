@@ -1,0 +1,137 @@
+[
+ {
+  "id": "hook-city-grid",
+  "kind": "event",
+  "title": "Blocks east, blocks north",
+  "svg": "<svg viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"A city grid of streets with one crossing marked three blocks east and two blocks north of the centre\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"><path d=\"M30,20 V150 M60,20 V150 M90,20 V150 M150,20 V150 M180,20 V150 M210,20 V150 M20,30 H220 M20,55 H220 M20,110 H220 M20,135 H220\" stroke-width=\"0.6\"/><path d=\"M120,14 V156 M14,82 H226\" stroke-width=\"2.2\"/><path d=\"M120,82 H210 V30\" class=\"u\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><circle cx=\"210\" cy=\"30\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"165\" y=\"100\" text-anchor=\"middle\">3 east</text><text x=\"196\" y=\"66\" text-anchor=\"end\">2 north</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Harappan streets ran in a grid. Counting blocks east, then north, is a coordinate pair."
+ },
+ {
+  "id": "room-plan",
+  "kind": "figure",
+  "title": "A room on a grid",
+  "svg": "ref: notes#room-plan",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Start corner O(0, 0); across first, then up. The table foot is (4, 8)."
+ },
+ {
+  "id": "quadrants",
+  "kind": "figure",
+  "title": "The four quadrants",
+  "svg": "ref: notes#quadrants",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "1-mark"
+  ],
+  "back": "I (+, +), II (−, +), III (−, −), IV (+, −). On an axis: no quadrant."
+ },
+ {
+  "id": "write-a-c",
+  "kind": "mnemonic",
+  "title": "Write a capital C",
+  "svg": "<svg viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"Axes with a curved arrow sweeping anticlockwise like the letter C through quadrants I, II, III and IV\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,85 H220 M120,10 V160\" stroke-width=\"1\"/><path d=\"M175,45 A70,55 0 1 0 175,125\" class=\"u\" stroke-width=\"3\"/><path d=\"M165,121 L175,125 L168,133\" class=\"u\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\"><text x=\"190\" y=\"40\">I</text><text x=\"40\" y=\"40\">II</text><text x=\"40\" y=\"140\">III</text><text x=\"190\" y=\"140\">IV</text></g></svg>",
+  "stars": 2,
+  "back": "The pen goes I → II → III → IV: anticlockwise from the top right."
+ },
+ {
+  "id": "points-on-axes",
+  "kind": "formula",
+  "title": "Points on the axes",
+  "tex": "\\begin{gathered}x\\text{-axis: }(x,0)\\\\ y\\text{-axis: }(0,y)\\\\ \\text{origin: }(0,0)\\end{gathered}",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "\"5 units along the x-axis\" is (5, 0): it has not moved up."
+ },
+ {
+  "id": "ordered-pair",
+  "kind": "formula",
+  "title": "Order matters",
+  "tex": "\\begin{gathered}(2,5)\\neq(5,2)\\\\ (x,y)=(y,x)\\iff x=y\\end{gathered}",
+  "stars": 2,
+  "back": "Along the corridor (x), then up the stairs (y)."
+ },
+ {
+  "id": "axis-distance",
+  "kind": "formula",
+  "title": "Distance from an axis",
+  "tex": "\\begin{gathered}\\text{from x-axis: }|y|\\\\ \\text{from y-axis: }|x|\\end{gathered}",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "(−6, 4) is 4 from the x-axis and 6 from the y-axis."
+ },
+ {
+  "id": "parallel-distance",
+  "kind": "formula",
+  "title": "Same x or same y",
+  "tex": "\\begin{gathered}\\text{same }y:\\ |x_2-x_1|\\\\ \\text{same }x:\\ |y_2-y_1|\\end{gathered}",
+  "stars": 2,
+  "back": "From −4 up to 6 is 10 steps: 6 − (−4)."
+ },
+ {
+  "id": "distance-triangle",
+  "kind": "figure",
+  "title": "Across, up, Pythagoras",
+  "svg": "ref: notes#distance-triangle",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Across 6, up 8, so AB = √(36 + 64) = 10."
+ },
+ {
+  "id": "distance-formula",
+  "kind": "formula",
+  "title": "Distance formula",
+  "tex": "\\begin{gathered}AB=\\\\ \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\end{gathered}",
+  "legend": [
+   "x₂ − x₁ = change across",
+   "y₂ − y₁ = change up"
+  ],
+  "stars": 3,
+  "tags": [
+   "2-mark"
+  ],
+  "back": "From the origin: √(x² + y²). Keep brackets round negatives."
+ },
+ {
+  "id": "closest-point",
+  "kind": "figure",
+  "title": "The shortest way to a line",
+  "svg": "<svg viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"Point A above a line; the perpendicular to the line is shorter than a slanted path\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M15,140 H225\" stroke-width=\"1.5\"/><path d=\"M80,40 V140\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M80,40 L190,140\" stroke-dasharray=\"5 3\"/><path d=\"M80,128 H92 V140\" stroke-width=\"1\"/><circle cx=\"80\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"70\" y=\"36\" text-anchor=\"end\">A</text><text x=\"68\" y=\"96\" text-anchor=\"end\">shortest</text><text x=\"150\" y=\"86\">longer</text></g></svg>",
+  "stars": 1,
+  "back": "Straight down is shortest, so the distance of (x, y) from the x-axis is |y|."
+ },
+ {
+  "id": "reflections",
+  "kind": "formula",
+  "title": "Reflection in an axis",
+  "tex": "\\begin{gathered}\\text{in y-axis: }(-x,y)\\\\ \\text{in x-axis: }(x,-y)\\end{gathered}",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Lengths stay the same; only the side changes."
+ },
+ {
+  "id": "square-test",
+  "kind": "formula",
+  "title": "Is it a square?",
+  "tex": "\\begin{gathered}4\\text{ equal sides}\\\\ +\\ 2\\text{ equal diagonals}\\end{gathered}",
+  "stars": 2,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Equal sides alone give only a rhombus."
+ }
+]

@@ -1,0 +1,688 @@
+[
+ {
+  "id": "maths9-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The point $(-4,\\,7)$ lies in",
+  "options": [
+   "Quadrant I",
+   "Quadrant II",
+   "Quadrant III",
+   "Quadrant IV"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $x$ is negative and $y$ is positive: $(-,+)$ is Quadrant II.",
+  "stars": 3,
+  "topic": "Quadrants",
+  "hint": "Look at the signs: $(-,+)$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The point $(0,\\,-3)$ lies",
+  "options": [
+   "in Quadrant III",
+   "in Quadrant IV",
+   "on the x-axis",
+   "on the y-axis"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Its x-coordinate is 0, so it has not moved left or right: it is on the y-axis, 3 units below O.",
+  "stars": 3,
+  "topic": "Points on the axes",
+  "hint": "Which coordinate is zero?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The x-coordinate of every point on the y-axis is",
+  "options": [
+   "$0$",
+   "$1$",
+   "equal to its y-coordinate",
+   "any number"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** A point on the y-axis is at zero distance from the y-axis, so $x=0$; it has the form $(0,y)$.",
+  "stars": 3,
+  "topic": "Points on the axes",
+  "hint": "How far is such a point from the y-axis?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The distance of the point $(-8,\\,6)$ from the origin is",
+  "options": [
+   "$2$ units",
+   "$10$ units",
+   "$14$ units",
+   "$100$ units"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\sqrt{(-8)^2+6^2}=\\sqrt{100}=10$ units.",
+  "stars": 3,
+  "topic": "Distance formula",
+  "hint": "Use $\\sqrt{x^2+y^2}$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q05",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The distance of the point $(5,\\,-12)$ from the x-axis is",
+  "options": [
+   "$5$ units",
+   "$-12$ units",
+   "$12$ units",
+   "$13$ units"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The distance from the x-axis is the size of the y-coordinate: $|-12|=12$ units. (13 is the distance from the origin.)",
+  "stars": 2,
+  "topic": "Distance from an axis",
+  "hint": "Distance from the x-axis is $|y|$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q06",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The image of the point $(-2,\\,5)$ when it is reflected in the x-axis is",
+  "options": [
+   "$(2,\\,5)$",
+   "$(-2,\\,-5)$",
+   "$(2,\\,-5)$",
+   "$(5,\\,-2)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Reflection in the x-axis keeps $x$ and changes the sign of $y$: $(-2,-5)$.",
+  "stars": 2,
+  "topic": "Reflections",
+  "hint": "Which coordinate changes sign in the x-axis?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q07",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The points $(a,\\,b)$ and $(b,\\,a)$ are the same point when",
+  "options": [
+   "$a=0$",
+   "$b=0$",
+   "$a=b$",
+   "$a=-b$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $(a,b)$ is an ordered pair; swapping gives the same point only when both numbers are equal.",
+  "stars": 2,
+  "topic": "Ordered pairs",
+  "hint": "Order matters unless the numbers are equal.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q08",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The distance between $(-3,\\,2)$ and $(5,\\,2)$ is",
+  "options": [
+   "$2$ units",
+   "$4$ units",
+   "$8$ units",
+   "$\\sqrt{68}$ units"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Same $y$, so the distance is $|5-(-3)|=8$ units.",
+  "stars": 2,
+  "topic": "Distance parallel to an axis",
+  "hint": "Same y-coordinate: subtract the x-coordinates.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q09",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these points lies in Quadrant IV?",
+  "options": [
+   "$(-3,\\,1)$",
+   "$(3,\\,-1)$",
+   "$(-3,\\,-1)$",
+   "$(0,\\,-1)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Quadrant IV is $(+,-)$. $(0,-1)$ is on the y-axis, in no quadrant.",
+  "stars": 2,
+  "topic": "Quadrants",
+  "hint": "Quadrant IV: x positive, y negative.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q10",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The point $(-3,\\,0)$ lies in Quadrant II.<br>**Reason (R):** Points in Quadrant II have a negative x-coordinate and a positive y-coordinate.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $(-3,0)$ has $y=0$, so it lies **on the x-axis**, in no quadrant: A is false. R is the correct sign rule for Quadrant II.",
+  "stars": 2,
+  "topic": "Quadrants",
+  "hint": "Is $y=0$ positive?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q11",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The distance between $(1,\\,2)$ and $(4,\\,6)$ is 5 units.<br>**Reason (R):** The distance between $(x_1,y_1)$ and $(x_2,y_2)$ is $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $\\sqrt{3^2+4^2}=5$; the distance formula in R is exactly how A is found.",
+  "stars": 2,
+  "topic": "Distance formula",
+  "hint": "Work out A with the formula in R.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q12",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Reflecting a triangle in the y-axis does not change the lengths of its sides.<br>**Reason (R):** Reflection in the y-axis changes $(x,\\,y)$ to $(x,\\,-y)$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true (squaring removes the sign change). R is false: reflection in the y-axis gives $(-x,\\,y)$; $(x,-y)$ is the x-axis rule.",
+  "stars": 2,
+  "topic": "Reflections",
+  "hint": "Which coordinate does the y-axis mirror flip?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q13",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the quadrant, or the axis, on which each point lies: $A(-2,\\,4)$, $B(3,\\,-1)$, $C(-1,\\,0)$, $D(-5,\\,-5)$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n- $A(-2,4)$: signs $(-,+)$, so <u>Quadrant II</u>.\n- $B(3,-1)$: signs $(+,-)$, so <u>Quadrant IV</u>.\n- $C(-1,0)$: <mark>$y=0$, so it lies on the x-axis</mark> (no quadrant).\n- $D(-5,-5)$: signs $(-,-)$, so <u>Quadrant III</u>.\n\n:::tip Your answer must contain\n- the signs of each point\n- \"on the x-axis\" for C, not a quadrant\n:::\n\n**Marks are lost for:** giving C a quadrant.",
+  "scheme": [
+   {
+    "step": "A: Quadrant II",
+    "marks": 0.5
+   },
+   {
+    "step": "B: Quadrant IV",
+    "marks": 0.5
+   },
+   {
+    "step": "C: on the x-axis",
+    "marks": 0.5
+   },
+   {
+    "step": "D: Quadrant III",
+    "marks": 0.5
+   }
+  ],
+  "stars": 3,
+  "topic": "Quadrants",
+  "hint": "Write the signs $(\\pm,\\pm)$ first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q14",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find the distance between $P(-5,\\,7)$ and $Q(-1,\\,3)$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $P(-5,7)$, $Q(-1,3)$.<br>**To find:** $PQ$.\n\n**Formula:** $PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$\n\n**Solution:**\n\n$$PQ=\\sqrt{(-1-(-5))^2+(3-7)^2}$$\n\n$$=\\sqrt{4^2+(-4)^2}=\\sqrt{32}$$\n\n$$\\boxed{PQ=4\\sqrt2\\approx5.66\\text{ units}}$$\n\n<mark>$-1-(-5)=4$</mark>: keep the bracket.\n\n:::tip Your answer must contain\n- the formula\n- the bracket round $-5$\n- \"units\"\n:::\n\n**Marks are lost for:** writing $-1-5=-6$.",
+  "scheme": [
+   {
+    "step": "Formula with values, brackets kept",
+    "marks": 1
+   },
+   {
+    "step": "$\\sqrt{32}=4\\sqrt2$ units",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Distance formula",
+  "hint": "Change in x is $-1-(-5)$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q15",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Three corners of a rectangle are $(-2,\\,1)$, $(4,\\,1)$ and $(4,\\,5)$. Find the fourth corner and the area of the rectangle.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n$(-2,1)$ and $(4,1)$ share $y=1$: the bottom side. $(4,1)$ and $(4,5)$ share $x=4$: the right side.\n\nThe fourth corner is above $(-2,1)$ at height 5: $\\boxed{(-2,\\,5)}$.\n\nLength $=|4-(-2)|=6$, width $=5-1=4$, so <mark>area $=6\\times4=24$ square units</mark>.\n\n:::tip Your answer must contain\n- which corners share a coordinate\n- length and width\n- square units\n:::\n\n**Marks are lost for:** length $4-2=2$ (bracket dropped).",
+  "scheme": [
+   {
+    "step": "Fourth corner $(-2,5)$",
+    "marks": 1
+   },
+   {
+    "step": "Area 24 square units",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Planning with coordinates",
+  "hint": "Corners share x or y in pairs.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q16",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find the points on the x-axis that are 5 units from $A(3,\\,4)$.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nA point on the x-axis is $P(x,0)$. Then\n\n$$AP^2=(x-3)^2+(0-4)^2=25$$\n\n$$(x-3)^2=9,\\ \\text{so } x-3=\\pm3$$\n\n$x=6$ or $x=0$: <mark>$\\boxed{P(6,\\,0)\\text{ or }P(0,\\,0)}$</mark>.\n\nCheck: $(0,0)$ is $\\sqrt{9+16}=5$ from A.\n\n:::tip Your answer must contain\n- the point written as $(x,0)$\n- both answers, from $\\pm3$\n:::\n\n**Marks are lost for:** giving only one point.",
+  "scheme": [
+   {
+    "step": "$(x-3)^2+16=25$ set up",
+    "marks": 1
+   },
+   {
+    "step": "Both points $(6,0)$ and $(0,0)$",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Distance formula",
+  "hint": "On the x-axis a point is $(x,\\,0)$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q17",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "In a city, crossings are named by counting streets out from two main roads that cross at the centre: (2, 5) means the 2nd street from one main road and the 5th from the other. How many crossings can be called (2, 5)? How do coordinates with signs fix this?",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nCounting outwards works in all four directions, so <u>four crossings</u>, one in each quadrant, can be called (2, 5).\n\nWith signs they become <mark>$(2,5)$, $(-2,5)$, $(-2,-5)$ and $(2,-5)$</mark>: four different points, because the sign tells the side of each main road.\n\n:::tip Your answer must contain\n- the number four\n- the four signed pairs\n:::\n\n**Marks are lost for:** saying \"one\" or forgetting the signs.",
+  "scheme": [
+   {
+    "step": "Four crossings, one per quadrant",
+    "marks": 1
+   },
+   {
+    "step": "Signed pairs written",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Ordered pairs and signs",
+  "hint": "Count east or west, and north or south.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q18",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Find the lengths of the sides of the triangle with vertices $A(1,\\,1)$, $B(4,\\,5)$ and $C(7,\\,1)$. What kind of triangle is it? Find its perimeter.",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n**Formula:** $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$\n\n$$AB=\\sqrt{3^2+4^2}=5$$\n\n$$BC=\\sqrt{3^2+(-4)^2}=5$$\n\n$$AC=|7-1|=6$$\n\n<mark>$AB=BC=5$, so the triangle is isosceles</mark>.\n\n$$\\boxed{\\text{Perimeter}=5+5+6=16\\text{ units}}$$\n\n:::tip Your answer must contain\n- all three sides\n- the reason for \"isosceles\"\n- perimeter with units\n:::\n\n**Marks are lost for:** naming the triangle without showing two equal sides.",
+  "scheme": [
+   {
+    "step": "$AB=5$ and $BC=5$",
+    "marks": 1
+   },
+   {
+    "step": "$AC=6$",
+    "marks": 1
+   },
+   {
+    "step": "Isosceles; perimeter 16 units",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Distance formula",
+  "hint": "A and C have the same y.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q19",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Show that $A(-1,\\,-1)$, $B(2,\\,3)$ and $C(6,\\,0)$ are the vertices of a right-angled triangle. At which vertex is the right angle?",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n$$AB^2=3^2+4^2=25$$\n\n$$BC^2=4^2+(-3)^2=25$$\n\n$$AC^2=7^2+1^2=50$$\n\n<mark>$AB^2+BC^2=25+25=50=AC^2$</mark>, so by the <u>converse of the Baudhāyana–Pythagoras theorem</u> the triangle is right-angled, with the right angle opposite the longest side $AC$, that is, at $\\boxed{B}$.\n\n(It is also isosceles: $AB=BC=5$.)\n\n:::tip Your answer must contain\n- all three squared sides\n- the check $AB^2+BC^2=AC^2$\n- the vertex B named\n:::\n\n**Marks are lost for:** putting the right angle at the wrong vertex.",
+  "scheme": [
+   {
+    "step": "Three squared sides",
+    "marks": 1.5
+   },
+   {
+    "step": "$AB^2+BC^2=AC^2$ shown",
+    "marks": 1
+   },
+   {
+    "step": "Right angle at B",
+    "marks": 0.5
+   }
+  ],
+  "stars": 2,
+  "topic": "Distance formula",
+  "hint": "Compare the biggest square with the sum of the other two.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q20",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Triangle $PQR$ has $P(1,\\,2)$, $Q(4,\\,2)$ and $R(4,\\,6)$. Write the coordinates of its image $P'Q'R'$ in the x-axis, and show that $PR=P'R'$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nReflection in the x-axis: $(x,y)\\to(x,-y)$.\n\n<mark>$P'(1,-2)$, $Q'(4,-2)$, $R'(4,-6)$</mark>\n\n$$PR=\\sqrt{3^2+4^2}=5$$\n\n$$P'R'=\\sqrt{3^2+(-4)^2}=5$$\n\nSo $\\boxed{PR=P'R'=5\\text{ units}}$: <u>reflection keeps lengths</u>.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 200 150\" role=\"img\" aria-label=\"Triangle above the x-axis and its mirror image below\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,75 H190 M30,140 V10\" stroke-width=\"1\"/><path d=\"M45,55 L90,55 L90,15 Z\" class=\"u\"/><path d=\"M45,95 L90,95 L90,135 Z\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"40\" y=\"50\" text-anchor=\"end\">P</text><text x=\"96\" y=\"58\">Q</text><text x=\"96\" y=\"18\">R</text><text x=\"40\" y=\"104\" text-anchor=\"end\">P′</text><text x=\"96\" y=\"100\">Q′</text><text x=\"96\" y=\"140\">R′</text><text x=\"186\" y=\"70\" text-anchor=\"end\">x</text></g></svg><figcaption>The x-axis is the mirror.</figcaption></figure>\n\n:::tip Your answer must contain\n- all three images\n- both lengths worked out\n:::\n\n**Marks are lost for:** changing the sign of x instead of y.",
+  "scheme": [
+   {
+    "step": "Images $P'(1,-2)$, $Q'(4,-2)$, $R'(4,-6)$",
+    "marks": 1.5
+   },
+   {
+    "step": "$PR=5$",
+    "marks": 0.5
+   },
+   {
+    "step": "$P'R'=5$, so equal",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Reflections",
+  "hint": "In the x-axis only $y$ changes sign.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q21",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Show that $A(7,\\,1)$, $B(-5,\\,5)$ and $C(1,\\,-7)$ lie on a circle with centre $O(0,\\,0)$. Find its radius, and say whether $D(-6,\\,3)$ lies inside, on or outside the circle.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$$OA=\\sqrt{49+1}=\\sqrt{50}$$\n\n$$OB=\\sqrt{25+25}=\\sqrt{50}$$\n\n$$OC=\\sqrt{1+49}=\\sqrt{50}$$\n\n<mark>All three are $\\sqrt{50}$ from O</mark>, so they lie on a circle with centre O and radius $\\boxed{\\sqrt{50}=5\\sqrt2\\approx7.07\\text{ units}}$.\n\n$OD=\\sqrt{36+9}=\\sqrt{45}<\\sqrt{50}$, so D lies <u>inside</u> the circle.\n\n:::tip Your answer must contain\n- three distances from O\n- the radius\n- the comparison for D\n:::\n\n**Marks are lost for:** comparing $\\sqrt{45}$ with 50 instead of $\\sqrt{50}$.",
+  "scheme": [
+   {
+    "step": "$OA=OB=OC=\\sqrt{50}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Radius $5\\sqrt2$",
+    "marks": 0.5
+   },
+   {
+    "step": "D inside, with reason",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Circles from coordinates",
+  "hint": "A point is on the circle if its distance from O equals the radius.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q22",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Find the point on the y-axis that is equidistant from $A(-4,\\,1)$ and $B(2,\\,5)$.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Given:** $A(-4,1)$, $B(2,5)$.<br>**To find:** $P(0,y)$ with $PA=PB$.\n\n**Solution:** equate the squares (no square roots needed):\n\n$$\\begin{aligned}&(0+4)^2+(y-1)^2\\\\&=(0-2)^2+(y-5)^2\\end{aligned}$$\n\n$$\\begin{aligned}&16+y^2-2y+1\\\\&=4+y^2-10y+25\\end{aligned}$$\n\n$$8y=12,\\ \\ y=1.5$$\n\n$$\\boxed{P(0,\\,1.5)}$$\n\nCheck: <mark>$PA^2=16+0.25=16.25=4+12.25=PB^2$</mark>.\n\n:::tip Your answer must contain\n- the point written as $(0,y)$\n- $PA^2=PB^2$\n- a check\n:::\n\n**Marks are lost for:** expanding $(y-5)^2$ as $y^2+25$.",
+  "scheme": [
+   {
+    "step": "$P(0,y)$ and $PA^2=PB^2$ set up",
+    "marks": 1
+   },
+   {
+    "step": "Expanded and simplified to $8y=12$",
+    "marks": 1
+   },
+   {
+    "step": "$P(0,1.5)$",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Distance formula",
+  "hint": "A point on the y-axis is $(0,\\,y)$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q23",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Plot $A(-1,\\,2)$, $B(3,\\,-1)$, $C(6,\\,3)$ and $D(2,\\,6)$ on a graph. Show that $ABCD$ is a square and find its perimeter and area.",
+  "model_answer": "*How much to write: about 12 lines and a graph · 8 minutes.*\n\n**Plot:** axes with 1 cm = 1 unit, the four points labelled and joined in order.\n\n**Sides:**\n\n$$AB=\\sqrt{4^2+(-3)^2}=5$$\n\n$$BC=\\sqrt{3^2+4^2}=5$$\n\n$$CD=\\sqrt{(-4)^2+3^2}=5$$\n\n$$DA=\\sqrt{(-3)^2+(-4)^2}=5$$\n\n**Diagonals:**\n\n$$AC=\\sqrt{7^2+1^2}=\\sqrt{50}$$\n\n$$BD=\\sqrt{(-1)^2+7^2}=\\sqrt{50}$$\n\n<mark>Four equal sides and equal diagonals, so ABCD is a square.</mark>\n\nPerimeter $=4\\times5=20$ units; $\\boxed{\\text{Area}=5^2=25\\text{ square units}}$.\n\n:::tip Your answer must contain\n- a labelled plot\n- all four sides\n- both diagonals\n- the reason in words\n- perimeter and area with units\n:::\n\n**Marks are lost for:** stopping after the sides (that proves only a rhombus).",
+  "scheme": [
+   {
+    "step": "Points plotted and joined",
+    "marks": 1
+   },
+   {
+    "step": "Four sides, each 5",
+    "marks": 1.5
+   },
+   {
+    "step": "Both diagonals $\\sqrt{50}$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion with reason",
+    "marks": 0.5
+   },
+   {
+    "step": "Perimeter 20, area 25",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Naming shapes",
+  "hint": "Sides first, then diagonals.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q24",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stem": "A room is 16 ft by 12 ft. On a plan, its bottom-left corner is the origin, the 16 ft wall is along the x-axis, and 1 unit = 1 ft. (i) The door runs from $(11,\\,0)$ to $(14,\\,0)$. How wide is it? (ii) A study table has feet at $(1,\\,8)$, $(5,\\,8)$ and $(5,\\,10)$. Find the fourth foot and the table's size. (iii) How far is the table foot $(5,\\,8)$ from the door hinge at $(14,\\,0)$, in a straight line? (iv) Where is the centre of the room?",
+  "model_answer": "*How much to write: about 10 lines and a sketch · 7 minutes.*\n\n**(i)** Same $y$, so width $=14-11=\\boxed{3\\text{ ft}}$.\n\n**(ii)** $(1,8)$, $(5,8)$ share $y=8$; $(5,8)$, $(5,10)$ share $x=5$. Fourth foot $\\boxed{(1,\\,10)}$. Size: $5-1=4$ ft by $10-8=2$ ft.\n\n**(iii)**\n\n$$d=\\sqrt{(14-5)^2+(0-8)^2}$$\n\n$$=\\sqrt{81+64}=\\sqrt{145}\\approx12.0\\text{ ft}$$\n\n**(iv)** Centre = half of each side: <mark>$(8,\\,6)$</mark>.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 220 170\" role=\"img\" aria-label=\"Sketch of a 16 by 12 foot room with the table near the top left and the door on the bottom wall\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,150 H180 V30 H20 Z\"/><rect x=\"30\" y=\"50\" width=\"40\" height=\"20\" class=\"u\"/><path d=\"M130,150 H160\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M70,70 L160,150\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"50\" y=\"44\" text-anchor=\"middle\">table</text><text x=\"145\" y=\"164\" text-anchor=\"middle\">door</text><text x=\"16\" y=\"164\" text-anchor=\"end\">O</text><text x=\"128\" y=\"104\">√145</text></g></svg><figcaption>Not to scale.</figcaption></figure>\n\n:::tip Your answer must contain\n- each part labelled\n- the fourth foot with reason\n- the distance formula for (iii)\n- ft as the unit\n:::\n\n**Marks are lost for:** subtracting coordinates of different points in (ii).",
+  "scheme": [
+   {
+    "step": "(i) 3 ft",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Fourth foot $(1,10)$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Size 4 ft by 2 ft",
+    "marks": 0.5
+   },
+   {
+    "step": "(iii) $\\sqrt{145}\\approx12$ ft",
+    "marks": 1.5
+   },
+   {
+    "step": "(iv) Centre $(8,6)$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Planning with coordinates",
+  "hint": "Same $y$ along one side, same $x$ along the other.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q25",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stem": "**The town map.** A town is drawn on a grid with the crossing of its two main roads at the origin; 1 unit is 100 m, east and north are positive. The school is at $S(3,\\,2)$, the library at $L(-1,\\,-1)$ and the hospital at $H(3,\\,-4)$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In which quadrant is the library?",
+    "marks": 1,
+    "model_answer": "Quadrant III (both coordinates negative).",
+    "scheme": [
+     {
+      "step": "Quadrant III",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the straight-line distance from the school to the library, in metres.",
+    "marks": 1,
+    "model_answer": "$\\sqrt{4^2+3^2}=5$ units $=500$ m.",
+    "scheme": [
+     {
+      "step": "5 units = 500 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "The hospital is due south of the school. How far apart are they? **OR** Write the image of the school in the x-axis and say which place is nearer to it, the library or the hospital.",
+    "marks": 2,
+    "model_answer": "Same $x$: $|2-(-4)|=6$ units $=600$ m.<br>**OR:** image $(3,-2)$; to H: $2$ units; to L: $\\sqrt{16+1}=\\sqrt{17}\\approx4.1$ units, so the hospital is nearer.",
+    "scheme": [
+     {
+      "step": "Same x noticed, $|2-(-4)|$ (OR: image $(3,-2)$)",
+      "marks": 1
+     },
+     {
+      "step": "600 m (OR: hospital nearer, with both distances)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 7 lines · 6 minutes in all.*\n\n**(i)** $L(-1,-1)$: signs $(-,-)$, so <u>Quadrant III</u>.\n\n**(ii)** $SL=\\sqrt{(3-(-1))^2+(2-(-1))^2}=\\sqrt{16+9}=5$ units $=\\boxed{500\\text{ m}}$.\n\n**(iii)** <mark>Same x-coordinate, so the distance is the difference of y</mark>: $|2-(-4)|=6$ units $=\\boxed{600\\text{ m}}$.\n\n**OR:** image of S in the x-axis is $(3,-2)$; distance to H $=|-2-(-4)|=2$; to L $=\\sqrt{4^2+(-1)^2}=\\sqrt{17}$; the hospital is nearer.\n\n:::tip Your answer must contain\n- signs for the quadrant\n- units turned into metres\n- the bracket in $2-(-4)$\n:::\n\n**Marks are lost for:** giving 200 m in (iii) by writing $2-4$.",
+  "stars": 3,
+  "topic": "Distance and quadrants",
+  "hint": "Same x-coordinate means a vertical segment.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q26",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Icons on a screen.** A screen is 800 pixels wide and 600 high, with the origin at its bottom-left corner. Icon 1 is a circle of radius 120 pixels centred at $A(150,\\,100)$. Icon 2 is a circle of radius 150 centred at $B(400,\\,300)$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Does any part of icon 1 go off the screen? Give a reason.",
+    "marks": 1,
+    "model_answer": "Yes: its centre is only 100 above the bottom edge but its radius is 120, so 20 pixels are cut off at the bottom.",
+    "scheme": [
+     {
+      "step": "Yes, 20 px off the bottom, with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the distance between the centres.",
+    "marks": 1,
+    "model_answer": "$\\sqrt{250^2+200^2}=\\sqrt{102\\,500}\\approx320.2$ pixels.",
+    "scheme": [
+     {
+      "step": "About 320.2 pixels",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Do the two icons overlap? Explain.",
+    "marks": 2,
+    "model_answer": "Sum of radii $=270<320.2$, so there is a gap of about 50 pixels: they do not overlap.",
+    "scheme": [
+     {
+      "step": "Sum of radii 270 compared with 320.2",
+      "marks": 1
+     },
+     {
+      "step": "No overlap (gap about 50 px)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 6 minutes in all.*\n\n**(i)** Bottom edge is $y=0$; the centre is at $y=100$ but the radius is 120, so <u>20 pixels go below the screen</u>. (Left edge: $150>120$, fine.)\n\n**(ii)** $AB=\\sqrt{(400-150)^2+(300-100)^2}=\\sqrt{62\\,500+40\\,000}\\approx\\boxed{320.2\\text{ px}}$\n\n**(iii)** <mark>Two circles meet only if the centres are at most (sum of radii) apart.</mark> $120+150=270<320.2$, so they <u>do not overlap</u>.\n\n:::tip Your answer must contain\n- both edges checked in (i)\n- the distance between centres\n- the comparison with the sum of radii\n:::\n\n**Marks are lost for:** comparing the distance with one radius only.",
+  "stars": 2,
+  "topic": "Circles from coordinates",
+  "hint": "Compare distances with radii.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stem": "**A famous problem.** A house is at $A(1,\\,3)$ and a water tank at $B(9,\\,5)$; the river runs along the x-axis (1 unit = 100 m). Someone walks from the house to the river, fills a bucket at $P(x,\\,0)$, then walks to the tank. (i) Find the total walk for $P(1,\\,0)$ and for $P(5,\\,0)$. (ii) Write $B'$, the image of B in the x-axis, and explain why $AP+PB=AP+PB'$. (iii) Hence find the best point P and the shortest walk.",
+  "model_answer": "*How much to write: about 12 lines and a sketch · 9 minutes.*\n\n**(i)** $P(1,0)$: $AP=3$, $PB=\\sqrt{8^2+5^2}=\\sqrt{89}\\approx9.43$; total $\\approx12.43$ units.\n\n$P(5,0)$: $AP=\\sqrt{16+9}=5$, $PB=\\sqrt{16+25}=\\sqrt{41}\\approx6.40$; total $\\approx11.40$ units.\n\n**(ii)** $B'(9,-5)$. P is on the mirror, so <u>$PB=PB'$</u> (reflection keeps lengths). So the walk $AP+PB$ equals $AP+PB'$.\n\n**(iii)** <mark>$AP+PB'$ is shortest when A, P, B′ are on one straight line.</mark> From $A(1,3)$ to $B'(9,-5)$ the line drops 8 while moving 8 across, so it falls 1 for each 1 across and meets the x-axis after 3 across: $\\boxed{P(4,\\,0)}$.\n\nShortest walk $=AB'=\\sqrt{8^2+8^2}=8\\sqrt2\\approx11.31$ units $\\approx1131$ m.\n\nCheck: $AP=\\sqrt{18}\\approx4.24$, $PB=\\sqrt{50}\\approx7.07$, sum $11.31$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 260 170\" role=\"img\" aria-label=\"House A above the river, tank B above it, image B prime below; the straight line from A to B prime meets the river at P\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,85 H230\" class=\"u\" stroke-width=\"2\"/><path d=\"M40,55 L100,85 L200,35\"/><path d=\"M100,85 L200,135\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\"><circle cx=\"40\" cy=\"55\" r=\"3\"/><circle cx=\"200\" cy=\"35\" r=\"3\"/><circle cx=\"200\" cy=\"135\" r=\"3\"/><circle cx=\"100\" cy=\"85\" r=\"3\" fill=\"#E0B400\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"34\" y=\"48\" text-anchor=\"end\">A(1, 3)</text><text x=\"206\" y=\"30\">B(9, 5)</text><text x=\"206\" y=\"148\">B′(9, −5)</text><text x=\"100\" y=\"102\" text-anchor=\"middle\">P(4, 0)</text><text x=\"226\" y=\"80\" text-anchor=\"end\">river</text></g></svg><figcaption>Reflect the tank; the straight line to its image is the shortest walk.</figcaption></figure>\n\n:::tip Your answer must contain\n- both trial walks\n- the image $B'(9,-5)$ and why $PB=PB'$\n- P where the straight line meets the axis\n- the shortest length\n:::\n\n**Marks are lost for:** choosing the midpoint (5, 0) without checking.",
+  "scheme": [
+   {
+    "step": "(i) Both totals, 12.43 and 11.40",
+    "marks": 1.5
+   },
+   {
+    "step": "(ii) $B'(9,-5)$ and $PB=PB'$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Straight-line idea",
+    "marks": 0.5
+   },
+   {
+    "step": "(iii) $P(4,0)$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Shortest walk $8\\sqrt2\\approx11.31$",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "First principles: reflection and distance",
+  "hint": "Reflect B in the river; a straight line is the shortest path.",
+  "label": "NCERT-based"
+ }
+]

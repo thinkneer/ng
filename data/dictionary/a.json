@@ -109,6 +109,46 @@
    "use": "Title or opening line for an article or speech on inclusion, the Paralympics or the International Day of Persons with Disabilities (3 December)."
   },
   {
+   "id": "abscissa",
+   "word": "abscissa",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ab-SIS-uh",
+   "short": "the x-coordinate of a point",
+   "senses": [
+    {
+     "meaning": "Another name for the x-coordinate: the signed distance of a point from the y-axis.",
+     "example": "The abscissa of (−4, 9) is −4.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "ordinate"
+   ]
+  },
+  {
+   "id": "absolute-value",
+   "word": "absolute value",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AB-suh-loot VAL-yoo",
+   "short": "the size of a number without its sign, written |x|",
+   "senses": [
+    {
+     "meaning": "The size of a number with its sign dropped, written between two bars. It is used for distances, which are never negative.",
+     "example": "|−7| = 7 and |7| = 7, so −7 and 7 are both 7 units from 0.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "|a − b| is the same as |b − a|, so the order of subtraction does not matter for a distance."
+  },
+  {
    "id": "acceleration",
    "word": "acceleration",
    "kind": "term",
@@ -1137,6 +1177,31 @@
    ],
    "related": [
     "heterotroph"
+   ]
+  },
+  {
+   "id": "axis",
+   "word": "axis (plural axes)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AK-sis (AK-seez)",
+   "short": "a fixed number line used to measure positions",
+   "senses": [
+    {
+     "meaning": "One of the two perpendicular number lines of the coordinate plane: the horizontal x-axis or the vertical y-axis.",
+     "example": "Every point on the x-axis has y-coordinate 0.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "forms": [
+    "axes"
+   ],
+   "related": [
+    "origin",
+    "quadrant"
    ]
   },
   {

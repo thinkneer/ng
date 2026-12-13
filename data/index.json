@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "classes": [
     {
       "id": "9",
@@ -16,9 +16,352 @@
               "id": "maths",
               "name": "Mathematics",
               "short": "Maths",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "041",
+              "status": "live",
+              "path": "content/class-9/general/maths",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "Number System",
+                  "colour": "1F5FAD",
+                  "marks": 7,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "The World of Numbers",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "The World of Algorithms",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "Algebra",
+                  "colour": "0E8A7E",
+                  "marks": 20,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Introduction to Linear Polynomials",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Exploring Algebraic Identities",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Two Variables, One Line",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "Coordinate Geometry",
+                  "colour": "C2571A",
+                  "marks": 4,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Orienting Yourself: The Use of Coordinates",
+                      "unit": "III",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III Coordinate Geometry: 4 marks (CBSE 2026-27); plotting points, quadrants, points on the axes and the distance formula are favourite 1-, 2- and 3-mark questions (estimate)",
+                      "summary": "Grids from Harappan cities to Descartes · a room on a grid · axes, origin, the Cartesian plane · quadrants and signs · (x, y) as an ordered pair · planning with coordinates · distance parallel to an axis · the distance formula · reflections · circles, squares, street grids",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "figure": 3,
+                        "mnemonic": 3,
+                        "draw": 1,
+                        "explain": 1,
+                        "numerical": 4,
+                        "derive": 1,
+                        "graph": 1
+                      },
+                      "words": 3649,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 1
+                      },
+                      "book": {
+                        "file": "iemh101",
+                        "pages": [
+                          1,
+                          15
+                        ],
+                        "start_at": "1.1 Introduction",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "Orienting Yourself: The Use of Coordinates"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "1.1 Introduction",
+                            "notes": "Grids before graphs: where coordinates came from"
+                          },
+                          {
+                            "at": "1.2 Settling In",
+                            "notes": "A map you can feel: a room on a grid"
+                          },
+                          {
+                            "at": "1.3 The 2-d Cartesian",
+                            "notes": "Axes, origin and the plane"
+                          },
+                          {
+                            "at": "So far, we have only",
+                            "notes": "Four quadrants and the sign rule"
+                          },
+                          {
+                            "at": "Can you now see the",
+                            "notes": "What (x, y) really means"
+                          },
+                          {
+                            "at": "Exercise Set 1.2",
+                            "notes": "Planning with coordinates"
+                          },
+                          {
+                            "at": "1.4 Distance Between Two Points",
+                            "notes": "Distance along a line parallel to an axis"
+                          },
+                          {
+                            "at": "Look at triangle ADM",
+                            "notes": "The distance between any two points"
+                          },
+                          {
+                            "at": "It makes no difference whether",
+                            "notes": "Negative coordinates and reflections"
+                          },
+                          {
+                            "at": "*6. Are the points",
+                            "notes": "Going further (enrichment, not assessed)"
+                          },
+                          {
+                            "at": "14. A city has two",
+                            "notes": "Street grids: why the order and the signs matter"
+                          },
+                          {
+                            "at": "15. A computer graphics program",
+                            "notes": "Circles and squares from coordinates"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "Geometry",
+                  "colour": "2E8B3A",
+                  "marks": 25,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "I'm Up and Down, and Round and Round",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Propositions and their Converses",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Quadrilaterals",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "Mensuration",
+                  "colour": "B0204F",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Measuring Space: Perimeter and Area",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Math of Space: Surface Area and Volume",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "VI",
+                  "name": "Statistics and Probability",
+                  "colour": "5A6B7B",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "The Mathematics of Maybe: Introduction to Probability",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "How Quantities Combine: Understanding Data",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F5FAD",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Old NCERT Class 9 Mathematics book (replaced from 2026-27): Number Systems, Polynomials, Coordinate Geometry, Linear Equations in Two Variables, Introduction to Euclid's Geometry, Lines and Angles, Triangles, Quadrilaterals, Circles, Heron's Formula, Surface Areas and Volumes, Statistics. Many ideas return in the new book Ganita Manjari under new chapters; follow the new chapters here.",
+                "Questions and sections marked with an asterisk (*) in Ganita Manjari: enrichment, not assessed in examinations (the book's own note)."
+              ],
+              "links": {
+                "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+                "CBSE curriculum": "https://cbseacademic.nic.in/"
+              },
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 14
+              },
+              "exam_mode": "built"
             },
             {
               "id": "science",
@@ -2970,7 +3313,7 @@
                       "words": 2250,
                       "read_minutes": 7,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 7
                     }
                   ]
                 },
@@ -5082,7 +5425,7 @@
                       "words": 2286,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-02",
@@ -10715,6 +11058,7 @@
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",
+    "9/maths": "data/patterns/class-9/maths.json",
     "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",

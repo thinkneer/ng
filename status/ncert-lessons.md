@@ -40,6 +40,11 @@ _Condensed on 12 Dec 2026 (run 7) from the run notes of Class 12 Physics ch-01 a
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-13 · Class 9 Maths ch-01 (Coordinates): a short maths chapter clicks when every book exercise idea becomes one worked example with **our own numbers** (14 × 11 ft room, A(1, 2)–B(7, 10), screen 640 × 480) and one quick check; the book's story (touch map) is retold in two lines, never copied.
+- Maths innovation that fits: one `ng-graph` whose curve *is* the formula (distance as P slides along an axis) plus a second curve that sets up a famous problem (Heron's river walk) solved on the Sheets page and again as the last la5. One idea, three places.
+- Ganita Manjari recipe: start at "1.1 Introduction", end before "Chapter Summary", drop the two running heads, `maths: true`; the small-caps headings (Exercise Set, End-of-Chapter Exercises) extract with odd capitals, so anchor on the line after them. bookmap check read 40 blocks back differently: no bookmap yet.
+- Subject setup: the CBSE curriculum PDF on cbseacademic.nic.in is blocked for curl but readable with WebFetch (stored copy); it gave unit marks for the new book. Check it first for every new subject.
+- Build: `ng-numerical` `tol` must be > 0 (use 1 for whole-number answers); `[[shown|id]]` order is easy to flip (`[[axes|axis]]`, not `[[axis|axes]]`); a raw Python string keeps `\"` literally, so write SVG in model answers with single-quoted Python strings or fix after.
 - 2026-12-12 · Class 9 English poem-08 (Believe in Yourself): a 16-line motivational poem clicks as **one picture** (a person at the foot of a staircase) with a label per stanza; one `ng-figure` + `ng-draw` then carries the whole poem, and the stanza mnemonic (Small Climbers Conquer Fear) climbs the same stairs on the card.
 - Short modern poems: teach each book exercise (central idea per stanza, symbols, imagery, antithesis) as our own quick-check fill, and answer the "is it realistic?" question both ways (belief is needed, effort and support too) with the book's own Learning Beyond the Text lives as evidence.
 - The common-error clinic fits literature well: three titled `:::tip Wrong: …` boxes plus a 2-column "wrong → right" fill; the titles become recall cards for free.
