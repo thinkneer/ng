@@ -657,7 +657,8 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .tl__pic figcaption { font-size: 0.62rem; line-height: 1.25; color: var(--text-3); margin-top: 3px; }
 .tl__main::after { content: ""; display: block; clear: both; }
 @media (min-width: 600px) { .tl__pic { width: 7.5rem; } }
-@media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } .tl__pic { width: 3.6cm; } }
+.tl__pic.tl__pic--wide { float: none; width: 100%; max-width: 22rem; margin: var(--s-2) 0; }
+@media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } .tl__pic { width: 3.6cm; } .tl__pic--wide { width: 9cm; } }
 
 /* Roadmap of a depth-first book (…/<subject>/roadmap; books after Class 12) */
 .rm__how { margin: var(--s-2) 0 0; padding-left: 1.3rem; line-height: 1.45; font-size: var(--fs-footnote); }

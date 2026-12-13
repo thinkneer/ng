@@ -63,7 +63,8 @@ export async function subjectTimeline({ cls, stream, sub }) {
   const tl = await data.timeline(sub).catch(() => null);
   const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
   const era = (y) => (y < 0 ? 'Before the Common Era' : y < 1000 ? '1 – 999 CE' : y < 1600 ? '1000 – 1599' : y < 1800 ? '1600 – 1799' : y < 1900 ? '1800 – 1899' : y < 1950 ? '1900 – 1949' : '1950 onwards');
-  const pic = (im) => (im ? `<figure class="tl__pic"><img src="${esc(`${sub.path}/${im.file}`)}" alt="${esc(im.alt)}" loading="lazy" width="${im.width}" height="${im.height}"><figcaption>${esc(im.credit)}</figcaption></figure>` : '');
+  const wide = (im) => !!im && im.width > im.height * 1.25; // maps, diagrams, manuscripts: full width under the text
+  const pic = (im) => (im ? `<figure class="tl__pic${wide(im) ? ' tl__pic--wide' : ''}"><img src="${esc(`${sub.path}/${im.file}`)}" alt="${esc(im.alt)}" loading="lazy" width="${im.width}" height="${im.height}"><figcaption>${esc(im.credit)}</figcaption></figure>` : '');
   const chLabel = (c) => (/^ch-/.test(c.id) ? `Ch ${c.number} · ${c.title}` : c.title); // English chapters have named ids
   let lastEra = null;
   const items = (tl?.events || []).map((e) => {
@@ -72,9 +73,10 @@ export async function subjectTimeline({ cls, stream, sub }) {
     const year = e.year < 0 ? `${-e.year} BCE` : `${e.circa ? 'c. ' : ''}${e.year}`;
     return `${head}<li class="tl__item" style="--unit:#${c?.unitObj.colour || sub.colour}">
       <div class="tl__year tnum">${esc(year)}</div>
-      <div class="tl__main">${pic(e.image)}<div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
+      <div class="tl__main">${wide(e.image) ? '' : pic(e.image)}<div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
         <div class="tl__idea">${esc(e.idea)}</div>
         ${e.then ? `<div class="tl__then t-2">${esc(e.then)}</div>` : ''}
+        ${wide(e.image) ? pic(e.image) : ''}
         <div class="tl__links">${c ? (c.items?.notes ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">${esc(chLabel(c))}</a>` : `<span class="chip tl__soon" title="Being written">${esc(chLabel(c))} · soon</span>`) : ''}${e.further ? `<a class="chip chip--outline" href="${esc(e.further.url)}"${/^https?:/.test(e.further.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(e.further.label)}</a>` : ''}</div></div>
     </li>`;
   }).join('');
