@@ -65,12 +65,126 @@
                       "number": 2,
                       "title": "Introduction to Linear Polynomials",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 3
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II Algebra: 20 marks shared with ch-04, ch-08 and ch-13 (CBSE 2026-27); degree and coefficients (1 mark), word problems as linear equations (2–3 marks), finding y = ax + b and drawing its line (3–5 marks) are favourites (estimate)",
+                      "summary": "Letters for numbers · terms, variables, coefficients · polynomials and their degree · equal steps · solving linear equations · input–output machines · linear patterns · growth and decay · a rule from two facts · drawing y = ax + b · slope · y-intercept and parallel lines",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 9,
+                        "mnemonic": 4,
+                        "numerical": 4,
+                        "figure": 5,
+                        "derive": 1,
+                        "steps": 1,
+                        "draw": 1,
+                        "graph": 1
+                      },
+                      "words": 3648,
+                      "read_minutes": 14,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh102",
+                        "pages": [
+                          1,
+                          25
+                        ],
+                        "start_at": "2.1 Introduction",
+                        "end_before": "Chapter summary",
+                        "skip": [
+                          {
+                            "from": "(4, 12)",
+                            "to": "For each point, the value"
+                          },
+                          {
+                            "from": "3y = 2x y = x",
+                            "to": "First of all, we observe"
+                          },
+                          {
+                            "from": "y=3x",
+                            "to": "Fig. 2.11 shows all the"
+                          },
+                          {
+                            "from": "y = –3x",
+                            "to": "Think and Reflect"
+                          }
+                        ],
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "Introduction to Linear Polynomials"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "2.1 Introduction",
+                            "notes": "Expressions: terms, variables and coefficients"
+                          },
+                          {
+                            "at": "Note that the algebraic expressions",
+                            "notes": "Polynomials in one variable, and their degree"
+                          },
+                          {
+                            "at": "2.2 Linear Polynomials",
+                            "notes": "Linear polynomials: equal steps"
+                          },
+                          {
+                            "at": "When we equate a linear",
+                            "notes": "Solving a linear equation"
+                          },
+                          {
+                            "at": "Polynomials can also be thought",
+                            "notes": "A polynomial as an input–output machine"
+                          },
+                          {
+                            "at": "2.3 Exploring linear patterns",
+                            "notes": "Linear patterns: finding the rule"
+                          },
+                          {
+                            "at": "2.4. Linear growth and linear",
+                            "notes": "Linear growth and linear decay"
+                          },
+                          {
+                            "at": "2.5 Linear Relationships",
+                            "notes": "Finding the rule from two facts"
+                          },
+                          {
+                            "at": "2.6 Visualising linear relationships",
+                            "notes": "Drawing the line y = ax + b"
+                          },
+                          {
+                            "at": "Fig. 2.9 shows all the",
+                            "notes": "Slope: how steep, and which way"
+                          },
+                          {
+                            "at": "Example 16: Let us now",
+                            "notes": "The y-intercept and parallel lines"
+                          },
+                          {
+                            "at": "*6. The digits of a",
+                            "notes": "Going further (enrichment, not assessed)"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-04",
@@ -355,10 +469,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -3362,7 +3476,7 @@
                       "words": 1832,
                       "read_minutes": 5,
                       "cards": 9,
-                      "mnemonics": 3
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-03",
@@ -5504,7 +5618,7 @@
                       "words": 1790,
                       "read_minutes": 5,
                       "cards": 10,
-                      "mnemonics": 3
+                      "mnemonics": 7
                     }
                   ]
                 },

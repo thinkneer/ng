@@ -1,0 +1,141 @@
+[
+ {
+  "id": "hook-colours",
+  "kind": "event",
+  "title": "Unknowns named by colours",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Three coloured squares stand for unknown numbers in an equation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"20\" y=\"45\" width=\"44\" height=\"44\" rx=\"6\" class=\"u\" stroke-width=\"2.5\"/><rect x=\"98\" y=\"45\" width=\"44\" height=\"44\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\"/><rect x=\"176\" y=\"45\" width=\"44\" height=\"44\" rx=\"6\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\"><text x=\"42\" y=\"73\">x</text><text x=\"120\" y=\"73\">black</text><text x=\"198\" y=\"73\">blue</text><text x=\"120\" y=\"128\" font-size=\"12\">628 CE: colours for unknowns</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Brahmagupta named unknowns by colours. A letter does the same job: a name for a number not yet found."
+ },
+ {
+  "id": "names-by-degree",
+  "kind": "compare",
+  "title": "Names by degree",
+  "tex": "\\begin{gathered}0:\\ \\text{constant}\\\\1:\\ \\text{linear}\\\\2:\\ \\text{quadratic}\\\\3:\\ \\text{cubic}\\end{gathered}",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Degree = highest power. A missing power has coefficient 0; −9 has degree 0."
+ },
+ {
+  "id": "machine",
+  "kind": "figure",
+  "title": "A polynomial as a machine",
+  "svg": "ref: notes#machine",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "p(x) = 2x + 3: input 4, output 11. One output for each input: a function."
+ },
+ {
+  "id": "equal-steps",
+  "kind": "formula",
+  "title": "Signature of linear",
+  "tex": "\\begin{gathered}p(x)=ax+b\\\\p(x+1)-p(x)=a\\end{gathered}",
+  "legend": [
+   "a = step per 1 of x",
+   "b = value at x = 0"
+  ],
+  "stars": 3,
+  "back": "Equal steps in x give equal steps of a in the value."
+ },
+ {
+  "id": "matchstick-squares",
+  "kind": "figure",
+  "title": "Matchstick squares",
+  "svg": "ref: notes#matchstick-squares",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "4, 7, 10, …: step 3, so 3n; patch the start: 3n + 1."
+ },
+ {
+  "id": "pattern-rule",
+  "kind": "formula",
+  "title": "Rule of a linear pattern",
+  "tex": "\\begin{gathered}\\text{term}_n=dn+c\\\\c=\\text{first}-d\\end{gathered}",
+  "legend": [
+   "d = step",
+   "c = patch"
+  ],
+  "stars": 3,
+  "back": "5, 9, 13, …: d = 4, c = 1, so 4n + 1."
+ },
+ {
+  "id": "growth-decay",
+  "kind": "compare",
+  "title": "Growth or decay?",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A rising line labelled growth and a falling line labelled decay\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M15,120 H110 M20,125 V20 M130,120 H225 M135,125 V20\"/><path d=\"M25,105 L105,35\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M140,35 L220,105\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"62\" y=\"142\">growth: a &gt; 0</text><text x=\"180\" y=\"142\">decay: a &lt; 0</text></g></svg>",
+  "stars": 2,
+  "back": "Same amount added each interval: growth. Same amount taken away: decay."
+ },
+ {
+  "id": "two-facts",
+  "kind": "formula",
+  "title": "Line through two facts",
+  "tex": "\\begin{gathered}a=\\dfrac{y_2-y_1}{x_2-x_1}\\\\b=y_1-ax_1\\end{gathered}",
+  "legend": [
+   "a = rate per unit",
+   "b = fixed start"
+  ],
+  "stars": 3,
+  "back": "Subtract the equations: b cancels. 5 GB ₹275, 12 GB ₹436 give y = 23x + 160."
+ },
+ {
+  "id": "plot-a-line",
+  "kind": "process",
+  "title": "Draw y = ax + b",
+  "svg": "ref: notes#line-graph",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Table of 3 points → plot → join with a ruler, extend → label the line."
+ },
+ {
+  "id": "slopes",
+  "kind": "figure",
+  "title": "Slope: tilt and direction",
+  "svg": "ref: notes#slopes",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "a > 0 rises, a < 0 falls; bigger |a| is steeper. y = ax passes through O."
+ },
+ {
+  "id": "parallel-lines",
+  "kind": "figure",
+  "title": "Same slope, different b",
+  "svg": "ref: notes#parallel-lines",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Equal slopes: parallel. The line cuts the y-axis at (0, b)."
+ },
+ {
+  "id": "a-tilts-b-lifts",
+  "kind": "mnemonic",
+  "title": "a tilts, b lifts",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A line pivoting about a point on the y-axis, and the same line lifted up\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,110 H230 M60,140 V10\"/><path d=\"M20,126 L200,54\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M20,96 L200,24\" stroke=\"#E0B400\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M30,140 L120,20\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"150\" y=\"94\">a tilts</text><text x=\"150\" y=\"24\" text-anchor=\"end\">b lifts</text></g></svg>",
+  "back": "Change a: the line turns about (0, b). Change b: it moves up or down, staying parallel."
+ },
+ {
+  "id": "temperature",
+  "kind": "formula",
+  "title": "Celsius to Fahrenheit",
+  "tex": "F=1.8\\,C+32",
+  "legend": [
+   "C = degrees Celsius",
+   "F = degrees Fahrenheit"
+  ],
+  "stars": 2,
+  "back": "37 °C = 98.6 °F. Both scales agree at −40."
+ }
+]

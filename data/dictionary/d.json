@@ -180,6 +180,28 @@
    ]
   },
   {
+   "id": "degree",
+   "word": "degree",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-GREE",
+   "short": "the highest power of the variable in a polynomial",
+   "senses": [
+    {
+     "meaning": "The highest power of the variable that appears in a polynomial. A plain number has degree 0.",
+     "example": "5y³ + y² − 1 has degree 3, so it is a cubic polynomial.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Look for the highest power, not the biggest number: 7 − 4y + 2y³ has degree 3.",
+   "related": [
+    "polynomial"
+   ]
+  },
+  {
    "id": "dendrite",
    "word": "dendrite",
    "kind": "term",
@@ -241,6 +263,27 @@
    ],
    "related": [
     "sublimation"
+   ]
+  },
+  {
+   "id": "depreciation",
+   "word": "depreciation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-pree-shee-AY-shun",
+   "short": "the fall in value of a thing as it ages",
+   "senses": [
+    {
+     "meaning": "The loss in value of an object, such as a phone or a car, over time; when it falls by the same amount each year it is linear decay.",
+     "example": "A ₹12,000 phone losing ₹1,500 a year is worth 12000 − 1500t rupees after t years.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "linear-decay"
    ]
   },
   {

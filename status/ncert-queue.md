@@ -18,7 +18,6 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Next lane:** Class 9
 
 ## Claimed
-- Class 9 maths ch-02 · 2026-12-13 05:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -47,7 +46,8 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] science ch-06
 - [x] english poem-08
 - [x] maths setup + ch-01
-- [ ] maths ch-02 … ch-14, one per run (split into items when reached)
+- [x] maths ch-02
+- [ ] maths ch-03 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
@@ -140,3 +140,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-12 20:56 UTC · Class 9 · science ch-06 How Forces Affect Motion · new chapter: 13 sections, own net-force, forces-on-a-box and walking figures with pins, Galileo-ramps steps drawing, two living graphs (push a cart against friction; force vs stopping time), Sheets page (derivation sheet for joined objects; horse-and-cart paradox; why you bend your knees), 3 discovery cards, 4 timeline events, 26 questions, 13 cards, 25 new dictionary terms, recipe iesc106 tested with the real reflow() (13/13 sections); Class 9 Science is now complete · next: Class 9 english poem-08
 - 2026-12-12 23:50 UTC · Class 9 · english poem-08 Believe in Yourself · new chapter: 13 sections, climb `ng-figure` with 6 pins + `ng-draw`, common-error clinic innovation, 25 questions, 9 cards, 17 new dictionary words + 2 great lines, recipe iebe108 p. 16 tested with the real reflow() (4/4 stanzas) + bookmap.json; all 16 Class 9 English texts are done · next: Class 9 maths setup + ch-01
 - 2026-12-13 02:57 UTC · Class 9 · maths setup + ch-01 Coordinates · subject live (CBSE 2026-27 unit marks, provisional pattern, Advanced-level note), new chapter: 12 sections, own room-plan / quadrant / distance figures with pins, closest-point + Heron living graph, Sheets page (distance-formula derivation; Heron's walk to the river), 3 discovery cards, maths timeline started (6 events), 27 questions, 13 cards, 22 new dictionary terms, recipe iemh101 tested with the real reflow() (12/12 sections) · next: Class 9 maths ch-02
+- 2026-12-13 05:58 UTC · Class 9 · maths ch-02 Introduction to Linear Polynomials · new chapter: 13 sections, own machine / matchstick / line-graph / slopes / parallel-lines figures with pins, living graph with slope and intercept sliders, Sheets page (two-point derivation sheet; Diophantus' age; where °C = °F), 3 discovery cards, 3 timeline events (+1 picture), 27 questions, 13 cards, 18 new dictionary terms + a maths sense on slope, recipe iemh102 tested with the real reflow() (12/12 sections); lessons condensed (run 13) · next: Class 9 maths ch-03
