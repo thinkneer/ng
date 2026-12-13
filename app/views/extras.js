@@ -3,6 +3,8 @@
 //                                  (graph-paper ground, one sheet per page when printed) and famous problems with
 //                                  our own worked solutions (folded until the student has tried on paper).
 //   …/<subject>/timeline           the subject's timeline.json: big ideas in order, each linked to its chapter.
+//   …/<subject>/stories            true stories behind the science (admin request, 13 Dec 2026): every story card
+//                                  (<aside class="discovery discovery--story">) of the subject's notes, in chapter order.
 import { html, raw, icon, esc, emptyState, haptic, paperBox } from '../ui.js';
 import { data, routeFor, depthFirst } from '../data.js';
 import { paperDone, setPaperDone } from '../blocks/kit.js';
@@ -89,6 +91,35 @@ export async function subjectTimeline({ cls, stream, sub }) {
       ${items ? raw(`<ol class="tl">${items}</ol>`) : emptyState({ icon: 'clock', title: 'No timeline yet' })}
       ${tl?.paper ? raw(paperBox(tl.paper, { cls: 'mt-6' })) : ''}
     </div>`,
+  };
+}
+
+export async function subjectStories({ cls, stream, sub }) {
+  const back = routeFor(cls.id, stream.id, sub.id);
+  const chapters = data.allChapters(sub);
+  const order = new Map(chapters.map((c, i) => [c.id, i]));
+  const list = [...(sub.stories || [])].sort((a, b) => order.get(a.chapter) - order.get(b.chapter));
+  const byCh = new Map(chapters.map((c) => [c.id, c]));
+  return {
+    title: `${sub.name} · Stories`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
+    html: html`<div style="--unit:#${sub.colour}">
+      <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">True stories behind the science</h1>
+      <p class="t-2 t-subhead mb-4">Real people, real mistakes, real luck: each story sits in the chapter where its idea is taught. Dates and facts are checked; where the popular version is wrong, the Myth check says so.</p>
+      ${list.length ? raw(list.map((s) => { const c = byCh.get(s.chapter); return `<section class="prose stories__item" style="--unit:#${c?.unitObj.colour || sub.colour}" data-story="${esc(s.id)}" data-ch="${esc(s.chapter)}"><div class="stories__ph"><span class="discovery__kicker">${esc(s.kicker)}</span><b class="discovery__title">${esc(s.title)}</b></div></section><p class="mb-4"><a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, s.chapter, 'read')}/${esc(s.id)}">Read it in Ch ${esc(c?.number ?? '')} · ${esc(c?.title || '')}</a></p>`; }).join('')) : emptyState({ icon: 'book', title: 'No stories yet' })}
+    </div>`,
+    async mount(el) {
+      const { renderMarkdown } = await import('../markdown.js');
+      const notes = new Map();
+      for (const box of el.querySelectorAll('[data-story]')) {
+        const ch = box.dataset.ch;
+        if (!notes.has(ch)) notes.set(ch, data.notes(sub, ch).catch(() => ''));
+        const src = await notes.get(ch);
+        const m = src.match(new RegExp(`<aside class="discovery discovery--story" id="${box.dataset.story}">[\\s\\S]*?<\\/aside>`));
+        if (!m) continue;
+        const node = await renderMarkdown(m[0], { unitColour: byCh.get(ch)?.unitObj.colour || sub.colour, eager: true });
+        box.replaceChildren(...node.childNodes);
+      }
+    },
   };
 }
 

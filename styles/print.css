@@ -18,6 +18,8 @@
 @media print { .prose a.dw { text-decoration: none; color: inherit; } }
 @media print {
   .prose .discovery { float: right; clear: right; width: 62mm; margin: 0 0 3mm 4mm; background: none; border: 1px solid #bbb; break-inside: avoid; }
+  .prose .discovery--story { float: none; width: auto; margin: 3mm 0; }
+  .prose .discovery--story .story__strip { max-width: 110mm; }
   .prose .side-note { color: #333; break-inside: avoid; }
   .ngl__hint, .ngl .chips, .ngl .ngg__sliders { display: none !important; }
   .ngl__stage svg { max-width: 120mm; }

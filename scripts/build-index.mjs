@@ -307,7 +307,7 @@ if (classes) {
                       outCh.items[item] = true;
                       counts[item]++;
                       if (item === 'mustknow') checkMustknow(p);
-                      if (item === 'notes') { checkNotes(p, s.verbatim === true); collectWords(p, { r: `#/${cls.id}${stream.id === 'general' ? '' : '/' + stream.id}/${subj.id}/${ch.id}`, t: ch.title, c: cls.id, s: subj.id }); }
+                      if (item === 'notes') { checkNotes(p, s.verbatim === true); collectStories(p, ch.id, outSubj); collectWords(p, { r: `#/${cls.id}${stream.id === 'general' ? '' : '/' + stream.id}/${subj.id}/${ch.id}`, t: ch.title, c: cls.id, s: subj.id }); }
                       if (item !== 'notes' && /\[\[[^\]\n]+\]\]/.test(proseOf(readFileSync(p, 'utf8')))) err(p, 'dictionary links [[…]] go in notes.md only (flashcards and the formula sheet show them as plain text)');
                       const bl = checkBlocks(p, blockIds);
                       for (const b of bl) if (b.type === 'mnemonic' && b.spec.id && b.spec.trick && !b.errors.length) (memory[`${subj.id}/${ch.id}`] ||= []).push({ id: b.spec.id, title: b.spec.title, trick: b.spec.trick, meaning: [].concat(b.spec.meaning || []), ...(b.spec.prompt ? { prompt: b.spec.prompt } : {}) });
@@ -526,6 +526,28 @@ function checkFullText(path, chDir, meta) {
   return (src.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length;
 }
 
+/** True-story cards (admin request, 13 Dec 2026): <aside class="discovery discovery--story" id="story-…"> in notes.md.
+ *  Listed per subject (index → stories) for the subject's Stories page; each needs an id, a kicker, a title,
+ *  our own panel strip, a "Myth check" line and "Why it matters here". */
+function collectStories(path, chapterId, outSubj) {
+  const src = readFileSync(path, 'utf8');
+  for (const m of src.matchAll(/<aside class="discovery discovery--story"([^>]*)>([\s\S]*?)<\/aside>/g)) {
+    const id = (m[1].match(/id="([^"]+)"/) || [])[1];
+    const body = m[2];
+    if (!id || !/^story-[a-z0-9-]+$/.test(id)) { err(path, 'a story card needs id="story-<lower-case-words>"'); continue; }
+    const kicker = (body.match(/<span class="discovery__kicker">([^<]+)<\/span>/) || [])[1];
+    const title = (body.match(/<b class="discovery__title">([^<]+)<\/b>/) || [])[1];
+    if (!kicker || !title) err(path, `${id}: needs a discovery__kicker and a discovery__title`);
+    if (!/<svg class="story__strip"[^>]*viewBox=/.test(body)) err(path, `${id}: needs our own panel strip (<svg class="story__strip" viewBox=…>)`);
+    if (/<(script|image|foreignObject)\b|href=/i.test(body)) err(path, `${id}: no scripts, images or links inside the panel strip`);
+    if (!/class="discovery__why"/.test(body)) err(path, `${id}: needs a "Why it matters here" line`);
+    if (!/class="story__myth"/.test(body)) warn(path, `${id}: no "Myth check" line (say what popular versions get wrong)`);
+    outSubj.stories ||= [];
+    if (outSubj.stories.some((x) => x.id === id)) err(path, `${id}: duplicate story id in this subject`);
+    outSubj.stories.push({ id, chapter: chapterId, kicker: kicker || '', title: title || '' });
+  }
+}
+
 function checkNotes(path, verbatim = false) {
   const text = proseOf(readFileSync(path, 'utf8'));
   checkDirectives(path, text);
@@ -534,7 +556,7 @@ function checkNotes(path, verbatim = false) {
   if (/^## (Most-repeated board questions|Must-know lines and definitions|Quick 1-mark facts)/m.test(text)) warn(path, 'notes.md looks like a Must-know file; the Read layer should be explanatory prose (move this to mustknow.md)');
   if (/★/.test(text)) warn(path, 'notes (Read layer) contains ★ ratings; stars belong in mustknow.md / questions.json');
   // discovery cards and side notes (CLAUDE.md §4h) sit beside the explanation, like blocks: not counted as reading words
-  const words = (text.replace(/<aside class="(?:discovery|side-note)">[\s\S]*?<\/aside>/g, ' ').match(/\S+/g) || []).length;
+  const words = (text.replace(/<aside class="(?:discovery|side-note)[^"]*"[^>]*>[\s\S]*?<\/aside>/g, ' ').match(/\S+/g) || []).length;
   if (words > 3600 && !verbatim) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
 }
 
