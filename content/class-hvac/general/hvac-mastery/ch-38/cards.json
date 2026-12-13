@@ -1,0 +1,130 @@
+[
+ {
+  "id": "ps-plant",
+  "kind": "figure",
+  "title": "Primary–secondary plant",
+  "svg": "ref: notes#ch38-ps-plant",
+  "back": "Primary pumps give each chiller its design flow; variable secondary pumps serve the building; the decoupler carries the difference.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "tes-tank",
+  "kind": "figure",
+  "title": "Stratified storage tank",
+  "svg": "ref: notes#ch38-tes-tank",
+  "back": "Warm water floats on cold; slow diffusers top and bottom keep the thermocline thin. Charging moves it up.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "chw-balance",
+  "kind": "formula",
+  "title": "Chilled-water cooling",
+  "tex": "\\dot Q=\\dot m\\,c_p\\,\\Delta T",
+  "legend": [
+   "ṁ = flow, kg/s",
+   "cp = 4.19 kJ/kg K",
+   "ΔT = return − supply"
+  ],
+  "back": "1000 TR needs 105 L/s at 8 K but 153 L/s at 5.5 K. Bigger ΔT, less pumping.",
+  "stars": 3
+ },
+ {
+  "id": "plant-kwtr",
+  "kind": "formula",
+  "title": "Whole-plant kW/TR",
+  "tex": "\\dfrac{P_\\text{ch}+P_\\text{pumps}+P_\\text{towers}}{\\text{TR}}",
+  "legend": [
+   "P = power, kW",
+   "TR = cooling delivered"
+  ],
+  "back": "Chillers 0.58 + pumps 0.13 + towers 0.04 = 0.75 kW/TR. The auxiliaries are the designer's share.",
+  "stars": 3
+ },
+ {
+  "id": "deficit-mix",
+  "kind": "formula",
+  "title": "Supply with deficit flow",
+  "tex": "\\begin{gathered}T_s=\\\\\\dfrac{\\dot m_pT_\\text{ch}+(\\dot m_s-\\dot m_p)T_r}{\\dot m_s}\\end{gathered}",
+  "legend": [
+   "ṁp = primary flow",
+   "ṁs = secondary flow",
+   "Tr = building return"
+  ],
+  "back": "150 L/s at 5.5 °C plus 30 L/s of 11 °C return: the coils get 6.4 °C.",
+  "stars": 2
+ },
+ {
+  "id": "pump-part-flow",
+  "kind": "formula",
+  "title": "Pump power at part flow",
+  "tex": "\\dfrac{P}{P_d}=x\\,[h_0+(1-h_0)x^2]",
+  "legend": [
+   "x = Q/Qd",
+   "h0 = control head / design head"
+  ],
+  "back": "Half flow with h0 = 0.3: 0.24 of design power, twice the cube law. Keep the DP sensor far out.",
+  "stars": 3
+ },
+ {
+  "id": "storage-mass",
+  "kind": "formula",
+  "title": "Storage mass",
+  "tex": "\\begin{gathered}m_w=\\dfrac{E}{c_p\\Delta T\\varepsilon}\\\\m_\\text{ice}=\\dfrac{E}{h_{sf}\\varepsilon}\\end{gathered}",
+  "legend": [
+   "E = energy, kJ",
+   "ε = usable fraction",
+   "hsf = 334 kJ/kg"
+  ],
+  "back": "10 000 TR-h: about 4200 m³ of chilled water at 8 K, or about 420 t of ice.",
+  "stars": 2
+ },
+ {
+  "id": "ps-vs-vpf",
+  "kind": "compare",
+  "title": "Primary–secondary vs VPF",
+  "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Two pumps per chiller on the left, one pump set on the right\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><circle cx=\"40\" cy=\"60\" r=\"12\"/><circle cx=\"80\" cy=\"60\" r=\"12\" class=\"u\"/><circle cx=\"170\" cy=\"60\" r=\"12\" class=\"u\"/><path d=\"M120,20 V120\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"22\" y=\"105\">P–S</text><text x=\"155\" y=\"105\">VPF</text></g></svg>",
+  "back": "P–S: two pump sets, forgiving, decoupler waste. VPF: one set, less energy, needs a minimum-flow bypass and careful staging.",
+  "stars": 2
+ },
+ {
+  "id": "low-dt",
+  "kind": "mnemonic",
+  "title": "Where low ΔT comes from",
+  "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"A valve symbol with a small delta-T arrow\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><path d=\"M60,50 L120,90 V50 L60,90 Z\"/><path d=\"M150,100 V40 M144,48 L150,40 L156,48\" class=\"u\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"165\" y=\"75\">ΔT</text></g></svg>",
+  "back": "Three-way valves and bypasses; valves wide open or unable to close; wrong or fouled coils; supply water too cold.",
+  "stars": 3
+ },
+ {
+  "id": "affinity",
+  "kind": "mnemonic",
+  "title": "One, two, three",
+  "tex": "\\begin{gathered}Q\\propto N\\\\H\\propto N^2\\\\P\\propto N^3\\end{gathered}",
+  "legend": [
+   "N = speed"
+  ],
+  "back": "Flow, head, power go with speed to the 1, 2, 3. Only on a pure-friction system curve.",
+  "stars": 2
+ },
+ {
+  "id": "low-dt-hunt",
+  "kind": "process",
+  "title": "Hunting a low ΔT",
+  "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Five steps in a row\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><circle cx=\"30\" cy=\"70\" r=\"14\"/><circle cx=\"75\" cy=\"70\" r=\"14\"/><circle cx=\"120\" cy=\"70\" r=\"14\"/><circle cx=\"165\" cy=\"70\" r=\"14\"/><circle cx=\"210\" cy=\"70\" r=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"26\" y=\"75\">1</text><text x=\"71\" y=\"75\">2</text><text x=\"116\" y=\"75\">3</text><text x=\"161\" y=\"75\">4</text><text x=\"206\" y=\"75\">5</text></g></svg>",
+  "back": "Trend and check sensors → find bypasses → rank coils by return temperature → fix valves, setpoints, coils → trend again.",
+  "stars": 2
+ },
+ {
+  "id": "gulf-storage",
+  "kind": "event",
+  "title": "Storage in the Gulf",
+  "svg": "ref: notes#ch38-tes-tank",
+  "back": "Burj Khalifa makes ice slurry at night for the afternoon peak; Empower's planned 47 000 RT Science Park plant includes TES.",
+  "stars": 1
+ }
+]

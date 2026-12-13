@@ -22,6 +22,48 @@
    ]
   },
   {
+   "id": "decoupler",
+   "word": "decoupler",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dee-KUP-ler",
+   "short": "the short open pipe joining supply and return in a primary–secondary plant",
+   "senses": [
+    {
+     "meaning": "A short, low-resistance pipe between the supply and return headers of a primary–secondary plant. It lets the constant primary flow and the variable secondary flow differ without the pumps fighting; the water in it is the difference of the two.",
+     "example": "A temperature sensor in the decoupler showed water flowing from return to supply every afternoon.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "synonyms": [
+    "bridge",
+    "common pipe"
+   ],
+   "related": [
+    "primary-secondary-pumping",
+    "deficit-flow"
+   ]
+  },
+  {
+   "id": "deficit-flow",
+   "word": "deficit flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DEF-i-sit FLOH",
+   "short": "building flow larger than chiller flow, so return water mixes into supply",
+   "senses": [
+    {
+     "meaning": "In a primary–secondary plant, the state in which the secondary pumps draw more water than the primary pumps deliver; the shortfall flows up the decoupler from return to supply and warms the water the coils receive.",
+     "example": "Deficit flow raised the supply temperature from 5.5 °C to 6.4 °C and the top floors grew humid.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "decoupler",
+    "low-delta-t-syndrome"
+   ]
+  },
+  {
    "id": "design-day",
    "word": "design day",
    "kind": "term",

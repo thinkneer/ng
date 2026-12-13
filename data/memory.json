@@ -1,4 +1,76 @@
 {
+ "maths/ch-01": [
+  {
+   "id": "write-a-c",
+   "title": "The order of the quadrants",
+   "trick": "**Write a capital C**",
+   "meaning": [
+    "Your pen starts at the top right (I), sweeps over the top to the left (II), down to the bottom left (III) and ends at the bottom right (IV): **anticlockwise**."
+   ],
+   "prompt": "In which direction are the quadrants numbered, and where is Quadrant I?"
+  },
+  {
+   "id": "corridor-stairs",
+   "title": "Which number comes first?",
+   "trick": "**Along the corridor, then up the stairs**",
+   "meaning": [
+    "First move **along** (x, left or right), then **up or down** (y). $(x,y)$ is always in that order."
+   ],
+   "prompt": "In the pair (x, y), which move do you make first?"
+  },
+  {
+   "id": "across-up-pythagoras",
+   "title": "The distance formula is Pythagoras",
+   "trick": "**Across, up, Pythagoras**",
+   "meaning": [
+    "Find the change **across** ($x_2-x_1$) and the change **up** ($y_2-y_1$); square, add, take the square root."
+   ],
+   "prompt": "Which theorem gives the distance formula, and what are its two legs?"
+  },
+  {
+   "id": "hcf-humble-lcm-lavish",
+   "title": "Which powers go where?",
+   "trick": "**HCF is humble, LCM is lavish**",
+   "meaning": [
+    "**HCF**: only the common primes, each with its smallest power.",
+    "**LCM**: every prime that appears anywhere, each with its greatest power."
+   ],
+   "prompt": "Which primes and which powers make the HCF, and which make the LCM?"
+  },
+  {
+   "id": "proof-four-moves",
+   "title": "The four moves of the proof",
+   "trick": "**A S D C: Assume, Square, Divide twice, Contradict**",
+   "meaning": [
+    "**A**ssume it equals $\\dfrac ab$ with $a$, $b$ coprime.",
+    "**S**quare both sides.",
+    "**D**ivide twice: the prime divides $a$, then it divides $b$.",
+    "**C**ontradict \"coprime\" and conclude."
+   ],
+   "prompt": "What are the four moves in the proof that a square root is irrational?"
+  },
+  {
+   "id": "rst-self-swap-chain",
+   "title": "The three properties of a relation",
+   "trick": "**R S T** = **self, swap, chain**",
+   "meaning": [
+    "**R**eflexive: every element is related to it**self**, $(a,a)\\in R$.",
+    "**S**ymmetric: **swap** the pair and it is still there, $(a,b)\\Rightarrow(b,a)$.",
+    "**T**ransitive: a **chain** closes, $(a,b)$ and $(b,c)\\Rightarrow(a,c)$."
+   ],
+   "prompt": "What do reflexive, symmetric and transitive each ask you to check?"
+  },
+  {
+   "id": "one-one-onto-arrows",
+   "title": "One-one or onto? Look at the arrows",
+   "trick": "One-one: **no sharing**. Onto: **no one left out**.",
+   "meaning": [
+    "**One-one:** no two arrows land on the same element of the codomain.",
+    "**Onto:** no element of the codomain is left without an arrow, so range = codomain."
+   ],
+   "prompt": "In an arrow diagram, how do you spot one-one and onto?"
+  }
+ ],
  "science/ch-01": [
   {
    "id": "law-what-theory-why",
@@ -254,6 +326,46 @@
    "trick": "SUVAT: which equation?",
    "meaning": [
     "Each equation leaves one letter out: no s → v = u + at; no v → s = ut + ½at²; no t → v² = u² + 2as."
+   ],
+   "card": true
+  }
+ ],
+ "science/ch-06": [
+  {
+   "id": "inertia-lazy",
+   "title": "What inertia means",
+   "trick": "**Inertia is the lazy ox: it won't start, and once going it won't stop**",
+   "meaning": [
+    "An object at rest stays at rest; a moving object keeps moving; a bigger ox (more mass) is lazier still."
+   ],
+   "prompt": "Which property makes a loaded cart hard both to start and to stop?"
+  },
+  {
+   "id": "twins-in-two-houses",
+   "title": "The third-law pair",
+   "trick": "**Twins in two houses**",
+   "meaning": [
+    "Born together (same instant), same size, facing opposite ways, but they live in **different houses** (different objects), so they never cancel."
+   ],
+   "prompt": "Why do the two forces of a third-law pair never cancel?"
+  },
+  {
+   "id": "three-laws-one-line",
+   "title": "The three laws in one line each",
+   "trick": "**\"Lazy, Push, Pair\"**",
+   "meaning": [
+    "**Lazy** (1st): no net force, no change in motion (inertia).",
+    "**Push** (2nd): net force gives acceleration, $F=ma$.",
+    "**Pair** (3rd): every force has an equal, opposite partner on the other object."
+   ],
+   "prompt": "What are the three laws of motion in three words?"
+  },
+  {
+   "id": "twins-card",
+   "title": "Twins in two houses",
+   "trick": "Twins in two houses",
+   "meaning": [
+    "Third-law pair: same size, same instant, opposite ways, different objects."
    ],
    "card": true
   }
@@ -1215,49 +1327,63 @@
    "card": true
   }
  ],
- "maths/ch-01": [
+ "english/poem-08": [
   {
-   "id": "hcf-humble-lcm-lavish",
-   "title": "Which powers go where?",
-   "trick": "**HCF is humble, LCM is lavish**",
+   "id": "believe-small-climbers",
+   "title": "The four stanzas in order",
+   "trick": "**S**mall **C**limbers **C**onquer **F**ear",
    "meaning": [
-    "**HCF**: only the common primes, each with its smallest power.",
-    "**LCM**: every prime that appears anywhere, each with its greatest power."
+    "**S**tep up alone: no crowd, just you and the future (stanza 1)",
+    "**C**hoices: pulled forward or pushed back in fear (stanza 2)",
+    "**C**omfort: the status quo is easy, but it is not how we grow (stanza 3)",
+    "**F**irst step: the hardest; believe in yourself (stanza 4)"
    ],
-   "prompt": "Which primes and which powers make the HCF, and which make the LCM?"
+   "prompt": "The four stanzas of Believe in Yourself, in order?"
   },
   {
-   "id": "proof-four-moves",
-   "title": "The four moves of the proof",
-   "trick": "**A S D C: Assume, Square, Divide twice, Contradict**",
+   "id": "believe-devices",
+   "title": "Five devices in this poem",
+   "trick": "**M**y **A**unt **S**ings **I**n **R**ain",
    "meaning": [
-    "**A**ssume it equals $\\dfrac ab$ with $a$, $b$ coprime.",
-    "**S**quare both sides.",
-    "**D**ivide twice: the prime divides $a$, then it divides $b$.",
-    "**C**ontradict \"coprime\" and conclude."
+    "**M**etaphor: the first step is the hardest",
+    "**A**ntithesis: pull forward vs push back; comfort vs growth",
+    "**S**ymbolism: comfort, future, first step",
+    "**I**magery: no crowd; pushed back in fear",
+    "**R**hetorical question: will it pull you or push you?"
    ],
-   "prompt": "What are the four moves in the proof that a square root is irrational?"
+   "prompt": "The five devices in Believe in Yourself?"
   },
   {
-   "id": "rst-self-swap-chain",
-   "title": "The three properties of a relation",
-   "trick": "**R S T** = **self, swap, chain**",
+   "id": "believe-speech-format",
+   "title": "Speech, top to bottom",
+   "trick": "**G**ood **H**ooks **P**ull **B**ig **B**rave **C**rowds **T**ogether",
    "meaning": [
-    "**R**eflexive: every element is related to it**self**, $(a,a)\\in R$.",
-    "**S**ymmetric: **swap** the pair and it is still there, $(a,b)\\Rightarrow(b,a)$.",
-    "**T**ransitive: a **chain** closes, $(a,b)$ and $(b,c)\\Rightarrow(a,c)$."
+    "**G**reet and introduce yourself",
+    "**H**ook: a quote, a question or a surprising fact",
+    "**P**urpose of the speech",
+    "**B**ody point 1 and **B**ody point 2, with examples",
+    "**C**onclusion: sum up, a memorable last line",
+    "**T**hank the audience"
    ],
-   "prompt": "What do reflexive, symmetric and transitive each ask you to check?"
+   "prompt": "The parts of a speech, in order?"
   },
   {
-   "id": "one-one-onto-arrows",
-   "title": "One-one or onto? Look at the arrows",
-   "trick": "One-one: **no sharing**. Onto: **no one left out**.",
+   "id": "believe-small-climbers-card",
+   "title": "Small Climbers Conquer Fear",
+   "trick": "Small Climbers Conquer Fear",
    "meaning": [
-    "**One-one:** no two arrows land on the same element of the codomain.",
-    "**Onto:** no element of the codomain is left without an arrow, so range = codomain."
+    "Step up alone · Choices: pull or push · Comfort trap · First step with self-belief."
    ],
-   "prompt": "In an arrow diagram, how do you spot one-one and onto?"
+   "card": true
+  },
+  {
+   "id": "believe-speech-card",
+   "title": "Assembly speech format",
+   "trick": "Assembly speech format",
+   "meaning": [
+    "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
+   ],
+   "card": true
   }
  ],
  "maths/ch-02": [
@@ -4477,6 +4603,54 @@
    "trick": "Letter for lungs, number for fire",
    "meaning": [
     "A lower, B higher toxicity. 1 no flame spread, 2L mild, 2 flammable, 3 highly flammable. R-1234ze(E) is A2L; R-514A is B1."
+   ],
+   "card": true
+  }
+ ],
+ "hvac-mastery/ch-38": [
+  {
+   "id": "ch38-decoupler-direction",
+   "title": "Which way is the decoupler flowing?",
+   "trick": "**Down is dull, up is trouble**",
+   "meaning": [
+    "Supply → return (down the bridge): surplus primary flow, only a waste of pumping.",
+    "Return → supply (up the bridge): deficit flow, warm water mixes into the coils' supply."
+   ],
+   "prompt": "What does flow from return to supply in the decoupler mean?"
+  },
+  {
+   "id": "ch38-affinity",
+   "title": "The affinity laws",
+   "trick": "**One, two, three: flow, head, power**",
+   "meaning": [
+    "Flow goes with speed to the power **1**, head with speed to the power **2**, power with speed to the power **3**."
+   ],
+   "prompt": "How do flow, head and power change with pump speed?"
+  },
+  {
+   "id": "ch38-low-dt-causes",
+   "title": "Where low ΔT comes from",
+   "trick": "**Three-way, wide open, wrong coil, too cold**",
+   "meaning": [
+    "**Three-way** valves and bypasses; valves **wide open** (oversized, cannot close, setpoints unreachable); the **wrong coil** (fouled or selected for another ΔT); supply water **too cold**."
+   ],
+   "prompt": "Name four causes of low ΔT syndrome."
+  },
+  {
+   "id": "low-dt",
+   "title": "Where low ΔT comes from",
+   "trick": "Where low ΔT comes from",
+   "meaning": [
+    "Three-way valves and bypasses; valves wide open or unable to close; wrong or fouled coils; supply water too cold."
+   ],
+   "card": true
+  },
+  {
+   "id": "affinity",
+   "title": "One, two, three",
+   "trick": "One, two, three",
+   "meaning": [
+    "Flow, head, power go with speed to the 1, 2, 3. Only on a pure-friction system curve."
    ],
    "card": true
   }

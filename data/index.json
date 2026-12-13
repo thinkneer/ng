@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "classes": [
     {
       "id": "9",
@@ -16,9 +16,352 @@
               "id": "maths",
               "name": "Mathematics",
               "short": "Maths",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "041",
+              "status": "live",
+              "path": "content/class-9/general/maths",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "Number System",
+                  "colour": "1F5FAD",
+                  "marks": 7,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "The World of Numbers",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "The World of Algorithms",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "Algebra",
+                  "colour": "0E8A7E",
+                  "marks": 20,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Introduction to Linear Polynomials",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Exploring Algebraic Identities",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Two Variables, One Line",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "Coordinate Geometry",
+                  "colour": "C2571A",
+                  "marks": 4,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Orienting Yourself: The Use of Coordinates",
+                      "unit": "III",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III Coordinate Geometry: 4 marks (CBSE 2026-27); plotting points, quadrants, points on the axes and the distance formula are favourite 1-, 2- and 3-mark questions (estimate)",
+                      "summary": "Grids from Harappan cities to Descartes · a room on a grid · axes, origin, the Cartesian plane · quadrants and signs · (x, y) as an ordered pair · planning with coordinates · distance parallel to an axis · the distance formula · reflections · circles, squares, street grids",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "figure": 3,
+                        "mnemonic": 3,
+                        "draw": 1,
+                        "explain": 1,
+                        "numerical": 4,
+                        "derive": 1,
+                        "graph": 1
+                      },
+                      "words": 3649,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 1
+                      },
+                      "book": {
+                        "file": "iemh101",
+                        "pages": [
+                          1,
+                          15
+                        ],
+                        "start_at": "1.1 Introduction",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "Orienting Yourself: The Use of Coordinates"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "1.1 Introduction",
+                            "notes": "Grids before graphs: where coordinates came from"
+                          },
+                          {
+                            "at": "1.2 Settling In",
+                            "notes": "A map you can feel: a room on a grid"
+                          },
+                          {
+                            "at": "1.3 The 2-d Cartesian",
+                            "notes": "Axes, origin and the plane"
+                          },
+                          {
+                            "at": "So far, we have only",
+                            "notes": "Four quadrants and the sign rule"
+                          },
+                          {
+                            "at": "Can you now see the",
+                            "notes": "What (x, y) really means"
+                          },
+                          {
+                            "at": "Exercise Set 1.2",
+                            "notes": "Planning with coordinates"
+                          },
+                          {
+                            "at": "1.4 Distance Between Two Points",
+                            "notes": "Distance along a line parallel to an axis"
+                          },
+                          {
+                            "at": "Look at triangle ADM",
+                            "notes": "The distance between any two points"
+                          },
+                          {
+                            "at": "It makes no difference whether",
+                            "notes": "Negative coordinates and reflections"
+                          },
+                          {
+                            "at": "*6. Are the points",
+                            "notes": "Going further (enrichment, not assessed)"
+                          },
+                          {
+                            "at": "14. A city has two",
+                            "notes": "Street grids: why the order and the signs matter"
+                          },
+                          {
+                            "at": "15. A computer graphics program",
+                            "notes": "Circles and squares from coordinates"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "Geometry",
+                  "colour": "2E8B3A",
+                  "marks": 25,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "I'm Up and Down, and Round and Round",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Propositions and their Converses",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Quadrilaterals",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "Mensuration",
+                  "colour": "B0204F",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Measuring Space: Perimeter and Area",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Math of Space: Surface Area and Volume",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "VI",
+                  "name": "Statistics and Probability",
+                  "colour": "5A6B7B",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "The Mathematics of Maybe: Introduction to Probability",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "How Quantities Combine: Understanding Data",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F5FAD",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Old NCERT Class 9 Mathematics book (replaced from 2026-27): Number Systems, Polynomials, Coordinate Geometry, Linear Equations in Two Variables, Introduction to Euclid's Geometry, Lines and Angles, Triangles, Quadrilaterals, Circles, Heron's Formula, Surface Areas and Volumes, Statistics. Many ideas return in the new book Ganita Manjari under new chapters; follow the new chapters here.",
+                "Questions and sections marked with an asterisk (*) in Ganita Manjari: enrichment, not assessed in examinations (the book's own note)."
+              ],
+              "links": {
+                "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+                "CBSE curriculum": "https://cbseacademic.nic.in/"
+              },
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 14
+              },
+              "exam_mode": "built"
             },
             {
               "id": "science",
@@ -787,11 +1130,120 @@
                       "number": 6,
                       "title": "How Forces Affect Motion",
                       "unit": "phy",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Physics (placeholder 24 marks, shared by Ch 4, 6, 7, 10); the three laws with everyday examples, F = ma numericals with friction or a velocity-time graph, mass vs weight, inertia and third-law pairs are favourite 2-, 3- and 5-mark questions (estimate)",
+                      "summary": "Force and its effects · newton and the spring balance · net force, balanced and unbalanced forces · friction · Galileo's ramps and inertia · Newton's first law · F = ma · weight W = mg · softer stops · third law, walking, rockets, recoil · systems of objects · friction lab",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 2,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "figure": 3,
+                        "numerical": 7,
+                        "draw": 2,
+                        "explain": 2,
+                        "steps": 1,
+                        "mnemonic": 3,
+                        "derive": 1,
+                        "graph": 2,
+                        "compare": 2
+                      },
+                      "words": 4790,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iesc106",
+                        "pages": [
+                          1,
+                          22
+                        ],
+                        "start_at": "In Chapter 4, you learnt",
+                        "end_before": "At a Glance",
+                        "drop": [
+                          "Exploration|Grade 9",
+                          "How Forces Affect Motion",
+                          "y",
+                          "Curiosity",
+                          "Grade 6",
+                          "Grade 8",
+                          "Chapter 4",
+                          "Chapter 5"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "6.1 The Concept of Force",
+                            "notes": "What a force is, and how we measure it"
+                          },
+                          {
+                            "at": "6.2 Balanced and Unbalanced Forces",
+                            "notes": "Balanced and unbalanced forces"
+                          },
+                          {
+                            "at": "6.3 The Force of Friction",
+                            "notes": "Friction: the force that is always there"
+                          },
+                          {
+                            "at": "Activity 6.2: Let us measure",
+                            "notes": "In the lab: measuring friction with a spring balance"
+                          },
+                          {
+                            "at": "Now, conduct a thought experiment.",
+                            "notes": "Galileo's ramps and inertia"
+                          },
+                          {
+                            "at": "6.4 Newton’s First Law of",
+                            "notes": "Newton's first law of motion"
+                          },
+                          {
+                            "at": "6.5 Newton’s Second Law of",
+                            "notes": "Newton's second law: F = ma"
+                          },
+                          {
+                            "at": "You know that under the",
+                            "notes": "Weight: the force of gravity, F = mg"
+                          },
+                          {
+                            "at": "In a game of cricket,",
+                            "notes": "Softer stops: catching, airbags and coconuts"
+                          },
+                          {
+                            "at": "Example 6.4: A weight lifter",
+                            "notes": "Solving problems with F = ma"
+                          },
+                          {
+                            "at": "6.6 Newton’s Third Law of",
+                            "notes": "Newton's third law: forces come in pairs"
+                          },
+                          {
+                            "at": "On television, you might have",
+                            "notes": "Rockets, recoil and the falling mango"
+                          },
+                          {
+                            "at": "6.7 Forces Acting on a",
+                            "notes": "A system of objects"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-07",
@@ -1325,10 +1777,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 12,
-                "mustknow": 12,
-                "formulas": 12,
-                "questions": 12,
+                "notes": 13,
+                "mustknow": 13,
+                "formulas": 13,
+                "questions": 13,
                 "chapters": 13
               },
               "exam_mode": "built"
@@ -2696,11 +3148,67 @@
                       "number": 2,
                       "title": "Believe in Yourself",
                       "unit": "u8",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (5) · 2–3-mark answers on no crowd, pull or push, the comfort trap, the first step, antithesis and symbols · is self-belief enough? · assembly speech (school papers; estimates)",
+                      "summary": "Robert Langley · four quatrains, abcb · step up alone; hope pulls, fear pushes; comfort and the status quo stop growth; the first step is the hardest · guide's direct address · metaphor, antithesis, symbols · Latin phrases, rhetorical questions · assembly speech",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "case": 3,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "fill": 8,
+                        "explain": 3,
+                        "figure": 1,
+                        "mnemonic": 3,
+                        "draw": 1,
+                        "compare": 1
+                      },
+                      "words": 3540,
+                      "read_minutes": 13,
+                      "book": {
+                        "file": "iebe108",
+                        "pages": [
+                          16,
+                          16
+                        ],
+                        "start_after": "Reading for Appreciation",
+                        "end_after": "Robert Langley",
+                        "verse": true,
+                        "sections": [
+                          {
+                            "at": "Step up to the challenge",
+                            "notes": "Stanza 1: just you and the future"
+                          },
+                          {
+                            "at": "Will it pull you forward",
+                            "notes": "Stanza 2: pulled forward or pushed back"
+                          },
+                          {
+                            "at": "There is such ease in",
+                            "notes": "Stanza 3: the comfort trap"
+                          },
+                          {
+                            "at": "The first step is the",
+                            "notes": "Stanza 4: the first step"
+                          }
+                        ],
+                        "map": true
+                      },
+                      "cards": 9,
+                      "mnemonics": 5
                     }
                   ]
                 }
@@ -2721,10 +3229,10 @@
               },
               "papers": [],
               "counts": {
-                "notes": 15,
-                "mustknow": 15,
-                "formulas": 15,
-                "questions": 15,
+                "notes": 16,
+                "mustknow": 16,
+                "formulas": 16,
+                "questions": 16,
                 "chapters": 16
               },
               "exam_mode": null
@@ -2805,7 +3313,7 @@
                       "words": 2250,
                       "read_minutes": 7,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 7
                     }
                   ]
                 },
@@ -4917,7 +5425,7 @@
                       "words": 2286,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-02",
@@ -8050,13 +8558,13 @@
                       },
                       "marks_hint": "Gulf practice: depth, not marks",
                       "summary": "Hot vs humid design days · FAHU load and condensate · ASHRAE 62.1 outdoor air · Al Sa'fat, Estidama, UAE.S 5010, RSB · kW/TR and COP · Burj Khalifa pressure zones · Empower, Tabreed, Expo 2020 · Qatar stadium spot cooling · the project chain",
-                      "questions": 25,
+                      "questions": 27,
                       "question_types": {
                         "mcq": 8,
                         "ar": 3,
                         "vsa2": 4,
                         "sa3": 4,
-                        "la5": 3,
+                        "la5": 5,
                         "case": 3
                       },
                       "diagrams": [],
@@ -8121,11 +8629,41 @@
                       "number": 38,
                       "title": "Chilled-water plants: pumping, ΔT, thermal storage and optimisation",
                       "unit": "H",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Gulf practice: depth, not marks",
+                      "summary": "Q = ṁcpΔT and whole-plant kW/TR · primary–secondary and the decoupler · variable primary flow and minimum-flow bypass · pump power, affinity laws and control head · low ΔT syndrome · chilled-water and ice storage, load levelling · CHW reset, condenser water and chiller staging",
+                      "questions": 23,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 5,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 6,
+                        "figure": 2,
+                        "draw": 2,
+                        "mnemonic": 3,
+                        "compare": 1,
+                        "explain": 1,
+                        "graph": 1,
+                        "derive": 1,
+                        "steps": 1,
+                        "fill": 1
+                      },
+                      "words": 4072,
+                      "read_minutes": 16,
+                      "cards": 12,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-39",
@@ -8244,10 +8782,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 8,
-                "mustknow": 8,
-                "formulas": 8,
-                "questions": 8,
+                "notes": 9,
+                "mustknow": 9,
+                "formulas": 9,
+                "questions": 9,
                 "chapters": 47
               },
               "exam_mode": "built"
@@ -10624,6 +11162,7 @@
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",
+    "9/maths": "data/patterns/class-9/maths.json",
     "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",

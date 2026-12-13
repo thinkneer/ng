@@ -1,6 +1,6 @@
 # Class 9 · Mathematics — status
 
-_School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the school on the CBSE syllabus; internal assessment 20. Syllabus 2026–27. Not started yet: the scheduled Class 9 run sets the subject up and writes ch-01 when English is finished (see `status/class-9/roadmap.md`)._
+_School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the school on the CBSE syllabus; internal assessment 20 (pen-paper tests and multiple assessment 10, portfolio 5, lab practical 5). Syllabus 2026–27. Live since 13 Dec 2026 (setup + ch-01)._
 
 ## Book (contents checked 8 Dec 2026 against the PDFs)
 **New NCERT book from 2026–27: *Ganita Manjari*, Textbook of Mathematics for Grade 9**, Part I (April 2026, 8 chapters) and Part II (August 2026, 6 chapters, numbered 9–14). It replaces the old Class 9 *Mathematics* book; put the old book in `subject.json → not_in_syllabus`.
@@ -48,7 +48,7 @@ Questions and sections marked with an asterisk (*) in the book are enrichment, "
 ## Class 10 ← Class 9 links (fill as chapters are written)
 | Class 9 chapter | Feeds Class 10 |
 |---|---|
-| ch-01 Coordinates | 10.7 Coordinate Geometry |
+| ch-01 Coordinates | 10.7 Coordinate Geometry (distance formula, reflections; midpoint and collinearity met as enrichment) |
 | ch-02 Linear Polynomials | 10.2 Polynomials, 10.3 Pair of Linear Equations |
 | ch-03 The World of Numbers | 10.1 Real Numbers |
 | ch-04 Algebraic Identities | 10.2, 10.4 Quadratic Equations |
@@ -63,12 +63,18 @@ Questions and sections marked with an asterisk (*) in the book are enrichment, "
 | ch-13 Two Variables, One Line | 10.3 Pair of Linear Equations |
 | ch-14 Surface Area and Volume | 10.12 Surface Areas and Volumes |
 
+## Setup (13 Dec 2026)
+- `data/classes.json`: Class 9 `maths` live, code 041. `subject.json` units and marks from the **CBSE Class 9 curriculum 2026-27** (cbseacademic.nic.in, Maths_SecP1IX_2026-27): I Number System 7 (ch-03, ch-11), II Algebra 20 (ch-02, 04, 08, 13), III Coordinate Geometry 4 (ch-01), IV Geometry 25 (ch-05, 09, 12), V Mensuration 14 (ch-06, 14), VI Statistics and Probability 10 (ch-07, 10). CBSE's list does not name Algorithms; placing ch-11 under Number System is our reading. Internal assessment 20 = pen-paper tests and multiple assessment 10, portfolio 5, lab practical 5. Typology weights: remembering and understanding 43, applying 19, analysing/evaluating/creating 18.
+- **Advanced level (CBSE, from 2026-27):** an optional separate 25-mark, one-hour paper on higher-order thinking, shown separately on the mark sheet and not added to the total (noted in `internal_note`). Not built: our questions target the standard 80-mark paper; harder la5 items marked `First principles` can later seed an Advanced set.
+- `data/patterns/class-9/maths.json`: provisional, the Class 10 sample-paper layout (38 questions: 20 × 1, 5 × 2, 6 × 3, 4 × 5, 3 case × 4).
+- `timeline.json`: big-ideas timeline for Class 9 Maths started (6 events, all ch-01).
+
 ## Done
-- nothing yet
+- **ch-01 Orienting Yourself: The Use of Coordinates** (13 Dec 2026). Book: iemh101, 15 pages (1.1 Introduction, 1.2 Settling In, 1.3 Cartesian system, Exercise Sets 1.1–1.2, 1.4 Distance, Think and Reflect boxes, 16 end exercises, *6–*13 enrichment). 12 sections: history (3 discovery cards: Harappan grid, Brahmagupta 628, Descartes 1637), a room on a grid (own 14 × 11 ft plan, 4 pins), axes and origin, quadrants (figure with 6 pins + `ng-draw`), meaning of (x, y), planning (fourth corner, centring a table, door-swing side note), distance parallel to an axis, distance formula (own figure, `ng-derive`, `ng-numerical`), **living graph** (closest point on the x-axis + Heron's AP + PB curve), reflections (own figure), circles and squares (screen icons, square test), street grids (signed coordinates), going further (collinear, midpoint; enrichment, not assessed). Every book exercise idea is taught with our own numbers. Quick check in every section; 3 mnemonics. **Innovation:** Sheets page (derivation sheet of the distance formula; famous problem: Heron's walk to the river, solved by reflection) tied to the living graph and to q27. 27 questions (9 MCQ, 3 A–R, 5 × 2, 5 × 3, 3 × 5, 2 case), 13 cards, 22 new dictionary terms (maths, Class 9 senses). Recipe iemh101 tested with the real `reflow()`: 12/12 sections; no `bookmap.json` (the map check read 40 blocks back differently on this layout).
 
 ## Corrections
-- none yet
+- Book slip noticed: the introduction dates Ptolemy "c. 150 BCE"; he worked about 150 CE. Our notes and timeline say 150 CE.
 
 ## What's next (in this order)
-1. Setup + ch-01 Orienting Yourself: The Use of Coordinates
-2. ch-02 … ch-14 in book order, one per run.
+1. ch-02 Introduction to Linear Polynomials (iemh102), then ch-03 … ch-14 in book order, one per run.
+2. Recipes: first heading anchors like "1.1 Introduction" work; the end-of-chapter heading is set in small caps and extracts as "End - of -chaptEr ExErcisEs", so anchor on the first exercise line instead.

@@ -131,6 +131,24 @@
    ]
   },
   {
+   "id": "thermocline",
+   "word": "thermocline",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-moh-klyn",
+   "short": "the thin mixed layer between warm and cold water in a storage tank",
+   "senses": [
+    {
+     "meaning": "The band of changing temperature between the warm upper layer and the cold lower layer of a stratified tank. It rises as the tank charges and falls as it discharges; the thinner it stays, the more of the tank is usable.",
+     "example": "Sensors every metre up the tank showed the thermocline 6 m above the floor at noon.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "stratified-tank"
+   ]
+  },
+  {
    "id": "thermodynamic-temperature-scale",
    "word": "thermodynamic temperature scale",
    "kind": "term",
@@ -240,6 +258,24 @@
    "related": [
     "blowdown",
     "cycles-of-concentration"
+   ]
+  },
+  {
+   "id": "trim-and-respond",
+   "word": "trim and respond",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TRIM and ri-SPOND",
+   "short": "a reset logic that nudges a setpoint by the number of zones asking for more",
+   "senses": [
+    {
+     "meaning": "A control method for resetting a setpoint such as chilled-water supply temperature: with no requests the setpoint is trimmed slowly towards saving energy; each zone request (for example a valve nearly wide open) makes it respond the other way.",
+     "example": "Trim and respond raised the chilled-water supply to 7 °C at night when no coil valve was more than 70 % open.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "chiller-staging"
    ]
   },
   {

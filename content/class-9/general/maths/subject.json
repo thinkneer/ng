@@ -1,0 +1,143 @@
+{
+ "$schema": "../../../../schemas/subject.schema.json",
+ "id": "maths",
+ "name": "Mathematics",
+ "code": "041",
+ "class": "9",
+ "stream": "general",
+ "syllabus_year": "2026-27",
+ "theory_marks": 80,
+ "internal_marks": 20,
+ "internal_note": "Internal assessment 20 (CBSE curriculum 2026-27, set by the school): pen-paper tests and multiple assessment 10 (5 + 5), portfolio 5, lab practical (maths lab activities) 5. From 2026-27 CBSE also offers an optional Advanced level in Class 9 Maths: a separate 25-mark, one-hour paper on higher-order thinking, shown separately on the mark sheet and not added to the total. Everyone takes the standard 80-mark paper.",
+ "duration_minutes": 180,
+ "colour": "1F5FAD",
+ "units": [
+  {
+   "id": "I",
+   "name": "Number System",
+   "colour": "1F5FAD",
+   "marks": 7,
+   "chapters": [
+    {
+     "id": "ch-03",
+     "number": 3,
+     "title": "The World of Numbers"
+    },
+    {
+     "id": "ch-11",
+     "number": 11,
+     "title": "The World of Algorithms"
+    }
+   ]
+  },
+  {
+   "id": "II",
+   "name": "Algebra",
+   "colour": "0E8A7E",
+   "marks": 20,
+   "chapters": [
+    {
+     "id": "ch-02",
+     "number": 2,
+     "title": "Introduction to Linear Polynomials"
+    },
+    {
+     "id": "ch-04",
+     "number": 4,
+     "title": "Exploring Algebraic Identities"
+    },
+    {
+     "id": "ch-08",
+     "number": 8,
+     "title": "Predicting What Comes Next: Exploring Sequences and Progressions"
+    },
+    {
+     "id": "ch-13",
+     "number": 13,
+     "title": "Two Variables, One Line"
+    }
+   ]
+  },
+  {
+   "id": "III",
+   "name": "Coordinate Geometry",
+   "colour": "C2571A",
+   "marks": 4,
+   "chapters": [
+    {
+     "id": "ch-01",
+     "number": 1,
+     "title": "Orienting Yourself: The Use of Coordinates"
+    }
+   ]
+  },
+  {
+   "id": "IV",
+   "name": "Geometry",
+   "colour": "2E8B3A",
+   "marks": 25,
+   "chapters": [
+    {
+     "id": "ch-05",
+     "number": 5,
+     "title": "I'm Up and Down, and Round and Round"
+    },
+    {
+     "id": "ch-09",
+     "number": 9,
+     "title": "Propositions and their Converses"
+    },
+    {
+     "id": "ch-12",
+     "number": 12,
+     "title": "Quadrilaterals"
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Mensuration",
+   "colour": "B0204F",
+   "marks": 14,
+   "chapters": [
+    {
+     "id": "ch-06",
+     "number": 6,
+     "title": "Measuring Space: Perimeter and Area"
+    },
+    {
+     "id": "ch-14",
+     "number": 14,
+     "title": "Math of Space: Surface Area and Volume"
+    }
+   ]
+  },
+  {
+   "id": "VI",
+   "name": "Statistics and Probability",
+   "colour": "5A6B7B",
+   "marks": 10,
+   "chapters": [
+    {
+     "id": "ch-07",
+     "number": 7,
+     "title": "The Mathematics of Maybe: Introduction to Probability"
+    },
+    {
+     "id": "ch-10",
+     "number": 10,
+     "title": "How Quantities Combine: Understanding Data"
+    }
+   ]
+  }
+ ],
+ "not_in_syllabus": [
+  "Old NCERT Class 9 Mathematics book (replaced from 2026-27): Number Systems, Polynomials, Coordinate Geometry, Linear Equations in Two Variables, Introduction to Euclid's Geometry, Lines and Angles, Triangles, Quadrilaterals, Circles, Heron's Formula, Surface Areas and Volumes, Statistics. Many ideas return in the new book Ganita Manjari under new chapters; follow the new chapters here.",
+  "Questions and sections marked with an asterisk (*) in Ganita Manjari: enrichment, not assessed in examinations (the book's own note)."
+ ],
+ "content_note": "Book: NCERT 'Ganita Manjari', Textbook of Mathematics for Grade 9 (new from 2026-27), Part I (Ch 1–8) and Part II (Ch 9–14). Class 9 has no board exam: the annual exam (80 marks, 3 hours) is set by the school on the CBSE syllabus. Unit marks follow the CBSE curriculum 2026-27 (Number System 7, Algebra 20, Coordinate Geometry 4, Geometry 25, Mensuration 14, Statistics and Probability 10); placing Ch 11 (Algorithms) under Number System is our reading. Recheck cbseacademic.nic.in.",
+ "links": {
+  "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+  "CBSE curriculum": "https://cbseacademic.nic.in/"
+ }
+}

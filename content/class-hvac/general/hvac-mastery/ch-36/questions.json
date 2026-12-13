@@ -643,5 +643,73 @@
    }
   ],
   "model_answer": "**(i)** 29.4 bar static.\n\n**(ii)** $(16-4)/0.0981 \\approx 122$ m per zone.\n\n**(iii)** <mark>Three zones</mark> of roughly 100 m.\n\n**(iv)** Each plate heat exchanger costs about 1 K; upper coils are selected for the warmer water. Chillers in the basement stay on the lowest zone, within 10.3 bar if the static over them is kept low.\n\n:::tip A complete answer shows\n- static pressure at the foot of the riser\n- a comparison with the 16 bar and 10.3 bar ratings\n- a zoning scheme with pressure-break exchangers\n- the temperature penalty of each exchanger\n:::\n\n**Where people slip:** adding pump pressure only at the top of the riser instead of at the foot."
+ },
+ {
+  "id": "hv-36-q26",
+  "chapter": "ch-36",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: mass balance on moist air",
+  "stem": "A coastal hotel's FAHUs bring in 8000 L/s of outdoor air. On the humid design day the air enters at 27.2 g/kg (v = 0.911 m³/kg) and leaves the coils at 9.3 g/kg. (a) Find the condensate flow at design in L/h. (b) Over a cooling season of 5000 hours the average moisture removed is 10 g/kg (assumed). Find the yearly condensate. (c) The hotel's 800 TR water-cooled plant runs 3000 equivalent full-load hours at COP 5.5 with towers at 4 cycles of concentration. What share of the tower make-up could the condensate replace?",
+  "hint": "Condensate = dry-air mass flow × moisture removed; make-up from heat rejected (Ch 37).",
+  "model_answer": "**Approach:** a water mass balance on the coil's air stream, then a water balance on the towers.\n\n**Given:** 8000 L/s, $v$ = 0.911 m³/kg, 27.2 → 9.3 g/kg; season 5000 h at 10 g/kg; 800 TR, COP 5.5, 3000 h, CoC 4<br>**To find:** condensate at design and per year; share of make-up\n\n**Model:** steady flow; all condensed water collected; $h_{fg}$ ≈ 2400 kJ/kg for tower evaporation; drift neglected.\n\n**Solution:**\n\n$$\\dot m_a = \\frac{8}{0.911} = 8.78\\ \\text{kg/s}$$\n\n$$\\dot m_w = 8.78 \\times \\frac{27.2 - 9.3}{1000} = 0.157\\ \\text{kg/s}$$\n\n$$\\boxed{\\approx 566\\ \\text{L/h at design}}$$\n\n$$\\begin{aligned}M_\\text{cond} &= 8.78 \\times 0.010 \\times 3600 \\times 5000\\\\ &\\approx 1580\\ \\text{m}^3\\ \\text{a year}\\end{aligned}$$\n\nTower:\n\n$$\\begin{aligned}\\dot Q_\\text{rej} &= 800 \\times 3.517\\,(1 + 1/5.5)\\\\ &= 3325\\ \\text{kW}\\end{aligned}$$\n\n$$M = \\frac{3325}{2400} \\times \\frac{4}{3} = 1.85\\ \\text{kg/s}$$\n\n$$M_\\text{yr} = 1.85 \\times 3000 \\times 3600 \\approx 19\\,950\\ \\text{m}^3$$\n\n$$\\boxed{\\text{Share} \\approx 8\\ \\%}$$\n\n<mark>Condensate is clean, cold and free, but it covers only a small part of tower make-up</mark>; it suits irrigation or make-up topping, with TSE or other sources for the rest.\n\n**Check:** design condensate per 1000 L/s is $566/8 = 71$ L/h, matching the chapter's 70 L/h. ✓\n\n:::tip A complete answer shows\n- dry-air mass flow from the specific volume\n- condensate from the humidity-ratio drop\n- yearly volume with the stated assumption\n- tower make-up from heat rejected, and the share\n:::\n\n**Where people slip:** using 1.2 kg/m³ for hot humid air, or forgetting blowdown in the make-up.\n\n**Going further:** condensate is near 10 °C; where in the plant would that coldness be worth more than its water?",
+  "scheme": [
+   {
+    "step": "Dry-air flow 8.78 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Condensate about 566 L/h",
+    "marks": 1
+   },
+   {
+    "step": "About 1580 m³ a year",
+    "marks": 1
+   },
+   {
+    "step": "Make-up about 19 950 m³",
+    "marks": 1
+   },
+   {
+    "step": "Share about 8 % with judgement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-36-q27",
+  "chapter": "ch-36",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics and heat exchanger approach",
+  "stem": "A 400 m residential tower is served from a basement plant supplying 5.0 °C water. (a) Find the static pressure at the bottom of one continuous 400 m water column, and of a 135 m zone. (b) The tower is split into three zones by plate heat exchangers, each with a 1 K approach, in series up the building. Find the supply temperature in each zone. (c) The top zone needs 1200 kW with coils returning water at 13 °C. Find its water flow, and compare with the flow if it received 5.0 °C water.",
+  "hint": "$p = \\rho g h$; each exchanger adds its approach; then $\\dot m = \\dot Q/(c_p \\Delta T)$.",
+  "model_answer": "**Approach:** hydrostatics for the pressure, the exchanger approach for the temperature, then an energy balance for the flow.\n\n**Given:** $h$ = 400 m and 135 m; 5.0 °C plant supply; three zones, 1 K approach per exchanger; top zone 1200 kW, return 13 °C<br>**To find:** static pressures, zone supply temperatures, top-zone flow\n\n**Model:** water at 1000 kg/m³; static head only (the pump adds more); exchangers in series from zone 1 up.\n\n**Solution:**\n\n$$p_{400} = 1000 \\times 9.81 \\times 400 = 39.2\\ \\text{bar}$$\n\n$$p_{135} = 1000 \\times 9.81 \\times 135 = 13.2\\ \\text{bar}$$\n\nZone 1 (plant water): 5.0 °C; zone 2: 6.0 °C; zone 3: 7.0 °C.\n\n$$\\dot m_3 = \\frac{1200}{4.19 \\times (13 - 7)} = 47.7\\ \\text{L/s}$$\n\n$$\\dot m_{5} = \\frac{1200}{4.19 \\times 8} = 35.8\\ \\text{L/s}$$\n\n$$\\boxed{\\text{Top zone needs } 33\\ \\%\\ \\text{more water}}$$\n\nZoning brings the pressure within the 16 bar class of ordinary valves and coils, <mark>at the price of 2 K warmer water at the top</mark>: larger coils or more flow there, and less dehumidification.\n\n**Check:** 10 m of water ≈ 1 bar, so 400 m ≈ 39 bar. ✓\n\n:::tip A complete answer shows\n- static pressure from $\\rho g h$ for both heights\n- approaches added zone by zone\n- top-zone flow at the smaller ΔT and the comparison\n- the trade-off stated\n:::\n\n**Where people slip:** forgetting that the pump's head adds to the static pressure at the bottom of each zone.\n\n**Going further:** what approach would each exchanger need for the top zone to get 6.0 °C water, and what does that do to their size?",
+  "scheme": [
+   {
+    "step": "39.2 bar and 13.2 bar",
+    "marks": 1
+   },
+   {
+    "step": "Zone temperatures 5, 6, 7 °C",
+    "marks": 1
+   },
+   {
+    "step": "Top-zone flow 47.7 L/s",
+    "marks": 1
+   },
+   {
+    "step": "35.8 L/s and 33 % more",
+    "marks": 1
+   },
+   {
+    "step": "Trade-off stated",
+    "marks": 1
+   }
+  ]
  }
 ]
