@@ -424,7 +424,14 @@ if (classes) {
                   if (i && e.year < tl.events[i - 1].year) err(tlPath, `events[${i}] (${e.who}): years must run in order (${e.year} after ${tl.events[i - 1].year})`);
                   if (e.further && !/^(https:\/\/|#\/)/.test(e.further.url)) err(tlPath, `events[${i}]: further.url must be https://… or an app route #/…`);
                   if (e.further && /github/i.test(e.further.url)) err(tlPath, `events[${i}]: no GitHub links for students`);
+                  if (e.image) {
+                    const imf = join(dir, e.image.file);
+                    if (!existsSync(imf)) err(tlPath, `events[${i}] (${e.who}): image ${e.image.file} not found`);
+                    else if (statSync(imf).size > 120 * 1024) err(tlPath, `events[${i}] (${e.who}): image ${e.image.file} is over 120 KB (resize to about 400 px wide)`);
+                  }
                 });
+                const pics = tl.events.filter((e) => e.image).length;
+                if (!pics && /class-(9|10|11|12)\//.test(tlPath)) warn(tlPath, 'no pictures yet: add 2–6 public-domain pictures (events[].image)');
                 outSubj.timeline = true;
               }
             }
@@ -452,10 +459,10 @@ if (classes) {
               const grid = !!pat?.sections?.every((x) => x.count && x.marks_each && x.types?.length);
               outSubj.exam_mode = (grid && counts.questions > 0) ? 'built' : outSubj.papers.length ? 'fixed' : null;
             }
-            // orphan chapter folders
+            // orphan chapter folders (papers/ holds fixed papers, art/ the timeline pictures)
             for (const entry of readdirSync(dir)) {
               const p = join(dir, entry);
-              if (statSync(p).isDirectory() && entry !== 'papers' && !chapterIds.has(entry)) {
+              if (statSync(p).isDirectory() && entry !== 'papers' && entry !== 'art' && !chapterIds.has(entry)) {
                 err(p, `chapter folder "${entry}" is not listed in subject.json`);
               }
             }

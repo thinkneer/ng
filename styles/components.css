@@ -630,6 +630,14 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
   .nb__body summary { min-height: 0; }
 }
 
+/* Try this on paper (admin decision, 13 Dec 2026): a compact highlighted box like a textbook's "Think and reflect";
+   a coloured edge and a small label, no big icon. Built by paperBox() in app/ui.js. */
+.paperbox { border-left: 4px solid var(--unit, var(--accent)); background: color-mix(in srgb, var(--unit, var(--accent)) 9%, var(--surface)); border-radius: 0 var(--r-md) var(--r-md) 0; padding: var(--s-3) var(--s-4); }
+.paperbox__label { display: flex; align-items: center; gap: 0.4em; font-size: var(--fs-caption); font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: color-mix(in srgb, var(--unit, var(--accent)) 75%, var(--text)); }
+.paperbox__label svg { width: 0.95rem; height: 0.95rem; flex: none; }
+.paperbox__text { margin: var(--s-1) 0 0; font-size: var(--fs-subhead); line-height: 1.5; }
+@media print { .paperbox { -webkit-print-color-adjust: exact; print-color-adjust: exact; break-inside: avoid; } }
+
 /* Big ideas timeline (…/<subject>/timeline) */
 .tl { list-style: none; margin: 0; padding: 0 0 0 var(--s-2); }
 .tl__era { margin: var(--s-5) 0 var(--s-2) calc(-1 * var(--s-2)); font-size: var(--fs-footnote); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); }
@@ -643,7 +651,14 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .tl__then { font-size: var(--fs-footnote); margin-top: 2px; line-height: 1.4; }
 .tl__links { display: flex; flex-wrap: wrap; gap: var(--s-1); margin-top: var(--s-2); }
 .tl__links .chip { font-size: var(--fs-caption); }
-@media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } }
+.tl__soon { color: var(--text-3); border-style: dashed; }
+.tl__pic { float: right; width: 5.5rem; margin: 2px 0 var(--s-2) var(--s-3); }
+.tl__pic img { display: block; width: 100%; height: auto; border-radius: var(--r-sm); box-shadow: var(--shadow-1); background: var(--fill-2, var(--separator)); }
+.tl__pic figcaption { font-size: 0.62rem; line-height: 1.25; color: var(--text-3); margin-top: 3px; }
+.tl__main::after { content: ""; display: block; clear: both; }
+@media (min-width: 600px) { .tl__pic { width: 7.5rem; } }
+.tl__pic.tl__pic--wide { float: none; width: 100%; max-width: 22rem; margin: var(--s-2) 0; }
+@media print { .tl__item { break-inside: avoid; } .tl__links { display: none; } .tl__pic { width: 3.6cm; } .tl__pic--wide { width: 9cm; } }
 
 /* Roadmap of a depth-first book (…/<subject>/roadmap; books after Class 12) */
 .rm__how { margin: var(--s-2) 0 0; padding-left: 1.3rem; line-height: 1.45; font-size: var(--fs-footnote); }
@@ -662,7 +677,6 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .rm__chips .chip { font-size: var(--fs-caption); }
 .rm__soon { opacity: 0.6; cursor: default; }
 .rm__check { margin-top: var(--s-3); }
-.rm__check p { margin: var(--s-1) 0 0; }
 .rm__stage.is-done .rm__num { background: var(--success); }
 .rm__stage.is-here .rm__main { box-shadow: 0 0 0 2px var(--unit, var(--accent)); }
 .rm__here { display: inline-block; margin-bottom: var(--s-1); padding: 1px 8px; border-radius: 999px; font-size: var(--fs-caption); font-weight: 700; color: #fff; background: var(--unit, var(--accent)); }

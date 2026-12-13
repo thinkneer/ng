@@ -78,3 +78,5 @@ Questions and sections marked with an asterisk (*) in the book are enrichment, "
 ## What's next (in this order)
 1. ch-02 Introduction to Linear Polynomials (iemh102), then ch-03 … ch-14 in book order, one per run.
 2. Recipes: first heading anchors like "1.1 Introduction" work; the end-of-chapter heading is set in small caps and extracts as "End - of -chaptEr ExErcisEs", so anchor on the first exercise line instead.
+
+- **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 24 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).

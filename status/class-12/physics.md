@@ -116,3 +116,5 @@ Niyaz decided the ornate collector's look is for literature only; technical page
 - **Subject:** `timeline.json`, 33 events from Ibn Sahl to the Feynman Lectures, each linked to its chapter; four link out to a Feynman lecture.
 - Checks: build-index 0 warnings; content-check ch-01, ch-09 0 FAIL · 0 WARN; smoke 111 pages OK. Screenshots in the project folder `tech-extras-pilot/`.
 - **Next:** Niyaz judges the pilot; if approved, the other 12 chapters get discovery cards and sheets; new `ng-lab` kinds only where a simulation earns it (e.g. wave interference for Ch 10, AC phasors for Ch 7).
+
+- **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 33 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).
