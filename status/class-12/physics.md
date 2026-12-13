@@ -118,3 +118,5 @@ Niyaz decided the ornate collector's look is for literature only; technical page
 - **Next:** Niyaz judges the pilot; if approved, the other 12 chapters get discovery cards and sheets; new `ng-lab` kinds only where a simulation earns it (e.g. wave interference for Ch 10, AC phasors for Ch 7).
 
 - **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 33 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).
+
+- **True stories** (13 Dec 2026, admin request): Faraday the bookbinder (Ch 6), Tesla and the war of the currents (Ch 7), Einstein the patent clerk and the photoelectric law (Ch 11; myth: he did not fail maths). Each is a story card in Read with our own three-panel strip, a Myth check and *Why it matters here*, linked from its timeline event and listed on the subject's *True stories* page (CLAUDE.md §4h). Next: more stories as chapters are touched.
