@@ -183,11 +183,11 @@ step: Only the halide is in the slow step, so rate $=k[\ce{RX}]$; a chiral subst
 id: sn1-vs-sn2
 title: SN1 vs SN2
 cols: SN1 | SN2
-row: Steps | two, through a carbocation | one, concerted
+row: Steps | two, via R⁺ | one
 row: Rate law | $k[\ce{RX}]$ | $k[\ce{RX}][\ce{Nu-}]$
-row: Reactivity | 3° > 2° > 1° | $\ce{CH3X}$ > 1° > 2° > 3°
-row: Stereochemistry | racemisation | inversion
-row: Favoured by | polar protic solvent, stable carbocation | strong nucleophile, little crowding
+row: Fastest | 3° | $\ce{CH3X}$, then 1°
+row: Product | racemic | inverted
+row: Helped by | polar, protic solvent | strong Nu⁻, low crowding
 ```
 
 ```ng-mnemonic
@@ -311,9 +311,9 @@ id: haloalkane-vs-haloarene
 title: Haloalkane vs haloarene
 cols: Haloalkane (R–X) | Haloarene (Ar–X)
 row: Carbon bearing X | $sp^3$ | $sp^2$
-row: C–X bond | normal single bond | partial double bond (resonance), shorter
-row: Nucleophilic substitution | easy (S<sub>N</sub>1 or S<sub>N</sub>2) | very difficult (623 K, 300 atm)
-row: Ring reactions | none | ortho/para electrophilic substitution (deactivating)
+row: C–X bond | single | partial double, shorter
+row: Attack by Nu⁻ | easy | very hard (623 K, 300 atm)
+row: Ring | none | slow o/p substitution
 ```
 
 **In one breath:** Resonance and sp$^2$ carbon make the aryl C–X bond strong, so haloarenes resist nucleophiles unless nitro groups sit at ortho or para; on the ring, halogens slow electrophilic substitution but send it ortho and para.

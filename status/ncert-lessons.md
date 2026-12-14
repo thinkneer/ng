@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 12 Chemistry ch-06 (question bank, Priority): lech201 came straight from ncert.nic.in with the Root YE bundle again (Part 2 = lech201–205).
+- An organic chapter gets honest numbers from stoichiometry that students skip: Wurtz halves the moles (2 RX → 1 R–R), SOCl₂ gives **two** gases (count both), yield last. A chirality clue ("optically active C₄H₉Cl") makes a clean identify-A-to-D 5-marker without copying the book's exercise.
+- Counting monochlorination products is a good 3-marker when the three C₅H₁₂ isomers give 1, 3 and 4: the book's worked example uses one of them, so ask all three together instead.
+- `ng-compare` cells must not hold one long unbreakable word (Stereochemistry, Configuration): the table scrolls at 360 px. Short aspect words (Product, Steps, Fastest) fixed both tables.
+- Old case questions written with "[1]" inside part answers and OR schemes naming only one option: strip the bracket marks and write each scheme step as "A (or: B)".
 - 2026-12-13 · Class 12 Chemistry ch-10 (question bank, Priority): **lech205 (Part 2) came straight from ncert.nic.in** with the Root YE bundle; Chemistry Part 2 is lech201–205 (ch-06 = lech201).
 - A descriptive chapter still gives honest numericals from the book's own data: hydrolysis masses (water adds in: 34.2 g sucrose → 18.0 g + 18.0 g), invert-sugar rotation as the average of +52.5° and −92.4°, pentaacetate +42 per OH, glycogen units at 162 g mol⁻¹, and NCERT's enzyme Eₐ values in an Arrhenius ratio (a cross-chapter 5-marker).
 - Check what the book actually says before building a number on it: mutarotation rotations (+112°/+18.7°) are not in the current NCERT, so they stayed out.

@@ -79,14 +79,14 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Write one equation each for (i) the Finkelstein reaction, (ii) the Wurtz–Fittig reaction.",
-    "model_answer": "(i) $\\begin{gathered}\\ce{CH3CH2Br + NaI}\\\\ \\ce{->[dry acetone] CH3CH2I}\\\\ \\text{+ }\\ce{NaBr}\\end{gathered}$ [1]<br>\n(ii) $\\begin{gathered}\\ce{C6H5Cl + CH3Cl + 2Na}\\\\ \\ce{->[dry ether] C6H5CH3}\\\\ \\text{+ }\\ce{2NaCl}\\end{gathered}$ [1]",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(i)** <u>Finkelstein reaction</u>: a chloride or bromide swapped for iodide with <mark>NaI in dry acetone</mark>.\n$$\\begin{aligned}&\\ce{CH3CH2Br + NaI}\\\\&\\ce{->[dry acetone] CH3CH2I + NaBr}\\end{aligned}$$\nNaBr does not dissolve in acetone and comes out, so the reaction runs forward.\n\n**(ii)** <u>Wurtz–Fittig reaction</u>: an aryl halide + an alkyl halide + sodium in <u>dry ether</u>.\n$$\\begin{aligned}&\\ce{C6H5Cl + CH3Cl + 2Na}\\\\&\\ce{->[dry ether] C6H5CH3 + 2NaCl}\\end{aligned}$$\n\n:::tip Your answer must contain\n- NaI + dry acetone for (i); Na + dry ether for (ii)\n- balanced equations with the inorganic product\n:::\n\n**Marks are lost for:** aqueous acetone; leaving out 2Na or 2NaCl; giving the Fittig reaction (two aryl halides) for (ii).",
     "scheme": [
       {
-        "step": "(i) $\\begin{gathered}\\ce{CH3CH2Br + NaI}\\\\ \\ce{->[dry acetone] CH3CH2I}\\\\ \\text{+ }\\ce{NaBr}\\end{gathered}$",
+        "step": "(i) Finkelstein equation with NaI in dry acetone",
         "marks": 1
       },
       {
-        "step": "(ii) $\\begin{gathered}\\ce{C6H5Cl + CH3Cl + 2Na}\\\\ \\ce{->[dry ether] C6H5CH3}\\\\ \\text{+ }\\ce{2NaCl}\\end{gathered}$",
+        "step": "(ii) Wurtz–Fittig equation: aryl + alkyl halide, Na, dry ether",
         "marks": 1
       }
     ],
@@ -101,14 +101,14 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "In each pair, which compound reacts faster, and why?<br>\n(i) S$_\\text{N}$2: 1-bromobutane or 2-bromobutane<br>\n(ii) S$_\\text{N}$1: $\\ce{C6H5CH2Cl}$ or $\\ce{C6H5CH(Cl)C6H5}$",
-    "model_answer": "(i) **1-Bromobutane**: it is a primary halide, so there is less steric hindrance to backside attack by the nucleophile. [1]<br>\n(ii) **$\\ce{C6H5CH(Cl)C6H5}$**: its carbocation is stabilised by resonance with two phenyl rings, so it forms more easily. [1]",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(i)** <u>1-Bromobutane</u> is faster by S$_\\text{N}$2. It is a <u>primary halide</u>: the carbon has <mark>less steric hindrance</mark> to the nucleophile's backside attack.\n\n**(ii)** <u>$\\ce{C6H5CH(Cl)C6H5}$</u> is faster by S$_\\text{N}$1. Its carbocation is <mark>stabilised by resonance with two phenyl rings</mark> (benzylic, spread over both rings), so it forms more easily.\n\n:::tip Your answer must contain\n- the faster compound named in each pair\n- steric hindrance for S$_\\text{N}$2; carbocation stability for S$_\\text{N}$1\n:::\n\n**Marks are lost for:** a correct choice with no reason; the reason of one mechanism used for the other.",
     "scheme": [
       {
-        "step": "(i) **1-Bromobutane**: it is a primary halide, so there is less steric hindrance to backside attack by the nucleophile.",
+        "step": "(i) 1-Bromobutane: primary, less steric hindrance to backside attack",
         "marks": 1
       },
       {
-        "step": "(ii) **$\\ce{C6H5CH(Cl)C6H5}$**: its carbocation is stabilised by resonance with two phenyl rings, so it forms more easily.",
+        "step": "(ii) C₆H₅CH(Cl)C₆H₅: carbocation stabilised by two phenyl rings",
         "marks": 1
       }
     ],
@@ -123,18 +123,18 @@
     "stars": 1,
     "label": "PYQ-style",
     "stem": "How will you carry out these conversions?<br>\n(i) but-1-ene to but-2-ene   (ii) benzene to biphenyl   (iii) cumene to phenol",
-    "model_answer": "(i) $\\begin{gathered}\\ce{CH3CH2CH=CH2}\\\\ \\ce{->[HBr] CH3CH2CH(Br)CH3}\\\\ \\ce{->[alc. KOH][\\Delta] CH3CH=CHCH3}\\end{gathered}$ [1]<br>\n(ii) $\\ce{C6H6 ->[Cl2][anhyd. FeCl3] C6H5Cl}$; $\\begin{gathered}\\ce{2C6H5Cl + 2Na}\\\\ \\ce{->[dry ether] C6H5-C6H5}\\\\ \\text{+ }\\ce{2NaCl}\\end{gathered}$ [1]<br>\n(iii) Cumene $\\ce{->[O2]}$ cumene hydroperoxide $\\ce{->[H+][H2O]}$ phenol + propanone [1]",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(i)** Add HBr (<u>Markovnikov</u>), then eliminate with alcoholic KOH (<u>Saytzeff</u>):\n$$\\begin{aligned}&\\ce{CH3CH2CH=CH2 ->[HBr]}\\\\&\\ce{CH3CH2CHBrCH3}\\\\&\\ce{->[alc. KOH][\\Delta] CH3CH=CHCH3}\\end{aligned}$$\n\n**(ii)** Chlorinate, then join two rings by the <u>Fittig reaction</u>:\n$$\\ce{C6H6 ->[Cl2][anhyd. FeCl3] C6H5Cl}$$\n$$\\begin{aligned}&\\ce{2C6H5Cl + 2Na}\\\\&\\ce{->[dry ether] C6H5-C6H5 + 2NaCl}\\end{aligned}$$\n\n**(iii)** Air-oxidise cumene, then split the hydroperoxide with dilute acid:\n$$\\begin{aligned}&\\text{cumene}\\ce{->[O2]}\\text{cumene hydroperoxide}\\\\&\\ce{->[H+][H2O]}\\text{phenol + propanone}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the reagent and condition over every arrow\n- <mark>but-2-ene as the Saytzeff product</mark> in (i)\n:::\n\n**Marks are lost for:** HBr with peroxide in (i) (gives 1-bromobutane, which eliminates back to but-1-ene); no FeCl₃ or no dry ether in (ii).",
     "scheme": [
       {
-        "step": "(i) $\\begin{gathered}\\ce{CH3CH2CH=CH2}\\\\ \\ce{->[HBr] CH3CH2CH(Br)CH3}\\\\ \\ce{->[alc. KOH][\\Delta] CH3CH=CHCH3}\\end{gathered}$",
+        "step": "(i) HBr then alc. KOH, Saytzeff product but-2-ene",
         "marks": 1
       },
       {
-        "step": "(ii) $\\ce{C6H6 ->[Cl2][anhyd. FeCl3] C6H5Cl}$; $\\begin{gathered}\\ce{2C6H5Cl + 2Na}\\\\ \\ce{->[dry ether] C6H5-C6H5}\\\\ \\text{+ }\\ce{2NaCl}\\end{gathered}$",
+        "step": "(ii) Cl₂/FeCl₃ then Na in dry ether (Fittig)",
         "marks": 1
       },
       {
-        "step": "(iii) Cumene $\\ce{->[O2]}$ cumene hydroperoxide $\\ce{->[H+][H2O]}$ phenol + propanone",
+        "step": "(iii) O₂ to hydroperoxide, then H⁺/H₂O to phenol",
         "marks": 1
       }
     ],
@@ -149,18 +149,18 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "(a) Give two reasons why haloarenes are much less reactive than haloalkanes towards nucleophilic substitution. [2]<br>\n(b) Name the major alkene formed when 2-bromopentane is heated with alcoholic KOH, and the rule that predicts it. [1]",
-    "model_answer": "(a) (i) **Resonance**: a lone pair of the halogen is delocalised into the ring, giving the C–X bond partial double-bond character, so it is harder to break. [1]<br>\n(ii) **Hybridisation**: the carbon bonded to halogen is sp$^2$ (more electronegative than sp$^3$), so the C–X bond is shorter and stronger. (Also acceptable: the phenyl cation is not resonance-stabilised; the electron-rich ring repels the nucleophile.) [1]<br>\n(b) **Pent-2-ene** is the major product, by **Zaitsev's rule** (the alkene with more alkyl groups on the doubly bonded carbons is preferred). [1]",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** (i) <u>Resonance</u>: a lone pair on the halogen is spread into the ring, so the C–X bond gets <mark>partial double-bond character</mark> and is harder to break.<br>\n(ii) <u>Hybridisation</u>: the carbon holding X is <u>sp²</u> (more s-character, more electronegative than sp³), so the C–X bond is <u>shorter and stronger</u>.<br>\n(Also accepted: the phenyl cation gets no resonance help, so S$_\\text{N}$1 is ruled out; the electron-rich ring repels the nucleophile.)\n\n**(b)** <u>Pent-2-ene</u> is the major product, by <u>Saytzeff (Zaitsev) rule</u>: the alkene with <mark>more alkyl groups on the double-bond carbons</mark> is preferred.\n$$\\begin{aligned}&\\ce{CH3CHBrCH2CH2CH3}\\\\&\\ce{->[alc. KOH][\\Delta] CH3CH=CHCH2CH3}\\end{aligned}$$\n\n:::tip Your answer must contain\n- two separate reasons, each named (resonance, sp² carbon)\n- pent-2-ene with the rule named\n:::\n\n**Marks are lost for:** \"C–X is polar\" (true of both, so it explains nothing); pent-1-ene.",
     "scheme": [
       {
-        "step": "(a) (i) **Resonance**: a lone pair of the halogen is delocalised into the ring, giving the C–X bond partial double-bond character, so it is harder to break.",
+        "step": "(a) Resonance: partial double-bond character of C–X",
         "marks": 1
       },
       {
-        "step": "(ii) **Hybridisation**: the carbon bonded to halogen is sp$^2$ (more electronegative than sp$^3$), so the C–X bond is shorter and stronger. (Also acceptable: the phenyl cation is not resonance-stabilised; the electron-rich ring repels the nucleophile.)",
+        "step": "(a) sp² carbon: shorter, stronger C–X bond (or phenyl cation / repulsion)",
         "marks": 1
       },
       {
-        "step": "(b) **Pent-2-ene** is the major product, by **Zaitsev's rule** (the alkene with more alkyl groups on the doubly bonded carbons is preferred).",
+        "step": "(b) Pent-2-ene by Saytzeff rule",
         "marks": 1
       }
     ],
@@ -180,10 +180,10 @@
         "id": "i",
         "stem": "What happens to the configuration when ($-$)-2-bromooctane reacts with NaOH by the S$_\\text{N}$2 path?",
         "marks": 1,
-        "model_answer": "The configuration is **inverted**: the product is (+)-octan-2-ol, with the –OH on the side opposite to where Br was. [1]",
+        "model_answer": "The configuration is <u>inverted</u>: the product is (+)-octan-2-ol, with –OH on the side opposite to where Br was.",
         "scheme": [
           {
-            "step": "The configuration is **inverted**: the product is (+)-octan-2-ol, with the –OH on the side opposite to where Br was.",
+            "step": "Inversion; (+)-octan-2-ol",
             "marks": 1
           }
         ]
@@ -192,10 +192,10 @@
         "id": "ii",
         "stem": "Why does an optically active haloalkane give a racemic product by the S$_\\text{N}$1 path?",
         "marks": 1,
-        "model_answer": "The carbocation intermediate is planar (sp$^2$); the nucleophile attacks from either face with equal ease, giving both enantiomers in equal amounts. [1]",
+        "model_answer": "The carbocation is <u>planar (sp²)</u>; the nucleophile attacks <u>either face equally</u>, so both enantiomers form in equal amounts.",
         "scheme": [
           {
-            "step": "The carbocation intermediate is planar (sp$^2$); the nucleophile attacks from either face with equal ease, giving both enantiomers in equal amounts.",
+            "step": "Planar carbocation attacked from both faces equally",
             "marks": 1
           }
         ]
@@ -204,21 +204,22 @@
         "id": "iii",
         "stem": "Arrange 1-bromopentane, 2-bromopentane and 2-bromo-2-methylbutane in increasing order of S$_\\text{N}$2 reactivity, with a reason.<br>**OR**<br>What is a chiral molecule? Which of 1-chlorobutane and 2-chlorobutane is chiral? What is a racemic mixture?",
         "marks": 2,
-        "model_answer": "2-bromo-2-methylbutane (3$^\\circ$) $<$ 2-bromopentane (2$^\\circ$) $<$ 1-bromopentane (1$^\\circ$). [1] More alkyl groups on the carbon bearing Br mean more steric hindrance to the approaching nucleophile. [1]\n\n**OR**\n\nA chiral molecule is one that is not superimposable on its mirror image. [½] **2-Chlorobutane** is chiral (C-2 has four different groups). [½] A racemic mixture contains equal amounts of the two enantiomers and has zero optical rotation. [1]",
+        "model_answer": "2-bromo-2-methylbutane (3°) < 2-bromopentane (2°) < 1-bromopentane (1°). More alkyl groups on the C–Br carbon mean <u>more steric hindrance</u> to the incoming nucleophile.\n\n**OR**\n\nA <u>chiral</u> molecule is not superimposable on its mirror image. <u>2-Chlorobutane</u> is chiral (C-2 carries four different groups). A <u>racemic mixture</u> has equal amounts of the two enantiomers and zero optical rotation.",
         "scheme": [
           {
-            "step": "2-bromo-2-methylbutane (3$^\\circ$) $<$ 2-bromopentane (2$^\\circ$) $<$ 1-bromopentane (1$^\\circ$).",
+            "step": "Order 3° < 2° < 1° (or: chiral defined + 2-chlorobutane)",
             "marks": 1
           },
           {
-            "step": "More alkyl groups on the carbon bearing Br mean more steric hindrance to the approaching nucleophile.",
+            "step": "Steric hindrance reason (or: racemic mixture defined)",
             "marks": 1
           }
         ]
       }
     ],
     "hint": "The rate law gives the mechanism away: both reactants in it means SN2, the halide alone means SN1.",
-    "source_note": "Expert Q&A Sheet 3 (Organic A), Q17"
+    "source_note": "Expert Q&A Sheet 3 (Organic A), Q17",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(i)** S$_\\text{N}$2 gives <mark>inversion of configuration</mark>: (−)-2-bromooctane → (+)-octan-2-ol, –OH on the side opposite to where Br left.\n\n**(ii)** S$_\\text{N}$1 goes through a <u>planar (sp²) carbocation</u>. The nucleophile attacks <u>either face with equal ease</u>, so the two enantiomers form 50 : 50 → <u>racemisation</u>.\n\n**(iii)** S$_\\text{N}$2 reactivity: 2-bromo-2-methylbutane (3°) < 2-bromopentane (2°) < 1-bromopentane (1°), because each extra alkyl group adds <u>steric hindrance</u> to backside attack.\n\n**OR** <u>Chiral</u>: not superimposable on its mirror image. 2-Chlorobutane is chiral (four different groups on C-2); 1-chlorobutane is not. <u>Racemic mixture</u>: equal amounts of both enantiomers, net rotation zero.\n\n:::tip Your answer must contain\n- inversion for S$_\\text{N}$2, racemisation via a planar carbocation for S$_\\text{N}$1\n- the order 3° < 2° < 1° with steric hindrance as the reason\n:::\n\n**Marks are lost for:** \"retention\" in (i); reversing the order in (iii) (that is the S$_\\text{N}$1 order)."
   },
   {
     "id": "chem-c06-q01",
@@ -311,5 +312,364 @@
     ],
     "hint": "Decide by the substrate and the reagent: a secondary halide with a strong base, a tertiary halide in water, and a Grignard reagent in water.",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
+  },
+  {
+    "id": "chem-c06-q03",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "Which of these isomers of $\\ce{C4H9Br}$ has the lowest boiling point?",
+    "options": [
+      "1-Bromobutane",
+      "2-Bromobutane",
+      "1-Bromo-2-methylpropane",
+      "2-Bromo-2-methylpropane"
+    ],
+    "answer": "D",
+    "model_answer": "**(d) 2-Bromo-2-methylpropane.** It is the most branched, nearly spherical, so it has the least surface contact and the weakest van der Waals forces.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q04",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "Bromomethane is heated with $\\ce{AgF}$ to give fluoromethane. This reaction is called the",
+    "options": [
+      "Finkelstein reaction",
+      "Swarts reaction",
+      "Wurtz reaction",
+      "Sandmeyer reaction"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) Swarts reaction.** A metallic fluoride ($\\ce{AgF}$, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$) swaps Cl or Br for F; Finkelstein uses NaI for iodides.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q05",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "stem": "How many structural isomers (not counting stereoisomers) have the formula $\\ce{C4H9Br}$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) 4.** 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, 2-bromo-2-methylpropane. Counting the two enantiomers of 2-bromobutane would give 5.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q06",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "stem": "**Assertion (A):** p-Dichlorobenzene has a higher melting point than o- and m-dichlorobenzene.<br>**Reason (R):** The symmetrical p-isomer packs better in the crystal lattice.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** The three isomers boil at nearly the same temperature, but the symmetrical para isomer fits the lattice better, so more energy is needed to melt it.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q07",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "stem": "What are ambident nucleophiles? Explain with the reactions of bromoethane with KCN and with AgCN.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nAn <u>ambident nucleophile</u> has <mark>two different atoms that can each donate an electron pair</mark>. Cyanide, $\\ce{[:C#N:]-}$, can attack through C or through N.\n\nKCN is ionic, so the <u>carbon</u> end attacks (C–C bond is stronger): <u>alkyl cyanide</u>.\n$$\\ce{C2H5Br + KCN -> C2H5CN + KBr}$$\nAgCN is mainly covalent, so only the <u>nitrogen</u> lone pair is free: <u>isocyanide</u>.\n$$\\ce{C2H5Br + AgCN -> C2H5NC + AgBr}$$\n\n:::tip Your answer must contain\n- the definition: two donor atoms in one ion\n- both products, cyanide from KCN and isocyanide from AgCN\n:::\n\n**Marks are lost for:** swapping the two products; writing nitrite as the example without equations.",
+    "scheme": [
+      {
+        "step": "Definition: two different donor sites; CN⁻ via C or N",
+        "marks": 1
+      },
+      {
+        "step": "KCN → ethyl cyanide; AgCN → ethyl isocyanide, with reasons",
+        "marks": 1
+      }
+    ],
+    "hint": "Cyanide can bond through either end. Which end is free in ionic KCN, and which in covalent AgCN?",
+    "topic": "Nucleophilic substitution",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q08",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "stem": "Write the equation and name the main products when chlorobenzene reacts with (i) $\\ce{CH3Cl}$ in the presence of anhydrous $\\ce{AlCl3}$, (ii) a mixture of concentrated $\\ce{HNO3}$ and $\\ce{H2SO4}$.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nCl is <u>ortho, para-directing</u> (resonance), so both reactions give <mark>ortho and para products, para major</mark>.\n\n**(i)** <u>Friedel–Crafts alkylation</u>:\n$$\\begin{aligned}&\\ce{C6H5Cl + CH3Cl ->[anhyd. AlCl3]}\\\\&\\text{1-chloro-2-methylbenzene (minor)}\\\\&\\text{+ 1-chloro-4-methylbenzene (major)}\\end{aligned}$$\n\n**(ii)** <u>Nitration</u>:\n$$\\begin{aligned}&\\ce{C6H5Cl ->[conc. HNO3][conc. H2SO4]}\\\\&\\text{1-chloro-2-nitrobenzene (minor)}\\\\&\\text{+ 1-chloro-4-nitrobenzene (major)}\\end{aligned}$$\n\n:::tip Your answer must contain\n- reagents over the arrow\n- both o- and p-products, with para as major\n:::\n\n**Marks are lost for:** a meta product; forgetting the HCl / water by-product when asked to balance.",
+    "scheme": [
+      {
+        "step": "(i) Friedel–Crafts: 2- and 4-chlorotoluene, para major",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Nitration: 2- and 4-chloronitrobenzene, para major",
+        "marks": 1
+      }
+    ],
+    "hint": "Chlorine slows the ring down but still sends the new group to ortho and para. Which of the two is less crowded?",
+    "topic": "Haloarenes: electrophilic substitution",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q09",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "stem": "Three alkanes have the formula $\\ce{C5H12}$. On free-radical monochlorination one gives a single product, one gives three products and one gives four (structural isomers only). Identify each alkane and name its monochloro products.",
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\nCount the <mark>sets of equivalent H atoms</mark>: each set gives one monochloride.\n\n**One product:** <u>2,2-dimethylpropane</u> (neopentane), $\\ce{C(CH3)4}$: all 12 H are alike → 1-chloro-2,2-dimethylpropane.\n\n**Three products:** <u>pentane</u>, $\\ce{CH3CH2CH2CH2CH3}$: H on C-1, C-2, C-3 → 1-chloro-, 2-chloro- and 3-chloropentane.\n\n**Four products:** <u>2-methylbutane</u>, $\\ce{(CH3)2CHCH2CH3}$: the two CH₃ on C-2, the C-2 H, the CH₂, the end CH₃ → 1-chloro-2-methylbutane, 2-chloro-2-methylbutane, 2-chloro-3-methylbutane, 1-chloro-3-methylbutane.\n\n:::tip Your answer must contain\n- each alkane named with its structure\n- the products for each, matching the count\n:::\n\n**Marks are lost for:** counting the two methyls on C-2 of 2-methylbutane as two sets; naming 2-chloro-3-methylbutane as 3-chloro-2-methylbutane (lowest locants).",
+    "scheme": [
+      {
+        "step": "Neopentane: one product",
+        "marks": 1
+      },
+      {
+        "step": "Pentane: three products named",
+        "marks": 1
+      },
+      {
+        "step": "2-Methylbutane: four products named",
+        "marks": 1
+      }
+    ],
+    "hint": "Mark the H atoms that are alike by symmetry; each different set gives one product.",
+    "topic": "Preparation from alkanes",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q10",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "stem": "2-Bromo-3-methylbutane is heated with alcoholic KOH.<br>(i) Write the two alkenes that can form. (ii) Which is the major product, and by which rule? (iii) Why does alcoholic KOH favour elimination while aqueous KOH favours substitution?",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n$\\ce{CH3-CHBr-CH(CH3)-CH3}$: the β-carbons are C-1 and C-3.\n\n**(i)** H lost from C-1 → <u>3-methylbut-1-ene</u>, $\\ce{CH2=CH-CH(CH3)2}$.<br>\nH lost from C-3 → <u>2-methylbut-2-ene</u>, $\\ce{CH3-CH=C(CH3)2}$.\n\n**(ii)** <mark>2-Methylbut-2-ene is major</mark> by <u>Saytzeff rule</u>: three alkyl groups on the double bond make it the more stable alkene.\n\n**(iii)** In alcohol, $\\ce{C2H5O-}$ / $\\ce{OH-}$ is poorly solvated and acts as a <u>strong base</u>, pulling off a β-H. In water, $\\ce{OH-}$ is heavily hydrated and acts mainly as a <u>nucleophile</u>.\n\n:::tip Your answer must contain\n- both alkenes, from the two β-carbons\n- the more substituted alkene as major, with the rule\n- base vs nucleophile for (iii)\n:::\n\n**Marks are lost for:** only one alkene; 3-methylbut-1-ene as major.",
+    "scheme": [
+      {
+        "step": "Both alkenes from the two β-carbons",
+        "marks": 1
+      },
+      {
+        "step": "2-Methylbut-2-ene major by Saytzeff rule",
+        "marks": 1
+      },
+      {
+        "step": "Alcoholic: strong base → elimination; aqueous: nucleophile → substitution",
+        "marks": 1
+      }
+    ],
+    "hint": "Find every carbon next to the C–Br carbon that carries an H. The alkene with more alkyl groups on its double bond wins.",
+    "topic": "Elimination",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q11",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "stem": "Write the mechanism of the hydrolysis of 2-bromo-2-methylpropane by water. Say which step decides the rate, and why a polar protic solvent speeds it up.",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Step 1 (slow, rate-determining):** the C–Br bond breaks to give a <u>tertiary carbocation</u>.\n$$\\begin{aligned}&\\ce{(CH3)3C-Br}\\\\&\\ce{->[slow] (CH3)3C+ + Br-}\\end{aligned}$$\n**Step 2 (fast):** water attacks the carbocation, then loses $\\ce{H+}$.\n$$\\begin{aligned}&\\ce{(CH3)3C+ + H2O}\\\\&\\ce{->[fast] (CH3)3C-OH + H+}\\end{aligned}$$\n\nOnly the halide is in the slow step, so <mark>rate = k[(CH₃)₃CBr]</mark>: <u>S$_\\text{N}$1</u>.\n\nA <u>polar protic solvent</u> (water, alcohol) <u>solvates both ions</u> by H-bonding, which lowers the energy needed for the ionisation in step 1.\n\n:::tip Your answer must contain\n- two steps with the slow step marked\n- the rate law with the halide only\n- solvation of the ions as the solvent's role\n:::\n\n**Marks are lost for:** a one-step mechanism; putting $\\ce{H2O}$ in the rate law.",
+    "scheme": [
+      {
+        "step": "Step 1: ionisation to tertiary carbocation, slow",
+        "marks": 1
+      },
+      {
+        "step": "Step 2: attack by water; rate = k[RBr], SN1",
+        "marks": 1
+      },
+      {
+        "step": "Polar protic solvent solvates ions, helps ionisation",
+        "marks": 1
+      }
+    ],
+    "hint": "Which bond breaks first, and is a nucleophile needed for that step?",
+    "topic": "SN1 mechanism",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q12",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "stem": "*Many useful compounds carry several halogen atoms. Chloroform was once given as an anaesthetic during surgery; it is now used mainly to make the refrigerant R-22, and in air and light it slowly forms a very poisonous gas. Freon 12 ($\\ce{CCl2F2}$), made from $\\ce{CCl4}$, is unreactive near the ground but drifts unchanged into the stratosphere. DDT was used against the mosquitoes that spread malaria, but it is stable and fat-soluble and is not broken down quickly in animals.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Name the poisonous gas chloroform forms in air and light, and say how chloroform is stored to prevent it.",
+        "marks": 1,
+        "model_answer": "<u>Phosgene</u> (carbonyl chloride, $\\ce{COCl2}$). Stored in <u>closed, dark-coloured bottles filled to the top</u> to keep out light and air.",
+        "scheme": [
+          {
+            "step": "Phosgene; dark bottles filled completely",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Why does freon 12 harm the ozone layer even though it is unreactive near the ground?",
+        "marks": 1,
+        "model_answer": "Being unreactive, it <u>survives to reach the stratosphere</u>; there UV light breaks off Cl atoms that start a <u>radical chain</u> destroying ozone.",
+        "scheme": [
+          {
+            "step": "Reaches the stratosphere; Cl radicals start a chain that destroys ozone",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Explain why DDT builds up in animals over time and what this did to fish and insects.<br>**OR**<br>Iodoform was once used as an antiseptic. What actually kills the germs, and why was it replaced?",
+        "marks": 2,
+        "model_answer": "DDT is <u>chemically stable</u> and <u>fat-soluble</u>, is not metabolised quickly, and is <u>stored in fatty tissue</u>, so steady intake makes it build up. It proved highly toxic to fish, and many insects became resistant.\n\n**OR**\n\nThe antiseptic action comes from <u>free iodine</u> released by iodoform, not iodoform itself. It was replaced because of its <u>objectionable smell</u>.",
+        "scheme": [
+          {
+            "step": "Stable, fat-soluble, stored in fat, builds up (or: free iodine released)",
+            "marks": 1
+          },
+          {
+            "step": "Toxic to fish; insect resistance (or: replaced for its smell)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(i)** <mark>Phosgene, $\\ce{COCl2}$</mark>. Chloroform is kept in <u>closed dark bottles filled to the brim</u>, so light and air cannot reach it.\n\n**(ii)** Freon is too unreactive to be destroyed near the ground, so it <u>diffuses unchanged into the stratosphere</u>. There UV light frees Cl atoms that start a <u>radical chain</u> that breaks down ozone.\n\n**(iii)** DDT is <u>stable</u> and <u>fat-soluble</u>; animals do not break it down quickly, so it is <u>stored in fatty tissue</u> and builds up with steady intake. It was highly toxic to fish, and insects developed resistance.\n\n**OR** The germ-killing agent is <u>free iodine</u> released from iodoform; it was replaced because of its <u>objectionable smell</u>.\n\n:::tip Your answer must contain\n- phosgene and the storage method\n- stratosphere + chlorine radical chain for freon\n- stable + fat-soluble + stored in fat for DDT (or free iodine + smell)\n:::\n\n**Marks are lost for:** \"freon is toxic\" (it is not; the harm is to ozone); \"chloroform forms chlorine gas\".",
+    "hint": "For each compound, ask what makes it useful and what makes the same property harmful.",
+    "topic": "Polyhalogen compounds",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q13",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "stem": "An optically active compound **A**, $\\ce{C4H9Cl}$, gives an alkene **B** (major) with alcoholic KOH, butan-2-ol **C** with aqueous KOH, and a hydrocarbon **D**, $\\ce{C8H18}$, with sodium in dry ether.<br>(a) Identify A, B, C and D with equations for B and D. [3]<br>(b) 9.25 g of A gives D in 60 % yield. Find the mass of D formed. [2] (C = 12, H = 1, Cl = 35.5)",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)** A is optically active, so it has a carbon with four different groups: <mark>A = 2-chlorobutane</mark>, $\\ce{CH3CHClCH2CH3}$.\n\n**B** (Saytzeff): <u>but-2-ene</u>\n$$\\begin{aligned}&\\ce{CH3CHClCH2CH3}\\\\&\\ce{->[alc. KOH][\\Delta] CH3CH=CHCH3}\\end{aligned}$$\n**C** = <u>butan-2-ol</u>, $\\ce{CH3CH(OH)CH2CH3}$ (substitution).\n\n**D** (<u>Wurtz reaction</u>): two butan-2-yl groups join → <u>3,4-dimethylhexane</u>.\n$$\\begin{aligned}&\\ce{2CH3CHClCH2CH3 + 2Na}\\\\&\\ce{->[dry ether] C8H18 + 2NaCl}\\end{aligned}$$\n\n**(b) Given:** 9.25 g of A, $M(\\ce{C4H9Cl})=92.5$ g mol⁻¹, yield 60 %<br>\n**To find:** mass of D, $M(\\ce{C8H18})=114$ g mol⁻¹\n\n**Solution:**\n$$n_A=\\frac{9.25}{92.5}=0.100\\ \\text{mol}$$\n$$n_D=\\tfrac12 n_A=0.0500\\ \\text{mol}$$\n$$m=0.0500\\times114\\times0.60$$\n$$\\boxed{m_D=3.42\\ \\text{g}}$$\n\n:::tip Your answer must contain\n- chirality as the clue to A = 2-chlorobutane\n- B, C, D named, with the two equations\n- the 2 : 1 ratio of A to D, then the yield\n:::\n\n**Marks are lost for:** A = 1-chlorobutane (not chiral); n-octane for D; forgetting to halve the moles.",
+    "scheme": [
+      {
+        "step": "A = 2-chlorobutane, from optical activity",
+        "marks": 1
+      },
+      {
+        "step": "B but-2-ene with equation; C butan-2-ol",
+        "marks": 1
+      },
+      {
+        "step": "D 3,4-dimethylhexane with Wurtz equation",
+        "marks": 1
+      },
+      {
+        "step": "0.100 mol A → 0.0500 mol D",
+        "marks": 1
+      },
+      {
+        "step": "× 114 × 0.60 = 3.42 g",
+        "marks": 1
+      }
+    ],
+    "hint": "Only one C₄H₉Cl isomer is chiral. In the Wurtz reaction two alkyl halides make one alkane.",
+    "topic": "Haloalkanes: problem solving",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q14",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "stem": "(a) Chlorine withdraws electrons, yet it directs an incoming electrophile to the ortho and para positions. Explain. [2]<br>(b) Chlorobenzene gives phenol only with aqueous NaOH at 623 K and 300 atm, but 1-chloro-2,4-dinitrobenzene reacts with warm aqueous NaOH. Explain, and say why a nitro group at the meta position has no such effect. [3]",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)** Two effects pull in different directions:\n- <u>Inductive effect (–I)</u>: Cl pulls electron density out of the whole ring, so the ring is <u>deactivated</u> (slower than benzene).\n- <u>Resonance (+R)</u>: a Cl lone pair is pushed into the ring, raising the electron density <mark>at the ortho and para positions only</mark>.\n\n–I decides the <u>speed</u>, +R decides the <u>position</u>: slower, but o/p.\n\n**(b)** In plain chlorobenzene the C–Cl bond has partial double-bond character and the ring repels $\\ce{OH-}$, so <u>harsh conditions</u> are needed:\n$$\\begin{aligned}&\\ce{C6H5Cl + NaOH}\\\\&\\ce{->[623 K][300 atm] C6H5OH + NaCl}\\end{aligned}$$\n$\\ce{OH-}$ adds first, giving a <u>carbanion</u> (negative charge on the ring). Nitro groups at <u>ortho and para</u> withdraw electrons and <mark>carry the negative charge by resonance</mark>, so this carbanion is stabilised and forms easily: mild conditions work.\n\nAt the <u>meta</u> position, none of the resonance forms puts the negative charge on the carbon holding $\\ce{NO2}$, so it gives <u>no resonance stabilisation</u>.\n\n:::tip Your answer must contain\n- –I deactivates, +R directs o/p\n- the carbanion intermediate, stabilised by o/p nitro groups\n- why meta-nitro cannot share the charge\n:::\n\n**Marks are lost for:** \"Cl activates the ring\"; explaining (b) with S$_\\text{N}$1 or S$_\\text{N}$2.",
+    "scheme": [
+      {
+        "step": "–I effect: ring deactivated",
+        "marks": 1
+      },
+      {
+        "step": "+R effect: electron density at o and p",
+        "marks": 1
+      },
+      {
+        "step": "Chlorobenzene needs 623 K, 300 atm; C–Cl partial double bond",
+        "marks": 1
+      },
+      {
+        "step": "o/p-NO₂ stabilise the carbanion by resonance",
+        "marks": 1
+      },
+      {
+        "step": "Meta-NO₂: charge never on its carbon, no effect",
+        "marks": 1
+      }
+    ],
+    "hint": "Separate the two effects of Cl: one decides how fast, the other decides where. In (b), draw where the negative charge goes after OH⁻ adds.",
+    "topic": "Haloarenes",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q15",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "stem": "(a) Write the equation for making 1-chlorobutane from butan-1-ol with thionyl chloride, and say why this reagent is preferred. [2]<br>(b) 7.40 g of butan-1-ol is converted completely. Find the mass of 1-chlorobutane and the total volume of gas given off at 273 K and 1 atm (22.4 L mol⁻¹). [2]<br>(c) Why does 2-methylpropan-2-ol react with concentrated HCl at room temperature without $\\ce{ZnCl2}$, while butan-1-ol needs it? [1] (C = 12, H = 1, O = 16, Cl = 35.5)",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)**\n$$\\begin{aligned}&\\ce{CH3(CH2)3OH + SOCl2}\\\\&\\ce{-> CH3(CH2)3Cl}\\\\&\\ce{+ SO2 ^ + HCl ^}\\end{aligned}$$\nBoth by-products are <mark>gases that escape</mark>, leaving <u>pure haloalkane</u> with no separation needed.\n\n**(b) Given:** 7.40 g butan-1-ol, $M=74$; $M(\\ce{C4H9Cl})=92.5$<br>\n**To find:** mass of 1-chlorobutane; volume of gas\n\n**Solution:**\n$$n=\\frac{7.40}{74}=0.100\\ \\text{mol}$$\n$$m=0.100\\times92.5$$\n$$\\boxed{m=9.25\\ \\text{g}}$$\nGas: 0.100 mol $\\ce{SO2}$ + 0.100 mol HCl = 0.200 mol\n$$V=0.200\\times22.4$$\n$$\\boxed{V=4.48\\ \\text{L}}$$\n\n**(c)** A <u>tertiary alcohol</u> forms a stable <u>tertiary carbocation</u> easily, so it reacts at once; a primary one needs $\\ce{ZnCl2}$ (a Lewis acid) to help the C–O bond break. Order: <u>3° > 2° > 1°</u>.\n\n:::tip Your answer must contain\n- balanced equation; gaseous by-products as the reason\n- 0.100 mol, 9.25 g; 0.200 mol gas, 4.48 L\n- carbocation stability for (c)\n:::\n\n**Marks are lost for:** counting only one gas (2.24 L); writing $\\ce{SO3}$.",
+    "scheme": [
+      {
+        "step": "Equation with SO₂ and HCl",
+        "marks": 1
+      },
+      {
+        "step": "Gases escape: pure product",
+        "marks": 1
+      },
+      {
+        "step": "0.100 mol → 9.25 g 1-chlorobutane",
+        "marks": 1
+      },
+      {
+        "step": "0.200 mol gas → 4.48 L",
+        "marks": 1
+      },
+      {
+        "step": "3° carbocation forms easily; ZnCl₂ needed for 1°",
+        "marks": 1
+      }
+    ],
+    "hint": "One mole of alcohol gives one mole of each gas. Count both gases.",
+    "topic": "Preparation from alcohols",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
   }
 ]
