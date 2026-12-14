@@ -513,6 +513,42 @@
    ]
   },
   {
+   "id": "closure",
+   "word": "closure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLOH-zher",
+   "short": "an operation never takes you out of the set: the set is closed",
+   "senses": [
+    {
+     "meaning": "A set is closed under an operation when doing it to any two members always gives another member of the set.",
+     "example": "Natural numbers are closed under addition, but not under subtraction: 7 − 9 = −2.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-prime",
+   "word": "co-prime",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "koh-PRIME",
+   "short": "having no common factor except 1",
+   "senses": [
+    {
+     "meaning": "Two integers are co-prime when the only positive number dividing both of them is 1.",
+     "example": "8 and 15 are co-prime, though neither is a prime number.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
    "id": "coagulation",
    "word": "coagulation",
    "kind": "term",
@@ -759,6 +795,25 @@
      "example": "Speaking on stage pushed her out of her comfort zone."
     }
    ]
+  },
+  {
+   "id": "commutative",
+   "word": "commutative",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "kuh-MYOO-tuh-tiv",
+   "short": "giving the same answer in either order",
+   "senses": [
+    {
+     "meaning": "An operation is commutative when swapping the two numbers does not change the answer, as with addition and multiplication.",
+     "example": "2/3 × 5/7 = 5/7 × 2/3, so multiplication is commutative.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Subtraction and division are not commutative: 5 − 2 ≠ 2 − 5."
   },
   {
    "id": "compassion",
@@ -1502,6 +1557,24 @@
    ],
    "related": [
     "prokaryote"
+   ]
+  },
+  {
+   "id": "cyclic-number",
+   "word": "cyclic number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SY-klik NUM-ber",
+   "short": "a number whose multiples rotate its own digits, like 142857",
+   "senses": [
+    {
+     "meaning": "A number whose digits come back in the same circular order when it is multiplied by 1, 2, 3 and so on; 142857 from 1/7 is the best known.",
+     "example": "142857 × 3 = 428571: the same digits, rotated.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
    ]
   },
   {

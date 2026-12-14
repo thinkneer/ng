@@ -32,12 +32,114 @@
                       "number": 3,
                       "title": "The World of Numbers",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit I Number System: 7 marks shared with ch-11 (CBSE 2026-27); rational or irrational and terminating or repeating (1 mark), repeating decimal to p/q and numbers in between (2–3 marks), the √2 proof or locating √2 on the line (3–5 marks) are favourites (estimate)",
+                      "summary": "Natural numbers · zero · integers as fortunes and debts · rational numbers p/q · number line and absolute value · density · √2 is irrational · constructing √2, √5 · π and Mādhava · terminating and repeating decimals · decimals to p/q · cyclic numbers · real numbers",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "mnemonic": 5,
+                        "numerical": 3,
+                        "figure": 4,
+                        "graph": 1,
+                        "explain": 2,
+                        "derive": 1,
+                        "steps": 2,
+                        "draw": 2,
+                        "compare": 1
+                      },
+                      "words": 3816,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh103",
+                        "pages": [
+                          1,
+                          27
+                        ],
+                        "start_at": "3.1. The Dawn of Mathematics",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "The World of Numbers"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "3.1. The Dawn of Mathematics",
+                            "notes": "Counting began with pebbles and bones"
+                          },
+                          {
+                            "at": "3.2 The Revolution of",
+                            "notes": "Zero: when nothing became a number"
+                          },
+                          {
+                            "at": "3.3 Integers: Expanding the",
+                            "notes": "Integers: fortunes and debts"
+                          },
+                          {
+                            "at": "3.4 Filling the Spaces",
+                            "notes": "Rational numbers: p over q"
+                          },
+                          {
+                            "at": "3.4.1 Representation of Rational",
+                            "notes": "Rational numbers on the number line"
+                          },
+                          {
+                            "at": "3.4.2 The Density of",
+                            "notes": "Between any two rationals, another"
+                          },
+                          {
+                            "at": "3.5 Irrational Numbers",
+                            "notes": "Irrational numbers: √2 is not a fraction"
+                          },
+                          {
+                            "at": "3.5.2 Construction of",
+                            "notes": "Marking √2, √3, √5 on the number line"
+                          },
+                          {
+                            "at": "3.5.3 The Story of Pi",
+                            "notes": "π and Mādhava's endless sum"
+                          },
+                          {
+                            "at": "3.6 Real Numbers: Decimals",
+                            "notes": "Real numbers and their decimals"
+                          },
+                          {
+                            "at": "Case 1: Terminating decimals",
+                            "notes": "Turning repeating decimals into fractions"
+                          },
+                          {
+                            "at": "3.6.2 The Magic of Cyclic",
+                            "notes": "Cyclic numbers, and why 0.999… = 1"
+                          },
+                          {
+                            "at": "3.6.3 Irrational Decimals",
+                            "notes": "The family of numbers, and beyond"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-11",
@@ -470,10 +572,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -3517,7 +3619,7 @@
                       "words": 2027,
                       "read_minutes": 6,
                       "cards": 9,
-                      "mnemonics": 4
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-04",
@@ -5672,7 +5774,7 @@
                       "words": 1854,
                       "read_minutes": 5,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-04",

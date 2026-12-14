@@ -1,4 +1,101 @@
 {
+ "maths/ch-03": [
+  {
+   "id": "sign-friends",
+   "title": "Signs when you multiply",
+   "trick": "**Same signs smile, different signs frown.**",
+   "meaning": [
+    "$(+)(+)$ and $(-)(-)$ give $+$; $(+)(-)$ and $(-)(+)$ give $-$.",
+    "Division follows the same rule: $(-20)\\div4=-5$, $(-20)\\div(-4)=5$."
+   ],
+   "prompt": "What sign does the product of two negative numbers have?"
+  },
+  {
+   "id": "assume-square-clash",
+   "title": "The four moves of the √2 proof",
+   "trick": "**A**ll **S**tudents **S**ee **C**lash: Assume, Square, Substitute, Clash.",
+   "meaning": [
+    "**A**ssume $\\sqrt2=\\tfrac pq$ in lowest terms; **S**quare to get $p$ even; **S**ubstitute $p=2k$ to get $q$ even; **C**lash with \"lowest terms\"."
+   ],
+   "prompt": "Name the four moves of the proof that √2 is irrational."
+  },
+  {
+   "id": "two-five-stop",
+   "title": "Which decimals stop?",
+   "trick": "**Ten is two times five**: only 2s and 5s below, and the decimal stops.",
+   "meaning": [
+    "Lowest-terms denominator $2^m5^n$: terminating, with as many places as the larger of $m$ and $n$.",
+    "Any other prime (3, 7, 11, …) in the denominator: repeating."
+   ],
+   "prompt": "Which denominators give terminating decimals?"
+  },
+  {
+   "id": "nested-family",
+   "title": "The family from the inside out",
+   "trick": "**N**ew **W**ords **Z**oom **Q**uickly **R**ound: N, W, Z, Q, R.",
+   "meaning": [
+    "Natural ⊂ Whole ⊂ Integers (ℤ) ⊂ Rationals (ℚ) ⊂ Reals (ℝ); the irrationals fill the rest of ℝ."
+   ],
+   "prompt": "Name the number sets from the smallest to the largest."
+  },
+  {
+   "id": "sign-friends-recall",
+   "title": "Signs when you multiply",
+   "trick": "**Same signs smile, different signs frown.**",
+   "meaning": [
+    "$(-)(-)=+$ and $(+)(+)=+$; $(+)(-)=-$."
+   ],
+   "prompt": "What sign does the product of two negative numbers have?"
+  },
+  {
+   "id": "slopes-and-starts",
+   "title": "One, none or infinitely many?",
+   "trick": "**Different slope: meet once. Same slope, different start: never meet. Same line: always meet.**",
+   "meaning": [
+    "$\\dfrac{a_1}{a_2}\\ne\\dfrac{b_1}{b_2}$ means different slopes: one solution.",
+    "First two ratios equal, third different: parallel, no solution. All three equal: the same line, infinitely many solutions."
+   ],
+   "prompt": "What do the three ratio conditions say about the two lines?"
+  },
+  {
+   "id": "same-signs-subtract",
+   "title": "Add or subtract?",
+   "trick": "**Same Signs Subtract**; different signs add",
+   "meaning": [
+    "After matching the coefficients: $+6y$ and $+6y$ → subtract the equations; $+6y$ and $-6y$ → add them."
+   ],
+   "prompt": "In elimination, when do you subtract the equations?"
+  },
+  {
+   "id": "rows-then-columns",
+   "title": "Order of a matrix",
+   "trick": "**R**ows first, **C**olumns next: think **RC** cola",
+   "meaning": [
+    "Order $m\\times n$ means $m$ rows and $n$ columns; $a_{ij}$ sits in row $i$, column $j$.",
+    "A matrix with 12 elements can have 6 possible orders: $1\\times12$, $2\\times6$, $3\\times4$, $4\\times3$, $6\\times2$, $12\\times1$."
+   ],
+   "prompt": "In the order m × n and the element a_ij, which comes first: row or column?"
+  },
+  {
+   "id": "ab-not-ba",
+   "title": "Matrix multiplication is not commutative",
+   "trick": "**AB ≠ BA**: keep the order, like wearing socks before shoes",
+   "meaning": [
+    "$(A+B)^2=A^2+AB+BA+B^2$, not $A^2+2AB+B^2$, unless $AB=BA$.",
+    "Reversal law: $(AB)'=B'A'$ and $(AB)^{-1}=B^{-1}A^{-1}$. The order flips, like taking off shoes before socks."
+   ],
+   "prompt": "Expand (A + B)² for matrices. When does it equal A² + 2AB + B²?"
+  },
+  {
+   "id": "sign-rules",
+   "title": "Fortunes and debts",
+   "trick": "Fortunes and debts",
+   "meaning": [
+    "Same signs smile (+), different signs frown (−). Removing a debt makes you richer."
+   ],
+   "card": true
+  }
+ ],
  "maths/ch-02": [
   {
    "id": "clqc",
@@ -1452,47 +1549,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-03": [
-  {
-   "id": "slopes-and-starts",
-   "title": "One, none or infinitely many?",
-   "trick": "**Different slope: meet once. Same slope, different start: never meet. Same line: always meet.**",
-   "meaning": [
-    "$\\dfrac{a_1}{a_2}\\ne\\dfrac{b_1}{b_2}$ means different slopes: one solution.",
-    "First two ratios equal, third different: parallel, no solution. All three equal: the same line, infinitely many solutions."
-   ],
-   "prompt": "What do the three ratio conditions say about the two lines?"
-  },
-  {
-   "id": "same-signs-subtract",
-   "title": "Add or subtract?",
-   "trick": "**Same Signs Subtract**; different signs add",
-   "meaning": [
-    "After matching the coefficients: $+6y$ and $+6y$ → subtract the equations; $+6y$ and $-6y$ → add them."
-   ],
-   "prompt": "In elimination, when do you subtract the equations?"
-  },
-  {
-   "id": "rows-then-columns",
-   "title": "Order of a matrix",
-   "trick": "**R**ows first, **C**olumns next: think **RC** cola",
-   "meaning": [
-    "Order $m\\times n$ means $m$ rows and $n$ columns; $a_{ij}$ sits in row $i$, column $j$.",
-    "A matrix with 12 elements can have 6 possible orders: $1\\times12$, $2\\times6$, $3\\times4$, $4\\times3$, $6\\times2$, $12\\times1$."
-   ],
-   "prompt": "In the order m × n and the element a_ij, which comes first: row or column?"
-  },
-  {
-   "id": "ab-not-ba",
-   "title": "Matrix multiplication is not commutative",
-   "trick": "**AB ≠ BA**: keep the order, like wearing socks before shoes",
-   "meaning": [
-    "$(A+B)^2=A^2+AB+BA+B^2$, not $A^2+2AB+B^2$, unless $AB=BA$.",
-    "Reversal law: $(AB)'=B'A'$ and $(AB)^{-1}=B^{-1}A^{-1}$. The order flips, like taking off shoes before socks."
-   ],
-   "prompt": "Expand (A + B)² for matrices. When does it equal A² + 2AB + B²?"
   }
  ],
  "maths/ch-04": [

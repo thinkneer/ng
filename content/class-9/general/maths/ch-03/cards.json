@@ -1,0 +1,187 @@
+[
+ {
+  "id": "hook-ishango",
+  "kind": "event",
+  "title": "The Ishango bone",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A bone with groups of 11, 13, 17 and 19 notches\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"20\" y=\"40\" width=\"200\" height=\"44\" rx=\"20\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M40,50 V74 M46,50 V74 M52,50 V74 M80,50 V74 M86,50 V74 M92,50 V74 M98,50 V74 M130,50 V74 M136,50 V74 M142,50 V74 M170,50 V74 M176,50 V74 M182,50 V74 M188,50 V74 M194,50 V74\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"46\" y=\"106\">11</text><text x=\"89\" y=\"106\">13</text><text x=\"136\" y=\"106\">17</text><text x=\"182\" y=\"106\">19</text><text x=\"120\" y=\"134\" font-size=\"12\">c. 20 000 BCE, Congo</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Groups of 11, 13, 17, 19 notches: the primes between 10 and 20, carved on a bone."
+ },
+ {
+  "id": "zero-rules",
+  "kind": "formula",
+  "title": "Brahmagupta's rules for zero",
+  "tex": "\\begin{gathered}a+0=a\\\\a-0=a\\\\a\\times0=0\\end{gathered}",
+  "legend": [
+   "a = any number",
+   "a ÷ 0 = not defined"
+  ],
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Zero defined as a − a (628 CE). Never divide by zero."
+ },
+ {
+  "id": "sign-rules",
+  "kind": "mnemonic",
+  "title": "Fortunes and debts",
+  "tex": "\\begin{gathered}(-3)(-4)=12\\\\(-3)(4)=-12\\\\10-(-5)=15\\end{gathered}",
+  "legend": [
+   "− = debt",
+   "+ = fortune"
+  ],
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Same signs smile (+), different signs frown (−). Removing a debt makes you richer."
+ },
+ {
+  "id": "rational-def",
+  "kind": "formula",
+  "title": "Rational number",
+  "tex": "\\dfrac pq,\\ q\\neq0",
+  "legend": [
+   "p, q = integers",
+   "q ≠ 0 = never divide by 0"
+  ],
+  "stars": 3,
+  "tags": [
+   "definition"
+  ],
+  "back": "Integers are rational too: 5 = 5/1. Equal when ad = bc."
+ },
+ {
+  "id": "rational-line",
+  "kind": "figure",
+  "title": "Rationals on the number line",
+  "svg": "ref: notes#rational-line",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Cut each unit into q parts, count p of them: right if positive, left if negative."
+ },
+ {
+  "id": "distance-abs",
+  "kind": "formula",
+  "title": "Distance on the line",
+  "tex": "d=|a-b|",
+  "legend": [
+   "|x| = distance of x from 0"
+  ],
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "From −4 to 3: |3 − (−4)| = 7. A distance is never negative."
+ },
+ {
+  "id": "density-average",
+  "kind": "formula",
+  "title": "A rational in between",
+  "tex": "\\dfrac{a+b}{2}",
+  "legend": [
+   "a, b = two rationals"
+  ],
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ],
+  "back": "The average is rational and halfway. For many, use a big common denominator."
+ },
+ {
+  "id": "root2-proof",
+  "kind": "process",
+  "title": "√2 is irrational",
+  "tex": "\\begin{gathered}\\sqrt2=\\tfrac pq\\ \\text{(lowest)}\\\\2q^2=p^2\\Rightarrow p=2k\\\\q^2=2k^2\\Rightarrow q\\ \\text{even}\\\\\\text{clash!}\\end{gathered}",
+  "legend": [
+   "p, q = co-prime integers"
+  ],
+  "stars": 3,
+  "tags": [
+   "5-mark",
+   "proof"
+  ],
+  "back": "Assume, Square, Substitute, Clash: both even contradicts lowest terms."
+ },
+ {
+  "id": "root2-construction",
+  "kind": "figure",
+  "title": "Construct √2",
+  "svg": "ref: notes#root2-construction",
+  "stars": 2,
+  "tags": [
+   "diagram",
+   "3-mark"
+  ],
+  "back": "OA = 1, AB = 1 at right angles, OB = √2; an arc from O puts it on the line."
+ },
+ {
+  "id": "root-spiral",
+  "kind": "figure",
+  "title": "Square root spiral",
+  "svg": "ref: notes#root-spiral",
+  "stars": 1,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Each triangle adds a leg of 1. The nth hypotenuse is √(n + 1)."
+ },
+ {
+  "id": "madhava-series",
+  "kind": "formula",
+  "title": "Mādhava's series",
+  "tex": "\\pi=4\\left(1-\\tfrac13+\\tfrac15-\\cdots\\right)",
+  "legend": [
+   "π = circumference ÷ diameter"
+  ],
+  "stars": 1,
+  "tags": [
+   "story"
+  ],
+  "back": "Kerala, c. 1400: an exact π as an endless sum. Lambert proved π irrational in 1761."
+ },
+ {
+  "id": "terminating-test",
+  "kind": "formula",
+  "title": "Which decimals stop?",
+  "tex": "\\dfrac pq\\ \\text{stops}\\iff q=2^m5^n",
+  "legend": [
+   "q = denominator in lowest terms"
+  ],
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "7/40 = 0.175 stops (40 = 2³·5). 5/12 repeats (a 3 below). Cancel first."
+ },
+ {
+  "id": "repeat-to-fraction",
+  "kind": "process",
+  "title": "Repeating decimal to p/q",
+  "tex": "\\begin{gathered}x=0.4\\overline3\\\\10x=4.\\overline3\\\\100x=43.\\overline3\\\\90x=39\\\\x=\\tfrac{13}{30}\\end{gathered}",
+  "legend": [
+   "×10 = per digit moved"
+  ],
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Shift past the non-repeating digits, then one block more; subtract so tails cancel."
+ },
+ {
+  "id": "number-family",
+  "kind": "figure",
+  "title": "The family of numbers",
+  "svg": "ref: notes#number-family",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "ℕ ⊂ whole ⊂ ℤ ⊂ ℚ ⊂ ℝ; irrationals fill the rest of ℝ. New Words Zoom Quickly Round."
+ }
+]

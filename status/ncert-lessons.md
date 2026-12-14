@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 9 Maths ch-03 (The World of Numbers, iemh103 from Drive, 2.4 MB): a history-shaped chapter reads best with one question carried through every section, *what can this new kind of number do that the old ones could not?* Each set of numbers answers the gap the last one left (7 − 9, 5 − 5, sharing, the diagonal).
+- A number-system chapter still has drawings that earn marks: the √2 construction (`ng-figure` + `ng-steps` + `ng-draw`), the square root spiral (book exercise 16) and a nested-boxes figure of ℕ ⊂ whole ⊂ ℤ ⊂ ℚ ⊂ ℝ. The first draft of the construction was tiny on a phone (unit 60 in a 320-wide box with empty space): crop the viewBox (`0 40 300 155`) and use unit 90.
+- `[[…]]` links inside a raw-HTML discovery `<aside>` are not processed: put the dictionary link in the next prose paragraph instead.
+- `ng-graph` presets split on `|`, so a label like "which is |x|" breaks the preset; keep `|` out of labels. Chapter `summary` is capped at 300 characters.
+- Ganita Manjari ch-03 recipe needed no skips: start "3.1. The Dawn of Mathematics" (note the extra full stop), end "Chapter Summary" (capital S here, small s in ch-02).
 - 2026-12-14 · Class 12 Chemistry ch-07 (question bank, Priority): lech202 from ncert.nic.in with the Root YE bundle again. Chemistry bank reached 4 fresh papers with this chapter; the next Priority runs are English Core.
 - Organic chapters hide honest numbers in the reactions students already know: H₂ from Na (two ROH per H₂, so M from a gas volume), three Br₂ per phenol, 1 : 2 : 2 in fermentation. Pair each number with an identification so the 5-marker tests both.
 - The book's "rearrangement" hint (exercise on HBr) is best mirrored with a different substrate and a different shift (methyl, not hydride): same idea, not the same question, and it catches students who learnt "always a hydride shift".
