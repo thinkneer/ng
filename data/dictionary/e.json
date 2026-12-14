@@ -1293,6 +1293,50 @@
    "tip": "Divide by the trials actually done, not by the number of possible outcomes."
   },
   {
+   "id": "explicit-rule",
+   "word": "explicit rule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ik-SPLIS-it ROOL",
+   "short": "a formula giving any term of a sequence from its position",
+   "senses": [
+    {
+     "meaning": "A formula for the nth term in terms of n alone, so any term can be found without the ones before it.",
+     "example": "The explicit rule tₙ = 4n − 1 gives t₂₅ = 99 at once.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "recursive-rule",
+    "sequence"
+   ]
+  },
+  {
+   "id": "exponential-growth",
+   "word": "exponential growth",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-spoh-NEN-shul GROHTH",
+   "short": "growth by the same factor in each equal time",
+   "senses": [
+    {
+     "meaning": "Growth in which a quantity is multiplied by the same number in every equal step of time, so its values form a GP.",
+     "example": "Bacteria doubling every hour show exponential growth: 30, 60, 120, 240.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "geometric-progression",
+    "linear-growth"
+   ]
+  },
+  {
    "id": "extended-metaphor",
    "word": "extended metaphor",
    "kind": "literary",

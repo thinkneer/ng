@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- 9 maths ch-08 · 2026-12-14 21:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -83,7 +82,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-05
 - [x] maths ch-06
 - [x] maths ch-07
-- [ ] maths ch-08
+- [x] maths ch-08
 - [ ] maths ch-09 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
@@ -188,3 +187,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-14 19:00 UTC · Class 9 · maths ch-05 I'm Up and Down, and Round and Round (circles, iemh105 from Drive) · new chapter: 15 sections, 17 own figures generated from exact circle coordinates (7 `ng-figure` with pins, construction `ng-steps`, 3 `ng-draw`, `ng-derive` Theorem 9), two living graphs (radius along the bisector, chord vs distance), Sheets page (angle at the centre; broken-plate radius; Brahmagupta's cyclic kite), 27 questions, 15 cards, 20 new dictionary terms + 1 sense, 3 timeline events, recipe iemh105 14/14 sections · next: maths ch-06 Perimeter and Area (iemh106)
 - 2026-12-14 20:55 UTC · Class 9 · maths ch-06 Measuring Space: Perimeter and Area (iemh106 from Drive) · new chapter: 16 sections, 14 own figures (5 `ng-figure` with pins, 3 `ng-steps`, 2 `ng-draw`), two living graphs (stagger by lane; rectangles of fixed perimeter), 8 `ng-numerical`, 2 `ng-derive`, Sheets page (A = πr² derivation; rope round the Earth; school-track stagger), 2 discovery cards, 27 questions, 13 cards, 13 new dictionary terms + 3 senses, 3 timeline events, recipe iemh106 15/15 sections (and the missing ch-05 recipe row added) · next: maths ch-07 Probability (iemh107)
 - 2026-12-14 20:55 UTC · Class 9 · maths ch-07 The Mathematics of Maybe: Introduction to Probability (iemh107 from Drive) · new chapter: 13 sections, probability-scale and two-coin-tree `ng-figure` with pins + 2 `ng-draw`, snack-and-drink tree `ng-steps`, living law-of-large-numbers band graph, 6 `ng-numerical`, Sheets page (0 ≤ P ≤ 1 and complement derivation; Pascal–Fermat unfinished game; Galileo's three dice), 2 discovery cards, 27 questions, 13 cards, 19 new dictionary terms + 5 senses, 2 timeline events, recipe iemh107 12/12 sections · next: maths ch-08 Sequences and Progressions (iemh108)
+- 2026-12-14 21:56 UTC · Class 9 · maths ch-08 Predicting What Comes Next: Exploring Sequences and Progressions (iemh108 from Drive) · new chapter: 15 sections, 8 own figures (5 `ng-figure` with pins, 3 `ng-draw`), two living graphs (AP on a line; the race, adding vs multiplying), `ng-derive` 1 + … + n, 5 `ng-numerical`, 5 mnemonics, 3 discovery cards + Gauss myth-check side note, Sheets page (derivation sheet + Virahāṅka's rhythms + chessboard grains), 27 questions, 14 cards, 15 new dictionary terms (20 links), 3 timeline events, recipe iemh108 12/12 sections · next: maths ch-09 Propositions and their Converses (iemh201)

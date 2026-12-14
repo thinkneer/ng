@@ -52,6 +52,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 9 Maths ch-08 (Sequences and Progressions, iemh108 from Drive, 2.6 MB, 23 pages): a chapter of two formulas reads best when every rule gets *why* before *what*: "ten fence posts, nine gaps" for n − 1, "write it twice, backwards" for n(n + 1)/2, "every rhythm starts short or long" for Virahāṅka's rule. The counting reason made the recursive rule obvious, not memorised.
+- One contrast carried the second half: **adding vs multiplying**. A two-curve `ng-graph` (AP and GP from the same start, d and r sliders) shows the GP losing first and winning in the end; the same idea returns in the la5 salary question and the chessboard famous problem.
+- Silent health depth fits GPs naturally: a medicine halving in the blood every 6 h (case question), bacteria doubling, fractal airways and blood vessels. One sentence each, never a section.
+- `ng-fill` cells holding `$t_1=5,\ t_n=…$` wrap into four lines at 390 px; write short recursive rules in Unicode subscripts (t₁ = 5, tₙ = tₙ₋₁ − 4) and split "start" and "rule" into two columns.
+- `[[Sierpiński triangle]]` slugifies the ń badly (sierpi-ski-…): any word with a diacritic needs the `[[shown|id]]` form.
 - 2026-12-14 · Class 9 Maths ch-07 (Probability, iemh107 from Drive, 1.7 MB, 19 pages): a short chapter of definitions reads best as 13 sections of ~150 words, each ending in a fill or numerical that makes the student *count*; the chapter's one question (how sure can we be, and how do we know?) separates experimental from theoretical from the first page.
 - What clicked: teaching "equally likely" as a *condition* with non-examples (drawing pin, old car, two coins as three results) before the formula; every trap is the same mistake, counting kinds of result instead of equally likely outcomes (PROPORTION letters, 3+3+3 in Galileo's dice).
 - ng-graph can't show randomness, but it can show the *band* p ± 2√(p(1−p)/n) narrowing: a clean living graph for any "more trials" idea. Keep `max(0, …)`/`min(1, …)` so curves stay on the axes.

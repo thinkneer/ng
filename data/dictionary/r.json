@@ -308,6 +308,28 @@
    ]
   },
   {
+   "id": "recursive-rule",
+   "word": "recursive rule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-KUR-siv ROOL",
+   "short": "a rule giving each term from the terms before it",
+   "senses": [
+    {
+     "meaning": "A rule that gives each term of a sequence from one or more earlier terms, together with the starting term or terms.",
+     "example": "t₁ = 1, tₙ = tₙ₋₁ + 3 gives 1, 4, 7, 10, ….",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "explicit-rule",
+    "sequence"
+   ]
+  },
+  {
    "id": "reference-point",
    "word": "reference point",
    "kind": "term",

@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The 5th term of the sequence $t_n=3n+2$ is",
+  "options": [
+   "15",
+   "17",
+   "14",
+   "20"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $t_5=3\\times5+2=17$.",
+  "stars": 3,
+  "topic": "Explicit rule",
+  "hint": "Put n = 5 into the rule.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The common difference of the AP 17, 12, 7, 2, … is",
+  "options": [
+   "5",
+   "−5",
+   "12",
+   "−17"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $d=t_2-t_1=12-17=-5$.",
+  "stars": 3,
+  "topic": "Common difference",
+  "hint": "Later term minus the term before it.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these is a geometric progression?",
+  "options": [
+   "2, 4, 6, 8",
+   "3, 6, 12, 24",
+   "1, 4, 9, 16",
+   "5, 10, 15, 20"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Each term is twice the one before: $\\tfrac63=\\tfrac{12}{6}=\\tfrac{24}{12}=2$. The others add or are squares.",
+  "stars": 3,
+  "topic": "Geometric progression",
+  "hint": "Divide each term by the one before.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A sequence has $t_1=2$ and $t_n=2t_{n-1}+1$. Its third term is",
+  "options": [
+   "5",
+   "9",
+   "11",
+   "13"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $t_2=2\\times2+1=5$, $t_3=2\\times5+1=11$.",
+  "stars": 2,
+  "topic": "Recursive rule",
+  "hint": "Find t₂ first, then t₃.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "$1+2+3+\\dots+40$ equals",
+  "options": [
+   "800",
+   "820",
+   "840",
+   "1600"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\dfrac{40\\times41}{2}=820$.",
+  "stars": 3,
+  "topic": "Sum of natural numbers",
+  "hint": "Use n(n + 1)/2.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The next term of Virahāṅka's sequence 1, 2, 3, 5, 8, 13, … is",
+  "options": [
+   "18",
+   "20",
+   "21",
+   "26"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Each term is the sum of the two before: $8+13=21$.",
+  "stars": 2,
+  "topic": "Virahāṅka sequence",
+  "hint": "Add the last two terms.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many black triangles are there at stage 4 of the Sierpiński triangle (stage 0 is one triangle)?",
+  "options": [
+   "12",
+   "27",
+   "64",
+   "81"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Each stage triples the count: $3^4=81$.",
+  "stars": 2,
+  "topic": "Fractals",
+  "hint": "1, 3, 9, 27, …",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The 12th term of the AP 5, 9, 13, … is",
+  "options": [
+   "48",
+   "49",
+   "53",
+   "45"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $t_{12}=5+11\\times4=49$.",
+  "stars": 3,
+  "topic": "nth term of an AP",
+  "hint": "n − 1 = 11 steps of 4.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The common ratio of the GP 32, −16, 8, −4, … is",
+  "options": [
+   "2",
+   "−2",
+   "½",
+   "−½"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $r=\\dfrac{-16}{32}=-\\dfrac12$; the signs take turns.",
+  "stars": 2,
+  "topic": "Common ratio",
+  "hint": "Divide the second term by the first.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** 200 is a term of the sequence $t_n=6n+1$.<br>**Reason (R):** A number is a term of a sequence only if solving $t_n=$ that number gives a natural number $n$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $6n+1=200$ gives $n=\\tfrac{199}{6}\\approx33.2$, not a natural number, so A is false. R is the correct test.",
+  "stars": 2,
+  "topic": "Is it a term?",
+  "hint": "Solve 6n + 1 = 200.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The points $(n,\\,t_n)$ of the AP 3, 5, 7, 9, … lie on a straight line.<br>**Reason (R):** $t_n=a+(n-1)d=dn+(a-d)$ is a linear polynomial in $n$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Here $t_n=2n+1$, a linear polynomial, so its graph is a line of slope 2. R explains A.",
+  "stars": 2,
+  "topic": "AP on a graph",
+  "hint": "What kind of expression in n is a + (n − 1)d?",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The terms of the GP 64, 48, 36, … keep getting smaller.<br>**Reason (R):** Multiplying a positive number by a number between 0 and 1 makes it smaller.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $r=\\tfrac{48}{64}=\\tfrac34$, between 0 and 1, and the terms are positive, so each term is smaller than the last. R explains A.",
+  "stars": 2,
+  "topic": "GP decay",
+  "hint": "Find r first.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find the 20th term and the $n$th term of the AP 7, 11, 15, 19, ….",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $a=7$, $d=11-7=4$.<br>**To find:** $t_{20}$ and $t_n$.\n\n$t_{20}=7+19\\times4=83$\n\n$t_n=7+(n-1)\\times4$\n\n$$\\boxed{t_n=4n+3}$$\n\n:::tip Your answer must contain\n- $d=4$ found as <u>later minus earlier</u>\n- <mark>$t_{20}=83$</mark> and $t_n=4n+3$\n:::\n\n**Marks are lost for:** using $20\\times4$ instead of $19\\times4$.",
+  "scheme": [
+   {
+    "step": "$t_{20}=83$",
+    "marks": 1
+   },
+   {
+    "step": "$t_n=4n+3$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "nth term of an AP",
+  "hint": "a = 7, d = 4; use n − 1.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Which term of the AP 90, 83, 76, … is −1?",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $a=90$, $d=83-90=-7$.<br>**To find:** $n$ with $t_n=-1$.\n\n$90+(n-1)(-7)=-1$\n\n$7(n-1)=91$, so $n-1=13$\n\n$$\\boxed{n=14}$$\n\n−1 is the <mark>14th term</mark>.\n\n:::tip Your answer must contain\n- $d=-7$ with its sign\n- the equation $t_n=-1$ solved\n:::\n\n**Marks are lost for:** taking $d=7$.",
+  "scheme": [
+   {
+    "step": "$d=-7$ and the equation",
+    "marks": 1
+   },
+   {
+    "step": "$n=14$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Which term",
+  "hint": "Set a + (n − 1)d = −1.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the first five terms of the sequence $t_n=n^2-3n+4$. Is it an AP? Give a reason.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n$t_1=1-3+4=2$, $t_2=4-6+4=2$, $t_3=9-9+4=4$, $t_4=16-12+4=8$, $t_5=25-15+4=14$\n\nTerms: <mark>2, 2, 4, 8, 14</mark>\n\nDifferences: 0, 2, 4, 6. They are <u>not equal</u>, so it is **not an AP**.\n\n:::tip Your answer must contain\n- all five terms\n- the differences shown as the reason\n:::\n\n**Marks are lost for:** saying \"not an AP\" with no reason.",
+  "scheme": [
+   {
+    "step": "Five terms 2, 2, 4, 8, 14",
+    "marks": 1
+   },
+   {
+    "step": "Not an AP: differences not equal",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Explicit rule",
+  "hint": "Put n = 1 to 5, then look at the differences.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the explicit rule and a recursive rule for the GP 7, 21, 63, 189, ….",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $a=7$, $r=\\dfrac{21}{7}=3$.\n\nExplicit: $$\\boxed{t_n=7\\times3^{n-1}}$$\n\nRecursive: <mark>$t_1=7$, $t_n=3t_{n-1}$ for $n\\ge2$</mark>\n\n:::tip Your answer must contain\n- the power $n-1$\n- the <u>starting term</u> in the recursive rule\n:::\n\n**Marks are lost for:** leaving out $t_1=7$.",
+  "scheme": [
+   {
+    "step": "Explicit $t_n=7\times3^{n-1}$",
+    "marks": 1
+   },
+   {
+    "step": "Recursive with $t_1=7$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "GP rules",
+  "hint": "r = 21 ÷ 7.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find the sum $21+22+23+\\dots+60$.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n$S=S_{60}-S_{20}=\\dfrac{60\\times61}{2}-\\dfrac{20\\times21}{2}$\n\n$=1830-210$\n\n$$\\boxed{1620}$$\n\nCheck: 40 numbers, average $\\tfrac{21+60}{2}=40.5$, $40\\times40.5=1620$ ✓\n\n:::tip Your answer must contain\n- <u>$S_{60}-S_{20}$</u> (take away 1 to 20, not 1 to 21)\n- <mark>1620</mark>\n:::\n\n**Marks are lost for:** subtracting $S_{21}$.",
+  "scheme": [
+   {
+    "step": "$S_{60}-S_{20}$ set up",
+    "marks": 1
+   },
+   {
+    "step": "1620",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Sum of a run",
+  "hint": "Add 1 to 60, then take away 1 to 20.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The 5th term of an AP is 26 and its 12th term is 61. Find the AP and its 30th term.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** $t_5=26$, $t_{12}=61$.<br>**To find:** $a$, $d$ and $t_{30}$.\n\n$a+4d=26$ …(1)\n\n$a+11d=61$ …(2)\n\n(2) − (1): $7d=35$, so $d=5$\n\nFrom (1): $a=26-20=6$\n\nAP: <mark>6, 11, 16, 21, …</mark>\n\n$t_{30}=6+29\\times5$\n\n$$\\boxed{t_{30}=151}$$\n\n:::tip Your answer must contain\n- <u>two equations</u> in $a$ and $d$\n- $d=5$, $a=6$ and the AP\n- $t_{30}=151$\n:::\n\n**Marks are lost for:** writing $a+5d=26$ for the 5th term.",
+  "scheme": [
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "$d=5$, $a=6$, AP written",
+    "marks": 1
+   },
+   {
+    "step": "$t_{30}=151$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "AP from two terms",
+  "hint": "The 5th term is a + 4d.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "How many two-digit numbers are divisible by 6? Find their sum.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** two-digit multiples of 6: 12, 18, …, 96, an AP with $a=12$, $d=6$.<br>**To find:** how many, and the sum.\n\n$12+(n-1)\\times6=96$\n\n$n-1=14$, so <mark>$n=15$</mark>\n\nSum $=\\dfrac{n(\\text{first}+\\text{last})}{2}=\\dfrac{15\\times(12+96)}{2}$\n\n$=15\\times54$\n\n$$\\boxed{810}$$\n\n:::tip Your answer must contain\n- the <u>first and last</u> two-digit multiples, 12 and 96\n- $n=15$\n- sum 810\n:::\n\n**Marks are lost for:** starting at 6 or ending at 102.",
+  "scheme": [
+   {
+    "step": "AP 12, 18, …, 96",
+    "marks": 1
+   },
+   {
+    "step": "$n=15$",
+    "marks": 1
+   },
+   {
+    "step": "Sum 810",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Counting multiples",
+  "hint": "Smallest two-digit multiple of 6 is 12; largest is 96.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A sequence is given by $u_1=3$, $u_n=2u_{n-1}-1$ for $n\\ge2$. (i) Find its first five terms. (ii) Is 129 a term? If so, which one? (iii) Is the sequence an AP?",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**(i)** $u_2=2\\times3-1=5$, $u_3=9$, $u_4=17$, $u_5=33$\n\nTerms: 3, 5, 9, 17, 33\n\n**(ii)** $u_6=2\\times33-1=65$, $u_7=2\\times65-1=129$\n\n<mark>129 is the 7th term.</mark>\n\n**(iii)** Differences 2, 4, 8, 16 are not equal, so it is <u>not an AP</u>.\n\n:::tip Your answer must contain\n- each term worked from the one before\n- 129 reached as $u_7$\n- the differences as the reason in (iii)\n:::\n\n**Marks are lost for:** stopping at $u_5$ and saying 129 is not a term.",
+  "scheme": [
+   {
+    "step": "Five terms",
+    "marks": 1
+   },
+   {
+    "step": "129 is $u_7$",
+    "marks": 1
+   },
+   {
+    "step": "Not an AP, with reason",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Recursive rule",
+  "hint": "Keep doubling and subtracting 1.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The 6th term of a GP is 96 and its common ratio is 2. Find (i) the first term, (ii) the 9th term, (iii) which term is 3072.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** $t_6=96$, $r=2$.<br>**To find:** $a$, $t_9$, and $n$ with $t_n=3072$.\n\n**(i)** $ar^5=96$: $32a=96$, so <mark>$a=3$</mark>\n\n**(ii)** $t_9=3\\times2^8=3\\times256=768$\n\n**(iii)** $3\\times2^{n-1}=3072$\n\n$2^{n-1}=1024=2^{10}$, so $n=11$\n\n$$\\boxed{3072\\text{ is the 11th term}}$$\n\n:::tip Your answer must contain\n- the power <u>$n-1$</u> in each step\n- $a=3$, $t_9=768$, $n=11$\n:::\n\n**Marks are lost for:** writing $ar^6=96$ for the 6th term.",
+  "scheme": [
+   {
+    "step": "$a=3$",
+    "marks": 1
+   },
+   {
+    "step": "$t_9=768$",
+    "marks": 1
+   },
+   {
+    "step": "$n=11$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "nth term of a GP",
+  "hint": "The 6th term is ar⁵.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A ball is dropped from a height of 20 m. Each time it hits the ground it rises to $\\tfrac45$ of the height it fell from. (i) Find the heights of its first three bounces. (ii) Show they form a GP. (iii) Find the total distance it has travelled when it hits the ground for the 3rd time.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** $20\\times0.8=16$ m, $16\\times0.8=12.8$ m, $12.8\\times0.8=10.24$ m\n\n**(ii)** Each height is $0.8$ times the one before: a GP with $a=16$, <mark>$r=\\tfrac45$</mark>.\n\n**(iii)** Down 20, then up and down 16, then up and down 12.8:\n\n$20+2\\times16+2\\times12.8$\n\n$=20+32+25.6$\n\n$$\\boxed{77.6\\text{ m}}$$\n\n:::tip Your answer must contain\n- three heights\n- the common ratio $\\tfrac45$\n- each bounce counted <u>twice</u> (up and down), the drop once\n:::\n\n**Marks are lost for:** counting each bounce only once.",
+  "scheme": [
+   {
+    "step": "Heights 16, 12.8, 10.24",
+    "marks": 1
+   },
+   {
+    "step": "GP with $r=\tfrac45$",
+    "marks": 1
+   },
+   {
+    "step": "77.6 m",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Bouncing ball",
+  "hint": "Hits 1, 2, 3 come after the drop and two bounces.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "Two job offers both start at ₹3,00,000 a year. Offer A adds ₹30,000 every year; offer B raises the salary by 10% every year. (i) Which offer is an AP and which a GP? Give $d$ or $r$. (ii) Find both salaries in the 5th year. (iii) From which year is offer B higher? (iv) Explain why B must stay ahead after that.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Given:** $a=300000$ for both.<br>**To find:** the type, 5th-year salaries, the year B leads.\n\n**(i)** A adds a fixed amount: an AP with <u>$d=30000$</u>. B multiplies by 1.1: a GP with <u>$r=1.1$</u>.\n\n**(ii)** A: $t_5=300000+4\\times30000=₹4,20,000$\n\nB: $t_5=300000\\times1.1^4$\n\n$=300000\\times1.4641=₹4,39,230$\n\n**(iii)** Year 2: A ₹3,30,000, B ₹3,30,000 (equal).\n\nYear 3: A ₹3,60,000, B $330000\\times1.1=₹3,63,000$.\n\n<mark>From the 3rd year, B is higher.</mark>\n\n**(iv)** A's raise stays ₹30,000. B's raise is 10% of a salary that is already above ₹3,00,000, so it is always more than ₹30,000 and keeps growing. B's lead therefore widens every year.\n\n:::tip Your answer must contain\n- AP / GP with $d=30000$ and $r=1.1$\n- ₹4,20,000 and ₹4,39,230\n- year 3, with both salaries shown\n- the reason: B's raise is always bigger\n:::\n\n**Marks are lost for:** using $1.1^5$ for the 5th year.",
+  "scheme": [
+   {
+    "step": "AP with d and GP with r",
+    "marks": 1
+   },
+   {
+    "step": "A: ₹4,20,000",
+    "marks": 1
+   },
+   {
+    "step": "B: ₹4,39,230",
+    "marks": 1
+   },
+   {
+    "step": "From year 3, with figures",
+    "marks": 1
+   },
+   {
+    "step": "Reason B stays ahead",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "AP vs GP",
+  "hint": "The 5th year has 4 raises.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Prove that $1+2+3+\\dots+n=\\dfrac{n(n+1)}{2}$. (ii) Cans are stacked in rows: 1 can in the top row, 2 in the next, and so on, with 20 rows. How many cans are used? (iii) Find the smallest $n$ for which $1+2+\\dots+n$ is more than 500.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i)** Let $S=1+2+\\dots+n$.\n\nBackwards: $S=n+(n-1)+\\dots+1$.\n\nAdding column by column, <u>each column is $n+1$</u> and there are $n$ columns:\n\n$2S=n(n+1)$\n\n$$\\boxed{S=\\frac{n(n+1)}{2}}$$\n\n**(ii)** $S_{20}=\\dfrac{20\\times21}{2}=$ <mark>210 cans</mark>\n\n**(iii)** $S_{31}=\\dfrac{31\\times32}{2}=496$, which is not more than 500.\n\n$S_{32}=\\dfrac{32\\times33}{2}=528>500$\n\n$$\\boxed{n=32}$$\n\n:::tip Your answer must contain\n- the sum written forwards and backwards\n- \"each column $n+1$, $n$ columns\"\n- 210 cans\n- $S_{31}=496$ and $S_{32}=528$ to justify 32\n:::\n\n**Marks are lost for:** giving $n=32$ without checking $n=31$.",
+  "scheme": [
+   {
+    "step": "Sum written both ways",
+    "marks": 1
+   },
+   {
+    "step": "$2S=n(n+1)$ and result",
+    "marks": 1
+   },
+   {
+    "step": "210 cans",
+    "marks": 1
+   },
+   {
+    "step": "$S_{31}=496$",
+    "marks": 1
+   },
+   {
+    "step": "$S_{32}=528$, so $n=32$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Sum of natural numbers",
+  "hint": "Write the sum twice, once backwards.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "A strip of card is 1 m long (stage 0). At each stage, every piece is cut into three equal parts and the middle part is thrown away. (i) How many pieces are there at stages 1, 2 and 3, and what is the total length left? (ii) Write explicit and recursive rules for the number of pieces $p_n$ and the length $L_n$ at stage $n$. (iii) What happens to $p_n$ and $L_n$ as $n$ grows? Compare with the Sierpiński triangle.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i)** Each piece becomes 2 pieces, each keeping $\\tfrac23$ of the length.\n\nStage 1: 2 pieces, $\\tfrac23$ m. Stage 2: 4 pieces, $\\tfrac49$ m. Stage 3: 8 pieces, $\\tfrac{8}{27}\\approx0.30$ m.\n\n**(ii)** Pieces: $p_n=2^n$; recursively $p_0=1$, $p_n=2p_{n-1}$.\n\nLength: $L_n=\\left(\\tfrac23\\right)^n$ m; recursively $L_0=1$, $L_n=\\tfrac23L_{n-1}$.\n\n**(iii)** $p_n$ is a GP with <u>$r=2>1$</u>: it grows without end. $L_n$ is a GP with <u>$r=\\tfrac23<1$</u>: it shrinks towards 0.\n\nThe Sierpiński triangle behaves the same way: $3^n$ triangles, area $\\left(\\tfrac34\\right)^n$. <mark>The pieces multiply while what is left shrinks towards 0.</mark>\n\n:::tip Your answer must contain\n- 2, 4, 8 pieces and $\\tfrac23$, $\\tfrac49$, $\\tfrac{8}{27}$ m\n- both rules for both sequences, with starting values\n- $r>1$ grows, $r<1$ shrinks, and the Sierpiński comparison\n:::\n\n**Marks are lost for:** recursive rules with no starting value.",
+  "scheme": [
+   {
+    "step": "Pieces 2, 4, 8",
+    "marks": 1
+   },
+   {
+    "step": "Lengths ⅔, 4⁄9, 8⁄27",
+    "marks": 1
+   },
+   {
+    "step": "Explicit rules",
+    "marks": 1
+   },
+   {
+    "step": "Recursive rules with starts",
+    "marks": 1
+   },
+   {
+    "step": "Behaviour and comparison",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Fractals and GPs",
+  "hint": "Each piece becomes 2 pieces, each ⅔ as long.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Taxi fares.** A city taxi charges a booking fee of ₹150 and then ₹25 for every kilometre travelled.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the fares for rides of 1, 2 and 3 km.",
+    "marks": 1,
+    "model_answer": "₹175, ₹200, ₹225.",
+    "scheme": [
+     {
+      "step": "175, 200, 225",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Show that the fares form an AP and write the fare $t_n$ for $n$ km.",
+    "marks": 1,
+    "model_answer": "$d=25$ each time; $t_n=175+(n-1)25=150+25n$.",
+    "scheme": [
+     {
+      "step": "$d=25$ and $t_n=150+25n$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How far can a rider go for ₹600? **OR** What is the fare for a 12 km ride?",
+    "marks": 2,
+    "model_answer": "$150+25n=600$, $25n=450$, $n=18$ km.<br>**OR:** $150+25\\times12=₹450$.",
+    "scheme": [
+     {
+      "step": "Equation (or: substitution)",
+      "marks": 1
+     },
+     {
+      "step": "18 km (or: ₹450)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 4 minutes in all.*\n\n**(i)** $150+25=₹175$, $150+50=₹200$, $150+75=₹225$\n\n**(ii)** Each fare is ₹25 more than the last: an AP with $a=175$, <u>$d=25$</u>.\n\n$t_n=175+(n-1)\\times25$\n\n$$\\boxed{t_n=150+25n}$$\n\n**(iii)** $150+25n=600$\n\n$25n=450$, so <mark>$n=18$ km</mark>\n\n**OR:** $t_{12}=150+300=₹450$\n\n:::tip Your answer must contain\n- the common difference 25\n- $t_n=150+25n$\n- 18 km (or ₹450)\n:::\n\n**Marks are lost for:** forgetting the booking fee.",
+  "stars": 3,
+  "topic": "AP word problem",
+  "hint": "The fare goes up by ₹25 for each extra km.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A medicine in the blood.** A patient is given 400 mg of a medicine. The amount left in the blood halves every 6 hours.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How much is left after 6, 12 and 18 hours?",
+    "marks": 1,
+    "model_answer": "200 mg, 100 mg, 50 mg.",
+    "scheme": [
+     {
+      "step": "200, 100, 50 mg",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Name the type of sequence, give its common ratio, and write the amount after $n$ periods of 6 hours.",
+    "marks": 1,
+    "model_answer": "A GP with $r=\\tfrac12$; amount $=400\\times\\left(\\tfrac12\\right)^n$ mg.",
+    "scheme": [
+     {
+      "step": "GP, $r=\tfrac12$, rule",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "After how many hours does the amount first fall below 30 mg? **OR** How much is left after 30 hours?",
+    "marks": 2,
+    "model_answer": "$400\\div2^4=25<30$ and $400\\div2^3=50$, so after 4 periods: 24 hours.<br>**OR:** 30 h = 5 periods: $400\\div32=12.5$ mg.",
+    "scheme": [
+     {
+      "step": "Halving to the right period",
+      "marks": 1
+     },
+     {
+      "step": "24 hours (or: 12.5 mg)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes in all.*\n\n**(i)** $400\\to200\\to100\\to50$: 200 mg, 100 mg, 50 mg.\n\n**(ii)** Each amount is half the one before: a GP with <u>$r=\\tfrac12$</u>.\n\nAfter $n$ periods: $400\\times\\left(\\tfrac12\\right)^n$ mg\n\n**(iii)** After 3 periods: 50 mg (not below 30).\n\nAfter 4 periods: $\\dfrac{400}{16}=25$ mg $<30$.\n\n<mark>4 periods = 24 hours.</mark>\n\n**OR:** 30 h = 5 periods: $\\dfrac{400}{32}=12.5$ mg.\n\n:::tip Your answer must contain\n- the halving shown step by step\n- GP with $r=\\tfrac12$\n- 24 hours (or 12.5 mg)\n:::\n\n**Marks are lost for:** subtracting 200 mg each time, as if it were an AP.",
+  "stars": 2,
+  "topic": "GP decay",
+  "hint": "Halve 400 mg once for every 6 hours.",
+  "label": "NCERT-based",
+  "chapter": "ch-08",
+  "id": "maths9-08-q27"
+ }
+]

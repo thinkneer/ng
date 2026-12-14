@@ -279,6 +279,93 @@
    "card": true
   }
  ],
+ "maths/ch-08": [
+  {
+   "id": "odd-l-squares",
+   "title": "Odd numbers and squares",
+   "trick": "**\"Every L makes the square one bigger.\"**",
+   "meaning": [
+    "Add the next odd number as an L-shaped band: $1+3+5+\\dots$ (n odd numbers) $=n^2$."
+   ],
+   "prompt": "What is the sum of the first 7 odd numbers, and why?"
+  },
+  {
+   "id": "n-minus-one-steps",
+   "title": "Why n − 1?",
+   "trick": "**\"Ten fence posts, nine gaps.\"**",
+   "meaning": [
+    "From the 1st term to the $n$th you take only $n-1$ steps of $d$, so $t_n=a+(n-1)d$."
+   ],
+   "prompt": "How many steps of d lie between the 1st and the 20th term of an AP?"
+  },
+  {
+   "id": "pair-the-ends",
+   "title": "Adding a long run of numbers",
+   "trick": "**\"First plus last, times how many, halved.\"**",
+   "meaning": [
+    "Pair the ends: each pair makes first + last, and there are $n$ numbers, so the sum is $\\dfrac{n(\\text{first}+\\text{last})}{2}$."
+   ],
+   "prompt": "How do you add 30 + 31 + … + 70 quickly?"
+  },
+  {
+   "id": "ap-adds-gp-multiplies",
+   "title": "AP or GP?",
+   "trick": "**\"A for Add, G for Grow by times.\"**",
+   "meaning": [
+    "An AP adds the same $d$ (check differences); a GP multiplies by the same $r$ (check ratios)."
+   ],
+   "prompt": "Which test, differences or ratios, shows that 5, 15, 45 is a GP?"
+  },
+  {
+   "id": "gp-powers-to-know",
+   "title": "Powers worth knowing for GP questions",
+   "trick": "**\"2 to the 10 is a thousand and 24; 3 to the 5 is 243.\"**",
+   "meaning": [
+    "$2^8=256$, $2^{10}=1024$, $3^4=81$, $3^5=243$, $5^4=625$: match the power to find which term."
+   ],
+   "prompt": "Which power of 2 is 256, and of 3 is 243?"
+  },
+  {
+   "id": "pandit-badri-prasad",
+   "title": "Which side over which?",
+   "trick": "**P**andit **B**adri **P**rasad, **H**ar **H**ar **B**ole",
+   "meaning": [
+    "Write P, B, P on top and H, H, B below: $\\sin=\\dfrac PH$, $\\cos=\\dfrac BH$, $\\tan=\\dfrac PB$ (P = perpendicular, B = base, H = hypotenuse).",
+    "The same thing in English: **SOH-CAH-TOA** (Sine = Opposite/Hypotenuse, Cosine = Adjacent/Hypotenuse, Tangent = Opposite/Adjacent)."
+   ],
+   "prompt": "Write sin θ, cos θ and tan θ in terms of the sides."
+  },
+  {
+   "id": "root-over-two",
+   "title": "The sine values without memorising",
+   "trick": "Write **0, 1, 2, 3, 4**; take the **square root**; divide by **2**",
+   "meaning": [
+    "$\\dfrac{\\sqrt0}{2},\\dfrac{\\sqrt1}{2},\\dfrac{\\sqrt2}{2},\\dfrac{\\sqrt3}{2},\\dfrac{\\sqrt4}{2}$ = $0,\\ \\dfrac12,\\ \\dfrac{1}{\\sqrt2},\\ \\dfrac{\\sqrt3}{2},\\ 1$: the sines of 0°, 30°, 45°, 60°, 90°.",
+    "The cosine column is the same list written backwards. tan is sin ÷ cos."
+   ],
+   "prompt": "How do you build the sine values from 0, 1, 2, 3, 4?"
+  },
+  {
+   "id": "standing-or-sleeping-strip",
+   "title": "dx or dy?",
+   "trick": "**Standing strip → dx. Sleeping strip → dy.**",
+   "meaning": [
+    "A vertical (standing) strip has width $dx$ and height $y$: area $=\\int y\\,dx$.",
+    "A horizontal (sleeping) strip has height $dy$ and length $x$: area $=\\int x\\,dy$."
+   ],
+   "prompt": "A horizontal strip is used. Is the integral in dx or dy?"
+  },
+  {
+   "id": "area-is-never-negative",
+   "title": "Below the axis",
+   "trick": "**Area never goes negative: split and take the modulus**",
+   "meaning": [
+    "Where the curve is below the $x$-axis, the integral comes out negative; take its absolute value before adding.",
+    "Where there is a corner (a modulus), split the integral at the corner."
+   ],
+   "prompt": "The integral for part of a region comes out as −2. What do you add to the area?"
+  }
+ ],
  "maths/ch-01": [
   {
    "id": "write-a-c",
@@ -1980,48 +2067,6 @@
     "Cross: magnitude $\\lvert\\vec a\\rvert\\lvert\\vec b\\rvert\\sin\\theta$, a **vector**; zero when the vectors are **parallel**."
    ],
    "prompt": "Which product is zero for perpendicular vectors, and which for parallel vectors?"
-  }
- ],
- "maths/ch-08": [
-  {
-   "id": "pandit-badri-prasad",
-   "title": "Which side over which?",
-   "trick": "**P**andit **B**adri **P**rasad, **H**ar **H**ar **B**ole",
-   "meaning": [
-    "Write P, B, P on top and H, H, B below: $\\sin=\\dfrac PH$, $\\cos=\\dfrac BH$, $\\tan=\\dfrac PB$ (P = perpendicular, B = base, H = hypotenuse).",
-    "The same thing in English: **SOH-CAH-TOA** (Sine = Opposite/Hypotenuse, Cosine = Adjacent/Hypotenuse, Tangent = Opposite/Adjacent)."
-   ],
-   "prompt": "Write sin θ, cos θ and tan θ in terms of the sides."
-  },
-  {
-   "id": "root-over-two",
-   "title": "The sine values without memorising",
-   "trick": "Write **0, 1, 2, 3, 4**; take the **square root**; divide by **2**",
-   "meaning": [
-    "$\\dfrac{\\sqrt0}{2},\\dfrac{\\sqrt1}{2},\\dfrac{\\sqrt2}{2},\\dfrac{\\sqrt3}{2},\\dfrac{\\sqrt4}{2}$ = $0,\\ \\dfrac12,\\ \\dfrac{1}{\\sqrt2},\\ \\dfrac{\\sqrt3}{2},\\ 1$: the sines of 0°, 30°, 45°, 60°, 90°.",
-    "The cosine column is the same list written backwards. tan is sin ÷ cos."
-   ],
-   "prompt": "How do you build the sine values from 0, 1, 2, 3, 4?"
-  },
-  {
-   "id": "standing-or-sleeping-strip",
-   "title": "dx or dy?",
-   "trick": "**Standing strip → dx. Sleeping strip → dy.**",
-   "meaning": [
-    "A vertical (standing) strip has width $dx$ and height $y$: area $=\\int y\\,dx$.",
-    "A horizontal (sleeping) strip has height $dy$ and length $x$: area $=\\int x\\,dy$."
-   ],
-   "prompt": "A horizontal strip is used. Is the integral in dx or dy?"
-  },
-  {
-   "id": "area-is-never-negative",
-   "title": "Below the axis",
-   "trick": "**Area never goes negative: split and take the modulus**",
-   "meaning": [
-    "Where the curve is below the $x$-axis, the integral comes out negative; take its absolute value before adding.",
-    "Where there is a corner (a modulus), split the integral at the corner."
-   ],
-   "prompt": "The integral for part of a region comes out as −2. What do you add to the area?"
   }
  ],
  "maths/ch-09": [
