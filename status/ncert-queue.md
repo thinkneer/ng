@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- 9 maths ch-04 · 2026-12-14 17:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -79,7 +78,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths setup + ch-01
 - [x] maths ch-02
 - [x] maths ch-03
-- [ ] maths ch-04
+- [x] maths ch-04
 - [ ] maths ch-05 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
@@ -180,3 +179,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-14 15:30 UTC · Priority · Class 12 chemistry ch-06 Haloalkanes and Haloarenes (question bank, from lech201) · 13 → 26 questions: 3 MCQ, 1 A–R, 2 × 2-mark, 3 × 3-mark, 1 case (polyhalogen compounds), 3 × 5-mark (2-chlorobutane A–D + Wurtz yield 3.42 g; Cl o/p-directing + nitro-activated haloarenes; SOCl₂ 9.25 g + 4.48 L gas); 5 old answers rewritten in script style; two notes compare tables narrowed for 360 px · bank-check: 3 fresh papers (add next: 5-mark +1) · next: chemistry ch-07
 - 2026-12-14 15:40 UTC · Priority · Class 12 chemistry ch-07 Alcohols, Phenols and Ethers (question bank, from lech202) · 13 → 26 questions: 3 MCQ, 2 A–R, 2 × 2-mark, 4 × 3-mark (incl. dehydration mechanism, Williamson pairs, tribromophenol 3.31 g, methyl-shift rearrangement), a methanol-poisoning/fermentation case, 1 × 5-mark (M 74 from H₂ volume); 7 old written answers rewritten in script style; notes tables and phenoxide labels fixed for 360 px · bank-check: **Chemistry 4 fresh papers (target met)**, remaining Chemistry items ticked bank full · next: Priority english-core (chapters under 10 questions, lowest first)
 - 2026-12-14 16:56 UTC · Class 9 · maths ch-03 The World of Numbers · new chapter: 14 sections, own rational-line, √2-construction (+ steps to √3), square-root-spiral and number-family figures with pins, living |x − a| distance graph, `ng-derive` for the √2 proof, Sheets page (√2 derivation sheet; Āryabhaṭa's 62832/20000; 0.999… = 1), 3 discovery cards, 3 timeline events, 27 questions, 14 cards, 24 new dictionary terms, recipe iemh103 tested with the real reflow() (13/13 sections) · next: Class 9 maths ch-04
+- 2026-12-14 17:57 UTC · Class 9 · maths ch-04 Exploring Algebraic Identities · new chapter: 15 sections, own cut-square (a ± b)², 3 × 3 (a + b + c)² grid and algebra-tiles figures with pins, tiles `ng-steps` + `ng-draw`, cube of 8 blocks, living graph of the 2ab gap, `ng-derive` for x³ + y³ + z³ − 3xyz, Sheets page ((a ± b)³ derivation; Ramanujan's 1729; odd numbers as differences of squares), 3 discovery cards, 3 timeline events, 27 questions, 14 cards, 16 new dictionary terms, recipe iemh104 tested with the real reflow() (8/8 sections); lessons condensed (run 20) · next: Class 9 maths ch-05

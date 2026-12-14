@@ -164,6 +164,121 @@
    "prompt": "When is sin⁻¹(sin θ) equal to θ?"
   }
  ],
+ "maths/ch-04": [
+  {
+   "id": "first-last-double",
+   "title": "Squaring a binomial",
+   "trick": "**First squared, last squared, double the product in the middle.**",
+   "meaning": [
+    "$(a+b)^2$: $a^2$ first, $b^2$ last, $2ab$ in between.",
+    "The sign of the middle term follows the sign between $a$ and $b$."
+   ],
+   "prompt": "What are the three terms of the square of a binomial?"
+  },
+  {
+   "id": "ends-in-five",
+   "title": "Squaring a number that ends in 5",
+   "trick": "**Times the next one up, then stick on 25.**",
+   "meaning": [
+    "$65^2$: $6\\times7=42$, so $4225$. $105^2$: $10\\times11=110$, so $11025$."
+   ],
+   "prompt": "How do you square a number that ends in 5 in your head?"
+  },
+  {
+   "id": "sign-of-split",
+   "title": "Signs of the two numbers",
+   "trick": "**Last term plus: same signs, borrowed from the middle. Last term minus: opposite signs, and the bigger one takes the middle's sign.**",
+   "meaning": [
+    "$x^2-9x+14$: $+14$, so both negative ($-2$, $-7$).",
+    "$x^2+2x-15$: $-15$, so opposite signs, bigger one positive ($+5$, $-3$)."
+   ],
+   "prompt": "If the constant term is negative, what signs do the two split numbers have?"
+  },
+  {
+   "id": "one-three-three-one",
+   "title": "The coefficients of a cube",
+   "trick": "**1, 3, 3, 1: a's power falls, b's power climbs.**",
+   "meaning": [
+    "$a^3$, $a^2b$, $ab^2$, $b^3$ with $1, 3, 3, 1$ in front.",
+    "For $(a-b)^3$ the signs alternate $+,-,+,-$."
+   ],
+   "prompt": "What are the coefficients in the expansion of (a + b)³?"
+  },
+  {
+   "id": "soap",
+   "title": "Signs in a sum or difference of cubes",
+   "trick": "**SOAP: Same, Opposite, Always Positive.**",
+   "meaning": [
+    "The short bracket has the **same** sign as the question; the long bracket's middle has the **opposite** sign; its last term is **always positive**."
+   ],
+   "prompt": "What do the letters SOAP stand for in factorising a sum or difference of cubes?"
+  },
+  {
+   "id": "soap-recall",
+   "title": "Signs in a sum or difference of cubes",
+   "trick": "**SOAP: Same, Opposite, Always Positive.**",
+   "meaning": [
+    "$a^3-b^3=(a-b)(a^2+ab+b^2)$; $a^3+b^3=(a+b)(a^2-ab+b^2)$."
+   ],
+   "prompt": "What do the letters SOAP stand for in factorising a sum or difference of cubes?"
+  },
+  {
+   "id": "quadratic-formula-chant",
+   "title": "The formula, said aloud",
+   "trick": "\"**Minus b, plus or minus the root of b squared minus four a c, all over two a**\"",
+   "meaning": [
+    "Say it in that rhythm three times while writing it; the words are the formula in order.",
+    "\"All over $2a$\": the whole numerator, including the $-b$, is divided by $2a$."
+   ],
+   "prompt": "Write the quadratic formula for ax² + bx + c = 0."
+  },
+  {
+   "id": "d-two-one-none",
+   "title": "What D tells you",
+   "trick": "**D positive: two. D zero: one, twice. D negative: none.**",
+   "meaning": [
+    "$D>0$ two different real roots; $D=0$ the same root twice (equal roots); $D<0$ no real roots."
+   ],
+   "prompt": "What does the sign of the discriminant say about the roots?"
+  },
+  {
+   "id": "sign-chessboard",
+   "title": "Signs of the cofactors",
+   "trick": "A **chessboard** of signs, starting with **+** in the corner",
+   "meaning": [
+    "$\\begin{matrix}+&-&+\\\\-&+&-\\\\+&-&+\\end{matrix}$ — the sign of position $(i,j)$ is $(-1)^{i+j}$.",
+    "Cofactor $A_{ij}=(-1)^{i+j}M_{ij}$, where the minor $M_{ij}$ is the determinant left after deleting row $i$ and column $j$."
+   ],
+   "prompt": "What is the sign attached to the minor at position (2, 3)?"
+  },
+  {
+   "id": "adjoint-two-by-two",
+   "title": "Adjoint of a 2 × 2 matrix in one glance",
+   "trick": "**Swap the diagonal, change the signs of the other two**",
+   "meaning": [
+    "$\\operatorname{adj}\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}$. For order 3 there is no shortcut: nine cofactors, then **transpose**."
+   ],
+   "prompt": "Write adj A for A = [a b; c d] without working."
+  },
+  {
+   "id": "sridhara-square",
+   "title": "Śrīdhara's quick square",
+   "trick": "Śrīdhara's quick square",
+   "meaning": [
+    "Ends in 5: tens digit times the next one up, then 25. 65² = 4225."
+   ],
+   "card": true
+  },
+  {
+   "id": "soap-cubes",
+   "title": "SOAP for cubes",
+   "trick": "SOAP for cubes",
+   "meaning": [
+    "x³ + y³ = (x + y)(x² − xy + y²). The long bracket is not a perfect square."
+   ],
+   "card": true
+  }
+ ],
  "maths/ch-01": [
   {
    "id": "write-a-c",
@@ -1549,46 +1664,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-04": [
-  {
-   "id": "quadratic-formula-chant",
-   "title": "The formula, said aloud",
-   "trick": "\"**Minus b, plus or minus the root of b squared minus four a c, all over two a**\"",
-   "meaning": [
-    "Say it in that rhythm three times while writing it; the words are the formula in order.",
-    "\"All over $2a$\": the whole numerator, including the $-b$, is divided by $2a$."
-   ],
-   "prompt": "Write the quadratic formula for ax² + bx + c = 0."
-  },
-  {
-   "id": "d-two-one-none",
-   "title": "What D tells you",
-   "trick": "**D positive: two. D zero: one, twice. D negative: none.**",
-   "meaning": [
-    "$D>0$ two different real roots; $D=0$ the same root twice (equal roots); $D<0$ no real roots."
-   ],
-   "prompt": "What does the sign of the discriminant say about the roots?"
-  },
-  {
-   "id": "sign-chessboard",
-   "title": "Signs of the cofactors",
-   "trick": "A **chessboard** of signs, starting with **+** in the corner",
-   "meaning": [
-    "$\\begin{matrix}+&-&+\\\\-&+&-\\\\+&-&+\\end{matrix}$ — the sign of position $(i,j)$ is $(-1)^{i+j}$.",
-    "Cofactor $A_{ij}=(-1)^{i+j}M_{ij}$, where the minor $M_{ij}$ is the determinant left after deleting row $i$ and column $j$."
-   ],
-   "prompt": "What is the sign attached to the minor at position (2, 3)?"
-  },
-  {
-   "id": "adjoint-two-by-two",
-   "title": "Adjoint of a 2 × 2 matrix in one glance",
-   "trick": "**Swap the diagonal, change the signs of the other two**",
-   "meaning": [
-    "$\\operatorname{adj}\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}$. For order 3 there is no shortcut: nine cofactors, then **transpose**."
-   ],
-   "prompt": "Write adj A for A = [a b; c d] without working."
   }
  ],
  "maths/ch-05": [

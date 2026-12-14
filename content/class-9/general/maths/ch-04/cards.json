@@ -1,0 +1,170 @@
+[
+ {
+  "id": "hook-euclid-square",
+  "kind": "event",
+  "title": "Euclid's cut square",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A square cut into two squares and two rectangles\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"70\" y=\"15\" width=\"100\" height=\"100\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M130,15 V115 M70,75 H170\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"100\" y=\"50\">a²</text><text x=\"150\" y=\"50\">ab</text><text x=\"100\" y=\"100\">ab</text><text x=\"150\" y=\"100\">b²</text><text x=\"120\" y=\"138\" font-size=\"12\">Alexandria, c. 300 BCE</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Euclid proved (a + b)² = a² + 2ab + b² by cutting a square into pieces, with no letters at all."
+ },
+ {
+  "id": "identity-vs-equation",
+  "kind": "compare",
+  "title": "Identity or equation?",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"An identity is true for all x, an equation only for some x\" fill=\"none\" stroke=\"currentColor\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"35\">3(x + 2) = 3x + 6</text><text x=\"120\" y=\"55\" font-size=\"12\">true for every x</text><text x=\"120\" y=\"95\">2x + 5 = 13</text><text x=\"120\" y=\"115\" font-size=\"12\">true only for x = 4</text></g><path d=\"M30,72 H210\" stroke-dasharray=\"4 3\"/></svg>",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Identity: true for all values. Equation: only some. One counter-example kills an identity."
+ },
+ {
+  "id": "square-of-sum",
+  "kind": "figure",
+  "title": "Square of a sum",
+  "svg": "ref: notes#square-a-plus-b",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "(a + b)² = a² + 2ab + b²: two squares and two equal rectangles."
+ },
+ {
+  "id": "square-of-difference",
+  "kind": "formula",
+  "title": "Square of a difference",
+  "tex": "(a-b)^2=a^2-2ab+b^2",
+  "legend": [
+   "−2ab = the only minus",
+   "+b² = stays plus"
+  ],
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "49² = (50 − 1)² = 2500 − 100 + 1 = 2401."
+ },
+ {
+  "id": "square-of-trinomial",
+  "kind": "figure",
+  "title": "Square of three terms",
+  "svg": "ref: notes#square-abc",
+  "stars": 2,
+  "back": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca: squares once, pairs twice."
+ },
+ {
+  "id": "difference-of-squares",
+  "kind": "formula",
+  "title": "Difference of squares",
+  "tex": "a^2-b^2=(a+b)(a-b)",
+  "legend": [
+   "103 × 97 = 100² − 3² = 9991"
+  ],
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Two squares with a minus always factorise. x² + 4 does not."
+ },
+ {
+  "id": "sridhara-square",
+  "kind": "mnemonic",
+  "title": "Śrīdhara's quick square",
+  "tex": "\\begin{gathered}a^2=(a+b)(a-b)+b^2\\\\47^2=50\\times44+9\\end{gathered}",
+  "legend": [
+   "b = helper to a round number"
+  ],
+  "stars": 2,
+  "back": "Ends in 5: tens digit times the next one up, then 25. 65² = 4225."
+ },
+ {
+  "id": "tiles-rectangle",
+  "kind": "figure",
+  "title": "Algebra tiles",
+  "svg": "ref: notes#tiles-x2-x4",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "x² + 6x + 8 = (x + 2)(x + 4): long tiles add, unit tiles multiply."
+ },
+ {
+  "id": "split-middle",
+  "kind": "process",
+  "title": "Splitting the middle term",
+  "tex": "\\begin{aligned}&6x^2+11x+3\\\\&=6x^2+9x+2x+3\\\\&=(2x+3)(3x+1)\\end{aligned}",
+  "legend": [
+   "9 × 2 = 18 = 6 × 3",
+   "9 + 2 = 11"
+  ],
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Product ac, sum b, split, group in pairs, multiply back to check."
+ },
+ {
+  "id": "cube-of-sum",
+  "kind": "figure",
+  "title": "Cube of a sum",
+  "svg": "ref: notes#cube-a-plus-b",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "(a + b)³ = a³ + 3a²b + 3ab² + b³: 8 blocks, coefficients 1, 3, 3, 1."
+ },
+ {
+  "id": "soap-cubes",
+  "kind": "mnemonic",
+  "title": "SOAP for cubes",
+  "tex": "\\begin{gathered}x^3-y^3\\\\=(x-y)(x^2+xy+y^2)\\end{gathered}",
+  "legend": [
+   "S = same sign",
+   "O = opposite sign",
+   "AP = always positive"
+  ],
+  "stars": 2,
+  "back": "x³ + y³ = (x + y)(x² − xy + y²). The long bracket is not a perfect square."
+ },
+ {
+  "id": "three-cubes",
+  "kind": "formula",
+  "title": "Three cubes, zero sum",
+  "tex": "\\begin{gathered}x+y+z=0\\\\\\Rightarrow x^3+y^3+z^3=3xyz\\end{gathered}",
+  "legend": [
+   "x, y, z = any three numbers with sum 0"
+  ],
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ],
+  "back": "From x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)."
+ },
+ {
+  "id": "cancel-factors",
+  "kind": "process",
+  "title": "Simplifying a rational expression",
+  "tex": "\\begin{aligned}&\\frac{x^2-9}{x^2+5x+6}\\\\&=\\frac{(x-3)(x+3)}{(x+2)(x+3)}\\end{aligned}",
+  "legend": [
+   "x + 3 = common factor"
+  ],
+  "stars": 2,
+  "back": "Factorise top and bottom, cancel factors (never terms): (x − 3)/(x + 2)."
+ },
+ {
+  "id": "taxi-1729",
+  "kind": "event",
+  "title": "Ramanujan's taxi number",
+  "tex": "\\begin{gathered}1729=1^3+12^3\\\\=9^3+10^3\\end{gathered}",
+  "legend": [
+   "c. 1918 = Hardy's taxi"
+  ],
+  "tags": [
+   "story"
+  ],
+  "back": "The smallest number that is a sum of two cubes in two ways."
+ }
+]

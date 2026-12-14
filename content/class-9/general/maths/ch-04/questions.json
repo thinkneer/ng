@@ -1,0 +1,680 @@
+[
+ {
+  "id": "maths9-04-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these is an identity?",
+  "options": [
+   "$(x+2)^2=x^2+4$",
+   "$2x+3=11$",
+   "$(x-1)(x+1)=x^2-1$",
+   "$x^2=4x$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $(x-1)(x+1)=x^2-x+x-1=x^2-1$ for every $x$. (a) fails at $x=1$; (b) and (d) hold only for some values.",
+  "stars": 3,
+  "topic": "Identity or equation",
+  "hint": "Which one is true for **every** $x$?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "$(2a-3b)^2$ equals",
+  "options": [
+   "$4a^2-9b^2$",
+   "$4a^2-12ab+9b^2$",
+   "$4a^2-6ab+9b^2$",
+   "$4a^2+12ab-9b^2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** First squared $4a^2$, last squared $9b^2$, twice the product $2(2a)(3b)=12ab$ with a minus sign.",
+  "stars": 3,
+  "topic": "Square of a difference",
+  "hint": "Middle term: twice the product of $2a$ and $3b$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The value of $101\\times99$ is",
+  "options": [
+   "$9999$",
+   "$10001$",
+   "$9801$",
+   "$10199$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $(100+1)(100-1)=100^2-1^2=9999$.",
+  "stars": 3,
+  "topic": "Difference of squares",
+  "hint": "Write both numbers round 100.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If $x^2+kx+49$ is a perfect square and $k>0$, then $k$ is",
+  "options": [
+   "$7$",
+   "$14$",
+   "$49$",
+   "$28$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $x^2+kx+49=(x+7)^2$, so the middle term is twice the product of $x$ and $7$: $k=2\\times7=14$.",
+  "stars": 2,
+  "topic": "Perfect square test",
+  "hint": "The middle term is twice the product of the square roots of the end terms.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q05",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The factors of $x^2-3x-28$ are",
+  "options": [
+   "$(x+7)(x-4)$",
+   "$(x-7)(x+4)$",
+   "$(x-14)(x+2)$",
+   "$(x-4)(x-7)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Product $-28$, sum $-3$: the numbers are $-7$ and $4$.",
+  "stars": 3,
+  "topic": "Splitting the middle term",
+  "hint": "Two numbers: product $-28$, sum $-3$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q06",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The coefficient of $ab^2$ in the expansion of $(a+b)^3$ is",
+  "options": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$6$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $(a+b)^3=a^3+3a^2b+3ab^2+b^3$: coefficients 1, 3, 3, 1.",
+  "stars": 2,
+  "topic": "Cube of a sum",
+  "hint": "Remember 1, 3, 3, 1.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q07",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If $a+b+c=0$, then $a^3+b^3+c^3$ equals",
+  "options": [
+   "$0$",
+   "$abc$",
+   "$3abc$",
+   "$a+b+c$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $a^3+b^3+c^3-3abc=(a+b+c)(\\dots)=0$, so $a^3+b^3+c^3=3abc$.",
+  "stars": 3,
+  "topic": "Three-cubes identity",
+  "hint": "Put $a+b+c=0$ in the three-cubes identity.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q08",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "For $x\\neq-2$, $\\dfrac{x^3+8}{x+2}$ simplifies to",
+  "options": [
+   "$x^2+2x+4$",
+   "$x^2-2x+4$",
+   "$x^2-4$",
+   "$x^2+4$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $x^3+2^3=(x+2)(x^2-2x+4)$; cancel $x+2$.",
+  "stars": 2,
+  "topic": "Rational expressions",
+  "hint": "Factorise the top as a sum of cubes (SOAP).",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q09",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Using $(10n+5)^2=100n(n+1)+25$, the value of $65^2$ is",
+  "options": [
+   "$4225$",
+   "$3625$",
+   "$4125$",
+   "$4325$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $n=6$: $6\\times7=42$, then 25: $4225$.",
+  "stars": 2,
+  "topic": "Quick squares",
+  "hint": "Tens digit times the next number up.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q10",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** If $a$ and $b$ are both negative, then $(a+b)^2>a^2+b^2$.<br>**Reason (R):** $(a+b)^2$ and $a^2+b^2$ differ by $2ab$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both negative makes $ab>0$, so $(a+b)^2=a^2+b^2+2ab$ is larger (A true). R is the exact reason.",
+  "stars": 2,
+  "topic": "Comparing squares",
+  "hint": "What sign does $ab$ have?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q11",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** $x^2+5x+6=(x+2)(x+3)$.<br>**Reason (R):** $2+3=5$ and $2\\times3=6$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $(x+a)(x+b)=x^2+(a+b)x+ab$ with $a=2$, $b=3$: R explains A exactly.",
+  "stars": 2,
+  "topic": "Splitting the middle term",
+  "hint": "Use $(x+a)(x+b)=x^2+(a+b)x+ab$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q12",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** $x^2+4=(x+2)(x-2)$.<br>**Reason (R):** $a^2-b^2=(a+b)(a-b)$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $(x+2)(x-2)=x^2-4$, not $x^2+4$, so A is false. R is a true identity; it applies only to a **difference** of squares.",
+  "stars": 2,
+  "topic": "Difference of squares",
+  "hint": "Multiply out $(x+2)(x-2)$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q13",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Expand (i) $(4x+3y)^2$ (ii) $\\left(3m-\\dfrac1m\\right)^2$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**(i)** $a=4x$, $b=3y$:\n$$(4x)^2+2(4x)(3y)+(3y)^2$$\n$$=\\boxed{16x^2+24xy+9y^2}$$\n\n**(ii)** $a=3m$, $b=\\tfrac1m$, so <u>$2ab=2\\cdot3m\\cdot\\tfrac1m=6$</u>:\n$$\\boxed{9m^2-6+\\dfrac1{m^2}}$$\n\n:::tip Your answer must contain\n- $a$ and $b$ named\n- the middle term worked out, not dropped\n:::\n\n**Marks are lost for:** writing $16x^2+9y^2$ with no middle term.",
+  "stars": 3,
+  "topic": "Square of a binomial",
+  "hint": "First squared, last squared, double the product.",
+  "scheme": [
+   {
+    "step": "$16x^2+24xy+9y^2$",
+    "marks": 1
+   },
+   {
+    "step": "$9m^2-6+\\tfrac1{m^2}$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q14",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Using suitable identities, evaluate (i) $103\\times97$ (ii) $998^2$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**(i)** $(100+3)(100-3)=100^2-3^2$ <u>(difference of squares)</u>\n$$=10000-9=\\boxed{9991}$$\n\n**(ii)** $(1000-2)^2=1000^2-2(1000)(2)+2^2$\n$$=1000000-4000+4=\\boxed{996004}$$\n\n:::tip Your answer must contain\n- the number rewritten round a base\n- the identity named or written\n:::\n\n**Marks are lost for:** multiplying directly with no identity shown.",
+  "stars": 3,
+  "topic": "Evaluating with identities",
+  "hint": "Round numbers: 100 and 1000.",
+  "scheme": [
+   {
+    "step": "(i) $9991$ via $a^2-b^2$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $996004$ via $(a-b)^2$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q15",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Factorise (i) $25x^2-30xy+9y^2$ (ii) $49a^2-64b^2$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**(i)** $(5x)^2-2(5x)(3y)+(3y)^2$, <u>middle term checked</u>:\n$$\\boxed{(5x-3y)^2}$$\n\n**(ii)** $(7a)^2-(8b)^2$, <u>difference of squares</u>:\n$$\\boxed{(7a+8b)(7a-8b)}$$\n\n:::tip Your answer must contain\n- the end terms written as squares\n- the identity used for each part\n:::\n\n**Marks are lost for:** $(5x+3y)^2$ in (i): the minus sign belongs inside.",
+  "stars": 3,
+  "topic": "Factorising with square identities",
+  "hint": "(i) Is the middle term $2\\times5x\\times3y$? (ii) Two squares with a minus.",
+  "scheme": [
+   {
+    "step": "(i) $(5x-3y)^2$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $(7a+8b)(7a-8b)$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q16",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Show that $(a+b)^2-(a-b)^2=4ab$ is an identity, and check it for $a=5$, $b=3$.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Proof:**\n$$(a^2+2ab+b^2)-(a^2-2ab+b^2)$$\n$$=2ab+2ab=\\boxed{4ab}$$\n<u>This holds for all $a$, $b$</u>, so it is an identity.\n\n**Check:** $8^2-2^2=64-4=60$ and $4\\times5\\times3=60$ ✓\n\n:::tip Your answer must contain\n- both squares expanded with the identities\n- the general argument, then the numerical check\n:::\n\n**Marks are lost for:** only checking numbers: that does not prove an identity.",
+  "stars": 2,
+  "topic": "Proving an identity",
+  "hint": "Expand both squares and subtract.",
+  "scheme": [
+   {
+    "step": "Expansion and $4ab$",
+    "marks": 1
+   },
+   {
+    "step": "Check $60=60$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q17",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A rectangle is made of algebra tiles with sides $2x+3$ and $x+4$. Find its area as an expression, and say how many $x$-tiles and how many unit tiles it uses.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$(2x+3)(x+4)=2x^2+8x+3x+12$$\n$$=\\boxed{2x^2+11x+12}$$\n\nSo it uses <u>2 $x^2$-tiles</u>, <mark>11 $x$-tiles and 12 unit tiles</mark>.\n\n:::tip Your answer must contain\n- the product expanded\n- the tile counts read from the coefficients\n:::\n\n**Marks are lost for:** $2x^2+7x+12$: the $8x$ comes from $2x\\times4$.",
+  "stars": 2,
+  "topic": "Algebra tiles",
+  "hint": "$(px+a)(qx+b)=pqx^2+(pb+qa)x+ab$.",
+  "scheme": [
+   {
+    "step": "$2x^2+11x+12$",
+    "marks": 1
+   },
+   {
+    "step": "11 $x$-tiles, 12 unit tiles",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q18",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Factorise (i) $x^2+4x-21$ (ii) $3x^2-10x+8$.",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n**(i)** Product $-21$, sum $4$: <u>$7$ and $-3$</u>.\n$$\\boxed{x^2+4x-21=(x+7)(x-3)}$$\n\n**(ii)** Product $3\\times8=24$, sum $-10$: <u>$-6$ and $-4$</u>.\n$$3x^2-6x-4x+8$$\n$$=3x(x-2)-4(x-2)$$\n$$=\\boxed{(3x-4)(x-2)}$$\n\n<mark>Check (ii): $3x^2-6x-4x+8$ ✓</mark>\n\n:::tip Your answer must contain\n- the two numbers with their product and sum\n- the split and the grouping in (ii)\n:::\n\n**Marks are lost for:** using product 8 instead of $3\\times8$ in (ii).",
+  "stars": 3,
+  "topic": "Splitting the middle term",
+  "hint": "In (ii) the product is $3\\times8$.",
+  "scheme": [
+   {
+    "step": "(i) $(x+7)(x-3)$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) split as $-6x-4x$ and grouped",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $(3x-4)(x-2)$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q19",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Expand $(2x-3y+4z)^2$.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nTake <u>$a=2x$, $b=-3y$, $c=4z$</u> in $(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca$.\n\nSquares: $4x^2+9y^2+16z^2$\n\nPairs: $2(2x)(-3y)=-12xy$, $2(-3y)(4z)=-24yz$, $2(4z)(2x)=16zx$\n\n$$\\boxed{\\begin{aligned}&4x^2+9y^2+16z^2\\\\&-12xy-24yz+16zx\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $b=-3y$ with its sign\n- all six terms\n:::\n\n**Marks are lost for:** $-9y^2$: a square is never negative.",
+  "stars": 3,
+  "topic": "Square of a trinomial",
+  "hint": "Carry the minus sign with $3y$.",
+  "scheme": [
+   {
+    "step": "$a$, $b$, $c$ with signs",
+    "marks": 1
+   },
+   {
+    "step": "Three squares correct",
+    "marks": 1
+   },
+   {
+    "step": "Three pair terms correct",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q20",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Using suitable identities, find (i) $104^3$ (ii) $98^3$.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**(i)** $(100+4)^3=100^3+3(100)^2(4)+3(100)(4^2)+4^3$\n$$=1000000+120000+4800+64$$\n$$=\\boxed{1124864}$$\n\n**(ii)** $(100-2)^3=100^3-3(100)^2(2)+3(100)(2^2)-2^3$\n$$=1000000-60000+1200-8$$\n$$=\\boxed{941192}$$\n\n:::tip Your answer must contain\n- $(a+b)^3$ and $(a-b)^3$ written or named\n- each of the four terms worked out\n:::\n\n**Marks are lost for:** $+8$ at the end of (ii): the signs alternate.",
+  "stars": 2,
+  "topic": "Cube of a binomial",
+  "hint": "Write each number as $100\\pm$ something.",
+  "scheme": [
+   {
+    "step": "(i) expansion",
+    "marks": 1
+   },
+   {
+    "step": "(i) $1124864$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $941192$ with alternating signs",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q21",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Factorise (i) $8x^3+27y^3$ (ii) $27a^3-54a^2b+36ab^2-8b^3$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** $(2x)^3+(3y)^3$, <u>sum of cubes</u> (SOAP):\n$$\\boxed{(2x+3y)(4x^2-6xy+9y^2)}$$\n\n**(ii)** $27a^3=(3a)^3$, $8b^3=(2b)^3$; check $3(3a)^2(2b)=54a^2b$ and $3(3a)(2b)^2=36ab^2$, <u>signs alternate</u>:\n$$\\boxed{(3a-2b)^3}$$\n\n:::tip Your answer must contain\n- the cube roots of the end terms\n- the middle terms checked in (ii)\n:::\n\n**Marks are lost for:** $(2x+3y)(4x^2+6xy+9y^2)$: the middle sign is opposite.",
+  "stars": 2,
+  "topic": "Cubes",
+  "hint": "(ii) Is it $(p-q)^3$ for some $p$ and $q$?",
+  "scheme": [
+   {
+    "step": "(i) $(2x)^3+(3y)^3$ seen",
+    "marks": 1
+   },
+   {
+    "step": "(i) correct factors",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $(3a-2b)^3$ with check",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q22",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Simplify $\\dfrac{x^2-x-12}{x^2-16}$, stating the values of $x$ that must be excluded.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Numerator:** product $-12$, sum $-1$: $(x-4)(x+3)$.\n\n**Denominator:** <u>difference of squares</u>: $(x-4)(x+4)$.\n\n$$\\frac{(x-4)(x+3)}{(x-4)(x+4)}=\\boxed{\\frac{x+3}{x+4}}$$\n\n<mark>Excluded: $x=4$ and $x=-4$</mark>, where the denominator is $0$.\n\n:::tip Your answer must contain\n- both factorisations\n- the common factor $x-4$ cancelled\n- the excluded values\n:::\n\n**Marks are lost for:** cancelling $x^2$ from top and bottom.",
+  "stars": 2,
+  "topic": "Rational expressions",
+  "hint": "Factorise top and bottom first.",
+  "scheme": [
+   {
+    "step": "Numerator factorised",
+    "marks": 1
+   },
+   {
+    "step": "Denominator factorised",
+    "marks": 1
+   },
+   {
+    "step": "$\\tfrac{x+3}{x+4}$, $x\\neq\\pm4$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q23",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Prove that $x^3+y^3+z^3-3xyz=(x+y+z)(x^2+y^2+z^2-xy-yz-zx)$. (ii) Hence, without cubing, find $(-15)^3+8^3+7^3$.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i)** Multiply each term of $(x+y+z)$ into the long bracket:\n\n$x\\cdot(\\dots)=x^3+xy^2+xz^2-x^2y-xyz-x^2z$\n\n$y\\cdot(\\dots)=x^2y+y^3+yz^2-xy^2-y^2z-xyz$\n\n$z\\cdot(\\dots)=x^2z+y^2z+z^3-xyz-yz^2-xz^2$\n\nAdding, <u>every mixed term cancels with its partner</u> ($xy^2$ with $-xy^2$, and so on), and $-xyz$ appears three times:\n$$\\boxed{x^3+y^3+z^3-3xyz}$$\n\n**(ii)** $-15+8+7=0$, so the right side is $0$ and <mark>$x^3+y^3+z^3=3xyz$</mark>:\n$$3(-15)(8)(7)=\\boxed{-2520}$$\n(Check: $-3375+512+343=-2520$ ✓)\n\n:::tip Your answer must contain\n- all three rows of products\n- the cancelling shown, not just claimed\n- in (ii), the sum $=0$ stated before using $3xyz$\n:::\n\n**Marks are lost for:** in (ii), using $3xyz$ without first showing $x+y+z=0$.",
+  "stars": 3,
+  "topic": "Three-cubes identity",
+  "hint": "For (ii), add the three numbers first.",
+  "scheme": [
+   {
+    "step": "Products of $x$, $y$, $z$ with the bracket",
+    "marks": 1
+   },
+   {
+    "step": "Mixed terms cancel",
+    "marks": 1
+   },
+   {
+    "step": "$-3xyz$ and the identity",
+    "marks": 1
+   },
+   {
+    "step": "(ii) sum $=0$, so $3xyz$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $-2520$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q24",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Three numbers have sum 12, sum of squares 50 and product 60. Find (i) the sum of their products in pairs (ii) the sum of their cubes, using identities only.",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\nLet the numbers be $x$, $y$, $z$: $x+y+z=12$, $x^2+y^2+z^2=50$, $xyz=60$.\n\n**(i)** From $(x+y+z)^2=x^2+y^2+z^2+2(xy+yz+zx)$:\n$$144=50+2(xy+yz+zx)$$\n$$\\boxed{xy+yz+zx=47}$$\n\n**(ii)** <u>Three-cubes identity:</u>\n$$\\begin{aligned}&x^3+y^3+z^3-3xyz\\\\&=(x+y+z)(50-47)\\end{aligned}$$\n$$x^3+y^3+z^3-180=12\\times3=36$$\n$$\\boxed{x^3+y^3+z^3=216}$$\n\n<mark>Check: the numbers are 3, 4, 5, and $27+64+125=216$ ✓</mark>\n\n:::tip Your answer must contain\n- $(x+y+z)^2$ used to get the pair sum\n- the three-cubes identity written out\n- $3xyz=180$ moved across correctly\n:::\n\n**Marks are lost for:** forgetting to add back $3xyz$.",
+  "stars": 2,
+  "topic": "Three-cubes identity",
+  "hint": "Get $xy+yz+zx$ from the square of the sum first.",
+  "scheme": [
+   {
+    "step": "$(x+y+z)^2$ identity used",
+    "marks": 1
+   },
+   {
+    "step": "$xy+yz+zx=47$",
+    "marks": 1
+   },
+   {
+    "step": "Three-cubes identity with values",
+    "marks": 1
+   },
+   {
+    "step": "$x^3+y^3+z^3-180=36$",
+    "marks": 1
+   },
+   {
+    "step": "$216$",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q25",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stem": "A rectangular garden is 30 m long and 20 m wide. A path of uniform width $s$ m runs all round it, outside. (i) Find the area of the path in terms of $s$. (ii) If the path's area is 216 m², find $s$. (iii) Find the cost of paving the path at ₹50 per m².",
+  "model_answer": "*How much to write: 10 lines · 8 minutes.*\n\n**(i)** Outer rectangle: $(30+2s)$ by $(20+2s)$.\n$$\\begin{aligned}A&=(30+2s)(20+2s)-600\\\\&=600+100s+4s^2-600\\end{aligned}$$\n$$\\boxed{A=4s^2+100s}$$\n\n**(ii)** $4s^2+100s=216$, so dividing by 4:\n$$s^2+25s-54=0$$\n<u>Product $-54$, sum $25$: $27$ and $-2$.</u>\n$$(s+27)(s-2)=0$$\n$s=-27$ is impossible for a width, so <mark>$s=2$ m</mark>.\n\n**(iii)** Cost $=216\\times50=$ **₹10 800**.\n\n:::tip Your answer must contain\n- the outer sides $30+2s$ and $20+2s$\n- the quadratic factorised\n- the negative root rejected with a reason\n:::\n\n**Marks are lost for:** $30+s$ for the outer length: the path is on both sides.",
+  "stars": 2,
+  "topic": "Identities in word problems",
+  "hint": "The path adds $s$ on both sides, so $2s$ to each length.",
+  "scheme": [
+   {
+    "step": "Outer sides with $2s$",
+    "marks": 1
+   },
+   {
+    "step": "$A=4s^2+100s$",
+    "marks": 1
+   },
+   {
+    "step": "$s^2+25s-54=0$ factorised",
+    "marks": 1
+   },
+   {
+    "step": "$s=2$, negative rejected",
+    "marks": 1
+   },
+   {
+    "step": "₹10 800",
+    "marks": 1
+   }
+  ],
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q26",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Building with tiles.** Meena has one $x$ by $x$ square tile, seven $x$ by 1 strips and ten 1 by 1 unit squares. She lays all of them, without gaps or overlaps, into one rectangle.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the total area as an expression in $x$.",
+    "marks": 1,
+    "model_answer": "$x^2+7x+10$.",
+    "scheme": [
+     {
+      "step": "$x^2+7x+10$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the length and breadth of her rectangle.",
+    "marks": 1,
+    "model_answer": "Product 10, sum 7: 2 and 5, so $(x+2)(x+5)$: sides $x+5$ and $x+2$.",
+    "scheme": [
+     {
+      "step": "$x+5$ and $x+2$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "If $x=8$ cm, find the area in two ways and check they agree. **OR** Could she make a rectangle with seven strips and **eleven** unit squares? Give a reason.",
+    "marks": 2,
+    "model_answer": "$64+56+10=130$ cm², and $13\\times10=130$ cm² ✓<br>**OR:** No. The unit squares would fill an $a$ by $b$ corner with $ab=11$ and $a+b=7$; 11 is only $1\\times11$, and $1+11=12\\neq7$.",
+    "scheme": [
+     {
+      "step": "$x^2+7x+10=130$ (OR: $ab=11$, $a+b=7$ needed)",
+      "marks": 1
+     },
+     {
+      "step": "$13\\times10=130$, agree (OR: only $1\\times11$, sum 12, so no)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** $\\boxed{x^2+7x+10}$\n\n**(ii)** <u>Product 10, sum 7: 2 and 5.</u> $x^2+7x+10=(x+2)(x+5)$, so the sides are $\\boxed{x+5}$ and $\\boxed{x+2}$.\n\n**(iii)** $8^2+7(8)+10=130$ cm²; $(8+5)(8+2)=13\\times10=130$ cm². <mark>Both give 130 cm².</mark>\n\n**OR:** no: two numbers with product 11 and sum 7 do not exist (only $1\\times11$).\n\n:::tip Your answer must contain\n- the area read from the tile counts\n- the factors found by sum and product\n:::\n\n**Marks are lost for:** sides $x+7$ and $x+10$: those add the tiles, they don't factorise.",
+  "stars": 2,
+  "topic": "Algebra tiles",
+  "hint": "Strips give the middle term, unit squares the constant.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-04-q27",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Squares in your head.** Śrīdharāchārya used $a^2=(a+b)(a-b)+b^2$ to square numbers quickly, choosing $b$ to make $a+b$ or $a-b$ a round number.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $45^2$ with $b=5$.",
+    "marks": 1,
+    "model_answer": "$50\\times40+25=2025$.",
+    "scheme": [
+     {
+      "step": "$2025$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find $38^2$ with $b=2$.",
+    "marks": 1,
+    "model_answer": "$40\\times36+4=1444$.",
+    "scheme": [
+     {
+      "step": "$1444$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Show that $(10n+5)^2=100n(n+1)+25$ for every natural number $n$. **OR** Find $997^2$ using $(a-b)^2$.",
+    "marks": 2,
+    "model_answer": "$(10n+5)^2=100n^2+100n+25=100n(n+1)+25$.<br>**OR:** $(1000-3)^2=1000000-6000+9=994009$.",
+    "scheme": [
+     {
+      "step": "Expansion $100n^2+100n+25$ (OR: $(1000-3)^2$ expanded)",
+      "marks": 1
+     },
+     {
+      "step": "$100n(n+1)+25$ (OR: $994009$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** $45^2=(45+5)(45-5)+5^2=50\\times40+25=\\boxed{2025}$\n\n**(ii)** $38^2=(38+2)(38-2)+2^2=40\\times36+4=\\boxed{1444}$\n\n**(iii)** $(10n+5)^2=100n^2+2(10n)(5)+25$\n$$=100n^2+100n+25$$\n$$=\\boxed{100n(n+1)+25}$$\n<mark>Take 100n common from the first two terms.</mark>\n\n**OR:** $(1000-3)^2=1000000-6000+9=\\boxed{994009}$\n\n:::tip Your answer must contain\n- the rule written with your $a$ and $b$\n- in (iii), the general expansion, not one example\n:::\n\n**Marks are lost for:** forgetting to add $b^2$ at the end.",
+  "stars": 2,
+  "topic": "Quick squares",
+  "hint": "Pick $b$ so that $a+b$ is a multiple of 10.",
+  "label": "NCERT-based"
+ }
+]

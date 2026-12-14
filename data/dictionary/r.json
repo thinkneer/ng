@@ -144,6 +144,29 @@
    ]
   },
   {
+   "id": "rational-expression",
+   "word": "rational expression",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RASH-uh-nul ik-SPRESH-un",
+   "short": "a fraction with a polynomial on top and on the bottom",
+   "senses": [
+    {
+     "meaning": "A fraction whose numerator and denominator are polynomials; it is simplified by factorising both and cancelling common factors that are not zero.",
+     "example": "(x² − 9)/(x² + 5x + 6) simplifies to (x − 3)/(x + 2).",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Cancel only factors of the whole top and bottom, never single terms.",
+   "related": [
+    "factorise",
+    "lowest-terms"
+   ]
+  },
+  {
    "id": "rational-number",
    "word": "rational number",
    "kind": "term",
@@ -198,6 +221,25 @@
     }
    ],
    "tip": "√(−1) is not a real number."
+  },
+  {
+   "id": "reciprocal",
+   "word": "reciprocal",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-SIP-ruh-kul",
+   "short": "1 divided by a number; the fraction turned upside down",
+   "senses": [
+    {
+     "meaning": "The number that multiplies a given non-zero number to make 1: the reciprocal of x is 1/x.",
+     "example": "The reciprocal of 4 is 1/4, and of 2/3 is 3/2.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Zero has no reciprocal."
   },
   {
    "id": "recoil",
