@@ -828,12 +828,109 @@
                       "number": 7,
                       "title": "The Mathematics of Maybe: Introduction to Probability",
                       "unit": "VI",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 5
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit VI Statistics and Probability: 10 marks shared with ch-10 (CBSE 2026-27); probability of an event from a die, coins, cards or a bag (1–2 marks), experimental probability from a table and estimates for a population (2–3 marks), sample spaces and tree diagrams (3–5 marks) are favourites (estimate)",
+                      "summary": "Random experiments and trials · the 0-to-1 scale · experimental probability and relative frequency · theoretical probability: favourable over possible · samples and populations · law of large numbers · gambler's fallacy · sample space · events and P(not E) · tree diagrams",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "fill": 4,
+                        "figure": 2,
+                        "mnemonic": 5,
+                        "draw": 2,
+                        "compare": 1,
+                        "numerical": 5,
+                        "graph": 1,
+                        "steps": 1
+                      },
+                      "words": 3649,
+                      "read_minutes": 14,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh107",
+                        "pages": [
+                          1,
+                          19
+                        ],
+                        "start_at": "7.1 What is Probability?",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "The Mathematics of Maybe: Introduction to"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "7.1 What is Probability?",
+                            "notes": "Can we measure a \"maybe\"?"
+                          },
+                          {
+                            "at": "7.1.1 What is Randomness?",
+                            "notes": "Random experiments: you know what can happen, not what will"
+                          },
+                          {
+                            "at": "7.1.2 The Probability Scale",
+                            "notes": "The probability scale: from 0 to 1"
+                          },
+                          {
+                            "at": "7.2 Measuring Probability Objectively",
+                            "notes": "Two honest ways to measure a chance"
+                          },
+                          {
+                            "at": "7.2.1 Experimental Probability",
+                            "notes": "Experimental probability: count and divide"
+                          },
+                          {
+                            "at": "7.2.2 Theoretical Probability",
+                            "notes": "Theoretical probability: favourable over possible"
+                          },
+                          {
+                            "at": "7.2.3 Analysing Statistical Data",
+                            "notes": "Probability from a survey: samples and populations"
+                          },
+                          {
+                            "at": "Summarising, experimental probability is",
+                            "notes": "The law of large numbers"
+                          },
+                          {
+                            "at": "GAMBLER’S FALLACY",
+                            "notes": "The coin has no memory"
+                          },
+                          {
+                            "at": "7.3 Elements of Probability",
+                            "notes": "Sample space: list every outcome once"
+                          },
+                          {
+                            "at": "7.3.2 Events",
+                            "notes": "Events: a chosen part of the sample space"
+                          },
+                          {
+                            "at": "7.4 Tree diagrams",
+                            "notes": "Tree diagrams: one path, one outcome"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-10",
@@ -867,10 +964,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -4039,7 +4136,7 @@
                       "words": 1848,
                       "read_minutes": 6,
                       "cards": 11,
-                      "mnemonics": 5
+                      "mnemonics": 10
                     }
                   ]
                 },
@@ -6226,7 +6323,7 @@
                       "words": 3479,
                       "read_minutes": 11,
                       "cards": 15,
-                      "mnemonics": 5
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-08",

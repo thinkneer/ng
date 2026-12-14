@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The probability of an event that is certain to happen is",
+  "options": [
+   "0",
+   "½",
+   "1",
+   "2"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A certain event contains every outcome, so its probability is $\\dfrac{n(S)}{n(S)}=1$.",
+  "stars": 3,
+  "topic": "Probability scale",
+  "hint": "Where does 'certain' sit on the scale from 0 to 1?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A fair die is rolled once. The probability of a number less than 3 is",
+  "options": [
+   "$\\tfrac16$",
+   "$\\tfrac13$",
+   "$\\tfrac12$",
+   "$\\tfrac23$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Favourable: 1, 2. $P=\\tfrac26=\\tfrac13$.",
+  "stars": 3,
+  "topic": "Theoretical probability",
+  "hint": "List the faces less than 3.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Two coins are tossed together. The number of outcomes in the sample space is",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $S=\\{\\text{HH},\\text{HT},\\text{TH},\\text{TT}\\}$: HT and TH are different outcomes.",
+  "stars": 3,
+  "topic": "Sample space",
+  "hint": "Is 'one head' one outcome or two?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Each letter of the word PROPORTION is written on a separate card and one card is drawn at random. The probability that it shows O is",
+  "options": [
+   "$\\tfrac16$",
+   "$\\tfrac15$",
+   "$\\tfrac{3}{10}$",
+   "$\\tfrac13$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 10 cards, 3 of them O: $P=\\tfrac{3}{10}$. ($\\tfrac16$ wrongly counts only the 6 different letters.)",
+  "stars": 2,
+  "topic": "Theoretical probability",
+  "hint": "Count cards, not different letters.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A bus was late on 9 of the last 45 school days. The experimental probability that it is late on a school day is",
+  "options": [
+   "0.2",
+   "0.45",
+   "0.09",
+   "0.8"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $\\tfrac{9}{45}=\\tfrac15=0.2$.",
+  "stars": 3,
+  "topic": "Experimental probability",
+  "hint": "Times it happened ÷ days observed.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these **cannot** be the probability of an event?",
+  "options": [
+   "0",
+   "0.99",
+   "$\\tfrac76$",
+   "50%"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\tfrac76>1$, and every probability lies from 0 to 1.",
+  "stars": 3,
+  "topic": "Probability scale",
+  "hint": "Which value is bigger than 1?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A card is drawn at random from 25 cards numbered 1 to 25. The probability that its number is a multiple of 4 is",
+  "options": [
+   "$\\tfrac{4}{25}$",
+   "$\\tfrac{6}{25}$",
+   "$\\tfrac14$",
+   "$\\tfrac{7}{25}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Multiples of 4: 4, 8, 12, 16, 20, 24, six of them. $P=\\tfrac{6}{25}$.",
+  "stars": 2,
+  "topic": "Events",
+  "hint": "List the multiples of 4 up to 25.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If $P(E)=0.35$, then $P(\\text{not }E)$ is",
+  "options": [
+   "0.35",
+   "0.65",
+   "0.53",
+   "1.35"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $P(\\text{not }E)=1-0.35=0.65$.",
+  "stars": 3,
+  "topic": "Complement",
+  "hint": "The two probabilities add up to 1.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A fair coin has shown heads on each of its last 5 tosses. The probability that the next toss shows heads is",
+  "options": [
+   "$\\tfrac{1}{64}$",
+   "$\\tfrac16$",
+   "$\\tfrac12$",
+   "0"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The tosses are independent: the coin has no memory, so $P(\\text{H})=\\tfrac12$ every time.",
+  "stars": 2,
+  "topic": "Gambler's fallacy",
+  "hint": "Does the coin remember the earlier tosses?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Tossing three coins together has 8 possible outcomes.<br>**Reason (R):** In a tree diagram each coin gives 2 branches from every path, so the paths multiply: $2\\times2\\times2$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** R gives the counting reason for A: 2 branches, then 2 from each, then 2 from each make 8 paths.",
+  "stars": 2,
+  "topic": "Tree diagrams",
+  "hint": "Count the paths on the tree.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A die rolled 30 times showed a six 8 times, so the probability of a six for this die is exactly $\\tfrac{8}{30}$.<br>**Reason (R):** Experimental probability = number of times the event happened ÷ number of trials.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is the correct formula, but it gives only an **estimate** from 30 trials; more trials would change it. So A is false.",
+  "stars": 2,
+  "topic": "Experimental probability",
+  "hint": "Is an experimental probability exact or an estimate?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** An old car either starts or does not start, so the probability that it starts is $\\tfrac12$.<br>**Reason (R):** The sample space {starts, does not start} has two outcomes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, but the two outcomes are not equally likely, so favourable ÷ possible cannot be used: A is false.",
+  "stars": 2,
+  "topic": "Equally likely",
+  "hint": "Are the two outcomes equally likely?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Two coins are tossed together. Write the sample space and find the probability of getting at least one tail.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** two coins tossed.<br>**To find:** $S$ and $P(\\text{at least one tail})$.\n\n$S=\\{\\text{HH},\\text{HT},\\text{TH},\\text{TT}\\}$, $n(S)=4$\n\n<u>At least one tail</u> $=\\{\\text{HT},\\text{TH},\\text{TT}\\}$: 3 outcomes\n\n$\\boxed{P=\\tfrac34}$\n\n:::tip Your answer must contain\n- all four outcomes, HT and TH separately\n- \"at least one\" read as one or two\n:::\n\n**Marks are lost for:** a three-outcome sample space.",
+  "scheme": [
+   {
+    "step": "$S$ with 4 outcomes",
+    "marks": 1
+   },
+   {
+    "step": "Event of 3 outcomes, $P=\\tfrac34$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Sample space",
+  "hint": "At least one tail means one tail or two tails.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A bag has 4 red, 5 white and 3 black balls of the same size. One ball is drawn at random. Find the probability that it is (i) white, (ii) not black.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $4+5+3=12$ equally likely balls.<br>**To find:** $P(\\text{white})$, $P(\\text{not black})$.\n\n**(i)** $P(\\text{white})=\\dfrac{5}{12}$\n\n**(ii)** $P(\\text{black})=\\dfrac{3}{12}=\\dfrac14$\n\n$P(\\text{not black})=1-\\dfrac14$\n\n$\\boxed{\\tfrac34}$\n\n:::tip Your answer must contain\n- the total 12\n- <u>$P(\\text{not }E)=1-P(E)$</u> or a count of the 9 non-black balls\n:::\n\n**Marks are lost for:** dividing by 3 (the number of colours).",
+  "scheme": [
+   {
+    "step": "(i) $\\tfrac{5}{12}$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $1-\\tfrac{3}{12}=\\tfrac34$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Theoretical probability",
+  "hint": "Total the balls first.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "In a random sample of 50 students of a school, 18 said cricket is their favourite sport. The school has 1200 students. Estimate how many students of the school have cricket as their favourite sport.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** sample 50, cricket 18; population 1200.<br>**To find:** expected number who prefer cricket.\n\n$P(\\text{cricket})\\approx\\dfrac{18}{50}=0.36$\n\nExpected number $\\approx0.36\\times1200$\n\n$\\boxed{\\text{about }432\\text{ students}}$\n\n:::tip Your answer must contain\n- the relative frequency from the sample\n- the word <u>about</u>: it is an estimate\n:::\n\n**Marks are lost for:** multiplying 18 by 1200 without dividing by 50.",
+  "scheme": [
+   {
+    "step": "$P\\approx\\tfrac{18}{50}=0.36$",
+    "marks": 1
+   },
+   {
+    "step": "$0.36\\times1200\\approx432$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Samples",
+  "hint": "Find the fraction in the sample first.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A die is rolled 12 times and shows a 3 four times. Find the experimental and the theoretical probability of a 3, and say why they differ.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** 12 trials, four 3s; fair die.<br>**To find:** both probabilities; the reason they differ.\n\nExperimental: $\\dfrac{4}{12}=\\dfrac13$\n\nTheoretical: $\\dfrac16$\n\nThey differ because <mark>12 trials are too few</mark>: chance ups and downs are large in a short experiment. With thousands of rolls the experimental value comes close to $\\tfrac16$ (<u>law of large numbers</u>).\n\n:::tip Your answer must contain\n- both values\n- the reason: few trials\n:::\n\n**Marks are lost for:** saying the die must be unfair.",
+  "scheme": [
+   {
+    "step": "$\\tfrac13$ and $\\tfrac16$",
+    "marks": 1
+   },
+   {
+    "step": "Reason: few trials; law of large numbers",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Law of large numbers",
+  "hint": "One value comes from trials, the other from reasoning.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "An integer is chosen at random from $-3$ to $3$ (both included). Write the sample space and find the probability that the integer is negative.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** integers from $-3$ to $3$.<br>**To find:** $S$ and $P(\\text{negative})$.\n\n$S=\\{-3,-2,-1,0,1,2,3\\}$, $n(S)=7$\n\nNegative: $\\{-3,-2,-1\\}$; <u>0 is not negative</u>\n\n$\\boxed{P=\\tfrac37}$\n\n:::tip Your answer must contain\n- 0 in the sample space\n- 3 favourable outcomes\n:::\n\n**Marks are lost for:** leaving out 0 (giving $\\tfrac36$).",
+  "scheme": [
+   {
+    "step": "$S$ with 7 integers",
+    "marks": 1
+   },
+   {
+    "step": "$P=\\tfrac37$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Sample space",
+  "hint": "Does the list include 0?",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A paper cup was tossed 200 times. It landed on its base 46 times, upside down on its top 34 times and on its side 120 times. (i) Find the experimental probability of each outcome. (ii) Check that they add up to 1. (iii) Why can we not say each outcome has probability $\\tfrac13$?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** 200 trials: base 46, top 34, side 120.<br>**To find:** the three probabilities.\n\n**(i)** $P(\\text{base})=\\dfrac{46}{200}=0.23$\n\n$P(\\text{top})=\\dfrac{34}{200}=0.17$\n\n$P(\\text{side})=\\dfrac{120}{200}=0.6$\n\n**(ii)** $0.23+0.17+0.6=1$ ✓ (every toss gave one outcome)\n\n**(iii)** The cup is not symmetrical, so the outcomes are <mark>not equally likely</mark>; favourable ÷ possible cannot be used. Only experiments can give these probabilities.\n\n:::tip Your answer must contain\n- each count divided by <u>200 trials</u>\n- the sum 1\n- \"not equally likely\"\n:::\n\n**Marks are lost for:** dividing by 3 outcomes.",
+  "scheme": [
+   {
+    "step": "(i) 0.23, 0.17, 0.6",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Sum 1",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Not equally likely",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Experimental probability",
+  "hint": "Divide each count by the number of tosses.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Basket A has one mango and two guavas; basket B has one apple and one banana. One fruit is picked at random from each basket. (i) Draw a tree diagram and list the sample space. (ii) Find the probability of a mango and a banana. (iii) Find the probability that a guava is picked.",
+  "model_answer": "*How much to write: tree + 4 lines · 5 minutes.*\n\n**Given:** A: M, G1, G2; B: Ap, Ba.<br>**To find:** $S$, two probabilities.\n\n**(i)** Tree: 3 branches (M, G1, G2), then 2 from each (Ap, Ba): $3\\times2=6$ paths.\n\nS = {M-Ap, M-Ba, G1-Ap, G1-Ba, G2-Ap, G2-Ba}\n\n**(ii)** Mango and banana: 1 path, $P=\\dfrac16$\n\n**(iii)** A guava: 4 paths\n\n$\\boxed{P=\\tfrac46=\\tfrac23}$\n\n:::tip Your answer must contain\n- the <u>two guavas as separate branches</u>\n- 6 paths\n:::\n\n**Marks are lost for:** drawing one guava branch, which makes the outcomes unequal.",
+  "scheme": [
+   {
+    "step": "(i) Tree and 6 outcomes",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $\\tfrac16$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\tfrac23$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Tree diagrams",
+  "hint": "Give each guava its own branch.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A coin is tossed and a die is rolled together. (i) Write the sample space. (ii) Find the probability of a head and an even number. (iii) Find the probability of a tail and a number greater than 4.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** coin (2 outcomes) and die (6 outcomes).<br>**To find:** $S$ and two probabilities.\n\n**(i)** $S=\\{\\text{H1},\\dots,\\text{H6},\\text{T1},\\dots,\\text{T6}\\}$, $n(S)=2\\times6=12$\n\n**(ii)** H2, H4, H6: $P=\\dfrac{3}{12}=\\dfrac14$\n\n**(iii)** T5, T6: $P=\\dfrac{2}{12}$\n\n$\\boxed{\\tfrac16}$\n\n:::tip Your answer must contain\n- all <u>12 outcomes</u> (or the 2 × 6 reason)\n- favourable outcomes listed\n:::\n\n**Marks are lost for:** a sample space of 8 (adding 2 and 6).",
+  "scheme": [
+   {
+    "step": "(i) 12 outcomes",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $\\tfrac14$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\tfrac16$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Sample space",
+  "hint": "Each coin face pairs with each die face.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A shop records how long 400 phone batteries lasted before replacement: less than 2 years: 30; 2 to 3 years: 110; 3 to 4 years: 170; more than 4 years: 90. Find the probability that a battery chosen at random lasted (i) less than 2 years, (ii) from 2 to 4 years, (iii) more than 4 years.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** 400 batteries in four groups.<br>**To find:** three probabilities.\n\n**(i)** $\\dfrac{30}{400}=0.075$\n\n**(ii)** $\\dfrac{110+170}{400}=\\dfrac{280}{400}=0.7$\n\n**(iii)** $\\dfrac{90}{400}=0.225$\n\nCheck: $0.075+0.7+0.225=1$ ✓\n\n:::tip Your answer must contain\n- <u>two groups added</u> for (ii)\n- each count over 400\n:::\n\n**Marks are lost for:** using only one group for \"2 to 4 years\".",
+  "scheme": [
+   {
+    "step": "(i) 0.075",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 0.7",
+    "marks": 1
+   },
+   {
+    "step": "(iii) 0.225",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Experimental probability",
+  "hint": "'2 to 4 years' covers two rows.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The letters of ELEPHANT are written on 8 cards, one letter each, and one card is drawn at random. Find the probability that it is (i) an E, (ii) not an E, (iii) a vowel.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** 8 cards: E, L, E, P, H, A, N, T.<br>**To find:** three probabilities.\n\n**(i)** Two cards show E: $P=\\dfrac28=\\dfrac14$\n\n**(ii)** $P(\\text{not E})=1-\\dfrac14=\\dfrac34$\n\n**(iii)** Vowels: E, E, A, three cards\n\n$\\boxed{\\tfrac38}$\n\n:::tip Your answer must contain\n- <u>8 cards</u>, both E's counted\n- the complement for (ii)\n:::\n\n**Marks are lost for:** counting E once (7 letters).",
+  "scheme": [
+   {
+    "step": "(i) $\\tfrac14$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $\\tfrac34$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\tfrac38$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Theoretical probability",
+  "hint": "Count the cards, including the repeated E.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "Three fair coins are tossed together. (i) Draw a tree diagram and write the sample space. (ii) Find the probability of exactly two heads. (iii) Find the probability of at least two heads. (iv) Find the probability of no head, and use it to find the probability of at least one head.",
+  "model_answer": "*How much to write: tree + 6 lines · 7 minutes.*\n\n**Given:** three fair coins.<br>**To find:** $S$ and three probabilities.\n\n**(i)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Tree diagram for three coins with eight paths\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M14,100 L80,52 M14,100 L80,148 M92,52 L156,28 M92,52 L156,76 M92,148 L156,124 M92,148 L156,172 M168,28 L224,16 M168,28 L224,40 M168,76 L224,64 M168,76 L224,88 M168,124 L224,112 M168,124 L224,136 M168,172 L224,160 M168,172 L224,184\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"86\" y=\"56\">H</text><text x=\"86\" y=\"152\">T</text><text x=\"162\" y=\"32\">H</text><text x=\"162\" y=\"80\">T</text><text x=\"162\" y=\"128\">H</text><text x=\"162\" y=\"176\">T</text><text x=\"230\" y=\"20\">H</text><text x=\"230\" y=\"44\">T</text><text x=\"230\" y=\"68\">H</text><text x=\"230\" y=\"92\">T</text><text x=\"230\" y=\"116\">H</text><text x=\"230\" y=\"140\">T</text><text x=\"230\" y=\"164\">H</text><text x=\"230\" y=\"188\">T</text><text x=\"268\" y=\"20\">HHH</text><text x=\"268\" y=\"44\">HHT</text><text x=\"268\" y=\"68\">HTH</text><text x=\"268\" y=\"92\">HTT</text><text x=\"268\" y=\"116\">THH</text><text x=\"268\" y=\"140\">THT</text><text x=\"268\" y=\"164\">TTH</text><text x=\"268\" y=\"188\">TTT</text></g></svg>\n<figcaption>2 × 2 × 2 = 8 equally likely paths.</figcaption>\n</figure>\n\nS = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}\n\n**(ii)** Exactly two heads: HHT, HTH, THH\n\n$P=\\dfrac38$\n\n**(iii)** <u>At least two</u> = two or three heads: 3 + 1 = 4 paths\n\n$P=\\dfrac48=\\dfrac12$\n\n**(iv)** No head: TTT only, $P=\\dfrac18$\n\n$P(\\text{at least one head})=1-\\dfrac18$\n\n$\\boxed{\\tfrac78}$\n\n:::tip Your answer must contain\n- a tree with 8 paths\n- \"at least two\" counted as 2 or 3 heads\n- <mark>$P(\\text{not }E)=1-P(E)$</mark> in (iv)\n:::\n\n**Marks are lost for:** a sample space of 4 outcomes (0, 1, 2, 3 heads), which are not equally likely.",
+  "scheme": [
+   {
+    "step": "(i) Tree with 8 paths",
+    "marks": 1
+   },
+   {
+    "step": "(i) Sample space listed",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $\\tfrac38$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\tfrac12$",
+    "marks": 1
+   },
+   {
+    "step": "(iv) $\\tfrac18$ and $\\tfrac78$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Tree diagrams",
+  "hint": "Each coin doubles the number of paths.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "A box has 2 red pens and 3 blue pens. You pick a pen at random, note its colour and put it back; then your friend does the same. (i) Explain why there are 25 equally likely outcomes. (ii) Draw a tree by colour, writing on each branch how many pens it stands for. (iii) Find the probability that both pens are the same colour. (iv) Find the probability that the colours are different, in two ways.",
+  "model_answer": "*How much to write: tree + 7 lines · 8 minutes.*\n\n**Given:** pens R1, R2, B1, B2, B3; the pen is put back.<br>**To find:** probabilities of same and different colours.\n\n**(i)** Each pick has 5 equally likely pens, and the first pen is back in the box, so there are $5\\times5=25$ equally likely <u>ordered pairs</u>.\n\n**(ii)** Tree: first branches R (2 pens) and B (3 pens); from each, R (2) and B (3). Paths:\n\nRR: $2\\times2=4$ · RB: $2\\times3=6$ · BR: $3\\times2=6$ · BB: $3\\times3=9$\n\nCheck: $4+6+6+9=25$ ✓\n\n**(iii)** Same colour: RR or BB, $4+9=13$ pairs\n\n$P(\\text{same})=\\dfrac{13}{25}$\n\n**(iv)** Different: RB or BR, $6+6=12$ pairs, $P=\\dfrac{12}{25}$\n\nOr: $1-\\dfrac{13}{25}=\\dfrac{12}{25}$\n\n$\\boxed{\\tfrac{12}{25}}$\n\n:::tip Your answer must contain\n- 25 pairs, because the pen is <u>put back</u>\n- each colour path counted by pens: 4, 6, 6, 9\n- the complement check in (iv)\n:::\n\n**Marks are lost for:** using only 4 colour paths as equally likely (giving $\\tfrac12$), when red and blue are not equally likely.",
+  "scheme": [
+   {
+    "step": "(i) $5\\times5=25$ ordered pairs",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Tree with counts 4, 6, 6, 9",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\tfrac{13}{25}$",
+    "marks": 1
+   },
+   {
+    "step": "(iv) $\\tfrac{12}{25}$ by counting",
+    "marks": 1
+   },
+   {
+    "step": "(iv) $1-\\tfrac{13}{25}$ check",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "First principles: tree diagrams",
+  "hint": "Name the pens R1, R2, B1, B2, B3 and count pairs.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "A die was rolled 600 times. The faces 1 to 6 came up 94, 108, 97, 103, 92 and 106 times. (i) Find the experimental probability of a 2 and of a 5. (ii) Find the experimental and theoretical probability of an even number. (iii) Do these results suggest the die is unfair? Give a reason. (iv) What would you expect if the die were rolled 6000 times?",
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**Given:** 600 rolls; counts 94, 108, 97, 103, 92, 106.<br>**To find:** probabilities; a judgement on fairness.\n\n**(i)** $P(2)\\approx\\dfrac{108}{600}=0.18$\n\n$P(5)\\approx\\dfrac{92}{600}\\approx0.153$\n\n**(ii)** Even: $108+103+106=317$\n\nExperimental $\\dfrac{317}{600}\\approx0.528$\n\nTheoretical $\\dfrac36=0.5$\n\n**(iii)** No. Each face's value lies between 0.15 and 0.18, close to $\\tfrac16\\approx0.167$; <mark>differences this small are normal in 600 rolls</mark>. A fair die does not give exactly 100 of each.\n\n**(iv)** By the <u>law of large numbers</u> each face would come up close to 1000 times, and the relative frequencies would be even closer to $\\tfrac16$.\n\n:::tip Your answer must contain\n- each count over 600\n- the even faces added\n- a reason for (iii) based on how close the values are\n:::\n\n**Marks are lost for:** calling the die unfair because the counts are not all 100.",
+  "scheme": [
+   {
+    "step": "(i) 0.18 and 0.153",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Experimental 0.528",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Theoretical 0.5",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Not unfair: small differences are normal",
+    "marks": 1
+   },
+   {
+    "step": "(iv) About 1000 each; closer to $\\tfrac16$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Law of large numbers",
+  "hint": "Compare each relative frequency with 1/6.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A game of Snakes and Ladders.** Riya is 4 squares below the foot of a ladder and rolls a fair die. Her friend has just rolled three 6s in a row.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What is the probability that Riya lands exactly on the foot of the ladder?",
+    "marks": 1,
+    "model_answer": "She needs a 4: $P=\\tfrac16$.",
+    "scheme": [
+     {
+      "step": "$\\tfrac16$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Her friend says, 'After three 6s, I can't get a 6 now.' What is the probability of a 6 on the next roll, and what is this mistake called?",
+    "marks": 1,
+    "model_answer": "$\\tfrac16$; the gambler's fallacy (rolls are independent).",
+    "scheme": [
+     {
+      "step": "$\\tfrac16$ and the name",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the probability that Riya rolls a number of at least 3. **OR** Find the probability that she rolls an odd prime.",
+    "marks": 2,
+    "model_answer": "At least 3: {3, 4, 5, 6}, $P=\\tfrac46=\\tfrac23$.<br>**OR:** odd primes {3, 5}, $P=\\tfrac26=\\tfrac13$.",
+    "scheme": [
+     {
+      "step": "Favourable outcomes listed",
+      "marks": 1
+     },
+     {
+      "step": "$\\tfrac23$ (OR: $\\tfrac13$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 4 minutes in all.*\n\n**(i)** She needs exactly a 4: $P=\\dfrac16$\n\n**(ii)** Still $\\dfrac16$. A die has no memory: each roll is <u>independent</u>. Thinking a 6 is now impossible or unlikely is the <mark>gambler's fallacy</mark>.\n\n**(iii)** At least 3 $=\\{3,4,5,6\\}$\n\n$P=\\dfrac46=\\dfrac23$\n\n**OR:** odd primes $=\\{3,5\\}$, $P=\\dfrac26=\\dfrac13$\n\n:::tip Your answer must contain\n- favourable faces listed\n- \"independent\" or \"no memory\" in (ii)\n:::\n\n**Marks are lost for:** leaving out 3 in \"at least 3\".",
+  "stars": 2,
+  "topic": "Gambler's fallacy",
+  "hint": "A die has six equally likely faces on every roll.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Planning the canteen.** To plan breakfast for 1000 students, a canteen asks a random sample of 80 students their favourite: idli 28, dosa 20, poha 12, sandwich 20.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What is the probability that a student of the sample, chosen at random, prefers dosa?",
+    "marks": 1,
+    "model_answer": "$\\tfrac{20}{80}=0.25$.",
+    "scheme": [
+     {
+      "step": "0.25",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "About how many idlis should be planned for the whole school?",
+    "marks": 1,
+    "model_answer": "$\\tfrac{28}{80}\\times1000=350$.",
+    "scheme": [
+     {
+      "step": "About 350",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the probability that a student of the sample does **not** prefer sandwich. **OR** Give two reasons why a sample of 200 students from every class would give a better estimate.",
+    "marks": 2,
+    "model_answer": "$1-\\tfrac{20}{80}=\\tfrac{60}{80}=0.75$.<br>**OR:** a bigger sample has smaller chance errors (law of large numbers); students from every class make it representative, not biased to one group.",
+    "scheme": [
+     {
+      "step": "$1-\\tfrac{20}{80}$ (OR: bigger sample)",
+      "marks": 1
+     },
+     {
+      "step": "0.75 (OR: every class, no bias)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** $P(\\text{dosa})=\\dfrac{20}{80}=0.25$\n\n**(ii)** $P(\\text{idli})\\approx\\dfrac{28}{80}=0.35$\n\n$0.35\\times1000=$ <mark>about 350 idlis</mark>\n\n**(iii)** $P(\\text{not sandwich})=1-\\dfrac{20}{80}$\n\n$=\\dfrac{60}{80}=0.75$\n\n**OR:** (1) a bigger sample has smaller chance errors (<u>law of large numbers</u>); (2) students from every class make the sample <u>representative</u>, so no group is over-counted.\n\n:::tip Your answer must contain\n- the sample total 80 as the denominator\n- \"about\" for the estimate\n:::\n\n**Marks are lost for:** dividing by 1000 in (i).",
+  "stars": 3,
+  "topic": "Samples",
+  "hint": "The sample has 80 students.",
+  "label": "NCERT-based",
+  "chapter": "ch-07",
+  "id": "maths9-07-q27"
+ }
+]

@@ -81,6 +81,72 @@
    ]
   },
   {
+   "id": "sample",
+   "word": "sample",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAHM-pul",
+   "short": "a smaller group chosen to stand for everyone",
+   "senses": [
+    {
+     "meaning": "A smaller group chosen from a population and studied to estimate something about the whole population.",
+     "example": "A class of 60 students was used as a sample for a school of 900.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "population",
+    "sampling"
+   ]
+  },
+  {
+   "id": "sample-space",
+   "word": "sample space",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAHM-pul SPAYSS",
+   "short": "the list of all possible outcomes, each written once",
+   "senses": [
+    {
+     "meaning": "The complete list of all possible outcomes of a random experiment, each written once, usually in curly brackets and called S.",
+     "example": "Tossing two coins has the sample space {HH, HT, TH, TT}.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "outcome",
+    "event"
+   ]
+  },
+  {
+   "id": "sampling",
+   "word": "sampling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAHM-pling",
+   "short": "choosing a sample to study",
+   "senses": [
+    {
+     "meaning": "Choosing a sample from a population so that it fairly represents the whole; a bigger sample spread over every group gives better estimates.",
+     "example": "Good sampling asks students from every class, not just one.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "sample",
+    "population"
+   ]
+  },
+  {
    "id": "sanctify",
    "word": "sanctify",
    "kind": "word",
@@ -1760,6 +1826,28 @@
    ],
    "related": [
     "deposition"
+   ]
+  },
+  {
+   "id": "subset",
+   "word": "subset",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUB-set",
+   "short": "a part of a set",
+   "senses": [
+    {
+     "meaning": "A set whose members all belong to another set; every event is a subset of the sample space.",
+     "example": "{5, 6} is a subset of {1, 2, 3, 4, 5, 6}.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "event",
+    "sample-space"
    ]
   },
   {

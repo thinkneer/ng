@@ -531,6 +531,102 @@
    "prompt": "f′(c) = 0 and f″(c) < 0. Maximum or minimum?"
   }
  ],
+ "maths/ch-07": [
+  {
+   "id": "zero-to-one",
+   "title": "Where a probability can live",
+   "trick": "**\"Nothing below zero, nothing above one.\"**",
+   "meaning": [
+    "Every probability $P$ obeys $0\\le P\\le1$: 0 is **impossible**, 1 is **certain**.",
+    "An answer like 1.2 or −0.3 means a mistake in your counting."
+   ],
+   "prompt": "Between which two numbers must every probability lie?"
+  },
+  {
+   "id": "f-over-p",
+   "title": "The counting formula",
+   "trick": "**\"Favourable on top, Possible at the bottom: F over P.\"**",
+   "meaning": [
+    "Top: outcomes that make the event happen. Bottom: **all** the equally likely outcomes."
+   ],
+   "prompt": "In theoretical probability, what goes on top and what goes at the bottom?"
+  },
+  {
+   "id": "no-memory",
+   "title": "The gambler's fallacy",
+   "trick": "**\"Coins and dice have no memory.\"**",
+   "meaning": [
+    "Each toss of a fair coin is a fresh start: $P(\\text{H})=\\tfrac12$, whatever came before."
+   ],
+   "prompt": "After five heads in a row, what is the probability of tails on a fair coin?"
+  },
+  {
+   "id": "branch-count",
+   "title": "Counting the paths",
+   "trick": "**\"Branches multiply.\"**",
+   "meaning": [
+    "3 choices, then 2 choices from each: $3\\times2=6$ paths. Three coins: $2\\times2\\times2=8$."
+   ],
+   "prompt": "How many outcomes does tossing three coins have, and why?"
+  },
+  {
+   "id": "sample-space-sizes",
+   "title": "Sample-space sizes worth knowing",
+   "trick": "**\"2, 4, 8 for coins; 6, 36 for dice.\"**",
+   "meaning": [
+    "One coin 2, two coins 4, three coins 8; one die 6, two dice 36; a coin and a die 12."
+   ],
+   "prompt": "How many outcomes do three coins have, and two dice?"
+  },
+  {
+   "id": "pythagoras-in-disguise",
+   "title": "The distance formula is not new",
+   "trick": "**Across, up, Pythagoras**",
+   "meaning": [
+    "Go **across** ($x_2-x_1$), go **up** ($y_2-y_1$); the straight-line distance is the hypotenuse."
+   ],
+   "prompt": "Which theorem gives the distance formula, and what are the two legs?"
+  },
+  {
+   "id": "cross-multiply-section",
+   "title": "Which number multiplies which point?",
+   "trick": "**Each ratio part multiplies the far point**",
+   "meaning": [
+    "$m$ sits next to $A$ but multiplies $B$'s coordinates; $n$ sits next to $B$ but multiplies $A$'s. Draw the cross once and you will not mix them up."
+   ],
+   "prompt": "In the section formula, which point's coordinates does m multiply?"
+  },
+  {
+   "id": "spot-the-derivative",
+   "title": "When to substitute",
+   "trick": "**Spot a function sitting next to its own derivative**",
+   "meaning": [
+    "$\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\log\\lvert f(x)\\rvert+C$ and $\\int f'(x)\\,[f(x)]^n\\,dx=\\dfrac{[f(x)]^{n+1}}{n+1}+C$.",
+    "Put $t$ = the inside function; its derivative, already present, becomes $dt$."
+   ],
+   "prompt": "What do you look for before choosing a substitution?"
+  },
+  {
+   "id": "ilate",
+   "title": "Which function goes first?",
+   "trick": "**I L A T E**",
+   "meaning": [
+    "**I**nverse trig, **L**ogarithmic, **A**lgebraic, **T**rigonometric, **E**xponential: the one that comes earlier is the first function $u$.",
+    "$\\int x\\,e^x\\,dx$: $x$ (A) before $e^x$ (E). $\\int\\log x\\,dx$: take $\\log x$ first and 1 as the second function."
+   ],
+   "prompt": "In ∫ x² log x dx, which is the first function?"
+  },
+  {
+   "id": "king-property",
+   "title": "The property that solves most 5-markers",
+   "trick": "The **king** property: replace $x$ by **(upper + lower − x)**",
+   "meaning": [
+    "$\\int_a^bf(x)\\,dx=\\int_a^bf(a+b-x)\\,dx$; with lower limit 0, replace $x$ by $a-x$.",
+    "Then **add** the two forms: $2I$ is usually an easy integral."
+   ],
+   "prompt": "What do you replace x by in the property for ∫ from a to b?"
+  }
+ ],
  "science/ch-01": [
   {
    "id": "law-what-theory-why",
@@ -1844,56 +1940,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-07": [
-  {
-   "id": "pythagoras-in-disguise",
-   "title": "The distance formula is not new",
-   "trick": "**Across, up, Pythagoras**",
-   "meaning": [
-    "Go **across** ($x_2-x_1$), go **up** ($y_2-y_1$); the straight-line distance is the hypotenuse."
-   ],
-   "prompt": "Which theorem gives the distance formula, and what are the two legs?"
-  },
-  {
-   "id": "cross-multiply-section",
-   "title": "Which number multiplies which point?",
-   "trick": "**Each ratio part multiplies the far point**",
-   "meaning": [
-    "$m$ sits next to $A$ but multiplies $B$'s coordinates; $n$ sits next to $B$ but multiplies $A$'s. Draw the cross once and you will not mix them up."
-   ],
-   "prompt": "In the section formula, which point's coordinates does m multiply?"
-  },
-  {
-   "id": "spot-the-derivative",
-   "title": "When to substitute",
-   "trick": "**Spot a function sitting next to its own derivative**",
-   "meaning": [
-    "$\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\log\\lvert f(x)\\rvert+C$ and $\\int f'(x)\\,[f(x)]^n\\,dx=\\dfrac{[f(x)]^{n+1}}{n+1}+C$.",
-    "Put $t$ = the inside function; its derivative, already present, becomes $dt$."
-   ],
-   "prompt": "What do you look for before choosing a substitution?"
-  },
-  {
-   "id": "ilate",
-   "title": "Which function goes first?",
-   "trick": "**I L A T E**",
-   "meaning": [
-    "**I**nverse trig, **L**ogarithmic, **A**lgebraic, **T**rigonometric, **E**xponential: the one that comes earlier is the first function $u$.",
-    "$\\int x\\,e^x\\,dx$: $x$ (A) before $e^x$ (E). $\\int\\log x\\,dx$: take $\\log x$ first and 1 as the second function."
-   ],
-   "prompt": "In ∫ x² log x dx, which is the first function?"
-  },
-  {
-   "id": "king-property",
-   "title": "The property that solves most 5-markers",
-   "trick": "The **king** property: replace $x$ by **(upper + lower − x)**",
-   "meaning": [
-    "$\\int_a^bf(x)\\,dx=\\int_a^bf(a+b-x)\\,dx$; with lower limit 0, replace $x$ by $a-x$.",
-    "Then **add** the two forms: $2I$ is usually an easy integral."
-   ],
-   "prompt": "What do you replace x by in the property for ∫ from a to b?"
   }
  ],
  "maths/ch-10": [

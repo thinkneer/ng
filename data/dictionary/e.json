@@ -821,6 +821,28 @@
    ]
   },
   {
+   "id": "equally-likely",
+   "word": "equally likely",
+   "kind": "phrase",
+   "pos": "adjective",
+   "say": "EE-kwuh-lee LIKE-lee",
+   "short": "with the same chance as each other",
+   "senses": [
+    {
+     "meaning": "Outcomes are equally likely when nothing makes any one of them happen more often than another, as with the faces of a fair die.",
+     "example": "Heads and tails on a fair coin are equally likely.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "theoretical-probability",
+    "unbiased"
+   ]
+  },
+  {
    "id": "equation",
    "word": "equation",
    "kind": "term",
@@ -1064,6 +1086,29 @@
    ]
   },
   {
+   "id": "event",
+   "word": "event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ih-VENT",
+   "short": "a chosen group of outcomes",
+   "senses": [
+    {
+     "meaning": "Any outcome or group of outcomes of a random experiment that we are interested in; it is a part (subset) of the sample space.",
+     "example": "'An even number' on a die is the event {2, 4, 6}.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "sample-space",
+    "subset",
+    "complementary-event"
+   ]
+  },
+  {
    "id": "every-setback-is-an-opportunity",
    "word": "every setback is an opportunity",
    "kind": "quote",
@@ -1223,6 +1268,29 @@
     "probability",
     "fluctuation"
    ]
+  },
+  {
+   "id": "experimental-probability",
+   "word": "experimental probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ik-sper-ih-MEN-tul prob-uh-BIL-ih-tee",
+   "short": "times an event happened ÷ number of trials",
+   "senses": [
+    {
+     "meaning": "A probability estimated from trials or records: the number of times the event happened divided by the total number of trials.",
+     "example": "52 point-up landings in 80 tosses give an experimental probability of 0.65.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "theoretical-probability",
+    "relative-frequency"
+   ],
+   "tip": "Divide by the trials actually done, not by the number of possible outcomes."
   },
   {
    "id": "extended-metaphor",

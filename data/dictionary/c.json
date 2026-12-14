@@ -328,6 +328,28 @@
    ]
   },
   {
+   "id": "certain-event",
+   "word": "certain event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-tun ih-VENT",
+   "short": "an event that must happen: probability 1",
+   "senses": [
+    {
+     "meaning": "An event that contains every outcome of the sample space, so its probability is 1.",
+     "example": "Rolling a number from 1 to 6 on a die is a certain event.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "impossible-event",
+    "event"
+   ]
+  },
+  {
    "id": "chemical-bond",
    "word": "chemical bond",
    "kind": "term",
@@ -953,6 +975,28 @@
    "related": [
     "empathy",
     "sympathy"
+   ]
+  },
+  {
+   "id": "complementary-event",
+   "word": "complementary event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kom-pluh-MEN-tuh-ree ih-VENT",
+   "short": "'not E': every outcome not in E",
+   "senses": [
+    {
+     "meaning": "For an event E, the event 'not E' made of every outcome not in E; P(not E) = 1 − P(E).",
+     "example": "If E is 'a 6', its complementary event is {1, 2, 3, 4, 5}.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "event",
+    "sample-space"
    ]
   },
   {

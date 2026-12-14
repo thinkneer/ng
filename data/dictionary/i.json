@@ -273,6 +273,28 @@
    ]
   },
   {
+   "id": "impossible-event",
+   "word": "impossible event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "im-POSS-ih-bul ih-VENT",
+   "short": "an event that can never happen: probability 0",
+   "senses": [
+    {
+     "meaning": "An event that contains no outcome of the sample space, so its probability is 0.",
+     "example": "Rolling an 8 on an ordinary die is an impossible event.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "certain-event",
+    "event"
+   ]
+  },
+  {
    "id": "in-hindsight",
    "word": "in hindsight",
    "kind": "phrase",
@@ -386,6 +408,14 @@
    "say": "in-dih-PEN-dent ih-VENTS",
    "short": "events where one happening does not change the chance of the other",
    "senses": [
+    {
+     "meaning": "Trials or events where one result does not change the chances of another, like separate tosses of a coin.",
+     "example": "Each roll of a die is independent of the one before.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    },
     {
      "meaning": "Two events are independent when the result of one has no effect on the chance of the other; the probability that both happen is then the product of their probabilities.",
      "example": "Two tosses of a coin are independent events: the chance of two heads is 1/2 × 1/2.",

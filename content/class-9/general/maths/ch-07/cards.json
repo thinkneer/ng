@@ -1,0 +1,135 @@
+[
+ {
+  "id": "hook-toss",
+  "kind": "event",
+  "title": "Why the toss is fair",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A coin in the air above two captains\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"120\" cy=\"34\" rx=\"20\" ry=\"8\" class=\"u\"/><path d=\"M100,34 V40 A20,8 0 0 0 140,40 V34\" class=\"u\"/><path d=\"M110,58 l-6,-8 M130,58 l6,-8\" stroke=\"#E0B400\"/><circle cx=\"70\" cy=\"70\" r=\"9\"/><path d=\"M70,79 V104 M58,90 H82\"/><circle cx=\"170\" cy=\"70\" r=\"9\"/><path d=\"M170,79 V104 M158,90 H182\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"112\">heads or tails?</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Nobody can predict or steer a fair toss, and heads and tails are equally likely."
+ },
+ {
+  "id": "probability-scale",
+  "kind": "figure",
+  "title": "The probability scale",
+  "svg": "ref: notes#probability-scale",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "0 impossible · ½ even chance · 1 certain. Every probability lies from 0 to 1."
+ },
+ {
+  "id": "random-experiment",
+  "kind": "process",
+  "title": "Random experiment",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A coin in the air above two captains\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"120\" cy=\"34\" rx=\"20\" ry=\"8\" class=\"u\"/><path d=\"M100,34 V40 A20,8 0 0 0 140,40 V34\" class=\"u\"/><path d=\"M110,58 l-6,-8 M130,58 l6,-8\" stroke=\"#E0B400\"/><circle cx=\"70\" cy=\"70\" r=\"9\"/><path d=\"M70,79 V104 M58,90 H82\"/><circle cx=\"170\" cy=\"70\" r=\"9\"/><path d=\"M170,79 V104 M158,90 H182\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"112\">known outcomes, unknown result</text></g></svg>",
+  "stars": 2,
+  "back": "Repeatable; all outcomes known; the result of each trial cannot be predicted."
+ },
+ {
+  "id": "experimental-p",
+  "kind": "formula",
+  "title": "Experimental probability",
+  "tex": "\\begin{gathered}P(E)\\approx\\dfrac{k}{n}\\end{gathered}",
+  "legend": [
+   "k = times E happened",
+   "n = number of trials"
+  ],
+  "stars": 3,
+  "back": "Also the relative frequency. An estimate that changes with more trials."
+ },
+ {
+  "id": "theoretical-p",
+  "kind": "formula",
+  "title": "Theoretical probability",
+  "tex": "P(E)=\\dfrac{f}{N}",
+  "legend": [
+   "f = favourable outcomes",
+   "N = all possible outcomes"
+  ],
+  "stars": 3,
+  "back": "Only when every outcome is equally likely. Die: P(5) = 1/6."
+ },
+ {
+  "id": "pin-not-equal",
+  "kind": "figure",
+  "title": "Not equally likely",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A drawing pin landing point up and point down\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M40,90 H200\" stroke-width=\"1\"/><ellipse cx=\"75\" cy=\"86\" rx=\"22\" ry=\"4\" class=\"u\"/><path d=\"M75,82 V52\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M150,88 L190,68\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><ellipse cx=\"150\" cy=\"70\" rx=\"5\" ry=\"20\" transform=\"rotate(-27 150 70)\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"75\" y=\"110\">point up</text><text x=\"165\" y=\"110\">point down</text><text x=\"120\" y=\"22\">not equally likely</text></g></svg>",
+  "stars": 2,
+  "back": "A drawing pin, a paper cup, a car starting: use experiments, not favourable ÷ possible."
+ },
+ {
+  "id": "complement",
+  "kind": "formula",
+  "title": "Probability of not E",
+  "tex": "P(\\text{not }E)=1-P(E)",
+  "legend": [
+   "E = the event",
+   "not E = every other outcome"
+  ],
+  "stars": 2,
+  "back": "P(red) = 1/2 means P(not red) = 1/2. The two always add to 1."
+ },
+ {
+  "id": "sample-to-population",
+  "kind": "formula",
+  "title": "Sample to population",
+  "tex": "\\begin{gathered}\\text{number}\\\\\\approx P\\times\\text{population}\\end{gathered}",
+  "legend": [
+   "P = relative frequency in the sample"
+  ],
+  "stars": 2,
+  "back": "12 of 60 cycle → P = 0.2; a school of 900 → about 180."
+ },
+ {
+  "id": "large-numbers",
+  "kind": "formula",
+  "title": "Law of large numbers",
+  "tex": "\\begin{gathered}\\dfrac{k}{n}\\to P\\\\\\text{as } n \\text{ grows}\\end{gathered}",
+  "legend": [
+   "k/n = relative frequency",
+   "P = theoretical probability"
+  ],
+  "stars": 2,
+  "back": "Few trials can stray far; 4 times the trials halves the usual error."
+ },
+ {
+  "id": "gamblers-fallacy",
+  "kind": "figure",
+  "title": "The coin has no memory",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Six heads in a row, then a question mark\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"22\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"54\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"86\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"118\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"150\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"182\" cy=\"50\" r=\"13\" class=\"u\"/><circle cx=\"214\" cy=\"50\" r=\"13\" stroke=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"22\" y=\"55\">H</text><text x=\"54\" y=\"55\">H</text><text x=\"86\" y=\"55\">H</text><text x=\"118\" y=\"55\">H</text><text x=\"150\" y=\"55\">H</text><text x=\"182\" y=\"55\">H</text><text x=\"214\" y=\"55\">?</text><text x=\"120\" y=\"98\">next toss: still ½ and ½</text></g></svg>",
+  "stars": 2,
+  "back": "After six heads, tails is not 'due'. Each fair toss is ½ and ½."
+ },
+ {
+  "id": "two-coin-tree",
+  "kind": "figure",
+  "title": "Tree: two coin tosses",
+  "svg": "ref: notes#two-coin-tree",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "4 paths HH, HT, TH, TT, each ¼. One head and one tail: 2/4."
+ },
+ {
+  "id": "menu-tree",
+  "kind": "process",
+  "title": "Branches multiply",
+  "svg": "ref: notes#menu-tree",
+  "stars": 2,
+  "back": "3 snacks × 2 drinks = 6 paths. Three coins: 2 × 2 × 2 = 8."
+ },
+ {
+  "id": "f-over-p",
+  "kind": "mnemonic",
+  "title": "F over P",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A fraction: favourable outcomes over possible outcomes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M50,60 H190\" class=\"u\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\"><text x=\"120\" y=\"44\">F: favourable</text><text x=\"120\" y=\"88\">P: possible</text></g></svg>",
+  "back": "Favourable on top, possible at the bottom, only for equally likely outcomes.",
+  "tags": [
+   "mnemonic"
+  ]
+ }
+]
