@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- 9 maths ch-06 · 2026-12-14 19:50 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -81,7 +80,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-03
 - [x] maths ch-04
 - [x] maths ch-05
-- [ ] maths ch-06
+- [x] maths ch-06
 - [ ] maths ch-07 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
@@ -132,7 +131,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] maths ch-03
 - [ ] maths ch-04
 - [ ] maths ch-05
-- [ ] maths ch-06
+- [x] maths ch-06
 - [ ] maths ch-07
 - [ ] maths ch-08
 - [ ] maths ch-09
@@ -184,3 +183,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-14 16:56 UTC · Class 9 · maths ch-03 The World of Numbers · new chapter: 14 sections, own rational-line, √2-construction (+ steps to √3), square-root-spiral and number-family figures with pins, living |x − a| distance graph, `ng-derive` for the √2 proof, Sheets page (√2 derivation sheet; Āryabhaṭa's 62832/20000; 0.999… = 1), 3 discovery cards, 3 timeline events, 27 questions, 14 cards, 24 new dictionary terms, recipe iemh103 tested with the real reflow() (13/13 sections) · next: Class 9 maths ch-04
 - 2026-12-14 17:57 UTC · Class 9 · maths ch-04 Exploring Algebraic Identities · new chapter: 15 sections, own cut-square (a ± b)², 3 × 3 (a + b + c)² grid and algebra-tiles figures with pins, tiles `ng-steps` + `ng-draw`, cube of 8 blocks, living graph of the 2ab gap, `ng-derive` for x³ + y³ + z³ − 3xyz, Sheets page ((a ± b)³ derivation; Ramanujan's 1729; odd numbers as differences of squares), 3 discovery cards, 3 timeline events, 27 questions, 14 cards, 16 new dictionary terms, recipe iemh104 tested with the real reflow() (8/8 sections); lessons condensed (run 20) · next: Class 9 maths ch-05
 - 2026-12-14 19:00 UTC · Class 9 · maths ch-05 I'm Up and Down, and Round and Round (circles, iemh105 from Drive) · new chapter: 15 sections, 17 own figures generated from exact circle coordinates (7 `ng-figure` with pins, construction `ng-steps`, 3 `ng-draw`, `ng-derive` Theorem 9), two living graphs (radius along the bisector, chord vs distance), Sheets page (angle at the centre; broken-plate radius; Brahmagupta's cyclic kite), 27 questions, 15 cards, 20 new dictionary terms + 1 sense, 3 timeline events, recipe iemh105 14/14 sections · next: maths ch-06 Perimeter and Area (iemh106)
+- 2026-12-14 20:55 UTC · Class 9 · maths ch-06 Measuring Space: Perimeter and Area (iemh106 from Drive) · new chapter: 16 sections, 14 own figures (5 `ng-figure` with pins, 3 `ng-steps`, 2 `ng-draw`), two living graphs (stagger by lane; rectangles of fixed perimeter), 8 `ng-numerical`, 2 `ng-derive`, Sheets page (A = πr² derivation; rope round the Earth; school-track stagger), 2 discovery cards, 27 questions, 13 cards, 13 new dictionary terms + 3 senses, 3 timeline events, recipe iemh106 15/15 sections (and the missing ch-05 recipe row added) · next: maths ch-07 Probability (iemh107)

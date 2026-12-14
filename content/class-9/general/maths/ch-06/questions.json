@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The circumference of a circle is 88 cm. Its radius is (use $\\pi=\\tfrac{22}{7}$)",
+  "options": [
+   "7 cm",
+   "14 cm",
+   "28 cm",
+   "44 cm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $2\\pi r=88$, so $r=\\dfrac{88\\times7}{44}=14$ cm.",
+  "stars": 3,
+  "topic": "Circumference",
+  "hint": "Write $2\\pi r=88$ and solve for $r$.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The circumferences of two circles are in the ratio 3 : 2. The ratio of their areas is",
+  "options": [
+   "3 : 2",
+   "6 : 4",
+   "9 : 4",
+   "27 : 8"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Radii are in the ratio 3 : 2, so areas ($\\pi r^2$) are in the ratio $3^2:2^2=9:4$.",
+  "stars": 2,
+  "topic": "Ratios of circles",
+  "hint": "Circumference follows $r$; area follows $r^2$.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which statement about $\\pi$ is true?",
+  "options": [
+   "$\\pi=\\tfrac{22}{7}$ exactly",
+   "$\\pi=3.14$ exactly",
+   "$\\pi$ is irrational",
+   "$\\pi=\\tfrac{355}{113}$ exactly"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The digits of $\\pi$ never end or repeat, so no fraction equals it; $\\tfrac{22}{7}$, 3.14 and $\\tfrac{355}{113}$ are approximations.",
+  "stars": 2,
+  "topic": "π is irrational",
+  "hint": "Can a fraction have endless digits that never repeat?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "An arc of a circle of radius 21 cm subtends $60^\\circ$ at the centre. Its length is (use $\\pi=\\tfrac{22}{7}$)",
+  "options": [
+   "11 cm",
+   "22 cm",
+   "44 cm",
+   "66 cm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $l=2\\times\\tfrac{22}{7}\\times21\\times\\tfrac{60}{360}=132\\times\\tfrac16=22$ cm.",
+  "stars": 3,
+  "topic": "Arc length",
+  "hint": "What fraction of the whole turn is $60^\\circ$?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The area of a triangle with sides 6 cm, 8 cm and 10 cm is",
+  "options": [
+   "24 cm²",
+   "30 cm²",
+   "40 cm²",
+   "48 cm²"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $s=12$, area $=\\sqrt{12\\times6\\times4\\times2}=\\sqrt{576}=24$ cm². (Also a right triangle: $\\tfrac12\\times6\\times8=24$.)",
+  "stars": 3,
+  "topic": "Heron's formula",
+  "hint": "Find $s$ first.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "AD is a median of $\\triangle ABC$ and area($\\triangle ABC$) = 30 cm². Area($\\triangle ABD$) is",
+  "options": [
+   "10 cm²",
+   "15 cm²",
+   "20 cm²",
+   "30 cm²"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A median divides a triangle into two triangles of equal area: $30\\div2=15$ cm².",
+  "stars": 2,
+  "topic": "Median theorem",
+  "hint": "What does a median do to the area?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Of all rectangles with perimeter 36 cm, the one with the largest area has area",
+  "options": [
+   "72 cm²",
+   "80 cm²",
+   "81 cm²",
+   "324 cm²"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The largest is the square of side $36\\div4=9$ cm: area 81 cm².",
+  "stars": 2,
+  "topic": "Largest rectangle",
+  "hint": "Which rectangle shape encloses the most area?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A sector has angle $72^\\circ$. What fraction of the circle's area is it?",
+  "options": [
+   "$\\tfrac14$",
+   "$\\tfrac15$",
+   "$\\tfrac16$",
+   "$\\tfrac{1}{72}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\tfrac{72}{360}=\\tfrac15$.",
+  "stars": 2,
+  "topic": "Sector",
+  "hint": "Divide the angle by 360.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If the radius of a circle is doubled, its area becomes",
+  "options": [
+   "the same",
+   "2 times",
+   "4 times",
+   "8 times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\pi(2r)^2=4\\pi r^2$.",
+  "stars": 2,
+  "topic": "Area of a circle",
+  "hint": "Square the new radius.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Between two neighbouring lanes, the stagger for one semicircular bend is the same on a small track and on a large one.<br>**Reason (R):** One lane further out, a semicircular bend is longer by $\\pi(r+w)-\\pi r=\\pi w$, which does not contain $r$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The extra length per bend is $\\pi w$ for any radius $r$ (R), so the stagger does not depend on the track's size (A).",
+  "stars": 2,
+  "topic": "Stagger",
+  "hint": "Does $r$ survive the subtraction?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Two parallelograms with sides 5 cm and 4 cm always have equal areas.<br>**Reason (R):** The area of a parallelogram is base × perpendicular height.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true. A is false: squashing a parallelogram keeps its sides but lowers its height, so the areas can differ.",
+  "stars": 2,
+  "topic": "Area of a parallelogram",
+  "hint": "Hinge a frame of sticks: what changes?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A semicircular disc of radius $r$ has area $\\tfrac12\\pi r^2$.<br>**Reason (R):** A diameter divides a circle into two parts that fit exactly on each other when folded along it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Folding (reflection symmetry) shows the two halves are equal (R), so each is half of $\\pi r^2$ (A).",
+  "stars": 2,
+  "topic": "Symmetry and area",
+  "hint": "Fold the circle along a diameter.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The wheels of a car have diameter 70 cm. How many complete turns does each wheel make on a journey of 1.1 km? (Use $\\pi=\\tfrac{22}{7}$.)",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $d=70$ cm, distance $=1.1$ km $=110\\,000$ cm.<br>**To find:** number of turns.\n\n<u>One turn</u> $=\\pi d=\\tfrac{22}{7}\\times70=220$ cm\n\nTurns $=\\dfrac{110\\,000}{220}$\n\n$\\boxed{500\\text{ turns}}$\n\n:::tip Your answer must contain\n- km changed to cm\n- distance in one turn $=\\pi d$\n:::\n\n**Marks are lost for:** using $2\\pi d$, or leaving the distance in km.",
+  "scheme": [
+   {
+    "step": "One turn $=\\pi d=220$ cm, distance in cm",
+    "marks": 1
+   },
+   {
+    "step": "$110\\,000\\div220=500$ turns",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Wheel turns",
+  "hint": "One turn moves the car one circumference.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The sides of a triangle are in the ratio 5 : 12 : 13 and its perimeter is 60 cm. Find its area.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** sides $5x,12x,13x$, perimeter 60 cm.<br>**To find:** area.\n\n$30x=60$, so $x=2$: sides 10, 24, 26 cm. $s=30$ cm.\n\nArea $=\\sqrt{30\\times20\\times6\\times4}=\\sqrt{14\\,400}$\n\n$\\boxed{120\\text{ cm}^2}$\n\n<mark>Check: $10^2+24^2=26^2$, so it is right-angled and $\\tfrac12\\times10\\times24=120$ ✓</mark>\n\n:::tip Your answer must contain\n- the three sides found from the ratio\n- $s$ and the four factors under the root\n:::\n\n**Marks are lost for:** putting the ratio numbers 5, 12, 13 straight into Heron's formula.",
+  "scheme": [
+   {
+    "step": "Sides 10, 24, 26 cm and $s=30$",
+    "marks": 1
+   },
+   {
+    "step": "Area $=120$ cm²",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Heron's formula",
+  "hint": "Let the sides be $5x$, $12x$, $13x$.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "AD is a median of $\\triangle ABC$. Prove that area($\\triangle ABD$) = area($\\triangle ACD$).",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** D is the midpoint of BC.<br>**To prove:** area($\\triangle ABD$) = area($\\triangle ACD$).\n\n<figure class=\"fig\"><svg viewBox=\"0 0 270 186\" role=\"img\" aria-label=\"Triangle ABC with median AD to the midpoint D of BC; triangles ABD and ACD have the same base length and the same height\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M110,30 L40,160 L140,160 Z\" fill=\"#E0B400\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M110,30 L40,160 L240,160 Z\" stroke-width=\"2\"/><path d=\"M110,30 L140,160\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M110,30 V160\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M110,152 H118 V160\" stroke-width=\"1\"/><path d=\"M88,165 l4,-10 M92,165 l4,-10 M188,165 l4,-10 M192,165 l4,-10\" stroke-width=\"1\"/><circle cx=\"140\" cy=\"160\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"110\" y=\"20\">A</text><text x=\"30\" y=\"172\">B</text><text x=\"250\" y=\"172\">C</text><text x=\"140\" y=\"178\">D</text><text x=\"103\" y=\"84\">h</text></g></svg><figcaption>Both triangles have the same height h from A.</figcaption></figure>\n\nDraw the height $h$ from A to BC; it is the <u>same height</u> for both triangles.\n\narea($\\triangle ABD$) $=\\tfrac12\\times BD\\times h$, area($\\triangle ACD$) $=\\tfrac12\\times DC\\times h$\n\n<mark>BD = DC (D is the midpoint)</mark>, so the two areas are equal. $\\blacksquare$\n\n:::tip Your answer must contain\n- the common height from A\n- BD = DC stated with its reason\n:::\n\n**Marks are lost for:** claiming the two triangles are congruent (they usually are not).",
+  "scheme": [
+   {
+    "step": "Common height $h$ and both areas as $\\tfrac12\\times$ base $\\times h$",
+    "marks": 1
+   },
+   {
+    "step": "BD = DC, so the areas are equal",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Median theorem",
+  "hint": "Which height do the two triangles share?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A rhombus has area 96 cm² and one diagonal 12 cm. Find the other diagonal and the perimeter of the rhombus.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** area 96 cm², $d_1=12$ cm.<br>**To find:** $d_2$ and the perimeter.\n\nArea of a rhombus $=\\tfrac12d_1d_2$: $\\tfrac12\\times12\\times d_2=96$, so $d_2=16$ cm.\n\nThe diagonals bisect each other at right angles: half-diagonals 6 and 8 cm, so a side is $\\sqrt{6^2+8^2}=10$ cm.\n\n$\\boxed{d_2=16\\text{ cm, perimeter }40\\text{ cm}}$\n\n:::tip Your answer must contain\n- area $=\\tfrac12d_1d_2$\n- the right triangle with the half-diagonals\n:::\n\n**Marks are lost for:** using the whole diagonals 12 and 16 in the Baudhāyana–Pythagoras theorem.",
+  "scheme": [
+   {
+    "step": "$d_2=16$ cm from $\\tfrac12d_1d_2=96$",
+    "marks": 1
+   },
+   {
+    "step": "Side 10 cm, perimeter 40 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Rhombus",
+  "hint": "The diagonals of a rhombus cut each other in half at right angles.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find the perimeter of a sector of a circle of radius 21 cm whose angle is $60^\\circ$. (Use $\\pi=\\tfrac{22}{7}$.)",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $r=21$ cm, $\\theta=60^\\circ$.<br>**To find:** perimeter of the sector.\n\nArc $=2\\times\\tfrac{22}{7}\\times21\\times\\tfrac{60}{360}=22$ cm\n\nPerimeter $=$ arc $+$ <u>two radii</u> $=22+42$\n\n$\\boxed{64\\text{ cm}}$\n\n:::tip Your answer must contain\n- the arc as $\\tfrac{60}{360}$ of $2\\pi r$\n- the two radii added\n:::\n\n**Marks are lost for:** giving only the arc (22 cm).",
+  "scheme": [
+   {
+    "step": "Arc $=22$ cm",
+    "marks": 1
+   },
+   {
+    "step": "Perimeter $=22+42=64$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Perimeter of a sector",
+  "hint": "A sector's edge is an arc and two straight radii.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The sides of a triangular plot are in the ratio 5 : 6 : 7 and its perimeter is 54 m. Find its area, leaving the answer in surd form and also correct to one decimal place.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Given:** sides $5x,6x,7x$, perimeter 54 m.<br>**To find:** area.\n\n$18x=54$, $x=3$: sides 15, 18, 21 m.\n\n$s=\\tfrac12(15+18+21)=27$ m; $s-a=12$, $s-b=9$, $s-c=6$\n\nArea $=\\sqrt{27\\times12\\times9\\times6}=\\sqrt{17\\,496}$\n\n$=\\sqrt{54^2\\times6}=54\\sqrt6$\n\n$\\boxed{54\\sqrt6\\approx132.3\\text{ m}^2}$\n\n:::tip Your answer must contain\n- the sides from the ratio\n- <u>$s$</u> and all four factors\n- the surd simplified\n:::\n\n**Marks are lost for:** a wrong $s$ (using the whole perimeter) or an unsimplified root.",
+  "scheme": [
+   {
+    "step": "Sides 15, 18, 21 m",
+    "marks": 1
+   },
+   {
+    "step": "$s=27$; factors 12, 9, 6",
+    "marks": 1
+   },
+   {
+    "step": "Area $=54\\sqrt6\\approx132.3$ m²",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Heron's formula",
+  "hint": "Find $x$ from the perimeter, then $s$.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A trapezium has parallel sides 30 cm and 18 cm, and its two non-parallel sides are each 10 cm. Find its area.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Given:** parallel sides 30 and 18 cm, slant sides 10 cm.<br>**To find:** area.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 260 120\" role=\"img\" aria-label=\"Trapezium with parallel sides 30 and 18 and slant sides 10; the height splits off 6 at each end\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,100 L240,100 L196,30 L64,30 Z\" stroke-width=\"2\"/><path d=\"M64,30 V100 M196,30 V100\" stroke-dasharray=\"4 3\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"130\" y=\"116\">30 cm</text><text x=\"130\" y=\"22\">18 cm</text><text x=\"30\" y=\"60\">10</text><text x=\"230\" y=\"60\">10</text><text x=\"42\" y=\"94\">6</text><text x=\"218\" y=\"94\">6</text><text x=\"76\" y=\"70\">h</text></g></svg><figcaption>Heights from the short side cut off 6 cm at each end.</figcaption></figure>\n\nThe two heights cut the long side into $6+18+6$, since $\\tfrac{30-18}{2}=6$.\n\nHeight: $h=\\sqrt{10^2-6^2}=8$ cm\n\nArea $=\\tfrac12(30+18)\\times8$\n\n$\\boxed{192\\text{ cm}^2}$\n\n:::tip Your answer must contain\n- the figure with the two heights\n- $h$ by the <u>Baudhāyana–Pythagoras theorem</u>\n- $\\tfrac12(a+b)h$\n:::\n\n**Marks are lost for:** taking the slant side 10 cm as the height.",
+  "scheme": [
+   {
+    "step": "Figure; overhang $6$ cm each side",
+    "marks": 1
+   },
+   {
+    "step": "$h=8$ cm",
+    "marks": 1
+   },
+   {
+    "step": "Area $=192$ cm²",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Trapezium",
+  "hint": "Drop heights from both ends of the short side.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The minute hand of a clock is 14 cm long. Find (i) the area swept by it in 20 minutes and (ii) the distance its tip moves in that time. (Use $\\pi=\\tfrac{22}{7}$.)",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Given:** $r=14$ cm, 20 minutes.<br>**To find:** area swept, distance moved by the tip.\n\nIn 60 minutes the hand turns $360^\\circ$, so in 20 minutes <mark>$\\theta=120^\\circ$</mark>.\n\n(i) Area $=\\tfrac{22}{7}\\times14^2\\times\\tfrac{120}{360}=\\tfrac{616}{3}$\n\n$\\boxed{\\approx205.33\\text{ cm}^2}$\n\n(ii) Arc $=2\\times\\tfrac{22}{7}\\times14\\times\\tfrac13=\\tfrac{88}{3}$\n\n$\\boxed{\\approx29.33\\text{ cm}}$\n\n:::tip Your answer must contain\n- the angle turned in 20 minutes\n- sector area and arc length, each with its unit\n:::\n\n**Marks are lost for:** taking $20^\\circ$ for 20 minutes.",
+  "scheme": [
+   {
+    "step": "$\\theta=120^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "Area $\\approx205.33$ cm²",
+    "marks": 1
+   },
+   {
+    "step": "Arc $\\approx29.33$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Sector and arc",
+  "hint": "How many degrees does the minute hand turn in one minute?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the areas of the minor and major segments. (Use $\\pi=3.14$.)",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Given:** $r=10$ cm, $\\theta=90^\\circ$.<br>**To find:** minor and major segments.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 310 200\" role=\"img\" aria-label=\"A circle with sector OAB and, shaded darker, the segment between chord AB and the arc\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M110,110 L185.2,82.6 L96.1,31.2 Z\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"/><path d=\"M185.2,82.6 A80,80 0 0 0 96.1,31.2 Z\" fill=\"#E0B400\" fill-opacity=\"0.4\" stroke=\"none\"/><circle cx=\"110\" cy=\"110\" r=\"80\" class=\"u\"/><path d=\"M185.2,82.6 L110,110 L96.1,31.2\" stroke-width=\"2\"/><path d=\"M185.2,82.6 L96.1,31.2\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"110\" cy=\"110\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"185.2\" cy=\"82.6\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"96.1\" cy=\"31.2\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M126.9,103.8 A18,18 0 0 0 106.9,92.3\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"200.5\" y=\"82.5\">A</text><text x=\"94\" y=\"17.4\">B</text><text x=\"104\" y=\"128\">O</text><text x=\"124\" y=\"89.8\">θ</text><text x=\"212\" y=\"150\" text-anchor=\"start\">sector OAB =</text><text x=\"212\" y=\"166\" text-anchor=\"start\">triangle OAB</text><text x=\"212\" y=\"182\" text-anchor=\"start\">+ segment</text></g></svg><figcaption>Minor segment = sector OAB − triangle OAB.</figcaption></figure>\n\nSector $=3.14\\times100\\times\\tfrac{90}{360}=78.5$ cm²\n\nTriangle OAB $=\\tfrac12\\times10\\times10=50$ cm² (right angle at O)\n\nMinor segment $=78.5-50=28.5$ cm²\n\nMajor segment $=3.14\\times100-28.5$\n\n$\\boxed{\\text{minor }28.5\\text{ cm}^2,\\ \\text{major }285.5\\text{ cm}^2}$\n\n:::tip Your answer must contain\n- <u>segment = sector − triangle</u>\n- major = whole circle − minor\n:::\n\n**Marks are lost for:** giving the sector (78.5 cm²) as the segment.",
+  "scheme": [
+   {
+    "step": "Sector 78.5 cm² and triangle 50 cm²",
+    "marks": 1
+   },
+   {
+    "step": "Minor segment 28.5 cm²",
+    "marks": 1
+   },
+   {
+    "step": "Major segment 285.5 cm²",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Segments",
+  "hint": "Take the triangle away from the sector.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Two circles, each of radius 6 cm, are drawn so that each passes through the centre of the other. Find the perimeter of the figure formed by their outer boundary. (Use $\\pi=3.14$.)",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Given:** $r=6$ cm; centres A, B; the circles meet at C and D.<br>**To find:** length of the outer boundary.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Two equal circles with centres A and B, each passing through the other centre; they cross at C and D\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M160,48 A60,60 0 1 0 160,152\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M160,48 A60,60 0 1 1 160,152\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M160,48 A60,60 0 0 1 160,152 M160,48 A60,60 0 0 0 160,152\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><path d=\"M130,100 L190,100 L160,48 Z M130,100 L160,152 L190,100\" stroke-width=\"1.2\" class=\"u\"/><circle cx=\"130\" cy=\"100\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"100\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"160\" cy=\"48\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"160\" cy=\"152\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"120\" y=\"104\">A</text><text x=\"201\" y=\"104\">B</text><text x=\"160\" y=\"40\">C</text><text x=\"160\" y=\"170\">D</text><text x=\"160\" y=\"95\">r</text></g></svg><figcaption>Triangle ABC is equilateral.</figcaption></figure>\n\nAB = AC = BC = 6 cm (radii), so $\\triangle ABC$ is equilateral and $\\angle CAB=60^\\circ$; similarly $\\angle DAB=60^\\circ$, so <mark>$\\angle CAD=120^\\circ$</mark>.\n\nThe hidden arc is $\\tfrac13$ of each circle, the outer arc $\\tfrac23$.\n\nPerimeter $=2\\times\\tfrac23\\times2\\pi r=\\tfrac{8\\pi r}{3}=16\\pi$\n\n$\\boxed{\\approx50.24\\text{ cm}}$\n\n:::tip Your answer must contain\n- the equilateral triangle and $120^\\circ$\n- the fraction $\\tfrac23$ of each circle\n:::\n\n**Marks are lost for:** adding two whole circumferences.",
+  "scheme": [
+   {
+    "step": "Equilateral triangle, $\\angle CAD=120^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "Outer arc $=\\tfrac23$ of each circle",
+    "marks": 1
+   },
+   {
+    "step": "Perimeter $=16\\pi\\approx50.24$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Arcs",
+  "hint": "Join A, B and C: what kind of triangle is it?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "A 400 m track has two straights of 84.39 m and two semicircular bends. On the bends the inside edge has radius 36.5 m, each lane is 1.22 m wide, and a runner is taken to run 0.3 m outside the inside edge of her lane. (i) Show that one lap of lane 1 is 400 m. (ii) Find one lap of lane 3. (iii) Find the stagger needed for lane 3 in a one-lap race. (iv) Would a smaller track with tighter bends need a smaller stagger per bend? Give a reason. (Use $\\pi=3.1416$.)",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Given:** straights $2\\times84.39=168.78$ m; lane 1 running radius $36.5+0.3=36.8$ m; lane width 1.22 m.<br>**To find:** the laps, the stagger, and the effect of tighter bends.\n\n**(i)** The two bends make one circle:\n\n$168.78+2\\times3.1416\\times36.8$\n\n$=168.78+231.22=400$ m ✓\n\n**(ii)** Lane 3 is two lanes out: radius $36.8+2\\times1.22=39.24$ m.\n\n$2\\pi\\times39.24\\approx246.55$ m\n\nLap $\\approx168.78+246.55=415.33$ m\n\n**(iii)** Stagger $=415.33-400$\n\n$=2\\pi\\times2.44$\n\n$\\boxed{\\approx15.33\\text{ m}}$\n\n**(iv)** No. One lane out, a bend of radius $r$ grows from $\\pi r$ to $\\pi(r+w)$: the extra is <mark>$\\pi w$, which does not contain $r$</mark>. Only the lane width and the number of bends matter.\n\n:::tip Your answer must contain\n- the two bends treated as one circle\n- lane 3 radius $36.8+2\\times1.22$\n- the stagger as a difference, with the reason $r$ cancels\n:::\n\n**Marks are lost for:** adding the extra width to the straights too.",
+  "scheme": [
+   {
+    "step": "(i) $168.78+231.22=400$ m",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Radius 39.24 m",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Lap $\\approx415.33$ m",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Stagger $\\approx15.33$ m",
+    "marks": 1
+   },
+   {
+    "step": "(iv) Extra per bend $\\pi w$ does not depend on $r$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Stagger",
+  "hint": "Only the bends differ between lanes.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "Baudhāyana squared a rectangle ABCD (AD = $a$, AB = $b$, $a>b$): E on AD with AE = $b$, F the midpoint of ED, square AFGH with H on AB produced, an arc with centre H through A cutting BC at K, and P on GH with KP ∥ AH. (i) Show that AF $=\\tfrac{a+b}{2}$ and BH $=\\tfrac{a-b}{2}$. (ii) Prove that the square on HP has area $ab$. (iii) For a rectangle 9 m by 4 m, find HK, BH and the side of the equal square.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Given:** the construction; **To prove:** $HP^2=ab$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 280 196\" role=\"img\" aria-label=\"Baudhayana squaring a rectangle ABCD: the square HPQS has the same area\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g><path d=\"M40,170 L216,170 L216,126 L40,126 Z\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"32\" y=\"182\">A</text><text x=\"224\" y=\"182\">D</text><text x=\"31\" y=\"130\">B</text><text x=\"225\" y=\"130\">C</text><text x=\"196\" y=\"186\">AD = a</text><text x=\"232\" y=\"154\" text-anchor=\"start\">AB = b</text></g></g><g><circle cx=\"84\" cy=\"170\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"170\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"84\" y=\"184\">E</text><text x=\"150\" y=\"184\">F</text></g></g><g><path d=\"M40,170 L150,170 L150,60 L40,60 Z\" stroke-dasharray=\"5 4\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"159\" y=\"58\">G</text><text x=\"31\" y=\"64\">H</text></g></g><g><path d=\"M40,170 A110,110 0 0 0 150,60\" class=\"u\"/><circle cx=\"128\" cy=\"126\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"137\" y=\"120\">K</text></g></g><g><path d=\"M128,126 L128,60\" stroke-dasharray=\"3 3\"/><path d=\"M40,60 L128,126\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"128\" y=\"54\">P</text></g></g><g><path d=\"M40,60 L128,60 L128,148 L40,148 Z\" fill=\"#E0B400\" fill-opacity=\"0.3\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"137\" y=\"160\">Q</text><text x=\"31\" y=\"152\">S</text></g></g></svg><figcaption>Rectangle ABCD and the square HPQS of equal area.</figcaption></figure>\n\n**(i)** ED $=a-b$, so EF $=\\tfrac{a-b}{2}$ and AF $=b+\\tfrac{a-b}{2}=\\tfrac{a+b}{2}$.\n\nAH $=$ AF (sides of a square), so BH $=$ AH $-$ AB $=\\tfrac{a+b}{2}-b=\\tfrac{a-b}{2}$.\n\n**(ii)** HK $=$ HA $=\\tfrac{a+b}{2}$ (radii of the arc). In right $\\triangle HBK$ (angle B $=90^\\circ$), and HP $=$ BK:\n\n$$HP^2=HK^2-BH^2$$\n$$=\\left(\\tfrac{a+b}{2}\\right)^2-\\left(\\tfrac{a-b}{2}\\right)^2$$\n$$=\\tfrac{4ab}{4}=ab$$\n\n<mark>So the square on HP has the area of the rectangle.</mark>\n\n**(iii)** HK $=\\tfrac{13}{2}=6.5$ m, BH $=\\tfrac52=2.5$ m.\n\n$HP=\\sqrt{6.5^2-2.5^2}=\\sqrt{36}$\n\n$\\boxed{6\\text{ m}}$, and indeed $6^2=36=9\\times4$ ✓\n\n:::tip Your answer must contain\n- HK as a radius equal to AH\n- the right angle at B and the <u>Baudhāyana–Pythagoras theorem</u>\n- the identity $\\left(\\tfrac{a+b}{2}\\right)^2-\\left(\\tfrac{a-b}{2}\\right)^2=ab$\n:::\n\n**Marks are lost for:** taking HP = HK (HK is the slanting side).",
+  "scheme": [
+   {
+    "step": "(i) AF $=\\tfrac{a+b}{2}$",
+    "marks": 1
+   },
+   {
+    "step": "(i) BH $=\\tfrac{a-b}{2}$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $HP^2=HK^2-BH^2$ with reasons",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Simplifies to $ab$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) HK 6.5 m, BH 2.5 m, side 6 m",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "First principles: squaring a rectangle",
+  "hint": "Which segments are radii of the arc?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Explain, with a figure, why a circle of radius $r$ has area $\\pi r^2$. (ii) A circular park has a boundary 132 m long. Find its area. (iii) A path 3.5 m wide is laid all round the outside of the park. Find the area of the path and the cost of paving it at ₹40 per m². (Use $\\pi=\\tfrac{22}{7}$.)",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i)** Cut the circle into many equal slices and lay them head to tail.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 320 244\" role=\"img\" aria-label=\"A circle cut into 12 equal slices; the slices laid head to tail make a shape close to a parallelogram\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g><path d=\"M160,62 L210,62 A50,50 0 0 0 203.3,37 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L203.3,37 A50,50 0 0 0 185,18.7 Z\" stroke-width=\"1\"/><path d=\"M160,62 L185,18.7 A50,50 0 0 0 160,12 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L160,12 A50,50 0 0 0 135,18.7 Z\" stroke-width=\"1\"/><path d=\"M160,62 L135,18.7 A50,50 0 0 0 116.7,37 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L116.7,37 A50,50 0 0 0 110,62 Z\" stroke-width=\"1\"/><path d=\"M160,62 L110,62 A50,50 0 0 0 116.7,87 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L116.7,87 A50,50 0 0 0 135,105.3 Z\" stroke-width=\"1\"/><path d=\"M160,62 L135,105.3 A50,50 0 0 0 160,112 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L160,112 A50,50 0 0 0 185,105.3 Z\" stroke-width=\"1\"/><path d=\"M160,62 L185,105.3 A50,50 0 0 0 203.3,87 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M160,62 L203.3,87 A50,50 0 0 0 210,62 Z\" stroke-width=\"1\"/><circle cx=\"160\" cy=\"62\" r=\"50\" class=\"u\" stroke-width=\"2\"/></g><g><path d=\"M82.9,135 L70,183.3 A50,50 0 0 0 95.9,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M95.9,185 L82.9,136.7 A50,50 0 0 1 108.8,136.7 Z\" stroke-width=\"1\"/><path d=\"M108.8,135 L95.9,183.3 A50,50 0 0 0 121.8,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M121.8,185 L108.8,136.7 A50,50 0 0 1 134.7,136.7 Z\" stroke-width=\"1\"/><path d=\"M134.7,135 L121.8,183.3 A50,50 0 0 0 147.6,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M147.6,185 L134.7,136.7 A50,50 0 0 1 160.6,136.7 Z\" stroke-width=\"1\"/><path d=\"M160.6,135 L147.6,183.3 A50,50 0 0 0 173.5,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M173.5,185 L160.6,136.7 A50,50 0 0 1 186.5,136.7 Z\" stroke-width=\"1\"/><path d=\"M186.5,135 L173.5,183.3 A50,50 0 0 0 199.4,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M199.4,185 L186.5,136.7 A50,50 0 0 1 212.4,136.7 Z\" stroke-width=\"1\"/><path d=\"M212.4,135 L199.4,183.3 A50,50 0 0 0 225.3,183.3 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M225.3,185 L212.4,136.7 A50,50 0 0 1 238.2,136.7 Z\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"64\" y=\"165\" text-anchor=\"end\">r</text><text x=\"154.1\" y=\"203\">base ≈ half of 2πr = πr</text></g></g><g><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"160\" y=\"232\">area ≈ base × height = πr × r = πr²</text></g></g></svg><figcaption>The slices make a near-parallelogram.</figcaption></figure>\n\nEach long edge is half the circumference, $\\pi r$; the height is the radius $r$. Thinner slices make it a parallelogram, so <mark>area $=\\pi r\\times r=\\pi r^2$</mark>.\n\n**(ii) Given:** $C=132$ m. $r=\\dfrac{132\\times7}{44}=21$ m.\n\nArea $=\\tfrac{22}{7}\\times21^2=1386$ m²\n\n**(iii)** Outer radius $=21+3.5=24.5$ m.\n\nPath $=\\tfrac{22}{7}(24.5^2-21^2)$\n\n$=\\tfrac{22}{7}\\times159.25=500.5$ m²\n\nCost $=500.5\\times40$\n\n$\\boxed{\\text{path }500.5\\text{ m}^2,\\ \\text{cost ₹}20\\,020}$\n\n:::tip Your answer must contain\n- the slice figure with base $\\pi r$ and height $r$\n- $r$ from the circumference first\n- the path as <u>outer circle − inner circle</u>\n:::\n\n**Marks are lost for:** using $3.5$ m as the outer radius, or $(24.5-21)^2$.",
+  "scheme": [
+   {
+    "step": "(i) Slices: base $\\pi r$, height $r$, area $\\pi r^2$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $r=21$ m",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Area 1386 m²",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Path 500.5 m²",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Cost ₹20 020",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Area of a circle",
+  "hint": "Find the radius from the boundary length first.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Windscreen wipers.** A car has two wipers that do not overlap. Each blade is 21 cm long and sweeps through $120^\\circ$. (Use $\\pi=\\tfrac{22}{7}$.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What shape does one blade sweep, and what fraction of a circle is it?",
+    "marks": 1,
+    "model_answer": "A sector; $\\tfrac{120}{360}=\\tfrac13$ of a circle.",
+    "scheme": [
+     {
+      "step": "Sector, $\\tfrac13$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the area cleaned by one blade in one sweep.",
+    "marks": 1,
+    "model_answer": "$\\tfrac{22}{7}\\times21^2\\times\\tfrac13=462$ cm².",
+    "scheme": [
+     {
+      "step": "462 cm²",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the total area cleaned by both blades in one sweep. **OR** Find the length of the arc traced by the tip of one blade.",
+    "marks": 2,
+    "model_answer": "$2\\times462=924$ cm².<br>**OR:** $2\\times\\tfrac{22}{7}\\times21\\times\\tfrac13=44$ cm.",
+    "scheme": [
+     {
+      "step": "Doubling (OR: arc as $\\tfrac13$ of $2\\pi r$)",
+      "marks": 1
+     },
+     {
+      "step": "924 cm² (OR: 44 cm)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** A <u>sector</u> with angle $120^\\circ$: $\\tfrac{120}{360}=\\tfrac13$ of a circle.\n\n**(ii)** Area $=\\tfrac{22}{7}\\times21^2\\times\\tfrac13$\n\n$=462$ cm²\n\n**(iii)** Both blades: $2\\times462$\n\n$\\boxed{924\\text{ cm}^2}$\n\n**OR:** arc $=2\\times\\tfrac{22}{7}\\times21\\times\\tfrac13$\n\n$\\boxed{44\\text{ cm}}$\n\n:::tip Your answer must contain\n- the sector fraction $\\tfrac13$\n- units cm² for areas, cm for the arc\n:::\n\n**Marks are lost for:** using the diameter 42 cm as the radius.",
+  "stars": 2,
+  "topic": "Sector",
+  "hint": "Each blade turns about its fixed end like a radius.",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A triangular field.** A farmer measures the three sides of a triangular field with a tape: 26 m, 28 m and 30 m. No angle is known.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the semi-perimeter of the field.",
+    "marks": 1,
+    "model_answer": "$s=\\tfrac12(26+28+30)=42$ m.",
+    "scheme": [
+     {
+      "step": "$s=42$ m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the area of the field by Heron's formula.",
+    "marks": 2,
+    "model_answer": "$\\sqrt{42\\times16\\times14\\times12}=\\sqrt{112\\,896}=336$ m².",
+    "scheme": [
+     {
+      "step": "Factors 16, 14, 12",
+      "marks": 1
+     },
+     {
+      "step": "Area 336 m²",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "She divides it into two plots of equal area by a straight fence from one corner. Where does the fence end, and what is each plot's area? **OR** What does fencing the whole field cost at ₹15 per metre?",
+    "marks": 1,
+    "model_answer": "At the midpoint of the opposite side (a median): 168 m² each.<br>**OR:** perimeter 84 m, cost ₹1260.",
+    "scheme": [
+     {
+      "step": "Median, 168 m² each (OR: ₹1260)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** $s=\\tfrac12(26+28+30)=42$ m\n\n**(ii)** $s-a=16$, $s-b=14$, $s-c=12$\n\nArea $=\\sqrt{42\\times16\\times14\\times12}=\\sqrt{112\\,896}$\n\n$\\boxed{336\\text{ m}^2}$\n\n**(iii)** A fence to the <u>midpoint of the opposite side</u> is a median, which halves the area: <mark>168 m² each</mark>.\n\n**OR:** perimeter $=84$ m, cost $=84\\times15=$ ₹1260.\n\n:::tip Your answer must contain\n- $s$ before the root\n- the median for equal halves\n:::\n\n**Marks are lost for:** putting the perimeter (84) in place of $s$.",
+  "stars": 3,
+  "topic": "Heron's formula",
+  "hint": "Three sides and no height: which formula needs only sides?",
+  "label": "NCERT-based",
+  "chapter": "ch-06",
+  "id": "maths9-06-q27"
+ }
+]

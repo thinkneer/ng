@@ -446,6 +446,91 @@
    "card": true
   }
  ],
+ "maths/ch-06": [
+  {
+   "id": "pi-words",
+   "title": "The digits of π",
+   "trick": "**\"May I have a large container of coffee?\"**",
+   "meaning": [
+    "Count the letters of each word: 3, 1, 4, 1, 5, 9, 2, 6, so π ≈ 3.1415926."
+   ],
+   "prompt": "Which sentence gives the first eight digits of π, and how?"
+  },
+  {
+   "id": "fraction-of-turn",
+   "title": "Arc and sector in one idea",
+   "trick": "**Fraction of the turn**",
+   "meaning": [
+    "Any part of a circle cut off by an angle θ at the centre is $\\tfrac{\\theta}{360}$ of the whole: of $2\\pi r$ for its arc, of $\\pi r^2$ for its sector."
+   ],
+   "prompt": "How do you get the length of an arc or the area of a sector from the whole circle?"
+  },
+  {
+   "id": "stagger-rule",
+   "title": "The stagger rule",
+   "trick": "**Pi times the width, per bend, per lane.**",
+   "meaning": [
+    "Each lane outward adds $\\pi w$ for every semicircular bend in the race, whatever the bend's radius."
+   ],
+   "prompt": "What decides the stagger between two neighbouring lanes?"
+  },
+  {
+   "id": "heron-s-minus",
+   "title": "Heron in four words",
+   "trick": "**S, then S minus each.**",
+   "meaning": [
+    "Find the semi-perimeter $s$, then multiply $s$ by $s-a$, $s-b$, $s-c$ and take the square root."
+   ],
+   "prompt": "What are the steps of Heron's formula?"
+  },
+  {
+   "id": "heron-recall",
+   "title": "Heron's formula",
+   "trick": "**S, then S minus each.**",
+   "meaning": [
+    "$s=\\tfrac12(a+b+c)$, then area $=\\sqrt{s(s-a)(s-b)(s-c)}$."
+   ],
+   "prompt": "What are the steps of Heron's formula?"
+  },
+  {
+   "id": "same-letters-same-places",
+   "title": "Reading a similarity statement",
+   "trick": "**Same place, same partner**",
+   "meaning": [
+    "In $\\triangle ABC\\sim\\triangle PQR$ the 1st letters match, the 2nd letters match, the 3rd letters match. Read sides off the statement: $AB$ with $PQ$, $BC$ with $QR$, $AC$ with $PR$."
+   ],
+   "prompt": "In triangle ABC ~ triangle PQR, which side corresponds to BC?"
+  },
+  {
+   "id": "aa-is-enough",
+   "title": "The quickest similarity test",
+   "trick": "**Two angles and you are done**",
+   "meaning": [
+    "Find two pairs of equal angles (common angle, vertically opposite angles, alternate angles with parallel lines, right angles) and write \"by AA similarity\"."
+   ],
+   "prompt": "What is the least you must show to prove two triangles similar by angles?"
+  },
+  {
+   "id": "decreasing-is-negative",
+   "title": "Signs in rate questions",
+   "trick": "**Shrinking, melting, leaking, sliding down = minus sign**",
+   "meaning": [
+    "A rate that is decreasing is written negative: water leaking at 5 cm³/s means $\\dfrac{dV}{dt}=-5$.",
+    "Substitute the given values only **after** differentiating."
+   ],
+   "prompt": "Water leaks from a tank at 5 cm³/s. What is dV/dt?"
+  },
+  {
+   "id": "smile-and-frown",
+   "title": "Second derivative test",
+   "trick": "$f''>0$ is a **smile** ∪ (minimum); $f''<0$ is a **frown** ∩ (maximum)",
+   "meaning": [
+    "At a point where $f'(c)=0$: $f''(c)<0$ gives a local maximum, $f''(c)>0$ a local minimum.",
+    "If $f''(c)=0$ the test fails: go back to the sign change of $f'$."
+   ],
+   "prompt": "f′(c) = 0 and f″(c) < 0. Maximum or minimum?"
+  }
+ ],
  "science/ch-01": [
   {
    "id": "law-what-theory-why",
@@ -1809,46 +1894,6 @@
     "Then **add** the two forms: $2I$ is usually an easy integral."
    ],
    "prompt": "What do you replace x by in the property for ∫ from a to b?"
-  }
- ],
- "maths/ch-06": [
-  {
-   "id": "same-letters-same-places",
-   "title": "Reading a similarity statement",
-   "trick": "**Same place, same partner**",
-   "meaning": [
-    "In $\\triangle ABC\\sim\\triangle PQR$ the 1st letters match, the 2nd letters match, the 3rd letters match. Read sides off the statement: $AB$ with $PQ$, $BC$ with $QR$, $AC$ with $PR$."
-   ],
-   "prompt": "In triangle ABC ~ triangle PQR, which side corresponds to BC?"
-  },
-  {
-   "id": "aa-is-enough",
-   "title": "The quickest similarity test",
-   "trick": "**Two angles and you are done**",
-   "meaning": [
-    "Find two pairs of equal angles (common angle, vertically opposite angles, alternate angles with parallel lines, right angles) and write \"by AA similarity\"."
-   ],
-   "prompt": "What is the least you must show to prove two triangles similar by angles?"
-  },
-  {
-   "id": "decreasing-is-negative",
-   "title": "Signs in rate questions",
-   "trick": "**Shrinking, melting, leaking, sliding down = minus sign**",
-   "meaning": [
-    "A rate that is decreasing is written negative: water leaking at 5 cm³/s means $\\dfrac{dV}{dt}=-5$.",
-    "Substitute the given values only **after** differentiating."
-   ],
-   "prompt": "Water leaks from a tank at 5 cm³/s. What is dV/dt?"
-  },
-  {
-   "id": "smile-and-frown",
-   "title": "Second derivative test",
-   "trick": "$f''>0$ is a **smile** ∪ (minimum); $f''<0$ is a **frown** ∩ (maximum)",
-   "meaning": [
-    "At a point where $f'(c)=0$: $f''(c)<0$ gives a local maximum, $f''(c)>0$ a local minimum.",
-    "If $f''(c)=0$ the test fails: go back to the sign change of $f'$."
-   ],
-   "prompt": "f′(c) = 0 and f″(c) < 0. Maximum or minimum?"
   }
  ],
  "maths/ch-10": [

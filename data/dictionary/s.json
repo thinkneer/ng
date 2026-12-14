@@ -362,6 +362,28 @@
    ]
   },
   {
+   "id": "sector",
+   "word": "sector (of a circle)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-ter",
+   "short": "the slice of a circle between two radii and an arc",
+   "senses": [
+    {
+     "meaning": "The region of a circle bounded by two radii and the arc between them; with angle θ its area is θ/360 of πr².",
+     "example": "A pizza slice is a sector; with an angle of 45° it is one-eighth of the pizza.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "segment-of-a-circle",
+    "arc"
+   ]
+  },
+  {
    "id": "sedimentation",
    "word": "sedimentation",
    "kind": "term",
@@ -491,6 +513,28 @@
    "related": [
     "ellipse",
     "keplers-laws"
+   ]
+  },
+  {
+   "id": "semi-perimeter",
+   "word": "semi-perimeter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEM-ee-puh-RIM-i-ter",
+   "short": "half the perimeter of a shape, written s",
+   "senses": [
+    {
+     "meaning": "Half the perimeter of a triangle or quadrilateral, written s; it is used in Heron's and Brahmagupta's formulas.",
+     "example": "For sides 5, 6 and 7 cm, s = (5 + 6 + 7) ÷ 2 = 9 cm.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "herons-formula",
+    "perimeter"
    ]
   },
   {
@@ -1121,6 +1165,27 @@
    ]
   },
   {
+   "id": "special-case",
+   "word": "special case",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPESH-ul kays",
+   "short": "a result you get from a general one by adding a condition",
+   "senses": [
+    {
+     "meaning": "What a general result becomes when an extra condition is added, such as equal sides or a zero length.",
+     "example": "A square is a special case of a rectangle, so 4a is a special case of 2(a + b).",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "generalisation"
+   ]
+  },
+  {
    "id": "species",
    "word": "species",
    "kind": "term",
@@ -1318,6 +1383,14 @@
     {
      "meaning": "To walk or move with difficulty, unsteadily, as if you might fall.",
      "example": "The tired runner staggered over the finish line."
+    },
+    {
+     "meaning": "In a race round a bend, the head start given to each outer lane so that every runner covers the same distance.",
+     "example": "Each lane further out on a bend adds π × lane width to the stagger.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
     }
    ],
    "forms": [

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "hook-stagger",
+  "kind": "event",
+  "title": "Why the starts are staggered",
+  "svg": "ref: notes#track",
+  "tags": [
+   "story"
+  ],
+  "back": "Outer lanes run bigger bends, so they start ahead. How far ahead needs the length round a circle."
+ },
+ {
+  "id": "pi-ratio",
+  "kind": "formula",
+  "title": "Circumference",
+  "tex": "\\begin{gathered}\\dfrac CD=\\pi\\\\C=2\\pi r\\end{gathered}",
+  "legend": [
+   "C = circumference",
+   "D = diameter",
+   "π = about 22/7 or 3.14"
+  ],
+  "stars": 3,
+  "back": "The same ratio for every circle. π is irrational: 22/7 is close, not equal."
+ },
+ {
+  "id": "hex-trap",
+  "kind": "figure",
+  "title": "π between two hexagons",
+  "svg": "ref: notes#hex-trap",
+  "stars": 1,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Inner hexagon 6r < 2πr < outer 4√3 r, so 3 < π < 3.46. Archimedes went to 96 sides."
+ },
+ {
+  "id": "arc-length",
+  "kind": "formula",
+  "title": "Length of an arc",
+  "tex": "l=2\\pi r\\times\\dfrac{\\theta}{360}",
+  "legend": [
+   "θ = angle at the centre",
+   "r = radius"
+  ],
+  "stars": 3,
+  "back": "Fraction of the turn. A sector's perimeter adds two radii: l + 2r."
+ },
+ {
+  "id": "stagger-rule",
+  "kind": "formula",
+  "title": "Stagger per bend",
+  "tex": "\\pi(r+w)-\\pi r=\\pi w",
+  "legend": [
+   "w = lane width",
+   "r = bend radius"
+  ],
+  "stars": 1,
+  "back": "r cancels: every bend adds πw per lane, on any track."
+ },
+ {
+  "id": "para-to-rect",
+  "kind": "process",
+  "title": "Parallelogram to rectangle",
+  "svg": "ref: notes#para-to-rect",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Cut off the triangle under the height, slide it across: area = base × height."
+ },
+ {
+  "id": "triangle-area",
+  "kind": "formula",
+  "title": "Area of a triangle",
+  "tex": "A=\\tfrac12bh",
+  "legend": [
+   "b = any side as base",
+   "h = perpendicular height"
+  ],
+  "stars": 3,
+  "back": "Two copies make a parallelogram, so a triangle is half of bh."
+ },
+ {
+  "id": "median-halves",
+  "kind": "figure",
+  "title": "A median halves a triangle",
+  "svg": "ref: notes#median-halves",
+  "stars": 2,
+  "tags": [
+   "diagram",
+   "proof"
+  ],
+  "back": "Equal bases BD = DC, same height from A: equal areas, though the shapes differ."
+ },
+ {
+  "id": "heron",
+  "kind": "formula",
+  "title": "Heron's formula",
+  "tex": "\\begin{gathered}s=\\tfrac12(a+b+c)\\\\A=\\sqrt{s(s-a)(s-b)(s-c)}\\end{gathered}",
+  "legend": [
+   "a, b, c = sides",
+   "s = semi-perimeter"
+  ],
+  "stars": 3,
+  "back": "S, then S minus each. No height needed."
+ },
+ {
+  "id": "brahmagupta",
+  "kind": "formula",
+  "title": "Brahmagupta's formula",
+  "tex": "\\begin{gathered}A^2=(s-a)(s-b)\\\\\\times(s-c)(s-d)\\end{gathered}",
+  "legend": [
+   "s = semi-perimeter",
+   "corners = all on one circle"
+  ],
+  "stars": 1,
+  "back": "Put d = 0 and it becomes Heron's formula: a generalisation."
+ },
+ {
+  "id": "square-a-rectangle",
+  "kind": "process",
+  "title": "Squaring a rectangle",
+  "svg": "ref: notes#square-a-rectangle",
+  "stars": 1,
+  "tags": [
+   "construction"
+  ],
+  "back": "Baudhāyana: side² = ((a+b)/2)² − ((a−b)/2)² = ab."
+ },
+ {
+  "id": "circle-slices",
+  "kind": "process",
+  "title": "Area of a circle",
+  "svg": "ref: notes#circle-slices",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Slices head to tail: base πr, height r, so A = πr²."
+ },
+ {
+  "id": "sector-segment",
+  "kind": "figure",
+  "title": "Sector and segment",
+  "svg": "ref: notes#sector-segment",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Sector = (θ/360)πr². Segment = sector − triangle."
+ }
+]
