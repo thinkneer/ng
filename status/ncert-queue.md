@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- 9 maths ch-09 · 2026-12-14 22:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -84,7 +83,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-06
 - [x] maths ch-07
 - [x] maths ch-08
-- [ ] maths ch-09
+- [x] maths ch-09
 - [ ] maths ch-10 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
@@ -190,3 +189,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-14 20:55 UTC · Class 9 · maths ch-06 Measuring Space: Perimeter and Area (iemh106 from Drive) · new chapter: 16 sections, 14 own figures (5 `ng-figure` with pins, 3 `ng-steps`, 2 `ng-draw`), two living graphs (stagger by lane; rectangles of fixed perimeter), 8 `ng-numerical`, 2 `ng-derive`, Sheets page (A = πr² derivation; rope round the Earth; school-track stagger), 2 discovery cards, 27 questions, 13 cards, 13 new dictionary terms + 3 senses, 3 timeline events, recipe iemh106 15/15 sections (and the missing ch-05 recipe row added) · next: maths ch-07 Probability (iemh107)
 - 2026-12-14 20:55 UTC · Class 9 · maths ch-07 The Mathematics of Maybe: Introduction to Probability (iemh107 from Drive) · new chapter: 13 sections, probability-scale and two-coin-tree `ng-figure` with pins + 2 `ng-draw`, snack-and-drink tree `ng-steps`, living law-of-large-numbers band graph, 6 `ng-numerical`, Sheets page (0 ≤ P ≤ 1 and complement derivation; Pascal–Fermat unfinished game; Galileo's three dice), 2 discovery cards, 27 questions, 13 cards, 19 new dictionary terms + 5 senses, 2 timeline events, recipe iemh107 12/12 sections · next: maths ch-08 Sequences and Progressions (iemh108)
 - 2026-12-14 21:56 UTC · Class 9 · maths ch-08 Predicting What Comes Next: Exploring Sequences and Progressions (iemh108 from Drive) · new chapter: 15 sections, 8 own figures (5 `ng-figure` with pins, 3 `ng-draw`), two living graphs (AP on a line; the race, adding vs multiplying), `ng-derive` 1 + … + n, 5 `ng-numerical`, 5 mnemonics, 3 discovery cards + Gauss myth-check side note, Sheets page (derivation sheet + Virahāṅka's rhythms + chessboard grains), 27 questions, 14 cards, 15 new dictionary terms (20 links), 3 timeline events, recipe iemh108 12/12 sections · next: maths ch-09 Propositions and their Converses (iemh201)
+- 2026-12-14 22:56 UTC · Class 9 · maths ch-09 Propositions and their Converses (iemh201 from Drive, Part II, 7 pages) · new chapter: 12 sections, 5 own figures with pins (if-then regions, isosceles altitude, factor pairs of 36, two triangles for the Pythagoras converse, equal-stick diagonals) + 2 plain (same area not congruent, 12-knot rope), 2 `ng-derive`, 2 `ng-draw`, living hinge graph (gap c vs √(a²+b²), crossing at 90°), `ng-steps` test-a-proposition, 1 `ng-numerical`, 4 mnemonics, 3 discovery cards (Euclid I.48, Fermat–Euler 641, Śulba cords), error-clinic tip; Sheets page (derivation sheet: Pythagoras converse; famous problems: Euler's 641, n² + n + 41); 27 questions, 13 cards, 17 new dictionary terms + a maths sense on hypothesis, 3 timeline events; recipe iemh201 10/10 sections · next: maths ch-10 How Quantities Combine: Understanding Data (iemh202)

@@ -476,6 +476,28 @@
    ]
   },
   {
+   "id": "diagonal",
+   "word": "diagonal",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-AG-uh-nul",
+   "short": "a segment joining two corners that are not next to each other",
+   "senses": [
+    {
+     "meaning": "In a polygon, a line segment joining two vertices that are not neighbours. A quadrilateral has two diagonals.",
+     "example": "The two diagonals of a rectangle are equal and cut each other in half.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "parallelogram",
+    "isosceles-trapezium"
+   ]
+  },
+  {
    "id": "diameter",
    "word": "diameter",
    "kind": "term",
@@ -908,6 +930,50 @@
    "forms": [
     "divinity",
     "divinest"
+   ]
+  },
+  {
+   "id": "divisibility-test",
+   "word": "divisibility test",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-viz-uh-BIL-i-tee test",
+   "short": "a shortcut to check divisibility without dividing",
+   "senses": [
+    {
+     "meaning": "A quick check, often on the digits, that tells whether a number is divisible by another. The digit-sum test for 3 and 9 works in both directions.",
+     "example": "Digits of 2 718 add to 18, a multiple of 9, so 2 718 is divisible by 9.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Divisible by 2 and 4 does not mean divisible by 8: try 12.",
+   "related": [
+    "divisible"
+   ]
+  },
+  {
+   "id": "divisible",
+   "word": "divisible",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "di-VIZ-uh-bul",
+   "short": "can be divided exactly, with no remainder",
+   "senses": [
+    {
+     "meaning": "A number is divisible by another when the division leaves no remainder.",
+     "example": "135 is divisible by 5 and by 9, but not by 2.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "factor",
+    "divisibility-test"
    ]
   },
   {

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "hook-both-ways",
+  "kind": "event",
+  "title": "Does it work backwards?",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"An arrow forward and an arrow back\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M50,50 H190\" class=\"u\"/><path d=\"M180,42 L190,50 L180,58\" class=\"u\"/><path d=\"M190,80 H50\" stroke=\"#E0B400\"/><path d=\"M60,72 L50,80 L60,88\" stroke=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"40\">if X, then Y</text><text x=\"120\" y=\"104\">if Y, then X ?</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "\"If X, then Y\" and \"if Y, then X\" are different claims. Check each one."
+ },
+ {
+  "id": "proposition",
+  "kind": "process",
+  "title": "Proposition",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A claim versus a question\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"36\">15 is a multiple of 4.</text><text x=\"120\" y=\"60\" font-size=\"12\">a claim: false, but a proposition</text><text x=\"120\" y=\"92\">Is 7 prime?</text><text x=\"120\" y=\"114\" font-size=\"12\">a question: not a proposition</text></g></svg>",
+  "stars": 2,
+  "back": "A sentence that is either true or false. Questions and orders are not propositions."
+ },
+ {
+  "id": "if-then-regions",
+  "kind": "figure",
+  "title": "If X, then Y as regions",
+  "svg": "ref: notes#if-then-regions",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "X inside Y: every X is Y. The converse asks if every Y is X; 9 breaks it here."
+ },
+ {
+  "id": "converse",
+  "kind": "formula",
+  "title": "The converse",
+  "tex": "\\begin{gathered}\\text{if }X\\text{, then }Y\\\\\\downarrow\\\\\\text{if }Y\\text{, then }X\\end{gathered}",
+  "legend": [
+   "X = hypothesis, the if part",
+   "Y = conclusion, the then part"
+  ],
+  "stars": 3,
+  "back": "Swap the two parts. A true proposition can have a false converse."
+ },
+ {
+  "id": "counterexample",
+  "kind": "mnemonic",
+  "title": "One counterexample is enough",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A counterexample to every odd number is prime\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"34\">every odd number is prime?</text><text x=\"120\" y=\"70\" font-size=\"22\">9 = 3 × 3</text><text x=\"120\" y=\"104\" font-size=\"12\">one case ends the claim</text></g></svg>",
+  "stars": 3,
+  "back": "A case where the if part holds and the then part fails. Examples never prove; one counterexample disproves."
+ },
+ {
+  "id": "isosceles-both-ways",
+  "kind": "figure",
+  "title": "Isosceles triangle both ways",
+  "svg": "ref: notes#isosceles-altitude",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "3-mark"
+  ],
+  "back": "Equal angles face equal sides: altitude AD, two congruent halves (ASA), so AB = AC."
+ },
+ {
+  "id": "factor-rainbow",
+  "kind": "figure",
+  "title": "Factors of 36 in pairs",
+  "svg": "ref: notes#factor-rainbow",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Four pairs plus 6 on its own: 9 factors. A square has an odd number of factors, and only a square does."
+ },
+ {
+  "id": "four-pairs",
+  "kind": "compare",
+  "title": "The four possible pairs",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Four boxes for the four pairs\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"70\" y=\"30\">true–true</text><text x=\"170\" y=\"30\">true–false</text><text x=\"70\" y=\"80\">false–true</text><text x=\"170\" y=\"80\">false–false</text><text x=\"70\" y=\"50\" font-size=\"11\">isosceles</text><text x=\"170\" y=\"50\" font-size=\"11\">6 → 3</text><text x=\"70\" y=\"100\" font-size=\"11\">area → congruent</text><text x=\"170\" y=\"100\" font-size=\"11\">odd → prime</text></g><path d=\"M120,12 V112 M20,62 H220\" stroke-width=\"1\"/></svg>",
+  "stars": 2,
+  "back": "A proposition and its converse can be true or false in any of the four combinations."
+ },
+ {
+  "id": "pythagoras-converse",
+  "kind": "formula",
+  "title": "Converse of Baudhāyana–Pythagoras",
+  "tex": "\\begin{gathered}a^2+b^2=c^2\\\\\\Downarrow\\\\\\angle C=90^\\circ\\end{gathered}",
+  "legend": [
+   "c = longest side",
+   "C = angle opposite c"
+  ],
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ],
+  "back": "Build △XYZ with ∠Z = 90°, legs a, b; then XY = c and SSS gives ∠C = 90°."
+ },
+ {
+  "id": "rope-triangle",
+  "kind": "figure",
+  "title": "Right angle from a rope",
+  "svg": "ref: notes#rope-triangle",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "12 knots pulled into 3, 4, 5: since 9 + 16 = 25, the corner is 90°."
+ },
+ {
+  "id": "diagonal-sticks",
+  "kind": "figure",
+  "title": "Equal diagonals",
+  "svg": "ref: notes#diagonal-sticks",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Rectangle → equal diagonals, but not back: an isosceles trapezium has them too."
+ },
+ {
+  "id": "other-words",
+  "kind": "process",
+  "title": "Other ways to say if–then",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Three phrasings of if X then Y\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"28\">Y when X</text><text x=\"120\" y=\"54\">X implies Y</text><text x=\"120\" y=\"80\">every X is Y</text><text x=\"120\" y=\"108\" font-size=\"12\" fill=\"#E0B400\">= if X, then Y</text></g></svg>",
+  "stars": 2,
+  "back": "Rewrite in if–then form first, then swap the parts for the converse."
+ },
+ {
+  "id": "fermat-641",
+  "kind": "event",
+  "title": "Fermat's guess, Euler's 641",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Euler's factorisation of Fermat's fifth number\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"34\">2³² + 1 = 4 294 967 297</text><text x=\"120\" y=\"66\" font-size=\"16\">= 641 × 6 700 417</text><text x=\"120\" y=\"100\" font-size=\"12\">Fermat 1640 · Euler 1732</text></g></svg>",
+  "stars": 1,
+  "tags": [
+   "story"
+  ],
+  "back": "Five Fermat numbers are prime; the sixth is not. Five examples did not prove the claim."
+ }
+]

@@ -3,6 +3,28 @@
  "letter": "f",
  "entries": [
   {
+   "id": "factor",
+   "word": "factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAK-ter",
+   "short": "a whole number that divides another exactly",
+   "senses": [
+    {
+     "meaning": "A whole number that divides a given number with no remainder. Factors come in partner pairs whose product is the number.",
+     "example": "The factors of 18 are 1, 2, 3, 6, 9 and 18, in the pairs 1 × 18, 2 × 9 and 3 × 6.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "prime-number",
+    "perfect-square"
+   ]
+  },
+  {
    "id": "factorise",
    "word": "factorise",
    "kind": "term",
@@ -113,6 +135,28 @@
       "feynman"
      ]
     }
+   ]
+  },
+  {
+   "id": "fermat-number",
+   "word": "Fermat number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fer-MAH NUM-ber",
+   "short": "a number of the form 2^(2^n) + 1, such as 17 or 257",
+   "senses": [
+    {
+     "meaning": "A number 2 to the power 2ⁿ, plus 1. The first five (3, 5, 17, 257, 65 537) are prime; Euler showed the sixth is not.",
+     "example": "2⁴ + 1 = 17 is the Fermat number for n = 2.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "prime-number",
+    "counterexample"
    ]
   },
   {

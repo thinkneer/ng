@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these sentences is a proposition?",
+  "options": [
+   "Close the door.",
+   "Is 7 a prime number?",
+   "15 is a multiple of 4.",
+   "What a neat proof!"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** It makes a clear claim that can be checked: it is false ($15=4\\times3+3$), but a false claim is still a proposition. The others are an order, a question and an exclamation.",
+  "stars": 3,
+  "topic": "Propositions",
+  "hint": "Which sentence can be called true or false?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The converse of \"If a quadrilateral is a rectangle, then its diagonals are equal\" is",
+  "options": [
+   "If a quadrilateral is not a rectangle, its diagonals are not equal.",
+   "If the diagonals of a quadrilateral are equal, then it is a rectangle.",
+   "If the diagonals of a quadrilateral are not equal, it is not a rectangle.",
+   "A rectangle has equal diagonals."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The converse swaps the \"if\" part and the \"then\" part. (It is false: an isosceles trapezium has equal diagonals.)",
+  "stars": 3,
+  "topic": "Converse",
+  "hint": "Swap the two parts; don't add \"not\".",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which number is a counterexample to \"Every odd number is prime\"?",
+  "options": [
+   "3",
+   "5",
+   "9",
+   "11"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 9 is odd but $9=3\\times3$ is not prime: it meets the \"if\" part and fails the \"then\" part.",
+  "stars": 3,
+  "topic": "Counterexamples",
+  "hint": "Find an odd number with a factor other than 1 and itself.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "For the proposition P: \"If a number is a multiple of 10, then it is a multiple of 5\", which is correct?",
+  "options": [
+   "P and its converse are both true.",
+   "P is true; its converse is false.",
+   "P is false; its converse is true.",
+   "P and its converse are both false."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $10k=5(2k)$, so P is true. The converse fails at 15: a multiple of 5 that is not a multiple of 10.",
+  "stars": 3,
+  "topic": "True one way only",
+  "hint": "Test the converse with 15.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which number shows that \"If $n$ has exactly 4 factors, then $n$ is a product of two different primes\" is false?",
+  "options": [
+   "6",
+   "10",
+   "8",
+   "15"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 8 has exactly 4 factors (1, 2, 4, 8) but $8=2^3$ is not a product of two different primes. 6, 10 and 15 are such products.",
+  "stars": 2,
+  "topic": "Counterexamples",
+  "hint": "List the factors of each option.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many factors does 49 have?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "7"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 1, 7 and 49. The count is odd because 49 is a perfect square: 7 is its own partner.",
+  "stars": 2,
+  "topic": "Squares and factors",
+  "hint": "Pair each factor with its partner.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which set of side lengths makes a right-angled triangle?",
+  "options": [
+   "5, 6, 7",
+   "8, 15, 17",
+   "6, 8, 11",
+   "7, 9, 12"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $8^2+15^2=64+225=289=17^2$, so by the converse of the Baudhāyana–Pythagoras theorem the angle opposite 17 is $90^\\circ$.",
+  "stars": 3,
+  "topic": "Converse of Pythagoras",
+  "hint": "Square the two shorter sides and add.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which pair of numbers is a counterexample to \"If $x^2=y^2$, then $x=y$\"?",
+  "options": [
+   "$x=3,\\ y=3$",
+   "$x=4,\\ y=-4$",
+   "$x=0,\\ y=0$",
+   "$x=2,\\ y=4$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $4^2=(-4)^2=16$, yet $4\\ne-4$. In (d) $x^2\\ne y^2$, so it does not meet the \"if\" part.",
+  "stars": 2,
+  "topic": "Converses in algebra",
+  "hint": "A counterexample must make the \"if\" part true.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "\"A number is divisible by 9 when the sum of its digits is divisible by 9\" in if–then form is",
+  "options": [
+   "If a number is divisible by 9, its digit sum is divisible by 9.",
+   "If the digit sum of a number is divisible by 9, then the number is divisible by 9.",
+   "If a number is not divisible by 9, its digit sum is not.",
+   "A number and its digit sum are equal."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** In \"Y when X\" the **when** part is the hypothesis: X = the digit sum is divisible by 9. (Option (a) is the converse; here both happen to be true.)",
+  "stars": 2,
+  "topic": "Other ways to say if–then",
+  "hint": "The \"when\" part goes after \"if\".",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** For real numbers, the converse of \"if $x=y$, then $x^3=y^3$\" is true.<br>**Reason (R):** Two different real numbers always have different cubes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The converse says $x^3=y^3$ gives $x=y$; R is exactly why: if $x\\ne y$, their cubes would differ.",
+  "stars": 2,
+  "topic": "Converses in algebra",
+  "hint": "Compare with squares, where 4 and −4 match.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** If two triangles are congruent, then they have equal areas.<br>**Reason (R):** If two triangles have equal areas, then they are congruent.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true: congruent triangles cover each other exactly. R is false: legs 6 cm and 4 cm (area 12 cm²) and base 8 cm, height 3 cm (area 12 cm²) are not congruent.",
+  "stars": 3,
+  "topic": "All four pairs",
+  "hint": "Is the converse of A true?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** $2^{32}+1$ is a prime number.<br>**Reason (R):** $2^1+1$, $2^2+1$, $2^4+1$, $2^8+1$ and $2^{16}+1$ are all prime.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true (3, 5, 17, 257, 65 537), but A is false: Euler found $2^{32}+1=641\\times6\\,700\\,417$. Examples never prove a pattern continues.",
+  "stars": 2,
+  "topic": "Counterexamples",
+  "hint": "Do five examples prove the next case?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write the converse of \"If a number is a multiple of 12, then it is a multiple of 4.\" Say whether the proposition and its converse are true, with a reason or a counterexample.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Converse:** if a number is a multiple of 4, then it is a multiple of 12.\n\n**Proposition true:** $12k=4\\times(3k)$, so <u>every</u> multiple of 12 is a multiple of 4.\n\n**Converse false:** <mark>8 is a multiple of 4 but not of 12</mark> (a <u>counterexample</u>).\n\n:::tip Your answer must contain\n- the two parts swapped\n- $12k=4(3k)$ for every $k$\n- one named counterexample\n:::\n\n**Marks are lost for:** checking a few multiples of 12 instead of using $12k$.",
+  "scheme": [
+   {
+    "step": "Converse written; proposition proved with $12k=4(3k)$",
+    "marks": 1
+   },
+   {
+    "step": "Converse false with a counterexample such as 8",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Converse",
+  "hint": "Write a multiple of 12 as 12k.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A student claims that $n^2+n+17$ is a prime number for every whole number $n$. Find a counterexample.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** the claim \"$n^2+n+17$ is prime for every $n$\".<br>**To find:** an $n$ where it is not prime.\n\nTry $n=16$:\n$$16^2+16+17=16\\times17+17$$\n$$=17\\times17=289$$\n\n$289=17^2$ is <mark>not prime</mark>, so $\\boxed{n=16}$ is a counterexample. (For $n=0$ to 15 every value is prime: examples do not prove the claim.)\n\n:::tip Your answer must contain\n- the value worked out\n- the factorisation $17\\times17$\n:::\n\n**Marks are lost for:** a value that is actually prime, or no factors shown.",
+  "scheme": [
+   {
+    "step": "Chooses $n=16$ (or $n=17$) and works out the value",
+    "marks": 1
+   },
+   {
+    "step": "Shows it factorises ($289=17^2$), so the claim is false",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Counterexamples",
+  "hint": "Look for an n that makes every term a multiple of 17.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write \"Every square is a rhombus\" in if–then form and write its converse. Which of the two is true?",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**If–then form:** if a quadrilateral is a square, then it is a rhombus. <u>True</u>: a square has four equal sides.\n\n**Converse:** if a quadrilateral is a rhombus, then it is a square. <u>False</u>: <mark>a rhombus with angles 60° and 120° is not a square</mark>.\n\n:::tip Your answer must contain\n- \"every X is Y\" rewritten as \"if X, then Y\"\n- a rhombus that is not a square as the counterexample\n:::\n\n**Marks are lost for:** swapping before rewriting in if–then form.",
+  "scheme": [
+   {
+    "step": "If–then form and its converse",
+    "marks": 1
+   },
+   {
+    "step": "Proposition true, converse false with a counterexample",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Other ways to say if–then",
+  "hint": "\"Every X is Y\" means \"if X, then Y\".",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The sides of a triangle are 20 cm, 21 cm and 29 cm. Is it a right-angled triangle? If so, which angle is the right angle?",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** sides 20, 21, 29 cm; longest side 29 cm.<br>**To find:** whether there is a right angle.\n\n$$20^2+21^2=400+441=841$$\n$$29^2=841$$\n\nEqual, so by the <u>converse of the Baudhāyana–Pythagoras theorem</u> the triangle is right-angled, with <mark>the right angle opposite the 29 cm side</mark> (between the 20 cm and 21 cm sides).\n\n:::tip Your answer must contain\n- the two shorter sides squared and added\n- the longest side squared\n- the theorem named and the right angle located\n:::\n\n**Marks are lost for:** saying \"by Pythagoras' theorem\" instead of its converse.",
+  "scheme": [
+   {
+    "step": "$20^2+21^2=841=29^2$",
+    "marks": 1
+   },
+   {
+    "step": "Right-angled by the converse; right angle opposite 29 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Converse of Pythagoras",
+  "hint": "Which side would be the hypotenuse?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Give an example of a proposition that is false and whose converse is also false. Justify both.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Proposition:** if a number is odd, then it is prime. <u>False</u>: 9 is odd and $9=3\\times3$.\n\n**Converse:** if a number is prime, then it is odd. <u>False</u>: <mark>2 is prime and even</mark>.\n\n(Any correct pair with a counterexample to each earns the marks.)\n\n:::tip Your answer must contain\n- a proposition and its converse\n- one counterexample for each\n:::\n\n**Marks are lost for:** a pair where one statement is actually true.",
+  "scheme": [
+   {
+    "step": "A false proposition with a counterexample",
+    "marks": 1
+   },
+   {
+    "step": "Its converse, also false, with a counterexample",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "All four pairs",
+  "hint": "Try odd numbers and primes.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "In △PQR, ∠Q = ∠R. Prove that PQ = PR.",
+  "model_answer": "*How much to write: figure + 6 lines · 4 minutes.*\n\n**Given:** △PQR with $\\angle Q=\\angle R$.<br>**To prove:** $PQ=PR$.\n\n**Construction:** draw the <u>altitude</u> PS from P to QR.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 220 150\" role=\"img\" aria-label=\"Triangle PQR with altitude PS to QR\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M110,20 L30,126 L190,126 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M110,20 V126\" stroke=\"#E0B400\" stroke-dasharray=\"5 3\" stroke-width=\"2\"/><path d=\"M110,116 H120 V126\" stroke-width=\"1.2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"110\" y=\"14\">P</text><text x=\"22\" y=\"140\">Q</text><text x=\"198\" y=\"140\">R</text><text x=\"110\" y=\"142\">S</text></g></svg>\n<figcaption>PS ⟂ QR splits △PQR into △PQS and △PRS.</figcaption>\n</figure>\n\n**Proof.** In △PQS and △PRS:\n- $\\angle Q=\\angle R$ (given)\n- $\\angle PSQ=\\angle PSR=90^\\circ$ (PS is an altitude)\n- so $\\angle QPS=\\angle RPS$ (angle sum $180^\\circ$)\n- PS is common\n\nSo $\\triangle PQS\\cong\\triangle PRS$ by <u>ASA</u>, and <mark>$PQ=PR$ (corresponding sides)</mark>.\n\n:::tip Your answer must contain\n- given, to prove, construction and figure\n- the congruence rule named\n- \"corresponding sides\" at the end\n:::\n\n**Marks are lost for:** assuming $PQ=PR$ anywhere in the proof.",
+  "scheme": [
+   {
+    "step": "Given, to prove, figure with altitude PS",
+    "marks": 1
+   },
+   {
+    "step": "Equal angles, right angles, common side listed",
+    "marks": 1
+   },
+   {
+    "step": "ASA congruence and $PQ=PR$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Isosceles converse",
+  "hint": "Draw the perpendicular from P to QR.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "(i) Prove: if a number is divisible by 36, then it is divisible by both 4 and 9. (ii) Is the converse true? (iii) Is the converse of \"if divisible by 36, then divisible by both 6 and 12\" true?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** A multiple of 36 is $36k=4\\times(9k)=9\\times(4k)$, so it is divisible by 4 and by 9.\n\n**(ii)** Converse: if divisible by 4 and 9, then divisible by 36. <u>True</u>: 4 and 9 share no factor but 1, so a number divisible by both is divisible by $4\\times9=36$.\n\n**(iii)** Converse: if divisible by 6 and 12, then divisible by 36. <u>False</u>: <mark>12 is divisible by 6 and by 12 but not by 36</mark>. Here 6 and 12 share factors, and divisibility by both only gives divisibility by 12.\n\n:::tip Your answer must contain\n- $36k$ written two ways\n- \"no common factor\" for 4 and 9\n- a counterexample in (iii)\n:::\n\n**Marks are lost for:** saying divisible by $a$ and $b$ always means divisible by $a\\times b$.",
+  "scheme": [
+   {
+    "step": "(i) $36k=4(9k)=9(4k)$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) True: 4 and 9 have no common factor",
+    "marks": 1
+   },
+   {
+    "step": "(iii) False, counterexample 12",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "True one way only",
+  "hint": "Do the two numbers share a factor?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "(i) List the factors of 100 in partner pairs and count them. (ii) Do the same for 48. (iii) Explain, using partner pairs, why one count is odd and the other even.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** 100: $1\\times100$, $2\\times50$, $4\\times25$, $5\\times20$, $10\\times10$. Factors: 1, 2, 4, 5, 10, 20, 25, 50, 100: **9 factors**.\n\n**(ii)** 48: $1\\times48$, $2\\times24$, $3\\times16$, $4\\times12$, $6\\times8$: **10 factors**.\n\n**(iii)** Factors come in <u>partner pairs</u> with product equal to the number. In 48 every factor has a different partner, so the count is $2\\times5=10$, even. In 100 the factor 10 is <mark>its own partner ($10\\times10=100$) and is counted once</mark>, so the count is $2\\times4+1=9$, odd. That happens only for a perfect square.\n\n:::tip Your answer must contain\n- all pairs in (i) and (ii)\n- the self-partner 10 named\n:::\n\n**Marks are lost for:** counting 10 twice for 100.",
+  "scheme": [
+   {
+    "step": "(i) Five pairs, 9 factors",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Five pairs, 10 factors",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Self-partner 10 makes the count odd",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Squares and factors",
+  "hint": "Which factor of 100 pairs with itself?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A gardener cuts a rope 60 m long into three pieces of 15 m, 20 m and 25 m and pegs them out as a triangle. (i) Is one corner a right angle? Which one? (ii) Would pieces of 10 m, 24 m and 26 m also work?",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** rope triangles with sides 15, 20, 25 m and 10, 24, 26 m.<br>**To find:** whether each has a right angle.\n\n**(i)**\n$$15^2+20^2=225+400=625$$\n$$25^2=625$$\nEqual, so by the <u>converse of the Baudhāyana–Pythagoras theorem</u> there is a right angle, at <mark>the corner between the 15 m and 20 m pieces</mark> (opposite the 25 m piece).\n\n**(ii)**\n$$10^2+24^2=100+576=676=26^2$$\nYes: another right angle, between the 10 m and 24 m pieces.\n\n:::tip Your answer must contain\n- squares of the two shorter pieces added\n- the converse named\n- the corner located\n:::\n\n**Marks are lost for:** placing the right angle opposite a shorter side.",
+  "scheme": [
+   {
+    "step": "(i) $15^2+20^2=625=25^2$",
+    "marks": 1
+   },
+   {
+    "step": "(i) Right angle between 15 m and 20 m, by the converse",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $10^2+24^2=676=26^2$: yes",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Converse of Pythagoras",
+  "hint": "Square the two shorter pieces and add.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "For numbers $x$ and $y$, write the converse of each proposition and say whether it is true: (i) if $x=y$, then $x+5=y+5$; (ii) if $x=y$, then $3x=3y$; (iii) if $x=y$, then $0\\times x=0\\times y$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** Converse: if $x+5=y+5$, then $x=y$. <u>True</u>: subtract 5 from both sides.\n\n**(ii)** Converse: if $3x=3y$, then $x=y$. <u>True</u>: divide both sides by 3.\n\n**(iii)** Converse: if $0\\times x=0\\times y$, then $x=y$. <u>False</u>: <mark>$0\\times2=0\\times7$ but $2\\ne7$</mark>. We cannot divide by 0.\n\n:::tip Your answer must contain\n- three converses\n- the inverse step (subtract 5, divide by 3)\n- a counterexample in (iii)\n:::\n\n**Marks are lost for:** \"dividing by 0\" in (iii).",
+  "scheme": [
+   {
+    "step": "(i) Converse true: subtract 5",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Converse true: divide by 3",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Converse false, counterexample",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Converses in algebra",
+  "hint": "Can you undo each step?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "State and prove the converse of the Baudhāyana–Pythagoras theorem. Use it to decide whether a triangle with sides 9 cm, 40 cm and 41 cm is right-angled.",
+  "model_answer": "*How much to write: figure + 10 lines · 8 minutes.*\n\n**Statement:** in △ABC with $BC=a$, $CA=b$, $AB=c$, if $a^2+b^2=c^2$, then $\\angle C=90^\\circ$.\n\n**Given:** $a^2+b^2=c^2$.<br>**To prove:** $\\angle C=90^\\circ$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 190\" role=\"img\" aria-label=\"Left: triangle ABC with sides a, b, c and a question mark at C. Right: triangle XYZ with a right angle at Z and legs a and b\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M30,150 L140,150 L30,60 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M190,150 L300,150 L190,60 Z\" stroke-width=\"2\"/><path d=\"M190,140 H200 V150\" stroke-width=\"1.2\"/><path d=\"M190,60 L300,150\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"22\" y=\"166\">C</text><text x=\"148\" y=\"166\">A</text><text x=\"24\" y=\"54\">B</text><text x=\"182\" y=\"166\">Z</text><text x=\"308\" y=\"166\">X</text><text x=\"184\" y=\"54\">Y</text><text x=\"16\" y=\"110\">a</text><text x=\"85\" y=\"168\">b</text><text x=\"104\" y=\"92\">c</text><text x=\"176\" y=\"110\">a</text><text x=\"245\" y=\"168\">b</text><text x=\"60\" y=\"142\" font-size=\"12\">?</text><text x=\"268\" y=\"92\" font-size=\"12\">√(a²+b²)</text><text x=\"85\" y=\"186\" font-size=\"11\">a² + b² = c²</text><text x=\"245\" y=\"186\" font-size=\"11\">built with a right angle</text></g></svg>\n<figcaption>△XYZ is built with ∠Z = 90°, YZ = a and ZX = b.</figcaption>\n</figure>\n\n**Construction:** draw △XYZ with $\\angle Z=90^\\circ$, $YZ=a$, $ZX=b$.\n\n**Proof.** In right △XYZ, by the theorem,\n$$XY^2=a^2+b^2=c^2$$\nso $XY=c$.\n\n△ABC and △YZX have sides $a$, $b$, $c$, so <u>$\\triangle ABC\\cong\\triangle YZX$ (SSS)</u>.\n\nHence <mark>$\\angle C=\\angle Z=90^\\circ$</mark>.\n\n**Use:** for 9, 40, 41:\n$$9^2+40^2=81+1600=1681=41^2$$\nso the triangle is $\\boxed{\\text{right-angled, opposite the 41 cm side}}$\n\n:::tip Your answer must contain\n- the converse stated with the angle named\n- the construction of △XYZ\n- SSS named\n- the check $81+1600=1681$\n:::\n\n**Marks are lost for:** using the converse to prove itself, or leaving out the construction.",
+  "scheme": [
+   {
+    "step": "Statement, given, to prove, figure",
+    "marks": 1
+   },
+   {
+    "step": "Construction of △XYZ with ∠Z = 90°",
+    "marks": 1
+   },
+   {
+    "step": "$XY^2=a^2+b^2=c^2$, so $XY=c$",
+    "marks": 1
+   },
+   {
+    "step": "SSS and ∠C = 90°",
+    "marks": 1
+   },
+   {
+    "step": "$9^2+40^2=1681=41^2$: right-angled",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Converse of Pythagoras",
+  "hint": "Build a right triangle with the same two shorter sides.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "Let P be \"If $n$ is a perfect square, then $n$ has an odd number of factors\" and Q its converse. (i) Write Q. (ii) Check P for $n=64$. (iii) Prove Q using partner pairs. (iv) Prove P. (v) What single phrase states P and Q together?",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i)** Q: if $n$ has an odd number of factors, then $n$ is a perfect square.\n\n**(ii)** 64: $1\\times64$, $2\\times32$, $4\\times16$, $8\\times8$. Factors 1, 2, 4, 8, 16, 32, 64: **7, odd** ✓.\n\n**(iii) Proof of Q.** Factors pair up as partners with product $n$. If every factor had a different partner, the count would be even. It is odd, so <u>some factor $f$ is its own partner</u>: $f\\times f=n$, and $n=f^2$ is a perfect square.\n\n**(iv) Proof of P.** Let $n=f^2$; then $f$ is its own partner. If $g$ were another self-partner, $g^2=f^2$ gives $g=f$. So <mark>exactly one factor is unpaired</mark> and the count is $2\\times(\\text{pairs})+1$: odd.\n\n**(v)** $n$ is a perfect square $\\boxed{\\text{if and only if}}$ it has an odd number of factors.\n\n:::tip Your answer must contain\n- separate proofs for P and Q\n- \"only one self-partner\" in (iv)\n:::\n\n**Marks are lost for:** proving one direction and claiming both.",
+  "scheme": [
+   {
+    "step": "(i) Converse Q written",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 64 has 7 factors",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Odd count forces a self-partner, so a square",
+    "marks": 1
+   },
+   {
+    "step": "(iv) Only one self-partner, so odd count",
+    "marks": 1
+   },
+   {
+    "step": "(v) If and only if",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Squares and factors",
+  "hint": "Which factor of a square is its own partner?",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Write the converse of \"If a quadrilateral is a rectangle, then its diagonals are equal\" and decide whether each is true. Draw a figure for any counterexample. (ii) Two equal sticks are to be joined as the diagonals of a quadrilateral. How must they be joined to give a rectangle? To give a square?",
+  "model_answer": "*How much to write: figure + 8 lines · 7 minutes.*\n\n**(i)** Proposition: <u>true</u>: in rectangle ABCD, △ABC ≅ △BAD (SAS: $AB$ common, $BC=AD$, right angles at B and A), so $AC=BD$.\n\nConverse: if the diagonals of a quadrilateral are equal, then it is a rectangle. <u>False</u>: <mark>an isosceles trapezium has equal diagonals</mark> but is not a rectangle.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 220 120\" role=\"img\" aria-label=\"An isosceles trapezium with its two equal diagonals\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M80,20 L140,20 L180,100 L40,100 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M80,20 L180,100 M140,20 L40,100\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"110\" y=\"116\">isosceles trapezium: AC = BD</text></g></svg>\n<figcaption>Equal diagonals, not a rectangle.</figcaption>\n</figure>\n\n**(ii)** Join them **at their midpoints**, at any angle: diagonals that bisect each other give a parallelogram, and equal diagonals make it a $\\boxed{\\text{rectangle}}$. For a square, also join them **at right angles**.\n\n:::tip Your answer must contain\n- the converse and a named counterexample with a figure\n- \"bisect each other\" for the rectangle\n- \"at right angles\" for the square\n:::\n\n**Marks are lost for:** saying any two equal sticks make a rectangle.",
+  "scheme": [
+   {
+    "step": "(i) Converse written; proposition true with a reason",
+    "marks": 1
+   },
+   {
+    "step": "(i) Converse false: isosceles trapezium",
+    "marks": 1
+   },
+   {
+    "step": "(i) Figure of the counterexample",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Join at midpoints for a rectangle",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Also at right angles for a square",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Converses in geometry",
+  "hint": "Equal diagonals alone are not enough.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A screening test.** A clinic uses a quick test with this property: *if a person has the infection, then the test is positive.* In one town 1000 people are tested. 20 of them have the infection and all 20 test positive; 49 people without the infection also test positive.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the converse of the test's property.",
+    "marks": 1,
+    "model_answer": "If the test is positive, then the person has the infection.",
+    "scheme": [
+     {
+      "step": "Converse written",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many people test positive, and how many counterexamples to the converse are there?",
+    "marks": 1,
+    "model_answer": "20 + 49 = 69 positive; 49 counterexamples (positive but not infected).",
+    "scheme": [
+     {
+      "step": "69 and 49",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Of the people who test positive, what fraction have the infection? Is the converse true? **OR** What fraction of all the people tested do **not** have the infection?",
+    "marks": 2,
+    "model_answer": "$\\tfrac{20}{69}\\approx0.29$; the converse is false (49 counterexamples).<br>**OR:** $\\tfrac{980}{1000}=0.98$.",
+    "scheme": [
+     {
+      "step": "$\\tfrac{20}{69}$ (OR: 980 people)",
+      "marks": 1
+     },
+     {
+      "step": "≈ 0.29 and converse false (OR: 0.98)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 4 minutes in all.*\n\n**(i)** Converse: <u>if the test is positive, then the person has the infection</u>.\n\n**(ii)** Positive: $20+49=69$. Each of the 49 healthy positives meets the \"if\" part (positive) but not the \"then\" part: **49 counterexamples**.\n\n**(iii)** $\\dfrac{20}{69}\\approx0.29$: only about 3 in 10 positives are infected, so <mark>the converse is false</mark>.\n\n**OR:** not infected $=1000-20=980$, fraction $\\dfrac{980}{1000}=0.98$.\n\n:::tip Your answer must contain\n- the two parts swapped in (i)\n- healthy positives named as counterexamples\n:::\n\n**Marks are lost for:** dividing by 1000 instead of by 69 in (iii).",
+  "stars": 2,
+  "topic": "Counterexamples",
+  "hint": "A counterexample is positive but not infected.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Claims on the class board.** Aman writes: *\"If $n$ is odd, then $2^n-1$ is prime.\"* He checks $n=3$, 5 and 7.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Work out $2^n-1$ for $n=3$, 5 and 7.",
+    "marks": 1,
+    "model_answer": "7, 31 and 127: all prime.",
+    "scheme": [
+     {
+      "step": "7, 31, 127",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Show that $n=9$ is a counterexample.",
+    "marks": 1,
+    "model_answer": "$2^9-1=511=7\\times73$, not prime.",
+    "scheme": [
+     {
+      "step": "$511=7\\times73$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Write the converse of Aman's claim and find a counterexample to it. **OR** Explain why checking $n=3$, 5 and 7 did not prove the claim.",
+    "marks": 2,
+    "model_answer": "Converse: if $2^n-1$ is prime, then $n$ is odd. Counterexample $n=2$: $2^2-1=3$ is prime but 2 is even.<br>**OR:** three examples cover three cases only; a proof must cover every odd $n$, and $n=9$ fails.",
+    "scheme": [
+     {
+      "step": "Converse written (OR: examples cover only some cases)",
+      "marks": 1
+     },
+     {
+      "step": "$n=2$ gives 3 (OR: a proof must cover every case)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 4 minutes in all.*\n\n**(i)** $2^3-1=7$, $2^5-1=31$, $2^7-1=127$: all prime.\n\n**(ii)** $2^9-1=512-1=511=7\\times73$: odd $n$, but <mark>not prime</mark>, so $n=9$ is a <u>counterexample</u>.\n\n**(iii)** Converse: if $2^n-1$ is prime, then $n$ is odd. False: $n=2$ gives $2^2-1=3$, prime, with $n$ even.\n\n**OR:** three examples check only three cases; a claim about every odd $n$ needs an argument for all of them, and one failure (at $n=9$) is enough to disprove it.\n\n:::tip Your answer must contain\n- the factorisation of 511\n- the converse with the parts swapped\n:::\n\n**Marks are lost for:** calling 511 prime without testing 7.",
+  "stars": 1,
+  "topic": "Counterexamples",
+  "hint": "Try dividing 511 by small primes.",
+  "label": "NCERT-based",
+  "chapter": "ch-09",
+  "id": "maths9-09-q27"
+ }
+]

@@ -533,6 +533,86 @@
    "card": true
   }
  ],
+ "maths/ch-09": [
+  {
+   "id": "if-given-then-prove",
+   "title": "The two parts of a proposition",
+   "trick": "**If = Given, Then = To prove.**",
+   "meaning": [
+    "In a proof, the \"if\" part is what you are given and the \"then\" part is what you must show.",
+    "The converse swaps them: the old \"To prove\" becomes the new \"Given\"."
+   ],
+   "prompt": "In \"if X, then Y\", which part is given and which must be proved?"
+  },
+  {
+   "id": "one-counterexample",
+   "title": "Proving versus disproving",
+   "trick": "**A thousand examples can't prove it; one counterexample kills it.**",
+   "meaning": [
+    "Examples only make a claim believable; a proof must cover every case.",
+    "A single case where the \"if\" holds and the \"then\" fails shows the claim is false."
+   ],
+   "prompt": "How many counterexamples does it take to show a claim is false?"
+  },
+  {
+   "id": "squares-keep-a-twin",
+   "title": "Why squares have an odd number of factors",
+   "trick": "**Squares keep a twin.**",
+   "meaning": [
+    "In a square, one factor is its own partner (6 × 6 = 36); it is counted once, so the total is odd."
+   ],
+   "prompt": "Why does a perfect square have an odd number of factors?"
+  },
+  {
+   "id": "four-pairs-hook",
+   "title": "The four pairs in one line",
+   "trick": "**\"Isosceles, sixes, areas, odds.\"**",
+   "meaning": [
+    "Isosceles: true–true. Multiple of 6 → of 3: true–false. Same area → congruent: false–true. Odd → prime: false–false."
+   ],
+   "prompt": "Give one example of each of the four proposition–converse pairs."
+  },
+  {
+   "id": "eyes-up-eyes-down",
+   "title": "Elevation or depression?",
+   "trick": "**Elevation = eyes up. Depression = eyes down.** Both start from the **horizontal**.",
+   "meaning": [
+    "Looking up at a kite, a tower top or an aeroplane: angle of elevation.",
+    "Looking down from a cliff, a tower or a balloon: angle of depression. It equals the angle of elevation at the object on the ground."
+   ],
+   "prompt": "From what line are the angles of elevation and depression measured?"
+  },
+  {
+   "id": "boss-and-its-power",
+   "title": "Order and degree",
+   "trick": "**Order = the boss; degree = the boss's power**",
+   "meaning": [
+    "**Order:** the highest derivative present (the boss).",
+    "**Degree:** the power of that highest derivative, once the equation is a polynomial in derivatives. If it is not ($\\sin y'$, $e^{y''}$), the degree is not defined."
+   ],
+   "prompt": "How do you read the order and the degree of a differential equation?"
+  },
+  {
+   "id": "p-up-q-in",
+   "title": "Linear equation dy/dx + Py = Q",
+   "trick": "**P goes up, Q goes in**",
+   "meaning": [
+    "**P goes up** into the power: I.F. $=e^{\\int P\\,dx}$.",
+    "**Q goes in** to the integral: $y\\cdot(\\text{I.F.})=\\int Q\\cdot(\\text{I.F.})\\,dx+C$.",
+    "First make the coefficient of $\\dfrac{dy}{dx}$ equal to 1."
+   ],
+   "prompt": "Where do P and Q go in the solution of a linear differential equation?"
+  },
+  {
+   "id": "counterexample",
+   "title": "One counterexample is enough",
+   "trick": "One counterexample is enough",
+   "meaning": [
+    "A case where the if part holds and the then part fails. Examples never prove; one counterexample disproves."
+   ],
+   "card": true
+  }
+ ],
  "maths/ch-06": [
   {
    "id": "pi-words",
@@ -2067,39 +2147,6 @@
     "Cross: magnitude $\\lvert\\vec a\\rvert\\lvert\\vec b\\rvert\\sin\\theta$, a **vector**; zero when the vectors are **parallel**."
    ],
    "prompt": "Which product is zero for perpendicular vectors, and which for parallel vectors?"
-  }
- ],
- "maths/ch-09": [
-  {
-   "id": "eyes-up-eyes-down",
-   "title": "Elevation or depression?",
-   "trick": "**Elevation = eyes up. Depression = eyes down.** Both start from the **horizontal**.",
-   "meaning": [
-    "Looking up at a kite, a tower top or an aeroplane: angle of elevation.",
-    "Looking down from a cliff, a tower or a balloon: angle of depression. It equals the angle of elevation at the object on the ground."
-   ],
-   "prompt": "From what line are the angles of elevation and depression measured?"
-  },
-  {
-   "id": "boss-and-its-power",
-   "title": "Order and degree",
-   "trick": "**Order = the boss; degree = the boss's power**",
-   "meaning": [
-    "**Order:** the highest derivative present (the boss).",
-    "**Degree:** the power of that highest derivative, once the equation is a polynomial in derivatives. If it is not ($\\sin y'$, $e^{y''}$), the degree is not defined."
-   ],
-   "prompt": "How do you read the order and the degree of a differential equation?"
-  },
-  {
-   "id": "p-up-q-in",
-   "title": "Linear equation dy/dx + Py = Q",
-   "trick": "**P goes up, Q goes in**",
-   "meaning": [
-    "**P goes up** into the power: I.F. $=e^{\\int P\\,dx}$.",
-    "**Q goes in** to the integral: $y\\cdot(\\text{I.F.})=\\int Q\\cdot(\\text{I.F.})\\,dx+C$.",
-    "First make the coefficient of $\\dfrac{dy}{dx}$ equal to 1."
-   ],
-   "prompt": "Where do P and Q go in the solution of a linear differential equation?"
   }
  ],
  "maths/ch-11": [

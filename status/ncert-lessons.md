@@ -52,6 +52,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 9 Maths ch-09 (Propositions and their Converses, iemh201 from Drive, Part II, only 7 pages): a short logic chapter needs *more* of our own teaching, not less: 12 sections of ~150–230 words built from the book's five examples, its Note and every exercise idea retold with our own numbers (36 with 4 and 9, 0 × x, n² + n + 17).
+- The picture that carried it: **"if X, then Y" as one region inside another** (multiples of 6 inside multiples of 3). Once seen, "the converse can fail" needs no further argument; use a region picture for any if–then idea in Class 10 (similar triangles, BPT).
+- A living graph can serve a *proof* chapter: the hinge graph (gap c against the angle, cosine rule hidden, crossing √(a² + b²) only at 90°) makes the Pythagoras converse visible; say in the note that the curve's rule comes later.
+- "All four pairs" (true–true, true–false, false–true, false–false) fits one `ng-fill` and one mnemonic line; the both-false pair (odd → prime, prime → odd) is the one students can't invent alone.
+- Raw Python strings keep `\"` as backslash-quote in JSON: strip them after `json.dumps` (or write plain quotes); content-check caught a 30-character display chain, split at the second "=".
 - 2026-12-14 · Class 9 Maths ch-08 (Sequences and Progressions, iemh108 from Drive, 2.6 MB, 23 pages): a chapter of two formulas reads best when every rule gets *why* before *what*: "ten fence posts, nine gaps" for n − 1, "write it twice, backwards" for n(n + 1)/2, "every rhythm starts short or long" for Virahāṅka's rule. The counting reason made the recursive rule obvious, not memorised.
 - One contrast carried the second half: **adding vs multiplying**. A two-curve `ng-graph` (AP and GP from the same start, d and r sliders) shows the GP losing first and winning in the end; the same idea returns in the la5 salary question and the chessboard famous problem.
 - Silent health depth fits GPs naturally: a medicine halving in the blood every 6 h (case question), bacteria doubling, fractal airways and blood vessels. One sentence each, never a section.
