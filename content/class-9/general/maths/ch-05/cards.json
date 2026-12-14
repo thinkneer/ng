@@ -1,0 +1,176 @@
+[
+ {
+  "id": "hook-thales",
+  "kind": "event",
+  "title": "Thales and the semicircle",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A semicircle with a right angle at a point on it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M50,105 A70,70 0 0 1 190,105\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M50,105 H190\"/><path d=\"M50,105 L95,51 L190,105\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M89.9,57.1 L96.8,61 L101.9,54.9\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"120\" y=\"130\">Miletus, c. 600 BCE</text><text x=\"95\" y=\"42\">90°</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Later Greek writers credit Thales with proving the angle in a semicircle is 90°: an early theorem."
+ },
+ {
+  "id": "circle-parts",
+  "kind": "figure",
+  "title": "Parts of a circle",
+  "svg": "ref: notes#circle-parts",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Centre, radius, chord; a diameter is a chord through the centre, twice the radius."
+ },
+ {
+  "id": "two-point-circles",
+  "kind": "figure",
+  "title": "Circles through two points",
+  "svg": "ref: notes#two-point-circles",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Infinitely many; centres on the perpendicular bisector of AB. Smallest: AB a diameter."
+ },
+ {
+  "id": "circumcircle",
+  "kind": "figure",
+  "title": "Circumcircle",
+  "svg": "ref: notes#circumcircle",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "construction"
+  ],
+  "back": "Bisect two sides; they meet at the circumcentre O. One circle per triangle."
+ },
+ {
+  "id": "circumcentre-cases",
+  "kind": "compare",
+  "title": "Where is the circumcentre?",
+  "svg": "ref: notes#circumcentre-cases",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Acute: inside. Obtuse: outside. Right: midpoint of the hypotenuse."
+ },
+ {
+  "id": "equal-chords-angles",
+  "kind": "figure",
+  "title": "Equal chords, equal angles",
+  "svg": "ref: notes#equal-chords-angles",
+  "stars": 2,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Equal chords subtend equal angles at the centre (SSS); the converse by SAS."
+ },
+ {
+  "id": "chord-formula",
+  "kind": "formula",
+  "title": "Chord, radius, distance",
+  "tex": "\\begin{gathered}r^2=d^2+\\left(\\tfrac c2\\right)^2\\\\ c=2\\sqrt{r^2-d^2}\\end{gathered}",
+  "legend": [
+   "r = radius",
+   "d = distance from O",
+   "c = chord length"
+  ],
+  "stars": 3,
+  "tags": [
+   "numerical"
+  ],
+  "back": "Halve the chord before squaring."
+ },
+ {
+  "id": "perp-bisects-chord",
+  "kind": "figure",
+  "title": "Perpendicular from the centre",
+  "svg": "ref: notes#perp-bisects-chord",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "OM ⊥ AB exactly when M is the midpoint (SSS one way, RHS the other)."
+ },
+ {
+  "id": "unequal-chords",
+  "kind": "figure",
+  "title": "Longer chord, nearer centre",
+  "svg": "ref: notes#unequal-chords",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "The longer chord is nearer the centre; the diameter is at distance 0."
+ },
+ {
+  "id": "angle-centre-double",
+  "kind": "figure",
+  "title": "Angle at the centre",
+  "svg": "ref: notes#angle-centre-double",
+  "stars": 3,
+  "tags": [
+   "5-mark",
+   "diagram"
+  ],
+  "back": "∠AOB = 2∠ADB: two isosceles triangles and two exterior angles."
+ },
+ {
+  "id": "semicircle-angle",
+  "kind": "figure",
+  "title": "Angle in a semicircle",
+  "svg": "ref: notes#semicircle-angle",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "The diameter subtends 180° at O, so 90° at any point D on the circle."
+ },
+ {
+  "id": "same-segment",
+  "kind": "figure",
+  "title": "Angles in the same segment",
+  "svg": "ref: notes#same-segment",
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ],
+  "back": "Each is half the same central angle, so they are all equal."
+ },
+ {
+  "id": "cyclic-quad",
+  "kind": "formula",
+  "title": "Cyclic quadrilateral",
+  "tex": "\\begin{gathered}\\angle A+\\angle C=180^\\circ\\\\ \\angle B+\\angle D=180^\\circ\\end{gathered}",
+  "legend": [
+   "A, C = opposite angles",
+   "B, D = the other pair"
+  ],
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Exterior angle = interior opposite angle. Converse: sum 180° means cyclic."
+ },
+ {
+  "id": "find-the-centre",
+  "kind": "process",
+  "title": "Find the centre of an arc",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Two chords of an arc with their perpendicular bisectors meeting at the centre\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M44.7,91.8 A78,78 0 0 1 195.3,91.8\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M52.5,73.0 L99.8,36.7 M140.2,36.7 L187.5,73.0\"/><path d=\"M65.2,40.6 L120,112 M174.8,40.6 L120,112\" stroke-dasharray=\"4 3\"/><circle cx=\"120\" cy=\"112\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"120\" y=\"134\">centre</text></g></svg>",
+  "stars": 1,
+  "tags": [
+   "construction"
+  ],
+  "back": "Two chords, two perpendicular bisectors: they meet at the centre."
+ },
+ {
+  "id": "centre-sees-double",
+  "kind": "mnemonic",
+  "title": "The centre sees double",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"An arc seen from the centre at twice the angle seen from the circle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"120\" cy=\"78\" r=\"60\" class=\"u\" stroke-width=\"2\"/><path d=\"M75,118 L120,78 L165,118 M75,118 L120,18 L165,118\" /><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"102\">2θ</text><text x=\"120\" y=\"44\">θ</text></g></svg>",
+  "tags": [
+   "mnemonic"
+  ],
+  "back": "Same arc: angle at the centre = 2 × angle at the circle."
+ }
+]

@@ -408,6 +408,28 @@
    ]
   },
   {
+   "id": "segment-of-a-circle",
+   "word": "segment (of a circle)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEG-ment",
+   "short": "the region between a chord and its arc",
+   "senses": [
+    {
+     "meaning": "The part of a circle's region cut off by a chord, between the chord and one of its arcs. A chord makes a minor and a major segment.",
+     "example": "All angles in the same segment that stand on the chord are equal.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "chord",
+    "arc"
+   ]
+  },
+  {
    "id": "selectively-permeable",
    "word": "selectively permeable",
    "kind": "term",
@@ -469,6 +491,27 @@
    "related": [
     "ellipse",
     "keplers-laws"
+   ]
+  },
+  {
+   "id": "semicircle",
+   "word": "semicircle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEM-ee-sur-kul",
+   "short": "half of a circle, cut off by a diameter",
+   "senses": [
+    {
+     "meaning": "Either of the two equal arcs (or regions) into which a diameter cuts a circle.",
+     "example": "The angle in a semicircle is always 90°.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "diameter"
    ]
   },
   {
@@ -1647,6 +1690,28 @@
    ]
   },
   {
+   "id": "subtend",
+   "word": "subtend",
+   "kind": "term",
+   "pos": "verb",
+   "say": "sub-TEND",
+   "short": "of a segment or arc: to make an angle at a point",
+   "senses": [
+    {
+     "meaning": "A chord or arc subtends an angle at a point when lines from its two ends to that point form the angle.",
+     "example": "A chord equal to the radius subtends 60° at the centre.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "chord",
+    "arc"
+   ]
+  },
+  {
    "id": "suffix",
    "word": "suffix",
    "kind": "grammar",
@@ -1835,6 +1900,14 @@
      "subject": "physics",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "A shape has reflection symmetry about a line (a line of symmetry) if folding along that line makes the two halves fit exactly. Every diameter of a circle is a line of symmetry.",
+     "example": "A square has 4 lines of symmetry; a circle has infinitely many.",
+     "subject": "maths",
+     "classes": [
+      "9"
      ]
     }
    ]

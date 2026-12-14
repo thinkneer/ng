@@ -393,6 +393,30 @@
    ]
   },
   {
+   "id": "chord",
+   "word": "chord",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KORD",
+   "short": "a straight segment joining two points of a circle",
+   "senses": [
+    {
+     "meaning": "A line segment whose two ends both lie on a circle. A chord through the centre is a diameter.",
+     "example": "A tight string tied between two spokes' ends on a wheel's rim is a chord of the wheel.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "The distance of a chord from the centre means the perpendicular distance.",
+   "related": [
+    "diameter",
+    "circle",
+    "arc"
+   ]
+  },
+  {
    "id": "chromatin",
    "word": "chromatin",
    "kind": "term",
@@ -474,6 +498,72 @@
       "9"
      ]
     }
+   ]
+  },
+  {
+   "id": "circle",
+   "word": "circle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-kul",
+   "short": "all points of a plane at one fixed distance from a fixed point",
+   "senses": [
+    {
+     "meaning": "The set of all points of a plane that are the same distance (the radius) from one fixed point of the plane (the centre).",
+     "example": "With the compass point fixed and the pencil 4 cm away, you draw a circle of radius 4 cm.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "radius",
+    "chord",
+    "locus"
+   ]
+  },
+  {
+   "id": "circumcentre",
+   "word": "circumcentre",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-kum-sen-ter",
+   "short": "the centre of the circle through a triangle's three corners",
+   "senses": [
+    {
+     "meaning": "The point where the perpendicular bisectors of a triangle's sides meet; it is equally far from all three vertices.",
+     "example": "In a right triangle the circumcentre is the midpoint of the hypotenuse.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "circumcircle",
+    "perpendicular-bisector"
+   ]
+  },
+  {
+   "id": "circumcircle",
+   "word": "circumcircle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-kum-sur-kul",
+   "short": "the circle passing through all three corners of a triangle",
+   "senses": [
+    {
+     "meaning": "The one circle that passes through the three vertices of a triangle; its centre is the circumcentre.",
+     "example": "To draw a triangle's circumcircle, bisect two sides and use the crossing point as the centre.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "circumcentre"
    ]
   },
   {
@@ -927,6 +1017,27 @@
    ]
   },
   {
+   "id": "concyclic",
+   "word": "concyclic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "kon-SY-klik",
+   "short": "lying on one and the same circle",
+   "senses": [
+    {
+     "meaning": "Points are concyclic when one circle passes through all of them. Any three non-collinear points are concyclic; four need a test.",
+     "example": "The four corners of a rectangle are concyclic: the circle has the diagonals as diameters.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "cyclic-quadrilateral"
+   ]
+  },
+  {
    "id": "condenser",
    "word": "condenser",
    "kind": "term",
@@ -1186,6 +1297,24 @@
    ]
   },
   {
+   "id": "converse",
+   "word": "converse",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-vers",
+   "short": "the statement made by swapping the 'if' part and the 'then' part",
+   "senses": [
+    {
+     "meaning": "The converse of 'if P, then Q' is 'if Q, then P'. A true statement can have a false converse, so each needs its own proof.",
+     "example": "Equal chords subtend equal angles at the centre; the converse says equal angles at the centre give equal chords.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ]
+  },
+  {
    "id": "conviction",
    "word": "conviction",
    "kind": "word",
@@ -1223,6 +1352,24 @@
     "abscissa",
     "ordinate",
     "ordered-pair"
+   ]
+  },
+  {
+   "id": "corollary",
+   "word": "corollary",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-ROL-uh-ree",
+   "short": "a result that follows at once from a theorem just proved",
+   "senses": [
+    {
+     "meaning": "A result that follows directly from a theorem already proved, with little or no extra work.",
+     "example": "The angle in a semicircle is 90°: a corollary of the angle at the centre being double.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
    ]
   },
   {
@@ -1657,6 +1804,28 @@
       "9"
      ]
     }
+   ]
+  },
+  {
+   "id": "cyclic-quadrilateral",
+   "word": "cyclic quadrilateral",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SY-klik kwod-ri-LAT-er-ul",
+   "short": "a four-sided figure whose four corners lie on one circle",
+   "senses": [
+    {
+     "meaning": "A quadrilateral whose four vertices all lie on a circle. Its opposite angles add up to 180°.",
+     "example": "A quadrilateral with angles 70°, 95°, 110° and 85° in order is cyclic, since 70 + 110 = 180.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "The 180° rule is for opposite angles, not neighbouring ones.",
+   "related": [
+    "concyclic"
    ]
   },
   {

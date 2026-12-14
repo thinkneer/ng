@@ -1,0 +1,676 @@
+[
+ {
+  "id": "maths9-05-q01",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The longest chord of a circle of radius 6.5 cm is",
+  "options": [
+   "6.5 cm",
+   "13 cm",
+   "26 cm",
+   "there is no longest chord"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The longest chord is a diameter, $2\\times6.5=13$ cm.",
+  "stars": 3,
+  "topic": "Diameter",
+  "hint": "Which chord passes through the centre?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q02",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many circles pass through three points that lie on one straight line?",
+  "options": [
+   "none",
+   "one",
+   "two",
+   "infinitely many"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The perpendicular bisectors of AB and BC are parallel, so no point is equally far from all three.",
+  "stars": 3,
+  "topic": "Circles through three points",
+  "hint": "Can the perpendicular bisectors meet?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q03",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The circumcentre of a right-angled triangle lies",
+  "options": [
+   "inside the triangle",
+   "outside the triangle",
+   "at the vertex with the right angle",
+   "at the midpoint of the hypotenuse"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** The hypotenuse subtends 90° at the third vertex, so it is a diameter of the circumcircle; its midpoint is the centre.",
+  "stars": 3,
+  "topic": "Circumcentre",
+  "hint": "Which side is a diameter?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q04",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A chord is 8 cm from the centre of a circle of radius 17 cm. Its length is",
+  "options": [
+   "15 cm",
+   "30 cm",
+   "9 cm",
+   "18.8 cm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Half-chord $=\\sqrt{17^2-8^2}=\\sqrt{225}=15$ cm, so the chord is 30 cm.",
+  "stars": 3,
+  "topic": "Chord length",
+  "hint": "Find the half-chord first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q05",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "An arc subtends $110^\\circ$ at the centre of a circle. The angle it subtends at a point on the remaining part of the circle is",
+  "options": [
+   "$110^\\circ$",
+   "$55^\\circ$",
+   "$220^\\circ$",
+   "$70^\\circ$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The angle at the circle is half the angle at the centre: $\\tfrac12\\times110^\\circ=55^\\circ$.",
+  "stars": 3,
+  "topic": "Angle at the centre",
+  "hint": "The centre sees double.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q06",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "ABCD is a cyclic quadrilateral with $\\angle B=68^\\circ$. Then $\\angle D$ is",
+  "options": [
+   "$68^\\circ$",
+   "$22^\\circ$",
+   "$112^\\circ$",
+   "$136^\\circ$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Opposite angles add to $180^\\circ$: $180^\\circ-68^\\circ=112^\\circ$.",
+  "stars": 3,
+  "topic": "Cyclic quadrilateral",
+  "hint": "B and D are opposite.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q07",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Two chords of a circle are 10 cm and 14 cm long. Which statement is true?",
+  "options": [
+   "The 10 cm chord is nearer the centre.",
+   "The 14 cm chord is nearer the centre.",
+   "Both are at the same distance.",
+   "It depends on the radius."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The longer chord is nearer the centre, since $d^2=r^2-(c/2)^2$ falls as $c$ grows.",
+  "stars": 2,
+  "topic": "Unequal chords",
+  "hint": "Long chords hug the centre.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q08",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "AB is a diameter of a circle and C is a point on it with $\\angle CAB=40^\\circ$. Then $\\angle CBA$ is",
+  "options": [
+   "$40^\\circ$",
+   "$45^\\circ$",
+   "$50^\\circ$",
+   "$90^\\circ$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\angle ACB=90^\\circ$ (angle in a semicircle), so $\\angle CBA=180^\\circ-90^\\circ-40^\\circ=50^\\circ$.",
+  "stars": 3,
+  "topic": "Angle in a semicircle",
+  "hint": "What is $\\angle ACB$?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q09",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many lines of symmetry does a circle have?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "infinitely many"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Every diameter is a line of symmetry, and there are infinitely many diameters.",
+  "stars": 2,
+  "topic": "Symmetry",
+  "hint": "Fold along any diameter.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q10",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The perpendicular bisectors of two non-parallel chords of a circle meet at its centre.<br>**Reason (R):** The perpendicular bisector of every chord of a circle passes through the centre.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The centre is on each bisector (R), and two non-parallel lines meet at one point, which must be the centre. R explains A.",
+  "stars": 2,
+  "topic": "Perpendicular bisector of a chord",
+  "hint": "Where is the centre relative to each bisector?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q11",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A parallelogram with angles $70^\\circ$ and $110^\\circ$ can be inscribed in a circle.<br>**Reason (R):** Opposite angles of a cyclic quadrilateral add up to $180^\\circ$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Opposite angles of this parallelogram are $70^\\circ$ and $70^\\circ$, adding to $140^\\circ\\neq180^\\circ$, so it is not cyclic: A is false. R is true.",
+  "stars": 2,
+  "topic": "Cyclic quadrilateral",
+  "hint": "Which angles of a parallelogram are opposite?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q12",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** In a circle of radius 5 cm, every chord of length 8 cm is 3 cm from the centre.<br>**Reason (R):** Equal chords of a circle are equidistant from the centre.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A is true: $\\sqrt{5^2-4^2}=3$ cm. R is true, but it only says the distances are **equal**; the value 3 cm comes from the right triangle, so R is not the full explanation.",
+  "stars": 1,
+  "topic": "Equal chords, equal distances",
+  "hint": "Does R give the number 3?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q13",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Chords PQ and RS of a circle with centre O are equal, and $\\angle POQ=48^\\circ$. Find $\\angle ROS$, giving a reason.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $PQ=RS$, $\\angle POQ=48^\\circ$.<br>**To find:** $\\angle ROS$.\n\nIn $\\triangle OPQ$ and $\\triangle ORS$: $OP=OR$, $OQ=OS$ (<u>radii</u>), $PQ=RS$ (given).\n\nSo <mark>$\\triangle OPQ\\cong\\triangle ORS$ (SSS)</mark>, and $\\boxed{\\angle ROS=\\angle POQ=48^\\circ}$.\n\n:::tip Your answer must contain\n- the two pairs of radii named\n- the congruence rule SSS\n:::\n\n**Marks are lost for:** writing the answer with no reason.",
+  "scheme": [
+   {
+    "step": "Radii and the equal chords give $\\triangle OPQ\\cong\\triangle ORS$ (SSS)",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle ROS=48^\\circ$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Equal chords, equal angles",
+  "hint": "Join O to all four ends.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q14",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A chord of length 48 cm is drawn in a circle of radius 25 cm. Find its distance from the centre.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $r=25$ cm, chord $c=48$ cm.<br>**To find:** distance $d$ from the centre.\n\nThe perpendicular from O bisects the chord, so the <u>half-chord is 24 cm</u>.\n$$d=\\sqrt{r^2-\\left(\\tfrac c2\\right)^2}$$\n$$=\\sqrt{625-576}=\\sqrt{49}$$\n$$\\boxed{d=7\\text{ cm}}$$\n\n:::tip Your answer must contain\n- the half-chord, 24 cm\n- the right-triangle relation\n:::\n\n**Marks are lost for:** using 48 instead of 24.",
+  "scheme": [
+   {
+    "step": "Half-chord 24 cm and $d^2=r^2-24^2$",
+    "marks": 1
+   },
+   {
+    "step": "$d=7$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Chord length",
+  "hint": "The perpendicular from the centre halves the chord.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q15",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "In a circle with centre O and radius 9 cm, $\\angle AOB=60^\\circ$. Find the length of chord AB.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $\\angle AOB=60^\\circ$, $OA=OB=9$ cm.<br>**To find:** $AB$.\n\n$OA=OB$, so <u>$\\angle OAB=\\angle OBA$</u> $=\\tfrac{180^\\circ-60^\\circ}{2}=60^\\circ$.\n\nAll three angles are $60^\\circ$: <mark>$\\triangle OAB$ is equilateral</mark>, so $\\boxed{AB=9\\text{ cm}}$.\n\n:::tip Your answer must contain\n- the base angles found from the isosceles triangle\n- \"equilateral\" stated\n:::\n\n**Marks are lost for:** guessing $AB=9$ without the angle step.",
+  "scheme": [
+   {
+    "step": "Base angles $60^\\circ$ each",
+    "marks": 1
+   },
+   {
+    "step": "Equilateral, $AB=9$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Chords and central angles",
+  "hint": "Two radii make an isosceles triangle.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q16",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "PQRS is a cyclic quadrilateral with $\\angle P=(3x+5)^\\circ$ and $\\angle R=(2x+25)^\\circ$. Find $x$, $\\angle P$ and $\\angle R$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nP and R are <u>opposite angles</u> of a cyclic quadrilateral:\n$$(3x+5)+(2x+25)=180$$\n$$5x=150,\\quad x=30$$\n$$\\boxed{\\angle P=95^\\circ,\\ \\angle R=85^\\circ}$$\n<mark>Check: $95+85=180$ ✓</mark>\n\n:::tip Your answer must contain\n- the 180° rule for opposite angles\n- both angles, not just $x$\n:::\n\n**Marks are lost for:** stopping at $x=30$.",
+  "scheme": [
+   {
+    "step": "$(3x+5)+(2x+25)=180$, $x=30$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle P=95^\\circ$, $\\angle R=85^\\circ$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Cyclic quadrilateral",
+  "hint": "P and R are opposite.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q17",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The angles of a quadrilateral, in order, are given. Can each be cyclic? (i) $85^\\circ, 100^\\circ, 95^\\circ, 80^\\circ$ (ii) $75^\\circ, 105^\\circ, 95^\\circ, 85^\\circ$",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nA quadrilateral is cyclic exactly when <u>its opposite angles add to $180^\\circ$</u>.\n\n**(i)** $85+95=180$ and $100+80=180$: <mark>yes, it can be cyclic.</mark>\n\n**(ii)** $75+95=170\\neq180$: $\\boxed{\\text{no}}$.\n\n:::tip Your answer must contain\n- both opposite pairs checked in (i)\n- the converse (Theorem 12) named\n:::\n\n**Marks are lost for:** adding neighbouring angles.",
+  "scheme": [
+   {
+    "step": "(i) both opposite pairs make 180°: yes",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 75 + 95 = 170: no",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Cyclic quadrilateral test",
+  "hint": "Pair the first with the third, the second with the fourth.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q18",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Prove that the perpendicular from the centre of a circle to a chord bisects the chord.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Given:** a circle with centre O; chord AB; $OM\\perp AB$.<br>**To prove:** $AM=MB$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 196\" role=\"img\" aria-label=\"Circle with centre O and chord AB; the perpendicular OM from O meets AB at its midpoint M; OB is a radius\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"150\" cy=\"90\" r=\"80\" class=\"u\" stroke-width=\"2\"/><path d=\"M84.5,136 L215.5,136\" stroke-width=\"2\"/><path d=\"M150,90 L150,136\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M150,90 L215.5,136\"/><path d=\"M158.0,136.0 L158.0,128.0 L150.0,128.0\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"90\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"136\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"74.5\" y=\"140\">A</text><text x=\"225.5\" y=\"140\">B</text><text x=\"150\" y=\"154\">M</text><text x=\"140\" y=\"84\">O</text><text x=\"128\" y=\"112\" font-size=\"13\">d</text><text x=\"176\" y=\"100\" font-size=\"13\">r</text></g></svg><figcaption>OM ⊥ AB. Join OA and OB.</figcaption></figure>\n\n**Construction:** join OA and OB.\n\n**Proof:** In $\\triangle OMA$ and $\\triangle OMB$:\n- $OA=OB$ (<u>radii</u>)\n- $\\angle OMA=\\angle OMB=90^\\circ$ (given)\n- $OM=OM$ (common)\n\nSo <mark>$\\triangle OMA\\cong\\triangle OMB$ (RHS)</mark>, and $\\boxed{AM=MB}$ (matching parts).\n\n:::tip Your answer must contain\n- the figure with the right angle marked\n- the three pairs with reasons\n- RHS named\n:::\n\n**Marks are lost for:** using SAS: the equal angle is not between the known sides.",
+  "scheme": [
+   {
+    "step": "Figure, given, to prove, OA and OB joined",
+    "marks": 1
+   },
+   {
+    "step": "Radii, right angles, common side",
+    "marks": 1
+   },
+   {
+    "step": "RHS congruence and $AM=MB$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Perpendicular from the centre",
+  "hint": "Join the centre to both ends.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q19",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "AB and CD are parallel chords of a circle of radius 13 cm, on opposite sides of the centre. If AB = 10 cm and CD = 24 cm, find the distance between them.",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n**Given:** $r=13$ cm; parallel chords $AB=10$ cm and $CD=24$ cm on opposite sides of O.<br>**To find:** distance between the chords.\n\nThe perpendiculars from O bisect the chords and, because the chords are parallel, <u>lie on one line</u>.\n\n$AB$: half-chord 5 cm, $d_1=\\sqrt{13^2-5^2}=\\sqrt{144}=12$ cm.\n\n$CD$: half-chord 12 cm, $d_2=\\sqrt{13^2-12^2}=\\sqrt{25}=5$ cm.\n\n<mark>Opposite sides, so add:</mark>\n$$\\boxed{12+5=17\\text{ cm}}$$\n\n:::tip Your answer must contain\n- both distances from the centre\n- \"opposite sides, so add\"\n:::\n\n**Marks are lost for:** subtracting (that is the same-side case, 7 cm).",
+  "scheme": [
+   {
+    "step": "$d_1=12$ cm",
+    "marks": 1
+   },
+   {
+    "step": "$d_2=5$ cm",
+    "marks": 1
+   },
+   {
+    "step": "Add: 17 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Two parallel chords",
+  "hint": "Find each chord's distance from O first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q20",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Construct a triangle with sides 5 cm, 6 cm and 7 cm and draw its circumcircle. Is the circumcentre inside or outside the triangle? Measure the circumradius.",
+  "model_answer": "*How much to write: construction + 4 lines · 8 minutes.*\n\n**Steps of construction:**\n1. Draw $BC=7$ cm; with centres B and C, radii 5 cm and 6 cm, cut arcs meeting at A. Join AB, AC.\n2. Draw the <u>perpendicular bisectors</u> of two sides (say AB and BC) with compasses.\n3. Mark O where they meet. With centre O and radius OA, draw the circle.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 230\" role=\"img\" aria-label=\"Acute triangle ABC with the perpendicular bisectors of AB and AC meeting at the circumcentre O, inside the triangle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"150\" cy=\"118\" r=\"82\" class=\"u\" stroke-width=\"2\"/><path d=\"M135.8,37.2 L82.8,165.0 L221.0,159.0 Z\" stroke-width=\"2\"/><path d=\"M81.6,89.6 L177.7,129.5\" stroke-dasharray=\"5 4\"/><path d=\"M112.0,94.6 L118.4,97.3 L115.8,103.8\" stroke-width=\"1\"/><path d=\"M203.0,80.9 L125.4,135.2\" stroke-dasharray=\"5 4\"/><path d=\"M174.4,92.4 L168.7,96.4 L172.7,102.1\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"118\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M150,118 L135.8,37.2\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"133.5\" y=\"28.4\">A</text><text x=\"72.2\" y=\"176.5\">B</text><text x=\"232.3\" y=\"169.5\">C</text><text x=\"162\" y=\"134\">O</text></g></svg><figcaption>Two perpendicular bisectors meet at O.</figcaption></figure>\n\n**Where is O?** The longest side is 7 cm and $7^2=49<5^2+6^2=61$, so the triangle is <mark>acute: O lies inside it</mark>.\n\n**Check by measuring:** $OA=OB=OC\\approx\\boxed{3.6\\text{ cm}}$.\n\n:::tip Your answer must contain\n- construction arcs left on the figure\n- two bisectors and the circle through all three vertices\n- the reason the centre is inside\n:::\n\n**Marks are lost for:** rubbing out construction arcs.",
+  "scheme": [
+   {
+    "step": "Triangle and two perpendicular bisectors",
+    "marks": 1
+   },
+   {
+    "step": "Circumcircle through A, B, C",
+    "marks": 1
+   },
+   {
+    "step": "Inside (acute), radius about 3.6 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Circumcircle construction",
+  "hint": "The centre is where the bisectors cross.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q21",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "In a circle with centre O, $\\angle AOB=130^\\circ$. C is a point on the major arc and D a point on the minor arc AB. Find (i) $\\angle ACB$ (ii) $\\angle ADB$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n<figure class=\"fig\"><svg viewBox=\"0 0 240 185\" role=\"img\" aria-label=\"Circle with centre O, angle AOB 130 degrees, C on the major arc and D on the minor arc\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"120\" cy=\"95\" r=\"70\" class=\"u\" stroke-width=\"2\"/><path d=\"M56.6,124.6 L120,95 L183.4,124.6\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M56.6,124.6 L113.9,25.3 L183.4,124.6 M56.6,124.6 L120.0,165.0 L183.4,124.6\"/><path d=\"M132.7,100.9 A14,14 0 0 1 107.3,100.9\"/><circle cx=\"120\" cy=\"95\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"46.6\" y=\"128.6\">A</text><text x=\"193.4\" y=\"128.6\">B</text><text x=\"113.9\" y=\"17.3\">C</text><text x=\"120.0\" y=\"181.0\">D</text><text x=\"120\" y=\"87\">O</text><text x=\"140\" y=\"121\" font-size=\"10\">130°</text></g></svg><figcaption>C on the major arc, D on the minor arc.</figcaption></figure>\n\n**(i)** C is on the rest of the circle for the minor arc AB, so <u>the angle at the centre is double</u>:\n$$\\angle ACB=\\tfrac12\\times130^\\circ=\\boxed{65^\\circ}$$\n\n**(ii)** ACBD is a <u>cyclic quadrilateral</u>, so $\\angle ADB=180^\\circ-65^\\circ=\\boxed{115^\\circ}$.\n\n<mark>(Or: D sees the major arc, which subtends $360^\\circ-130^\\circ=230^\\circ$ at O; half is $115^\\circ$.)</mark>\n\n:::tip Your answer must contain\n- the theorem named in (i)\n- the cyclic-quadrilateral (or reflex-angle) reason in (ii)\n:::\n\n**Marks are lost for:** giving $65^\\circ$ for D as well.",
+  "scheme": [
+   {
+    "step": "(i) half of $130^\\circ$: $65^\\circ$",
+    "marks": 1.5
+   },
+   {
+    "step": "(ii) cyclic quadrilateral: $115^\\circ$",
+    "marks": 1.5
+   }
+  ],
+  "stars": 3,
+  "topic": "Angle at the centre",
+  "hint": "Which arc does each point look at?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q22",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "ABCD is a cyclic quadrilateral and side CD is extended to E. Prove that $\\angle ADE=\\angle ABC$. Hence find the exterior angle at D when $\\angle ABC=72^\\circ$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** ABCD cyclic; CD extended to E.<br>**To prove:** $\\angle ADE=\\angle ABC$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 226\" role=\"img\" aria-label=\"Cyclic quadrilateral ABCD on a circle with centre O; side CD is extended beyond D to E\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"140\" cy=\"108\" r=\"82\" class=\"u\" stroke-width=\"2\"/><path d=\"M82.0,50.0 L198.0,50.0 L214.3,142.7 L87.3,170.8 Z\" stroke-width=\"2\"/><path d=\"M87.3,170.8 L34.0,182.6\" stroke-dasharray=\"5 4\"/><path d=\"M98.0,50.0 A16,16 0 0 1 82.7,66.0\"/><path d=\"M198.7,146.2 A16,16 0 0 1 211.5,126.9\"/><path d=\"M73.6,173.8 A14,14 0 0 1 86.7,156.8\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"108\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"72.8\" y=\"44.8\">A</text><text x=\"207.2\" y=\"44.8\">B</text><text x=\"226.1\" y=\"152.1\">C</text><text x=\"78.9\" y=\"184.8\">D</text><text x=\"30.0\" y=\"196.6\">E</text><text x=\"152\" y=\"124\">O</text></g></svg><figcaption>Exterior angle at D.</figcaption></figure>\n\n**Proof:** $\\angle ADE+\\angle ADC=180^\\circ$ (<u>linear pair</u>).\n\n$\\angle ABC+\\angle ADC=180^\\circ$ (<u>opposite angles of a cyclic quadrilateral</u>).\n\nSo <mark>$\\angle ADE=\\angle ABC$</mark>.\n\n**Use:** if $\\angle ABC=72^\\circ$, the exterior angle at D is $\\boxed{72^\\circ}$.\n\n:::tip Your answer must contain\n- the linear pair and the cyclic rule, each with its reason\n- the two equations compared\n:::\n\n**Marks are lost for:** assuming the result in the figure.",
+  "scheme": [
+   {
+    "step": "Linear pair at D",
+    "marks": 1
+   },
+   {
+    "step": "Opposite angles add to 180°",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion and 72°",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Exterior angle of a cyclic quadrilateral",
+  "hint": "Two different 180° facts.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q23",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Prove that the angle subtended by an arc at the centre of a circle is double the angle it subtends at any point on the remaining part of the circle. (ii) Deduce that the angle in a semicircle is $90^\\circ$.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i) Given:** arc AB subtends $\\angle AOB$ at the centre and $\\angle ADB$ at D on the rest of the circle.<br>**To prove:** $\\angle AOB=2\\angle ADB$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 214\" role=\"img\" aria-label=\"Arc AB subtends angle 2 theta at the centre O and theta at D on the circle; DO extended meets the arc at E\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"150\" cy=\"105\" r=\"82\" class=\"u\" stroke-width=\"2\"/><path d=\"M82.8,152.0 L142.9,23.3 L217.2,152.0\" stroke-width=\"2\"/><path d=\"M82.8,152.0 L150,105 L217.2,152.0\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M142.9,23.3 L157.1,186.7\" stroke-dasharray=\"5 4\"/><path d=\"M151.9,38.9 A18,18 0 0 1 135.3,39.6\"/><path d=\"M162.3,113.6 A15,15 0 0 1 137.7,113.6\"/><circle cx=\"150\" cy=\"105\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"157.1\" cy=\"186.7\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"72.2\" y=\"163.5\">A</text><text x=\"227.8\" y=\"163.5\">B</text><text x=\"141.7\" y=\"14.4\">D</text><text x=\"158.3\" y=\"203.6\">E</text><text x=\"164\" y=\"99\">O</text><text x=\"139.9\" y=\"57.3\">θ</text><text x=\"130\" y=\"133\">2θ</text></g></svg><figcaption>Join DO and extend it to E.</figcaption></figure>\n\n**Construction:** join DO and extend it to E.\n\n**Proof:** $OA=OD$ (radii), so $\\angle OAD=\\angle ODA$. <u>Exterior angle</u> of $\\triangle OAD$:\n$$\\angle AOE=\\angle OAD+\\angle ODA=2\\angle ODA$$\nLikewise $OB=OD$ gives\n$$\\angle BOE=2\\angle ODB$$\nAdding:\n$$\\angle AOB=2(\\angle ODA+\\angle ODB)$$\n$$\\boxed{\\angle AOB=2\\angle ADB}$$\n\n**(ii)** For a diameter AB, $\\angle AOB=180^\\circ$ (a straight angle), so <mark>$\\angle ADB=\\tfrac12\\times180^\\circ=90^\\circ$</mark>: the angle in a semicircle is a right angle.\n\n:::tip Your answer must contain\n- the figure with DO extended\n- radii named equal and the exterior-angle step in both triangles\n- (ii) $\\angle AOB=180^\\circ$ stated\n:::\n\n**Marks are lost for:** proving it only for the case shown without the construction line.",
+  "scheme": [
+   {
+    "step": "Figure, given, to prove, DO extended",
+    "marks": 1
+   },
+   {
+    "step": "Isosceles $\\triangle OAD$ and exterior angle: $\\angle AOE=2\\angle ODA$",
+    "marks": 1
+   },
+   {
+    "step": "Same for $\\triangle OBD$",
+    "marks": 1
+   },
+   {
+    "step": "Adding to get $\\angle AOB=2\\angle ADB$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $180^\\circ$ at O, so $90^\\circ$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Angle at the centre",
+  "hint": "Two isosceles triangles and two exterior angles.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q24",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Prove that the opposite angles of a cyclic quadrilateral add up to $180^\\circ$. (ii) In cyclic quadrilateral ABCD, $\\angle BCD=2\\angle BAD$ and $\\angle ABC=95^\\circ$. Find $\\angle BAD$, $\\angle BCD$ and $\\angle ADC$.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i) Given:** ABCD cyclic, centre O.<br>**To prove:** $\\angle BAD+\\angle BCD=180^\\circ$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 226\" role=\"img\" aria-label=\"Cyclic quadrilateral ABCD on a circle with centre O; side CD is extended beyond D to E\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"140\" cy=\"108\" r=\"82\" class=\"u\" stroke-width=\"2\"/><path d=\"M82.0,50.0 L198.0,50.0 L214.3,142.7 L87.3,170.8 Z\" stroke-width=\"2\"/><path d=\"M87.3,170.8 L34.0,182.6\" stroke-dasharray=\"5 4\"/><path d=\"M98.0,50.0 A16,16 0 0 1 82.7,66.0\"/><path d=\"M198.7,146.2 A16,16 0 0 1 211.5,126.9\"/><path d=\"M73.6,173.8 A14,14 0 0 1 86.7,156.8\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"108\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"72.8\" y=\"44.8\">A</text><text x=\"207.2\" y=\"44.8\">B</text><text x=\"226.1\" y=\"152.1\">C</text><text x=\"78.9\" y=\"184.8\">D</text><text x=\"30.0\" y=\"196.6\">E</text><text x=\"152\" y=\"124\">O</text></g></svg><figcaption>A and C stand on the two arcs BD.</figcaption></figure>\n\n**Proof:** $\\angle BAD$ stands on arc BCD, which subtends the <u>reflex angle BOD</u> at O, so $\\angle BAD=\\tfrac12(\\text{reflex }\\angle BOD)$.\n\n$\\angle BCD$ stands on arc BAD, so $\\angle BCD=\\tfrac12\\angle BOD$.\n\nThe two angles at O make a full turn:\n$$\\angle BAD+\\angle BCD=\\tfrac12\\times360^\\circ$$\n$$\\boxed{=180^\\circ}$$\n\n**(ii)** $\\angle BCD=2\\angle BAD$, so $3\\angle BAD=180^\\circ$:\n$$\\angle BAD=60^\\circ,\\quad\\angle BCD=120^\\circ$$\nWith $\\angle ABC=95^\\circ$, <mark>$\\angle ADC=180^\\circ-95^\\circ=85^\\circ$</mark>.\n\n:::tip Your answer must contain\n- the theorem on the angle at the centre quoted for both angles\n- reflex angle + angle = 360°\n- (ii) all three angles found\n:::\n\n**Marks are lost for:** taking both angles from the same arc.",
+  "scheme": [
+   {
+    "step": "Figure and $\\angle BAD=\\tfrac12$ reflex $\\angle BOD$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle BCD=\\tfrac12\\angle BOD$",
+    "marks": 1
+   },
+   {
+    "step": "Sum $=\\tfrac12\\times360^\\circ=180^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $60^\\circ$ and $120^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $\\angle ADC=85^\\circ$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Cyclic quadrilateral",
+  "hint": "Use the angle at the centre twice.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q25",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Two parallel chords of a circle, 40 cm and 30 cm long, are on the same side of the centre and 5 cm apart. Find the radius of the circle.",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\n**Given:** parallel chords $AB=40$ cm and $CD=30$ cm on the same side of O, 5 cm apart.<br>**To find:** radius $r$.\n\nThe perpendicular from O bisects both chords and meets them on one line. The longer chord AB is <u>nearer</u> the centre: let its distance be $d$; then CD is at $d+5$.\n\n$$r^2=20^2+d^2=15^2+(d+5)^2$$\n$$400+d^2=225+d^2+10d+25$$\n$$150=10d,\\quad d=15\\text{ cm}$$\n$$r^2=400+225=625$$\n$$\\boxed{r=25\\text{ cm}}$$\n\n<mark>Check: CD is $25^2-15^2=400$, $\\sqrt{400}=20$ cm from O, and $20-15=5$ ✓</mark>\n\n:::tip Your answer must contain\n- a figure with both perpendiculars on one line\n- half-chords 20 and 15\n- the equation in $d$ solved and checked\n:::\n\n**Marks are lost for:** putting the shorter chord nearer the centre.",
+  "scheme": [
+   {
+    "step": "Figure; half-chords 20 and 15",
+    "marks": 1
+   },
+   {
+    "step": "$r^2=20^2+d^2=15^2+(d+5)^2$",
+    "marks": 1
+   },
+   {
+    "step": "$d=15$ cm",
+    "marks": 1
+   },
+   {
+    "step": "$r^2=625$",
+    "marks": 1
+   },
+   {
+    "step": "$r=25$ cm with check",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "First principles: two parallel chords",
+  "hint": "Call the longer chord's distance $d$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q26",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stem": "**A broken plate.** An archaeologist finds a curved piece of a round clay plate. She draws a chord AB = 16 cm across the piece, marks its midpoint M and measures the rim 4 cm above M along the perpendicular to AB.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Through which line must the centre of the plate pass? Give the theorem.",
+    "marks": 1,
+    "model_answer": "The perpendicular bisector of AB: the perpendicular bisector of a chord passes through the centre.",
+    "scheme": [
+     {
+      "step": "Perpendicular bisector of AB, with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Taking the radius as $r$, write an equation for $r$.",
+    "marks": 1,
+    "model_answer": "The centre is $r-4$ below M: $r^2=8^2+(r-4)^2$.",
+    "scheme": [
+     {
+      "step": "$r^2=8^2+(r-4)^2$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the radius and the diameter of the plate. **OR** How could she find the centre itself with a second chord?",
+    "marks": 2,
+    "model_answer": "$r^2=64+r^2-8r+16$, so $8r=80$, $r=10$ cm; diameter 20 cm.<br>**OR:** draw a second chord and its perpendicular bisector; the two bisectors meet at the centre.",
+    "scheme": [
+     {
+      "step": "$8r=80$ (OR: second chord and its bisector)",
+      "marks": 1
+     },
+     {
+      "step": "$r=10$ cm, diameter 20 cm (OR: they meet at the centre)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** The <u>perpendicular bisector of AB</u>: the perpendicular bisector of a chord passes through the centre.\n\n**(ii)** The centre is $r-4$ cm below M and $AM=8$ cm:\n$$r^2=8^2+(r-4)^2$$\n\n**(iii)** $r^2=64+r^2-8r+16$, so $8r=80$:\n$$\\boxed{r=10\\text{ cm, diameter }20\\text{ cm}}$$\n<mark>Check: $8^2+6^2=100=10^2$ ✓</mark>\n\n**OR:** a second chord's perpendicular bisector meets the first at the centre.\n\n:::tip Your answer must contain\n- the half-chord 8, not 16\n- $r-4$ for the distance from the centre\n:::\n\n**Marks are lost for:** using 16 in the right triangle.",
+  "stars": 2,
+  "topic": "Perpendicular bisector of a chord",
+  "hint": "The centre is $r-4$ below M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-05-q27",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stem": "**A circular park.** A statue S stands at the centre of a circular park of radius 30 m. Two gates A and B on the fence make $\\angle ASB=100^\\circ$. Riya stands at a point P on the fence on the major arc AB; Kabir stands at Q on the minor arc AB.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $\\angle APB$.",
+    "marks": 1,
+    "model_answer": "$\\tfrac12\\times100^\\circ=50^\\circ$.",
+    "scheme": [
+     {
+      "step": "$50^\\circ$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find $\\angle AQB$.",
+    "marks": 1,
+    "model_answer": "APBQ is cyclic: $180^\\circ-50^\\circ=130^\\circ$.",
+    "scheme": [
+     {
+      "step": "$130^\\circ$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Two other gates C and D make $\\angle CSD=60^\\circ$. Find the distance CD. **OR** Is there any point on the fence from which A and B are seen at $90^\\circ$? Give a reason.",
+    "marks": 2,
+    "model_answer": "SC = SD = 30 m and $\\angle CSD=60^\\circ$: the base angles are $60^\\circ$ each, the triangle is equilateral, CD = 30 m.<br>**OR:** no. A point on the fence sees AB at $90^\\circ$ only if AB is a diameter ($\\angle ASB=180^\\circ$); here it is $100^\\circ$, so the angles are $50^\\circ$ or $130^\\circ$.",
+    "scheme": [
+     {
+      "step": "Isosceles with $60^\\circ$ base angles (OR: $90^\\circ$ needs a diameter)",
+      "marks": 1
+     },
+     {
+      "step": "Equilateral, CD = 30 m (OR: only $50^\\circ$ or $130^\\circ$, so no)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** P sees the minor arc AB: <u>half the angle at the centre</u>, $\\boxed{\\angle APB=50^\\circ}$.\n\n**(ii)** APBQ is a cyclic quadrilateral: $\\boxed{\\angle AQB=130^\\circ}$.\n\n**(iii)** $SC=SD=30$ m and the apex angle is $60^\\circ$, so each base angle is $60^\\circ$: <mark>$\\triangle SCD$ is equilateral</mark>, $\\boxed{CD=30\\text{ m}}$.\n\n**OR:** no: only a diameter is seen at $90^\\circ$ from the circle, and AB is not a diameter.\n\n:::tip Your answer must contain\n- the theorem named for each angle\n- the equilateral triangle in (iii)\n:::\n\n**Marks are lost for:** giving $50^\\circ$ for Q as well.",
+  "stars": 2,
+  "topic": "Angle at the centre",
+  "hint": "Which arc does each person look across?",
+  "label": "NCERT-based"
+ }
+]

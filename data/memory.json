@@ -351,6 +351,101 @@
    "prompt": "In an arrow diagram, how do you spot one-one and onto?"
   }
  ],
+ "maths/ch-05": [
+  {
+   "id": "two-radii-isosceles",
+   "title": "The first move in every circle proof",
+   "trick": "**Two radii make an isosceles triangle.**",
+   "meaning": [
+    "Join the centre to the ends of a chord: OA = OB, so the angles at A and B are equal.",
+    "Almost every proof in this chapter starts by drawing these radii."
+   ],
+   "prompt": "What is the first thing to draw in a proof about a chord?"
+  },
+  {
+   "id": "long-chords-hug",
+   "title": "Which chord is nearer the centre?",
+   "trick": "**Long chords hug the centre; short chords run to the edge.**",
+   "meaning": [
+    "Longer chord means smaller distance from the centre; the longest chord, the diameter, is at distance 0."
+   ],
+   "prompt": "Of two unequal chords, which one is nearer the centre?"
+  },
+  {
+   "id": "centre-doubles",
+   "title": "Centre or circle?",
+   "trick": "**The centre sees double.**",
+   "meaning": [
+    "From the centre an arc looks twice as wide as from any point on the rest of the circle."
+   ],
+   "prompt": "How does the angle at the centre compare with the angle at the circle for the same arc?"
+  },
+  {
+   "id": "opposites-180",
+   "title": "Cyclic quadrilateral angles",
+   "trick": "**Across the circle, a straight line's worth.**",
+   "meaning": [
+    "Opposite angles of a cyclic quadrilateral add to 180°, the angle on a straight line.",
+    "So the exterior angle equals the interior opposite angle."
+   ],
+   "prompt": "What do opposite angles of a cyclic quadrilateral add up to?"
+  },
+  {
+   "id": "centre-doubles-recall",
+   "title": "Angle at the centre",
+   "trick": "**The centre sees double.**",
+   "meaning": [
+    "Angle at the centre $=2\\times$ angle at the circle, for the same arc."
+   ],
+   "prompt": "Which is bigger for the same arc, the angle at the centre or at the circle, and by how much?"
+  },
+  {
+   "id": "one-step-fewer",
+   "title": "Why n − 1 and not n?",
+   "trick": "**Ten fence posts, nine gaps**",
+   "meaning": [
+    "To get from the 1st term to the $n$th you take $(n-1)$ steps of $d$, just as $n$ posts have $(n-1)$ gaps between them."
+   ],
+   "prompt": "How many steps of d take you from the first term to the nth term?"
+  },
+  {
+   "id": "number-times-average",
+   "title": "The sum in words",
+   "trick": "**Sum = number of terms × average of the first and the last**",
+   "meaning": [
+    "$S_n=n\\times\\dfrac{a+l}{2}$. For $1+2+\\dots+100$: $100\\times\\dfrac{1+100}{2}=5050$."
+   ],
+   "prompt": "Say the sum of an AP in words."
+  },
+  {
+   "id": "three-way-handshake",
+   "title": "Continuity at x = a",
+   "trick": "A **three-way handshake**: left, right and the point itself",
+   "meaning": [
+    "Left-hand limit = right-hand limit = $f(a)$. All three must be the same number.",
+    "In a \"find $k$\" question, write the three values and equate them."
+   ],
+   "prompt": "Which three values must be equal for f to be continuous at x = a?"
+  },
+  {
+   "id": "peel-the-onion",
+   "title": "Chain rule",
+   "trick": "**Peel the onion**: outside layer first, then the next, and multiply",
+   "meaning": [
+    "$\\dfrac{d}{dx}\\sin(x^2)$: outside $\\sin(\\ )\\to\\cos(x^2)$, inside $x^2\\to2x$. Answer $2x\\cos(x^2)$. Keep going until you have differentiated the innermost $x$."
+   ],
+   "prompt": "How do you differentiate a function of a function?"
+  },
+  {
+   "id": "centre-sees-double",
+   "title": "The centre sees double",
+   "trick": "The centre sees double",
+   "meaning": [
+    "Same arc: angle at the centre = 2 × angle at the circle."
+   ],
+   "card": true
+  }
+ ],
  "science/ch-01": [
   {
    "id": "law-what-theory-why",
@@ -1664,45 +1759,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-05": [
-  {
-   "id": "one-step-fewer",
-   "title": "Why n − 1 and not n?",
-   "trick": "**Ten fence posts, nine gaps**",
-   "meaning": [
-    "To get from the 1st term to the $n$th you take $(n-1)$ steps of $d$, just as $n$ posts have $(n-1)$ gaps between them."
-   ],
-   "prompt": "How many steps of d take you from the first term to the nth term?"
-  },
-  {
-   "id": "number-times-average",
-   "title": "The sum in words",
-   "trick": "**Sum = number of terms × average of the first and the last**",
-   "meaning": [
-    "$S_n=n\\times\\dfrac{a+l}{2}$. For $1+2+\\dots+100$: $100\\times\\dfrac{1+100}{2}=5050$."
-   ],
-   "prompt": "Say the sum of an AP in words."
-  },
-  {
-   "id": "three-way-handshake",
-   "title": "Continuity at x = a",
-   "trick": "A **three-way handshake**: left, right and the point itself",
-   "meaning": [
-    "Left-hand limit = right-hand limit = $f(a)$. All three must be the same number.",
-    "In a \"find $k$\" question, write the three values and equate them."
-   ],
-   "prompt": "Which three values must be equal for f to be continuous at x = a?"
-  },
-  {
-   "id": "peel-the-onion",
-   "title": "Chain rule",
-   "trick": "**Peel the onion**: outside layer first, then the next, and multiply",
-   "meaning": [
-    "$\\dfrac{d}{dx}\\sin(x^2)$: outside $\\sin(\\ )\\to\\cos(x^2)$, inside $x^2\\to2x$. Answer $2x\\cos(x^2)$. Keep going until you have differentiated the innermost $x$."
-   ],
-   "prompt": "How do you differentiate a function of a function?"
   }
  ],
  "maths/ch-07": [
