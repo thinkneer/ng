@@ -48,6 +48,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
+- 9 maths ch-04 · 2026-12-14 17:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -78,7 +79,8 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths setup + ch-01
 - [x] maths ch-02
 - [x] maths ch-03
-- [ ] maths ch-04 … ch-14, one per run (split into items when reached)
+- [ ] maths ch-04
+- [ ] maths ch-05 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
