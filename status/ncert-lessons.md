@@ -45,6 +45,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 12 Chemistry ch-07 (question bank, Priority): lech202 from ncert.nic.in with the Root YE bundle again. Chemistry bank reached 4 fresh papers with this chapter; the next Priority runs are English Core.
+- Organic chapters hide honest numbers in the reactions students already know: H₂ from Na (two ROH per H₂, so M from a gas volume), three Br₂ per phenol, 1 : 2 : 2 in fermentation. Pair each number with an identification so the 5-marker tests both.
+- The book's "rearrangement" hint (exercise on HBr) is best mirrored with a different substrate and a different shift (methyl, not hydride): same idea, not the same question, and it catches students who learnt "always a hydride shift".
+- Any `$$\ce{… -> …}$$` over about 30 characters overflows 288 px: a small regex that splits every long display `\ce` at its arrow into `aligned` fixed all of them in one pass.
+- `ng-compare` cells are sized by their longest unbreakable word (Markovnikov, carbocation, salicylaldehyde); a soft hyphen (U+00AD) inside the word fixes the width without changing the text. To find which table overflows, open the notes in Playwright, call `_renderAll()` on every `.prose` and print each table's cell widths.
 - 2026-12-14 · Class 12 Chemistry ch-06 (question bank, Priority): lech201 came straight from ncert.nic.in with the Root YE bundle again (Part 2 = lech201–205).
 - An organic chapter gets honest numbers from stoichiometry that students skip: Wurtz halves the moles (2 RX → 1 R–R), SOCl₂ gives **two** gases (count both), yield last. A chirality clue ("optically active C₄H₉Cl") makes a clean identify-A-to-D 5-marker without copying the book's exercise.
 - Counting monochlorination products is a good 3-marker when the three C₅H₁₂ isomers give 1, 3 and 4: the book's worked example uses one of them, so ask all three together instead.

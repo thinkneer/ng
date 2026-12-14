@@ -14,7 +14,7 @@
       "2-methylpropan-1-ol"
     ],
     "answer": "C",
-    "model_answer": "**(c) 2-methylpropan-2-ol** (a 3$^\\circ$ alcohol).",
+    "model_answer": "**(c) 2-methylpropan-2-ol.** It is a 3° alcohol: the stable 3° carbocation forms at once, so the insoluble chloride clouds the Lucas reagent immediately.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q4"
   },
   {
@@ -32,7 +32,7 @@
       "2,4,6-tribromophenol"
     ],
     "answer": "D",
-    "model_answer": "**(d) 2,4,6-tribromophenol** (white precipitate).",
+    "model_answer": "**(d) 2,4,6-tribromophenol** (white precipitate). In water phenol ionises to phenoxide, which is so strongly activated that every ortho and para position is brominated.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q5"
   },
   {
@@ -68,7 +68,7 @@
       "A is false, but R is true."
     ],
     "answer": "A",
-    "model_answer": "**(a).**",
+    "model_answer": "**(a).** Both have $M=46$, but only ethanol has an O–H to form intermolecular hydrogen bonds; the ether's molecules are held by weak dipole forces only.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q7"
   },
   {
@@ -79,14 +79,14 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Write the equations for (i) Kolbe's reaction, (ii) the Reimer–Tiemann reaction.",
-    "model_answer": "(i) Sodium phenoxide $\\xrightarrow[\\text{(ii) H}^+]{\\text{(i) CO}_2,\\ 400\\text{ K},\\ 4\\text{--}7\\text{ atm}}$ 2-hydroxybenzoic acid (salicylic acid) [1]<br>\n(ii) Phenol $\\xrightarrow[\\text{(ii) H}^+]{\\text{(i) CHCl}_3\\text{ + aq. NaOH},\\ 340\\text{ K}}$ 2-hydroxybenzaldehyde (salicylaldehyde) [1]<br>\nIn the exam, draw the benzene rings with –OH and the new group at the ortho position.",
+    "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**(i) <u>Kolbe's reaction</u>:** sodium phenoxide takes up <mark>$\\ce{CO2}$ at the ortho position</mark>; acid then gives <u>salicylic acid</u> (2-hydroxybenzoic acid).\n$$\\begin{aligned}&\\ce{C6H5ONa + CO2}\\\\&\\ce{->[400 K][4-7 atm] o-HOC6H4COONa}\\\\&\\ce{->[H+] o-HOC6H4COOH}\\end{aligned}$$\n\n**(ii) <u>Reimer–Tiemann reaction</u>:** phenol with chloroform and aqueous NaOH puts a $\\ce{-CHO}$ group ortho; acid gives <u>salicylaldehyde</u>.\n$$\\begin{aligned}&\\ce{C6H5OH + CHCl3}\\\\&\\ce{->[aq. NaOH][340 K] o-HOC6H4CHO}\\end{aligned}$$\n(the intermediate is the substituted benzal chloride, hydrolysed by the alkali)\n\nIn the exam, draw the benzene ring with –OH and the new group side by side (ortho).\n\n:::tip Your answer must contain\n- the reagents and conditions over each arrow\n- the ortho product named for each\n:::\n\n**Marks are lost for:** putting the new group para; writing phenol (not phenoxide) as Kolbe's starting material; leaving out the acid step.",
     "scheme": [
       {
-        "step": "(i) Sodium phenoxide $\\xrightarrow[\\text{(ii) H}^+]{\\text{(i) CO}_2,\\ 400\\text{ K},\\ 4\\text{--}7\\text{ atm}}$ 2-hydroxybenzoic acid (salicylic acid)",
+        "step": "Kolbe: sodium phenoxide + CO₂ (400 K, 4–7 atm), then H⁺ → salicylic acid",
         "marks": 1
       },
       {
-        "step": "(ii) Phenol $\\xrightarrow[\\text{(ii) H}^+]{\\text{(i) CHCl}_3\\text{ + aq. NaOH},\\ 340\\text{ K}}$ 2-hydroxybenzaldehyde (salicylaldehyde)",
+        "step": "Reimer–Tiemann: phenol + CHCl₃ + aq. NaOH, then H⁺ → salicylaldehyde",
         "marks": 1
       }
     ],
@@ -101,14 +101,14 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "Give reasons: (i) o-nitrophenol is steam-volatile but p-nitrophenol is not; (ii) Grignard reagents must be prepared under anhydrous conditions.",
-    "model_answer": "(i) o-Nitrophenol has *intra*molecular hydrogen bonding, so its molecules are not associated and it is volatile; p-nitrophenol has *inter*molecular hydrogen bonding, so its molecules are associated. [1]<br>\n(ii) Grignard reagents react with water (any proton source) to give alkanes: $\\ce{RMgX + H2O -> RH + Mg(OH)X}$. [1]",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(i)** In o-nitrophenol the –OH and –NO₂ are side by side, so it forms an <u>intramolecular hydrogen bond</u>. Its molecules are <mark>not associated with each other</mark>, so it is volatile in steam. p-Nitrophenol forms <u>intermolecular hydrogen bonds</u>, so its molecules are associated and it is not steam-volatile.\n\n**(ii)** Grignard reagents are very strong bases: <u>any proton source</u>, even moisture, destroys them, giving an alkane.\n$$\\ce{RMgX + H2O -> RH + Mg(OH)X}$$\n\n:::tip Your answer must contain\n- intra- vs intermolecular hydrogen bonding, and what it does to association\n- the reaction of RMgX with water\n:::\n\n**Marks are lost for:** saying \"o-nitrophenol has no hydrogen bonding\"; mixing up which isomer is volatile.",
     "scheme": [
       {
-        "step": "(i) o-Nitrophenol has *intra*molecular hydrogen bonding, so its molecules are not associated and it is volatile; p-nitrophenol has *inter*molecular hydrogen bonding, so its molecules are associated.",
+        "step": "(i) Ortho: intramolecular H-bond, not associated, volatile; para: intermolecular H-bonds",
         "marks": 1
       },
       {
-        "step": "(ii) Grignard reagents react with water (any proton source) to give alkanes: $\\ce{RMgX + H2O -> RH + Mg(OH)X}$.",
+        "step": "(ii) RMgX + H₂O → RH + Mg(OH)X; protons destroy it",
         "marks": 1
       }
     ],
@@ -123,18 +123,18 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Write the mechanism of the acid-catalysed hydration of ethene to ethanol.",
-    "model_answer": "**Step 1** — protonation of the alkene by $\\ce{H3O+}$ to form a carbocation:<br>\n$\\begin{gathered}\\ce{CH2=CH2 + H3O+}\\\\ \\ce{-> CH3-CH2+ + H2O}\\end{gathered}$ [1]<br>\n**Step 2** — nucleophilic attack of water on the carbocation:<br>\n$\\begin{gathered}\\ce{CH3-CH2+ + H2O}\\\\ \\ce{-> CH3-CH2-OH2+}\\end{gathered}$ [1]<br>\n**Step 3** — deprotonation to give the alcohol:<br>\n$\\begin{gathered}\\ce{CH3-CH2-OH2+ + H2O}\\\\ \\ce{-> CH3CH2OH + H3O+}\\end{gathered}$ [1]",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Step 1:** <u>protonation of the alkene</u> by $\\ce{H3O+}$ (electrophilic attack) gives a <mark>carbocation</mark>.\n$$\\begin{aligned}&\\ce{CH2=CH2 + H3O+}\\\\&\\ce{-> CH3-CH2+ + H2O}\\end{aligned}$$\n**Step 2:** <u>nucleophilic attack of water</u> on the carbocation.\n$$\\begin{aligned}&\\ce{CH3-CH2+ + H2O}\\\\&\\ce{-> CH3-CH2-OH2+}\\end{aligned}$$\n**Step 3:** <u>deprotonation</u> gives ethanol and regenerates $\\ce{H3O+}$.\n$$\\begin{aligned}&\\ce{CH3-CH2-OH2+ + H2O}\\\\&\\ce{-> CH3CH2OH + H3O+}\\end{aligned}$$\n\n:::tip Your answer must contain\n- three steps, each with its equation and its name\n- the carbocation and the oxonium ion as intermediates\n:::\n\n**Marks are lost for:** writing the overall equation only; leaving out the charge on $\\ce{CH3CH2+}$; not regenerating the acid.",
     "scheme": [
       {
-        "step": "**Step 1** — protonation of the alkene by $\\ce{H3O+}$ to form a carbocation: $\\begin{gathered}\\ce{CH2=CH2 + H3O+}\\\\ \\ce{-> CH3-CH2+ + H2O}\\end{gathered}$",
+        "step": "Step 1: protonation of ethene → carbocation",
         "marks": 1
       },
       {
-        "step": "**Step 2** — nucleophilic attack of water on the carbocation: $\\begin{gathered}\\ce{CH3-CH2+ + H2O}\\\\ \\ce{-> CH3-CH2-OH2+}\\end{gathered}$",
+        "step": "Step 2: water attacks the carbocation → protonated alcohol",
         "marks": 1
       },
       {
-        "step": "**Step 3** — deprotonation to give the alcohol: $\\begin{gathered}\\ce{CH3-CH2-OH2+ + H2O}\\\\ \\ce{-> CH3CH2OH + H3O+}\\end{gathered}$",
+        "step": "Step 3: loss of H⁺ to water → ethanol + H₃O⁺",
         "marks": 1
       }
     ],
@@ -148,19 +148,19 @@
     "marks": 3,
     "stars": 2,
     "label": "PYQ-style",
-    "stem": "(a) Write the products of (i) $\\ce{(CH3)3C-O-CH3 + HI}$, (ii) $\\ce{C6H5-O-CH3 + HI}$. [2]<br>\n(b) Why can't tert-butyl methyl ether be made from $\\ce{(CH3)3C-Br}$ and $\\ce{CH3ONa}$? [1]",
-    "model_answer": "(a) (i) $\\begin{gathered}\\ce{(CH3)3C-O-CH3 + HI}\\\\ \\ce{-> (CH3)3C-I + CH3OH}\\end{gathered}$ (S$_\\text{N}$1 through the stable 3$^\\circ$ carbocation) [1]<br>\n(ii) $\\begin{gathered}\\ce{C6H5-O-CH3 + HI}\\\\ \\ce{-> C6H5OH + CH3I}\\end{gathered}$ (the O–aryl bond has partial double-bond character and is not broken) [1]<br>\n(b) Methoxide is a strong base; with a 3$^\\circ$ halide, elimination wins over substitution and 2-methylpropene is formed. The ether is made from $\\ce{(CH3)3C-ONa + CH3Br}$ instead. [1]",
+    "stem": "(a) Write the products of (i) $\\ce{(CH3)3C-O-CH3 + HI}$, (ii) $\\ce{C6H5-O-CH3 + HI}$.<br>(b) Why can't tert-butyl methyl ether be made from $\\ce{(CH3)3C-Br}$ and $\\ce{CH3ONa}$?",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)(i)** The 3° carbocation is stable, so the bond to the <u>tert-butyl group</u> breaks ($S_N1$):\n$$\\begin{aligned}&\\ce{(CH3)3C-O-CH3 + HI}\\\\&\\ce{-> (CH3)3C-I + CH3OH}\\end{aligned}$$\n**(ii)** The <u>O–aryl bond</u> has partial double-bond character and does not break; iodide attacks the methyl carbon:\n$$\\begin{aligned}&\\ce{C6H5-O-CH3 + HI}\\\\&\\ce{-> C6H5OH + CH3I}\\end{aligned}$$\n\n**(b)** Methoxide is a <u>strong base</u>; with a 3° halide <mark>elimination wins over substitution</mark>, giving 2-methylpropene. Use $\\ce{(CH3)3C-ONa + CH3Br}$ instead.\n\n:::tip Your answer must contain\n- tert-butyl iodide + methanol in (i); phenol + iodomethane in (ii)\n- elimination as the reason in (b), with the correct pair of reactants\n:::\n\n**Marks are lost for:** iodobenzene in (ii); methyl iodide + tert-butanol in (i).",
     "scheme": [
       {
-        "step": "(a) (i) $\\begin{gathered}\\ce{(CH3)3C-O-CH3 + HI}\\\\ \\ce{-> (CH3)3C-I + CH3OH}\\end{gathered}$ (S$_\\text{N}$1 through the stable 3$^\\circ$ carbocation)",
+        "step": "(i) (CH₃)₃C–I + CH₃OH, via the 3° carbocation",
         "marks": 1
       },
       {
-        "step": "(ii) $\\begin{gathered}\\ce{C6H5-O-CH3 + HI}\\\\ \\ce{-> C6H5OH + CH3I}\\end{gathered}$ (the O–aryl bond has partial double-bond character and is not broken)",
+        "step": "(ii) C₆H₅OH + CH₃I; O–aryl bond not broken",
         "marks": 1
       },
       {
-        "step": "(b) Methoxide is a strong base; with a 3$^\\circ$ halide, elimination wins over substitution and 2-methylpropene is formed. The ether is made from $\\ce{(CH3)3C-ONa + CH3Br}$ instead.",
+        "step": "(b) 3° halide + strong base → elimination (2-methylpropene); use t-butoxide + CH₃Br",
         "marks": 1
       }
     ],
@@ -175,30 +175,34 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "Compound A ($\\ce{C3H8O}$) gives turbidity with Lucas reagent in about five minutes. When vapours of A are passed over copper at 573 K, B ($\\ce{C3H6O}$) is formed. Heating A with conc. $\\ce{H2SO4}$ at 443 K gives C ($\\ce{C3H6}$). C adds HBr to give D, and D gives back A with aqueous KOH. D reacts with sodium in dry ether to give E ($\\ce{C6H14}$). Identify A to E and write the equations.",
-    "model_answer": "Turbidity in about five minutes ⇒ A is a secondary alcohol.<br>\n**A = propan-2-ol**, $\\ce{CH3CH(OH)CH3}$   **B = propanone**, $\\ce{CH3COCH3}$<br>\n**C = propene**, $\\ce{CH3CH=CH2}$   **D = 2-bromopropane**, $\\ce{CH3CH(Br)CH3}$<br>\n**E = 2,3-dimethylbutane**, $\\ce{(CH3)2CH-CH(CH3)2}$ [½ each = 2½]<br>\n$\\begin{gathered}\\ce{CH3CH(OH)CH3}\\\\ \\ce{->[Cu][573 K] CH3COCH3}\\\\ \\text{+ }\\ce{H2}\\end{gathered}$ [½]<br>\n$\\begin{gathered}\\ce{CH3CH(OH)CH3}\\\\ \\ce{->[conc. H2SO4][443 K] CH3CH=CH2}\\\\ \\text{+ }\\ce{H2O}\\end{gathered}$ [½]<br>\n$\\begin{gathered}\\ce{CH3CH=CH2 + HBr}\\\\ \\ce{-> CH3CH(Br)CH3}\\end{gathered}$ (Markovnikov) [½]<br>\n$\\begin{gathered}\\ce{CH3CH(Br)CH3 + KOH(aq)}\\\\ \\ce{-> CH3CH(OH)CH3 + KBr}\\end{gathered}$ [½]<br>\n$\\begin{gathered}\\ce{2CH3CH(Br)CH3 + 2Na}\\\\ \\ce{->[dry ether] (CH3)2CH-CH(CH3)2}\\\\ \\text{+ }\\ce{2NaBr}\\end{gathered}$ [½]",
+    "model_answer": "*How much to write: 14 lines · 9 minutes*\n\nTurbidity with Lucas reagent in about five minutes ⇒ <mark>A is a secondary alcohol</mark>.\n\n**A** = <u>propan-2-ol</u>, $\\ce{CH3CH(OH)CH3}$<br>\n**B** = <u>propanone</u>, $\\ce{CH3COCH3}$<br>\n**C** = <u>propene</u>, $\\ce{CH3CH=CH2}$<br>\n**D** = <u>2-bromopropane</u>, $\\ce{CH3CHBrCH3}$<br>\n**E** = <u>2,3-dimethylbutane</u>, $\\ce{(CH3)2CH-CH(CH3)2}$\n\n$$\\begin{aligned}&\\ce{CH3CH(OH)CH3}\\\\&\\ce{->[Cu][573 K] CH3COCH3 + H2}\\end{aligned}$$\n$$\\begin{aligned}&\\ce{CH3CH(OH)CH3}\\\\&\\ce{->[conc. H2SO4][443 K] CH3CH=CH2 + H2O}\\end{aligned}$$\n$$\\begin{aligned}&\\ce{CH3CH=CH2 + HBr}\\\\&\\ce{-> CH3CHBrCH3}\\end{aligned}$$\n(Markovnikov addition)\n$$\\begin{aligned}&\\ce{CH3CHBrCH3 + KOH(aq)}\\\\&\\ce{-> CH3CH(OH)CH3 + KBr}\\end{aligned}$$\n$$\\begin{aligned}&\\ce{2CH3CHBrCH3 + 2Na}\\\\&\\ce{->[dry ether] (CH3)2CH-CH(CH3)2}\\\\&\\ce{+ 2NaBr}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the Lucas clue used to make A secondary\n- all five names with structures\n- the five equations with conditions\n:::\n\n**Marks are lost for:** A = propan-1-ol (it would give propanal, not $\\ce{C3H6O}$ ketone, and no turbidity at room temperature); 1-bromopropane for D (anti-Markovnikov); hexane for E.",
     "scheme": [
       {
-        "step": "Turbidity in about five minutes ⇒ A is a secondary alcohol. **A = propan-2-ol**, $\\ce{CH3CH(OH)CH3}$   **B = propanone**, $\\ce{CH3COCH3}$ **C = propene**, $\\ce{CH3CH=CH2}$   **D = 2-bromopropane**, $\\ce{CH3CH(Br)CH3}$ **E = 2,3-dimethylbutane**, $\\ce{(CH3)2CH-CH(CH3)2}$",
-        "marks": 2.5
+        "step": "A propan-2-ol (from the Lucas clue) and B propanone",
+        "marks": 1
       },
       {
-        "step": "$\\begin{gathered}\\ce{CH3CH(OH)CH3}\\\\ \\ce{->[Cu][573 K] CH3COCH3}\\\\ \\text{+ }\\ce{H2}\\end{gathered}$",
+        "step": "C propene, D 2-bromopropane, E 2,3-dimethylbutane",
+        "marks": 1.5
+      },
+      {
+        "step": "Cu/573 K dehydrogenation equation",
         "marks": 0.5
       },
       {
-        "step": "$\\begin{gathered}\\ce{CH3CH(OH)CH3}\\\\ \\ce{->[conc. H2SO4][443 K] CH3CH=CH2}\\\\ \\text{+ }\\ce{H2O}\\end{gathered}$",
+        "step": "Dehydration (443 K) equation",
         "marks": 0.5
       },
       {
-        "step": "$\\begin{gathered}\\ce{CH3CH=CH2 + HBr}\\\\ \\ce{-> CH3CH(Br)CH3}\\end{gathered}$ (Markovnikov)",
+        "step": "HBr addition (Markovnikov) equation",
         "marks": 0.5
       },
       {
-        "step": "$\\begin{gathered}\\ce{CH3CH(Br)CH3 + KOH(aq)}\\\\ \\ce{-> CH3CH(OH)CH3 + KBr}\\end{gathered}$",
+        "step": "Aqueous KOH equation",
         "marks": 0.5
       },
       {
-        "step": "$\\begin{gathered}\\ce{2CH3CH(Br)CH3 + 2Na}\\\\ \\ce{->[dry ether] (CH3)2CH-CH(CH3)2}\\\\ \\text{+ }\\ce{2NaBr}\\end{gathered}$",
+        "step": "Wurtz equation for E",
         "marks": 0.5
       }
     ],
@@ -212,27 +216,27 @@
     "marks": 5,
     "stars": 3,
     "label": "PYQ-style",
-    "stem": "(a) Arrange ethanol, phenol, 4-methylphenol and 4-nitrophenol in increasing order of acid strength and explain the order. [2]<br>\n(b) Write equations for what happens when: (i) phenol is heated with zinc dust; (ii) propan-1-ol is oxidised with PCC; (iii) anisole is treated with $\\ce{CH3Cl}$ and anhydrous $\\ce{AlCl3}$. [3]",
-    "model_answer": "(a) ethanol $<$ 4-methylphenol $<$ phenol $<$ 4-nitrophenol [1]<br>\nPhenols are more acidic than ethanol because the phenoxide ion is stabilised by resonance; ethoxide is not. $\\ce{-NO2}$ ($-I$, $-R$) spreads the negative charge further and raises acidity; $\\ce{-CH3}$ (+I) intensifies the charge and lowers it. [1]<br>\n(b) (i) $\\ce{C6H5OH + Zn ->[\\Delta] C6H6 + ZnO}$ [1]<br>\n(ii) $\\ce{CH3CH2CH2OH ->[PCC] CH3CH2CHO}$ (propanal; oxidation stops at the aldehyde) [1]<br>\n(iii) $\\ce{C6H5OCH3 + CH3Cl ->[anhyd. AlCl3]}$ 4-methoxytoluene (major) + 2-methoxytoluene (minor) + HCl [1]",
+    "stem": "(a) Arrange ethanol, phenol, 4-methylphenol and 4-nitrophenol in increasing order of acid strength and explain the order.<br>(b) Write equations for what happens when: (i) phenol is heated with zinc dust; (ii) propan-1-ol is oxidised with PCC; (iii) anisole is treated with $\\ce{CH3Cl}$ and anhydrous $\\ce{AlCl3}$.",
+    "model_answer": "*How much to write: 12 lines · 8 minutes*\n\n**(a)** <mark>ethanol < 4-methylphenol < phenol < 4-nitrophenol</mark>\n\nAcid strength follows the <u>stability of the anion</u>. Phenoxide is <u>stabilised by resonance</u> (charge spread over the ring); ethoxide is not, and the ethyl group (+I) piles charge on O. $\\ce{-NO2}$ (−I, −R) <u>spreads the charge further</u> and raises acidity; $\\ce{-CH3}$ (+I) intensifies it and lowers acidity.\n\n**(b)(i)**\n$$\\begin{aligned}&\\ce{C6H5OH + Zn}\\\\&\\ce{->[\\Delta] C6H6 + ZnO}\\end{aligned}$$\n**(ii)** PCC stops at the <u>aldehyde</u> (propanal):\n$$\\ce{CH3CH2CH2OH ->[PCC] CH3CH2CHO}$$\n**(iii)** <u>Friedel–Crafts alkylation</u>, ortho and para:\n$$\\begin{aligned}&\\ce{C6H5OCH3 + CH3Cl}\\\\&\\ce{->[anhyd. AlCl3] CH3OC6H4CH3 + HCl}\\end{aligned}$$\n4-methoxytoluene (major) and 2-methoxytoluene (minor).\n\n:::tip Your answer must contain\n- the order, then the reason in terms of the anion's stability\n- one equation for each of (i), (ii), (iii), with the main product named\n:::\n\n**Marks are lost for:** putting 4-methylphenol above phenol; propanoic acid in (ii); a meta product in (iii).",
     "scheme": [
       {
-        "step": "(a) ethanol $<$ 4-methylphenol $<$ phenol $<$ 4-nitrophenol",
+        "step": "(a) Correct increasing order",
         "marks": 1
       },
       {
-        "step": "Phenols are more acidic than ethanol because the phenoxide ion is stabilised by resonance; ethoxide is not. $\\ce{-NO2}$ ($-I$, $-R$) spreads the negative charge further and raises acidity; $\\ce{-CH3}$ (+I) intensifies the charge and lowers it.",
+        "step": "(a) Reason: resonance-stabilised phenoxide; −NO₂ stabilises, −CH₃ destabilises",
         "marks": 1
       },
       {
-        "step": "(b) (i) $\\ce{C6H5OH + Zn ->[\\Delta] C6H6 + ZnO}$",
+        "step": "(b)(i) Phenol + Zn → benzene + ZnO",
         "marks": 1
       },
       {
-        "step": "(ii) $\\ce{CH3CH2CH2OH ->[PCC] CH3CH2CHO}$ (propanal; oxidation stops at the aldehyde)",
+        "step": "(b)(ii) Propan-1-ol → propanal with PCC",
         "marks": 1
       },
       {
-        "step": "(iii) $\\ce{C6H5OCH3 + CH3Cl ->[anhyd. AlCl3]}$ 4-methoxytoluene (major) + 2-methoxytoluene (minor) + HCl",
+        "step": "(b)(iii) Anisole → 2- and 4-methoxytoluene (para major)",
         "marks": 1
       }
     ],
@@ -279,7 +283,7 @@
     "id": "chem-c07-q03",
     "chapter": "ch-07",
     "type": "case",
-    "marks": 4.0,
+    "marks": 4,
     "stars": 2,
     "label": "PYQ-style",
     "stem": "*Ethanol for industry is made in huge amounts by fermenting molasses with yeast. The process is carried out in the absence of air. Before it is sold for industrial use the alcohol is deliberately made unfit for drinking. Illegally made liquor sometimes contains methanol, and drinking it has caused blindness and many deaths.*",
@@ -287,15 +291,15 @@
       {
         "id": "i",
         "stem": "Name the two enzymes involved in fermentation of molasses and state what each does.",
-        "marks": 1.0,
-        "model_answer": "Invertase converts sucrose into glucose and fructose. [½] Zymase converts glucose and fructose into ethanol and carbon dioxide. [½]",
+        "marks": 1,
+        "model_answer": "<u>Invertase</u> converts sucrose into glucose and fructose; <u>zymase</u> (in yeast) converts glucose and fructose into ethanol and carbon dioxide.",
         "scheme": [
           {
-            "step": "Invertase converts sucrose into glucose and fructose.",
+            "step": "Invertase: sucrose → glucose + fructose",
             "marks": 0.5
           },
           {
-            "step": "Zymase converts glucose and fructose into ethanol and carbon dioxide.",
+            "step": "Zymase: glucose/fructose → ethanol + CO₂",
             "marks": 0.5
           }
         ]
@@ -304,10 +308,10 @@
         "id": "ii",
         "stem": "What is denatured alcohol?",
         "marks": 1,
-        "model_answer": "Ethanol made unfit for drinking by adding copper sulphate (for colour) and pyridine (for a foul smell). [1]",
+        "model_answer": "Ethanol made <u>unfit for drinking</u> by adding <u>copper sulphate</u> (colour) and <u>pyridine</u> (foul smell).",
         "scheme": [
           {
-            "step": "Ethanol made unfit for drinking by adding copper sulphate (for colour) and pyridine (for a foul smell).",
+            "step": "Unfit for drinking: copper sulphate + pyridine added",
             "marks": 1
           }
         ]
@@ -316,20 +320,356 @@
         "id": "iii",
         "stem": "How is methanol manufactured? Write the equation with conditions.",
         "marks": 2,
-        "model_answer": "By catalytic hydrogenation of carbon monoxide: $\\ce{CO + 2H2 -> CH3OH}$ [1] Conditions: $\\ce{ZnO-Cr2O3}$ catalyst, 573–673 K, 200–300 atm. [1]",
+        "model_answer": "By <u>catalytic hydrogenation of carbon monoxide</u>:\n$$\\begin{aligned}&\\ce{CO + 2H2}\\\\&\\ce{->[ZnO-Cr2O3][high T, high P] CH3OH}\\end{aligned}$$\nCatalyst $\\ce{ZnO-Cr2O3}$, about 573–673 K and 200–300 atm.",
         "scheme": [
           {
-            "step": "By catalytic hydrogenation of carbon monoxide: $\\ce{CO + 2H2 -> CH3OH}$",
+            "step": "CO + 2H₂ → CH₃OH",
             "marks": 1
           },
           {
-            "step": "Conditions: $\\ce{ZnO-Cr2O3}$ catalyst, 573–673 K, 200–300 atm.",
+            "step": "ZnO–Cr₂O₃ catalyst, high temperature and pressure",
             "marks": 1
           }
         ]
       }
     ],
     "hint": "Two yeast enzymes act one after the other. For methanol, think of carbon monoxide and hydrogen.",
-    "source_note": "Added Nov 2026 (from the old case-based angles)"
+    "source_note": "Added Nov 2026 (from the old case-based angles)",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(i)** <u>Invertase</u>: sucrose → glucose + fructose. <u>Zymase</u> (yeast): glucose and fructose → ethanol + $\\ce{CO2}$.\n\n**(ii)** <u>Denatured alcohol</u> is ethanol made unfit for drinking by adding copper sulphate (to colour it) and pyridine (a foul smell).\n\n**(iii)** <mark>Catalytic hydrogenation of carbon monoxide</mark>:\n$$\\ce{CO + 2H2 ->[ZnO-Cr2O3] CH3OH}$$\nat high pressure (about 200–300 atm) and 573–673 K.\n\n:::tip Your answer must contain\n- both enzymes with what each does\n- the two substances added in denaturation, with why\n- the equation and the catalyst for methanol\n:::\n\n**Marks are lost for:** swapping invertase and zymase; \"methanol is added to denature\" (the book's method is copper sulphate + pyridine); no catalyst.",
+    "topic": "Commercially important alcohols"
+  },
+  {
+    "id": "chem-c07-q04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "Hydroboration–oxidation of 2-methylpropene gives",
+    "options": [
+      "2-methylpropan-2-ol",
+      "2-methylpropan-1-ol",
+      "butan-2-ol",
+      "2-methylpropanal"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) 2-methylpropan-1-ol.** Boron adds to the less substituted carbon, so –OH ends up there: the product looks like anti-Markovnikov addition of water.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "In the manufacture of phenol from cumene, the other product is",
+    "options": [
+      "methanol",
+      "propanal",
+      "propanone",
+      "benzoic acid"
+    ],
+    "answer": "C",
+    "model_answer": "**(c) propanone (acetone).** Cumene is oxidised in air to cumene hydroperoxide, which dilute acid splits into phenol and acetone; both are sold.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "Which reagent distinguishes phenol from ethanol?",
+    "options": [
+      "Sodium metal",
+      "Neutral iron(III) chloride solution",
+      "Acidified potassium dichromate",
+      "Conc. sulphuric acid"
+    ],
+    "answer": "B",
+    "model_answer": "**(b) Neutral $\\ce{FeCl3}$.** Phenol gives a violet colour (iron–phenoxide complex); ethanol does not. Both react with sodium, so (a) cannot tell them apart.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q07",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "stem": "**Assertion (A):** Phenol is brominated by bromine even without a Lewis acid.<br>**Reason (R):** The –OH group increases the electron density at the ortho and para positions by resonance.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** The lone pair on O is delocalised into the ring, so the ring is activated enough to polarise $\\ce{Br2}$ by itself; $\\ce{FeBr3}$ is not needed.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "stem": "**Assertion (A):** tert-Butyl methyl ether with HI gives tert-butyl iodide and methanol.<br>**Reason (R):** The reaction goes by $S_N2$ attack of iodide on the less hindered carbon.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** A is true, but the reason is wrong: with a 3° group the protonated ether splits by $S_N1$, through the stable tert-butyl carbocation.",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "stem": "Propene gives different alcohols by acid-catalysed hydration and by hydroboration–oxidation. Write both reactions and name the products.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Acid-catalysed hydration** follows <u>Markovnikov's rule</u> (via the 2° carbocation):\n$$\\begin{aligned}&\\ce{CH3CH=CH2 + H2O}\\\\&\\ce{->[H+] CH3CH(OH)CH3}\\end{aligned}$$\n<u>propan-2-ol</u>.\n\n**Hydroboration–oxidation**: boron adds to the end carbon, then $\\ce{H2O2}$/$\\ce{OH-}$ puts –OH there:\n$$\\begin{aligned}&\\ce{3CH3CH=CH2}\\\\&\\ce{->[(BH3)2] (CH3CH2CH2)3B}\\\\&\\ce{->[H2O2][OH-] 3CH3CH2CH2OH}\\end{aligned}$$\n<mark>propan-1-ol</mark>: water appears to add against Markovnikov's rule.\n\n:::tip Your answer must contain\n- both equations with reagents\n- propan-2-ol from hydration, propan-1-ol from hydroboration\n:::\n\n**Marks are lost for:** the same product for both; leaving out $\\ce{H2O2}$ and $\\ce{OH-}$ in the second step.",
+    "scheme": [
+      {
+        "step": "Hydration: CH₃CH=CH₂ + H₂O (H⁺) → propan-2-ol",
+        "marks": 1
+      },
+      {
+        "step": "Hydroboration–oxidation: (BH₃)₂ then H₂O₂/OH⁻ → propan-1-ol",
+        "marks": 1
+      }
+    ],
+    "hint": "One route goes through the more stable carbocation; in the other, boron goes to the carbon with more hydrogens.",
+    "topic": "Preparation of alcohols",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q10",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "stem": "Give one chemical test each to distinguish: (i) phenol and ethanol; (ii) propan-2-ol and 2-methylpropan-2-ol.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(i)** Add <u>neutral $\\ce{FeCl3}$ solution</u>: phenol gives a <mark>violet colour</mark>; ethanol gives none.\n(Or bromine water: phenol gives a white precipitate of 2,4,6-tribromophenol; ethanol does not.)\n\n**(ii)** <u>Lucas test</u> (conc. HCl + $\\ce{ZnCl2}$) at room temperature: 2-methylpropan-2-ol (3°) turns cloudy <u>at once</u>; propan-2-ol (2°) turns cloudy in about <u>five minutes</u>.\n\n:::tip Your answer must contain\n- the reagent, and what each compound does with it\n- the time difference in the Lucas test\n:::\n\n**Marks are lost for:** \"sodium metal\" (both give $\\ce{H2}$); naming the test without the observations.",
+    "scheme": [
+      {
+        "step": "(i) Neutral FeCl₃: violet with phenol only (or Br₂ water: white ppt)",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Lucas: 3° immediate turbidity, 2° in about 5 minutes",
+        "marks": 1
+      }
+    ],
+    "hint": "Pick a reagent where only one of the pair changes, and say what you see with each.",
+    "topic": "Distinction tests",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "stem": "Write the mechanism of the acid-catalysed dehydration of ethanol to ethene at 443 K.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Step 1:** <u>protonation of the alcohol</u> (fast) gives the protonated alcohol (oxonium ion).\n$$\\begin{aligned}&\\ce{CH3CH2-OH + H+}\\\\&\\ce{-> CH3CH2-OH2+}\\end{aligned}$$\n**Step 2:** <u>loss of water</u> gives a carbocation; <mark>this is the slowest, rate-determining step</mark>.\n$$\\ce{CH3CH2-OH2+ -> CH3CH2+ + H2O}$$\n**Step 3:** <u>loss of a proton</u> from the next carbon forms the double bond.\n$$\\ce{CH3CH2+ -> CH2=CH2 + H+}$$\n\nThe acid is given back in step 3, so it is a catalyst; conc. $\\ce{H2SO4}$ also removes the water formed.\n\n:::tip Your answer must contain\n- three steps with equations\n- step 2 named as the slow step\n- the acid regenerated\n:::\n\n**Marks are lost for:** losing $\\ce{OH-}$ directly (it is a poor leaving group; water leaves); writing ethoxyethane (that forms at 413 K with excess alcohol).",
+    "scheme": [
+      {
+        "step": "Step 1: protonation of ethanol → CH₃CH₂OH₂⁺",
+        "marks": 1
+      },
+      {
+        "step": "Step 2: loss of water → carbocation (slow step)",
+        "marks": 1
+      },
+      {
+        "step": "Step 3: loss of H⁺ → ethene; acid regenerated",
+        "marks": 1
+      }
+    ],
+    "hint": "Turn –OH into a good leaving group first; then lose water, then lose a proton.",
+    "topic": "Reactions of alcohols",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "stem": "Choose suitable reactants for a Williamson synthesis of (i) 2-methoxy-2-methylbutane and (ii) ethoxybenzene. In each case explain why the other possible pair fails.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nWilliamson synthesis is an <u>$S_N2$ reaction</u> of an alkoxide or phenoxide with an alkyl halide, so the <mark>halide must be primary (or methyl)</mark>.\n\n**(i)** Use sodium 2-methylbutan-2-oxide and <u>bromomethane</u>:\n$$\\begin{aligned}&\\ce{(CH3)2C(ONa)CH2CH3 + CH3Br}\\\\&\\ce{-> (CH3)2C(OCH3)CH2CH3 + NaBr}\\end{aligned}$$\nThe other pair (2-bromo-2-methylbutane + $\\ce{CH3ONa}$) is a 3° halide with a strong base: <u>elimination</u> gives alkenes instead.\n\n**(ii)** Use <u>sodium phenoxide</u> and bromoethane:\n$$\\begin{aligned}&\\ce{C6H5ONa + C2H5Br}\\\\&\\ce{-> C6H5OC2H5 + NaBr}\\end{aligned}$$\nThe other pair (bromobenzene + $\\ce{C2H5ONa}$) fails because the <u>C–Br bond of an aryl halide</u> has partial double-bond character and does not undergo $S_N2$.\n\n:::tip Your answer must contain\n- the $S_N2$ / primary-halide rule\n- the right pair with an equation for each ether\n- why each wrong pair fails: elimination in (i), aryl halide in (ii)\n:::\n\n**Marks are lost for:** a tertiary halide as the reactant; bromobenzene + ethoxide in (ii).",
+    "scheme": [
+      {
+        "step": "Rule: S_N2, so the halide must be methyl or primary",
+        "marks": 1
+      },
+      {
+        "step": "(i) Tertiary alkoxide + CH₃Br, with equation; other pair eliminates",
+        "marks": 1
+      },
+      {
+        "step": "(ii) C₆H₅ONa + C₂H₅Br, with equation; aryl halide does not substitute",
+        "marks": 1
+      }
+    ],
+    "hint": "Which part of an ether can come from the halide in an S_N2 reaction, and which cannot?",
+    "topic": "Preparation of ethers",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "stem": "0.94 g of phenol is treated with excess bromine water. (a) Write the equation. (b) Find the mass of the white precipitate formed, and the mass of bromine used. (C = 12, H = 1, O = 16, Br = 80)",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a)** The phenoxide ion in water is <u>strongly activated</u>, so all three ortho/para positions are brominated:\n$$\\begin{aligned}&\\ce{C6H5OH + 3Br2}\\\\&\\ce{-> C6H2Br3OH v + 3HBr}\\end{aligned}$$\n<u>2,4,6-tribromophenol</u> (white precipitate).\n\n**(b) Given:** 0.94 g phenol, $M=94$ g mol⁻¹<br>\n**To find:** mass of $\\ce{C6H2Br3OH}$ ($M=331$) and of $\\ce{Br2}$ ($M=160$)\n\n**Solution:**\n$$n_\\text{phenol}=\\frac{0.94}{94}=0.0100\\ \\text{mol}$$\n$$m_\\text{ppt}=0.0100\\times331$$\n$$\\boxed{m_\\text{ppt}=3.31\\ \\text{g}}$$\n<mark>Three $\\ce{Br2}$ for each phenol</mark>:\n$$m_{\\ce{Br2}}=3\\times0.0100\\times160$$\n$$\\boxed{m_{\\ce{Br2}}=4.80\\ \\text{g}}$$\n\n:::tip Your answer must contain\n- the balanced equation with three $\\ce{Br2}$\n- moles of phenol first, then the 1 : 1 and 1 : 3 ratios\n- both answers with units\n:::\n\n**Marks are lost for:** a monobromophenol (that needs $\\ce{Br2}$ in $\\ce{CS2}$ at low temperature); using one $\\ce{Br2}$; $M = 94$ forgotten for phenol.",
+    "scheme": [
+      {
+        "step": "Equation: C₆H₅OH + 3Br₂ → 2,4,6-tribromophenol + 3HBr",
+        "marks": 1
+      },
+      {
+        "step": "0.0100 mol phenol → 3.31 g precipitate",
+        "marks": 1
+      },
+      {
+        "step": "0.0300 mol Br₂ → 4.80 g",
+        "marks": 1
+      }
+    ],
+    "hint": "Bromine water puts bromine on every ortho and para position. Count the Br₂ molecules that takes.",
+    "topic": "Reactions of phenols",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q14",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "stem": "*In the body, alcohols are oxidised by enzymes in the same order as in the lab: first to an aldehyde, then to an acid. Methanol is far more dangerous than ethanol: small amounts can cause blindness and larger amounts death. Doctors treat methanol poisoning with an intravenous drip of dilute ethanol. Ethanol itself is made by fermenting sugars with yeast in the absence of air; the yeast's enzyme stops working once the alcohol reaches about 14 %.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Name the two products formed in turn when methanol is oxidised in the body.",
+        "marks": 1,
+        "model_answer": "<u>Methanal</u> ($\\ce{HCHO}$), then <u>methanoic acid</u> ($\\ce{HCOOH}$).",
+        "scheme": [
+          {
+            "step": "Methanal, then methanoic acid",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Why does a drip of dilute ethanol help a patient with methanol poisoning?",
+        "marks": 1,
+        "model_answer": "The same enzyme acts on ethanol; given a lot of ethanol it is <u>kept busy (swamped)</u>, so little methanol is oxidised and the kidneys get time to <u>excrete the methanol</u>.",
+        "scheme": [
+          {
+            "step": "Enzyme swamped by ethanol; methanol excreted unchanged",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Why must air be kept out of a fermentation tank, and why can fermentation not give ethanol much above 14 %?<br>**OR**<br>Find the mass of ethanol and of carbon dioxide formed when 90 g of glucose is fermented completely. (C = 12, H = 1, O = 16)",
+        "marks": 2,
+        "model_answer": "Air must be kept out because oxygen <u>oxidises ethanol to ethanoic acid</u>, spoiling the product. Above about 14 % alcohol the <u>zymase is inhibited</u>, so fermentation stops.\n\n**OR**\n$$\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$$\n$n=90/180=0.500$ mol glucose → 1.00 mol of each product: ethanol $=46$ g, $\\ce{CO2}=44$ g.",
+        "scheme": [
+          {
+            "step": "O₂ oxidises ethanol to ethanoic acid (or: equation, 0.500 mol glucose)",
+            "marks": 1
+          },
+          {
+            "step": "Zymase inhibited above ~14 % (or: 46 g ethanol and 44 g CO₂)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(i)** <u>Methanal</u>, $\\ce{HCHO}$, then <u>methanoic acid</u>, $\\ce{HCOOH}$; these products cause the damage.\n\n**(ii)** The enzyme that oxidises methanol also oxidises ethanol. A large dose of ethanol <mark>keeps the enzyme busy</mark>, so methanol is hardly oxidised and the <u>kidneys excrete it</u> unchanged.\n\n**(iii)** Oxygen of air would <u>oxidise ethanol to ethanoic acid</u>. Fermentation is anaerobic for this reason. Above about 14 % alcohol the enzyme <u>zymase is inhibited</u>, so the yeast stops.\n\n**OR**\n$$\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$$\n$$n=\\frac{90}{180}=0.500\\ \\text{mol}$$\nEthanol: $1.00\\times46$, so $\\boxed{46\\ \\text{g}}$<br>\n$\\ce{CO2}$: $1.00\\times44$, so $\\boxed{44\\ \\text{g}}$\n\n:::tip Your answer must contain\n- methanal and methanoic acid, in that order\n- the enzyme-swamping idea for the drip\n- ethanoic acid from air; zymase stopped at about 14 % (or the 1 : 2 : 2 ratio and both masses)\n:::\n\n**Marks are lost for:** \"ethanol neutralises methanol\"; forgetting the factor 2 in the fermentation equation.",
+    "hint": "Follow the oxidation ladder: alcohol → aldehyde → acid. Then ask what happens when two alcohols compete for one enzyme.",
+    "topic": "Alcohols in the body and industry",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q15",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "stem": "On heating with conc. $\\ce{H2SO4}$, 3,3-dimethylbutan-2-ol gives mainly 2,3-dimethylbut-2-ene, not 3,3-dimethylbut-1-ene. Explain with a mechanism.",
+    "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**Step 1:** protonation and <u>loss of water</u> give a <u>2° carbocation</u> on C-2.\n$$\\begin{aligned}&\\ce{CH3CH(OH)C(CH3)3 ->[H+]}\\\\&\\ce{CH3CH(OH2+)C(CH3)3}\\\\&\\ce{-> CH3CH+C(CH3)3 + H2O}\\end{aligned}$$\n**Step 2:** a <mark>1,2-methyl shift</mark> from C-3 to C-2 turns it into a more stable <u>3° carbocation</u>.\n$$\\begin{aligned}&\\ce{CH3CH+C(CH3)3}\\\\&\\ce{-> CH3CH(CH3)C+(CH3)2}\\end{aligned}$$\n**Step 3:** loss of H⁺ from C-2 gives the <u>more substituted alkene</u> (Saytzeff):\n$$\\begin{aligned}&\\ce{(CH3)2C+CH(CH3)2}\\\\&\\ce{-> (CH3)2C=C(CH3)2 + H+}\\end{aligned}$$\n2,3-dimethylbut-2-ene has four alkyl groups on the double bond, so it is the most stable product.\n\n:::tip Your answer must contain\n- the 2° carbocation first\n- the methyl shift to a 3° carbocation, with the reason\n- loss of a proton to the tetrasubstituted alkene\n:::\n\n**Marks are lost for:** a hydride shift (C-3 has no H; a methyl moves); forming the alkene straight from the 2° carbocation.",
+    "scheme": [
+      {
+        "step": "Protonation, loss of water → 2° carbocation",
+        "marks": 1
+      },
+      {
+        "step": "1,2-methyl shift → 3° carbocation (more stable)",
+        "marks": 1
+      },
+      {
+        "step": "Loss of H⁺ → 2,3-dimethylbut-2-ene (most substituted alkene)",
+        "marks": 1
+      }
+    ],
+    "hint": "The first carbocation is secondary. Can a group move from the next carbon to make it tertiary?",
+    "topic": "Reactions of alcohols",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
+  },
+  {
+    "id": "chem-c07-q16",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "stem": "0.74 g of a saturated alcohol A reacts with excess sodium to give 112 mL of hydrogen at STP. A turns Lucas reagent cloudy at once and is not oxidised by acidified $\\ce{K2Cr2O7}$.<br>(a) Find the molar mass and molecular formula of A.<br>(b) Identify A. What does A give when its vapour is passed over copper at 573 K? Write the equation.<br>(c) Show how A can be made from a Grignard reagent. (Molar volume at STP = 22.4 L)",
+    "model_answer": "*How much to write: 14 lines · 9 minutes*\n\n**(a) Given:** 0.74 g of A, 112 mL $\\ce{H2}$ at STP<br>\n**To find:** molar mass and formula of A\n\n**Solution:** two alcohol molecules give one $\\ce{H2}$:\n$$\\ce{2ROH + 2Na -> 2RONa + H2}$$\n$$n_{\\ce{H2}}=\\frac{0.112}{22.4}=0.00500\\ \\text{mol}$$\n$$n_A=2\\times0.00500=0.0100\\ \\text{mol}$$\n$$M=\\frac{0.74}{0.0100}=74\\ \\text{g mol}^{-1}$$\nFor $\\ce{C_nH_{2n+1}OH}$: $14n+18=74$, so $n=4$:\n$$\\boxed{A=\\ce{C4H10O},\\ M=74}$$\n\n**(b)** Instant turbidity with Lucas reagent and no oxidation ⇒ a <u>tertiary alcohol</u>. The only 3° alcohol of $\\ce{C4H10O}$ is <mark>2-methylpropan-2-ol</mark>, $\\ce{(CH3)3COH}$. Over hot copper a 3° alcohol is <u>dehydrated</u> (it has no H on the carbinol carbon to lose):\n$$\\begin{aligned}&\\ce{(CH3)3COH}\\\\&\\ce{->[Cu][573 K] (CH3)2C=CH2 + H2O}\\end{aligned}$$\n<u>2-methylpropene</u>.\n\n**(c)** Methylmagnesium bromide adds to <u>propanone</u>; hydrolysis gives the 3° alcohol:\n$$\\begin{aligned}&\\ce{(CH3)2C=O + CH3MgBr}\\\\&\\ce{-> (CH3)3C-OMgBr}\\\\&\\ce{->[H2O] (CH3)3COH + Mg(OH)Br}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the 2 : 1 ratio of alcohol to $\\ce{H2}$\n- $M = 74$ and $\\ce{C4H10O}$\n- the two clues that make A tertiary, and its name\n- dehydration (not dehydrogenation) over copper, with equation\n- ketone + Grignard, then hydrolysis\n:::\n\n**Marks are lost for:** taking moles of A equal to moles of $\\ce{H2}$ ($M = 148$); butan-2-ol for A (it is oxidised); 2-methylpropanal over copper; an aldehyde + Grignard in (c) (that gives a 2° alcohol).",
+    "scheme": [
+      {
+        "step": "n(H₂) = 0.00500 mol, n(A) = 0.0100 mol",
+        "marks": 1
+      },
+      {
+        "step": "M = 74 g mol⁻¹, A is C₄H₁₀O",
+        "marks": 1
+      },
+      {
+        "step": "A = 2-methylpropan-2-ol, from Lucas + no oxidation",
+        "marks": 1
+      },
+      {
+        "step": "Cu/573 K: dehydration to 2-methylpropene, equation",
+        "marks": 1
+      },
+      {
+        "step": "Propanone + CH₃MgBr, then hydrolysis",
+        "marks": 1
+      }
+    ],
+    "hint": "Each Na replaces one O–H hydrogen, so two alcohol molecules give one H₂. Then use the Lucas clue.",
+    "topic": "Alcohols: problem solving",
+    "label": "PYQ-style",
+    "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)",
+    "chapter": "ch-07"
   }
 ]

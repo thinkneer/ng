@@ -35,11 +35,11 @@ Same alkene, two alcohols: acid and water give the Markovnikov product (propan-2
 ```ng-compare
 id: hydration-two-ways
 title: Two ways to add water to propene
-cols: Acid-catalysed hydration | Hydroboration–oxidation
-row: Reagents | $\ce{H2O}$, $\ce{H+}$ | $\ce{B2H6}$, then $\ce{H2O2}$/$\ce{OH-}$
-row: Rule | Markovnikov | anti-Markovnikov
-row: Product from propene | propan-2-ol | propan-1-ol
-row: Goes through | a carbocation | no carbocation
+cols: Acid + water | Borane route
+row: Reagents | $\ce{H2O}$, $\ce{H+}$ | $\ce{B2H6}$; then $\ce{H2O2}$, $\ce{OH-}$
+row: –OH goes to | the middle C (Markov­nikov) | the end C (anti-Markov­nikov)
+row: From propene | propan-2-ol | propan-1-ol
+row: Via | a carbo­cation | no carbo­cation
 ```
 
 **In one breath:** Alcohols come from alkenes (acid hydration, or hydroboration for the anti-Markovnikov product), from reduction of aldehydes, ketones and acids, and from Grignard reagents with carbonyl compounds.
@@ -87,7 +87,7 @@ title: Resonance in the phenoxide ion
 svg:
 <svg viewBox="0 0 400 136" role="img" aria-label="Resonance structures of the phenoxide ion" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
 <path d="M48.0,60.0 L67.1,71.0 L67.1,93.0 L48.0,104.0 L28.9,93.0 L28.9,71.0 Z"/><path d="M63.6,75.1 L63.6,88.9"/><path d="M46.1,99.0 L34.3,92.1"/><path d="M34.3,71.9 L46.1,65.0"/><path d="M48.0,60.0 V42.0"/><path d="M148.0,60.0 L167.1,71.0 L167.1,93.0 L148.0,104.0 L128.9,93.0 L128.9,71.0 Z"/><path d="M163.6,75.1 L163.6,88.9"/><path d="M146.1,99.0 L134.3,92.1"/><path d="M145.8,60.0 V42.0 M150.2,60.0 V42.0"/><path d="M248.0,60.0 L267.1,71.0 L267.1,93.0 L248.0,104.0 L228.9,93.0 L228.9,71.0 Z"/><path d="M232.4,88.9 L232.4,75.1"/><path d="M263.6,75.1 L263.6,88.9"/><path d="M245.8,60.0 V42.0 M250.2,60.0 V42.0"/><path d="M348.0,60.0 L367.1,71.0 L367.1,93.0 L348.0,104.0 L328.9,93.0 L328.9,71.0 Z"/><path d="M332.4,88.9 L332.4,75.1"/><path d="M361.7,92.1 L349.9,99.0"/><path d="M345.8,60.0 V42.0 M350.2,60.0 V42.0"/><path d="M80,82 H116" stroke-width="1"/><path d="M111.7,84.5L116,82L111.7,79.5" stroke-width="1"/><path d="M84.3,79.5L80,82L84.3,84.5" stroke-width="1"/><path d="M180,82 H216" stroke-width="1"/><path d="M211.7,84.5L216,82L211.7,79.5" stroke-width="1"/><path d="M184.3,79.5L180,82L184.3,84.5" stroke-width="1"/><path d="M280,82 H316" stroke-width="1"/><path d="M311.7,84.5L316,82L311.7,79.5" stroke-width="1"/><path d="M284.3,79.5L280,82L284.3,84.5" stroke-width="1"/>
-<g fill="currentColor" stroke="none"><text x="48" y="38" text-anchor="middle" font-size="11">O⁻</text><text x="148" y="38" text-anchor="middle" font-size="11">O</text><text x="120.3" y="70.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="248" y="38" text-anchor="middle" font-size="11">O</text><text x="248.0" y="118.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="348" y="38" text-anchor="middle" font-size="11">O</text><text x="375.7" y="70.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="148" y="128" text-anchor="middle" font-size="9">ortho</text><text x="248" y="128" text-anchor="middle" font-size="9">para</text><text x="348" y="128" text-anchor="middle" font-size="9">ortho</text></g>
+<g fill="currentColor" stroke="none"><text x="48" y="38" text-anchor="middle" font-size="11">O⁻</text><text x="148" y="38" text-anchor="middle" font-size="11">O</text><text x="120.3" y="70.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="248" y="38" text-anchor="middle" font-size="11">O</text><text x="248.0" y="118.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="348" y="38" text-anchor="middle" font-size="11">O</text><text x="375.7" y="70.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">−</text><text x="148" y="128" text-anchor="middle" font-size="12">ortho</text><text x="248" y="128" text-anchor="middle" font-size="12">para</text><text x="348" y="128" text-anchor="middle" font-size="12">ortho</text></g>
 </svg>
 caption: Figure 7.1 The negative charge is spread from oxygen onto the ortho and para carbons, which stabilises the ion and makes phenol acidic.
 part: 48, 82 | Charge on oxygen | The ion as first formed: O⁻ on the ring.
@@ -220,11 +220,12 @@ Kolbe gives the *acid* (salicylic acid); Reimer–Tiemann gives the *aldehyde* (
 ```ng-compare
 id: kolbe-vs-rt
 title: Kolbe vs Reimer–Tiemann
-cols: Kolbe's reaction | Reimer–Tiemann reaction
-row: Starting material | sodium phenoxide | phenol
-row: Reagent | $\ce{CO2}$, 400 K, 4–7 atm, then $\ce{H+}$ | $\ce{CHCl3}$ + aqueous NaOH, 340 K, then $\ce{H+}$
-row: Group added at ortho | –COOH | –CHO
-row: Product | salicylic acid | salicylaldehyde
+cols: Kolbe | Reimer–Tiemann
+row: Start | sodium phenoxide | phenol
+row: Reagent | $\ce{CO2}$, 400 K, 4–7 atm | $\ce{CHCl3}$, aq. NaOH, 340 K
+row: Then | acid | acid
+row: Ortho group | –COOH | –CHO
+row: Product | salicylic acid | salicyl­aldehyde
 ```
 
 ```ng-mnemonic
@@ -301,10 +302,10 @@ On the ring, the alkoxy group behaves like a milder –OH: it activates and dire
 ```ng-fill
 id: ether-cleavage
 title: Ether + HI: which pieces?
-cols: Ether | Products with HI | Why
-row: $\ce{CH3-O-C2H5}$ | [[$\ce{CH3I}$ + $\ce{C2H5OH}$]] | I⁻ attacks the smaller group (S$_\text{N}$2)
-row: $\ce{(CH3)3C-O-CH3}$ | [[$\ce{(CH3)3C-I}$ + $\ce{CH3OH}$]] | stable tertiary carbocation (S$_\text{N}$1)
-row: anisole | [[$\ce{C6H5OH}$ + $\ce{CH3I}$]] | the O–aryl bond never breaks
+cols: Ether + HI | Gives (and why)
+row: $\ce{CH3-O-C2H5}$ | [[$\ce{CH3I}$ + $\ce{C2H5OH}$: I⁻ takes the smaller group (S$_\text{N}$2)]]
+row: $\ce{(CH3)3C-O-CH3}$ | [[$\ce{(CH3)3C-I}$ + $\ce{CH3OH}$: stable 3° cation (S$_\text{N}$1)]]
+row: anisole | [[$\ce{C6H5OH}$ + $\ce{CH3I}$: the O–aryl bond holds]]
 ```
 
 **In one breath:** HX cleaves ethers: the halide takes the smaller group by S$_\text{N}$2, or the tertiary group by S$_\text{N}$1; anisole always gives phenol plus the alkyl halide, and its ring substitutes at ortho and para.
