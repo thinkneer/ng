@@ -133,6 +133,27 @@
    ]
   },
   {
+   "id": "binary-star",
+   "word": "binary star",
+   "kind": "phrase",
+   "pos": "noun",
+   "say": "BY-nuh-ree STAR",
+   "short": "two stars orbiting each other",
+   "senses": [
+    {
+     "meaning": "A pair of stars held together by gravity and orbiting their common centre of mass; their period and separation give their total mass by Kepler's third law.",
+     "example": "Measuring a binary star's orbit is how most star masses are known.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "keplers-laws"
+   ]
+  },
+  {
    "id": "binomial",
    "word": "binomial",
    "kind": "grammar",
@@ -152,6 +173,28 @@
    ],
    "related": [
     "idiom"
+   ]
+  },
+  {
+   "id": "binomial-distribution",
+   "word": "binomial distribution",
+   "kind": "phrase",
+   "pos": "noun",
+   "say": "by-NOH-mee-ul dis-trih-BYOO-shun",
+   "short": "the chances of getting k successes in N independent tries",
+   "senses": [
+    {
+     "meaning": "The set of probabilities of getting exactly k successes in N independent trials that each succeed with the same probability; for a fair coin P(k) = (N choose k)/2ᴺ.",
+     "example": "The binomial distribution says 5 heads in 10 tosses happens about 24.6 % of the time.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "probability",
+    "normal-distribution"
    ]
   },
   {
@@ -345,6 +388,28 @@
    "by": "David Roth",
    "from": "Kaveri · Nine Gold Medals",
    "use": "Quote it as the turning point, or open a speech or article on sportsmanship and helping others."
+  },
+  {
+   "id": "brownian-motion",
+   "word": "Brownian motion",
+   "kind": "phrase",
+   "pos": "noun",
+   "say": "BROW-nee-un MOH-shun",
+   "short": "the random jiggling of tiny grains knocked about by molecules",
+   "senses": [
+    {
+     "meaning": "The jittery, random movement of very small particles, such as pollen fragments in water, caused by uneven knocks from the surrounding molecules; it follows a random walk and was key evidence for atoms.",
+     "example": "Under a microscope, smoke particles in air show Brownian motion.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "random-walk",
+    "diffusion"
+   ]
   },
   {
    "id": "brushstroke",

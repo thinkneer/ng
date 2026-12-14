@@ -81,6 +81,29 @@
    ]
   },
   {
+   "id": "random-walk",
+   "word": "random walk",
+   "kind": "phrase",
+   "pos": "noun",
+   "say": "RAN-dum WAWK",
+   "short": "a path made of steps whose directions are chosen by chance",
+   "senses": [
+    {
+     "meaning": "A path built from steps whose directions are chosen at random; after N steps of length ℓ the typical distance from the start is ℓ√N. It models diffusion, Brownian motion and many other random processes.",
+     "example": "A molecule in air follows a random walk, changing direction at every collision.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "diffusion",
+    "brownian-motion",
+    "mean-free-path"
+   ]
+  },
+  {
    "id": "rarefaction",
    "word": "rarefaction",
    "kind": "term",

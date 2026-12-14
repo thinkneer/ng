@@ -1,0 +1,716 @@
+[
+  {
+    "id": "fy1-6-q01",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Two fair coins are tossed. What is the probability that both show heads?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/8"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** The coins are independent, so multiply: $\\tfrac12\\times\\tfrac12 = \\tfrac14$. Of the four equally likely outcomes HH, HT, TH, TT, only one is HH."
+  },
+  {
+    "id": "fy1-6-q02",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A fair coin is tossed 400 times. What is the standard deviation of the number of heads?",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "200"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $\\sigma = \\sqrt{N}/2 = \\sqrt{400}/2 = 10$. So 190 to 210 heads is an ordinary result; 200 is only the average."
+  },
+  {
+    "id": "fy1-6-q03",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A random walker takes 400 steps of 1 m, each forward or back at random. Roughly how far from the start is the walker typically found?",
+    "options": [
+      "0 m",
+      "20 m",
+      "200 m",
+      "400 m"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The rms distance is $\\ell\\sqrt{N} = 1\\times\\sqrt{400} = 20$ m. The *average* displacement is 0, but the walker is rarely at home; 400 m is the path length, reached only if every step went the same way."
+  },
+  {
+    "id": "fy1-6-q04",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "To make the measured fraction of heads 10 times steadier (10 times smaller scatter), how many more tosses are needed?",
+    "options": [
+      "10 times as many",
+      "20 times as many",
+      "100 times as many",
+      "1000 times as many"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** The scatter in the fraction is $1/(2\\sqrt{N})$. To cut it by 10, $\\sqrt{N}$ must grow 10 times, so $N$ grows 100 times. Precision from random trials is expensive."
+  },
+  {
+    "id": "fy1-6-q05",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** A pressure gauge on a gas cylinder gives a steady reading even though each molecular impact is random.<br>**Reason (R):** The fractional fluctuation in the number of impacts falls as $1/\\sqrt{N}$, and $N$ is enormous.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A: with about $10^{23}$ impacts the fractional wobble is a few parts in $10^{12}$, far below what any gauge can show."
+  },
+  {
+    "id": "fy1-6-q06",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** With perfect instruments, an electron's position and momentum could both be measured exactly at the same moment.<br>**Reason (R):** The uncertainty principle, $\\Delta x\\,\\Delta p \\ge \\hbar/2$, is a property of the electron's probability distributions, not of the instruments.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** A is false and R is true. The limit is not about clumsy measurement: the electron does not *have* a sharp position and a sharp momentum together, so no instrument can find them."
+  },
+  {
+    "id": "fy1-6-q07",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Two fair dice are thrown. Find the probability that the total is 7 or 11, and say which rule you used.",
+    "model_answer": "**Approach:** count equally likely outcomes; the two totals are exclusive, so their chances add.\n\nThere are $6\\times6 = 36$ equally likely ordered pairs. Total 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), 6 ways. Total 11: (5,6), (6,5), 2 ways.\n\n$$P = \\frac{6}{36} + \\frac{2}{36}$$\n\n$$\\boxed{P = \\frac{8}{36} = \\frac29 \\approx 0.22}$$\n\n**Check:** 8 of 36 outcomes, a bit under a quarter; 7 is the commonest total, so the answer should be well above $2/36$.\n\n:::tip A complete answer shows\n- 36 ordered outcomes, with (3,4) and (4,3) counted separately\n- the two counts, 6 and 2\n- addition because a throw cannot total 7 and 11 at once\n:::\n\n**Where people slip:** counting (3,4) and (4,3) as one outcome, which makes the outcomes unequally likely.",
+    "scheme": [
+      {
+        "step": "Count 6 ways for 7 and 2 for 11 out of 36",
+        "marks": 1
+      },
+      {
+        "step": "Add exclusive events: 8/36 = 2/9",
+        "marks": 1
+      }
+    ],
+    "hint": "List the ordered pairs: (3,4) and (4,3) are different throws."
+  },
+  {
+    "id": "fy1-6-q08",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "After five tails in a row, a friend says the next toss of a fair coin is now more likely to be heads, \"because things must even out\". Find the flaw.",
+    "model_answer": "**Approach:** independent events have no memory.\n\nEach toss is <u>independent</u>: the coin does not know what happened before, so the next toss is still heads with probability $\\tfrac12$. The fraction of heads does approach $\\tfrac12$ over many tosses, but not because later tosses make up for earlier ones: the early run is simply <mark>swamped</mark> by many later tosses. After 1000 more tosses the five extra tails shift the fraction by only 0.5 %.\n\n$$\\boxed{P(\\text{heads next}) = \\tfrac12}$$\n\n**Check:** the chance of six tails in a row, $1/64$, is exactly half the chance of five, $1/32$: the sixth toss contributes its usual factor of $\\tfrac12$.\n\n:::tip A complete answer shows\n- independence: the next toss is $\\tfrac12$ either way\n- evening out comes from dilution, not correction\n:::\n\n**Where people slip:** reading the law of large numbers as a force that pushes results back.",
+    "scheme": [
+      {
+        "step": "Independence: next toss still 1/2",
+        "marks": 1
+      },
+      {
+        "step": "Fraction settles by dilution, not by correction",
+        "marks": 1
+      }
+    ],
+    "hint": "Does the coin remember earlier tosses?"
+  },
+  {
+    "id": "fy1-6-q09",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "About $10^{20}$ gas molecules strike a small pressure-gauge membrane each millisecond. Estimate the fractional fluctuation in the force from one millisecond to the next, and say whether the gauge will flicker.",
+    "model_answer": "**Approach:** random counts scatter by about $\\sqrt{N}$, so the fractional scatter is about $1/\\sqrt{N}$.\n\n$$\\frac{\\Delta N}{N} \\approx \\frac{1}{\\sqrt{N}} = \\frac{1}{\\sqrt{10^{20}}}$$\n\n$$\\boxed{\\frac{\\Delta N}{N} \\approx 10^{-10}}$$\n\nA wobble of one part in ten billion: <mark>no gauge can see it</mark>, so the reading is steady.\n\n**Check:** for $N = 100$ hits the same rule gives 10 %, a visible flicker; the steadiness is entirely due to huge $N$.\n\n:::tip A complete answer shows\n- the $1/\\sqrt{N}$ rule\n- $10^{-10}$ and a conclusion\n:::\n\n**Where people slip:** using $1/N$ instead of $1/\\sqrt{N}$, which underestimates the wobble by a factor of $10^{10}$.",
+    "scheme": [
+      {
+        "step": "Fractional scatter ≈ 1/√N",
+        "marks": 1
+      },
+      {
+        "step": "≈ 10⁻¹⁰, too small to see",
+        "marks": 1
+      }
+    ],
+    "hint": "How does the scatter in a random count compare with the count itself?"
+  },
+  {
+    "id": "fy1-6-q10",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A fair coin is tossed 10 times. Find the probability of getting at least one head. Why is it easier to work out the opposite event first?",
+    "model_answer": "**Approach:** the opposite of \"at least one head\" is \"no heads at all\", which is a single sequence.\n\n$$P(\\text{no heads}) = \\left(\\tfrac12\\right)^{10} = \\frac{1}{1024}$$\n\n$$\\boxed{P(\\text{at least one}) = 1 - \\frac{1}{1024} \\approx 0.999}$$\n\n\"At least one\" covers ten different counts (1 to 10 heads), each needing a binomial term; the opposite event is just one term.\n\n**Check:** the answer is just below 1, as it should be: all tails in ten tosses is rare.\n\n:::tip A complete answer shows\n- complement: $1 - P(\\text{none})$\n- $(1/2)^{10} = 1/1024$\n:::\n\n**Where people slip:** writing $10\\times\\tfrac12 = 5$, a \"probability\" bigger than 1.",
+    "scheme": [
+      {
+        "step": "P(none) = 1/1024",
+        "marks": 1
+      },
+      {
+        "step": "1 − 1/1024 ≈ 0.999, with the reason for the complement",
+        "marks": 1
+      }
+    ],
+    "hint": "What is the only way to get no heads?"
+  },
+  {
+    "id": "fy1-6-q11",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A sample holds 1000 radioactive nuclei; each has a 10 % chance of decaying in the next minute, independently. Find the expected number of decays and its standard deviation. Would 120 decays be surprising?",
+    "model_answer": "**Approach:** each nucleus is one trial with $p = 0.1$: binomial counting.\n\n**Given:** $N = 1000$, $p = 0.1$<br>**To find:** expected count, $\\sigma$, and how unusual 120 is\n\n$$NP = 1000\\times0.1 = 100$$\n\n$$\\sigma = \\sqrt{Np(1-p)} = \\sqrt{90} = 9.5$$\n\n$$\\frac{120 - 100}{9.5} = 2.1\\ \\sigma$$\n\n$$\\boxed{100 \\pm 9.5;\\ 120\\ \\text{is about }2\\sigma\\text{ high}}$$\n\nSomewhat unusual (a result this high or higher happens about 2–3 % of the time) but <mark>not proof that anything has changed</mark>.\n\n**Check:** $\\sigma$ is close to $\\sqrt{100} = 10$, as expected when $p$ is small.\n\n:::tip A complete answer shows\n- $NP = 100$\n- $\\sigma = \\sqrt{Np(1-p)} \\approx 9.5$\n- the result measured in standard deviations, with a verdict\n:::\n\n**Where people slip:** using $\\sigma = \\sqrt{N} = 32$ instead of $\\sqrt{Np(1-p)}$.",
+    "scheme": [
+      {
+        "step": "Expected 100",
+        "marks": 1
+      },
+      {
+        "step": "σ = √(Np(1−p)) ≈ 9.5",
+        "marks": 1
+      },
+      {
+        "step": "120 is ≈ 2σ: unusual, not alarming",
+        "marks": 1
+      }
+    ],
+    "hint": "Treat each nucleus as a coin with a 10 % chance."
+  },
+  {
+    "id": "fy1-6-q12",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A walker takes steps of 1 cm in random directions. (a) About how many steps are needed to get 1 m from the start? (b) How many to get 2 m? (c) What does this say about how the time to spread grows with distance?",
+    "model_answer": "**Approach:** $D_\\text{rms} = \\ell\\sqrt{N}$, so $N = (D/\\ell)^2$.\n\n**(a)**\n\n$$N = \\left(\\frac{1\\ \\text{m}}{0.01\\ \\text{m}}\\right)^2 = 10^4$$\n\n**(b)**\n\n$$N = \\left(\\frac{2}{0.01}\\right)^2 = 4\\times10^4$$\n\n**(c)** Doubling the distance takes four times the steps:\n\n$$\\boxed{t \\propto D^2}$$\n\n<mark>Diffusion is quick over short distances and hopeless over long ones.</mark>\n\n**Check:** walking straight, 1 m needs only 100 steps; the random walker needs 100 times more, the factor $\\sqrt{N}$.\n\n:::tip A complete answer shows\n- $N = (D/\\ell)^2$\n- $10^4$ and $4\\times10^4$\n- time grows as distance squared\n:::\n\n**Where people slip:** answering 100 steps, as if the walk were straight.",
+    "scheme": [
+      {
+        "step": "N = (D/ℓ)² = 10⁴",
+        "marks": 1
+      },
+      {
+        "step": "4 × 10⁴ for 2 m",
+        "marks": 1
+      },
+      {
+        "step": "Time ∝ distance²",
+        "marks": 1
+      }
+    ],
+    "hint": "Turn $D = \\ell\\sqrt{N}$ round to find N."
+  },
+  {
+    "id": "fy1-6-q13",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "A proton is confined inside a nucleus, $\\Delta x \\approx 10^{-15}$ m. Estimate the smallest spread in its speed and the kinetic energy that goes with it, in MeV ($m_p = 1.67\\times10^{-27}$ kg, 1 MeV $= 1.60\\times10^{-13}$ J). What does this suggest about nuclear energies?",
+    "model_answer": "**Approach:** uncertainty principle sets a minimum momentum spread; turn it into speed and energy.\n\n$$\\begin{aligned}\\Delta p &\\ge \\frac{\\hbar}{2\\Delta x} \\\\ &= \\frac{1.055\\times10^{-34}}{2\\times10^{-15}} \\\\ &= 5.3\\times10^{-20}\\ \\text{kg m/s}\\end{aligned}$$\n\n$$\\Delta v = \\frac{\\Delta p}{m_p} \\approx 3.2\\times10^{7}\\ \\text{m/s}$$\n\n$$\\text{KE} \\approx \\tfrac12 m_p\\Delta v^2 \\approx 8.3\\times10^{-13}\\ \\text{J}$$\n\n$$\\boxed{\\text{KE} \\approx 5\\ \\text{MeV}}$$\n\nNuclear particles must move with energies of <mark>millions of eV</mark>, against a few eV for electrons in atoms: that is why nuclear energies are a million times chemical ones.\n\n**Check:** $\\Delta v$ is about 0.1 $c$, so the non-relativistic formula is still roughly fine.\n\n:::tip A complete answer shows\n- $\\Delta p = \\hbar/2\\Delta x$\n- speed and energy, with the MeV conversion\n- the link to nuclear vs chemical energies\n:::\n\n**Where people slip:** using the electron mass, which gives a speed faster than light.",
+    "scheme": [
+      {
+        "step": "Δp ≈ 5.3 × 10⁻²⁰ kg m/s",
+        "marks": 1
+      },
+      {
+        "step": "Δv ≈ 3 × 10⁷ m/s; KE ≈ 5 MeV",
+        "marks": 1
+      },
+      {
+        "step": "Nuclear energies are MeV, a million times chemical",
+        "marks": 1
+      }
+    ],
+    "hint": "Squeeze the proton into $10^{-15}$ m and see how much momentum it must have."
+  },
+  {
+    "id": "fy1-6-q14",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A die thrown 600 times shows 130 sixes. Is it fair? Reason with numbers, not feelings.",
+    "model_answer": "**Approach:** compare the excess with the standard deviation expected from chance.\n\n**Given:** $N = 600$, $p = \\tfrac16$, observed 130<br>**To find:** how many $\\sigma$ the result is from the expectation\n\n$$NP = 100$$\n\n$$\\sigma = \\sqrt{600\\times\\tfrac16\\times\\tfrac56} = 9.1$$\n\n$$\\frac{130-100}{9.1} = 3.3\\ \\sigma$$\n\n$$\\boxed{3.3\\sigma\\text{ high: very likely not fair}}$$\n\nA fair die goes this far above its average well under 1 time in 1000. <mark>Suspect the die</mark>, and test it again with fresh throws.\n\n**Check:** 30 extra sixes is 30 % above expectation; with 600 throws the normal wobble is only about 9 %.\n\n:::tip A complete answer shows\n- expected 100 and $\\sigma \\approx 9.1$\n- the excess in units of $\\sigma$\n- a verdict that is a probability, not a certainty\n:::\n\n**Where people slip:** saying \"130 is close to 100\" without asking how close chance usually gets.",
+    "scheme": [
+      {
+        "step": "Expected 100, σ ≈ 9.1",
+        "marks": 1
+      },
+      {
+        "step": "Excess ≈ 3.3σ",
+        "marks": 1
+      },
+      {
+        "step": "Verdict: very unlikely if fair",
+        "marks": 1
+      }
+    ],
+    "hint": "How big is a normal scatter for 600 throws?"
+  },
+  {
+    "id": "fy1-6-q15",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Estimate-style",
+    "stem": "(a) A walker takes $N$ steps of length $\\ell$, each in a completely random direction in three dimensions. Prove that $\\langle D^2\\rangle = N\\ell^2$. (b) Light made at the centre of the Sun ($R = 7.0\\times10^8$ m) is absorbed and re-emitted in a random direction about every 1 cm. Estimate how long the energy takes to random-walk to the surface, and compare with the 2.3 s a straight trip would take.",
+    "model_answer": "**Approach:** random walk with vector steps; the cross term averages to zero because each new direction is independent of the position.\n\n**(a) Model:** $\\vec D_{N+1} = \\vec D_N + \\ell\\hat u$, with $\\hat u$ a random unit vector.\n\n$$D_{N+1}^2 = D_N^2 + 2\\ell\\,\\vec D_N\\cdot\\hat u + \\ell^2$$\n\nAveraged over directions, $\\langle\\vec D_N\\cdot\\hat u\\rangle = 0$, so\n\n$$\\langle D_{N+1}^2\\rangle = \\langle D_N^2\\rangle + \\ell^2$$\n\n$$\\langle D_N^2\\rangle = N\\ell^2$$\n\n**(b) Given:** $R = 7.0\\times10^8$ m, $\\ell = 0.01$ m<br>**To find:** escape time\n\n$$N = \\left(\\frac{R}{\\ell}\\right)^2 = (7\\times10^{10})^2 \\approx 4.9\\times10^{21}$$\n\n$$t = \\frac{N\\ell}{c} = \\frac{4.9\\times10^{19}}{3\\times10^8} \\approx 1.6\\times10^{11}\\ \\text{s}$$\n\n$$\\boxed{t \\approx 5000\\ \\text{years, not }2.3\\ \\text{s}}$$\n\n**Check:** the ratio of times is $N\\ell/R = R/\\ell = 7\\times10^{10}$, and $2.3\\ \\text{s}\\times7\\times10^{10} \\approx 1.6\\times10^{11}$ s. ✓\n\n:::tip A complete answer shows\n- vector step and the squared sum\n- why the cross term vanishes\n- $N = (R/\\ell)^2$ and the path length $N\\ell$\n- the time, compared with $R/c$\n:::\n\n**Where people slip:** dividing $R$ by $c$ and forgetting that the path length is $N\\ell$, not $R$.\n\n**Going further:** the real Sun is denser near the centre, so the step is much shorter there; careful models give tens of thousands of years or more. How does $t$ change if $\\ell$ is ten times smaller? (Ten times longer.)",
+    "scheme": [
+      {
+        "step": "Vector step and D² expansion",
+        "marks": 1
+      },
+      {
+        "step": "Cross term averages to zero: ⟨D²⟩ = Nℓ²",
+        "marks": 1
+      },
+      {
+        "step": "N = (R/ℓ)² ≈ 5 × 10²¹",
+        "marks": 1
+      },
+      {
+        "step": "t = Nℓ/c ≈ 1.6 × 10¹¹ s",
+        "marks": 1
+      },
+      {
+        "step": "≈ 5000 years against 2.3 s",
+        "marks": 1
+      }
+    ],
+    "hint": "Path length is $N\\ell$; straight-line distance is only $\\ell\\sqrt{N}$.",
+    "topic": "First principles: the random walk of sunlight"
+  },
+  {
+    "id": "fy1-6-q16",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "(a) Using the random walk (heads = step forward, tails = step back), show that the number of heads in $N$ fair tosses has standard deviation $\\sqrt{N}/2$. (b) An opinion poll asks 1000 people a yes/no question in a population where exactly half would say yes. Find the scatter in the fraction saying yes, and explain where the familiar \"± 3 %\" margin comes from. (c) How many people for ± 1 %?",
+    "model_answer": "**Approach:** a count of heads is a random walk in disguise; a fraction's scatter is the count's scatter divided by $N$.\n\n**(a)** Let $H$ = heads, $T = N - H$ tails. The walker's displacement is $D = H - T = 2H - N$, so $H = (N + D)/2$. Since $D_\\text{rms} = \\sqrt{N}$ and the mean of $D$ is 0,\n\n$$\\sigma_H = \\frac{\\sigma_D}{2} = \\frac{\\sqrt{N}}{2}$$\n\n**(b) Model:** each person is an independent trial with $p = 0.5$.\n\n$$\\sigma_f = \\frac{\\sqrt{Np(1-p)}}{N} = \\sqrt{\\frac{0.25}{1000}} = 0.016$$\n\nPolls quote about $2\\sigma$ (95 %):\n\n$$\\boxed{2\\sigma_f \\approx 0.032 \\approx \\pm3\\ \\%}$$\n\n**(c)** $\\pm1\\%$ needs $2\\sigma_f = 0.01$:\n\n$$N = \\frac{4\\times0.25}{0.01^2} = 10\\,000$$\n\n**Check:** 3 times smaller margin needs about 9–10 times as many people, the $1/\\sqrt{N}$ rule.\n\n:::tip A complete answer shows\n- $H = (N + D)/2$ and $\\sigma_H = \\sqrt{N}/2$\n- $\\sigma_f = \\sqrt{p(1-p)/N}$\n- $\\pm3\\%$ as about $2\\sigma$\n- $N = 10\\,000$ for $\\pm1\\%$\n:::\n\n**Where people slip:** thinking the margin depends on the size of the whole population; it depends only on how many are asked (if they are chosen at random).\n\n**Going further:** a poll that asks only people who answer phone calls at noon is not random; why can no amount of extra people fix that?",
+    "scheme": [
+      {
+        "step": "H = (N + D)/2",
+        "marks": 1
+      },
+      {
+        "step": "σ_H = √N/2",
+        "marks": 1
+      },
+      {
+        "step": "σ_f = √(p(1−p)/N) ≈ 0.016",
+        "marks": 1
+      },
+      {
+        "step": "±3 % is about 2σ",
+        "marks": 1
+      },
+      {
+        "step": "N = 10 000 for ±1 %",
+        "marks": 1
+      }
+    ],
+    "hint": "Write the number of heads in terms of the walker's displacement.",
+    "topic": "First principles: why polls of 1000 people are good to 3 %"
+  },
+  {
+    "id": "fy1-6-q17",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "Early in the 20th century some physicists thought electrons might live inside nuclei, since beta decay throws electrons out. Use the uncertainty principle to test this. Take a nuclear diameter $\\Delta x = 10^{-14}$ m. (a) Find the minimum momentum spread. (b) Because the result is large, use the relativistic $E \\approx pc$ to estimate the electron's energy in MeV. (c) Electrons from beta decay have at most a few MeV, and nothing holds an electron with forces of that size. What do you conclude?",
+    "model_answer": "**Approach:** confinement forces a momentum, and momentum means energy; compare with what is available.\n\n**(a)**\n\n$$\\begin{aligned}\\Delta p &\\ge \\frac{\\hbar}{2\\Delta x} \\\\ &= \\frac{1.055\\times10^{-34}}{2\\times10^{-14}} \\\\ &= 5.3\\times10^{-21}\\ \\text{kg m/s}\\end{aligned}$$\n\n**(b)** $pc$ for this is much more than the electron's rest energy (0.51 MeV), so $E \\approx pc$:\n\n$$\\begin{aligned}E &\\approx 5.3\\times10^{-21}\\times3\\times10^8 \\\\ &= 1.6\\times10^{-12}\\ \\text{J}\\end{aligned}$$\n\n$$\\boxed{E \\approx 10\\ \\text{MeV}}$$\n\n**(c)** An electron confined to a nucleus would carry at least about 10 MeV of motion; nothing in the nucleus can hold it, and beta electrons come out with less. <mark>Electrons are not stored in nuclei</mark>: in beta decay the electron is created at the moment of decay (a neutron turns into a proton, an electron and an antineutrino).\n\n**Check:** for a proton (2000 times heavier) the same $\\Delta p$ gives only a few MeV of kinetic energy, consistent with nuclei being made of protons and neutrons.\n\n:::tip A complete answer shows\n- $\\Delta p$ from $\\hbar/2\\Delta x$\n- why $E \\approx pc$ is the right formula here\n- about 10 MeV, compared with beta energies\n- the conclusion: the electron is made in the decay\n:::\n\n**Where people slip:** using $\\tfrac12mv^2$, which gives a speed far above $c$.\n\n**Going further:** with $\\Delta x = 10^{-15}$ m, the energy rises to about 100 MeV. Why does squeezing harder always cost more energy?",
+    "scheme": [
+      {
+        "step": "Δp ≈ 5.3 × 10⁻²¹ kg m/s",
+        "marks": 1
+      },
+      {
+        "step": "Relativistic: E ≈ pc justified",
+        "marks": 1
+      },
+      {
+        "step": "E ≈ 10 MeV",
+        "marks": 1
+      },
+      {
+        "step": "Compared with beta energies and binding",
+        "marks": 1
+      },
+      {
+        "step": "Electrons are created in the decay, not stored",
+        "marks": 1
+      }
+    ],
+    "hint": "How much energy does an electron need just to be that confined?",
+    "topic": "First principles: no electrons inside nuclei"
+  },
+  {
+    "id": "fy1-6-q18",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Estimate-style",
+    "stem": "An oxygen molecule diffusing in water spreads so that $\\langle x^2\\rangle = 2Dt$ along any one line, with $D \\approx 2\\times10^{-9}$ m²/s. (a) Show from the random walk why $\\langle x^2\\rangle$ grows in proportion to $t$. (b) How long does oxygen take to diffuse across a cell 10 µm wide? (c) Across 1 cm of tissue? (d) What does this say about why animals larger than a few millimetres need lungs, blood and a heart?",
+    "model_answer": "**Approach:** a random walk's mean square distance grows by a fixed amount each step, and steps happen at a steady rate.\n\n**(a)** If steps of length $\\ell$ happen every $\\tau$ seconds, then after time $t$, $N = t/\\tau$ and\n\n$$\\langle x^2\\rangle \\propto N\\ell^2 = \\frac{\\ell^2}{\\tau}t \\propto t$$\n\n**(b)**\n\n$$t = \\frac{x^2}{2D} = \\frac{(10^{-5})^2}{4\\times10^{-9}} = 0.025\\ \\text{s}$$\n\n**(c)**\n\n$$t = \\frac{(10^{-2})^2}{4\\times10^{-9}} = 2.5\\times10^{4}\\ \\text{s}$$\n\n$$\\boxed{\\text{cell: }0.025\\ \\text{s};\\quad 1\\ \\text{cm: about 7 hours}}$$\n\n**(d)** A thousand times the distance takes a million times as long. Cells a few µm from a supply are fed in a blink; deep tissue would starve. So large animals bring oxygen within a few µm of every cell by <mark>pumping blood through capillaries</mark>, and let diffusion do only the last tiny step.\n\n**Check:** $(10^{-2}/10^{-5})^2 = 10^6$, and $0.025\\times10^6 = 2.5\\times10^4$ s. ✓\n\n:::tip A complete answer shows\n- $\\langle x^2\\rangle \\propto t$ from $N = t/\\tau$\n- both times with the $x^2$ scaling\n- the link to circulation\n:::\n\n**Where people slip:** scaling the time with distance instead of distance squared, which gives 25 s for 1 cm.\n\n**Going further:** capillaries are typically about 10–20 µm apart. Estimate how long oxygen takes to reach a cell halfway between two of them.",
+    "scheme": [
+      {
+        "step": "⟨x²⟩ ∝ N ∝ t",
+        "marks": 1
+      },
+      {
+        "step": "Cell: 0.025 s",
+        "marks": 1
+      },
+      {
+        "step": "1 cm: 2.5 × 10⁴ s ≈ 7 h",
+        "marks": 1
+      },
+      {
+        "step": "Time grows as distance squared",
+        "marks": 1
+      },
+      {
+        "step": "Why circulation is needed",
+        "marks": 1
+      }
+    ],
+    "hint": "Distance squared, not distance, grows in step with time.",
+    "topic": "First principles: why we need a heart"
+  },
+  {
+    "id": "fy1-6-q19",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Each nucleus of a radioactive isotope has the same small probability $\\lambda\\,\\Delta t$ of decaying in any short time $\\Delta t$, no matter how old it is. (a) Show that the number left obeys $N = N_0e^{-\\lambda t}$. (b) Derive the half-life $T_{1/2} = \\ln 2/\\lambda$. (c) A counter expects 100 counts in 10 s. What scatter should you expect, and how many counts are needed to know the rate to 1 %?",
+    "model_answer": "**Approach:** probability per nucleus per unit time gives the expected change; counting fluctuations follow the root-N rule.\n\n**(a)** In $\\Delta t$ the expected number of decays is $N\\lambda\\,\\Delta t$:\n\n$$\\frac{dN}{dt} = -\\lambda N$$\n\n$$N = N_0e^{-\\lambda t}$$\n\n**(b)** Set $N = N_0/2$:\n\n$$e^{-\\lambda T_{1/2}} = \\tfrac12$$\n\n$$T_{1/2} = \\frac{\\ln2}{\\lambda} = \\frac{0.693}{\\lambda}$$\n\n**(c)** With small $p$ per nucleus, $\\sigma = \\sqrt{Np(1-p)} \\approx \\sqrt{\\text{expected count}}$:\n\n$$\\sigma \\approx \\sqrt{100} = 10\\ \\text{(10 \\%)}$$\n\nFor 1 %: $1/\\sqrt{n} = 0.01$, so\n\n$$\\boxed{n = 10^4\\ \\text{counts}}$$\n\nThat is about 1000 s at this rate.\n\n**Check:** after two half-lives $e^{-2\\ln 2} = \\tfrac14$, matching the halving rule.\n\n:::tip A complete answer shows\n- expected decays $N\\lambda\\Delta t$ and the differential equation\n- the exponential solution\n- $T_{1/2} = \\ln 2/\\lambda$\n- $\\sigma \\approx \\sqrt{\\text{count}}$\n- $10^4$ counts for 1 %\n:::\n\n**Where people slip:** thinking an old nucleus is \"due\" to decay; the probability per second never changes.\n\n**Going further:** a single nucleus has no age. Why does that make radioactive dating possible, rather than impossible?",
+    "scheme": [
+      {
+        "step": "Expected decays NλΔt → dN/dt = −λN",
+        "marks": 1
+      },
+      {
+        "step": "N = N₀e^{−λt}",
+        "marks": 1
+      },
+      {
+        "step": "T½ = ln 2/λ",
+        "marks": 1
+      },
+      {
+        "step": "σ ≈ √count = 10",
+        "marks": 1
+      },
+      {
+        "step": "10⁴ counts for 1 %",
+        "marks": 1
+      }
+    ],
+    "hint": "Write the expected number of decays in a short time.",
+    "topic": "First principles: decay laws from chance"
+  },
+  {
+    "id": "fy1-6-q20",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "How many people must be in a room for the chance that two share a birthday to pass one half? Ignore leap years and assume every day equally likely. (a) Explain why it is easier to find the chance that all birthdays differ. (b) Write that chance for $n$ people as a product. (c) Evaluate it for $n = 23$. (d) Explain why the answer is so much smaller than 183.",
+    "model_answer": "**Approach:** the complement (all different) is a chain of independent-looking choices, so its probability is a product.\n\n**(a)** \"At least one pair\" includes many patterns (one pair, two pairs, triples…); \"all different\" is one simple chain.\n\n**(b)** Each new person must avoid the days already taken:\n\n$$P_\\text{diff} = \\frac{365}{365}\\times\\frac{364}{365}\\times\\cdots\\times\\frac{365-n+1}{365}$$\n\n**(c)** For $n = 23$ the product is 0.493:\n\n$$\\boxed{P(\\text{shared}) = 1 - 0.493 = 0.507}$$\n\n**(d)** The question is about *any* pair, not a match with you. 23 people make $\\tfrac{23\\times22}{2} = 253$ pairs, each with chance about $1/365$ of matching: <mark>many pairs, many chances</mark>.\n\n**Check:** a rough estimate, $P_\\text{diff} \\approx e^{-253/365} = e^{-0.69} \\approx 0.50$, agrees.\n\n:::tip A complete answer shows\n- the complement method\n- the product of shrinking fractions\n- 0.507 for 23 people\n- the count of pairs as the reason\n:::\n\n**Where people slip:** answering 183, which is the number needed for a good chance that someone shares *your* birthday… and even that is wrong (it is about 253).\n\n**Going further:** in a lab, 23 detectors each fire at a random millisecond within one second. Is a coincidence between some pair likely? (Use 1000 slots: about 23 % chance.)",
+    "scheme": [
+      {
+        "step": "Complement is one chain",
+        "marks": 1
+      },
+      {
+        "step": "Product of (365 − k)/365",
+        "marks": 1
+      },
+      {
+        "step": "P_diff(23) ≈ 0.493",
+        "marks": 1
+      },
+      {
+        "step": "P(shared) ≈ 0.507",
+        "marks": 1
+      },
+      {
+        "step": "253 pairs explain it",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the chance that everyone's birthday is different, person by person.",
+    "topic": "First principles: the birthday surprise"
+  },
+  {
+    "id": "fy1-6-q21",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*A student suspects a coin is biased. She tosses it 10 000 times and gets 5150 heads.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: if the coin is fair, what count do you expect, and with what standard deviation?",
+        "marks": 1,
+        "model_answer": "Expected 5000; $\\sigma = \\sqrt{10^4}/2 = 50$."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what must be true about the tosses for this model to hold?",
+        "marks": 1,
+        "model_answer": "Each toss independent, with the same chance each time (same coin, same way of tossing)."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: how far is 5150 from the expectation, in σ, and how often would a fair coin do this?",
+        "marks": 1,
+        "model_answer": "$150/50 = 3\\sigma$; a fair coin lands this far (either side) only about 0.3 % of the time."
+      },
+      {
+        "id": "iv",
+        "stem": "What if she had tossed only 100 times and got 51.5 % heads?",
+        "marks": 1,
+        "model_answer": "Then 51.5 heads vs 50, $\\sigma = 5$: only 0.3σ, completely ordinary. The same fraction is strong evidence with 10 000 tosses and none with 100."
+      }
+    ],
+    "model_answer": "**Approach:** test a claim by measuring the result in units of the standard deviation chance alone would give.\n\n**(i) Model:**\n\n$$NP = 5000,\\quad \\sigma = \\frac{\\sqrt{N}}{2} = 50$$\n\n**(ii) Assumptions:** tosses independent, same probability every time.\n\n**(iii) Work it out:**\n\n$$\\frac{5150 - 5000}{50} = 3\\sigma$$\n\n$$\\boxed{3\\sigma:\\ \\text{about 0.3 \\% chance if fair}}$$\n\n<mark>Strong evidence of bias</mark>, worth a fresh test.\n\n**(iv) What if:** with 100 tosses, $\\sigma = 5$ and 51.5 heads is only $0.3\\sigma$ away: no evidence at all.\n\n**Check:** the fraction's scatter at $N = 10^4$ is $1/(2\\times100) = 0.5$ %; 51.5 % is 3 of those.\n\n:::tip A complete answer shows\n- expected count and $\\sigma$\n- independence stated\n- the result in σ and a probability\n- why the same fraction means different things at different $N$\n:::\n\n**Where people slip:** comparing percentages (51.5 % vs 50 %) without asking how many tosses.\n\n**Going further:** if 20 students each test a fair coin this way, how likely is it that one of them finds a \"3σ\" result? (About 5 %: look-elsewhere luck.)",
+    "scheme": [
+      {
+        "step": "Expected 5000, σ = 50",
+        "marks": 1
+      },
+      {
+        "step": "Independence and equal chance",
+        "marks": 1
+      },
+      {
+        "step": "3σ: about 0.3 % if fair",
+        "marks": 1
+      },
+      {
+        "step": "Same fraction at N = 100 is only 0.3σ",
+        "marks": 1
+      }
+    ],
+    "hint": "Measure the excess in standard deviations.",
+    "topic": "First principles: testing a coin"
+  },
+  {
+    "id": "fy1-6-q22",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Estimate-style",
+    "stem": "*Someone opens a bottle of perfume in the corner of a still room 5 m across. An air molecule moves at about 500 m/s and collides about every $7\\times10^{-8}$ m.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: treat the perfume molecule as a random walker. Write its rms distance after time $t$.",
+        "marks": 1,
+        "model_answer": "$N = vt/\\ell$, $D = \\ell\\sqrt{N} = \\sqrt{\\ell v t}$; in 1 s about 5.8 mm."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: name two.",
+        "marks": 1,
+        "model_answer": "Perfectly still air (no currents, no temperature differences); each collision sends it in a fully random direction; the perfume molecule behaves like an air molecule."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: how long would diffusion alone take to carry it 5 m?",
+        "marks": 1,
+        "model_answer": "$t = (5/0.0058)^2\\ \\text{s} \\approx 7.4\\times10^5$ s, about 8–9 days."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: a gentle draught of 1 cm/s. Which carries the smell, and why do we smell perfume within a minute or so?",
+        "marks": 1,
+        "model_answer": "Drift: $5/0.01 = 500$ s, under 10 minutes, and real rooms have faster currents. Convection, not diffusion, carries smells across rooms."
+      }
+    ],
+    "model_answer": "**Approach:** random walk for diffusion, then compare with steady drift.\n\n**(i) Model:**\n\n$$D_\\text{rms} = \\ell\\sqrt{\\frac{vt}{\\ell}} = \\sqrt{\\ell v t}$$\n\n$$D(1\\ \\text{s}) = \\sqrt{7\\times10^{-8}\\times500} \\approx 5.8\\ \\text{mm}$$\n\n**(ii) Assumptions:** still air; random directions after each collision; perfume moves like air.\n\n**(iii) Work it out:**\n\n$$t = \\frac{D^2}{\\ell v} = \\frac{25}{3.5\\times10^{-5}} \\approx 7\\times10^5\\ \\text{s}$$\n\n$$\\boxed{t \\approx 8\\text{–}9\\ \\text{days by diffusion}}$$\n\n**(iv) Check and what if:** a 1 cm/s draught does it in 500 s. <mark>Air currents, not diffusion, carry smells.</mark>\n\n**Check:** units of $\\ell v t$ are m × m/s × s = m², so $\\sqrt{\\ell v t}$ is a length. ✓\n\n:::tip A complete answer shows\n- $D = \\sqrt{\\ell v t}$\n- assumptions stated\n- days for diffusion\n- a comparison with drift\n:::\n\n**Where people slip:** dividing 5 m by 500 m/s and answering one hundredth of a second.\n\n**Going further:** diffusion time grows as distance squared but drift time only as distance. Beyond what distance does even a 1 mm/s drift beat diffusion here? (Where $D^2/(\\ell v) = D/u$: $D = \\ell v/u \\approx 3.5$ cm.)",
+    "scheme": [
+      {
+        "step": "D = √(ℓvt), ≈ 6 mm in 1 s",
+        "marks": 1
+      },
+      {
+        "step": "Assumptions named",
+        "marks": 1
+      },
+      {
+        "step": "≈ 7 × 10⁵ s ≈ 8–9 days",
+        "marks": 1
+      },
+      {
+        "step": "Drift beats diffusion: currents carry smells",
+        "marks": 1
+      }
+    ],
+    "hint": "The molecule flies fast but turns every 70 nm.",
+    "topic": "First principles: how a smell crosses a room"
+  },
+  {
+    "id": "fy1-6-q23",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*Why doesn't the electron in a hydrogen atom fall onto the proton? Take the electron's kinetic energy when confined within radius $r$ as about $\\hbar^2/(2m r^2) = 0.0381/r^2$ eV (r in nm), and its electrical energy as $-1.44/r$ eV (r in nm).*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write the total energy $E(r)$ and evaluate it at $r$ = 0.1 nm and 0.01 nm.",
+        "marks": 1,
+        "model_answer": "$E(0.1) = 3.81 - 14.4 = -10.6$ eV; $E(0.01) = 381 - 144 = +237$ eV."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what does the kinetic-energy formula assume?",
+        "marks": 1,
+        "model_answer": "A rough uncertainty estimate, $p \\approx \\hbar/r$; non-relativistic motion; one radius describes the whole cloud."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: find the radius that makes $E$ smallest and the energy there.",
+        "marks": 1,
+        "model_answer": "$dE/dr = -2(0.0381)/r^3 + 1.44/r^2 = 0 \\Rightarrow r = 0.0529$ nm; $E = -13.6$ eV."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: compare with the measured ionisation energy of hydrogen (13.6 eV). What would happen if $\\hbar$ were zero?",
+        "marks": 1,
+        "model_answer": "It matches (the agreement is partly luck in the rough factors, but the size is right). With $\\hbar = 0$ the kinetic term vanishes, $E \\to -\\infty$ as $r\\to0$: the atom would collapse."
+      }
+    ],
+    "model_answer": "**Approach:** squeezing raises kinetic energy as $1/r^2$; attraction lowers potential energy only as $1/r$; the atom settles where the total is least.\n\n**(i) Model:**\n\n$$E(r) = \\frac{0.0381}{r^2} - \\frac{1.44}{r}\\ \\text{eV}$$\n\nAt 0.1 nm: $-10.6$ eV. At 0.01 nm: $+237$ eV.\n\n**(ii) Assumptions:** $p \\approx \\hbar/r$ from the uncertainty principle; slow electron; one size for the cloud.\n\n**(iii) Work it out:**\n\n$$\\frac{dE}{dr} = -\\frac{0.0762}{r^3} + \\frac{1.44}{r^2} = 0$$\n\n$$r = \\frac{0.0762}{1.44} = 0.053\\ \\text{nm}$$\n\n$$\\boxed{E_\\text{min} \\approx -13.6\\ \\text{eV at } r \\approx 0.053\\ \\text{nm}}$$\n\n**(iv) Check:** hydrogen's ionisation energy is 13.6 eV and its size about 0.05 nm. Without $\\hbar$ there is no floor: <mark>quantum uncertainty is what keeps atoms open</mark>.\n\n:::tip A complete answer shows\n- the $1/r^2$ and $1/r$ terms\n- values at two radii\n- the minimum by calculus\n- comparison with 13.6 eV and the $\\hbar \\to 0$ case\n:::\n\n**Where people slip:** forgetting the kinetic term and concluding the electron should spiral in.\n\n**Going further:** for an electron bound to a nucleus of charge $Ze$, the $1/r$ term is $Z$ times bigger. Show that the radius shrinks as $1/Z$ and the energy grows as $Z^2$.",
+    "scheme": [
+      {
+        "step": "E(r) at two radii",
+        "marks": 1
+      },
+      {
+        "step": "Assumptions of the estimate",
+        "marks": 1
+      },
+      {
+        "step": "r ≈ 0.053 nm, E ≈ −13.6 eV",
+        "marks": 1
+      },
+      {
+        "step": "Check vs 13.6 eV; ħ → 0 collapses",
+        "marks": 1
+      }
+    ],
+    "hint": "Kinetic energy grows faster than the attraction as r shrinks.",
+    "topic": "First principles: why atoms don't collapse"
+  },
+  {
+    "id": "fy1-6-q24",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*A student measures $g$ with a pendulum 25 times. Each single result scatters at random with a standard deviation of 0.2 m/s².*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: what is the standard deviation of the average of 25 results?",
+        "marks": 1,
+        "model_answer": "$\\sigma_\\text{mean} = 0.2/\\sqrt{25} = 0.04$ m/s²."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: when is that formula right?",
+        "marks": 1,
+        "model_answer": "Errors are random, independent from one trial to the next, and centred on the true value."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: how many trials for a mean good to ±0.01 m/s² (one σ)?",
+        "marks": 1,
+        "model_answer": "$\\sqrt{n} = 0.2/0.01 = 20$, so $n = 400$."
+      },
+      {
+        "id": "iv",
+        "stem": "What if the string length was mismeasured by 1 %? Does averaging help?",
+        "marks": 1,
+        "model_answer": "No: that is a systematic error. Every result is about 1 % off in the same direction (about 0.1 m/s²), however many trials are averaged."
+      }
+    ],
+    "model_answer": "**Approach:** random errors add like a random walk, so the mean's scatter falls as $1/\\sqrt{n}$; systematic errors do not.\n\n**(i) Model:** the sum of $n$ results scatters by $\\sigma\\sqrt{n}$, so the mean by\n\n$$\\sigma_\\text{mean} = \\frac{\\sigma}{\\sqrt{n}} = \\frac{0.2}{5} = 0.04\\ \\text{m/s}^2$$\n\n**(ii) Assumptions:** independent random errors centred on the true value.\n\n**(iii) Work it out:**\n\n$$n = \\left(\\frac{0.2}{0.01}\\right)^2$$\n\n$$\\boxed{n = 400\\ \\text{trials}}$$\n\n**(iv) What if:** a 1 % length error shifts every result by about 0.1 m/s² the same way. <mark>Averaging beats random error, never systematic error.</mark>\n\n**Check:** going from 25 to 400 trials is 16 times as many, and the scatter falls 4 times, from 0.04 to 0.01. ✓\n\n:::tip A complete answer shows\n- $\\sigma/\\sqrt{n}$ from the random-walk sum\n- independence stated\n- $n = 400$\n- random vs systematic error\n:::\n\n**Where people slip:** dividing by $n$ instead of $\\sqrt{n}$.\n\n**Going further:** about 68 % of single results lie within 0.2 m/s² of the truth. Roughly how many of 25 results would you expect outside $\\pm0.4$ m/s²? (About 5 % of 25: one.)",
+    "scheme": [
+      {
+        "step": "σ_mean = 0.04 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "Independent random errors",
+        "marks": 1
+      },
+      {
+        "step": "n = 400",
+        "marks": 1
+      },
+      {
+        "step": "Systematic error is not reduced",
+        "marks": 1
+      }
+    ],
+    "hint": "The errors in a sum add like steps of a random walk.",
+    "topic": "First principles: why averaging works"
+  }
+]

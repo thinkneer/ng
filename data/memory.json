@@ -5136,6 +5136,109 @@
    "card": true
   }
  ],
+ "feynman-1/ch-06": [
+  {
+   "id": "l06-or-and",
+   "title": "When to add, when to multiply",
+   "trick": "**OR adds, AND multiplies**",
+   "meaning": [
+    "Either of two events that can't happen together: **add** the probabilities. Two independent events both happening: **multiply** them."
+   ],
+   "prompt": "Do you add or multiply probabilities for two independent events both happening?"
+  },
+  {
+   "id": "l06-root-n",
+   "title": "The root-N rule",
+   "trick": "**Noise grows as root N; the share steadies as one over root N**",
+   "meaning": [
+    "In $N$ random trials the scatter in the **count** is about $\\sqrt{N}$ (times a constant); the scatter in the **fraction** is about $1/\\sqrt{N}$."
+   ],
+   "prompt": "How does the scatter in a count of N random trials grow with N?"
+  },
+  {
+   "id": "l06-68-95",
+   "title": "How much of a bell lies near the middle",
+   "trick": "**68 – 95 – 99.7**",
+   "meaning": [
+    "Within **1σ**: 68 %. Within **2σ**: 95 %. Within **3σ**: 99.7 %. A result beyond 3σ happens about 3 times in a thousand."
+   ],
+   "prompt": "What fraction of a normal distribution lies within ±2σ of the mean?"
+  },
+  {
+   "id": "l06-squeeze",
+   "title": "Squeeze one, the other bulges",
+   "trick": "**Squeeze the place, the push bulges**",
+   "meaning": [
+    "Make the spread in **position** $\\Delta x$ smaller and the spread in **momentum** $\\Delta p$ must grow: $\\Delta x\\,\\Delta p \\ge \\hbar/2$."
+   ],
+   "prompt": "What happens to an electron's momentum spread when you confine it to a smaller region?"
+  },
+  {
+   "id": "or-and",
+   "title": "OR adds, AND multiplies",
+   "trick": "OR adds, AND multiplies",
+   "meaning": [
+    "Add for events that can't both happen; multiply for independent events."
+   ],
+   "card": true
+  },
+  {
+   "id": "root-n",
+   "title": "The root-N rule",
+   "trick": "The root-N rule",
+   "meaning": [
+    "Noise grows as √N; the share steadies as 1/√N. Why gas pressure reads steady."
+   ],
+   "card": true
+  },
+  {
+   "id": "bell",
+   "title": "68 – 95 – 99.7",
+   "trick": "68 – 95 – 99.7",
+   "meaning": [
+    "Within 1σ: 68 %; 2σ: 95 %; 3σ: 99.7 %. Many small random parts add up to this bell."
+   ],
+   "card": true
+  }
+ ],
+ "feynman-1/ch-07": [
+  {
+   "id": "l07-three-es",
+   "title": "Kepler's three laws",
+   "trick": "**Ellipse, Equal areas, Exponents two and three**",
+   "meaning": [
+    "Orbits are **ellipses** with the Sun at a focus; the Sun–planet line sweeps **equal areas** in equal times; **$T^2 \\propto a^3$**."
+   ],
+   "prompt": "What are Kepler's three laws of planetary motion?"
+  },
+  {
+   "id": "l07-sixty-squared",
+   "title": "The Moon test",
+   "trick": "**Sixty out, 3600 weaker**",
+   "meaning": [
+    "The Moon is about **60** Earth radii away, so its acceleration towards Earth is $g/60^2 = 9.8/3600 \\approx$ **0.0027 m/s²**, which is what its orbit shows."
+   ],
+   "prompt": "How does the Moon's acceleration compare with g, and why?"
+  },
+  {
+   "id": "kepler-laws",
+   "title": "Kepler's three laws",
+   "trick": "Kepler's three laws",
+   "meaning": [
+    "Ellipse, Equal areas, Exponents two and three. Found in Tycho's data; explained by Newton."
+   ],
+   "card": true
+  },
+  {
+   "id": "moon-test",
+   "title": "Sixty out, 3600 weaker",
+   "trick": "Sixty out, 3600 weaker",
+   "meaning": [
+    "The Moon's orbit gives exactly this acceleration: the apple's gravity reaches the Moon."
+   ],
+   "card": true
+  }
+ ],
  "ielts/ch-01": [
   {
    "id": "ie01-same-different",

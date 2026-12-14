@@ -1,0 +1,127 @@
+[
+  {
+    "id": "heads-chart",
+    "kind": "figure",
+    "title": "Heads in 10 tosses",
+    "svg": "ref: notes#l06-heads-chart",
+    "back": "A hump centred on 5. Exactly 5 heads is the likeliest result, yet it comes up only 24.6 % of the time.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "random-walk",
+    "kind": "figure",
+    "title": "A random walk",
+    "svg": "ref: notes#l06-random-walk",
+    "back": "Average displacement zero, but the typical distance grows as √N: about 6 steps away after 36 steps.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "probability-fraction",
+    "kind": "formula",
+    "title": "Probability as a fraction",
+    "tex": "P(A)\\approx\\dfrac{N_A}{N}",
+    "legend": [
+      "N_A = trials where A happens",
+      "N = all trials, many"
+    ],
+    "back": "Expected count in N trials is NP. Symmetry predicts P; experiment tests it.",
+    "stars": 2
+  },
+  {
+    "id": "or-and",
+    "kind": "mnemonic",
+    "title": "OR adds, AND multiplies",
+    "tex": "\\begin{gathered}P(A\\text{ or }B)=P_A+P_B\\\\P(A\\text{ and }B)=P_AP_B\\end{gathered}",
+    "back": "Add for events that can't both happen; multiply for independent events.",
+    "stars": 2
+  },
+  {
+    "id": "binomial",
+    "kind": "formula",
+    "title": "k heads in N tosses",
+    "tex": "P(k)=\\dbinom{N}{k}\\dfrac{1}{2^N}",
+    "legend": [
+      "N = tosses",
+      "k = heads wanted"
+    ],
+    "back": "Count the orderings with k heads; each ordering has chance 1/2ᴺ.",
+    "stars": 2
+  },
+  {
+    "id": "sigma-count",
+    "kind": "formula",
+    "title": "Scatter of a count",
+    "tex": "\\sigma=\\sqrt{Np(1-p)}",
+    "legend": [
+      "N = trials",
+      "p = chance each time"
+    ],
+    "back": "Fair coin: σ = √N/2. 100 tosses: 50 ± 5 heads is ordinary.",
+    "stars": 3
+  },
+  {
+    "id": "root-n",
+    "kind": "mnemonic",
+    "title": "The root-N rule",
+    "tex": "\\begin{gathered}\\text{count: }\\pm\\sqrt{N}\\\\\\text{fraction: }\\pm1/\\sqrt{N}\\end{gathered}",
+    "back": "Noise grows as √N; the share steadies as 1/√N. Why gas pressure reads steady.",
+    "stars": 3
+  },
+  {
+    "id": "walk-distance",
+    "kind": "formula",
+    "title": "Random-walk distance",
+    "tex": "D_\\text{rms}=\\ell\\sqrt{N}",
+    "legend": [
+      "ℓ = one step",
+      "N = number of steps"
+    ],
+    "back": "Each step adds ℓ² to the mean square distance. 10 000 steps get you only 100 steps away.",
+    "stars": 3
+  },
+  {
+    "id": "diffusion",
+    "kind": "process",
+    "title": "Why diffusion is slow",
+    "tex": "\\begin{gathered}7\\times10^{9}\\ \\text{steps/s}\\\\\\to D\\approx6\\ \\text{mm in 1 s}\\end{gathered}",
+    "back": "An air molecule flies 500 m a second but, bumped every 70 nm, spreads only millimetres.",
+    "stars": 2
+  },
+  {
+    "id": "bell",
+    "kind": "mnemonic",
+    "title": "68 – 95 – 99.7",
+    "tex": "p(x)=\\dfrac{e^{-x^2/2\\sigma^2}}{\\sigma\\sqrt{2\\pi}}",
+    "legend": [
+      "σ = standard deviation"
+    ],
+    "back": "Within 1σ: 68 %; 2σ: 95 %; 3σ: 99.7 %. Many small random parts add up to this bell.",
+    "stars": 2
+  },
+  {
+    "id": "uncertainty",
+    "kind": "formula",
+    "title": "Uncertainty principle",
+    "tex": "\\Delta x\\,\\Delta p\\ge\\dfrac{\\hbar}{2}",
+    "legend": [
+      "Δx = spread in position",
+      "Δp = spread in momentum"
+    ],
+    "back": "An electron squeezed into an atom has a speed spread of about 6 × 10⁵ m/s; so atoms don't collapse.",
+    "stars": 3
+  },
+  {
+    "id": "classical-vs-quantum",
+    "kind": "compare",
+    "title": "Two kinds of chance",
+    "tex": "\\begin{gathered}\\text{coin: ignorance}\\\\\\text{electron: nature}\\end{gathered}",
+    "back": "Classical chance could vanish with full knowledge. Quantum chance cannot: it is the most complete description.",
+    "stars": 2
+  }
+]

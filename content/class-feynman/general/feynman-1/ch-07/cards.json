@@ -1,0 +1,123 @@
+[
+  {
+    "id": "kepler-ellipse",
+    "kind": "figure",
+    "title": "Equal areas in equal times",
+    "svg": "ref: notes#l07-kepler-ellipse",
+    "back": "Sun at one focus. Equal wedges in equal times: fast near the Sun (perihelion), slow far away (aphelion).",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "equal-areas-argument",
+    "kind": "process",
+    "title": "Newton's triangles",
+    "svg": "ref: notes#l07-equal-areas",
+    "back": "A kick aimed at the Sun keeps each triangle's base and height, so equal areas hold exactly when the force points to the Sun.",
+    "stars": 2
+  },
+  {
+    "id": "kepler-laws",
+    "kind": "mnemonic",
+    "title": "Kepler's three laws",
+    "tex": "\\begin{gathered}\\text{ellipse}\\\\\\text{equal areas}\\\\T^2\\propto a^3\\end{gathered}",
+    "back": "Ellipse, Equal areas, Exponents two and three. Found in Tycho's data; explained by Newton.",
+    "stars": 3
+  },
+  {
+    "id": "third-law",
+    "kind": "formula",
+    "title": "Kepler's third law",
+    "tex": "T=a^{3/2}",
+    "legend": [
+      "T = period in years",
+      "a = semi-major axis in AU"
+    ],
+    "back": "Jupiter at 5.2 AU: 11.9 years. Works for the Sun's planets; other stars need the general form.",
+    "stars": 3
+  },
+  {
+    "id": "gravitation-law",
+    "kind": "formula",
+    "title": "Newton's law of gravitation",
+    "tex": "F=\\dfrac{GMm}{r^2}",
+    "legend": [
+      "G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+      "r = centre to centre"
+    ],
+    "back": "Every mass attracts every other mass. Double the distance, a quarter of the force.",
+    "stars": 3
+  },
+  {
+    "id": "orbit-period",
+    "kind": "formula",
+    "title": "Period of a circular orbit",
+    "tex": "T^2=\\dfrac{4\\pi^2}{GM}r^3",
+    "legend": [
+      "M = central mass",
+      "r = orbit radius"
+    ],
+    "back": "The orbiting mass cancels. Turned round, an orbit weighs the central body.",
+    "stars": 3
+  },
+  {
+    "id": "moon-test",
+    "kind": "mnemonic",
+    "title": "Sixty out, 3600 weaker",
+    "tex": "\\dfrac{g}{60^2}\\approx0.0027\\ \\text{m/s}^2",
+    "back": "The Moon's orbit gives exactly this acceleration: the apple's gravity reaches the Moon.",
+    "stars": 3
+  },
+  {
+    "id": "tides",
+    "kind": "figure",
+    "title": "Two tidal bulges",
+    "svg": "ref: notes#l07-tides",
+    "back": "Near ocean pulled more than the centre, far ocean less: bulges on both sides, two high tides a day.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "tidal-stretch",
+    "kind": "formula",
+    "title": "Tidal stretch",
+    "tex": "\\Delta a\\approx\\dfrac{2GMR}{d^3}",
+    "legend": [
+      "d = distance to the pulling body",
+      "R = radius of the stretched body"
+    ],
+    "back": "Goes as 1/d³: the Moon's tide is about 2.2 times the Sun's though its pull is 180 times weaker.",
+    "stars": 2
+  },
+  {
+    "id": "cavendish",
+    "kind": "figure",
+    "title": "Cavendish's torsion balance",
+    "svg": "ref: notes#l07-cavendish",
+    "back": "Large lead balls twist a rod of small ones by a tiny angle. 1798: G measured, the Earth weighed at 6 × 10²⁴ kg.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "gravity-vs-electric",
+    "kind": "compare",
+    "title": "Gravity vs the electric force",
+    "tex": "\\dfrac{F_\\text{elec}}{F_\\text{grav}}\\approx4\\times10^{42}",
+    "back": "Both fall as 1/r². Gravity is vastly weaker but never cancels, so it rules planets and galaxies.",
+    "stars": 2
+  },
+  {
+    "id": "einstein-corrections",
+    "kind": "compare",
+    "title": "Where Einstein corrects Newton",
+    "tex": "\\begin{gathered}\\text{Mercury: }43''\\text{/century}\\\\\\text{light at Sun: }1.75''\\end{gathered}",
+    "back": "General relativity (1915), built on the equivalence of gravity and acceleration; also GPS clock rates.",
+    "stars": 1
+  }
+]

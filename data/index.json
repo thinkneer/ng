@@ -9942,11 +9942,41 @@
                       "number": 6,
                       "title": "Probability",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Lets you reason about chance, scatter, random walks and diffusion, and why quantum uncertainty keeps atoms alive",
+                      "summary": "Probability as a fraction of many trials · adding and multiplying chances · fluctuations and the √N rule · the binomial distribution · the random walk and diffusion · probability density and the bell curve · the uncertainty principle as a limit on two spreads",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "mnemonic": 4,
+                        "numerical": 4,
+                        "figure": 2,
+                        "draw": 2,
+                        "graph": 2,
+                        "derive": 1,
+                        "fill": 1,
+                        "steps": 1,
+                        "compare": 1,
+                        "explain": 1
+                      },
+                      "words": 3057,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 7
                     }
                   ]
                 },
@@ -9962,11 +9992,41 @@
                       "number": 7,
                       "title": "The Theory of Gravitation",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Lets you reason about orbits, tides and weightlessness, and weigh a planet, a star or a galaxy from one orbit",
+                      "summary": "From the planets' wandering to Kepler's three laws · inertia and Newton's equal-areas argument · the inverse-square law and the Moon test · tides, binary stars and galaxies · Cavendish weighs the Earth · what gravity is · where Einstein corrects Newton",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "figure": 3,
+                        "draw": 1,
+                        "graph": 1,
+                        "fill": 2,
+                        "numerical": 4,
+                        "mnemonic": 2,
+                        "steps": 1,
+                        "derive": 1,
+                        "compare": 1
+                      },
+                      "words": 3076,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-08",
@@ -10546,10 +10606,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 52
               },
               "exam_mode": "built"

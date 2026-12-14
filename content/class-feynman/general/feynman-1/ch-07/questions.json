@@ -1,0 +1,716 @@
+[
+  {
+    "id": "fy1-7-q01",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "An asteroid orbits the Sun with a semi-major axis of 4 AU. How long is its year?",
+    "options": [
+      "2 years",
+      "4 years",
+      "8 years",
+      "16 years"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $T = a^{3/2} = 4^{1.5} = 8$ years. The orbit is 4 times bigger, but the period grows faster than the size."
+  },
+  {
+    "id": "fy1-7-q02",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "The distance between the centres of two bodies is doubled. The gravitational force between them becomes",
+    "options": [
+      "half as big",
+      "a quarter as big",
+      "twice as big",
+      "unchanged"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $F \\propto 1/r^2$: twice the distance gives $1/2^2 = 1/4$ of the force."
+  },
+  {
+    "id": "fy1-7-q03",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Kepler's second law tells us that a planet on an elliptical orbit",
+    "options": [
+      "moves at a steady speed",
+      "moves fastest when closest to the Sun",
+      "moves fastest when farthest from the Sun",
+      "is fastest midway between the two ends"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Equal areas in equal times: near the Sun the wedge is short and fat, so the planet must cover more path in the same time."
+  },
+  {
+    "id": "fy1-7-q04",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "The Moon is about 60 Earth radii from the Earth's centre. Its acceleration towards the Earth is about",
+    "options": [
+      "9.8 m/s²",
+      "0.16 m/s²",
+      "0.0027 m/s²",
+      "zero, since it is in orbit"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $9.8/60^2 = 0.0027$ m/s², which is what its orbit, $4\\pi^2r/T^2$, also gives. It is accelerating (turning) all the time."
+  },
+  {
+    "id": "fy1-7-q05",
+    "chapter": "ch-07",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** Astronauts in a space station 400 km up float freely, although gravity there is about 89 % as strong as on the ground.<br>**Reason (R):** The astronauts and the station fall towards the Earth together with the same acceleration.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A. Weightlessness is free fall: nothing pushes on the astronauts because the floor falls as fast as they do."
+  },
+  {
+    "id": "fy1-7-q06",
+    "chapter": "ch-07",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** The Moon raises bigger ocean tides on the Earth than the Sun does.<br>**Reason (R):** The Moon's gravitational pull on the Earth is stronger than the Sun's.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** A is true but R is false: the Sun pulls the Earth about 180 times harder. Tides depend on how much the pull *changes* across the Earth, which goes as $M/d^3$, and the near Moon wins there."
+  },
+  {
+    "id": "fy1-7-q07",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Find the acceleration due to gravity at a height equal to the Earth's radius above the surface. Explain why it is not half of 9.8 m/s².",
+    "model_answer": "**Approach:** $g \\propto 1/r^2$ with $r$ from the centre.\n\nAt height $R_E$, the distance from the centre is $2R_E$:\n\n$$g' = g\\left(\\frac{R_E}{2R_E}\\right)^2 = \\frac{9.8}{4}$$\n\n$$\\boxed{g' = 2.45\\ \\text{m/s}^2}$$\n\nThe distance <u>from the centre</u> doubles, and the pull falls as its square, so a quarter, not a half.\n\n**Check:** at the Moon (60 $R_E$) the same rule gives $9.8/3600$, the Moon test.\n\n:::tip A complete answer shows\n- $r = 2R_E$ measured from the centre\n- the inverse-square factor $1/4$\n:::\n\n**Where people slip:** halving $g$ because the height is \"one radius\".",
+    "scheme": [
+      {
+        "step": "r = 2R_E from the centre",
+        "marks": 1
+      },
+      {
+        "step": "g' = 9.8/4 = 2.45 m/s²",
+        "marks": 1
+      }
+    ],
+    "hint": "Measure the distance from the Earth's centre."
+  },
+  {
+    "id": "fy1-7-q08",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A news report says astronauts float on the space station \"because there is no gravity in space\". Find the flaw and give the correct explanation.",
+    "model_answer": "**Approach:** compare gravity at the station's height with the surface, then think about free fall.\n\nAt 400 km, $r = 6770$ km, so\n\n$$g' = 9.8\\times\\left(\\frac{6370}{6770}\\right)^2 \\approx 8.7\\ \\text{m/s}^2$$\n\nGravity is <u>still about 89 %</u> of its surface value; it is what holds the station in orbit. Astronauts float because they and the station are <mark>falling together</mark> round the Earth, so the floor does not push on them.\n\n**Check:** if gravity really vanished, the station would fly off in a straight line.\n\n:::tip A complete answer shows\n- gravity at 400 km is still large\n- weightlessness as shared free fall\n:::\n\n**Where people slip:** confusing weight (the push of a support) with the pull of gravity.",
+    "scheme": [
+      {
+        "step": "g at 400 km ≈ 8.7 m/s², still large",
+        "marks": 1
+      },
+      {
+        "step": "Floating = falling together",
+        "marks": 1
+      }
+    ],
+    "hint": "What keeps the station going round the Earth?"
+  },
+  {
+    "id": "fy1-7-q09",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "The Moon circles the Earth at 384 000 km in 27.3 days. Using only Kepler's third law (no $G$, no Earth mass), find the radius of an orbit with a period of one day (0.997 day, the Earth's spin).",
+    "model_answer": "**Approach:** same central body, so $r^3 \\propto T^2$: scale from the Moon.\n\n$$r = r_\\text{Moon}\\left(\\frac{T}{T_\\text{Moon}}\\right)^{2/3}$$\n\n$$r = 3.84\\times10^8\\times\\left(\\frac{0.997}{27.3}\\right)^{2/3}$$\n\n$$\\boxed{r \\approx 4.2\\times10^7\\ \\text{m} = 42\\,000\\ \\text{km}}$$\n\nThis is the geostationary orbit, about 36 000 km up.\n\n**Check:** the exact value is 42 164 km; our answer is 0.3 % high because the Moon's own mass makes its period slightly short for its distance.\n\n:::tip A complete answer shows\n- the scaling $r \\propto T^{2/3}$\n- about 42 000 km from the centre\n:::\n\n**Where people slip:** using $r \\propto T^{3/2}$, the law turned the wrong way.",
+    "scheme": [
+      {
+        "step": "r ∝ T^{2/3}, scaled from the Moon",
+        "marks": 1
+      },
+      {
+        "step": "≈ 4.2 × 10⁷ m",
+        "marks": 1
+      }
+    ],
+    "hint": "Same Earth at the centre: compare with the Moon."
+  },
+  {
+    "id": "fy1-7-q10",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "Halley's comet comes within 0.59 AU of the Sun and goes out to 35 AU. Using the equal-areas law, find how many times faster it moves at its closest point than at its farthest.",
+    "model_answer": "**Approach:** at the two ends the velocity is at right angles to the line to the Sun, so the area swept per second is $\\tfrac12 rv$; equal areas means $rv$ is the same.\n\n$$r_1v_1 = r_2v_2$$\n\n$$\\frac{v_1}{v_2} = \\frac{r_2}{r_1} = \\frac{35}{0.59}$$\n\n$$\\boxed{\\frac{v_1}{v_2} \\approx 60}$$\n\n**Check:** this is why the comet spends only weeks near the Sun and decades far out.\n\n:::tip A complete answer shows\n- area per second $\\tfrac12rv$ at the ends\n- $v_1/v_2 = r_2/r_1 \\approx 60$\n:::\n\n**Where people slip:** using $v \\propto 1/r^2$; the swept area, not the force, sets the speeds here.",
+    "scheme": [
+      {
+        "step": "½rv the same at both ends",
+        "marks": 1
+      },
+      {
+        "step": "Ratio ≈ 60",
+        "marks": 1
+      }
+    ],
+    "hint": "At the ends of the orbit the motion is at right angles to the line to the Sun."
+  },
+  {
+    "id": "fy1-7-q11",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "The Earth goes round the Sun in 365.25 days at a distance of $1.496\\times10^{11}$ m. Find the mass of the Sun. ($G = 6.67\\times10^{-11}$ N m² kg⁻²)",
+    "model_answer": "**Approach:** gravity supplies the centripetal force; the Earth's mass cancels.\n\n**Given:** $r = 1.496\\times10^{11}$ m, $T = 365.25\\times86\\,400 = 3.156\\times10^7$ s<br>**To find:** $M_\\odot$\n\n**Formula:**\n\n$$M = \\frac{4\\pi^2r^3}{GT^2}$$\n\n**Solution:**\n\n$$M = \\frac{4\\pi^2\\times(1.496\\times10^{11})^3}{6.67\\times10^{-11}\\times(3.156\\times10^7)^2}$$\n\n$$\\boxed{M_\\odot \\approx 2.0\\times10^{30}\\ \\text{kg}}$$\n\n**Check:** about 330 000 Earth masses, the known value.\n\n:::tip A complete answer shows\n- the formula with the Earth's mass cancelled\n- the period in seconds\n- $2.0\\times10^{30}$ kg\n:::\n\n**Where people slip:** leaving $T$ in days, which makes the mass $7.5\\times10^9$ times too big.",
+    "scheme": [
+      {
+        "step": "M = 4π²r³/GT²",
+        "marks": 1
+      },
+      {
+        "step": "T in seconds",
+        "marks": 1
+      },
+      {
+        "step": "M ≈ 2.0 × 10³⁰ kg",
+        "marks": 1
+      }
+    ],
+    "hint": "Gravity is the centripetal force; the Earth's mass cancels."
+  },
+  {
+    "id": "fy1-7-q12",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "Io circles Jupiter at $4.22\\times10^8$ m in 1.77 days. Find Jupiter's mass and compare it with the Earth's ($6.0\\times10^{24}$ kg).",
+    "model_answer": "**Approach:** an orbit weighs its central body.\n\n**Given:** $r = 4.22\\times10^8$ m, $T = 1.77\\times86\\,400 = 1.53\\times10^5$ s<br>**To find:** $M_J$\n\n$$\\begin{aligned}M_J &= \\frac{4\\pi^2r^3}{GT^2} \\\\ &= \\frac{4\\pi^2\\times(4.22\\times10^8)^3}{6.67\\times10^{-11}\\times(1.53\\times10^5)^2}\\end{aligned}$$\n\n$$\\boxed{M_J \\approx 1.9\\times10^{27}\\ \\text{kg} \\approx 320\\ M_E}$$\n\n**Check:** Io is about as far from Jupiter as the Moon is from the Earth, yet goes round 15 times faster: $15^2 \\approx 230$, the same order as 320 (Io is a little nearer).\n\n:::tip A complete answer shows\n- $M = 4\\pi^2r^3/GT^2$\n- days converted to seconds\n- about 320 Earth masses\n:::\n\n**Where people slip:** putting Io's mass in; it cancels.",
+    "scheme": [
+      {
+        "step": "Formula with Io's mass cancelled",
+        "marks": 1
+      },
+      {
+        "step": "T = 1.53 × 10⁵ s",
+        "marks": 1
+      },
+      {
+        "step": "M ≈ 1.9 × 10²⁷ kg ≈ 320 M_E",
+        "marks": 1
+      }
+    ],
+    "hint": "Use Io's orbit exactly as you would the Moon's."
+  },
+  {
+    "id": "fy1-7-q13",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A planet has twice the Earth's mass and twice its radius. (a) Find the gravity at its surface. (b) Is it the same, more or less dense than the Earth, and by how much?",
+    "model_answer": "**Approach:** $g = GM/R^2$ and density $\\propto M/R^3$; scale from the Earth.\n\n**(a)**\n\n$$\\frac{g}{g_E} = \\frac{M/M_E}{(R/R_E)^2} = \\frac{2}{4}$$\n\n$$\\boxed{g = 4.9\\ \\text{m/s}^2}$$\n\n**(b)**\n\n$$\\frac{\\rho}{\\rho_E} = \\frac{2}{2^3} = \\frac14$$\n\nIt is <mark>four times less dense</mark>, like a ball of ice and rock rather than iron and rock.\n\n**Check:** a bigger planet of the *same* density would have *more* gravity ($g \\propto \\rho R$); this one has less because it is so light inside.\n\n:::tip A complete answer shows\n- $g \\propto M/R^2$, giving 4.9 m/s²\n- $\\rho \\propto M/R^3$, giving one quarter\n- a comment on what that means\n:::\n\n**Where people slip:** assuming a bigger planet must have stronger gravity.",
+    "scheme": [
+      {
+        "step": "g ∝ M/R²",
+        "marks": 1
+      },
+      {
+        "step": "g = 4.9 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "Density one quarter of Earth's",
+        "marks": 1
+      }
+    ],
+    "hint": "Scale everything from the Earth; G cancels."
+  },
+  {
+    "id": "fy1-7-q14",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "The Moon's tidal stretch on the Earth is about 2.2 times the Sun's. (a) Explain why there are two high tides a day. (b) Find the ratio of the biggest tides (spring) to the smallest (neap), assuming tides simply add when Sun and Moon line up and subtract when they are at right angles.",
+    "model_answer": "**Approach:** tides come from the difference in pull across the Earth; Sun and Moon effects add or partly cancel.\n\n**(a)** The near ocean is pulled more than the Earth's centre, the far ocean less, so the water bulges towards and away from the Moon. The Earth turns under <u>both bulges</u> each day.\n\n**(b)** Moon = 1, Sun = $1/2.2 = 0.45$.\n\n$$\\text{spring} = 1 + 0.45 = 1.45$$\n\n$$\\text{neap} = 1 - 0.45 = 0.55$$\n\n$$\\boxed{\\frac{\\text{spring}}{\\text{neap}} \\approx 2.7}$$\n\n**Check:** real spring tides are commonly about two to three times neap tides; coastlines change the details.\n\n:::tip A complete answer shows\n- two bulges from the difference in pull\n- spring at new and full moon, neap at quarter moons\n- ratio about 2.7\n:::\n\n**Where people slip:** saying the far bulge is caused by the Moon \"pushing\".",
+    "scheme": [
+      {
+        "step": "Two bulges from the difference in pull",
+        "marks": 1
+      },
+      {
+        "step": "Spring 1.45, neap 0.55",
+        "marks": 1
+      },
+      {
+        "step": "Ratio ≈ 2.7",
+        "marks": 1
+      }
+    ],
+    "hint": "Take the Moon's tide as 1 and the Sun's as 1/2.2."
+  },
+  {
+    "id": "fy1-7-q15",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "(a) Find the speed of a satellite skimming the Earth's surface (ignore air). (b) The work needed to lift a mass $m$ from the surface to infinity is $GM_Em/R_E$ (Lecture 13 proves it). Use energy to find the escape speed. (c) Show that $v_\\text{esc} = \\sqrt2\\,v_\\text{orbit}$, and explain why the energy method is so much shorter than following the path with forces. ($GM_E = 3.99\\times10^{14}$ m³ s⁻², $R_E = 6.37\\times10^6$ m)",
+    "model_answer": "**Approach:** circular orbit from force balance; escape from energy conservation (start and end only).\n\n**(a)**\n\n$$\\frac{GM_Em}{R_E^2} = \\frac{mv^2}{R_E}$$\n\n$$v_\\text{orbit} = \\sqrt{\\frac{GM_E}{R_E}} = 7.9\\ \\text{km/s}$$\n\n**(b)** Kinetic energy must pay for the climb:\n\n$$\\tfrac12mv^2 = \\frac{GM_Em}{R_E}$$\n\n$$v_\\text{esc} = \\sqrt{\\frac{2GM_E}{R_E}}$$\n\n$$\\boxed{v_\\text{esc} \\approx 11.2\\ \\text{km/s}}$$\n\n**(c)** Dividing, $v_\\text{esc}/v_\\text{orbit} = \\sqrt2$. With forces you would follow the slowing rocket all the way out as the pull weakens; energy needs only <mark>the start and the end</mark>, because the path in between does not change the total.\n\n**Check:** $11.2/7.9 = 1.41$. ✓ Mass $m$ cancels: a pebble and a spacecraft need the same speed.\n\n:::tip A complete answer shows\n- $v_\\text{orbit} = \\sqrt{GM/R}$\n- energy balance $\\tfrac12mv^2 = GMm/R$\n- 11.2 km/s and the $\\sqrt2$\n- why energy is quicker\n:::\n\n**Where people slip:** using $mgh$ with $h = \\infty$, forgetting $g$ weakens with height.\n\n**Going further:** the Moon's escape speed with $M = 7.35\\times10^{22}$ kg, $R = 1.74\\times10^6$ m is about 2.4 km/s. Why does that help explain why the Moon has kept no air?",
+    "scheme": [
+      {
+        "step": "v_orbit = √(GM/R) ≈ 7.9 km/s",
+        "marks": 1
+      },
+      {
+        "step": "½mv² = GMm/R",
+        "marks": 1
+      },
+      {
+        "step": "v_esc ≈ 11.2 km/s",
+        "marks": 1
+      },
+      {
+        "step": "Ratio √2",
+        "marks": 1
+      },
+      {
+        "step": "Why energy is shorter: only end points matter",
+        "marks": 1
+      }
+    ],
+    "hint": "Kinetic energy at the surface must pay for the whole climb to infinity.",
+    "topic": "First principles: escape speed two ways"
+  },
+  {
+    "id": "fy1-7-q16",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "Two stars orbit their common centre of mass, a distance $a$ apart, with period $T$. (a) Show that $T^2 = \\dfrac{4\\pi^2a^3}{G(M_1 + M_2)}$ for circular orbits. (b) Hence in years, AU and solar masses, $M_1 + M_2 = a^3/T^2$. (c) A binary star has $a = 20$ AU and $T = 50$ years. Find the total mass. (d) What extra measurement gives each star's mass separately?",
+    "model_answer": "**Approach:** both stars circle the centre of mass with the same period; gravity between them supplies each one's centripetal force.\n\n**(a)** With radii $r_1 + r_2 = a$ and $M_1r_1 = M_2r_2$:\n\n$$\\frac{GM_1M_2}{a^2} = M_1\\frac{4\\pi^2r_1}{T^2}$$\n\n$$r_1 = \\frac{M_2a}{M_1 + M_2}$$\n\n$$\\frac{GM_2}{a^2} = \\frac{4\\pi^2}{T^2}\\cdot\\frac{M_2a}{M_1+M_2}$$\n\n$$T^2 = \\frac{4\\pi^2a^3}{G(M_1+M_2)}$$\n\n**(b)** For the Earth round the Sun this gives 1 year at 1 AU with total mass 1 Sun, so in those units $M_1 + M_2 = a^3/T^2$.\n\n**(c)**\n\n$$M_1 + M_2 = \\frac{20^3}{50^2} = \\frac{8000}{2500}$$\n\n$$\\boxed{M_1 + M_2 = 3.2\\ M_\\odot}$$\n\n**(d)** Measure how far each star is from the centre of mass: $M_1/M_2 = r_2/r_1$.\n\n**Check:** if one star is tiny, the result reduces to Kepler's $T^2 = a^3$ for one Sun.\n\n:::tip A complete answer shows\n- centre of mass condition $M_1r_1 = M_2r_2$\n- the combined law with $M_1 + M_2$\n- 3.2 solar masses\n- the ratio from the two radii\n:::\n\n**Where people slip:** using $a$ as each star's orbit radius; each star circles at only part of $a$.\n\n**Going further:** this is how nearly all measured star masses are known. Why can a single star, with no partner, not be weighed this way?",
+    "scheme": [
+      {
+        "step": "Force balance on one star",
+        "marks": 1
+      },
+      {
+        "step": "Centre of mass: r₁ = M₂a/(M₁+M₂)",
+        "marks": 1
+      },
+      {
+        "step": "T² = 4π²a³/G(M₁+M₂)",
+        "marks": 1
+      },
+      {
+        "step": "M₁ + M₂ = 3.2 M☉",
+        "marks": 1
+      },
+      {
+        "step": "Separate masses from r₁/r₂",
+        "marks": 1
+      }
+    ],
+    "hint": "Each star circles the centre of mass, not the other star.",
+    "topic": "First principles: weighing double stars"
+  },
+  {
+    "id": "fy1-7-q17",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "(a) Show that the period of an orbit skimming the surface of any uniform sphere of density $\\rho$ is $T = \\sqrt{3\\pi/(G\\rho)}$, whatever its size. (b) Evaluate it for the Earth ($\\rho = 5500$ kg/m³). (c) For a ball of water ($\\rho = 1000$ kg/m³). (d) A neutron star has $\\rho \\approx 4\\times10^{17}$ kg/m³; what period, and what does this say about pulsars that flash hundreds of times a second?",
+    "model_answer": "**Approach:** put $M = \\tfrac43\\pi R^3\\rho$ into the orbit period at $r = R$; the radius cancels.\n\n**(a)**\n\n$$T^2 = \\frac{4\\pi^2R^3}{GM} = \\frac{4\\pi^2R^3}{G\\cdot\\tfrac43\\pi R^3\\rho}$$\n\n$$T = \\sqrt{\\frac{3\\pi}{G\\rho}}$$\n\n**(b)** Earth: $T = 5070$ s $\\approx 84$ min.\n\n**(c)** Water: $T \\approx 1.2\\times10^4$ s $\\approx 3.3$ h, for a water drop or a water planet alike.\n\n**(d)**\n\n$$T = \\sqrt{\\frac{3\\pi}{6.67\\times10^{-11}\\times4\\times10^{17}}}$$\n\n$$\\boxed{T \\approx 0.6\\ \\text{ms}}$$\n\nA star spinning faster than its skimming-orbit period would fling its surface away. Pulsars spinning hundreds of times a second must be <mark>enormously dense</mark>: only neutron stars qualify.\n\n**Check:** the real low-Earth-orbit period, about 90 min at 400 km, is just above 84 min. ✓\n\n:::tip A complete answer shows\n- $R$ cancels to give $T(\\rho)$ only\n- 84 min, 3.3 h, 0.6 ms\n- the pulsar conclusion\n:::\n\n**Where people slip:** expecting a bigger planet always to have a longer skimming period.\n\n**Going further:** the fastest known pulsars spin about 700 times a second. Set $T = 1.4$ ms and find the least density they must have.",
+    "scheme": [
+      {
+        "step": "Substitute M = (4/3)πR³ρ",
+        "marks": 1
+      },
+      {
+        "step": "T = √(3π/Gρ), R cancels",
+        "marks": 1
+      },
+      {
+        "step": "Earth ≈ 84 min",
+        "marks": 1
+      },
+      {
+        "step": "Water ≈ 3.3 h",
+        "marks": 1
+      },
+      {
+        "step": "Neutron star ≈ 0.6 ms; pulsars must be dense",
+        "marks": 1
+      }
+    ],
+    "hint": "Write the mass in terms of density and radius.",
+    "topic": "First principles: orbit period depends only on density"
+  },
+  {
+    "id": "fy1-7-q18",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "(a) A body of mass $M$ is at distance $d$ from the centre of the Earth (radius $R \\ll d$). By comparing $GM/(d-R)^2$ and $GM/d^2$, show that the near side is pulled more than the centre by about $2GMR/d^3$. (b) Use it to compare the tidal stretch of the Moon ($7.35\\times10^{22}$ kg, $3.84\\times10^8$ m) and the Sun ($1.99\\times10^{30}$ kg, $1.50\\times10^{11}$ m). (c) Compare that with the ratio of their total pulls on the Earth.",
+    "model_answer": "**Approach:** a tide is a difference of pulls; expand for small $R/d$.\n\n**(a)**\n\n$$\\frac{GM}{(d-R)^2} = \\frac{GM}{d^2}\\left(1 - \\frac{R}{d}\\right)^{-2}$$\n\n$$\\approx \\frac{GM}{d^2}\\left(1 + \\frac{2R}{d}\\right)$$\n\n$$\\Delta a \\approx \\frac{2GMR}{d^3}$$\n\n**(b)**\n\n$$\\frac{\\Delta a_\\text{Moon}}{\\Delta a_\\text{Sun}} = \\frac{M_m/d_m^3}{M_s/d_s^3}$$\n\n$$= \\frac{7.35\\times10^{22}/(3.84\\times10^8)^3}{1.99\\times10^{30}/(1.50\\times10^{11})^3}$$\n\n$$\\boxed{\\approx 2.2}$$\n\n**(c)** Total pulls go as $M/d^2$: Sun/Moon $\\approx 180$. <mark>The Sun pulls 180 times harder but raises less than half the Moon's tide.</mark>\n\n**Check:** the extra power of $d$ hugely favours the near body: $(d_s/d_m) \\approx 390$, and $180/390 \\approx 0.46 = 1/2.2$. ✓\n\n:::tip A complete answer shows\n- the binomial expansion to first order\n- $2GMR/d^3$\n- tidal ratio 2.2 and pull ratio 180\n:::\n\n**Where people slip:** comparing $M/d^2$ and concluding the Sun rules the tides.\n\n**Going further:** a comet passing close to Jupiter can be torn apart (Shoemaker–Levy 9, 1992). Why does $1/d^3$ make close passes so much more destructive than distant ones?",
+    "scheme": [
+      {
+        "step": "Expansion (1 − R/d)⁻² ≈ 1 + 2R/d",
+        "marks": 1
+      },
+      {
+        "step": "Δa ≈ 2GMR/d³",
+        "marks": 1
+      },
+      {
+        "step": "Moon/Sun tidal ratio ≈ 2.2",
+        "marks": 1
+      },
+      {
+        "step": "Pull ratio Sun/Moon ≈ 180",
+        "marks": 1
+      },
+      {
+        "step": "Why: the extra power of d",
+        "marks": 1
+      }
+    ],
+    "hint": "Expand $(1 - R/d)^{-2}$ for small $R/d$.",
+    "topic": "First principles: why the Moon rules the tides"
+  },
+  {
+    "id": "fy1-7-q19",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Repeat Newton's Moon test. (a) From $r = 3.84\\times10^8$ m and $T = 27.3$ days, find the Moon's acceleration. (b) Find the acceleration predicted by $g = 9.8$ m/s² weakened by the inverse square, with $r = 60.3\\,R_E$. (c) How far does the Moon fall away from a straight line in one second? Compare with how far an apple falls from rest in one second near the ground. (d) What did this agreement prove?",
+    "model_answer": "**Approach:** circular motion gives the Moon's acceleration from its orbit; the inverse-square law gives a prediction; they must match.\n\n**(a)** $T = 27.3\\times86\\,400 = 2.36\\times10^6$ s:\n\n$$\\begin{aligned}a &= \\frac{4\\pi^2r}{T^2} \\\\ &= \\frac{4\\pi^2\\times3.84\\times10^8}{(2.36\\times10^6)^2} \\\\ &= 2.72\\times10^{-3}\\ \\text{m/s}^2\\end{aligned}$$\n\n**(b)**\n\n$$a = \\frac{9.8}{60.3^2} = 2.70\\times10^{-3}\\ \\text{m/s}^2$$\n\n**(c)** From rest, distance fallen in 1 s is $\\tfrac12at^2$:\n\n$$s_\\text{Moon} = \\tfrac12\\times2.72\\times10^{-3} = 1.36\\ \\text{mm}$$\n\n$$s_\\text{apple} = 4.9\\ \\text{m}$$\n\n$$\\boxed{\\frac{s_\\text{apple}}{s_\\text{Moon}} \\approx 3600 = 60^2}$$\n\n**(d)** One law with one constant fits both: <mark>the force that drops an apple is the force that bends the Moon</mark>, and it falls as $1/r^2$.\n\n**Check:** units: m/s² for both accelerations; the two agree to about 1 %, within the rounding of $g$ and $r$.\n\n:::tip A complete answer shows\n- $4\\pi^2r/T^2$ with $T$ in seconds\n- $g/60.3^2$\n- 1.36 mm vs 4.9 m\n- the conclusion: one universal force\n:::\n\n**Where people slip:** comparing with $g/60$ instead of $g/60^2$.\n\n**Going further:** Newton first did this test around 1666 with a poor value of the Earth's radius and got a mismatch. How would a radius 15 % too small change the predicted Moon acceleration?",
+    "scheme": [
+      {
+        "step": "Moon's a = 2.72 × 10⁻³ m/s²",
+        "marks": 1
+      },
+      {
+        "step": "Prediction g/60.3² = 2.70 × 10⁻³",
+        "marks": 1
+      },
+      {
+        "step": "Moon falls 1.36 mm in 1 s",
+        "marks": 1
+      },
+      {
+        "step": "Apple 4.9 m: ratio 3600",
+        "marks": 1
+      },
+      {
+        "step": "Same force reaches the Moon",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the Moon's acceleration from its orbit first.",
+    "topic": "First principles: the Moon test"
+  },
+  {
+    "id": "fy1-7-q20",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A torsion balance has small balls of 0.73 kg at the ends of a rod 1.8 m long; large balls of 158 kg sit with centres 0.23 m from the small ones. (a) Find the force on each small ball and the total twisting torque. (b) The rod swings freely with a period of 420 s. With moment of inertia $I = 2mr^2$, find the fibre's torsion constant $\\kappa$ from $T = 2\\pi\\sqrt{I/\\kappa}$. (c) Find the twist angle $\\theta = \\tau/\\kappa$. (d) A light beam off a mirror on the rod hits a scale 5 m away. How far does the spot move? ($G = 6.67\\times10^{-11}$ N m² kg⁻²)",
+    "model_answer": "**Approach:** gravitational torque balances the fibre's twist; the oscillation period calibrates the fibre so the tiny force can be read.\n\n**(a)**\n\n$$\\begin{aligned}F &= \\frac{GMm}{d^2} \\\\ &= \\frac{6.67\\times10^{-11}\\times158\\times0.73}{0.23^2} \\\\ &= 1.46\\times10^{-7}\\ \\text{N}\\end{aligned}$$\n\n$$\\begin{aligned}\\tau &= 2Fr = 2\\times1.46\\times10^{-7}\\times0.9 \\\\ &= 2.6\\times10^{-7}\\ \\text{N m}\\end{aligned}$$\n\n**(b)** $I = 2\\times0.73\\times0.9^2 = 1.18$ kg m²:\n\n$$\\begin{aligned}\\kappa &= \\frac{4\\pi^2I}{T^2} = \\frac{4\\pi^2\\times1.18}{420^2} \\\\ &= 2.6\\times10^{-4}\\ \\text{N m/rad}\\end{aligned}$$\n\n**(c)**\n\n$$\\theta = \\frac{\\tau}{\\kappa} \\approx 1.0\\times10^{-3}\\ \\text{rad} \\approx 0.06^\\circ$$\n\n**(d)** A mirror turns the beam by $2\\theta$:\n\n$$\\boxed{\\Delta s = 2\\theta L \\approx 2\\times10^{-3}\\times5 \\approx 1\\ \\text{cm}}$$\n\n**Check:** run backwards, $G = \\kappa\\theta d^2/(2Mmr)$ returns $6.67\\times10^{-11}$. ✓ The force, $1.5\\times10^{-7}$ N, is the weight of about 15 micrograms: no spring balance could see it, but a slow, floppy fibre can.\n\n:::tip A complete answer shows\n- force and torque from two balls\n- $\\kappa$ from the free swing\n- $\\theta = \\tau/\\kappa$\n- the mirror doubling the angle\n:::\n\n**Where people slip:** forgetting that a mirror turns a reflected beam through twice its own angle.\n\n**Going further:** a draught or a temperature difference of a fraction of a degree in the room can push harder than gravity here. How would you shield the apparatus, and how would you tell a real gravitational twist from a drift?",
+    "scheme": [
+      {
+        "step": "F ≈ 1.46 × 10⁻⁷ N; τ ≈ 2.6 × 10⁻⁷ N m",
+        "marks": 1
+      },
+      {
+        "step": "I = 1.18 kg m²",
+        "marks": 1
+      },
+      {
+        "step": "κ ≈ 2.6 × 10⁻⁴ N m/rad",
+        "marks": 1
+      },
+      {
+        "step": "θ ≈ 1.0 × 10⁻³ rad",
+        "marks": 1
+      },
+      {
+        "step": "Spot moves ≈ 1 cm (mirror doubles the angle)",
+        "marks": 1
+      }
+    ],
+    "hint": "Use the free swing to find how stiff the fibre is.",
+    "topic": "First principles: measuring G on a bench"
+  },
+  {
+    "id": "fy1-7-q21",
+    "chapter": "ch-07",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*A communications satellite must stay above one point on the equator, turning with the Earth once every 86 164 s (one sidereal day).*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write the condition for a circular orbit with this period and find its radius. ($GM_E = 3.99\\times10^{14}$ m³ s⁻²)",
+        "marks": 1,
+        "model_answer": "$r = (GM_ET^2/4\\pi^2)^{1/3} = 4.22\\times10^7$ m."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: why must the orbit be circular, over the equator and moving eastward?",
+        "marks": 1,
+        "model_answer": "The satellite's centre of attraction is the Earth's centre, so its orbit plane passes through it; only the equatorial plane keeps it over one point; it must move in the Earth's spin direction at a steady rate."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: its height above the surface and its speed.",
+        "marks": 1,
+        "model_answer": "Height $4.22\\times10^7 - 6.37\\times10^6 = 3.58\\times10^7$ m (35 800 km); $v = 2\\pi r/T = 3.07$ km/s."
+      },
+      {
+        "id": "iv",
+        "stem": "What if we wanted a 'Moon-stationary' satellite? The Moon turns once in 27.3 days and has mass $7.35\\times10^{22}$ kg. Find the radius and comment.",
+        "marks": 1,
+        "model_answer": "$r = (GM_mT^2/4\\pi^2)^{1/3} \\approx 88\\,000$ km. That is beyond about 60 000 km, where the Earth's pull takes over from the Moon's: no stable orbit exists there."
+      }
+    ],
+    "model_answer": "**Approach:** match the orbit's period to the Earth's spin; $T^2 = 4\\pi^2r^3/GM$.\n\n**(i) Model:**\n\n$$\\begin{aligned}r &= \\left(\\frac{GM_ET^2}{4\\pi^2}\\right)^{1/3} \\\\ &= \\left(\\frac{3.99\\times10^{14}\\times86\\,164^2}{4\\pi^2}\\right)^{1/3}\\end{aligned}$$\n\n$$r = 4.22\\times10^7\\ \\text{m}$$\n\n**(ii) Assumptions:** orbit plane through the Earth's centre, so only the equator works; circular so the angular speed is steady; eastward.\n\n**(iii) Work it out:**\n\n$$\\boxed{h \\approx 35\\,800\\ \\text{km},\\quad v \\approx 3.07\\ \\text{km/s}}$$\n\n**(iv) What if:** around the Moon, $r \\approx 88\\,000$ km, but the Earth's pull dominates beyond about 60 000 km from the Moon, so <mark>no Moon-stationary orbit is possible</mark>.\n\n**Check:** the result agrees with the Moon scaling, $3.84\\times10^8\\times(0.997/27.3)^{2/3} \\approx 4.2\\times10^7$ m.\n\n:::tip A complete answer shows\n- period equal to the sidereal day\n- equatorial, circular, eastward\n- 35 800 km and 3.07 km/s\n- the Moon case checked against the Earth's competing pull\n:::\n\n**Where people slip:** using 24 h (86 400 s); the Earth turns once relative to the stars in 86 164 s.\n\n**Going further:** a geostationary satellite is seen from the ground at a fixed point in the sky. Why can't it be seen from the North Pole?",
+    "scheme": [
+      {
+        "step": "r = 4.22 × 10⁷ m",
+        "marks": 1
+      },
+      {
+        "step": "Equatorial, circular, eastward",
+        "marks": 1
+      },
+      {
+        "step": "h ≈ 35 800 km, v ≈ 3.07 km/s",
+        "marks": 1
+      },
+      {
+        "step": "Moon case ≈ 88 000 km, beyond the Moon's reach",
+        "marks": 1
+      }
+    ],
+    "hint": "Set the orbit's period equal to one turn of the Earth.",
+    "topic": "First principles: parking a satellite"
+  },
+  {
+    "id": "fy1-7-q22",
+    "chapter": "ch-07",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "*The Sun moves round the centre of our galaxy at about 230 km/s, at a distance of about 26 000 light-years ($2.46\\times10^{20}$ m).*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: treating the mass inside the Sun's orbit as concentrated at the centre, find it.",
+        "marks": 1,
+        "model_answer": "$M = v^2r/G = (2.3\\times10^5)^2\\times2.46\\times10^{20}/6.67\\times10^{-11} \\approx 2\\times10^{41}$ kg."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what does this model assume?",
+        "marks": 1,
+        "model_answer": "A circular orbit; the mass roughly spherically arranged, so mass outside the orbit has no net effect and mass inside acts as if at the centre."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: in solar masses, and how long one trip round takes.",
+        "marks": 1,
+        "model_answer": "About $1\\times10^{11}\\ M_\\odot$; $T = 2\\pi r/v \\approx 6.7\\times10^{15}$ s $\\approx 210$ million years."
+      },
+      {
+        "id": "iv",
+        "stem": "What if stars much farther out also move at about 230 km/s? What does that imply?",
+        "marks": 1,
+        "model_answer": "$M \\propto v^2r$, so the enclosed mass keeps growing with $r$ even where few stars shine: there must be unseen mass, the evidence for dark matter."
+      }
+    ],
+    "model_answer": "**Approach:** an orbit weighs what it goes round; $v^2/r = GM/r^2$.\n\n**(i) Model:**\n\n$$M = \\frac{v^2r}{G} = \\frac{(2.3\\times10^5)^2\\times2.46\\times10^{20}}{6.67\\times10^{-11}}$$\n\n$$M \\approx 2\\times10^{41}\\ \\text{kg}$$\n\n**(ii) Assumptions:** circular orbit; mass inside arranged roughly symmetrically.\n\n**(iii) Work it out:**\n\n$$\\boxed{M \\approx 10^{11}\\ M_\\odot,\\quad T \\approx 2\\times10^8\\ \\text{years}}$$\n\n**(iv) What if:** a flat speed far out means the mass inside keeps growing with $r$: <mark>more mass than we can see</mark>, the first clue to dark matter.\n\n**Check:** $2\\times10^{41}/2\\times10^{30} = 10^{11}$, the same order as the number of stars counted in the galaxy.\n\n:::tip A complete answer shows\n- $M = v^2r/G$\n- assumptions about symmetry\n- about $10^{11}$ Suns and 200 million years\n- the flat-curve argument\n:::\n\n**Where people slip:** leaving $v$ in km/s, which makes the mass a million times too small.\n\n**Going further:** if the galaxy's mass were all at the centre, how would orbital speed change with distance? ($v \\propto 1/\\sqrt{r}$, like the planets.)",
+    "scheme": [
+      {
+        "step": "M = v²r/G ≈ 2 × 10⁴¹ kg",
+        "marks": 1
+      },
+      {
+        "step": "Circular orbit, symmetric mass",
+        "marks": 1
+      },
+      {
+        "step": "≈ 10¹¹ M☉, ≈ 210 million years",
+        "marks": 1
+      },
+      {
+        "step": "Flat speeds imply unseen mass",
+        "marks": 1
+      }
+    ],
+    "hint": "The Sun's orbit weighs everything inside it.",
+    "topic": "First principles: weighing the galaxy"
+  },
+  {
+    "id": "fy1-7-q23",
+    "chapter": "ch-07",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*The International Space Station orbits about 400 km above the ground. ($GM_E = 3.99\\times10^{14}$ m³ s⁻², $R_E = 6370$ km)*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: find the gravitational acceleration at that height.",
+        "marks": 1,
+        "model_answer": "$g' = GM_E/r^2 = 3.99\\times10^{14}/(6.77\\times10^6)^2 = 8.7$ m/s², 89 % of 9.8."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: its orbital speed and period.",
+        "marks": 1,
+        "model_answer": "$v = \\sqrt{GM/r} = 7.67$ km/s; $T = 2\\pi r/v \\approx 92$ min."
+      },
+      {
+        "id": "iii",
+        "stem": "Explain why astronauts feel weightless, using your answer to (i).",
+        "marks": 1,
+        "model_answer": "They are in free fall: the station and everyone inside accelerate at 8.7 m/s² together, so nothing presses on anyone."
+      },
+      {
+        "id": "iv",
+        "stem": "What if the station's sideways speed suddenly dropped to zero? Estimate how long it would take to fall 400 km (ignore air and the growth of g).",
+        "marks": 1,
+        "model_answer": "$t = \\sqrt{2h/g'} = \\sqrt{8\\times10^5/8.7} \\approx 300$ s, about 5 minutes: orbiting is falling while moving sideways fast enough to keep missing."
+      }
+    ],
+    "model_answer": "**Approach:** orbit = free fall with enough sideways speed.\n\n**(i) Model:** $r = 6.77\\times10^6$ m:\n\n$$g' = \\frac{GM_E}{r^2} = 8.7\\ \\text{m/s}^2$$\n\n**(ii) Work it out:**\n\n$$v = \\sqrt{\\frac{GM_E}{r}} = 7.67\\ \\text{km/s}$$\n\n$$T = \\frac{2\\pi r}{v} \\approx 92\\ \\text{min}$$\n\n**(iii)** Everyone falls together at 8.7 m/s²: <mark>weightless, not gravity-free</mark>.\n\n**(iv) What if:**\n\n$$\\boxed{t = \\sqrt{\\frac{2h}{g'}} \\approx 300\\ \\text{s}}$$\n\n**Check:** 92 minutes is just above the 84-minute skimming orbit, as it should be for an orbit only a little bigger than the Earth.\n\n:::tip A complete answer shows\n- $g'$ still about 89 % of $g$\n- 7.67 km/s and 92 min\n- free fall as the reason for floating\n- the 5-minute fall without sideways speed\n:::\n\n**Where people slip:** saying the station is \"beyond gravity\".\n\n**Going further:** about 16 orbits a day means 16 sunrises. How many does a geostationary satellite see?",
+    "scheme": [
+      {
+        "step": "g' ≈ 8.7 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "v ≈ 7.67 km/s, T ≈ 92 min",
+        "marks": 1
+      },
+      {
+        "step": "Free fall explains floating",
+        "marks": 1
+      },
+      {
+        "step": "Fall time ≈ 300 s",
+        "marks": 1
+      }
+    ],
+    "hint": "Gravity at 400 km is still nearly as strong as on the ground.",
+    "topic": "First principles: what an orbit really is"
+  },
+  {
+    "id": "fy1-7-q24",
+    "chapter": "ch-07",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*Mercury's elliptical orbit slowly turns round the Sun. Of the observed turning, 43 seconds of arc per century could not be explained by the other planets' pulls; Einstein's general relativity (1915) gave exactly 43″. Mercury goes round the Sun about 415 times a century.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: how much does the orbit turn per Mercury year from this effect?",
+        "marks": 1,
+        "model_answer": "$43/415 \\approx 0.10''$ per orbit."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what had to be known very well before the 43″ could be trusted?",
+        "marks": 1,
+        "model_answer": "Positions of Mercury over centuries, the masses and orbits of the other planets (whose pulls cause most of the turning), and the Earth's own wobble that shifts the reference."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: how long would this effect alone take to turn the orbit through a full 360°?",
+        "marks": 1,
+        "model_answer": "$360\\times3600/43 \\approx 30\\,000$ centuries, about 3 million years."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: Newton's law gives no such turning for a single planet. Why is a tiny unexplained number worth taking seriously?",
+        "marks": 1,
+        "model_answer": "A careful, repeated measurement that disagrees with a law, beyond its errors, means the law is an approximation; this tiny gap was the first sign that Newton's gravity needed correcting."
+      }
+    ],
+    "model_answer": "**Approach:** convert a rate per century into per orbit and into a full turn; then weigh the evidence.\n\n**(i) Model:**\n\n$$\\frac{43''}{415} \\approx 0.10''\\ \\text{per orbit}$$\n\n**(ii) Assumptions:** accurate observations over centuries and accurate pulls of all other planets.\n\n**(iii) Work it out:**\n\n$$\\frac{360\\times3600''}{43''\\ \\text{per century}} \\approx 3.0\\times10^4\\ \\text{centuries}$$\n\n$$\\boxed{\\approx 3\\ \\text{million years}}$$\n\n**(iv)** Lecture 1's rule: <mark>the test of all knowledge is experiment</mark>. A gap of a tenth of an arcsecond per orbit, if real, overrules the most successful law in physics.\n\n**Check:** 0.10″ per orbit × 415 orbits = 43″ per century. ✓\n\n:::tip A complete answer shows\n- 0.10″ per orbit\n- the other planets' pulls as the known part\n- about 3 million years for a full turn\n- why a small, solid discrepancy matters\n:::\n\n**Where people slip:** thinking all of Mercury's orbital turning is due to relativity; most of it comes from the other planets.\n\n**Going further:** the effect is largest for Mercury because it is closest to the Sun and moves fastest. Would you expect it to be larger or smaller for the Earth? (Smaller: about 4″ a century.)",
+    "scheme": [
+      {
+        "step": "≈ 0.10″ per orbit",
+        "marks": 1
+      },
+      {
+        "step": "What had to be known: other planets, observations",
+        "marks": 1
+      },
+      {
+        "step": "≈ 3 million years for 360°",
+        "marks": 1
+      },
+      {
+        "step": "Small solid gaps overturn laws",
+        "marks": 1
+      }
+    ],
+    "hint": "Divide the per-century figure by the number of orbits in a century.",
+    "topic": "First principles: the 43 seconds that needed Einstein"
+  }
+]

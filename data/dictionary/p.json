@@ -286,6 +286,28 @@
    ]
   },
   {
+   "id": "perihelion",
+   "word": "perihelion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "peh-rih-HEE-lee-un",
+   "short": "the point of an orbit closest to the Sun",
+   "senses": [
+    {
+     "meaning": "The point in an orbit round the Sun where the body is closest to the Sun and moving fastest.",
+     "example": "Halley's comet passes perihelion about every 76 years.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "aphelion",
+    "keplers-laws"
+   ]
+  },
+  {
    "id": "period",
    "word": "period",
    "kind": "word",
@@ -1027,6 +1049,27 @@
    ]
   },
   {
+   "id": "precession",
+   "word": "precession",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pree-SESH-un",
+   "short": "the slow turning of the axis of a spinning body or of an orbit",
+   "senses": [
+    {
+     "meaning": "A slow turning of a direction that would otherwise stay fixed, such as the axis of a spinning top or the long axis of an elliptical orbit.",
+     "example": "The precession of Mercury's orbit was a test of Einstein's gravity.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "general-relativity"
+   ]
+  },
+  {
    "id": "precipitate",
    "word": "precipitate",
    "kind": "term",
@@ -1155,6 +1198,51 @@
    "tip": "Don't use it with a finished past time: say 'I saw it yesterday', not 'I have seen it yesterday'.",
    "related": [
     "past-perfect-tense"
+   ]
+  },
+  {
+   "id": "probability",
+   "word": "probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "prob-uh-BIL-ih-tee",
+   "short": "how likely something is: the fraction of many trials in which it happens",
+   "senses": [
+    {
+     "meaning": "A number from 0 to 1 saying how likely an event is; in physics, the fraction of a very large number of identical trials in which the event happens.",
+     "example": "The probability of throwing a six with a fair die is 1/6.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "trial",
+    "expected-value",
+    "independent-events"
+   ]
+  },
+  {
+   "id": "probability-density",
+   "word": "probability density",
+   "kind": "phrase",
+   "pos": "noun",
+   "say": "prob-uh-BIL-ih-tee DEN-sih-tee",
+   "short": "chance per unit range; its area over a range gives the probability",
+   "senses": [
+    {
+     "meaning": "For a quantity that can take any value, the function p(x) such that the probability of a value between x and x + Δx is p(x)Δx; the area under it over a range is the chance of landing in that range.",
+     "example": "The electron cloud of an atom is a picture of the electron's probability density.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "normal-distribution",
+    "electron-cloud"
    ]
   },
   {
