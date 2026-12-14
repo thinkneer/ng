@@ -1123,12 +1123,102 @@
                       "number": 10,
                       "title": "How Quantities Combine: Understanding Data",
                       "unit": "VI",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit VI Statistics and Probability: 10 marks shared with ch-07 (CBSE 2026-27); combined average of two groups (2–3 marks), concentration of a mixture or water to add (2–3 marks), weighted marks or ratings (2 marks), reading and making stacked and 100% stacked bar charts and judging what they show (3–5 marks, case studies) are favourites (estimate)",
+                      "summary": "Average of averages · combined average (an + bm)/(n + m) · mixtures and concentration · finding a missing amount · dilution · the weighted mean · custom weights in marks and ratings · adding or removing a value · cluster, stacked and 100% stacked bar charts · what a chart can and cannot tell",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "derive": 1,
+                        "numerical": 6,
+                        "figure": 4,
+                        "graph": 1,
+                        "mnemonic": 4,
+                        "explain": 2,
+                        "draw": 1,
+                        "steps": 1,
+                        "compare": 1
+                      },
+                      "words": 3745,
+                      "read_minutes": 14,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh202",
+                        "pages": [
+                          1,
+                          29
+                        ],
+                        "start_at": "10.1 Combining Things",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari | Grade 9",
+                          "How Quantities Combine: Understanding Data"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "10.1.1 Average of Averages",
+                            "notes": "The average of averages trap"
+                          },
+                          {
+                            "at": "Suppose we have two collections",
+                            "notes": "The combined average formula"
+                          },
+                          {
+                            "at": "10.1.2 Mixtures",
+                            "notes": "Mixtures: the mix lies between, closer to the bigger part"
+                          },
+                          {
+                            "at": "Example 5:",
+                            "notes": "Finding a missing amount, and adding water"
+                          },
+                          {
+                            "at": "More generally, if n things",
+                            "notes": "The weighted mean"
+                          },
+                          {
+                            "at": "10.1.3 Custom Weights",
+                            "notes": "Custom weights: marks and ratings"
+                          },
+                          {
+                            "at": "10.2 Visualising and Interpreting Data",
+                            "notes": "Cluster charts: what is placed side by side"
+                          },
+                          {
+                            "at": "Such a graph/chart is called",
+                            "notes": "Stacked bar charts: totals and their parts"
+                          },
+                          {
+                            "at": "10.2.2 An Alternative to Pie Chart",
+                            "notes": "The 100% stacked bar chart: shares, not amounts"
+                          },
+                          {
+                            "at": "What Can We Infer?",
+                            "notes": "What a chart can and cannot tell you"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 8
                     }
                   ]
                 }
@@ -1150,10 +1240,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 9,
-                "mustknow": 9,
-                "formulas": 9,
-                "questions": 9,
+                "notes": 10,
+                "mustknow": 10,
+                "formulas": 10,
+                "questions": 10,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -4412,7 +4502,7 @@
                       "words": 1944,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 8
                     }
                   ]
                 },
@@ -6630,7 +6720,7 @@
                       "words": 2259,
                       "read_minutes": 6,
                       "cards": 12,
-                      "mnemonics": 4
+                      "mnemonics": 8
                     },
                     {
                       "id": "ch-11",

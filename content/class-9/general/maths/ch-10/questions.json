@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Group A has 10 students with an average score of 50; group B has 30 students with an average score of 70. The average score of all 40 students is",
+  "options": [
+   "60",
+   "65",
+   "62.5",
+   "67.5"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Totals $500+2100=2600$; $\\dfrac{2600}{40}=65$. Closer to 70 because group B is bigger.",
+  "stars": 3,
+  "topic": "Combined average",
+  "hint": "Turn each average back into a total first.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Equal volumes of two drinks with 5% and 15% sugar are mixed. The sugar concentration of the mixture is",
+  "options": [
+   "20%",
+   "5%",
+   "10%",
+   "7.5%"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Equal amounts land exactly midway: $\\dfrac{5+15}{2}=10\\%$.",
+  "stars": 2,
+  "topic": "Mixtures",
+  "hint": "Equal amounts: where between 5 and 15?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "400 mL of a 10% sugar solution is mixed with 100 mL of a 20% sugar solution. The concentration of the mixture is",
+  "options": [
+   "15%",
+   "12%",
+   "14%",
+   "11%"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\dfrac{40+20}{500}=\\dfrac{60}{500}=12\\%$, nearer 10% because there is more of it.",
+  "stars": 3,
+  "topic": "Mixtures",
+  "hint": "Find the grams of sugar in each, then divide by 500.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A weighted mean in which every weight is the same is equal to",
+  "options": [
+   "the arithmetic mean",
+   "the largest value",
+   "the sum of the values",
+   "the middle value"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** With every $w_i=w$: $\\dfrac{w\\sum x_i}{nw}=\\dfrac{\\sum x_i}{n}$, the arithmetic mean.",
+  "stars": 2,
+  "topic": "Weighted mean",
+  "hint": "Put the same $w$ everywhere and cancel it.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A student scores 60% in internal tests and 80% in the final exam. If they are combined in the ratio 3 : 1, the annual score is",
+  "options": [
+   "70%",
+   "65%",
+   "75%",
+   "67.5%"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\dfrac{60\\times3+80\\times1}{4}=\\dfrac{260}{4}=65\\%$.",
+  "stars": 2,
+  "topic": "Custom weights",
+  "hint": "Ratio 3 : 1 means 4 parts in all.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The average of 9 numbers is 20. A tenth number, 30, is added. The new average is",
+  "options": [
+   "25",
+   "21",
+   "22",
+   "20.5"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Total $9\\times20+30=210$; $\\dfrac{210}{10}=21$.",
+  "stars": 3,
+  "topic": "Adding a value",
+  "hint": "Rebuild the total: average × count.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "In a 100% stacked bar chart, the full length of every bar stands for",
+  "options": [
+   "the largest total in the data",
+   "100% of that bar's own total",
+   "the sum of all the bars",
+   "the average of the totals"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Every bar is stretched to the same length, 100% of its own total, so the chart shows shares, not amounts.",
+  "stars": 3,
+  "topic": "100% stacked bar chart",
+  "hint": "Are the bars of a 100% chart of different lengths?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Three families' spending is split into food, rent and travel. Which chart shows both each family's total and the parts that make it up?",
+  "options": [
+   "a 100% stacked bar chart",
+   "a stacked bar chart",
+   "a pie chart for each family",
+   "a single bar of the three totals"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** In a stacked bar chart the parts are joined end to end, so the bar's length is the total and the pieces are the parts.",
+  "stars": 3,
+  "topic": "Stacked bar chart",
+  "hint": "Which chart's bar length changes with the total?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Every weight in a weighted mean is doubled. The weighted mean",
+  "options": [
+   "doubles",
+   "halves",
+   "stays the same",
+   "increases by 2"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\dfrac{\\sum 2w_ix_i}{\\sum 2w_i}=\\dfrac{2\\sum w_ix_i}{2\\sum w_i}$: the 2 cancels.",
+  "stars": 2,
+  "topic": "Weighted mean",
+  "hint": "What happens to the top and the bottom of the fraction?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Two sections of 20 students each have averages 60 and 80, so the average of all 40 students is 70.<br>**Reason (R):** When groups have the same size, the combined average equals the average of the group averages.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true: $\\dfrac{1200+1600}{40}=70$, and R (equal sizes) is exactly why the simple average works here.",
+  "stars": 2,
+  "topic": "Combined average",
+  "hint": "Are the groups the same size?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Mixing a 2% salt solution with a 6% salt solution can give a 7% salt solution.<br>**Reason (R):** The concentration of a mixture of two solutions lies between their two concentrations.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, so the mix lies between 2% and 6%; 7% is outside that range, so A is false.",
+  "stars": 2,
+  "topic": "Mixtures",
+  "hint": "Where can the strength of a mixture lie?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** From any stacked bar chart, a corresponding 100% stacked bar chart can be drawn.<br>**Reason (R):** Each bar's total can be read from a stacked bar chart, so every part can be turned into a percentage of its total.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true, and R explains A: knowing the parts and the total gives every share. (The reverse is impossible: a 100% chart has lost the totals.)",
+  "stars": 2,
+  "topic": "Stacked to 100%",
+  "hint": "What do you need to turn a part into a percentage?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Section A has 30 students with an average of 64 marks and Section B has 20 students with an average of 74 marks. Find the average of all 50 students.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $n=30$, $a=64$; $m=20$, $b=74$.<br>**To find:** the combined average.\n\nTotals: $30\\times64=1920$, $20\\times74=1480$\n\n$$\\bar{x}=\\frac{an+bm}{n+m}=\\frac{1920+1480}{50}$$\n\n$\\boxed{68\\text{ marks}}$\n\n<mark>Not 69</mark>, the average of 64 and 74: Section A is bigger.\n\n:::tip Your answer must contain\n- both totals (average × size)\n- division by 50, not 2\n:::\n\n**Marks are lost for:** averaging 64 and 74.",
+  "scheme": [
+   {
+    "step": "Both totals 1920 and 1480",
+    "marks": 1
+   },
+   {
+    "step": "Combined average 68",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Combined average",
+  "hint": "Average × number of students gives each section's total.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "250 mL of a drink with 12% sugar is mixed with 750 mL of a drink with 4% sugar. Find the sugar concentration of the mixture.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** 250 mL at 12%, 750 mL at 4%.<br>**To find:** concentration of the mix.\n\nSugar: $250\\times0.12=30$ g and $750\\times0.04=30$ g\n\n$$\\frac{30+30}{250+750}=\\frac{60}{1000}$$\n\n$\\boxed{6\\%}$, <u>closer to 4%</u> because there is three times as much of that drink.\n\n:::tip Your answer must contain\n- sugar in each drink\n- total sugar ÷ total volume\n:::\n\n**Marks are lost for:** giving 8% (the plain average).",
+  "scheme": [
+   {
+    "step": "Sugar in each part",
+    "marks": 1
+   },
+   {
+    "step": "6%",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Mixtures",
+  "hint": "Find the grams of sugar in each drink first.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A school combines internal tests, project and final exam in the ratio 1 : 1 : 2. Meera scores 75%, 90% and 60%. Find her annual score.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** 75, 90, 60 with weights 1, 1, 2.<br>**To find:** weighted mean.\n\n$$\\bar{x}=\\frac{75\\times1+90\\times1+60\\times2}{1+1+2}=\\frac{285}{4}$$\n\n$\\boxed{71.25\\%}$ (the plain average, 75%, is too high because the <mark>final counts double</mark>)\n\n:::tip Your answer must contain\n- weights in the top and their sum (4) in the bottom\n:::\n\n**Marks are lost for:** dividing by 3.",
+  "scheme": [
+   {
+    "step": "Weighted sum 285",
+    "marks": 1
+   },
+   {
+    "step": "71.25%",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Custom weights",
+  "hint": "Ratio 1 : 1 : 2 means 4 parts.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "8 friends have an average pocket money of ₹150 a week. One friend, who gets ₹220, moves away. Find the average pocket money of the remaining friends.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** 8 friends, average ₹150; one with ₹220 leaves.<br>**To find:** new average.\n\nTotal $=8\\times150=1200$; after: $1200-220=980$\n\n$$\\frac{980}{7}=140$$\n\n$\\boxed{₹140}$: the average <u>falls</u> because someone above the average left.\n\n:::tip Your answer must contain\n- old total\n- new total ÷ 7\n:::\n\n**Marks are lost for:** dividing by 8 after one friend has left.",
+  "scheme": [
+   {
+    "step": "Old total 1200, new total 980",
+    "marks": 1
+   },
+   {
+    "step": "₹140",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Removing a value",
+  "hint": "Rebuild the total first.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A family spends ₹12 thousand on rent out of a monthly total of ₹48 thousand. In a 100% stacked bar chart drawn with bars 10 cm long, how long is the rent piece? Show the share.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** rent 12, total 48 (₹ thousand); bar 10 cm.<br>**To find:** rent piece.\n\nShare $=\\dfrac{12}{48}\\times100=25\\%$\n\nLength $=25\\%$ of 10 cm\n\n$\\boxed{2.5\\text{ cm}}$\n\n:::tip Your answer must contain\n- share as a percentage of the family's own total\n- the same percentage of the bar length\n:::\n\n**Marks are lost for:** using 12 cm or a scale of ₹ instead of the share.",
+  "scheme": [
+   {
+    "step": "Share 25%",
+    "marks": 1
+   },
+   {
+    "step": "2.5 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "100% stacked bar chart",
+  "hint": "What fraction of the total is the rent?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A dairy has 30 L of buffalo milk with 7% fat. How much cow milk with 3% fat must be added to get milk with 6% fat? Check your answer.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** 30 L at 7%; cow milk at 3%; target 6%.<br>**To find:** cow milk, $y$ L.\n\n<u>Fat in the mix = fat in the parts</u>:\n\n$$0.06(30+y)=30\\times0.07+0.03y$$\n\n$$1.8+0.06y=2.1+0.03y$$\n\n$$0.03y=0.3$$\n\n$\\boxed{y=10\\text{ L}}$\n\n**Check:** $\\dfrac{2.1+0.3}{40}=\\dfrac{2.4}{40}=6\\%$ ✓, between 3% and 7%, <mark>closer to 7%</mark> since there is more buffalo milk.\n\n:::tip Your answer must contain\n- one equation: fat before = fat after\n- solving for $y$\n- a check of 6%\n:::\n\n**Marks are lost for:** writing 6% of 30 L only, forgetting the added milk.",
+  "scheme": [
+   {
+    "step": "Equation $0.06(30+y)=2.1+0.03y$",
+    "marks": 1
+   },
+   {
+    "step": "Solving: $y=10$ L",
+    "marks": 1
+   },
+   {
+    "step": "Check of 6%",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Mixtures",
+  "hint": "Fat in the final mix = fat from the buffalo milk + fat from the cow milk.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A bottle has 200 mL of a 5% salt solution. How much water must be added to make it a 2% solution? Explain why adding water can never make it stronger than 5%.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** 200 mL at 5%; target 2%.<br>**To find:** water to add.\n\nSalt stays the same: $200\\times0.05=10$ g\n\nAt 2%: total $=\\dfrac{10}{0.02}=500$ mL\n\n$\\boxed{\\text{Add }300\\text{ mL of water}}$\n\nWater is a <u>0% liquid</u>; a mixture of 5% and 0% lies <mark>between 0% and 5%</mark>, so it can never exceed 5%.\n\n:::tip Your answer must contain\n- salt in grams kept the same\n- new total 500 mL, water 300 mL\n- the 'between' reason\n:::\n\n**Marks are lost for:** giving 500 mL as the water added.",
+  "scheme": [
+   {
+    "step": "Salt 10 g",
+    "marks": 1
+   },
+   {
+    "step": "Total 500 mL, water 300 mL",
+    "marks": 1
+   },
+   {
+    "step": "Reason: mixture lies between 0% and 5%",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Dilution",
+  "hint": "The amount of salt does not change when water is added.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A goldsmith melts 12 g of 22-karat gold with 8 g of 18-karat gold. Find the karat of the new piece, and the percentage of pure gold in it (24 karat is pure).",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** 12 g at 22 k, 8 g at 18 k.<br>**To find:** karat and % gold.\n\n$$\\bar{x}=\\frac{12\\times22+8\\times18}{12+8}=\\frac{264+144}{20}$$\n\n$\\boxed{20.4\\text{ karat}}$\n\n% gold $=\\dfrac{20.4}{24}\\times100$\n\n$\\boxed{85\\%}$\n\n:::tip Your answer must contain\n- masses as the weights\n- karat ÷ 24 for the percentage\n:::\n\n**Marks are lost for:** averaging 22 and 18 to get 20.",
+  "scheme": [
+   {
+    "step": "Weighted mean set up with masses",
+    "marks": 1
+   },
+   {
+    "step": "20.4 karat",
+    "marks": 1
+   },
+   {
+    "step": "85% gold",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Weighted mean",
+  "hint": "The masses are the weights.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A café is rated 3 for food, 5 for service and 4 for ambience. The weights are food : service : ambience = 4 : 3 : 3. Find the overall rating, and say why it is less than the plain average of the three ratings.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** ratings 3, 5, 4; weights 4, 3, 3.<br>**To find:** weighted rating.\n\n$$\\frac{3\\times4+5\\times3+4\\times3}{4+3+3}=\\frac{39}{10}$$\n\n$\\boxed{3.9}$\n\nPlain average $=\\dfrac{12}{3}=4$. The weighted rating is lower because the <mark>lowest rating (food) has the biggest weight</mark>.\n\n:::tip Your answer must contain\n- weighted sum 39 over 10\n- plain average 4 and the reason\n:::\n\n**Marks are lost for:** dividing by 3 instead of 10.",
+  "scheme": [
+   {
+    "step": "Weighted sum 39",
+    "marks": 1
+   },
+   {
+    "step": "Rating 3.9",
+    "marks": 1
+   },
+   {
+    "step": "Reason: food has the most weight",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Custom weights",
+  "hint": "Which aspect has the largest weight, and how was it rated?",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "After 15 overs a team's run rate is 6.4. What must its average be in the last 5 overs for the run rate after 20 overs to be 7?",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** 15 overs at 6.4; target 7 after 20 overs.<br>**To find:** runs per over in the last 5.\n\nRuns so far $=15\\times6.4=96$\n\nNeeded in all $=20\\times7=140$\n\nLast 5 overs: $140-96=44$ runs\n\n$\\boxed{\\tfrac{44}{5}=8.8\\text{ runs an over}}$\n\n:::tip Your answer must contain\n- both totals (96 and 140)\n- runs needed ÷ 5\n:::\n\n**Marks are lost for:** averaging 6.4 and 8.8 or dividing by 20.",
+  "scheme": [
+   {
+    "step": "96 runs so far",
+    "marks": 1
+   },
+   {
+    "step": "140 needed, 44 to get",
+    "marks": 1
+   },
+   {
+    "step": "8.8 an over",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Adding values",
+  "hint": "Run rate × overs = runs.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "Ravi holds 40 shares of a company bought at ₹250 each. (i) He buys 60 more at ₹200 each. Find his average price per share. (ii) Starting again from 40 shares at ₹250, how many shares at ₹200 must he buy to bring the average down to ₹210? (iii) Can buying shares at ₹200 ever bring his average below ₹200? Explain.",
+  "model_answer": "*How much to write: 10 lines · 8 minutes.*\n\n**Given:** 40 shares at ₹250; new shares at ₹200.<br>**To find:** (i) average after 60 more; (ii) $k$ for ₹210; (iii) whether below ₹200 is possible.\n\n**(i)** Total cost $=40\\times250+60\\times200=10000+12000=22000$\n\n$$\\text{average}=\\frac{22000}{100}$$\n\n$\\boxed{₹220}$\n\n**(ii)** Let him buy $k$ shares:\n\n$$\\frac{10000+200k}{40+k}=210$$\n\n$$10000+200k=8400+210k$$\n\n$\\boxed{k=160}$\n\nCheck: $\\tfrac{10000+32000}{200}=210$ ✓\n\n**(iii)** No. The average is a <u>weighted mean of 250 and 200</u>, so it always lies <mark>between ₹200 and ₹250</mark>. It gets closer to 200 as $k$ grows but never reaches it while he still holds the ₹250 shares.\n\n:::tip Your answer must contain\n- total cost ÷ total shares in (i)\n- an equation in $k$ in (ii)\n- the 'between' reason in (iii)\n:::\n\n**Marks are lost for:** averaging ₹250 and ₹200 to get ₹225.",
+  "scheme": [
+   {
+    "step": "(i) Total cost 22000",
+    "marks": 1
+   },
+   {
+    "step": "(i) ₹220",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Equation in $k$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $k=160$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Lies between 200 and 250, so never below 200",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Adding values",
+  "hint": "The average price is a weighted mean of the two prices, with the numbers of shares as weights.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "A tea stall A sold ₹30 thousand of tea, ₹15 thousand of snacks and ₹5 thousand of cold drinks in a month; stall B sold ₹12 thousand, ₹6 thousand and ₹12 thousand. (i) Find each stall's total. (ii) Find each stall's percentage shares. (iii) Draw the 100% stacked bar chart. (iv) Which of these can be read from the 100% chart alone: 'B sells a bigger share of cold drinks than A'; 'B sells more cold drinks than A'? Explain.",
+  "model_answer": "*How much to write: table, chart and 6 lines · 9 minutes.*\n\n**Given:** A: 30, 15, 5; B: 12, 6, 12 (₹ thousand).<br>**To find:** totals, shares, chart, inferences.\n\n**(i)** A: $30+15+5=50$; B: $12+6+12=30$ (₹ thousand)\n\n**(ii)** A: $\\tfrac{30}{50}=60\\%$, $\\tfrac{15}{50}=30\\%$, $\\tfrac{5}{50}=10\\%$\n\nB: $\\tfrac{12}{30}=40\\%$, $\\tfrac{6}{30}=20\\%$, $\\tfrac{12}{30}=40\\%$\n\nEach row adds to 100% ✓\n\n**(iii)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"100 percent stacked bars for two shops: A 60, 30, 10 percent; B 40, 20, 40 percent\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"40\" y=\"20\" width=\"144\" height=\"24\" class=\"uf\" stroke=\"none\"/><rect x=\"184\" y=\"20\" width=\"72\" height=\"24\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"256\" y=\"20\" width=\"24\" height=\"24\" fill=\"none\"/><rect x=\"40\" y=\"58\" width=\"96\" height=\"24\" class=\"uf\" stroke=\"none\"/><rect x=\"136\" y=\"58\" width=\"48\" height=\"24\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"184\" y=\"58\" width=\"96\" height=\"24\" fill=\"none\"/><path d=\"M40,14 V90 H280\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"10\" text-anchor=\"middle\"><text x=\"112\" y=\"36\">tea 60%</text><text x=\"220\" y=\"36\">30%</text><text x=\"268\" y=\"36\">10%</text><text x=\"88\" y=\"74\">tea 40%</text><text x=\"160\" y=\"74\">20%</text><text x=\"232\" y=\"74\">cold 40%</text><text x=\"40\" y=\"104\">0%</text><text x=\"160\" y=\"104\">50%</text><text x=\"280\" y=\"104\">100%</text><text x=\"26\" y=\"36\" font-size=\"12\">A</text><text x=\"26\" y=\"74\" font-size=\"12\">B</text></g></svg>\n<figcaption>Tea (shaded), snacks (yellow), cold drinks (outline); both bars 100%.</figcaption>\n</figure>\n\n**(iv)** 'B sells a <u>bigger share</u> of cold drinks' (40% against 10%): <mark>yes, shares can be compared</mark> on a 100% chart. 'B sells <u>more</u> cold drinks': it is true (₹12 thousand against ₹5 thousand), but it <u>cannot be read from the 100% chart alone</u>, because the chart hides the totals; we needed the table.\n\n:::tip Your answer must contain\n- both totals\n- shares that add to 100%\n- equal-length bars, pieces in the same order, labelled\n- share vs amount explained\n:::\n\n**Marks are lost for:** bars of different lengths in a 100% chart.",
+  "scheme": [
+   {
+    "step": "(i) Totals 50 and 30",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Shares of A and B",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Correct 100% chart",
+    "marks": 1
+   },
+   {
+    "step": "(iv) Share statement: yes",
+    "marks": 1
+   },
+   {
+    "step": "(iv) Amount statement: not from the chart, totals needed",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "100% stacked bar chart",
+  "hint": "Divide each part by its own stall's total.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "In a test, Section A has 30 boys averaging 60 and 10 girls averaging 80; Section B has 10 boys averaging 55 and 30 girls averaging 75. (i) Find each section's average. (ii) Compare the boys of A and B, and the girls of A and B. (iii) Explain how Section B can have the higher average although its boys and its girls each scored lower than A's.",
+  "model_answer": "*How much to write: 10 lines · 8 minutes.*\n\n**Given:** A: 30 at 60, 10 at 80; B: 10 at 55, 30 at 75.<br>**To find:** section averages and the explanation.\n\n**(i)** $$\\text{A}=\\frac{30\\times60+10\\times80}{40}=\\frac{2600}{40}=65$$\n\n$$\\text{B}=\\frac{10\\times55+30\\times75}{40}=\\frac{2800}{40}=70$$\n\n$\\boxed{\\text{A }65,\\ \\text{B }70}$\n\n**(ii)** Boys: A 60 > B 55. Girls: A 80 > B 75. A's boys and A's girls each did better.\n\n**(iii)** A section average is a <u>weighted mean</u> of its boys' and girls' averages, weighted by their numbers. In this test the girls scored higher than the boys in both sections. B is <mark>mostly girls</mark> (30 of 40), so its average is pulled towards the girls' higher scores; A is mostly boys, so its average is pulled towards the lower boys' scores. The <u>group sizes</u>, not better scores, make B's average higher.\n\n:::tip Your answer must contain\n- both section averages\n- the two comparisons\n- 'weighted by the numbers' in the explanation\n:::\n\n**Marks are lost for:** saying B's students did better.",
+  "scheme": [
+   {
+    "step": "A = 65",
+    "marks": 1
+   },
+   {
+    "step": "B = 70",
+    "marks": 1
+   },
+   {
+    "step": "Both comparisons",
+    "marks": 1
+   },
+   {
+    "step": "Weighted mean with group sizes as weights",
+    "marks": 1
+   },
+   {
+    "step": "B mostly the higher-scoring group",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "First principles: weighted mean",
+  "hint": "Each section average is pulled towards the group it has more of.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A day in 24 hours.** A Class 9 student's school day: sleep 9 h, school 7 h, study 2 h, play 2 h, meals and personal care 2 h, screen time 2 h. It is drawn as a single bar of 24 hours.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What percentage of the day is sleep?",
+    "marks": 1,
+    "model_answer": "$\\tfrac{9}{24}\\times100=37.5\\%$",
+    "scheme": [
+     {
+      "step": "37.5%",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Why is this one bar both a stacked bar and a 100% stacked bar?",
+    "marks": 1,
+    "model_answer": "Its pieces are amounts of time, and its total, 24 h, is the whole day, so each piece's length is also its share.",
+    "scheme": [
+     {
+      "step": "Total fixed at 24 h, so amounts and shares match",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "If screen time rises to 3 h and the extra hour comes out of sleep, find the new share of sleep. **OR** Find the share of the day spent in school, to one decimal place.",
+    "marks": 2,
+    "model_answer": "Sleep $8$ h: $\\tfrac{8}{24}\\times100\\approx33.3\\%$.<br>**OR:** $\\tfrac{7}{24}\\times100\\approx29.2\\%$.",
+    "scheme": [
+     {
+      "step": "Hours ÷ 24",
+      "marks": 1
+     },
+     {
+      "step": "33.3% (OR: 29.2%)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 4 minutes in all.*\n\n**(i)** $\\dfrac{9}{24}\\times100=37.5\\%$\n\n**(ii)** A day always totals <u>24 hours</u>, so the bar's length is both the total and 100%: <mark>every amount is also a share</mark>.\n\n**(iii)** Sleep $9-1=8$ h\n\n$\\dfrac{8}{24}\\times100\\approx33.3\\%$\n\n**OR:** school $\\dfrac{7}{24}\\times100\\approx29.2\\%$\n\n:::tip Your answer must contain\n- hours ÷ 24 × 100\n- the 24-hour total in (ii)\n:::\n\n**Marks are lost for:** dividing by 100 or by the number of activities.",
+  "stars": 2,
+  "topic": "100% stacked bar chart",
+  "hint": "The whole bar is 24 hours.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**A sports-day drink.** A stall has 2 L of syrup that is 40% sugar. It adds water to make a drink.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "6 L of water is added. Find the sugar concentration of the drink.",
+    "marks": 1,
+    "model_answer": "Sugar $0.8$ kg in 8 L: $10\\%$.",
+    "scheme": [
+     {
+      "step": "10%",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How much water in all must be added to the syrup to make the drink 5% sugar?",
+    "marks": 1,
+    "model_answer": "$0.8\\div0.05=16$ L of drink, so $14$ L of water in all.",
+    "scheme": [
+     {
+      "step": "14 L",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "3 L of the 10% drink is mixed with 1 L of lemon water with 6% sugar. Find the concentration. **OR** Can mixing the 10% drink with a 5% drink give a 12% drink? Give a reason.",
+    "marks": 2,
+    "model_answer": "$\\tfrac{0.3+0.06}{4}=9\\%$.<br>**OR:** No: a mixture lies between 5% and 10%.",
+    "scheme": [
+     {
+      "step": "Sugar 0.36 in 4 L (OR: 'between' reason)",
+      "marks": 1
+     },
+     {
+      "step": "9% (OR: no)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\nSugar in the syrup: $2\\times0.40=0.8$ (kg, taking 1 L ≈ 1 kg)\n\n**(i)** $\\dfrac{0.8}{2+6}=\\dfrac{0.8}{8}=10\\%$\n\n**(ii)** <u>Sugar stays 0.8</u>; at 5%: $\\dfrac{0.8}{0.05}=16$ L of drink\n\nWater $=16-2=14$ L in all\n\n**(iii)** $\\dfrac{3\\times0.10+1\\times0.06}{4}=\\dfrac{0.36}{4}=9\\%$\n\n**OR:** <mark>No</mark>: a mixture of 10% and 5% lies <u>between 5% and 10%</u>.\n\n:::tip Your answer must contain\n- sugar kept the same when water is added\n- water = new volume − 2 L\n:::\n\n**Marks are lost for:** giving 16 L as the water added.",
+  "stars": 2,
+  "topic": "Dilution",
+  "hint": "Water adds volume but no sugar.",
+  "label": "NCERT-based",
+  "chapter": "ch-10",
+  "id": "maths9-10-q27"
+ }
+]

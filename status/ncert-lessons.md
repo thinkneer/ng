@@ -52,6 +52,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-14 · Class 9 Maths ch-10 (Understanding Data, iemh202 from Drive, Part II, 29 pages): a data chapter of two halves (weighted mean, then stacked charts) reads as one when a single question joins them: *when things combine, how much does each part count?* The answer is the same in both halves: rebuild the totals.
+- What clicked: the **see-saw** for a mixture (600 mL at 8% and 300 mL at 14% balance at 10% because 600 × 2 = 300 × 4); it gives "between, closer to the bigger part" a picture, the alligation ratio for free, and a derivation sheet.
+- One small table for every chart: the same three families drawn as cluster, stacked and 100% bars lets the student see what each chart hides. Pick numbers so the trap shows itself (Q: the biggest food share, 50% of 20, is the smallest amount).
+- Bar-chart figures with numbers inside the pieces leave no room for pins: make bars about 40 units tall, put the number in the lower half and the pin in the upper half.
+- Simpson's paradox (the 1986 kidney-stone numbers, widely published) is a ready-made famous problem for any weighted-mean chapter, with silent health depth; a la5 built on the same idea (each section's boys and girls) tests it at Class 9 level.
 - 2026-12-14 · Class 9 Maths ch-09 (Propositions and their Converses, iemh201 from Drive, Part II, only 7 pages): a short logic chapter needs *more* of our own teaching, not less: 12 sections of ~150–230 words built from the book's five examples, its Note and every exercise idea retold with our own numbers (36 with 4 and 9, 0 × x, n² + n + 17).
 - The picture that carried it: **"if X, then Y" as one region inside another** (multiples of 6 inside multiples of 3). Once seen, "the converse can fail" needs no further argument; use a region picture for any if–then idea in Class 10 (similar triangles, BPT).
 - A living graph can serve a *proof* chapter: the hinge graph (gap c against the angle, cosine rule hidden, crossing √(a² + b²) only at 90°) makes the Pythagoras converse visible; say in the note that the curve's rule comes later.

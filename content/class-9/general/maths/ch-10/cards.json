@@ -1,0 +1,140 @@
+[
+ {
+  "id": "hook-average-of-averages",
+  "kind": "event",
+  "title": "The average of averages trap",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Two groups of different sizes: twelve people averaging 18 and four averaging 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"20\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"36\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"52\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"68\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"84\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"100\" cy=\"30\" r=\"6\" class=\"u\"/><circle cx=\"20\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"36\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"52\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"68\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"84\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"100\" cy=\"52\" r=\"6\" class=\"u\"/><circle cx=\"170\" cy=\"30\" r=\"6\" stroke=\"#E0B400\"/><circle cx=\"188\" cy=\"30\" r=\"6\" stroke=\"#E0B400\"/><circle cx=\"170\" cy=\"52\" r=\"6\" stroke=\"#E0B400\"/><circle cx=\"188\" cy=\"52\" r=\"6\" stroke=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"60\" y=\"94\">12 at 18</text><text x=\"179\" y=\"94\">4 at 10</text><text x=\"120\" y=\"114\">together: 16, not 14</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "12 at 18 and 4 at 10 average 16, not 14: each member counts once, not each group."
+ },
+ {
+  "id": "combined-average",
+  "kind": "formula",
+  "title": "Combined average",
+  "tex": "\\bar{x}=\\dfrac{an+bm}{n+m}",
+  "legend": [
+   "a, b = group averages",
+   "n, m = group sizes"
+  ],
+  "stars": 3,
+  "back": "Rebuild the totals, add them, divide by all the values."
+ },
+ {
+  "id": "weighted-mean",
+  "kind": "formula",
+  "title": "Weighted mean",
+  "tex": "\\bar{x}=\\dfrac{\\sum w_ix_i}{\\sum w_i}",
+  "legend": [
+   "x = each value",
+   "w = its weight"
+  ],
+  "stars": 3,
+  "back": "Equal weights give the ordinary mean. Only the ratio of weights matters."
+ },
+ {
+  "id": "balance-mean",
+  "kind": "figure",
+  "title": "A mixture balances like a see-saw",
+  "svg": "ref: notes#balance-mean",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "600 × 2 = 300 × 4: the mix sits at 10%, nearer the bigger amount."
+ },
+ {
+  "id": "mix-rule",
+  "kind": "process",
+  "title": "Concentration of a mix",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Two jugs poured into one: 600 mL at 8 percent and 300 mL at 14 percent make 10 percent\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,30 V80 H70 V30\" class=\"u\"/><path d=\"M100,50 V80 H130 V50\" stroke=\"#E0B400\"/><path d=\"M165,20 V95 H225 V20\"/><path d=\"M165,55 H225\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"45\" y=\"96\">600 mL, 8%</text><text x=\"115\" y=\"96\">300 mL, 14%</text><text x=\"195\" y=\"111\">900 mL, 10%</text><text x=\"148\" y=\"60\">→</text></g></svg>",
+  "stars": 3,
+  "back": "(48 + 42) ÷ 900 = 10%. Always between the two strengths."
+ },
+ {
+  "id": "dilution",
+  "kind": "process",
+  "title": "Adding water",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Adding water to a salt solution: the salt stays 9 grams while the volume grows from 300 to 1000 millilitres\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,60 V100 H70 V60\" class=\"u\"/><path d=\"M150,15 V100 H220 V15\"/><path d=\"M150,72 H220\" stroke-dasharray=\"3 3\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"45\" y=\"52\">300 mL, 3%</text><text x=\"185\" y=\"10\">1000 mL, 0.9%</text><text x=\"110\" y=\"64\">+ 700 mL</text><text x=\"110\" y=\"78\">water</text><text x=\"120\" y=\"116\">salt stays 9 g</text></g></svg>",
+  "stars": 2,
+  "back": "Salt before = salt after: 9 g ÷ 0.009 = 1000 mL, so add 700 mL."
+ },
+ {
+  "id": "custom-weights",
+  "kind": "formula",
+  "title": "Marks in the ratio 2 : 3 : 5",
+  "tex": "\\begin{gathered}\\tfrac{70\\times2+80\\times3+62\\times5}{10}\\\\=69\\%\\end{gathered}",
+  "legend": [
+   "w = 2, 3, 5 (weights)",
+   "x = 70, 80, 62 (marks %)"
+  ],
+  "back": "The plain average 70.7% is wrong: the final counts for half."
+ },
+ {
+  "id": "new-average",
+  "kind": "process",
+  "title": "Adding one more value",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Average times count gives the total; add the new value; divide by the new count\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"10\" y=\"40\" width=\"60\" height=\"34\" rx=\"4\" class=\"u\"/><rect x=\"90\" y=\"40\" width=\"60\" height=\"34\" rx=\"4\" stroke=\"#E0B400\"/><rect x=\"170\" y=\"40\" width=\"60\" height=\"34\" rx=\"4\"/><path d=\"M70,57 H90 M150,57 H170\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"40\" y=\"61\">32 × 9</text><text x=\"120\" y=\"61\">+ 52</text><text x=\"200\" y=\"61\">÷ 10</text><text x=\"40\" y=\"92\">total</text><text x=\"120\" y=\"92\">new value</text><text x=\"200\" y=\"92\">= 34</text></g></svg>",
+  "stars": 2,
+  "back": "Average × count = total; add the value; divide by the new count."
+ },
+ {
+  "id": "cluster-chart",
+  "kind": "figure",
+  "title": "Cluster bar chart",
+  "svg": "ref: notes#cluster-chart",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Bars side by side. Cluster by whatever you want to compare next to each other."
+ },
+ {
+  "id": "stacked-chart",
+  "kind": "figure",
+  "title": "Stacked bar chart",
+  "svg": "ref: notes#stacked-chart",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Parts end to end: bar length = total. Middle pieces need a subtraction."
+ },
+ {
+  "id": "percent-chart",
+  "kind": "figure",
+  "title": "100% stacked bar chart",
+  "svg": "ref: notes#percent-chart",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Every bar 100%: shares, not amounts. Q has the biggest food share but spends least."
+ },
+ {
+  "id": "share-not-amount",
+  "kind": "compare",
+  "title": "Share or amount?",
+  "tex": "\\begin{gathered}50\\%\\text{ of }20=10\\\\30\\%\\text{ of }40=12\\end{gathered}",
+  "legend": [
+   "Q = 50% of ₹20k",
+   "P = 30% of ₹40k"
+  ],
+  "back": "The bigger share is the smaller amount: compare across bars only with totals."
+ },
+ {
+  "id": "brahmagupta-pit",
+  "kind": "event",
+  "title": "Brahmagupta's mean depth, 628 CE",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A trench with two depths: 4 metres long at depth 3 and 6 metres long at depth 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M10,20 H230\"/><path d=\"M20,20 V95 H100 V70 H220 V20\" class=\"u\"/><path d=\"M20,80 H220\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"60\" y=\"50\">4 m at 3 m</text><text x=\"160\" y=\"50\">6 m at 2 m</text><text x=\"120\" y=\"112\">mean depth 2.4 m</text></g></svg>",
+  "back": "Depths weighted by lengths: (4 × 3 + 6 × 2) ÷ 10 = 2.4 m."
+ },
+ {
+  "id": "bigger-pulls",
+  "kind": "mnemonic",
+  "title": "Where the mix lands",
+  "svg": "ref: notes#balance-mean",
+  "back": "Between, and the bigger part pulls. Equal amounts land midway."
+ }
+]
