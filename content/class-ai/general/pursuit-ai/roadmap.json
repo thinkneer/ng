@@ -1,0 +1,167 @@
+{
+  "title": "The Pursuit of Artificial Intelligence: the road to mastery",
+  "intro": "Two years of concentrated work, not a syllabus to finish. Four stages that overlap: the mathematics keeps growing while the machines get bigger. A chapter is not done when it has been read. It is done when you can derive it without notes, rebuild it from a blank file and say where it breaks.",
+  "how": [
+    "Read a section once with no pen. Then read it again with pen and paper and redo every derivation yourself before looking at ours.",
+    "Type every program from a blank file, NumPy only, and break it on purpose: change one assumption and predict what happens before you run it.",
+    "Work the problems as a ladder. Each one names its dimension: Intuition, Mathematics, Implementation, Analysis, Research or Original thinking.",
+    "Keep a research notebook on paper: every surprise, every question the book leaves open, every idea of your own, dated.",
+    "Close each chapter with its mastery gate on paper, then answer the mentor check in the chapter's thread. Your answers decide what comes next: move on, go deeper, or go back to a foundation.",
+    "Train your dragon: every stage grows a language model of your own, from a character counter to a fine-tuned assistant that runs on your machine. Build each piece yourself before using a library.",
+    "When the book says something is open, it is open. Do not let any explanation, ours included, settle it for you."
+  ],
+  "stages": [
+    {
+      "id": "foundations",
+      "title": "Stage 1 · Mathematical and computational foundations (months 1–8)",
+      "goal": "You can treat learning as a mathematical problem: write the objective, derive its gradient, reason about its geometry, its uncertainty and its information content, and solve it reliably on a real computer.",
+      "chapters": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-04",
+        "ch-05",
+        "ch-06",
+        "ch-07",
+        "ch-08",
+        "ch-09",
+        "ch-10",
+        "ch-11",
+        "ch-12",
+        "ch-13",
+        "ch-14",
+        "ch-15"
+      ],
+      "learn": [
+        "Learning as minimising risk you cannot see, using data you can",
+        "Linear algebra as geometry: projections, eigenvectors, the SVD and low rank",
+        "Probability, likelihood and Bayes as the logic behind every loss function",
+        "Entropy, cross-entropy and KL divergence: prediction is compression",
+        "Convexity, conditioning and the dynamics of gradient descent",
+        "Floating point, stability and why numerically correct code still fails"
+      ],
+      "solve": [
+        "Derive any common loss from a noise model and say what it assumes",
+        "Predict from the Hessian's eigenvalues whether gradient descent will converge, and how fast",
+        "Compress a dataset with the SVD and say exactly what was thrown away",
+        "Bound how far training error can sit from test error, and say when the bound is useless",
+        "Your dragon's egg and hatchling: a character model of your own writing, trained by your own gradient descent, measured against its entropy floor"
+      ],
+      "checkpoint": "On blank paper, derive the normal equations, the stability limit of gradient descent on a quadratic and the bias-variance decomposition. Then, from a blank file, fit a model by gradient descent, check its gradient numerically and explain one run that diverges.",
+      "also": [
+        {
+          "label": "Feynman Lectures, Vol I",
+          "url": "#/feynman/feynman-1"
+        }
+      ]
+    },
+    {
+      "id": "neural-learning",
+      "title": "Stage 2 · Learning systems and neural intelligence (months 6–14)",
+      "goal": "You can build a neural network, its automatic differentiation and a small Transformer language model from scratch, and explain why each design choice is there and what happens without it.",
+      "chapters": [
+        "ch-16",
+        "ch-17",
+        "ch-18",
+        "ch-19",
+        "ch-20",
+        "ch-21",
+        "ch-22",
+        "ch-23",
+        "ch-24",
+        "ch-25",
+        "ch-26",
+        "ch-27"
+      ],
+      "learn": [
+        "Backpropagation as reverse-mode differentiation of a computation graph",
+        "Signal propagation: why initialisation and normalisation decide whether depth works",
+        "Inductive bias: convolution, recurrence and attention as assumptions about the world",
+        "Next-token prediction as a training signal, and what scaling curves do and do not show"
+      ],
+      "solve": [
+        "Write an autograd engine and verify every gradient against finite differences",
+        "Train a character-level Transformer in NumPy and explain each curve you see",
+        "Diagnose a network that will not train: dead units, exploding activations, a bad schedule",
+        "Read a scaling-law paper and separate the fitted law from the claim built on it",
+        "Your dragon flies: your own autograd engine, a character MLP, your own BPE tokenizer, then a tiny Transformer trained on your corpus"
+      ],
+      "checkpoint": "From a blank file, build a Transformer block (attention, residuals, normalisation), train it on a small text, and explain on paper why removing the residual connections or the scaling by the square root of the key size breaks it."
+    },
+    {
+      "id": "frontier-systems",
+      "title": "Stage 3 · Advanced architectures, research and systems engineering (months 12–20)",
+      "goal": "You can derive and build generative models and reinforcement learners, reason about the hardware and parallelism that make large models possible, and measure models honestly.",
+      "chapters": [
+        "ch-28",
+        "ch-29",
+        "ch-30",
+        "ch-31",
+        "ch-32",
+        "ch-33",
+        "ch-34",
+        "ch-35",
+        "ch-36",
+        "ch-37",
+        "ch-38",
+        "ch-39",
+        "ch-40",
+        "ch-41",
+        "ch-42"
+      ],
+      "learn": [
+        "The variational bound, score matching and diffusion as one family of ideas",
+        "Bellman equations, policy gradients and learning from preferences",
+        "Reasoning, search and memory as computation spent at inference time",
+        "Arithmetic intensity, memory bandwidth and the cost model of training and inference"
+      ],
+      "solve": [
+        "Derive DPO from the RLHF objective and say what it assumes about preferences",
+        "Estimate from first principles how long a model of a given size takes to train on given hardware",
+        "Build a KV-cached inference loop and predict its memory use before running it",
+        "Design an evaluation that a contaminated or overfitted model cannot pass",
+        "Your dragon grows up: move it to PyTorch on a GPU, fine-tune a small open model with LoRA on your notes, preference-tune it, give it retrieval over your documents, run it quantised on your own machine"
+      ],
+      "checkpoint": "Pick a published result in this stage, reproduce its central experiment at small scale, and write two pages on paper: what reproduced, what did not, and which hidden assumption explains the difference."
+    },
+    {
+      "id": "independent-research",
+      "title": "Stage 4 · Independent investigation and original research (months 16–24)",
+      "goal": "You can read frontier work critically, see what is established and what is not, connect AI to other sciences of intelligence, and run an original investigation of your own to a written result.",
+      "chapters": [
+        "ch-43",
+        "ch-44",
+        "ch-45",
+        "ch-46",
+        "ch-47",
+        "ch-48",
+        "ch-49",
+        "ch-50",
+        "ch-51",
+        "ch-52",
+        "ch-53"
+      ],
+      "learn": [
+        "Features, circuits and superposition: what is inside a trained network",
+        "Alignment as a technical problem of specification and oversight",
+        "Theories of deep learning and exactly where each one stops working",
+        "Neuroscience, cognitive science, physics, control and economics as rival lenses on intelligence"
+      ],
+      "solve": [
+        "Find and test a circuit in a small trained model",
+        "Turn a vague question about intelligence into a falsifiable hypothesis and a controlled experiment",
+        "Write a research report another person could reproduce and attack",
+        "Look inside your dragon: find a circuit in it, evaluate it honestly, and make it the subject of your own investigation"
+      ],
+      "checkpoint": "Your own investigation: one open question, a hypothesis, a controlled experiment, a result you did not expect, and a short paper that names its own weaknesses.",
+      "also": [
+        {
+          "label": "HVAC Mastery (control and plants)",
+          "url": "#/hvac/hvac-mastery"
+        }
+      ]
+    }
+  ],
+  "rule": "Stages overlap: start the next while finishing this one. A stage is done when every chapter's mastery gate is passed on paper and ticked L.",
+  "paper": "Start a research notebook today. First page: the three questions about intelligence you most want answered, in your own words. You will reread them at the end of every stage."
+}

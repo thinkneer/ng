@@ -1,0 +1,382 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "pursuit-ai",
+  "name": "The Pursuit of Artificial Intelligence: From Mathematical Foundations to the Frontiers of Intelligence",
+  "class": "ai",
+  "stream": "general",
+  "syllabus_year": "2026-28",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No marks and no exams. Mastery is shown on paper and in code: derive it without notes, rebuild it from a blank file, and find where it fails. Every chapter ends with a mastery gate and a mentor check.",
+  "duration_minutes": 180,
+  "colour": "3B3B98",
+  "units": [
+    {
+      "id": "I",
+      "name": "The learning problem",
+      "colour": "3B3B98",
+      "marks": 4,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "The Learning Problem: From Data to a Function"
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "name": "The linear algebra of intelligence",
+      "colour": "1F6FB2",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Vectors, Inner Products and the Geometry of Meaning"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Linear Maps, Rank and Projection"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Eigenvalues, the SVD and Low-Rank Structure"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Matrix Calculus and the Chain Rule in Many Dimensions"
+        }
+      ]
+    },
+    {
+      "id": "III",
+      "name": "Probability, statistics and information",
+      "colour": "2E7D5B",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Probability as the Logic of Uncertainty"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Estimation: Likelihood, Bayes and Priors"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Information Theory: Entropy, Cross-Entropy and Compression"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Statistical Learning Theory and Its Limits"
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "name": "Optimisation, numerics and dynamics",
+      "colour": "B5651D",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Convexity and the Geometry of Loss Landscapes"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Gradient Methods: Momentum, Adaptivity and Adam"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Stochastic Optimisation: Noise, Batches and Schedules"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Numerical Analysis for Learning Machines"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Discrete Mathematics, Graphs and Search"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Dynamical Systems and Differential Equations"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "Neural networks from scratch",
+      "colour": "B8322A",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Linear Classifiers: Perceptron, Logistic Regression, Softmax"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Multilayer Networks and Universal Approximation"
+        },
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Backpropagation: Building Automatic Differentiation"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Initialisation, Normalisation and Signal Propagation"
+        },
+        {
+          "id": "ch-20",
+          "number": 20,
+          "title": "Generalisation in Deep Networks"
+        },
+        {
+          "id": "ch-21",
+          "number": 21,
+          "title": "Convolution, Symmetry and Inductive Bias"
+        },
+        {
+          "id": "ch-22",
+          "number": 22,
+          "title": "Recurrence, Memory and Vanishing Gradients"
+        }
+      ]
+    },
+    {
+      "id": "VI",
+      "name": "Representation, attention and language",
+      "colour": "6B3FA0",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-23",
+          "number": 23,
+          "title": "Representation Learning and Embeddings"
+        },
+        {
+          "id": "ch-24",
+          "number": 24,
+          "title": "Attention from First Principles"
+        },
+        {
+          "id": "ch-25",
+          "number": 25,
+          "title": "The Transformer, Piece by Piece"
+        },
+        {
+          "id": "ch-26",
+          "number": 26,
+          "title": "Language Modelling: Tokens, Next-Token Prediction and a Small LM"
+        },
+        {
+          "id": "ch-27",
+          "number": 27,
+          "title": "Scaling Laws: What Is Measured and What Is Not"
+        }
+      ]
+    },
+    {
+      "id": "VII",
+      "name": "Generative models",
+      "colour": "8A3B6B",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-28",
+          "number": 28,
+          "title": "Autoencoders and the Variational Bound"
+        },
+        {
+          "id": "ch-29",
+          "number": 29,
+          "title": "Adversarial Training as a Game"
+        },
+        {
+          "id": "ch-30",
+          "number": 30,
+          "title": "Diffusion and Score-Based Models"
+        },
+        {
+          "id": "ch-31",
+          "number": 31,
+          "title": "Flows and Energy-Based Models"
+        }
+      ]
+    },
+    {
+      "id": "VIII",
+      "name": "Acting, reasoning and agents",
+      "colour": "2C5F8A",
+      "marks": 8,
+      "chapters": [
+        {
+          "id": "ch-32",
+          "number": 32,
+          "title": "Reinforcement Learning: Markov Decisions and Bellman Equations"
+        },
+        {
+          "id": "ch-33",
+          "number": 33,
+          "title": "Policy Gradients, Actor-Critic and PPO"
+        },
+        {
+          "id": "ch-34",
+          "number": 34,
+          "title": "Learning from Human Preferences: RLHF and DPO"
+        },
+        {
+          "id": "ch-35",
+          "number": 35,
+          "title": "Reasoning: Chains of Thought, Search and Test-Time Compute"
+        },
+        {
+          "id": "ch-36",
+          "number": 36,
+          "title": "Memory, Retrieval, Tools and Agents"
+        },
+        {
+          "id": "ch-37",
+          "number": 37,
+          "title": "Multimodal Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "IX",
+      "name": "Systems engineering of intelligence",
+      "colour": "4A5568",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-38",
+          "number": 38,
+          "title": "The Hardware of Learning: Memory, Bandwidth and Arithmetic Intensity"
+        },
+        {
+          "id": "ch-39",
+          "number": 39,
+          "title": "Training at Scale: Data, Tensor and Pipeline Parallelism"
+        },
+        {
+          "id": "ch-40",
+          "number": 40,
+          "title": "Inference Engines: KV Cache, Batching and Quantisation"
+        },
+        {
+          "id": "ch-41",
+          "number": 41,
+          "title": "Fine-Tuning: Adapters, LoRA and Distillation"
+        },
+        {
+          "id": "ch-42",
+          "number": 42,
+          "title": "Evaluation as a Measurement Science"
+        }
+      ]
+    },
+    {
+      "id": "X",
+      "name": "Understanding and aligning",
+      "colour": "1E7F8C",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-43",
+          "number": 43,
+          "title": "Mechanistic Interpretability: Features, Circuits, Superposition"
+        },
+        {
+          "id": "ch-44",
+          "number": 44,
+          "title": "Alignment and Safety: Specification, Reward Hacking, Oversight"
+        },
+        {
+          "id": "ch-45",
+          "number": 45,
+          "title": "Theories of Deep Learning: Kernels, Mean Fields and Feature Learning"
+        }
+      ]
+    },
+    {
+      "id": "XI",
+      "name": "Intelligence beyond AI",
+      "colour": "7A5C2E",
+      "marks": 4,
+      "chapters": [
+        {
+          "id": "ch-46",
+          "number": 46,
+          "title": "The Brain and the Machine"
+        },
+        {
+          "id": "ch-47",
+          "number": 47,
+          "title": "Mind, Language and Meaning"
+        },
+        {
+          "id": "ch-48",
+          "number": 48,
+          "title": "Intelligence, Physics and Complexity"
+        },
+        {
+          "id": "ch-49",
+          "number": 49,
+          "title": "Control, Economics and Many Agents"
+        }
+      ]
+    },
+    {
+      "id": "XII",
+      "name": "The researcher's craft",
+      "colour": "C0392B",
+      "marks": 6,
+      "chapters": [
+        {
+          "id": "ch-50",
+          "number": 50,
+          "title": "Reading Papers Critically and Reproducing Results"
+        },
+        {
+          "id": "ch-51",
+          "number": 51,
+          "title": "Designing Experiments and Honest Statistics"
+        },
+        {
+          "id": "ch-52",
+          "number": 52,
+          "title": "Open Problems and Your Own Research Agenda"
+        },
+        {
+          "id": "ch-53",
+          "number": 53,
+          "title": "Your Own Investigation"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Text, figures and exercises from other books and papers: we link them and write every line, figure, problem and program ourselves",
+    "Certificates, course completion and percentages: progress is shown only by passed mastery gates",
+    "Entrance-exam or interview drills"
+  ],
+  "content_note": "Our own book, written for one reader over 24 months: first principles, derivations worked on paper, Python built from scratch (NumPy before libraries), and the research frontier kept honestly apart from what is established. Books and papers are recommended only where they truly add, always linked, never copied."
+}

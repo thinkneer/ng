@@ -28,7 +28,7 @@ export function subjectAllowed() { return true; }
  *  glossary (data/glossary/<class>/, #/glossary). The local test server is never limited.
  *  Honest scope: this is the app's view (the role comes from Supabase profiles, which members cannot change); the
  *  content files themselves are public in the repo and on GitHub Pages. */
-export const ADMIN_ONLY_CLASSES = ['hvac'];
+export const ADMIN_ONLY_CLASSES = ['hvac', 'ai'];
 /** May this member see the class at all? */
 export function classVisible(classId) {
   if (!ADMIN_ONLY_CLASSES.includes(String(classId))) return true;

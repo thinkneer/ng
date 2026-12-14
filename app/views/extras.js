@@ -135,7 +135,7 @@ const RM_WORDS = {
 export async function subjectRoadmap({ cls, stream, sub }) {
   const back = routeFor(cls.id, stream.id, sub.id);
   const rm = await data.roadmap(sub).catch(() => null);
-  const L = RM_WORDS[rm?.lang] || RM_WORDS.en;
+  const L = { ...(RM_WORDS[rm?.lang] || RM_WORDS.en), ...(rm?.rule ? { how: rm.rule } : {}) }; // a book may say what "done" means
   const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
   const learnt = (id) => !!store.tracker(`${sub.id}/${id}`).L; // the L tick on a chapter's Must know / Problems tab
   const list = (title, items) => (items?.length ? `<div class="rm__label">${title}</div><ul class="rm__list">${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');

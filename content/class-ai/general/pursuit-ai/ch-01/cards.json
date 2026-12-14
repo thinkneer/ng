@@ -1,0 +1,122 @@
+[
+  {
+    "id": "learning-gap",
+    "kind": "formula",
+    "title": "What learning tries to do",
+    "tex": "\\begin{gathered}\\min_h \\hat R(h)\\\\ \\text{hoping } R(h)\\text{ is small}\\end{gathered}",
+    "legend": [
+      "R = risk on fresh data",
+      "\\hat R = average loss on the examples"
+    ],
+    "back": "Everything hard in machine learning lives in the gap between the risk we want and the empirical risk we can compute.",
+    "stars": 3
+  },
+  {
+    "id": "no-free-lunch",
+    "kind": "compare",
+    "title": "No free lunch (Wolpert, 1996)",
+    "tex": "\\begin{gathered}\\text{all targets equally likely}\\\\ \\Rightarrow\\text{ all learners tie}\\end{gathered}",
+    "back": "A learner that wins somewhere loses elsewhere. What works, works because its inductive bias matches the world.",
+    "stars": 2
+  },
+  {
+    "id": "chiller-fit",
+    "kind": "figure",
+    "title": "Least-squares line through four readings",
+    "svg": "ref: notes#c01-chiller-fit",
+    "back": "$\\hat y=52.5+8.6x$. Residuals −0.5, −1.5, +4.5, −2.5 kW sum to zero; mean squared error 7.25 kW².",
+    "stars": 2
+  },
+  {
+    "id": "gaussian-to-squared",
+    "kind": "formula",
+    "title": "Why squared loss",
+    "tex": "\\begin{gathered}-\\log p(y\\mid x)\\\\=\\tfrac{(y-\\hat y)^2}{2\\sigma^2}+\\text{const}\\end{gathered}",
+    "legend": [
+      "\\sigma = noise spread",
+      "\\hat y = model's prediction"
+    ],
+    "back": "Squared loss is maximum likelihood under Gaussian noise. Laplace noise gives absolute loss and the median.",
+    "stars": 3
+  },
+  {
+    "id": "projection",
+    "kind": "figure",
+    "title": "Least squares is a perpendicular drop",
+    "svg": "ref: notes#c01-projection",
+    "back": "The prediction is the shadow of $\\mathbf y$ on the column space; the residual is perpendicular to every column.",
+    "stars": 3
+  },
+  {
+    "id": "normal-equations",
+    "kind": "formula",
+    "title": "Normal equations",
+    "tex": "X^\\top X\\,\\mathbf w=X^\\top\\mathbf y",
+    "legend": [
+      "X = one row per example",
+      "\\mathbf w = weights"
+    ],
+    "back": "Unique when the columns are independent. In code, solve the system; never form the inverse.",
+    "stars": 3
+  },
+  {
+    "id": "gd-update",
+    "kind": "formula",
+    "title": "Gradient descent",
+    "tex": "\\mathbf w\\leftarrow\\mathbf w-\\eta\\nabla L",
+    "legend": [
+      "\\eta = step size",
+      "\\nabla L = direction of steepest ascent"
+    ],
+    "back": "For least squares $\\nabla L=\\frac2nX^\\top(X\\mathbf w-\\mathbf y)$. Cauchy proposed the method in 1847.",
+    "stars": 3
+  },
+  {
+    "id": "gd-stability",
+    "kind": "formula",
+    "title": "When gradient descent explodes",
+    "tex": "\\begin{gathered}e_{t+1}=(1-\\eta\\lambda)e_t\\\\0<\\eta<2/\\lambda_{\\max}\\end{gathered}",
+    "legend": [
+      "\\lambda = curvature",
+      "\\kappa = condition number"
+    ],
+    "back": "The steepest direction sets the speed limit; the flattest sets the number of steps, about $\\kappa$.",
+    "stars": 3
+  },
+  {
+    "id": "gd-loop",
+    "kind": "process",
+    "title": "One turn of the training loop",
+    "svg": "ref: notes#c01-gd-loop",
+    "back": "Predict → residual → gradient → step → repeat. A long valley (large κ) makes the path zigzag; standardising makes it straight.",
+    "stars": 3
+  },
+  {
+    "id": "standardise",
+    "kind": "mnemonic",
+    "title": "Raw chiller data vs standardised",
+    "tex": "\\begin{gathered}\\kappa\\approx66\\,000:\\ \\sim\\!300\\,000\\text{ steps}\\\\ \\kappa=1:\\ 1\\text{ step}\\end{gathered}",
+    "back": "Same data, same model, same algorithm: only the coordinates changed.",
+    "stars": 2
+  },
+  {
+    "id": "bias-variance",
+    "kind": "formula",
+    "title": "Bias–variance decomposition",
+    "tex": "\\begin{gathered}\\mathbb E(y-\\hat f)^2=\\sigma^2\\\\+\\text{bias}^2+\\text{var}\\end{gathered}",
+    "legend": [
+      "\\sigma^2 = noise floor",
+      "var = spread over training sets"
+    ],
+    "back": "Simple models are biased, flexible ones vary. It predicts the classical U-curve.",
+    "stars": 3
+  },
+  {
+    "id": "double-descent",
+    "kind": "compare",
+    "title": "Double descent and the minimum-norm fit",
+    "tex": "\\begin{gathered}p=n:\\ \\text{peak}\\\\p\\gg n:\\ \\text{falls again}\\end{gathered}",
+    "back": "From zero, gradient descent stays in the row space and finds the minimum-norm fit. Why deep nets generalise is still open.",
+    "stars": 3
+  }
+]

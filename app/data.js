@@ -123,14 +123,15 @@ export const data = {
 
 // Classes after Class 12 (admin decisions: HVAC 7 Dec 2026, Feynman Lectures 8 Dec 2026, IELTS 9 Dec 2026) have no streams and no CBSE syllabus.
 // Language Foundations (admin decision, 12 Dec 2026): grammar and craft books for any reader, no streams, depth-first.
-export const AFTER_12 = ['hvac', 'feynman', 'ielts', 'languages'];
+// The Pursuit of Artificial Intelligence (admin decision, 14 Dec 2026): the admin's own 24-month AI book, admin only, depth-first.
+export const AFTER_12 = ['hvac', 'feynman', 'ielts', 'languages', 'ai'];
 export function afterTwelve(classId) { return AFTER_12.includes(String(classId)); }
 /** What a full paper follows: the board pattern (Class 10, 12), the school's (9, 11) or a self-test (after Class 12). */
 export function patternWord(classId) { return afterTwelve(classId) ? 'self-test' : ['10', '12'].includes(String(classId)) ? 'board' : 'school exam'; }
 // Depth-first books (admin decision, 12 Dec 2026): HVAC and Feynman are for understanding, not for timed papers.
 // Their pages show a roadmap / timeline guide and untimed worked problems; no Formula sheet, Exam eve, Exam mode or marks.
 // IELTS stays exam-shaped: it is a timed test.
-export const DEPTH_FIRST = ['hvac', 'feynman', 'languages'];
+export const DEPTH_FIRST = ['hvac', 'feynman', 'languages', 'ai'];
 export function depthFirst(classId) { return DEPTH_FIRST.includes(String(classId)); }
 /** Problem levels used by depth-first books instead of marks and question types. */
 export const LEVELS = [
@@ -141,7 +142,7 @@ export const LEVELS = [
 export const levelOf = (type) => LEVELS.find((l) => l.types.includes(type)) || LEVELS[1];
 export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
 // "Class 12" for school classes; a class after Class 12 is just its name.
-const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS', languages: 'Language Foundations' };
+const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS', languages: 'Language Foundations', ai: 'AI' };
 /** "Unit II · " for a real unit number (II, B, C2, 3, u3 → 3); nothing for a short code id (phy, bio, nos), so codes never show. */
 /** A book written in Hindi (its name in Devanagari): the app's own labels on its pages switch to Hindi. */
 export const hindiBook = (sub) => /[\u0900-\u097F]/.test(String(sub?.name || ''));

@@ -1,6 +1,6 @@
 # CLAUDE.md — standing rules for every chat connected to thinkneer/ng
 
-This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus three classes after Class 12: HVAC (§1b), Feynman Lectures (§1c) and IELTS (§1d), and Language Foundations for every reader (§1f), served by GitHub Pages at https://thinkneer.github.io/ng. The classes after Class 12 except IELTS are depth-first, not exam-shaped (§1e).
+This repo is a free, members-only CBSE study app for Classes 9–12 (any stream, any subject), plus three classes after Class 12: HVAC (§1b), Feynman Lectures (§1c) and IELTS (§1d), Language Foundations for every reader (§1f) and the admin's own AI book (§1h), served by GitHub Pages at https://thinkneer.github.io/ng. The classes after Class 12 except IELTS are depth-first, not exam-shaped (§1e).
 Admin: Niyaz. Students use it on phones, beside pen and paper. Read this file and the relevant `/status/<class>/<subject>.md` before doing anything.
 
 ## 1. Scope
@@ -50,6 +50,11 @@ Higher study is not a board exam. The HVAC books (§1b) and the Feynman Lectures
 - `#/write` (Home → *Writing* and the side panel, **admin only**; everyone else gets *page not found*): a guide that helps the admin write and finish his own book on the phone. Not a class, not a study book: no exam layout, Must know or Practice.
 - **What he writes never goes into the repo or any site file** (the repo is public). It lives on his phone (`app/writing.js`, localStorage, local-first with autosave) and in his own Supabase rows: `supabase/migrations/014_writing.sql` (`writing_books`, `writing_pieces`; RLS: owner only, and only the admin). Without the tables it keeps working on the phone and sends everything once they exist.
 - Pages (`app/views/write.js`, `styles/write.css`): the desk (words today and streak, *Next step*, a daily prompt from his open chapters, quick idea), an 8-stage writing roadmap that ticks itself from the book (premise → world → characters → outline → first draft → climax → revision → finished), a chapter editor (plan, status Idea → Done, filed ideas, *Stuck?*), story bible, idea inbox, the manuscript reader and download. Code holds only generic writing help; never put his book's content, outline or ideas in a committed file, a test or a screenshot in `docs/`.
+
+### 1h. The Pursuit of Artificial Intelligence (admin decision, 14 Dec 2026)
+- A class **after Class 12 for the admin alone**: id `ai`, name "AI", stream `general`, route `#/ai/pursuit-ai`, folder `content/class-ai/general/pursuit-ai/`. One book, *The Pursuit of Artificial Intelligence: From Mathematical Foundations to the Frontiers of Intelligence*: his personal 24-month mastery book and mentor track (4 overlapping stages, 12 parts, 53 chapters). Admin only exactly like HVAC (§1b: `"visibility": "admin"` + `ADMIN_ONLY_CLASSES`); depth-first (§1e).
+- Rules, chapter recipe, the *Train your dragon* track (his own small LLM, built step by step) and the mentor loop: `status/class-ai/pursuit-ai.md`; his answers and verdicts: `status/class-ai/mentor-log.md`. Question labels are the six practice dimensions (`Intuition`, `Mathematics`, `Implementation`, `Analysis`, `Research`, `Original thinking`). Every chapter ends with a mastery gate (derive without notes · rebuild from a blank file · find the failure) and a mentor check; established results and open questions are always kept apart.
+- Every Python block runs: `python3 scripts/ai/run-code.py ch-NN` before commit, and numbers in the text come from that run. Papers and books are linked (never copied, never GitHub links); every line, figure, problem and program is our own. Never put his own corpus, documents or answers in the repo.
 
 ### 1a. Pen and paper (admin decision, 15 Nov 2026: the core of the product)
 The phone is for reading, recall, checking and planning; **paper is where students produce**. Every chapter, feature and plan is judged by how well it gets students writing.

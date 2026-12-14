@@ -1,0 +1,78 @@
+# The Pursuit of Artificial Intelligence — status, rules and roadmap
+
+_A class after Class 12 for the admin alone (admin decision, 14 Dec 2026): class id `ai` ("AI"), stream `general`, route `#/ai/pursuit-ai`, folder `content/class-ai/general/pursuit-ai/`. Book title: **The Pursuit of Artificial Intelligence: From Mathematical Foundations to the Frontiers of Intelligence.** A personal 24-month book and mentor track for the admin, who works in a technical HVAC role and wants mastery of AI, not certificates. Depth-first (CLAUDE.md §1e) and admin-only (CLAUDE.md §1b pattern: `data/classes.json → "visibility": "admin"` + `ADMIN_ONLY_CLASSES` in `app/access.js`)._
+
+**Read before every run:** this file top to bottom, then `status/class-ai/mentor-log.md` (his answers and what they showed), then CLAUDE.md §1e and §1h.
+
+## The admin's brief, condensed (his words win; the full brief is in the thread "Build The Pursuit of AI book")
+- Mastery, not courses. First principles before everything: for every idea ask why it exists, what problem it solves, what maths makes it possible, what it assumes, what changes if the assumptions change, its limits, alternatives, what is unknown.
+- Mathematics is a central pillar, not a prerequisite: linear algebra, calculus, probability and Bayes, optimisation, information theory, numerical analysis, discrete maths and graphs, differential equations, foundations of ML. Derive, prove, see the geometry, probe edge cases, connect to real systems.
+- Build to understand: Python and NumPy from scratch before libraries; never mechanical coding.
+- A researcher's mind: read papers critically, find hidden assumptions, design controlled experiments, reproduce results, separate breakthroughs from increments. Sometimes guide to the answer instead of giving it.
+- Six dimensions of practice per topic: **Intuition, Mathematics, Implementation, Analysis, Research, Original thinking** (they are the question labels).
+- Interdisciplinary: neuroscience, cognitive science, physics, statistics, information theory, control, philosophy of mind, linguistics, economics, complexity, computer architecture.
+- Frontier questions throughout; **never present an open question as settled**.
+- No completion percentages. Mastery = derive without notes, explain from first principles, solve unfamiliar problems, rebuild algorithms, debug, critique papers, defend decisions, design experiments, form hypotheses, find weaknesses in his own reasoning. When weak: name the exact gap and go back to its foundation. **No flattery; do not lower the standard.**
+- **Train your dragon** (his follow-up, 14 Dec): the book must also make him build his own personal LLM/AI, however basic, step by step, with real code he runs himself.
+
+## Architecture: 4 overlapping stages, 12 parts, 53 chapters (`subject.json`, `roadmap.json`)
+| Stage | Months | Parts and chapters |
+|---|---|---|
+| 1 Foundations | 1–8 | I Learning problem (1) · II Linear algebra (2–5) · III Probability, statistics, information (6–9) · IV Optimisation, numerics, dynamics (10–15) |
+| 2 Learning systems and neural intelligence | 6–14 | V Neural networks from scratch (16–22) · VI Representation, attention, language (23–27) |
+| 3 Architectures, research, systems | 12–20 | VII Generative models (28–31) · VIII Acting, reasoning, agents (32–37) · IX Systems engineering (38–42) |
+| 4 Independent research | 16–24 | X Understanding and aligning (43–45) · XI Intelligence beyond AI (46–49) · XII The researcher's craft (50–53, 53 = his own investigation) |
+
+Chapter titles are in `subject.json`. Order may change when his answers show a gap (say so here). Overlap: when stage 1 is half done, stage-2 chapters may be written in between (e.g. ch-16 after ch-08) if his answers are strong.
+
+## Train your dragon (a section in every chapter where it fits; code in a folder `dragon/` on his machine)
+| Chapter | Dragon step |
+|---|---|
+| 1 ✓ | The egg: his own corpus, a context-free character model trained by gradient descent on cross-entropy, entropy floor measured (`dragon/egg.py`) |
+| 6–8 | Hatchling: a bigram model, first counted, then learned by gradient descent; bits per character; sampling text |
+| 13 | Numerics for the dragon: log-sum-exp, float16/bfloat16, why losses become `nan` |
+| 16–17 | A character MLP with an embedding table (the 2003 neural language model idea) |
+| 18 | `dragon/grad.py`: his own reverse-mode autograd; the MLP retrained on it |
+| 19–20 | Initialisation, normalisation, dropout, weight decay on the dragon, with ablations |
+| 24–25 | A tiny Transformer in NumPy on his autograd, then the same model in PyTorch, matched to 1e-5 |
+| 26 | His own BPE tokenizer; a small LM trained on his corpus; sampling with temperature and top-p |
+| 27 | A mini scaling study on the dragon (3–4 sizes) and what it can and cannot show |
+| 38–40 | GPU training, mixed precision, a KV-cached inference loop, int8 quantisation, run on his laptop |
+| 41 | LoRA fine-tune of a small open-weights model on his own notes (licence checked) |
+| 34 | Preference pairs he writes himself; DPO on the dragon |
+| 36 | Retrieval over his own documents and simple tools: a personal assistant |
+| 42 | An evaluation harness for the dragon that a contaminated model cannot pass |
+| 43 | Find a circuit inside his dragon |
+| 53 | Capstone: his own investigation, possibly on the dragon |
+Never put his corpus, documents or outputs in the repo (public). Code in the book is generic; he runs it on his own data.
+
+## How each chapter is written (same layers as every ng book; depth-first rules)
+- `notes.md`: one `##` per idea; `:::tip You need from earlier`; why before what; every derivation in full; our own SVG (`ng-figure` with parts, `ng-draw`), `ng-derive` for each key derivation, `ng-graph`/`ng-numerical` for formulas, `ng-steps` for processes, ≥ 2 `ng-mnemonic`, a quick check per section, **In one breath** per section. Python in ```` ```python ```` blocks, NumPy only until the book introduces a library, lines ≤ ~60 characters, **every block run by `python3 scripts/ai/run-code.py ch-NN` before commit** and every number quoted in the text taken from that run.
+- Every chapter has: an **Established vs Open** split (side notes `<b>Established:</b>` / `<b>Open:</b>` and a short table in a *What is known, what is open* section), **Connections** to other disciplines (a side note), **Read, critically** (2–5 papers or books that truly add, linked to arXiv / publisher / author pages, each with a question to read it by; never GitHub links), a **Train your dragon** section where the dragon table says so, and **The mastery gate** (derive without notes · rebuild from a blank file · find the failure) with an `ng-derive`, the **Mentor check** (3–5 questions, at least one asking him to predict before running, one original-thinking question) and a closing `ng-explain`.
+- Discovery cards (§4h) for the real history, 2–3 a chapter, every date checked. No pictures needed.
+- `questions.json`: 24, ids `pai-<chapter>-qNN`; ladder in file order: 6 checks (mcq, ar) → 8 reason-it-out (vsa2, sa3) → 10 deep (la5, case). **Label = the dimension** (`Intuition`, `Mathematics`, `Implementation`, `Analysis`, `Research`, `Original thinking`); each chapter uses all six. `topic` names deep problems. Worked solutions per §1e (Approach → … → Check → `:::tip A complete answer shows` → Where people slip → Going further). Every number computed.
+- `sheets.md`: 2 derivation sheets + 1 famous problem (headings `Derivation sheet:` / `Famous problem:`; no minutes or marks words).
+- `mustknow.md` (six headings; first one = problem types with estimated stars), `formulas.md` (Key equations), `cards.json` 10–14.
+- No `[[dictionary]]` links yet: the shared Dictionary is public to students and the glossary code serves HVAC only. (A later app change could give `ai` its own glossary like HVAC.)
+- Notes ≤ 3 600 words including code (build-index warns): move long proofs to `sheets.md`, long asides to side notes.
+- Checks before commit: `node scripts/build-index.mjs` 0 warnings · `node scripts/content-check.mjs pursuit-ai ch-NN` 0 FAIL 0 WARN · `python3 scripts/ai/run-code.py ch-NN` passes · look at each new figure with its pins on a 390 px screenshot.
+
+## The mentor loop (daily scheduled task; see `/channel_private/scheduled-tasks.md`)
+1. Each run reads this file and `mentor-log.md`, then lists the project's earlier run threads ("AI mentor") for the admin's replies that no run has handled.
+2. **His answers come first.** Mark them honestly (what is right, the precise gap, no flattery), log them in `mentor-log.md`, and decide: *advance* · *go deeper* (add problems, a sheet, a lab to the same chapter) · *go back* (write a short repair section in the chapter where the gap's foundation lives, and say so).
+3. Otherwise write the next chapter (or half of one, if large: notes first, problems next run).
+4. **Pacing:** never more than **3 chapters ahead** of the last chapter whose mastery gate he has passed (his own word or a strong mentor-check answer). At the cap, deepen written chapters instead (deep problems, research digests, labs, dragon steps), never write ahead.
+5. End the run with a **Mentor check** in its thread: 3–5 questions for paper, one sentence on what was written, and the link. Push to `main`, update this file's *Done* and *Lessons*, and append to `mentor-log.md`.
+
+## Done
+- **14 Dec 2026 (setup + Chapter 1):** class `ai` (admin only), app support (AFTER_12, DEPTH_FIRST, className, router, auth, schemas, question labels = six dimensions, roadmap `rule` line, smoke routes, `sw.js` dev82), `subject.json` (53 chapters), `roadmap.json` (4 stages, dragon line in each), pattern file (unused), `scripts/ai/run-code.py`. **Ch 1 The Learning Problem**: 9 sections (risk and induction; linear model; loss from noise; normal equations and projection; gradient descent and conditioning; generalisation, double descent, implicit bias; dragon egg; known vs open; mastery gate), 3 own figures, 2 graphs, 4 numericals, 2 derives, 2 mnemonics, 4 Python blocks (all run), 24 problems in all six dimensions, 12 cards, 3 sheets (normal equations, minimum-norm proof, Gauss's law of errors).
+
+## Lessons for the next run (keep 3–8 lines; condense every 8th run)
+- Notes hit the 3 600-word warning fast with code: keep code blocks short and put Connections in a side note.
+- `ng-compare` `cols` must be plain text (no `$…$`); wide tables must be transposed (≤ 3 columns on a phone); long display equations stacked with `aligned`.
+- `mml-book.github.io` / `udlbook.github.io` count as GitHub links: build-index refuses them in roadmap.json; name the book instead.
+- Random experiments: quote numbers from the exact code in the notes (the random stream depends on the loop list).
+- In Python-generated JSON, protect `\nabla`, `\ne`, `\top`, `\frac` from escape processing; scan for tab/form-feed characters.
+
+## Next
+- Ch 2 · Vectors, Inner Products and the Geometry of Meaning (embeddings as vectors, cosine similarity, projections, Cauchy–Schwarz proved, high-dimensional geometry surprises: near-orthogonality of random vectors, concentration of norms; dragon: none, or measure character co-occurrence vectors from his corpus).
