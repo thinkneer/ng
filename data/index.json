@@ -2173,6 +2173,7 @@
                         "figure": 2,
                         "draw": 1,
                         "mnemonic": 3,
+                        "video": 1,
                         "steps": 3
                       },
                       "words": 3807,
@@ -6850,11 +6851,52 @@
                       "number": 3,
                       "title": "संवादहीन",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · शब्द-युग्म और वाक्य-भेद (व्याकरण) · कभी-कभी 5 अंक का शीर्षक या चरित्र वाला प्रश्न (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "शेखर जोशी · सूना बड़ा घर और पलायन · ताई और मिट्ठू · कुंभ-स्नान · जगन मास्टर का आदर्श · रोशनदान से उड़ान · एवजी तोते का मौन · शीर्षक · शब्द-युग्म, वाक्य-भेद",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 2,
+                        "mnemonic": 2,
+                        "fill": 9,
+                        "video": 4,
+                        "explain": 4,
+                        "numerical": 1,
+                        "figure": 1,
+                        "draw": 1
+                      },
+                      "words": 4096,
+                      "read_minutes": 16,
+                      "book": {
+                        "file": "ihga103",
+                        "pages": [
+                          2,
+                          7
+                        ],
+                        "drop": [
+                          "संवादहीन",
+                          "गंगा",
+                          "48 र्र्ंा",
+                          "50 र्र्ंा"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 10,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-04",
@@ -6981,10 +7023,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 12
               },
               "exam_mode": null
