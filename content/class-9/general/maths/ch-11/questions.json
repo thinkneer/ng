@@ -1,0 +1,680 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these best describes an algorithm?",
+  "options": [
+   "Any quick guess that is usually right",
+   "An exact list of steps that solves every problem of one kind",
+   "A formula with letters in it",
+   "A table of answers to learn by heart"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** An algorithm is exact and works for every problem of its kind, like column addition for any two numbers.",
+  "stars": 3,
+  "topic": "Algorithm",
+  "hint": "Think of column addition: does it work for one sum or for all?",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "In column addition of two numbers, the largest possible carry from one column is",
+  "options": [
+   "1",
+   "2",
+   "9",
+   "10"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The biggest column is $9+9+1=19$, so the carry is at most 1.",
+  "stars": 2,
+  "topic": "Carry",
+  "hint": "Add the biggest digits plus the biggest carry.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q02"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If the last step \"write the final carry at the left\" is left out, what does 586 + 749 give?",
+  "options": [
+   "1335",
+   "335",
+   "1235",
+   "235"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The hundreds column gives 13: write 3 and carry 1. Without the last step that 1 is lost, leaving 335 instead of 1335.",
+  "stars": 2,
+  "topic": "Column addition",
+  "hint": "Work the hundreds column and see what is left over.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q03"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "gcd(84, 120) is",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "840"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Common divisors are 1, 2, 3, 4, 6, 12; the largest is 12. (840 is the lcm.)",
+  "stars": 3,
+  "topic": "gcd from lists",
+  "hint": "List the divisors of 84 and keep those that divide 120.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q04"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "47 mod 6 equals",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "41"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $47=7\\times6+5$, so the remainder is 5.",
+  "stars": 2,
+  "topic": "mod",
+  "hint": "Find the largest multiple of 6 not above 47.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q05"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "For any natural number $m$, gcd($m$, 0) is",
+  "options": [
+   "0",
+   "1",
+   "$m$",
+   "not defined"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Every number divides 0, so the common divisors of $m$ and 0 are the divisors of $m$; the largest is $m$.",
+  "stars": 2,
+  "topic": "Stopping rule",
+  "hint": "Which numbers divide 0?",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q06"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "In Euclid's subtraction method, the pair (150, 65) becomes",
+  "options": [
+   "(65, 85)",
+   "(85, 65)",
+   "(65, 20)",
+   "(150, 85)"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $(m,n)\\to(n,\\ m-n)=(65,\\ 85)$; the next step swaps it to (85, 65).",
+  "stars": 2,
+  "topic": "Euclid by subtraction",
+  "hint": "Replace (m, n) by (n, m − n).",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q07"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many division steps does Euclid's algorithm with remainders take for gcd(99, 2)?",
+  "options": [
+   "1",
+   "2",
+   "49",
+   "50"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $99=49\\times2+1$ gives (2, 1); $2=2\\times1+0$ gives (1, 0). Two steps, against about 50 subtractions.",
+  "stars": 2,
+  "topic": "Euclid by division",
+  "hint": "99 mod 2 is the first remainder.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q08"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Two numbers have product 4032 and gcd 12. Their lcm is",
+  "options": [
+   "336",
+   "48 384",
+   "4020",
+   "12"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $\\text{lcm}=\\dfrac{4032}{12}=336$.",
+  "stars": 2,
+  "topic": "lcm from gcd",
+  "hint": "gcd × lcm = product of the numbers.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q09"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** In column addition the carry from a column can be 2.<br>**Reason (R):** The largest a column can add up to is $9+9+1=19$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, and it shows A is false: 19 gives a carry of only 1.",
+  "stars": 2,
+  "topic": "Carry",
+  "hint": "What is the largest total a column can have?",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q10"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** For $m\\ge n$, $\\gcd(m,n)=\\gcd(n,\\ m-n)$.<br>**Reason (R):** $m$ and $n$ have exactly the same common divisors as $n$ and $m-n$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true, and R is the reason: equal sets of common divisors have the same largest member.",
+  "stars": 3,
+  "topic": "Euclid's rule",
+  "hint": "If two pairs share every common divisor, what about the largest?",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q11"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Checking every number from 1 to the smaller number always gives the correct gcd.<br>**Reason (R):** This scan is efficient even for 9-digit numbers.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true (it follows the definition). R is false: the scan needs as many checks as the smaller number, hundreds of millions for 9 digits.",
+  "stars": 2,
+  "topic": "Correct and efficient",
+  "hint": "Correct and efficient are different questions.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q12"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write an algorithm to find all the divisors of a number $n$. Execute it for $n=15$.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Algorithm divisors(n):**\n1. Start with an empty <u>list</u> of divisors.\n2. For each $j$ from 1 to $n$: <u>if $j$ divides $n$</u>, add $j$ to the end of the list.\n\n**Execute for 15:** $j=1$ yes, 2 no, 3 yes, 4 no, 5 yes, 6 to 14 no, 15 yes.\n\n<mark>divisors(15) = 1, 3, 5, 15</mark>\n\n:::tip Your answer must contain\n- an empty list to start with\n- the loop over $j$ from 1 to $n$ with the condition\n- the list for 15\n:::\n\n**Marks are lost for:** writing only the answer without the steps.",
+  "scheme": [
+   {
+    "step": "Steps: empty list, loop j = 1 to n, add j if it divides n",
+    "marks": 1
+   },
+   {
+    "step": "Executed: 1, 3, 5, 15",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Divisors algorithm",
+  "hint": "Test each j from 1 to 15.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q13"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find gcd(144, 60) by Euclid's division method.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n$$144=2\\times60+24$$\n$$60=2\\times24+12$$\n$$24=2\\times12+0$$\n\nThe <u>remainder is 0</u>, so the gcd is the <mark>last divisor</mark>:\n$$\\boxed{\\gcd(144,60)=12}$$\n\n:::tip Your answer must contain\n- each line in the form $m=qn+r$\n- the line with remainder 0\n- the last divisor as the gcd\n:::\n\n**Marks are lost for:** reporting 0 or 24 as the gcd.",
+  "scheme": [
+   {
+    "step": "Division lines 144 = 2 × 60 + 24 and 60 = 2 × 24 + 12",
+    "marks": 1
+   },
+   {
+    "step": "24 = 2 × 12 + 0, gcd = 12",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Euclid by division",
+  "hint": "Divide 144 by 60 and keep the remainder.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q14"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Using place value, explain why column addition of 47 + 38 gives the right answer.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$47=4$ tens $+\\ 7$ units and $38=3$ tens $+\\ 8$ units.\n\n<u>Units:</u> $7+8=15$ units $=1$ ten $+\\ 5$ units: write 5, <u>carry 1 ten</u>.\n\n<u>Tens:</u> $4+3+1=8$ tens.\n\nSo the sum is 8 tens + 5 units = <mark>85: the carry is a group of ten moving to the tens place</mark>.\n\n:::tip Your answer must contain\n- both numbers split into tens and units\n- 15 units regrouped as 1 ten and 5 units\n:::\n\n**Marks are lost for:** saying \"carry 1\" without saying it is one ten.",
+  "scheme": [
+   {
+    "step": "Numbers split by place; units 15 = 1 ten + 5",
+    "marks": 1
+   },
+   {
+    "step": "Tens 4 + 3 + 1 = 8; sum 85",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Why addition works",
+  "hint": "Split each number into tens and units.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q15"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "List the divisors of 36 and of 48, write the list of common divisors and hence find gcd(36, 48).",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\ndivisors(36) = 1, 2, 3, 4, 6, 9, 12, 18, 36\n\ndivisors(48) = 1, 2, 3, 4, 6, 8, 12, 16, 24, 48\n\n<u>Common divisors</u> (in increasing order): 1, 2, 3, 4, 6, 12\n\nThe gcd is the <u>last entry</u>: <mark>$\\gcd(36,48)=12$</mark>.\n\n:::tip Your answer must contain\n- both full lists\n- the common list in increasing order\n- the gcd as its last entry\n:::\n\n**Marks are lost for:** a missing divisor such as 9 or 16.",
+  "scheme": [
+   {
+    "step": "Both lists of divisors",
+    "marks": 1
+   },
+   {
+    "step": "Common list and gcd = 12",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "gcd from lists",
+  "hint": "Keep the divisors of 36 that also divide 48.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q16"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "gcd(72, 120) = 24. Use it to find lcm(72, 120).",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n$$\\text{lcm}(m,n)=\\frac{m\\times n}{\\gcd(m,n)}$$\n$$\\text{lcm}(72,120)=\\frac{72\\times120}{24}=\\frac{8640}{24}$$\n$$\\boxed{\\text{lcm}(72,120)=360}$$\n\n**Check:** $360=5\\times72=3\\times120$.\n\n:::tip Your answer must contain\n- the formula\n- the division by 24 worked out\n:::\n\n**Marks are lost for:** dividing by the lcm instead of the gcd.",
+  "scheme": [
+   {
+    "step": "Formula lcm = m × n ÷ gcd",
+    "marks": 1
+   },
+   {
+    "step": "360",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "lcm from gcd",
+  "hint": "The product of the numbers equals gcd × lcm.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q17"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Prove that for natural numbers $m\\ge n$, $\\gcd(m,n)=\\gcd(n,\\ m-n)$.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Forward.** Let $d$ be a <u>common divisor</u> of $m$ and $n$. Then $m=ad$, $n=bd$ for natural numbers $a$, $b$, and\n$$m-n=(a-b)d$$\nso $d$ divides $m-n$.\n\n**Back.** Let $d$ divide $n$ and $m-n$: $n=xd$, $m-n=yd$. Then\n$$m=n+(m-n)=(x+y)d$$\nso $d$ divides $m$.\n\n**Conclusion.** <mark>The pairs $(m,n)$ and $(n,m-n)$ have exactly the same common divisors</mark>, so the greatest is the same:\n$$\\gcd(m,n)=\\gcd(n,\\ m-n)$$\n\n:::tip Your answer must contain\n- both directions\n- $d$ written as a factor in each number\n- \"same common divisors, so same gcd\"\n:::\n\n**Marks are lost for:** proving only one direction.",
+  "scheme": [
+   {
+    "step": "Forward: m = ad, n = bd give m − n = (a − b)d",
+    "marks": 1
+   },
+   {
+    "step": "Back: n = xd, m − n = yd give m = (x + y)d",
+    "marks": 1
+   },
+   {
+    "step": "Same common divisors, so same gcd",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Euclid's rule",
+  "hint": "Write m and n as multiples of d.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q18"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Find gcd(1071, 462) by Euclid's division method, writing it as a long-division ladder.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$$1071=2\\times462+147$$\n$$462=3\\times147+21$$\n$$147=7\\times21+0$$\n\nLadder: 462)1071(2 leaves 147; 147)462(3 leaves 21; 21)147(7 leaves 0.\n\nThe <u>remainder is 0</u> at the third line, so the gcd is the <mark>last divisor, 21</mark>:\n$$\\boxed{\\gcd(1071,462)=21}$$\n\n**Check:** $1071=21\\times51$ and $462=21\\times22$.\n\n:::tip Your answer must contain\n- three division lines\n- the divisor moving down and the remainder becoming the divisor\n- 21 boxed\n:::\n\n**Marks are lost for:** an arithmetic slip in $3\\times147=441$.",
+  "scheme": [
+   {
+    "step": "1071 = 2 × 462 + 147",
+    "marks": 1
+   },
+   {
+    "step": "462 = 3 × 147 + 21",
+    "marks": 1
+   },
+   {
+    "step": "147 = 7 × 21 + 0, gcd = 21",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Euclid by division",
+  "hint": "Start by dividing 1071 by 462.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q19"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Write an algorithm prime($n$) that uses divisors($n$) to decide whether $n$ is prime. Execute it for 39 and for 41.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Algorithm prime(n):**\n1. Compute the list divisors($n$).\n2. <u>If the list has exactly two entries</u> (1 and $n$), report \"prime\".\n3. Otherwise report \"not prime\".\n\n**39:** divisors(39) = 1, 3, 13, 39: four entries, so <mark>39 is not prime</mark> ($39=3\\times13$).\n\n**41:** divisors(41) = 1, 41: two entries, so <mark>41 is prime</mark>.\n\n:::tip Your answer must contain\n- the use of divisors($n$)\n- the condition \"exactly two entries\"\n- both lists written out\n:::\n\n**Marks are lost for:** a condition like \"no divisors\", which every number fails.",
+  "scheme": [
+   {
+    "step": "Steps using divisors(n) and the two-entry condition",
+    "marks": 1
+   },
+   {
+    "step": "39: 1, 3, 13, 39, not prime",
+    "marks": 1
+   },
+   {
+    "step": "41: 1, 41, prime",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "prime(n)",
+  "hint": "A prime has exactly two divisors.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q20"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Find gcd(16, 24) by scanning **downwards** from the smaller number: test $k = 16, 15, 14, \\dots$ and stop at the first $k$ that divides both. Show every test, and say why the first one found must be the gcd.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n| k | divides 16 and 24? |\n|---|---|\n| 16 | 16 yes, 24 no |\n| 15, 14, 13, 12, 11, 10, 9 | no |\n| 8 | yes, yes: **stop** |\n\n<mark>$\\gcd(16,24)=8$</mark>.\n\n**Why:** we test from the <u>largest possible common divisor</u> (a common divisor cannot exceed 16) downwards, so the first one that divides both is the largest.\n\n:::tip Your answer must contain\n- the start at min(16, 24) = 16\n- every test down to 8\n- the reason the first found is the greatest\n:::\n\n**Marks are lost for:** starting at 24, or skipping tests.",
+  "scheme": [
+   {
+    "step": "Start at 16, tests shown down to 8",
+    "marks": 1
+   },
+   {
+    "step": "gcd = 8",
+    "marks": 1
+   },
+   {
+    "step": "Reason: first found going down is the largest",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Faster scans",
+  "hint": "No common divisor is bigger than the smaller number.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q21"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Find gcd(91, 35) by Euclid's subtraction method, writing every pair. Then find it by the division method and compare the number of steps.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**Subtraction:**\n(91, 35) → (35, 56) → swap (56, 35) → (35, 21) → (21, 14) → (14, 7) → (7, 7) → (7, 0).\n\n<u>6 subtractions</u>; $\\gcd(m,0)=m$ gives $\\gcd=7$.\n\n**Division:**\n$$91=2\\times35+21$$\n$$35=1\\times21+14$$\n$$21=1\\times14+7$$\n$$14=2\\times7+0$$\n\n<u>4 divisions</u>, the same $\\boxed{\\gcd(91,35)=7}$.\n\n<mark>Each division does all the subtractions of one number in one go</mark>, so it never takes more steps.\n\n:::tip Your answer must contain\n- every pair, with the swap shown\n- the four division lines\n- the two step counts compared\n:::\n\n**Marks are lost for:** forgetting to swap when the first number is smaller.",
+  "scheme": [
+   {
+    "step": "Subtraction pairs to (7, 0)",
+    "marks": 1
+   },
+   {
+    "step": "Division lines to remainder 0",
+    "marks": 1
+   },
+   {
+    "step": "gcd 7; 6 against 4 steps compared",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Subtraction vs division",
+  "hint": "Replace (m, n) by (n, m − n), larger first.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q22"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "(a) Write Euclid's algorithm for gcd($m$, $n$) using remainders. (b) Use it to find gcd(3654, 1365), showing every line. (c) Hence find lcm(3654, 1365).",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(a) Algorithm gcd(m, n):**\n1. If $m<n$, <u>swap</u> them.\n2. If $n=0$, <u>stop</u>: the answer is $m$.\n3. Otherwise replace $(m,n)$ by $(n,\\ m \\bmod n)$ and go to step 1.\n\n**(b)**\n$$3654=2\\times1365+924$$\n$$1365=1\\times924+441$$\n$$924=2\\times441+42$$\n$$441=10\\times42+21$$\n$$42=2\\times21+0$$\n$$\\boxed{\\gcd(3654,1365)=21}$$\n\n**(c)**\n$$\\text{lcm}=\\frac{3654\\times1365}{21}$$\n$$=174\\times1365$$\n$$\\boxed{\\text{lcm}=237\\,510}$$\n\n<mark>The gcd is the last non-zero remainder, 21</mark>; check: $3654=21\\times174$, $1365=21\\times65$.\n\n:::tip Your answer must contain\n- the three steps with swap, stop and the mod step\n- five division lines\n- lcm by $m\\times n\\div\\gcd$\n:::\n\n**Marks are lost for:** $1365=1\\times924+441$ written as $1365-924=451$ (a subtraction slip).",
+  "scheme": [
+   {
+    "step": "Algorithm with swap, stop and (n, m mod n)",
+    "marks": 1
+   },
+   {
+    "step": "3654 = 2 × 1365 + 924; 1365 = 1 × 924 + 441",
+    "marks": 1
+   },
+   {
+    "step": "924 = 2 × 441 + 42; 441 = 10 × 42 + 21",
+    "marks": 1
+   },
+   {
+    "step": "42 = 2 × 21 + 0, gcd = 21",
+    "marks": 1
+   },
+   {
+    "step": "lcm = 3654 × 1365 ÷ 21 = 237 510",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Euclid by division",
+  "hint": "Divide, then divide the divisor by the remainder.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q23"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "(a) Write the column-addition algorithm in exact steps. (b) Execute it for 7586 + 948, showing each carry. (c) Explain why the algorithm is correct. (d) Counting one dot a second takes about how long for this sum, and how long does column addition take at 15 seconds a column?",
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n**(a)**\n1. Write the numbers one below the other, <u>lined up from the right</u>.\n2. Add the units digits; if the sum is <u>10 or more</u>, write its units digit and set carry = 1, else write it and set carry = 0.\n3. Move one column left; add the digits (an empty place is 0) and the carry; write and set the carry as in step 2.\n4. Repeat step 3 until no digits are left.\n5. If the carry is 1, write 1 at the far left.\n\n**(b)** Units $6+8=14$: write 4, carry 1. Tens $8+4+1=13$: write 3, carry 1. Hundreds $5+9+1=15$: write 5, carry 1. Thousands $7+0+1=8$: write 8, carry 0.\n$$\\boxed{7586+948=8534}$$\n\n**(c)** Each column holds one <u>place value</u>; ten of one place make one of the next, so the carry moves each group of ten to the next place. <mark>The total is regrouped, never changed.</mark>\n\n**(d)** Counting: about $8534$ dots, $8534\\text{ s}\\approx2$ hours 22 minutes. Columns: $4\\times15=60$ s, one minute.\n\n:::tip Your answer must contain\n- the five steps with the \"10 or more\" condition\n- all four carries\n- the place-value reason\n- both times\n:::\n\n**Marks are lost for:** \"more than 10\" in step 2, or missing the empty hundreds place of 948 in the thousands column.",
+  "scheme": [
+   {
+    "step": "Five exact steps",
+    "marks": 1
+   },
+   {
+    "step": "Carries shown in each column",
+    "marks": 1
+   },
+   {
+    "step": "8534",
+    "marks": 1
+   },
+   {
+    "step": "Place-value reason for correctness",
+    "marks": 1
+   },
+   {
+    "step": "About 8534 s against 60 s",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Column addition",
+  "hint": "Line up from the right; 948 has no thousands digit.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q24"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stem": "List 1 = 1, 2, 3, 4, 6, 12 (divisors of 12) and List 2 = 1, 2, 3, 6, 9, 18 (divisors of 18). (a) Write an algorithm that gives the numbers in List 1 that are not in List 2, and execute it. (b) Do the same for List 2 not in List 1. (c) Write an algorithm for lcm($m$, $n$) by listing multiples of the larger number, and execute it for 12 and 18.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(a)**\n1. Start an empty list *only-in-1*.\n2. For each $x$ in List 1: <u>if $x$ is not in List 2</u>, add $x$ to *only-in-1*.\n\nExecuted: 1, 2, 3 are in List 2; 4 is not; 6 is; 12 is not. <mark>only-in-1 = 4, 12</mark>.\n\n**(b)** Same steps with the lists swapped: 9, 18 are not in List 1. **only-in-2 = 9, 18**.\n\n**(c) Algorithm lcm(m, n)**, with $n$ the larger:\n1. Set $k=1$.\n2. If $m$ divides $k\\times n$, report $k\\times n$ and stop.\n3. Otherwise increase $k$ by 1 and go to step 2.\n\nExecuted for 12 and 18: $18$: 12 does not divide it; $36$: 12 divides it. $\\boxed{\\text{lcm}(12,18)=36}$.\n\n**Check:** $\\gcd(12,18)=6$ and $6\\times36=216=12\\times18$.\n\n:::tip Your answer must contain\n- a loop with the condition \"not in\"\n- both lists of leftovers\n- the lcm loop over multiples, stopping at the first that works\n:::\n\n**Marks are lost for:** an lcm loop with no stopping step.",
+  "scheme": [
+   {
+    "step": "Algorithm for only-in-1 with the 'not in' condition",
+    "marks": 1
+   },
+   {
+    "step": "4, 12",
+    "marks": 1
+   },
+   {
+    "step": "9, 18",
+    "marks": 1
+   },
+   {
+    "step": "lcm algorithm over multiples of the larger with a stop",
+    "marks": 1
+   },
+   {
+    "step": "lcm = 36",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Lists and lcm",
+  "hint": "For each x in List 1, ask whether it is in List 2.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q25"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Tiling a hall.** A hall floor is 336 cm by 240 cm. The builder wants to cover it with square tiles, all the same size, as large as possible, with no cutting.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Which number gives the side of the largest square tile?",
+    "marks": 1,
+    "model_answer": "gcd(336, 240).",
+    "scheme": [
+     {
+      "step": "gcd(336, 240)",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find it by Euclid's division method.",
+    "marks": 1,
+    "model_answer": "$336=1\\times240+96$, $240=2\\times96+48$, $96=2\\times48+0$: 48 cm.",
+    "scheme": [
+     {
+      "step": "Three lines, 48 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How many tiles are needed? **OR** If the hall were 336 cm by 252 cm, what would the largest tile side be?",
+    "marks": 2,
+    "model_answer": "$\\dfrac{336}{48}\\times\\dfrac{240}{48}=7\\times5=35$ tiles.<br>**OR:** $336=1\\times252+84$, $252=3\\times84+0$: 84 cm.",
+    "scheme": [
+     {
+      "step": "7 and 5 tiles along the sides (OR: 336 = 1 × 252 + 84)",
+      "marks": 1
+     },
+     {
+      "step": "35 tiles (OR: 84 cm)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes in all.*\n\n**(i)** The tile side must divide both 336 and 240, and be as large as possible: <u>gcd(336, 240)</u>.\n\n**(ii)**\n$$336=1\\times240+96$$\n$$240=2\\times96+48$$\n$$96=2\\times48+0$$\n<mark>Tile side = 48 cm</mark>.\n\n**(iii)** $336\\div48=7$ and $240\\div48=5$, so $7\\times5=\\boxed{35\\text{ tiles}}$.\n\n**OR:** $336=1\\times252+84$, $252=3\\times84+0$: largest side **84 cm**.\n\n:::tip Your answer must contain\n- gcd named in (i)\n- every division line\n- tiles counted along each side\n:::\n\n**Marks are lost for:** dividing the areas by the tile area without checking the sides divide exactly.",
+  "stars": 2,
+  "topic": "gcd in use",
+  "hint": "The tile side must divide both lengths.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q26"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stem": "**Medicine times.** A patient takes medicine A every 6 hours and medicine B every 8 hours. Both are taken together at 8 AM on Monday.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find gcd(8, 6) by Euclid's division method.",
+    "marks": 1,
+    "model_answer": "$8=1\\times6+2$, $6=3\\times2+0$: gcd = 2.",
+    "scheme": [
+     {
+      "step": "Lines and gcd 2",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Use it to find lcm(6, 8).",
+    "marks": 1,
+    "model_answer": "$\\dfrac{6\\times8}{2}=24$.",
+    "scheme": [
+     {
+      "step": "24",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "When are both medicines next taken together, and how many doses of A are taken in between (not counting the two together)? **OR** A third medicine C is every 10 hours, also started at 8 AM Monday. After how many hours are all three next taken together?",
+    "marks": 2,
+    "model_answer": "8 AM Tuesday (24 hours later); A at 2 PM, 8 PM, 2 AM: 3 doses in between.<br>**OR:** lcm(24, 10) $=\\dfrac{24\\times10}{2}=120$ hours (8 AM Saturday).",
+    "scheme": [
+     {
+      "step": "8 AM Tuesday (OR: lcm(24, 10) with gcd 2)",
+      "marks": 1
+     },
+     {
+      "step": "3 doses (OR: 120 hours)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes in all.*\n\n**(i)** $8=1\\times6+2$, $6=3\\times2+0$: <u>gcd(8, 6) = 2</u>.\n\n**(ii)** $\\text{lcm}(6,8)=\\dfrac{6\\times8}{2}=$ <mark>24 hours</mark>.\n\n**(iii)** Together again 24 hours later: **8 AM Tuesday**. A in between at 2 PM, 8 PM and 2 AM: **3 doses**.\n\n**OR:** $\\gcd(24,10)=2$, so $\\text{lcm}(24,10)=\\dfrac{240}{2}=$ **120 hours**, 8 AM on Saturday.\n\n:::tip Your answer must contain\n- the division lines for the gcd\n- lcm = product ÷ gcd\n- the clock time, not only the number of hours\n:::\n\n**Marks are lost for:** adding 6 + 8 = 14 hours instead of using the lcm.",
+  "stars": 2,
+  "topic": "lcm in use",
+  "hint": "Together again after a common multiple of 6 and 8.",
+  "label": "NCERT-based",
+  "chapter": "ch-11",
+  "id": "maths9-11-q27"
+ }
+]

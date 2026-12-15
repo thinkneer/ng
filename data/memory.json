@@ -96,6 +96,91 @@
    "card": true
   }
  ],
+ "maths/ch-11": [
+  {
+   "id": "basic-exact-repeat-if",
+   "title": "What every algorithm is built from",
+   "trick": "**B-E-R-I-N:** Basic steps, Exact words, Repeat, If, Names.",
+   "meaning": [
+    "**B**asic steps you can already do · **E**xact words · **R**epeat (loops) · **I**f (conditions) · **N**ames for changing values."
+   ],
+   "prompt": "Name the five things every algorithm is built from."
+  },
+  {
+   "id": "swap-stop-shrink",
+   "title": "Euclid's three steps",
+   "trick": "**Swap, Stop, Shrink.**",
+   "meaning": [
+    "**Swap** if the first number is smaller · **Stop** when the second is 0 · **Shrink** $(m, n)$ to $(n,\\ m \\bmod n)$."
+   ],
+   "prompt": "What are the three steps of Euclid's algorithm with remainders?"
+  },
+  {
+   "id": "divisor-moves-left",
+   "title": "Moving down the ladder",
+   "trick": "**\"The divisor becomes the dividend; the remainder becomes the divisor.\"**",
+   "meaning": [
+    "Each new line divides the old divisor by the old remainder, until a remainder is 0."
+   ],
+   "prompt": "In the long-division ladder, what becomes the next dividend and what the next divisor?"
+  },
+  {
+   "id": "ladder-recall",
+   "title": "The ladder in one line",
+   "trick": "**\"Divide, drop, repeat; the last divisor wins.\"**",
+   "meaning": [
+    "Divide; the divisor drops down as the next dividend and the remainder becomes the divisor; repeat until the remainder is 0."
+   ],
+   "prompt": "How do you read the gcd off the long-division ladder?"
+  },
+  {
+   "id": "sector-slice-segment-sliver",
+   "title": "Sector or segment?",
+   "trick": "**Sector = slice, Segment = sliver**",
+   "meaning": [
+    "A **sector** is a slice that reaches the **centre** (two radii). A **segment** is a sliver cut off by a **chord**; it does not reach the centre."
+   ],
+   "prompt": "Which region is bounded by a chord and an arc: a sector or a segment?"
+  },
+  {
+   "id": "fraction-of-the-circle",
+   "title": "One fraction does everything",
+   "trick": "**θ over 360 is your share of the circle**",
+   "meaning": [
+    "Multiply the share $\\dfrac{\\theta}{360}$ by the **area** $\\pi r^2$ for a sector, or by the **circumference** $2\\pi r$ for an arc."
+   ],
+   "prompt": "What fraction of a circle is a sector of angle θ?"
+  },
+  {
+   "id": "ratios-to-cosines",
+   "title": "Direction ratios to direction cosines",
+   "trick": "**Divide by the root of the sum of squares**",
+   "meaning": [
+    "$l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$, and $m$, $n$ come the same way from $b$ and $c$.",
+    "Direction cosines obey $l^2+m^2+n^2=1$; direction ratios can be any proportional numbers."
+   ],
+   "prompt": "How do you turn direction ratios a, b, c into direction cosines?"
+  },
+  {
+   "id": "join-dot-cross",
+   "title": "Shortest distance between skew lines",
+   "trick": "**Join · cross ÷ size of cross**",
+   "meaning": [
+    "**Join** the two given points: $\\vec a_2-\\vec a_1$. **Cross** the two directions: $\\vec b_1\\times\\vec b_2$.",
+    "Dot them, divide by $\\lvert\\vec b_1\\times\\vec b_2\\rvert$, take the modulus. Parallel lines need the other formula."
+   ],
+   "prompt": "Say the skew-line shortest-distance formula in words."
+  },
+  {
+   "id": "carry-rule",
+   "title": "The carry is never more than 1",
+   "trick": "The carry is never more than 1",
+   "meaning": [
+    "The biggest column is 9 + 9 + 1 = 19, so the carry is 0 or 1."
+   ],
+   "card": true
+  }
+ ],
  "maths/ch-02": [
   {
    "id": "clqc",
@@ -2183,46 +2268,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-11": [
-  {
-   "id": "sector-slice-segment-sliver",
-   "title": "Sector or segment?",
-   "trick": "**Sector = slice, Segment = sliver**",
-   "meaning": [
-    "A **sector** is a slice that reaches the **centre** (two radii). A **segment** is a sliver cut off by a **chord**; it does not reach the centre."
-   ],
-   "prompt": "Which region is bounded by a chord and an arc: a sector or a segment?"
-  },
-  {
-   "id": "fraction-of-the-circle",
-   "title": "One fraction does everything",
-   "trick": "**θ over 360 is your share of the circle**",
-   "meaning": [
-    "Multiply the share $\\dfrac{\\theta}{360}$ by the **area** $\\pi r^2$ for a sector, or by the **circumference** $2\\pi r$ for an arc."
-   ],
-   "prompt": "What fraction of a circle is a sector of angle θ?"
-  },
-  {
-   "id": "ratios-to-cosines",
-   "title": "Direction ratios to direction cosines",
-   "trick": "**Divide by the root of the sum of squares**",
-   "meaning": [
-    "$l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$, and $m$, $n$ come the same way from $b$ and $c$.",
-    "Direction cosines obey $l^2+m^2+n^2=1$; direction ratios can be any proportional numbers."
-   ],
-   "prompt": "How do you turn direction ratios a, b, c into direction cosines?"
-  },
-  {
-   "id": "join-dot-cross",
-   "title": "Shortest distance between skew lines",
-   "trick": "**Join · cross ÷ size of cross**",
-   "meaning": [
-    "**Join** the two given points: $\\vec a_2-\\vec a_1$. **Cross** the two directions: $\\vec b_1\\times\\vec b_2$.",
-    "Dot them, divide by $\\lvert\\vec b_1\\times\\vec b_2\\rvert$, take the modulus. Parallel lines need the other formula."
-   ],
-   "prompt": "Say the skew-line shortest-distance formula in words."
   }
  ],
  "maths/ch-12": [

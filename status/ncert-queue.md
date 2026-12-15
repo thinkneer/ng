@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- 9 maths ch-11 · 2026-12-15 00:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -86,7 +85,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-08
 - [x] maths ch-09
 - [x] maths ch-10
-- [ ] maths ch-11
+- [x] maths ch-11
 - [ ] maths ch-12 … ch-14, one per run (split into items when reached)
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
@@ -142,7 +141,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] maths ch-08
 - [ ] maths ch-09
 - [ ] maths ch-10
-- [ ] maths ch-11
+- [x] maths ch-11
 - [ ] maths ch-12
 - [ ] maths ch-13
 - [ ] biology ch-01 (NCERT pass done: recipe + innovation only)
@@ -194,3 +193,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-14 21:56 UTC · Class 9 · maths ch-08 Predicting What Comes Next: Exploring Sequences and Progressions (iemh108 from Drive) · new chapter: 15 sections, 8 own figures (5 `ng-figure` with pins, 3 `ng-draw`), two living graphs (AP on a line; the race, adding vs multiplying), `ng-derive` 1 + … + n, 5 `ng-numerical`, 5 mnemonics, 3 discovery cards + Gauss myth-check side note, Sheets page (derivation sheet + Virahāṅka's rhythms + chessboard grains), 27 questions, 14 cards, 15 new dictionary terms (20 links), 3 timeline events, recipe iemh108 12/12 sections · next: maths ch-09 Propositions and their Converses (iemh201)
 - 2026-12-14 22:56 UTC · Class 9 · maths ch-09 Propositions and their Converses (iemh201 from Drive, Part II, 7 pages) · new chapter: 12 sections, 5 own figures with pins (if-then regions, isosceles altitude, factor pairs of 36, two triangles for the Pythagoras converse, equal-stick diagonals) + 2 plain (same area not congruent, 12-knot rope), 2 `ng-derive`, 2 `ng-draw`, living hinge graph (gap c vs √(a²+b²), crossing at 90°), `ng-steps` test-a-proposition, 1 `ng-numerical`, 4 mnemonics, 3 discovery cards (Euclid I.48, Fermat–Euler 641, Śulba cords), error-clinic tip; Sheets page (derivation sheet: Pythagoras converse; famous problems: Euler's 641, n² + n + 41); 27 questions, 13 cards, 17 new dictionary terms + a maths sense on hypothesis, 3 timeline events; recipe iemh201 10/10 sections · next: maths ch-10 How Quantities Combine: Understanding Data (iemh202)
 - 2026-12-14 23:58 UTC · Class 9 · maths ch-10 How Quantities Combine: Understanding Data (iemh202 from Drive, Part II, 29 pages) · new chapter: 13 sections, own figures with pins (see-saw balance of a mixture, cluster, stacked and 100% stacked bar charts of one family-spending table), living mixing graph (pour in more of drink 2), `ng-derive` combined average, `ng-steps` table row → 100% bar, 7 `ng-numerical`, 4 mnemonics, error-clinic tips (share is not amount), 3 discovery cards (Brahmagupta's mean depth, Playfair, Nightingale with the existing picture); Sheets page (derivation sheet: weighted mean lies between + see-saw rule; famous problems: Simpson's paradox in the 1986 kidney-stone study, the Will Rogers move); 27 questions, 14 cards, 16 new dictionary terms + 4 maths senses, 3 timeline events; recipe iemh202 10/10 sections · next: maths ch-11 The World of Algorithms (iemh203)
+- 2026-12-15 00:57 UTC · Class 9 · maths ch-11 The World of Algorithms (iemh203 from Drive, Part II, 14 pages) · new chapter: 14 sections, own figures with pins (divisors Venn of 84 and 120, tiling bars, Euclid's squares + `ng-draw`), long-division ladder, 2 `ng-steps` (column addition, squares), living graph (counting dots vs adding columns), `ng-derive` gcd(m, n) = gcd(n, m − n), 3 `ng-numerical`, 8 `ng-fill`, 4 mnemonics, Sheets page (derivation + hardest pair (89, 55) with Lamé + *Nine Chapters* mutual subtraction), 27 questions, 14 cards, 17 new dictionary terms, 3 timeline events, recipe 13/13 · next: maths ch-12 Quadrilaterals (iemh204)

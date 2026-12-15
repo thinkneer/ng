@@ -169,6 +169,27 @@
    ]
   },
   {
+   "id": "efficiency",
+   "word": "efficiency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ih-FISH-un-see",
+   "short": "how little work an algorithm needs for a given size of problem",
+   "senses": [
+    {
+     "meaning": "How much work an algorithm takes, judged by how its number of steps grows as the numbers get bigger.",
+     "example": "Column addition is efficient: one more digit adds only one more column.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "algorithm"
+   ]
+  },
+  {
    "id": "effort",
    "word": "effort",
    "kind": "term",
@@ -981,6 +1002,29 @@
    "tip": "Don't confuse it with entomology, the study of insects."
   },
   {
+   "id": "euclids-algorithm",
+   "word": "Euclid's algorithm",
+   "kind": "term",
+   "pos": "noun",
+   "say": "YOO-klidz AL-guh-rith-um",
+   "short": "a fast method for the gcd: keep replacing (m, n) by (n, remainder)",
+   "senses": [
+    {
+     "meaning": "A method for the greatest common divisor of two numbers: replace the pair (m, n) by (n, m − n), or faster by (n, remainder of m ÷ n), until the second number is 0; the first number is then the gcd.",
+     "example": "gcd(120, 84) → gcd(84, 36) → gcd(36, 12) → gcd(12, 0) = 12.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "greatest-common-divisor",
+    "remainder",
+    "long-division"
+   ]
+  },
+  {
    "id": "eukaryote",
    "word": "eukaryote",
    "kind": "term",
@@ -1167,6 +1211,27 @@
    ],
    "related": [
     "natural-selection"
+   ]
+  },
+  {
+   "id": "execute",
+   "word": "execute",
+   "kind": "term",
+   "pos": "verb",
+   "say": "EK-si-kyoot",
+   "short": "to carry out an algorithm step by step",
+   "senses": [
+    {
+     "meaning": "To follow the steps of an algorithm one by one, exactly as written, on particular numbers.",
+     "example": "Execute the divisor algorithm for 20 and you get 1, 2, 4, 5, 10, 20.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "algorithm"
    ]
   },
   {

@@ -150,6 +150,27 @@
    ]
   },
   {
+   "id": "least-common-multiple",
+   "word": "least common multiple (lcm)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LEEST KOM-un MUL-ti-pul",
+   "short": "the smallest number that is a multiple of each of two numbers",
+   "senses": [
+    {
+     "meaning": "The smallest number that both given numbers divide; the same as the LCM. For two numbers, lcm × gcd = the product of the numbers.",
+     "example": "lcm(6, 8) = 24, and 24 × 2 = 6 × 8.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "greatest-common-divisor"
+   ]
+  },
+  {
    "id": "legend",
    "word": "legend",
    "kind": "term",
@@ -503,6 +524,27 @@
    ]
   },
   {
+   "id": "list",
+   "word": "list",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIST",
+   "short": "values kept in order, one after another, under one name",
+   "senses": [
+    {
+     "meaning": "In an algorithm, a named row of values kept one after another, to which new values can be added at the end; the simplest data structure.",
+     "example": "The list of divisors of 18 is 1, 2, 3, 6, 9, 18.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "data-structure"
+   ]
+  },
+  {
    "id": "literacy",
    "word": "literacy",
    "kind": "word",
@@ -585,6 +627,28 @@
    ]
   },
   {
+   "id": "long-division",
+   "word": "long division",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LONG di-VIZH-un",
+   "short": "division written step by step; for the gcd, a ladder of divisions",
+   "senses": [
+    {
+     "meaning": "A written layout for division done step by step. For the gcd, the ladder in which each divisor is divided by the remainder it left, until the remainder is 0.",
+     "example": "84)120(1, then 36)84(2, then 12)36(3: the gcd is 12.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "euclids-algorithm",
+    "remainder"
+   ]
+  },
+  {
    "id": "longitude",
    "word": "longitude",
    "kind": "term",
@@ -627,6 +691,28 @@
     "transverse-wave",
     "compression",
     "rarefaction"
+   ]
+  },
+  {
+   "id": "loop",
+   "word": "loop",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOOP",
+   "short": "a step or group of steps that an algorithm repeats",
+   "senses": [
+    {
+     "meaning": "A part of an algorithm that is done again and again, for each item or until a condition is met.",
+     "example": "'For each j from 1 to n, check whether j divides n' is a loop.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "algorithm",
+    "conditional-step"
    ]
   },
   {

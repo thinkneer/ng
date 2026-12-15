@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "classes": [
     {
       "id": "9",
@@ -146,12 +146,114 @@
                       "number": 11,
                       "title": "The World of Algorithms",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit I Number System: 7 marks shared with ch-03 (CBSE 2026-27); gcd by Euclid's division (2–3 marks), writing or tracing the steps of an algorithm such as divisors(n), prime(n) or the lcm (2–3 marks), and why gcd(m, n) = gcd(n, m − n) (3 marks) are favourites (estimate)",
+                      "summary": "What an algorithm is · column addition and the carry · why it works and why it is fast · loops, conditions and names · divisors of n · gcd from lists · faster scans · correct and efficient · Euclid's subtraction method · remainders and mod · the long-division ladder · lcm and prime(n)",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "steps": 2,
+                        "fill": 8,
+                        "graph": 1,
+                        "mnemonic": 4,
+                        "figure": 3,
+                        "derive": 1,
+                        "numerical": 3,
+                        "draw": 1
+                      },
+                      "words": 4057,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh203",
+                        "pages": [
+                          1,
+                          14
+                        ],
+                        "start_at": "These days the word",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari",
+                          "The World of Algorithms",
+                          "The W orld of Algorithms"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "11.1 Adding Numbers",
+                            "notes": "Adding digit by digit: your first algorithm"
+                          },
+                          {
+                            "at": "There is also an important",
+                            "notes": "What makes a list of steps an algorithm"
+                          },
+                          {
+                            "at": "The main advantage of this",
+                            "notes": "Why it works, and why it is fast"
+                          },
+                          {
+                            "at": "11.2 Greatest Common Divisor",
+                            "notes": "Finding all the divisors of a number"
+                          },
+                          {
+                            "at": "11.2.2 Finding the Greatest",
+                            "notes": "The gcd from its definition"
+                          },
+                          {
+                            "at": "11.3 Data Structures",
+                            "notes": "Lists and data structures"
+                          },
+                          {
+                            "at": "11.3.1 Improving the Algorithm",
+                            "notes": "Making the gcd algorithm faster"
+                          },
+                          {
+                            "at": "11.3.2 Analysing these Algorithms",
+                            "notes": "Correct and efficient: two questions for every algorithm"
+                          },
+                          {
+                            "at": "11.3.3 Euclid",
+                            "notes": "Euclid's subtraction algorithm"
+                          },
+                          {
+                            "at": "11.3.4",
+                            "notes": "Āryabhaṭa's division: remainders do the subtracting"
+                          },
+                          {
+                            "at": "The above modified algorithm",
+                            "notes": "The long-division ladder"
+                          },
+                          {
+                            "at": "A Pinch of History",
+                            "notes": "Where the word algorithm comes from"
+                          },
+                          {
+                            "at": "End - of",
+                            "notes": "Algorithms at work: lcm and primes"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 9
                     }
                   ]
                 },
@@ -1240,10 +1342,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
-                "questions": 10,
+                "notes": 11,
+                "mustknow": 11,
+                "formulas": 11,
+                "questions": 11,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -4639,7 +4741,7 @@
                       "words": 1847,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 9
                     },
                     {
                       "id": "ch-12",
@@ -6757,7 +6859,7 @@
                       "words": 2281,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 9
                     }
                   ]
                 },

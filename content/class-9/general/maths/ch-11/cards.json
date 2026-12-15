@@ -1,0 +1,135 @@
+[
+ {
+  "id": "hook-algorithm-word",
+  "kind": "event",
+  "title": "A name became a word",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"al-Khwarizmi's name became the word algorithm\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"40\">al-Khwārizmī, c. 825</text><text x=\"120\" y=\"66\" font-size=\"16\">↓</text><text x=\"120\" y=\"92\" fill=\"#E0B400\">Algoritmi → algorithm</text></g></svg>",
+  "back": "His book on Indian numerals spread the column methods; his Latin name gave us \"algorithm\".",
+  "tags": [
+   "story"
+  ]
+ },
+ {
+  "id": "column-addition",
+  "kind": "process",
+  "title": "Column addition",
+  "svg": "ref: notes#column-addition",
+  "stars": 2,
+  "back": "Line up from the right; add each column with the carry; carry 1 at 10 or more; write the last carry."
+ },
+ {
+  "id": "carry-rule",
+  "kind": "mnemonic",
+  "title": "The carry is never more than 1",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Nine plus nine plus one is nineteen\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"50\" font-size=\"18\">9 + 9 + 1 = 19</text><text x=\"120\" y=\"90\" font-size=\"12\" fill=\"#E0B400\">biggest column → carry 1</text></g></svg>",
+  "back": "The biggest column is 9 + 9 + 1 = 19, so the carry is 0 or 1.",
+  "stars": 2
+ },
+ {
+  "id": "parts-of-algorithm",
+  "kind": "process",
+  "title": "Parts of an algorithm",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Basic steps, exact words, loops, conditions, names\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"30\" font-size=\"12\">Basic steps · Exact words</text><text x=\"120\" y=\"56\" font-size=\"12\">Repeat (loop) · If (condition)</text><text x=\"120\" y=\"82\" font-size=\"12\">Names for changing values</text><text x=\"120\" y=\"108\" font-size=\"12\" fill=\"#E0B400\">correct? efficient?</text></g></svg>",
+  "back": "B-E-R-I-N: basic steps, exact words, repeat, if, names. Then ask: correct? efficient?",
+  "stars": 2
+ },
+ {
+  "id": "common-divisors-84-120",
+  "kind": "figure",
+  "title": "gcd from the lists",
+  "svg": "ref: notes#common-divisors-84-120",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Common divisors of 84 and 120: 1, 2, 3, 4, 6, 12. The last one, 12, is the gcd."
+ },
+ {
+  "id": "faster-scan",
+  "kind": "process",
+  "title": "Making the scan faster",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Four improvements to the gcd scan\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"28\" font-size=\"12\">m + n checks</text><text x=\"120\" y=\"52\" font-size=\"12\">→ max(m, n)</text><text x=\"120\" y=\"76\" font-size=\"12\">→ min(m, n)</text><text x=\"120\" y=\"104\" font-size=\"12\" fill=\"#E0B400\">→ keep only the latest</text></g></svg>",
+  "back": "One scan, common divisors only, stop at the smaller number, keep only the latest common divisor.",
+  "stars": 1
+ },
+ {
+  "id": "euclid-subtract",
+  "kind": "formula",
+  "title": "Euclid's subtraction step",
+  "tex": "\\gcd(m,n)=\\gcd(n,\\,m-n)",
+  "legend": [
+   "m = the larger number",
+   "n = the smaller number"
+  ],
+  "back": "Both pairs have the same common divisors, so the same gcd.",
+  "stars": 3
+ },
+ {
+  "id": "euclid-tiles",
+  "kind": "figure",
+  "title": "Why subtracting keeps the gcd",
+  "svg": "ref: notes#euclid-tiles",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Blocks of size d that tile m and n also tile m − n."
+ },
+ {
+  "id": "euclid-mod",
+  "kind": "formula",
+  "title": "Euclid's division step",
+  "tex": "\\begin{gathered}\\gcd(m,n)\\\\=\\gcd(n,\\,m\\bmod n)\\end{gathered}",
+  "legend": [
+   "m mod n = remainder of m ÷ n"
+  ],
+  "back": "One division does many subtractions at once: gcd(99, 2) in 2 steps, not 50.",
+  "stars": 3
+ },
+ {
+  "id": "euclid-squares",
+  "kind": "figure",
+  "title": "Euclid as squares",
+  "svg": "ref: notes#euclid-squares",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ],
+  "back": "Cut the biggest squares you can: 84, then two 36s, then three 12s. gcd(120, 84) = 12."
+ },
+ {
+  "id": "swap-stop-shrink",
+  "kind": "mnemonic",
+  "title": "Swap, Stop, Shrink",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Swap, Stop, Shrink\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"36\">Swap if m &lt; n</text><text x=\"120\" y=\"64\">Stop when n = 0</text><text x=\"120\" y=\"92\" fill=\"#E0B400\">Shrink to (n, m mod n)</text></g></svg>",
+  "back": "Euclid's three steps: swap so the larger is first, stop at 0, shrink to (n, m mod n).",
+  "stars": 3
+ },
+ {
+  "id": "ladder",
+  "kind": "process",
+  "title": "The long-division ladder",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Ladder of divisions for 120 and 84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"30\">84)120(1 → 36</text><text x=\"120\" y=\"58\">36)84(2 → 12</text><text x=\"120\" y=\"86\" fill=\"#E0B400\">12)36(3 → 0</text><text x=\"120\" y=\"110\" font-size=\"12\">gcd = 12</text></g></svg>",
+  "back": "The divisor drops down, the remainder becomes the divisor; at remainder 0, the last divisor is the gcd.",
+  "stars": 3
+ },
+ {
+  "id": "lcm-gcd",
+  "kind": "formula",
+  "title": "lcm from the gcd",
+  "tex": "\\operatorname{lcm}(m,n)=\\dfrac{m\\times n}{\\gcd(m,n)}",
+  "legend": [
+   "lcm = least common multiple"
+  ],
+  "back": "lcm(84, 120) = 84 × 120 ÷ 12 = 840.",
+  "stars": 2
+ },
+ {
+  "id": "prime-test",
+  "kind": "process",
+  "title": "prime(n)",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Prime test by counting divisors\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"36\">divisors(29) = 1, 29</text><text x=\"120\" y=\"62\" font-size=\"12\" fill=\"#E0B400\">two entries → prime</text><text x=\"120\" y=\"92\" font-size=\"12\">divisors(91) = 1, 7, 13, 91</text><text x=\"120\" y=\"112\" font-size=\"12\">four → not prime</text></g></svg>",
+  "back": "n is prime when its list of divisors has exactly two entries. 1 is not prime.",
+  "stars": 2
+ }
+]
