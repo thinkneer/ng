@@ -308,6 +308,14 @@ row: Main cells | tracheids, vessels | sieve tubes, companion cells
 row: Living? | mostly dead | mostly living
 ```
 
+```ng-video
+id: watch-tree-height
+title: How tall can a tree grow? - Valentin Hammoudi
+youtube: https://www.youtube.com/watch?v=vvtPJKWUb2g
+channel: TED-Ed
+note: As you watch, note how water climbs from root to leaf. Then draw a tree on paper, mark the xylem path with arrows, and write where water leaves the plant.
+```
+
 ```ng-fill
 id: pipes-check
 title: Quick check: xylem or phloem?
@@ -350,6 +358,15 @@ title: The four animal tissues
 trick: **E**very **C**ell **M**akes **N**ews
 meaning: **E**pithelial, **C**onnective, **M**uscle, **N**ervous.
 prompt: Name the four kinds of animal tissue.
+```
+
+```ng-video
+id: watch-four-tissues
+title: Tissues, Part 1: Crash Course Anatomy & Physiology #2
+youtube: https://www.youtube.com/watch?v=i5tR3csCWYo
+channel: CrashCourse
+audience: admin
+note: Goes beyond Class 9 (histology and slide staining). On paper, list the four tissue families with one place in the body for each.
 ```
 
 ```ng-fill
@@ -583,6 +600,14 @@ time: 3
 ```
 
 A neuron has a **cell body** with the nucleus, short branched [[dendrites|dendrite]] that receive signals, and one long [[axon|axon]] that carries the signal to its **axon terminals**, which pass it to the next cell. The nerve cells running from the base of your spine to your toes are about a metre long, the longest cells in the body. Most neurons do not divide after birth, so damage to the brain or spinal cord is hard to repair.
+
+```ng-video
+id: watch-how-nerves-work
+title: How do nerves work? - Elliot Krane
+youtube: https://www.youtube.com/watch?v=uU_4uA6-zcE
+channel: TED-Ed
+note: On paper, draw a neuron, label dendrites, cell body, axon and nerve endings, and show the signal's direction with an arrow.
+```
 
 ```ng-numerical
 id: nerve-time

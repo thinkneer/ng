@@ -80,7 +80,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 social-science ch-14 · 2026-12-15 15:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -134,7 +133,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-11
 - [x] social-science ch-12
 - [x] social-science ch-13
-- [ ] social-science ch-14
+- [x] social-science ch-14
 - [ ] social-science ch-15, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
@@ -258,3 +257,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 13:00 UTC · Class 9 · social-science ch-11 Life on Earth · new chapter: 18 sections, energy-pyramid living graph + tiger and lungs famous problems, 30 questions, 13 cards, 21 new dictionary terms (+3 senses, 25 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards, recipe iest202 17/17 · backfill: maths ch-13 (2 Khan Academy videos; every Class 9 Maths chapter now has videos) · next: social-science ch-12, backfill science ch-01
 - 2026-12-15 14:00 UTC · Class 9 · social-science ch-12 Resistance and Resilience: 1000–1700 CE (iest203 from Drive, Part 2 ch 3, 34 pages) · new chapter: 18 sections, siege-arithmetic idea carried through (fort plan + draw, living siege graph = innovation, numerical, Sheets, la5), 28 questions, 13 cards, 19 new dictionary terms (+1 sense, 24 links), 2 timeline events, 2 videos for everyone, 1 admin-only, 0 X cards; recipe iest203 18/18 · backfilled science ch-01 (1 video for everyone, 1 admin-only) · next: social-science ch-13 Governance and Public Policy (iest204)
 - 2026-12-15 15:10 UTC · Class 9 · social-science ch-13 Governance and Public Policy (iest204 from Drive, Part 2 ch 4, 26 pages) · new chapter: 16 sections, output-vs-outcome idea carried through (sapling survival living graph = innovation, cost-per-tree numerical, Sheets *cheaper plan* + *rat tails of Hanoi*, la5), 28 questions, 14 cards, 22 new dictionary terms (28 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards; recipe iest204 16/16 · backfill: science ch-02 (1 video for everyone: Nucleus Medical Media cell structure; 1 admin-only: Amoeba Sisters mitosis) · next: Class 9 social-science ch-14
+- 2026-12-15 16:55 UTC · Class 9 · social-science ch-14 Managing Your Personal Finances (iest205 from Drive, Part 2 ch 5, 18 pages) · new chapter: 17 sections, compounding carried through (two-saver living graph = innovation, numericals, Sheets early-vs-late saver + insurance pool, la5), 28 questions, 13 cards, 27 new dictionary terms (30 links), 4 timeline events, 3 videos for everyone, 0 admin-only, 1 X card, recipe 17/17 · backfill: science ch-03 (2 videos for everyone, 1 admin-only) · lessons condensed (run 43) · next: social-science ch-15 From Ideas to Startups

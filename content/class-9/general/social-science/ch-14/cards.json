@@ -1,0 +1,160 @@
+[
+ {
+  "id": "ch14-pillars",
+  "kind": "figure",
+  "title": "Five pillars of personal finance",
+  "svg": "ref: notes#ch14-pillars",
+  "back": "Income, budgeting, saving, investing, protection hold up financial security.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch14-mn-pillars",
+  "kind": "mnemonic",
+  "title": "I Bought Some Indoor Plants",
+  "tex": "\\text{I}\\to\\text{B}\\to\\text{S}\\to\\text{I}\\to\\text{P}",
+  "legend": [
+   "I = income",
+   "B = budgeting",
+   "S = saving",
+   "I = investing",
+   "P = protection"
+  ],
+  "back": "Income comes in, a budget plans it, saving keeps some, investing grows it, protection guards it.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-budget-loop",
+  "kind": "process",
+  "title": "The budgeting loop",
+  "svg": "ref: notes#ch14-budget-loop",
+  "back": "List expenses, set a saving goal, track spending, review and adjust; then round again.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch14-save-first",
+  "kind": "formula",
+  "title": "Save first",
+  "tex": "\\begin{gathered}\\text{Expenses}=\\\\\\text{Income}-\\text{Savings}\\end{gathered}",
+  "legend": [
+   "save = set aside first",
+   "spend = what is left"
+  ],
+  "back": "Saving first makes saving a habit; what is left at month's end is usually nothing.",
+  "stars": 2
+ },
+ {
+  "id": "ch14-inflation",
+  "kind": "formula",
+  "title": "Inflation and purchasing power",
+  "tex": "\\begin{gathered}1000\\to1060\\\\\\text{at }6\\%\\text{ a year}\\end{gathered}",
+  "legend": [
+   "1000 = rupees today",
+   "1060 = same bag next year"
+  ],
+  "back": "Rising prices mean idle money buys less each year: its purchasing power falls.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-compound",
+  "kind": "formula",
+  "title": "Compound amount",
+  "tex": "A=P(1+r)^n",
+  "legend": [
+   "A = amount",
+   "P = principal",
+   "r = yearly rate (decimal)",
+   "n = number of years"
+  ],
+  "back": "Returns earn returns, so growth speeds up with time: start early.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-rule-72",
+  "kind": "mnemonic",
+  "title": "Rule of 72",
+  "tex": "\\text{years}\\approx\\dfrac{72}{\\text{rate}}",
+  "legend": [
+   "rate = % a year"
+  ],
+  "back": "At 8 % money doubles in about 9 years; at 6 %, about 12. A rough rule.",
+  "stars": 1
+ },
+ {
+  "id": "ch14-four-options",
+  "kind": "compare",
+  "title": "FD, bond, mutual fund, share",
+  "tex": "\\begin{gathered}\\text{FD}<\\text{bond}\\\\<\\text{fund}<\\text{share}\\end{gathered}",
+  "legend": [
+   "< = more risk to the right"
+  ],
+  "back": "FD safest and steadiest; shares riskiest with the highest long-run potential.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-risk-return",
+  "kind": "figure",
+  "title": "The risk–return ladder",
+  "svg": "ref: notes#ch14-risk-return",
+  "back": "Lower risk, lower return; higher return asks for higher risk.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch14-mn-four-factors",
+  "kind": "mnemonic",
+  "title": "Raju Reads The Label",
+  "tex": "\\text{R}\\cdot\\text{R}\\cdot\\text{T}\\cdot\\text{L}",
+  "legend": [
+   "R = risk",
+   "R = return",
+   "T = time horizon",
+   "L = liquidity"
+  ],
+  "back": "Check all four before choosing where to invest.",
+  "stars": 2
+ },
+ {
+  "id": "ch14-insurance",
+  "kind": "process",
+  "title": "How insurance shares risk",
+  "tex": "\\begin{gathered}1000\\text{ pay }2000\\\\\\to10\\text{ bills of 2 lakh}\\end{gathered}",
+  "legend": [
+   "fee = small sure premium",
+   "claim = big rare loss"
+  ],
+  "back": "Many pay a small premium into a pool; the few who suffer a loss are covered.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-direct-indirect",
+  "kind": "compare",
+  "title": "Direct vs indirect tax",
+  "tex": "\\begin{gathered}\\text{Direct: income tax}\\\\\\text{Indirect: GST}\\end{gathered}",
+  "legend": [
+   "direct = on income, by earner",
+   "indirect = on prices, by buyer"
+  ],
+  "back": "Direct taxes fall on income or profit; indirect taxes are added to prices.",
+  "stars": 3
+ },
+ {
+  "id": "ch14-slab-steps",
+  "kind": "figure",
+  "title": "Income tax, slab by slab",
+  "svg": "ref: notes#ch14-slab-steps",
+  "back": "Taxable ₹15.25 lakh: 0 + 20,000 + 40,000 + 48,750 = ₹1,08,750.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "numerical"
+  ]
+ }
+]

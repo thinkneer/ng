@@ -1987,6 +1987,7 @@
                         "numerical": 5,
                         "mnemonic": 6,
                         "steps": 2,
+                        "video": 2,
                         "graph": 1
                       },
                       "words": 4860,
@@ -5103,11 +5104,165 @@
                       "number": 14,
                       "title": "Managing Your Personal Finances",
                       "unit": "eco",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Economics (placeholder 20 marks, shared by Ch 8, 9, 14, 15); the five pillars, budgeting steps, saving vs investing, compounding, insurance and income tax slabs are likely 3- and 5-mark questions and numericals (estimate)",
+                      "summary": "Personal finance · five pillars · income · budgeting and its four steps · saving first · investing, inflation and liquidity · compounding · FDs and bonds · shares and the SENSEX · mutual funds · insurance and its kinds · EMIs · risk and return · direct and indirect tax · income tax slabs",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "figure": 4,
+                        "mnemonic": 4,
+                        "draw": 2,
+                        "fill": 6,
+                        "numerical": 9,
+                        "video": 3,
+                        "graph": 1,
+                        "steps": 1,
+                        "compare": 1
+                      },
+                      "words": 4986,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest205",
+                        "pages": [
+                          1,
+                          18
+                        ],
+                        "start_at": "Have you ever received pocket",
+                        "end_before": "Before we move on",
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 Part 2",
+                          "5 – Managing Your",
+                          "Personal Finances",
+                          "UnderstandingSociety:",
+                          "IndiaandBeyond",
+                          "ade9Part2Gr"
+                        ],
+                        "skip": [
+                          {
+                            "from": "Pillars of Personal Finance",
+                            "to": "Fig. 5.2."
+                          },
+                          {
+                            "from": "Step 4",
+                            "to": "3) Track your spending"
+                          },
+                          {
+                            "from": "Step 3",
+                            "to": "areas where you may"
+                          },
+                          {
+                            "from": "Liquidity:",
+                            "to": "investment (the principal)"
+                          },
+                          {
+                            "from": "Benefit of Investing Early",
+                            "to": "Fig. 5.4."
+                          },
+                          {
+                            "from": "Risk refers to the",
+                            "to": "Fig. 5.8."
+                          },
+                          {
+                            "from": "Risk/Return Trade-Off",
+                            "to": "Fig. 5.9."
+                          }
+                        ],
+                        "sections": [
+                          {
+                            "at": "Our journey into managing money",
+                            "notes": "What personal finance is"
+                          },
+                          {
+                            "at": "Income is the money a person",
+                            "notes": "The five pillars, and income first"
+                          },
+                          {
+                            "at": "Budgeting means planning in advance",
+                            "notes": "Budgeting: a plan before the money goes"
+                          },
+                          {
+                            "at": "Begin by listing all your",
+                            "notes": "Four steps to a working budget"
+                          },
+                          {
+                            "at": "Saving means keeping aside a",
+                            "notes": "Saving: paying your future self"
+                          },
+                          {
+                            "at": "Investing means putting your savings",
+                            "notes": "Investing: why a gullak is not enough"
+                          },
+                          {
+                            "at": "Suppose two people",
+                            "notes": "Compounding: the earlier, the better"
+                          },
+                          {
+                            "at": "Fixed deposits are among the",
+                            "notes": "Safe options: deposits, PPF and bonds"
+                          },
+                          {
+                            "at": "Shares represent ownership in a",
+                            "notes": "Shares and the SENSEX"
+                          },
+                          {
+                            "at": "Mutual funds pool money from",
+                            "notes": "Mutual funds: not all eggs in one basket"
+                          },
+                          {
+                            "at": "Life is full of uncertainties",
+                            "notes": "Insurance: sharing the risk"
+                          },
+                          {
+                            "at": "Types of Insurance",
+                            "notes": "Kinds of insurance"
+                          },
+                          {
+                            "at": "Sometimes, people may need to",
+                            "notes": "Borrowing, credit and EMIs"
+                          },
+                          {
+                            "at": "When deciding where to invest",
+                            "notes": "Risk, return, time and liquidity"
+                          },
+                          {
+                            "at": "Taxes are compulsory payments made",
+                            "notes": "Taxes: direct and indirect"
+                          },
+                          {
+                            "at": "Personal income tax is a",
+                            "notes": "Income tax, slab by slab"
+                          },
+                          {
+                            "at": "In conclusion, managing money wisely",
+                            "notes": "Money and you"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 6
                     },
                     {
                       "id": "ch-15",
@@ -5146,10 +5301,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 13,
-                "mustknow": 13,
-                "formulas": 13,
-                "questions": 13,
+                "notes": 14,
+                "mustknow": 14,
+                "formulas": 14,
+                "questions": 14,
                 "chapters": 15
               },
               "exam_mode": "built"
