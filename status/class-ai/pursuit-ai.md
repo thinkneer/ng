@@ -65,7 +65,8 @@ Never put his corpus, documents or outputs in the repo (public). Code in the boo
 5. End the run with a **Mentor check** in its thread: 3–5 questions for paper, one sentence on what was written, and the link. Push to `main`, update this file's *Done* and *Lessons*, and append to `mentor-log.md`.
 
 ## Explained on X (admin decision, 15 Dec 2026: every AI chapter; HVAC only where a credible post exists)
-- 2–4 plain link cards per chapter (written as you write the chapter) `<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/…/status/…">title</a> · Name (@handle), year. One line in our words on why it helps.</aside>`, placed before the *In one breath* of the section they explain.
+- Admin only (Niyaz, 15 Dec: the book is open to all members, links to X are not): `aside.side-note.x-link` is removed for non-admins by markdown.js. Students get our own redrawn figure + credit line where a post's visual is worth it.
+- 2–4 plain link cards per chapter (written as you write the chapter) `<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/…/status/…">title</a> · Name (@handle), year. One line in our words on why it helps.</aside>`, placed before the *In one breath* of the section they explain.
 - Plain links only: no X embed script or widgets.js (no third-party trackers), no tweet text or images copied.
 - Only credible authors on the exact idea; the line says what to do on paper. Posts can be deleted: recheck every link when the chapter is touched (X refuses automated fetches from here, so a person taps each once).
 
