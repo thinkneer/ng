@@ -83,7 +83,7 @@ export async function subjectTimeline({ cls, stream, sub }) {
     </li>`;
   }).join('');
   return {
-    title: `${sub.name} · ${depthFirst(cls.id) ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
+    title: `${sub.name} · ${depthFirst(cls.id) && !sub.roadmap ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
     actions: `<button class="icon-btn hide-phone" type="button" onclick="window.print()" aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`<div style="--unit:#${sub.colour}">
       <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(tl?.title || 'Big ideas timeline')}</h1>
