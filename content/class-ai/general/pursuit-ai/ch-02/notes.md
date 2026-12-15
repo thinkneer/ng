@@ -85,6 +85,8 @@ step: $\lVert\mathbf a\rVert={{sqrt(p^2+q^2):3}}$, $\lVert\mathbf b\rVert={{sqrt
 step: $\cos\theta=$ **{{(p*r+q*s)/(sqrt(p^2+q^2)*sqrt(r^2+s^2)):3}}**
 ```
 
+<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/3blue1brown/status/768540725390614529">Dot products and duality</a> · Grant Sanderson (@3blue1brown), 2016. His post shares the animated lesson that shows why multiplying and adding matching components is the same as taking a shadow. Watch it after this section, then redo the shadow example on paper without looking. <i>Opens X in a new tab.</i></aside>
+
 **In one breath:** the inner product gives length (with itself), angle (divided by both lengths) and shadow (with a unit vector). In high dimensions the angle is defined by the formula, which needs a proof that it makes sense.
 
 ## Cauchy–Schwarz: why angles exist in any dimension
@@ -324,6 +326,8 @@ Nobody told the program what a chiller is. From the company it keeps, its neares
 
 Word2vec (Mikolov and colleagues, 2013) learned dense vectors and reported that $\text{king}-\text{man}+\text{woman}$ lands nearest to *queen*. Read that claim critically: the evaluation excluded the three input words from the possible answers, and without that rule the nearest vector is often *king* itself (Nissim, van Noord and van der Goot, 2020). Some linear structure is real; how much, and what it means, is argued over (Problem 19).
 
+<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/goodfellow_ian/status/1133528189651677184">The king − man + woman result was misleading</a> · Ian Goodfellow (@goodfellow_ian), 2019. The inventor of GANs on the same evaluation trap as the paragraph above: the famous analogy works only because the answer may not be one of the input words. <i>Opens X in a new tab.</i></aside>
+
 **Before you read on.** Take two vectors with 768 random components each, like two untrained word embeddings. Guess the angle between them: closer to 0°, 45° or 90°, and how close? Write the guess down; the next section answers it.
 
 ```ng-fill
@@ -334,6 +338,8 @@ row: Ranking documents of very different lengths by topic | [[cosine]]
 row: Unit-length embeddings, nearest neighbours | [[cosine or distance: same order]]
 row: A model where a larger vector should mean a stronger match | [[dot product]]
 ```
+
+<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/helloiamleonie/status/1917585904321061052">When is the dot product the same as cosine?</a> · Leonie Monigatti (@helloiamleonie), 2025. A vector-search practitioner on the choice in the table above: when the dot product and cosine agree, and which one costs less. Before you open it, write on paper why unit length makes them agree. <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** words become vectors by counting the company they keep, and similarity becomes a cosine. Weighting by surprise (PMI) matters, and famous analogy results depend on how they were evaluated.
 
@@ -430,6 +436,8 @@ dp: 2
 step: Typical $\lvert\cos\theta\rvert\approx1/\sqrt{ {{d}} }={{1/sqrt(d):4}}$
 step: Near $90^\circ$, $\cos\theta\approx$ (deviation in radians), so the deviation is about **{{57.2958/sqrt(d):2}}°**
 ```
+
+<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/rohanpaul_ai/status/1754190135359615327">Cosine similarity and high dimensions in text embeddings</a> · Rohan Paul (@rohanpaul_ai), 2024. A post on why embedding search uses cosine and what high dimension does to it. Read it after the simulation and mark which of its claims this section proved and which it only states. <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** in high dimensions random vectors are nearly orthogonal, have almost equal lengths and almost equal distances. That is why attention divides by $\sqrt d$, why nearest neighbours need structured data, and why a space can hold more near-independent directions than it has axes.
 

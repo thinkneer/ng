@@ -1,0 +1,680 @@
+[
+ {
+  "id": "maths9-13-q01",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these is a linear equation in two variables?",
+  "options": [
+   "$x^2+y=4$",
+   "$3x-2y=7$",
+   "$xy=6$",
+   "$\\tfrac1x+y=2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $3x-2y=7$ has $x$ and $y$ each to the power 1 and never multiplied. $x^2$, $xy$ and $\\tfrac1x$ are not linear.",
+  "stars": 3,
+  "topic": "Linear equation in two variables",
+  "hint": "Look for squares, products and variables in a denominator.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q02",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Written as $ax+by+c=0$, the equation $y=2x-5$ gives",
+  "options": [
+   "$a=2,\\ b=-1,\\ c=-5$",
+   "$a=2,\\ b=1,\\ c=-5$",
+   "$a=1,\\ b=-2,\\ c=5$",
+   "$a=2,\\ b=-1,\\ c=5$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $y=2x-5\\Rightarrow 2x-y-5=0$: $a=2$, $b=-1$, $c=-5$.",
+  "stars": 2,
+  "topic": "Standard form",
+  "hint": "Bring every term to the left side.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q03",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which point lies on the line $3x-2y=6$?",
+  "options": [
+   "(0, 3)",
+   "(4, 2)",
+   "(2, 0)",
+   "(1, 1)"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $3(2)-2(0)=6$ ✓. The others give $-6$, $8$ and $1$.",
+  "stars": 3,
+  "topic": "Solution as a point",
+  "hint": "Substitute each pair.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q04",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The slope of the line through $(-2, 3)$ and $(4, -6)$ is",
+  "options": [
+   "$\\tfrac32$",
+   "$-\\tfrac32$",
+   "$-\\tfrac23$",
+   "$\\tfrac23$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $m=\\dfrac{-6-3}{4-(-2)}=\\dfrac{-9}{6}=-\\dfrac32$.",
+  "stars": 3,
+  "topic": "Slope from two points",
+  "hint": "Rise over run, same point first on top and bottom.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q05",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The slope of the line $x=-4$ is",
+  "options": [
+   "0",
+   "$-4$",
+   "undefined",
+   "1"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $x=-4$ is vertical: the run between any two of its points is 0, so the slope is undefined.",
+  "stars": 2,
+  "topic": "Kinds of slope",
+  "hint": "Is the line horizontal or vertical?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q06",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The line $5x+2y=10$ meets the y-axis at",
+  "options": [
+   "(2, 0)",
+   "(0, 5)",
+   "(0, 10)",
+   "(5, 0)"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Put $x=0$: $2y=10$, $y=5$, the point (0, 5).",
+  "stars": 2,
+  "topic": "Intercepts",
+  "hint": "On the y-axis, which coordinate is 0?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q07",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The pair $2x-3y=5$ and $6x-9y=12$ has",
+  "options": [
+   "a unique solution",
+   "infinitely many solutions",
+   "no solution",
+   "exactly two solutions"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\tfrac{a_1}{a_2}=\\tfrac13$, $\\tfrac{b_1}{b_2}=\\tfrac13$, $\\tfrac{c_1}{c_2}=\\tfrac5{12}$: the first two are equal, the third differs, so the lines are parallel: no solution.",
+  "stars": 3,
+  "topic": "Ratio test",
+  "hint": "Compare all three ratios.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q08",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "If $(1, 2)$ is a solution of $kx+3y=10$, then $k$ is",
+  "options": [
+   "4",
+   "7",
+   "10",
+   "$-4$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $k(1)+3(2)=10\\Rightarrow k=4$.",
+  "stars": 2,
+  "topic": "Unknown coefficient",
+  "hint": "Substitute $x=1$, $y=2$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q09",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "For which $p$ are $2x+py=5$ and $4x+6y=10$ the same line?",
+  "options": [
+   "6",
+   "12",
+   "1.5",
+   "3"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Need $\\tfrac24=\\tfrac p6=\\tfrac5{10}$, so $\\tfrac p6=\\tfrac12$ and $p=3$.",
+  "stars": 2,
+  "topic": "Coincident lines",
+  "hint": "All three ratios must be equal.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q10",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The graph of $4x-7y=0$ passes through the origin.<br>**Reason (R):** When $c=0$, the pair $(0, 0)$ satisfies $ax+by+c=0$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true and R is exactly why A holds: $4(0)-7(0)=0$.",
+  "stars": 2,
+  "topic": "Lines through the origin",
+  "hint": "Put x = 0, y = 0 into the equation.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q11",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The pair $x+y=5$ and $2x+2y=10$ has exactly one solution.<br>**Reason (R):** If $\\tfrac{a_1}{a_2}=\\tfrac{b_1}{b_2}=\\tfrac{c_1}{c_2}$, the two equations represent coincident lines.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** All three ratios are $\\tfrac12$, so the lines coincide and there are infinitely many solutions: A is false. R is a true rule.",
+  "stars": 2,
+  "topic": "Ratio test",
+  "hint": "Work out the three ratios first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q12",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The lines $y=2x+3$ and $y=2x-5$ never meet.<br>**Reason (R):** Every line has a y-intercept.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true: equal slopes, different intercepts, so the lines are parallel. R is false: a vertical line such as $x=4$ never meets the y-axis.",
+  "stars": 1,
+  "topic": "Parallel lines",
+  "hint": "Think of a vertical line.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q13",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Write $\\dfrac x4-\\dfrac y3=2$ in the form $ax+by+c=0$ with whole-number coefficients, and state $a$, $b$, $c$.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $\\dfrac x4-\\dfrac y3=2$.<br>**To find:** the standard form and $a$, $b$, $c$.\n\nMultiply every term by <u>12, the LCM of 4 and 3</u>:\n$$3x-4y=24$$\n$$3x-4y-24=0$$\n$$\\boxed{a=3,\\ b=-4,\\ c=-24}$$\n\n:::tip Your answer must contain\n- every term multiplied, including the 2\n- the signs of $b$ and $c$\n:::\n\n**Marks are lost for:** multiplying only the fractions and leaving $c=-2$.",
+  "scheme": [
+   {
+    "step": "Multiply by 12: $3x-4y=24$",
+    "marks": 1
+   },
+   {
+    "step": "$a=3$, $b=-4$, $c=-24$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Standard form",
+  "hint": "Multiply by the LCM of the denominators.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q14",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Find two solutions of $4x-3y=12$ that lie in different quadrants, and name the quadrants.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $4x-3y=12$.<br>**To find:** two solutions in different quadrants.\n\nChoose $x$, then solve for $y$:\n- $x=6$: $24-3y=12$, $y=4$. <mark>(6, 4) in Quadrant I.</mark>\n- $x=-3$: $-12-3y=12$, $y=-8$. (−3, −8) in Quadrant III.\n\n$$\\boxed{(6, 4)\\ \\text{(I)},\\quad (-3, -8)\\ \\text{(III)}}$$\n\n:::tip Your answer must contain\n- a check of each pair in the equation\n- the quadrant named for each point\n:::\n\n**Marks are lost for:** choosing an intercept such as (0, −4), which lies on an axis, not in a quadrant.",
+  "scheme": [
+   {
+    "step": "One correct solution with its quadrant",
+    "marks": 1
+   },
+   {
+    "step": "A second, in a different quadrant",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Solutions in quadrants",
+  "hint": "Pick a large positive x, then a negative x.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q15",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The point $(3, -2)$ satisfies both $2x+my=12$ and $nx-y=11$. Find $m$ and $n$.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $(3, -2)$ satisfies both equations.<br>**To find:** $m$, $n$.\n\n<u>Substitute</u> $x=3$, $y=-2$:\n$$6-2m=12\\Rightarrow m=-3$$\n$$3n+2=11\\Rightarrow n=3$$\n$$\\boxed{m=-3,\\ n=3}$$\n\n:::tip Your answer must contain\n- both substitutions written out\n- the sign of $-2y$ handled correctly\n:::\n\n**Marks are lost for:** writing $-y=-2$ instead of $-(-2)=+2$.",
+  "scheme": [
+   {
+    "step": "$6-2m=12$, $m=-3$",
+    "marks": 1
+   },
+   {
+    "step": "$3n+2=11$, $n=3$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Unknown coefficients",
+  "hint": "A solution makes both sides equal.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q16",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A ramp rises 0.9 m over a horizontal run of 7.2 m. Find its slope. Does it meet a guideline of 1 in 12? If not, how long a run is needed?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** rise 0.9 m, run 7.2 m, guideline $\\tfrac1{12}$.<br>**To find:** slope; the run needed.\n\n$$\\text{slope}=\\frac{\\text{rise}}{\\text{run}}=\\frac{0.9}{7.2}=0.125=\\frac18$$\n$\\tfrac18>\\tfrac1{12}$, so the ramp is <mark>too steep</mark>. Run needed $=12\\times0.9$:\n$$\\boxed{10.8\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- <u>rise over run</u> with the numbers\n- a comparison with $\\tfrac1{12}$\n:::\n\n**Marks are lost for:** dividing the run by the rise (slope 8).",
+  "scheme": [
+   {
+    "step": "Slope $=\\tfrac{0.9}{7.2}=\\tfrac18$",
+    "marks": 1
+   },
+   {
+    "step": "Too steep; run $10.8$ m",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Slope as rise over run",
+  "hint": "Which is the rise and which the run?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q17",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Show that the lines $y=3x-2$ and $6x-2y+7=0$ are parallel.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $y=3x-2$ and $6x-2y+7=0$.<br>**To prove:** the lines are parallel.\n\nRewrite the second: $2y=6x+7$, so\n$$y=3x+3.5$$\nBoth have <u>slope 3</u> but different y-intercepts ($-2$ and $3.5$), so <mark>they never meet: parallel</mark>.\n\n:::tip Your answer must contain\n- the second equation in $y=mx+d$ form\n- equal slopes **and** different intercepts\n:::\n\n**Marks are lost for:** saying \"same slope\" without checking that the intercepts differ (they could be the same line).",
+  "scheme": [
+   {
+    "step": "$y=3x+3.5$",
+    "marks": 1
+   },
+   {
+    "step": "Same slope, different intercepts: parallel",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Parallel lines",
+  "hint": "Put the second line in the form y = mx + d.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q18",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Solve by substitution: $x+3y=13$ and $4x-5y=1$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** $x+3y=13$ … (1), $4x-5y=1$ … (2).<br>**To find:** $x$, $y$.\n\nFrom (1): <u>$x=13-3y$</u>. Substitute in (2):\n$$4(13-3y)-5y=1$$\n$$52-17y=1\\Rightarrow y=3$$\nBack in (1): $x=13-9=4$.\n\n**Check:** $4+9=13$ ✓; $16-15=1$ ✓\n$$\\boxed{x=4,\\ y=3}$$\n\n:::tip Your answer must contain\n- one unknown expressed from one equation\n- the substitution into the **other** equation\n- a check in both\n:::\n\n**Marks are lost for:** substituting back into the same equation (it gives $13=13$ and no answer).",
+  "scheme": [
+   {
+    "step": "$x=13-3y$ substituted into (2)",
+    "marks": 1
+   },
+   {
+    "step": "$y=3$",
+    "marks": 1
+   },
+   {
+    "step": "$x=4$ with a check",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Substitution method",
+  "hint": "Free x from the first equation.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q19",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The incomes of two people are in the ratio 7 : 5 and their spending in the ratio 3 : 2. Each saves ₹4000 a month. Find their monthly incomes.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Given:** incomes $7x$, $5x$; spending $3y$, $2y$; each saves ₹4000.<br>**To find:** the incomes.\n\nSaving = income − spending:\n$$7x-3y=4000\\ \\dots(1)$$\n$$5x-2y=4000\\ \\dots(2)$$\n<u>Match y:</u> (1) × 2 and (2) × 3:\n$$14x-6y=8000$$\n$$15x-6y=12000$$\nSubtract: $x=4000$; then $28000-3y=4000$, $y=8000$.\n\n**Check:** spending ₹24 000 and ₹16 000, ratio 3 : 2 ✓\n$$\\boxed{\\text{₹28 000 and ₹20 000}}$$\n\n:::tip Your answer must contain\n- incomes and spending written with the ratio parts\n- the elimination step\n- the incomes (not just $x$) as the answer\n:::\n\n**Marks are lost for:** stopping at $x=4000$ and calling it the income.",
+  "scheme": [
+   {
+    "step": "Two equations $7x-3y=4000$, $5x-2y=4000$",
+    "marks": 1
+   },
+   {
+    "step": "Elimination: $x=4000$, $y=8000$",
+    "marks": 1
+   },
+   {
+    "step": "Incomes ₹28 000 and ₹20 000",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Elimination method",
+  "hint": "Let the incomes be 7x and 5x.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q20",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A taxi charges a fixed amount plus a rate per km. An 8 km ride costs ₹164 and a 14 km ride ₹254. Find the fixed charge and the rate, and the fare for 20 km.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** 8 km for ₹164, 14 km for ₹254.<br>**To find:** fixed charge, rate, fare for 20 km.\n\nLet the fixed charge be ₹$x$ and the rate ₹$y$ per km:\n$$x+8y=164,\\qquad x+14y=254$$\nSubtract: $6y=90$, <u>$y=15$</u>; then $x=164-120=44$.\n\nFare for 20 km $=44+15\\times20$:\n$$\\boxed{\\text{fixed ₹44, ₹15 per km, 20 km: ₹344}}$$\n\n:::tip Your answer must contain\n- what $x$ and $y$ stand for\n- the subtraction that removes $x$\n:::\n\n**Marks are lost for:** multiplying the fixed charge by the distance.",
+  "scheme": [
+   {
+    "step": "$x+8y=164$, $x+14y=254$",
+    "marks": 1
+   },
+   {
+    "step": "$y=15$, $x=44$",
+    "marks": 1
+   },
+   {
+    "step": "Fare ₹344",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Framing and solving a pair",
+  "hint": "The fixed charge is paid once, whatever the distance.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q21",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A fraction becomes $\\tfrac23$ when 1 is added to both its numerator and denominator, and $\\tfrac12$ when 2 is subtracted from both. Find the fraction.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** $\\dfrac{x+1}{y+1}=\\dfrac23$ and $\\dfrac{x-2}{y-2}=\\dfrac12$, where the fraction is $\\tfrac xy$.<br>**To find:** $\\tfrac xy$.\n\n<u>Cross-multiply</u>:\n$$3x+3=2y+2\\Rightarrow 3x-2y=-1$$\n$$2x-4=y-2\\Rightarrow y=2x-2$$\nSubstitute: $3x-4x+4=-1$, $x=5$, $y=8$.\n\n**Check:** $\\tfrac69=\\tfrac23$ ✓, $\\tfrac36=\\tfrac12$ ✓\n$$\\boxed{\\tfrac58}$$\n\n:::tip Your answer must contain\n- both conditions as linear equations\n- the check in the original fractions\n:::\n\n**Marks are lost for:** adding 1 to the numerator only.",
+  "scheme": [
+   {
+    "step": "$3x-2y=-1$ and $2x-y=2$",
+    "marks": 1
+   },
+   {
+    "step": "Solve: $x=5$, $y=8$",
+    "marks": 1
+   },
+   {
+    "step": "Fraction $\\tfrac58$, checked",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Fraction problems",
+  "hint": "Let the fraction be x/y and cross-multiply each condition.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q22",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Use the ratios $\\tfrac{a_1}{a_2}$, $\\tfrac{b_1}{b_2}$, $\\tfrac{c_1}{c_2}$ to say whether each pair intersects, is parallel or coincides. (i) $2x-5y+4=0$, $6x-15y+12=0$ (ii) $3x+4y-2=0$, $9x+12y+5=0$ (iii) $x-2y+1=0$, $2x+y-8=0$; for (iii) also find the solution.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**(i)** $\\tfrac26=\\tfrac{-5}{-15}=\\tfrac4{12}=\\tfrac13$: all equal, <u>coincident</u>, infinitely many solutions.\n\n**(ii)** $\\tfrac39=\\tfrac4{12}=\\tfrac13$ but $\\tfrac{-2}{5}\\ne\\tfrac13$: <u>parallel</u>, no solution.\n\n**(iii)** $\\tfrac12\\ne\\tfrac{-2}{1}$: <u>intersecting</u>, one solution. From the first, $x=2y-1$; then $2(2y-1)+y=8$, $5y=10$, $y=2$, $x=3$:\n$$\\boxed{(3, 2)}$$\n<mark>Check: $3-4+1=0$ ✓, $6+2-8=0$ ✓.</mark>\n\n:::tip Your answer must contain\n- all three ratios for each pair\n- the conclusion in words (intersect, parallel, coincide)\n:::\n\n**Marks are lost for:** stopping after $\\tfrac{a_1}{a_2}=\\tfrac{b_1}{b_2}$ without comparing $\\tfrac{c_1}{c_2}$.",
+  "scheme": [
+   {
+    "step": "(i) coincident",
+    "marks": 1
+   },
+   {
+    "step": "(ii) parallel",
+    "marks": 1
+   },
+   {
+    "step": "(iii) intersecting, solution (3, 2)",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Ratio test",
+  "hint": "Work out all three ratios before deciding.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q23",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Solve graphically: $2x+y=8$ and $x-y=1$. Find the vertices of the triangle these lines make with the x-axis, and its area.",
+  "model_answer": "*How much to write: two tables, one graph, 4 lines · 8 minutes.*\n\n**Given:** $2x+y=8$, $x-y=1$.<br>**To find:** the solution; the triangle with the x-axis and its area.\n\n**Points:** $2x+y=8$: (0, 8), (4, 0), (3, 2).<br>$x-y=1$: (1, 0), (3, 2), (5, 4).\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 214\" role=\"img\" aria-label=\"Graph of 2x + y = 8 and x − y = 1 crossing at (3, 2), with the triangle they make with the x-axis shaded\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,170 H292 M40,209 V24\" stroke-width=\"1\"/><path d=\"M286,166 L292,170 L286,174 M36,30 L40,24 L44,30\" stroke-width=\"1\"/><path d=\"M80,167 V173\" stroke-width=\"1\"/><path d=\"M120,167 V173\" stroke-width=\"1\"/><path d=\"M160,167 V173\" stroke-width=\"1\"/><path d=\"M200,167 V173\" stroke-width=\"1\"/><path d=\"M240,167 V173\" stroke-width=\"1\"/><path d=\"M37,144 H43\" stroke-width=\"1\"/><path d=\"M37,118 H43\" stroke-width=\"1\"/><path d=\"M37,92 H43\" stroke-width=\"1\"/><path d=\"M37,66 H43\" stroke-width=\"1\"/><path d=\"M37,40 H43\" stroke-width=\"1\"/><path d=\"M96,35 L224,201\" class=\"u\" stroke-width=\"2\"/><path d=\"M48,191 L272,45\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M200,170 L80,170 L160,118 Z\" fill=\"#E0B400\" fill-opacity=\"0.18\" stroke=\"none\"/><circle cx=\"200\" cy=\"170\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"80\" cy=\"170\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"160\" cy=\"118\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"288\" y=\"184\" font-size=\"11\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"50\" y=\"28\" font-size=\"11\" text-anchor=\"start\" font-style=\"italic\">y</text><text x=\"80\" y=\"184\" font-size=\"10\" text-anchor=\"middle\">1</text><text x=\"120\" y=\"184\" font-size=\"10\" text-anchor=\"middle\">2</text><text x=\"160\" y=\"184\" font-size=\"10\" text-anchor=\"middle\">3</text><text x=\"200\" y=\"184\" font-size=\"10\" text-anchor=\"middle\">4</text><text x=\"240\" y=\"184\" font-size=\"10\" text-anchor=\"middle\">5</text><text x=\"30\" y=\"148\" font-size=\"10\" text-anchor=\"middle\">1</text><text x=\"30\" y=\"122\" font-size=\"10\" text-anchor=\"middle\">2</text><text x=\"30\" y=\"96\" font-size=\"10\" text-anchor=\"middle\">3</text><text x=\"30\" y=\"70\" font-size=\"10\" text-anchor=\"middle\">4</text><text x=\"30\" y=\"44\" font-size=\"10\" text-anchor=\"middle\">5</text><text x=\"172\" y=\"112\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\">(3, 2)</text><text x=\"206\" y=\"162\" font-size=\"11\" text-anchor=\"start\">(4, 0)</text><text x=\"74\" y=\"162\" font-size=\"11\" text-anchor=\"end\">(1, 0)</text><text x=\"136\" y=\"58\" font-size=\"11\" text-anchor=\"start\" class=\"uf\">2x + y = 8</text><text x=\"220\" y=\"50\" font-size=\"11\" text-anchor=\"end\">x − y = 1</text></g></svg><figcaption>The lines cross at (3, 2); with the x-axis they make the shaded triangle.</figcaption></figure>\n\nThe lines <u>intersect</u> at <mark>(3, 2)</mark>: check $6+2=8$ ✓, $3-2=1$ ✓.\n\nx-intercepts: $2x+y=8$ at (4, 0); $x-y=1$ at (1, 0). Triangle with vertices (1, 0), (4, 0), (3, 2): base 3, height 2,\n$$\\text{area}=\\tfrac12\\times3\\times2$$\n$$\\boxed{x=3,\\ y=2;\\ \\text{area }3\\text{ sq units}}$$\n\n:::tip Your answer must contain\n- a table of at least two points for each line\n- both lines drawn and labelled with their equations\n- the crossing point checked in both equations\n:::\n\n**Marks are lost for:** an unlabelled graph, or taking the height as 3 (the x-coordinate of the crossing).",
+  "scheme": [
+   {
+    "step": "Tables of points for both lines",
+    "marks": 1
+   },
+   {
+    "step": "Both lines drawn and labelled",
+    "marks": 1
+   },
+   {
+    "step": "Solution (3, 2), checked",
+    "marks": 1
+   },
+   {
+    "step": "Vertices (1, 0), (4, 0), (3, 2)",
+    "marks": 1
+   },
+   {
+    "step": "Area 3 square units",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Graphical method",
+  "hint": "Get the x-intercept of each line first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q24",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Plan A costs ₹70 a month plus ₹0.20 a minute; Plan B costs ₹30 a month plus ₹0.45 a minute. (i) Write the cost $y$ of each for $x$ minutes. (ii) Find when they cost the same, and that cost. (iii) Which is cheaper for 100 minutes, and for 250 minutes? (iv) What do the slope and the y-intercept of each line mean?",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\n**Given:** A: ₹70 + ₹0.20 per minute; B: ₹30 + ₹0.45 per minute.<br>**To find:** equations, break-even point, cheaper plan, meanings.\n\n**(i)** $y=70+0.2x$ (A), $y=30+0.45x$ (B).\n\n**(ii)** Equal costs: $70+0.2x=30+0.45x$, $40=0.25x$:\n$$\\boxed{x=160\\ \\text{minutes, ₹102}}$$\nThis is the <u>break-even point</u> where the lines cross.\n\n**(iii)** 100 min: A ₹90, B ₹75, <mark>B cheaper</mark>. 250 min: A ₹120, B ₹142.50, A cheaper. (Below 160 minutes B wins; above it, A.)\n\n**(iv)** The <u>y-intercept</u> is the fixed monthly fee (paid even with no calls); the <u>slope</u> is the rate in ₹ per minute. B's steeper line starts lower and overtakes A at 160 minutes.\n\n:::tip Your answer must contain\n- both equations with $x$ and $y$ defined\n- the equal-cost equation solved\n- the costs at 100 and 250 minutes\n- meanings of slope and intercept in rupees and minutes\n:::\n\n**Marks are lost for:** comparing the per-minute rates alone (\"A is always cheaper\").",
+  "scheme": [
+   {
+    "step": "Both equations",
+    "marks": 1
+   },
+   {
+    "step": "$70+0.2x=30+0.45x$",
+    "marks": 1
+   },
+   {
+    "step": "$x=160$, cost ₹102",
+    "marks": 1
+   },
+   {
+    "step": "Cheaper plan at 100 and at 250 minutes",
+    "marks": 1
+   },
+   {
+    "step": "Slope = rate, intercept = fixed fee",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Lines in daily life",
+  "hint": "The fee is the starting cost; the rate is the cost of each extra minute.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q25",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Robot 1 starts at the origin and repeats 2 units right, then 3 units up. Robot 2 starts at (5, 0) and repeats 1 unit right, then 3 units up. (i) Find the line on which each robot's corners lie. (ii) Where do the lines meet? Show that this point is a corner of both paths. (iii) Robot 3 starts at (0, 4) and moves like Robot 1. Can it ever meet Robot 1's line? Explain.",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\n**Given:** the moves and starting points.<br>**To find:** the lines, the meeting point, and whether Robot 3 meets Robot 1.\n\n**(i)** Robot 1: slope $\\tfrac{\\text{rise}}{\\text{run}}=\\tfrac32$ through (0, 0): $y=1.5x$. Robot 2: slope 3 through (5, 0): $y=3(x-5)=3x-15$.\n\n**(ii)** $1.5x=3x-15$, $1.5x=15$, $x=10$, $y=15$:\n$$\\boxed{(10, 15)}$$\nRobot 1's corners are $(2k, 3k)$: $k=5$ gives (10, 15). Robot 2's corners are $(5+j, 3j)$: $j=5$ gives (10, 15). <mark>It is a corner of both paths.</mark>\n\n**(iii)** Robot 3's corners lie on $y=1.5x+4$: <u>same slope</u> 1.5, different intercept (4, not 0). The lines are <u>parallel</u> and never meet.\n\n:::tip Your answer must contain\n- slope as rise over run for each robot\n- the meeting point checked as a corner of both paths\n- \"same slope, different intercept, so parallel\"\n:::\n\n**Marks are lost for:** writing slope $\\tfrac23$ (run over rise).",
+  "scheme": [
+   {
+    "step": "$y=1.5x$",
+    "marks": 1
+   },
+   {
+    "step": "$y=3x-15$",
+    "marks": 1
+   },
+   {
+    "step": "Meet at (10, 15)",
+    "marks": 1
+   },
+   {
+    "step": "Corner of both paths shown",
+    "marks": 1
+   },
+   {
+    "step": "Robot 3: parallel, never meets",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "First principles: lines from repeated steps",
+  "hint": "Each repeat adds the same rise for the same run.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q26",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Two tanks.** Tank A holds water 20 cm deep and is being filled so that its level rises 3 cm every minute. At the same moment Tank B, 80 cm deep, starts draining so that its level falls 2 cm every minute.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the water level $y$ (cm) of each tank after $x$ minutes.",
+    "marks": 1,
+    "model_answer": "Tank A: $y=20+3x$. Tank B: $y=80-2x$.",
+    "scheme": [
+     {
+      "step": "Both equations",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "After how many minutes are the levels equal, and at what level?",
+    "marks": 1,
+    "model_answer": "$20+3x=80-2x$, $5x=60$, $x=12$ minutes, level 56 cm.",
+    "scheme": [
+     {
+      "step": "12 minutes, 56 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "What do the signs of the two slopes tell you? **OR** When is Tank B empty, and what is Tank A's level then?",
+    "marks": 2,
+    "model_answer": "Slope +3: A rises 3 cm each minute; slope −2: B falls 2 cm each minute.<br>**OR:** $80-2x=0$ at $x=40$ minutes; Tank A is then at $20+120=140$ cm.",
+    "scheme": [
+     {
+      "step": "+3: rising 3 cm/min (OR: B empty at 40 min)",
+      "marks": 1
+     },
+     {
+      "step": "−2: falling 2 cm/min (OR: A at 140 cm)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** Level = start + rate × time: <u>$y=20+3x$</u> (A), <u>$y=80-2x$</u> (B).\n\n**(ii)** Equal levels: $20+3x=80-2x$, $5x=60$:\n$$\\boxed{x=12\\ \\text{min, level }56\\ \\text{cm}}$$\n\n**(iii)** <mark>The slope is the rate of change:</mark> +3 means A rises 3 cm a minute, −2 means B falls 2 cm a minute.<br>**OR:** B is empty when $80-2x=0$, at 40 minutes; A is then at 140 cm.\n\n:::tip Your answer must contain\n- the starting level as the y-intercept\n- the crossing found from equal levels\n:::\n\n**Marks are lost for:** writing $y=80+2x$ for a draining tank.",
+  "stars": 1,
+  "topic": "Two lines in a story",
+  "hint": "Start level + (change per minute) × minutes.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-13-q27",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Museum tickets.** A museum charges one price for adults and another for children. A family of 2 adults and 3 children pays ₹540. Another family of 3 adults and 1 child pays ₹530.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Frame the pair of equations, with ₹x for an adult ticket and ₹y for a child ticket.",
+    "marks": 1,
+    "model_answer": "$2x+3y=540$ and $3x+y=530$.",
+    "scheme": [
+     {
+      "step": "Both equations",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Is $x=130$, $y=90$ a solution of the pair? Give a reason.",
+    "marks": 1,
+    "model_answer": "No: $3(130)+90=480\\ne530$ (and $2(130)+3(90)=530\\ne540$).",
+    "scheme": [
+     {
+      "step": "No, with a substitution that fails",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Solve the pair and find what 4 adults and 5 children pay. **OR** One day 200 visitors paid ₹24 400 in all. How many were adults?",
+    "marks": 2,
+    "model_answer": "From the second, $y=530-3x$; $2x+1590-9x=540$, $x=150$, $y=80$. 4 adults and 5 children: $600+400=$ ₹1000.<br>**OR:** $a+c=200$, $150a+80c=24400$: $150a+16000-80a=24400$, $70a=8400$, $a=120$ adults.",
+    "scheme": [
+     {
+      "step": "$x=150$, $y=80$ (OR: the pair for 200 visitors)",
+      "marks": 1
+     },
+     {
+      "step": "₹1000 (OR: 120 adults)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** Let ₹$x$ = one adult ticket, ₹$y$ = one child ticket: <u>$2x+3y=540$, $3x+y=530$</u>.\n\n**(ii)** No: $3(130)+90=480\\ne530$. A solution must satisfy **both** equations.\n\n**(iii)** Substitute $y=530-3x$: $2x+3(530-3x)=540$, $-7x=-1050$, $x=150$, $y=80$.\n$$\\boxed{\\text{adult ₹150, child ₹80}}$$\n4 adults and 5 children pay $600+400=$ ₹1000.\n**OR:** $a+c=200$, $150a+80c=24400$ give $70a=8400$, <mark>$a=120$ adults</mark>.\n\n:::tip Your answer must contain\n- what $x$ and $y$ stand for\n- a check in both equations\n:::\n\n**Marks are lost for:** swapping the adult and child counts between the two families.",
+  "stars": 2,
+  "topic": "Framing and solving a pair",
+  "hint": "One equation per family.",
+  "label": "NCERT-based"
+ }
+]
