@@ -264,6 +264,14 @@ row: Examples | bacteria | Amoeba, Euglena
 row: Disease | cholera, TB | malaria
 ```
 
+```ng-video
+id: video-paramecium
+title: Paramecium: The White Rat of Ciliates
+youtube: https://www.youtube.com/watch?v=KLi5bl-gdeQ
+channel: Journey to the Microcosmos
+note: Real microscope footage of a protist at work. Afterwards, draw a Paramecium on paper and label the cilia, the oral groove, a food vacuole and the contractile vacuole from memory.
+```
+
 ```ng-fill
 id: protista-check
 title: Quick check: which protist?
@@ -553,6 +561,15 @@ title: Seven ranks, top to bottom
 trick: **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup
 meaning: **K**ingdom, **P**hylum, **C**lass, **O**rder, **F**amily, **G**enus, **S**pecies.
 prompt: List the seven ranks of classification from the largest to the smallest.
+```
+
+```ng-video
+id: video-taxonomy
+title: Taxonomy: Life's Filing System - Crash Course Biology #19
+youtube: https://www.youtube.com/watch?v=F38BmgPcZ_I
+channel: CrashCourse
+audience: admin
+note: Goes beyond Class 9 (three domains, cladistics). On paper, write the seven ranks for a tiger and for a mango tree side by side.
 ```
 
 ```ng-fill

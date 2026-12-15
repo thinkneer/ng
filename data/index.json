@@ -2213,6 +2213,7 @@
                         "steps": 2,
                         "draw": 2,
                         "compare": 3,
+                        "video": 1,
                         "mnemonic": 3
                       },
                       "words": 5160,
@@ -6903,11 +6904,52 @@
                       "number": 4,
                       "title": "ऐसी भी बातें होती हैं",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · व्यक्तित्व के गुण · हाथ के मुहावरे (व्याकरण) · कभी-कभी 5 अंक का डायरी या अनुच्छेद (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "यतींद्र मिश्र · लता मंगेशकर से साक्षात्कार · पिता का अनुशासन और स्वाभिमान · संघर्ष · मेडल का सपना · माइक की ओर दबे पाँव · पर्व · नौशाद साहब · टूटा तार · नाम रह जाता है · हाथ के मुहावरे",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 4,
+                        "mnemonic": 4,
+                        "fill": 10,
+                        "explain": 4,
+                        "video": 2,
+                        "numerical": 2,
+                        "figure": 1,
+                        "draw": 1,
+                        "graph": 1
+                      },
+                      "words": 4806,
+                      "read_minutes": 19,
+                      "book": {
+                        "file": "ihga104",
+                        "pages": [
+                          2,
+                          12
+                        ],
+                        "drop": [
+                          "ऐसी भी बातें होती हैं",
+                          "गंगा",
+                          "ऐसी भी बाऐसी"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 11,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-05",
@@ -7023,10 +7065,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 12
               },
               "exam_mode": null
