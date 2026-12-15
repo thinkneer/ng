@@ -64,6 +64,12 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-04 (Early Humans and Beginning of Civilisation, iest104 from ncert.nic.in, 34 pages): a history chapter that spans three million years reads best with **one question (what changed lives most, and how do we know?)** and a **scale device** early: the one-day history clock (writing in the last 2 minutes) made "99 % before writing" concrete and became an `ng-numerical`.
+- Survey chapters (four civilisations) overflow fast: first draft was 3 770 words. Write each civilisation as one or two short sections, and put one-fact paragraphs (daily life, rulers, engineering) into side notes from the start; the build warns above ~3 000 here.
+- Give history numbers too: doubling Harappan weights (1–63 from six cubes), the 365-day calendar slipping ¼ day a year, base 60's twelve divisors. Each became a quick check or a Sheets famous problem.
+- Check the book's side facts before repeating them: the Papyrus Ebers is named after its buyer, and *Homo habilis* dates are rough; write "about" and give the honest version.
+- Recipe: section anchors match case-insensitively inside earlier sentences ("Sindhu–Sarasvatī Civilisation", "Mesopotamian Civilisation" hit mid-paragraph), so anchor on the first body words after the heading. Skips work only from a real segment start ("Before", "Late Harappan", "Mesopotamian Sites", "New Kingdom"), not from merged item text.
+- 4-column `ng-compare` (aspect + 3 civilisations) WARNs at 360 px even with soft hyphens: use a 3-column `ng-fill` instead.
 - 2026-12-15 · Class 9 SST ch-03 (Atmosphere and Climate, iest103, 22 pages, 16 MB: fetched from ncert.nic.in with the Root YE bundle): a geography chapter of many small facts reads best when **one rule does most of the work**: hot → rising air → low pressure, cold → sinking → high, wind from high to low. Breezes, the monsoon and the climate graph all became the same rule at a different scale.
 - Give SST chapters numbers too: oxygen in your classroom, 10 N on every cm² (≈ 100 kg on a palm), CO₂ from a fan left on, the weight of the whole sky. They make "why don't we feel air pressure?" stick better than a definition.
 - The book's exercise built on a data table it calls representational: teach the skill with our own made-up station (labelled made-up) and put the reasoning (equable, retreating monsoon, altitude) into a case question.

@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- class-9 social-science ch-04 · 2026-12-15 05:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -91,7 +90,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-13
 - [x] maths ch-14
 - [x] social-science ch-03
-- [ ] social-science ch-04
+- [x] social-science ch-04
 - [ ] social-science ch-05 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
@@ -203,3 +202,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 02:58 UTC · Class 9 · maths ch-13 Two Variables, One Line (iemh205 from Drive, Part II, 38 pages) · new chapter: 15 sections with one canteen pair (3x + 2y = 90, x + 4y = 80) carried from one bill to the crossing point; 6 own figures (5 with pins, 2 `ng-draw`), 2 living graphs (ax + by = c sliders; two phone plans and the break-even point), `ng-derive` (m is the slope), 6 `ng-numerical`, 8 `ng-fill`, 3 `ng-explain`, 3 mnemonics, Nine Chapters discovery card + Gauss side note; Sheets (ratio-test derivation; Sunzi's chickens and rabbits; Mahāvīra's swapped prices); 27 questions, 14 cards, 19 new dictionary terms (29 links), 4 timeline events; recipe iemh205 15/15 sections · next: maths ch-14 Surface Area and Volume (iemh206)
 - 2026-12-15 03:59 UTC · Class 9 · maths ch-14 Math of Space: Surface Area and Volume (last Maths chapter) · new chapter: 16 sections, 8 own figures (5 with pins, 4 `ng-draw`), best-can and k/k²/k³ living graphs, Sheets (cone CSA two ways; least-metal can; Kepler's oranges), 27 questions, 14 cards, 19 new dictionary terms + 1 sense, 3 timeline events, recipe iemh206 16/16 · next: Class 9 social-science ch-03
 - 2026-12-15 05:00 UTC · Class 9 · social-science ch-03 Atmosphere and Climate (iest103 from ncert.nic.in; over Drive's 10 MB limit) · new chapter: 15 sections, own pie / layers / zones / breeze / climate-graph figures with pins + 4 `ng-draw`, wind and monsoon `ng-steps`, living temperature-vs-height graph, 4 `ng-numerical`, 4 discovery cards, Sheets page (weight of the sky; Torricelli's mercury vs water), 26 questions, 14 cards, 20 new dictionary terms + 7 senses, 3 timeline events, recipe iest103 15/15 sections · next: Class 9 social-science ch-04 Early Humans (iest104)
+- 2026-12-15 06:00 UTC · Class 9 · social-science ch-04 Early Humans and Beginning of Civilisation (iest104 from ncert.nic.in, 34 pages) · new chapter: 18 sections, 5 own figures with pins (3 `ng-draw`), 2 `ng-steps`, 3 `ng-numerical` (history clock, doubling weights, calendar slip), 4 mnemonics, 3 discovery cards, Sheets (Harappan weight box; cracking a script from two names), 28 questions, 14 cards, 20 new dictionary terms + 1 sense, 3 timeline events, recipe iest104 17/17 sections · next: Class 9 social-science ch-05 State and Society up to 1000 CE (iest105)
