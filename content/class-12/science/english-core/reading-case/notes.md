@@ -144,12 +144,14 @@ The questions on this passage are in **Practice**.
 
 (2) The results are summarised in the table below.
 
-| Class | Average screen time (hours/day) | Average sleep (hours/night) | Students using a screen after 11 p.m. (%) |
-|---|---|---|---|
-| 9 | 2.4 | 8.1 | 18 |
-| 10 | 3.1 | 7.6 | 31 |
-| 11 | 4.2 | 6.9 | 52 |
-| 12 | 4.6 | 6.4 | 64 |
+| Class | Screen (h/day) | Sleep (h/night) |
+|---|---|---|
+| 9 | 2.4 | 8.1 |
+| 10 | 3.1 | 7.6 |
+| 11 | 4.2 | 6.9 |
+| 12 | 4.6 | 6.4 |
+
+Students using a screen after 11 p.m.: Class 9, 18% · Class 10, 31% · Class 11, 52% · Class 12, 64%.
 
 (3) The pattern was clear in both directions. Average screen time almost doubled from Class 9 to Class 12, while average sleep fell by 1.7 hours over the same span. The sharpest change in both measures came between Classes 10 and 11, the year in which most students receive their own smartphone and begin preparing for competitive examinations. The share of students using a screen after 11 p.m. rose from fewer than one in five in Class 9 to nearly two-thirds in Class 12.
 

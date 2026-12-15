@@ -14,8 +14,8 @@ Stars are estimates of how often each item type appears in Q2: ★★★ every y
 
 ## Must-know lines and definitions
 
-- **Q2:** case-based or factual passage, about 300–350 words, with a table/chart/graph; about 8–10 items; 10 marks.
-- **Time:** 12–15 minutes, straight after Q1.
+- **Q2 passage:** case-based or factual passage, about 300–350 words, with a table/chart/graph; about 8–10 items; 10 marks.
+- **Time for Q2:** 12–15 minutes, straight after Q1.
 - **Three layers:** factual introduction, visual, interpretation and conclusion.
 - **Visual first:** title, headings, units, largest and smallest, trend, footnotes.
 - **Data answer rule:** always quote the figure with its unit.

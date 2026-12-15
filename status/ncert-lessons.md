@@ -76,6 +76,10 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 34 were folded into Lessons on 15 Dec 2026 (run 35). Next condense at run 43 or 40 lines._
+- 2026-12-15 · Class 12 English reading-case bank (3 → 25): a 10-mark data passage fits the SQP as **6 × 1 + 2 × 2** items; put the whole passage and table **in the case stem**, so a fixed paper is self-contained, and say the figures are invented for practice.
+- Tables inside `:::skeleton` boxes are narrower than the page: 4 columns overflow at 360 px even with short headers; keep 3 and move the fourth column into a one-line sentence.
+- Rotate the right option across MCQ parts (all-A answers were the first draft's slip); compute every share and percentage-point change with python3 before writing the passage that states it.
+- Data items that teach a skill: percentage points vs relative change, outlier with a reason, self-selected sample, correlation vs cause. Each 2-mark answer: claim + figures; the scheme splits them 1 + 1.
 - 2026-12-15 · Class 9 SST ch-10 (Oceans and Life, iest201, first Part 2 chapter): a geography chapter of facts needed **one physical number to carry it**: tsunami speed √(g·d) made the warning system make sense (jet speed in deep water, about two hours across the Bay of Bengal), so it became the numerical, the Sheets problem and the case.
 - A **tide-window graph** (water depth = mean + half-range × cos, against a flat "depth the ship needs" line) turned the book's VLCC and port paragraphs into something to play with; neap/spring/Khambhat presets show why big ranges matter.
 - **Estimate-then-explain** works for SST: coastline × 200 NM overshoots India's EEZ by about 2×, and the reasons (wiggly coast, neighbours, curves) teach the zones better than the definition.

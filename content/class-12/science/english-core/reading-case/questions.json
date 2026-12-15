@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "method",
     "stem": "If a chart shows that a figure rose from 48% to 60%, the correct way to describe the change is",
-    "options": ["it rose by 12", "it rose by 12 percentage points", "it rose by 60%", "it doubled"],
+    "options": [
+      "it rose by 12",
+      "it rose by 12 percentage points",
+      "it rose by 60%",
+      "it doubled"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** Percentage figures change in percentage points; 'by 12' or 'by 60%' is wrong."
+    "model_answer": "**(b)** Percentage figures change in percentage points; 'by 12' or 'by 60%' is wrong.",
+    "hint": "A change in a percentage is measured in percentage points."
   },
   {
     "id": "eng-rc-q02",
@@ -28,7 +34,8 @@
       "Banning phones will make students sleep eight hours"
     ],
     "answer": "B",
-    "model_answer": "**(b)** A survey shows correlation within its sample, not cause or a guaranteed remedy."
+    "model_answer": "**(b)** A survey shows correlation within its sample, not cause or a guaranteed remedy.",
+    "hint": "A survey shows what goes together in the people asked; it does not show cause."
   },
   {
     "id": "eng-rc-q03",
@@ -46,58 +53,103 @@
         "stem": "How many students took part in the survey, and how were they distributed?",
         "marks": 1,
         "model_answer": "400 students of Classes 9 to 12, 100 from each class.",
-        "scheme": [{ "step": "400; 100 per class", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "400; 100 per class",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "Which class recorded the highest average screen time, and what was it?",
         "marks": 1,
         "model_answer": "Class 12, at 4.6 hours per day.",
-        "scheme": [{ "step": "Class 12; 4.6 hours/day", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Class 12; 4.6 hours/day",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "By how many hours did average sleep fall between Class 9 and Class 12?",
         "marks": 1,
         "model_answer": "By 1.7 hours per night (from 8.1 to 6.4).",
-        "scheme": [{ "step": "1.7 hours", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "1.7 hours",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "Between which two classes was the change in screen time the sharpest? Support with figures.",
         "marks": 1,
         "model_answer": "Between Classes 10 and 11: screen time rose by 1.1 hours (3.1 to 4.2), more than any other step.",
-        "scheme": [{ "step": "Classes 10–11, with the figures", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Classes 10–11, with the figures",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "The share of students using a screen after 11 p.m. rose from Class 9 to Class 12 by (A) 46% (B) 46 percentage points (C) 64 percentage points (D) 18 percentage points",
         "marks": 1,
-        "options": ["46%", "46 percentage points", "64 percentage points", "18 percentage points"],
+        "options": [
+          "46%",
+          "46 percentage points",
+          "64 percentage points",
+          "18 percentage points"
+        ],
         "answer": "B",
         "model_answer": "(B) 18% to 64% is a rise of 46 percentage points.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What explanation does the passage offer for the sharp change between Classes 10 and 11?",
         "marks": 1,
         "model_answer": "That is the year most students get their own smartphone and begin preparing for competitive examinations.",
-        "scheme": [{ "step": "Own smartphone; start of competitive-exam preparation", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Own smartphone; start of competitive-exam preparation",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "g",
         "stem": "State TRUE or FALSE: Most late-night screen use among senior students was for study.",
         "marks": 1,
         "model_answer": "FALSE — study-related use was less than a quarter; messaging and short videos were most common.",
-        "scheme": [{ "step": "False with reason", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "False with reason",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "h",
         "stem": "Which word in paragraph 5 means 'suggested as a course of action'?",
         "marks": 1,
         "model_answer": "recommended",
-        "scheme": [{ "step": "recommended", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "recommended",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "i",
@@ -105,10 +157,1011 @@
         "marks": 2,
         "model_answer": "They concluded that screen use in their school rises with age and that heavier screen users sleep less. They cautioned that a survey cannot prove that one causes the other, since older students also carry a heavier study load; they therefore asked for a repeat survey in March.",
         "scheme": [
-          { "step": "Conclusion: screen use rises with age; heavier users sleep less", "marks": 1 },
-          { "step": "Caution: correlation not cause; heavier study load; repeat survey", "marks": 1 }
+          {
+            "step": "Conclusion: screen use rises with age; heavier users sleep less",
+            "marks": 1
+          },
+          {
+            "step": "Caution: correlation not cause; heavier study load; repeat survey",
+            "marks": 1
+          }
         ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for item (i) · 13 minutes (read the table first)*\n\n**(a)** 400 students of Classes 9 to 12, 100 from each class.\n**(b)** Class 12, at 4.6 hours per day.\n**(c)** By 1.7 hours per night (from 8.1 to 6.4).\n**(d)** Between Classes 10 and 11: screen time rose by 1.1 hours (3.1 to 4.2), more than any other step.\n**(e)** (B) 18% to 64% is a rise of 46 percentage points.\n**(f)** That is the year most students get their own smartphone and begin preparing for competitive examinations.\n**(g)** FALSE — study-related use was less than a quarter; messaging and short videos were most common.\n**(h)** recommended\n**(i)** They concluded that screen use in their school rises with age and that heavier screen users sleep less. They cautioned that a survey cannot prove that one causes the other, since older students also carry a heavier study load; they therefore asked for a repeat survey in March.\n\n:::tip Your answer must contain\n- figures copied with their units (hours/day, hours/night, %)\n- 'percentage points' for a change in a percentage\n- the reason the passage gives, not your own guess\n- in (i), both the conclusion and the caution\n:::\n\n**Marks are lost for:** a rise of '46%' instead of 46 percentage points; a True/False answer with no reason; claiming the survey proves screens cause poor sleep."
+  },
+  {
+    "id": "eng-rc-q04",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "trend words",
+    "stem": "A town's average monthly rainfall in March was 40 mm in 2019, 40 mm in 2020, 41 mm in 2021 and 40 mm in 2022. Which phrase describes the data best?",
+    "options": [
+      "rose sharply",
+      "fluctuated widely",
+      "remained broadly stable",
+      "fell steadily"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** The figures stay within 1 mm of 40, so the rainfall <u>remained broadly stable</u>. 'Fluctuated' needs clear ups and downs.",
+    "hint": "Look at the biggest gap between any two years before choosing a trend word.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q05",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "share of a total",
+    "stem": "A city produces 1,200 tonnes of waste a day, of which 540 tonnes is wet (kitchen) waste. What share of the city's waste is wet waste?",
+    "options": [
+      "45%",
+      "54%",
+      "4.5%",
+      "22.5%"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $540 \\div 1200 = 0.45$, so <u>45%</u>. 54% comes from misreading 540.",
+    "hint": "Share = part ÷ whole × 100.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q06",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "percentage points",
+    "stem": "In a town, the share of commuters who take the bus went up from 25% to 30%. Which statement is correct?",
+    "options": [
+      "The share rose by 5%",
+      "The share rose by 5 percentage points, a relative rise of 20%",
+      "The share rose by 30%",
+      "The share rose by 20 percentage points"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $30 - 25 = 5$ <u>percentage points</u>; relative rise $5 \\div 25 = 20\\%$.",
+    "hint": "Two different things: the gap in points, and the gap compared with where it started.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q07",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "fact or opinion",
+    "stem": "A report on a school survey says: (i) '62% of students walk to school.' (ii) 'Walking is clearly the healthiest choice.' (iii) 'The survey covered 300 students.' (iv) '18% come by bus.' Which one is the writer's opinion rather than a finding?",
+    "options": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** 'Clearly the healthiest' is a <u>judgement</u>; the others are figures the survey measured.",
+    "hint": "A finding can be checked against the data; an opinion uses words like 'clearly', 'best', 'should'.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q08",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "reading the visual",
+    "stem": "A passage wants to show how a city's rainfall changed month by month over one year. Which visual suits it best?",
+    "options": [
+      "a pie chart",
+      "a line graph",
+      "a single-row table of totals",
+      "a map"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** A <u>line graph</u> shows change over time; a pie chart shows parts of one whole.",
+    "hint": "Change over time or parts of a whole? Pick the chart made for that job.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q09",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "largest change",
+    "stem": "Literacy rates (%) of four towns in 2011 and 2021: A 62 → 70, B 55 → 66, C 71 → 76, D 48 → 57. Which town showed the largest increase?",
+    "options": [
+      "Town A",
+      "Town B",
+      "Town C",
+      "Town D"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** Increases: A 8, <u>B 11</u>, C 5, D 9 percentage points. B is also the largest relative rise (20%).",
+    "hint": "Subtract for each row before comparing; don't pick the highest final value.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q10",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "average",
+    "stem": "A school library had 12, 15, 18 and 15 visitors a day on average in four weeks. What was the average daily number of visitors over the four weeks?",
+    "options": [
+      "15",
+      "18",
+      "60",
+      "12"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $(12+15+18+15) \\div 4 = 60 \\div 4 = 15$.",
+    "hint": "Add the four figures, then divide by four.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q11",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "vocabulary in data passages",
+    "stem": "A passage says: 'The rise in bus fares this year was marginal.' Here 'marginal' means",
+    "options": [
+      "at the edge of the page",
+      "very small",
+      "sudden",
+      "unfair"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** In data writing, a <u>marginal</u> change is a very small one.",
+    "hint": "Words for size of change: marginal, slight, modest, steep, sharp.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q12",
+    "chapter": "reading-case",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "limits of a survey",
+    "stem": "An online survey of 50 students from one school finds that 70% prefer printed books to e-books. Which is the best caution about this finding?",
+    "options": [
+      "The figure 70% must be a typing error",
+      "The sample is small and from one school, so it cannot speak for all students",
+      "E-books are better than printed books",
+      "Printed books will soon disappear"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** A <u>small sample</u> from <u>one school</u> cannot be generalised to all students.",
+    "hint": "Ask: how many, and who was asked?",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q13",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "describing a trend",
+    "stem": "Daily water use per person in a housing society (litres): 2022 – 165, 2023 – 150, 2024 – 138, 2025 – 135. Describe the trend in about 40 words, with figures.",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nWater use per person <u>fell steadily</u> from 165 litres in 2022 to 135 litres in 2025, <mark>a drop of 30 litres, about 18%</mark>. The fall <u>slowed down</u> each year: 15 litres, then 12, then only 3 litres.\n\n:::tip Your answer must contain\n- the direction (fell) with start and end figures\n- the size of the fall (30 litres, about 18%)\n- that the fall slowed down\n:::\n\n**Marks are lost for:** listing all four numbers without a trend word; saying 'fell by 30%'.",
+    "scheme": [
+      {
+        "step": "Trend word + start and end figures + size of fall",
+        "marks": 1
+      },
+      {
+        "step": "The fall slowed: 15, 12, 3 litres",
+        "marks": 1
+      }
+    ],
+    "hint": "Say the direction, give the start and end, then look at how big each year's step is.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q14",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "comparing groups",
+    "stem": "Average hours of outdoor play per week in one district:\n\n| Group | Class 8 | Class 11 |\n|---|---|---|\n| Boys | 6.5 | 4.0 |\n| Girls | 3.8 | 2.1 |\n\nCompare the two groups in about 40 words.",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nOutdoor play <u>falls for both groups</u> between Class 8 and Class 11: boys from 6.5 to 4.0 hours, girls from 3.8 to 2.1. Girls play less at both ages, though the <mark>gap narrows from 2.7 to 1.9 hours</mark>.\n\n:::tip Your answer must contain\n- the common pattern (both fall)\n- which group plays less\n- one figure-backed comparison (the gap)\n:::\n\n**Marks are lost for:** describing only one group; writing hours as percentages.",
+    "scheme": [
+      {
+        "step": "Both groups fall, with figures",
+        "marks": 1
+      },
+      {
+        "step": "Girls lower at both ages; gap 2.7 → 1.9 hours",
+        "marks": 1
+      }
+    ],
+    "hint": "Find what both rows share first, then what separates them.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q15",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "limits of a survey",
+    "stem": "An app asks its own users, 'Do you read news on your phone?' 92% of the 300 who replied say yes. A blog then writes: 'Nine in ten Indians now read news on their phones.' Point out the problem with this claim in about 40 words.",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe sample is <u>self-selected</u>: only people who use the app, and chose to reply, were asked. <mark>App users already read on phones, so 92% says little about all Indians</mark>; 300 replies cannot represent the whole country.\n\n:::tip Your answer must contain\n- who was asked (only app users who chose to reply)\n- why that biases the answer\n- that 300 cannot stand for the whole country\n:::\n\n**Marks are lost for:** only saying 'the sample is small' without explaining the bias.",
+    "scheme": [
+      {
+        "step": "Self-selected sample of app users",
+        "marks": 1
+      },
+      {
+        "step": "Why that inflates the figure / cannot represent all Indians",
+        "marks": 1
+      }
+    ],
+    "hint": "Who answered the question? Would they be likely to say yes anyway?",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q16",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "inference from data",
+    "stem": "A school canteen cut the price of a fruit cup from ₹30 to ₹20. Weekly sales:\n\n| Item | Before | After |\n|---|---|---|\n| Fruit cups | 120 | 210 |\n| Fried snacks | 300 | 240 |\n\nWhat can be inferred from the data? Support it with figures (about 40 words).",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe cheaper fruit cup seems to have <u>drawn some buyers away from fried snacks</u>: fruit-cup sales rose by 90 (75%) while fried-snack sales fell by 60 (20%). <mark>Price appears to influence food choice</mark>, though the data cannot prove it alone.\n\n:::tip Your answer must contain\n- the inference (buyers shifted to fruit)\n- both changes with figures\n- a fair limit (suggests, not proves)\n:::\n\n**Marks are lost for:** giving the inference without any figure; claiming the price cut 'proved' snacks are unhealthy.",
+    "scheme": [
+      {
+        "step": "Inference: some buyers shifted to fruit cups",
+        "marks": 1
+      },
+      {
+        "step": "Figures: +90 (75%) and −60 (20%)",
+        "marks": 1
+      }
+    ],
+    "hint": "Compare both rows before and after; which way did each move?",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q17",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "percentage points",
+    "stem": "Helmet use among two-wheeler riders in a city rose from 60% to 75%. A student writes 'Helmet use rose by 15%.' Explain the error in about 40 words.",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe rise is <mark>15 percentage points</mark>, not 15%. Compared with the starting value, the <u>relative rise</u> is $15 \\div 60 = 25\\%$. Writing '15%' mixes up the two measures and understates the change.\n\n:::tip Your answer must contain\n- 15 percentage points\n- relative rise 25%, with working\n- why '15%' is wrong\n:::\n\n**Marks are lost for:** giving 25% with no working; calling the change '75%'.",
+    "scheme": [
+      {
+        "step": "15 percentage points",
+        "marks": 1
+      },
+      {
+        "step": "Relative rise 15 ÷ 60 = 25%",
+        "marks": 1
+      }
+    ],
+    "hint": "There are two ways to describe the change: the gap in points and the change compared with the start.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q18",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "unusual figures",
+    "stem": "Monthly visitors to a science museum: January 4,200; February 4,500; March 4,400; April 9,800; May 4,600. The passage says entry was free in the first week of April. How should a writer treat the April figure? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nApril's 9,800 visitors is an <u>exception</u>, more than double any other month. It is explained by the <mark>free-entry week, not a lasting rise in interest</mark>, since May falls back to 4,600. The writer should mention it but not call it a trend.\n\n:::tip Your answer must contain\n- April is more than double the other months\n- the free-entry week explains it\n- May falls back, so it is not a trend\n:::\n\n**Marks are lost for:** calling April the start of a rising trend; ignoring the reason in the passage.",
+    "scheme": [
+      {
+        "step": "April an exception (more than double), linked to free entry",
+        "marks": 1
+      },
+      {
+        "step": "Not a trend: May back to 4,600",
+        "marks": 1
+      }
+    ],
+    "hint": "Compare April with the months on either side. Does the passage explain it?",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q19",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "main finding",
+    "stem": "How students of one school travelled to school (% of students):\n\n| Mode | 2015 | 2025 |\n|---|---|---|\n| Walk | 35 | 22 |\n| Bus | 30 | 28 |\n| Car | 15 | 31 |\n| Bicycle | 20 | 19 |\n\nWrite the main finding in about 40 words.",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe main change is the <mark>rise of the private car, whose share more than doubled from 15% to 31%</mark>, while <u>walking fell</u> by 13 percentage points (35% to 22%). Bus and bicycle shares stayed almost the same.\n\n:::tip Your answer must contain\n- the biggest change (car 15 → 31%)\n- the matching fall (walking −13 points)\n- that the other modes barely changed\n:::\n\n**Marks are lost for:** describing every row in turn with no main point; mixing % and points.",
+    "scheme": [
+      {
+        "step": "Car share more than doubled, 15% → 31%",
+        "marks": 1
+      },
+      {
+        "step": "Walking fell 13 points; bus and bicycle steady",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the largest gain and the largest loss; the rest is 'steady'.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q20",
+    "chapter": "reading-case",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "inference from data",
+    "stem": "School-meal spending and attendance in four districts:\n\n| District | Spend per child per day (₹) | Attendance (%) |\n|---|---|---|\n| P | 8 | 78 |\n| Q | 11 | 83 |\n| R | 14 | 88 |\n| S | 15 | 87 |\n\nWhat relationship does the table suggest, and what caution is needed? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nAttendance <u>broadly rises with meal spending</u>, from 78% at ₹8 to 88% at ₹14, though S (₹15, 87%) dips slightly. <mark>The link does not prove that meals cause attendance</mark>: richer districts may also have better roads or schools.\n\n:::tip Your answer must contain\n- the relationship with figures\n- the exception (S)\n- correlation is not cause, with one other factor\n:::\n\n**Marks are lost for:** saying meals 'cause' attendance; missing district S.",
+    "scheme": [
+      {
+        "step": "Attendance rises with spending, with figures and the S exception",
+        "marks": 1
+      },
+      {
+        "step": "Caution: link is not proof of cause; another factor",
+        "marks": 1
+      }
+    ],
+    "hint": "Read the two columns together, row by row. Does every row follow the pattern?",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q21",
+    "chapter": "reading-case",
+    "type": "case",
+    "marks": 10,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **The Return of the Bicycle** (a practice passage; the people, places and figures are invented for practice) and answer the questions that follow.\n\n1. Three years ago, a morning at University Gate in our city meant a wall of honking cars. Today, the same junction hums with bicycles. Volunteers from a college National Service Scheme unit counted cyclists in the busiest morning hour at three junctions, once in 2022 and again in 2025.\n\n| Junction | 2022 | 2025 |\n|---|---|---|\n| Station Road | 180 | 310 |\n| Market Square | 240 | 260 |\n| University Gate | 410 | 690 |\n\n2. The total rose from 830 to 1,260 cyclists. Petrol became costlier for everyone in these years, yet the rise was far from even. In 2023 the city painted protected cycle lanes on Station Road and at University Gate; Market Square, where shopkeepers objected to losing parking, got none.\n\n3. Many parents had been apprehensive about letting children ride in traffic. Several told the volunteers that a kerb between cars and cycles changed their minds.\n\n4. One problem remains. There is nowhere safe to leave a bicycle at the railway station, and thefts are common. The city has promised 200 new cycle stands there by next summer.",
+    "hint": "Read the table first: three junctions, two years. Then look for what was different about Market Square.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which junction had the most cyclists in 2025?",
+        "marks": 1,
+        "model_answer": "University Gate, with 690 cyclists.",
+        "scheme": [
+          {
+            "step": "University Gate, 690",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The rise at Station Road was",
+        "marks": 1,
+        "options": [
+          "130 cyclists, about 72%",
+          "130 cyclists, about 42%",
+          "310 cyclists",
+          "72 cyclists"
+        ],
+        "answer": "A",
+        "model_answer": "(A) 310 − 180 = 130, and 130 ÷ 180 ≈ 72%.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why, according to the passage, did Market Square change the least?",
+        "marks": 1,
+        "model_answer": "No cycle lane was built there, because shopkeepers objected to losing parking.",
+        "scheme": [
+          {
+            "step": "No lane at Market Square (shopkeepers objected)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: The total number of cyclists counted rose by more than half.",
+        "marks": 1,
+        "model_answer": "TRUE: 830 to 1,260 is a rise of 430, about 52%.",
+        "scheme": [
+          {
+            "step": "True, with figures",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Which word in paragraph 3 means 'worried and uneasy'?",
+        "marks": 1,
+        "model_answer": "apprehensive",
+        "scheme": [
+          {
+            "step": "apprehensive",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Who carried out the counts?",
+        "marks": 1,
+        "model_answer": "Volunteers from a college National Service Scheme unit.",
+        "scheme": [
+          {
+            "step": "NSS volunteers from a college",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "Why does the passage suggest that cycle lanes, not petrol prices alone, explain the rise? Support with figures. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Petrol prices rose for every junction, yet cyclists rose by about 72% at Station Road and 68% at University Gate, both of which got lanes, but only about 8% at Market Square, which got none. So the lanes made the difference.",
+        "scheme": [
+          {
+            "step": "Petrol rose everywhere but the rise was uneven",
+            "marks": 1
+          },
+          {
+            "step": "Figures: about 72% and 68% with lanes vs about 8% without",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "What problem remains, and what has the city promised? (about 40 words)",
+        "marks": 2,
+        "model_answer": "Cyclists have no safe place to leave bicycles at the railway station, and thefts are common. The city has promised 200 new cycle stands at the station by next summer.",
+        "scheme": [
+          {
+            "step": "No safe parking at the station; thefts",
+            "marks": 1
+          },
+          {
+            "step": "200 cycle stands by next summer",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 13 minutes (read the table first)*\n\n**(a)** University Gate, with 690 cyclists.\n**(b)** (A) 310 − 180 = 130, and 130 ÷ 180 ≈ 72%.\n**(c)** No cycle lane was built there, because shopkeepers objected to losing parking.\n**(d)** TRUE: 830 to 1,260 is a rise of 430, about 52%.\n**(e)** apprehensive\n**(f)** Volunteers from a college National Service Scheme unit.\n**(g)** Petrol prices rose for every junction, yet cyclists rose by about 72% at Station Road and 68% at University Gate, both of which got lanes, but only about 8% at Market Square, which got none. So the lanes made the difference.\n**(h)** Cyclists have no safe place to leave bicycles at the railway station, and thefts are common. The city has promised 200 new cycle stands at the station by next summer.\n\n:::tip Your answer must contain\n- each figure with its junction and year\n- 'more than half' checked by working (430 ÷ 830 ≈ 52%)\n- in (g), the comparison of junctions with and without lanes\n- in (h), both the problem and the promise\n:::\n\n**Marks are lost for:** an answer to (g) that names petrol prices as the cause; True/False with no figure; copying whole paragraphs for 2-mark items.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q22",
+    "chapter": "reading-case",
+    "type": "case",
+    "marks": 10,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **What Our Canteen Throws Away** (a practice passage; the people, places and figures are invented for practice) and answer the questions that follow.\n\n1. Every lunch break, our school canteen feeds about 400 students. For two weeks in October, the Class 11 eco-club weighed what was cooked and what came back on plates and in the bins.\n\n| Item | Cooked (kg/day) | Wasted (kg/day) |\n|---|---|---|\n| Rice | 40 | 6 |\n| Dal | 25 | 5 |\n| Vegetables | 30 | 9 |\n| Chapatis | 20 | 2 |\n\n2. On average 22 kg of the 115 kg cooked each day was thrown away. The vegetable dish fared worst; students said it was often overcooked. Chapatis, made fresh as students reached the counter, were rarely left.\n\n3. The club argues that a school should be frugal with food, not only to save money. Every kilogram wasted carries the water, labour and fuel used to grow and cook it, and food rotting in a dump gives off methane, a gas that warms the planet.\n\n4. Two changes are now on trial: a smaller first helping with free second helpings, and a monthly 'taste vote' to decide the vegetable dishes.",
+    "hint": "Each row has two numbers: cooked and wasted. Share wasted = wasted ÷ cooked.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which item had the highest share wasted?",
+        "marks": 1,
+        "model_answer": "Vegetables: 9 of 30 kg, or 30%.",
+        "scheme": [
+          {
+            "step": "Vegetables, 30%",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The total food wasted each day was",
+        "marks": 1,
+        "options": [
+          "22 kg, about 22% of the food cooked",
+          "22 kg, about 19% of the food cooked",
+          "115 kg",
+          "9 kg"
+        ],
+        "answer": "B",
+        "model_answer": "(B) 22 ÷ 115 ≈ 19%.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why, according to the passage, were chapatis rarely wasted?",
+        "marks": 1,
+        "model_answer": "They were made fresh as students reached the counter.",
+        "scheme": [
+          {
+            "step": "Made fresh at the counter",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: More dal than vegetables was cooked each day.",
+        "marks": 1,
+        "model_answer": "FALSE: 25 kg of dal against 30 kg of vegetables.",
+        "scheme": [
+          {
+            "step": "False, with figures",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Which word in paragraph 3 means 'careful not to waste'?",
+        "marks": 1,
+        "model_answer": "frugal",
+        "scheme": [
+          {
+            "step": "frugal",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How did the eco-club collect its data?",
+        "marks": 1,
+        "model_answer": "By weighing the food cooked and the food left on plates and in bins every day for two weeks.",
+        "scheme": [
+          {
+            "step": "Weighed cooked and wasted food for two weeks",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "If vegetable waste fell to 3 kg a day and nothing else changed, what would the daily waste be, and what share of the food cooked would it be? Show working.",
+        "marks": 2,
+        "model_answer": "Waste falls by 9 − 3 = 6 kg, so 22 − 6 = 16 kg a day. Share = 16 ÷ 115 ≈ 14% (down from about 19%).",
+        "scheme": [
+          {
+            "step": "16 kg a day",
+            "marks": 1
+          },
+          {
+            "step": "about 14% of 115 kg",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "Why does the club think food waste matters beyond money? (about 40 words)",
+        "marks": 2,
+        "model_answer": "Wasted food also wastes the water, labour and fuel used to grow and cook it, and when it rots in a dump it releases methane, a gas that warms the planet.",
+        "scheme": [
+          {
+            "step": "Water, labour and fuel lost with the food",
+            "marks": 1
+          },
+          {
+            "step": "Rotting food gives off methane, which warms the planet",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 13 minutes (read the table first)*\n\n**(a)** Vegetables: 9 of 30 kg, or 30%.\n**(b)** (B) 22 ÷ 115 ≈ 19%.\n**(c)** They were made fresh as students reached the counter.\n**(d)** FALSE: 25 kg of dal against 30 kg of vegetables.\n**(e)** frugal\n**(f)** By weighing the food cooked and the food left on plates and in bins every day for two weeks.\n**(g)** Waste falls by 9 − 3 = 6 kg, so 22 − 6 = 16 kg a day. Share = 16 ÷ 115 ≈ 14% (down from about 19%).\n**(h)** Wasted food also wastes the water, labour and fuel used to grow and cook it, and when it rots in a dump it releases methane, a gas that warms the planet.\n\n:::tip Your answer must contain\n- shares worked out from the table (part ÷ whole)\n- working shown in (g): 22 − 6 = 16 kg; 16 ÷ 115\n- both reasons in (h), not just 'money'\n:::\n\n**Marks are lost for:** reading 'wasted' as 'cooked' in the table; (g) answered without working; True/False with no figures.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q23",
+    "chapter": "reading-case",
+    "type": "case",
+    "marks": 10,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **Reading in the Age of Scrolling** (a practice passage; the people, places and figures are invented for practice) and answer the questions that follow.\n\n1. 'Young people don't read any more' is a line heard at every family dinner. A city library decided to test it. It asked 600 adults, 200 in each age group, whether they had finished at least one whole book in the past year, in print, on a screen or as an audiobook.\n\n| Age group | Finished a book (%) | Read mostly on a screen (%) |\n|---|---|---|\n| 18–25 | 58 | 46 |\n| 26–40 | 49 | 31 |\n| 41–60 | 44 | 12 |\n\n2. The youngest group read the most. What has changed is not whether they read but how: nearly half of the youngest adults read mostly on phones or e-readers, against barely one in eight of the oldest. The librarian calls the old line a myth.\n\n3. She adds a caution. The people were stopped near three library branches, so readers may be over-represented in every group. The library plans to repeat the survey at bus stops and markets next year.",
+    "hint": "Two different columns: who finished a book, and who read mostly on screen. Don't mix them.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which age group had the highest share of people who finished a book?",
+        "marks": 1,
+        "model_answer": "18–25, at 58%.",
+        "scheme": [
+          {
+            "step": "18–25, 58%",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The gap in reading mostly on a screen between the youngest and the oldest group is",
+        "marks": 1,
+        "options": [
+          "34%",
+          "58 percentage points",
+          "34 percentage points",
+          "12 percentage points"
+        ],
+        "answer": "C",
+        "model_answer": "(C) 46 − 12 = 34 percentage points.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What counted as 'reading a book' in this survey?",
+        "marks": 1,
+        "model_answer": "Finishing at least one whole book in the past year, in print, on a screen or as an audiobook.",
+        "scheme": [
+          {
+            "step": "Finished a whole book; any format",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "About how many of the 200 people aged 18–25 had finished a book?",
+        "marks": 1,
+        "model_answer": "About 116 (58% of 200).",
+        "scheme": [
+          {
+            "step": "116",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Which word in paragraph 2 means 'a widely held but false belief'?",
+        "marks": 1,
+        "model_answer": "myth",
+        "scheme": [
+          {
+            "step": "myth",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "State TRUE or FALSE: Most people aged 41–60 read mostly on a screen.",
+        "marks": 1,
+        "model_answer": "FALSE: only 12% of that group read mostly on a screen.",
+        "scheme": [
+          {
+            "step": "False, with figure",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "Why does the librarian call the old line a myth? Use figures. (about 40 words)",
+        "marks": 2,
+        "model_answer": "The youngest adults read the most: 58% finished a book, against 49% and 44% in the older groups. What changed is the medium: 46% of them read mostly on screens, against 12% of the oldest.",
+        "scheme": [
+          {
+            "step": "Youngest read most: 58% vs 49% and 44%",
+            "marks": 1
+          },
+          {
+            "step": "The change is in medium (46% vs 12% on screens), not in reading",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "What caution does the librarian add, and what will the library do about it? (about 40 words)",
+        "marks": 2,
+        "model_answer": "People were stopped near library branches, so readers may be over-represented in every age group. Next year the library will repeat the survey at bus stops and markets to reach a wider mix of people.",
+        "scheme": [
+          {
+            "step": "Sampled near libraries, so readers over-represented",
+            "marks": 1
+          },
+          {
+            "step": "Repeat the survey at bus stops and markets",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 13 minutes (read the table first)*\n\n**(a)** 18–25, at 58%.\n**(b)** (C) 46 − 12 = 34 percentage points.\n**(c)** Finishing at least one whole book in the past year, in print, on a screen or as an audiobook.\n**(d)** About 116 (58% of 200).\n**(e)** myth\n**(f)** FALSE: only 12% of that group read mostly on a screen.\n**(g)** The youngest adults read the most: 58% finished a book, against 49% and 44% in the older groups. What changed is the medium: 46% of them read mostly on screens, against 12% of the oldest.\n**(h)** People were stopped near library branches, so readers may be over-represented in every age group. Next year the library will repeat the survey at bus stops and markets to reach a wider mix of people.\n\n:::tip Your answer must contain\n- percentage points for the gap in (b)\n- working in (d): 58% of 200\n- in (g), both reading levels and the medium\n- in (h), the reason for the bias, not just 'small sample'\n:::\n\n**Marks are lost for:** answering (b) as 34%; saying the survey proves young people read more everywhere; missing the plan in (h).",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q24",
+    "chapter": "reading-case",
+    "type": "case",
+    "marks": 10,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **Heat in the City** (a practice passage; the people, places and figures are invented for practice) and answer the questions that follow.\n\n1. On a cloudless afternoon last May, Class 12 geography students walked their school neighbourhood with a hand-held infrared thermometer. At exactly 2 p.m., four groups measured the surface and the air at four spots.\n\n| Spot | Surface (°C) | Air (°C) |\n|---|---|---|\n| Asphalt road | 58 | 41 |\n| Shaded park lawn | 31 | 36 |\n| White-painted roof | 37 | 38 |\n| Dark roof | 64 | 40 |\n\n2. Surfaces differed far more than the air above them. Dark, hard surfaces soak up sunlight and release it as heat well into the night; this is why the centres of cities stay warmer than the countryside, an effect called the urban heat island.\n\n3. Heat is not just discomfort. When nights stay hot, the body cannot cool down, and heat exhaustion and heatstroke become more likely. Elderly people, young children and those who work outdoors suffer most.\n\n4. The students suggest two steps to mitigate the problem: shade trees along roads, and white paint on roofs, which costs little and can be done in a day.",
+    "hint": "Two columns: surface and air. Most items are about the surface column.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which spot had the hottest surface?",
+        "marks": 1,
+        "model_answer": "The dark roof, at 64 °C.",
+        "scheme": [
+          {
+            "step": "Dark roof, 64 °C",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "How much cooler was the white-painted roof's surface than the dark roof's?",
+        "marks": 1,
+        "options": [
+          "2 °C",
+          "37 °C",
+          "64 °C",
+          "27 °C"
+        ],
+        "answer": "D",
+        "model_answer": "(D) 64 − 37 = 27 °C.",
+        "scheme": [
+          {
+            "step": "Option D",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why were all four readings taken at the same time?",
+        "marks": 1,
+        "model_answer": "So that the spots could be compared fairly under the same sun and weather.",
+        "scheme": [
+          {
+            "step": "Fair comparison, same conditions",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: Air temperatures varied as much as surface temperatures.",
+        "marks": 1,
+        "model_answer": "FALSE: air ranged over 5 °C (36–41) but surfaces over 33 °C (31–64).",
+        "scheme": [
+          {
+            "step": "False, with both ranges",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Which word in paragraph 4 means 'make less severe'?",
+        "marks": 1,
+        "model_answer": "mitigate",
+        "scheme": [
+          {
+            "step": "mitigate",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What is the 'urban heat island'?",
+        "marks": 1,
+        "model_answer": "The effect by which city centres stay warmer than the countryside, because dark, hard surfaces store heat and release it into the night.",
+        "scheme": [
+          {
+            "step": "City warmer than countryside, from stored heat",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "What do the readings suggest about shade and colour? Use figures. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Shade and light colour keep surfaces far cooler: the shaded lawn was 31 °C against 58 °C for the asphalt road, and the white roof 37 °C against 64 °C for the dark roof.",
+        "scheme": [
+          {
+            "step": "Shade: lawn 31 °C vs road 58 °C",
+            "marks": 1
+          },
+          {
+            "step": "Colour: white roof 37 °C vs dark roof 64 °C",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "Why are hot nights a health risk, and who is most affected? (about 40 words)",
+        "marks": 2,
+        "model_answer": "When nights stay hot the body cannot cool down, so heat exhaustion and heatstroke become more likely. The elderly, young children and outdoor workers suffer most.",
+        "scheme": [
+          {
+            "step": "Body cannot cool down; heat exhaustion and heatstroke",
+            "marks": 1
+          },
+          {
+            "step": "Elderly, young children, outdoor workers",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 13 minutes (read the table first)*\n\n**(a)** The dark roof, at 64 °C.\n**(b)** (D) 64 − 37 = 27 °C.\n**(c)** So that the spots could be compared fairly under the same sun and weather.\n**(d)** FALSE: air ranged over 5 °C (36–41) but surfaces over 33 °C (31–64).\n**(e)** mitigate\n**(f)** The effect by which city centres stay warmer than the countryside, because dark, hard surfaces store heat and release it into the night.\n**(g)** Shade and light colour keep surfaces far cooler: the shaded lawn was 31 °C against 58 °C for the asphalt road, and the white roof 37 °C against 64 °C for the dark roof.\n**(h)** When nights stay hot the body cannot cool down, so heat exhaustion and heatstroke become more likely. The elderly, young children and outdoor workers suffer most.\n\n:::tip Your answer must contain\n- °C with every temperature\n- in (d), both ranges\n- in (g), one shade comparison and one colour comparison\n- in (h), the reason and the groups most at risk\n:::\n\n**Marks are lost for:** giving air temperatures where surface ones are asked; (g) with no figures; listing only one group in (h).",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
+  },
+  {
+    "id": "eng-rc-q25",
+    "chapter": "reading-case",
+    "type": "case",
+    "marks": 10,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **Counting the Tide Line** (a practice passage; the people, places and figures are invented for practice) and answer the questions that follow.\n\n1. Every December, volunteers comb the same two-kilometre stretch of a city beach for one morning and count what they pick up. Their tallies for 2023 and 2025 tell a story of rules that work and gaps that remain.\n\n| Item | 2023 | 2025 |\n|---|---|---|\n| Plastic bottles | 820 | 610 |\n| Food wrappers | 1,150 | 1,240 |\n| Plastic bags | 640 | 210 |\n| Cigarette butts | 930 | 900 |\n\n2. Thin plastic bags were banned in the state in 2024, and their count fell sharply. Bottles fell too, helped by a pilot scheme at two beach shops that pay ₹2 back for each bottle returned.\n\n3. It would be easy to call the beach clean. It is not. Wrappers, which the ban does not cover, actually rose, and wrappers and cigarette butts together now make up nearly three-quarters of the litter. The count also misses tiny plastic pieces that no hand can pick up.\n\n4. The volunteers want the companies that sell snacks in multi-layer wrappers to collect them back, as the bottle scheme does.",
+    "hint": "Add each column for the totals: 3,540 and 2,960. Then compare row by row.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which item fell the most between 2023 and 2025?",
+        "marks": 1,
+        "model_answer": "Plastic bags: from 640 to 210, a fall of 430.",
+        "scheme": [
+          {
+            "step": "Plastic bags, −430",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "By about what percentage did the count of plastic bags fall?",
+        "marks": 1,
+        "options": [
+          "43%",
+          "67%",
+          "33%",
+          "430%"
+        ],
+        "answer": "B",
+        "model_answer": "(B) 430 ÷ 640 ≈ 67%.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which item increased, and by how many?",
+        "marks": 1,
+        "model_answer": "Food wrappers, by 90 (1,150 to 1,240).",
+        "scheme": [
+          {
+            "step": "Food wrappers, +90",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: The total number of items collected fell by more than 20%.",
+        "marks": 1,
+        "model_answer": "FALSE: from 3,540 to 2,960, a fall of 580, about 16%.",
+        "scheme": [
+          {
+            "step": "False, with working",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Which word in paragraph 2 means 'a small first trial of a plan'?",
+        "marks": 1,
+        "model_answer": "pilot",
+        "scheme": [
+          {
+            "step": "pilot",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What helped the number of bottles fall?",
+        "marks": 1,
+        "model_answer": "A pilot scheme at two beach shops that pays ₹2 back for each bottle returned.",
+        "scheme": [
+          {
+            "step": "₹2 deposit-return pilot",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "Why does the writer say the beach is not clean? Give two reasons. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Wrappers, which the ban does not cover, rose, and wrappers and cigarette butts now make up nearly three-quarters of the litter (2,140 of 2,960, about 72%). The count also misses tiny plastic pieces that cannot be picked up by hand.",
+        "scheme": [
+          {
+            "step": "Wrappers rose; wrappers + butts ≈ 72% of the 2025 litter",
+            "marks": 1
+          },
+          {
+            "step": "Tiny plastic pieces are not counted",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "What do the volunteers propose, and why might it work? (about 40 words)",
+        "marks": 2,
+        "model_answer": "They want snack companies to collect back their multi-layer wrappers. It might work because a similar return scheme has already helped bottles fall from 820 to 610.",
+        "scheme": [
+          {
+            "step": "Companies to take back multi-layer wrappers",
+            "marks": 1
+          },
+          {
+            "step": "It copies the bottle scheme, which worked (820 → 610)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 13 minutes (read the table first)*\n\n**(a)** Plastic bags: from 640 to 210, a fall of 430.\n**(b)** (B) 430 ÷ 640 ≈ 67%.\n**(c)** Food wrappers, by 90 (1,150 to 1,240).\n**(d)** FALSE: from 3,540 to 2,960, a fall of 580, about 16%.\n**(e)** pilot\n**(f)** A pilot scheme at two beach shops that pays ₹2 back for each bottle returned.\n**(g)** Wrappers, which the ban does not cover, rose, and wrappers and cigarette butts now make up nearly three-quarters of the litter (2,140 of 2,960, about 72%). The count also misses tiny plastic pieces that cannot be picked up by hand.\n**(h)** They want snack companies to collect back their multi-layer wrappers. It might work because a similar return scheme has already helped bottles fall from 820 to 610.\n\n:::tip Your answer must contain\n- each change worked out from the table\n- in (d), the total for both years and the percentage\n- in (g), two separate reasons\n- in (h), the proposal and the evidence for it\n:::\n\n**Marks are lost for:** calling a fall of 580 '58%'; one reason only in (g); (h) without the bottle evidence.",
+    "source_note": "Question-bank run 2026-12-15 (own passage and figures, invented for practice)"
   }
 ]
