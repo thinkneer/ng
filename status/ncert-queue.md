@@ -48,6 +48,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
+- class-9 social-science ch-03 · 2026-12-15 04:50 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -89,7 +90,8 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-12
 - [x] maths ch-13
 - [x] maths ch-14
-- [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
+- [ ] social-science ch-03
+- [ ] social-science ch-04 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
 ## Class 10 (lane C): every subject
