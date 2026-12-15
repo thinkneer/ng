@@ -1,0 +1,108 @@
+[
+ {
+  "id": "chhah-drishya",
+  "kind": "process",
+  "title": "छह दृश्य",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"छह दृश्य\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,80 H220\" stroke-width=\"1\"/><circle class=\"u\" cx=\"20\" cy=\"80\" r=\"11\"/><text x=\"20\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"20\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">तख़्त</text><circle class=\"u\" cx=\"60\" cy=\"80\" r=\"11\"/><text x=\"60\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"60\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">बहस</text><circle class=\"u\" cx=\"100\" cy=\"80\" r=\"11\"/><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"100\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">मेहमान</text><circle class=\"u\" cx=\"140\" cy=\"80\" r=\"11\"/><text x=\"140\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"140\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">परख</text><circle class=\"u\" cx=\"180\" cy=\"80\" r=\"11\"/><text x=\"180\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"180\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">गीत</text><circle stroke=\"#E0B400\" stroke-width=\"2\" cx=\"220\" cy=\"80\" r=\"11\"/><text x=\"220\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"220\" y=\"52\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">उत्तर</text></svg>",
+  "back": "तैयारी → माँ-बाप की बहस → मेहमान → परख → उमा का गीत → उमा का उत्तर; अंत: \"बाबूजी, मक्खन!\"",
+  "stars": 3,
+  "tags": [
+   "order"
+  ]
+ },
+ {
+  "id": "do-arth",
+  "kind": "compare",
+  "title": "रीढ़ के दो अर्थ",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"दो अर्थ\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path class=\"u\" d=\"M70,30 C55,60 85,90 70,130\" stroke-width=\"4\"/><path stroke=\"#E0B400\" stroke-width=\"4\" d=\"M170,30 V130\"/><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">झुकी कमर</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">सीधा चरित्र</text><text x=\"70\" y=\"20\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">शरीर</text><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">चरित्र</text></svg>",
+  "back": "शरीर: शंकर की झुकी कमर (पिता की टोक)। चरित्र: साहस और आत्म-सम्मान (उमा का प्रश्न)।",
+  "stars": 3,
+  "tags": [
+   "title"
+  ]
+ },
+ {
+  "id": "merudand-card",
+  "kind": "figure",
+  "title": "असली मेरुदंड",
+  "svg": "ref: notes#meru-dand",
+  "back": "33 कशेरुकाएँ (वयस्क में लगभग 26 हड्डियाँ), S जैसा मोड़; बीच में मेरुरज्जु सुरक्षित।",
+  "tags": [
+   "science"
+  ]
+ },
+ {
+  "id": "jhuka-sir-card",
+  "kind": "formula",
+  "title": "झुके सिर का भार",
+  "tex": "L \\approx 5 + 25\\sin\\theta",
+  "legend": [
+   "θ = झुकाव का कोण",
+   "L = भार (किलो)"
+  ],
+  "back": "मोटा अनुमान: सीधा सिर 5 किलो, 60° पर लगभग 27 किलो।"
+ },
+ {
+  "id": "kursi-mez",
+  "kind": "event",
+  "title": "कुर्सी-मेज़ की तुलना",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"कुर्सी और मेज़\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect class=\"u\" x=\"40\" y=\"70\" width=\"50\" height=\"8\"/><path d=\"M45,78 V120 M85,78 V120 M45,70 V30\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"8\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M138,88 V125 M202,88 V125\"/><text x=\"120\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">लड़की कोई सामान नहीं</text></svg>",
+  "back": "उमा: दुकान में कुर्सी-मेज़ से कोई नहीं पूछता। लड़की को सामान की तरह परखना अपमान है।",
+  "stars": 3,
+  "tags": [
+   "character"
+  ]
+ },
+ {
+  "id": "chashma",
+  "kind": "event",
+  "title": "चश्मा!",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"चश्मा\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle class=\"u\" cx=\"85\" cy=\"80\" r=\"26\"/><circle class=\"u\" cx=\"155\" cy=\"80\" r=\"26\"/><path d=\"M111,78 Q120,70 129,78 M59,76 L30,66 M181,76 L210,66\" stroke=\"#E0B400\" stroke-width=\"2\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">पढ़ाई का प्रतीक</text></svg>",
+  "back": "उमा का चश्मा देखकर बाप-बेटा चौंकते हैं; रामस्वरूप बहाना बनाते हैं: आँखें दुखने आई थीं।",
+  "tags": [
+   "symbol"
+  ]
+ },
+ {
+  "id": "makkhan",
+  "kind": "event",
+  "title": "बाबूजी, मक्खन!",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"मक्खन\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect class=\"u\" x=\"80\" y=\"60\" width=\"80\" height=\"44\" rx=\"6\"/><path d=\"M70,104 H170\" stroke=\"#E0B400\" stroke-width=\"2\"/><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">मक्खन</text><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">देर से आया स्वागत</text></svg>",
+  "back": "रिश्ता टूटने के बाद मक्खन आता है: हास्य, व्यंग्य और स्थिति की विडंबना।",
+  "stars": 2,
+  "tags": [
+   "ending"
+  ]
+ },
+ {
+  "id": "antardvandva-card",
+  "kind": "compare",
+  "title": "रामस्वरूप का द्वंद्व",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"पढ़ाया और छिपाया\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M120,30 V130\" stroke-dasharray=\"4 4\"/><text x=\"65\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">पढ़ाया</text><text x=\"175\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">छिपाया</text><path class=\"u\" d=\"M40,90 H100\"/><path stroke=\"#E0B400\" stroke-width=\"2\" d=\"M140,90 H200\"/></svg>",
+  "back": "विचार आधुनिक (बेटी को बी.ए. तक पढ़ाया), व्यवहार रूढ़िवादी (रिश्ते के लिए पढ़ाई छिपाई)।",
+  "stars": 2,
+  "tags": [
+   "character"
+  ]
+ },
+ {
+  "id": "patra-shabd",
+  "kind": "mnemonic",
+  "title": "छह पात्र, छह शब्द",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"पात्र\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">उमा = उत्तर · राम = राज़</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">प्रेमा = पुराना</text><text x=\"120\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">गोपाल = गणित</text><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">शंकर = शर्म · रतन = रंग</text></svg>",
+  "back": "उमा साहस से उत्तर देती; रामस्वरूप राज़ छिपाते; प्रेमा पुराने विचार; गोपालप्रसाद हिसाब; शंकर शर्म; रतन हास्य।",
+  "tags": [
+   "character"
+  ]
+ },
+ {
+  "id": "das-bindu-card",
+  "kind": "process",
+  "title": "एकांकी के दस बिंदु",
+  "svg": "<svg viewBox=\"0 0 240 160\" role=\"img\" aria-label=\"दस बिंदु\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><text x=\"120\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">नाम · लेखक · पात्र</text><text x=\"120\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">परिवेश · रंग-निर्देश</text><text x=\"120\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">संवाद-निर्देश · समस्या</text><text x=\"120\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">संवाद · मुख्य विचार</text><text x=\"120\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">परिणाम</text></svg>",
+  "back": "हर बिंदु का एक उदाहरण 'रीढ़ की हड्डी' से याद रखिए।",
+  "tags": [
+   "genre"
+  ]
+ }
+]

@@ -3855,7 +3855,8 @@
                         "fill": 10,
                         "draw": 3,
                         "mnemonic": 4,
-                        "steps": 2
+                        "steps": 2,
+                        "video": 3
                       },
                       "words": 4954,
                       "read_minutes": 19,
@@ -7010,11 +7011,55 @@
                       "number": 6,
                       "title": "रीढ़ की हड्डी",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · शीर्षक की सार्थकता और उमा का चरित्र · एकांकी के तत्त्व · मुहावरे (व्याकरण) · कभी-कभी 5 अंक की टिप्पणी या लाइव रिपोर्ट (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "जगदीशचंद्र माथुर · 1939 का एकांकी · लड़की की परख · रामस्वरूप का अंतर्द्वंद्व · गोपालप्रसाद की दकियानूसी सोच · उमा का उत्तर · रीढ़ की हड्डी के दो अर्थ · असली मेरुदंड और झुका सिर · एकांकी के दस बिंदु · मुहावरे · टिप्पणी",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 2,
+                        "mnemonic": 4,
+                        "fill": 8,
+                        "explain": 4,
+                        "numerical": 2,
+                        "compare": 2,
+                        "figure": 1,
+                        "graph": 1,
+                        "draw": 1,
+                        "video": 3
+                      },
+                      "words": 4288,
+                      "read_minutes": 17,
+                      "book": {
+                        "file": "ihga106",
+                        "pages": [
+                          2,
+                          13
+                        ],
+                        "play": true,
+                        "drop": [
+                          "रीढ़ की हड्डी",
+                          "रीढ़ की हड् डी",
+                          "गंगा",
+                          "गगं ा"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 10,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-07",
@@ -7108,10 +7153,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 12
               },
               "exam_mode": null

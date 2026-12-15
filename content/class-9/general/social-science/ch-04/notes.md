@@ -224,6 +224,14 @@ Hunters made tools to *get* food; farmers made polished axes and grinding stones
 
 It happened at different times in different places: wheat and barley in **West Asia**, millets and rice in **India**, millets in **North China**, rice by the Yangtze, pearl millet in **West Africa**.
 
+```ng-video
+id: video-agricultural-revolution
+title: The Agricultural Revolution: Crash Course World History #1
+youtube: https://www.youtube.com/watch?v=Yocja_N5s1I
+channel: CrashCourse
+note: (About 11 minutes, English; the presenter gives his own opinions, so keep to the facts.) Then list on paper three changes farming brought to daily life, and one problem it created.
+```
+
 ```ng-fill
 id: ch04-crops-fill
 title: First crops by region
@@ -341,6 +349,14 @@ Farming and trade were tied to the temple, which only priests and priestesses co
 
 <aside class="side-note"><b>Side note:</b> Why 60? It can be divided exactly by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, twelve divisors in all, against four for 10. Halves, thirds, quarters and fifths of an hour are all whole minutes.</aside>
 
+```ng-video
+id: video-mesopotamia
+title: Mesopotamia: Crash Course World History #3
+youtube: https://www.youtube.com/watch?v=sohXPx_XZ6Y
+channel: CrashCourse
+note: (About 11 minutes, English.) Afterwards, write on paper four Sumerian firsts from this section (canals, ziggurat, wheel, counting in sixties) with one line on why each mattered.
+```
+
 ```ng-fill
 id: ch04-sumer-firsts
 title: Sumerian firsts
@@ -423,6 +439,14 @@ Every summer the Nile flooded and left a layer of black silt. Egyptians called t
 Counting days between floods gave a **calendar**: 12 months of 30 days plus 5 extra days, 365 in all, in three seasons of four months (flood, growing, harvest), fixed by the rising of the star Sirius. The real year is about a quarter-day longer, so the calendar slowly slipped against the seasons.
 
 <aside class="discovery"><span class="discovery__kicker">Discovery · Rashid (Rosetta), Egypt, 1799 · Paris, 1822</span><b class="discovery__title">A stone that spoke three ways</b><p>French soldiers repairing a fort found a dark slab carrying one decree in three scripts: hieroglyphs, a later Egyptian script, and Greek, which scholars could still read. Comparing royal names ringed in ovals, the French linguist Jean-François Champollion worked out in 1822 how the hieroglyphs worked.</p><p class="discovery__why"><b>Why it matters here:</b> once a script can be read, a civilisation starts to speak for itself. The Harappan script still waits for its "Rosetta stone".</p></aside>
+
+```ng-video
+id: video-ancient-egypt
+title: Ancient Egypt: Crash Course World History #4
+youtube: https://www.youtube.com/watch?v=Z3Wvw6BivVI
+channel: CrashCourse
+note: (About 12 minutes, English.) Pause at the Nile flood, then draw the river with its black-soil strip on paper and write three ways the flood shaped Egyptian life.
+```
 
 ```ng-numerical
 id: ch04-calendar-slip

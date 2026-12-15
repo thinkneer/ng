@@ -100,6 +100,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 51 were folded into Lessons on 15 Dec 2026 (run 51). Next condense at run 59 or 40 lines._
+- 2026-12-15 · Class 9 Hindi ch-06 रीढ़ की हड्डी (ihga106 from Drive, 20 pages): a **one-act play** works as one section per scene (six, one shared-sound mnemonic), then sections for the title's meanings, characters, the book's ten-point genre box and the stage/dialogue directions; every directions question needs one example of each kind.
+- The title carried the innovation: a play called "the spine" became a real-spine section (own S-curve figure, forward-head load graph). Fit a simple formula to published model values (5 + 25 sin θ matched Hansraj's 5/12/18/22/27 kg) and label it a rough estimate.
+- Satire chapters need "both sides" tips for every adult (Ramswaroop educated his daughter *and* hid it); traps: one meaning of the title, the song stopping from tiredness, the ending as "just funny".
+- Play recipes on Ganga: `"play": true`, pages without the bio, `end_before` "अभ्यास"; pdf.js doubles speaker names and garbles them, so no sections, as before.
+- SST backfill: CrashCourse World History #1, #3, #4 fit early-civilisation sections; ids oEmbed-checked directly.
 - 2026-12-15 · Class 9 Hindi ch-05 आखिरी चट्टान तक (ihga105 from Drive, 16 pages): a **travelogue** works as one section per stop of the journey (eight stops, one sentence mnemonic) plus one section for the book's genre box (its six elements became six "द") and one per exercise group.
 - The innovation came again from one sentence that hides physics: "the far horizon" and "only from the high dune" became d ≈ 3.57√h (figure, graph, numerical, an sa3 with a boxed answer). Sunset colours and the shrinking beach got a side note and a video each (scattering, tides).
 - MCQ answer traps in the book are worth a tip box each: the sunset was seen from a later dune, not Sand Hill; "forgot I am I" is wonder, not confusion.
