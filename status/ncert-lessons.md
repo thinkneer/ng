@@ -64,6 +64,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-03 (Atmosphere and Climate, iest103, 22 pages, 16 MB: fetched from ncert.nic.in with the Root YE bundle): a geography chapter of many small facts reads best when **one rule does most of the work**: hot → rising air → low pressure, cold → sinking → high, wind from high to low. Breezes, the monsoon and the climate graph all became the same rule at a different scale.
+- Give SST chapters numbers too: oxygen in your classroom, 10 N on every cm² (≈ 100 kg on a palm), CO₂ from a fan left on, the weight of the whole sky. They make "why don't we feel air pressure?" stick better than a definition.
+- The book's exercise built on a data table it calls representational: teach the skill with our own made-up station (labelled made-up) and put the reasoning (equable, retreating monsoon, altitude) into a case question.
+- Understanding Society layout: bullet glyph U+0093 before each "Term:" paragraph means a section anchor on "Stratosphere: Above…" splits after the glyph; tables become h2 pieces, so skip Table 3.1/3.2 and the tick-box activity (`skip` to the next section's anchor works). No `maths` flag needed.
+- `ng-compare` with long one-word column heads (Troposphere/Stratosphere) WARNs at 360 px: put a soft hyphen in the head and keep cells to short words.
 - 2026-12-15 · Class 9 Maths ch-14 (Surface Area and Volume, iemh206, Part II, 26 pages + nets): a formula-heavy chapter reads best with **one question asked of every solid, "wrap it or fill it?"**, and each formula met as picture → numbers → why (net, unrolled rectangle, unrolled sector, three cones of salt, the hat-box cylinder).
 - The cancelling-quantity trick worked again twice: the best can (fixed volume, least metal at h = 2r) as a living graph + Sheets problem + la5, and the grid packing fraction π/6 (radius cancels) as a Sheets problem + case.
 - Mensuration traps are about *which* length or surface: slant vs vertical height, diameter vs radius, open vs closed, curved vs total; one `:::tip` at each point beat a list.

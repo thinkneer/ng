@@ -3207,11 +3207,137 @@
                       "number": 3,
                       "title": "Atmosphere and Climate",
                       "unit": "geo",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Geography (placeholder 20 marks, shared by Ch 2, 3, 10, 11); the layers diagram, weather vs climate, the monsoon mechanism and land and sea breezes are favourite 3- and 5-mark questions (estimate)",
+                      "summary": "Composition of air · five layers · air pressure · weather vs climate · temperature zones · humidity and precipitation · wind · sea and land breezes · seasons of India · the monsoon · climate change · Punjab floods 2025 · climate graphs",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "figure": 5,
+                        "draw": 5,
+                        "numerical": 4,
+                        "mnemonic": 5,
+                        "graph": 1,
+                        "compare": 3,
+                        "fill": 8,
+                        "steps": 2
+                      },
+                      "words": 5113,
+                      "read_minutes": 20,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest103",
+                        "pages": [
+                          1,
+                          21
+                        ],
+                        "start_at": "What do you see when",
+                        "end_before": "Before we move on",
+                        "skip": [
+                          {
+                            "from": "Table 3.1. Wind speeds and",
+                            "to": "Local winds such as the"
+                          },
+                          {
+                            "from": "Table 3.2. Traditional Indian seasons.",
+                            "to": "THINK ABOUT IT"
+                          },
+                          {
+                            "from": "My Carbon Footprint Step 1:",
+                            "to": "Punjab Floods 2025: A Case"
+                          }
+                        ],
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 – Part 1",
+                          "3 – Atmosphere",
+                          "and Climate"
+                        ],
+                        "sections": [
+                          {
+                            "at": "What do you see when",
+                            "notes": "A blanket of air"
+                          },
+                          {
+                            "at": "Composition of the Atmosphere",
+                            "notes": "What air is made of"
+                          },
+                          {
+                            "at": "Structure of the Atmosphere",
+                            "notes": "Five layers, one ladder"
+                          },
+                          {
+                            "at": "Stratosphere: Above the troposphere",
+                            "notes": "Life in each layer"
+                          },
+                          {
+                            "at": "The air above us exerts",
+                            "notes": "Air presses on you"
+                          },
+                          {
+                            "at": "Weather and Climate",
+                            "notes": "Weather and climate"
+                          },
+                          {
+                            "at": "Temperature: The temperature of",
+                            "notes": "Temperature and the Sun's angle"
+                          },
+                          {
+                            "at": "Humidity: When water evaporates",
+                            "notes": "Humidity and precipitation"
+                          },
+                          {
+                            "at": "Atmospheric pressure: The pressure",
+                            "notes": "Pressure, wind and its names"
+                          },
+                          {
+                            "at": "Local winds such as the",
+                            "notes": "Sea breeze and land breeze"
+                          },
+                          {
+                            "at": "Seasons in India",
+                            "notes": "Seasons of India"
+                          },
+                          {
+                            "at": "The climate of India is",
+                            "notes": "The monsoon: a wind that turns round"
+                          },
+                          {
+                            "at": "Monsoon plays a vital role",
+                            "notes": "The monsoon calendar and India's life"
+                          },
+                          {
+                            "at": "Climate Change",
+                            "notes": "Climate change and your carbon footprint"
+                          },
+                          {
+                            "at": "Punjab Floods 2025: A Case",
+                            "notes": "Case study: the Punjab floods of 2025"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-10",
@@ -3398,10 +3524,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 15
               },
               "exam_mode": "built"

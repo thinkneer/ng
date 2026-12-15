@@ -20,13 +20,14 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - **Setup (15 Nov 2026):** Class 9 and Social Science marked live in `data/classes.json`; `subject.json` with all 15 chapters; provisional pattern.
 - **ch-01 Understanding Social Science:** all six files. Read: 6 sections, figure "one drought, four lenses", sources figure, roti-journey steps, compare, fill, explain, 3 mnemonics. 11 cards. 17 questions (8 MCQ/A–R, 3 × 2, 3 × 3, 2 × 5, 1 case).
 - **ch-02 Shaping of the Earth's Surface:** all six files. Read: 9 sections; Earth's interior figure + draw, convection steps, plate-boundary figure, oxbow-lake steps, cave→arch→stack steps, karst cave figure, GLOF steps, 2 compares, 2 fills, explain, 3 mnemonics. 13 cards. 20 questions (10 MCQ/A–R, 3 × 2, 3 × 3, 2 × 5, 2 case).
+- **ch-03 Atmosphere and Climate (15 Dec 2026, NCERT run, iest103 from ncert.nic.in: the PDF is over Drive's 10 MB limit):** all six files + `sheets.md` + `book.json`. Read: 15 sections following the book (composition, layers, pressure, weather vs climate, temperature zones, humidity and precipitation, wind, breezes, seasons incl. the six ṛtus, the monsoon (two sections), climate change and carbon footprint, the Punjab floods 2025 case, and the book's climate-graph exercise taught with a made-up station). `You need from earlier` tip; a quick check before every *In one breath*. Own figures with pins: air pie, layers ladder, temperature zones, sea/land breeze, climate graph (4 `ng-draw`); `ng-steps` for wind and the south-west monsoon; 4 `ng-numerical` (oxygen in a classroom, cooling with height, air on your palm, CO₂ from a fan left on); living graph of temperature vs height with a ground-temperature slider (innovation); 3 compares; 5 mnemonics; discovery cards Teisserenc de Bort 1902, Torricelli 1643, Beaufort 1805, Halley 1686; side notes (aurora, Arthaśāstra rain measurement, old forecasts). Sheets: famous problems *How heavy is the sky?* and *Why Torricelli used mercury*. 26 questions (8 MCQ, 3 A–R, 5 × 2, 5 × 3, 3 × 5, 2 case), 14 cards, 27 dictionary links (20 new entries, 7 new social-science senses), 3 timeline events. content-check 0 FAIL / 0 WARN.
 - `node scripts/build-index.mjs` passes with no warnings; `node scripts/content-check.mjs social-science` 0 FAIL, 0 WARN.
 
 ## Corrections
 - none yet
 
 ## What's next (in this order)
-1. **ch-03 Atmosphere and Climate** (composition and layers, temperature, pressure belts, winds, humidity and rainfall, factors of climate, climate and human activity). Needs layer and pressure-belt figures.
+1. ~~ch-03~~ done 15 Dec 2026.
 2. ch-04 Early Humans and Beginning of Civilisation · ch-05 State and Society up to 1000 CE.
 3. ch-06 Democracy · ch-07 Elections.
 4. ch-08 Building Blocks in Economics: The Problem of Choice · ch-09 The Price Puzzle: What Drives the Market (demand/supply graphs).
