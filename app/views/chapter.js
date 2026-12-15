@@ -106,6 +106,7 @@ async function renderTab(tab, ctx) {
       panel.innerHTML = chapterTiles(ctx);
       bookButton(ctx, panel.querySelector('[data-bookbtn]'));
       panel.querySelector('[data-hl]')?.addEventListener('click', () => openHighlights(ctx));
+      linksTile(ctx, panel, node, src);
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -173,10 +174,65 @@ function chapterTiles(ctx) {
     ch.items?.fulltext ? chTile(r('text'), 'note', 'Full text', esc(ft.author || 'The whole work'), unit) : '',
     ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
     /^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : '',
+    '<span data-linksbtn hidden></span>',
     chTile(null, 'highlight', hi ? 'हाइलाइट' : 'My highlights', hi ? 'आपके नोट्स' : 'And my notes', unit, 'data-hl'),
     chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
   ].filter(Boolean);
   return `<div class="tools mb-4">${t.join('')}</div>`;
+}
+
+/* ---------- Links: every video and outside link in the chapter's notes, listed under the tiles (Niyaz, 15 Dec 2026) ---------- */
+// Built from the rendered notes, so whatever this member may not see (admin-only videos, X cards) is already gone.
+function videoMeta(src) {
+  const out = {};
+  for (const m of src.matchAll(/^```ng-video\s*\n([\s\S]*?)^```/gm)) {
+    const v = {}; for (const l of m[1].split('\n')) { const k = l.match(/^(\w+):\s*(.*)$/); if (k) v[k[1]] = k[2].trim(); }
+    if (v.id) out[v.id] = v;
+  }
+  return out;
+}
+const ytId = (s = '') => (s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || s.match(/^([\w-]{11})$/) || [])[1] || '';
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+function linksTile(ctx, panel, node, src) {
+  const slot = panel.querySelector('[data-linksbtn]'); if (!slot) return;
+  const hi = hindiBook(ctx.sub), unit = ctx.unit;
+  const meta = videoMeta(src);
+  const videos = [...node.querySelectorAll('.ngb--video[id]')].map((el) => ({ el, ...(meta[el.id.replace(/^ngb-/, '')] || {}) })).filter((v) => v.title);
+  const seen = new Set(), links = [];
+  for (const a of node.querySelectorAll('a[href^="http"]')) {
+    if (a.closest('.ngb') || seen.has(a.href)) continue;
+    seen.add(a.href);
+    const card = a.closest('aside');
+    const kind = card?.querySelector('b')?.textContent.replace(/:$/, '').trim();
+    links.push({ href: a.href, title: a.textContent.trim() || host(a.href), sub: [kind && kind !== a.textContent.trim() ? kind : '', host(a.href)].filter(Boolean).join(' · ') });
+  }
+  if (!videos.length && !links.length) { slot.remove(); return; }
+  const n = (k, one, many) => (k ? `${k} ${k === 1 ? one : many}` : '');
+  const line = hi ? [videos.length ? `${videos.length} वीडियो` : '', links.length ? `${links.length} लिंक` : ''].filter(Boolean).join(' · ') : [n(videos.length, 'video', 'videos'), n(links.length, 'link', 'links')].filter(Boolean).join(' · ');
+  slot.outerHTML = chTile(null, 'play', hi ? 'लिंक' : 'Links', line, unit, 'data-links aria-expanded="false" aria-controls="ch-links"');
+  const fmt = (t) => { if (!t) return ''; if (/:/.test(t)) return t; const s = Number(t); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+  const box = document.createElement('div');
+  box.id = 'ch-links'; box.className = 'ch-links mb-4'; box.hidden = true; box.style.setProperty('--unit', `#${unit.colour}`);
+  box.innerHTML = `${videos.length ? `<div class="list__header" style="padding-left:0">${hi ? 'वीडियो' : 'Videos'}</div>
+    <div class="list">${videos.map((v, i) => `<button type="button" class="list__item has-leading pressable ch-links__v" data-v="${i}"><img class="ch-links__thumb" src="https://i.ytimg.com/vi/${encodeURIComponent(ytId(v.youtube))}/mqdefault.jpg" alt="" loading="lazy" width="80" height="45"><span class="list__body"><span class="list__title">${esc(v.title)}</span><span class="list__sub">${esc(v.channel || 'YouTube')}${v.start ? ` · ${esc(fmt(v.start))}${v.end ? `–${esc(fmt(v.end))}` : ''}` : ''}</span></span><span class="list__trailing">${icon('play', { class: 'chev' })}</span></button>`).join('')}</div>` : ''}
+    ${links.length ? `<div class="list__header" style="padding-left:0;margin-top:var(--s-3)">${hi ? 'लिंक' : 'Links'}</div>
+    <div class="list">${links.map((l) => `<a class="list__item has-leading pressable" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer"><span class="list__leading">${icon('external')}</span><span class="list__body"><span class="list__title">${esc(l.title)}</span><span class="list__sub">${esc(l.sub)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('')}</div>` : ''}`;
+  const tools = panel.querySelector('.tools');
+  tools.after(box);
+  const btn = tools.querySelector('[data-links]');
+  btn.addEventListener('click', () => { box.hidden = !box.hidden; btn.setAttribute('aria-expanded', String(!box.hidden)); haptic(); });
+  // A video row opens the video where it sits in the notes and starts it.
+  box.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-v]'); if (!b) return;
+    const el = videos[Number(b.dataset.v)].el;
+    const go = () => el.scrollIntoView({ block: 'center' });
+    go();
+    // The block renders once it is near the screen; then scroll again (sections above may have grown) and start it.
+    const play = () => { go(); el.querySelector('.ngv__play')?.click(); };
+    if (el.querySelector('.ngv__play')) play();
+    else new MutationObserver((_, o) => { if (el.querySelector('.ngv__play')) { o.disconnect(); play(); } }).observe(el, { childList: true, subtree: true });
+  });
 }
 
 function cardsButton({ cls, stream, sub, ch, unit }) {
