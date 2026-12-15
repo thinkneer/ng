@@ -1,5 +1,6 @@
 // ng-video: one short YouTube video for exactly this topic, played inside the page.
-// Nothing loads from YouTube until the student taps Play (saves data, no tracking before that); then the
+// The tile shows YouTube's thumbnail picture (an image from i.ytimg.com, no cookies); the player itself loads
+// only when the student taps Play (saves data, no tracking before that); then the
 // privacy-enhanced player (youtube-nocookie.com) opens in place at the chosen start, with no related videos
 // from other channels at the end. Offline it says so. A printout shows the title and the link as text.
 import { esc, icon, haptic, md } from './kit.js';
@@ -10,9 +11,8 @@ export async function render(body, spec) {
   const watch = `https://www.youtube.com/watch?v=${spec.vid}${spec.from ? `&t=${spec.from}s` : ''}`;
   const span = spec.from != null || spec.to != null ? `${fmt(spec.from ?? 0)}${spec.to != null ? `–${fmt(spec.to)}` : ' on'}` : '';
   const note = spec.note ? await md(spec.note) : '';
-  const admin = String(spec.audience || '').trim() === 'admin'; // admin-only tiles show YouTube's thumbnail (students' videos load nothing before the tap)
-  body.innerHTML = `<div class="ngv${admin ? ' ngv--thumb' : ''}">
-      <div class="ngv__frame"${admin ? ` style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(spec.vid)}/hqdefault.jpg')"` : ''}>
+  body.innerHTML = `<div class="ngv ngv--thumb">
+      <div class="ngv__frame" style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(spec.vid)}/hqdefault.jpg')">
         <button class="ngv__play" type="button" aria-label="Play video: ${esc(spec.title)}">
           <span class="ngv__btn">${icon('play')}</span>
           <span class="ngv__cap">Tap to play${span ? ` · ${esc(span)}` : ''}</span>

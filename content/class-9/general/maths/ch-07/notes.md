@@ -163,8 +163,8 @@ id: watch-coin-toss
 title: How random is a coin toss?
 youtube: https://www.youtube.com/watch?v=AYnJv68T3MM
 channel: Numberphile
-audience: admin
 note: A real experiment on how fair a tossed coin is. Then toss a coin 50 times, tally heads in fives, and write your experimental probability as a fraction.
+audience: admin
 ```
 
 **In one breath:** Experimental probability = number of times the event happened ÷ number of trials, also called the relative frequency. It is an estimate, and the only way when outcomes are not equally likely.
