@@ -1,0 +1,436 @@
+{
+ "title": "Big ideas in The Pursuit of AI",
+ "intro": "Nothing in AI arrived from nowhere. Here are the moments its main ideas appeared, oldest first, each linked to the chapter where you rebuild it. Dates are the usual publication dates; most ideas took years and many hands.",
+ "paper": "On one A4 page, draw a line from 1750 to today. From memory, place twelve of these ideas on it, each with its chapter and one equation or sketch. Then circle the one you could not yet rebuild from a blank page: that is your next study target.",
+ "events": [
+  {
+   "year": 1763,
+   "who": "Thomas Bayes (published by Richard Price)",
+   "where": "London",
+   "idea": "An essay found after Bayes's death shows how to turn evidence back into a probability for its cause: the seed of Bayes' rule.",
+   "then": "Every prior, posterior and uncertainty estimate in this book grows from it.",
+   "chapter": "ch-07"
+  },
+  {
+   "year": 1805,
+   "who": "Adrien-Marie Legendre",
+   "where": "Paris",
+   "idea": "Publishes the method of least squares for fitting comet orbits: choose the line that makes the sum of squared misses smallest.",
+   "then": "The first learning rule: data in, a fitted function out.",
+   "chapter": "ch-01"
+  },
+  {
+   "year": 1809,
+   "who": "Carl Friedrich Gauss",
+   "where": "Göttingen",
+   "idea": "Justifies least squares from bell-shaped (normal) errors and says he had used it since 1795: squared error is the likelihood of Gaussian noise.",
+   "then": "Loss functions and likelihoods are two views of one idea.",
+   "chapter": "ch-07",
+   "image": {
+    "file": "art/tl-gauss.jpg",
+    "alt": "Painted portrait of Carl Friedrich Gauss in old age, wearing a dark cap",
+    "credit": "Christian Albrecht Jensen, 1840. Public domain.",
+    "title": "Carl Friedrich Gauss",
+    "creator": "Christian Albrecht Jensen",
+    "date": "1840",
+    "licence": "PD-Art (PD-old)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+    "width": 400,
+    "height": 510
+   }
+  },
+  {
+   "year": 1812,
+   "who": "Pierre-Simon Laplace",
+   "where": "Paris",
+   "idea": "His Analytical Theory of Probabilities makes probability a working calculus of uncertainty, with the central limit theorem at its heart.",
+   "then": "Why averages of noisy gradients behave so well.",
+   "chapter": "ch-06"
+  },
+  {
+   "year": 1843,
+   "who": "Ada Lovelace",
+   "where": "London",
+   "idea": "Her notes on Babbage's Analytical Engine give a step-by-step program for Bernoulli numbers and argue the machine can only do what we order it to.",
+   "then": "Turing answered her 'objection' in 1950; learning machines reopen the question.",
+   "chapter": "ch-47",
+   "image": {
+    "file": "art/tl-lovelace.jpg",
+    "alt": "Photograph of Ada Lovelace seated, in a dark dress with a lace collar",
+    "credit": "Antoine Claudet, daguerreotype, about 1843. Public domain.",
+    "title": "Ada Lovelace",
+    "creator": "Antoine Claudet",
+    "date": "c. 1843",
+    "licence": "PD-old-100",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+    "width": 400,
+    "height": 518
+   }
+  },
+  {
+   "year": 1844,
+   "who": "Hermann Grassmann",
+   "where": "Stettin",
+   "idea": "A school teacher works out the algebra of quantities with direction and size in any number of dimensions: the first theory of vector spaces.",
+   "then": "Embeddings, inner products and 'directions of meaning' live in his spaces.",
+   "chapter": "ch-02",
+   "image": {
+    "file": "art/tl-grassmann.jpg",
+    "alt": "Etched portrait of Hermann Grassmann with a beard",
+    "credit": "Unknown engraver, 1894. Public domain.",
+    "title": "Hermann Grassmann",
+    "creator": "Unknown",
+    "date": "1894",
+    "licence": "PD-old-70",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hermann_Grassmann_etching.jpg",
+    "width": 400,
+    "height": 515
+   }
+  },
+  {
+   "year": 1847,
+   "who": "Augustin-Louis Cauchy",
+   "where": "Paris",
+   "idea": "To solve astronomy's equations, he proposes stepping downhill along the gradient of a sum of squares: gradient descent.",
+   "then": "Still the engine that trains every network you will build.",
+   "chapter": "ch-01",
+   "image": {
+    "file": "art/tl-cauchy.jpg",
+    "alt": "Painted portrait of Augustin-Louis Cauchy in a dark coat",
+    "credit": "Jean Roller, about 1840. Public domain.",
+    "title": "Augustin-Louis Cauchy",
+    "creator": "Jean Roller",
+    "date": "c. 1840",
+    "licence": "PD-Art (PD-old-100)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:French_School_-_Portrait_of_Augustin-Louis_Cauchy_(1789-1857).jpg",
+    "width": 400,
+    "height": 454
+   }
+  },
+  {
+   "year": 1858,
+   "who": "Arthur Cayley",
+   "where": "London",
+   "idea": "His memoir on matrices treats a whole table of numbers as one object you can add, multiply and invert.",
+   "then": "A neural layer is a matrix acting on a vector.",
+   "chapter": "ch-03"
+  },
+  {
+   "year": 1901,
+   "who": "Karl Pearson",
+   "where": "London",
+   "idea": "Finds the lines and planes that fit a cloud of points best: what we now call principal component analysis.",
+   "then": "The SVD and low-rank structure behind compression and LoRA.",
+   "chapter": "ch-04"
+  },
+  {
+   "year": 1913,
+   "who": "Andrey Markov",
+   "where": "St Petersburg",
+   "idea": "Counts 20,000 letters of Pushkin's Eugene Onegin and shows each letter's chance depends on the one before: the first statistical model of language.",
+   "then": "Next-token prediction is the same question, asked with a much longer memory.",
+   "chapter": "ch-26",
+   "image": {
+    "file": "art/tl-markov.jpg",
+    "alt": "Photograph of a young Andrey Markov",
+    "credit": "Unknown photographer, 1886. Public domain.",
+    "title": "Andrey Markov",
+    "creator": "Unknown",
+    "date": "1886",
+    "licence": "PD-old",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Andrei_Markov.jpg",
+    "width": 400,
+    "height": 573
+   }
+  },
+  {
+   "year": 1943,
+   "who": "Warren McCulloch and Walter Pitts",
+   "where": "Chicago",
+   "idea": "Model a neuron as a threshold unit and show networks of them can compute logic.",
+   "then": "The artificial neuron, decades before anyone could train one.",
+   "chapter": "ch-46"
+  },
+  {
+   "year": 1948,
+   "who": "Claude Shannon",
+   "where": "Bell Labs, New Jersey",
+   "idea": "Defines information as entropy, and generates fake English from letter and word statistics to show how much structure language has.",
+   "then": "Cross-entropy, the loss of every language model, is his measure.",
+   "chapter": "ch-08"
+  },
+  {
+   "year": 1950,
+   "who": "Alan Turing",
+   "where": "Manchester",
+   "idea": "Asks 'Can machines think?', replaces it with the imitation game, and suggests building a child machine that learns.",
+   "chapter": "ch-47"
+  },
+  {
+   "year": 1951,
+   "who": "Herbert Robbins and Sutton Monro",
+   "where": "Chapel Hill",
+   "idea": "Prove that steps taken on noisy measurements still reach the answer if the step sizes shrink in the right way.",
+   "then": "The theory behind stochastic gradient descent and learning-rate schedules.",
+   "chapter": "ch-12"
+  },
+  {
+   "year": 1956,
+   "who": "John McCarthy, Marvin Minsky, Claude Shannon, Nathaniel Rochester",
+   "where": "Dartmouth College, New Hampshire",
+   "idea": "A summer workshop under a name coined in their 1955 proposal, 'artificial intelligence', launches the field."
+  },
+  {
+   "year": 1957,
+   "who": "Richard Bellman",
+   "where": "RAND, Santa Monica",
+   "idea": "His book Dynamic Programming breaks long decisions into one step plus the value of what follows: the Bellman equation.",
+   "then": "The backbone of reinforcement learning.",
+   "chapter": "ch-32"
+  },
+  {
+   "year": 1958,
+   "who": "Frank Rosenblatt",
+   "where": "Buffalo, New York",
+   "idea": "The perceptron: a neuron whose weights learn from its own mistakes, with a proof that it finds a separating line when one exists.",
+   "chapter": "ch-16"
+  },
+  {
+   "year": 1963,
+   "who": "Edward Lorenz",
+   "where": "MIT",
+   "idea": "Three simple equations of a weather model turn out to be chaotic: tiny changes in the start grow without limit.",
+   "then": "Why training dynamics and exploding gradients need the tools of dynamical systems.",
+   "chapter": "ch-15"
+  },
+  {
+   "year": 1968,
+   "who": "Peter Hart, Nils Nilsson, Bertram Raphael",
+   "where": "SRI, Menlo Park",
+   "idea": "A* search finds shortest paths fast by adding a guess of the distance still to go.",
+   "then": "Search plus a learned guess is how game-playing and reasoning systems plan.",
+   "chapter": "ch-14"
+  },
+  {
+   "year": 1969,
+   "who": "Marvin Minsky and Seymour Papert",
+   "where": "MIT",
+   "idea": "Their book Perceptrons proves what a single layer can never compute, such as XOR.",
+   "then": "Hidden layers are the answer; training them took another 17 years.",
+   "chapter": "ch-17"
+  },
+  {
+   "year": 1970,
+   "who": "Seppo Linnainmaa",
+   "where": "Helsinki",
+   "idea": "His master's thesis describes reverse-mode automatic differentiation: gradients of a long computation for about the cost of running it once.",
+   "then": "Backpropagation is this idea applied to networks.",
+   "chapter": "ch-18"
+  },
+  {
+   "year": 1971,
+   "who": "Vladimir Vapnik and Alexey Chervonenkis",
+   "where": "Moscow",
+   "idea": "Bound how far training error can sit from true error using the capacity of a model class (the VC dimension).",
+   "then": "Deep networks break the naive reading of these bounds, which is still an open puzzle.",
+   "chapter": "ch-09"
+  },
+  {
+   "year": 1982,
+   "who": "John Hopfield",
+   "where": "Caltech",
+   "idea": "A network with an energy function stores memories as valleys and recalls them by rolling downhill.",
+   "then": "Physics and learning meet; energy-based models follow.",
+   "chapter": "ch-48"
+  },
+  {
+   "year": 1986,
+   "who": "David Rumelhart, Geoffrey Hinton, Ronald Williams",
+   "where": "San Diego and Pittsburgh",
+   "idea": "Show that backpropagation trains hidden layers to discover useful features of their own.",
+   "then": "Multilayer networks become trainable in practice.",
+   "chapter": "ch-18"
+  },
+  {
+   "year": 1989,
+   "who": "George Cybenko",
+   "where": "Urbana, Illinois",
+   "idea": "Proves one hidden layer of sigmoid units can approximate any continuous function as closely as you like (with enough units).",
+   "then": "Says what is possible, not how to find it or how many units it takes.",
+   "chapter": "ch-17"
+  },
+  {
+   "year": 1989,
+   "who": "Yann LeCun and colleagues",
+   "where": "Bell Labs, New Jersey",
+   "idea": "A convolutional network trained by backpropagation reads handwritten zip codes, sharing weights across the image.",
+   "then": "Built-in symmetry (inductive bias) as a design principle.",
+   "chapter": "ch-21"
+  },
+  {
+   "year": 1997,
+   "who": "Sepp Hochreiter and Jürgen Schmidhuber",
+   "where": "Munich and Lugano",
+   "idea": "The LSTM adds a gated memory cell so error signals survive across long sequences instead of vanishing.",
+   "chapter": "ch-22"
+  },
+  {
+   "year": 2003,
+   "who": "Yoshua Bengio and colleagues",
+   "where": "Montreal",
+   "idea": "A neural network predicts the next word from learned word vectors, beating counting methods.",
+   "then": "The direct ancestor of today's language models, and of your dragon.",
+   "chapter": "ch-26"
+  },
+  {
+   "year": 2012,
+   "who": "Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton",
+   "where": "Toronto",
+   "idea": "AlexNet, trained on two gaming GPUs, wins the ImageNet contest by a wide margin.",
+   "then": "Data plus parallel hardware changes what is practical.",
+   "chapter": "ch-38"
+  },
+  {
+   "year": 2013,
+   "who": "Tomas Mikolov and colleagues",
+   "where": "Google",
+   "idea": "word2vec learns word vectors in which directions carry meaning, such as king minus man plus woman landing near queen.",
+   "chapter": "ch-23"
+  },
+  {
+   "year": 2013,
+   "who": "Diederik Kingma and Max Welling",
+   "where": "Amsterdam",
+   "idea": "The variational autoencoder trains a generative model by maximising a lower bound on the likelihood (the ELBO).",
+   "chapter": "ch-28"
+  },
+  {
+   "year": 2014,
+   "who": "Ian Goodfellow and colleagues",
+   "where": "Montreal",
+   "idea": "Generative adversarial networks: a generator and a judge trained against each other as a two-player game.",
+   "chapter": "ch-29"
+  },
+  {
+   "year": 2014,
+   "who": "Dzmitry Bahdanau, Kyunghyun Cho, Yoshua Bengio",
+   "where": "Montreal",
+   "idea": "Let a translation model look back at every input word and weight them: attention.",
+   "chapter": "ch-24"
+  },
+  {
+   "year": 2014,
+   "who": "Diederik Kingma and Jimmy Ba",
+   "where": "Amsterdam and Toronto",
+   "idea": "Adam scales each weight's step by running averages of its gradients and their squares.",
+   "then": "The default optimiser for transformers.",
+   "chapter": "ch-11"
+  },
+  {
+   "year": 2015,
+   "who": "Sergey Ioffe and Christian Szegedy",
+   "where": "Google",
+   "idea": "Batch normalisation rescales each layer's signals during training, letting deep networks train much faster.",
+   "chapter": "ch-19"
+  },
+  {
+   "year": 2016,
+   "who": "DeepMind's AlphaGo",
+   "where": "Seoul",
+   "idea": "Beats Lee Sedol at Go by combining learned move and value networks with tree search.",
+   "then": "Search at decision time is the root of 'test-time compute'.",
+   "chapter": "ch-35"
+  },
+  {
+   "year": 2016,
+   "who": "Chiyuan Zhang and colleagues",
+   "idea": "Networks that generalise well can also memorise completely random labels, so capacity alone cannot explain generalisation.",
+   "chapter": "ch-20"
+  },
+  {
+   "year": 2016,
+   "who": "Dario Amodei and colleagues",
+   "idea": "'Concrete Problems in AI Safety' names reward hacking, side effects and scalable oversight as research problems.",
+   "chapter": "ch-44"
+  },
+  {
+   "year": 2017,
+   "who": "Ashish Vaswani and colleagues",
+   "where": "Google",
+   "idea": "'Attention Is All You Need': the transformer drops recurrence and builds everything from attention and feed-forward layers.",
+   "then": "The architecture you will build piece by piece.",
+   "chapter": "ch-25"
+  },
+  {
+   "year": 2017,
+   "who": "John Schulman and colleagues",
+   "where": "OpenAI",
+   "idea": "PPO keeps each policy update small with a clipped objective, making policy gradients stable enough for wide use.",
+   "chapter": "ch-33"
+  },
+  {
+   "year": 2017,
+   "who": "Paul Christiano and colleagues",
+   "idea": "Train a reward model from people's choices between pairs of behaviours, then optimise a policy against it.",
+   "then": "The basis of RLHF.",
+   "chapter": "ch-34"
+  },
+  {
+   "year": 2018,
+   "who": "Arthur Jacot, Franck Gabriel, Clément Hongler",
+   "where": "Lausanne",
+   "idea": "Very wide networks train like kernel machines: the neural tangent kernel.",
+   "then": "A solvable limit; real networks learn features, which it misses.",
+   "chapter": "ch-45"
+  },
+  {
+   "year": 2020,
+   "who": "Jared Kaplan and colleagues",
+   "where": "OpenAI",
+   "idea": "Language-model loss falls as a smooth power law in parameters, data and compute over many orders of magnitude.",
+   "then": "Measured regularities, not laws of nature; Chinchilla (2022) revised the best data-to-size ratio.",
+   "chapter": "ch-27"
+  },
+  {
+   "year": 2020,
+   "who": "Jonathan Ho, Ajay Jain, Pieter Abbeel",
+   "where": "Berkeley",
+   "idea": "Diffusion models learn to undo noise step by step and generate high-quality images.",
+   "chapter": "ch-30"
+  },
+  {
+   "year": 2020,
+   "who": "Patrick Lewis and colleagues",
+   "idea": "Retrieval-augmented generation: fetch documents first, then generate from them.",
+   "chapter": "ch-36"
+  },
+  {
+   "year": 2021,
+   "who": "Edward Hu and colleagues",
+   "where": "Microsoft",
+   "idea": "LoRA fine-tunes a large model by learning small low-rank changes to its weight matrices.",
+   "chapter": "ch-41"
+  },
+  {
+   "year": 2022,
+   "who": "Long Ouyang and colleagues",
+   "where": "OpenAI",
+   "idea": "InstructGPT: supervised examples plus RLHF make a model follow instructions; people preferred a much smaller tuned model to the base one.",
+   "chapter": "ch-34"
+  },
+  {
+   "year": 2022,
+   "who": "Jason Wei and colleagues",
+   "where": "Google",
+   "idea": "Chain-of-thought prompting: showing worked steps makes large models much better at multi-step problems.",
+   "chapter": "ch-35"
+  },
+  {
+   "year": 2022,
+   "who": "Nelson Elhage and colleagues",
+   "where": "Anthropic",
+   "idea": "Toy models show networks pack more features than they have neurons (superposition), which makes single neurons hard to read.",
+   "chapter": "ch-43"
+  }
+ ]
+}

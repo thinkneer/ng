@@ -82,9 +82,14 @@ export async function subject(route) {
 /** Depth-first books: the way in. A timeline guide (HVAC History) and/or a roadmap (HVAC Mastery, the IIT KGP course, Feynman). */
 function guideCards(cls, stream, sub) {
   const card = (href, ic, title, line) => `<a class="card continue pressable mb-4" href="${href}" style="--unit:#${sub.colour}"><span class="list__leading">${icon(ic)}</span><span class="continue__main"><span class="continue__title">${title}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${line}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+  // A book with a roadmap starts there; its timeline is then the Big ideas story (the AI book).
+  const tl = sub.timeline ? (sub.roadmap
+    ? card(routeFor(cls.id, stream.id, sub.id, 'timeline'), 'clock', 'Big ideas', 'How the ideas grew, each milestone linked to its chapter')
+    : card(routeFor(cls.id, stream.id, sub.id, 'timeline'), 'clock', 'Timeline guide', 'Start here: the whole story in order, each milestone linked to its chapter')) : '';
   return [
-    sub.timeline ? card(routeFor(cls.id, stream.id, sub.id, 'timeline'), 'clock', 'Timeline guide', 'Start here: the whole story in order, each milestone linked to its chapter') : '',
+    sub.roadmap ? '' : tl,
     sub.roadmap ? (hindiBook(sub) ? card(routeFor(cls.id, stream.id, sub.id, 'roadmap'), 'route', 'रोडमैप', 'यहाँ से शुरू करें: क्या किस क्रम में सीखें, और आप कहाँ तक पहुँचे') : card(routeFor(cls.id, stream.id, sub.id, 'roadmap'), 'route', 'Roadmap', 'Start here: what to learn in what order, and the problems you will be able to solve')) : '',
+    sub.roadmap ? tl : '',
   ].join('');
 }
 
