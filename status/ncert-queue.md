@@ -80,7 +80,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 social-science ch-12 · 2026-12-15 13:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -132,7 +131,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-09
 - [x] social-science ch-10
 - [x] social-science ch-11
-- [ ] social-science ch-12
+- [x] social-science ch-12
 - [ ] social-science ch-13 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
@@ -254,3 +253,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 12:50 UTC · Class 9 · social-science ch-10 Oceans and Life (iest201 from ncert.nic.in, Part 2 ch 1, 20 pages) · new chapter: 15 sections, 5 own figures with pins (ocean floor, wave parts, spring vs neap, North Atlantic currents, maritime zones; 3 `ng-draw`), 2 `ng-steps`, tide-window living graph (innovation), 4 `ng-numerical`, 6 mnemonics, 4 discovery cards, Sheets (tsunami of 2004; India's EEZ), 28 questions, 13 cards, 28 dictionary links (24 new), 3 timeline events, 2 videos + 2 admin-only, no X post found, recipe 14/14 · backfilled Maths ch-12 (2 Khan Academy videos) · next: social-science ch-11 Life on Earth (iest202); next backfill Maths ch-13
 - 2026-12-15 13:20 UTC · Class 12 · Priority: english-core reading-case question bank (no NCERT chapter: reading passages are our own) · 3 → 25 Qs: 9 warm-up MCQs on mini datasets (trend words, share, percentage points, fact vs opinion, chart choice, largest change, average, 'marginal', sample limits), 8 two-mark data items (trend, compare, self-selected sample, inference, points vs %, outlier, main finding, correlation), 5 new 10-mark passages with a 3-column table each (cycle lanes, canteen waste, reading survey, urban heat, beach litter; 6 × 1 + 2 × 2, passage inside the stem so papers are self-contained); old case q03 given a script-style top-level answer; notes table cut to 3 columns (0 WARN) · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · next: english-core reading-unseen (3 Qs), then writing-article-report (6)
 - 2026-12-15 13:00 UTC · Class 9 · social-science ch-11 Life on Earth · new chapter: 18 sections, energy-pyramid living graph + tiger and lungs famous problems, 30 questions, 13 cards, 21 new dictionary terms (+3 senses, 25 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards, recipe iest202 17/17 · backfill: maths ch-13 (2 Khan Academy videos; every Class 9 Maths chapter now has videos) · next: social-science ch-12, backfill science ch-01
+- 2026-12-15 14:00 UTC · Class 9 · social-science ch-12 Resistance and Resilience: 1000–1700 CE (iest203 from Drive, Part 2 ch 3, 34 pages) · new chapter: 18 sections, siege-arithmetic idea carried through (fort plan + draw, living siege graph = innovation, numerical, Sheets, la5), 28 questions, 13 cards, 19 new dictionary terms (+1 sense, 24 links), 2 timeline events, 2 videos for everyone, 1 admin-only, 0 X cards; recipe iest203 18/18 · backfilled science ch-01 (1 video for everyone, 1 admin-only) · next: social-science ch-13 Governance and Public Policy (iest204)

@@ -105,6 +105,17 @@ Symbols often come from history, not from English. The speed of light is written
 
 The same care saves lives in medicine: a syrup dose written as "5" could mean 5 mL or 5 mg, which are very different amounts of a drug. Doctors and pharmacists always write the unit.
 
+```ng-video
+id: watch-mars-orbiter-units
+title: Metric VS Imperial // The REAL reason NASA lost a 327 Million Dollar Mission to Mars
+youtube: https://www.youtube.com/watch?v=u4r0yrF_Wa0
+channel: Everyday Astronaut
+start: 11:38
+end: 16:10
+audience: admin
+note: Afterwards, write on paper the two units the teams mixed up and one rule that would have caught the slip.
+```
+
 ```ng-numerical
 id: fuel-litres
 title: Kilograms of fuel to litres
@@ -275,6 +286,14 @@ The same steps answer the book's breathing question. At rest you take about 15 b
 :::tip Too small or too big?
 Before you write the final answer, compare it with something you know. A family eating 1 kg of rice a month is clearly too little; ten tonnes is clearly too much. If your answer is outside the sensible range, look for a missed unit or a factor of 60 or 1000.
 :::
+
+```ng-video
+id: watch-fermi-estimate
+title: A clever way to estimate enormous numbers - Michael Mitchell
+youtube: https://www.youtube.com/watch?v=0YzvupOX8Is
+channel: TED-Ed
+note: Afterwards, estimate on paper how many breaths you take in a year, writing each round number and its unit, then check the answer is sensible.
+```
 
 ```ng-numerical
 id: blood-per-day
