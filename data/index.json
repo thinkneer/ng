@@ -630,7 +630,8 @@
                         "graph": 2,
                         "explain": 3,
                         "derive": 1,
-                        "mnemonic": 4
+                        "mnemonic": 4,
+                        "video": 2
                       },
                       "words": 3889,
                       "read_minutes": 15,
@@ -3524,11 +3525,149 @@
                       "number": 11,
                       "title": "Life on Earth",
                       "unit": "geo",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Geography (placeholder 20 marks, shared by Ch 2, 3, 10, 11); types of biomes, the energy pyramid, biodiversity conservation, forest dwellers and the Forest Rights Act are likely 3- and 5-mark questions (estimate)",
+                      "summary": "Biomes vs ecosystems · forest, grassland, desert, tundra, aquatic · rainforest layers · temperature and rain pick the biome · energy pyramid, 10 % rule · biodiversity, hotspots · ecotourism · forest livelihoods · GI tags · Forest Rights Act, Mendha Lekha · ecological commons",
+                      "questions": 30,
+                      "question_types": {
+                        "mcq": 11,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "compare": 1,
+                        "video": 2,
+                        "fill": 9,
+                        "explain": 6,
+                        "figure": 3,
+                        "draw": 3,
+                        "mnemonic": 5,
+                        "numerical": 5,
+                        "steps": 2,
+                        "graph": 1
+                      },
+                      "words": 5161,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest202",
+                        "pages": [
+                          1,
+                          23
+                        ],
+                        "start_at": "Geography helps us understand",
+                        "end_before": "Before we move on",
+                        "skip": [
+                          {
+                            "from": "Component type",
+                            "to": "Biome Pyramid"
+                          },
+                          {
+                            "from": "COLD",
+                            "to": "Fig. 2.10. Biome pyramid"
+                          },
+                          {
+                            "from": "Timber and bamboo",
+                            "to": "Fig. 2.16. Forest produces"
+                          },
+                          {
+                            "from": "Knowledge Holders:",
+                            "to": "Fig. 2.17. Connections between"
+                          }
+                        ],
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 Part 2",
+                          "2 – Life on Earth"
+                        ],
+                        "sections": [
+                          {
+                            "at": "Geography helps us understand",
+                            "notes": "A patchwork quilt of life"
+                          },
+                          {
+                            "at": "Now that you have understood the",
+                            "notes": "Where the biomes are"
+                          },
+                          {
+                            "at": "A forest biome is like nature",
+                            "notes": "Forests: nature's green umbrella"
+                          },
+                          {
+                            "at": "Grassland Biome",
+                            "notes": "Grasslands"
+                          },
+                          {
+                            "at": "Desert Biome",
+                            "notes": "Deserts, hot and cold"
+                          },
+                          {
+                            "at": "Tundra Biome",
+                            "notes": "Tundra, and a tundra on a mountain"
+                          },
+                          {
+                            "at": "Aquatic Biomes",
+                            "notes": "Life in water: aquatic biomes"
+                          },
+                          {
+                            "at": "Biome Pyramid",
+                            "notes": "The energy pyramid"
+                          },
+                          {
+                            "at": "Interconnectedness between Biomes",
+                            "notes": "Living things shape biomes too"
+                          },
+                          {
+                            "at": "Maintaining Ecological Balance and Biodiversity",
+                            "notes": "Biodiversity and where it lives"
+                          },
+                          {
+                            "at": "Forest Ecotourism",
+                            "notes": "Forest ecotourism"
+                          },
+                          {
+                            "at": "Forests and Livelihoods",
+                            "notes": "Forests and livelihoods"
+                          },
+                          {
+                            "at": "Forest Dwellers",
+                            "notes": "Forest dwellers: five roles"
+                          },
+                          {
+                            "at": "Geographical Indication (GI)",
+                            "notes": "Geographical Indication tags"
+                          },
+                          {
+                            "at": "Challenges Faced by People Living",
+                            "notes": "Hard lives at the forest edge"
+                          },
+                          {
+                            "at": "Government Efforts to Support Forest",
+                            "notes": "Rights and support: the Forest Rights Act"
+                          },
+                          {
+                            "at": "Ecological Commons—Shared Resources",
+                            "notes": "Commons we share"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 5
                     }
                   ]
                 },
@@ -4692,10 +4831,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
-                "questions": 10,
+                "notes": 11,
+                "mustknow": 11,
+                "formulas": 11,
+                "questions": 11,
                 "chapters": 15
               },
               "exam_mode": "built"

@@ -76,6 +76,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 34 were folded into Lessons on 15 Dec 2026 (run 35). Next condense at run 43 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-11 (Life on Earth, iest202): a descriptive geography chapter got its number from the **energy pyramid**: the 10 % rule became a slider graph, a numerical, the tiger-prey estimate (500 prey, ~20 km²) and a case, so "top predators are few" and "reserves must be big" are *derived*, not memorised.
+- The book's diagrams are copyrighted: its biome triangle was redrawn as our own temperature × rain grid; boxes with text at the left and the pin at the right (≥ 24 units apart) keep pins clear in narrow cells.
+- A myth check makes a strong famous problem for an exercise that invites a cliché ("lungs of the Earth"): a made-up oxygen budget nets to zero, then say what forests really do.
+- Recipe: headings such as "Types of Biomes" and "Forest Biome" match earlier sentences case-insensitively, so anchor on the first body words; a skip's `to` is kept, so end a table skip at the next heading. Side-by-side flowcharts (Fig. 2.17) *did* skip cleanly from their first label to the caption.
+- Notes ran to 3 860 words at first; trim survey lines (lists of examples, repeated activity prompts) before cutting teaching. YouTube oEmbed rate-limits after a few calls: do other work and retry once; NatGeo "101" ids are not findable from the container.
 - 2026-12-15 · Class 12 English reading-case bank (3 → 25): a 10-mark data passage fits the SQP as **6 × 1 + 2 × 2** items; put the whole passage and table **in the case stem**, so a fixed paper is self-contained, and say the figures are invented for practice.
 - Tables inside `:::skeleton` boxes are narrower than the page: 4 columns overflow at 360 px even with short headers; keep 3 and move the fourth column into a one-line sentence.
 - Rotate the right option across MCQ parts (all-A answers were the first draft's slip); compute every share and percentage-point change with python3 before writing the passage that states it.

@@ -372,6 +372,14 @@ step: **Back-substitute** to get the other unknown, then **check** in both origi
 
 It works with any pair. Two angles of a triangle are $x^\circ$ and $y^\circ$ with $y=3x$, and the third is $72^\circ$: then $x+3x+72=180$, $4x=108$, $x=27^\circ$, $y=81^\circ$. Answers can be fractions too; do not round in the middle.
 
+```ng-video
+id: watch-substitution
+title: The substitution method | Systems of equations | 8th grade | Khan Academy
+youtube: https://www.youtube.com/watch?v=uzyd_mIJaoc
+channel: Khan Academy
+note: Afterwards, solve $x+y=31$, $x-y=7$ on paper by substitution and check your pair in both equations.
+```
+
 ```ng-numerical
 id: sum-difference
 title: Two numbers from their sum and difference
@@ -415,6 +423,15 @@ title: Elimination in order
 trick: **M**ake **C**hai, **S**ip **S**lowly, **C**heck
 meaning: **M**ultiply to match one coefficient, **C**ancel by adding or subtracting, **S**olve for the other unknown, **S**ubstitute back, **C**heck in both equations.
 prompt: What are the five steps of the elimination method?
+```
+
+```ng-video
+id: watch-elimination
+title: Solving systems of equations by elimination | Algebra Basics | Khan Academy
+youtube: https://www.youtube.com/watch?v=vA-55wZtLeE
+channel: Khan Academy
+end: 6:30
+note: Afterwards, solve the museum pair $2x+3y=540$, $3x+y=530$ on paper by elimination and check it against the story.
 ```
 
 ```ng-numerical
