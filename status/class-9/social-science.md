@@ -41,3 +41,5 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - With two classes live, Join now shows a class picker; existing Class 12 members are unaffected (each member's class comes from their profile).
 
 - **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 31 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).
+
+- **Videos** (15 Dec 2026, admin request): 2 `ng-video` tiles for everyone, checked with YouTube oEmbed: ch 2 *Plate tectonics* (National Geographic, Continental Drift 101), ch 3 *Sea breeze and land breeze* (EarthPen animation). Ch 1 has nothing a video teaches better.

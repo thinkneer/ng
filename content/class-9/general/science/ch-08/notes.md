@@ -103,6 +103,14 @@ step: Thickness $={{t}}$ mm $={{t}}\times10^{-3}$ m
 step: Number $=\dfrac{ {{t}}\times10^{-3} }{10^{-10}}\approx$ **{{t*1e-3/1e-10:0}}** atoms
 ```
 
+```ng-video
+id: watch-gold-foil
+title: Rutherford's gold foil experiment
+youtube: https://www.youtube.com/watch?v=WEPMwhNsLbU
+channel: Free Animated Education
+note: Pause after the first alpha particles hit the foil and predict what happens next. Then draw the foil, the nucleus and three alpha paths (straight, deflected, bounced back) and write what each one proves.
+```
+
 **In one breath:** In the gold foil experiment most alpha particles went straight through, some were deflected and a few bounced back. So Rutherford said the atom is mostly empty space with a tiny, dense, positive nucleus and electrons revolving round it.
 
 ## Limits of Rutherford's model, and the proton

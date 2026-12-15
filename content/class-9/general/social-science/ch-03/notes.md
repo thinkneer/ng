@@ -401,6 +401,14 @@ prompt: In three lines, explain why a sea breeze blows by day and why the land b
 lines: 3
 ```
 
+```ng-video
+id: watch-land-sea-breeze
+title: Land and sea breezes, animated
+youtube: https://www.youtube.com/watch?v=mnVJqcXYKww
+channel: EarthPen
+note: Watch the wind turn round between day and night. Then close the video and draw both breezes side by side: mark warm and cool, high and low pressure, and the wind's direction by day and by night.
+```
+
 **In one breath:** Land heats and cools faster than water. By day the warm land has low pressure and a sea breeze blows in; by night the cooler land has high pressure and a gentle land breeze blows out. Coasts stay mild.
 
 ## Seasons of India
