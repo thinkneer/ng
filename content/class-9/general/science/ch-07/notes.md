@@ -55,6 +55,14 @@ Work has no direction; it is a number with a sign. On a force–displacement gra
 **Answer:** $\boxed{W=300\ \text{J}}$ · 1 mark
 :::
 
+```ng-video
+id: video-work-energy-intro
+title: Introduction to work and energy
+youtube: https://www.youtube.com/watch?v=2WS1sG9fhOk
+channel: Khan Academy
+note: Pause when the force and the displacement are drawn. On paper, sketch a box pushed 4 m by a 10 N force and write the work done with its unit; then say why carrying a bag along a flat corridor does no work on it.
+```
+
 ```ng-numerical
 id: work-lift
 title: Quick check: work in lifting
@@ -319,6 +327,14 @@ In real life the swings slowly get smaller and a ball on a science-park track ne
 **Answer:** $\boxed{d=20\ \text{m}}$ · 1 mark
 :::
 
+```ng-video
+id: video-conservation-energy
+title: Conservation of energy
+youtube: https://www.youtube.com/watch?v=kw_4Loo1HR4
+channel: Khan Academy
+note: After the falling-object example, draw a ball dropped from 5 m in your notebook and write its PE, KE and total energy at the top, halfway and just before the ground (take g = 10 m/s², m = 1 kg).
+```
+
 ```ng-numerical
 id: drop-speed
 title: Quick check: speed after a fall
@@ -360,6 +376,15 @@ More work in the same time, or the same work in less time, both need more power.
 **Power:** $P=135\,000\div9$ · 1 mark
 **Answer:** $\boxed{P=15\,000\ \text{W}=15\ \text{kW}}$ · 1 mark
 :::
+
+```ng-video
+id: video-work-energy-power-cc
+title: Work, Energy, and Power: Crash Course Physics #9
+youtube: https://www.youtube.com/watch?v=w4QFJb9a8vo
+channel: CrashCourse
+audience: admin
+note: Goes beyond Class 9 (variable forces and calculus). On paper, write the three definitions it uses (work, energy, power) with their units, and mark which one Class 9 asks you to calculate.
+```
 
 ```ng-numerical
 id: power-pump

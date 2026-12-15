@@ -79,7 +79,7 @@ for (const ch of chapters) {
         // Depth-first books (CLAUDE.md §1e): worked solutions, no clock and no marks talk.
         if (/How much to write|Marks are lost for|\bminutes?\b.{0,3}\*/i.test(txt)) add('WARN', ch, `question ${q.id}`, 'exam framing in a depth-first book: drop "How much to write · N minutes" and "Marks are lost for" (CLAUDE.md §1e)');
         if (!/A complete answer shows|पूरे उत्तर में/i.test(txt) || !/Where people slip|यहाँ चूक होती है/i.test(txt)) notScript++;
-      } else if (!/How much to write/i.test(txt) || !/answer must contain/i.test(txt) || !/Marks are lost for/i.test(txt)) notScript++;
+      } else if (!/How much to write|कितना लिखें/i.test(txt) || !/answer must contain|उत्तर में ये बातें/i.test(txt) || !/Marks are lost for|अंक कटते हैं/i.test(txt)) notScript++; // Hindi subjects: कितना लिखें · उत्तर में ये बातें ज़रूर हों · अंक कटते हैं जब
     }
     if (notScript) add('INFO', ch, 'answers', DEEP ? `${notScript} written answer(s) without "A complete answer shows" / "Where people slip" (CLAUDE.md §1e)` : `${notScript} written answer(s) not yet in answer-script style (CLAUDE.md §5)`);
   }

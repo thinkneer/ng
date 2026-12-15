@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "9",
+  "subject": "hindi",
+  "syllabus_year": "2026-27",
+  "source": "Provisional. Published summaries of the CBSE 2026-27 Class 9 Hindi syllabus (courses R1 and R2, new book Ganga) give Reading (अपठित बोध) 14, Grammar (व्यावहारिक व्याकरण) 16, Textbook (पाठ्यपुस्तक) 30, Writing (रचनात्मक लेखन) 20, internal assessment 20; recheck on cbseacademic.nic.in. Schools set the annual paper, so check your school's blueprint.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    {
+      "id": "A",
+      "name": "खंड क: अपठित बोध",
+      "marks": 14,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 0,
+      "note": "एक अपठित गद्यांश और एक अपठित काव्यांश, बहुविकल्पी और लघु उत्तर वाले प्रश्न।"
+    },
+    {
+      "id": "B",
+      "name": "खंड ख: व्यावहारिक व्याकरण",
+      "marks": 16,
+      "types": [
+        "mcq",
+        "vsa2"
+      ],
+      "internal_choice": 2,
+      "note": "शब्द-निर्माण, समास, अर्थ के आधार पर वाक्य, मुहावरे और अलंकार जैसे विषय, जैसा विद्यालय तय करे।"
+    },
+    {
+      "id": "C",
+      "name": "खंड ग: पाठ्यपुस्तक (गंगा)",
+      "marks": 30,
+      "types": [
+        "case",
+        "vsa2",
+        "sa3",
+        "la5"
+      ],
+      "internal_choice": 3,
+      "note": "गद्यांश और काव्यांश पर आधारित प्रश्न, लघु उत्तर (40–60 शब्द) और दीर्घ उत्तर (100–120 शब्द)।"
+    },
+    {
+      "id": "D",
+      "name": "खंड घ: रचनात्मक लेखन",
+      "marks": 20,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 2,
+      "note": "पत्र, अनुच्छेद, सूचना, संवाद, विज्ञापन या डायरी जैसे लेखन कार्य, जैसा विद्यालय तय करे।"
+    }
+  ],
+  "notes": [
+    "Hindi does not fit a fixed count × marks grid, so exam mode will use fixed paper files for this subject, as English does.",
+    "Provisional pattern: replace with CBSE's question paper design when you have it."
+  ]
+}
