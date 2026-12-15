@@ -2,6 +2,13 @@
 
 Most chemistry around you happens in solution: sea water, blood, the acid in a car battery, the syrup in a soft drink. This chapter asks three questions about such mixtures. How do we say how much is dissolved? How much *can* dissolve? And what does the dissolved substance do to the liquid's behaviour: its vapour pressure, its boiling point, its freezing point? The last question gives the chapter its most useful tool, a way to find the molar mass of an unknown substance just by dissolving it.
 
+:::tip You need from earlier
+- **Mole concept and molar mass** (Class 11, Some Basic Concepts of Chemistry): $n=m/M$.
+- **Molarity** (Class 11, Ch 1): moles of solute per litre of solution.
+- **Vapour pressure and boiling** (Class 9 Science, Matter in Our Surroundings): a liquid boils when its vapour pressure equals the outside pressure.
+- **Equilibrium between liquid and vapour** (Class 11, Equilibrium).
+:::
+
 ## What a solution is
 
 A solution is a homogeneous mixture: the same composition and the same properties all the way through. In this chapter we deal with binary solutions, which have two components. The one present in the larger amount is the **solvent**, and it decides the physical state of the solution. The other is the **solute**. By convention the solvent gets subscript 1 and the solute subscript 2, so $n_1$ is moles of solvent and $M_2$ is the molar mass of the solute. Keep this straight now and every formula later reads easily.
@@ -498,6 +505,14 @@ id: draw-osmosis
 title: Draw the osmosis set-up and mark the osmotic pressure
 svg: ref: notes#osmosis
 time: 3
+```
+
+```ng-video
+id: watch-osmosis
+title: Colligative Properties: Osmotic Pressure, Reverse Osmosis | Solutions | Grade 12 | Chemistry
+youtube: https://www.youtube.com/watch?v=x_uWPIs_Ovs
+channel: Khan Academy India - English
+note: Then draw the thistle-funnel set-up with the semipermeable membrane and mark which way the solvent moves in osmosis and in reverse osmosis.
 ```
 
 ```ng-numerical

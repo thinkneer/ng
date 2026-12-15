@@ -2,6 +2,13 @@
 
 A living cell is built from non-living molecules: carbohydrates for energy and structure, proteins for almost every job, nucleic acids for information, and vitamins and hormones in tiny amounts to keep it all regulated. This chapter is different from the other organic chapters. There are few reactions and no mechanisms. What you need is a clear picture of how each molecule is put together, the vocabulary to describe it, and the reason each structural fact is believed. Read it as a story of small units joining into large ones.
 
+:::tip You need from earlier
+- **Functional groups: aldehyde, ketone, alcohol** (Ch 7 and Ch 8).
+- **Optical activity and chiral carbons** (Ch 6).
+- **Hydrogen bonding** (Class 11, Chemical Bonding).
+- **Cell and its organelles** (Class 9 Science / Class 11 Biology).
+:::
+
 ## Carbohydrates: what they are and how they are sorted
 
 Carbohydrates are the sugars, starch and cellulose. Chemically they are **optically active polyhydroxy aldehydes or ketones**, or compounds that give these on hydrolysis. The old idea, "hydrates of carbon" with formula $\ce{C_x(H2O)_y}$, does not hold up: ethanoic acid, $\ce{C2H4O2}$, fits the formula and is no carbohydrate, while the sugar rhamnose, $\ce{C6H12O5}$, does not fit it.
@@ -101,6 +108,14 @@ id: draw-haworth
 title: Draw the Haworth structures of α- and β-D-glucose
 svg: ref: notes#haworth-glucose
 time: 4
+```
+
+```ng-video
+id: watch-glucose-ring
+title: Molecular structure of glucose | Macromolecules | Biology | Khan Academy
+youtube: https://www.youtube.com/watch?v=-Aj5BTnz-v0
+channel: Khan Academy
+note: Then draw the open-chain glucose and its α and β Haworth rings, and mark the anomeric carbon C1.
 ```
 
 **In one breath:** Glucose fails Schiff's and $\ce{NaHSO3}$ tests and has α and β forms because C1 and the C5 –OH close a six-membered pyranose ring; the two forms differ only at C1 and are anomers. Fructose forms a five-membered furanose ring.
@@ -349,6 +364,15 @@ row: Sugar | β-D-2-deoxyribose | β-D-ribose
 row: Bases | A, G, C, T | A, G, C, U
 row: Strands | double helix | single strand
 row: Job | stores genetic information | protein synthesis (m-, r-, t-RNA)
+```
+
+```ng-video
+id: watch-dna
+title: DNA | Biomolecules | MCAT | Khan Academy
+youtube: https://www.youtube.com/watch?v=AmOO4j0E408
+channel: Khan Academy
+audience: admin
+note: This one also covers replication and goes beyond the chapter. Draw a nucleotide (sugar, phosphate, base) and the A–T and G–C pairs on paper.
 ```
 
 ```ng-numerical

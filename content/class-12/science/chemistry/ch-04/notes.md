@@ -4,6 +4,12 @@ Iron, copper, silver, gold, chromium, titanium: the metals people actually build
 
 *Read alongside NCERT Chemistry Part I, Unit 4 (in your textbook, or [ncert.nic.in/textbook/pdf/lech104.pdf](https://ncert.nic.in/textbook/pdf/lech104.pdf)). Each section below names the NCERT section, tables, figures and questions it explains.*
 
+:::tip You need from earlier
+- **Electronic configuration** (Class 11, Structure of Atom).
+- **Periodic trends** (Class 11, Classification of Elements).
+- **Electrode potentials** (Ch 2).
+:::
+
 ## Where they sit and what "transition" means
 
 *NCERT 4.1–4.2 · Table 4.1 · Example 4.1 · Intext 4.1*
@@ -152,6 +158,14 @@ part: 302, 110 | Zn +2 only | Keeps the full $3d^{10}$ set.
 part: 277, 130 | Cu +1 | $3d^{10}$, but disproportionates in water.
 ```
 
+```ng-video
+id: watch-oxidation-states
+title: Oxidation states of transition elements | The d-block elements | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=gPHJr2xijYs
+channel: Khan Academy India - English
+note: Then write the oxidation states of Sc to Zn in one row and circle the highest one for manganese, with its reason.
+```
+
 ```ng-fill
 id: oxide-character
 title: Oxidation state and the nature of the oxide
@@ -269,6 +283,14 @@ row: $\ce{Cr^3+}$ | [[$3d^3$]] | 3.87
 row: $\ce{Mn^2+}$ | $3d^5$ | [[5.92]]
 row: $\ce{Fe^2+}$ | [[$3d^6$]] | 4.90
 row: $\ce{Cu+}$ | $3d^{10}$ | [[0, colourless]]
+```
+
+```ng-video
+id: watch-colour-ions
+title: Colour of transition metal ions | the d-block elements | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=DsN6rSmpGOY
+channel: Khan Academy India - English
+note: Then explain in three lines why $\ce{Cu^2+}$ is coloured but $\ce{Zn^2+}$ is not, and work out the spin-only moment of $\ce{Fe^2+}$.
 ```
 
 ```ng-numerical

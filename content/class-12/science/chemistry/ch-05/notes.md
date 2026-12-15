@@ -1,8 +1,14 @@
 # Ch 5 · Coordination Compounds
 
-Haemoglobin carries oxygen with an iron atom held in a ring of nitrogen atoms. Chlorophyll does its work around magnesium, vitamin B$_{12}$ around cobalt. The blue of copper sulphate solution, the deep blue made when ammonia is added to it, and the anticancer drug cis-platin all belong to the same family: compounds in which a central metal is surrounded by a fixed number of ions or molecules attached to it. This chapter gives you the vocabulary for such compounds, the rules for naming them, the ways they form isomers, and two theories of the bonding that explain their shapes, magnetism and colour.
+Haemoglobin carries oxygen with an iron atom held in a ring of nitrogen atoms. Chlorophyll does its work around magnesium, vitamin B$_{12}$ around cobalt. The blue of copper sulphate solution, the deep blue made when ammonia is added to it, and the anticancer drug cis-platin all belong to the same family: a central metal surrounded by a fixed number of attached ions or molecules. This chapter gives the vocabulary, the naming rules, the ways they form isomers, and two theories of the bonding that explain their shapes, magnetism and colour.
 
 *Read alongside NCERT Chemistry Part I, Unit 5 (in your textbook, or [ncert.nic.in/textbook/pdf/lech105.pdf](https://ncert.nic.in/textbook/pdf/lech105.pdf)). Each section below names the NCERT section, tables, figures and questions it explains.*
+
+:::tip You need from earlier
+- **Hybridisation** (Class 11, Chemical Bonding).
+- **Oxidation states** (Ch 4).
+- **Lewis bases** (Class 11, Equilibrium).
+:::
 
 ## Werner's idea: two kinds of valency
 
@@ -54,6 +60,14 @@ cols: Double salt | Complex
 row: In water | breaks completely into simple ions | the complex ion stays intact
 row: Tests | gives tests for every ion present | the metal and ligands in the bracket do not show their usual tests
 row: Example | Mohr's salt, potash alum | $\ce{K4[Fe(CN)6]}$
+```
+
+```ng-video
+id: watch-werner
+title: Werner's theory of coordination compounds| Coordination Compounds | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=igyKR_NwD78
+channel: Khan Academy India - English
+note: Then write the primary and secondary valency of cobalt in $\ce{[Co(NH3)5Cl]Cl2}$ and how many moles of AgCl one mole gives.
 ```
 
 ```ng-numerical
@@ -334,6 +348,14 @@ meaning: In the cis isomer the two like ligands are neighbours (90°); in trans 
 prompt: In a cis isomer, are the like ligands neighbours or opposite?
 ```
 
+```ng-video
+id: watch-geometrical-isomerism
+title: Geometrical isomerism | Coordination compounds | Class12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=Tx_61vJNNWo
+channel: Khan Academy India - English
+note: Then draw the cis and trans forms of $\ce{[Pt(NH3)2Cl2]}$ and of $\ce{[Co(NH3)4Cl2]+}$ side by side.
+```
+
 **In one breath:** Geometrical isomers are cis/trans (or fac/mer) arrangements, impossible in tetrahedral complexes; optical isomers are non-superimposable mirror images, common with didentate ligands in octahedral complexes.
 
 ## Structural isomerism
@@ -579,6 +601,14 @@ title: Spectrochemical series, weak to strong
 trick: **I B**ought **S**ome **C**ool **S**ummer **F**rocks; **O**nly **O**ne **W**as **N**ice, **E**ven **N**ow **E**veryone **C**omplains **C**ost
 meaning: $\ce{I-}$ < $\ce{Br-}$ < $\ce{SCN-}$ < $\ce{Cl-}$ < $\ce{S^2-}$ < $\ce{F-}$ < $\ce{OH-}$ < oxalate < $\ce{H2O}$ < $\ce{NCS-}$ < edta < $\ce{NH3}$ < en < $\ce{CN-}$ < CO
 prompt: Recite the spectrochemical series from the weakest ligand.
+```
+
+```ng-video
+id: watch-cft-example
+title: Worked example: Crystal field theory | Coordination compounds | Class 12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=uhLp_ShMORM
+channel: Khan Academy India - English
+note: Then draw the $t_{2g}$ / $e_g$ splitting for $\ce{d^4}$ with a weak and a strong field ligand and write the unpaired electrons in each.
 ```
 
 ```ng-explain

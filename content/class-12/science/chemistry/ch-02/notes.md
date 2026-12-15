@@ -2,6 +2,13 @@
 
 A torch cell turns a chemical reaction into electric current. A plating bath does the reverse: it uses current to force a reaction that would not happen by itself. Electrochemistry is the study of both directions. This chapter first builds a cell and asks what decides its voltage, then looks at how solutions carry current, and finally puts the two together in electrolysis, batteries, fuel cells and rusting.
 
+:::tip You need from earlier
+- **Oxidation and reduction as electron loss and gain** (Class 11, Redox Reactions).
+- **Balancing redox half-equations** (Class 11, Redox Reactions).
+- **Gibbs energy and spontaneity**: $\Delta G<0$ means the change can happen (Class 11, Thermodynamics).
+- **Equilibrium constant $K$** (Class 11, Equilibrium).
+:::
+
 ## Two kinds of cell
 
 Dip a zinc rod in copper sulphate solution and the blue colour fades while copper deposits on the zinc. Zinc atoms are handing electrons directly to copper ions: $\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$. The energy comes out as heat and is wasted.
@@ -109,6 +116,14 @@ svg: ref: notes#daniell-cell
 time: 4
 ```
 
+```ng-video
+id: watch-galvanic-cell
+title: Electrodes and voltage of Galvanic cell | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=m0SFJt_0v28
+channel: Khan Academy
+note: Then draw the Daniell cell from memory: anode, cathode, salt bridge, the direction of electron flow, and the cell written in shorthand.
+```
+
 **In one breath:** A galvanic cell separates oxidation (anode, −) from reduction (cathode, +) so electrons flow through a wire; drive it backwards with a larger outside voltage and it becomes an electrolytic cell.
 
 ## Electrode potential and the standard hydrogen electrode
@@ -212,6 +227,14 @@ step: Cell reaction $\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$, so $n=2$.
 step: $Q=\dfrac{[\ce{Zn^2+}]}{[\ce{Ag+}]^2}=\dfrac{ {{c1}} }{({{c2}})^2}={{Q}}$
 step: $E_\text{cell}=1.56-\dfrac{0.059}{2}\log({{Q}})=1.56-0.0295\times{{log(Q):3}}$
 step: $E_\text{cell}=$ **{{1.56 - 0.0295*log(Q):2}} V** (box it, with the unit)
+```
+
+```ng-video
+id: watch-nernst
+title: The Nernst equation | Applications of thermodynamics | AP Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=PemB4mY4Jfk
+channel: Khan Academy
+note: The video uses $Q$ and natural logs; write the board form at 298 K, $E=E^\circ-\dfrac{0.059}{n}\log Q$, and use it for one Daniell cell with fresh concentrations.
 ```
 
 ```ng-explain
@@ -390,6 +413,14 @@ $=$ **2.01 g** [½]
 :::tip
 Time must be in seconds. Twenty minutes left as "20" gives an answer sixty times too small.
 :::
+
+```ng-video
+id: watch-faraday-first-law
+title: Faraday's First law of Electrolysis | Electrochemistry | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=sLq6DoNwn3g
+channel: Khan Academy India - English
+note: Then work out on paper the mass of copper deposited by 2 A for 30 minutes from $\ce{CuSO4}$, with every step and unit.
+```
 
 ```ng-numerical
 id: faraday-silver

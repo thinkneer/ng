@@ -118,6 +118,14 @@ svg: ref: notes#ch02-equipotentials
 time: 3
 ```
 
+```ng-video
+id: watch-equipotential
+title: Equipotential surfaces (& why they are perpendicular to field) | Electric potential | Khan Academy
+youtube: https://www.youtube.com/watch?v=KJSgRc9_zBs
+channel: Khan Academy India - English
+note: Then sketch the equipotentials of a single point charge and of a uniform field, with the field lines crossing them at right angles.
+```
+
 **In one breath:** Equipotentials are surfaces of equal $V$; no work is done along them, the field meets them at right angles, and they never cross.
 
 ## Potential energy of a system of charges
@@ -181,6 +189,14 @@ part: 55, 125 | E inside | Zero everywhere inside the shell.
 part: 80, 35 | E at the surface | Largest value, kq/R².
 part: 245, 35 | V inside | Constant, equal to the surface value kq/R.
 part: 330, 84 | V outside | Falls as 1/r.
+```
+
+```ng-video
+id: watch-charge-on-surface
+title: Why charges reside on surface of conductors | Electrostatic potential & capacitance | Khan Academy
+youtube: https://www.youtube.com/watch?v=OpPJoyK8tKw
+channel: Khan Academy India - English
+note: Write the argument in three lines on paper: field inside is zero, so Gauss's law gives zero charge inside, so the charge sits on the surface.
 ```
 
 **In one breath:** In equilibrium a conductor has zero field and constant potential inside, all excess charge on the outer surface, and a field just outside that is normal to the surface; a hollow conductor shields its cavity.
@@ -248,6 +264,14 @@ $C=\dfrac QV=$ **$\dfrac{\varepsilon_0A}{d-t\left(1-\frac1K\right)}$** [1]
 
 Check: $t=d$ gives $K\varepsilon_0A/d$, the fully filled capacitor.
 :::
+
+```ng-video
+id: watch-capacitance
+title: Capacitors and capacitance | Circuits | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=u-jigaMJT10
+channel: khanacademymedicine
+note: Then derive $C=\varepsilon_0A/d$ on paper from $E=\sigma/\varepsilon_0$ and $V=Ed$ without looking.
+```
 
 ```ng-numerical
 id: parallel-plate-c

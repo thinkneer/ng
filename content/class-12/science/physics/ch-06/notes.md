@@ -116,6 +116,14 @@ svg: ref: notes#ch06-lenz
 time: 3
 ```
 
+```ng-video
+id: watch-lenz
+title: Lenz's law | Grade 12 | Physics | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=iOseytjPIoM
+channel: Khan Academy India - English
+note: Then draw a magnet approaching a coil, N pole first, and mark the direction of the induced current as seen from the magnet.
+```
+
 **In one breath:** The induced current always opposes the change that causes it (Lenz); that is energy conservation, because you must do work to keep the change going.
 
 ## Motional emf
@@ -151,6 +159,14 @@ $\varepsilon=-\dfrac{d\Phi}{dt}=-Bl\dfrac{dx}{dt}$ [½]
 
 $|\varepsilon|=$ **$Blv$** [1]
 :::
+
+```ng-video
+id: watch-rotating-rod
+title: Emf induced in a rotating rod (& disc) - Motional EMF | Electromagnetic induction | Khan Academy
+youtube: https://www.youtube.com/watch?v=p4LDwOJTjBc
+channel: Khan Academy India - English
+note: Then derive $\varepsilon=\tfrac12 B\omega l^2$ for a rod rotating about one end, on paper.
+```
 
 ```ng-numerical
 id: sliding-rod
@@ -219,6 +235,14 @@ $|\varepsilon|=L\dfrac{\Delta I}{\Delta t}$ [½]
 
 $=0.2\times\dfrac{4}{0.04}=$ **20 V**, in the direction that tries to keep the current flowing [½]
 :::
+
+```ng-video
+id: watch-inductors
+title: What are inductors?(self-inductance) | Electromagnetic Induction | Class 12 | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=0H3Ru8O2zG0
+channel: Khan Academy India - English
+note: Then write $L=\mu_0 n^2 A l$ for a long solenoid and explain in one line why an inductor opposes a change in current.
+```
 
 ```ng-numerical
 id: solenoid-inductance

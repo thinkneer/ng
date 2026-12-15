@@ -9,6 +9,7 @@ Boards only. Board paper: **Tue 16 Feb 2027** (first paper of the season). Pract
 - A–R options used in `questions.json`: (A) both true, R explains A · (B) both true, R does not explain · (C) A true, R false · (D) **both false** (the wording in recent Physics SQPs; Chemistry files use "A false, R true"). Check the option wording on the day.
 
 ## Done
+- **Latest-rules audit (15 Dec 2026, thread "Audit Class 9 and 12, then schedule Class 10").** 33 YouTube videos added, all oEmbed-checked, 2–3 per chapter in every chapter (Khan Academy India - English, one `audience: admin`: the cyclotron, out of the current syllabus). No X cards yet. Still to do, queued as Priority 2 in `status/ncert-queue.md`: quick checks in sections that lack one (ch-02, 03, 04, 05, 06, 07, 10, 11, 12, 13, 14), dictionary links (ch-04, 06, 10, 13 have none), X cards.
 
 **All 14 chapters are on the site (14 Nov 2026; 145 questions after the 15 Nov refresh): 52 figures.**
 

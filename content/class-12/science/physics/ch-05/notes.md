@@ -105,6 +105,14 @@ $\vec M=\chi\vec H$;   $\vec B=\mu_0(1+\chi)\vec H=\mu\vec H$
 Relative permeability $\mu_r=\dfrac{\mu}{\mu_0}=1+\chi$
 :::
 
+```ng-video
+id: watch-susceptibility
+title: Magnetic susceptibility & permeability | Magnetism & matter | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=_9RcHLSmmjo
+channel: Khan Academy India - English
+note: Then write $M=\chi H$ and $\mu_r=1+\chi$ and state the sign of $\chi$ for each of the three kinds of material.
+```
+
 ```ng-numerical
 id: permeability-from-chi
 title: Relative permeability from susceptibility
@@ -194,6 +202,14 @@ id: draw-dia-para
 title: Draw field lines through dia- and paramagnetic samples
 svg: ref: notes#ch05-materials
 time: 3
+```
+
+```ng-video
+id: watch-para-dia
+title: Paramagnetism & Diamagnetism | Magnetism & matter | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=wK7Jr1g4_ws
+channel: Khan Academy India - English
+note: Then draw field lines through a diamagnetic and a paramagnetic rod placed in a uniform field.
 ```
 
 ```ng-explain

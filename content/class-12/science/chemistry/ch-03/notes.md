@@ -2,6 +2,13 @@
 
 Thermodynamics tells you whether a reaction *can* happen. It says nothing about how long you will wait. Diamond turning to graphite is favourable and takes longer than the age of the Earth; hydrogen and oxygen sit together for years and then explode with a spark. Chemical kinetics is the study of how fast reactions go, what controls the speed, and what happens along the way. For the board exam it is a compact chapter: two rate equations, one temperature equation, and a handful of ideas that connect them.
 
+:::tip You need from earlier
+- **Molarity and moles** (Class 11, Some Basic Concepts of Chemistry).
+- **Logarithms and the slope of a straight line** (Class 11 Maths).
+- **Enthalpy change of a reaction** (Class 11, Thermodynamics).
+- **Balanced equations and stoichiometry** (Class 11, Ch 1).
+:::
+
 ## What "rate of reaction" means
 
 The rate of a reaction is how fast concentration changes: the fall in concentration of a reactant, or the rise in concentration of a product, per unit time. Its unit is mol L$^{-1}$ s$^{-1}$.
@@ -459,6 +466,14 @@ preset: Doubles per 10 K | Ea=53
 preset: High barrier | Ea=100
 preset: Low barrier | Ea=25
 note: With $E_a\approx53$ kJ mol⁻¹ the rate constant doubles between 298 K and 308 K. A higher barrier makes the rate far more sensitive to temperature.
+```
+
+```ng-video
+id: watch-arrhenius
+title: The Arrhenius equation | Kinetics | AP Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=zjhepBLtqug
+channel: Khan Academy Organic Chemistry
+note: Then write the two-temperature form $\log\dfrac{k_2}{k_1}=\dfrac{E_a}{2.303R}\left(\dfrac{T_2-T_1}{T_1T_2}\right)$ from memory and sketch the energy profile with and without a catalyst.
 ```
 
 ```ng-numerical

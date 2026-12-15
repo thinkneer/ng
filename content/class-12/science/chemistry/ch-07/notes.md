@@ -2,6 +2,13 @@
 
 Ethanol in sanitiser, phenol in antiseptics, ether as a solvent: three families built around one oxygen atom. An **alcohol** has an –OH group on an sp$^3$ carbon. A **phenol** has –OH directly on a benzene ring. An **ether** has an oxygen joined to two carbon groups, R–O–R′. The questions to keep in mind as you read are simple. What does the O–H hydrogen do? What does the C–O bond do? And how does a benzene ring next to the oxygen change both?
 
+:::tip You need from earlier
+- **Hydrogen bonding** (Class 11, Chemical Bonding).
+- **Resonance and inductive effect** (Class 11, Organic Chemistry: Some Basic Principles).
+- **Haloalkanes and S<sub>N</sub>1 / S<sub>N</sub>2** (Ch 6).
+- **Electrophilic substitution in benzene** (Class 11, Hydrocarbons).
+:::
+
 ## Three families and their shapes
 
 Alcohols are classed as primary, secondary or tertiary by the carbon that carries the –OH, and as monohydric, dihydric or trihydric by the number of –OH groups. Ethers are simple (both groups the same, as in ethoxyethane) or mixed (different groups, as in methoxybenzene, known as anisole).
@@ -133,6 +140,14 @@ row: 4-nitrophenol | [[stronger]] | $\ce{-NO2}$ withdraws electrons and stabilis
 row: 4-methylphenol (p-cresol) | [[weaker]] | $\ce{-CH3}$ releases electrons
 row: ethanol | [[weaker]] | ethoxide has no resonance; alkyl group releases electrons
 row: picric acid | [[much stronger]] | three $\ce{-NO2}$ groups at ortho and para
+```
+
+```ng-video
+id: watch-phenol-acidity
+title: Acidity of alcohols and phenols| Alcohols, phenols and carb.acids | Grade12 |Chemistry| Khan Academy
+youtube: https://www.youtube.com/watch?v=0QBtQwbz-BY
+channel: Khan Academy India - English
+note: Then draw the resonance structures of the phenoxide ion and explain in two lines why phenol is more acidic than ethanol.
 ```
 
 ```ng-explain

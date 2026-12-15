@@ -29,6 +29,14 @@ Mass $\approx Am$ ($m$ = mass of a nucleon); volume $=\dfrac43\pi R_0^3A$ [1]
 Density $\rho=\dfrac{Am}{\frac43\pi R_0^3A}=\dfrac{3m}{4\pi R_0^3}$, **independent of A** ($\approx2.3\times10^{17}$ kg m⁻³) [1]
 :::
 
+```ng-video
+id: watch-nuclear-density
+title: Nuclear size and density | Nuclei | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=vjfWsQK0wo4
+channel: Khan Academy India - English
+note: Then show on paper why nuclear density does not depend on $A$, starting from $R=R_0A^{1/3}$.
+```
+
 ```ng-numerical
 id: nuclear-radius
 title: Radius of a nucleus
@@ -133,6 +141,14 @@ id: draw-be-curve
 title: Draw the binding energy per nucleon curve
 svg: ref: notes#ch13-bea
 time: 3
+```
+
+```ng-video
+id: watch-be-graph
+title: Binding energy graph | Nuclei | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=kVqCLiRmom4
+channel: Khan Academy India - English
+note: Then draw the binding-energy-per-nucleon curve from memory, mark iron near the peak and show where fission and fusion release energy.
 ```
 
 ```ng-explain
