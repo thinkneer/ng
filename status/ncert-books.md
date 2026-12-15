@@ -75,6 +75,7 @@ Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with
 Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if Niyaz wants them; then Class 12 subjects.
 | Class 9 Social Science · ch-06 Democracy | iest106 | 1–23 | 2026-12-15 |
 | Class 9 Social Science · ch-07 Elections | iest107 | 1–22 | 2026-12-15 |
+| Class 9 Social Science · ch-09 The Price Puzzle (start "What happens if the mangoes", end before "Before we move on", drop six running-head pieces, 9 skips: Fig. 9.2 schedule+curve, Table 9.1, Fig. 9.3, Fig. 9.4 (from "Supply Curve"), Table 9.2, Fig. 9.5, Fig. 9.6 flowchart, Table 9.3; market supply anchored on "At the start of mango season," because its heading sentence is mid-paragraph; tested with `scripts/bookmap.mjs --review`: 18/18 sections; Fig. 9.1 and Fig. 9.7 axis letters stay as short lines (no whole-segment start to skip from); no bookmap.json) | iest109 | 1–19 (printed pp. 195–213) | 2026-12-15 |
 
 ## Layout maps (bookmap.json, 10 Dec 2026)
 A recipe says *where* the chapter is; a layout map says *what every box on the page is*. It is made once, here, from the

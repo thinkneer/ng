@@ -103,6 +103,7 @@ Questions and sections marked with an asterisk (*) in the book are enrichment, "
   - Each checked with YouTube oEmbed on 15 Dec.
 - 2 *Explained on X* cards (`aside.x-link`, ch 8 and ch 9) stay **admin only** (CLAUDE.md §1e).
 - Ch 2, 4, 5, 12, 13: nothing credible enough found yet. Recheck links when a chapter is touched.
+- **Backfill (15 Dec 2026, NCERT run, SST ch-09 run):** ch-09 got 1 `ng-video` tile for everyone (Khan Academy: congruent legs and base angles of isosceles triangles, which proves both directions), checked with oEmbed, in *The isosceles triangle, both ways*. No Khan video id could be confirmed for the Pythagoras converse or triplets; no credible X post. Next backfill: Maths ch-12.
 - **Backfill (15 Dec 2026, NCERT run, SST ch-08 run):** ch-05 got 4 `ng-video` tiles for everyone (Khan Academy: perpendicular radius bisects chord; inscribed angle theorem proof; right triangles inscribed in circles; inscribed quadrilaterals proof), each before its section's quick check, all checked with oEmbed. No X card.
 - **Backfill (15 Dec 2026, NCERT run, SST ch-07 run):** ch-04 got 2 `ng-video` tiles for everyone (Khan Academy: special products of binomials, in the (a + b)² section; difference of squares intro), both checked with oEmbed. No X card.
 - **Backfill (15 Dec 2026, NCERT run):** ch-02 got 2 `ng-video` tiles for everyone (Khan Academy: variables and expressions; slope from a graph), both checked with oEmbed. No X card.

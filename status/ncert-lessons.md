@@ -76,6 +76,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 34 were folded into Lessons on 15 Dec 2026 (run 35). Next condense at run 43 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-09 (Price Puzzle, iest109): **one made-up market with two linear rules** (demand 100 − P, supply 2P − 20) gave a clean equilibrium (₹40, 60 kg), symmetric shortage and surplus (60 kg each) and a ceiling numerical (shortage 120 − 3K) from the same numbers; carry it into figure, `ng-steps`, Sheets and the case.
+- Graphs drawn by script from the same two rules keep every figure consistent; a live `ng-graph` with demand intercept and supply "cost push" sliders shows shifts better than words. Use `max(0, …)` so demand stops at the axis.
+- The book's exercises needed two ideas it never names: **inferior goods** (for "income always raises demand?") and **along vs shift** (for "petrol doubles, what happens to…"); teach them in a short section, not a footnote.
+- Phone tables: a 4-column equilibrium table WARNs; fold demanded · supplied into one cell. Card legend symbols: "STRIPE" (78 px) FAILs; use a short word like "six".
+- Khan Academy economics ids are easy via rosetta.to; Khan maths converse/triplet videos were not findable by id in one run: one good video beats a guessed one.
 - 2026-12-15 · Class 9 SST ch-08 (Problem of Choice, iest108, only 12 pages): a short economics chapter needed **one carried example** (a millet/cotton farm) through scarcity → opportunity cost → PPC → shifts → "what to produce"; our own table with costs 2, 4, 8, 16 made "bows outwards" provable in one subtraction.
 - Economics gives SST its numbers for free: "next best only" as `max(a, b)`, hands vs machine as `min(L, K)`, a family budget with `let`. The two-field Sheets problem shows *why* the curve bows; comparative advantage (Ricardo) is a Class 9-friendly famous problem.
 - Card legend symbols must be ≤ ~72 px: "resources", "shift out", "oikonomia" all FAILed; lead with a short word ("means", "shift", "Greek").

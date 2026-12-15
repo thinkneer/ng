@@ -994,6 +994,7 @@
                         "mnemonic": 4,
                         "derive": 2,
                         "draw": 2,
+                        "video": 1,
                         "graph": 1,
                         "numerical": 1,
                         "steps": 1
@@ -4317,11 +4318,175 @@
                       "number": 9,
                       "title": "The Price Puzzle: What Drives the Market",
                       "unit": "eco",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Economics (placeholder 20 marks, shared by Ch 8, 9, 14, 15); the laws of demand and supply, determinants, the equilibrium diagram, price ceilings and floors and public goods are likely 3- and 5-mark questions (estimate)",
+                      "summary": "Demand · law of demand · market demand · substitutes and complements · income and tastes · marginal utility · supply · law of supply · supply shifters · equilibrium · dynamic markets · ceilings and floors · monopoly · public goods · limits of intervention",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 6,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 5,
+                        "fill": 7,
+                        "figure": 3,
+                        "draw": 2,
+                        "video": 4,
+                        "numerical": 7,
+                        "compare": 2,
+                        "mnemonic": 4,
+                        "graph": 2,
+                        "steps": 1
+                      },
+                      "words": 4866,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest109",
+                        "pages": [
+                          1,
+                          19
+                        ],
+                        "start_at": "What happens if the mangoes",
+                        "end_before": "Before we move on",
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 – Part 1",
+                          "9 – The Price Puzzle:",
+                          "What Drives the",
+                          "Market"
+                        ],
+                        "sections": [
+                          {
+                            "at": "What happens if the mangoes",
+                            "notes": "Prices that never sit still"
+                          },
+                          {
+                            "at": "As the mango season approaches",
+                            "notes": "Demand: wanting plus being able to pay"
+                          },
+                          {
+                            "at": "Let us understand this with",
+                            "notes": "The law of demand and the demand curve"
+                          },
+                          {
+                            "at": "What happens when others want",
+                            "notes": "From one buyer to the whole market"
+                          },
+                          {
+                            "at": "When a new model of",
+                            "notes": "Related goods: substitutes and complements"
+                          },
+                          {
+                            "at": "When household income rises, consumers",
+                            "notes": "Income, tastes and population"
+                          },
+                          {
+                            "at": "What happens when you consume",
+                            "notes": "Why the third mango tastes less sweet"
+                          },
+                          {
+                            "at": "Have you seen crowded bookshops",
+                            "notes": "Seasons and expectations"
+                          },
+                          {
+                            "at": "Supply is the quantity of",
+                            "notes": "Supply and the law of supply"
+                          },
+                          {
+                            "at": "At the start of mango season,",
+                            "notes": "Market supply"
+                          },
+                          {
+                            "at": "Suppose a farmer faces two",
+                            "notes": "What else moves supply"
+                          },
+                          {
+                            "at": "Every market involves negotiation between",
+                            "notes": "Market equilibrium"
+                          },
+                          {
+                            "at": "In theory, equilibrium is an",
+                            "notes": "Equilibrium in the real world"
+                          },
+                          {
+                            "at": "Today, India is the fourth-largest",
+                            "notes": "Why governments step in: price ceilings and price floors"
+                          },
+                          {
+                            "at": "Sometimes a single or a",
+                            "notes": "Monopolies, hoarding and the regulators"
+                          },
+                          {
+                            "at": "Public goods are goods and",
+                            "notes": "Public goods and the free rider"
+                          },
+                          {
+                            "at": "Although government regulations are required",
+                            "notes": "When intervention goes too far"
+                          },
+                          {
+                            "at": "Understanding how these economic systems",
+                            "notes": "Reading any price like an economist"
+                          }
+                        ],
+                        "skip": [
+                          {
+                            "from": "Demand Schedule",
+                            "to": "Fig. 9.2"
+                          },
+                          {
+                            "from": "Table 9.1.",
+                            "to": "By summing the demand"
+                          },
+                          {
+                            "from": "Individual Demand Curve",
+                            "to": "Fig. 9.3"
+                          },
+                          {
+                            "from": "Supply Curve",
+                            "to": "Fig. 9.4"
+                          },
+                          {
+                            "from": "Individual supply curve (b)",
+                            "to": "At the start of mango"
+                          },
+                          {
+                            "from": "Table 9.2.",
+                            "to": "By combining the quantity"
+                          },
+                          {
+                            "from": "Individual Supply Curve",
+                            "to": "Fig. 9.5"
+                          },
+                          {
+                            "from": "Low Wheat Price",
+                            "to": "Fig. 9.6"
+                          },
+                          {
+                            "from": "Table 9.3",
+                            "to": "At a price of ₹100"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-14",
@@ -4371,10 +4536,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 8,
-                "mustknow": 8,
-                "formulas": 8,
-                "questions": 8,
+                "notes": 9,
+                "mustknow": 9,
+                "formulas": 9,
+                "questions": 9,
                 "chapters": 15
               },
               "exam_mode": "built"

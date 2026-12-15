@@ -135,6 +135,14 @@ svg: ref: notes#isosceles-altitude
 time: 3
 ```
 
+```ng-video
+id: watch-isosceles-both-ways
+title: Congruent legs and base angles of isosceles triangles | Congruence | Geometry | Khan Academy
+youtube: https://www.youtube.com/watch?v=7UISwx2Mr4c
+channel: Khan Academy
+note: Sal proves both directions: equal sides give equal base angles, and then the converse. Afterwards, write both proofs on paper with your own figure, marking the hypothesis and the conclusion of each.
+```
+
 ```ng-explain
 id: why-the-altitude
 prompt: In two lines, explain why drawing the altitude AD helps prove AB = AC.
