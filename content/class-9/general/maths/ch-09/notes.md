@@ -358,6 +358,8 @@ step: $r^2={{r*r}}$
 step: $p^2+q^2-r^2=$ **{{p*p+q*q-r*r:0}}**: right-angled only if this is 0.
 ```
 
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/misterwootube/status/1212861641097760770">An unusual proof of Pythagoras' theorem using lengths</a> · Eddie Woo (@misterwootube), 2020. A well-known maths teacher on a proof that uses lengths instead of areas. It proves the theorem, not its converse: write both statements on paper and underline what changes. <i>Opens X in a new tab.</i></aside>
+
 **In one breath:** If $a^2+b^2=c^2$, the angle between $a$ and $b$ is 90°: build a right triangle with legs $a$ and $b$, find its third side is $c$, and use SSS. Both the theorem and its converse are true.
 
 ## Many ways to say if–then
