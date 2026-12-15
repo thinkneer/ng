@@ -36,16 +36,47 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] (bank full) chemistry ch-02 (21 Qs)
 - [ ] english-core: chapters under 10 questions (lowest 3), one per run, after Physics and Chemistry
 
+## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
+_Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per latest guidelines", then a task every 4 hours from Class 10 onwards. The audit of 15 Dec found every Class 12 chapter without videos; the thread "Audit Class 9 and 12, then schedule Class 10" added 33 checked videos to Physics (all 14 chapters) and 18 to Chemistry (all 10), plus "You need from earlier" boxes in Chemistry. What is left is below. **Runs take these after the Priority list above and before any class lane.**_
+- Each item is a **latest-rules pass on two chapters** (they are lighter than a new chapter): bring each chapter up to CLAUDE.md §4d and §1e as they stand now. (1) **Videos** (step 4c): 2–5 `ng-video` per chapter, oEmbed-checked, exactly the section's idea at Class 12 level; Khan Academy India - English has a full NCERT Class 12 series (search `Khan Academy India <topic>` with WebSearch on youtube.com); keep the ones already there. (2) **X cards** for the admin: 1–3 if credible posts exist, else none. (3) **Quick check** (`ng-numerical`, `ng-fill` or `ng-explain`) before every section's **In one breath:** that lacks one. (4) **"You need from earlier"** box after the opening paragraph if missing (3–4 earlier ideas with class and chapter). (5) **Dictionary links**: at least 15 per chapter, reusing entries. (6) 1–4 **timeline events** if the chapter has none. Keep notes under 3 600 words (build-index warns): blocks and boxes are cheap, prose is not. No NCERT recipe needed in this pass.
+- Order = board dates (Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar, Biology 25 Mar). Tick each line when both chapters are done; record counts in the run line.
+- [ ] physics ch-02 + ch-03 (quick checks 5/9 and 4/7; dictionary 6 and 4 links)
+- [ ] physics ch-04 + ch-05 (quick checks 3/9 and 4/5; dictionary 0 and 13)
+- [ ] physics ch-06 + ch-07 (quick checks 4/6 and 5/7; dictionary 0 and 8)
+- [ ] physics ch-10 + ch-11 (quick checks 3/5 and 3/5; dictionary 0 and 3)
+- [ ] physics ch-12 + ch-14 (quick checks 3/5 and 2/6; dictionary 6 and 4)
+- [ ] physics ch-08 + ch-13 (one more video each if a good one exists; dictionary 15 and 0; ch-13 quick checks 4/5)
+- [ ] chemistry ch-01 + ch-02 (quick checks 7/9 and 3/9; one more video for ch-01)
+- [ ] chemistry ch-03 + ch-04 (quick checks 5/9 and 7/12; ch-03 needs a second video)
+- [ ] chemistry ch-05 + ch-06 (quick checks 6/10 and 1/10)
+- [ ] chemistry ch-07 + ch-08 (quick checks 3/10 and 4/8; one more video each)
+- [ ] chemistry ch-09 + ch-10 (quick checks 3/8 and 4/11)
+- [ ] maths ch-01 + ch-02 (no videos yet; You need from earlier box missing in every Maths chapter)
+- [ ] maths ch-03 + ch-04
+- [ ] maths ch-05 + ch-06
+- [ ] maths ch-07 + ch-08
+- [ ] maths ch-09 + ch-10
+- [ ] maths ch-11 + ch-12
+- [ ] maths ch-13
+- [ ] biology ch-01 + ch-02 (no videos yet; You need from earlier box missing in every Biology chapter)
+- [ ] biology ch-03 + ch-04
+- [ ] biology ch-05 + ch-06
+- [ ] biology ch-07 + ch-08
+- [ ] biology ch-09 + ch-10
+- [ ] biology ch-11 + ch-12
+- [ ] biology ch-13 + practicals ch-14 … ch-19 (practicals: one video each only where a demonstration of the experiment helps; quick checks)
+
 ## How a run picks its item
 - **First the Priority list above** while it has unticked items. Then **lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
 - Skip an item listed under **Claimed** less than 3 hours ago; an older claim belongs to a failed run, so take it.
 - An item that cannot be done (PDF missing from Drive, book not current) gets `- [!]` and one line why; the run then takes the next item of the same class.
 - **Scope for now (Niyaz, 10 Dec 2026):** Class 9 → Class 10 → Class 11 **Science stream** → Class 12 **Science stream**. No Commerce or Humanities.
 - **Science and Maths focus:** see the standing rules at the top of `status/ncert-lessons.md` (Science written silently for a future doctor; Maths strong).
+- **15 Dec 2026 (Niyaz): every 4 hours, Class 10 onwards.** The task "ng: NCERT notes, Class 12 latest rules then Class 10 onwards (every 4 hours)" replaces the 2-hourly task, which stays off. It skips the Class 9 section (the hourly Class 9 task finishes that). When Class 9 is empty, the hourly task switches **itself** off and must **not** switch the 2-hourly task back on.
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Next lane:** Priority (Class 12 question banks), then Class 9
+**Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
 
@@ -98,6 +129,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-08
 - [ ] social-science ch-09 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
+- [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
 ## Class 10 (lane C): every subject
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`.

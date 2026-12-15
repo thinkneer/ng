@@ -14,6 +14,7 @@ Boards only. Board paper: **Sat 27 Feb 2027** (date sheet of 6 Nov 2026; gap day
 - Official sample paper 2026–27: https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Chemistry-SQP.pdf (linked from `subject.json → links.sample_paper`; not copied into the repo).
 
 ## Done
+- **Latest-rules audit (15 Dec 2026, thread "Audit Class 9 and 12, then schedule Class 10").** 18 YouTube videos added, all oEmbed-checked, in every chapter (two `audience: admin`: aldol mechanism, DNA replication), and a "You need from earlier" box in every chapter (ch-05 intro trimmed to stay under 3 600 words). Still to do, queued as Priority 2 in `status/ncert-queue.md`: quick checks in most sections (ch-06 has 1 of 10), a second video for ch-01, 03, 07, 08, X cards.
 
 | Chapter | notes.md (Read) | mustknow.md | formulas.md | questions.json |
 |---|---|---|---|---|
