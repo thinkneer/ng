@@ -280,6 +280,14 @@ For a 24 cm chord, the leg of the right triangle is 12 cm, not 24 cm. Squaring t
 Opposite sides, so add: $\boxed{8+6=14\text{ cm}}$. [1] (Same side: subtract, 2 cm.)
 :::
 
+```ng-video
+id: watch-perpendicular-chord
+title: Proof: perpendicular radius bisects chord
+youtube: https://www.youtube.com/watch?v=2NgzruZ4_5c
+channel: Khan Academy
+note: Pause before the congruent triangles appear and try the proof yourself. Then write it on paper with a labelled figure: centre, chord, foot of the perpendicular.
+```
+
 ```ng-numerical
 id: chord-from-distance
 title: Chord length from radius and distance
@@ -450,6 +458,14 @@ meaning: From the centre an arc looks twice as wide as from any point on the res
 prompt: How does the angle at the centre compare with the angle at the circle for the same arc?
 ```
 
+```ng-video
+id: watch-angle-at-centre
+title: Inscribed angle theorem proof | High School Geometry | High School Math | Khan Academy
+youtube: https://www.youtube.com/watch?v=MyzGVbCHh5M
+channel: Khan Academy
+note: Here the angle on the circle is called an inscribed angle and the angle at O a central angle. After watching, draw the case where the centre lies inside the angle and write the proof in four lines.
+```
+
 ```ng-numerical
 id: half-the-centre
 title: From the centre to the circle
@@ -488,6 +504,14 @@ The angle in a **[[semicircle]]** is a right angle: if AB is a diameter and D is
 </figure>
 
 So the hypotenuse of a right triangle is a diameter of its circumcircle.
+
+```ng-video
+id: watch-semicircle
+title: Proof: Right triangles inscribed in circles | High School Math | Khan Academy
+youtube: https://www.youtube.com/watch?v=b0U1NxbRU4w
+channel: Khan Academy
+note: Watch why a triangle drawn on a diameter always has a right angle. Then draw three such triangles on paper and measure each angle at the circle.
+```
 
 ```ng-fill
 id: same-segment-check
@@ -562,6 +586,14 @@ trick: **Across the circle, a straight line's worth.**
 meaning: Opposite angles of a cyclic quadrilateral add to 180°, the angle on a straight line.
 meaning: So the exterior angle equals the interior opposite angle.
 prompt: What do opposite angles of a cyclic quadrilateral add up to?
+```
+
+```ng-video
+id: watch-cyclic-quad
+title: Inscribed quadrilaterals proof | Mathematics II | High School Math | Khan Academy
+youtube: https://www.youtube.com/watch?v=LGnL17ESs3Q
+channel: Khan Academy
+note: After watching, draw a cyclic quadrilateral, join two vertices to the centre and write why the opposite angles add to 180°.
 ```
 
 ```ng-numerical

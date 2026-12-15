@@ -76,6 +76,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 34 were folded into Lessons on 15 Dec 2026 (run 35). Next condense at run 43 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-08 (Problem of Choice, iest108, only 12 pages): a short economics chapter needed **one carried example** (a millet/cotton farm) through scarcity → opportunity cost → PPC → shifts → "what to produce"; our own table with costs 2, 4, 8, 16 made "bows outwards" provable in one subtraction.
+- Economics gives SST its numbers for free: "next best only" as `max(a, b)`, hands vs machine as `min(L, K)`, a family budget with `let`. The two-field Sheets problem shows *why* the curve bows; comparative advantage (Ricardo) is a Class 9-friendly famous problem.
+- Card legend symbols must be ≤ ~72 px: "resources", "shift out", "oikonomia" all FAILed; lead with a short word ("means", "shift", "Greek").
+- Understanding Society recipe skips: graph tick labels and tables skip only from a whole first segment ("Combination", "8080"); diagram blocks skip from their first label to the "Fig. N.N" caption. Anchors > 6 words fail the build even inside a section `at`.
+- Maths backfill: Khan Academy's NCERT 2026 sitemaps (`od-math-class-9-2026/...`) list video slugs per section; rosetta.to gives the YouTube id, oEmbed confirms.
 - 2026-12-15 · Class 9 SST ch-07 (Elections, iest107 from ncert.nic.in, 22 pages): **one set of made-up votes counted three ways** (FPTP gives Blue 3 of 5 seats on 32 %; PR gives 2/2/1) made electoral systems click faster than definitions; the same trick became the case question and the Sheets problem (X wins 3 of 4 seats with 38 %).
 - A living graph can show a *political* rule: the cube rule (seats ∝ votes^k, k = 1 is PR) with a k slider. Label rules of thumb honestly in the note.
 - Machinery chapters read best as **players + a ladder**: five players around one result, and the ECI → CEO → DEO → RO → presiding officer ladder (both `ng-figure` + `ng-draw`), each with a mnemonic.

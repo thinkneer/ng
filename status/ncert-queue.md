@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- class-9 social-science ch-08 · 2026-12-15 09:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -96,7 +95,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-05
 - [x] social-science ch-06
 - [x] social-science ch-07
-- [ ] social-science ch-08
+- [x] social-science ch-08
 - [ ] social-science ch-09 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
@@ -212,3 +211,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 07:02 UTC · Class 9 · social-science ch-05 State and Society up to 1000 CE (iest105 from ncert.nic.in, 42 pages) · new chapter: 20 sections, 5 own figures with pins (timeline ladder, family-to-empire ladder, saptāṅga wheel, āśhramas ladder, a trade-route sketch plotted from latitude and longitude) + 4 `ng-draw`, 2 `ng-steps` (kudavolai, Sudarshana lake), 4 `ng-numerical` (order travel days, ballot chance, one-sixth tax, guild interest), 5 mnemonics, 3 discovery cards (Arthaśhāstra 1905, Uttaramerur, Prinsep 1837), Sheets (Nāśhik endowment; how far a Mauryan order travelled), 27 questions, 14 cards, 21 new dictionary terms (25 links), 3 timeline events, recipe iest105 20/20 sections · next: Class 9 social-science ch-06 Democracy (iest106)
 - 2026-12-15 07:57 UTC · Class 9 · social-science ch-06 Democracy (iest106 from ncert.nic.in, 24 pages) · new chapter: 19 sections, 3 own figures with pins (three organs, types tree, three tiers; 2 `ng-draw`), 2 `ng-steps` (RTI request, Emergency 1975–77), 4 `ng-numerical`, 3 mnemonics, 3 discovery cards, Sheets (one-minute speeches for 96.8 crore voters; Condorcet's paradox), 28 questions, 14 cards, 27 new dictionary terms (28 links), 3 timeline events, 3 videos for all + 1 admin, 0 X cards (none credible found), recipe iest106 19/19 · backfilled maths ch-02 (2 Khan Academy videos) · next: Class 9 social-science ch-07 Elections (iest107)
 - 2026-12-15 08:58 UTC · Class 9 · social-science ch-07 Elections (iest107 from ncert.nic.in, 22 pages) · new chapter: 17 sections, 2 own figures with pins (five players, election ladder; 2 `ng-draw`), 3 `ng-steps`, 5 `ng-numerical`, living cube-rule graph FPTP vs PR (innovation), 3 mnemonics, 3 discovery cards, Sheets (most votes fewer seats; why the quota has +1), 27 questions, 13 cards, 24 new dictionary entries (27 links), 3 timeline events; videos 2 for all + 2 admin, X none found; recipe iest107 17/17 · backfilled Maths ch-04 (2 Khan Academy videos for all) · lessons condensed (run 35) · next: social-science ch-08
+- 2026-12-15 09:56 UTC · Class 9 · social-science ch-08 Building Blocks in Economics: The Problem of Choice (iest108 from ncert.nic.in, 12 pages) · new chapter: 17 sections, PPC + systems figures with pins (2 `ng-draw`), living PPC graph (innovation), 4 `ng-numerical`, 5 mnemonics, 4 discovery cards, Sheets (bowed PPC, comparative advantage), 27 questions, 13 cards, 30 dictionary links (27 new), 3 timeline events, 3 videos + 2 admin-only, no X card found, recipe 16/16 · backfilled Maths ch-05 (4 videos) · next: social-science ch-09 The Price Puzzle; next backfill Maths ch-09
