@@ -512,7 +512,14 @@ step: $A=4\pi r^2=4\times3.14\times{{r}}^2$
 step: $=$ **{{4*3.14*r^2:1}} cm²**
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=GNcFjFmqEc8">But why is a sphere's surface area four times its shadow?</a> · 3Blue1Brown. Why the surface of a sphere is 4πr², four times its circular shadow. Pause at the first picture and sketch it on paper before he explains. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-sphere-surface-area
+title: But why is a sphere's surface area four times its shadow?
+youtube: https://www.youtube.com/watch?v=GNcFjFmqEc8
+channel: 3Blue1Brown
+audience: admin
+note: Why the surface of a sphere is 4πr², four times its circular shadow. Pause at the first picture and sketch it on paper before he explains.
+```
 
 **In one breath:** A sphere's surface equals the curved surface of the cylinder that holds it, $4\pi r^2$, and its volume, $\tfrac43\pi r^3$, is two-thirds of that cylinder. Cone : sphere : cylinder = 1 : 2 : 3.
 

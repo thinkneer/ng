@@ -145,7 +145,14 @@ row: $\pi\approx3.14$ | [[true]]
 row: $\tfrac{355}{113}$ is closer to π than $\tfrac{22}{7}$ | [[true]]
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=Lk_QF_hcM8A">Pi is IRRATIONAL: animation of a gorgeous proof</a> · Mathologer. A full proof, well beyond Class 9: watch it for the idea that close fractions like 22/7 are never exact. Then write 22/7 and 355/113 as decimals and compare them with 3.14159. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-pi-irrational
+title: Pi is IRRATIONAL: animation of a gorgeous proof
+youtube: https://www.youtube.com/watch?v=Lk_QF_hcM8A
+channel: Mathologer
+audience: admin
+note: A full proof, well beyond Class 9: watch it for the idea that close fractions like 22/7 are never exact. Then write 22/7 and 355/113 as decimals and compare them with 3.14159.
+```
 
 **In one breath:** π has endless digits that never repeat, so it is irrational and no fraction equals it. $\tfrac{22}{7}$ and 3.14 are approximations: write ≈, not =.
 
@@ -597,7 +604,14 @@ step: $r=\dfrac{C}{2\pi}=\dfrac{ {{C}}\times7}{44}={{r}}$ m
 step: $A=\pi r^2=\tfrac{22}{7}\times{{r}}^2=$ **{{22/7*r*r:1}} m²**
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=WUvTyaaNkzM">The essence of calculus (first minutes: area of a circle from rings)</a> · 3Blue1Brown. The opening shows a circle cut into thin rings that unroll into a triangle. Watch the first part, then redraw the rings-to-triangle picture on paper and read πr² off it. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-circle-area-rings
+title: The essence of calculus (first minutes: area of a circle from rings)
+youtube: https://www.youtube.com/watch?v=WUvTyaaNkzM
+channel: 3Blue1Brown
+audience: admin
+note: The opening shows a circle cut into thin rings that unroll into a triangle. Watch the first part, then redraw the rings-to-triangle picture on paper and read πr² off it.
+```
 
 **In one breath:** For every shape, perimeter² ÷ area is fixed; for a circle it is $4\pi$. Slices laid head to tail make a parallelogram of base $\pi r$ and height $r$, so $A=\pi r^2$.
 

@@ -312,7 +312,7 @@ if (classes) {
                       if (item !== 'notes' && /\[\[[^\]\n]+\]\]/.test(proseOf(readFileSync(p, 'utf8')))) err(p, 'dictionary links [[…]] go in notes.md only (flashcards and the formula sheet show them as plain text)');
                       const bl = checkBlocks(p, blockIds);
                       for (const b of bl) if (b.type === 'mnemonic' && b.spec.id && b.spec.trick && !b.errors.length) (memory[`${subj.id}/${ch.id}`] ||= []).push({ id: b.spec.id, title: b.spec.title, trick: b.spec.trick, meaning: [].concat(b.spec.meaning || []), ...(b.spec.prompt ? { prompt: b.spec.prompt } : {}) });
-                      if (bl.length) outCh.blocks = { ...(outCh.blocks || {}), ...Object.fromEntries(Object.entries(bl.reduce((a, b) => { a[b.type] = (a[b.type] || 0) + 1; return a; }, {})).map(([k, v]) => [k, (outCh.blocks?.[k] || 0) + v])) };
+                      if (bl.length) outCh.blocks = { ...(outCh.blocks || {}), ...Object.fromEntries(Object.entries(bl.reduce((a, b) => { if (!(b.type === 'video' && String(b.spec.audience || '').trim() === 'admin')) a[b.type] = (a[b.type] || 0) + 1; return a; }, {})).map(([k, v]) => [k, (outCh.blocks?.[k] || 0) + v])) };
                       const text = proseOf(readFileSync(p, 'utf8'));
                       outCh.words = (outCh.words || 0) + (text.match(/\S+/g) || []).length;
                       if (item === 'notes') outCh.read_minutes = Math.max(1, Math.round((text.match(/\S+/g) || []).length / 200));

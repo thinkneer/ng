@@ -16,7 +16,7 @@ export const BLOCKS = {
   explain: { keys: { id: one, prompt: one, lines: one, answer: one }, required: ['id', 'prompt'] },
   compare: { keys: { id: one, title: one, cols: one, row: many }, required: ['id', 'title', 'cols', 'row'] },
   fill: { keys: { id: one, title: one, cols: one, row: many }, required: ['id', 'title', 'cols', 'row'] },
-  video: { keys: { id: one, title: one, youtube: one, channel: one, start: one, end: one, note: one }, required: ['id', 'title', 'youtube', 'channel'] },
+  video: { keys: { id: one, title: one, youtube: one, channel: one, start: one, end: one, note: one, audience: one }, required: ['id', 'title', 'youtube', 'channel'] },
   lab: { keys: { id: one, title: one, kind: one, note: one }, required: ['id', 'title', 'kind'] },
 };
 /** Ready-made living diagrams (app/blocks/lab.js draws them). */
@@ -222,6 +222,7 @@ export function validate(block, ctx = {}) {
       for (const k of ['start', 'end']) if (Number.isNaN(n[k === 'start' ? 'from' : 'to'])) errs.push(`${k}: write minutes:seconds like 1:20 (or plain seconds)`);
       if (n.from != null && n.to != null && !(n.to > n.from)) errs.push('end must come after start');
       if (String(n.channel).length > 60) errs.push('channel: the channel name only (60 characters at most)');
+      if (n.audience != null && String(n.audience).trim() !== 'admin') errs.push('audience: leave it out (everyone) or write "admin" (only the admin sees it)');
       break;
     }
   }

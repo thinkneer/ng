@@ -37,7 +37,14 @@ row: 5 at 60, 5 at 80 | 70 | [[70]]
 row: 2 at 60, 8 at 80 | 70 | [[76]]
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=ebEkn-BiW5k">Simpson's Paradox</a> · minutephysics. How combining groups can flip a comparison, the extreme form of the trap in this section. Make your own two-class marks table on paper where this happens. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-simpsons-paradox
+title: Simpson's Paradox
+youtube: https://www.youtube.com/watch?v=ebEkn-BiW5k
+channel: minutephysics
+audience: admin
+note: How combining groups can flip a comparison, the extreme form of the trap in this section. Make your own two-class marks table on paper where this happens.
+```
 
 **In one breath:** An average of averages is right only by luck. Turn each average back into a total (average × count), add the totals and divide by the total count.
 

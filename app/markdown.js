@@ -130,6 +130,7 @@ export async function renderMarkdown(src, { unitColour, eager = false, ctx = nul
   for (const p of parts) {
     if (p.ngb) {
       const spec = parseBody(p.ngb, p.body).spec;
+      if (p.ngb === 'video' && String(spec.audience || '').trim() === 'admin' && !seesXLinks()) continue; // admin-only video (access.js)
       blocks.push({ type: p.ngb, spec });
       // header + reserved height now, so nothing jumps when the block's module arrives
       await add(`<div class="ngb ngb--${p.ngb} hl-skip" data-ngb="${blocks.length - 1}"${spec.id ? ` id="ngb-${escapeHtml(spec.id)}"` : ''}>${blockHead(p.ngb, spec.title)}<div class="ngb__body ngb__body--wait"></div></div>`);
