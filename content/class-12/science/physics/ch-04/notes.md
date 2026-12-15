@@ -78,6 +78,15 @@ $=\dfrac{1.67\times10^{-27}\times2\times10^6}{1.6\times10^{-19}\times0.5}=$ **$4
 A faster particle moves in a bigger circle, but it takes exactly the same time per turn. Questions that double $v$ and ask about $T$ expect "unchanged".
 :::
 
+```ng-video
+id: watch-cyclotron-energies
+title: Cyclotron energies (& effect of electric & magnetic field) | Moving charges | Khan Academy
+youtube: https://www.youtube.com/watch?v=-ywribjatOg
+channel: Khan Academy India - English
+audience: admin
+note: The cyclotron is beyond the current syllabus; watch for the idea that the magnetic force does no work. Then derive $r=mv/qB$ on paper.
+```
+
 ```ng-numerical
 id: radius-in-field
 title: Radius of a proton's circle
@@ -232,6 +241,14 @@ slider: I | $I$ (A) | 1 | 20 | 1 | 5
 note: $B\propto1/r$: twice as far, half the field. 5 A at 1 cm gives 100 µT.
 ```
 
+```ng-video
+id: watch-ampere-law
+title: Ampere's circuital law (with examples) | Moving charges & magnetism | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=yr0RkoUHgf0
+channel: Khan Academy India - English
+note: Then use a circular Amperian loop to derive $B=\mu_0 I/2\pi r$ for a long straight wire, with the loop drawn.
+```
+
 **In one breath:** Ampère's law $\oint\vec B\cdot d\vec l=\mu_0I$ gives $\mu_0I/2\pi r$ round a long wire; a long solenoid has a uniform $\mu_0nI$ inside.
 
 ## Force between two parallel currents and the ampere
@@ -343,6 +360,14 @@ step: Current $I$ flows through the coil of $N$ turns, area $A$, in the radial f
 step: The two vertical sides feel equal and opposite forces: a **deflecting torque** $NIAB$ (the radial field keeps $\sin\theta=1$).
 step: As the coil turns, the spring twists and gives a **restoring torque** $k\phi$.
 step: The coil stops where they balance: $NIAB=k\phi$, so $\phi=\dfrac{NAB}{k}I$ and the pointer reading is proportional to the current.
+```
+
+```ng-video
+id: watch-galvanometer
+title: Moving coil galvanometer working | Moving charges & magnetism | Class 12 | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=EZ4qUCY0Tg4
+channel: Khan Academy India - English
+note: Then draw and label the galvanometer (coil, radial field, soft-iron core, spring, pointer) and write $NIAB=k\phi$.
 ```
 
 ```ng-numerical

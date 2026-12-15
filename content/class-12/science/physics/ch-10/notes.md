@@ -33,6 +33,14 @@ A point source sends out **spherical** wavefronts. Far from the source, a small 
 
 The backward wavelets are ignored; a full wave theory shows their effect cancels.
 
+```ng-video
+id: watch-huygens
+title: Huygen's principle of secondary waves | Wave optics | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=4JjhiyXcPl8
+channel: Khan Academy India - English
+note: Then draw a plane wavefront, five secondary wavelets on it and the new wavefront as their common tangent.
+```
+
 **In one breath:** A wavefront joins points in the same phase, with rays perpendicular to it; by Huygens' principle every point on it sends out wavelets, and their forward envelope is the next wavefront.
 
 ## Refraction and reflection by Huygens' construction
@@ -187,6 +195,14 @@ slider: lam | $\lambda$ (nm) | 400 | 700 | 10 | 600
 slider: d | $d$ (mm) | 0.2 | 1 | 0.05 | 0.5
 slider: D | $D$ (m) | 0.5 | 2 | 0.1 | 1
 note: Fringe width $\beta=\lambda D/d$: 600 nm, 0.5 mm and 1 m give 1.2 mm. Increase $d$ and the fringes crowd together.
+```
+
+```ng-video
+id: watch-ydse
+title: Young's double slit equation | Grade 12 | Physics | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=9qO1naumCWA
+channel: Khan Academy India - English
+note: Then derive the path difference $d\,y/D$ on paper and write the fringe width $\beta=\lambda D/d$.
 ```
 
 ```ng-numerical

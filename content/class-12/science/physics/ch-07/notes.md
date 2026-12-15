@@ -29,6 +29,14 @@ Average power in a resistor: $P=I^2R=VI$
 
 AC meters read rms values. "220 V mains" is the rms voltage; the peak is $220\sqrt2\approx311$ V.
 
+```ng-video
+id: watch-rms
+title: What is RMS value? (& why should we care?) | Alternating currents | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=VB1ZYtzqPQo
+channel: Khan Academy India - English
+note: Then write in one line why a 220 V mains supply peaks at about 311 V, with the working.
+```
+
 ```ng-numerical
 id: rms-peak
 title: rms and peak values
@@ -225,6 +233,14 @@ slider: C | $C$ (µF) | 5 | 50 | 1 | 20
 preset: Sharp | R=20, L=0.5, C=20
 preset: Broad | R=150, L=0.5, C=20
 note: 220 V supply. The peak sits at $f_0=1/2\pi\sqrt{LC}$ (about 50 Hz for 0.5 H and 20 µF) and its height is $V/R$.
+```
+
+```ng-video
+id: watch-lcr-resonance
+title: LCR resonance & resonant frequency | A.C. | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=t7dmb3RmKfg
+channel: Khan Academy India - English
+note: Then sketch current against frequency for two values of $R$ and mark $\omega_0=1/\sqrt{LC}$.
 ```
 
 ```ng-numerical
@@ -426,6 +442,14 @@ id: draw-transformer
 title: Draw a step-up transformer
 svg: ref: notes#ch07-transformer
 time: 3
+```
+
+```ng-video
+id: watch-transformer
+title: Transformers -  working & applications (step up and step down) | A.C. | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=zf8vnCcETqM
+channel: Khan Academy India - English
+note: Then draw a step-up transformer with both coils on one core and write $V_s/V_p=N_s/N_p$.
 ```
 
 ```ng-explain

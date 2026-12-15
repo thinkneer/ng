@@ -61,6 +61,14 @@ step: About **1 in 8000** bounces back (beyond 90°) → that positive charge an
 step: Only a particle aimed almost head-on (small impact parameter) gets close enough to be turned back.
 ```
 
+```ng-video
+id: watch-rutherford
+title: Rutherford scattering experiment | Middle school physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=CpF5evgsKYg
+channel: Khan Academy India - English
+note: Then draw the gold-foil set-up and three alpha paths (straight, slightly bent, bounced back) and write what each tells you.
+```
+
 ```ng-numerical
 id: closest-approach
 title: Distance of closest approach
@@ -226,6 +234,14 @@ $\lambda=\dfrac{1240}{1.89}\ \text{nm}\approx$ **656 nm** [1]
 
 Ends on $n=2$: **Balmer series (visible, red)** [½]
 :::
+
+```ng-video
+id: watch-hydrogen-spectrum
+title: Emission spectrum of hydrogen | Grade 11 | Chemistry | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=8LL8tioIIX8
+channel: Khan Academy India - English
+note: Then draw the energy-level diagram of hydrogen ($-13.6/n^2$ eV) and mark the Lyman and Balmer transitions.
+```
 
 ```ng-numerical
 id: hydrogen-line

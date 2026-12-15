@@ -141,6 +141,14 @@ svg: ref: notes#ch14-junction
 time: 3
 ```
 
+```ng-video
+id: watch-pn-junction
+title: The PN junction | Semiconductors | Class 12 | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=JRf2VuwBVvs
+channel: Khan Academy India - English
+note: Then draw the junction with the depletion layer, mark diffusion and drift currents and the barrier potential.
+```
+
 **In one breath:** At a p-n junction, diffusion of majority carriers leaves a depletion layer of fixed ions whose field (n to p) creates the barrier potential; equilibrium when drift balances diffusion.
 
 ## The junction diode: forward and reverse bias
@@ -301,6 +309,14 @@ id: draw-half-wave
 title: Draw the half-wave rectifier with input and output waveforms
 svg: ref: notes#ch14-half
 time: 3
+```
+
+```ng-video
+id: watch-full-wave
+title: Full wave rectifiers | Class 12 (India) | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=Oy4384Od1vA
+channel: Khan Academy India - English
+note: Then draw the centre-tap full-wave rectifier and its input and output waveforms one under the other.
 ```
 
 **In one breath:** A diode passes only one half of each AC cycle (half-wave, output at 50 Hz); two diodes with a centre-tap transformer use both halves (full-wave, 100 Hz); a capacitor smooths the pulses.

@@ -45,6 +45,14 @@ Displacement current in the gap equals the conduction current in the wires: $i_d
 **$i_d=0.15$ A** [½]
 :::
 
+```ng-video
+id: watch-displacement-current
+title: Displacement current & Ampere Maxwell's law | Electromagnetic waves | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=t-W6_fn_1bI
+channel: Khan Academy India - English
+note: Then draw a charging capacitor with two surfaces on one loop and write why $i_d=\varepsilon_0\,d\Phi_E/dt$ is needed.
+```
+
 ```ng-numerical
 id: displacement-current
 title: Displacement current in a charging capacitor
@@ -126,6 +134,14 @@ step: A charge oscillates (accelerates) at frequency $\nu$, so its electric fiel
 step: The changing electric field produces a changing magnetic field (displacement current, Ampère–Maxwell).
 step: The changing magnetic field produces a changing electric field (Faraday).
 step: The pair keeps regenerating itself and travels outward at $c$, with $\vec E\perp\vec B\perp$ direction of travel, at the same frequency $\nu$.
+```
+
+```ng-video
+id: watch-em-waves
+title: EM Waves: Production and Propagation | EM waves | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=1OUW4nbrZgc
+channel: Khan Academy India - English
+note: Then draw an EM wave moving along $x$ with $\vec E$ along $y$ and $\vec B$ along $z$, and label $\lambda$.
 ```
 
 ```ng-numerical

@@ -46,6 +46,14 @@ part: 230, 120 | Larger stopping potential | Higher frequency ν₂.
 part: 380, 50 | Same saturation | Same intensity for both frequencies.
 ```
 
+```ng-video
+id: watch-stopping-potential
+title: Stopping potential & maximum kinetic energy | Dual nature of light | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=G1pdTOTgbjE
+channel: Khan Academy India - English
+note: Then draw the photocurrent against collector potential for two intensities and mark the stopping potential.
+```
+
 **In one breath:** Light ejects electrons from a metal; the current grows with intensity, but the stopping potential (maximum kinetic energy) depends only on frequency, there is a threshold frequency, and there is no time lag.
 
 ## Why the wave picture fails
@@ -112,6 +120,14 @@ $V_0=\dfrac{K_\text{max}}{e}=$ **1.1 V** [½]
 :::tip Intensity versus frequency
 Changing **intensity** changes the photocurrent (number of electrons) but not $V_0$. Changing **frequency** changes $V_0$ (energy of each electron); with the same intensity the saturation current stays roughly the same. Graph questions test exactly this.
 :::
+
+```ng-video
+id: watch-photoelectric-equation
+title: Einsteins photoelectric equation & work function | Dual nature of light | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=ARa6MWdmg2Y
+channel: Khan Academy India - English
+note: Then sketch $K_\text{max}$ against frequency, mark the threshold frequency and write what the slope equals.
+```
 
 ```ng-numerical
 id: photoelectric-v0

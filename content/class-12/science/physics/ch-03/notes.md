@@ -56,6 +56,14 @@ $v_d=\dfrac{I}{neA}$ [½]
 $=\dfrac{3.4}{8.5\times10^{28}\times1.6\times10^{-19}\times2\times10^{-6}}=$ **$1.25\times10^{-4}$ m s⁻¹** [½]
 :::
 
+```ng-video
+id: watch-drift-velocity
+title: Drift velocity (concept & intuition) | Electricity | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=v-En7qY5vzY
+channel: Khan Academy India - English
+note: Then derive $I=neAv_d$ on paper with a labelled sketch of the wire segment of length $v_d\,\Delta t$.
+```
+
 ```ng-numerical
 id: drift-speed
 title: Drift speed with fresh numbers
@@ -374,6 +382,14 @@ $\dfrac{P}{Q}=\dfrac{R}{S}$, so an unknown resistance $S=R\dfrac{Q}{P}$
 :::
 
 The balance condition does not involve the cell or the galvanometer resistance, which is why the bridge measures resistance accurately. The metre bridge used in the practical lab is a Wheatstone bridge in which a uniform wire supplies the ratio $P/Q=l/(100-l)$.
+
+```ng-video
+id: watch-wheatstone
+title: Wheatstone Bridge & its Logic | Current Electricity | Class 12 | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=-gcBVaCIKhE
+channel: Khan Academy India - English
+note: Then draw the bridge and write the balance condition $P/Q=R/S$ with one line on why no current flows through the galvanometer.
+```
 
 ```ng-numerical
 id: wheatstone-unknown

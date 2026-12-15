@@ -217,6 +217,14 @@ curve: sin c = 1/n | 1/x
 note: The denser the medium, the smaller the critical angle. Glass ($n=1.5$): $\sin c=0.67$, $c\approx42^\circ$. Diamond ($n=2.42$): $\sin c=0.41$, $c\approx24^\circ$.
 ```
 
+```ng-video
+id: watch-tir-applications
+title: Applications of Total Internal Reflection | Ray Optics | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=L0lhqfFIjB4
+channel: Khan Academy India - English
+note: Then draw a ray inside an optical fibre bouncing by total internal reflection and write the condition $i>i_c$.
+```
+
 ```ng-fill
 id: critical-angles
 title: Critical angles worth knowing
@@ -510,6 +518,14 @@ step: $A'B'$ lies at (or just inside) $F_e$ of the eyepiece, which acts as a **s
 step: The eyepiece gives the final **virtual, magnified** image, at infinity (normal adjustment) or at $D$; total $m=m_om_e$.
 ```
 
+```ng-video
+id: watch-compound-microscope
+title: Compound microscope | Class 12 (India) | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=IeqD7aPKpGo
+channel: Khan Academy India - English
+note: Then draw the ray diagram of a compound microscope (final image at the near point) from memory and label both lenses.
+```
+
 ```ng-numerical
 id: microscope-magnification
 title: Compound microscope magnification
@@ -592,6 +608,14 @@ $L=f_o+f_e=$ **155 cm** [½]
 :::tip Microscope versus telescope
 Microscope: objective of **short** focal length, $f_o<f_e$. Telescope: objective of **long** focal length, $f_o\gg f_e$. Swapping them is a classic MCQ trap.
 :::
+
+```ng-video
+id: watch-telescopes
+title: How telescopes work | Class12 (India) | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=LK8At6NVtoA
+channel: Khan Academy India - English
+note: Then draw the astronomical telescope in normal adjustment and write $m=-f_o/f_e$.
+```
 
 ```ng-numerical
 id: telescope-magnification

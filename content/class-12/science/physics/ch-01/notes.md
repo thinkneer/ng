@@ -257,6 +257,14 @@ svg: ref: notes#ch01-field-lines
 time: 3
 ```
 
+```ng-video
+id: watch-field-direction
+title: Electric field direction | Grade 12 | Physics | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=F_3BEqaCNY0
+channel: Khan Academy India - English
+note: Pause before each answer and say which way a positive test charge would be pushed. Then draw the field arrows around +q and −q on paper.
+```
+
 ```ng-numerical
 id: electron-falls-in-field
 title: An electron falling through a field
@@ -468,6 +476,14 @@ $\phi=EA\cos\theta$, $A=10^{-2}$ m²
 
 (b) $\theta=60^\circ$: $\phi=30\times\tfrac12=$ **15 N m² C⁻¹** [1]
 :::
+
+```ng-video
+id: watch-electric-flux
+title: Electric flux meaning (& how to calculate it) | Electrostatics | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=9MN0eTC-vzQ
+channel: Khan Academy India - English
+note: Afterwards, draw a flat surface tilted at 60° to a uniform field and write its flux as $EA\cos\theta$ with the angle marked correctly.
+```
 
 ```ng-numerical
 id: flux-through-square
