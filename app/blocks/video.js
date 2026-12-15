@@ -10,8 +10,9 @@ export async function render(body, spec) {
   const watch = `https://www.youtube.com/watch?v=${spec.vid}${spec.from ? `&t=${spec.from}s` : ''}`;
   const span = spec.from != null || spec.to != null ? `${fmt(spec.from ?? 0)}${spec.to != null ? `–${fmt(spec.to)}` : ' on'}` : '';
   const note = spec.note ? await md(spec.note) : '';
-  body.innerHTML = `<div class="ngv">
-      <div class="ngv__frame">
+  const admin = String(spec.audience || '').trim() === 'admin'; // admin-only tiles show YouTube's thumbnail (students' videos load nothing before the tap)
+  body.innerHTML = `<div class="ngv${admin ? ' ngv--thumb' : ''}">
+      <div class="ngv__frame"${admin ? ` style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(spec.vid)}/hqdefault.jpg')"` : ''}>
         <button class="ngv__play" type="button" aria-label="Play video: ${esc(spec.title)}">
           <span class="ngv__btn">${icon('play')}</span>
           <span class="ngv__cap">Tap to play${span ? ` · ${esc(span)}` : ''}</span>

@@ -181,7 +181,14 @@ lines: 3
 answer: Every 6-beat rhythm begins with a short syllable or a long one. After a short one, 5 beats are left, filled in V5 ways; after a long one, 4 beats are left, in V4 ways. No rhythm is counted twice, so V6 = V5 + V4 = 8 + 5 = 13.
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=tIOo7qySqEw">The Virahāṅka–Fibonacci Numbers!</a> · Khan Academy India. Counting rhythms of short and long beats, the way Virahāṅka found the sequence. List all rhythms of 5 beats on paper and check you get 8. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-virahanka-numbers
+title: The Virahāṅka–Fibonacci Numbers!
+youtube: https://www.youtube.com/watch?v=tIOo7qySqEw
+channel: Khan Academy India
+audience: admin
+note: Counting rhythms of short and long beats, the way Virahāṅka found the sequence. List all rhythms of 5 beats on paper and check you get 8.
+```
 
 **In one breath:** Virahāṅka's sequence 1, 2, 3, 5, 8, 13, … adds the two terms before. It counts the rhythms of short and long syllables: every rhythm starts with a short (then $n-1$ beats) or a long (then $n-2$ beats).
 
@@ -529,7 +536,14 @@ row: 2 | [[64]] | [[64⁄81]]
 row: n | [[8ⁿ]] | [[(8⁄9)ⁿ]]
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=FnRhnZbDprE">A 1.58-Dimensional Object</a> · Numberphile. How the Sierpiński triangle is built and why it is called 1.58-dimensional (that part is beyond Class 9). Draw stage 3 on paper and count its shaded triangles. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-sierpinski-triangle
+title: A 1.58-Dimensional Object
+youtube: https://www.youtube.com/watch?v=FnRhnZbDprE
+channel: Numberphile
+audience: admin
+note: How the Sierpiński triangle is built and why it is called 1.58-dimensional (that part is beyond Class 9). Draw stage 3 on paper and count its shaded triangles.
+```
 
 **In one breath:** The Sierpiński triangle replaces each black triangle by three half-size ones: the count grows as $3^n$ while the black area shrinks as $\left(\tfrac34\right)^n$, two GPs from one picture.
 

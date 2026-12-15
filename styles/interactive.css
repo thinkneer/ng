@@ -279,6 +279,10 @@ svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
 .ngv__play:active .ngv__btn { transform: scale(.94); }
 .ngv__meta { margin-top: var(--s-2); }
 .ngv__note { margin-top: var(--s-1); font-size: var(--fs-subhead); }
+.ngv--thumb .ngv__frame { background-size: cover; background-position: center; }
+.ngv--thumb .ngv__play { background: linear-gradient(transparent 45%, rgba(0, 0, 0, .55)); }
+.ngv--thumb .ngv__btn { background: #FF0033; }
+.ngv--thumb .ngv__cap { color: #fff; }
 @media print { .ngv__frame { display: none; } }
 
 /* Dense card backs (Mind tools): three short paragraphs, left-aligned */

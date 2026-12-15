@@ -105,7 +105,14 @@ row: $(-2.5,\,0)$ | [[on the x-axis, 2.5 left of O]]
 row: $(0,\,0)$ | [[the origin, on both axes]]
 ```
 
-<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=pAlq9fFwtus">Introduction to the coordinate plane</a> · Khan Academy. A short walk through axes, origin and plotting points. Afterwards, draw both axes on squared paper and plot five points from memory, one in each quadrant and one on an axis. <i>Opens YouTube in a new tab.</i></aside>
+```ng-video
+id: watch-coordinate-plane
+title: Introduction to the coordinate plane
+youtube: https://www.youtube.com/watch?v=pAlq9fFwtus
+channel: Khan Academy
+audience: admin
+note: A short walk through axes, origin and plotting points. Afterwards, draw both axes on squared paper and plot five points from memory, one in each quadrant and one on an axis.
+```
 
 **In one breath:** Two number lines at right angles, crossing at the origin $(0,0)$, make the Cartesian plane. On the x-axis $y=0$; on the y-axis $x=0$.
 
