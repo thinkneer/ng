@@ -400,6 +400,8 @@ meaning: $\eta<2/\lambda_{\max}$ keeps it stable; the number of steps grows like
 prompt: Which eigenvalue limits the step size, and which sets the number of steps?
 ```
 
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/gabrielpeyre/status/1636245914665865216">Steepest descent with the best step zig-zags at right angles</a> · Gabriel Peyré (@gabrielpeyre), 2023. A CNRS mathematician known for one-picture explanations. His animation shows why exact line search makes each step perpendicular to the last one. After you watch it, sketch the zig-zag on an elongated bowl on paper and say why it is slow. <i>Opens X in a new tab.</i></aside>
+
 **In one breath:** gradient descent steps against the gradient because that is the steepest way down. On a quadratic it is stable only for $\eta<2/\lambda_{\max}$, and its speed is ruled by the condition number, which rescaling the inputs can fix.
 
 ## Fitting is not learning: generalisation
@@ -478,6 +480,8 @@ row: Degree 11 through 12 points | [[explodes]] | [[variance: the fit chases noi
 row: Random features $p=n$ | [[peaks]] | [[only one exact fit, forced to contort]]
 row: $p\gg n$, minimum-norm fit | [[falls again]] | [[many exact fits; the smoothest is chosen]]
 ```
+
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/akshay_pachaar/status/1703757251474063861">The bias vs variance tradeoff, clearly explained</a> · Akshay Pachaar (@akshay_pachaar), 2023. A visual thread on underfitting and overfitting. Compare its classic U-shaped curve with this section and note what it leaves out: the curve is a rule of thumb, and very large models can break it (double descent). <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** low training error does not mean learning; test error on fresh data is the judge. Classical theory predicts a U-curve, but heavily overparameterised models can generalise because the algorithm quietly picks a simple fit, and why this works for deep networks is still open.
 

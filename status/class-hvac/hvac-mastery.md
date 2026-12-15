@@ -100,6 +100,9 @@ Left out on purpose: `subject.json → not_in_syllabus` (compressible flow, comb
 - Field focus: each chapter adds one **"On site"** tip (how the idea shows up in selection sheets, submittals, commissioning or a fault) and practical units (TR, BTU/h, cfm, in wg next to SI).
 - Question ids `hv-<chapter number>-qNN`; block ids `ch<NN>-<name>`; labels: no PYQ tags (no board), stars = how often the idea matters in practice and exams (estimate).
 
+## Explained on X (admin decision, 15 Dec 2026)
+- Add a plain *Explained on X* link card only where a credible source (official body, recognised engineer or educator) really explains the idea; most chapters get none. Format and rules: CLAUDE.md §1e and `status/class-ai/pursuit-ai.md`. Live: ch-36 (Dubai Media Office, Empower Business Bay plant). On X, HVAC is mostly news and adverts; searched ch-01…06, 37, 38 on 15 Dec and found nothing worth linking.
+
 ## Mastery schedule (for a learner; the app's Timetable can run it)
 About 5 sessions a week of 45–60 minutes, one chapter a week (heavier chapters 1½ weeks), every session ending on paper.
 | Weeks | Unit | Milestone on paper |

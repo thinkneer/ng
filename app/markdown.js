@@ -1,4 +1,5 @@
 import { icon } from './icons.js';
+import { seesXLinks } from './access.js';
 // Lazy-loaded Markdown + KaTeX (with mhchem) rendering with sanitising. Only chapter pages pay for this.
 // Libraries are vendored (see vendor/README.md) so the site works offline and never waits on a CDN.
 const V = new URL('../vendor/', import.meta.url).href;
@@ -182,6 +183,8 @@ function decorate(root) {
   // the page already shows the chapter title, so a leading H1 in the Markdown is dropped
   const first = root.firstElementChild;
   if (first && first.tagName === 'H1') first.remove();
+  // "Explained on X" link cards: admin only (access.js)
+  if (!seesXLinks()) for (const el of root.querySelectorAll('aside.x-link')) el.remove();
   // external links
   for (const a of root.querySelectorAll('a[href^="http"]')) { a.target = '_blank'; a.rel = 'noopener'; }
   // star ratings
