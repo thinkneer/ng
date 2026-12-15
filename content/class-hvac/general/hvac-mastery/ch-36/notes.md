@@ -296,6 +296,8 @@ Why does the Gulf favour it? A large plant runs big water-cooled centrifugal chi
 District cooling contracts set a minimum return temperature or ΔT. A building with dirty coils, open bypasses or three-way valves returns cold water and the provider may charge for it. Check ΔT on the BMS before blaming the provider's supply temperature.
 :::
 
+<aside class="side-note"><b>Explained on X:</b> <a href="https://x.com/DXBMediaOffice/status/2025810632889766018">Empower's fifth Business Bay district cooling plant: 44,000 RT</a> · Dubai Media Office (@DXBMediaOffice), 2026. The official announcement of a design contract in the network this section describes. Use it to check the scale on paper: how many 2 000 TR chillers would 44,000 RT need, before standby? <i>Opens X in a new tab.</i></aside>
+
 **In one breath:** Gulf district cooling runs at the scale of millions of tons: Empower about 1.7 million RT and Tabreed 1.57 million RT at the end of 2025, Expo 2020 a 60 000 TR plant. Buildings meet it at the energy transfer station, where ΔT decides the bill.
 
 ## Case study: cooling open-air stadiums in Qatar
