@@ -5403,6 +5403,53 @@
    "card": true
   }
  ],
+ "pursuit-ai/ch-02": [
+  {
+   "id": "c02-shadow",
+   "title": "What does Cauchy–Schwarz say in pictures?",
+   "trick": "**A shadow is never longer than the stick**",
+   "meaning": [
+    "$\\lvert\\mathbf a\\cdot\\mathbf u\\rvert\\le\\lVert\\mathbf a\\rVert$ for a unit $\\mathbf u$; equal only when the stick lies along the ground."
+   ],
+   "prompt": "State Cauchy–Schwarz as a statement about shadows."
+  },
+  {
+   "id": "c02-subtract-shadow",
+   "title": "The one move of Gram–Schmidt",
+   "trick": "**Subtract the shadows, keep the rest, rescale**",
+   "meaning": [
+    "Each new vector loses its projections on the finished $\\mathbf q$'s; what remains is orthogonal to all of them."
+   ],
+   "prompt": "What is the single repeated move of Gram–Schmidt?"
+  },
+  {
+   "id": "c02-strangers",
+   "title": "Two random vectors in high dimensions are…",
+   "trick": "**In a crowd of a thousand dimensions, everyone is a stranger**",
+   "meaning": [
+    "Random directions are almost orthogonal ($\\lvert\\cos\\rvert\\approx1/\\sqrt d$) and all about the same distance apart."
+   ],
+   "prompt": "What angle do two random high-dimensional vectors make, and how close to it?"
+  },
+  {
+   "id": "shadow-trick",
+   "title": "Cauchy–Schwarz in one picture",
+   "trick": "Cauchy–Schwarz in one picture",
+   "meaning": [
+    "A shadow is never longer than the stick casting it; equal only when the stick lies along the ground (parallel vectors)."
+   ],
+   "card": true
+  },
+  {
+   "id": "strangers",
+   "title": "High-dimensional crowds",
+   "trick": "High-dimensional crowds",
+   "meaning": [
+    "Random high-dimensional vectors are almost orthogonal and almost equally far apart; real data is useful because it is not random."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",
