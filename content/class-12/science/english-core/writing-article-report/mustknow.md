@@ -12,15 +12,15 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 
 ## Must-know lines and definitions
 
-- **Article:** a composition that discusses an issue, gives a view and suggests solutions.
+- **What an article is:** a composition that discusses an issue, gives a view and suggests solutions.
 - **Article format:** title and by-line, then introduction, body, conclusion.
 - **Article introduction:** a hook (fact, question, scene) plus the issue in one sentence.
 - **Article conclusion:** your view, two or three suggestions, a memorable closing line.
-- **Report:** a factual account of an event that has already happened.
+- **What a report is:** a factual account of an event that has already happened.
 - **Report format:** headline, by-line, place and date line (newspaper), body in inverted pyramid.
 - **Inverted pyramid:** most important facts first (5 Ws), details later, outcome last.
 - **Report voice:** past tense, third person, passive where natural, no personal opinion.
-- **By-line:** the writer's name (article) or "By a Staff Reporter" / name and designation (report).
+- **By-line at the top:** the writer's name (article) or "By a Staff Reporter" / name and designation (report).
 - **5 Ws of a report:** what, who, when, where, why.
 - **Word limit:** 120–150 words for both.
 - **Marks split:** format 1, content 2, expression 2.
