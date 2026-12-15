@@ -40,6 +40,16 @@ New book from 2026–27, so there are no past papers yet. Stars are our estimate
 - **Itihāsa–Purāṇa tradition:** stories preserving cultural memory and historical information.
 - **Rājadharma, meaning:** the ruler's duty towards the people.
 - **Panchayati Raj:** local self-government continuing grassroots decision-making.
+- **Social scientists' methods:** observe, interview, survey, read documents, compare times and places.
+- **Change and continuity:** what is different now, and what has lasted.
+- **Geography's spatial view:** location and why it matters.
+- **Geography's temporal view:** how a place changes over time.
+- **Modern historiography relies on:** empirical evidence, genetics, carbon-14 dating, archaeology.
+- **Three economic decision-makers:** consumers, producers and governments.
+- **Goals governments balance:** growth and stability, efficiency and fairness.
+- **Sustainable development:** meets present needs without harming future generations' needs.
+- **India's economic story:** leading economy, colonial decline, rebuilding after independence.
+- **Indian view of power:** a responsibility, not merely a privilege.
 
 ## Key formulas
 
@@ -81,6 +91,10 @@ Intro line (definition) → understand everyday systems → empathy for diversit
 - Age of ancient bones: carbon-14 dating.
 - Physics, Chemistry, Biology: natural sciences.
 - Information from observation or experiment: empirical evidence.
+- Carbon-14 halves in about: 5,730 years.
+- NCERT's portal for mapping your own village: School Bhuvan.
+- Texts on governance besides the Arthaśāstra: Mahābhārata, Śhukranīti.
+- Jahangir's zodiac coin: a numismatic source.
 
 ## Mark-losing traps
 

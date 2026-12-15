@@ -57,6 +57,13 @@ New book from 2026–27, so there are no past papers yet. Stars are our estimate
 - **Stalagmite position:** rises from the cave floor.
 - **GLOF, in full:** glacial lake outburst flood.
 - **Zabo system:** Nagaland's traditional soil and water conservation farming.
+- **Energy for internal forces:** the Earth's inner heat, partly from radioactive decay.
+- **Plate speed, typical:** a few centimetres a year, like fingernails growing.
+- **Earthquake prediction today:** risky zones can be mapped; the exact time cannot.
+- **Earthquake safety drill:** drop, cover and hold on; then go to open ground.
+- **Most quake-prone parts of India:** Himalaya, North-East and Kutch.
+- **Deforestation and erosion:** without roots and leaves, bare soil washes or blows away.
+- **Dust storm causes:** strong wind on dry, bare soil after drought or overgrazing.
 
 ## Key formulas
 
@@ -99,6 +106,10 @@ Define plate boundary (½) → convergent with example and landform (1½) → di
 - Delta with the Sundarbans: Ganga–Brahmaputra delta.
 - Borra Caves: limestone karst caves in Andhra Pradesh.
 - Terminal moraine: deposited at the glacier's snout.
+- India's only mud volcano: Baratang Island, Andaman and Nicobar.
+- Ancient weir on the Kaveri still used for irrigation: Grand Anicut (Kallanai).
+- Old Indian word for earthquake: bhūkampa.
+- Text by Varāhamihira with a section on earthquakes: Bṛhatsaṁhitā.
 
 ## Mark-losing traps
 

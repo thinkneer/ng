@@ -225,6 +225,14 @@ So "no net force" allows only two things: staying at rest, or moving in a straig
 
 You can see this on any straight road: a car cruising at a steady 60 km h⁻¹ has its engine's forward push exactly balanced by friction and air resistance. A raindrop falls through the air at a steady speed near the ground for the same reason: air resistance has grown to equal its weight.
 
+```ng-video
+id: video-first-law
+title: Newton's first law | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=rjkQcfw5fkM
+channel: Khan Academy
+note: After watching, write the first law in your own words on paper, then draw a puck sliding on ice and mark every force on it (there is no forward force).
+```
+
 ```ng-fill
 id: first-law-check
 title: Quick check: no net force acts. Possible or not?
@@ -305,6 +313,15 @@ note: With no friction the line starts at O with slope $1/m$: double the mass an
 ```
 
 The fuller form of the law uses [[momentum|momentum]], mass × velocity: the net force equals the rate at which momentum changes. That form works even when the mass changes, as in a rocket burning fuel; you will use it in higher classes.
+
+```ng-video
+id: video-newtons-laws
+title: Newton's Laws: Crash Course Physics #5
+youtube: https://www.youtube.com/watch?v=kKKM8Y-u7ds
+channel: CrashCourse
+audience: admin
+note: Uses free-body diagrams and vectors beyond Class 9. On paper, draw a free-body diagram of a box being pushed across a rough floor and write F = ma for it.
+```
 
 ```ng-numerical
 id: scooter-f-ma
@@ -497,6 +514,14 @@ title: The third-law pair
 trick: **Twins in two houses**
 meaning: Born together (same instant), same size, facing opposite ways, but they live in **different houses** (different objects), so they never cancel.
 prompt: Why do the two forces of a third-law pair never cancel?
+```
+
+```ng-video
+id: video-third-law
+title: Newton's third law | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=J8mLQQZeIH8
+channel: Khan Academy
+note: Pause after each example and name the two objects in the pair. Then, on paper, list three third-law pairs from your own day (walking, swimming, a ball hitting a bat).
 ```
 
 ```ng-fill

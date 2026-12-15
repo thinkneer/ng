@@ -2,9 +2,16 @@
 
 The ground under your feet feels fixed, but it is moving: a few centimetres a year, far too slowly to notice. Over millions of years that slow movement has raised the Himalaya and opened oceans. On top of it, rain, rivers, ice, wind and waves keep wearing the land down and building it up somewhere else. This chapter is about those two sets of forces, the **landforms** they make, and what they mean for people, including disasters. Papers love the plate boundaries, river landforms, weathering vs erosion and "how landforms affect human life".
 
+:::tip You need from earlier
+- The major landforms: mountains, plateaus, plains (Class 6, *Exploring Society*).
+- India's physical divisions: Himalaya, northern plains, peninsular plateau, coasts (earlier classes).
+- Heat makes liquids and air rise and cooler ones sink (Class 7 Science).
+- Reading a map with a key and directions (Class 6).
+:::
+
 ## A surface that never stops changing
 
-A **landform** is a natural feature of the Earth's surface, such as a mountain, valley, plateau, plain, desert or coastal feature. Landforms are made by movements of the crust and by weathering, erosion and deposition.
+A **[[landform]]** is a natural feature of the Earth's surface, such as a mountain, valley, plateau, plain, desert or coastal feature. Landforms are made by movements of the crust and by weathering, erosion and deposition.
 
 Two sets of forces shape them:
 
@@ -21,6 +28,16 @@ row: Source of energy | heat inside the Earth | the Sun, gravity, moving water, 
 row: Works through | plate movement, earthquakes, volcanoes, folding, faulting | weathering, erosion, deposition
 row: Main effect | builds up the surface: mountains, basins | wears down high land, fills low land
 row: Speed | mostly slow; sudden in earthquakes | mostly slow and steady
+```
+
+```ng-fill
+id: ch02-fill-forces
+title: Quick check: internal or external force?
+cols: Process | Force
+row: The Himalaya rising as plates collide | [[internal (endogenic)]]
+row: A river cutting a valley deeper | [[external (exogenic)]]
+row: Lava building a volcano | [[internal (endogenic)]]
+row: Wind piling sand into dunes | [[external (exogenic)]]
 ```
 
 **In one breath:** Landforms are natural surface features. Internal forces from the Earth's heat build the surface up; external forces of water, ice, wind and waves wear it down and fill it in.
@@ -49,11 +66,13 @@ part: 173, 180 | Outer core | Liquid (fluid), mainly iron and nickel.
 part: 140, 197 | Inner core | Solid, extremely hot and the densest part of the Earth.
 ```
 
-- The **crust** is the thin outermost layer, about **30–40 km thick under continents** and only **5–7 km under oceans**.
-- The **mantle** below is very thick, hot and mostly solid.
+- The **[[crust]]** is the thin outermost layer, about **30–40 km thick under continents** and only **5–7 km under oceans**.
+- The **[[mantle]]** below is very thick, hot and mostly solid.
 - The **core** at the centre is extremely hot and dense: a **liquid outer core** (mainly iron and nickel) and a **solid inner core**.
 
-Two more words you need. The **lithosphere** is the rigid crust *plus* the uppermost mantle, about **100 km** thick. Beneath it lies the **asthenosphere**, a hot, partly molten, slowly flowing layer. The lithosphere floats on it, and that is what lets plates move.
+Two more words you need. The **[[lithosphere]]** is the rigid crust *plus* the uppermost mantle, about **100 km** thick. Beneath it lies the **[[asthenosphere]]**, a hot, partly molten, slowly flowing layer. The lithosphere floats on it, and that is what lets plates move.
+
+**Where does the energy come from?** The internal forces run on the Earth's own heat: heat left over from when the planet formed, plus heat still being released by **radioactive elements** (such as uranium and thorium) decaying in the rocks. This heat flows outwards from the core through the mantle to the crust, carried mostly by slow **convection** (hot rock rising, cooler rock sinking), and partly by conduction through solid rock and by rising magma.
 
 ```ng-draw
 id: ch02-draw-layers
@@ -74,16 +93,29 @@ prompt: Name the Earth's layers from the surface to the centre.
 Lithosphere = crust **+ upper mantle** (rigid, about 100 km). Writing "lithosphere = crust" loses the mark.
 :::
 
+```ng-numerical
+id: ch02-crust-scale
+title: Quick check: how thin is the crust?
+question: The Earth's radius is about 6,371 km and the crust under a continent is about 35 km thick. If the Earth were shrunk to a ball of radius {{R}} cm, how thick would the crust be, in millimetres?
+var: R | 10 | 50 | 5
+answer: R*10*35/6371
+unit: mm
+dp: 2
+tol: 2
+step: $\text{scale}=\dfrac{ {{R}}\ \text{cm} }{6371\ \text{km}}$
+step: $\text{crust}=35\times\dfrac{ {{R*10}} }{6371}=$ **{{R*10*35/6371:2}} mm**, thinner than a few sheets of paper
+```
+
 **In one breath:** The Earth has a thin crust (30–40 km on land, 5–7 km under oceans), a thick mantle and a hot core (liquid outer, solid inner). The rigid lithosphere floats on the partly molten asthenosphere.
 
 ## Plate tectonics
 
-The lithosphere is not one solid shell. It is broken into large and small pieces called **tectonic plates**, which move slowly, **a few centimetres a year**, over the asthenosphere. The idea that explains this is **plate tectonics**; the book links it to the geophysicist **W. J. Morgan**, one of several scientists who developed it in the 1960s.
+The lithosphere is not one solid shell. It is broken into large and small pieces called **[[tectonic plates|tectonic-plate]]**, which move slowly, **a few centimetres a year**, over the asthenosphere. The idea that explains this is **plate tectonics**; the book links it to the geophysicist **W. J. Morgan**, one of several scientists who developed it in the 1960s (his key paper came out in 1968).
 
 - Plates can be **continental**, **oceanic** or **mixed** (carrying both).
 - The major plates are the **Pacific, Eurasian, African, North American, South American, Indo-Australian and Antarctic** plates.
 
-**What moves them?** Heat from the core sets up **convection currents** in the mantle: hot material rises, spreads sideways, cools and sinks, like water circulating in a pot on a stove. These currents push and pull the plates above them.
+**What moves them?** Heat from the core sets up **[[convection]] currents** in the mantle: hot material rises, spreads sideways, cools and sinks, like water circulating in a pot on a stove. These currents push and pull the plates above them.
 
 ```ng-steps
 id: ch02-convection
@@ -105,12 +137,52 @@ step: **It cools and sinks**, completing a loop (a convection current).
 step: **The plates on top are dragged along**: here, apart, a few centimetres a year.
 ```
 
+**How far is "a few centimetres a year"?** Multiply by time and it becomes oceans. The Atlantic Ocean, about 5,000 km wide, has opened at roughly 2–3 cm a year since the supercontinent Pangaea began to split, about 200 million years ago.
+
+```ng-graph
+id: ch02-drift-graph
+title: A few centimetres a year, for millions of years
+x: time (million years) | 0 | 250
+y: distance moved (km) | 0 | 25000
+curve: distance | v*x*10
+slider: v | plate speed (cm a year) | 1 | 10 | 0.5 | 2.5
+preset: Atlantic spreading | v=2.5
+preset: India today | v=5
+preset: Pacific plate, among the fastest | v=8
+note: Distance (km) = speed (cm a year) × time (million years) × 10. At 2.5 cm a year, 200 million years gives 5,000 km: about the width of the Atlantic today.
+```
+
 ```ng-video
 id: watch-continental-drift
 title: Continental Drift 101
 youtube: https://www.youtube.com/watch?v=Wq9kLzm36h0
 channel: National Geographic
 note: Watch how the continents once fitted together as Pangaea. Then, on paper, list three clues that continents move and draw two plates moving apart above a convection current.
+```
+
+Pick any two plates on a world plate map in your atlas and note what each carries. Two done for you:
+
+```ng-fill
+id: ch02-fill-plates
+title: Quick check: what does each plate carry?
+cols: Plate | Continents | Ocean
+row: Indo-Australian plate | [[India, Australia]] | [[Indian Ocean]]
+row: South American plate | [[South America]] | [[part of the South Atlantic]]
+```
+
+```ng-numerical
+id: ch02-plate-distance
+title: Quick check: how far does a plate travel?
+question: A plate moves {{v}} cm a year. How far does it move in {{t}} million years, in kilometres?
+var: v | 1 | 5 | 1
+var: t | 10 | 50 | 10
+answer: v*t*10
+unit: km
+dp: 0
+tol: 1
+step: $d={{v}}\times{{t}}\times10^6\ \text{cm}$
+step: $1\ \text{km}=10^5\ \text{cm}$, so $d=\dfrac{ {{v*t}}\times10^6 }{10^5}$
+step: $d=$ **{{v*t*10:0}} km**
 ```
 
 **In one breath:** The lithosphere is broken into tectonic plates (continental, oceanic or mixed; seven major ones) that move a few centimetres a year, pushed and pulled by convection currents in the mantle.
@@ -139,9 +211,9 @@ part: 170, 82 | Divergent: plates separate | Magma rises and forms new crust: mi
 part: 284, 72 | Transform: plates slide past | Crust neither made nor destroyed; frequent earthquakes (San Andreas Fault, USA).
 ```
 
-1. **Convergent boundary: plates move towards each other.** When two continental plates collide, the crust crumples into **fold mountains**: the Indian plate pushing into the Eurasian plate raised the **Himalaya**, which are still rising. When an oceanic plate meets a continental plate, the heavier oceanic plate sinks below, causing **volcanoes and earthquakes**.
-2. **Divergent boundary: plates move apart.** Magma rises into the gap, cools and forms **new crust**, building **mid-ocean ridges** such as the **Mid-Atlantic Ridge**.
-3. **Transform boundary: plates slide past each other.** Crust is neither created nor destroyed, but the grinding causes frequent **earthquakes**, as along the **San Andreas Fault** in the USA.
+1. **[[Convergent boundary|convergent-boundary]]: plates move towards each other.** When two continental plates collide, the crust crumples into **[[fold mountains|fold-mountain]]**: the Indian plate pushing into the Eurasian plate raised the **Himalaya**, which are still rising. When an oceanic plate meets a continental plate, the heavier oceanic plate sinks below, causing **volcanoes and earthquakes**.
+2. **[[Divergent boundary|divergent-boundary]]: plates move apart.** Magma rises into the gap, cools and forms **new crust**, building **mid-ocean ridges** such as the **Mid-Atlantic Ridge**.
+3. **[[Transform boundary|transform-boundary]]: plates slide past each other.** Crust is neither created nor destroyed, but the grinding causes frequent **earthquakes**, as along the **San Andreas Fault** in the USA.
 
 ```ng-mnemonic
 id: ch02-boundaries-trick
@@ -151,13 +223,37 @@ meaning: Converge → fold mountains, volcanoes (Himalaya). Diverge → new crus
 prompt: What happens at a divergent plate boundary?
 ```
 
-**Effects of plate movement.** Plate movement explains mountains, valleys and ocean basins, the pattern of continents and oceans, and where earthquakes and volcanoes happen. Most of them occur **near plate boundaries**; the belt around the edge of the Pacific Ocean is so active it is called the **Ring of Fire**.
+**Effects of plate movement.** Plate movement explains mountains, valleys and ocean basins, the pattern of continents and oceans, and where earthquakes and volcanoes happen. Most of them occur **near plate boundaries**; the belt around the edge of the Pacific Ocean is so active it is called the **[[Ring of Fire|ring-of-fire]]**.
 
 India feels this too. On **26 January 2001** a powerful earthquake struck **Kutch in Gujarat** (centred near Bhuj), killing thousands and destroying towns. On **Baratang Island** in the Andaman and Nicobar Islands there is a rare **mud volcano**, where underground gas and pressure push mud up to the surface.
+
+**Put two maps side by side** (plates, and earthquakes and volcanoes) and the pattern jumps out: the dots line the plate edges. Around the Pacific they run through Japan, the Philippines, Indonesia, New Zealand, Chile, Peru, Mexico, the USA and Alaska. A thick layer of grey ash over roofs and fields after an eruption is the same story: molten rock and gas forced up from inside the Earth.
+
+**Is India at risk?** Yes, mainly where the Indian plate pushes into the Eurasian plate: the **Himalaya, the North-East and Kutch** are the most quake-prone areas, and a big quake in a crowded country is deadly because **buildings, not the shaking itself, kill most people**. Scientists can map *where* quakes are likely, but no one can yet predict the exact *day or hour*. So safety comes from strong buildings, drills and knowing what to do: **drop, cover and hold on** under a sturdy table, keep away from glass, and move to an open space once the shaking stops.
+
+<aside class="side-note"><b>Side note:</b> Indians called an earthquake <i>bhūkampa</i>, the shaking of the Earth. About 1,500 years ago Varāhamihira gave earthquakes a section of his <i>Bṛhatsaṁhitā</i>, listing signs he believed came before them (odd winds, clouds, animal behaviour) and linking them to four forces. It was an early attempt to join observation with explanation, though quakes still cannot be predicted this way.</aside>
+
+```ng-video
+id: video-earthquakes-101
+title: Earthquakes 101 | National Geographic
+youtube: https://www.youtube.com/watch?v=e7ho6z32yyo
+channel: National Geographic
+note: Pause where the plates are shown. On paper, draw the three kinds of plate boundary as arrows and write which one shook the San Andreas Fault and which one raised the Himalaya.
+```
 
 :::tip Fold mountains come from convergence
 Himalaya = **convergent** boundary (continent–continent collision). Students often write "divergent" because the word sounds like "rising". Divergent makes ridges and new crust.
 :::
+
+```ng-fill
+id: ch02-fill-boundaries
+title: Quick check: which boundary?
+cols: Example | Boundary
+row: Himalaya | [[convergent (continent–continent)]]
+row: Mid-Atlantic Ridge | [[divergent]]
+row: San Andreas Fault | [[transform]]
+row: Volcanoes of the Andes | [[convergent (ocean–continent)]]
+```
 
 **In one breath:** At convergent boundaries plates collide (Himalaya; volcanoes where ocean meets continent), at divergent ones they part and make new crust (Mid-Atlantic Ridge), and at transform ones they slide past (San Andreas). Most earthquakes and volcanoes lie near boundaries, especially the Pacific Ring of Fire.
 
@@ -165,7 +261,7 @@ Himalaya = **convergent** boundary (continent–continent collision). Students o
 
 Now the forces that wear the land down.
 
-**Weathering** is the **breaking down of rock in place**, without being carried away. It is of three types:
+**[[Weathering]]** is the **breaking down of rock in place**, without being carried away. It is of three types:
 
 - **Physical weathering:** rock breaks into pieces because of heating and cooling, frost (water freezing and expanding in cracks) and wind.
 - **Chemical weathering:** minerals change by reacting with water, air or acids, so the rock rots and crumbles.
@@ -173,7 +269,7 @@ Now the forces that wear the land down.
 
 Weathering is the first step in making **soil**.
 
-**Erosion** is the **wearing away and carrying away** of rock and soil by agents such as running water, wind, glaciers and waves. The difference in one word: weathering *breaks*, erosion *breaks and moves*.
+**[[Erosion]]** is the **wearing away and carrying away** of rock and soil by agents such as running water, wind, glaciers and waves. The difference in one word: weathering *breaks*, erosion *breaks and moves*. It is named by its agent: **water erosion** (rivers, rain), **wind erosion** (dry, sandy areas), **glacial erosion** (moving ice scraping rock) and **coastal erosion** (waves wearing the shore).
 
 ```ng-compare
 id: ch02-weathering-vs-erosion
@@ -194,6 +290,8 @@ row: Result | broken rock, the start of soil | valleys, cliffs, loss of topsoil
 
 In **Nagaland**, the traditional **Zabo** system combines forest, water-harvesting ponds, animals and paddy fields, using earthen bunds to conserve soil and water.
 
+These ideas are old. The Sindhu-Sarasvatī (Harappan) people managed water with methods such as bunds, dams and canals, and texts from the Vedas to the **Kṛiṣhiparāśhara**, the **Vṛikṣhāyurveda** and Kauṭilya's **Arthaśāstra** discuss farming and water; the Arthaśāstra even sorts land by how fertile and productive it is. And deforestation feeds erosion: roots hold soil and leaves break the force of rain, so a bare slope loses its topsoil fast.
+
 ```ng-explain
 id: ch02-explain-weathering
 prompt: In two lines, explain the difference between weathering and erosion using a rock on a hillside.
@@ -208,7 +306,7 @@ If your answer on weathering mentions material being *carried away*, you have de
 
 ## Running water: the busiest sculptor
 
-The agents of **gradation** (running water, waves, glaciers, wind and groundwater) wear down high land, carry the material and deposit it in low land, slowly levelling the surface. Running water does the most work, and a river makes different landforms along its course.
+The agents of **[[gradation]]** (running water, waves, glaciers, wind and groundwater) wear down high land, carry the material and deposit it in low land, slowly levelling the surface. Running water does the most work, and a river makes different landforms along its course.
 
 ```ng-fill
 id: ch02-river-course
@@ -219,9 +317,17 @@ row: Middle | erodes outer banks, deposits on inner | [[meanders, oxbow lakes, f
 row: Lower (near the sea) | slow flow, deposits load | [[deltas, levees, alluvial fans]]
 ```
 
-- A **waterfall** forms where a band of hard rock lies over softer rock; the soft rock wears away faster and the river drops over the edge.
-- A **meander** is a big loop in the river. Water flows faster on the outer bank and erodes it, and slower on the inner bank, where it drops sediment. A **floodplain** is the flat land built from silt that floods spread over the valley.
-- A **levee** is a raised natural bank of silt along the river. A **delta** is a fan- or triangle-shaped deposit at the river's mouth; the **Sundarbans** in the Ganga–Brahmaputra delta is a famous example. Deltas are very fertile but flood-prone.
+- A **waterfall** forms where a band of hard rock lies over softer rock; the soft rock wears away faster and the river drops over the edge into a **plunge pool**. Waterfalls draw tourists and can run **hydroelectric** plants.
+- A **[[meander]]** is a big loop in the river. Water flows faster on the outer bank and erodes it, and slower on the inner bank, where it drops sediment. A **floodplain** is the flat land built from silt that floods spread over the valley. Fertile soil near meanders draws farms and villages; the **Grand Anicut (Kallanai)** in Tamil Nadu, an ancient stone weir on the Kaveri, still sends river water into irrigation channels.
+- A **levee** is a raised natural bank of silt along the river. A **[[delta]]** is a fan- or triangle-shaped deposit at the river's mouth; the **Sundarbans** in the Ganga–Brahmaputra delta is a famous example. Deltas are very fertile (rice and jute grow well), rich in fish where fresh and salt water mix, and busy with river traffic, but they are flood-prone. The Sundarbans also has the world's largest mangrove forest.
+
+```ng-video
+id: video-why-rivers-curve
+title: Why Do Rivers Curve?
+youtube: https://www.youtube.com/watch?v=8a3r-cG8Wic
+channel: MinuteEarth
+note: On paper, draw one meander and mark where the water is fastest (outer bank: erosion) and slowest (inner bank: deposition). Then draw how it becomes an oxbow lake.
+```
 
 ```ng-steps
 id: ch02-oxbow
@@ -260,11 +366,19 @@ step: **Arch:** caves on both sides meet and break through, leaving a rock arch.
 step: **Stack:** the roof of the arch collapses, leaving an isolated pillar of rock standing in the sea.
 ```
 
-**Glaciers.** A glacier is a slow river of ice. It grinds the land and turns V-shaped river valleys into wide, deep **U-shaped valleys**. It scoops bowl-shaped hollows called **cirques**; the knife-edge ridge between two cirques is an **arête**. A small side valley left high above the main one is a **hanging valley** (often with a waterfall), and a glacial valley drowned by the sea is a **fjord**. The rock, soil and debris a glacier drops are **moraines**: **lateral** (along the sides), **medial** (in the middle, where two glaciers join) and **terminal** (at the snout, where the glacier ends). Glaciers such as **Gangotri** are also great stores of fresh water that feed rivers like the Ganga.
+**Glaciers.** A glacier is a slow river of ice. It grinds the land and turns V-shaped river valleys into wide, deep **U-shaped valleys**. It scoops bowl-shaped hollows called **cirques**; the knife-edge ridge between two cirques is an **arête**. A small side valley left high above the main one is a **hanging valley** (often with a waterfall), and a glacial valley drowned by the sea is a **fjord**. The rock, soil and debris a glacier drops are **[[moraines|moraine]]**: **lateral** (along the sides), **medial** (in the middle, where two glaciers join) and **terminal** (at the snout, where the glacier ends). Glaciers such as **Gangotri** are also great stores of fresh water that feed rivers like the Ganga.
+
+```ng-video
+id: video-glaciers-101
+title: Climate 101: Glaciers | National Geographic
+youtube: https://www.youtube.com/watch?v=WJgpDyP9ewQ
+channel: National Geographic
+note: On paper, draw a glacier in a valley and label a cirque, a U-shaped valley, a lateral moraine and a terminal moraine. Add one line on why shrinking glaciers worry towns downstream.
+```
 
 **Wind.** In dry areas like the **Thar Desert**, strong winds lift and carry sand. Wind erosion leaves **yardangs** (streamlined rock ridges), **ventifacts** (rocks cut and polished by blowing sand), **deflation hollows** (dips where loose material was blown away) and **desert pavements** (stony surfaces left after fine particles are removed). Wind deposition builds **sand dunes**: **barchans** (crescent-shaped), **longitudinal**, **star** and **parabolic** dunes.
 
-**Groundwater.** In limestone areas, water with a little acid dissolves the rock and makes **karst** landforms: caves, sinkholes and underground rivers. India has limestone caves such as the **Borra Caves** (Andhra Pradesh) and many caves in **Meghalaya**.
+**Groundwater.** In limestone areas, water with a little acid dissolves the rock and makes **[[karst]]** landforms: caves, sinkholes and underground rivers. India has limestone caves such as the **Borra Caves** (Andhra Pradesh) and many caves in **Meghalaya**.
 
 ```ng-figure
 id: ch02-karst
@@ -321,6 +435,12 @@ Landforms decide where and how people live.
 
 Even today landforms shape settlements, occupations, transport, tourism, resources and culture.
 
+```ng-explain
+id: ch02-explain-people
+prompt: In three lines, explain how one landform near you (a river, hill, coast or plain) shapes how people there earn a living.
+lines: 3
+```
+
 **In one breath:** Fertile plains fed early civilisations, mountains protected while passes connected, deserts carried trade routes, and coasts opened the world to trade; landforms still shape how people live.
 
 ## When landforms turn dangerous
@@ -329,8 +449,8 @@ The same processes can become disasters.
 
 - **Landslides:** masses of rock and soil slide down a slope. Causes: heavy rain, earthquakes, volcanic eruptions and steep or weak slopes, made worse by **deforestation, mining, road building, unplanned construction** and poor drainage.
 - **Avalanches:** large masses of snow rush down steep slopes, triggered by heavy snowfall, warming, strong winds, earthquakes, vibrations or human activity.
-- **Glacial lake outburst floods (GLOFs):** a lake formed by a melting glacier is held back by a weak natural dam of ice or debris. If the dam breaks (melting, heavy rain, an earthquake, an avalanche or landslide falling into the lake), the water rushes out as a sudden, destructive flood.
-- **Sandstorms:** strong winds lift loose sand in dry areas, cutting visibility and damaging crops and health.
+- **[[Glacial lake outburst floods|glacial-lake-outburst-flood]] (GLOFs):** a lake formed by a melting glacier is held back by a weak natural dam of ice or debris. If the dam breaks (melting, heavy rain, an earthquake, an avalanche or landslide falling into the lake), the water rushes out as a sudden, destructive flood.
+- **Dust storms (sandstorms):** strong winds lift loose, dry soil and sand. Drought, low rain and sparse vegetation (from deforestation, overgrazing or poor farming) leave the land bare; they cut visibility and damage crops and health.
 
 In **February 2021**, a huge rock-and-ice avalanche in **Chamoli, Uttarakhand** set off a flash flood down the valley that destroyed hydropower projects and took many lives, a reminder of how fragile young mountains like the Himalaya are.
 
@@ -356,5 +476,15 @@ step: **The dam bursts** (melting, heavy rain, an earthquake or a landslide into
 :::tip Causes plus human factors
 "Causes of landslides" answers score full marks only with **natural** causes (rain, earthquakes, steep slopes) **and human** ones (deforestation, mining, road building, construction).
 :::
+
+```ng-fill
+id: ch02-fill-disasters
+title: Quick check: where it strikes and what helps
+cols: Disaster | Prone areas in India | One mitigation step
+row: Landslide | [[Himalaya, Western Ghats, North-East hills]] | [[plant trees, drain slopes, no building on unstable slopes]]
+row: Avalanche | [[snowy Himalaya: Jammu and Kashmir, Ladakh, Himachal]] | [[snow fences, warnings, closing risky passes]]
+row: GLOF | [[high Himalaya: Uttarakhand, Sikkim]] | [[monitor glacial lakes, early warning]]
+row: Dust storm | [[Rajasthan, Punjab, Haryana]] | [[shelter belts of trees, cover the soil]]
+```
 
 **In one breath:** Landslides, avalanches, GLOFs and sandstorms are landform-related disasters; human activities like deforestation and unplanned construction make them worse, and mapping hazards, early warning and evacuation plans reduce the damage.
