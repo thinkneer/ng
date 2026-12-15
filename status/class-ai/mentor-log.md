@@ -1,0 +1,17 @@
+# Pursuit of AI — mentor log
+
+_What the admin answered, what it showed, and what the book did about it. Newest at the bottom. One entry per answered mentor check. Never paste his photos or private material here (the repo is public): summarise the reasoning only._
+
+Format:
+```
+## <date> · Ch NN mentor check
+- Q1 …: right / partly / wrong. Gap: <the exact missing idea>. Evidence: <one line>.
+- Verdict: advance | go deeper | go back to <chapter/section>.
+- Done about it: <what the run wrote or changed>.
+```
+
+## Mastery gates passed
+(none yet)
+
+## Entries
+(none yet: Chapter 1's mentor check is waiting for his answers)

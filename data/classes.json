@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "classes": [
     {
       "id": "9",
@@ -368,6 +368,28 @@
               "id": "hvac-history",
               "name": "HVAC History: Milestones and Inventions",
               "short": "History",
+              "status": "live"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "visibility": "admin",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "pursuit-ai",
+              "name": "The Pursuit of Artificial Intelligence",
+              "short": "Pursuit",
               "status": "live"
             }
           ]

@@ -38,7 +38,7 @@ for (const c of classDirs) for (const s of readdirSync(join(ROOT, 'content', c))
 if (!subjectHits.length) { console.error(`No subject "${subject}" under content/${WANT_CLASS ? `class-${WANT_CLASS}/` : ''}`); process.exit(2); }
 if (subjectHits.length > 1) { console.error(`"${subject}" exists in more than one class (${subjectHits.map((f) => `class ${f.cls}`).join(', ')}): add --class=<N>`); process.exit(2); }
 const { dir: subDir, cls, stream } = subjectHits[0];
-const DEEP = ['hvac', 'feynman', 'languages'].includes(cls); // depth-first books after Class 12 (CLAUDE.md §1e)
+const DEEP = ['hvac', 'feynman', 'languages', 'ai'].includes(cls); // depth-first books after Class 12 (CLAUDE.md §1e)
 const subjectJson = JSON.parse(readFileSync(join(subDir, 'subject.json'), 'utf8'));
 const allChapters = (subjectJson.units || []).flatMap((u) => (u.chapters || []).map((c) => (typeof c === 'string' ? c : c.id))).filter((id) => existsSync(join(subDir, id)));
 const chapters = chapterArgs.length ? chapterArgs : allChapters;

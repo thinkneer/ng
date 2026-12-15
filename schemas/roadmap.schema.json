@@ -28,6 +28,7 @@
         }
       }
     },
+    "rule": { "type": "string", "maxLength": 240, "description": "Optional: what makes a stage done, shown under the progress bar instead of the default line (the bar still follows the L ticks)" },
     "paper": { "type": "string", "maxLength": 400, "description": "A standing task on paper shown at the end" }
   }
 }

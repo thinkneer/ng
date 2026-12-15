@@ -1,0 +1,640 @@
+[
+  {
+    "id": "pai-1-q01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Intuition",
+    "stem": "A learner is trained on 1 000 examples and must predict new cases. Which statement about its inductive bias is right?",
+    "options": [
+      "It can be removed by collecting enough data.",
+      "It is the set of assumptions that make it prefer some fits before seeing data; no learner can work without one.",
+      "It is the error caused by noise in the labels.",
+      "It only exists in neural networks, not in linear models."
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Data never covers the unseen cases, so something other than the data must choose between fits that agree on it. That something is the inductive bias; no free lunch says it cannot be avoided. (c) describes noise, not bias.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Mathematics",
+    "stem": "Gradient descent is run on $L(w)=3(w-1)^2$. For which step sizes does it converge from every start?",
+    "options": [
+      "$0<\\eta<1/6$",
+      "$0<\\eta<1/3$",
+      "$0<\\eta<2/3$",
+      "$0<\\eta<3$"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The curvature is $a=L''=6$, so the error is multiplied by $1-6\\eta$ each step. $\\lvert1-6\\eta\\rvert<1$ needs $0<\\eta<2/6=1/3$. At $\\eta=1/6$ it lands in one step.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "A straight line with an intercept is fitted by least squares. The residuals of the training points always",
+    "options": [
+      "are all positive",
+      "add up to zero",
+      "have zero variance",
+      "are equal to the noise"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The column of 1s is one of the columns of $X$, and $X^\\top\\mathbf r=\\mathbf 0$; its first row says $\\sum r_i=0$. Residuals are not the noise: they are the noise after projection.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "Four sensor readings are 1, 2, 3 and 100 kW (the last is a fault). Which single number minimises the mean squared error?",
+    "options": [
+      "2.5",
+      "26.5",
+      "3",
+      "100"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Under squared loss the best constant is the mean, $106/4=26.5$, dragged far from the three sound readings by one fault. Absolute loss would give the median, anything from 2 to 3.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "**Assertion (A):** Standardising the input of a least-squares problem changes the fitted predictions.<br>**Reason (R):** Standardising changes the condition number of $X^\\top X$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** A is false: standardising is an invertible change of coordinates of the columns (with the column of 1s), so the column space and the projection, hence every prediction, stay the same. R is true and is why gradient descent becomes so much faster.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Research",
+    "stem": "**Assertion (A):** Counting parameters cannot by itself explain why large image networks generalise.<br>**Reason (R):** The same networks can fit completely random labels perfectly, yet generalise well on real labels.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R is the evidence for A (Zhang et al., 2017): capacity is large enough to memorise noise, so a capacity count predicts no generalisation at all, which is false on real data.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "Show that the constant $c$ minimising $\\sum_i\\lvert y_i-c\\rvert$ is a median of the $y_i$.",
+    "model_answer": "**Approach:** differentiate where it exists and count signs.\n\nFor $c$ not equal to any $y_i$,\n\n$$\\begin{aligned}&\\frac{d}{dc}\\sum_i\\lvert y_i-c\\rvert\\\\&=\\#\\{y_i<c\\}-\\#\\{y_i>c\\}\\end{aligned}$$\n\nThe sum falls while more points lie above $c$ and rises once more lie below. It is smallest where the counts balance: <mark>half the points on each side</mark>, a median.\n\n**Check:** for 1, 2, 3, 100 any $c\\in[2,3]$ works; the 100 changes nothing.\n\n:::tip A complete answer shows\n- the derivative as a count difference\n- balance point = median\n:::\n\n**Where people slip:** setting the derivative to zero at a kink, where it does not exist.",
+    "scheme": [
+      {
+        "step": "Derivative = points below minus points above",
+        "marks": 1
+      },
+      {
+        "step": "Minimum where counts balance: the median",
+        "marks": 1
+      }
+    ],
+    "hint": "Away from the data points each term has slope +1 or −1.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Intuition",
+    "stem": "Without algebra, explain why the least-squares residual must be perpendicular to every feature column.",
+    "model_answer": "**Approach:** think of the shortest distance from a point to a flat sheet.\n\nThe predictions the model can make form a flat sheet (the column space). The closest point of a sheet to an outside point is the foot of the perpendicular: if the gap leaned along some feature direction, moving the prediction a little along that direction would shorten it. So at the best fit the gap has <u>no component along any feature</u>: it is perpendicular to each column.\n\n:::tip A complete answer shows\n- predictions confined to a flat sheet\n- shortest gap is perpendicular\n- a leaning gap could be shortened\n:::\n\n**Where people slip:** saying the residual is perpendicular to the data vector $\\mathbf y$; it is perpendicular to the columns.",
+    "scheme": [
+      {
+        "step": "Column space as the set of reachable predictions",
+        "marks": 1
+      },
+      {
+        "step": "Any component along a column could be removed, so the best residual has none",
+        "marks": 1
+      }
+    ],
+    "hint": "If the gap had a part along one feature, what could you do to shrink it?",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Implementation",
+    "stem": "A colleague writes the least-squares gradient as `2 * X @ (X @ w - y) / n`. With 3 examples and 3 weights the code runs without error. What is wrong, and which check catches it?",
+    "model_answer": "**Approach:** check the shapes against the formula $\\frac2nX^\\top(X\\mathbf w-\\mathbf y)$.\n\nThe code multiplies by $X$ instead of $X^\\top$. When $X$ is square the shapes still match, so Python raises nothing and the result is simply <mark>a wrong vector</mark>. A **gradient check** (central differences of the loss, compared component by component) shows a relative error of order 1 instead of about $10^{-10}$.\n\n**Check:** test with a non-square $X$ too; then the bug becomes a shape error.\n\n:::tip A complete answer shows\n- missing transpose\n- square X hides the shape error\n- finite-difference gradient check\n:::\n\n**Where people slip:** trusting code because it runs.",
+    "scheme": [
+      {
+        "step": "Missing transpose X.T identified",
+        "marks": 1
+      },
+      {
+        "step": "Gradient check named as the test",
+        "marks": 1
+      }
+    ],
+    "hint": "Compare with the formula, and ask when a wrong shape is still a legal shape.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q10",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "Show that the mean squared error $L(\\mathbf w)=\\frac1n\\lVert X\\mathbf w-\\mathbf y\\rVert^2$ is convex, using its Hessian.",
+    "model_answer": "**Approach:** a function with a positive semidefinite Hessian everywhere is convex.\n\n$$\\nabla^2L=\\frac2nX^\\top X$$\n\nFor any vector $\\mathbf v$,\n\n$$\\mathbf v^\\top X^\\top X\\mathbf v=\\lVert X\\mathbf v\\rVert^2\\ge0$$\n\nSo the Hessian is <mark>positive semidefinite</mark> and $L$ is convex: every local minimum is global. It is strictly convex exactly when $X\\mathbf v\\ne\\mathbf 0$ for all $\\mathbf v\\ne\\mathbf 0$, that is, independent columns.\n\n:::tip A complete answer shows\n- Hessian 2XᵀX/n\n- vᵀXᵀXv = ‖Xv‖² ≥ 0\n- link to uniqueness\n:::\n\n**Where people slip:** claiming strict convexity always; dependent columns give a flat valley of minimisers.",
+    "scheme": [
+      {
+        "step": "Hessian (2/n)XᵀX",
+        "marks": 1
+      },
+      {
+        "step": "Quadratic form = ‖Xv‖² ≥ 0, hence convex",
+        "marks": 1
+      }
+    ],
+    "hint": "Write $\\mathbf v^\\top X^\\top X\\mathbf v$ as a squared length.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "Suppose $y=\\mathbf w\\cdot\\mathbf x+\\varepsilon$ with Laplace noise $p(\\varepsilon)=\\frac{1}{2s}e^{-\\lvert\\varepsilon\\rvert/s}$, independent across examples. Derive the loss that maximum likelihood minimises and say what it assumes compared with squared loss.",
+    "model_answer": "**Approach:** likelihood is a product over examples; minus its log is the loss.\n\n**Model:** $p(y_i\\mid\\mathbf x_i,\\mathbf w)=\\frac1{2s}\\exp(-\\lvert y_i-\\mathbf w\\cdot\\mathbf x_i\\rvert/s)$.\n\n**Solution:**\n\n$$-\\log L=\\frac1s\\sum_i\\lvert y_i-\\mathbf w\\cdot\\mathbf x_i\\rvert+n\\log 2s$$\n\nThe last term is free of $\\mathbf w$, so maximum likelihood minimises\n\n$$\\boxed{\\sum_i\\lvert y_i-\\mathbf w\\cdot\\mathbf x_i\\rvert}$$\n\n**What it assumes:** independent errors of constant spread whose density falls only exponentially, so <u>large errors are far more likely</u> than under a Gaussian. Big residuals are not punished quadratically, so outliers have bounded pull.\n\n**Check:** for a constant model it gives the median, as it should.\n\n:::tip A complete answer shows\n- product → sum of logs\n- absolute loss\n- heavier tails, bounded outlier pull\n:::\n\n**Where people slip:** forgetting independence, which is what turns the joint density into a product.",
+    "scheme": [
+      {
+        "step": "Likelihood as a product, negative log",
+        "marks": 1
+      },
+      {
+        "step": "Loss = sum of absolute residuals",
+        "marks": 1
+      },
+      {
+        "step": "Assumption: heavier tails than Gaussian; outliers matter less",
+        "marks": 1
+      }
+    ],
+    "hint": "Take minus the log of a product of exponentials.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "A dataset has two columns: outdoor temperature in °C and the same temperature in °F, plus a column of 1s. (a) What happens to $X^\\top X$? (b) What do the predictions of a least-squares fit look like? (c) Which weights does gradient descent from zero return?",
+    "model_answer": "**Approach:** dependent columns make the column space smaller than the number of weights.\n\n**(a)** $F=1.8C+32$ is a combination of the °C column and the 1s column, so the columns are dependent and $X^\\top X$ is <u>singular</u>: no inverse, infinitely many solutions of the normal equations.\n\n**(b)** The column space is the same as with °C alone, so the predictions are exactly those of the ordinary one-temperature line. Only the split of the weight between °C and °F is undetermined.\n\n**(c)** From zero, every gradient lies in the row space of $X$, so gradient descent converges to <mark>the minimum-norm solution</mark> of the normal equations: the unique one with no component in the null space.\n\n**Check:** `np.linalg.pinv(X) @ y` gives the same weights as long-run gradient descent.\n\n:::tip A complete answer shows\n- dependence via F = 1.8C + 32 with the 1s column\n- predictions unchanged\n- minimum-norm weights from zero\n:::\n\n**Where people slip:** thinking the fit fails; only the weights are ambiguous, not the predictions.",
+    "scheme": [
+      {
+        "step": "Columns dependent, XᵀX singular",
+        "marks": 1
+      },
+      {
+        "step": "Predictions same as one-temperature fit",
+        "marks": 1
+      },
+      {
+        "step": "Gradient descent from zero gives minimum-norm weights",
+        "marks": 1
+      }
+    ],
+    "hint": "Write the °F column in terms of the others.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Implementation",
+    "stem": "Show that the central difference $\\frac{f(w+h)-f(w-h)}{2h}$ has truncation error of order $h^2$. Then explain why $h=10^{-5}$ is a better choice than $h=10^{-12}$ in double precision (machine epsilon $\\approx2.2\\times10^{-16}$).",
+    "model_answer": "**Approach:** Taylor-expand both sides; then add rounding error.\n\n$$\\begin{aligned}f(w\\pm h)&=f\\pm hf'+\\tfrac{h^2}2f''\\\\&\\quad\\pm\\tfrac{h^3}6f'''+\\dots\\end{aligned}$$\n\nSubtracting cancels the even terms:\n\n$$\\begin{aligned}&\\frac{f(w+h)-f(w-h)}{2h}\\\\&=f'(w)+\\frac{h^2}{6}f'''(w)+\\dots\\end{aligned}$$\n\nso the truncation error is $O(h^2)$.\n\n**Rounding:** each $f$ value carries a relative error near $\\epsilon$, so the difference has an error near $\\epsilon\\lvert f\\rvert$, and dividing by $2h$ gives an error of order $\\epsilon/h$. Total error $\\approx Ch^2+\\epsilon/h$, smallest near $h\\sim\\epsilon^{1/3}\\approx6\\times10^{-6}$.\n\nAt $h=10^{-12}$ the rounding term is about $10^{-4}$ relative, <mark>worse than at $10^{-5}$</mark>, where both terms are near $10^{-10}$.\n\n**Check:** the chapter's check gave a relative error of $3\\times10^{-11}$ at $h=10^{-5}$.\n\n:::tip A complete answer shows\n- odd terms survive, even cancel: O(h²)\n- rounding error ε/h\n- optimum near ε^(1/3)\n:::\n\n**Where people slip:** thinking a smaller $h$ is always more accurate.",
+    "scheme": [
+      {
+        "step": "Taylor expansion, error h²f'''/6",
+        "marks": 1
+      },
+      {
+        "step": "Rounding error of order ε/h",
+        "marks": 1
+      },
+      {
+        "step": "Balance gives h ~ ε^(1/3) ≈ 6×10⁻⁶; 10⁻¹² is worse",
+        "marks": 1
+      }
+    ],
+    "hint": "There are two errors: one shrinks with $h$, one grows as $h$ shrinks.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q14",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "In the chapter's polynomial experiment the test errors were 0.608, 0.380, 0.052, 0.049, 0.233 and 600 for degrees 0, 1, 3, 5, 9, 11. (a) Which degree would you deploy, and why is choosing it from this table already a mistake? (b) Explain the degree-0 and degree-11 errors in bias–variance language.",
+    "model_answer": "**Approach:** keep model choice and final measurement on different data.\n\n**(a)** Degree 3 or 5 (0.052 vs 0.049 is within noise for 12 points; prefer the simpler, degree 3). But these numbers are <u>test</u> errors: choosing by them turns the test set into a validation set, and the chosen error is now optimistically biased. Choose on a validation set (or cross-validation), then report the test error once.\n\n**(b)** Degree 0 cannot bend to the sine: <mark>high bias</mark>, low variance. Degree 11 passes through all 12 noisy points and swings wildly between them: low bias, <mark>huge variance</mark>.\n\n**Check:** both best models sit just above the noise floor $0.2^2=0.04$, as theory says they must.\n\n:::tip A complete answer shows\n- pick 3 (or 5) and say why\n- test set must not choose the model\n- bias for degree 0, variance for degree 11\n:::\n\n**Where people slip:** quoting the minimum of a table as an honest estimate of future error.",
+    "scheme": [
+      {
+        "step": "Sensible choice with reason",
+        "marks": 1
+      },
+      {
+        "step": "Selection on test data biases the estimate; use validation",
+        "marks": 1
+      },
+      {
+        "step": "Bias (degree 0) and variance (degree 11)",
+        "marks": 1
+      }
+    ],
+    "hint": "What is the test set for, and what happens if you use it twice?",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q15",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "Speed of gradient descent from the eigenvalues",
+    "stem": "Gradient descent minimises $L(\\mathbf w)=\\frac12\\mathbf w^\\top H\\mathbf w$ with $H=\\mathrm{diag}(10,\\,0.1)$, starting from $\\mathbf w_0=(1,1)$. (a) Find the largest step size for which it converges. (b) With $\\eta=0.19$, how many steps until both coordinates are below $10^{-6}$? (c) Find the best fixed $\\eta$ and the number of steps it needs. (d) Explain what this says about rescaling the second coordinate.",
+    "model_answer": "**Approach:** in the eigenbasis each coordinate evolves on its own: $w_i\\leftarrow(1-\\eta\\lambda_i)w_i$.\n\n**(a)** Need $\\lvert1-10\\eta\\rvert<1$ and $\\lvert1-0.1\\eta\\rvert<1$, so\n\n$$\\eta<\\frac{2}{\\lambda_{\\max}}=0.2$$\n\n**(b)** At $\\eta=0.19$: fast factor $1-1.9=-0.9$; slow factor $1-0.019=0.981$. The slow one decides:\n\n$$0.981^t<10^{-6}\\Rightarrow t>\\frac{\\ln10^{-6}}{\\ln0.981}\\approx720$$\n\n(The fast coordinate needs only about 131 steps.)\n\n**(c)** Make both factors equal in size: $1-0.1\\eta=-(1-10\\eta)$ gives\n\n$$\\eta=\\frac{2}{\\lambda_{\\max}+\\lambda_{\\min}}=0.198$$\n\nwith factor $\\frac{\\kappa-1}{\\kappa+1}=\\frac{99}{101}=0.9802$ and\n\n$$\\boxed{t\\approx691\\text{ steps}}$$\n\n**(d)** $\\kappa=100$ costs about $\\kappa/2\\times\\ln(10^6)\\approx690$ steps. Rescale the second coordinate by 10 (so $H=\\mathrm{diag}(10,10)$) and $\\eta=0.1$ finishes in <mark>one step</mark>. Conditioning, not the algorithm, set the cost.\n\n**Check:** $\\ln(10^6)/(2/(\\kappa+1))=13.8\\times50.5\\approx698$, close to 691. ✓\n\n:::tip A complete answer shows\n- η < 0.2 from the largest eigenvalue\n- slow factor 0.981 → about 720 steps\n- best η = 0.198, factor 99/101, about 691 steps\n- rescaling gives κ = 1\n:::\n\n**Where people slip:** using the fast eigenvalue to estimate the number of steps.\n\n**Going further:** what does momentum (Chapter 11) do to the dependence on $\\kappa$? Guess before you read: $\\kappa$ or $\\sqrt\\kappa$?",
+    "scheme": [
+      {
+        "step": "η < 2/λmax = 0.2",
+        "marks": 1
+      },
+      {
+        "step": "Slow factor 0.981, about 720 steps",
+        "marks": 1
+      },
+      {
+        "step": "Best η = 2/(λmax+λmin) = 0.198",
+        "marks": 1
+      },
+      {
+        "step": "Factor 99/101, about 691 steps",
+        "marks": 1
+      },
+      {
+        "step": "Rescaling makes κ = 1: one step",
+        "marks": 1
+      }
+    ],
+    "hint": "Each coordinate is multiplied by its own factor $1-\\eta\\lambda_i$ every step.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q16",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "Bias–variance from scratch",
+    "stem": "Let $y=f(x)+\\varepsilon$ with $\\mathbb E\\varepsilon=0$, $\\operatorname{Var}\\varepsilon=\\sigma^2$, and let $\\hat f$ be fitted on a random training set independent of the test noise. At a fixed $x$, derive $\\mathbb E[(y-\\hat f(x))^2]=\\sigma^2+(f(x)-\\mathbb E\\hat f(x))^2+\\operatorname{Var}\\hat f(x)$. State exactly where independence is used, and what breaks if the loss is absolute error.",
+    "model_answer": "**Approach:** add and subtract $f$ and $\\mathbb E\\hat f$; cross terms vanish by zero means and independence.\n\nWrite $\\bar f=\\mathbb E\\hat f(x)$. Then\n\n$$y-\\hat f=\\varepsilon+(f-\\bar f)+(\\bar f-\\hat f)$$\n\nSquare and take expectations. The three squares give\n\n$$\\mathbb E\\varepsilon^2=\\sigma^2$$\n\n$$(f-\\bar f)^2$$\n\n$$\\mathbb E(\\bar f-\\hat f)^2=\\operatorname{Var}\\hat f$$\n\nCross terms:\n\n- $2(f-\\bar f)\\,\\mathbb E\\varepsilon=0$ (zero-mean noise)\n- $2(f-\\bar f)\\,\\mathbb E(\\bar f-\\hat f)=0$ (definition of $\\bar f$)\n- $2\\,\\mathbb E[\\varepsilon(\\bar f-\\hat f)]=2\\,\\mathbb E\\varepsilon\\,\\mathbb E(\\bar f-\\hat f)=0$: <mark>independence of test noise and training set</mark>\n\n$$\\boxed{\\mathbb E(y-\\hat f)^2=\\sigma^2+\\text{bias}^2+\\text{variance}}$$\n\n**Absolute error:** $\\lvert a+b+c\\rvert$ does not expand into separate pieces, so no such clean split exists; the decomposition is a property of squared loss.\n\n**Check:** a constant predictor fitted to nothing has zero variance and the error is noise plus bias squared, as expected.\n\n:::tip A complete answer shows\n- add and subtract f and E f̂\n- three squares named\n- each cross term killed, independence used once\n- no split for absolute loss\n:::\n\n**Where people slip:** treating $\\hat f$ as fixed, which hides the variance term.\n\n**Going further:** double descent shows variance can *fall* as parameters grow. Which term of this decomposition does the minimum-norm choice shrink?",
+    "scheme": [
+      {
+        "step": "Add and subtract f and E f̂",
+        "marks": 1
+      },
+      {
+        "step": "Noise, bias², variance terms identified",
+        "marks": 1
+      },
+      {
+        "step": "Cross terms vanish by zero means",
+        "marks": 1
+      },
+      {
+        "step": "Independence of noise and training set used for the last cross term",
+        "marks": 1
+      },
+      {
+        "step": "Absolute loss has no such decomposition",
+        "marks": 1
+      }
+    ],
+    "hint": "Split $y-\\hat f$ into three pieces with known means.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q17",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "Implicit bias: why gradient descent finds the minimum-norm fit",
+    "stem": "Let $X$ be $n\\times d$ with $n<d$ and full row rank, and run gradient descent on $\\frac12\\lVert X\\mathbf w-\\mathbf y\\rVert^2$ from $\\mathbf w_0=\\mathbf 0$ with a stable step. Prove that it converges to $\\mathbf w^\\dagger=X^\\top(XX^\\top)^{-1}\\mathbf y$ and that this is the exact fit of smallest norm.",
+    "model_answer": "**Approach:** the iterates never leave the row space; inside it there is only one exact fit.\n\n**Row space:** $\\nabla=X^\\top(X\\mathbf w-\\mathbf y)$ is $X^\\top$ times a vector, so every step adds a combination of the rows. From $\\mathbf 0$, $\\mathbf w_t=X^\\top\\mathbf a_t$ for some $\\mathbf a_t$.\n\n**Convergence:** in the row space the problem is $\\frac12\\lVert XX^\\top\\mathbf a-\\mathbf y\\rVert^2$ with $XX^\\top$ invertible (full row rank), so it is strictly convex there and a stable step converges to the exact fit $XX^\\top\\mathbf a=\\mathbf y$, giving\n\n$$\\mathbf w_\\infty=X^\\top(XX^\\top)^{-1}\\mathbf y=\\mathbf w^\\dagger$$\n\n**Smallest norm:** any exact fit is $\\mathbf w=\\mathbf w^\\dagger+\\mathbf v$ with $X\\mathbf v=\\mathbf 0$. Then $\\mathbf v\\perp$ every row, so $\\mathbf v\\perp\\mathbf w^\\dagger$ and\n\n$$\\lVert\\mathbf w\\rVert^2=\\lVert\\mathbf w^\\dagger\\rVert^2+\\lVert\\mathbf v\\rVert^2\\ge\\lVert\\mathbf w^\\dagger\\rVert^2$$\n\nwith equality only for $\\mathbf v=\\mathbf 0$. So gradient descent picks <mark>the minimum-norm interpolant</mark>, though nothing in the loss asked for it.\n\n**Check:** the chapter's run with $5\\times20$ random $X$ matched `pinv(X) @ y` and had norm 0.64 against 4.18 for another exact fit.\n\n:::tip A complete answer shows\n- iterates stay in the row space\n- convergence inside it to the exact fit\n- Pythagoras with a null-space vector\n- the bias comes from the start point and the algorithm\n:::\n\n**Where people slip:** forgetting the start: from $\\mathbf w_0\\ne\\mathbf 0$ the limit is the exact fit closest to $\\mathbf w_0$, not the minimum-norm one.\n\n**Going further:** with Adam instead of plain gradient descent, is the limit still minimum-norm in the usual sense? Design a 5-line test.",
+    "scheme": [
+      {
+        "step": "Gradient lies in the row space; iterates stay there",
+        "marks": 1
+      },
+      {
+        "step": "Convergence to the exact fit in the row space",
+        "marks": 1
+      },
+      {
+        "step": "Formula X^T(XX^T)^{-1}y",
+        "marks": 1
+      },
+      {
+        "step": "Any other fit = w† + null-space vector",
+        "marks": 1
+      },
+      {
+        "step": "Pythagoras gives minimum norm",
+        "marks": 1
+      }
+    ],
+    "hint": "Write each gradient as $X^\\top$ times something.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q18",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Implementation",
+    "topic": "Ridge regression built and derived",
+    "stem": "Ridge regression minimises $L(\\mathbf w)=\\frac1n\\lVert X\\mathbf w-\\mathbf y\\rVert^2+\\lambda\\lVert\\mathbf w\\rVert^2$. (a) Derive its normal equations and show they always have a unique solution for $\\lambda>0$. (b) For one weight, no intercept, data $(1,2),(2,4),(3,7)$, find $w$ for $\\lambda=0$ and $\\lambda=1$. (c) Write a NumPy function `ridge(X, y, lam)` and one test that would catch a wrong formula.",
+    "model_answer": "**Approach:** gradient to zero; the added $\\lambda I$ makes the matrix positive definite.\n\n**(a)**\n\n$$\\nabla L=\\frac2nX^\\top(X\\mathbf w-\\mathbf y)+2\\lambda\\mathbf w=\\mathbf 0$$\n\n$$\\boxed{(X^\\top X+n\\lambda I)\\,\\mathbf w=X^\\top\\mathbf y}$$\n\nFor $\\mathbf v\\ne\\mathbf 0$: $\\mathbf v^\\top(X^\\top X+n\\lambda I)\\mathbf v=\\lVert X\\mathbf v\\rVert^2+n\\lambda\\lVert\\mathbf v\\rVert^2>0$, so the matrix is positive definite, hence invertible: <mark>always a unique solution</mark>, even with dependent columns or $d>n$.\n\n**(b)** $\\sum x^2=14$, $\\sum xy=2+8+21=31$, $n=3$.\n\n$$w_{\\lambda=0}=\\frac{31}{14}=2.214$$\n\n$$w_{\\lambda=1}=\\frac{31}{14+3}=1.824$$\n\nThe penalty shrinks the weight toward zero.\n\n**(c)**\n\n```python\ndef ridge(X, y, lam):\n    n, d = X.shape\n    return np.linalg.solve(X.T @ X + n * lam * np.eye(d), X.T @ y)\n\n# test: the gradient of the ridge loss is zero at the answer\nw = ridge(X, y, 0.3)\ng = 2 * X.T @ (X @ w - y) / len(y) + 2 * 0.3 * w\nassert np.allclose(g, 0)\n```\n\n**Check:** as $\\lambda\\to0$ ridge returns the least-squares answer; as $\\lambda\\to\\infty$, $\\mathbf w\\to\\mathbf 0$.\n\n:::tip A complete answer shows\n- normal equations with nλI\n- positive definiteness argument\n- 2.214 and 1.824\n- code plus a test that checks the gradient\n:::\n\n**Where people slip:** writing $\\lambda I$ instead of $n\\lambda I$ when the loss is a mean, not a sum. The test above catches it.\n\n**Going further:** Chapter 7 shows ridge is a Gaussian prior on the weights. Which prior would give absolute-value (lasso) penalties?",
+    "scheme": [
+      {
+        "step": "Gradient with 2λw term",
+        "marks": 1
+      },
+      {
+        "step": "(XᵀX + nλI)w = Xᵀy",
+        "marks": 1
+      },
+      {
+        "step": "Positive definite, unique solution",
+        "marks": 1
+      },
+      {
+        "step": "w = 2.214 and 1.824",
+        "marks": 1
+      },
+      {
+        "step": "Working code and a meaningful test",
+        "marks": 1
+      }
+    ],
+    "hint": "The penalty's gradient is $2\\lambda\\mathbf w$; collect the $\\mathbf w$ terms.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q19",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Analysis",
+    "topic": "Extrapolating a line into a heat wave",
+    "stem": "The chapter's line $\\hat y=52.5+8.6x$ (chiller kW against outdoor °C, fitted on 30–45 °C) is used to size an electrical feeder for a 50 °C design day. (a) What does it predict? (b) Give two physical reasons the true power may be higher than the line says. (c) Which assumption of the learning setup is broken, and what would you add to the model or the data?",
+    "model_answer": "**Approach:** separate what the data supports (interpolation) from what the model assumes (a line forever).\n\n**(a)** $\\hat y=52.5+8.6\\times50=$ **482.5 kW**.\n\n**(b)** (1) Higher outdoor temperature raises the condensing temperature and the compressor lift, so efficiency falls faster than linearly as the lift grows. (2) Near the top of its range the machine may reach its capacity limit or trip on high head pressure: the relation can bend or break, not continue. (Also: fans at full speed, fouled coils on a dusty day.)\n\n**(c)** Learning assumes test cases come from <mark>the same distribution as the training data</mark>; 50 °C is outside the range seen, so the line's inductive bias (straightness) is all that speaks there. Add readings from hotter days, or a physics-shaped feature (lift, or $x^2$), and report the prediction with an uncertainty band that widens outside the data.\n\n**Check:** the residual at 45 °C was −2.5 kW and at 40 °C +4.5 kW: four points cannot reveal curvature, so the data neither supports nor refutes a bend.\n\n:::tip A complete answer shows\n- 482.5 kW\n- two physical reasons for curvature\n- distribution shift / extrapolation named\n- a concrete fix: data, feature, or uncertainty\n:::\n\n**Where people slip:** treating a small training error as evidence about a region with no data.\n\n**Going further:** how many readings above 45 °C would you need to detect a curvature of 0.1 kW/°C² against noise of 3 kW? Estimate.",
+    "scheme": [
+      {
+        "step": "482.5 kW",
+        "marks": 1
+      },
+      {
+        "step": "First physical reason",
+        "marks": 1
+      },
+      {
+        "step": "Second physical reason",
+        "marks": 1
+      },
+      {
+        "step": "Same-distribution assumption broken",
+        "marks": 1
+      },
+      {
+        "step": "Fix proposed",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask what the data covers and what only the straight-line assumption covers.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q20",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Original thinking",
+    "topic": "Design an experiment on implicit bias",
+    "stem": "Design an experiment, runnable on a laptop, that tests whether the minimum-norm bias explains generalisation in a small two-layer network trained by gradient descent. State the hypothesis, the control, what you will measure, and the result that would prove the hypothesis wrong.",
+    "model_answer": "**Approach:** change the implicit bias while keeping the training fit the same, and see whether test error follows the norm.\n\n**One sound design** (yours may differ):\n\n- **Hypothesis:** among networks with zero training error, lower parameter norm (from the same small initialisation) means lower test error.\n- **Manipulation:** train the same network to zero training loss on the same data from initialisations of different scale (0.01, 0.1, 1, 3). Larger initialisation is known to change which interpolant is reached.\n- **Control:** same data, architecture, optimiser and stopping rule (training loss below $10^{-4}$); 10 seeds each.\n- **Measure:** final parameter norm (distance from initialisation too), test error, and their rank correlation across runs.\n- **Falsifier:** runs with clearly larger norm that generalise as well or better, consistently across seeds, or a reversal when the norm is measured from the initial point. Either says norm is not the explaining variable.\n\n**Check:** pre-register the analysis before running, so a pattern found afterwards is not mistaken for the hypothesis.\n\n:::tip A complete answer shows\n- a clear, falsifiable hypothesis\n- one manipulated variable, others fixed\n- repeated seeds\n- a stated falsifying result\n:::\n\n**Where people slip:** varying width or data at the same time, which confounds everything.\n\n**Going further:** which norm? Euclidean, distance from initialisation, or a path norm: decide before you look at the data, and say why.",
+    "scheme": [
+      {
+        "step": "Falsifiable hypothesis",
+        "marks": 1
+      },
+      {
+        "step": "Single manipulated variable",
+        "marks": 1
+      },
+      {
+        "step": "Controls and repeated seeds",
+        "marks": 1
+      },
+      {
+        "step": "Measurements defined",
+        "marks": 1
+      },
+      {
+        "step": "Falsifying outcome stated",
+        "marks": 1
+      }
+    ],
+    "hint": "Find a knob that changes which zero-training-error network you reach.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q21",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Research",
+    "topic": "Reading Zhang et al. (2017) critically",
+    "stem": "Read the random-labels experiment in Zhang et al., *Understanding deep learning requires rethinking generalization* (2017). (a) State in two lines what it shows. (b) Name two explanations of generalisation it rules out and one it does not. (c) Name one hidden assumption in the experiment, and one follow-up experiment you would run.",
+    "model_answer": "**Approach:** separate the measurement from the conclusion drawn on it.\n\n**(a)** Standard image networks trained by SGD reach zero training error on CIFAR-10 even when the labels (or the pixels) are randomised; on true labels they generalise well. So the same architecture and optimiser can both memorise and generalise.\n\n**(b)** Ruled out: (1) generalisation bounds based only on the model class's capacity (VC-type), since the class can fit noise; (2) explicit regularisation as the main cause, since networks generalise without it and regularisation does not stop memorisation. Not ruled out: properties of <u>the algorithm and the data together</u>, such as SGD's implicit bias toward simple functions on structured data.\n\n**(c)** Hidden assumption: that \\\"fits random labels\\\" and \\\"fits real labels\\\" use the same mechanism; real labels are learned much faster, which suggests otherwise. Follow-up: interpolate between real and random labels (corrupt a fraction $q$) and measure training time and test error as $q$ grows, per class and per example.\n\n**Check:** the paper itself reports label corruption curves: compare your planned follow-up with their figure before claiming it is new.\n\n:::tip A complete answer shows\n- what was measured, in two lines\n- two ruled-out explanations, one not\n- a hidden assumption\n- a concrete follow-up\n:::\n\n**Where people slip:** reading the paper as proving that theory is useless; it shows which theories are not enough.\n\n**Going further:** Arpit et al. (2017) studied memorisation in more detail. Find it and say whether it confirms your hidden-assumption point.",
+    "scheme": [
+      {
+        "step": "What the experiment shows",
+        "marks": 1
+      },
+      {
+        "step": "Two ruled-out explanations",
+        "marks": 1
+      },
+      {
+        "step": "One explanation left standing",
+        "marks": 1
+      },
+      {
+        "step": "A hidden assumption",
+        "marks": 1
+      },
+      {
+        "step": "A follow-up experiment",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask what a capacity bound would predict for a class that can fit noise.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q22",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Implementation",
+    "topic": "The dragon's egg",
+    "stem": "*Your dragon's first model predicts the next character of your corpus with no context at all, by learning one score $z_i$ per character with softmax and cross-entropy.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: with all scores zero and a vocabulary of 64 characters, what is the loss in bits per character?",
+        "marks": 1,
+        "model_answer": "Uniform $q_i=1/64$: loss $=\\log_2 64=6$ bits."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: name two things about real text that this model cannot capture.",
+        "marks": 1,
+        "model_answer": "It ignores order and context (the previous characters), and it treats the corpus as one fixed distribution, so it cannot notice topic or style changing through the text."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: a toy corpus has four characters with frequencies 1/2, 1/4, 1/8, 1/8. What is the best loss this model can reach?",
+        "marks": 1,
+        "model_answer": "The entropy: $\\tfrac12(1)+\\tfrac14(2)+2\\cdot\\tfrac18(3)=1.75$ bits."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: show that the gradient of the cross-entropy (in nats) with respect to $z_i$ is $q_i-p_i$, and explain why rare characters converge slowest.",
+        "marks": 1,
+        "model_answer": "$L=-\\sum_jp_j\\log q_j$ with $\\log q_j=z_j-\\log\\sum_ke^{z_k}$; $\\partial L/\\partial z_i=-p_i+q_i\\sum_jp_j=q_i-p_i$. The curvature in direction $i$ is about $q_i(1-q_i)$, tiny for rare characters, so their scores move slowly: a large condition number."
+      }
+    ],
+    "model_answer": "**Approach:** the context-free model can at best match the character frequencies; its loss floor is the entropy.\n\n**(i) Model:** $\\log_2 64=6$ bits per character at the start.\n\n**(ii) Assumptions:** no context, one fixed distribution for the whole corpus.\n\n**(iii) Work it out:**\n\n$$H=\\sum p_i\\log_2\\frac1{p_i}=0.5+0.5+0.75$$\n\n$$\\boxed{H=1.75\\text{ bits per character}}$$\n\n**(iv) What if:** writing $\\log q_j=z_j-\\log\\sum_ke^{z_k}$,\n\n$$\\frac{\\partial L}{\\partial z_i}=-p_i+q_i=q_i-p_i$$\n\nThe Hessian is $\\mathrm{diag}(\\mathbf q)-\\mathbf q\\mathbf q^\\top$; a rare character's direction has curvature near $q_i$, so it converges slowly: <mark>the condition number again</mark>, as seen when the chapter's run was still creeping at step 2 000.\n\n**Check:** at the optimum $q=p$ the gradient is zero and the loss equals the entropy.\n\n:::tip A complete answer shows\n- 6 bits at the start\n- two missing ingredients\n- 1.75 bits\n- gradient q − p and the slow rare directions\n:::\n\n**Where people slip:** mixing bits and nats: the gradient formula is in nats; divide the loss by $\\ln 2$ to report bits.\n\n**Going further:** a bigram model uses the previous character. On your corpus, how many bits below the entropy do you expect it to get? Write your guess in the notebook before Chapter 6.",
+    "hint": "The best context-free guess is the frequency of each character.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q23",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Analysis",
+    "topic": "The script that explodes",
+    "stem": "*A colleague fits chiller power $y$ (kW) to condenser pressure $x$ (kPa) by gradient descent on the mean squared error with an intercept. Data: $x$ = 600, 800, 1 000, 1 200, 1 400; $y$ = 210, 260, 330, 380, 450. With $\\eta=0.01$ the loss is about $10^{57}$ after six steps and `inf` by step 35.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write the Hessian of the loss and estimate its largest eigenvalue.",
+        "marks": 1,
+        "model_answer": "$H=\\frac2nX^\\top X$; the dominant entry is $2\\,\\overline{x^2}=2\\times1.08\\times10^6$, so $\\lambda_{\\max}\\approx2.16\\times10^6$."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: why does a step size that is fine for standardised data fail here?",
+        "marks": 1,
+        "model_answer": "The safe step is $2/\\lambda_{\\max}$, which depends on the units: raw kPa make $\\lambda_{\\max}$ about a million times larger than for standardised inputs."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the largest safe $\\eta$, and the growth factor per step at $\\eta=0.01$.",
+        "marks": 1,
+        "model_answer": "$\\eta<2/2.16\\times10^6\\approx9.3\\times10^{-7}$. At $\\eta=0.01$: $\\lvert1-0.01\\times2.16\\times10^6\\rvert\\approx2.2\\times10^4$ per step in the weights, about $4.7\\times10^8$ in the loss."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: give two fixes and the condition number they face.",
+        "marks": 1,
+        "model_answer": "Standardise $x$ ($\\kappa=1$, one step at $\\eta=0.5$), or use the exact solver, giving $b=26$ kW, $w=0.3$ kW/kPa. Merely shrinking $\\eta$ to $9\\times10^{-7}$ leaves $\\kappa\\approx1.5\\times10^7$: stable but tens of millions of steps."
+      }
+    ],
+    "model_answer": "**Approach:** the step-size limit is $2/\\lambda_{\\max}$ of the Hessian, and raw units decide $\\lambda_{\\max}$.\n\n**(i) Model:**\n\n$$H=\\frac2nX^\\top X,\\quad\\lambda_{\\max}\\approx2.16\\times10^6$$\n\n**(ii) Assumptions:** the step size has units; a value tuned on standardised data means nothing in kPa.\n\n**(iii) Work it out:**\n\n$$\\eta_{\\max}=\\frac{2}{2.16\\times10^6}\\approx9.3\\times10^{-7}$$\n\nAt $\\eta=0.01$ the error grows by about $2.2\\times10^4$ per step, the loss by about $4.7\\times10^8$: six steps give $\\sim10^{57}$, and double precision overflows (about $10^{308}$) near step 35. ✓\n\n**(iv) What if:** standardise (then $\\kappa=1$) or solve the normal equations directly:\n\n$$\\boxed{\\hat y=26+0.3x}$$\n\nShrinking $\\eta$ alone faces <mark>$\\kappa\\approx1.5\\times10^7$</mark>.\n\n**Check:** the fit gives 206, 266, 326, 386, 446 kW against 210, 260, 330, 380, 450: residuals of a few kW, sensible.\n\n:::tip A complete answer shows\n- Hessian and λmax ≈ 2.16×10⁶\n- units decide the safe step\n- 9.3×10⁻⁷ and the growth factor\n- two real fixes and why tiny η is not one\n:::\n\n**Where people slip:** reducing the learning rate until it stops exploding and calling it fixed.\n\n**Going further:** adaptive optimisers (Chapter 11) rescale each coordinate. Would Adam have survived this script? Predict, then try.",
+    "hint": "Find $\\lambda_{\\max}$ of $\\frac2nX^\\top X$ from the size of $x^2$.",
+    "chapter": "ch-01"
+  },
+  {
+    "id": "pai-1-q24",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Original thinking",
+    "topic": "A faulty sensor and a loss of your own",
+    "stem": "*In the chiller data, the 45 °C reading of 437 kW is replaced by a fault value of 9 999 kW.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: what does least squares now give for the slope and intercept?",
+        "marks": 1,
+        "model_answer": "Solving the normal equations: $w\\approx582.3$ kW/°C, $b\\approx-19\\,071.5$ kW: nonsense driven by one point."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: which assumption of squared loss does the fault violate?",
+        "marks": 1,
+        "model_answer": "Gaussian noise: a 9 500 kW error is essentially impossible under a Gaussian of a few kW, so the fit bends everything to explain it."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: why does a Huber loss with δ = 10 kW nearly ignore the fault?",
+        "marks": 1,
+        "model_answer": "Beyond $\\lvert r\\rvert>\\delta$ its gradient is capped at $\\pm\\delta$, so the fault pulls with the same force as a 10 kW error, not with a force proportional to 9 500 kW."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: a sensor sometimes fails by sticking at its last value. Propose a loss or a model for that failure and say what noise model it implies.",
+        "marks": 1,
+        "model_answer": "One option: a mixture model: with probability 1 − π the reading is the line plus Gaussian noise; with probability π it repeats the previous reading. Maximum likelihood then weighs each point by how likely it is to be genuine (fitted by EM, Chapter 7)."
+      }
+    ],
+    "model_answer": "**Approach:** every loss is a noise model; a fault is noise the model did not expect.\n\n**(i) Model:**\n\n$$w\\approx582.3\\text{ kW/°C}$$\n\n$$b\\approx-19\\,071.5\\text{ kW}$$\n\n**(ii) Assumptions:** squared loss assumes Gaussian noise of constant spread; the fault is about 3 000 standard deviations out.\n\n**(iii) Work it out:** Huber's gradient is $r$ for $\\lvert r\\rvert\\le\\delta$ and $\\pm\\delta$ beyond, so <mark>the fault's pull is capped</mark> at the force of a 10 kW error and the three good points dominate.\n\n**(iv) What if:** a mixture likelihood, \\\"genuine reading with probability $1-\\pi$, stuck repeat with probability $\\pi$\\\", is your own noise model for this failure; maximising it down-weights suspicious points automatically.\n\n**Check:** refit without the fault: the original $52.5+8.6x$ returns.\n\n:::tip A complete answer shows\n- the broken least-squares fit\n- Gaussian assumption named\n- capped gradient of Huber\n- an original, explicit noise model\n:::\n\n**Where people slip:** deleting outliers by eye; a model of the failure is reproducible, a deletion is not.\n\n**Going further:** your own mixture needs $\\pi$. Should it be learnt from data, set from the sensor's history, or given a prior? Defend one choice.",
+    "hint": "Ask how probable a 9 500 kW error is under Gaussian noise of a few kW.",
+    "chapter": "ch-01"
+  }
+]

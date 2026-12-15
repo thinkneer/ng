@@ -5374,6 +5374,35 @@
    "card": true
   }
  ],
+ "pursuit-ai/ch-01": [
+  {
+   "id": "c01-right-angle",
+   "title": "What makes a fit \"least squares\"?",
+   "trick": "**Right angle, right answer**",
+   "meaning": [
+    "The best fit leaves a residual at right angles to every feature: $X^\\top\\mathbf r=\\mathbf 0$."
+   ],
+   "prompt": "What condition on the residual defines the least-squares fit?"
+  },
+  {
+   "id": "c01-speed-limit",
+   "title": "What limits gradient descent?",
+   "trick": "**The steepest sets the speed limit; the flattest sets the journey time**",
+   "meaning": [
+    "$\\eta<2/\\lambda_{\\max}$ keeps it stable; the number of steps grows like $\\lambda_{\\max}/\\lambda_{\\min}$."
+   ],
+   "prompt": "Which eigenvalue limits the step size, and which sets the number of steps?"
+  },
+  {
+   "id": "standardise",
+   "title": "Raw chiller data vs standardised",
+   "trick": "Raw chiller data vs standardised",
+   "meaning": [
+    "Same data, same model, same algorithm: only the coordinates changed."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",

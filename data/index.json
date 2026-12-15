@@ -10689,6 +10689,779 @@
       ]
     },
     {
+      "id": "ai",
+      "name": "AI",
+      "board_year": false,
+      "status": "live",
+      "visibility": "admin",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "pursuit-ai",
+              "name": "The Pursuit of Artificial Intelligence",
+              "short": "Pursuit",
+              "status": "live",
+              "path": "content/class-ai/general/pursuit-ai",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "The learning problem",
+                  "colour": "3B3B98",
+                  "marks": 4,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "The Learning Problem: From Data to a Function",
+                      "unit": "I",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Part I · The learning problem",
+                      "summary": "Risk and induction · the linear model as a dot product · squared loss from Gaussian noise · normal equations as projection · gradient descent and the condition number · bias, variance and double descent · implicit bias · the dragon's egg",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 7,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "figure": 2,
+                        "fill": 3,
+                        "compare": 2,
+                        "graph": 2,
+                        "numerical": 4,
+                        "draw": 1,
+                        "derive": 2,
+                        "mnemonic": 2,
+                        "steps": 1
+                      },
+                      "words": 4845,
+                      "read_minutes": 20,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
+                      "cards": 12,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "The linear algebra of intelligence",
+                  "colour": "1F6FB2",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Vectors, Inner Products and the Geometry of Meaning",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Linear Maps, Rank and Projection",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Eigenvalues, the SVD and Low-Rank Structure",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Matrix Calculus and the Chain Rule in Many Dimensions",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "Probability, statistics and information",
+                  "colour": "2E7D5B",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Probability as the Logic of Uncertainty",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Estimation: Likelihood, Bayes and Priors",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Information Theory: Entropy, Cross-Entropy and Compression",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Statistical Learning Theory and Its Limits",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "Optimisation, numerics and dynamics",
+                  "colour": "B5651D",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Convexity and the Geometry of Loss Landscapes",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Gradient Methods: Momentum, Adaptivity and Adam",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Stochastic Optimisation: Noise, Batches and Schedules",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Numerical Analysis for Learning Machines",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Discrete Mathematics, Graphs and Search",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Dynamical Systems and Differential Equations",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "Neural networks from scratch",
+                  "colour": "B8322A",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Linear Classifiers: Perceptron, Logistic Regression, Softmax",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Multilayer Networks and Universal Approximation",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Backpropagation: Building Automatic Differentiation",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-19",
+                      "number": 19,
+                      "title": "Initialisation, Normalisation and Signal Propagation",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-20",
+                      "number": 20,
+                      "title": "Generalisation in Deep Networks",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-21",
+                      "number": 21,
+                      "title": "Convolution, Symmetry and Inductive Bias",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-22",
+                      "number": 22,
+                      "title": "Recurrence, Memory and Vanishing Gradients",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "VI",
+                  "name": "Representation, attention and language",
+                  "colour": "6B3FA0",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-23",
+                      "number": 23,
+                      "title": "Representation Learning and Embeddings",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-24",
+                      "number": 24,
+                      "title": "Attention from First Principles",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-25",
+                      "number": 25,
+                      "title": "The Transformer, Piece by Piece",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-26",
+                      "number": 26,
+                      "title": "Language Modelling: Tokens, Next-Token Prediction and a Small LM",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-27",
+                      "number": 27,
+                      "title": "Scaling Laws: What Is Measured and What Is Not",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "VII",
+                  "name": "Generative models",
+                  "colour": "8A3B6B",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-28",
+                      "number": 28,
+                      "title": "Autoencoders and the Variational Bound",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-29",
+                      "number": 29,
+                      "title": "Adversarial Training as a Game",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-30",
+                      "number": 30,
+                      "title": "Diffusion and Score-Based Models",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-31",
+                      "number": 31,
+                      "title": "Flows and Energy-Based Models",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "VIII",
+                  "name": "Acting, reasoning and agents",
+                  "colour": "2C5F8A",
+                  "marks": 8,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-32",
+                      "number": 32,
+                      "title": "Reinforcement Learning: Markov Decisions and Bellman Equations",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-33",
+                      "number": 33,
+                      "title": "Policy Gradients, Actor-Critic and PPO",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-34",
+                      "number": 34,
+                      "title": "Learning from Human Preferences: RLHF and DPO",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-35",
+                      "number": 35,
+                      "title": "Reasoning: Chains of Thought, Search and Test-Time Compute",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-36",
+                      "number": 36,
+                      "title": "Memory, Retrieval, Tools and Agents",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-37",
+                      "number": 37,
+                      "title": "Multimodal Intelligence",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "IX",
+                  "name": "Systems engineering of intelligence",
+                  "colour": "4A5568",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-38",
+                      "number": 38,
+                      "title": "The Hardware of Learning: Memory, Bandwidth and Arithmetic Intensity",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-39",
+                      "number": 39,
+                      "title": "Training at Scale: Data, Tensor and Pipeline Parallelism",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-40",
+                      "number": 40,
+                      "title": "Inference Engines: KV Cache, Batching and Quantisation",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-41",
+                      "number": 41,
+                      "title": "Fine-Tuning: Adapters, LoRA and Distillation",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-42",
+                      "number": 42,
+                      "title": "Evaluation as a Measurement Science",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "X",
+                  "name": "Understanding and aligning",
+                  "colour": "1E7F8C",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-43",
+                      "number": 43,
+                      "title": "Mechanistic Interpretability: Features, Circuits, Superposition",
+                      "unit": "X",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-44",
+                      "number": 44,
+                      "title": "Alignment and Safety: Specification, Reward Hacking, Oversight",
+                      "unit": "X",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-45",
+                      "number": 45,
+                      "title": "Theories of Deep Learning: Kernels, Mean Fields and Feature Learning",
+                      "unit": "X",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "XI",
+                  "name": "Intelligence beyond AI",
+                  "colour": "7A5C2E",
+                  "marks": 4,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-46",
+                      "number": 46,
+                      "title": "The Brain and the Machine",
+                      "unit": "XI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-47",
+                      "number": 47,
+                      "title": "Mind, Language and Meaning",
+                      "unit": "XI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-48",
+                      "number": 48,
+                      "title": "Intelligence, Physics and Complexity",
+                      "unit": "XI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-49",
+                      "number": 49,
+                      "title": "Control, Economics and Many Agents",
+                      "unit": "XI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "XII",
+                  "name": "The researcher's craft",
+                  "colour": "C0392B",
+                  "marks": 6,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-50",
+                      "number": 50,
+                      "title": "Reading Papers Critically and Reproducing Results",
+                      "unit": "XII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-51",
+                      "number": 51,
+                      "title": "Designing Experiments and Honest Statistics",
+                      "unit": "XII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-52",
+                      "number": 52,
+                      "title": "Open Problems and Your Own Research Agenda",
+                      "unit": "XII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-53",
+                      "number": 53,
+                      "title": "Your Own Investigation",
+                      "unit": "XII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "3B3B98",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-28",
+              "not_in_syllabus": [
+                "Text, figures and exercises from other books and papers: we link them and write every line, figure, problem and program ourselves",
+                "Certificates, course completion and percentages: progress is shown only by passed mastery gates",
+                "Entrance-exam or interview drills"
+              ],
+              "links": {},
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 53
+              },
+              "exam_mode": "built"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "feynman",
       "name": "Feynman Lectures",
       "board_year": false,
@@ -12403,6 +13176,7 @@
     "9/maths": "data/patterns/class-9/maths.json",
     "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
+    "ai/pursuit-ai": "data/patterns/class-ai/pursuit-ai.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",
