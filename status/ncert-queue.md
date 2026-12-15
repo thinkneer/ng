@@ -82,7 +82,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 hindi ch-03 · 2026-12-15 20:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -141,7 +140,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-01/02 quality pass
 - [x] hindi setup + ch-01
 - [x] hindi ch-02
-- [ ] hindi ch-03
+- [x] hindi ch-03
 - [ ] hindi ch-04 … ch-12, one per run
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
@@ -272,3 +271,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 19:00 UTC · Class 9 · hindi setup + ch-01 दो बैलों की कथा · Hindi live (subject.json, provisional R1/R2 pattern, timeline.json with 5 events), ch-01 in Hindi: 15 sections, 25 questions, 9 cards, 19 new dictionary entries (2 great lines), 2 NCERT videos for everyone, 0 X cards, recipe ihga101 (pages + drops only: pdf.js garbles the Ganga font); content-check gains the Hindi answer-script words · backfill: science ch-07 (2 Khan Academy videos for everyone + CrashCourse #9 admin-only, no X) · timeline picture still missing (Wikimedia 429) · next: hindi ch-02
 - 2026-12-15 20:30 UTC · B · Class 9 hindi ch-02 क्या लिखूँ? (ihga102 from Drive) · new chapter in Hindi: 15 sections (हैट-खूँटी figure, समय के दो ढोल figure + ng-draw, सुधार-चक्र steps, निबंध के छह क़दम, समास and उपसर्ग-प्रत्यय-लोकोक्ति), innovation = a science-of-sound section (ng-numerical, inverse square), 25 questions, 10 cards, 20 new dictionary entries (+3 hindi senses), 3 timeline events + the subject's first picture (Montaigne lithograph, PD); videos 2 (1 for all, 1 admin), X 0; recipe pages 2–6 + end_before; backfill science ch-09 (3 videos: 2 for all, 1 admin) · next: Class 9 hindi ch-03 संवादहीन
 - 2026-12-15 21:10 UTC · Class 12 · Priority: english-core writing-article-report question bank (no NCERT chapter: writing skills) · 6 → 25 Qs: 7 warm-up MCQs, 5 two-mark script-style items (report voice, headline + opening, hooks, letter features, conclusion), 7 full 5-mark tasks (4 articles incl. verbal input and both-sides, 3 reports: blood donation camp, city flood, debate), model bodies 126–143 words; old q03–q06 rewritten in script style, q01–q02 hints; marks table 3 columns, 3 recall fronts, 1 card back · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-invitation (6 Qs)
+- 2026-12-15 20:55 UTC · Class 9 · hindi ch-03 संवादहीन (ihga103 from Drive) · new chapter in Hindi: 16 sections (पाँच 'स' steps + mnemonic, संवाद-नक्शा ng-figure with 5 pins + ng-draw, Kumbh crowd ng-numerical, parrot-science + Wildlife Act section, ending-type error clinic, शब्द-युग्म / वाक्य-भेद fills), 25 questions, 10 cards, 15 new dictionary entries + a hindi sense on viyog (23 links), 3 timeline events (Joshi 1932, WPA 1972, 2018 migration report), 4 videos for all (3 NCERT OFFICIAL from the book's own list + SciShow), 0 admin-only, 0 X cards (none credible), recipe ihga103 pages 2–7 · backfill: science ch-11 (2 videos: Khan Academy pollination for all, human fertilisation admin-only) · next: hindi ch-04

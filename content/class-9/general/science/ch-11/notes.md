@@ -232,6 +232,14 @@ row: Needs an agent? | often not | yes
 row: Variation | little | more
 ```
 
+```ng-video
+id: video-plant-reproductive-success
+title: Plant reproductive success
+youtube: https://www.youtube.com/watch?v=nJIRCDipw7o
+channel: Khan Academy
+note: After watching, draw one insect-pollinated and one wind-pollinated flower side by side on paper and label two features of each that suit its pollinator.
+```
+
 Pollen is moved by **pollinators**. Each strategy has its own design:
 
 ```ng-fill
@@ -398,6 +406,15 @@ Making gametes is called **gametogenesis**. In humans, gametes formed by meiosis
 A girl is born with millions of immature eggs in her ovaries. From puberty, usually **one mature egg is released each month** from one ovary: this is [[ovulation|ovulation]]. Before it, the lining of the uterus thickens. The egg moves into the oviduct. If sperm are present and one fuses with the egg, a **zygote** forms. It divides by mitosis as it travels to the uterus, then sinks into the thick, blood-rich lining (implantation): pregnancy has begun.
 
 If the egg is **not** fertilised, it lives about a day and breaks down. The thick lining is not needed, so it is shed with some blood through the vagina: [[menstruation|menstruation]], a period, lasting about 3–7 days. The cycle repeats every 21–35 days, often about 28.
+
+```ng-video
+id: video-human-fertilisation
+title: Human fertilization and early development
+youtube: https://www.youtube.com/watch?v=-7WKUNG9v-w
+channel: Khan Academy
+audience: admin
+note: Goes beyond Class 9 (morula, blastocyst). On paper, draw the path egg → oviduct → uterus and mark where fertilisation and implantation happen.
+```
 
 ```ng-fill
 id: cycle-days

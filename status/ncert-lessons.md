@@ -86,6 +86,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 42 were folded into Lessons on 15 Dec 2026 (run 43). Next condense at run 51 or 40 lines._
+- 2026-12-15 · Class 9 Hindi ch-03 संवादहीन (ihga103 from Drive, 17 pages): a quiet story clicks when you **draw who talks to whom**: the संवाद-नक्शा (broken, daily, faint, silent lines round Tai) answers the title question, became an ng-draw, a card and the la5 plan in one go.
+- A five-turn mnemonic with one letter (सूना, साथ, स्नान, स्वतंत्र, सन्नाटा) carries the plot as well as ch-01's भ/ब list; look for one shared sound in the turns first.
+- Name the trap readings in tip boxes: Tai's grief is not poverty (the book says so), Jagan Master is not a villain (good intention, opposite result), Ganpat's substitute parrot is a kind lie; "dono paksh" answers win the marks.
+- Even a village story takes real numbers and law: Kumbh crowd per day (ng-numerical, framed as "मान लीजिए"), 734 emptied Uttarakhand villages (2018 report), and that native parrots are protected (WPA 1972). Check each by search and hedge dates ("समाचारों के अनुसार").
+- Ganga PDFs list NCERT OFFICIAL video links on the last exercise page: oEmbed all, keep the ones whose title matches a section; leave out ones whose content you cannot check. pdf.js reads the running head as "NN र्र्ंा": drop those strings per page.
 - 2026-12-15 · Class 12 English Core article/report bank: a writing-skills bank works as a **ladder of the parts of the answer**: MCQs on each format decision (title, by-line, hook, voice), 2-mark items that write one part (headline + opening, two hooks, a conclusion, fix a draft), then full tasks.
 - Vary the full tasks the way the board does: one plain article, one with **verbal input notes** (every note used, in sentences), one **both-sides** article, and reports for a school magazine and as a staff reporter.
 - Count the model's **body words with a script** (title and by-line excluded) and assert 120–150; two old answers sat right at 150 once underline tags were stripped.
