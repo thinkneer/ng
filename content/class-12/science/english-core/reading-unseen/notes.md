@@ -51,6 +51,8 @@ part: 160, 169 | Last paragraph | Read fully: the conclusion decides the main-id
 - **Inference.** The answer is **not stated** but is the only sensible conclusion from what is stated. Write the inference and, if asked, the **evidence phrase** from the text. A 2-mark inference needs the point (1) and the justification (1).
 - **"Why does the writer say / use…"** items. Explain the **function**: to give an example, to contrast, to emphasise, to make a statistic concrete, to appeal to the reader's experience.
 - **Vocabulary.** Read the sentence containing the word; replace the word with each option and see which keeps the meaning. For "find a word that means…", go to the paragraph indicated and look for a word of the same **part of speech**.
+- **Reference words.** 'It', 'this', 'they', 'such' point back: test each noun of the sentence before in its place.
+- **Fact or opinion.** A fact can be checked; an opinion carries a judging word (best, ugliest, should).
 - **True / false / complete the sentence.** Check the exact claim against the text; a statement that is *partly* true is false.
 - **Short answer (1 mark).** A phrase or one sentence; copy the key words from the text, no extras.
 - **Short answer (2 marks, ~40 words).** Two points or one point plus explanation; write two sentences.
@@ -78,10 +80,10 @@ prompt: When should you lift a phrase from the passage, and when rewrite?
 ```ng-compare
 id: main-idea-vs-detail
 title: Main idea or detail?
-cols: Main idea option | Detail option | Too-broad option
-row: Supported by | every paragraph | one paragraph | things beyond the passage
-row: Test | do my margin labels all point to it? | is it one example or figure? | does the passage ever say this?
-row: Verdict | choose it | reject | reject
+cols: Backed by | Verdict
+row: Main idea | every paragraph | choose
+row: Detail | one example | reject
+row: Too broad | never said | reject
 ```
 
 ```ng-fill
@@ -105,7 +107,7 @@ Section A should take about **30–35 minutes** of the three hours: **18–20 mi
 id: two-pass-method
 title: The two-pass method, step by step
 svg:
-<svg viewBox="0 0 320 200" role="img" aria-label="The two-pass method, step by step" fill="none" stroke="currentColor" stroke-width="1.5" font-size="10"><path d="M30,90 H290" stroke-width="1"/><g data-step="1"><circle cx="30.0" cy="90" r="12"/><text x="30.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">1</text><text x="30.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Skim P1</text></g><g data-step="2"><circle cx="82.0" cy="90" r="12"/><text x="82.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">2</text><text x="82.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Topic sentences</text></g><g data-step="3"><circle cx="134.0" cy="90" r="12"/><text x="134.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">3</text><text x="134.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Last paragraph</text></g><g data-step="4"><circle cx="186.0" cy="90" r="12"/><text x="186.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">4</text><text x="186.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Read the items</text></g><g data-step="5"><circle cx="238.0" cy="90" r="12"/><text x="238.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">5</text><text x="238.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Scan and locate</text></g><g data-step="6"><circle cx="290.0" cy="90" r="12" stroke="#E0B400"/><text x="290.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">6</text><text x="290.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Answer and check</text></g></svg>
+<svg viewBox="0 0 320 200" role="img" aria-label="The two-pass method, step by step" fill="none" stroke="currentColor" stroke-width="1.5" font-size="10"><path d="M50,90 H270" stroke-width="1"/><g data-step="1"><circle cx="50" cy="90" r="12"/><text x="50" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">1</text><text x="50" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Skim P1</text></g><g data-step="2"><circle cx="94" cy="90" r="12"/><text x="94" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">2</text><text x="94" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Topic sentences</text></g><g data-step="3"><circle cx="138" cy="90" r="12"/><text x="138" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">3</text><text x="138" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Last paragraph</text></g><g data-step="4"><circle cx="182" cy="90" r="12"/><text x="182" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">4</text><text x="182" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Read the items</text></g><g data-step="5"><circle cx="226" cy="90" r="12"/><text x="226" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">5</text><text x="226" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Scan and locate</text></g><g data-step="6"><circle cx="270" cy="90" r="12" stroke="#E0B400"/><text x="270" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">6</text><text x="270" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Answer and check</text></g></svg>
 step: Read the first paragraph fully: topic and stance.
 step: First sentence of every paragraph; two-word margin labels.
 step: Read fully: the conclusion.

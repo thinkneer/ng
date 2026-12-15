@@ -21,7 +21,7 @@ Stars are estimates of how often each item type appears in Q1: ★★★ every y
 - **Pass 2 (scan):** read questions, underline keywords, locate each in the text, read around it.
 - **Main-idea MCQ:** choose the option the whole passage supports; reject too broad/too narrow/detail options.
 - **Tone words:** critical, nostalgic, humorous, persuasive, cautionary, reflective, matter-of-fact.
-- **Inference:** not stated, but the only sensible conclusion; give evidence when asked.
+- **Inference item:** not stated, but the only sensible conclusion; give evidence when asked.
 - **Vocabulary rule:** same part of speech; test the option in the sentence.
 - **True/false rule:** partly true = false; check exact wording.
 - **1-mark short answer:** lift the phrase from the text; no rewriting.

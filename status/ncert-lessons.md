@@ -86,6 +86,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 42 were folded into Lessons on 15 Dec 2026 (run 43). Next condense at run 51 or 40 lines._
+- 2026-12-15 · Class 12 English Core reading-unseen bank: a Q1 bank works best as a **ladder of item types**: one MCQ per trick on a 2–3-line own extract (tone, main idea, reference word, NOT, fact/opinion), then 2-mark items that each test one skill (inference + evidence, purpose of an anecdote, would the writer agree), then full passages.
+- Write a full passage **by paragraph labels first** (problem → idea → evidence → turn → caveat → ending) and set the ten items one per paragraph plus two 2-markers on the turn and the caveat; the hint can then be the skim labels.
+- A caveat paragraph ("none of this means…") gives the best 2-mark item: *what is the writer claiming and not claiming?*; a final anecdote gives *why does the writer end with…?*.
+- Build the questions with a small Python helper (mcq / vsa / case) that asserts scheme sums and 12-mark totals and writes the top-level case answer from the parts: no arithmetic slips, consistent layout.
+- English tables: a 4-column `ng-compare` still WARNs after soft hyphens; turn the options into rows (aspect + 2 columns). Old step drawings with labels at x = 30 and 290 spill out of a 320 viewBox: move the stations to 50…270.
 - 2026-12-15 · Class 9 SST ch-14 (Managing Your Personal Finances, iest205 from Drive, 18 pages): a money chapter clicks as **one rupee followed through** (earn → budget → save → invest → insure → borrow → tax); compounding was the carried number: a living two-saver graph (with a gullak line), compound `ng-numerical`s, the early-vs-late saver Sheets problem (₹50,000 less paid in, ₹84,000 more at 60) and the la5.
 - Insurance makes sense to a 14-year-old only with **pool arithmetic** (1 000 families × 1 % × ₹2 lakh = ₹2 000 each); write it as a numerical and a Sheets problem, not a definition.
 - The book's tax table is FY 2025–26 slab rates without the ₹12 lakh rebate and 4 % cess: teach the slabs as the book does (questions say "ignore any rebate or cess") and put the rebate, cess, unchanged FY 2026–27 slabs and the Income-tax Act 2025 in one side note. Checked by web search, not memory.

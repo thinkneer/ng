@@ -15,7 +15,8 @@
       "count the number of paragraphs"
     ],
     "answer": "B",
-    "model_answer": "**(b)** Skim the first paragraph, topic sentences and last paragraph; label the paragraphs; answer nothing yet."
+    "model_answer": "**(B)** The skim (first paragraph, topic sentences, last paragraph) gives the <u>topic, the stance and the shape</u>; label the paragraphs and answer nothing yet.",
+    "hint": "Ask what you can learn from a quick look at the first paragraph, the topic sentences and the last paragraph."
   },
   {
     "id": "eng-ru-q02",
@@ -26,9 +27,15 @@
     "label": "SQP-style",
     "topic": "method",
     "stem": "A true/false statement that is correct in its first half but wrong in its second half should be marked",
-    "options": ["true", "false", "partly true", "not given"],
+    "options": [
+      "true",
+      "false",
+      "partly true",
+      "not given"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** A partly true statement is false; check every clause."
+    "model_answer": "**(B)** <mark>A partly true statement is false</mark>: check every clause, not just the first.",
+    "hint": "Check every clause of the statement against the passage."
   },
   {
     "id": "eng-ru-q03",
@@ -46,58 +53,103 @@
         "stem": "What did commentators predict when the internet arrived, and why?",
         "marks": 1,
         "model_answer": "That the library was finished, because information could be summoned to a screen in seconds instead of borrowed from a building.",
-        "scheme": [{ "step": "Library finished; information available on screens", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Library finished; information available on screens",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "The phrase 'the obituaries were premature' (paragraph 2) means that (A) libraries closed earlier than expected (B) the announcement of the library's death came too soon and proved wrong (C) newspapers stopped printing obituaries (D) librarians retired early",
         "marks": 1,
-        "options": ["libraries closed earlier than expected", "the announcement of the library's death came too soon and proved wrong", "newspapers stopped printing obituaries", "librarians retired early"],
+        "options": [
+          "libraries closed earlier than expected",
+          "the announcement of the library's death came too soon and proved wrong",
+          "newspapers stopped printing obituaries",
+          "librarians retired early"
+        ],
         "answer": "B",
         "model_answer": "(B) The 'death' was declared too early; visits have since risen.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "List any two groups of people who use libraries today according to paragraph 2.",
         "marks": 1,
         "model_answer": "Any two: teenagers needing a quiet table and Wi-Fi; job-seekers printing applications; new parents at rhyme-time; elderly readers who come for conversation; students who work better among others.",
-        "scheme": [{ "step": "Two groups from the list", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Two groups from the list",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "What does the writer mean by saying the library 'was never only about books'?",
         "marks": 1,
         "model_answer": "That the library's real value is as a place — a shared, free space — not merely as a store of books.",
-        "scheme": [{ "step": "Value as a place/space, not just a book store", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Value as a place/space, not just a book store",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "Complete the sentence: A good library today is described as 'a hum, not a hush' because ______.",
         "marks": 1,
         "model_answer": "the rule of silence has loosened and the room mixes low voices, keyboards and children's laughter.",
-        "scheme": [{ "step": "Silence loosened; mixture of sounds", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Silence loosened; mixture of sounds",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "Why, according to paragraph 4, do many readers under twenty-five prefer printed books?",
         "marks": 1,
         "model_answer": "Paper helps them concentrate, while a screen keeps inviting them to look elsewhere.",
-        "scheme": [{ "step": "Concentration; screens distract", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Concentration; screens distract",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "g",
         "stem": "Which word in paragraph 4 means 'taken the place of'?",
         "marks": 1,
         "model_answer": "displaced",
-        "scheme": [{ "step": "displaced", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "displaced",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "h",
         "stem": "State whether the following is TRUE or FALSE: The writer believes the internet is the main threat to libraries.",
         "marks": 1,
         "model_answer": "FALSE — the writer says the threat is the belief that a library is merely a warehouse of books that can be digitised.",
-        "scheme": [{ "step": "False with reason", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "False with reason",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "i",
@@ -105,8 +157,14 @@
         "marks": 2,
         "model_answer": "The reason is economic. The library is one of the last indoor places in a city where a person can spend a whole day without paying — unlike cafés, malls or parks in the rain. For a poor teenager or a pensioner, that free, warm, well-lit room is a necessity.",
         "scheme": [
-          { "step": "Economic: free indoor space for a whole day, contrasted with cafés/malls/parks", "marks": 1 },
-          { "step": "Necessity for the poor/elderly; within word limit", "marks": 1 }
+          {
+            "step": "Economic: free indoor space for a whole day, contrasted with cafés/malls/parks",
+            "marks": 1
+          },
+          {
+            "step": "Necessity for the poor/elderly; within word limit",
+            "marks": 1
+          }
         ]
       },
       {
@@ -115,10 +173,1032 @@
         "marks": 2,
         "model_answer": "Libraries will survive only if the communities that use them speak up loudly when councils decide budgets; the quiet, modest institution must advertise its own value. The tone is witty and persuasive — a pun that turns the library's traditional silence into a call to action.",
         "scheme": [
-          { "step": "Meaning: communities must defend libraries at budget time; make their use heard", "marks": 1 },
-          { "step": "Tone: witty / persuasive / pun on silence", "marks": 1 }
+          {
+            "step": "Meaning: communities must defend libraries at budget time; make their use heard",
+            "marks": 1
+          },
+          {
+            "step": "Tone: witty / persuasive / pun on silence",
+            "marks": 1
+          }
         ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 20 minutes (skim first, then scan)*\n\n**(a)** That the library was finished, because information could be summoned to a screen in seconds instead of borrowed from a building.  \n**(b)** (B) The 'death' was declared too early; visits have since risen.  \n**(c)** Any two: teenagers needing a quiet table and Wi-Fi; job-seekers printing applications; new parents at rhyme-time; elderly readers who come for conversation; students who work better among others.  \n**(d)** That the library's real value is as a place — a shared, free space — not merely as a store of books.  \n**(e)** the rule of silence has loosened and the room mixes low voices, keyboards and children's laughter.  \n**(f)** Paper helps them concentrate, while a screen keeps inviting them to look elsewhere.  \n**(g)** displaced  \n**(h)** FALSE — the writer says the threat is the belief that a library is merely a warehouse of books that can be digitised.  \n**(i)** The reason is economic. The library is one of the last indoor places in a city where a person can spend a whole day without paying — unlike cafés, malls or parks in the rain. For a poor teenager or a pensioner, that free, warm, well-lit room is a necessity.  \n**(j)** Libraries will survive only if the communities that use them speak up loudly when councils decide budgets; the quiet, modest institution must advertise its own value. The tone is witty and persuasive — a pun that turns the library's traditional silence into a call to action.\n\n:::tip Your answer must contain\n- each 1-mark answer lifted from the right paragraph\n- in (h), FALSE with the writer's real threat (the 'warehouse' belief)\n- in (i), the economic reason and who needs the free space\n- in (j), both the meaning and the tone\n:::\n\n**Marks are lost for:** answering (h) from your own view of the internet; giving only the tone in (j)."
+  },
+  {
+    "id": "eng-ru-q04",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "tone",
+    "stem": "Read the extract: *Every evening my neighbour announces, to anyone within fifty metres, that the world was better when he was young. The milk was purer, the trains ran on time and children, apparently, never argued. I have stopped reminding him about the cholera outbreak he once described from his own childhood.* The writer's tone is best described as",
+    "options": [
+      "gently ironic",
+      "bitter and angry",
+      "full of admiration",
+      "neutral and factual"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** 'Apparently' and the quiet reminder about the cholera outbreak poke fun at the neighbour's rosy memory without hostility: the tone is <u>gently ironic</u>. Nothing is <mark>angry</mark> enough for (B).",
+    "hint": "Look for small words that show the writer does not fully believe the neighbour.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q05",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "main idea",
+    "stem": "Read the extract: *A city that plants a tree outside every school does more than shade a playground. Trees cool the street, slow the rain before it floods the drains, and give a child something to watch change through the year. None of this appears in the budget as 'education', yet all of it teaches.* Which option states the main idea?",
+    "options": [
+      "Trees are cheap to plant.",
+      "Trees outside schools bring many benefits, including quiet lessons for children.",
+      "City budgets ignore education.",
+      "Children enjoy watching trees."
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** Every sentence supports it: cooling, drains, and a living lesson. (A) is never said, (C) is <u>too broad</u>, and (D) is <u>one detail</u>.",
+    "hint": "Reject the option about one detail and the one the extract never says.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q06",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "vocabulary in context",
+    "stem": "Read the sentence: *The committee's response was tepid: two members nodded, one checked his phone, and nobody volunteered.* Here 'tepid' means",
+    "options": [
+      "lukewarm and unenthusiastic",
+      "angry",
+      "warm and welcoming",
+      "confused"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** The details after the colon (a nod, a phone, no volunteers) show <u>little enthusiasm</u>. Substitute 'lukewarm' in the sentence and the meaning holds.",
+    "hint": "Use the details after the colon; then put each option into the sentence.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q07",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "true / false",
+    "stem": "Read the extract: *The museum, opened in 1962, was rebuilt after the flood of 2005. It now receives more school visits than ever, though its weekend visitors have fallen.* The statement 'The museum was rebuilt after the 2005 flood and its weekend visitors have risen' is",
+    "options": [
+      "true",
+      "false",
+      "partly true, so marked true",
+      "not given in the extract"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** The first half is right but weekend visitors have <u>fallen</u>. <mark>A partly true statement is false.</mark>",
+    "hint": "Check each half of the statement separately.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q08",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "inference",
+    "stem": "Read the extract: *Ravi looked at the sky twice, then quietly slipped his umbrella into his bag, though the morning forecast had promised sunshine.* We can infer that Ravi",
+    "options": [
+      "trusts weather forecasts completely",
+      "doubted the forecast",
+      "was already wet from the rain",
+      "had lost his umbrella"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** He checks the sky and packs an umbrella <u>despite</u> the forecast, so he did not trust it. Nothing says it was raining (C).",
+    "hint": "An inference is not stated; ask what his actions show he believes.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q09",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "reference word",
+    "stem": "Read the extract: *Farmers in the valley once burned the stubble after harvest. It was quick and cheap, but it filled the town's air with smoke each November.* The first 'It' in the second sentence refers to",
+    "options": [
+      "the valley",
+      "the harvest",
+      "burning the stubble",
+      "the town"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** What was 'quick and cheap' and made smoke is the <u>burning of the stubble</u>. Go back to the sentence before and test each noun.",
+    "hint": "Put each option in place of 'It' and see which one can be quick, cheap and smoky.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q10",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "function of an example",
+    "stem": "Read the extract: *Small habits add up. A student who reads ten pages a day finishes about twelve books a year without ever 'finding time' for reading.* Why does the writer give the ten-pages example?",
+    "options": [
+      "To make an abstract claim concrete",
+      "To criticise students who do not read",
+      "To report a survey of libraries",
+      "To change the topic"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** 'Small habits add up' is abstract; ten pages a day ≈ 3,650 pages ≈ twelve 300-page books turns it into a <u>concrete picture</u>.",
+    "hint": "Ask what the example does for the sentence before it.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q11",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "NOT question",
+    "stem": "Read the extract: *People give up learning an instrument for many reasons: lessons cost money, practice is lonely, progress is slow at first, and the neighbours complain.* Which of these is NOT given as a reason?",
+    "options": [
+      "The cost of lessons",
+      "Lonely practice",
+      "A lack of talent",
+      "Slow early progress"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** Talent is never mentioned. <mark>Circle NOT first</mark>, then tick off the reasons the extract does give.",
+    "hint": "Circle the negative word in the question before reading the options.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q12",
+    "chapter": "reading-unseen",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "SQP-style",
+    "topic": "fact or opinion",
+    "stem": "Which sentence from a passage about a city bridge is an opinion, not a fact?",
+    "options": [
+      "The bridge was completed in 2019.",
+      "It carries about 40,000 vehicles a day.",
+      "It is the ugliest structure in the city.",
+      "Its toll was removed in 2023."
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** 'Ugliest' is a <u>judgement</u> that people can disagree with; the others can be checked against records.",
+    "hint": "A fact can be checked; an opinion uses a judging word.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q13",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "inference with evidence",
+    "stem": "Read the extract: *Mr Dutta keeps a notebook of what his customers owe. He charges no interest and sends no reminders. The last pages, he says, are for people who will never be able to pay; he has never torn them out.* What can you infer about Mr Dutta's attitude to his customers, and which detail shows it? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nMr Dutta is <u>kind and patient</u> with his customers. <mark>He keeps even the debts that will never be paid without pressing for them</mark>: he charges no interest, sends no reminders, and has never torn out the last pages.\n\n:::tip Your answer must contain\n- the inference (kind / patient / generous)\n- one detail from the extract as evidence\n:::\n\n**Marks are lost for:** a detail with no inference, or 'he is a bad businessman' with no support.",
+    "scheme": [
+      {
+        "step": "Inference: kind, patient, generous",
+        "marks": 1
+      },
+      {
+        "step": "Evidence: no interest or reminders; never tears out the last pages",
+        "marks": 1
+      }
+    ],
+    "hint": "A 2-mark inference = the point + the detail that proves it.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q14",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "explaining a phrase",
+    "stem": "Read the sentence: *Our phones have made us reachable everywhere and present nowhere.* Explain what the writer means. (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nPhones let anyone <u>contact us at any time and place</u>, but they also pull our attention away from where we are. <mark>We may sit with family or friends while our minds are on a screen</mark>, so we are never fully present.\n\n:::tip Your answer must contain\n- the meaning of 'reachable everywhere'\n- the meaning of 'present nowhere' (attention divided)\n:::\n\n**Marks are lost for:** explaining only one half of the contrast.",
+    "scheme": [
+      {
+        "step": "Reachable: can be contacted anywhere, any time",
+        "marks": 1
+      },
+      {
+        "step": "Present nowhere: attention on the screen, not with people around us",
+        "marks": 1
+      }
+    ],
+    "hint": "Explain each half of the contrast in turn.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q15",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "purpose of an opening anecdote",
+    "stem": "Read the extract: *Before he complained to the municipal office, a Class 11 student in our town walked his two-kilometre road to school with a notebook and counted 47 potholes, marking each on a hand-drawn map. The office had ignored letters for a year; it filled the potholes within a month.* The article goes on to argue that citizens who bring evidence are heard. Why does the writer begin with this story? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe story <u>makes the argument concrete</u> before it is stated: one student with a notebook and a map got results that a year of letters did not. It also <u>catches the reader's interest</u> and shows that <mark>anyone can gather evidence</mark>.\n\n:::tip Your answer must contain\n- the story shows the argument working before it is stated\n- a second purpose: interest, or anyone can do it\n:::\n\n**Marks are lost for:** retelling the story without saying what it does for the article.",
+    "scheme": [
+      {
+        "step": "Makes the claim concrete: evidence (count + map) succeeded where letters failed",
+        "marks": 1
+      },
+      {
+        "step": "Second purpose: hooks the reader / shows anyone can do it",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask what the story does for the argument, not what happens in it.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q16",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "two points",
+    "stem": "Read the extract: *Bright street lamps and lit hoardings now keep many cities glowing all night. The body reads light as daytime, so melatonin, the hormone that helps us fall asleep, is held back. Migrating birds, which steer partly by the stars, can circle lit towers until they are exhausted.* Give two harms of excess night light mentioned in the extract. (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nFirst, light at night makes the body think it is still day, so it <u>holds back melatonin</u> and <mark>sleep becomes harder</mark>. Second, <u>migrating birds</u> that steer partly by the stars are confused by lit towers and circle them until exhausted.\n\n:::tip Your answer must contain\n- harm to human sleep (melatonin held back)\n- harm to migrating birds (circling lit towers)\n:::\n\n**Marks are lost for:** giving two points about people only; naming melatonin without saying what it does.",
+    "scheme": [
+      {
+        "step": "Human sleep: melatonin held back",
+        "marks": 1
+      },
+      {
+        "step": "Birds: confused, circle lit towers until exhausted",
+        "marks": 1
+      }
+    ],
+    "hint": "One harm is to people, the other is to animals.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q17",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "tone with evidence",
+    "stem": "Read the extract: *The tea stall at platform 3 is gone. For forty years its kettle sang at five every morning; the tea came in thick glasses that burnt your fingers, and the owner remembered every regular's sugar. Now there is a vending machine that accepts cards and remembers nothing.* What is the tone of the extract? Support your answer with two details. (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nThe tone is <u>nostalgic and wistful</u>. The writer remembers the stall fondly: <mark>the kettle that 'sang' at five every morning</mark> and an owner who knew every regular's sugar. The closing contrast with a machine that 'remembers nothing' shows a sense of loss.\n\n:::tip Your answer must contain\n- the tone word (nostalgic / wistful / regretful)\n- two details from the extract as support\n:::\n\n**Marks are lost for:** a tone word with no evidence; calling the tone 'angry'.",
+    "scheme": [
+      {
+        "step": "Tone: nostalgic / wistful",
+        "marks": 1
+      },
+      {
+        "step": "Two supporting details (singing kettle, remembered sugar, machine 'remembers nothing')",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the words that make the past sound warm and the present sound cold.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q18",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "explaining an idea",
+    "stem": "Read the extract: *Rereading notes feels productive because the page grows familiar. But familiarity is not memory. A student who closes the book and writes down what she remembers struggles more, and remembers far more a week later.* Why does the writer say that 'familiarity is not memory'? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nRereading makes the page <u>look familiar</u>, so we feel we know it, but recognising something on a page is not the same as <u>recalling it</u> without help. <mark>Writing from memory forces recall</mark>, which is harder but makes learning last.\n\n:::tip Your answer must contain\n- familiar = recognising the page, which feels like knowing\n- memory = recalling without the page; writing from memory builds it\n:::\n\n**Marks are lost for:** repeating the phrase without explaining the difference.",
+    "scheme": [
+      {
+        "step": "Familiarity: recognising the page feels like knowing",
+        "marks": 1
+      },
+      {
+        "step": "Memory: recalling without help; self-testing is harder but lasts",
+        "marks": 1
+      }
+    ],
+    "hint": "Contrast what rereading does with what closing the book and writing does.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q19",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "would the writer agree?",
+    "stem": "Read the extract: *Volunteering is often described as charity, as if the volunteer only gives. In my experience the volunteer usually gains as much: new skills, new friends and a sense of being useful. The best volunteers I have met never describe it as a sacrifice.* Would the writer agree that volunteering is mainly a sacrifice? Give a reason from the extract. (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\n<mark>No, the writer would disagree.</mark> The writer says volunteers <u>gain as much as they give</u>: new skills, friends and a sense of being useful, and notes that the best volunteers never call it a sacrifice.\n\n:::tip Your answer must contain\n- a clear answer: the writer would disagree\n- a reason from the extract (gains; best volunteers never call it a sacrifice)\n:::\n\n**Marks are lost for:** a 'yes', or a reason from your own opinion instead of the extract.",
+    "scheme": [
+      {
+        "step": "Answer: disagree",
+        "marks": 1
+      },
+      {
+        "step": "Reason: volunteer gains skills, friends, usefulness; never called a sacrifice",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the sentence that answers 'as if the volunteer only gives'.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q20",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "purpose of a comparison",
+    "stem": "Read the extract: *A tap that drips once a second wastes about four litres a day, more than the water an adult needs to drink. Multiply that by the leaking taps in one school and you have a small daily flood.* Why does the writer compare the wasted water with what an adult needs to drink? (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\nFour litres sounds small on its own. Comparing it with a person's <u>daily drinking water</u> makes the waste <u>easy to picture and serious</u>: <mark>a single drip throws away more than someone needs to drink each day</mark>, which moves the reader to act.\n\n:::tip Your answer must contain\n- the comparison makes a small number concrete and serious\n- its effect: persuades the reader to act / mend taps\n:::\n\n**Marks are lost for:** working out the litres again instead of saying what the comparison does.",
+    "scheme": [
+      {
+        "step": "Makes 'four litres' concrete through a familiar need",
+        "marks": 1
+      },
+      {
+        "step": "Shows seriousness and persuades the reader to act",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask what the reader feels after the comparison that the bare number would not give.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q21",
+    "chapter": "reading-unseen",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "writer's view",
+    "stem": "Read the extract: *Marks measure what a student can do in three hours on one morning. They say little about curiosity, kindness or the stubbornness that makes a scientist. We should keep the marks, and stop pretending they are the whole child.* Is the writer against examinations? Explain the writer's view. (about 40 words)",
+    "model_answer": "*How much to write: about 40 words, 3–4 lines · 3 minutes*\n\n<mark>No, the writer is not against examinations</mark>: the writer says 'we should keep the marks'. The point is that marks are <u>a narrow measure</u> of one morning's work and miss qualities such as curiosity and kindness, so they should not define the whole child.\n\n:::tip Your answer must contain\n- a clear 'no' with the phrase 'keep the marks'\n- the view: marks are a narrow measure, not the whole child\n:::\n\n**Marks are lost for:** reading the extract as an attack on exams; missing the last sentence.",
+    "scheme": [
+      {
+        "step": "Not against exams: 'keep the marks'",
+        "marks": 1
+      },
+      {
+        "step": "Marks are narrow; miss curiosity, kindness; not the whole child",
+        "marks": 1
+      }
+    ],
+    "hint": "The last sentence decides this; read both halves of it.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q22",
+    "chapter": "reading-unseen",
+    "type": "case",
+    "marks": 12,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **In Praise of Boredom** (a practice passage written for this book; the people and places are invented) and answer the questions that follow. Allow 20 minutes.\n\n1. An empty afternoon used to be a normal part of childhood. A child sat on a step, watched ants, invented a game with three stones and complained loudly that there was nothing to do. Today that afternoon has almost disappeared. The moment a gap opens in the day, in a queue, on a bus or between two classes, a screen fills it.\n\n2. We treat boredom as a problem to be solved, like a leaking tap. Parents fear that a bored child is a wasted child; schools fill holidays with camps and worksheets; apps compete for every spare second of our attention. Yet boredom is not empty. It is the uncomfortable feeling of a mind that has run out of outside instructions and has to look for its own.\n\n3. That search is where much of our inner life begins. Researchers who study mind-wandering point out that when we are not focused on a task, the brain does not switch off. It replays the day, rehearses conversations and joins up ideas that had nothing to do with each other. Many people say their best ideas arrive in the shower or on a long walk, moments with nothing else to do.\n\n4. A screen interrupts that process before it can start. It offers stimulation without effort, so the mind never reaches the slightly painful stage where it must invent something for itself. We are entertained, but rarely restless enough to create.\n\n5. None of this means that boredom is pleasant, or that every bored teenager is a poet in waiting. Long, empty days without purpose can sink into gloom, and a young person who feels bored all the time may need help, not praise. The point is narrower: short stretches of boredom, chosen and tolerated, are worth protecting.\n\n6. So the next time a gap opens, at a bus stop or in a waiting room, try leaving the phone in your pocket for five minutes. Notice the itch to reach for it. Then wait and see what your mind does with the silence. It may surprise you.",
+    "hint": "Label the paragraphs on the skim: life before screens, what boredom is, the wandering mind, what screens do, a warning, a dare.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "The writer compares the modern attitude to boredom with 'a leaking tap' (paragraph 2) to show that people see boredom as",
+        "marks": 1,
+        "options": [
+          "something to be fixed quickly",
+          "a useful resource",
+          "costly to repair",
+          "noisy and annoying"
+        ],
+        "answer": "A",
+        "model_answer": "(A) Something to be fixed quickly, like a fault.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "According to paragraph 2, what is boredom really?",
+        "marks": 1,
+        "model_answer": "The uncomfortable feeling of a mind that has run out of outside instructions and must look for its own.",
+        "scheme": [
+          {
+            "step": "Mind out of outside instructions, looking for its own",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which word in paragraph 4 means 'excitement of the senses or the mind'?",
+        "marks": 1,
+        "model_answer": "stimulation",
+        "scheme": [
+          {
+            "step": "stimulation",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: The writer believes that every bored teenager is a future poet.",
+        "marks": 1,
+        "model_answer": "FALSE: paragraph 5 says boredom does not make every bored teenager 'a poet in waiting'.",
+        "scheme": [
+          {
+            "step": "False, with the paragraph 5 reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Complete the sentence: When we are not focused on a task, the brain ______.",
+        "marks": 1,
+        "model_answer": "does not switch off: it replays the day, rehearses conversations and joins up unrelated ideas (any one).",
+        "scheme": [
+          {
+            "step": "Any one of the three activities",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "The tone of the last paragraph is",
+        "marks": 1,
+        "options": [
+          "angry and blaming",
+          "gently encouraging",
+          "sarcastic",
+          "hopeless"
+        ],
+        "answer": "B",
+        "model_answer": "(B) Gently encouraging: the writer invites the reader to try five minutes without the phone.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "Why, according to the passage, do many people get their best ideas in the shower or on a long walk?",
+        "marks": 1,
+        "model_answer": "Because there is nothing else to do, so the mind wanders and joins up ideas.",
+        "scheme": [
+          {
+            "step": "Nothing else to do; the mind wanders and connects ideas",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "What, according to paragraph 5, may a young person who feels bored all the time need?",
+        "marks": 1,
+        "model_answer": "Help, not praise.",
+        "scheme": [
+          {
+            "step": "Help, not praise",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "i",
+        "stem": "How, according to the writer, does a screen stop the mind from creating? (about 40 words)",
+        "marks": 2,
+        "model_answer": "A screen gives <u>stimulation without effort</u>, so it fills every gap at once. The mind never reaches the <mark>slightly painful, restless stage where it has to invent something</mark>; we stay entertained but never restless enough to create.",
+        "scheme": [
+          {
+            "step": "Stimulation without effort fills the gap at once",
+            "marks": 1
+          },
+          {
+            "step": "Mind never reaches the restless stage where it must invent",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "j",
+        "stem": "The writer says the point is 'narrower' (paragraph 5). What is the writer claiming, and what is the writer not claiming? (about 40 words)",
+        "marks": 2,
+        "model_answer": "The writer claims only that <u>short, chosen stretches of boredom</u> are worth protecting. The writer does <u>not</u> claim that boredom is pleasant or always good: long, purposeless boredom can sink into gloom and may need help.",
+        "scheme": [
+          {
+            "step": "Claims: short, chosen boredom is worth protecting",
+            "marks": 1
+          },
+          {
+            "step": "Not claiming: boredom is pleasant/always good; long boredom can turn to gloom",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 18–20 minutes (skim first, then scan)*\n\n**(a)** (A) Something to be fixed quickly, like a fault.  \n**(b)** The uncomfortable feeling of a mind that has run out of outside instructions and must look for its own.  \n**(c)** stimulation  \n**(d)** FALSE: paragraph 5 says boredom does not make every bored teenager 'a poet in waiting'.  \n**(e)** does not switch off: it replays the day, rehearses conversations and joins up unrelated ideas (any one).  \n**(f)** (B) Gently encouraging: the writer invites the reader to try five minutes without the phone.  \n**(g)** Because there is nothing else to do, so the mind wanders and joins up ideas.  \n**(h)** Help, not praise.  \n**(i)** A screen gives <u>stimulation without effort</u>, so it fills every gap at once. The mind never reaches the <mark>slightly painful, restless stage where it has to invent something</mark>; we stay entertained but never restless enough to create.  \n**(j)** The writer claims only that <u>short, chosen stretches of boredom</u> are worth protecting. The writer does <u>not</u> claim that boredom is pleasant or always good: long, purposeless boredom can sink into gloom and may need help.\n\n:::tip Your answer must contain\n- each 1-mark answer lifted from the right paragraph\n- in (d), FALSE with the paragraph 5 reason\n- in (i), 'stimulation without effort' and the restless stage\n- in (j), both what is claimed and what is not\n:::\n\n**Marks are lost for:** answering (d) from your own view of boredom; one-sided answers to (j); long copied paragraphs for 2-mark items.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q23",
+    "chapter": "reading-unseen",
+    "type": "case",
+    "marks": 12,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **The Last Repair Shop on Third Lane** (a practice passage written for this book; the people and places are invented) and answer the questions that follow. Allow 20 minutes.\n\n1. For thirty-one years, Mr Joseph has sat behind the same wooden counter on Third Lane, a magnifying lamp at his elbow and a tin of tiny screws in front of him. His sign still says RADIO AND WATCH REPAIRS, though radios rarely come in now. Mostly he fixes mixers, fans and the odd mobile phone whose owner cannot afford a new one.\n\n2. When I asked him what had changed, he lifted a broken kettle. 'This one,' he said, 'is glued shut. They don't want you to open it.' Many modern goods are built that way: sealed cases, unusual screws, parts sold only to authorised centres, if at all. A fault that once needed a fifty-rupee part now means buying a whole new machine.\n\n3. The cost is not only to our pockets. Every discarded mixer adds to a mountain of electronic waste that grows each year. Much of it ends up in informal yards where workers, some of them children, burn cables to recover the copper and breathe the fumes. A repair, in that sense, is a small act of public health.\n\n4. Mr Joseph is not sentimental about the past. He admits that some old radios were badly made and that a cheap new fan is sometimes the sensible choice. What angers him is waste that is designed in: the kettle that could have lasted twenty years if anyone had been allowed to replace a five-rupee switch.\n\n5. Several countries have begun to pass 'right to repair' rules that require makers to sell spare parts and publish repair manuals, and India opened a right-to-repair portal for consumers in 2022. Whether such rules will reach Third Lane remains to be seen.\n\n6. As I left, a schoolboy came in with a calculator that had stopped working. Mr Joseph opened it, cleaned a green crust off the battery contacts with a matchstick dipped in vinegar, and handed it back in four minutes. He charged ten rupees. The boy looked at the calculator as though he had watched a magic trick. Perhaps he had.",
+    "hint": "Skim for the shape: the shop, the glued kettle, e-waste, what angers him, the law, the calculator.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does Mr Joseph mostly repair now?",
+        "marks": 1,
+        "model_answer": "Mixers, fans and the odd mobile phone.",
+        "scheme": [
+          {
+            "step": "Mixers, fans, the odd phone (any two)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The kettle that is 'glued shut' is the writer's example of",
+        "marks": 1,
+        "options": [
+          "poor-quality glue",
+          "an old radio",
+          "goods made so that they are hard to repair",
+          "a cheap new fan"
+        ],
+        "answer": "C",
+        "model_answer": "(C) Goods made so that they are hard to repair.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which word in paragraph 4 means 'moved by tender feelings about the past rather than by reason'?",
+        "marks": 1,
+        "model_answer": "sentimental",
+        "scheme": [
+          {
+            "step": "sentimental",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "State TRUE or FALSE: Mr Joseph believes all old goods were better made than new ones.",
+        "marks": 1,
+        "model_answer": "FALSE: he admits some old radios were badly made.",
+        "scheme": [
+          {
+            "step": "False, with the old-radios reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "According to paragraph 3, how do some workers recover copper from electronic waste?",
+        "marks": 1,
+        "model_answer": "By burning cables (and breathing the fumes).",
+        "scheme": [
+          {
+            "step": "Burning cables",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Complete the sentence: The writer calls a repair 'a small act of public health' because ______.",
+        "marks": 1,
+        "model_answer": "each repaired machine is one less piece of e-waste burnt in yards where workers breathe the fumes.",
+        "scheme": [
+          {
+            "step": "Less e-waste burnt; workers' health",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "What do 'right to repair' rules require makers to do?",
+        "marks": 1,
+        "model_answer": "Sell spare parts and publish repair manuals.",
+        "scheme": [
+          {
+            "step": "Spare parts + manuals",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "The tone of the last paragraph is",
+        "marks": 1,
+        "options": [
+          "warm and quietly admiring",
+          "bitter",
+          "indifferent",
+          "mocking"
+        ],
+        "answer": "A",
+        "model_answer": "(A) Warm and quietly admiring of Mr Joseph's skill.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "i",
+        "stem": "What exactly angers Mr Joseph? Explain with the writer's example. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Not old age or cheap goods, but <u>waste that is designed in</u>. <mark>The kettle could have lasted twenty years if anyone had been allowed to replace a five-rupee switch</mark>; because it is glued shut, the whole kettle is thrown away.",
+        "scheme": [
+          {
+            "step": "Waste designed into products",
+            "marks": 1
+          },
+          {
+            "step": "Example: kettle, five-rupee switch, twenty years",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "j",
+        "stem": "Why does the writer end with the story of the schoolboy's calculator? (about 40 words)",
+        "marks": 2,
+        "model_answer": "It shows what repair can do: a <u>four-minute, ten-rupee fix</u> saves a machine from the bin. The boy's look of wonder (<mark>'a magic trick'</mark>) suggests that such skills have become rare and unfamiliar to the young, which is the writer's worry.",
+        "scheme": [
+          {
+            "step": "Shows repair is quick and cheap: four minutes, ten rupees",
+            "marks": 1
+          },
+          {
+            "step": "'Magic trick': repair skills now rare/unfamiliar",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 18–20 minutes (skim first, then scan)*\n\n**(a)** Mixers, fans and the odd mobile phone.  \n**(b)** (C) Goods made so that they are hard to repair.  \n**(c)** sentimental  \n**(d)** FALSE: he admits some old radios were badly made.  \n**(e)** By burning cables (and breathing the fumes).  \n**(f)** each repaired machine is one less piece of e-waste burnt in yards where workers breathe the fumes.  \n**(g)** Sell spare parts and publish repair manuals.  \n**(h)** (A) Warm and quietly admiring of Mr Joseph's skill.  \n**(i)** Not old age or cheap goods, but <u>waste that is designed in</u>. <mark>The kettle could have lasted twenty years if anyone had been allowed to replace a five-rupee switch</mark>; because it is glued shut, the whole kettle is thrown away.  \n**(j)** It shows what repair can do: a <u>four-minute, ten-rupee fix</u> saves a machine from the bin. The boy's look of wonder (<mark>'a magic trick'</mark>) suggests that such skills have become rare and unfamiliar to the young, which is the writer's worry.\n\n:::tip Your answer must contain\n- each 1-mark answer lifted from the right paragraph\n- in (d), FALSE with the old-radios reason\n- in (i), designed-in waste plus the kettle example\n- in (j), both what the story shows and the 'magic trick' point\n:::\n\n**Marks are lost for:** calling Mr Joseph angry at all new goods; retelling the calculator story in (j) without saying why it ends the passage.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q24",
+    "chapter": "reading-unseen",
+    "type": "case",
+    "marks": 12,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **Learning to Walk Again** (a practice passage written for this book; the people and places are invented) and answer the questions that follow. Allow 20 minutes.\n\n1. In most Indian cities the pedestrian is treated as an inconvenience. Footpaths vanish under parked cars, shop displays and transformer boxes; crossings are painted and then ignored. A walker learns to step into the road, then back, then into the road again, like someone dancing with the traffic.\n\n2. This matters more than it seems. Walking is the cheapest form of transport and the most democratic: it needs no licence, no fuel and no money. For millions of people it is not a choice but the only way to reach work, school or the market. A city that makes walking dangerous is, in effect, taxing the poor in time and risk.\n\n3. It is also a question of health. Adults are advised to be physically active for at least 150 minutes a week, and a brisk walk to and from work can cover most of that without a gym or a fee. Regular walking lowers the risk of heart disease and type 2 diabetes, illnesses that now strike Indians at younger ages than before.\n\n4. Yet we design our roads around the vehicle. A flyover is a matter of civic pride; a continuous, level, shaded footpath is a matter of nobody's pride at all. Planners count how many cars pass a junction each hour, rarely how many people walk across it, so walkers disappear from the numbers and then from the plans.\n\n5. The fix is not mysterious: wide footpaths kept free of obstruction, raised crossings that slow cars down, trees for shade and benches every few hundred metres for older people. Cities that have tried this often find that shops on the street do better, not worse, because people on foot stop and buy.\n\n6. We speak of 'smart cities' as if intelligence lay in sensors and apps. A truly smart city might begin with something older and simpler: a child able to walk safely to school.",
+    "hint": "Skim for the argument: the problem, fairness, health, why planners miss walkers, the fix, the smart-city ending.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "The image 'like someone dancing with the traffic' (paragraph 1) suggests that the walker",
+        "marks": 1,
+        "options": [
+          "has to keep stepping in and out of the road",
+          "enjoys moving among cars",
+          "is a street performer",
+          "ignores the traffic rules"
+        ],
+        "answer": "A",
+        "model_answer": "(A) Has to keep stepping in and out of the road to get by.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why does the writer call walking 'democratic'?",
+        "marks": 1,
+        "model_answer": "It needs no licence, no fuel and no money, so anyone can do it.",
+        "scheme": [
+          {
+            "step": "No licence, fuel or money: open to all",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which phrase in paragraph 2 shows that a city unsafe for walkers is unfair to the poor?",
+        "marks": 1,
+        "model_answer": "'taxing the poor in time and risk'",
+        "scheme": [
+          {
+            "step": "taxing the poor in time and risk",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "How much physical activity are adults advised to get each week, according to the passage?",
+        "marks": 1,
+        "model_answer": "At least 150 minutes.",
+        "scheme": [
+          {
+            "step": "At least 150 minutes",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "State TRUE or FALSE: Planners usually count pedestrians as carefully as cars.",
+        "marks": 1,
+        "model_answer": "FALSE: they count cars at a junction but rarely the people who walk across it.",
+        "scheme": [
+          {
+            "step": "False, with reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Which word in paragraph 5 means 'something that blocks the way'?",
+        "marks": 1,
+        "model_answer": "obstruction",
+        "scheme": [
+          {
+            "step": "obstruction",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "According to the passage, shops on walkable streets often",
+        "marks": 1,
+        "options": [
+          "lose customers to malls",
+          "do better, because people on foot stop and buy",
+          "have to close early",
+          "need more parking"
+        ],
+        "answer": "B",
+        "model_answer": "(B) Do better, because people on foot stop and buy.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "Complete the sentence: A truly smart city, the writer suggests, might begin with ______.",
+        "marks": 1,
+        "model_answer": "a child able to walk safely to school.",
+        "scheme": [
+          {
+            "step": "a child walking safely to school",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "i",
+        "stem": "Explain how walkers 'disappear from the numbers and then from the plans'. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Planners <u>count cars</u> at junctions but rarely count people on foot, so walkers are missing from the data. <mark>What is not counted is not planned for</mark>, so roads, flyovers and crossings end up designed around vehicles.",
+        "scheme": [
+          {
+            "step": "Only cars are counted; walkers missing from data",
+            "marks": 1
+          },
+          {
+            "step": "Uncounted → left out of plans; roads built for vehicles",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "j",
+        "stem": "List any two changes the writer proposes and say who benefits from one of them. (about 40 words)",
+        "marks": 2,
+        "model_answer": "Any two: <u>wide footpaths kept free of obstruction</u>, raised crossings that slow cars, trees for shade, benches every few hundred metres. <mark>Benches help older people</mark>, who need to rest (or: raised crossings protect children and all walkers).",
+        "scheme": [
+          {
+            "step": "Any two changes from paragraph 5",
+            "marks": 1
+          },
+          {
+            "step": "Who benefits from one of them",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 18–20 minutes (skim first, then scan)*\n\n**(a)** (A) Has to keep stepping in and out of the road to get by.  \n**(b)** It needs no licence, no fuel and no money, so anyone can do it.  \n**(c)** 'taxing the poor in time and risk'  \n**(d)** At least 150 minutes.  \n**(e)** FALSE: they count cars at a junction but rarely the people who walk across it.  \n**(f)** obstruction  \n**(g)** (B) Do better, because people on foot stop and buy.  \n**(h)** a child able to walk safely to school.  \n**(i)** Planners <u>count cars</u> at junctions but rarely count people on foot, so walkers are missing from the data. <mark>What is not counted is not planned for</mark>, so roads, flyovers and crossings end up designed around vehicles.  \n**(j)** Any two: <u>wide footpaths kept free of obstruction</u>, raised crossings that slow cars, trees for shade, benches every few hundred metres. <mark>Benches help older people</mark>, who need to rest (or: raised crossings protect children and all walkers).\n\n:::tip Your answer must contain\n- each 1-mark answer lifted from the right paragraph\n- in (e), FALSE with the counting reason\n- in (i), both steps: not counted, then not planned for\n- in (j), two changes and who benefits\n:::\n\n**Marks are lost for:** answering (d) as '150 minutes a day'; in (j), changes from your own ideas instead of the passage.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
+  },
+  {
+    "id": "eng-ru-q25",
+    "chapter": "reading-unseen",
+    "type": "case",
+    "marks": 12,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "practice passage",
+    "stem": "Read the passage **The Pool at Fifty-One** (a practice passage written for this book; the people and places are invented) and answer the questions that follow. Allow 20 minutes.\n\n1. My mother learnt to swim at fifty-one. For most of her life she had been afraid of water, afraid in the way that makes you hold the railing of a ferry with both hands. When the neighbourhood pool began a morning batch for adults, she signed up without telling anyone, and told us only when she came home with red eyes from the chlorine.\n\n2. The first month was humiliating. The other learners were twenty years younger, and the instructor, a polite young man, kept calling her 'Aunty' while she clung to the edge. She swallowed water, panicked twice and once walked out halfway through a lesson. That evening she said, very quietly, that perhaps some things were meant to be learnt young.\n\n3. She went back the next morning anyway. I asked her later why. 'Because I had already paid for three months,' she said, laughing. Then, more seriously: 'Because I wanted to know whether I was afraid of water, or afraid of being bad at something in front of people.'\n\n4. That second fear is the one most of us carry. Children fall off bicycles in public and nobody thinks less of them. Adults, it seems, lose that permission. We stop trying new things not because we cannot learn, but because we cannot bear to be seen learning.\n\n5. By the third month she could float, and then swim one slow, careful length. She is not elegant in the water and never will be. But she swims twice a week now, and her doctor, who had been worried about her knees and her blood pressure, approves.\n\n6. I think of her whenever I hesitate before something new: a language, a sport, a difficult conversation. The water, it turns out, was never the real obstacle.",
+    "hint": "The passage turns at paragraph 4, from the mother's story to everyone's fear: mark that turn on the skim.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "How did the family learn that the mother had joined the pool?",
+        "marks": 1,
+        "model_answer": "She told them only when she came home with red eyes from the chlorine.",
+        "scheme": [
+          {
+            "step": "Told them when she came home with red eyes",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The detail 'hold the railing of a ferry with both hands' shows",
+        "marks": 1,
+        "options": [
+          "how deep her fear of water was",
+          "that the ferry was unsafe",
+          "that she was physically weak",
+          "that she liked ferries"
+        ],
+        "answer": "A",
+        "model_answer": "(A) How deep her fear of water was.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which word in paragraph 2 means 'making someone feel ashamed and foolish'?",
+        "marks": 1,
+        "model_answer": "humiliating",
+        "scheme": [
+          {
+            "step": "humiliating",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What did the mother say quietly on the evening she walked out of a lesson?",
+        "marks": 1,
+        "model_answer": "That perhaps some things were meant to be learnt young.",
+        "scheme": [
+          {
+            "step": "Some things are meant to be learnt young",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Her first reason for going back ('I had already paid for three months') is given",
+        "marks": 1,
+        "options": [
+          "angrily",
+          "to show money mattered most",
+          "to impress the instructor",
+          "as a joke, before her real reason"
+        ],
+        "answer": "D",
+        "model_answer": "(D) As a joke, before her real reason.",
+        "scheme": [
+          {
+            "step": "Option D",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "State TRUE or FALSE: The mother now swims elegantly.",
+        "marks": 1,
+        "model_answer": "FALSE: she is not elegant in the water and never will be.",
+        "scheme": [
+          {
+            "step": "False, with reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "g",
+        "stem": "According to paragraph 4, why do adults stop trying new things?",
+        "marks": 1,
+        "model_answer": "Because they cannot bear to be seen learning, not because they cannot learn.",
+        "scheme": [
+          {
+            "step": "Cannot bear to be seen learning",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "h",
+        "stem": "Complete the sentence: Her doctor approves of the swimming because the doctor had been worried about ______.",
+        "marks": 1,
+        "model_answer": "her knees and her blood pressure.",
+        "scheme": [
+          {
+            "step": "knees and blood pressure",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "i",
+        "stem": "Which two fears did the mother try to tell apart, and which turned out to be the real one? (about 40 words)",
+        "marks": 2,
+        "model_answer": "She asked whether she was <u>afraid of water</u> or <u>afraid of being bad at something in front of people</u>. <mark>The second was the real one</mark>: the writer ends by saying the water was never the real obstacle.",
+        "scheme": [
+          {
+            "step": "The two fears named",
+            "marks": 1
+          },
+          {
+            "step": "The real one: being bad in front of people",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "j",
+        "stem": "Explain the last line, 'The water, it turns out, was never the real obstacle.' What has the writer learnt? (about 40 words)",
+        "marks": 2,
+        "model_answer": "The real obstacle was the <u>fear of looking foolish while learning</u>, not the water. The writer has learnt that <mark>this fear, not lack of ability, stops adults trying new things</mark>, and now thinks of the mother before a new language, sport or difficult conversation.",
+        "scheme": [
+          {
+            "step": "Real obstacle: fear of being seen learning / looking foolish",
+            "marks": 1
+          },
+          {
+            "step": "Lesson applied to the writer's own hesitation",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: a word or one line for each 1-mark item, about 40 words for each 2-mark item · 18–20 minutes (skim first, then scan)*\n\n**(a)** She told them only when she came home with red eyes from the chlorine.  \n**(b)** (A) How deep her fear of water was.  \n**(c)** humiliating  \n**(d)** That perhaps some things were meant to be learnt young.  \n**(e)** (D) As a joke, before her real reason.  \n**(f)** FALSE: she is not elegant in the water and never will be.  \n**(g)** Because they cannot bear to be seen learning, not because they cannot learn.  \n**(h)** her knees and her blood pressure.  \n**(i)** She asked whether she was <u>afraid of water</u> or <u>afraid of being bad at something in front of people</u>. <mark>The second was the real one</mark>: the writer ends by saying the water was never the real obstacle.  \n**(j)** The real obstacle was the <u>fear of looking foolish while learning</u>, not the water. The writer has learnt that <mark>this fear, not lack of ability, stops adults trying new things</mark>, and now thinks of the mother before a new language, sport or difficult conversation.\n\n:::tip Your answer must contain\n- each 1-mark answer lifted from the right paragraph\n- in (f), FALSE with the 'not elegant' reason\n- in (i), both fears and which is real\n- in (j), the real obstacle and the writer's own lesson\n:::\n\n**Marks are lost for:** choosing 'money mattered most' in (e); explaining the last line as fear of drowning.",
+    "source_note": "Question-bank run 2026-12-15 (own passage, invented for practice)"
   }
 ]
