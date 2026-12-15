@@ -86,6 +86,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 42 were folded into Lessons on 15 Dec 2026 (run 43). Next condense at run 51 or 40 lines._
+- 2026-12-15 · Class 9 Hindi ch-02 क्या लिखूँ? (ihga102 from Drive, 15 pages): an **essay about writing an essay** clicks when its turns become steps (फ़रमाइश → नियम → मानटेन → ख़ुसरो → एक निबंध) and one four-beat mnemonic (हैट टाँगो, नियम तोलो, मन की बोलो, दो को जोड़ो). Draw the hinge idea: "दूरी समय की भी होती है" as a time-line figure is what joins the two topics.
+- A literary essay still takes a number: the drum's loudness falls with distance squared (ng-numerical) and air eats high pitches (MinuteEarth). It makes the proverb *true*, not just pretty, and gave the run its innovation.
+- Irony must be named in the notes: "मैं हूँ मास्टर" and the long-sentence advice are व्यंग्य, not the author's view; a tip box saves students from writing the opposite.
+- Grammar sections (समास): use our own examples (पाठशाला, चौराहा, दशानन), then a fill with the essay's own words; flag the पीतांबर/महात्मा trap (कर्मधारय vs बहुव्रीहि depends on the asked meaning).
+- Ganga recipes: `end_before` "अभ्यास" works even in the garbled font; NCERT OFFICIAL has no video for this lesson, so videos came from the idea (sound, Montaigne). Commons gave a PD Montaigne lithograph at 500px on the first try (no 429 this time).
 - 2026-12-15 · Class 9 Hindi setup + ch-01 (ihga101 from Drive, 29 pages): a Hindi story chapter works as **one section per part the book numbers** (the book's exercise asks students to title the five parts), plus sections for characters, symbol, craft, idioms and writing. A five-word mnemonic of the parts (भागे, बँधे, भटके, बंद, बिके) carries the plot.
 - **Literature chapters need one non-literary anchor too:** the काँजीहौस is real (Cattle Trespass Act 1871, auctions; PCA Act 1960). The book's "पशुओं के लिए कानून" exercise needs it, and it made the timeline's first events.
 - Hindi notes use **एक साँस में:** (the app parses it), but `mustknow.md` keeps its English headings. Answer-script words in Hindi (कितना लिखें · उत्तर में ये बातें ज़रूर हों · अंक कटते हैं जब) are now accepted by content-check. Single newlines in a model answer collapse: letters need `<br>`.
