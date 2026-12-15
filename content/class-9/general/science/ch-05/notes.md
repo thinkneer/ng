@@ -591,6 +591,14 @@ row: Starch in water | [[yes, colloid]]
 row: Acetone in water | [[no, true solution]]
 ```
 
+```ng-video
+id: watch-tyndall-jar
+title: The Tyndall effect: light in a jar
+youtube: https://www.youtube.com/watch?v=y9I-gGMdOZM
+channel: Tyndall National Institute
+note: Watch the beam vanish in clear water and appear once milk is added. Then, on paper, sort salt water, milky water and starch water into *beam seen* / *beam not seen*, with one reason each.
+```
+
 **In one breath:** Suspensions and colloids scatter a beam of light so that its path is seen (Tyndall effect); true solutions do not. The test tells a colloid from a solution even when both look clear.
 
 ## Choosing a method, in the lab and in life

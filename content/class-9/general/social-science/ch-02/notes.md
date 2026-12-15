@@ -105,6 +105,14 @@ step: **It cools and sinks**, completing a loop (a convection current).
 step: **The plates on top are dragged along**: here, apart, a few centimetres a year.
 ```
 
+```ng-video
+id: watch-continental-drift
+title: Continental Drift 101
+youtube: https://www.youtube.com/watch?v=Wq9kLzm36h0
+channel: National Geographic
+note: Watch how the continents once fitted together as Pangaea. Then, on paper, list three clues that continents move and draw two plates moving apart above a convection current.
+```
+
 **In one breath:** The lithosphere is broken into tectonic plates (continental, oceanic or mixed; seven major ones) that move a few centimetres a year, pushed and pulled by convection currents in the mantle.
 
 ## Where plates meet

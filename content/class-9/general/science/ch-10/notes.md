@@ -94,6 +94,14 @@ prompt: In three lines, explain why two astronauts working side by side outside 
 lines: 3
 ```
 
+```ng-video
+id: watch-bell-jar
+title: Sound requires a medium: the bell jar experiment
+youtube: https://www.youtube.com/watch?v=jMEgzsmJdmQ
+channel: eGogy
+note: Listen for the ring fading as the air is pumped out. Then draw the bell jar from memory and write the two-line conclusion: what still travels out of the jar, and what does not.
+```
+
 **In one breath:** Sound travels through solids, liquids and gases but not through a vacuum: the bell jar goes silent as the air is pumped out, though the bell is still seen ringing. Light needs no medium; sound does.
 
 ## Sound travels as a wave of compressions and rarefactions

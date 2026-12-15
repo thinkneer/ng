@@ -74,3 +74,5 @@ Unit Test 2 chapters (ch-07, 09, 11) are done.
 6. Nucleus in the Dictionary: its only Class 9 science sense is the atom's, so biology chapters cannot link it; a cell sense needs a separate entry id (e.g. `cell-nucleus`) or a per-chapter sense choice (Site chat idea).
 
 - **Big ideas timeline** (13 Dec 2026, admin request): `timeline.json` has 50 events, each linked to its chapter, with public-domain pictures; every chapter written or upgraded from now on adds 1–4 events (CLAUDE.md §4h).
+
+- **Videos** (15 Dec 2026, admin request: "add videos wherever applicable … closely linked to the chapter, nothing that confuses kids"): 3 `ng-video` tiles for everyone, each a demo of exactly the section's idea, checked with YouTube oEmbed: ch 5 Tyndall effect (Tyndall National Institute), ch 8 gold foil (Free Animated Education), ch 10 bell jar (eGogy). Looked at and left out: Amoeba Sisters mitosis (teaches the stages, which the chapter does not), seasons and distance/displacement videos (vectors or extras beyond the chapter). Next: a pass over ch 2, 3, 6, 7, 11–13 for demos at exactly this level.
