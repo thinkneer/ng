@@ -67,6 +67,14 @@ Count **every** product, especially gases. If a gas escapes, do the reaction in 
 Burning ethanol or a candle leaves nothing in the dish, but the law still holds: the products (carbon dioxide, water vapour) went into the air. Never say mass was destroyed.
 :::
 
+```ng-video
+id: video-conservation-of-mass
+title: The law of conservation of mass
+youtube: https://www.youtube.com/watch?v=2S6e11NBwiw
+channel: TED-Ed
+note: After watching, write on paper in three lines how Lavoisier showed that mass is not lost when something burns, and why a sealed vessel mattered.
+```
+
 ```ng-numerical
 id: mass-conserved
 title: Quick check: the missing product
@@ -164,6 +172,14 @@ Why join at all? An atom with fewer than 8 [[valence electrons|valence-electron]
 - **transfer** electrons: give some away or take some.
 
 Either way the joined atoms have **less energy** than the separate atoms, so the arrangement is more stable. The force that holds atoms together is a [[chemical bond|chemical-bond]].
+
+```ng-video
+id: video-how-atoms-bond
+title: How atoms bond
+youtube: https://www.youtube.com/watch?v=NgD9yHSJ29I
+channel: TED-Ed
+note: Pause after the sharing part and after the giving-away part. Draw one shared pair (H₂) and one transfer (Na → Cl) on paper, marking which electrons move.
+```
 
 ```ng-fill
 id: share-or-transfer
@@ -276,6 +292,15 @@ The electrostatic attraction between oppositely charged ions is an [[ionic bond|
 </figure>
 
 **Naming ionic compounds.** Cation first, then anion. Simple anions end in **-ide** (chloride, oxide, sulfide). Metals usually form cations and non-metals anions: sodium chloride, calcium oxide, magnesium sulfide. Some ions are groups of atoms with one overall charge, [[polyatomic ions|polyatomic-ion]]; their names usually do not end in -ide. The charge number is the ion's [[valency|valency]].
+
+```ng-video
+id: video-types-of-chemical-bonds
+title: Atomic Hook-Ups - Types of Chemical Bonds: Crash Course Chemistry #22
+youtube: https://www.youtube.com/watch?v=QXT4OVM4vXI
+channel: CrashCourse
+audience: admin
+note: Goes beyond Class 9 (polar bonds, metallic bonds). Afterwards list on paper the two bond types this chapter needs and one compound of each.
+```
 
 ```ng-fill
 id: ion-table

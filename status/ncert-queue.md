@@ -81,7 +81,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 hindi ch-02 · 2026-12-15 19:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -139,7 +138,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-15
 - [x] social-science ch-01/02 quality pass
 - [x] hindi setup + ch-01
-- [ ] hindi ch-02
+- [x] hindi ch-02
 - [ ] hindi ch-03 … ch-12, one per run
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
@@ -268,3 +267,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 16:58 UTC · Class 9 · social-science ch-15 From Ideas to Startups (iest206 from Drive, Part 2 ch 6, 21 printed pages) · new chapter: 17 sections, the nimbu pani stall carried through (break-even living graph = innovation, break-even numerical, Sheets price problem + *How fast did ₹80 grow?*, la5 plan with numbers), 4 own figures with pins (3 `ng-draw`), 2 `ng-steps`, 6 `ng-numerical`, 4 mnemonics, 2 discovery cards, 28 questions, 13 cards, 26 new dictionary terms (29 links), 3 timeline events, 3 videos + 1 admin-only, 0 X cards, recipe iest206 15/15 · backfilled science ch-04 (2 Khan Academy videos: distance and displacement; area under a v-t line) · every SST chapter now written · next: social-science ch-01/02 quality pass; next backfill science ch-06
 - 2026-12-15 18:01 UTC · B · Class 9 social-science ch-01/02 quality pass · ch-01 deepened to the book (6 → 11 sections: change and continuity, Geography, History sources with the book's examples, Political Science, Economics, the road ahead), quick check in every section, `You need from earlier`, 25 dictionary links, questions 17 → 26, cards 11 → 13, sheets (Which pump? · How old is the hearth?), 2 discovery cards; ch-02 gaps filled (energy source, plate speed + living drift graph, Ring of Fire, India's quake risk and drill, Varāhamihira side note, Sindhu-Sarasvatī water work, Kallanai, delta uses, dust storms, disaster table), quick checks in all 9 sections, 20 dictionary links, questions 20 → 27, cards 13 → 14, sheets (Atlantic · thin crust); 36 new dictionary entries + 4 senses; 4 timeline events; recipes iest101 10/10, iest102 8/8; videos 2 + 3 for all (ch-01 Vox John Snow, SciAm carbon dating; ch-02 Earthquakes 101, MinuteEarth rivers, NatGeo glaciers), 0 X cards (none credible) · backfill science ch-06 (2 for all + 1 admin) · next: hindi setup + ch-01
 - 2026-12-15 19:00 UTC · Class 9 · hindi setup + ch-01 दो बैलों की कथा · Hindi live (subject.json, provisional R1/R2 pattern, timeline.json with 5 events), ch-01 in Hindi: 15 sections, 25 questions, 9 cards, 19 new dictionary entries (2 great lines), 2 NCERT videos for everyone, 0 X cards, recipe ihga101 (pages + drops only: pdf.js garbles the Ganga font); content-check gains the Hindi answer-script words · backfill: science ch-07 (2 Khan Academy videos for everyone + CrashCourse #9 admin-only, no X) · timeline picture still missing (Wikimedia 429) · next: hindi ch-02
+- 2026-12-15 20:30 UTC · B · Class 9 hindi ch-02 क्या लिखूँ? (ihga102 from Drive) · new chapter in Hindi: 15 sections (हैट-खूँटी figure, समय के दो ढोल figure + ng-draw, सुधार-चक्र steps, निबंध के छह क़दम, समास and उपसर्ग-प्रत्यय-लोकोक्ति), innovation = a science-of-sound section (ng-numerical, inverse square), 25 questions, 10 cards, 20 new dictionary entries (+3 hindi senses), 3 timeline events + the subject's first picture (Montaigne lithograph, PD); videos 2 (1 for all, 1 admin), X 0; recipe pages 2–6 + end_before; backfill science ch-09 (3 videos: 2 for all, 1 admin) · next: Class 9 hindi ch-03 संवादहीन

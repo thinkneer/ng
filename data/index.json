@@ -2940,6 +2940,7 @@
                       "diagrams": [],
                       "blocks": {
                         "explain": 3,
+                        "video": 2,
                         "numerical": 2,
                         "steps": 3,
                         "mnemonic": 3,
@@ -6799,11 +6800,50 @@
                       "number": 2,
                       "title": "क्या लिखूँ?",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · समास और उपसर्ग-प्रत्यय (व्याकरण) · कभी-कभी 5 अंक का निबंध-कला वाला प्रश्न (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "बख्शी · आत्मपरक निबंध · हैट और खूँटी · आचार्यों के नियम · मानटेन · ख़ुसरो की अनमेली · दूर के ढोल · तरुण और वृद्ध · सुधारों का अंत नहीं · समास, उपसर्ग-प्रत्यय",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 3,
+                        "mnemonic": 4,
+                        "fill": 10,
+                        "figure": 2,
+                        "explain": 4,
+                        "numerical": 1,
+                        "video": 1,
+                        "draw": 1
+                      },
+                      "words": 3891,
+                      "read_minutes": 15,
+                      "book": {
+                        "file": "ihga102",
+                        "pages": [
+                          2,
+                          6
+                        ],
+                        "drop": [
+                          "क्या लिखूँ?",
+                          "गंगा"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 10,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-03",
@@ -6941,10 +6981,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 12
               },
               "exam_mode": null
