@@ -83,6 +83,14 @@ The magnitude of displacement is never more than the distance; the two are **equ
 **Answer:** $\boxed{\text{distance }4.0\text{ m, displacement }0}$ · 1 mark
 :::
 
+```ng-video
+id: watch-distance-displacement
+title: Distance and displacement introduction | One-dimensional motion | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=vQCkYm3v3aA
+channel: Khan Academy
+note: On paper, draw a straight road with a start mark. Walk a made-up route of 5 m forward and 2 m back, then write the distance and the displacement with its direction.
+```
+
 ```ng-fill
 id: ball-up-check
 title: Quick check: the ball thrown up 2.0 m (origin at O, up is +)
@@ -450,6 +458,14 @@ trick: **Slope steps down, area steps back**
 meaning: Position → (slope) → velocity → (slope) → acceleration.
 meaning: Area under velocity-time → back to displacement.
 prompt: What does the area under a velocity-time graph give?
+```
+
+```ng-video
+id: watch-area-under-vt
+title: Why distance is area under velocity-time line | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=d-_eqgj5-K8
+channel: Khan Academy
+note: Pause after the steady-speed part. On paper, sketch a velocity-time line that rises from 2 m/s to 8 m/s in 3 s, split the area into a rectangle and a triangle, and add them.
 ```
 
 ```ng-numerical

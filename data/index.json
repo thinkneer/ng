@@ -2347,6 +2347,7 @@
                       "blocks": {
                         "fill": 5,
                         "compare": 1,
+                        "video": 2,
                         "numerical": 9,
                         "steps": 2,
                         "figure": 3,
@@ -5269,11 +5270,145 @@
                       "number": 15,
                       "title": "From Ideas to Startups",
                       "unit": "eco",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Economics (placeholder 20 marks, shared by Ch 8, 9, 14, 15); entrepreneur's tasks, the business plan, the four functional areas, fixed vs variable costs, profit and loss and case studies (Lijjat, Oberoi, the Dandekar brothers) are likely 3- and 5-mark and case questions (estimate)",
+                      "summary": "Entrepreneurship · an entrepreneur's five tasks · the Jātaka mouse tale · Lijjat and cooperatives · M. S. Oberoi · the business plan's eight areas · four functional areas · fixed and variable costs · profit and loss account · break-even · Chettiars · startups, failure and Viksit Bharat 2047",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "figure": 4,
+                        "mnemonic": 4,
+                        "draw": 3,
+                        "video": 3,
+                        "explain": 5,
+                        "steps": 2,
+                        "numerical": 5,
+                        "compare": 1,
+                        "graph": 1
+                      },
+                      "words": 4531,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest206",
+                        "pages": [
+                          1,
+                          16
+                        ],
+                        "start_at": "Imagine your school is hosting",
+                        "end_before": "Before we move on",
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 Part 2",
+                          "6 – From Ideas",
+                          "to Startups",
+                          "UnderstandingSociety:",
+                          "IndiaandBeyond",
+                          "ade9Part2Gr"
+                        ],
+                        "skip": [
+                          {
+                            "from": "An Entrepreneur",
+                            "to": "Fig. 6.2."
+                          },
+                          {
+                            "from": "Every successful business runs",
+                            "to": "Fig. 6.9."
+                          },
+                          {
+                            "from": "PROFIT AND LOSS ACCOUNT",
+                            "to": "Note: Students need not"
+                          },
+                          {
+                            "from": "IMPROVING QUALITY OF LIFE",
+                            "to": "Fig. 6.13."
+                          }
+                        ],
+                        "sections": [
+                          {
+                            "at": "Imagine your school is hosting",
+                            "notes": "A stall at the school fair"
+                          },
+                          {
+                            "at": "Entrepreneurs are curious individuals",
+                            "notes": "What an entrepreneur does"
+                          },
+                          {
+                            "at": "One day, a rich merchant",
+                            "notes": "A dead mouse and a fortune"
+                          },
+                          {
+                            "at": "In 1959, seven ordinary homemakers",
+                            "notes": "From a rooftop to 45,000 owners"
+                          },
+                          {
+                            "at": "Born in Punjab in 1898",
+                            "notes": "A desk clerk who built a hotel chain"
+                          },
+                          {
+                            "at": "Let us assume that you",
+                            "notes": "The business plan: a road map"
+                          },
+                          {
+                            "at": "Needs and idea: To understand",
+                            "notes": "Planning a bakery, question by question"
+                          },
+                          {
+                            "at": "Pricing and profits: You may",
+                            "notes": "Price, promotion and risk"
+                          },
+                          {
+                            "at": "The questions in Fig. 6.6",
+                            "notes": "Four functional areas of a business"
+                          },
+                          {
+                            "at": "Management and operations are essential",
+                            "notes": "Management and operations"
+                          },
+                          {
+                            "at": "Finance is the management of",
+                            "notes": "Finance: fixed and variable costs"
+                          },
+                          {
+                            "at": "Accounting is the process of",
+                            "notes": "Accounting and the profit and loss account"
+                          },
+                          {
+                            "at": "People are the heart of",
+                            "notes": "People, marketing and sales"
+                          },
+                          {
+                            "at": "Entrepreneurship in India has deep",
+                            "notes": "India's traditional entrepreneurs"
+                          },
+                          {
+                            "at": "India’s vibrant startup ecosystem",
+                            "notes": "Startups, failure and the nation"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
                     }
                   ]
                 }
@@ -5301,10 +5436,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 14,
-                "mustknow": 14,
-                "formulas": 14,
-                "questions": 14,
+                "notes": 15,
+                "mustknow": 15,
+                "formulas": 15,
+                "questions": 15,
                 "chapters": 15
               },
               "exam_mode": "built"

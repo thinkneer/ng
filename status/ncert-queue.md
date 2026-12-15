@@ -81,7 +81,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 social-science ch-15 · 2026-12-15 16:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -136,7 +135,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-12
 - [x] social-science ch-13
 - [x] social-science ch-14
-- [ ] social-science ch-15
+- [x] social-science ch-15
 - [ ] social-science ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
@@ -262,3 +261,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 15:10 UTC · Class 9 · social-science ch-13 Governance and Public Policy (iest204 from Drive, Part 2 ch 4, 26 pages) · new chapter: 16 sections, output-vs-outcome idea carried through (sapling survival living graph = innovation, cost-per-tree numerical, Sheets *cheaper plan* + *rat tails of Hanoi*, la5), 28 questions, 14 cards, 22 new dictionary terms (28 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards; recipe iest204 16/16 · backfill: science ch-02 (1 video for everyone: Nucleus Medical Media cell structure; 1 admin-only: Amoeba Sisters mitosis) · next: Class 9 social-science ch-14
 - 2026-12-15 16:55 UTC · Class 9 · social-science ch-14 Managing Your Personal Finances (iest205 from Drive, Part 2 ch 5, 18 pages) · new chapter: 17 sections, compounding carried through (two-saver living graph = innovation, numericals, Sheets early-vs-late saver + insurance pool, la5), 28 questions, 13 cards, 27 new dictionary terms (30 links), 4 timeline events, 3 videos for everyone, 0 admin-only, 1 X card, recipe 17/17 · backfill: science ch-03 (2 videos for everyone, 1 admin-only) · lessons condensed (run 43) · next: social-science ch-15 From Ideas to Startups
 - 2026-12-15 16:27 UTC · Class 12 · Priority: english-core reading-unseen question bank (own passages; no NCERT chapter) · 3 → 25 Qs: 9 MCQs on short own extracts (tone, main idea, vocabulary, partly true, inference, reference word, example's function, NOT, fact/opinion), 9 two-mark script-style items, 4 new 12-mark Q1 passages (boredom, repair shop and e-waste, walkable cities, learning to swim at 51; 8 × 1 + 2 × 2); old q01–q03 given hints and script answers; notes +2 item types, compare table 3 columns, drawing inside viewBox · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-article-report (6 Qs)
+- 2026-12-15 16:58 UTC · Class 9 · social-science ch-15 From Ideas to Startups (iest206 from Drive, Part 2 ch 6, 21 printed pages) · new chapter: 17 sections, the nimbu pani stall carried through (break-even living graph = innovation, break-even numerical, Sheets price problem + *How fast did ₹80 grow?*, la5 plan with numbers), 4 own figures with pins (3 `ng-draw`), 2 `ng-steps`, 6 `ng-numerical`, 4 mnemonics, 2 discovery cards, 28 questions, 13 cards, 26 new dictionary terms (29 links), 3 timeline events, 3 videos + 1 admin-only, 0 X cards, recipe iest206 15/15 · backfilled science ch-04 (2 Khan Academy videos: distance and displacement; area under a v-t line) · every SST chapter now written · next: social-science ch-01/02 quality pass; next backfill science ch-06
