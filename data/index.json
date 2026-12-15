@@ -2999,7 +2999,8 @@
                         "explain": 4,
                         "mnemonic": 3,
                         "steps": 4,
-                        "compare": 2
+                        "compare": 2,
+                        "video": 2
                       },
                       "words": 5115,
                       "read_minutes": 20,
@@ -6956,11 +6957,53 @@
                       "number": 5,
                       "title": "आखिरी चट्टान तक",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · लेखक के गुण और यात्रा-वृत्तांत के तत्त्व · क्रिया-विशेषण (व्याकरण) · कभी-कभी 5 अंक का यात्रा-संस्मरण (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "मोहन राकेश · कन्याकुमारी का यात्रा-वृत्तांत · आखिरी चट्टान · टीले-दर-टीले सूर्यास्त · रंगीन रेत · लहरों से दौड़ · विवेकानंद चट्टान पर सूर्योदय · बेरोज़गारी · क्षितिज कितना दूर · क्रिया-विशेषण",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 3,
+                        "mnemonic": 4,
+                        "fill": 10,
+                        "explain": 4,
+                        "video": 2,
+                        "numerical": 2,
+                        "figure": 1,
+                        "graph": 1,
+                        "draw": 1
+                      },
+                      "words": 4334,
+                      "read_minutes": 17,
+                      "book": {
+                        "file": "ihga105",
+                        "pages": [
+                          2,
+                          7
+                        ],
+                        "drop": [
+                          "आखिरी चट्टान तक",
+                          "आखिरी चट््टान तक",
+                          "गंगा",
+                          "https://commons.wikimedia.org"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 11,
+                      "mnemonics": 6
                     },
                     {
                       "id": "ch-06",
@@ -7065,10 +7108,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 4,
-                "mustknow": 4,
-                "formulas": 4,
-                "questions": 4,
+                "notes": 5,
+                "mustknow": 5,
+                "formulas": 5,
+                "questions": 5,
                 "chapters": 12
               },
               "exam_mode": null

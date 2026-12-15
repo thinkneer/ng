@@ -82,7 +82,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 hindi ch-05 · 2026-12-15 22:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -143,7 +142,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] hindi ch-02
 - [x] hindi ch-03
 - [x] hindi ch-04
-- [ ] hindi ch-05
+- [x] hindi ch-05
 - [ ] hindi ch-06 … ch-12, one per run
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
@@ -276,3 +275,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 21:10 UTC · Class 12 · Priority: english-core writing-article-report question bank (no NCERT chapter: writing skills) · 6 → 25 Qs: 7 warm-up MCQs, 5 two-mark script-style items (report voice, headline + opening, hooks, letter features, conclusion), 7 full 5-mark tasks (4 articles incl. verbal input and both-sides, 3 reports: blood donation camp, city flood, debate), model bodies 126–143 words; old q03–q06 rewritten in script style, q01–q02 hints; marks table 3 columns, 3 recall fronts, 1 card back · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-invitation (6 Qs)
 - 2026-12-15 20:55 UTC · Class 9 · hindi ch-03 संवादहीन (ihga103 from Drive) · new chapter in Hindi: 16 sections (पाँच 'स' steps + mnemonic, संवाद-नक्शा ng-figure with 5 pins + ng-draw, Kumbh crowd ng-numerical, parrot-science + Wildlife Act section, ending-type error clinic, शब्द-युग्म / वाक्य-भेद fills), 25 questions, 10 cards, 15 new dictionary entries + a hindi sense on viyog (23 links), 3 timeline events (Joshi 1932, WPA 1972, 2018 migration report), 4 videos for all (3 NCERT OFFICIAL from the book's own list + SciShow), 0 admin-only, 0 X cards (none credible), recipe ihga103 pages 2–7 · backfill: science ch-11 (2 videos: Khan Academy pollination for all, human fertilisation admin-only) · next: hindi ch-04
 - 2026-12-15 21:57 UTC · Class 9 · hindi ch-04 ऐसी भी बातें होती हैं (ihga104 from Drive) · new chapter in Hindi: 17 sections, Lata Mangeshkar life-line ng-steps + "माइक की ओर दबे पाँव" figure with an inverse-square ng-graph and ng-numerical (innovation), सा → पंचम numerical, AI voice-scam safety section, 25 questions, 11 cards, 20 new dictionary entries + a hindi sense on raga (23 links), 4 timeline events, 2 videos for all (Sandeep Das raga explainer, Prasar Bharati Archives *Ae Mere Watan* from the book's own link), 0 X (none credible), recipe ihga104 pages 2–12 · backfill: science ch-12 (+1 video for all, Journey to the Microcosmos Paramecium; +1 admin-only, CrashCourse Taxonomy) · next: hindi ch-05 आखिरी चट्टान तक
+- 2026-12-15 23:05 UTC · Class 9 · hindi ch-05 आखिरी चट्टान तक (ihga105 from Drive) · new chapter in Hindi: 17 sections (eight-stage journey ng-steps + mnemonic, छह "द" genre steps + mnemonic, alankar fill + उपमा/रूपक tip, क्रिया-विशेषण कैसे-कब-कहाँ-कितना mnemonic, Vivekananda discovery card, catamaran and sand-mineral side notes, unemployment % numerical), innovation: "क्षितिज कितना दूर?" ng-figure (3 pins) + ng-draw + ng-graph + ng-numerical with d ≈ 3.57√h, 25 questions, 11 cards, 25 new dictionary entries + a hindi sense on visheshan (27 links), 4 timeline events (1892 with a PD Vivekananda photo, 1925, 1970, 2000), 2 videos for all (minutephysics sky/sunset colours, TED-Ed two tides), 0 admin-only, 0 X (none credible), recipe ihga105 pages 2–7 · backfill: science ch-13 (2 videos for all: MinuteEarth greenhouse gases, TED-Ed ocean currents) · next: hindi ch-06 रीढ़ की हड्डी

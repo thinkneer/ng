@@ -100,6 +100,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 51 were folded into Lessons on 15 Dec 2026 (run 51). Next condense at run 59 or 40 lines._
+- 2026-12-15 · Class 9 Hindi ch-05 आखिरी चट्टान तक (ihga105 from Drive, 16 pages): a **travelogue** works as one section per stop of the journey (eight stops, one sentence mnemonic) plus one section for the book's genre box (its six elements became six "द") and one per exercise group.
+- The innovation came again from one sentence that hides physics: "the far horizon" and "only from the high dune" became d ≈ 3.57√h (figure, graph, numerical, an sa3 with a boxed answer). Sunset colours and the shrinking beach got a side note and a video each (scattering, tides).
+- MCQ answer traps in the book are worth a tip box each: the sunset was seen from a later dune, not Sand Hill; "forgot I am I" is wonder, not confusion.
+- Every place fact the book asks students to find (southernmost point, memorial, statue, glass bridge) goes in one checked side note with dates; the book's own photo-credit URL needs a recipe drop.
+- Dictionary: an English entry can sit on the Latin id you want (seep): check `ids` before linking and pick another id (seepi).
 - 2026-12-15 · Class 9 Hindi ch-04 ऐसी भी बातें होती हैं (ihga104 from Drive, 22 pages): an **interview** works as one section per topic of the questions, held together by the eight "प" mnemonic, and by the book's own genre exercise (eight points of an interview) taught as ng-steps + mnemonic + la5.
 - A personality-heavy lesson needs **every quality tied to one scene** (स्वाभिमान → never asked for money; कृतज्ञता → Diwali sweets; विनम्रता → "amar" answer) in a fill, the skeleton and the la5; the book's quality list has decoys, so name them in a tip.
 - The best innovation came from one physical detail in the text: walking to the mic in 1949 became a figure + inverse-square graph + numerical; "changing Sa" became a ratio numerical. Look for the one sentence that hides physics.

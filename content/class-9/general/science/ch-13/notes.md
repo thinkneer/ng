@@ -348,6 +348,14 @@ row: Protects by | blocking harmful rays | keeping Earth warm
 row: Human harm | CFCs thin it | extra CO₂ warms Earth
 ```
 
+```ng-video
+id: video-greenhouse-gases
+title: How Do Greenhouse Gases Actually Work?
+youtube: https://www.youtube.com/watch?v=sTvqIijqvTg
+channel: MinuteEarth
+note: After watching, draw the Sun, the ground and a CO₂ molecule, and mark with arrows which light gets in and which heat gets trapped.
+```
+
 ```ng-explain
 id: why-earth-warm
 prompt: In three lines, explain how the atmosphere keeps the Earth at a temperature fit for life.
@@ -475,6 +483,14 @@ An [[ocean current|ocean-current]] is a steady flow of a huge mass of sea water.
 Currents carry heat from the tropics towards the poles and so even out the planet's temperatures. The warm **Gulf Stream** and its extension, the **North Atlantic Drift**, keep many ports of north-western Europe free of ice in winter, far further north than any port of India. Currents also carry nutrients, feeding huge fisheries.
 
 <aside class="side-note"><b>Side note:</b> At the Indian Institute of Tropical Meteorology in Pune, scientists run computer models that join the atmosphere, oceans, land and ice, fed with data from satellites and ocean buoys, to forecast the monsoon and study how warming may change it.</aside>
+
+```ng-video
+id: video-ocean-currents
+title: How do ocean currents work? - Jennifer Verduin
+youtube: https://www.youtube.com/watch?v=p4pWafuvdrY
+channel: TED-Ed
+note: After watching, write the four things that drive currents (wind, temperature, salinity, the Earth's spin) and one line on how the Gulf Stream warms Europe.
+```
 
 ```ng-explain
 id: warm-current-effect
