@@ -53,6 +53,14 @@ Here one term, $400lw$, has **two variables multiplied together**: the tile cost
 
 Last, bend a 24 cm wire into rectangles. If one side is $x$ cm, the other is $(12-x)$ cm (the two sides make half the wire). The area is $x(12-x)=12x-x^2$: **one variable**, but with a square in it.
 
+```ng-video
+id: watch-variables-expressions
+title: What are variables, expressions, and equations? | Introduction to algebra | Algebra I | Khan Academy
+youtube: https://www.youtube.com/watch?v=vDqOoI-4Z6M
+channel: Khan Academy
+note: Then write your own expression with three terms on paper and label each variable, coefficient and constant.
+```
+
 ```ng-fill
 id: parts-check
 title: Name the parts of $7p-3q+12$
@@ -458,6 +466,14 @@ preset: Growth, slope 3 | a=3, b=-2
 preset: Decay, slope −2 | a=-2, b=5
 preset: Through the origin | a=0.5, b=0
 note: Slide $a$: the line pivots about $(0,\,b)$. Slide $b$: it moves up or down and stays parallel. At $a=0$ the line is flat: no growth, no decay.
+```
+
+```ng-video
+id: watch-slope-from-graph
+title: Finding the slope of a line from its graph | Algebra I | Khan Academy
+youtube: https://www.youtube.com/watch?v=R948Tsyq4vA
+channel: Khan Academy
+note: Then draw two lines of your own on squared paper, one rising and one falling, and find each slope as rise over run.
 ```
 
 ```ng-fill

@@ -292,6 +292,7 @@
                       "diagrams": [],
                       "blocks": {
                         "fill": 9,
+                        "video": 2,
                         "mnemonic": 4,
                         "numerical": 4,
                         "figure": 5,
@@ -3831,11 +3832,160 @@
                       "number": 6,
                       "title": "Democracy",
                       "unit": "pol",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Political Science (placeholder 20 marks, shared by Ch 6, 7, 13); principles of democracy, separation of powers, types of democracy, grassroots democracy and the challenges are likely 3- and 5-mark questions (estimate)",
+                      "summary": "Power from the people · old roots · a Constitution that can grow · popular sovereignty · rule of law · fundamental rights · separation of powers · accountability · parties · types of democracy · India's scale · grassroots · women's vote · RTI · the Emergency · you",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 9,
+                        "explain": 6,
+                        "compare": 2,
+                        "mnemonic": 3,
+                        "figure": 3,
+                        "draw": 2,
+                        "video": 3,
+                        "numerical": 4,
+                        "steps": 2
+                      },
+                      "words": 4255,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest106",
+                        "pages": [
+                          1,
+                          23
+                        ],
+                        "start_at": "India is the world’s largest",
+                        "end_before": "Before we move on",
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 – Part 1",
+                          "6 – Democracy"
+                        ],
+                        "sections": [
+                          {
+                            "at": "India is the world’s largest",
+                            "notes": "Power from the people"
+                          },
+                          {
+                            "at": "Tracing Democratic Traditions from",
+                            "notes": "Old roots"
+                          },
+                          {
+                            "at": "Before India attained independence in",
+                            "notes": "A Constitution that can grow"
+                          },
+                          {
+                            "at": "Popular Sovereignty",
+                            "notes": "Popular sovereignty"
+                          },
+                          {
+                            "at": "Rule of Law",
+                            "notes": "Rule of law"
+                          },
+                          {
+                            "at": "Fundamental Rights",
+                            "notes": "Fundamental rights"
+                          },
+                          {
+                            "at": "Separation of Powers",
+                            "notes": "Separation of powers"
+                          },
+                          {
+                            "at": "Accountability and Transparency",
+                            "notes": "Accountability and transparency"
+                          },
+                          {
+                            "at": "Multi-Party System",
+                            "notes": "Many parties"
+                          },
+                          {
+                            "at": "Safeguarding the Rights of Vulnerable",
+                            "notes": "Protecting the vulnerable"
+                          },
+                          {
+                            "at": "The real strength of democracy",
+                            "notes": "Processes, institutions"
+                          },
+                          {
+                            "at": "Types of Democracy",
+                            "notes": "Types of democracy"
+                          },
+                          {
+                            "at": "Imagine your school is celebrating",
+                            "notes": "Democracies around the world"
+                          },
+                          {
+                            "at": "Democracy in Practice: India’s Living",
+                            "notes": "India's living democracy"
+                          },
+                          {
+                            "at": "India’s constitutional framework operates through",
+                            "notes": "Democracy at the grassroots"
+                          },
+                          {
+                            "at": "Women and the Right to",
+                            "notes": "Women and the vote"
+                          },
+                          {
+                            "at": "The Right to Information (RTI)",
+                            "notes": "Civil society and the RTI"
+                          },
+                          {
+                            "at": "Challenges to Democratic Practices in",
+                            "notes": "Challenges and the Emergency"
+                          },
+                          {
+                            "at": "Democracy and You",
+                            "notes": "Democracy and you"
+                          }
+                        ],
+                        "skip": [
+                          {
+                            "from": "Process",
+                            "to": "LET’S EXPLORE"
+                          },
+                          {
+                            "from": "Features of",
+                            "to": "Role of Media"
+                          },
+                          {
+                            "from": "Direct Democracy",
+                            "to": "You must have understood"
+                          },
+                          {
+                            "from": "Team A",
+                            "to": "LET’S EXPLORE"
+                          },
+                          {
+                            "from": "Head of State",
+                            "to": "LET’S EXPLORE"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-07",
@@ -3938,10 +4088,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 15
               },
               "exam_mode": "built"

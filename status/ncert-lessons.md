@@ -64,6 +64,12 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-06 (Democracy, iest106 from ncert.nic.in, 24 pages): a civics chapter of principles reads best with **one question in every section (where does power come from, and who checks it?)** and one picture carrying it: the three organs around "the people", drawn and traced.
+- Civics needs numbers too: seats for a majority, people per MP, voters per polling station, and a Sheets problem (96.8 crore one-minute speeches ≈ 1 840 years vs 9 hours for 543 MPs) that *proves* why big countries are representative.
+- Check the book's legal references: it prints "Article 243(d)/(t)"; the Constitution's articles are 243D and 243T. Add what changed since printing in a side note (106th Amendment, 2023) rather than in the main text.
+- Book tables of 3+ columns (process–institution–value, five countries) WARN at 360 px even as `ng-fill`: fold two columns into one cell ("Law-making (Parliament…)") and keep `ng-compare` heads short with soft hyphens. `ng-fill` cells must be a whole `[[…]]`, never "text; [[…]]".
+- Recipe: table skips work only from a short segment start ("Process", "Features of", "Team A"), not the merged row text; LET'S EXPLORE makes a reliable `to`. Section headings in title case auto-link when our `##` starts with the same words.
+- Videos: CrashCourse/TDC/TED-Ed IDs found by search or memory all checked with oEmbed; X search returned no posts for civics topics, so none added (say so rather than force one).
 - 2026-12-15 · Class 9 SST ch-05 (State and Society up to 1000 CE, iest105 from ncert.nic.in, 42 pages): a survey of 3 000 years reads best split into **state** (who held power) and **society** (what held people together), with one ladder figure (kula → grāma → viśha → jana → janapada → mahājanapada → empire) that the reader can climb and draw.
 - Administrative chapters are lists of names; a **north/south table of the same levels** and the Chola chain as one card turned four lists into one idea. A travel-time `ng-numerical` (km ÷ km a day) answers the book's "ruling without modern communication" question better than prose.
 - History gets numbers from its sources: the Nāśhik inscription's interest (1 per 100 a month → 12 % a year, 330 kāhāpaṇas) made a strong case question and a Sheets problem. Write such sources as **our own summary**, never the book's quoted translation.

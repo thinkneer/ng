@@ -103,6 +103,7 @@ Questions and sections marked with an asterisk (*) in the book are enrichment, "
   - Each checked with YouTube oEmbed on 15 Dec.
 - 2 *Explained on X* cards (`aside.x-link`, ch 8 and ch 9) stay **admin only** (CLAUDE.md §1e).
 - Ch 2, 4, 5, 12, 13: nothing credible enough found yet. Recheck links when a chapter is touched.
+- **Backfill (15 Dec 2026, NCERT run):** ch-02 got 2 `ng-video` tiles for everyone (Khan Academy: variables and expressions; slope from a graph), both checked with oEmbed. No X card.
 
 ## What's next (in this order)
 1. **All 14 chapters are written (15 Dec 2026).** Next for Class 9 Maths: a light pass when a run has time (bank-check for 4 fresh papers; an Advanced-level set seeded from the `First principles` la5 questions), and public-domain pictures for the timeline (Archimedes, Kepler).
