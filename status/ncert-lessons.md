@@ -64,6 +64,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 Maths ch-13 (Two Variables, One Line, iemh205, Part II, 38 pages): a pair-of-equations chapter clicks when **one story is unfinished at the start and finished at the end**: one canteen bill fits many prices (section 1), a second bill fixes them (substitution), and the same pair reappears as two crossing lines (graph figure + `ng-draw`).
+- When a chapter overlaps an earlier one (slope and y = ax + b were in ch-02), teach the new angle only (rise over run between *any* two points, the proof that m is the slope, zero vs undefined) and point back, instead of re-teaching.
+- Fee + rate stories are the best living graph for lines: intercept = fee, slope = rate, crossing = break-even, equal rates = parallel lines, so one `ng-graph` shows all three cases of a pair.
+- Famous problems with swapped or doubled structure (Sunzi's heads and feet, Mahāvīra's swapped coefficients) teach "look at the shape before choosing a method" better than another drill.
+- Check slips: single-letter axis labels in `ng-graph` ("y") render under 9 px and WARN, so write "y (output)"; a long `\boxed{\text{…}}` or two equations on one display line overflow at 360 px; card `legend` items need "=" in every item; pins on a labelled point cover the label, so put the pin a little along the line.
 - 2026-12-15 · Class 9 Maths ch-12 (Quadrilaterals, iemh204, Part II, 34 pages): a theorem-heavy chapter reads best as one question, **what must we check and what comes free?**, with each converse proved by running the forward proof backwards (same triangles, different test) and saying so out loud.
 - One quantity in three places worked again: the half-turn about a side's midpoint carries the tiling figure, a Sheets famous problem and Sallows' 2014 median pieces; the pushed pinned grid opens the chapter and returns as the living graph (diagonals equal only at 90°: the carpenter's check).
 - Build slips: `ng-steps` needs `data-step="1"` on the base drawing too; `ng-fill` cells must be whole `[[…]]` (put the prompt in the left cell); a dictionary `short` over 90 characters fails the whole letter file and floods the log with "not in m.json" errors, so read the first non-link error.

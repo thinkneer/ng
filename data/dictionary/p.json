@@ -40,6 +40,28 @@
    ]
   },
   {
+   "id": "pair-of-linear-equations",
+   "word": "pair of linear equations",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAIR uv LIN-ee-ur i-KWAY-zhunz",
+   "short": "two linear equations in the same two unknowns",
+   "senses": [
+    {
+     "meaning": "Two linear equations in the same two variables, such as x + y = 31 and x − y = 7. A solution satisfies both at once.",
+     "example": "3x + 2y = 90 and x + 4y = 80 form a pair whose solution is (20, 15).",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "substitution-method",
+    "elimination-method"
+   ]
+  },
+  {
    "id": "palette",
    "word": "palette",
    "kind": "word",
@@ -143,6 +165,28 @@
    ],
    "related": [
     "slope"
+   ]
+  },
+  {
+   "id": "parallel-lines",
+   "word": "parallel lines",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PA-ruh-lel LYNZ",
+   "short": "lines in a plane that never meet",
+   "senses": [
+    {
+     "meaning": "Lines in the same plane that never meet. Lines with equal slopes and different intercepts are parallel, so their pair of equations has no solution.",
+     "example": "y = 2x + 3 and y = 2x − 5 are parallel lines.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "intersecting-lines",
+    "coincident-lines"
    ]
   },
   {
@@ -1021,6 +1065,27 @@
     "plies",
     "plied",
     "plying"
+   ]
+  },
+  {
+   "id": "point-of-intersection",
+   "word": "point of intersection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "POYNT uv in-tur-SEK-shun",
+   "short": "the point where two lines cross",
+   "senses": [
+    {
+     "meaning": "The point where two lines cross. Its coordinates satisfy both equations, so it is the solution of the pair.",
+     "example": "3x + 2y = 90 and x + 4y = 80 have point of intersection (20, 15).",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "intersecting-lines"
    ]
   },
   {

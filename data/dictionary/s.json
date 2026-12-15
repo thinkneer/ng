@@ -193,6 +193,27 @@
    ]
   },
   {
+   "id": "satisfy",
+   "word": "satisfy",
+   "kind": "term",
+   "pos": "verb",
+   "say": "SAT-is-fye",
+   "short": "to make an equation true when put in place of the unknowns",
+   "senses": [
+    {
+     "meaning": "Values satisfy an equation when putting them in place of the unknowns makes both sides equal.",
+     "example": "x = 2, y = 0 satisfies 3x − 2y = 6; x = 1, y = 1 does not.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "solution-of-an-equation"
+   ]
+  },
+  {
    "id": "saturated-solution",
    "word": "saturated solution",
    "kind": "term",
@@ -1084,6 +1105,28 @@
    ]
   },
   {
+   "id": "slope-intercept-form",
+   "word": "slope-intercept form",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SLOPE IN-tur-sept FORM",
+   "short": "the form y = mx + d, showing slope m and y-intercept d",
+   "senses": [
+    {
+     "meaning": "Writing a line as y = mx + d, so the slope m and the y-intercept d can be read straight off.",
+     "example": "4x + 2y − 6 = 0 in slope-intercept form is y = −2x + 3.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "slope",
+    "y-intercept"
+   ]
+  },
+  {
    "id": "slump",
    "word": "slump",
    "kind": "word",
@@ -1248,6 +1291,28 @@
    "related": [
     "solvent",
     "concentration"
+   ]
+  },
+  {
+   "id": "solution-of-an-equation",
+   "word": "solution (of an equation)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "suh-LOO-shun",
+   "short": "values that make both sides of an equation equal",
+   "senses": [
+    {
+     "meaning": "Values of the unknowns that make an equation true. For an equation in x and y, a solution is an ordered pair (x, y).",
+     "example": "(5, 2) is a solution of 2x + 5y = 20, because 10 + 10 = 20.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "satisfy",
+    "ordered-pair"
    ]
   },
   {
@@ -1674,6 +1739,27 @@
    ]
   },
   {
+   "id": "standard-form",
+   "word": "standard form",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAN-durd FORM",
+   "short": "the layout ax + by + c = 0 of a linear equation",
+   "senses": [
+    {
+     "meaning": "The way of writing a linear equation in two variables with every term on one side: ax + by + c = 0.",
+     "example": "y = 2x − 5 in standard form is 2x − y − 5 = 0, with a = 2, b = −1, c = −5.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "linear-equation-in-two-variables"
+   ]
+  },
+  {
    "id": "standing-ovation",
    "word": "standing ovation",
    "kind": "phrase",
@@ -1999,6 +2085,28 @@
    "related": [
     "event",
     "sample-space"
+   ]
+  },
+  {
+   "id": "substitution-method",
+   "word": "substitution method",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sub-sti-TOO-shun METH-ud",
+   "short": "solving a pair by putting one unknown, in terms of the other, into the other equation",
+   "senses": [
+    {
+     "meaning": "A way to solve a pair of equations: write one unknown in terms of the other from one equation, put that into the other equation, and solve.",
+     "example": "From x + 4y = 80, x = 80 − 4y; put it into 3x + 2y = 90.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "elimination-method",
+    "pair-of-linear-equations"
    ]
   },
   {

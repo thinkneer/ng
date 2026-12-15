@@ -597,12 +597,121 @@
                       "number": 13,
                       "title": "Two Variables, One Line",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II Algebra: 20 marks shared with ch-02, ch-04 and ch-08 (CBSE 2026-27); word problems framed as a pair and solved (3–5 marks), the ratio test (1–3 marks), graphical solution (4–5 marks) and slope (1–2 marks) are favourites (estimate)",
+                      "summary": "ax + by + c = 0 · solutions as ordered pairs · the graph is a line · slope as rise over run · y = mx + d · pairs of equations · substitution and elimination · one, none or infinitely many solutions · graphical method",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "numerical": 6,
+                        "figure": 5,
+                        "steps": 2,
+                        "draw": 2,
+                        "graph": 2,
+                        "explain": 3,
+                        "derive": 1,
+                        "mnemonic": 4
+                      },
+                      "words": 3889,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh205",
+                        "pages": [
+                          1,
+                          38
+                        ],
+                        "start_at": "In Chapter 2 of Ganita",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari",
+                          "Two Variables, One Line"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "In Chapter 2 of Ganita",
+                            "notes": "Two unknowns, one bill"
+                          },
+                          {
+                            "at": "13.1.1 Standard Form of",
+                            "notes": "The standard form ax + by + c = 0"
+                          },
+                          {
+                            "at": "13.2 Solution of Linear",
+                            "notes": "A solution is an ordered pair"
+                          },
+                          {
+                            "at": "13.2.2 Geometric Visualisation of",
+                            "notes": "Every solution is a point on a line"
+                          },
+                          {
+                            "at": "Exercise Set 13.2",
+                            "notes": "Same line, many equations"
+                          },
+                          {
+                            "at": "13.3 Slope-intercept form",
+                            "notes": "Slope: rise over run"
+                          },
+                          {
+                            "at": "13.3.2 Slope-Intercept Form",
+                            "notes": "The same slope everywhere, and why m is the slope"
+                          },
+                          {
+                            "at": "Let us further explore",
+                            "notes": "Four kinds of slope"
+                          },
+                          {
+                            "at": "13.4. Pair of Linear",
+                            "notes": "Two facts, two equations"
+                          },
+                          {
+                            "at": "13.5 Finding Solutions to",
+                            "notes": "The substitution method"
+                          },
+                          {
+                            "at": "Elimination Method",
+                            "notes": "The elimination method"
+                          },
+                          {
+                            "at": "Consider the linear equations",
+                            "notes": "One solution, none, or infinitely many?"
+                          },
+                          {
+                            "at": "13.6 Graphical Method for",
+                            "notes": "Seeing the answer: two lines on one graph"
+                          },
+                          {
+                            "at": "End - of",
+                            "notes": "Lines at work: plans, tanks and robots"
+                          },
+                          {
+                            "at": "At a certain time, Jacob",
+                            "notes": "Going further (enrichment, not assessed)"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 8
                     }
                   ]
                 },
@@ -1450,10 +1559,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 12,
-                "mustknow": 12,
-                "formulas": 12,
-                "questions": 12,
+                "notes": 13,
+                "mustknow": 13,
+                "formulas": 13,
+                "questions": 13,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -4936,7 +5045,7 @@
                       "words": 1989,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 8
                     },
                     {
                       "id": "ch-14",
@@ -7061,7 +7170,7 @@
                       "words": 2277,
                       "read_minutes": 7,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 8
                     }
                   ]
                 }

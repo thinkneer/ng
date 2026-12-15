@@ -451,6 +451,83 @@
    "prompt": "The integral for part of a region comes out as −2. What do you add to the area?"
   }
  ],
+ "maths/ch-13": [
+  {
+   "id": "hoy-vux",
+   "title": "Horizontal or vertical?",
+   "trick": "**HOY VUX**",
+   "meaning": [
+    "**H**orizontal line: slope **0**, equation **y** = k.",
+    "**V**ertical line: slope **U**ndefined, equation **x** = k."
+   ],
+   "prompt": "What are the slope and the equation of a horizontal line, and of a vertical line?"
+  },
+  {
+   "id": "match-cancel-solve-check",
+   "title": "Elimination in order",
+   "trick": "**M**ake **C**hai, **S**ip **S**lowly, **C**heck",
+   "meaning": [
+    "**M**ultiply to match one coefficient, **C**ancel by adding or subtracting, **S**olve for the other unknown, **S**ubstitute back, **C**heck in both equations."
+   ],
+   "prompt": "What are the five steps of the elimination method?"
+  },
+  {
+   "id": "ratio-rule",
+   "title": "Reading the three ratios",
+   "trick": "**Differ → one. All equal → all. Only c differs → none.**",
+   "meaning": [
+    "$\\tfrac{a_1}{a_2}\\ne\\tfrac{b_1}{b_2}$: one solution. All three equal: every point of the line. First two equal but not the third: no solution."
+   ],
+   "prompt": "How do the ratios a₁/a₂, b₁/b₂, c₁/c₂ tell you how many solutions a pair has?"
+  },
+  {
+   "id": "hoy-vux-recall",
+   "title": "Horizontal and vertical lines",
+   "trick": "**HOY VUX**",
+   "meaning": [
+    "Horizontal: slope 0, y = k. Vertical: slope undefined, x = k."
+   ],
+   "prompt": "Give the slope and equation type of horizontal and vertical lines."
+  },
+  {
+   "id": "mode-before-after",
+   "title": "The three frequencies in the mode formula",
+   "trick": "**0 before, 1 the winner, 2 after**",
+   "meaning": [
+    "$f_1$ is the highest frequency (the winner). $f_0$ is the class just **before** it, $f_2$ the class just **after** it. Top: winner − before. Bottom: twice the winner − before − after."
+   ],
+   "prompt": "In the mode formula, what are f0, f1 and f2?"
+  },
+  {
+   "id": "empirical-three-one-two",
+   "title": "The empirical formula",
+   "trick": "**3 Medians = 1 Mode + 2 Means**",
+   "meaning": [
+    "Say it like a recipe: **3** medians make **1** mode and **2** means. Given any two of the measures, the third follows from it."
+   ],
+   "prompt": "Write the empirical relationship between mean, median and mode."
+  },
+  {
+   "id": "given-goes-down",
+   "title": "Which event goes in the denominator?",
+   "trick": "**Given goes down**",
+   "meaning": [
+    "In $P(E\\mid F)$ the event after the bar is the one that is known; it goes **down** into the denominator: $\\dfrac{P(E\\cap F)}{P(F)}$.",
+    "So $P(E\\mid F)$ and $P(F\\mid E)$ have different denominators and are different numbers in general."
+   ],
+   "prompt": "In P(E | F), which probability is in the denominator?"
+  },
+  {
+   "id": "my-path-over-all-paths",
+   "title": "Bayes' theorem on a tree",
+   "trick": "**My path ÷ all paths**",
+   "meaning": [
+    "Multiply along each branch that ends in the observed result.",
+    "Bayes' answer = (the path through the cause asked about) ÷ (the sum of all those paths)."
+   ],
+   "prompt": "On a probability tree, what is Bayes' theorem in four words?"
+  }
+ ],
  "maths/ch-01": [
   {
    "id": "write-a-c",
@@ -2366,46 +2443,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-13": [
-  {
-   "id": "mode-before-after",
-   "title": "The three frequencies in the mode formula",
-   "trick": "**0 before, 1 the winner, 2 after**",
-   "meaning": [
-    "$f_1$ is the highest frequency (the winner). $f_0$ is the class just **before** it, $f_2$ the class just **after** it. Top: winner − before. Bottom: twice the winner − before − after."
-   ],
-   "prompt": "In the mode formula, what are f0, f1 and f2?"
-  },
-  {
-   "id": "empirical-three-one-two",
-   "title": "The empirical formula",
-   "trick": "**3 Medians = 1 Mode + 2 Means**",
-   "meaning": [
-    "Say it like a recipe: **3** medians make **1** mode and **2** means. Given any two of the measures, the third follows from it."
-   ],
-   "prompt": "Write the empirical relationship between mean, median and mode."
-  },
-  {
-   "id": "given-goes-down",
-   "title": "Which event goes in the denominator?",
-   "trick": "**Given goes down**",
-   "meaning": [
-    "In $P(E\\mid F)$ the event after the bar is the one that is known; it goes **down** into the denominator: $\\dfrac{P(E\\cap F)}{P(F)}$.",
-    "So $P(E\\mid F)$ and $P(F\\mid E)$ have different denominators and are different numbers in general."
-   ],
-   "prompt": "In P(E | F), which probability is in the denominator?"
-  },
-  {
-   "id": "my-path-over-all-paths",
-   "title": "Bayes' theorem on a tree",
-   "trick": "**My path ÷ all paths**",
-   "meaning": [
-    "Multiply along each branch that ends in the observed result.",
-    "Bayes' answer = (the path through the cause asked about) ÷ (the sum of all those paths)."
-   ],
-   "prompt": "On a probability tree, what is Bayes' theorem in four words?"
   }
  ],
  "maths/ch-14": [
