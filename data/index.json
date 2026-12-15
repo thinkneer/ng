@@ -1093,6 +1093,7 @@
                         "fill": 8,
                         "figure": 7,
                         "draw": 3,
+                        "video": 2,
                         "numerical": 5,
                         "explain": 3,
                         "derive": 2,
@@ -3357,11 +3358,166 @@
                       "number": 10,
                       "title": "Oceans and Life",
                       "unit": "geo",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Geography (placeholder 20 marks, shared by Ch 2, 3, 10, 11); maritime zones, spring and neap tides, ocean-floor features and the tsunami warning system are likely 3- and 5-mark questions (estimate)",
+                      "summary": "Ocean relief · waves and coasts · tsunamis · spring and neap tides · tides at ports · ocean currents · cyclone warnings and GEMINI · tsunami early warning · marine resources · blue economy · maritime zones · UNCLOS, COLREGs, MARPOL",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 5,
+                        "figure": 5,
+                        "draw": 3,
+                        "mnemonic": 7,
+                        "fill": 7,
+                        "numerical": 4,
+                        "steps": 2,
+                        "compare": 1,
+                        "graph": 1,
+                        "video": 2
+                      },
+                      "words": 5381,
+                      "read_minutes": 20,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest201",
+                        "pages": [
+                          1,
+                          19
+                        ],
+                        "start_at": "In earlier grades, you learnt",
+                        "end_before": "Before we move on",
+                        "skip": [
+                          {
+                            "from": "Continental",
+                            "to": "Fig. 1.2. Submarine relief"
+                          },
+                          {
+                            "from": "Important submarine relief features",
+                            "to": "Movement of Ocean Water"
+                          },
+                          {
+                            "from": "Direction of travel",
+                            "to": "Fig. 1.3. Anatomy of waves"
+                          },
+                          {
+                            "from": "The top of the",
+                            "to": "Fig. 1.4. Landform features"
+                          },
+                          {
+                            "from": "High-water",
+                            "to": "Fig. 1.6. Levels of spring"
+                          },
+                          {
+                            "from": "Detection",
+                            "to": "Fig. 1.15. Functioning of the"
+                          },
+                          {
+                            "from": "6 Tide gauges",
+                            "to": "Fig. 1.16. The different"
+                          },
+                          {
+                            "from": "Living Resources",
+                            "to": "Fig. 1.17. Classification of marine"
+                          },
+                          {
+                            "from": "Food and Livelihood:",
+                            "to": "The sacred śhaṅkha (conch)"
+                          },
+                          {
+                            "from": "The World Bank",
+                            "to": "Fig. 1.19. The role of"
+                          },
+                          {
+                            "from": "The high seas",
+                            "to": "Fig. 1.20. Maritime zones"
+                          }
+                        ],
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 Part 2",
+                          "1 – Oceans",
+                          "and Life"
+                        ],
+                        "sections": [
+                          {
+                            "at": "In earlier grades, you learnt",
+                            "notes": "The ocean and us"
+                          },
+                          {
+                            "at": "Ocean Relief",
+                            "notes": "The hidden land under the sea"
+                          },
+                          {
+                            "at": "Looking at Fig. 1.2",
+                            "notes": "Why the shape of the floor matters"
+                          },
+                          {
+                            "at": "When the surface of the",
+                            "notes": "Waves: the anatomy"
+                          },
+                          {
+                            "at": "Waves are often called coastal",
+                            "notes": "Waves build and break coasts"
+                          },
+                          {
+                            "at": "Tides are the rhythmic rise",
+                            "notes": "Tides: spring and neap"
+                          },
+                          {
+                            "at": "High tides are important for",
+                            "notes": "Tides at work: ports, fishing and energy"
+                          },
+                          {
+                            "at": "Ocean Currents",
+                            "notes": "Ocean currents: rivers in the sea"
+                          },
+                          {
+                            "at": "Cyclones and Tsunamis",
+                            "notes": "Cyclones and how India warns"
+                          },
+                          {
+                            "at": "On 26 December 2004, the",
+                            "notes": "Tsunamis: from 2004 to a warning in minutes"
+                          },
+                          {
+                            "at": "Marine Resources and Their",
+                            "notes": "The ocean's riches"
+                          },
+                          {
+                            "at": "Blue Economy is the Future:",
+                            "notes": "The blue economy"
+                          },
+                          {
+                            "at": "Maritime Zones",
+                            "notes": "Maritime zones: who owns the sea?"
+                          },
+                          {
+                            "at": "International Maritime Rules and",
+                            "notes": "Rules of the sea"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-11",
@@ -4536,10 +4692,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 9,
-                "mustknow": 9,
-                "formulas": 9,
-                "questions": 9,
+                "notes": 10,
+                "mustknow": 10,
+                "formulas": 10,
+                "questions": 10,
                 "chapters": 15
               },
               "exam_mode": "built"

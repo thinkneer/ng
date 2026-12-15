@@ -154,6 +154,14 @@ part: 145.0, 95.0 | E | The midpoint of both diagonals.
 
 **(c)** Let the diagonals meet at E. Using (a), △AED ≅ △CEB (ASA), so EA = EC and EB = ED: E is the midpoint of both.
 
+```ng-video
+id: watch-diagonals-bisect
+title: Proof: Diagonals of a parallelogram bisect each other | Quadrilaterals | Geometry | Khan Academy
+youtube: https://www.youtube.com/watch?v=TErJ-Yr67BI
+channel: Khan Academy
+note: Afterwards, draw a parallelogram, mark the four small triangles at the diagonals' crossing and write which two are congruent, and by which rule.
+```
+
 ```ng-numerical
 id: parallelogram-angles
 title: All four angles from one
@@ -184,6 +192,14 @@ Compare the proof of (a): the **same** triangles, a different test (SSS, not ASA
 :::tip Backwards does not always work
 "If x = y then x² = y²" is true, but its converse is false: 3² = (−3)². Every backward step needs its own reason.
 :::
+
+```ng-video
+id: watch-opposite-sides
+title: Proof: Opposite sides of parallelogram congruent | Quadrilaterals | Geometry | Khan Academy
+youtube: https://www.youtube.com/watch?v=LhrGS4-Dd9I
+channel: Khan Academy
+note: Afterwards, write the proof the other way round on paper: start from equal opposite sides and end with "so ABCD is a parallelogram".
+```
 
 ```ng-explain
 id: why-backwards

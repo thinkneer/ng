@@ -79,7 +79,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 social-science ch-10 · 2026-12-15 11:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -129,7 +128,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-07
 - [x] social-science ch-08
 - [x] social-science ch-09
-- [ ] social-science ch-10
+- [x] social-science ch-10
 - [ ] social-science ch-11 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
@@ -248,3 +247,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 08:58 UTC · Class 9 · social-science ch-07 Elections (iest107 from ncert.nic.in, 22 pages) · new chapter: 17 sections, 2 own figures with pins (five players, election ladder; 2 `ng-draw`), 3 `ng-steps`, 5 `ng-numerical`, living cube-rule graph FPTP vs PR (innovation), 3 mnemonics, 3 discovery cards, Sheets (most votes fewer seats; why the quota has +1), 27 questions, 13 cards, 24 new dictionary entries (27 links), 3 timeline events; videos 2 for all + 2 admin, X none found; recipe iest107 17/17 · backfilled Maths ch-04 (2 Khan Academy videos for all) · lessons condensed (run 35) · next: social-science ch-08
 - 2026-12-15 09:56 UTC · Class 9 · social-science ch-08 Building Blocks in Economics: The Problem of Choice (iest108 from ncert.nic.in, 12 pages) · new chapter: 17 sections, PPC + systems figures with pins (2 `ng-draw`), living PPC graph (innovation), 4 `ng-numerical`, 5 mnemonics, 4 discovery cards, Sheets (bowed PPC, comparative advantage), 27 questions, 13 cards, 30 dictionary links (27 new), 3 timeline events, 3 videos + 2 admin-only, no X card found, recipe 16/16 · backfilled Maths ch-05 (4 videos) · next: social-science ch-09 The Price Puzzle; next backfill Maths ch-09
 - 2026-12-15 11:10 UTC · Class 9 · social-science ch-09 The Price Puzzle: What Drives the Market (iest109 from ncert.nic.in, 19 pages) · new chapter: 19 sections, one made-up tomato market carried through (demand, supply, equilibrium figures with pins, 2 `ng-draw`, `ng-steps`), market-lab and shift-vs-movement living graphs (innovation), 8 `ng-numerical`, 3 mnemonics, 3 discovery cards, Sheets (evening tomatoes, water–diamond paradox), 28 questions, 13 cards, 19 new dictionary words (26 links), 3 timeline events, 4 videos + 1 admin, no X post found, recipe 18/18 · backfilled Maths ch-09 (1 Khan Academy video: isosceles both ways; no X) · next: social-science ch-10 Oceans and Life (Part 2, iest201)
+- 2026-12-15 12:50 UTC · Class 9 · social-science ch-10 Oceans and Life (iest201 from ncert.nic.in, Part 2 ch 1, 20 pages) · new chapter: 15 sections, 5 own figures with pins (ocean floor, wave parts, spring vs neap, North Atlantic currents, maritime zones; 3 `ng-draw`), 2 `ng-steps`, tide-window living graph (innovation), 4 `ng-numerical`, 6 mnemonics, 4 discovery cards, Sheets (tsunami of 2004; India's EEZ), 28 questions, 13 cards, 28 dictionary links (24 new), 3 timeline events, 2 videos + 2 admin-only, no X post found, recipe 14/14 · backfilled Maths ch-12 (2 Khan Academy videos) · next: social-science ch-11 Life on Earth (iest202); next backfill Maths ch-13

@@ -76,6 +76,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 34 were folded into Lessons on 15 Dec 2026 (run 35). Next condense at run 43 or 40 lines._
+- 2026-12-15 · Class 9 SST ch-10 (Oceans and Life, iest201, first Part 2 chapter): a geography chapter of facts needed **one physical number to carry it**: tsunami speed √(g·d) made the warning system make sense (jet speed in deep water, about two hours across the Bay of Bengal), so it became the numerical, the Sheets problem and the case.
+- A **tide-window graph** (water depth = mean + half-range × cos, against a flat "depth the ship needs" line) turned the book's VLCC and port paragraphs into something to play with; neap/spring/Khambhat presets show why big ranges matter.
+- **Estimate-then-explain** works for SST: coastline × 200 NM overshoots India's EEZ by about 2×, and the reasons (wiggly coast, neighbours, curves) teach the zones better than the definition.
+- Part 2 recipes: skips only fire when `from` is a single extracted segment (often just the first word, "Continental", "Detection", "High-water"); `items.txt` shows merged lines, so trial and error is needed. Pins: two pins under ~30 units apart overlap on the phone (spring-tide Earth and Moon); drop one.
+- Card mnemonics reusing a wide figure WARN for tiny labels; give a mnemonic card a short `tex` chain instead.
 - 2026-12-15 · Class 9 SST ch-09 (Price Puzzle, iest109): **one made-up market with two linear rules** (demand 100 − P, supply 2P − 20) gave a clean equilibrium (₹40, 60 kg), symmetric shortage and surplus (60 kg each) and a ceiling numerical (shortage 120 − 3K) from the same numbers; carry it into figure, `ng-steps`, Sheets and the case.
 - Graphs drawn by script from the same two rules keep every figure consistent; a live `ng-graph` with demand intercept and supply "cost push" sliders shows shifts better than words. Use `max(0, …)` so demand stops at the axis.
 - The book's exercises needed two ideas it never names: **inferior goods** (for "income always raises demand?") and **along vs shift** (for "petrol doubles, what happens to…"); teach them in a short section, not a footnote.

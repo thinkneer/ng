@@ -1,0 +1,130 @@
+[
+ {
+  "id": "ch10-ocean-floor",
+  "kind": "figure",
+  "title": "The ocean floor",
+  "svg": "ref: notes#ch10-ocean-floor",
+  "back": "Shelf → slope → rise → abyssal plain → seamounts, guyots → mid-ocean ridge → trench.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "ch10-floor-trick",
+  "kind": "mnemonic",
+  "title": "Sailors See Rough Plains, Ridges, Trenches",
+  "back": "Shelf, Slope, Rise, Plain, Ridge, Trench: coast outwards.",
+  "tex": "\\begin{gathered}\\text{Shelf}\\to\\text{Slope}\\\\\\to\\text{Rise}\\to\\text{Plain}\\\\\\to\\text{Ridge}\\to\\text{Trench}\\end{gathered}"
+ },
+ {
+  "id": "ch10-wave-parts",
+  "kind": "figure",
+  "title": "Parts of a wave",
+  "svg": "ref: notes#ch10-wave-parts",
+  "back": "Wavelength: crest to crest. Height: trough to crest. Speed = wavelength ÷ period.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch10-wave-speed-card",
+  "kind": "formula",
+  "title": "Wave speed",
+  "tex": "v=\\dfrac{\\lambda}{T}",
+  "legend": [
+   "v = speed (m/s)",
+   "λ = wavelength (m)",
+   "T = period (s)"
+  ],
+  "back": "A wave moves one wavelength in one period."
+ },
+ {
+  "id": "ch10-coast-card",
+  "kind": "process",
+  "title": "Crack to stump",
+  "tex": "\\begin{gathered}\\text{crack}\\to\\text{cave}\\\\\\to\\text{arch}\\to\\text{stack}\\\\\\to\\text{stump}\\end{gathered}",
+  "back": "Hydraulic action and abrasion wear a headland away step by step; beaches are deposits."
+ },
+ {
+  "id": "ch10-spring-neap",
+  "kind": "figure",
+  "title": "Spring and neap tides",
+  "svg": "ref: notes#ch10-spring-neap",
+  "back": "In line (new/full moon): spring, biggest range. Right angle (quarters): neap, smallest.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "3-mark"
+  ]
+ },
+ {
+  "id": "ch10-spring-vs-neap",
+  "kind": "compare",
+  "title": "Spring vs neap",
+  "svg": "ref: notes#ch10-spring-neap",
+  "back": "Spring: in line, full/new moon, big range. Neap: right angle, quarter moons, small range."
+ },
+ {
+  "id": "ch10-north-atlantic",
+  "kind": "figure",
+  "title": "Gulf Stream and Labrador",
+  "svg": "ref: notes#ch10-north-atlantic",
+  "back": "Warm Gulf Stream keeps Norway ice-free; cold Labrador brings icebergs; they meet at fishing grounds.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch10-currents-trick",
+  "kind": "mnemonic",
+  "title": "We Each Take Salty Showers",
+  "svg": "ref: notes#ch10-north-atlantic",
+  "back": "Winds, Earth's rotation, Temperature, Salinity, Shape of coasts: what drives currents."
+ },
+ {
+  "id": "ch10-tsunami-steps",
+  "kind": "process",
+  "title": "Tsunami warning",
+  "tex": "\\begin{gathered}\\text{Detect}\\to\\text{Confirm}\\\\\\to\\text{Track}\\to\\text{Warn}\\end{gathered}",
+  "back": "Seismometers, sea-floor pressure recorders, tide gauges, then satellite and SMS alerts (ITEWC).",
+  "stars": 2
+ },
+ {
+  "id": "ch10-tsunami-speed",
+  "kind": "formula",
+  "title": "Tsunami speed",
+  "tex": "v\\approx\\sqrt{g\\,d}",
+  "legend": [
+   "g = 9.8 m/s²",
+   "d = depth (m)"
+  ],
+  "back": "About 700 km/h in 4 km of water; slows and grows tall near shore."
+ },
+ {
+  "id": "ch10-maritime-zones",
+  "kind": "figure",
+  "title": "Maritime zones",
+  "svg": "ref: notes#ch10-maritime-zones",
+  "back": "From the baseline: territorial sea 12 NM, contiguous 24 NM, EEZ 200 NM, then high seas.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "ch10-nautical-mile",
+  "kind": "formula",
+  "title": "Nautical mile",
+  "tex": "1\\ \\text{NM}=1852\\ \\text{m}",
+  "legend": [
+   "NM = nautical mile",
+   "knot = 1 NM per hour"
+  ],
+  "back": "One minute of latitude; 200 NM ≈ 370 km."
+ }
+]
