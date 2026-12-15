@@ -80,7 +80,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 social-science ch-13 · 2026-12-15 14:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -133,7 +132,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] social-science ch-10
 - [x] social-science ch-11
 - [x] social-science ch-12
-- [ ] social-science ch-13
+- [x] social-science ch-13
 - [ ] social-science ch-14 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
@@ -256,3 +255,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 13:20 UTC · Class 12 · Priority: english-core reading-case question bank (no NCERT chapter: reading passages are our own) · 3 → 25 Qs: 9 warm-up MCQs on mini datasets (trend words, share, percentage points, fact vs opinion, chart choice, largest change, average, 'marginal', sample limits), 8 two-mark data items (trend, compare, self-selected sample, inference, points vs %, outlier, main finding, correlation), 5 new 10-mark passages with a 3-column table each (cycle lanes, canteen waste, reading survey, urban heat, beach litter; 6 × 1 + 2 × 2, passage inside the stem so papers are self-contained); old case q03 given a script-style top-level answer; notes table cut to 3 columns (0 WARN) · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · next: english-core reading-unseen (3 Qs), then writing-article-report (6)
 - 2026-12-15 13:00 UTC · Class 9 · social-science ch-11 Life on Earth · new chapter: 18 sections, energy-pyramid living graph + tiger and lungs famous problems, 30 questions, 13 cards, 21 new dictionary terms (+3 senses, 25 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards, recipe iest202 17/17 · backfill: maths ch-13 (2 Khan Academy videos; every Class 9 Maths chapter now has videos) · next: social-science ch-12, backfill science ch-01
 - 2026-12-15 14:00 UTC · Class 9 · social-science ch-12 Resistance and Resilience: 1000–1700 CE (iest203 from Drive, Part 2 ch 3, 34 pages) · new chapter: 18 sections, siege-arithmetic idea carried through (fort plan + draw, living siege graph = innovation, numerical, Sheets, la5), 28 questions, 13 cards, 19 new dictionary terms (+1 sense, 24 links), 2 timeline events, 2 videos for everyone, 1 admin-only, 0 X cards; recipe iest203 18/18 · backfilled science ch-01 (1 video for everyone, 1 admin-only) · next: social-science ch-13 Governance and Public Policy (iest204)
+- 2026-12-15 15:10 UTC · Class 9 · social-science ch-13 Governance and Public Policy (iest204 from Drive, Part 2 ch 4, 26 pages) · new chapter: 16 sections, output-vs-outcome idea carried through (sapling survival living graph = innovation, cost-per-tree numerical, Sheets *cheaper plan* + *rat tails of Hanoi*, la5), 28 questions, 14 cards, 22 new dictionary terms (28 links), 3 timeline events, 2 videos for everyone, 0 admin-only, 0 X cards; recipe iest204 16/16 · backfill: science ch-02 (1 video for everyone: Nucleus Medical Media cell structure; 1 admin-only: Amoeba Sisters mitosis) · next: Class 9 social-science ch-14

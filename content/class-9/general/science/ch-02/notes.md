@@ -416,6 +416,14 @@ time: 6
 
 <aside class="side-note"><b>Side note:</b> A mesh of protein fibres, the cytoskeleton, gives eukaryotic cells their shape and acts as tracks for moving materials. Some plant cells also keep non-living stores in the cytoplasm, such as starch grains or crystals; these are called cell inclusions.</aside>
 
+```ng-video
+id: watch-cell-structure
+title: Biology: Cell Structure I Nucleus Medical Media
+youtube: https://www.youtube.com/watch?v=URUJD5NEXC8
+channel: Nucleus Medical Media
+note: Pause after each organelle and say its job aloud. Then close the video and draw an animal cell from memory with eight labelled parts.
+```
+
 ```ng-compare
 id: plant-vs-animal
 title: Plant cell vs animal cell
@@ -709,6 +717,15 @@ A cut heals; hair grows back; you grew from one cell. Cells can only grow to a c
 Errors matter. Faulty mitosis can make cells divide out of control (a tumour) or end up with wrong chromosome numbers. Faulty meiosis can give a gamete an extra or missing chromosome: an extra copy of chromosome 21, for example, causes Down syndrome. It can also cause early pregnancy loss or reduced fertility.
 
 <aside class="side-note"><b>Side note:</b> Arun Kumar Sharma, an Indian botanist, invented simple lab methods for studying plant chromosomes and was honoured with the Shanti Swarup Bhatnagar award and the Padma Bhushan. Today labs also grow cells outside the body in sterile nutrient media (cell culture) to study them and to make vaccines and medicines.</aside>
+
+```ng-video
+id: watch-mitosis
+title: Mitosis: The Amazing Cell Process that Uses Division to Multiply! (Older Video 2016 )
+youtube: https://www.youtube.com/watch?v=f-ldPgEfAHI
+channel: Amoeba Sisters
+audience: admin
+note: It names the stages of mitosis, which go beyond this chapter. Afterwards, draw one cell becoming two and write the chromosome number (46) in each.
+```
 
 ```ng-numerical
 id: division-doubling
