@@ -136,10 +136,10 @@ For the official pattern and a model question, see the CBSE 2026–27 sample pap
 ```ng-fill
 id: article-report-marks
 title: How the 5 marks are split
-cols: Component | Marks | Article checks | Report checks
-row: Format | [[1]] | title + by-line | headline + by-line (+ place, date)
-row: Content | [[2]] | [[issue, causes/effects, suggestions, examples]] | [[5 Ws, sequence, numbers, outcome]]
-row: Expression | [[2]] | cohesion, vocabulary, 120–150 words | past tense, passive, 120–150 words
+cols: Part (marks) | Article checks | Report checks
+row: Format (1) | title + by-line | [[headline + by-line (+ place, date)]]
+row: Content (2) | [[issue, causes and effects, suggestions, examples]] | [[5 Ws, sequence, numbers, outcome]]
+row: Expression (2) | cohesion, vocabulary, 120–150 words | [[past tense, passive, 120–150 words]]
 ```
 
 **In one breath:** format 1, content 2, expression 2; margin outline first, then three paragraphs of about 45 words.

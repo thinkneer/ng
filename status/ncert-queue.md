@@ -36,7 +36,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] (bank full) chemistry ch-02 (21 Qs)
 - [x] english-core reading-case (3 → 25 Qs)
 - [x] english-core reading-unseen (3 → 25 Qs)
-- [ ] english-core writing-article-report (6 Qs)
+- [x] english-core writing-article-report (6 → 25 Qs)
 - [ ] english-core: other chapters under 10 questions (writing-invitation 6, writing-letter 6, writing-notice 6, then the 8-question texts), one per run, lowest first
 
 ## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
@@ -82,7 +82,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- Class 12 english-core writing-article-report · 2026-12-15 20:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -270,3 +269,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 18:01 UTC · B · Class 9 social-science ch-01/02 quality pass · ch-01 deepened to the book (6 → 11 sections: change and continuity, Geography, History sources with the book's examples, Political Science, Economics, the road ahead), quick check in every section, `You need from earlier`, 25 dictionary links, questions 17 → 26, cards 11 → 13, sheets (Which pump? · How old is the hearth?), 2 discovery cards; ch-02 gaps filled (energy source, plate speed + living drift graph, Ring of Fire, India's quake risk and drill, Varāhamihira side note, Sindhu-Sarasvatī water work, Kallanai, delta uses, dust storms, disaster table), quick checks in all 9 sections, 20 dictionary links, questions 20 → 27, cards 13 → 14, sheets (Atlantic · thin crust); 36 new dictionary entries + 4 senses; 4 timeline events; recipes iest101 10/10, iest102 8/8; videos 2 + 3 for all (ch-01 Vox John Snow, SciAm carbon dating; ch-02 Earthquakes 101, MinuteEarth rivers, NatGeo glaciers), 0 X cards (none credible) · backfill science ch-06 (2 for all + 1 admin) · next: hindi setup + ch-01
 - 2026-12-15 19:00 UTC · Class 9 · hindi setup + ch-01 दो बैलों की कथा · Hindi live (subject.json, provisional R1/R2 pattern, timeline.json with 5 events), ch-01 in Hindi: 15 sections, 25 questions, 9 cards, 19 new dictionary entries (2 great lines), 2 NCERT videos for everyone, 0 X cards, recipe ihga101 (pages + drops only: pdf.js garbles the Ganga font); content-check gains the Hindi answer-script words · backfill: science ch-07 (2 Khan Academy videos for everyone + CrashCourse #9 admin-only, no X) · timeline picture still missing (Wikimedia 429) · next: hindi ch-02
 - 2026-12-15 20:30 UTC · B · Class 9 hindi ch-02 क्या लिखूँ? (ihga102 from Drive) · new chapter in Hindi: 15 sections (हैट-खूँटी figure, समय के दो ढोल figure + ng-draw, सुधार-चक्र steps, निबंध के छह क़दम, समास and उपसर्ग-प्रत्यय-लोकोक्ति), innovation = a science-of-sound section (ng-numerical, inverse square), 25 questions, 10 cards, 20 new dictionary entries (+3 hindi senses), 3 timeline events + the subject's first picture (Montaigne lithograph, PD); videos 2 (1 for all, 1 admin), X 0; recipe pages 2–6 + end_before; backfill science ch-09 (3 videos: 2 for all, 1 admin) · next: Class 9 hindi ch-03 संवादहीन
+- 2026-12-15 21:10 UTC · Class 12 · Priority: english-core writing-article-report question bank (no NCERT chapter: writing skills) · 6 → 25 Qs: 7 warm-up MCQs, 5 two-mark script-style items (report voice, headline + opening, hooks, letter features, conclusion), 7 full 5-mark tasks (4 articles incl. verbal input and both-sides, 3 reports: blood donation camp, city flood, debate), model bodies 126–143 words; old q03–q06 rewritten in script style, q01–q02 hints; marks table 3 columns, 3 recall fronts, 1 card back · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-invitation (6 Qs)

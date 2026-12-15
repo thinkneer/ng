@@ -86,6 +86,10 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 42 were folded into Lessons on 15 Dec 2026 (run 43). Next condense at run 51 or 40 lines._
+- 2026-12-15 · Class 12 English Core article/report bank: a writing-skills bank works as a **ladder of the parts of the answer**: MCQs on each format decision (title, by-line, hook, voice), 2-mark items that write one part (headline + opening, two hooks, a conclusion, fix a draft), then full tasks.
+- Vary the full tasks the way the board does: one plain article, one with **verbal input notes** (every note used, in sentences), one **both-sides** article, and reports for a school magazine and as a staff reporter.
+- Count the model's **body words with a script** (title and by-line excluded) and assert 120–150; two old answers sat right at 150 once underline tags were stripped.
+- Old English answers need the script shell (length line, `<u>`, one `<mark>`, checklist, Marks are lost for) wrapped round the existing composition: split on `<br>`, keep the text, add tags by exact phrase.
 - 2026-12-15 · Class 9 Hindi ch-02 क्या लिखूँ? (ihga102 from Drive, 15 pages): an **essay about writing an essay** clicks when its turns become steps (फ़रमाइश → नियम → मानटेन → ख़ुसरो → एक निबंध) and one four-beat mnemonic (हैट टाँगो, नियम तोलो, मन की बोलो, दो को जोड़ो). Draw the hinge idea: "दूरी समय की भी होती है" as a time-line figure is what joins the two topics.
 - A literary essay still takes a number: the drum's loudness falls with distance squared (ng-numerical) and air eats high pitches (MinuteEarth). It makes the proverb *true*, not just pretty, and gave the run its innovation.
 - Irony must be named in the notes: "मैं हूँ मास्टर" and the long-sentence advice are व्यंग्य, not the author's view; a tip box saves students from writing the opposite.
