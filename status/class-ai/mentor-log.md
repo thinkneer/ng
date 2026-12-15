@@ -14,4 +14,4 @@ Format:
 (none yet)
 
 ## Entries
-(none yet: Chapter 1's mentor check is waiting for his answers)
+(none yet: the mentor checks of Chapter 1 and Chapter 2 are waiting for his answers)

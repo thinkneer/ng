@@ -1,0 +1,142 @@
+[
+ {
+  "id": "inner-product",
+  "kind": "formula",
+  "title": "The inner product",
+  "tex": "\\begin{gathered}\\mathbf a\\cdot\\mathbf b=\\sum_i a_ib_i\\\\ \\lVert\\mathbf a\\rVert=\\sqrt{\\mathbf a\\cdot\\mathbf a}\\end{gathered}",
+  "legend": [
+   "\\mathbf a\\cdot\\mathbf b = sum of matching products",
+   "\\lVert\\mathbf a\\rVert = length"
+  ],
+  "back": "One operation gives length (with itself), angle (divided by both lengths) and shadow (with a unit vector).",
+  "stars": 3
+ },
+ {
+  "id": "cosine-similarity",
+  "kind": "formula",
+  "title": "Cosine similarity",
+  "tex": "\\cos\\theta=\\dfrac{\\mathbf a\\cdot\\mathbf b}{\\lVert\\mathbf a\\rVert\\lVert\\mathbf b\\rVert}",
+  "legend": [
+   "\\theta = angle between a and b"
+  ],
+  "back": "1 same direction, 0 orthogonal, −1 opposite. Blind to length, so a long document is not favoured.",
+  "stars": 3
+ },
+ {
+  "id": "cauchy-schwarz",
+  "kind": "formula",
+  "title": "Cauchy–Schwarz inequality",
+  "tex": "\\lvert\\mathbf a\\cdot\\mathbf b\\rvert\\le\\lVert\\mathbf a\\rVert\\lVert\\mathbf b\\rVert",
+  "legend": [
+   "equality = a and b parallel"
+  ],
+  "back": "Proof: $0\\le\\lVert\\mathbf a-t\\mathbf b\\rVert^2$ at the best $t$. It is what makes angles exist in 768 dimensions.",
+  "stars": 3
+ },
+ {
+  "id": "shadow-trick",
+  "kind": "mnemonic",
+  "title": "Cauchy–Schwarz in one picture",
+  "tex": "\\text{shadow}\\le\\text{stick}",
+  "back": "A shadow is never longer than the stick casting it; equal only when the stick lies along the ground (parallel vectors).",
+  "stars": 2
+ },
+ {
+  "id": "projection",
+  "kind": "figure",
+  "title": "Projection onto a line",
+  "svg": "ref: notes#c02-projection",
+  "back": "$\\operatorname{proj}_{\\mathbf b}\\mathbf a=\\frac{\\mathbf a\\cdot\\mathbf b}{\\mathbf b\\cdot\\mathbf b}\\mathbf b$. The leftover is orthogonal to $\\mathbf b$: what $\\mathbf b$ cannot explain.",
+  "stars": 3
+ },
+ {
+  "id": "gram-schmidt",
+  "kind": "process",
+  "title": "Gram–Schmidt",
+  "svg": "ref: notes#c02-gram-schmidt",
+  "back": "Normalise the first; from each next vector subtract its shadows on the finished ones; normalise. Use the modified form or QR in code.",
+  "stars": 2
+ },
+ {
+  "id": "correlation-cosine",
+  "kind": "formula",
+  "title": "Correlation is a cosine",
+  "tex": "r=\\cos(\\mathbf x-\\bar x,\\ \\mathbf y-\\bar y)",
+  "legend": [
+   "\\bar x = mean of x"
+  ],
+  "back": "Centre both columns, then take the cosine. $\\lvert r\\rvert\\le1$ is Cauchy–Schwarz.",
+  "stars": 2
+ },
+ {
+  "id": "unit-distance",
+  "kind": "formula",
+  "title": "Distance between unit vectors",
+  "tex": "\\lVert\\mathbf a-\\mathbf b\\rVert^2=2-2\\cos\\theta",
+  "legend": [
+   "\\lVert\\mathbf a\\rVert = \\lVert\\mathbf b\\rVert = 1"
+  ],
+  "back": "For unit vectors, ranking by cosine and by distance gives the same order.",
+  "stars": 2
+ },
+ {
+  "id": "distributional",
+  "kind": "event",
+  "title": "The distributional hypothesis (Harris, 1954)",
+  "tex": "\\text{meaning}\\approx\\text{company kept}",
+  "back": "Describe a word by counts of its neighbours. In the chapter's plant-room corpus, chiller's nearest word was coil: both 'cool'.",
+  "stars": 2
+ },
+ {
+  "id": "ppmi",
+  "kind": "formula",
+  "title": "Positive pointwise mutual information",
+  "tex": "\\max\\!\\left(0,\\ \\log\\dfrac{p(w,c)}{p(w)\\,p(c)}\\right)",
+  "legend": [
+   "p(w,c) = how often w and c co-occur"
+  ],
+  "back": "Keeps only co-occurrences above chance; down-weights 'the'. Fan–heat fell from 0.71 to 0.18.",
+  "stars": 2
+ },
+ {
+  "id": "random-directions",
+  "kind": "formula",
+  "title": "Random directions are nearly orthogonal",
+  "tex": "\\mathbb E[\\cos^2\\theta]=\\dfrac1d",
+  "legend": [
+   "d = dimension"
+  ],
+  "back": "At $d=768$: $\\lvert\\cos\\rvert\\approx0.036$, angle within about 2° of 90°.",
+  "stars": 3
+ },
+ {
+  "id": "norm-shell",
+  "kind": "formula",
+  "title": "Gaussian points live on a shell",
+  "tex": "\\lVert\\mathbf x\\rVert\\approx\\sqrt d\\pm0.71",
+  "legend": [
+   "\\mathbf x = independent N(0,1) parts"
+  ],
+  "back": "Mean of $\\lVert\\mathbf x\\rVert^2$ is $d$, variance $2d$. Distances concentrate too: far/near was 1.08 at $d=3000$.",
+  "stars": 2
+ },
+ {
+  "id": "attention-scale",
+  "kind": "formula",
+  "title": "Why attention divides by √d",
+  "tex": "\\operatorname{Var}(\\mathbf q\\cdot\\mathbf k)=d",
+  "legend": [
+   "q, k = unit-variance parts"
+  ],
+  "back": "At $d=64$ scores spread by 8 and the softmax saturates ($e^8\\approx2981$). Divide by $\\sqrt d$ for unit spread.",
+  "stars": 3
+ },
+ {
+  "id": "strangers",
+  "kind": "mnemonic",
+  "title": "High-dimensional crowds",
+  "tex": "\\text{everyone is a stranger}",
+  "back": "Random high-dimensional vectors are almost orthogonal and almost equally far apart; real data is useful because it is not random.",
+  "stars": 2
+ }
+]

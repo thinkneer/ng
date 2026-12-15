@@ -1,0 +1,640 @@
+[
+  {
+    "id": "pai-2-q01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Intuition",
+    "stem": "What is the cosine similarity between $(1,2,3)$ and $(2,4,6)$, and what does it tell you?",
+    "options": [
+      "0.5: they are half alike.",
+      "1: they point in exactly the same direction, whatever their lengths.",
+      "2: the second is twice the first.",
+      "0: they are different vectors."
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The second vector is $2\\times$ the first, so the angle is 0 and $\\cos\\theta=28/(\\sqrt{14}\\sqrt{56})=28/28=1$. Cosine ignores length, which is why it suits documents of different sizes; (c) confuses a ratio of lengths with a similarity.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Mathematics",
+    "stem": "For vectors $\\mathbf a,\\mathbf b$, when is $\\lVert\\mathbf a+\\mathbf b\\rVert^2=\\lVert\\mathbf a\\rVert^2+\\lVert\\mathbf b\\rVert^2$?",
+    "options": [
+      "Always.",
+      "Exactly when $\\mathbf a\\cdot\\mathbf b=0$.",
+      "Exactly when $\\lVert\\mathbf a\\rVert=\\lVert\\mathbf b\\rVert$.",
+      "Only in two dimensions."
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Expanding, $\\lVert\\mathbf a+\\mathbf b\\rVert^2=\\lVert\\mathbf a\\rVert^2+2\\,\\mathbf a\\cdot\\mathbf b+\\lVert\\mathbf b\\rVert^2$. The cross term vanishes exactly when the vectors are orthogonal: Pythagoras, in any dimension and for any inner product.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "The projection of $\\mathbf a=(1,2,2)$ onto the line of $\\mathbf b=(2,1,2)$ is",
+    "options": [
+      "$(2,1,2)$",
+      "$\\tfrac89(2,1,2)$",
+      "$\\tfrac83(2,1,2)$",
+      "$\\tfrac98(1,2,2)$"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $\\mathbf a\\cdot\\mathbf b=2+2+4=8$ and $\\mathbf b\\cdot\\mathbf b=9$, so the projection is $\\frac89\\mathbf b=(1.78,\\,0.89,\\,1.78)$. (c) divides by $\\lVert\\mathbf b\\rVert$ only once: that is the shadow's length, $8/3$, not the vector.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "Two vectors with 10 000 independent standard normal components each. The cosine between them is most likely about",
+    "options": [
+      "$\\pm0.5$",
+      "$\\pm0.1$",
+      "$\\pm0.01$",
+      "exactly 0"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $\\mathbb E[\\cos^2\\theta]=1/d$, so the typical size is $1/\\sqrt{10\\,000}=0.01$: an angle within about $0.6^\\circ$ of $90^\\circ$. It is never exactly 0 for continuous random vectors.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Analysis",
+    "stem": "**Assertion (A):** For unit vectors, ranking candidates by cosine similarity and ranking them by Euclidean distance give the same order.<br>**Reason (R):** For unit vectors, $\\lVert\\mathbf a-\\mathbf b\\rVert^2=2-2\\cos\\theta$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true. R follows from expanding the square with $\\lVert\\mathbf a\\rVert=\\lVert\\mathbf b\\rVert=1$, and since $2-2c$ falls as $c$ rises, larger cosine means smaller distance: exactly A. Without unit length the two rankings can differ.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Research",
+    "stem": "**Assertion (A):** An analogy score computed with the three input words excluded from the answers can overstate how much linear structure word vectors have.<br>**Reason (R):** Without that exclusion, the nearest vector to $\\mathbf b-\\mathbf a+\\mathbf c$ is often $\\mathbf b$ or $\\mathbf c$ itself.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A: if the true nearest neighbour is usually an input word, then forbidding it turns many failures into apparent successes. This is the core of Nissim, van Noord and van der Goot (2020). It does not show there is *no* linear structure, only that the famous test cannot measure how much.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Mathematics",
+    "stem": "Prove the triangle inequality $\\lVert\\mathbf a+\\mathbf b\\rVert\\le\\lVert\\mathbf a\\rVert+\\lVert\\mathbf b\\rVert$ from Cauchy–Schwarz.",
+    "model_answer": "**Approach:** compare the squares; the only difference is the cross term.\n\n$$\\begin{aligned}\\lVert\\mathbf a+\\mathbf b\\rVert^2&=\\lVert\\mathbf a\\rVert^2+2\\,\\mathbf a\\cdot\\mathbf b+\\lVert\\mathbf b\\rVert^2\\\\&\\le\\lVert\\mathbf a\\rVert^2+2\\lVert\\mathbf a\\rVert\\lVert\\mathbf b\\rVert+\\lVert\\mathbf b\\rVert^2\\\\&=(\\lVert\\mathbf a\\rVert+\\lVert\\mathbf b\\rVert)^2\\end{aligned}$$\n\nThe middle step is <mark>Cauchy–Schwarz on the cross term</mark>, $\\mathbf a\\cdot\\mathbf b\\le\\lvert\\mathbf a\\cdot\\mathbf b\\rvert\\le\\lVert\\mathbf a\\rVert\\lVert\\mathbf b\\rVert$. Both sides are non-negative, so take square roots.\n\n**Check:** equality when $\\mathbf a$ and $\\mathbf b$ point the same way, as for collinear arrows.\n\n:::tip A complete answer shows\n- the expansion of the square\n- Cauchy–Schwarz applied to the cross term\n- square roots justified by non-negativity\n:::\n\n**Where people slip:** writing $\\mathbf a\\cdot\\mathbf b=\\lVert\\mathbf a\\rVert\\lVert\\mathbf b\\rVert\\cos\\theta$ in high dimensions as if the angle were already known to exist; that is what Cauchy–Schwarz proves.",
+    "scheme": [
+      {
+        "step": "Square expanded with the cross term",
+        "marks": 1
+      },
+      {
+        "step": "Cauchy–Schwarz bounds the cross term; square roots",
+        "marks": 1
+      }
+    ],
+    "hint": "Square both sides and look at what differs.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Intuition",
+    "stem": "Why do search systems compare documents by cosine rather than by raw dot product of word-count vectors? Give one situation where the raw dot product is the better choice.",
+    "model_answer": "**Approach:** ask what length means for each kind of vector.\n\nA word-count vector's length grows with the **document's length**. The dot product rewards length, so a long manual would look \"similar\" to every query. Cosine divides out both lengths and compares only <mark>direction, which here is topic</mark>.\n\nThe dot product is better when length *carries* information you want: in attention, a larger query or key means a more confident match; in a recommender, a longer item vector can encode popularity on purpose.\n\n**Check:** doubling a document (pasting it twice) changes its dot products but not its cosines.\n\n:::tip A complete answer shows\n- length = document size for counts\n- cosine compares direction only\n- one case where magnitude is meaningful\n:::\n\n**Where people slip:** saying cosine is \"more accurate\". It is a different question, not a better answer.",
+    "scheme": [
+      {
+        "step": "Length tracks document size; cosine removes it",
+        "marks": 1
+      },
+      {
+        "step": "A valid case where magnitude matters",
+        "marks": 1
+      }
+    ],
+    "hint": "What happens to the vector if you paste the same document twice?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Implementation",
+    "stem": "A colleague normalises a matrix of embeddings with `U = X / np.linalg.norm(X)` and ranks neighbours by `U @ U[i]`. The code runs. What is wrong, and how do you fix it?",
+    "model_answer": "**Approach:** check which norm is computed.\n\n`np.linalg.norm(X)` with no axis is **one number**, the norm of the whole matrix. Dividing by it rescales every row by the same factor, so the ranking is still by <mark>raw dot product, not cosine</mark>: long vectors win. Fix: normalise each row,\n\n`U = X / np.linalg.norm(X, axis=1, keepdims=True)`\n\nand test with `np.linalg.norm(U, axis=1)`, which must print all 1s.\n\n**Check:** after the fix `U[i] @ U[i]` is 1 for every `i`.\n\n:::tip A complete answer shows\n- whole-matrix norm instead of row norms\n- effect: ranking by dot product\n- axis=1, keepdims=True, and a test\n:::\n\n**Where people slip:** forgetting `keepdims=True`, which makes the division broadcast along the wrong axis or fail.",
+    "scheme": [
+      {
+        "step": "Whole-matrix norm identified; ranking is by dot product",
+        "marks": 1
+      },
+      {
+        "step": "Row-wise fix with a unit-length test",
+        "marks": 1
+      }
+    ],
+    "hint": "How many numbers does np.linalg.norm(X) return?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q10",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Mathematics",
+    "stem": "Three days give outdoor temperature deviations $x=(-1,0,1)$ and load deviations $y=(-2,1,1)$ (both already centred). Find Pearson's correlation as a cosine.",
+    "model_answer": "**Approach:** for centred columns, Pearson's $r$ is the cosine between them.\n\n**Given:** $\\mathbf x=(-1,0,1)$, $\\mathbf y=(-2,1,1)$, both with mean 0.\n\n**Solution:** $\\mathbf x\\cdot\\mathbf y=2+0+1=3$; $\\lVert\\mathbf x\\rVert=\\sqrt2$, $\\lVert\\mathbf y\\rVert=\\sqrt6$.\n\n$$r=\\frac{3}{\\sqrt2\\sqrt6}=\\frac{3}{\\sqrt{12}}$$\n\n$$\\boxed{r\\approx0.866}$$\n\n**Check:** $\\lvert r\\rvert\\le1$ as Cauchy–Schwarz demands; the angle between the columns is $30^\\circ$.\n\n:::tip A complete answer shows\n- centred columns\n- dot product over both lengths\n- r = 0.866\n:::\n\n**Where people slip:** using uncentred data; then the cosine measures something else (it is inflated by the means).",
+    "scheme": [
+      {
+        "step": "Dot product 3 and norms √2, √6",
+        "marks": 1
+      },
+      {
+        "step": "r ≈ 0.866",
+        "marks": 1
+      }
+    ],
+    "hint": "Correlation of centred data is a cosine.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Mathematics",
+    "stem": "Apply Gram–Schmidt by hand to $\\mathbf v_1=(1,1,0)$, $\\mathbf v_2=(1,0,1)$. Give $\\mathbf q_1,\\mathbf q_2$ and check orthogonality.",
+    "model_answer": "**Approach:** normalise, subtract the shadow, normalise.\n\n**Given:** $\\mathbf v_1=(1,1,0)$, $\\mathbf v_2=(1,0,1)$.\n\n**Solution:**\n\n$$\\mathbf q_1=\\tfrac{1}{\\sqrt2}(1,1,0)$$\n\nShadow of $\\mathbf v_2$: $\\mathbf v_2\\cdot\\mathbf q_1=1/\\sqrt2$, so the shadow is $\\tfrac12(1,1,0)$.\n\n$$\\begin{aligned}\\mathbf u_2&=(1,0,1)-(0.5,0.5,0)\\\\&=(0.5,-0.5,1)\\end{aligned}$$\n\n$\\lVert\\mathbf u_2\\rVert=\\sqrt{1.5}$, so\n\n$$\\boxed{\\mathbf q_2\\approx(0.408,\\,-0.408,\\,0.816)}$$\n\n**Check:** $\\mathbf q_1\\cdot\\mathbf q_2\\propto0.5-0.5+0=0$ and $\\lVert\\mathbf q_2\\rVert=1$; it matches the second column of the chapter's NumPy run.\n\n:::tip A complete answer shows\n- q1 normalised\n- shadow (0.5, 0.5, 0) subtracted\n- q2 normalised, with an orthogonality check\n:::\n\n**Where people slip:** subtracting $(\\mathbf v_2\\cdot\\mathbf v_1)\\mathbf v_1$ with the *unnormalised* $\\mathbf v_1$: that removes twice the shadow.",
+    "scheme": [
+      {
+        "step": "q1 = (1,1,0)/√2",
+        "marks": 1
+      },
+      {
+        "step": "u2 = (0.5, −0.5, 1)",
+        "marks": 1
+      },
+      {
+        "step": "q2 normalised and checked orthogonal",
+        "marks": 1
+      }
+    ],
+    "hint": "Subtract only the part of v2 that lies along q1.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Analysis",
+    "stem": "Show that for a random unit vector $\\mathbf u$ in $\\mathbb R^d$ and a fixed unit $\\mathbf v$, $\\mathbb E[(\\mathbf u\\cdot\\mathbf v)^2]=1/d$. What is the typical angle between two random 768-dimensional embeddings?",
+    "model_answer": "**Approach:** symmetry, then one equation.\n\n**Model:** rotate coordinates so $\\mathbf v=\\mathbf e_1$ (a random direction stays random). Then $\\mathbf u\\cdot\\mathbf v=u_1$.\n\n**Solution:** by symmetry every $\\mathbb E[u_i^2]$ is equal, and $\\sum_iu_i^2=1$ always, so\n\n$$d\\,\\mathbb E[u_1^2]=1\\Rightarrow\\mathbb E[u_1^2]=\\frac1d$$\n\nAt $d=768$: typical $\\lvert\\cos\\theta\\rvert=1/\\sqrt{768}=0.0361$, an angle of\n\n$$\\boxed{90^\\circ\\pm\\text{about }2.07^\\circ}$$\n\n**Check:** the chapter's experiment measured $\\text{sd}(\\cos)\\sqrt d$ between 0.98 and 1.03 for $d$ from 3 to 3000.\n\n:::tip A complete answer shows\n- rotation to e1\n- equal expectations summing to 1\n- 0.036, about 2° from 90°\n:::\n\n**Where people slip:** concluding that the vectors are *exactly* orthogonal; they are nearly so, and in a large collection some pairs are much less so.",
+    "scheme": [
+      {
+        "step": "Reduce to one coordinate by rotation",
+        "marks": 1
+      },
+      {
+        "step": "Symmetry gives 1/d",
+        "marks": 1
+      },
+      {
+        "step": "0.036, about 2° from 90°",
+        "marks": 1
+      }
+    ],
+    "hint": "What do the squares of all the components of a unit vector add up to?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Implementation",
+    "stem": "Project $\\mathbf y=(1,2,3)$ onto the plane spanned by $(1,1,0)$ and $(1,0,1)$, using the orthonormal $\\mathbf q_1,\\mathbf q_2$ of Problem 11. Check the result, and state the two properties that make $P=QQ^\\top$ a projection.",
+    "model_answer": "**Approach:** with an orthonormal basis, the projection is a sum of shadows: $P\\mathbf y=\\sum(\\mathbf y\\cdot\\mathbf q_i)\\mathbf q_i$.\n\n**Solution:** $\\mathbf y\\cdot\\mathbf q_1=3/\\sqrt2$, giving $(1.5,1.5,0)$. $\\mathbf y\\cdot\\mathbf q_2=2.5/\\sqrt{1.5}$, giving $\\frac{2.5}{1.5}(0.5,-0.5,1)=(0.833,-0.833,1.667)$.\n\n$$\\boxed{P\\mathbf y\\approx(2.333,\\,0.667,\\,1.667)}$$\n\n**Check:** the residual $(-1.333,1.333,1.333)$ is orthogonal to both spanning vectors: $-1.333+1.333=0$ each time.\n\nProperties: $P^2=P$ (projecting twice changes nothing, since $Q^\\top Q=I$) and $P^\\top=P$ (symmetric, so the leftover is orthogonal). In NumPy: `P = Q[:, :2] @ Q[:, :2].T`, then `np.allclose(P @ P, P)`.\n\n:::tip A complete answer shows\n- two shadows added\n- residual checked orthogonal to both vectors\n- P² = P and Pᵀ = P\n:::\n\n**Where people slip:** projecting onto the original non-orthogonal vectors one at a time and adding; that double-counts their overlap.",
+    "scheme": [
+      {
+        "step": "Shadows on q1 and q2 added",
+        "marks": 1
+      },
+      {
+        "step": "Result (2.333, 0.667, 1.667) with residual check",
+        "marks": 1
+      },
+      {
+        "step": "P² = P and Pᵀ = P stated",
+        "marks": 1
+      }
+    ],
+    "hint": "Orthonormal basis: no system to solve, only dot products.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q14",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Analysis",
+    "stem": "Attention scores are $\\mathbf q\\cdot\\mathbf k$ where $\\mathbf q,\\mathbf k$ have $d=64$ independent components of mean 0 and variance 1. Find the spread of the scores, explain what goes wrong in the softmax, and show how dividing by $\\sqrt d$ fixes it.",
+    "model_answer": "**Approach:** variance of a sum of independent products.\n\n**Solution:** each $q_ik_i$ has mean 0 and variance $\\mathbb E[q_i^2]\\mathbb E[k_i^2]=1$. Sum of 64 independent terms:\n\n$$\\operatorname{Var}(\\mathbf q\\cdot\\mathbf k)=d=64,\\quad\\text{spread }8$$\n\nTwo keys whose scores differ by 8 get softmax weights in the ratio $e^8\\approx2981$: one key takes 99.97 % of the attention. The softmax is saturated, so its gradient with respect to the scores is nearly zero and learning stalls. Dividing by $\\sqrt d=8$ gives\n\n$$\\boxed{\\operatorname{Var}\\!\\left(\\tfrac{\\mathbf q\\cdot\\mathbf k}{\\sqrt d}\\right)=1}$$\n\nwhatever $d$ is.\n\n**Check:** the chapter's run measured $\\text{sd}(\\cos)\\sqrt d\\approx1$; multiply by $\\lVert\\mathbf q\\rVert\\lVert\\mathbf k\\rVert\\approx d$ and the raw dot product has spread about $\\sqrt d$. ✓\n\n:::tip A complete answer shows\n- variance d, spread 8\n- saturated softmax, e⁸ ≈ 2981\n- vanishing gradients\n- divide by √d\n:::\n\n**Where people slip:** dividing by $d$; that shrinks the spread to $1/\\sqrt d$ and makes attention nearly uniform.",
+    "scheme": [
+      {
+        "step": "Variance d = 64, spread 8",
+        "marks": 1
+      },
+      {
+        "step": "Softmax saturates; gradients vanish",
+        "marks": 1
+      },
+      {
+        "step": "Divide by √d for unit variance",
+        "marks": 1
+      }
+    ],
+    "hint": "Add up the variances of 64 independent products.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q15",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "First principles: Cauchy–Schwarz from one quadratic",
+    "stem": "(a) Prove Cauchy–Schwarz for any inner product $\\langle\\cdot,\\cdot\\rangle$, using only symmetry, linearity and positivity, with its equality case. (b) Apply it to functions with $\\langle f,g\\rangle=\\int_0^1f(t)g(t)\\,dt$ to show $\\left(\\int_0^1f\\right)^2\\le\\int_0^1f^2$. (c) A fan's airflow over an hour has mean 10 m³/s. What is the least possible mean of its square, and when is it reached?",
+    "model_answer": "**Approach:** one non-negative quadratic in $t$; then choose the right pair of vectors.\n\n**(a)** For any $t$: $0\\le\\langle\\mathbf a-t\\mathbf b,\\mathbf a-t\\mathbf b\\rangle=\\lVert\\mathbf a\\rVert^2-2t\\langle\\mathbf a,\\mathbf b\\rangle+t^2\\lVert\\mathbf b\\rVert^2$. A quadratic in $t$ that is never negative has discriminant $\\le0$:\n\n$$4\\langle\\mathbf a,\\mathbf b\\rangle^2-4\\lVert\\mathbf a\\rVert^2\\lVert\\mathbf b\\rVert^2\\le0$$\n\nEquality means the quadratic touches zero, so $\\mathbf a-t\\mathbf b=\\mathbf 0$ for some $t$ (positivity): the vectors are parallel.\n\n**(b)** Take $g=1$: $\\langle f,1\\rangle=\\int f$ and $\\lVert1\\rVert^2=1$, so\n\n$$\\left(\\int_0^1f\\right)^2\\le\\int_0^1f^2\\cdot1$$\n\n**(c)** With time scaled to $[0,1]$: mean of the square $\\ge$ (mean)$^2$:\n\n$$\\boxed{\\overline{Q^2}\\ge100\\ (\\text{m}^3/\\text{s})^2}$$\n\nreached only when $Q$ is a multiple of the constant function: a perfectly steady flow. Any fluctuation adds its variance: $\\overline{Q^2}=\\bar Q^2+\\operatorname{Var}Q$.\n\n**Check:** $Q$ = 5 for half the hour and 15 for the other half: mean 10, mean square $(25+225)/2=125>100$. ✓\n\n:::tip A complete answer shows\n- the quadratic and its discriminant\n- equality iff parallel, using positivity\n- the choice g = 1\n- 100, reached by constant flow, with the variance link\n:::\n\n**Where people slip:** assuming $\\mathbf b\\ne\\mathbf 0$ silently (handle it: both sides are 0), and in (c) forgetting that the bound is the variance identity in disguise.\n\n**Going further:** fan power grows roughly like the cube of airflow. Use the same idea (Jensen's inequality, Chapter 6) to say whether a fluctuating flow with the same mean costs more or less power than a steady one.",
+    "scheme": [
+      {
+        "step": "Non-negative quadratic in t",
+        "marks": 1
+      },
+      {
+        "step": "Discriminant ≤ 0 gives the inequality",
+        "marks": 1
+      },
+      {
+        "step": "Equality iff parallel (positivity used)",
+        "marks": 1
+      },
+      {
+        "step": "Function version with g = 1",
+        "marks": 1
+      },
+      {
+        "step": "Mean square ≥ 100, steady flow; variance identity",
+        "marks": 1
+      }
+    ],
+    "hint": "For (b), which simple function g turns ⟨f, g⟩ into the mean of f?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q16",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "First principles: why high-dimensional points live on a shell",
+    "stem": "Let $\\mathbf x\\in\\mathbb R^d$ have independent standard normal components. (a) Find the mean and variance of $\\lVert\\mathbf x\\rVert^2$. (b) Deduce that $\\lVert\\mathbf x\\rVert\\approx\\sqrt d$ with a spread near $1/\\sqrt2$, for large $d$. (c) For two independent such points, find the typical distance between them at $d=3000$. (d) Explain why this makes nearest-neighbour search on random data meaningless, using the chapter's farthest/nearest column.",
+    "model_answer": "**Approach:** a sum of $d$ independent squares; then a first-order expansion of the square root.\n\n**(a)** For a standard normal $z$: $\\mathbb E z^2=1$, $\\mathbb E z^4=3$, so $\\operatorname{Var}z^2=2$. Summing $d$ independent terms:\n\n$$\\mathbb E\\lVert\\mathbf x\\rVert^2=d,\\qquad\\operatorname{Var}\\lVert\\mathbf x\\rVert^2=2d$$\n\n**(b)** Write $\\lVert\\mathbf x\\rVert^2=d+\\delta$ with $\\delta$ of size $\\sqrt{2d}$. Then $\\lVert\\mathbf x\\rVert=\\sqrt d\\sqrt{1+\\delta/d}\\approx\\sqrt d+\\frac{\\delta}{2\\sqrt d}$, so\n\n$$\\text{sd}\\lVert\\mathbf x\\rVert\\approx\\frac{\\sqrt{2d}}{2\\sqrt d}=\\frac1{\\sqrt2}\\approx0.707$$\n\nThe length grows like $\\sqrt d$ but its spread does not grow: a thin shell. (The run measured 0.654 to 0.709.)\n\n**(c)** $\\mathbf x-\\mathbf y$ has independent components of variance 2, so $\\lVert\\mathbf x-\\mathbf y\\rVert\\approx\\sqrt{2d}$:\n\n$$\\boxed{\\sqrt{6000}\\approx77.5}$$\n\nwith the same $O(1)$ spread.\n\n**(d)** If every distance is $77.5\\pm$ about 1, the nearest and farthest of 1 999 neighbours differ by a few per cent: the run's ratio was 1.08 at $d=3000$ against 35.5 at $d=3$. \"Nearest\" then reflects noise, not structure. Real data escapes this only because it lies near a low-dimensional set.\n\n**Check:** relative spread of the norm $=0.707/\\sqrt{3000}\\approx1.3\\,\\%$, consistent with the measured mean norm $/\\sqrt d=0.999$.\n\n:::tip A complete answer shows\n- mean d, variance 2d\n- the square-root expansion giving 1/√2\n- √(2d) ≈ 77.5 at d = 3000\n- the far/near ratio tending to 1 and why real data differs\n:::\n\n**Where people slip:** saying the norm's spread grows with $d$; it is the *square* of the norm whose spread grows.\n\n**Going further:** the shell's thickness does not depend on $d$, but its radius does. What does that do to the \"volume near the centre\" of a Gaussian, and why does sampling from a language model at low temperature avoid the shell (Chapter 26)?",
+    "scheme": [
+      {
+        "step": "E‖x‖² = d",
+        "marks": 1
+      },
+      {
+        "step": "Var‖x‖² = 2d (Var z² = 2)",
+        "marks": 1
+      },
+      {
+        "step": "Spread of ‖x‖ ≈ 1/√2 by expansion",
+        "marks": 1
+      },
+      {
+        "step": "Distance ≈ √(2d) ≈ 77.5",
+        "marks": 1
+      },
+      {
+        "step": "Far/near → 1; structure needed",
+        "marks": 1
+      }
+    ],
+    "hint": "For a standard normal z, E z⁴ = 3.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q17",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Implementation",
+    "topic": "Gram–Schmidt that loses orthogonality",
+    "stem": "Take the columns of $A=\\begin{pmatrix}1&1&1\\\\ \\varepsilon&0&0\\\\ 0&\\varepsilon&0\\\\ 0&0&\\varepsilon\\end{pmatrix}$ with $\\varepsilon=10^{-8}$. (a) Run classical Gram–Schmidt (project the *original* $\\mathbf v_k$) and modified Gram–Schmidt (project the *updated* vector) in NumPy, and report the largest entry of $\\lvert Q^\\top Q-I\\rvert$ for each. (b) Explain where the classical version goes wrong. (c) Say what library routine you would use instead and why.",
+    "model_answer": "**Approach:** the two methods differ only in which vector is projected; rounding makes them differ in practice.\n\n**(a)** Our run (float64):\n\n$$\\text{classical: }\\max\\lvert Q^\\top Q-I\\rvert=0.5$$\n\n$$\\text{modified: }\\max\\lvert Q^\\top Q-I\\rvert\\approx7\\times10^{-9}$$\n\nIn the classical result $\\mathbf q_2\\cdot\\mathbf q_3=0.5$: a <mark>60° angle where 90° was promised</mark>.\n\n**(b)** $1+\\varepsilon^2$ rounds to 1 in float64, so the columns look identical apart from tiny parts. The classical method computes the shadows of $\\mathbf v_3$ on $\\mathbf q_1$ and $\\mathbf q_2$ from the original $\\mathbf v_3$; the small rounding error left after removing $\\mathbf q_1$ is never projected out again, and after division by a tiny norm it becomes a large error. The modified version projects the *current* vector, so each subtraction also removes the error the previous one left. (Laplace's early form was the modified one; Rice showed the difference numerically in 1966 and Björck proved bounds in 1967.)\n\n**(c)** `np.linalg.qr(A)`, which uses Householder reflections: orthogonal to machine precision regardless of conditioning, and the standard way to solve least squares stably.\n\n**Check:** for well-separated columns both methods agree to $10^{-15}$; the failure needs near-dependence.\n\n:::tip A complete answer shows\n- 0.5 vs about 7e-9\n- the rounding of 1 + ε²\n- why projecting the updated vector repairs it\n- Householder QR as the professional choice\n:::\n\n**Where people slip:** checking only $\\lVert\\mathbf q_k\\rVert=1$; normalisation always works, orthogonality is what fails.\n\n**Going further:** run classical Gram–Schmidt twice in a row (\"reorthogonalisation\"). Predict the result first, then measure it.",
+    "scheme": [
+      {
+        "step": "Both versions coded; classical error 0.5",
+        "marks": 1
+      },
+      {
+        "step": "Modified error ≈ 7e-9",
+        "marks": 1
+      },
+      {
+        "step": "1 + ε² rounds to 1: near-dependence",
+        "marks": 1
+      },
+      {
+        "step": "Why updated projections remove leftover error",
+        "marks": 1
+      },
+      {
+        "step": "Householder QR recommended",
+        "marks": 1
+      }
+    ],
+    "hint": "Compute q2·q3 for each version, not only their norms.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q18",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Analysis",
+    "topic": "The embedding search that always returns the same words",
+    "stem": "Embeddings are $\\mathbf a+\\mathbf m$, $\\mathbf b+\\mathbf m$, … where the word-specific parts $\\mathbf a,\\mathbf b$ are independent with $\\lVert\\mathbf a\\rVert^2\\approx\\lVert\\mathbf b\\rVert^2\\approx d$ and nearly orthogonal, and $\\mathbf m$ is a shared component with $\\lVert\\mathbf m\\rVert^2=\\mu d$, nearly orthogonal to them. (a) Show $\\cos(\\mathbf a+\\mathbf m,\\mathbf b+\\mathbf m)\\approx\\mu/(1+\\mu)$. (b) Evaluate it for $\\mu=3$, and check against a NumPy run at $d=300$. (c) Explain the symptom 'same five words for every query'. (d) Give the fix and one risk of it.",
+    "model_answer": "**Approach:** expand both inner products and drop the near-zero cross terms.\n\n**(a)** $(\\mathbf a+\\mathbf m)\\cdot(\\mathbf b+\\mathbf m)=\\mathbf a\\cdot\\mathbf b+\\mathbf a\\cdot\\mathbf m+\\mathbf m\\cdot\\mathbf b+\\lVert\\mathbf m\\rVert^2\\approx\\mu d$. Each norm squared is $\\approx d+\\mu d$. So\n\n$$\\cos\\approx\\frac{\\mu d}{(1+\\mu)d}=\\frac{\\mu}{1+\\mu}$$\n\n**(b)** $\\mu=3$:\n\n$$\\boxed{\\cos\\approx0.75}$$\n\nOur run at $d=300$: $-0.044$ without $\\mathbf m$, $0.741$ with it, $-0.044$ again after subtracting $\\mathbf m$.\n\n**(c)** Every pair now has cosine near 0.75, so the differences that carry meaning (around $\\pm1/\\sqrt d$) are tiny beside it. Words whose specific part happens to be short, or that lean slightly along $\\mathbf m$, beat everything for every query: the same handful of \"hub\" words come first.\n\n**(d)** Centre: subtract the mean embedding (an estimate of $\\mathbf m$) before normalising. Risk: if the mean carries real information (say, all words in a technical corpus share a domain direction), removing it throws that away; check retrieval quality before and after.\n\n**Check:** with $\\mu=0$ the formula gives 0, the random-vector result of this chapter. ✓\n\n:::tip A complete answer shows\n- expansion with the cross terms dropped\n- μ/(1 + μ) = 0.75 and a measured check\n- hubs explained by a shared offset\n- centring, with its risk\n:::\n\n**Where people slip:** blaming the dimension or the model size; the cause is one shared direction.\n\n**Going further:** trained embeddings are often found to share a few dominant directions, not one. How would you find and remove the top few (Chapter 4 gives the tool)?",
+    "scheme": [
+      {
+        "step": "Expansion: numerator ≈ μd",
+        "marks": 1
+      },
+      {
+        "step": "Norms ≈ (1 + μ)d; cos ≈ μ/(1 + μ)",
+        "marks": 1
+      },
+      {
+        "step": "0.75 and numerical check",
+        "marks": 1
+      },
+      {
+        "step": "Hubs explained",
+        "marks": 1
+      },
+      {
+        "step": "Centring and its risk",
+        "marks": 1
+      }
+    ],
+    "hint": "Write out (a + m)·(b + m) term by term.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q19",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Research",
+    "topic": "Reading the analogy results critically",
+    "stem": "Mikolov and colleagues (2013) report analogy accuracy for word vectors; Nissim, van Noord and van der Goot (2020) argue the evaluation inflates it. (a) State precisely what the analogy test computes. (b) Name two hidden assumptions in it. (c) Design a control experiment that separates real linear structure from the exclusion artefact. (d) Say what result would convince you that a 'gender direction' exists, and what would not.",
+    "model_answer": "**Approach:** read the method, not the headline.\n\n**(a)** Given $a:b::c:?$, compute $\\mathbf b-\\mathbf a+\\mathbf c$ and return the vocabulary word with the highest cosine to it, **excluding** $a$, $b$ and $c$. Score = fraction of answers that match the expected word.\n\n**(b)** (1) That the right answer is unique and different from the inputs, so excluding inputs is harmless. (2) That nearest-neighbour by cosine in the whole vocabulary measures a relation, while hubs and frequency effects (Problem 18) also move neighbours.\n\n**(c)** Controls: run the test without exclusion and report how often $b$ or $c$ wins; compare with a baseline that ignores the offset (\"return the nearest neighbour of $c$ alone, excluding $c$\"); repeat with random offsets of the same length in place of $\\mathbf b-\\mathbf a$. Linear structure is real only to the extent the true offset beats these baselines.\n\n**(d)** Convincing: offsets $\\mathbf b_i-\\mathbf a_i$ over many held-out pairs point in a consistent direction (high mutual cosine), and moving along it changes predictions in a controlled test. Not convincing: a few hand-picked analogies, or accuracy that vanishes without exclusion.\n\n**Check:** each control has a result that would falsify the strong claim.\n\n:::tip A complete answer shows\n- the exact computation, including exclusion\n- two assumptions\n- baselines: no exclusion, offset-free, random offset\n- a falsifiable criterion\n:::\n\n**Where people slip:** calling the 2013 result \"wrong\". The vectors were useful; the analogy score measured less than it seemed.\n\n**Going further:** read Levy and Goldberg (2014) and ask whether PPMI count vectors pass your controls as well as word2vec does.",
+    "scheme": [
+      {
+        "step": "Exact computation with exclusion",
+        "marks": 1
+      },
+      {
+        "step": "Two hidden assumptions",
+        "marks": 1
+      },
+      {
+        "step": "Control without exclusion",
+        "marks": 1
+      },
+      {
+        "step": "Offset-free or random-offset baseline",
+        "marks": 1
+      },
+      {
+        "step": "Falsifiable criterion for a direction",
+        "marks": 1
+      }
+    ],
+    "hint": "What would a method that ignores b − a entirely score?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q20",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Original thinking",
+    "topic": "Is vowel-ness a direction?",
+    "stem": "Using the character vectors of `dragon/company.py`, design an experiment to test whether 'being a vowel' is represented by a single direction. (a) Define the direction from data. (b) Say how you test it on characters not used to define it. (c) Name a confound. (d) State a result that would refute the idea.",
+    "model_answer": "**Approach:** a claim about a direction must predict something about vectors not used to find it.\n\n**(a)** Split the vowels and consonants into two halves. On the first half, take $\\mathbf v=\\text{mean(vowel vectors)}-\\text{mean(consonant vectors)}$, normalised.\n\n**(b)** On the held-out half, score each character by its projection on $\\mathbf v$. If vowel-ness is a direction, held-out vowels score above held-out consonants with a clear gap (for example, every vowel above every consonant). Compare with the same procedure on 1 000 random splits into two arbitrary groups of the same sizes: the real split must beat almost all of them.\n\n**(c)** Confound: frequency. Vowels are common, and common characters have smoother count vectors. Repeat with frequency-matched consonants, or use PPMI vectors.\n\n**(d)** Refutation: held-out vowels do not separate from consonants better than random groups do, or the separation disappears after frequency matching.\n\n**Check:** the test has a stated chance level and a held-out set, so it can fail.\n\n:::tip A complete answer shows\n- a direction defined on training characters only\n- held-out test with a random-group baseline\n- frequency as a confound and a control\n- a refuting result stated in advance\n:::\n\n**Where people slip:** defining the direction and testing it on the same characters; any two groups then separate.\n\n**Going further:** with only five vowels the held-out set is tiny. What would you need from a larger vocabulary, and how would you run the same test on whole words?",
+    "scheme": [
+      {
+        "step": "Direction defined from a training split",
+        "marks": 1
+      },
+      {
+        "step": "Held-out test",
+        "marks": 1
+      },
+      {
+        "step": "Random-group baseline",
+        "marks": 1
+      },
+      {
+        "step": "Frequency confound and control",
+        "marks": 1
+      },
+      {
+        "step": "Refutation stated in advance",
+        "marks": 1
+      }
+    ],
+    "hint": "A direction that fits the data it came from proves nothing.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q21",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Mathematics",
+    "topic": "First principles: how many dimensions do you need?",
+    "stem": "A common form of the Johnson–Lindenstrauss lemma: $n$ points can be mapped by a random linear map into $k\\ge\\dfrac{4\\ln n}{\\varepsilon^2/2-\\varepsilon^3/3}$ dimensions with every pairwise distance preserved within a factor $1\\pm\\varepsilon$. (a) Evaluate $k$ for $n=1000$, $\\varepsilon=0.1$. (b) In our run, 200 random points in 10 000 dimensions were projected by a Gaussian matrix scaled by $1/\\sqrt k$; the ratio new/old distance ranged over $[0.651,1.402]$ at $k=50$, $[0.867,1.125]$ at $k=500$ and $[0.940,1.061]$ at $k=2000$. Explain the trend. (c) Why is the scaling $1/\\sqrt k$? (d) What does the bound not depend on, and why is that remarkable?",
+    "model_answer": "**Approach:** plug in, then explain with concentration of norms.\n\n**(a)** $\\ln1000=6.908$; denominator $0.005-0.000333=0.004667$:\n\n$$\\boxed{k\\ge5921}$$\n\n**(b)** Each projected squared distance is a sum of $k$ independent squared Gaussian terms, so its relative spread falls like $\\sqrt{2/k}$, and that of the distance itself like half of it, $1/\\sqrt{2k}$: about 0.10, 0.032 and 0.016 for $k=50,500,2000$. The extremes over 19 900 pairs sit about four spreads out, matching the measured ranges shrinking toward 1. (The bound in (a) is a worst-case guarantee; for these 200 points $k=2000$ already gives about $\\pm6\\,\\%$.)\n\n**(c)** A row $\\mathbf r$ of the map with $N(0,1)$ entries gives $\\mathbb E(\\mathbf r\\cdot\\mathbf x)^2=\\lVert\\mathbf x\\rVert^2$; summing $k$ rows gives $k\\lVert\\mathbf x\\rVert^2$, so divide by $\\sqrt k$ to keep lengths right on average.\n\n**(d)** It does not depend on the original dimension (10 000 or $10^9$), only on the number of points and the tolerance. Distances among $n$ points need only about $\\log n$ dimensions.\n\n**Check:** at $k=500$, $1/\\sqrt{1000}=0.032$; the measured range of about $\\pm12\\,\\%$ is four spreads, as expected for the worst of 19 900 pairs (the largest of $2\\times10^4$ normal draws is near four standard deviations).\n\n:::tip A complete answer shows\n- k ≈ 5921\n- spread ∝ 1/√(2k) explaining the ranges\n- why 1/√k\n- independence from the original dimension\n:::\n\n**Where people slip:** reading the bound as the dimension you *need*; it is a sufficient worst-case size, often pessimistic.\n\n**Going further:** embedding vectors of a retrieval system are often shrunk this way. What do you lose that distances alone do not show?",
+    "scheme": [
+      {
+        "step": "k ≈ 5921",
+        "marks": 1
+      },
+      {
+        "step": "Relative spread of distance ∝ 1/√(2k)",
+        "marks": 1
+      },
+      {
+        "step": "Trend in measured ranges explained",
+        "marks": 1
+      },
+      {
+        "step": "1/√k from E(r·x)² = ‖x‖²",
+        "marks": 1
+      },
+      {
+        "step": "No dependence on original dimension",
+        "marks": 1
+      }
+    ],
+    "hint": "A projected squared length is a sum of k independent squared Gaussians.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q22",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Implementation",
+    "topic": "The company your characters keep",
+    "stem": "*`dragon/company.py` describes each character by counts of what follows and precedes it, normalises each row and compares by cosine.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: what is one row of the matrix M before normalisation, and how long is it for a vocabulary of V characters?",
+        "marks": 1,
+        "model_answer": "The counts of every character that follows this one, then the counts of every character that precedes it: $2V$ numbers."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: name two things this representation ignores.",
+        "marks": 1,
+        "model_answer": "Anything beyond one position on each side (no wider context), and order within the context (what comes two steps later). It also lets very common neighbours such as the space dominate."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: two characters have count rows (4, 0, 2, 0, 1, 3) and (2, 1, 1, 0, 0, 2). Find their cosine.",
+        "marks": 1,
+        "model_answer": "Dot product $8+0+2+0+0+6=16$; norms $\\sqrt{30}$ and $\\sqrt{10}$; $\\cos=16/\\sqrt{300}=0.924$."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: you remove the normalisation line. What changes in the neighbour lists and why?",
+        "marks": 1,
+        "model_answer": "The scores become raw dot products, which grow with frequency: the most common characters (space, e, t) become everyone's nearest neighbours, as in Problem 18."
+      }
+    ],
+    "model_answer": "**Approach:** a character is described by the company it keeps; cosine compares companies regardless of how often each character occurs.\n\n**(i) Model:** a row of $2V$ counts: followers, then predecessors.\n\n**(ii) Assumptions:** one step of context only; frequent neighbours dominate the counts.\n\n**(iii) Work it out:**\n\n$$\\cos=\\frac{16}{\\sqrt{30}\\sqrt{10}}$$\n\n$$\\boxed{\\cos\\approx0.924}$$\n\n**(iv) What if:** without normalisation the ranking is by dot product, so <mark>frequency beats similarity</mark> and common characters crowd every list.\n\n**Check:** the cosine lies in $[0,1]$ because counts are non-negative.\n\n:::tip A complete answer shows\n- 2V counts per row\n- two ignored features\n- cos ≈ 0.924\n- why normalisation matters\n:::\n\n**Where people slip:** forgetting that count vectors are all in the positive corner, so cosines never go negative and typical values are high; compare neighbours by rank, not by raw value.\n\n**Going further:** apply PPMI to `C` before stacking and see whether the families get sharper on your corpus.",
+    "hint": "Cosine needs the dot product and both lengths.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q23",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Analysis",
+    "topic": "Fan vibration: a spectrum is a set of projections",
+    "stem": "*A vibration sensor on a fan bearing gives 8 samples per shaft revolution: $x_n=3\\sin(2\\pi n/8)+\\cos(2\\pi\\cdot2n/8)$, $n=0,\\dots,7$.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: with $\\mathbf s_1=(\\sin(2\\pi n/8))_n$ and $\\mathbf c_2=(\\cos(4\\pi n/8))_n$, show that $\\mathbf s_1\\cdot\\mathbf c_2=0$ and $\\mathbf s_1\\cdot\\mathbf s_1=\\mathbf c_2\\cdot\\mathbf c_2=4$.",
+        "marks": 1,
+        "model_answer": "$\\mathbf s_1=(0,.71,1,.71,0,-.71,-1,-.71)$ and $\\mathbf c_2=(1,0,-1,0,1,0,-1,0)$: the products $0,0,-1,0,0,0,1,0$ sum to 0; squares sum to 4 each."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what must hold for each amplitude to be read off by one inner product?",
+        "marks": 1,
+        "model_answer": "The basis signals must be orthogonal over the window, which needs a whole number of cycles of each in the 8 samples, and steady amplitudes during it."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: compute $\\mathbf x\\cdot\\mathbf s_1/4$ and $\\mathbf x\\cdot\\mathbf c_2/4$.",
+        "marks": 1,
+        "model_answer": "Our run: $\\mathbf x\\cdot\\mathbf s_1=12$, $\\mathbf x\\cdot\\mathbf c_2=4$, giving amplitudes 3 and 1: exactly the once-per-revolution and twice-per-revolution parts."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: the vibration is at 1.5 cycles per 8 samples. What happens to the projections?",
+        "marks": 1,
+        "model_answer": "No basis signal matches it and it is not orthogonal to the cosines: our run gave shadows 0.71 on the 1-cycle cosine and −0.60 on the 2-cycle cosine, and the energy spread over all bins (13 %, 47 %, 34 %, 4 %, 3 %). This is spectral leakage."
+      }
+    ],
+    "model_answer": "**Approach:** a spectrum is a list of shadows on an orthogonal basis of sines and cosines.\n\n**(i) Model:** $\\mathbf s_1\\cdot\\mathbf c_2=0$; each has squared length 4 ($=N/2$).\n\n**(ii) Assumptions:** whole cycles in the window (orthogonality), steady signal.\n\n**(iii) Work it out:**\n\n$$a_1=\\frac{\\mathbf x\\cdot\\mathbf s_1}{\\mathbf s_1\\cdot\\mathbf s_1}=\\frac{12}{4}=3,\\qquad b_2=\\frac{4}{4}=1$$\n\n$$\\boxed{3\\text{ at }1\\times\\text{ speed},\\ 1\\text{ at }2\\times\\text{ speed}}$$\n\n**(iv) What if:** an off-grid frequency is not orthogonal to the basis, so its energy leaks into several bins (47 % and 34 % in the two nearest): <mark>the shadows overlap because the basis no longer fits</mark>.\n\n**Check:** energy: $\\lVert\\mathbf x\\rVert^2=3^2\\cdot4+1^2\\cdot4=40$, the sum of $x_n^2$. ✓\n\n:::tip A complete answer shows\n- orthogonality computed\n- whole cycles assumed\n- amplitudes 3 and 1\n- leakage explained as loss of orthogonality\n:::\n\n**Where people slip:** dividing by $N$ instead of by $\\mathbf s\\cdot\\mathbf s=N/2$, which halves every amplitude.\n\n**Going further:** a twice-per-revolution peak often points to misalignment, once-per-revolution to imbalance. How would a window function reduce leakage, and what does it cost in resolution?",
+    "hint": "Each amplitude is a shadow: divide the inner product by the basis vector's squared length.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q24",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Original thinking",
+    "topic": "A similarity measure for chiller plants",
+    "stem": "*You want to find, among 200 buildings, those whose chiller plants behave like yours. Each building gives 24 hourly values of kW per ton of cooling for a design day.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write the three candidate measures (dot product, cosine, Euclidean distance) for two such 24-vectors and say what each compares.",
+        "marks": 1,
+        "model_answer": "Dot product: overall level times shape. Cosine: shape only, ignoring a constant factor. Euclidean distance: absolute hour-by-hour differences, level and shape together."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: which measure assumes that a plant using 20 % more energy every hour 'behaves the same'? Is that what you want?",
+        "marks": 1,
+        "model_answer": "Cosine. If you want plants with the same daily pattern (control strategy) whatever their efficiency, yes; if efficiency is the point, no."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: profiles (0.6, 0.6, 0.8, 0.8) and (0.72, 0.72, 0.96, 0.96) over four periods. Give cosine and distance.",
+        "marks": 1,
+        "model_answer": "The second is $1.2\\times$ the first: cosine 1; distance $0.2\\times\\sqrt{0.36+0.36+0.64+0.64}=0.2\\sqrt2=0.283$ kW/ton."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: propose your own measure that compares the shape of the curve and its level separately, and say how you would check it is useful.",
+        "marks": 1,
+        "model_answer": "For example: report the mean (level) and the cosine of the centred profiles (shape, i.e. the correlation) as two numbers, and rank by shape among plants within ±10 % in level. Check by asking whether the top matches share known control strategies more often than random plants."
+      }
+    ],
+    "model_answer": "**Approach:** a similarity measure is a claim about what \"alike\" means; choose it from the question, then test it.\n\n**(i) Model:** dot product mixes level and shape; cosine is shape up to a factor; distance is absolute difference.\n\n**(ii) Assumptions:** cosine treats a uniformly less efficient plant as identical.\n\n**(iii) Work it out:** the second profile is the first times 1.2.\n\n$$\\boxed{\\cos=1,\\quad\\lVert\\Delta\\rVert\\approx0.283\\text{ kW/ton}}$$\n\n**(iv) What if:** split level (mean) from shape (cosine of centred profiles = correlation), and validate against known labels.\n\n**Check:** the correlation of the two profiles is also 1, as expected for an exact rescaling.\n\n:::tip A complete answer shows\n- what each measure compares\n- the scale-blindness of cosine\n- cos = 1, distance ≈ 0.283\n- an own measure with a validation test\n:::\n\n**Where people slip:** picking a measure by habit; the same data gives different \"nearest buildings\" under each.\n\n**Going further:** weather differs between buildings. How would you remove the outdoor-temperature effect before comparing (Chapter 1's regression, then compare residuals)?",
+    "hint": "Is the second profile a multiple of the first?",
+    "chapter": "ch-02"
+  }
+]

@@ -10774,11 +10774,46 @@
                       "number": 2,
                       "title": "Vectors, Inner Products and the Geometry of Meaning",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Part II · The linear algebra of intelligence",
+                      "summary": "Vectors as anything you add and scale · the inner product as length, angle and shadow · Cauchy–Schwarz proved · projection and Gram–Schmidt · word vectors from company and PMI · high dimensions: near-orthogonality, shells, attention's √d · the dragon's character families",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 7,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 3,
+                        "numerical": 3,
+                        "mnemonic": 3,
+                        "derive": 2,
+                        "explain": 3,
+                        "figure": 1,
+                        "draw": 1,
+                        "steps": 1,
+                        "compare": 1,
+                        "graph": 1
+                      },
+                      "words": 4637,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
+                      "cards": 14,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-03",
@@ -11449,10 +11484,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 53
               },
               "exam_mode": "built"
