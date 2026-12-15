@@ -2,6 +2,13 @@
 
 Replace the hydrogens of ammonia with carbon groups and you get amines. They are the organic bases: the lone pair on nitrogen that makes ammonia a base is still there, and almost everything in this chapter is that lone pair at work. It accepts protons (basicity), it attacks electron-poor carbon (nucleophilicity), and when the nitrogen sits on a benzene ring, the ring borrows it. The second half of the chapter is about diazonium salts, which turn an aromatic amine into almost any other benzene derivative.
 
+:::tip You need from earlier
+- **Ammonia as a Lewis base** (Class 11, Equilibrium).
+- **$K_b$ and $pK_b$** (Class 11, Equilibrium).
+- **Resonance in benzene rings** (Class 11, Hydrocarbons).
+- **Haloalkanes and nucleophilic substitution** (Ch 6).
+:::
+
 ## Structure, classes and names
 
 Amines are classed by how many hydrogens of ammonia have been replaced. One replaced gives a **primary** (1°) amine, $\ce{R-NH2}$; two give a **secondary** (2°) amine, $\ce{R2NH}$; three give a **tertiary** (3°) amine, $\ce{R3N}$.
@@ -147,6 +154,14 @@ step: $\dfrac{K_b(\text{X})}{K_b(\text{Y})}=10^{\,\text{p}K_b(\text{Y})-\text{p}
 step: X is about **{{10^(b-a):0}} times** stronger
 ```
 
+```ng-video
+id: watch-amine-basicity
+title: Basicity of Aryl, aromatic amines | Amines | Class 12 | Chemistry | NCERT | Khan Academy
+youtube: https://www.youtube.com/watch?v=1N1zLP21Af8
+channel: Khan Academy India - English
+note: Then explain in three lines why aniline is a weaker base than methylamine, with one resonance structure of aniline.
+```
+
 ```ng-fill
 id: basicity-fill
 title: Arrange by basic strength (in water)
@@ -263,6 +278,14 @@ title: Making 4-bromoaniline: protect, react, deprotect
 step: **Protect:** acetylate aniline with acetic anhydride to give acetanilide; the N lone pair is now shared with C=O.
 step: **React:** brominate acetanilide; the milder –NHCOCH₃ group gives mainly the **para** product.
 step: **Deprotect:** hydrolyse with acid or alkali to free the –NH₂: 4-bromoaniline.
+```
+
+```ng-video
+id: watch-aniline-eas
+title: Worked example: EAS reactions of aniline | Amines | Grade 12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=aShGNDIfpCY
+channel: Khan Academy India - English
+note: Then write how acetylation tames aniline so that only p-bromoaniline forms, as three steps on paper.
 ```
 
 **In one breath:** $\ce{-NH2}$ activates the ring so strongly that bromine water gives the tribromo product and nitration gives mixed products including meta; acetylating to acetanilide tames it. No Friedel–Crafts, because aniline binds $\ce{AlCl3}$.

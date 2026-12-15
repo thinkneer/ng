@@ -2,6 +2,13 @@
 
 Vanilla, cinnamon, the sharpness of vinegar, the sting of an ant: these smells and tastes come from compounds built around the carbonyl group, C=O. This chapter carries the highest marks in organic chemistry, and it looks long, but nearly everything in it follows from one picture: the carbon of C=O is short of electrons, so electron-rich species attack it. Aldehydes and ketones let the attacker *add*. Carboxylic acids have an –OH on the same carbon, which makes them acids and changes what the carbon will do.
 
+:::tip You need from earlier
+- **Polarity of bonds and electronegativity** (Class 11, Chemical Bonding).
+- **Resonance and inductive effect** (Class 11, Organic Chemistry: Some Basic Principles).
+- **Oxidation of alcohols** (Ch 7 Alcohols, Phenols and Ethers).
+- **Acid strength and $pK_a$** (Class 11, Equilibrium).
+:::
+
 ## The carbonyl group
 
 In an **aldehyde** the carbonyl carbon carries at least one hydrogen (R–CHO). In a **ketone** it carries two carbon groups (R–CO–R′). In a **carboxylic acid** it carries an –OH (R–COOH).
@@ -263,6 +270,15 @@ title: Aldol or Cannizzaro?
 trick: **No α-H? No Aldol: Cannizzaro Comes**
 meaning: With α-hydrogen and dilute alkali: aldol. Without α-hydrogen and with concentrated alkali: Cannizzaro (alcohol + acid salt).
 prompt: Benzaldehyde with concentrated NaOH: aldol or Cannizzaro?
+```
+
+```ng-video
+id: watch-aldol
+title: Aldol condensation | Alpha Carbon Chemistry | Organic chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=sjMsyk-rP8I
+channel: Khan Academy Organic Chemistry
+audience: admin
+note: The mechanism here goes beyond what the board asks. Write the aldol and aldol-condensation products of ethanal on paper.
 ```
 
 **In one breath:** α-Hydrogens are acidic because the enolate is resonance-stabilised. With them, dilute alkali gives aldol addition then condensation; without them, concentrated alkali gives Cannizzaro's alcohol plus acid salt.

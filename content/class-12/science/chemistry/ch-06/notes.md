@@ -2,6 +2,13 @@
 
 Replace a hydrogen atom of a hydrocarbon with a halogen and you get one of the most useful families in organic chemistry. Haloalkanes are the starting point for making alcohols, ethers, amines, nitriles and longer carbon chains, because the halogen can be swapped for almost anything. This chapter is the first of five organic chapters, and it introduces ideas you will use in all of them: nucleophiles, leaving groups, carbocations and mechanisms. Learn *why* each reaction goes the way it does here and the later chapters become much lighter.
 
+:::tip You need from earlier
+- **IUPAC naming of organic compounds** (Class 11, Organic Chemistry: Some Basic Principles).
+- **Inductive effect, carbocations and nucleophiles/electrophiles** (Class 11, Organic Chemistry).
+- **Optical isomerism and chirality basics** (Class 11, Organic Chemistry).
+- **Benzene and electrophilic substitution** (Class 11, Hydrocarbons).
+:::
+
 ## Kinds of halides and the C–X bond
 
 In a **haloalkane** (alkyl halide, R–X) the halogen is attached to an sp$^3$ carbon of an alkyl group. In a **haloarene** (aryl halide, Ar–X) it is attached directly to an sp$^2$ carbon of a benzene ring. That one difference, sp$^3$ against sp$^2$, controls most of the chemistry.
@@ -123,6 +130,14 @@ svg: ref: notes#sn2-mechanism
 time: 4
 ```
 
+```ng-video
+id: watch-sn2
+title: Sn2 mechanism: kinetics and substrate | Grade 12 | Chemistry | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=n5JyBHB7tiU
+channel: Khan Academy India - English
+note: Then draw the S<sub>N</sub>2 mechanism for $\ce{CH3Br}$ with $\ce{OH-}$, including the transition state and the inversion.
+```
+
 ```ng-fill
 id: ambident-products
 title: One reagent, which product?
@@ -197,6 +212,14 @@ trick: **S$_\text{N}$2 = saath-saath** (together); **S$_\text{N}$1 = one at a ti
 meaning: S$_\text{N}$2: the new bond forms and the old bond breaks **together**, in one step, with two species in the slow step.
 meaning: S$_\text{N}$1: the halide leaves **first**, alone, then the nucleophile arrives.
 prompt: In which mechanism do bond-making and bond-breaking happen together?
+```
+
+```ng-video
+id: watch-sn1
+title: SN1 mechanism: Kinetics and substrates |Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=RDbV-1K09vM
+channel: Khan Academy India - English
+note: Then write the two steps of S<sub>N</sub>1 for tert-butyl bromide and order 1°, 2°, 3° halides for S<sub>N</sub>1 and for S<sub>N</sub>2.
 ```
 
 **In one breath:** S$_\text{N}$1 goes through a carbocation in two steps, with rate depending on the halide alone, so 3° > 2° > 1°, the reverse of S$_\text{N}$2. Allylic and benzylic halides are fast because of resonance.
