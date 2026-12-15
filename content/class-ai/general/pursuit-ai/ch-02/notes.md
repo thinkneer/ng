@@ -26,6 +26,14 @@ row: Hourly chiller kW over one day | [[yes]] | two days' profiles add hour by h
 row: The set of words in a sentence | [[no, not as it stands]] | "adding" two sets has no scaling; count them first (a bag of words)
 ```
 
+```ng-video
+id: watch-vectors
+title: Vectors | Chapter 1, Essence of linear algebra
+youtube: https://www.youtube.com/watch?v=fNk_zzaMoSs
+channel: 3Blue1Brown
+note: The three views of a vector (arrow, list, anything you can add and scale). Afterwards, write one example of each from AI on paper.
+```
+
 **In one breath:** a vector is anything you can add and scale. AI turns data into vectors so that simple arithmetic on them, weighted sums above all, does useful work.
 
 ## The inner product: length, angle and shadow in one number
@@ -83,6 +91,14 @@ dp: 3
 step: $\mathbf a\cdot\mathbf b={{p}}\cdot{{r}}+({{q}})\cdot{{s}}={{p*r+q*s}}$
 step: $\lVert\mathbf a\rVert={{sqrt(p^2+q^2):3}}$, $\lVert\mathbf b\rVert={{sqrt(r^2+s^2):3}}$
 step: $\cos\theta=$ **{{(p*r+q*s)/(sqrt(p^2+q^2)*sqrt(r^2+s^2)):3}}**
+```
+
+```ng-video
+id: watch-dot-products
+title: Dot products and duality | Chapter 9, Essence of linear algebra
+youtube: https://www.youtube.com/watch?v=LyGKycYT2v0
+channel: 3Blue1Brown
+note: Why the dot product is a shadow times a length. Afterwards, prove $u\cdot v=\lVert u\rVert\lVert v\rVert\cos\theta$ in 2D from the law of cosines.
 ```
 
 <aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/3blue1brown/status/768540725390614529">Dot products and duality</a> · Grant Sanderson (@3blue1brown), 2016. His post shares the animated lesson that shows why multiplying and adding matching components is the same as taking a shadow. Watch it after this section, then redo the shadow example on paper without looking. <i>Opens X in a new tab.</i></aside>
@@ -264,6 +280,14 @@ step: Unit direction $\mathbf u=(0.6,0.8)$; shadow $\mathbf a\cdot\mathbf u={{s:
 step: Pythagoras: leftover $=\sqrt{\lVert\mathbf a\rVert^2-{{s:3}}^2}=$ **{{sqrt(p^2+q^2-s^2):3}}**
 ```
 
+```ng-video
+id: watch-gram-schmidt
+title: 17. Orthogonal Matrices and Gram-Schmidt
+youtube: https://www.youtube.com/watch?v=0MtwqhIwdrI
+channel: MIT OpenCourseWare
+note: Gilbert Strang runs Gram–Schmidt on the board. Afterwards, orthogonalise three vectors of your own by hand and check every pair has dot product zero.
+```
+
 **In one breath:** projection keeps the part of a vector along a direction and leaves an orthogonal remainder. Gram–Schmidt repeats that move to build an orthonormal basis, in which every coordinate is just a shadow.
 
 ## Similarity and the geometry of meaning
@@ -337,6 +361,16 @@ cols: Situation | Measure
 row: Ranking documents of very different lengths by topic | [[cosine]]
 row: Unit-length embeddings, nearest neighbours | [[cosine or distance: same order]]
 row: A model where a larger vector should mean a stronger match | [[dot product]]
+```
+
+```ng-video
+id: watch-word-embeddings
+title: Transformers, the tech behind LLMs | Deep Learning Chapter 5
+youtube: https://www.youtube.com/watch?v=wjZofJX0v4M
+channel: 3Blue1Brown
+start: 12:27
+end: 18:25
+note: Only the part on word embeddings: directions that carry meaning, and the dot product as similarity. Afterwards, write which claims in it are measured and which are only a helpful picture.
 ```
 
 <aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/helloiamleonie/status/1917585904321061052">When is the dot product the same as cosine?</a> · Leonie Monigatti (@helloiamleonie), 2025. A vector-search practitioner on the choice in the table above: when the dot product and cosine agree, and which one costs less. Before you open it, write on paper why unit length makes them agree. <i>Opens X in a new tab.</i></aside>

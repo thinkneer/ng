@@ -147,6 +147,14 @@ step: Best constant = mean: $m=({{a}}+{{b}}+{{c}})/3={{m:2}}$ kW
 step: Leftover error = the variance of the readings: $\tfrac13\sum(y_i-m)^2=$ **{{((a-m)^2+(b-m)^2+(c-m)^2)/3:1}} kW²**
 ```
 
+```ng-video
+id: watch-max-likelihood
+title: Maximum Likelihood, clearly explained!!!
+youtube: https://www.youtube.com/watch?v=XepXtl9YKwc
+channel: StatQuest with Josh Starmer
+note: The idea behind the loss, shown with a normal curve sliding over data. Afterwards, write the Gaussian likelihood of three points on paper and take its log until squared error appears.
+```
+
 **In one breath:** squared error is what maximum likelihood gives when the noise is Gaussian, and its best constant is the mean. Different noise, different loss: absolute error assumes heavier tails and gives the median.
 
 ## The exact answer: normal equations and projection
@@ -265,6 +273,14 @@ step: $\hat y(4)=b+4w=$ **{{m+2*w:2}}**
 ```
 
 Cost: forming $X^\top X$ takes about $nd^2$ operations and solving takes about $d^3$. At $d$ = a few thousand that is fine. At $d=10^9$ parameters it is hopeless, and for a nonlinear model there is no formula at all. We need a method that only ever asks "which way is downhill?"
+
+```ng-video
+id: watch-projection-least-squares
+title: 16. Projection Matrices and Least Squares
+youtube: https://www.youtube.com/watch?v=osh80YCg_GM
+channel: MIT OpenCourseWare
+note: Gilbert Strang's lecture on the same projection picture. Afterwards, derive $X^\top X w = X^\top y$ from a blank page and draw the residual at right angles to the column space.
+```
 
 **In one breath:** least squares picks the prediction that is the perpendicular shadow of the data on the space the model can reach, so the residual is orthogonal to every feature. That gives the normal equations, unique only when the features are independent.
 
@@ -400,6 +416,14 @@ meaning: $\eta<2/\lambda_{\max}$ keeps it stable; the number of steps grows like
 prompt: Which eigenvalue limits the step size, and which sets the number of steps?
 ```
 
+```ng-video
+id: watch-gradient-descent
+title: Gradient Descent, Step-by-Step
+youtube: https://www.youtube.com/watch?v=sDv4f4s2SB8
+channel: StatQuest with Josh Starmer
+note: Gradient descent fitting a line, one step at a time. Afterwards, do three steps by hand on a two-point data set and check the loss falls each time.
+```
+
 <aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/gabrielpeyre/status/1636245914665865216">Steepest descent with the best step zig-zags at right angles</a> · Gabriel Peyré (@gabrielpeyre), 2023. A CNRS mathematician known for one-picture explanations. His animation shows why exact line search makes each step perpendicular to the last one. After you watch it, sketch the zig-zag on an elongated bowl on paper and say why it is slow. <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** gradient descent steps against the gradient because that is the steepest way down. On a quadratic it is stable only for $\eta<2/\lambda_{\max}$, and its speed is ruled by the condition number, which rescaling the inputs can fix.
@@ -481,6 +505,14 @@ row: Random features $p=n$ | [[peaks]] | [[only one exact fit, forced to contort
 row: $p\gg n$, minimum-norm fit | [[falls again]] | [[many exact fits; the smoothest is chosen]]
 ```
 
+```ng-video
+id: watch-bias-variance
+title: Machine Learning Fundamentals: Bias and Variance
+youtube: https://www.youtube.com/watch?v=EuBBz3bI-aA
+channel: StatQuest with Josh Starmer
+note: The classical U-shaped picture. Afterwards, sketch training and test error against model size, then add the double-descent tail from this section and mark where the classical picture stops.
+```
+
 <aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/akshay_pachaar/status/1703757251474063861">The bias vs variance tradeoff, clearly explained</a> · Akshay Pachaar (@akshay_pachaar), 2023. A visual thread on underfitting and overfitting. Compare its classic U-shaped curve with this section and note what it leaves out: the curve is a rule of thumb, and very large models can break it (double descent). <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** low training error does not mean learning; test error on fresh data is the judge. Classical theory predicts a U-curve, but heavily overparameterised models can generalise because the algorithm quietly picks a simple fit, and why this works for deep networks is still open.
@@ -522,6 +554,14 @@ answer: log(V)/log(2)
 dp: 2
 step: Uniform guess: $q_i=1/{{V}}$, so the loss is $-\log_2(1/{{V}})=\log_2 {{V}}$
 step: $=$ **{{log(V)/log(2):2}} bits**, whatever the text says
+```
+
+```ng-video
+id: watch-makemore
+title: The spelled-out intro to language modeling: building makemore
+youtube: https://www.youtube.com/watch?v=PaCmpygFfXo
+channel: Andrej Karpathy
+note: One step past the egg: a character model that looks at the previous character (a bigram), first counted, then trained by gradient descent on the same cross-entropy loss. Afterwards, write from memory why the counted model and the trained one end at the same loss.
 ```
 
 **In one breath:** the dragon starts as a context-free character predictor trained by gradient descent on cross-entropy. Its best possible loss is the entropy of your text, which every later and smarter dragon has to beat.
