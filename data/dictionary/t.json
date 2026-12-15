@@ -574,6 +574,28 @@
    ]
   },
   {
+   "id": "tiling",
+   "word": "tiling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TY-ling",
+   "short": "covering a flat surface with copies of shapes, with no gaps or overlaps",
+   "senses": [
+    {
+     "meaning": "A way of covering the whole plane with copies of one or more shapes so that they leave no gaps and do not overlap.",
+     "example": "Bricks in a wall, each row shifted by half a brick, make a tiling.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "aperiodic-tiling",
+    "regular-polygon"
+   ]
+  },
+  {
    "id": "till",
    "word": "till",
    "kind": "word",
@@ -934,6 +956,14 @@
      "meaning": "A quadrilateral with one pair of parallel sides; its area is half the sum of the parallel sides times the distance between them.",
      "example": "The area under a straight velocity-time line from u to v is a trapezium: ½(u + v)t.",
      "subject": "science",
+     "classes": [
+      "9"
+     ]
+    },
+    {
+     "meaning": "A quadrilateral with exactly one pair of parallel sides; the segment joining the midpoints of the other two sides is half the sum of the parallel sides.",
+     "example": "A trapezium with parallel sides 6 cm and 10 cm has a midline of 8 cm.",
+     "subject": "maths",
      "classes": [
       "9"
      ]

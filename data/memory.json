@@ -698,6 +698,104 @@
    "card": true
   }
  ],
+ "maths/ch-12": [
+  {
+   "id": "five-ways",
+   "title": "Five ways to prove a parallelogram",
+   "trick": "**P**lease **S**how **A**ll **D**etails **E**xactly",
+   "meaning": [
+    "**P**arallel: both pairs of opposite sides parallel (the definition).",
+    "**S**ides: both pairs of opposite sides equal.",
+    "**A**ngles: both pairs of opposite angles equal.",
+    "**D**iagonals bisect each other.",
+    "**E**qual and parallel: one pair of opposite sides."
+   ],
+   "prompt": "Name the five ways to prove a quadrilateral is a parallelogram."
+  },
+  {
+   "id": "mid-mid-half",
+   "title": "The Midpoint Theorem in four words",
+   "trick": "**Mid to mid: half and parallel.**",
+   "meaning": [
+    "Join the midpoints of two sides: the segment is **parallel** to the third side and **half** its length."
+   ],
+   "prompt": "What two things does the Midpoint Theorem say about the segment joining two midpoints?"
+  },
+  {
+   "id": "two-to-one",
+   "title": "Which part is longer?",
+   "trick": "**The vertex gets the lion's share: 2 parts to 1.**",
+   "meaning": [
+    "From vertex to centroid is $\\tfrac23$ of the median; from centroid to the side is $\\tfrac13$."
+   ],
+   "prompt": "In what ratio does the centroid divide a median, and which part is longer?"
+  },
+  {
+   "id": "join-the-middles",
+   "title": "Varignon in one line",
+   "trick": "**Join the middles, get a parallelogram; its sides are half the diagonals.**",
+   "meaning": [
+    "Midpoints of any quadrilateral make a parallelogram with sides ½AC and ½BD."
+   ],
+   "prompt": "What shape do the midpoints of any quadrilateral make, and how long are its sides?"
+  },
+  {
+   "id": "five-ways-recall",
+   "title": "Parallelogram tests",
+   "trick": "**P**lease **S**how **A**ll **D**etails **E**xactly",
+   "meaning": [
+    "Parallel pairs, equal Sides, equal Angles, bisecting Diagonals, one Equal-and-parallel pair."
+   ],
+   "prompt": "List the five ways to prove that a quadrilateral is a parallelogram."
+  },
+  {
+   "id": "cone-is-one-third",
+   "title": "Cone and cylinder",
+   "trick": "**A cone is one-third of its cylinder**",
+   "meaning": [
+    "Same base and same height: volume of cone $=\\dfrac13\\times$ volume of cylinder. Three cones of water fill the cylinder."
+   ],
+   "prompt": "How does the volume of a cone compare with a cylinder of the same base and height?"
+  },
+  {
+   "id": "paint-or-pour",
+   "title": "Surface or volume?",
+   "trick": "**Paint the outside, pour the inside**",
+   "meaning": [
+    "If the question is about **painting, covering or wrapping**, it is surface area: count the outside only. If it is about **pouring, filling or holding**, it is volume: add every part."
+   ],
+   "prompt": "A question asks how much water a vessel holds. Surface area or volume?"
+  },
+  {
+   "id": "origin-test",
+   "title": "Which side to shade?",
+   "trick": "**Ask the origin**: put $(0,0)$ in the inequality",
+   "meaning": [
+    "True → shade the side that contains the origin. False → shade the other side.",
+    "If the line passes through the origin, ask another point such as $(1,0)$."
+   ],
+   "prompt": "How do you decide which side of the line x + 2y = 10 to shade for x + 2y ≤ 10?"
+  },
+  {
+   "id": "graph-corners-table-conclusion",
+   "title": "The four parts of every LPP answer",
+   "trick": "**G C T C**: Graph, Corners, Table, Conclusion",
+   "meaning": [
+    "**G**raph with the region shaded, **C**orner points (solved, not read off), **T**able of $Z$, **C**onclusion with the value and the point.",
+    "Unbounded region: add the half-plane check before the conclusion."
+   ],
+   "prompt": "Name the four parts of a graphical LPP answer."
+  },
+  {
+   "id": "five-tests",
+   "title": "Please Show All Details Exactly",
+   "trick": "Please Show All Details Exactly",
+   "meaning": [
+    "Parallel pairs, equal Sides, equal Angles, bisecting Diagonals, one Equal-and-parallel pair."
+   ],
+   "card": true
+  }
+ ],
  "maths/ch-06": [
   {
    "id": "pi-words",
@@ -2268,46 +2366,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-12": [
-  {
-   "id": "cone-is-one-third",
-   "title": "Cone and cylinder",
-   "trick": "**A cone is one-third of its cylinder**",
-   "meaning": [
-    "Same base and same height: volume of cone $=\\dfrac13\\times$ volume of cylinder. Three cones of water fill the cylinder."
-   ],
-   "prompt": "How does the volume of a cone compare with a cylinder of the same base and height?"
-  },
-  {
-   "id": "paint-or-pour",
-   "title": "Surface or volume?",
-   "trick": "**Paint the outside, pour the inside**",
-   "meaning": [
-    "If the question is about **painting, covering or wrapping**, it is surface area: count the outside only. If it is about **pouring, filling or holding**, it is volume: add every part."
-   ],
-   "prompt": "A question asks how much water a vessel holds. Surface area or volume?"
-  },
-  {
-   "id": "origin-test",
-   "title": "Which side to shade?",
-   "trick": "**Ask the origin**: put $(0,0)$ in the inequality",
-   "meaning": [
-    "True → shade the side that contains the origin. False → shade the other side.",
-    "If the line passes through the origin, ask another point such as $(1,0)$."
-   ],
-   "prompt": "How do you decide which side of the line x + 2y = 10 to shade for x + 2y ≤ 10?"
-  },
-  {
-   "id": "graph-corners-table-conclusion",
-   "title": "The four parts of every LPP answer",
-   "trick": "**G C T C**: Graph, Corners, Table, Conclusion",
-   "meaning": [
-    "**G**raph with the region shaded, **C**orner points (solved, not read off), **T**able of $Z$, **C**onclusion with the value and the point.",
-    "Unbounded region: add the half-plane check before the conclusion."
-   ],
-   "prompt": "Name the four parts of a graphical LPP answer."
   }
  ],
  "maths/ch-13": [

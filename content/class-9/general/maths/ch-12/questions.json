@@ -1,0 +1,680 @@
+[
+ {
+  "id": "maths9-12-q01",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Four points A, B, C, D lie in a plane, with B on the segment AC. The segments AB, BC, CD, DA form",
+  "options": [
+   "a convex quadrilateral",
+   "a non-convex quadrilateral",
+   "a triangle, not a quadrilateral",
+   "a self-intersecting quadrilateral"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A, B, C are collinear, so AB and BC lie on one line and the figure is triangle ACD. A quadrilateral needs no three vertices collinear.",
+  "stars": 1,
+  "topic": "Definition of a quadrilateral",
+  "hint": "Where do the sides AB and BC lie?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q02",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "In parallelogram ABCD, $\\angle A=70^\\circ$. Then $\\angle B$ is",
+  "options": [
+   "70°",
+   "110°",
+   "20°",
+   "290°"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Adjacent angles of a parallelogram are co-interior angles: $\\angle B=180^\\circ-70^\\circ=110^\\circ$.",
+  "stars": 3,
+  "topic": "Angles of a parallelogram",
+  "hint": "Neighbouring angles add to what?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q03",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The angles of a quadrilateral, in order, are in the ratio 3 : 2 : 3 : 2. Its largest angle is",
+  "options": [
+   "108°",
+   "72°",
+   "120°",
+   "135°"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $10k=360^\\circ$, $k=36^\\circ$; angles $108^\\circ, 72^\\circ, 108^\\circ, 72^\\circ$. (Opposite angles are equal, so it is a parallelogram.)",
+  "stars": 2,
+  "topic": "Angle sum",
+  "hint": "The four parts add to 360°.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q04",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "Which of these does **not** prove that quadrilateral ABCD is a parallelogram?",
+  "options": [
+   "The diagonals bisect each other",
+   "Both pairs of opposite sides are equal",
+   "AB ∥ DC and AD = BC",
+   "Both pairs of opposite angles are equal"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** One pair parallel and the *other* pair equal can be an isosceles trapezium. The equal pair must be the parallel pair.",
+  "stars": 3,
+  "topic": "Parallelogram tests",
+  "hint": "Can you draw a trapezium that fits?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q05",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A triangle has sides 7 cm, 9 cm and 12 cm. The perimeter of the triangle formed by joining the midpoints of its sides is",
+  "options": [
+   "28 cm",
+   "14 cm",
+   "56 cm",
+   "7 cm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Each side of the midpoint triangle is half a side (Midpoint Theorem): $\\tfrac12(7+9+12)=14$ cm.",
+  "stars": 2,
+  "topic": "Midpoint Theorem",
+  "hint": "Each new side is half of which old side?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q06",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A median AD of a triangle is 15 cm long. The distance of the centroid from A is",
+  "options": [
+   "5 cm",
+   "7.5 cm",
+   "10 cm",
+   "12 cm"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The centroid divides the median 2 : 1 from the vertex: $\\tfrac23\\times15=10$ cm.",
+  "stars": 2,
+  "topic": "Centroid",
+  "hint": "Which part of the median is the longer one?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q07",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The diagonals of a quadrilateral are 12 cm and 9 cm. The perimeter of the quadrilateral formed by joining the midpoints of its sides is",
+  "options": [
+   "21 cm",
+   "42 cm",
+   "10.5 cm",
+   "27 cm"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Two sides are $\\tfrac12\\times12=6$ and two are $\\tfrac12\\times9=4.5$: perimeter $12+9=21$ cm.",
+  "stars": 2,
+  "topic": "Varignon parallelogram",
+  "hint": "Each side is half of a diagonal.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q08",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many different names (orders of the letters) describe the same quadrilateral ABCD?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "24"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Start at any of the 4 vertices and go either way round: $4\\times2=8$ (ABCD, BCDA, CDAB, DABC, DCBA, CBAD, BADC, ADCB).",
+  "stars": 1,
+  "topic": "Naming a quadrilateral",
+  "hint": "Start anywhere; go either way round.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q09",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The diagonals of quadrilateral ABCD are equal. The figure formed by joining the midpoints of its sides is always a",
+  "options": [
+   "rectangle",
+   "rhombus",
+   "square",
+   "trapezium"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Its sides are half the diagonals, $\\tfrac12AC$ and $\\tfrac12BD$; with $AC=BD$ all four sides are equal: a rhombus.",
+  "stars": 2,
+  "topic": "Varignon parallelogram",
+  "hint": "How long are its sides compared with the diagonals?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q10",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** The diagonals of a non-convex quadrilateral do not cross each other.<br>**Reason (R):** A quadrilateral is convex when each of its internal angles is less than $180^\\circ$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true. R is the definition of convex; A is a second, equivalent test. R does not explain why the diagonals miss each other.",
+  "stars": 1,
+  "topic": "Convexity",
+  "hint": "Is R the reason for A, or just another description?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q11",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A quadrilateral whose diagonals are equal must be a rectangle.<br>**Reason (R):** The diagonals of a rectangle are equal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, but A is false: an isosceles trapezium has equal diagonals and is not a rectangle. A converse is not automatically true.",
+  "stars": 2,
+  "topic": "Converse of a property",
+  "hint": "Think of an isosceles trapezium.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q12",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** Copies of a regular hexagon can tile the plane.<br>**Reason (R):** Each angle of a regular hexagon is $120^\\circ$, and $3\\times120^\\circ=360^\\circ$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Three hexagons fill the $360^\\circ$ round each corner exactly. R explains A.",
+  "stars": 1,
+  "topic": "Tiling",
+  "hint": "How many corners fit round a point?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q13",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "In parallelogram ABCD, $\\angle A=(3x+10)^\\circ$ and $\\angle C=(5x-30)^\\circ$. Find $x$ and $\\angle B$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** ABCD is a parallelogram, $\\angle A=(3x+10)^\\circ$, $\\angle C=(5x-30)^\\circ$.<br>**To find:** $x$, $\\angle B$.\n\n<u>Opposite angles</u> of a parallelogram are equal:\n$$3x+10=5x-30\\Rightarrow x=20$$\nSo $\\angle A=70^\\circ$, and <mark>adjacent angles add to $180^\\circ$</mark>:\n$$\\boxed{x=20,\\ \\angle B=110^\\circ}$$\n\n:::tip Your answer must contain\n- the reason \"opposite angles are equal\"\n- $\\angle B=180^\\circ-\\angle A$ with a reason\n:::\n\n**Marks are lost for:** setting $\\angle A+\\angle C=180^\\circ$ (those are opposite, not adjacent).",
+  "scheme": [
+   {
+    "step": "$3x+10=5x-30$, $x=20$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle A=70^\\circ$, $\\angle B=110^\\circ$",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Angles of a parallelogram",
+  "hint": "Which angles of a parallelogram are equal?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q14",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Show that a parallelogram whose diagonals are equal is a rectangle.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** ABCD is a parallelogram with $AC=BD$.<br>**To prove:** ABCD is a rectangle.\n\nIn $\\triangle ABD$ and $\\triangle BAC$: $AD=BC$ (<u>opposite sides of a parallelogram</u>), AB common, $BD=AC$ (given). So $\\triangle ABD\\cong\\triangle BAC$ (SSS) and $\\angle A=\\angle B$.\n\nBut $\\angle A+\\angle B=180^\\circ$ (co-interior angles), so <mark>$\\angle A=\\angle B=90^\\circ$</mark>: a parallelogram with a right angle is a rectangle.\n\n:::tip Your answer must contain\n- the two triangles with SSS\n- $\\angle A+\\angle B=180^\\circ$ used to get $90^\\circ$\n:::\n\n**Marks are lost for:** stopping at \"∠A = ∠B\" without the 180° step.",
+  "scheme": [
+   {
+    "step": "$\\triangle ABD\\cong\\triangle BAC$ (SSS), so $\\angle A=\\angle B$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle A+\\angle B=180^\\circ$, so each is $90^\\circ$; a rectangle",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Rectangle test",
+  "hint": "Compare triangles ABD and BAC.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q15",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "In $\\triangle ABC$, P and Q are the midpoints of AB and AC, and $PQ=4.5$ cm. If $\\angle ABC=62^\\circ$, find BC and $\\angle APQ$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** P, Q midpoints of AB, AC; $PQ=4.5$ cm; $\\angle ABC=62^\\circ$.<br>**To find:** BC, $\\angle APQ$.\n\nBy the <u>Midpoint Theorem</u>, $PQ\\parallel BC$ and $PQ=\\tfrac12BC$, so $BC=9$ cm.\n\n$PQ\\parallel BC$ with transversal AB: <mark>$\\angle APQ=\\angle ABC$ (corresponding angles)</mark>.\n$$\\boxed{BC=9\\text{ cm},\\ \\angle APQ=62^\\circ}$$\n\n:::tip Your answer must contain\n- the Midpoint Theorem named\n- \"corresponding angles\" as the reason\n:::\n\n**Marks are lost for:** halving instead of doubling ($BC=2.25$ cm).",
+  "scheme": [
+   {
+    "step": "$BC=2\\times4.5=9$ cm by the Midpoint Theorem",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle APQ=62^\\circ$ (corresponding angles)",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Midpoint Theorem",
+  "hint": "Is PQ half of BC, or BC half of PQ?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q16",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "Explain why copies of a regular pentagon cannot tile a floor, while copies of any quadrilateral can.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nAt every corner of a tiling the angles meeting there add to <u>$360^\\circ$</u>.\n\nA regular pentagon has angles of $108^\\circ$: three give $324^\\circ$ (a gap), four give $432^\\circ$ (an overlap). <mark>$360$ is not a multiple of $108$</mark>, so it cannot tile.\n\nA quadrilateral's four angles add to exactly $360^\\circ$, so four copies, each giving a different angle, fill every corner (turn copies half a turn about the midpoints of the sides).\n\n:::tip Your answer must contain\n- 360° round a corner\n- 324° and 432° for the pentagon\n:::\n\n**Marks are lost for:** saying only \"it doesn't fit\" with no angles.",
+  "scheme": [
+   {
+    "step": "Angles at a corner total $360^\\circ$; $108^\\circ$ gives $324^\\circ$ or $432^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "Quadrilateral angles add to $360^\\circ$, so four copies fit round each corner",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Tiling",
+  "hint": "What must the angles at one corner add to?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q17",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The angles of quadrilateral ABCD, in order, are in the ratio 3 : 5 : 7 : 9. Find them, and show that ABCD is a trapezium but not a parallelogram.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$3k+5k+7k+9k=360^\\circ$, so $k=15^\\circ$:\n$$\\begin{aligned}\\angle A&=45^\\circ,\\ \\angle B=75^\\circ\\\\ \\angle C&=105^\\circ,\\ \\angle D=135^\\circ\\end{aligned}$$\n\n<mark>$\\angle B+\\angle C=180^\\circ$</mark>: co-interior angles for AB and DC with transversal BC, so $AB\\parallel DC$, a <u>trapezium</u>.\n\n$\\angle A\\ne\\angle C$, so opposite angles are not equal: <u>not a parallelogram</u>.\n\n:::tip Your answer must contain\n- all four angles\n- the 180° pair with its reason, and the unequal opposite angles\n:::\n\n**Marks are lost for:** concluding \"parallelogram\" because one pair adds to 180°.",
+  "scheme": [
+   {
+    "step": "$k=15^\\circ$: $45^\\circ, 75^\\circ, 105^\\circ, 135^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle B+\\angle C=180^\\circ$ gives $AB\\parallel DC$; $\\angle A\\ne\\angle C$, so not a parallelogram",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Angle sum",
+  "hint": "Which neighbouring pair adds to 180°?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q18",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The diagonals AC and BD of quadrilateral ABCD meet at E, with EA = EC and EB = ED. Prove that ABCD is a parallelogram.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Given:** diagonals meet at E, $EA=EC$, $EB=ED$.<br>**To prove:** ABCD is a parallelogram.\n\nIn $\\triangle AED$ and $\\triangle CEB$: $EA=EC$, $ED=EB$ (given), $\\angle AED=\\angle CEB$ (<u>vertically opposite</u>).\nSo $\\triangle AED\\cong\\triangle CEB$ (SAS), and $\\angle DAE=\\angle BCE$.\n\nThese are <u>alternate angles</u> for AD and BC with transversal AC, so $AD\\parallel BC$.\n\nIn the same way $\\triangle EAB\\cong\\triangle ECD$ (SAS) gives $\\angle BAE=\\angle DCE$, so $AB\\parallel DC$.\n\n<mark>Both pairs of opposite sides are parallel: ABCD is a parallelogram.</mark>\n\n:::tip Your answer must contain\n- SAS with the vertically opposite angles\n- \"alternate angles\" to get each pair parallel\n:::\n\n**Marks are lost for:** proving only one pair of sides parallel.",
+  "scheme": [
+   {
+    "step": "$\\triangle AED\\cong\\triangle CEB$ (SAS, vertically opposite angles)",
+    "marks": 1
+   },
+   {
+    "step": "Alternate angles equal, so $AD\\parallel BC$",
+    "marks": 1
+   },
+   {
+    "step": "Same for $AB\\parallel DC$; hence a parallelogram",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Diagonals bisect test",
+  "hint": "Which angles at E are equal?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q19",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "Diagonal AC of parallelogram ABCD bisects $\\angle A$. Show that it also bisects $\\angle C$ and that ABCD is a rhombus.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** ABCD a parallelogram, $\\angle BAC=\\angle DAC$.<br>**To prove:** AC bisects $\\angle C$; ABCD is a rhombus.\n\n$AB\\parallel DC$, transversal AC: $\\angle BAC=\\angle DCA$ (<u>alternate angles</u>).\n$AD\\parallel BC$: $\\angle DAC=\\angle BCA$ (alternate angles).\n\nSince $\\angle BAC=\\angle DAC$, all four angles are equal, so $\\angle DCA=\\angle BCA$: AC bisects $\\angle C$.\n\nIn $\\triangle ABC$, $\\angle BAC=\\angle BCA$, so <mark>$AB=BC$</mark> (sides opposite equal angles). A parallelogram with two adjacent sides equal has all sides equal: a <u>rhombus</u>.\n\n:::tip Your answer must contain\n- both pairs of alternate angles\n- the isosceles step giving AB = BC\n:::\n\n**Marks are lost for:** assuming the sides are equal at the start.",
+  "scheme": [
+   {
+    "step": "Alternate angles: $\\angle BAC=\\angle DCA$, $\\angle DAC=\\angle BCA$",
+    "marks": 1
+   },
+   {
+    "step": "So AC bisects $\\angle C$",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle BAC=\\angle BCA$ gives $AB=BC$: a rhombus",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Rhombus test",
+  "hint": "Mark the alternate angles made by AC.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q20",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "ABCD is a parallelogram. P and Q are points on diagonal BD with DP = BQ. Show that APCQ is a parallelogram.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Given:** ABCD a parallelogram; P, Q on BD with $DP=BQ$.<br>**To prove:** APCQ is a parallelogram.\n\nLet the diagonals AC and BD meet at O. The <u>diagonals of a parallelogram bisect each other</u>: $OA=OC$ and $OB=OD$.\n\nThen\n$$OP=OD-DP,\\quad OQ=OB-BQ$$\nso <mark>$OP=OQ$</mark>.\n\nIn APCQ the diagonals are AC and PQ, and O is the midpoint of both. Diagonals that bisect each other make a <u>parallelogram</u>.\n\n:::tip Your answer must contain\n- O as the midpoint of AC and of BD\n- $OP=OQ$ by subtraction\n- the test \"diagonals bisect each other\" named\n:::\n\n**Marks are lost for:** trying long congruence proofs without naming the test.",
+  "scheme": [
+   {
+    "step": "$OA=OC$, $OB=OD$ (diagonals of ABCD bisect)",
+    "marks": 1
+   },
+   {
+    "step": "$OP=OD-DP=OB-BQ=OQ$",
+    "marks": 1
+   },
+   {
+    "step": "Diagonals AC and PQ bisect each other, so APCQ is a parallelogram",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Diagonals bisect test",
+  "hint": "Where do AC and PQ cross?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q21",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "In $\\triangle ABC$, M and N are the midpoints of AB and AC. D is any point on BC. Show that MN bisects AD.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** M, N midpoints of AB, AC; D on BC; MN meets AD at E.<br>**To prove:** $AE=ED$.\n\nBy the <u>Midpoint Theorem</u> in $\\triangle ABC$, $MN\\parallel BC$, so $ME\\parallel BD$.\n\nIn $\\triangle ABD$: M is the midpoint of AB and the line ME is parallel to BD. By the <u>converse of the Midpoint Theorem</u>, it bisects the third side AD.\n\n<mark>So E is the midpoint of AD: MN bisects AD.</mark>\n\n:::tip Your answer must contain\n- $MN\\parallel BC$ from the Midpoint Theorem\n- the converse applied in $\\triangle ABD$\n:::\n\n**Marks are lost for:** using the Midpoint Theorem itself in △ABD (we don't yet know E is a midpoint).",
+  "scheme": [
+   {
+    "step": "$MN\\parallel BC$ (Midpoint Theorem in $\\triangle ABC$)",
+    "marks": 1
+   },
+   {
+    "step": "In $\\triangle ABD$, M is a midpoint and $ME\\parallel BD$",
+    "marks": 1
+   },
+   {
+    "step": "Converse of the Midpoint Theorem: $AE=ED$",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Converse of the Midpoint Theorem",
+  "hint": "Look for a triangle with AD as a side.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q22",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "In $\\triangle ABC$, the medians AD and BE meet at G. If $AG=8$ cm and $BE=15$ cm, find AD, GD, BG and GE.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** G is the centroid; $AG=8$ cm, $BE=15$ cm.<br>**To find:** AD, GD, BG, GE.\n\nThe <u>centroid divides each median in the ratio 2 : 1</u> from the vertex.\n\n$AG=\\tfrac23AD$, so $AD=12$ cm and $GD=4$ cm.\n\n$BG=\\tfrac23\\times15=10$ cm and $GE=5$ cm.\n$$\\boxed{\\begin{aligned}AD&=12,\\ GD=4\\\\ BG&=10,\\ GE=5\\ (\\text{cm})\\end{aligned}}$$\n\n<mark>Check: $8:4=10:5=2:1$ ✓</mark>\n\n:::tip Your answer must contain\n- the 2 : 1 rule stated with \"from the vertex\"\n- all four lengths with units\n:::\n\n**Marks are lost for:** taking AG as one third of AD.",
+  "scheme": [
+   {
+    "step": "Centroid divides medians 2 : 1 from the vertex",
+    "marks": 1
+   },
+   {
+    "step": "$AD=12$ cm, $GD=4$ cm",
+    "marks": 1
+   },
+   {
+    "step": "$BG=10$ cm, $GE=5$ cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Centroid",
+  "hint": "Which part of a median is two thirds?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q23",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stem": "(i) Prove that the segment joining the midpoints of two sides of a triangle is parallel to the third side and half of it. (ii) The sides of a triangle are 8 cm, 10 cm and 12 cm. Find the perimeter of the triangle formed by joining the midpoints of its sides.",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**(i) Given:** P, Q are the midpoints of AB and AC of $\\triangle ABC$.<br>**To prove:** $PQ\\parallel BC$, $PQ=\\tfrac12BC$.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 330 200\" role=\"img\" aria-label=\"Triangle ABC with P and Q the midpoints of AB and AC; the line l through C parallel to BA meets PQ extended at R\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M90,25 L30,175 L250,175 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M60.0,100.0 L170.0,100.0\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M170.0,100.0 L280.0,100.0\" stroke-dasharray=\"5 4\"/><path d=\"M242.8,193.0 L313.0,17.5\" stroke-dasharray=\"2 3\"/><circle cx=\"60.0\" cy=\"100.0\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"170.0\" cy=\"100.0\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"280.0\" cy=\"100.0\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"90\" y=\"17\">A</text><text x=\"20\" y=\"179\">B</text><text x=\"254\" y=\"191\">C</text><text x=\"48.0\" y=\"102.0\">P</text><text x=\"168.0\" y=\"91.0\">Q</text><text x=\"292.0\" y=\"102.0\">R</text><text x=\"321.0\" y=\"23.5\" font-size=\"12\">l</text></g></svg><figcaption>Through C draw l parallel to BA, meeting PQ produced at R.</figcaption></figure>\n\n**Construction:** through C draw a line parallel to BA, meeting PQ produced at R.\n\n**Proof:** In $\\triangle APQ$ and $\\triangle CRQ$: $AQ=CQ$ (Q is the midpoint), $\\angle AQP=\\angle CQR$ (<u>vertically opposite</u>), $\\angle APQ=\\angle CRQ$ (<u>alternate angles</u>, $AP\\parallel CR$).\nSo $\\triangle APQ\\cong\\triangle CRQ$ (AAS): $PQ=QR$ and $CR=AP=BP$.\n\nCR and BP are equal and parallel, so <mark>BCRP is a parallelogram</mark>. Hence $PR\\parallel BC$ and $PR=BC$:\n$$\\boxed{PQ\\parallel BC,\\ PQ=\\tfrac12BC}$$\n\n**(ii)** Each side of the midpoint triangle is half a side of the big one:\n$$\\tfrac12(8+10+12)=15\\text{ cm}$$\n\n:::tip Your answer must contain\n- the construction in words\n- AAS with all three reasons\n- BCRP named a parallelogram with its test\n- (ii) 15 cm\n:::\n\n**Marks are lost for:** skipping why BCRP is a parallelogram.",
+  "scheme": [
+   {
+    "step": "Figure, given, to prove and the construction",
+    "marks": 1
+   },
+   {
+    "step": "$\\triangle APQ\\cong\\triangle CRQ$ (AAS) with reasons",
+    "marks": 1
+   },
+   {
+    "step": "$PQ=QR$, $CR=BP$; BCRP a parallelogram (equal and parallel pair)",
+    "marks": 1
+   },
+   {
+    "step": "$PQ\\parallel BC$, $PQ=\\tfrac12BC$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Perimeter 15 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Midpoint Theorem",
+  "hint": "Draw the line through C parallel to BA.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q24",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stem": "P, Q, R, S are the midpoints of sides AB, BC, CD and DA of quadrilateral ABCD. (i) Prove that PQRS is a parallelogram. (ii) Show that if $AC=BD$, PQRS is a rhombus. (iii) If $AC=BD=10$ cm, find the perimeter of PQRS.",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\n**(i) Given:** P, Q, R, S midpoints of AB, BC, CD, DA.<br>**To prove:** PQRS is a parallelogram.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 190\" role=\"img\" aria-label=\"Quadrilateral ABCD with the midpoints P, Q, R, S of its sides joined to make a parallelogram PQRS; diagonal AC dashed\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M60,40 L215,20 L270,165 L35,140 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M60,40 L270,165\" stroke-dasharray=\"5 4\"/><path d=\"M137.5,30.0 L242.5,92.5 L152.5,152.5 L47.5,90.0 Z\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><circle cx=\"137.5\" cy=\"30.0\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"242.5\" cy=\"92.5\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"152.5\" cy=\"152.5\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"47.5\" cy=\"90.0\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"50\" y=\"36\">A</text><text x=\"223\" y=\"16\">B</text><text x=\"280\" y=\"173\">C</text><text x=\"25\" y=\"148\">D</text><text x=\"135.5\" y=\"22.0\">P</text><text x=\"254.5\" y=\"94.5\">Q</text><text x=\"154.5\" y=\"168.5\">R</text><text x=\"35.5\" y=\"94.0\">S</text></g></svg><figcaption>PQ and SR are both parallel to AC and half of it.</figcaption></figure>\n\nJoin AC. In $\\triangle ABC$, by the <u>Midpoint Theorem</u>: $PQ\\parallel AC$, $PQ=\\tfrac12AC$.\nIn $\\triangle ADC$: $SR\\parallel AC$, $SR=\\tfrac12AC$.\n\nSo $PQ\\parallel SR$ and $PQ=SR$: <mark>one pair of opposite sides equal and parallel</mark>, so PQRS is a parallelogram.\n\n**(ii)** In the same way, with diagonal BD, $QR=PS=\\tfrac12BD$. If $AC=BD$ then $PQ=QR$: a parallelogram with adjacent sides equal is a <u>rhombus</u>.\n\n**(iii)** Each side is $\\tfrac12\\times10=5$ cm:\n$$\\boxed{\\text{perimeter}=20\\text{ cm}}$$\n\n:::tip Your answer must contain\n- the Midpoint Theorem in both triangles\n- the test \"equal and parallel pair\"\n- (ii) sides $\\tfrac12AC$ and $\\tfrac12BD$\n:::\n\n**Marks are lost for:** using only one triangle and concluding a parallelogram.",
+  "scheme": [
+   {
+    "step": "Figure; $PQ\\parallel AC$, $PQ=\\tfrac12AC$ in $\\triangle ABC$",
+    "marks": 1
+   },
+   {
+    "step": "$SR\\parallel AC$, $SR=\\tfrac12AC$ in $\\triangle ADC$",
+    "marks": 1
+   },
+   {
+    "step": "Equal and parallel pair, so PQRS is a parallelogram",
+    "marks": 1
+   },
+   {
+    "step": "$QR=\\tfrac12BD$; with $AC=BD$ adjacent sides equal: a rhombus",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Perimeter 20 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Varignon parallelogram",
+  "hint": "Join one diagonal and use two triangles.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q25",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stem": "ABCD is a parallelogram with $AB\\ne BC$. Prove that the four bisectors of its angles enclose a rectangle. Why is $AB\\ne BC$ needed?",
+  "model_answer": "*How much to write: 10 lines · 7 minutes.*\n\n**Given:** ABCD a parallelogram, $AB\\ne BC$; the bisectors of $\\angle A,\\angle B,\\angle C,\\angle D$ meet in pairs at the corners of PQRS.<br>**To prove:** PQRS is a rectangle.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 310 170\" role=\"img\" aria-label=\"Parallelogram ABCD whose four angle bisectors meet in pairs at the corners of a rectangle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M40,150 L230,150 L290,50 L100,50 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M40,150 L183.9,68.5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M230,150 L183.9,68.5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M290,50 L146.1,131.5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M100,50 L146.1,131.5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M183.9,68.5 L201.7,100.0 L146.1,131.5 L128.3,100.0 Z\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"30\" y=\"156\">A</text><text x=\"240\" y=\"156\">B</text><text x=\"300\" y=\"48\">C</text><text x=\"90\" y=\"48\">D</text></g></svg><figcaption>The four angle bisectors enclose a rectangle.</figcaption></figure>\n\nLet the bisectors of $\\angle A$ and $\\angle B$ meet at S. $\\angle A+\\angle B=180^\\circ$ (<u>co-interior angles</u>, $AD\\parallel BC$), so\n$$\\angle SAB+\\angle SBA=\\tfrac12(\\angle A+\\angle B)=90^\\circ$$\nIn $\\triangle ASB$ the angle sum gives <mark>$\\angle ASB=90^\\circ$</mark>.\n\nThe same argument at each pair of neighbouring angles ($\\angle B,\\angle C$; $\\angle C,\\angle D$; $\\angle D,\\angle A$) gives a right angle at each of the other three corners. A quadrilateral with four right angles is a <u>rectangle</u>.\n\n**Why $AB\\ne BC$:** in a rhombus each diagonal bisects two angles, so all four bisectors are the diagonals and pass through one point: no rectangle is formed.\n\n:::tip Your answer must contain\n- $\\angle A+\\angle B=180^\\circ$ with its reason\n- halving to get $90^\\circ$ and the angle sum of $\\triangle ASB$\n- the rhombus reason for $AB\\ne BC$\n:::\n\n**Marks are lost for:** proving one right angle and not saying the rest follow the same way.",
+  "scheme": [
+   {
+    "step": "Figure, given, to prove",
+    "marks": 1
+   },
+   {
+    "step": "$\\angle A+\\angle B=180^\\circ$ (co-interior)",
+    "marks": 1
+   },
+   {
+    "step": "Halves add to $90^\\circ$, so $\\angle ASB=90^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "Same at the other three corners: a rectangle",
+    "marks": 1
+   },
+   {
+    "step": "Rhombus: bisectors are the diagonals and meet at one point",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Angle bisectors of a parallelogram",
+  "hint": "Add half of ∠A and half of ∠B.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q26",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stem": "**A pantograph.** A sign-maker copies a logo twice as large with a pantograph. Bars OA and AP are each 40 cm long and pinned at A; B and C are their midpoints. Bars BT and TC, each 20 cm, are pinned so that BACT is a quadrilateral with BT = AC and TC = BA. O is pinned to the table; the tracer is at T and the pen at P.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What kind of quadrilateral is BACT? Give the test.",
+    "marks": 1,
+    "model_answer": "A parallelogram: both pairs of opposite sides are equal (BT = AC = 20 cm, TC = BA = 20 cm).",
+    "scheme": [
+     {
+      "step": "Parallelogram, opposite sides equal",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "The tracer moves 6 cm across the logo. How far does the pen move?",
+    "marks": 1,
+    "model_answer": "T is always the midpoint of OP, so OP = 2 OT: the pen moves 12 cm.",
+    "scheme": [
+     {
+      "step": "12 cm (OP = 2 × OT)",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "The tracer goes round a rectangle 5 cm by 3 cm. Find the area of the rectangle the pen draws, and compare it with the original. **OR** Why must BACT stay a parallelogram as the bars move?",
+    "marks": 2,
+    "model_answer": "Copy 10 cm by 6 cm, area 60 cm², four times the original 15 cm².<br>**OR:** the bar lengths never change, so both pairs of opposite sides stay equal, and a quadrilateral with both pairs of opposite sides equal is a parallelogram.",
+    "scheme": [
+     {
+      "step": "Copy 10 cm × 6 cm (OR: bar lengths fixed, opposite sides stay equal)",
+      "marks": 1
+     },
+     {
+      "step": "Area 60 cm², 4 times 15 cm² (OR: so it stays a parallelogram)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** BACT is a <u>parallelogram</u>: both pairs of opposite sides are equal (each 20 cm).\n\n**(ii)** B is the midpoint of OA and BT ∥ AP with $BT=\\tfrac12AP$, so T is the midpoint of OP (converse of the Midpoint Theorem in $\\triangle OAP$). <mark>OP = 2 OT</mark>, so the pen moves $2\\times6=12$ cm.\n\n**(iii)** Every length doubles: the copy is 10 cm by 6 cm,\n$$\\boxed{\\text{area}=60\\text{ cm}^2=4\\times15\\text{ cm}^2}$$\n**OR:** the bars keep their lengths, so opposite sides of BACT stay equal: it stays a parallelogram.\n\n:::tip Your answer must contain\n- the parallelogram test named\n- lengths doubled, area four times\n:::\n\n**Marks are lost for:** doubling the area instead of the lengths (30 cm²).",
+  "stars": 1,
+  "topic": "Parallelogram linkage",
+  "hint": "Where is T on the line OP?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-12-q27",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stem": "**A triangular park.** A park is the triangle ABC with AB = 120 m, AC = 90 m and BC = 150 m. Straight paths join the midpoints P, Q, R of AB, AC and BC. A fountain stands at the centroid G, where the medians meet.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the total length of the three paths PQ, QR and RP.",
+    "marks": 1,
+    "model_answer": "Each is half a side: ½(120 + 90 + 150) = 180 m.",
+    "scheme": [
+     {
+      "step": "180 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "To which side is PQ parallel, and how long is it?",
+    "marks": 1,
+    "model_answer": "PQ ∥ BC, PQ = ½ × 150 = 75 m (Midpoint Theorem).",
+    "scheme": [
+     {
+      "step": "Parallel to BC, 75 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Show that ∠A = 90°, and find how far the fountain is from gate A. (The median to the hypotenuse is half the hypotenuse.) **OR** Find the distance from the fountain to R.",
+    "marks": 2,
+    "model_answer": "90² + 120² = 8100 + 14400 = 22500 = 150², so ∠A = 90°. Median AR = 75 m, AG = ⅔ × 75 = 50 m.<br>**OR:** GR = ⅓ × 75 = 25 m.",
+    "scheme": [
+     {
+      "step": "90² + 120² = 150², so ∠A = 90°; AR = 75 m",
+      "marks": 1
+     },
+     {
+      "step": "AG = 50 m (OR: GR = 25 m)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 5 minutes in all.*\n\n**(i)** By the <u>Midpoint Theorem</u> each path is half a side:\n$$\\tfrac12(120+90+150)=180\\text{ m}$$\n\n**(ii)** $PQ\\parallel BC$ and $PQ=\\tfrac12\\times150=75$ m.\n\n**(iii)** $90^2+120^2=22500=150^2$, so by the converse of the Baudhāyana–Pythagoras theorem $\\angle A=90^\\circ$. The median AR to the hypotenuse is $\\tfrac12\\times150=75$ m, and <mark>the centroid is $\\tfrac23$ of the way from A</mark>:\n$$\\boxed{AG=50\\text{ m}}$$\n**OR:** $GR=\\tfrac13\\times75=25$ m.\n\n:::tip Your answer must contain\n- half of each side in (i)\n- the 2 : 1 rule from the vertex in (iii)\n:::\n\n**Marks are lost for:** taking AG as one third of the median.",
+  "stars": 2,
+  "topic": "Midpoint Theorem and centroid",
+  "hint": "Each midpoint path is half of which side?",
+  "label": "NCERT-based"
+ }
+]

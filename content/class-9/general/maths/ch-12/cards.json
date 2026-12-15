@@ -1,0 +1,156 @@
+[
+ {
+  "id": "hook-pushed-grid",
+  "kind": "event",
+  "title": "A grid that slides",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A pinned grid of rectangles pushed into parallelograms\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M40,30 L20,110 M80,30 L60,110 M120,30 L100,110 M160,30 L140,110\" class=\"u\" stroke-width=\"2\"/><path d=\"M40,30 H160 M30,70 H150 M20,110 H140\" class=\"u\" stroke-width=\"2\"/><path d=\"M175,70 H205 M199,64 L205,70 L199,76\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"120\" y=\"135\">push the side of a grid</text></g></svg>",
+  "tags": [
+   "story"
+  ],
+  "back": "Push a pinned grid of rectangles: it becomes a grid of parallelograms. Every parallelogram tiles the plane."
+ },
+ {
+  "id": "four-point-figures",
+  "kind": "figure",
+  "title": "What counts as a quadrilateral",
+  "svg": "ref: notes#four-point-figures",
+  "stars": 1,
+  "tags": [
+   "definition"
+  ],
+  "back": "Same plane, no three vertices collinear, sides neither overlap nor cross."
+ },
+ {
+  "id": "convex-test",
+  "kind": "figure",
+  "title": "Convex or not",
+  "svg": "ref: notes#convex-test",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Convex: every angle under 180°, and the diagonals cross. A dent means a reflex angle."
+ },
+ {
+  "id": "parallelogram-proof",
+  "kind": "figure",
+  "title": "Parallelogram properties",
+  "svg": "ref: notes#parallelogram-proof",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Opposite sides equal, opposite angles equal, diagonals bisect each other."
+ },
+ {
+  "id": "adjacent-angles",
+  "kind": "formula",
+  "title": "Adjacent angles",
+  "tex": "\\angle A+\\angle B=180^\\circ",
+  "legend": [
+   "A, B = neighbouring angles"
+  ],
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Co-interior angles. Equal opposite angles force this, so they make a parallelogram."
+ },
+ {
+  "id": "five-tests",
+  "kind": "mnemonic",
+  "title": "Please Show All Details Exactly",
+  "svg": "ref: notes#parallelogram-proof",
+  "tags": [
+   "mnemonic"
+  ],
+  "back": "Parallel pairs, equal Sides, equal Angles, bisecting Diagonals, one Equal-and-parallel pair."
+ },
+ {
+  "id": "bisector-rectangle",
+  "kind": "figure",
+  "title": "Angle bisectors make a rectangle",
+  "svg": "ref: notes#bisector-rectangle",
+  "stars": 1,
+  "tags": [
+   "5-mark"
+  ],
+  "back": "Half of ∠A plus half of ∠B is 90°, so the bisectors meet at right angles."
+ },
+ {
+  "id": "pantograph",
+  "kind": "figure",
+  "title": "Pantograph",
+  "svg": "ref: notes#pantograph",
+  "stars": 1,
+  "tags": [
+   "case"
+  ],
+  "back": "BACT stays a parallelogram, so T is always the midpoint of OP: the pen draws twice as big."
+ },
+ {
+  "id": "four-triangles",
+  "kind": "process",
+  "title": "Four triangles from one",
+  "svg": "ref: notes#four-triangles-steps",
+  "stars": 2,
+  "tags": [
+   "activity"
+  ],
+  "back": "Join the three midpoints: four congruent triangles, each half the size of the original."
+ },
+ {
+  "id": "midpoint-proof",
+  "kind": "figure",
+  "title": "Midpoint Theorem proof",
+  "svg": "ref: notes#midpoint-proof",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ],
+  "back": "Line through C parallel to BA; △APQ ≅ △CRQ (AAS); BCRP a parallelogram; PQ = ½BC."
+ },
+ {
+  "id": "mid-mid-half",
+  "kind": "mnemonic",
+  "title": "Mid to mid: half and parallel",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A triangle with the segment joining two midpoints, parallel to the base and half as long\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M120,20 L40,120 L200,120 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M80,70 L160,70\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\"><text x=\"120\" y=\"64\">half</text><text x=\"120\" y=\"140\">base</text></g></svg>",
+  "tags": [
+   "mnemonic"
+  ],
+  "back": "The segment joining two midpoints is parallel to the third side and half its length."
+ },
+ {
+  "id": "centroid",
+  "kind": "figure",
+  "title": "Centroid 2 : 1",
+  "svg": "ref: notes#centroid",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Medians meet at the centroid, two thirds of the way from each vertex."
+ },
+ {
+  "id": "varignon",
+  "kind": "figure",
+  "title": "Varignon parallelogram",
+  "svg": "ref: notes#varignon",
+  "stars": 2,
+  "tags": [
+   "3-mark"
+  ],
+  "back": "Midpoints of any quadrilateral form a parallelogram; sides are half the diagonals."
+ },
+ {
+  "id": "tiling",
+  "kind": "compare",
+  "title": "Which shapes tile?",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Three regular pentagons round a point leave a gap\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\"><text x=\"120\" y=\"50\">3 × 108° = 324°: gap</text><text x=\"120\" y=\"80\">4 × 108° = 432°: overlap</text><text x=\"120\" y=\"110\">4 × quad angles = 360° ✓</text></g></svg>",
+  "stars": 1,
+  "tags": [
+   "1-mark"
+  ],
+  "back": "Any quadrilateral tiles (its angles add to 360°). A regular pentagon cannot."
+ }
+]

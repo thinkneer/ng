@@ -373,6 +373,29 @@
    ]
   },
   {
+   "id": "centroid",
+   "word": "centroid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-troyd",
+   "short": "where the three medians of a triangle meet",
+   "senses": [
+    {
+     "meaning": "The point where the three medians of a triangle meet; it divides each median 2 : 1 from the vertex and is the triangle's balance point.",
+     "example": "A card triangle balances on a pencil tip placed at its centroid.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Two thirds from the vertex, one third from the side.",
+   "related": [
+    "median-of-a-triangle",
+    "concurrent"
+   ]
+  },
+  {
    "id": "certain-event",
    "word": "certain event",
    "kind": "term",
@@ -1250,6 +1273,27 @@
    ]
   },
   {
+   "id": "concurrent",
+   "word": "concurrent",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "kun-KUR-unt",
+   "short": "passing through one common point",
+   "senses": [
+    {
+     "meaning": "Three or more lines are concurrent when they all pass through one point.",
+     "example": "The three medians of any triangle are concurrent.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "centroid"
+   ]
+  },
+  {
    "id": "concyclic",
    "word": "concyclic",
    "kind": "term",
@@ -1589,6 +1633,29 @@
       "9"
      ]
     }
+   ]
+  },
+  {
+   "id": "convex",
+   "word": "convex",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "KON-veks",
+   "short": "with no dent: every angle less than 180°",
+   "senses": [
+    {
+     "meaning": "A polygon is convex when every internal angle is less than 180°; for a quadrilateral this is the same as its diagonals crossing.",
+     "example": "An arrowhead shape with a dent is not convex.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "tip": "Convex bulges out; a dent makes it non-convex.",
+   "related": [
+    "reflex-angle",
+    "quadrilateral"
    ]
   },
   {

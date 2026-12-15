@@ -953,12 +953,120 @@
                       "number": 12,
                       "title": "Quadrilaterals",
                       "unit": "IV",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit IV Geometry: 25 marks shared with ch-05 and ch-09 (CBSE 2026-27); parallelogram tests and their proofs (3–5 marks), the Midpoint Theorem and its converse (3–5 marks), angle and length numericals from parallelograms, midpoints and the centroid (1–3 marks) are favourites (estimate)",
+                      "summary": "Exact definition · convex, non-convex, self-intersecting · parallelogram properties and the four converse tests · rectangles and rhombuses · pantograph · Midpoint Theorem and converse · centroid 2 : 1 · Varignon parallelogram · tiling with any quadrilateral",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "figure": 7,
+                        "draw": 3,
+                        "numerical": 5,
+                        "explain": 3,
+                        "derive": 2,
+                        "mnemonic": 5,
+                        "steps": 1,
+                        "graph": 1
+                      },
+                      "words": 4868,
+                      "read_minutes": 20,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iemh204",
+                        "pages": [
+                          1,
+                          34
+                        ],
+                        "start_at": "Quadrilaterals, which we also",
+                        "end_before": "Chapter Summary",
+                        "drop": [
+                          "Ganita Manjari"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "Imagine that tiling with",
+                            "notes": "Tiles, grids and a frame that slides"
+                          },
+                          {
+                            "at": "12.1 What Exactly",
+                            "notes": "What exactly is a quadrilateral?"
+                          },
+                          {
+                            "at": "Convex Quadrilaterals",
+                            "notes": "Convex, non-convex and self-intersecting"
+                          },
+                          {
+                            "at": "12.2 Parallelograms",
+                            "notes": "Parallelograms: three properties you already know"
+                          },
+                          {
+                            "at": "We will now deduce",
+                            "notes": "Running a proof backwards: equal opposite sides"
+                          },
+                          {
+                            "at": "Theorem 3 (converse",
+                            "notes": "Equal opposite angles, supplementary neighbours"
+                          },
+                          {
+                            "at": "Theorem 4 (converse",
+                            "notes": "Diagonals that bisect, and one equal parallel pair"
+                          },
+                          {
+                            "at": "Exercise Set 12.2",
+                            "notes": "Rectangles, rhombuses and squares"
+                          },
+                          {
+                            "at": "12.3 Applications of",
+                            "notes": "Parallelograms at work"
+                          },
+                          {
+                            "at": "12.3.1 An Important",
+                            "notes": "The Midpoint Theorem"
+                          },
+                          {
+                            "at": "Read the statement of",
+                            "notes": "The converse: a parallel line through a midpoint"
+                          },
+                          {
+                            "at": "12.3.2 A Surprising",
+                            "notes": "Medians meet at the centroid"
+                          },
+                          {
+                            "at": "We started this section",
+                            "notes": "Varignon's parallelogram"
+                          },
+                          {
+                            "at": "12.4 Tiling the Plane",
+                            "notes": "Tiling the plane with any quadrilateral"
+                          },
+                          {
+                            "at": "End - of",
+                            "notes": "Going further (enrichment, not assessed)"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 10
                     }
                   ]
                 },
@@ -1342,10 +1450,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 11,
-                "mustknow": 11,
-                "formulas": 11,
-                "questions": 11,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -4781,7 +4889,7 @@
                       "words": 1640,
                       "read_minutes": 4,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 10
                     }
                   ]
                 },
@@ -6906,7 +7014,7 @@
                       "words": 2341,
                       "read_minutes": 6,
                       "cards": 10,
-                      "mnemonics": 4
+                      "mnemonics": 10
                     }
                   ]
                 },

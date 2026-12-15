@@ -64,6 +64,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 Maths ch-12 (Quadrilaterals, iemh204, Part II, 34 pages): a theorem-heavy chapter reads best as one question, **what must we check and what comes free?**, with each converse proved by running the forward proof backwards (same triangles, different test) and saying so out loud.
+- One quantity in three places worked again: the half-turn about a side's midpoint carries the tiling figure, a Sheets famous problem and Sallows' 2014 median pieces; the pushed pinned grid opens the chapter and returns as the living graph (diagonals equal only at 90°: the carpenter's check).
+- Build slips: `ng-steps` needs `data-step="1"` on the base drawing too; `ng-fill` cells must be whole `[[…]]` (put the prompt in the left cell); a dictionary `short` over 90 characters fails the whole letter file and floods the log with "not in m.json" errors, so read the first non-link error.
+- Tilings in SVG overflow the viewBox: clip each tile polygon to the frame in the generator script (Sutherland–Hodgman), never leave tiles half outside. A Python helper that turns `class_=` into `class-` silently loses the unit colour: render once before writing notes.
+- Notes ran to 4 000 words on first draft: write ~150 words a section for a 15-section chapter, put the worked example only in questions when it repeats one.
 - 2026-12-15 · Class 9 Maths ch-11 (The World of Algorithms, iemh203 from Drive, Part II, 14 pages): a chapter about *method* rather than facts clicks when every algorithm is judged by the same two questions, **is it right, and how much work does it take?**, and the work is made visible (a graph of counting vs columns, 204 checks vs 3 divisions).
 - One pair of numbers (84, 120) carried from the divisor lists to the Venn, the faster scans, Euclid's subtraction, the division ladder and the squares on a floor let the student see each method improve on the last with nothing else changing.
 - The book's own steps had a slip ("more than 10" for the carry): writing exact algorithms means checking the edge case (a column of exactly 10), and the edge case makes a good trap tip and A–R.
