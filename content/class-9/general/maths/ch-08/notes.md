@@ -186,7 +186,6 @@ id: watch-virahanka-numbers
 title: The Virahāṅka–Fibonacci Numbers!
 youtube: https://www.youtube.com/watch?v=tIOo7qySqEw
 channel: Khan Academy India
-audience: admin
 note: Counting rhythms of short and long beats, the way Virahāṅka found the sequence. List all rhythms of 5 beats on paper and check you get 8.
 ```
 
@@ -541,8 +540,8 @@ id: watch-sierpinski-triangle
 title: A 1.58-Dimensional Object
 youtube: https://www.youtube.com/watch?v=FnRhnZbDprE
 channel: Numberphile
-audience: admin
 note: How the Sierpiński triangle is built and why it is called 1.58-dimensional (that part is beyond Class 9). Draw stage 3 on paper and count its shaded triangles.
+audience: admin
 ```
 
 **In one breath:** The Sierpiński triangle replaces each black triangle by three half-size ones: the count grows as $3^n$ while the black area shrinks as $\left(\tfrac34\right)^n$, two GPs from one picture.

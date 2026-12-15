@@ -42,7 +42,6 @@ id: watch-simpsons-paradox
 title: Simpson's Paradox
 youtube: https://www.youtube.com/watch?v=ebEkn-BiW5k
 channel: minutephysics
-audience: admin
 note: How combining groups can flip a comparison, the extreme form of the trap in this section. Make your own two-class marks table on paper where this happens.
 ```
 

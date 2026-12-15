@@ -150,8 +150,8 @@ id: watch-pi-irrational
 title: Pi is IRRATIONAL: animation of a gorgeous proof
 youtube: https://www.youtube.com/watch?v=Lk_QF_hcM8A
 channel: Mathologer
-audience: admin
 note: A full proof, well beyond Class 9: watch it for the idea that close fractions like 22/7 are never exact. Then write 22/7 and 355/113 as decimals and compare them with 3.14159.
+audience: admin
 ```
 
 **In one breath:** π has endless digits that never repeat, so it is irrational and no fraction equals it. $\tfrac{22}{7}$ and 3.14 are approximations: write ≈, not =.
@@ -609,8 +609,8 @@ id: watch-circle-area-rings
 title: The essence of calculus (first minutes: area of a circle from rings)
 youtube: https://www.youtube.com/watch?v=WUvTyaaNkzM
 channel: 3Blue1Brown
-audience: admin
 note: The opening shows a circle cut into thin rings that unroll into a triangle. Watch the first part, then redraw the rings-to-triangle picture on paper and read πr² off it.
+audience: admin
 ```
 
 **In one breath:** For every shape, perimeter² ÷ area is fixed; for a circle it is $4\pi$. Slices laid head to tail make a parallelogram of base $\pi r$ and height $r$, so $A=\pi r^2$.

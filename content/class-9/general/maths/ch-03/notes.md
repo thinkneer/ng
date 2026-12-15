@@ -392,8 +392,8 @@ id: watch-madhava-pi-series
 title: Powell's Pi Paradox: the genius 14th century Indian solution
 youtube: https://www.youtube.com/watch?v=ypxKzWi-Bwg
 channel: Mathologer
-audience: admin
 note: Why adding Mādhava's series term by term behaves strangely, and how Mādhava's correction terms fix it. Write the first five terms on paper and add them by hand to see how slowly they close in on π/4.
+audience: admin
 ```
 
 **In one breath:** $\pi$ is irrational (Lambert, 1761), so fractions like 3.1416 are only near values. Mādhava wrote it exactly as an endless sum, $4(1-\tfrac13+\tfrac15-\cdots)$.

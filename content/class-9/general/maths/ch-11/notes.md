@@ -312,7 +312,6 @@ id: watch-euclid-algorithm
 title: Euclid's Algorithm
 youtube: https://www.youtube.com/watch?v=6Y3jHHE_hbA
 channel: Numberphile
-audience: admin
 note: Euclid's method for the gcd, shown step by step. Then run it on paper for 1071 and 462 and check your answer, 21.
 ```
 

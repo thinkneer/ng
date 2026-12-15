@@ -110,7 +110,6 @@ id: watch-coordinate-plane
 title: Introduction to the coordinate plane
 youtube: https://www.youtube.com/watch?v=pAlq9fFwtus
 channel: Khan Academy
-audience: admin
 note: A short walk through axes, origin and plotting points. Afterwards, draw both axes on squared paper and plot five points from memory, one in each quadrant and one on an axis.
 ```
 
