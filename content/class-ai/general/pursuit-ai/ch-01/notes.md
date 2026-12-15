@@ -581,7 +581,7 @@ check: Best $\eta=2/(\lambda_{\max}+\lambda_{\min})$ gives factor $\frac{\kappa-
 check: Steps per factor $e$ about $\kappa/2$ for large $\kappa$ | 1
 ```
 
-**Mentor check.** Answer on paper, photograph it and send it in this chapter's thread. Your answers decide whether the next chapter moves on, goes deeper, or goes back.
+**Mentor check.** Answer on paper. If you study with a mentor or teacher, send them a photo. Your answers decide whether the next chapter moves on, goes deeper, or goes back.
 
 - Why is "squared loss is just convenient" wrong? Give the full reason in three lines.
 - Your raw chiller fit has $\kappa\approx66\,000$. Without computing, would adding the humidity column (values 0.3–0.8) make $\kappa$ better or worse, and why?

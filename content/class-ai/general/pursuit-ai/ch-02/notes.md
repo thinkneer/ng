@@ -528,7 +528,7 @@ check: All $\mathbb E[u_i^2]$ equal and add to 1, so each is $1/d$ | 1
 check: $1/\sqrt{768}\approx0.036$: within about $2^\circ$ of $90^\circ$ | 1
 ```
 
-**Mentor check.** Answer on paper and send a photo or your answers in this chapter's thread.
+**Mentor check.** Answer on paper. If you study with a mentor or teacher, send them a photo of your answers.
 
 - Prove, in four lines, that Pearson's correlation coefficient lies between −1 and 1, and say exactly when it equals 1.
 - **Predict before you run:** in the high-dimensional experiment, replace the normal components by uniform ones on $[-1,1]$. Which columns of the table change and which do not? Then run it and explain.
