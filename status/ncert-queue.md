@@ -48,7 +48,6 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 **Next lane:** Priority (Class 12 question banks), then Class 9
 
 ## Claimed
-- class-9 maths ch-14 · 2026-12-15 03:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -89,7 +88,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] maths ch-11
 - [x] maths ch-12
 - [x] maths ch-13
-- [ ] maths ch-14
+- [x] maths ch-14
 - [ ] social-science ch-03 … ch-15, one per run, then the ch-01/02 quality pass
 - [ ] hindi setup + ch-01, then ch-02 … ch-12
 
@@ -199,3 +198,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 00:57 UTC · Class 9 · maths ch-11 The World of Algorithms (iemh203 from Drive, Part II, 14 pages) · new chapter: 14 sections, own figures with pins (divisors Venn of 84 and 120, tiling bars, Euclid's squares + `ng-draw`), long-division ladder, 2 `ng-steps` (column addition, squares), living graph (counting dots vs adding columns), `ng-derive` gcd(m, n) = gcd(n, m − n), 3 `ng-numerical`, 8 `ng-fill`, 4 mnemonics, Sheets page (derivation + hardest pair (89, 55) with Lamé + *Nine Chapters* mutual subtraction), 27 questions, 14 cards, 17 new dictionary terms, 3 timeline events, recipe 13/13 · next: maths ch-12 Quadrilaterals (iemh204)
 - 2026-12-15 01:59 UTC · Class 9 · maths ch-12 Quadrilaterals (iemh204 from Drive, Part II, 34 pages) · new chapter: 15 sections, 12 own figures (7 with pins, 3 `ng-draw`, four-triangles `ng-steps`), living graph of a pushed frame's diagonals, 2 `ng-derive`, 5 `ng-numerical`, 5 mnemonics, 4 discovery cards; Sheets page (Midpoint Theorem + converse derivation; Sallows' three triangles; why any quadrilateral tiles); 27 questions, 14 cards, 22 new dictionary terms + 1 sense (30 links), 4 timeline events; recipe iemh204 15/15 sections · next: maths ch-13 Two Variables, One Line (iemh205)
 - 2026-12-15 02:58 UTC · Class 9 · maths ch-13 Two Variables, One Line (iemh205 from Drive, Part II, 38 pages) · new chapter: 15 sections with one canteen pair (3x + 2y = 90, x + 4y = 80) carried from one bill to the crossing point; 6 own figures (5 with pins, 2 `ng-draw`), 2 living graphs (ax + by = c sliders; two phone plans and the break-even point), `ng-derive` (m is the slope), 6 `ng-numerical`, 8 `ng-fill`, 3 `ng-explain`, 3 mnemonics, Nine Chapters discovery card + Gauss side note; Sheets (ratio-test derivation; Sunzi's chickens and rabbits; Mahāvīra's swapped prices); 27 questions, 14 cards, 19 new dictionary terms (29 links), 4 timeline events; recipe iemh205 15/15 sections · next: maths ch-14 Surface Area and Volume (iemh206)
+- 2026-12-15 03:59 UTC · Class 9 · maths ch-14 Math of Space: Surface Area and Volume (last Maths chapter) · new chapter: 16 sections, 8 own figures (5 with pins, 4 `ng-draw`), best-can and k/k²/k³ living graphs, Sheets (cone CSA two ways; least-metal can; Kepler's oranges), 27 questions, 14 cards, 19 new dictionary terms + 1 sense, 3 timeline events, recipe iemh206 16/16 · next: Class 9 social-science ch-03

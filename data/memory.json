@@ -958,6 +958,71 @@
    "prompt": "f′(c) = 0 and f″(c) < 0. Maximum or minimum?"
   }
  ],
+ "maths/ch-14": [
+  {
+   "id": "every-pair-twice",
+   "title": "Total surface area of a cuboid",
+   "trick": "**Every pair, twice**",
+   "meaning": [
+    "Multiply each pair of edges ($lw$, $wh$, $hl$), add the three products, then double."
+   ],
+   "prompt": "How do you get the total surface area of a cuboid from l, w and h?"
+  },
+  {
+   "id": "cone-third",
+   "title": "Cone and cylinder",
+   "trick": "**Three cones fill a can**",
+   "meaning": [
+    "Same base, same height: cone $=\\tfrac13$ cylinder, so $V=\\tfrac13\\pi r^2h$."
+   ],
+   "prompt": "How is the volume of a cone related to the cylinder on the same base and height?"
+  },
+  {
+   "id": "one-two-three",
+   "title": "Cone, sphere, cylinder",
+   "trick": "**1 : 2 : 3**",
+   "meaning": [
+    "Cone, sphere and cylinder of radius $r$ and height $2r$ have volumes $\\tfrac23\\pi r^3$, $\\tfrac43\\pi r^3$, $2\\pi r^3$."
+   ],
+   "prompt": "What is the ratio of the volumes of a cone, sphere and cylinder with radius r and height 2r?"
+  },
+  {
+   "id": "line-square-cube",
+   "title": "Scaling a solid by k",
+   "trick": "**Line, square, cube**",
+   "meaning": [
+    "Lengths × $k$, areas × $k^2$, volumes × $k^3$."
+   ],
+   "prompt": "If every length of a solid is multiplied by k, what happens to its area and volume?"
+  },
+  {
+   "id": "one-two-three-recall",
+   "title": "Cone, sphere and cylinder in one box",
+   "trick": "**1 : 2 : 3**",
+   "meaning": [
+    "With radius r and height 2r: cone ⅔πr³, sphere ⁴⁄₃πr³, cylinder 2πr³."
+   ],
+   "prompt": "Give the volume ratio of a cone, a sphere and a cylinder of radius r and height 2r."
+  },
+  {
+   "id": "favourable-over-total",
+   "title": "The probability fraction",
+   "trick": "**F over T: Favourable over Total**",
+   "meaning": [
+    "Count the **F**avourable outcomes for the top, **T**otal outcomes for the bottom. If your answer is more than 1 or negative, you have counted wrongly."
+   ],
+   "prompt": "What goes on the top and the bottom of the probability fraction?"
+  },
+  {
+   "id": "at-least-one",
+   "title": "\"At least one\"",
+   "trick": "**At least one = 1 − none**",
+   "meaning": [
+    "Instead of counting every case with one or more, count the single case with **none** and subtract from 1."
+   ],
+   "prompt": "How do you find the probability of \"at least one\" quickly?"
+  }
+ ],
  "maths/ch-07": [
   {
    "id": "zero-to-one",
@@ -2443,26 +2508,6 @@
     "Greet · Hook · Purpose · Body 1 · Body 2 · Conclusion · Thank you."
    ],
    "card": true
-  }
- ],
- "maths/ch-14": [
-  {
-   "id": "favourable-over-total",
-   "title": "The probability fraction",
-   "trick": "**F over T: Favourable over Total**",
-   "meaning": [
-    "Count the **F**avourable outcomes for the top, **T**otal outcomes for the bottom. If your answer is more than 1 or negative, you have counted wrongly."
-   ],
-   "prompt": "What goes on the top and the bottom of the probability fraction?"
-  },
-  {
-   "id": "at-least-one",
-   "title": "\"At least one\"",
-   "trick": "**At least one = 1 − none**",
-   "meaning": [
-    "Instead of counting every case with one or more, count the single case with **none** and subtract from 1."
-   ],
-   "prompt": "How do you find the probability of \"at least one\" quickly?"
   }
  ],
  "physics/ch-01": [

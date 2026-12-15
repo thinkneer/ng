@@ -64,6 +64,11 @@ _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
 _Notes up to run 26 were folded into Lessons on 15 Dec 2026 (run 27). Next condense at run 35 or 40 lines._
+- 2026-12-15 · Class 9 Maths ch-14 (Surface Area and Volume, iemh206, Part II, 26 pages + nets): a formula-heavy chapter reads best with **one question asked of every solid, "wrap it or fill it?"**, and each formula met as picture → numbers → why (net, unrolled rectangle, unrolled sector, three cones of salt, the hat-box cylinder).
+- The cancelling-quantity trick worked again twice: the best can (fixed volume, least metal at h = 2r) as a living graph + Sheets problem + la5, and the grid packing fraction π/6 (radius cancels) as a Sheets problem + case.
+- Mensuration traps are about *which* length or surface: slant vs vertical height, diameter vs radius, open vs closed, curved vs total; one `:::tip` at each point beat a list.
+- Build/check slips: a card `legend` symbol like "hemisphere CSA" is too wide for the 72-px column (put the short symbol first: "CSA = … for a hemisphere"); long `= … = … cm²` chains in model answers WARN at 360 px, so break after the formula onto a second `$$=…$$` line; `ng-graph` needs no slider (drop a dummy one).
+- Book PDFs of Part II end with graph paper and cut-out nets: set `pages` to the printed chapter only (here 1–26 of 42).
 - 2026-12-15 · Class 9 Maths ch-13 (Two Variables, One Line, iemh205, Part II, 38 pages): a pair-of-equations chapter clicks when **one story is unfinished at the start and finished at the end**: one canteen bill fits many prices (section 1), a second bill fixes them (substitution), and the same pair reappears as two crossing lines (graph figure + `ng-draw`).
 - When a chapter overlaps an earlier one (slope and y = ax + b were in ch-02), teach the new angle only (rise over run between *any* two points, the proof that m is the slope, zero vs undefined) and point back, instead of re-teaching.
 - Fee + rate stories are the best living graph for lines: intercept = fee, slope = rate, crossing = break-even, equal rates = parallel lines, so one `ng-graph` shows all three cases of a pair.

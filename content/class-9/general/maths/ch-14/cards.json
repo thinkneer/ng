@@ -1,0 +1,170 @@
+[
+ {
+  "id": "hook-archimedes-tomb",
+  "kind": "event",
+  "title": "Archimedes' tomb",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A stone tomb carved with a sphere inside a cylinder, half hidden by thorny plants\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M70,140 V40 Q120,10 170,40 V140\"/><rect x=\"95\" y=\"52\" width=\"50\" height=\"60\" class=\"u\"/><circle cx=\"120\" cy=\"82\" r=\"25\" class=\"u\" stroke-width=\"2\"/><path d=\"M50,140 Q60,118 72,132 Q80,112 92,136 M150,136 Q160,114 172,130 Q182,112 192,140\" stroke=\"#E0B400\"/><path d=\"M30,140 H210\" stroke-width=\"1\"/></svg>",
+  "back": "He asked for a sphere in a cylinder on his grave: the sphere is ⅔ of the cylinder in volume and surface. Cicero found it in 75 BCE.",
+  "stars": 1,
+  "tags": [
+   "story"
+  ]
+ },
+ {
+  "id": "wrap-or-fill",
+  "kind": "compare",
+  "title": "Wrap it or fill it?",
+  "svg": "ref: notes#cuboid-net",
+  "back": "Surface area = the skin, in cm². Volume = the space inside, in cm³. Decide which one the question wants.",
+  "stars": 2
+ },
+ {
+  "id": "cuboid-formulas",
+  "kind": "formula",
+  "title": "Cuboid and cube",
+  "tex": "\\begin{gathered}2(lw+wh+hl)\\\\V=lwh\\end{gathered}",
+  "legend": [
+   "l, w, h = edges",
+   "cube = 6a² and a³"
+  ],
+  "back": "Every pair of edges, twice. A cube wraps a given volume in the least paper.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "cylinder-unrolled",
+  "kind": "figure",
+  "title": "Unrolled cylinder",
+  "svg": "ref: notes#cylinder-unrolled",
+  "back": "A rectangle 2πr by h: CSA = 2πrh. Add πr² for each closed end.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cylinder-formulas",
+  "kind": "formula",
+  "title": "Cylinder",
+  "tex": "\\begin{gathered}\\text{CSA}=2\\pi rh\\\\V=\\pi r^2h\\end{gathered}",
+  "legend": [
+   "r = radius of base",
+   "h = height"
+  ],
+  "back": "Closed: TSA = 2πr(h + r). Open at one end: 2πrh + πr².",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "cone-net",
+  "kind": "figure",
+  "title": "Cone and its sector",
+  "svg": "ref: notes#cone-net",
+  "back": "Sector of radius l with arc 2πr, so CSA = πrl; l² = r² + h².",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cone-formulas",
+  "kind": "formula",
+  "title": "Cone",
+  "tex": "\\begin{gathered}\\text{CSA}=\\pi rl\\\\V=\\tfrac13\\pi r^2h\\end{gathered}",
+  "legend": [
+   "l = slant height",
+   "h = vertical height"
+  ],
+  "back": "Find l = √(r² + h²) first. TSA = πr(l + r).",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "three-cones",
+  "kind": "process",
+  "title": "Three cones fill a can",
+  "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Three cones of salt poured into one cylinder\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,120 L45,30 L70,120 Z\"/><path d=\"M150,30 V120 M210,30 V120\"/><ellipse cx=\"180\" cy=\"30\" rx=\"30\" ry=\"7\"/><path d=\"M150,120 A30,7 0 0 0 210,120\"/><rect x=\"150\" y=\"60\" width=\"60\" height=\"60\" class=\"uf\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M150,90 H210 M150,60 H210\" stroke-dasharray=\"3 2\" stroke-width=\"1\"/><path d=\"M78,70 C105,40 125,40 142,62\" class=\"u\"/><text x=\"110\" y=\"36\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">× 3</text></svg>",
+  "back": "Same base, same height: the cone is one third of the cylinder.",
+  "stars": 3,
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "id": "square-pyramid",
+  "kind": "figure",
+  "title": "Square pyramid",
+  "svg": "ref: notes#square-pyramid",
+  "back": "V = ⅓ × base × h for any base. Surface: add the faces, using the slant height s.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "sphere-in-cylinder",
+  "kind": "figure",
+  "title": "Sphere in its cylinder",
+  "svg": "ref: notes#sphere-in-cylinder",
+  "back": "Sphere 4πr² = cylinder's curved surface. Volume ⁴⁄₃πr³ = ⅔ of the cylinder.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "sphere-hemisphere",
+  "kind": "formula",
+  "title": "Sphere and hemisphere",
+  "tex": "\\begin{gathered}A=4\\pi r^2\\\\V=\\tfrac43\\pi r^3\\end{gathered}",
+  "legend": [
+   "CSA = 2πr² for a hemisphere",
+   "TSA = 3πr² for a hemisphere"
+  ],
+  "back": "Hemisphere volume ⅔πr³. Bowls and domes use the curved part only.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "one-two-three",
+  "kind": "mnemonic",
+  "title": "1 : 2 : 3",
+  "svg": "ref: notes#sphere-in-cylinder",
+  "back": "Radius r, height 2r: cone ⅔πr³, sphere ⁴⁄₃πr³, cylinder 2πr³.",
+  "stars": 2
+ },
+ {
+  "id": "scale-k",
+  "kind": "formula",
+  "title": "Scale by k",
+  "tex": "\\begin{gathered}A\\to k^2A\\\\V\\to k^3V\\end{gathered}",
+  "legend": [
+   "k = length factor",
+   "r up 10% = V up 33.1%"
+  ],
+  "back": "Line, square, cube. Small things have much surface for their volume.",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ]
+ },
+ {
+  "id": "crow-marbles",
+  "kind": "process",
+  "title": "The thirsty crow",
+  "svg": "<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Marbles dropped into a glass raise the water level\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M80,20 V125 H160 V20\"/><rect x=\"80\" y=\"70\" width=\"80\" height=\"55\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M80,50 H160\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><circle cx=\"100\" cy=\"115\" r=\"7\"/><circle cx=\"118\" cy=\"115\" r=\"7\"/><circle cx=\"136\" cy=\"115\" r=\"7\"/><circle cx=\"120\" cy=\"30\" r=\"7\" class=\"u\"/><text x=\"170\" y=\"54\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">target</text></svg>",
+  "back": "Number of marbles = πR² × rise ÷ ⁴⁄₃πr³. Round up.",
+  "stars": 2,
+  "tags": [
+   "3-mark"
+  ]
+ }
+]

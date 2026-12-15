@@ -1,0 +1,680 @@
+[
+ {
+  "id": "maths9-14-q01",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A cube has volume $216\\ \\text{cm}^3$. Its total surface area is",
+  "options": [
+   "$36\\ \\text{cm}^2$",
+   "$216\\ \\text{cm}^2$",
+   "$144\\ \\text{cm}^2$",
+   "$1296\\ \\text{cm}^2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Side $=\\sqrt[3]{216}=6$ cm, so $\\text{TSA}=6\\times6^2=216\\ \\text{cm}^2$. The same number, but now in square units.",
+  "stars": 3,
+  "topic": "Cube from its volume",
+  "hint": "First find the side with a cube root.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q02",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A cone has base radius 7 cm and height 24 cm. Its slant height is",
+  "options": [
+   "17 cm",
+   "25 cm",
+   "31 cm",
+   "625 cm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $l=\\sqrt{7^2+24^2}=\\sqrt{625}=25$ cm.",
+  "stars": 3,
+  "topic": "Slant height",
+  "hint": "Use $l^2=r^2+h^2$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q03",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The radius of a cylinder is doubled and its height is kept the same. Its volume becomes",
+  "options": [
+   "2 times",
+   "3 times",
+   "4 times",
+   "8 times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $V=\\pi r^2h$; $(2r)^2=4r^2$, so the volume is 4 times.",
+  "stars": 2,
+  "topic": "Changing a cylinder",
+  "hint": "Which power of r is in the volume?",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q04",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The surface area of a sphere of radius 3.5 cm is ($\\pi=\\tfrac{22}{7}$)",
+  "options": [
+   "$38.5\\ \\text{cm}^2$",
+   "$77\\ \\text{cm}^2$",
+   "$154\\ \\text{cm}^2$",
+   "$179.67\\ \\text{cm}^2$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $4\\pi r^2=4\\times\\tfrac{22}{7}\\times12.25=154\\ \\text{cm}^2$. (179.67 is its volume in cm³.)",
+  "stars": 3,
+  "topic": "Surface of a sphere",
+  "hint": "Surface is $4\\pi r^2$, not $\\tfrac43\\pi r^3$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q05",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "How many litres are there in one cubic metre?",
+  "options": [
+   "1",
+   "10",
+   "100",
+   "1000"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $1\\ \\text{m}^3=100\\times100\\times100=10^6\\ \\text{cm}^3$, and $1\\ \\text{L}=1000\\ \\text{cm}^3$, so 1000 L.",
+  "stars": 2,
+  "topic": "Litres and cubic metres",
+  "hint": "Count cm³ in a cube 100 cm on each side.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q06",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "The total surface area of a solid hemisphere of radius $r$ is",
+  "options": [
+   "$2\\pi r^2$",
+   "$4\\pi r^2$",
+   "$3\\pi r^2$",
+   "$\\tfrac23\\pi r^3$"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Curved $2\\pi r^2$ plus the flat circle $\\pi r^2$ gives $3\\pi r^2$.",
+  "stars": 3,
+  "topic": "Hemisphere",
+  "hint": "Curved half of a sphere plus one flat circle.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q07",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A 5-cm cube is cut into 1-cm cubes. The total surface area of the small cubes is how many times that of the big cube?",
+  "options": [
+   "1 time",
+   "25 times",
+   "5 times",
+   "125 times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Big cube: $6\\times25=150$. Small cubes: $125\\times6=750$. Ratio $750\\div150=5$.",
+  "stars": 2,
+  "topic": "Cutting cubes",
+  "hint": "Count the small cubes, then their faces.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q08",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A cylinder holds $90\\ \\text{cm}^3$. A cone with the same base radius and the same height holds",
+  "options": [
+   "$30\\ \\text{cm}^3$",
+   "$45\\ \\text{cm}^3$",
+   "$60\\ \\text{cm}^3$",
+   "$270\\ \\text{cm}^3$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** A cone is one third of its cylinder: $90\\div3=30\\ \\text{cm}^3$.",
+  "stars": 3,
+  "topic": "Cone and cylinder",
+  "hint": "Three cones fill the cylinder.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q09",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stem": "A right triangle with legs 8 cm and 15 cm is spun about the 15-cm leg. The volume of the cone formed is",
+  "options": [
+   "$320\\pi\\ \\text{cm}^3$",
+   "$600\\pi\\ \\text{cm}^3$",
+   "$960\\pi\\ \\text{cm}^3$",
+   "$1088\\pi\\ \\text{cm}^3$"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $h=15$, $r=8$: $V=\\tfrac13\\pi\\times64\\times15=320\\pi\\ \\text{cm}^3$. (Spinning about the 8-cm leg gives $600\\pi$.)",
+  "stars": 2,
+  "topic": "Cone from a triangle",
+  "hint": "The leg you spin about is the height.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q10",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** If the radius of a sphere is doubled, its volume becomes 8 times.<br>**Reason (R):** The volume of a sphere is $\\tfrac43\\pi r^3$, so it varies as $r^3$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true, and R explains A: $(2r)^3=8r^3$.",
+  "stars": 2,
+  "topic": "Scaling a sphere",
+  "hint": "Cube the factor.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q11",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A cube and a cuboid with the same volume have the same surface area.<br>**Reason (R):** The total surface area of a cuboid is $2(lw+wh+hl)$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: $4\\times4\\times4$ and $8\\times4\\times2$ both hold 64 cm³ but have surfaces 96 and 112 cm². R is a true formula.",
+  "stars": 2,
+  "topic": "Same volume, different skin",
+  "hint": "Try a 4 × 4 × 4 cube and an 8 × 4 × 2 box.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q12",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stem": "**Assertion (A):** A cone has one third the volume of a cylinder with the same base radius and height.<br>**Reason (R):** The curved surface area of such a cone is one third of the cylinder's curved surface area.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true (three cones of salt fill the cylinder). R is false: the cone's curved surface is $\\pi rl$, which is not $\\tfrac13\\times2\\pi rh$ in general (for $r=3$, $h=4$: $15\\pi$ vs $8\\pi$).",
+  "stars": 1,
+  "topic": "Cone and cylinder",
+  "hint": "Compare $\\pi rl$ with $2\\pi rh$ for one cone.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q13",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A cuboid is 12 cm long, 8 cm wide and 5 cm high. Find its total surface area and its volume.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $l=12$, $w=8$, $h=5$ cm.<br>**To find:** TSA and $V$.\n\n$$\\text{TSA}=2(96+40+60)=392\\ \\text{cm}^2$$\n$$V=12\\times8\\times5=480\\ \\text{cm}^3$$\n\n$$\\boxed{392\\ \\text{cm}^2,\\ 480\\ \\text{cm}^3}$$\n\n:::tip Your answer must contain\n- <u>all three pairs</u> $lw$, $wh$, $hl$, doubled\n- <mark>cm² for area and cm³ for volume</mark>\n:::\n\n**Marks are lost for:** adding only three faces, or writing both answers in the same unit.",
+  "scheme": [
+   {
+    "step": "TSA 392 cm² with working",
+    "marks": 1
+   },
+   {
+    "step": "Volume 480 cm³",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Cuboid",
+  "hint": "Every pair of edges, then double; volume is $l\\times w\\times h$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q14",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A cone has base radius 6 cm and slant height 10 cm. Find its curved and total surface areas ($\\pi=3.14$).",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $r=6$, $l=10$ cm.<br>**To find:** CSA and TSA.\n\n$$\\text{CSA}=\\pi rl=3.14\\times6\\times10$$\n$$=188.4\\ \\text{cm}^2$$\n$$\\text{TSA}=\\pi r(l+r)$$\n$$=3.14\\times6\\times16=301.44\\ \\text{cm}^2$$\n\n$$\\boxed{188.4\\ \\text{cm}^2,\\ 301.44\\ \\text{cm}^2}$$\n\n:::tip Your answer must contain\n- <u>the slant height</u> in $\\pi rl$\n- <mark>TSA = CSA + base circle</mark>\n:::\n\n**Marks are lost for:** using the slant height as the height, or forgetting the base in TSA.",
+  "scheme": [
+   {
+    "step": "CSA 188.4 cm²",
+    "marks": 1
+   },
+   {
+    "step": "TSA 301.44 cm²",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Cone surfaces",
+  "hint": "The slant height is given: no square root needed.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q15",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "How many cubes of side 10 cm can be packed in a cubical crate of inner side 1.2 m?",
+  "model_answer": "*How much to write: 2 lines · 2 minutes.*\n\n**Given:** crate side 1.2 m = 120 cm; cube side 10 cm.<br>**To find:** the number of cubes.\n\nAlong each edge: $120\\div10=12$ cubes.\n\n$$12\\times12\\times12=\\boxed{1728\\ \\text{cubes}}$$\n\n:::tip Your answer must contain\n- <u>the same unit</u> for both sides\n- <mark>count along each edge, then multiply</mark>\n:::\n\n**Marks are lost for:** dividing 1.2 by 10 without converting metres to centimetres.",
+  "scheme": [
+   {
+    "step": "12 along each edge, same units",
+    "marks": 1
+   },
+   {
+    "step": "1728 cubes",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Packing cubes",
+  "hint": "Convert 1.2 m to cm first.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q16",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "The radii of two cylinders are in the ratio 2 : 3 and their heights in the ratio 5 : 3. Find the ratio of (a) their volumes, (b) their curved surface areas.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $r_1:r_2=2:3$, $h_1:h_2=5:3$.<br>**To find:** $V_1:V_2$ and $\\text{CSA}_1:\\text{CSA}_2$.\n\n$$\\frac{V_1}{V_2}=\\frac{\\pi r_1^2h_1}{\\pi r_2^2h_2}=\\frac{4\\times5}{9\\times3}=\\frac{20}{27}$$\n$$\\frac{\\text{CSA}_1}{\\text{CSA}_2}=\\frac{2\\pi r_1h_1}{2\\pi r_2h_2}=\\frac{2\\times5}{3\\times3}=\\frac{10}{9}$$\n\n$$\\boxed{20:27,\\quad 10:9}$$\n\n:::tip Your answer must contain\n- <u>the radius squared</u> in the volume ratio\n- <mark>$\\pi$ and 2 cancel</mark>\n:::\n\n**Marks are lost for:** using $2:3$ instead of $4:9$ in the volume.",
+  "scheme": [
+   {
+    "step": "Volumes 20 : 27",
+    "marks": 1
+   },
+   {
+    "step": "Curved surfaces 10 : 9",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Cylinder ratios",
+  "hint": "Write each ratio as a fraction; $\\pi$ cancels.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q17",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stem": "A hemispherical bowl has inner radius 10.5 cm. How many litres of soup can it hold? ($\\pi=\\tfrac{22}{7}$)",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n**Given:** $r=10.5$ cm.<br>**To find:** capacity in litres.\n\n$$V=\\tfrac23\\pi r^3=\\tfrac23\\times\\tfrac{22}{7}\\times10.5^3$$\n$$=2425.5\\ \\text{cm}^3$$\n\n$$\\boxed{\\approx2.43\\ \\text{L}}$$\n\n:::tip Your answer must contain\n- <u>$\\tfrac23\\pi r^3$</u>, half a sphere\n- <mark>divide by 1000 for litres</mark>\n:::\n\n**Marks are lost for:** using the full sphere $\\tfrac43\\pi r^3$, or leaving the answer in cm³ when litres are asked.",
+  "scheme": [
+   {
+    "step": "2425.5 cm³",
+    "marks": 1
+   },
+   {
+    "step": "2.43 L",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Hemisphere capacity",
+  "hint": "Half of $\\tfrac43\\pi r^3$, then ÷ 1000.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q18",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A cone of height 12 cm has volume $314\\ \\text{cm}^3$. Find its base radius and its curved surface area ($\\pi=3.14$).",
+  "model_answer": "*How much to write: 5 lines and a sketch · 4 minutes.*\n\n**Given:** $h=12$ cm, $V=314$ cm³.<br>**To find:** $r$ and CSA.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A right circular cone with height h, slant height l and radius r, and its curved surface unrolled into a sector of radius l whose arc is 2πr\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20,150 L70,22 L120,150\"/><path d=\"M20,150 A50,12 0 0 0 120,150\"/><path d=\"M20,150 A50,12 0 0 1 120,150\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><path d=\"M70,22 V150 H120\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M70,142 H78 V150\" stroke-width=\"1\"/><path d=\"M70,22 L120,150\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M245,24 L325.4,54.5 A86,86 0 0 1 164.6,54.5 Z\" class=\"uf\" fill-opacity=\"0.15\"/><path d=\"M325.4,54.5 A86,86 0 0 1 164.6,54.5\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M245,24 L164.6,54.5\" class=\"u\" stroke-width=\"2.5\"/><path d=\"M260.0,29.7 A16,16 0 0 1 230.0,29.7\" stroke-width=\"1\"/><path d=\"M134,90 H156 M150,85 L156,90 L150,95\" stroke-width=\"1.2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"76\" y=\"92\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\">h</text><text x=\"108\" y=\"80\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\">l</text><text x=\"96\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\">r</text><text x=\"245\" y=\"54\" font-size=\"11\" text-anchor=\"middle\">θ</text><text x=\"195\" y=\"39\" font-size=\"12\" text-anchor=\"end\" font-style=\"italic\">l</text><text x=\"245\" y=\"128\" font-size=\"10\" text-anchor=\"middle\">arc = 2πr</text><text x=\"144\" y=\"80\" font-size=\"9\" text-anchor=\"middle\">unroll</text></g></svg><figcaption>Cone: r, h and the slant height l.</figcaption></figure>\n\n$$\\tfrac13\\times3.14\\times r^2\\times12=314$$\n$$12.56\\,r^2=314,\\ r^2=25,\\ r=5\\ \\text{cm}$$\n$$l=\\sqrt{25+144}=13\\ \\text{cm}$$\n$$\\text{CSA}=3.14\\times5\\times13=204.1\\ \\text{cm}^2$$\n\n$$\\boxed{r=5\\ \\text{cm},\\ \\text{CSA}=204.1\\ \\text{cm}^2}$$\n\n:::tip Your answer must contain\n- <u>the volume equation</u> solved for $r$\n- <mark>$l$ found before the curved surface</mark>\n:::\n\n**Marks are lost for:** putting $h=12$ in place of $l$ in $\\pi rl$.",
+  "scheme": [
+   {
+    "step": "r = 5 cm from the volume",
+    "marks": 1
+   },
+   {
+    "step": "l = 13 cm",
+    "marks": 1
+   },
+   {
+    "step": "CSA 204.1 cm²",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Cone from its volume",
+  "hint": "Put the numbers in $\\tfrac13\\pi r^2h$ and solve for $r$.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q19",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The radius of a sphere is increased by 50%. By what percentage do (a) its surface area and (b) its volume increase?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** new radius $=1.5r$.<br>**To find:** % increase in surface and volume.\n\n$$\\frac{4\\pi(1.5r)^2}{4\\pi r^2}=2.25\\Rightarrow\\text{up }125\\%$$\n$$\\frac{\\tfrac43\\pi(1.5r)^3}{\\tfrac43\\pi r^3}=3.375\\Rightarrow\\text{up }237.5\\%$$\n\n$$\\boxed{125\\%,\\ 237.5\\%}$$\n\n:::tip Your answer must contain\n- <u>the scale factor $k=1.5$</u>, squared and cubed\n- <mark>increase = (factor − 1) × 100%</mark>\n:::\n\n**Marks are lost for:** answering 50% and 150%, or writing 225% for the increase in surface.",
+  "scheme": [
+   {
+    "step": "Factor 1.5 used",
+    "marks": 1
+   },
+   {
+    "step": "Surface up 125%",
+    "marks": 1
+   },
+   {
+    "step": "Volume up 237.5%",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Scaling a sphere",
+  "hint": "Lengths × 1.5, so areas × 1.5² and volumes × 1.5³.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q20",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A metal cuboid 44 cm × 21 cm × 10 cm is melted and made into coins, each a cylinder of radius 1.4 cm and thickness 0.2 cm. How many coins are made? ($\\pi=\\tfrac{22}{7}$)",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** cuboid $44\\times21\\times10$ cm; coin $r=1.4$ cm, $h=0.2$ cm.<br>**To find:** number of coins.\n\n$$V_\\text{cuboid}=44\\times21\\times10=9240\\ \\text{cm}^3$$\n$$V_\\text{coin}=\\tfrac{22}{7}\\times1.4^2\\times0.2=1.232\\ \\text{cm}^3$$\n$$9240\\div1.232=7500$$\n\n$$\\boxed{7500\\ \\text{coins}}$$\n\n:::tip Your answer must contain\n- <u>volume of the cuboid</u> and <u>of one coin</u>\n- <mark>melting keeps the volume, so divide</mark>\n:::\n\n**Marks are lost for:** dividing surface areas, or squaring the thickness instead of the radius.",
+  "scheme": [
+   {
+    "step": "Cuboid 9240 cm³",
+    "marks": 1
+   },
+   {
+    "step": "Coin 1.232 cm³",
+    "marks": 1
+   },
+   {
+    "step": "7500 coins",
+    "marks": 1
+   }
+  ],
+  "stars": 3,
+  "topic": "Melt and recast",
+  "hint": "Volume is unchanged by melting: big volume ÷ one coin.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q21",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "A conical tent has base radius 7 m and height 24 m. Canvas 2 m wide is used. Find the length of canvas needed and its cost at ₹80 per metre ($\\pi=\\tfrac{22}{7}$; ignore wastage).",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** $r=7$ m, $h=24$ m, canvas width 2 m.<br>**To find:** length and cost of canvas.\n\n$$l=\\sqrt{49+576}=25\\ \\text{m}$$\n$$\\text{CSA}=\\tfrac{22}{7}\\times7\\times25=550\\ \\text{m}^2$$\n$$\\text{length}=550\\div2=275\\ \\text{m}$$\n$$\\text{cost}=275\\times80=₹22\\,000$$\n\n$$\\boxed{275\\ \\text{m},\\ ₹22\\,000}$$\n\n:::tip Your answer must contain\n- <u>slant height first</u>, then $\\pi rl$\n- <mark>area ÷ width = length</mark>\n:::\n\n**Marks are lost for:** adding the floor (a tent has no canvas base), or using $h$ in $\\pi rl$.",
+  "scheme": [
+   {
+    "step": "l = 25 m",
+    "marks": 1
+   },
+   {
+    "step": "CSA 550 m²",
+    "marks": 1
+   },
+   {
+    "step": "275 m and ₹22 000",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "Tent",
+  "hint": "Canvas covers only the curved surface.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q22",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stem": "The three faces of a cuboid that meet at one corner have areas $24\\ \\text{cm}^2$, $30\\ \\text{cm}^2$ and $20\\ \\text{cm}^2$. Find its volume and its edges.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** $lw=24$, $wh=30$, $hl=20$.<br>**To find:** $V$, $l$, $w$, $h$.\n\n$$(lw)(wh)(hl)=(lwh)^2$$\n$$=24\\times30\\times20=14400$$\n$$V=lwh=\\sqrt{14400}=120\\ \\text{cm}^3$$\n$$l=\\tfrac{V}{wh}=4,\\ w=\\tfrac{V}{hl}=6,\\ h=\\tfrac{V}{lw}=5$$\n\n$$\\boxed{V=120\\ \\text{cm}^3;\\ 4,\\ 6,\\ 5\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- <u>the product of the three areas</u> equals $V^2$\n- <mark>check: $4\\times6=24$, $6\\times5=30$, $5\\times4=20$</mark>\n:::\n\n**Marks are lost for:** adding the areas instead of multiplying them.",
+  "scheme": [
+   {
+    "step": "(lwh)² = 14400",
+    "marks": 1
+   },
+   {
+    "step": "V = 120 cm³",
+    "marks": 1
+   },
+   {
+    "step": "Edges 4, 6, 5 cm",
+    "marks": 1
+   }
+  ],
+  "stars": 1,
+  "topic": "Cuboid from its faces",
+  "hint": "Multiply the three areas: each edge appears twice.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q23",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stem": "A sphere of radius 6 cm fits exactly in a cylinder. A cone has the same base and height as that cylinder. (a) Find the three volumes in terms of $\\pi$ and show they are in the ratio 1 : 2 : 3. (b) Show that the sphere's surface equals the cylinder's curved surface.",
+  "model_answer": "*How much to write: 8 lines and a sketch · 8 minutes.*\n\n**Given:** $r=6$ cm; cylinder and cone have radius 6 cm and height 12 cm.<br>**To find:** the three volumes; compare surfaces.\n\n<figure class=\"fig\"><svg viewBox=\"0 0 230 200\" role=\"img\" aria-label=\"A sphere of radius r fitting exactly inside a cylinder of radius r and height 2r\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"110\" cy=\"105\" r=\"60\" class=\"uf\" fill-opacity=\"0.12\"/><circle cx=\"110\" cy=\"105\" r=\"60\" class=\"u\" stroke-width=\"2\"/><ellipse cx=\"110\" cy=\"105\" rx=\"60\" ry=\"13\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><ellipse cx=\"110\" cy=\"45\" rx=\"60\" ry=\"11\"/><path d=\"M50,45 V165 M170,45 V165\"/><path d=\"M50,165 A60,11 0 0 0 170,165\"/><path d=\"M50,165 A60,11 0 0 1 170,165\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><path d=\"M110,105 L153,62\" stroke-width=\"1\"/><circle cx=\"110\" cy=\"105\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M184,45 V165 M180,45 H188 M180,165 H188\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"130\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\">r</text><text x=\"192\" y=\"109\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\">2r</text><text x=\"110\" y=\"195\" font-size=\"10\" text-anchor=\"middle\">height 2r, radius r</text></g></svg><figcaption>Sphere in its cylinder: radius r, height 2r.</figcaption></figure>\n\n**(a)**\n$$V_\\text{cone}=\\tfrac13\\pi\\times36\\times12=144\\pi$$\n$$V_\\text{sphere}=\\tfrac43\\pi\\times216=288\\pi$$\n$$V_\\text{cyl}=\\pi\\times36\\times12=432\\pi$$\n<mark>$144\\pi:288\\pi:432\\pi=1:2:3$</mark>\n\n**(b)**\n$$\\text{sphere: }4\\pi\\times36=144\\pi\\ \\text{cm}^2$$\n$$\\text{cylinder CSA: }2\\pi\\times6\\times12=144\\pi\\ \\text{cm}^2$$\n\n$$\\boxed{1:2:3;\\ \\text{both surfaces }144\\pi\\ \\text{cm}^2}$$\n\n:::tip Your answer must contain\n- <u>height = 2r = 12 cm</u> for the cylinder and cone\n- the three volumes in terms of $\\pi$\n- <u>curved</u> surface of the cylinder, not total\n:::\n\n**Marks are lost for:** taking the cylinder's height as 6 cm, or comparing with the total surface $6\\pi r^2$.",
+  "scheme": [
+   {
+    "step": "Height 12 cm stated",
+    "marks": 1
+   },
+   {
+    "step": "Cone 144π and sphere 288π",
+    "marks": 1
+   },
+   {
+    "step": "Cylinder 432π and ratio 1 : 2 : 3",
+    "marks": 1
+   },
+   {
+    "step": "Sphere surface 144π",
+    "marks": 1
+   },
+   {
+    "step": "Cylinder CSA 144π, equal",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "First principles: Archimedes' sphere and cylinder",
+  "hint": "The cylinder that holds a sphere of radius r has height 2r.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q24",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stem": "Two closed cans each hold $539\\ \\text{cm}^3$: can A has radius 3.5 cm and height 14 cm; can B has radius 7 cm and height 3.5 cm. (a) Check both volumes. (b) Find the metal (total surface) of each. (c) A can whose height equals its diameter uses the least metal for a given volume. Find its radius for $539\\ \\text{cm}^3$ and its total surface. ($\\pi=\\tfrac{22}{7}$)",
+  "model_answer": "*How much to write: 9 lines · 9 minutes.*\n\n**Given:** $V=539$ cm³; A: $r=3.5$, $h=14$; B: $r=7$, $h=3.5$.<br>**To find:** volumes, metal, the best can.\n\n**(a)** A: $\\tfrac{22}{7}\\times12.25\\times14=539$ ✓; B: $\\tfrac{22}{7}\\times49\\times3.5=539$ ✓\n\n**(b)**\n$$\\text{A: }2\\pi r(h+r)$$\n$$=2\\times\\tfrac{22}{7}\\times3.5\\times17.5=385\\ \\text{cm}^2$$\n$$\\text{B: }2\\times\\tfrac{22}{7}\\times7\\times10.5=462\\ \\text{cm}^2$$\n\n**(c)** With $h=2r$: $V=\\pi r^2(2r)=2\\pi r^3$.\n$$2\\times\\tfrac{22}{7}r^3=539\\Rightarrow r^3=85.75$$\n$$r\\approx4.41\\ \\text{cm},\\ h\\approx8.82\\ \\text{cm}$$\n$$\\text{TSA}=2\\pi r(2r+r)=6\\pi r^2$$\n$$\\approx366.7\\ \\text{cm}^2$$\n\n$$\\boxed{\\text{A }385,\\ \\text{B }462,\\ \\text{best }\\approx367\\ \\text{cm}^2}$$\n\n<mark>Same volume, less metal: the squat can B wastes most on its wide ends, the tall can A less, the \"square\" can least.</mark>\n\n:::tip Your answer must contain\n- <u>TSA $=2\\pi r(h+r)$</u> for closed cans\n- $V=2\\pi r^3$ when $h=2r$, solved with a cube root\n- a sentence comparing the three\n:::\n\n**Marks are lost for:** using the curved surface only, or forgetting that $h=2r$ means $h$ is the diameter.",
+  "scheme": [
+   {
+    "step": "Both volumes 539 cm³",
+    "marks": 1
+   },
+   {
+    "step": "A uses 385 cm²",
+    "marks": 1
+   },
+   {
+    "step": "B uses 462 cm²",
+    "marks": 1
+   },
+   {
+    "step": "r³ = 85.75, r ≈ 4.41 cm",
+    "marks": 1
+   },
+   {
+    "step": "TSA ≈ 366.7 cm² and comparison",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "First principles: the best can",
+  "hint": "Put h = 2r in πr²h and solve for r.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q25",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stem": "A cylindrical beaker of radius 6 cm holds water. (a) How many marbles of radius 1.5 cm must be dropped in to raise the water by 5 cm? (b) If instead a solid metal cone of radius 3 cm and height 10 cm is dropped in and sinks completely, how much does the water rise? (c) Why do we not need the starting depth of the water?",
+  "model_answer": "*How much to write: 8 lines · 8 minutes.*\n\n**Given:** beaker $R=6$ cm; marble $r=1.5$ cm; cone $r=3$, $h=10$ cm.<br>**To find:** number of marbles; rise for the cone.\n\n**(a)** Water to raise: $\\pi\\times36\\times5=180\\pi$ cm³.\n$$\\text{one marble}=\\tfrac43\\pi\\times3.375=4.5\\pi\\ \\text{cm}^3$$\n$$180\\pi\\div4.5\\pi=\\boxed{40\\ \\text{marbles}}$$\n\n**(b)** Cone volume $=\\tfrac13\\pi\\times9\\times10=30\\pi$ cm³.\n$$\\text{rise}=\\frac{30\\pi}{36\\pi}=\\tfrac56\\approx\\boxed{0.83\\ \\text{cm}}$$\n\n**(c)** <mark>The rise depends only on the volume pushed in and the area of the water surface</mark>, as long as the beaker does not overflow and the objects sink completely.\n\n:::tip Your answer must contain\n- <u>rise × base area = volume dropped in</u>\n- $\\pi$ cancelled before dividing\n- a sentence for (c)\n:::\n\n**Marks are lost for:** using the marble's diameter as its radius, or dividing by the beaker's curved surface.",
+  "scheme": [
+   {
+    "step": "Water volume 180π",
+    "marks": 1
+   },
+   {
+    "step": "Marble 4.5π, 40 marbles",
+    "marks": 1
+   },
+   {
+    "step": "Cone 30π",
+    "marks": 1
+   },
+   {
+    "step": "Rise 5/6 cm",
+    "marks": 1
+   },
+   {
+    "step": "Reason for (c)",
+    "marks": 1
+   }
+  ],
+  "stars": 2,
+  "topic": "First principles: water rise",
+  "hint": "Volume of water lifted = base area × rise.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q26",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stem": "**A tank on the roof.** A family's water tank is a closed cylinder of radius 1.4 m and height 2 m ($\\pi=\\tfrac{22}{7}$). The family uses about 560 L a day.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the capacity of the tank in litres.",
+    "marks": 1,
+    "model_answer": "12.32 m³ = 12 320 L.",
+    "scheme": [
+     {
+      "step": "12 320 L",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "A full tank lasts how many days?",
+    "marks": 1,
+    "model_answer": "$12320\\div560=22$ days.",
+    "scheme": [
+     {
+      "step": "22 days",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the cost of painting the outer curved surface and the top at ₹25 per m². **OR** If the radius were doubled and the height kept, how much water would the tank hold?",
+    "marks": 2,
+    "model_answer": "$17.6+6.16=23.76$ m², cost ₹594.<br>**OR:** 4 times as much: 49 280 L.",
+    "scheme": [
+     {
+      "step": "Area 23.76 m² (OR: factor 4)",
+      "marks": 1
+     },
+     {
+      "step": "₹594 (OR: 49 280 L)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 6 minutes in all.*\n\n**(i)** $V=\\tfrac{22}{7}\\times1.96\\times2=12.32$ m³ $=$ <u>12 320 L</u>.\n\n**(ii)** $12320\\div560=\\boxed{22\\ \\text{days}}$\n\n**(iii)** Curved $2\\pi rh=17.6$ m², top $\\pi r^2=6.16$ m²: total 23.76 m²; cost $23.76\\times25=₹594$.<br>**OR:** $(2r)^2=4r^2$: <mark>4 times the water</mark>, 49 280 L.\n\n:::tip Your answer must contain\n- m³ changed to litres (× 1000)\n- only the surfaces that are painted\n:::\n\n**Marks are lost for:** painting the bottom that sits on the roof, or doubling the capacity when the radius doubles.",
+  "stars": 2,
+  "topic": "Tank on the roof",
+  "hint": "Volume in m³, then × 1000 for litres.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "maths9-14-q27",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stem": "**Oranges in a crate.** A fruit seller packs oranges, each a ball of diameter 10 cm, in a crate 60 cm × 40 cm × 30 cm.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many oranges fit when packed in straight rows and layers?",
+    "marks": 1,
+    "model_answer": "$6\\times4\\times3=72$.",
+    "scheme": [
+     {
+      "step": "72 oranges",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What percentage of the crate's volume do they fill? ($\\pi=3.14$)",
+    "marks": 1,
+    "model_answer": "$72\\times523.6\\div72000\\approx52\\%$.",
+    "scheme": [
+     {
+      "step": "About 52%",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the largest number the volumes could ever allow, and say why it cannot be reached. **OR** The best stacking fills about 74% of a large box. Roughly how many oranges would that be?",
+    "marks": 2,
+    "model_answer": "$72000\\div523.6\\approx137$: an upper bound, gaps between balls make it impossible.<br>**OR:** $0.74\\times72000\\div523.6\\approx101$.",
+    "scheme": [
+     {
+      "step": "137 (OR: 53 300 cm³)",
+      "marks": 1
+     },
+     {
+      "step": "Gaps reason (OR: about 101)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 6 minutes in all.*\n\n**(i)** Along the edges: $6\\times4\\times3=\\boxed{72}$ oranges.\n\n**(ii)** One orange $=\\tfrac43\\pi\\times125\\approx523.6$ cm³; $72\\times523.6\\approx37\\,700$ cm³ of a $72\\,000$ cm³ crate: <mark>about 52% full</mark>.\n\n**(iii)** $72000\\div523.6\\approx137.5$, so at most 137 oranges (an <u>upper bound</u>; gaps make it impossible).<br>**OR:** about 74% of $72\\,000$ cm³ is $53\\,300$ cm³, about 101 oranges.\n\n:::tip Your answer must contain\n- counting along each edge for (i)\n- a percentage with working for (ii)\n:::\n\n**Marks are lost for:** dividing volumes in (i), which ignores the gaps.",
+  "stars": 1,
+  "topic": "Packing a crate",
+  "hint": "Divide each edge of the crate by the diameter.",
+  "label": "NCERT-based"
+ }
+]

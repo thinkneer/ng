@@ -1420,6 +1420,28 @@
    ]
   },
   {
+   "id": "cone",
+   "word": "cone",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOHN",
+   "short": "a solid with a circular base narrowing to a point",
+   "senses": [
+    {
+     "meaning": "A solid with a circular base and a curved surface rising to a single point; a right triangle spun about one leg makes a right circular cone.",
+     "example": "An ice-cream cone of radius 2 cm and height 9 cm holds 12π cm³.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "slant-height",
+    "cylinder"
+   ]
+  },
+  {
    "id": "congruent",
    "word": "congruent",
    "kind": "term",
@@ -1969,6 +1991,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "In maths, the flat shape you get by slicing a solid very thinly; a cylinder cut parallel to its base gives a circle.",
+     "example": "Cut a cylinder along its axis and the cross-section is a rectangle.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
     }
    ]
   },
@@ -2117,6 +2147,48 @@
    ]
   },
   {
+   "id": "cube-root",
+   "word": "cube root",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KYOOB ROOT",
+   "short": "the number that, cubed, gives the number",
+   "senses": [
+    {
+     "meaning": "The number which multiplied by itself three times gives the number; the cube root of 125 is 5.",
+     "example": "The edge of a cube of volume 343 cm³ is the cube root of 343, 7 cm.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "cube"
+   ]
+  },
+  {
+   "id": "cubic-unit",
+   "word": "cubic unit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KYOO-bik YOO-nit",
+   "short": "the volume of a cube with edges of one unit",
+   "senses": [
+    {
+     "meaning": "The volume of a cube whose every edge is one unit long, such as 1 cm³ or 1 m³; volumes are counted in these.",
+     "example": "A 3 × 2 × 2 box holds 12 cubic units.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "volume"
+   ]
+  },
+  {
    "id": "cuboid",
    "word": "cuboid",
    "kind": "term",
@@ -2154,6 +2226,28 @@
      ]
     }
    ]
+  },
+  {
+   "id": "curved-surface-area",
+   "word": "curved surface area",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KURVD SUR-fis AIR-ee-uh",
+   "short": "the area of only the curved part of a solid",
+   "senses": [
+    {
+     "meaning": "The area of the curved part of a cylinder, cone or sphere, leaving out any flat ends; written CSA.",
+     "example": "The curved surface area of a pipe 2 m long and radius 0.1 m is about 1.26 m².",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "total-surface-area"
+   ],
+   "tip": "For a bowl, dome or tent use only the curved part."
   },
   {
    "id": "cuticle",
@@ -2236,6 +2330,27 @@
    "tip": "The 180° rule is for opposite angles, not neighbouring ones.",
    "related": [
     "concyclic"
+   ]
+  },
+  {
+   "id": "cylinder",
+   "word": "cylinder",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIL-in-dur",
+   "short": "a solid with two equal circular ends and a curved side",
+   "senses": [
+    {
+     "meaning": "A solid with two equal parallel circular ends joined by a curved surface; in a right circular cylinder the axis is perpendicular to the ends.",
+     "example": "A can of radius 3 cm and height 10 cm is a cylinder of volume about 283 cm³.",
+     "subject": "maths",
+     "classes": [
+      "9"
+     ]
+    }
+   ],
+   "related": [
+    "cone"
    ]
   },
   {
