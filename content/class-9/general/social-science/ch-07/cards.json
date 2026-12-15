@@ -1,0 +1,156 @@
+[
+ {
+  "id": "ch07-players",
+  "kind": "figure",
+  "title": "Five players of an election",
+  "svg": "ref: notes#ch07-players",
+  "back": "Laws, the Election Commission, parties, voters, and the media and civil society.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch07-ladder",
+  "kind": "figure",
+  "title": "The election ladder",
+  "svg": "ref: notes#ch07-ladder",
+  "back": "ECI → Chief Electoral Officer → District Election Officer → Returning Officer → Presiding Officer.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch07-three-systems",
+  "kind": "compare",
+  "title": "Three electoral systems",
+  "tex": "\\begin{gathered}\\text{FPTP: most votes}\\\\\\text{Majority: over 50\\%}\\\\\\text{PR: seats by share}\\end{gathered}",
+  "legend": [
+   "FPTP = Lok Sabha, Vidhan Sabha",
+   "PR = by vote share"
+  ],
+  "back": "Same votes, different parliaments: FPTP can give a narrow leader many seats.",
+  "stars": 3
+ },
+ {
+  "id": "ch07-quota",
+  "kind": "formula",
+  "title": "STV quota",
+  "tex": "\\text{Quota}=\\dfrac{V}{S+1}+1",
+  "legend": [
+   "V = valid votes",
+   "S = seats to fill"
+  ],
+  "back": "Drop any fraction before adding 1. 1 500 votes, 2 seats → 501.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-pvrp",
+  "kind": "mnemonic",
+  "title": "Elected by PR with STV",
+  "tex": "\\text{Please Vote Right, Please}",
+  "legend": [
+   "P = President",
+   "V = Vice President",
+   "R = Rajya Sabha",
+   "P = Vidhan Parishad"
+  ],
+  "back": "All four are indirect elections.",
+  "stars": 3
+ },
+ {
+  "id": "ch07-three-gs",
+  "kind": "mnemonic",
+  "title": "Three corrupt practices",
+  "tex": "\\begin{gathered}\\text{Gifts}\\\\\\text{Group appeals}\\\\\\text{Govt staff}\\end{gathered}",
+  "legend": [
+   "G1 = gifts or promises for votes",
+   "G2 = appeals by religion or caste",
+   "G3 = help from officials"
+  ],
+  "back": "Listed in the RPA, 1951; they can cancel an election.",
+  "stars": 3
+ },
+ {
+  "id": "ch07-rpa",
+  "kind": "compare",
+  "title": "RPA 1950 vs RPA 1951",
+  "tex": "\\begin{gathered}1950:\\ \\text{seats, rolls}\\\\1951:\\ \\text{conduct, disputes}\\end{gathered}",
+  "legend": [
+   "RPA = Representation of the People Act"
+  ],
+  "back": "Corrupt practices are in the 1951 Act.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-delimitation",
+  "kind": "process",
+  "title": "Delimitation",
+  "tex": "\\begin{gathered}\\text{census}\\\\\\downarrow\\\\\\text{redraw boundaries}\\\\\\downarrow\\\\\\text{equal people per seat}\\end{gathered}",
+  "legend": [
+   "Art. 82 = after each census"
+  ],
+  "back": "Commissions 1952, 1963, 1973, 2002. Seats per state frozen till after the first census after 2026.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-eci",
+  "kind": "event",
+  "title": "Election Commission of India",
+  "tex": "\\begin{gathered}\\text{25 January 1950}\\\\\\text{Articles 324–329}\\end{gathered}",
+  "legend": [
+   "CEC = Chief Election Commissioner"
+  ],
+  "back": "Autonomous constitutional body; 25 January is National Voters' Day.",
+  "stars": 3
+ },
+ {
+  "id": "ch07-ladder-trick",
+  "kind": "mnemonic",
+  "title": "The ladder, top to bottom",
+  "tex": "\\text{Every Clever District Runs Polls}",
+  "legend": [
+   "E = ECI",
+   "C = Chief Electoral Officer",
+   "D = District Election Officer",
+   "R = Returning Officer",
+   "P = Presiding Officer"
+  ],
+  "back": "Nation → state → district → constituency → polling station.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-vvpat",
+  "kind": "process",
+  "title": "Casting a vote",
+  "tex": "\\begin{gathered}\\text{press EVM button}\\\\\\downarrow\\\\\\text{see VVPAT slip}\\\\\\downarrow\\\\\\text{slip drops in box}\\end{gathered}",
+  "legend": [
+   "VVPAT = paper slip of your vote"
+  ],
+  "back": "The slips can be counted to check the machine.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-anti-defection",
+  "kind": "event",
+  "title": "Anti-Defection Law",
+  "tex": "\\begin{gathered}\\text{1985}\\\\\\text{52nd Amendment}\\end{gathered}",
+  "legend": [
+   "whip = party's voting order"
+  ],
+  "back": "Leaving the party or defying its whip can mean disqualification; the Speaker decides.",
+  "stars": 2
+ },
+ {
+  "id": "ch07-national-party",
+  "kind": "compare",
+  "title": "National party: any one",
+  "tex": "\\begin{gathered}6\\%\\text{ in 4 states + 4 seats}\\\\2\\%\\text{ of seats, 3 states}\\\\\\text{state party in 4 states}\\end{gathered}",
+  "legend": [
+   "2% of 543 = 11 seats"
+  ],
+  "back": "One condition is enough; recognition brings a reserved symbol.",
+  "stars": 2
+ }
+]

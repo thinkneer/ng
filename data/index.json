@@ -422,6 +422,7 @@
                         "figure": 4,
                         "mnemonic": 6,
                         "graph": 1,
+                        "video": 2,
                         "numerical": 6,
                         "steps": 1,
                         "draw": 1,
@@ -3992,11 +3993,152 @@
                       "number": 7,
                       "title": "Elections",
                       "unit": "pol",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Political Science (placeholder 20 marks, shared by Ch 6, 7, 13); electoral systems, the Election Commission's functions, national and state parties and challenges to free and fair elections are likely 3- and 5-mark questions (estimate)",
+                      "summary": "Why elections matter · who runs them · FPTP, majority and PR · who is elected how · STV · the RPAs · delimitation · the ECI · the electoral roll and SIR · parties and symbols · free, fair, inclusive · parties · defection · recognition · alliances · challenges · you",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "figure": 2,
+                        "draw": 2,
+                        "explain": 5,
+                        "graph": 1,
+                        "numerical": 5,
+                        "mnemonic": 3,
+                        "steps": 3,
+                        "video": 2
+                      },
+                      "words": 4699,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "iest107",
+                        "pages": [
+                          1,
+                          22
+                        ],
+                        "start_at": "Elections are one of the most",
+                        "end_before": "Before we move on",
+                        "drop": [
+                          "Understanding Society:",
+                          "India and Beyond",
+                          "Grade 9 – Part 1",
+                          "7– Elections"
+                        ],
+                        "sections": [
+                          {
+                            "at": "Elections are one of the most",
+                            "notes": "Why elections matter"
+                          },
+                          {
+                            "at": "Inside India’s Election Machinery",
+                            "notes": "Who runs an election"
+                          },
+                          {
+                            "at": "The first step towards successfully",
+                            "notes": "One set of votes"
+                          },
+                          {
+                            "at": "The Vidhan Sabhas are directly",
+                            "notes": "Who is elected how"
+                          },
+                          {
+                            "at": "Counting and Transfer of Votes",
+                            "notes": "The single transferable vote"
+                          },
+                          {
+                            "at": "The Laws",
+                            "notes": "The laws behind elections"
+                          },
+                          {
+                            "at": "Delimitation Commission",
+                            "notes": "Drawing the boundaries"
+                          },
+                          {
+                            "at": "Election Commission of India (ECI)",
+                            "notes": "The Election Commission"
+                          },
+                          {
+                            "at": "Let us look at what the",
+                            "notes": "The electoral roll"
+                          },
+                          {
+                            "at": "ECI decides the schedule",
+                            "notes": "Dates, parties and symbols"
+                          },
+                          {
+                            "at": "Ensuring free and fair elections",
+                            "notes": "Free, fair and open"
+                          },
+                          {
+                            "at": "India’s electoral exercise is unparalleled",
+                            "notes": "The world's largest"
+                          },
+                          {
+                            "at": "Political Parties",
+                            "notes": "Political parties"
+                          },
+                          {
+                            "at": "If there are so many",
+                            "notes": "Changing sides"
+                          },
+                          {
+                            "at": "You have already read that",
+                            "notes": "National and state parties"
+                          },
+                          {
+                            "at": "The year 1967 witnessed",
+                            "notes": "Alliances and coalitions"
+                          },
+                          {
+                            "at": "Challenges to Free and Fair",
+                            "notes": "Challenges to free"
+                          }
+                        ],
+                        "skip": [
+                          {
+                            "from": "Electoral Systems",
+                            "to": "Counting and Transfer"
+                          },
+                          {
+                            "from": "ETPBS (Electronically Transmitted",
+                            "to": "No Voter to Be Left"
+                          },
+                          {
+                            "from": "Any policy/law",
+                            "to": "India has a multi-party"
+                          },
+                          {
+                            "from": "Criteria for National and",
+                            "to": "LET’S EXPLORE"
+                          },
+                          {
+                            "from": "Year",
+                            "to": "Challenges to Free and Fair"
+                          }
+                        ]
+                      },
+                      "cards": 13,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-13",
@@ -4088,10 +4230,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 15
               },
               "exam_mode": "built"

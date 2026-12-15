@@ -131,6 +131,14 @@ preset: a = 0 | a=0
 note: The two curves are always $2ab$ apart. Right of $b=0$ (same sign as $a$) the square of the sum is higher; left of it, lower; they meet where $b=0$, and coincide when $a=0$.
 ```
 
+```ng-video
+id: watch-square-of-sum
+title: Introduction to special products of binomials | Algebra I | Khan Academy
+youtube: https://www.youtube.com/watch?v=bFtjG45-Udk
+channel: Khan Academy
+note: Pause after the first example and draw the square of side $x+9$ cut into four pieces. Label each piece's area, then add them to get the expansion.
+```
+
 ```ng-numerical
 id: square-above-round
 title: Square a number just above a round one
@@ -348,6 +356,14 @@ title: Squaring a number that ends in 5
 trick: **Times the next one up, then stick on 25.**
 meaning: $65^2$: $6\times7=42$, so $4225$. $105^2$: $10\times11=110$, so $11025$.
 prompt: How do you square a number that ends in 5 in your head?
+```
+
+```ng-video
+id: watch-difference-of-squares
+title: Difference of squares intro | Mathematics II | High School Math | Khan Academy
+youtube: https://www.youtube.com/watch?v=HLNSouzygw0
+channel: Khan Academy
+note: After watching, factorise three of your own on paper, such as $y^2-49$ and $144-t^2$, and multiply back to check. Then write why $a^2+b^2$ does not factorise this way.
 ```
 
 ```ng-numerical

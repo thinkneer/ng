@@ -74,6 +74,7 @@ Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with
 
 Next: notes chapters (and then recipes) for The Last Leaf, Words and Unit 8, if Niyaz wants them; then Class 12 subjects.
 | Class 9 Social Science · ch-06 Democracy | iest106 | 1–23 | 2026-12-15 |
+| Class 9 Social Science · ch-07 Elections | iest107 | 1–22 | 2026-12-15 |
 
 ## Layout maps (bookmap.json, 10 Dec 2026)
 A recipe says *where* the chapter is; a layout map says *what every box on the page is*. It is made once, here, from the
