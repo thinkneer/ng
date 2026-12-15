@@ -158,6 +158,8 @@ step: $P(\text{sprouts})\approx\dfrac{\text{seeds that sprouted}}{\text{seeds te
 step: $=$ **{{k/n:2}}**
 ```
 
+<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=AYnJv68T3MM">How random is a coin toss?</a> · Numberphile. A real experiment on how fair a tossed coin is. Then toss a coin 50 times, tally heads in fives, and write your experimental probability as a fraction. <i>Opens YouTube in a new tab.</i></aside>
+
 **In one breath:** Experimental probability = number of times the event happened ÷ number of trials, also called the relative frequency. It is an estimate, and the only way when outcomes are not equally likely.
 
 ## Theoretical probability: favourable over possible

@@ -387,6 +387,8 @@ row: Āryabhaṭa's value | [[$\tfrac{62832}{20000}=3.1416$]]
 row: Who proved π irrational, and when? | [[Lambert, 1761]]
 ```
 
+<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=ypxKzWi-Bwg">Powell's Pi Paradox: the genius 14th century Indian solution</a> · Mathologer. Why adding Mādhava's series term by term behaves strangely, and how Mādhava's correction terms fix it. Write the first five terms on paper and add them by hand to see how slowly they close in on π/4. <i>Opens YouTube in a new tab.</i></aside>
+
 **In one breath:** $\pi$ is irrational (Lambert, 1761), so fractions like 3.1416 are only near values. Mādhava wrote it exactly as an endless sum, $4(1-\tfrac13+\tfrac15-\cdots)$.
 
 ## Real numbers and their decimals

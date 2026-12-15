@@ -307,6 +307,8 @@ row: (24, 12) | subtract | [[(12, 12)]] then (12, 0): gcd = 12
 
 The catch: for gcd(99, 2) it subtracts 2 again and again: (97, 2), (95, 2), …, (1, 2). That is about 50 steps, and gcd($2k+1$, 2) takes about $k$. The work still grows with the size of the number.
 
+<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=6Y3jHHE_hbA">Euclid's Algorithm</a> · Numberphile. Euclid's method for the gcd, shown step by step. Then run it on paper for 1071 and 462 and check your answer, 21. <i>Opens YouTube in a new tab.</i></aside>
+
 **In one breath:** gcd(m, n) = gcd(n, m − n), because both pairs have exactly the same common divisors. Euclid swaps, stops at 0, and subtracts; but a big number and a small one make him subtract very many times.
 
 ## Āryabhaṭa's division: remainders do the subtracting

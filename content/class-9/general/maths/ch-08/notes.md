@@ -85,6 +85,8 @@ row: 1, 4, 9, 16, 25 | [[36, 49]] | [[add the next odd number]]
 row: 1, 4, 7, 10, 13 | [[16, 19]] | add 3 each time
 ```
 
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/brilliantorg/status/1177931052507107328">Odd numbers add up to squares, in dots</a> · Brilliant.org (@brilliantorg), 2019. A proof without words. Draw the L-shaped layers yourself up to 7 × 7 and write the sum under each. <i>Opens X in a new tab.</i></aside>
+
 **In one breath:** Triangular numbers are $1+2+\dots+n$: each triangle gains a row. Square numbers are sums of odd numbers: each square gains an L-shaped band, so the first $n$ odd numbers add up to $n^2$.
 
 ## The explicit rule: jump straight to any term
@@ -178,6 +180,8 @@ prompt: In three lines, explain why the number of rhythms of 6 beats is the numb
 lines: 3
 answer: Every 6-beat rhythm begins with a short syllable or a long one. After a short one, 5 beats are left, filled in V5 ways; after a long one, 4 beats are left, in V4 ways. No rhythm is counted twice, so V6 = V5 + V4 = 8 + 5 = 13.
 ```
+
+<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=tIOo7qySqEw">The Virahāṅka–Fibonacci Numbers!</a> · Khan Academy India. Counting rhythms of short and long beats, the way Virahāṅka found the sequence. List all rhythms of 5 beats on paper and check you get 8. <i>Opens YouTube in a new tab.</i></aside>
 
 **In one breath:** Virahāṅka's sequence 1, 2, 3, 5, 8, 13, … adds the two terms before. It counts the rhythms of short and long syllables: every rhythm starts with a short (then $n-1$ beats) or a long (then $n-2$ beats).
 
@@ -524,6 +528,8 @@ row: 1 | [[8]] | [[8⁄9]]
 row: 2 | [[64]] | [[64⁄81]]
 row: n | [[8ⁿ]] | [[(8⁄9)ⁿ]]
 ```
+
+<aside class="side-note admin-link"><b>Watch on YouTube:</b> <a href="https://www.youtube.com/watch?v=FnRhnZbDprE">A 1.58-Dimensional Object</a> · Numberphile. How the Sierpiński triangle is built and why it is called 1.58-dimensional (that part is beyond Class 9). Draw stage 3 on paper and count its shaded triangles. <i>Opens YouTube in a new tab.</i></aside>
 
 **In one breath:** The Sierpiński triangle replaces each black triangle by three half-size ones: the count grows as $3^n$ while the black area shrinks as $\left(\tfrac34\right)^n$, two GPs from one picture.
 

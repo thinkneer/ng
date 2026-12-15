@@ -39,7 +39,7 @@ export function classVisible(classId) {
 /** True when the admin fixed the member's class (the class picker is then hidden). */
 export const classLocked = () => !!access().cls;
 
-/** "Explained on X" link cards (`<aside class="side-note x-link">` in notes) are for the admin only (admin decision,
+/** "Explained on X" and "Watch on YouTube" link cards (`<aside class="side-note x-link">` / `admin-link` in notes) are for the admin only (admin decision,
  *  15 Dec 2026: students get our redrawn explanation with a credit line; the links to X stay with the admin so nobody
  *  else is sent to the feed). markdown.js removes the cards for everyone else. The local test server shows them. */
 export function seesXLinks() {
