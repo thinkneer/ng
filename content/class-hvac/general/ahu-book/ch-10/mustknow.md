@@ -69,9 +69,9 @@ Keeps the seal when the fan starts.
 
 ## Quick 1-mark facts (MCQ, A–R)
 
-- 570 Pa is about 58 mm of water.
-- For 570 Pa, H ≈ 83 mm and J ≈ 42 mm.
-- The project trap needs about 160 mm below the pan outlet.
+- 610 Pa is about 62 mm of water.
+- For 610 Pa, H ≈ 87 mm and J ≈ 44 mm.
+- The project trap needs about 170 mm below the pan outlet.
 - Four project FAHUs make about 740 L/h on a humid night.
 - A 100 % outdoor-air FAHU in the Gulf makes water nearly all year.
 
