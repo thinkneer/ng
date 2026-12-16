@@ -1,5 +1,15 @@
 # Lesson 20 · Rotary, Positive Displacement Type Compressors
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 23 · Compressor (contd.)
+youtube: https://www.youtube.com/watch?v=8HG6ma-CmBo
+channel: nptelhrd
+note: Lecture 23 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches compressors over Lectures 20–25 ([Lecture 20](https://www.youtube.com/watch?v=NakOoD-G0IY), [Lecture 21](https://www.youtube.com/watch?v=Aqy26kszMc0), [Lecture 22](https://www.youtube.com/watch?v=49Ck_WZQbnA), [Lecture 23](https://www.youtube.com/watch?v=8HG6ma-CmBo), [Lecture 24](https://www.youtube.com/watch?v=VhTrcHW_6VY), [Lecture 25](https://www.youtube.com/watch?v=o5yk9fgOfT4)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 20.1 Rolling piston (fixed vane) type compressors
 
 Rolling piston or fixed vane type compressors are used in small refrigeration systems (upto 2 kW capacity) such as domestic refrigerators or air conditioners. These compressors belong to the class of positive displacement type as compression is achieved by reducing the volume of the refrigerant. In this type of compressors, the rotating shaft of the roller has its axis of rotation that matches with the centerline of the cylinder, however, it is eccentric with respect to the roller (Figure 20.1). This eccentricity of the shaft with respect to the roller creates suction and compression of the refrigerant as shown in Fig.20.1. A single vane or blade is positioned in the non-rotating cylindrical block. The rotating motion of the roller causes a reciprocating motion of the single vane.

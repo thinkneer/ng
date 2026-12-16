@@ -1,5 +1,15 @@
 # Lesson 10 · Vapour Compression Refrigeration Systems
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 10 · Vapour Compression Refrigeration Systems
+youtube: https://www.youtube.com/watch?v=x9yirfC8niI
+channel: nptelhrd
+note: Lecture 10 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour compression systems over Lectures 10–13 ([Lecture 10](https://www.youtube.com/watch?v=x9yirfC8niI), [Lecture 11](https://www.youtube.com/watch?v=RR-3Uq--4Oo), [Lecture 12](https://www.youtube.com/watch?v=2B3DsUBYWVo), [Lecture 13](https://www.youtube.com/watch?v=-H4E1yYmH_s)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 10.1 Comparison between gas cycles and vapor cycles
 
 Thermodynamic cycles can be categorized into gas cycles and vapour cycles. As mentioned in the previous chapter, in a typical gas cycle, the working fluid (a gas) does not undergo phase change, consequently the operating cycle will be away from the vapour dome. In gas cycles, heat rejection and refrigeration take place as the gas undergoes sensible cooling and heating. In a vapour cycle the working fluid undergoes phase change and refrigeration effect is due to the vaporization of refrigerant liquid. If the refrigerant is a pure substance then its temperature remains constant during the phase change processes. However, if a zeotropic mixture is used as a refrigerant, then there will be a temperature glide during vaporization and condensation. Since the refrigeration effect is produced during phase change, large amount of heat (latent heat) can be transferred per kilogram of refrigerant at a near constant temperature. Hence, the required mass flow rates for a given refrigeration capacity will be much smaller compared to a gas cycle. Vapour cycles can be subdivided into vapour compression systems, vapour absorption systems, vapour jet systems etc. Among these the vapour compression refrigeration systems are predominant.

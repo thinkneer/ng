@@ -1,5 +1,15 @@
 # Lesson 3 · Applications of Refrigeration & Air Conditioning
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 3 · Applications of RTAC
+youtube: https://www.youtube.com/watch?v=A3MHL2l6b5s
+channel: nptelhrd
+note: Lecture 3 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 **Objectives of the lesson:**
 
 The objectives of this lesson are to introduce the student to:

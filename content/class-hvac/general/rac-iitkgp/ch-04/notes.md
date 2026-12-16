@@ -1,5 +1,15 @@
 # Lesson 4 · Review of Fundamental Principles – Thermodynamics: Part I
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 4 · Review of Fundamentals: Thermodynamics I
+youtube: https://www.youtube.com/watch?v=dN2DMkT5fe4
+channel: nptelhrd
+note: Lecture 4 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 4.1 Introduction
 
 Refrigeration and air conditioning involves various processes such as compression, expansion, cooling, heating, humidification, de-humidification, air purification, air distribution etc. In all these processes, there is an exchange of mass, momentum and energy. All these exchanges are subject to certain fundamental laws. Hence to understand and analyse refrigeration and air conditioning systems, a basic knowledge of the laws of thermodynamics, fluid mechanics and heat transfer that govern these processes is essential. It is assumed that the reader has studied courses in engineering thermodynamics, fluid mechanics and heat transfer. This chapter reviews some of the fundamental concepts of thermodynamics pertinent to refrigeration and air-conditioning.

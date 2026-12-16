@@ -1,5 +1,15 @@
 # Lesson 5 · Review of Fundamental Principles – Thermodynamics: Part II
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 5 · Review of Fundamentals
+youtube: https://www.youtube.com/watch?v=AAMRi35tYyM
+channel: nptelhrd
+note: Lecture 5 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 5.1 Thermodynamic relations
 
 There are some general thermodynamic relations, which are useful for determination of several thermodynamic properties from measured data on a few properties. The following relationships are generally used for the evaluation of entropy change. These are called T ds equations. They are obtained by applying first and second laws of thermodynamics

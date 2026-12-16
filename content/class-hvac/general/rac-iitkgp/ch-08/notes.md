@@ -1,5 +1,15 @@
 # Lesson 8 · Methods of Producing Low Temperatures
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 8 · Methods of Producing Low Temperatures
+youtube: https://www.youtube.com/watch?v=RajEMVE66Pw
+channel: nptelhrd
+note: Lecture 8 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 8.1 Introduction
 
 Refrigeration is defined as “the process of cooling of bodies or fluids to temperatures lower than those available in the surroundings at a particular time and place”. It should be kept in mind that refrigeration is not same as “cooling”, even though both the terms imply a decrease in temperature. In general, cooling is a heat transfer process down a temperature gradient, it can be a natural, spontaneous process or an artificial process. However, refrigeration is not a spontaneous process, as it requires expenditure of exergy (or availability). Thus cooling of a hot cup of coffee is a spontaneous cooling process (not a refrigeration process), while converting a glass of water from room temperature to say, a block of ice, is a refrigeration process (non-spontaneous). “All refrigeration processes involve cooling, but all cooling processes need not involve refrigeration”.
