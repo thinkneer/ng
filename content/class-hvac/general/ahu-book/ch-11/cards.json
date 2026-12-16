@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Fan meets system",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Fan curve × system curve</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">= operating point</text></svg>",
+  "back": "Loading filters steepen the system curve. With speed control: flow with speed, pressure with speed², power with speed³.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Power = flow × Δp ÷ η",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">5.5 m³/s, 1000 Pa, 0.6</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">≈ 9.2 kW</text></svg>",
+  "back": "Every point of efficiency is MWh a year. State the filter state for every duty point.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Redundancy needs hardware",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">N+1 at final filters</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">+ a damper per fan</text></svg>",
+  "back": "A stopped fan with no damper lets air run back through it, and the array loses far more than one fan's share.",
+  "stars": 3
+ },
+ {
   "id": "fan",
   "kind": "figure",
   "title": "Plug fan section",

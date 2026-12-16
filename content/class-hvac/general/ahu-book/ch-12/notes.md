@@ -1,13 +1,33 @@
 # Ch 12 · Silencers, humidifiers and UV lamps
 
-After the fan (Ch 11) the air carries noise into the ducts, and in some units it still needs water added or a coil kept clean. Three optional sections do these jobs: the **silencer**, the **humidifier** and the **UV lamp**. Each is a line on a schedule that is easy to accept and easy to get wrong: a silencer chosen by one dB(A) number that does nothing at 63 Hz, a humidifier that wets the duct, a lamp that is dim by the second year and switches on while someone is in the section. This chapter takes each apart and shows the physics behind the choice.
+After the fan (Ch 11) the air carries noise into the ducts. In some units it still needs water added, or a coil kept clean. Three optional sections do these jobs: the **silencer,** the **humidifier** and the **UV lamp.** Each is a line on a schedule that is easy to accept and easy to get wrong.
+
+:::tip Three big ideas
+1. **Low notes need thick pods.** A silencer is chosen band by band, and its weakest band is the low one, where a fan's tone sits.
+2. **Added water must vanish before it touches anything.** A humidifier needs full absorption and clean water, or it wets ducts and breeds bacteria.
+3. **UV-C works only where it shines.** Light on the wet surfaces, derated for cold air, replaced yearly, interlocked for safety.
+:::
 
 :::tip You need from earlier
-- Sound power by octave band, and the fan's outlet spectrum (Ch 11 of this book)
-- Humidity ratio and enthalpy of moist air (HVAC Mastery Ch 18)
-- Pressure drop rising with velocity squared (Ch 5 of this book)
-- The fan section position and casing access doors (Ch 1–2 of this book)
+- Sound power by octave band, and the fan's outlet sound (Ch 11, *Sound by octave band*)
+- Humidity ratio of moist air (Ch 0, *Moist air*)
+- Where a coil is wettest, and the drain pan (Ch 9, Ch 10)
+- Pressure drop rising with velocity squared (Ch 0, *What a fan does*)
 :::
+
+## The puzzle: lamps that glow, a coil that fouls
+
+First summer at the coastal hospital. UV-C lamps were fitted on every cooling coil to keep them clean. By late summer, the coil pressure drop on FAHU-02 and FAHU-04 is rising again, and there is a musty smell at their supply grilles. The lamps glow. Their hour meters show under 3 000 hours. On FAHU-01 and FAHU-03 the coils are clean.
+
+```ng-explain
+id: ch12-guess
+prompt: Before reading on, write your guess on paper. If the lamps are new and glowing, why would two coils foul and two stay clean?
+lines: 3
+```
+
+Keep your guess. The project file at the end gives the answer.
+
+**In one breath:** a lamp's glow says nothing about the dose where the slime grows; this chapter shows what does.
 
 ## How a splitter silencer works
 
@@ -54,15 +74,13 @@ svg: ref: notes#ch12-silencer
 time: 3
 ```
 
-A **[[splitter silencer]]** is a set of parallel pods (splitters) of absorbent material, usually mineral wool, with narrow airways between them. Sound travelling along an airway keeps hitting the absorbent walls, and part of its energy turns into heat in the fibres. What the silencer does is given as **[[insertion loss]]** (IL): how many decibels quieter the system is with the silencer in than without it, **in each [[octave band|octave-band]]**.
+A **[[splitter silencer]]** is a set of parallel pods of absorbent material, usually mineral wool, with narrow airways between them. Sound travelling along an airway keeps hitting the walls, and part of its energy turns to heat in the fibres.
 
-The physics sets the shape of the IL curve:
+What a silencer does is given as **[[insertion loss]]:** how many decibels quieter the system is with it in, **in each [[octave band|octave-band]].** The physics shapes that curve:
 
-- **Low frequencies are hard.** A sound wave is absorbed well only when the absorbent is a good fraction of its wavelength thick. At 63 Hz the wavelength in air is about 5.4 m; at 1000 Hz, about 0.34 m. A 100 mm splitter is thick for 1000 Hz and thin for 63 Hz. To work at low frequencies you need **thicker splitters** and **longer silencers**.
-- **High frequencies beam.** At high frequencies sound travels down the middle of a wide airway without touching the walls, so IL falls again at 4000 and 8000 Hz unless the airways are narrow.
+- **Low frequencies are hard.** A wave is absorbed well only when the absorbent is a good fraction of its wavelength thick. At 63 Hz the wave is about 5.4 m long; at 1000 Hz, about 0.34 m. To work low, you need **thicker splitters** and **longer silencers.**
+- **High frequencies beam** straight down a wide airway without touching the walls. So loss falls again at 4000–8000 Hz unless the airways are narrow.
 - **Length adds** roughly in proportion in the middle bands.
-
-One maker's data for a 100 mm splitter, 1000 mm long, with 50 mm airways, tested to ISO 7235: 5, 11, 18, 20, 28, 34, 28 and 23 dB in the bands from 63 to 8000 Hz ([TROX MS splitter attenuators](https://www.trox.de/en/splitter-sound-attenuators/ms-7db0ac71f60e1f06), one product used as an example). The low bands are where it is weakest, and the low bands are where a rooftop fan's tone sits (Ch 11).
 
 :::formula Wavelength of sound
 $\lambda = \dfrac{c}{f}$
@@ -91,14 +109,20 @@ meaning: Low frequencies have long waves; only thick splitters and long silencer
 prompt: What must change in a silencer to cut more 63 and 125 Hz noise?
 ```
 
-**In one breath:** a splitter silencer absorbs sound in mineral-wool pods along narrow airways; its insertion loss is given by octave band, is weakest at low frequencies where waves are long, and needs thicker pods and more length to cut a fan's low tone.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+One maker's data for a 100 mm splitter, 1000 mm long, with 50 mm airways, tested to ISO 7235: 5, 11, 18, 20, 28, 34, 28 and 23 dB from 63 to 8000 Hz ([TROX MS splitter attenuators](https://www.trox.de/en/splitter-sound-attenuators/ms-7db0ac71f60e1f06), one product used as an example). Weakest at the low bands, as the physics says. $343/63 \approx 5.4$ m; $343/1000 \approx 0.34$ m.
+
+</details>
+
+**In one breath:** a splitter silencer absorbs sound in wool pods along narrow airways; its insertion loss is given by band, is weakest at low frequencies, and needs thicker pods and more length to cut a fan's low tone.
 
 ## Choosing a silencer: loss, pressure and self-noise
 
 A silencer is chosen against three numbers per band, not one:
 
-1. **Insertion loss needed:** the fan's outlet [[sound power|sound-power-level]] (Ch 11) minus what the acoustic consultant allows into the duct, band by band. The band that needs the most decides the silencer.
-2. **Pressure drop:** it rises with the **airway** velocity squared. Because splitters block part of the face, the air in the airways is faster than the face velocity:
+1. **Insertion loss needed:** the fan's outlet [[sound power|sound-power-level]] minus what the acoustic consultant allows into the duct, band by band. The band that needs most decides.
+2. **Pressure drop:** it rises with the **airway** velocity squared. The splitters block part of the face, so airway air is faster than face air:
 
 :::formula Airway velocity
 $v_{airway} = v_{face} \times \dfrac{s + a}{a}$
@@ -106,9 +130,9 @@ $v_{airway} = v_{face} \times \dfrac{s + a}{a}$
 $s$ = splitter thickness, $a$ = airway width. 100 mm splitters with 50 mm airways: airway velocity three times the face velocity.
 :::
 
-3. **Self-noise** (regenerated noise): air rushing through the airways makes its own noise, which rises steeply with velocity. A fast, narrow silencer can make more noise in the high bands than it removes.
+3. **Self-noise:** air rushing through the airways makes its own noise, which rises steeply with speed.
 
-Inside an AHU there is room for a wide, slow silencer: the project unit's fan section is about 2.0 × 2.0 m, so 5.5 m³/s gives a face velocity of about 1.4 m/s and an airway velocity of about 4.1 m/s with 100/50 mm geometry. That keeps pressure drop and self-noise low.
+Inside an AHU there is room for a wide, slow silencer. The project unit's fan section is about 2.0 × 2.0 m, so 5.5 m³/s gives a face velocity of about 1.4 m/s, and about 4.1 m/s in the airways with 100/50 mm geometry.
 
 ```ng-numerical
 id: ch12-num-airway
@@ -126,7 +150,7 @@ step: $v_{face} = {{V}}/{{A}} = {{V/A:2}}$ m/s
 step: $v_{airway} = {{V/A:2}} \times \dfrac{ {{s + a}} }{ {{a}} } =$ **{{V/A*(s + a)/a:2}} m/s**
 ```
 
-**Hospital and Gulf items.** The wool must be non-combustible (fire class A1 in that maker's data) and must not shed fibres into the air: ask for a glass-fibre cloth or film facing behind the perforated sheet, and for hygiene certificates where the spec asks (the same maker lists VDI 6022). In a dusty FAHU the silencer sits after the filters, but the facing must still be cleanable.
+**For hospitals:** non-combustible wool, held behind a glass-fibre cloth or film facing so it cannot shed fibres, and a cleanable surface.
 
 ```ng-compare
 id: ch12-facings
@@ -138,19 +162,23 @@ row: Film (foil) facing | sealed, wipeable | loses some mid and high-frequency a
 row: Packless (no wool) | no fibres at all | much lower insertion loss for its length
 ```
 
-**In one breath:** choose a silencer band by band from fan sound minus the allowance, then check airway pressure drop and self-noise; in a hospital, insist on non-combustible wool behind a cloth or film facing and a cleanable surface.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The same maker lists A1 non-combustible wool and VDI 6022 hygiene certification for its splitters (TROX, above). Our sums: $5.5 / 4.0 \approx 1.4$ m/s; $1.4 \times 150/50 \approx 4.1$ m/s.
+
+</details>
+
+**In one breath:** choose a silencer band by band from fan sound minus the allowance, then check airway pressure drop and self-noise; in a hospital, insist on non-combustible wool behind a cloth or film facing.
 
 ## Humidifiers: when the Gulf needs water added
 
-On a Gulf coast the air is almost always wet enough: a FAHU spends its life taking water out (Ch 9–10). Humidifiers appear in a few places: operating theatres and laboratories that must hold a minimum humidity, museums and archives, some inland sites in a dry winter, and process rooms. When one is needed, the choice is about how the water gets into the air and how clean it stays.
+On a Gulf coast the air is almost always wet enough: a FAHU spends its life taking water out. Humidifiers appear in a few places: operating theatres and labs that must hold a minimum humidity, museums and archives, some inland sites in a dry winter.
 
 | Type | How | Watch for |
 |---|---|---|
-| Steam (electrode or resistive, or from a boiler) | boils water, injects dry steam through a lance | energy; absorption distance before coils and bends |
-| Evaporative (wetted media) | air passes over wetted pads | water treatment; bleed; growth on the pads |
-| Spray or high-pressure mist | atomised water droplets evaporate | water quality; carryover; aerosols from poor water |
-
-The load of a steam humidifier is the water it must add:
+| Steam | boils water, injects dry steam | energy; absorption distance |
+| Evaporative | air passes wetted pads | water treatment; growth |
+| Spray or mist | atomised droplets evaporate | water quality; aerosols |
 
 :::formula Humidifier water rate
 $\dot m_{w} = \dot m_a\,(w_{out} - w_{in})$
@@ -158,7 +186,10 @@ $\dot m_{w} = \dot m_a\,(w_{out} - w_{in})$
 Steam adds water with almost no change in dry-bulb temperature; evaporative and spray humidifiers cool the air as the water evaporates.
 :::
 
-Two rules keep a humidifier from becoming a source of trouble: the added water must **fully evaporate** before it meets anything cold or a bend (the **absorption distance**, given by the maker for the duct conditions), and the water system must be clean, drained when idle and treated, because standing warm water and aerosols are a route for bacteria such as *Legionella*.
+Two rules keep a humidifier safe:
+
+- the water must **fully evaporate** before it meets anything cold or a bend (the **absorption distance,** from the maker);
+- the water system must be **clean,** drained when idle and treated. Standing warm water and aerosols can spread bacteria such as *Legionella*.
 
 ```ng-numerical
 id: ch12-num-hum
@@ -175,19 +206,19 @@ step: $\Delta w = ({{w2}} - {{w1}})/1000 = {{(w2 - w1)/1000:4}}$ kg/kg
 step: $\dot m_w = {{m}} \times {{(w2 - w1)/1000:4}} \times 3600 =$ **{{m*(w2 - w1)/1000*3600:1}} kg/h**
 ```
 
-**In one breath:** Gulf FAHUs rarely need humidifiers, but theatres, labs, archives and dry inland winters can; steam adds water without cooling, evaporative and spray types cool, and every type needs full absorption before cold surfaces and a clean, drained water system.
+**In one breath:** Gulf FAHUs rarely need humidifiers, but theatres, labs and archives can; steam adds water without cooling, evaporative and spray types cool, and every type needs full absorption and clean, drained water.
 
 ## UV-C lamps on coils
 
-A chilled-water coil is wet, dark and fed with dust: a surface for biofilm. **[[UV-C|uv-c]]** lamps (germicidal ultraviolet, from low-pressure mercury lamps emitting mainly at 254 nm) are mounted to shine on the coil face and drain pan, where the light damages the DNA and RNA of microbes on the surface. The aim in a FAHU is a cleaner coil and pan (less pressure drop, less odour), not disinfecting the moving air, which passes too fast for much of a dose.
+A chilled-water coil is wet, dark and fed with dust: a surface for biofilm. **[[UV-C|uv-c]]** lamps (low-pressure mercury lamps, mainly 254 nm) shine on the coil and drain pan. The light damages the DNA and RNA of microbes on the surface. The aim in a FAHU is a cleaner coil and pan, not disinfecting the moving air, which passes too fast for much of a dose.
 
 What decides whether it works:
 
-- **Irradiance on the coil face**, corners included. Ask the maker for a calculated irradiance map at the actual distance, with derating, not a lamp count.
-- **Derating in cold, moving air:** low-pressure lamps give much less output in cold air at coil velocities; one engineering article puts it at about **half** in typical coil conditions (around 2.5 m/s and 13 °C) ([CSE, how UV-C energy works in HVAC](https://www.csemag.com/?p=12742)).
-- **Lamp life:** about **9 000 hours** of useful life in the same article, and "on the order of 10 000 hours" in an ASHRAE Journal case study ([Schoen, ASHRAE Journal, August 2021](https://www.ashrae.org/file%20library/technical%20resources/ashrae%20journal/2021journaldocuments/august2021_26-31_ieq_schoen.pdf)): a lamp running all year needs replacing about every year, even though it still glows.
-- **Safety:** UV-C harms eyes and skin. Lamps must switch off when an access door opens (door interlocks), have a lockable switch outside the section, a viewport to check them without opening, warning signs, and encapsulated lamps that hold glass and mercury if one breaks; the ASHRAE Journal case adds an airflow switch so lamps run only with air moving.
-- **Materials:** UV-C ages many plastics, rubbers and cable sheaths it shines on. Check that seals, gaskets, wiring and any plastic parts in view of the lamps are UV-resistant or shielded.
+- **Light on the right surfaces.** Biofilm grows where it is wet: the coil's leaving face, where condensate drains, and the pan. Ask for a calculated irradiance map at the real distance, corners included, not a lamp count.
+- **Derating in cold, moving air.** Low-pressure lamps give much less in cold air at coil velocities: about half, in one article.
+- **Lamp life:** about 9 000–10 000 hours of useful output. A lamp running all year needs replacing about yearly, even though it still glows.
+- **Safety:** UV-C harms eyes and skin. Door interlocks, a lockable switch outside, a viewport, warning signs, and encapsulated lamps.
+- **Materials:** UV-C ages plastics, rubbers and cable sheaths in its view. Shield or choose them.
 
 ```ng-fill
 id: ch12-fill-uv
@@ -206,42 +237,68 @@ meaning: An irradiance map at the coil face; derating for cold moving air; a yea
 prompt: What four things must a UV-C coil offer show?
 ```
 
-**In one breath:** UV-C lamps keep a wet coil and pan cleaner by irradiating their surfaces; ask for an irradiance map with cold-air derating, plan yearly replacement at about 9 000–10 000 hours, fit door and airflow interlocks, and protect plastics and seals from the light.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+About half output in typical coil conditions (around 2.5 m/s and 13 °C) and about 9 000 h of useful life ([CSE, how UV-C energy works in HVAC](https://www.csemag.com/?p=12742)); "on the order of 10 000 hours" and an airflow switch so lamps run only with air moving ([Schoen, ASHRAE Journal, August 2021](https://www.ashrae.org/file%20library/technical%20resources/ashrae%20journal/2021journaldocuments/august2021_26-31_ieq_schoen.pdf)). That the leaving face and pan are the wettest surfaces follows from where condensate forms and drains (Ch 9, Ch 10); check the maker's recommended lamp position for each coil.
+
+</details>
+
+**In one breath:** UV-C keeps a wet coil and pan cleaner only where its light lands; ask for an irradiance map on the wet surfaces with cold-air derating, replace lamps about yearly, fit door and airflow interlocks, and protect plastics.
 
 ## Site faults
 
 | Symptom | Likely cause → fix |
 |---|---|
-| Ward hears a low hum through the supply grilles | silencer chosen on dB(A); weak at 63–125 Hz → thicker or longer splitters, or more silencer downstream |
-| Whistle or hiss at the silencer | high airway velocity, self-noise → wider airways or bigger face |
-| Fibres or dust on supply grilles after work in the unit | torn facing → repair; specify cloth or film facing |
-| Wet duct and insulation after a humidifier | absorption distance too short → move the lance, add distance, or a short-absorption lance |
-| Coil pressure drop rising again despite UV | lamps past their life or dimmed by dust → replace yearly; wipe lamps at filter changes |
-| Lamp on with the door open | interlock bypassed → restore it; make the switch lockable |
+| Low hum at the grilles | silencer chosen on dB(A) → thicker or longer pods |
+| Whistle at the silencer | fast airways, self-noise → wider airways |
+| Fibres on supply grilles | torn facing → repair; cloth or film facing |
+| Wet duct after a humidifier | absorption distance too short → move the lance |
+| Coil fouls despite UV | lamps old, dusty or on the wrong face → re-aim, replace, wipe |
+| Lamp on with the door open | interlock bypassed → restore it |
 
-**In one breath:** silencer faults are low-band hum, self-noise and torn facings; humidifier faults are water that does not absorb in time; UV faults are lamps past their life or interlocks bypassed.
+**In one breath:** silencer faults are low-band hum, self-noise and torn facings; humidifier faults are water that does not absorb; UV faults are lamps old, dusty, misplaced or interlocks bypassed.
+
+## Site walk
+
+Stand beside an AHU with a silencer or UV lamps. Photos stay on your phone.
+
+1. **Find the silencer.** How thick are the pods? How wide the airways? Is the facing whole?
+2. **Find the UV lamps** through a viewport. On which face of the coil do they sit: entering or leaving?
+3. **Look at the lamp tubes.** Clean, or dusty? Is there an hour meter?
+4. **Find the door interlock.** Does opening the door switch the lamps off? (Ask; do not test it with your eyes.)
+5. **Look at nearby plastics and seals** in view of the lamps. Any cracking or chalky surfaces?
+
+```ng-explain
+id: ch12-explain-walk
+prompt: After your walk, write on paper the silencer's pod thickness and airway, which coil face the lamps light, and the state of the interlock.
+lines: 3
+```
+
+**In one breath:** at a real unit, measure the silencer, find which face the lamps light, check their hours and cleanliness, the interlock and the plastics nearby.
 
 ## Project file: the coastal hospital FAHUs
 
-The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s, fan array after the coil, then an in-unit **silencer** before the outlet fire damper. No humidifier is scheduled; **UV-C** lamps are asked for on the coils.
+The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s, fan array after the coil, then an in-unit **silencer** before the outlet fire damper. No humidifier. **UV-C** lamps on the coils.
 
-**1 · Tender: reading the specification.** The clause (our wording of a typical one) asks for *an attenuator section to achieve NR 35 in occupied spaces, and UV-C lamps on all cooling coils, with safety interlocks*. The traps:
+**1 · Tender: reading the specification.** The clause (our wording of a typical one) asks for *an attenuator section to achieve NR 35 in occupied spaces, and UV-C lamps on all cooling coils, with safety interlocks*. Three traps:
 
-- **NR 35 in rooms is not a silencer specification.** The room level depends on the ducts, grilles and rooms (the acoustic consultant's model). Ask for the allowable sound power into the duct by octave band at the unit outlet; offer a silencer against that.
-- **UV-C "on all coils":** ask for the irradiance basis, lamp life and replacement plan; state the interlocks and the materials check.
-- **Humidifier:** none. Confirm in a tender query that no theatre or lab is served by these FAHUs (those have their own AHUs).
+- **NR 35 in rooms is not a silencer specification.** The room level depends on ducts, grilles and rooms. Ask for the allowable sound power into the duct by band at the unit outlet; offer a silencer against that.
+- **UV-C "on all coils":** ask for the irradiance basis, which face, the lamp life and the replacement plan.
+- **Humidifier:** none. Confirm that no theatre or lab is served by these FAHUs.
 
-**2 · Submittal.** The fan's outlet sound power (imagined data) is 92, 91, 89, 86, 83, 80, 76 and 71 dB in the bands from 63 to 8000 Hz; the consultant allows 80, 78, 76, 74, 72, 70, 68 and 66 dB into the duct. The insertion loss needed is 12, 13, 13, 12, 11, 10, 8 and 5 dB. A 1000 mm silencer with 100 mm splitters gives only about 5 and 11 dB in the two lowest bands: returned. The re-submittal uses 200 mm splitters, 1500 mm long, whose data (in this imagined selection) meet every band, and shows the pressure drop and self-noise at the airway velocity.
+**2 · Submittal.** The fan's outlet sound power (imagined) is 92, 91, 89, 86, 83, 80, 76 and 71 dB from 63 to 8000 Hz. The consultant allows 80, 78, 76, 74, 72, 70, 68 and 66 dB. So the loss needed is 12, 13, 13, 12, 11, 10, 8 and 5 dB. A 1000 mm silencer with 100 mm pods gives only about 5 and 11 dB in the two lowest bands: returned. The re-submittal uses 200 mm pods, 1500 mm long. The UV layout shows lamps on the **leaving** face of each coil, over the pan.
 
-**3 · Factory.** Check the facing is cloth-backed and unbroken; check the splitter noses face the airflow. Check the UV lamps' interlocks on the access doors and the lockable isolator.
+**3 · Factory.** Check the facing is cloth-backed and whole, and the pod noses face the airflow. Check the UV door interlocks and the lockable switch.
 
-**4 · Delivery and storage.** Silencer sections are stored on the roof with their ends unsealed; sand gets into the wool before installation. Specify end covers until connected.
+**4 · Delivery and storage.** Silencer ends are left open on the roof; sand gets into the wool. Specify end covers until connected.
 
-**5 · Installation.** The duct leaves the unit through a tight bend just after the silencer outlet: the bend regenerates noise the silencer just removed. The duct is reworked with a longer radius.
+**5 · Installation.** On FAHU-02 and FAHU-04 the chilled-water pipework blocks the leaving-side access door. The installer moves their lamps to the **entering** face, where they can be reached. Nobody tells the design team.
 
-**6 · Start-up.** The commissioning engineer finds one UV door interlock wired out "for testing". It is restored, and the test sheet gets a line for each interlock.
+**6 · Start-up.** One UV door interlock is found wired out "for testing". It is restored, and the test sheet gets a line for each interlock.
 
-**7 · First summer.** The wards are quiet, but the coil pressure drop starts rising in month 11 on the units where the lamps were never wiped. Lamps are wiped at each filter change and replaced at 12 months.
+**7 · First summer: the puzzle, solved.** On FAHU-02 and FAHU-04 the lamps light the coil's entering face. But the air entering the coil is still above its dew point; water forms deeper in, and drains from the leaving rows into the pan. The wettest surfaces, where biofilm grows, are on the far side of the coil, in the lamps' shadow. Behind several rows of fins, almost no light reaches them.
+
+On FAHU-01 and FAHU-03 the lamps light the leaving face and pan, as designed, and those coils stay clean. The fix: move the lamps back to the leaving side, reroute the pipe or add an access panel, and clean the two fouled coils. And add a rule: **a lamp moved is a dose changed; tell the designer.**
 
 ```ng-explain
 id: ch12-explain-project
@@ -249,4 +306,10 @@ prompt: On paper, write the tender query and compliance line for this project's 
 lines: 5
 ```
 
-**In one breath:** turn "NR 35 in rooms" into an outlet sound-power allowance by band, choose the silencer by its weakest band with pressure drop and self-noise shown, specify UV-C by irradiance, life and interlocks, and check facings, noses, end covers and interlocks on site.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The lamp move is imagined for this project. That light falls off sharply through a deep finned coil is our reasoning from the coil's geometry; the irradiance map the tender asked for would show it.
+
+</details>
+
+**In one breath:** turn "NR 35 in rooms" into an outlet allowance by band, choose the silencer by its weakest band, specify UV-C by irradiance on the wet surfaces, life and interlocks, and treat any lamp moved on site as a new design.
