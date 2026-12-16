@@ -182,10 +182,10 @@ The cure for "one gauge can lie" is a **pressure survey**: read the drop across 
 id: ch17-fill-airflow
 title: Reading a pressure survey
 cols: Section: design → measured (Pa) | Verdict
-row: Filters: 275 → 240 | [[a little low]]
-row: Wheel: 150 → 260 | [[high: media loading]]
-row: Wet coil: 200 → 330 | [[high: fins fouled]]
-row: Silencer: 80 → 85 | [[normal]]
+row: Filters: 180 → 145 | [[a little low]]
+row: Wheel: 130 → 240 | [[high: media loading]]
+row: Wet coil: 160 → 290 | [[high: fins fouled]]
+row: Silencer: 70 → 75 | [[normal]]
 ```
 
 **In one breath:** falling airflow is added resistance or a weaker fan; survey the drop across every section, because the filter gauge only sees the filters.
