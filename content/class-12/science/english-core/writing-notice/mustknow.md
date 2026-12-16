@@ -12,14 +12,14 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 
 ## Must-know lines and definitions
 
-- **Notice:** a brief formal public announcement for a group, written in a box.
+- **A notice (the writing task):** a brief formal public announcement for a group, written in a box.
 - **Word limit:** about 50 words, counted for the body only.
 - **Order of parts:** issuing body, NOTICE, date, title, body, name, designation.
 - **Issuing body:** the school / society / club name, centred at the top, never your own name.
-- **Date:** left side, below NOTICE, written in full.
-- **Title:** short phrase in capitals or bold stating the subject.
+- **Date in a notice:** left side, below NOTICE, written in full.
+- **Title of a notice:** short phrase in capitals or bold stating the subject.
 - **Five Ws:** what, when, where, for whom, whom to contact.
-- **Voice:** third person or passive; never "I" or "you".
+- **Voice of a notice:** third person or passive; never "I" or "you".
 - **Standard contact phrase:** "contact the undersigned".
 - **Signature block:** name on one line, designation on the next, at the left.
 - **Marks split:** format 1, content 2, expression 1.

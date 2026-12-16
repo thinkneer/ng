@@ -114,6 +114,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · English Core writing-notice bank: assert the body word count (44–56) inside the generator; every first draft of a notice body ran 57–60 words, so trim filler ("voluntary", "eating", "living") until it passes.
+- Old banks hide wrong weekdays (3 of 4 notices here): check every *day, date* pair in old questions with python, not only new ones.
+- A *found* notice is the mirror of a *lost* one (keep the description general so the owner proves it): a one-line rule in notes plus an MCQ and a task teaches it.
+- A 3-column `ng-compare` is really 4 columns (aspect + 3) and WARNs at 360 px even with short cells: use a 3-column `ng-fill` with one `[[…]]` cell a row and keep the id.
 - 2026-12-16 · Class 9 recipe leftovers (science ch-07, 08, 09, 11; english poem-07, prose-08), all PDFs from ncert.nic.in with the Root YE bundle (`curl -C -` resumes cut transfers): a recipe batch takes ~10 min a chapter when you grep the layout text for `N.N` headings and `Activity`/`Table` lines first, then read `items.txt` around each table.
 - Exploration tables: a skip fires from the **first cell word** ("Name of", "Experiments", "Class I", "Flower bud"), not from the whole header row; two tables with the same first cells take two skips in order with the same `from`.
 - Never drop "Chapter N" when a body line starts with that phrase ("Chapter 6, How Forces…"); drop only the margin-tag numbers that never open a sentence. Split running heads ("Journey I nside the Atom") need their own drop.

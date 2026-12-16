@@ -120,7 +120,7 @@ row: Expression | [[1]] | grammar, spelling, formal third-person tone
 ## The common question types
 
 - **Event / competition / camp:** debate, quiz, blood donation camp, tree plantation, cleanliness drive, book fair, farewell, annual day, excursion. Details: date, time, venue, eligibility, registration, deadline.
-- **Lost and found:** what was lost/found, description (colour, contents, marks), where and when, whom to return it to / claim it from. Keep the description short and specific.
+- **Lost and found:** what was lost/found, description (colour, contents, marks), where and when, whom to return it to / claim it from. For a *lost* item, describe it fully; for a *found* item, keep it general ("a wristwatch") so the real owner proves it by describing it.
 - **Meeting:** of the Eco Club, Student Council, residents of the society; date, time, venue, agenda ("to discuss…"), request to attend.
 - **Change / information:** change in school timings, closure for holidays, new library rules. State the change, the date it takes effect, and whom to contact.
 - **Appeal:** donations for flood relief, volunteers for a drive. State the cause, what to give, where and by when.
@@ -129,13 +129,13 @@ row: Expression | [[1]] | grammar, spelling, formal third-person tone
 Read the role in the question twice — "Secretary of the Eco Club", "Head Girl", "Secretary, Residents' Welfare Association". Your designation in the signature must match it exactly, and the issuing body at the top must fit (club → school name; RWA → society name). A mismatch is a format error the examiner spots in one second.
 :::
 
-```ng-compare
+```ng-fill
 id: notice-types
 title: Same box, different body
-cols: Event notice | Lost-and-found notice | Meeting notice
-row: Opens with | All students are informed that… | A … was lost/found in … on … | A meeting of … will be held on …
-row: Must include | date, time, venue, eligibility, registration | item, description, where/when, whom to contact | date, time, venue, agenda
-row: Closes with | register with the undersigned by… | return it to the undersigned | members are requested to attend
+cols: Type | Opens with | Must include
+row: Event | All students are informed that… | [[date, time, venue, who, registration by a deadline]]
+row: Lost / found | A … was lost / found in … on … | [[item, where, when, whom to return it to or claim it from]]
+row: Meeting | A meeting of … will be held on … | [[date, time, venue, agenda, request to attend]]
 ```
 
 **In one breath:** event, lost/found, meeting, change, appeal — same box, different body; match your role to the question.
