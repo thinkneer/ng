@@ -16,15 +16,9 @@ With Prof. R.C. Arora he coordinated the written web course that this book repro
 
 **In one breath:** Prof. Ramgopal teaches and researches refrigeration and air conditioning at IIT Kharagpur, with CO<sub>2</sub> systems, new refrigerants and thermal comfort at the centre. He wrote this course with Prof. R.C. Arora and recorded its 46 video lectures.
 
-## Start with the first lecture
+## Two courses side by side
 
-```ng-video
-id: lecture-01
-title: Lecture 1 · History of Refrigeration
-youtube: https://www.youtube.com/watch?v=zqXgmVnI3L8
-channel: nptelhrd
-note: The first lecture of the video course; it goes with Lesson 1. While you watch, keep a page open for a timeline: write each date, person and machine as it comes, then check your page against Lesson 1.
-```
+The written lesson and the recorded lecture teach the same ideas in two voices. Each lesson in this book opens with its own lecture, starting with Lecture 1 at the top of [Lesson 1](#/hvac/rac-iitkgp/ch-01). Read first, then watch, then write.
 
 ```ng-explain
 id: explain-two-courses
@@ -32,7 +26,7 @@ prompt: In three lines, say how the web course and the video course differ, and 
 lines: 3
 ```
 
-**In one breath:** The video course and the written lessons cover the same ground, in a slightly different order. Lecture 1 goes with Lesson 1; from there each lesson opens with its own lecture.
+**In one breath:** The video course and the written lessons cover the same ground, in a slightly different order. Each lesson opens with its own lecture, Lecture 1 with Lesson 1.
 
 ## Which lecture goes with which lesson
 
