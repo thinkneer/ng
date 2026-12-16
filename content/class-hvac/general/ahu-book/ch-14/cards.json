@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Power has side effects",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Starting current</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Power factor</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Harmonics from drives</text></svg>",
+  "back": "A FAHU's drives affect the whole building: check starting method, power factor and harmonic limits at the utility connection.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Control the job",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">FAHU job: dry air</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Control off-coil dew point</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Humidity sensor for wet air</text></svg>",
+  "back": "Room units do sensible cooling; the FAHU removes moisture, so its valve controls the off-coil dew point, with a minimum opening.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Words, then proof",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Sequence written in words</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Command paired with status</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Test restart, not just stop</text></svg>",
+  "back": "Write every case in words, pair each command with its proof, and after a stop test, prove the restart.",
+  "stars": 3
+ },
+ {
   "id": "current",
   "kind": "formula",
   "title": "Three-phase motor current",

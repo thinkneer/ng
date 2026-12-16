@@ -611,15 +611,15 @@
    {
     "stem": "Why no restart?",
     "marks": 1,
-    "model_answer": "A manual reset nobody documented."
+    "model_answer": "Its fire input latched on the wrong relay; a local reset was needed."
    },
    {
     "stem": "Fix?",
     "marks": 1,
-    "model_answer": "Automatic restart as the strategy allows, plus an alarm if still off."
+    "model_answer": "Same relay as the others, a written restart rule, and a command-vs-status alarm."
    }
   ],
-  "model_answer": "**Approach:** words before code.\n\n**(i)** <mark>Dew point</mark>.\n\n**(ii)** Missing rules.\n\n**(iii)** Manual reset.\n\n**(iv)** Auto + alarm.\n\n:::tip A complete answer shows\n- control variable\n- missing rules\n- restart cause\n- restart fix\n:::\n\n**Where people slip:** leaving sequences to the programmer.\n\n**Going further:** who signs off the sequence?"
+  "model_answer": "**Approach:** words before code, and proof after every stop.\n\n**(i)** <mark>Dew point</mark>.\n\n**(ii)** Missing rules.\n\n**(iii)** Latched relay.\n\n**(iv)** One rule + alarm.\n\n:::tip A complete answer shows\n- control variable\n- missing rules\n- restart cause\n- restart fix\n:::\n\n**Where people slip:** testing that the fans stop, never that they restart.\n\n**Going further:** who signs off the restart rule?"
  },
  {
   "id": "hv-ahu-14-q25",

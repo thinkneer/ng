@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Heat or a signal",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Fire damper: heat melts link</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Smoke damper: a signal moves it</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Smoke damper needs a test</text></svg>",
+  "back": "Fire damper: heat melts the link, no power needed. Smoke damper: moves on a signal, fails safe, and must be cycled.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: The rating lives in the wall",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">In the line of the slab</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Maker's sleeve, angles, gap</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">No foam, no screws in path</text></svg>",
+  "back": "Rated as tested: in the separation, in its sleeve, with its gap and seal. Move it and the rating is gone.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Detector sees particles",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">After the filters and fan</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">In its velocity range</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Clear of bends</text></svg>",
+  "back": "A duct smoke detector sees particles, not fire. Before the filters it can see desert dust as smoke; put it in the supply duct after the fan.",
+  "stars": 3
+ },
+ {
   "id": "fd",
   "kind": "figure",
   "title": "Fire damper in a slab",
