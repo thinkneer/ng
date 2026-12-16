@@ -16,44 +16,46 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Author:** Asokamitran; from *My Years with Boss*; worked at Gemini Studios, Madras.
-- **Boss:** S. S. Vasan, head of Gemini Studios.
-- **Pancake:** brand name of the make-up material bought in truckloads.
+- **Chapter's author:** Asokamitran; from *My Years with Boss*; worked at Gemini Studios, Madras.
+- **Gemini's Boss:** S. S. Vasan, head of Gemini Studios.
+- **Pancake brand:** brand name of the make-up material bought in truckloads.
 - **Make-up department location:** once Robert Clive's stables.
 - **Make-up room look:** salon with mirrors and incandescent lights; unbearable heat.
 - **Make-up's job:** turn decent faces into crimson-hued monsters presentable under studio lights.
 - **National integration:** Bengali chief, then Maharashtrian; Dharwar Kannadiga, Andhra, Madras Indian Christian, Anglo-Burmese, local Tamils.
-- **Hierarchy:** chief → stars; senior assistant → second hero/heroine; junior → comedian; office boy → crowd players.
-- **Office boy:** a forty-year-old frustrated poet; painted crowd faces; wanted to be a star, writer, director or lyricist.
+- **Make-up hierarchy:** chief → stars; seniors → second leads; junior → comedian; office boy → crowds.
+- **Office boy:** a frustrated poet in his forties who painted crowd players' faces.
+- **Office boy's dream:** to be a star, screenwriter, director or lyrics writer.
 - **Office boy's grudge:** blamed Kothamangalam Subbu for his wasted talent.
 - **Author's job:** cutting newspaper clippings and filing them; looked idle, so everyone advised him.
 - **Subbu's position:** Story Department officially; No. 2 at Gemini in practice.
 - **Subbu's gift:** loyalty — identified completely with the Boss.
 - **Subbu's versatility:** four ways to shoot a scene, fourteen more if needed; poet, novelist (*Thillana Mohanambal*), actor.
 - **Subbu's generosity:** fed and housed dozens of relatives and friends.
-- **Subbu's enemies:** envy of his success and closeness to the Boss.
+- **Subbu's enemies:** closeness to the Boss, a sycophant-like manner, or praising everything.
 - **The opposite:** the legal adviser (lawyer) in the Story Department; cold logic among dreamers.
 - **Lawyer's dress:** pants, tie, sometimes a coat, while others wore khadi.
-- **Actress incident:** lawyer recorded her outburst and played it back; she lost her voice and career.
+- **Actress incident:** lawyer played back her recorded outburst; struck dumb, her career ended.
 - **Studio politics:** Gandhian khadi-wearers, vaguely but firmly anti-communist.
-- **MRA:** Moral Re-Armament Army, 1952, 200 people, 20 nationalities, led by Frank Buchman.
+- **MRA visit:** Moral Re-Armament Army, 1952, 200 people, 20 nationalities, led by Frank Buchman.
 - **MRA plays:** Jotham Valley and The Forgotten Factor.
 - **MRA effect:** sunrise and sunset scenes copied in Tamil plays for years.
 - **English visitor:** Stephen Spender, poet, editor of The Encounter; accent nobody understood.
-- **The God That Failed:** six essays by ex-communists including Spender; explained the visit.
+- **Spender's name found:** as editor of The Encounter, in the British Council Library.
+- **The God That Failed:** six ex-communists' essays including Spender's; explained why he was invited.
 
 ## Key formulas
 
 :::formula Subbu — value points
-Officially Story Department, actually No. 2 · loyalty to the Boss · Brahmin, affluent exposure · four ways, then fourteen · poet for the masses, novelist, supporting actor who outshone leads · generous host · enemies through envy · no grudges.
+Officially Story Department, actually No. 2 · loyalty to the Boss · Brahmin, affluent exposure · cheerful even after a flop · four ways, then fourteen · poet for the masses, novelist, supporting actor who outshone leads · generous, improvident host · enemies: closeness to Boss, sycophant-like manner, praise of everything.
 :::
 
 :::formula Humour and satire — value points
-Make-up makes people ugly · Clive's stables · national integration in a make-up room · forty-year-old office boy · author's idle-looking job · lawyer among poets · MRA remembered for sunsets · poet nobody understood · mystery solved from a pavement book.
+Make-up makes people ugly · Clive's stables · national integration in a make-up room · forty-year-old office boy · praying for crowd-shooting · lawyer sacked because poets were sent home · MRA remembered for sunsets · poet nobody understood · anti-communist Boss hosts an ex-communist.
 :::
 
 :::formula Spender mystery — value points
-English poet visits Gemini · long welcome, incomprehensible accent · purpose unclear · years later The God That Failed · six ex-communist writers including Spender · anti-communist Boss invited an ex-communist · editor of The Encounter.
+English poet visits Gemini · Boss's long speech, incomprehensible accent · purpose unclear · name found as editor of The Encounter (British Council Library) · years later The God That Failed, 50 paise · six ex-communist writers including Spender · anti-communist Boss's welcome explained.
 :::
 
 ## Answer skeletons
@@ -80,6 +82,7 @@ English poet visits Gemini · long welcome, incomprehensible accent · purpose u
 - The MRA visited in 1952 with about 200 people.
 - The MRA plays were Jotham Valley and The Forgotten Factor.
 - Stephen Spender edited The Encounter.
+- The God That Failed cost fifty paise on a footpath.
 - The God That Failed has six essays by former communists.
 
 ## Mark-losing traps
@@ -93,9 +96,9 @@ Subbu, not the Boss or the author; the author merely had to listen.
 :::
 
 :::tip Lawyer's intent
-The author suggests no malice — a lawyer's instinct for evidence — yet it ended a career. Keep the irony.
+He did it unwittingly: nothing in her tirade was incriminating, yet hearing it ended her career.
 :::
 
 :::tip Spender's identity
-Three facts: poet who visited, editor of The Encounter, ex-communist in The God That Failed.
+Name first (editor of The Encounter), reason years later (ex-communist in The God That Failed).
 :::

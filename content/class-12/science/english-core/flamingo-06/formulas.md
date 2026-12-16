@@ -13,7 +13,7 @@ Forty years old · joined to be star/writer/director/lyricist · paints crowd fa
 :::
 
 :::formula Subbu — value points
-Story Department, No. 2 · loyalty to Boss · four ways, fourteen more · poet for masses · novelist · supporting actor · generous host · envied · no grudges
+Story Department, No. 2 · loyalty to Boss · four ways, fourteen more · poet for masses · novelist · supporting actor · generous, improvident host · enemies: closeness to Boss, sycophant-like manner
 :::
 
 :::formula The opposite — value points
@@ -21,9 +21,9 @@ Legal adviser in Story Department · logic among dreamers · pants, tie, coat vs
 :::
 
 :::formula MRA visit — value points
-1952 · 200 people, 20 nationalities · Frank Buchman · counter to communism · Jotham Valley, The Forgotten Factor · Boss played into their hands · sunrise–sunset sets copied by Tamil drama
+1952 · 200 people, 20 nationalities · Frank Buchman · 'international circus' · Jotham Valley, The Forgotten Factor · Gemini's 600 saw them again and again · sunrise–sunset sets copied by Tamil drama · counter to communism, but author unsure it changed the bosses
 :::
 
 :::formula Spender and The God That Failed — value points
-English poet, long welcome · accent incomprehensible · mutual bafflement · years later pavement book · six ex-communist essayists · Spender among them · editor of The Encounter · anti-communist Boss's invitation explained
+English poet, long welcome · accent incomprehensible · mutual bafflement · name found as editor of The Encounter · years later footpath book, 50 paise · six ex-communist essayists · Spender among them · anti-communist Boss's invitation explained
 :::

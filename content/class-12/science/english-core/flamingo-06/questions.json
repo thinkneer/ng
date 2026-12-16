@@ -15,7 +15,8 @@
       "the title of an MRA play"
     ],
     "answer": "B",
-    "model_answer": "**(b)** Gemini Studios bought truckloads of Pancake make-up."
+    "model_answer": "**(b)** Pancake was the brand of make-up Gemini Studios bought in truckloads.",
+    "hint": "Think of the make-up room, not the canteen."
   },
   {
     "id": "eng-flamingo-06-q02",
@@ -25,15 +26,16 @@
     "stars": 2,
     "label": "SQP-style",
     "topic": "Spender",
-    "stem": "How did the author finally discover the identity of the English poet who had visited Gemini Studios?",
+    "stem": "How did the author first learn the name of the English poet who had visited Gemini Studios?",
     "options": [
       "Subbu told him years later",
-      "He read the poet's name in The God That Failed, bought from a pavement bookseller",
+      "He read the editor's name on copies of The Encounter in the British Council Library",
       "The Boss announced it at a studio meeting",
       "He met the poet again in London"
     ],
     "answer": "B",
-    "model_answer": "**(b)** Stephen Spender was one of the six ex-communist essayists in the book, and the editor of The Encounter."
+    "model_answer": "**(b)** Checking *The Encounter* before entering its story contest, he saw the editor's name: Stephen Spender. *The God That Failed* came years later and explained *why* he was invited.",
+    "hint": "He was checking a periodical before sending it a short story."
   },
   {
     "id": "eng-flamingo-06-q03",
@@ -50,33 +52,59 @@
         "id": "a",
         "stem": "Why was the legal adviser referred to as 'the opposite'?",
         "marks": 1,
-        "model_answer": "In a Story Department full of poets and dreamers he was the one man of logic, and even his dress was the opposite of theirs.",
-        "scheme": [{ "step": "Logic vs dreamers / contrast with the poets", "marks": 1 }]
+        "model_answer": "In a department of poets and dreamers he was <u>the one man of cold logic</u>, and even his dress was the opposite of theirs.",
+        "scheme": [
+          {
+            "step": "Logic vs dreamers / contrast with the poets",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "The actress lost her career because (A) the Boss dismissed her for coming late (B) she heard her own tirade played back and lost her nerve (C) the lawyer filed a case against her (D) she joined a rival studio",
         "marks": 1,
-        "options": ["the Boss dismissed her for coming late", "she heard her own tirade played back and lost her nerve", "the lawyer filed a case against her", "she joined a rival studio"],
+        "options": [
+          "the Boss dismissed her for coming late",
+          "she heard her own tirade played back and lost her nerve",
+          "the lawyer filed a case against her",
+          "she joined a rival studio"
+        ],
         "answer": "B",
-        "model_answer": "(B) Shocked at hearing herself, she lost her voice and her confidence.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) she heard her own tirade played back and was struck dumb.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "What does his dress tell us about him in relation to the others?",
         "marks": 1,
-        "model_answer": "Pants, tie and coat marked him as formal and Western-minded, set apart from the khadi-clad Gandhian poets around him.",
-        "scheme": [{ "step": "Formal, apart from the khadi-wearing poets", "marks": 1 }]
+        "model_answer": "Pants, tie and a coat <u>like a coat of mail</u> set him apart from the khadi-clad Gandhian poets: formal, logical, alone.",
+        "scheme": [
+          {
+            "step": "Formal, apart from the khadi-wearing poets",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "What is the author's tone in describing the incident?",
         "marks": 1,
-        "model_answer": "Ironic and understated — he suggests the lawyer acted without malice, out of a lawyer's instinct, yet notes dryly that it ended a career.",
-        "scheme": [{ "step": "Ironic / dry humour", "marks": 1 }]
+        "model_answer": "<mark>Ironic and understated</mark>: nothing in her outburst was incriminating, and he acted <u>unwittingly</u>, yet a brilliant career ended.",
+        "scheme": [
+          {
+            "step": "Ironic / understated, with 'unwittingly'",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** In a department of poets and dreamers he was <u>the one man of cold logic</u>, and even his dress was the opposite of theirs.\n\n**(b)** (B) she heard her own tirade played back and was struck dumb.\n\n**(c)** Pants, tie and a coat <u>like a coat of mail</u> set him apart from the khadi-clad Gandhian poets: formal, logical, alone.\n\n**(d)** <mark>Ironic and understated</mark>: nothing in her outburst was incriminating, and he acted <u>unwittingly</u>, yet a brilliant career ended.\n\n:::tip Your answer must contain\n- logic among dreamers\n- the right option letter\n- dress set against khadi\n- ironic tone, 'unwittingly'\n:::\n\n**Marks are lost for:** saying he meant to harm her, or that her words were foul or incriminating (the book says they were not)."
   },
   {
     "id": "eng-flamingo-06-q04",
@@ -88,10 +116,16 @@
     "topic": "national integration",
     "stem": "Why does the author call the make-up department of Gemini Studios an example of national integration? (40–50 words)",
     "hint": "List the regions and communities.",
-    "model_answer": "The department brought together people from all over India long before the term was coined. It was first headed by a Bengali and then by a Maharashtrian, who was assisted by a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and several local Tamils — a miniature of the whole country working on one task.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe department gathered people from all over India <u>long before radio and television preached national integration</u>. It was headed first by a Bengali, then a Maharashtrian, <mark>assisted by a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and local Tamils</mark>, all working at one task.\n\n:::tip Your answer must contain\n- people from many regions in one team\n- at least four named groups\n:::\n\n**Marks are lost for:** listing fewer than four groups, or missing the joke that it came before official campaigns.",
     "scheme": [
-      { "step": "People from many regions/communities working together", "marks": 1 },
-      { "step": "At least four named groups", "marks": 1 }
+      {
+        "step": "People from many regions/communities working together",
+        "marks": 1
+      },
+      {
+        "step": "At least four named groups",
+        "marks": 1
+      }
     ]
   },
   {
@@ -104,10 +138,16 @@
     "topic": "office boy",
     "stem": "Who was the 'office boy' at Gemini Studios? Why was he frustrated, and whom did he blame? (40–50 words)",
     "hint": "Forty-year-old; crowd make-up; poet; Subbu.",
-    "model_answer": "The office boy was a man of about forty who had joined the studios hoping to become a star, writer, director or lyricist. Instead he painted the faces of crowd players on crowd-shooting days. A bit of a poet, he felt his talent was wasted and blamed Kothamangalam Subbu, pouring his grievances into the author's ears.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe 'office boy' was <u>a man in his early forties</u> who had joined hoping to become a star, screenwriter, director or lyricist. Instead he slapped paint on crowd players. A bit of a poet, he felt his talent wasted and <mark>blamed Kothamangalam Subbu</mark>, lecturing the author about it.\n\n:::tip Your answer must contain\n- his age, ambitions and real work\n- frustrated poet who blamed Subbu\n:::\n\n**Marks are lost for:** saying he blamed the Boss or the author, or calling him a young boy.",
     "scheme": [
-      { "step": "Forty-year-old; his real job and his ambitions", "marks": 1 },
-      { "step": "Frustrated poet; blamed Subbu", "marks": 1 }
+      {
+        "step": "Forty-year-old; his real job and his ambitions",
+        "marks": 1
+      },
+      {
+        "step": "Frustrated poet; blamed Subbu",
+        "marks": 1
+      }
     ]
   },
   {
@@ -119,11 +159,17 @@
     "label": "PYQ-style",
     "topic": "MRA",
     "stem": "What was the Moral Re-Armament Army, and what lasting influence did its visit leave on Tamil drama? (40–50 words)",
-    "hint": "1952, 200 people, anti-communist movement, two plays, sunrise–sunset sets.",
-    "model_answer": "The Moral Re-Armament Army was an international group of about two hundred people from twenty nationalities, a counter-movement to communism, which visited Madras in 1952 and staged its plays at Gemini Studios. Though few understood its message, its simple sets and the sunrise and sunset scenes were copied by Tamil plays for years afterwards.",
+    "hint": "1952, about 200 people, Frank Buchman, two plays, the sunrise–sunset scene.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe Moral Re-Armament army, about <u>two hundred people</u> led by Frank Buchman, came to Madras in 1952; it was a <u>counter-movement to communism</u>. Its two plays ran several shows. <mark>For years Tamil plays copied its sunrise and sunset scene</mark>: bare stage, white curtain, a flute tune.\n\n:::tip Your answer must contain\n- what the MRA was, with 1952 and its size\n- the sunrise–sunset influence\n:::\n\n**Marks are lost for:** saying the plays' message changed Tamil drama (it was the sets that were copied).",
     "scheme": [
-      { "step": "What the MRA was — anti-communist group, 1952, 200 people, plays", "marks": 1 },
-      { "step": "Influence: sunrise–sunset scenes in Tamil drama", "marks": 1 }
+      {
+        "step": "What the MRA was — anti-communist group, 1952, 200 people, plays",
+        "marks": 1
+      },
+      {
+        "step": "Influence: sunrise–sunset scenes in Tamil drama",
+        "marks": 1
+      }
     ]
   },
   {
@@ -135,13 +181,25 @@
     "label": "PYQ-style",
     "topic": "Subbu",
     "stem": "Give a character sketch of Kothamangalam Subbu as presented in 'Poets and Pancakes'. (120–150 words)",
-    "hint": "Position → loyalty → versatility in films → poet, novelist, actor → generosity → enemies → author's balanced irony.",
-    "model_answer": "Kothamangalam Subbu was officially a member of the Story Department but in practice the No. 2 at Gemini Studios. His greatest asset, the author says, was loyalty: he identified himself completely with the Boss and turned all his energy to the Boss's benefit.\n\nHe seemed born for films. Given a scene, he could suggest four ways of shooting it, and fourteen more if those were rejected; his inventiveness made filmmaking look easy. He was a poet who chose to write for the masses, a novelist whose Thillana Mohanambal created unforgettable characters, and a fine supporting actor who often outshone the lead. He was warm and generous, keeping a house full of relatives and friends he fed daily.\n\nYet such closeness to power made him enemies, and the frustrated office boy blamed him for every failure. Asokamitran draws him with admiration and a touch of irony — a gifted, loyal man whose success could not please everyone.",
+    "hint": "Position → loyalty → inventiveness → poet, novelist, actor → generosity → three guesses about his enemies.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nKothamangalam Subbu sat in the Story Department on paper but was <u>the No. 2 at Gemini Studios</u>. His great quality was <mark>loyalty: he identified completely with the Boss</mark> and turned all his creativity to the Boss's advantage, and he stayed cheerful even after a flop.\n\nHe was tailor-made for films. Given an absurd scene, he offered four ways to shoot it and fourteen more on demand. He was a poet who chose to write for ordinary people, the novelist of *Thillana Mohanambal*, and a supporting actor who outshone the leads. His house was full of relatives and friends he fed without noticing.\n\nYet he had enemies. The author only guesses why: his closeness to the Boss, a sycophant-like manner, or praise for everything. The portrait admires him, with a touch of irony.\n\n:::tip Your answer must contain\n- No. 2 and loyalty\n- four ways, then fourteen\n- poet, novelist, actor\n- generosity\n- the author's guesses about enemies\n:::\n\n**Marks are lost for:** a one-sided hero's portrait, or claiming the book says why he had enemies (it only guesses).",
     "scheme": [
-      { "step": "Position and loyalty to the Boss", "marks": 1 },
-      { "step": "Versatility in films; poet, novelist, actor with examples", "marks": 2 },
-      { "step": "Generosity; enemies and the office boy's envy", "marks": 1 },
-      { "step": "Balanced conclusion with the author's irony; expression and length", "marks": 1 }
+      {
+        "step": "Position and loyalty to the Boss",
+        "marks": 1
+      },
+      {
+        "step": "Versatility in films; poet, novelist, actor with examples",
+        "marks": 2
+      },
+      {
+        "step": "Generosity; enemies and the office boy's envy",
+        "marks": 1
+      },
+      {
+        "step": "Balanced conclusion with the author's irony; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -153,13 +211,563 @@
     "label": "PYQ-style",
     "topic": "humour",
     "stem": "'Poets and Pancakes' is marked by gentle humour and irony. Discuss with examples from the chapter. (120–150 words)",
-    "hint": "Make-up makes people ugly; Clive's stables; national integration; office boy of forty; author's idle job; lawyer among poets; MRA sunsets; the poet nobody understood; the pavement book.",
-    "model_answer": "Asokamitran laughs quietly at the film world he knew from inside. The make-up department, housed in Robert Clive's old stables, exists to turn decent-looking people into crimson monsters; it is also, he notes solemnly, a model of national integration. The 'office boy' is a man of forty, a frustrated poet who paints crowd faces and blames Subbu for his wasted genius. The author's own job of cutting newspaper clippings looks so much like idleness that everyone feels free to advise him.\n\nThe irony sharpens with the legal adviser, a man of cold logic in pants and tie among khadi-clad dreamers, who ends an actress's career by simply recording her tantrum. The Moral Re-Armament Army comes to fight communism and is remembered for its sunrise and sunset scenes. Finally a famous English poet lectures a studio that cannot understand a word, and his identity is discovered years later in a book bought off the pavement.\n\nThe humour is never cruel; it comes from an affectionate eye for human absurdity.",
+    "hint": "Make-up makes people ugly; Clive's stables; national integration; office boy of forty; author's idle job; lawyer among poets; MRA sunsets; the poet nobody understood; the ex-communist guest.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nAsokamitran laughs gently at the film world he knew. The make-up department, in Clive's supposed stables, <u>makes decent faces ugly so they look presentable</u>; it is also, he notes solemnly, a model of national integration. The 'office boy' is forty, and the author prays for crowd-shooting to escape his lectures.\n\nThe irony grows with the legal adviser, a man of logic in pants and tie among khadi-clad poets, who ends an actress's career by playing back her outburst and later <u>loses his job because the poets are sent home</u>. The anti-communist MRA is remembered for its sunrise scenes, and an English poet lectures a studio that understands nothing.\n\n<mark>The humour is never cruel</mark>: the author mocks himself too, and the last joke, an anti-communist Boss honouring an ex-communist, exposes the bosses with a smile.\n\n:::tip Your answer must contain\n- a statement of the tone\n- at least four instances\n- the irony of the Spender visit\n- the humour is kind, not cruel\n:::\n\n**Marks are lost for:** retelling events without showing what is funny or ironic in them.",
     "scheme": [
-      { "step": "Statement of tone; make-up room and national integration", "marks": 1 },
-      { "step": "Office boy, author's job, legal adviser — at least three instances", "marks": 2 },
-      { "step": "MRA sunsets; Spender unrecognised; book from the pavement", "marks": 1 },
-      { "step": "Conclusion on the nature of the humour; expression and length", "marks": 1 }
+      {
+        "step": "Statement of tone; make-up room and national integration",
+        "marks": 1
+      },
+      {
+        "step": "Office boy, author's job, legal adviser — at least three instances",
+        "marks": 2
+      },
+      {
+        "step": "MRA sunsets; Spender unrecognised; book from the pavement",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion on the nature of the humour; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-flamingo-06-q09",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "make-up",
+    "stem": "Why, according to the author, did the make-up men turn actors into 'crimson-hued monsters'?",
+    "options": [
+      "To frighten the crowd players",
+      "So they would look presentable under hot lights on indoor sets",
+      "Because Pancake was cheap",
+      "To save time on crowd days"
+    ],
+    "answer": "B",
+    "hint": "Most films were shot indoors under studio lights.",
+    "model_answer": "**(b)** With about 95 per cent of shooting indoors under hot lights, people had to be made 'ugly' to look presentable on screen: the first irony of the chapter.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q10",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the author's job",
+    "stem": "Why did the author start 'praying for crowd-shooting all the time'?",
+    "options": [
+      "He wanted to act in crowd scenes",
+      "Only crowd-shooting kept the office boy busy and away from his cubicle",
+      "He was paid extra on those days",
+      "The Boss praised him on those days"
+    ],
+    "answer": "B",
+    "hint": "Who handled crowd make-up?",
+    "model_answer": "**(b)** On crowd days the office boy was busy painting faces, so the author was spared his long 'epics' of complaint.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q11",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the opposite",
+    "stem": "The author calls it perhaps the only time a lawyer lost his job 'because the poets were asked to go home'. What actually happened?",
+    "options": [
+      "The lawyer quarrelled with the poets",
+      "The Boss closed down the Story Department, to which the lawyer belonged",
+      "The poets went on strike",
+      "The lawyer's film was a flop and he resigned"
+    ],
+    "answer": "B",
+    "hint": "Which department did the lawyer belong to?",
+    "model_answer": "**(b)** The legal adviser was a member of the Story Department; when the Boss closed it, he went with the poets.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q12",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "MRA",
+    "stem": "Which feature of the MRA plays did Tamil drama copy for years?",
+    "options": [
+      "Their message against communism",
+      "A sunrise and sunset scene with a bare stage, white curtain and a flute tune",
+      "Their international cast",
+      "Their trapeze acts"
+    ],
+    "answer": "B",
+    "hint": "The plays' messages were simple; the staging was first-rate.",
+    "model_answer": "**(b)** The sunrise–sunset scene in the *Jotham Valley* manner: the sets, not the sermons, left their mark.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q13",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "'Such a charitable and improvident man.' Here *improvident* means",
+    "options": [
+      "unkind to relatives",
+      "not saving for the future, spending freely",
+      "unable to write prose",
+      "very rich"
+    ],
+    "answer": "B",
+    "hint": "Think of the dozens of relatives Subbu fed.",
+    "model_answer": "**(b)** Improvident = not providing for the future; Subbu gave and spent without counting.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q14",
+    "chapter": "flamingo-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Spender",
+    "stem": "Before Spender's visit, the staff guessed he must be an editor of a daily because",
+    "options": [
+      "his name was printed on the invitation",
+      "the top men of The Hindu were taking the initiative",
+      "he carried newspapers",
+      "the Boss said so in his speech"
+    ],
+    "answer": "B",
+    "hint": "Who arranged the welcome?",
+    "model_answer": "**(b)** Since *The Hindu*'s top men were behind the visit, the staff guessed he edited a daily, though not the *Manchester Guardian* or the *London Times*.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q15",
+    "chapter": "flamingo-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the author describes his cubicle with French windows, where he tore up newspapers all day so that people thought he was doing next to nothing; the make-up department's office boy barged in to lecture him on wasted literary talent, and the author began praying for crowd-shooting. Answer the questions that follow.",
+    "hint": "Clippings looked like idleness; who did crowd make-up; whom the office boy blamed.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why did most people think the author was doing next to nothing?",
+        "marks": 1,
+        "model_answer": "He sat all day <u>tearing up newspapers</u>: cutting clippings looked like idleness.",
+        "scheme": [
+          {
+            "step": "Clippings work looked idle",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What did the office boy lecture him about?",
+        "marks": 1,
+        "model_answer": "How <u>great literary talent</u>, his own, was being wasted in the make-up department.",
+        "scheme": [
+          {
+            "step": "His own wasted literary talent",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The author prayed for crowd-shooting because (A) he wanted a role (B) it kept the office boy busy (C) the studio closed early (D) he enjoyed crowds",
+        "marks": 1,
+        "model_answer": "(B) it kept the office boy busy painting crowd players.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "he wanted a role",
+          "it kept the office boy busy",
+          "the studio closed early",
+          "he enjoyed crowds"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "On whom did the office boy put the blame for his failure?",
+        "marks": 1,
+        "model_answer": "<mark>Kothamangalam Subbu</mark>, the No. 2 at Gemini.",
+        "scheme": [
+          {
+            "step": "Subbu",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** He sat all day <u>tearing up newspapers</u>: cutting clippings looked like idleness.\n\n**(b)** How <u>great literary talent</u>, his own, was being wasted in the make-up department.\n\n**(c)** (B) it kept the office boy busy painting crowd players.\n\n**(d)** <mark>Kothamangalam Subbu</mark>, the No. 2 at Gemini.\n\n:::tip Your answer must contain\n- clippings looked like idleness\n- wasted literary talent\n- the right option letter\n- Subbu\n:::\n\n**Marks are lost for:** saying the author really was idle, or that the office boy blamed the author.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q16",
+    "chapter": "flamingo-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the English visitor arrives at about four in the afternoon, tall, serious and unknown; the Boss, battling the pedestal fans, reads a long speech in general terms, and the visitor's talk leaves a silent audience baffled. Answer the questions that follow.",
+    "hint": "What filled the Boss's speech; why nobody understood; who else was puzzled.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What shows that the Boss himself knew little about the visitor?",
+        "marks": 1,
+        "model_answer": "His speech stayed in <u>the most general terms</u>, peppered with words like 'freedom' and 'democracy'.",
+        "scheme": [
+          {
+            "step": "General speech / freedom and democracy",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why could the audience not follow the visitor's talk?",
+        "marks": 1,
+        "model_answer": "His <u>accent</u> defeated every attempt to understand him, and they did not know his subject.",
+        "scheme": [
+          {
+            "step": "Accent",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The visitor himself looked baffled because (A) the fans were too loud (B) he felt the incongruity of his talk in a Tamil film studio (C) the Boss interrupted him (D) he had lost his notes",
+        "marks": 1,
+        "model_answer": "(B) he felt the incongruity of an English poet's talk in a Tamil film studio.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "the fans were too loud",
+          "he felt the incongruity of his talk in a Tamil film studio",
+          "the Boss interrupted him",
+          "he had lost his notes"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "Which word in the passage means 'complete puzzlement'?",
+        "marks": 1,
+        "model_answer": "<mark>Bafflement</mark>: everyone dispersed in utter bafflement.",
+        "scheme": [
+          {
+            "step": "bafflement",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** His speech stayed in <u>the most general terms</u>, peppered with words like 'freedom' and 'democracy'.\n\n**(b)** His <u>accent</u> defeated every attempt to understand him, and they did not know his subject.\n\n**(c)** (B) he felt the incongruity of an English poet's talk in a Tamil film studio.\n\n**(d)** <mark>Bafflement</mark>: everyone dispersed in utter bafflement.\n\n:::tip Your answer must contain\n- the general speech\n- the accent\n- the right option letter\n- the word bafflement\n:::\n\n**Marks are lost for:** blaming the fans, or saying the visitor spoke in Tamil.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q17",
+    "chapter": "flamingo-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the author, years after leaving Gemini, buys a fifty-paise paperback from a pile on the footpath in front of the Mount Road Post Office, finds Stephen Spender among its six writers, and feels a dark chamber of his mind lit up. Answer the questions that follow.",
+    "hint": "Time but little money; the subject of the book; what finally made sense.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why was the author drawn to the pile of books?",
+        "marks": 1,
+        "model_answer": "He had <u>time but not much money</u>, so anything at a reduced price, here fifty paise, caught his eye.",
+        "scheme": [
+          {
+            "step": "Little money; cheap price",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What is The God That Failed about?",
+        "marks": 1,
+        "model_answer": "Six writers' <u>journeys into communism and their disillusioned return</u>.",
+        "scheme": [
+          {
+            "step": "Journeys into communism and return",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "'A dark chamber of my mind lit up by a hazy illumination' means (A) a lamp was lit (B) he suddenly understood a long mystery (C) he fell ill (D) he felt afraid",
+        "marks": 1,
+        "model_answer": "(B) he suddenly understood why Spender had come to Gemini.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a lamp was lit",
+          "he suddenly understood a long mystery",
+          "he fell ill",
+          "he felt afraid"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "What irony does the discovery reveal?",
+        "marks": 1,
+        "model_answer": "<mark>An anti-communist Boss had welcomed an ex-communist</mark>: he cared for Spender's 'god that failed', not his poetry.",
+        "scheme": [
+          {
+            "step": "Anti-communist Boss, ex-communist guest",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** He had <u>time but not much money</u>, so anything at a reduced price, here fifty paise, caught his eye.\n\n**(b)** Six writers' <u>journeys into communism and their disillusioned return</u>.\n\n**(c)** (B) he suddenly understood why Spender had come to Gemini.\n\n**(d)** <mark>An anti-communist Boss had welcomed an ex-communist</mark>: he cared for Spender's 'god that failed', not his poetry.\n\n:::tip Your answer must contain\n- little money, cheap book\n- journeys into communism and back\n- the right option letter\n- the anti-communist welcome of an ex-communist\n:::\n\n**Marks are lost for:** saying the book gave him Spender's name for the first time (he had it from The Encounter).",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q18",
+    "chapter": "flamingo-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "hierarchy",
+    "stem": "How did the make-up department show a strict hierarchy? (40–50 words)",
+    "hint": "Who made up whom, from the top down?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe department ranked its work like a ladder. <u>The chief make-up man did the chief actors and actresses</u>, his senior assistant the 'second' hero and heroine, the junior assistant the main comedian, and so on down, until <mark>the crowd players were left to the office boy</mark> and his giant pot.\n\n:::tip Your answer must contain\n- the order from chief to junior\n- crowd players to the office boy\n:::\n\n**Marks are lost for:** listing the regions (that is national integration, a different question).",
+    "scheme": [
+      {
+        "step": "Chief, senior and junior assistants matched to actors",
+        "marks": 1
+      },
+      {
+        "step": "Crowd players left to the office boy",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q19",
+    "chapter": "flamingo-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the opposite",
+    "stem": "Why is the end of the legal adviser's job at Gemini funny? (40–50 words)",
+    "hint": "Which department was closed, and who else was in it?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe was a man of cold logic among dreamers, yet officially in the Story Department with the poets. When the Boss closed it, <mark>a lawyer lost his job because the poets were sent home</mark>. The author calls it <u>perhaps the only such case in history</u>: logic undone by poetry.\n\n:::tip Your answer must contain\n- his place in the Story Department\n- the joke of a lawyer sacked with the poets\n:::\n\n**Marks are lost for:** saying he was sacked for the actress incident.",
+    "scheme": [
+      {
+        "step": "Lawyer listed in the Story Department",
+        "marks": 1
+      },
+      {
+        "step": "The irony of losing his job with the poets",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q20",
+    "chapter": "flamingo-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "author",
+    "stem": "What does the account tell us about the author's literary inclinations? (40–50 words)",
+    "hint": "The Encounter, short stories, his view of prose-writing.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe wanted to write: he planned to <u>send a short story to The Encounter's contest</u> and studied the magazine first. He read English periodicals in the British Council Library, called prose-writing the work of a patient drudge, and <mark>watched people with a writer's eye for irony</mark>.\n\n:::tip Your answer must contain\n- short-story contest and The Encounter\n- reader and observer with a writer's eye\n:::\n\n**Marks are lost for:** saying he wanted to be an actor or a poet.",
+    "scheme": [
+      {
+        "step": "Wanted to write; short-story contest",
+        "marks": 1
+      },
+      {
+        "step": "Reading habits and observer's eye",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q21",
+    "chapter": "flamingo-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "communism",
+    "stem": "How did the poets at Gemini Studios see communism, and what does the author's description show? (40–50 words)",
+    "hint": "Khadi and Gandhi; the stereotype; how much they knew.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThey wore khadi and worshipped Gandhiji but had <u>no understanding of political thought</u>. To them a communist was a godless man without love for family, who might kill his parents and spread violence. <mark>The exaggerated picture shows fear built on ignorance</mark>, gently mocked.\n\n:::tip Your answer must contain\n- Gandhian, but no political understanding\n- the stereotype and the author's mockery of it\n:::\n\n**Marks are lost for:** stating the poets' view as the author's own.",
+    "scheme": [
+      {
+        "step": "Gandhian khadi-wearers without political thought",
+        "marks": 1
+      },
+      {
+        "step": "Stereotype shown as ignorance",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q22",
+    "chapter": "flamingo-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "MRA",
+    "stem": "Why is the author not sure that the big bosses of Madras 'played into the hands' of the MRA? (40–50 words)",
+    "hint": "What stayed the same after the visit?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nYears later he learnt the MRA was a <u>counter-movement to international communism</u> and that bosses like Vasan were said to have helped it. But he doubts it mattered, because <mark>the bosses and their businesses stayed exactly the same</mark>, 'MRA or no MRA'.\n\n:::tip Your answer must contain\n- the MRA's anti-communist aim\n- nothing changed in the bosses\n:::\n\n**Marks are lost for:** saying the MRA turned the bosses communist or that the visit changed Gemini's films.",
+    "scheme": [
+      {
+        "step": "MRA as a counter to communism",
+        "marks": 1
+      },
+      {
+        "step": "Bosses unchanged, so the effect doubtful",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q23",
+    "chapter": "flamingo-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "incongruity",
+    "stem": "How does the author bring out the incongruity of an English poet addressing the audience at Gemini Studios? (120–150 words)",
+    "hint": "The staff's idea of English poets → the guesses → the arrival → the speech and accent → both sides baffled → the later explanation.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe Gemini staff knew only Wordsworth and Tennyson, a few Keats or Byron, and one or two had faintly heard of Eliot. Told the visitor was 'not a poet' but an editor, they guessed at a daily newspaper. <u>Nobody knew who he was or why he came.</u>\n\nOn the shooting stage, among half a dozen pedestal fans, the Boss read a long speech in general terms about freedom and democracy. Then the poet spoke to a dazed, silent audience: <mark>his accent defeated them, and his subject, the thrills and travails of an English poet, meant nothing</mark> to people who made Tamil films for the simplest viewers.\n\nEveryone left baffled, and the poet looked baffled too. The incongruity is complete; only years later does the author see that the Boss cared about his politics, not his poems.\n\n:::tip Your answer must contain\n- what the staff knew of English poets\n- the Boss's general speech\n- the accent and the subject\n- both sides baffled\n- the later explanation\n:::\n\n**Marks are lost for:** retelling the visit without saying what made it incongruous.",
+    "scheme": [
+      {
+        "step": "Staff's ignorance of the visitor",
+        "marks": 1
+      },
+      {
+        "step": "Speech, accent and subject that did not fit the audience",
+        "marks": 2
+      },
+      {
+        "step": "Mutual bafflement and the later explanation",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q24",
+    "chapter": "flamingo-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "film then and now",
+    "stem": "'Film-production today has come a long way from the early days of Gemini Studios.' Discuss with reference to 'Poets and Pancakes'. (120–150 words)",
+    "hint": "Then: indoor sets, hot lights, heavy make-up, a Story Department of poets. Now: technology, locations, specialists. What has not changed?",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nIn Gemini's day about <u>95 per cent of a film was shot indoors</u> under hot incandescent lights, so make-up men plastered faces with Pancake until every pore was closed. Stories came from a department of poets and from one inventive man, Subbu, while a sound recorder was rare enough to terrify an actress.\n\nToday digital cameras and cool LED lights need far lighter make-up, films are shot on real locations across the world, and visual effects create what sets could not. Scripts come from trained writers' rooms, and every phone records sound.\n\nYet some things are the same. <mark>Films still depend on loyal, inventive people</mark>, studios still have hierarchies, and talented newcomers still feel overlooked, like the office boy. Technology has changed fast; human nature has not.\n\n:::tip Your answer must contain\n- Gemini's indoor shooting and make-up\n- the Story Department\n- changes in technology today\n- what has not changed\n:::\n\n**Marks are lost for:** writing only about modern films without linking them to the chapter.",
+    "scheme": [
+      {
+        "step": "Early Gemini methods from the chapter",
+        "marks": 1.5
+      },
+      {
+        "step": "Changes in film-making today",
+        "marks": 1.5
+      },
+      {
+        "step": "What remains the same; balanced view",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-06-q25",
+    "chapter": "flamingo-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Subbu and the office boy",
+    "stem": "Subbu and the office boy began with much the same chances. Why did one become the No. 2 and the other remain bitter? Answer with reference to the chapter. (120–150 words)",
+    "hint": "The author's comparison of their starts; what Subbu had; what the office boy did with his frustration.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe author is fair to the office boy. Subbu, he says, had no easier opening in films and no great lead in formal education. But <u>being born a Brahmin gave Subbu exposure to more affluent people</u>, a privilege the author mocks with 'a virtue, indeed!'.\n\nThe rest was character. Subbu was loyal, turned all his creativity to the Boss's advantage, stayed cheerful after a flop, and could offer four ways to shoot any scene, then fourteen more. The office boy waited to be discovered, felt his poetry wasted, and <mark>poured his energy into blaming one man</mark>.\n\nSo the chapter suggests that luck and birth matter, but loyalty, inventiveness and good humour matter more, and frustration aimed at others only keeps a person where he is.\n\n:::tip Your answer must contain\n- the author's fair comparison of their starts\n- Subbu's privilege, with the irony\n- Subbu's qualities\n- the office boy's blame\n- a conclusion\n:::\n\n**Marks are lost for:** praising Subbu and mocking the office boy without the author's balance.",
+    "scheme": [
+      {
+        "step": "Similar starts and Subbu's privilege, with irony",
+        "marks": 1.5
+      },
+      {
+        "step": "Subbu's loyalty and inventiveness against the office boy's blame",
+        "marks": 1.5
+      },
+      {
+        "step": "Conclusion on luck and character",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
   }
 ]

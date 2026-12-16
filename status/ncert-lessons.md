@@ -107,6 +107,15 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Videos:** the book's own link list is a lead, not a guarantee: oEmbed showed one "NCERT OFFICIAL" link was a private upload (skip it). Search pages that list a poet's videos (hindwi.org poet pages, library blogs) give real NCERT OFFICIAL ids; a foreign-channel history video goes `audience: admin`.
 - **English Core writing banks:** check the current syllabus wording first (2026–27: editor letter and job application only); schemes use the official split Format 1 · Organisation 1 · Content 2 · Accuracy 1; check weekdays with python before writing dates; teach the parts that lose marks (suitability paragraph, Encl.) as separate items.
 
+### English Core Flamingo banks, Hindi ch-11–12, Class 9 recipe leftovers (condensed 16 Dec 2026, run 68)
+- **Read the whole PDF against our old notes before writing a bank** (10 minutes): every Flamingo chapter so far had 2–6 slips (wrong person, wrong scene order, wrong day, details the book never gives, even invented lines). Check old MCQ keys too: flamingo-06 q02 was built on a reversed order of events.
+- **Keep the author's hedges** ("perhaps", "I am not sure", three guesses) and never name what the book leaves unnamed: extract cases test exactly who says what, when, and how sure.
+- **Bank recipe for a prose chapter:** 6 MCQs (incl. one word-meaning) → 3 extract cases (passage described in our words in the stem, 3 short parts + 1 option part, top-level script answer) → 5 two-markers → 3 five-markers (one from *Understanding the text*, one from *Talking about the text*, one original: diary, then-and-now, compare two characters). Assert body word counts in the generator (40–50, 120–150): first drafts overflow.
+- **Every old prose chapter needs:** a *Words and form* section from the book's word/language exercises with an `ng-fill` quick check; an `ng-explain` before each **In one breath**; 18–26 real dictionary links (count links outside `ng-` blocks; fill cells are not links). Card backs ~90 characters; one-word recall fronts fixed with a possessive or a following noun.
+- **Writing-skill banks:** check every *day, date* pair with python (old banks had wrong weekdays); assert notice bodies 44–56 words; a 3-column `ng-compare` is 4 columns on a phone, so use a 3-column `ng-fill`.
+- **Hindi poems:** two-column poems need `"columns": true` with `"verse": true`; a narrative ballad works as one section per episode in stanza order, with a schematic map when the poem names places; count matras on 3–4 lines before naming a chhand; hedge history facts in side notes.
+- **Exploration recipes:** skips fire from a table's first cell word; never drop "Chapter N" when a body line starts with it; lab sections map to the book's main Activity in book order; `curl -C -` resumes cut ncert.nic.in transfers.
+
 ### Carry into Class 10
 - Check which Class 10 book is current for 2026–27 before each subject's first chapter (new NCF books may have replaced the old ones); Class 10 is a **board year**: CBSE sample-paper pattern, "not in boards", PYQ labels only when verified, ★ estimates for board papers.
 - Keep the Class 9 recipe of a chapter: one question through every section, one number carried into notes + living graph + `ng-numerical` + Sheets + la5/case, picture → numbers → proof, traps at the point of error, ~150–180 words a section, discovery cards and side notes for one-fact paragraphs.
@@ -114,42 +123,4 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
-- 2026-12-16 · English Core flamingo-05 bank: old notes carried **facts from outside the book** (the doctor's name, a 'latrine wall'): a name the chapter never gives is a trap in extract cases; say "the book does not name him" and keep to the text.
-- Non-fiction chapters (biography) give **witness** questions: who recorded what (Rajendra Prasad on the lawyers, Hodge on the 25 per cent) makes good 1-mark case parts.
-- *Things to do* (find facts → argue → settle) becomes a strong original 5-marker when each step must be tied back to a Champaran step.
-- The *Thinking about language* comma rule fits an `ng-fill` of our own four sentences; legal words make a quick odd-one-out MCQ.
-- `ng-steps` labels inside a card render at ~0.69 scale: font 13 and one-word labels clear the "under 9 px" WARN.
-- 2026-12-16 · English Core flamingo-04 bank: old notes had **plot-order slips** (silver spoons and the sheriff moved to the wrong scene, Christmas Day for Christmas Eve): check *who says what, when* scene by scene, since extract cases test exactly that.
-- The book's *Working with words* task on the peddler's labels (ragamuffin, captain, wretch) makes a strong `ng-fill` and a 2-marker: label → who uses it → attitude.
-- *Talking about the text* topics (loneliness, a kind act that changed someone, is sympathy justified) are ready 2- and 5-markers; a diary of the kind character on the last night works as the third 5-marker.
-- Old card backs ran 160–190 characters and showed 6–7 lines: one ~90-character line each clears every WARN.
-- 2026-12-16 · English Core flamingo-03 bank: an old memoir chapter had **five small slips** (days vs that night, where he camped, 'daily' vs five days a week): read the whole PDF once against our notes line by line before writing questions; it takes ten minutes and finds them.
-- The book's *Thinking about language* task (rewrite as an observer) is a ready 2-marker: first person shows the inner plan and panic, an observer only the thrashing.
-- A memoir's devices sit in the drowning passage (cork, ninety feet, curtain of life, repetition, Mr Terror): a five-row device fill plus Must-know lines covers the 1-mark items.
-- Old 5-mark answers ran 155–165 words: rewrite them whole to 130–145 rather than patching in underlines.
-- 2026-12-16 · English Core flamingo-02 bank: a reportage chapter's old notes had the **wrong person** for a detail (father's eyesight vs grandfather's blindness): check every who-did-what against the PDF before reusing old answers in new questions.
-- The book's *Thinking about language* list (11 phrases) is the cheapest high-yield section: a five-device `ng-fill` plus 2 MCQs and one case part covers it.
-- Old prose chapters had sections with no quick check; a 2–3-line `ng-explain` per section is cheap (blocks don't count as words) and closes §4d point 6 in one pass.
-- Exercise prompts like "why should child labour be eliminated, and how" need a fact anchor: name the law carefully (the 2016 amendment bans *employing* under-14s, with a family-enterprise exception) and stay within what is certain.
-- 2026-12-16 · English Core flamingo-01 bank: old literature chapters had **0 real dictionary links** (the `[[…]]` count was all `ng-fill` cells): count links outside `ng-` blocks before assuming a chapter is linked.
-- The book's *Working with words* and *Noticing form* exercises (word origins, past perfect, phrase meanings) were missing from our notes: one short section with a fill quick check covers them and feeds three MCQs.
-- Extract cases for prose: describe the passage in our own words in the stem (what happens, who, the key image), then 3 short-answer parts + 1 option part; a top-level script answer per case.
-- Literature 2-markers overflow: first drafts ran 51–58 words; the script's word count caught them (trim "instead of", names, repeated subjects).
-- Read our notes against the book even in a bank run: a small factual slip (who planted what) hid in an old section.
-- 2026-12-16 · English Core writing-notice bank: assert the body word count (44–56) inside the generator; every first draft of a notice body ran 57–60 words, so trim filler ("voluntary", "eating", "living") until it passes.
-- Old banks hide wrong weekdays (3 of 4 notices here): check every *day, date* pair in old questions with python, not only new ones.
-- A *found* notice is the mirror of a *lost* one (keep the description general so the owner proves it): a one-line rule in notes plus an MCQ and a task teaches it.
-- A 3-column `ng-compare` is really 4 columns (aspect + 3) and WARNs at 360 px even with short cells: use a 3-column `ng-fill` with one `[[…]]` cell a row and keep the id.
-- 2026-12-16 · Class 9 recipe leftovers (science ch-07, 08, 09, 11; english poem-07, prose-08), all PDFs from ncert.nic.in with the Root YE bundle (`curl -C -` resumes cut transfers): a recipe batch takes ~10 min a chapter when you grep the layout text for `N.N` headings and `Activity`/`Table` lines first, then read `items.txt` around each table.
-- Exploration tables: a skip fires from the **first cell word** ("Name of", "Experiments", "Class I", "Flower bud"), not from the whole header row; two tables with the same first cells take two skips in order with the same `from`.
-- Never drop "Chapter N" when a body line starts with that phrase ("Chapter 6, How Forces…"); drop only the margin-tag numbers that never open a sentence. Split running heads ("Journey I nside the Atom") need their own drop.
-- Our *In the lab* sections map to the book's main Activity (7.5, 9.3, 11.6) and sit in **book** order in `sections`, even when the notes put the lab last.
-- 2026-12-16 · Class 9 Hindi ch-12 घर की याद (ihga112 from Drive, 13 pages, poem pages 2–6): a **two-column poem** needs `"columns": true` beside `"verse": true`, else the two columns interleave line by line (check items.txt: the first lines must run down one column); the last page with far-apart columns still interleaves.
-- A poem of memory and concealment works best when the hinge is drawn as a **route** (जेल → सावन → घर) with the "say / don't say" lists inside the figure, plus an `ng-compare` of कहना vs न कहना: the poem's turn (hiding grief = sacrifice) becomes something a student can point to.
-- Count metre on 3–4 lines of different shapes before naming a chhand (14 matras held on every line tried, incl. "हे सजीले हरे सावन"); hedge the chhand name.
-- When the book prints no video links and NCERT has none, hindwi.org's poet video page gives a real recitation id (oEmbed it); Hindi Kavita (Manish Gupta) is a second reputable source for the poet.
-- Old units in a poem (सेर) are an easy honest number: a `ng-numerical` conversion that also explains *why* the poet gives it (to reassure the family).
-- 2026-12-16 · Class 9 Hindi ch-11 झाँसी की रानी (ihga111 from Drive, 18 pages, poem pages 2–8): a 16-stanza **narrative ballad** works as one section per episode in stanza order (1857, childhood, marriage, lapse, auction, unity, heroes, battle, death) plus story-craft, beauty, metre, science, grammar, idioms, shared-struggle and writing sections; the book's own timeline activity became a year-by-year fill.
-- The map was the right picture: the poem names a dozen places, so a schematic map (labels ≥ 20 units from pins, checked by script, rivers drawn through the right dots) carries the route Jhansi → Kalpi → Gwalior and the spread of 1857.
-- History inside a poem needs hedged facts in side notes (birth year 1835 vs 1827–30, so "23 by the poem"; Bhonsle property auctioned in Calcutta); the poem's own lines carry the policy names students must write (हड़प नीति for "लावारिस का वारिस").
-_Run notes up to run 59 were folded into Lessons on 16 Dec 2026 (run 60). Next condense at run 68 or 40 lines._
+_Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
