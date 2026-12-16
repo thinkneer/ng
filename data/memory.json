@@ -6869,6 +6869,15 @@
    "prompt": "What four things make a drain pan drain and stay dry underneath?"
   },
   {
+   "id": "ch10-half-seal",
+   "title": "How deep is the seal?",
+   "trick": "**Drop the suction, seal half the drop**",
+   "meaning": [
+    "The outlet sits the suction (plus 25 mm) below the pan outlet: that is H. The seal below the outlet is half of H: that is J."
+   ],
+   "prompt": "How are H and J of a draw-through trap related?"
+  },
+  {
    "id": "pan",
    "title": "Slope it, stretch it, sink it, wrap it",
    "trick": "Slope it, stretch it, sink it, wrap it",
@@ -6887,6 +6896,15 @@
     "Flow goes with speed to the power 1, pressure to the power 2, power to the power 3."
    ],
    "prompt": "How do flow, pressure and power change with fan speed?"
+  },
+  {
+   "id": "ch11-count-one-out",
+   "title": "How to check an N+1 array",
+   "trick": "**Count the fans with one out**",
+   "meaning": [
+    "Select every fan for the design flow divided by one fewer fan, at the final filter pressure."
+   ],
+   "prompt": "How do you size each fan in an N+1 array?"
   }
  ],
  "ahu-book/ch-12": [
@@ -6925,6 +6943,55 @@
     "Irradiance map; about half output in cold moving air; replace about yearly; door and airflow interlocks."
    ],
    "card": true
+  }
+ ],
+ "ahu-book/ch-13": [
+  {
+   "id": "ch13-heat-not-wire",
+   "title": "What closes a plain fire damper?",
+   "trick": "**Heat, not a wire**",
+   "meaning": [
+    "A plain fire damper closes when heat melts its link; no power or signal is needed. Smoke dampers need a signal."
+   ],
+   "prompt": "What makes a plain fire damper close?"
+  },
+  {
+   "id": "ch13-in-the-wall",
+   "title": "Where does the fire damper go?",
+   "trick": "**In the wall, not near the wall**",
+   "meaning": [
+    "The rated damper sits in the line of the fire separation, in its tested sleeve; a damper a metre away leaves the duct between unprotected."
+   ],
+   "prompt": "Where must a rated fire damper be installed?"
+  },
+  {
+   "id": "heat",
+   "title": "Heat, not a wire",
+   "trick": "Heat, not a wire",
+   "meaning": [
+    "A plain fire damper needs no power or signal: heat melts the link. Smoke dampers need a signal."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-14": [
+  {
+   "id": "ch14-dry-air",
+   "title": "What does a FAHU control?",
+   "trick": "**Dry air is the job**",
+   "meaning": [
+    "Room units do the sensible cooling; the FAHU's job is moisture, so it controls the off-coil dew point."
+   ],
+   "prompt": "What variable should a FAHU's coil valve control?"
+  },
+  {
+   "id": "ch14-prove-move",
+   "title": "The first rule of a start sequence",
+   "trick": "**Prove before you move**",
+   "meaning": [
+    "Dampers proved open before fans start; fans proved running before the next step; the coil proved cooling before full speed."
+   ],
+   "prompt": "What must be proved at each step of a FAHU start?"
   }
  ],
  "pursuit-ai/ch-01": [

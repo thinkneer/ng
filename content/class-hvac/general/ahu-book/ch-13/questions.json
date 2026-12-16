@@ -1,0 +1,741 @@
+[
+ {
+  "id": "hv-ahu-13-q01",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What makes a plain fire damper close?",
+  "options": [
+   "A signal from the fire alarm",
+   "Heat melting its fusible link",
+   "The BMS",
+   "Loss of power"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** No power or signal needed."
+ },
+ {
+  "id": "hv-ahu-13-q02",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A UL 555 damper for a 2-hour rated wall is normally rated:",
+  "options": [
+   "1 hour",
+   "1½ hours",
+   "2 hours",
+   "3 hours"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Under 3 h separations take 1½ h dampers."
+ },
+ {
+  "id": "hv-ahu-13-q03",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In 'EI 120 (ve ho i↔o) S', 'ho' means the damper was tested:",
+  "options": [
+   "at high operating temperature",
+   "in a horizontal element such as a floor",
+   "with a horizontal duct",
+   "with hot outside air"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** ho = horizontal (floor or slab)."
+ },
+ {
+  "id": "hv-ahu-13-q04",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A fire damper that must close against running fans is:",
+  "options": [
+   "static",
+   "dynamic",
+   "a smoke damper only",
+   "a control damper"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Dynamic, with airflow and closure-pressure ratings."
+ },
+ {
+  "id": "hv-ahu-13-q05",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Changing a combination damper's actuator on site can void its listing.<br>**Reason (R):** The airflow and pressure ratings belong to the damper, actuator and linkage together.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-13-q06",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A fire damper fitted 1 m away from the slab in the duct still protects the separation.<br>**Reason (R):** Fire dampers close when heat melts the link.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the duct between damper and slab is unprotected; R is true."
+ },
+ {
+  "id": "hv-ahu-13-q07",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Convert UL 555S Class II (20 cfm/ft²) to m³/h per m², and say why you cannot compare it directly with the EN S limit of 200 m³/h·m².",
+  "hint": "1 cfm/ft² ≈ 18.3 m³/h·m².",
+  "model_answer": "**Approach:** units first, then test basis.\n\n$$20 \\times 18.3 \\approx 366 \\text{ m}^3/\\text{h·m}^2$$\n\n$$\\boxed{\\approx 366 \\text{ m}^3/\\text{h·m}^2}$$\n\nThe tests differ (pressure, temperature, sizes): numbers in the same units are <mark>not the same test</mark>.\n\n**Where people slip:** declaring one 'better' from units alone.\n\n:::tip A complete answer shows\n- conversion\n- test basis\n:::",
+  "scheme": [
+   {
+    "step": "366",
+    "marks": 1
+   },
+   {
+    "step": "Basis",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q08",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 1.0 × 0.8 m duct carries 6.0 m³/s. Find the velocity in fpm and check a dynamic damper with a 2000 fpm airflow rating.",
+  "hint": "1 m/s ≈ 197 fpm.",
+  "model_answer": "**Approach:** continuity, then units.\n\n$$v = 6.0 / 0.8 = 7.5 \\text{ m/s}$$\n\n$$\\boxed{\\approx 1480 \\text{ fpm} < 2000: \\text{ OK}}$$\n\n**Where people slip:** using the AHU face velocity.\n\n:::tip A complete answer shows\n- velocity\n- check\n:::",
+  "scheme": [
+   {
+    "step": "7.5 m/s",
+    "marks": 1
+   },
+   {
+    "step": "OK",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q09",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 1.2 × 1.0 m smoke damper is Class I (about 146 m³/h·m² at 4 in. wg). Find the most it may leak at that pressure.",
+  "hint": "Rate × area.",
+  "model_answer": "**Approach:** leakage per area × area.\n\n$$\\dot V = 146 \\times 1.2$$\n\n$$\\boxed{\\dot V \\approx 175 \\text{ m}^3/\\text{h}}$$\n\n**Where people slip:** using the duct's perimeter.\n\n:::tip A complete answer shows\n- area\n- leakage\n:::",
+  "scheme": [
+   {
+    "step": "Area",
+    "marks": 1
+   },
+   {
+    "step": "175 m³/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q10",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Name two parts of a fire damper installation, other than the damper, that are part of its tested rating.",
+  "hint": "Think of what holds it in the wall.",
+  "model_answer": "**Approach:** the tested assembly.\n\n1. The <u>sleeve and retaining angles</u> fixing it in the opening.\n2. The <u>gap and its tested seal</u> (never foam).\n\n**Where people slip:** treating the damper alone as rated.\n\n:::tip A complete answer shows\n- sleeve and angles\n- gap and seal\n:::",
+  "scheme": [
+   {
+    "step": "Sleeve",
+    "marks": 1
+   },
+   {
+    "step": "Seal",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q11",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must the rated fire damper sit in the line of the fire separation, not at the AHU outlet a few metres away?",
+  "hint": "What is between them?",
+  "model_answer": "**Approach:** what the separation must keep.\n\n1. The separation must stay intact in a fire; the duct opening is a hole in it.\n2. A damper 3 m away leaves the duct between them <u>unprotected</u>: fire can break into it and through the hole.\n3. So the damper goes <mark>in the separation, in its tested sleeve</mark>; an outlet damper is extra, not a substitute.\n\n**Where people slip:** accepting the AHU maker's outlet damper as the fire damper.\n\n:::tip A complete answer shows\n- purpose\n- gap in protection\n- position\n:::",
+  "scheme": [
+   {
+    "step": "Purpose",
+    "marks": 1
+   },
+   {
+    "step": "Gap",
+    "marks": 1
+   },
+   {
+    "step": "Position",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q12",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "How do you decide between a static and a dynamic fire damper for a FAHU's supply duct?",
+  "hint": "What do the fans do in a fire?",
+  "model_answer": "**Approach:** the fire strategy decides.\n\n1. If the fans <u>stop on alarm</u>, the damper closes in still air: static.\n2. If the fans <u>run in a fire</u> (smoke control, pressurisation), it must close against air and pressure: dynamic.\n3. Dynamic: check its <mark>airflow and closure-pressure ratings</mark> against the duct velocity and fan shut-off pressure.\n\n**Where people slip:** choosing static to save money without reading the strategy.\n\n:::tip A complete answer shows\n- fans stop\n- fans run\n- ratings check\n:::",
+  "scheme": [
+   {
+    "step": "Stop",
+    "marks": 1
+   },
+   {
+    "step": "Run",
+    "marks": 1
+   },
+   {
+    "step": "Ratings",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q13",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A contractor wants to replace a combination damper's 230 V actuator with a 24 V one from the site store. What do you say?",
+  "hint": "Listing.",
+  "model_answer": "**Approach:** the listing covers the combination.\n\n1. Ratings belong to <u>damper, actuator and linkage together</u>.\n2. A field swap is <u>not covered</u> by the listing.\n3. Get the <mark>listed actuator kit</mark> from the damper maker, or a factory-fitted replacement.\n\n**Where people slip:** 'it's only an actuator'.\n\n:::tip A complete answer shows\n- listing scope\n- field swap\n- correct route\n:::",
+  "scheme": [
+   {
+    "step": "Scope",
+    "marks": 1
+   },
+   {
+    "step": "Swap",
+    "marks": 1
+   },
+   {
+    "step": "Route",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q14",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does a FAHU have duct smoke detectors that stop it, when the building already has a fire alarm?",
+  "hint": "Fresh air into a smoky building.",
+  "model_answer": "**Approach:** what the unit does in a fire.\n\n1. A running FAHU can <u>spread smoke</u> through its ducts.\n2. Its intake could pull smoke from outside or from a nearby exhaust.\n3. A duct detector stops the unit (and closes smoke dampers) <mark>where the smoke is</mark>, often faster than the room detectors.\n\n**Where people slip:** relying only on the panel signal.\n\n:::tip A complete answer shows\n- spread\n- intake\n- local fast stop\n:::",
+  "scheme": [
+   {
+    "step": "Spread",
+    "marks": 1
+   },
+   {
+    "step": "Intake",
+    "marks": 1
+   },
+   {
+    "step": "Fast stop",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q15",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A 1.0 m² smoke damper sits between a smoky shaft and a hospital corridor (2.4 × 2.5 × 30 m) at 4 in. wg. Compare 10 minutes of leakage for Class I (146 m³/h·m²) and Class III (1463 m³/h·m²) with the corridor volume.",
+  "hint": "Volume = rate × time.",
+  "model_answer": "**Approach:** leakage volume against the space.\n\n**Given:** 1.0 m²; 146 and 1463 m³/h; 10 min; corridor 180 m³<br>**To find:** two volumes; comparison\n\n**Model:** constant pressure and leakage (simple).\n\nCorridor: $2.4 \\times 2.5 \\times 30 = 180$ m³\n\nClass I: $146 / 6 \\approx 24$ m³ in 10 min\n\nClass III: $1463 / 6 \\approx 244$ m³\n\n$$\\boxed{244 > 180 \\text{ m}^3}$$\n\nClass III leaks more than the corridor's volume.\n\nClass I keeps smoke to about <mark>an eighth of the corridor</mark>; Class III could fill it: why codes call for Class I or II.\n\n**Check:** ratio 10 between classes ✓.\n\n:::tip A complete answer shows\n- corridor volume\n- Class I\n- Class III\n- comparison\n- code link\n:::\n\n**Where people slip:** treating leakage classes as small print.\n\n**Going further:** how does pressurising the corridor change the direction of leakage?",
+  "scheme": [
+   {
+    "step": "180 m³",
+    "marks": 1
+   },
+   {
+    "step": "24 m³",
+    "marks": 1
+   },
+   {
+    "step": "244 m³",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   },
+   {
+    "step": "Code",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q16",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A dynamic fire damper sits in a duct carrying 900 fpm, where the fan's shut-off pressure is 1500 Pa. UL 555 airflow ratings start at 2000 fpm in 1000 fpm steps, closure pressure at 4 in. wg in 2 in. steps. Which ratings do you specify?",
+  "hint": "1 in. wg ≈ 249 Pa.",
+  "model_answer": "**Approach:** compare duty with rating steps.\n\n**Given:** 900 fpm; 1500 Pa<br>**To find:** airflow and closure ratings\n\n**Model:** worst case = fan running against a closing damper.\n\nAirflow: 900 < 2000 → the <u>2000 fpm</u> minimum rating is enough.\n\nPressure: $1500 / 249 \\approx 6.02$ in. wg\n\n$$\\boxed{2000 \\text{ fpm};\\ 8 \\text{ in. wg}}$$\n\n6 in. wg would be <mark>just short</mark>; the next step is 8.\n\n**Check:** 8 × 249 ≈ 1990 Pa > 1500 ✓.\n\n:::tip A complete answer shows\n- airflow check\n- pressure conversion\n- step choice\n- margin\n- worst case\n:::\n\n**Where people slip:** rounding 6.02 down to 6.\n\n**Going further:** would a pressure relief in the duct change the choice?",
+  "scheme": [
+   {
+    "step": "Airflow",
+    "marks": 1
+   },
+   {
+    "step": "6.02 in.",
+    "marks": 1
+   },
+   {
+    "step": "8 in.",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   },
+   {
+    "step": "Worst case",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q17",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal expansion",
+  "stem": "A steel fire damper sleeve is 1.2 m wide. In a fire it heats by about 700 K. With α = 12 × 10⁻⁶ /K, find its expansion and explain why the tested gap and seal matter.",
+  "hint": "ΔL = α L ΔT.",
+  "model_answer": "**Approach:** thermal expansion.\n\n**Given:** L = 1.2 m; ΔT = 700 K; α = 12 × 10⁻⁶<br>**To find:** ΔL; role of the gap\n\n**Model:** free linear expansion.\n\n$$\\Delta L = 12 \\times 10^{-6} \\times 1.2 \\times 700$$\n\n$$\\boxed{\\Delta L \\approx 10 \\text{ mm}}$$\n\nWithout a gap, the sleeve pushes on the wall or slab, <u>distorts</u>, and the curtain can jam. The gap is filled with a <mark>tested seal</mark> that lets the steel move and still stops fire; foam burns and is rigid when it matters.\n\n**Check:** 12 µm per metre per kelvin × 1.2 m × 700 K ≈ 10 mm ✓.\n\n:::tip A complete answer shows\n- formula\n- value\n- distortion\n- tested seal\n- foam\n:::\n\n**Where people slip:** packing the gap tight to 'make it fire-proof'.\n\n**Going further:** why do curtain dampers stand the heat better than many blade dampers?",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "10 mm",
+    "marks": 1
+   },
+   {
+    "step": "Distortion",
+    "marks": 1
+   },
+   {
+    "step": "Seal",
+    "marks": 1
+   },
+   {
+    "step": "Foam",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q18",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mixing",
+  "stem": "Early in a fire, a plume at 300 °C mixes with return air at 24 °C in a ratio of 1 to 9 before reaching a duct. Find the mixed temperature, compare it with a common 74 °C (165 °F) link, and explain why smoke dampers and detectors are needed besides fire dampers.",
+  "hint": "Mass-weighted mixing.",
+  "model_answer": "**Approach:** adiabatic mixing, equal specific heats.\n\n**Given:** 300 °C × 1; 24 °C × 9<br>**To find:** mixed T; link response\n\n**Model:** ideal mixing, no losses.\n\n$$\\boxed{T = \\frac{300 + 9 \\times 24}{10} \\approx 52 \\text{ °C}}$$\n\nBelow 74 °C: the link <mark>does not melt</mark> while diluted smoke moves through the ducts.\n\nSo heat-only fire dampers stop fire, not early smoke; smoke needs detectors that act on smoke and dampers that move on a signal.\n\n**Check:** between 24 and 300 °C, near 24 ✓.\n\n:::tip A complete answer shows\n- mixing\n- value\n- link comparison\n- conclusion\n- role of smoke dampers\n:::\n\n**Where people slip:** assuming fire dampers stop smoke.\n\n**Going further:** what ratio would bring the mix to 74 °C?",
+  "scheme": [
+   {
+    "step": "Mixing",
+    "marks": 1
+   },
+   {
+    "step": "52 °C",
+    "marks": 1
+   },
+   {
+    "step": "Below 74",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   },
+   {
+    "step": "Smoke dampers",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q19",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A hospital has 400 fire and smoke dampers; a drop or cycle test with record takes about 20 minutes each. Estimate the hours per round, and propose how to plan, record and reduce the effort without cutting safety.",
+  "hint": "Hours = number × time.",
+  "model_answer": "**Approach:** workload, then planning.\n\n**Given:** 400 dampers; 20 min each<br>**To find:** hours; plan\n\n**Model:** one technician, no travel time (optimistic).\n\n$$\\boxed{400 \\times 20 / 60 \\approx 133 \\text{ hours a round}}$$\n\nPlan: a <u>register</u> with location, type, rating, access; tests spread by zone; photos and results logged; smoke dampers cycled from the BMS with end-switch proof where approved; access doors fixed first.\n\nReduce effort by <mark>good access and end switches</mark>, not by skipping tests.\n\n**Check:** about 3–4 weeks of one person ✓.\n\n:::tip A complete answer shows\n- hours\n- register\n- zoning\n- BMS cycling\n- access\n:::\n\n**Where people slip:** discovering inaccessible dampers during the first test.\n\n**Going further:** what does the authority require as evidence?",
+  "scheme": [
+   {
+    "step": "133 h",
+    "marks": 1
+   },
+   {
+    "step": "Register",
+    "marks": 1
+   },
+   {
+    "step": "Zones",
+    "marks": 1
+   },
+   {
+    "step": "BMS",
+    "marks": 1
+   },
+   {
+    "step": "Access",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q20",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*During handover drop tests, one curtain fire damper stops halfway down.*",
+  "hint": "What is in the way?",
+  "parts": [
+   {
+    "stem": "Most likely cause?",
+    "marks": 1,
+    "model_answer": "A screw or rivet through the sleeve in the curtain's path, or a distorted sleeve."
+   },
+   {
+    "stem": "Why is halfway as bad as not at all?",
+    "marks": 1,
+    "model_answer": "The opening stays open for fire and smoke."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Remove the obstruction or re-square; retest."
+   },
+   {
+    "stem": "What do you record?",
+    "marks": 1,
+    "model_answer": "Location, fault, fix and retest result."
+   }
+  ],
+  "model_answer": "**Approach:** clear path.\n\n**(i)** <mark>Obstruction</mark>.\n\n**(ii)** Still a hole.\n\n**(iii)** Fix and retest.\n\n**(iv)** Record.\n\n:::tip A complete answer shows\n- cause\n- consequence\n- fix\n- record\n:::\n\n**Where people slip:** forcing it shut and passing it.\n\n**Going further:** how would you stop installers making the same mistake?"
+ },
+ {
+  "id": "hv-ahu-13-q21",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*The BMS shows a smoke damper 'closed' while the commissioning engineer can see it open.*",
+  "hint": "Proof of position.",
+  "parts": [
+   {
+    "stem": "What is wrong?",
+    "marks": 1,
+    "model_answer": "End switch misaligned, wrongly wired, or a stuck switch."
+   },
+   {
+    "stem": "Why does it matter?",
+    "marks": 1,
+    "model_answer": "The fire strategy relies on the reported position."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Adjust or replace the switch; correct wiring."
+   },
+   {
+    "stem": "Proof?",
+    "marks": 1,
+    "model_answer": "Cycle the damper and check both open and closed signals."
+   }
+  ],
+  "model_answer": "**Approach:** trust the signal only after proving it.\n\n**(i)** <mark>End switch</mark>.\n\n**(ii)** Strategy depends on it.\n\n**(iii)** Adjust.\n\n**(iv)** Cycle and check.\n\n:::tip A complete answer shows\n- cause\n- importance\n- fix\n- proof\n:::\n\n**Where people slip:** testing only one position.\n\n**Going further:** what would you add to the BMS graphics?"
+ },
+ {
+  "id": "hv-ahu-13-q22",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Decode 'EI 90 (ve i↔o) S, 500 Pa' fully, and say whether this damper can go in the hospital roof slab and in a 2-hour wall.",
+  "hint": "Read each part; check orientation and minutes.",
+  "model_answer": "**Approach:** read the classification.\n\n**Given:** EI 90 (ve i↔o) S, 500 Pa<br>**To find:** meaning; suitability\n\n**Model:** EN 13501-3 style classification as explained by one maker.\n\n1. **E**: integrity; **I**: insulation; both for <u>90 minutes</u>.\n2. **ve**: tested in <u>walls only</u>; no **ho**.\n3. **i↔o**: fire from either side.\n4. **S**: low smoke leakage; 500 Pa: tested at a higher pressure than the usual 300 Pa.\n5. Roof slab: <mark>not suitable</mark> (no ho). 2-hour wall: 90 min is short of 120: not suitable.\n\n$$\\boxed{\\text{Suitable for neither}}$$\n\nWrong orientation for the slab; too few minutes for the wall.\n\n:::tip A complete answer shows\n- E and I\n- minutes\n- orientation\n- S and pressure\n- verdicts\n:::\n\n**Where people slip:** reading 'EI' and stopping.\n\n**Going further:** what would you ask the maker for instead?",
+  "scheme": [
+   {
+    "step": "E, I",
+    "marks": 1
+   },
+   {
+    "step": "90 min",
+    "marks": 1
+   },
+   {
+    "step": "ve only",
+    "marks": 1
+   },
+   {
+    "step": "S, 500 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Verdicts",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q23",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'fire dampers at the unit outlet, UL listed, 3 hours, fusible link, duct smoke detectors shutting down the unit'. The duct drops through the roof slab 3 m from the outlet.*",
+  "hint": "Position, rating, scope.",
+  "parts": [
+   {
+    "stem": "Where must the rated damper go?",
+    "marks": 1,
+    "model_answer": "In the roof slab, the fire separation."
+   },
+   {
+    "stem": "How do you confirm '3 hours'?",
+    "marks": 1,
+    "model_answer": "Confirm the slab's rating: 3 h dampers for 3 h or more, 1½ h below."
+   },
+   {
+    "stem": "Static or dynamic?",
+    "marks": 1,
+    "model_answer": "Static, because the strategy stops the fans on alarm; state the basis."
+   },
+   {
+    "stem": "Who supplies it?",
+    "marks": 1,
+    "model_answer": "Normally the duct contractor; settle in a tender query."
+   }
+  ],
+  "model_answer": "**Approach:** position, rating, basis, scope.\n\n**(i)** <mark>In the slab</mark>.\n\n**(ii)** Match the slab.\n\n**(iii)** Static.\n\n**(iv)** Scope query.\n\n:::tip A complete answer shows\n- position\n- rating\n- basis\n- scope\n:::\n\n**Where people slip:** pricing an outlet damper as the fire damper.\n\n**Going further:** which approvals would you ask the authority to confirm?"
+ },
+ {
+  "id": "hv-ahu-13-q24",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): bent fusible links on delivery, foam in a sleeve gap, and a FAHU that does not restart after a fire-alarm test.*",
+  "hint": "Three faults.",
+  "parts": [
+   {
+    "stem": "Bent links?",
+    "marks": 1,
+    "model_answer": "Replace with listed links of the same rating; never wire."
+   },
+   {
+    "stem": "Foam in the gap?",
+    "marks": 1,
+    "model_answer": "Remove; fit the maker's tested seal."
+   },
+   {
+    "stem": "No restart?",
+    "marks": 1,
+    "model_answer": "A manual reset step nobody knew."
+   },
+   {
+    "stem": "Fix for the restart?",
+    "marks": 1,
+    "model_answer": "Document and train the reset sequence (Ch 14)."
+   }
+  ],
+  "model_answer": "**Approach:** keep the tested state and the restart plan.\n\n**(i)** Listed links.\n\n**(ii)** <mark>Tested seal</mark>.\n\n**(iii)** Manual reset.\n\n**(iv)** Document.\n\n:::tip A complete answer shows\n- links\n- seal\n- restart cause\n- restart fix\n:::\n\n**Where people slip:** treating restart as the BMS team's problem only.\n\n**Going further:** should the FAHU restart automatically after an alarm clears?"
+ },
+ {
+  "id": "hv-ahu-13-q25",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A consultant asks your AHU company to supply the fire dampers in the slabs below your rooftop units. Should you accept?",
+  "hint": "Scope, listing, installation.",
+  "model_answer": "**Approach:** the panel wants scope judgement where safety and liability meet.\n\n1. <u>What it means</u>: a listed damper is only rated in its tested installation in the slab, which the duct or civil contractor builds.\n2. <u>Risk</u>: you would carry liability for an installation you do not control.\n3. <u>Answer</u>: supply only if you also install or supervise to the tested method; otherwise <mark>decline in writing</mark> and offer the outlet connection and interface.\n\n:::tip A complete answer shows\n- what the scope means\n- the risk\n- clear answer\n:::\n\n**Where people slip:** accepting scope to win the order.\n\n**Going further:** what would you need in the contract if you did accept?",
+  "scheme": [
+   {
+    "step": "What it means",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Answer",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q26",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a new site engineer, in plain words, why a fire damper is not a smoke damper.",
+  "hint": "Heat vs signal.",
+  "model_answer": "**Approach:** the panel tests clear teaching of a safety idea.\n\n1. A fire damper <u>waits for heat</u>: the link melts at its rated temperature.\n2. Early smoke is often cooler (diluted), so the fire damper stays open while smoke spreads.\n3. A smoke damper <mark>moves on a signal</mark> from detectors or the alarm, and seals tightly; a combination damper does both.\n\n:::tip A complete answer shows\n- fire damper\n- why it misses smoke\n- smoke damper\n:::\n\n**Where people slip:** saying 'both close in a fire'.\n\n**Going further:** how would you show it on site in five minutes?",
+  "scheme": [
+   {
+    "step": "A fire damper waits for heat",
+    "marks": 1
+   },
+   {
+    "step": "Early smoke is often cooler (diluted), so the fire damper stays open while smoke spreads.",
+    "marks": 1
+   },
+   {
+    "step": "A smoke damper moves on a signal from detectors or the alarm, and seals tightly; a combina",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q27",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Gulf tenders quote UL in some projects and EN in others for dampers. As product manager for a damper range, how do you decide which listings to hold?",
+  "hint": "Market split, cost, time, approvals.",
+  "model_answer": "**Approach:** the panel tests portfolio decisions under two standards systems.\n\n1. <u>Market</u>: share of your target projects quoting UL vs EN; which authorities accept which.\n2. <u>Cost and time</u>: testing and listing per size range, factory follow-up inspections, renewal.\n3. <u>Approvals</u>: what the local authority's certification route needs on top.\n4. <u>Product</u>: can one design pass both? Different sleeves or actuators?\n5. <u>Decision</u>: <mark>list where the volume is first</mark>, add the second where premium projects justify it; never quote a listing you do not hold.\n\n:::tip A complete answer shows\n- market\n- cost and time\n- approvals\n- design\n- decision\n:::\n\n**Where people slip:** claiming equivalence without a listing.\n\n**Going further:** what would you tell sales about a tender that names the other standard?",
+  "scheme": [
+   {
+    "step": "Market",
+    "marks": 1
+   },
+   {
+    "step": "Cost and time",
+    "marks": 1
+   },
+   {
+    "step": "Approvals",
+    "marks": 1
+   },
+   {
+    "step": "Product",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-13-q28",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "A competitor offers combination dampers 25 % cheaper, with actuators fitted by a local distributor rather than the factory. How do you respond in the market?",
+  "hint": "Listing as value; honest selling.",
+  "model_answer": "**Approach:** the panel tests competitive response grounded in compliance, not mud-slinging.\n\n1. <u>Check facts</u>: is the field-fitted combination covered by their listing? Ask for the certificate.\n2. <u>Educate</u>: listing covers damper, actuator and linkage together; field fitting is outside it.\n3. <u>Value</u>: factory-fitted, tested, documented; fewer site failures and rejections.\n4. <u>Price</u>: look at your own cost; maybe a factory kit option or volume deal.\n5. <u>Tone</u>: give consultants <mark>facts and certificates</mark>, never rumours.\n\n:::tip A complete answer shows\n- verify\n- educate\n- value\n- price\n- tone\n:::\n\n**Where people slip:** attacking the competitor without evidence.\n\n**Going further:** what if their listing turns out to be valid?",
+  "scheme": [
+   {
+    "step": "Check facts",
+    "marks": 1
+   },
+   {
+    "step": "Educate",
+    "marks": 1
+   },
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Price",
+    "marks": 1
+   },
+   {
+    "step": "Tone",
+    "marks": 1
+   }
+  ]
+ }
+]

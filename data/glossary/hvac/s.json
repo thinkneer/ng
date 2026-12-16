@@ -135,6 +135,24 @@
    ]
   },
   {
+   "id": "sequence-of-operation",
+   "word": "sequence of operation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEE-kwens of op-uh-RAY-shun",
+   "short": "The control logic of a system written out in words before it is programmed.",
+   "senses": [
+    {
+     "meaning": "A step-by-step description of how a unit starts, runs, responds to faults and alarms, stops and restarts, including set points, limits and timings.",
+     "example": "The sequence of operation said what the FAHU does after a power cut.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "points-list"
+   ]
+  },
+  {
    "id": "settling-velocity",
    "word": "settling velocity",
    "kind": "term",
@@ -165,6 +183,24 @@
      "example": "After a week of shamal the FAHU pre-filters were at their final pressure drop.",
      "subject": "ahu-book"
     }
+   ]
+  },
+  {
+   "id": "smoke-damper",
+   "word": "smoke damper",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SMOHK DAM-per",
+   "short": "A motorised low-leakage damper that moves on a fire or smoke signal.",
+   "senses": [
+    {
+     "meaning": "A damper with an actuator (usually spring return) that closes or opens on a signal from a detector, the fire alarm or the smoke-control system. UL 555S rates leakage: Class I 8, II 20, III 80 cfm/ft² at 4 in. wg.",
+     "example": "The smoke damper closed when the duct detector saw smoke.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "fire-damper"
    ]
   },
   {

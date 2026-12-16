@@ -1,0 +1,744 @@
+[
+ {
+  "id": "hv-ahu-14-q01",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A chilled-water valve command from the controller is a:",
+  "options": [
+   "DI",
+   "DO",
+   "AI",
+   "AO"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Analogue output."
+ },
+ {
+  "id": "hv-ahu-14-q02",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which BACnet profile adds alarms and its own schedules to serving values?",
+  "options": [
+   "B-SS",
+   "B-ASC",
+   "B-AAC",
+   "B-OWS"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** B-AAC."
+ },
+ {
+  "id": "hv-ahu-14-q03",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "DEWA's regulations (2017) ask for an installation power factor of:",
+  "options": [
+   "0.7 to 0.8",
+   "0.8 to 0.9",
+   "0.9 lagging to unity",
+   "exactly unity"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 0.9 lagging to unity, 0.95 recommended."
+ },
+ {
+  "id": "hv-ahu-14-q04",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Before a FAHU's fans start, the sequence should prove:",
+  "options": [
+   "the filters are clean",
+   "the dampers are open",
+   "the wheel is turning",
+   "the coil is cold"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Dampers proved open by end switches."
+ },
+ {
+  "id": "hv-ahu-14-q05",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A FAHU serving rooms with fan-coils is best controlled on off-coil dew point.<br>**Reason (R):** The FAHU's main job is removing the outdoor air's moisture.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-14-q06",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** 'BACnet compatible' in a spec fixes what the controller must do.<br>**Reason (R):** BACnet device profiles differ in alarms, schedules and trending.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: name the profile; R is true."
+ },
+ {
+  "id": "hv-ahu-14-q07",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: electrical power",
+  "stem": "Find the line current of a 7.5 kW fan motor at 400 V, PF 0.88, efficiency 92 %.",
+  "hint": "P / (√3 V PF η).",
+  "model_answer": "**Approach:** three-phase power.\n\n$$I = \\frac{7500}{1.732 \\times 400 \\times 0.88 \\times 0.92}$$\n\n$$\\boxed{I \\approx 13.4 \\text{ A}}$$\n\n**Where people slip:** forgetting √3 or η.\n\n:::tip A complete answer shows\n- formula\n- value\n:::",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "13.4 A",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q08",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "At a building's connection point the load current is 400 A and the harmonic currents total 30 A rms. Find the TDD and check it against IEEE 519 for Isc/IL under 20 and for 20–50.",
+  "hint": "Ratio, then table.",
+  "model_answer": "**Approach:** definition and table.\n\n$$\\text{TDD} = 30/400 = 7.5\\,\\%$$\n\n$$\\boxed{\\text{Fails 5 \\% (weak supply); passes 8 \\%}}$$\n\n**Where people slip:** using the drive's own THDi as TDD.\n\n:::tip A complete answer shows\n- TDD\n- two checks\n:::",
+  "scheme": [
+   {
+    "step": "7.5 %",
+    "marks": 1
+   },
+   {
+    "step": "Checks",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q09",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "An off-coil sensor reads 13 °C and 92 % RH. Find the dew point.",
+  "hint": "Magnus formula.",
+  "model_answer": "**Approach:** Magnus.\n\n$\\gamma = \\ln 0.92 + 17.625 \\times 13/256.04 \\approx 0.811$\n\n$$\\boxed{T_{dp} \\approx 11.7 \\text{ °C}}$$\n\n**Where people slip:** RH as 92 instead of 0.92.\n\n:::tip A complete answer shows\n- γ\n- dew point\n:::",
+  "scheme": [
+   {
+    "step": "γ",
+    "marks": 1
+   },
+   {
+    "step": "11.7 °C",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q10",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give the point type of: fan run status; off-coil humidity; damper open command; wheel speed command.",
+  "hint": "In or out; on/off or modulating.",
+  "model_answer": "**Approach:** direction and kind.\n\n1. Fan run status: <u>DI</u>; off-coil humidity: <u>AI</u>.\n2. Damper open command: <u>DO</u>; wheel speed: <u>AO</u>.\n\n**Where people slip:** calling a status an output.\n\n:::tip A complete answer shows\n- two inputs\n- two outputs\n:::",
+  "scheme": [
+   {
+    "step": "Inputs",
+    "marks": 1
+   },
+   {
+    "step": "Outputs",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q11",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why control a FAHU on off-coil dew point rather than dry-bulb temperature?",
+  "hint": "What do the rooms' fan-coils do?",
+  "model_answer": "**Approach:** the FAHU's job.\n\n1. Room fan-coils handle most sensible load; the FAHU must deliver <u>dry</u> outdoor air.\n2. Two airs at 12 °C can hold different moisture; dry-bulb alone does not prove dryness.\n3. Controlling the <mark>dew point</mark> holds the moisture delivered, which keeps rooms dry and coils on FCUs drier.\n\n**Where people slip:** a 12 °C set point with no humidity check.\n\n:::tip A complete answer shows\n- FAHU job\n- dry-bulb limit\n- dew-point benefit\n:::",
+  "scheme": [
+   {
+    "step": "Job",
+    "marks": 1
+   },
+   {
+    "step": "Limit",
+    "marks": 1
+   },
+   {
+    "step": "Benefit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q12",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must dampers prove open before fans start, and what happens if the end switches are bypassed?",
+  "hint": "Fan against a closed damper.",
+  "model_answer": "**Approach:** pressure at shut-off.\n\n1. A fan against a closed damper builds its <u>shut-off pressure</u>.\n2. Casing panels can bulge or doors blow open; ducts can collapse on the suction side.\n3. Bypassed switches remove the proof: <mark>damage on the first start</mark> after a damper fault.\n\n**Where people slip:** using a time delay instead of proof.\n\n:::tip A complete answer shows\n- shut-off pressure\n- damage\n- why proof\n:::",
+  "scheme": [
+   {
+    "step": "Pressure",
+    "marks": 1
+   },
+   {
+    "step": "Damage",
+    "marks": 1
+   },
+   {
+    "step": "Proof",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q13",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A spec asks the FAHU controller to raise its own alarms and run a night set-back schedule if the BMS link fails. Which BACnet profile do you offer and why?",
+  "hint": "What does each profile do?",
+  "model_answer": "**Approach:** match capabilities.\n\n1. B-ASC only serves and accepts values: <u>no alarms or schedules</u>.\n2. B-AAC adds alarms and its own schedules: meets the ask.\n3. Offer a <mark>BTL-listed B-AAC</mark>; B-BC only if trending and backup are also asked.\n\n**Where people slip:** offering 'BACnet compatible'.\n\n:::tip A complete answer shows\n- B-ASC limit\n- B-AAC fit\n- listing\n:::",
+  "scheme": [
+   {
+    "step": "ASC",
+    "marks": 1
+   },
+   {
+    "step": "AAC",
+    "marks": 1
+   },
+   {
+    "step": "BTL",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q14",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What do you check when a FAHU's control panel is mounted on the unit on a Gulf roof?",
+  "hint": "Heat, sun, dust, water.",
+  "model_answer": "**Approach:** environment of the electronics.\n\n1. <u>Heat</u>: internal temperature with sun on the panel; shield, ventilation or cooling.\n2. <u>Ingress</u>: enclosure rating against dust and rain; seals kept closed.\n3. Components rated for the <mark>panel's internal temperature</mark>, not the room temperature in the catalogue.\n\n**Where people slip:** checking only the outdoor design temperature.\n\n:::tip A complete answer shows\n- heat\n- ingress\n- component ratings\n:::",
+  "scheme": [
+   {
+    "step": "Heat",
+    "marks": 1
+   },
+   {
+    "step": "Ingress",
+    "marks": 1
+   },
+   {
+    "step": "Ratings",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q15",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "An off-coil RH sensor has drifted and reads 95 % when the true value is 90 % (12 °C). Find the dew point the controller thinks and the true one, the moisture difference (w ≈ 0.00827 and 0.00783 kg/kg), and the latent load wasted at 6.3 kg/s (2450 kJ/kg). Which way does the controller err?",
+  "hint": "Dew points, then Δw, then latent.",
+  "model_answer": "**Approach:** sensor error through to energy.\n\n**Given:** 12 °C; 95 % read, 90 % true; 6.3 kg/s<br>**To find:** two dew points; wasted load\n\n**Model:** controller holds 'dew point 11.2 °C'.\n\nRead: $T_{dp} \\approx 11.2$ °C; true: $\\approx 10.4$ °C\n\nThe air is drier than the controller thinks; it holds that error. If the true target were 11.2, the coil over-dries by:\n\n$\\Delta w \\approx 0.00827 - 0.00783 = 0.00044$\n\n$$\\boxed{\\approx 6.3 \\times 0.00044 \\times 2450 \\approx 6.8 \\text{ kW}}$$\n\nA <mark>sensor reading high</mark> makes the controller overcool and waste energy; one reading low would under-dry the wards.\n\n**Check:** 6.8 kW ≈ 3 % of the 236 kW coil ✓.\n\n:::tip A complete answer shows\n- two dew points\n- direction\n- Δw\n- wasted kW\n- check\n:::\n\n**Where people slip:** treating a few % RH as harmless.\n\n**Going further:** how would you catch the drift on the BMS?",
+  "scheme": [
+   {
+    "step": "Dew points",
+    "marks": 1
+   },
+   {
+    "step": "Direction",
+    "marks": 1
+   },
+   {
+    "step": "Δw",
+    "marks": 1
+   },
+   {
+    "step": "6.8 kW",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q16",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Four FAHUs each draw about 15 A through EC drives with 35 % harmonic current. The building's load current at the connection is 800 A. Estimate the harmonic current they add (simple sum, a pessimistic model), its share of the load, and what you tell the consultant.",
+  "hint": "Sum, then ratio.",
+  "model_answer": "**Approach:** a bound on their contribution.\n\n**Given:** 4 × 15 A; 35 %; I_L = 800 A<br>**To find:** harmonic A; share\n\n**Model:** harmonics add arithmetically (worst case; real phase angles reduce it).\n\n$4 \\times 15 \\times 0.35 = 21$ A\n\n$$\\boxed{21/800 \\approx 2.6\\,\\% \\text{ of } I_L}$$\n\nTell the consultant: the FAHUs alone use about half of a 5 % TDD budget in the worst case; the building study must include chillers, pumps and lifts; offer drive harmonic data and <mark>chokes or low-harmonic options</mark> if the study needs them.\n\n**Check:** small loads, small share ✓.\n\n:::tip A complete answer shows\n- model\n- harmonic A\n- share\n- budget\n- offer\n:::\n\n**Where people slip:** promising IEEE 519 compliance for the whole building from one product.\n\n**Going further:** why do harmonics from many drives partly cancel?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "21 A",
+    "marks": 1
+   },
+   {
+    "step": "2.6 %",
+    "marks": 1
+   },
+   {
+    "step": "Budget",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q17",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fluid flow",
+  "stem": "The project coil runs at 1.2 m/s tube velocity at full flow in 15 mm tubes. Find the minimum flow fraction that keeps Re ≥ 4000 (ν = 1.39 × 10⁻⁶ m²/s), and write the minimum-valve line of the sequence. Why is a valve position not quite the same as a flow?",
+  "hint": "v_min = Re ν / D.",
+  "model_answer": "**Approach:** turbulence limit, then control.\n\n**Given:** 1.2 m/s; D = 15 mm; Re 4000<br>**To find:** minimum fraction; sequence line\n\n**Model:** velocity ∝ flow.\n\n$v_{min} = 4000 \\times 1.39 \\times 10^{-6}/0.015 \\approx 0.37$ m/s\n\n$$\\boxed{\\text{Minimum flow} \\approx 0.37/1.2 \\approx 31\\,\\%}$$\n\nSequence: <u>'the valve shall not modulate below the position giving about 31 % design flow; below that the coil cycles'</u>.\n\nA valve's flow depends on its characteristic and the pressure across it: set the minimum by <mark>measured flow</mark> at commissioning, or use a pressure-independent valve.\n\n**Check:** Re at 0.37 m/s = 4000 ✓.\n\n:::tip A complete answer shows\n- velocity limit\n- fraction\n- sequence line\n- valve vs flow\n- commissioning\n:::\n\n**Where people slip:** setting 10 % minimum by habit.\n\n**Going further:** what does the coil do at night below this flow?",
+  "scheme": [
+   {
+    "step": "0.37 m/s",
+    "marks": 1
+   },
+   {
+    "step": "31 %",
+    "marks": 1
+   },
+   {
+    "step": "Sequence line",
+    "marks": 1
+   },
+   {
+    "step": "Valve vs flow",
+    "marks": 1
+   },
+   {
+    "step": "Commissioning",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q18",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan laws",
+  "stem": "Why does running the FAHU's fans at 30 % speed protect the EC electronics on a 46 °C afternoon before chilled water arrives? Use the fan laws (9.2 kW at full speed) and the air temperature rise across a fan, ΔT = Δp/(ρ c_p).",
+  "hint": "Power and self-heating fall fast with speed.",
+  "model_answer": "**Approach:** heat in the motor comes from its load.\n\n**Given:** 9.2 kW full; 30 % speed; 1000 Pa full<br>**To find:** power; air temperature rise\n\n**Model:** fan laws; motor losses roughly follow load.\n\nPower: $9.2 \\times 0.3^3 \\approx 0.25$ kW\n\nPressure: $1000 \\times 0.09 = 90$ Pa → ΔT across the fan ≈ 0.08 K (≈ 0.86 K at full)\n\n$$\\boxed{\\approx 0.25 \\text{ kW: about 3 \\% of full load}}$$\n\nWith little load, the motor and electronics make little heat of their own, so they stay near the air temperature, within a <mark>50 °C</mark> rating at 46 °C. At full speed and full load in 46 °C air they would run hotter.\n\n**Check:** 0.3³ = 0.027 ✓.\n\n:::tip A complete answer shows\n- power\n- pressure\n- air rise\n- self-heating\n- margin\n:::\n\n**Where people slip:** waiting at full speed for the coil.\n\n**Going further:** what if chilled water is delayed by an hour?",
+  "scheme": [
+   {
+    "step": "0.25 kW",
+    "marks": 1
+   },
+   {
+    "step": "90 Pa",
+    "marks": 1
+   },
+   {
+    "step": "ΔT",
+    "marks": 1
+   },
+   {
+    "step": "Self-heating",
+    "marks": 1
+   },
+   {
+    "step": "Margin",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q19",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Count the points for the project FAHU: outdoor, off-coil and exhaust T and RH; pre- and final-filter DP; supply airflow; valve feedback (AI); valve, fan speed and wheel speed commands (AO); fan, damper, wheel and UV enables (DO); four fan statuses, two damper end switches, wheel rotation, fire alarm, smoke detector, pan float and UV door interlock (DI). Give each total and say what the list tells the BMS contractor.",
+  "hint": "Count by type.",
+  "model_answer": "**Approach:** count by type.\n\n**Given:** the list<br>**To find:** AI, AO, DI, DO; meaning\n\n**Model:** one fan speed command shared by the array.\n\nAI: 6 + 2 + 1 + 1 = 10\n\nAO: 3; DO: 4\n\nDI: 4 + 2 + 1 + 1 + 1 + 1 + 1 = 11\n\n$$\\boxed{28 \\text{ points: AI 10, AO 3, DO 4, DI 11}}$$\n\nIt tells the BMS contractor the <mark>objects to map</mark>, alarms to set and graphics to draw; per-fan statuses let the BMS show N+1 alarms.\n\n**Check:** 10 + 3 + 4 + 11 = 28 ✓.\n\n:::tip A complete answer shows\n- AI\n- AO and DO\n- DI\n- total\n- use\n:::\n\n**Where people slip:** a single fan status for an array.\n\n**Going further:** which points would you trend every 5 minutes?",
+  "scheme": [
+   {
+    "step": "AI 10",
+    "marks": 1
+   },
+   {
+    "step": "AO 3",
+    "marks": 1
+   },
+   {
+    "step": "DO 4",
+    "marks": 1
+   },
+   {
+    "step": "DI 11",
+    "marks": 1
+   },
+   {
+    "step": "Use",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q20",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*On the first humid night, a FAHU's off-coil RH reads 99 % constantly, the valve is fully open, and wards feel cold.*",
+  "hint": "Trust the sensor?",
+  "parts": [
+   {
+    "stem": "What is likely wrong?",
+    "marks": 1,
+    "model_answer": "The humidity sensor is wet or saturated, e.g. from carryover or fog."
+   },
+   {
+    "stem": "Why is the valve fully open?",
+    "marks": 1,
+    "model_answer": "The controller thinks the air is too wet."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Protect or relocate the sensor; one rated for high humidity; fix carryover."
+   },
+   {
+    "stem": "What alarm would catch it next time?",
+    "marks": 1,
+    "model_answer": "RH above 98 % for 30 minutes."
+   }
+  ],
+  "model_answer": "**Approach:** a sensor at saturation stops telling you anything.\n\n**(i)** <mark>Wet sensor</mark>.\n\n**(ii)** False wet signal.\n\n**(iii)** Protect and replace.\n\n**(iv)** Plausibility alarm.\n\n:::tip A complete answer shows\n- cause\n- effect\n- fix\n- alarm\n:::\n\n**Where people slip:** retuning the loop.\n\n**Going further:** what second check (e.g. off-coil temperature vs chilled water) would confirm it?"
+ },
+ {
+  "id": "hv-ahu-14-q21",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*After a damper actuator fault, a FAHU's fans started and the intake panels bulged inwards. The end switches had been bridged during commissioning.*",
+  "hint": "Proof removed.",
+  "parts": [
+   {
+    "stem": "What happened?",
+    "marks": 1,
+    "model_answer": "Fans ran against a closed outdoor damper: high suction."
+   },
+   {
+    "stem": "Why didn't the controller stop it?",
+    "marks": 1,
+    "model_answer": "End-switch proof was bridged."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Remove bridges; repair actuator; check panels and frame."
+   },
+   {
+    "stem": "Prevention?",
+    "marks": 1,
+    "model_answer": "Bridges logged and removed before handover; a proof test on the checklist."
+   }
+  ],
+  "model_answer": "**Approach:** proof before move.\n\n**(i)** Suction against closed damper.\n\n**(ii)** <mark>Bridged switches</mark>.\n\n**(iii)** Repair.\n\n**(iv)** Log and test.\n\n:::tip A complete answer shows\n- event\n- reason\n- repair\n- prevention\n:::\n\n**Where people slip:** blaming the panel strength.\n\n**Going further:** what pressure limit switch could add protection?"
+ },
+ {
+  "id": "hv-ahu-14-q22",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "Using the Magnus formula, find how many kelvin the dew point moves per 1 % RH at 12 °C near 95 % and near 50 %. Then explain why humidity sensing near saturation is still the harder job.",
+  "hint": "Finite differences: 93→97 % and 48→52 %.",
+  "model_answer": "**Approach:** sensitivity of dew point to RH.\n\n**Given:** T = 12 °C<br>**To find:** dT_dp per % at two RH levels\n\n**Model:** Magnus over ±2 %.\n\nNear 95 %: (11.54 − 10.90)/4 ≈ <u>0.16 K per %</u>\n\nNear 50 %: ≈ <u>0.28 K per %</u>\n\n$$\\boxed{0.16 \\text{ vs } 0.28 \\text{ K per \\% RH}}$$\n\nSo per % the dew point is less sensitive near saturation, but sensors are <mark>least accurate and drift most</mark> there, condensation can wet them, and the controlled band is narrow. The hard part is the sensor, not the maths.\n\n:::tip A complete answer shows\n- method\n- near 95 %\n- near 50 %\n- comparison\n- sensor reality\n:::\n\n**Where people slip:** assuming the same accuracy at all RH.\n\n**Going further:** would a chilled-mirror or dew-point sensor be worth it here?",
+  "scheme": [
+   {
+    "step": "Method",
+    "marks": 1
+   },
+   {
+    "step": "0.16",
+    "marks": 1
+   },
+   {
+    "step": "0.28",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   },
+   {
+    "step": "Sensor reality",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q23",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'unit-mounted DDC panel, BACnet compatible, VFDs for all fans, harmonic filters, points as per schedule'. The offer is an EC fan array.*",
+  "hint": "Turn vague words into checkable ones.",
+  "parts": [
+   {
+    "stem": "'BACnet compatible'?",
+    "marks": 1,
+    "model_answer": "A BTL-listed B-AAC on BACnet/IP."
+   },
+   {
+    "stem": "'VFDs for all fans'?",
+    "marks": 1,
+    "model_answer": "EC motors with integral electronics; state it."
+   },
+   {
+    "stem": "'Harmonic filters'?",
+    "marks": 1,
+    "model_answer": "Ask the target and who does the building study; give drive data."
+   },
+   {
+    "stem": "Points schedule?",
+    "marks": 1,
+    "model_answer": "Per-fan status and an N+1 alarm."
+   }
+  ],
+  "model_answer": "**Approach:** checkable compliance.\n\n**(i)** <mark>Profile + BTL</mark>.\n\n**(ii)** EC.\n\n**(iii)** Target.\n\n**(iv)** Per-fan.\n\n:::tip A complete answer shows\n- BACnet\n- drives\n- harmonics\n- points\n:::\n\n**Where people slip:** 'complies' on every line.\n\n**Going further:** what goes in the integration document?"
+ },
+ {
+  "id": "hv-ahu-14-q24",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the submitted sequence says 'control supply air at 12 °C'. Later, one unit does not restart after a fire-alarm test.*",
+  "hint": "Sequence content.",
+  "parts": [
+   {
+    "stem": "What is wrong with '12 °C'?",
+    "marks": 1,
+    "model_answer": "No moisture control; FAHU should control dew point."
+   },
+   {
+    "stem": "What else must the sequence say?",
+    "marks": 1,
+    "model_answer": "Minimum valve, coil-off fan protection, wheel logic."
+   },
+   {
+    "stem": "Why no restart?",
+    "marks": 1,
+    "model_answer": "A manual reset nobody documented."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Automatic restart as the strategy allows, plus an alarm if still off."
+   }
+  ],
+  "model_answer": "**Approach:** words before code.\n\n**(i)** <mark>Dew point</mark>.\n\n**(ii)** Missing rules.\n\n**(iii)** Manual reset.\n\n**(iv)** Auto + alarm.\n\n:::tip A complete answer shows\n- control variable\n- missing rules\n- restart cause\n- restart fix\n:::\n\n**Where people slip:** leaving sequences to the programmer.\n\n**Going further:** who signs off the sequence?"
+ },
+ {
+  "id": "hv-ahu-14-q25",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A BMS contractor says your FAHU controller 'doesn't talk BACnet properly'. How do you resolve it?",
+  "hint": "Facts first: profile, objects, network.",
+  "model_answer": "**Approach:** the panel wants calm, evidence-based integration troubleshooting.\n\n1. <u>Get specifics</u>: which objects, which services, what error; MS/TP or IP; addresses and baud rate.\n2. <u>Check against the agreed object list</u> and the controller's BTL listing and PICS (what it supports).\n3. <u>Joint test</u> on site with a BACnet tool; fix whichever side is wrong, and <mark>update the integration document</mark>.\n\n:::tip A complete answer shows\n- specifics\n- agreed list and listing\n- joint test\n:::\n\n**Where people slip:** blaming the other side before testing.\n\n**Going further:** what would you change in your standard submittal so this happens less?",
+  "scheme": [
+   {
+    "step": "Get specifics",
+    "marks": 1
+   },
+   {
+    "step": "Check against the agreed object list and the controller's BTL listing and PICS (what it su",
+    "marks": 1
+   },
+   {
+    "step": "Joint test on site with a BACnet tool; fix whichever side is wrong, and update the integra",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q26",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a hospital's facility manager why their FAHU should control dew point, not temperature, in two minutes.",
+  "hint": "Plain words.",
+  "model_answer": "**Approach:** the panel tests turning control theory into a client conversation.\n\n1. The FAHU's job is to bring in <u>fresh, dry</u> air; room units cool.\n2. Two airs at the same temperature can carry different amounts of water; temperature alone does not prove dryness.\n3. Dew point is the <mark>measure of water</mark> in the air: control it and the wards stay dry and comfortable, with no energy wasted overcooling.\n\n:::tip A complete answer shows\n- FAHU job\n- why temperature misleads\n- what dew point gives\n:::\n\n**Where people slip:** using jargon like 'latent load'.\n\n**Going further:** what would you show them on the BMS screen?",
+  "scheme": [
+   {
+    "step": "The FAHU's job is to bring in fresh, dry air; room units cool.",
+    "marks": 1
+   },
+   {
+    "step": "Two airs at the same temperature can carry different amounts of water; temperature alone d",
+    "marks": 1
+   },
+   {
+    "step": "Dew point is the measure of water in the air",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q27",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your AHUs ship with controls from a third-party controller maker. Should you develop your own controller platform? Build the case.",
+  "hint": "Make or buy: cost, capability, support, risk.",
+  "model_answer": "**Approach:** the panel tests a platform decision with long-term consequences.\n\n1. <u>Value</u>: own sequences and diagnostics become product features; faster factory testing.\n2. <u>Cost</u>: hardware, firmware, BACnet listing, cybersecurity updates for years.\n3. <u>Capability</u>: do you have software and support people in the region?\n4. <u>Risk</u>: bugs and obsolescence fall on you; customers may prefer known brands.\n5. <u>Middle path</u>: <mark>buy hardware, own the application software</mark> and sequences; review in two years.\n\n:::tip A complete answer shows\n- value\n- cost\n- capability\n- risk\n- decision\n:::\n\n**Where people slip:** building a platform for pride.\n\n**Going further:** how would you measure whether your sequences reduce site call-outs?",
+  "scheme": [
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Capability",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Middle path",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-14-q28",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Clients increasingly ask for 'smart AHUs' with remote monitoring. Define a product offer you could launch in a year.",
+  "hint": "Customer value, data, security, price.",
+  "model_answer": "**Approach:** the panel tests defining a realistic digital offer.\n\n1. <u>Customer problems</u>: filters changed late, wheels stopped, sensors drifting, fans failing unseen.\n2. <u>Offer</u>: a gateway reading existing points, dashboards and alerts for those faults; monthly reports.\n3. <u>Security and ownership</u>: who owns the data; network separation; approval by the client's IT.\n4. <u>Price</u>: subscription vs one-off; pilot with friendly clients.\n5. <u>Success measure</u>: fewer emergency call-outs, <mark>energy saved</mark>, renewal rate.\n\n:::tip A complete answer shows\n- problems\n- offer\n- security\n- price\n- success measure\n:::\n\n**Where people slip:** selling dashboards without solving a problem.\n\n**Going further:** what if the client's BMS already does this?",
+  "scheme": [
+   {
+    "step": "Customer problems",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Security and ownership",
+    "marks": 1
+   },
+   {
+    "step": "Price",
+    "marks": 1
+   },
+   {
+    "step": "Success measure",
+    "marks": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "current",
+  "kind": "formula",
+  "title": "Three-phase motor current",
+  "tex": "I=\\dfrac{P_{out}}{\\sqrt3\\,V\\,\\text{PF}\\,\\eta}",
+  "legend": [
+   "V = line voltage",
+   "PF = power factor"
+  ],
+  "back": "11 kW at 400 V, PF 0.9, η 0.93 ≈ 19 A.",
+  "stars": 2
+ },
+ {
+  "id": "harm",
+  "kind": "process",
+  "title": "Harmonics from drives",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"sine vs pulsed current\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,45 Q45,10 70,45 T120,45\" /><path d=\"M140,45 L150,45 L155,15 L160,45 L175,45 L180,75 L185,45 L200,45\" class=\"u\"/><text x=\"20\" y=\"85\" fill=\"currentColor\" stroke=\"none\">sine</text><text x=\"140\" y=\"85\" fill=\"currentColor\" stroke=\"none\">drive current</text></svg>",
+  "back": "Rectifiers draw pulses; harmonics heat cables and distort voltage. IEEE 519 TDD 5 % on weak supplies.",
+  "stars": 2
+ },
+ {
+  "id": "dp",
+  "kind": "formula",
+  "title": "Dew point (Magnus)",
+  "tex": "\\begin{gathered}\\gamma=\\ln\\text{RH}+\\tfrac{17.625T}{243.04+T}\\\\T_{dp}=\\tfrac{243.04\\gamma}{17.625-\\gamma}\\end{gathered}",
+  "legend": [
+   "T = °C",
+   "RH = fraction"
+  ],
+  "back": "12 °C, 95 % → about 11.2 °C. A FAHU controls this, not dry-bulb only.",
+  "stars": 3
+ },
+ {
+  "id": "types",
+  "kind": "compare",
+  "title": "AI, AO, DI, DO",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"point types\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"15\" y=\"30\" fill=\"currentColor\" stroke=\"none\">AI measure in</text><text x=\"140\" y=\"30\" fill=\"currentColor\" stroke=\"none\">AO modulate out</text><text x=\"15\" y=\"65\" fill=\"currentColor\" stroke=\"none\">DI status in</text><text x=\"140\" y=\"65\" fill=\"currentColor\" stroke=\"none\">DO on/off out</text></svg>",
+  "back": "Every point on the list has a type and a purpose.",
+  "stars": 3
+ },
+ {
+  "id": "start",
+  "kind": "process",
+  "title": "Safe start sequence",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"start steps\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"10\" y=\"25\" fill=\"currentColor\" stroke=\"none\">1 checks  2 dampers proved</text><text x=\"10\" y=\"50\" fill=\"currentColor\" stroke=\"none\">3 fans low  4 coil cooling</text><text x=\"10\" y=\"75\" fill=\"currentColor\" stroke=\"none\">5 ramp  6 wheel if it helps</text></svg>",
+  "back": "No fan against closed dampers; no full speed before the coil cools.",
+  "stars": 3
+ },
+ {
+  "id": "minvalve",
+  "kind": "event",
+  "title": "Minimum valve position",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"minimum valve\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,70 H240 M20,70 V10\"/><path d=\"M20,60 L70,60 L230,20\" class=\"u\"/><text x=\"25\" y=\"85\" fill=\"currentColor\" stroke=\"none\">never below minimum</text></svg>",
+  "back": "Keeps coil water turbulent at part load so the valve does not hunt (Ch 9).",
+  "stars": 2
+ },
+ {
+  "id": "profiles",
+  "kind": "compare",
+  "title": "BACnet profiles",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"BACnet profiles\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"16\" y=\"45\" fill=\"currentColor\" stroke=\"none\">B-ASC</text><rect x=\"95\" y=\"20\" width=\"70\" height=\"40\" class=\"u\"/><text x=\"101\" y=\"45\" fill=\"currentColor\" stroke=\"none\">B-AAC</text><rect x=\"180\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"188\" y=\"45\" fill=\"currentColor\" stroke=\"none\">B-BC</text></svg>",
+  "back": "B-ASC: values only. B-AAC: + alarms, schedules. B-BC: + trends, backup. Ask for BTL listing.",
+  "stars": 3
+ },
+ {
+  "id": "net",
+  "kind": "compare",
+  "title": "BACnet/IP vs MS/TP",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"two networks\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"20\" y=\"25\" width=\"90\" height=\"35\" class=\"u\"/><text x=\"28\" y=\"47\" fill=\"currentColor\" stroke=\"none\">IP: Ethernet</text><rect x=\"140\" y=\"25\" width=\"100\" height=\"35\"/><text x=\"146\" y=\"47\" fill=\"currentColor\" stroke=\"none\">MS/TP: RS-485</text></svg>",
+  "back": "Agree the network and the object list at submittal, not at commissioning.",
+  "stars": 2
+ },
+ {
+  "id": "restart",
+  "kind": "event",
+  "title": "Restart after an alarm",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"restart choice\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><circle cx=\"60\" cy=\"45\" r=\"22\"/><path d=\"M60,23 V45\" stroke=\"#E0B400\"/><text x=\"110\" y=\"50\" fill=\"currentColor\" stroke=\"none\">auto or manual?</text></svg>",
+  "back": "Write it into the sequence, as the fire strategy allows; alarm if a unit stays off.",
+  "stars": 2
+ }
+]

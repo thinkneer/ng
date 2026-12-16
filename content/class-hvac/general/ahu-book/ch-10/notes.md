@@ -153,6 +153,14 @@ prompt: In three lines, explain why a draw-through drain pan with no trap fills 
 lines: 3
 ```
 
+```ng-mnemonic
+id: ch10-half-seal
+title: How deep is the seal?
+trick: **Drop the suction, seal half the drop**
+meaning: The outlet sits the suction (plus 25 mm) below the pan outlet: that is H. The seal below the outlet is half of H: that is J.
+prompt: How are H and J of a draw-through trap related?
+```
+
 **In one breath:** a trap is a manometer: in draw-through the outlet sits H = P/ρg + 25 mm below the pan outlet with a seal J = H/2 (P with dirty filters), which can need more height than the base frame gives; blow-through needs a seal deeper than the pressure instead; prime every trap.
 
 ## Where the water goes
