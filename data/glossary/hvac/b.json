@@ -3,6 +3,21 @@
  "letter": "b",
  "entries": [
   {
+   "id": "bacnet",
+   "word": "BACnet",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BAK-net",
+   "short": "The standard data protocol buildings' control systems use to talk to each other.",
+   "senses": [
+    {
+     "meaning": "Data communication protocol for building automation and control networks (ASHRAE 135, also ISO 16484-5). Devices expose points as objects; device profiles (B-ASC, B-AAC, B-BC) set what a controller can do; BTL listing checks it.",
+     "example": "The FAHU controller was a BTL-listed B-AAC on BACnet/IP.",
+     "subject": "ahu-book"
+    }
+   ]
+  },
+  {
    "id": "balance-grade",
    "word": "balance grade",
    "kind": "term",

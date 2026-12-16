@@ -229,6 +229,14 @@ step: All running: ${{V}}/{{N}} = {{V/N:2}}$ m³/s per fan
 step: One out: ${{V}}/{{N-1}} =$ **{{V/(N-1):2}} m³/s per fan**
 ```
 
+```ng-mnemonic
+id: ch11-count-one-out
+title: How to check an N+1 array
+trick: **Count the fans with one out**
+meaning: Select every fan for the design flow divided by one fewer fan, at the final filter pressure.
+prompt: How do you size each fan in an N+1 array?
+```
+
 **In one breath:** a fan array gives redundancy: N+1 means design flow with one fan out, which needs a damper per fan, a drive per motor, spacing around each impeller, and a selection shown at both duty points.
 
 ## Project file: the coastal hospital FAHUs

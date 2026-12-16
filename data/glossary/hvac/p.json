@@ -196,6 +196,25 @@
    ]
   },
   {
+   "id": "points-list",
+   "word": "points list",
+   "kind": "term",
+   "pos": "noun",
+   "say": "POYNTS list",
+   "short": "The schedule of every control signal on a unit: name, type and purpose.",
+   "senses": [
+    {
+     "meaning": "A table that lists each analogue input (AI), analogue output (AO), digital input (DI) and digital output (DO) of a unit's controller, with units, alarm limits and owner; the contract between maker, controls contractor and BMS.",
+     "example": "The points list showed a run status for each of the four fans.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "bacnet",
+    "sequence-of-operation"
+   ]
+  },
+  {
    "id": "polyisocyanurate",
    "word": "polyisocyanurate",
    "kind": "term",
