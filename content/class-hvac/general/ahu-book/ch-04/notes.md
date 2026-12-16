@@ -5,7 +5,7 @@ Ch 3 looked inside the panel. This chapter looks at the two steel sheets that ho
 :::tip You need from earlier
 - The double-skin panel and its layers (Ch 3 of this book)
 - Condensation on cold surfaces and the dew point (HVAC Mastery Ch 18)
-- Where water sits in an AHU: coils, drain pans, humidifiers (Ch 1 and Ch 5 of this book)
+- Where water sits in an AHU: coils, drain pans, humidifiers (Ch 9, 10 and 12 of this book)
 :::
 
 ## What a skin has to do

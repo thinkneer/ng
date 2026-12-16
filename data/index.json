@@ -14164,9 +14164,9 @@
               "units": [
                 {
                   "id": "A",
-                  "name": "The unit and its casing",
+                  "name": "The casing: frame, panels and skins",
                   "colour": "1F6FB2",
-                  "marks": 30,
+                  "marks": 20,
                   "marks_group": null,
                   "chapters": [
                     {
@@ -14268,31 +14268,31 @@
                       "read_minutes": 11,
                       "cards": 13,
                       "mnemonics": 4
-                    },
-                    {
-                      "id": "ch-05",
-                      "number": 5,
-                      "title": "Drain pans, traps and the wet section",
-                      "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
                     }
                   ]
                 },
                 {
                   "id": "B",
-                  "name": "What moves and treats the air",
+                  "name": "Following the air: inlet to outlet",
                   "colour": "2F7D4F",
-                  "marks": 30,
+                  "marks": 40,
                   "marks_group": null,
                   "chapters": [
                     {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Air intake: louvres, sand traps and weather hoods",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
                       "id": "ch-06",
                       "number": 6,
-                      "title": "Cooling and heating coils",
+                      "title": "Dampers and mixing boxes",
                       "unit": "B",
                       "items": {},
                       "marks_hint": null,
@@ -14303,7 +14303,7 @@
                     {
                       "id": "ch-07",
                       "number": 7,
-                      "title": "Fans, motors and drives",
+                      "title": "Filters for dust and sand",
                       "unit": "B",
                       "items": {},
                       "marks_hint": null,
@@ -14314,7 +14314,7 @@
                     {
                       "id": "ch-08",
                       "number": 8,
-                      "title": "Filters for dust and sand",
+                      "title": "Heat recovery for humid fresh air",
                       "unit": "B",
                       "items": {},
                       "marks_hint": null,
@@ -14325,7 +14325,7 @@
                     {
                       "id": "ch-09",
                       "number": 9,
-                      "title": "Heat recovery for humid fresh air",
+                      "title": "Cooling and heating coils",
                       "unit": "B",
                       "items": {},
                       "marks_hint": null,
@@ -14336,7 +14336,40 @@
                     {
                       "id": "ch-10",
                       "number": 10,
-                      "title": "Dampers, mixing boxes, silencers, UV and humidifiers",
+                      "title": "Drain pans, traps and condensate",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Fans, motors and drives",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Silencers, humidifiers and UV lamps",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Fire and smoke dampers at the unit",
                       "unit": "B",
                       "items": {},
                       "marks_hint": null,
@@ -14354,8 +14387,8 @@
                   "marks_group": null,
                   "chapters": [
                     {
-                      "id": "ch-11",
-                      "number": 11,
+                      "id": "ch-14",
+                      "number": 14,
                       "title": "Electrical, controls and BMS points",
                       "unit": "C",
                       "items": {},
@@ -14365,8 +14398,8 @@
                       "question_types": {}
                     },
                     {
-                      "id": "ch-12",
-                      "number": 12,
+                      "id": "ch-15",
+                      "number": 15,
                       "title": "Selection and the data sheet",
                       "unit": "C",
                       "items": {},
@@ -14376,8 +14409,8 @@
                       "question_types": {}
                     },
                     {
-                      "id": "ch-13",
-                      "number": 13,
+                      "id": "ch-16",
+                      "number": 16,
                       "title": "Factory tests, delivery, installation and commissioning",
                       "unit": "C",
                       "items": {},
@@ -14387,8 +14420,8 @@
                       "question_types": {}
                     },
                     {
-                      "id": "ch-14",
-                      "number": 14,
+                      "id": "ch-17",
+                      "number": 17,
                       "title": "An AHU site casebook",
                       "unit": "C",
                       "items": {},
@@ -14419,7 +14452,7 @@
                 "mustknow": 2,
                 "formulas": 2,
                 "questions": 2,
-                "chapters": 14
+                "chapters": 17
               },
               "exam_mode": null
             }

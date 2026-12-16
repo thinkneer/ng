@@ -2,7 +2,7 @@
 
 _A fourth book in the HVAC class (admin request, 16 Dec 2026): the AHU taken apart component by component, down to materials and options, for a working engineer in the Middle East. Route `#/hvac/ahu-book`, folder `content/class-hvac/general/ahu-book/`. Admin only like the rest of HVAC; depth-first (CLAUDE.md §1e): Roadmap first, Problems tab, worked solutions with Approach / Check / A complete answer shows / Where people slip / Going further._
 
-Plan doc (three product books: AHU, FCU, air-cooled chillers): https://claude.ai/artifact/9YbqYpzKGU6bFDqEgQpVam. The FCU and chiller books follow this one (admin chose AHU first, 16 Dec 2026).
+Plan doc (three product books: AHU, FCU, air-cooled chillers): https://claude.ai/artifact/9YbqYpzKGU6bFDqEgQpVam. The FCU and chiller books follow this one (admin chose AHU first, 16 Dec 2026). The chiller book will follow the water: chilled water in, evaporator, the refrigerant circuit that cools it, chilled water out (admin decision, 16 Dec 2026).
 
 ## How every component is written (admin request: "down to component details")
 1. What it is, with our own cut-away SVG (`ng-figure` with pins + `ng-draw`).
@@ -21,25 +21,30 @@ Plan doc (three product books: AHU, FCU, air-cooled chillers): https://claude.ai
 - Question ids `hv-ahu-<NN>-qNN`; block ids `ch<NN>-<name>`; about 24 problems a chapter with at least 8 deep ones; labels `Field-style`.
 - Numbers checked with python3 before commit.
 
-## Chapters
-| Ch | Title | State |
-|---|---|---|
-| 1 | The AHU family: types and how to read a unit | next |
-| 2 | Frame and casing performance: EN 1886 classes | next |
-| 3 | Panel insulation: PUF vs mineral wool | **done 16 Dec 2026** |
-| 4 | Panel skins: GI, pre-painted GI and stainless steel | **done 16 Dec 2026** |
-| 5 | Drain pans, traps and the wet section | |
-| 6 | Cooling and heating coils | |
-| 7 | Fans, motors and drives | |
-| 8 | Filters for dust and sand | |
-| 9 | Heat recovery for humid fresh air | |
-| 10 | Dampers, mixing boxes, silencers, UV and humidifiers | |
-| 11 | Electrical, controls and BMS points | |
-| 12 | Selection and the data sheet | |
-| 13 | Factory tests, delivery, installation and commissioning | |
-| 14 | An AHU site casebook | |
+## Chapters (in airflow order: admin decision, 16 Dec 2026)
+Niyaz: "AHU book shall follow airflow direction with construction or panel appearing first then dampers filters coils fans fire dampers etc." So Unit A is the casing; Unit B walks the air from the intake to the outlet; Unit C is selection to site.
 
-Ch 3 and 4 were written first because the admin named panel insulation (PUF vs mineral wool) and skins (SS304, GI, coated GI) in his request.
+| Ch | Title | Down to | State |
+|---|---|---|---|
+| 1 | The AHU family: types and how to read a unit | unit types (modular double-skin AHU, FAHU, HRU, DX, packaged, rooftop, hygienic, pool, kitchen); section order; reading a GA drawing and section list | next |
+| 2 | Frame and casing performance: EN 1886 classes | aluminium profiles, pentapost, corner pieces, thermal-break strip, base frame (GI channel height, lifting lugs), access doors (hinges, handles, viewports, marine lights), gaskets; EN 1886 D, L, filter bypass, T, TB with test methods | next |
+| 3 | Panel insulation: PUF vs mineral wool | PUF / PIR / mineral wool, U-value, kb and sweating, fire classes, leakage | **done 16 Dec 2026** |
+| 4 | Panel skins: GI, pre-painted GI and stainless steel | Z275 GI, pre-painted GI, SS304/316, aluminium, zinc life, edges, galvanic | **done 16 Dec 2026** |
+| 5 | Air intake: louvres, sand traps and weather hoods | louvre blade profile, free area, face velocity and water penetration class, sand-trap louvres and separation efficiency, bird and insect mesh, weather hoods and rain cowls, materials and coatings | |
+| 6 | Dampers and mixing boxes | blade types (opposed, parallel, aerofoil), frame and blade material, seals (EPDM, silicone, edge and jamb), leakage classes (EN 1751), linkages and bearings, actuators (torque, spring return, modulating vs on/off), damper authority, mixing and stratification | |
+| 7 | Filters for dust and sand | ISO 16890 classes vs EN 779 legacy, panel / pleated / bag / rigid / HEPA, frames and holding frames, gaskets and bypass, initial and final pressure drop, dust-holding capacity in Gulf dust, differential pressure gauges, change intervals and energy | |
+| 8 | Heat recovery for humid fresh air | enthalpy and sensible wheels (media, desiccant, purge sector, seals, drive and VFD), plate exchangers (aluminium, polymer, bypass), heat pipes, run-around coils; efficiency, leakage (EATR, OACF), cross-contamination, condensate, Al Sa'fat / Estidama asks | |
+| 9 | Cooling and heating coils | tubes (diameter, wall, rifled), fins (aluminium, copper, hydrophilic, pre-coated), fin spacing, rows and circuits, headers and connections, coil casing (SS), coatings (epoxy, Heresite-type, Blygold-type, e-coat), face velocity and carryover, eliminators, DX vs chilled water, test pressure | |
+| 10 | Drain pans, traps and condensate | pan material (SS304, coated GI), slope in two or three directions, insulation under the pan, drain connection, trap height from fan pressure (draw-through vs blow-through), air locks, intermediate pans for stacked coils | |
+| 11 | Fans, motors and drives | impeller (forward-curved, backward-curved, aerofoil, plug; steel, aluminium, composite), housing and inlet cone, shaft and bearings (L10 life), motor (IE3/IE4/IE5, EC vs AC with VFD, insulation class, IP rating, derating at 50 °C), belt vs direct drive, balancing grade, anti-vibration mounts and flexible connections, fan and system curves, fan arrays and redundancy, sound power by octave band (inlet, outlet, casing breakout), fan efficiency rules | |
+| 12 | Silencers, humidifiers and UV lamps | splitter silencers (pod width, media, facing, insertion loss by octave band, pressure drop, self-noise), humidifiers (steam, evaporative, spray; water quality), UV lamps (wavelength, coil irradiation, lamp life, safety interlocks) | |
+| 13 | Fire and smoke dampers at the unit | fire dampers (curtain, blade; fusible link, rating), smoke and fire-smoke dampers (actuators, end switches, testing), where they sit at the unit outlet, Civil Defence approval and listing | |
+| 14 | Electrical, controls and BMS points | motor starters, VFDs and harmonics, MCC or unit-mounted panels, sensors (temperature, humidity, DP, airflow, CO2), a FAHU points list, sequences, BACnet | |
+| 15 | Selection and the data sheet | reading a selection printout line by line, the technical compliance statement, Eurovent and other certificates, Dubai Municipality conformity | |
+| 16 | Factory tests, delivery, installation and commissioning | factory tests (casing leakage, run test, witness), delivery and storage, rigging, installation, start-up, TAB | |
+| 17 | An AHU site casebook | fault patterns from symptom to fix across all components | |
+
+Ch 3 and 4 were written first because the admin named panel insulation (PUF vs mineral wool) and skins (SS304, GI, coated GI) in his request. **Depth (admin, 16 Dec 2026):** every chapter goes down to the sub-components ("under fans impeller, motor, sound data etc"): the *Down to* column lists them. Order of the air path in a real unit varies (e.g. heat recovery before or after the filters, a pre-cool coil before the wheel): each chapter says where its part sits and why.
 
 ## Sources used (read 16 Dec 2026)
 - Panels and skins: Carrier 39HQM (SA), Acson CAT-AHU-2502, Daikin India air-side catalogue, Daikin D-AHU Hygienic 2024 (daikinmea.com), HNG AHU Eurovent catalogue, Shinko AHU catalogue (UAE), Rosenberg Airbox F40, Carrier 42MEL/MEH (FCU, for G90/Z275).
@@ -49,4 +54,4 @@ Ch 3 and 4 were written first because the admin named panel insulation (PUF vs m
 - Daikin's UAE modular AHU PDF (daikinmea.com, Modular AHU UAE) did not open on 16 Dec 2026; try again for Ch 1–2.
 
 ## Next
-Ch 1 and 2 (AHU family; frame and EN 1886 classes in full: D, L, filter bypass, T, TB, with test methods), then Ch 5 drain pans. Add a Gulf-maker catalogue for each claim where one is public.
+Ch 1 and 2 (AHU family; frame and EN 1886 classes in full: D, L, filter bypass, T, TB, with test methods), then Ch 5 onward along the air path. Add a Gulf-maker catalogue for each claim where one is public.
