@@ -13689,6 +13689,274 @@
                 "chapters": 6
               },
               "exam_mode": "built"
+            },
+            {
+              "id": "ahu-book",
+              "name": "Air Handling Units and FAHUs: Component by Component",
+              "short": "AHU",
+              "status": "live",
+              "path": "content/class-hvac/general/ahu-book",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "The unit and its casing",
+                  "colour": "1F6FB2",
+                  "marks": 30,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "The AHU family: types and how to read a unit",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Frame and casing performance: EN 1886 classes",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Panel insulation: PUF vs mineral wool",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Double-skin panel layers · sandwich stiffness · panel U-value · EN 1886 T, TB and L classes · where casings sweat and the thermal bridging factor · PUF, PIR and mineral wool compared · what the market offers as standard · fire classes and who decides · leakage load · submittal and site checks",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 3,
+                        "sa3": 5,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 3,
+                        "numerical": 3,
+                        "steps": 2,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "fill": 1
+                      },
+                      "words": 3780,
+                      "read_minutes": 14,
+                      "cards": 12,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Panel skins: GI, pre-painted GI and stainless steel",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "What a skin must do · Z275 and zinc life by ISO 9223 category · pre-painted GI, RC and Ruv classes, salt spray · cut-edge corrosion · stainless 304 vs 316, pitting, tea staining · galvanic corrosion · market offers · skins by location · site checks",
+                      "questions": 23,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 3,
+                        "sa3": 5,
+                        "la5": 5,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 4,
+                        "numerical": 2,
+                        "steps": 2,
+                        "mnemonic": 2,
+                        "compare": 2,
+                        "fill": 1
+                      },
+                      "words": 3015,
+                      "read_minutes": 11,
+                      "cards": 13,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Drain pans, traps and the wet section",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "What moves and treats the air",
+                  "colour": "2F7D4F",
+                  "marks": 30,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Cooling and heating coils",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Fans, motors and drives",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Filters for dust and sand",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Heat recovery for humid fresh air",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Dampers, mixing boxes, silencers, UV and humidifiers",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "From selection to site",
+                  "colour": "8A5A2B",
+                  "marks": 20,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Electrical, controls and BMS points",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Selection and the data sheet",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Factory tests, delivery, installation and commissioning",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "An AHU site casebook",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F6FB2",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Psychrometric and load theory (it lives in HVAC Mastery)",
+                "Brand comparisons and prices",
+                "Any one maker's catalogue copied: every market claim is sourced and summarised in our own words"
+              ],
+              "links": {},
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
+                "chapters": 14
+              },
+              "exam_mode": null
             }
           ]
         }

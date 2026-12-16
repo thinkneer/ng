@@ -1,0 +1,84 @@
+{
+  "title": "AHUs and FAHUs: the road to knowing every part",
+  "intro": "This book takes an air handling unit apart, one component at a time: what each part is made of, which options the Middle East market offers, why you would choose one over another, how to check it on a submittal, and how it fails on site. HVAC Mastery gives the theory; this book turns it into product knowledge you can defend in a technical meeting.",
+  "how": [
+    "Read a chapter once, then draw the component's cross-section from memory and label every layer.",
+    "Work the numbers yourself: U-values, surface temperatures, leakage, weights. A choice you can calculate is a choice you can defend.",
+    "For each component, write the three lines you would put in a technical compliance statement.",
+    "Take the site faults seriously: for each one, write symptom, cause, test and fix before reading the answer."
+  ],
+  "stages": [
+    {
+      "id": "casing",
+      "title": "The casing: frame, panels, skins and wet section",
+      "goal": "You can specify, check and defend an AHU casing for any Gulf location: plant room, roof, coast, hospital or kitchen.",
+      "chapters": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-04",
+        "ch-05"
+      ],
+      "learn": [
+        "What EN 1886 classes for strength, leakage, thermal transmittance and thermal bridging measure",
+        "Heat flow through a sandwich panel and why the frame, not the foam, decides where it sweats",
+        "PUF, PIR and mineral wool: conductivity, density, fire behaviour, moisture and sound",
+        "Zinc coating mass, paint systems and stainless grades against Gulf corrosion"
+      ],
+      "solve": [
+        "Whether a casing will sweat in a humid plant room, from its thermal bridging factor and the dew point",
+        "The heat and moisture a leaky casing lets in, compared with a tight one",
+        "Which insulation and which skins a rooftop FAHU on the coast needs, and why"
+      ],
+      "checkpoint": "A FAHU sits on a coastal roof with 46 °C air and a 30 °C dew point, and its coil section runs at 13 °C inside. On paper, choose the panel insulation, the thermal bridging class, the outer and inner skins and the drain pan, and prove with numbers that the casing will not sweat or rust early."
+    },
+    {
+      "id": "air-treatment",
+      "title": "Coils, fans, filters and heat recovery",
+      "goal": "You can read and challenge every line of an AHU selection for the parts that treat and move the air.",
+      "chapters": [
+        "ch-06",
+        "ch-07",
+        "ch-08",
+        "ch-09",
+        "ch-10"
+      ],
+      "learn": [
+        "Coil rows, fin spacing, face velocity and coatings",
+        "Fan types, EC fan arrays, motor classes and drives",
+        "Filter classes for dust and sand, and their pressure drop over time",
+        "Wheels, plates, heat pipes and run-around coils for humid fresh air"
+      ],
+      "solve": [
+        "Whether a coil will carry water over at its face velocity",
+        "The fan power saved by an EC array over a belt-driven fan",
+        "The energy a heat-recovery wheel saves on a Gulf summer day"
+      ],
+      "checkpoint": "Take one FAHU selection printout and, on paper, check its coil, fan, filters and heat recovery against first principles: capacity, pressure, power and the energy saved."
+    },
+    {
+      "id": "selection-to-site",
+      "title": "From selection to site",
+      "goal": "You can take an AHU from selection through submittal, factory test, installation and commissioning, and diagnose its faults.",
+      "chapters": [
+        "ch-11",
+        "ch-12",
+        "ch-13",
+        "ch-14"
+      ],
+      "learn": [
+        "Controls and BMS points of a typical AHU and FAHU",
+        "How to read a data sheet and write a technical compliance statement",
+        "Factory tests, delivery checks, installation and TAB",
+        "Fault patterns and how to test for each"
+      ],
+      "solve": [
+        "A clause-by-clause compliance statement for an AHU",
+        "A commissioning checklist for a FAHU",
+        "The cause of a sweating, leaking or noisy unit from its symptoms"
+      ],
+      "checkpoint": "Write, on paper, the submittal review of one real AHU offer against a specification: what complies, what does not, and what you would ask the supplier."
+    }
+  ],
+  "paper": "Draw a double-skin AHU panel in cross-section from memory, label every layer, and write beside each layer the options the market offers and one reason to choose each."
+}
