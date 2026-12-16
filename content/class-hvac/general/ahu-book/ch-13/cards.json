@@ -1,0 +1,80 @@
+[
+ {
+  "id": "fd",
+  "kind": "figure",
+  "title": "Fire damper in a slab",
+  "svg": "ref: notes#ch13-fd",
+  "back": "Folded curtain held by a fusible link, in a sleeve fixed by angles, with an access door. Heat closes it.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "heat",
+  "kind": "mnemonic",
+  "title": "Heat, not a wire",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"link melts\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><circle cx=\"60\" cy=\"45\" r=\"10\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M90,45 H200\"/><text x=\"20\" y=\"80\" fill=\"currentColor\" stroke=\"none\">link melts</text><text x=\"150\" y=\"80\" fill=\"currentColor\" stroke=\"none\">curtain drops</text></svg>",
+  "back": "A plain fire damper needs no power or signal: heat melts the link. Smoke dampers need a signal.",
+  "stars": 3
+ },
+ {
+  "id": "types",
+  "kind": "compare",
+  "title": "Fire, smoke, combination",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"three damper types\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"18\" y=\"45\" fill=\"currentColor\" stroke=\"none\">fire</text><rect x=\"95\" y=\"20\" width=\"70\" height=\"40\" class=\"u\"/><text x=\"100\" y=\"45\" fill=\"currentColor\" stroke=\"none\">smoke</text><rect x=\"180\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"186\" y=\"45\" fill=\"currentColor\" stroke=\"none\">combo</text></svg>",
+  "back": "Fire: heat. Smoke: signal, spring return. Combination: signal plus heat release.",
+  "stars": 3
+ },
+ {
+  "id": "ul555",
+  "kind": "event",
+  "title": "UL 555 fire dampers",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"UL 555 ratings\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"20\" y=\"35\" fill=\"currentColor\" stroke=\"none\">1½ h  or  3 h</text><text x=\"20\" y=\"65\" fill=\"currentColor\" stroke=\"none\">static  /  dynamic ≥ 2000 fpm</text></svg>",
+  "back": "1½ h for separations under 3 h; 3 h for 3 h or more. Dynamic closes against air and pressure.",
+  "stars": 3
+ },
+ {
+  "id": "ul555s",
+  "kind": "event",
+  "title": "UL 555S smoke leakage",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"UL 555S classes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"20\" y=\"35\" fill=\"currentColor\" stroke=\"none\">Class I 8 · II 20 · III 80</text><text x=\"20\" y=\"65\" fill=\"currentColor\" stroke=\"none\">cfm/ft² at 4 in. wg</text></svg>",
+  "back": "US model codes call for Class I or II, with a temperature rating such as 250 °F or 350 °F.",
+  "stars": 3
+ },
+ {
+  "id": "en",
+  "kind": "event",
+  "title": "EN fire damper classification",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"EN classification\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"20\" y=\"40\" fill=\"currentColor\" stroke=\"none\">EI 120 (ve ho i↔o) S</text><text x=\"20\" y=\"70\" fill=\"currentColor\" stroke=\"none\">E · I · S · minutes · fixing</text></svg>",
+  "back": "E integrity, I insulation, S smoke leakage, minutes; ve wall, ho floor, i↔o both fire sides.",
+  "stars": 3
+ },
+ {
+  "id": "units",
+  "kind": "formula",
+  "title": "Leakage units",
+  "tex": "1\\ \\text{cfm/ft}^2\\approx18.3\\ \\text{m}^3/\\text{h·m}^2",
+  "legend": [
+   "Class I = 146 m³/h·m²"
+  ],
+  "back": "Convert before comparing UL and EN leakage limits.",
+  "stars": 2
+ },
+ {
+  "id": "dyn",
+  "kind": "process",
+  "title": "Static or dynamic?",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"fans and damper type\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M30,45 H110\" class=\"u\"/><path d=\"M103,40 L110,45 L103,50\" class=\"u\"/><text x=\"20\" y=\"80\" fill=\"currentColor\" stroke=\"none\">fans stop: static</text><text x=\"140\" y=\"80\" fill=\"currentColor\" stroke=\"none\">fans run: dynamic</text></svg>",
+  "back": "Fans stop on alarm: static. Fans run in a fire: dynamic, rated above duct velocity and closure pressure.",
+  "stars": 3
+ },
+ {
+  "id": "install",
+  "kind": "process",
+  "title": "Installation is the rating",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"damper in the separation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"20\" y=\"35\" width=\"220\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><rect x=\"110\" y=\"15\" width=\"40\" height=\"60\" class=\"u\"/><text x=\"20\" y=\"88\" fill=\"currentColor\" stroke=\"none\">in the slab, tested sleeve and seal</text></svg>",
+  "back": "In the separation line; maker's sleeve, angles, gap and seal; no screws in the curtain path; drop-tested.",
+  "stars": 3
+ }
+]

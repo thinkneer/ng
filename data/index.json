@@ -14546,14 +14546,14 @@
                         "figure": 1,
                         "draw": 1,
                         "compare": 1,
-                        "mnemonic": 1,
+                        "mnemonic": 2,
                         "explain": 2,
                         "fill": 1
                       },
                       "words": 3007,
                       "read_minutes": 12,
                       "cards": 10,
-                      "mnemonics": 2
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-11",
@@ -14584,14 +14584,14 @@
                         "draw": 1,
                         "compare": 1,
                         "numerical": 3,
-                        "mnemonic": 1,
+                        "mnemonic": 2,
                         "explain": 2,
                         "fill": 1
                       },
                       "words": 3078,
                       "read_minutes": 12,
                       "cards": 11,
-                      "mnemonics": 1
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-12",
@@ -14636,11 +14636,37 @@
                       "number": 13,
                       "title": "Fire and smoke dampers at the unit",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Fire dampers part by part: curtain, fusible link, sleeve, angles, access · smoke and combination dampers, actuators, end switches · UL 555 / 555S and EN 15650 ratings · static vs dynamic and the fire strategy · installation is part of the rating · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "numerical": 2,
+                        "explain": 2
+                      },
+                      "words": 2782,
+                      "read_minutes": 11,
+                      "cards": 9,
+                      "mnemonics": 3
                     }
                   ]
                 },
@@ -14656,11 +14682,36 @@
                       "number": 14,
                       "title": "Electrical, controls and BMS points",
                       "unit": "C",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Unit panel or MCC, starting, power factor and IP on a roof · harmonics, DEWA and IEEE 519 · sensors and dew-point control · a FAHU points list · sequences: start, run, fire stop, restart · BACnet profiles, BTL, IP vs MS/TP · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 2,
+                        "mnemonic": 2,
+                        "fill": 1,
+                        "steps": 1,
+                        "explain": 2
+                      },
+                      "words": 2780,
+                      "read_minutes": 11,
+                      "cards": 9,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-15",
@@ -14713,10 +14764,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 12,
-                "mustknow": 12,
-                "formulas": 12,
-                "questions": 12,
+                "notes": 14,
+                "mustknow": 14,
+                "formulas": 14,
+                "questions": 14,
                 "chapters": 17
               },
               "exam_mode": null

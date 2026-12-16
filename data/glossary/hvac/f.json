@@ -93,6 +93,25 @@
    ]
   },
   {
+   "id": "fire-damper",
+   "word": "fire damper",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FY-er DAM-per",
+   "short": "A shutter in a duct that closes by itself when heat melts its link.",
+   "senses": [
+    {
+     "meaning": "A spring- or gravity-closed curtain or blade damper in a sleeve through a fire separation, held open by a fusible link. Rated (e.g. UL 555: 1½ or 3 h; EN 15650: EI minutes) only in its tested installation.",
+     "example": "The fire damper in the roof slab closed fully in its drop test.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "fusible-link",
+    "smoke-damper"
+   ]
+  },
+  {
    "id": "forced-convection",
    "word": "forced convection",
    "kind": "term",
@@ -208,6 +227,24 @@
     "darcy-weisbach-equation",
     "relative-roughness",
     "moody-chart"
+   ]
+  },
+  {
+   "id": "fusible-link",
+   "word": "fusible link",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FYOO-zi-bul link",
+   "short": "A metal link that melts at a set temperature and releases a fire damper.",
+   "senses": [
+    {
+     "meaning": "Two plates joined by a solder that melts at the link's rated temperature; under spring load it parts and lets the damper close. Replace only with a listed link of the same temperature and load rating.",
+     "example": "A bent fusible link was replaced with a listed one, not with wire.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "fire-damper"
    ]
   }
  ]
