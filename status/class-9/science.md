@@ -62,6 +62,8 @@ The science PDFs are large (6–15 MB) and figure-heavy: read the text with `rea
 - **Videos backfill ch-06 (15 Dec 2026, NCERT run):** 2 `ng-video` tiles for everyone (Khan Academy: Newton's first law; Newton's third law) + 1 admin-only (CrashCourse Physics #5 Newton's Laws: free-body diagrams beyond Class 9); all oEmbed-checked. X cards: none.
 - **Videos backfill ch-13 (15 Dec 2026, NCERT run, Hindi ch-05):** 2 `ng-video` tiles for everyone, both oEmbed-checked: MinuteEarth *How Do Greenhouse Gases Actually Work?* in "Two shields: ozone and the greenhouse effect" and TED-Ed *How do ocean currents work? - Jennifer Verduin* in "Ocean currents". X cards: none. With this every Class 9 Maths and Science chapter has videos; SST ch-04 and ch-05 are the last without.
 
+- **Recipes ch-07, 08, 09, 11 + ch-11 timeline (16 Dec 2026, last Class 9 queue item):** `book.json` for all four, tested with the real `reflow()` on the NCERT PDFs (13/13, 12/12, 11/11, 13/13 sections; table skips listed in status/ncert-books.md); 3 timeline events for ch-11 (Leeuwenhoek 1677, Camerarius 1694, P. Maheshwari 1950). Every Science chapter now has a recipe and timeline events.
+
 ## Corrections
 - none yet
 
@@ -72,7 +74,8 @@ Unit Test 2 chapters (ch-07, 09, 11) are done.
 1. Class 9 Science is complete (all 13 chapters, 12 Dec 2026). Next quality passes: layout maps and the items below.
 2. Layout maps (`bookmap.json`) for ch-12 and ch-13 (PDFs fetchable from ncert.nic.in), so the figure-label fragments become picture crops.
 3. Later pass: a drawn male reproductive system figure for ch-11.
-4. ch-10 recipe: run `reflow()` on the real iesc110 PDF from ncert.nic.in (see status/ncert-lessons.md) and fix the page range and anchors.
+4. ch-08 has no lab activity in the book, so its *In the lab* section has no recipe anchor (fine).
+5. ch-10 recipe: run `reflow()` on the real iesc110 PDF from ncert.nic.in (see status/ncert-lessons.md) and fix the page range and anchors.
 5. Timeline: done for every chapter (ch-13 added 6, ch-01 added 3, ch-02 added 7, ch-03 added 4, ch-04 added 4, ch-05 added 4, ch-06 added 4); add events in later passes only where a chapter gains a discovery card.
 6. Nucleus in the Dictionary: its only Class 9 science sense is the atom's, so biology chapters cannot link it; a cell sense needs a separate entry id (e.g. `cell-nucleus`) or a per-chapter sense choice (Site chat idea).
 
