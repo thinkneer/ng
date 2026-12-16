@@ -15,27 +15,32 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Author:** William O. Douglas, American judge; from *Of Men and Mountains*.
+- **Author of Deep Water:** William O. Douglas, American judge; from *Of Men and Mountains*.
 - **First incident:** age three or four; California beach; waves knocked him down; father laughed.
 - **Second incident:** age ten or eleven; YMCA pool, Yakima; thrown in by a bully.
 - **Why YMCA pool:** safe (2–3 ft shallow, 9 ft deep); Yakima River treacherous, mother warned of drownings.
 - **The bully:** about eighteen, big and muscular; called him Skinny; tossed him into the deep end.
-- **Depth:** nine feet, which felt like ninety.
-- **First attempt:** planned a big jump off the bottom; came up slowly; saw yellowish water; grabbed at nothing.
+- **Deep-end depth:** nine feet, which felt like ninety.
+- **First attempt:** big jump off the bottom; rose slowly; yellow water; grabbed at nothing.
 - **Second attempt:** jumped again; legs paralysed, lungs aching, could not scream.
 - **Third sinking:** effort ceased; felt peaceful, drowsy; lost consciousness.
-- **After rescue:** vomiting by the pool; shaking; cried; could not eat for days.
+- **After rescue:** vomiting by the pool; walked home trembling; could not eat that night.
 - **Long-term effect:** haunting fear near water; ruined fishing, canoeing, boating, swimming.
 - **Places he loved but avoided:** Cascades, Tieton, Bumping River, Warm Lake, Columbia.
 - **Instructor's schedule:** five days a week, one hour a day; October to April.
-- **Step 1:** belt, rope through a pulley on an overhead cable; back and forth across the pool; three months.
+- **Step 1:** belt and rope on an overhead pulley; across the pool for three months.
 - **Step 2:** face in water, exhale; nose up, inhale — hundreds of times.
 - **Step 3:** kicking with legs at the pool side, week after week.
-- **Step 4:** all pieces combined; could swim the pool in April.
-- **Self-test 1:** Lake Wentworth, New Hampshire — dived at Triggs Island, swam two miles to Stamp Act Island.
-- **Self-test 2:** Warm Lake — camped at Conrad Meadows, swam across and back; shouted with joy.
-- **Lesson:** death itself has peace; only the fear of death is terrible; conquering fear sets one free.
+- **Step 4:** pieces put together; in April swam the pool's length, crawl stroke.
+- **Self-test 1:** Lake Wentworth — Triggs Island to Stamp Act Island, two miles.
+- **Self-test 2:** Warm Lake — camped beside it, swam across and back; shouted with joy.
+- **Lesson of the essay:** death holds peace; only fear of death is terrible; conquering it frees.
 - **Quotation idea:** Roosevelt — the only thing we have to fear is fear itself.
+- **Will to live:** having felt dying and its terror, his will to live grew stronger.
+- **Devices in the drowning:** simile (like a cork), hyperbole (nine feet like ninety).
+- **Curtain of life fell:** a metaphor for losing consciousness.
+- **Mr Terror:** personifying fear lets him mock it and shrink it.
+- **First-person narration:** shows his inner plan and panic, which no observer could see.
 
 ## Key formulas
 
