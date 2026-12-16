@@ -99,6 +99,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 9 Hindi ch-09 राम-लक्ष्मण-परशुराम संवाद (ihga109 from Drive, 13 pages, poem on pages 2–3): an **epic dialogue excerpt** works as one section per speaker's turn (arrival, outburst, Ram, Lakshman, what follows), then sections for the book's भाव-पहचान table, the विनय-या-तर्क debate, craft, metre, language and writing.
+- The hinge picture was the book's own emotions table turned into a hub: the broken bow in the centre and seven minds around it, bhaav in gold. Whenever a book gives a "who felt what" table, draw it as one picture with a pin per character and a *reason* on every pin.
+- Metre is teachable and checkable: count matras of the book's own lines by hand (हृदयँ = 3, श्री = 2) before writing them; choose lines that give clean 16 and 13 + 11 (some lines need reading-convention shortening: avoid those).
+- An atishayokti can be turned into a number (kalp ≈ 10¹⁸ half-blinks) and then checked against science (Eagleman 2007: fear stores denser memories, it does not slow perception): the line becomes both exaggeration and psychological truth.
+- Ganga verse recipe: the book's boxed note after the poem needs `end_before` in its garbled pdf.js form ("रामचररतमानस म"); bookmap's chapter folder argument is relative to the repo root, not the cwd.
 - 2026-12-16 · Class 9 Hindi ch-08 पद (रैदास; ihga108 from Drive, 10 pages, pads on page 4): a **two-pad poem chapter** works as one section per pad turn (टेक, the pairs, the unbreakable bond, तीर्थ vs चरण-कमल) plus sections for the poet, the bhakti background, alankars, pad features, the साथ-साथ comparison, grammar and writing.
 - The hinge picture was a two-column "प्रभु ↔ भक्त" figure with **what each pair makes** in gold on the line (सुगंध, ज्योति, माला): it answers the 3-mark "प्रतीक/उपमाएँ" question by itself. Ask of every simile poem: what does the pair *produce*?
 - Even a bhakti poem takes science: the book's own सुहागा task became borax as a flux + a water-of-crystallisation numerical (180/381.4); the wick's capillary rise and the chakor "drinks moonlight" myth went into side notes. Label poets' conventions (कवि-प्रसिद्धि) as such.
