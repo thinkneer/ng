@@ -116,13 +116,13 @@ An example build-up for a FAHU like the project's, filters half loaded:
 
 | Item | Pa |
 |---|---|
-| Louvre and dampers | 65 |
-| Pre-filter + bag filter | 275 |
-| Wheel (supply side) | 150 |
-| Wet coil | 200 |
-| Fan inlet and outlet | 30 |
-| Silencer | 80 |
-| External ducts | 200 |
+| Louvre and dampers | 40 |
+| Pre-filter + bag filter | 180 |
+| Wheel (supply side) | 130 |
+| Wet coil | 160 |
+| Fan inlet and outlet | 20 |
+| Silencer | 70 |
+| External (schedule ESP) | 400 |
 | **Total** | **1000** |
 
 At final filters add about 100 Pa. The fan is selected for **1100 Pa**.

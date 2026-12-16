@@ -1,25 +1,47 @@
 # Ch 1 · The AHU family: types and how to read a unit
 
-An [[air handling unit|air-handling-unit]] is a steel box that takes air in at one end and sends it out at the other, cleaner, cooler, drier and pushed hard enough to get through the ducts. Every chapter after this one opens the box at one section and takes that section apart. This chapter gives you the whole box first: what jobs it does, which members of the family do which jobs, why the Gulf's [[fresh-air handling unit|fresh-air-handling-unit]] is the hardest of them, in what order the sections sit and why, and how to read the drawing a maker sends you. It also introduces the project that every chapter follows from tender to the first summer.
+An [[air handling unit|air-handling-unit]] is a steel box. Air goes in at one end and comes out at the other: cleaner, cooler, drier, and pushed hard enough to get through the ducts. Every later chapter opens one section of the box. This chapter shows the whole box first, and introduces the hospital project the book follows.
+
+:::tip Three big ideas
+1. **An AHU is five jobs in one box,** in airflow order: let air in, clean it, recover energy, cool and dry it, move it.
+2. **A Gulf FAHU is mainly a machine for drying air.** On the coast its worst hour is often a humid night, not the hottest afternoon.
+3. **Read a schedule for what is missing.** The humid design case, whether pressure is external only, and which side the connections are on.
+:::
 
 :::tip You need from earlier
-- Enthalpy of moist air and the psychrometric chart (HVAC Mastery Ch 18)
-- Cooling and dehumidifying on the chart (HVAC Mastery Ch 19)
-- Fan pressure and the system curve (HVAC Mastery Ch 28)
-- AHU and FAHU anatomy in outline (HVAC Mastery Ch 40)
+- Mass flow from volume flow (Ch 0, *Air as a gas*)
+- Enthalpy, dew point and the psychrometric chart (Ch 0, *Moist air*)
+- Coil load and condensate (Ch 0, *What a coil does to air*)
+- Fan pressure and the system curve (Ch 0, *What a fan does*)
 :::
+
+## The puzzle: clammy wards on humid nights
+
+First summer at the coastal hospital. By day the wards are fine. But after humid nights, nurses say the rooms feel clammy by morning. Bed sheets feel damp.
+
+The FAHUs run all night. Their chilled-water valves are wide open. The supply air leaves at about 14 °C, not the 12 °C designed.
+
+```ng-explain
+id: ch01-guess
+prompt: Before reading on, write your guess on paper. Why would a FAHU that copes on a 46 °C afternoon fail on a cooler 34 °C night?
+lines: 3
+```
+
+Keep your guess. The project file at the end gives the answer.
+
+**In one breath:** a unit that copes with the hottest hour can still fail at a cooler one; this chapter shows why.
 
 ## Five jobs in one box
 
-Whatever its size, an AHU does some or all of five jobs, and each job is a section you can point at:
+Whatever its size, an AHU does some or all of five jobs. Each job is a section you can point at:
 
-- **Bring air in and shut it out:** the intake louvre and the dampers decide how much outdoor and return air enters (Ch 5, Ch 6).
+- **Let air in, or shut it out:** the intake louvre and the dampers (Ch 5, Ch 6).
 - **Clean it:** filters take out dust, sand and fine particles (Ch 7).
-- **Recover energy:** a wheel, plate or coil swaps heat (and with a wheel, moisture) between the exhaust and the fresh air (Ch 8).
-- **Cool, dry and heat it:** coils change temperature and moisture, and a drain pan takes the water away (Ch 9, Ch 10).
-- **Move it:** the fan gives the pressure that drives air through the unit and the ducts (Ch 11), with silencers and fire dampers after it (Ch 12, Ch 13).
+- **Recover energy:** a wheel, plate or coil swaps heat between exhaust and fresh air. A wheel swaps moisture too (Ch 8).
+- **Cool, dry and heat it:** coils change temperature and moisture; a drain pan takes the water away (Ch 9, Ch 10).
+- **Move it:** the fan gives the pressure (Ch 11). Silencers and fire dampers follow (Ch 12, Ch 13).
 
-The drawing below is the unit this book follows: a two-deck FAHU with an [[enthalpy wheel]]. Fresh air runs left to right along the lower deck; the exhaust runs right to left on top and gives up its coolness to the wheel on the way out.
+The drawing shows the unit this book follows: a two-deck FAHU with an [[enthalpy wheel]]. Fresh air runs left to right along the lower deck. Exhaust runs right to left on top and gives up its coolness to the wheel on the way out.
 
 <figure class="fig" id="ch01-fahu">
 <svg viewBox="0 0 360 200" role="img" aria-label="Side view of a two-deck FAHU: louvre, dampers, filters, wheel, coil, fan, silencer and fire damper along the supply deck, with the exhaust deck above" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
@@ -90,11 +112,11 @@ prompt: In three lines, name the five jobs of an AHU and the section that does e
 lines: 3
 ```
 
-**In one breath:** an AHU lets air in, cleans it, recovers energy, cools and dries it, and moves it; each job is a section, and in a FAHU they run louvre, dampers, filters, wheel, coil, fan, silencer and fire damper.
+**In one breath:** an AHU lets air in, cleans it, recovers energy, cools and dries it, and moves it; in a FAHU the sections run louvre, dampers, filters, wheel, coil, fan, silencer, fire damper.
 
 ## The family: which unit does which job
 
-The same box of panels is built into very different units. What changes is where the air comes from and what the unit must do to it.
+The same box of panels becomes very different units. What changes is where the air comes from, and what the unit must do to it.
 
 ```ng-compare
 id: ch01-family
@@ -109,7 +131,10 @@ row: Hygienic | either | hospitals, labs: smooth stainless inside, tight casing
 row: Pool / kitchen | outdoor | humid or greasy air: special coils and skins
 ```
 
-Two members matter most in the Gulf. The **mixing AHU** serves malls, halls and offices with ducted supply and return; it mixes a share of fresh air with return air, so its coil sees a mild, blended mix. The **FAHU** (called a DOAS, dedicated outdoor air system, in American practice) brings in only outdoor air and hands it, cooled and dried, to fan coils or chilled beams that handle the room. It is the norm in hotels, hospitals and towers, and it is the unit this book follows.
+Two members matter most in the Gulf.
+
+- The **mixing AHU** serves malls, halls and offices. It mixes some fresh air with return air, so its coil sees a mild blend.
+- The **FAHU** brings in only outdoor air. It cools and dries it, then hands it to fan coils or chilled beams that handle each room. American practice calls it a DOAS (dedicated outdoor air system). It is common in hotels, hospitals and towers, and it is the unit this book follows.
 
 ```ng-fill
 id: ch01-fill-family
@@ -121,27 +146,26 @@ row: A mall's food court with ducted return | [[Mixing AHU]]
 row: A villa block with no chilled water | [[DX or packaged unit]]
 ```
 
-**In one breath:** mixing AHUs blend return and fresh air and see a mild coil load; FAHUs take only outdoor air and dry it for the FCUs; HRUs recover energy; DX and packaged units carry their own refrigeration; hygienic, pool and kitchen units change the materials, not the idea.
+**In one breath:** mixing AHUs blend return and fresh air; FAHUs take only outdoor air and dry it for the room units; HRUs recover energy; DX and packaged units carry their own refrigeration; hygienic, pool and kitchen units change the materials, not the idea.
 
 ## Why the Gulf FAHU is the hard one
 
-A FAHU's coil must take the outdoor air all the way down to a dry off-coil state, around 12 °C, so that the room units never have to dry the air. The load is the mass flow times the enthalpy drop:
+A FAHU must bring outdoor air down to about 12 °C, nearly saturated. Then the room units never have to dry the air. Ch 0 gave the load:
 
 :::formula Coil load from enthalpy
 $\dot Q = \dot m\,(h_{in} - h_{off})$, with $\dot m = \rho\,\dot V$
 
-$\rho \approx 1.15$ kg/m³ for hot air; $h$ in kJ/kg; answer in kW. Use enthalpy, not temperature: a large part of a FAHU's load is moisture.
+$h$ in kJ/kg, $\dot m$ in kg/s: answer in kW. Use enthalpy, not temperature.
 :::
 
-Take the project FAHU: 5.5 m³/s, so $\dot m \approx 6.3$ kg/s. On the design day (46 °C, dew point 24 °C) the outdoor air holds about 95 kJ/kg; off-coil air at 12 °C, nearly saturated, holds about 33 kJ/kg. Without heat recovery:
+The project FAHU moves 5.5 m³/s, about 6.3 kg/s. Without heat recovery:
 
-$$\dot Q \approx 6.3 \times (95 - 33) \approx 390 \text{ kW}$$
+- **Hot day** (46 °C, dew point 24 °C, 95 kJ/kg): $6.3 \times (95 - 33) \approx$ **390 kW**. About 40 % of it is water removal.
+- **Humid night** (34 °C, dew point 30 °C, 104 kJ/kg): about **450 kW**. About two-thirds of it is water removal.
 
-about 110 TR for one unit. About 40 % of it is latent (water taken out of the air): $6.3 \times (0.0188 - 0.0084) \times 2501 \approx 165$ kW. Now take a humid summer night near the sea: 34 °C, dew point 30 °C. The air feels cooler, but it holds about 104 kJ/kg, so the coil load **rises** to about 450 kW, and about two-thirds of it is now latent. The worst coil hour for a coastal FAHU is often a humid night, not the hottest afternoon. A coil selected only at 46 °C / 24 °C dew point lets the off-coil air run wet on those nights (Ch 9).
+The night feels cooler. But its air carries more water, so it holds more energy. A coil chosen only for the hot afternoon runs short on those nights.
 
-<aside class="side-note"><b>Side note:</b> the enthalpy values here come from $h \approx 1.006\,T + w(2501 + 1.86\,T)$ with $w$ from the dew point at sea-level pressure (HVAC Mastery Ch 18).</aside>
-
-A wheel that recovers about 75 % of the enthalpy difference to the exhaust (24 °C room air, about 48 kJ/kg) brings the design-day air to about 60 kJ/kg before the coil, and cuts the coil load to roughly 170 kW. That is why Gulf energy codes push heat recovery on FAHUs, and why Ch 8 is one of the longest in this book.
+A heat recovery wheel helps a lot. Suppose it recovers 75 % of the difference to the room exhaust (about 48 kJ/kg). The hot-day air then reaches the coil at about 60 kJ/kg. The coil load falls to about **170 kW**. That is why Gulf energy rules push heat recovery on FAHUs (Ch 8).
 
 ```ng-numerical
 id: ch01-num-coil
@@ -158,20 +182,28 @@ step: $\dot m = 1.15 \times {{V}} = {{m:2}}$ kg/s
 step: $\dot Q = {{m:2}} \times ({{ho}} - 33) =$ **{{m*(ho - 33):0}} kW**
 ```
 
-**In one breath:** a FAHU's coil load is $\dot m\,\Delta h$, and much of it is moisture (about 40 % on the hot day, two-thirds on a humid night): about 390 kW for 5.5 m³/s on a 46 °C day, more on a humid coastal night, and less than half with a good enthalpy wheel.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+All values are our own computations with the Ch 0 relations: $h = 1.006t + w(2501 + 1.86t)$, $w$ from the dew point at 101.325 kPa (Magnus form). Latent share on the hot day: $6.3 \times (0.0188 - 0.0083) \times 2501 \approx 165$ kW of 390 kW. On the humid night: $6.3 \times (0.0271 - 0.0083) \times 2501 \approx 296$ kW of 447 kW. Room exhaust at 24 °C, 50 % RH is about 48 kJ/kg. 6.3 kg/s uses about 1.15 kg/m³, the density of warm intake air.
+
+</details>
+
+**In one breath:** a FAHU's coil load is $\dot m\,\Delta h$, much of it water: about 390 kW on the hot day, about 450 kW on a humid coastal night, and under half with a good wheel.
 
 ## The order of the sections, and why
 
-The order is not habit; each position protects the next section or the people downstream.
+The order is not habit. Each position protects the next section, or the people downstream.
 
-- **Louvre and dampers first:** keep out weather and shut the unit off.
-- **Filters before the wheel and the coil:** dust on a wet coil or in a wheel's channels is hard to clean and costs pressure for years.
-- **Wheel before the coil:** pre-cool and pre-dry the air so the coil is smaller.
-- **Coil before the fan (draw-through)** or **after it (blow-through):** in a [[draw-through]] unit the fan pulls air through the coil, the coil section is under suction, and the fan's heat is added after the coil (it warms the supply air a little). In a [[blow-through]] unit the fan pushes air through the coil, the fan heat is removed by the coil, but the coil section is under positive pressure and the air after it is nearly saturated.
+- **Louvre and dampers first:** keep out weather; shut the unit off.
+- **Filters before the wheel and the coil:** dust on a wet coil or in a wheel is hard to clean, and costs pressure for years.
+- **Wheel before the coil:** it pre-cools and pre-dries the air, so the coil can be smaller.
+- **Coil before or after the fan:**
+  - [[Draw-through|draw-through]]: the fan pulls air through the coil. The coil section is under suction. The fan's heat is added after the coil.
+  - [[Blow-through|blow-through]]: the fan pushes air through the coil. The coil removes the fan heat. But the coil section is under pressure, and the air leaving it is nearly saturated.
 - **Silencer after the fan:** the noise starts at the fan.
-- **Fire damper at the outlet:** where the unit meets the duct that crosses a fire wall.
+- **Fire damper at the outlet:** where the duct crosses into the building's fire zones.
 
-Real units vary: a pre-cool coil before the wheel, a second filter after the coil in hygienic units, a reheat coil after the cooling coil for tight humidity control. Each chapter says where its part sits.
+Real units vary. Some have a pre-cool coil before the wheel, a second filter after the coil (hygienic units), or a reheat coil. Each chapter says where its part sits.
 
 ```ng-mnemonic
 id: ch01-draw-blow
@@ -188,19 +220,22 @@ prompt: In four lines, explain why the filters come before the wheel and the coi
 lines: 4
 ```
 
-**In one breath:** filters protect the wheel and the coil, the wheel shrinks the coil, the silencer follows the noise and the fire damper sits at the duct; draw-through puts the coil under suction and adds fan heat after it, blow-through pressurises the coil and removes the fan heat.
+**In one breath:** filters protect the wheel and coil, the wheel shrinks the coil, the silencer follows the noise and the fire damper sits at the duct; draw-through puts the coil under suction, blow-through puts it under pressure.
 
 ## Sizing the box: face velocity
 
-The cross-section of a unit is set by how fast air may cross its most demanding section. The [[face velocity]] is the airflow divided by the face area:
+How big is the box? It is set by how fast air may cross its most demanding section. The [[face velocity]] is airflow divided by face area:
 
 :::formula Face velocity
 $v = \dot V / A$
-
-Typical limits: about 2.5 m/s at a cooling coil before droplets are carried off (Ch 9); about 2.5–3.5 m/s at an enthalpy wheel's face. Check every section at the same airflow.
 :::
 
-For 5.5 m³/s a coil at 2.5 m/s needs a face of 2.2 m². But a wheel carries **both** air streams, each through half its face, so at about 3 m/s it needs about $2 \times 5.5 / 3 \approx 3.7$ m² of wheel, a diameter of about 2.2 m. In a FAHU with a wheel, the wheel usually sets the height and width of the whole unit; the coil then runs at a comfortable 1.5 m/s or so. These limits are *typical* selection rules from makers' software, not fixed standards; the selection printout (Ch 15) states the values used.
+Two rough limits guide the size:
+
+- a cooling coil: about **2.5 m/s**, before water droplets are carried off (Ch 9);
+- an enthalpy wheel: about **2.5–3.5 m/s** at its face.
+
+A coil at 2.5 m/s needs 2.2 m² for 5.5 m³/s. But a wheel carries **both** air streams, each through half its face. At 3 m/s it needs about $2 \times 5.5/3 \approx 3.7$ m²: a wheel about 2.2 m across. So in a FAHU with a wheel, the **wheel usually sets the box**. The coil then runs at an easy 1.5–2 m/s.
 
 ```ng-numerical
 id: ch01-num-face
@@ -217,18 +252,24 @@ step: $A = {{w}} \times {{hgt}} = {{w*hgt:2}}$ m²
 step: $v = {{V}} / {{w*hgt:2}} =$ **{{V/(w*hgt):2}} m/s**
 ```
 
-**In one breath:** face velocity is airflow over face area; keep the coil near or below about 2.5 m/s, remember the wheel carries two streams, and in a FAHU with a wheel the wheel usually sets the box.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The 2.5 m/s coil figure and the 2.5–3.5 m/s wheel figure are rules of thumb from makers' selection practice, not standards; Ch 9 gives sourced carryover limits (a coil maker's carryover charts; a hospital design guide that caps coils at 2.0 m/s). The selection printout (Ch 15) states the values actually used. A wheel's real open face is smaller than its circle because of the hub and frame.
+
+</details>
+
+**In one breath:** face velocity is airflow over face area; keep coils near or below about 2.5 m/s; a wheel carries two streams, so in a FAHU with a wheel the wheel usually sets the box.
 
 ## Reading a unit: the GA drawing and the section list
 
-Before any tender is priced, the maker's [[general arrangement drawing|general-arrangement-drawing]] (GA) and its section list tell you whether the unit fits the job. Read them in this order:
+Before a tender is priced, the maker's [[general arrangement drawing|general-arrangement-drawing]] (GA) and section list show whether the unit fits. Read them in this order:
 
-1. **Airflow and pressure:** design airflow, the [[external static pressure]] (ESP) the fan must give the ducts, and the internal losses the maker added (filters at mid-life or final pressure drop, wheel, coil wet, silencer).
-2. **Sections in order**, with each length; check them against the specification's list.
-3. **[[Handing|handing]]:** which side the coil connections, doors and drain sit on. Most makers define it looking in the direction of airflow, but not all do: check the drawing's own note.
-4. **Overall size and service space:** a coil or a wheel slides out sideways, so leave about the unit's width clear on the service side.
-5. **Split points and weights:** the unit ships in sections; each section's weight, length and lifting points go to the crane plan. A section wider or taller than about 2.3 m will not go through the door of a standard shipping container, and a high-cube container gives only about 2.6 m of door height (*typical* figures).
-6. **Connections:** chilled-water sizes, drain size and position, electrical supply, and the duct openings with their sizes.
+1. **Airflow and pressure.** The design airflow, and the [[external static pressure]] (ESP) the fan must give the ducts. Then the internal losses the maker added.
+2. **Sections in order,** each with its length. Check them against the specification.
+3. **[[Handing|handing]]:** which side the coil connections, doors and drain are on. Most makers define it looking in the direction of airflow. Not all do: read the drawing's own note.
+4. **Size and service space.** Coils and wheels slide out sideways. Leave about the unit's width clear on that side.
+5. **Split points and weights.** Each shipping section's weight, length and lifting points go to the crane plan. A container door is about 2.34 m wide and 2.29 m high (2.60 m in a high-cube). Bigger sections ship on a flat-rack.
+6. **Connections:** chilled water, drain, power, and the duct openings.
 
 ```ng-explain
 id: ch01-explain-ga
@@ -236,11 +277,35 @@ prompt: On paper, list six things you check on a FAHU's GA drawing before you ac
 lines: 5
 ```
 
-**In one breath:** read a GA for airflow and ESP, the sections in order, the handing (by the drawing's own definition), the service space, the split points and weights for shipping and lifting, and the connections.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Container door openings: Hapag-Lloyd's published 40' high-cube data give 2 340 mm wide × 2 597 mm high; iContainers, citing Hapag-Lloyd, gives 2 340 × 2 292 mm for standard 20' and 40' boxes. Actual boxes vary by maker; check with the forwarder.
+
+</details>
+
+**In one breath:** read a GA for airflow and ESP, the sections in order, the handing (by the drawing's own definition), the service space, the split points and weights, and the connections.
+
+## Site walk
+
+Stand beside any AHU or FAHU, with its drawing if you can get it. Photos stay on your phone.
+
+1. **Find the intake** and follow the air through the unit. Name each section as you pass its doors.
+2. **Find the coil connections.** Stand facing the airflow: are they on your left or right? That is the handing.
+3. **Find the drain** under the coil section. Is the unit draw-through (fan after the coil) or blow-through?
+4. **Find the service side.** Is there room to slide out the coil?
+5. **Find the name plate.** Note the airflow and the ESP.
+
+```ng-explain
+id: ch01-explain-walk
+prompt: After your walk, write on paper the unit's sections in airflow order, and its handing as you saw it.
+lines: 3
+```
+
+**In one breath:** at a real unit, walk the airflow, name each section, find the handing, the drain, the service space and the name plate.
 
 ## Project file: the coastal hospital FAHUs
 
-This is the project every chapter follows from tender to the first summer. **It is imagined, not a real job:** a 300-bed hospital on a Gulf coast, about 800 m from the sea. Four rooftop FAHUs, FAHU-01 to FAHU-04, each 5.5 m³/s of 100 % outdoor air, laid out as in the drawing above. Casing about 12 × 2.2 × 2.2 m. Summer design about 46 °C by day; humid nights about 34 °C with a dew point near 30 °C. Off-coil air about 12 °C.
+This project is **imagined, not a real job**. Every chapter follows it from tender to the first summer. A 300-bed hospital on a Gulf coast, about 800 m from the sea. Four rooftop FAHUs, FAHU-01 to FAHU-04, each moving 5.5 m³/s of 100 % outdoor air, laid out as in the drawing above. Casing about 12 × 2.2 × 2.2 m. Design: about 46 °C by day; humid nights about 34 °C with a dew point near 30 °C. Off-coil air about 12 °C.
 
 ```ng-steps
 id: ch01-project-stages
@@ -254,19 +319,22 @@ step: **Start-up and commissioning:** first run, tests and air balancing.
 step: **First summer:** the defects that show up in the first humid season.
 ```
 
-**1 · Tender: reading the schedule.** The equipment schedule (our own wording of a typical one) gives *airflow 5.5 m³/s, ESP 400 Pa, ambient 46 °C DB / 29.5 °C WB, off-coil 12.5 °C DB / 12 °C WB, heat recovery wheel ≥ 70 %, max height 2.4 m*. Check it before you price. 46 °C with a 29.5 °C wet bulb is a dew point near 24 °C: the hot-day case. The humid-night case is missing, and on this coast it is the bigger coil load (about 450 kW against 390 kW unrecovered). Raise a tender query: *should the coil also be checked at a humid design condition?* State in the compliance line which case you selected at. Next, the ESP: confirm it is **external** only, because some schedules include the unit's own losses and some do not, and a 300 Pa misunderstanding changes the fan and the motor.
+**1 · Tender.** The equipment schedule (our wording of a typical one) gives *airflow 5.5 m³/s, ESP 400 Pa, ambient 46 °C DB / 29.5 °C WB, off-coil 12.5 °C DB / 12 °C WB, heat recovery wheel ≥ 70 %, max height 2.4 m*. Check it before you price:
 
-**2 · Submittal.** The consultant returns the selection *Revise and resubmit*: the wheel's efficiency is stated at a balanced airflow, but the exhaust is only 80 % of the supply on this job. Resubmit the wheel selection at the real airflows (Ch 8), and the coil at both ambient cases.
+- 46 °C with a 29.5 °C wet bulb means a dew point near 24 °C: the hot-day case. **The humid-night case is missing.** On this coast it is the bigger load. Query: *should the coil also be checked at a humid design condition?*
+- Is the 400 Pa ESP **external only**? Some schedules include the unit's own losses. A 300 Pa misunderstanding changes the fan.
 
-**3 · Factory.** The production GA shows the coil connections on the left; the plant layout needs them on the right. It is a handing mistake, caught only because someone checked the GA against the roof plan by the airflow arrow. Fixed in the factory, it costs a drawing; found on the roof, it costs weeks.
+**2 · Submittal.** The consultant returns the selection: the wheel's efficiency is stated at balanced airflows, but the exhaust here is only 80 % of the supply. Re-select the wheel at the real airflows (Ch 8).
 
-**4 · Delivery and storage.** Each FAHU ships in four sections; the wheel section is 2.2 m high and goes on a flat-rack rather than inside a container. Check each section against the packing list and its weight against the crane plan.
+**3 · Factory.** The production GA shows the coil connections on the left. The plant layout needs them on the right. A handing mistake, caught by checking the GA against the roof plan by the airflow arrow. In the factory it costs a drawing; on the roof it costs weeks.
 
-**5 · Installation.** Sections are lifted onto the roof curb and joined: frames bolted, gaskets between sections, the wheel section's two halves sealed. The service side must keep about 2.2 m clear for coil and wheel withdrawal: on this roof a duct riser was planned there and must move.
+**4 · Delivery and storage.** Each FAHU ships in four sections. The wheel section is 2.2 m high and too wide for a container door, so it goes on a flat-rack.
 
-**6 · Start-up.** At commissioning the supply airflow is 12 % short. The duct system was built with more fittings than designed and the real ESP is higher. The fan speed is raised on the VFD, within the motor's margin (Ch 11).
+**5 · Installation.** Sections are lifted onto the roof curb and joined. The service side needs about 2.2 m clear for coil and wheel withdrawal. A duct riser was planned there and must move.
 
-**7 · First summer.** On humid nights the supply air leaves at 14 °C and wet, and the rooms feel clammy by morning. It is the tender's missing humid case: the coil and the chilled-water flow were sized for the hot afternoon only.
+**6 · Start-up.** The supply airflow is 12 % short. The ducts were built with more fittings than designed, so the real ESP is higher. The EC fans' speed is raised within their margin (Ch 11).
+
+**7 · First summer: the puzzle, solved.** The tender query about the humid case was never answered. So the coil and the chilled-water flow were selected for the hot afternoon only, at about 390 kW before the wheel. On a humid night the outdoor air holds about 104 kJ/kg, and the load before the wheel is about 450 kW. The coil runs out of capacity. The supply leaves at 14 °C and wet, and the wards get the water the coil could not remove. The fix is a coil and water flow checked at both design cases, and a dew-point control (Ch 9, Ch 14).
 
 ```ng-explain
 id: ch01-explain-project
@@ -274,4 +342,4 @@ prompt: On paper, write the tender query you would raise about this project's am
 lines: 4
 ```
 
-**In one breath:** read the schedule for what is missing (the humid case on a coast, whether ESP is external), check handing against the roof plan by the airflow arrow, plan sections, crane and service space, and expect the first-summer complaint to be wet air on humid nights if the coil was sized only for the hot day.
+**In one breath:** read the schedule for what is missing (the humid case, whether ESP is external), check handing against the roof plan, plan the splits and the service space; the clammy wards came from a coil sized for the hot day only.

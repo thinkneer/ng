@@ -1,23 +1,47 @@
 # Ch 2 · Frame and casing performance: EN 1886 classes
 
-Ch 3 and Ch 4 take the panel apart. This chapter is about everything that holds the panels together and keeps the air in: the frame and its corners, the base frame the unit stands on, the access doors and their gaskets, and the European standard that measures how well a whole casing does its job, **EN 1886**. When a specification says *D1, L1, F9, T2, TB2*, it is quoting EN 1886, and most arguments at tender and at the factory test are about what those letters really promise.
+The panels of an AHU need something to hold them, and something to keep the air in. This chapter covers that: the frame, the base frame, the doors and the gaskets. It also covers the European standard that tests a whole casing, **EN 1886**. When a specification says *D1, L1, F9, T2, TB2*, it is quoting that standard.
+
+:::tip Three big ideas
+1. **A casing leaks at its joints, not its panels.** Doors, gaskets, split joints and cable glands are where air, dust and water get through.
+2. **Pressure pushes hard on big surfaces.** At 1000 Pa a door carries the weight of about 110 kg. That decides which way it opens and how stiff the casing must be.
+3. **An EN 1886 class is a test result, not a promise.** Ask which edition, model box or real unit, and the measured value behind the letter.
+:::
 
 :::tip You need from earlier
-- Pressure as force per area, and a column of water as a pressure (HVAC Mastery Ch 5)
-- Beam bending and why stiffness depends on depth (Ch 3 of this book, sandwich panels)
-- Fan pressure: suction before the fan, positive pressure after it (HVAC Mastery Ch 28)
-- The thermal bridging factor $k_b$ and sweating (Ch 3 of this book)
+- Pressure in pascals and in mm of water (Ch 0, *What a fan does*)
+- Heat through a wall, and why a thermal bridge sweats (Ch 0, *Heat through a wall*)
+- Which sections sit before the fan, under suction, and which after it (Ch 1, *The order of the sections, and why*)
+- The hospital FAHUs and their sections (Ch 1, *Project file*)
 :::
+
+## The puzzle: dust behind new filters
+
+First summer at the coastal hospital, just after the shamal weeks. A technician opens the coil section of FAHU-02. The face of the cooling coil is grey with fine dust.
+
+The fine filters were changed six weeks ago. Their pressure gauge reads normal. But on the clean side of the filter bank, dark streaks run along the edges of the filter cells.
+
+```ng-explain
+id: ch02-guess
+prompt: Before reading on, write your guess on paper. How does dust reach the coil when the filters are new and their pressure drop is normal? What do the streaks at the cell edges tell you?
+lines: 3
+```
+
+Keep your guess. The project file at the end gives the answer.
+
+**In one breath:** a good filter is only as good as the seal round it; this chapter is about seals, joints and the tests that measure them.
 
 ## The frame: profiles, corners and frameless casings
 
-A modular AHU is built like a cage. Straight **frame profiles** run along every edge of each section, **corner pieces** join three profiles at each corner, and the panels fill the faces. Three builds are common:
+A modular AHU is built like a cage. Straight **frame profiles** run along every edge of each section. **Corner pieces** join three profiles at each corner. The panels fill the faces.
 
-- **Extruded aluminium profiles**, often with a nylon or polyamide **[[thermal break]]** splitting the profile into an outer and an inner half (Ch 3). Light, straight, and with the break they give the best TB classes.
-- **Galvanised steel profiles**, powder-painted. One maker's catalogue, for example, lists a 1 mm galvanised profile (Z225) with ABS plastic corners and a 2 mm galvanised base frame ([Carrier 39HQ catalogue, Alarko](https://www.carrier.com/commercial/en/kw/media/17.%20Alarko%2039HQ-en_86pages_apr23_tcm477-289083.pdf)). Stiff and cheap; without a break the profile is a straight heat path.
-- **Frameless** casings, where the panels themselves interlock and carry the load. Fewer metal paths through the casing, but the panel edges must do the frame's work.
+Three builds are common:
 
-Corner pieces are cast aluminium, nylon or ABS. On a coastal roof, check that every metal corner, screw and rivet is compatible with the skins (Ch 4): a carbon-steel rivet in an aluminium profile rusts within months.
+- **Aluminium profiles.** Often split into an outer and an inner half by a nylon or polyamide **[[thermal break]]**. Light and straight. With the break, they give the best thermal bridging classes.
+- **Galvanised steel profiles,** powder-painted. Stiff and cheap. Without a break, the profile is a straight path for heat.
+- **Frameless casings.** The panels interlock and carry the load themselves. Fewer metal paths through the casing, but the panel edges must do the frame's work.
+
+Corner pieces are cast aluminium, nylon or ABS plastic. On a coastal roof, every metal corner, screw and rivet must suit the skins (Ch 4). A carbon-steel rivet in an aluminium profile can rust within months.
 
 ```ng-explain
 id: ch02-explain-frame
@@ -25,19 +49,25 @@ prompt: In three lines, compare an aluminium thermal-break frame with a painted 
 lines: 3
 ```
 
-**In one breath:** the frame is a cage of profiles joined at corner pieces; aluminium with a thermal break gives the best thermal performance, painted steel is stiff and cheap, frameless designs let the panels carry the load, and every metal part must suit the site's corrosion class.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+One maker's catalogue shows the steel build: a 1 mm galvanised profile (Z225 zinc coating), polyester powder-painted, with shock-proof ABS corners and a 2 mm painted galvanised base frame ([Carrier 39HQ catalogue, Alarko](https://www.carrier.com/commercial/en/kw/media/17.%20Alarko%2039HQ-en_86pages_apr23_tcm477-289083.pdf)). The rust warning is the usual galvanic rule: the less noble metal corrodes when two metals touch in salty, wet air (Ch 4).
+
+</details>
+
+**In one breath:** the frame is a cage of profiles joined at corner pieces; aluminium with a thermal break is best for heat, painted steel is stiff and cheap, frameless designs let the panels carry the load, and every metal part must suit the coast.
 
 ## The base frame and what stands on it
 
-The unit sits on a **base frame**: galvanised steel channel or a welded section, with lifting lugs at the split points. Its height looks like a detail, but it decides whether the condensate trap fits under the drain connection.
+The unit sits on a **base frame**: galvanised steel channel, with lifting lugs at the split points. Its height looks like a detail. It decides whether the condensate trap fits under the drain.
 
-The drain of a coil section under suction must hold back the fan's suction with a column of water (Ch 10). A pressure difference $\Delta p$ holds up a water column of height
+A coil section under suction pulls on its drain. The trap must hold that suction back with a column of water (Ch 10). A pressure difference $\Delta p$ holds up a water column of height
 
 $$h = \frac{\Delta p}{\rho_w g}$$
 
-so 700 Pa of suction needs about 71 mm of water, **plus** a margin for the water that must stand on the outlet side. A 100 mm base frame cannot fit that trap below the pan: the unit then needs a plinth or a curb, and that must be in the tender. Base frame heights of about 60 to 160 mm are offered in one catalogue (Carrier 39HQ, above); taller frames and curbs are project options.
+So 700 Pa of suction needs about 71 mm of water. The trap needs more than that, because water must also stand on the outlet side. A 100 mm base frame cannot fit it below the pan. The unit then needs a plinth or a curb, and that must be in the tender.
 
-On the roof, the base frame must be **level** along its whole length. A frame that twists on an uneven curb racks the casing: doors stop closing, gaskets open, and drain pans tilt the wrong way.
+On the roof, the base frame must be **level** along its whole length. A frame that twists on an uneven curb racks the casing: it goes out of square. Doors stop closing, gaskets open, and drain pans tilt the wrong way.
 
 ```ng-numerical
 id: ch02-num-trap
@@ -52,11 +82,17 @@ step: $h = \dfrac{\Delta p}{\rho g} = \dfrac{ {{dp}} }{1000 \times 9.81}$ m
 step: $h =$ **{{dp/9.81:0}} mm** of water, before any margin
 ```
 
-**In one breath:** the base frame carries the unit and its lifting lugs, and its height (plus any plinth) must leave room for a trap that holds back the section's pressure, about 10 mm of water per 100 Pa; level it on the roof or the casing racks.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+$h = 700 / (1000 \times 9.81) = 0.071$ m. The same catalogue offers base frames of 62, 100 and 160 mm, and says a unit on the 62 mm frame needs a separate base at least 100 mm high under it for the trap ([Carrier 39HQ catalogue, Alarko](https://www.carrier.com/commercial/en/kw/media/17.%20Alarko%2039HQ-en_86pages_apr23_tcm477-289083.pdf)). Taller frames and curbs are project options. Ch 10 sizes the trap itself.
+
+</details>
+
+**In one breath:** the base frame carries the unit and its lifting lugs; its height, plus any plinth, must leave room for a trap that holds back the section's pressure, about 10 mm of water per 100 Pa; level it on the roof or the casing racks.
 
 ## Access doors, hinges and handles
 
-Every section that needs service has a door: filters, wheel, coil, fan, humidifier. A door is a panel that must open, so it is the casing's weakest point for leakage and thermal bridging.
+Every section that needs service has a door: filters, wheel, coil, fan, humidifier. A door is a panel that must open. So it is the casing's weakest point for leakage and for cold spots.
 
 <figure class="fig" id="ch02-door">
 <svg viewBox="0 0 360 215" role="img" aria-label="Front view of an AHU access door with hinges, handles, viewport and light, and a plan view showing an inward-opening door on a positive-pressure section" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
@@ -96,13 +132,19 @@ part: 112, 175 | Door gasket | EPDM or silicone; it sets the door's leakage and 
 part: 265, 122 | Inward-opening door | Pressure behind it pushes it shut; outward-opening doors here need a safety catch.
 ```
 
-**Which way should a door open?** The pressure difference across a door pushes on its whole area. A door of 0.6 × 1.8 m on a section at 1000 Pa carries
+**Which way should a door open?** The pressure difference pushes on the whole door. A door of 0.6 × 1.8 m on a section at 1000 Pa carries
 
 $$F = \Delta p \, A = 1000 \times 1.08 \approx 1080 \text{ N}$$
 
-the weight of about 110 kg. If that door opens **outward** on a positive-pressure section (after the fan), releasing the handle lets the air throw it open at whoever is standing there. So the rule is: on positive-pressure sections, doors open **inward**, or carry a two-stage safety catch; on suction sections, doors open **outward**, so the suction pulls them shut. Doors into the fan section get a guard or an interlock so nobody can reach a running impeller.
+That is the weight of about 110 kg. Suppose that door is after the fan, on positive pressure, and opens **outward**. Release the handle and the air throws it open at whoever is standing there.
 
-Other door details to read on the submittal: the hinge material (stainless or nylon on a coast), the number of handles (two or more on tall doors), lockable handles where the public can reach the unit, viewports and lights for filter and fan sections, and the door's own TB and leakage, because a door is usually the worst thermal bridge on the casing.
+So the rule is simple:
+
+- On **positive-pressure** sections (after the fan), doors open **inward**, or carry a two-stage safety catch.
+- On **suction** sections (before the fan), doors open **outward**, so the suction pulls them shut.
+- **Fan section** doors get a guard or an interlock, so nobody can reach a running impeller.
+
+Other door details to read on the submittal: hinge material (stainless or nylon on a coast), two or more handles on tall doors, lockable handles where the public can reach, viewports and lights for filter and fan sections. And the door's own thermal bridging: a door is usually the worst cold spot on the casing.
 
 ```ng-numerical
 id: ch02-num-door
@@ -128,17 +170,25 @@ meaning: Before the fan (suction) the door opens outward, so the suction pulls i
 prompt: On a positive-pressure section, should the access door open inward or outward?
 ```
 
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The force is our own computation: $1000 \times 0.6 \times 1.8 = 1080$ N, and $1080 / 9.81 \approx 110$ kg. The opening rule is our reasoning from that force. EN 1886 classes the casing, not the door direction; the specification or the maker sets it, so write it in the compliance line.
+
+</details>
+
 **In one breath:** doors are the casing's weak points; at 1000 Pa a full-height door carries about a kilonewton, so positive-pressure doors open inward or have a safety catch, suction doors open outward, and fan doors get guards or interlocks.
 
 ## Gaskets: where the leaks live
 
-Every joint in the casing (panel to frame, door to frame, section to section, pipe and cable through a panel) is sealed by a gasket. Common materials:
+Every joint in the casing is sealed by a gasket: panel to frame, door to frame, section to section, and every pipe and cable through a panel. Three materials are common:
 
-- **EPDM** rubber, solid or sponge: the general choice; good with ozone, UV and water.
-- **Silicone**: hygienic units and higher temperatures; easier to clean, dearer.
-- **PVC or PE foam tape**: cheap section joints; compresses for good and hardens with sun and heat.
+- **EPDM** rubber, solid or sponge. The general choice. Stands up to ozone, sunlight and water.
+- **Silicone.** For hygienic units and higher temperatures. Easier to clean, and dearer.
+- **PVC or PE foam tape.** Cheap, for section joints. It stays flat once squashed, and hardens in sun and heat.
 
-A gasket seals only while it is squeezed. Over the years it takes a **compression set** (it stays flat when released) and the joint opens. Doors, which are opened and shut, wear their gaskets first. On roofs, sun and heat age foam tapes fastest. That is why the casing's leakage class from a new test box is a best case, and why door gaskets belong on the maintenance list.
+A gasket seals only while it is squeezed. Over the years it takes a **[[compression set]]**: it stays flat when the load comes off, and the joint opens. Doors are opened and shut, so their gaskets wear first. On roofs, sun and heat age foam tape fastest.
+
+So a casing's leakage class, measured when new, is its best day. Door gaskets belong on the maintenance list.
 
 ```ng-explain
 id: ch02-explain-gasket
@@ -146,13 +196,29 @@ prompt: In three lines, explain why a casing that tested L1 when new may leak mu
 lines: 3
 ```
 
-**In one breath:** every joint is a gasket; EPDM is the general choice, silicone the hygienic one, foam tape the cheap one; gaskets seal only while squeezed and take a compression set, so doors and sun-exposed joints leak first.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The material notes are general rubber properties: EPDM is known for ozone and weather resistance, silicone for a wide temperature range. Compression set is a standard rubber property, tested for example under ISO 815. We give no lifetime in years: it depends on the compound, the squeeze and the sun, so ask the maker.
+
+</details>
+
+**In one breath:** every joint is a gasket; EPDM is the general choice, silicone the hygienic one, foam tape the cheap one; gaskets seal only while squeezed and take a set, so doors and sun-exposed joints leak first.
 
 ## EN 1886: how a casing is tested
 
-[[EN 1886]] is the European standard for the mechanical performance of AHU casings. It sets the test methods and the classes for **casing strength (D)**, **casing air leakage (L)**, **filter bypass leakage (F)**, **thermal transmittance (T, now U)** and **thermal bridging (TB)**, and it also covers acoustic insulation. The latest edition, **EN 1886:2025**, replaced the 2007 edition; the CEN foreword lists the main changes: leakage now tested at ±400 Pa, mechanical strength by declared pressure classes, a blanking plate for the bypass test, and new thermal classes **U1 to U3** replacing T1 to T5 ([EN 1886:2025 summary, iTeh](https://standards.iteh.ai/catalog/standards/sist/e8e31ccf-5b48-4b12-b93e-cd7561216aae/sist-en-1886-2025)).
+[[EN 1886]] is the European standard for the mechanical performance of AHU casings. It sets test methods and classes for five things:
 
-Tests are run on a **[[model box]]**, a standard-sized casing built with the range's panels, frame and door, so that ranges can be compared; some classes can also be measured on a **real unit**. A real unit has more doors, joints and penetrations, so its results can differ ([Swegon on casing classes](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate)). Data sheets often mark which one a class came from, (M) or (R). Third-party certification programmes such as Eurovent's test the model box of a range and publish the results.
+- **D:** casing strength (how far it bends under pressure);
+- **L:** air leaking through the casing;
+- **F:** air bypassing the filter;
+- **T** (from 2025, **U**): heat through the casing;
+- **TB:** thermal bridging, the coldest spot.
+
+It covers sound insulation too.
+
+The latest edition is **EN 1886:2025**. It replaced the 2007 edition. Leakage is now tested at ±400 Pa, and new heat classes **U1 to U3** replace the old T1 to T5.
+
+Tests run on a **[[model box]]**: a casing of set size, built with the range's panels, frame and door. That lets ranges be compared. Some classes can also be measured on a **real unit**. A real unit has more doors, joints and pipe and cable penetrations, so its results can differ. Data sheets often mark which one a class came from: (M) or (R).
 
 ```ng-fill
 id: ch02-fill-classes
@@ -173,17 +239,31 @@ meaning: **D** strength, **L** leakage, **F** filter bypass, **T** (now U) heat,
 prompt: Name the five casing classes of EN 1886.
 ```
 
-**In one breath:** EN 1886 tests a casing for strength, leakage, filter bypass, heat transfer and thermal bridging, on a model box (M) or a real unit (R); the 2025 edition changed the thermal classes to U1–U3 and the leakage test to ±400 Pa, so always ask which edition a certificate follows.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The 2025 changes are from the CEN foreword as summarised by iTeh: leakage at ±400 Pa, strength by declared pressure classes, a blanking plate for the bypass test, U1–U3 in place of T1–T5 ([EN 1886:2025 summary, iTeh](https://standards.iteh.ai/catalog/standards/sist/e8e31ccf-5b48-4b12-b93e-cd7561216aae/sist-en-1886-2025)). Model box and real unit: [Swegon on casing classes](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate). Third-party programmes such as Eurovent's test the model box of a range and publish the results.
+
+</details>
+
+**In one breath:** EN 1886 tests strength, leakage, filter bypass, heat and thermal bridging, on a model box (M) or a real unit (R); the 2025 edition moved to U1–U3 and a ±400 Pa leakage test, so always ask which edition a certificate follows.
 
 ## Casing strength: the D classes
 
-The strength test loads the casing with pressure and measures how far the panels and frame bow, as **relative deflection** in millimetres per metre of span. The classes, at 1000 Pa positive and negative: **D1 ≤ 4 mm/m, D2 ≤ 10 mm/m, D3 above 10 mm/m**; a separate test at the maximum declared pressure checks that nothing stays bent ([Swegon](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate)). Why it matters: a panel that bows opens its gaskets (leakage), cracks its sealant, and drums with the fan.
+The strength test puts the casing under pressure and measures how far it bows, in millimetres per metre of span. The classes:
 
-The physics is beam bending. For a uniformly loaded span, the mid-span deflection is
+- **D1:** up to 4 mm/m;
+- **D2:** up to 10 mm/m;
+- **D3:** more than 10 mm/m.
+
+Why it matters: a panel that bows opens its gaskets (leakage), cracks its sealant, and drums when the fan runs.
+
+The physics is beam bending. For a panel strip loaded evenly by pressure $p$ over a span $L$, the bow at mid-span is
 
 $$\delta = \frac{5\,p\,L^4}{384\,EI}$$
 
-per unit width, so at the same pressure and panel the deflection grows with the **fourth power** of the span, and deflection per metre with the **cube**. A panel that bows 3 mm over a 1.0 m span (3 mm/m, D1) bows about $3 \times 1.5^4 \approx 15$ mm over 1.5 m, about 10 mm/m: D2 at best. That is why large sections need intermediate posts, deeper panels or thicker skins, and why a D1 certificate from a small model box does not prove a 2.2 m-high wheel section.
+where $EI$ is the panel's bending stiffness. The span is raised to the **fourth power**. So deflection per metre grows with the **cube** of the span.
+
+Take a panel that bows 3 mm over 1.0 m: 3 mm/m, D1. Over 1.5 m it bows about $3 \times 1.5^4 \approx 15$ mm. That is about 10 mm/m: D2 at best. So large sections need posts, deeper panels or thicker skins. A D1 certificate from a small model box does not prove a 2.2 m-high wheel section.
 
 ```ng-numerical
 id: ch02-num-span
@@ -200,21 +280,35 @@ step: $\delta \propto L^4$: $\delta = {{d1}} \times {{L}}^4 = {{d:1}}$ mm
 step: Per metre: ${{d:1}} / {{L}} =$ **{{d/L:1}} mm/m**
 ```
 
-**In one breath:** D classes cap relative deflection at 1000 Pa (D1 ≤ 4, D2 ≤ 10 mm/m); deflection grows with the fourth power of span, so big sections need posts or deeper panels, and a small model box's D1 says little about a tall section.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+D-class limits as stated by [Swegon](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate): D1 under 4 mm/m, D2 up to 10 mm/m, D3 above. In the 2007 edition the test pressure was 1000 Pa; the 2025 edition tests at declared pressure classes (iTeh summary, above). The $5pL^4/384EI$ formula is the textbook result for a simply supported beam under an even load; a real panel is held on four edges, so treat the scaling as a guide, not a prediction.
+
+</details>
+
+**In one breath:** D classes cap how far the casing bows (D1 up to 4 mm/m, D2 up to 10); bow grows with the fourth power of span, so big sections need posts or deeper panels, and a small model box's D1 says little about a tall section.
 
 ## Leakage and filter bypass: L and F classes
 
-**Casing leakage** (Ch 3 did the load it causes) is measured in litres per second per square metre of casing. Under the 2007 edition: L1 0.15, L2 0.44, L3 1.32 L/s·m² at −400 Pa, and 0.22, 0.63, 1.90 at +700 Pa (as summarised in a [GCC maker's guide](https://klimarc.com/blog/decoding-eurovent-en-1886-ahu-classes.html), a marketing page, so check the standard); the 2025 edition tests at ±400 Pa. On the project casing of about 115 m², L2 is about 50 L/s, under 1 % of 5.5 m³/s. Small in volume, but *where* it leaks matters: on the suction side it pulls hot, humid, dusty air in after the filters; on the positive side it pushes cooled air out.
+**Casing leakage** is measured in litres per second per square metre of casing. Under the 2007 edition, at −400 Pa:
 
-**Filter bypass** is air that slips around the filter through gaps in its frame and seals, as a percentage of the airflow. The finer the filter, the less bypass the casing may allow: for F9 about 0.5 %, F8 1 %, F7 2 % (Swegon, above). The reason is simple arithmetic. If a fraction $k$ bypasses a filter of efficiency $\eta$, the effective efficiency is
+- **L1:** 0.15 L/s·m²;
+- **L2:** 0.44 L/s·m²;
+- **L3:** 1.32 L/s·m².
+
+The project casing is about 115 m². At L2 it leaks about 50 L/s: under 1 % of 5.5 m³/s. Small in volume. But *where* it leaks matters. On the suction side, it pulls hot, humid, dusty roof air in, after the filters. On the positive side, it pushes cooled air out.
+
+**[[Filter bypass|filter-bypass]]** is air that slips round the filter: through gaps between cells, frames and seals. It is given as a share of the airflow. The finer the filter, the less bypass is allowed: about 0.5 % for F9, 2 % for F7.
+
+The reason is simple. Say a fraction $k$ goes round a filter of efficiency $\eta$. Then
 
 :::formula Effective efficiency with bypass
 $\eta_{eff} = (1 - k)\,\eta$
 
-The penetration (what gets through) is $1 - \eta_{eff}$. Slip: treating a few per cent bypass as harmless on a fine filter.
+What gets through is $1 - \eta_{eff}$. Slip: treating a few per cent bypass as harmless on a fine filter.
 :::
 
-A 90 % filter with 2 % bypass passes 11.8 % of the dust instead of 10 %; with 6 % bypass it passes 15.4 %, half as much dust again. In a Gulf sandstorm that difference reaches the coil and the rooms.
+A 90 % filter with no bypass lets 10 % of the dust through. With 2 % bypass, 11.8 %. With 6 % bypass, 15.4 %: half as much dust again. In a Gulf sandstorm, that extra dust lands on the coil.
 
 ```ng-numerical
 id: ch02-num-bypass
@@ -230,11 +324,21 @@ step: $\eta_{eff} = (1 - {{k}}/100) \times {{eta}}$
 step: $\eta_{eff} =$ **{{(1 - k/100)*eta:1}} %**
 ```
 
-**In one breath:** L classes cap casing leakage per m² (L1 0.15 L/s·m² at −400 Pa), and leaks on the suction side bring dirty, humid air in after the filters; F classes cap filter bypass (F9 about 0.5 %), because $\eta_{eff} = (1-k)\eta$ and a few per cent bypass ruins a fine filter.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+L1–L3 values (and 0.22, 0.63, 1.90 L/s·m² at +700 Pa) are the 2007 edition's figures, as summarised in a [GCC maker's guide](https://klimarc.com/blog/decoding-eurovent-en-1886-ahu-classes.html), a marketing page; the 2025 edition tests at ±400 Pa. Bypass: [Swegon](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate) gives F9 below 0.54 % and F7 up to 2 % of nominal flow. Our arithmetic: $115 \times 0.44 \approx 50$ L/s; $0.98 \times 0.90 = 0.882$; $0.94 \times 0.90 = 0.846$.
+
+</details>
+
+**In one breath:** L classes cap casing leakage per m², and leaks on the suction side bring dirty, humid air in after the filters; F classes cap filter bypass (about 0.5 % for F9), because $\eta_{eff} = (1-k)\eta$ and a few per cent bypass spoils a fine filter.
 
 ## Heat and cold spots: T, U and TB classes
 
-Ch 3 worked through the T and TB classes. Two points belong here. First, the 2007 T classes (T1 ≤ 0.5, T2 ≤ 1.0, T3 ≤ 1.4 W/m²K, and so on) and the 2025 U classes do not map one to one. One maker's summary gives U1 as "up to 1 W/m²K" and U3 as above 1.8 (Swegon, above): if that holds, a casing that was T1 and one that was T2 can both be U1, so a U class alone no longer tells you whether you have 0.4 or 0.9 W/m²K. Ask for the **measured value**, not just the class. Second, TB is unchanged in idea: the coldest outside spot, usually at a door or a corner, decides whether the casing sweats (Ch 3).
+Ch 3 works through heat and cold spots in detail. Two points belong here.
+
+**First, the new U classes are broader.** The 2007 T classes were T1 up to 0.5 W/m²K, T2 up to 1.0, T3 up to 1.4, and so on. One maker's summary of the 2025 classes gives U1 as "up to 1 W/m²K". If so, a casing that was T1 and one that was T2 can both be U1. A U class alone no longer tells you whether you have 0.4 or 0.9 W/m²K. Ask for the **measured value**, not just the class.
+
+**Second, TB has not changed in idea.** It rates the coldest outside spot, usually at a door or a corner. That spot decides whether the casing sweats on a humid night (Ch 0, *Heat through a wall*).
 
 ```ng-explain
 id: ch02-explain-tu
@@ -242,7 +346,31 @@ prompt: A specification asks for "T2 to EN 1886"; the maker's certificate, under
 lines: 3
 ```
 
-**In one breath:** the 2025 U classes are broader than the old T classes, so ask for the measured casing U and the certified $k_b$, not just the letters.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+T1–T5 limits are from the 2007 edition (T1 ≤ 0.5, T2 ≤ 1.0, T3 ≤ 1.4, T4 ≤ 2.0 W/m²K, T5 no limit). The U-class wording is from [Swegon](https://blog.swegon.com/en/why-the-casing-of-air-handling-units-is-critical-for-a-healthy-indoor-climate): U1 up to 1 W/m²K, U3 above 1.8 W/m²K. We have not read the 2025 text itself, which is why the line above says "if so".
+
+</details>
+
+**In one breath:** the 2025 U classes are broader than the old T classes, so ask for the measured casing U and the certified thermal bridging factor, not just the letters.
+
+## Site walk
+
+Stand beside any AHU or FAHU. Photos stay on your phone.
+
+1. **Find a frame profile** at a corner. Aluminium or painted steel? Is there a plastic strip (a thermal break) between inside and outside?
+2. **Open a door** on each side of the fan. Which way does each open? Is there a safety catch on the one after the fan?
+3. **Press a door gasket** with your thumb. Does it spring back, or stay flat and hard?
+4. **Find the filter bank** and look at the clean side. Are there dark streaks at the cell edges? Is every cell sealed and clamped?
+5. **Find the base frame** and the trap. Is the frame level? Is the trap taller than the pan's drain height allows?
+
+```ng-explain
+id: ch02-explain-walk
+prompt: After your walk, write on paper the weakest joint you found on that casing, and what you would check or replace first.
+lines: 3
+```
+
+**In one breath:** at a real unit, look at the frame, the door directions, the gaskets, the clean side of the filters and the base frame: that is where a casing shows its age.
 
 ## Project file: the coastal hospital FAHUs
 
@@ -250,27 +378,31 @@ The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s each, about 800 m fr
 
 **1 · Tender: reading the specification.** The casing clause (our wording of a typical one) says: *casing to EN 1886, D1, L1, F9, T2, TB2, Eurovent certified; all doors hinged, with viewports and lights*. Four traps:
 
-- It does not say **model box or real unit**. L1 on a model box is common; L1 on a real two-deck unit with a wheel, many doors and pipe penetrations is much harder. Query it; price the real-unit test separately if asked.
-- It quotes 2007 classes (T2) while the maker's latest certificate may be in 2025 classes (U1). State both in the compliance line, with the measured U.
-- "All doors hinged" does not say which way they open. The doors after the fan are on positive pressure: state *inward opening or with safety catch*.
-- D1 is certified on the model box; the 2.2 m wheel section is taller than the box. Say how that section is stiffened.
+- It does not say **model box or real unit**. L1 on a model box is common. L1 on a real two-deck unit, with a wheel, many doors and pipe penetrations, is much harder. Query it, and price a real-unit test separately if asked.
+- It quotes 2007 classes (T2), while the maker's certificate may be in 2025 classes (U1). State both in the compliance line, with the measured U.
+- "All doors hinged" does not say which way they open. Doors after the fan are on positive pressure: state *inward opening or with safety catch*.
+- F9 is a bypass class for the maker's own filter frame **with the maker's filters and seals**. Write the filter cell size and gasket into the O&M manual, so later replacements match.
 
-**2 · Submittal.** The consultant asks for the Eurovent certificate. It is for the maker's range with 50 mm panels; the offer is 50 mm, so it applies, but the wheel section is a "special" outside the certified range. The submittal must say so and show how that section is built.
+**2 · Submittal.** The consultant asks for the Eurovent certificate. It covers the maker's range with 50 mm panels; the offer is 50 mm, so it applies. But the 2.2 m wheel section is taller than the certified range. The submittal says so and shows how that section is stiffened (D class).
 
-**3 · Factory.** The consultant witnesses a leakage test on FAHU-01 at −400 Pa. L1 allows $0.15 \times 115 \approx 17$ L/s. The unit leaks 26 L/s. A smoke test finds the leaks at the wheel section's split joint and at two cable glands. They are resealed and the unit retests at 15 L/s. A real-unit test finds what a model box never will.
+**3 · Factory.** The consultant witnesses a leakage test on FAHU-01 at −400 Pa. L1 allows $0.15 \times 115 \approx 17$ L/s. The unit leaks 26 L/s. A smoke test finds the leaks at the wheel section's split joint and at two cable glands. They are resealed; the retest gives 15 L/s. A real-unit test finds what a model box never will.
 
-**4 · Delivery and storage.** One base frame is bent by a forklift at a lifting point. A bent base frame racks the section; it is straightened or replaced before lifting, not shimmed on the roof.
+**4 · Delivery and storage.** A forklift bends one base frame at a lifting point. A bent base frame racks the section. It is straightened or replaced before lifting, not shimmed on the roof.
 
-**5 · Installation.** The roof curb is out of level by 15 mm over 12 m. Bolted down like that, two doors on the coil section will not close and seal. Shim the base frame level along its length, then join the sections with new section gaskets and draw the bolts up evenly.
+**5 · Installation.** The roof curb is 15 mm out of level over 12 m. Bolted down like that, two coil-section doors would not close and seal. The base frame is shimmed level along its length. Sections are joined with new gaskets, and the bolts drawn up evenly.
 
-**6 · Start-up.** During commissioning a technician unlatches a door just after the fan; it is an outward-opening door with a single-stage latch and it swings open hard. Every positive-pressure door gets a two-stage safety catch, and the fan section door an isolator and a warning label.
+**6 · Start-up.** A technician unlatches a door just after the fan. It opens outward, with a single-stage latch, and swings open hard. Every positive-pressure door gets a two-stage safety catch. The fan door gets an isolator and a warning label.
 
-**7 · First summer.** In the humid nights, water runs down from the edges of the coil-section doors, not from the panels. Doors are the worst thermal bridges (Ch 3), and their gaskets have already taken a set in the sun. Replace the gaskets, check the door $k_b$ on the certificate, and add door seals to the planned maintenance.
+**7 · First summer: the puzzle, solved.** At the first filter change after handover, FAHU-02 got fine-filter cells from a local supplier. Same nominal size, but a few millimetres smaller, and with no gasket. The frame's clamps were made to press on a gasketed cell. So air went round every cell. The dark streaks at the edges are the dust that air carried.
+
+How much does it matter? If about 5 % of the air goes round a 90 % filter, $\eta_{eff} = 0.95 \times 0.90 = 0.855$. What gets through rises from 10 % to 14.5 %: nearly half as much dust again. That is a guess at the bypass, not a measurement. The pressure gauge cannot see it: air going round the filter makes the pressure drop *lower*, not higher.
+
+The fix: cells to the maker's frame size, with gaskets, clamped and checked with a torch from the clean side. The coil is cleaned. The filter specification goes into the O&M manual, as the tender line said it should.
 
 ```ng-explain
 id: ch02-explain-project
-prompt: On paper, write the compliance line you would put against this project's casing clause (EN 1886 D1, L1, F9, T2, TB2, Eurovent; hinged doors), covering model box vs real unit, the 2025 classes and the door opening direction.
+prompt: On paper, write the compliance line you would put against this project's casing clause (EN 1886 D1, L1, F9, T2, TB2, Eurovent; hinged doors), covering model box vs real unit, the 2025 classes, the door opening direction and replacement filters.
 lines: 5
 ```
 
-**In one breath:** a casing clause must say model box or real unit, which edition, and which way doors open; a real-unit leakage test finds the split joints and glands a model box hides; level the base frame before joining sections, put safety catches on positive-pressure doors, and expect door edges and gaskets to fail first.
+**In one breath:** a casing clause must say model box or real unit, which edition, which way doors open, and which filters keep the F class; a real-unit leak test finds the joints a model box hides, and the dusty coil came from filter cells that did not seal.
