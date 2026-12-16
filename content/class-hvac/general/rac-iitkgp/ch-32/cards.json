@@ -1,0 +1,66 @@
+[
+  {
+    "id": "solar-constant",
+    "kind": "compare",
+    "title": "Solar constant",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Solar constant\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">1370 W/m²</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">solar constant</text></g></svg>",
+    "back": "Solar flux outside the atmosphere on a surface normal to the sun's rays.",
+    "stars": 3
+  },
+  {
+    "id": "direct-diffuse",
+    "kind": "compare",
+    "title": "Components of solar radiation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Components of solar radiation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">Direct · diffuse · reflected</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">three parts</text></g></svg>",
+    "back": "Beam radiation from the sun, diffuse from the sky, and reflected from the ground.",
+    "stars": 3
+  },
+  {
+    "id": "declination",
+    "kind": "compare",
+    "title": "Declination angle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Declination angle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">±23.5°</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">declination</text></g></svg>",
+    "back": "Angle between the sun's rays and the equatorial plane; +23.5° on 21 June, −23.5° on 21 December.",
+    "stars": 2
+  },
+  {
+    "id": "hour-angle",
+    "kind": "compare",
+    "title": "Hour angle",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Hour angle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">15° per hour</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">hour angle</text></g></svg>",
+    "back": "Zero at solar noon, changing 15° for each hour away from it.",
+    "stars": 2
+  },
+  {
+    "id": "altitude-azimuth",
+    "kind": "compare",
+    "title": "Solar altitude and azimuth",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Solar altitude and azimuth\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Altitude · azimuth</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">sun's position</text></g></svg>",
+    "back": "They fix the sun's position in the sky for any place and time.",
+    "stars": 2
+  },
+  {
+    "id": "incidence",
+    "kind": "compare",
+    "title": "Angle of incidence",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Angle of incidence\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Angle of incidence</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">θ between ray and normal</text></g></svg>",
+    "back": "Direct radiation on a surface is I_DN cos θ.",
+    "stars": 3
+  },
+  {
+    "id": "solar-time",
+    "kind": "compare",
+    "title": "Solar time",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Solar time\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Solar time</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">from local time</text></g></svg>",
+    "back": "Corrected from local standard time using longitude and the equation of time.",
+    "stars": 2
+  },
+  {
+    "id": "clouds",
+    "kind": "compare",
+    "title": "Effect of clouds",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of clouds\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Clouds</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">cut direct radiation</text></g></svg>",
+    "back": "Clouds reduce direct radiation and change the share of diffuse radiation.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ventilation-cooling",
+    "kind": "compare",
+    "title": "Ventilation for cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ventilation for cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Ventilation for cooling</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">air movement, not refrigeration</text></g></svg>",
+    "back": "Air movement and outdoor air can give comfort without refrigeration in suitable climates.",
+    "stars": 3
+  },
+  {
+    "id": "natural-mech",
+    "kind": "compare",
+    "title": "Natural vs mechanical ventilation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Natural vs mechanical ventilation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Natural · mechanical</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two ways</text></g></svg>",
+    "back": "Natural ventilation uses wind and buoyancy; mechanical uses fans.",
+    "stars": 3
+  },
+  {
+    "id": "wind",
+    "kind": "compare",
+    "title": "Wind-driven ventilation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Wind-driven ventilation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Wind effect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">pressure on facades</text></g></svg>",
+    "back": "Wind creates positive pressure on the windward side and suction on the leeward side.",
+    "stars": 3
+  },
+  {
+    "id": "stack",
+    "kind": "compare",
+    "title": "Stack effect",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Stack effect\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Stack effect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">warm air rises</text></g></svg>",
+    "back": "Indoor–outdoor temperature difference drives air in low and out high.",
+    "stars": 3
+  },
+  {
+    "id": "combined",
+    "kind": "compare",
+    "title": "Combined effect",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Combined effect\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Wind + stack</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">combined effect</text></g></svg>",
+    "back": "Wind and stack effects act together; their flows do not simply add.",
+    "stars": 2
+  },
+  {
+    "id": "openings",
+    "kind": "compare",
+    "title": "Guidelines for natural ventilation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Guidelines for natural ventilation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Inlets low, outlets high</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">guideline</text></g></svg>",
+    "back": "Place openings to use prevailing winds and buoyancy, with cross ventilation.",
+    "stars": 2
+  },
+  {
+    "id": "fans",
+    "kind": "compare",
+    "title": "Electric fans",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Electric fans\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Ceiling and pedestal fans</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">raise air speed</text></g></svg>",
+    "back": "Fans raise air speed at the body, extending the comfortable temperature range.",
+    "stars": 2
+  },
+  {
+    "id": "interior",
+    "kind": "compare",
+    "title": "Interior air movement",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Interior air movement\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Interior air movement</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">set by openings</text></g></svg>",
+    "back": "Size and position of openings decide the air speed and path inside.",
+    "stars": 2
+  }
+]

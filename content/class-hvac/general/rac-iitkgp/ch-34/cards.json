@@ -1,0 +1,72 @@
+[
+  {
+    "id": "u-value",
+    "kind": "formula",
+    "title": "Overall heat transfer coefficient",
+    "tex": "\\dfrac{1}{U}=\\dfrac{1}{h_i}+\\sum\\dfrac{L}{k}+\\dfrac{1}{h_o}",
+    "legend": [
+      "h_i, h_o = surface conductances"
+    ],
+    "back": "Resistances of the films and layers add in series.",
+    "stars": 3
+  },
+  {
+    "id": "steady-q",
+    "kind": "formula",
+    "title": "Steady heat transfer through a wall",
+    "tex": "Q=U\\,A\\,(t_o-t_i)",
+    "legend": [
+      "A = wall area"
+    ],
+    "back": "Valid when temperatures stay constant.",
+    "stars": 3
+  },
+  {
+    "id": "sol-air",
+    "kind": "compare",
+    "title": "Sol-air temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Sol-air temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Sol-air temperature</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">radiation as a temperature</text></g></svg>",
+    "back": "An outdoor temperature that gives the same heat flow as the actual air temperature plus solar radiation.",
+    "stars": 3
+  },
+  {
+    "id": "time-lag",
+    "kind": "compare",
+    "title": "Time lag",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Time lag\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Time lag</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">delay of the peak</text></g></svg>",
+    "back": "Heavy walls delay the peak heat flow into the room by hours.",
+    "stars": 3
+  },
+  {
+    "id": "decrement",
+    "kind": "compare",
+    "title": "Decrement factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Decrement factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Decrement factor</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">damping of the swing</text></g></svg>",
+    "back": "Ratio by which the wall damps the amplitude of the heat flow swing.",
+    "stars": 2
+  },
+  {
+    "id": "cltd",
+    "kind": "compare",
+    "title": "CLTD method",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"CLTD method\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">CLTD</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">cooling load temperature difference</text></g></svg>",
+    "back": "A temperature difference that, multiplied by U and A, gives the cooling load from walls and roofs.",
+    "stars": 3
+  },
+  {
+    "id": "air-space",
+    "kind": "compare",
+    "title": "Air spaces in walls",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Air spaces in walls\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Air spaces</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">add resistance</text></g></svg>",
+    "back": "Their conductance depends on width, direction of heat flow and surface emissivity.",
+    "stars": 2
+  },
+  {
+    "id": "unsteady",
+    "kind": "compare",
+    "title": "Why walls are unsteady",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why walls are unsteady\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Unsteady</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">sun and outdoor swing</text></g></svg>",
+    "back": "Solar radiation and outdoor temperature vary through the day, so heat flow through walls is periodic.",
+    "stars": 2
+  }
+]

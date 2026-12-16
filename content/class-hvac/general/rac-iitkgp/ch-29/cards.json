@@ -1,0 +1,66 @@
+[
+  {
+    "id": "comfort-def",
+    "kind": "compare",
+    "title": "Thermal comfort",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Thermal comfort\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Comfort</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">mind satisfied with surroundings</text></g></svg>",
+    "back": "The condition of mind that expresses satisfaction with the thermal environment.",
+    "stars": 3
+  },
+  {
+    "id": "heat-balance",
+    "kind": "compare",
+    "title": "Heat balance of a human body",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Heat balance of a human body\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Generation = loss</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">human heat balance</text></g></svg>",
+    "back": "Metabolic heat minus work equals heat lost by convection, radiation, evaporation and breathing.",
+    "stars": 3
+  },
+  {
+    "id": "met",
+    "kind": "compare",
+    "title": "Metabolic rate unit",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Metabolic rate unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">1 met</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">≈ 58 W/m², sedentary</text></g></svg>",
+    "back": "One met is the metabolic rate per unit body area of a sedentary person, about 58 W/m².",
+    "stars": 2
+  },
+  {
+    "id": "clo",
+    "kind": "compare",
+    "title": "Clothing insulation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Clothing insulation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Clothing</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">insulation in clo</text></g></svg>",
+    "back": "Clothing resistance is measured in clo; it shifts the comfortable temperature.",
+    "stars": 2
+  },
+  {
+    "id": "factors",
+    "kind": "compare",
+    "title": "Factors affecting comfort",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Factors affecting comfort\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">DBT · humidity · air speed · MRT</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">plus activity and clothing</text></g></svg>",
+    "back": "Air temperature, humidity, air velocity, surface temperatures, activity and clothing.",
+    "stars": 3
+  },
+  {
+    "id": "et",
+    "kind": "compare",
+    "title": "Effective temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effective temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">Effective temperature</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">DBT + humidity in one</text></g></svg>",
+    "back": "Combines dry-bulb temperature and humidity into one index.",
+    "stars": 2
+  },
+  {
+    "id": "pmv-ppd",
+    "kind": "compare",
+    "title": "PMV and PPD",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"PMV and PPD\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">PMV · PPD</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">vote and dissatisfied</text></g></svg>",
+    "back": "Predicted Mean Vote on a −3 to +3 scale; PPD is the percentage expected to be dissatisfied.",
+    "stars": 2
+  },
+  {
+    "id": "outside-design",
+    "kind": "compare",
+    "title": "Outside design conditions",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Outside design conditions\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Outside design conditions</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">not the extreme</text></g></svg>",
+    "back": "Chosen so the system meets the load for all but a small fraction of hours; extremes oversize the plant.",
+    "stars": 2
+  }
+]

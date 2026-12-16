@@ -1,0 +1,70 @@
+[
+  {
+    "id": "rshf",
+    "kind": "compare",
+    "title": "Room sensible heat factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Room sensible heat factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">RSHF line</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">through the room state</text></g></svg>",
+    "back": "Supply states that can meet the room loads lie on the RSHF line through the room state.",
+    "stars": 3
+  },
+  {
+    "id": "ohs",
+    "kind": "compare",
+    "title": "Ventilation air",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ventilation air\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Outdoor air</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">for ventilation adds load</text></g></svg>",
+    "back": "Mixing outdoor air with return air raises the coil load beyond the room load.",
+    "stars": 3
+  },
+  {
+    "id": "cshf",
+    "kind": "compare",
+    "title": "Coil sensible heat factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Coil sensible heat factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">CSHF</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">coil sensible heat factor</text></g></svg>",
+    "back": "Ratio of sensible to total load on the cooling coil, including the outdoor air.",
+    "stars": 2
+  },
+  {
+    "id": "adp",
+    "kind": "compare",
+    "title": "Apparatus dew point",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Apparatus dew point\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">ADP</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">apparatus dew point</text></g></svg>",
+    "back": "Effective coil surface temperature; with zero by-pass, air leaves the coil at the ADP.",
+    "stars": 3
+  },
+  {
+    "id": "bypass-real",
+    "kind": "compare",
+    "title": "Effect of by-pass factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of by-pass factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Non-zero by-pass</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">real coils</text></g></svg>",
+    "back": "With a by-pass factor the coil exit lies between the coil inlet state and the ADP.",
+    "stars": 2
+  },
+  {
+    "id": "supply-flow",
+    "kind": "formula",
+    "title": "Supply air flow from sensible load",
+    "tex": "\\dot m_s=\\dfrac{Q_{s,r}}{c_{pm}(t_i-t_s)}",
+    "legend": [
+      "t_i = room DBT",
+      "t_s = supply DBT"
+    ],
+    "back": "The supply temperature sets how much air is needed.",
+    "stars": 3
+  },
+  {
+    "id": "reheat",
+    "kind": "compare",
+    "title": "Reheat",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Reheat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Reheat</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">when RSHF is low</text></g></svg>",
+    "back": "If the RSHF line does not meet the saturation curve, air is over-cooled and reheated.",
+    "stars": 2
+  },
+  {
+    "id": "supply-guideline",
+    "kind": "compare",
+    "title": "Choosing the supply state",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Choosing the supply state\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Supply temperature</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">set by draft and dew point</text></g></svg>",
+    "back": "Too cold supply causes drafts; the coil ADP must still remove the latent load.",
+    "stars": 2
+  }
+]

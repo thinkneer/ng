@@ -1,0 +1,74 @@
+[
+  {
+    "id": "transmission",
+    "kind": "compare",
+    "title": "Transmission of air",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Transmission of air\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Fans + ducts</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">move the air</text></g></svg>",
+    "back": "Air is moved from the plant to the spaces by fans through ducts.",
+    "stars": 3
+  },
+  {
+    "id": "total-pressure",
+    "kind": "compare",
+    "title": "Total pressure",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Total pressure\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Static + velocity</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">total pressure</text></g></svg>",
+    "back": "Total pressure is the sum of static pressure and velocity pressure.",
+    "stars": 3
+  },
+  {
+    "id": "vp",
+    "kind": "formula",
+    "title": "Velocity pressure",
+    "tex": "p_v=\\dfrac{\\rho V^{2}}{2}",
+    "legend": [
+      "ρ = air density",
+      "V = mean velocity"
+    ],
+    "back": "Velocity pressure of the air stream.",
+    "stars": 3
+  },
+  {
+    "id": "darcy",
+    "kind": "formula",
+    "title": "Frictional pressure drop",
+    "tex": "\\Delta p_f=f\\,\\dfrac{L}{D}\\,\\dfrac{\\rho V^{2}}{2}",
+    "legend": [
+      "f = friction factor",
+      "D = diameter"
+    ],
+    "back": "Darcy–Weisbach equation for straight ducts.",
+    "stars": 3
+  },
+  {
+    "id": "equivalent-d",
+    "kind": "compare",
+    "title": "Equivalent diameter",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Equivalent diameter\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Equivalent diameter</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">for rectangular ducts</text></g></svg>",
+    "back": "A circular duct with the same friction loss and flow as the rectangular duct.",
+    "stars": 2
+  },
+  {
+    "id": "dynamic-losses",
+    "kind": "compare",
+    "title": "Dynamic losses",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dynamic losses\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Fittings</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">dynamic losses</text></g></svg>",
+    "back": "Bends, enlargements, contractions and branches cause losses proportional to velocity pressure.",
+    "stars": 3
+  },
+  {
+    "id": "static-regain",
+    "kind": "compare",
+    "title": "Static regain",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Static regain\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Static regain</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">velocity → static</text></g></svg>",
+    "back": "Static pressure rises when velocity falls at an enlargement.",
+    "stars": 2
+  },
+  {
+    "id": "roughness",
+    "kind": "compare",
+    "title": "Duct materials",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Duct materials\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Duct roughness</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">raises friction</text></g></svg>",
+    "back": "Rougher materials raise the friction factor.",
+    "stars": 2
+  }
+]
