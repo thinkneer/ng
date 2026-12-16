@@ -1,0 +1,747 @@
+[
+ {
+  "id": "hv-ahu-12-q01",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A splitter silencer is usually weakest in which bands?",
+  "options": [
+   "63 and 125 Hz",
+   "1000 and 2000 Hz",
+   "only 8000 Hz",
+   "it is the same in all bands"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Long waves need thick absorbent."
+ },
+ {
+  "id": "hv-ahu-12-q02",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "With 100 mm splitters and 50 mm airways, the airway velocity is about:",
+  "options": [
+   "the face velocity",
+   "1.5 × face velocity",
+   "2 × face velocity",
+   "3 × face velocity"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** (100 + 50)/50 = 3."
+ },
+ {
+  "id": "hv-ahu-12-q03",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Low-pressure mercury germicidal lamps emit mainly at:",
+  "options": [
+   "185 nm",
+   "254 nm",
+   "365 nm",
+   "405 nm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 254 nm."
+ },
+ {
+  "id": "hv-ahu-12-q04",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which humidifier adds water with almost no change in dry-bulb temperature?",
+  "options": [
+   "Evaporative pads",
+   "Spray mist",
+   "Steam",
+   "Wetted wheel"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Steam."
+ },
+ {
+  "id": "hv-ahu-12-q05",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A silencer chosen only by its dB(A) reduction can leave a rooftop fan's hum in the wards.<br>**Reason (R):** Fan blade-pass tones often sit in the low bands where silencers are weakest.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-12-q06",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** UV-C lamps on a FAHU coil mainly disinfect the moving air.<br>**Reason (R):** The coil surface is irradiated continuously while air passes in a fraction of a second.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: they mainly treat surfaces; R is true."
+ },
+ {
+  "id": "hv-ahu-12-q07",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "Find the wavelength of sound at 125 Hz (c = 343 m/s) and compare it with a 100 mm splitter.",
+  "hint": "λ = c/f.",
+  "model_answer": "**Approach:** definition.\n\n$$\\lambda = 343 / 125 \\approx 2.74 \\text{ m}$$\n\n$$\\boxed{\\lambda \\approx 2.7 \\text{ m}: \\text{ the pod is under 4 \\% of it}}$$\n\n**Where people slip:** using 340 m/s and 125 kHz.\n\n:::tip A complete answer shows\n- wavelength\n- comparison\n:::",
+  "scheme": [
+   {
+    "step": "2.74 m",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q08",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A silencer face runs at 2.0 m/s with 200 mm splitters and 100 mm airways. Find the airway velocity.",
+  "hint": "(s + a)/a.",
+  "model_answer": "**Approach:** continuity.\n\n$$v = 2.0 \\times \\frac{300}{100}$$\n\n$$\\boxed{v_{airway} = 6.0 \\text{ m/s}}$$\n\n**Where people slip:** using the face velocity for pressure drop.\n\n:::tip A complete answer shows\n- ratio\n- velocity\n:::",
+  "scheme": [
+   {
+    "step": "Ratio 3",
+    "marks": 1
+   },
+   {
+    "step": "6.0 m/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q09",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In the 125 Hz band the fan's outlet sound power is 88 dB and the consultant allows 76 dB into the duct. What insertion loss is needed, and does a silencer giving 11 dB in that band pass?",
+  "hint": "Subtract.",
+  "model_answer": "**Approach:** band arithmetic.\n\n$$IL = 88 - 76 = 12 \\text{ dB}$$\n\n$$\\boxed{12 \\text{ dB needed: } 11 \\text{ dB fails}}$$\n\n**Where people slip:** checking only the bands where the silencer is strong.\n\n:::tip A complete answer shows\n- IL needed\n- verdict\n:::",
+  "scheme": [
+   {
+    "step": "12 dB",
+    "marks": 1
+   },
+   {
+    "step": "Fails",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q10",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "An AHU supplies 2.0 kg/s; the humidity ratio must rise from 4.0 to 6.0 g/kg. Find the steam rate.",
+  "hint": "Mass balance.",
+  "model_answer": "**Approach:** water added = air × Δw.\n\n$$\\dot m = 2.0 \\times 0.002 \\times 3600$$\n\n$$\\boxed{\\dot m \\approx 14.4 \\text{ kg/h}}$$\n\n**Where people slip:** g/kg as kg/kg.\n\n:::tip A complete answer shows\n- Δw\n- rate\n:::",
+  "scheme": [
+   {
+    "step": "Δw",
+    "marks": 1
+   },
+   {
+    "step": "14.4 kg/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q11",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "Explain why splitter silencers are weak at 63 Hz and what you change to improve them.",
+  "hint": "Compare wavelength with pod thickness.",
+  "model_answer": "**Approach:** absorption needs depth relative to wavelength.\n\n1. 63 Hz has a wavelength of about <u>5.4 m</u>.\n2. A 100 mm pod is a tiny fraction of that: the wave hardly enters the absorbing depth.\n3. Improve with <mark>thicker pods and longer silencers</mark> (or space for both), accepting more pressure drop and cost.\n\n**Where people slip:** narrowing the airways only (helps high bands most).\n\n:::tip A complete answer shows\n- wavelength\n- pod comparison\n- fix\n:::",
+  "scheme": [
+   {
+    "step": "Wavelength",
+    "marks": 1
+   },
+   {
+    "step": "Pod",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q12",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A spec says 'attenuators to achieve NR 35 in occupied rooms'. Why can't the AHU maker guarantee that, and what do you ask for?",
+  "hint": "Who controls the path?",
+  "model_answer": "**Approach:** separate the source from the room.\n\n1. The room level depends on ducts, fittings, grilles, room finishes: <u>outside the unit</u>.\n2. The maker controls the sound power leaving the unit.\n3. Ask the acoustic consultant for the <mark>allowed outlet sound power by octave band</mark>; guarantee the silencer against that.\n\n**Where people slip:** writing 'complies with NR 35'.\n\n:::tip A complete answer shows\n- path\n- what the maker controls\n- query\n:::",
+  "scheme": [
+   {
+    "step": "Path",
+    "marks": 1
+   },
+   {
+    "step": "Control",
+    "marks": 1
+   },
+   {
+    "step": "Query",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q13",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which silencer facing would you offer for a hospital FAHU and why?",
+  "hint": "Fibres, fire, cleaning.",
+  "model_answer": "**Approach:** three hospital needs.\n\n1. No fibres into the air: <u>glass cloth or film</u> behind the perforated sheet.\n2. Non-combustible wool (e.g. fire class A1).\n3. A <mark>cleanable</mark> surface, with hygiene certificates if asked; accept a small high-frequency loss for film.\n\n**Where people slip:** bare wool behind perforated sheet.\n\n:::tip A complete answer shows\n- fibres\n- fire\n- cleaning\n:::",
+  "scheme": [
+   {
+    "step": "Facing",
+    "marks": 1
+   },
+   {
+    "step": "Fire",
+    "marks": 1
+   },
+   {
+    "step": "Clean",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q14",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must a UV-C coil offer be checked for derating and replacement, not just lamp count?",
+  "hint": "Cold air and age.",
+  "model_answer": "**Approach:** what the coil actually receives.\n\n1. Cold moving air cuts low-pressure lamp output to about <u>half</u> (one article).\n2. Output falls with age; useful life is about 9 000–10 000 h, roughly a year of running.\n3. So ask for <mark>irradiance at the coil face</mark> derated, at end of life, and a yearly replacement plan.\n\n**Where people slip:** trusting lamps that still glow.\n\n:::tip A complete answer shows\n- derating\n- life\n- what to ask\n:::",
+  "scheme": [
+   {
+    "step": "Derating",
+    "marks": 1
+   },
+   {
+    "step": "Life",
+    "marks": 1
+   },
+   {
+    "step": "Ask",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q15",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "The fan's outlet sound power is 92, 91, 89, 86, 83, 80, 76, 71 dB (63–8000 Hz); the allowed sound power is 80, 78, 76, 74, 72, 70, 68, 66 dB. Find the insertion loss needed in each band, the deciding bands, and check a silencer offering 5, 11, 18, 20, 28, 34, 28, 23 dB.",
+  "hint": "Band by band.",
+  "model_answer": "**Approach:** subtract, then compare.\n\n**Given:** two spectra; one silencer<br>**To find:** IL needed; verdict\n\n**Model:** in-unit silencer; no other attenuation before the allowance point.\n\nNeeded: 12, 13, 13, 12, 11, 10, 8, 5 dB\n\nOffered: 5, 11, 18, 20, 28, 34, 28, 23 dB\n\nShort: 7 dB at 63 Hz, 2 dB at 125 Hz\n\n$$\\boxed{\\text{Fails at 63 and 125 Hz}}$$\n\nThe low bands decide: thicker pods and more length, though it <mark>passes easily from 250 Hz up</mark>.\n\n**Check:** largest shortfall where the wave is longest ✓.\n\n:::tip A complete answer shows\n- needed IL\n- offered IL\n- shortfalls\n- verdict\n- fix\n:::\n\n**Where people slip:** averaging across bands.\n\n**Going further:** what does the duct's own attenuation add before the first room?",
+  "scheme": [
+   {
+    "step": "Needed",
+    "marks": 1
+   },
+   {
+    "step": "Compare",
+    "marks": 1
+   },
+   {
+    "step": "63 Hz",
+    "marks": 1
+   },
+   {
+    "step": "125 Hz",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q16",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "The longer silencer that passes every band adds 10 Pa more pressure drop than the shorter one. With 5.5 m³/s, 60 % fan efficiency and 8000 h a year, find the extra power and energy, and argue whether it is worth it in a hospital.",
+  "hint": "P = V Δp / η.",
+  "model_answer": "**Approach:** price of quiet.\n\n**Given:** 10 Pa; 5.5 m³/s; 0.6; 8000 h<br>**To find:** power; energy; judgement\n\n**Model:** constant duty.\n\n$P = 5.5 \\times 10 / 0.6 \\approx 92$ W\n\n$$\\boxed{E \\approx 0.092 \\times 8000 \\approx 730 \\text{ kWh/yr}}$$\n\nSmall against the unit's ~70 MWh; a hum in wards is a <mark>clinical and reputational cost</mark>, and fixing it later needs duct work on a live hospital.\n\n**Check:** 1 % of fan energy ✓ order of magnitude.\n\n:::tip A complete answer shows\n- power\n- energy\n- scale\n- judgement\n- retrofit cost\n:::\n\n**Where people slip:** rejecting the silencer on pressure drop alone.\n\n**Going further:** could a slower face velocity win back the 10 Pa?",
+  "scheme": [
+   {
+    "step": "92 W",
+    "marks": 1
+   },
+   {
+    "step": "730 kWh",
+    "marks": 1
+   },
+   {
+    "step": "Scale",
+    "marks": 1
+   },
+   {
+    "step": "Judgement",
+    "marks": 1
+   },
+   {
+    "step": "Retrofit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q17",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A steam humidifier must add 14.4 kg/h. Estimate the electrical power of an electrode boiler fed at 20 °C (steam ~2676 kJ/kg, water 84 kJ/kg), and explain absorption distance and what happens if the lance is 300 mm before a cooling coil.",
+  "hint": "Energy to raise water to steam.",
+  "model_answer": "**Approach:** energy balance on the water.\n\n**Given:** 14.4 kg/h; h 84 → 2676 kJ/kg<br>**To find:** power; absorption\n\n**Model:** no boiler losses (real power a little higher).\n\n$\\dot m = 0.004$ kg/s\n\n$$\\boxed{P \\approx 0.004 \\times 2592 \\approx 10.4 \\text{ kW}}$$\n\nAbsorption distance: length for the steam to mix and become vapour without wetting surfaces. At 300 mm before a cold coil, steam <mark>condenses on the coil</mark> and the duct: wet surfaces, no humidity gain.\n\n**Check:** ~0.7 kW per kg/h ✓ typical scale.\n\n:::tip A complete answer shows\n- mass rate\n- enthalpy rise\n- power\n- absorption distance\n- consequence\n:::\n\n**Where people slip:** forgetting the humidifier must sit after the cooling coil or far enough before anything cold.\n\n**Going further:** why do theatres often humidify after reheat?",
+  "scheme": [
+   {
+    "step": "Rate",
+    "marks": 1
+   },
+   {
+    "step": "Δh",
+    "marks": 1
+   },
+   {
+    "step": "10.4 kW",
+    "marks": 1
+   },
+   {
+    "step": "Absorption",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q18",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: kinetics",
+  "stem": "A coil surface receives 300 µW/cm² of UV-C. For a microbe with k = 0.0025 cm²/µW·s (a value reported for coronaviruses), survival is $S = e^{-kIt}$. Find S on the coil surface after 1 s and after 1 minute, and for air passing a 0.3 m lit zone at 2.5 m/s. What does this say about UV on coils?",
+  "hint": "Dose = I × t.",
+  "model_answer": "**Approach:** first-order deactivation.\n\n**Given:** I = 300; k = 0.0025; zone 0.3 m at 2.5 m/s<br>**To find:** three survivals\n\n**Model:** uniform irradiance (optimistic for air).\n\n1 s: $S = e^{-0.75} \\approx 0.47$\n\n1 min: $S = e^{-45} \\approx 0$\n\nAir: $t = 0.12$ s → $S = e^{-0.09} \\approx 0.91$\n\n$$\\boxed{\\text{Surface: near 0;\\ air: about 9 \\% killed}}$$\n\nUV on coils works on <mark>surfaces that sit in the light</mark>; it is not an air disinfector at coil velocities.\n\n**Check:** exponent grows linearly with time ✓.\n\n:::tip A complete answer shows\n- model\n- 1 s\n- 1 min\n- air pass\n- conclusion\n:::\n\n**Where people slip:** selling coil UV as infection control of the air.\n\n**Going further:** what would in-duct air treatment need in residence time?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "0.47",
+    "marks": 1
+   },
+   {
+    "step": "≈ 0",
+    "marks": 1
+   },
+   {
+    "step": "0.91",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q19",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: radiation",
+  "stem": "A spec wants at least 300 µW/cm² on every point of the coil face at the end of lamp life. Lamps lose about half their output in cold moving air and about 15 % by end of life. What rated irradiance must the maker's calculation show at that point, and what else do you ask for?",
+  "hint": "Divide by both factors.",
+  "model_answer": "**Approach:** work back from the worst case.\n\n**Given:** 300 µW/cm²; factors 0.5 and 0.85<br>**To find:** rated irradiance; asks\n\n**Model:** factors multiply.\n\n$$\\boxed{I_{rated} \\ge \\frac{300}{0.5 \\times 0.85} \\approx 706 \\ \\mu\\text{W/cm}^2}$$\n\nAt <u>every point</u>, corners included (the weakest point decides). Ask for the irradiance map, lamp positions and distances, the derating basis, replacement interval and interlocks.\n\n**Check:** 706 × 0.425 ≈ 300 ✓.\n\n:::tip A complete answer shows\n- worst case\n- two factors\n- rated value\n- weakest point\n- asks\n:::\n\n**Where people slip:** checking the centre of the coil only.\n\n**Going further:** how does a reflective casing change the corners?",
+  "scheme": [
+   {
+    "step": "Worst case",
+    "marks": 1
+   },
+   {
+    "step": "Factors",
+    "marks": 1
+   },
+   {
+    "step": "706",
+    "marks": 1
+   },
+   {
+    "step": "Weakest point",
+    "marks": 1
+   },
+   {
+    "step": "Asks",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q20",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*After handover, a ward hears a low hum through the supply grilles. The silencer was chosen for 'at least 25 dB(A) reduction'.*",
+  "hint": "Which band?",
+  "parts": [
+   {
+    "stem": "What is the likely band?",
+    "marks": 1,
+    "model_answer": "63–125 Hz, the fan's blade-pass region."
+   },
+   {
+    "stem": "Why did the 25 dB(A) silencer miss it?",
+    "marks": 1,
+    "model_answer": "dB(A) is dominated by mid bands where the silencer is strong."
+   },
+   {
+    "stem": "What data do you need?",
+    "marks": 1,
+    "model_answer": "Fan outlet Lw and silencer IL by octave band."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Thicker or longer splitters, or added low-frequency attenuation downstream."
+   }
+  ],
+  "model_answer": "**Approach:** octave bands, not dB(A).\n\n**(i)** Low bands.\n\n**(ii)** <mark>A-weighting hides lows</mark>.\n\n**(iii)** Band data.\n\n**(iv)** More low-band IL.\n\n:::tip A complete answer shows\n- band\n- why missed\n- data\n- fix\n:::\n\n**Where people slip:** turning the fan down only.\n\n**Going further:** would checking casing breakout change the answer?"
+ },
+ {
+  "id": "hv-ahu-12-q21",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A theatre AHU's duct is wet for 2 m after the steam lance, and room humidity stays low.*",
+  "hint": "Absorption.",
+  "parts": [
+   {
+    "stem": "What is happening?",
+    "marks": 1,
+    "model_answer": "Steam condensing on surfaces before it absorbs."
+   },
+   {
+    "stem": "Likely cause?",
+    "marks": 1,
+    "model_answer": "Absorption distance too short, or the lance before a cold surface."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Move the lance, add distance or use a short-absorption lance."
+   },
+   {
+    "stem": "Hygiene risk?",
+    "marks": 1,
+    "model_answer": "Wet insulation and standing water in the duct."
+   }
+  ],
+  "model_answer": "**Approach:** water must become vapour before it meets anything.\n\n**(i)** Condensing.\n\n**(ii)** <mark>Too short</mark>.\n\n**(iii)** Distance or lance.\n\n**(iv)** Wet duct risk.\n\n:::tip A complete answer shows\n- mechanism\n- cause\n- fix\n- risk\n:::\n\n**Where people slip:** raising the humidifier output.\n\n**Going further:** what does the maker's absorption chart depend on?"
+ },
+ {
+  "id": "hv-ahu-12-q22",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "Using quarter-wavelengths, estimate from which band upwards a 100 mm and a 200 mm splitter start to absorb well (rule of thumb: absorbent depth about λ/4 for good absorption; a splitter absorbs from both faces, so use half its thickness as the depth). Compare with the data in this chapter.",
+  "hint": "λ/4 at 63, 125, 250, 500 Hz.",
+  "model_answer": "**Approach:** porous absorbers work best where particle velocity is high, about λ/4 from a hard surface.\n\n**Given:** 100 and 200 mm pods (50 and 100 mm per face)<br>**To find:** bands where depth ≈ λ/4\n\n**Model:** rule of thumb only.\n\nλ/4: 63 Hz 1.36 m; 125 Hz 0.69 m; 250 Hz 0.34 m; 500 Hz 0.17 m; 1000 Hz 0.086 m\n\n100 mm pod (50 mm a face): near λ/4 only around 1000 Hz → good from about <u>1000 Hz</u>.\n\n200 mm pod (100 mm a face): near λ/4 around 1000 Hz, partly at 500 Hz → better in the lower mid bands.\n\n$$\\boxed{\\text{Thicker pods: lower bands}}$$\n\nThe example data (20 dB at 500 Hz, 28 at 1000 Hz for a 100 mm pod) fit: <mark>absorption builds through the mid bands</mark>, and the low bands stay weak.\n\n:::tip A complete answer shows\n- rule\n- λ/4 values\n- 100 mm\n- 200 mm\n- data check\n:::\n\n**Where people slip:** expecting any splitter to work at 63 Hz.\n\n**Going further:** why do some low-frequency silencers use membranes or resonators instead?",
+  "scheme": [
+   {
+    "step": "Rule",
+    "marks": 1
+   },
+   {
+    "step": "λ/4",
+    "marks": 1
+   },
+   {
+    "step": "100 mm",
+    "marks": 1
+   },
+   {
+    "step": "200 mm",
+    "marks": 1
+   },
+   {
+    "step": "Data",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q23",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'attenuator section to achieve NR 35 in occupied spaces, and UV-C on all cooling coils with interlocks'.*",
+  "hint": "Turn both into what the maker controls.",
+  "parts": [
+   {
+    "stem": "What do you ask the acoustic consultant?",
+    "marks": 1,
+    "model_answer": "Allowed sound power at the unit outlet by octave band."
+   },
+   {
+    "stem": "What decides the silencer?",
+    "marks": 1,
+    "model_answer": "The band with the largest shortfall, here 63 Hz."
+   },
+   {
+    "stem": "What do you submit for UV-C?",
+    "marks": 1,
+    "model_answer": "Irradiance map with derating, lamp life and replacement, interlocks, materials."
+   },
+   {
+    "stem": "What do you confirm about humidifiers?",
+    "marks": 1,
+    "model_answer": "That no theatre or lab is served by these FAHUs."
+   }
+  ],
+  "model_answer": "**Approach:** guarantee what you control.\n\n**(i)** <mark>Outlet Lw by band</mark>.\n\n**(ii)** 63 Hz.\n\n**(iii)** UV basis.\n\n**(iv)** No humidifier needed.\n\n:::tip A complete answer shows\n- query\n- deciding band\n- UV submittal\n- humidifier scope\n:::\n\n**Where people slip:** pricing a silencer from a catalogue length.\n\n**Going further:** who carries the risk if NR 35 is missed?"
+ },
+ {
+  "id": "hv-ahu-12-q24",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): a tight duct bend after the silencer, one UV interlock wired out 'for testing', and coil pressure drop rising in month 11 on units whose lamps were never wiped.*",
+  "hint": "Three site faults.",
+  "parts": [
+   {
+    "stem": "Why does the bend matter?",
+    "marks": 1,
+    "model_answer": "It regenerates noise the silencer just removed."
+   },
+   {
+    "stem": "Why is the wired-out interlock serious?",
+    "marks": 1,
+    "model_answer": "UV-C harms eyes and skin; lamps on with door open."
+   },
+   {
+    "stem": "Why the pressure-drop rise?",
+    "marks": 1,
+    "model_answer": "Lamps dimmed by dust and age; coil biofilm returns."
+   },
+   {
+    "stem": "Fixes?",
+    "marks": 1,
+    "model_answer": "Longer-radius bend; restore and test interlocks; wipe at filter change, replace yearly."
+   }
+  ],
+  "model_answer": "**Approach:** path, safety, maintenance.\n\n**(i)** Regenerated noise.\n\n**(ii)** <mark>Safety</mark>.\n\n**(iii)** Dim lamps.\n\n**(iv)** Three fixes.\n\n:::tip A complete answer shows\n- bend\n- interlock\n- lamps\n- fixes\n:::\n\n**Where people slip:** treating the interlock as a commissioning detail.\n\n**Going further:** what goes on the handover checklist?"
+ },
+ {
+  "id": "hv-ahu-12-q25",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "An acoustic consultant rejects your silencer because the 63 Hz insertion loss is 3 dB short, and the unit cannot get longer. What options do you offer?",
+  "hint": "Thickness, layout, path.",
+  "model_answer": "**Approach:** the panel wants practical engineering options under a fixed constraint.\n\n1. <u>Inside the unit</u>: thicker splitters with wider airways at the same length (more low-band loss, watch pressure drop); a slower fan or array with a higher blade-pass tone.\n2. <u>Outside the unit</u>: a short low-frequency silencer or lined plenum in the first duct run, by the duct contractor.\n3. <u>Show it</u>: revised octave-band table, pressure drop and fan power; agree who supplies what in writing.\n\n:::tip A complete answer shows\n- in-unit options\n- downstream options\n- evidence and scope\n:::\n\n**Where people slip:** arguing that 3 dB is small.\n\n**Going further:** what if the consultant still insists on in-unit compliance?",
+  "scheme": [
+   {
+    "step": "Inside the unit",
+    "marks": 1
+   },
+   {
+    "step": "Outside the unit",
+    "marks": 1
+   },
+   {
+    "step": "Show it",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q26",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A hospital's infection-control officer asks whether your coil UV-C lamps will 'kill viruses in the air'. How do you answer?",
+  "hint": "Honest physics, in plain words.",
+  "model_answer": "**Approach:** the panel tests honesty and plain explanation of a technical limit.\n\n1. Explain the job: the lamps keep the <u>coil and drain pan surfaces</u> cleaner, which they see all the time.\n2. Air passes the lamps in about a tenth of a second, so it receives only a small dose: little effect on the air.\n3. Offer the right tool if air treatment is wanted (filters, Ch 7; dedicated air treatment designed for residence time), and <mark>never overclaim</mark>.\n\n:::tip A complete answer shows\n- surface job\n- air dose\n- right tool, no overclaim\n:::\n\n**Where people slip:** agreeing to a claim the product cannot meet.\n\n**Going further:** what would you put in writing to the hospital?",
+  "scheme": [
+   {
+    "step": "Explain the job",
+    "marks": 1
+   },
+   {
+    "step": "Air passes the lamps in about a tenth of a second, so it receives only a small dose",
+    "marks": 1
+   },
+   {
+    "step": "Offer the right tool if air treatment is wanted (filters, Ch 7; dedicated air treatment de",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q27",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Sales wants to bundle UV-C lamps in every Gulf FAHU as standard to win tenders. As product manager, decide.",
+  "hint": "Value, cost of ownership, claims, safety.",
+  "model_answer": "**Approach:** the panel tests whether you can weigh a sales request against value, risk and claims.\n\n1. <u>Customer value</u>: cleaner coils, lower pressure drop and odour where coils foul; less in dry, well-filtered systems.\n2. <u>Cost of ownership</u>: lamp replacement yearly, energy, access; customers may switch them off.\n3. <u>Claims risk</u>: marketing must say surface treatment, not air disinfection.\n4. <u>Safety</u>: interlocks, training, UV-resistant materials in the section.\n5. <u>Decision</u>: <mark>option with a clear package</mark> (map, derating, interlocks, replacement plan); standard only for segments like hospitals if data support it.\n\n:::tip A complete answer shows\n- value\n- ownership cost\n- claims\n- safety\n- decision\n:::\n\n**Where people slip:** bundling to win tenders without a maintenance plan.\n\n**Going further:** how would you measure whether the option is delivering value after a year?",
+  "scheme": [
+   {
+    "step": "Customer value",
+    "marks": 1
+   },
+   {
+    "step": "Cost of ownership",
+    "marks": 1
+   },
+   {
+    "step": "Claims risk",
+    "marks": 1
+   },
+   {
+    "step": "Safety",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-12-q28",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your silencers are bought in from a duct-silencer maker. Should you design your own in-unit silencer range? Build the case.",
+  "hint": "Make or buy with test data.",
+  "model_answer": "**Approach:** the panel tests a make-or-buy case where performance data are the product.\n\n1. <u>Volume and margin</u>: how many units carry silencers, and what you pay vs what you could make them for.\n2. <u>Data</u>: your own range needs tested insertion loss, pressure drop and self-noise (e.g. to ISO 7235): lab cost and time.\n3. <u>Integration</u>: own silencers fit your casing and panels, shorten the unit, and simplify selection software.\n4. <u>Risk</u>: if your data are wrong, acoustic claims fall on you.\n5. <u>Decision</u>: e.g. <mark>make the common sizes once tested</mark>, buy the rest; review after a year.\n\n:::tip A complete answer shows\n- volume and margin\n- test data\n- integration\n- risk\n- decision\n:::\n\n**Where people slip:** making silencers without tested data.\n\n**Going further:** what would you do if a big project needs a size you have not tested?",
+  "scheme": [
+   {
+    "step": "Volume and margin",
+    "marks": 1
+   },
+   {
+    "step": "Data",
+    "marks": 1
+   },
+   {
+    "step": "Integration",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ }
+]

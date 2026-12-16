@@ -3,6 +3,21 @@
  "letter": "b",
  "entries": [
   {
+   "id": "balance-grade",
+   "word": "balance grade",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BAL-unts grayd",
+   "short": "A class of how well a rotor is balanced, e.g. G 6.3 for larger HVAC fans.",
+   "senses": [
+    {
+     "meaning": "Balance quality grade (G value, mm/s) from ISO 21940-11, used by AMCA 204: HVAC fans above 3.7 kW are category BV-3 at G 6.3; smaller HVAC fans BV-2 at G 16.",
+     "example": "The impeller was balanced to G 6.3 before the run test.",
+     "subject": "ahu-book"
+    }
+   ]
+  },
+  {
    "id": "bernoulli-equation",
    "word": "Bernoulli equation",
    "kind": "term",
@@ -56,6 +71,24 @@
    ],
    "related": [
     "emissivity"
+   ]
+  },
+  {
+   "id": "blade-pass-frequency",
+   "word": "blade-pass frequency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BLAYD pass FREE-kwen-see",
+   "short": "The tone a fan makes: number of blades times revolutions per second.",
+   "senses": [
+    {
+     "meaning": "f = z n / 60 for z blades at n rpm. It and its harmonics show as peaks in the fan's octave-band sound data.",
+     "example": "A 7-blade impeller at 1450 rpm has a blade-pass frequency of about 169 Hz.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "sound-power-level"
    ]
   },
   {

@@ -1,0 +1,747 @@
+[
+ {
+  "id": "hv-ahu-11-q01",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Whose power keeps rising with flow, so the motor can overload if the system pressure is lower than expected?",
+  "options": [
+   "Backward-curved",
+   "Aerofoil",
+   "Forward-curved",
+   "Plug fan with backward-curved blades"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Forward-curved."
+ },
+ {
+  "id": "hv-ahu-11-q02",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "If a fan's speed falls to 80 %, its power on a system curve through zero falls to about:",
+  "options": [
+   "80 %",
+   "64 %",
+   "51 %",
+   "40 %"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 0.8³ ≈ 0.51."
+ },
+ {
+  "id": "hv-ahu-11-q03",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "AMCA 204 puts an HVAC fan with a 7.5 kW motor in category:",
+  "options": [
+   "BV-1",
+   "BV-2",
+   "BV-3",
+   "BV-5"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** BV-3 (above 3.7 kW), balance G 6.3."
+ },
+ {
+  "id": "hv-ahu-11-q04",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "N+1 for a fan array means:",
+  "options": [
+   "one spare fan on the shelf",
+   "design flow with any one fan out",
+   "one more fan than the duct needs at half flow",
+   "one fan per motor"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Design flow with one fan out."
+ },
+ {
+  "id": "hv-ahu-11-q05",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** In a draw-through FAHU the fan motor usually runs in air at about 12–14 °C.<br>**Reason (R):** The fan section is downstream of the cooling coil.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-11-q06",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A single dB(A) figure is enough to choose a silencer for a rooftop FAHU.<br>**Reason (R):** Rooftop noise problems are mostly in the low octave bands.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: silencers are selected by octave band; R is true."
+ },
+ {
+  "id": "hv-ahu-11-q07",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan laws",
+  "stem": "A fan takes 9.2 kW at 1450 rpm. Find its power at 1160 rpm on the same system.",
+  "hint": "Cube law.",
+  "model_answer": "**Approach:** fan laws.\n\n$$\\frac{n_2}{n_1} = 0.8$$\n\n$$\\boxed{P_2 = 9.2 \\times 0.8^3 \\approx 4.7 \\text{ kW}}$$\n\n**Where people slip:** using the square law.\n\n:::tip A complete answer shows\n- ratio\n- power\n:::",
+  "scheme": [
+   {
+    "step": "Ratio",
+    "marks": 1
+   },
+   {
+    "step": "4.7 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q08",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A fan moves 4.0 m³/s against 900 Pa at 60 % overall efficiency. Find the electrical power and the specific fan power.",
+  "hint": "V Δp / η.",
+  "model_answer": "**Approach:** power balance.\n\n$$P_e = \\frac{4.0 \\times 900}{0.6} = 6000 \\text{ W}$$\n\n$$\\boxed{6.0 \\text{ kW};\\ \\text{SFP} = 1.5 \\text{ kW per m}^3/\\text{s}}$$\n\n**Where people slip:** forgetting motor and drive losses in η.\n\n:::tip A complete answer shows\n- power\n- SFP\n:::",
+  "scheme": [
+   {
+    "step": "6.0 kW",
+    "marks": 1
+   },
+   {
+    "step": "SFP",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q09",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 9-blade impeller runs at 1200 rpm. Find its blade-pass frequency and the octave band it falls in.",
+  "hint": "z n / 60; the 250 Hz band runs from about 177 to 355 Hz.",
+  "model_answer": "**Approach:** definition.\n\n$$f = \\frac{9 \\times 1200}{60} = 180 \\text{ Hz}$$\n\n$$\\boxed{180 \\text{ Hz: the 250 Hz octave band}}$$\n\n**Where people slip:** putting it in the 125 Hz band by eye.\n\n:::tip A complete answer shows\n- frequency\n- band\n:::",
+  "scheme": [
+   {
+    "step": "180 Hz",
+    "marks": 1
+   },
+   {
+    "step": "Band",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q10",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "One fan has a sound power of 85 dB in a band. What do three identical fans make?",
+  "hint": "Add 10 log N.",
+  "model_answer": "**Approach:** energy addition.\n\n$$L = 85 + 10\\log_{10}3$$\n\n$$\\boxed{L \\approx 89.8 \\text{ dB}}$$\n\n**Where people slip:** adding the decibels (255 dB).\n\n:::tip A complete answer shows\n- rule\n- value\n:::",
+  "scheme": [
+   {
+    "step": "Rule",
+    "marks": 1
+   },
+   {
+    "step": "89.8 dB",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q11",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why can a forward-curved fan overload its motor if the ductwork has less resistance than designed, while a backward-curved fan cannot?",
+  "hint": "Shape of the power curve.",
+  "model_answer": "**Approach:** read each fan's power curve.\n\n1. Less resistance: the operating point moves to <u>more flow</u>.\n2. Forward-curved: power keeps <u>rising</u> with flow, so the motor can trip or burn.\n3. Backward-curved: power <mark>peaks and falls</mark> (non-overloading), so a motor sized for the peak is safe.\n\n**Where people slip:** sizing a forward-curved motor at duty only.\n\n:::tip A complete answer shows\n- operating point shift\n- FC curve\n- BC curve\n:::",
+  "scheme": [
+   {
+    "step": "Shift",
+    "marks": 1
+   },
+   {
+    "step": "FC",
+    "marks": 1
+   },
+   {
+    "step": "BC",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q12",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A spec asks for 'IE4 motors'. You offer an EC fan array. Explain the issue and what you put in the compliance statement.",
+  "hint": "Which standard rates which motor?",
+  "model_answer": "**Approach:** scope of IEC 60034-30-1.\n\n1. IE classes in IEC 60034-30-1 rate <u>line-operated</u> induction motors.\n2. EC motors run only on their own electronics; that standard does not rate them as written.\n3. State the <mark>overall efficiency at duty</mark> (fan + motor + electronics) against an IE4 motor with VFD; ask the consultant to accept it.\n\n**Where people slip:** writing 'complies'.\n\n:::tip A complete answer shows\n- scope\n- why EC is outside\n- what to state\n:::",
+  "scheme": [
+   {
+    "step": "Scope",
+    "marks": 1
+   },
+   {
+    "step": "EC",
+    "marks": 1
+   },
+   {
+    "step": "Statement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q13",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "When does a draw-through FAHU's fan motor see outdoor temperature, and what do you ask the maker?",
+  "hint": "When is the coil not cooling?",
+  "model_answer": "**Approach:** the coil protects the motor only while it cools.\n\n1. Start-up before chilled water; a chiller trip; maintenance with the valve shut.\n2. Then the section air is near outdoor: <u>46 °C or more</u> on a roof.\n3. Ask for the motor or EC electronics' <mark>maximum ambient</mark> and derating, and add a sequence that holds low speed until the coil cools.\n\n**Where people slip:** checking the motor at 13 °C only.\n\n:::tip A complete answer shows\n- when\n- temperature\n- asks\n:::",
+  "scheme": [
+   {
+    "step": "When",
+    "marks": 1
+   },
+   {
+    "step": "How hot",
+    "marks": 1
+   },
+   {
+    "step": "Asks",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q14",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must the anti-vibration mounts' transit locks be removed, and how would you catch it at start-up?",
+  "hint": "What do the locks do?",
+  "model_answer": "**Approach:** the springs only isolate if free.\n\n1. Locks clamp the base to the casing for transport.\n2. Left in, the fan's vibration goes straight into the casing and roof: <u>hum at blade-pass</u> in the ward below.\n3. Catch it: locks <mark>painted red and listed</mark> on the start-up sheet; measure vibration against AMCA 204 limits for a flexible mount.\n\n**Where people slip:** blaming fan balance.\n\n:::tip A complete answer shows\n- purpose\n- effect\n- check\n:::",
+  "scheme": [
+   {
+    "step": "Purpose",
+    "marks": 1
+   },
+   {
+    "step": "Effect",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q15",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "The project FAHU's array moves 5.5 m³/s at 1000 Pa. Compare yearly energy (8000 h) for an EC array at 63 % overall and a forward-curved fan at 50 %, per unit and for four units, with the SFP of each.",
+  "hint": "Power, then energy.",
+  "model_answer": "**Approach:** power balance, then hours.\n\n**Given:** 5.5 m³/s; 1000 Pa; 63 % and 50 %; 8000 h<br>**To find:** power, SFP, energy\n\n**Model:** constant duty (a simplification: filters and speed vary).\n\nEC: $5.5 \\times 1000 / 0.63 \\approx 8.7$ kW; SFP ≈ 1.6\n\nFC: $5.5 \\times 1000 / 0.50 = 11.0$ kW; SFP = 2.0\n\nEnergy: 70 and 88 MWh a year per unit\n\n$$\\boxed{\\approx 18 \\text{ MWh saved per unit}}$$\n\nFour units: about 72 MWh a year.\n\n**Check:** 2.3 kW × 8000 h ≈ 18 MWh ✓.\n\n:::tip A complete answer shows\n- two powers\n- two SFPs\n- energy\n- saving\n- check\n:::\n\n**Where people slip:** comparing fan efficiency without motor and drive.\n\n**Going further:** at what tariff does the EC premium pay back in three years?",
+  "scheme": [
+   {
+    "step": "EC power",
+    "marks": 1
+   },
+   {
+    "step": "FC power",
+    "marks": 1
+   },
+   {
+    "step": "SFPs",
+    "marks": 1
+   },
+   {
+    "step": "Energy",
+    "marks": 1
+   },
+   {
+    "step": "Saving",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q16",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fans in parallel",
+  "stem": "A 4-fan N+1 array serves 5.5 m³/s at 1100 Pa. With one out, each fan runs at 62 % overall efficiency; with all four, each runs at 1.375 m³/s against the same 1100 Pa at 58 %. Find the total power both ways and say which you would run, and why the fans do not slow to 75 % speed.",
+  "hint": "Same pressure, less flow per fan.",
+  "model_answer": "**Approach:** power per fan × number.\n\n**Given:** 5.5 m³/s; 1100 Pa; η 0.62 (3 fans) and 0.58 (4 fans)<br>**To find:** two totals; logic\n\n**Model:** fans in parallel share flow at the same pressure.\n\nThree: $3 \\times 1.833 \\times 1100 / 0.62 \\approx 9.8$ kW\n\nFour: $4 \\times 1.375 \\times 1100 / 0.58 \\approx 10.4$ kW\n\n$$\\boxed{\\text{Three running: } \\approx 0.7 \\text{ kW less}}$$\n\nEach fan must still make 1100 Pa at less flow, so it moves <u>along its own curve</u>, not along a parabola through zero: speed falls far less than flow, and efficiency may drop. Run the combination the curves show is best, and <mark>rotate the standby</mark> to share wear.\n\n**Check:** both totals deliver 5.5 m³/s ✓.\n\n:::tip A complete answer shows\n- three-fan power\n- four-fan power\n- comparison\n- why not 75 % speed\n- operating rule\n:::\n\n**Where people slip:** assuming more fans always save energy.\n\n**Going further:** at night set-back (60 % flow), how would the answer change?",
+  "scheme": [
+   {
+    "step": "9.8 kW",
+    "marks": 1
+   },
+   {
+    "step": "10.4 kW",
+    "marks": 1
+   },
+   {
+    "step": "Choice",
+    "marks": 1
+   },
+   {
+    "step": "Why not 75 %",
+    "marks": 1
+   },
+   {
+    "step": "Rotate",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q17",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: bearing life",
+  "stem": "A belt-driven fan bearing has C = 30 kN, carries P = 1.5 kN at 1450 rpm. Find its L10 life, then the life if over-tensioned belts double the load. What does this mean for maintenance?",
+  "hint": "L10 = (C/P)³ × 10⁶ / (60 n).",
+  "model_answer": "**Approach:** ball-bearing life equation.\n\n**Given:** C = 30 kN; P = 1.5 or 3.0 kN; n = 1450<br>**To find:** two lives\n\n**Model:** ISO basic rating life, ball bearing (exponent 3).\n\n$(30/1.5)^3 = 8000$ → $8000 \\times 10^6 / 87\\,000 \\approx 92\\,000$ h\n\n$$\\boxed{\\text{Doubled load: } (10)^3 \\to \\approx 11\\,500 \\text{ h}}$$\n\nDoubling the load cuts life <mark>eightfold</mark>: about 10 years to about 1.3 years of continuous running. Belt tension by the maker's method, not by feel; or direct drive.\n\n**Check:** 2³ = 8 ✓.\n\n:::tip A complete answer shows\n- equation\n- first life\n- second life\n- factor 8\n- maintenance\n:::\n\n**Where people slip:** thinking life falls in proportion to load.\n\n**Going further:** why do direct-drive plug fans avoid this?",
+  "scheme": [
+   {
+    "step": "Equation",
+    "marks": 1
+   },
+   {
+    "step": "92 000 h",
+    "marks": 1
+   },
+   {
+    "step": "11 500 h",
+    "marks": 1
+   },
+   {
+    "step": "Factor",
+    "marks": 1
+   },
+   {
+    "step": "Maintenance",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q18",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan laws",
+  "stem": "A FAHU supplies a VAV duct network held at 250 Pa static; at full flow the fan's total pressure is 1000 Pa (750 Pa varies with flow²). Estimate the fan power at 60 % flow as a fraction of full power, with and without the fixed 250 Pa, at the same efficiency.",
+  "hint": "Power ∝ flow × pressure.",
+  "model_answer": "**Approach:** system curve with a fixed part.\n\n**Given:** 250 Pa fixed; 750 Pa ∝ V²; 60 % flow<br>**To find:** power fractions\n\n**Model:** constant efficiency (optimistic at low flow).\n\nPressure at 60 %: $250 + 750 \\times 0.36 = 520$ Pa\n\nPower fraction: $0.6 \\times 520/1000 \\approx 0.31$\n\nPure cube law: $0.6^3 \\approx 0.22$\n\n$$\\boxed{\\approx 31\\,\\% \\text{ vs } 22\\,\\%}$$\n\nA fixed static set point <mark>takes away part of the cube-law saving</mark>; static pressure reset (Ch 14) wins some back.\n\n**Check:** 31 % > 22 % ✓, fixed term adds power.\n\n:::tip A complete answer shows\n- model\n- pressure at 60 %\n- fraction\n- cube law\n- lesson\n:::\n\n**Where people slip:** quoting cube-law savings for every system.\n\n**Going further:** does a 100 % outdoor-air FAHU on constant flow benefit from a VFD at all?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "520 Pa",
+    "marks": 1
+   },
+   {
+    "step": "31 %",
+    "marks": 1
+   },
+   {
+    "step": "22 %",
+    "marks": 1
+   },
+   {
+    "step": "Lesson",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q19",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "One large fan has 7 blades at 1450 rpm; an array alternative uses 6-blade fans at 2400 rpm. Find each blade-pass frequency and octave band, explain why this matters for the silencer, and why the array's overall sound must still be checked.",
+  "hint": "z n / 60; silencers work better at mid frequencies.",
+  "model_answer": "**Approach:** tones by band.\n\n**Given:** 7 × 1450; 6 × 2400<br>**To find:** two tones; bands; consequence\n\n**Model:** blade-pass tones dominate the low bands.\n\nLarge fan: $7 \\times 1450 / 60 \\approx 169$ Hz → 125 Hz band\n\nArray fan: $6 \\times 2400 / 60 = 240$ Hz → 250 Hz band\n\n$$\\boxed{169 \\text{ Hz};\\ 240 \\text{ Hz}}$$\n\nThe 125 Hz and 250 Hz octave bands.\n\nSplitter silencers attenuate <mark>much less at 125 Hz</mark> than at 250 Hz and above, so the array's tone is easier to treat. But four sources add 6 dB, and higher-speed fans make more broadband noise: compare the full octave-band data.\n\n**Check:** both inside their bands ✓.\n\n:::tip A complete answer shows\n- two tones\n- two bands\n- silencer effect\n- +6 dB\n- need data\n:::\n\n**Where people slip:** assuming arrays are always quieter.\n\n**Going further:** what does the casing breakout spectrum add on a roof above wards?",
+  "scheme": [
+   {
+    "step": "169 Hz",
+    "marks": 1
+   },
+   {
+    "step": "240 Hz",
+    "marks": 1
+   },
+   {
+    "step": "Silencer",
+    "marks": 1
+   },
+   {
+    "step": "+6 dB",
+    "marks": 1
+   },
+   {
+    "step": "Data",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q20",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*After start-up, a ward under a rooftop FAHU reports a steady hum. Vibration on the fan base is within limits, but the casing floor vibrates at the same frequency.*",
+  "hint": "Isolation, not balance.",
+  "parts": [
+   {
+    "stem": "What does it say that the base is fine but the floor is not?",
+    "marks": 1,
+    "model_answer": "The isolation between them is not working."
+   },
+   {
+    "stem": "Most likely cause?",
+    "marks": 1,
+    "model_answer": "Transit locks left on the AV mounts, or a flexible connection bridged."
+   },
+   {
+    "stem": "Which frequency would you expect?",
+    "marks": 1,
+    "model_answer": "The blade-pass frequency or running speed."
+   },
+   {
+    "stem": "Fix and proof?",
+    "marks": 1,
+    "model_answer": "Remove locks; re-measure floor vibration and ward noise."
+   }
+  ],
+  "model_answer": "**Approach:** follow the vibration path.\n\n**(i)** <mark>Isolation bypassed</mark>.\n\n**(ii)** Transit locks.\n\n**(iii)** Blade-pass.\n\n**(iv)** Remove and re-measure.\n\n:::tip A complete answer shows\n- path\n- cause\n- frequency\n- proof\n:::\n\n**Where people slip:** re-balancing a fan that is fine.\n\n**Going further:** what if the spring's natural frequency were near the running speed?"
+ },
+ {
+  "id": "hv-ahu-11-q21",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*In the month before each filter change, one FAHU delivers 8 % less air at full fan speed. The others are fine.*",
+  "hint": "Duty point basis.",
+  "parts": [
+   {
+    "stem": "Why only before the filter change?",
+    "marks": 1,
+    "model_answer": "Filters at final pressure: system curve steepest."
+   },
+   {
+    "stem": "What was likely wrong in the selection?",
+    "marks": 1,
+    "model_answer": "Selected at clean or average filter pressure, not final."
+   },
+   {
+    "stem": "Short-term fix?",
+    "marks": 1,
+    "model_answer": "Lower the filter change pressure for that unit."
+   },
+   {
+    "stem": "Lasting fix?",
+    "marks": 1,
+    "model_answer": "A fan with margin at final pressure, or lower-pressure filters."
+   }
+  ],
+  "model_answer": "**Approach:** the system curve moves with filter loading.\n\n**(i)** Steepest curve.\n\n**(ii)** <mark>Wrong duty basis</mark>.\n\n**(iii)** Change earlier.\n\n**(iv)** Re-select.\n\n:::tip A complete answer shows\n- timing\n- selection error\n- short fix\n- lasting fix\n:::\n\n**Where people slip:** raising the speed limit beyond the fan's curve.\n\n**Going further:** what is the energy cost of changing filters earlier?"
+ },
+ {
+  "id": "hv-ahu-11-q22",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: turbomachinery",
+  "stem": "From first principles (Euler's equation), show why a backward-curved impeller has a power curve that peaks, while a forward-curved one keeps rising. Use $\\Delta p_{th} = \\rho\\,u_2\\,c_{\\theta 2}$ with $c_{\\theta 2} = u_2 - c_{r2}\\cot\\beta_2$ and $c_{r2} = \\dot V / (\\pi D_2 b_2)$.",
+  "hint": "Power = flow × pressure; see how c_θ2 changes with flow.",
+  "model_answer": "**Approach:** Euler turbomachine equation.\n\n**Given:** the three relations; β₂ = blade outlet angle from the tangent (reverse direction)<br>**To find:** shape of $P(\\dot V)$\n\n**Model:** ideal impeller, no slip or losses.\n\n1. $\\Delta p_{th} = \\rho u_2 \\left(u_2 - \\dfrac{\\dot V \\cot\\beta_2}{\\pi D_2 b_2}\\right)$\n2. Backward-curved: β₂ < 90°, cot β₂ > 0: pressure <u>falls</u> as flow rises.\n3. Power $= \\dot V \\Delta p_{th} = a\\dot V - b\\dot V^2$ with b > 0: a <mark>parabola with a maximum</mark>.\n4. Forward-curved: β₂ > 90°, cot β₂ < 0: pressure rises with flow; power $= a\\dot V + |b|\\dot V^2$ keeps rising.\n5. So a motor sized for the backward-curved peak cannot overload; a forward-curved one can.\n\n:::tip A complete answer shows\n- Euler pressure\n- sign of cot β₂\n- BC parabola\n- FC rising\n- motor sizing\n:::\n\n**Where people slip:** forgetting losses make real curves lower but keep the shapes.\n\n**Going further:** what does a radial blade (β₂ = 90°) give?",
+  "scheme": [
+   {
+    "step": "Euler",
+    "marks": 1
+   },
+   {
+    "step": "Sign",
+    "marks": 1
+   },
+   {
+    "step": "BC peak",
+    "marks": 1
+   },
+   {
+    "step": "FC rising",
+    "marks": 1
+   },
+   {
+    "step": "Motor",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q23",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'plug fans, IE4 motors on VFDs, fan array with redundancy, ErP 2015 compliant, sound data'. The first submittal shows 4 fans at 1.375 m³/s and 1000 Pa only.*",
+  "hint": "Duty points, motor basis, sound.",
+  "parts": [
+   {
+    "stem": "What duty point is missing?",
+    "marks": 1,
+    "model_answer": "One fan out: 3 fans at 1.83 m³/s against final filter pressure."
+   },
+   {
+    "stem": "How do you answer 'IE4 motors' with EC fans?",
+    "marks": 1,
+    "model_answer": "State overall efficiency at duty and ask for acceptance."
+   },
+   {
+    "stem": "What sound data do you submit?",
+    "marks": 1,
+    "model_answer": "Octave-band Lw for inlet, outlet and casing at duty."
+   },
+   {
+    "stem": "What else must the data sheet show?",
+    "marks": 1,
+    "model_answer": "Maximum ambient of the EC electronics and start-up sequence."
+   }
+  ],
+  "model_answer": "**Approach:** fill the gaps.\n\n**(i)** <mark>One-out point</mark>.\n\n**(ii)** Overall efficiency.\n\n**(iii)** Octave bands, three paths.\n\n**(iv)** Ambient and start-up.\n\n:::tip A complete answer shows\n- one-out duty\n- efficiency basis\n- sound\n- ambient\n:::\n\n**Where people slip:** submitting one duty at average pressure.\n\n**Going further:** how would you show 'ErP 2015' for a fan inside an AHU?"
+ },
+ {
+  "id": "hv-ahu-11-q24",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): on a 46 °C afternoon, before chilled water is available, one EC fan trips on over-temperature; later, a hum is traced to transit locks.*",
+  "hint": "Two site faults.",
+  "parts": [
+   {
+    "stem": "Why did the EC fan trip?",
+    "marks": 1,
+    "model_answer": "Section air near outdoor temperature with the coil not cooling."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Hold fans at low speed until the coil cools; confirm the electronics' ambient limit."
+   },
+   {
+    "stem": "Why the hum?",
+    "marks": 1,
+    "model_answer": "Transit locks clamped the AV mounts."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Remove locks; add them to the start-up sheet."
+   }
+  ],
+  "model_answer": "**Approach:** heat and isolation.\n\n**(i)** <mark>Coil off, hot air</mark>.\n\n**(ii)** Sequence.\n\n**(iii)** Locks.\n\n**(iv)** Remove, list.\n\n:::tip A complete answer shows\n- cause 1\n- fix 1\n- cause 2\n- fix 2\n:::\n\n**Where people slip:** replacing the EC fan.\n\n**Going further:** what BMS alarm would warn before the trip?"
+ },
+ {
+  "id": "hv-ahu-11-q25",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A consultant asks why your plug fan shows a lower peak efficiency than a competitor's housed backward-curved fan, yet you claim lower running cost. Answer.",
+  "hint": "System effect and real duty.",
+  "model_answer": "**Approach:** the panel wants honest comparison of a component figure with system performance.\n\n1. <u>Admit the figure</u>: a housed fan can have higher peak static efficiency on a test rig.\n2. <u>System effect</u>: the housed fan needs space and a transition to the duct; bends close to its outlet lose pressure the rig does not show. The plug fan discharges into the plenum and the duct can leave anywhere.\n3. <u>Prove it</u>: compare <mark>power at the real duty</mark>, installed, including the extra section length and fittings.\n\n:::tip A complete answer shows\n- honest admission\n- system effect\n- proof at duty\n:::\n\n**Where people slip:** denying the test figure.\n\n**Going further:** what test would you offer to settle it?",
+  "scheme": [
+   {
+    "step": "Admit the figure",
+    "marks": 1
+   },
+   {
+    "step": "System effect",
+    "marks": 1
+   },
+   {
+    "step": "Prove it",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q26",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A site reports an EC fan array where one fan keeps failing at the same position. How do you investigate?",
+  "hint": "What is different about that position?",
+  "model_answer": "**Approach:** the panel wants a field method that looks at position-specific causes.\n\n1. <u>Position</u>: is that fan nearest a hot surface, the coil's end, a wall closer than half a diameter, or downstream of a wet patch (carryover)?\n2. <u>Electrical</u>: supply voltage and earthing at that fan's breaker; the EC error log.\n3. <u>Air</u>: uneven inlet flow or reverse flow through a failed backdraft damper; fix the <mark>cause, not the fan</mark>.\n\n:::tip A complete answer shows\n- position effects\n- electrical checks\n- airflow and damper\n:::\n\n**Where people slip:** swapping fans without finding why.\n\n**Going further:** how would you change the product if the cause is spacing?",
+  "scheme": [
+   {
+    "step": "Position",
+    "marks": 1
+   },
+   {
+    "step": "Electrical",
+    "marks": 1
+   },
+   {
+    "step": "Air",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q27",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your company makes housed-fan AHUs. EC fan arrays are taking share in Gulf FAHU tenders. Do you add arrays to your range, and how?",
+  "hint": "Market, make or buy, supply chain, service.",
+  "model_answer": "**Approach:** the panel tests a range strategy decision with make-or-buy and service thinking.\n\n1. <u>Market</u>: share of tenders asking for arrays or redundancy; segments (hospitals, data, hotels).\n2. <u>Make or buy</u>: buy EC fans from established makers; your value is the section, controls and selection.\n3. <u>Engineering</u>: spacing, dampers, controls integration, selection software at two duty points.\n4. <u>Supply and service</u>: lead times, spares stocked in the region, technicians trained on EC diagnostics.\n5. <u>Launch</u>: <mark>pilot on a few projects</mark>, then standardise; protect housed fans where they win.\n\n:::tip A complete answer shows\n- market\n- make or buy\n- engineering\n- supply and service\n- launch plan\n:::\n\n**Where people slip:** saying yes without a supply and service plan.\n\n**Going further:** how would you avoid cannibalising your housed-fan margins?",
+  "scheme": [
+   {
+    "step": "Market",
+    "marks": 1
+   },
+   {
+    "step": "Make or buy",
+    "marks": 1
+   },
+   {
+    "step": "Engineering",
+    "marks": 1
+   },
+   {
+    "step": "Supply and service",
+    "marks": 1
+   },
+   {
+    "step": "Launch",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-11-q28",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "A key EC fan supplier announces a 20 % price rise and longer lead times. As product manager, what do you do over the next three months?",
+  "hint": "Short-term protection, long-term options.",
+  "model_answer": "**Approach:** the panel tests supply-risk management and pricing decisions.\n\n1. <u>Quantify</u>: share of the bill of materials, open orders and quotes affected.\n2. <u>Protect open work</u>: honour quotes where required; check contract escalation clauses.\n3. <u>Second source</u>: qualify an alternative fan (tests, selection data, approvals).\n4. <u>Pricing</u>: pass on part of the rise in new quotes; explain to sales with numbers.\n5. <u>Design</u>: where suitable, offer an IEC motor + VFD option to <mark>reduce dependence</mark>.\n\n:::tip A complete answer shows\n- quantify\n- open orders\n- second source\n- pricing\n- design option\n:::\n\n**Where people slip:** absorbing the whole rise silently.\n\n**Going further:** what would make you switch supplier permanently?",
+  "scheme": [
+   {
+    "step": "Quantify",
+    "marks": 1
+   },
+   {
+    "step": "Protect open work",
+    "marks": 1
+   },
+   {
+    "step": "Second source",
+    "marks": 1
+   },
+   {
+    "step": "Pricing",
+    "marks": 1
+   },
+   {
+    "step": "Design",
+    "marks": 1
+   }
+  ]
+ }
+]

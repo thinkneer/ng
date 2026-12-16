@@ -1,0 +1,95 @@
+[
+ {
+  "id": "silencer",
+  "kind": "figure",
+  "title": "Splitter silencer",
+  "svg": "ref: notes#ch12-silencer",
+  "back": "Wool pods behind a facing, narrow airways, rounded noses. Thicker pods and more length for low notes.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "il",
+  "kind": "process",
+  "title": "Insertion loss by band",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"IL curve by octave band\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,80 H240 M20,80 V10\"/><polyline points=\"30,72 55,62 80,50 105,46 130,32 155,22 180,32 205,42\" class=\"u\"/><text x=\"25\" y=\"88\" fill=\"currentColor\" stroke=\"none\">63</text><text x=\"195\" y=\"88\" fill=\"currentColor\" stroke=\"none\">8k Hz</text></svg>",
+  "back": "Low at 63–125 Hz, high in the middle, falling again at the top. Example: 5 dB at 63 Hz, 34 dB at 2000 Hz.",
+  "stars": 3
+ },
+ {
+  "id": "lambda",
+  "kind": "formula",
+  "title": "Wavelength of sound",
+  "tex": "\\lambda=\\dfrac{c}{f}",
+  "legend": [
+   "c = 343 m/s"
+  ],
+  "back": "63 Hz ≈ 5.4 m; 1000 Hz ≈ 0.34 m. A 100 mm pod is thin for 63 Hz.",
+  "stars": 3
+ },
+ {
+  "id": "thick",
+  "kind": "mnemonic",
+  "title": "Low notes need thick pods",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"thin and thick pods\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"40\" y=\"15\" width=\"20\" height=\"60\" class=\"u\"/><rect x=\"150\" y=\"15\" width=\"50\" height=\"60\" class=\"u\"/><text x=\"30\" y=\"88\" fill=\"currentColor\" stroke=\"none\">100 mm</text><text x=\"150\" y=\"88\" fill=\"currentColor\" stroke=\"none\">200 mm</text></svg>",
+  "back": "Long waves are absorbed only by thick splitters and long silencers.",
+  "stars": 3
+ },
+ {
+  "id": "airway",
+  "kind": "formula",
+  "title": "Airway velocity",
+  "tex": "v_{airway}=v_{face}\\,\\dfrac{s+a}{a}",
+  "legend": [
+   "s = splitter",
+   "a = airway"
+  ],
+  "back": "100/50 mm: three times the face velocity. Pressure drop and self-noise rise with it.",
+  "stars": 3
+ },
+ {
+  "id": "facing",
+  "kind": "compare",
+  "title": "Silencer facings",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"facing options\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"16\" y=\"45\" fill=\"currentColor\" stroke=\"none\">bare</text><rect x=\"95\" y=\"20\" width=\"70\" height=\"40\" class=\"u\"/><text x=\"100\" y=\"45\" fill=\"currentColor\" stroke=\"none\">cloth</text><rect x=\"180\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"186\" y=\"45\" fill=\"currentColor\" stroke=\"none\">film</text></svg>",
+  "back": "Hospitals: non-combustible wool behind cloth or film, cleanable; packless if no fibres at all.",
+  "stars": 2
+ },
+ {
+  "id": "hum",
+  "kind": "formula",
+  "title": "Humidifier water rate",
+  "tex": "\\dot m_w=\\dot m_a\\,(w_{out}-w_{in})",
+  "legend": [
+   "w = humidity ratio"
+  ],
+  "back": "2.0 kg/s from 4 to 6 g/kg: about 14.4 kg/h of steam.",
+  "stars": 2
+ },
+ {
+  "id": "humtypes",
+  "kind": "compare",
+  "title": "Humidifier types",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"humidifier types\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"20\" width=\"70\" height=\"40\" class=\"u\"/><text x=\"16\" y=\"45\" fill=\"currentColor\" stroke=\"none\">steam</text><rect x=\"95\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"98\" y=\"45\" fill=\"currentColor\" stroke=\"none\">evaporative</text><rect x=\"180\" y=\"20\" width=\"70\" height=\"40\"/><text x=\"190\" y=\"45\" fill=\"currentColor\" stroke=\"none\">spray</text></svg>",
+  "back": "Steam: no cooling. Evaporative and spray: cool the air; need clean, treated, drained water.",
+  "stars": 2
+ },
+ {
+  "id": "uv",
+  "kind": "process",
+  "title": "UV-C on a coil",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"lamp irradiating coil\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"150\" y=\"10\" width=\"60\" height=\"70\"/><circle cx=\"70\" cy=\"45\" r=\"8\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M80,40 L148,25 M80,45 H148 M80,50 L148,65\" stroke=\"#E0B400\"/><text x=\"150\" y=\"88\" fill=\"currentColor\" stroke=\"none\">coil face</text></svg>",
+  "back": "254 nm light on the wet coil and pan keeps surfaces cleaner; air passing gets little dose.",
+  "stars": 3
+ },
+ {
+  "id": "uvfour",
+  "kind": "mnemonic",
+  "title": "Map, derate, replace, interlock",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"four checks\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><text x=\"20\" y=\"30\" fill=\"currentColor\" stroke=\"none\">map · derate</text><text x=\"20\" y=\"60\" fill=\"currentColor\" stroke=\"none\">replace · interlock</text></svg>",
+  "back": "Irradiance map; about half output in cold moving air; replace about yearly; door and airflow interlocks.",
+  "stars": 3
+ }
+]
