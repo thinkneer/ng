@@ -99,6 +99,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 9 Hindi ch-08 पद (रैदास; ihga108 from Drive, 10 pages, pads on page 4): a **two-pad poem chapter** works as one section per pad turn (टेक, the pairs, the unbreakable bond, तीर्थ vs चरण-कमल) plus sections for the poet, the bhakti background, alankars, pad features, the साथ-साथ comparison, grammar and writing.
+- The hinge picture was a two-column "प्रभु ↔ भक्त" figure with **what each pair makes** in gold on the line (सुगंध, ज्योति, माला): it answers the 3-mark "प्रतीक/उपमाएँ" question by itself. Ask of every simile poem: what does the pair *produce*?
+- Even a bhakti poem takes science: the book's own सुहागा task became borax as a flux + a water-of-crystallisation numerical (180/381.4); the wick's capillary rise and the chakor "drinks moonlight" myth went into side notes. Label poets' conventions (कवि-प्रसिद्धि) as such.
+- Out-of-copyright poems still are not reproduced whole: single lines only, two great lines, case stems describe the passage. Teach the alankar edge case in a tip ("तुम चंदन हम पानी" has no वाचक, so it is closer to रूपक than उपमा).
+- Ganga verse recipe: `"verse": true` gives one item per printed line; items.txt shows only the first 8 words, so a line looks cut but is whole. The reference footnotes under the pads need drops in their garbled pdf.js form (`end_before` "संदर्भ" never matches).
 - 2026-12-16 · Class 9 Hindi ch-07 मैं और मेरा देश (ihga107 from Drive, 23 pages; essay pages 2–8): a **question-answer essay** works as one section per question the imagined reader asks, plus genre, grammar and writing sections; the book's eight-feature wheel became one mnemonic sentence + a fill of examples + an la5.
 - The hinge picture came from a list the author *stops short of*: घर, पड़ोस, नगर and "मैं", with no देश. Drawing the missing ring in gold made the whole argument visible; look for what a text's first list leaves out.
 - A civics essay takes numbers well: litter × people × 365 (graph + numerical), turnout × vote share, and one checked real case (Nathdwara 2008, lost by one vote) proves "अकेला चना" better than any paragraph. Check such a fact on Wikipedia before using it, and give no vote counts you have not seen.

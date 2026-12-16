@@ -83,7 +83,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 hindi ch-08 · 2026-12-16 01:44 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -147,7 +146,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] hindi ch-05
 - [x] hindi ch-06
 - [x] hindi ch-07
-- [ ] hindi ch-08
+- [x] hindi ch-08
 - [ ] hindi ch-09 … ch-12, one per run
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
@@ -284,3 +283,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 23:56 UTC · Class 9 · hindi ch-06 रीढ़ की हड्डी (ihga106 from Drive) · new chapter in Hindi: 16 sections (six-scene ng-steps + mnemonic, अंतर्द्वंद्व fill, two-meanings compare, ten-point एकांकी fill, eight idioms + mnemonic, टिप्पणी frame), innovation: the real spine (own मेरुदंड figure with 4 pins + ng-draw, forward-head-load graph and numerical L ≈ 5 + 25 sin θ) + female literacy 1951/2011 numerical + Dowry Act side note, 25 questions, 10 cards, 26 new dictionary entries + hindi senses on vertebra and irony (28 links), 3 timeline events, 3 videos for all (2 NCERT OFFICIAL from the book's list, TED-Ed posture), 0 admin-only, 0 X (none credible), recipe ihga106 pages 2–13 play mode · backfill: social-science ch-04 (3 CrashCourse World History videos for all) · next: hindi ch-07 मैं और मेरा देश
 - 2026-12-16 00:55 UTC · Class 12 · Priority: english-core writing-invitation question bank (writing skill; no NCERT chapter) · 6 → 25 Qs: 7 warm-up MCQs, 5 two-mark script-style items, 7 four-mark tasks (3 formal cards incl. family hosts, informal invitation, formal acceptance, formal regret, informal acceptance); old q03–q06 script-style top-level answers, q01–q02 hints, two wrong weekdays fixed; RSVP recall front + card label sizes fixed · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-letter (6 Qs)
 - 2026-12-16 00:55 UTC · Class 9 · hindi ch-07 मैं और मेरा देश · new chapter in Hindi: 14 sections (one per turn of the essay + genre, grammar, writing), five-rings figure + ng-draw, "एक का असर" innovation (litter graph, 2 numericals, the one-vote Nathdwara 2008 side note), 25 questions, 11 cards, 20 new dictionary entries (29 links), 4 timeline events, 3 videos for all (Down To Earth Indore, Vox election, TED-Ed Braille), 0 X, recipe ihga107 · backfill: social-science ch-05 (3 videos: Khan Academy Maurya, CrashCourse Buddha and Ashoka, TED-Ed Silk Road); every Class 9 Maths/Science/SST chapter now has videos · next: hindi ch-08 पद (रैदास)
+- 2026-12-16 01:54 UTC · Class 9 · hindi ch-08 पद (रैदास) · first poem chapter: 13 sections, पाँच जोड़ियाँ figure + science section (सुहागा/borax numerical, wick, chakor myth), 25 questions, 10 cards, 23 new dictionary entries (+4 hindi senses), 3 videos (2 for all, 1 admin-only), 0 X cards (nothing credible), 3 timeline events, recipe ihga108 (page 4, verse) · backfill: none left in Class 9 · next: Class 9 hindi ch-09 राम-लक्ष्मण-परशुराम संवाद
