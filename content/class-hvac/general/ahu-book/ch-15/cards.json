@@ -1,0 +1,106 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: every number has a state",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Read the state</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">before the number</text></svg>",
+  "back": "Airflow is at some density; fan power is at some filter state. A number without its state cannot be checked.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: compare at the same state",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">same air, same dirt,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">same duct</text></svg>",
+  "back": "Most 'savings' between offers are a different state, not a better fan.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: a certificate is not an approval",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">certificate = numbers checked</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">approval = may install</text></svg>",
+  "back": "Eurovent or AHRI checks the maker's numbers; Dubai Central Laboratory, Civil Defence and the green rules let you install it.",
+  "stars": 3
+ },
+ {
+  "id": "sheet",
+  "kind": "figure",
+  "title": "Reading a selection",
+  "svg": "ref: notes#ch15-sheet",
+  "back": "Air state → box → sections → fan → sound → summary and certificate. A Big Cold Fan Sings.",
+  "stars": 3
+ },
+ {
+  "id": "density",
+  "kind": "formula",
+  "title": "Air density from the gas law",
+  "tex": "\\rho=\\dfrac{p}{RT}",
+  "legend": [
+   "R = 287 J/(kg·K)",
+   "T = kelvin"
+  ],
+  "back": "12 °C ≈ 1.24 kg/m³; 46 °C ≈ 1.11. 6.3 kg/s is 5.1 m³/s at the fan, 5.7 at the intake.",
+  "stars": 3
+ },
+ {
+  "id": "power",
+  "kind": "formula",
+  "title": "Fan electrical power",
+  "tex": "P=\\dfrac{q\\,\\Delta p_t}{\\eta_{sys}}",
+  "legend": [
+   "q = m³/s",
+   "Δp_t = Pa"
+  ],
+  "back": "5.5 m³/s, 1000 Pa, 0.60 → 9.2 kW, SFP about 1.7. A '6 kW' rival implies 0.92: a different state.",
+  "stars": 3
+ },
+ {
+  "id": "build",
+  "kind": "process",
+  "title": "Total pressure build-up",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"pressure build-up\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M10,80 H250\"/><rect x=\"10\" y=\"70\" width=\"32\" height=\"10\" class=\"u\"/><rect x=\"50\" y=\"45\" width=\"32\" height=\"35\" class=\"u\"/><rect x=\"90\" y=\"60\" width=\"32\" height=\"20\" class=\"u\"/><rect x=\"130\" y=\"55\" width=\"32\" height=\"25\" class=\"u\"/><rect x=\"170\" y=\"72\" width=\"32\" height=\"8\" class=\"u\"/><rect x=\"210\" y=\"65\" width=\"32\" height=\"15\" class=\"u\"/><text x=\"10\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"10\">louvre filters wheel coil fan silencer</text></svg>",
+  "back": "Ext + each section; filters at final drop for the duty (1100 Pa), at design drop for energy (1000 Pa).",
+  "stars": 3
+ },
+ {
+  "id": "classes",
+  "kind": "compare",
+  "title": "Eurovent classes (2016)",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Eurovent class table\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"22\" fill=\"currentColor\" stroke=\"none\">A+  1.4 m/s  83 %</text><text x=\"15\" y=\"38\" fill=\"currentColor\" stroke=\"none\">A    1.6 m/s  78 %</text><text x=\"15\" y=\"54\" fill=\"currentColor\" stroke=\"none\">B    1.8 m/s  73 %</text><text x=\"15\" y=\"70\" fill=\"currentColor\" stroke=\"none\">C    2.0 m/s  68 %</text><text x=\"15\" y=\"86\" fill=\"currentColor\" stroke=\"none\">D    2.2 m/s  63 %</text></svg>",
+  "back": "Speed and heat-recovery criteria (REHVA Journal); also HR pressure drop and fan efficiency. RS 6/C/005-2016.",
+  "stars": 2
+ },
+ {
+  "id": "ahri",
+  "kind": "compare",
+  "title": "AHRI 430 vs 1350",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"AHRI programmes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"35\" fill=\"currentColor\" stroke=\"none\">430/431: supply fan</text><text x=\"15\" y=\"55\" fill=\"currentColor\" stroke=\"none\">speed, electrical power</text><text x=\"15\" y=\"80\" fill=\"currentColor\" stroke=\"none\">1350/1351: casing</text><text x=\"15\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">deflection, leakage, U, TB</text></svg>",
+  "back": "Two separate US programmes. AHRI casing classes are not EN 1886 classes.",
+  "stars": 2
+ },
+ {
+  "id": "cda",
+  "kind": "mnemonic",
+  "title": "Compliance answers",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"C D A\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"20\" y=\"40\" fill=\"currentColor\" stroke=\"none\">C · D · A</text><text x=\"20\" y=\"70\" fill=\"currentColor\" stroke=\"none\">never N(oted)</text></svg>",
+  "back": "Comply with evidence; Deviate with how and why; Alternative priced apart. 'Noted' gets enforced as comply.",
+  "stars": 3
+ },
+ {
+  "id": "same",
+  "kind": "mnemonic",
+  "title": "Same air, same dirt, same duct",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"same state\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"20\" y=\"35\" fill=\"currentColor\" stroke=\"none\">same airflow + density</text><text x=\"20\" y=\"58\" fill=\"currentColor\" stroke=\"none\">same filter state</text><text x=\"20\" y=\"81\" fill=\"currentColor\" stroke=\"none\">same external pressure</text></svg>",
+  "back": "Different states, not better fans, explain most 'savings' between offers.",
+  "stars": 3
+ },
+ {
+  "id": "uae",
+  "kind": "process",
+  "title": "UAE approvals for an AHU",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"UAE approvals\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"30\" fill=\"currentColor\" stroke=\"none\">DCL: insulation</text><text x=\"15\" y=\"55\" fill=\"currentColor\" stroke=\"none\">Civil Defence: fire items</text><text x=\"15\" y=\"80\" fill=\"currentColor\" stroke=\"none\">Al Sa'fat / Estidama</text></svg>",
+  "back": "Voluntary certificates prove performance; local approvals let it be installed. The authority sets the list per project.",
+  "stars": 2
+ }
+]

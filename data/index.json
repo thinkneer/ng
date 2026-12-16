@@ -14801,33 +14801,110 @@
                       "number": 15,
                       "title": "Selection and the data sheet",
                       "unit": "C",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Reading a selection in airflow order · fan duty at final filters, density basis, power and SFP · coil, wheel and sound lines · Eurovent energy classes, AHRI 430 and 1350 · the compliance statement · UAE approvals · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 6,
+                        "figure": 1,
+                        "mnemonic": 3,
+                        "fill": 2,
+                        "numerical": 1,
+                        "compare": 1
+                      },
+                      "words": 3141,
+                      "read_minutes": 12,
+                      "cards": 12,
+                      "mnemonics": 5
                     },
                     {
                       "id": "ch-16",
                       "number": 16,
                       "title": "Factory tests, delivery, installation and commissioning",
                       "unit": "C",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Witness tests: real-unit casing leakage at ±400 Pa, coil pressure, points, run and one fan out · shipping splits, spreader bars, sling tension, storage · installation checks · start-up order · TAB: traverse and inlet-ring k factor · the whole project, tender to first summer",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 6,
+                        "numerical": 2,
+                        "figure": 1,
+                        "fill": 1,
+                        "mnemonic": 2,
+                        "steps": 1
+                      },
+                      "words": 2854,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-17",
                       "number": 17,
                       "title": "An AHU site casebook",
                       "unit": "C",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "A method for any fault: measure, compare, split, cheapest check first · water where it should not be · warm or humid rooms · noise and vibration · falling airflow and the pressure survey · smells and sand · controls that fight · the hospital's first-year log",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 6,
+                        "steps": 1,
+                        "mnemonic": 2,
+                        "numerical": 3,
+                        "fill": 1
+                      },
+                      "words": 2321,
+                      "read_minutes": 9,
+                      "cards": 10,
+                      "mnemonics": 3
                     }
                   ]
                 }
@@ -14847,10 +14924,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 14,
-                "mustknow": 14,
-                "formulas": 14,
-                "questions": 14,
+                "notes": 17,
+                "mustknow": 17,
+                "formulas": 17,
+                "questions": 17,
                 "chapters": 17
               },
               "exam_mode": null

@@ -1,0 +1,748 @@
+[
+ {
+  "id": "hv-ahu-16-q01",
+  "chapter": "ch-16",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "EN 1886:2025 tests casing air leakage at:",
+  "options": [
+   "−400 Pa and +700 Pa",
+   "+400 Pa and −400 Pa",
+   "+1000 Pa only",
+   "−200 Pa only"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** ±400 Pa; the 2007 edition used −400 and +700 Pa."
+ },
+ {
+  "id": "hv-ahu-16-q02",
+  "chapter": "ch-16",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A factory witness test cannot prove:",
+  "options": [
+   "coil pressure tightness",
+   "casing leakage",
+   "fan rotation and vibration",
+   "coil capacity at the design day"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** No design-day air at the factory; the certificate and the site prove it."
+ },
+ {
+  "id": "hv-ahu-16-q03",
+  "chapter": "ch-16",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An AHU section should be lifted by:",
+  "options": [
+   "its panels",
+   "the coil headers",
+   "the base frame lugs",
+   "the fan shaft"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The base frame lugs, with a spreader bar."
+ },
+ {
+  "id": "hv-ahu-16-q04",
+  "chapter": "ch-16",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Before any fan runs for the first time, you must:",
+  "options": [
+   "balance the water",
+   "prove fire stop, end switches and interlocks",
+   "set the BMS graphics",
+   "fit the final filters only"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Protections first."
+ },
+ {
+  "id": "hv-ahu-16-q05",
+  "chapter": "ch-16",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Fan shipping restraints must be removed before the first run.<br>**Reason (R):** Shipping restraints stop the fan moving on its mounts during transport.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both true, but the reason for removal is that locked mounts pass vibration straight into the structure."
+ },
+ {
+  "id": "hv-ahu-16-q06",
+  "chapter": "ch-16",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** If an inlet-ring tap pressure doubles, the fan's airflow doubles.<br>**Reason (R):** The flow follows q = k√Δp.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false (flow rises by √2); R is true."
+ },
+ {
+  "id": "hv-ahu-16-q07",
+  "chapter": "ch-16",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: leakage",
+  "stem": "A casing has 90 m² of panel and its class allows 0.44 L/s per m² at the test pressure. Find the allowed leak and its share of a 4.0 m³/s design flow.",
+  "hint": "q_L = f A.",
+  "model_answer": "**Approach:** rate times area.\n\n$$q_L = 90 \\times 0.44 \\approx 39.6 \\text{ L/s}$$\n\n$$\\boxed{\\approx 0.99\\,\\% \\text{ of } 4.0 \\text{ m}^3/\\text{s}}$$\n\n**Where people slip:** mixing L/s and m³/s.\n\n:::tip A complete answer shows\n- allowance\n- share\n:::",
+  "scheme": [
+   {
+    "step": "39.6 L/s",
+    "marks": 1
+   },
+   {
+    "step": "0.99 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q08",
+  "chapter": "ch-16",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: statics",
+  "stem": "A 1.8 t section hangs on two slings at 45° above the horizontal. Find the tension in each sling.",
+  "hint": "T = W / (2 sin θ).",
+  "model_answer": "**Approach:** vertical equilibrium.\n\n$$T = \\frac{1800 \\times 9.81}{2 \\sin 45°}$$\n\n$$\\boxed{T \\approx 12.5 \\text{ kN}}$$\n\n**Where people slip:** using mass, not weight.\n\n:::tip A complete answer shows\n- equilibrium\n- value\n:::",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "12.5 kN",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q09",
+  "chapter": "ch-16",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: flow measurement",
+  "stem": "A plug fan has k = 260 (q in m³/h, Δp in Pa). Its tap reads 300 Pa. Find its flow in m³/s, and the total for four such fans at the same reading.",
+  "hint": "q = k√Δp, then ÷ 3600.",
+  "model_answer": "**Approach:** k factor.\n\n$$q = 260\\sqrt{300} \\approx 4503 \\text{ m}^3/\\text{h}$$\n\n$$q \\approx 1.25 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{4 \\text{ fans} \\approx 5.0 \\text{ m}^3/\\text{s}}$$\n\n**Where people slip:** forgetting the 3600.\n\n:::tip A complete answer shows\n- one fan\n- four fans\n:::",
+  "scheme": [
+   {
+    "step": "1.25",
+    "marks": 1
+   },
+   {
+    "step": "5.0",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q10",
+  "chapter": "ch-16",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: flow measurement",
+  "stem": "Each fan of an array must move 1.5 m³/s. Its k factor is 300 (m³/h, Pa). What tap pressure should the TAB engineer see?",
+  "hint": "Invert q = k√Δp.",
+  "model_answer": "**Approach:** invert.\n\n$$q = 1.5 \\times 3600 = 5400 \\text{ m}^3/\\text{h}$$\n\n$$\\boxed{\\Delta p = (5400/300)^2 = 324 \\text{ Pa}}$$\n\n**Where people slip:** squaring before converting units.\n\n:::tip A complete answer shows\n- units\n- pressure\n:::",
+  "scheme": [
+   {
+    "step": "5400 m³/h",
+    "marks": 1
+   },
+   {
+    "step": "324 Pa",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q11",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why is the factory the best place to find faults in an AHU, and what should a witness test therefore cover?",
+  "hint": "Cost of a fix in each place.",
+  "model_answer": "**Approach:** cost of a fault by place.\n\n1. In the factory a panel, coil or wiring fault is fixed in <u>hours with the right tools</u>; on a roof it needs a crane, access and a shutdown.\n2. So test what can be tested there: <mark>materials, coil pressure, casing leakage, wiring and points, run and N+1</mark>.\n3. Leave capacity and room sound to the certificate and the site, and say so in the plan.\n\n**Where people slip:** a witness test that is a factory tour.\n\n:::tip A complete answer shows\n- cost\n- coverage\n- limits\n:::",
+  "scheme": [
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Coverage",
+    "marks": 1
+   },
+   {
+    "step": "Limits",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q12",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "List four storage rules for AHUs on a Gulf site and what each prevents.",
+  "hint": "Dust, sun, humidity, standing still.",
+  "model_answer": "**Approach:** each rule against its harm.\n\n1. <u>Off the ground, level</u>: frame twist and standing water. <u>Openings capped</u>: dust and water in coils.\n2. <u>Shaded, doors closed, sensors sealed</u>: wrap and controller damage.\n3. <u>Turn shafts by hand</u> at set intervals: <mark>bearing marks</mark> from standing still.\n\n**Where people slip:** storing with doors open 'for ventilation'.\n\n:::tip A complete answer shows\n- ground and caps\n- closed and shaded\n- shafts\n:::",
+  "scheme": [
+   {
+    "step": "Ground and caps",
+    "marks": 1
+   },
+   {
+    "step": "Closed",
+    "marks": 1
+   },
+   {
+    "step": "Shafts",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q13",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why are chilled-water pipes flushed on a bypass before the coil is filled, and what else on the coil connection helps?",
+  "hint": "What is in new pipes?",
+  "model_answer": "**Approach:** debris and the coil's tubes.\n\n1. New pipes carry <u>weld slag, sand and scale</u>; the coil's small tubes and the control valve catch it.\n2. Flushing on a <mark>bypass</mark> sends it to the drain, not the coil.\n3. A <u>strainer</u> before the valve catches the rest; isolating valves and unions let the coil be removed.\n\n**Where people slip:** flushing through the coil 'to save time'.\n\n:::tip A complete answer shows\n- debris\n- bypass\n- strainer and valves\n:::",
+  "scheme": [
+   {
+    "step": "Debris",
+    "marks": 1
+   },
+   {
+    "step": "Bypass",
+    "marks": 1
+   },
+   {
+    "step": "Strainer",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q14",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare a duct traverse with an inlet-ring k factor for measuring a rooftop FAHU's airflow.",
+  "hint": "Straight duct needed?",
+  "model_answer": "**Approach:** accuracy depends on conditions.\n\n1. <u>Traverse</u>: needs a long straight duct for an even profile; rooftop units rarely have one.\n2. <u>Inlet ring</u>: built into each plug fan; one reading per fan with the maker's k; works in a short unit.\n3. The ring depends on a <mark>clean, unobstructed inlet</mark> and the right k and units; cross-check one fan by another method where possible.\n\n**Where people slip:** a traverse right after a bend.\n\n:::tip A complete answer shows\n- traverse\n- ring\n- limits\n:::",
+  "scheme": [
+   {
+    "step": "Traverse",
+    "marks": 1
+   },
+   {
+    "step": "Ring",
+    "marks": 1
+   },
+   {
+    "step": "Limits",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q15",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: leakage and energy",
+  "stem": "At the witness test, a casing of 115 m² leaks 52 L/s at −400 Pa. The 2007 classes allow L1 0.15, L2 0.44, L3 1.32 L/s·m². Find its rate per m², the class it meets, its share of 5.5 m³/s, and the cooling lost if that much conditioned air (from 66.8 down to 33 kJ/kg) must be replaced and cooled again.",
+  "hint": "Rate = q/A; then ṁ Δh.",
+  "model_answer": "**Approach:** per-area rate against classes; then an energy balance.\n\n**Given:** 52 L/s, 115 m²; 5.5 m³/s; Δh 33.8 kJ/kg<br>**To find:** rate, class, share, loss\n\n**Solution:**\n\n$$f = 52/115 \\approx 0.45 \\text{ L/s·m}^2$$\n\n0.45 > 0.44: <u>fails L2</u>, meets L3.\n\n$$52/5500 \\approx 0.95\\,\\%$$\n\n$$Q = 0.052 \\times 1.2 \\times 33.8 \\approx 2.1 \\text{ kW}$$\n\n$$\\boxed{\\text{L3 only; about 2.1 kW lost}}$$\n\n**Check:** small against 213 kW, but continuous, and the spec asked for a class.\n\n:::tip A complete answer shows\n- rate\n- class\n- share\n- mass flow\n- loss\n:::\n\n**Where people slip:** passing it because 1 % 'is small'.\n\n**Going further:** where would you look for the leak first?",
+  "scheme": [
+   {
+    "step": "Rate",
+    "marks": 1
+   },
+   {
+    "step": "Class",
+    "marks": 1
+   },
+   {
+    "step": "Share",
+    "marks": 1
+   },
+   {
+    "step": "Mass flow",
+    "marks": 1
+   },
+   {
+    "step": "Loss",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q16",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: statics",
+  "stem": "A 3.2 t section has lugs 2.0 m apart. Without a spreader bar the hook is 1.0 m above the lugs, centred. Find the sling angle, each sling's tension, and the horizontal squeeze each puts on the casing. What changes with a spreader bar?",
+  "hint": "Geometry, then statics.",
+  "model_answer": "**Approach:** statics of a two-sling lift.\n\n**Given:** W = 3.2 t; half-span 1.0 m; height 1.0 m<br>**To find:** θ, T, horizontal pull\n\n**Solution:**\n\n$$\\tan\\theta = 1.0/1.0 \\Rightarrow \\theta = 45°$$\n\n$$T = \\frac{3200 \\times 9.81}{2 \\sin 45°} \\approx 22.2 \\text{ kN}$$\n\n$$H = T\\cos 45° \\approx 15.7 \\text{ kN}$$\n\n$$\\boxed{22.2 \\text{ kN; 15.7 kN squeeze each}}$$\n\nWith a spreader bar the slings to the casing are vertical: each carries 15.7 kN and the squeeze is <mark>zero</mark>; the bar takes it.\n\n:::tip A complete answer shows\n- angle\n- tension\n- squeeze\n- spreader effect\n- sense check\n:::\n\n**Where people slip:** treating the squeeze as harmless.\n\n**Going further:** what does the squeeze do to door seals?",
+  "scheme": [
+   {
+    "step": "θ",
+    "marks": 1
+   },
+   {
+    "step": "T",
+    "marks": 1
+   },
+   {
+    "step": "H",
+    "marks": 1
+   },
+   {
+    "step": "Spreader effect",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q17",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: flow measurement",
+  "stem": "TAB on a 4-fan array (k = 348, m³/h and Pa) reads 210, 195, 205 and 130 Pa. Design is 5.5 m³/s in total. Find each flow, the total and its error, and suggest what to check on the low fan.",
+  "hint": "q = k√Δp each.",
+  "model_answer": "**Approach:** per-fan flows, then sum.\n\n**Given:** k = 348; readings<br>**To find:** flows, total, error\n\n**Solution:**\n\n$$q_1 \\approx 1.40, \\; q_2 \\approx 1.35, \\; q_3 \\approx 1.38$$\n\n$$q_4 \\approx 1.10 \\text{ m}^3/\\text{s}$$\n\n$$\\Sigma q \\approx 5.24 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{\\approx 4.8\\,\\% \\text{ short}}$$\n\nLow fan: <u>backdraft damper</u> not fully open, inlet obstructed, wrong speed setting or a faulty tap tube.\n\n:::tip A complete answer shows\n- three flows\n- low flow\n- total\n- error\n- checks\n:::\n\n**Where people slip:** raising every fan's speed before finding the low one's cause.\n\n**Going further:** what does a stuck backdraft damper do with one fan out?",
+  "scheme": [
+   {
+    "step": "Three flows",
+    "marks": 1
+   },
+   {
+    "step": "Low flow",
+    "marks": 1
+   },
+   {
+    "step": "Total",
+    "marks": 1
+   },
+   {
+    "step": "Error",
+    "marks": 1
+   },
+   {
+    "step": "Checks",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q18",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: gas law",
+  "stem": "The design is 6.3 kg/s. TAB measures 5.2 m³/s at the fan, where the air is 14 °C during the test (101 325 Pa). Find the mass flow now and at the design fan temperature of 12 °C (same speed, same volume), and judge.",
+  "hint": "ρ = p/(RT); mass = ρ q.",
+  "model_answer": "**Approach:** a fan at fixed speed moves the same volume; mass follows density.\n\n**Given:** 5.2 m³/s; 14 °C, 12 °C<br>**To find:** mass flows\n\n**Solution:**\n\n$$\\rho_{14} = \\frac{101\\,325}{287 \\times 287.15} \\approx 1.229$$\n\n$$\\dot m_{14} \\approx 6.39 \\text{ kg/s}$$\n\n$$\\rho_{12} \\approx 1.238$$\n\n$$\\dot m_{12} \\approx 6.44 \\text{ kg/s}$$\n\n$$\\boxed{\\text{Meets 6.3 kg/s, about 2 \\% over}}$$\n\n**Check:** colder air at design is denser, so it only gets better.\n\n:::tip A complete answer shows\n- ρ at 14\n- mass now\n- ρ at 12\n- mass at design\n- verdict\n:::\n\n**Where people slip:** comparing 5.2 with 5.5 m³/s and calling it short.\n\n**Going further:** would you trim the speed?",
+  "scheme": [
+   {
+    "step": "ρ14",
+    "marks": 1
+   },
+   {
+    "step": "Mass now",
+    "marks": 1
+   },
+   {
+    "step": "ρ12",
+    "marks": 1
+   },
+   {
+    "step": "Mass at design",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q19",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Write the start-up order for a FAHU in five steps and give the reason for the order at each.",
+  "hint": "What protects what?",
+  "model_answer": "**Approach:** nothing runs before what protects it.\n\n1. <u>Clean inside, fit filters</u>: debris would be thrown into coil and wheel.\n2. <u>Prove protections</u> (fire stop, end switches, interlocks): a fan against closed dampers can damage ducts.\n3. <u>Electrical checks</u> (insulation, earth, phase order): wrong rotation or a fault before any run.\n4. <u>Fans then water</u>: run and record; flush on bypass, fill and vent the coil.\n5. <u>Sequence end to end</u>, then TAB: the controls work only once everything they move is proven.\n\n:::tip A complete answer shows\n- clean\n- protect\n- electrical\n- fans and water\n- sequence\n:::\n\n**Where people slip:** running fans 'just to dry it out' first.\n\n**Going further:** where in this order does the UV lamp interlock go?",
+  "scheme": [
+   {
+    "step": "Clean",
+    "marks": 1
+   },
+   {
+    "step": "Protect",
+    "marks": 1
+   },
+   {
+    "step": "Electrical",
+    "marks": 1
+   },
+   {
+    "step": "Fans and water",
+    "marks": 1
+   },
+   {
+    "step": "Sequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q20",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: vibration",
+  "stem": "A fan runs at 1450 rpm on spring isolators with 25 mm static deflection. Find the isolators' natural frequency, the frequency ratio and the transmissibility (undamped). What happens if the shipping restraints are left locked?",
+  "hint": "f_n = (1/2π)√(g/δ); T = 1/(r² − 1).",
+  "model_answer": "**Approach:** single-degree-of-freedom isolation.\n\n**Given:** 1450 rpm; δ = 25 mm<br>**To find:** f_n, r, T\n\n**Solution:**\n\n$$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{9.81}{0.025}} \\approx 3.15 \\text{ Hz}$$\n\n$$f = 1450/60 \\approx 24.2 \\text{ Hz}$$\n\n$$r \\approx 7.7$$\n\n$$\\boxed{T = \\frac{1}{r^2 - 1} \\approx 1.7\\,\\%}$$\n\nLocked restraints make the mount rigid: nearly <mark>all</mark> the vibration goes into the roof.\n\n:::tip A complete answer shows\n- f_n\n- f\n- r\n- T\n- restraints\n:::\n\n**Where people slip:** using rpm as Hz.\n\n**Going further:** why is r below √2 dangerous?",
+  "scheme": [
+   {
+    "step": "f_n",
+    "marks": 1
+   },
+   {
+    "step": "f",
+    "marks": 1
+   },
+   {
+    "step": "r",
+    "marks": 1
+   },
+   {
+    "step": "T",
+    "marks": 1
+   },
+   {
+    "step": "Restraints",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q21",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydraulics",
+  "stem": "A coil is rated 40 kPa water drop at 7.0 L/s. On site it reads 45 kPa. Estimate the flow, the error, and what you do; why is a slight overflow not harmless on a FAHU plant?",
+  "hint": "Δp ∝ q².",
+  "model_answer": "**Approach:** square law through a fixed resistance.\n\n**Given:** 40 kPa at 7.0 L/s; 45 kPa<br>**To find:** q, error\n\n**Solution:**\n\n$$q = 7.0\\sqrt{45/40} \\approx 7.42 \\text{ L/s}$$\n\n$$\\boxed{\\approx 6\\,\\% \\text{ high}}$$\n\nTrim the balancing valve (or set the pressure-independent valve's maximum) to 7.0 L/s.\n\nOverflow here <u>starves other coils</u> on the same pumps and lowers the return temperature, which cuts the chillers' efficiency.\n\n:::tip A complete answer shows\n- law\n- flow\n- error\n- action\n- plant effect\n:::\n\n**Where people slip:** 'more water, more cooling, fine'.\n\n**Going further:** how does a low return temperature hurt chillers?",
+  "scheme": [
+   {
+    "step": "Law",
+    "marks": 1
+   },
+   {
+    "step": "Flow",
+    "marks": 1
+   },
+   {
+    "step": "Error",
+    "marks": 1
+   },
+   {
+    "step": "Action",
+    "marks": 1
+   },
+   {
+    "step": "Plant effect",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q22",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Write a five-item witness test plan for the project FAHUs with an acceptance rule for each.",
+  "hint": "What can the factory prove?",
+  "model_answer": "**Approach:** test what the factory can prove, with a pass rule.\n\n1. <u>Materials</u>: skin, insulation, coating, pan grade as submitted; pass = matches the approved data.\n2. <u>Coil pressure</u>: held at test pressure; pass = no drop.\n3. <u>Casing leakage</u> at the edition's pressures; pass = within the class (<mark>L1 ≈ 17 L/s</mark> on 115 m² under 2007).\n4. <u>Points</u>: every point forced; pass = seen at the controller; fire stop works.\n5. <u>Run</u>: current, vibration within limits; one fan stopped, N+1 alarm and speed-up.\n\n:::tip A complete answer shows\n- materials\n- pressure\n- leakage\n- points\n- run\n:::\n\n**Where people slip:** no pass rule written in advance.\n\n**Going further:** who signs the result?",
+  "scheme": [
+   {
+    "step": "Materials",
+    "marks": 1
+   },
+   {
+    "step": "Pressure",
+    "marks": 1
+   },
+   {
+    "step": "Leakage",
+    "marks": 1
+   },
+   {
+    "step": "Points",
+    "marks": 1
+   },
+   {
+    "step": "Run",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q23",
+  "chapter": "ch-16",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): in the first summer, the ward under FAHU-03 hears a hum, and one fan-section door sweats on humid mornings. Its fan section was lifted on angled slings without a spreader bar, and its start-up sheet has no vibration reading.*",
+  "hint": "Installation faults.",
+  "parts": [
+   {
+    "stem": "Likely cause of the hum?",
+    "marks": 1,
+    "model_answer": "Shipping restraints still locked on the fan mounts."
+   },
+   {
+    "stem": "How to confirm?",
+    "marks": 1,
+    "model_answer": "Inspect the mounts; vibration falls once they are freed."
+   },
+   {
+    "stem": "Why does the door leak?",
+    "marks": 1,
+    "model_answer": "Sling squeeze racked the casing; frame out of square."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Free mounts; re-square or shim the frame, adjust or replace door seals; spreader bar next time."
+   }
+  ],
+  "model_answer": "**Approach:** installation causes first.\n\n**(i)** <mark>Restraints</mark>.\n\n**(ii)** Inspect.\n\n**(iii)** Squeeze.\n\n**(iv)** Fix and method statement.\n\n:::tip A complete answer shows\n- cause\n- check\n- door\n- fix\n:::\n\n**Where people slip:** blaming fan balance first.\n\n**Going further:** what goes into the lifting method statement?"
+ },
+ {
+  "id": "hv-ahu-16-q24",
+  "chapter": "ch-16",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): TAB shows FAHU-02 at 5.24 m³/s; one fan's tap reads 130 Pa while the others read about 200 Pa. Air at the fan is 14 °C.*",
+  "hint": "Find the cause before the fix.",
+  "parts": [
+   {
+    "stem": "Is the unit short in mass?",
+    "marks": 1,
+    "model_answer": "5.24 × 1.229 ≈ 6.44 kg/s: no, above 6.3."
+   },
+   {
+    "stem": "Why still act?",
+    "marks": 1,
+    "model_answer": "One fan low means lost redundancy and noise risk."
+   },
+   {
+    "stem": "What to check?",
+    "marks": 1,
+    "model_answer": "Backdraft damper, inlet obstruction, speed setting, tap tube."
+   },
+   {
+    "stem": "Record?",
+    "marks": 1,
+    "model_answer": "Readings, cause, fix and the re-test in the TAB report."
+   }
+  ],
+  "model_answer": "**Approach:** mass first, then the fault.\n\n**(i)** <mark>6.44 kg/s</mark>.\n\n**(ii)** N+1.\n\n**(iii)** Checks.\n\n**(iv)** Report.\n\n:::tip A complete answer shows\n- mass\n- why act\n- checks\n- record\n:::\n\n**Where people slip:** raising all speeds to hit 5.5 m³/s.\n\n**Going further:** what if the backdraft damper had failed shut?"
+ },
+ {
+  "id": "hv-ahu-16-q25",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "At a witness test the casing leaks twice its class. The client's engineer wants to reject the unit; production says 'it will tighten on site'. What do you do?",
+  "hint": "Evidence, then a fix before shipping.",
+  "model_answer": "**Approach:** the panel wants integrity under schedule pressure.\n\n1. <u>Do not argue the number</u>: find the leak (smoke pencil, soapy water at joints, doors, penetrations) with the client present.\n2. <u>Fix and re-test</u> before shipping; casings do not tighten on site, they loosen in transport.\n3. <u>Record</u> the cause and the fix, and feed it back to production so the next unit passes first time.\n\n:::tip A complete answer shows\n- find it\n- fix and re-test\n- record and feed back\n:::\n\n**Where people slip:** promising a site fix to keep the truck slot.\n\n**Going further:** how would you change the production check so this is found before the witness?",
+  "scheme": [
+   {
+    "step": "Do not argue the number",
+    "marks": 1
+   },
+   {
+    "step": "Fix and re-test before shipping; casings do not tighten on site, they loosen in transport.",
+    "marks": 1
+   },
+   {
+    "step": "Record the cause and the fix, and feed it back to production so the next unit passes first",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q26",
+  "chapter": "ch-16",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A site team says your units arrive 'damaged' every time: racked doors and dented panels. How do you find out whether it is transport, lifting or the product?",
+  "hint": "Trace the chain of custody.",
+  "model_answer": "**Approach:** the panel tests root-cause thinking across factory, logistics and site.\n\n1. <u>Photographs at each hand-over</u>: leaving the factory, arrival, after lifting.\n2. <u>Compare the damage pattern</u>: racking suggests lifting without a spreader bar; dents suggest transport or storage.\n3. <u>Fix at the cause</u>: lifting instructions on the unit, a spreader bar in the scope, packing changes, or a stiffer base frame if the product is weak.\n\n:::tip A complete answer shows\n- evidence\n- pattern\n- fix the cause\n:::\n\n**Where people slip:** blaming the site without evidence.\n\n**Going further:** what would you put on a label on the unit itself?",
+  "scheme": [
+   {
+    "step": "Photographs at each hand-over",
+    "marks": 1
+   },
+   {
+    "step": "Compare the damage pattern",
+    "marks": 1
+   },
+   {
+    "step": "Fix at the cause",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q27",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Customers ask for factory witness tests on more and more orders. Should you offer a standard paid witness-test package? Build the case.",
+  "hint": "Cost, value, capacity, trust.",
+  "model_answer": "**Approach:** the panel tests turning a service request into a product with a price.\n\n1. <u>Demand</u>: count the requests and which markets ask (hospitals, data centres, government jobs).\n2. <u>Cost</u>: test rig time, staff, client hosting, schedule slots.\n3. <u>Offer</u>: a <mark>standard package</mark> (materials, coil pressure, casing leakage, points, run with one fan out) at a fixed price; extras priced apart.\n4. <u>Value</u>: fewer site disputes, stronger submittals, a selling point against rivals who refuse tests.\n5. <u>Risk</u>: failures in front of clients; mitigate by internal pre-tests and a re-test rule.\n\n:::tip A complete answer shows\n- demand\n- cost\n- offer\n- value\n- risk\n:::\n\n**Where people slip:** giving tests away free on every order without counting the cost.\n\n**Going further:** how would you price a re-test after a failure?",
+  "scheme": [
+   {
+    "step": "Demand",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-16-q28",
+  "chapter": "ch-16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Most of your site complaints come from installation (frames not level, traps wrong, restraints left on), not the product. Should you offer supervision of installation and start-up as a product line?",
+  "hint": "Where does the margin and the risk sit?",
+  "model_answer": "**Approach:** the panel tests extending the product into service and owning outcomes.\n\n1. <u>Evidence</u>: classify last year's complaints; show what share were installation.\n2. <u>Offer</u>: supervision visits at set points (base, joining, drain, start-up) plus a <mark>start-up report</mark> that starts the warranty.\n3. <u>Economics</u>: priced per visit; offsets warranty cost and protects the brand.\n4. <u>Capability</u>: trained field engineers in each country; partner where you lack them.\n5. <u>Risk</u>: you take some liability for others' work; define the scope and sign-offs clearly.\n\n:::tip A complete answer shows\n- evidence\n- offer\n- economics\n- capability\n- risk\n:::\n\n**Where people slip:** blaming installers while warranty costs grow.\n\n**Going further:** which KPI would show the line is working after a year?",
+  "scheme": [
+   {
+    "step": "Evidence",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Economics",
+    "marks": 1
+   },
+   {
+    "step": "Capability",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ }
+]

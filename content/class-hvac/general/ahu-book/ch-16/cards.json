@@ -1,0 +1,110 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: find faults in the factory",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">an hour in the factory,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">a crane on the roof</text></svg>",
+  "back": "Test there: materials, coil pressure, leakage, points, run. Capacity and room sound rest on the certificate and site.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: most faults come after the factory",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">lifting · storage</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">· installation</text></svg>",
+  "back": "Angled slings rack casings, open doors let dust in, restraints left on pass vibration to the roof.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: protect before you power",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">prove safeties first,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">then measure mass flow</text></svg>",
+  "back": "Fire stop, end switches, interlocks before any fan runs; then record vibration per unit, mass flow and dew point.",
+  "stars": 3
+ },
+ {
+  "id": "fat",
+  "kind": "process",
+  "title": "A factory witness test",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"witness test steps\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"20\" fill=\"currentColor\" stroke=\"none\">1 documents, materials</text><text x=\"15\" y=\"37\" fill=\"currentColor\" stroke=\"none\">2 coil pressure</text><text x=\"15\" y=\"54\" fill=\"currentColor\" stroke=\"none\">3 casing leakage ±400 Pa</text><text x=\"15\" y=\"71\" fill=\"currentColor\" stroke=\"none\">4 insulation, points</text><text x=\"15\" y=\"88\" fill=\"currentColor\" stroke=\"none\">5 run, vibration, N+1</text></svg>",
+  "back": "Real unit. It cannot prove coil capacity or room sound.",
+  "stars": 3
+ },
+ {
+  "id": "leak",
+  "kind": "formula",
+  "title": "Casing leakage allowance",
+  "tex": "q_L=f\\,A",
+  "legend": [
+   "f = L/s per m²",
+   "A = panel m²"
+  ],
+  "back": "115 m² × 0.15 ≈ 17 L/s, about 0.3 % of 5.5 m³/s. EN 1886:2025 tests at ±400 Pa.",
+  "stars": 3
+ },
+ {
+  "id": "sling",
+  "kind": "formula",
+  "title": "Sling tension, two slings",
+  "tex": "T=\\dfrac{W}{2\\sin\\theta}",
+  "legend": [
+   "W = weight (N)",
+   "θ = above horizontal"
+  ],
+  "back": "2.5 t at 60° ≈ 14 kN each; at 30° ≈ 25 kN. Use a spreader bar.",
+  "stars": 2
+ },
+ {
+  "id": "lift",
+  "kind": "figure",
+  "title": "Lifting a section",
+  "svg": "ref: notes#ch16-lift",
+  "back": "Hook → angled slings → spreader bar → vertical slings → base frame lugs. Never by panels or coil headers.",
+  "stars": 2
+ },
+ {
+  "id": "store",
+  "kind": "process",
+  "title": "Storage on a Gulf site",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"storage rules\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"25\" fill=\"currentColor\" stroke=\"none\">off the ground, level</text><text x=\"15\" y=\"45\" fill=\"currentColor\" stroke=\"none\">openings capped</text><text x=\"15\" y=\"65\" fill=\"currentColor\" stroke=\"none\">shaded, doors closed</text><text x=\"15\" y=\"85\" fill=\"currentColor\" stroke=\"none\">turn shafts by hand</text></svg>",
+  "back": "Dust, sun and humidity are a test nobody asked for. Follow the maker's storage instructions.",
+  "stars": 2
+ },
+ {
+  "id": "install",
+  "kind": "mnemonic",
+  "title": "Level, Join, Free, Trap, Flush",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"installation mnemonic\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"40\" fill=\"currentColor\" stroke=\"none\">Level · Join · Free</text><text x=\"15\" y=\"70\" fill=\"currentColor\" stroke=\"none\">Trap · Flush</text></svg>",
+  "back": "Level base; full gaskets at joints; free fan mounts; trap to Ch 10 heights; flush pipes on bypass.",
+  "stars": 3
+ },
+ {
+  "id": "start",
+  "kind": "mnemonic",
+  "title": "Protect before you power",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"start-up order\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"30\" fill=\"currentColor\" stroke=\"none\">protections → power</text><text x=\"15\" y=\"55\" fill=\"currentColor\" stroke=\"none\">→ fans → water</text><text x=\"15\" y=\"80\" fill=\"currentColor\" stroke=\"none\">→ sequence</text></svg>",
+  "back": "Fire stop, end switches and interlocks proved before any fan runs.",
+  "stars": 3
+ },
+ {
+  "id": "kfac",
+  "kind": "formula",
+  "title": "Flow from an inlet-ring k factor",
+  "tex": "q=k\\sqrt{\\Delta p}",
+  "legend": [
+   "k = maker's constant",
+   "Δp = tap reading (Pa)"
+  ],
+  "back": "k 348, 400 Pa → 6960 m³/h ≈ 1.93 m³/s. Check the maker's units.",
+  "stars": 3
+ },
+ {
+  "id": "handover",
+  "kind": "process",
+  "title": "Handover pack",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"handover\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"25\" fill=\"currentColor\" stroke=\"none\">O&M manuals, as-builts</text><text x=\"15\" y=\"50\" fill=\"currentColor\" stroke=\"none\">TAB report, sequence</text><text x=\"15\" y=\"75\" fill=\"currentColor\" stroke=\"none\">spare filters, training</text></svg>",
+  "back": "The defects liability period starts here; what follows is the site casebook (Ch 17).",
+  "stars": 2
+ }
+]

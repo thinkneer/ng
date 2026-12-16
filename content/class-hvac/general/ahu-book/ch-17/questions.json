@@ -1,0 +1,749 @@
+[
+ {
+  "id": "hv-ahu-17-q01",
+  "chapter": "ch-17",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The first rule of AHU fault-finding is:",
+  "options": [
+   "replace the most likely part",
+   "measure and compare with design before changing anything",
+   "reset the controller",
+   "clean the filters"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Measure before you mend."
+ },
+ {
+  "id": "hv-ahu-17-q02",
+  "chapter": "ch-17",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Filter drop below design while wheel and coil drops are well above design most likely means:",
+  "options": [
+   "dirty filters",
+   "filter bypass",
+   "a fan running too fast",
+   "a blocked drain"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Dust is going round the filters and loading the wheel and coil."
+ },
+ {
+  "id": "hv-ahu-17-q03",
+  "chapter": "ch-17",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A steady tone from a plug fan is most often at:",
+  "options": [
+   "the supply frequency",
+   "the blade-pass frequency",
+   "the bearing frequency only",
+   "the room's echo"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Blades × rev/s."
+ },
+ {
+  "id": "hv-ahu-17-q04",
+  "chapter": "ch-17",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Sweating along the frame lines of a casing points first to:",
+  "options": [
+   "too thin insulation",
+   "a thermal bridge at the frame",
+   "a wet coil",
+   "high fan speed"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Frame bridges and seals, not the foam."
+ },
+ {
+  "id": "hv-ahu-17-q05",
+  "chapter": "ch-17",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A normal filter gauge reading shows the unit has no added resistance.<br>**Reason (R):** The filter gauge measures the drop across the filters only.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the wheel, coil and louvre are unmeasured; R is true."
+ },
+ {
+  "id": "hv-ahu-17-q06",
+  "chapter": "ch-17",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Changing two things at once wastes a fault-finding visit.<br>**Reason (R):** If it then works, you cannot tell which change fixed it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-17-q07",
+  "chapter": "ch-17",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A unit moves 6.0 m³/s through a coil face of 1.8 m × 1.5 m. Water is found after the coil. Find the face velocity and say whether velocity alone explains it if the fin limit is 2.5 m/s.",
+  "hint": "v = q/A.",
+  "model_answer": "**Approach:** continuity.\n\n$$v = \\frac{6.0}{1.8 \\times 1.5} \\approx 2.22 \\text{ m/s}$$\n\n$$\\boxed{2.22 < 2.5: \\text{look at the fins}}$$\n\nBelow the limit, so check dirty fins, a missing eliminator or local high velocity.\n\n**Where people slip:** using the casing area.\n\n:::tip A complete answer shows\n- velocity\n- next check\n:::",
+  "scheme": [
+   {
+    "step": "2.22 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Next check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q08",
+  "chapter": "ch-17",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "The pan sits at 450 Pa suction. Using H = P/(ρg) + 25 mm, find the trap drop H and the seal depth J = H/2.",
+  "hint": "Water: ρ = 1000 kg/m³.",
+  "model_answer": "**Approach:** a water column must hold the suction.\n\n$$\\frac{450}{1000 \\times 9.81} \\approx 0.046 \\text{ m} = 46 \\text{ mm}$$\n\n$$H \\approx 46 + 25 = 71 \\text{ mm}$$\n\n$$\\boxed{J \\approx 35 \\text{ mm}}$$\n\n**Where people slip:** using the fan's total pressure, not the pan's suction.\n\n:::tip A complete answer shows\n- H\n- J\n:::",
+  "scheme": [
+   {
+    "step": "71 mm",
+    "marks": 1
+   },
+   {
+    "step": "35 mm",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q09",
+  "chapter": "ch-17",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "A plug fan has 8 blades and runs at 1450 rpm. Find the blade-pass frequency and its octave band (bands centred at 125, 250, 500 Hz…, each about 0.71 to 1.41 times the centre).",
+  "hint": "z n / 60.",
+  "model_answer": "**Approach:** blades per second.\n\n$$f = 8 \\times 1450/60 \\approx 193 \\text{ Hz}$$\n\n$$\\boxed{250 \\text{ Hz band (177–354 Hz)}}$$\n\n**Where people slip:** forgetting to divide by 60.\n\n:::tip A complete answer shows\n- frequency\n- band\n:::",
+  "scheme": [
+   {
+    "step": "193 Hz",
+    "marks": 1
+   },
+   {
+    "step": "250 Hz band",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q10",
+  "chapter": "ch-17",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "On a humid night 6.3 kg/s enters the coil at 70.4 kJ/kg. Design off-coil is 33 kJ/kg; measured is 45 kJ/kg. Find the design load and the load the coil is actually taking.",
+  "hint": "ṁ Δh twice.",
+  "model_answer": "**Approach:** air-side load.\n\n$$\\dot Q_{design} = 6.3 \\times (70.4 - 33) \\approx 236 \\text{ kW}$$\n\n$$\\boxed{\\dot Q_{actual} \\approx 160 \\text{ kW}}$$\n\nAbout 76 kW short.\n\n**Where people slip:** using temperatures instead of enthalpy.\n\n:::tip A complete answer shows\n- design\n- actual\n:::",
+  "scheme": [
+   {
+    "step": "236 kW",
+    "marks": 1
+   },
+   {
+    "step": "160 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q11",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Describe the six-step method for any AHU fault and why each step comes in that order.",
+  "hint": "Symptom to log.",
+  "model_answer": "**Approach:** each step narrows the next.\n\n1. <u>Symptom</u> exactly (what, where, when); then <u>measure</u> the readings that bear on it.\n2. <u>Compare</u> with the selection and commissioning record; <u>split</u> air, water, controls, power.\n3. <u>Cheapest check first</u>, then <mark>fix, re-measure and log</mark>.\n\n**Where people slip:** starting with a part.\n\n:::tip A complete answer shows\n- symptom and measure\n- compare and split\n- check, fix, log\n:::",
+  "scheme": [
+   {
+    "step": "Symptom, measure",
+    "marks": 1
+   },
+   {
+    "step": "Compare, split",
+    "marks": 1
+   },
+   {
+    "step": "Fix, log",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q12",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Rooms are warm and the chilled-water valve is fully open. Which two readings split the fault, and what does each result mean?",
+  "hint": "Off-coil air; water temperatures.",
+  "model_answer": "**Approach:** split at the coil.\n\n1. <u>Water in and out</u>: arriving warm or too little flow → <mark>water side</mark> (plant, strainer, valve, balancing).\n2. <u>Water right but small temperature rise, off-coil air warm</u> → air side (fouled fins, bypass, air in tubes).\n3. <u>Off-coil air right</u> → the fault is beyond the AHU (rooms, doors, room units).\n\n**Where people slip:** reading only the BMS supply temperature.\n\n:::tip A complete answer shows\n- water side\n- air side\n- beyond the AHU\n:::",
+  "scheme": [
+   {
+    "step": "Water",
+    "marks": 1
+   },
+   {
+    "step": "Air",
+    "marks": 1
+   },
+   {
+    "step": "Beyond",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q13",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A ward smells musty only in the morning. Give three likely causes in the AHU and why mornings matter.",
+  "hint": "Overnight, what stays wet?",
+  "model_answer": "**Approach:** wet surfaces + still time.\n\n1. <u>Standing water</u> in the pan: poor slope or a trap that holds water back.\n2. <u>Wet insulation or a coil that never dries</u>; UV lamps off.\n3. Mornings: <mark>low airflow or a night setback</mark> lets smells build; the first air of the day carries them.\n\n**Where people slip:** blaming the room.\n\n:::tip A complete answer shows\n- pan\n- wet surfaces\n- why mornings\n:::",
+  "scheme": [
+   {
+    "step": "Pan",
+    "marks": 1
+   },
+   {
+    "step": "Wet surfaces",
+    "marks": 1
+   },
+   {
+    "step": "Mornings",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q14",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Sand appears in the rooms during a dust storm. List three causes and the check for each.",
+  "hint": "Intake, filters, casing.",
+  "model_answer": "**Approach:** follow the air path.\n\n1. <u>Intake velocity</u> too high for the sand-trap louvre: measure airflow ÷ free area (Ch 5).\n2. <u>Filter bypass</u>: frames, gaskets, clips; look and use a smoke pencil (Ch 7).\n3. <u>Leaking doors or joints</u> on the suction side: check seals while running.\n\n**Where people slip:** fitting finer filters while the bypass stays.\n\n:::tip A complete answer shows\n- louvre\n- bypass\n- casing\n:::",
+  "scheme": [
+   {
+    "step": "Louvre",
+    "marks": 1
+   },
+   {
+    "step": "Bypass",
+    "marks": 1
+   },
+   {
+    "step": "Casing",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q15",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan and system",
+  "stem": "Design: 5.5 m³/s at 1000 Pa total. A survey finds filters 35 Pa below design, wheel 110 Pa above, coil 130 Pa above. Find the new total at 5.5 m³/s, the system constant before and after (Δp = k q²), and the flow if the fan's pressure stayed near 1000 Pa. Name the likely cause.",
+  "hint": "Add the changes; k = Δp/q².",
+  "model_answer": "**Approach:** a fan against a stiffer system.\n\n**Given:** 5.5 m³/s, 1000 Pa; changes −35, +110, +130<br>**To find:** total, k, new flow\n\n**Model:** $\\Delta p = k q^2$; fan pressure roughly constant near duty (a flat-curve assumption; real fans fall between).\n\n**Solution:**\n\n$$\\Delta p = 1000 + 205 = 1205 \\text{ Pa}$$\n\n$$k: 33.1 \\to 39.8 \\text{ Pa/(m}^3/\\text{s)}^2$$\n\n$$q = 5.5\\sqrt{1000/1205} \\approx 5.0 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{\\approx 9\\,\\% \\text{ less air}}$$\n\nLow filters with high wheel and coil: <mark>filter bypass</mark>.\n\n:::tip A complete answer shows\n- total\n- k before\n- k after\n- new flow\n- cause\n:::\n\n**Where people slip:** reading the filter gauge only.\n\n**Going further:** what would a steeper fan curve change?",
+  "scheme": [
+   {
+    "step": "1205 Pa",
+    "marks": 1
+   },
+   {
+    "step": "k before",
+    "marks": 1
+   },
+   {
+    "step": "k after",
+    "marks": 1
+   },
+   {
+    "step": "5.0 m³/s",
+    "marks": 1
+   },
+   {
+    "step": "Bypass",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q16",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "Water runs over the roof from a FAHU at final filters. The pan sees 620 Pa suction. The trap was built with H = 50 mm. Find the H and J needed, the height needed below the pan outlet (H + J + 40 mm pipe + 20 mm insulation, with J = H/2), and explain the overflow. The plinth is 150 mm.",
+  "hint": "H = P/(ρg) + 25 mm.",
+  "model_answer": "**Approach:** a water column against suction.\n\n**Given:** 620 Pa; H built 50 mm; plinth 150 mm<br>**To find:** H, J, height\n\n**Solution:**\n\n$$H = 620/9.81 + 25 \\approx 88 \\text{ mm}$$\n\n$$J \\approx 44 \\text{ mm}$$\n\n$$L = 88 + 44 + 40 + 20 \\approx 192 \\text{ mm}$$\n\n$$\\boxed{192 > 150 \\text{ mm: plinth too low}}$$\n\nWith only 50 mm, suction pulls air <u>up the drain</u>; water is held in the pan and <mark>spills over</mark> the edge.\n\n:::tip A complete answer shows\n- H\n- J\n- height\n- verdict\n- mechanism\n:::\n\n**Where people slip:** sizing the trap at clean filters.\n\n**Going further:** what if the pan were on the blow-through side?",
+  "scheme": [
+   {
+    "step": "H",
+    "marks": 1
+   },
+   {
+    "step": "J",
+    "marks": 1
+   },
+   {
+    "step": "L",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   },
+   {
+    "step": "Mechanism",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q17",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "Valve fully open; chilled water arrives at 8.5 °C (design 5.5 °C) and leaves at 13.5 °C at 7.0 L/s. Find the load the water is taking now, the design water-side capacity (5.5/13.5 °C), and where the fault is.",
+  "hint": "Q = V ρ c ΔT; c = 4.19 kJ/kg·K.",
+  "model_answer": "**Approach:** water-side energy balance.\n\n**Given:** 7.0 L/s; 8.5 → 13.5 °C; design 5.5 → 13.5 °C<br>**To find:** loads, fault\n\n**Solution:**\n\n$$\\dot Q_{now} = 7.0 \\times 4.19 \\times 5 \\approx 147 \\text{ kW}$$\n\n$$\\dot Q_{design} = 7.0 \\times 4.19 \\times 8 \\approx 235 \\text{ kW}$$\n\n$$\\boxed{\\text{Water side: supply 3 K too warm}}$$\n\nThe AHU is fine; check the <mark>plant set point</mark> (a night reset?), mixing in the pipes, or a bypass.\n\n:::tip A complete answer shows\n- now\n- design\n- comparison\n- where\n- next check\n:::\n\n**Where people slip:** cleaning the coil first.\n\n**Going further:** why is a warm supply worst on a humid night?",
+  "scheme": [
+   {
+    "step": "Now",
+    "marks": 1
+   },
+   {
+    "step": "Design",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   },
+   {
+    "step": "Where",
+    "marks": 1
+   },
+   {
+    "step": "Next check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q18",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: acoustics",
+  "stem": "A 12-blade plug fan at 1200 rpm makes a tone the ward can hear. Find its blade-pass frequency and band. If the speed drops to 1100 rpm at part load, where does it move? What fixes the tone without losing airflow?",
+  "hint": "z n / 60; band edges 0.71–1.41 × centre.",
+  "model_answer": "**Approach:** tone frequency, then where to attack it.\n\n**Given:** z = 12; 1200 → 1100 rpm<br>**To find:** f, bands, fix\n\n**Solution:**\n\n$$f_{1200} = 240 \\text{ Hz}$$\n\n$$f_{1100} = 220 \\text{ Hz}$$\n\n$$\\boxed{\\text{both in the 250 Hz band}}$$\n\nSpeed change does not move it out of the band. Fix: a silencer with good <u>insertion loss at 250 Hz</u> (longer, or thinner splitters), or a fan with a different blade count; check duct breakout.\n\n:::tip A complete answer shows\n- 240 Hz\n- 220 Hz\n- band\n- why speed won't fix it\n- fix\n:::\n\n**Where people slip:** thinking a silencer works equally at all frequencies.\n\n**Going further:** why do arrays of identical fans sometimes beat?",
+  "scheme": [
+   {
+    "step": "240 Hz",
+    "marks": 1
+   },
+   {
+    "step": "220 Hz",
+    "marks": 1
+   },
+   {
+    "step": "Band",
+    "marks": 1
+   },
+   {
+    "step": "Speed",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q19",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: vibration",
+  "stem": "Fan isolators should deflect 25 mm. On site they deflect only 3 mm. Find the natural frequency at 3 mm, the frequency ratio at 1450 rpm, the transmissibility (undamped), compare with about 1.7 % at 25 mm, and name the likely cause.",
+  "hint": "f_n = (1/2π)√(g/δ); T = 1/(r² − 1).",
+  "model_answer": "**Approach:** isolation depends on deflection.\n\n**Given:** δ = 3 mm; 1450 rpm<br>**To find:** f_n, r, T\n\n**Solution:**\n\n$$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{9.81}{0.003}} \\approx 9.1 \\text{ Hz}$$\n\n$$r = 24.2/9.1 \\approx 2.66$$\n\n$$\\boxed{T \\approx 16.5\\,\\%}$$\n\nAbout ten times worse than 1.7 %. Likely: <mark>shipping restraints still fitted</mark>, or the wrong springs.\n\n:::tip A complete answer shows\n- f_n\n- r\n- T\n- comparison\n- cause\n:::\n\n**Where people slip:** using rpm as Hz.\n\n**Going further:** what happens near r = 1 at start-up?",
+  "scheme": [
+   {
+    "step": "f_n",
+    "marks": 1
+   },
+   {
+    "step": "r",
+    "marks": 1
+   },
+   {
+    "step": "T",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   },
+   {
+    "step": "Cause",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q20",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "Staff smell exhaust in the supply of a FAHU with an enthalpy wheel. A tracer test gives an EATR of 4 % at 5.5 m³/s. Find the exhaust air carried into the supply, explain two mechanisms, and two fixes.",
+  "hint": "EATR × supply flow.",
+  "model_answer": "**Approach:** leakage and carryover at the wheel.\n\n**Given:** EATR 4 %; 5.5 m³/s<br>**To find:** exhaust in supply, causes, fixes\n\n**Solution:**\n\n$$q_{ex} = 0.04 \\times 5.5 = 0.22 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{0.22 \\text{ m}^3/\\text{s of exhaust in the supply}}$$\n\n1. <u>Carryover</u>: air trapped in the media turns into the supply; the purge sector removes it only if set and if supply pressure is higher.\n2. <u>Seal leakage</u> when the exhaust side is at higher pressure than the supply side.\n3. Fixes: set the <mark>purge</mark> and fan positions so supply is higher than exhaust at the wheel; replace worn seals.\n\n:::tip A complete answer shows\n- flow\n- carryover\n- seal leakage\n- purge fix\n- pressure fix\n:::\n\n**Where people slip:** blaming the outdoor intake first without a test.\n\n**Going further:** when should a hospital use a plate or run-around coil instead?",
+  "scheme": [
+   {
+    "step": "0.22 m³/s",
+    "marks": 1
+   },
+   {
+    "step": "Carryover",
+    "marks": 1
+   },
+   {
+    "step": "Seals",
+    "marks": 1
+   },
+   {
+    "step": "Purge",
+    "marks": 1
+   },
+   {
+    "step": "Pressures",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q21",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: control",
+  "stem": "The off-coil temperature hunts at part load. The control valve has a 10 kPa drop fully open; the coil and its pipework 40 kPa. Find the valve authority, explain why low authority causes hunting, and give two fixes.",
+  "hint": "N = Δp_valve / (Δp_valve + Δp_rest).",
+  "model_answer": "**Approach:** how much of the circuit the valve controls.\n\n**Given:** 10 kPa valve; 40 kPa rest<br>**To find:** authority, why, fixes\n\n**Solution:**\n\n$$N = \\frac{10}{10 + 40} = 0.2$$\n\n$$\\boxed{N = 0.2: \\text{low}}$$\n\nWith low authority most of the flow change happens in the first part of the stroke; a small move gives a big change, so the loop <u>overshoots</u> at part load.\n\nFixes: a <mark>smaller valve</mark> (higher drop) or a pressure-independent valve; slower loop tuning.\n\n:::tip A complete answer shows\n- formula\n- N\n- why\n- fix 1\n- fix 2\n:::\n\n**Where people slip:** retuning only.\n\n**Going further:** why do rules of thumb ask for about 0.5?",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "0.2",
+    "marks": 1
+   },
+   {
+    "step": "Why",
+    "marks": 1
+   },
+   {
+    "step": "Fix 1",
+    "marks": 1
+   },
+   {
+    "step": "Fix 2",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q22",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Write a fault report for: 'FAHU-02 did not restart after the monthly fire-alarm test.'",
+  "hint": "Symptom, readings, cause, fix, prevention.",
+  "model_answer": "**Approach:** a report another engineer can act on.\n\n1. <u>Symptom</u>: FAHU-02 off after the alarm reset; others restarted; date and time.\n2. <u>Readings</u>: controller showed 'fire stop latched'; fans available; no fault on drives.\n3. <u>Cause</u>: a <mark>manual reset</mark> on this unit, not in the written sequence.\n4. <u>Fix</u>: reset; sequence changed to automatic restart where the fire strategy allows; tested.\n5. <u>Prevention</u>: BMS alarm if any FAHU is off five minutes after a reset; sequence document updated.\n\n:::tip A complete answer shows\n- symptom\n- readings\n- cause\n- fix\n- prevention\n:::\n\n**Where people slip:** 'reset and OK' as the whole report.\n\n**Going further:** who must agree the change to the fire strategy?",
+  "scheme": [
+   {
+    "step": "Symptom",
+    "marks": 1
+   },
+   {
+    "step": "Readings",
+    "marks": 1
+   },
+   {
+    "step": "Cause",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   },
+   {
+    "step": "Prevention",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q23",
+  "chapter": "ch-17",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): FAHU-04 loses about 4 % airflow a week in the shamal season; its filter gauge reads lower than the other units; fan speed unchanged.*",
+  "hint": "One gauge can lie.",
+  "parts": [
+   {
+    "stem": "What survey do you do?",
+    "marks": 1,
+    "model_answer": "Drop across every section with a hand manometer."
+   },
+   {
+    "stem": "What does it show?",
+    "marks": 1,
+    "model_answer": "Filters low; wheel and coil high."
+   },
+   {
+    "stem": "Cause?",
+    "marks": 1,
+    "model_answer": "Missing holding-frame gaskets: dust bypasses the filters."
+   },
+   {
+    "stem": "Fix and prevention?",
+    "marks": 1,
+    "model_answer": "Fit gaskets; clean wheel and coil; add wheel and coil test points to the monthly round."
+   }
+  ],
+  "model_answer": "**Approach:** measure every section.\n\n**(i)** Survey.\n\n**(ii)** Pattern.\n\n**(iii)** <mark>Bypass</mark>.\n\n**(iv)** Fix + round.\n\n:::tip A complete answer shows\n- survey\n- pattern\n- cause\n- fix and prevention\n:::\n\n**Where people slip:** raising fan speed.\n\n**Going further:** why did the gauge read low, not normal?"
+ },
+ {
+  "id": "hv-ahu-17-q24",
+  "chapter": "ch-17",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the hospital's first-year log has: clammy nights, frame sweating, sand in pre-filters, a dry trap, a hum, no restart, power above brochure, falling airflow.*",
+  "hint": "Turn the log into prevention.",
+  "parts": [
+   {
+    "stem": "Which two need a design change?",
+    "marks": 1,
+    "model_answer": "Clammy nights (coil sized for the day) and the dry trap (plinth height)."
+   },
+   {
+    "stem": "Which come from site work?",
+    "marks": 1,
+    "model_answer": "Hum (restraints) and falling airflow (gaskets)."
+   },
+   {
+    "stem": "Which are paperwork?",
+    "marks": 1,
+    "model_answer": "No restart (sequence) and power above brochure (state)."
+   },
+   {
+    "stem": "One habit that catches most?",
+    "marks": 1,
+    "model_answer": "A monthly survey and log: pressures, trap, vibration, dew point."
+   }
+  ],
+  "model_answer": "**Approach:** sort causes, then prevent.\n\n**(i)** Design.\n\n**(ii)** Site.\n\n**(iii)** Paperwork.\n\n**(iv)** <mark>Monthly round</mark>.\n\n:::tip A complete answer shows\n- design\n- site\n- paperwork\n- habit\n:::\n\n**Where people slip:** treating each fault alone.\n\n**Going further:** which of these would you put in the next tender?"
+ },
+ {
+  "id": "hv-ahu-17-q25",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Walk us through the last site fault you solved, from complaint to root cause.",
+  "hint": "Method, not heroics.",
+  "model_answer": "**Approach:** the panel tests whether you have a method and can explain it simply.\n\n1. <u>Symptom</u> as the client gave it, and what you wrote down before touching anything.\n2. <u>Measurements and split</u>: which readings pointed to air, water, controls or power.\n3. <u>Root cause, fix and re-measure</u>, and the change made so it does not return (design, factory, site or documents).\n\n:::tip A complete answer shows\n- symptom\n- measurements and split\n- cause, fix, prevention\n:::\n\n**Where people slip:** telling a story of a lucky guess.\n\n**Going further:** what would you do differently now?",
+  "scheme": [
+   {
+    "step": "Symptom as the client gave it, and what you wrote down before touching anything.",
+    "marks": 1
+   },
+   {
+    "step": "Measurements and split",
+    "marks": 1
+   },
+   {
+    "step": "Root cause, fix and re-measure, and the change made so it does not return (design, factory",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q26",
+  "chapter": "ch-17",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A client calls the same AHU fault in three buildings. How do you tell a product fault from three site faults?",
+  "hint": "Look for the common factor.",
+  "model_answer": "**Approach:** the panel tests pattern-finding across jobs.\n\n1. <u>Compare the three</u>: same model, batch, option or installer? Same climate or use?\n2. <u>Check the factory records</u> for those units: tests, materials, changes.\n3. <u>If the common factor is the product</u>, raise a quality case and a field fix; if not, write the site guidance that prevents it.\n\n:::tip A complete answer shows\n- compare\n- factory records\n- decide and act\n:::\n\n**Where people slip:** defending the product before looking.\n\n**Going further:** how would you tell the client while you investigate?",
+  "scheme": [
+   {
+    "step": "Compare the three",
+    "marks": 1
+   },
+   {
+    "step": "Check the factory records for those units",
+    "marks": 1
+   },
+   {
+    "step": "If the common factor is the product, raise a quality case and a field fix; if not, write t",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q27",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Field faults cost you warranty money but nobody tracks them by cause. Design a fault-learning loop for the AHU range.",
+  "hint": "Data, owners, actions.",
+  "model_answer": "**Approach:** the panel tests turning site pain into product decisions.\n\n1. <u>Capture</u>: every call logged with model, symptom, cause category (design, factory, logistics, site, documents) and cost.\n2. <u>Review</u> monthly with engineering, quality and service; the top three causes get owners.\n3. <u>Act</u>: design change, factory check, packing change, installation guide or training.\n4. <u>Close the loop</u>: did that cause's count fall next quarter?\n5. <u>Share</u> with sales: fewer problems becomes a selling point, with evidence.\n\n:::tip A complete answer shows\n- capture\n- review\n- act\n- close\n- share\n:::\n\n**Where people slip:** a database nobody reads.\n\n**Going further:** which single number would you put on the board's dashboard?",
+  "scheme": [
+   {
+    "step": "Capture",
+    "marks": 1
+   },
+   {
+    "step": "Review monthly with engineering, quality and service; the top three causes get owners.",
+    "marks": 1
+   },
+   {
+    "step": "Act",
+    "marks": 1
+   },
+   {
+    "step": "Close the loop",
+    "marks": 1
+   },
+   {
+    "step": "Share with sales",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-17-q28",
+  "chapter": "ch-17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Should your AHUs ship with pressure test points across every section and a simple monthly-check card, at a small extra cost? Build the case.",
+  "hint": "Cost against fewer call-outs.",
+  "model_answer": "**Approach:** the panel tests a small product change justified by service evidence.\n\n1. <u>Problem</u>: faults hide in unmeasured sections; one gauge can lie.\n2. <u>Cost</u>: test points and a card are cheap per unit.\n3. <u>Benefit</u>: faster diagnosis, fewer wasted visits, longer filter and coil life for the client.\n4. <u>Risk</u>: clients may not use them; pair with a training video and a maintenance contract offer.\n5. <u>Decision</u>: make it standard on hospital and premium ranges first; measure call-out time for a year.\n\n:::tip A complete answer shows\n- problem\n- cost\n- benefit\n- risk\n- decision\n:::\n\n**Where people slip:** adding cost without a way to measure the benefit.\n\n**Going further:** how would you price it: standard, option or bundle?",
+  "scheme": [
+   {
+    "step": "Problem",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Benefit",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ }
+]

@@ -6994,6 +6994,120 @@
    "prompt": "What must be proved at each step of a FAHU start?"
   }
  ],
+ "ahu-book/ch-15": [
+  {
+   "id": "ch15-big-cold-fan",
+   "title": "The reading order of a selection",
+   "trick": "**A Big Cold Fan Sings**",
+   "meaning": [
+    "**A**ir state → **B**ox (casing) → **C**oil and the other sections → **F**an → **S**ound, then the summary."
+   ],
+   "prompt": "In what order do you read an AHU selection?"
+  },
+  {
+   "id": "ch15-same-state",
+   "title": "Before you compare two offers",
+   "trick": "**Same air, same dirt, same duct**",
+   "meaning": [
+    "same airflow and density, same filter state, same external pressure; only then compare power and size."
+   ],
+   "prompt": "What three things must match before comparing two AHU offers?"
+  },
+  {
+   "id": "ch15-cda",
+   "title": "Three answers in a compliance statement",
+   "trick": "**C-D-A, never N**",
+   "meaning": [
+    "**C**omply (with evidence), **D**eviate (say how and why), **A**lternative (priced apart); **N**oted is not an answer."
+   ],
+   "prompt": "What are the three honest answers to a specification clause?"
+  },
+  {
+   "id": "cda",
+   "title": "Compliance answers",
+   "trick": "Compliance answers",
+   "meaning": [
+    "Comply with evidence; Deviate with how and why; Alternative priced apart. 'Noted' gets enforced as comply."
+   ],
+   "card": true
+  },
+  {
+   "id": "same",
+   "title": "Same air, same dirt, same duct",
+   "trick": "Same air, same dirt, same duct",
+   "meaning": [
+    "Different states, not better fans, explain most 'savings' between offers."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-16": [
+  {
+   "id": "ch16-level-joined",
+   "title": "Installation checks in the order they fail",
+   "trick": "**Level, Join, Free, Trap, Flush**",
+   "meaning": [
+    "**Level** base · **Join** sections with full gaskets · **Free** the fan mounts of shipping restraints · **Trap** to Ch 10 heights · **Flush** the pipes on bypass before the coil."
+   ],
+   "prompt": "What five installation checks come first on an AHU?"
+  },
+  {
+   "id": "ch16-protect-first",
+   "title": "Start-up order",
+   "trick": "**Protect before you power**",
+   "meaning": [
+    "prove fire stop, end switches and interlocks **before** any fan runs; then power, then water, then the sequence."
+   ],
+   "prompt": "What must be proved before an AHU's fans run for the first time?"
+  },
+  {
+   "id": "install",
+   "title": "Level, Join, Free, Trap, Flush",
+   "trick": "Level, Join, Free, Trap, Flush",
+   "meaning": [
+    "Level base; full gaskets at joints; free fan mounts; trap to Ch 10 heights; flush pipes on bypass."
+   ],
+   "card": true
+  },
+  {
+   "id": "start",
+   "title": "Protect before you power",
+   "trick": "Protect before you power",
+   "meaning": [
+    "Fire stop, end switches and interlocks proved before any fan runs."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-17": [
+  {
+   "id": "ch17-measure-first",
+   "title": "The site rule",
+   "trick": "**Measure before you mend**",
+   "meaning": [
+    "no part is changed, and no setting touched, until a reading has been compared with the design value."
+   ],
+   "prompt": "What is the first rule of AHU fault-finding?"
+  },
+  {
+   "id": "ch17-words-first",
+   "title": "Before blaming the controller",
+   "trick": "**Sensor, sequence, setting, then software**",
+   "meaning": [
+    "check the sensor's reading, the written sequence, the set points and tuning, and only then the program."
+   ],
+   "prompt": "In what order do you check a control fault?"
+  },
+  {
+   "id": "controls",
+   "title": "Sensor, sequence, setting, software",
+   "trick": "Sensor, sequence, setting, software",
+   "meaning": [
+    "Check in that order before blaming the controller."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",
