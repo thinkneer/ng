@@ -142,6 +142,8 @@ For turbulent flow, the friction factor can be evaluated using the empirical cor
 
 Where k<sub>s</sub> is the average roughness of inner pipe wall expressed in same units as the diameter D. Evaluation of f from the above equation requires iteration since f occurs on both the sides of it.
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> The friction-factor background is in Fundamentals Ch 3, <a href="#/hvac/ashrae-companion/ch-03">Fluid Flow</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 ASHRAE suggests the following form for determination of friction factor,
 
 <figure class="fig eq" id="eq-06-08-04"><img src="content/class-hvac/general/rac-iitkgp/ch-06/eq-06-08-04.png" alt="Equation, as printed in the lesson" loading="lazy"></figure>

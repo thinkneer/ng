@@ -88,6 +88,8 @@ d) Toxicity: Ideally, refrigerants used in a refrigeration system should be non-
 
 e) Flammability: The refrigerants should preferably be non-flammable and non-explosive. For flammable refrigerants special precautions should be taken to avoid accidents.
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> Refrigerant safety groups is in Fundamentals Ch 29, <a href="#/hvac/ashrae-companion/ch-29">Refrigerants</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 Based on the above criteria, ASHRAE has divided refrigerants into six safety groups (A1 to A3 and B1 to B3). Refrigerants belonging to Group A1 (e.g. R11, R12, R22, R134a, R744, R718) are least hazardous, while refrigerants belonging to Group B3 (e.g. R1140) are most hazardous.
 
 Other important properties are:

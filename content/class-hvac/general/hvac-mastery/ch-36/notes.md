@@ -27,6 +27,8 @@ lines: 3
 
 ## Two design days, not one
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> Climatic design data per weather station is in Fundamentals Ch 14, <a href="#/hvac/ashrae-companion/ch-14">Climatic Design Information</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 Students learn one outdoor design point. Gulf engineers use two. The **hottest-day** point (high dry-bulb with its usual wet-bulb) sizes the envelope load and the air-cooled condenser. The **most-humid** point (highest dew point with its usual dry-bulb) sizes everything that handles fresh air: the **[[fresh-air handling unit]]** coil, the dehumidifying capacity and the condensate drains. A **[[design day]]** is chosen from long weather records so that it is exceeded only a small fraction of the year; ASHRAE publishes these values per weather station, and a local authority or a project brief may fix its own. Always use the values your authority or client states, and say which in the design basis.
 
 Here is why two points matter, with illustrative numbers (not an authority's values). Take a hot day at 46 °C dry-bulb with 29 °C wet-bulb, and a humid day at 35 °C with a 30 °C dew point. On the chart:

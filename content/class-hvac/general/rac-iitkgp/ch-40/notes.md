@@ -304,7 +304,7 @@ Reference books for this course
 
 10. Air conditioning and ventilation of buildings by D.J. Croome and B.M. Roberts, Pergamon Press
 
-11. ASHRAE Handbooks (4 volumes)
+11. ASHRAE Handbooks (4 volumes) (our companion notes to the Fundamentals volume, chapter by chapter: [ASHRAE Fundamentals: Companion Notes](#/hvac/ashrae-companion))
 
 12. Handbook of Air conditioning and refrigeration by Shan K. Wang, McGraw-Hill, 2001.
 

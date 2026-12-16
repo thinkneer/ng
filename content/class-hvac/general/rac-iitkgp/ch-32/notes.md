@@ -228,6 +228,8 @@ This equation is a general equation and can be used for any arbitrarily oriented
 
 ### 32.3.1 Direct radiation from sun (I<sub>DN</sub>)
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> The clear-sky solar model and design weather data is in Fundamentals Ch 14, <a href="#/hvac/ashrae-companion/ch-14">Climatic Design Information</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 Several solar radiation models are available for calculation of direct radiation from sun. One of the commonly used models for air conditioning calculations is the one suggested by ASHRAE. According to this model, the direct radiation I<sub>DN</sub> is given by:
 
 <figure class="fig eq" id="eq-32-13-02"><img src="content/class-hvac/general/rac-iitkgp/ch-32/eq-32-13-02.png" alt="Equation: ⎛ B ⎞ IDN =A.exp⎜⎜⎝− sin β⎟⎟⎠ (W/m2) (32.15)" loading="lazy"></figure>

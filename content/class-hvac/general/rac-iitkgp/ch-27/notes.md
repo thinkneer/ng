@@ -66,6 +66,8 @@ where p = p<sub>t</sub> = total barometric pressure
 
 Dry bulb temperature (DBT) is the temperature of the moist air as measured by a standard thermometer or other temperature measuring instruments.
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> Moist-air property relations is in Fundamentals Ch 1, <a href="#/hvac/ashrae-companion/ch-01">Psychrometrics</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 Saturated vapour pressure (p<sub>sat</sub>) is the saturated partial pressure of water vapour at the dry bulb temperature. This is readily available in thermodynamic tables and charts. ASHRAE suggests the following regression equation for saturated vapour pressure of water, which is valid for 0 to 100 °C.
 
 <figure class="fig eq" id="eq-27-05-04"><img src="content/class-hvac/general/rac-iitkgp/ch-27/eq-27-05-04.png" alt="Equation: ln(psat) = c1 +c2 +c3T +c4T2 +c5T3 +c6ln(T) (27.3) T" loading="lazy"></figure>
