@@ -3,6 +3,52 @@
  "letter": "d",
  "entries": [
   {
+   "id": "deadlock",
+   "word": "deadlock",
+   "kind": "word",
+   "pos": "noun",
+   "say": "DED-lok",
+   "short": "a situation where neither side will give way",
+   "senses": [
+    {
+     "meaning": "A point in a dispute where neither side will move, so no agreement is possible.",
+     "example": "Both teams refused to share the ground and the talks reached a deadlock.",
+     "subject": "english-core",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "stalemate",
+    "impasse"
+   ]
+  },
+  {
+   "id": "direct-speech",
+   "word": "direct speech",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "dy-REKT SPEECH",
+   "short": "a speaker's exact words, inside quotation marks",
+   "senses": [
+    {
+     "meaning": "Giving the exact words someone said, inside quotation marks, usually with a reporting verb such as said or asked.",
+     "example": "\"I will not leave,\" he said. (direct speech)",
+     "subject": "english-core",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "reported speech"
+   ],
+   "related": [
+    "reported-speech"
+   ]
+  },
+  {
    "id": "dissimulate",
    "word": "dissimulate",
    "kind": "word",
@@ -567,7 +613,7 @@
    "kind": "term",
    "pos": "noun",
    "say": "dep-uh-ZISH-un",
-   "short": "a vapour turning straight into a solid",
+   "short": "vapour turning straight into a solid; in law, a sworn written statement",
    "senses": [
     {
      "meaning": "The change of a vapour directly into a solid without becoming a liquid; the reverse of sublimation.",
@@ -575,6 +621,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In law: a statement of facts made under oath and written down, to be used as evidence.",
+     "example": "Over a hundred villagers gave depositions to the inquiry.",
+     "subject": "english-core",
+     "classes": [
+      "12"
      ]
     }
    ],

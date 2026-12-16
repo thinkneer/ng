@@ -114,6 +114,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · English Core flamingo-05 bank: old notes carried **facts from outside the book** (the doctor's name, a 'latrine wall'): a name the chapter never gives is a trap in extract cases; say "the book does not name him" and keep to the text.
+- Non-fiction chapters (biography) give **witness** questions: who recorded what (Rajendra Prasad on the lawyers, Hodge on the 25 per cent) makes good 1-mark case parts.
+- *Things to do* (find facts → argue → settle) becomes a strong original 5-marker when each step must be tied back to a Champaran step.
+- The *Thinking about language* comma rule fits an `ng-fill` of our own four sentences; legal words make a quick odd-one-out MCQ.
+- `ng-steps` labels inside a card render at ~0.69 scale: font 13 and one-word labels clear the "under 9 px" WARN.
 - 2026-12-16 · English Core flamingo-04 bank: old notes had **plot-order slips** (silver spoons and the sheriff moved to the wrong scene, Christmas Day for Christmas Eve): check *who says what, when* scene by scene, since extract cases test exactly that.
 - The book's *Working with words* task on the peddler's labels (ragamuffin, captain, wretch) makes a strong `ng-fill` and a 2-marker: label → who uses it → attitude.
 - *Talking about the text* topics (loneliness, a kind act that changed someone, is sympathy justified) are ready 2- and 5-markers; a diary of the kind character on the last night works as the third 5-marker.

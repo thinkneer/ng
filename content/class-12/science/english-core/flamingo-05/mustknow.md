@@ -19,18 +19,22 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 - **Book author:** Louis Fischer, American journalist; from *The Life of Mahatma Gandhi*.
 - **Year and place:** 1917, Champaran district, Bihar, near Nepal.
+- **Fischer's frame:** Gandhi at Sevagram, 1942, recalls 1917 as where it began.
 - **Rajkumar Shukla:** poor, illiterate but resolute sharecropper who followed Gandhi till he agreed.
 - **Meeting point:** Congress session at Lucknow, December 1916.
 - **Shukla's trail:** Lucknow → Cawnpore → Ahmedabad → Calcutta → Patna.
 - **Rajendra Prasad's servants:** took Gandhi for a peasant or an untouchable; no water from the well.
-- **Muzzafarpur hosts:** Professor J. B. Kripalani (station welcome), Professor Malkani (lodging).
+- **Muzzafarpur hosts:** Kripalani met him at midnight, 15 April 1917; Malkani lodged him.
+- **Home-rule fear:** in small towns Indians feared showing sympathy for home-rule advocates.
 - **Gandhi to the lawyers:** courts are useless for fear-stricken peasants; they need freedom from fear.
 - **Sharecropping clause:** 15 per cent of land under indigo, whole indigo harvest as rent.
 - **Synthetic indigo:** developed in Germany; made natural indigo unprofitable.
 - **Compensation demanded:** landlords charged peasants to release them from the 15 per cent clause.
+- **Landlords' secretary:** refused facts to an outsider; Gandhi said he was no outsider.
 - **Tirhut commissioner:** bullied Gandhi, advised him to leave.
 - **Motihari town:** capital of Champaran; Gandhi's base.
-- **Order to quit:** served on the way to a peasant; Gandhi wrote he would disobey.
+- **Order to quit:** messenger turned him back from his elephant ride; served at home.
+- **Gandhi's reply to the order:** signed the receipt and wrote he would disobey.
 - **Courthouse crowd:** thousands of peasants; officials powerless; Gandhi helped regulate the crowd.
 - **Plea in court:** guilty; conflict of duties; obeyed the higher law of conscience.
 - **Bail in court:** refused; released without bail; judgement postponed.
@@ -38,11 +42,17 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Case dropped:** by order of the Lieutenant-Governor.
 - **Official inquiry:** Sir Edward Gait's commission; about ten thousand depositions; Gandhi represents peasants.
 - **Refund settlement:** Gandhi asked 50 per cent, accepted the landlords' 25 per cent.
+- **Witness to the settlement:** Reverend J. Z. Hodge, British missionary, amazed at Gandhi's acceptance.
 - **Why 25 per cent:** money less important than landlords surrendering money and prestige; peasants learnt courage.
 - **Outcome for planters:** within a few years planters abandoned estates; indigo sharecropping ended.
-- **Social work:** schools in six villages; Kasturba on cleanliness and sanitation; Dr Dev for six months.
-- **Volunteers who helped:** Mahadev Desai, Narhari Parikh and wives, Devdas.
+- **Social work:** schools in six villages; Kasturbai on cleanliness and sanitation.
+- **Volunteer doctor:** six months; castor oil, quinine, sulphur ointment (the book names no doctor).
+- **Woman with one sari:** dirty clothes came from poverty, not carelessness.
+- **Volunteers who helped:** Mahadev Desai, Narhari Parikh and wives, Devadas, Kasturbai.
+- **Length of stay:** seven months at first, then short visits; almost a year in all.
 - **Self-reliance principle:** declined C. F. Andrews's help — no Englishman as a prop for a free India.
+- **Why direct speech:** witnesses' own words make the account authentic and vivid.
+- **Comma after a subordinate clause:** only when the when- or if-clause comes first.
 
 ## Key formulas
 
@@ -83,7 +93,9 @@ Listens to the humblest (Shukla) · gathers facts before acting · fearless but 
 - About ten thousand peasants gave depositions.
 - Gandhi accepted a 25 per cent refund.
 - Schools were opened in six villages.
-- Dr Dev volunteered for six months.
+- A volunteer doctor stayed for six months.
+- Kripalani received Gandhi at Muzzafarpur at midnight.
+- Deposition, summons and bail are words of legal procedure.
 
 ## Mark-losing traps
 
