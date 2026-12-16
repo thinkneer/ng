@@ -14699,6 +14699,50 @@
               "path": "content/class-hvac/general/ahu-book",
               "units": [
                 {
+                  "id": "P",
+                  "name": "Primer: air, water, heat and fans",
+                  "colour": "5B6770",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-00",
+                      "number": 0,
+                      "title": "Before the AHU: air, water vapour, heat and fans",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Primer: density and mass flow · moist air: humidity ratio, RH, dew point, enthalpy · what a coil does: sensible, latent, condensate · heat through a wall and where surfaces sweat · fan and system curves, fan laws, fan power · the hospital in numbers",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "numerical": 5,
+                        "figure": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 2856,
+                      "read_minutes": 11,
+                      "cards": 10,
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
                   "id": "A",
                   "name": "The casing: frame, panels and skins",
                   "colour": "1F6FB2",
@@ -15377,11 +15421,11 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 17,
-                "mustknow": 17,
-                "formulas": 17,
-                "questions": 17,
-                "chapters": 17
+                "notes": 18,
+                "mustknow": 18,
+                "formulas": 18,
+                "questions": 18,
+                "chapters": 18
               },
               "exam_mode": null
             }
