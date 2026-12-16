@@ -271,6 +271,7 @@ if (classes) {
             outSubj.not_in_syllabus = s.not_in_syllabus ?? [];
             if (s.verbatim) { outSubj.verbatim = true; outSubj.content_note = s.content_note ?? ''; }
             outSubj.links = s.links ?? {};
+            if (s.handbook) outSubj.handbook = s.handbook;
             const chapterIds = new Set();
             const qByRef = new Map(); // "<chapter>/<question id>" → question, for fixed papers
             let counts = { notes: 0, mustknow: 0, formulas: 0, questions: 0, chapters: 0 };

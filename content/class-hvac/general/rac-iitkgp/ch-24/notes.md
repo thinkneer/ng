@@ -266,15 +266,17 @@ If the entry state of refrigerant to the capillary tube is subcooled, then lengt
 
 Graphical Procedure
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> Two-phase flow, the physics behind capillary-tube sizing, is in Fundamentals Ch 5, <a href="#/hvac/ashrae-companion/ch-05">Two-Phase Flow</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 A graphical procedure for capillary tube selection has been presented in ASHRAE Handbook. A representative Figure 24.7 gives the mass flow rate of refrigerant through capillary tube at various inlet pressures, sub-cooling and dryness fraction through a capillary tube of 1.63 mm diameter and 2.03 m length. The companion Figure 24.8 gives the flow correction factor φ for diameters and lengths different from that used in Fig.24.8. The mass flow rate for any diameter d<sub>i</sub> and length L<sub>c</sub> is given by:
 
 <figure class="fig eq" id="eq-24-16-02"><img src="content/class-hvac/general/rac-iitkgp/ch-24/eq-24-16-02.png" alt="Equation: mdi,Lc = m1.63 mm, 2.03 m.φ (24.17)" loading="lazy"></figure>
 
 These plots are for choked flow conditions. Corrections for non-choked flow conditions are given in ASHRAE Handbook.
 
-*[Figure 24.7 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]*
+*[Figure 24.7 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).]*
 
-*[Figure 24.8 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]*
+*[Figure 24.8 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).]*
 
 ### 24.2.4 Advantages and disadvantages of capillary tubes
 

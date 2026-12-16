@@ -14,6 +14,7 @@ export async function chapter(route) {
   const deep = depthFirst(cls.id);
   // Depth-first books (after Class 12) have no exam pages: old links land on the book's page.
   if (deep && ['exam', 'exam-eve'].includes(route.chapterId)) { const { subject } = await import('./subject.js'); return subject(route); }
+  if (route.chapterId === 'handbook' && sub.handbook) { const { handbookRoute } = await import('./handbook.js'); return handbookRoute({ cls, stream, sub, chId: route.tab }); }
   if (route.chapterId === 'roadmap' && sub.roadmap) { const { subjectRoadmap } = await import('./extras.js'); return subjectRoadmap({ cls, stream, sub }); }
   if (route.chapterId === 'formulas' && route.tab === 'drill') { const { recallFormulas } = await import('./recall.js'); return recallFormulas({ cls, stream, sub }); }
   if (route.chapterId === 'formulas') { const { formulaSheet } = await import('./formulas.js'); return formulaSheet({ cls, stream, sub }); }

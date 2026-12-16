@@ -1,0 +1,188 @@
+{
+ "title": "ASHRAE Fundamentals, chapter by chapter: the road",
+ "intro": "Companion notes that follow the ASHRAE Handbook—Fundamentals chapter by chapter, in its order and under its chapter names, so a reader with the Handbook open always finds the matching notes. Every line, figure and problem here is our own, built from open textbooks and courses, never from the Handbook itself.",
+ "how": [
+  "Open the Handbook chapter (your own copy, on your phone) and our notes side by side: the notes teach the physics, the Handbook gives the data.",
+  "Read a section, then close both and write its main relation from memory on paper.",
+  "Work every deep problem by hand before reading the solution: a method you can derive is one you can trust on site.",
+  "Where a chapter links back to HVAC Mastery, the IIT Kharagpur course or the AHU book, read that part too."
+ ],
+ "stages": [
+  {
+   "id": "principles",
+   "title": "Principles: the physics every other chapter uses",
+   "goal": "You can work moist-air states, refrigeration cycles, pipe and duct flow, heat and mass transfer, control loops and sound levels from first principles.",
+   "chapters": [
+    "ch-01",
+    "ch-02",
+    "ch-03",
+    "ch-04",
+    "ch-05",
+    "ch-06",
+    "ch-07",
+    "ch-08"
+   ],
+   "learn": [
+    "Moist air as an ideal-gas mixture: humidity ratio, enthalpy, dew point and wet bulb",
+    "First and second law for cycles, and why COP has a ceiling",
+    "Pressure drop from friction and fittings, and boiling and condensing heat transfer",
+    "Feedback loops, decibels and how sound adds"
+   ],
+   "solve": [
+    "The coil load and condensate of an outdoor-air unit on a Gulf design day",
+    "The COP of a real cycle against its Carnot limit",
+    "The sound level in a room from two fans at different levels"
+   ],
+   "checkpoint": "Outdoor air at 46 °C dry bulb and 24 °C dew point is cooled to 13 °C saturated at 101.325 kPa. On paper find both humidity ratios and enthalpies, the cooling per kg of dry air and the water condensed per kg.",
+   "also": [
+    {
+     "label": "HVAC Mastery: units, energy and the first law",
+     "url": "#/hvac/hvac-mastery/ch-01"
+    },
+    {
+     "label": "IIT Kharagpur course: psychrometry",
+     "url": "#/hvac/rac-iitkgp/ch-27"
+    }
+   ]
+  },
+  {
+   "id": "iaq",
+   "title": "Indoor environment: comfort, health and contaminants",
+   "goal": "You can say what makes a room comfortable and healthy, and turn that into air temperatures, humidity, air speed and outdoor-air flow.",
+   "chapters": [
+    "ch-09",
+    "ch-10",
+    "ch-11",
+    "ch-12",
+    "ch-13"
+   ],
+   "learn": [
+    "Heat balance of the body and the PMV and PPD scales",
+    "How contaminants are produced, carried and diluted",
+    "Mixing models: well-mixed room, ventilation effectiveness"
+   ],
+   "solve": [
+    "The outdoor air a meeting room needs to hold CO₂ below a target",
+    "Whether an office at a given temperature, humidity and air speed is comfortable"
+   ],
+   "checkpoint": "A room of 30 people each producing 0.005 L/s of CO₂ has outdoor air at 420 ppm. Find the outdoor airflow that holds the room at 1100 ppm in steady state."
+  },
+  {
+   "id": "loads",
+   "title": "Loads and energy: climate, glass, air leakage and the load calculation",
+   "goal": "You can read design weather data, find the heat gain through glass and walls, size infiltration and ventilation loads, and estimate yearly energy.",
+   "chapters": [
+    "ch-14",
+    "ch-15",
+    "ch-16",
+    "ch-17",
+    "ch-18",
+    "ch-19"
+   ],
+   "learn": [
+    "Design-day temperatures and their percentiles",
+    "Solar gain through glazing: SHGC and shading",
+    "Stack and wind driven infiltration",
+    "Heat balance and radiant time series ideas"
+   ],
+   "solve": [
+    "The peak cooling load of a small office in a hot dry city",
+    "How much a better glass cuts the peak load and the yearly energy"
+   ],
+   "checkpoint": "A 20 m² west window with SHGC 0.25 receives 600 W/m² of solar radiation at 4 pm. Find the solar heat gain and the extra cooling plant it needs, then repeat with SHGC 0.40."
+  },
+  {
+   "id": "design",
+   "title": "HVAC design: air in the room, ducts, pipes and insulation",
+   "goal": "You can lay out air distribution, size ducts and pipes for pressure drop, and choose insulation that stops heat gain and condensation.",
+   "chapters": [
+    "ch-20",
+    "ch-21",
+    "ch-22",
+    "ch-23",
+    "ch-24"
+   ],
+   "learn": [
+    "Jets, throw and mixing in rooms",
+    "Duct sizing by equal friction and static regain",
+    "Pipe friction and pump head",
+    "Insulation thickness to keep the surface above dew point"
+   ],
+   "solve": [
+    "The duct sizes and fan pressure for a small supply system",
+    "The insulation thickness that keeps a chilled-water pipe dry in a humid plant room"
+   ],
+   "checkpoint": "A 100 mm chilled-water pipe at 6 °C runs through air at 35 °C with a 28 °C dew point. Find the insulation thickness (k = 0.035 W/m·K) that keeps its surface 1 K above the dew point."
+  },
+  {
+   "id": "envelope",
+   "title": "Building envelope: heat, air and moisture in walls and roofs",
+   "goal": "You can predict where water vapour condenses inside a wall or roof, and choose layers that keep it dry.",
+   "chapters": [
+    "ch-25",
+    "ch-26",
+    "ch-27"
+   ],
+   "learn": [
+    "Heat, air and vapour flow through layers",
+    "Vapour pressure profiles and the dew-point method",
+    "Why the vapour retarder goes on the warm humid side"
+   ],
+   "solve": [
+    "Whether a cooled building's wall will get wet inside in a humid coastal climate"
+   ],
+   "checkpoint": "Draw the temperature and vapour-pressure profiles through a three-layer wall in a hot humid climate and show where condensation can start."
+  },
+  {
+   "id": "materials",
+   "title": "Materials: fuels, refrigerants, brines, desiccants and properties",
+   "goal": "You can choose a refrigerant, a secondary coolant or a desiccant from its properties and explain the trade-offs.",
+   "chapters": [
+    "ch-28",
+    "ch-29",
+    "ch-30",
+    "ch-31",
+    "ch-32",
+    "ch-33"
+   ],
+   "learn": [
+    "Combustion air and flue losses",
+    "Refrigerant safety classes, GWP and pressure levels",
+    "Freezing point and pumping cost of brines",
+    "How desiccants hold water"
+   ],
+   "solve": [
+    "The glycol concentration a cold-store loop needs and the pump power it adds",
+    "Which low-GWP refrigerant suits a hot-climate air-cooled chiller"
+   ],
+   "checkpoint": "A loop must not freeze at −10 °C. Compare water with ethylene glycol and propylene glycol mixtures on flow, pump head and heat transfer, and choose one with reasons."
+  },
+  {
+   "id": "general",
+   "title": "General: energy, sustainability, moisture, measurement, units and codes",
+   "goal": "You can place a design in its energy and climate context, measure what was built, and work cleanly in units and codes.",
+   "chapters": [
+    "ch-34",
+    "ch-35",
+    "ch-36",
+    "ch-37",
+    "ch-38",
+    "ch-39",
+    "ch-40",
+    "ch-41"
+   ],
+   "learn": [
+    "Primary energy and emissions",
+    "Moisture management in buildings",
+    "Uncertainty in measurement",
+    "SI and I-P units without slips"
+   ],
+   "solve": [
+    "The yearly CO₂ of a chiller plant and what a higher COP saves",
+    "The uncertainty of an airflow measured with a pitot traverse"
+   ],
+   "checkpoint": "A plant uses 2 GWh of electricity a year at a grid factor of 0.4 kg CO₂ per kWh. Find its emissions and the saving if the seasonal COP rises from 3.0 to 4.0."
+  }
+ ],
+ "paper": "Keep one page per Handbook chapter in a notebook: the chapter's three main relations, one worked problem and one site lesson, in your own hand."
+}
