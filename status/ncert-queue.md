@@ -44,6 +44,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] english-core flamingo-02 (8 → 25 Qs)
 - [x] english-core flamingo-03 (8 → 25 Qs)
 - [x] english-core flamingo-04 (8 → 25 Qs)
+- [ ] english-core flamingo-05 (8 → 25 Qs)
 - [ ] english-core: other chapters under 10 questions (the 8-question texts), one per run, lowest first
 
 ## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
@@ -89,6 +90,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
+- Class 12 english-core flamingo-05 · 2026-12-16 19:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
