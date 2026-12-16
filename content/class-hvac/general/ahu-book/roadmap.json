@@ -1,92 +1,113 @@
 {
-  "title": "AHUs and FAHUs: the road to knowing every part",
-  "intro": "This book takes an air handling unit apart in the order the air meets it: the casing first, then the intake, dampers, filters, heat recovery, coils, drain pan, fans, silencers and humidifier, and the fire dampers where the air leaves. Each part goes down to its sub-components, materials, market options, sound and performance data, submittal checks and site faults.",
-  "how": [
-    "Read a chapter once, then draw the component's cross-section from memory and label every layer.",
-    "Work the numbers yourself: U-values, surface temperatures, leakage, weights. A choice you can calculate is a choice you can defend.",
-    "For each component, write the three lines you would put in a technical compliance statement.",
-    "Take the site faults seriously: for each one, write symptom, cause, test and fix before reading the answer."
-  ],
-  "stages": [
-    {
-      "id": "casing",
-      "title": "The casing: frame, panels and skins",
-      "goal": "You can specify, check and defend an AHU casing for any Gulf location: plant room, roof, coast, hospital or kitchen.",
-      "chapters": [
-        "ch-01",
-        "ch-02",
-        "ch-03",
-        "ch-04"
-      ],
-      "learn": [
-        "What EN 1886 classes for strength, leakage, thermal transmittance and thermal bridging measure",
-        "Heat flow through a sandwich panel and why the frame, not the foam, decides where it sweats",
-        "PUF, PIR and mineral wool: conductivity, density, fire behaviour, moisture and sound",
-        "Zinc coating mass, paint systems and stainless grades against Gulf corrosion"
-      ],
-      "solve": [
-        "Whether a casing will sweat in a humid plant room, from its thermal bridging factor and the dew point",
-        "The heat and moisture a leaky casing lets in, compared with a tight one",
-        "Which insulation and which skins a rooftop FAHU on the coast needs, and why"
-      ],
-      "checkpoint": "A FAHU sits on a coastal roof with 46 °C air and a 30 °C dew point, and its coil section runs at 13 °C inside. On paper, choose the panel insulation, the thermal bridging class, the outer and inner skins and the drain pan, and prove with numbers that the casing will not sweat or rust early."
-    },
-    {
-      "id": "air-path",
-      "title": "Following the air: intake to outlet",
-      "goal": "You can walk along the air path of any AHU or FAHU and read, challenge and defend every component the air passes through.",
-      "chapters": [
-        "ch-05",
-        "ch-06",
-        "ch-07",
-        "ch-08",
-        "ch-09",
-        "ch-10",
-        "ch-11",
-        "ch-12",
-        "ch-13"
-      ],
-      "learn": [
-        "Louvre and sand-trap face velocity and how much sand and rain they stop",
-        "Damper leakage classes, authority and mixing without stratification",
-        "Filter classes for dust and sand, and their pressure drop over time",
-        "Wheels, plates, heat pipes and run-around coils for humid fresh air",
-        "Coil rows, fin spacing, face velocity, carryover and the drain pan beneath",
-        "Fan types, EC fan arrays, motor classes and drives",
-        "Silencers, humidifiers and UV lamps, and what each costs in pressure",
-        "Fire and smoke dampers where the duct leaves the unit"
-      ],
-      "solve": [
-        "Whether an intake will pull sand and rain into the unit at its face velocity",
-        "Whether a coil will carry water over, and the trap height its drain pan needs",
-        "The fan power saved by an EC array over a belt-driven fan",
-        "The energy a heat-recovery wheel saves on a Gulf summer day"
-      ],
-      "checkpoint": "Take one FAHU selection printout and, on paper, walk the air from the louvre to the outlet: check each component's pressure drop, the coil's capacity and carryover, the fan's power and the heat recovered, and add up the static the fan must make."
-    },
-    {
-      "id": "selection-to-site",
-      "title": "From selection to site",
-      "goal": "You can take an AHU from selection through submittal, factory test, installation and commissioning, and diagnose its faults.",
-      "chapters": [
-        "ch-14",
-        "ch-15",
-        "ch-16",
-        "ch-17"
-      ],
-      "learn": [
-        "Controls and BMS points of a typical AHU and FAHU",
-        "How to read a data sheet and write a technical compliance statement",
-        "Factory tests, delivery checks, installation and TAB",
-        "Fault patterns and how to test for each"
-      ],
-      "solve": [
-        "A clause-by-clause compliance statement for an AHU",
-        "A commissioning checklist for a FAHU",
-        "The cause of a sweating, leaking or noisy unit from its symptoms"
-      ],
-      "checkpoint": "Write, on paper, the submittal review of one real AHU offer against a specification: what complies, what does not, and what you would ask the supplier."
-    }
-  ],
-  "paper": "Draw an AHU in plan, air flowing left to right, and name every section in order from the intake louvre to the outlet fire damper. Beside each, write the options the market offers and one reason to choose each."
+ "title": "AHUs and FAHUs: the road to knowing every part",
+ "intro": "This book takes an air handling unit apart in the order the air meets it: the casing first, then the intake, dampers, filters, heat recovery, coils, drain pan, fans, silencers and humidifier, and the fire dampers where the air leaves. Each part goes down to its sub-components, materials, market options, sound and performance data, submittal checks and site faults.",
+ "how": [
+  "Read a chapter once, then draw the component's cross-section from memory and label every layer.",
+  "Work the numbers yourself: U-values, surface temperatures, leakage, weights. A choice you can calculate is a choice you can defend.",
+  "For each component, write the three lines you would put in a technical compliance statement.",
+  "Take the site faults seriously: for each one, write symptom, cause, test and fix before reading the answer."
+ ],
+ "stages": [
+  {
+   "id": "primer",
+   "title": "Primer: the physics an AHU rests on",
+   "goal": "You can turn a volume of air into mass, read its water and energy, tell where a surface will sweat, and predict what a fan does when resistance changes.",
+   "chapters": [
+    "ch-00"
+   ],
+   "learn": [
+    "Density from the gas law and why mass, not volume, carries heat and water",
+    "Humidity ratio, relative humidity, dew point and enthalpy of moist air",
+    "Coil load as mass flow times enthalpy drop, and condensate as mass flow times water drop",
+    "Heat through layered walls, U-values and outside surface temperature",
+    "Fan and system curves, the operating point and the fan laws"
+   ],
+   "solve": [
+    "The coil load and condensate of a fresh-air unit on a hot day and a humid night",
+    "Whether a panel or frame line will sweat at a given time of day",
+    "How much airflow a unit loses when its filters load, and the power needed to win it back"
+   ],
+   "checkpoint": "A FAHU moves 5.5 m³/s of 46 °C outdoor air with a 24 °C dew point and delivers it at 12 °C nearly saturated. On paper, find the mass flow, both enthalpies, the coil load and the condensate per hour; then say whether a steel frame line with U = 5 W/m²·K sweats at 7 am when the air is 33 °C with a 29 °C dew point."
+  },
+  {
+   "id": "casing",
+   "title": "The casing: frame, panels and skins",
+   "goal": "You can specify, check and defend an AHU casing for any Gulf location: plant room, roof, coast, hospital or kitchen.",
+   "chapters": [
+    "ch-01",
+    "ch-02",
+    "ch-03",
+    "ch-04"
+   ],
+   "learn": [
+    "What EN 1886 classes for strength, leakage, thermal transmittance and thermal bridging measure",
+    "Heat flow through a sandwich panel and why the frame, not the foam, decides where it sweats",
+    "PUF, PIR and mineral wool: conductivity, density, fire behaviour, moisture and sound",
+    "Zinc coating mass, paint systems and stainless grades against Gulf corrosion"
+   ],
+   "solve": [
+    "Whether a casing will sweat in a humid plant room, from its thermal bridging factor and the dew point",
+    "The heat and moisture a leaky casing lets in, compared with a tight one",
+    "Which insulation and which skins a rooftop FAHU on the coast needs, and why"
+   ],
+   "checkpoint": "A FAHU sits on a coastal roof with 46 °C air and a 30 °C dew point, and its coil section runs at 13 °C inside. On paper, choose the panel insulation, the thermal bridging class, the outer and inner skins and the drain pan, and prove with numbers that the casing will not sweat or rust early."
+  },
+  {
+   "id": "air-path",
+   "title": "Following the air: intake to outlet",
+   "goal": "You can walk along the air path of any AHU or FAHU and read, challenge and defend every component the air passes through.",
+   "chapters": [
+    "ch-05",
+    "ch-06",
+    "ch-07",
+    "ch-08",
+    "ch-09",
+    "ch-10",
+    "ch-11",
+    "ch-12",
+    "ch-13"
+   ],
+   "learn": [
+    "Louvre and sand-trap face velocity and how much sand and rain they stop",
+    "Damper leakage classes, authority and mixing without stratification",
+    "Filter classes for dust and sand, and their pressure drop over time",
+    "Wheels, plates, heat pipes and run-around coils for humid fresh air",
+    "Coil rows, fin spacing, face velocity, carryover and the drain pan beneath",
+    "Fan types, EC fan arrays, motor classes and drives",
+    "Silencers, humidifiers and UV lamps, and what each costs in pressure",
+    "Fire and smoke dampers where the duct leaves the unit"
+   ],
+   "solve": [
+    "Whether an intake will pull sand and rain into the unit at its face velocity",
+    "Whether a coil will carry water over, and the trap height its drain pan needs",
+    "The fan power saved by an EC array over a belt-driven fan",
+    "The energy a heat-recovery wheel saves on a Gulf summer day"
+   ],
+   "checkpoint": "Take one FAHU selection printout and, on paper, walk the air from the louvre to the outlet: check each component's pressure drop, the coil's capacity and carryover, the fan's power and the heat recovered, and add up the static the fan must make."
+  },
+  {
+   "id": "selection-to-site",
+   "title": "From selection to site",
+   "goal": "You can take an AHU from selection through submittal, factory test, installation and commissioning, and diagnose its faults.",
+   "chapters": [
+    "ch-14",
+    "ch-15",
+    "ch-16",
+    "ch-17"
+   ],
+   "learn": [
+    "Controls and BMS points of a typical AHU and FAHU",
+    "How to read a data sheet and write a technical compliance statement",
+    "Factory tests, delivery checks, installation and TAB",
+    "Fault patterns and how to test for each"
+   ],
+   "solve": [
+    "A clause-by-clause compliance statement for an AHU",
+    "A commissioning checklist for a FAHU",
+    "The cause of a sweating, leaking or noisy unit from its symptoms"
+   ],
+   "checkpoint": "Write, on paper, the submittal review of one real AHU offer against a specification: what complies, what does not, and what you would ask the supplier."
+  }
+ ],
+ "paper": "Draw an AHU in plan, air flowing left to right, and name every section in order from the intake louvre to the outlet fire damper. Beside each, write the options the market offers and one reason to choose each."
 }
