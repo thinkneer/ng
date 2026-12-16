@@ -1,0 +1,638 @@
+[
+ {
+  "id": "pai-3-q01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Intuition",
+  "stem": "$A=\\begin{pmatrix}3&-1\\\\2&5\\end{pmatrix}$. Without multiplying row by column, what is $A\\mathbf e_2$?",
+  "options": [
+   "$(3,2)$",
+   "$(-1,5)$",
+   "$(2,5)$",
+   "$(3,-1)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $A\\mathbf e_2$ is the second column, $(-1,5)$: the columns of a matrix are where the basis vectors land. (a) is the first column; (d) is the first row, the classic slip of reading rows as images.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "A $5\\times8$ matrix has rank 3. What is the dimension of its null space?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "8"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Rank–nullity counts the **columns** (inputs): $8-3=5$. Answer (a), $5-3$, uses the rows; that number is the dimension of the left null space, a different subspace.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Mathematics",
+  "stem": "$P=X(X^\\top X)^{-1}X^\\top$ for a $50\\times3$ matrix $X$ with independent columns. Which statement is **false**?",
+  "options": [
+   "$P^2=P$",
+   "$P^\\top=P$",
+   "$\\operatorname{tr}P=3$",
+   "$P$ is invertible"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $P$ is $50\\times50$ with rank 3, so it crushes a 47-dimensional subspace (the left null space of $X$) to zero and cannot be inverted. A projection is invertible only when it is the identity. The other three are the defining properties.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Implementation",
+  "stem": "`Q, R = np.linalg.qr(X)` with `X` of shape `(100, 3)` and NumPy's default mode. What are the shapes of `Q` and `R`?",
+  "options": [
+   "`(100, 100)` and `(100, 3)`",
+   "`(100, 3)` and `(3, 3)`",
+   "`(3, 3)` and `(100, 3)`",
+   "`(100, 3)` and `(100, 3)`"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The default is the *reduced* factorisation: `Q` has 3 orthonormal columns of length 100 and `R` is $3\\times3$ upper triangular. That is all least squares needs: $R\\hat{\\mathbf w}=Q^\\top\\mathbf y$ is a $3\\times3$ triangular system. `mode='complete'` gives (a).",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Analysis",
+  "stem": "**Assertion (A):** Solving least squares through the normal equations can lose about twice as many correct digits as solving it through QR.<br>**Reason (R):** $\\kappa(X^\\top X)=\\kappa(X)^2$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true, and R is the reason: the normal equations work with a matrix whose condition number is the square of $X$'s, so errors can be amplified by $\\kappa^2$ instead of about $\\kappa$. (When the residual is large, even QR's error picks up a $\\kappa^2$ term; the doubling is a rule of thumb, sharpest for good fits.)",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Research",
+  "stem": "**Assertion (A):** LoRA's results prove that the weight updates of full fine-tuning are low rank.<br>**Reason (R):** LoRA with a small rank matches full fine-tuning on many benchmarks.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is a reported result. A does not follow: a low-rank update being *sufficient* on some tasks says nothing about the rank full fine-tuning actually learns. Biderman and colleagues (2024) measured full fine-tuning updates of rank 10–100 times typical LoRA settings, and LoRA falling behind on code and maths. Success of a method is not evidence for the hypothesis that motivated it.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "Prove that $N(X^\\top X)=N(X)$, and conclude when $X^\\top X$ is invertible.",
+  "model_answer": "**Approach:** show each null space contains the other; the trick is to turn a vector equation into a length.\n\nIf $X\\mathbf w=\\mathbf 0$ then $X^\\top X\\mathbf w=\\mathbf 0$: so $N(X)\\subseteq N(X^\\top X)$.\n\nIf $X^\\top X\\mathbf w=\\mathbf 0$, multiply by $\\mathbf w^\\top$:\n\n$$0=\\mathbf w^\\top X^\\top X\\mathbf w=\\lVert X\\mathbf w\\rVert^2$$\n\nso $X\\mathbf w=\\mathbf 0$. The two null spaces are equal. $X^\\top X$ is square ($p\\times p$), so it is invertible exactly when its null space is $\\{\\mathbf 0\\}$, that is, <mark>exactly when the columns of $X$ are independent</mark>.\n\n**Check:** the sensor matrix with columns $s,r,r-s$ has $\\mathbf n=(1,-1,1)$ in $N(X)$, and indeed $X^\\top X\\mathbf n=\\mathbf 0$.\n\n:::tip A complete answer shows\n- both inclusions\n- the length trick $\\mathbf w^\\top X^\\top X\\mathbf w=\\lVert X\\mathbf w\\rVert^2$\n- invertible iff independent columns\n:::\n\n**Where people slip:** proving only the easy inclusion.",
+  "scheme": [
+   {
+    "step": "Easy inclusion and the length trick",
+    "marks": 1
+   },
+   {
+    "step": "Equality and the invertibility condition",
+    "marks": 1
+   }
+  ],
+  "hint": "Multiply $X^\\top X\\mathbf w=\\mathbf 0$ on the left by $\\mathbf w^\\top$.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Intuition",
+  "stem": "A network has a layer $512\\to64$ and then a layer $64\\to512$, with no non-linearity between them. What can the pair compute that a single layer cannot, and what is the rank of the combined map at most?",
+  "model_answer": "**Approach:** a product of linear maps is one linear map; rank cannot grow through a product.\n\nThe pair computes $W_2W_1\\mathbf x$, a single $512\\times512$ matrix: <mark>nothing a single linear layer cannot</mark>. Every output is $W_2$ applied to a 64-dimensional vector, so all outputs lie in the column space of $W_2$:\n\n$$\\begin{aligned}\\operatorname{rank}(W_2W_1)&\\le\\min(\\operatorname{rank}W_1,\\\\&\\qquad\\operatorname{rank}W_2)\\\\&\\le64\\end{aligned}$$\n\nIt is *less* than a general $512\\times512$ layer: a rank-64 bottleneck, exactly the factorisation $UV^\\top$ of the low-rank section.\n\n**Check:** $64\\times(512+512)=65\\,536$ weights in the pair, against $262\\,144$ for a full layer.\n\n:::tip A complete answer shows\n- one linear map, no new power\n- rank at most 64, with the reason\n:::\n\n**Where people slip:** thinking depth alone adds expressive power; it needs a non-linearity between layers.",
+  "scheme": [
+   {
+    "step": "Composition is one linear map",
+    "marks": 1
+   },
+   {
+    "step": "Rank at most 64 with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Where do all the outputs live?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Implementation",
+  "stem": "A colleague computes fitted values with `P = X @ X.T; yhat = P @ y`. When is this correct, and what is the fix in general?",
+  "model_answer": "**Approach:** compare with $P=X(X^\\top X)^{-1}X^\\top$.\n\n`X @ X.T` equals the projection only when $X^\\top X=I$: the columns must be <mark>orthonormal</mark>. For ordinary data it is not even a projection ($P^2\\ne P$) and the \"fitted values\" are scaled nonsense. Fix: factor first, `Q, R = np.linalg.qr(X)`, then `yhat = Q @ (Q.T @ y)`; or solve with `np.linalg.lstsq`.\n\n**Check:** test `np.allclose(P @ P, P)`; it fails for the wrong formula.\n\n:::tip A complete answer shows\n- correct only for orthonormal columns\n- the QR (or lstsq) fix and a test\n:::\n\n**Where people slip:** never forming the explicit inverse is right, but replacing it by nothing is not.",
+  "scheme": [
+   {
+    "step": "Only for orthonormal columns",
+    "marks": 1
+   },
+   {
+    "step": "QR fix with a test",
+    "marks": 1
+   }
+  ],
+  "hint": "What does $X(X^\\top X)^{-1}X^\\top$ become when $X^\\top X=I$?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Analysis",
+  "stem": "An energy model uses an intercept column of 1s plus one 0/1 column for each of three chiller types; every row belongs to exactly one type. What is the rank of $X$, and which weights can the data determine?",
+  "model_answer": "**Approach:** look for a constant combination of columns.\n\nThe three type columns add up to the column of 1s, so $(1,-1,-1,-1)$ is in the null space: rank <mark>3 of 4</mark>. Adding $t$ to the intercept and subtracting $t$ from every type weight changes no prediction. Only combinations orthogonal to the null vector are determined: the three values intercept + type weight (the mean power of each type) and all differences between types.\n\n**Check:** with weights $(c,d_1,d_2,d_3)$, a type-2 row predicts $c+d_2$, unchanged by $(c+t,d_1-t,d_2-t,d_3-t)$.\n\n:::tip A complete answer shows\n- the null vector and rank 3\n- which combinations are identifiable\n:::\n\n**Where people slip:** reading the intercept as \"baseline power\"; it is arbitrary here.",
+  "scheme": [
+   {
+    "step": "Null vector, rank 3",
+    "marks": 1
+   },
+   {
+    "step": "Identifiable combinations named",
+    "marks": 1
+   }
+  ],
+  "hint": "Add the three type columns together.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "Find the rank, a basis of the null space and the dimensions of all four subspaces of $A=\\begin{pmatrix}1&2&0&1\\\\2&4&1&4\\\\3&6&1&5\\end{pmatrix}$.",
+  "model_answer": "**Approach:** eliminate, count pivots, one null vector per free variable.\n\n**Given:** $A$ is $3\\times4$. **To find:** $r$, a basis of $N(A)$, four dimensions.\n\n**Solution:** $R_2-2R_1$ gives $(0,0,1,2)$; $R_3-3R_1$ gives $(0,0,1,2)$; then $R_3-R_2$ gives zeros. Pivots in columns 1 and 3, so $r=2$. Free variables $x_2,x_4$:\n\n$$x_3=-2x_4,\\qquad x_1=-2x_2-x_4$$\n\n$x_2=1,x_4=0$: $(-2,1,0,0)$. $x_2=0,x_4=1$: $(-1,0,-2,1)$.\n\n$$\\boxed{r=2}$$\n\n$$\\begin{aligned}N(A)=\\operatorname{span}\\{&(-2,1,0,0),\\\\&(-1,0,-2,1)\\}\\end{aligned}$$\n\nDimensions: row space 2, null space $4-2=2$, column space 2, left null space $3-2=1$ (spanned by $(1,1,-1)$, since row 3 = row 1 + row 2).\n\n**Check:** $A(-1,0,-2,1)^\\top=(-1+0+0+1,\\,-2-2+4,\\,-3-2+5)=\\mathbf 0$. ✓\n\n:::tip A complete answer shows\n- elimination with the pivot columns named\n- two null vectors from the free variables\n- all four dimensions adding up: $2+2=4$, $2+1=3$\n:::\n\n**Where people slip:** taking pivot columns from the *reduced* matrix as a basis of $C(A)$; use the original columns 1 and 3.",
+  "scheme": [
+   {
+    "step": "Elimination and rank 2",
+    "marks": 1
+   },
+   {
+    "step": "Null-space basis",
+    "marks": 1
+   },
+   {
+    "step": "Four dimensions with a check",
+    "marks": 1
+   }
+  ],
+  "hint": "Row 3 is the sum of rows 1 and 2.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "Fit $y=w_0+w_1x$ to the points $(0,1)$, $(1,2)$, $(2,4)$ by projection. Give $P\\mathbf y$, the residual, and check the residual is orthogonal to both columns.",
+  "model_answer": "**Approach:** solve $X^\\top X\\mathbf w=X^\\top\\mathbf y$ for a $3\\times2$ problem by hand, then check orthogonality.\n\n**Given:** $X=\\begin{pmatrix}1&0\\\\1&1\\\\1&2\\end{pmatrix}$, $\\mathbf y=(1,2,4)$.\n\n**Solution:**\n\n$$X^\\top X=\\begin{pmatrix}3&3\\\\3&5\\end{pmatrix},\\quad X^\\top\\mathbf y=\\begin{pmatrix}7\\\\10\\end{pmatrix}$$\n\nDeterminant 6; $w_1=(3\\cdot10-3\\cdot7)/6=1.5$, $w_0=(7-3\\cdot1.5)/3=0.8333$.\n\n$$\\boxed{P\\mathbf y=(0.8333,\\ 2.3333,\\ 3.8333)}$$\n\nResidual $\\mathbf e=(0.1667,-0.3333,0.1667)$.\n\n**Check:** $\\mathbf 1\\cdot\\mathbf e=0.1667-0.3333+0.1667=0$ and $(0,1,2)\\cdot\\mathbf e=-0.3333+0.3333=0$. ✓\n\n:::tip A complete answer shows\n- the 2 × 2 normal equations\n- $w_0=5/6$, $w_1=3/2$\n- the fitted values, residual and both orthogonality checks\n:::\n\n**Where people slip:** checking only that the residuals add to zero (orthogonal to the 1s column) and forgetting the $x$ column.",
+  "scheme": [
+   {
+    "step": "Normal equations set up",
+    "marks": 1
+   },
+   {
+    "step": "Weights and fitted values",
+    "marks": 1
+   },
+   {
+    "step": "Residual orthogonal to both columns",
+    "marks": 1
+   }
+  ],
+  "hint": "The residual must be orthogonal to (1, 1, 1) and to (0, 1, 2).",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Implementation",
+  "stem": "Write `back_sub(R, z)` for an upper-triangular $R$, test it on $R=\\begin{pmatrix}2&1\\\\0&3\\end{pmatrix}$, $\\mathbf z=(5,6)$, and count its multiplications for a $p\\times p$ system.",
+  "model_answer": "**Approach:** the last equation has one unknown; solve upwards, using what is already known.\n\n```\ndef back_sub(R, z):\n    w = np.zeros(len(z))\n    for i in range(len(z) - 1, -1, -1):\n        w[i] = (z[i] - R[i, i+1:] @ w[i+1:]) / R[i, i]\n    return w\n```\n\n**Test:** $w_2=6/3=2$, then $w_1=(5-1\\cdot2)/2=1.5$:\n\n$$\\boxed{\\mathbf w=(1.5,\\ 2)}$$\n\n**Cost:** row $i$ needs $p-i$ multiplications and one division, about $p^2/2$ in all: far cheaper than the $\\approx2np^2$ of forming $Q$.\n\n**Check:** $R\\mathbf w=(2\\cdot1.5+2,\\ 6)=(5,6)$. ✓\n\n:::tip A complete answer shows\n- the loop from the bottom up\n- the test answer (1.5, 2)\n- cost about $p^2/2$\n:::\n\n**Where people slip:** dividing by $R_{ii}$ without checking it is non-zero; a zero diagonal means dependent columns.",
+  "scheme": [
+   {
+    "step": "Correct loop",
+    "marks": 1
+   },
+   {
+    "step": "Test solved",
+    "marks": 1
+   },
+   {
+    "step": "Operation count",
+    "marks": 1
+   }
+  ],
+  "hint": "Start with the last row.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Analysis",
+  "stem": "Fit a straight line to readings at $x=0,1,2,10$. The leverages are $h=(0.418,0.331,0.275,0.976)$. Interpret them, and say what happens to the fit if the reading at $x=10$ is wrong by 5 units.",
+  "model_answer": "**Approach:** leverage is how strongly a reading pulls its own fitted value; the average is $p/n$.\n\n**Given:** $n=4$, $p=2$, so the average leverage is $0.5$ (the four add to $\\operatorname{tr}P=2$).\n\n**Solution:** the reading at $x=10$ has $h=0.976$: its fitted value is 97.6 % its own $y$. Since $\\hat y_i=\\sum_jP_{ij}y_j$, an error $\\delta$ in $y_4$ moves $\\hat y_4$ by $h_{44}\\delta$:\n\n$$\\boxed{\\Delta\\hat y_4=0.976\\times5=4.88}$$\n\nSo the fit follows the error almost completely, and the residual there, $(1-h)\\delta=0.12$, hides it: a high-leverage point can be badly wrong and still look well fitted.\n\n**Check:** $0.418+0.331+0.275+0.976=2.000=p$. ✓\n\n:::tip A complete answer shows\n- average $p/n=0.5$ from the trace\n- $h=0.976$ means the point sets its own fit\n- the 4.88 shift and the hidden residual\n:::\n\n**Where people slip:** looking only at residuals to find bad data; high-leverage errors have small residuals.",
+  "scheme": [
+   {
+    "step": "Average leverage from the trace",
+    "marks": 1
+   },
+   {
+    "step": "Shift of 4.88",
+    "marks": 1
+   },
+   {
+    "step": "Why the residual hides it",
+    "marks": 1
+   }
+  ],
+  "hint": "Each fitted value is a weighted sum of the y's, with weights from a row of P.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "(a) Prove rank–nullity for an $m\\times n$ matrix by extending a basis of the null space. (b) Deduce that row rank equals column rank. (c) A linear sensor-fusion map takes 12 raw readings to 5 outputs. At least how many independent combinations of the raw readings are invisible to it, and what does that mean for fault detection?",
+  "model_answer": "**Approach:** build the column space from the vectors that are *not* in the null space; then use orthogonality.\n\n**(a)** Let $\\mathbf v_1,\\dots,\\mathbf v_k$ be a basis of $N(A)$, extended by $\\mathbf u_1,\\dots,\\mathbf u_{n-k}$ to a basis of $\\mathbb R^n$. Any $A\\mathbf x$ equals $\\sum c_iA\\mathbf u_i$, so the $A\\mathbf u_i$ span $C(A)$. If $\\sum c_iA\\mathbf u_i=\\mathbf 0$ then $\\sum c_i\\mathbf u_i\\in N(A)$, a combination of the $\\mathbf v_j$; independence of the full basis forces all $c_i=0$. So\n\n$$\\dim C(A)=n-k$$\n\n$$\\dim C(A)+\\dim N(A)=n$$\n\n**(b)** $A\\mathbf x=\\mathbf 0$ means $\\mathbf x$ is orthogonal to every row, so $N(A)$ is the orthogonal complement of the row space, and $\\dim C(A^\\top)=n-\\dim N(A)=\\dim C(A)$.\n\n**(c)** $n=12$, rank $\\le5$, so\n\n$$\\boxed{\\dim N(A)\\ge7}$$\n\nAt least 7 independent patterns of raw-reading change produce *no change at all* in the outputs. A fault that moves the readings along such a pattern (two sensors drifting in opposite directions, say, if the map averages them) is invisible downstream. Detecting it needs a residual: a check that lives in the null space, such as \"sensor 3 minus sensor 4 should be near zero\".\n\n**Check:** $5+7=12$. ✓\n\n:::tip A complete answer shows\n- the extended basis, spanning and independence\n- the orthogonal-complement step for row rank\n- nullity at least 7 and its meaning for faults\n:::\n\n**Where people slip:** in (a), forgetting to show independence; in (c), saying \"exactly 7\" (the rank may be below 5).\n\n**Going further:** the classic fault-detection method of *parity relations* builds exactly these null-space checks from a model of the plant. Design one for three temperature sensors on the same pipe.",
+  "scheme": [
+   {
+    "step": "Extended basis and spanning",
+    "marks": 1
+   },
+   {
+    "step": "Independence argument",
+    "marks": 1
+   },
+   {
+    "step": "Row rank equals column rank",
+    "marks": 1
+   },
+   {
+    "step": "Nullity at least 7",
+    "marks": 1
+   },
+   {
+    "step": "Meaning for fault detection",
+    "marks": 1
+   }
+  ],
+  "hint": "The vectors outside the null space carry everything that survives.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Mathematics",
+  "stem": "(a) Derive $P=X(X^\\top X)^{-1}X^\\top$ from orthogonality and prove $P^2=P$, $P^\\top=P$, $\\operatorname{tr}P=p$. (b) Show the eigenvalues of $P$ are 0 or 1. (c) If $\\mathbf y=X\\mathbf w+\\boldsymbol\\varepsilon$ with independent noise of variance $\\sigma^2$, show $\\mathbb E\\lVert\\mathbf e\\rVert^2=\\sigma^2(n-p)$ and explain the estimate $\\hat\\sigma^2=\\lVert\\mathbf e\\rVert^2/(n-p)$.",
+  "model_answer": "**Approach:** orthogonality gives $P$; idempotence gives the eigenvalues; a trace gives the expectation.\n\n**(a)** $X^\\top(\\mathbf y-X\\hat{\\mathbf w})=\\mathbf 0\\Rightarrow\\hat{\\mathbf w}=(X^\\top X)^{-1}X^\\top\\mathbf y$, $P\\mathbf y=X\\hat{\\mathbf w}$. Then $P^2=X(X^\\top X)^{-1}(X^\\top X)(X^\\top X)^{-1}X^\\top=P$; $P^\\top=P$ because $X^\\top X$ is symmetric; $\\operatorname{tr}P=\\operatorname{tr}\\big((X^\\top X)^{-1}X^\\top X\\big)=p$.\n\n**(b)** If $P\\mathbf v=\\lambda\\mathbf v$, then $P^2\\mathbf v=\\lambda^2\\mathbf v$, and $P^2=P$ gives $\\lambda^2=\\lambda$: $\\lambda\\in\\{0,1\\}$. The trace is the sum of eigenvalues, so exactly $p$ of them are 1.\n\n**(c)** $\\mathbf e=(I-P)\\mathbf y=(I-P)\\boldsymbol\\varepsilon$, since $(I-P)X=\\mathbf 0$. Using symmetry and idempotence of $I-P$:\n\n$$\\lVert\\mathbf e\\rVert^2=\\boldsymbol\\varepsilon^\\top(I-P)\\boldsymbol\\varepsilon$$\n\n$$\\mathbb E\\lVert\\mathbf e\\rVert^2=\\sigma^2\\operatorname{tr}(I-P)$$\n\n$$\\boxed{\\mathbb E\\lVert\\mathbf e\\rVert^2=\\sigma^2(n-p)}$$\n\n(The middle step: $\\mathbb E[\\varepsilon_i\\varepsilon_j]=\\sigma^2$ if $i=j$, else 0, so only the diagonal survives.) Dividing by $n$ would underestimate the noise because the fit has already used $p$ directions to chase it.\n\n**Check:** $n=p$ gives a perfect fit and $\\mathbb E\\lVert\\mathbf e\\rVert^2=0$: no information about $\\sigma$ left, as the formula says.\n\n:::tip A complete answer shows\n- derivation from orthogonality and the three properties\n- eigenvalues 0 or 1 from $\\lambda^2=\\lambda$\n- $\\mathbf e=(I-P)\\boldsymbol\\varepsilon$ and the trace step\n- why $n-p$, with the $n=p$ check\n:::\n\n**Where people slip:** writing $\\mathbf e=(I-P)\\mathbf y$ and stopping; the step $(I-P)X\\mathbf w=\\mathbf 0$ is what removes the unknown weights.\n\n**Going further:** with 3 features and 50 readings, by what factor does dividing by $n$ underestimate $\\sigma^2$? When would that matter in a commissioning report?",
+  "scheme": [
+   {
+    "step": "Derivation and three properties",
+    "marks": 1
+   },
+   {
+    "step": "Eigenvalues 0 or 1",
+    "marks": 1
+   },
+   {
+    "step": "Residual as (I − P)ε",
+    "marks": 1
+   },
+   {
+    "step": "Trace step to σ²(n − p)",
+    "marks": 1
+   },
+   {
+    "step": "Interpretation with a check",
+    "marks": 1
+   }
+  ],
+  "hint": "$(I-P)X=0$, so the residual only depends on the noise.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Implementation",
+  "topic": "Läuchli's matrix: where the normal equations die",
+  "stem": "Läuchli's matrix $X=\\begin{pmatrix}1&1\\\\\\varepsilon&0\\\\0&\\varepsilon\\end{pmatrix}$, $\\mathbf y=(2,\\varepsilon,\\varepsilon)$ has exact answer $(1,1)$. (a) Write $X^\\top X$ and find the $\\varepsilon$ below which double precision stores it as singular. (b) Our runs gave these errors in $\\hat{\\mathbf w}$: $\\varepsilon=10^{-6}$: normal equations $5.0\\times10^{-13}$, QR $1.1\\times10^{-16}$; $10^{-7}$: $5.1\\times10^{-15}$ and $4.4\\times10^{-16}$; $10^{-8}$: normal equations singular, QR exact. Explain the pattern. (c) Why does QR not suffer?",
+  "model_answer": "**Approach:** find where $\\varepsilon^2$ disappears into the rounding of $1+\\varepsilon^2$; QR only ever handles $\\varepsilon$.\n\n**(a)**\n\n$$X^\\top X=\\begin{pmatrix}1+\\varepsilon^2&1\\\\1&1+\\varepsilon^2\\end{pmatrix}$$\n\nDoubles carry a relative precision of $2^{-53}\\approx1.1\\times10^{-16}$, so $1+\\varepsilon^2$ rounds to exactly 1 when $\\varepsilon^2\\lesssim1.1\\times10^{-16}$:\n\n$$\\boxed{\\varepsilon\\lesssim1.05\\times10^{-8}}$$\n\nand the stored matrix is all 1s, singular.\n\n**(b)** The whole answer depends on $\\varepsilon^2$, stored only as the difference between $1+\\varepsilon^2$ and 1. At $\\varepsilon=10^{-6}$, $\\varepsilon^2=10^{-12}$ keeps about 4 of its digits; at $10^{-7}$ about 2; at $10^{-8}$ none. The normal-equation errors are far below the worst-case bound $\\kappa^2u\\approx(1.4\\times10^6)^2\\times10^{-16}=2\\times10^{-4}$, because this problem has zero residual and a symmetric structure that cancels much of the rounding. Bounds are worst cases; the collapse at $10^{-8}$ is the real lesson.\n\n**(c)** QR computes $R_{11}=\\sqrt{1+\\varepsilon^2}\\approx1$ and $R_{22}\\approx\\sqrt2\\,\\varepsilon$ from the vectors themselves; $\\varepsilon$ is carried to full relative precision because it is never added to 1. Back substitution then returns $(1,1)$ to rounding level.\n\n**Check:** $\\kappa(X)=\\sqrt2/\\varepsilon=1.41\\times10^8$ at $\\varepsilon=10^{-8}$, matching the run; squared, $2\\times10^{16}$, past the $10^{16}$ that double precision can resolve.\n\n:::tip A complete answer shows\n- $X^\\top X$ written exactly and the $1.05\\times10^{-8}$ threshold\n- why the error grows as $\\varepsilon$ falls, and honesty about bounds versus runs\n- $R_{22}\\approx\\sqrt2\\varepsilon$: QR never forms $\\varepsilon^2$\n:::\n\n**Where people slip:** claiming the measured error must equal the bound $\\kappa^2u$; it is an upper bound.\n\n**Going further:** repeat the experiment in float32 (`np.float32`). Predict the new threshold for $\\varepsilon$ before running it.",
+  "scheme": [
+   {
+    "step": "X^T X and the threshold",
+    "marks": 1
+   },
+   {
+    "step": "Digits of ε² explained",
+    "marks": 1
+   },
+   {
+    "step": "Bound versus measured, honestly",
+    "marks": 1
+   },
+   {
+    "step": "QR's R computed without ε²",
+    "marks": 1
+   },
+   {
+    "step": "Condition-number check",
+    "marks": 1
+   }
+  ],
+  "hint": "When does $1+\\varepsilon^2$ equal 1 in floating point?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q18",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Analysis",
+  "topic": "The dummy-variable trap in a chiller model",
+  "stem": "A plant's monthly power is modelled with an intercept and one 0/1 column for each of three chiller types (every month belongs to one type). The type means are 300, 420 and 510 kW. `np.linalg.lstsq` returns weights without complaint. (a) Find the null vector. (b) Which weights does `lstsq` return, and why those? (c) Why do they jump when a month is added? (d) Give two fixes and the weights each gives.",
+  "model_answer": "**Approach:** the type columns add to the intercept column; least squares then has a line of solutions, and the library picks one by a rule you did not choose.\n\n**(a)** $\\mathbf 1-\\mathbf d_1-\\mathbf d_2-\\mathbf d_3=\\mathbf 0$, so $\\mathbf n=(1,-1,-1,-1)$, rank 3 of 4.\n\n**(b)** Every solution has $c+d_i=m_i$ (the type means). `lstsq` returns the **minimum-norm** solution, the one orthogonal to $\\mathbf n$. Minimise $c^2+\\sum(m_i-c)^2$: derivative $2c-2\\sum(m_i-c)=0$, so $c=\\sum m_i/4=1230/4$:\n\n$$\\boxed{c=307.5,\\ \\mathbf d=(-7.5,\\ 112.5,\\ 202.5)}$$\n\n**(c)** The minimum-norm rule ties $c$ to the *average* of the type means, so any new month that shifts one mean moves $c$ and all three $d_i$ together. The predictions barely change; the \"meaning\" of every weight does.\n\n**(d)** Fix 1, reference coding: drop $\\mathbf d_1$; then $c=300$ (type 1) and the other weights are differences, $120$ and $210$. Fix 2: drop the intercept; then $\\mathbf d=(300,420,510)$, the type means. Both have full rank and stable, interpretable weights; their predictions are identical to `lstsq`'s.\n\n**Check:** type 2 prediction: $307.5+112.5=420$ = $300+120$ = $420$. ✓\n\n:::tip A complete answer shows\n- the null vector and rank 3\n- minimum-norm weights 307.5, −7.5, 112.5, 202.5 with the reason\n- why they move while predictions do not\n- two fixes with their weights\n:::\n\n**Where people slip:** trusting \"no error message\" as \"well posed\". Always compare the rank with the number of columns.\n\n**Going further:** ridge regression adds $\\lambda\\lVert\\mathbf w\\rVert^2$. Show it also picks a unique answer here, and that as $\\lambda\\to0$ it tends to the minimum-norm one.",
+  "scheme": [
+   {
+    "step": "Null vector",
+    "marks": 1
+   },
+   {
+    "step": "Minimum-norm weights computed",
+    "marks": 1
+   },
+   {
+    "step": "Why weights jump",
+    "marks": 1
+   },
+   {
+    "step": "Reference-coding fix",
+    "marks": 1
+   },
+   {
+    "step": "No-intercept fix and check",
+    "marks": 1
+   }
+  ],
+  "hint": "Every solution gives the same type means; which one has the smallest length?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q19",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Research",
+  "topic": "Reading LoRA critically",
+  "stem": "Read the LoRA paper (Hu and colleagues, 2021) and *LoRA Learns Less and Forgets Less* (Biderman and colleagues, 2024) critically. (a) State the hypothesis that motivated LoRA. (b) Which kind of experiment would test it directly, and which only tests the method? (c) What did the 2024 study measure that bears on the hypothesis? (d) Propose one controlled experiment, on a small model you can run, that separates 'the task needs only low rank' from 'low rank is enough on easy benchmarks'.",
+  "model_answer": "**Approach:** separate a claim about the world (updates are low rank) from a claim about a method (a low-rank update works well).\n\n**(a)** The change a model needs when adapted to a task has a low \"intrinsic rank\", so a rank-$k$ correction $BA$ with small $k$ should capture it.\n\n**(b)** Direct test: fine-tune fully, then measure the rank structure of the actual update $\\Delta W$ (how much of it a rank-$k$ approximation keeps), across tasks. Method test: train LoRA at rank $k$ and compare benchmark scores with full fine-tuning. Good scores support *sufficiency on those benchmarks*, not the hypothesis.\n\n**(c)** It measured the spectrum of full fine-tuning updates and found them of rank 10–100 times typical LoRA settings, and found LoRA behind full fine-tuning on code and maths while forgetting less of the base model's abilities. So the hypothesis is at best task-dependent.\n\n**(d)** Take one small model and two tasks of clearly different difficulty. For each, fine-tune fully and record (i) the score and (ii) the fraction of $\\lVert\\Delta W\\rVert^2$ kept by its best rank-$k$ approximation (Chapter 4's SVD) for $k=1,2,4,\\dots$. Then train LoRA at the same $k$ values with tuned learning rates and 3 seeds. Prediction if the hypothesis holds: LoRA's gap closes at the $k$ where the spectrum has already captured most of $\\Delta W$, on both tasks. A gap that stays open on the hard task at that $k$ refutes it for that task.\n\n**Check:** the design changes one thing (rank) and controls the rest (model, data, steps, learning rate per $k$, seeds).\n\n:::tip A complete answer shows\n- the hypothesis in one line\n- direct test versus method test\n- the 2024 spectrum and code/maths result\n- a controlled design with a prediction that could fail\n:::\n\n**Where people slip:** reading \"matches on GLUE\" as \"updates are low rank\".\n\n**Going further:** the same logic applies to \"intrinsic dimension\" (Aghajanyan and colleagues, 2020): does 200 parameters through a *random* projection measure the task, or the projection?",
+  "scheme": [
+   {
+    "step": "Hypothesis stated",
+    "marks": 1
+   },
+   {
+    "step": "Direct versus method test",
+    "marks": 1
+   },
+   {
+    "step": "2024 findings used",
+    "marks": 1
+   },
+   {
+    "step": "Controlled design",
+    "marks": 1
+   },
+   {
+    "step": "Falsifiable prediction",
+    "marks": 1
+   }
+  ],
+  "hint": "Is a method working the same as the idea behind it being true?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q20",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Original thinking",
+  "topic": "How nearly redundant are your sensors?",
+  "stem": "You have 12 sensor channels from an air-handling unit and suspect some are nearly redundant, though none is an exact combination of the others (so the rank is full). Using only projections (no SVD), design a number for each channel that says how redundant it is, show how to compute it, interpret 0.96, and say what result would show the channels are all genuinely informative.",
+  "model_answer": "**Approach:** a channel is redundant if the *other* channels can predict it; projection measures exactly that.\n\n**Model:** centre every channel. For channel $j$, project its column $\\mathbf x_j$ onto the column space of the other 11 columns $X_{-j}$:\n\n$$R_j^2=\\frac{\\lVert P_{-j}\\mathbf x_j\\rVert^2}{\\lVert\\mathbf x_j\\rVert^2}$$\n\nthe fraction of its variation the others explain (computed with QR of $X_{-j}$: $\\lVert Q^\\top\\mathbf x_j\\rVert^2$). Report also\n\n$$\\text{VIF}_j=\\frac1{1-R_j^2}$$\n\nthe factor by which this redundancy inflates the variance of channel $j$'s weight in any regression that uses all 12.\n\n**Interpretation:** $R_j^2=0.96$ means 96 % of the channel is a linear combination of the others; its leftover is 4 % of its variance, and\n\n$$\\boxed{\\text{VIF}=25}$$\n\nso its weight's standard error grows fivefold. Whether that leftover is signal or sensor noise needs one more test: does it predict anything (a fault label, a later reading) on held-out data?\n\n**What would show all channels informative:** every $R_j^2$ well below 1 (say all VIF under 5), *and* the leftovers predictive on held-out data. A high $R_j^2$ whose leftover predicts nothing marks a channel you could drop.\n\n**Check:** if channel $j$ were an exact combination, $R_j^2=1$ and VIF is infinite: the exact null space of this chapter is the limit of the measure.\n\n:::tip A complete answer shows\n- projection onto the other channels, computed by QR\n- $R^2$ and VIF = 25 at 0.96\n- a test that the leftover is signal, not noise\n- a criterion that could come out either way\n:::\n\n**Where people slip:** forgetting to centre, so every channel looks predictable from the intercept-like mean.\n\n**Going further:** Chapter 4 gives one number for the whole set (the smallest singular value). What does the per-channel view tell you that it does not?",
+  "scheme": [
+   {
+    "step": "Projection-based measure defined",
+    "marks": 1
+   },
+   {
+    "step": "Computed via QR",
+    "marks": 1
+   },
+   {
+    "step": "Interpretation of 0.96 and VIF 25",
+    "marks": 1
+   },
+   {
+    "step": "Signal-versus-noise test",
+    "marks": 1
+   },
+   {
+    "step": "Falsifiable criterion",
+    "marks": 1
+   }
+  ],
+  "hint": "How much of one channel can the other eleven reproduce?",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q21",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Mathematics",
+  "topic": "First principles: when can a map hit a target?",
+  "stem": "(a) Prove that $C(A)$ is orthogonal to $N(A^\\top)$, and that $A\\mathbf x=\\mathbf b$ has a solution only if $\\mathbf b\\perp N(A^\\top)$. (b) For $A=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$ find $N(A^\\top)$ and decide whether $\\mathbf b=(3,5)$ and $\\mathbf b=(3,6)$ are reachable. (c) For the unreachable one, find the closest reachable output.",
+  "model_answer": "**Approach:** the left null space is the test for solvability; projection gives the nearest reachable point.\n\n**(a)** If $A^\\top\\mathbf z=\\mathbf 0$ and $\\mathbf b=A\\mathbf x$, then $\\mathbf z\\cdot\\mathbf b=\\mathbf z^\\top A\\mathbf x=(A^\\top\\mathbf z)^\\top\\mathbf x=0$. So every reachable $\\mathbf b$ is orthogonal to every $\\mathbf z\\in N(A^\\top)$.\n\n**(b)** $A^\\top=A$ (symmetric), rank 1. $A^\\top\\mathbf z=\\mathbf 0$ gives $z_1+2z_2=0$: $N(A^\\top)=\\operatorname{span}\\{(2,-1)\\}$. Test: $(3,5)\\cdot(2,-1)=1\\ne0$, **unreachable**; $(3,6)\\cdot(2,-1)=0$, **reachable** (e.g. $\\mathbf x=(3,0)$).\n\n**(c)** Project $(3,5)$ onto $C(A)=\\operatorname{span}\\{(1,2)\\}$:\n\n$$\\frac{(3,5)\\cdot(1,2)}{5}(1,2)=\\frac{13}{5}(1,2)$$\n\n$$\\boxed{(2.6,\\ 5.2)}$$\n\nThe miss is $(0.4,-0.2)$, a multiple of $(2,-1)$: it lies in the left null space, as it must.\n\n**Check:** $(2.6,5.2)\\cdot(2,-1)=0$. ✓\n\n:::tip A complete answer shows\n- the one-line proof\n- $N(A^\\top)$ and both tests\n- the projection and a miss in $N(A^\\top)$\n:::\n\n**Where people slip:** testing $\\mathbf b$ against the null space of $A$ instead of $A^\\top$ (they coincide here only because $A$ is symmetric).\n\n**Going further:** a plant has 3 zones and 2 control signals. Explain, with this question's test, why some combinations of zone temperatures can never be reached in steady state.",
+  "scheme": [
+   {
+    "step": "Proof of orthogonality",
+    "marks": 1
+   },
+   {
+    "step": "Left null space found",
+    "marks": 1
+   },
+   {
+    "step": "Both b tested",
+    "marks": 1
+   },
+   {
+    "step": "Projection computed",
+    "marks": 1
+   },
+   {
+    "step": "Miss lies in left null space",
+    "marks": 1
+   }
+  ],
+  "hint": "Dot each b with the vector that spans N(Aᵀ).",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q22",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Implementation",
+  "topic": "The rank of the dragon's bigram matrix",
+  "stem": "*`dragon/rank.py` builds the bigram count matrix $C$ ($C_{ab}$ = how often character $b$ follows $a$) and prints its rank.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what does a row of $C$ represent, and what would rank 1 mean for the language?",
+    "marks": 1,
+    "model_answer": "Row $a$ is the count of every follower of $a$. Rank 1 would mean every row is a multiple of one row: every character has the same distribution of followers, so the previous character carries no information."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: why did rare characters lower the rank in our run?",
+    "marks": 1,
+    "model_answer": "A character seen once has a row with a single 1; rows of rare characters copy each other or are zero (a character never followed by anything), and repeated or zero rows are dependent."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: find the rank and a null vector of $\\begin{pmatrix}0&2&1\\\\1&0&1\\\\1&2&2\\end{pmatrix}$.",
+    "marks": 1,
+    "model_answer": "Row 3 = row 1 + row 2, so rank 2. $B\\mathbf x=\\mathbf 0$: $2x_2+x_3=0$, $x_1+x_3=0$, giving $\\mathbf x=(2,1,-2)$; row 3 check: $2+2-4=0$."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: the common-character matrix has full rank 69. Does that mean the dragon's statistics are complicated?",
+    "marks": 1,
+    "model_answer": "No. Full exact rank only says no row is an *exact* combination; noise alone makes that true. How much is captured by a few directions needs the SVD (Chapter 4)."
+   }
+  ],
+  "model_answer": "**Approach:** rank counts exactly independent rows; on counts from real text it mostly measures noise and rarity.\n\n**(i) Model:** a row is the follower counts of one character; rank 1 = followers independent of the current character.\n\n**(ii) Assumptions:** rare characters give single-count rows that repeat or vanish.\n\n**(iii) Work it out:**\n\n$$\\boxed{\\operatorname{rank}=2,\\ \\mathbf x=(2,1,-2)}$$\n\n**(iv) What if:** full rank is <mark>what noise produces</mark>; the useful question is how close to low rank.\n\n**Check:** $B(2,1,-2)^\\top=(0+2-2,\\ 2+0-2,\\ 2+2-4)=\\mathbf 0$. ✓\n\n:::tip A complete answer shows\n- what a row and rank 1 mean\n- why rare characters cost rank\n- rank 2 with a checked null vector\n- why full rank is uninformative\n:::\n\n**Where people slip:** reading the 19-dimensional null space as linguistic structure; it is bookkeeping of rare characters.\n\n**Going further:** drop characters seen fewer than 20 times, then remove the space character too. Predict whether the rank changes, then run it on your corpus.",
+  "hint": "Look for a row that is the sum of two others.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q23",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Analysis",
+  "topic": "Three dampers, two signals",
+  "stem": "*An air-handling unit sets three damper positions $\\mathbf u=(u_1,u_2,u_3)$ from two control signals $\\mathbf s$ through a fixed linear map $\\mathbf u=A\\mathbf s$ with $A=\\begin{pmatrix}1&0\\\\0&1\\\\1&1\\end{pmatrix}$: the third damper always follows the sum of the other two.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what are the column space of $A$ and the dimension of its left null space?",
+    "marks": 1,
+    "model_answer": "$C(A)$ is the plane spanned by $(1,0,1)$ and $(0,1,1)$, all positions with $u_3=u_1+u_2$. Left null space dimension $3-2=1$, spanned by $(1,1,-1)$."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: name one thing this linear model leaves out.",
+    "marks": 1,
+    "model_answer": "Saturation: real dampers stop at 0 and 100 %, so the map is only linear inside its limits. Also actuator lag and hysteresis."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: the balancing engineer wants $\\mathbf u=(0.5,0.3,0.9)$. Is it reachable? If not, find the closest reachable setting.",
+    "marks": 1,
+    "model_answer": "$(0.5,0.3,0.9)\\cdot(1,1,-1)=-0.1\\ne0$: not reachable. Least squares gives $\\mathbf s=(0.533,0.333)$ and $\\mathbf u=(0.533,0.333,0.867)$, a miss of length 0.058."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: a third, independent signal is added for damper 3. What happens to the column space?",
+    "marks": 1,
+    "model_answer": "$A$ becomes $3\\times3$ of rank 3, the column space is all of $\\mathbb R^3$, and every target inside the limits is reachable exactly."
+   }
+  ],
+  "model_answer": "**Approach:** reachable = column space; the left null space gives the test and the direction of the miss.\n\n**(i) Model:** reachable positions satisfy $u_3=u_1+u_2$; left null space spanned by $(1,1,-1)$.\n\n**(ii) Assumptions:** linear only between the damper limits.\n\n**(iii) Work it out:** test $(0.5,0.3,0.9)\\cdot(1,1,-1)=-0.1$. Project:\n\n$$\\mathbf u^\\ast=(0.533,\\ 0.333,\\ 0.867)$$\n\n$$\\boxed{\\text{miss}=0.058}$$\n\n**(iv) What if:** three independent signals give full rank and exact reachability.\n\n**Check:** the miss $(-0.033,-0.033,0.033)$ is a multiple of $(1,1,-1)$, in the left null space. ✓\n\n:::tip A complete answer shows\n- column space and left null space\n- one modelling limit\n- the test, the projection and the miss\n- full rank with a third signal\n:::\n\n**Where people slip:** solving the first two equations exactly and ignoring the third, which gives $(0.5,0.3,0.8)$ with a larger total miss (0.1) than the least-squares compromise.\n\n**Going further:** which weighting of the three errors would make the engineer's priority (damper 3 exact) come out of least squares?",
+  "hint": "Dot the target with the vector that spans the left null space.",
+  "chapter": "ch-03"
+ },
+ {
+  "id": "pai-3-q24",
+  "type": "case",
+  "marks": 4,
+  "stars": 1,
+  "label": "Original thinking",
+  "topic": "Compressing a fleet's daily load profiles",
+  "stem": "*You store the 24-hour cooling-load profile of 200 buildings as a $200\\times24$ matrix $M$ and want to keep a rank-3 approximation $UV^\\top$ instead.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what would the three columns of $V$ (each of length 24) and the rows of $U$ mean?",
+    "marks": 1,
+    "model_answer": "$V$'s columns are three 'typical day shapes' (say office, retail, residential patterns); each row of $U$ says how much of each shape one building uses."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what must be true of the fleet for rank 3 to be a good summary?",
+    "marks": 1,
+    "model_answer": "Every building's day must be close to a mix of three shapes: similar weather and schedules, no building with a shape of its own (a data centre, a hospital)."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: how many numbers do you store, and what fraction of the full matrix is that?",
+    "marks": 1,
+    "model_answer": "$(200+24)\\times3=672$ against $4\\,800$: 14 %."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: rank 3 fits 199 buildings well but one very badly. What does that tell you, and what is your test that the summary is good enough?",
+    "marks": 1,
+    "model_answer": "That building is an outlier worth a visit (a fault or a different use). Test: hold out some days, fit $U$ on the rest, and measure the error on the held-out days for each building against a threshold set in advance."
+   }
+  ],
+  "model_answer": "**Approach:** low rank = a few shared shapes mixed differently per building; it is a hypothesis about the fleet, to be tested.\n\n**(i) Model:** $V$ = shared day shapes, $U$ = each building's mix.\n\n**(ii) Assumptions:** the fleet's days are mixes of a few shapes.\n\n**(iii) Work it out:**\n\n$$(200+24)\\times3=672$$\n\n$$\\boxed{672/4800=14\\,\\%}$$\n\n**(iv) What if:** a building the summary cannot fit is <mark>information, not noise</mark>: an outlier to inspect. Judge the summary on held-out days.\n\n**Check:** a rank-3 matrix cannot have more than 3 independent day shapes, so a fourth genuine pattern must show up as error.\n\n:::tip A complete answer shows\n- shapes and mixes named\n- the assumption about the fleet\n- 672 numbers, 14 %\n- outliers as findings and a held-out test\n:::\n\n**Where people slip:** choosing the rank by how good the fit looks on the same data it was fitted to.\n\n**Going further:** Chapter 4 finds the best $U$ and $V$ (the SVD). Before reading it, write how you would choose them with only this chapter's tools, and what could go wrong.",
+  "hint": "Count the numbers in U and in V separately.",
+  "chapter": "ch-03"
+ }
+]

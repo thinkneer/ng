@@ -1,0 +1,133 @@
+[
+ {
+  "id": "map-grid",
+  "kind": "figure",
+  "title": "Columns are where e₁ and e₂ land",
+  "svg": "ref: notes#c03-map-grid",
+  "back": "A linear map is fixed by the images of the basis vectors; those images are the columns of its matrix.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "column-view",
+  "kind": "formula",
+  "title": "Matrix times vector, column view",
+  "tex": "A\\mathbf x=\\sum_j x_j\\mathbf a_j",
+  "legend": [
+   "\\mathbf a_j = column j of A",
+   "x_j = weight on it"
+  ],
+  "back": "The output is always a weighted sum of the columns, so it lies in the column space.",
+  "stars": 3
+ },
+ {
+  "id": "composition",
+  "kind": "formula",
+  "title": "One map after another",
+  "tex": "B(A\\mathbf x)=(BA)\\mathbf x",
+  "legend": [
+   "BA = first A, then B"
+  ],
+  "back": "This is why matrix multiplication is defined the way it is, and why $AB\ne BA$ in general.",
+  "stars": 2
+ },
+ {
+  "id": "rank-nullity",
+  "kind": "formula",
+  "title": "Rank–nullity theorem",
+  "tex": "\\dim C(A)+\\dim N(A)=n",
+  "legend": [
+   "n = number of columns (inputs)"
+  ],
+  "back": "Every input direction is either passed on or crushed to zero. A 3 × 5 matrix crushes at least 2 directions.",
+  "stars": 3
+ },
+ {
+  "id": "four-subspaces",
+  "kind": "figure",
+  "title": "The four subspaces",
+  "svg": "ref: notes#c03-four-subspaces",
+  "back": "Row space ⊥ null space fill ℝⁿ; column space ⊥ left null space fill ℝᵐ. Dimensions r, n − r, r, m − r.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "sensor-null",
+  "kind": "compare",
+  "title": "Supply, return and ΔT",
+  "tex": "\\mathbf n=(1,-1,1)",
+  "back": "Columns s, r and r − s satisfy s − r + ΔT = 0: a null vector. Weights w and w + t n fit identically, so no single weight means anything.",
+  "stars": 3
+ },
+ {
+  "id": "hat-matrix",
+  "kind": "formula",
+  "title": "Projection (hat) matrix",
+  "tex": "P=X(X^\\top X)^{-1}X^\\top",
+  "legend": [
+   "\\hat{\\mathbf y} = P\\mathbf y, the fit",
+   "\\operatorname{tr}P = p, degrees of freedom"
+  ],
+  "back": "Projects y onto the column space. The trace counts the fit's degrees of freedom; the diagonal holds leverages.",
+  "stars": 3
+ },
+ {
+  "id": "noise-df",
+  "kind": "formula",
+  "title": "Noise variance estimate",
+  "tex": "\\hat\\sigma^2=\\dfrac{\\lVert\\mathbf e\\rVert^2}{n-p}",
+  "legend": [
+   "n-p = residual degrees of freedom"
+  ],
+  "back": "The residual lives in n − p dimensions, the trace of I − P, so divide by n − p, not n.",
+  "stars": 2
+ },
+ {
+  "id": "qr-ls",
+  "kind": "formula",
+  "title": "Least squares by QR",
+  "tex": "\\begin{gathered}X=QR\\\\ R\\hat{\\mathbf w}=Q^\\top\\mathbf y\\end{gathered}",
+  "legend": [
+   "Q = orthonormal columns",
+   "R = upper triangular"
+  ],
+  "back": "Gram–Schmidt as a factorisation; back-substitute. Never forms $X^\top X$.",
+  "stars": 3
+ },
+ {
+  "id": "square-trouble",
+  "kind": "mnemonic",
+  "title": "Why not the normal equations?",
+  "tex": "\\kappa(X^\\top X)=\\kappa(X)^2",
+  "back": "Square the matrix, square the trouble: up to twice the digits lost. Läuchli's matrix with ε = 10⁻⁸ becomes exactly singular.",
+  "stars": 2
+ },
+ {
+  "id": "outer-product",
+  "kind": "formula",
+  "title": "Rank-one matrix",
+  "tex": "\\mathbf u\\mathbf v^\\top",
+  "legend": [
+   "\\mathbf u = shape of every column",
+   "\\mathbf v = their weights"
+  ],
+  "back": "Rank 1, m + n numbers. A rank-k matrix is a sum of k of them: (m + n)k numbers.",
+  "stars": 2
+ },
+ {
+  "id": "lora",
+  "kind": "formula",
+  "title": "Low-rank update (LoRA)",
+  "tex": "W+\\Delta W=W+BA",
+  "legend": [
+   "B = tall, d by k",
+   "A = wide, k by d"
+  ],
+  "back": "d = 4096, k = 8: 65 536 trainable weights, 0.39 % of the layer. Why low rank suffices is still open.",
+  "stars": 2
+ }
+]

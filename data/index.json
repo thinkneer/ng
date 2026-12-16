@@ -13708,11 +13708,46 @@
                       "number": 3,
                       "title": "Linear Maps, Rank and Projection",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Part II · The linear algebra of intelligence",
+                      "summary": "Matrices as maps: columns are where basis vectors land · column space, null space, rank–nullity proved · the four subspaces at right angles · the hat matrix, trace = degrees of freedom, leverage · least squares by QR, Läuchli's failure · low rank and LoRA · the dragon's bigram rank",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 7,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "numerical": 4,
+                        "video": 4,
+                        "mnemonic": 2,
+                        "derive": 3,
+                        "fill": 2,
+                        "draw": 1,
+                        "explain": 3,
+                        "steps": 1,
+                        "graph": 1
+                      },
+                      "words": 4997,
+                      "read_minutes": 21,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
+                      "cards": 12,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-04",
@@ -14373,10 +14408,10 @@
               "timeline": true,
               "roadmap": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 53
               },
               "exam_mode": "built"
