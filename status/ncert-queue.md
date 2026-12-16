@@ -84,7 +84,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-9 hindi ch-12 · 2026-12-16 05:45 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -152,7 +151,7 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] hindi ch-09
 - [x] hindi ch-10
 - [x] hindi ch-11
-- [ ] hindi ch-12
+- [x] hindi ch-12
 - [ ] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
 ## Class 10 (lane C): every subject
@@ -293,3 +292,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-16 05:00 UTC · Class 9 · hindi ch-10 भारति, जय, विजयकरे! (Nirala) · new chapter: 13 sections, "भारत का रूप" feet-to-crown figure (8 pins) + ng-draw, 12-matra metre and rhyme clusters, golden-crop and glacier-retreat science + 2 numericals, sandhi in the compounds, 25 questions, 11 cards, 20 new dictionary entries (31 links), 2 videos for all (I&B Nirala film, Mongabay glaciers), 0 X, 3 timeline events, recipe ihga110 (page 2, verse) · backfill: none left (every Class 9 Maths/Science/SST chapter has videos) · next: hindi ch-11 झाँसी की रानी
 - 2026-12-16 05:40 UTC · Class 12 · Priority: english-core writing-letter question bank (writing skill; no NCERT chapter) · 6 → 25 Qs: 7 MCQs (word limit, subject line, job opening, Encl. placement, tone, real audience, visual-input figures), 5 two-mark script-style items (formal register, subject + opening, notes → P2, suitability paragraph, four format errors), 7 five-mark letters (editor: late-night loudspeakers, teen two-wheeler accidents from a chart, plastic-ban market, public libraries, short-video addiction; job: laboratory assistant, school sports coach, both with bio-data); schemes on the official split format 1 · content 2 · organisation 1 · accuracy 1; old q03–q06 script-style, q01–q02 hints · notes/Must know corrected to the 2026–27 syllabus (editor + job application only; complaint = extra practice); 3 card backs, a bio-data card label and a 4-column compare table fixed · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-notice (6 Qs)
 - 2026-12-16 05:00 UTC · Class 9 · hindi ch-11 झाँसी की रानी (Subhadra Kumari Chauhan; ihga111 from Drive) · new chapter in Hindi: 20 sections, schematic 1857 map with Rani's route (6 pins) + ng-draw, 16 + 14 matra count, hundred-mile-ride science (living graph + dehydration numerical + heatstroke side note), lapse/heroes/timeline fills, 25 questions, 11 cards, 23 new dictionary entries (+ hindi sense on anekarthi, 29 links), 4 timeline events, 2 videos for all (NCERT OFFICIAL ×2), 1 admin-only (The History Guy), 0 X (none credible), recipe ihga111 pages 2–8 verse; lessons condensed (run 60) · backfill: none left · next: hindi ch-12 घर की याद
+- 2026-12-16 05:57 UTC · B · Class 9 hindi ch-12 घर की याद (last Hindi chapter) · new chapter: 20 sections, message-route figure (4 pins) + ng-draw, kahna/na-kahna compare, 14-matra count, ser→kg numerical, doot-kavya section; 25 questions, 11 cards, 23 new dictionary entries (2 key-phrase great lines), 30 links; 2 videos for all (Hindwi recitation, Hindi Kavita *Geet Farosh*), 0 admin-only, 0 X (none credible); 3 timeline events; recipe ihga112 pages 2–6 with `columns` + `verse` · backfill: none needed (every Class 9 Maths/Science/SST chapter has videos) · next: the Class 9 latest-rules leftovers item (recipes for science ch-07/08/09/11, english prose-08/poem-07, science ch-11 timeline), then Class 9 is done
