@@ -135,6 +135,26 @@
    ]
   },
   {
+   "id": "sensible-heat-ratio",
+   "word": "sensible heat ratio",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-si-bul HEET RAY-shee-oh",
+   "short": "sensible load divided by total (sensible + latent) load",
+   "senses": [
+    {
+     "meaning": "SHR = sensible load / total load for a room or a coil; it sets the slope of the supply-air line on the psychrometric chart. A low SHR needs a colder, drier supply.",
+     "example": "The hotel room needed an SHR of 0.67 but its fan-coil gave 0.82, so reheat was needed.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "sensible-heat",
+    "latent-load",
+    "apparatus-dew-point"
+   ]
+  },
+  {
    "id": "sequence-of-operation",
    "word": "sequence of operation",
    "kind": "term",
@@ -255,6 +275,24 @@
    ],
    "related": [
     "enthalpy"
+   ]
+  },
+  {
+   "id": "specific-volume",
+   "word": "specific volume",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spi-SIF-ik VOL-yoom",
+   "short": "volume per kg; for moist air, m³ per kg of dry air",
+   "senses": [
+    {
+     "meaning": "For moist air, the volume that holds 1 kg of dry air with its vapour; it turns a fan's volume flow into the mass flow that loads need, and rises with temperature, humidity and height.",
+     "example": "At 46 °C and 15 g/kg the specific volume is 0.926 m³/kg, not 1/1.2.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "humidity-ratio"
    ]
   },
   {
