@@ -5,7 +5,7 @@
 :::
 
 :::formula Critics of the interview — value points
-Naipaul: wounded, lose part of themselves · Carroll: just horror, never consented · Kipling: immoral, crime, assault (Caroline's diary, Boston 1892) · Wells: ordeal (1894) · Bellow: thumbprints on the windpipe
+Naipaul: wounded, lose part of themselves · Carroll: just horror, never consented, hated being lionised · Kipling: immoral, crime, assault (Caroline's diary, 14 Oct 1892, two Boston reporters) · Wells: ordeal (1894) · Bellow: thumbprints on the windpipe
 :::
 
 :::formula Case for the interview — value points
@@ -17,9 +17,9 @@ University of Bologna · semiotics, literary interpretation, medieval aesthetics
 :::
 
 :::formula Eco's working method — value points
-Interstices = empty time · visitor in the lift · universe shrinks to a fist · same interests across forms · narrative scholarship since dissertation at 22 · novels at fifty by accident · weekend novelist
+Interstices = empty time · visitor in the lift · universe shrinks to a fist · same interests across forms · narrative scholarship since dissertation at 22 · novels at fifty by accident · novelist on Sundays
 :::
 
 :::formula The Name of the Rose — value points
-Serious detective novel · metaphysics, theology, medieval history · publisher expected 3,000 · sold 10–15 million · a mystery to Eco · timing · readers want difficulty too
+Serious detective novel · metaphysics, theology, medieval history · journalists puzzled, not Eco · US publisher expected 3,000 · 2–3 million in the US, 10–15 million in all · readers want difficulty too · timing · a mystery
 :::

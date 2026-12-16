@@ -124,3 +124,9 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 16 Dec · Class 12 English flamingo-07 (The Interview): the worst slip was a swapped setting (the 3,000-copy forecast was the *American* publisher's for the US, not Italy): numbers in old notes are where wrong settings hide, so check each number's who and where against the book.
+- An interview chapter splits into one section per question asked, plus a *Words and form* section for its linker/signaller exercise; a 2-column fill (words → linker or signaller) makes a clean quick check.
+- Keep the order of a speaker's images (Eco's fist before the lift) and the exact framing of quoted remarks (an observation that turned into publication, not praise): extract cases test both.
+- When the book's own footnote is wrong (Kimball O'Hara is in *Kim*, not *The Jungle Book*), say so in a side note; never copy the slip into an answer.
+- Dictionary links are `[[shown|id]]`; writing `[[id|shown]]` fails build-index for every inflected form (lesson repeated: check before the first build).
+- Old plot strips with labels near x = 300 overflow a 320 viewBox; widening the viewBox shrinks labels under 9 px, so shorten or right-anchor the last labels instead.

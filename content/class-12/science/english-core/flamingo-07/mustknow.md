@@ -21,26 +21,30 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Favourable view:** a source of truth and, in practice, an art.
 - **Hostile view:** an unwarranted intrusion that diminishes the subject, like a photograph stealing the soul.
 - **V. S. Naipaul:** some people are wounded by interviews and lose a part of themselves.
-- **Lewis Carroll:** had a just horror of the interviewer; never consented.
+- **Lewis Carroll:** a just horror of the interviewer and of being lionised; never consented.
 - **Rudyard Kipling:** interviewing is immoral, a crime, an assault; yet he interviewed Mark Twain.
-- **Caroline Kipling's diary:** Boston, 1892 — two reporters ruined the day.
+- **Caroline Kipling's diary:** 14 October 1892; two reporters from Boston wrecked the day.
 - **H. G. Wells:** called it an ordeal (1894); interviewed Stalin in 1934.
 - **Saul Bellow:** interviews felt like thumbprints on his windpipe.
 - **Denis Brian:** news reaches us through one person asking another questions; the interviewer has unprecedented power.
 - **Silvester's verdict:** a supremely serviceable medium of communication.
-- **Part II:** Mukund Padmanabhan (The Hindu) interviews Umberto Eco.
+- **Part II interviewer:** Mukund Padmanabhan of The Hindu interviews Umberto Eco.
 - **Eco's post:** professor at the University of Bologna, scholar of semiotics.
 - **Eco's output:** over forty scholarly works, five novels, children's books, newspaper columns.
-- **Interstices:** empty spaces of time (visitor in the lift) used for writing.
+- **Eco's interstices:** empty spaces of time, like a visitor's lift ride, used for writing.
 - **Universe image:** without its empty spaces the universe would shrink to a fist.
-- **One set of interests:** same philosophical and ethical concerns across all his writing.
-- **Dissertation at 22:** told the story of his research with trials and errors; professor praised and published it.
+- **Eco's one theme:** the same philosophical and ethical interests in all his writing.
+- **Opening quotation:** David Lodge cannot understand how one man does so much.
+- **Dissertation at 22:** told the story of his research; professor saw he was right, published it.
 - **Lesson learnt:** scholarly books can be written by telling a story — hence his narrative style.
-- **Novels at fifty:** started almost by accident, with nothing to do one day.
-- **Self-image:** an academic who writes novels at the weekend; attends academic conferences, not Pen clubs.
+- **Novels at fifty:** started by accident, with nothing to do one day.
+- **Roland Barthes:** Eco's friend, frustrated to be an essayist, never a novelist.
+- **Eco's self-image:** a university professor who writes novels on Sundays.
+- **Eco's community:** academic conferences, not Pen Clubs and writers' meetings.
 - **The Name of the Rose:** 1980; detective story with metaphysics, theology and medieval history; sold 10–15 million.
-- **Publisher's expectation:** about three thousand copies in Italy.
-- **Eco on the success:** a mystery; perhaps timing; readers want difficult experiences too.
+- **American publisher's expectation:** 3,000 copies; it sold two or three million in the US.
+- **Who is puzzled:** journalists and publishers, who think people like trash; not Eco.
+- **Eco on the success:** a mystery; timing mattered; many readers want difficult reading.
 
 ## Key formulas
 
@@ -49,11 +53,11 @@ For: source of truth, an art, serviceable medium, interviewer's power (Brian) ·
 :::
 
 :::formula Eco's productivity — value points
-Works in interstices (lift example) · universe-to-fist image · same interests in many forms · narrative scholarship since the dissertation · novels at fifty by accident · academic first, novelist second.
+Same interests in many forms · universe-to-fist image · works in interstices (lift example) · narrative scholarship since the dissertation · novels at fifty by accident · professor first, novelist on Sundays.
 :::
 
 :::formula Success of The Name of the Rose — value points
-Serious detective novel with theology and medieval history · expected 3,000 copies, sold 10–15 million · Eco calls it a mystery · timing — ten years earlier or later might have failed · readers also want difficult books.
+Serious detective novel with metaphysics, theology and medieval history · journalists puzzled, not Eco · US publisher expected 3,000, sold 2–3 million there, 10–15 million in all · readers want difficulty too · timing; a mystery.
 :::
 
 ## Answer skeletons
@@ -81,7 +85,8 @@ Serious detective novel with theology and medieval history · expected 3,000 cop
 - Eco presented his doctoral dissertation at 22.
 - Eco began writing novels at about fifty.
 - The Name of the Rose sold ten to fifteen million copies.
-- Eco's publisher expected about three thousand copies.
+- Eco's American publisher expected only 3,000 copies.
+- Eco calls himself a professor who writes novels on Sundays.
 
 ## Mark-losing traps
 
@@ -94,7 +99,11 @@ Empty spaces of time, not of place; give the lift example.
 :::
 
 :::tip Dissertation lesson
-The professor praised Eco for telling the story of his research; it was not a criticism.
+The professor noted Eco broke the usual pattern, then saw he was right and published the dissertation.
+:::
+
+:::tip Which publisher
+The 3,000-copy forecast was the American publisher's, for the US market; not an Italian one.
 :::
 
 :::tip Eco's identity
