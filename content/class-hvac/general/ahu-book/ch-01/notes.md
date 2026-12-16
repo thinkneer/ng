@@ -165,7 +165,7 @@ The project FAHU moves 5.5 m³/s, about 6.3 kg/s. Without heat recovery:
 
 The night feels cooler. But its air carries more water, so it holds more energy. A coil chosen only for the hot afternoon runs short on those nights.
 
-A heat recovery wheel helps a lot. Suppose it recovers 75 % of the difference to the room exhaust (about 48 kJ/kg). The hot-day air then reaches the coil at about 60 kJ/kg. The coil load falls to about **170 kW**. That is why Gulf energy rules push heat recovery on FAHUs (Ch 8).
+A heat recovery wheel helps a lot. Suppose it recovers 75 % of the difference to the room exhaust (about 48 kJ/kg). The hot-day air then reaches the coil at about 60 kJ/kg. The coil load falls to about **170 kW** if exhaust and supply flows are equal. The project exhausts only 80 % of its supply through the wheel, so the real figure is about **215 kW** (Ch 8). That is why Gulf energy rules push heat recovery on FAHUs (Ch 8).
 
 ```ng-numerical
 id: ch01-num-coil

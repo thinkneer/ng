@@ -1,17 +1,37 @@
 # Ch 8 · Heat recovery for humid fresh air
 
-Ch 1 showed why this section earns its place: the project FAHU's coil would need about 390 kW on a 46 °C day with no recovery, and about 170 kW with a good [[enthalpy wheel]]. The exhaust air leaving the building is cool and fairly dry; the outdoor air coming in is hot and wet. A heat-recovery device lets one pre-treat the other. In the Gulf the best devices recover moisture as well as heat, because most of the night-time load and much of the daytime load is water. This chapter takes the wheel apart, compares it with plates, heat pipes and run-around coils, and shows the two things that most often go wrong: effectiveness quoted at the wrong conditions, and exhaust air leaking back into the supply.
+The exhaust air leaving a building is cool and fairly dry. The outdoor air coming in is hot and wet. A heat-recovery device lets one pre-treat the other. In the Gulf the best devices recover **moisture** as well as heat, because much of the load is water. On the project FAHU, a good [[enthalpy wheel]] cuts the coil load on a hot day from about 390 kW to about 215 kW (Ch 1).
+
+:::tip Three big ideas
+1. **"70 % efficient" is half a sentence.** Ask which effectiveness (sensible, latent or total), at which flows, on which day.
+2. **Only wheels and membranes move water.** In the Gulf that latent share often decides the device.
+3. **Leak fresh into foul, never foul into fresh.** Keep the supply side at the higher pressure and turn the wheel through its purge.
+:::
 
 :::tip You need from earlier
-- Heat-exchanger effectiveness, ε = actual / maximum possible transfer (HVAC Mastery Ch 4)
-- Enthalpy and humidity ratio of moist air (HVAC Mastery Ch 18)
-- The FAHU's coil load on hot days and humid nights (Ch 1 of this book)
-- Leakage through gaps, $\dot V \propto \sqrt{\Delta p}$ (Ch 6 of this book)
+- Enthalpy and humidity ratio of moist air (Ch 0, *Moist air*)
+- Coil load from mass flow and enthalpy (Ch 0, *What a coil does to air*)
+- The FAHU's loads on hot days and humid nights (Ch 1, *Why the Gulf FAHU is the hard one*)
+- Leakage through gaps grows with the square root of pressure (Ch 6, *How tight is shut?*)
 :::
+
+## The puzzle: a wheel that slowly gave up
+
+First summer at the coastal hospital. Through July and August the FAHUs' chilled-water valves open a little wider each week. Off-coil air creeps up. The pressure drop across each wheel's supply side has risen by about 40 % since start-up. The wheels turn at full speed, the belts are tight, and the supply filters were changed on time.
+
+```ng-explain
+id: ch08-guess
+prompt: Before reading on, write your guess on paper. What could make a wheel's recovery fall and its pressure drop rise over one summer, when its supply filters are clean?
+lines: 3
+```
+
+Keep your guess. The project file at the end gives the answer.
+
+**In one breath:** a wheel has two air streams through the same channels; this chapter shows what each one brings.
 
 ## Effectiveness: sensible, latent and total
 
-A recovery device's **effectiveness** is the energy it actually transfers divided by the most it could transfer if the supply air came all the way to the exhaust air's state. With supply mass flow $\dot m_s$ and the smaller of the two flows $\dot m_{min}$:
+A recovery device's **effectiveness** is the energy it actually moves, divided by the most it could move. The most is reached if the supply air came all the way to the exhaust air's state.
 
 :::formula Effectiveness
 $\varepsilon = \dfrac{\dot m_s\,(x_{s,in} - x_{s,out})}{\dot m_{min}\,(x_{s,in} - x_{e,in})}$
@@ -19,9 +39,14 @@ $\varepsilon = \dfrac{\dot m_s\,(x_{s,in} - x_{s,out})}{\dot m_{min}\,(x_{s,in} 
 $x$ = dry-bulb temperature for **sensible**, humidity ratio for **latent**, enthalpy for **total** effectiveness. With balanced flows, $\dot m_s = \dot m_{min}$ and ε is just the fraction of the gap closed.
 :::
 
-AHRI 1061 defines the three effectivenesses this way and rates air-to-air exchangers (wheels, plates and heat pipes) on them ([AHRI Standard 1061-2023](https://www.ahrinet.org/system/files/2023-11/AHRI%20Standard%201061-2023%20SI.pdf)). The three numbers can differ a lot: a wheel can be 75 % sensible and 70 % latent; a plate or heat pipe can be 70 % sensible and **zero** latent. A clause that says "70 % efficiency" without saying which one, at which airflows and conditions, cannot be checked.
+AHRI 1061 defines the three effectivenesses this way, and rates wheels, plates and heat pipes on them. The three can differ a lot:
 
-Back to the project unit, balanced flows, outdoor 95 kJ/kg and room exhaust 48 kJ/kg: a 75 % total effectiveness closes three quarters of the 47 kJ/kg gap, about 35 kJ/kg, bringing the supply to about 60 kJ/kg before the coil and recovering about $6.3 \times 35 \approx 220$ kW.
+- a wheel can be 75 % sensible and 70 % latent;
+- a plate or heat pipe can be 70 % sensible and **zero** latent.
+
+So a clause that says "70 % efficiency" without which one, at which flows and conditions, cannot be checked.
+
+**The project unit, with balanced flows.** Outdoor air 95 kJ/kg, room exhaust 48 kJ/kg: a gap of 47 kJ/kg. A 75 % total effectiveness closes about 35 kJ/kg of it. The supply leaves the wheel at about 60 kJ/kg, and the wheel recovers about $6.3 \times 35 \approx 220$ kW.
 
 ```ng-numerical
 id: ch08-num-eff
@@ -46,7 +71,13 @@ meaning: Which effectiveness (sensible, latent or total), at which supply and ex
 prompt: What three things must a heat-recovery efficiency figure state?
 ```
 
-**In one breath:** effectiveness is the share of the outdoor-to-exhaust gap a device closes, measured in temperature (sensible), humidity ratio (latent) or enthalpy (total), based on the smaller flow; always ask which one, at what flows and conditions.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Definitions and the rated devices: [AHRI Standard 1061-2023](https://www.ahrinet.org/system/files/2023-11/AHRI%20Standard%201061-2023%20SI.pdf). The 75/70 % and 70/0 % pairs are illustrations of the kind of numbers makers print, not one product. Our sums: $0.75 \times 47 \approx 35$; $95 - 35 = 60$; $6.3 \times 35 \approx 220$ kW.
+
+</details>
+
+**In one breath:** effectiveness is the share of the outdoor-to-exhaust gap a device closes, in temperature (sensible), humidity ratio (latent) or enthalpy (total), based on the smaller flow; always ask which one, at what flows and conditions.
 
 ## The enthalpy wheel, part by part
 
@@ -90,11 +121,13 @@ svg: ref: notes#ch08-wheel
 time: 4
 ```
 
-- **Media:** corrugated aluminium foil wound into a disc of small channels. A **sensible** wheel has bare aluminium; an **enthalpy** wheel has a desiccant coating (silica gel or a molecular sieve) that adsorbs water vapour from the humid stream and gives it up to the drier one. A molecular sieve with small pores (such as 3 Å) is chosen to take water while keeping larger odour molecules out.
-- **Casing or cassette:** a steel frame that holds the rotor, the seals and the drive; large wheels come split in segments for transport.
-- **Seals:** brush or labyrinth seals on the rim and across the centre line. They wear and need adjusting.
-- **Purge sector:** a wedge where a little outdoor air blows through the channels just before they rotate into the supply side, flushing out the exhaust air trapped in them (carryover).
-- **Drive:** a small motor and a belt round the rim; on a VFD the wheel speed can be turned down to reduce recovery.
+- **Media:** corrugated aluminium foil wound into a disc of small channels. A **sensible** wheel is bare aluminium. An **enthalpy** wheel has a desiccant coating, such as silica gel or a molecular sieve. It adsorbs water vapour from the humid stream and gives it up to the drier one.
+- **Cassette:** a steel frame that holds the rotor, seals and drive. Large wheels come split in segments.
+- **Seals:** brush or labyrinth seals on the rim and across the centre. They wear and need adjusting.
+- **Purge sector:** a small wedge where a little outdoor air blows through the channels just before they turn into the supply side. It flushes out the exhaust trapped in them.
+- **Drive:** a small motor and a belt round the rim. With a speed controller, the wheel can be slowed to recover less.
+
+The media's channels are small, and both streams pass through them. Whatever dust either stream carries, the channels collect.
 
 ```ng-explain
 id: ch08-explain-desiccant
@@ -102,18 +135,32 @@ prompt: In three lines, explain how a desiccant-coated wheel moves water from th
 lines: 3
 ```
 
-**In one breath:** an enthalpy wheel is a desiccant-coated foil rotor in a cassette, with rim and centre seals, a purge sector and a belt drive; the desiccant moves water from the wet stream to the dry one, which a bare sensible wheel cannot.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Makers of molecular-sieve wheels choose small pores (such as 3 Å) so that water, whose molecule is about 2.7 Å across, gets in while larger odour molecules mostly do not; this is a design claim from wheel makers, so ask for the media's data. Silica gel and molecular sieves are the two common desiccants.
+
+</details>
+
+**In one breath:** an enthalpy wheel is a desiccant-coated foil rotor in a cassette, with seals, a purge sector and a belt drive; the desiccant moves water from the wet stream to the dry one, and its fine channels collect the dust of both streams.
 
 ## Leakage between the streams: EATR and OACF
 
-A wheel lets some exhaust air into the supply in two ways: **carryover** (air trapped in the channels as they rotate) and **seal leakage** (air pushed across the seals by the pressure difference). AHRI 1061 measures them with a tracer gas and reports two numbers:
+A wheel lets some exhaust air into the supply in two ways:
 
-- **[[EATR|exhaust-air-transfer-ratio]]** (exhaust air transfer ratio): the share of the supply air leaving the wheel that came from the exhaust, as a percentage.
-- **OACF** (outdoor air correction factor): the entering outdoor airflow divided by the leaving supply airflow. An OACF of 1.05 means you must draw 5 % more outdoor air than you supply, because some leaks to the exhaust side.
+- **carryover:** air trapped in the channels as they rotate;
+- **seal leakage:** air pushed across the seals by the pressure difference.
 
-Two design rules keep the leakage in the safe direction. **Pressure:** arrange the fans so that the supply side at the wheel is at a higher pressure than the exhaust side; then seal leakage runs from supply to exhaust (fresh air wasted) rather than exhaust to supply (dirty air reused). **Purge:** the purge sector only works if the wheel turns from the exhaust side, through the purge, into the supply side; turned the wrong way, it does nothing.
+AHRI 1061 measures them with a tracer gas and reports two numbers:
 
-For a hospital, some exhaust streams (isolation rooms, laboratories) must never be recovered with a wheel, whatever its EATR: infection-control guidance and the consultant decide, and a plate, heat pipe or run-around coil is used instead.
+- **[[EATR|exhaust-air-transfer-ratio]]** (exhaust air transfer ratio): the share of the supply air leaving the wheel that came from the exhaust.
+- **OACF** (outdoor air correction factor): outdoor air in, divided by supply air out. An OACF of 1.05 means drawing 5 % more outdoor air than you supply, because some leaks to the exhaust side.
+
+Two design rules keep leakage the safe way:
+
+- **Pressure:** keep the supply side at the wheel above the exhaust side. Then seal leakage runs fresh into foul (some fresh air wasted), not foul into fresh.
+- **Purge:** the purge works only if the wheel turns from the exhaust side, through the purge, into the supply side. Turned the wrong way, it does nothing.
+
+For a hospital, some exhausts (isolation rooms, laboratories) must never pass a wheel, whatever its EATR. Infection-control guidance and the consultant decide. A plate, heat pipe or run-around coil is used instead.
 
 ```ng-mnemonic
 id: ch08-push-fresh
@@ -137,7 +184,13 @@ step: $\dot V_{oa} = \text{OACF} \times \dot V_{supply} = {{f}} \times {{V}}$
 step: $\dot V_{oa} =$ **{{V*f:2}} m³/s**
 ```
 
-**In one breath:** wheels leak by carryover and across seals, measured as EATR (exhaust in the supply) and OACF (extra outdoor air needed); keep the supply side at higher pressure, turn the wheel through the purge in the right direction, and keep wheels off exhausts the infection-control rules forbid.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+EATR and OACF as defined in [AHRI Standard 1061-2023](https://www.ahrinet.org/system/files/2023-11/AHRI%20Standard%201061-2023%20SI.pdf). We give no typical EATR figure: it depends on the purge, the seals and the pressure difference, so ask the maker for EATR and OACF measured to AHRI 1061 at the project's design pressures.
+
+</details>
+
+**In one breath:** wheels leak by carryover and across seals, measured as EATR and OACF; keep the supply side at higher pressure, turn the wheel through the purge the right way, and keep forbidden exhausts off the wheel.
 
 ## Plates, heat pipes and run-around coils
 
@@ -152,9 +205,11 @@ row: Heat pipe | heat only | none through the tubes
 row: Run-around coils | heat only, lower | none; streams can be far apart
 ```
 
-A **plate exchanger** passes the two streams through alternate channels of a stack of thin plates: cross-flow (cheaper, lower effectiveness) or counterflow (higher). Aluminium plates recover heat only; membrane "enthalpy plates" pass some moisture. A **heat pipe** is a bank of sealed tubes with a refrigerant that boils at the warm end and condenses at the cool end: no moving parts and no leakage path, but sensible only. **Run-around coils** are two water coils, one in each stream, joined by a pumped glycol or water loop: the streams can be in different plant rooms, with zero cross-contamination, at a lower effectiveness and a pump to run.
+- A **plate exchanger** passes the two streams through alternate channels of thin plates. Aluminium plates recover heat only; membrane "enthalpy plates" pass some moisture.
+- A **heat pipe** is a bank of sealed tubes with a refrigerant that boils at the warm end and condenses at the cool end. No moving parts, no leakage path, but heat only.
+- **Run-around coils** are two water coils, one in each stream, joined by a pumped loop. The streams can be in different plant rooms, with zero cross-contamination, at lower effectiveness.
 
-In a Gulf FAHU the choice is usually between the wheel (best recovery, moisture included, leakage to manage) and a sensible device (no leakage, but none of the latent load, which on a humid night is two-thirds of it).
+In a Gulf FAHU the choice is usually the wheel (best recovery, moisture included, leakage to manage) or a sensible device (no leakage, but none of the latent load). On a humid night the latent part is about two-thirds of the load (Ch 1).
 
 ```ng-explain
 id: ch08-explain-choice
@@ -166,9 +221,11 @@ lines: 4
 
 ## Unbalanced flows and speed control
 
-Hospitals and hotels usually exhaust less air from the FAHU than they supply (toilet and kitchen extracts take the rest). If the exhaust through the wheel is only 80 % of the supply, the energy the wheel can move is limited by the smaller flow. At the same effectiveness of 75 %, the supply air's enthalpy now falls by only $0.75 \times 0.8 \times 47 \approx 28$ kJ/kg instead of 35, and the coil sees about 67 kJ/kg instead of 60. A selection printed at balanced flows overstates the recovery: ask for it at the real flows.
+Hospitals and hotels usually exhaust less air through the FAHU than they supply: toilet and kitchen extracts take the rest. If the exhaust through the wheel is only 80 % of the supply, the smaller flow limits what the wheel can move.
 
-The wheel's speed sets how much it recovers. Turning it down (on a VFD) or stopping it is useful when recovery would **add** load: on a mild winter day in the Gulf, when the outdoor air is cooler and drier than the exhaust, running the wheel would warm and wet the supply. The BMS compares outdoor and exhaust enthalpy and slows or stops the wheel when recovery would hurt; a bypass damper (Ch 6) can also send outdoor air round it.
+At 75 % effectiveness, the supply enthalpy now falls by only $0.75 \times 0.8 \times 47 \approx 28$ kJ/kg, not 35. The coil sees about 67 kJ/kg instead of 60. That is why Ch 1's coil load with the wheel is about 215 kW, not 170. A selection printed at balanced flows overstates the recovery: ask for it at the real flows.
+
+**Speed control.** Slowing or stopping the wheel helps when recovery would **add** load. On a mild Gulf winter day, the outdoor air can be cooler and drier than the exhaust. The BMS compares outdoor and exhaust enthalpy, and slows or stops the wheel. A bypass damper (Ch 6) can also send outdoor air round it.
 
 ```ng-numerical
 id: ch08-num-unbal
@@ -184,30 +241,56 @@ step: Drop $= {{eps}}/100 \times {{r}}/100 \times 47 = {{eps/100*r/100*47:1}}$ k
 step: $h_{s,out} = 95 - {{eps/100*r/100*47:1}} =$ **{{95 - eps/100*r/100*47:1}} kJ/kg**
 ```
 
-**In one breath:** with less exhaust than supply, recovery is limited by the smaller flow, so ask for selections at the real flows; slow or stop the wheel (or bypass it) when outdoor air is better than the exhaust.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Our sums with 6.3 kg/s and 33 kJ/kg off-coil: balanced, $6.3 \times (60 - 33) \approx 170$ kW; at 80 % exhaust, $6.3 \times (67 - 33) \approx 214$ kW. Treating effectiveness as unchanged at unbalanced flows is a simplification; a real selection run at the real flows gives the true figure.
+
+</details>
+
+**In one breath:** with less exhaust than supply, the smaller flow limits recovery, so ask for selections at the real flows; slow or stop the wheel, or bypass it, when outdoor air is better than the exhaust.
+
+## Site walk
+
+Stand beside a FAHU with a heat-recovery wheel. Photos stay on your phone.
+
+1. **Find the wheel** through its access door (with permission). Which way does it turn? Where is the purge sector?
+2. **Look at the media face** on each side. Clean foil, or grey with dust and lint?
+3. **Find the filters.** Is there a filter on the exhaust side before the wheel, or only on the supply?
+4. **Read the pressures** across the wheel, if gauges are fitted. Which side is higher?
+5. **Check the drive:** belt tension, motor label, any speed controller.
+
+```ng-explain
+id: ch08-explain-walk
+prompt: After your walk, write on paper the wheel's rotation and purge side, which stream is at the higher pressure, and whether both streams are filtered.
+lines: 3
+```
+
+**In one breath:** at a real wheel, check rotation and purge, the media on both faces, filters on both streams, the pressures and the drive.
 
 ## Project file: the coastal hospital FAHUs
 
 The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s each, enthalpy wheels about 2.2 m across, exhaust from general areas only.
 
-**1 · Tender: reading the specification.** The clause (our wording of a typical one) asks for *a heat recovery wheel with efficiency not less than 70 %*. The traps:
+**1 · Tender: reading the specification.** The clause (our wording of a typical one) asks for *a heat recovery wheel with efficiency not less than 70 %*. Four traps:
 
-- **Which efficiency?** Sensible, latent or total, at which airflows and conditions? Offer total effectiveness at the project's real flows (exhaust 80 % of supply), and quote sensible and latent too.
-- **Leakage:** no EATR or OACF limit is given. For a hospital, ask; offer a purge sector and state the EATR and OACF at the design pressure difference.
-- **Which exhausts?** Confirm that no isolation-room or laboratory exhaust goes through the wheel; if it does, offer a run-around coil for that stream.
-- **Size:** a 2.2 m wheel decides the unit's cross-section (Ch 1) and comes as a split cassette.
+- **Which efficiency?** Offer total effectiveness at the real flows (exhaust 80 % of supply), and quote sensible and latent too.
+- **Leakage:** no EATR or OACF limit is given. For a hospital, ask; offer a purge sector and state both at the design pressures.
+- **Which exhausts?** Confirm no isolation-room or laboratory exhaust passes the wheel.
+- **Filters:** the clause covers only the supply filters. Ask whether the exhaust side is filtered before the wheel; price a filter there.
 
-**2 · Submittal.** The wheel selection shows 78 % total at balanced flow. The consultant returns it: the exhaust is 80 % of the supply. At real flows the supply-side recovery is lower, and the coil selection (Ch 9) must be redone with the higher entering enthalpy.
+**2 · Submittal.** The wheel selection shows 78 % total at balanced flow. The consultant returns it: at the real flows recovery is lower, and the coil (Ch 9) must be re-selected. The exhaust-side filter is struck out to save cost: "the exhaust air is from clean wards".
 
-**3 · Factory.** Check the purge sector is on the side where the rotor enters the supply, and that the drive motor's rotation matches it. Check seal adjustment and that the cassette splits where the GA shows.
+**3 · Factory.** Check the purge is where the rotor enters the supply, and that the motor turns that way.
 
-**4 · Delivery and storage.** One wheel segment arrives with crushed media at the rim from a forklift tine. Crushed channels do not recover and can shed foil; the segment is replaced.
+**4 · Delivery and storage.** One wheel segment arrives with crushed media at the rim. Crushed channels do not recover and can shed foil; the segment is replaced.
 
-**5 · Installation.** The segments are joined on the roof and the belt fitted. On first run the wheel turns the wrong way: the purge now works backwards. The motor rotation is reversed.
+**5 · Installation.** On first run the wheel turns the wrong way. The motor rotation is reversed.
 
-**6 · Start-up.** Staff report a faint toilet-extract odour in corridors. Pressure readings at the wheel show the exhaust side 60 Pa **above** the supply side: the exhaust fan is pushing through the wheel. Balance dampers are reset so the supply side is higher, and the odour goes.
+**6 · Start-up.** Staff report a faint toilet-extract odour in corridors. The exhaust side at the wheel reads 60 Pa **above** the supply side. Balance dampers are reset so the supply side is higher, and the odour goes.
 
-**7 · First summer.** After the shamal season the wheel's pressure drop has risen and its recovery fallen: the exhaust side has no filter and the media is coated with dust and lint. Clean to the maker's method and add a filter on the exhaust inlet of the wheel.
+**7 · First summer: the puzzle, solved.** The exhaust air was "clean" only by hospital standards. It carried lint from bedding and curtains, skin flakes and the fine dust that passes the supply filters and settles indoors. With no filter on the exhaust side, all of it went into the wheel's channels. The same channels then turned into the supply side, so the supply side's pressure drop rose too.
+
+A coated channel passes less air and exposes less desiccant. So the wheel recovered less each week, and the coil made up the difference. The fix: clean the media by the maker's method, and add the exhaust-side filter struck out at stage 2. Both streams pass through one rotor, so both need filters.
 
 ```ng-explain
 id: ch08-explain-project
@@ -215,4 +298,10 @@ prompt: On paper, write the compliance line for this project's wheel clause (≥
 lines: 5
 ```
 
-**In one breath:** pin down which effectiveness at which flows and the leakage limits at tender, re-select the coil at real flows, check purge side and rotation in the factory and on site, keep the supply side at the higher pressure, and filter both sides of the wheel.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The 40 % rise is imagined for this project. That wheel media collects dust from an unfiltered stream, and that makers ask for filters on both sides, is the reasoning of this chapter; follow the wheel maker's filter and cleaning instructions for a real unit.
+
+</details>
+
+**In one breath:** pin down which effectiveness, at which flows, and the leakage limits at tender; re-select the coil at real flows; check purge and rotation; keep the supply side at the higher pressure; and filter both streams, because one rotor serves both.
