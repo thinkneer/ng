@@ -13,9 +13,9 @@ $t_\text{life} \approx t_{Zn}/r_{Zn}$
 | ISO 9223 | Typical site | Zinc loss, first year (µm/yr) |
 |---|---|---|
 | C2 | rural, dry indoor | 0.1–0.7 |
-| C3 | urban, inland | 0.7–2.1 |
+| C3 | urban; 1–30 km from the sea | 0.7–2.1 |
 | C4 | within about 1 km of the sea | 2.1–4.2 |
-| C5 | industrial coast | 4.2–8.4 |
+| C5 | within a few hundred m of the sea | 4.2–8.4 |
 | CX | splash zone | 8.4–25 |
 
 ## Skins

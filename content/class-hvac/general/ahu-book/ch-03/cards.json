@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Frames sweat, panels do not",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Middle of a dry panel: dry.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Frame, corner, door: wet.</text></svg>",
+  "back": "Sweating is a thermal-bridge problem. Ask for the TB class or kb, not thicker foam.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: PUF vs mineral wool",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">PUF: heat, weight.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Wool: fire, sound.</text></svg>",
+  "back": "PUF insulates about twice as well and weighs half. Wool does not burn and is quieter. Fire rules usually decide.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Wet wool stops insulating",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Breached skin + wool</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">= future wet patch</text></svg>",
+  "back": "Water conducts about 20 times better than still air. A dent that opens a seam over wool can make a panel sweat in the middle.",
+  "stars": 3
+ },
+ {
   "id": "panel-section",
   "kind": "figure",
   "title": "Double-skin panel",
@@ -68,14 +92,6 @@
   "back": "Standard: injected PUF about 40 kg/m³, 25 or 50 mm. Option: rock wool (e.g. 90 kg/m³, A1). Premium hygienic: PIR.",
   "stars": 2,
   "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Bars: PUF standard, rock wool option, PIR premium\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"30\" class=\"u\"/><rect x=\"20\" y=\"60\" width=\"130\" height=\"22\"/><rect x=\"20\" y=\"90\" width=\"80\" height=\"22\"/><text x=\"28\" y=\"40\" fill=\"currentColor\" stroke=\"none\">PUF 40 kg/m³: standard</text><text x=\"28\" y=\"76\" fill=\"currentColor\" stroke=\"none\">Rock wool: option</text><text x=\"28\" y=\"106\" fill=\"currentColor\" stroke=\"none\">PIR: premium</text></svg>"
- },
- {
-  "id": "leak-classes",
-  "kind": "compare",
-  "title": "EN 1886 leakage classes",
-  "back": "At −400 Pa: L1 0.15, L2 0.44, L3 1.32 L/s per m². On a humid day L3 can add several kW, mostly moisture.",
-  "stars": 2,
-  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Bars of leakage for L1 L2 L3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,100 H220\"/><rect x=\"40\" y=\"94\" width=\"40\" height=\"6\" class=\"uf\"/><rect x=\"100\" y=\"82\" width=\"40\" height=\"18\" class=\"uf\"/><rect x=\"160\" y=\"46\" width=\"40\" height=\"54\" class=\"uf\"/><text x=\"46\" y=\"86\" fill=\"currentColor\" stroke=\"none\">L1</text><text x=\"106\" y=\"74\" fill=\"currentColor\" stroke=\"none\">L2</text><text x=\"166\" y=\"38\" fill=\"currentColor\" stroke=\"none\">L3</text><text x=\"30\" y=\"116\" fill=\"currentColor\" stroke=\"none\">0.15   0.44   1.32 L/s·m²</text></svg>"
  },
  {
   "id": "fire-classes",

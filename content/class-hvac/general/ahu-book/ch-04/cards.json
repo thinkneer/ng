@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Paint protects the face",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Rust starts at edges,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">holes and fixings.</text></svg>",
+  "back": "Coil paint covers the faces. Every cut edge and screw hole is bare steel with a sliver of zinc. Check there first.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Zinc buys time",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Z275 = about 20 µm a face</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">C5 coast: 2–5 years bare</text></svg>",
+  "back": "Once the paint is gone the zinc lasts only a few years on a coastal roof. The paint system carries the life.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Match metal to water",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Wet: stainless.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Chlorides + water: 316.</text></svg>",
+  "back": "Wet sections get stainless inner skins; 316 where chlorides meet water. Keep the small part (screws) the noble one.",
+  "stars": 3
+ },
+ {
   "id": "ppgi-layers",
   "kind": "figure",
   "title": "Pre-painted GI layers",
@@ -98,26 +122,10 @@
   "stars": 3
  },
  {
-  "id": "moly-mnemonic",
-  "kind": "mnemonic",
-  "title": "316 and the sea",
-  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Mnemonic box\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"30\" y=\"35\" width=\"180\" height=\"50\" class=\"u\"/><text x=\"48\" y=\"64\" fill=\"currentColor\" stroke=\"none\">316 has Moly for the sea</text></svg>",
-  "back": "316 has Moly for the sea: 2–3 % molybdenum resists chloride pitting.",
-  "stars": 2
- },
- {
-  "id": "edge-mnemonic",
-  "kind": "mnemonic",
-  "title": "Paint and edges",
-  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Mnemonic box\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"30\" y=\"35\" width=\"180\" height=\"50\"/><text x=\"44\" y=\"64\" fill=\"currentColor\" stroke=\"none\">Face yes, Edge no</text></svg>",
-  "back": "Paint protects the Face, not the Edge.",
-  "stars": 2
- },
- {
   "id": "project-skins",
   "kind": "process",
   "title": "Skin traps in the project file",
-  "back": "Tender: 'coastal' names no paint; site is C5. First rust is site-made: carbon screws and swarf.",
+  "back": "Tender: 'coastal' names no paint; assume C5. First rust is site-made: carbon screws and swarf.",
   "stars": 3,
   "svg": "<svg viewBox=\"0 0 280 90\" role=\"img\" aria-label=\"Seven project stages on a line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,40 H260\"/><circle cx=\"20\" cy=\"40\" r=\"6\" stroke=\"#E0B400\" /><text x=\"14\" y=\"68\" fill=\"currentColor\" stroke=\"none\">1</text><circle cx=\"60\" cy=\"40\" r=\"6\" /><text x=\"54\" y=\"68\" fill=\"currentColor\" stroke=\"none\">2</text><circle cx=\"100\" cy=\"40\" r=\"6\" /><text x=\"94\" y=\"68\" fill=\"currentColor\" stroke=\"none\">3</text><circle cx=\"140\" cy=\"40\" r=\"6\" /><text x=\"134\" y=\"68\" fill=\"currentColor\" stroke=\"none\">4</text><circle cx=\"180\" cy=\"40\" r=\"6\" /><text x=\"174\" y=\"68\" fill=\"currentColor\" stroke=\"none\">5</text><circle cx=\"220\" cy=\"40\" r=\"6\" /><text x=\"214\" y=\"68\" fill=\"currentColor\" stroke=\"none\">6</text><circle cx=\"260\" cy=\"40\" r=\"6\" /><text x=\"254\" y=\"68\" fill=\"currentColor\" stroke=\"none\">7</text><text x=\"10\" y=\"22\" fill=\"currentColor\" stroke=\"none\">tender</text><text x=\"222\" y=\"22\" fill=\"currentColor\" stroke=\"none\">summer</text></svg>"
  }
