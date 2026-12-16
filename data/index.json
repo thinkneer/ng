@@ -14410,22 +14410,74 @@
                       "number": 7,
                       "title": "Filters for dust and sand",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Why two stages · impaction, interception, diffusion and the most penetrating size · ISO 16890 groups vs EN 779 · panel, bag, rigid and HEPA filters · holding frames and bypass · pressure drop, dust-holding life and energy · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "fill": 1,
+                        "compare": 1,
+                        "numerical": 2
+                      },
+                      "words": 2510,
+                      "read_minutes": 9,
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-08",
                       "number": 8,
                       "title": "Heat recovery for humid fresh air",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Sensible, latent and total effectiveness · the enthalpy wheel: media, desiccant, seals, purge, drive · carryover, EATR and OACF · pressure and purge direction · plates, heat pipes, run-around coils · unbalanced flows and speed control · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 3,
+                        "mnemonic": 2,
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 3,
+                        "compare": 1
+                      },
+                      "words": 2548,
+                      "read_minutes": 9,
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-09",
@@ -14553,10 +14605,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 8,
+                "mustknow": 8,
+                "formulas": 8,
+                "questions": 8,
                 "chapters": 17
               },
               "exam_mode": null

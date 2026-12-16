@@ -6744,6 +6744,82 @@
    "card": true
   }
  ],
+ "ahu-book/ch-07": [
+  {
+   "id": "ch07-big-hit-small-wander",
+   "title": "Which mechanism?",
+   "trick": "**Big ones hit, middle ones graze, small ones wander**",
+   "meaning": [
+    "Impaction for large particles, interception for mid-sized, diffusion for tiny; the gap between is the most penetrating size, about 0.1–0.3 µm."
+   ],
+   "prompt": "Which particle sizes get through a fibre filter most easily?"
+  },
+  {
+   "id": "ch07-gauge-not-calendar",
+   "title": "When to change a filter",
+   "trick": "**The gauge, not the calendar**",
+   "meaning": [
+    "Change at the design final pressure drop read on the gauge; in a dust storm that may be weeks, in a clean month much longer."
+   ],
+   "prompt": "What should decide when a FAHU filter is changed?"
+  },
+  {
+   "id": "big-hit",
+   "title": "Big hit, middle graze, small wander",
+   "trick": "Big hit, middle graze, small wander",
+   "meaning": [
+    "Impaction, interception, diffusion; the gap between is the most penetrating size."
+   ],
+   "card": true
+  },
+  {
+   "id": "gauge",
+   "title": "The gauge, not the calendar",
+   "trick": "The gauge, not the calendar",
+   "meaning": [
+    "Change filters at the design final drop on the gauge, not by date."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-08": [
+  {
+   "id": "ch08-three-questions",
+   "title": "Before you trust \"70 % efficient\"",
+   "trick": "**Which one, which flows, which day?**",
+   "meaning": [
+    "Which effectiveness (sensible, latent or total), at which supply and exhaust flows, at which outdoor and room conditions."
+   ],
+   "prompt": "What three things must a heat-recovery efficiency figure state?"
+  },
+  {
+   "id": "ch08-push-fresh",
+   "title": "Which way should a wheel leak?",
+   "trick": "**Fresh pushes, foul pulls**",
+   "meaning": [
+    "Keep the supply (fresh) side at the higher pressure at the wheel, so leakage goes from fresh to foul, never foul into fresh."
+   ],
+   "prompt": "At a wheel, which stream should be at the higher pressure?"
+  },
+  {
+   "id": "three-q",
+   "title": "Which one, which flows, which day?",
+   "trick": "Which one, which flows, which day?",
+   "meaning": [
+    "Ask all three before trusting any recovery efficiency."
+   ],
+   "card": true
+  },
+  {
+   "id": "fresh-pushes",
+   "title": "Fresh pushes, foul pulls",
+   "trick": "Fresh pushes, foul pulls",
+   "meaning": [
+    "Supply side at higher pressure at the wheel, so leaks go fresh to foul."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",
