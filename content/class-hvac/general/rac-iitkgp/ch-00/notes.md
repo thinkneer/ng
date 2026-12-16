@@ -2,7 +2,7 @@
 
 *This introduction is written for this app in our own words. It is not part of the NPTEL lessons, which begin at Lesson 1 and are reproduced as published.*
 
-This book is the NPTEL course **Refrigeration and Air Conditioning** from the Department of Mechanical Engineering, IIT Kharagpur. It comes in two forms that cover the same subject: a **web course** of written lessons (the text in this book, lesson by lesson) and a **video course** of 46 recorded lectures of about an hour each, taught by **Prof. M. Ramgopal**. Every lesson in this book now opens with its matching lecture, so you can read and watch side by side.
+This book is the NPTEL course **Refrigeration and Air Conditioning** from the Department of Mechanical Engineering, IIT Kharagpur. It comes in two forms that cover the same subject: a **web course** of written lessons (the text in this book: 40 lessons) and a **video course** of 46 recorded lectures of about an hour each, taught by **Prof. M. Ramgopal**. Every lesson in this book now opens with its matching lecture, so you can read and watch side by side.
 
 ## Prof. M. Ramgopal
 
@@ -30,7 +30,7 @@ lines: 3
 
 ## Which lecture goes with which lesson
 
-The web lessons and the video lectures were made as separate courses, so they do not line up one to one everywhere. Lessons 1–17 follow Lectures 1–17 in the same order and on the same topics. The video course adds two lectures of worked examples (18 and 19) and then teaches compressors over six lectures (20–25), where the web course uses Lessons 18–20; for those lessons we give the nearest lecture and the whole run.
+The web lessons and the video lectures were made as separate courses, so they do not line up one to one everywhere. Lessons 1–17 follow Lectures 1–17 in the same order and on the same topics. From there the two drift apart: the video course adds two lectures of worked examples (18 and 19), spends six lectures on compressors (20–25) where the web course uses Lessons 18–21, and gives some topics two lectures where the web course gives one lesson, or the other way round. For each lesson we give the nearest lecture, and the lesson's page links the whole run of lectures on that topic. Lesson 40, on ventilation for cooling, has no lecture of its own.
 
 | Lesson in this book | Lecture to watch |
 |---|---|
@@ -54,10 +54,30 @@ The web lessons and the video lectures were made as separate courses, so they do
 | 18 · Refrigeration System Components: Compressors | [Lecture 20](https://www.youtube.com/watch?v=NakOoD-G0IY) · Refrigeration System Components: Compressor |
 | 19 · Performance of Reciprocating Compressors | [Lecture 21](https://www.youtube.com/watch?v=Aqy26kszMc0) · Compressor (contd.) |
 | 20 · Rotary, Positive Displacement Type Compressors | [Lecture 23](https://www.youtube.com/watch?v=8HG6ma-CmBo) · Compressor (contd.) |
+| 21 · Centrifugal Compressors | [Lecture 25](https://www.youtube.com/watch?v=o5yk9fgOfT4) · Compressor (contd.) |
+| 22 · Condensers and Evaporators | [Lecture 26](https://www.youtube.com/watch?v=UPsH2fF7Igs) · Refrigeration System Components: Condensers |
+| 23 · Condensers and Evaporators (continued) | [Lecture 28](https://www.youtube.com/watch?v=dUOgKRUUc3Q) · Refrigeration System Components: Evaporators |
+| 24 · Expansion Devices | [Lecture 30](https://www.youtube.com/watch?v=_9jFjoBBV6g) · Refrigeration System Components: Expansion Devices |
+| 25 · Analysis of Complete Vapour Compression Refrigeration Systems | [Lecture 32](https://www.youtube.com/watch?v=295ZvTQP0Vg) · Analysis of Complete Vapour Compression System |
+| 26 · Refrigerants | [Lecture 33](https://www.youtube.com/watch?v=6_ePn_LkIQM) · Refrigerants |
+| 27 · Psychrometry | [Lecture 34](https://www.youtube.com/watch?v=qAOJzp7ckGo) · Psychrometry |
+| 28 · Psychrometric Processes | [Lecture 35](https://www.youtube.com/watch?v=rsWy68JwfQM) · Psychrometric Processes |
+| 29 · Inside and Outside Design Conditions | [Lecture 36](https://www.youtube.com/watch?v=NoxX7ceaICk) · Inside Design Conditions: Thermal Comfort |
+| 30 · Psychrometry of Air Conditioning Systems | [Lecture 37](https://www.youtube.com/watch?v=yqpR7udHBEA) · Psychrometry of Air Conditioning Systems |
+| 31 · Evaporative, Winter and All Year Air Conditioning Systems | [Lecture 38](https://www.youtube.com/watch?v=nvUhiXD63Eg) · Air Conditioning Systems |
+| 32 · Cooling and Heating Load Calculations – Estimation of Solar Radiation | [Lecture 39](https://www.youtube.com/watch?v=Dj8ATzgrxyA) · Cooling and Heating Load Calculation: Solar Radiation |
+| 33 · Cooling and Heating Load Calculations – Solar Radiation through Fenestration | [Lecture 40](https://www.youtube.com/watch?v=-qklYqy0mQA) · Cooling and Heating Load Calculations |
+| 34 · Cooling and Heating Load Calculations – Heat Transfer through Buildings: Fabric Heat Gain/Loss | [Lecture 41](https://www.youtube.com/watch?v=rdlAbd5_8aA) · Cooling and Heating Load Calculations (contd.) |
+| 35 · Cooling and Heating Load Calculations – Estimation of Required Cooling/Heating Capacities | [Lecture 42](https://www.youtube.com/watch?v=2Z3Q32CG9xQ) · Cooling and Heating Load Calculations (contd.) |
+| 36 · Selection of Air Conditioning Systems | [Lecture 43](https://www.youtube.com/watch?v=ebKsxjzrcH4) · Selection of Air Conditioning Systems |
+| 37 · Transmission of Air in Air Conditioning Ducts | [Lecture 44](https://www.youtube.com/watch?v=o6S6I2Xqq08) · Transmission and Distribution of Air |
+| 38 · Design of Air Conditioning Ducts | [Lecture 45](https://www.youtube.com/watch?v=g5qh832Pfb4) · Transmission and Distribution of Air (contd.) |
+| 39 · Space Air Distribution | [Lecture 46](https://www.youtube.com/watch?v=URazpNDS-u0) · Space Air Distribution |
+| 40 · Ventilation for Cooling | No lecture of its own; Lecture 46 is the nearest |
 
 <aside class="side-note"><b>Side note:</b> Lectures 18 and 19 are worked examples. Watch them after Lesson 17: pause each example, solve it on paper first, then let the lecture check you.</aside>
 
-**In one breath:** Lessons 1–17 have one matching lecture each; compressors (Lessons 18–20) are spread over Lectures 20–25, and Lectures 18–19 are worked examples to try on paper.
+**In one breath:** Lessons 1–17 have one matching lecture each; after that the lectures and lessons drift apart, so each lesson names its nearest lecture and the run around it. Lectures 18–19 are worked examples to try on paper.
 
 ## How to study with the lectures
 
@@ -76,7 +96,7 @@ An hour of video is easy to watch and hard to keep. Pausing to write is what tur
 
 ## All 46 lectures
 
-The full video course, in order, with each lecture's length. Lectures 26–46 (condensers, evaporators, expansion devices, refrigerants, psychrometry, comfort, load calculation and air distribution) go with lessons this book will add when their written versions arrive.
+The full video course, in order, with each lecture's length. Together with the 40 written lessons in this book, it covers the whole course.
 
 1. [History of Refrigeration](https://www.youtube.com/watch?v=zqXgmVnI3L8) · 59:32
 2. [Refrigerant Compressors & Development](https://www.youtube.com/watch?v=g9wfb4FnqGs) · 59:47

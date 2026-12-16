@@ -1,0 +1,70 @@
+[
+  {
+    "id": "turbo",
+    "kind": "compare",
+    "title": "Centrifugal compressor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Centrifugal compressor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Roto-dynamic</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">angular momentum → pressure</text></g></svg>",
+    "back": "A high-speed impeller gives the vapour angular momentum, which the diffuser and volute turn into static pressure.",
+    "stars": 3
+  },
+  {
+    "id": "tip-speed",
+    "kind": "compare",
+    "title": "What fixes the pressure rise",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"What fixes the pressure rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Tip speed</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">sets the pressure rise</text></g></svg>",
+    "back": "For a given refrigerant the pressure rise depends only on the impeller tip speed, i.e. on speed and diameter.",
+    "stars": 3
+  },
+  {
+    "id": "work-impeller",
+    "kind": "formula",
+    "title": "Work of an ideal impeller",
+    "tex": "W=\\dot m\\,u_2^{2}",
+    "legend": [
+      "u₂ = tip speed",
+      "ṁ = mass flow rate"
+    ],
+    "back": "With radial blades and no inlet whirl, the specific work equals the square of the tip speed.",
+    "stars": 3
+  },
+  {
+    "id": "large-volume",
+    "kind": "compare",
+    "title": "Where centrifugals fit",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Where centrifugals fit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Large volume flow</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">low-pressure refrigerants</text></g></svg>",
+    "back": "Best for large capacities with high-volume, low-pressure refrigerants such as R 11 and R 123.",
+    "stars": 2
+  },
+  {
+    "id": "surging",
+    "kind": "compare",
+    "title": "Surging",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Surging\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Surging</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">flow reverses, pressure oscillates</text></g></svg>",
+    "back": "At low flow the compressor cannot hold the pressure ratio; flow oscillates, causing noise and bearing damage.",
+    "stars": 3
+  },
+  {
+    "id": "capacity-control",
+    "kind": "compare",
+    "title": "Capacity control",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Capacity control\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Inlet guide vanes</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">or speed control</text></g></svg>",
+    "back": "Pre-rotation vanes at the inlet, variable speed, or a hot-gas bypass reduce capacity.",
+    "stars": 2
+  },
+  {
+    "id": "speed-sensitive",
+    "kind": "compare",
+    "title": "Effect of speed",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of speed\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Very speed-sensitive</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">compared with reciprocating</text></g></svg>",
+    "back": "Capacity and pressure ratio of a centrifugal compressor change much faster with speed than a reciprocating one's.",
+    "stars": 2
+  },
+  {
+    "id": "no-valves",
+    "kind": "compare",
+    "title": "Steady-flow machine",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Steady-flow machine\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">No valves</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">steady flow, little vibration</text></g></svg>",
+    "back": "Continuous flow, no suction or discharge valves, so less vibration and noise than reciprocating compressors.",
+    "stars": 2
+  }
+]

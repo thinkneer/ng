@@ -1,0 +1,73 @@
+[
+  {
+    "id": "sensible",
+    "kind": "compare",
+    "title": "Sensible processes",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Sensible processes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Sensible heating · cooling</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">W constant</text></g></svg>",
+    "back": "Only the dry-bulb temperature changes; the humidity ratio stays constant.",
+    "stars": 3
+  },
+  {
+    "id": "cool-dehum",
+    "kind": "compare",
+    "title": "Cooling and dehumidification",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Cooling and dehumidification\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Cool and dehumidify</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">below the dew point</text></g></svg>",
+    "back": "Air passed over a coil below its dew point loses both heat and moisture.",
+    "stars": 3
+  },
+  {
+    "id": "bpf",
+    "kind": "formula",
+    "title": "By-pass factor",
+    "tex": "X=\\dfrac{t_{\\text{out}}-t_{\\text{ADP}}}{t_{\\text{in}}-t_{\\text{ADP}}}",
+    "legend": [
+      "ADP = apparatus dew point"
+    ],
+    "back": "Fraction of air that behaves as if it by-passed the coil.",
+    "stars": 3
+  },
+  {
+    "id": "shf",
+    "kind": "formula",
+    "title": "Sensible heat factor",
+    "tex": "SHF=\\dfrac{Q_s}{Q_s+Q_l}",
+    "legend": [
+      "Q_s = sensible heat",
+      "Q_l = latent heat"
+    ],
+    "back": "Slope of the process line on the chart.",
+    "stars": 3
+  },
+  {
+    "id": "mixing",
+    "kind": "compare",
+    "title": "Adiabatic mixing",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Adiabatic mixing\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Mixing of streams</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">on a straight line</text></g></svg>",
+    "back": "The mixed state lies on the line joining the two states, divided by the mass ratio.",
+    "stars": 3
+  },
+  {
+    "id": "evap-cooling",
+    "kind": "compare",
+    "title": "Evaporative cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Evaporative cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Constant WBT</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">evaporative cooling</text></g></svg>",
+    "back": "Air cooled by evaporating water follows a line of nearly constant wet-bulb temperature.",
+    "stars": 2
+  },
+  {
+    "id": "air-washer",
+    "kind": "compare",
+    "title": "Air washer",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Air washer\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Air washer</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">spray chamber</text></g></svg>",
+    "back": "Air passes through water sprays; spray temperature decides whether it is cooled, heated, humidified or dried.",
+    "stars": 2
+  },
+  {
+    "id": "enthalpy-potential",
+    "kind": "compare",
+    "title": "Enthalpy potential",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Enthalpy potential\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Enthalpy potential</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">drives heat and mass</text></g></svg>",
+    "back": "Simultaneous heat and mass transfer is driven by the difference in enthalpy of saturated and bulk air.",
+    "stars": 2
+  }
+]

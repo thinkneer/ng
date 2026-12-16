@@ -1,0 +1,66 @@
+[
+  {
+    "id": "heat-vs-cool",
+    "kind": "compare",
+    "title": "Heating and cooling loads",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Heating and cooling loads\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Heating vs cooling load</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">worst case differs</text></g></svg>",
+    "back": "Heating load is taken at night without sun or internal gains; cooling load includes them all.",
+    "stars": 3
+  },
+  {
+    "id": "methods",
+    "kind": "compare",
+    "title": "Methods of load estimation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Methods of load estimation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Rules of thumb · CLTD/CLF · TFM</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">methods</text></g></svg>",
+    "back": "From quick rules of thumb to CLTD/CLF and computer methods like the transfer function method.",
+    "stars": 3
+  },
+  {
+    "id": "external-loads",
+    "kind": "compare",
+    "title": "External loads",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"External loads\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Walls · glass · roof</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">external loads</text></g></svg>",
+    "back": "Heat through the fabric and solar heat through glass.",
+    "stars": 3
+  },
+  {
+    "id": "internal-loads",
+    "kind": "compare",
+    "title": "Internal loads",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Internal loads\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">People · lights · equipment</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">internal loads</text></g></svg>",
+    "back": "Occupants give sensible and latent heat; lights and appliances give mostly sensible heat.",
+    "stars": 3
+  },
+  {
+    "id": "clf",
+    "kind": "compare",
+    "title": "Cooling load factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Cooling load factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">CLF</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">cooling load factor</text></g></svg>",
+    "back": "Radiant heat becomes cooling load only after the room surfaces release it, so loads lag.",
+    "stars": 2
+  },
+  {
+    "id": "ballast",
+    "kind": "compare",
+    "title": "Lighting load",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Lighting load\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">1.25</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ballast factor, fluorescent</text></g></svg>",
+    "back": "Lighting load = wattage × usage factor × ballast factor × CLF; ballast factor ≈ 1.25 for fluorescent.",
+    "stars": 2
+  },
+  {
+    "id": "coil-load",
+    "kind": "compare",
+    "title": "Required cooling capacity",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Required cooling capacity\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\">Room load + outdoor air</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">coil load</text></g></svg>",
+    "back": "The coil handles the room load plus the ventilation load, then a safety factor is added.",
+    "stars": 3
+  },
+  {
+    "id": "tr",
+    "kind": "compare",
+    "title": "Capacity unit",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Capacity unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">TR</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">tons of refrigeration</text></g></svg>",
+    "back": "1 TR = 3.5167 kW of cooling.",
+    "stars": 2
+  }
+]

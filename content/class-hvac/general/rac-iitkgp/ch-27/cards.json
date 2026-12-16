@@ -1,0 +1,77 @@
+[
+  {
+    "id": "moist-air",
+    "kind": "compare",
+    "title": "Moist air",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Moist air\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Dry air + water vapour</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">moist air</text></g></svg>",
+    "back": "Treated as an ideal-gas mixture of dry air and water vapour.",
+    "stars": 3
+  },
+  {
+    "id": "humidity-ratio",
+    "kind": "formula",
+    "title": "Humidity ratio",
+    "tex": "W=0.622\\,\\dfrac{p_v}{p_t-p_v}",
+    "legend": [
+      "p_v = vapour pressure",
+      "p_t = total pressure"
+    ],
+    "back": "Mass of water vapour per kg of dry air.",
+    "stars": 3
+  },
+  {
+    "id": "rh",
+    "kind": "formula",
+    "title": "Relative humidity",
+    "tex": "\\phi=\\dfrac{p_v}{p_{v,sat}}",
+    "legend": [
+      "p_v,sat = saturation pressure at DBT"
+    ],
+    "back": "How close the air is to saturation at its own dry-bulb temperature.",
+    "stars": 3
+  },
+  {
+    "id": "enthalpy-moist",
+    "kind": "formula",
+    "title": "Enthalpy of moist air",
+    "tex": "h=1.005\\,t+W\\,(2501+1.88\\,t)",
+    "legend": [
+      "t = DBT in °C",
+      "h = kJ per kg dry air"
+    ],
+    "back": "Sensible heat of dry air plus the enthalpy of the vapour.",
+    "stars": 3
+  },
+  {
+    "id": "dew-point",
+    "kind": "compare",
+    "title": "Dew point temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dew point temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Dew point</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">saturation at p_v</text></g></svg>",
+    "back": "The temperature at which water vapour starts to condense when air is cooled at constant pressure.",
+    "stars": 3
+  },
+  {
+    "id": "adiabatic-sat",
+    "kind": "compare",
+    "title": "Thermodynamic wet bulb",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Thermodynamic wet bulb\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Adiabatic saturation</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">≈ wet-bulb for air–water</text></g></svg>",
+    "back": "Air leaves an adiabatic saturator saturated at a temperature close to the wet-bulb temperature.",
+    "stars": 2
+  },
+  {
+    "id": "psychrometer",
+    "kind": "compare",
+    "title": "Psychrometer",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Psychrometer\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Sling · aspirated</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">psychrometers</text></g></svg>",
+    "back": "Dry-bulb and wet-bulb thermometers, with air moved past the wick, give DBT and WBT.",
+    "stars": 2
+  },
+  {
+    "id": "chart",
+    "kind": "compare",
+    "title": "Psychrometric chart",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Psychrometric chart\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Psychrometric chart</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">DBT on x, W on y</text></g></svg>",
+    "back": "Bounded by the saturation line on the left; drawn for 101.325 kPa at sea level.",
+    "stars": 2
+  }
+]

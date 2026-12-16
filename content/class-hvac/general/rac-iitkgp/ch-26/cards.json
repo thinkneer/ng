@@ -1,0 +1,66 @@
+[
+  {
+    "id": "primary-secondary",
+    "kind": "compare",
+    "title": "Primary and secondary refrigerants",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Primary and secondary refrigerants\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Primary · secondary</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">refrigerants</text></g></svg>",
+    "back": "Primary refrigerants undergo the cycle; secondary ones (brines, glycols) carry cooling without phase change.",
+    "stars": 3
+  },
+  {
+    "id": "selection",
+    "kind": "compare",
+    "title": "Choosing a refrigerant",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Choosing a refrigerant\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">Thermodynamic · safety · environment · cost</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">selection criteria</text></g></svg>",
+    "back": "Properties, safety, environmental impact (ODP, GWP) and economics decide the choice.",
+    "stars": 3
+  },
+  {
+    "id": "designation",
+    "kind": "compare",
+    "title": "Refrigerant numbering",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Refrigerant numbering\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">R + number</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">designation</text></g></svg>",
+    "back": "Synthetic: R XYZ from the formula. Inorganic: 7 + molecular weight (R 717 ammonia).",
+    "stars": 3
+  },
+  {
+    "id": "r717",
+    "kind": "compare",
+    "title": "Ammonia",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ammonia\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">R 717</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ammonia</text></g></svg>",
+    "back": "R 717: highly efficient and cheap, but toxic, flammable and incompatible with copper.",
+    "stars": 3
+  },
+  {
+    "id": "r744",
+    "kind": "compare",
+    "title": "Carbon dioxide",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Carbon dioxide\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">R 744</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">carbon dioxide</text></g></svg>",
+    "back": "R 744: eco-friendly but with a very low critical temperature (31.1 °C), so cycles run transcritical.",
+    "stars": 2
+  },
+  {
+    "id": "cfc-phaseout",
+    "kind": "compare",
+    "title": "Why CFCs went",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Why CFCs went\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">CFCs out</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ozone depletion</text></g></svg>",
+    "back": "R 11 and R 12 have ODP 1.0 and very high GWP; they were phased out.",
+    "stars": 3
+  },
+  {
+    "id": "mixtures",
+    "kind": "compare",
+    "title": "Refrigerant mixtures",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Refrigerant mixtures\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Azeotropic · zeotropic</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">mixtures</text></g></svg>",
+    "back": "Azeotropes boil at one temperature; zeotropes glide in temperature as they boil.",
+    "stars": 2
+  },
+  {
+    "id": "natural",
+    "kind": "compare",
+    "title": "Natural refrigerants",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Natural refrigerants\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"21\" font-weight=\"700\" text-anchor=\"middle\">NH₃ · CO₂ · HCs · H₂O</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">natural refrigerants</text></g></svg>",
+    "back": "A revival of once-discarded fluids, now in better systems.",
+    "stars": 2
+  }
+]
