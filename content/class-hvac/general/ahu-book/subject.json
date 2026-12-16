@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "ahu-book",
+  "name": "Air Handling Units and FAHUs: Component by Component",
+  "class": "hvac",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. The paper work is the test: draw each component's cross-section from memory, work its numbers by hand, and write the submittal check for it.",
+  "duration_minutes": 180,
+  "colour": "1F6FB2",
+  "not_in_syllabus": [
+    "Psychrometric and load theory (it lives in HVAC Mastery)",
+    "Brand comparisons and prices",
+    "Any one maker's catalogue copied: every market claim is sourced and summarised in our own words"
+  ],
+  "units": [
+    {
+      "id": "A",
+      "name": "The unit and its casing",
+      "colour": "1F6FB2",
+      "marks": 30,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "The AHU family: types and how to read a unit"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Frame and casing performance: EN 1886 classes"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Panel insulation: PUF vs mineral wool"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Panel skins: GI, pre-painted GI and stainless steel"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Drain pans, traps and the wet section"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "What moves and treats the air",
+      "colour": "2F7D4F",
+      "marks": 30,
+      "chapters": [
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Cooling and heating coils"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Fans, motors and drives"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Filters for dust and sand"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Heat recovery for humid fresh air"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Dampers, mixing boxes, silencers, UV and humidifiers"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "From selection to site",
+      "colour": "8A5A2B",
+      "marks": 20,
+      "chapters": [
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Electrical, controls and BMS points"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Selection and the data sheet"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Factory tests, delivery, installation and commissioning"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "An AHU site casebook"
+        }
+      ]
+    }
+  ]
+}

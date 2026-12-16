@@ -1,0 +1,589 @@
+[
+ {
+  "id": "hv-ahu-04-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Z275 on a galvanised sheet means",
+  "options": [
+   "275 µm of zinc a face",
+   "at least 275 g/m² of zinc in total on both faces",
+   "275 g/m² of zinc on each face",
+   "a paint system rated for 275 hours of salt spray"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both faces together; about 20 µm a face."
+ },
+ {
+  "id": "hv-ahu-04-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What does grade 316 contain that 304 does not?",
+  "options": [
+   "Zinc",
+   "Copper",
+   "2–3 % molybdenum",
+   "Aluminium"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Molybdenum, which resists chloride pitting."
+ },
+ {
+  "id": "hv-ahu-04-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Which ISO 9223 category best fits a site about 500 m from the sea, outside the splash zone?",
+  "options": [
+   "C2",
+   "C3",
+   "C4",
+   "CX"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** C4: substantial chloride within about 1 km of the ocean; Gulf coastal sites may reach C5."
+ },
+ {
+  "id": "hv-ahu-04-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On a rooftop unit with pre-painted GI skins, where does rust usually appear first?",
+  "options": [
+   "Cut edges, punched holes and screw heads",
+   "The middle of the panel faces",
+   "The inner skin of the fan section",
+   "The aluminium frame"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Those are the unpainted spots with only a sliver of zinc."
+ },
+ {
+  "id": "hv-ahu-04-q05",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A skin rated for 1000 hours of salt spray will last four times longer on a roof than one rated for 250 hours.<br>**Reason (R):** Salt-spray tests rank coatings tested the same way but do not predict service life.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: hours do not convert to years. R is true."
+ },
+ {
+  "id": "hv-ahu-04-q06",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Stainless screws in a large galvanised panel are usually acceptable.<br>**Reason (R):** In a galvanic couple the small cathode draws little current from the large anode.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** R explains A: the zinc anode is large, so its attack is spread thin."
+ },
+ {
+  "id": "hv-ahu-04-q07",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass to thickness",
+  "stem": "Show from the zinc's density (7.14 g/cm³) that Z275 gives about 20 µm of zinc a face.",
+  "hint": "Half the mass is on each face; 1 g/cm³ spread 1 µm thick is 1 g/m².",
+  "model_answer": "**Approach:** mass per area = density × thickness.\n\n$$m_\\text{face} = 275/2 = 137.5\\ \\text{g/m}^2$$\n\n$$t = \\frac{137.5}{7.14} = 19.3\\ \\mu\\text{m}$$\n\n$$\\boxed{t \\approx 19\\text{–}20\\ \\mu\\text{m a face}}$$\n\n**Check:** 7.14 g/cm³ is 7.14 g per m² per µm. ✓\n\n**Where people slip:** using 275 g/m² for one face.\n\n:::tip A complete answer shows\n- half the mass a face\n- the density conversion\n- about 19–20 µm\n:::",
+  "scheme": [
+   {
+    "step": "137.5 g/m² a face",
+    "marks": 1
+   },
+   {
+    "step": "About 19.3 µm",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q08",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Estimate a cautious time to first rust of bare Z275 GI on a C4 coastal roof at 4.2 µm a year, and say what it means for an outer skin.",
+  "hint": "$t_\\text{life} \\approx t_{Zn}/r$.",
+  "model_answer": "**Approach:** zinc thickness over first-year loss rate.\n\n$$t_\\text{life} \\approx \\frac{19.3}{4.2} = 4.6\\ \\text{years}$$\n\n$$\\boxed{\\text{about 5 years}}$$\n\n<mark>Bare GI is not an acceptable outer skin on the coast</mark>: it needs a paint system rated for the exposure, aluminium or stainless.\n\n**Check:** first-year rates overstate long-term loss, so this is cautious. ✓\n\n:::tip A complete answer shows\n- the life estimate\n- the judgement on outer skins\n:::\n\n**Where people slip:** treating the cautious first-year figure as an exact life.",
+  "scheme": [
+   {
+    "step": "About 4.6 years",
+    "marks": 1
+   },
+   {
+    "step": "Not acceptable outdoors on the coast",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q09",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "An AHU has 100 m² of panels. How much heavier is one skin at 1.0 mm than at 0.5 mm (steel 7850 kg/m³)?",
+  "hint": "Mass = density × thickness × area.",
+  "model_answer": "**Approach:** extra steel thickness times area times density.\n\n$$\\Delta m = 7850 \\times 0.0005 \\times 100 = 392.5\\ \\text{kg}$$\n\n$$\\boxed{\\approx 390\\ \\text{kg a skin}}$$\n\n**Check:** 3.9 kg/m² at 0.5 mm; doubling adds the same again. ✓\n\n:::tip A complete answer shows\n- thickness in metres\n- the extra mass with units\n:::\n\n**Where people slip:** using the thickness in millimetres without converting to metres.",
+  "scheme": [
+   {
+    "step": "Set-up with 0.0005 m",
+    "marks": 1
+   },
+   {
+    "step": "About 390 kg",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q10",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why pre-painted GI rusts at its cut edges first, and give two ways to prevent it on a rooftop unit.",
+  "hint": "What does coil coating cover, and what does cutting expose?",
+  "model_answer": "**Approach:** follow the coating through manufacture.\n\n1. The sheet is <u>painted on the coil, before cutting</u>; faces are fully covered.\n2. Every <u>cut, punch and screw hole</u> exposes bare steel with only a sliver of zinc, which is used up quickly in salt air; rust then creeps under the paint.\n3. Prevention: <mark>hemmed, capped or sealed edges</mark>, and stainless fixings with isolating washers; a canopy that keeps salt and dew off helps too.\n\n**Where people slip:** asking for thicker paint on the faces.\n\n:::tip A complete answer shows\n- painted before cutting\n- what the edge exposes\n- two preventions\n:::",
+  "scheme": [
+   {
+    "step": "Coil-coated before cutting",
+    "marks": 1
+   },
+   {
+    "step": "Edges and holes exposed",
+    "marks": 1
+   },
+   {
+    "step": "Two preventions",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q11",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which inner skin would you specify for the cooling-coil and drain-pan section of an office AHU, and why not plain GI?",
+  "hint": "How long is that section wet?",
+  "model_answer": "**Approach:** match the material to a permanently wet, hygienic place.\n\n1. The coil section is <u>wet most of the cooling season</u> and dirt collects there.\n2. Plain GI loses its zinc as white rust, then rusts red under the coil, where nobody sees it until the pan leaks.\n3. <mark>Stainless 304</mark> for the inner skin and drain pan: no coating to lose, cleanable, standard in hygienic units.\n\n**Where people slip:** specifying stainless only for the drain pan and leaving GI walls around it.\n\n:::tip A complete answer shows\n- why the section is wet\n- how GI fails there\n- 304 with the reason\n:::",
+  "scheme": [
+   {
+    "step": "Wet section",
+    "marks": 1
+   },
+   {
+    "step": "GI white then red rust",
+    "marks": 1
+   },
+   {
+    "step": "Stainless 304",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q12",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A FAHU's 304 outer skins on a seafront hotel show brown spots after one summer. Explain what is happening and what you would do.",
+  "hint": "Chlorides and the passive film.",
+  "model_answer": "**Approach:** chloride attack on the passive film.\n\n1. Salt deposits break the 304's <u>passive film</u> at weak points: <u>tea staining</u>, the first stage of pitting.\n2. Now: wash regularly with fresh water and a stainless cleaner; check for pits under the stains.\n3. For replacements or new units: <mark>316 (or 316L)</mark>, smoother finish, and no crevices where salt sits.\n\n**Where people slip:** treating it as cosmetic and painting over stainless.\n\n:::tip A complete answer shows\n- cause: chloride on the passive film\n- short-term action\n- long-term specification\n:::",
+  "scheme": [
+   {
+    "step": "Chloride attack / tea staining",
+    "marks": 1
+   },
+   {
+    "step": "Wash and inspect",
+    "marks": 1
+   },
+   {
+    "step": "Specify 316",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q13",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain, with the area-ratio rule, why aluminium rivets holding a large stainless panel on a coastal roof are a poor choice.",
+  "hint": "Which is the anode, and how big is it?",
+  "model_answer": "**Approach:** galvanic couple in salty water.\n\n1. Aluminium is <u>less noble</u> than stainless, so it is the anode.\n2. The rivet is <u>small</u> and the panel <u>large</u>: all the cathode's current concentrates on the rivet.\n3. In salt spray the rivet corrodes fast and the panel loosens. <mark>Use stainless fixings with stainless panels</mark>, and isolate wherever aluminium must meet stainless.\n\n**Where people slip:** thinking the stainless panel is at risk.\n\n:::tip A complete answer shows\n- which metal corrodes\n- area ratio\n- the fix\n:::",
+  "scheme": [
+   {
+    "step": "Aluminium is the anode",
+    "marks": 1
+   },
+   {
+    "step": "Small anode, large cathode",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q14",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A contractor checks that an inner skin is stainless with a magnet: it is slightly attracted, so he says it is 'not stainless'. Is he right? What would you do?",
+  "hint": "Do all stainless steels behave the same with a magnet?",
+  "model_answer": "**Approach:** a magnet is not a grade test.\n\n1. Austenitic 304 is <u>mostly non-magnetic</u> but becomes <u>slightly magnetic after cold forming</u>; some other stainless grades are magnetic anyway.\n2. So a slight pull proves nothing.\n3. <mark>Ask for the mill certificate</mark> for the sheet, or use a chemical test kit for molybdenum (316) or chromium–nickel (304).\n\n**Where people slip:** rejecting or accepting material on a magnet test.\n\n:::tip A complete answer shows\n- magnetism after forming\n- why the test is unreliable\n- the proper check\n:::",
+  "scheme": [
+   {
+    "step": "Forming makes 304 slightly magnetic",
+    "marks": 1
+   },
+   {
+    "step": "Magnet test unreliable",
+    "marks": 1
+   },
+   {
+    "step": "Certificate or kit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q15",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: coating life",
+  "stem": "A FAHU will stand on a hotel roof 400 m from the sea (take C5 at the upper bound, 8.4 µm a year of zinc in the first year). Compare a cautious time to first rust for bare Z275, for Z350, and explain what a paint system, aluminium and 316 each add. Recommend an outer skin.",
+  "hint": "Zinc a face from mass, then divide by the rate.",
+  "model_answer": "**Approach:** zinc thickness over loss rate, then what each upgrade adds.\n\n**Given:** C5, $r$ = 8.4 µm/yr (cautious)<br>**To find:** life of Z275 and Z350; recommendation\n\n$$t_{275} = 137.5/7.14 = 19.3\\ \\mu\\text{m}$$\n\n$$19.3/8.4 = 2.3\\ \\text{yr}$$\n\n$$t_{350} = 175/7.14 = 24.5\\ \\mu\\text{m}$$\n\n$$24.5/8.4 = 2.9\\ \\text{yr}$$\n\n$$\\boxed{\\text{bare zinc: 2–3 years either way}}$$\n\n**What each adds:** a paint system rated for marine exposure (high RC and Ruv classes) keeps salt off the zinc on the faces, but the **edges** stay the weak point; aluminium has its own oxide film and no red rust, but needs isolation from stainless fixings; 316 needs no coating and resists chloride pitting.\n\n**Recommend:** <mark>a marine-rated paint system on a heavier zinc coat, with sealed or capped edges and stainless fixings, or 316 / aluminium outer skins</mark>, plus a canopy; bare or basic-polyester GI is out.\n\n**Check:** extra zinc buys months, not years, at C5: coating type matters more than thickness. ✓\n\n:::tip A complete answer shows\n- zinc a face for both masses\n- both life estimates\n- what paint, aluminium and 316 each add\n- edge and fixing protection\n- a clear recommendation\n:::\n\n**Where people slip:** treating heavier galvanising as the cure on a C5 site.\n\n**Going further:** how would you check the site's real category before deciding?",
+  "scheme": [
+   {
+    "step": "Z275 life ≈ 2.3 yr",
+    "marks": 1
+   },
+   {
+    "step": "Z350 life ≈ 2.9 yr",
+    "marks": 1
+   },
+   {
+    "step": "What paint, Al and 316 add",
+    "marks": 1
+   },
+   {
+    "step": "Edges and fixings",
+    "marks": 1
+   },
+   {
+    "step": "Recommendation",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q16",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: coating life",
+  "stem": "A dry indoor plant room is taken as C2 with zinc loss up to 0.7 µm a year. A supplier offers 0.5 mm pre-painted GI outside and 0.5 mm GI inside, Z275. Is that adequate for a 25-year life? Which section(s) would you still upgrade, and why?",
+  "hint": "Work the bare-zinc life; then think where water sits.",
+  "model_answer": "**Approach:** life in the room, then the wet sections.\n\n$$t_\\text{life} \\approx \\frac{19.3}{0.7} = 28\\ \\text{years (bare)}$$\n\n$$\\boxed{\\text{adequate for the casing in general}}$$\n\nEven bare GI outlasts 25 years in dry air, and the paint adds more outside.\n\n**But** the inner skin of the <u>cooling coil, drain pan and humidifier sections</u> is not in dry air: it is wet for months a year, which is a much harsher micro-climate. <mark>Upgrade those inner skins and the drain pan to stainless 304.</mark>\n\n**Check:** the standard build is the market standard for exactly this location. ✓\n\n:::tip A complete answer shows\n- the life estimate in C2\n- acceptance for dry sections\n- the wet sections named\n- stainless for those\n:::\n\n**Where people slip:** using the room's category for the inside of a wet coil section.\n\n**Going further:** what if the plant room is ventilated with unfiltered humid coastal air?",
+  "scheme": [
+   {
+    "step": "Life ≈ 28 years",
+    "marks": 1
+   },
+   {
+    "step": "Adequate in dry sections",
+    "marks": 1
+   },
+   {
+    "step": "Wet sections identified",
+    "marks": 2
+   },
+   {
+    "step": "Stainless 304 there",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q17",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A hospital operating-theatre AHU is specified 'hygienic'. Choose the outer skin, inner skin, drain pan and fixings, and justify each from cleaning, corrosion and infection control. Say which chemicals in cleaning would change your choice.",
+  "hint": "Smooth, cleanable, no coating to flake; watch chlorine.",
+  "model_answer": "**Approach:** surfaces that are wiped and disinfected for decades.\n\n1. **Inner skin:** <u>stainless 304</u>, smooth, flat inner faces (no exposed insulation, no crevices): it is cleaned and disinfected; a coating would chip and harbour dirt. This is how the market builds hygienic units.\n2. **Drain pan:** <u>304, sloped in several directions</u> so it drains completely; standing water breeds microbes.\n3. **Outer skin:** pre-painted GI is fine indoors and cleanable.\n4. **Fixings:** stainless, sealed, with no raw edges in the air stream.\n5. **Chemicals:** if <mark>chlorine-based disinfectants</mark> are used, chlorides attack 304: specify 316 for the wet inner sections, or agree non-chloride cleaners.\n\n:::tip A complete answer shows\n- 304 inner skin with reasons\n- sloped 304 drain pan\n- outer skin choice\n- fixings\n- the chlorine caveat and 316\n:::\n\n**Where people slip:** specifying stainless outside, where it is not needed, and GI inside.\n\n**Going further:** what standard would you ask the unit to be certified to for hygiene?",
+  "scheme": [
+   {
+    "step": "Inner 304 with reason",
+    "marks": 1
+   },
+   {
+    "step": "Drain pan",
+    "marks": 1
+   },
+   {
+    "step": "Outer skin",
+    "marks": 1
+   },
+   {
+    "step": "Fixings",
+    "marks": 1
+   },
+   {
+    "step": "Chlorine caveat",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q18",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: mass and stiffness",
+  "stem": "An AHU of 120 m² is upgraded from 0.5 mm GI inner and 0.5 mm pre-painted outer skins to a 0.8 mm stainless inner skin (7900 kg/m³) and a 0.7 mm pre-painted outer skin (7850 kg/m³). Find the extra mass and discuss the effect on stiffness, handling and the roof.",
+  "hint": "Mass per m² before and after, times area.",
+  "model_answer": "**Approach:** skin masses before and after.\n\n$$m_\\text{before} = 2 \\times 3.93$$\n\n$$m_\\text{before} = 7.85\\ \\text{kg/m}^2$$\n\n$$m_\\text{after} = 6.32 + 5.50$$\n\n$$m_\\text{after} = 11.8\\ \\text{kg/m}^2$$\n\n$$\\boxed{\\Delta m \\approx 120 \\times 3.97 = 476\\ \\text{kg}}$$\n\n**Stiffness:** a sandwich panel's stiffness rises roughly in proportion to the skins (Ch 3): with thicker skins on both faces the panels deflect less, which helps the casing-strength class.\n\n**Handling and roof:** almost half a tonne more: check section lifting weights, crane plan, plinth and the roof's allowance.\n\n**Check:** 4 kg/m² extra is about the same as a 50 mm PUF core and a half. ✓\n\n:::tip A complete answer shows\n- both masses per m²\n- the extra mass\n- stiffness effect\n- site consequences\n:::\n\n**Where people slip:** forgetting the outer skin also changed.\n\n**Going further:** which change, inner or outer, added more mass, and was it needed?",
+  "scheme": [
+   {
+    "step": "Before 7.85 kg/m²",
+    "marks": 1
+   },
+   {
+    "step": "After 11.8 kg/m²",
+    "marks": 1
+   },
+   {
+    "step": "Extra ≈ 476 kg",
+    "marks": 1
+   },
+   {
+    "step": "Stiffness",
+    "marks": 1
+   },
+   {
+    "step": "Handling and roof",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q19",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Two offers for a coastal rooftop FAHU. A: 'Outer skin 0.5 mm PPGI, 1000 h salt spray.' B: '0.7 mm PPGI, polyester 25 µm on Z275, RC3, 360 h to EN 10169, edges hemmed, stainless fixings with isolating washers.' Which tells you more, which would you trust, and what would you ask A?",
+  "hint": "Is a number without a standard and a system a specification?",
+  "model_answer": "**Approach:** judge each claim by what it defines.\n\n1. **A** gives a number with <u>no standard, no zinc mass, no paint system</u>, and nothing on edges or fixings: unverifiable.\n2. **B** defines the system fully, but it is a <u>basic polyester, RC3, which its type is not recommended for marine sites</u>; it does protect edges and fixings well.\n3. **Trust:** B tells you more and is honest; <mark>neither is good enough as offered for a coastal roof</mark>.\n4. **Ask A:** the test standard (ASTM B117 or ISO 9227), scribe and edge results, zinc coating mass, paint type and thickness, RC/Ruv classes, edge and fixing protection.\n5. **Ask both:** a marine-rated system (higher RC and Ruv) or aluminium / 316 outer skins.\n\n:::tip A complete answer shows\n- what A leaves undefined\n- what B defines and its limit\n- a judgement\n- the questions for A\n- the upgrade for both\n:::\n\n**Where people slip:** choosing the bigger salt-spray number.\n\n**Going further:** how would you write the outer-skin clause so both offers can be compared?",
+  "scheme": [
+   {
+    "step": "A undefined",
+    "marks": 1
+   },
+   {
+    "step": "B defined, RC3 limit",
+    "marks": 1
+   },
+   {
+    "step": "Judgement",
+    "marks": 1
+   },
+   {
+    "step": "Questions for A",
+    "marks": 1
+   },
+   {
+    "step": "Upgrade",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q20",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Two years after handover, rooftop FAHUs on a beach hotel show rust streaks running down from panel joints and screw heads; the painted faces look sound.*",
+  "hint": "Where is the steel bare?",
+  "parts": [
+   {
+    "stem": "What is the cause?",
+    "marks": 1,
+    "model_answer": "Cut-edge and fixing corrosion: bare edges and holes in pre-painted GI, plus carbon-steel or uninsulated fixings."
+   },
+   {
+    "stem": "How do you confirm it?",
+    "marks": 1,
+    "model_answer": "Inspect edges and screw heads close up; check the fixing material; compare with the submittal."
+   },
+   {
+    "stem": "What is the repair?",
+    "marks": 1,
+    "model_answer": "Clean, treat and seal the edges with the maker's system, fit edge caps, replace fixings with stainless and isolating washers."
+   },
+   {
+    "stem": "What do you specify next time?",
+    "marks": 1,
+    "model_answer": "A marine-rated paint system or 316 / aluminium skins, hemmed or sealed edges, stainless fixings, and a canopy."
+   }
+  ],
+  "model_answer": "**(i)** <mark>Cut edges and fixings</mark>, not the faces.\n\n**(ii)** Close inspection; check fixings against the submittal.\n\n**(iii)** Treat and seal edges, cap them, change fixings.\n\n**(iv)** Marine system or 316 / aluminium, protected edges, stainless fixings.\n\n:::tip A complete answer shows\n- the cause\n- a confirmation\n- a repair\n- the next specification\n:::\n\n**Where people slip:** repainting the faces.\n\n**Going further:** why does dew at night make coastal edge corrosion worse than daytime heat?"
+ },
+ {
+  "id": "hv-ahu-04-q21",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A pool dehumidification AHU was built with 304 drain pans and GI inner skins. After two years the pan has small deep pits and the GI walls are white and flaking.*",
+  "hint": "Pool air carries chlorine compounds.",
+  "parts": [
+   {
+    "stem": "What attacked the 304 pan?",
+    "marks": 1,
+    "model_answer": "Chlorides from pool air: pitting corrosion."
+   },
+   {
+    "stem": "What is the white flaking on the GI?",
+    "marks": 1,
+    "model_answer": "White rust: the zinc corroding in the wet, chloride-laden air."
+   },
+   {
+    "stem": "What should the wet sections be made of?",
+    "marks": 1,
+    "model_answer": "316 (316L) stainless, or a coating system certified for pool atmospheres."
+   },
+   {
+    "stem": "What else would you check?",
+    "marks": 1,
+    "model_answer": "Coil fins and fixings, and whether the unit's air path keeps condensate draining fully."
+   }
+  ],
+  "model_answer": "**(i)** <mark>Chloride pitting</mark> of 304.\n\n**(ii)** White rust of zinc.\n\n**(iii)** 316 or a pool-rated coating.\n\n**(iv)** Coils, fixings, drainage.\n\n:::tip A complete answer shows\n- pitting from chlorides\n- white rust\n- 316 specification\n- wider checks\n:::\n\n**Where people slip:** replacing like for like.\n\n**Going further:** why is 316 not a guarantee either?"
+ },
+ {
+  "id": "hv-ahu-04-q22",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A specification says 'casing: double-skin, galvanised steel'. The AHU will be in a basement plant room, but its cooling section has a humidifier downstream for a museum.*",
+  "hint": "Read the clause against each section.",
+  "parts": [
+   {
+    "stem": "Is GI acceptable for most of the casing?",
+    "marks": 1,
+    "model_answer": "Yes: a dry indoor plant room is about C2; Z275 GI lasts decades."
+   },
+   {
+    "stem": "Which sections are the exception?",
+    "marks": 1,
+    "model_answer": "Cooling coil, drain pan and humidifier sections, which are wet."
+   },
+   {
+    "stem": "What would you propose?",
+    "marks": 1,
+    "model_answer": "Stainless 304 inner skins and drain pans in those sections, as a clarification to the specification."
+   },
+   {
+    "stem": "What must the outer skin be?",
+    "marks": 1,
+    "model_answer": "Pre-painted GI is fine indoors; the specification's GI clause can stand outside."
+   }
+  ],
+  "model_answer": "**(i)** Yes, for dry sections.\n\n**(ii)** <mark>The wet sections</mark>.\n\n**(iii)** 304 inner skins and pans there.\n\n**(iv)** Pre-painted or plain GI outside.\n\n:::tip A complete answer shows\n- GI acceptable in dry sections\n- wet sections named\n- stainless proposal\n- outer skin\n:::\n\n**Where people slip:** reading one clause for every section.\n\n**Going further:** how would you word a section-by-section skin schedule?"
+ },
+ {
+  "id": "hv-ahu-04-q23",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*An aluminium-framed AHU on a coastal roof has stainless self-tapping screws in its aluminium profiles. White powder forms around each screw.*",
+  "hint": "Which metal is the anode?",
+  "parts": [
+   {
+    "stem": "What is the white powder?",
+    "marks": 1,
+    "model_answer": "Aluminium corrosion products: the aluminium around each stainless screw is corroding."
+   },
+   {
+    "stem": "Why there?",
+    "marks": 1,
+    "model_answer": "Galvanic couple in salty water: aluminium is less noble than stainless."
+   },
+   {
+    "stem": "What reduces it?",
+    "marks": 1,
+    "model_answer": "Isolating washers or sleeves, sealant at the joint, or fixings compatible with aluminium."
+   },
+   {
+    "stem": "Why is the area ratio not as bad as a rivet in a big stainless panel?",
+    "marks": 1,
+    "model_answer": "Here the aluminium (anode) is large and the screw (cathode) small, so attack is local and slower."
+   }
+  ],
+  "model_answer": "**(i)** Aluminium corrosion products.\n\n**(ii)** <mark>Galvanic couple</mark>: aluminium anode.\n\n**(iii)** Isolate and seal.\n\n**(iv)** Large anode, small cathode: slower, local.\n\n:::tip A complete answer shows\n- the product\n- the galvanic cause\n- the remedy\n- area-ratio reasoning\n:::\n\n**Where people slip:** blaming the screw's quality.\n\n**Going further:** what if the profile is anodised?"
+ }
+]

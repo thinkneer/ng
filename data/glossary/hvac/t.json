@@ -23,6 +23,63 @@
    ]
   },
   {
+   "id": "thermal-break",
+   "word": "thermal break",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul BRAYK",
+   "short": "a low-conductivity strip that splits a metal frame to stop heat flowing through it",
+   "senses": [
+    {
+     "meaning": "A strip of low-conductivity material (nylon, polyamide) set into a metal profile so that the outer and inner halves do not touch, cutting the thermal bridge.",
+     "example": "Only the thermal-break casing reached TB1.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "thermal-bridge",
+    "thermal-bridging-factor"
+   ]
+  },
+  {
+   "id": "thermal-bridge",
+   "word": "thermal bridge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul BRIJ",
+   "short": "a path of conductive material that short-circuits insulation, making a cold spot",
+   "senses": [
+    {
+     "meaning": "A place where a conductive path (a metal frame, a corner, a screw) runs through insulation from the cold side to the warm side, so the outer surface there is much colder than the rest.",
+     "example": "The AHU sweats at its corner posts, the casing's thermal bridges.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "thermal-break",
+    "thermal-bridging-factor"
+   ]
+  },
+  {
+   "id": "thermal-bridging-factor",
+   "word": "thermal bridging factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul BRIJ-ing FAK-tur",
+   "short": "kb: EN 1886 measure of how cold a casing's worst outer spot gets (TB1 best)",
+   "senses": [
+    {
+     "meaning": "kb in EN 1886: the smallest temperature difference between the inside air and the casing's outer surface, divided by the inside-to-outside air difference. Classes TB1 (0.75–1.0) to TB5; the higher kb, the less risk of sweating.",
+     "example": "To stay dry in a 35 °C room with a 27 °C dew point, the casing needs a thermal bridging factor above 0.64.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "thermal-bridge",
+    "thermal-break"
+   ]
+  },
+  {
    "id": "thermal-conductivity",
    "word": "thermal conductivity",
    "kind": "term",

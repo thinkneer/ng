@@ -1,0 +1,112 @@
+[
+ {
+  "id": "panel-section",
+  "kind": "figure",
+  "title": "Double-skin panel",
+  "svg": "ref: notes#ch03-panel",
+  "back": "Outer skin, insulation core, inner skin, gaskets, aluminium frame with a thermal break. No insulation in the air stream.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "panel-u",
+  "kind": "formula",
+  "title": "Panel U-value",
+  "tex": "U=\\dfrac{1}{R_{si}+t/\\lambda+R_{so}}",
+  "legend": [
+   "t = core thickness (m)",
+   "λ = conductivity",
+   "R_si = 0.04 m²K/W",
+   "R_so = 0.13 m²K/W"
+  ],
+  "back": "50 mm PUF ≈ 0.4, 50 mm mineral wool ≈ 0.64 W/m²K, clear of the frame.",
+  "stars": 3
+ },
+ {
+  "id": "kb-required",
+  "kind": "formula",
+  "title": "kb needed to stay dry",
+  "tex": "k_b>1-\\dfrac{T_a-T_{dp}}{T_a-T_i}",
+  "legend": [
+   "T_a = outside air",
+   "T_dp = its dew point",
+   "T_i = air inside"
+  ],
+  "back": "35 °C, 27 °C dew point, 13 °C inside: kb > 0.64, so TB1.",
+  "stars": 3
+ },
+ {
+  "id": "tb-classes",
+  "kind": "compare",
+  "title": "TB classes",
+  "back": "TB1 kb 0.75–1.0 · TB2 0.60–0.75 · TB3 0.45–0.60. Set by the frame and thermal break, not the foam.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Bars showing TB1 to TB3 falling kb\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,100 H220\"/><rect x=\"30\" y=\"30\" width=\"50\" height=\"70\" class=\"u\"/><rect x=\"95\" y=\"50\" width=\"50\" height=\"50\" class=\"u\"/><rect x=\"160\" y=\"70\" width=\"50\" height=\"30\" class=\"u\"/><text x=\"40\" y=\"24\" fill=\"currentColor\" stroke=\"none\">TB1</text><text x=\"105\" y=\"44\" fill=\"currentColor\" stroke=\"none\">TB2</text><text x=\"170\" y=\"64\" fill=\"currentColor\" stroke=\"none\">TB3</text><text x=\"36\" y=\"116\" fill=\"currentColor\" stroke=\"none\">0.75+</text><text x=\"98\" y=\"116\" fill=\"currentColor\" stroke=\"none\">0.60</text><text x=\"162\" y=\"116\" fill=\"currentColor\" stroke=\"none\">0.45</text></svg>"
+ },
+ {
+  "id": "sweat-where",
+  "kind": "process",
+  "title": "Where a casing sweats",
+  "back": "Not mid-panel (about 34 °C outside on a 35 °C day). At frames, corners, doors and screws: the thermal bridges.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Two panels dry, frame between them wet\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"30\" y=\"20\" width=\"180\" height=\"80\"/><path d=\"M120,20 V100\" stroke-width=\"4\" stroke=\"#E0B400\"/><text x=\"40\" y=\"64\" fill=\"currentColor\" stroke=\"none\">dry</text><text x=\"170\" y=\"64\" fill=\"currentColor\" stroke=\"none\">dry</text><text x=\"98\" y=\"114\" fill=\"currentColor\" stroke=\"none\">frame: wet</text></svg>"
+ },
+ {
+  "id": "puf-vs-mw",
+  "kind": "compare",
+  "title": "PUF vs mineral wool",
+  "back": "PUF: λ ≈ 0.02, light, bonded, closed cell, combustible. Mineral wool: λ ≈ 0.036, A1, heavier, quieter, soaks water if breached.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"PUF block beside a fibrous wool block\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"30\" width=\"90\" height=\"60\" class=\"u\"/><path d=\"M130,30 h90 v60 h-90 z M140,40 l10,40 M160,40 l10,40 M180,40 l10,40 M200,40 l10,40\"/><text x=\"44\" y=\"64\" fill=\"currentColor\" stroke=\"none\">PUF</text><text x=\"150\" y=\"22\" fill=\"currentColor\" stroke=\"none\">wool</text><text x=\"30\" y=\"108\" fill=\"currentColor\" stroke=\"none\">λ 0.02</text><text x=\"140\" y=\"108\" fill=\"currentColor\" stroke=\"none\">λ 0.036</text></svg>"
+ },
+ {
+  "id": "market-standard",
+  "kind": "compare",
+  "title": "What the market offers",
+  "back": "Standard: injected PUF about 40 kg/m³, 25 or 50 mm. Option: rock wool (e.g. 90 kg/m³, A1). Premium hygienic: PIR.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Bars: PUF standard, rock wool option, PIR premium\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"30\" class=\"u\"/><rect x=\"20\" y=\"60\" width=\"130\" height=\"22\"/><rect x=\"20\" y=\"90\" width=\"80\" height=\"22\"/><text x=\"28\" y=\"40\" fill=\"currentColor\" stroke=\"none\">PUF 40 kg/m³: standard</text><text x=\"28\" y=\"76\" fill=\"currentColor\" stroke=\"none\">Rock wool: option</text><text x=\"28\" y=\"106\" fill=\"currentColor\" stroke=\"none\">PIR: premium</text></svg>"
+ },
+ {
+  "id": "leak-classes",
+  "kind": "compare",
+  "title": "EN 1886 leakage classes",
+  "back": "At −400 Pa: L1 0.15, L2 0.44, L3 1.32 L/s per m². On a humid day L3 can add several kW, mostly moisture.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Bars of leakage for L1 L2 L3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,100 H220\"/><rect x=\"40\" y=\"94\" width=\"40\" height=\"6\" class=\"uf\"/><rect x=\"100\" y=\"82\" width=\"40\" height=\"18\" class=\"uf\"/><rect x=\"160\" y=\"46\" width=\"40\" height=\"54\" class=\"uf\"/><text x=\"46\" y=\"86\" fill=\"currentColor\" stroke=\"none\">L1</text><text x=\"106\" y=\"74\" fill=\"currentColor\" stroke=\"none\">L2</text><text x=\"166\" y=\"38\" fill=\"currentColor\" stroke=\"none\">L3</text><text x=\"30\" y=\"116\" fill=\"currentColor\" stroke=\"none\">0.15   0.44   1.32 L/s·m²</text></svg>"
+ },
+ {
+  "id": "fire-classes",
+  "kind": "compare",
+  "title": "Fire classes in AHU offers",
+  "back": "EN 13501-1 A1 non-combustible · DIN 4102 B2 normally flammable · BS 476 Class 0 · ASTM E84 / NFPA 90A.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Flame beside a certificate box\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M60,100 C40,70 70,60 60,30 C90,55 100,70 90,100 Z\" class=\"u\"/><rect x=\"130\" y=\"40\" width=\"90\" height=\"50\"/><text x=\"140\" y=\"70\" fill=\"currentColor\" stroke=\"none\">A1 · B2 · Cl 0</text><text x=\"20\" y=\"116\" fill=\"currentColor\" stroke=\"none\">Ask: which part was tested?</text></svg>"
+ },
+ {
+  "id": "puf-mnemonic",
+  "kind": "mnemonic",
+  "title": "PUF in one line",
+  "back": "PUF is LIGHT and TIGHT, but it BURNS.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Mnemonic box\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"40\" y=\"35\" width=\"160\" height=\"50\" class=\"u\"/><text x=\"54\" y=\"64\" fill=\"currentColor\" stroke=\"none\">LIGHT · TIGHT · BURNS</text></svg>"
+ },
+ {
+  "id": "mw-mnemonic",
+  "kind": "mnemonic",
+  "title": "Rock wool in one line",
+  "back": "Rock doesn't burn, rock is heavy, rock drinks.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Mnemonic box\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"20\" y=\"35\" width=\"200\" height=\"50\"/><text x=\"30\" y=\"64\" fill=\"currentColor\" stroke=\"none\">no burn · heavy · drinks</text></svg>"
+ },
+ {
+  "id": "sandwich-stiffness",
+  "kind": "process",
+  "title": "Why deeper panels are stiffer",
+  "back": "Stiffness grows with the square of skin spacing: 50 mm is about 4× a 25 mm panel. Skin thickness counts only linearly.",
+  "stars": 2,
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Thin and deep sandwich panels compared\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,40 H100 M20,60 H100 M140,30 H220 M140,90 H220\" class=\"u\" stroke-width=\"3\"/><text x=\"36\" y=\"84\" fill=\"currentColor\" stroke=\"none\">25 mm</text><text x=\"160\" y=\"112\" fill=\"currentColor\" stroke=\"none\">50 mm: ×4</text><text x=\"150\" y=\"64\" fill=\"currentColor\" stroke=\"none\">d²</text></svg>"
+ }
+]

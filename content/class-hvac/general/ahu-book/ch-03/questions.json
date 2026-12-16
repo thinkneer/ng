@@ -1,0 +1,686 @@
+[
+ {
+  "id": "hv-ahu-03-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a double-skin AHU panel, what mainly carries the bending load?",
+  "options": [
+   "The insulation core",
+   "The two steel skins, held apart by the core",
+   "The gaskets",
+   "The aluminium frame alone"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The skins carry the bending stress, like the flanges of an I-beam; the bonded core holds them apart."
+ },
+ {
+  "id": "hv-ahu-03-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A typical conductivity for injected PUF in AHU panels is about",
+  "options": [
+   "0.02 W/m·K",
+   "0.04 W/m·K",
+   "0.2 W/m·K",
+   "1.0 W/m·K"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Makers quote about 0.017–0.020 W/m·K; mineral wool is roughly double."
+ },
+ {
+  "id": "hv-ahu-03-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Rock wool in AHU panels is typically classed, under EN 13501-1, as",
+  "options": [
+   "B2",
+   "E",
+   "A1",
+   "F"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A1: non-combustible."
+ },
+ {
+  "id": "hv-ahu-03-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A cooling section in a humid plant room drips on the outside. Where is the wet surface most likely to be?",
+  "options": [
+   "The middle of the side panels",
+   "The middle of the roof panels",
+   "The inside of the inner skin",
+   "Frame joints, corners and door edges"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** The middle of a panel sits near room temperature; the thermal bridges at the frame are the cold spots."
+ },
+ {
+  "id": "hv-ahu-03-q05",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Changing 50 mm PUF to 60 mm PUF cures sweating at the frame joints of a casing.<br>**Reason (R):** Sweating at the frame is set by the thermal bridging factor, which depends mainly on the frame and its thermal break.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: thicker foam barely changes the frame's $k_b$. R is true."
+ },
+ {
+  "id": "hv-ahu-03-q06",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Which EN 1886 leakage class is the tightest?",
+  "options": [
+   "L1",
+   "L2",
+   "L3",
+   "They are equal at −400 Pa"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** L1: 0.15 L/s per m² at −400 Pa, against 1.32 for L3."
+ },
+ {
+  "id": "hv-ahu-03-q07",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: resistances in series",
+  "stem": "Find the U-value, away from the frame, of a 50 mm panel with PUF of λ = 0.020 W/m·K. Take $R_{si}$ = 0.04 and $R_{so}$ = 0.13 m²K/W.",
+  "hint": "Resistances in series; $t$ in metres.",
+  "model_answer": "**Approach:** three resistances in series; the steel skins are negligible.\n\n$$R = 0.04 + \\frac{0.05}{0.020} + 0.13$$\n\n$$R = 2.67\\ \\text{m}^2\\text{K/W}$$\n\n$$\\boxed{U = 0.37\\ \\text{W/m}^2\\text{K}}$$\n\n**Check:** the core gives 2.5 of the 2.67, so the films hardly matter. ✓\n\n**Where people slip:** writing 50 instead of 0.05 m.\n\n:::tip A complete answer shows\n- the three resistances in series\n- t in metres\n- U with units\n:::",
+  "scheme": [
+   {
+    "step": "Sum of resistances 2.67 m²K/W",
+    "marks": 1
+   },
+   {
+    "step": "U ≈ 0.37 W/m²K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q08",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A plant room is at 35 °C with a 27 °C dew point; the air inside a cooling section is at 13 °C. What thermal bridging factor must the casing exceed, and which TB class is that?",
+  "hint": "$k_b > 1 - (T_a - T_{dp})/(T_a - T_i)$.",
+  "model_answer": "**Approach:** the coldest outer spot must stay above the dew point.\n\n$$k_b > 1 - \\frac{35 - 27}{35 - 13} = 0.64$$\n\n<mark>TB1 (0.75–1.0) is safe; TB2 (0.60–0.75) is borderline.</mark>\n\n**Check:** at $k_b$ = 0.75, $T_{s,\\min}$ = 35 − 0.25 × 22 = 29.5 °C > 27 °C. ✓\n\n**Where people slip:** checking the middle of the panel only.\n\n:::tip A complete answer shows\n- the required kb from the formula\n- the TB class named, with its range\n:::",
+  "scheme": [
+   {
+    "step": "kb > 0.64",
+    "marks": 1
+   },
+   {
+    "step": "TB1, TB2 borderline",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q09",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: sandwich bending",
+  "stem": "Two panels have the same 0.5 mm skins; one is 25 mm deep, the other 50 mm. Roughly how much stiffer is the 50 mm panel, and why?",
+  "hint": "Think of an I-beam: what sets its stiffness?",
+  "model_answer": "**Approach:** in a sandwich, the skins carry the bending; stiffness goes with skin area times the square of their spacing.\n\n$$\\frac{D_{50}}{D_{25}} \\approx \\left(\\frac{50}{25}\\right)^2 = 4$$\n\n<mark>About four times stiffer</mark>, provided the core is bonded so the skins act together.\n\n**Where people slip:** expecting stiffness to double with depth.\n\n:::tip A complete answer shows\n- stiffness ∝ spacing squared\n- the factor of about 4\n- the need for a bonded core\n:::",
+  "scheme": [
+   {
+    "step": "Spacing-squared reasoning",
+    "marks": 1
+   },
+   {
+    "step": "About 4 times",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q10",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A maker's 50 mm panel has a clear-panel U of 0.4 W/m²K, but its casing is certified T2 (U up to 1.0). Explain the difference and say what it means for a casing heat-gain estimate.",
+  "hint": "What does EN 1886 measure that the panel calculation does not?",
+  "model_answer": "**Approach:** EN 1886 tests a whole model casing, not one panel.\n\n1. The <u>clear-panel U</u> counts only the core and the air films.\n2. The <u>casing U (T class)</u> includes frames, corners, posts, doors and screws, where metal short-circuits the insulation, so it is often twice the clear value.\n3. For a heat-gain estimate, <mark>use the casing U from the certificate</mark>, not the panel value.\n\n**Check:** 0.4 × 2.5 = 1.0: a factor of 2 to 2.5 is common.\n\n**Where people slip:** quoting the lower panel U in a load calculation.\n\n:::tip A complete answer shows\n- what each U includes\n- why frames raise it\n- which value to use\n:::",
+  "scheme": [
+   {
+    "step": "Clear panel counts only core and films",
+    "marks": 1
+   },
+   {
+    "step": "Casing includes frames, joints, doors",
+    "marks": 1
+   },
+   {
+    "step": "Use certified casing U",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q11",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Find the outer-surface temperature in the middle of a 50 mm mineral-wool panel (λ = 0.036 W/m·K) when it is 40 °C outside and 12 °C inside. Is sweating possible there with a 30 °C dew point?",
+  "hint": "$T_{so} = T_a - U R_{so}(T_a - T_i)$.",
+  "model_answer": "**Approach:** find U, then the drop across the outside film.\n\n$$U = \\frac{1}{0.04 + 1.39 + 0.13}$$\n\n$$U = 0.64\\ \\text{W/m}^2\\text{K}$$\n\n$$T_{so} = 40 - 0.64 \\times 0.13 \\times 28 = 37.7\\ ^\\circ\\text{C}$$\n\n$$\\boxed{T_{so} \\approx 37.7\\ ^\\circ\\text{C}}$$\n\n<mark>Far above 30 °C: the middle of the panel stays dry.</mark> Any sweating will be at the frame.\n\n**Check:** the outside film is only 0.13 of 1.56 m²K/W, so the surface sits within about 2.3 K of the room air. ✓\n\n:::tip A complete answer shows\n- U of the panel\n- the surface temperature\n- the comparison with the dew point\n:::\n\n**Where people slip:** expecting mineral wool's higher U to make the panel face sweat.",
+  "scheme": [
+   {
+    "step": "U ≈ 0.64",
+    "marks": 1
+   },
+   {
+    "step": "T_so ≈ 37.7 °C",
+    "marks": 1
+   },
+   {
+    "step": "No sweating mid-panel",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q12",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A supplier sends a BS 476 Class 0 certificate for the outer skin of a PUF panel and says the AHU 'meets fire requirements'. What do you ask for, and why?",
+  "hint": "Which component did the test actually cover?",
+  "model_answer": "**Approach:** a certificate proves only what was tested.\n\n1. Class 0 on the <u>steel facing</u> says the surface does not spread flame; it says nothing about the <u>foam core</u>, which is combustible.\n2. Ask for the <mark>fire classification of the core or the complete panel</mark> (for example EN 13501-1, DIN 4102 or BS 476 on the panel), with the test date and the laboratory.\n3. Ask whether the project's specification or the fire authority requires non-combustible insulation; if so, PUF cannot comply and mineral wool is needed.\n\n**Where people slip:** accepting any certificate with the right class name on it.\n\n:::tip A complete answer shows\n- facing vs core\n- the certificate to ask for\n- the specification and authority check\n:::",
+  "scheme": [
+   {
+    "step": "Facing test does not cover the core",
+    "marks": 1
+   },
+   {
+    "step": "Ask for core or panel classification",
+    "marks": 1
+   },
+   {
+    "step": "Check spec and authority requirement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q13",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "An AHU has 100 m² of 50 mm panels. Compare the core weight with PUF at 40 kg/m³ and with rock wool at 90 kg/m³, and give one consequence on site.",
+  "hint": "Mass = density × volume.",
+  "model_answer": "**Approach:** core volume is 100 × 0.05 = 5 m³.\n\n$$m_\\text{PUF} = 40 \\times 5 = 200\\ \\text{kg}$$\n\n$$m_\\text{MW} = 90 \\times 5 = 450\\ \\text{kg}$$\n\n$$\\boxed{250\\ \\text{kg more with rock wool}}$$\n\n<mark>Consequence:</mark> heavier sections to lift and support, a bigger roof or slab load, and often thicker skins as well, which adds more.\n\n**Check:** 2 kg/m² against 4.5 kg/m² of core. ✓\n\n:::tip A complete answer shows\n- both masses\n- the difference\n- a site consequence\n:::\n\n**Where people slip:** forgetting that thicker skins usually come with the wool core, adding more.",
+  "scheme": [
+   {
+    "step": "PUF 200 kg",
+    "marks": 1
+   },
+   {
+    "step": "Rock wool 450 kg",
+    "marks": 1
+   },
+   {
+    "step": "Site consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q14",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Explain why a dent that opens a seam matters more for a mineral-wool panel than for a PUF panel.",
+  "hint": "Open fibres versus closed cells.",
+  "model_answer": "**Approach:** think about where water goes.\n\n1. PUF is <u>closed-cell</u> and bonded: water cannot travel far into it.\n2. Mineral wool is <u>open-fibre</u>: humid air and condensate get in and the wool soaks it up.\n3. Wet wool <mark>loses much of its insulation</mark>, the skin over it gets colder, sweats more and rusts from inside.\n\n**Where people slip:** treating the dent as cosmetic.\n\n:::tip A complete answer shows\n- closed cell vs open fibre\n- wet wool insulates poorly\n- the knock-on: cold skin, more condensation, corrosion\n:::",
+  "scheme": [
+   {
+    "step": "Closed vs open structure",
+    "marks": 1
+   },
+   {
+    "step": "Wet wool loses insulation",
+    "marks": 1
+   },
+   {
+    "step": "Knock-on sweating and corrosion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q15",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging",
+  "stem": "A FAHU's cooling section sits in a basement plant room at 34 °C with a 28 °C dew point; the off-coil air is 12 °C. The offered casing is certified TB2 with $k_b$ = 0.65. Will it sweat? If so, what $k_b$ is needed and what would you ask the supplier for?",
+  "hint": "Find $T_{s,\\min}$, compare with the dew point, then find the required $k_b$.",
+  "model_answer": "**Approach:** the coldest outer spot, from $k_b$, against the dew point.\n\n**Given:** $T_a$ = 34 °C, $T_{dp}$ = 28 °C, $T_i$ = 12 °C, $k_b$ = 0.65<br>**To find:** $T_{s,\\min}$; required $k_b$\n\n**Model:** EN 1886 $k_b$ applies at the worst bridge; steady state.\n\n$$T_{s,\\min} = 34 - 0.35 \\times 22$$\n\n$$T_{s,\\min} = 26.3\\ ^\\circ\\text{C}$$\n\n26.3 °C < 28 °C: <mark>the frame will sweat.</mark>\n\n$$k_b > 1 - \\frac{34 - 28}{34 - 12} = 0.73$$\n\n$$\\boxed{k_b \\geq 0.78\\ \\text{with margin: TB1}}$$\n\n**Ask for:** a thermal-break frame certified TB1 with the core offered; or reduce the plant room's dew point (ventilate with dried air). More foam will not help.\n\n**Check:** at $k_b$ = 0.78, $T_{s,\\min}$ = 34 − 0.22 × 22 = 29.2 °C > 28 °C. ✓\n\n:::tip A complete answer shows\n- the coldest spot from kb\n- the comparison with the dew point\n- the required kb and class\n- a fix that is not thicker insulation\n:::\n\n**Where people slip:** checking the mid-panel surface, which is about 33 °C and dry.\n\n**Going further:** what happens at night, if the plant room cools to 30 °C but the dew point stays at 28 °C?",
+  "scheme": [
+   {
+    "step": "T_s,min = 26.3 °C",
+    "marks": 1
+   },
+   {
+    "step": "Sweats: below 28 °C",
+    "marks": 1
+   },
+   {
+    "step": "Required kb 0.73",
+    "marks": 1
+   },
+   {
+    "step": "TB1 with margin",
+    "marks": 1
+   },
+   {
+    "step": "Fix: thermal-break frame or drier room",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q16",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging",
+  "stem": "The same FAHU design (off-coil 13 °C) is to be installed on a roof at 46 °C with a 30 °C dew point, and in a basement plant room at 33 °C with a 27 °C dew point. Find the $k_b$ each site needs and explain the surprising result.",
+  "hint": "Work the formula twice; compare $T_a - T_{dp}$ with $T_a - T_i$.",
+  "model_answer": "**Approach:** required $k_b$ at each site.\n\n**Roof:**\n\n$$k_b > 1 - \\frac{46 - 30}{46 - 13} = 0.52$$\n\n**Basement:**\n\n$$k_b > 1 - \\frac{33 - 27}{33 - 13} = 0.70$$\n\n$$\\boxed{\\text{roof: } k_b > 0.52}$$\n\n$$\\boxed{\\text{basement: } k_b > 0.70}$$\n\nRoof: TB3 to TB2 is enough. Basement: TB1.\n\n**Why:** what matters is how close the dew point is to the dry-bulb compared with the inside-to-outside difference. On the hot roof the air is far above its dew point (16 K of 33 K); in the humid basement only 6 K of 20 K. <mark>The mildly warm, humid room is the harder case.</mark>\n\n**Check:** at the roof, $k_b$ = 0.6 gives 46 − 0.4 × 33 = 32.8 °C > 30 °C. ✓\n\n:::tip A complete answer shows\n- both required kb values\n- the class for each\n- the reason: dew-point depression over air-to-air difference\n:::\n\n**Where people slip:** assuming the hottest location is the worst for sweating.\n\n**Going further:** check the roof at night: 34 °C with a 30 °C dew point.",
+  "scheme": [
+   {
+    "step": "Roof kb 0.52",
+    "marks": 1
+   },
+   {
+    "step": "Basement kb 0.70",
+    "marks": 1
+   },
+   {
+    "step": "Classes named",
+    "marks": 1
+   },
+   {
+    "step": "Reason: dew-point depression ratio",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q17",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: conduction and energy",
+  "stem": "A FAHU has 60 m² of casing. Compare the conduction gain through the panels (clear-panel U) with 50 mm PUF (λ 0.022) and 50 mm mineral wool (λ 0.036) at 46 °C outside and 13 °C inside. Then estimate the yearly electrical difference for 4000 hours at an average 20 K difference, with a plant COP of 3. Is energy a good reason to choose the core?",
+  "hint": "U for each, then $UA\\Delta T$; energy = power × hours / COP.",
+  "model_answer": "**Approach:** conduction through the panels, then yearly energy.\n\n**Given:** A = 60 m², t = 0.05 m, λ = 0.022 and 0.036, ΔT = 33 K design, 20 K average, 4000 h, COP 3\n\n$$U_\\text{PUF} = 0.41,\\quad U_\\text{MW} = 0.64\\ \\text{W/m}^2\\text{K}$$\n\n$$\\dot Q_\\text{PUF} = 0.41 \\times 60 \\times 33 = 0.81\\ \\text{kW}$$\n\n$$\\dot Q_\\text{MW} = 0.64 \\times 60 \\times 33 = 1.27\\ \\text{kW}$$\n\n$$\\Delta E = \\frac{0.23 \\times 60 \\times 20 \\times 4000}{3 \\times 1000}$$\n\n$$\\boxed{\\Delta E \\approx 370\\ \\text{kWh a year}}$$\n\n<mark>Energy is not a good reason:</mark> 0.46 kW against a FAHU coil of hundreds of kW, and a few hundred kWh a year. Fire rules, sound, sweating and weight decide.\n\n**Check:** 1.11 MWh of heat a year divided by COP 3 is 0.37 MWh. ✓\n\n:::tip A complete answer shows\n- both U-values\n- both conduction gains\n- the yearly energy difference\n- a judgement against the coil load\n:::\n\n**Where people slip:** using °C instead of K differences, or forgetting the COP.\n\n**Going further:** repeat with the certified casing U (T2 ≈ 1.0 for both): what happens to the difference?",
+  "scheme": [
+   {
+    "step": "Both U-values",
+    "marks": 1
+   },
+   {
+    "step": "Both conduction gains",
+    "marks": 1
+   },
+   {
+    "step": "Yearly difference ≈ 370 kWh",
+    "marks": 2
+   },
+   {
+    "step": "Judgement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q18",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass and energy balance",
+  "stem": "A FAHU has 50 m² of casing under suction. Outside air has $h$ = 105 kJ/kg and $w$ = 0.023 kg/kg; inside, $h$ = 36.6 kJ/kg and $w$ = 0.0094 kg/kg. Compare the load and the moisture let in by an L1 casing (0.15 L/s·m²) and an L3 casing (1.32 L/s·m²) at the test pressure. Take ρ = 1.1 kg/m³.",
+  "hint": "$\\dot V = qA$; $\\dot Q = \\rho \\dot V \\Delta h$; water = $\\rho \\dot V \\Delta w$.",
+  "model_answer": "**Approach:** leakage air carries its enthalpy and moisture into the unit.\n\n**L1:**\n\n$$\\dot V = 0.15 \\times 50 = 7.5\\ \\text{L/s}$$\n\n$$\\dot Q = 1.1 \\times 0.0075 \\times 68.4 = 0.56\\ \\text{kW}$$\n\n**L3:**\n\n$$\\dot V = 1.32 \\times 50 = 66\\ \\text{L/s}$$\n\n$$\\dot Q = 1.1 \\times 0.066 \\times 68.4 = 4.97\\ \\text{kW}$$\n\n$$\\dot m_w = 1.1 \\times 0.066 \\times 0.0136$$\n\n$$\\dot m_w = 3.6\\ \\text{kg/h}$$\n\n$$\\boxed{\\text{L3: about 5 kW}}$$\n\nL3 also lets in 3.6 kg/h of water; L1 adds about 0.6 kW.\n\n<mark>The leakage gain of an L3 casing exceeds all the conduction through its panels.</mark>\n\n**Check:** L3/L1 = 8.8, so 0.56 × 8.8 ≈ 5.0 kW. ✓\n\n:::tip A complete answer shows\n- leakage volume for each class\n- enthalpy load for each\n- the moisture let in\n- the comparison with conduction\n:::\n\n**Where people slip:** using only a sensible ΔT; most of this load is moisture.\n\n**Going further:** real suction may be 200 Pa, not 400 Pa; leakage scales roughly with $\\Delta p^{0.65}$. Estimate the real L3 load.",
+  "scheme": [
+   {
+    "step": "Volumes 7.5 and 66 L/s",
+    "marks": 1
+   },
+   {
+    "step": "Loads 0.56 and 4.97 kW",
+    "marks": 2
+   },
+   {
+    "step": "Moisture 3.6 kg/h",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q19",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: mass and sandwich stiffness",
+  "stem": "An AHU has 80 m² of panels. Offer A: 50 mm PUF (40 kg/m³) with 0.5 mm skins. Offer B: 50 mm rock wool (90 kg/m³) with 0.8 mm skins. Steel is 7850 kg/m³. Find the panel weight of each, and discuss stiffness and what the extra weight means on a roof.",
+  "hint": "Core mass + two skins per m².",
+  "model_answer": "**Approach:** mass per m², then whole casing; stiffness from sandwich theory.\n\n$$m_A = 40 \\times 0.05 + 2 \\times 3.93$$\n\n$$m_A = 9.85\\ \\text{kg/m}^2$$\n\n$$m_B = 90 \\times 0.05 + 2 \\times 6.28$$\n\n$$m_B = 17.1\\ \\text{kg/m}^2$$\n\n$$\\boxed{A \\approx 790\\ \\text{kg},\\ B \\approx 1365\\ \\text{kg}}$$\n\n**Stiffness:** with the same depth, thicker skins raise stiffness in proportion: 0.8/0.5 = 1.6 times. But the PUF core is fully bonded, so its skins act together; a partly glued wool core lets them slip, so B's thicker skins partly just make up for that.\n\n**On a roof:** about 580 kg more to lift, support and seat on the plinth; check the structural allowance and the crane plan.\n\n**Check:** 7.2 kg/m² × 80 m² ≈ 577 kg. ✓\n\n:::tip A complete answer shows\n- mass per m² for both\n- whole-casing masses\n- stiffness reasoning including bonding\n- a site consequence\n:::\n\n**Where people slip:** forgetting the two skins, which weigh more than a PUF core.\n\n**Going further:** what panel depth of B would match A's stiffness if the wool were fully bonded?",
+  "scheme": [
+   {
+    "step": "A per m² 9.85",
+    "marks": 1
+   },
+   {
+    "step": "B per m² 17.1",
+    "marks": 1
+   },
+   {
+    "step": "Whole casings",
+    "marks": 1
+   },
+   {
+    "step": "Stiffness and bonding",
+    "marks": 1
+   },
+   {
+    "step": "Roof consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q20",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: wet insulation",
+  "stem": "A mineral-wool panel in a humid plant room (35 °C, 13 °C inside) has been wet for a season through an open seam, and its λ has risen from 0.036 to about 0.10 W/m·K. Find the clear-panel U and outer-surface temperature before and after, and judge the risk with a 29 °C dew point.",
+  "hint": "Same formulas, new λ.",
+  "model_answer": "**Approach:** U and surface temperature with dry and wet λ.\n\n**Dry:**\n\n$$U = \\frac{1}{0.04 + 1.39 + 0.13} = 0.64$$\n\n$$T_{so} = 35 - 0.64 \\times 0.13 \\times 22 = 33.2\\ ^\\circ\\text{C}$$\n\n**Wet:**\n\n$$U = \\frac{1}{0.04 + 0.50 + 0.13} = 1.49$$\n\n$$T_{so} = 35 - 1.49 \\times 0.13 \\times 22 = 30.7\\ ^\\circ\\text{C}$$\n\n$$\\boxed{U \\times 2.3;\\ T_{so}\\ \\text{falls to about } 30.7\\ ^\\circ\\text{C}}$$\n\n<mark>Only 1.7 K above a 29 °C dew point</mark>: with a dent or a small bridge nearby, the panel face itself starts to sweat, which wets the wool further: a runaway. Replace the panel and seal the seam.\n\n**Check:** the wet core still gives most of the resistance (0.50 of 0.67). ✓\n\n:::tip A complete answer shows\n- dry and wet U\n- dry and wet surface temperatures\n- comparison with the dew point\n- the runaway and the fix\n:::\n\n**Where people slip:** assuming a wet panel only loses a little insulation.\n\n**Going further:** why does a PUF panel with the same open seam not run away?",
+  "scheme": [
+   {
+    "step": "Dry U and T_so",
+    "marks": 1
+   },
+   {
+    "step": "Wet U",
+    "marks": 1
+   },
+   {
+    "step": "Wet T_so ≈ 30.7 °C",
+    "marks": 1
+   },
+   {
+    "step": "Margin over dew point",
+    "marks": 1
+   },
+   {
+    "step": "Runaway and fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q21",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging",
+  "stem": "A 25 mm mineral-wool casing (λ 0.036, no thermal break) is offered for a cooling section at 12 °C in a space at 38 °C with a 29 °C dew point. Check the mid-panel surface and the frame (find the $k_b$ needed), and recommend a casing.",
+  "hint": "Mid-panel first, then the bridge.",
+  "model_answer": "**Approach:** the mid-panel is rarely the problem; check both.\n\n$$U = \\frac{1}{0.04 + 0.694 + 0.13} = 1.16$$\n\n$$T_{so} = 38 - 1.16 \\times 0.13 \\times 26 = 34.1\\ ^\\circ\\text{C}$$\n\nMid-panel is dry (34.1 > 29).\n\n$$k_b > 1 - \\frac{38 - 29}{38 - 12} = 0.65$$\n\nA 25 mm casing without a thermal break is typically TB3 (0.45–0.60): <mark>the frame will sweat.</mark>\n\n$$\\boxed{k_b \\gtrsim 0.70}$$\n\nThat needs a 50 mm thermal-break casing, TB1 or a high TB2.\n\n**Check:** at $k_b$ = 0.55, $T_{s,\\min}$ = 38 − 0.45 × 26 = 26.3 °C < 29 °C. ✓ (it sweats)\n\n:::tip A complete answer shows\n- mid-panel U and surface temperature\n- the required kb\n- the likely class of the offer\n- a recommendation with a class\n:::\n\n**Where people slip:** rejecting the core when the frame is the problem.\n\n**Going further:** would 50 mm mineral wool in the same frame solve it?",
+  "scheme": [
+   {
+    "step": "Mid-panel U 1.16",
+    "marks": 1
+   },
+   {
+    "step": "Mid-panel 34.1 °C, dry",
+    "marks": 1
+   },
+   {
+    "step": "Required kb 0.65",
+    "marks": 1
+   },
+   {
+    "step": "Offer likely TB3: sweats",
+    "marks": 1
+   },
+   {
+    "step": "Recommendation",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q22",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A specification says: 'AHU casing insulation shall be non-combustible.' The lowest offer has 50 mm PUF rated B2 (DIN 4102), self-extinguishing, with a T2/TB2/L1 casing certificate. Write the technical review: does it comply, what are the options, and what does each change?",
+  "hint": "Non-combustible is a defined class; what is B2?",
+  "model_answer": "**Approach:** compare the claim with the defined class, then lay out options.\n\n1. **Compliance:** non-combustible means A1 or A2 (EN 13501-1) or A1/A2 (DIN 4102). <u>B2 is 'normally flammable'</u>; 'self-extinguishing' is a description, not a class. <mark>The offer does not comply.</mark>\n2. **Option 1, mineral-wool panels (A1):** complies; heavier (about 2.5 kg/m² more core), often thicker skins, U up by about 55 % mid-panel; the casing's EN 1886 classes must be certified **with the wool core**, not borrowed from the PUF casing.\n3. **Option 2, a deviation request** to keep PUF: only the consultant and the authority can accept it, with a reason (for example a separate fire-rated plant room); the supplier's word is not enough.\n4. **Check after the change:** the TB class with the new core and frame against the sweating limit, and the weight against the roof or slab.\n\n:::tip A complete answer shows\n- what non-combustible means\n- why B2 fails\n- the mineral-wool option and its effects\n- the deviation route and who decides\n- the recheck of classes and weight\n:::\n\n**Where people slip:** accepting 'self-extinguishing' as non-combustible.\n\n**Going further:** what would you need from the supplier to accept PIR instead?",
+  "scheme": [
+   {
+    "step": "Defines non-combustible",
+    "marks": 1
+   },
+   {
+    "step": "B2 fails",
+    "marks": 1
+   },
+   {
+    "step": "Mineral-wool option and effects",
+    "marks": 1
+   },
+   {
+    "step": "Deviation route",
+    "marks": 1
+   },
+   {
+    "step": "Recheck classes and weight",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q23",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging",
+  "stem": "*A supplier offers a 50 mm PUF casing, 'T2, TB2, L2', for a FAHU whose cooling section (12 °C off-coil) will sit in a basement plant room at 33 °C with a 26 °C dew point.*",
+  "hint": "Required $k_b$ first; then what TB2 guarantees.",
+  "parts": [
+   {
+    "stem": "Find the $k_b$ the casing must exceed.",
+    "marks": 1,
+    "model_answer": "$k_b > 1 - 7/21 = 0.67$."
+   },
+   {
+    "stem": "Does TB2 guarantee that?",
+    "marks": 1,
+    "model_answer": "No: TB2 covers 0.60–0.75. At 0.60, $T_{s,\\min}$ = 33 − 0.4 × 21 = 24.6 °C < 26 °C."
+   },
+   {
+    "stem": "What two things would you ask the supplier for?",
+    "marks": 1,
+    "model_answer": "The actual $k_b$ on the certificate, and a thermal-break frame (TB1) if it is below about 0.72."
+   },
+   {
+    "stem": "What does 'L2' mean here, and is it enough?",
+    "marks": 1,
+    "model_answer": "Up to 0.44 L/s·m² at −400 Pa; acceptable, but L1 cuts humid air drawn into the suction side; ask for L1 on the sections before the fan."
+   }
+  ],
+  "model_answer": "**(i)** $k_b > 0.67$.\n\n**(ii)** TB2 spans 0.60–0.75, so it may or may not: at the low end the frame reaches 24.6 °C, <mark>below the 26 °C dew point</mark>.\n\n**(iii)** Ask for the certified $k_b$ value and, if under about 0.72, a TB1 thermal-break frame.\n\n**(iv)** L2 is 0.44 L/s·m² at −400 Pa; L1 is better on the suction side in a humid room.\n\n:::tip A complete answer shows\n- the required kb\n- why a class range is not a value\n- the two asks\n- the leakage judgement\n:::\n\n**Where people slip:** reading TB2 as a single number.\n\n**Going further:** what if the plant room is ventilated with air dried to an 18 °C dew point?"
+ },
+ {
+  "id": "hv-ahu-03-q24",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A heat-recovery unit for a hotel kitchen exhaust will sit beside a protected escape stair. The offer has 50 mm PUF panels; the hotel's acoustic consultant also wants the unit quieter.*",
+  "hint": "Fire first, then sound, then moisture.",
+  "parts": [
+   {
+    "stem": "Which core would you choose, and why?",
+    "marks": 1,
+    "model_answer": "Mineral wool (A1): kitchen exhaust and an escape route make non-combustibility the first concern."
+   },
+   {
+    "stem": "How does the choice help the acoustic request?",
+    "marks": 1,
+    "model_answer": "Heavier, fibrous panels reduce more sound than light foam panels."
+   },
+   {
+    "stem": "What moisture risk comes with it, and how do you control it?",
+    "marks": 1,
+    "model_answer": "Wet wool loses insulation; ask for sealed seams, sealed penetrations and a stainless inner skin in wet sections."
+   },
+   {
+    "stem": "Who must accept the final choice?",
+    "marks": 1,
+    "model_answer": "The consultant and the fire authority, on the certificate for the core actually offered."
+   }
+  ],
+  "model_answer": "**(i)** Mineral wool, A1: <mark>kitchen exhaust plus an escape stair makes fire the deciding factor</mark>.\n\n**(ii)** Its mass and fibre absorb and block more sound.\n\n**(iii)** Seal seams and penetrations; stainless inner skin where wet; inspect for dents.\n\n**(iv)** Consultant and authority, on a certificate for that core.\n\n:::tip A complete answer shows\n- mineral wool with the fire reason\n- the acoustic benefit\n- the moisture control\n- who decides\n:::\n\n**Where people slip:** choosing on price and arguing fire later.\n\n**Going further:** grease in kitchen exhaust adds a fire load inside the unit: what else would you ask about the inner skin and cleaning access?"
+ },
+ {
+  "id": "hv-ahu-03-q25",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*On delivery, three side panels of a mineral-wool AHU are dented and one seam is open. The contractor wants to install it and 'touch up the paint'.*",
+  "hint": "What happens inside the panel over a humid summer?",
+  "parts": [
+   {
+    "stem": "What is the hidden risk?",
+    "marks": 1,
+    "model_answer": "Humid air and condensate enter through the open seam and wet the wool."
+   },
+   {
+    "stem": "What does wet wool do to the panel?",
+    "marks": 1,
+    "model_answer": "Its λ rises several-fold, the skin gets colder, sweats and rusts from inside."
+   },
+   {
+    "stem": "What do you instruct?",
+    "marks": 1,
+    "model_answer": "Replace the dented and opened panels (or have the maker repair and reseal them); do not accept a paint touch-up."
+   },
+   {
+    "stem": "What do you record?",
+    "marks": 1,
+    "model_answer": "A delivery non-conformance with photos, panel positions and the agreed remedy, before installation."
+   }
+  ],
+  "model_answer": "**(i)** Moisture entry at the open seam.\n\n**(ii)** Wet wool insulates poorly: <mark>cold skin, sweating, corrosion from inside</mark>.\n\n**(iii)** Replace or factory-repair and reseal; paint is not a remedy.\n\n**(iv)** A non-conformance report with photos and remedy, before installation.\n\n:::tip A complete answer shows\n- the moisture path\n- the effect on insulation and corrosion\n- a firm instruction\n- a record\n:::\n\n**Where people slip:** treating dents as cosmetic.\n\n**Going further:** would the same dent on a PUF panel need the same action?"
+ },
+ {
+  "id": "hv-ahu-03-q26",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Two offers for a 30 000 m³/h AHU: A has 25 mm PUF panels in a frame without thermal break (TB3, L3); B has 50 mm PUF thermal-break panels (TB1, L1) and costs more. The unit's cooling section (13 °C) will be in a plant room at 35 °C with a 27 °C dew point.*",
+  "hint": "Work the sweating limit and the leakage, then decide.",
+  "parts": [
+   {
+    "stem": "Which offer can sweat, and why?",
+    "marks": 1,
+    "model_answer": "A: needs $k_b$ > 0.64; TB3 is 0.45–0.60."
+   },
+   {
+    "stem": "Which leaks more, and by roughly how much?",
+    "marks": 1,
+    "model_answer": "A: L3 vs L1, about 9 times more at the test pressure."
+   },
+   {
+    "stem": "Is the insulation thickness the main difference?",
+    "marks": 1,
+    "model_answer": "No: the frame (TB) and seals (L) decide sweating and leakage; mid-panel both stay dry."
+   },
+   {
+    "stem": "Which would you accept?",
+    "marks": 1,
+    "model_answer": "B, unless A's maker certifies TB1 or the plant room is dried."
+   }
+  ],
+  "model_answer": "**(i)** A, because TB3 < 0.64.\n\n**(ii)** A, roughly 9 times (1.32 vs 0.15 L/s·m²).\n\n**(iii)** <mark>Frame and seals decide</mark>, not foam depth.\n\n**(iv)** B, with the cost justified by no sweating and a tighter casing.\n\n:::tip A complete answer shows\n- the kb test\n- the leakage ratio\n- frame and seals as the cause\n- a reasoned choice\n:::\n\n**Where people slip:** comparing panel thickness and price only.\n\n**Going further:** cost the extra leakage of A over a summer at the chiller plant's kW/TR."
+ }
+]

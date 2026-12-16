@@ -123,6 +123,42 @@
    ]
   },
   {
+   "id": "pitting-corrosion",
+   "word": "pitting corrosion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PIT-ing kuh-ROH-zhun",
+   "short": "chlorides punch small deep pits through stainless steel's passive film",
+   "senses": [
+    {
+     "meaning": "Local attack in which chlorides break a stainless steel's passive film at weak points and drill small, deep pits while the rest of the surface looks fine. Molybdenum (as in 316) raises resistance.",
+     "example": "Pool air caused pitting corrosion on the 304 drain pan within two years.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "stainless-steel"
+   ]
+  },
+  {
+   "id": "polyisocyanurate",
+   "word": "polyisocyanurate",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pol-ee-eye-soh-SY-uh-NYOOR-ayt",
+   "short": "PIR: a rigid foam like PUF but with better fire behaviour",
+   "senses": [
+    {
+     "meaning": "PIR: a rigid insulating foam related to polyurethane, with a structure that chars rather than melts, giving better fire behaviour; used in some premium and hygienic AHU casings.",
+     "example": "The hygienic AHU uses 62 mm polyisocyanurate panels.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "polyurethane-foam"
+   ]
+  },
+  {
    "id": "polytropic",
    "word": "polytropic",
    "kind": "term",
@@ -142,6 +178,27 @@
    ]
   },
   {
+   "id": "polyurethane-foam",
+   "word": "polyurethane foam",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pol-ee-YOOR-uh-thayn FOHM",
+   "short": "PUF: light closed-cell foam injected between AHU panel skins; λ about 0.02 W/m·K",
+   "senses": [
+    {
+     "meaning": "PUF: a rigid closed-cell plastic foam injected as a liquid between two skins, where it expands and bonds to them. Low conductivity (about 0.017–0.022 W/m·K) and light (about 40 kg/m³), but combustible; fire-retardant grades are used.",
+     "example": "The standard offer uses 50 mm polyurethane foam at 40 kg/m³.",
+     "subject": "ahu-book"
+    }
+   ],
+   "tip": "'Self-extinguishing' is a description, not a non-combustible class.",
+   "related": [
+    "polyisocyanurate",
+    "mineral-wool",
+    "double-skin-panel"
+   ]
+  },
+  {
    "id": "prandtl-number",
    "word": "Prandtl number",
    "kind": "term",
@@ -158,6 +215,27 @@
    "related": [
     "reynolds-number",
     "nusselt-number"
+   ]
+  },
+  {
+   "id": "pre-painted-steel",
+   "word": "pre-painted steel",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pree-PAYN-tid STEEL",
+   "short": "PPGI: galvanised steel painted on a coil line before forming; the standard AHU outer skin",
+   "senses": [
+    {
+     "meaning": "PPGI: galvanised steel given a pre-treatment, primer and top coat (and a back coat) on a continuous coil-coating line before it is cut and formed. Graded by corrosion (RC) and UV (Ruv) classes in EN 10169. Its cut edges are unpainted.",
+     "example": "The standard offer is 0.5 mm pre-painted steel outside and GI inside.",
+     "subject": "ahu-book"
+    }
+   ],
+   "tip": "Cut edges and screw holes are bare: they rust first outdoors.",
+   "related": [
+    "galvanised-steel",
+    "cut-edge-corrosion",
+    "salt-spray-test"
    ]
   },
   {

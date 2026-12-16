@@ -3,6 +3,24 @@
  "letter": "s",
  "entries": [
   {
+   "id": "salt-spray-test",
+   "word": "salt spray test",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAWLT SPRAY TEST",
+   "short": "cabinet test (ASTM B117, ISO 9227) that ranks coatings; hours are not years",
+   "senses": [
+    {
+     "meaning": "An accelerated test in which coated samples sit in a cabinet of salt mist (ASTM B117 or ISO 9227) for a set number of hours. It compares coatings tested the same way; it does not predict service life.",
+     "example": "The outer skin passed 1000 hours of salt spray test to ASTM B117.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "pre-painted-steel"
+   ]
+  },
+  {
    "id": "saturated-liquid",
    "word": "saturated liquid",
    "kind": "term",
@@ -147,6 +165,25 @@
    "tip": "The warm air goes out of the top; fresh air comes in at the bottom.",
    "related": [
     "windcatcher"
+   ]
+  },
+  {
+   "id": "stainless-steel",
+   "word": "stainless steel",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAYN-lis STEEL",
+   "short": "steel with at least about 10.5 % chromium, protected by a self-healing passive film",
+   "senses": [
+    {
+     "meaning": "Steel alloyed with chromium (and usually nickel) that forms a thin, self-healing passive oxide film. Grade 304 is the everyday austenitic grade; 316 adds 2–3 % molybdenum for chloride resistance.",
+     "example": "The drain pan and the inner skin of the coil section are stainless steel 304.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "pitting-corrosion",
+    "galvanic-corrosion"
    ]
   },
   {
