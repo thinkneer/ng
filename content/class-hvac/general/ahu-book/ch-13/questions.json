@@ -592,7 +592,7 @@
   "marks": 4,
   "stars": 2,
   "label": "Field-style",
-  "stem": "*Project file (imagined): bent fusible links on delivery, foam in a sleeve gap, and a FAHU that does not restart after a fire-alarm test.*",
+  "stem": "*Project file (imagined): bent fusible links on delivery, foam in a sleeve gap, and one FAHU that trips on 'duct smoke' in every dust storm.*",
   "hint": "Three faults.",
   "parts": [
    {
@@ -606,17 +606,17 @@
     "model_answer": "Remove; fit the maker's tested seal."
    },
    {
-    "stem": "No restart?",
+    "stem": "Why the dust-storm trips?",
     "marks": 1,
-    "model_answer": "A manual reset step nobody knew."
+    "model_answer": "Its detector samples unfiltered outdoor air, before the filters."
    },
    {
-    "stem": "Fix for the restart?",
+    "stem": "Fix for the trips?",
     "marks": 1,
-    "model_answer": "Document and train the reset sequence (Ch 14)."
+    "model_answer": "Move it to the supply duct after the fan, in its velocity range."
    }
   ],
-  "model_answer": "**Approach:** keep the tested state and the restart plan.\n\n**(i)** Listed links.\n\n**(ii)** <mark>Tested seal</mark>.\n\n**(iii)** Manual reset.\n\n**(iv)** Document.\n\n:::tip A complete answer shows\n- links\n- seal\n- restart cause\n- restart fix\n:::\n\n**Where people slip:** treating restart as the BMS team's problem only.\n\n**Going further:** should the FAHU restart automatically after an alarm clears?"
+  "model_answer": "**Approach:** keep the tested state, and let the detector see only what it should.\n\n**(i)** Listed links.\n\n**(ii)** <mark>Tested seal</mark>.\n\n**(iii)** Detector before the filters.\n\n**(iv)** Move it after the fan.\n\n:::tip A complete answer shows\n- links\n- seal\n- trip cause\n- trip fix\n:::\n\n**Where people slip:** resetting the alarm each storm instead of asking where the detector sits.\n\n**Going further:** what should the as-built drawing show about each detector?"
  },
  {
   "id": "hv-ahu-13-q25",
