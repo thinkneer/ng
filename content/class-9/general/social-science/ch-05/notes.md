@@ -199,6 +199,14 @@ Early Indian kings thought beyond their own borders, about the **whole subcontin
 
 The Arthaśhāstra defines *prithivi*, the earth a ruler should aim for, as the land between the Himalayas and the sea, and calls it the **chakravarti kśhetra**, the domain of a universal ruler. Aśhoka's [[edicts|edict]] use the same words, *Jambudvīpa* and *pathavi*. The ideal travelled south and lasted: the Sangam poems praise the Chera **Nedunjeral Adan** for carrying his conquests to the Himalayas, and in the 11th century the Chola **Rajendra I** called himself **Gangaikonda**, "he who took the Ganga".
 
+```ng-video
+id: video-maurya-empire
+title: Chandragupta, Ashoka and the Maurya Empire  | World History | Khan Academy
+youtube: https://www.youtube.com/watch?v=P0zrLZrlyko
+channel: Khan Academy
+note: As you watch, note on paper how far the Maurya empire reached and what Aśhoka changed after Kalinga. Then write one line on how his rule fits the chakravarti ideal.
+```
+
 ```ng-fill
 id: ch05-one-land
 title: Words for one land
@@ -472,6 +480,14 @@ By the middle of the first millennium BCE many people chose [[renunciation]]: wa
 
 Slowly worship turned to personal gods (**Viṣhṇu, Śhiva, Śhakti**) and to [[bhakti]], loving devotion that needs no elaborate ritual and is open to all, whatever their class or gender. It became a mass movement in the Tamil land from the 6th century through the saint-poets:
 
+```ng-video
+id: video-buddha-ashoka
+title: Buddha and Ashoka: Crash Course World History #6
+youtube: https://www.youtube.com/watch?v=8Nn5uqE3C9w
+channel: CrashCourse
+note: A fast, light retelling. On paper, list three things the Buddha asked people to give up or change, and one way Aśhoka spread his dhamma.
+```
+
 ```ng-fill
 id: ch05-bhakti-poets
 title: The Tamil saint-poets
@@ -561,6 +577,14 @@ time: 6
 ```
 
 Traders and craftsmen joined [[guilds|guild]] (*śhreṇīs*); the Jātakas name eighteen kinds. A guild set quality and prices, ran its own court, and also worked as a **bank**: people deposited money with it at interest. The Nāśhik cave inscription (2nd century CE) records exactly such an [[endowment]], whose interest fed Buddhist monks; ivory carvers of Vidiśhā carved part of the Sanchi stūpa gateway. Silver **punch-marked coins** came in with the mahājanapadas.
+
+```ng-video
+id: video-silk-road
+title: The Silk Road: Connecting the ancient world through trade - Shannon Harris Castelo
+youtube: https://www.youtube.com/watch?v=vn3e37VWc0k
+channel: TED-Ed
+note: On paper, sketch the route from China to Rome and mark where Indian roads and ports such as Muziris joined it. Write two goods that left India and two that came in.
+```
 
 ```ng-numerical
 id: ch05-guild-interest

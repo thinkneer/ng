@@ -4023,6 +4023,7 @@
                         "explain": 6,
                         "draw": 3,
                         "compare": 2,
+                        "video": 3,
                         "numerical": 4,
                         "steps": 2
                       },
@@ -7066,11 +7067,54 @@
                       "number": 7,
                       "title": "मैं और मेरा देश",
                       "unit": "gadya",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "गद्यांश (5) · 3 अंक के लघु उत्तर · व्यक्ति और देश का संबंध, शक्ति-बोध और सौंदर्य-बोध · उपसर्ग-प्रत्यय, शब्द-युग्म (व्याकरण) · कभी-कभी 5 अंक का पत्र या निबंध की विशेषताएँ (विद्यालय की परीक्षा; अनुमान)",
+                      "summary": "प्रभाकर · प्रश्नोत्तर शैली का निबंध · घर-पड़ोस-नगर और छूटा देश · लाला लाजपत राय का अनुभव · कर्तव्य और अधिकार · अकेला चना · जापान के दो युवक · शहद और खाट · शक्ति-बोध, सौंदर्य-बोध · चुनाव की कसौटी · एक का असर",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "case": 3,
+                        "vsa2": 4,
+                        "sa3": 5,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 2,
+                        "mnemonic": 3,
+                        "fill": 9,
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 4,
+                        "compare": 2,
+                        "video": 3,
+                        "graph": 1,
+                        "numerical": 2
+                      },
+                      "words": 3977,
+                      "read_minutes": 15,
+                      "book": {
+                        "file": "ihga107",
+                        "pages": [
+                          2,
+                          9
+                        ],
+                        "drop": [
+                          "मैं और मेरा देश",
+                          "मैैं औरमैैंऔर",
+                          "ििैंैं औरऔर",
+                          "गंगा"
+                        ],
+                        "end_before": "अभ्यास"
+                      },
+                      "cards": 11,
+                      "mnemonics": 3
                     }
                   ]
                 },
@@ -7153,10 +7197,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 12
               },
               "exam_mode": null
