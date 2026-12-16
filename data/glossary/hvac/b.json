@@ -203,6 +203,24 @@
     "film-temperature",
     "nusselt-number"
    ]
+  },
+  {
+   "id": "bypass-factor",
+   "word": "bypass factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BY-pass FAK-ter",
+   "short": "Share of the air that behaves as if it missed the coil surface.",
+   "senses": [
+    {
+     "meaning": "(T_off − T_ADP) / (T_on − T_ADP). One minus the bypass factor is the contact factor. More rows and closer fins lower it.",
+     "example": "Adding two rows cut the bypass factor from 0.10 to 0.05.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "apparatus-dew-point"
+   ]
   }
  ]
 }

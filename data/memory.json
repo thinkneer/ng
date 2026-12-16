@@ -6820,6 +6820,64 @@
    "card": true
   }
  ],
+ "ahu-book/ch-09": [
+  {
+   "id": "ch09-night-sizes",
+   "title": "Which hour sizes a FAHU coil?",
+   "trick": "**The night is wetter than the noon**",
+   "meaning": [
+    "In the Gulf a humid night (dew point near 30 °C) carries more enthalpy than a 46 °C afternoon, so it sizes the coil."
+   ],
+   "prompt": "Which design hour usually sizes a Gulf FAHU cooling coil?"
+  },
+  {
+   "id": "ch09-vent-low",
+   "title": "Where do the vent and drain go?",
+   "trick": "**Air rises, water sinks**",
+   "meaning": [
+    "Vent at the highest point of the header, drain at the lowest; both piped outside the casing."
+   ],
+   "prompt": "Where must a coil's vent and drain be?"
+  },
+  {
+   "id": "night",
+   "title": "The night is wetter than the noon",
+   "trick": "The night is wetter than the noon",
+   "meaning": [
+    "A humid night carries more enthalpy than a 46 °C afternoon: it sizes the FAHU coil."
+   ],
+   "card": true
+  },
+  {
+   "id": "vent",
+   "title": "Air rises, water sinks",
+   "trick": "Air rises, water sinks",
+   "meaning": [
+    "Vent at the header's highest point, drain at the lowest, both piped outside the casing."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-10": [
+  {
+   "id": "ch10-pan-rule",
+   "title": "What a good pan does",
+   "trick": "**Slope it, stretch it, sink it, wrap it**",
+   "meaning": [
+    "Slope in two or three directions; stretch it past the coil downstream; sink the outlet flush at the lowest point; wrap the underside in insulation."
+   ],
+   "prompt": "What four things make a drain pan drain and stay dry underneath?"
+  },
+  {
+   "id": "pan",
+   "title": "Slope it, stretch it, sink it, wrap it",
+   "trick": "Slope it, stretch it, sink it, wrap it",
+   "meaning": [
+    "Two or three slopes; past the coil downstream; outlet flush at the lowest point; insulated underneath."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",

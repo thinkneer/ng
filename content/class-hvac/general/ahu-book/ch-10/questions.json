@@ -1,0 +1,747 @@
+[
+ {
+  "id": "hv-ahu-10-q01",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a draw-through FAHU, the drain pan section is:",
+  "options": [
+   "above atmospheric pressure",
+   "below atmospheric pressure",
+   "at atmospheric pressure",
+   "above or below depending on the trap"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The fan is downstream and sucks."
+ },
+ {
+  "id": "hv-ahu-10-q02",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which pressure should a draw-through trap be sized for?",
+  "options": [
+   "clean-filter pressure",
+   "dirty-filter (final) pressure",
+   "the fan's total pressure",
+   "the duct static at the outlet"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The most negative pan pressure in service."
+ },
+ {
+  "id": "hv-ahu-10-q03",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The seal depth J of a negative-pressure P-trap is about:",
+  "options": [
+   "H",
+   "H/2",
+   "2H",
+   "25 mm always"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** About half of H."
+ },
+ {
+  "id": "hv-ahu-10-q04",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Al Sa'fat (version read) asks for an air break between condensate pipe and waste pipe of at least:",
+  "options": [
+   "5 mm",
+   "10 mm",
+   "25 mm",
+   "100 mm"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** At least 25 mm."
+ },
+ {
+  "id": "hv-ahu-10-q05",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A draw-through drain pan with no trap can fill with water while the fan runs and empty when it stops.<br>**Reason (R):** Air sucked up the drain holds the water in the pan until the suction stops.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-10-q06",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Insulation under a drain pan is only needed in cold climates.<br>**Reason (R):** The pan is at about the coil's temperature, below the dew point of the air around it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: in the Gulf the pan is far below the ambient dew point; R is true."
+ },
+ {
+  "id": "hv-ahu-10-q07",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A coil handles 5.0 kg/s of air; the humidity ratio falls from 15.0 to 8.5 g/kg. Find the condensate in L/h.",
+  "hint": "Mass balance on water.",
+  "model_answer": "**Approach:** vapour in minus vapour out.\n\n$$\\dot m_c = 5.0 \\times 0.0065 \\times 3600$$\n\n$$\\boxed{\\dot m_c \\approx 117 \\text{ L/h}}$$\n\n**Where people slip:** using g/kg as kg/kg.\n\n:::tip A complete answer shows\n- Δw in kg/kg\n- L/h\n:::",
+  "scheme": [
+   {
+    "step": "Δw",
+    "marks": 1
+   },
+   {
+    "step": "117 L/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q08",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A draw-through coil section runs at −400 Pa with dirty filters. Find H and J for its P-trap.",
+  "hint": "Pa to mm of water.",
+  "model_answer": "**Approach:** manometer rule.\n\n$$H = \\frac{400}{9.81} + 25 \\approx 66 \\text{ mm}$$\n\n$$\\boxed{H \\approx 66 \\text{ mm};\\ J \\approx 33 \\text{ mm}}$$\n\n**Where people slip:** using the clean-filter pressure.\n\n:::tip A complete answer shows\n- H\n- J\n:::",
+  "scheme": [
+   {
+    "step": "H",
+    "marks": 1
+   },
+   {
+    "step": "J",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q09",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A pan 2.0 m long must slope at 10 mm per metre. Find the fall, and say why the outlet must be flush with the pan bottom.",
+  "hint": "Slope × length.",
+  "model_answer": "**Approach:** geometry, then drainage.\n\n$$\\boxed{\\text{Fall} = 10 \\times 2.0 = 20 \\text{ mm}}$$\n\nA raised outlet leaves a puddle as deep as its lip: <mark>standing water grows biofilm</mark>.\n\n**Where people slip:** sloping one way only.\n\n:::tip A complete answer shows\n- fall\n- flush outlet\n:::",
+  "scheme": [
+   {
+    "step": "20 mm",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q10",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give two reasons for an air break between the condensate pipe and the building's waste pipe.",
+  "hint": "What could travel back?",
+  "model_answer": "**Approach:** stop things coming back.\n\n1. <u>Sewer air</u> cannot be drawn into the AHU's negative section.\n2. <u>Back-flow</u> from a blocked waste pipe cannot reach the pan.\n\n**Where people slip:** connecting the drain straight into a waste stack.\n\n:::tip A complete answer shows\n- sewer air\n- back-flow\n:::",
+  "scheme": [
+   {
+    "step": "Air",
+    "marks": 1
+   },
+   {
+    "step": "Back-flow",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q11",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must a draw-through trap be sized with the filters dirty, not clean? Use numbers: clean filters 120 Pa, final 250 Pa, other drops 320 Pa.",
+  "hint": "The suction grows as filters load.",
+  "model_answer": "**Approach:** the pan sees every drop upstream.\n\n1. Clean: 440 Pa ≈ 45 mm; dirty: 570 Pa ≈ 58 mm.\n2. A trap with H = 70 mm (sized clean) has only 12 mm of margin dirty, not 25.\n3. The pan floods <mark>late in the filter's life</mark>, months after commissioning, when no one links it to the trap.\n\n**Where people slip:** sizing on the commissioning reading.\n\n:::tip A complete answer shows\n- two pressures\n- margin lost\n- when it fails\n:::",
+  "scheme": [
+   {
+    "step": "Pressures",
+    "marks": 1
+   },
+   {
+    "step": "Margin",
+    "marks": 1
+   },
+   {
+    "step": "Timing",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q12",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "Explain why the seal depth J is about half of H.",
+  "hint": "Follow the water when the fan starts.",
+  "model_answer": "**Approach:** a U-tube with equal legs.\n\n1. Fan starts: suction lifts water in the inlet leg.\n2. That water comes from the outlet leg, whose level falls by the same amount: each moves about half the pressure head.\n3. So the U must hold about <mark>half of H below the outlet</mark> or air breaks through.\n\n**Where people slip:** making J equal to H (more height than needed) or omitting it.\n\n:::tip A complete answer shows\n- start-up\n- equal volumes\n- J\n:::",
+  "scheme": [
+   {
+    "step": "Start",
+    "marks": 1
+   },
+   {
+    "step": "Split",
+    "marks": 1
+   },
+   {
+    "step": "J",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q13",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does each upper coil in a stack need its own intermediate drain pan?",
+  "hint": "Where does its water go otherwise?",
+  "model_answer": "**Approach:** follow the water.\n\n1. Without a pan, upper-coil condensate runs down over the lower coil's face.\n2. The lower coil is then wetter than designed: <u>carryover</u> at a lower velocity.\n3. An intermediate pan with a downpipe takes the water <mark>to the main pan, past the lower coil</mark>.\n\n**Where people slip:** letting the downpipe discharge onto the lower coil.\n\n:::tip A complete answer shows\n- problem\n- carryover\n- fix\n:::",
+  "scheme": [
+   {
+    "step": "Problem",
+    "marks": 1
+   },
+   {
+    "step": "Effect",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q14",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What does Al Sa'fat (version read) require for condensate from a new 300-bed hospital, and what must the contractor provide on the roof?",
+  "hint": "Drainage, air break, reuse.",
+  "model_answer": "**Approach:** the two rules read.\n\n1. Pans and pipes drain fully; <u>air break ≥ 25 mm</u> before any waste connection (601.02).\n2. Cooling load far above 350 kW: condensate must be <u>reused</u> for non-contact uses (601.03).\n3. On the roof: sloped, insulated condensate pipes to the <mark>reuse tank</mark> via a tundish; check the current edition.\n\n**Where people slip:** 'piped to nearest drain'.\n\n:::tip A complete answer shows\n- drainage rule\n- reuse rule\n- roof scope\n:::",
+  "scheme": [
+   {
+    "step": "601.02",
+    "marks": 1
+   },
+   {
+    "step": "601.03",
+    "marks": 1
+   },
+   {
+    "step": "Scope",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q15",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "From first principles, derive the P-trap rules H = P/ρg (+ margin) and J ≈ H/2 for a pan at negative pressure P.",
+  "hint": "Treat the trap as a manometer.",
+  "model_answer": "**Approach:** hydrostatics in a U-tube.\n\n**Given:** pan at −P; trap legs of equal bore<br>**To find:** H and J\n\n**Model:** static water; atmospheric at the trap outlet.\n\n1. In the running fan, the inlet-leg surface is at −P, the outlet at 0: the inlet level stands $P/\\rho g$ <u>above</u> the outlet level.\n2. For the pan to drain, that level must stay below the pan outlet: outlet at least $P/\\rho g$ below it → $H = P/\\rho g$ + margin.\n3. At fan start the inlet leg rises by x, the outlet leg falls by y, with $x + y = P/\\rho g$.\n4. Equal bores: $x = y$, so each is half: the outlet leg falls by $P/(2\\rho g)$.\n\n$$\\boxed{J \\approx H/2}$$\n\n5. The 25 mm margin covers pressure swings and filter loading.\n\n:::tip A complete answer shows\n- level difference\n- drain condition\n- volume balance\n- half split\n- margin\n:::\n\n**Where people slip:** drawing H from the pan bottom to the U's bottom.\n\n**Going further:** how would unequal leg bores change J?",
+  "scheme": [
+   {
+    "step": "Level difference",
+    "marks": 1
+   },
+   {
+    "step": "H",
+    "marks": 1
+   },
+   {
+    "step": "Volume balance",
+    "marks": 1
+   },
+   {
+    "step": "J",
+    "marks": 1
+   },
+   {
+    "step": "Margin",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q16",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A draw-through FAHU has, with final filters: louvre 40, dampers 25, filters 300, wheel 180, coil 140 Pa. The drain pipe is 32 mm and its insulation 13 mm. Find H, J and the height needed below the pan outlet, and decide whether a 150 mm base frame is enough.",
+  "hint": "Sum the drops first.",
+  "model_answer": "**Approach:** pan suction = sum of drops upstream.\n\n**Given:** 685 Pa; pipe 32; insulation 13<br>**To find:** H, J, L; base check\n\n**Model:** 9.81 Pa per mm of water.\n\n$685 / 9.81 \\approx 70$ mm\n\n$H \\approx 95$ mm; $J \\approx 47$ mm\n\n$$\\boxed{L \\approx 95 + 47 + 32 + 13 \\approx 187 \\text{ mm}}$$\n\n150 mm base: <mark>about 37 mm short</mark>. A plinth (e.g. 100 mm) or a taller base, agreed at submittal.\n\n**Check:** H > P/ρg by 25 mm ✓.\n\n:::tip A complete answer shows\n- pressure sum\n- H\n- J\n- L\n- base decision\n:::\n\n**Where people slip:** discovering the shortfall on the roof.\n\n**Going further:** could the trap go below the roof slab instead, and what does that cost?",
+  "scheme": [
+   {
+    "step": "685 Pa",
+    "marks": 1
+   },
+   {
+    "step": "H",
+    "marks": 1
+   },
+   {
+    "step": "J",
+    "marks": 1
+   },
+   {
+    "step": "187 mm",
+    "marks": 1
+   },
+   {
+    "step": "Plinth",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q17",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: evaporation",
+  "stem": "A trap's seal is 42 mm deep. Water evaporates from it at about 56 mm a month in a mild climate and 76 mm a month in an arid one (figures reported in one field paper). How long can the unit stand without condensate before the seal is lost, and what does that mean for a Gulf FAHU in winter?",
+  "hint": "Days = seal / rate.",
+  "model_answer": "**Approach:** a simple evaporation budget.\n\n**Given:** J = 42 mm; 56 or 76 mm/month<br>**To find:** days to dry; operations\n\n**Model:** constant evaporation; no condensate.\n\nMild: $42 / 56 \\times 30 \\approx 22$ days\n\n$$\\boxed{\\text{Arid: } 42/76 \\times 30 \\approx 17 \\text{ days}}$$\n\nA Gulf FAHU makes little condensate on <u>dry winter days</u> or when off for maintenance: within weeks a trap can dry, and the next start <mark>floods the pan</mark>.\n\nFix: prime at every start-up, monthly checks in cooler months, or a self-priming or valve-type trap.\n\n**Check:** both values under a month ✓.\n\n:::tip A complete answer shows\n- model\n- mild\n- arid\n- Gulf meaning\n- fix\n:::\n\n**Where people slip:** assuming a FAHU always makes water.\n\n**Going further:** how could the BMS warn of a dry trap?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "22 days",
+    "marks": 1
+   },
+   {
+    "step": "17 days",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q18",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "The four project FAHUs make about 109 L/h each for 12 hours and 185 L/h for 12 hours on a summer day. Find the daily condensate, and the landscape area it could irrigate at 5 L/m² a day. What must the design add to use it?",
+  "hint": "Sum, then divide.",
+  "model_answer": "**Approach:** daily water balance.\n\n**Given:** 4 units; 109 and 185 L/h × 12 h; 5 L/m²·day<br>**To find:** m³/day; area; design items\n\n**Model:** average summer day; no losses.\n\nPer unit: $(109 + 185) \\times 12 \\approx 3.5$ m³/day\n\nFour: ≈ 14.1 m³/day\n\n$$\\boxed{\\text{Area} \\approx 14\\,100 / 5 \\approx 2\\,800 \\text{ m}^2}$$\n\nDesign must add: collection pipes with fall and insulation, air break into a <u>tank</u>, overflow to drain, filtration or treatment as the authority asks, and a <mark>pump</mark> to the irrigation system.\n\n**Check:** 14 m³ ≈ a small tanker a day ✓ plausible.\n\n:::tip A complete answer shows\n- per unit\n- total\n- area\n- design items\n:::\n\n**Where people slip:** sizing the tank for the afternoon only.\n\n**Going further:** what about winter, when condensate falls but irrigation need also falls?",
+  "scheme": [
+   {
+    "step": "Per unit",
+    "marks": 1
+   },
+   {
+    "step": "Total",
+    "marks": 1
+   },
+   {
+    "step": "Area",
+    "marks": 1
+   },
+   {
+    "step": "Tank and pump",
+    "marks": 1
+   },
+   {
+    "step": "Treatment",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q19",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat transfer",
+  "stem": "A drain pan at 12 °C sits over air at 34 °C with a 30 °C dew point (humid night). With an outside film of 8 W/m²·K and insulation of k = 0.035 W/m·K, find the insulation thickness that keeps the underside above 31 °C. Compare with the 46 °C, 24 °C dew-point afternoon (keep it above 25 °C).",
+  "hint": "Series resistances; surface temperature divides the drop.",
+  "model_answer": "**Approach:** conduction and convection in series.\n\n**Given:** 12 °C pan; h = 8; k = 0.035<br>**To find:** thickness t for each case\n\n**Model:** 1-D steady; pan metal resistance negligible.\n\n$\\dfrac{T_a - T_s}{T_a - 12} = \\dfrac{1/h}{1/h + t/k}$\n\nNight: $3/22 = 0.136$ → $t \\approx 28$ mm\n\nAfternoon: $21/34 = 0.62$ → $t \\approx 3$ mm\n\n$$\\boxed{t \\approx 28 \\text{ mm (humid night)}}$$\n\nThe <mark>small gap between air and dew point</mark> at night is what demands insulation.\n\n**Check:** thicker t raises T_s toward T_a ✓.\n\n:::tip A complete answer shows\n- model\n- ratio\n- night thickness\n- afternoon thickness\n- conclusion\n:::\n\n**Where people slip:** checking only the hottest hour.\n\n**Going further:** what happens to that 28 mm if the insulation gets wet?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "Ratio",
+    "marks": 1
+   },
+   {
+    "step": "28 mm",
+    "marks": 1
+   },
+   {
+    "step": "3 mm",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q20",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A FAHU's drain pan is full whenever the fan runs; when the fan stops it drains in a minute. The trap is 40 mm deep; the pan suction reads −520 Pa.*",
+  "hint": "Compare the trap with the suction.",
+  "parts": [
+   {
+    "stem": "What is happening?",
+    "marks": 1,
+    "model_answer": "Suction holds the water up; air comes up the drain."
+   },
+   {
+    "stem": "Is the trap big enough?",
+    "marks": 1,
+    "model_answer": "No: 520 Pa ≈ 53 mm; H should be about 78 mm."
+   },
+   {
+    "stem": "What else must be checked?",
+    "marks": 1,
+    "model_answer": "Whether 520 Pa is with dirty filters; base height for the new trap."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Re-make the trap with H and J from the final-filter pressure."
+   }
+  ],
+  "model_answer": "**Approach:** the trap is a manometer.\n\n**(i)** Water held by suction.\n\n**(ii)** <mark>Too shallow</mark>.\n\n**(iii)** Pressure basis and space.\n\n**(iv)** Resize.\n\n:::tip A complete answer shows\n- mechanism\n- check\n- basis\n- fix\n:::\n\n**Where people slip:** clearing the drain line instead.\n\n**Going further:** where would you take the pressure reading?"
+ },
+ {
+  "id": "hv-ahu-10-q21",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Inspecting a FAHU coil section, you find slime in one corner of the pan, a 5 mm lip at the outlet, and water dripping under the unit though the pan never overflows.*",
+  "hint": "Two faults.",
+  "parts": [
+   {
+    "stem": "Why the slime?",
+    "marks": 1,
+    "model_answer": "Standing water held by the lip and a one-way slope."
+   },
+   {
+    "stem": "Fix for the pan?",
+    "marks": 1,
+    "model_answer": "Flush outlet; slope in two or three directions; clean."
+   },
+   {
+    "stem": "Why water under the unit?",
+    "marks": 1,
+    "model_answer": "Pan underside sweating: no or wet insulation."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Insulate the underside properly."
+   }
+  ],
+  "model_answer": "**Approach:** pan drains and stays dry underneath.\n\n**(i)** <mark>Standing water</mark>.\n\n**(ii)** Re-slope and flush.\n\n**(iii)** Sweating.\n\n**(iv)** Insulate.\n\n:::tip A complete answer shows\n- slime cause\n- pan fix\n- drip cause\n- insulation fix\n:::\n\n**Where people slip:** treating the slime with chemicals only.\n\n**Going further:** what does a hospital's infection-control team want to see after the fix?"
+ },
+ {
+  "id": "hv-ahu-10-q22",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A blow-through coil section runs at +350 Pa. Explain from first principles what the trap must do, find the minimum seal depth with a 13 mm margin, and say why a draw-through trap drawing must not be reused.",
+  "hint": "Pressure pushes the water down the inlet leg.",
+  "model_answer": "**Approach:** hydrostatics with the pressure reversed.\n\n**Given:** +350 Pa; margin 13 mm<br>**To find:** seal depth; why not reuse\n\n**Model:** static U-tube.\n\n1. Positive pressure pushes the inlet-leg water <u>down</u> and the outlet leg up.\n2. To keep air in, the U must hold at least $P/\\rho g$ of water: $350/9.81 \\approx 36$ mm.\n\n$$\\boxed{\\text{Seal} \\ge 36 + 13 \\approx 49 \\text{ mm}}$$\n\n3. The outlet need not be below the pan by the pressure, as in draw-through.\n4. A draw-through drawing has the wrong dimensions for this: its seal J may be too shallow, and <mark>conditioned air blows out</mark>.\n\n**Check:** units mm of water ✓.\n\n:::tip A complete answer shows\n- direction of push\n- pressure head\n- seal with margin\n- difference from draw-through\n- risk\n:::\n\n**Where people slip:** one standard trap detail for every unit.\n\n**Going further:** some argue a positive-pressure pan can drain without a trap; what would you check first?",
+  "scheme": [
+   {
+    "step": "Direction",
+    "marks": 1
+   },
+   {
+    "step": "36 mm",
+    "marks": 1
+   },
+   {
+    "step": "49 mm",
+    "marks": 1
+   },
+   {
+    "step": "Difference",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q23",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'stainless steel drain pan with trap, piped to nearest drain'. The GA shows a 150 mm base and a 90 mm trap; the dirty-filter pan suction is about 570 Pa.*",
+  "hint": "Material, height, route.",
+  "parts": [
+   {
+    "stem": "Which stainless, 800 m from the sea?",
+    "marks": 1,
+    "model_answer": "SS316, or SS304 only if the consultant accepts it in writing."
+   },
+   {
+    "stem": "Does the trap fit?",
+    "marks": 1,
+    "model_answer": "No: about 160 mm is needed below the pan outlet."
+   },
+   {
+    "stem": "What fixes the height?",
+    "marks": 1,
+    "model_answer": "A plinth or taller base, agreed at submittal."
+   },
+   {
+    "stem": "Why not 'nearest drain'?",
+    "marks": 1,
+    "model_answer": "Reuse applies above 350 kW: route to the reuse tank via an air break."
+   }
+  ],
+  "model_answer": "**Approach:** turn the clause into numbers.\n\n**(i)** SS316.\n\n**(ii)** <mark>160 mm needed</mark>.\n\n**(iii)** Plinth.\n\n**(iv)** Reuse.\n\n:::tip A complete answer shows\n- material\n- height\n- base\n- route\n:::\n\n**Where people slip:** drawing the trap without the pressure.\n\n**Going further:** who pays for the plinth: maker, contractor or client?"
+ },
+ {
+  "id": "hv-ahu-10-q24",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): at first start the pans fill; months later one pan overflows on the first humid night after a dry spell. The condensate pipes run flat across the roof, uninsulated.*",
+  "hint": "Three faults.",
+  "parts": [
+   {
+    "stem": "Why did the pans fill at first start?",
+    "marks": 1,
+    "model_answer": "Traps were dry: air sucked up the drains."
+   },
+   {
+    "stem": "Why the overflow after the dry spell?",
+    "marks": 1,
+    "model_answer": "The trap dried out again by evaporation."
+   },
+   {
+    "stem": "What is wrong with the pipes?",
+    "marks": 1,
+    "model_answer": "No fall, so they hold water; uninsulated, so they sweat."
+   },
+   {
+    "stem": "Fixes?",
+    "marks": 1,
+    "model_answer": "Prime at start-up, monthly checks or self-priming traps; re-run pipes with fall and insulation."
+   }
+  ],
+  "model_answer": "**Approach:** dry traps and bad pipes.\n\n**(i)** <mark>Dry traps</mark>.\n\n**(ii)** Evaporation.\n\n**(iii)** No fall, no insulation.\n\n**(iv)** Prime, check, re-run.\n\n:::tip A complete answer shows\n- start-up cause\n- dry-spell cause\n- pipe faults\n- fixes\n:::\n\n**Where people slip:** adding a bigger pan.\n\n**Going further:** what line would you add to the start-up checklist?"
+ },
+ {
+  "id": "hv-ahu-10-q25",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A hospital reports water on the ceiling below a rooftop FAHU only on humid nights. Walk us through your diagnosis.",
+  "hint": "Night = most condensate; follow the water.",
+  "model_answer": "**Approach:** the panel wants a calm, ordered field method that follows the water from coil to drain.\n\n1. <u>Follow the water</u>: pan level with the fan running; trap depth against the pan suction; pipe fall and air break.\n2. <u>Check the night load</u>: the most condensate comes on humid nights, so a shallow or dry trap, a flat pipe or a blocked tundish shows up then.\n3. <u>Check sweating</u>: uninsulated pan underside or condensate pipe on the roof drips without any overflow; fix and <mark>prove it on the next humid night</mark>.\n\n:::tip A complete answer shows\n- follow the water\n- why nights\n- sweating vs overflow\n:::\n\n**Where people slip:** blaming the roofing first.\n\n**Going further:** how would you prove the fix to the hospital's facilities manager?",
+  "scheme": [
+   {
+    "step": "Follow the water",
+    "marks": 1
+   },
+   {
+    "step": "Check the night load",
+    "marks": 1
+   },
+   {
+    "step": "Check sweating",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q26",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A competitor's unit has a 100 mm base; yours needs 200 mm for the trap. The sales team says you are losing jobs on height. How do you respond?",
+  "hint": "Physics first, then options.",
+  "model_answer": "**Approach:** the panel wants you to defend physics and still help sales.\n\n1. The trap height comes from the <u>pan suction with dirty filters</u>; a lower base does not change the physics, it moves the problem to site.\n2. Ask how the competitor drains: plinth by others, trap below the slab, or a special trap. Compare <mark>installed</mark> height, not base height.\n3. Offer options: a slim valve-type trap where approved, or a plinth included in the scope, with a one-page explanation for consultants.\n\n:::tip A complete answer shows\n- source of the height\n- fair comparison\n- options for sales\n:::\n\n**Where people slip:** cutting the base and hoping.\n\n**Going further:** would you change the standard base, and what data would decide it?",
+  "scheme": [
+   {
+    "step": "The trap height comes from the pan suction with dirty filters; a lower base does not chang",
+    "marks": 1
+   },
+   {
+    "step": "Ask how the competitor drains",
+    "marks": 1
+   },
+   {
+    "step": "Offer options",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q27",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Self-priming or valve-type traps cost several times a plain P-trap. Should your AHU range offer them as standard for Gulf FAHUs? Build the case.",
+  "hint": "Cost of a flood vs cost of a trap.",
+  "model_answer": "**Approach:** the panel tests a product decision balancing first cost, risk, approvals and service.\n\n1. <u>Problem size</u>: share of FAHU complaints that are dry or shallow traps; cost of each call-out and water damage.\n2. <u>Approvals</u>: will consultants and authorities accept the alternative trap in place of a P-trap?\n3. <u>Cost</u>: trap price, fitting time, and the height it saves (possibly a smaller plinth).\n4. <u>Risk</u>: new failure modes (a stuck valve), spares and maintenance.\n5. <u>Decision</u>: e.g. <mark>option first, with field trials</mark> on a few sites, standard if claims fall.\n\n:::tip A complete answer shows\n- problem size\n- approvals\n- cost\n- new risks\n- staged decision\n:::\n\n**Where people slip:** deciding from a supplier's brochure.\n\n**Going further:** how would you measure the trial's success?",
+  "scheme": [
+   {
+    "step": "Problem size",
+    "marks": 1
+   },
+   {
+    "step": "Approvals",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-10-q28",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Dubai now asks large new buildings to reuse condensate. As product manager for AHUs, is there a product opportunity? What would you build or offer?",
+  "hint": "Regulation as a demand signal.",
+  "model_answer": "**Approach:** the panel tests turning a regulation into a product idea with a realistic business case.\n\n1. <u>Read the rule</u>: who must comply (new buildings above 350 kW in the version read), and what counts as reuse.\n2. <u>Customer pain</u>: contractors must collect cold water from many rooftop units.\n3. <u>Offer</u>: factory condensate collection kit (insulated header, tundish with air break, flow meter); BMS points for litres recovered.\n4. <u>Business case</u>: kit price and margin, number of eligible projects a year, competitor offers.\n5. <u>Risk</u>: scope overlaps with the plumbing contractor; <mark>agree scope lines</mark> in tenders.\n\n:::tip A complete answer shows\n- the rule\n- customer pain\n- the offer\n- business case\n- risks\n:::\n\n**Where people slip:** inventing a product without checking who buys it.\n\n**Going further:** how would you price the flow-metering option for Al Sa'fat reporting?",
+  "scheme": [
+   {
+    "step": "Read the rule",
+    "marks": 1
+   },
+   {
+    "step": "Customer pain",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Business case",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ }
+]
