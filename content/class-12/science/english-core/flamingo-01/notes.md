@@ -12,17 +12,17 @@ Daudet, who was French, wrote this soon after the war. The story is his quiet pr
 
 ## Franz on the way to school
 
-The narrator is **Franz**, a schoolboy who would rather be anywhere than in class. He is late, he has not learnt his lesson on **participles**, and M. Hamel has said he will question the class on it. The morning is warm and bright; birds are chirping at the edge of the woods and Prussian soldiers are drilling in the open field behind the sawmill. All of it tempts him to play truant, but he resists and runs to school.
+The narrator is **Franz**, a schoolboy who would rather be anywhere than in class. He is late and in [[dread]] of a scolding: he has not learnt his lesson on [[participles|participle]], and M. Hamel has said he will question the class on it. The morning is warm and bright; birds are chirping at the edge of the woods and Prussian soldiers are drilling in the open field behind the sawmill. All of it tempts him to play truant, but he resists and runs to school.
 
-On the way he passes the **bulletin board** outside the town hall, where for two years all the bad news has been posted: lost battles, the draft, orders from the commanding officer. A crowd is reading it. The blacksmith **Wachter** calls out to Franz not to hurry, that he will reach school in plenty of time — Franz thinks he is being made fun of, but the remark is a sad joke: there is no hurry any more, because French school is ending.
+On the way he passes the **bulletin board** outside the town hall, where for two years all the bad news has been posted: lost battles, the draft, orders from the commanding officer. A crowd is reading it. The blacksmith **Wachter**, reading the board with his [[apprentice]], calls out to Franz not to hurry, that he will reach school in plenty of time — Franz thinks he is being made fun of, but the remark is a sad joke: there is no hurry any more, because French school is ending.
 
 **In one breath:** Franz, late and unprepared, is tempted to skip school; the bulletin board and Wachter's remark hint that something has changed.
 
 ## The strange quiet of the classroom
 
-Normally the school is noisy at the start of the day — desks opening and closing, lessons repeated aloud, the teacher's **ruler** rapping the table. Franz had planned to slip in under cover of that noise. Today everything is as still as a Sunday morning. Through the window he sees his classmates already in their seats and M. Hamel walking up and down with the iron ruler under his arm. He has to open the door and enter in front of everyone, blushing and frightened.
+Normally the day starts in a noisy [[bustle]]: desks opening and closing, lessons repeated aloud [[in unison|unison]], the teacher's **ruler** rapping the table. Franz had planned to slip in under cover of that noise. Today everything is as still and [[solemn]] as a Sunday morning. Through the window he sees his classmates already in their seats and M. Hamel walking up and down with the iron ruler under his arm. He has to open the door and enter in front of everyone, blushing and frightened.
 
-But M. Hamel is gentle: he tells Franz kindly to take his seat. Then Franz notices the unusual things. The teacher is wearing his **fine Sunday clothes** — the beautiful green coat, the frilled shirt, the embroidered black silk cap — which he wears only on inspection and prize days. And on the **back benches**, which are usually empty, sit **village people**: old **Hauser** with his three-cornered hat, the former mayor, the former postmaster and others, all looking sad. Hauser has brought an old, torn primer and holds it open on his knees with his big spectacles across the pages.
+But M. Hamel is gentle: he tells Franz kindly to take his seat. Then Franz notices the unusual things. The teacher is wearing his **fine Sunday clothes** — the beautiful green coat, the frilled shirt, the embroidered black silk cap — which he wears only on inspection and prize days. And on the **back benches**, which are usually empty, sit **village people**: old **Hauser** with his three-cornered hat, the former mayor, the former postmaster and others, all looking sad. Hauser has brought an old, torn [[primer]] and holds it open on his knees with his big spectacles across the pages.
 
 ```ng-mnemonic
 id: last-lesson-changes
@@ -38,7 +38,7 @@ prompt: What three unusual things did Franz notice on entering the classroom?
 
 M. Hamel climbs into his chair and tells the children, in the same grave and gentle voice, that this is the **last lesson** he will give them. The order has come from Berlin; the new master arrives tomorrow; today they must be very attentive.
 
-The words hit Franz like a thunderclap. So *this* is what they had put up at the town hall. His last French lesson — and he can barely write! He will never learn any more. Suddenly he is sorry for every lesson he skipped to hunt for birds' eggs or slide on the Saar. The books he found such a nuisance a moment ago — his grammar, his history of the saints — now seem like **old friends** he cannot give up. And M. Hamel, whose ruler he feared, is about to leave for ever; Franz forgets all about the ruler and the crabby teacher he thought he knew.
+The words hit Franz like a [[thunderclap]]. So *this* is what they had put up at the town hall. His last French lesson — and he can barely write! He will never learn any more. Suddenly he is sorry for every lesson he skipped to hunt for birds' eggs or slide on the Saar. The books he found such a nuisance a moment ago — his grammar, his history of the saints — now seem like **old friends** he cannot give up. And M. Hamel, whose ruler he feared, is about to leave for ever; Franz forgets all about the ruler and the crabby teacher he thought he knew.
 
 Now Franz understands the villagers too. They have come to thank the master for his forty years of faithful service and to show their respect for the country that is no longer theirs. They are also sorry, like Franz, that they had not gone to school more.
 
@@ -58,7 +58,7 @@ row: The lesson | participles he never learnt | understood easily; never listene
 
 Franz's name is called to recite the rule for participles. He gets mixed up on the first words and stands there, heart beating, not daring to look up. M. Hamel does not scold him. Instead he says something that is the heart of the story: every day the people of Alsace said, "there is time enough, I'll learn tomorrow" — and now look where it has brought them. The Prussians can now mock them: you claim to be French and you cannot speak or write your own language.
 
-Then M. Hamel turns the blame around. He blames the **parents**, who preferred to send their children to work on farms or in the mills for a few extra sous. He blames **himself**: he sent the boys to water his flowers instead of teaching them, and gave them a holiday when he wanted to go fishing. Nobody is spared, and nobody is humiliated — this is a teacher looking at a whole community's **procrastination** honestly.
+Then M. Hamel turns the blame around: they all have much to [[reproach]] themselves with. He blames the **parents**, who preferred to send their children to work on farms or in the mills for a few extra sous. He blames **himself**: he sent the boys to water his flowers instead of teaching them, and gave them a holiday when he wanted to go fishing. Nobody is spared, and nobody is humiliated — this is a teacher looking at a whole community's [[procrastination]] honestly.
 
 :::tip "Procrastination" is the word examiners expect
 When a question asks what Franz regrets or what M. Hamel blames the people for, use the term **procrastination** — putting off till tomorrow what should be done today — and give the two examples (parents sending children to work, Hamel's own fishing holidays).
@@ -76,7 +76,7 @@ prompt: Whom did M. Hamel blame for the neglect of learning in Alsace?
 
 ## The lesson on language
 
-M. Hamel then speaks about the **French language**: that it is the most beautiful, the clearest, the most logical language in the world, that they must guard it and never forget it, because when a people are enslaved, as long as they hold fast to their language, it is as if they held the **key to their prison**. This is the sentence students most need to understand: language is **identity** and **freedom**; a conquered people who keep their language keep a way out.
+M. Hamel then speaks about the **French language**: that it is the most beautiful, the clearest, the most logical language in the world, that they must guard it and never forget it, because when a people are enslaved, as long as they hold fast to their language, it is as if they held the **key to their prison**. This is the sentence students most need to understand: language is [[identity]] and **freedom**; a conquered people who keep their language keep a way out.
 
 Then he opens the grammar and reads. Franz is amazed at how well he understands — everything seems easy. He feels that M. Hamel has never explained with so much patience, and that the poor man wants to give them everything he knows before he goes.
 
@@ -90,15 +90,15 @@ lines: 3
 
 ## Writing, the pigeons and the little class
 
-After grammar comes writing. M. Hamel has prepared new copies with the words **France, Alsace** written in a beautiful round hand, like little flags floating from the desks. Everyone works in silence; only the scratching of pens is heard. Beetles fly in, but nobody notices — even the smallest children trace their fish-hooks as if that too were French. Pigeons coo on the roof, and Franz wonders whether the Prussians will make even them **sing in German** — a child's bitter thought that captures the absurdity of forcing a language on a people.
+After grammar comes writing. M. Hamel has prepared new copies with the words **France, Alsace** written in a beautiful round hand, like little flags floating from the desks. Everyone works in silence; only the scratching of pens is heard. Beetles fly in, but nobody notices — even the smallest children trace their fish-hooks as if that too were French. Pigeons coo on the roof, and Franz wonders whether the Prussians will make even them **sing in German** — a child's bitter thought that captures the absurdity of [[linguistic chauvinism|linguistic-chauvinism]]: forcing a language on a people.
 
-Franz looks at M. Hamel sitting motionless, gazing at everything in the room as if he wants to fix it in his mind: the garden outside, the walnut trees he planted, the hopvine he trained over the windows. His sister is packing upstairs; tomorrow they leave the country for ever. Yet he has the courage to hear every lesson to the end. Then the little ones chant their **ba, be, bi, bo, bu**, and old Hauser at the back, spectacles on, spells the letters with them in a trembling voice — a scene that makes Franz want to laugh and cry at once.
+Franz looks at M. Hamel sitting motionless, gazing at everything in the room as if he wants to fix it in his mind, full of [[nostalgia]]: the garden outside, the walnut trees grown taller, the hopvine he planted himself climbing to the roof. His sister is packing upstairs; tomorrow they leave the country for ever. Yet he has the courage to hear every lesson to the end. Then the little ones chant their **ba, be, bi, bo, bu**, and old Hauser at the back, spectacles on, spells the letters with them in a trembling voice — a scene that makes Franz want to laugh and cry at once.
 
 **In one breath:** the writing lesson is a silent act of patriotism; M. Hamel takes a last look at forty years; Hauser spelling with the babies is the story's most moving image.
 
 ## "Vive La France!"
 
-The church clock strikes twelve, then the **Angelus**; at the same moment the trumpets of the Prussians returning from drill sound under the windows. M. Hamel stands up, very pale and taller than Franz has ever seen him. He tries to speak — *my friends…* — but something chokes him. He turns to the blackboard, takes a piece of chalk, and bearing on it with all his might writes as large as he can: **"Vive La France!"** Then he leans his head against the wall and, without a word, makes a gesture with his hand: school is dismissed, you may go.
+The church clock strikes twelve, then the [[Angelus|angelus]]; at the same moment the trumpets of the Prussians returning from drill sound under the windows. M. Hamel stands up, very pale and taller than Franz has ever seen him. He tries to speak — *my friends…* — but something chokes him. He turns to the blackboard, takes a piece of chalk, and bearing on it with all his might writes as large as he can: **"Vive La France!"** Then he leans his head against the wall and, without a word, makes a gesture with his hand: school is dismissed, you may go.
 
 The story ends in silence. The teacher who could not finish his sentence finishes it on the blackboard; the two words are his last lesson and his farewell.
 
@@ -126,6 +126,30 @@ step: Noon, the Angelus, Prussian trumpets; M. Hamel writes the two words and di
 ```
 
 **In one breath:** the story says: your language is your freedom, do not wait for tomorrow to value what you have, and real patriotism is quiet.
+
+## Words and form the exercises ask about
+
+The book's exercises test three small skills on this story. Each can come as a 1-mark item or a short answer.
+
+**Earlier past.** The whole story is told in the past, so anything that happened *before* it takes the [[past perfect|past-perfect-tense]]: *had* + past participle. "M. Hamel had said that he would question us" means the warning came before that morning. Use it when one past event sits behind another: *the order had come from Berlin before school began.*
+
+**Borrowed words.** English keeps words from many languages, which is one reason it travels so well. Tracing a word's [[etymology]] is a quick dictionary job: *tycoon* is Japanese, *robot* Czech, *bandicoot* Telugu, *trek* Dutch through Afrikaans, *zero* Arabic through Italian.
+
+**Living as a language minority.** A [[linguistic minority|linguistic-minority]] is a group whose mother tongue is not the main language of the state they live in (Tamil speakers in Mumbai, say). Like Alsace, they keep the language alive only by using it: at home, in community groups, and in school.
+
+<aside class="side-note"><b>Side note:</b> India's Constitution protects such groups: Article 29 (a distinct language, script or culture), Article 30 (minorities may run their own schools) and Article 350A (teaching young children in their mother tongue).</aside>
+
+```ng-fill
+id: last-lesson-word-origins
+title: Where these English words came from
+cols: Word | Language it came from
+row: tycoon | [[Japanese]]
+row: robot | [[Czech]]
+row: bandicoot | [[Telugu]]
+row: zero | [[Arabic, through Italian]]
+```
+
+**In one breath:** use *had* + past participle for the earlier past, trace a word's origin in a dictionary, and remember that a language survives only where people use it.
 
 ## Characters in two lines each
 

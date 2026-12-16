@@ -114,6 +114,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · English Core flamingo-01 bank: old literature chapters had **0 real dictionary links** (the `[[…]]` count was all `ng-fill` cells): count links outside `ng-` blocks before assuming a chapter is linked.
+- The book's *Working with words* and *Noticing form* exercises (word origins, past perfect, phrase meanings) were missing from our notes: one short section with a fill quick check covers them and feeds three MCQs.
+- Extract cases for prose: describe the passage in our own words in the stem (what happens, who, the key image), then 3 short-answer parts + 1 option part; a top-level script answer per case.
+- Literature 2-markers overflow: first drafts ran 51–58 words; the script's word count caught them (trim "instead of", names, repeated subjects).
+- Read our notes against the book even in a bank run: a small factual slip (who planted what) hid in an old section.
 - 2026-12-16 · English Core writing-notice bank: assert the body word count (44–56) inside the generator; every first draft of a notice body ran 57–60 words, so trim filler ("voluntary", "eating", "living") until it passes.
 - Old banks hide wrong weekdays (3 of 4 notices here): check every *day, date* pair in old questions with python, not only new ones.
 - A *found* notice is the mirror of a *lost* one (keep the description general so the owner proves it): a one-line rule in notes plus an MCQ and a task teaches it.
