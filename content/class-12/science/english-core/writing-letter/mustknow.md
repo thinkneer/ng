@@ -5,10 +5,9 @@
 Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Marks in square brackets; 120–150 words.
 
 1. ★★★ Letter to the editor on a civic or social issue: pollution, traffic, road safety, garbage, stray animals, exam stress, screen addiction. [5]
-2. ★★★ Letter of complaint about a defective product or poor service, asking for replacement or refund. [5]
-3. ★★ Job application with bio-data in response to an advertisement (teacher, content writer, receptionist, trainee). [5]
-4. ★★ Letter to the Principal / Municipal Commissioner / Police Commissioner requesting action or permission. [5]
-5. ★ Letter of enquiry or placing an order (coaching course, books, sports equipment). [5]
+2. ★★★ Job application with bio-data in response to an advertisement (teacher, lab assistant, coach, receptionist). [5]
+3. ★★ Editor letter built on a visual input (a chart or news figures used as evidence). [5]
+4. ★ Complaint or request letters: not named in the 2026–27 syllabus; extra practice only. [5]
 
 ## Must-know lines and definitions
 
@@ -23,7 +22,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 - **Complaint essentials:** item, date of purchase, bill/order number, defect, inconvenience, remedy with time frame.
 - **Job application parts:** short covering letter plus a separate bio-data block.
 - **Bio-data rows:** name, date of birth, address, contact, qualifications table, experience, skills, languages.
-- **Marks split:** format 1, content 2, expression 2.
+- **Marks split for the letter:** format 1, content 2, organisation 1, accuracy 1.
 
 ## Key formulas
 

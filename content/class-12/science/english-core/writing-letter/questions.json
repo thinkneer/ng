@@ -15,7 +15,8 @@
       "at the end, before the signature"
     ],
     "answer": "C",
-    "model_answer": "**(c)** Sender's address → date → receiver's address → subject → salutation → body."
+    "model_answer": "**(c)** Sender's address → date → receiver's address → subject → salutation → body.",
+    "hint": "The subject tells the reader what the letter is about before you greet them."
   },
   {
     "id": "eng-wl-q02",
@@ -33,7 +34,8 @@
       "Hello Sir,"
     ],
     "answer": "C",
-    "model_answer": "**(c)** \"Sir,\" (or \"Sir/Madam,\"); the receiver line already says The Editor."
+    "model_answer": "**(c)** \"Sir,\" (or \"Sir/Madam,\"); the receiver line already says The Editor.",
+    "hint": "The editor's name and paper are already in the receiver's address."
   },
   {
     "id": "eng-wl-q03",
@@ -45,13 +47,28 @@
     "topic": "editor letter",
     "stem": "You are Arjun/Arpita, a resident of Sector 21, Noida. Garbage has not been collected from your locality for over two weeks and the heaps near the park are attracting stray animals and mosquitoes. Write a letter in 120–150 words to the editor of a national daily drawing the attention of the municipal authorities to the problem and suggesting measures.",
     "hint": "Shell with The Editor + paper + city, subject, Sir,. P1 esteemed-newspaper line; P2 two or three specifics (two weeks, heaps near park, strays, mosquitoes, health risk); P3 suggestions + who should act + hope for action.",
-    "model_answer": "H-204, Sector 21<br>Noida 201301<br>14 November 2026<br>The Editor<br>The Times of India<br>New Delhi<br>Subject: Uncollected garbage in Sector 21<br>Sir,<br>Through the columns of your esteemed newspaper I wish to draw the attention of the Noida Authority to the uncollected garbage in Sector 21.<br>For over two weeks no municipal van has visited our lanes. Heaps of waste have piled up near the children's park and the market. Stray dogs and cattle tear the bags open, and the stagnant water around them is breeding mosquitoes. With dengue cases already rising in the city, residents, especially children and the elderly, are at serious risk, and the stench makes the park unusable.<br>I request the authorities to restore daily collection immediately, clear the existing heaps, spray the area and fine those who dump waste in the open. Residents, too, should segregate waste at home.<br>I hope prompt action will be taken.<br>Yours sincerely,<br>Arpita<br>(A concerned resident)",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\nH-204, Sector 21<br>Noida 201301<br>14 November 2026<br>The Editor<br>The Times of India<br>New Delhi<br>Subject: Uncollected garbage in Sector 21<br>Sir,<br>Through the columns of your esteemed newspaper I wish to draw the attention of the Noida Authority to the uncollected garbage in Sector 21.<br><u>For over two weeks no municipal van has visited our lanes</u>. Heaps of waste have piled up near the children's park and the market. Stray dogs and cattle tear the bags open, and the stagnant water around them is breeding mosquitoes. With dengue cases already rising in the city, residents, especially children and the elderly, are at serious risk, and the stench makes the park unusable.<br><mark>I request the authorities to restore daily collection immediately</mark>, clear the existing heaps, spray the area and fine those who dump waste in the open. Residents, too, should segregate waste at home.<br>I hope prompt action will be taken.<br>Yours sincerely,<br>Arpita<br>(A concerned resident)\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city and *Sir,*\n- the problem with specifics: two weeks, heaps, strays, mosquitoes\n- the health risk and who suffers\n- suggestions and who should act\n- a polite close and the name\n:::\n\n**Marks are lost for:** *Dear Editor*, an angry tone, or no suggestions.",
     "scheme": [
-      { "step": "Format: sender's address, date, The Editor with paper and city, subject, Sir, close, name", "marks": 1 },
-      { "step": "Content: purpose stated with the esteemed-newspaper line; problem with specifics (two weeks, heaps, strays, mosquitoes, health risk)", "marks": 1 },
-      { "step": "Content: suggestions and the authority who should act; hope for prompt action", "marks": 1 },
-      { "step": "Expression: formal register, coherence and paragraphing", "marks": 1 },
-      { "step": "Expression: grammar, spelling, 120–150 words", "marks": 1 }
+      {
+        "step": "Format: sender's address, date, The Editor with paper and city, subject, Sir, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: purpose stated with the esteemed-newspaper line; problem with specifics (two weeks, heaps, strays, mosquitoes, health risk)",
+        "marks": 1
+      },
+      {
+        "step": "Content: suggestions and the authority who should act; hope for prompt action",
+        "marks": 1
+      },
+      {
+        "step": "Expression: formal register, coherence and paragraphing",
+        "marks": 1
+      },
+      {
+        "step": "Expression: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
     ]
   },
   {
@@ -64,13 +81,28 @@
     "topic": "complaint letter",
     "stem": "You are Karan/Kavya of 18, MG Road, Bengaluru. You bought a laptop from Techno World, Brigade Road, on 2 November 2026 (Bill No. TW/4521). Within a week the screen started flickering and the battery drains in an hour. Write a letter of complaint in 120–150 words to the Manager asking for a replacement or a refund.",
     "hint": "Shell with The Manager, shop, address; subject; Sir/Madam. P2 must carry item, date, bill number, two defects, inconvenience. P3 one remedy within a time, bill enclosed.",
-    "model_answer": "18, MG Road<br>Bengaluru 560001<br>14 November 2026<br>The Manager<br>Techno World<br>Brigade Road, Bengaluru<br>Subject: Complaint about a defective laptop (Bill No. TW/4521)<br>Sir/Madam,<br>I am writing to express my dissatisfaction with a laptop I purchased from your showroom on 2 November 2026.<br>Within a week of purchase the screen began to flicker every few minutes, making it impossible to work for long. The battery, which was promised to last eight hours, now drains completely in about an hour. I have followed the troubleshooting steps suggested by your helpline, but the problems persist. As a student preparing for the board examinations, I depend on this laptop daily, and the fault has caused me great inconvenience.<br>I request you to replace the laptop with a new unit or refund the full amount within ten days. A copy of the bill is enclosed for your reference.<br>I look forward to a prompt resolution.<br>Yours sincerely,<br>Kavya",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n18, MG Road<br>Bengaluru 560001<br>14 November 2026<br>The Manager<br>Techno World<br>Brigade Road, Bengaluru<br>Subject: Complaint about a defective laptop (Bill No. TW/4521)<br>Sir/Madam,<br>I am writing to express my dissatisfaction with a laptop I purchased from your showroom <u>on 2 November 2026</u>.<br>Within a week of purchase the screen began to flicker every few minutes, making it impossible to work for long. The battery, which was promised to last eight hours, now drains completely in about an hour. I have followed the troubleshooting steps suggested by your helpline, but the problems persist. As a student preparing for the board examinations, I depend on this laptop daily, and the fault has caused me great inconvenience.<br><mark>I request you to replace the laptop with a new unit or refund the full amount within ten days</mark>. A copy of the bill is enclosed for your reference.<br>I look forward to a prompt resolution.<br>Yours sincerely,<br>Kavya\n\n:::tip Your answer must contain\n- item, date of purchase and bill number\n- both defects and the inconvenience\n- one remedy within a time frame\n- bill enclosed and a polite close\n:::\n\n**Marks are lost for:** threats or anger, a missing bill number, or asking for no specific remedy.",
     "scheme": [
-      { "step": "Format: addresses, date, subject with bill number, salutation, close, name", "marks": 1 },
-      { "step": "Content: item, date of purchase, bill number, both defects, inconvenience caused", "marks": 1 },
-      { "step": "Content: remedy (replacement or refund) within a time frame; bill enclosed", "marks": 1 },
-      { "step": "Expression: firm but polite tone, coherent paragraphs", "marks": 1 },
-      { "step": "Expression: grammar, spelling, 120–150 words", "marks": 1 }
+      {
+        "step": "Format: addresses, date, subject with bill number, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: item, date of purchase, bill number, both defects, inconvenience caused",
+        "marks": 1
+      },
+      {
+        "step": "Content: remedy (replacement or refund) within a time frame; bill enclosed",
+        "marks": 1
+      },
+      {
+        "step": "Expression: firm but polite tone, coherent paragraphs",
+        "marks": 1
+      },
+      {
+        "step": "Expression: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
     ]
   },
   {
@@ -83,13 +115,28 @@
     "topic": "job application",
     "stem": "You are Rahul/Rhea Sharma, 22, Civil Lines, Nagpur. You have seen an advertisement in The Hitavada dated 10 November 2026 for the post of Junior Content Writer at Bright Minds Edutech, Nagpur. Write a letter of application in 120–150 words along with your bio-data.",
     "hint": "Short covering letter (advert → suitability → enclosure, interview) then a separate BIO-DATA block with name, DOB, address, contact, qualifications table, experience, skills, languages.",
-    "model_answer": "22, Civil Lines<br>Nagpur 440001<br>14 November 2026<br>The HR Manager<br>Bright Minds Edutech<br>Nagpur<br>Subject: Application for the post of Junior Content Writer<br>Sir/Madam,<br>With reference to your advertisement in The Hitavada dated 10 November 2026, I wish to apply for the post of Junior Content Writer.<br>I have completed my graduation in English with distinction and have written study material and blog posts for an online learning platform for one year. I write clearly for young readers, research carefully and meet deadlines, which I believe suit the needs of an edutech company.<br>My bio-data is enclosed. I shall be grateful for an opportunity to appear for an interview at your convenience.<br>Yours sincerely,<br>Rhea Sharma<br>Encl.: Bio-data<br><br>**BIO-DATA**<br>Name: Rhea Sharma<br>Date of birth: 12 March 2004<br>Address: 22, Civil Lines, Nagpur 440001<br>Contact: 98xxxxxx45, rhea.s@email.com<br>Qualifications: Class XII (CBSE, 2022, 91%); B.A. English (Nagpur University, 2025, 78%)<br>Experience: Content writer, LearnEasy online platform (2025–26)<br>Skills: clear writing, editing, research, MS Office<br>Languages known: English, Hindi, Marathi",
+    "model_answer": "*How much to write: a covering letter of about 100 words plus a bio-data block · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n22, Civil Lines<br>Nagpur 440001<br>14 November 2026<br>The HR Manager<br>Bright Minds Edutech<br>Nagpur<br>Subject: Application for the post of Junior Content Writer<br>Sir/Madam,<br><mark>With reference to your advertisement in The Hitavada dated 10 November 2026, I wish to apply for the post of Junior Content Writer.</mark><br>I have completed my <u>graduation in English with distinction</u> and have written study material and blog posts for an online learning platform for one year. I write clearly for young readers, research carefully and meet deadlines, which I believe suit the needs of an edutech company.<br>My bio-data is enclosed. I shall be grateful for an opportunity to appear for an interview at your convenience.<br>Yours sincerely,<br>Rhea Sharma<br>Encl.: Bio-data<br><br>**BIO-DATA**<br>Name: Rhea Sharma<br>Date of birth: 12 March 2004<br>Address: 22, Civil Lines, Nagpur 440001<br>Contact: 98xxxxxx45, rhea.s@email.com<br>Qualifications: Class XII (CBSE, 2022, 91%); B.A. English (Nagpur University, 2025, 78%)<br>Experience: Content writer, LearnEasy online platform (2025–26)<br>Skills: clear writing, editing, research, MS Office<br>Languages known: English, Hindi, Marathi\n\n:::tip Your answer must contain\n- advertisement, date and post in P1\n- qualification, experience and two strengths\n- *Encl.: Bio-data* after the name\n- a separate bio-data block with every row\n:::\n\n**Marks are lost for:** mixing the bio-data into the letter, or leaving out the advertisement's date.",
     "scheme": [
-      { "step": "Format: letter shell with subject naming the post, salutation, close, Encl.; bio-data as a separate block", "marks": 1 },
-      { "step": "Content: advertisement reference and post; suitability (qualification, experience, two strengths); interview request", "marks": 1 },
-      { "step": "Content: bio-data with name, DOB, address, contact, qualifications, experience, skills, languages", "marks": 1 },
-      { "step": "Expression: formal register, coherent short paragraphs", "marks": 1 },
-      { "step": "Expression: grammar, spelling, length within range", "marks": 1 }
+      {
+        "step": "Format: letter shell with subject naming the post, salutation, close, Encl.; bio-data as a separate block",
+        "marks": 1
+      },
+      {
+        "step": "Content: advertisement reference and post; suitability (qualification, experience, two strengths); interview request",
+        "marks": 1
+      },
+      {
+        "step": "Content: bio-data with name, DOB, address, contact, qualifications, experience, skills, languages",
+        "marks": 1
+      },
+      {
+        "step": "Expression: formal register, coherent short paragraphs",
+        "marks": 1
+      },
+      {
+        "step": "Expression: grammar, spelling, length within range",
+        "marks": 1
+      }
     ]
   },
   {
@@ -102,13 +149,528 @@
     "topic": "letter to authority",
     "stem": "You are Mohit/Mohini, Head Boy/Head Girl of St. Xavier's School, Ranchi. Students crossing the busy road outside the school face danger every day as there is no traffic signal or zebra crossing. Write a letter in 120–150 words to the Commissioner of Police requesting a traffic signal, a zebra crossing and a traffic constable during school hours.",
     "hint": "Receiver: The Commissioner of Police, Ranchi. P2: the danger with specifics (busy road, speeding vehicles, 1,500 students, near-misses). P3: the three requests, polite close.",
-    "model_answer": "St. Xavier's School<br>Doranda, Ranchi 834002<br>14 November 2026<br>The Commissioner of Police<br>Ranchi<br>Subject: Request for traffic safety measures outside St. Xavier's School<br>Sir,<br>On behalf of the students of St. Xavier's School, I wish to draw your attention to the danger students face while crossing the main road outside the school gate.<br>Nearly 1,500 students cross this road every morning and afternoon. Vehicles speed past without slowing down, and there is neither a traffic signal nor a zebra crossing. Last week two students narrowly escaped being hit by a bus. Parents and teachers are deeply worried, and the problem is worst during the dispersal rush at 2 p.m.<br>I request you to install a traffic signal and a zebra crossing near the gate and to post a traffic constable during school hours. A speed-limit board would also help.<br>I hope you will take prompt action to protect the children.<br>Yours sincerely,<br>Mohini<br>Head Girl",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\nSt. Xavier's School<br>Doranda, Ranchi 834002<br>14 November 2026<br>The Commissioner of Police<br>Ranchi<br>Subject: Request for traffic safety measures outside St. Xavier's School<br>Sir,<br>On behalf of the students of St. Xavier's School, I wish to draw your attention to the danger students face while crossing the main road outside the school gate.<br><u>Nearly 1,500 students cross this road</u> every morning and afternoon. Vehicles speed past without slowing down, and there is neither a traffic signal nor a zebra crossing. Last week two students narrowly escaped being hit by a bus. Parents and teachers are deeply worried, and the problem is worst during the dispersal rush at 2 p.m.<br><mark>I request you to install a traffic signal and a zebra crossing near the gate</mark> and to post a traffic constable during school hours. A speed-limit board would also help.<br>I hope you will take prompt action to protect the children.<br>Yours sincerely,<br>Mohini<br>Head Girl\n\n:::tip Your answer must contain\n- the receiver's designation (The Commissioner of Police)\n- the danger with numbers and a near-miss\n- all three requests\n- name with designation (Head Boy/Head Girl)\n:::\n\n**Marks are lost for:** leaving out one of the three requests, or forgetting the designation under the name.",
     "scheme": [
-      { "step": "Format: addresses, date, receiver's designation, subject, salutation, close, name with designation", "marks": 1 },
-      { "step": "Content: purpose and the danger with specifics (numbers, speeding, no signal or crossing, near-miss)", "marks": 1 },
-      { "step": "Content: the three requests clearly stated; polite hope for action", "marks": 1 },
-      { "step": "Expression: formal, respectful tone and coherence", "marks": 1 },
-      { "step": "Expression: grammar, spelling, 120–150 words", "marks": 1 }
+      {
+        "step": "Format: addresses, date, receiver's designation, subject, salutation, close, name with designation",
+        "marks": 1
+      },
+      {
+        "step": "Content: purpose and the danger with specifics (numbers, speeding, no signal or crossing, near-miss)",
+        "marks": 1
+      },
+      {
+        "step": "Content: the three requests clearly stated; polite hope for action",
+        "marks": 1
+      },
+      {
+        "step": "Expression: formal, respectful tone and coherence",
+        "marks": 1
+      },
+      {
+        "step": "Expression: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-wl-q07",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "word limit",
+    "stem": "What is the word limit for the 5-mark formal letter in Section B?",
+    "options": [
+      "about 50 words",
+      "80–100 words",
+      "120–150 words",
+      "200–250 words"
+    ],
+    "answer": "C",
+    "hint": "The same limit as the article and the report.",
+    "model_answer": "**(c) 120–150 words.** The notice and the invitation are about 50 words; the letter, article and report are 120–150.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q08",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "subject line",
+    "stem": "Stray dogs have bitten three children in your colony this month. Which is the best subject line for a letter to the editor?",
+    "options": [
+      "Subject: A letter to the editor",
+      "Subject: Problems in our area",
+      "Subject: Growing menace of stray dogs in Shastri Nagar",
+      "Subject: Dogs"
+    ],
+    "answer": "C",
+    "hint": "A subject line names the exact problem and the place.",
+    "model_answer": "**(c)** It names the problem *and* the place in one line. (a) says nothing, (b) is vague, (d) is a single word.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q09",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "job application",
+    "stem": "Which is the best opening sentence for a job application?",
+    "options": [
+      "I am in great need of a job, so please hire me.",
+      "With reference to your advertisement in The Hindu dated 3 January 2027, I wish to apply for the post of Lab Assistant.",
+      "Hope you are fine. I am writing for a job.",
+      "I have seen many advertisements and want a job in your company."
+    ],
+    "answer": "B",
+    "hint": "The first line names the advertisement, its date and the post.",
+    "model_answer": "**(b)** It gives the newspaper, the date and the post in one sentence. The others are pleading, informal or vague.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q10",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "bio-data",
+    "stem": "In a job application, where does *Encl.: Bio-data* go?",
+    "options": [
+      "Above the sender's address",
+      "In the subject line",
+      "Below the name, after the letter is closed",
+      "Inside the second paragraph"
+    ],
+    "answer": "C",
+    "hint": "Close the letter first, then list what is enclosed.",
+    "model_answer": "**(c)** Sign the letter, write *Encl.: Bio-data* below your name, then give the bio-data as a separate block.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q11",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "tone",
+    "stem": "Which sentence suits a letter to the editor about broken street lights?",
+    "options": [
+      "The useless officials are sleeping while we suffer!",
+      "I demand that the lights be fixed today or else.",
+      "Street lights on Station Road have not worked for three weeks, making the walk home unsafe after dark.",
+      "Everybody knows the lights are broken, so I need not explain."
+    ],
+    "answer": "C",
+    "hint": "Concerned and specific, never angry.",
+    "model_answer": "**(c)** It is specific (which road, how long, what risk) and calm. (a) and (b) are abusive or threatening; (d) gives no detail.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q12",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "editor letter",
+    "stem": "A letter to the editor is addressed to the editor, but its real audience is",
+    "options": [
+      "only the editor",
+      "the authorities and the public who read the newspaper",
+      "the writer's school principal",
+      "the printer of the newspaper"
+    ],
+    "answer": "B",
+    "hint": "Why do people write to a newspaper instead of the office itself?",
+    "model_answer": "**(b)** The editor prints the letter; the authorities and readers are the ones it is meant to move.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q13",
+    "chapter": "writing-letter",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "visual input",
+    "stem": "A letter question gives a small chart: road accidents involving teenage two-wheeler riders rose from 120 to 180 in a city in one year. What should you do with these figures?",
+    "options": [
+      "Ignore them; examiners only want opinions",
+      "Copy the whole chart into the letter",
+      "Use one or two figures as specifics in paragraph 2",
+      "Put them in the subject line"
+    ],
+    "answer": "C",
+    "hint": "Visual input = facts for your details paragraph.",
+    "model_answer": "**(c)** Use the figures as evidence in paragraph 2 (*accidents rose by half, from 120 to 180*). A chart is input, not something to copy.",
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q14",
+    "chapter": "writing-letter",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "formal register",
+    "stem": "Rewrite these three sentences from a student's letter to the editor in a formal register. (i) *The roads in our area are totally messed up.* (ii) *The officials don't care at all.* (iii) *Please fix this ASAP.*",
+    "hint": "Replace slang and blame with facts and polite requests.",
+    "model_answer": "*How much to write: three corrected sentences, one line each · 3 minutes*\n\n(i) The roads in our locality are <u>full of deep potholes</u> and are unsafe after rain.<br>(ii) <u>No repair work has been taken up</u> despite repeated complaints by residents.<br>(iii) <mark>I request the authorities to repair the roads at the earliest.</mark>\n\n:::tip Your answer must contain\n- no slang (*messed up*, *ASAP*)\n- blame turned into a fact\n- a polite request with *I request* or *at the earliest*\n:::\n\n**Marks are lost for:** keeping any slang, or attacking officials instead of stating facts.",
+    "scheme": [
+      {
+        "step": "(i) and (ii) formal, factual, no slang or blame",
+        "marks": 1
+      },
+      {
+        "step": "(iii) a polite request in formal words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q15",
+    "chapter": "writing-letter",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "subject + opening",
+    "stem": "Write the subject line and the opening sentence of a letter to the editor about loudspeakers playing late at night in Gandhi Nagar, Jaipur, during the board examinations.",
+    "hint": "Subject: problem + place. Opening: the esteemed-newspaper line + the issue.",
+    "model_answer": "*How much to write: two lines · 2 minutes*\n\nSubject: <u>Late-night loudspeakers in Gandhi Nagar during board examinations</u><br><mark>Through the columns of your esteemed newspaper, I wish to draw the attention of the authorities to the loudspeakers that play past midnight in Gandhi Nagar, Jaipur, while students prepare for their board examinations.</mark>\n\n:::tip Your answer must contain\n- a subject line naming the problem and the place\n- the standard opening line\n- who is affected (students preparing for boards)\n:::\n\n**Marks are lost for:** a vague subject (*Noise problem*) or an opening that does not say what the letter is about.",
+    "scheme": [
+      {
+        "step": "Subject line names the problem and the place",
+        "marks": 1
+      },
+      {
+        "step": "Opening sentence: standard line + the issue + who suffers",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q16",
+    "chapter": "writing-letter",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "details paragraph",
+    "stem": "Turn these notes into two or three sentences for paragraph 2 of a letter to the editor: *park, Sector 9 · swings broken 2 months · garbage dumped · children play on road · one child hurt last week*.",
+    "hint": "Full sentences with the place, the time and the effect.",
+    "model_answer": "*How much to write: two or three sentences, about 50 words · 4 minutes*\n\nThe only park in Sector 9 has been neglected <u>for the last two months</u>. Its swings are broken and garbage is dumped near the gate, so children now play on the road outside. <mark>Last week a child was hurt by a passing scooter.</mark>\n\n:::tip Your answer must contain\n- the place and how long\n- what is wrong (swings, garbage)\n- the effect, with the incident\n:::\n\n**Marks are lost for:** a list of notes with no sentences, or leaving out the injury that shows why it matters.",
+    "scheme": [
+      {
+        "step": "Notes turned into full sentences with place and time",
+        "marks": 1
+      },
+      {
+        "step": "Effect on children shown with the incident",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q17",
+    "chapter": "writing-letter",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "suitability paragraph",
+    "stem": "Write the second paragraph (suitability) of a job application for the post of Front Office Executive at a hotel, using these notes: *B.A. Tourism 2026 · six-month internship at a guest house reception · English, Hindi, Punjabi · calm with guests, computer billing*.",
+    "hint": "Qualification → experience → two strengths that fit the job.",
+    "model_answer": "*How much to write: three sentences, about 50 words · 4 minutes*\n\nI hold a <u>B.A. in Tourism (2026)</u> and have completed a <u>six-month internship at the reception of a guest house</u>, where I handled check-ins and computer billing. <mark>I speak English, Hindi and Punjabi and stay calm with guests, qualities that suit a hotel front office.</mark>\n\n:::tip Your answer must contain\n- qualification with year\n- experience in one line\n- two strengths tied to the post\n:::\n\n**Marks are lost for:** listing points without linking them to the job, or repeating the whole bio-data here.",
+    "scheme": [
+      {
+        "step": "Qualification and experience stated in full sentences",
+        "marks": 1
+      },
+      {
+        "step": "Two strengths linked to the post",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q18",
+    "chapter": "writing-letter",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "format errors",
+    "stem": "A student began a letter like this: *Dear Editor, / The Editor, The Tribune, Chandigarh / 12-1-27 / Subject: problem*. Point out four format errors.",
+    "hint": "Check the order, the salutation, the date and the subject.",
+    "model_answer": "*How much to write: four short points · 3 minutes*\n\n(i) The sender's address is missing at the top.<br>(ii) The <u>salutation comes first</u>; it should come after the subject, and it should be *Sir,* not *Dear Editor*.<br>(iii) The date should be written in full: <mark>12 January 2027</mark>.<br>(iv) The subject line is vague; it must name the problem and the place.\n\n:::tip Your answer must contain\n- missing sender's address\n- wrong salutation and its wrong place\n- date in full\n- vague subject\n:::\n\n**Marks are lost for:** naming fewer than four errors, or saying *Dear Editor* is fine.",
+    "scheme": [
+      {
+        "step": "Two errors correctly named and corrected",
+        "marks": 1
+      },
+      {
+        "step": "Two more errors correctly named and corrected",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q19",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "editor letter",
+    "stem": "You are Ishaan/Isha of 34, Gandhi Nagar, Jaipur. Loudspeakers at functions in your area play till late at night, and Class 10 and 12 students cannot study or sleep during the board examinations. Write a letter in 120–150 words to the editor of a national daily drawing attention to the problem and suggesting measures.",
+    "hint": "Shell with The Editor, paper, city. P1 esteemed-newspaper line. P2 how late, who suffers, health effects. P3 rule on timing, police action, residents' role.",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n34, Gandhi Nagar<br>Jaipur 302015<br>5 January 2027<br>The Editor<br>The Hindustan Times<br>New Delhi<br>Subject: Late-night loudspeakers in Gandhi Nagar during board examinations<br>Sir,\n\nThrough the columns of your esteemed newspaper, I wish to draw the attention of the authorities to the <u>loudspeakers that play till late at night</u> in Gandhi Nagar, Jaipur.\n\nAlmost every evening, music from wedding and party functions continues well past midnight. Hundreds of Class 10 and 12 students preparing for their board examinations cannot study or sleep. Lack of sleep leaves them tired, anxious and unable to concentrate, while the elderly and patients with heart problems also suffer from the constant noise.\n\n<mark>I request the police to enforce the rule that bans loudspeakers after 10 p.m.</mark> and to act on complaints at once. Organisers should keep the volume low, and residents' associations can remind families of the rule before every function.\n\nI hope the authorities will act before the examinations begin.\n\nYours sincerely,<br>Isha<br>(A concerned resident)\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city and *Sir,*\n- the issue with specifics: how late, where, who suffers\n- effects on study, sleep and health\n- suggestions and who should act\n- a polite close and the name\n:::\n\n**Marks are lost for:** an emotional outburst instead of facts, no suggestions, or *Dear Editor*.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: the issue with specifics (past midnight, students, elderly) and its effects",
+        "marks": 1
+      },
+      {
+        "step": "Content: suggestions (10 p.m. rule, police, organisers, residents) and hope for action",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q20",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "editor letter (visual input)",
+    "stem": "You are Manav/Mansi of 7, Model Town, Ludhiana. A local survey shows that road accidents involving teenage two-wheeler riders in the city rose from 120 to 180 in one year, and that 7 in 10 of the injured riders were not wearing helmets. Using this input, write a letter in 120–150 words to the editor of a newspaper on the need for road safety among teenagers.",
+    "hint": "Use the two figures in P2. P3: parents, schools, police, riders themselves.",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n7, Model Town<br>Ludhiana 141002<br>8 January 2027<br>The Editor<br>The Tribune<br>Chandigarh<br>Subject: Rising road accidents among teenage two-wheeler riders<br>Sir,\n\nThrough the columns of your esteemed newspaper, I wish to express my concern over the <u>rising number of road accidents</u> involving teenage two-wheeler riders in Ludhiana.\n\n<mark>A local survey shows that such accidents rose by half in one year, from 120 to 180.</mark> Worse, seven out of ten injured riders were not wearing helmets. Many of them are under-age riders who speed, carry two friends and use mobile phones while riding. A single fall without a helmet can cause a serious head injury that changes a young life for ever.\n\nParents must not hand over vehicles to children without a licence. Schools should hold road-safety talks, and the traffic police should check helmets near schools and colleges. Above all, young riders must remember that a helmet is a life-saver, not a burden.\n\nI hope this letter will help save young lives.\n\nYours sincerely,<br>Mansi\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city\n- both figures used as evidence (120 → 180; 7 in 10 without helmets)\n- causes in the riders' habits\n- suggestions for parents, schools, police and riders\n- a polite close\n:::\n\n**Marks are lost for:** copying the chart instead of using its figures, or giving no suggestions.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: the figures used as evidence and the causes (under-age riding, speed, phones, no helmet)",
+        "marks": 1
+      },
+      {
+        "step": "Content: suggestions for parents, schools, police and riders; closing hope",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q21",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "editor letter",
+    "stem": "You are Rohan/Rohini of 11, Lake Road, Bhopal. Although single-use plastic bags are banned, shopkeepers in your local vegetable market still hand them out, and the bags clog drains and are eaten by stray cattle. Write a letter in 120–150 words to the editor of a newspaper, highlighting the problem and suggesting steps to enforce the ban.",
+    "hint": "P2: where, what happens to the bags, harm to drains and animals. P3: checks and fines, cloth bags, shoppers' own habits.",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n11, Lake Road<br>Bhopal 462001<br>10 January 2027<br>The Editor<br>Dainik Bhaskar<br>Bhopal<br>Subject: Single-use plastic bags still in use in Lake Road market<br>Sir,\n\nThrough the columns of your esteemed newspaper, I wish to point out that the <u>ban on single-use plastic bags is being ignored</u> in the Lake Road vegetable market of Bhopal.\n\nAlmost every shopkeeper still hands out thin plastic bags, and shoppers accept them without a thought. These bags blow into the drains and choke them, so the street floods after even light rain. Stray cows eat the bags along with vegetable waste, and the plastic stays in their stomachs, slowly killing them.\n\n<mark>I request the municipal corporation to check shops regularly and fine those who break the ban.</mark> The market association could sell cheap cloth bags at every entrance. We shoppers, too, must carry our own bags.\n\nI hope the authorities will make the ban work in practice, not just on paper.\n\nYours sincerely,<br>Rohini\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city\n- where the ban is broken and by whom\n- harm to drains and to stray animals\n- enforcement steps and the shoppers' role\n- a polite close\n:::\n\n**Marks are lost for:** describing pollution in general with no place, or suggestions with no one named to act.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: where and how the ban is ignored; harm to drains and stray cattle",
+        "marks": 1
+      },
+      {
+        "step": "Content: enforcement (checks, fines), cloth bags, shoppers' own role; hope for action",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q22",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "editor letter",
+    "stem": "You are Dev/Diya of 5, Rajpur Road, Dehradun. Your town has only one small public library, which closes at 5 p.m. Write a letter in 120–150 words to the editor of a newspaper on the need for more public libraries and reading rooms that stay open in the evening.",
+    "hint": "P2: what is lacking now and who loses out (students without space at home, elders). P3: more libraries, evening hours, e-books, volunteers.",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n5, Rajpur Road<br>Dehradun 248001<br>12 January 2027<br>The Editor<br>The Times of India<br>Dehradun<br>Subject: Need for more public libraries in Dehradun<br>Sir,\n\nThrough the columns of your esteemed newspaper, I wish to highlight the <u>need for more public libraries</u> in Dehradun.\n\nOur town of several lakh people has only one small public library, and it closes at 5 p.m., before most students and working people are free. Many students live in crowded homes with no quiet corner to study, and they cannot afford private reading rooms. Elderly citizens, too, have lost a calm place to read newspapers and meet others.\n\n<mark>I request the municipal corporation to open a reading room in every ward and to keep libraries open till 9 p.m.</mark> Digital sections with free e-books and internet access would help students prepare for examinations. Retired teachers could volunteer to run reading clubs.\n\nA library is a quiet investment in a town's future. I hope the authorities will act soon.\n\nYours sincerely,<br>Diya\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city\n- what is lacking now (one library, early closing)\n- who loses out and why it matters\n- concrete suggestions and who should act\n- a polite close\n:::\n\n**Marks are lost for:** praising books in general instead of stating the town's problem, or an article-style title.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: the present lack (one library, closes at 5 p.m.) and who loses out",
+        "marks": 1
+      },
+      {
+        "step": "Content: suggestions (ward reading rooms, evening hours, e-books, volunteers); closing hope",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q23",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "job application",
+    "stem": "You are Neel/Nidhi Verma, 19, Civil Lines, Kanpur. CityCare Diagnostics, Mall Road, Kanpur, has advertised in The Times of India dated 2 January 2027 for a Laboratory Assistant with a science background. Write a letter of application in 120–150 words with your bio-data.",
+    "hint": "Covering letter: advert → suitability (B.Sc., DMLT, sample handling) → interview. Then BIO-DATA rows in order.",
+    "model_answer": "*How much to write: a covering letter of about 100 words plus a bio-data block · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n19, Civil Lines<br>Kanpur 208001<br>6 January 2027<br>The HR Manager<br>CityCare Diagnostics<br>Mall Road, Kanpur 208004<br>Subject: Application for the post of Laboratory Assistant<br>Sir/Madam,\n\n<mark>With reference to your advertisement in The Times of India dated 2 January 2027, I wish to apply for the post of Laboratory Assistant.</mark>\n\nI hold a B.Sc. in Chemistry and a <u>Diploma in Medical Laboratory Technology</u>. During a six-month training at a district hospital laboratory, I collected and labelled blood samples, prepared slides and kept records under supervision. I am careful with hygiene and safety rules and can work long shifts with accuracy.\n\nMy bio-data is enclosed. I shall be grateful for an opportunity to appear for an interview at your convenience.\n\nYours sincerely,<br>Nidhi Verma<br>Encl.: Bio-data\n\n**BIO-DATA**<br>Name: Nidhi Verma<br>Date of birth: 4 August 2005<br>Address: 19, Civil Lines, Kanpur 208001<br>Contact: 98xxxxxx21, nidhi.v@email.com<br>Qualifications: Class XII (CBSE, 2023, 88%); B.Sc. Chemistry (CSJM University, 2026, 74%); DMLT (2026)<br>Experience: Six-month laboratory training, District Hospital, Kanpur (2026)<br>Skills: sample collection and labelling, slide preparation, record keeping, MS Excel<br>Languages known: English, Hindi\n\n:::tip Your answer must contain\n- the shell with the HR Manager and a subject naming the post\n- advertisement, date and post in P1\n- qualification, training and two strengths that fit a laboratory\n- *Encl.: Bio-data* and the bio-data as a separate block\n- rows in order: name, DOB, address, contact, qualifications, experience, skills, languages\n:::\n\n**Marks are lost for:** putting the bio-data inside the letter, forgetting the advertisement's date, or a pleading tone.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name ; Encl. and a separate bio-data block",
+        "marks": 1
+      },
+      {
+        "step": "Content: advertisement reference; qualification, laboratory training, two strengths; interview request",
+        "marks": 1
+      },
+      {
+        "step": "Content: bio-data with name, DOB, address, contact, qualifications, experience, skills, languages",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q24",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "job application",
+    "stem": "You are Arnav/Aditi Rao, 8, Jayanagar, Bengaluru. Greenfield Public School, Whitefield, Bengaluru, has advertised in Deccan Herald dated 4 January 2027 for a Sports Coach (athletics and football). Write a letter of application in 120–150 words with your bio-data.",
+    "hint": "Covering letter: advert → B.P.Ed., state-level athlete, coaching experience → interview. Then BIO-DATA.",
+    "model_answer": "*How much to write: a covering letter of about 100 words plus a bio-data block · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n8, Jayanagar<br>Bengaluru 560011<br>7 January 2027<br>The Principal<br>Greenfield Public School<br>Whitefield, Bengaluru 560066<br>Subject: Application for the post of Sports Coach<br>Sir/Madam,\n\n<mark>With reference to your advertisement in Deccan Herald dated 4 January 2027, I wish to apply for the post of Sports Coach for athletics and football.</mark>\n\nI hold a <u>Bachelor of Physical Education (B.P.Ed.)</u> and have represented Karnataka in the 400-metre race. For the last year I have coached the junior football team of a local club, which reached the district final. I am trained in first aid and believe in safe, steady training that builds both fitness and team spirit.\n\nMy bio-data is enclosed. I shall be grateful for an opportunity to meet you and demonstrate a training session.\n\nYours sincerely,<br>Aditi Rao<br>Encl.: Bio-data\n\n**BIO-DATA**<br>Name: Aditi Rao<br>Date of birth: 19 May 2003<br>Address: 8, Jayanagar, Bengaluru 560011<br>Contact: 97xxxxxx08, aditi.rao@email.com<br>Qualifications: Class XII (CBSE, 2021, 82%); B.P.Ed. (Bangalore University, 2025)<br>Achievements: State-level 400 m runner (2022, 2023)<br>Experience: Junior football coach, Jayanagar Sports Club (2025–26)<br>Skills: athletics and football coaching, first aid certificate<br>Languages known: English, Kannada, Hindi\n\n:::tip Your answer must contain\n- the shell with the Principal and a subject naming the post\n- advertisement, date and post in P1\n- qualification, playing record, coaching experience, first aid\n- *Encl.: Bio-data* and the bio-data block\n- rows in order\n:::\n\n**Marks are lost for:** a long life story instead of points that fit the job, or no bio-data.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name ; Encl. and a separate bio-data block",
+        "marks": 1
+      },
+      {
+        "step": "Content: advertisement reference; B.P.Ed., state record, coaching result, first aid; interview request",
+        "marks": 1
+      },
+      {
+        "step": "Content: bio-data with all rows in order",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
+  },
+  {
+    "id": "eng-wl-q25",
+    "chapter": "writing-letter",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "editor letter",
+    "stem": "You are Kunal/Kritika of 22, Salt Lake, Kolkata. Many school students in your city now spend four to five hours a day on short videos, and teachers report falling attention and late-night sleep. Write a letter in 120–150 words to the editor of a newspaper, sharing your concern and suggesting what families and schools can do.",
+    "hint": "P2: how many hours, effects on attention, sleep, eyes, family time. P3: screen-free hours, school activities, parents as examples.",
+    "model_answer": "*How much to write: 120–150 words in the body, three paragraphs · 12 minutes (2 to plan, 9 to write, 1 to check)*\n\n22, Salt Lake<br>Kolkata 700091<br>14 January 2027<br>The Editor<br>The Telegraph<br>Kolkata<br>Subject: Growing addiction to short videos among school students<br>Sir,\n\nThrough the columns of your esteemed newspaper, I wish to express my concern about the <u>growing addiction to short videos</u> among school students in Kolkata.\n\nMany students now spend four to five hours a day scrolling through clips of a few seconds each. Teachers report that students cannot concentrate on a single page for long. Scrolling past midnight cuts their sleep, which leaves them tired in class and harms their eyes and mood. Families sit together, yet each member stares at a separate screen.\n\n<mark>Families can fix screen-free hours, especially the hour before bed and at meals.</mark> Schools can offer more sports, reading and hobby clubs so that students find real interests. Parents, too, must set an example by putting their own phones away.\n\nI hope this letter will start a conversation in every home.\n\nYours sincerely,<br>Kritika\n\n:::tip Your answer must contain\n- the shell with The Editor, paper, city\n- the issue with a number (four to five hours a day)\n- effects on attention, sleep, eyes and family time\n- suggestions for families, schools and parents\n- a polite close\n:::\n\n**Marks are lost for:** writing an article with a title and by-line, or giving no suggestions.",
+    "scheme": [
+      {
+        "step": "Format: sender's address, date, receiver, subject, salutation, close, name",
+        "marks": 1
+      },
+      {
+        "step": "Content: the issue with numbers and its effects (attention, sleep, eyes, family)",
+        "marks": 1
+      },
+      {
+        "step": "Content: suggestions for families, schools and parents; closing hope",
+        "marks": 1
+      },
+      {
+        "step": "Organisation: purpose → details → action, linked paragraphs, formal register",
+        "marks": 1
+      },
+      {
+        "step": "Accuracy: grammar, spelling, 120–150 words",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task, invented for practice)"
   }
 ]

@@ -1,6 +1,6 @@
 # Formal letters — editor, complaint, job application
 
-The 5-mark letter is the one Section B question where *what you say* matters as much as *how it looks*. The shell is fixed and worth 1 mark; the two body marks come from covering the points the question asks for; the last two come from clear, formal English. The 2026–27 paper asks for one formal letter of **120–150 words** with an internal choice, usually between a **letter to the editor**, a **letter of complaint / enquiry / placing an order**, and a **job application with bio-data**. Learn one shell, three bodies.
+The 5-mark letter is the one Section B question where *what you say* matters as much as *how it looks*. The shell is fixed and worth 1 mark; the two body marks come from covering the points the question asks for; the last two come from clear, formal English. The 2026–27 syllabus names two kinds for this 5-mark question (**120–150 words**, one of two to choose): a **letter to the editor** and a **job application with bio-data or résumé**, often built on a short verbal or visual input (a news item, a chart, an advertisement). The letter of complaint below is extra practice of the same shell and is not named in the current syllabus. Learn one shell, two main bodies.
 
 ## The shell every formal letter shares
 
@@ -103,6 +103,8 @@ The receiver is *The Editor, [newspaper], [city]*; the salutation is simply *Sir
 
 ## Letter of complaint
 
+*Extra practice: the 2026–27 syllabus names only the editor letter and the job application, but complaint letters train the same moves (specific details, one clear request).*
+
 Written to a shop, company, service provider or office about a defective product, poor service, a billing error or a delayed delivery. Keep it **firm and polite**: facts, not anger.
 
 Paragraph 2 must have the **transaction details**: what, when (date), where, order/bill number, price if given. Then what exactly is wrong (the product stopped working, the wrong model was delivered, the service was not provided) and the inconvenience caused. Paragraph 3 asks for a specific remedy — replacement, repair, refund — **within a time frame** (within a week / at the earliest), and may mention that you are enclosing a copy of the bill.
@@ -127,13 +129,13 @@ Write the letter fully, close it, then write "Encl.: Bio-data" and give the bio-
 
 ```ng-compare
 id: editor-complaint-application
-title: Three letters, one shell
-cols: To the editor | Complaint | Job application
-row: Receiver | The Editor, newspaper, city | The Manager, shop/company | The HR Manager / Principal
-row: Salutation | Sir, | Sir/Madam, | Sir/Madam,
-row: P1 opens with | Through the columns of your esteemed newspaper… | I am writing to express my dissatisfaction with… | With reference to your advertisement in … dated …
-row: P2 carries | problem with specifics, who suffers, causes | item, date, bill no., defect, inconvenience | qualification, experience, two strengths
-row: P3 asks for | authorities to act; prompt action | one remedy within a time frame; bill enclosed | interview; bio-data enclosed
+title: Two letters, one shell
+cols: To the editor | Job application
+row: Receiver | The Editor, newspaper, city | The HR Manager / Principal
+row: Salutation | Sir, | Sir/Madam,
+row: P1 opens with | Through the columns of your esteemed newspaper… | With reference to your advertisement in … dated …
+row: P2 carries | problem with specifics, who suffers, causes | qualification, experience, two strengths
+row: P3 asks for | authorities to act; prompt action | interview; bio-data enclosed
 ```
 
 ```ng-fill
@@ -155,8 +157,9 @@ row: Languages known | English, Hindi, Marathi
 ## How the 5 marks are given
 
 - **Format — 1 mark:** address, date, receiver, subject, salutation, close, name — in order, left-aligned.
-- **Content — 2 marks:** the specific points the question asks for are covered, in the right paragraph, with details.
-- **Expression — 2 marks:** grammar, spelling, sentence variety, formal register, coherence, within 120–150 words.
+- **Content — 2 marks:** the specific points the question asks for are covered, in the right paragraph, with details (and the figures of a visual input used as evidence).
+- **Organisation of ideas — 1 mark:** purpose → details → action, paragraphs that follow on, formal register.
+- **Accuracy — 1 mark:** grammar and spelling, within 120–150 words.
 
 Spend about 10 minutes. Underline the points in the question, write them as a margin list, then write the three paragraphs around them. Read once for tone (no slang, no anger, no "I want") and for the word count.
 
@@ -181,4 +184,4 @@ row: Content | [[2]] | [[the question's points, in the right paragraph, with spe
 row: Expression | [[2]] | register, cohesion, grammar, 120–150 words
 ```
 
-**In one breath:** format 1, content 2, expression 2 — the margin list of the question's points, then three paragraphs, is the whole method.
+**In one breath:** format 1, content 2, expression 2 (organisation 1 + accuracy 1) — the margin list of the question's points, then three paragraphs, is the whole method.

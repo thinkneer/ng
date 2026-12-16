@@ -99,6 +99,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 12 English Core writing-letter bank (Priority): **check the current syllabus wording before writing a bank.** The 2026–27 syllabus names only the editor letter and the job application with bio-data (and verbal/visual input); our notes still pushed complaint/enquiry/order as board favourites. Fixed the intro, Must know stars and compare table; complaint kept as labelled extra practice.
+- The official split is Format 1 · Organisation 1 · Content 2 · Accuracy 1; writing schemes now use exactly those steps, so the Mark-yourself ticks match what examiners check.
+- Visual input is a skill of its own: one MCQ on *what to do with the chart's figures* and one full editor letter that uses two figures as evidence in P2 cover it.
+- Job letters: count the covering letter (~100 words) and let the bio-data carry the rest; teach the suitability paragraph and *Encl.* placement as separate 2-mark and MCQ items so students practise the parts that lose marks.
 - 2026-12-16 · Class 9 Hindi ch-10 भारति, जय, विजयकरे! (ihga110 from Drive, 10 pages, a 14-line song on page 2): a **very short poem** works as one section per body part of the image (संबोधन, चरण, वसन-हार, मुकुट-ओंकार), then a whole-picture section and sections for भाव, craft, metre, science, grammar and writing; 13 sections were enough.
 - The hinge picture was the poem's own order: it describes Bharat feet → crown, which is exactly south → north on the map. Ask of every descriptive poem *in what order does the eye move?* and draw that order with an arrow; the figure then answers "प्राकृतिक सौंदर्य का वर्णन" by itself.
 - Count the metre even when the book doesn't ask: this song turned out to be 12 matras a line (one line 11, so say "ज़्यादातर"). Pick the clean lines for the notes and check conjunct rules (श before स्य = 2).

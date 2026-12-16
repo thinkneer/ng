@@ -38,7 +38,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] english-core reading-unseen (3 → 25 Qs)
 - [x] english-core writing-article-report (6 → 25 Qs)
 - [x] english-core writing-invitation (6 → 25 Qs)
-- [ ] english-core writing-letter (6 Qs)
+- [x] english-core writing-letter (6 → 25 Qs)
 - [ ] english-core: other chapters under 10 questions (writing-notice 6, then the 8-question texts), one per run, lowest first
 
 ## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
@@ -84,7 +84,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- Class 12 english-core writing-letter · 2026-12-16 04:30 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -290,3 +289,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-16 01:54 UTC · Class 9 · hindi ch-08 पद (रैदास) · first poem chapter: 13 sections, पाँच जोड़ियाँ figure + science section (सुहागा/borax numerical, wick, chakor myth), 25 questions, 10 cards, 23 new dictionary entries (+4 hindi senses), 3 videos (2 for all, 1 admin-only), 0 X cards (nothing credible), 3 timeline events, recipe ihga108 (page 4, verse) · backfill: none left in Class 9 · next: Class 9 hindi ch-09 राम-लक्ष्मण-परशुराम संवाद
 - 2026-12-16 03:45 UTC · Class 9 · hindi ch-09 राम-लक्ष्मण-परशुराम संवाद (ihga109 from Drive) · new chapter in Hindi: 16 sections, "एक सभा, सात मन" figure (6 pins) + ng-draw, matra-counting section (chaupai 16, doha 13 + 11), "आधा पल, एक कल्प" numerical + Eagleman 2007 side note, विनय या तर्क compare + analysis steps, 25 questions, 10 cards, 16 new dictionary entries (+ hindi sense on awadhi, 31 links), 3 timeline events, 3 videos for all (2 NCERT OFFICIAL from the book's list, SciShow), 0 admin-only, 0 X (none credible), recipe ihga109 pages 2–3 verse · backfill: none left in Class 9 · next: Class 9 hindi ch-10 भारति, जय, विजयकरे!
 - 2026-12-16 05:00 UTC · Class 9 · hindi ch-10 भारति, जय, विजयकरे! (Nirala) · new chapter: 13 sections, "भारत का रूप" feet-to-crown figure (8 pins) + ng-draw, 12-matra metre and rhyme clusters, golden-crop and glacier-retreat science + 2 numericals, sandhi in the compounds, 25 questions, 11 cards, 20 new dictionary entries (31 links), 2 videos for all (I&B Nirala film, Mongabay glaciers), 0 X, 3 timeline events, recipe ihga110 (page 2, verse) · backfill: none left (every Class 9 Maths/Science/SST chapter has videos) · next: hindi ch-11 झाँसी की रानी
+- 2026-12-16 05:40 UTC · Class 12 · Priority: english-core writing-letter question bank (writing skill; no NCERT chapter) · 6 → 25 Qs: 7 MCQs (word limit, subject line, job opening, Encl. placement, tone, real audience, visual-input figures), 5 two-mark script-style items (formal register, subject + opening, notes → P2, suitability paragraph, four format errors), 7 five-mark letters (editor: late-night loudspeakers, teen two-wheeler accidents from a chart, plastic-ban market, public libraries, short-video addiction; job: laboratory assistant, school sports coach, both with bio-data); schemes on the official split format 1 · content 2 · organisation 1 · accuracy 1; old q03–q06 script-style, q01–q02 hints · notes/Must know corrected to the 2026–27 syllabus (editor + job application only; complaint = extra practice); 3 card backs, a bio-data card label and a 4-column compare table fixed · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-notice (6 Qs)

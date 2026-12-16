@@ -5,7 +5,7 @@ Sender's address · Date · Receiver's designation and address · Subject · Sal
 :::
 
 :::formula Letter — marks split (5)
-Format 1 · Content 2 (points asked, in the right paragraph, specific) · Expression 2 (grammar, register, coherence, 120–150 words)
+Format 1 · Content 2 (points asked, in the right paragraph, specific) · Expression 2 = organisation 1 (register, coherence) + accuracy 1 (grammar, spelling, 120–150 words)
 :::
 
 :::formula Editor letter — value points
