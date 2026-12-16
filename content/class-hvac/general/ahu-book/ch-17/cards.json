@@ -1,0 +1,90 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: measure before you mend",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">compare a reading</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">with design first</text></svg>",
+  "back": "Most wasted site days start with a guess. Change nothing until a reading has been compared with the design value.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: split the problem",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">air · water</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">controls · power</text></svg>",
+  "back": "One reading at the right place halves the search.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: one gauge can lie",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">survey every</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">section</text></svg>",
+  "back": "A single good reading does not clear a unit. Faults hide in the section nobody measures.",
+  "stars": 3
+ },
+ {
+  "id": "method",
+  "kind": "process",
+  "title": "From complaint to fix",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"fault method\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"22\" fill=\"currentColor\" stroke=\"none\">symptom → measure</text><text x=\"15\" y=\"43\" fill=\"currentColor\" stroke=\"none\">→ compare → split</text><text x=\"15\" y=\"64\" fill=\"currentColor\" stroke=\"none\">→ cheapest check</text><text x=\"15\" y=\"85\" fill=\"currentColor\" stroke=\"none\">→ fix → re-measure → log</text></svg>",
+  "back": "Symptom → measure → compare with design → split → cheapest check → fix, re-measure, log.",
+  "stars": 3
+ },
+ {
+  "id": "water",
+  "kind": "compare",
+  "title": "Where is the water?",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"water faults\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"24\" fill=\"currentColor\" stroke=\"none\">after coil: velocity, fins</text><text x=\"15\" y=\"44\" fill=\"currentColor\" stroke=\"none\">at drain: trap, blockage</text><text x=\"15\" y=\"64\" fill=\"currentColor\" stroke=\"none\">outside casing: bridges, seals</text></svg>",
+  "back": "Water past the coil, water at the drain and sweating outside have three different families of cause.",
+  "stars": 3
+ },
+ {
+  "id": "load",
+  "kind": "formula",
+  "title": "Coil load from the air side",
+  "tex": "\\dot Q=\\dot m_a(h_{on}-h_{off})",
+  "legend": [
+   "ṁ = kg/s",
+   "h = kJ/kg"
+  ],
+  "back": "Project by day ≈ 213 kW. Valve wide open and load far below? The coil or its water is the limit.",
+  "stars": 3
+ },
+ {
+  "id": "split",
+  "kind": "compare",
+  "title": "Warm rooms: air or water?",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"split\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"24\" fill=\"currentColor\" stroke=\"none\">small water rise → air side</text><text x=\"15\" y=\"44\" fill=\"currentColor\" stroke=\"none\">warm or little water → water side</text><text x=\"15\" y=\"64\" fill=\"currentColor\" stroke=\"none\">off-coil right → beyond AHU</text></svg>",
+  "back": "Two readings with the valve open: off-coil air and the chilled water's temperature rise.",
+  "stars": 3
+ },
+ {
+  "id": "bpf",
+  "kind": "formula",
+  "title": "Blade-pass frequency",
+  "tex": "f_{bp}=\\dfrac{z\\,n}{60}",
+  "legend": [
+   "z = blades",
+   "n = rpm"
+  ],
+  "back": "A steady tone from a fan. 9 blades at 1450 rpm ≈ 218 Hz.",
+  "stars": 2
+ },
+ {
+  "id": "survey",
+  "kind": "process",
+  "title": "The pressure survey",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"survey bars\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><rect x=\"10\" y=\"46\" width=\"36\" height=\"24\" class=\"u\"/><rect x=\"60\" y=\"44\" width=\"36\" height=\"26\" class=\"u\"/><rect x=\"110\" y=\"37\" width=\"36\" height=\"33\" class=\"u\"/><rect x=\"160\" y=\"62\" width=\"36\" height=\"8\" class=\"u\"/><text x=\"10\" y=\"92\" fill=\"currentColor\" stroke=\"none\">filters wheel coil silencer</text></svg>",
+  "back": "Read the drop across every section. Low filters with high wheel and coil = dust going round the filters.",
+  "stars": 3
+ },
+ {
+  "id": "controls",
+  "kind": "mnemonic",
+  "title": "Sensor, sequence, setting, software",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"control check order\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"24\" fill=\"currentColor\" stroke=\"none\">1 sensor</text><text x=\"15\" y=\"44\" fill=\"currentColor\" stroke=\"none\">2 sequence</text><text x=\"15\" y=\"64\" fill=\"currentColor\" stroke=\"none\">3 setting</text><text x=\"15\" y=\"84\" fill=\"currentColor\" stroke=\"none\">4 software</text></svg>",
+  "back": "Check in that order before blaming the controller.",
+  "stars": 2
+ }
+]

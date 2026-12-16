@@ -7079,6 +7079,35 @@
    "card": true
   }
  ],
+ "ahu-book/ch-17": [
+  {
+   "id": "ch17-measure-first",
+   "title": "The site rule",
+   "trick": "**Measure before you mend**",
+   "meaning": [
+    "no part is changed, and no setting touched, until a reading has been compared with the design value."
+   ],
+   "prompt": "What is the first rule of AHU fault-finding?"
+  },
+  {
+   "id": "ch17-words-first",
+   "title": "Before blaming the controller",
+   "trick": "**Sensor, sequence, setting, then software**",
+   "meaning": [
+    "check the sensor's reading, the written sequence, the set points and tuning, and only then the program."
+   ],
+   "prompt": "In what order do you check a control fault?"
+  },
+  {
+   "id": "controls",
+   "title": "Sensor, sequence, setting, software",
+   "trick": "Sensor, sequence, setting, software",
+   "meaning": [
+    "Check in that order before blaming the controller."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",
