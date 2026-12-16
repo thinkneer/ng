@@ -99,6 +99,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 9 Hindi ch-10 भारति, जय, विजयकरे! (ihga110 from Drive, 10 pages, a 14-line song on page 2): a **very short poem** works as one section per body part of the image (संबोधन, चरण, वसन-हार, मुकुट-ओंकार), then a whole-picture section and sections for भाव, craft, metre, science, grammar and writing; 13 sections were enough.
+- The hinge picture was the poem's own order: it describes Bharat feet → crown, which is exactly south → north on the map. Ask of every descriptive poem *in what order does the eye move?* and draw that order with an arrow; the figure then answers "प्राकृतिक सौंदर्य का वर्णन" by itself.
+- Count the metre even when the book doesn't ask: this song turned out to be 12 matras a line (one line 11, so say "ज़्यादातर"). Pick the clean lines for the notes and check conjunct rules (श before स्य = 2).
+- Compounds in Sanskritised poems often hide a sandhi too (गर्जितोर्मि, ज्योतिर्जल): teaching both side by side makes "सन्धि मिलाती ध्वनि, समास मिलाता अर्थ" click.
+- Link budget: the first draft had 44 dictionary links; grammar terms already linked in earlier chapters are the first to unlink. For a poem whose US copyright is unclear (published 1936), keep quotes to phrases and set great lines `full_line: false`.
 - 2026-12-16 · Class 9 Hindi ch-09 राम-लक्ष्मण-परशुराम संवाद (ihga109 from Drive, 13 pages, poem on pages 2–3): an **epic dialogue excerpt** works as one section per speaker's turn (arrival, outburst, Ram, Lakshman, what follows), then sections for the book's भाव-पहचान table, the विनय-या-तर्क debate, craft, metre, language and writing.
 - The hinge picture was the book's own emotions table turned into a hub: the broken bow in the centre and seven minds around it, bhaav in gold. Whenever a book gives a "who felt what" table, draw it as one picture with a pin per character and a *reason* on every pin.
 - Metre is teachable and checkable: count matras of the book's own lines by hand (हृदयँ = 3, श्री = 2) before writing them; choose lines that give clean 16 and 13 + 11 (some lines need reading-convention shortening: avoid those).
