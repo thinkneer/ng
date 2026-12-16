@@ -15,23 +15,28 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Poet:** John Keats, Romantic poet; lines from the opening of Endymion (1818).
+- **Poet and source:** John Keats, Romantic poet; lines from the opening of Endymion (1818).
 - **Opening claim:** a thing of beauty is a joy for ever.
 - **Why for ever:** its loveliness increases; it never passes into nothingness.
 - **Gifts of beauty:** a quiet bower, sleep full of sweet dreams, health, quiet breathing.
-- **Bower:** a shady shelter in a garden — beauty as refuge.
-- **Flowery band:** garland we weave each morning that binds us to the earth (metaphor: beauty ties us to life).
+- **Bower as an image:** a shady shelter in a garden — beauty as refuge.
+- **Flowery band:** a garland woven daily; beauty ties us to life (metaphor).
 - **What we live despite:** despondence, inhuman dearth of noble natures, gloomy days, unhealthy and over-darkened ways.
-- **Pall:** cloth over a coffin — metaphor for gloom that beauty removes from our dark spirits.
+- **Pall as a metaphor:** cloth over a coffin — metaphor for gloom that beauty removes from our dark spirits.
 - **Things of beauty — nature:** sun, moon, trees old and young, daffodils, clear rills, musk-rose blooms in the forest brake.
 - **Shady boon for simple sheep:** trees sheltering the humble.
 - **Cooling covert:** streams making a cool shelter against the hot season.
+- **Forest brake:** a thick mass of ferns where the musk-roses bloom.
+- **On every morrow:** every new day; we weave the flowery band daily.
 - **Things of beauty — human:** grandeur of the dooms imagined for the mighty dead; lovely tales heard or read.
 - **Mighty dead:** heroes of the past whose noble deaths we imagine with awe.
 - **Endless fountain:** beauty as immortal drink pouring from heaven's brink — inexhaustible, divine.
-- **Form:** rhymed (heroic) couplets, iambic pentameter, enjambment.
-- **Devices:** metaphor, imagery, alliteration, antithesis, inversion.
-- **Themes:** permanence of beauty, consolation, nature, Romantic faith in beauty.
+- **Form of the poem:** rhymed (heroic) couplets, iambic pentameter, enjambment.
+- **Balance in the lines:** parallel phrases with repeated 'of' pile up the sufferings.
+- **Keats before poetry:** he trained to be a surgeon.
+- **Endymion's legend:** a shepherd on Mount Latmos who sees Cynthia, the Moon Goddess.
+- **Devices Keats uses:** metaphor, imagery, alliteration, antithesis, inversion.
+- **Main themes:** permanence of beauty, consolation, nature, Romantic faith in beauty.
 
 ## Key formulas
 

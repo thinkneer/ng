@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "metaphor",
     "stem": "In the poem, the 'pall' that beauty moves away stands for",
-    "options": ["a garden shelter", "the gloom and despair that darken our spirits", "the heat of summer", "the shade of trees"],
+    "options": [
+      "a garden shelter",
+      "the gloom and despair that darken our spirits",
+      "the heat of summer",
+      "the shade of trees"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** A pall is the cloth over a coffin; here it is the death-like gloom over our spirits."
+    "model_answer": "**(b)** A pall is the cloth over a coffin; here it is the death-like gloom over our spirits.",
+    "hint": "What is spread over a coffin?"
   },
   {
     "id": "eng-poem-03-q02",
@@ -21,9 +27,15 @@
     "label": "SQP-style",
     "topic": "form",
     "stem": "The poem is written in",
-    "options": ["free verse", "rhymed couplets", "a sonnet form", "blank verse"],
+    "options": [
+      "free verse",
+      "rhymed couplets",
+      "a sonnet form",
+      "blank verse"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** Keats uses rhymed (heroic) couplets in iambic pentameter with run-on lines."
+    "model_answer": "**(b)** Rhymed couplets (aa bb cc …): forever/never, keep/sleep, in iambic pentameter with run-on lines.",
+    "hint": "Listen to the line endings: forever/never, keep/sleep."
   },
   {
     "id": "eng-poem-03-q03",
@@ -41,46 +53,82 @@
         "stem": "What does the 'flowery band' stand for?",
         "marks": 1,
         "model_answer": "The beautiful things we gather daily that keep us attached to life on earth.",
-        "scheme": [{ "step": "Beauty that binds us to life / earth", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Beauty that binds us to life / earth",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "'Dearth of noble natures' means (A) death of nobles (B) shortage of good, noble people (C) an abundance of heroes (D) poverty of the rich",
         "marks": 1,
-        "options": ["death of nobles", "shortage of good, noble people", "an abundance of heroes", "poverty of the rich"],
+        "options": [
+          "death of nobles",
+          "shortage of good, noble people",
+          "an abundance of heroes",
+          "poverty of the rich"
+        ],
         "answer": "B",
         "model_answer": "(B) Dearth = scarcity; there are too few noble people.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "Name two other causes of human suffering listed in these lines.",
         "marks": 1,
         "model_answer": "Despondence (hopelessness) and gloomy days / the unhealthy, over-darkened ways of our search for happiness.",
-        "scheme": [{ "step": "Any two: despondence, gloomy days, over-darkened ways", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Any two: despondence, gloomy days, over-darkened ways",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "What figure of speech is the 'pall'?",
         "marks": 1,
         "model_answer": "Metaphor — gloom compared to a funeral cloth over the spirit.",
-        "scheme": [{ "step": "Metaphor", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Metaphor",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "What does 'some shape of beauty' suggest?",
         "marks": 1,
         "model_answer": "That beauty in any form — a flower, a stream, a tale — is enough to lift the gloom.",
-        "scheme": [{ "step": "Any form of beauty suffices", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Any form of beauty suffices",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What is the tone of these lines?",
         "marks": 1,
         "model_answer": "Honest about suffering yet consoling and hopeful.",
-        "scheme": [{ "step": "Consoling / hopeful despite acknowledging gloom", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Consoling / hopeful despite acknowledging gloom",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** The <u>beautiful things we gather each day</u> that <mark>keep us attached to life on earth</mark>.\n\n**(b)** (B) a <u>shortage of good, noble people</u>; dearth means scarcity.\n\n**(c)** <u>Despondence</u> and <u>gloomy days</u> (or the unhealthy, over-darkened ways of our search).\n\n**(d)** A <u>metaphor</u>: gloom is a funeral cloth over the spirit.\n\n**(e)** Beauty in <u>any form</u>, a flower, a stream or a tale, is enough to lift the gloom.\n\n**(f)** <u>Honest about suffering, yet consoling and hopeful</u>.\n\n:::tip Your answer must contain\n- band = beauty tying us to life\n- option letter B\n- two causes from the lines\n- metaphor named and explained\n- any form of beauty\n- a two-sided tone\n:::\n\n**Marks are lost for:** calling the pall a cloud or a curtain; it is a coffin cloth."
   },
   {
     "id": "eng-poem-03-q04",
@@ -92,10 +140,16 @@
     "topic": "joy for ever",
     "stem": "How does Keats justify his claim that a thing of beauty is a joy for ever? (40–50 words)",
     "hint": "Loveliness increases; never passes into nothingness; bower, sleep, health; endless fountain.",
-    "model_answer": "Keats argues that the loveliness of a beautiful thing increases each time we return to it, and that it never passes into nothingness, because the joy it gives stays and grows in the mind. Beauty gives us a quiet shelter, sweet sleep, health and calm breathing, and it flows from an endless, heavenly fountain.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nKeats says the <u>loveliness of a beautiful thing increases</u> each time we return to it, and it <mark>never passes into nothingness</mark>, because its joy stays and grows in the mind. It keeps a <u>quiet bower</u> for us and gives sweet sleep, health and quiet breathing.\n\n:::tip Your answer must contain\n- loveliness increases; never passes into nothingness\n- gifts: bower, sleep, health\n:::\n\n**Marks are lost for:** saying the beautiful object itself never fades; it is the joy that lasts.",
     "scheme": [
-      { "step": "Loveliness increases; never passes into nothingness", "marks": 1 },
-      { "step": "Gifts of beauty (bower, sleep, health) / endless fountain", "marks": 1 }
+      {
+        "step": "Loveliness increases; never passes into nothingness",
+        "marks": 1
+      },
+      {
+        "step": "Gifts of beauty (bower, sleep, health) / endless fountain",
+        "marks": 1
+      }
     ]
   },
   {
@@ -108,10 +162,16 @@
     "topic": "catalogue",
     "stem": "What things of beauty does Keats mention, and what do they have in common? (40–50 words)",
     "hint": "Nature list + mighty dead + tales; common: shelter, refreshment, inspiration.",
-    "model_answer": "Keats names the sun and moon, old and young trees sheltering simple sheep, daffodils in their green world, clear streams making a cool shelter against the heat, and musk-roses in the forest thicket; he adds the noble deaths of the mighty dead and all lovely tales. Each gives shelter, refreshment or inspiration, lifting the gloom of life.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nKeats names the <u>sun and moon</u>, trees giving shade to simple sheep, <u>daffodils</u>, clear rills, <u>musk-roses</u> in the forest brake, the grandeur of the <u>mighty dead</u> and lovely tales. <mark>Each gives shelter, coolness, refreshment or inspiration</mark>, and so lifts the gloom of life.\n\n:::tip Your answer must contain\n- four from nature plus the mighty dead or tales\n- what they share: shelter, refreshment, inspiration\n:::\n\n**Marks are lost for:** a bare list with nothing on what the things share.",
     "scheme": [
-      { "step": "At least four natural items plus the mighty dead / tales", "marks": 1 },
-      { "step": "Common quality: shelter, coolness, refreshment, inspiration", "marks": 1 }
+      {
+        "step": "At least four natural items plus the mighty dead / tales",
+        "marks": 1
+      },
+      {
+        "step": "Common quality: shelter, coolness, refreshment, inspiration",
+        "marks": 1
+      }
     ]
   },
   {
@@ -124,10 +184,16 @@
     "topic": "fountain",
     "stem": "Explain the image of the 'endless fountain of immortal drink' with which the poem ends. (40–50 words)",
     "hint": "Beauty = divine nectar; inexhaustible; from heaven; answers 'for ever'.",
-    "model_answer": "Keats sums up all beautiful things as an endless fountain pouring immortal drink from the edge of heaven. Beauty is like divine nectar: it comes from a heavenly source, it never runs dry, and it gives those who drink it a kind of immortality. The image explains why beauty's joy lasts for ever.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nKeats sums up all beautiful things as an <u>endless fountain of immortal drink</u> pouring from the edge of heaven. Beauty is like <u>divine nectar</u>: it comes from a heavenly source and never runs dry. <mark>That is why its joy lasts for ever</mark>, as the first line claims.\n\n:::tip Your answer must contain\n- heavenly, inexhaustible nectar\n- link back to 'joy for ever'\n:::\n\n**Marks are lost for:** reading the fountain as a real fountain in a garden.",
     "scheme": [
-      { "step": "Beauty as heavenly, inexhaustible nectar", "marks": 1 },
-      { "step": "Gives lasting/immortal joy; links back to the opening claim", "marks": 1 }
+      {
+        "step": "Beauty as heavenly, inexhaustible nectar",
+        "marks": 1
+      },
+      {
+        "step": "Gives lasting/immortal joy; links back to the opening claim",
+        "marks": 1
+      }
     ]
   },
   {
@@ -140,12 +206,24 @@
     "topic": "concept of beauty",
     "stem": "What is Keats's concept of beauty as expressed in 'A Thing of Beauty'? How does beauty help humanity? (120–150 words)",
     "hint": "Permanence → gifts → suffering and the flowery band / pall → catalogue → human beauty → fountain.",
-    "model_answer": "For Keats beauty is not a passing pleasure but a permanent possession. A thing of beauty is a joy for ever: its loveliness increases each time we return to it and it never passes into nothingness. It gives us a quiet bower, sleep full of sweet dreams, health and calm breathing.\n\nBeauty matters because life is dark. Keats lists despondence, the shortage of noble people, gloomy days and the unhealthy, over-darkened ways in which we seek happiness. Against these, we weave each morning a flowery band of beautiful things that binds us to the earth and keeps us wanting to live; some shape of beauty always lifts the pall of gloom from our spirits.\n\nHis examples are mostly from nature — the sun and moon, sheltering trees, daffodils, cool streams, musk-roses — but he adds the noble deaths of the mighty dead and the lovely tales we read. All of them pour down on us like an endless fountain of immortal drink from heaven: beauty is divine, inexhaustible and life-giving.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nFor Keats beauty is <u>a permanent possession</u>, not a passing pleasure. A thing of beauty is a joy for ever: its loveliness increases each time we return to it and it never passes into nothingness. It keeps a quiet bower for us and gives sweet dreams, health and calm breathing.\n\nBeauty matters because life is dark. Keats lists <u>despondence, the dearth of noble natures, gloomy days</u> and the unhealthy ways in which we seek happiness. Against these we weave, every day, a <u>flowery band</u> that binds us to the earth, and <mark>some shape of beauty always lifts the pall from our dark spirits</mark>.\n\nHis examples come from nature (sun, moon, sheltering trees, daffodils, cool rills, musk-roses) and from human life (the mighty dead and lovely tales). Together they are an <u>endless fountain of immortal drink</u> from heaven: divine, inexhaustible and life-giving.\n\n:::tip Your answer must contain\n- permanence and the gifts of beauty\n- suffering: band and pall explained\n- nature and human sources\n- the endless fountain as conclusion\n:::\n\n**Marks are lost for:** listing quotations without explaining what beauty does for us.",
     "scheme": [
-      { "step": "Permanence of beauty and its gifts", "marks": 1 },
-      { "step": "Human suffering; flowery band and pall metaphors explained", "marks": 2 },
-      { "step": "Catalogue of beauty in nature and human life", "marks": 1 },
-      { "step": "Endless fountain and conclusion; expression and length", "marks": 1 }
+      {
+        "step": "Permanence of beauty and its gifts",
+        "marks": 1
+      },
+      {
+        "step": "Human suffering; flowery band and pall metaphors explained",
+        "marks": 2
+      },
+      {
+        "step": "Catalogue of beauty in nature and human life",
+        "marks": 1
+      },
+      {
+        "step": "Endless fountain and conclusion; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -158,7 +236,7 @@
     "topic": "theme",
     "stem": "In 'A Thing of Beauty', Keats says that beauty is a joy for ever. Discuss what beauty gives us, why it never fades, and what it lifts us above. (120–150 words)",
     "hint": "Claim → why 'for ever' → gifts (bower, sleep, health) → what we live despite (gloom, the pall) → nature and human sources → the endless fountain.",
-    "model_answer": "*How much to write: 120–150 words · about 8 minutes*\n\nKeats begins with a claim: a thing of beauty is <mark>a joy for ever</mark>. Its loveliness grows rather than fades, so it never passes into nothingness.\n\nThe poet lists what beauty gives. It offers a <u>quiet bower</u>, a shelter in which we rest, <u>sleep full of sweet dreams</u>, <u>health</u>, and quiet breathing. These gifts matter because we live through <u>gloom and despondence</u>, and beauty lifts the <u>pall</u> that hangs over our dark spirits.\n\nBeauty comes from nature and from human life. The sun, the moon, the trees, the daffodils and the clear streams are its sources, and so are the stories of the <u>mighty dead</u>, whose noble deaths we imagine with awe. Keats calls beauty an <u>endless fountain</u> of immortal drink, inexhaustible and divine.\n\n:::tip Your answer must contain\n- The claim, and the reason it is 'for ever'\n- Two or three gifts of beauty, with examples\n- What beauty lifts us above: gloom and despondence\n- Nature and human sources, and the endless fountain\n:::\n\n**Marks are lost for:** listing quotations without explaining them; missing the Romantic faith in beauty; no conclusion.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nKeats begins with a claim: a thing of beauty is <mark>a joy for ever</mark>. Its loveliness grows rather than fades, so it never passes into nothingness.\n\nThe poet lists what beauty gives. It offers a <u>quiet bower</u>, a shelter in which we rest, <u>sleep full of sweet dreams</u>, <u>health</u>, and quiet breathing. These gifts matter because we live through <u>gloom and despondence</u>, and beauty lifts the <u>pall</u> that hangs over our dark spirits.\n\nBeauty comes from nature and from human life. The sun, the moon, the trees, the daffodils and the clear streams are its sources, and so are the stories of the <u>mighty dead</u>, whose noble deaths we imagine with awe. Keats calls beauty an <u>endless fountain</u> of immortal drink, inexhaustible and divine.\n\n:::tip Your answer must contain\n- The claim, and the reason it is 'for ever'\n- Two or three gifts of beauty, with examples\n- What beauty lifts us above: gloom and despondence\n- Nature and human sources, and the endless fountain\n:::\n\n**Marks are lost for:** listing quotations without explaining them; missing the Romantic faith in beauty; no conclusion.",
     "scheme": [
       {
         "step": "The claim and why beauty is a joy 'for ever'",
@@ -177,5 +255,626 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "eng-poem-03-q09",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "In 'the mid forest brake', the word brake means",
+    "options": [
+      "a pause in a journey",
+      "a thick mass of ferns",
+      "a broken branch",
+      "a forest path"
+    ],
+    "answer": "B",
+    "hint": "The book's glossary gives it.",
+    "model_answer": "**(b)** A *brake* is a thick mass of ferns; the musk-roses bloom inside it.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q10",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "'Therefore, on every morrow, are we wreathing a flowery band.' Here 'on every morrow' means",
+    "options": [
+      "only on holidays",
+      "every day, each new tomorrow",
+      "in old age",
+      "every evening"
+    ],
+    "answer": "B",
+    "hint": "Morrow is an old word for the next day.",
+    "model_answer": "**(b)** *Morrow* is an old word for the next day, so we weave the band afresh every day.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q11",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "catalogue",
+    "stem": "What do the trees, 'old and young', give the simple sheep?",
+    "options": [
+      "food in winter",
+      "a shady boon",
+      "a place to hide from wolves",
+      "wool"
+    ],
+    "answer": "B",
+    "hint": "Boon means a blessing.",
+    "model_answer": "**(b)** A *shady boon*: the blessing of shade, a small kindness of nature to humble creatures.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q12",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "catalogue",
+    "stem": "The clear rills make a 'cooling covert' for themselves against",
+    "options": [
+      "the winter frost",
+      "the hot season",
+      "the flowing flood",
+      "the grazing sheep"
+    ],
+    "answer": "B",
+    "hint": "A covert is a sheltered spot; what does coolness fight?",
+    "model_answer": "**(b)** Against the hot season: the streams shelter under growth and stay cool, as beauty keeps us fresh.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q13",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "poet",
+    "stem": "Before he gave his life to poetry, Keats had been trained to be",
+    "options": [
+      "a lawyer",
+      "a surgeon",
+      "a priest",
+      "a painter"
+    ],
+    "answer": "B",
+    "hint": "Read *About the poet*.",
+    "model_answer": "**(b)** A surgeon; he then chose to devote himself wholly to poetry.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q14",
+    "chapter": "poem-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "source",
+    "stem": "The lines are the opening of *Endymion*, based on a Greek legend in which the shepherd Endymion has a vision of",
+    "options": [
+      "Apollo, the Sun God",
+      "Cynthia, the Moon Goddess",
+      "a sea nymph",
+      "the god Pan"
+    ],
+    "answer": "B",
+    "hint": "The moon appears in the catalogue too.",
+    "model_answer": "**(b)** Cynthia, the Moon Goddess; the enchanted youth sets out to find her.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q15",
+    "chapter": "poem-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the first five lines, in which Keats claims that a thing of beauty is a joy for ever: its loveliness increases, it will never pass into nothingness, and it will keep a quiet bower for us and a sleep full of sweet dreams, health and quiet breathing. Answer the questions that follow.",
+    "hint": "Why the joy lasts; the bower; the gifts; the rhyme.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why does a thing of beauty never 'pass into nothingness'?",
+        "marks": 1,
+        "model_answer": "Its <u>joy stays and grows in the mind</u>; memory keeps it even when the object is gone.",
+        "scheme": [
+          {
+            "step": "joy kept and grown in memory",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Here a 'bower' is (A) a bow and arrow (B) a shady, sheltered resting place (C) a flower bed (D) a royal court",
+        "marks": 1,
+        "model_answer": "(B) <u>a shady, sheltered resting place</u>: beauty as a refuge.",
+        "scheme": [
+          {
+            "step": "option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a bow and arrow",
+          "a shady, sheltered resting place",
+          "a flower bed",
+          "a royal court"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "c",
+        "stem": "Name two gifts of beauty other than the bower.",
+        "marks": 1,
+        "model_answer": "<u>Sleep full of sweet dreams</u> and <u>health with quiet breathing</u>.",
+        "scheme": [
+          {
+            "step": "two of: sweet sleep, health, quiet breathing",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Which figure of speech is 'a bower quiet for us'?",
+        "marks": 1,
+        "model_answer": "A <u>metaphor</u>: beauty is a quiet shelter for the mind.",
+        "scheme": [
+          {
+            "step": "metaphor, explained",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "The rhyme in these lines (forever / never, keep / sleep) shows that the poem is written in (A) free verse (B) quatrains (C) rhymed couplets (D) blank verse",
+        "marks": 1,
+        "model_answer": "(C) <mark>rhymed couplets</mark>: each pair of lines rhymes.",
+        "scheme": [
+          {
+            "step": "option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "free verse",
+          "quatrains",
+          "rhymed couplets",
+          "blank verse"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "f",
+        "stem": "What does 'its loveliness increases' suggest?",
+        "marks": 1,
+        "model_answer": "Each return to a beautiful thing <u>adds to the pleasure</u>; it does not wear out like other joys.",
+        "scheme": [
+          {
+            "step": "pleasure grows with each return",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** Its <u>joy stays and grows in the mind</u>; memory keeps it even when the object is gone.\n\n**(b)** (B) <u>a shady, sheltered resting place</u>: beauty as a refuge.\n\n**(c)** <u>Sleep full of sweet dreams</u> and <u>health with quiet breathing</u>.\n\n**(d)** A <u>metaphor</u>: beauty is a quiet shelter for the mind.\n\n**(e)** (C) <mark>rhymed couplets</mark>: each pair of lines rhymes.\n\n**(f)** Each return to a beautiful thing <u>adds to the pleasure</u>; it does not wear out like other joys.\n\n:::tip Your answer must contain\n- joy kept and grown in memory\n- option B\n- two of: sweet sleep, health, quiet breathing\n- metaphor, explained\n- option C\n- pleasure grows with each return\n:::\n\n**Marks are lost for:** paraphrasing the lines back instead of explaining the image, or giving an option's text without its letter.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q16",
+    "chapter": "poem-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the lines that begin 'Such the sun, the moon', in which Keats names trees old and young sprouting a shady boon for simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert against the hot season, and the mid-forest brake rich with musk-rose blooms. Answer the questions that follow.",
+    "hint": "What each thing gives; what they share; what 'Such' points back to.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does 'Such' at the start point back to?",
+        "marks": 1,
+        "model_answer": "To <u>'some shape of beauty'</u> that moves the pall away: these are its examples.",
+        "scheme": [
+          {
+            "step": "the shapes of beauty that lift the pall",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What do the trees give the sheep?",
+        "marks": 1,
+        "model_answer": "A <u>shady boon</u>: the blessing of shade.",
+        "scheme": [
+          {
+            "step": "shade as a blessing",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "'Rills' are (A) small streams (B) rocky hills (C) flower beds (D) garden walls",
+        "marks": 1,
+        "model_answer": "(A) <u>small streams</u>.",
+        "scheme": [
+          {
+            "step": "option A",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "small streams",
+          "rocky hills",
+          "flower beds",
+          "garden walls"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "d",
+        "stem": "Why are the sheep called 'simple'?",
+        "marks": 1,
+        "model_answer": "They are <u>humble, innocent creatures</u>; nature's beauty cares even for the lowly.",
+        "scheme": [
+          {
+            "step": "humble, innocent; nature cares for them",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "What quality do all these images share?",
+        "marks": 1,
+        "model_answer": "Each gives <mark>shelter, coolness or refreshment</mark> in a hard world.",
+        "scheme": [
+          {
+            "step": "shelter, coolness, refreshment",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Where are the musk-roses found, and what does that suggest?",
+        "marks": 1,
+        "model_answer": "Deep in the <u>forest brake</u>: beauty is often hidden and waits to be found.",
+        "scheme": [
+          {
+            "step": "in the brake; hidden beauty",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** To <u>'some shape of beauty'</u> that moves the pall away: these are its examples.\n\n**(b)** A <u>shady boon</u>: the blessing of shade.\n\n**(c)** (A) <u>small streams</u>.\n\n**(d)** They are <u>humble, innocent creatures</u>; nature's beauty cares even for the lowly.\n\n**(e)** Each gives <mark>shelter, coolness or refreshment</mark> in a hard world.\n\n**(f)** Deep in the <u>forest brake</u>: beauty is often hidden and waits to be found.\n\n:::tip Your answer must contain\n- the shapes of beauty that lift the pall\n- shade as a blessing\n- option A\n- humble, innocent; nature cares for them\n- shelter, coolness, refreshment\n- in the brake; hidden beauty\n:::\n\n**Marks are lost for:** paraphrasing the lines back instead of explaining the image, or giving an option's text without its letter.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q17",
+    "chapter": "poem-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the closing lines, in which Keats adds the grandeur of the dooms we have imagined for the mighty dead and all lovely tales that we have heard or read, and calls them an endless fountain of immortal drink pouring unto us from the heaven's brink. Answer the questions that follow.",
+    "hint": "Dooms = fates; why grandeur; tales; nectar; brink; link to the first line.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What are the 'dooms' imagined for the mighty dead?",
+        "marks": 1,
+        "model_answer": "The <u>glorious fates and noble deaths of great people of the past</u>, as we picture them.",
+        "scheme": [
+          {
+            "step": "glorious fates of past heroes",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why is 'grandeur' linked with them?",
+        "marks": 1,
+        "model_answer": "Their <u>courage and sacrifice</u> were noble, and remembering them still <u>inspires</u> us.",
+        "scheme": [
+          {
+            "step": "noble sacrifice that inspires",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Besides nature and heroes, what else does Keats count as beauty?",
+        "marks": 1,
+        "model_answer": "<u>All lovely tales</u> we have heard or read: stories and literature.",
+        "scheme": [
+          {
+            "step": "lovely tales / literature",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "'Immortal drink' suggests (A) wine at a feast (B) rain water (C) medicine (D) the nectar of the gods",
+        "marks": 1,
+        "model_answer": "(D) <u>the nectar of the gods</u>, which gives lasting life.",
+        "scheme": [
+          {
+            "step": "option D",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "wine at a feast",
+          "rain water",
+          "medicine",
+          "the nectar of the gods"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "e",
+        "stem": "What is 'the heaven's brink'?",
+        "marks": 1,
+        "model_answer": "The <u>edge of heaven</u>: beauty's source is divine.",
+        "scheme": [
+          {
+            "step": "edge of heaven; divine source",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How does this image answer the poem's first line?",
+        "marks": 1,
+        "model_answer": "An <mark>endless source</mark> never runs dry, so beauty can be <u>a joy for ever</u>.",
+        "scheme": [
+          {
+            "step": "endless source = joy for ever",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** The <u>glorious fates and noble deaths of great people of the past</u>, as we picture them.\n\n**(b)** Their <u>courage and sacrifice</u> were noble, and remembering them still <u>inspires</u> us.\n\n**(c)** <u>All lovely tales</u> we have heard or read: stories and literature.\n\n**(d)** (D) <u>the nectar of the gods</u>, which gives lasting life.\n\n**(e)** The <u>edge of heaven</u>: beauty's source is divine.\n\n**(f)** An <mark>endless source</mark> never runs dry, so beauty can be <u>a joy for ever</u>.\n\n:::tip Your answer must contain\n- glorious fates of past heroes\n- noble sacrifice that inspires\n- lovely tales / literature\n- option D\n- edge of heaven; divine source\n- endless source = joy for ever\n:::\n\n**Marks are lost for:** paraphrasing the lines back instead of explaining the image, or giving an option's text without its letter.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q18",
+    "chapter": "poem-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "mighty dead",
+    "stem": "Why does Keats associate 'grandeur' with the 'mighty dead'? (40–50 words)",
+    "hint": "Who they are; what we imagine; why it lifts us.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe mighty dead are <u>heroes and great people of the past</u> who lived and died for noble causes. When we imagine their brave lives and deaths, we feel awe; <mark>their sacrifice gives grandeur to their fate</mark> and inspires us, so it lifts our gloom like any beautiful thing.\n\n:::tip Your answer must contain\n- who the mighty dead are\n- grandeur = noble sacrifice that inspires\n:::\n\n**Marks are lost for:** reading 'dooms' as punishments or bad luck.",
+    "scheme": [
+      {
+        "step": "who the mighty dead are",
+        "marks": 1
+      },
+      {
+        "step": "grandeur = noble sacrifice that inspires",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q19",
+    "chapter": "poem-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "lasting impression",
+    "stem": "Do we experience things of beauty only for short moments, or do they make a lasting impression on us? (40–50 words)",
+    "hint": "Memory; loveliness increases; an example.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nBeauty makes a <u>lasting impression</u>. A sunset fades in minutes, but <mark>its picture and its joy stay in the memory</mark> and return when we need them; each return adds to it. That is why Keats says its loveliness increases and it never passes into nothingness.\n\n:::tip Your answer must contain\n- lasting, through memory\n- link to 'never passes into nothingness'\n:::\n\n**Marks are lost for:** answering 'short moments' and stopping there.",
+    "scheme": [
+      {
+        "step": "lasting, through memory",
+        "marks": 1
+      },
+      {
+        "step": "link to 'never passes into nothingness'",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q20",
+    "chapter": "poem-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "love of life",
+    "stem": "What makes human beings love life in spite of troubles and sufferings? (40–50 words)",
+    "hint": "The daily flowery band; some shape of beauty.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nKeats says it is <u>beauty</u>. Each day we weave a <u>flowery band</u> of beautiful things that ties us to the earth. However dark the days, despite despondence and the lack of noble people, <mark>some shape of beauty lifts the pall from our spirits</mark>, so we keep wanting to live.\n\n:::tip Your answer must contain\n- beauty, the daily flowery band\n- it lifts the pall of gloom\n:::\n\n**Marks are lost for:** naming money or success; the poem's answer is beauty.",
+    "scheme": [
+      {
+        "step": "beauty, the daily flowery band",
+        "marks": 1
+      },
+      {
+        "step": "it lifts the pall of gloom",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q21",
+    "chapter": "poem-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "balance",
+    "stem": "The book asks you to notice the balance in the lines 'Of noble natures, of the gloomy days, / Of all the unhealthy and o'er-darkened ways'. What is this balance, and what is its effect? (40–50 words)",
+    "hint": "Repeated 'of'; parallel phrases; then the turn.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nEach phrase begins with <u>'of'</u> and has the same shape, so the sufferings are set <u>side by side in parallel</u>. The repetition piles them up until the load feels heavy; then the turn <mark>'yes, in spite of all'</mark> lifts it, just as beauty lifts the pall.\n\n:::tip Your answer must contain\n- parallel phrases with repeated 'of'\n- effect: piles up gloom, then the turn\n:::\n\n**Marks are lost for:** only naming the device without saying what it does.",
+    "scheme": [
+      {
+        "step": "parallel phrases with repeated 'of'",
+        "marks": 1
+      },
+      {
+        "step": "effect: piles up gloom, then the turn",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q22",
+    "chapter": "poem-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "health",
+    "stem": "Keats says beauty gives us 'health, and quiet breathing'. How can beauty be good for body and mind? Give one example from your own life. (40–50 words)",
+    "hint": "Calm, rest, sleep; one real example.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nBeauty <u>calms the mind</u>, and a calm mind lets the body rest: breathing slows, <u>sleep comes more easily</u>. For example, ten minutes under a tree after an exam <mark>quiets my racing thoughts</mark>, and I return to study refreshed. Keats's 'quiet breathing' describes exactly that ease.\n\n:::tip Your answer must contain\n- calm mind, slower breathing, better sleep\n- a personal example tied to the line\n:::\n\n**Marks are lost for:** giving an example with no link to the poem's words.",
+    "scheme": [
+      {
+        "step": "calm mind, slower breathing, better sleep",
+        "marks": 1
+      },
+      {
+        "step": "a personal example tied to the line",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q23",
+    "chapter": "poem-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "structure of the argument",
+    "stem": "How does Keats build his argument in these lines, from the first claim to the final image? Why does the ending answer the beginning? (120–150 words)",
+    "hint": "Claim → gifts → suffering → band and pall → catalogue → human beauty → fountain.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nKeats opens with a bold claim: <mark>a thing of beauty is a joy for ever</mark>. Its loveliness increases, it never passes into nothingness, and it gives a quiet bower, sweet sleep, health and quiet breathing.\n\nNext he admits why we need it. Life brings <u>despondence, a dearth of noble people, gloomy days</u> and unhealthy ways of seeking happiness, so every day we weave a <u>flowery band</u> to bind us to the earth, and some shape of beauty lifts the pall. Then he gives the proof: the sun, moon, sheltering trees, daffodils, rills, musk-roses, the grandeur of the mighty dead and lovely tales.\n\nFinally all of these become an <u>endless fountain of immortal drink</u> from heaven's brink. The ending answers the opening: <u>a source that never runs dry</u> is why beauty can be a joy for ever.\n\n:::tip Your answer must contain\n- the claim and its gifts\n- the suffering, band and pall\n- the catalogue as proof\n- the fountain closing the circle\n:::\n\n**Marks are lost for:** retelling the lines in order without showing how each step supports the claim.",
+    "scheme": [
+      {
+        "step": "Claim and gifts explained",
+        "marks": 1
+      },
+      {
+        "step": "Suffering, flowery band and pall",
+        "marks": 1
+      },
+      {
+        "step": "Catalogue as proof",
+        "marks": 1
+      },
+      {
+        "step": "Ending linked to the opening",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q24",
+    "chapter": "poem-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "article",
+    "stem": "Write an article for your school magazine, 'Beauty: Medicine for a Busy Mind', using Keats's ideas in 'A Thing of Beauty' and your own experience. (120–150 words)",
+    "hint": "Title and by-line; the modern 'pall'; Keats's remedy; practical habits; a closing line.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Beauty: Medicine for a Busy Mind**\nby Arjun, Class XII\n\nOur days are crowded: coaching, tests, screens that never sleep. Many students carry what Keats called a <u>pall</u>, a heavy cloth of worry over the spirit.\n\nKeats wrote two hundred years ago that <mark>a thing of beauty is a joy for ever</mark>. It keeps a quiet bower for us and gives sweet sleep, health and quiet breathing. He also knew life is gloomy at times, so he said we must weave a <u>flowery band</u> of beauty every day to stay bound to the earth.\n\nWe can do the same. Watch the sky change for five minutes, keep a plant on the study table, read one good story a week, walk where trees grow. Such small beauties calm the mind and help sleep. As Keats promised, <u>their joy does not fade; it grows</u>.\n\n:::tip Your answer must contain\n- title and by-line\n- the modern pall\n- Keats's ideas: joy for ever, flowery band\n- practical habits\n- a closing line\n:::\n\n**Marks are lost for:** copying the poem's lines without applying them, or no title.",
+    "scheme": [
+      {
+        "step": "Format: title and by-line",
+        "marks": 1
+      },
+      {
+        "step": "Content: Keats's ideas explained",
+        "marks": 2
+      },
+      {
+        "step": "Content: practical, own suggestions",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-03-q25",
+    "chapter": "poem-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "speech",
+    "stem": "Write a speech for your morning assembly on 'One Beautiful Thing Every Day', drawing on Keats's flowery band and the things of beauty he lists. (120–150 words)",
+    "hint": "Greeting; the flowery band; his list; a daily habit; thanks.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nGood morning, respected Principal, teachers and my dear friends.\n\nToday I want to share an idea from John Keats. He said that <u>every day we weave a flowery band</u> to bind us to the earth, despite despondence and gloomy days. <mark>Beauty, he believed, is what keeps us in love with life.</mark>\n\nLook at his list: the sun and the moon, trees giving shade to simple sheep, daffodils, cool streams, wild roses, the noble lives of great people and the stories we read. None of them costs money. They only ask us to notice.\n\nSo here is my request: <u>find one beautiful thing every day</u> and write it in one line before you sleep. It may be a friend's kindness or the smell of rain. In a month you will hold a flowery band of thirty flowers.\n\nThank you.\n\n:::tip Your answer must contain\n- greeting and thanks\n- the flowery band explained\n- Keats's list: free, everyday beauty\n- a clear daily habit\n:::\n\n**Marks are lost for:** no greeting, or a speech that never says what the listeners should do.",
+    "scheme": [
+      {
+        "step": "Format: greeting, address and close",
+        "marks": 1
+      },
+      {
+        "step": "Content: Keats's flowery band and list",
+        "marks": 2
+      },
+      {
+        "step": "Content: a practical daily habit",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
   }
 ]

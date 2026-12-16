@@ -124,6 +124,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 16 Dec · Class 12 English poem-03 (A Thing of Beauty): Flamingo poems are lefl111 … lefl115 (poem-0N = lefl11N, so poem-03 = lefl113); prose ends at lefl108. ncert.nic.in refused TLS this run, but Drive's `read_file_content` gives a short poem's text cheaply (no base64 download needed).
+- Poetry extract cases are 6 × 1 (SQP Q7): split one passage into meaning, image, device, option, link-to-whole parts; build each part list so the tip lines double as the checklist.
+- The poem's own glossary (rills, brake) and its *Notice* box (balance, rhyme, line length) are where old notes slip and where good MCQs and 2-markers come from.
+- For a public-domain poem (Keats) quoting a line in a question is fine; still describe the passage in our words in the stem, as the prose banks do.
+- Before writing links, re-read: `[[shown|id]]`. This run wrote them backwards once and swapped them with a regex before the build.
+- Inserting new dictionary entries: insert in place by word; re-sorting the whole letter file reorders hundreds of old entries (huge diff).
 - 16 Dec · Class 12 English flamingo-08 (Going Places): the old notes had the **plot order** wrong (match placed last); write the beat order from the PDF first and check plot steps, cards and the formulas plot box against it.
 - Who-said/who-did slips cluster in reported dialogue (who told the father, who asked for the autograph, who calls it nonsense): list each speaker's lines from the PDF before rewriting.
 - A shift of tense or person (present tense + 'you' in the arcade) is the story's evidence for 'imagined'; give it its own section and a hedged tip ('most likely imagined', two clues).
