@@ -1,23 +1,47 @@
 # Ch 7 · Filters for dust and sand
 
-After the louvre has taken out the coarse sand (Ch 5) and the damper has let the air in (Ch 6), the filters take out what is left: fine sand, dust, smoke and the small particles that harm lungs and foul coils. In a Gulf FAHU the filters are the section that most often decides the running cost and the complaints: too coarse and the coil and the rooms get dirty; too fine without a good pre-filter and they block in weeks; badly sealed and a fine filter does the work of a coarse one.
+The louvre has taken out the coarse sand (Ch 5). The damper has let the air in (Ch 6). Now the filters take out what is left: fine sand, dust, smoke, and the small particles that harm lungs and foul coils. In a Gulf FAHU, the filters often decide the running cost and the complaints.
+
+:::tip Three big ideas
+1. **A filter is not a sieve.** Fibres catch particles by touch, and the hardest size to catch is about 0.1–0.3 µm.
+2. **Ratings changed: think ISO 16890.** F7 and F9 are old EN 779 classes with no exact match; ask for ePM1, ePM2.5 or ePM10 with a percentage.
+3. **Life = dust it can hold ÷ dust it receives.** Dirtier air means shorter life, so let the gauge, not the calendar, decide.
+:::
 
 :::tip You need from earlier
-- Pressure drop and fan power, $P = \dot V \Delta p / \eta$ (HVAC Mastery Ch 28)
-- Flow through porous media and Darcy's idea that slow flow gives a drop proportional to velocity (HVAC Mastery Ch 5)
-- Filter bypass and the F classes of EN 1886 (Ch 2 of this book)
-- What a louvre can and cannot catch (Ch 5 of this book)
+- Fan power from airflow and pressure (Ch 0, *What a fan does*)
+- Filter bypass and the F classes of EN 1886 (Ch 2, *Leakage and filter bypass*)
+- What a louvre can and cannot catch (Ch 5, *Sand-trap louvres*)
 :::
+
+## The puzzle: five months promised, two delivered
+
+First summer at the coastal hospital. The filter supplier's sales sheet promised about five months between main-filter changes. In practice the pre-filters are changed every three weeks during the shamal weeks, and the main filters at about two months. The filters are the ones offered, fitted correctly, with no bypass.
+
+```ng-explain
+id: ch07-guess
+prompt: Before reading on, write your guess on paper. If nothing is wrong with the filters, how can the real life be less than half the promised one?
+lines: 3
+```
+
+Keep your guess. The project file at the end gives the answer.
+
+**In one breath:** a filter's life is not a property of the filter alone; this chapter shows what else it depends on.
 
 ## What the filters are there for
 
 A FAHU's filters do three jobs at once:
 
-- **Protect the equipment:** the wheel's fine channels (Ch 8) and the wet coil (Ch 9) foul quickly with dust, and once fouled they lose capacity and gain pressure drop for good.
-- **Protect the people:** fine particles (PM2.5 and PM1) reach deep into the lungs; a FAHU is the building's first and biggest filter against outdoor pollution.
-- **Keep the system clean:** dust in ducts and on diffusers becomes a hygiene and cleaning problem.
+- **Protect the equipment.** The wheel's fine channels (Ch 8) and the wet coil (Ch 9) foul with dust. Once fouled, they lose capacity and gain pressure drop.
+- **Protect the people.** Fine particles (PM2.5 and PM1) reach deep into the lungs. A FAHU is the building's first filter against outdoor pollution.
+- **Keep the system clean.** Dust in ducts and on diffusers becomes a hygiene problem.
 
-So a FAHU usually has **two stages**: a **pre-filter** (coarse or ePM10 class) that takes the bulk of the dust mass cheaply, and a **main filter** (an ePM1 or ePM2.5 class) that takes the fine particles. Hospitals add **[[HEPA|hepa-filter]]** filters at the operating theatre or isolation room terminals (EN 1822 classes, such as H13 and H14), not usually in the FAHU itself.
+So a FAHU usually has **two stages:**
+
+- a **pre-filter** (ISO Coarse or ePM10) that takes the bulk of the dust mass cheaply;
+- a **main filter** (ePM2.5 or ePM1) that takes the fine particles.
+
+Hospitals add **[[HEPA|hepa-filter]]** filters (EN 1822 classes such as H13 and H14) at operating-theatre or isolation-room terminals, not usually in the FAHU.
 
 ```ng-explain
 id: ch07-explain-jobs
@@ -25,11 +49,11 @@ prompt: In three lines, say why a FAHU has a cheap pre-filter in front of an exp
 lines: 3
 ```
 
-**In one breath:** filters protect the wheel and coil, the people and the ducts; a cheap pre-filter takes the bulk of the dust mass, an ePM1 or ePM2.5 main filter takes the fine particles, and HEPA belongs at hospital terminals.
+**In one breath:** filters protect the wheel and coil, the people and the ducts; a cheap pre-filter takes the bulk of the dust, an ePM1 or ePM2.5 main filter takes the fine particles, and HEPA belongs at hospital terminals.
 
 ## How a fibre catches a particle
 
-A filter is not a sieve: its gaps are far bigger than most of the particles it stops. Particles are caught when they touch a fibre, in three main ways:
+A filter's gaps are far bigger than most particles it stops. Particles are caught when they **touch a fibre,** in three main ways:
 
 <figure class="fig" id="ch07-mechanisms">
 <svg viewBox="0 0 360 200" role="img" aria-label="Three filtration mechanisms around a fibre: impaction of a large particle, interception of a mid-sized particle following a streamline, and diffusion of a tiny particle" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
@@ -61,7 +85,13 @@ part: 120, 158 | Diffusion | Tiny particles (well under 0.1 µm) jiggle by Brown
 part: 228, 126 | Fibre | Glass or synthetic; finer fibres catch more and cost more pressure.
 ```
 
-Impaction grows with particle size and air speed; diffusion grows as particles get smaller and air slower; interception sits between. Between them is a gap: particles around **0.1–0.3 µm** are too small to impact and too big to diffuse well. That is the **[[most penetrating particle size]]**, and it is why HEPA filters are tested near it. Synthetic media often carry an electrostatic charge that helps in this range when new and fades in use; ISO 16890 tests filters after removing the charge with isopropanol vapour, so the rating is the efficiency you can count on ([REHVA Journal on ISO 16890](https://rehva.eu/rehva-journal/chapter/en-iso-168902016-new-global-standard-links-filtration-performance-to-outdoor-air-pollution)).
+- **Impaction** grows with particle size and air speed.
+- **Diffusion** grows as particles get smaller and air slower.
+- **Interception** sits between.
+
+Between them is a gap. Particles around **0.1–0.3 µm** are too small to impact and too big to diffuse well. That is the **[[most penetrating particle size]].** It is why HEPA filters are tested near it.
+
+Synthetic media often carry an electrostatic charge. It helps in this range when new, and fades in use. So ISO 16890 rates filters after removing the charge: the rating is what you can count on.
 
 ```ng-mnemonic
 id: ch07-big-hit-small-wander
@@ -77,13 +107,25 @@ prompt: In three lines, explain why a filter can catch most 5 µm and most 0.03 
 lines: 3
 ```
 
-**In one breath:** fibres catch particles by impaction (big), interception (middle) and diffusion (tiny); around 0.1–0.3 µm none works well, the most penetrating size; electrostatic help fades, so ISO 16890 rates filters discharged.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+ISO 16890 removes the charge with isopropanol vapour before the discharged test ([REHVA Journal on ISO 16890](https://rehva.eu/rehva-journal/chapter/en-iso-168902016-new-global-standard-links-filtration-performance-to-outdoor-air-pollution)). The three mechanisms and the most penetrating size are standard aerosol physics.
+
+</details>
+
+**In one breath:** fibres catch particles by impaction (big), interception (middle) and diffusion (tiny); around 0.1–0.3 µm none works well; electrostatic help fades, so ISO 16890 rates filters discharged.
 
 ## ISO 16890 and the old EN 779 classes
 
-**[[ISO 16890|iso-16890]]** grades a filter by how much of three particle fractions it removes, weighted by real outdoor-air size distributions: **ePM1** (0.3–1 µm), **ePM2.5** (0.3–2.5 µm) and **ePM10** (0.3–10 µm). A filter is placed in a group only if it removes at least 50 % of that fraction (for ePM1 and ePM2.5, the **minimum** of the charged and discharged efficiency must exceed 50 %); a filter below 50 % on ePM10 is **ISO Coarse**, and only its arrestance (by mass) is given ([REHVA Journal](https://rehva.eu/rehva-journal/chapter/en-iso-168902016-new-global-standard-links-filtration-performance-to-outdoor-air-pollution); [MANN+HUMMEL ISO 16890 guide](https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/further-documents-for-website/filter-classification/complete-iso16890-guide.pdf)). The result is written as group plus percentage in 5 % steps: *ePM1 70 %*.
+**[[ISO 16890|iso-16890]]** grades a filter by how much of three particle fractions it removes:
 
-The older **EN 779** (G1–G4, M5–M6, F7–F9) tested at one size, 0.4 µm, and has been withdrawn, but Gulf specifications still say *F7* or *F9*. There is no exact conversion: one maker notes that an old F7 could be *ePM2.5 50–65 %* or *ePM1 50–65 %* ([MANN+HUMMEL on Eurovent 4/21](https://airfiltration.mann-hummel.com/en-uk/insights/filter-classification/eurovent-4-21.html)). So when a clause says F7, ask for the ISO 16890 group and percentage the consultant means.
+- **ePM1:** particles of 0.3–1 µm;
+- **ePM2.5:** 0.3–2.5 µm;
+- **ePM10:** 0.3–10 µm.
+
+A filter joins a group only if it removes at least 50 % of that fraction. A filter below 50 % on ePM10 is **ISO Coarse,** and only its arrestance (by mass) is given. The result reads as group plus percentage, in 5 % steps: *ePM1 70 %*.
+
+The older **EN 779** (G1–G4, M5–M6, F7–F9) tested at one size and has been withdrawn. But Gulf specifications still say *F7* or *F9.* There is no exact conversion: an old F7 could be ePM2.5 50–65 % or ePM1 50–65 %. So when a clause says F7, ask which ISO group and percentage the consultant means.
 
 ```ng-fill
 id: ch07-fill-iso
@@ -95,7 +137,13 @@ row: ePM10 | [[0.3–10 µm]] | [[≥ 50 % (average efficiency)]]
 row: ISO Coarse | arrestance only | [[ePM10 below 50 %]]
 ```
 
-**In one breath:** ISO 16890 rates filters as ePM1, ePM2.5 or ePM10 with a percentage (at least 50 % to qualify, discharged), or ISO Coarse by arrestance; EN 779's F7/F9 tested one size and has no exact match, so convert a clause by asking for the ISO group and percentage.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Groups and the 50 % rule (for ePM1 and ePM2.5 the minimum of charged and discharged efficiency must reach 50 %): [REHVA Journal](https://rehva.eu/rehva-journal/chapter/en-iso-168902016-new-global-standard-links-filtration-performance-to-outdoor-air-pollution); [MANN+HUMMEL ISO 16890 guide](https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/further-documents-for-website/filter-classification/complete-iso16890-guide.pdf). EN 779 tested at 0.4 µm. The F7 example: [MANN+HUMMEL on Eurovent 4/21](https://airfiltration.mann-hummel.com/en-uk/insights/filter-classification/eurovent-4-21.html).
+
+</details>
+
+**In one breath:** ISO 16890 rates filters as ePM1, ePM2.5 or ePM10 with a percentage (at least 50 % to qualify), or ISO Coarse by arrestance; EN 779's F7 and F9 have no exact match, so ask for the ISO group and percentage.
 
 ## Filter types, frames and seals
 
@@ -109,9 +157,11 @@ row: Rigid box or V-bank | ePM2.5 to ePM1 | main filter; compact, no pockets to 
 row: HEPA (EN 1822) | H13, H14 | hospital terminals, cleanrooms
 ```
 
-The filter is only as good as the way it is held. Filters sit in a **holding frame** with gaskets and clamps, slid in from the side on rails, or fitted from the front in a frame bank. Air takes the easy way round a poorly sealed filter, and Ch 2 showed what that does: a 90 % filter with 6 % bypass passes half as much dust again. Check the gasket, the clamps, and that the rails leave no gap at the ends of a side-loading bank. Bags must not touch each other or the coil downstream, or they lose area and flap.
+**The filter is only as good as the way it is held.** Filters sit in a **holding frame** with gaskets and clamps. They slide in from the side on rails, or fit from the front in a frame bank. Air takes the easy way round a poorly sealed filter: Ch 2 showed a 90 % filter with 6 % bypass passing half as much dust again.
 
-Each filter section needs a **differential pressure gauge** (an inclined manometer or a dial gauge) and, for the BMS, a **differential pressure switch or transmitter**: the pressure drop is how you know the filter is loading, and it is the signal to change it.
+Check the gaskets, the clamps, and the ends of side-loading rails. Bags must not touch each other or the coil.
+
+Each filter section needs a **differential pressure gauge,** and for the BMS a pressure switch or transmitter. The pressure drop tells you the filter is loading. It is the signal to change it.
 
 ```ng-explain
 id: ch07-explain-frame
@@ -119,13 +169,15 @@ prompt: In three lines, explain why a side-loading filter bank with a 10 mm gap 
 lines: 3
 ```
 
-**In one breath:** panels pre-filter, bags and rigid V-banks do the fine work, HEPA sits at hospital terminals; the holding frame and gaskets decide whether the filter's rating reaches the air, and every bank needs a pressure gauge and a switch for the BMS.
+**In one breath:** panels pre-filter, bags and rigid V-banks do the fine work, HEPA sits at hospital terminals; the frame and gaskets decide whether the rating reaches the air, and every bank needs a gauge and a switch for the BMS.
 
 ## Pressure drop, dust and energy
 
-A clean filter has an **initial** pressure drop; as it loads with dust the drop rises until it reaches the **final** pressure drop chosen for changing it. Through clean media the flow between fibres is slow and viscous, so the pressure drop grows roughly **in proportion to velocity** (Darcy), not with its square: a filter bank with more face area runs at a lower velocity and a lower drop, and it holds more dust before reaching its final value.
+A clean filter has an **initial** pressure drop. As it loads with dust, the drop rises to the **final** drop chosen for changing it.
 
-The fan pays for the pressure drop the whole time. Over a period $t$ the energy is
+Through clean media the air flows slowly between fibres. So the drop grows roughly **in step with velocity,** not with its square. A bank with more face area runs slower, with less drop, and holds more dust before it reaches its final value.
+
+The fan pays for the drop the whole time:
 
 :::formula Filter energy
 $E = \dfrac{\dot V \, \overline{\Delta p}\, t}{\eta_{fan}}$
@@ -133,9 +185,13 @@ $E = \dfrac{\dot V \, \overline{\Delta p}\, t}{\eta_{fan}}$
 $\overline{\Delta p}$ = average pressure drop over the filter's life, roughly (initial + final)/2 if it rises steadily. This is the idea behind the Eurovent 4/21 energy classes.
 :::
 
-For 5.5 m³/s and a fan efficiency of 0.6, every 100 Pa of average filter drop costs about 0.9 kW, about **8 000 kWh a year** in continuous running. Choosing a final pressure drop of 400 Pa instead of 250 Pa to stretch the change interval often costs more in energy than it saves in filters.
+For 5.5 m³/s and a fan efficiency of 0.6, every 100 Pa of average drop costs about 0.9 kW. That is about **8 000 kWh a year** of continuous running. Raising the final drop from 250 to 400 Pa to change filters less often usually costs more in energy than it saves in filters.
 
-**Dust and life.** A filter's life is its [[dust-holding capacity]] divided by the dust it receives. Suppose the main filter bank (nine bags) holds 3.6 kg of dust before it reaches its final drop, and the air reaching it carries 150 µg/m³. At 5.5 m³/s it collects about 71 g a day: about **50 days**. A pre-filter that takes 60 % of that dust mass stretches the main filter to about **125 days**, and pre-filters are cheap. In the dust-storm season both numbers shrink; the pressure gauge, not the calendar, should decide.
+**Dust and life.** A filter's life is its [[dust-holding capacity]] divided by the dust it receives:
+
+$$\text{life} = \frac{\text{dust capacity}}{\text{concentration} \times \text{airflow}}$$
+
+Say the main bank holds 3.6 kg before its final drop, and the air reaching it carries 150 µg/m³. At 5.5 m³/s it collects about 71 g a day: about **50 days.** A pre-filter that takes 60 % of that dust stretches it to about **125 days.** And pre-filters are cheap.
 
 ```ng-numerical
 id: ch07-num-energy
@@ -174,30 +230,61 @@ meaning: Change at the design final pressure drop read on the gauge; in a dust s
 prompt: What should decide when a FAHU filter is changed?
 ```
 
-**In one breath:** pressure drop rises from initial to final as dust loads; through clean media it grows about linearly with velocity, so more filter area means less drop and longer life; every 100 Pa of average drop at 5.5 m³/s costs about 8 000 kWh a year, and a cheap pre-filter can more than double the main filter's life.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+Our sums: $5.5 \times 100 / 0.6 \approx 917$ W, × 8 760 h ≈ 8 030 kWh; $150 \times 10^{-6} \times 5.5 \times 86\,400 \approx 71$ g a day; $3600/71 \approx 50$; with 60 % caught first, $3600/28.5 \approx 126$ days. The 3.6 kg capacity and 150 µg/m³ are example values, not one product. The energy formula is the idea behind the Eurovent 4/21 energy classes. The linear drop is Darcy's law for slow flow through a porous medium.
+
+</details>
+
+**In one breath:** pressure drop rises from initial to final as dust loads; it grows about in step with velocity, so more filter area means less drop and longer life; 100 Pa of average drop at 5.5 m³/s costs about 8 000 kWh a year, and a cheap pre-filter can more than double the main filter's life.
+
+## Site walk
+
+Stand beside an AHU's filter section. Photos stay on your phone.
+
+1. **Read the filter label** through the door or viewport. ISO 16890 group and percentage, or an old F class?
+2. **Read the pressure gauge** on each stage. Note the design final drop if it is marked.
+3. **Look at the clean side** of the main filters. Any dust streaks at the edges?
+4. **Check the holding frame:** gaskets, clamps, gaps at the ends of the rails.
+5. **Find the filter log** or ask the technician: how often are filters changed, and why then?
+
+```ng-explain
+id: ch07-explain-walk
+prompt: After your walk, write on paper each filter stage's class and pressure drop, and whether the change interval is set by the gauge or by the calendar.
+lines: 3
+```
+
+**In one breath:** at a real filter section, read the labels and gauges, look at the clean side and the frame, and find out what decides each change.
 
 ## Project file: the coastal hospital FAHUs
 
 The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s each, sand-trap plenums in front (Ch 5).
 
-**1 · Tender: reading the specification.** The filter clause (our wording of a typical one) asks for *pre-filters G4, final filters F9 bag type, differential pressure gauges*. The traps:
+**1 · Tender: reading the specification.** The filter clause (our wording of a typical one) asks for *pre-filters G4, final filters F9 bag type, differential pressure gauges*. Four traps:
 
-- **G4 and F9 are EN 779 classes**, withdrawn. Ask for the ISO 16890 groups intended; offer, for example, *ISO Coarse 65 % pre-filter* and *ePM1 80 % bag filter*, and state that these are the offer's basis.
-- F9 behind a G4 in a Gulf FAHU: the bag filter does most of the dust work. Offer an **ePM10 pre-filter** stage instead of a coarse one, or as an alternative, with the life calculation that justifies it.
-- No final pressure drop is given. State the design initial and final drops for each stage, and put the average in the fan selection; the fan must still give its airflow at the final drop.
-- The holding frames: the clause is silent; ask for front-loading frames with gaskets and clamps for the main filter, because side rails leak.
+- **G4 and F9 are EN 779 classes,** withdrawn. Ask for the ISO 16890 groups meant. Offer, for example, ISO Coarse 65 % and ePM1 80 %, and state that basis.
+- Behind a coarse pre-filter, the main filter does most of the dust work. Offer an **ePM10 pre-filter** as an alternative, with the life sum that justifies it.
+- No final pressure drop is given. State initial and final drops for each stage. The fan must still give its airflow at the final drop.
+- Holding frames: ask for front-loading frames with gaskets and clamps.
 
-**2 · Submittal.** The consultant returns it: the bag filter is ePM1 55 %, which the maker called "F9 equivalent". The clause meant a high-efficiency hospital filter. Resubmit with an ePM1 80 % rigid filter and its higher pressure drop.
+**2 · Submittal.** The bag filter offered is ePM1 55 %, called "F9 equivalent". The consultant wanted a high-efficiency hospital filter. Resubmit with an ePM1 80 % rigid filter, and its higher pressure drop. The ePM10 pre-filter alternative is not taken up.
 
-**3 · Factory.** At the witness test, check the holding frames: gaskets fitted, clamps on every filter, and the filter bypass class (F9 under EN 1886, about 0.5 %) on the certificate for this frame type.
+**3 · Factory.** Check the holding frames: gaskets fitted, a clamp on every filter, and the frame's bypass class on the certificate.
 
-**4 · Delivery and storage.** Filters ship separately, boxed, and must stay boxed and dry until the unit is ready. Fitting them for the building's construction stage fills them with site dust before handover.
+**4 · Delivery and storage.** Filters ship separately, boxed, and stay boxed and dry until the unit is ready.
 
-**5 · Installation.** Construction-stage filters are fitted to protect the coil while the building is still dusty, then **replaced with a clean set at handover**. The pressure-gauge tubes are fitted but one is connected backwards and reads zero.
+**5 · Installation.** Construction-stage filters protect the coil while the building is dusty. A **clean set is fitted at handover.** One gauge tube is connected backwards and reads zero; it is swapped.
 
-**6 · Start-up.** Commissioning records initial pressure drops for each stage. FAHU-02's main filter reads 40 Pa less than the others: a bag has torn in transit and the air is taking the easy way. Replace it.
+**6 · Start-up.** Commissioning records each stage's initial drop. FAHU-02's main filter reads 40 Pa less than the others: a bag torn in transit. Replaced.
 
-**7 · First summer.** After the shamal weeks, pre-filters are changed every three weeks and main filters at about two months. The facilities team asks for longer intervals; the answers are in Ch 5 (slow the louvre) and here (an ePM10 pre-filter stage and more filter area), not in a higher final pressure drop.
+**7 · First summer: the puzzle, solved.** The sales sheet's five months assumed fairly clean air, about 50 µg/m³ reaching the main filter, with no pre-filter credit. Check: $3.6\text{ kg} \div (50 \times 10^{-6} \times 5.5 \times 86\,400) \approx 150$ days.
+
+During the shamal weeks, the fine dust that passes the louvres was several times that. Take about 300 µg/m³ at the pre-filter, which catches 60 %:
+
+- the main filter receives about 120 µg/m³: $3.6 \div 0.057 \approx$ **63 days;**
+- a pre-filter holding about 1.5 kg collects about 86 g a day: about **17 days.**
+
+Nothing was wrong with the filters. The promise was made for other air. The lessons: ask what dust concentration any life claim assumes; size filter area and the pre-filter for local dust; and let the gauge decide.
 
 ```ng-explain
 id: ch07-explain-project
@@ -205,4 +292,10 @@ prompt: On paper, write the compliance line for this project's filter clause (G4
 lines: 5
 ```
 
-**In one breath:** convert EN 779 classes to ISO 16890 groups at tender and state the basis, give the final pressure drops and frames, prove the efficiency at submittal, keep filters boxed until handover and fit a clean set then, and judge change intervals by pressure drop, louvre speed and pre-filter class.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The concentrations (50 and 300 µg/m³) and the 1.5 kg pre-filter capacity are imagined for this project, to show the arithmetic. Real dust levels in Gulf cities vary widely by season and storm; for a real project use local air-quality monitoring data. Our sums: $50 \times 10^{-6} \times 475\,200 \approx 23.8$ g a day; $3600/23.8 \approx 151$; $120 \times 10^{-6} \times 475\,200 \approx 57$ g; $180 \times 10^{-6} \times 475\,200 \approx 86$ g; $1500/86 \approx 17$.
+
+</details>
+
+**In one breath:** convert EN 779 classes to ISO 16890 at tender, give the final drops and frames, prove the efficiency at submittal, fit a clean set at handover, and judge any filter life by the dust it will really meet.

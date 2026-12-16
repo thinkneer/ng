@@ -21,7 +21,7 @@ No board sets this book. The problems this chapter teaches you to solve:
 - **FAHU coil load:** mass flow times enthalpy drop; 40–65 % latent in the Gulf.
 - **Worst coil hour on a coast:** often a humid night, not the hottest afternoon.
 - **Project FAHU design-day coil load:** about 390 kW at 5.5 m³/s without recovery.
-- **Effect of a 75 % enthalpy wheel:** cuts that coil load to about 170 kW.
+- **Effect of a 75 % enthalpy wheel:** about 170 kW at equal flows; about 215 kW at the project's real flows.
 - **FAHU section order:** louvre, dampers, filters, wheel, coil, fan, silencer, fire damper.
 - **Why filters come first:** dust on a wet coil or in a wheel is hard to remove.
 - **Draw-through unit:** coil before the fan; coil under suction; fan heat after the coil.
