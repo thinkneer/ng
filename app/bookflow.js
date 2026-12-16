@@ -213,6 +213,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
   for (const pg of pages) {
     const rights = pg.segs.filter((s) => s.t.length > 30).map((s) => s.x1).sort((a, b) => a - b);
     const right = rights.length ? rights[Math.floor(rights.length * 0.9)] : pg.W;
+    const vRight = Math.max(0, ...pg.segs.map((x) => x.x1)); // the widest line kept on this page (a poem: its right edge)
     let pageStart = true;
     for (let s of pg.segs) {
       const s0 = s;
@@ -226,7 +227,9 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
         // a verse line that is the wrapped end of the line before (indented far, starts lower-case) joins it
         const gap = prev && !pageStart ? s.y - prev.y : 0;
         if (cur?.k === 'v' && gap > 0 && gap < 1.5 * s.size && /^[a-z]/.test(s.t) && s.x0 > prev.x0 + 3 * body) join = true;
-        else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size, gap: prev && (pageStart || gap > 1.7 * s.size || gap < 0) && blocks.length > 0, src: [[pg.n, s0]] }; prev = s; pageStart = false; continue; }
+        // …or the line before ran to the poem's right edge without a stop and this short one carries on in lower case
+        else if (cur?.k === 'v' && gap > 0 && gap < 1.35 * s.size && /^[a-z]/.test(s.t) && !/[.,;:!?’”"')—–-]$/.test(prev.t) && prev.x1 >= vRight - 2 && s.x0 <= prev.x0 + 3 * body && s.x1 - s.x0 < 0.5 * (vRight - s.x0)) join = true; // (a short tail, not a long line of its own)
+        else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size, gap: prev && (pageStart || gap > 1.55 * s.size || gap < 0) && blocks.length > 0, src: [[pg.n, s0]] }; prev = s; pageStart = false; continue; }
       } else if (cur && cur.k === k && (k === 'p' || k === 'small')) {
         const gap = s.y - prev.y;
         if (pageStart || gap < 0) join = !ends(cur.t) || (play && !!cur.who); // a new page or column: carry on a sentence that did not finish (a play: the speech, until the next speaker)

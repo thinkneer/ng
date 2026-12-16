@@ -318,6 +318,8 @@
 .bk .bk-speech { text-align: left; }
 .bk .bk-who { font-weight: 700; margin-right: .25em; }
 .bk .bk-who::after { content: ":"; }
+.bk .bk-v { text-align: left; hyphens: manual; -webkit-hyphens: manual; margin: 0; padding-left: 1.2em; text-indent: -1.2em; }
+.bk .bk-v--gap { margin-top: 1em; }
 .bk .bk-stanza { text-align: left; hyphens: manual; -webkit-hyphens: manual; margin-bottom: 1.1em; }
 .bk-remove { margin: var(--s-8) 0 0; text-align: center; }
 .bk-remove .btn { color: var(--ink-2, var(--text-2)); font-family: var(--font-sans); }
