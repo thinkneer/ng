@@ -37,7 +37,7 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] english-core reading-case (3 → 25 Qs)
 - [x] english-core reading-unseen (3 → 25 Qs)
 - [x] english-core writing-article-report (6 → 25 Qs)
-- [ ] english-core writing-invitation (6 Qs)
+- [x] english-core writing-invitation (6 → 25 Qs)
 - [ ] english-core: other chapters under 10 questions (writing-letter 6, writing-notice 6, then the 8-question texts), one per run, lowest first
 
 ## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
@@ -83,7 +83,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 9 (the hourly task, until Class 9 is done). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
-- class-12 english-core writing-invitation · 2026-12-16 00:35 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -280,3 +279,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-15 21:57 UTC · Class 9 · hindi ch-04 ऐसी भी बातें होती हैं (ihga104 from Drive) · new chapter in Hindi: 17 sections, Lata Mangeshkar life-line ng-steps + "माइक की ओर दबे पाँव" figure with an inverse-square ng-graph and ng-numerical (innovation), सा → पंचम numerical, AI voice-scam safety section, 25 questions, 11 cards, 20 new dictionary entries + a hindi sense on raga (23 links), 4 timeline events, 2 videos for all (Sandeep Das raga explainer, Prasar Bharati Archives *Ae Mere Watan* from the book's own link), 0 X (none credible), recipe ihga104 pages 2–12 · backfill: science ch-12 (+1 video for all, Journey to the Microcosmos Paramecium; +1 admin-only, CrashCourse Taxonomy) · next: hindi ch-05 आखिरी चट्टान तक
 - 2026-12-15 23:05 UTC · Class 9 · hindi ch-05 आखिरी चट्टान तक (ihga105 from Drive) · new chapter in Hindi: 17 sections (eight-stage journey ng-steps + mnemonic, छह "द" genre steps + mnemonic, alankar fill + उपमा/रूपक tip, क्रिया-विशेषण कैसे-कब-कहाँ-कितना mnemonic, Vivekananda discovery card, catamaran and sand-mineral side notes, unemployment % numerical), innovation: "क्षितिज कितना दूर?" ng-figure (3 pins) + ng-draw + ng-graph + ng-numerical with d ≈ 3.57√h, 25 questions, 11 cards, 25 new dictionary entries + a hindi sense on visheshan (27 links), 4 timeline events (1892 with a PD Vivekananda photo, 1925, 1970, 2000), 2 videos for all (minutephysics sky/sunset colours, TED-Ed two tides), 0 admin-only, 0 X (none credible), recipe ihga105 pages 2–7 · backfill: science ch-13 (2 videos for all: MinuteEarth greenhouse gases, TED-Ed ocean currents) · next: hindi ch-06 रीढ़ की हड्डी
 - 2026-12-15 23:56 UTC · Class 9 · hindi ch-06 रीढ़ की हड्डी (ihga106 from Drive) · new chapter in Hindi: 16 sections (six-scene ng-steps + mnemonic, अंतर्द्वंद्व fill, two-meanings compare, ten-point एकांकी fill, eight idioms + mnemonic, टिप्पणी frame), innovation: the real spine (own मेरुदंड figure with 4 pins + ng-draw, forward-head-load graph and numerical L ≈ 5 + 25 sin θ) + female literacy 1951/2011 numerical + Dowry Act side note, 25 questions, 10 cards, 26 new dictionary entries + hindi senses on vertebra and irony (28 links), 3 timeline events, 3 videos for all (2 NCERT OFFICIAL from the book's list, TED-Ed posture), 0 admin-only, 0 X (none credible), recipe ihga106 pages 2–13 play mode · backfill: social-science ch-04 (3 CrashCourse World History videos for all) · next: hindi ch-07 मैं और मेरा देश
+- 2026-12-16 00:55 UTC · Class 12 · Priority: english-core writing-invitation question bank (writing skill; no NCERT chapter) · 6 → 25 Qs: 7 warm-up MCQs, 5 two-mark script-style items, 7 four-mark tasks (3 formal cards incl. family hosts, informal invitation, formal acceptance, formal regret, informal acceptance); old q03–q06 script-style top-level answers, q01–q02 hints, two wrong weekdays fixed; RSVP recall front + card label sizes fixed · bank-check: English uses fixed papers only (none yet) · videos/X skipped (question-bank item) · 2-hourly task already off · next: english-core writing-letter (6 Qs)

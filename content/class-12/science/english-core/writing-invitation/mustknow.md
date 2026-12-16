@@ -16,7 +16,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 - **Informal invitation:** a short friendly letter in first person with address, date, salutation, closing.
 - **Formula of invitation:** "request(s) the pleasure of your company" or "cordially invite(s) you".
 - **Card details:** host, occasion, day and date, time, venue, chief guest, RSVP.
-- **RSVP:** reply requested; name and contact at the bottom left of a card.
+- **RSVP on a card:** reply requested; name and contact at the bottom left of a card.
 - **Formal reply:** third person, boxed; thanks, occasion, accept or regret, reason, good wishes.
 - **Informal reply:** first person letter; thanks, clear yes/no, brief reason, warm close.
 - **Regret formula:** "regret(s) their inability to attend owing to…".
