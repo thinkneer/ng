@@ -124,6 +124,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 16 Dec · Class 12 English flamingo-08 (Going Places): the old notes had the **plot order** wrong (match placed last); write the beat order from the PDF first and check plot steps, cards and the formulas plot box against it.
+- Who-said/who-did slips cluster in reported dialogue (who told the father, who asked for the autograph, who calls it nonsense): list each speaker's lines from the PDF before rewriting.
+- A shift of tense or person (present tense + 'you' in the arcade) is the story's evidence for 'imagined'; give it its own section and a hedged tip ('most likely imagined', two clues).
+- The book's *Understanding the text* questions (background indicators, what a character symbolises) map straight onto vsa2/la5 items; the *Talking about the text* prompt makes a good magazine article.
 - 16 Dec · Class 12 English flamingo-07 (The Interview): the worst slip was a swapped setting (the 3,000-copy forecast was the *American* publisher's for the US, not Italy): numbers in old notes are where wrong settings hide, so check each number's who and where against the book.
 - An interview chapter splits into one section per question asked, plus a *Words and form* section for its linker/signaller exercise; a 2-column fill (words → linker or signaller) makes a clean quick check.
 - Keep the order of a speaker's images (Eco's fist before the lift) and the exact framing of quoted remarks (an observation that turned into publication, not praise): extract cases test both.

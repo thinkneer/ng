@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "plot",
     "stem": "According to Jansie, where were she and Sophie most likely to end up working?",
-    "options": ["A boutique in the city", "The biscuit factory", "A football club", "Royce's department store"],
+    "options": [
+      "A boutique in the city",
+      "The biscuit factory",
+      "A football club",
+      "Royce's department store"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** Jansie reminds Sophie that both are earmarked for the biscuit factory."
+    "model_answer": "**(b)** Jansie reminds Sophie that both are earmarked for the biscuit factory.",
+    "hint": "Jansie's word for their future is a factory, not a shop."
   },
   {
     "id": "eng-flamingo-08-q02",
@@ -28,7 +34,8 @@
       "he agreed with all her plans"
     ],
     "answer": "C",
-    "model_answer": "**(c)** She was jealous of his unknown world and longed to be taken into it."
+    "model_answer": "**(c)** His silence made her imagine places and people she knew nothing about; she was jealous of that world and longed to be taken into it.",
+    "hint": "It was his silence, not his fame or money."
   },
   {
     "id": "eng-flamingo-08-q03",
@@ -38,40 +45,66 @@
     "stars": 3,
     "label": "SQP-style",
     "topic": "extract-based",
-    "stem": "Read the passage in the chapter where Sophie sits alone on the wooden bench under the elm by the canal, waiting for Danny Casey as the light fades, imagining his arrival and already knowing what she will have to tell Geoff when he does not come. Answer the questions that follow.",
-    "hint": "Childhood haunt; loneliness; dream vs reality; fear of killing Geoff's hope; fantasy continues.",
+    "stem": "Read the passage in which Sophie sits on the wooden bench under the solitary elm by the canal after dark, imagines Danny Casey coming out of the shadows, slowly begins to weigh the thought that he will not come, and pictures Geoff's disappointed face when she tells him. Answer the questions that follow.",
+    "hint": "Childhood haunt and lovers' bench; hope → doubt → resignation; Geoff's face; 'we know how it was'.",
     "parts": [
       {
         "id": "a",
-        "stem": "Why has Sophie chosen this particular place to wait?",
+        "stem": "Why has Sophie chosen this place to wait?",
         "marks": 1,
-        "model_answer": "It is a quiet, private spot — the bench by the canal where she and Geoff used to come as children — away from the eyes of the neighbourhood.",
-        "scheme": [{ "step": "Private childhood haunt by the canal", "marks": 1 }]
+        "model_answer": "A <u>quiet, sheltered spot</u> where she played as a child and where lovers sometimes come: <u>perfect for a meeting no one should see</u>.",
+        "scheme": [
+          {
+            "step": "Private, sheltered childhood spot where lovers meet",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
-        "stem": "What does Sophie dread most about Casey not coming? (A) missing the match (B) Jansie's teasing (C) telling Geoff and watching his hope die (D) her father's anger",
+        "stem": "What does Sophie dread most about Casey not coming? (A) missing the next match (B) Jansie's teasing (C) Geoff's disappointment when she tells him (D) losing her way in the dark",
         "marks": 1,
-        "options": ["missing the match", "Jansie's teasing", "telling Geoff and watching his hope die", "her father's anger"],
-        "answer": "C",
-        "model_answer": "(C) She imagines Geoff's face as she tells him Casey did not come.",
-        "scheme": [{ "step": "Option C", "marks": 1 }]
+        "model_answer": "(C) <mark>Geoff's disappointed face</mark> when she tells him Casey did not come.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "missing the next match",
+          "Jansie's teasing",
+          "Geoff's disappointment when she tells him",
+          "losing her way in the dark"
+        ],
+        "answer": "C"
       },
       {
         "id": "c",
-        "stem": "What is ironic about Sophie's state of mind in this scene?",
+        "stem": "How does Sophie's state of mind change as she waits?",
         "marks": 1,
-        "model_answer": "Even while she knows he will not come, she goes on seeing him arrive — the fantasy survives the failure of reality.",
-        "scheme": [{ "step": "Knows he won't come yet keeps imagining him", "marks": 1 }]
+        "model_answer": "From <u>imagining his arrival</u> to <u>pangs of doubt</u> and finally a slow <u>resignation</u> and sadness.",
+        "scheme": [
+          {
+            "step": "Hope → doubt → resignation",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
-        "stem": "Which theme of the story does this passage best illustrate?",
+        "stem": "Which theme does this passage best illustrate?",
         "marks": 1,
-        "model_answer": "The gap between adolescent fantasy and reality, and the loneliness of a dreamer.",
-        "scheme": [{ "step": "Fantasy vs reality / loneliness of the dreamer", "marks": 1 }]
+        "model_answer": "The gap between <u>adolescent fantasy and reality</u>, and the <u>loneliness</u> of a dreamer who still clings to 'we know how it was'.",
+        "scheme": [
+          {
+            "step": "Fantasy vs reality / loneliness of the dreamer",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** A <u>quiet, sheltered spot</u> where she played as a child and where lovers sometimes come: <u>perfect for a meeting no one should see</u>.\n\n**(b)** (C) <mark>Geoff's disappointed face</mark> when she tells him Casey did not come.\n\n**(c)** From <u>imagining his arrival</u> to <u>pangs of doubt</u> and finally a slow <u>resignation</u> and sadness.\n\n**(d)** The gap between <u>adolescent fantasy and reality</u>, and the <u>loneliness</u> of a dreamer who still clings to 'we know how it was'.\n\n:::tip Your answer must contain\n- private childhood spot\n- the right option letter\n- hope, doubt, resignation\n- fantasy vs reality\n:::\n\n**Marks are lost for:** saying she and Geoff used to sit there, or that someone catches her lying."
   },
   {
     "id": "eng-flamingo-08-q04",
@@ -82,11 +115,17 @@
     "label": "PYQ-style",
     "topic": "Sophie vs Jansie",
     "stem": "How are Sophie and Jansie different from each other? (40–50 words)",
-    "hint": "Dreamer vs realist, with examples.",
-    "model_answer": "Sophie is a dreamer who refuses the life laid out for her: she talks of owning a boutique, becoming an actress or a fashion designer, and invents a meeting with Danny Casey. Jansie is practical and down-to-earth; she knows both girls are earmarked for the biscuit factory and keeps reminding Sophie to be sensible.",
+    "hint": "One quality and one example for each girl.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSophie is a <u>dreamer</u>: she plans a boutique, then acting or fashion design, and tells a story of meeting Danny Casey. Jansie is <u>practical</u>: she knows <mark>both girls are earmarked for the biscuit factory</mark>, tells Sophie to be sensible, and is a little nosey about others' secrets.\n\n:::tip Your answer must contain\n- Sophie: dreamer, with one example\n- Jansie: realist, biscuit factory\n:::\n\n**Marks are lost for:** describing only one girl, or calling Jansie cruel; she is sad, not unkind.",
     "scheme": [
-      { "step": "Sophie: dreamer, ambitions, fantasy", "marks": 1 },
-      { "step": "Jansie: realist, biscuit factory, warns Sophie", "marks": 1 }
+      {
+        "step": "Sophie: dreamer, ambitions, fantasy",
+        "marks": 1
+      },
+      {
+        "step": "Jansie: realist, biscuit factory, warns Sophie",
+        "marks": 1
+      }
     ]
   },
   {
@@ -98,11 +137,17 @@
     "label": "PYQ-style",
     "topic": "Danny Casey story",
     "stem": "What did Sophie tell Geoff about Danny Casey, and how did her father react? (40–50 words)",
-    "hint": "Arcade, Royce's, green eyes, autograph, date; father: wild stories, trouble.",
-    "model_answer": "Sophie claimed she had met Danny Casey in the arcade outside Royce's; he had spoken to her kindly, had green eyes, was not very tall, and had agreed to meet her again the following week. Her father snorted in disbelief, warning that her wild stories would land her in trouble, and turned to his own memories of Casey's play.",
+    "hint": "Arcade, eyes, autograph for Derek, a date; who told the father and what he said.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSophie said she met Casey in the <u>arcade outside Royce's</u>: green eyes, not so tall, no pen for an autograph, and <u>a date next week</u>. When <u>Geoff told their father</u>, he looked at her with disdain and called it <mark>another of her wild stories</mark> that would land her in trouble.\n\n:::tip Your answer must contain\n- two details and the date\n- father: disdain, wild stories, trouble\n:::\n\n**Marks are lost for:** saying Sophie told her father herself, or inventing the father's memories of Casey's play.",
     "scheme": [
-      { "step": "The claimed meeting with at least two details and the promised date", "marks": 1 },
-      { "step": "Father's disbelief and warning about wild stories", "marks": 1 }
+      {
+        "step": "The claimed meeting with two details and the promised date",
+        "marks": 1
+      },
+      {
+        "step": "Father's disdain and warning about wild stories",
+        "marks": 1
+      }
     ]
   },
   {
@@ -114,11 +159,17 @@
     "label": "PYQ-style",
     "topic": "Geoff",
     "stem": "Why did Sophie long to be part of Geoff's world? (40–50 words)",
-    "hint": "Silence, unknown areas, pillion ride, welcomed and loved.",
-    "model_answer": "Geoff, her silent elder brother, worked across the city and spoke little, so Sophie imagined he had whole areas of life — places and people — she knew nothing about. Jealous of that hidden world, she dreamt of riding pillion on his motorcycle into it, to be welcomed and loved somewhere larger than her cramped home.",
+    "hint": "Silence, the unknown world, the motorcycle daydream.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nGeoff, an apprentice mechanic, spoke little, so Sophie imagined <u>places and people she had never seen</u> behind his silence and was jealous of them. She dreamt of <u>riding behind him on his motorcycle</u>, he in black leathers, she in a yellow dress, <mark>with the world rising to applaud them</mark>.\n\n:::tip Your answer must contain\n- silence hides an unknown world; jealousy\n- the motorcycle daydream\n:::\n\n**Marks are lost for:** writing that Geoff was a footballer or that he took her out on the motorcycle.",
     "scheme": [
-      { "step": "Geoff's silence and suspected unknown world; her jealousy", "marks": 1 },
-      { "step": "Dream of riding pillion into a world where she is welcomed", "marks": 1 }
+      {
+        "step": "Geoff's silence and the unknown world; her jealousy",
+        "marks": 1
+      },
+      {
+        "step": "The motorcycle daydream of being welcomed",
+        "marks": 1
+      }
     ]
   },
   {
@@ -130,13 +181,25 @@
     "label": "PYQ-style",
     "topic": "fantasy vs reality",
     "stem": "'Sophie lives in a world of dreams that has little to do with her real life.' Discuss with reference to 'Going Places'. Is her dreaming harmful? (120–150 words)",
-    "hint": "Dreams (boutique, fame, Geoff's world, Casey) → reality (home, factory, father) → lie becomes belief → canal → judgement: natural but escapist.",
-    "model_answer": "Sophie's imagination runs far ahead of her life. She plans a boutique, or a career as an actress or fashion designer, while Jansie reminds her that the biscuit factory awaits them both. She longs to enter the unknown world of her silent brother Geoff. Above all she invents a meeting with the footballer Danny Casey — kind words in the arcade, green eyes, a promised date — and, once told, the story becomes real to her.\n\nHer real life is a cramped house, a tired mother at the sink and a father who dismisses her wild stories. Reality asserts itself by the canal, where she waits in the fading light for a man who was never going to come, and at the stadium, where Casey scores for the whole crowd and not for her.\n\nDreaming is natural at her age and gives her a sense of worth her surroundings deny. It becomes harmful only because it replaces effort with fantasy and leaves her lonelier each time the dream fails.",
+    "hint": "Dreams → reality → canal and arcade replay → your judgement.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nSophie's imagination runs far ahead of her life. She plans a boutique, or a career as an actress or designer, while Jansie reminds her that <u>the biscuit factory awaits them both</u>. She longs to ride into the unknown world of her silent brother Geoff, and she tells a story of meeting the footballer Danny Casey, with green eyes, no pen and a date next week.\n\nHer real life is a <u>cramped house</u>, a tired mother at the sink and a father who calls her tales wild stories. Reality arrives by the canal, where she waits after dark for a man who never comes, and in the arcade, where she <u>replays the meeting in her head</u>.\n\nDreaming is natural at her age and gives her worth her world denies. <mark>It turns harmful when it replaces effort</mark> and leaves her lonelier each time it fails.\n\n:::tip Your answer must contain\n- dreams with examples\n- her real home and future\n- canal and the replay\n- a balanced judgement\n:::\n\n**Marks are lost for:** retelling the plot without judging, or calling Sophie a liar and nothing more.",
     "scheme": [
-      { "step": "Her dreams: boutique/fame, Geoff's world, Casey fantasy with details", "marks": 2 },
-      { "step": "Her reality: home, family, factory; canal and stadium", "marks": 1.5 },
-      { "step": "Evaluation of the dreaming — natural yet escapist", "marks": 1 },
-      { "step": "Organisation, expression and length", "marks": 0.5 }
+      {
+        "step": "Her dreams: boutique/fame, Geoff's world, the Casey story with details",
+        "marks": 2
+      },
+      {
+        "step": "Her reality: home, family, factory; the canal and the arcade replay",
+        "marks": 1
+      },
+      {
+        "step": "Evaluation of the dreaming: natural yet escapist",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -148,13 +211,559 @@
     "label": "PYQ-style",
     "topic": "title",
     "stem": "How far is the title 'Going Places' appropriate to the story? Discuss. (120–150 words)",
-    "hint": "Meaning of the idiom → Sophie's belief → her actual journey (home, arcade, canal, stadium) → irony → sympathy.",
-    "model_answer": "To be 'going places' is to be heading for success, and Sophie is certain she is. She will own a boutique, or act, or design clothes; she will ride pillion into Geoff's unknown world; she will be seen about town with Danny Casey. In her mind she travels far.\n\nIn fact she goes almost nowhere. Her real journeys are from school to a crowded kitchen, to the arcade where she only imagines meeting Casey, to a bench by the canal where she waits in vain, and to the stadium where she watches her hero from the stands like everyone else. Jansie's biscuit factory is the destination her class has fixed for her.\n\nThe title is therefore ironic: the only places Sophie goes are the ones in her head. Yet Barton uses the irony gently. Sophie's dreams are the wish of every young person to be more than their circumstances allow, and the title holds both her hope and its sadness.",
+    "hint": "Meaning of the idiom → where she dreams of going → where she really goes → gentle irony.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nTo be 'going places' is to be <u>heading for success</u>, and Sophie is sure she is. She will own a boutique, act or design clothes; she will ride into Geoff's grown-up world; Danny Casey will meet her again. In her mind she travels far.\n\nIn fact she goes almost nowhere. Her real journeys are from school to a crowded kitchen, to the stands where she watches Casey like fifty thousand others, to a bench by the canal where <u>nobody comes</u>, and back through the arcade where she only replays the meeting. Jansie's biscuit factory is where her class has placed her.\n\nThe title is therefore <mark>ironic: the only places Sophie goes are in her head</mark>. Yet Barton is gentle. Her dreams are every young person's wish to be more than their circumstances, and the title holds both her hope and its sadness.\n\n:::tip Your answer must contain\n- meaning of the idiom\n- imagined vs real places\n- the irony\n- a sympathetic close\n:::\n\n**Marks are lost for:** explaining the idiom without the irony, or forgetting the factory.",
     "scheme": [
-      { "step": "Meaning of the idiom and Sophie's belief in it", "marks": 1 },
-      { "step": "Her imagined destinations vs her real movements (arcade, canal, stadium, factory)", "marks": 2 },
-      { "step": "The irony explained", "marks": 1 },
-      { "step": "Balanced conclusion; expression and length", "marks": 1 }
+      {
+        "step": "Meaning of the idiom and Sophie's belief in it",
+        "marks": 1
+      },
+      {
+        "step": "Her imagined destinations vs her real movements (stands, canal, arcade, factory)",
+        "marks": 2
+      },
+      {
+        "step": "The irony explained",
+        "marks": 1
+      },
+      {
+        "step": "Balanced conclusion; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-flamingo-08-q09",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "Jansie says she would have thought Sophie's father would be 'chuffed'. In this colloquial word she means he would be",
+    "options": [
+      "angry",
+      "delighted",
+      "embarrassed",
+      "worried"
+    ],
+    "answer": "B",
+    "hint": "A colloquial British word for a happy feeling.",
+    "model_answer": "**(b)** *Chuffed* is informal British English for very pleased.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q10",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "plot",
+    "stem": "Who first told Sophie's father that she had met Danny Casey?",
+    "options": [
+      "Sophie herself",
+      "Jansie",
+      "Geoff",
+      "Little Derek"
+    ],
+    "answer": "C",
+    "hint": "It happened at home, in front of Sophie.",
+    "model_answer": "**(c)** Geoff told him, which is why Sophie wriggled at the table.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q11",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "father",
+    "stem": "When he hears about Casey, Sophie's father says reverently that he once knew a man who had known",
+    "options": [
+      "Danny Casey's coach",
+      "Tom Finney",
+      "the United captain",
+      "Mary Quant"
+    ],
+    "answer": "B",
+    "hint": "A famous English footballer of an earlier time.",
+    "model_answer": "**(b)** Tom Finney; the boast shows the father's own hero worship.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q12",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "match",
+    "stem": "What happened at the Saturday match?",
+    "options": [
+      "United lost and Casey was dropped",
+      "United won two-nil and Casey scored the second goal",
+      "Casey scored a hat-trick",
+      "The match was rained off"
+    ],
+    "answer": "B",
+    "hint": "Two goals, one of them Casey's.",
+    "model_answer": "**(b)** United won two-nil; Casey went round two defenders and scored the second goal.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q13",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Jansie",
+    "stem": "Why did Sophie 'breathe more easily' while talking to Jansie?",
+    "options": [
+      "Jansie promised to keep the secret",
+      "Jansie had not heard about the date, so Geoff had kept that part secret",
+      "Jansie did not believe the story",
+      "Her father had not heard the story"
+    ],
+    "answer": "B",
+    "hint": "What did Geoff leave out when he told Frank?",
+    "model_answer": "**(b)** Geoff had not told about the date, so he had not let her down; he believed in her.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q14",
+    "chapter": "flamingo-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "style",
+    "stem": "Near the end, the meeting with Casey is told again in the present tense and with 'you'. This mainly shows that",
+    "options": [
+      "Sophie is writing a letter to Casey",
+      "the meeting is being replayed in Sophie's imagination",
+      "Casey finally arrives at the arcade",
+      "Jansie is telling the story"
+    ],
+    "answer": "B",
+    "hint": "A change of tense and person often moves us inside a mind.",
+    "model_answer": "**(b)** The shift to *he turns*, *you look away* shows the meeting is a scene she replays in her head.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q15",
+    "chapter": "flamingo-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Sophie, at home after school, says she will buy a boutique if she comes into money; her father, eating shepherd's pie, retorts that she should buy the family a decent house; little Derek says she thinks money grows on trees; and Sophie watches her mother's crooked back at the sink and the delicate bow on her apron strings. Answer the questions that follow.",
+    "hint": "Money retort; Derek's tease; the bow against the back; what it says about the family.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does the father's reply show about the family's needs?",
+        "marks": 1,
+        "model_answer": "They need <u>a decent house</u> more than any shop: money is short and the <u>present home is cramped</u>.",
+        "scheme": [
+          {
+            "step": "Need for a decent house; little money",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What does Derek mean by his remark?",
+        "marks": 1,
+        "model_answer": "That Sophie <u>thinks money comes easily</u>, without work.",
+        "scheme": [
+          {
+            "step": "Sophie thinks money is easy to get",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The 'incongruity' Sophie notices is between (A) the rich food and the poor house (B) the delicate apron bow and her mother's crooked back (C) her father's vest and the television (D) the steam and the rain (A) the rich food and the poor house (B) the delicate apron bow and her mother's crooked back (C) her father's vest and the television (D) the steam and the rain",
+        "marks": 1,
+        "model_answer": "(B) <mark>the delicate bow against the bent, tired back</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "the rich food and the poor house",
+          "the delicate apron bow and her mother's crooked back",
+          "her father's vest and the television",
+          "the steam and the rain"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "Why does Sophie feel a tightening in her throat?",
+        "marks": 1,
+        "model_answer": "She is <u>close to tears</u> at the cramped, weary life around her, so far from her dreams.",
+        "scheme": [
+          {
+            "step": "Close to tears at the family's hard life",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** They need <u>a decent house</u> more than any shop: money is short and the <u>present home is cramped</u>.\n\n**(b)** That Sophie <u>thinks money comes easily</u>, without work.\n\n**(c)** (B) <mark>the delicate bow against the bent, tired back</mark>.\n\n**(d)** She is <u>close to tears</u> at the cramped, weary life around her, so far from her dreams.\n\n:::tip Your answer must contain\n- a decent house; little money\n- money comes easily\n- the right option letter\n- close to tears at the hard life\n:::\n\n**Marks are lost for:** reading 'tightening in her throat' literally as an illness."
+  },
+  {
+    "id": "eng-flamingo-08-q16",
+    "chapter": "flamingo-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in Geoff's bedroom, where a lamp lights a poster of United's first team with three photos of Casey, Sophie begs Geoff to promise to tell no one, Geoff jeers that Casey must have strings of girls, and Sophie gives her full account of the meeting outside Royce's. Answer the questions that follow.",
+    "hint": "Why secrecy; what Geoff thinks; who asked for the autograph; Sophie's account of Casey's mood.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why does Sophie make Geoff promise to tell no one?",
+        "marks": 1,
+        "model_answer": "She fears her <u>father would 'murder' her</u>, that is, be furious, if he believed she had a date.",
+        "scheme": [
+          {
+            "step": "Fear of the father's anger",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "For whom did Sophie say she wanted the autograph? (A) herself (B) Jansie (C) little Derek (D) her father (A) herself (B) Jansie (C) little Derek (D) her father",
+        "marks": 1,
+        "model_answer": "(C) for <u>little Derek</u>; <mark>neither she nor Casey had paper or a pen</mark>.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "herself",
+          "Jansie",
+          "little Derek",
+          "her father"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "c",
+        "stem": "How, according to Sophie, did Casey seem?",
+        "marks": 1,
+        "model_answer": "<u>Lonely</u>, a long way from the west of Ireland, and surprised when she spoke to him.",
+        "scheme": [
+          {
+            "step": "Lonely, far from home",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What is Geoff's final verdict on her story?",
+        "marks": 1,
+        "model_answer": "It is <u>the unlikeliest thing he has ever heard</u>, though he does not stop her telling it.",
+        "scheme": [
+          {
+            "step": "The unlikeliest thing he ever heard",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** She fears her <u>father would 'murder' her</u>, that is, be furious, if he believed she had a date.\n\n**(b)** (C) for <u>little Derek</u>; <mark>neither she nor Casey had paper or a pen</mark>.\n\n**(c)** <u>Lonely</u>, a long way from the west of Ireland, and surprised when she spoke to him.\n\n**(d)** It is <u>the unlikeliest thing he has ever heard</u>, though he does not stop her telling it.\n\n:::tip Your answer must contain\n- fear of the father\n- the right option letter\n- lonely, far from Ireland\n- unlikeliest thing\n:::\n\n**Marks are lost for:** saying Casey asked for Sophie's autograph, or that Geoff believed every word."
+  },
+  {
+    "id": "eng-flamingo-08-q17",
+    "chapter": "flamingo-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the closing passage in which Sophie, coming home through the arcade, pictures Danny Casey outside Royce's again: he reddens, his eyes are level with hers, his nose is freckled, his green eyes are shy like a gazelle's, and he has no pen; then she sees last Saturday's goal once more, with fifty thousand people roaring. Answer the questions that follow.",
+    "hint": "Tense and person; the gazelle; what the details suggest; how the story ends.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What change in the way the story is told marks this passage?",
+        "marks": 1,
+        "model_answer": "It moves into the <u>present tense</u> and speaks of <u>'you'</u>, as if the scene is happening now.",
+        "scheme": [
+          {
+            "step": "Present tense and second person",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The comparison of his eyes to a gazelle's suggests they are (A) fierce (B) gentle and shy (C) tired (D) cunning (A) fierce (B) gentle and shy (C) tired (D) cunning",
+        "marks": 1,
+        "model_answer": "(B) <mark>gentle and shy, almost afraid</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "fierce",
+          "gentle and shy",
+          "tired",
+          "cunning"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "c",
+        "stem": "What does the replay suggest about the meeting?",
+        "marks": 1,
+        "model_answer": "That it was <u>most likely imagined</u>: she is rehearsing a scene in her head, not remembering a fact.",
+        "scheme": [
+          {
+            "step": "Meeting most likely imagined",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Why does the story end with the goal and the crowd?",
+        "marks": 1,
+        "model_answer": "The real Casey <u>belongs to fifty thousand people</u>; Sophie's Casey exists only in her mind.",
+        "scheme": [
+          {
+            "step": "Real hero belongs to the crowd, not to her",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** It moves into the <u>present tense</u> and speaks of <u>'you'</u>, as if the scene is happening now.\n\n**(b)** (B) <mark>gentle and shy, almost afraid</mark>.\n\n**(c)** That it was <u>most likely imagined</u>: she is rehearsing a scene in her head, not remembering a fact.\n\n**(d)** The real Casey <u>belongs to fifty thousand people</u>; Sophie's Casey exists only in her mind.\n\n:::tip Your answer must contain\n- present tense and 'you'\n- the right option letter\n- most likely imagined\n- the hero belongs to the crowd\n:::\n\n**Marks are lost for:** saying Casey turned up at the canal, or ignoring the change of tense."
+  },
+  {
+    "id": "eng-flamingo-08-q18",
+    "chapter": "flamingo-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "family background",
+    "stem": "What socio-economic background did Sophie belong to? Give two indicators from the story. (40–50 words)",
+    "hint": "Working class; house, jobs, the factory.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSophie belongs to a <u>working-class family</u> with little money. Her father does manual work and comes home grimy; her mother is worn out at the sink; the house is <u>small and cluttered</u>; Geoff is an apprentice mechanic, and <mark>the biscuit factory is expected to be Sophie's future</mark>.\n\n:::tip Your answer must contain\n- working class\n- two indicators\n:::\n\n**Marks are lost for:** naming the class without evidence from the story.",
+    "scheme": [
+      {
+        "step": "Working-class, poor background",
+        "marks": 1
+      },
+      {
+        "step": "Two indicators: house, jobs, the factory",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q19",
+    "chapter": "flamingo-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Sophie's wriggle",
+    "stem": "Why did Sophie wriggle when Geoff told their father she had met Danny Casey? (40–50 words)",
+    "hint": "She had kept it from Dad; what might he do?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSophie had <u>not told her father</u>, and she feared his scorn. She knew he looked down on her 'wild stories' and might be angry, especially if he heard about the <u>date</u>. Her wriggle shows <mark>embarrassment and fear of being disbelieved</mark>, and her hurt that Geoff spoke out.\n\n:::tip Your answer must contain\n- she had kept it from Dad\n- fear of scorn or anger\n:::\n\n**Marks are lost for:** saying she wriggled because she was excited to tell.",
+    "scheme": [
+      {
+        "step": "She had not told her father; fear of scorn",
+        "marks": 1
+      },
+      {
+        "step": "Embarrassment, fear of disbelief or anger",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q20",
+    "chapter": "flamingo-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Geoff's belief",
+    "stem": "Does Geoff believe Sophie's story about Danny Casey? Give reasons. (40–50 words)",
+    "hint": "His words vs what he does with the secret.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nGeoff <u>doubts the story</u>: he jeers that Casey must have strings of girls and calls it the unlikeliest thing he ever heard. Yet he repeats it to their father and Frank, and <mark>keeps the date secret</mark>. He seems half to believe her, or at least to protect her.\n\n:::tip Your answer must contain\n- his doubts in his words\n- keeps the date secret: half believes\n:::\n\n**Marks are lost for:** giving only yes or no, without both sides.",
+    "scheme": [
+      {
+        "step": "His doubts: jeers, unlikeliest thing",
+        "marks": 1
+      },
+      {
+        "step": "Keeps the date secret: half belief or loyalty",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q21",
+    "chapter": "flamingo-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "head on shoulders",
+    "stem": "'If he keeps his head on his shoulders.' What does the father mean, and what does it show about him? (40–50 words)",
+    "hint": "An idiom about staying sensible; the father as a football fan.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe means Casey will become great <u>only if he stays sensible</u> and is not spoiled by fame, money and distractions. It shows the father is <u>a keen, knowing football fan</u> who worries about young players, <mark>though he shows no such care for his daughter's dreams</mark>.\n\n:::tip Your answer must contain\n- stay sensible despite fame\n- the father as a fan; the contrast\n:::\n\n**Marks are lost for:** explaining the words literally.",
+    "scheme": [
+      {
+        "step": "Meaning: stay sensible, not spoiled by fame",
+        "marks": 1
+      },
+      {
+        "step": "What it shows about the father",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q22",
+    "chapter": "flamingo-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "present participle",
+    "stem": "How does Barton use present participles such as 'coming home from school'? Explain with two examples from the story. (40–50 words)",
+    "hint": "Two actions at the same time, without 'was'.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nA present participle without a helping verb shows an action <u>happening at the same time</u> as the main verb. 'Sophie said, coming home from school' means she spoke while walking home; 'Jansie, linking arms with her, looked doubtful' joins two actions. <mark>One sentence carries two actions.</mark>\n\n:::tip Your answer must contain\n- simultaneous action\n- two examples\n:::\n\n**Marks are lost for:** defining the participle without examples from the story.",
+    "scheme": [
+      {
+        "step": "Use: two actions at the same time, no helping verb",
+        "marks": 1
+      },
+      {
+        "step": "Two correct examples from the story",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q23",
+    "chapter": "flamingo-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Geoff",
+    "stem": "Why did Sophie like her brother Geoff more than any other person? From her point of view, what did he symbolise? (120–150 words)",
+    "hint": "His silence, his work across the city, the daydream, his loyalty; what he stands for.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nGeoff is three years out of school, an apprentice mechanic who travels to the far side of the city. He hardly speaks, and Sophie is <u>jealous of his silence</u>: behind it she imagines places and interesting people she has never seen.\n\nTo her he <mark>stands for freedom, adulthood and the wide world outside her cramped home</mark>. In her daydream she rides behind him on his motorcycle, he in black leathers and she in a yellow dress, while the world applauds. He is also the first to share her secrets, and when he keeps the date from Jansie she feels he believes in her.\n\nSo she loves him for <u>what he is and what he might open</u>: a way out. That is why, at the canal, she fears his disappointed face more than her father's anger.\n\n:::tip Your answer must contain\n- his silence and unknown world\n- freedom and adulthood\n- the daydream\n- his loyalty\n- her fear of disappointing him\n:::\n\n**Marks are lost for:** listing his job and looks without saying what he symbolises.",
+    "scheme": [
+      {
+        "step": "Why she likes him: silence, unknown world, confidant",
+        "marks": 2
+      },
+      {
+        "step": "What he symbolises, with the daydream",
+        "marks": 2
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q24",
+    "chapter": "flamingo-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "fantasising",
+    "stem": "'It is natural for teenagers to have unrealistic dreams.' Write an article for your school magazine on the benefits and dangers of such fantasising, drawing on Sophie's story. (120–150 words)",
+    "hint": "Title → benefits → dangers with Sophie → advice: a dream with a plan.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n<b>Dreams: Wings or Weights?</b><br>Every teenager dreams. Like Sophie in *Going Places*, we picture ourselves famous, admired, far from home. <u>Dreams are not foolish</u>: they lift our spirits, show us what we value, and can push us to work for a better life.\n\nThe danger begins when a dream <u>replaces effort</u>. Sophie plans a boutique but has no plan to earn the money; she builds a story about a footballer and ends up alone on a bench by the canal. <mark>A fantasy that hides from reality makes the fall harder</mark> and leaves a young person lonelier.\n\nSo dream, but tie the dream to a step: a skill to learn, a small saving, a mentor to ask. A dream with a plan becomes a goal; a dream without one is only a daydream.\n\n:::tip Your answer must contain\n- title\n- benefits\n- dangers with Sophie's example\n- practical advice\n:::\n\n**Marks are lost for:** writing only for or only against dreaming, or giving no title.",
+    "scheme": [
+      {
+        "step": "Title and benefits of dreaming",
+        "marks": 1
+      },
+      {
+        "step": "Dangers, with evidence from Sophie's story",
+        "marks": 2
+      },
+      {
+        "step": "A reasoned conclusion with practical advice",
+        "marks": 1
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-08-q25",
+    "chapter": "flamingo-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "You are Sophie. Write a diary entry for the night you waited by the canal and Danny Casey did not come. (120–150 words)",
+    "hint": "Date and time → the wait → doubt and sadness → Geoff → what you hold on to.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n<b>15 March, 9:30 p.m.</b><br>Dear Diary, I waited on the old bench under the elm until the wharf lamps were the only light. At first I could see him coming out of the shadows. Then <u>the doubts started</u>, little stabs of them, and he still didn't come.\n\nWhat hurts most is not Dad. He'll only say 'wild stories' again. It's <u>Geoff's face</u> when I tell him. He kept my secret from Jansie; he believed me, a bit. Now he'll slam the door, and I can't prove anything to anyone.\n\nWalking home I passed Dad's bicycle outside the pub and was glad. In the arcade I saw it all again: his shy green eyes, no pen. <mark>Maybe dreams don't come when you call them.</mark> But we know how it was, Danny and me. That's mine.\n\n:::tip Your answer must contain\n- diary format: date, time\n- the wait and doubt\n- fear of Geoff's disappointment\n- what she clings to\n:::\n\n**Marks are lost for:** writing in the third person, or making Casey arrive.",
+    "scheme": [
+      {
+        "step": "Format: date, time, first person, diary voice",
+        "marks": 1
+      },
+      {
+        "step": "The wait, doubt and sadness",
+        "marks": 2
+      },
+      {
+        "step": "Geoff, the arcade replay and what she holds on to",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
   }
 ]
