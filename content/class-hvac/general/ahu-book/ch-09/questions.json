@@ -1,0 +1,747 @@
+[
+ {
+  "id": "hv-ahu-09-q01",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which design hour usually sizes the cooling coil of a Gulf FAHU on 100 % outdoor air?",
+  "options": [
+   "The 46 °C afternoon",
+   "A humid night with a dew point near 30 °C",
+   "A mild winter morning",
+   "The hour of peak solar gain"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The humid night carries more enthalpy."
+ },
+ {
+  "id": "hv-ahu-09-q02",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A hydrophilic fin coating mainly:",
+  "options": [
+   "stops galvanic corrosion",
+   "makes condensate drain as a film",
+   "raises the fin's conductivity",
+   "replaces the eliminator in all cases"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** It is a drainage coating, not a corrosion barrier."
+ },
+ {
+  "id": "hv-ahu-09-q03",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Face velocity is airflow divided by:",
+  "options": [
+   "the casing cross-section",
+   "the finned face area",
+   "the tube surface area",
+   "the fin surface area"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Finned length × finned height."
+ },
+ {
+  "id": "hv-ahu-09-q04",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a counter-flow chilled-water coil, the water enters at:",
+  "options": [
+   "the air-entering side",
+   "the air-leaving side",
+   "the middle row",
+   "whichever side is nearer the pipe"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Coldest water meets the coldest air."
+ },
+ {
+  "id": "hv-ahu-09-q05",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A coil that is safe from carryover at 2.5 m/s uncoated may need an eliminator once it is coated.<br>**Reason (R):** A coating changes how drops wet and leave the fin surface.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-09-q06",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Pre-coated fin stock fully protects a coil at the coast.<br>**Reason (R):** Fins are stamped and collared after the coating is applied.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: cut edges and collars are left bare; R is true."
+ },
+ {
+  "id": "hv-ahu-09-q07",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A coil handles 5.0 kg/s of air entering at 68 kJ/kg and leaving at 34 kJ/kg. Find the coil load.",
+  "hint": "Mass flow times enthalpy drop.",
+  "model_answer": "**Approach:** energy balance on the air.\n\n$$\\dot Q = 5.0 \\times (68 - 34)$$\n\n$$\\boxed{\\dot Q = 170 \\text{ kW}}$$\n\n**Where people slip:** using the volume flow.\n\n:::tip A complete answer shows\n- Δh\n- load\n:::",
+  "scheme": [
+   {
+    "step": "Δh = 34",
+    "marks": 1
+   },
+   {
+    "step": "170 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q08",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A coil passes 4.2 m³/s through a finned face 1.8 m long and 1.2 m high. Find the face velocity and say whether an eliminator is likely to be needed.",
+  "hint": "Area first.",
+  "model_answer": "**Approach:** definition.\n\n$$v_f = \\frac{4.2}{1.8 \\times 1.2} = \\frac{4.2}{2.16}$$\n\n$$\\boxed{v_f \\approx 1.94 \\text{ m/s}}$$\n\nBelow the usual 2.5 m/s: an eliminator is <mark>unlikely to be needed</mark>, but confirm the maker's limit for this fin and coating.\n\n**Where people slip:** using the casing size.\n\n:::tip A complete answer shows\n- velocity\n- judgement\n:::",
+  "scheme": [
+   {
+    "step": "1.94 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Judgement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q09",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A coil takes 236 kW with chilled water rising by 8 K. Find the water mass flow ($c_p$ = 4.19 kJ/kg·K).",
+  "hint": "Same energy, water side.",
+  "model_answer": "**Approach:** energy balance on the water.\n\n$$\\dot m_w = \\frac{236}{4.19 \\times 8}$$\n\n$$\\boxed{\\dot m_w \\approx 7.0 \\text{ kg/s}}$$\n\n**Where people slip:** using the air-side ΔT.\n\n:::tip A complete answer shows\n- formula\n- value\n:::",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "7.0 kg/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q10",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Air enters a coil at 30 °C and leaves at 13 °C; the ADP is 10 °C. Find the bypass factor and the contact factor.",
+  "hint": "Distance still to go over distance available.",
+  "model_answer": "**Approach:** definition.\n\n$$\\text{BF} = \\frac{13 - 10}{30 - 10} = 0.15$$\n\n$$\\boxed{\\text{BF} = 0.15;\\ \\text{CF} = 0.85}$$\n\n**Where people slip:** dividing by the off-coil temperature.\n\n:::tip A complete answer shows\n- BF\n- CF\n:::",
+  "scheme": [
+   {
+    "step": "BF",
+    "marks": 1
+   },
+   {
+    "step": "CF",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q11",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a humid night can need more coil capacity than a 46 °C afternoon for a Gulf FAHU on 100 % outdoor air.",
+  "hint": "Compare enthalpies, not temperatures.",
+  "model_answer": "**Approach:** the coil removes enthalpy, sensible plus latent.\n\n1. The afternoon: 46 °C but dew point about 24 °C: about <u>95 kJ/kg</u>.\n2. The humid night: 34 °C but dew point about 30 °C: about <u>104 kJ/kg</u>.\n3. The water content dominates, so <mark>the night needs more</mark> (project: about 236 against 213 kW after the wheel).\n\n**Where people slip:** sizing on dry-bulb temperature.\n\n:::tip A complete answer shows\n- day enthalpy\n- night enthalpy\n- conclusion\n:::",
+  "scheme": [
+   {
+    "step": "Day",
+    "marks": 1
+   },
+   {
+    "step": "Night",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q12",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A contractor says 'the fins are hydrophilic, so they are protected for the coast'. Correct this.",
+  "hint": "Two different coatings.",
+  "model_answer": "**Approach:** separate the jobs.\n\n1. Hydrophilic coating: <u>drainage</u>; condensate spreads as a film.\n2. It is thin and not a barrier against chlorides at the Cu–Al joint.\n3. Coastal protection needs an <mark>after-assembly coating</mark> (or copper fins), with thickness and test hours.\n\n**Where people slip:** accepting one coating for both jobs.\n\n:::tip A complete answer shows\n- what hydrophilic does\n- what it does not\n- what is needed\n:::",
+  "scheme": [
+   {
+    "step": "Drainage",
+    "marks": 1
+   },
+   {
+    "step": "Not a barrier",
+    "marks": 1
+   },
+   {
+    "step": "Correct offer",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q13",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat exchangers",
+  "stem": "Why must chilled water enter a cooling coil at the air-leaving side? Use the project's 5.5/13.5 °C water and 12 °C off-coil air.",
+  "hint": "What does the leaving air meet last?",
+  "model_answer": "**Approach:** counter-flow lets leaving air meet the coldest water.\n\n1. Counter-flow: air leaving meets 5.5 °C water; 12 °C is reachable.\n2. Parallel flow: air leaving meets water at its <u>leaving</u> temperature, 13.5 °C.\n3. Air cannot be cooled below the water it last meets: <mark>12 °C is impossible</mark> in parallel flow.\n\n**Where people slip:** thinking the coil only loses a little capacity.\n\n:::tip A complete answer shows\n- counter-flow\n- parallel-flow limit\n- conclusion\n:::",
+  "scheme": [
+   {
+    "step": "Counter",
+    "marks": 1
+   },
+   {
+    "step": "Parallel limit",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q14",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare pre-coated fins with an after-assembly coating for a coil 800 m from the sea.",
+  "hint": "Where is the metal bare?",
+  "model_answer": "**Approach:** coverage.\n\n1. Pre-coated: coated flat sheet, then stamped; <u>cut edges and collars bare</u>.\n2. After assembly (e.g. e-coat): coil dipped or sprayed; fins, edges, collars and bends covered.\n3. At 800 m (C5), <mark>after-assembly</mark>, with thickness, test hours and penalty stated.\n\n**Where people slip:** comparing coatings on price only.\n\n:::tip A complete answer shows\n- pre-coated gap\n- after-assembly coverage\n- choice\n:::",
+  "scheme": [
+   {
+    "step": "Pre-coated",
+    "marks": 1
+   },
+   {
+    "step": "After assembly",
+    "marks": 1
+   },
+   {
+    "step": "Choice",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q15",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "For the project FAHU (6.3 kg/s, off-coil 33 kJ/kg), air leaves the wheel at 66.8 kJ/kg on the design afternoon and 70.4 kJ/kg on the humid night. Find both coil loads, the water flow for the larger with an 8 K rise, and the condensate in L/h on each (humidity ratios after the wheel 0.0131 and 0.0164; off-coil 0.0083).",
+  "hint": "Two energy balances and a water balance.",
+  "model_answer": "**Approach:** energy balance on air and water; mass balance on water vapour.\n\n**Given:** 6.3 kg/s; 66.8, 70.4 → 33 kJ/kg; w as stated<br>**To find:** two loads; water flow; condensate\n\n**Model:** steady flow; condensate leaves at coil temperature (its enthalpy neglected).\n\nDay: $6.3 \\times 33.8 \\approx 213$ kW\n\nNight: $6.3 \\times 37.4 \\approx 236$ kW\n\nWater: $236 / (4.19 \\times 8) \\approx 7.0$ kg/s\n\nCondensate day: $6.3 \\times 0.0048 \\times 3600 \\approx 109$ L/h\n\nNight: $6.3 \\times 0.0081 \\times 3600$\n\n$$\\boxed{\\approx 185 \\text{ L/h at night}}$$\n\n**Check:** latent share at night ≈ 0.0081 × 2450 / 37.4 ≈ 53 % ✓ plausible.\n\n:::tip A complete answer shows\n- two loads\n- water flow\n- two condensate rates\n- check\n:::\n\n**Where people slip:** sizing at the afternoon; forgetting the drain pan must take the night's flow.\n\n**Going further:** under Al Sa'fat, would this building have to reuse its condensate?",
+  "scheme": [
+   {
+    "step": "213 kW",
+    "marks": 1
+   },
+   {
+    "step": "236 kW",
+    "marks": 1
+   },
+   {
+    "step": "7.0 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "109 L/h",
+    "marks": 1
+   },
+   {
+    "step": "185 L/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q16",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fluid flow",
+  "stem": "The project coil (7.0 L/s at full load) has tubes of 15 mm bore. Find the circuits needed for 1.2 m/s, then the Reynolds number at full flow and at 25 % flow, and say what happens to the coil at 25 %.",
+  "hint": "Area per tube, then Re = vD/ν with ν = 1.39 × 10⁻⁶.",
+  "model_answer": "**Approach:** continuity, then Reynolds.\n\n**Given:** 7.0 L/s; D = 15 mm; ν = 1.39 × 10⁻⁶ m²/s<br>**To find:** circuits; Re at full and 25 %\n\n**Model:** equal flow in every circuit.\n\nTube area: $\\pi (0.015)^2/4 \\approx 1.77 \\times 10^{-4}$ m²\n\nCircuits: $7.0 \\times 10^{-3} / (1.77 \\times 10^{-4} \\times 1.2) \\approx 33$\n\nFull: $\\text{Re} = 1.2 \\times 0.015 / 1.39 \\times 10^{-6} \\approx 12\\,900$\n\n$$\\boxed{25\\,\\%: v = 0.3 \\text{ m/s},\\ \\text{Re} \\approx 3\\,200}$$\n\nThat is in the <mark>transition band</mark>: inside heat transfer falls sharply, the off-coil humidity rises, and the valve hunts.\n\n**Check:** Re scales with v: 12 900 / 4 ≈ 3 200 ✓.\n\n:::tip A complete answer shows\n- area\n- circuits\n- full-flow Re\n- part-load Re\n- consequence\n:::\n\n**Where people slip:** checking velocity only at full flow.\n\n**Going further:** how would fewer, longer circuits change this, and what would it cost in pump head?",
+  "scheme": [
+   {
+    "step": "Area",
+    "marks": 1
+   },
+   {
+    "step": "33 circuits",
+    "marks": 1
+   },
+   {
+    "step": "Re full",
+    "marks": 1
+   },
+   {
+    "step": "Re 25 %",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q17",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat and mass transfer",
+  "stem": "Use the teaching model BF = 0.6ⁿ (n rows). Find the rows needed for BF ≤ 0.05, then the off-coil temperature with 4 and 6 rows for air entering at 30 °C with an ADP of 9 °C. Comment on the eighth row.",
+  "hint": "Logs for n; then T_off = ADP + BF (T_on − ADP).",
+  "model_answer": "**Approach:** geometric bypass with rows.\n\n**Given:** BF = 0.6ⁿ; T_on = 30 °C; ADP = 9 °C<br>**To find:** n; T_off for 4 and 6 rows\n\n**Model:** each row lets the same share of air 'miss'.\n\n$n \\ge \\ln 0.05 / \\ln 0.6 \\approx 5.9$ → 6 rows\n\n4 rows: $9 + 0.13 \\times 21 \\approx 11.7$ °C\n\n$$\\boxed{6 \\text{ rows: } 9 + 0.047 \\times 21 \\approx 10.0 \\text{ °C}}$$\n\nEight rows: BF ≈ 0.017, off-coil ≈ 9.4 °C: <mark>only 0.6 K more</mark> for two more rows of pressure drop and cleaning depth.\n\n**Check:** T_off always between ADP and T_on ✓.\n\n:::tip A complete answer shows\n- model\n- rows for 0.05\n- 4 rows\n- 6 rows\n- diminishing return\n:::\n\n**Where people slip:** expecting each row to add the same capacity.\n\n**Going further:** what lowers the ADP itself, rather than the bypass factor?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "6 rows",
+    "marks": 1
+   },
+   {
+    "step": "11.7 °C",
+    "marks": 1
+   },
+   {
+    "step": "10.0 °C",
+    "marks": 1
+   },
+   {
+    "step": "Eighth row",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q18",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A coil selected at 2.5 m/s has an air pressure drop of 120 Pa. Re-selected at 1.8 m/s on a bigger face, estimate the new pressure drop (Δp ∝ v^1.8), the fan power saved at 5.5 m³/s with a fan-and-motor efficiency of 65 %, and the energy saved in a year at 90 % running.",
+  "hint": "Power = V Δp / η.",
+  "model_answer": "**Approach:** pressure drop law, then fan power.\n\n**Given:** 120 Pa at 2.5 m/s; 5.5 m³/s; η = 0.65; 0.9 × 8760 h<br>**To find:** new Δp; power and energy saved\n\n**Model:** Δp ∝ v^1.8 over the same rows and fins.\n\n$\\Delta p = 120 \\times (1.8/2.5)^{1.8} \\approx 66$ Pa\n\nPower before: $5.5 \\times 120 / 0.65 \\approx 1.02$ kW; after ≈ 0.56 kW\n\n$$\\boxed{\\approx 0.45 \\text{ kW};\\ \\approx 3\\,600 \\text{ kWh/yr per unit}}$$\n\nAnd no eliminator (another pressure drop gone). The price: a <mark>bigger face and casing</mark>.\n\n**Check:** (0.72)^1.8 ≈ 0.55 ✓.\n\n:::tip A complete answer shows\n- new Δp\n- two powers\n- saving\n- trade-off\n:::\n\n**Where people slip:** forgetting the eliminator's own pressure drop.\n\n**Going further:** how many years of saving pay for the bigger casing?",
+  "scheme": [
+   {
+    "step": "66 Pa",
+    "marks": 1
+   },
+   {
+    "step": "1.02 kW",
+    "marks": 1
+   },
+   {
+    "step": "0.56 kW",
+    "marks": 1
+   },
+   {
+    "step": "3 600 kWh",
+    "marks": 1
+   },
+   {
+    "step": "Trade-off",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q19",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A chilled-water coil sits in the basement plant room of a 120 m tower; the pump adds 4 bar. Estimate the pressure the coil sees, compare with a coil on a low hospital roof, and say what goes in the submittal.",
+  "hint": "ρgh for the static column.",
+  "model_answer": "**Approach:** hydrostatics.\n\n**Given:** 120 m column; pump 4 bar<br>**To find:** coil pressure; what to check\n\n**Model:** water at 1000 kg/m³; the loop is full to the top.\n\nStatic: $1000 \\times 9.81 \\times 120 / 10^5 \\approx 11.8$ bar\n\n$$\\boxed{\\approx 11.8 + 4 \\approx 16 \\text{ bar gauge}}$$\n\nOn a low roof the coil is near the top of the loop: static near zero, plus the fill pressure and pump head.\n\nSubmittal: <mark>coil maximum working pressure</mark> above the worst case, the factory test pressure and certificate, valves and flanges of the same rating.\n\n**Check:** 10 m of water ≈ 1 bar ✓.\n\n:::tip A complete answer shows\n- static\n- total\n- roof comparison\n- submittal items\n:::\n\n**Where people slip:** reading the pump head only.\n\n**Going further:** where would you break the pressure with a heat exchanger in a tall building?",
+  "scheme": [
+   {
+    "step": "Static",
+    "marks": 1
+   },
+   {
+    "step": "Total",
+    "marks": 1
+   },
+   {
+    "step": "Roof",
+    "marks": 1
+   },
+   {
+    "step": "Rating",
+    "marks": 1
+   },
+   {
+    "step": "Test",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q20",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A FAHU's fan-section insulation is wet every humid night. Airflow measures 115 % of design; the coil has no eliminator and was recently coated.*",
+  "hint": "Velocity, coating, limit.",
+  "parts": [
+   {
+    "stem": "What is the likely mechanism?",
+    "marks": 1,
+    "model_answer": "Moisture carryover off the wet coil."
+   },
+   {
+    "stem": "Why only on humid nights?",
+    "marks": 1,
+    "model_answer": "The coil is wettest then; more condensate on the fins."
+   },
+   {
+    "stem": "Why did the coating matter?",
+    "marks": 1,
+    "model_answer": "Coated fins shed drops at lower velocity."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Bring airflow back to design; check the limit with coating; add an eliminator if needed."
+   }
+  ],
+  "model_answer": "**Approach:** carryover needs water and velocity.\n\n**(i)** Carryover.\n\n**(ii)** Most condensate.\n\n**(iii)** <mark>Lower limit when coated</mark>.\n\n**(iv)** Airflow, then eliminator.\n\n:::tip A complete answer shows\n- mechanism\n- timing\n- coating\n- fix\n:::\n\n**Where people slip:** replacing the insulation only.\n\n**Going further:** what does the wet insulation mean for hospital hygiene?"
+ },
+ {
+  "id": "hv-ahu-09-q21",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*At night set-back the FAHU's off-coil humidity rises though the valve is open 15 %; the valve then swings between 10 % and 60 %.*",
+  "hint": "Water velocity.",
+  "parts": [
+   {
+    "stem": "What is happening in the tubes?",
+    "marks": 1,
+    "model_answer": "Velocity too low: laminar or transitional flow."
+   },
+   {
+    "stem": "Why does the valve hunt?",
+    "marks": 1,
+    "model_answer": "Capacity jumps when flow crosses into turbulence; control overshoots."
+   },
+   {
+    "stem": "Design fix?",
+    "marks": 1,
+    "model_answer": "Re-circuit for higher velocity, or smaller valve with better authority."
+   },
+   {
+    "stem": "Control fix?",
+    "marks": 1,
+    "model_answer": "Minimum valve position and tuned loop (Ch 14)."
+   }
+  ],
+  "model_answer": "**Approach:** check Reynolds at minimum flow.\n\n**(i)** <mark>Laminar water</mark>.\n\n**(ii)** Non-linear capacity.\n\n**(iii)** Circuits or valve.\n\n**(iv)** Minimum position and tuning.\n\n:::tip A complete answer shows\n- tube flow\n- hunting\n- design fix\n- control fix\n:::\n\n**Where people slip:** retuning the PID only.\n\n**Going further:** what would a pressure-independent valve change here?"
+ },
+ {
+  "id": "hv-ahu-09-q22",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "From first principles, explain why a coil removes moisture only where its surface is below the air's dew point. Find the dew point of air leaving the project wheel at night (w = 0.0164 at 101.3 kPa), and say what that means for the first row.",
+  "hint": "p_v = w P / (0.622 + w); invert the saturation curve.",
+  "model_answer": "**Approach:** condensation needs the surface vapour pressure below the air's.\n\n**Given:** w = 0.0164; P = 101.3 kPa<br>**To find:** dew point; meaning for row 1\n\n**Model:** saturation pressure from the Magnus formula.\n\n1. Water condenses where the surface's saturation pressure is below the air's vapour pressure, i.e. surface below dew point.\n2. $p_v = 0.0164 \\times 101.3 / 0.6384 \\approx 2.60$ kPa\n3. Saturation pressure 2.60 kPa at about 21.8 °C.\n\n$$\\boxed{T_{dp} \\approx 22 \\text{ °C}}$$\n\n4. With 5.5 °C water, even the first row's fins are far below 22 °C: <mark>the whole coil is wet</mark>, so the whole face needs drainage and coating.\n\n**Check:** 22 °C dew point is between the room's (13 °C) and outdoor (30 °C) ✓.\n\n:::tip A complete answer shows\n- condensation condition\n- vapour pressure\n- dew point\n- whole coil wet\n- check\n:::\n\n**Where people slip:** assuming only the last rows are wet.\n\n**Going further:** on a mild dry day, which rows would be dry?",
+  "scheme": [
+   {
+    "step": "Condition",
+    "marks": 1
+   },
+   {
+    "step": "p_v",
+    "marks": 1
+   },
+   {
+    "step": "Dew point",
+    "marks": 1
+   },
+   {
+    "step": "Wet coil",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q23",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'maximum 8 rows, face velocity ≤ 2.5 m/s, corrosion protection suitable for a coastal location'. The first selection uses the balanced-flow entering state and 12 fins per inch.*",
+  "hint": "Load basis, fins, coating.",
+  "parts": [
+   {
+    "stem": "What entering state should the selection use?",
+    "marks": 1,
+    "model_answer": "The air leaving the wheel at real flows on the humid night (about 70.4 kJ/kg)."
+   },
+   {
+    "stem": "Why reject 12 fins per inch?",
+    "marks": 1,
+    "model_answer": "Too close for cleaning in Gulf dust; the clause caps cleanability."
+   },
+   {
+    "stem": "What turns 'corrosion protection' into a spec?",
+    "marks": 1,
+    "model_answer": "After-assembly coating, thickness, salt-spray hours and method, penalty included."
+   },
+   {
+    "stem": "Why offer 1.8 m/s?",
+    "marks": 1,
+    "model_answer": "Lower pressure drop and no eliminator; fits the 3.0 m² face."
+   }
+  ],
+  "model_answer": "**Approach:** right load, right air side, right coating.\n\n**(i)** <mark>Humid night, real flows</mark>.\n\n**(ii)** Cleanability.\n\n**(iii)** Full coating basis.\n\n**(iv)** Face fits, no eliminator.\n\n:::tip A complete answer shows\n- entering state\n- fin pitch\n- coating\n- face velocity\n:::\n\n**Where people slip:** using the coil schedule's afternoon only.\n\n**Going further:** what does the stacked coil mean for the drain pans (Ch 10)?"
+ },
+ {
+  "id": "hv-ahu-09-q24",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): at start-up off-coil air will not go below 14 °C. Flow is from the top connection on the air-entering side; the upper coil's header is warm.*",
+  "hint": "Two faults.",
+  "parts": [
+   {
+    "stem": "What is wrong with the connections?",
+    "marks": 1,
+    "model_answer": "Water enters at the air-entering side: parallel flow."
+   },
+   {
+    "stem": "Why can't it reach 12 °C?",
+    "marks": 1,
+    "model_answer": "Leaving air meets water at 13.5 °C."
+   },
+   {
+    "stem": "Why is the upper header warm?",
+    "marks": 1,
+    "model_answer": "Air trapped; water not reaching the upper tubes."
+   },
+   {
+    "stem": "Fixes?",
+    "marks": 1,
+    "model_answer": "Swap flow and return; vent the headers and add automatic vents."
+   }
+  ],
+  "model_answer": "**Approach:** flow direction and air.\n\n**(i)** <mark>Parallel flow</mark>.\n\n**(ii)** Temperature limit.\n\n**(iii)** Trapped air.\n\n**(iv)** Swap and vent.\n\n:::tip A complete answer shows\n- connection fault\n- why the limit\n- air fault\n- fixes\n:::\n\n**Where people slip:** raising the chilled-water flow instead.\n\n**Going further:** what would the water ΔT show before and after the swap?"
+ },
+ {
+  "id": "hv-ahu-09-q25",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A site reports that a two-year-old coastal FAHU coil has lost about a third of its capacity, though water flow and temperatures are right. How do you find the cause in one visit?",
+  "hint": "Look at the fins and collars before the controls.",
+  "model_answer": "**Approach:** the panel wants a structured field diagnosis that separates the air side, the water side and the coil's condition.\n\n1. <u>Rule out the easy ones</u>: airflow, entering state, water ΔT and flow, vents; if all are right, the coil itself has changed.\n2. <u>Inspect the fins</u>: a torch at the face; powdery white deposits, fins loose on collars or crumbling = <mark>galvanic corrosion at the Cu–Al joint</mark>; packed dust = fouling.\n3. <u>Report with evidence</u>: photos, a fin sample, the coating spec as supplied, and a recommendation (clean, coat in place if early, or re-coil coated).\n\n:::tip A complete answer shows\n- air and water checks first\n- fin and collar inspection\n- evidence and recommendation\n:::\n\n**Where people slip:** jumping to a coil replacement before ruling out airflow and water flow.\n\n**Going further:** the customer asks if it is a warranty claim; how do you answer?",
+  "scheme": [
+   {
+    "step": "Rule out the easy ones",
+    "marks": 1
+   },
+   {
+    "step": "Inspect the fins",
+    "marks": 1
+   },
+   {
+    "step": "Report with evidence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q26",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a sales colleague, without equations, why the coil you selected at 1.8 m/s costs more than a competitor's at 2.7 m/s, and why it is still the better offer.",
+  "hint": "Size, pressure drop, water.",
+  "model_answer": "**Approach:** the panel wants clear translation of physics into customer value.\n\n1. The faster coil is <u>smaller</u>, so its coil and casing are cheaper.\n2. But it has more air pressure drop (higher fan energy every hour) and needs an eliminator to stop water reaching the fan.\n3. So the slower coil <mark>costs less to run and carries less risk</mark> of wet insulation; show the yearly fan energy and the risk in one line.\n\n:::tip A complete answer shows\n- cost of the slower coil\n- what the faster coil gives up\n- customer value\n:::\n\n**Where people slip:** talking about Reynolds numbers to a sales colleague.\n\n**Going further:** how would you put the energy saving into the tender's own currency and payback?",
+  "scheme": [
+   {
+    "step": "The faster coil is smaller, so its coil and casing are cheaper.",
+    "marks": 1
+   },
+   {
+    "step": "But it has more air pressure drop (higher fan energy every hour) and needs an eliminator t",
+    "marks": 1
+   },
+   {
+    "step": "So the slower coil costs less to run and carries less risk of wet insulation; show the yea",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q27",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "You manage the coil range of an AHU maker in the Gulf. Should the standard offer be after-assembly coated coils, or keep them as an option? Make the case.",
+  "hint": "Market, cost, risk, competitors, claims.",
+  "model_answer": "**Approach:** the panel tests whether you can turn a technical risk into a product decision with numbers.\n\n1. <u>Market</u>: share of orders within a few km of the sea or near industry; how many tenders already ask for coastal protection.\n2. <u>Cost</u>: coating cost per coil and the small capacity and pressure-drop penalty, against the price of a re-coil and a site visit.\n3. <u>Claims</u>: warranty claims for corroded coils in recent years and their cost.\n4. <u>Competitors</u>: what they offer as standard and how tenders compare offers.\n5. <u>Decision</u>: e.g. <mark>standard for roof and coastal units</mark>, option inland; selection software applies the penalty automatically.\n\n:::tip A complete answer shows\n- market share\n- cost vs claims\n- warranty data\n- competitor view\n- a clear decision rule\n:::\n\n**Where people slip:** deciding on cost alone, or on engineering preference alone.\n\n**Going further:** how would you tell the sales team the price change without losing inland orders?",
+  "scheme": [
+   {
+    "step": "Market",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Claims",
+    "marks": 1
+   },
+   {
+    "step": "Competitors",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-09-q28",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "A large tender asks for 'coils compliant with AHRI 410 certification'. Your coils are designed with in-house software, not certified. What do you do?",
+  "hint": "Honesty, options, cost of certification.",
+  "model_answer": "**Approach:** the panel tests compliance honesty and a business decision under pressure.\n\n1. <u>Read the clause</u>: certified rating, or 'rated per' the standard? Ask a tender query if unclear.\n2. <u>Be honest</u>: state the deviation clearly in the compliance statement; never write 'complies'.\n3. <u>Offer evidence</u>: test reports, a witnessed performance test, or a certified coil bought in.\n4. <u>Business case</u>: certification cost and lead time against how many tenders now ask for it.\n5. <u>Decide</u>: bid with the deviation and evidence, or <mark>start certification</mark> if the trend is clear.\n\n:::tip A complete answer shows\n- reading the clause\n- honest deviation\n- alternative evidence\n- cost of certifying\n- decision\n:::\n\n**Where people slip:** hiding a deviation to win the job.\n\n**Going further:** what if the consultant rejects the deviation after award?",
+  "scheme": [
+   {
+    "step": "Read the clause",
+    "marks": 1
+   },
+   {
+    "step": "Be honest",
+    "marks": 1
+   },
+   {
+    "step": "Offer evidence",
+    "marks": 1
+   },
+   {
+    "step": "Business case",
+    "marks": 1
+   },
+   {
+    "step": "Decide",
+    "marks": 1
+   }
+  ]
+ }
+]

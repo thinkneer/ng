@@ -102,6 +102,25 @@
    ]
   },
   {
+   "id": "air-break",
+   "word": "air break",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AIR brayk",
+   "short": "An open gap between a condensate pipe and the drain it empties into.",
+   "senses": [
+    {
+     "meaning": "A physical gap (for example into a funnel or tundish) between the condensate pipe's end and the receiving drain, so sewer air and back-flow cannot reach the AHU. Dubai's Al Sa'fat asks for at least 25 mm.",
+     "example": "The condensate pipe ended 30 mm above a tundish: a visible air break.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "p-trap",
+    "condensate-recovery"
+   ]
+  },
+  {
    "id": "air-handling-unit",
    "word": "air handling unit (AHU)",
    "kind": "term",
@@ -150,6 +169,25 @@
      "example": "Fresh snow has a high albedo, so it stays cold in bright sunshine.",
      "subject": "science"
     }
+   ]
+  },
+  {
+   "id": "apparatus-dew-point",
+   "word": "apparatus dew point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "a-puh-RAY-tus DEW point",
+   "short": "The wet coil surface temperature the air would reach if it touched all of the coil.",
+   "senses": [
+    {
+     "meaning": "The effective temperature of a wet cooling coil's surface. Air leaving the coil lies on a straight line between its entering state and this point on the psychrometric chart.",
+     "example": "A coil with an ADP of 9 °C cannot bring the air below 9 °C, however many rows it has.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "bypass-factor",
+    "dew-point"
    ]
   },
   {

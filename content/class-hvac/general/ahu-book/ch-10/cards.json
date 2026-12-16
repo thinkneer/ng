@@ -1,0 +1,97 @@
+[
+ {
+  "id": "trap",
+  "kind": "figure",
+  "title": "Pan and P-trap",
+  "svg": "ref: notes#ch10-trap",
+  "back": "Outlet H below the pan outlet, seal J deep, air break before the waste pipe, insulation under the pan.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cond",
+  "kind": "formula",
+  "title": "Condensate rate",
+  "tex": "\\dot m_c=\\dot m_a\\,(w_{on}-w_{off})",
+  "legend": [
+   "w = humidity ratio, kg/kg"
+  ],
+  "back": "Project FAHU: about 109 L/h by day, 185 L/h on a humid night.",
+  "stars": 3
+ },
+ {
+  "id": "h",
+  "kind": "formula",
+  "title": "Trap drop H",
+  "tex": "H=\\dfrac{P}{\\rho g}+25\\ \\text{mm}",
+  "legend": [
+   "P = pan suction, dirty filters"
+  ],
+  "back": "570 Pa → 58 mm of water → H ≈ 83 mm.",
+  "stars": 3
+ },
+ {
+  "id": "j",
+  "kind": "formula",
+  "title": "Seal depth J",
+  "tex": "J=H/2",
+  "legend": [
+   "J = seal below the outlet"
+  ],
+  "back": "At fan start the inlet leg rises and the outlet leg falls by about half: J keeps the seal.",
+  "stars": 3
+ },
+ {
+  "id": "l",
+  "kind": "formula",
+  "title": "Height below the pan",
+  "tex": "\\begin{gathered}L=H+J\\\\+\\text{pipe}+\\text{insulation}\\end{gathered}",
+  "legend": [
+   "L = room needed under the outlet"
+  ],
+  "back": "Project: about 160 mm, more than a 150 mm base: plinth decided at submittal.",
+  "stars": 3
+ },
+ {
+  "id": "pan",
+  "kind": "mnemonic",
+  "title": "Slope it, stretch it, sink it, wrap it",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"sloped pan\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,30 V55 L240,62 V30\" class=\"u\"/><path d=\"M20,68 H240\" stroke-dasharray=\"4 3\"/><text x=\"20\" y=\"85\" fill=\"currentColor\" stroke=\"none\">slope · length · flush outlet · insulation</text></svg>",
+  "back": "Two or three slopes; past the coil downstream; outlet flush at the lowest point; insulated underneath.",
+  "stars": 3
+ },
+ {
+  "id": "bt",
+  "kind": "compare",
+  "title": "Draw-through vs blow-through trap",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"two trap types\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"20\" width=\"110\" height=\"40\"/><text x=\"16\" y=\"45\" fill=\"currentColor\" stroke=\"none\">draw: −P, H drop</text><rect x=\"135\" y=\"20\" width=\"115\" height=\"40\" class=\"u\"/><text x=\"140\" y=\"45\" fill=\"currentColor\" stroke=\"none\">blow: +P, deep seal</text></svg>",
+  "back": "Draw-through: outlet H below the pan. Blow-through: seal deeper than the pressure. Never swap drawings.",
+  "stars": 3
+ },
+ {
+  "id": "dry",
+  "kind": "process",
+  "title": "A dry trap",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"air through a dry trap\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M60,20 V60 Q60,75 75,75 H95 Q110,75 110,60 V40 H200\"/><path d=\"M200,40 L130,40\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><text x=\"140\" y=\"30\" fill=\"currentColor\" stroke=\"none\">air sucked in</text></svg>",
+  "back": "Dry at start-up or after a dry spell: air is pulled up the drain and the pan floods. Prime; check monthly in cool months.",
+  "stars": 3
+ },
+ {
+  "id": "break",
+  "kind": "process",
+  "title": "Air break",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"air break into a tundish\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M100,10 V40\"/><path d=\"M80,55 H120 L110,80 H90 Z\"/><text x=\"130\" y=\"50\" fill=\"currentColor\" stroke=\"none\">≥ 25 mm gap</text></svg>",
+  "back": "Al Sa'fat (version read): at least 25 mm between condensate pipe and waste; no back-flow or sewer air.",
+  "stars": 2
+ },
+ {
+  "id": "reuse",
+  "kind": "event",
+  "title": "Condensate reuse",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"to reuse tank\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"30\" y=\"20\" width=\"60\" height=\"50\"/><path d=\"M90,45 H170\"/><rect x=\"170\" y=\"25\" width=\"60\" height=\"45\" class=\"u\"/><text x=\"175\" y=\"85\" fill=\"currentColor\" stroke=\"none\">irrigation tank</text></svg>",
+  "back": "New Dubai buildings from 350 kW cooling must reuse condensate for non-contact uses (Al Sa'fat 601.03, version read).",
+  "stars": 2
+ }
+]
