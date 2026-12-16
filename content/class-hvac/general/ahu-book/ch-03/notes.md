@@ -312,3 +312,47 @@ lines: 4
 ```
 
 **In one breath:** on the submittal, get the core, density, thickness, fire certificate and EN 1886 classes for the casing actually offered; on site, look for breached skins, missing gaskets and unsealed cuts; drips at the frame mean a thermal-bridging problem, not a foam problem.
+
+## Project file: the coastal hospital FAHUs
+
+Every chapter ends with one imagined project, followed from tender to the first summer. **The project (not a real job):** a 300-bed hospital on a Gulf coast, about 800 m from the sea. Four rooftop [[fresh-air handling units|fresh-air-handling-unit]], FAHU-01 to FAHU-04, each 5.5 m³/s of 100 % outdoor air, with an enthalpy wheel and a chilled-water coil leaving air at about 12 °C. Each casing is about 12 m long, 2.2 m wide and 2.2 m high. Summer design about 46 °C by day; on humid nights about 34 °C with a dew point near 30 °C.
+
+```ng-steps
+id: ch03-project-stages
+title: The seven stages the project file follows
+step: **Tender:** read the specification and schedules, raise queries, price, and write the compliance statement.
+step: **Submittal:** data sheets, drawings, certificates and samples go to the consultant for approval.
+step: **Factory:** production drawings, manufacture and the witness test.
+step: **Delivery and storage:** inspect on arrival; protect until it is lifted.
+step: **Installation:** lifting, joining sections, connections and penetrations.
+step: **Start-up and commissioning:** first run, tests and air balancing.
+step: **First summer:** the defects that show up in the first humid season.
+```
+
+**1 · Tender: reading the specification.** The casing clause (our own wording of a typical one) asks for *50 mm double-skin panels, insulation non-combustible or fire-rated, density not less than 40 kg/m³, casing to EN 1886 T2, TB2, L1*. Three traps: "non-combustible **or** fire-rated" lets PUF in only if "fire-rated" is accepted for it; 40 kg/m³ is a PUF number; TB2 is a range, not a value. Raise a tender query before pricing: *which core does the consultant accept for a hospital, and is a certified $k_b$ required?* Without an answer, price PUF as base and mineral wool as an alternative, and say so: *Clause 3.2: complies with PUF 40 kg/m³, fire class as per attached certificate; mineral-wool core offered as alternative price*. A bare "Complies" here is the line that costs money later.
+
+**The rooftop numbers the tender must carry.** On a humid night the casing sits in air at 34 °C, dew point 30 °C, with 12 °C air inside the coil section. The frame stays dry only if
+
+$$k_b > 1 - \dfrac{34 - 30}{34 - 12} = 0.82$$
+
+TB2 (0.60–0.75) cannot promise that, and even the bottom of TB1 (0.75) leaves the frame at $34 - 0.25 \times 22 = 28.5$ °C, below the dew point. So the offer needs a certified $k_b$ of about 0.82 for the coil section, or a stated fix (external frame insulation, or drained light condensation), agreed now. The weight goes in the tender too: switching 50 mm PUF (40 kg/m³) to mineral wool (about 90 kg/m³) on about 115 m² of casing adds about $115 \times 0.05 \times 50 \approx 290$ kg a unit, over a tonne on the roof for four units: tell the structural engineer.
+
+**2 · Submittal.** The consultant returns the first submittal *Revise and resubmit*: the TB and L classes came from a certificate for a 60 mm casing with a different frame profile, and the fire certificate covers the foam, not the panel. Resubmit with certificates for the casing and panel actually offered, plus density and $\lambda$ with its test temperature.
+
+**3 · Factory.** At the witness test, have one panel cut: look for voids at the edges and weigh a known volume of core for density. Watch the leakage test at −400 Pa against L1 (0.15 L/s·m²).
+
+**4 · Delivery and storage.** Panels arrive with dents from the lifting slings on two sections. Over PUF a dent is cosmetic unless the foam has separated (tap it: hollow means delamination); over mineral wool it is a future wet spot. Keep stored sections covered and off the slab.
+
+**5 · Installation.** The installer cuts openings on site for the coil connections and a sensor gland, leaving the core exposed. Every cut gets a sealed sleeve or sealant on both skins; an open mineral-wool edge sheds fibres into a hospital's supply air.
+
+**6 · Start-up.** On the first humid morning of commissioning, water drips from the frame joints under the coil section. The panels are dry: it is the tender's $k_b$ problem, now fixed with external frame insulation, paid by whoever signed "Complies".
+
+**7 · First summer.** Off-coil air runs warmer and wetter than the selection. A smoke pencil at the suction-side doors finds a crushed gasket drawing in humid air. Replace it and add door seals to the maintenance list.
+
+```ng-explain
+id: ch03-explain-project
+prompt: On paper, write the compliance line you would put against this project's casing clause (50 mm, non-combustible or fire-rated, 40 kg/m³, T2 TB2 L1), offering PUF with a mineral-wool alternative, and the one tender query you would raise first.
+lines: 5
+```
+
+**In one breath:** read the casing clause for its traps (an "or" in the fire line, a density that fits only one core, a TB range that cannot keep a humid rooftop frame dry), answer them in the compliance statement with an alternative price and the weight, then prove the real casing at submittal and factory, seal every site cut, and expect frame drips and door leaks to be the first-summer faults.

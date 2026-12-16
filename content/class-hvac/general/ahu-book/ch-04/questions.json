@@ -585,5 +585,72 @@
    }
   ],
   "model_answer": "**(i)** Aluminium corrosion products.\n\n**(ii)** <mark>Galvanic couple</mark>: aluminium anode.\n\n**(iii)** Isolate and seal.\n\n**(iv)** Large anode, small cathode: slower, local.\n\n:::tip A complete answer shows\n- the product\n- the galvanic cause\n- the remedy\n- area-ratio reasoning\n:::\n\n**Where people slip:** blaming the screw's quality.\n\n**Going further:** what if the profile is anodised?"
+ },
+ {
+  "id": "hv-ahu-04-q24",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: zinc life at C5",
+  "stem": "*Project file (imagined): rooftop FAHUs 800 m from the sea. The clause says only: outer skin pre-painted GI suitable for a coastal environment. The maker's standard outer skin is Z275 with a PE25-type polyester (RC3).*",
+  "hint": "Classify the site, then ask how long the zinc lasts once the paint has gone.",
+  "parts": [
+   {
+    "stem": "What corrosivity category do you assume, and why?",
+    "marks": 1,
+    "model_answer": "C5 at least: a roof 800 m from the sea, salt-laden and hot."
+   },
+   {
+    "stem": "Is the standard paint suitable?",
+    "marks": 1,
+    "model_answer": "No: a PE25-type polyester is RC3 and not meant for marine sites."
+   },
+   {
+    "stem": "How long does Z275 zinc (about 20 µm a face) last once the paint fails?",
+    "marks": 1,
+    "model_answer": "$20/8.4$ to $20/4.2 \\approx$ 2.4 to 4.8 years."
+   },
+   {
+    "stem": "What do you write in the tender?",
+    "marks": 1,
+    "model_answer": "A query asking for the required paint system or salt-spray class, a base offer with a marine-grade system, and 316 or aluminium outer skins as an alternative."
+   }
+  ],
+  "model_answer": "**Approach:** the clause names no system, so the site class decides.\n\n**(i)** C5 or worse.\n\n**(ii)** <mark>No</mark>: RC3 polyester is for milder sites.\n\n**(iii)**\n\n$$t \\approx \\dfrac{20}{8.4} \\text{ to } \\dfrac{20}{4.2} \\approx 2.4 \\text{ to } 4.8 \\text{ years}$$\n\n**(iv)** Query + marine-grade base offer + stainless or aluminium alternative.\n\n**Check:** zinc lasts years, not the 15–25 years of a unit's life, so the paint and edges carry the life.\n\n:::tip A complete answer shows\n- the site class with its reason\n- why the standard paint fails\n- the zinc life worked out\n- a tender answer with an alternative\n:::\n\n**Where people slip:** treating \"suitable for coastal\" as satisfied by any pre-painted sheet.\n\n**Going further:** how does a sheltered plant-room location change the class and the offer?"
+ },
+ {
+  "id": "hv-ahu-04-q25",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): six months after start-up, the sea-facing sides of the rooftop FAHUs show rust spots on the top panels and rust streaks from duct-flange screws. The panel paint looks intact elsewhere.*",
+  "hint": "Think about what was added on site, not what came from the factory.",
+  "parts": [
+   {
+    "stem": "What causes the rust spots on the top panels?",
+    "marks": 1,
+    "model_answer": "Drilling swarf (iron filings) left on the paint, rusting in the salt air."
+   },
+   {
+    "stem": "What causes the streaks at the flanges?",
+    "marks": 1,
+    "model_answer": "Carbon-steel self-drilling screws used by the duct installer."
+   },
+   {
+    "stem": "How do you confirm it?",
+    "marks": 1,
+    "model_answer": "Brush a spot: swarf rust wipes off and the paint below is sound; a magnet picks up the filings; check the screw type."
+   },
+   {
+    "stem": "What is the repair and the lesson?",
+    "marks": 1,
+    "model_answer": "Clean off swarf, replace screws with A4 stainless, touch up with the maker's system; put fixings and swarf removal in the installation method statement."
+   }
+  ],
+  "model_answer": "**Approach:** rust that starts at points and fixings, not across faces, is usually site-made.\n\n**(i)** <mark>Swarf</mark> left after drilling.\n\n**(ii)** Carbon-steel screws.\n\n**(iii)** Brush and inspect; magnet on the filings; check the fixings.\n\n**(iv)** Clean, swap to A4 stainless, touch up; write it into the method statement.\n\n**Check:** an intact paint film elsewhere rules out a failed paint system.\n\n:::tip A complete answer shows\n- both site causes\n- a simple confirming test\n- the repair\n- the prevention step\n:::\n\n**Where people slip:** claiming a paint failure against the maker before checking what the site added.\n\n**Going further:** who pays, and how does a start-up photo survey help settle it?"
  }
 ]

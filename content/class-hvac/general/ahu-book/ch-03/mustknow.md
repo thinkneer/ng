@@ -33,6 +33,8 @@ No board sets this book. The problems this chapter teaches you to solve:
 - **PUF and moisture:** closed cells; it does not soak up water.
 - **Mineral wool and moisture:** open fibres; wet wool loses much of its insulation.
 - **Who decides the core in the UAE:** the specification, the consultant and the fire authority, project by project.
+- **Rooftop coil-section frame, humid night:** needs a certified kb near 0.82; TB2 cannot promise it.
+- **Compliance line for a fire 'or' clause:** state the core offered and price the alternative.
 
 ## Key formulas
 

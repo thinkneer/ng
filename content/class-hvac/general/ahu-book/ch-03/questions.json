@@ -682,5 +682,72 @@
    }
   ],
   "model_answer": "**(i)** A, because TB3 < 0.64.\n\n**(ii)** A, roughly 9 times (1.32 vs 0.15 L/s·m²).\n\n**(iii)** <mark>Frame and seals decide</mark>, not foam depth.\n\n**(iv)** B, with the cost justified by no sweating and a tighter casing.\n\n:::tip A complete answer shows\n- the kb test\n- the leakage ratio\n- frame and seals as the cause\n- a reasoned choice\n:::\n\n**Where people slip:** comparing panel thickness and price only.\n\n**Going further:** cost the extra leakage of A over a summer at the chiller plant's kW/TR."
+ },
+ {
+  "id": "hv-ahu-03-q27",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging on a rooftop",
+  "stem": "*Project file (imagined): rooftop FAHUs for a hospital 800 m from the sea. On humid nights the air is 34 °C with a 30 °C dew point; the coil section holds 12 °C air. The specification asks for a TB2 casing.*",
+  "hint": "Work the kb the frame needs, then see where TB2 and TB1 leave it.",
+  "parts": [
+   {
+    "stem": "Find the $k_b$ the coil-section frame needs.",
+    "marks": 1,
+    "model_answer": "$k_b > 1 - 4/22 = 0.82$."
+   },
+   {
+    "stem": "Is TB2 enough?",
+    "marks": 1,
+    "model_answer": "No: TB2 is 0.60–0.75, all below 0.82."
+   },
+   {
+    "stem": "Does the bottom of TB1 (0.75) keep the frame dry?",
+    "marks": 1,
+    "model_answer": "No: $T_{s,\\min} = 34 - 0.25 \\times 22 = 28.5$ °C, below the 30 °C dew point."
+   },
+   {
+    "stem": "What do you put in the tender offer?",
+    "marks": 1,
+    "model_answer": "A certified $k_b \\ge 0.82$ for the coil section, or a stated fix (external frame insulation, or drained light condensation) agreed before award."
+   }
+  ],
+  "model_answer": "**Approach:** the frame is the coldest outside surface; compare its temperature with the night dew point.\n\n**(i)**\n\n$$k_b > 1 - \\dfrac{34 - 30}{34 - 12} = 0.82$$\n\n**(ii)** TB2 spans 0.60–0.75: <mark>not enough</mark>.\n\n**(iii)** At $k_b = 0.75$:\n\n$$T_{s,\\min} = 34 - 0.25 \\times 22 = 28.5 \\text{ °C}$$\n\nbelow 30 °C, so it still sweats.\n\n**(iv)** Ask for a certified $k_b$ of at least 0.82 on the coil section, or state the fix and who pays, in the compliance statement.\n\n**Check:** a dew point only 4 K below the air makes the demand severe; on a dry 46 °C afternoon (dew point 24 °C) the same frame needs only $k_b > 0.35$.\n\n:::tip A complete answer shows\n- the kb needed from the night case\n- why TB2 and low TB1 fail\n- the frame temperature at 0.75\n- a tender answer, not a site fix\n:::\n\n**Where people slip:** checking the hot afternoon instead of the humid night, which is the worst case for sweating.\n\n**Going further:** how would a dried plant-room enclosure around the units change the answer?"
+ },
+ {
+  "id": "hv-ahu-03-q28",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the base offer for four rooftop FAHUs is 50 mm PUF (40 kg/m³). After award, the consultant asks for mineral wool (about 90 kg/m³). Each casing is about 12 × 2.2 × 2.2 m; skins are 0.5 mm steel (7850 kg/m³) each side.*",
+  "hint": "Find the casing area first, then the extra core mass.",
+  "parts": [
+   {
+    "stem": "Estimate the panel area of one casing.",
+    "marks": 1,
+    "model_answer": "$2(12\\times2.2 + 12\\times2.2 + 2.2\\times2.2) \\approx 115$ m²."
+   },
+   {
+    "stem": "How much heavier is one casing with mineral wool?",
+    "marks": 1,
+    "model_answer": "$115 \\times 0.05 \\times (90 - 40) \\approx 290$ kg."
+   },
+   {
+    "stem": "By what fraction does the panel mass per m² rise?",
+    "marks": 1,
+    "model_answer": "PUF panel ≈ 7.85 + 2.0 = 9.9 kg/m²; mineral wool ≈ 7.85 + 4.5 = 12.4 kg/m²; about 25 % more."
+   },
+   {
+    "stem": "Who must be told, and what should the tender have said?",
+    "marks": 1,
+    "model_answer": "The structural engineer (about 1.2 t more on the roof for four units) and the rigging planner; the tender should have priced mineral wool as an alternative with its weight."
+   }
+  ],
+  "model_answer": "**Approach:** extra mass = core volume × density difference; skins are unchanged.\n\n**(i)**\n\n$$A \\approx 2(26.4 + 26.4 + 4.84) \\approx 115 \\text{ m}^2$$\n\n**(ii)**\n\n$$\\Delta m \\approx 115 \\times 0.05 \\times 50 \\approx 290 \\text{ kg}$$\n\n**(iii)** Skins: $2 \\times 0.0005 \\times 7850 = 7.85$ kg/m². Panel: 9.9 → 12.4 kg/m², <mark>about 25 % heavier</mark>.\n\n**(iv)** Four units add about 1.2 t: tell the structural engineer and the crane planner, and claim the change as a variation if the tender offered PUF clearly.\n\n**Check:** 290 kg on a unit that weighs several tonnes is a few per cent of the whole unit, but it lands on fixed roof supports.\n\n:::tip A complete answer shows\n- the casing area\n- the extra core mass\n- the per-m² comparison\n- who needs the number and the commercial point\n:::\n\n**Where people slip:** forgetting the internal partition panels, which add area (and mass) beyond the outer box.\n\n**Going further:** what does the heavier casing do to the base frame and the lifting points?"
  }
 ]
