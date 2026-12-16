@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Blade type follows the job",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Opposed: control.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Parallel: open/shut, mixing.</text></svg>",
+  "back": "Opposed blades give an even response for modulating control; parallel blades suit open/shut duty and aiming streams together.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Closed is a small window",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Class 1, 2 m², 250 Pa:</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">about 0.6 m³/s leaks</text></svg>",
+  "back": "A closed damper leaks at edges, jambs and shafts. On a Gulf day a low-class damper can add tens of kilowatts.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Prove the blades",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Open, prove, then power.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Actuator switch ≠ blades.</text></svg>",
+  "back": "Never start the fan on a shut damper. A switch inside the actuator proves the actuator turned, not that every blade followed.",
+  "stars": 3
+ },
+ {
   "id": "damper",
   "kind": "figure",
   "title": "Opposed-blade damper",
