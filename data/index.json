@@ -14738,16 +14738,16 @@
                       },
                       "diagrams": [],
                       "blocks": {
+                        "explain": 6,
                         "figure": 1,
                         "mnemonic": 3,
                         "fill": 2,
                         "numerical": 1,
-                        "compare": 1,
-                        "explain": 4
+                        "compare": 1
                       },
-                      "words": 3399,
-                      "read_minutes": 14,
-                      "cards": 9,
+                      "words": 3141,
+                      "read_minutes": 12,
+                      "cards": 12,
                       "mnemonics": 5
                     },
                     {
@@ -14755,11 +14755,37 @@
                       "number": 16,
                       "title": "Factory tests, delivery, installation and commissioning",
                       "unit": "C",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Witness tests: real-unit casing leakage at ±400 Pa, coil pressure, points, run and one fan out · shipping splits, spreader bars, sling tension, storage · installation checks · start-up order · TAB: traverse and inlet-ring k factor · the whole project, tender to first summer",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 6,
+                        "numerical": 2,
+                        "figure": 1,
+                        "fill": 1,
+                        "mnemonic": 2,
+                        "steps": 1
+                      },
+                      "words": 2854,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-17",
@@ -14790,10 +14816,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 15,
-                "mustknow": 15,
-                "formulas": 15,
-                "questions": 15,
+                "notes": 16,
+                "mustknow": 16,
+                "formulas": 16,
+                "questions": 16,
                 "chapters": 17
               },
               "exam_mode": null

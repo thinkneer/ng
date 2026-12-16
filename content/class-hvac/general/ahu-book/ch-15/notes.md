@@ -1,26 +1,46 @@
 # Ch 15 · Selection and the data sheet
 
-Chapters 2–14 walked the air through the casing, part by part. A real AHU is bought as a **selection**: a printout from the maker's software that states the airflow, every section's pressure drop, the coil and wheel performance, the fan's duty point, the power, the sound and the size. The consultant compares it with the specification; the contractor compares it with other offers; and the maker is held to it at the factory test and on site. This chapter reads a selection line by line, checks the fan duty from first principles, sets out what the certificates (Eurovent, AHRI) do and do not prove, shows how to write an honest [[technical compliance statement|technical-compliance-statement]], and lists the UAE approvals an AHU offer usually needs.
+An AHU is bought as a **selection**: a printout from the maker's software. It states the airflow, each section's pressure drop, the coil, the fan, the power and the sound. This chapter teaches you to read one, check it by hand, and answer the specification honestly.
+
+:::tip Three big ideas
+1. **Every number has a state.** Airflow is at some density; fan power is at some filter state. Read the state before the number.
+2. **Compare offers only at the same state:** same air, same dirt, same duct. Most "savings" are a different state, not a better fan.
+3. **A certificate is not an approval.** A certificate checks the maker's numbers; a local approval lets you install the unit. You need both.
+:::
 
 :::tip You need from earlier
-- Section pressure drops: filters initial and final (Ch 7), wheel (Ch 8), wet coil (Ch 9), silencer (Ch 12)
-- Fan efficiency, [[specific fan power|specific-fan-power]] and the one-fan-out point (Ch 11 of this book)
-- Casing classes D, L, T or U, TB from EN 1886 (Ch 2 of this book)
-- Density of air from the gas law, $\rho = p/(RT)$
+- Air density and the gas law (Ch 0, *Air as a gas*)
+- Fan pressure and fan power (Ch 0, *What a fan does*)
+- Dew point and why a FAHU must dry the air (Ch 0, *Moist air*)
+- Filter drop from clean to final (Ch 7) and the one-fan-out point (Ch 11)
 :::
+
+## The puzzle: more power than the brochure
+
+It is the first summer at the coastal hospital. The four FAHUs run well. The rooms are dry. But the facility manager is unhappy. The fans use about 15 % more power than the brochure promised.
+
+Nothing is broken. The filters are not overdue. The fans run at their set speed.
+
+```ng-explain
+id: ch15-guess
+prompt: Before reading on, write your guess on paper. Why would a healthy unit use more fan power than its brochure? Give two possible reasons.
+lines: 3
+```
+
+Keep your guess. The project file at the end of this chapter gives the answer.
+
+**In one breath:** a unit can work perfectly and still miss its paper numbers; the question is what state those paper numbers were calculated at.
 
 ## What a selection printout contains
 
-<aside class="side-note"><b>Side note:</b> no two makers' printouts look alike, and none is reproduced here. The layout below is our own; the lines in it are the ones almost every AHU selection carries.</aside>
+No two makers' printouts look alike. But almost all carry the same blocks. Read them in the order the air travels.
 
-A selection is a list of sections in airflow order, then a summary. Read it in the same order the air travels.
-
-1. **Header: airflow and air state.** The design airflow, and the **condition it is stated at**: standard air (about 1.2 kg/m³), or the actual intake or fan condition. A printout that says only "5.5 m³/s" has not told you the mass of air.
-2. **Box: casing.** Unit size (internal width × height), length, the **velocity through the casing**, panel thickness, insulation, skin, and the EN 1886 classes (with the edition) the maker claims for the casing.
-3. **Each section:** its pressure drop, and for filters the **initial, design (mid-life) and final** drops. The wheel: effectiveness at a stated condition, both air-stream drops, the leakage (EATR) and the purge setting. The coil: entering and leaving air (dry-bulb and wet-bulb or humidity), load, rows, fins per inch, face velocity, **wet** air drop, water flow, water drop and leaving water temperature.
-4. **Fan:** airflow, total pressure (internal + external), speed, absorbed and electrical power, efficiency, motor size and type, and for an array the number of fans and the one-fan-out point.
-5. **Sound:** sound power level by octave band at the **inlet, outlet and casing radiated**, each named; an A-weighted total alone hides the low-frequency bands that carry along ducts.
-6. **Summary:** total power, specific fan power, weight per section, the shipping splits, and the rating standard or certificate the figures come under.
+1. **Air state.** The airflow, and the density it is stated at. "5.5 m³/s" alone does not tell you the mass of air.
+2. **Box.** The casing's inside size, the air speed through it, the panel build, and the casing classes claimed (Ch 2).
+3. **Sections.** Each section's pressure drop. Filters show three: clean, design (mid-life) and final.
+4. **Fan.** Airflow, total pressure, speed, power, and for an array the one-fan-out point.
+5. **Sound.** Sound power in eight octave bands, at the inlet, the outlet and through the casing.
+6. **Summary.** Total power, [[specific fan power|specific-fan-power]], weights, shipping splits, and the certificate behind the numbers.
 
 <figure class="fig" id="ch15-sheet">
 <svg viewBox="0 0 340 230" role="img" aria-label="Our own sketch of a selection printout's blocks in airflow order" fill="none" stroke="currentColor" stroke-width="1.4" font-size="11">
@@ -56,8 +76,8 @@ title: Reading a selection, block by block
 svg: ref: notes#ch15-sheet
 caption: Tap each block: what to check first.
 part: 300, 26 | Air state | Ask at what density the airflow is stated.
-part: 95, 112 | Casing | Velocity and EN 1886 classes with the edition.
-part: 205, 112 | Sections | Filter drops at initial, design and final.
+part: 95, 112 | Casing | Air speed and casing classes, with the edition.
+part: 205, 112 | Sections | Filter drops at clean, design and final.
 part: 315, 112 | Fan | Duty at final filters; one-fan-out point.
 part: 140, 180 | Sound | Inlet, outlet and casing, by octave band.
 part: 315, 180 | Summary | SFP and the certificate it rests on.
@@ -77,17 +97,22 @@ title: Which line answers which question?
 cols: Question | Line of the printout
 row: How much air really moves? | [[airflow and its density basis]]
 row: Will dust overload the fan? | [[filter final pressure drop]]
-row: Will the coil carry water off? | [[coil face velocity]]
+row: Will the coil throw off water? | [[coil face velocity]]
 row: Will the room be quiet? | [[sound power by octave band, outlet]]
 ```
 
-**In one breath:** read a selection in airflow order: air state and density, casing size and classes, each section's drop (filters at three states), the coil's wet performance, the fan duty and one-fan-out point, sound by band at named positions, then the summary and the certificate behind it.
+**In one breath:** read a selection in airflow order: air state, box, sections, fan, sound, summary; at each block, ask what state the number was calculated at.
 
-## Checking the fan duty yourself
+## Checking the fan line by hand
 
-The fan line is where offers differ most and where mistakes cost most, so check it by hand.
+The fan line is where offers differ most. Check it yourself in four steps.
 
-**1 · Which pressure?** The fan must deliver the **total** of the [[external static pressure|external-static-pressure]] (the ducts, the outside louvre if not in the unit, terminal devices) and every internal section. The internal part changes with the filters. A selection at **clean** filters looks efficient on paper but cannot reach the airflow when the filters are dirty. Ask for the duty at the **final** filter drop, and the power at the **design** (mid-life) drop for energy. An example build-up for a FAHU like the project's, with filters half loaded:
+**Step 1: which pressure?** The fan must push against everything: the ducts outside the unit (the [[external static pressure|external-static-pressure]]) plus every section inside. Filters get worse as they load. So:
+
+- select the fan at the **final** filter drop, or it cannot reach its airflow late in the filters' life;
+- quote energy at the **design** drop, the average over the filters' life.
+
+An example build-up for a FAHU like the project's, filters half loaded:
 
 | Item | Pa |
 |---|---|
@@ -95,20 +120,22 @@ The fan line is where offers differ most and where mistakes cost most, so check 
 | Pre-filter + bag filter | 275 |
 | Wheel (supply side) | 150 |
 | Wet coil | 200 |
-| Fan inlet and outlet losses | 30 |
+| Fan inlet and outlet | 30 |
 | Silencer | 80 |
 | External ducts | 200 |
 | **Total** | **1000** |
 
-Filters at their final drop add about 100 Pa more: the fan is selected for **1100 Pa**.
+At final filters add about 100 Pa. The fan is selected for **1100 Pa**.
 
-**2 · At what density?** A fan moves volume; the building needs mass. With $\rho = p/(RT)$, air at 12 °C after the coil is about 1.24 kg/m³ and at 46 °C outdoors about 1.11 kg/m³. If the FAHU must deliver 6.3 kg/s, the fan (after the coil, draw-through) moves about **5.1 m³/s**, while the intake handles about **5.7 m³/s**. A selection at 5.5 m³/s "standard air" may be slightly generous at the fan and short at the intake louvre's velocity. The fix is not a fight; it is one line in the tender query: *state the airflow's density basis at the intake and at the fan.*
+**Step 2: at what density?** A fan moves volume. The building needs mass, because mass carries the heat and moisture. Density comes from the gas law:
 
 :::formula Air density from the gas law
 $\rho = p / (R T)$
 
 $R$ = 287 J/(kg·K), $T$ in kelvin; 101 325 Pa at 12 °C gives about 1.24 kg/m³.
 :::
+
+Air after the coil, at 12 °C, is about 1.24 kg/m³. Outdoor air at 46 °C is about 1.11 kg/m³. So 6.3 kg/s is about **5.1 m³/s** at the fan but about **5.7 m³/s** at the intake. One line in the tender query fixes this: *state the airflow's density basis.*
 
 ```ng-numerical
 id: ch15-num-density
@@ -125,36 +152,48 @@ step: $\rho = 101\,325 / (287 \times ({{T}}+273.15)) = {{rho:3}}$ kg/m³
 step: $q = m/\rho = {{m}} / {{rho:3}} =$ **{{m/rho:2}} m³/s**
 ```
 
-**3 · Is the power believable?** Electrical power is the air power divided by the whole chain's efficiency (impeller, motor, drive):
+**Step 3: is the power believable?** Electrical power is air power divided by the efficiency of the whole chain: impeller, motor and drive.
 
 :::formula Fan electrical power
 $P = q \, \Delta p_t / \eta_{sys}$
 
-$q$ in m³/s, $\Delta p_t$ in Pa gives watts; $\eta_{sys}$ from impeller to the supply terminals.
+$q$ in m³/s and $\Delta p_t$ in Pa give watts.
 :::
 
-For 5.5 m³/s at 1000 Pa and 0.60 overall, $P \approx 9.2$ kW. If a competing offer shows 6 kW for the same duty, its overall efficiency would be 0.92, which no fan, motor and drive chain reaches: one of its numbers is at a different state (clean filters, lower external pressure, standard air). The [[specific fan power|specific-fan-power]] ($P/q$, here about 1.7 kW per m³/s) is the quick comparison line.
+At 5.5 m³/s, 1000 Pa and 0.60, the power is about **9.2 kW**. Suppose a rival offer shows 6 kW for the "same" duty. That needs 0.92 efficiency. No fan chain reaches that. The rival's numbers are at another state.
 
-:::tip Compare offers at the same duty
-Before comparing two offers' power, put both at the same airflow, density, filter state and external pressure. Different states, not better fans, explain most "savings".
-:::
+**Step 4: one fan out.** For a fan array, the printout must show the other fans' point at full airflow and final filters (Ch 11).
 
-**4 · One fan out.** For an array, the printout must show the remaining fans' point at the same airflow and the final filter drop (Ch 11): speed, power, and that the point is still inside each fan's curve.
+```ng-mnemonic
+id: ch15-same-state
+title: Before you compare two offers
+trick: **Same air, same dirt, same duct**
+meaning: same airflow and density, same filter state, same external pressure; only then compare power and size.
+prompt: What three things must match before comparing two AHU offers?
+```
 
-**In one breath:** select the fan at the final filter drop and quote energy at the design drop; state the density basis, because mass is what cools the building; the power must follow from $q\,\Delta p/\eta$ with a believable efficiency; compare offers only at the same state; and an array needs its one-fan-out point on paper.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+The pressure build-up is an illustration in our own numbers, consistent with the project values used since Ch 7 (about 1000 Pa at design, 1100 Pa at final filters, 0.60 overall). Densities are computed with $\rho = p/(RT)$, $R$ = 287 J/(kg·K), at 101 325 Pa. "About 0.65 at best" for a whole fan chain is a rule of thumb (good impeller × motor × drive); check a real selection.
+
+</details>
+
+**In one breath:** select the fan at final filters and quote energy at design; state the density basis, because mass does the cooling; power must follow from $q\,\Delta p/\eta$ with a believable efficiency; and an array needs its one-fan-out point.
 
 ## The coil, wheel and sound lines
 
-**The coil line** is where most "compliant" selections quietly miss the job. Check, against the spec and Ch 9–10:
+These lines can look compliant and still miss the job.
 
-- **Leaving air** stated as dry-bulb **and** moisture (wet-bulb, humidity ratio or dew point). A FAHU that meets 12 °C dry-bulb but leaves the air at 95 % RH has met the number and missed the purpose.
-- **Face velocity** under the carryover limit for the fin type (the project: 1.8 m/s on hydrophilic fins), with an eliminator if above it.
-- **Water side:** flow at the specified temperatures (the project: 5.5/13.5 °C, about 7.0 L/s), water pressure drop under the spec's limit, and tube velocity at part load (Ch 9).
-- **Rows and fins:** an 8-row coil at 12 fins per inch may meet the duty but be hard to clean; the spec's maximums apply.
+**Coil.** Check four things:
 
-**The wheel line** must state effectiveness **at the design condition** (hot and humid outdoor, cool return), not at a European rating point, plus both air-stream drops, EATR and the purge (Ch 8).
+- **Leaving air:** dry-bulb *and* moisture (dew point or humidity). A FAHU's job is dry air. 12 °C at 95 % RH has met a number and missed the purpose.
+- **Face velocity:** under the limit for the fin type, so the coil does not throw water (Ch 9).
+- **Water side:** flow, temperatures and pressure drop that fit the plant.
+- **Rows and fins:** within the spec, so the coil can be cleaned.
 
-**The sound line** must name the position and show the eight octave bands (Ch 11–12). Two warnings: "sound pressure at 1 m" is not sound power and depends on the room; and a figure "with silencer" must say which silencer.
+**Wheel.** Effectiveness at the **design day**, not at a mild rating point. Also both air-stream drops, leakage and purge (Ch 8).
+
+**Sound.** Sound **power**, by octave band, at a named position. "Sound pressure at 1 m" depends on the room. A figure "with silencer" must say which silencer.
 
 ```ng-compare
 id: ch15-compare-states
@@ -172,21 +211,13 @@ prompt: A coil selection shows 12.0 °C leaving dry-bulb and nothing else for th
 lines: 3
 ```
 
-```ng-mnemonic
-id: ch15-same-state
-title: Before you compare two offers
-trick: **Same air, same dirt, same duct**
-meaning: same airflow and density, same filter state, same external pressure; only then compare power and size.
-prompt: What three things must match before comparing two AHU offers?
-```
-
-**In one breath:** a coil selection must state leaving moisture, face velocity, water flow and pressure drop; a wheel must be rated at the design day; sound must be power by octave band at named positions; and every number should be read for the state it was calculated at.
+**In one breath:** the coil line must show leaving moisture, face velocity and the water side; the wheel must be rated at the design day; sound must be power by band at a named position.
 
 ## What certificates prove
 
-A selection is the maker's software talking. A **certificate** says an independent body has checked that the software's numbers match tests. Know what each one covers and what it does not.
+A selection is the maker's software talking. A **certificate** means an independent body checked that software against tests. Know what each one covers.
 
-**[[Eurovent Certified Performance|eurovent-certification]], AHU programme.** Covers the maker's selection software and casing performance under Eurovent's rating standard. Since 1 January 2016, certified AHUs also carry an **energy efficiency class** under Rating Standard RS 6/C/005-2016, with a new A+ class above A. The class rests on the air speed across the unit's cross-section, the heat recovery's thermal efficiency and pressure drop, and fan efficiency. Eurovent says a unit at the old A limit now rates C, and A+ needs at least 38 % more efficiency than the old A.
+**[[Eurovent Certified Performance|eurovent-certification]].** Its AHU programme checks the maker's selection software and casing performance. Since 2016 it also gives an **energy class**, A+ to E. The class looks at three things: air speed through the unit, heat recovery, and fan efficiency.
 
 | Class | Max m/s | Min HR % |
 |---|---|---|
@@ -196,11 +227,9 @@ A selection is the maker's software talking. A **certificate** says an independe
 | C | 2.0 | 68 |
 | D | 2.2 | 63 |
 
-*Air speed and heat-recovery efficiency criteria per class as published in the REHVA Journal; the classes also set heat-recovery pressure drops and fan efficiencies, and RS 6/C/005 says how the criteria combine. Read the certificate, not this table.*
+The class was built for Europe. It says nothing about a Gulf FAHU's biggest energy user: the coil and the chilled water behind it. Use it to compare casings and fans. Judge the coil yourself.
 
-The energy class is built on European conditions and on heat recovery: it says nothing about a Gulf FAHU's biggest energy user, the coil and the chilled water behind it. Use it to compare casings, velocities and fans; judge the coil yourself.
-
-**AHRI (United States).** Two separate AHU programmes: **AHRI 430 / 431 (2020)** certifies central station AHU *supply fans* (fan speed and electrical power) for units above 250 Pa external static pressure; **AHRI 1350 / 1351 (2014)** certifies the *casing*: deflection, air leakage, thermal transmittance with and without leakage, and thermal bridging classes. AHRI casing classes are not EN 1886 classes; a spec written in EN 1886 terms is answered in EN 1886 terms, or the difference is declared.
+**AHRI (United States).** Two separate programmes. **AHRI 430/431** certifies AHU supply fans. **AHRI 1350/1351** certifies casings. AHRI casing classes are not EN 1886 classes.
 
 ```ng-fill
 id: ch15-fill-certs
@@ -212,24 +241,33 @@ row: AHRI 1350/1351 | [[casing deflection, leakage, transmittance and bridging]]
 ```
 
 :::tip A logo is not a certificate
-A catalogue that carries a certification logo covers the ranges listed in the body's online directory, at the time listed. Check the model range in the directory; a custom unit outside it is not certified, however similar.
+A certificate covers the model ranges in the body's online directory. A custom unit outside that range is not certified, however similar it looks.
 :::
 
-**In one breath:** certificates check that the maker's numbers match tests; Eurovent covers software, casing and an energy class from 2016 (A+ to E, on velocity, heat recovery and fan efficiency), AHRI 430/431 covers fans and 1350/1351 casings; neither judges a Gulf coil, and only the directory says which models are covered.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+- Eurovent Certification, *New energy efficiency classification for air handling units*: classes under Rating Standard RS 6/C/005-2016, applying from 1 January 2016; a new A+ class; a unit at the old A limit now rates C; A+ needs at least 38 % more efficiency than the old A. Criteria: fan efficiency, heat-recovery thermal efficiency and pressure drop, air speed across the cross-section.
+- REHVA Journal, *The new Eurovent energy efficiency label for central ventilation units*: Table 1 gives the speed and heat-recovery values above, plus heat-recovery pressure drops (A+ 250 … D 170 Pa per airway) and reference fan efficiencies. How the criteria combine is set in RS 6/C/005: read the certificate, not this table.
+- Eurovent Certification, *Programme focus: air handling units*: model box tests, a yearly check of the selection software, and one real unit per range compared with the software in an independent laboratory, retested every three years.
+- AHRI programme pages: *Central Station Air-Handling Unit Supply Fans* (AHRI 430/431-2020: fan speed and electrical power; units above 250 Pa external static pressure) and *Central Station Air-Handling Unit Casings* (AHRI 1350/1351-2014: deflection, leakage, thermal transmittance with and without leakage, thermal bridging).
+
+</details>
+
+**In one breath:** certificates check that a maker's numbers match tests; Eurovent covers software, casing and an energy class, AHRI covers fans and casings separately; neither judges a Gulf coil, and only the directory says which models are covered.
 
 ## The technical compliance statement
 
-The [[technical compliance statement|technical-compliance-statement]] (TCS) is the offer's line-by-line answer to the specification. It decides more contracts than the price, because a consultant can only approve what is written. Each clause gets one of three answers:
+The [[technical compliance statement|technical-compliance-statement]] (TCS) answers the specification clause by clause. A consultant can only approve what is written. So the TCS often decides the job. Each clause gets one of three answers:
 
-- **Comply:** the offer meets the clause as written, with the evidence (page of the selection, certificate, test report).
-- **Deviate:** the offer differs; say how, and why it still serves the purpose (or that it does not, and the price effect).
-- **Alternative:** a different solution offered beside the compliant one, priced separately.
+- **Comply:** meets the clause, with evidence (page, certificate, test).
+- **Deviate:** differs; say how, and why it still serves the purpose.
+- **Alternative:** a different solution, priced separately.
 
-Three habits separate a good TCS from a dangerous one:
+Three habits make a good TCS:
 
-1. **"Noted" is not an answer.** It reads as comply and gets enforced as comply.
-2. **Turn vague clauses into checkable ones** in the TCS itself: "BACnet compatible" → "BTL-listed B-AAC on BACnet/IP" (Ch 14); "suitable for coastal environment" → "pre-painted GI with the EN 10169 corrosion (RC) and UV (Ruv) classes stated, above the plain RC3 system" (Ch 4).
-3. **Declare the state of every number**: duty at final filter drop, coil leaving condition, wheel at design day, sound power by band.
+1. **Never write "noted".** It reads as comply, and it is enforced as comply.
+2. **Make vague clauses checkable.** "BACnet compatible" becomes "BTL-listed B-AAC on BACnet/IP" (Ch 14).
+3. **State the state of every number.** Duty at final filters. Coil leaving dew point. Wheel at the design day.
 
 ```ng-mnemonic
 id: ch15-cda
@@ -241,51 +279,75 @@ prompt: What are the three honest answers to a specification clause?
 
 ```ng-explain
 id: ch15-explain-tcs
-prompt: On paper, write the TCS line for the clause "AHU energy class A to Eurovent" when your unit is Eurovent-certified class B at the project's velocity. Comply, deviate or alternative? Say what you would offer.
+prompt: On paper, write the TCS line for the clause "AHU energy class A to Eurovent" when your unit is Eurovent class B. Comply, deviate or alternative? Say what you would offer.
 lines: 4
 ```
 
-**In one breath:** every clause gets comply with evidence, deviate with reasons, or a priced alternative; never "noted"; vague clauses become checkable lines; and every number says the state it was calculated at.
+**In one breath:** every clause gets comply with evidence, deviate with reasons, or a priced alternative; never "noted"; vague clauses become checkable lines; every number states its state.
 
 ## Approvals in the UAE
 
-The certificates above are voluntary market labels. Projects in the UAE also need local approvals; which ones apply is decided by the authority for each project, so check the current list on the project. Three come up for AHUs:
+Certificates are voluntary market labels. Projects in the UAE also need local approvals. The authority decides the list for each project, so check it every time. Three come up for AHUs:
 
-- **Insulation and panels (Dubai).** Dubai Municipality requires a conformity certificate from the Dubai Central Laboratory for thermal insulation materials. A UAE panel maker's 2016 announcement of such a certificate for its pre-insulated panels lists the tests behind it: thermal conductivity (ASTM C 518) and fire reaction (EN 13501-1, EN ISO 11925-2). For an AHU, ask whether the **panel's insulation** holds a current certificate and attach it (Ch 3).
-- **Fire safety items.** Fire and smoke dampers and their actuators are listed or approved through Civil Defence under the UAE Fire and Life Safety Code (Ch 13).
-- **Green building rules.** Al Sa'fat in Dubai and Estidama in Abu Dhabi ask for fan power, heat recovery and condensate items (Ch 8, 10); the consultant's compliance sheet lists which clauses apply.
+- **Insulation (Dubai):** a conformity certificate from the Dubai Central Laboratory. Ask whether the panel's insulation holds a current one (Ch 3).
+- **Fire items:** fire and smoke dampers approved through Civil Defence (Ch 13).
+- **Green building rules:** Al Sa'fat in Dubai, Estidama in Abu Dhabi. They ask about fan power, heat recovery and condensate (Ch 8, 10).
 
-**[[The submittal|submittal]]** then gathers it all: selection printouts, GA drawings, the TCS, certificates, local approvals, material data (panel, skin, coil coating), wiring diagrams and the sequence (Ch 14), and the factory test plan (Ch 16).
+[[The submittal|submittal]] then gathers everything: selections, drawings, the TCS, certificates, local approvals, material data, wiring, the written sequence (Ch 14), and the factory test plan (Ch 16).
 
 ```ng-explain
 id: ch15-explain-approvals
-prompt: In three lines, explain why a Eurovent certificate does not replace a Dubai Central Laboratory conformity certificate for the panel insulation.
+prompt: In three lines, explain why a Eurovent certificate does not replace a Dubai Central Laboratory certificate for the panel insulation.
 lines: 3
 ```
 
-**In one breath:** voluntary certificates prove performance; local approvals let the product be installed: in Dubai a Central Laboratory conformity certificate for insulation, Civil Defence approval for fire items, and the green rules' clauses; the authority sets the list for each project.
+<details class="side-note evidence"><summary><b>Evidence</b> (tap to open)</summary>
+
+A UAE panel maker's press release of 22 March 2016 (Zawya) reports a Dubai Central Laboratory *Certificate of Product Conformity* for its pre-insulated panels, calls it a new Dubai Municipality requirement, and lists the tests: thermal conductivity to ASTM C 518, fire reaction to EN 13501-1 and EN ISO 11925-2. Which certificates an AHU's insulation needs on a project is the authority's decision; we did not find a published rule naming AHU casings.
+
+</details>
+
+**In one breath:** certificates prove performance; local approvals let the product be installed; in Dubai that means a Central Laboratory certificate for insulation, Civil Defence for fire items, and the green rules.
+
+## Site walk
+
+Take this chapter to a real AHU or FAHU and its paperwork. Photos stay on your phone.
+
+1. **Find the name plate.** Note the airflow and the fan power on it. Is a density or a pressure stated?
+2. **Find the filter pressure gauges.** Read them. Compare with the clean and final drops on the selection.
+3. **Find the leaving-air test point after the coil.** Could you check the dew point there?
+4. **Find the fan section.** Count the fans. Is there a backdraft damper on each?
+5. **Find the submittal or O&M file.** Look for the selection printout. Does each number say its state?
+
+```ng-explain
+id: ch15-explain-walk
+prompt: After your walk, write on paper the one number on the unit or its file that did not say what state it was at, and the question you would ask about it.
+lines: 3
+```
+
+**In one breath:** at a real unit, match the name plate, the gauges and the file to the selection, and find one number that does not say its state.
 
 ## Project file: the coastal hospital FAHUs
 
-The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s each, internal casing about 2.1 × 2.1 m, filters, enthalpy wheel at 75 %, two stacked coils, EC array 4 fans N+1.
+The imagined project of Ch 1: four rooftop FAHUs, 5.5 m³/s each, inside casing about 2.1 × 2.1 m, wheel at 75 %, two stacked coils, four EC fans (N+1).
 
-**1 · Tender: reading the specification.** The clause (our wording of a typical one) asks for *Eurovent-certified AHUs of energy class A, maximum face velocity 2.5 m/s, fan power not exceeding 1.5 kW per m³/s, selection at 5.5 m³/s*. The traps:
+**1 · Tender.** The clause (our wording of a typical one) asks for *Eurovent class A, face velocity at most 2.5 m/s, fan power at most 1.5 kW per m³/s, airflow 5.5 m³/s*. The traps:
 
-- **Class A** needs heat recovery efficiency of at least 78 %; the wheel is 75 %. The casing velocity, $5.5/(2.1 \times 2.1) \approx$ **1.25 m/s**, is inside A+. So the class depends on the wheel, not the box: ask whether class A is required or a target.
-- **1.5 kW per m³/s** at what state? At 1000 Pa and 60 % the unit needs about 1.7. Ask: at clean, design or final filters, and with what external pressure?
-- **5.5 m³/s** at what density? Ask the basis at the intake and at the fan.
+- **Class A** needs at least 78 % heat recovery. The wheel gives 75 %. The casing speed, $5.5/(2.1 \times 2.1) \approx$ **1.25 m/s**, is inside A+. So the wheel decides the class, not the box.
+- **1.5 kW per m³/s** at what state? At 1000 Pa and 60 % the unit needs about 1.7.
+- **5.5 m³/s** at what density?
 
-**2 · Submittal.** The first selection is at clean filters and standard air, showing 1.45 kW per m³/s "compliant". The consultant returns it: re-run at the design filter drop with the stated external pressure. The re-run shows 1.67. The TCS now says **deviate**, with the reason (100 % outdoor air, sand-trap louvre, two filter stages) and an alternative: a larger casing at a lower velocity and a 78 % wheel, priced.
+**2 · Submittal.** The first selection uses clean filters and standard air. It shows 1.45 kW per m³/s, "compliant". The consultant returns it. The re-run at design filters shows 1.67. The TCS now says **deviate**, with reasons, plus a priced alternative: a larger casing and a 78 % wheel.
 
-**3 · Factory.** The witness test checks airflow, power and pressure against the **re-run** selection, not the first (Ch 16).
+**3 · Factory.** The witness test checks power against the **re-run**, not the first selection (Ch 16).
 
-**4 · Delivery and storage.** The certificates and local approvals arrive in the submittal, but the shipping documents name a different panel insulation batch. The approval is checked to cover that batch's product.
+**4 · Delivery and storage.** The panel insulation batch on the shipping papers differs from the submittal. The approval is checked to cover it.
 
-**5 · Installation.** The external ducts are built with two more elbows than designed; the ESP grows by about 60 Pa. The fan has the margin because the duty was set at final filters, but the energy assumption changes.
+**5 · Installation.** The ducts get two extra elbows. External pressure rises about 60 Pa. The fan copes, because it was selected at final filters.
 
-**6 · Start-up.** Measured power at design airflow, after the TAB (Ch 16), is within 5 % of the re-run selection. The consultant accepts it.
+**6 · Start-up.** Measured power after balancing (Ch 16) is within 5 % of the re-run.
 
-**7 · First summer.** The client asks why the FAHUs use more power than "the brochure". The answer is in the TCS: the brochure was at clean filters and standard air.
+**7 · First summer: the puzzle, solved.** The brochure figure was at clean filters and standard air, with the designed ducts. The real unit runs with filters at their design state and two extra elbows. Its power matches the re-run selection, which the TCS declared. Nothing is wrong with the fans.
 
 ```ng-explain
 id: ch15-explain-project
@@ -293,4 +355,4 @@ prompt: On paper, write the tender query for this project's clause: class A, 1.5
 lines: 4
 ```
 
-**In one breath:** the project's class depends on the wheel, not the casing; SFP and airflow need a stated state and density; a selection re-run at the design filter drop and declared as a deviation is what the factory test, the TAB and the client's questions are later measured against.
+**In one breath:** the wheel, not the box, sets this project's class; fan power and airflow need a stated state and density; the declared re-run is what the factory test, the balancing and the client's question are measured against.
