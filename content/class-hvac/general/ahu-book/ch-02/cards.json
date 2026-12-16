@@ -1,0 +1,113 @@
+[
+ {
+  "id": "access-door",
+  "kind": "figure",
+  "title": "The access door",
+  "svg": "ref: notes#ch02-door",
+  "back": "Hinges, handles, viewport, inside light, gasket. After the fan it opens inward or has a safety catch.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "frame-builds",
+  "kind": "compare",
+  "title": "Three frame builds",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"Al + break, painted GI, frameless\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">Al + break</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">painted GI</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">frameless</text></svg>",
+  "back": "Aluminium with a thermal break: best TB. Painted steel: stiff, cheap, a heat path. Frameless: panels carry the load.",
+  "stars": 2
+ },
+ {
+  "id": "door-force",
+  "kind": "formula",
+  "title": "Force on a door",
+  "tex": "F=\\Delta p\\,A",
+  "legend": [
+   "Δp = section pressure, Pa",
+   "A = door area, m²"
+  ],
+  "back": "0.6 × 1.8 m at 1000 Pa: about 1080 N, the weight of 110 kg.",
+  "stars": 3
+ },
+ {
+  "id": "pi-so",
+  "kind": "mnemonic",
+  "title": "PI-SO",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"+ : in, − : out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">+ : in</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">− : out</text></svg>",
+  "back": "Positive opens In, Suction opens Out: the air then holds the door shut.",
+  "stars": 3
+ },
+ {
+  "id": "water-column",
+  "kind": "formula",
+  "title": "Water column held by suction",
+  "tex": "h=\\dfrac{\\Delta p}{\\rho_w g}",
+  "legend": [
+   "h = water column, m",
+   "Δp = suction, Pa"
+  ],
+  "back": "About 10 mm per 100 Pa. The base frame plus plinth must leave room for the trap.",
+  "stars": 3
+ },
+ {
+  "id": "gaskets",
+  "kind": "compare",
+  "title": "Gasket materials",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"EPDM, silicone, foam tape\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">EPDM</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">silicone</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">foam tape</text></svg>",
+  "back": "EPDM: general. Silicone: hygienic, hot. Foam tape: cheap, ages in sun. All take a compression set.",
+  "stars": 2
+ },
+ {
+  "id": "en1886-letters",
+  "kind": "mnemonic",
+  "title": "Don't Let Fans Turn To Bent",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"D, L, F, T/U, TB\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D</text><rect x=\"58\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"61\" y=\"48\" fill=\"currentColor\" stroke=\"none\">L</text><rect x=\"106\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"109\" y=\"48\" fill=\"currentColor\" stroke=\"none\">F</text><rect x=\"154\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"157\" y=\"48\" fill=\"currentColor\" stroke=\"none\">T/U</text><rect x=\"202\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"205\" y=\"48\" fill=\"currentColor\" stroke=\"none\">TB</text></svg>",
+  "back": "D strength, L leakage, F filter bypass, T (2025: U) heat, TB thermal bridging.",
+  "stars": 3
+ },
+ {
+  "id": "model-vs-real",
+  "kind": "compare",
+  "title": "Model box vs real unit",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"(M) box, (R) unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">(M) box</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">(R) unit</text></svg>",
+  "back": "Model box: a standard test casing of the range. Real unit: more doors and joints, usually leaks more.",
+  "stars": 3
+ },
+ {
+  "id": "d-classes",
+  "kind": "process",
+  "title": "D classes and span",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"D1 ≤ 4, D2 ≤ 10, D3 > 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D1 ≤ 4</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D2 ≤ 10</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D3 > 10</text></svg>",
+  "back": "mm/m at 1000 Pa. Deflection grows with span⁴: 3 mm at 1 m becomes about 15 mm at 1.5 m.",
+  "stars": 3
+ },
+ {
+  "id": "bypass",
+  "kind": "formula",
+  "title": "Filter with bypass",
+  "tex": "\\eta_{eff}=(1-k)\\,\\eta",
+  "legend": [
+   "k = bypass fraction",
+   "η = filter efficiency"
+  ],
+  "back": "90 % filter, 6 % bypass: 84.6 %, half as much dust again gets through.",
+  "stars": 3
+ },
+ {
+  "id": "en1886-2025",
+  "kind": "process",
+  "title": "EN 1886:2025 changes",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"U1–U3, ±400 Pa, blank plate\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">U1–U3</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">±400 Pa</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">blank plate</text></svg>",
+  "back": "U1–U3 replace T1–T5, leakage tested at ±400 Pa, strength by declared pressure class, bypass test with a blanking plate.",
+  "stars": 2
+ },
+ {
+  "id": "project-casing-clause",
+  "kind": "process",
+  "title": "Casing clause traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"M or R?, 2007/2025, doors\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">M or R?</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">2007/2025</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">doors</text></svg>",
+  "back": "Ask: model box or real unit, which edition, which way doors open. Real-unit test finds split joints and glands.",
+  "stars": 3
+ }
+]

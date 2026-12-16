@@ -30,8 +30,8 @@ Niyaz: "AHU book shall follow airflow direction with construction or panel appea
 
 | Ch | Title | Down to | State |
 |---|---|---|---|
-| 1 | The AHU family: types and how to read a unit | unit types (modular double-skin AHU, FAHU, HRU, DX, packaged, rooftop, hygienic, pool, kitchen); section order; reading a GA drawing and section list | next |
-| 2 | Frame and casing performance: EN 1886 classes | aluminium profiles, pentapost, corner pieces, thermal-break strip, base frame (GI channel height, lifting lugs), access doors (hinges, handles, viewports, marine lights), gaskets; EN 1886 D, L, filter bypass, T, TB with test methods | next |
+| 1 | The AHU family: types and how to read a unit | unit types (modular double-skin AHU, FAHU, HRU, DX, packaged, rooftop, hygienic, pool, kitchen); section order; reading a GA drawing and section list; project file | **done 16 Dec 2026** |
+| 2 | Frame and casing performance: EN 1886 classes | aluminium profiles, pentapost, corner pieces, thermal-break strip, base frame (GI channel height, lifting lugs), access doors (hinges, handles, viewports, marine lights), gaskets; EN 1886 D, L, filter bypass, T/U, TB with test methods, 2025 changes; project file | **done 16 Dec 2026** |
 | 3 | Panel insulation: PUF vs mineral wool | PUF / PIR / mineral wool, U-value, kb and sweating, fire classes, leakage; project file | **done 16 Dec 2026** (project file added the same day) |
 | 4 | Panel skins: GI, pre-painted GI and stainless steel | Z275 GI, pre-painted GI, SS304/316, aluminium, zinc life, edges, galvanic; project file | **done 16 Dec 2026** (project file added the same day) |
 | 5 | Air intake: louvres, sand traps and weather hoods | louvre blade profile, free area, face velocity and water penetration class, sand-trap louvres and separation efficiency, bird and insect mesh, weather hoods and rain cowls, materials and coatings | |
@@ -51,6 +51,7 @@ Niyaz: "AHU book shall follow airflow direction with construction or panel appea
 Ch 3 and 4 were written first because the admin named panel insulation (PUF vs mineral wool) and skins (SS304, GI, coated GI) in his request. **Depth (admin, 16 Dec 2026):** every chapter goes down to the sub-components ("under fans impeller, motor, sound data etc"): the *Down to* column lists them. Order of the air path in a real unit varies (e.g. heat recovery before or after the filters, a pre-cool coil before the wheel): each chapter says where its part sits and why.
 
 ## Sources used (read 16 Dec 2026)
+- Ch 1–2: Carrier 39HQ catalogue (Alarko, frame Z225 steel, ABS corners, base 62–160 mm); Swegon blog on casing classes (D, F9/F7 bypass, U1–U3, M vs R); iTeh summary of EN 1886:2025 (CEN foreword changes); KLIMARC blog (L classes at +700 Pa; marketing page, used only for numbers that match the standard's known limits).
 - Panels and skins: Carrier 39HQM (SA), Acson CAT-AHU-2502, Daikin India air-side catalogue, Daikin D-AHU Hygienic 2024 (daikinmea.com), HNG AHU Eurovent catalogue, Shinko AHU catalogue (UAE), Rosenberg Airbox F40, Carrier 42MEL/MEH (FCU, for G90/Z275).
 - Zinc: SSAB zinc coating page (Z275 ≈ 20 µm a face); American Galvanizers Association page on ISO 9223 zinc rates.
 - Paint: Tata Steel Colorcoat PE 25 (RC3, 360 h, not for marine). Stainless: Wikipedia, marine grade stainless (316 composition, 316L near the sea).
@@ -58,4 +59,4 @@ Ch 3 and 4 were written first because the admin named panel insulation (PUF vs m
 - Daikin's UAE modular AHU PDF (daikinmea.com, Modular AHU UAE) did not open on 16 Dec 2026; try again for Ch 1–2.
 
 ## Next
-Ch 1 and 2 (AHU family; frame and EN 1886 classes in full: D, L, filter bypass, T, TB, with test methods), then Ch 5 onward along the air path. Add a Gulf-maker catalogue for each claim where one is public.
+Ch 5 onward along the air path, two chapters a PR, in this thread (admin chose 16 Dec 2026). **EN 1886:2025** replaced the 2007 edition (U1–U3 replace T1–T5; leakage at ±400 Pa): Ch 2 explains it; Ch 3 still quotes 2007 T classes, which specs still use. Add a Gulf-maker catalogue for each claim where one is public.
