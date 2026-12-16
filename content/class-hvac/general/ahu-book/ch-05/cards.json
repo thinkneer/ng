@@ -1,0 +1,102 @@
+[
+ {
+  "id": "sandtrap",
+  "kind": "figure",
+  "title": "Sand-trap louvre",
+  "svg": "ref: notes#ch05-sandtrap",
+  "back": "Vertical U-channels in rows; air turns, sand flies on into the channels and falls to drain holes.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "intake-jobs",
+  "kind": "process",
+  "title": "Five intake jobs",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"rain, sand, birds, Δp, clean\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">rain</text><rect x=\"58\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"61\" y=\"48\" fill=\"currentColor\" stroke=\"none\">sand</text><rect x=\"106\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"109\" y=\"48\" fill=\"currentColor\" stroke=\"none\">birds</text><rect x=\"154\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"157\" y=\"48\" fill=\"currentColor\" stroke=\"none\">Δp</text><rect x=\"202\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"205\" y=\"48\" fill=\"currentColor\" stroke=\"none\">clean</text></svg>",
+  "back": "Keep out rain, sand, birds and insects; add little pressure drop; take in clean air.",
+  "stars": 2
+ },
+ {
+  "id": "en13030",
+  "kind": "compare",
+  "title": "EN 13030 classes",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"A ≥ 99 %, D < 80 %, Ce 1–4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">A ≥ 99 %</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D < 80 %</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">Ce 1–4</text></svg>",
+  "back": "Letter for water (A best), number for airflow (1 best), valid only up to the stated face velocity.",
+  "stars": 3
+ },
+ {
+  "id": "louvre-dp",
+  "kind": "formula",
+  "title": "Louvre pressure drop",
+  "tex": "\\Delta p\\approx\\tfrac12\\rho\\,(v/C_e)^2",
+  "legend": [
+   "v = face velocity",
+   "Ce = coefficient of entry"
+  ],
+  "back": "Ce 0.15: about 26 Pa at 1 m/s, about 100 Pa at 2 m/s.",
+  "stars": 3
+ },
+ {
+  "id": "stokes",
+  "kind": "formula",
+  "title": "Stokes settling velocity",
+  "tex": "v_t=\\dfrac{\\rho_p g d^2}{18\\mu}",
+  "legend": [
+   "ρp = particle density",
+   "d = diameter",
+   "μ = air viscosity"
+  ],
+  "back": "50 µm: about 0.2 m/s; 10 µm: under 0.01 m/s, so fine dust follows the air.",
+  "stars": 3
+ },
+ {
+  "id": "eff-speed",
+  "kind": "compare",
+  "title": "Sand trap: speed decides",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"0.5: 98 %, 1.3: 65 %, 2.0: 34 %\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">0.5: 98 %</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">1.3: 65 %</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">2.0: 34 %</text></svg>",
+  "back": "One maker's EN 13181 data: efficiency falls steeply as face velocity rises.",
+  "stars": 3
+ },
+ {
+  "id": "slow-sand",
+  "kind": "mnemonic",
+  "title": "Slow air, sand falls",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"slow: falls, fast: flies\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">slow: falls</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">fast: flies</text></svg>",
+  "back": "Slow air, sand falls; fast air, sand flies.",
+  "stars": 2
+ },
+ {
+  "id": "area-sum",
+  "kind": "process",
+  "title": "Area sum for 5.5 m³/s",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"1.3: 4.2 m², 1.0: 5.5 m², 0.5: 11 m²\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">1.3: 4.2 m²</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">1.0: 5.5 m²</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">0.5: 11 m²</text></svg>",
+  "back": "The unit end is under 5 m²: a good Gulf sand trap usually needs a plenum.",
+  "stars": 3
+ },
+ {
+  "id": "mesh-hood",
+  "kind": "compare",
+  "title": "Mesh and hoods",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"bird, insect, hood\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">bird</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">insect</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">hood</text></svg>",
+  "back": "Bird mesh is cheap; insect mesh clogs with sand; a hood keeps rain out but is no sand trap.",
+  "stars": 2
+ },
+ {
+  "id": "intake-position",
+  "kind": "process",
+  "title": "Where the intake sits",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"exhaust, tower, flue, wind\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">exhaust</text><rect x=\"70\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"73\" y=\"48\" fill=\"currentColor\" stroke=\"none\">tower</text><rect x=\"130\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">flue</text><rect x=\"190\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"193\" y=\"48\" fill=\"currentColor\" stroke=\"none\">wind</text></svg>",
+  "back": "Away from exhausts, towers, flues and roads; check code distances and the shamal direction.",
+  "stars": 3
+ },
+ {
+  "id": "project-intake",
+  "kind": "process",
+  "title": "Intake traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"95 % at?, area, drains\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">95 % at?</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">area</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">drains</text></svg>",
+  "back": "Ask the standard and velocity; do the area sum and offer a plenum; keep drains open; no insect mesh.",
+  "stars": 3
+ }
+]

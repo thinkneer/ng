@@ -652,5 +652,125 @@
    }
   ],
   "model_answer": "**Approach:** rust that starts at points and fixings, not across faces, is usually site-made.\n\n**(i)** <mark>Swarf</mark> left after drilling.\n\n**(ii)** Carbon-steel screws.\n\n**(iii)** Brush and inspect; magnet on the filings; check the fixings.\n\n**(iv)** Clean, swap to A4 stainless, touch up; write it into the method statement.\n\n**Check:** an intact paint film elsewhere rules out a failed paint system.\n\n:::tip A complete answer shows\n- both site causes\n- a simple confirming test\n- the repair\n- the prevention step\n:::\n\n**Where people slip:** claiming a paint failure against the maker before checking what the site added.\n\n**Going further:** who pays, and how does a start-up photo survey help settle it?"
+ },
+ {
+  "id": "hv-ahu-04-q26",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Specify the skins for a rooftop FAHU 500 m from the sea.\"",
+  "hint": "Site class, outer, inner, edges, fixings.",
+  "model_answer": "**Approach:** can you turn corrosion physics into a specification?\n\n1. <u>Site</u>: C5 or worse; zinc alone lasts only a few years.\n2. <u>Outer</u>: a marine-grade paint system or 316/aluminium; <u>inner</u>: SS in wet sections.\n3. <u>Edges and fixings</u>: protected edges, A4 stainless fixings, <mark>no mixed metals without isolation</mark>.\n\n:::tip A complete answer shows\n- site class\n- outer and inner skins\n- edges and fixings\n:::\n\n**Where people slip:** naming a material without the paint system or the edges.",
+  "scheme": [
+   {
+    "step": "Site",
+    "marks": 1
+   },
+   {
+    "step": "Outer",
+    "marks": 1
+   },
+   {
+    "step": "Edges and fixings",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q27",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Why is a magnet not proof that a skin is stainless, and how do you check?\"",
+  "hint": "Metallurgy in one line.",
+  "model_answer": "**Approach:** precise knowledge, practical method.\n\n1. Some stainless grades are magnetic; austenitic 304 can become slightly magnetic after forming.\n2. Plain GI is magnetic too, so the magnet <u>cannot separate them reliably</u>.\n3. Check the <mark>mill certificate</mark> or use a chemical test kit.\n\n:::tip A complete answer shows\n- why magnets mislead\n- the GI point\n- the right check\n:::\n\n**Where people slip:** saying stainless is never magnetic.",
+  "scheme": [
+   {
+    "step": "Some stainless grades are magnetic; austenitic 304 can become slightly magnetic after form",
+    "marks": 1
+   },
+   {
+    "step": "Plain GI is magnetic too, so the magnet cannot separate them reliably.",
+    "marks": 1
+   },
+   {
+    "step": "Check the mill certificate or use a chemical test kit.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q28",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Should we launch a 'coastal package' for our AHU range? How would you define and price it?\"",
+  "hint": "Scope, evidence, cost, pricing, launch.",
+  "model_answer": "**Approach:** product packaging and pricing.\n\n1. <u>Scope</u>: marine paint system, protected edges, A4 fixings, SS inner skins in wet sections, coated coils.\n2. <u>Evidence</u>: coastal share of sales; rust warranty claims.\n3. <u>Cost</u>: material and process deltas per unit.\n4. <u>Pricing</u>: one package price, easy for sales; margin protected.\n5. <u>Launch</u>: submittal sheet, training, <mark>a test result (salt spray) to prove it</mark>.\n\n:::tip A complete answer shows\n- scope\n- evidence\n- cost\n- pricing\n- launch with proof\n:::\n\n**Where people slip:** a package of buzzwords with no proof.",
+  "scheme": [
+   {
+    "step": "Scope",
+    "marks": 1
+   },
+   {
+    "step": "Evidence",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Pricing",
+    "marks": 1
+   },
+   {
+    "step": "Launch",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-04-q29",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"We have rust warranty claims from three coastal projects. What do you do as product manager?\"",
+  "hint": "Contain, root cause, decide, communicate.",
+  "model_answer": "**Approach:** structured problem solving with customers in mind.\n\n1. <u>Contain</u>: site visits, photos, repair plan for each customer.\n2. <u>Root cause</u>: factory (paint, edges) or site (swarf, carbon screws)?\n3. <u>Decide</u>: product change if factory-caused; installation guidance if site-caused.\n4. <u>Costs</u>: who pays, by evidence.\n5. <u>Communicate</u>: a clear note to customers and sales; <mark>track claims after the change</mark>.\n\n:::tip A complete answer shows\n- containment\n- root cause\n- decision\n- cost\n- follow-up\n:::\n\n**Where people slip:** accepting or rejecting all claims before the root cause.",
+  "scheme": [
+   {
+    "step": "Contain",
+    "marks": 1
+   },
+   {
+    "step": "Root cause",
+    "marks": 1
+   },
+   {
+    "step": "Decide",
+    "marks": 1
+   },
+   {
+    "step": "Costs",
+    "marks": 1
+   },
+   {
+    "step": "Communicate",
+    "marks": 1
+   }
+  ]
  }
 ]
