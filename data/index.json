@@ -14174,22 +14174,75 @@
                       "number": 1,
                       "title": "The AHU family: types and how to read a unit",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Five jobs of an AHU · the family: mixing AHU, FAHU, HRU, DX, packaged, hygienic · why the Gulf FAHU coil load is mostly moisture · humid nights vs hot days · section order, draw-through vs blow-through · face velocity and the wheel · reading a GA · project file: the schedule at tender",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "mnemonic": 2,
+                        "explain": 4,
+                        "compare": 1,
+                        "fill": 1,
+                        "numerical": 2,
+                        "steps": 1
+                      },
+                      "words": 3174,
+                      "read_minutes": 12,
+                      "cards": 11,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-02",
                       "number": 2,
                       "title": "Frame and casing performance: EN 1886 classes",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Frame profiles, corners, frameless casings · base frame height and the trap · access doors, the force on them and which way they open · gaskets and compression set · EN 1886: model box vs real unit, 2025 changes · D, L, F, T/U, TB classes · project file: casing clause to first summer",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "numerical": 4,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "fill": 1
+                      },
+                      "words": 3510,
+                      "read_minutes": 13,
+                      "cards": 12,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-03",
@@ -14448,10 +14501,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 17
               },
               "exam_mode": null

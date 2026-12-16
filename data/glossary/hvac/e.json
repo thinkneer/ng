@@ -60,6 +60,25 @@
    ]
   },
   {
+   "id": "en-1886",
+   "word": "EN 1886",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-en eight-een-ATE-ee-six",
+   "short": "European standard for AHU casing performance: D, L, F, T/U, TB",
+   "senses": [
+    {
+     "meaning": "The European standard that sets test methods and classes for AHU casings: strength (D), air leakage (L), filter bypass (F), thermal transmittance (T, from 2025 U) and thermal bridging (TB), plus acoustic insulation. The 2025 edition replaced the 2007 one.",
+     "example": "The specification asks for an EN 1886 L1 casing on the real unit.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "model-box",
+    "thermal-bridging-factor"
+   ]
+  },
+  {
    "id": "energy-efficiency-ratio",
    "word": "energy efficiency ratio (EER)",
    "kind": "term",
@@ -112,6 +131,24 @@
    ],
    "related": [
     "internal-energy"
+   ]
+  },
+  {
+   "id": "enthalpy-wheel",
+   "word": "enthalpy wheel",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee WEEL",
+   "short": "Rotating wheel that moves heat and moisture between exhaust and fresh air",
+   "senses": [
+    {
+     "meaning": "A slowly turning wheel of fine channels coated with a desiccant; it passes through the exhaust and the fresh air in turn, carrying sensible heat and moisture from one to the other.",
+     "example": "The enthalpy wheel pre-cools and dries the FAHU's fresh air using the cool exhaust.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "fresh-air-handling-unit"
    ]
   },
   {
@@ -281,6 +318,24 @@
    ],
    "related": [
     "intensive-property"
+   ]
+  },
+  {
+   "id": "external-static-pressure",
+   "word": "external static pressure (ESP)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-STUR-nul STAT-ik PRESH-er",
+   "short": "Pressure the fan must give the system outside the unit",
+   "senses": [
+    {
+     "meaning": "The static pressure a unit's fan must provide to overcome the ducts, grilles and dampers outside the unit, on top of the unit's own internal losses.",
+     "example": "The schedule's ESP of 400 Pa covers the ducts only, not the filters.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "static-pressure"
    ]
   }
  ]

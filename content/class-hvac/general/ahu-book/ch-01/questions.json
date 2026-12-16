@@ -1,0 +1,627 @@
+[
+ {
+  "id": "hv-ahu-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which unit takes in only outdoor air and hands it cooled and dried to fan coils?",
+  "options": [
+   "A mixing AHU",
+   "A FAHU (DOAS)",
+   "A fan coil unit",
+   "A packaged rooftop unit with return air"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A FAHU treats 100 % outdoor air; the room units handle the room load."
+ },
+ {
+  "id": "hv-ahu-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a FAHU with an enthalpy wheel, which section usually comes immediately before the wheel?",
+  "options": [
+   "The fan",
+   "The silencer",
+   "The filters",
+   "The cooling coil"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Filters protect the wheel's narrow channels from dust and sand."
+ },
+ {
+  "id": "hv-ahu-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a draw-through unit, where is the fan's heat added to the air?",
+  "options": [
+   "Before the coil, so the coil removes it",
+   "After the coil, so the supply air is a little warmer",
+   "In the exhaust deck",
+   "Nowhere: plug fans add no heat"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The fan follows the coil, so its heat raises the supply temperature after the coil."
+ },
+ {
+  "id": "hv-ahu-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does an enthalpy wheel usually set the height and width of a FAHU?",
+  "options": [
+   "It is the heaviest section",
+   "It carries both air streams, each through half its face",
+   "It needs the most service space",
+   "It must sit above the coil"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both streams cross the wheel, so its face area is about twice the airflow over velocity."
+ },
+ {
+  "id": "hv-ahu-01-q05",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** On a Gulf coast, a FAHU coil can see its highest load on a humid night rather than the hottest afternoon.<br>**Reason (R):** Coil load depends on the outdoor enthalpy, and humid air at 34 °C can hold more enthalpy than drier air at 46 °C.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true: about 104 vs 95 kJ/kg in the project case, so R explains A."
+ },
+ {
+  "id": "hv-ahu-01-q06",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A FAHU's cooling load can be found from $\\dot m c_p \\Delta T$ across the coil.<br>**Reason (R):** A FAHU coil removes moisture as well as sensible heat.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: $\\dot m c_p\\Delta T$ misses the latent part. R is true."
+ },
+ {
+  "id": "hv-ahu-01-q07",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: steady-flow energy balance",
+  "stem": "Find the coil load of a FAHU handling 3.0 m³/s of outdoor air at 96 kJ/kg, leaving at 33 kJ/kg. Take ρ = 1.15 kg/m³.",
+  "hint": "Mass flow first, then the enthalpy drop.",
+  "model_answer": "**Approach:** steady flow; load = mass flow × enthalpy drop.\n\n$$\\dot m = 1.15 \\times 3.0 = 3.45 \\text{ kg/s}$$\n\n$$\\boxed{\\dot Q = 3.45 \\times 63 \\approx 217 \\text{ kW}}$$\n\n**Check:** about 62 TR for 3 m³/s, in line with the project unit (110 TR for 5.5). ✓\n\n**Where people slip:** using 1.2 kg/m³ for 46 °C air, or a temperature difference.\n\n:::tip A complete answer shows\n- mass flow\n- enthalpy drop\n- load in kW\n:::",
+  "scheme": [
+   {
+    "step": "Mass flow 3.45 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Load ≈ 217 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q08",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A coil is 2.0 m wide and 1.5 m high and carries 6.0 m³/s. Find its face velocity and say whether it is acceptable.",
+  "hint": "$v = \\dot V/A$; compare with about 2.5 m/s.",
+  "model_answer": "**Approach:** face velocity against the typical carryover limit.\n\n$$v = \\frac{6.0}{2.0 \\times 1.5} = 2.0 \\text{ m/s}$$\n\n$$\\boxed{v = 2.0 \\text{ m/s: acceptable}}$$\n\n**Check:** below the typical 2.5 m/s limit. ✓\n\n**Where people slip:** using the casing's outside size instead of the coil face.\n\n:::tip A complete answer shows\n- face area\n- velocity\n- judgement against 2.5 m/s\n:::",
+  "scheme": [
+   {
+    "step": "v = 2.0 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Below about 2.5 m/s: acceptable",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q09",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give two reasons the filters sit before the cooling coil.",
+  "hint": "What does dust do on a wet surface?",
+  "model_answer": "**Approach:** protect the downstream sections.\n\n1. <u>Dust on a wet coil</u> sticks and fouls the fins: pressure drop and capacity get worse and cleaning is hard.\n2. A <u>clean coil and drain pan</u> means less biological growth; the filters also protect the wheel before them.\n\n**Where people slip:** saying filters clean the room air (they do, but that is not why they come first).\n\n:::tip A complete answer shows\n- fouling of a wet coil\n- hygiene and wheel protection\n:::",
+  "scheme": [
+   {
+    "step": "Wet coil fouling",
+    "marks": 1
+   },
+   {
+    "step": "Hygiene / wheel protection",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q10",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Define handing for an AHU and say how to avoid a handing error.",
+  "hint": "Which side, seen from where?",
+  "model_answer": "**Approach:** a definition plus a habit.\n\n<u>Handing</u> is the side on which the connections, doors and drain sit, usually defined looking in the direction of airflow, but <mark>makers differ</mark>.\n\nAvoid errors by checking the GA's own handing note against the plant layout, using the airflow arrow on both.\n\n**Where people slip:** writing \"left hand\" in a schedule without saying how it is viewed.\n\n:::tip A complete answer shows\n- the definition\n- why makers differ\n- the check\n:::",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Check against layout by airflow arrow",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q11",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare draw-through and blow-through units for the coil section's pressure, the fan heat, and the drain trap.",
+  "hint": "Where is the fan relative to the coil?",
+  "model_answer": "**Approach:** follow the pressure from fan to coil.\n\n1. <u>Draw-through</u>: coil before the fan, coil section under suction; the trap must hold back the suction (Ch 10).\n2. <u>Blow-through</u>: fan before the coil, coil section under positive pressure; the trap must hold water in against pressure.\n3. Fan heat: draw-through adds it after the coil (warmer supply); blow-through puts it before the coil, so <mark>the coil removes it</mark>.\n\n**Where people slip:** using the same trap for both.\n\n:::tip A complete answer shows\n- pressure in each\n- fan heat in each\n- trap consequence\n:::",
+  "scheme": [
+   {
+    "step": "Pressures",
+    "marks": 1
+   },
+   {
+    "step": "Fan heat",
+    "marks": 1
+   },
+   {
+    "step": "Trap",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q12",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a FAHU with a wheel often has a coil face velocity well below 2.5 m/s.",
+  "hint": "What sets the cross-section?",
+  "model_answer": "**Approach:** the largest face sets the box.\n\n1. The wheel carries supply and exhaust, each through half its face, so it needs about $2\\dot V/v$ of area.\n2. That sets the casing height and width.\n3. The coil then fills the same cross-section, so its <mark>face velocity falls</mark> to about 1.5 m/s.\n\n**Check:** 5.5 m³/s over about 3.6 m² of coil face gives 1.5 m/s. ✓\n\n**Where people slip:** sizing the box from the coil alone.\n\n:::tip A complete answer shows\n- wheel area\n- box set by wheel\n- coil velocity falls\n:::",
+  "scheme": [
+   {
+    "step": "Wheel carries two streams",
+    "marks": 1
+   },
+   {
+    "step": "Sets the box",
+    "marks": 1
+   },
+   {
+    "step": "Coil velocity lower",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q13",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "List six things you check on a maker's GA drawing before accepting it.",
+  "hint": "Think flow, layout, transport and connections.",
+  "model_answer": "**Approach:** read in the order you would build.\n\n1. <u>Airflow and ESP</u>, and the internal losses assumed.\n2. <u>Sections in order</u>, with lengths.\n3. <u>Handing</u>, by the drawing's definition.\n4. <u>Service space</u> for coil and wheel withdrawal.\n5. <u>Split points and weights</u> for shipping and lifting.\n6. <u>Connections</u>: water, drain, power, ducts.\n\n**Where people slip:** checking only the overall size.\n\n:::tip A complete answer shows\n- all six\n- why each matters\n:::",
+  "scheme": [
+   {
+    "step": "Two items",
+    "marks": 1
+   },
+   {
+    "step": "Four items",
+    "marks": 1
+   },
+   {
+    "step": "All six",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q14",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A schedule gives 'ESP 400 Pa'. Explain why you query it before selecting the fan.",
+  "hint": "External or total?",
+  "model_answer": "**Approach:** pressure the fan must make = internal + external.\n\n1. ESP should be the <u>pressure outside the unit</u>: ducts, grilles, fire dampers.\n2. Some schedules include the unit's own losses (filters, wheel, coil), which can be 400–600 Pa more.\n3. A misread of a few hundred pascals <mark>changes the fan, the motor and the energy</mark>; query and state the basis.\n\n**Where people slip:** assuming every schedule means the same thing.\n\n:::tip A complete answer shows\n- definition of ESP\n- internal losses\n- consequence\n:::",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Internal losses",
+    "marks": 1
+   },
+   {
+    "step": "Consequence and query",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q15",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: steady-flow energy balance",
+  "stem": "A FAHU handles 4.0 m³/s on a Gulf coast. Design day: 46 °C, dew point 24 °C (h ≈ 95 kJ/kg). Humid night: 34 °C, dew point 30 °C (h ≈ 104 kJ/kg). Off-coil h ≈ 33 kJ/kg. Find the coil load in each case, say which sizes the coil, and what goes wrong if the other is ignored.",
+  "hint": "Same mass flow, two enthalpies.",
+  "model_answer": "**Approach:** steady-flow energy balance on the coil for each ambient case.\n\n**Given:** $\\dot V$ = 4.0 m³/s, ρ = 1.15 kg/m³; $h$ = 95 and 104 kJ/kg; $h_{off}$ = 33 kJ/kg<br>**To find:** two loads; the sizing case\n\n**Model:** off-coil state held in both cases.\n\n$$\\dot m = 1.15 \\times 4.0 = 4.6 \\text{ kg/s}$$\n\n$$\\dot Q_{day} = 4.6 \\times 62 \\approx 285 \\text{ kW}$$\n\n$$\\dot Q_{night} = 4.6 \\times 71 \\approx 327 \\text{ kW}$$\n\n$$\\boxed{\\text{Night sizes it: } 327 \\text{ kW}}$$\n\nIf ignored, the coil (and its chilled-water flow) is about 13 % short on humid nights: <mark>off-coil air runs warmer and wetter</mark>, and the rooms feel clammy.\n\n**Check:** 4.6 × 71 = 326.6 ✓; ratio 71/62 = 1.15.\n\n:::tip A complete answer shows\n- mass flow\n- both loads\n- the sizing case\n- the consequence\n:::\n\n**Where people slip:** treating the 46 °C day as the worst case for every component.\n\n**Going further:** which case sizes the condenser of an air-cooled chiller serving this FAHU?",
+  "scheme": [
+   {
+    "step": "Mass flow 4.6 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "Day load ≈ 285 kW",
+    "marks": 1
+   },
+   {
+    "step": "Night load ≈ 327 kW",
+    "marks": 1
+   },
+   {
+    "step": "Night sizes the coil",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q16",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat-exchanger effectiveness",
+  "stem": "The project FAHU (5.5 m³/s, ρ = 1.15 kg/m³) has an enthalpy wheel of 70 % enthalpy effectiveness. Outdoor air 95 kJ/kg, exhaust (room) air 48 kJ/kg, off-coil 33 kJ/kg. Find the air enthalpy after the wheel and the coil load with and without the wheel.",
+  "hint": "$h_s = h_o - \\varepsilon(h_o - h_e)$ for balanced flows.",
+  "model_answer": "**Approach:** effectiveness definition, then the coil balance.\n\n**Given:** ε = 0.70; $h_o$ = 95, $h_e$ = 48, $h_{off}$ = 33 kJ/kg; $\\dot m$ = 6.3 kg/s<br>**To find:** $h_s$; two coil loads\n\n**Model:** balanced flows, no leakage.\n\n$$h_s = 95 - 0.70 \\times 47 \\approx 62 \\text{ kJ/kg}$$\n\n$$\\dot Q_{no\\,wheel} = 6.3 \\times 62 \\approx 390 \\text{ kW}$$\n\n$$\\dot Q_{wheel} = 6.3 \\times 29 \\approx 183 \\text{ kW}$$\n\n$$\\boxed{\\text{Coil load cut by about } 53\\,\\%}$$\n\n**Check:** the wheel recovers 6.3 × 33 ≈ 207 kW; 390 − 207 = 183 ✓.\n\n:::tip A complete answer shows\n- the effectiveness equation\n- state after the wheel\n- both loads\n- the saving\n:::\n\n**Where people slip:** applying the effectiveness to temperature for an enthalpy wheel.\n\n**Going further:** the exhaust here is only 80 % of the supply; how does that change the recovered energy (Ch 8)?",
+  "scheme": [
+   {
+    "step": "h after wheel ≈ 62",
+    "marks": 1
+   },
+   {
+    "step": "Load without ≈ 390 kW",
+    "marks": 1
+   },
+   {
+    "step": "Load with ≈ 183 kW",
+    "marks": 1
+   },
+   {
+    "step": "Saving ≈ 53 %",
+    "marks": 1
+   },
+   {
+    "step": "Check by recovered energy",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q17",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance on water",
+  "stem": "For the project FAHU on the design day (6.3 kg/s; outdoor 46 °C with w = 0.0188; off-coil 12 °C with w = 0.0084; total load 390 kW), split the coil load into latent and sensible parts. Then repeat the latent part for a humid night (w = 0.0271, total 446 kW).",
+  "hint": "Latent ≈ $\\dot m\\,\\Delta w \\times 2501$.",
+  "model_answer": "**Approach:** latent = water removed × latent heat; sensible = the rest.\n\n**Given:** $\\dot m$ = 6.3 kg/s; $w$ 0.0188 → 0.0084; night 0.0271<br>**To find:** latent and sensible shares\n\n**Model:** latent heat ≈ 2501 kJ/kg at 0 °C reference.\n\n$$\\dot Q_L = 6.3 \\times 0.0104 \\times 2501 \\approx 164 \\text{ kW}$$\n\n$$\\dot Q_S \\approx 390 - 164 = 226 \\text{ kW (58 \\%)}$$\n\nHumid night:\n\n$$\\dot Q_L = 6.3 \\times 0.0187 \\times 2501 \\approx 295 \\text{ kW}$$\n\n$$\\boxed{\\text{Night: about } 66\\,\\% \\text{ latent}}$$\n\n**Check:** water removed on the night ≈ 6.3 × 0.0187 ≈ 0.12 kg/s, about 420 L an hour of condensate.\n\n:::tip A complete answer shows\n- latent from Δw\n- sensible by difference\n- the night case\n- the condensate check\n:::\n\n**Where people slip:** forgetting that the latent share swings so much between the two cases.\n\n**Going further:** size the drain line for that condensate flow (Ch 10).",
+  "scheme": [
+   {
+    "step": "Latent day ≈ 164 kW",
+    "marks": 1
+   },
+   {
+    "step": "Sensible ≈ 226 kW",
+    "marks": 1
+   },
+   {
+    "step": "Latent night ≈ 295 kW",
+    "marks": 1
+   },
+   {
+    "step": "Share ≈ 66 %",
+    "marks": 1
+   },
+   {
+    "step": "Condensate check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q18",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A draw-through FAHU moves 6.3 kg/s; its motor and fan, both in the air stream, absorb 9 kW. Off-coil air is 12 °C. Find the supply temperature after the fan, and explain what changes if the unit were blow-through.",
+  "hint": "All the power ends up as heat in the air.",
+  "model_answer": "**Approach:** energy balance on the fan section.\n\n**Given:** $\\dot m$ = 6.3 kg/s; P = 9 kW; $c_p$ ≈ 1.02 kJ/kg K (moist)<br>**To find:** ΔT; supply temperature\n\n**Model:** all input power becomes heat in the airstream (motor inside).\n\n$$\\Delta T = \\frac{9}{6.3 \\times 1.02} \\approx 1.4 \\text{ K}$$\n\n$$\\boxed{T_{supply} \\approx 13.4 \\text{ °C}}$$\n\nBlow-through: the fan heat enters before the coil, so the coil must remove it (about 9 kW more coil load), but the supply leaves at the off-coil temperature, nearly saturated.\n\n**Check:** 1.4 K is typical of 1–2 K fan heat. ✓\n\n:::tip A complete answer shows\n- energy balance\n- ΔT\n- supply temperature\n- blow-through comparison\n:::\n\n**Where people slip:** counting only shaft power when the motor sits in the air stream.\n\n**Going further:** with an EC motor outside the airstream, which part of the 9 kW still heats the air?",
+  "scheme": [
+   {
+    "step": "Model: all power to air",
+    "marks": 1
+   },
+   {
+    "step": "ΔT ≈ 1.4 K",
+    "marks": 1
+   },
+   {
+    "step": "Supply ≈ 13.4 °C",
+    "marks": 1
+   },
+   {
+    "step": "Blow-through: coil removes it",
+    "marks": 1
+   },
+   {
+    "step": "Saturated supply note",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q19",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "Size the cross-section of a 5.5 m³/s FAHU whose enthalpy wheel may run at 3.0 m/s face velocity (both streams equal). Then find the coil face velocity if the coil face is 2.0 × 1.8 m.",
+  "hint": "Wheel area = 2V/v; diameter from the area.",
+  "model_answer": "**Approach:** the wheel carries both streams; size it, then check the coil.\n\n**Given:** $\\dot V$ = 5.5 m³/s each stream; v = 3.0 m/s; coil 2.0 × 1.8 m<br>**To find:** wheel diameter; coil velocity\n\n**Model:** each stream crosses half the wheel face; hub ignored.\n\n$$A_w = \\frac{2 \\times 5.5}{3.0} \\approx 3.7 \\text{ m}^2$$\n\n$$D = \\sqrt{4 \\times 3.7 / \\pi} \\approx 2.2 \\text{ m}$$\n\n$$v_{coil} = \\frac{5.5}{3.6} \\approx 1.5 \\text{ m/s}$$\n\n$$\\boxed{D \\approx 2.2 \\text{ m; coil at } 1.5 \\text{ m/s}}$$\n\n**Check:** the casing of about 2.2 × 2.2 m in the project matches. ✓\n\n:::tip A complete answer shows\n- two streams\n- wheel diameter\n- coil velocity\n- the wheel sets the box\n:::\n\n**Where people slip:** using one stream's airflow for the wheel.\n\n**Going further:** the roof allows only 2.0 m of height; what are your options?",
+  "scheme": [
+   {
+    "step": "Wheel area 3.7 m²",
+    "marks": 1
+   },
+   {
+    "step": "Diameter ≈ 2.2 m",
+    "marks": 1
+   },
+   {
+    "step": "Coil area 3.6 m²",
+    "marks": 1
+   },
+   {
+    "step": "Coil ≈ 1.5 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Wheel sets the box",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q20",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: adiabatic mixing",
+  "stem": "*A mall AHU supplies 10 m³/s with 20 % outdoor air (95 kJ/kg) and 80 % return air (48 kJ/kg); off-coil 33 kJ/kg; ρ = 1.15 kg/m³.*",
+  "hint": "Mix by mass, then one coil balance.",
+  "parts": [
+   {
+    "stem": "Find the mixed-air enthalpy.",
+    "marks": 1,
+    "model_answer": "$0.2 \\times 95 + 0.8 \\times 48 \\approx 57.4$ kJ/kg."
+   },
+   {
+    "stem": "Find the coil load.",
+    "marks": 1,
+    "model_answer": "$11.5 \\times (57.4 - 33) \\approx 281$ kW."
+   },
+   {
+    "stem": "How much of it is the fresh air?",
+    "marks": 1,
+    "model_answer": "$11.5 \\times 0.2 \\times 62 \\approx 143$ kW, about half."
+   },
+   {
+    "stem": "Why does a FAHU coil look worse per m³/s?",
+    "marks": 1,
+    "model_answer": "It treats only outdoor air: about 71 kW per m³/s against about 28 for this mixed unit."
+   }
+  ],
+  "model_answer": "**Approach:** adiabatic mixing by mass, then the coil balance.\n\n**(i)** $h_{mix} \\approx 57.4$ kJ/kg.\n\n**(ii)** $\\dot Q \\approx 281$ kW.\n\n**(iii)** Fresh air ≈ 143 kW: <mark>a fifth of the air, half the load</mark>.\n\n**(iv)** FAHU ≈ 71 kW per m³/s vs about 28.\n\n**Check:** 143 + 11.5 × 0.8 × 15 ≈ 143 + 138 = 281. ✓\n\n:::tip A complete answer shows\n- the mix\n- the load\n- the fresh-air share\n- the comparison\n:::\n\n**Where people slip:** mixing by temperature when humidities differ a lot.\n\n**Going further:** what does a CO2-controlled outdoor-air damper do to this load at part occupancy?"
+ },
+ {
+  "id": "hv-ahu-01-q21",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A GA drawing for a rooftop FAHU shows: coil connections on the left 'looking at the unit', 600 mm service space on the coil side, one 2.4 m high section, ESP 350 Pa 'total'. The roof plan has the chilled-water risers on the right looking along the airflow.*",
+  "hint": "Check each item against what the site needs.",
+  "parts": [
+   {
+    "stem": "Is the handing right?",
+    "marks": 1,
+    "model_answer": "Unclear: 'looking at the unit' is not airflow-based; check against the roof plan by the airflow arrow."
+   },
+   {
+    "stem": "Is 600 mm service space enough?",
+    "marks": 1,
+    "model_answer": "No: the coil slides out sideways; leave about the unit's width."
+   },
+   {
+    "stem": "What is the problem with the 2.4 m section?",
+    "marks": 1,
+    "model_answer": "It will not fit a standard container door (about 2.3 m, typical): flat-rack shipping or a split."
+   },
+   {
+    "stem": "What does 'ESP 350 Pa total' tell you?",
+    "marks": 1,
+    "model_answer": "It may include internal losses: query it before the fan is accepted."
+   }
+  ],
+  "model_answer": "**Approach:** read the GA for handing, space, transport and pressure.\n\n**(i)** <mark>Handing defined from the wrong viewpoint</mark>: confirm by the airflow arrow.\n\n**(ii)** 600 mm is too little for coil withdrawal.\n\n**(iii)** Over container height: plan the shipping.\n\n**(iv)** Query 'total'.\n\n:::tip A complete answer shows\n- handing\n- service space\n- shipping\n- ESP\n:::\n\n**Where people slip:** approving a GA on overall size alone.\n\n**Going further:** what else would the crane contractor need from this drawing?"
+ },
+ {
+  "id": "hv-ahu-01-q22",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A schedule's ESP of 400 Pa turns out to be 300 Pa too low because it excluded the unit's own losses. For 5.5 m³/s and a fan-and-motor efficiency of 0.60, find the extra power and the extra energy in a year of continuous running, and say what happens on site if nobody notices.",
+  "hint": "$P = \\dot V\\,\\Delta p / \\eta$.",
+  "model_answer": "**Approach:** fan power from flow and pressure.\n\n**Given:** $\\dot V$ = 5.5 m³/s; Δp = 300 Pa; η = 0.60; 8760 h<br>**To find:** extra power; energy\n\n**Model:** constant flow; efficiency unchanged.\n\n$$P = \\frac{5.5 \\times 300}{0.60} = 2750 \\text{ W}$$\n\n$$E = 2.75 \\times 8760 \\approx 24\\,000 \\text{ kWh}$$\n\n$$\\boxed{2.75 \\text{ kW; about } 24 \\text{ MWh a year}}$$\n\nIf unnoticed, the fan selected for 400 Pa cannot reach design flow: <mark>airflow falls short at commissioning</mark>, and the motor may lack margin to speed up.\n\n**Check:** 1650 W of air power ÷ 0.6 ✓.\n\n:::tip A complete answer shows\n- the power equation\n- extra power\n- annual energy\n- site consequence\n:::\n\n**Where people slip:** forgetting that the fan must make both internal and external pressure.\n\n**Going further:** by the fan laws, what speed rise gives 300 Pa more at the same flow on the same system?",
+  "scheme": [
+   {
+    "step": "Equation",
+    "marks": 1
+   },
+   {
+    "step": "P = 2.75 kW",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ 24 MWh",
+    "marks": 1
+   },
+   {
+    "step": "Short airflow",
+    "marks": 1
+   },
+   {
+    "step": "Motor margin",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q23",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: steady-flow energy balance",
+  "stem": "*Project file (imagined): the FAHU coils were selected at 46 °C / 29.5 °C WB (95 kJ/kg) for 390 kW. In the first summer, on humid nights (104 kJ/kg) the supply leaves at 14 °C and wet.*",
+  "hint": "Compare the loads; then think about what the coil can do at fixed water flow.",
+  "parts": [
+   {
+    "stem": "What load does the humid night ask for?",
+    "marks": 1,
+    "model_answer": "$6.3 \\times (104 - 33) \\approx 450$ kW."
+   },
+   {
+    "stem": "By how much is the coil short?",
+    "marks": 1,
+    "model_answer": "About 60 kW, about 15 %."
+   },
+   {
+    "stem": "Why does the air come off warm and wet?",
+    "marks": 1,
+    "model_answer": "At fixed water flow and temperature the coil cannot remove the extra moisture, so off-coil enthalpy rises."
+   },
+   {
+    "stem": "What should the tender have done?",
+    "marks": 1,
+    "model_answer": "Queried a humid design case and stated the selection basis in the compliance line."
+   }
+  ],
+  "model_answer": "**Approach:** compare the two design cases.\n\n**(i)** About 450 kW.\n\n**(ii)** About 60 kW short.\n\n**(iii)** <mark>The coil saturates at its capacity</mark>; off-coil state rises.\n\n**(iv)** A tender query and a stated basis.\n\n:::tip A complete answer shows\n- the night load\n- the shortfall\n- why the air is wet\n- the tender fix\n:::\n\n**Where people slip:** blaming the chilled-water plant before checking the selection basis.\n\n**Going further:** could more chilled-water flow or a lower supply temperature recover the shortfall, and at what cost?"
+ },
+ {
+  "id": "hv-ahu-01-q24",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): each FAHU ships in four sections; the wheel section is 2.2 m high; a duct riser is drawn on the roof where the service side of the units will be.*",
+  "hint": "Transport, then service access.",
+  "parts": [
+   {
+    "stem": "How does the wheel section travel?",
+    "marks": 1,
+    "model_answer": "On a flat-rack or open-top: it is near or over a standard container door height."
+   },
+   {
+    "stem": "What does the crane plan need?",
+    "marks": 1,
+    "model_answer": "Each section's weight, size and lifting points from the GA."
+   },
+   {
+    "stem": "Why must the duct riser move?",
+    "marks": 1,
+    "model_answer": "The coil and wheel slide out sideways; the service side needs about the unit's width clear."
+   },
+   {
+    "stem": "Who should catch this, and when?",
+    "marks": 1,
+    "model_answer": "The supplier and the contractor at GA review, before the roof layout is fixed."
+   }
+  ],
+  "model_answer": "**Approach:** check the unit's path from factory to service life.\n\n**(i)** Flat-rack or open-top.\n\n**(ii)** Weights, sizes, lifting points.\n\n**(iii)** <mark>Service space</mark> about 2.2 m.\n\n**(iv)** At GA review.\n\n:::tip A complete answer shows\n- transport\n- crane data\n- service space\n- when to catch it\n:::\n\n**Where people slip:** treating service space as an architect's problem.\n\n**Going further:** what changes if the wheel is supplied as a cassette in two halves?"
+ }
+]

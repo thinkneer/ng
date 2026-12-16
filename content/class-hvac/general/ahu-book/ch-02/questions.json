@@ -1,0 +1,627 @@
+[
+ {
+  "id": "hv-ahu-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What does the D class of EN 1886 measure?",
+  "options": [
+   "Door leakage",
+   "Relative deflection of the casing under pressure",
+   "Dust-holding capacity",
+   "Thermal bridging at doors"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** D is casing strength: deflection in mm per metre at 1000 Pa."
+ },
+ {
+  "id": "hv-ahu-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On a section after the fan (positive pressure), an access door should:",
+  "options": [
+   "open outward with a single latch",
+   "open inward, or have a two-stage safety catch",
+   "have no handle",
+   "be screwed shut"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Pressure then holds an inward door shut; an outward door needs a safety catch."
+ },
+ {
+  "id": "hv-ahu-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "About how tall a water column does 500 Pa of suction hold up?",
+  "options": [
+   "5 mm",
+   "51 mm",
+   "500 mm",
+   "5 m"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $500/(1000 \\times 9.81) \\approx 0.051$ m."
+ },
+ {
+  "id": "hv-ahu-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which change came with EN 1886:2025?",
+  "options": [
+   "The D test was dropped",
+   "Thermal classes U1–U3 replaced T1–T5",
+   "Filter bypass classes were removed",
+   "TB classes were renamed L classes"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The 2025 edition introduced U1–U3 and tests leakage at ±400 Pa."
+ },
+ {
+  "id": "hv-ahu-02-q05",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A casing certified L1 on its model box will always be L1 as a real unit on site.<br>**Reason (R):** A real unit has more doors, joints and penetrations than the model box.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false; R is true and is why real units often leak more."
+ },
+ {
+  "id": "hv-ahu-02-q06",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A 2 % filter bypass matters more for an F9 filter than for a coarse pre-filter.<br>**Reason (R):** Effective efficiency is $(1-k)\\eta$, so bypass adds the same absolute penetration $k\\eta$, which is large compared with the small penetration of a fine filter.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A: 2 % extra on a 5 % penetration is a big rise."
+ },
+ {
+  "id": "hv-ahu-02-q07",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: pressure as force per area",
+  "stem": "Find the force on an access door 0.6 m × 1.5 m on a section at 900 Pa.",
+  "hint": "$F = \\Delta p A$.",
+  "model_answer": "**Approach:** pressure × area.\n\n$$A = 0.6 \\times 1.5 = 0.90 \\text{ m}^2$$\n\n$$\\boxed{F = 900 \\times 0.90 = 810 \\text{ N}}$$\n\n**Check:** about the weight of 83 kg. ✓\n\n**Where people slip:** using door width only, or kPa as Pa.\n\n:::tip A complete answer shows\n- area\n- force with units\n:::",
+  "scheme": [
+   {
+    "step": "Area 0.90 m²",
+    "marks": 1
+   },
+   {
+    "step": "F = 810 N",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q08",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A coil section runs at 850 Pa suction. Find the water column it holds up, and say whether a 100 mm base frame leaves room for the trap.",
+  "hint": "$h = \\Delta p/(\\rho g)$; the trap needs margin.",
+  "model_answer": "**Approach:** hydrostatics.\n\n$$h = \\frac{850}{1000 \\times 9.81} \\approx 0.087 \\text{ m}$$\n\n$$\\boxed{h \\approx 87 \\text{ mm}}$$\n\nWith margin the trap needs more than 100 mm below the pan: <mark>not enough</mark>; add a plinth or curb.\n\n**Where people slip:** forgetting the margin on the outlet side (Ch 10).\n\n:::tip A complete answer shows\n- the column\n- the judgement\n:::",
+  "scheme": [
+   {
+    "step": "h ≈ 87 mm",
+    "marks": 1
+   },
+   {
+    "step": "Not enough: plinth",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q09",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 90 % filter sits in a frame with 4 % bypass. Find its effective efficiency and the rise in dust passing through.",
+  "hint": "$\\eta_{eff} = (1-k)\\eta$.",
+  "model_answer": "**Approach:** bypass fraction carries all its dust.\n\n$$\\eta_{eff} = 0.96 \\times 90 = 86.4\\ \\%$$\n\nPenetration 13.6 % instead of 10 %: <mark>36 % more dust</mark> gets through.\n\n$$\\boxed{86.4\\ \\%;\\ +36\\ \\%\\text{ dust}}$$\n\n**Where people slip:** subtracting 4 points from 90.\n\n:::tip A complete answer shows\n- effective efficiency\n- penetration comparison\n:::",
+  "scheme": [
+   {
+    "step": "86.4 %",
+    "marks": 1
+   },
+   {
+    "step": "36 % more dust",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q10",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why door gaskets usually fail before panel gaskets.",
+  "hint": "What happens to a door gasket that does not happen to a panel joint?",
+  "model_answer": "**Approach:** wear and ageing.\n\n1. Doors are <u>opened and closed</u>: the gasket is rubbed and reshaped each time.\n2. Door gaskets are often exposed to <u>sun and heat</u>; they take a <mark>compression set</mark> and stop springing back.\n\n**Where people slip:** blaming the panel core for door leaks.\n\n:::tip A complete answer shows\n- mechanical wear\n- compression set\n:::",
+  "scheme": [
+   {
+    "step": "Wear from use",
+    "marks": 1
+   },
+   {
+    "step": "Compression set",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q11",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare aluminium thermal-break frames with painted galvanised-steel frames for a FAHU coil section.",
+  "hint": "Think heat path, stiffness, corrosion.",
+  "model_answer": "**Approach:** look at heat, strength and site.\n\n1. <u>Heat</u>: the break splits the aluminium, raising $k_b$; a steel profile without a break is a straight heat path and sweats first.\n2. <u>Strength</u>: steel is stiffer for its size and cheaper.\n3. <u>Site</u>: aluminium resists corrosion; painted steel relies on its paint and zinc (Ch 4).\n\nFor a cold coil section in humid air, <mark>the thermal-break frame wins</mark>.\n\n**Where people slip:** comparing only price.\n\n:::tip A complete answer shows\n- heat path\n- strength\n- corrosion\n- choice\n:::",
+  "scheme": [
+   {
+    "step": "Heat path",
+    "marks": 1
+   },
+   {
+    "step": "Strength and cost",
+    "marks": 1
+   },
+   {
+    "step": "Corrosion and choice",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q12",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain model box (M) and real unit (R) results under EN 1886 and when each is enough.",
+  "hint": "Which one has more doors?",
+  "model_answer": "**Approach:** what was tested.\n\n1. <u>Model box</u>: a standard casing of the range, so ranges can be compared.\n2. <u>Real unit</u>: the actual unit with all its doors, joints, penetrations and specials; usually leaks more.\n3. A model-box class is enough to compare offers; where leakage or hygiene really matters (hospital FAHUs), <mark>ask for a real-unit test</mark>.\n\n**Where people slip:** reading a range certificate as a test of a special section.\n\n:::tip A complete answer shows\n- both definitions\n- why they differ\n- when to ask for R\n:::",
+  "scheme": [
+   {
+    "step": "Model box",
+    "marks": 1
+   },
+   {
+    "step": "Real unit",
+    "marks": 1
+   },
+   {
+    "step": "When R is needed",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q13",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A specification asks for T2; the certificate under EN 1886:2025 says U1. Does it comply? What do you ask for?",
+  "hint": "Do U1 and T2 cover the same range?",
+  "model_answer": "**Approach:** compare the class ranges.\n\n1. Under 2007, T2 means U up to 1.0 W/m²K (and above 0.5).\n2. U1 is reported as up to about 1 W/m²K, so a U1 casing meets the T2 ceiling.\n3. But U1 also covers T1 casings, so <mark>ask for the measured U</mark> and state both classes in the compliance line.\n\n**Where people slip:** writing \"complies\" without saying which edition.\n\n:::tip A complete answer shows\n- the two ranges\n- the conclusion\n- the ask\n:::",
+  "scheme": [
+   {
+    "step": "T2 range",
+    "marks": 1
+   },
+   {
+    "step": "U1 meets it",
+    "marks": 1
+   },
+   {
+    "step": "Ask for measured U",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q14",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give three things to check on the submittal for access doors on a rooftop coastal FAHU.",
+  "hint": "Pressure, materials, safety.",
+  "model_answer": "**Approach:** door by door.\n\n1. <u>Opening direction</u> against section pressure, or a safety catch on positive sections.\n2. <u>Hinges, handles and fixings</u> in stainless or nylon for the coast.\n3. <u>Fan door guard or interlock</u>, plus viewports and lights where inspection is needed.\n\n**Where people slip:** checking only the door size.\n\n:::tip A complete answer shows\n- three relevant checks\n:::",
+  "scheme": [
+   {
+    "step": "Opening",
+    "marks": 1
+   },
+   {
+    "step": "Materials",
+    "marks": 1
+   },
+   {
+    "step": "Safety",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q15",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: beam bending",
+  "stem": "A panel deflects 2.5 mm over a 1.0 m span at 1000 Pa. Using $\\delta \\propto L^4$, find the deflection and relative deflection over spans of 1.4 m and 2.0 m, and the D class each would meet.",
+  "hint": "Scale by the fourth power, then divide by span.",
+  "model_answer": "**Approach:** beam bending, $\\delta = 5pL^4/(384EI)$, same panel and pressure.\n\n**Given:** δ = 2.5 mm at L = 1.0 m<br>**To find:** δ and δ/L at 1.4 and 2.0 m\n\n**Model:** simply supported, uniform load; panel properties unchanged.\n\n$$\\delta_{1.4} = 2.5 \\times 1.4^4 \\approx 9.6 \\text{ mm}$$\n\n$$\\delta_{1.4}/L \\approx 6.9 \\text{ mm/m (D2)}$$\n\n$$\\delta_{2.0} = 2.5 \\times 16 = 40 \\text{ mm}$$\n\n$$\\boxed{20 \\text{ mm/m: D3}}$$\n\nSo the same panel is D1 at 1 m (2.5 mm/m) but D3 over 2 m: <mark>tall sections need posts or deeper panels</mark>.\n\n**Check:** relative deflection scales with $L^3$: $2.5 \\times 8 = 20$ ✓.\n\n:::tip A complete answer shows\n- the L⁴ law\n- both deflections\n- relative values\n- classes and the design lesson\n:::\n\n**Where people slip:** scaling deflection linearly with span.\n\n**Going further:** how much deeper must the panel be to bring the 2.0 m span back to D1, if stiffness grows with depth squared?",
+  "scheme": [
+   {
+    "step": "Model δ ∝ L⁴",
+    "marks": 1
+   },
+   {
+    "step": "1.4 m: 9.6 mm, 6.9 mm/m",
+    "marks": 1
+   },
+   {
+    "step": "D2",
+    "marks": 1
+   },
+   {
+    "step": "2.0 m: 40 mm, 20 mm/m, D3",
+    "marks": 1
+   },
+   {
+    "step": "Posts or deeper panels",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q16",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: pressure as force per area",
+  "stem": "A section after the fan runs at +1100 Pa. Its door is 0.7 m × 1.9 m and opens outward on a single latch. Find the force on it, the 'weight' it equals, and explain the hazard and two fixes.",
+  "hint": "$F = \\Delta p A$; then think about what happens when the latch is released.",
+  "model_answer": "**Approach:** pressure × area, then a safety argument.\n\n**Given:** Δp = 1100 Pa; A = 0.7 × 1.9 m<br>**To find:** F; hazard; fixes\n\n**Model:** uniform pressure over the door.\n\n$$A = 1.33 \\text{ m}^2$$\n\n$$F = 1100 \\times 1.33 \\approx 1460 \\text{ N}$$\n\n$$\\boxed{F \\approx 1.5 \\text{ kN, like } 150 \\text{ kg}}$$\n\nReleasing the latch lets this force <mark>throw the door open</mark> into the technician.\n\n**Fixes:** an inward-opening door (pressure holds it shut), or a two-stage safety catch; plus stopping the fan before opening.\n\n**Check:** 1460/9.81 ≈ 149 kg ✓.\n\n:::tip A complete answer shows\n- area\n- force\n- the hazard\n- two fixes\n:::\n\n**Where people slip:** thinking a few hundred pascals is too small to matter.\n\n**Going further:** what force acts on the same door on a suction section, and which way does it push?",
+  "scheme": [
+   {
+    "step": "Area 1.33 m²",
+    "marks": 1
+   },
+   {
+    "step": "F ≈ 1.46 kN",
+    "marks": 1
+   },
+   {
+    "step": "≈ 150 kg",
+    "marks": 1
+   },
+   {
+    "step": "Hazard",
+    "marks": 1
+   },
+   {
+    "step": "Two fixes",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q17",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: hydrostatics",
+  "stem": "A draw-through FAHU's coil section runs at −750 Pa. The trap must hold that suction plus 25 mm of margin, and the drain outlet must sit 50 mm above the roof for the pipe run. The base frame is 100 mm and the pan outlet sits 40 mm above the bottom of the base frame. Is a plinth needed, and how tall?",
+  "hint": "Total height under the pan outlet = column + margin + pipe clearance.",
+  "model_answer": "**Approach:** hydrostatics, then add up the heights.\n\n**Given:** Δp = 750 Pa; margin 25 mm; pipe clearance 50 mm; available = 100 + 40 = 140 mm<br>**To find:** plinth height\n\n**Model:** trap seal equals suction column plus margin (Ch 10 refines it).\n\n$$h = \\frac{750}{9810} \\approx 76 \\text{ mm}$$\n\n$$\\text{Needed} = 76 + 25 + 50 = 151 \\text{ mm}$$\n\n$$\\boxed{\\text{Plinth} \\approx 11 \\text{ mm, say } 50 \\text{ mm}}$$\n\nA small plinth (or a taller base frame) is needed; round up for the fall of the drain line.\n\n**Check:** 151 − 140 = 11 mm short. ✓\n\n:::tip A complete answer shows\n- the column\n- the sum\n- the shortfall\n- a practical size\n:::\n\n**Where people slip:** forgetting the pipe needs height to fall away from the trap.\n\n**Going further:** what if the fan is later sped up and the suction reaches 1000 Pa?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "h ≈ 76 mm",
+    "marks": 1
+   },
+   {
+    "step": "Needed 151 mm",
+    "marks": 1
+   },
+   {
+    "step": "Short by 11 mm",
+    "marks": 1
+   },
+   {
+    "step": "Plinth chosen",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q18",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance on water",
+  "stem": "The project casing (115 m²) is tested on the real unit at −400 Pa. L1 allows 0.15 L/s·m², L2 0.44 L/s·m². The unit leaks 26 L/s. Classify it, express the leak as a share of 5.5 m³/s, and estimate the moisture it brings in on a humid night (outdoor w = 0.027, inside the casing w = 0.0084, ρ = 1.15 kg/m³) if the suction side leaks at this rate.",
+  "hint": "Leak per m², then a water mass balance.",
+  "model_answer": "**Approach:** classify by leakage per m², then mass balance on water.\n\n**Given:** A = 115 m²; 26 L/s; Δw = 0.027 − 0.0084<br>**To find:** class; share; water in\n\n**Model:** all leakage drawn in from outside, test rate taken as running rate.\n\n$$q = 26/115 \\approx 0.23 \\text{ L/s·m}^2$$\n\nAbove L1 (0.15), within L2 (0.44): <mark>L2, fails an L1 clause</mark>.\n\nShare: 26/5500 ≈ 0.5 %.\n\n$$\\dot m_w = 1.15 \\times 0.026 \\times 0.0186$$\n\n$$\\dot m_w \\approx 0.00056 \\text{ kg/s}$$\n\n$$\\boxed{\\approx 2 \\text{ kg of water an hour}}$$\n\n**Check:** 0.00056 × 3600 ≈ 2.0 kg/h ✓.\n\n:::tip A complete answer shows\n- leak per m²\n- the class\n- the share\n- the moisture\n:::\n\n**Where people slip:** judging the leak only as a share of airflow.\n\n**Going further:** where in the unit does that water show up?",
+  "scheme": [
+   {
+    "step": "q ≈ 0.23",
+    "marks": 1
+   },
+   {
+    "step": "L2, fails L1",
+    "marks": 1
+   },
+   {
+    "step": "≈ 0.5 %",
+    "marks": 1
+   },
+   {
+    "step": "Mass balance",
+    "marks": 1
+   },
+   {
+    "step": "≈ 2 kg/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q19",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A sand-laden supply passes an F9-class filter (95 % on the particles of interest) in a frame. Compare the dust reaching the coil with 0.5 %, 2 % and 6 % bypass, as multiples of the no-bypass case.",
+  "hint": "Penetration = 1 − (1 − k)η.",
+  "model_answer": "**Approach:** bypass air carries all its dust; filtered air carries 5 %.\n\n**Given:** η = 0.95; k = 0.005, 0.02, 0.06<br>**To find:** penetration ratios\n\n**Model:** uniform dust, bypass unfiltered.\n\n$$P_0 = 0.05$$\n\n$$P = 1 - (1-k)\\,0.95$$\n\nk = 0.005: P = 0.0548 → ×1.10\n\nk = 0.02: P = 0.069 → ×1.38\n\n$$\\boxed{k = 0.06:\\ P = 0.107 \\to \\times 2.1}$$\n\n6 % bypass <mark>doubles</mark> the dust reaching the coil.\n\n**Check:** for small k, P ≈ P₀ + kη: 0.05 + 0.057 ≈ 0.107 ✓.\n\n:::tip A complete answer shows\n- penetration model\n- three cases\n- the multiples\n- why F9 needs 0.5 %\n:::\n\n**Where people slip:** assuming a fine filter tolerates the same bypass as a coarse one.\n\n**Going further:** what does the extra dust do to the coil's pressure drop over a year?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "0.5 %: ×1.1",
+    "marks": 1
+   },
+   {
+    "step": "2 %: ×1.4",
+    "marks": 1
+   },
+   {
+    "step": "6 %: ×2.1",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q20",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridging",
+  "stem": "*A tender data sheet says: 'Casing EN 1886: D1(M), L2(M), F9, T2, TB3'. The FAHU coil section will be in a plant room at 33 °C with a 26 °C dew point; off-coil 12 °C; the spec asks L1 and TB2.*",
+  "hint": "Check each letter against the clause and the site.",
+  "parts": [
+   {
+    "stem": "Is TB3 enough here?",
+    "marks": 1,
+    "model_answer": "No: needs $k_b > 1 - 7/21 = 0.67$; TB3 is 0.45–0.60."
+   },
+   {
+    "stem": "Does L2 comply?",
+    "marks": 1,
+    "model_answer": "No: the clause asks L1."
+   },
+   {
+    "stem": "What does (M) tell you?",
+    "marks": 1,
+    "model_answer": "Classes are from the model box, not the real unit."
+   },
+   {
+    "stem": "What do you write back?",
+    "marks": 1,
+    "model_answer": "Deviation on L and TB, or a better casing option; plus the edition and real-unit position."
+   }
+  ],
+  "model_answer": "**Approach:** compare each class with the clause and the physics.\n\n**(i)** TB3 sweats: $k_b$ needed 0.67.\n\n**(ii)** L2 ≠ L1.\n\n**(iii)** Model box only.\n\n**(iv)** <mark>Declare the deviations</mark> or offer an upgraded casing.\n\n:::tip A complete answer shows\n- TB check\n- L check\n- M meaning\n- the reply\n:::\n\n**Where people slip:** marking \"complies\" because the letters look familiar.\n\n**Going further:** which costs more to fix on site: L or TB?"
+ },
+ {
+  "id": "hv-ahu-02-q21",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: pressure as force per area",
+  "stem": "*A section door after the fan swings open hard when unlatched during commissioning. The door opens outward, 0.6 × 1.8 m, section at +900 Pa.*",
+  "hint": "Find the force, then the fix.",
+  "parts": [
+   {
+    "stem": "What force acted on the door?",
+    "marks": 1,
+    "model_answer": "$900 \\times 1.08 \\approx 970$ N."
+   },
+   {
+    "stem": "Why did it swing open?",
+    "marks": 1,
+    "model_answer": "Outward opening on positive pressure: the air pushes it open."
+   },
+   {
+    "stem": "Immediate fix?",
+    "marks": 1,
+    "model_answer": "Two-stage safety catch; stop the fan before opening."
+   },
+   {
+    "stem": "What should the submittal have shown?",
+    "marks": 1,
+    "model_answer": "Door opening direction per section pressure."
+   }
+  ],
+  "model_answer": "**Approach:** pressure × area and the door rule.\n\n**(i)** About 970 N.\n\n**(ii)** <mark>Outward door on a positive section</mark>.\n\n**(iii)** Safety catch; isolate first.\n\n**(iv)** Opening directions on the GA.\n\n:::tip A complete answer shows\n- force\n- cause\n- fix\n- prevention\n:::\n\n**Where people slip:** treating it as a latch fault.\n\n**Going further:** list every door on the project FAHU and the side it should open."
+ },
+ {
+  "id": "hv-ahu-02-q22",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A rooftop curb is 15 mm out of level over a 12 m unit. Explain, from the casing's construction, what goes wrong if the sections are bolted down unlevelled, and how to set them right.",
+  "hint": "Think of the frame as a cage that must stay square.",
+  "model_answer": "**Approach:** a racked cage, joint by joint.\n\n**Given:** 15 mm over 12 m<br>**To find:** effects; fix\n\n**Model:** the casing is a frame of profiles whose doors and gaskets assume square openings.\n\n1. The base frame <u>twists</u> to follow the curb; the cage racks.\n2. Door openings go out of square: <mark>doors bind or do not seal</mark>.\n3. Section joints open on one side: leakage rises.\n4. Drain pans tilt the wrong way: water stands (Ch 10).\n\n**Fix:** shim the base frame level along its length before joining, then fit new section gaskets and draw bolts evenly.\n\n$$\\boxed{\\text{Level first, then join}}$$\n\n**Check:** 15 mm over 12 m is 1.25 mm/m, more than a pan's typical fall error allowance.\n\n:::tip A complete answer shows\n- racking\n- doors\n- leakage\n- drain\n- the fix\n:::\n\n**Where people slip:** forcing doors to close with extra latches.\n\n**Going further:** who owns the curb level: the steel contractor or the HVAC installer?",
+  "scheme": [
+   {
+    "step": "Racking",
+    "marks": 1
+   },
+   {
+    "step": "Doors",
+    "marks": 1
+   },
+   {
+    "step": "Leakage",
+    "marks": 1
+   },
+   {
+    "step": "Drain pans",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q23",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the casing clause asks 'EN 1886 D1, L1, F9, T2, TB2, Eurovent certified'. The maker's certificate is EN 1886:2025 for the model box: D1, L1, F9, U1, TB2. The wheel section is 2.2 m high, outside the certified range.*",
+  "hint": "Check edition, M/R and specials.",
+  "parts": [
+   {
+    "stem": "Does U1 satisfy T2?",
+    "marks": 1,
+    "model_answer": "Yes for the ceiling (both up to about 1 W/m²K), but ask for the measured U."
+   },
+   {
+    "stem": "Does the certificate cover L1 on the real unit?",
+    "marks": 1,
+    "model_answer": "No: it is the model box; query or price a real-unit test."
+   },
+   {
+    "stem": "What about the wheel section?",
+    "marks": 1,
+    "model_answer": "It is a special: show how it is stiffened for D1 and sealed."
+   },
+   {
+    "stem": "Write the gist of the compliance line.",
+    "marks": 1,
+    "model_answer": "Complies on the model box (2025 classes, U1 = T2 ceiling); real-unit L1 test offered at extra cost; wheel section as special, details attached."
+   }
+  ],
+  "model_answer": "**Approach:** edition, test object, and specials.\n\n**(i)** Meets the ceiling; ask for the value.\n\n**(ii)** <mark>Model box only</mark>.\n\n**(iii)** Special section to be shown.\n\n**(iv)** A line that states all three.\n\n:::tip A complete answer shows\n- edition\n- M vs R\n- special section\n- compliance line\n:::\n\n**Where people slip:** writing a bare \"Complies\".\n\n**Going further:** how would you witness the real-unit test (Ch 16)?"
+ },
+ {
+  "id": "hv-ahu-02-q24",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): FAHU-01 leaks 26 L/s on the real-unit test at −400 Pa (casing 115 m², clause L1). Smoke shows leaks at the wheel section's split joint and two cable glands.*",
+  "hint": "Allowance first, then the leaks.",
+  "parts": [
+   {
+    "stem": "What does L1 allow?",
+    "marks": 1,
+    "model_answer": "$0.15 \\times 115 \\approx 17$ L/s."
+   },
+   {
+    "stem": "By how much does it fail?",
+    "marks": 1,
+    "model_answer": "26 − 17 = 9 L/s, about 50 % over."
+   },
+   {
+    "stem": "What is the repair?",
+    "marks": 1,
+    "model_answer": "Reseal the split joint with a new gasket and sealant; replace the glands with sealed ones."
+   },
+   {
+    "stem": "What then?",
+    "marks": 1,
+    "model_answer": "Retest; record the result in the FAT report."
+   }
+  ],
+  "model_answer": "**Approach:** allowance, gap, repair, proof.\n\n**(i)** About 17 L/s.\n\n**(ii)** About 9 L/s over.\n\n**(iii)** Reseal joint and glands.\n\n**(iv)** <mark>Retest and record</mark> (here 15 L/s).\n\n:::tip A complete answer shows\n- allowance\n- gap\n- repair\n- retest\n:::\n\n**Where people slip:** accepting the model-box certificate instead of retesting.\n\n**Going further:** which other penetrations would you smoke-test on this unit?"
+ }
+]

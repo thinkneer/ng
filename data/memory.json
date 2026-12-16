@@ -6525,6 +6525,75 @@
    "card": true
   }
  ],
+ "ahu-book/ch-01": [
+  {
+   "id": "ch01-airflow-order",
+   "title": "The sections in airflow order",
+   "trick": "**L**azy **D**ogs **F**etch **W**et **C**ats; **F**ur **S**mells **F**unny",
+   "meaning": [
+    "**L**ouvre, **D**ampers, **F**ilters, **W**heel, **C**oil, **F**an, **S**ilencer, **F**ire damper."
+   ],
+   "prompt": "Name the eight FAHU sections in airflow order."
+  },
+  {
+   "id": "ch01-draw-blow",
+   "title": "Draw-through or blow-through?",
+   "trick": "**D**raw-through: the fan **D**rinks the air **after** the coil",
+   "meaning": [
+    "Draw-through: coil, then fan; coil section under suction; fan heat added after the coil.",
+    "Blow-through: fan, then coil; coil section under pressure; fan heat taken out by the coil."
+   ],
+   "prompt": "In a draw-through unit, is the coil before or after the fan?"
+  },
+  {
+   "id": "airflow-order",
+   "title": "Lazy Dogs Fetch Wet Cats",
+   "trick": "Lazy Dogs Fetch Wet Cats",
+   "meaning": [
+    "Louvre, Dampers, Filters, Wheel, Coil, Fan, Silencer, Fire damper."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-02": [
+  {
+   "id": "ch02-door-rule",
+   "title": "Which way does the door open?",
+   "trick": "**PI-SO**: **P**ositive opens **I**n, **S**uction opens **O**ut",
+   "meaning": [
+    "After the fan (positive pressure) the door opens inward, so the air holds it shut.",
+    "Before the fan (suction) the door opens outward, so the suction pulls it shut."
+   ],
+   "prompt": "On a positive-pressure section, should the access door open inward or outward?"
+  },
+  {
+   "id": "ch02-en1886-letters",
+   "title": "The EN 1886 letters",
+   "trick": "**D**on't **L**et **F**ans **T**urn **T**o **B**ent",
+   "meaning": [
+    "**D** strength, **L** leakage, **F** filter bypass, **T** (now U) heat, **TB** thermal bridging."
+   ],
+   "prompt": "Name the five casing classes of EN 1886."
+  },
+  {
+   "id": "pi-so",
+   "title": "PI-SO",
+   "trick": "PI-SO",
+   "meaning": [
+    "Positive opens In, Suction opens Out: the air then holds the door shut."
+   ],
+   "card": true
+  },
+  {
+   "id": "en1886-letters",
+   "title": "Don't Let Fans Turn To Bent",
+   "trick": "Don't Let Fans Turn To Bent",
+   "meaning": [
+    "D strength, L leakage, F filter bypass, T (2025: U) heat, TB thermal bridging."
+   ],
+   "card": true
+  }
+ ],
  "ahu-book/ch-03": [
   {
    "id": "ch03-puf-traits",

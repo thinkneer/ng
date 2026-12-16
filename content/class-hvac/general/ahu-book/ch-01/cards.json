@@ -1,0 +1,102 @@
+[
+ {
+  "id": "fahu-sections",
+  "kind": "figure",
+  "title": "The project FAHU",
+  "svg": "ref: notes#ch01-fahu",
+  "back": "Louvre, dampers, filters, wheel, coil and drain pan, fan, silencer, fire damper; exhaust deck above through the wheel.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "five-jobs",
+  "kind": "process",
+  "title": "Five jobs of an AHU",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"in, clean, recover, cool, move\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">in</text><rect x=\"58\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"61\" y=\"48\" fill=\"currentColor\" stroke=\"none\">clean</text><rect x=\"106\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"109\" y=\"48\" fill=\"currentColor\" stroke=\"none\">recover</text><rect x=\"154\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"157\" y=\"48\" fill=\"currentColor\" stroke=\"none\">cool</text><rect x=\"202\" y=\"25\" width=\"42\" height=\"36\"/><text x=\"205\" y=\"48\" fill=\"currentColor\" stroke=\"none\">move</text></svg>",
+  "back": "Let air in, clean it, recover energy, cool and dry it, move it. Each job is a section.",
+  "stars": 3
+ },
+ {
+  "id": "mixing-vs-fahu",
+  "kind": "compare",
+  "title": "Mixing AHU vs FAHU",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"return+fresh, 100 % outdoor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">return+fresh</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">100 % outdoor</text></svg>",
+  "back": "Mixing AHU: blended air, mild coil load. FAHU: all outdoor air, dried to about 12 °C for the room units.",
+  "stars": 3
+ },
+ {
+  "id": "coil-load",
+  "kind": "formula",
+  "title": "FAHU coil load",
+  "tex": "\\dot Q=\\rho\\dot V\\,(h_{in}-h_{off})",
+  "legend": [
+   "ρ = air density, ≈ 1.15 kg/m³",
+   "V̇ = airflow, m³/s",
+   "h = enthalpy, kJ/kg"
+  ],
+  "back": "Use enthalpy: about 40 % of a Gulf FAHU's load is moisture on a hot day, two-thirds on a humid night.",
+  "stars": 3
+ },
+ {
+  "id": "humid-night",
+  "kind": "compare",
+  "title": "Hot day vs humid night",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"46 °C: 95, 34 °C: 104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">46 °C: 95</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">34 °C: 104</text></svg>",
+  "back": "On a coast the humid night (dew point 30 °C) holds more enthalpy than the 46 °C day. Check both cases.",
+  "stars": 3
+ },
+ {
+  "id": "wheel-effect",
+  "kind": "process",
+  "title": "What the wheel saves",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"95, → 60, coil → 33\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">95</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">→ 60</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">coil → 33</text></svg>",
+  "back": "A 75 % enthalpy wheel takes the project FAHU's air from about 95 to 60 kJ/kg: coil load 390 → 170 kW.",
+  "stars": 2
+ },
+ {
+  "id": "airflow-order",
+  "kind": "mnemonic",
+  "title": "Lazy Dogs Fetch Wet Cats",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"L, D, F, W, C, F, S, F\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">L</text><rect x=\"40\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"43\" y=\"48\" fill=\"currentColor\" stroke=\"none\">D</text><rect x=\"70\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"73\" y=\"48\" fill=\"currentColor\" stroke=\"none\">F</text><rect x=\"100\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"103\" y=\"48\" fill=\"currentColor\" stroke=\"none\">W</text><rect x=\"130\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">C</text><rect x=\"160\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"163\" y=\"48\" fill=\"currentColor\" stroke=\"none\">F</text><rect x=\"190\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"193\" y=\"48\" fill=\"currentColor\" stroke=\"none\">S</text><rect x=\"220\" y=\"25\" width=\"24\" height=\"36\"/><text x=\"223\" y=\"48\" fill=\"currentColor\" stroke=\"none\">F</text></svg>",
+  "back": "Louvre, Dampers, Filters, Wheel, Coil, Fan, Silencer, Fire damper.",
+  "stars": 3
+ },
+ {
+  "id": "draw-blow",
+  "kind": "compare",
+  "title": "Draw-through vs blow-through",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"coil → fan, fan → coil\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">coil → fan</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">fan → coil</text></svg>",
+  "back": "Draw-through: coil under suction, fan heat after the coil. Blow-through: coil under pressure, coil removes fan heat.",
+  "stars": 3
+ },
+ {
+  "id": "face-velocity",
+  "kind": "formula",
+  "title": "Face velocity",
+  "tex": "v=\\dot V/A",
+  "legend": [
+   "v = face velocity, m/s",
+   "A = face area, m²"
+  ],
+  "back": "Coil about 2.5 m/s at most (typical). A wheel carries two streams, so it usually sets the box size in a FAHU.",
+  "stars": 2
+ },
+ {
+  "id": "ga-checks",
+  "kind": "process",
+  "title": "Reading a GA",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"flow, order, hand, space, split, conn\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">flow</text><rect x=\"50\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"53\" y=\"48\" fill=\"currentColor\" stroke=\"none\">order</text><rect x=\"90\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">hand</text><rect x=\"130\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">space</text><rect x=\"170\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">split</text><rect x=\"210\" y=\"25\" width=\"34\" height=\"36\"/><text x=\"213\" y=\"48\" fill=\"currentColor\" stroke=\"none\">conn</text></svg>",
+  "back": "Airflow and ESP, section order, handing, service space, split points and weights, connections.",
+  "stars": 3
+ },
+ {
+  "id": "project-schedule",
+  "kind": "process",
+  "title": "Schedule traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"humid case?, ESP ext?\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">humid case?</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">ESP ext?</text></svg>",
+  "back": "Tender: is the humid design case there, and is ESP external only? First summer: wet supply air on humid nights.",
+  "stars": 3
+ }
+]
