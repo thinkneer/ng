@@ -108,9 +108,16 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **English Core writing banks:** check the current syllabus wording first (2026–27: editor letter and job application only); schemes use the official split Format 1 · Organisation 1 · Content 2 · Accuracy 1; check weekdays with python before writing dates; teach the parts that lose marks (suitability paragraph, Encl.) as separate items.
 
 ### Carry into Class 10
-_(write when Class 9 is finished)_
+- Check which Class 10 book is current for 2026–27 before each subject's first chapter (new NCF books may have replaced the old ones); Class 10 is a **board year**: CBSE sample-paper pattern, "not in boards", PYQ labels only when verified, ★ estimates for board papers.
+- Keep the Class 9 recipe of a chapter: one question through every section, one number carried into notes + living graph + `ng-numerical` + Sheets + la5/case, picture → numbers → proof, traps at the point of error, ~150–180 words a section, discovery cards and side notes for one-fact paragraphs.
+- Go deeper for boards: full derivations as `ng-derive` with step marks, more 3- and 5-mark script-style answers, a case question per unit, and bank-check towards 4 fresh papers per subject.
+- Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 9 recipe leftovers (science ch-07, 08, 09, 11; english poem-07, prose-08), all PDFs from ncert.nic.in with the Root YE bundle (`curl -C -` resumes cut transfers): a recipe batch takes ~10 min a chapter when you grep the layout text for `N.N` headings and `Activity`/`Table` lines first, then read `items.txt` around each table.
+- Exploration tables: a skip fires from the **first cell word** ("Name of", "Experiments", "Class I", "Flower bud"), not from the whole header row; two tables with the same first cells take two skips in order with the same `from`.
+- Never drop "Chapter N" when a body line starts with that phrase ("Chapter 6, How Forces…"); drop only the margin-tag numbers that never open a sentence. Split running heads ("Journey I nside the Atom") need their own drop.
+- Our *In the lab* sections map to the book's main Activity (7.5, 9.3, 11.6) and sit in **book** order in `sections`, even when the notes put the lab last.
 - 2026-12-16 · Class 9 Hindi ch-12 घर की याद (ihga112 from Drive, 13 pages, poem pages 2–6): a **two-column poem** needs `"columns": true` beside `"verse": true`, else the two columns interleave line by line (check items.txt: the first lines must run down one column); the last page with far-apart columns still interleaves.
 - A poem of memory and concealment works best when the hinge is drawn as a **route** (जेल → सावन → घर) with the "say / don't say" lists inside the figure, plus an `ng-compare` of कहना vs न कहना: the poem's turn (hiding grief = sacrifice) becomes something a student can point to.
 - Count metre on 3–4 lines of different shapes before naming a chhand (14 matras held on every line tried, incl. "हे सजीले हरे सावन"); hedge the chhand name.

@@ -52,7 +52,7 @@ _School annual exam (no board exam in Class 9): theory 80, 3 hours, set by the s
 - none yet
 
 ## What's next (in this order)
-1. Recipe for prose-08 *Follow That Dream* (iebe108 pp. 2–?; no `book.json` yet) and for poem-07 *Words* (iebe107), next time a run touches English.
+1. Recipes for prose-08 and poem-07 are done (16 Dec 2026, tested with the real `reflow()`): every Class 9 English chapter has one.
 2. poem-07 full text, once a pre-1931 edition of Swain's *Words* can be reached (a Site chat or a run with open network)
 3. The Class 9 queue now moves on to Maths (`status/class-9/roadmap.md`). Later, after admin OK: Reading Skills and Writing & Grammar chapters (new units A and B), and 2 fixed mock papers.
 
