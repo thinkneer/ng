@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evap-ac",
+    "kind": "compare",
+    "title": "Evaporative air conditioning",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Evaporative air conditioning\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">Evaporative air conditioning</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">hot, dry climates</text></g></svg>",
+    "back": "Cools air by evaporating water; cheap and simple where outdoor humidity is low.",
+    "stars": 3
+  },
+  {
+    "id": "direct",
+    "kind": "compare",
+    "title": "Direct evaporative cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Direct evaporative cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Direct</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">air touches water</text></g></svg>",
+    "back": "Air is cooled and humidified along a line of constant wet-bulb temperature.",
+    "stars": 3
+  },
+  {
+    "id": "indirect",
+    "kind": "compare",
+    "title": "Indirect evaporative cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Indirect evaporative cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Indirect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">no added moisture</text></g></svg>",
+    "back": "Secondary air is evaporatively cooled and cools the primary air through a heat exchanger.",
+    "stars": 3
+  },
+  {
+    "id": "two-stage",
+    "kind": "compare",
+    "title": "Multi-stage evaporative cooling",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Multi-stage evaporative cooling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Two stage</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">indirect then direct</text></g></svg>",
+    "back": "Indirect then direct stages reach lower temperatures than either alone.",
+    "stars": 2
+  },
+  {
+    "id": "evap-limits",
+    "kind": "compare",
+    "title": "Where it works",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Where it works\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">High humidity</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">limits evaporative cooling</text></g></svg>",
+    "back": "Works best when wet-bulb temperature is low; not suited to humid climates.",
+    "stars": 2
+  },
+  {
+    "id": "winter-ac",
+    "kind": "compare",
+    "title": "Winter air conditioning",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Winter air conditioning\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Heat + humidify</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">winter air conditioning</text></g></svg>",
+    "back": "Air is heated and humidified; a pre-heater may avoid freezing and help humidification.",
+    "stars": 3
+  },
+  {
+    "id": "all-year",
+    "kind": "compare",
+    "title": "All-year air conditioning",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"All-year air conditioning\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">All-year system</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">summer and winter</text></g></svg>",
+    "back": "Filter, cooling coil, heaters and humidifier in one system serve both seasons.",
+    "stars": 2
+  },
+  {
+    "id": "humidifiers",
+    "kind": "compare",
+    "title": "Ways to humidify",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ways to humidify\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Wetted surface · sprays · steam</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">humidification</text></g></svg>",
+    "back": "Air can be humidified over wetted surfaces, through water sprays or by steam injection.",
+    "stars": 2
+  }
+]

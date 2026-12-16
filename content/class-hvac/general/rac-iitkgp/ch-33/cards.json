@@ -1,0 +1,70 @@
+[
+  {
+    "id": "fenestration",
+    "kind": "compare",
+    "title": "Fenestration",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Fenestration\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Fenestration</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">glass in walls and roofs</text></g></svg>",
+    "back": "Windows and skylights let in solar radiation, often the largest part of the cooling load.",
+    "stars": 3
+  },
+  {
+    "id": "shgf",
+    "kind": "compare",
+    "title": "Solar heat gain factor",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Solar heat gain factor\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">SHGF</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">solar heat gain factor</text></g></svg>",
+    "back": "Solar heat flux through a reference single clear glass.",
+    "stars": 3
+  },
+  {
+    "id": "sc",
+    "kind": "compare",
+    "title": "Shading coefficient",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Shading coefficient\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">SC</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">shading coefficient</text></g></svg>",
+    "back": "Heat gain of a given glass and shading over that of the reference glass.",
+    "stars": 3
+  },
+  {
+    "id": "overhang",
+    "kind": "compare",
+    "title": "External shading",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"External shading\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">External shading</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">cuts sunlit area</text></g></svg>",
+    "back": "Overhangs and insets shade part of the window, reducing the unshaded area.",
+    "stars": 2
+  },
+  {
+    "id": "iaq",
+    "kind": "compare",
+    "title": "Ventilation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Ventilation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Ventilation for IAQ</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">dilutes pollutants</text></g></svg>",
+    "back": "Outdoor air is supplied to keep indoor air quality acceptable.",
+    "stars": 3
+  },
+  {
+    "id": "infiltration",
+    "kind": "compare",
+    "title": "Infiltration",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Infiltration\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Wind + stack</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">drive infiltration</text></g></svg>",
+    "back": "Outdoor air leaks in through cracks and openings, driven by wind and indoor–outdoor temperature difference.",
+    "stars": 3
+  },
+  {
+    "id": "air-change",
+    "kind": "compare",
+    "title": "Estimating infiltration",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Estimating infiltration\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Air change method</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">ACH</text></g></svg>",
+    "back": "Infiltration is estimated by the air change method or the crack method.",
+    "stars": 2
+  },
+  {
+    "id": "vent-sensible",
+    "kind": "formula",
+    "title": "Sensible load of outdoor air",
+    "tex": "Q_s=\\dot m\\,c_{pm}(t_o-t_i)",
+    "legend": [
+      "t_o = outdoor DBT",
+      "t_i = indoor DBT"
+    ],
+    "back": "Ventilation and infiltration add both sensible and latent loads.",
+    "stars": 3
+  }
+]

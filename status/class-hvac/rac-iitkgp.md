@@ -13,7 +13,7 @@ _A second HVAC book (admin decision, 8 Dec 2026): the NPTEL web course **Refrige
 - The Read-layer length guide does not apply (`verbatim`). Wide source tables scroll sideways on a phone; content-check WARNs for that are accepted.
 
 ## Source files
-Admin's Google Drive: HVAC → **IIT K lectures** → `1.pdf` … `20.pdf` (lessons 1–20 so far). The full course has 40 lessons; add 21–40 to `subject.json` when their PDFs arrive (title from the PDF's cover page).
+Admin's Google Drive: HVAC → **IIT K lectures** → `1.pdf` … `40.pdf` (all 40 lessons; 21–40 uploaded 16 Dec 2026). Download with the Drive connector's download_file_content (saves the PDF to disk).
 
 ## How a lesson is converted (scripts/nptel/)
 ```
@@ -33,7 +33,11 @@ Then check by eye against the rendered PDF pages (`pdftoppm -r 60`): every figur
 - **Lecture videos + introduction (16 Dec 2026, admin request):** every lesson opens with `## Watch the lecture`, an `ng-video` (id `lecture-video`) of the matching lecture from the NPTEL **video** course 112105128 (Prof. M. Ramgopal, YouTube channel nptelhrd, 46 lectures, all 46 ids checked with oEmbed). Lessons 1–17 → Lectures 1–17; Lessons 18–20 → Lectures 20, 21, 23 (compressors run over Lectures 20–25; the split is not the same, so the note links all six). Lectures 18–19 are worked examples. New chapter **`ch-00`** (number 0; schemas now allow 0) *Introduction: the course and Prof. M. Ramgopal*, in our own words (marked as not part of the NPTEL text): his profile (sources: IIT KGP faculty page, Springer RAAR 2019 editors' note, NPTEL page), the lesson ↔ lecture table and all 46 lectures with links. `content_note` says what was added.
 - When Lessons 21–40 arrive: give each its lecture with `python3 -I`-style insertion as above (condensers 26–27, evaporators 28–29, expansion devices 30–31, complete system 32, refrigerants 33, psychrometry 34–35, comfort 36, AC psychrometry 37, systems 38, loads 39–42, selection 43, air transmission 44–45, space air distribution 46; ids in ch-00/notes.md).
 
+- **Lessons 21–40 (16 Dec 2026):** the whole course is now in the book (40 lessons, units A–I). Converted with `runall.sh`, checked by contact sheet: blank crops removed (21), captions that had fallen into the text put back on their figures, missing `##`/`###` headings restored (21.7, 29.4, 39.9–39.11, 31.2.3, 40.3.4), Table 26.1 retyped (its first page had come out as a paragraph). Cards: `scripts/nptel/cards_21_40.py`. Each lesson opens with its lecture (21→25, 22→26, 23→28, 24→30, 25→32, 26→33 … 39→46; Lesson 40 has none). Roadmap: compressors stage + 5 new stages.
+- **ASHRAE material left out (CLAUDE.md §1b):** Figures 24.7, 24.8, 29.3 and Tables 29.3, 33.1, 33.2, 33.3, 34.4, 34.5, 35.2 are copied from ASHRAE handbooks/standards in the lesson, so each is replaced by a one-line note pointing to the lesson on NPTEL. (Table 3.2 in Lesson 3, "as recommended by ASHRAE", was kept in Dec; review it if the rule is read strictly.)
+- Known blemishes: some equations are split into an equation crop plus a separate fragment image (e.g. 24, 34, 39), a few stray text lines inside figure crops (22-08, 22-12), fig 21-04 is the lesson's symbol box as an image.
+
 ## What's next
-1. Lessons 21–40 when the admin uploads their PDFs to Drive → HVAC → IIT K lectures (add them to `subject.json` with the title from each cover page, new units as in the course).
+1. Nothing left to convert. Tidy the blemishes above when a lesson is touched.
 
 - **Roadmap (12 Dec 2026, admin decision, depth first):** `roadmap.json` with 5 stages over the 20 lessons, each with a checkpoint problem and links to the matching HVAC Mastery chapters (CLAUDE.md §1e).

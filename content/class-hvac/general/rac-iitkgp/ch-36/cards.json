@@ -1,0 +1,66 @@
+[
+  {
+    "id": "criteria",
+    "kind": "compare",
+    "title": "Choosing a system",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Choosing a system\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Building · climate · cost</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">selection criteria</text></g></svg>",
+    "back": "Load, zoning, space, first and running cost and maintenance decide the system.",
+    "stars": 3
+  },
+  {
+    "id": "classes",
+    "kind": "compare",
+    "title": "Classification of AC systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Classification of AC systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">All-air · all-water · air-water · unitary</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">four classes</text></g></svg>",
+    "back": "Grouped by the fluid that carries cooling or heat to the conditioned space.",
+    "stars": 3
+  },
+  {
+    "id": "cav",
+    "kind": "compare",
+    "title": "Constant volume systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Constant volume systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Constant volume</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">vary the temperature</text></g></svg>",
+    "back": "Supply flow stays fixed; supply temperature changes with load.",
+    "stars": 2
+  },
+  {
+    "id": "vav",
+    "kind": "compare",
+    "title": "VAV systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"VAV systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Variable air volume</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">vary the flow</text></g></svg>",
+    "back": "Supply temperature stays fixed; flow to each zone changes with its load, saving fan energy.",
+    "stars": 3
+  },
+  {
+    "id": "dual-duct",
+    "kind": "compare",
+    "title": "Dual duct systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dual duct systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Dual duct</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">hot and cold decks mixed</text></g></svg>",
+    "back": "Each zone mixes air from a cold and a hot duct; flexible but costly.",
+    "stars": 2
+  },
+  {
+    "id": "fcu",
+    "kind": "compare",
+    "title": "All-water systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"All-water systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Fan coil units</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">all-water</text></g></svg>",
+    "back": "Chilled or hot water pumped to fan coil units in each room.",
+    "stars": 3
+  },
+  {
+    "id": "air-water",
+    "kind": "compare",
+    "title": "Air-water systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Air-water systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Induction · fan coil + primary air</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">air-water</text></g></svg>",
+    "back": "Primary air for ventilation plus secondary water for most of the load.",
+    "stars": 2
+  },
+  {
+    "id": "unitary",
+    "kind": "compare",
+    "title": "Unitary refrigerant systems",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Unitary refrigerant systems\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Window · split · package</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">unitary</text></g></svg>",
+    "back": "Factory-built units with their own refrigeration cycle.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "expansion-role",
+    "kind": "compare",
+    "title": "What an expansion device does",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"What an expansion device does\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Drop pressure · meter flow</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">two jobs</text></g></svg>",
+    "back": "It reduces the pressure from condenser to evaporator and regulates the refrigerant flow to match the load.",
+    "stars": 3
+  },
+  {
+    "id": "capillary",
+    "kind": "compare",
+    "title": "Capillary tube",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Capillary tube\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Capillary tube</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">fixed restriction</text></g></svg>",
+    "back": "A long narrow tube; cheap and simple, used in small hermetic systems with a critical charge.",
+    "stars": 3
+  },
+  {
+    "id": "cap-load",
+    "kind": "compare",
+    "title": "Capillary tube limitation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Capillary tube limitation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Cannot adjust</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">to load changes</text></g></svg>",
+    "back": "Flow is fixed by length and bore, so efficiency falls away from the design point.",
+    "stars": 2
+  },
+  {
+    "id": "aev",
+    "kind": "compare",
+    "title": "Automatic expansion valve",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Automatic expansion valve\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">Constant evaporator pressure</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">automatic expansion valve</text></g></svg>",
+    "back": "Holds evaporator pressure constant; suited to steady loads like water coolers.",
+    "stars": 2
+  },
+  {
+    "id": "tev",
+    "kind": "compare",
+    "title": "Thermostatic expansion valve",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Thermostatic expansion valve\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Constant superheat</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">thermostatic expansion valve</text></g></svg>",
+    "back": "A bulb at the evaporator exit senses superheat and opens the valve as load rises.",
+    "stars": 3
+  },
+  {
+    "id": "equalizer",
+    "kind": "compare",
+    "title": "TEV with external equalizer",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"TEV with external equalizer\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">External equalizer</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">for large pressure drop</text></g></svg>",
+    "back": "Senses evaporator-exit pressure so a large evaporator pressure drop does not starve the coil.",
+    "stars": 2
+  },
+  {
+    "id": "float-valves",
+    "kind": "compare",
+    "title": "Float type expansion valves",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Float type expansion valves\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Float valves</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">high side · low side</text></g></svg>",
+    "back": "Keep a liquid level constant; used with flooded evaporators.",
+    "stars": 2
+  },
+  {
+    "id": "eev",
+    "kind": "compare",
+    "title": "Electronic expansion valve",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Electronic expansion valve\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Electronic valve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">sensor + controller</text></g></svg>",
+    "back": "A controller drives the valve from temperature or pressure sensors for close superheat control.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "balance-point",
+    "kind": "compare",
+    "title": "Balance point",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Balance point\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Balance point</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">components agree</text></g></svg>",
+    "back": "The system settles where compressor, condenser, evaporator and expansion device all pass the same flow.",
+    "stars": 3
+  },
+  {
+    "id": "compressor-char",
+    "kind": "compare",
+    "title": "Compressor characteristic",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Compressor characteristic\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Capacity rises</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">with evaporator temperature</text></g></svg>",
+    "back": "Reciprocating compressor capacity rises with evaporator temperature and falls with condenser temperature.",
+    "stars": 3
+  },
+  {
+    "id": "condensing-unit",
+    "kind": "compare",
+    "title": "Condensing unit",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Condensing unit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Condensing unit</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">compressor + condenser</text></g></svg>",
+    "back": "Compressor and condenser sold together; its capacity curve meets the evaporator curve at the balance point.",
+    "stars": 2
+  },
+  {
+    "id": "evap-char",
+    "kind": "compare",
+    "title": "Evaporator characteristic",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Evaporator characteristic\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Capacity ∝ ΔT</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">evaporator characteristic</text></g></svg>",
+    "back": "Evaporator capacity is roughly proportional to the difference between fluid and evaporating temperatures.",
+    "stars": 2
+  },
+  {
+    "id": "sensitivity",
+    "kind": "compare",
+    "title": "Sensitivity analysis",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Sensitivity analysis\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Sensitivity analysis</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">% change in capacity</text></g></svg>",
+    "back": "Shows which component's change most affects capacity, guiding where to spend on the system.",
+    "stars": 2
+  },
+  {
+    "id": "water-temp",
+    "kind": "compare",
+    "title": "Condenser water temperature",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Condenser water temperature\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Warmer condenser water</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">lower capacity</text></g></svg>",
+    "back": "Higher inlet water temperature raises condensing temperature and lowers the cooling capacity.",
+    "stars": 2
+  },
+  {
+    "id": "brine-flow",
+    "kind": "compare",
+    "title": "Brine flow rate",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Brine flow rate\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">More brine flow</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">more capacity, smaller gain</text></g></svg>",
+    "back": "Raising brine flow increases capacity, but the gain falls off at higher flow.",
+    "stars": 2
+  },
+  {
+    "id": "valve-effect",
+    "kind": "compare",
+    "title": "Effect of the expansion valve",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Effect of the expansion valve\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">Starved or flooded</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">expansion valve effect</text></g></svg>",
+    "back": "Too little flow starves the evaporator; too much floods it and risks liquid reaching the compressor.",
+    "stars": 2
+  }
+]

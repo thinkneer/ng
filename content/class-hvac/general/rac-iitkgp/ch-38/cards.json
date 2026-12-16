@@ -1,0 +1,66 @@
+[
+  {
+    "id": "duct-rules",
+    "kind": "compare",
+    "title": "General rules for duct design",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"General rules for duct design\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Short · straight · smooth</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">duct design rules</text></g></svg>",
+    "back": "Keep ducts short and direct, avoid abrupt changes and use reasonable velocities.",
+    "stars": 3
+  },
+  {
+    "id": "velocity-method",
+    "kind": "compare",
+    "title": "Velocity method",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Velocity method\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"29\" font-weight=\"700\" text-anchor=\"middle\">Velocity method</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">pick velocities</text></g></svg>",
+    "back": "Velocities are chosen for each section and sizes follow; dampers then balance flows.",
+    "stars": 2
+  },
+  {
+    "id": "equal-friction",
+    "kind": "compare",
+    "title": "Equal friction method",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Equal friction method\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Equal friction</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">same loss per metre</text></g></svg>",
+    "back": "Simple and most widely used; all sections share one frictional loss per metre.",
+    "stars": 3
+  },
+  {
+    "id": "static-regain-design",
+    "kind": "compare",
+    "title": "Static regain method",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Static regain method\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Static regain method</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">same static at each outlet</text></g></svg>",
+    "back": "Sizes each section so the static regain covers the next section's loss; balanced system.",
+    "stars": 3
+  },
+  {
+    "id": "index-run",
+    "kind": "compare",
+    "title": "Index run",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Index run\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Index run</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">highest loss path</text></g></svg>",
+    "back": "The path with the largest pressure loss sets the fan pressure.",
+    "stars": 3
+  },
+  {
+    "id": "fan-laws",
+    "kind": "compare",
+    "title": "Fan laws",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Fan laws\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Fan laws</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">Q ∝ N, Δp ∝ N², P ∝ N³</text></g></svg>",
+    "back": "Flow, pressure and power change with speed as N, N² and N³.",
+    "stars": 3
+  },
+  {
+    "id": "operating-point",
+    "kind": "compare",
+    "title": "Fan–duct interaction",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Fan–duct interaction\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Fan curve ∩ system curve</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">operating point</text></g></svg>",
+    "back": "The fan runs where its curve meets the duct system curve.",
+    "stars": 2
+  },
+  {
+    "id": "balancing",
+    "kind": "compare",
+    "title": "System balancing",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"System balancing\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Balancing</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">dampers set flows</text></g></svg>",
+    "back": "Dampers adjust each branch so every outlet gets its design flow.",
+    "stars": 2
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evap-types",
+    "kind": "compare",
+    "title": "Types of evaporators",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Types of evaporators\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Natural · forced</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">convection; flooded · dry</text></g></svg>",
+    "back": "Evaporators are classed by circulation of air or liquid and by whether they are flooded or dry (DX).",
+    "stars": 3
+  },
+  {
+    "id": "flooded",
+    "kind": "compare",
+    "title": "Flooded evaporator",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Flooded evaporator\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Flooded</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">liquid fills the evaporator</text></g></svg>",
+    "back": "Surfaces stay wetted with liquid refrigerant, giving high heat transfer; needs a float or accumulator.",
+    "stars": 3
+  },
+  {
+    "id": "dx",
+    "kind": "compare",
+    "title": "Dry (DX) evaporator",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Dry (DX) evaporator\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Direct expansion</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">fed by an expansion valve</text></g></svg>",
+    "back": "Refrigerant evaporates fully inside the tubes and leaves slightly superheated.",
+    "stars": 3
+  },
+  {
+    "id": "shell-tube-chiller",
+    "kind": "compare",
+    "title": "Shell-and-tube liquid chiller",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Shell-and-tube liquid chiller\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Shell-and-tube chiller</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">water or brine chilled</text></g></svg>",
+    "back": "Flooded types have refrigerant in the shell; DX types have refrigerant in the tubes and water in the shell.",
+    "stars": 2
+  },
+  {
+    "id": "baudelot",
+    "kind": "compare",
+    "title": "Baudelot evaporator",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Baudelot evaporator\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\">Liquid falls as a film</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">over the evaporator tubes</text></g></svg>",
+    "back": "Liquid cooled near its freezing point, as in milk or water chilling, flows as a thin film over the tubes.",
+    "stars": 2
+  },
+  {
+    "id": "plate-evap",
+    "kind": "compare",
+    "title": "Plate surface evaporators",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Plate surface evaporators\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Plate evaporators</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">plate freezers, ice cream</text></g></svg>",
+    "back": "Tubes bonded to or pressed into plates; products are frozen by contact.",
+    "stars": 2
+  },
+  {
+    "id": "rohsenow",
+    "kind": "compare",
+    "title": "Rohsenow's correlation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Rohsenow's correlation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Rohsenow</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">nucleate pool boiling</text></g></svg>",
+    "back": "Gives boiling heat transfer on clean surfaces from liquid properties and a surface–fluid constant C_sf.",
+    "stars": 2
+  },
+  {
+    "id": "frost",
+    "kind": "compare",
+    "title": "Frosting",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Frosting\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Frost on the coil</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">reduces heat transfer</text></g></svg>",
+    "back": "Below 0 °C coil surfaces collect frost, which insulates and blocks air flow; defrost is needed.",
+    "stars": 2
+  }
+]

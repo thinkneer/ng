@@ -3,6 +3,7 @@
   "intro": "This is the full NPTEL course, lesson by lesson, as its authors wrote it. Read it as a second voice beside HVAC Mastery: the same ideas from a different angle, with the course's own questions at the end of each lesson. Go slowly and work every question on paper.",
   "how": [
     "Read a lesson straight through once, then again with pen and paper, redoing every derivation and worked example.",
+    "After the first read, watch the lesson's lecture at the top of its page, pen in hand.",
     "Answer the lesson's own questions on paper before you look at the given answers.",
     "Open the matching HVAC Mastery chapter (linked under each stage) for our explanations, figures and deep problems.",
     "A stage is done when you can explain its central idea to a friend and solve its checkpoint from a blank page."
@@ -12,46 +13,83 @@
       "id": "why-and-where",
       "title": "Why refrigeration matters and where it is used",
       "goal": "You know how refrigeration grew, which refrigerants and machines came and went and why, and where cooling is used today.",
-      "chapters": ["ch-01", "ch-02", "ch-03"],
+      "chapters": [
+        "ch-01",
+        "ch-02",
+        "ch-03"
+      ],
       "solve": [
         "Explain why each generation of refrigerants was replaced, from safety to ozone to climate",
         "Name the right kind of system for a given application and say why"
       ],
       "checkpoint": "On one page, draw a timeline of refrigerants from the first machines to today, with one line each on why it was adopted and why it was dropped.",
-      "also": [{ "label": "HVAC History: Milestones and Inventions", "url": "#/hvac/hvac-history" }]
+      "also": [
+        {
+          "label": "HVAC History: Milestones and Inventions",
+          "url": "#/hvac/hvac-history"
+        }
+      ]
     },
     {
       "id": "fundamentals",
       "title": "The fundamentals, reviewed",
       "goal": "Thermodynamics, fluid flow and heat and mass transfer are ready to use on any refrigeration problem.",
-      "chapters": ["ch-04", "ch-05", "ch-06", "ch-07"],
+      "chapters": [
+        "ch-04",
+        "ch-05",
+        "ch-06",
+        "ch-07"
+      ],
       "solve": [
         "Energy and entropy balances on compressors, valves and heat exchangers",
         "Pressure drop in a pipe or duct, and heat transfer through a wall or a coil"
       ],
       "checkpoint": "Write the steady-flow energy and entropy balances for a throttling valve and prove from them that throttling keeps enthalpy constant and always generates entropy.",
       "also": [
-        { "label": "HVAC Mastery · Unit A Foundations", "url": "#/hvac/hvac-mastery/ch-01" },
-        { "label": "HVAC Mastery · Heat transfer", "url": "#/hvac/hvac-mastery/ch-04" }
+        {
+          "label": "HVAC Mastery · Unit A Foundations",
+          "url": "#/hvac/hvac-mastery/ch-01"
+        },
+        {
+          "label": "HVAC Mastery · Heat transfer",
+          "url": "#/hvac/hvac-mastery/ch-04"
+        }
       ]
     },
     {
       "id": "cycles",
       "title": "Cycles: air, vapour compression, multistage and cascade",
       "goal": "You can solve any compression cycle state by state and judge its modifications.",
-      "chapters": ["ch-08", "ch-09", "ch-10", "ch-11", "ch-12", "ch-13"],
+      "chapters": [
+        "ch-08",
+        "ch-09",
+        "ch-10",
+        "ch-11",
+        "ch-12",
+        "ch-13"
+      ],
       "solve": [
         "COP, mass flow and power of a real vapour-compression system",
         "When intercooling, flash gas removal or a cascade pays off"
       ],
       "checkpoint": "Solve one single-stage and one two-stage cycle for the same duty and temperatures on paper, and explain the difference in power from the cycle diagram.",
-      "also": [{ "label": "HVAC Mastery · Refrigeration cycles", "url": "#/hvac/hvac-mastery/ch-06" }]
+      "also": [
+        {
+          "label": "HVAC Mastery · Refrigeration cycles",
+          "url": "#/hvac/hvac-mastery/ch-06"
+        }
+      ]
     },
     {
       "id": "absorption",
       "title": "Absorption systems",
       "goal": "You understand how heat instead of work can drive refrigeration, with water–lithium bromide and ammonia–water.",
-      "chapters": ["ch-14", "ch-15", "ch-16", "ch-17"],
+      "chapters": [
+        "ch-14",
+        "ch-15",
+        "ch-16",
+        "ch-17"
+      ],
       "solve": [
         "The ideal COP of a heat-driven refrigerator from three temperatures",
         "Mass and energy balances on an absorber and a generator"
@@ -62,13 +100,185 @@
       "id": "compressors",
       "title": "Compressors",
       "goal": "You can explain how each type of compressor works and predict how its capacity and power change with operating conditions.",
-      "chapters": ["ch-18", "ch-19", "ch-20"],
+      "chapters": [
+        "ch-18",
+        "ch-19",
+        "ch-20",
+        "ch-21"
+      ],
       "solve": [
         "Volumetric efficiency and capacity of a reciprocating compressor at a new suction pressure",
-        "Which compressor type suits a given duty, and why"
+        "Which compressor type suits a given duty, and why",
+        "Tip speed and impeller diameter a centrifugal compressor needs for a given pressure rise"
       ],
       "checkpoint": "For a reciprocating compressor with 4 % clearance, find how its volumetric efficiency and refrigerating capacity change when the evaporator falls from 0 °C to −15 °C, and explain the physics of the drop.",
-      "also": [{ "label": "HVAC Mastery · Compressors", "url": "#/hvac/hvac-mastery/ch-13" }]
+      "also": [
+        {
+          "label": "HVAC Mastery · Compressors",
+          "url": "#/hvac/hvac-mastery/ch-13"
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "title": "Condensers, evaporators, expansion devices and the whole system",
+      "goal": "You can size a condenser or evaporator from heat transfer, explain how each expansion device meters flow, and find where a complete system balances.",
+      "chapters": [
+        "ch-22",
+        "ch-23",
+        "ch-24",
+        "ch-25"
+      ],
+      "solve": [
+        "Area of a water-cooled condenser for a given heat rejection",
+        "Why a capillary-tube system loses efficiency away from its design load",
+        "The balance point of a condensing unit and an evaporator, and how it moves with water temperature"
+      ],
+      "checkpoint": "Sketch the condensing-unit and evaporator capacity curves against evaporator temperature, locate the balance point, and show where it moves when condenser water gets 5 K warmer. Explain each shift in one line.",
+      "also": [
+        {
+          "label": "HVAC Mastery · Condensers and heat rejection",
+          "url": "#/hvac/hvac-mastery/ch-14"
+        },
+        {
+          "label": "HVAC Mastery · Evaporators and liquid chillers",
+          "url": "#/hvac/hvac-mastery/ch-15"
+        },
+        {
+          "label": "HVAC Mastery · Expansion devices",
+          "url": "#/hvac/hvac-mastery/ch-16"
+        },
+        {
+          "label": "HVAC Mastery · The complete system",
+          "url": "#/hvac/hvac-mastery/ch-17"
+        }
+      ]
+    },
+    {
+      "id": "refrigerants-air",
+      "title": "Refrigerants and moist air",
+      "goal": "You can choose a refrigerant on properties, safety and environment, and work any moist-air state and process from first principles.",
+      "chapters": [
+        "ch-26",
+        "ch-27",
+        "ch-28"
+      ],
+      "solve": [
+        "Decode a refrigerant number into its formula",
+        "Humidity ratio, dew point and enthalpy of air from dry-bulb and wet-bulb readings",
+        "Coil load and by-pass factor for a cooling and dehumidifying coil"
+      ],
+      "checkpoint": "From a dry-bulb of 35 °C and wet-bulb of 25 °C at 101.325 kPa, find humidity ratio, relative humidity, dew point and enthalpy without a chart, then check them on one.",
+      "also": [
+        {
+          "label": "HVAC Mastery · Refrigerants, the environment and lubricants",
+          "url": "#/hvac/hvac-mastery/ch-10"
+        },
+        {
+          "label": "HVAC Mastery · Moist air and the psychrometric chart",
+          "url": "#/hvac/hvac-mastery/ch-18"
+        },
+        {
+          "label": "HVAC Mastery · Air-conditioning processes on the chart",
+          "url": "#/hvac/hvac-mastery/ch-19"
+        }
+      ]
+    },
+    {
+      "id": "comfort-systems",
+      "title": "Comfort, design conditions and air-conditioning processes",
+      "goal": "You can set inside and outside design conditions and lay out summer, winter, evaporative and all-year systems on the psychrometric chart.",
+      "chapters": [
+        "ch-29",
+        "ch-30",
+        "ch-31"
+      ],
+      "solve": [
+        "Supply air flow and coil load for a room with outdoor air for ventilation",
+        "When evaporative cooling can replace refrigeration, and when it cannot"
+      ],
+      "checkpoint": "For a room with 20 kW sensible and 5 kW latent load, choose a supply state, find the supply air flow, and draw the full process with 25 % outdoor air on the chart.",
+      "also": [
+        {
+          "label": "HVAC Mastery · Thermal comfort and design conditions",
+          "url": "#/hvac/hvac-mastery/ch-20"
+        },
+        {
+          "label": "HVAC Mastery · Applied psychrometrics",
+          "url": "#/hvac/hvac-mastery/ch-25"
+        }
+      ]
+    },
+    {
+      "id": "loads",
+      "title": "Cooling and heating loads",
+      "goal": "You can estimate every part of a building's cooling and heating load: sun, glass, walls and roof, ventilation, infiltration, people, lights and equipment.",
+      "chapters": [
+        "ch-32",
+        "ch-33",
+        "ch-34",
+        "ch-35"
+      ],
+      "solve": [
+        "Solar radiation on a wall at a given place, date and hour",
+        "Heat gain through a shaded window",
+        "Peak cooling load and required plant capacity for a small office"
+      ],
+      "checkpoint": "For one sunlit office room you know well, list every load component, estimate each with a stated assumption, add them up, and say which one you would attack first to cut the load.",
+      "also": [
+        {
+          "label": "HVAC Mastery · Ventilation and indoor air quality",
+          "url": "#/hvac/hvac-mastery/ch-21"
+        },
+        {
+          "label": "HVAC Mastery · Solar radiation and heat gain through glass",
+          "url": "#/hvac/hvac-mastery/ch-22"
+        },
+        {
+          "label": "HVAC Mastery · Heat flow through walls and roofs",
+          "url": "#/hvac/hvac-mastery/ch-23"
+        },
+        {
+          "label": "HVAC Mastery · Cooling and heating load calculation",
+          "url": "#/hvac/hvac-mastery/ch-24"
+        }
+      ]
+    },
+    {
+      "id": "systems-air",
+      "title": "Systems, ducts, air distribution and ventilation",
+      "goal": "You can choose an air-conditioning system, size its ducts, pick its outlets and judge when ventilation alone will do.",
+      "chapters": [
+        "ch-36",
+        "ch-37",
+        "ch-38",
+        "ch-39",
+        "ch-40"
+      ],
+      "solve": [
+        "Constant volume or VAV for a building with uneven zone loads",
+        "Duct sizes by equal friction and the fan pressure for the index run",
+        "Throw of a supply jet and the ADPI of a room"
+      ],
+      "checkpoint": "Draw a supply duct for five outlets, size it by the equal friction method, find the index run and the fan total pressure, and say how you would balance the other branches.",
+      "also": [
+        {
+          "label": "HVAC Mastery · Air-conditioning systems",
+          "url": "#/hvac/hvac-mastery/ch-26"
+        },
+        {
+          "label": "HVAC Mastery · Fans and fan laws",
+          "url": "#/hvac/hvac-mastery/ch-28"
+        },
+        {
+          "label": "HVAC Mastery · Duct design",
+          "url": "#/hvac/hvac-mastery/ch-29"
+        },
+        {
+          "label": "HVAC Mastery · Room air distribution",
+          "url": "#/hvac/hvac-mastery/ch-30"
+        }
+      ]
     }
   ],
   "paper": "For every lesson, write the one idea you would teach a friend in three lines at the top of a fresh page, then the lesson's questions solved underneath."

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "air-distribution",
+    "kind": "compare",
+    "title": "Purpose of air distribution",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Purpose of air distribution\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"27\" font-weight=\"700\" text-anchor=\"middle\">Air distribution</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">comfort in the occupied zone</text></g></svg>",
+    "back": "Spread conditioned air so that temperature and velocity are uniform in the occupied zone.",
+    "stars": 3
+  },
+  {
+    "id": "throw-drop",
+    "kind": "compare",
+    "title": "Throw and drop",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Throw and drop\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Throw · drop</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">jet terms</text></g></svg>",
+    "back": "Throw is how far the jet travels to a terminal velocity; drop is how far it falls.",
+    "stars": 3
+  },
+  {
+    "id": "jet-decay",
+    "kind": "compare",
+    "title": "Free circular jet",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Free circular jet\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"31\" font-weight=\"700\" text-anchor=\"middle\">Velocity ∝ 1/x</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">circular jet</text></g></svg>",
+    "back": "Centreline velocity falls inversely with distance from the outlet.",
+    "stars": 2
+  },
+  {
+    "id": "coanda",
+    "kind": "compare",
+    "title": "Coanda (surface) effect",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Coanda (surface) effect\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">Coanda effect</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">jet clings to surfaces</text></g></svg>",
+    "back": "A jet near a ceiling or wall attaches to it and throws further.",
+    "stars": 2
+  },
+  {
+    "id": "outlets",
+    "kind": "compare",
+    "title": "Air distribution devices",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Air distribution devices\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Grilles · registers · diffusers</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">supply outlets</text></g></svg>",
+    "back": "Grilles, registers, ceiling and slot diffusers shape the supply jet.",
+    "stars": 3
+  },
+  {
+    "id": "adpi",
+    "kind": "compare",
+    "title": "ADPI",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"ADPI\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">ADPI</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">air diffusion performance index</text></g></svg>",
+    "back": "Percentage of occupied-zone points meeting the effective draft temperature criterion.",
+    "stars": 3
+  },
+  {
+    "id": "displacement",
+    "kind": "compare",
+    "title": "Displacement ventilation",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Displacement ventilation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Displacement flow</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">low velocity, from below</text></g></svg>",
+    "back": "Cool air enters near the floor at low velocity and rises with the heat.",
+    "stars": 2
+  },
+  {
+    "id": "spot",
+    "kind": "compare",
+    "title": "Spot cooling and heating",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Spot cooling and heating\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Spot cooling</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">local jets</text></g></svg>",
+    "back": "Air is directed at a person or workstation instead of the whole space.",
+    "stars": 2
+  }
+]

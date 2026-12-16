@@ -1,0 +1,73 @@
+[
+  {
+    "id": "condenser-role",
+    "kind": "compare",
+    "title": "What a condenser does",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"What a condenser does\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Desuperheat · condense · subcool</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">three zones</text></g></svg>",
+    "back": "Superheated vapour is first desuperheated, then condensed, sometimes subcooled, by rejecting heat to air or water.",
+    "stars": 3
+  },
+  {
+    "id": "condenser-types",
+    "kind": "compare",
+    "title": "Types of condensers",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Types of condensers\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\">Air · water · evaporative</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">by the cooling medium</text></g></svg>",
+    "back": "Condensers are classed as air cooled, water cooled or evaporative.",
+    "stars": 3
+  },
+  {
+    "id": "water-cooled",
+    "kind": "compare",
+    "title": "Water-cooled condensers",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Water-cooled condensers\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\">Shell-and-tube · shell-and-coil · double pipe</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">water-cooled forms</text></g></svg>",
+    "back": "Water in tubes, refrigerant condensing outside them, is the common large-plant layout.",
+    "stars": 2
+  },
+  {
+    "id": "evap-condenser",
+    "kind": "compare",
+    "title": "Evaporative condenser",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Evaporative condenser\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">Spray + air</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">evaporative condenser</text></g></svg>",
+    "back": "Water sprayed over the coil evaporates into the air stream, so condensing approaches the wet-bulb temperature.",
+    "stars": 3
+  },
+  {
+    "id": "hrr",
+    "kind": "formula",
+    "title": "Heat rejection ratio",
+    "tex": "HRR=\\dfrac{Q_c}{Q_e}=1+\\dfrac{W}{Q_e}",
+    "legend": [
+      "Q_c = condenser load",
+      "Q_e = refrigeration capacity"
+    ],
+    "back": "The condenser rejects the cooling load plus the compressor work.",
+    "stars": 3
+  },
+  {
+    "id": "fin-efficiency",
+    "kind": "formula",
+    "title": "Fin efficiency",
+    "tex": "\\eta_f=\\dfrac{Q_{\\text{fin}}}{Q_{\\text{fin at base temp}}}",
+    "legend": [
+      "Q = heat transferred"
+    ],
+    "back": "Real fin heat over the heat if the whole fin were at the base temperature.",
+    "stars": 2
+  },
+  {
+    "id": "non-condensables",
+    "kind": "compare",
+    "title": "Non-condensable gases",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Non-condensable gases\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">Air in the condenser</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">raises the pressure</text></g></svg>",
+    "back": "Air collects at the condenser, raises its pressure and blankets the tubes; purge it out.",
+    "stars": 3
+  },
+  {
+    "id": "optimum-pressure",
+    "kind": "compare",
+    "title": "Optimum condenser pressure",
+    "svg": "<svg viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Optimum condenser pressure\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"14\" y=\"14\" width=\"272\" height=\"132\" rx=\"14\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"150\" y=\"84\" font-size=\"23\" font-weight=\"700\" text-anchor=\"middle\">Lowest running cost</text><text x=\"150\" y=\"116\" font-size=\"14\" text-anchor=\"middle\">compressor vs water cost</text></g></svg>",
+    "back": "Higher pressure saves water or fan cost but costs compressor power; the optimum minimises the total.",
+    "stars": 2
+  }
+]
