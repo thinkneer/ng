@@ -15,7 +15,8 @@
       "They wanted to join relatives in Seemapuri"
     ],
     "answer": "B",
-    "model_answer": "**(b)** Natural disaster destroyed their green fields, forcing them to migrate in search of a living."
+    "model_answer": "**(b)** Natural disaster destroyed their green fields, forcing them to migrate in search of a living.",
+    "hint": "Think of what nature did to their fields in Bangladesh."
   },
   {
     "id": "eng-flamingo-02-q02",
@@ -33,7 +34,8 @@
       "Politicians"
     ],
     "answer": "C",
-    "model_answer": "**(c)** The circle is sahukars, middlemen, policemen, keepers of law, bureaucrats and politicians."
+    "model_answer": "**(c)** The circle is sahukars, middlemen, policemen, keepers of law, bureaucrats and politicians.",
+    "hint": "Six links: moneylenders, traders, three kinds of officials and the people who make laws."
   },
   {
     "id": "eng-flamingo-02-q03",
@@ -50,33 +52,59 @@
         "id": "a",
         "stem": "What is Saheb doing at the club gate, and what does the scene contrast?",
         "marks": 1,
-        "model_answer": "He is watching, from outside, boys of his age playing tennis; the scene contrasts the privileged child's play with the poor child's exclusion.",
-        "scheme": [{ "step": "Watching tennis from outside; contrast of two childhoods", "marks": 1 }]
+        "model_answer": "He is <u>watching two young men play tennis from behind the fence</u>; the scene sets the <mark>rich boy's play against the poor boy's exclusion</mark>.",
+        "scheme": [
+          {
+            "step": "Watching tennis from outside; contrast of two childhoods",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "The tennis shoes Saheb wears are (A) new, bought by his father (B) a discarded pair with a hole (C) borrowed from the club (D) a gift from the author",
         "marks": 1,
-        "options": ["new, bought by his father", "a discarded pair with a hole", "borrowed from the club", "a gift from the author"],
+        "options": [
+          "new, bought by his father",
+          "a discarded pair with a hole",
+          "borrowed from the club",
+          "a gift from the author"
+        ],
         "answer": "B",
         "model_answer": "(B) Someone threw them away because of the hole.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "Why do the shoes not bother Saheb despite the hole?",
         "marks": 1,
         "model_answer": "For a boy who has always walked barefoot, even discarded shoes with a hole are a dream come true.",
-        "scheme": [{ "step": "A barefoot boy values even torn shoes", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "A barefoot boy values even torn shoes",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "Which theme of the chapter does this scene illustrate?",
         "marks": 1,
         "model_answer": "The inequality of childhoods — some children play, others only watch; poverty steals the normal joys of growing up.",
-        "scheme": [{ "step": "Inequality / stolen childhood", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Inequality / stolen childhood",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** He <u>watches tennis from behind the fence</u>: the scene sets <mark>play for the rich against exclusion for the poor</mark>.\n\n**(b)** (B) a discarded pair with a hole.\n\n**(c)** For a boy who has always walked <u>barefoot</u>, even shoes with a hole are <mark>a dream come true</mark>.\n\n**(d)** <u>Stolen childhood</u> and inequality: some children play, others can only watch.\n\n:::tip Your answer must contain\n- watching from outside the fence\n- the right option letter\n- barefoot → a dream come true\n- one theme named\n:::\n\n**Marks are lost for:** saying he plays tennis, or naming a theme with no link to the scene."
   },
   {
     "id": "eng-flamingo-02-q04",
@@ -88,10 +116,16 @@
     "topic": "garbage is gold",
     "stem": "Garbage has a different meaning for the children of Seemapuri and for their parents. Explain. (40–50 words)",
     "hint": "Adults: necessity; children: wonder.",
-    "model_answer": "For the elders of Seemapuri garbage is gold — it provides their daily bread and a roof over their heads, so they value it purely as a means of survival. For the children it is wrapped in wonder: a boy may find a coin or even a ten-rupee note and keeps searching with the hope of finding more.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nFor the elders of Seemapuri, garbage is <u>gold</u>: it gives them their daily bread and a roof over their heads, so it means <u>survival</u>. For the children it is <mark>wrapped in wonder</mark>: a boy may find a rupee, even a ten-rupee note, and keeps searching in hope of more.\n\n:::tip Your answer must contain\n- adults: livelihood, bread and a roof\n- children: wonder, hope of a coin or note\n:::\n\n**Marks are lost for:** describing only one group, or calling garbage gold for the children.",
     "scheme": [
-      { "step": "Adults: gold = livelihood, daily bread, roof", "marks": 1 },
-      { "step": "Children: wonder, hope of finding a coin or note", "marks": 1 }
+      {
+        "step": "Adults: gold = livelihood, daily bread, roof",
+        "marks": 1
+      },
+      {
+        "step": "Children: wonder, hope of finding a coin or note",
+        "marks": 1
+      }
     ]
   },
   {
@@ -104,10 +138,16 @@
     "topic": "Saheb's freedom",
     "stem": "Why does the author say that Saheb is no longer his own master after he starts working at the tea stall? (40–50 words)",
     "hint": "Canister vs bag; wages vs freedom.",
-    "model_answer": "At the tea stall Saheb earns 800 rupees and his meals, but his face has lost its carefree look. The steel canister he now carries belongs to the owner, while the plastic bag he once carried so lightly was his own. Regular work has given him security but taken away the freedom of the ragpicker.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAt the tea stall Saheb earns 800 rupees and all his meals, but his face has <u>lost its carefree look</u>. The plastic bag he carried so lightly was his own; the <mark>steel canister belongs to the tea-stall owner</mark>. A regular wage has bought security at the cost of his freedom.\n\n:::tip Your answer must contain\n- 800 rupees and meals\n- lost carefree look\n- bag his own vs canister the owner's\n- freedom lost\n:::\n\n**Marks are lost for:** praising the job as an improvement without the bag–canister contrast.",
     "scheme": [
-      { "step": "Earns wages and meals but has lost his carefree look", "marks": 1 },
-      { "step": "Canister belongs to the owner, bag was his own — freedom lost", "marks": 1 }
+      {
+        "step": "Earns wages and meals but has lost his carefree look",
+        "marks": 1
+      },
+      {
+        "step": "Canister belongs to the owner, bag was his own — freedom lost",
+        "marks": 1
+      }
     ]
   },
   {
@@ -119,11 +159,17 @@
     "label": "PYQ-style",
     "topic": "hazards",
     "stem": "What hazards do the children working in the glass bangle industry of Firozabad face? (40–50 words)",
-    "hint": "Furnace heat, airless dark cells, eyesight, law ignored.",
-    "model_answer": "The children work beside their parents around glass furnaces at very high temperatures, in dingy cells without air or light, welding and soldering glass. The heat and the glare damage their eyes, and many lose their eyesight before they grow up. Though child labour is banned, about 20,000 children work there illegally.",
+    "hint": "Heat of the furnaces, dark airless cells, eyes used to the dark, a law nobody enforces.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nChildren work beside their parents at glass furnaces of <u>high temperature</u>, in dingy cells without air or light. Their eyes grow more used to the dark than to daylight, so many <mark>lose their eyesight before they become adults</mark>. Such work is <u>illegal for children</u>, yet about 20,000 do it.\n\n:::tip Your answer must contain\n- furnace heat; dark, airless cells\n- loss of eyesight before adulthood\n- illegal, law not enforced; 20,000 children\n:::\n\n**Marks are lost for:** listing hazards with no mention of eyesight, or forgetting that the work is illegal.",
     "scheme": [
-      { "step": "Heat of furnaces; dark, airless cells; glass dust", "marks": 1 },
-      { "step": "Loss of eyesight / blindness; law ignored, 20,000 children", "marks": 1 }
+      {
+        "step": "Furnace heat; dingy cells without air or light",
+        "marks": 1
+      },
+      {
+        "step": "Eyes used to the dark, eyesight lost early; illegal work, about 20,000 children",
+        "marks": 1
+      }
     ]
   },
   {
@@ -136,12 +182,24 @@
     "topic": "vicious circle",
     "stem": "The bangle makers of Firozabad are caught in a vicious circle from which there seems no escape. Describe the forces that keep them trapped and explain why they do not organise themselves. (120–150 words)",
     "hint": "Context → the circle named → fear of police, no leader → caste stigma and destiny → two worlds → Mukesh as hope.",
-    "model_answer": "In Firozabad bangle making is hereditary. Generations have worked around glass furnaces in dark, airless cells, losing their eyesight and gaining nothing — Mukesh's father has not even been able to repair his house or send his sons to school.\n\nThe workers are trapped by what Anees Jung calls a vicious circle. Sahukars lend money and keep them in debt; middlemen buy the bangles cheaply; policemen beat and jail anyone who tries something new; keepers of law and bureaucrats do not enforce the ban on child labour; politicians have no will to change the system. When the young men are asked why they do not form a cooperative, they reply that they would be hauled up by the police for doing something illegal. There is no leader to unite them.\n\nAdded to this is the mental chain of caste and destiny — the grandmother's belief that bangle making is their karam. Only Mukesh's dream of a garage breaks the circle.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nIn Firozabad bangle making is hereditary. Generations have worked around glass furnaces in dark, airless cells, losing their eyesight and gaining nothing — his father has not even been able to rebuild their house or send his sons to school.\n\nThe workers are trapped by what Anees Jung calls a <u>vicious circle</u>. Sahukars lend money and keep them in debt; middlemen buy the bangles cheaply; policemen beat and jail anyone who tries something new; keepers of law and bureaucrats do not enforce the ban on child labour; politicians have no will to change the system. When the young men are asked why they do not form a cooperative, they reply that they would be <mark>hauled up by the police for doing something illegal</mark>. There is no leader to unite them.\n\nAdded to this is the mental chain of caste and destiny — the grandmother's belief that bangle making is their karam. Only Mukesh's dream of a garage breaks the circle.\n\n:::tip Your answer must contain\n- hereditary trade and the family's poverty\n- all six links of the circle\n- fear of the police, no leader\n- caste stigma and belief in karam\n- Mukesh's dream as the one crack\n:::\n\n**Marks are lost for:** naming only 'middlemen', or no reason why there is no cooperative.",
     "scheme": [
-      { "step": "Context: hereditary trade, furnaces, poverty of Mukesh's family", "marks": 1 },
-      { "step": "The circle named and explained: sahukars, middlemen, police, law-keepers, bureaucrats, politicians", "marks": 2 },
-      { "step": "Why no cooperative: fear of police, no leader; caste stigma and belief in destiny", "marks": 1 },
-      { "step": "Conclusion (Mukesh's dream / two worlds); expression and length", "marks": 1 }
+      {
+        "step": "Context: hereditary trade, furnaces, poverty of Mukesh's family",
+        "marks": 1
+      },
+      {
+        "step": "The circle named and explained: sahukars, middlemen, police, law-keepers, bureaucrats, politicians",
+        "marks": 2
+      },
+      {
+        "step": "Why no cooperative: fear of police, no leader; caste stigma and belief in destiny",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion (Mukesh's dream / two worlds); expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -154,12 +212,562 @@
     "topic": "title and theme",
     "stem": "Justify the title 'Lost Spring' with reference to the lives of Saheb and Mukesh. (120–150 words)",
     "hint": "Spring = childhood → Saheb (garbage, no school, tea stall) → Mukesh and Firozabad children (furnaces, eyesight, destiny) → what steals it → hope.",
-    "model_answer": "Spring is the season of growth, freshness and promise; in human life it is childhood. Anees Jung's title says that for millions of poor children this spring is lost before it blooms, and her two stories prove it.\n\nSaheb should be in school, but there is none in Seemapuri; he spends his mornings scrounging in garbage dumps, barefoot, and his family's whole existence depends on what he finds. When he finally gets a job at a tea stall, even the little freedom of the ragpicker is taken away — he becomes a servant carrying another man's canister.\n\nMukesh and the twenty thousand children of Firozabad lose their spring at the glass furnaces, in dark cells where they lose their eyesight and their dreams. Poverty, hereditary caste, the belief in destiny and a circle of exploiters steal their childhood as surely as storms stole Saheb's fields.\n\nThe title mourns these stolen springs, while Mukesh's small dream keeps a seed of hope alive.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nSpring is the season of growth, freshness and promise; in human life it is <u>childhood</u>. Anees Jung's title says that for millions of poor children <mark>this spring is lost before it blooms</mark>, and her two stories prove it.\n\nSaheb should be in school, but there is none in Seemapuri; he spends his mornings scrounging in garbage dumps, barefoot, and his family's whole existence depends on what he finds. When he finally gets a job at a tea stall, even the little freedom of the ragpicker is taken away — he becomes a servant carrying another man's canister.\n\nMukesh and the twenty thousand children of Firozabad lose their spring at the glass furnaces, in dark cells where they lose their eyesight and their dreams. Poverty, hereditary caste, the belief in destiny and a circle of exploiters steal their childhood as surely as storms stole Saheb's fields.\n\nThe title mourns these stolen springs, while Mukesh's small dream keeps a seed of hope alive.\n\n:::tip Your answer must contain\n- spring = childhood, growth, hope\n- Saheb's loss: school, play, freedom\n- Mukesh and the children of Firozabad: furnaces, eyesight\n- what steals the spring\n- a closing note of hope\n:::\n\n**Marks are lost for:** retelling both stories without ever saying what 'spring' means.",
     "scheme": [
-      { "step": "Meaning of 'spring' = childhood, growth, hope", "marks": 1 },
-      { "step": "Saheb: garbage, no school, barefoot, tea stall takes freedom", "marks": 1.5 },
-      { "step": "Mukesh/Firozabad: furnaces, eyesight, destiny, exploitation", "marks": 1.5 },
-      { "step": "Conclusion: title justified, note of hope; expression and length", "marks": 1 }
+      {
+        "step": "Meaning of 'spring' = childhood, growth, hope",
+        "marks": 1
+      },
+      {
+        "step": "Saheb: garbage, no school, barefoot, tea stall takes freedom",
+        "marks": 1.5
+      },
+      {
+        "step": "Mukesh/Firozabad: furnaces, eyesight, destiny, exploitation",
+        "marks": 1.5
+      },
+      {
+        "step": "Conclusion: title justified, note of hope; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-flamingo-02-q09",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "literary device",
+    "stem": "Saheb's full name means \"lord of the universe\", yet he is a barefoot ragpicker. The device at work is",
+    "options": [
+      "simile",
+      "irony",
+      "alliteration",
+      "personification"
+    ],
+    "answer": "B",
+    "hint": "Compare the name with the boy's life.",
+    "model_answer": "**(b)** The grand name is the opposite of his reality: that gap is irony.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q10",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "literary device",
+    "stem": "\"Her hands move like the tongs of a machine\" describes Savita with a",
+    "options": [
+      "metaphor",
+      "hyperbole",
+      "simile",
+      "paradox"
+    ],
+    "answer": "C",
+    "hint": "Look for the comparing word.",
+    "model_answer": "**(c)** The comparison uses *like*, so it is a simile; it shows work done without thought or joy.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q11",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Seemapuri",
+    "stem": "Seemapuri is on the edge of Delhi \"yet miles away from it\". The phrase means it is",
+    "options": [
+      "far from Delhi by road",
+      "close in distance but far apart in living conditions",
+      "outside the map of Delhi",
+      "a place no one can reach"
+    ],
+    "answer": "B",
+    "hint": "The book adds the word *metaphorically*.",
+    "model_answer": "**(b)** It is near Delhi, but without sewage, drainage or water it lives in another world.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q12",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Seemapuri",
+    "stem": "Why do the women of Seemapuri prefer it to their green fields at home?",
+    "options": [
+      "The city has better schools",
+      "They can feed their families and sleep without hunger",
+      "They own the land they live on",
+      "Their relatives have government jobs"
+    ],
+    "answer": "B",
+    "hint": "What did the fields fail to give them?",
+    "model_answer": "**(b)** The fields gave no grain; here they can go to bed without an aching stomach.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q13",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Seemapuri",
+    "stem": "For the squatters of Seemapuri, ration cards matter because they",
+    "options": [
+      "give them ownership of their huts",
+      "get their names on voters' lists and let them buy grain",
+      "let their children enter school free",
+      "stop the police from moving them"
+    ],
+    "answer": "B",
+    "hint": "Food comes before identity.",
+    "model_answer": "**(b)** Ration cards put their names on voters' lists and let them buy grain; food matters more than an identity.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q14",
+    "chapter": "flamingo-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Mukesh",
+    "stem": "Asked whether he dreams of flying a plane, Mukesh falls silent and says no. This shows that",
+    "options": [
+      "he is afraid of heights",
+      "his dreams are shaped by what he sees around him",
+      "he has given up all dreams",
+      "he wants to be a pilot in secret"
+    ],
+    "answer": "B",
+    "hint": "\"Few airplanes fly over Firozabad.\"",
+    "model_answer": "**(b)** He dreams of the cars he sees on his streets; a plane lies outside the world he knows.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q15",
+    "chapter": "flamingo-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the author describes Seemapuri: a settlement of Bangladeshi squatters on the edge of Delhi, mud homes with tin and tarpaulin roofs and no sewage or running water, 10,000 ragpickers who hold ration cards but no permits, and women who say they would rather live here than in fields that gave no grain. Answer the questions that follow.",
+    "hint": "Distance vs condition; food before identity; tents that move with the food.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does the author mean by calling Seemapuri close to Delhi yet miles away from it?",
+        "marks": 1,
+        "model_answer": "Near in distance, but <u>far apart in living conditions</u>: no sewage, drainage or water.",
+        "scheme": [
+          {
+            "step": "Near in distance, far in conditions",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "When did the squatters come to Seemapuri? (A) 1947 (B) 1965 (C) 1971 (D) 1991",
+        "marks": 1,
+        "model_answer": "(C) 1971.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "1947",
+          "1965",
+          "1971",
+          "1991"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "c",
+        "stem": "Why are ration cards more important to them than an identity?",
+        "marks": 1,
+        "model_answer": "They put their names on voters' lists and <mark>let them buy grain</mark>; food decides survival.",
+        "scheme": [
+          {
+            "step": "Voters' lists and grain; food before identity",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What do the words 'transit homes' tell you about their lives?",
+        "marks": 1,
+        "model_answer": "Their tents are <u>temporary</u>; they move wherever they can find food.",
+        "scheme": [
+          {
+            "step": "Temporary homes; they move to where food is",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** Near in distance but <u>far apart in living conditions</u>: no sewage, drainage or running water.\n\n**(b)** (C) 1971.\n\n**(c)** Ration cards put their names on voters' lists and <mark>let them buy grain</mark>; food matters more than an identity.\n\n**(d)** Their homes are <u>temporary</u>: they pitch tents wherever they can find food.\n\n:::tip Your answer must contain\n- near vs far in conditions\n- the right option letter\n- voters' lists and grain\n- temporary homes that follow food\n:::\n\n**Marks are lost for:** reading 'miles away' as real distance, or copying the whole description for (d).",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q16",
+    "chapter": "flamingo-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Mukesh takes the author to his half-built home: a frail young woman cooks spinach on a firewood stove, smiles through smoke-filled eyes and draws her veil when the older man enters; the father, first a tailor and then a bangle maker, has not been able to rebuild the house or send his sons to school. Answer the questions that follow.",
+    "hint": "Who the young woman is, the custom she follows, and what the father did and did not achieve.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Who is the young woman, and why does she already command respect?",
+        "marks": 1,
+        "model_answer": "Mukesh's <u>elder brother's wife</u>; as the <mark>bahu</mark> she runs the house for three men.",
+        "scheme": [
+          {
+            "step": "Brother's wife; respected as the bahu in charge",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What custom does she follow when the older man enters? (A) she leaves the house (B) she veils her face (C) she serves him first (D) she stops cooking",
+        "marks": 1,
+        "model_answer": "(B) she veils her face.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "she leaves the house",
+          "she veils her face",
+          "she serves him first",
+          "she stops cooking"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "c",
+        "stem": "What has the father achieved after years of hard labour?",
+        "marks": 1,
+        "model_answer": "Nothing beyond <u>teaching his sons bangle making</u>; no new house, no school.",
+        "scheme": [
+          {
+            "step": "Only taught the sons bangle making",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What does Mukesh's pride in his 'house being rebuilt' show about him?",
+        "marks": 1,
+        "model_answer": "He is <u>hopeful and proud</u>: he sees promise where others see a shack.",
+        "scheme": [
+          {
+            "step": "Hope / pride, linked to the shack",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** Mukesh's <u>elder brother's wife</u>; as the <mark>bahu</mark> she is in charge of three men, though hardly older than Mukesh.\n\n**(b)** (B) she veils her face.\n\n**(c)** Only <u>teaching his sons the art of bangle making</u>; he could not rebuild the house or school them.\n\n**(d)** He is <u>hopeful and proud</u>: he sees promise in a half-built shack.\n\n:::tip Your answer must contain\n- brother's wife, the bahu\n- the right option letter\n- only the craft passed on\n- one quality of Mukesh\n:::\n\n**Marks are lost for:** calling her Mukesh's sister or mother, or giving a quality without the shack.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q17",
+    "chapter": "flamingo-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the author watches Savita, a young girl in a drab pink dress, soldering glass beside an old woman. The author wonders whether Savita knows what bangles mean, imagines her one day as a bride, and turns to the old woman, who still wears bangles but has never had one full meal. Answer the questions that follow.",
+    "hint": "Machine-like work; the wedding day; the hunger; the contrast in the last image.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does comparing Savita's hands to a machine's tongs suggest?",
+        "marks": 1,
+        "model_answer": "Her work is <u>mechanical</u>, done without thought or joy, like a machine part.",
+        "scheme": [
+          {
+            "step": "Mechanical, joyless work",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "When will Savita understand what bangles mean?",
+        "marks": 1,
+        "model_answer": "On her <u>wedding day</u>, with henna on her hands and red bangles on her wrists.",
+        "scheme": [
+          {
+            "step": "On her wedding day",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The old woman has never enjoyed (A) a new sari (B) one full meal (C) a pair of shoes (D) a day of rest",
+        "marks": 1,
+        "model_answer": "(B) one full meal.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a new sari",
+          "one full meal",
+          "a pair of shoes",
+          "a day of rest"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "What does 'bangles on her wrist, but no light in her eyes' show?",
+        "marks": 1,
+        "model_answer": "A <mark>contrast</mark>: she wears the sign of a happy marriage but has known <u>no joy</u>.",
+        "scheme": [
+          {
+            "step": "Contrast of the symbol and her joyless life",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** Her work is <u>mechanical</u>: done without thought or joy, like a machine part.\n\n**(b)** On her <u>wedding day</u>, when red bangles are rolled onto her wrists.\n\n**(c)** (B) one full meal.\n\n**(d)** A <mark>contrast</mark>: the symbol of a happy marriage on a woman who has known <u>no joy</u>.\n\n:::tip Your answer must contain\n- mechanical, joyless work\n- the wedding day\n- the right option letter\n- the contrast named and explained\n:::\n\n**Marks are lost for:** naming the device in (d) without saying what it shows.",
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q18",
+    "chapter": "flamingo-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "empty promises",
+    "stem": "Would you agree that promises made to poor children are rarely kept? Answer with reference to the author's promise to Saheb. (40–50 words)",
+    "hint": "Said half-joking; Saheb believed it; why the comfortable promise easily.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nYes. The author says <u>half-jokingly</u> that she will start a school, and Saheb returns days later asking if it is ready. She is embarrassed, because <mark>the promise was never meant</mark>. Such promises cost the speaker nothing, so they abound in the bleak world of the poor.\n\n:::tip Your answer must contain\n- the half-joking promise and Saheb's return\n- why such promises are made and broken\n:::\n\n**Marks are lost for:** agreeing without the incident from the text.",
+    "scheme": [
+      {
+        "step": "The incident: promise of a school, Saheb asks if it is ready",
+        "marks": 1
+      },
+      {
+        "step": "Why: never meant, costs the speaker nothing; common in the lives of the poor",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q19",
+    "chapter": "flamingo-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "migration",
+    "stem": "What could be some reasons for people migrating from villages to cities? Refer to Saheb's family. (40–50 words)",
+    "hint": "Push from the village, pull of the city.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nPeople leave villages when <u>floods, storms or failed crops</u> destroy their living, as storms swept away the fields and homes of Saheb's family in Dhaka. Cities pull them with the <mark>hope of work and food</mark>, even if the work is ragpicking and home is a tarpaulin hut.\n\n:::tip Your answer must contain\n- a push from the village with Saheb's example\n- the pull of the city: work and food\n:::\n\n**Marks are lost for:** general reasons with no link to Saheb's family.",
+    "scheme": [
+      {
+        "step": "Push: disaster, loss of land or crops (Saheb's family)",
+        "marks": 1
+      },
+      {
+        "step": "Pull: hope of work and food in the city",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q20",
+    "chapter": "flamingo-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Mukesh",
+    "stem": "How is Mukesh's attitude to his situation different from that of his family? (40–50 words)",
+    "hint": "Family: karam and acceptance; Mukesh: a plan of his own.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHis family accepts bangle making as their <u>karam</u>, a god-given lineage that cannot be broken. Mukesh <mark>insists on being his own master</mark>: he wants to be a motor mechanic and will walk to a distant garage to learn. Where they accept the burden, he dares to dream.\n\n:::tip Your answer must contain\n- the family's belief in karam\n- Mukesh's dream and his will to act on it\n:::\n\n**Marks are lost for:** describing Mukesh alone, with no contrast to the family.",
+    "scheme": [
+      {
+        "step": "Family: accept destiny, a god-given lineage",
+        "marks": 1
+      },
+      {
+        "step": "Mukesh: own master, motor mechanic, will walk to the garage",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q21",
+    "chapter": "flamingo-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "eyesight",
+    "stem": "Why do so many bangle makers of Firozabad lose their eyesight? (40–50 words)",
+    "hint": "The dark huts and the glass dust.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThey spend their daylight hours in <u>dark hutments</u> lit by flickering oil lamps, so their eyes grow more used to the dark than to the light outside. The dust from <u>polishing glass</u> harms them too; Mukesh's grandfather went blind from it. Many <mark>lose their eyesight before adulthood</mark>.\n\n:::tip Your answer must contain\n- work in the dark, eyes adjusted to it\n- glass dust: the grandfather's blindness\n:::\n\n**Marks are lost for:** blaming only 'the heat' with no reason the book gives.",
+    "scheme": [
+      {
+        "step": "Dark hutments, eyes adjusted to the dark",
+        "marks": 1
+      },
+      {
+        "step": "Glass dust from polishing; grandfather blind; sight lost before adulthood",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q22",
+    "chapter": "flamingo-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Mukesh's dream",
+    "stem": "Explain the significance of the line \"Few airplanes fly over Firozabad\". (40–50 words)",
+    "hint": "What can a boy dream of in a town with no planes overhead?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nWhen asked about flying a plane, Mukesh falls silent and says no. His dreams are <u>shaped by what he sees</u>: cars on the streets of his town, not planes in its sky. The line shows that <mark>poverty narrows even dreams</mark>, though his small, real dream of a garage survives.\n\n:::tip Your answer must contain\n- Mukesh's silence about planes\n- dreams limited by surroundings; the garage dream\n:::\n\n**Marks are lost for:** explaining it as a fact about air traffic.",
+    "scheme": [
+      {
+        "step": "Context: silence when asked about flying a plane",
+        "marks": 1
+      },
+      {
+        "step": "Meaning: poverty and surroundings limit dreams; a realistic dream survives",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q23",
+    "chapter": "flamingo-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "child labour",
+    "stem": "Why should child labour be eliminated, and how? Answer with reference to Lost Spring. (120–150 words)",
+    "hint": "Harm seen in the text → why it must end → law, school and families together.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nLost Spring shows what work does to children. Saheb scrounges in garbage instead of going to school, and at the tea stall he loses even his freedom. In Firozabad about 20,000 children work at hot furnaces in dark cells and <u>lose their eyesight</u> before they grow up.\n\nChild labour must end because it <mark>steals health, schooling and the chance to choose a future</mark>. A child who never learns to read will pass the same burden to his own son, and the circle continues.\n\nThe law already bans it: the <u>Child Labour (Prohibition and Regulation) Act</u>, amended in 2016, forbids employing children under fourteen, and the <u>Right to Education Act</u> promises them free schooling. These laws must be enforced, poor families helped with fair wages and credit, and every community made to notice.\n\n:::tip Your answer must contain\n- the harm shown in the text (both stories)\n- why it must end: health, school, choice\n- the law that exists\n- how: enforcement, schooling, support for families\n:::\n\n**Marks are lost for:** a general essay with no example from the chapter, or 'ways' with no reasons.",
+    "scheme": [
+      {
+        "step": "Harm from the text: Saheb and the children of Firozabad",
+        "marks": 1.5
+      },
+      {
+        "step": "Why it must end: health, education, choice; the circle continues",
+        "marks": 1
+      },
+      {
+        "step": "How: laws enforced (child labour ban, RTE), schooling, help for families",
+        "marks": 1.5
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q24",
+    "chapter": "flamingo-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Mukesh's dream",
+    "stem": "How, in your opinion, can Mukesh realise his dream of becoming a motor mechanic? (120–150 words)",
+    "hint": "His will → what stands in the way → who and what could help.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nMukesh already has the rarest thing in Firozabad: <u>the will to dream</u>. He insists on being his own master and says he will walk to the garage, however far it is.\n\nWhat stands in his way is real. His family sees bangle making as their karam, money is short, and a vicious circle of moneylenders, middlemen and officials keeps the town in the trade. Daring, the author says, is not part of growing up there.\n\nHe can still succeed if his determination meets <mark>help from outside</mark>. A garage owner could take him as an apprentice, a government training institute could teach him the trade, and enforcing the child labour law would free him from the furnace. If his family supports him, his small, practical dream can become the first crack in the circle.\n\n:::tip Your answer must contain\n- his determination, with the walking line\n- what stands in the way\n- practical help: apprenticeship, training, law\n- a hopeful conclusion\n:::\n\n**Marks are lost for:** only 'he should work hard', with no obstacle or no practical step.",
+    "scheme": [
+      {
+        "step": "Mukesh's determination with an example",
+        "marks": 1
+      },
+      {
+        "step": "Obstacles: karam, poverty, the vicious circle",
+        "marks": 1.5
+      },
+      {
+        "step": "Practical ways: apprenticeship, training, law, family support",
+        "marks": 1.5
+      },
+      {
+        "step": "Conclusion; organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-02-q25",
+    "chapter": "flamingo-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "paradox",
+    "stem": "\"The beauty of the glass bangles of Firozabad contrasts with the misery of the people who make them.\" Discuss this paradox with reference to Lost Spring. (120–150 words)",
+    "hint": "Beauty of the bangles → misery of the makers → why → other paradoxes like it.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nFirozabad's bangles are beautiful: spirals of sunny gold, paddy green and royal blue, worn by brides as a sign of <u>suhaag</u> and joy. Yet the people who make them live in <mark>misery</mark>.\n\nFamilies sit in dark hutments beside flickering lamps, welding glass all day; children lose their eyesight, Mukesh's grandfather went blind, and an old woman with bangles on her wrist has never eaten one full meal. Savita makes the sign of a happy marriage without knowing what it means.\n\nThe paradox exists because the makers are caught in poverty, caste and a <u>vicious circle</u> of middlemen and moneylenders who take the profit. It is not unique to Firozabad: miners dig gold they will never wear, and labourers build towers they will never live in. Beauty for the buyer, misery for the maker.\n\n:::tip Your answer must contain\n- the bangles' beauty and meaning\n- the makers' misery, with examples\n- why: poverty, caste, the circle\n- one parallel paradox outside the text\n:::\n\n**Marks are lost for:** describing the bangles only, or misery with no reason why.",
+    "scheme": [
+      {
+        "step": "Beauty and meaning of the bangles",
+        "marks": 1
+      },
+      {
+        "step": "Misery of the makers with examples from the text",
+        "marks": 1.5
+      },
+      {
+        "step": "Reasons: poverty, caste, exploitation; a parallel paradox",
+        "marks": 1.5
+      },
+      {
+        "step": "Organisation, expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
   }
 ]

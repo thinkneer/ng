@@ -32,7 +32,9 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Mukesh's dream:** to be a motor mechanic; will walk to a garage and learn.
 - **Furnace hazards:** high temperature, no air or light, glass dust; children lose eyesight, many go blind.
 - **Child workers in Firozabad:** about 20,000, despite the law.
-- **Mukesh's father:** failing eyesight; a tailor, then a bangle maker; could not school his sons.
+- **Mukesh's father:** a tailor, then a bangle maker; could not rebuild the house or school his sons.
+- **Mukesh's grandfather:** went blind from the dust of polishing bangle glass.
+- **Why eyes fail:** eyes adjusted to dark huts more than to daylight.
 - **Grandmother's belief:** bangle making is their karam / destiny, a god-given lineage.
 - **Savita's bangle work:** young girl soldering glass; does not know bangles symbolise suhaag.
 - **Old woman:** bangles on her wrist, no light in her eyes; never had one full meal.
@@ -40,6 +42,9 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **No cooperative:** fear of being beaten and jailed by the police; no leader.
 - **Two worlds of Firozabad:** family trapped by poverty and caste; the circle of exploiters.
 - **Flash of daring:** Mukesh's dream; few airplanes fly over Firozabad.
+- **Irony in Saheb's name:** 'lord of the universe' for a barefoot ragpicker.
+- **Simile for Savita:** her hands move like the tongs of a machine.
+- **Hyperbole in Seemapuri:** garbage to them is gold.
 
 ## Key formulas
 
