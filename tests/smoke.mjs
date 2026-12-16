@@ -15,7 +15,7 @@ const AS = {
   '12|science': ['/12/science/physics', '/12/science/physics/ch-09', '/12/science/physics/ch-09/read', '/12/science/physics/ch-09/mustknow',
     '/12/science/physics/ch-09/practice', '/12/science/physics/ch-09/paper', '/12/science/physics/ch-09/cards', '/12/science/physics/ch-09/recall',
     '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01', '/plan'],
-  'hvac|general': ['/hvac/hvac-mastery', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice', '/languages/hindi-foundations', '/languages/hindi-foundations/roadmap', '/languages/hindi-foundations/ch-01', '/languages/hindi-foundations/ch-02/practice', '/ai/pursuit-ai', '/ai/pursuit-ai/roadmap', '/ai/pursuit-ai/ch-01', '/ai/pursuit-ai/ch-01/practice', '/ai/pursuit-ai/ch-01/sheets', '/ai/pursuit-ai/ch-01/read'],
+  'hvac|general': ['/hvac/hvac-mastery', '/hvac/ashrae-companion', '/hvac/ashrae-companion/roadmap', '/hvac/ashrae-companion/handbook', '/hvac/ashrae-companion/handbook/ch-01', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice', '/languages/hindi-foundations', '/languages/hindi-foundations/roadmap', '/languages/hindi-foundations/ch-01', '/languages/hindi-foundations/ch-02/practice', '/ai/pursuit-ai', '/ai/pursuit-ai/roadmap', '/ai/pursuit-ai/ch-01', '/ai/pursuit-ai/ch-01/practice', '/ai/pursuit-ai/ch-01/sheets', '/ai/pursuit-ai/ch-01/read'],
 };
 
 const browser = await chromium.launch();

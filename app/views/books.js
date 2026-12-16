@@ -340,26 +340,28 @@ async function confirmRemove(meta) {
 
 /* ---------- a page as printed (figures, tables, equations) ---------- */
 let docCache = null; // { id, doc }
-export async function openPage(meta, n) {
+/** opts (Your Handbook PDF, app/views/handbook.js): doc = an open pdf.js document to show instead of the book's file;
+ *  head = extra HTML for the header (a Notes link); label(n, total) = the page line. */
+export async function openPage(meta, n, opts = {}) {
   const dlg = document.createElement('dialog');
   dlg.className = 'pv';
-  dlg.innerHTML = `<header class="pv__top"><button class="icon-btn" type="button" data-x aria-label="Close">${icon('x')}</button><span class="pv__n tnum" aria-live="polite"></span><span class="row" style="gap:0"><button class="icon-btn" type="button" data-prev aria-label="Previous page">${icon('chevronLeft')}</button><button class="icon-btn" type="button" data-next aria-label="Next page">${icon('chevronRight')}</button><button class="icon-btn" type="button" data-zoom aria-label="Zoom">${icon('expand')}</button></span></header><div class="pv__scroll"><div class="pv__msg t-2">Opening page…</div><canvas hidden></canvas></div>`;
+  dlg.innerHTML = `<header class="pv__top"><button class="icon-btn" type="button" data-x aria-label="Close">${icon('x')}</button><span class="pv__n tnum" aria-live="polite"></span>${opts.head || ''}<span class="row" style="gap:0"><button class="icon-btn" type="button" data-prev aria-label="Previous page">${icon('chevronLeft')}</button><button class="icon-btn" type="button" data-next aria-label="Next page">${icon('chevronRight')}</button><button class="icon-btn" type="button" data-zoom aria-label="Zoom">${icon('expand')}</button></span></header><div class="pv__scroll"><div class="pv__msg t-2">Opening page…</div><canvas hidden></canvas></div>`;
   document.body.appendChild(dlg);
   dlg.showModal();
   const close = () => setTimeout(() => { dlg.close(); dlg.remove(); }, 0); // after this key press has finished, so the reader under it stays open
   dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
   dlg.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } });
   dlg.querySelector('[data-x]').addEventListener('click', close);
+  dlg.querySelectorAll('[data-go]').forEach((x) => x.addEventListener('click', close)); // a link in opts.head leaves the viewer
   const canvas = dlg.querySelector('canvas'), scroller = dlg.querySelector('.pv__scroll'), msg = dlg.querySelector('.pv__msg'), label = dlg.querySelector('.pv__n');
   let zoom = 1, cur = n, task = null;
-  try {
-    const fid = meta.pdf || meta.id;
-    await getDoc(meta);
-  } catch (e) { msg.textContent = navigator.onLine ? 'The original PDF is not on this phone any more.' : 'The page viewer is not saved on this phone yet. Open it once while online.'; return; }
-  const doc = docCache.doc;
+  let doc = opts.doc;
+  if (!doc) {
+    try { doc = await getDoc(meta); } catch (e) { msg.textContent = navigator.onLine ? 'The original PDF is not on this phone any more.' : 'The page viewer is not saved on this phone yet. Open it once while online.'; return; }
+  }
   const show = async (k) => {
     cur = Math.max(1, Math.min(doc.numPages, k));
-    label.textContent = `Page ${cur} of ${doc.numPages}`;
+    label.textContent = opts.label ? opts.label(cur, doc.numPages) : `Page ${cur} of ${doc.numPages}`;
     const page = await doc.getPage(cur);
     const w = scroller.clientWidth - 16, dpr = Math.min(3, window.devicePixelRatio || 1);
     const base = page.getViewport({ scale: 1 });

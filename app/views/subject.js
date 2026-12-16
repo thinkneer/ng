@@ -103,6 +103,7 @@ function toolTiles(cls, stream, sub, deep, examOk) {
   const t = [
     !deep && chs.some((c) => c.items?.formulas) ? tile(routeFor(cls.id, stream.id, sub.id, 'formulas'), 'formula', ielts || /english|hindi|sanskrit|urdu/.test(sub.id) ? 'Key points' : 'Formula sheet', 'All chapters, one page') : '',
     !deep && sub.timeline ? tile(routeFor(cls.id, stream.id, sub.id, 'timeline'), 'clock', 'Big ideas', 'How the ideas grew') : '',
+    sub.handbook ? tile(routeFor(cls.id, stream.id, sub.id, 'handbook'), 'book', 'Your Handbook PDF', 'On this phone, beside the notes') : '',
     sub.stories?.length ? tile(routeFor(cls.id, stream.id, sub.id, 'stories'), 'book', 'True stories', `${sub.stories.length} behind the ideas`) : '',
     !deep && chs.some((c) => c.items?.mustknow) ? tile(routeFor(cls.id, stream.id, sub.id, 'exam-eve'), 'bolt', 'Exam eve', 'Night-before reread') : '',
     examOk ? examTile(cls, stream, sub, tile) : '',

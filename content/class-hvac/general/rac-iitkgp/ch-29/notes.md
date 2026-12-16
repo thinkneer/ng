@@ -185,6 +185,8 @@ Operative temperature (T<sub>op</sub>): This factor is a weighted average of air
 
 where h<sub>r</sub> and h<sub>c</sub> are the radiative and convective heat transfer coefficients and T<sub>amb</sub> is the DBT of air.
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> Thermal comfort and the comfort zones is in Fundamentals Ch 9, <a href="#/hvac/ashrae-companion/ch-09">Thermal Comfort</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 ASHRAE has defined a comfort chart based on the effective and operative temperatures. Figure 29.3 shows the ASHRAE comfort chart with comfort zones for summer and winter conditions. It can be seen from the chart that the comfort zones are bounded by effective temperature lines, a constant RH line of 60% and dew point temperature of 2 °C. The upper and lower limits of humidity (i.e. 60 % RH and 2 °C DPT, respectively) are based on the moisture content related considerations of dry skin, eye irritation, respiratory health and microbial growth. The comfort chart is based on statistical sampling of a large number of occupants with activity levels less than 1.2 met. On the chart, the region where summer and winter comfort zones overlap, people in winter clothing feel slightly warm and people in summer clothing feel slightly cool. Based on the chart ASHARE makes the following recommendations:
 
 Inside design conditions for Winter:
@@ -193,7 +195,7 @@ T<sub>op</sub> between 20.0 to 23.5 °C at a RH of 60% T<sub>op</sub> between 20
 
 Inside design conditions for Summer:
 
-*[Figure 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]*
+*[Figure 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).]*
 
 Table 29.2 shows the recommended comfort conditions for different seasons and clothing suitable at 50 % RH, air velocity of 0.15 m/s and an activity
 
@@ -259,7 +261,7 @@ Similar to summer, it is not economical to design a winter air conditioning for 
 
 Table 29.3 shows the ASHRAE recommended summer design conditions for major Indian cities. In the table DB stands for the design DBT and MWB stands for mean coincident WBT.
 
-*[Table 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]* 
+*[Table 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).]*
 
 ## Questions and answers
 

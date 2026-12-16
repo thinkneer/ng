@@ -106,6 +106,8 @@ In general the building walls may consist of non-homogeneous materials such as h
 
 <figure class="fig eq" id="eq-34-07-01"><img src="content/class-hvac/general/rac-iitkgp/ch-34/eq-34-07-01.png" alt="Equation: q=C(Tw,o −Tw,i) W/m2 (34.10)" loading="lazy"></figure>
 
+<aside class="side-note"><b>ASHRAE Handbook companion:</b> The nonresidential load calculation is in Fundamentals Ch 18, <a href="#/hvac/ashrae-companion/ch-18">Nonresidential Cooling and Heating Load Calculations</a>: our own notes in the Handbook's order, with your Handbook PDF's pages for it beside them.</aside>
+
 The conductance values of common building materials have been measured and are available in tabular form in ASHRAE and other handbooks. Table 34.2 shows thermo-physical properties of some commonly used building materials.
 
 <figure class="fig" id="fig-34-02">
@@ -359,11 +361,11 @@ iii. Inside temperature, T<sub>i</sub>
 
 Tables of ETD and CLTD have been prepared for fixed values of inside and outside temperatures, for different latitudes, orientations and different types of walls and roofs. For example, a typical CLTD table for a roof without suspended ceiling prepared and presented by ASHRAE is shown in Table 34.4:
 
-*[Table 34.4 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]* 
+*[Table 34.4 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).]*
 
 For vertical walls in addition to the other parameters, the orientation of the wall affects the incident solar radiation and hence the CLTD values. For example, Table 34.5 shows the CLTD values for a D-Type (100-mm face brick with 200-mm concrete block and interior finish or 100-mm face brick and 100-mm concrete brick with interior finish) wall with solar time for different orientations:
 
-*[Table 34.5 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons).]* 
+*[Table 34.5 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).]*
 
 The above tables are valid for the following conditions:
 

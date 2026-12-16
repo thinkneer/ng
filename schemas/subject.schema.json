@@ -150,6 +150,17 @@
         "format": "uri"
       }
     },
+    "handbook": {
+      "type": "object",
+      "description": "A companion book that follows a reference handbook chapter by chapter: the admin may add his own copy of that handbook as a PDF, kept on his phone only, and the app matches its chapters to ours by title.",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "edition": { "type": "string" },
+        "chapters": { "type": "integer", "minimum": 1 }
+      }
+    },
     "verbatim": {
       "type": "boolean",
       "description": "A licensed book reproduced as published (e.g. an NPTEL course under CC BY-SA): lessons keep their own length, so the Read-layer length guide is not applied."
