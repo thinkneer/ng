@@ -86,7 +86,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Next lane:** Priority (Class 12 English Core question banks), then Class 10. Class 9 finished on 16 Dec 2026: the hourly Class 9 task is off; the 4-hourly task (Niyaz, 15 Dec) carries on with Priority, Priority 2, then Class 10 (the 2-hourly task stays off, as Niyaz's later 4-hourly request replaced it). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
+**Next lane:** Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
 
@@ -159,20 +159,57 @@ Details per subject in `status/class-9/<subject>.md` and `status/class-9/roadmap
 - [x] hindi ch-12
 - [x] latest-rules leftovers (audit 15 Dec 2026): recipes (`book.json`) for science ch-07, ch-08, ch-09, ch-11 and english prose-08, poem-07; 1–3 timeline events for science ch-11 (none yet). Videos for Science chapters come from each run's backfill step.
 
-## Class 10 (lane C): every subject
-Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`.
-- [ ] science setup + ch-01 (then one chapter per run in book order; split into items when reached)
-- [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
-- [ ] social-science setup + every chapter, one per run (split into items when reached)
-- [ ] english setup (First Flight + Footprints without Feet) + every text, one per run
-- [ ] hindi setup + every chapter, one per run
+## Books on Drive (inventory, 16 Dec 2026)
+_Niyaz added every NCERT book for Classes 10–12 to Drive on 16 Dec 2026: "our focus is to get best notes till class 12th of the available books on drive and as discussed earlier medical focus science notes". The lanes below are built from these books. Folder names on Drive do not always match the book: always go by the file code._
+| Class | Book (file code) | Chapters on Drive | Notes |
+|---|---|---|---|
+| 10 | Science (jesc1) | 101–113 | |
+| 10 | Mathematics (jemh1) | 101–114 | on the site; pass + recipes |
+| 10 | First Flight (jeff1), Footprints without Feet (jefp1) | 101–109 each | Words and Expressions 2 (jewe2) is a workbook: not in the queue |
+| 10 | Kshitij 2 (jhks1), Kritika 2 (jhkr1) = Hindi Course A | 101–112, 101–103 | |
+| 10 | Sparsh 2 (jhsp1), Sanchayan 2 (jhsy1) = Hindi Course B | 101–114, 101–103 | |
+| 10 | History (jess1), Geography (jess2), Political Science (jess3), Economics (jess4) | 101–107, 201–205, 301–305, 401–405 | Geography 206–207 missing: fetch from ncert.nic.in. History has 7 files: check against the current 5-chapter book before setup |
+| 11 | Physics I/II (keph1, keph2), Chemistry I/II (kech1, kech2), Biology (kebo1), Mathematics (kemh1) | 7+7, 6+3, 19, 14 | |
+| 11 | Hornbill (kehb1), Snapshots (kesp1) | 12, 5 | English Core. Woven Words (keww1, elective) not in the queue |
+| 11 | Aroh 1 (khar1), Vitan 1 (khvt1) | 16, 5 | Hindi Core. Antra 1 / Antral 1 (khat1, khan1, elective) not in the queue |
+| 12 | Physics I (leph1), Chemistry I/II, Biology, Mathematics I/II | 8, 5+5, 13, 6+7 | **Physics Part II folder is empty**: fetch leph2xx from ncert.nic.in (Root YE bundle, see lessons) |
+| 12 | Flamingo (lefl1), Vistas (levt1) | 13, 6 | English Core. Kaleidoscope (lekl1, elective) not in the queue |
+| 12 | Aroh 2 (lhar1), Vitan 2 (lhvt1) | 15, 3 | Hindi Core. Antra 2 / Antral 2 (elective) not in the queue |
+_Defaults applied on 16 Dec 2026 while Niyaz answers the open questions in the thread "Plan NCERT notes from all Drive books" (Class 11 Maths kept, Hindi Core only, English Core only, Class 10 Hindi both courses with A first, the order below, book-name pages as chapter 0). If he changes one, this section and the lanes change with it._
 
-## Class 11 (lane D): Science stream only
-- [ ] physics setup + every chapter, one per run (book order)
-- [ ] chemistry setup + every chapter, one per run
-- [ ] maths setup + every chapter, one per run
-- [ ] biology setup + every chapter, one per run
-- [ ] english-core setup + every text, one per run
+## Book-name pages (Niyaz, 16 Dec 2026)
+_Niyaz: "for each english or hindi book write a short introduction on book name itself; we can't ignore the beautiful names ncert has given to books."_
+- Every English and Hindi book gets an **About the book** chapter at the front of its first unit: id `about-<book>` (e.g. `about-first-flight`, `about-kshitij`), `number: 0`, title "About the book: <Name>" (Hindi books in Hindi: "पुस्तक के बारे में: क्षितिज").
+- **What it holds** (notes.md, 600–1 200 words, in the book's language): what the name means, literally and as an image (Flamingo: a bird that flies far and stands on one leg; Kshitij: the horizon, where earth meets sky and which moves as you walk towards it; Kaveri and Ganga: rivers that carry and feed); why the name fits this book; one short paragraph per unit or text on how it connects to the name; one discovery-style side note if the word has a story (etymology, the real bird, the river); our own small SVG where a picture helps (a horizon line, a flamingo's flight). Ends with an `ng-explain` ("in three lines, why is this book called …?") and a `:::tip How to use the title in an answer` (theme answers, article openings). Our own words; **no claim about why NCERT chose the name unless NCERT's own foreword says so** (read the prelims `…ps` file: quote at most a few words, credited); otherwise say "the name suggests …".
+- Also: 4–6 `[[…]]` dictionary links (the name itself gets an entry, kind `word`, with a sense for the book), `mustknow.md` (six headings, short: the name's meaning, the unit links), `cards.json` 8 cards (the name + one per unit or text), `questions.json` about 8 questions (MCQ and 2–3-mark theme questions linking texts to the title, answer-script answers), `formulas.md` a one-line facts section. No recipe or videos needed.
+- A book-name page is one queue item and is done **before the book's first text**. Books already on the site get theirs as backfill items in the Class 10 lane (Class 9 Kaveri and Ganga, Class 12 Flamingo and Vistas).
+
+## Class 10 (lane C): every subject
+Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
+- [ ] about-kaveri (Class 9 English, book-name page, backfill)
+- [ ] about-ganga (Class 9 Hindi, book-name page, backfill)
+- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
+- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
+- [ ] science setup + ch-01 (then one chapter per run in book order, ch-01 … ch-13; split into items when reached)
+- [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
+- [ ] english setup + about-first-flight, then First Flight texts in book order, one per run
+- [ ] english about-footprints-without-feet, then Footprints without Feet texts, one per run
+- [ ] hindi setup (Course A and Course B as two books in one subject, or two subjects if the app needs it: decide at setup and write it in the status file) + about-kshitij, then Kshitij chapters, one per run
+- [ ] hindi about-kritika, then Kritika chapters
+- [ ] hindi about-sparsh, then Sparsh chapters
+- [ ] hindi about-sanchayan, then Sanchayan chapters
+- [ ] social-science setup + every chapter, one per run (History, Geography, Political Science, Economics; split into items when reached)
+
+## Class 11 (lane D): Science stream (Biology, Chemistry, Physics first; then Maths, English Core, Hindi Core)
+School year: provisional pattern. Science written for a future doctor, silently (status/ncert-lessons.md).
+- [ ] biology setup + every chapter, one per run (kebo1, 19 chapters)
+- [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
+- [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
+- [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
+- [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
+- [ ] english-core about-snapshots, then Snapshots texts
+- [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
+- [ ] hindi-core about-vitan, then Vitan chapters
 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
@@ -227,6 +264,8 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] biology ch-12
 - [ ] biology ch-13
 - [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
+- [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
+- [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
 
 ## Ideas for the Site chat
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.

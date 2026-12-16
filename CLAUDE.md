@@ -76,6 +76,7 @@ The phone is for reading, recall, checking and planning; **paper is where studen
   - *Diagram and memory* (Biology, Geography, inorganic/organic Chemistry): our own labelled SVG with parts, NCERT lines and tables, mnemonics, processes as `ng-steps`.
   - *Text and argument* (History, Political Science, Economics theory, Business Studies, Sociology and similar): value points in examiner order, timelines, `ng-compare`, source- and case-based questions, map work, word limits.
   - *Languages* (English, Hindi, …): format / content / expression, value points, character, event and theme cards, writing-skill formats; never the text itself.
+  - *Book names* (Niyaz, 16 Dec 2026): every English and Hindi textbook gets an **About the book** chapter 0 (`about-<book>`) on what its name means and how each text connects to it, in our own words; rules in `status/ncert-queue.md` → *Book-name pages*.
   - *Internal marks* (practicals 30 or 20, internal assessment 20) as the subject's `internal_note` says: experiments, observation tables, record work, projects, viva, map files, ASL.
 
 ## 3. Where things live
