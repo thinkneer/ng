@@ -114,6 +114,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · English Core flamingo-04 bank: old notes had **plot-order slips** (silver spoons and the sheriff moved to the wrong scene, Christmas Day for Christmas Eve): check *who says what, when* scene by scene, since extract cases test exactly that.
+- The book's *Working with words* task on the peddler's labels (ragamuffin, captain, wretch) makes a strong `ng-fill` and a 2-marker: label → who uses it → attitude.
+- *Talking about the text* topics (loneliness, a kind act that changed someone, is sympathy justified) are ready 2- and 5-markers; a diary of the kind character on the last night works as the third 5-marker.
+- Old card backs ran 160–190 characters and showed 6–7 lines: one ~90-character line each clears every WARN.
 - 2026-12-16 · English Core flamingo-03 bank: an old memoir chapter had **five small slips** (days vs that night, where he camped, 'daily' vs five days a week): read the whole PDF once against our notes line by line before writing questions; it takes ten minutes and finds them.
 - The book's *Thinking about language* task (rewrite as an observer) is a ready 2-marker: first person shows the inner plan and panic, an observer only the thrashing.
 - A memoir's devices sit in the drowning passage (cork, ninety feet, curtain of life, repetition, Mr Terror): a five-row device fill plus Must-know lines covers the 1-mark items.
