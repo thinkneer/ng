@@ -170,12 +170,12 @@ _Niyaz added every NCERT book for Classes 10–12 to Drive on 16 Dec 2026: "our 
 | 10 | Sparsh 2 (jhsp1), Sanchayan 2 (jhsy1) = Hindi Course B | 101–114, 101–103 | |
 | 10 | History (jess1), Geography (jess2), Political Science (jess3), Economics (jess4) | 101–107, 201–205, 301–305, 401–405 | Geography 206–207 missing: fetch from ncert.nic.in. History has 7 files: check against the current 5-chapter book before setup |
 | 11 | Physics I/II (keph1, keph2), Chemistry I/II (kech1, kech2), Biology (kebo1), Mathematics (kemh1) | 7+7, 6+3, 19, 14 | |
-| 11 | Hornbill (kehb1), Snapshots (kesp1) | 12, 5 | English Core. Woven Words (keww1, elective) not in the queue |
-| 11 | Aroh 1 (khar1), Vitan 1 (khvt1) | 16, 5 | Hindi Core. Antra 1 / Antral 1 (khat1, khan1, elective) not in the queue |
+| 11 | Hornbill (kehb1), Snapshots (kesp1) | 12, 5 | English Core. Woven Words (keww1) = English Elective: in the queue |
+| 11 | Aroh 1 (khar1), Vitan 1 (khvt1) | 16, 5 | Hindi Core. Antra 1 / Antral 1 (khat1, khan1) = Hindi Elective: in the queue |
 | 12 | Physics I (leph1), Chemistry I/II, Biology, Mathematics I/II | 8, 5+5, 13, 6+7 | **Physics Part II folder is empty**: fetch leph2xx from ncert.nic.in (Root YE bundle, see lessons) |
-| 12 | Flamingo (lefl1), Vistas (levt1) | 13, 6 | English Core. Kaleidoscope (lekl1, elective) not in the queue |
-| 12 | Aroh 2 (lhar1), Vitan 2 (lhvt1) | 15, 3 | Hindi Core. Antra 2 / Antral 2 (elective) not in the queue |
-_Defaults applied on 16 Dec 2026 while Niyaz answers the open questions in the thread "Plan NCERT notes from all Drive books" (Class 11 Maths kept, Hindi Core only, English Core only, Class 10 Hindi both courses with A first, the order below, book-name pages as chapter 0). If he changes one, this section and the lanes change with it._
+| 12 | Flamingo (lefl1), Vistas (levt1) | 13, 6 | English Core. Kaleidoscope (lekl1) = English Elective: in the queue |
+| 12 | Aroh 2 (lhar1), Vitan 2 (lhvt1) | 15, 3 | Hindi Core. Antra 2 / Antral 2 (lhat1, lhan1) = Hindi Elective: in the queue |
+_Niyaz's answers, 16 Dec 2026: Class 11 Maths kept (after Physics); **every Hindi and English book on Drive** for Classes 11–12, Core and Elective (Elective subjects `english-elective` and `hindi-elective`, after the Core ones); Class 10 Hindi both courses, A first; the order below; a book-name page for every English and Hindi book, Kaveri and Ganga included. The Class 10 workbook Words and Expressions 2 stays out._
 
 ## Book-name pages (Niyaz, 16 Dec 2026)
 _Niyaz: "for each english or hindi book write a short introduction on book name itself; we can't ignore the beautiful names ncert has given to books."_
@@ -200,7 +200,7 @@ Check which book is current for 2026–27 before the first chapter of each subje
 - [ ] hindi about-sanchayan, then Sanchayan chapters
 - [ ] social-science setup + every chapter, one per run (History, Geography, Political Science, Economics; split into items when reached)
 
-## Class 11 (lane D): Science stream (Biology, Chemistry, Physics first; then Maths, English Core, Hindi Core)
+## Class 11 (lane D): Science stream (Biology, Chemistry, Physics first; then Maths, English, Hindi: Core then Elective)
 School year: provisional pattern. Science written for a future doctor, silently (status/ncert-lessons.md).
 - [ ] biology setup + every chapter, one per run (kebo1, 19 chapters)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
@@ -210,6 +210,9 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [ ] english-core about-snapshots, then Snapshots texts
 - [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
 - [ ] hindi-core about-vitan, then Vitan chapters
+- [ ] english-elective setup (add it to the Science stream in data/classes.json) + about-woven-words, then Woven Words texts, one per run
+- [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra chapters, one per run
+- [ ] hindi-elective about-antral, then Antral chapters
 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
@@ -266,6 +269,9 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
 - [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
 - [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
+- [ ] english-elective setup (add it to the Science stream in data/classes.json) + about-kaleidoscope, then Kaleidoscope texts (lekl1), one per run
+- [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra 2 chapters (lhat1), one per run
+- [ ] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.
