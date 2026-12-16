@@ -114,6 +114,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
+- 2026-12-16 · English Core flamingo-03 bank: an old memoir chapter had **five small slips** (days vs that night, where he camped, 'daily' vs five days a week): read the whole PDF once against our notes line by line before writing questions; it takes ten minutes and finds them.
+- The book's *Thinking about language* task (rewrite as an observer) is a ready 2-marker: first person shows the inner plan and panic, an observer only the thrashing.
+- A memoir's devices sit in the drowning passage (cork, ninety feet, curtain of life, repetition, Mr Terror): a five-row device fill plus Must-know lines covers the 1-mark items.
+- Old 5-mark answers ran 155–165 words: rewrite them whole to 130–145 rather than patching in underlines.
 - 2026-12-16 · English Core flamingo-02 bank: a reportage chapter's old notes had the **wrong person** for a detail (father's eyesight vs grandfather's blindness): check every who-did-what against the PDF before reusing old answers in new questions.
 - The book's *Thinking about language* list (11 phrases) is the cheapest high-yield section: a five-device `ng-fill` plus 2 MCQs and one case part covers it.
 - Old prose chapters had sections with no quick check; a 2–3-line `ng-explain` per section is cheap (blocks don't count as words) and closes §4d point 6 in one pass.

@@ -21,7 +21,7 @@ Five days a week, one hour · belt, rope, pulley on overhead cable, three months
 :::
 
 :::formula Self-tests — value points
-Talked back to the vestige of fear in the pool · Lake Wentworth: Triggs Island to Stamp Act Island, two miles, laughed at the fear · Warm Lake: Conrad Meadows, swam across and back, shouted with joy
+Talked back to the vestige of fear in the pool · Lake Wentworth: Triggs Island to Stamp Act Island, two miles, laughed at the fear · Warm Lake: via Conrad Meadows and Meade Glacier, camped by the lake, swam across and back, shouted with joy
 :::
 
 :::formula Message — value points
