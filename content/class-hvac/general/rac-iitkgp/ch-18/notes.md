@@ -1,5 +1,15 @@
 # Lesson 18 · Refrigeration System Components: Compressors
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 20 · Refrigeration System Components: Compressor
+youtube: https://www.youtube.com/watch?v=NakOoD-G0IY
+channel: nptelhrd
+note: Lecture 20 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches compressors over Lectures 20–25 ([Lecture 20](https://www.youtube.com/watch?v=NakOoD-G0IY), [Lecture 21](https://www.youtube.com/watch?v=Aqy26kszMc0), [Lecture 22](https://www.youtube.com/watch?v=49Ck_WZQbnA), [Lecture 23](https://www.youtube.com/watch?v=8HG6ma-CmBo), [Lecture 24](https://www.youtube.com/watch?v=VhTrcHW_6VY), [Lecture 25](https://www.youtube.com/watch?v=o5yk9fgOfT4)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 18.1 Introduction
 
 A typical refrigeration system consists of several basic components such as compressors, condensers, expansion devices, evaporators, in addition to several accessories such as controls, filters, driers, oil separators etc. For efficient operation of the refrigeration system, it is essential that there be a proper matching between various components. Before analyzing the balanced performance of the complete system, it is essential to study the design and performance characteristics of individual components. Except in special applications, the refrigeration system components are standard components manufactured by industries specializing in individual components. Generally for large systems, depending upon the design specifications, components are selected from the manufacturers’ catalogs and are assembled at site. Even though most of the components are standard off-the-shelf items, sometimes components such as evaporator may be made to order. Small capacity refrigeration systems such as refrigerators, room and package air conditioners, water coolers are available as complete systems. In this case the manufacturer himself designs or selects the system components, assembles them at the factory, tests them for performance and then sells the complete system as a unit.

@@ -1,5 +1,15 @@
 # Lesson 1 · History of Refrigeration
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 1 · History of Refrigeration
+youtube: https://www.youtube.com/watch?v=zqXgmVnI3L8
+channel: nptelhrd
+note: Lecture 1 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 **Objectives of the lesson:**
 
 The objectives of this lesson are to:

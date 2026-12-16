@@ -16,11 +16,11 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Author:** Selma Lagerlöf, Swedish, first woman Nobel laureate in literature.
-- **Protagonist:** a nameless vagabond who sells wire rattraps, begs and steals.
+- **Author of the story:** Selma Lagerlöf, Swedish, first woman Nobel laureate in literature.
+- **The protagonist:** a nameless vagabond who sells wire rattraps, begs and steals.
 - **Rattrap theory:** the world is a rattrap baiting people with riches, joys, food, shelter, heat, clothes.
 - **Why the theory pleased him:** the world had been unkind; thinking ill of it and imagining others trapped consoled him.
-- **The crofter:** old man, alone, former Ramsjö worker, lives off his cow.
+- **The crofter:** old, alone, once a crofter at Ramsjö; now lives off his cow.
 - **Crofter's hospitality:** hot porridge, tobacco, a game of cards, talk.
 - **Thirty kronor:** three ten-kronor notes in a leather pouch on a nail by the window frame.
 - **The theft:** peddler returned, broke the window pane, took the notes, hung the pouch back.
@@ -31,14 +31,19 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Edla Willmansson:** ironmaster's daughter; not pretty, modest, compassionate; noticed his fear.
 - **Edla's promise:** stay for Christmas Eve only; free to leave whenever he likes.
 - **Truth revealed:** at breakfast in daylight, after bath, shave and the ironmaster's suit.
-- **Ironmaster's reaction:** called him a cheat, wanted the sheriff.
-- **Peddler's defence:** never claimed to be a captain; the world is a rattrap with fine baits.
+- **Ironmaster's reaction:** called it not quite honest; hinted at the sheriff, then ordered him out.
+- **Peddler's defence:** never pretended to be more than a poor trader; begged to stay in the forge.
+- **Peddler's warning:** the ironmaster too may reach for pork one day and be trapped.
 - **Edla's plea:** let him have one day of peace; she had invited him; keep Christmas.
-- **At church:** news that a crofter was robbed of thirty kronor by a rattrap seller.
+- **At church:** news that an old crofter was robbed by a rattrap seller.
 - **The gift:** a rattrap with three ten-kronor notes and a letter for Miss Willmansson.
-- **The letter:** thanks for treating him like a captain; return the money to the crofter; signed Captain von Stahle.
+- **The letter:** thanks for being treated as a captain; return the money; signed Captain von Stahle.
 - **Raised to captain:** treated with dignity, he gained the power to clear himself.
-- **Themes:** world as rattrap, compassion redeems, loneliness, appearance vs reality.
+- **Main themes:** world as rattrap, compassion redeems, loneliness, appearance vs reality.
+- **Words of weary walking:** plod, trudge, stagger; also shuffle, limp, lumber, trek.
+- **Reflexive pronoun for emphasis:** 'He made them himself'; drop it and the sentence stands.
+- **Reflexive pronoun as object:** 'He raised himself'; object and subject are the same person.
+- **Maw of the furnace:** the furnace's open mouth, an ironworks phrase.
 
 ## Key formulas
 
@@ -82,6 +87,8 @@ Thief lectures host on the rattrap · ironmaster fooled by firelight · grumbles
 - Edla Willmansson came to the forge with a fur coat.
 - The mistake was discovered at breakfast in daylight.
 - The news of the robbery came at church.
+- Edla shut the door to keep him for Christmas Eve.
+- The ironmaster's suit was his Christmas present.
 - The gift to Edla was a rattrap with the money and a letter.
 
 ## Mark-losing traps
@@ -100,4 +107,8 @@ He felt caught in the rattrap in the forest, before the ironworks, not after bei
 
 :::tip Church, not sheriff
 The ironmaster learnt of the crofter's robbery at church; no sheriff was ever called.
+:::
+
+:::tip Christmas Eve, not Christmas Day
+Edla keeps him for Christmas Eve; the family drive to church next morning and find the gift.
 :::

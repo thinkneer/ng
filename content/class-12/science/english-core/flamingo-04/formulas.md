@@ -17,7 +17,7 @@ Old, alone, talkative · porridge, tobacco, mjölis · former Ramsjö worker · 
 :::
 
 :::formula The ironmaster — value points
-Rich owner of Ramsjö · nightly round of the forge · mistakes stranger for Captain von Stahle · hearty invitation · angry at breakfast, wants sheriff · grumbles about silver · gives in to Edla · fears the worst after church
+Rich owner of Ramsjö · nightly round of the forge · mistakes stranger for Captain von Stahle · hearty invitation · angry at breakfast, hints at the sheriff, laughs, orders him out · gives in to Edla · after church, wonders how many silver spoons are left
 :::
 
 :::formula Edla Willmansson — value points

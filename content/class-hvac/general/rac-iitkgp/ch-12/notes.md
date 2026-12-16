@@ -1,5 +1,15 @@
 # Lesson 12 · Multi-Stage Vapour Compression Refrigeration Systems
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 12 · Vapour Compression Refrigeration Systems (contd.)
+youtube: https://www.youtube.com/watch?v=2B3DsUBYWVo
+channel: nptelhrd
+note: Lecture 12 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour compression systems over Lectures 10–13 ([Lecture 10](https://www.youtube.com/watch?v=x9yirfC8niI), [Lecture 11](https://www.youtube.com/watch?v=RR-3Uq--4Oo), [Lecture 12](https://www.youtube.com/watch?v=2B3DsUBYWVo), [Lecture 13](https://www.youtube.com/watch?v=-H4E1yYmH_s)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 12.1 Introduction
 
 A single stage vapour compression refrigeration system has one low side pressure (evaporator pressure) and one high side pressure (condenser pressure). The performance of single stage systems shows that these systems are adequate as long as the temperature difference between evaporator and condenser (temperature lift) is small. However, there are many applications where the temperature lift can be quite high. The temperature lift can become large either due to the requirement of very low evaporator temperatures and/or due to the requirement of very high condensing temperatures. For example, in frozen food industries the required evaporator can be as low as –40 °C, while in chemical industries temperatures as low as –150 °C may be required for liquefaction of gases. On the high temperature side the required condensing temperatures can be very high if the refrigeration system is used as a heat pump for heating applications such as process heating, drying etc. However, as the temperature lift increases the single stage systems become inefficient and impractical. For example, Fig. 12.1 shows the effect of decreasing evaporator temperatures on T s and P h diagrams. It can be seen from the T s diagrams that for a given condenser temperature, as evaporator temperature decreases:

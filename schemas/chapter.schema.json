@@ -8,7 +8,7 @@
   "properties": {
     "$schema": { "type": "string" },
     "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-    "number": { "type": "integer", "minimum": 1 },
+    "number": { "type": "integer", "minimum": 0 },
     "title": { "type": "string" },
     "unit": { "type": "string", "description": "Unit id from subject.json" },
     "marks_hint": { "type": "string", "description": "e.g. 'about 8–9 marks most years (estimate)'" },

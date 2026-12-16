@@ -1,165 +1,773 @@
 [
-  {
-    "id": "eng-flamingo-04-q01",
-    "chapter": "flamingo-04",
-    "type": "mcq",
+ {
+  "id": "eng-flamingo-04-q01",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "plot",
+  "stem": "Where did the crofter keep his thirty kronor?",
+  "options": [
+   "Under his pillow",
+   "In a leather pouch hanging on a nail by the window frame",
+   "In the cowshed",
+   "With the creamery manager"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** He showed the three ten-kronor notes from the pouch to prove he was telling the truth.",
+  "hint": "Think of what he did with the pouch after taking the notes."
+ },
+ {
+  "id": "eng-flamingo-04-q02",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "character",
+  "stem": "The peddler signed his letter as 'Captain von Stahle' because",
+  "options": [
+   "he had really served in the army with the ironmaster",
+   "Edla had asked him to use that name",
+   "being treated as a captain had raised him to behave honourably, like one",
+   "he wanted to continue deceiving the family"
+  ],
+  "answer": "C",
+  "model_answer": "**(c)** Being 'raised to captain' by Edla's respect gave him the power to clear himself of the theft.",
+  "hint": "What did being treated as a captain do to the way he behaved?"
+ },
+ {
+  "id": "eng-flamingo-04-q03",
+  "chapter": "flamingo-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "SQP-style",
+  "topic": "extract-based",
+  "stem": "Read the passage in the chapter where the peddler, after stealing the money, turns off the highway into the forest, walks for hours and realises later in the day that he has only been circling the same part of it; he recalls his own theory and feels that the forest is a prison and that he is caught in the rattrap. Answer the questions that follow.",
+  "hint": "He avoided the highway out of fear; the stolen notes are the bait; the forest is the trap; his own theory turns on him.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Why did the peddler leave the public highway and enter the forest?",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "plot",
-    "stem": "Where did the crofter keep his thirty kronor?",
-    "options": [
-      "Under his pillow",
-      "In a leather pouch hanging on a nail by the window frame",
-      "In the cowshed",
-      "With the creamery manager"
-    ],
-    "answer": "B",
-    "model_answer": "**(b)** He showed the three ten-kronor notes from the pouch to prove he was telling the truth."
-  },
-  {
-    "id": "eng-flamingo-04-q02",
-    "chapter": "flamingo-04",
-    "type": "mcq",
+    "model_answer": "He had just <u>stolen the crofter's money</u> and dared not be seen on the open road.",
+    "scheme": [
+     {
+      "step": "To avoid being caught after the theft",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "In this passage, the 'bait' that trapped the peddler is (A) the crofter's porridge (B) the thirty kronor (C) the ironmaster's invitation (D) Edla's kindness",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "character",
-    "stem": "The peddler signed his letter as 'Captain von Stahle' because",
-    "options": [
-      "he had really served in the army with the ironmaster",
-      "Edla had asked him to use that name",
-      "being treated as a captain had raised him to behave honourably, like one",
-      "he wanted to continue deceiving the family"
+    "model_answer": "(B) the thirty kronor.",
+    "scheme": [
+     {
+      "step": "Option B",
+      "marks": 1
+     }
     ],
-    "answer": "C",
-    "model_answer": "**(c)** Being 'raised to captain' by Edla's respect gave him the power to clear himself of the theft."
-  },
-  {
-    "id": "eng-flamingo-04-q03",
-    "chapter": "flamingo-04",
-    "type": "case",
-    "marks": 4,
-    "stars": 3,
-    "label": "SQP-style",
-    "topic": "extract-based",
-    "stem": "Read the passage in the chapter where the peddler, after stealing the money, turns off into the forest, walks all day and realises by evening that he has been going round in circles; he recalls his own theory and feels that the forest is a prison and that he is caught in the rattrap. Answer the questions that follow.",
-    "hint": "He avoided the highway out of fear; the stolen notes are the bait; the forest is the trap; his own theory turns on him.",
-    "parts": [
-      {
-        "id": "a",
-        "stem": "Why did the peddler leave the public highway and enter the forest?",
-        "marks": 1,
-        "model_answer": "He had just stolen the crofter's money and wanted to avoid being seen or caught on the open road.",
-        "scheme": [{ "step": "To avoid being caught after the theft", "marks": 1 }]
-      },
-      {
-        "id": "b",
-        "stem": "In this passage, the 'bait' that trapped the peddler is (A) the crofter's porridge (B) the thirty kronor (C) the ironmaster's invitation (D) Edla's kindness",
-        "marks": 1,
-        "options": ["the crofter's porridge", "the thirty kronor", "the ironmaster's invitation", "Edla's kindness"],
-        "answer": "B",
-        "model_answer": "(B) The stolen notes were the bait he could not resist.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
-      },
-      {
-        "id": "c",
-        "stem": "What does the forest symbolise here?",
-        "marks": 1,
-        "model_answer": "The closed trap — an impenetrable prison from which, like a rat that has touched the bait, he cannot escape.",
-        "scheme": [{ "step": "Forest = prison / the rattrap closed", "marks": 1 }]
-      },
-      {
-        "id": "d",
-        "stem": "What is ironic about the peddler's situation at this point?",
-        "marks": 1,
-        "model_answer": "The man who enjoyed imagining others caught in the world's rattrap has become its victim himself, through his own greed.",
-        "scheme": [{ "step": "The theorist of the rattrap is trapped by it", "marks": 1 }]
-      }
-    ]
-  },
-  {
-    "id": "eng-flamingo-04-q04",
-    "chapter": "flamingo-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "rattrap theory",
-    "stem": "What was the peddler's theory about the world? Why did it give him pleasure? (40–50 words)",
-    "hint": "Baits; trap closes; bitter revenge on an unkind world.",
-    "model_answer": "The peddler believed the whole world was a huge rattrap. It tempted people with baits — riches, joys, food, shelter, warmth and clothes — and the moment anyone touched them, the trap closed. The idea pleased him because the world had been unkind to him; imagining others caught in its trap gave him a bitter satisfaction.",
+    "options": [
+     "the crofter's porridge",
+     "the thirty kronor",
+     "the ironmaster's invitation",
+     "Edla's kindness"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "c",
+    "stem": "What does the forest symbolise here?",
+    "marks": 1,
+    "model_answer": "The <u>closed rattrap</u>: an impenetrable prison from which, like a rat that touched the bait, he cannot escape.",
     "scheme": [
-      { "step": "World as rattrap with baits listed; trap closes", "marks": 1 },
-      { "step": "Pleasure: revenge on an unkind world, imagining others trapped", "marks": 1 }
+     {
+      "step": "Forest = prison / the rattrap closed",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-flamingo-04-q05",
-    "chapter": "flamingo-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "two invitations",
-    "stem": "Why did the peddler refuse the ironmaster's invitation but accept Edla's? (40–50 words)",
-    "hint": "Fear of exposure vs compassion and freedom to leave.",
-    "model_answer": "The ironmaster invited him as Captain von Stahle, and the peddler, carrying stolen money and knowing the mistake, feared exposure and the sheriff at a rich man's house. Edla, however, saw his fear and spoke with real compassion, assuring him he need stay only for Christmas Eve and could leave whenever he wished. Her kindness won him over.",
+   },
+   {
+    "id": "d",
+    "stem": "What is ironic about the peddler's situation at this point?",
+    "marks": 1,
+    "model_answer": "<mark>The man who enjoyed picturing others in the world's rattrap is now caught in it himself</mark>, through his own greed.",
     "scheme": [
-      { "step": "Refused: false identity, stolen money, fear of sheriff", "marks": 1 },
-      { "step": "Accepted: Edla's compassion and promise of freedom to leave", "marks": 1 }
+     {
+      "step": "The theorist of the rattrap is trapped by it",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-flamingo-04-q06",
-    "chapter": "flamingo-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Edla's plea",
-    "stem": "Why did Edla insist that the peddler stay on even after his identity was discovered? (40–50 words)",
-    "hint": "One day of peace; she had invited him; Christmas spirit.",
-    "model_answer": "Edla felt responsible, since she had persuaded him to come. She also pitied a man who was chased from place to place all year, hungry and homeless, and wanted him to enjoy at least one day of peace and a proper Christmas. Her father's threat of the sheriff seemed to her against the spirit of the festival.",
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** He had just <u>stolen the crofter's money</u> and dared not be seen on the open road.\n\n**(b)** (B) the thirty kronor.\n\n**(c)** The <u>closed rattrap</u>: an impenetrable prison from which, like a rat that touched the bait, he cannot escape.\n\n**(d)** <mark>The man who enjoyed picturing others in the world's rattrap is now caught in it himself</mark>, through his own greed.\n\n:::tip Your answer must contain\n- fear of being caught after the theft\n- the right option letter\n- forest as the closed trap or prison\n- the theorist becoming the victim\n:::\n\n**Marks are lost for:** calling the porridge or the invitation the bait, or saying he was lost because it was dark (he was lost because of what he had done)."
+ },
+ {
+  "id": "eng-flamingo-04-q04",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "rattrap theory",
+  "stem": "What was the peddler's theory about the world? Why did it give him pleasure? (40–50 words)",
+  "hint": "Baits; trap closes; bitter revenge on an unkind world.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe peddler believed the whole world was <u>a big rattrap</u>. It tempted people with baits (riches, joys, food, shelter, warmth, clothes) and closed on anyone who touched them. <mark>The idea pleased him because the world had been unkind to him</mark>; picturing others trapped gave him bitter satisfaction.\n\n:::tip Your answer must contain\n- the world as a rattrap with its baits\n- why it pleased him: revenge on an unkind world\n:::\n\n**Marks are lost for:** listing the baits without saying why the idea gave him pleasure.",
+  "scheme": [
+   {
+    "step": "World as rattrap with baits listed; trap closes",
+    "marks": 1
+   },
+   {
+    "step": "Pleasure: revenge on an unkind world, imagining others trapped",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-flamingo-04-q05",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "two invitations",
+  "stem": "Why did the peddler refuse the ironmaster's invitation but accept Edla's? (40–50 words)",
+  "hint": "Fear of exposure vs compassion and freedom to leave.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe ironmaster invited him as <u>Captain von Stahle</u>; with stolen money in his pocket, the peddler feared that the manor would be a lion's den. Edla saw his fear yet spoke kindly and <mark>promised he could leave as freely as he came</mark>. Her compassion won his confidence.\n\n:::tip Your answer must contain\n- fear of exposure at the manor\n- Edla's promise of freedom and her kindness\n:::\n\n**Marks are lost for:** saying he refused because he was proud, or forgetting the stolen money.",
+  "scheme": [
+   {
+    "step": "Refused: false identity, stolen money, fear of sheriff",
+    "marks": 1
+   },
+   {
+    "step": "Accepted: Edla's compassion and promise of freedom to leave",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-flamingo-04-q06",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Edla's plea",
+  "stem": "Why did Edla insist that the peddler stay on even after his identity was discovered? (40–50 words)",
+  "hint": "One day of peace; she had invited him; Christmas spirit.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nEdla felt responsible because <u>she had invited him</u> and promised him Christmas cheer. She also pitied a man chased from place to place all year, always afraid of arrest. <mark>She wanted him to have one day of peace</mark>, so she shut the door and kept him.\n\n:::tip Your answer must contain\n- she had invited him and promised Christmas cheer\n- pity: one day of peace in a hunted life\n:::\n\n**Marks are lost for:** saying she did not know he was a cheat (she had just heard the truth).",
+  "scheme": [
+   {
+    "step": "She had invited him; sense of responsibility",
+    "marks": 1
+   },
+   {
+    "step": "Wanted him to have one day of peace / Christmas spirit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-flamingo-04-q07",
+  "chapter": "flamingo-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "transformation",
+  "stem": "'The story is a testimony to the fact that human goodness, once awakened, can transform a person.' Trace the change in the peddler and show how Edla Willmansson brought it about. (120–150 words)",
+  "hint": "Who he was → the theft → Edla's three acts (invitation, plea, gift) → the rattrap gift and letter → message.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe peddler begins as a <u>bitter vagabond</u> who sells rattraps, begs and steals, and enjoys thinking that the world is a rattrap. He proves it on himself: he robs the crofter who fed him and, lost in the forest, feels the trap close.\n\nEdla changes him. At the forge she sees his fear yet speaks gently and promises that he may leave as freely as he came. When the truth comes out and her father orders him out, she shuts the door and asks for <u>one day of peace</u> for him. She gives him the suit and invites him back next Christmas.\n\nTreated with trust for the first time, he answers in kind. He leaves a rattrap holding the thirty kronor for the crofter and a letter signed Captain von Stahle. <mark>The dignity Edla gave him has become his own.</mark>\n\n:::tip Your answer must contain\n- who he was and the theft\n- Edla's three acts: invitation, plea, gift\n- the returned money and the signed letter\n- the message: goodness awakens goodness\n:::\n\n**Marks are lost for:** retelling the plot without showing how each act of Edla's changes him.",
+  "scheme": [
+   {
+    "step": "The peddler's earlier character and the theft",
+    "marks": 1
+   },
+   {
+    "step": "Edla's compassion: invitation, plea for one day of peace, gift and invitation to return",
+    "marks": 2
+   },
+   {
+    "step": "The change: money returned, letter, signature as captain",
+    "marks": 1
+   },
+   {
+    "step": "Message about goodness awakening goodness; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-flamingo-04-q08",
+  "chapter": "flamingo-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "metaphor",
+  "stem": "How does the metaphor of the rattrap work through the whole story, from the peddler's idle theory to his final letter? (120–150 words)",
+  "hint": "Theory → baits → thirty kronor as bait → forest as trap → ironmaster's house as another possible trap → kindness as the way out → rattrap gift and 'raised to captain'.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe rattrap begins as a <u>cynical joke</u>. Making wire traps for a living, the peddler decides that the world itself is a rattrap, baiting people with riches, food and shelter and snapping shut on whoever grabs them. The idea comforts a man the world has ill-treated.\n\nThen he lives his metaphor. The crofter's thirty kronor are the bait; lost in the forest, he feels the trap close. At Ramsjö the manor looks like another trap, and he refuses it in fear.\n\nEdla's kindness turns the metaphor round. Trust, not bait, draws him in and sets him free. His gift to her is a rattrap holding the money he returns, and his letter calls him a rat raised to captain. <mark>Greed springs the trap; compassion opens it.</mark>\n\n:::tip Your answer must contain\n- the theory and why it consoles him\n- the money as bait and the forest as trap\n- the rattrap gift and the letter\n- greed vs compassion\n:::\n\n**Marks are lost for:** explaining the theory only, without following it to the gift and the letter.",
+  "scheme": [
+   {
+    "step": "The theory and why it consoles him",
+    "marks": 1
+   },
+   {
+    "step": "Living the metaphor: money as bait, forest as trap, fear at Ramsjö",
+    "marks": 2
+   },
+   {
+    "step": "The reversal: kindness frees him; the rattrap gift and the letter",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion on greed vs compassion; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-flamingo-04-q09",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "character",
+  "stem": "Why did the crofter show the peddler his thirty kronor?",
+  "options": [
+   "To pay him for the rattraps",
+   "Because the stranger seemed not to believe the story about his cow",
+   "To ask him to keep it safe",
+   "To tempt him into a game of cards"
+  ],
+  "answer": "B",
+  "hint": "Look at what he had just been boasting about.",
+  "model_answer": "**(b)** He had boasted that his cow earned him thirty kronor; seeing the guest looked doubtful, he held up the three notes.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q10",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "plot",
+  "stem": "What led the lost peddler to the Ramsjö Ironworks?",
+  "options": [
+   "A light on the hill",
+   "The sound of hammer strokes from an iron mill",
+   "A crofter who showed him the way",
+   "The smoke of charcoal crates"
+  ],
+  "answer": "B",
+  "hint": "He was lying on the ground when he heard it.",
+  "model_answer": "**(b)** He heard hard, regular hammer strokes and knew people must be near.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q11",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "character",
+  "stem": "Why did the peddler not correct the ironmaster's mistake at first?",
+  "options": [
+   "He wanted to become a captain",
+   "He hoped the gentleman might give him a couple of kronor",
+   "He was too tired to speak",
+   "The blacksmith told him not to"
+  ],
+  "answer": "B",
+  "hint": "Think of what a fine gentleman might do for an 'old friend'.",
+  "model_answer": "**(b)** Greed again: an old acquaintance might be good for a little money.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q12",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "language",
+  "stem": "In 'He raised himself', the reflexive pronoun is used",
+  "options": [
+   "for emphasis",
+   "because the subject and the object are the same person",
+   "as a possessive",
+   "instead of a noun for a place"
+  ],
+  "answer": "B",
+  "hint": "Who is raised, and who does the raising?",
+  "model_answer": "**(b)** He raised *himself*: the one acting and the one acted on are the same person.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q13",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "plot",
+  "stem": "Where did Edla and her father learn that a crofter had been robbed?",
+  "options": [
+   "From the sheriff",
+   "At the forge",
+   "At church on Christmas morning",
+   "From the valet"
+  ],
+  "answer": "C",
+  "hint": "Where did they drive early on Christmas Day?",
+  "model_answer": "**(c)** At the early Christmas service; they came home expecting the silver spoons to be gone.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q14",
+  "chapter": "flamingo-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "language",
+  "stem": "Which word from the story does NOT suggest tired, heavy walking?",
+  "options": [
+   "plod",
+   "trudge",
+   "stagger",
+   "stroll"
+  ],
+  "answer": "D",
+  "hint": "Three of these appear in the story; one is a relaxed walk.",
+  "model_answer": "**(d)** A stroll is easy and relaxed; plod, trudge and stagger all carry weariness.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q15",
+  "chapter": "flamingo-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the passage in which the ironmaster comes into the forge on his nightly round, looks the ragged stranger over, pulls off his hat and greets him as an old comrade, regretting that he left the regiment; the stranger, who has never seen him before, lets the mistake stand and agrees that things have gone downhill with him. Answer the questions that follow.",
+  "hint": "Firelight and rags; a hope of money; a lie by silence.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Why did the ironmaster look closely at the stranger when the smiths had hardly looked at him?",
+    "marks": 1,
+    "model_answer": "He was the <u>owner on his inspection round</u>, and the tall figure reminded him of someone he knew.",
     "scheme": [
-      { "step": "She had invited him; sense of responsibility", "marks": 1 },
-      { "step": "Wanted him to have one day of peace / Christmas spirit", "marks": 1 }
+     {
+      "step": "Owner's inspection / thought he knew him",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-flamingo-04-q07",
-    "chapter": "flamingo-04",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "transformation",
-    "stem": "'The story is a testimony to the fact that human goodness, once awakened, can transform a person.' Trace the change in the peddler and show how Edla Willmansson brought it about. (120–150 words)",
-    "hint": "Who he was → the theft → Edla's three acts (invitation, plea, gift) → the rattrap gift and letter → message.",
-    "model_answer": "The peddler begins as a bitter vagabond who sells rattraps, begs and steals, and who consoles himself with the thought that the world is a rattrap in which everyone is caught. He proves his own theory by robbing the crofter who had fed him, and feels trapped when he loses his way in the forest.\n\nEdla Willmansson changes him. At the forge she notices his fear but speaks to him gently, promising that he may leave whenever he wishes. When his identity is exposed and her father wants the sheriff, she insists that he be allowed one day of peace and a Christmas like other people. She gives him her father's suit as a gift and invites him to return.\n\nTreated for the first time with trust and respect, the peddler responds in kind. He leaves behind a rattrap containing the stolen notes to be returned to the crofter, with a letter signed Captain von Stahle — the dignity Edla gave him has become his own.",
+   },
+   {
+    "id": "b",
+    "stem": "Why did the stranger let the mistake stand?",
+    "marks": 1,
+    "model_answer": "He hoped the fine gentleman, taking him for an <mark>old acquaintance, might throw him a couple of kronor</mark>.",
     "scheme": [
-      { "step": "The peddler's earlier character and the theft", "marks": 1 },
-      { "step": "Edla's compassion: invitation, plea for one day of peace, gift and invitation to return", "marks": 2 },
-      { "step": "The change: money returned, letter, signature as captain", "marks": 1 },
-      { "step": "Message about goodness awakening goodness; expression and length", "marks": 1 }
+     {
+      "step": "Hope of money",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-flamingo-04-q08",
-    "chapter": "flamingo-04",
-    "type": "la5",
-    "marks": 5,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "metaphor",
-    "stem": "How does the metaphor of the rattrap work through the whole story, from the peddler's idle theory to his final letter? (120–150 words)",
-    "hint": "Theory → baits → thirty kronor as bait → forest as trap → ironmaster's house as another possible trap → kindness as the way out → rattrap gift and 'raised to captain'.",
-    "model_answer": "The rattrap begins as a cynical joke. Making wire traps for a living, the peddler decides that the world itself is a rattrap, offering riches, food and shelter as bait and snapping shut on whoever touches them. The idea comforts a man the world has ill-treated.\n\nThe story then makes him live his metaphor. The crofter's thirty kronor are the bait; he grabs them and, lost in the forest, feels the trap close around him. At Ramsjö the invitation to a rich man's house, with a sheriff somewhere near, looks like another trap, and he refuses it in fear.\n\nEdla's kindness turns the metaphor around. Trust and respect, not bait, draw him in, and they set him free. His parting gift to her is a rattrap — but this time it holds the stolen money being returned. His letter calls himself a rat who would have been caught had he not been raised to captain. The trap that catches people is greed; the key that opens it is compassion.",
+   },
+   {
+    "id": "c",
+    "stem": "The ironmaster's mistake was possible mainly because of (A) Edla's advice (B) the dim, uncertain light of the furnace (C) the stranger's uniform (D) a letter of introduction",
+    "marks": 1,
+    "model_answer": "(B) the dim, uncertain light of the furnace.",
     "scheme": [
-      { "step": "The theory and why it consoles him", "marks": 1 },
-      { "step": "Living the metaphor: money as bait, forest as trap, fear at Ramsjö", "marks": 2 },
-      { "step": "The reversal: kindness frees him; the rattrap gift and the letter", "marks": 1 },
-      { "step": "Conclusion on greed vs compassion; expression and length", "marks": 1 }
+     {
+      "step": "Option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "Edla's advice",
+     "the dim, uncertain light of the furnace",
+     "the stranger's uniform",
+     "a letter of introduction"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "d",
+    "stem": "Pick one word from the passage that shows how the smiths saw the stranger.",
+    "marks": 1,
+    "model_answer": "<u>Ragamuffin</u> (or intruder): someone dirty, ragged and unwelcome.",
+    "scheme": [
+     {
+      "step": "A fitting word with meaning",
+      "marks": 1
+     }
     ]
-  }
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** He was the <u>owner on his inspection round</u>, and the tall figure reminded him of someone he knew.\n\n**(b)** He hoped the fine gentleman, taking him for an <mark>old acquaintance, might throw him a couple of kronor</mark>.\n\n**(c)** (B) the dim, uncertain light of the furnace.\n\n**(d)** <u>Ragamuffin</u> (or intruder): someone dirty, ragged and unwelcome.\n\n:::tip Your answer must contain\n- owner's inspection and a likeness\n- hope of money\n- the right option letter\n- a word with its meaning\n:::\n\n**Marks are lost for:** saying the stranger claimed to be the captain (he only let the mistake stand).",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q16",
+  "chapter": "flamingo-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the passage at the breakfast table on Christmas Eve, where the ironmaster, seeing his washed and shaved guest in daylight, realises his mistake; the stranger says he never pretended to be more than a poor trader, and when the sheriff is mentioned he strikes the table and warns that the ironmaster too may one day reach for a big piece of pork. Answer the questions that follow.",
+  "hint": "Daylight vs firelight; honest defence; the theory turned on the rich man.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "When and how did the ironmaster realise his mistake?",
+    "marks": 1,
+    "model_answer": "At breakfast, in <u>broad daylight</u>, once the stranger was clean and dressed; he could no longer take him for an old friend.",
+    "scheme": [
+     {
+      "step": "Daylight after bath and shave",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "What was the stranger's defence?",
+    "marks": 1,
+    "model_answer": "He had <u>never pretended</u> to be more than a poor trader and had begged to stay in the forge.",
+    "scheme": [
+     {
+      "step": "Never pretended; begged to stay",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "The 'big piece of pork' stands for (A) the Christmas dinner (B) a tempting bait such as wealth or gain (C) the sheriff's reward (D) the crofter's cow",
+    "marks": 1,
+    "model_answer": "(B) a tempting bait such as wealth or gain.",
+    "scheme": [
+     {
+      "step": "Option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "the Christmas dinner",
+     "a tempting bait such as wealth or gain",
+     "the sheriff's reward",
+     "the crofter's cow"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "d",
+    "stem": "Why does the ironmaster laugh at this?",
+    "marks": 1,
+    "model_answer": "<mark>He is amused by the tramp's bold logic</mark>: not badly said, so he lets the sheriff alone on Christmas Eve.",
+    "scheme": [
+     {
+      "step": "Amused by the logic; drops the sheriff",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** At breakfast, in <u>broad daylight</u>, once the stranger was clean and dressed; he could no longer take him for an old friend.\n\n**(b)** He had <u>never pretended</u> to be more than a poor trader and had begged to stay in the forge.\n\n**(c)** (B) a tempting bait such as wealth or gain.\n\n**(d)** <mark>He is amused by the tramp's bold logic</mark>: not badly said, so he lets the sheriff alone on Christmas Eve.\n\n:::tip Your answer must contain\n- daylight as the moment of truth\n- never pretended\n- the right option letter\n- the laugh and dropping the sheriff\n:::\n\n**Marks are lost for:** saying the ironmaster sent for the sheriff (he only mentioned him).",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q17",
+  "chapter": "flamingo-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the closing passage, in which the valet hands Edla a badly wrapped package the stranger left; inside she finds a small rattrap with three ten-kronor notes and a letter in large, jagged handwriting asking her to return the money to the old man by the road and signed Captain von Stahle. Answer the questions that follow.",
+  "hint": "Joy, not just relief; the bait returned; dignity in the signature.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Why did Edla give 'a little cry of joy'?",
+    "marks": 1,
+    "model_answer": "Her <mark>trust had been proved right</mark>: the man had taken nothing and was returning the stolen money.",
+    "scheme": [
+     {
+      "step": "Trust vindicated",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "Why does he call the crofter's pouch 'a bait for poor wanderers'?",
+    "marks": 1,
+    "model_answer": "Hanging on the window frame, the money had <u>tempted</u> a poor man like him, just as cheese tempts a rat.",
+    "scheme": [
+     {
+      "step": "Pouch as bait",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "The rattrap as a gift is best described as (A) a joke at Edla's expense (B) a symbol of his release from greed (C) payment for the suit (D) a warning to the ironmaster",
+    "marks": 1,
+    "model_answer": "(B) a symbol of his release from greed.",
+    "scheme": [
+     {
+      "step": "Option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "a joke at Edla's expense",
+     "a symbol of his release from greed",
+     "payment for the suit",
+     "a warning to the ironmaster"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "d",
+    "stem": "What does 'raised to captain' mean in his letter?",
+    "marks": 1,
+    "model_answer": "Being treated with the respect due to a captain <u>gave him the power to clear himself</u> and act honourably.",
+    "scheme": [
+     {
+      "step": "Respect gave him power to redeem himself",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** Her <mark>trust had been proved right</mark>: the man had taken nothing and was returning the stolen money.\n\n**(b)** Hanging on the window frame, the money had <u>tempted</u> a poor man like him, just as cheese tempts a rat.\n\n**(c)** (B) a symbol of his release from greed.\n\n**(d)** Being treated with the respect due to a captain <u>gave him the power to clear himself</u> and act honourably.\n\n:::tip Your answer must contain\n- trust proved right\n- the pouch as bait\n- the right option letter\n- respect as the power to clear himself\n:::\n\n**Marks are lost for:** saying he really was a captain, or that Edla was simply glad to have money.",
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q18",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "character contrast",
+  "stem": "Give two ways in which the ironmaster is different from his daughter Edla. (40–50 words)",
+  "hint": "Who sees the real man? Who reacts to the truth with anger, who with pity?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe ironmaster is <u>hasty and proud</u>: he greets a stranger by firelight as a comrade, then turns angry and orders him out once the truth shows. Edla is <u>observant and compassionate</u>: she sees his fear at once and, <mark>knowing the truth, still keeps him for one day of peace</mark>.\n\n:::tip Your answer must contain\n- one contrast in judgement (hasty vs observant)\n- one contrast in response to the truth (anger vs pity)\n:::\n\n**Marks are lost for:** describing only one character.",
+  "scheme": [
+   {
+    "step": "Ironmaster: hasty, proud, angry on exposure",
+    "marks": 1
+   },
+   {
+    "step": "Edla: observant, compassionate, keeps him",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q19",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "surprises",
+  "stem": "Pick out two unexpected reactions in the story. (40–50 words)",
+  "hint": "Who reacted differently from what you expected?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe lonely crofter <u>welcomes a ragged stranger</u> instead of turning him away, and even shows him his money. Later, <mark>the thief, given trust, returns the money</mark> with a letter, when everyone expects him to have stolen the silver. Edla's keeping him after the exposure is another surprise.\n\n:::tip Your answer must contain\n- two surprises, each with who reacted\n- why each was unexpected\n:::\n\n**Marks are lost for:** naming events without saying what was expected instead.",
+  "scheme": [
+   {
+    "step": "First surprise with what was expected",
+    "marks": 1
+   },
+   {
+    "step": "Second surprise with what was expected",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q20",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "humour",
+  "stem": "How does the peddler's sense of humour lighten the story? (40–50 words)",
+  "hint": "His theory, his warning to the ironmaster, his letter.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe turns his hardship into a <u>wry joke</u>: the whole world is a rattrap. He even lectures the rich ironmaster that he too may reach for pork one day. <mark>His letter calls himself a rat raised to captain</mark>, so a serious theme of greed and redemption ends with a smile.\n\n:::tip Your answer must contain\n- one example of his humour\n- its effect: lightens the theme, makes us like him\n:::\n\n**Marks are lost for:** giving examples without their effect on the reader.",
+  "scheme": [
+   {
+    "step": "Example of his humour",
+    "marks": 1
+   },
+   {
+    "step": "Effect on theme and on our sympathy",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q21",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "labels",
+  "stem": "The peddler is called by many names in the story. What do any two of them show? (40–50 words)",
+  "hint": "Who uses the word, and what attitude does it carry?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe smiths see a <u>ragamuffin</u> and an intruder: someone dirty and unwelcome. The ironmaster first greets a <u>captain</u>, a mistaken respect. <mark>Each label shows the speaker's attitude</mark>, and the peddler ends by calling himself Captain, a dignity he has earned.\n\n:::tip Your answer must contain\n- two labels with who uses them\n- what each shows about attitude\n:::\n\n**Marks are lost for:** listing names without the attitude behind them.",
+  "scheme": [
+   {
+    "step": "First label with speaker and attitude",
+    "marks": 1
+   },
+   {
+    "step": "Second label with speaker and attitude",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q22",
+  "chapter": "flamingo-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "sympathy",
+  "stem": "Is the reader's sympathy for the peddler justified, even though he is a thief? (40–50 words)",
+  "hint": "Hunger and loneliness; the theft; how he ends.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nPartly, yes. He is <u>hungry, lonely and chased away</u> everywhere, so we feel for him from the start. The theft is wrong, and we should not excuse it. <mark>But he returns the money and proves the good in him</mark>, which justifies the sympathy the story asks for.\n\n:::tip Your answer must contain\n- why we sympathise: hunger, loneliness\n- a balanced view: theft is wrong, redemption justifies sympathy\n:::\n\n**Marks are lost for:** excusing the theft completely, or condemning him without seeing the change.",
+  "scheme": [
+   {
+    "step": "Grounds for sympathy",
+    "marks": 1
+   },
+   {
+    "step": "Balanced judgement with the ending",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q23",
+  "chapter": "flamingo-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "loneliness",
+  "stem": "'The story focuses on human loneliness and the need to bond with others.' Discuss with reference to the characters of The Rattrap. (120–150 words)",
+  "hint": "Crofter, peddler, ironmaster and Edla: each is alone; what does company do for each?",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nAlmost every character in the story is <u>lonely</u>. The old crofter has no wife or child, so a tramp at his door is a gift: he feeds him, plays cards and talks freely. The peddler walks the roads all year, welcome nowhere and always afraid.\n\nEven the rich house is empty. The ironmaster's wife is dead and his sons are abroad, so he and Edla regret having no guests for Christmas. That is partly why the ironmaster greets an old comrade so warmly.\n\nThe need to bond also shows what bonds can do. The crofter's trust is careless and is betrayed. <mark>Edla's bond is given knowingly, to a frightened man, and it changes him</mark>: he sleeps in peace, receives a gift and returns the stolen money. Company heals loneliness; real kindness heals the person.\n\n:::tip Your answer must contain\n- the crofter's loneliness\n- the peddler's and the ironmaster's family\n- Edla's bond and its effect\n- a conclusion on bonding\n:::\n\n**Marks are lost for:** listing lonely characters without showing what company does for them.",
+  "scheme": [
+   {
+    "step": "Crofter's and peddler's loneliness",
+    "marks": 1.5
+   },
+   {
+    "step": "The ironmaster's empty house",
+    "marks": 1
+   },
+   {
+    "step": "Edla's bond and the change it brings",
+    "marks": 1.5
+   },
+   {
+    "step": "Organisation, expression and length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q24",
+  "chapter": "flamingo-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "diary",
+  "stem": "You are Edla Willmansson. Write a diary entry on Christmas night, after finding the rattrap, the money and the letter. (120–150 words)",
+  "hint": "Date and place; what you hoped, what you feared at church, what you found, what it taught you.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**25 December, Ramsjö manor**<br>**10 p.m.**\n\nWhat a day! This morning at church I learnt that an old crofter had been robbed by a man selling rattraps. My heart sank. Father kept joking about the silver spoons, and I wondered if I had been a fool.\n\nThen the valet gave me the stranger's little package. Inside lay a <u>rattrap with three ten-kronor notes</u> and a letter, signed Captain von Stahle, asking me to return the money to the old man. I cried out with joy.\n\n<mark>He was a thief, but he was not only a thief.</mark> One day of trust let the good in him come out. Tomorrow I shall take the money to the crofter myself. If he comes next Christmas Eve, his place will be ready.\n\nEdla\n\n:::tip Your answer must contain\n- date, time and a diary voice\n- the church news and the fear\n- the gift, the letter and the joy\n- what she learnt, and a plan\n:::\n\n**Marks are lost for:** writing a story in the third person, or leaving out what the letter asked.",
+  "scheme": [
+   {
+    "step": "Format: date, time, first person, signature",
+    "marks": 1
+   },
+   {
+    "step": "Fear after the church news",
+    "marks": 1
+   },
+   {
+    "step": "The gift, the letter and her joy",
+    "marks": 1.5
+   },
+   {
+    "step": "Reflection and expression",
+    "marks": 1.5
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ },
+ {
+  "id": "eng-flamingo-04-q25",
+  "chapter": "flamingo-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "good deed",
+  "stem": "Write about how a single act of kindness can change a person's view of the world, using The Rattrap and an example of your own. (120–150 words)",
+  "hint": "Peddler's view before and after; one real-life or imagined example; what makes kindness work.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe peddler of *The Rattrap* thinks the world is a <u>rattrap</u>, a place that only baits and catches the poor. Years of sour faces have taught him that. One woman's kindness proves him wrong. Edla trusts him knowing he is afraid, keeps him for one day of peace and gives him a present. He answers by returning the stolen money.\n\nI have seen something like it. A boy in our colony was caught taking fruit from a cart. The vendor did not shout; he gave him two bananas and asked him to help unload. The boy now works there after school.\n\n<mark>Kindness changes people when it sees the person, not just the mistake.</mark> It gives them a better self to live up to, which punishment alone rarely does.\n\n:::tip Your answer must contain\n- the peddler's view before and after\n- your own example\n- why kindness works\n:::\n\n**Marks are lost for:** telling only the story, or only your example.",
+  "scheme": [
+   {
+    "step": "The peddler's change",
+    "marks": 1.5
+   },
+   {
+    "step": "An apt example of one's own",
+    "marks": 1.5
+   },
+   {
+    "step": "Why kindness transforms; conclusion",
+    "marks": 1
+   },
+   {
+    "step": "Organisation, expression and length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+ }
 ]

@@ -1,5 +1,15 @@
 # Lesson 2 · History of Refrigeration – Development of Refrigerants and Compressors
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 2 · Refrigerant Compressors & Development
+youtube: https://www.youtube.com/watch?v=g9wfb4FnqGs
+channel: nptelhrd
+note: Lecture 2 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 2.1 Introduction
 
 The development of refrigeration and air conditioning industry depended to a large extent on the development of refrigerants to suit various applications and the development of various system components. At present the industry is dominated by the vapour compression refrigeration systems, even though the vapour absorption systems have also been developed commercially. The success of vapour compression refrigeration systems owes a lot to the development of suitable refrigerants and compressors. The theoretical thermodynamic efficiency of a vapour compression system depends mainly on the operating temperatures. However, important practical issues such as the system design, size, initial and operating costs, safety, reliability, and serviceability etc. depend very much on the type of refrigerant and compressor selected for a given application. This lesson presents a brief history of refrigerants and compressors. The emphasis here is mainly on vapour compression refrigeration systems, as these are the most commonly used systems, and also refrigerants and compressors play a critical role here. The other popular type of refrigeration system, namely the vapour absorption type has seen fewer changes in terms of refrigerant development, and relatively less number of problems exist in these systems as far as the refrigerants are concerned.

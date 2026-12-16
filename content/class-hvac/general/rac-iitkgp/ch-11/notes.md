@@ -1,5 +1,15 @@
 # Lesson 11 · Vapour Compression Refrigeration Systems: Performance Aspects and Cycle Modifications
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 11 · Vapour Compression Refrigeration Systems (contd.)
+youtube: https://www.youtube.com/watch?v=RR-3Uq--4Oo
+channel: nptelhrd
+note: Lecture 11 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour compression systems over Lectures 10–13 ([Lecture 10](https://www.youtube.com/watch?v=x9yirfC8niI), [Lecture 11](https://www.youtube.com/watch?v=RR-3Uq--4Oo), [Lecture 12](https://www.youtube.com/watch?v=2B3DsUBYWVo), [Lecture 13](https://www.youtube.com/watch?v=-H4E1yYmH_s)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 11.1 Performance of SSS cycle
 
 The performance of a standard VCRS cycle can be obtained by varying evaporator and condensing temperatures over the required range. Figure 11.1 shows the effects of evaporator and condensing temperatures on specific and volumic refrigeration effects of a standard VCRS cycle. As shown in the figure, for a given condenser temperature as evaporator temperature increases the specific refrigeration effect increases marginally. It can be seen that for a given evaporator temperature, the refrigeration effect decreases as condenser temperature increases. These trends can be explained easily with the help of the P-h diagram. It can also be observed that the volumetric refrigeration effect increases rapidly with evaporator temperature due to the increase in specific refrigeration effect and decrease in specific volume of refrigerant vapour at the inlet to the compressor. Volumetric refrigeration effect increases marginally as condenser temperature decreases.

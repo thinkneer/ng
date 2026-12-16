@@ -1,5 +1,15 @@
 # Lesson 9 · Air Cycle Refrigeration Systems
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 9 · Air Cycle Refrigeration Systems
+youtube: https://www.youtube.com/watch?v=OXIZhqypNUI
+channel: nptelhrd
+note: Lecture 9 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 9.1 Introduction
 
 Air cycle refrigeration systems belong to the general class of gas cycle refrigeration systems, in which a gas is used as the working fluid. The gas does not undergo any phase change during the cycle, consequently, all the internal heat transfer processes are sensible heat transfer processes. Gas cycle refrigeration systems find applications in air craft cabin cooling and also in the liquefaction of various gases. In the present chapter gas cycle refrigeration systems based on air are discussed.

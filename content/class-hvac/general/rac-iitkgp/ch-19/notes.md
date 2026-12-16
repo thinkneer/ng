@@ -1,5 +1,15 @@
 # Lesson 19 · Performance of Reciprocating Compressors
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 21 · Compressor (contd.)
+youtube: https://www.youtube.com/watch?v=Aqy26kszMc0
+channel: nptelhrd
+note: Lecture 21 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches compressors over Lectures 20–25 ([Lecture 20](https://www.youtube.com/watch?v=NakOoD-G0IY), [Lecture 21](https://www.youtube.com/watch?v=Aqy26kszMc0), [Lecture 22](https://www.youtube.com/watch?v=49Ck_WZQbnA), [Lecture 23](https://www.youtube.com/watch?v=8HG6ma-CmBo), [Lecture 24](https://www.youtube.com/watch?v=VhTrcHW_6VY), [Lecture 25](https://www.youtube.com/watch?v=o5yk9fgOfT4)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 19.1 Ideal compressor with clearance
 
 ### 19.1.1 Effect of evaporator temperature

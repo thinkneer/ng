@@ -1,5 +1,15 @@
 # Lesson 15 · Vapour Absorption Refrigeration Systems Based on Water–Lithium Bromide Pair
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 15 · Vapour Absorption Refrigeration System
+youtube: https://www.youtube.com/watch?v=Ghp-O1bMMuU
+channel: nptelhrd
+note: Lecture 15 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour absorption systems over Lectures 14–17 ([Lecture 14](https://www.youtube.com/watch?v=wo2mGZzFBj0), [Lecture 15](https://www.youtube.com/watch?v=Ghp-O1bMMuU), [Lecture 16](https://www.youtube.com/watch?v=It2ZlVcR-_4), [Lecture 17](https://www.youtube.com/watch?v=SLuN4xxkTZE)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 15.1 Introduction
 
 Vapour absorption refrigeration systems using water-lithium bromide pair are extensively used in large capacity air conditioning systems. In these systems water is used as refrigerant and a solution of lithium bromide in water is used as absorbent. Since water is used as refrigerant, using these systems it is not possible to provide refrigeration at sub-zero temperatures. Hence it is used only in applications requiring refrigeration at temperatures above 0 °C. Hence these systems are used for air conditioning applications. The analysis of this system is relatively easy as the vapour generated in the generator is almost pure refrigerant (water), unlike ammonia-water systems where both ammonia and water vapour are generated in the generator.
