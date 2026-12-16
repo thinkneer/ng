@@ -33,6 +33,8 @@ No board sets this book. The problems this chapter teaches you to solve:
 - **Hygienic AHU skins:** stainless 304 inner skin, pre-painted outer skin.
 - **Galvanic corrosion rule:** small anode beside large cathode corrodes fastest.
 - **Stainless identity check:** mill certificate or test kit, not a magnet.
+- **Coastal clause with no paint named:** classify the site and ask for the system at tender.
+- **First rust on new rooftop units:** usually site-made: carbon-steel screws and drilling swarf.
 
 ## Key formulas
 

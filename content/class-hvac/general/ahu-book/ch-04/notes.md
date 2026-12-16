@@ -258,3 +258,35 @@ lines: 4
 ```
 
 **In one breath:** review each skin separately (grade, thickness, zinc mass, paint classes, edge and fixing protection), check edges and fixings on delivery, verify stainless by certificate, not by magnet, and expect rooftop coastal failures to start at edges and screws.
+
+## Project file: the coastal hospital FAHUs
+
+The same imagined project as Ch 3: four rooftop FAHUs for a hospital about 800 m from a Gulf sea front. Here we follow their skins from the tender to the first summer.
+
+**1 · Tender: reading the specification.** The skin clause (our wording of a typical one) asks for *outer skin pre-painted galvanised steel suitable for a coastal environment; inner skin galvanised steel, SS304 in wet sections*. "Suitable for a coastal environment" names no paint system, so it decides nothing. Classify the site first: 800 m from the sea, on a roof, is C5 at least. The maker's standard outer skin is often a PE25-type polyester (RC3, about 360 h salt spray, not meant for marine sites), so it does not comply in spirit even if the clause cannot prove it. Raise a query (*which paint system or salt-spray class is required?*) and price the base offer with a marine-grade system (PVDF or a thicker coastal system), with 316 or aluminium outer skins as an alternative. The inner clause hides a second trap: "wet sections" must be listed (coil, drain pan area, humidifier), and with salt-laden fresh air on the coil, 316 there is worth an alternative price too.
+
+**Why the paint carries the whole life.** Once the paint is gone, Z275 gives about 20 µm of zinc a face; at C5 rates of 4.2–8.4 µm a year that is
+
+$$t \approx \dfrac{20}{8.4} \text{ to } \dfrac{20}{4.2} \approx 2.4 \text{ to } 4.8 \text{ years}$$
+
+before red rust. That is why the tender answer is about the paint system and the edges, not the zinc.
+
+**2 · Submittal.** Ask the maker for each skin separately: grade, thickness, zinc mass, the paint system with RC and Ruv classes or salt-spray hours to a named standard, and how cut edges and fixings are protected. The first submittal lists "A2 stainless fixings" for the roof units; ask for A4 (316) on a coastal roof.
+
+**3 · Factory.** Check mill certificates against the inner skins in the coil section (a magnet does not settle 304 against GI). Look at how cut edges on the outer skin are sealed or folded, because that is where coastal rust starts.
+
+**4 · Delivery and storage.** Rigging chains scratch the outer paint on two sections. Touch up only with the maker's repair system, the same day, before the salt air finds the zinc.
+
+**5 · Installation.** The duct installer fixes flanges to the outer skin with carbon-steel self-drilling screws, and leaves drilling swarf on the roof of the units. Both rust within weeks: change the screws to stainless (A4), and brush and vacuum the swarf, because iron filings lying on paint make rust spots that look like failed skins. Isolate galvanised support steel from any stainless skin with a gasket or sleeve.
+
+**6 · Start-up.** Nothing in the skins shows at start-up; this is the stage to photograph every unit face and edge, so the first-summer survey has a baseline.
+
+**7 · First summer.** Rust streaks start at screw heads and panel edges on the sea-facing side, and white zinc corrosion shows where a GI inner skin meets the drain pan. Both were decided at tender: fixings, edge protection and the list of wet sections.
+
+```ng-explain
+id: ch04-explain-project
+prompt: On paper, write the tender query and the compliance line you would raise against the clause "outer skin pre-painted GI suitable for a coastal environment" for a rooftop unit 800 m from the sea.
+lines: 4
+```
+
+**In one breath:** a coastal clause that names no paint system must be pinned down at tender (site class, paint system, wet sections, fixings), because the zinc alone lasts only a few years at C5; then check certificates and edges in the factory, touch up scratches the same day, and keep carbon-steel screws and swarf off the units on site.

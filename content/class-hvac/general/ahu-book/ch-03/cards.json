@@ -108,5 +108,13 @@
   "back": "Stiffness grows with the square of skin spacing: 50 mm is about 4× a 25 mm panel. Skin thickness counts only linearly.",
   "stars": 2,
   "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Thin and deep sandwich panels compared\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,40 H100 M20,60 H100 M140,30 H220 M140,90 H220\" class=\"u\" stroke-width=\"3\"/><text x=\"36\" y=\"84\" fill=\"currentColor\" stroke=\"none\">25 mm</text><text x=\"160\" y=\"112\" fill=\"currentColor\" stroke=\"none\">50 mm: ×4</text><text x=\"150\" y=\"64\" fill=\"currentColor\" stroke=\"none\">d²</text></svg>"
+ },
+ {
+  "id": "project-casing",
+  "kind": "process",
+  "title": "Casing traps in the project file",
+  "back": "Tender traps: an 'or' in the fire line, and TB2 on a humid roof (frame needs kb ≈ 0.82). First faults: frame drips, door leaks.",
+  "stars": 3,
+  "svg": "<svg viewBox=\"0 0 280 90\" role=\"img\" aria-label=\"Seven project stages on a line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,40 H260\"/><circle cx=\"20\" cy=\"40\" r=\"6\" stroke=\"#E0B400\" /><text x=\"14\" y=\"68\" fill=\"currentColor\" stroke=\"none\">1</text><circle cx=\"60\" cy=\"40\" r=\"6\" /><text x=\"54\" y=\"68\" fill=\"currentColor\" stroke=\"none\">2</text><circle cx=\"100\" cy=\"40\" r=\"6\" /><text x=\"94\" y=\"68\" fill=\"currentColor\" stroke=\"none\">3</text><circle cx=\"140\" cy=\"40\" r=\"6\" /><text x=\"134\" y=\"68\" fill=\"currentColor\" stroke=\"none\">4</text><circle cx=\"180\" cy=\"40\" r=\"6\" /><text x=\"174\" y=\"68\" fill=\"currentColor\" stroke=\"none\">5</text><circle cx=\"220\" cy=\"40\" r=\"6\" /><text x=\"214\" y=\"68\" fill=\"currentColor\" stroke=\"none\">6</text><circle cx=\"260\" cy=\"40\" r=\"6\" /><text x=\"254\" y=\"68\" fill=\"currentColor\" stroke=\"none\">7</text><text x=\"10\" y=\"22\" fill=\"currentColor\" stroke=\"none\">tender</text><text x=\"222\" y=\"22\" fill=\"currentColor\" stroke=\"none\">summer</text></svg>"
  }
 ]
