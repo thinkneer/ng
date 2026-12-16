@@ -111,6 +111,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 _(write when Class 9 is finished)_
 
 ## Run notes (newest first)
+- 2026-12-16 · Class 9 Hindi ch-12 घर की याद (ihga112 from Drive, 13 pages, poem pages 2–6): a **two-column poem** needs `"columns": true` beside `"verse": true`, else the two columns interleave line by line (check items.txt: the first lines must run down one column); the last page with far-apart columns still interleaves.
+- A poem of memory and concealment works best when the hinge is drawn as a **route** (जेल → सावन → घर) with the "say / don't say" lists inside the figure, plus an `ng-compare` of कहना vs न कहना: the poem's turn (hiding grief = sacrifice) becomes something a student can point to.
+- Count metre on 3–4 lines of different shapes before naming a chhand (14 matras held on every line tried, incl. "हे सजीले हरे सावन"); hedge the chhand name.
+- When the book prints no video links and NCERT has none, hindwi.org's poet video page gives a real recitation id (oEmbed it); Hindi Kavita (Manish Gupta) is a second reputable source for the poet.
+- Old units in a poem (सेर) are an easy honest number: a `ng-numerical` conversion that also explains *why* the poet gives it (to reassure the family).
 - 2026-12-16 · Class 9 Hindi ch-11 झाँसी की रानी (ihga111 from Drive, 18 pages, poem pages 2–8): a 16-stanza **narrative ballad** works as one section per episode in stanza order (1857, childhood, marriage, lapse, auction, unity, heroes, battle, death) plus story-craft, beauty, metre, science, grammar, idioms, shared-struggle and writing sections; the book's own timeline activity became a year-by-year fill.
 - The map was the right picture: the poem names a dozen places, so a schematic map (labels ≥ 20 units from pins, checked by script, rivers drawn through the right dots) carries the route Jhansi → Kalpi → Gwalior and the spread of 1857.
 - History inside a poem needs hedged facts in side notes (birth year 1835 vs 1827–30, so "23 by the poem"; Bhonsle property auctioned in Calcutta); the poem's own lines carry the policy names students must write (हड़प नीति for "लावारिस का वारिस").
