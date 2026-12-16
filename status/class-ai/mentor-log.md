@@ -14,4 +14,4 @@ Format:
 (none yet)
 
 ## Entries
-(none yet: the mentor checks of Chapter 1 and Chapter 2 are waiting for his answers)
+(none yet: the mentor checks of Chapters 1, 2 and 3 are waiting for his answers; checked 16 Dec 2026 in every "AI mentor" run thread)

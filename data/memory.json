@@ -6426,6 +6426,35 @@
    "card": true
   }
  ],
+ "pursuit-ai/ch-03": [
+  {
+   "id": "c03-rank-nullity",
+   "title": "Rank plus nullity is…",
+   "trick": "**Every input direction is either passed on or crushed**",
+   "meaning": [
+    "rank (passed on) + nullity (crushed to zero) = $n$, the number of columns."
+   ],
+   "prompt": "State rank–nullity in words."
+  },
+  {
+   "id": "c03-never-square",
+   "title": "Why not just solve the normal equations?",
+   "trick": "**Square the matrix, square the trouble**",
+   "meaning": [
+    "$\\kappa(X^\\top X)=\\kappa(X)^2$: forming $X^\\top X$ can double the digits lost. Factor $X=QR$ instead."
+   ],
+   "prompt": "What happens to the condition number when you form $X^\\top X$?"
+  },
+  {
+   "id": "square-trouble",
+   "title": "Why not the normal equations?",
+   "trick": "Why not the normal equations?",
+   "meaning": [
+    "Square the matrix, square the trouble: up to twice the digits lost. Läuchli's matrix with ε = 10⁻⁸ becomes exactly singular."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",

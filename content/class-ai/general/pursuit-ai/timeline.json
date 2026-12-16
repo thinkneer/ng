@@ -196,12 +196,28 @@
    "chapter": "ch-16"
   },
   {
+   "year": 1958,
+   "who": "Alston Householder",
+   "where": "Oak Ridge, USA",
+   "idea": "Shows how to make a matrix triangular with a chain of reflections, each a mirror that zeroes one column below the diagonal.",
+   "then": "The stable way to build Q and R that least-squares libraries still use.",
+   "chapter": "ch-03"
+  },
+  {
    "year": 1963,
    "who": "Edward Lorenz",
    "where": "MIT",
    "idea": "Three simple equations of a weather model turn out to be chaotic: tiny changes in the start grow without limit.",
    "then": "Why training dynamics and exploding gradients need the tools of dynamical systems.",
    "chapter": "ch-15"
+  },
+  {
+   "year": 1965,
+   "who": "Gene Golub",
+   "where": "Stanford, USA",
+   "idea": "Solves least-squares problems with Householder's QR instead of the normal equations, so the condition number is never squared.",
+   "then": "Why a careful fit factors the data matrix instead of forming X-transpose-X.",
+   "chapter": "ch-03"
   },
   {
    "year": 1968,
