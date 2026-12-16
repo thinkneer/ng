@@ -1,0 +1,750 @@
+[
+ {
+  "id": "hv-ahu-00-q01",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "At sea level, air at 46 °C compared with air at 12 °C is:",
+  "options": [
+   "denser",
+   "lighter",
+   "the same density",
+   "denser only if humid"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** ρ = p/(RT): hotter air is lighter."
+ },
+ {
+  "id": "hv-ahu-00-q02",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A cold surface gets wet when its temperature is below the air's:",
+  "options": [
+   "dry-bulb temperature",
+   "wet-bulb temperature",
+   "dew point",
+   "enthalpy"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Dew point."
+ },
+ {
+  "id": "hv-ahu-00-q03",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "If a fan runs 10 % faster on the same system, its power rises by about:",
+  "options": [
+   "10 %",
+   "21 %",
+   "33 %",
+   "50 %"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** 1.1³ ≈ 1.33."
+ },
+ {
+  "id": "hv-ahu-00-q04",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Doubling the airflow through a coil makes its pressure drop about:",
+  "options": [
+   "the same",
+   "twice",
+   "four times",
+   "half"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Δp ∝ q²."
+ },
+ {
+  "id": "hv-ahu-00-q05",
+  "chapter": "ch-00",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** On a Gulf coast, a humid night can load a FAHU coil more than the hottest afternoon.<br>**Reason (R):** Humid air holds much of its energy in its water vapour.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-00-q06",
+  "chapter": "ch-00",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A hotter afternoon always makes a cold surface wetter than a cooler morning.<br>**Reason (R):** Water appears on a surface below the dew point.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false (afternoon air is often drier); R is true."
+ },
+ {
+  "id": "hv-ahu-00-q07",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: gas law",
+  "stem": "A unit moves 4.0 m³/s of air at 30 °C and 101 325 Pa. Find the density and the mass flow.",
+  "hint": "ρ = p/(RT), then ṁ = ρ q.",
+  "model_answer": "**Approach:** gas law.\n\n$$\\rho = \\frac{101\\,325}{287 \\times 303.15} \\approx 1.165 \\text{ kg/m}^3$$\n\n$$\\boxed{\\dot m \\approx 4.66 \\text{ kg/s}}$$\n\n**Where people slip:** using 30 instead of 303.15 K.\n\n:::tip A complete answer shows\n- density\n- mass flow\n:::",
+  "scheme": [
+   {
+    "step": "1.165",
+    "marks": 1
+   },
+   {
+    "step": "4.66 kg/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q08",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "Find the enthalpy of air at 40 °C with a humidity ratio of 0.020 kg/kg, and say how much of it is in the water.",
+  "hint": "h = 1.006t + w(2501 + 1.86t).",
+  "model_answer": "**Approach:** the two terms.\n\n$$1.006 \\times 40 \\approx 40.2$$\n\n$$0.020 \\times (2501 + 74.4) \\approx 51.5$$\n\n$$\\boxed{h \\approx 91.7 \\text{ kJ/kg; 51.5 in the water}}$$\n\n**Where people slip:** w in g/kg.\n\n:::tip A complete answer shows\n- dry-air term\n- water term and total\n:::",
+  "scheme": [
+   {
+    "step": "Dry-air term",
+    "marks": 1
+   },
+   {
+    "step": "Water term, total",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q09",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "Air is at 30 °C and 70 % RH. Find its dew point using the Magnus form (p_ws = 0.61094 e^{17.625t/(t+243.04)} kPa).",
+  "hint": "p_v = RH × p_ws, then invert.",
+  "model_answer": "**Approach:** vapour pressure, then the temperature where it saturates.\n\n$$p_{ws}(30) \\approx 4.24 \\text{ kPa}$$\n\n$$p_v = 0.7 \\times 4.24 \\approx 2.97 \\text{ kPa}$$\n\n$$\\boxed{T_{dp} \\approx 23.9 \\text{ °C}}$$\n\n**Where people slip:** using RH as 70, not 0.7.\n\n:::tip A complete answer shows\n- vapour pressure\n- dew point\n:::",
+  "scheme": [
+   {
+    "step": "p_v",
+    "marks": 1
+   },
+   {
+    "step": "23.9 °C",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q10",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fluid mechanics",
+  "stem": "Find the velocity pressure of air (1.2 kg/m³) at 8 m/s, in Pa and mm of water.",
+  "hint": "p_v = ½ρv².",
+  "model_answer": "**Approach:** kinetic energy per volume.\n\n$$p_v = 0.5 \\times 1.2 \\times 8^2 = 38.4 \\text{ Pa}$$\n\n$$\\boxed{\\approx 3.9 \\text{ mm of water}}$$\n\n**Where people slip:** forgetting the ½.\n\n:::tip A complete answer shows\n- Pa\n- mm\n:::",
+  "scheme": [
+   {
+    "step": "38.4 Pa",
+    "marks": 1
+   },
+   {
+    "step": "3.9 mm",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q11",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a FAHU is sized by mass flow, not volume flow.",
+  "hint": "What carries heat and water?",
+  "model_answer": "**Approach:** what the air carries.\n\n1. Heat and water travel <u>per kilogram</u> of air: load = ṁ Δh.\n2. The same volume holds <u>less mass when hot</u>: 5.5 m³/s is 6.1 kg/s at 46 °C, 6.8 at 12 °C.\n3. So state the <mark>density basis</mark> of any volume, or the coil and fan are sized for the wrong air.\n\n**Where people slip:** treating m³/s as fixed mass.\n\n:::tip A complete answer shows\n- per kg\n- density changes\n- consequence\n:::",
+  "scheme": [
+   {
+    "step": "Per kg",
+    "marks": 1
+   },
+   {
+    "step": "Density",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q12",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain the difference between sensible and latent heat in a cooling coil, and where the latent heat leaves the unit.",
+  "hint": "Temperature versus water.",
+  "model_answer": "**Approach:** the two parts of Δh.\n\n1. <u>Sensible</u>: the air's temperature falls (the 1.006 t term).\n2. <u>Latent</u>: water vapour condenses on fins below the dew point (the w × 2501 term).\n3. The latent heat leaves as <mark>condensate down the drain</mark>; its heat goes into the chilled water.\n\n**Where people slip:** thinking a coil only cools.\n\n:::tip A complete answer shows\n- sensible\n- latent\n- drain\n:::",
+  "scheme": [
+   {
+    "step": "Sensible",
+    "marks": 1
+   },
+   {
+    "step": "Latent",
+    "marks": 1
+   },
+   {
+    "step": "Drain",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q13",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does a steel frame line sweat when the panel beside it stays dry?",
+  "hint": "Compare U-values and surface temperatures.",
+  "model_answer": "**Approach:** heat flow sets surface temperature.\n\n1. The foam panel has U ≈ 0.4: little heat flows, so the outer skin stays near outdoor air.\n2. The steel frame has U ≈ 5: much more heat flows, so its outer surface runs <u>far below</u> outdoor air.\n3. When that surface falls below the <mark>dew point</mark>, it sweats. That is a thermal bridge.\n\n**Where people slip:** blaming thin foam.\n\n:::tip A complete answer shows\n- panel\n- frame\n- dew point\n:::",
+  "scheme": [
+   {
+    "step": "Panel",
+    "marks": 1
+   },
+   {
+    "step": "Frame",
+    "marks": 1
+   },
+   {
+    "step": "Dew point",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q14",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain, with fan and system curves, why airflow falls when filters load.",
+  "hint": "Where do the curves cross?",
+  "model_answer": "**Approach:** operating point.\n\n1. The system curve is Δp = k q²; loading filters <u>raises k</u>, so it steepens.\n2. The fan curve at fixed speed falls with flow.\n3. The crossing point slides to <mark>less air at more pressure</mark>; to win the air back the fan must speed up.\n\n**Where people slip:** thinking a fan always moves its rated flow.\n\n:::tip A complete answer shows\n- system steepens\n- fan curve\n- new point\n:::",
+  "scheme": [
+   {
+    "step": "System",
+    "marks": 1
+   },
+   {
+    "step": "Fan",
+    "marks": 1
+   },
+   {
+    "step": "Point",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q15",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A FAHU moves 3.0 m³/s of outdoor air at 46 °C (dew point 24 °C, w = 0.0188) and delivers it at 13 °C, nearly saturated (w = 0.0089). Find the mass flow, both enthalpies, the coil load and the condensate per hour.",
+  "hint": "ρ at 46 °C; h formula; ṁ Δh; ṁ Δw.",
+  "model_answer": "**Approach:** energy and water balance on the coil.\n\n**Given:** 3.0 m³/s at 46 °C; w 0.0188 → 0.0089<br>**To find:** ṁ, h, Q, condensate\n\n**Solution:**\n\n$$\\rho_{46} \\approx 1.106 \\Rightarrow \\dot m \\approx 3.32 \\text{ kg/s}$$\n\n$$h_{on} \\approx 95.0, \\quad h_{off} \\approx 35.1 \\text{ kJ/kg}$$\n\n$$\\dot Q \\approx 3.32 \\times 59.9 \\approx 199 \\text{ kW}$$\n\n$$\\boxed{\\approx 199 \\text{ kW}, \\; \\approx 121 \\text{ L/h}}$$\n\n**Check:** about 1/2 of the project unit's load at about 1/2 the air.\n\n:::tip A complete answer shows\n- mass flow\n- h on\n- h off\n- load\n- condensate\n:::\n\n**Where people slip:** using 12 °C off-coil h for 13 °C.\n\n**Going further:** what does a 75 % wheel do to this load?",
+  "scheme": [
+   {
+    "step": "ṁ",
+    "marks": 1
+   },
+   {
+    "step": "h on",
+    "marks": 1
+   },
+   {
+    "step": "h off",
+    "marks": 1
+   },
+   {
+    "step": "Load",
+    "marks": 1
+   },
+   {
+    "step": "Condensate",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q16",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "The project FAHU (6.3 kg/s) meets a humid night: 34 °C, dew point 30 °C (w = 0.0271). Off-coil is 12 °C with w = 0.0083. Find the enthalpies, the load, the condensate per hour and the load in tons of refrigeration (1 TR = 3.517 kW). Compare with the 390 kW hot day.",
+  "hint": "h formula, then ṁ Δh.",
+  "model_answer": "**Approach:** energy balance at the humid design state.\n\n**Given:** 6.3 kg/s; 34 °C, 0.0271 → 12 °C, 0.0083<br>**To find:** Q, condensate, TR\n\n**Solution:**\n\n$$h_{on} \\approx 103.8, \\quad h_{off} \\approx 32.9$$\n\n$$\\dot Q \\approx 6.3 \\times 70.9 \\approx 447 \\text{ kW}$$\n\nCondensate: $6.3 \\times 0.0188 \\times 3600$\n\n$$\\approx 428 \\text{ L/h}$$\n\n$$\\boxed{\\approx 447 \\text{ kW} \\approx 127 \\text{ TR}}$$\n\nAbout 15 % more than the hot day, with nearly twice the water.\n\n:::tip A complete answer shows\n- enthalpies\n- load\n- condensate\n- TR\n- comparison\n:::\n\n**Where people slip:** sizing only for the hottest hour.\n\n**Going further:** which part of the load does the drain carry?",
+  "scheme": [
+   {
+    "step": "h",
+    "marks": 1
+   },
+   {
+    "step": "Load",
+    "marks": 1
+   },
+   {
+    "step": "Condensate",
+    "marks": 1
+   },
+   {
+    "step": "TR",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q17",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat transfer",
+  "stem": "A coil section is 12 °C inside; outside air is 34 °C with a 30 °C dew point. Films: 1/25 inside, 0.1 outside. Compare outside surface temperatures for (a) 50 mm PUF (k = 0.022), (b) 50 mm mineral wool (k = 0.035), (c) a bare steel frame (R = 0.05 in place of insulation), (d) the frame with a 0.15 m²·K/W thermal break added. Which sweat?",
+  "hint": "U = 1/ΣR; T_s = T_out − U ΔT R_so.",
+  "model_answer": "**Approach:** resistances in series, then the outer film.\n\n**Given:** 12 / 34 °C; dew 30 °C<br>**To find:** four surface temperatures\n\n**Solution:**\n\n(a) U ≈ 0.41 → T_s ≈ 33.1 °C\n\n(b) U ≈ 0.64 → T_s ≈ 32.6 °C\n\n(c) U ≈ 5.26 → T_s ≈ 22.4 °C\n\n(d) U ≈ 2.94 → T_s ≈ 27.5 °C\n\n$$\\boxed{\\text{(c) and (d) sweat; (a) and (b) dry}}$$\n\nInsulation type hardly matters; the <mark>frame</mark> decides. Even a break may not be enough on a 30 °C dew-point night.\n\n:::tip A complete answer shows\n- (a)\n- (b)\n- (c)\n- (d)\n- verdict\n:::\n\n**Where people slip:** thicker foam as the cure.\n\n**Going further:** what R would the frame need to stay above 30 °C?",
+  "scheme": [
+   {
+    "step": "(a)",
+    "marks": 1
+   },
+   {
+    "step": "(b)",
+    "marks": 1
+   },
+   {
+    "step": "(c)",
+    "marks": 1
+   },
+   {
+    "step": "(d)",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q18",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan and system",
+  "stem": "A system gives 1000 Pa at 5.5 m³/s clean and 1205 Pa at 5.5 m³/s dirty. Find k for both. If the fan delivered about 1000 Pa whatever the flow (a flat curve), what flow would it reach dirty? A 10 % speed rise gives what pressure and power factors?",
+  "hint": "Δp = k q²; fan laws.",
+  "model_answer": "**Approach:** system curves, then fan laws.\n\n**Given:** 1000 and 1205 Pa at 5.5 m³/s<br>**To find:** k, flow, factors\n\n**Solution:**\n\n$$k_{clean} \\approx 33.1, \\quad k_{dirty} \\approx 39.8$$\n\n$$q = 5.5\\sqrt{1000/1205} \\approx 5.0 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{\\Delta p \\times 1.21, \\; P \\times 1.33}$$\n\n**Check:** a real fan curve falls with flow, so the true dirty flow sits between 5.0 and 5.5 (about 5.2 on the Ch 0 curve).\n\n:::tip A complete answer shows\n- k clean\n- k dirty\n- flow\n- pressure factor\n- power factor\n:::\n\n**Where people slip:** applying fan laws across two different systems.\n\n**Going further:** how would you draw both operating points?",
+  "scheme": [
+   {
+    "step": "k clean",
+    "marks": 1
+   },
+   {
+    "step": "k dirty",
+    "marks": 1
+   },
+   {
+    "step": "Flow",
+    "marks": 1
+   },
+   {
+    "step": "1.21",
+    "marks": 1
+   },
+   {
+    "step": "1.33",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q19",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan laws",
+  "stem": "A fan gives 5.5 m³/s at 1000 Pa for 9.2 kW. Filters load so the system needs 1205 Pa for 5.5 m³/s. Using the fan laws on the dirty system, what speed ratio and power keep 5.5 m³/s? Why is the fan-law answer only approximate?",
+  "hint": "Δp ∝ n² at the new point.",
+  "model_answer": "**Approach:** to keep flow on a steeper system, raise pressure by speed.\n\n**Given:** 1000 → 1205 Pa at 5.5 m³/s; 9.2 kW<br>**To find:** n ratio, P\n\n**Solution:**\n\n$$n_2/n_1 = \\sqrt{1205/1000} \\approx 1.098$$\n\n$$P_2 \\approx 9.2 \\times 1.205 \\approx 11.1 \\text{ kW}$$\n\n(same flow, same efficiency)\n\n$$\\boxed{\\approx 10 \\% \\text{ faster, about 11 kW}}$$\n\nFan laws link points on the <u>same system curve</u>; here the system changed, so use $P = q\\Delta p/\\eta$ at the new point. Efficiency also shifts with speed.\n\n:::tip A complete answer shows\n- speed ratio\n- why not cube\n- power\n- efficiency note\n- verdict\n:::\n\n**Where people slip:** cubing the speed ratio (≈ 12.2 kW) on a changed system.\n\n**Going further:** what if the motor is 11 kW?",
+  "scheme": [
+   {
+    "step": "Speed ratio",
+    "marks": 1
+   },
+   {
+    "step": "Method",
+    "marks": 1
+   },
+   {
+    "step": "Power",
+    "marks": 1
+   },
+   {
+    "step": "Efficiency",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q20",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan laws",
+  "stem": "At night the FAHU's airflow is cut from 5.5 to 5.0 m³/s on the same system. Using the fan laws, find the new speed ratio, pressure and power (9.2 kW at full), and the power saved. What must you check before cutting airflow on a FAHU?",
+  "hint": "Same system: fan laws apply.",
+  "model_answer": "**Approach:** fan laws on one system curve.\n\n**Given:** 5.5 → 5.0 m³/s; 1000 Pa; 9.2 kW<br>**To find:** n, Δp, P\n\n**Solution:**\n\n$$n_2/n_1 = 5.0/5.5 \\approx 0.909$$\n\n$$\\Delta p \\approx 1000 \\times 0.826 \\approx 826 \\text{ Pa}$$\n\n$$P \\approx 9.2 \\times 0.751 \\approx 6.9 \\text{ kW}$$\n\n$$\\boxed{\\approx 2.3 \\text{ kW saved}}$$\n\nCheck: the <mark>outdoor-air needs</mark> of the spaces (ventilation codes), building pressure, and the coil's control at lower flow.\n\n:::tip A complete answer shows\n- speed\n- pressure\n- power\n- saving\n- what to check\n:::\n\n**Where people slip:** cutting hospital fresh air for energy alone.\n\n**Going further:** why is the cube law so attractive here?",
+  "scheme": [
+   {
+    "step": "Speed",
+    "marks": 1
+   },
+   {
+    "step": "Pressure",
+    "marks": 1
+   },
+   {
+    "step": "Power",
+    "marks": 1
+   },
+   {
+    "step": "Saving",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q21",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: heat transfer",
+  "stem": "Explain, with numbers from this chapter, why the wet frame line in the puzzle is wet at 7 am (33 °C, dew 29 °C) and dry at 2 pm (43 °C, dew 18 °C). Frame U ≈ 5.3, inside 12 °C, R_so = 0.1.",
+  "hint": "Surface temperature, then compare with dew point.",
+  "model_answer": "**Approach:** surface temperature against dew point at each time.\n\n**Given:** U 5.3; 12 °C inside<br>**To find:** two surface temperatures\n\n**Solution:**\n\n$$T_{7am} \\approx 33 - 5.3 \\times 21 \\times 0.1 \\approx 21.9 \\text{ °C}$$\n\n$$T_{2pm} \\approx 43 - 5.3 \\times 31 \\times 0.1 \\approx 26.6 \\text{ °C}$$\n\n$$\\boxed{21.9 < 29: \\text{wet}; \\; 26.6 > 18: \\text{dry}}$$\n\nThe hotter air is <mark>drier</mark>: dew point, not temperature, decides.\n\n:::tip A complete answer shows\n- 7 am surface\n- 2 pm surface\n- 7 am verdict\n- 2 pm verdict\n- principle\n:::\n\n**Where people slip:** comparing the surface with the air temperature.\n\n**Going further:** what about the humid night at 34 °C, dew 30 °C?",
+  "scheme": [
+   {
+    "step": "7 am T",
+    "marks": 1
+   },
+   {
+    "step": "2 pm T",
+    "marks": 1
+   },
+   {
+    "step": "Wet",
+    "marks": 1
+   },
+   {
+    "step": "Dry",
+    "marks": 1
+   },
+   {
+    "step": "Principle",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q22",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "Air enters a coil at 6.3 kg/s and 95 kJ/kg and leaves at 33 kJ/kg. Chilled water rises 8 K (c = 4.19 kJ/kg·K). Find the coil load, the water flow in L/s, and what happens to the water flow if the plant only allows a 5 K rise.",
+  "hint": "Q air = Q water.",
+  "model_answer": "**Approach:** energy balance across the coil.\n\n**Given:** 6.3 kg/s, Δh 62; ΔT 8 K, then 5 K<br>**To find:** Q, water flows\n\n**Solution:**\n\n$$\\dot Q \\approx 6.3 \\times 62 \\approx 391 \\text{ kW}$$\n\n$$\\dot m_w = 391/(4.19 \\times 8) \\approx 11.7 \\text{ kg/s}$$\n\n$$\\boxed{\\approx 11.7 \\text{ L/s at 8 K; } \\approx 18.7 \\text{ L/s at 5 K}}$$\n\nA smaller rise needs <u>60 % more water</u>: bigger pipes and pumps.\n\n:::tip A complete answer shows\n- load\n- balance\n- 8 K flow\n- 5 K flow\n- consequence\n:::\n\n**Where people slip:** forgetting that air load must equal water load.\n\n**Going further:** why does the project's wheel cut this to about 7 L/s?",
+  "scheme": [
+   {
+    "step": "Load",
+    "marks": 1
+   },
+   {
+    "step": "Balance",
+    "marks": 1
+   },
+   {
+    "step": "8 K",
+    "marks": 1
+   },
+   {
+    "step": "5 K",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q23",
+  "chapter": "ch-00",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the hospital's FAHU-01 moves 5.5 m³/s. The facility manager asks: 'Why is the coil so big if the air only cools from 46 to 12 °C?'*",
+  "hint": "Use enthalpy, not temperature.",
+  "parts": [
+   {
+    "stem": "Mass flow?",
+    "marks": 1,
+    "model_answer": "About 6.3 kg/s."
+   },
+   {
+    "stem": "Sensible part on the hot day?",
+    "marks": 1,
+    "model_answer": "6.3 × 1.006 × 34 ≈ 215 kW."
+   },
+   {
+    "stem": "Total load?",
+    "marks": 1,
+    "model_answer": "6.3 × (95 − 33) ≈ 390 kW."
+   },
+   {
+    "stem": "Plain answer?",
+    "marks": 1,
+    "model_answer": "About 45 % of the coil's work is taking water out of the air."
+   }
+  ],
+  "model_answer": "**Approach:** sensible vs total.\n\n**(i)** 6.3 kg/s.\n\n**(ii)** ≈ 215 kW.\n\n**(iii)** ≈ 390 kW.\n\n**(iv)** <mark>Water removal</mark>.\n\n:::tip A complete answer shows\n- mass\n- sensible\n- total\n- explanation\n:::\n\n**Where people slip:** sizing from temperature alone.\n\n**Going further:** and on the humid night?"
+ },
+ {
+  "id": "hv-ahu-00-q24",
+  "chapter": "ch-00",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): a site engineer measures 5.1 m³/s at the fan after the coil (12 °C) and says the unit is 7 % short of 5.5 m³/s.*",
+  "hint": "Mass, not volume.",
+  "parts": [
+   {
+    "stem": "Density at 12 °C?",
+    "marks": 1,
+    "model_answer": "About 1.24 kg/m³."
+   },
+   {
+    "stem": "Mass flow?",
+    "marks": 1,
+    "model_answer": "5.1 × 1.24 ≈ 6.3 kg/s."
+   },
+   {
+    "stem": "Is it short?",
+    "marks": 1,
+    "model_answer": "No: 6.3 kg/s is the design mass flow."
+   },
+   {
+    "stem": "Lesson?",
+    "marks": 1,
+    "model_answer": "Always say the density basis of an airflow."
+   }
+  ],
+  "model_answer": "**Approach:** convert to mass.\n\n**(i)** 1.24.\n\n**(ii)** 6.3 kg/s.\n\n**(iii)** <mark>Not short</mark>.\n\n**(iv)** Density basis.\n\n:::tip A complete answer shows\n- density\n- mass\n- verdict\n- lesson\n:::\n\n**Where people slip:** comparing volumes at different temperatures.\n\n**Going further:** what would it read at the intake at 46 °C?"
+ },
+ {
+  "id": "hv-ahu-00-q25",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a new sales engineer, in two minutes, why a FAHU in the Gulf needs a much bigger coil than its temperature drop suggests.",
+  "hint": "Enthalpy, in plain words.",
+  "model_answer": "**Approach:** the panel tests whether you can make psychrometrics simple without being wrong.\n\n1. Outdoor air carries <u>heat and water</u>; the coil must remove both.\n2. On the hot day about half the work is <u>taking water out</u>; on a humid coastal night even more.\n3. So we size on <mark>energy per kilogram (enthalpy)</mark>, not on degrees: 46 → 12 °C is about 390 kW for one 5.5 m³/s unit.\n\n:::tip A complete answer shows\n- heat and water\n- share of water\n- enthalpy, with a number\n:::\n\n**Where people slip:** using jargon like 'latent' without explaining it.\n\n**Going further:** how would you show it on one slide?",
+  "scheme": [
+   {
+    "step": "Outdoor air carries heat and water; the coil must remove both.",
+    "marks": 1
+   },
+   {
+    "step": "On the hot day about half the work is taking water out; on a humid coastal night even more",
+    "marks": 1
+   },
+   {
+    "step": "So we size on energy per kilogram (enthalpy), not on degrees",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q26",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A client says your casing 'has bad insulation' because the frame sweats. How do you diagnose and answer?",
+  "hint": "Panel vs frame; dew point.",
+  "model_answer": "**Approach:** the panel tests first-principles diagnosis under a complaint.\n\n1. <u>Look where</u>: frame lines and door edges, or panel centres?\n2. <u>Measure</u> the surface temperature and the air's dew point; compare.\n3. If frame lines are below the dew point, it is a <mark>thermal bridge</mark>, not the insulation; offer a thermal-break frame or a better TB class.\n\n:::tip A complete answer shows\n- where\n- measure\n- explain and offer\n:::\n\n**Where people slip:** offering thicker foam.\n\n**Going further:** what would you change in the standard offer for coastal sites?",
+  "scheme": [
+   {
+    "step": "Look where",
+    "marks": 1
+   },
+   {
+    "step": "Measure the surface temperature and the air's dew point; compare.",
+    "marks": 1
+   },
+   {
+    "step": "If frame lines are below the dew point, it is a thermal bridge, not the insulation; offer ",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q27",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your selection software shows airflow only in m³/s at standard air. Should you add mass flow and the density basis to every printout? Build the case.",
+  "hint": "Value, cost, risk of confusion.",
+  "model_answer": "**Approach:** the panel tests whether a small clarity change is worth doing.\n\n1. <u>Problem</u>: offers compared at different densities; disputes at TAB (Ch 15–16).\n2. <u>Change</u>: print mass flow, air temperature and density at the intake and at the fan.\n3. <u>Cost</u>: a software change and training; little per unit.\n4. <u>Benefit</u>: fewer returned submittals and site disputes; consultants trust the numbers.\n5. <u>Risk</u>: a rival's 'standard air' figures look bigger; answer with a one-page note on why mass matters.\n\n:::tip A complete answer shows\n- problem\n- change\n- cost\n- benefit\n- risk\n:::\n\n**Where people slip:** treating it as a cosmetic change.\n\n**Going further:** how would you measure that it worked?",
+  "scheme": [
+   {
+    "step": "Problem",
+    "marks": 1
+   },
+   {
+    "step": "Change",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Benefit",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-00-q28",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Product training for your regional sales team is mostly product features. Propose a one-day 'physics behind the product' course and justify it.",
+  "hint": "What do they get wrong today?",
+  "model_answer": "**Approach:** the panel tests building capability, not just selling features.\n\n1. <u>Gap</u>: sales quote m³/s and kW without states; promise 'no sweating' without dew points.\n2. <u>Content</u>: mass vs volume, moist air and enthalpy, heat through walls, fan and system curves: four sessions with site examples.\n3. <u>Format</u>: worked numbers on paper and a site walk at a real unit.\n4. <u>Measure</u>: fewer technical queries escalated, fewer returned submittals.\n5. <u>Cost</u>: one day per person per year; trainer time; justify against one lost tender.\n\n:::tip A complete answer shows\n- gap\n- content\n- format\n- measure\n- cost\n:::\n\n**Where people slip:** a slide-heavy course with no numbers.\n\n**Going further:** who should teach it: product managers or engineers?",
+  "scheme": [
+   {
+    "step": "Gap",
+    "marks": 1
+   },
+   {
+    "step": "Content",
+    "marks": 1
+   },
+   {
+    "step": "Format",
+    "marks": 1
+   },
+   {
+    "step": "Measure",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   }
+  ]
+ }
+]

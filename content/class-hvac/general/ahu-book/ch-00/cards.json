@@ -1,0 +1,98 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: mass does the work",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">kilograms carry</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">heat and water</text></svg>",
+  "back": "A fan moves cubic metres; convert with density. 5.5 m³/s is about 6.3 kg/s.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: dew point decides",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">colder than dew,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">you'll get dew</text></svg>",
+  "back": "Any surface below the air's dew point gets wet, however hot the air is.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: fan meets system",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">curves cross =</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">operating point</text></svg>",
+  "back": "Add resistance and airflow falls unless the fan speeds up, at the cube of speed in power.",
+  "stars": 3
+ },
+ {
+  "id": "density",
+  "kind": "formula",
+  "title": "Air density from the gas law",
+  "tex": "\\rho=\\dfrac{p}{RT}",
+  "legend": [
+   "R = 287 J/(kg·K)",
+   "T = kelvin"
+  ],
+  "back": "12 °C ≈ 1.24 kg/m³, 46 °C ≈ 1.11. Mass flow = ρ q: 5.5 m³/s ≈ 6.3 kg/s.",
+  "stars": 3
+ },
+ {
+  "id": "enthalpy",
+  "kind": "formula",
+  "title": "Enthalpy of moist air",
+  "tex": "h=1.006t+w(2501+1.86t)",
+  "legend": [
+   "t = °C",
+   "w = kg/kg"
+  ],
+  "back": "Hot day 95, humid night 104, off-coil 33 kJ/kg. Most of a humid night's energy is in its water.",
+  "stars": 3
+ },
+ {
+  "id": "chart",
+  "kind": "figure",
+  "title": "Reading the psychrometric chart",
+  "svg": "ref: notes#ch00-chart",
+  "back": "Temperature across, water up. Move left at constant w to the curve: that is the dew point.",
+  "stars": 3
+ },
+ {
+  "id": "coil",
+  "kind": "formula",
+  "title": "Coil load and condensate",
+  "tex": "\\begin{gathered}\\dot Q=\\dot m\\,\\Delta h\\\\\\dot m_w=\\dot m\\,\\Delta w\\end{gathered}",
+  "legend": [
+   "ṁ = kg/s",
+   "Δh = kJ/kg"
+  ],
+  "back": "Project, no recovery: about 390 kW and 240 L/h by day; about 450 kW on a humid night.",
+  "stars": 3
+ },
+ {
+  "id": "wall",
+  "kind": "formula",
+  "title": "Outside surface temperature",
+  "tex": "T_s=T_{out}-U\\,\\Delta T\\,R_{so}",
+  "legend": [
+   "U = W/m²·K",
+   "R_so = 0.1 m²·K/W"
+  ],
+  "back": "Panel U 0.41 stays near outdoor air; a frame at U 5 falls to about 22 °C at 33 °C outside.",
+  "stars": 3
+ },
+ {
+  "id": "fan",
+  "kind": "figure",
+  "title": "Fan meets system",
+  "svg": "ref: notes#ch00-fan",
+  "back": "The fan runs where the curves cross. Dirty filters steepen the system: about 5.2 m³/s instead of 5.5.",
+  "stars": 3
+ },
+ {
+  "id": "laws",
+  "kind": "mnemonic",
+  "title": "Flow 1, pressure 2, power 3",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"fan laws\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><text x=\"15\" y=\"35\" fill=\"currentColor\" stroke=\"none\">q ∝ n</text><text x=\"15\" y=\"58\" fill=\"currentColor\" stroke=\"none\">Δp ∝ n²</text><text x=\"15\" y=\"81\" fill=\"currentColor\" stroke=\"none\">P ∝ n³</text></svg>",
+  "back": "10 % faster: about 10 % more air, 21 % more pressure, 33 % more power.",
+  "stars": 3
+ }
+]

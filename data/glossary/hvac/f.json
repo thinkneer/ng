@@ -55,6 +55,44 @@
    ]
   },
   {
+   "id": "fan-curve",
+   "word": "fan curve",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAN kurv",
+   "short": "The pressure a fan gives at each airflow, at one speed.",
+   "senses": [
+    {
+     "meaning": "A graph of the pressure a fan develops against the airflow it moves at a fixed speed; it falls as airflow rises. The fan runs where it crosses the system curve.",
+     "example": "With dirty filters the system curve steepens and the operating point slides down the fan curve to less air.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "system-curve",
+    "fan-laws"
+   ]
+  },
+  {
+   "id": "fan-laws",
+   "word": "fan laws",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAN lawz",
+   "short": "How flow, pressure and power of one fan change with its speed.",
+   "senses": [
+    {
+     "meaning": "For the same fan in the same air: flow varies with speed, pressure with speed squared and power with speed cubed.",
+     "example": "A 10 % speed rise gives about 10 % more air, 21 % more pressure and 33 % more power.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "fan-curve",
+    "system-curve"
+   ]
+  },
+  {
    "id": "figure-of-merit",
    "word": "figure of merit",
    "kind": "term",
