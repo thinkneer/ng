@@ -623,5 +623,125 @@
    }
   ],
   "model_answer": "**Approach:** check the unit's path from factory to service life.\n\n**(i)** Flat-rack or open-top.\n\n**(ii)** Weights, sizes, lifting points.\n\n**(iii)** <mark>Service space</mark> about 2.2 m.\n\n**(iv)** At GA review.\n\n:::tip A complete answer shows\n- transport\n- crane data\n- service space\n- when to catch it\n:::\n\n**Where people slip:** treating service space as an architect's problem.\n\n**Going further:** what changes if the wheel is supplied as a cassette in two halves?"
+ },
+ {
+  "id": "hv-ahu-01-q25",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"You have five minutes with a FAHU selection printout before a consultant meeting. What do you check, in what order?\"",
+  "hint": "Think from the air side outward: duty, then risk.",
+  "model_answer": "**Approach:** the panel wants a fast, ordered check that finds the expensive mistakes first.\n\n1. <u>Duty and basis</u>: airflow, ESP (external only?), the ambient cases selected (is the humid case there?), off-coil condition.\n2. <u>Risk sections</u>: coil face velocity and rows, wheel efficiency at the real airflows, fan motor margin.\n3. <u>Fit</u>: overall size and section splits against the site, handing, weight; then <mark>state what you would query</mark>.\n\n:::tip A complete answer shows\n- an order, not a list\n- the humid case and ESP basis\n- the sections that fail in the field\n- what you would query\n:::\n\n**Where people slip:** reading every line in printout order and running out of time before the coil.",
+  "scheme": [
+   {
+    "step": "Duty and basis",
+    "marks": 1
+   },
+   {
+    "step": "Risk sections",
+    "marks": 1
+   },
+   {
+    "step": "Fit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q26",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Why can a coastal FAHU coil see its worst hour at night? Explain it to a sales engineer without a chart.\"",
+  "hint": "Heat in the air includes the water it carries.",
+  "model_answer": "**Approach:** can you explain enthalpy in plain words and back it with one number?\n\n1. The coil removes heat <u>and water</u>; the water's latent heat is large.\n2. A humid 34 °C night carries more water than a dry 46 °C afternoon: about 104 against 95 kJ/kg.\n3. So the coil works harder at night: <mark>about 450 against 390 kW</mark> for a 5.5 m³/s unit.\n\n:::tip A complete answer shows\n- latent heat in plain words\n- the two enthalpies\n- the load comparison\n:::\n\n**Where people slip:** using jargon (enthalpy, dew point) without saying what it means.",
+  "scheme": [
+   {
+    "step": "The coil removes heat and water; the water's latent heat is large.",
+    "marks": 1
+   },
+   {
+    "step": "A humid 34 °C night carries more water than a dry 46 °C afternoon",
+    "marks": 1
+   },
+   {
+    "step": "So the coil works harder at night",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"You are product manager for a FAHU range in the GCC. How would you decide what goes into the standard offer and what stays an option?\"",
+  "hint": "Customer, competitor, cost, compliance, factory.",
+  "model_answer": "**Approach:** the panel tests whether you think in segments and evidence, not in features.\n\n1. <u>Segments</u>: hotels, hospitals, towers, district-cooled sites; what each specifies most often.\n2. <u>Evidence</u>: win/loss records, specification clauses that caused deviations, warranty claims.\n3. <u>Competitors</u>: what their standard offer includes at the same price point.\n4. <u>Cost and factory</u>: what a standard option costs to build in volume versus as a special.\n5. <u>Decision rule</u>: make standard what <mark>most tenders ask for and wins business</mark>; keep options for the rest, priced clearly.\n\n:::tip A complete answer shows\n- segments\n- data sources\n- competitors\n- cost\n- a decision rule\n:::\n\n**Where people slip:** listing features you like instead of how you would decide.\n\n**Going further:** what would you change first if win rates on hospital FAHUs were falling?",
+  "scheme": [
+   {
+    "step": "Segments",
+    "marks": 1
+   },
+   {
+    "step": "Evidence",
+    "marks": 1
+   },
+   {
+    "step": "Competitors",
+    "marks": 1
+   },
+   {
+    "step": "Cost and factory",
+    "marks": 1
+   },
+   {
+    "step": "Decision rule",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Consultants keep asking for a humid-night coil rating that your selection software does not print. What do you do?\"",
+  "hint": "Customer need, product change, interim fix, roll-out.",
+  "model_answer": "**Approach:** the panel wants to see you turn a field pain into a product change.\n\n1. <u>Confirm the need</u>: how many tenders ask, which consultants, what condition.\n2. <u>Interim</u>: a manual second selection run at the humid case, with a template for sales.\n3. <u>Product change</u>: a second ambient case in the software, with the design case chosen by the larger enthalpy.\n4. <u>Validation</u>: check the coil model against test data at high latent loads.\n5. <u>Roll-out</u>: train sales, update the submittal template; measure <mark>fewer rejected submittals</mark>.\n\n:::tip A complete answer shows\n- the need sized\n- an interim fix\n- the product change\n- validation\n- a success measure\n:::\n\n**Where people slip:** promising a software change with no interim answer for live tenders.",
+  "scheme": [
+   {
+    "step": "Confirm the need",
+    "marks": 1
+   },
+   {
+    "step": "Interim",
+    "marks": 1
+   },
+   {
+    "step": "Product change",
+    "marks": 1
+   },
+   {
+    "step": "Validation",
+    "marks": 1
+   },
+   {
+    "step": "Roll-out",
+    "marks": 1
+   }
+  ]
  }
 ]

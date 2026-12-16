@@ -14183,13 +14183,13 @@
                       },
                       "marks_hint": "Product depth, not marks",
                       "summary": "Five jobs of an AHU · the family: mixing AHU, FAHU, HRU, DX, packaged, hygienic · why the Gulf FAHU coil load is mostly moisture · humid nights vs hot days · section order, draw-through vs blow-through · face velocity and the wheel · reading a GA · project file: the schedule at tender",
-                      "questions": 24,
+                      "questions": 28,
                       "question_types": {
                         "mcq": 4,
                         "ar": 2,
                         "vsa2": 4,
-                        "sa3": 4,
-                        "la5": 6,
+                        "sa3": 6,
+                        "la5": 8,
                         "case": 4
                       },
                       "diagrams": [],
@@ -14222,13 +14222,13 @@
                       },
                       "marks_hint": "Product depth, not marks",
                       "summary": "Frame profiles, corners, frameless casings · base frame height and the trap · access doors, the force on them and which way they open · gaskets and compression set · EN 1886: model box vs real unit, 2025 changes · D, L, F, T/U, TB classes · project file: casing clause to first summer",
-                      "questions": 24,
+                      "questions": 28,
                       "question_types": {
                         "mcq": 4,
                         "ar": 2,
                         "vsa2": 4,
-                        "sa3": 4,
-                        "la5": 6,
+                        "sa3": 6,
+                        "la5": 8,
                         "case": 4
                       },
                       "diagrams": [],
@@ -14258,13 +14258,13 @@
                       },
                       "marks_hint": "Product depth, not marks",
                       "summary": "Panel layers · panel U-value · EN 1886 T, TB and L classes · where casings sweat and the thermal bridging factor · PUF, PIR and mineral wool compared · what the market offers as standard · fire classes and who decides · leakage load · submittal and site checks · project file: tender to first summer",
-                      "questions": 28,
+                      "questions": 32,
                       "question_types": {
                         "mcq": 5,
                         "ar": 1,
                         "vsa2": 3,
-                        "sa3": 5,
-                        "la5": 8,
+                        "sa3": 7,
+                        "la5": 10,
                         "case": 6
                       },
                       "diagrams": [],
@@ -14297,13 +14297,13 @@
                       },
                       "marks_hint": "Product depth, not marks",
                       "summary": "What a skin must do · Z275 and zinc life by ISO 9223 category · pre-painted GI, RC and Ruv classes, salt spray · cut-edge corrosion · stainless 304 vs 316, pitting, tea staining · galvanic corrosion · market offers · skins by location · site checks · project file: coastal tender to first summer",
-                      "questions": 25,
+                      "questions": 29,
                       "question_types": {
                         "mcq": 4,
                         "ar": 2,
                         "vsa2": 3,
-                        "sa3": 5,
-                        "la5": 5,
+                        "sa3": 7,
+                        "la5": 7,
                         "case": 6
                       },
                       "diagrams": [],
@@ -14336,22 +14336,74 @@
                       "number": 5,
                       "title": "Air intake: louvres, sand traps and weather hoods",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "What an intake must do · weather louvres and EN 13030 classes · coefficient of entry and pressure drop · how sand traps work · Stokes settling · efficiency vs face velocity · sizing and plenums · mesh, hoods, drains, materials · intake position · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "fill": 1,
+                        "numerical": 3,
+                        "mnemonic": 2,
+                        "figure": 1,
+                        "draw": 1
+                      },
+                      "words": 2976,
+                      "read_minutes": 11,
+                      "cards": 11,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-06",
                       "number": 6,
                       "title": "Dampers and mixing boxes",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Damper parts: frame, blades, edge and jamb seals, bearings, linkage · opposed vs parallel blades · damper authority · EN 1751 and AMCA leakage classes · leakage vs pressure · actuators, spring return, end switches · mixing and stratification · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "explain": 3,
+                        "numerical": 3,
+                        "mnemonic": 2,
+                        "steps": 1
+                      },
+                      "words": 2788,
+                      "read_minutes": 10,
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-07",
@@ -14501,10 +14553,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 4,
-                "mustknow": 4,
-                "formulas": 4,
-                "questions": 4,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 17
               },
               "exam_mode": null

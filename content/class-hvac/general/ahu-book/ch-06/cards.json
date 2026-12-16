@@ -1,0 +1,101 @@
+[
+ {
+  "id": "damper",
+  "kind": "figure",
+  "title": "Opposed-blade damper",
+  "svg": "ref: notes#ch06-damper",
+  "back": "Frame, blades, edge and jamb seals, bearings, linkage, actuator. Seals decide leakage; bearings and linkage decide if it still turns.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "opp-par",
+  "kind": "compare",
+  "title": "Opposed vs parallel",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"opposed, parallel\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">opposed</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">parallel</text></svg>",
+  "back": "Opposed: even response, modulating control. Parallel: steers air, open/shut and mixing.",
+  "stars": 3
+ },
+ {
+  "id": "authority",
+  "kind": "formula",
+  "title": "Damper authority",
+  "tex": "a=\\dfrac{\\Delta p_{d}}{\\Delta p_{d}+\\Delta p_{rest}}",
+  "legend": [
+   "Δp_d = open damper drop",
+   "Δp_rest = rest of system"
+  ],
+  "back": "Low authority: the first half of the stroke does little; control hunts.",
+  "stars": 3
+ },
+ {
+  "id": "leak-classes",
+  "kind": "compare",
+  "title": "Leakage classes",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"EN 1751 1–4, AMCA 1A–3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">EN 1751 1–4</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">AMCA 1A–3</text></svg>",
+  "back": "EN 1751 class 3: < 0.008 m³/s·m² at 100 Pa. AMCA 1A: 3 cfm/ft² at 1 in. w.g.",
+  "stars": 3
+ },
+ {
+  "id": "leak-sqrt",
+  "kind": "formula",
+  "title": "Leakage vs pressure",
+  "tex": "q=q_{ref}\\sqrt{\\Delta p/\\Delta p_{ref}}",
+  "legend": [
+   "q = leakage per m²",
+   "Δp = pressure across"
+  ],
+  "back": "A 2 m² class 1 damper at 250 Pa leaks about 0.63 m³/s: about 34 kW of Gulf outdoor air.",
+  "stars": 3
+ },
+ {
+  "id": "oo-pp",
+  "kind": "mnemonic",
+  "title": "Opposed Obeys, Parallel Points",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"O: obeys, P: points\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">O: obeys</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">P: points</text></svg>",
+  "back": "Opposed for the controller; parallel to point the air.",
+  "stars": 2
+ },
+ {
+  "id": "spring",
+  "kind": "process",
+  "title": "Spring return",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"power lost, spring, closed\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">power lost</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">spring</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">closed</text></svg>",
+  "back": "FAHU outdoor-air damper fails closed on power loss or fire signal. Test the direction.",
+  "stars": 3
+ },
+ {
+  "id": "open-prove",
+  "kind": "mnemonic",
+  "title": "Open, Prove, then Power",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"open, prove, power\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">open</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">prove</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">power</text></svg>",
+  "back": "Open the damper, prove it by end switch, then start the fan. On stop: fan off, then close.",
+  "stars": 3
+ },
+ {
+  "id": "stratify",
+  "kind": "process",
+  "title": "Stratification",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"hot humid, cool dry\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">hot humid</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">cool dry</text></svg>",
+  "back": "Unmixed layers wet one side of the coil and fool a single-point sensor. Aim streams together, add a mixer.",
+  "stars": 2
+ },
+ {
+  "id": "sand-linkage",
+  "kind": "compare",
+  "title": "Bearings and linkage in sand",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"nylon, sealed, external\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">nylon</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">sealed</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">external</text></svg>",
+  "back": "Nylon bearings and in-stream links jam with sand; sealed bearings and external linkage keep turning.",
+  "stars": 2
+ },
+ {
+  "id": "project-dampers",
+  "kind": "process",
+  "title": "Damper traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"class+ed., 2-pos, fail shut\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">class+ed.</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">2-pos</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">fail shut</text></svg>",
+  "back": "State leakage class and edition, two-position duty, fail-closed spring, torque with margin, external linkage.",
+  "stars": 3
+ }
+]

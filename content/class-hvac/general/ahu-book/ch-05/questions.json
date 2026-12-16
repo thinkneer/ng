@@ -1,0 +1,742 @@
+[
+ {
+  "id": "hv-ahu-05-q01",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a sand-trap louvre, which way do the channels run?",
+  "options": [
+   "Horizontal, like a weather louvre",
+   "Vertical, so caught sand can fall to drain holes",
+   "Diagonal at 45°",
+   "There are no channels, only mesh"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Vertical U-channels let the sand slide down to the foot."
+ },
+ {
+  "id": "hv-ahu-05-q02",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An EN 13030 class 'B3 up to 1.5 m/s' tells you that up to 1.5 m/s face velocity the louvre:",
+  "options": [
+   "keeps out 95–98.9 % of driven rain and has a fair coefficient of entry",
+   "keeps out all rain",
+   "stops 95 % of sand",
+   "has a pressure drop of 3 Pa"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** B is the water class (95–98.9 %); 3 is the airflow class (Ce 0.2–0.299)."
+ },
+ {
+  "id": "hv-ahu-05-q03",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why can no louvre stop 10 µm dust?",
+  "options": [
+   "It is too heavy",
+   "It settles at under 1 cm/s, so it follows the air round every turn",
+   "It sticks to the mesh",
+   "It dissolves in humid air"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Its settling velocity is tiny; it behaves like the air. Filters must stop it."
+ },
+ {
+  "id": "hv-ahu-05-q04",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A louvre's pressure drop at 2 m/s compared with 1 m/s is about:",
+  "options": [
+   "the same",
+   "double",
+   "four times",
+   "half"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Δp grows with $v^2$."
+ },
+ {
+  "id": "hv-ahu-05-q05",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Lowering the face velocity of a sand-trap louvre raises its sand-catching efficiency.<br>**Reason (R):** Slower air gives heavy grains the chance to leave the air at each turn and fall into the channels.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R is the reason."
+ },
+ {
+  "id": "hv-ahu-05-q06",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A weather hood on a FAHU inlet is an adequate sand trap in the Gulf.<br>**Reason (R):** A hood turns the air through a bend and keeps out rain.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: one gentle bend separates little sand. R is true."
+ },
+ {
+  "id": "hv-ahu-05-q07",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: dynamic pressure",
+  "stem": "A louvre has $C_e$ = 0.20. Find its pressure drop at 1.5 m/s face velocity (ρ = 1.15 kg/m³).",
+  "hint": "$\\Delta p \\approx \\tfrac12\\rho(v/C_e)^2$.",
+  "model_answer": "**Approach:** louvre loss from the coefficient of entry.\n\n$$v/C_e = 1.5/0.20 = 7.5 \\text{ m/s}$$\n\n$$\\boxed{\\Delta p \\approx 0.575 \\times 7.5^2 \\approx 32 \\text{ Pa}}$$\n\n**Check:** at 1 m/s it would be about 14 Pa; ×2.25 ✓.\n\n**Where people slip:** dividing by $C_e$ outside the square.\n\n:::tip A complete answer shows\n- v/Ce\n- Δp in Pa\n:::",
+  "scheme": [
+   {
+    "step": "v/Ce = 7.5",
+    "marks": 1
+   },
+   {
+    "step": "Δp ≈ 32 Pa",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q08",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A unit takes 4.0 m³/s through a sand-trap louvre at 0.8 m/s face velocity. Find the louvre area and say whether it fits a 2.0 × 2.0 m inlet end.",
+  "hint": "$A = \\dot V/v$.",
+  "model_answer": "**Approach:** continuity.\n\n$$A = 4.0/0.8 = 5.0 \\text{ m}^2$$\n\n$$\\boxed{5.0 \\text{ m}^2 > 4.0 \\text{ m}^2: \\text{ plenum needed}}$$\n\n**Where people slip:** using the gross end face, which also has the frame.\n\n:::tip A complete answer shows\n- area\n- fit judgement\n:::",
+  "scheme": [
+   {
+    "step": "A = 5.0 m²",
+    "marks": 1
+   },
+   {
+    "step": "Does not fit: plenum",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q09",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Stokes drag",
+  "stem": "Find the Stokes settling velocity of a 30 µm quartz grain in air (ρp = 2650 kg/m³, μ = 1.85 × 10⁻⁵ Pa·s), and say whether a louvre can catch it easily.",
+  "hint": "$v_t = \\rho_p g d^2/(18\\mu)$.",
+  "model_answer": "**Approach:** Stokes' law.\n\n$$v_t = \\frac{2650 \\times 9.81 \\times (30\\times10^{-6})^2}{18 \\times 1.85\\times10^{-5}}$$\n\n$$\\boxed{v_t \\approx 0.07 \\text{ m/s}}$$\n\nSmall against a 1 m/s air stream: it <mark>mostly follows the air</mark>; only slow louvres catch some of it.\n\n**Where people slip:** using µm without converting to m.\n\n:::tip A complete answer shows\n- Stokes value\n- judgement\n:::",
+  "scheme": [
+   {
+    "step": "v ≈ 0.07 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Mostly follows the air",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q10",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain the difference between face velocity and free-area velocity for a louvre.",
+  "hint": "Which area?",
+  "model_answer": "**Approach:** same flow, two areas.\n\n1. <u>Face velocity</u> = airflow ÷ the louvre's overall face area.\n2. <u>Free-area velocity</u> = airflow ÷ the open area between blades, so it is <mark>higher</mark> (e.g. 2.2 m/s for 1 m/s face at 45 % free area).\n\n**Where people slip:** comparing a rating at free-area velocity with a design at face velocity.\n\n:::tip A complete answer shows\n- both definitions\n- which is higher\n:::",
+  "scheme": [
+   {
+    "step": "Definitions",
+    "marks": 1
+   },
+   {
+    "step": "Free-area is higher",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q11",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a FAHU still needs good filters even with an excellent sand-trap louvre.",
+  "hint": "Which particles can a louvre not catch?",
+  "model_answer": "**Approach:** separation by inertia depends on particle size.\n\n1. Louvres catch grains heavy enough to leave the air at a turn: coarse sand, roughly 100 µm and up.\n2. Fine dust (PM10, PM2.5) settles at under 1 cm/s and <mark>follows the air</mark> through any louvre.\n3. Fine dust is what matters for health and for coil fouling, so filters (Ch 7) remain essential; the louvre just protects them from the coarse load.\n\n**Where people slip:** treating a 95 % sand rating as 95 % on all dust.\n\n:::tip A complete answer shows\n- inertia and size\n- fine dust passes\n- role of each\n:::",
+  "scheme": [
+   {
+    "step": "Coarse caught",
+    "marks": 1
+   },
+   {
+    "step": "Fine passes",
+    "marks": 1
+   },
+   {
+    "step": "Filters still needed",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q12",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A louvre is rated 'A1 up to 1.0 m/s'. The design runs it at 1.4 m/s. What can you say and what do you ask the maker?",
+  "hint": "Is the class valid above its stated velocity?",
+  "model_answer": "**Approach:** the class is a velocity-limited claim.\n\n1. A1 is proven only up to 1.0 m/s.\n2. At 1.4 m/s both water rejection and pressure drop are <mark>outside the rating</mark>: rain rejection usually falls and Δp is about twice that at 1.0 m/s.\n3. Ask for the EN 13030 results at 1.4 m/s, or enlarge the louvre.\n\n**Where people slip:** quoting the class without its velocity.\n\n:::tip A complete answer shows\n- validity\n- what changes\n- the ask\n:::",
+  "scheme": [
+   {
+    "step": "Validity",
+    "marks": 1
+   },
+   {
+    "step": "What changes",
+    "marks": 1
+   },
+   {
+    "step": "Ask or enlarge",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q13",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give three reasons a sand-trap louvre's drain holes matter, and one way site work blocks them.",
+  "hint": "Where does the sand go?",
+  "model_answer": "**Approach:** a separator must discharge what it separates.\n\n1. Caught sand must <u>leave the channels</u>, or they fill.\n2. Full channels stop separating: <mark>efficiency drops</mark>.\n3. Blocked drains also hold rainwater, which corrodes and grows dirt.\n\nSite work: a sealant bead or a kerb or flashing across the louvre's foot.\n\n**Where people slip:** treating louvres as maintenance-free if they never drain.\n\n:::tip A complete answer shows\n- three reasons\n- the site cause\n:::",
+  "scheme": [
+   {
+    "step": "Reasons",
+    "marks": 2
+   },
+   {
+    "step": "Site cause",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q14",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "List three things to check when placing a FAHU intake on a hospital roof.",
+  "hint": "Sources, rules, wind.",
+  "model_answer": "**Approach:** clean air in.\n\n1. <u>Distances</u> to exhausts (own and others'), flues, cooling towers and roads, against the code edition used.\n2. <u>Wind</u>: prevailing and dusty (shamal) directions, and roof eddies.\n3. <u>Neighbouring units</u>: no discharge upwind of an intake.\n\n**Where people slip:** fixing a bad position with a better louvre.\n\n:::tip A complete answer shows\n- three checks\n:::",
+  "scheme": [
+   {
+    "step": "Distances",
+    "marks": 1
+   },
+   {
+    "step": "Wind",
+    "marks": 1
+   },
+   {
+    "step": "Neighbours",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q15",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A dusty day brings 2 mg/m³ of coarse sand to a FAHU intake for 10 hours at 5.5 m³/s. Find the sand that reaches the pre-filters if the louvre catches 97.6 % (0.5 m/s) and 65.1 % (1.3 m/s), and the ratio.",
+  "hint": "Sand met = concentration × flow × time; passed = (1 − E) × met.",
+  "model_answer": "**Approach:** mass balance on sand.\n\n**Given:** c = 2 mg/m³; $\\dot V$ = 5.5 m³/s; t = 36 000 s; E = 0.976, 0.651<br>**To find:** sand passed; ratio\n\n**Model:** steady concentration; efficiency constant.\n\n$$m = 2 \\times 5.5 \\times 36\\,000 \\text{ mg}$$\n\n$$m \\approx 396 \\text{ g}$$\n\n$$0.024 \\times 396 \\approx 9.5 \\text{ g}$$\n\n$$0.349 \\times 396 \\approx 138 \\text{ g}$$\n\n$$\\boxed{\\text{about } 14.5 \\times \\text{ more}}$$\n\n**Check:** 0.349/0.024 ≈ 14.5 ✓.\n\n:::tip A complete answer shows\n- sand met\n- two passed amounts\n- the ratio\n- what it means for filters\n:::\n\n**Where people slip:** comparing efficiencies (98 vs 65) instead of penetrations (2.4 vs 35).\n\n**Going further:** over a 20-day dusty month, how many grams reach the pre-filter in each case?",
+  "scheme": [
+   {
+    "step": "Sand met 396 g",
+    "marks": 1
+   },
+   {
+    "step": "Model passed = (1−E)m",
+    "marks": 1
+   },
+   {
+    "step": "9.5 g",
+    "marks": 1
+   },
+   {
+    "step": "138 g",
+    "marks": 1
+   },
+   {
+    "step": "Ratio ≈ 14.5",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q16",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: dynamic pressure and fan power",
+  "stem": "A sand-trap louvre has $C_e$ = 0.15. Compare its pressure drop and the fan power it costs at 1.3 m/s and 0.6 m/s face velocity for 5.5 m³/s (fan efficiency 0.6), and the energy difference over a year of continuous running.",
+  "hint": "Δp from Ce, then $P = \\dot V\\Delta p/\\eta$.",
+  "model_answer": "**Approach:** loss coefficient, then fan power.\n\n**Given:** Ce = 0.15; v = 1.3 and 0.6 m/s; $\\dot V$ = 5.5 m³/s; η = 0.6<br>**To find:** Δp, P, annual difference\n\n**Model:** Δp ≈ ½ρ(v/Ce)², ρ = 1.15 kg/m³.\n\n$$\\Delta p_{1.3} \\approx 0.575 \\times 8.67^2 \\approx 43 \\text{ Pa}$$\n\n$$\\Delta p_{0.6} \\approx 0.575 \\times 4^2 \\approx 9 \\text{ Pa}$$\n\n$$P_{1.3} \\approx 396 \\text{ W};\\ P_{0.6} \\approx 84 \\text{ W}$$\n\n$$\\boxed{\\approx 2700 \\text{ kWh a year saved}}$$\n\nThe slower louvre also catches far more sand, saving filter changes.\n\n**Check:** (396 − 84) × 8.76 ≈ 2730 kWh ✓.\n\n:::tip A complete answer shows\n- both Δp\n- both powers\n- annual difference\n- the sand benefit\n:::\n\n**Where people slip:** ignoring that the bigger louvre costs plenum area and steel.\n\n**Going further:** add the cost of pre-filters changed every 3 weeks vs every 3 months.",
+  "scheme": [
+   {
+    "step": "Δp at 1.3 ≈ 43 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Δp at 0.6 ≈ 9 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Powers",
+    "marks": 1
+   },
+   {
+    "step": "Energy ≈ 2700 kWh",
+    "marks": 1
+   },
+   {
+    "step": "Sand benefit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q17",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Stokes drag",
+  "stem": "Using Stokes' law, find the settling velocities of 10, 50 and 100 µm quartz grains in air, check the grain Reynolds number $Re = \\rho v d/\\mu$ (ρ = 1.15 kg/m³) for each, and say for which sizes Stokes is trustworthy and what that means for a louvre.",
+  "hint": "Compute $v_t$, then Re; Stokes needs Re < about 1.",
+  "model_answer": "**Approach:** Stokes drag balance, then check its assumption.\n\n**Given:** ρp = 2650 kg/m³; μ = 1.85 × 10⁻⁵ Pa·s<br>**To find:** $v_t$ and Re for 10, 50, 100 µm\n\n**Model:** creeping flow around a sphere.\n\n10 µm: $v_t$ ≈ 0.0078 m/s, Re ≈ 0.005\n\n50 µm: $v_t$ ≈ 0.195 m/s, Re ≈ 0.6\n\n100 µm: $v_t$ ≈ 0.78 m/s, Re ≈ 4.9\n\n$$\\boxed{\\text{Stokes holds to about } 50 \\text{ µm}}$$\n\nAt 100 µm Stokes overestimates the speed (drag is higher), but the grain is still <mark>heavy enough to leave the air at a slow louvre's turns</mark>; 10 µm dust is not.\n\n**Check:** $v_t \\propto d^2$: 0.0078 × 100 = 0.78 ✓.\n\n:::tip A complete answer shows\n- three velocities\n- three Re\n- validity\n- louvre meaning\n:::\n\n**Where people slip:** using Stokes for sand grains of several hundred microns.\n\n**Going further:** look up a drag law for Re between 1 and 1000 and redo the 100 µm grain.",
+  "scheme": [
+   {
+    "step": "10 µm",
+    "marks": 1
+   },
+   {
+    "step": "50 µm",
+    "marks": 1
+   },
+   {
+    "step": "100 µm",
+    "marks": 1
+   },
+   {
+    "step": "Re check",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q18",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A louvre plenum has three louvre faces, each 2.2 m × 1.4 m, for 5.5 m³/s. Find the face velocity; then the velocity if one face is blocked by a beam. Using one maker's points (97.6 % at 0.5 m/s, 65.1 % at 1.3 m/s), estimate the efficiency in each case by straight-line interpolation, and the change in sand passed.",
+  "hint": "Area of three faces, then two faces; interpolate.",
+  "model_answer": "**Approach:** continuity, then interpolation on the maker's curve.\n\n**Given:** 3 × 3.08 m²; $\\dot V$ = 5.5 m³/s<br>**To find:** two velocities, efficiencies, sand ratio\n\n**Model:** even flow over open faces; straight line between the two data points (rough).\n\n$$v_3 = 5.5/9.24 \\approx 0.60 \\text{ m/s}$$\n\n$$v_2 = 5.5/6.16 \\approx 0.89 \\text{ m/s}$$\n\nSlope ≈ −32.5/0.8 ≈ −40.6 % per m/s\n\nE(0.60) ≈ 93.5 %; E(0.89) ≈ 81.8 %\n\n$$\\boxed{\\text{sand passed: } 6.5\\,\\% \\to 18\\,\\%,\\ \\approx 2.8\\times}$$\n\n**Check:** both velocities inside the 0.5–1.3 range ✓.\n\n:::tip A complete answer shows\n- both velocities\n- interpolation\n- both efficiencies\n- sand ratio\n:::\n\n**Where people slip:** forgetting that the remaining faces carry all the air.\n\n**Going further:** why is a straight line between two points only a rough guide here?",
+  "scheme": [
+   {
+    "step": "v = 0.60 m/s",
+    "marks": 1
+   },
+   {
+    "step": "v = 0.89 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Interpolation",
+    "marks": 1
+   },
+   {
+    "step": "Efficiencies",
+    "marks": 1
+   },
+   {
+    "step": "≈ 2.8× sand",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q19",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A louvre maker rates sand efficiency at '1.0 m/s through the free area'. Its free area is 45 %. You need that efficiency for 5.5 m³/s. Find the face velocity this corresponds to and the face area needed; compare with sizing it at 1.0 m/s face velocity.",
+  "hint": "Free-area velocity = face velocity ÷ free-area ratio.",
+  "model_answer": "**Approach:** continuity through the open area.\n\n**Given:** v_free = 1.0 m/s; free area 0.45; $\\dot V$ = 5.5 m³/s<br>**To find:** v_face; A\n\n**Model:** all air passes the free area.\n\n$$v_{face} = 0.45 \\times 1.0 = 0.45 \\text{ m/s}$$\n\n$$A = 5.5/0.45 \\approx 12.2 \\text{ m}^2$$\n\n$$\\boxed{12.2 \\text{ m}^2 \\text{ vs } 5.5 \\text{ m}^2}$$\n\nSizing at 1.0 m/s face would run the free area at 2.2 m/s: <mark>far outside the rating</mark>, with much lower efficiency.\n\n**Check:** 12.2/5.5 = 2.2 = 1/0.45 ✓.\n\n:::tip A complete answer shows\n- conversion\n- area\n- comparison\n- consequence\n:::\n\n**Where people slip:** mixing the two velocities in one comparison.\n\n**Going further:** what does the AMCA 500-L rating range of 1–7 m/s refer to, face or free area?",
+  "scheme": [
+   {
+    "step": "Conversion",
+    "marks": 1
+   },
+   {
+    "step": "v_face 0.45",
+    "marks": 1
+   },
+   {
+    "step": "A ≈ 12.2 m²",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q20",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Hospital FAHU-02's exhaust (after its wheel) discharges 4 m from FAHU-03's intake, upwind in the shamal.*",
+  "hint": "Is the problem energy or air quality?",
+  "parts": [
+   {
+    "stem": "Roughly what enthalpy does the exhaust leave the wheel at on a 46 °C day (room 48, outdoor 95 kJ/kg, ε = 0.7)?",
+    "marks": 1,
+    "model_answer": "$48 + 0.7 \\times 47 \\approx 81$ kJ/kg."
+   },
+   {
+    "stem": "Does recirculating it raise FAHU-03's coil load?",
+    "marks": 1,
+    "model_answer": "No: 81 is below the outdoor 95; it may even lower it slightly."
+   },
+   {
+    "stem": "Then what is the problem?",
+    "marks": 1,
+    "model_answer": "Hospital exhaust (odours, contaminants, possibly pathogens) re-enters the supply."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Turn the discharge up and away, raise it, or move it; meet code separation distances."
+   }
+  ],
+  "model_answer": "**Approach:** check energy, then air quality.\n\n**(i)** About 81 kJ/kg.\n\n**(ii)** No energy penalty on this day.\n\n**(iii)** <mark>Air quality</mark>: contaminated air re-enters.\n\n**(iv)** Move or redirect the discharge.\n\n:::tip A complete answer shows\n- exhaust enthalpy\n- energy verdict\n- real problem\n- fix\n:::\n\n**Where people slip:** dismissing recirculation because it does not cost energy.\n\n**Going further:** what about at night when the outdoor enthalpy is 104 kJ/kg?"
+ },
+ {
+  "id": "hv-ahu-05-q21",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A FAHU's airflow fell 15 % within a month after insect mesh was added behind its sand-trap louvres in a dusty season.*",
+  "hint": "What changed in the system curve?",
+  "parts": [
+   {
+    "stem": "Why did the airflow fall?",
+    "marks": 1,
+    "model_answer": "Mesh caked with fine sand adds resistance; the system curve steepens and meets the fan curve at less flow."
+   },
+   {
+    "stem": "Why so fast?",
+    "marks": 1,
+    "model_answer": "Fine sand and lint pass the louvre and are caught on the fine mesh."
+   },
+   {
+    "stem": "Immediate fix?",
+    "marks": 1,
+    "model_answer": "Remove or clean the mesh; restore airflow and recheck."
+   },
+   {
+    "stem": "Lasting fix?",
+    "marks": 1,
+    "model_answer": "A cleanable mesh frame where it can be reached, counted in the pressure drop, or no insect mesh."
+   }
+  ],
+  "model_answer": "**Approach:** a new resistance in series.\n\n**(i)** <mark>Steeper system curve</mark>.\n\n**(ii)** The mesh is a fine filter with no dust capacity.\n\n**(iii)** Clean or remove.\n\n**(iv)** Accessible, cleanable, counted.\n\n:::tip A complete answer shows\n- system curve\n- why fast\n- immediate\n- lasting\n:::\n\n**Where people slip:** speeding the fan up instead of removing the cause.\n\n**Going further:** by the fan laws, what speed rise would recover 15 % flow on the same system?"
+ },
+ {
+  "id": "hv-ahu-05-q22",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Write a short tender query and a compliance line for an intake clause that says only 'sand trap louvres, 95 % efficient', for a 5.5 m³/s rooftop FAHU, and justify each part from this chapter's physics.",
+  "hint": "What is missing: standard, sand, velocity; then area.",
+  "model_answer": "**Approach:** turn a bare figure into a testable one.\n\n**Given:** clause '95 % efficient'; 5.5 m³/s<br>**To find:** query; compliance line\n\n**Model:** efficiency depends on standard, test sand and face velocity.\n\n**Query:** *Please state the test standard (EN 13181 or AMCA 500-L), test sand and face velocity at which 95 % is required.*\n\n**Compliance line:** *Complies: two-row sand-trap louvre plenum, 95 % to EN 13181 at 0.6 m/s face velocity, 9.2 m² of louvre on three faces, Δp about 9 Pa included in the fan selection.*\n\n$$\\boxed{A = 5.5/0.6 \\approx 9.2 \\text{ m}^2}$$\n\nJustification: efficiency falls with velocity (one maker 98 % at 0.5, 65 % at 1.3 m/s); the area follows from continuity; the loss from $C_e$.\n\n:::tip A complete answer shows\n- the query\n- the line\n- the area\n- the physics behind each\n:::\n\n**Where people slip:** writing \"Complies\" with no basis.\n\n**Going further:** what would the line say if the roof had room for only 5 m² of louvre?",
+  "scheme": [
+   {
+    "step": "Query",
+    "marks": 1
+   },
+   {
+    "step": "Line",
+    "marks": 1
+   },
+   {
+    "step": "Area 9.2 m²",
+    "marks": 1
+   },
+   {
+    "step": "Δp in fan",
+    "marks": 1
+   },
+   {
+    "step": "Justification",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q23",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the louvre maker's data show 86 % at 1.0 m/s (EN 13181); the clause asks 95 % at ≤ 1.0 m/s for 5.5 m³/s.*",
+  "hint": "Find the area at 1.0 m/s, then decide.",
+  "parts": [
+   {
+    "stem": "What area does 1.0 m/s need?",
+    "marks": 1,
+    "model_answer": "5.5 m²."
+   },
+   {
+    "stem": "Does it comply?",
+    "marks": 1,
+    "model_answer": "No: 86 % < 95 %."
+   },
+   {
+    "stem": "Option A?",
+    "marks": 1,
+    "model_answer": "Slow it down: a bigger plenum at about 0.6 m/s (≈ 9.2 m²)."
+   },
+   {
+    "stem": "Option B, and its cost?",
+    "marks": 1,
+    "model_answer": "A two-stage louvre reaching 95 % at 1.0 m/s, with a higher pressure drop added to the fan."
+   }
+  ],
+  "model_answer": "**Approach:** check the claim at the design velocity.\n\n**(i)** 5.5 m².\n\n**(ii)** <mark>Fails</mark>.\n\n**(iii)** Bigger plenum.\n\n**(iv)** Two-stage louvre; more Δp.\n\n:::tip A complete answer shows\n- area\n- verdict\n- two options\n- their costs\n:::\n\n**Where people slip:** asking the maker to 'confirm 95 %' without changing anything.\n\n**Going further:** which option suits a roof with little space?"
+ },
+ {
+  "id": "hv-ahu-05-q24",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): after installation, sand piles up inside the louvre channels and the pre-filters load in three weeks. A sealant bead runs along the louvre foot; one plenum face is behind a beam.*",
+  "hint": "Two faults: drains and area.",
+  "parts": [
+   {
+    "stem": "What did the sealant do?",
+    "marks": 1,
+    "model_answer": "Closed the drain holes, so caught sand stays in the channels."
+   },
+   {
+    "stem": "What does the beam do?",
+    "marks": 1,
+    "model_answer": "Blocks a third of the louvre; the rest runs faster and catches less."
+   },
+   {
+    "stem": "Which fix first?",
+    "marks": 1,
+    "model_answer": "Clear the drains (cheap, quick), then move the beam or extend the plenum."
+   },
+   {
+    "stem": "What goes into the method statement?",
+    "marks": 1,
+    "model_answer": "No sealant across louvre feet; check louvre faces are clear before handover."
+   }
+  ],
+  "model_answer": "**Approach:** a separator must drain and run at its design speed.\n\n**(i)** Drains closed.\n\n**(ii)** Higher velocity, lower efficiency.\n\n**(iii)** Drains, then beam.\n\n**(iv)** <mark>Write it into the method statement</mark>.\n\n:::tip A complete answer shows\n- drain fault\n- area fault\n- order of fixes\n- prevention\n:::\n\n**Where people slip:** changing filters faster instead of fixing the louvre.\n\n**Going further:** how would you prove the louvre is working after the fix?"
+ },
+ {
+  "id": "hv-ahu-05-q25",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"From first principles, why does a sand-trap louvre lose efficiency as face velocity rises?\"",
+  "hint": "Particle inertia against the turn.",
+  "model_answer": "**Approach:** physics, not catalogue words.\n\n1. A grain leaves the air at a turn if its inertia beats the drag that would carry it round.\n2. Faster air carries grains round the turns more easily and gives less time to settle.\n3. So efficiency falls steeply: one maker <mark>97.6 % at 0.5 m/s, 65 % at 1.3 m/s</mark>.\n\n:::tip A complete answer shows\n- the inertia idea\n- why speed matters\n- a number\n:::\n\n**Where people slip:** saying 'faster is worse' with no mechanism.",
+  "scheme": [
+   {
+    "step": "A grain leaves the air at a turn if its inertia beats the drag that would carry it round.",
+    "marks": 1
+   },
+   {
+    "step": "Faster air carries grains round the turns more easily and gives less time to settle.",
+    "marks": 1
+   },
+   {
+    "step": "So efficiency falls steeply",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q26",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A louvre supplier claims 95 %. How do you test the claim before you accept it?\"",
+  "hint": "Standard, sand, velocity, certificate.",
+  "model_answer": "**Approach:** rigour about claims.\n\n1. Ask for the <u>test standard</u> (EN 13181 or AMCA 500-L) and the test sand.\n2. Ask at which <u>velocity</u>, face or free area, and compare with your design.\n3. Ask for a <mark>certified rating or test report</mark>, not a brochure figure.\n\n:::tip A complete answer shows\n- standard and sand\n- velocity basis\n- proof\n:::\n\n**Where people slip:** accepting a percentage without its conditions.",
+  "scheme": [
+   {
+    "step": "Ask for the test standard (EN 13181 or AMCA 500-L) and the test sand.",
+    "marks": 1
+   },
+   {
+    "step": "Ask at which velocity, face or free area, and compare with your design.",
+    "marks": 1
+   },
+   {
+    "step": "Ask for a certified rating or test report, not a brochure figure.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q27",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Should the AHU maker build sand-trap plenums in-house or buy them in?\"",
+  "hint": "Make or buy: volume, skills, risk, margin, customer.",
+  "model_answer": "**Approach:** a make-or-buy decision.\n\n1. <u>Volume</u>: how many GCC FAHUs need plenums.\n2. <u>Skills and tests</u>: louvre makers have tested profiles; in-house needs testing.\n3. <u>Interface risk</u>: one supplier owns the fit if in-house.\n4. <u>Margin</u>: buy-in plus markup vs build cost.\n5. <u>Decision</u>: buy tested louvres, <mark>build the plenum box in-house</mark> is a common middle path.\n\n:::tip A complete answer shows\n- volume\n- skills and testing\n- interface\n- margin\n- decision\n:::\n\n**Where people slip:** deciding on cost alone.",
+  "scheme": [
+   {
+    "step": "Volume",
+    "marks": 1
+   },
+   {
+    "step": "Skills and tests",
+    "marks": 1
+   },
+   {
+    "step": "Interface risk",
+    "marks": 1
+   },
+   {
+    "step": "Margin",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-05-q28",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"How would you turn sand-trap performance into an honest selling point?\"",
+  "hint": "Customer value in their units.",
+  "model_answer": "**Approach:** value selling without overclaiming.\n\n1. <u>Customer value</u>: fewer filter changes, steadier airflow, cleaner coils.\n2. <u>Numbers</u>: sand passed at two velocities (e.g. 2.4 % vs 35 %).\n3. <u>Proof</u>: certified test data at the stated velocity.\n4. <u>Tool</u>: a simple calculator for sales: filter changes per season.\n5. <u>Limits</u>: say clearly that <mark>fine dust still needs filters</mark>.\n\n:::tip A complete answer shows\n- customer value\n- numbers\n- proof\n- a sales tool\n- honest limits\n:::\n\n**Where people slip:** claiming the louvre replaces filters.",
+  "scheme": [
+   {
+    "step": "Customer value",
+    "marks": 1
+   },
+   {
+    "step": "Numbers",
+    "marks": 1
+   },
+   {
+    "step": "Proof",
+    "marks": 1
+   },
+   {
+    "step": "Tool",
+    "marks": 1
+   },
+   {
+    "step": "Limits",
+    "marks": 1
+   }
+  ]
+ }
+]

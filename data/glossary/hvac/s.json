@@ -21,6 +21,25 @@
    ]
   },
   {
+   "id": "sand-trap-louvre",
+   "word": "sand trap louvre",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAND trap LOO-ver",
+   "short": "Louvre of vertical channels that catches blown sand",
+   "senses": [
+    {
+     "meaning": "An intake louvre made of rows of vertical U-shaped channels; the air weaves between them while heavy sand grains hit the channels and fall to drain holes at the foot. Its efficiency falls steeply as face velocity rises.",
+     "example": "At 0.5 m/s the sand trap louvre caught almost all the coarse sand.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "free-area",
+    "settling-velocity"
+   ]
+  },
+  {
    "id": "saturated-liquid",
    "word": "saturated liquid",
    "kind": "term",
@@ -116,6 +135,39 @@
    ]
   },
   {
+   "id": "settling-velocity",
+   "word": "settling velocity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SET-ling vuh-LOS-i-tee",
+   "short": "Speed at which a particle falls through still air",
+   "senses": [
+    {
+     "meaning": "The steady speed at which a particle falls through still air, when drag balances its weight; for small grains Stokes' law gives v = ρp g d²/(18μ).",
+     "example": "A 10 µm dust particle has a settling velocity of under 1 cm/s, so it follows the air.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "sand-trap-louvre"
+   ]
+  },
+  {
+   "id": "shamal",
+   "word": "shamal",
+   "kind": "term",
+   "pos": "noun",
+   "say": "shuh-MAHL",
+   "short": "Strong north-westerly wind of the Gulf that brings dust storms",
+   "senses": [
+    {
+     "meaning": "A strong, often dusty north-westerly wind over the Gulf region, most common in early summer; it raises dust storms that load intakes and filters.",
+     "example": "After a week of shamal the FAHU pre-filters were at their final pressure drop.",
+     "subject": "ahu-book"
+    }
+   ]
+  },
+  {
    "id": "specific-heat",
    "word": "specific heat",
    "kind": "term",
@@ -145,6 +197,21 @@
      "meaning": "Delivering cool air close to occupants (under seats, at nozzles, along walkways) so that a large or open space needs far less cooling than if its whole volume were conditioned.",
      "example": "Qatar's 2022 stadiums cooled the stands and pitch, not the bowl.",
      "subject": "hvac-mastery"
+    }
+   ]
+  },
+  {
+   "id": "spring-return-actuator",
+   "word": "spring-return actuator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPRING ri-TURN AK-choo-ay-ter",
+   "short": "Actuator that drives to a safe position on power loss",
+   "senses": [
+    {
+     "meaning": "A damper or valve actuator with a spring that drives it to a set safe position, open or closed, when power is lost or cut by a fire signal.",
+     "example": "The outdoor-air damper has a spring-return actuator set to fail closed.",
+     "subject": "ahu-book"
     }
    ]
   },
@@ -259,6 +326,21 @@
    ],
    "related": [
     "ejector"
+   ]
+  },
+  {
+   "id": "stratification",
+   "word": "stratification",
+   "kind": "term",
+   "pos": "noun",
+   "say": "strat-i-fi-KAY-shun",
+   "short": "Air streams staying in layers instead of mixing",
+   "senses": [
+    {
+     "meaning": "The layering of air streams of different temperature or humidity that have not mixed, so one side of a filter or coil sees different air from the other.",
+     "example": "Stratification left the left half of the coil dripping and the right half dry.",
+     "subject": "ahu-book"
+    }
    ]
   },
   {

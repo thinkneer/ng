@@ -749,5 +749,125 @@
    }
   ],
   "model_answer": "**Approach:** extra mass = core volume × density difference; skins are unchanged.\n\n**(i)**\n\n$$A \\approx 2(26.4 + 26.4 + 4.84) \\approx 115 \\text{ m}^2$$\n\n**(ii)**\n\n$$\\Delta m \\approx 115 \\times 0.05 \\times 50 \\approx 290 \\text{ kg}$$\n\n**(iii)** Skins: $2 \\times 0.0005 \\times 7850 = 7.85$ kg/m². Panel: 9.9 → 12.4 kg/m², <mark>about 25 % heavier</mark>.\n\n**(iv)** Four units add about 1.2 t: tell the structural engineer and the crane planner, and claim the change as a variation if the tender offered PUF clearly.\n\n**Check:** 290 kg on a unit that weighs several tonnes is a few per cent of the whole unit, but it lands on fixed roof supports.\n\n:::tip A complete answer shows\n- the casing area\n- the extra core mass\n- the per-m² comparison\n- who needs the number and the commercial point\n:::\n\n**Where people slip:** forgetting the internal partition panels, which add area (and mass) beyond the outer box.\n\n**Going further:** what does the heavier casing do to the base frame and the lifting points?"
+ },
+ {
+  "id": "hv-ahu-03-q29",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"PUF or mineral wool for a hospital FAHU on a humid coast? Give your recommendation and its conditions.\"",
+  "hint": "Fire, moisture, sweating, weight.",
+  "model_answer": "**Approach:** a clear answer with the conditions that would change it.\n\n1. <u>Fire</u>: if the authority or consultant requires non-combustible, mineral wool (A1); otherwise PUF or PIR with its certificate.\n2. <u>Moisture and weight</u>: PUF is closed-cell and lighter; wool must stay dry behind sealed skins.\n3. <u>Sweating</u> is decided by the frame (kb), <mark>not the core</mark>.\n\n:::tip A complete answer shows\n- fire as the decider\n- moisture and weight\n- the frame point\n:::\n\n**Where people slip:** saying 'it depends' without the conditions.",
+  "scheme": [
+   {
+    "step": "Fire",
+    "marks": 1
+   },
+   {
+    "step": "Moisture and weight",
+    "marks": 1
+   },
+   {
+    "step": "Sweating is decided by the frame (kb), not the core.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q30",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A customer says our casing sweats. Walk me through your diagnosis on site.\"",
+  "hint": "Where, when, numbers.",
+  "model_answer": "**Approach:** a structured field diagnosis.\n\n1. <u>Where</u>: frame, doors, screws, or mid-panel? Bridges first.\n2. <u>When and conditions</u>: measure room temperature, dew point, off-coil temperature; compute the kb needed.\n3. <u>Compare</u> with the certified TB; fix the frame or dry the room, <mark>not thicker foam</mark>.\n\n:::tip A complete answer shows\n- location\n- measurement and kb\n- the fix logic\n:::\n\n**Where people slip:** replacing panels before measuring.",
+  "scheme": [
+   {
+    "step": "Where",
+    "marks": 1
+   },
+   {
+    "step": "When and conditions",
+    "marks": 1
+   },
+   {
+    "step": "Compare with the certified TB; fix the frame or dry the room, not thicker foam.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q31",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Consultants increasingly ask for mineral wool. Should we change the standard core from PUF?\"",
+  "hint": "Data, cost, factory, competitors, segment.",
+  "model_answer": "**Approach:** evidence-led product decision.\n\n1. <u>Data</u>: share of tenders asking for wool, by segment and country.\n2. <u>Cost and weight</u>: material, heavier skins, freight, roof loads.\n3. <u>Factory</u>: wool panels are a different process from injected foam.\n4. <u>Competitors</u>: their standard and their prices.\n5. <u>Decision</u>: perhaps wool standard for hospitals and escape routes, PUF elsewhere; <mark>a segment answer, not a range-wide flip</mark>.\n\n:::tip A complete answer shows\n- data\n- cost\n- factory\n- competitors\n- segmented decision\n:::\n\n**Where people slip:** deciding from one lost tender.",
+  "scheme": [
+   {
+    "step": "Data",
+    "marks": 1
+   },
+   {
+    "step": "Cost and weight",
+    "marks": 1
+   },
+   {
+    "step": "Factory",
+    "marks": 1
+   },
+   {
+    "step": "Competitors",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-03-q32",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Sales wants to mark 'complies' against a fire clause that our PUF panel only partly meets. What do you say?\"",
+  "hint": "Risk, customer trust, alternatives.",
+  "model_answer": "**Approach:** integrity under commercial pressure.\n\n1. <u>Risk</u>: a false 'complies' becomes a rejected submittal or a site replacement at our cost.\n2. <u>Honest line</u>: state the core and its certificate.\n3. <u>Alternative</u>: offer the mineral-wool option with its price.\n4. <u>Relationship</u>: consultants remember who was straight with them.\n5. <u>Process</u>: a compliance-line template so <mark>sales never has to guess</mark>.\n\n:::tip A complete answer shows\n- the risk\n- the honest line\n- the alternative\n- trust\n- a process fix\n:::\n\n**Where people slip:** treating compliance as a sales tactic.",
+  "scheme": [
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Honest line",
+    "marks": 1
+   },
+   {
+    "step": "Alternative",
+    "marks": 1
+   },
+   {
+    "step": "Relationship",
+    "marks": 1
+   },
+   {
+    "step": "Process",
+    "marks": 1
+   }
+  ]
  }
 ]

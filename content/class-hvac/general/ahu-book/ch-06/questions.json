@@ -1,0 +1,744 @@
+[
+ {
+  "id": "hv-ahu-06-q01",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which damper suits a modulating control duty best?",
+  "options": [
+   "Parallel-blade",
+   "Opposed-blade",
+   "Gravity (back-draught)",
+   "None: use a fan speed change"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Opposed blades give a more even response with stroke."
+ },
+ {
+  "id": "hv-ahu-06-q02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "EN 1751 tests closed-blade leakage at:",
+  "options": [
+   "25 Pa",
+   "100 Pa",
+   "400 Pa",
+   "1 in. w.g."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 100 Pa; AMCA uses 1 in. w.g."
+ },
+ {
+  "id": "hv-ahu-06-q03",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A closed damper's leakage at 400 Pa compared with 100 Pa is about:",
+  "options": [
+   "the same",
+   "double",
+   "four times",
+   "sixteen times"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Leakage grows with √Δp: √4 = 2."
+ },
+ {
+  "id": "hv-ahu-06-q04",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What does an end switch on a FAHU outdoor-air damper do?",
+  "options": [
+   "Measures airflow",
+   "Proves the damper open before the fan may start",
+   "Closes the damper in a fire",
+   "Sets the blade angle"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** It proves the position; the interlock then allows the fan."
+ },
+ {
+  "id": "hv-ahu-06-q05",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** In a low-authority system, a damper's first half-stroke changes the flow very little.<br>**Reason (R):** When the damper is a small share of the total resistance, its resistance must rise many times before the total rises much.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-06-q06",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A 100 % outdoor-air FAHU needs a modulating outdoor-air damper for good control.<br>**Reason (R):** A FAHU's outdoor-air damper only isolates the unit when it stops.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: two-position with spring return is enough. R is true."
+ },
+ {
+  "id": "hv-ahu-06-q07",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: orifice flow",
+  "stem": "A 1.5 m² damper is EN 1751 class 2 (0.04 m³/s·m² at 100 Pa). Find its leakage at 300 Pa.",
+  "hint": "Square-root rule.",
+  "model_answer": "**Approach:** orifice-like leakage, $q \\propto \\sqrt{\\Delta p}$.\n\n$$q = 0.04 \\times \\sqrt{3} \\approx 0.069 \\text{ m}^3\\text{/s·m}^2$$\n\n$$\\boxed{\\dot V \\approx 0.069 \\times 1.5 \\approx 0.10 \\text{ m}^3\\text{/s}}$$\n\n**Where people slip:** scaling linearly with pressure.\n\n:::tip A complete answer shows\n- square-root scaling\n- total leakage\n:::",
+  "scheme": [
+   {
+    "step": "q ≈ 0.069",
+    "marks": 1
+   },
+   {
+    "step": "≈ 0.10 m³/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q08",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An open damper takes 50 Pa and the rest of the system 450 Pa. Find the damper authority and say what it means for control.",
+  "hint": "Damper share of the total.",
+  "model_answer": "**Approach:** definition of authority.\n\n$$a = \\frac{50}{50 + 450} = 0.10$$\n\n$$\\boxed{a = 0.10}$$\n\nLow: <mark>the first part of the stroke does little</mark>; use opposed blades or a smaller damper.\n\n**Where people slip:** dividing by the system drop alone.\n\n:::tip A complete answer shows\n- the value\n- the meaning\n:::",
+  "scheme": [
+   {
+    "step": "a = 0.10",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q09",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give two reasons a FAHU outdoor-air damper should fail closed.",
+  "hint": "Power cut, fire.",
+  "model_answer": "**Approach:** what happens when power goes.\n\n1. On a <u>power cut</u>, a closed damper keeps humid, dusty air out of a stopped unit.\n2. On a <u>fire signal</u>, closing stops the unit drawing in smoke or feeding air.\n\n**Where people slip:** forgetting to test the spring direction on site.\n\n:::tip A complete answer shows\n- power cut\n- fire\n:::",
+  "scheme": [
+   {
+    "step": "Power cut",
+    "marks": 1
+   },
+   {
+    "step": "Fire",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q10",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why do damper bearings and linkage matter more at a Gulf intake than in a plant room?",
+  "hint": "What is in the air?",
+  "model_answer": "**Approach:** sand and wear.\n\n1. Sand packs <u>nylon bearings and in-stream links</u>, raising torque until the damper sticks.\n2. Sealed bearings and <mark>external linkage</mark> stay clear and can be checked.\n\n**Where people slip:** specifying only blades and leakage.\n\n:::tip A complete answer shows\n- the failure\n- the remedy\n:::",
+  "scheme": [
+   {
+    "step": "Failure",
+    "marks": 1
+   },
+   {
+    "step": "Remedy",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q11",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare opposed- and parallel-blade dampers in a mixing box of a mixing AHU.",
+  "hint": "Which job does each blade type suit there?",
+  "model_answer": "**Approach:** jobs in a mixing box.\n\n1. <u>Parallel</u> blades steer air: arranged so the outdoor and return streams are aimed into each other, they help mixing.\n2. <u>Opposed</u> blades give a more even flow response for modulating minimum outdoor air.\n3. Many boxes use <mark>parallel for mixing geometry, opposed where control matters</mark>.\n\n**Where people slip:** one blade type for every damper.\n\n:::tip A complete answer shows\n- parallel role\n- opposed role\n- a combined choice\n:::",
+  "scheme": [
+   {
+    "step": "Parallel",
+    "marks": 1
+   },
+   {
+    "step": "Opposed",
+    "marks": 1
+   },
+   {
+    "step": "Choice",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q12",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a fan started against a shut outdoor-air damper can damage the casing.",
+  "hint": "Fan curve at zero flow.",
+  "model_answer": "**Approach:** fan curve meets a closed system.\n\n1. With the damper shut, flow is near zero, so the fan runs at its <u>shut-off pressure</u>.\n2. That suction can be well above the 1000 Pa of the casing's D-class test.\n3. Panels bow, gaskets lift, doors pull: <mark>prove open before start</mark>.\n\n**Where people slip:** relying on a software interlock a technician can bypass.\n\n:::tip A complete answer shows\n- shut-off pressure\n- casing limit\n- the interlock\n:::",
+  "scheme": [
+   {
+    "step": "Shut-off",
+    "marks": 1
+   },
+   {
+    "step": "Casing",
+    "marks": 1
+   },
+   {
+    "step": "Interlock",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q13",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "List what you check on an actuator data sheet for a 2 m² sealed aerofoil damper at a sandy intake.",
+  "hint": "Torque, signal, spring, switches.",
+  "model_answer": "**Approach:** match the actuator to the damper and the duty.\n\n1. <u>Torque</u> above the damper maker's figure for 2 m² with seals, plus margin for sand.\n2. <u>Signal</u>: two-position or modulating, as the sequence needs.\n3. <u>Spring return direction</u> and <u>end switches</u>.\n\n**Where people slip:** sizing torque for an unsealed damper.\n\n:::tip A complete answer shows\n- torque with margin\n- signal\n- spring and switches\n:::",
+  "scheme": [
+   {
+    "step": "Torque",
+    "marks": 1
+   },
+   {
+    "step": "Signal",
+    "marks": 1
+   },
+   {
+    "step": "Spring and switches",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q14",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What is stratification in a mixing box, and give two ways to reduce it?",
+  "hint": "Layers, then remedies.",
+  "model_answer": "**Approach:** unmixed streams.\n\n1. <u>Stratification</u>: outdoor and return air stay in layers, so one side of the coil sees hot, humid air.\n2. Remedy: aim the streams into each other with parallel blades.\n3. Remedy: a <mark>static air mixer</mark> and an averaging sensor.\n\n**Where people slip:** trusting a single-point mixed-air sensor.\n\n:::tip A complete answer shows\n- definition\n- two remedies\n:::",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Remedy 1",
+    "marks": 1
+   },
+   {
+    "step": "Remedy 2",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q15",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: orifice flow",
+  "stem": "A mixing AHU's 2 m² outdoor-air damper is held shut while the mixing box is at 250 Pa suction. Outdoor air is 95 kJ/kg, return 48 kJ/kg, ρ = 1.15 kg/m³. Find the leakage and the load it adds for EN 1751 class 1 (0.2) and class 3 (0.008 m³/s·m² at 100 Pa).",
+  "hint": "Square-root rule, then $\\rho \\dot V \\Delta h$.",
+  "model_answer": "**Approach:** orifice leakage, then an energy balance.\n\n**Given:** A = 2 m²; Δp = 250 Pa; Δh = 47 kJ/kg<br>**To find:** leakage and load, two classes\n\n**Model:** leakage ∝ √Δp; leaking air mixes into the supply.\n\n$$\\sqrt{250/100} \\approx 1.58$$\n\n$$\\dot V_1 = 0.2 \\times 1.58 \\times 2 \\approx 0.63 \\text{ m}^3\\text{/s}$$\n\n$$\\dot V_3 = 0.008 \\times 1.58 \\times 2 \\approx 0.025 \\text{ m}^3\\text{/s}$$\n\n$$\\dot Q_1 \\approx 1.15 \\times 0.63 \\times 47 \\approx 34 \\text{ kW}$$\n\n$$\\boxed{\\dot Q_3 \\approx 1.4 \\text{ kW}}$$\n\n**Check:** ratio 25 = 0.2/0.008 ✓.\n\n:::tip A complete answer shows\n- √Δp scaling\n- both leakages\n- both loads\n- the comparison\n:::\n\n**Where people slip:** forgetting that 'closed' class 1 still leaks heavily.\n\n**Going further:** at 400 Pa suction, how much more?",
+  "scheme": [
+   {
+    "step": "Scaling factor",
+    "marks": 1
+   },
+   {
+    "step": "Class 1 leakage",
+    "marks": 1
+   },
+   {
+    "step": "Class 3 leakage",
+    "marks": 1
+   },
+   {
+    "step": "Loads",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q16",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: series resistances",
+  "stem": "A damper's open resistance gives an authority of 0.2 in a system with $K_s$ = 1. Find the fraction of open flow when the damper resistance is 2, 4 and 10 times its open value, and say what this means for a controller.",
+  "hint": "$K_{d,open} = a/(1-a)$, then the square-root ratio.",
+  "model_answer": "**Approach:** series resistances at fixed fan pressure.\n\n**Given:** a = 0.2; $K_s$ = 1<br>**To find:** flow fractions\n\n**Model:** $\\dot V \\propto 1/\\sqrt{K_{total}}$.\n\n$$K_{d,open} = 0.25$$\n\n2×: $\\sqrt{1.25/1.5} \\approx 0.91$\n\n4×: $\\sqrt{1.25/2.0} \\approx 0.79$\n\n$$\\boxed{10\\times:\\ \\sqrt{1.25/3.5} \\approx 0.60}$$\n\nThe damper must go to ten times its open resistance to cut flow by 40 %: <mark>most of the stroke near open does little</mark>, then it bites hard near closed.\n\n**Check:** with a = 1 (damper only), 10× would give 0.32. ✓ trend\n\n:::tip A complete answer shows\n- K open\n- three fractions\n- the controller meaning\n- the remedy\n:::\n\n**Where people slip:** expecting flow to follow blade angle linearly.\n\n**Going further:** how would a smaller damper (higher authority) change these numbers?",
+  "scheme": [
+   {
+    "step": "K open = 0.25",
+    "marks": 1
+   },
+   {
+    "step": "2×",
+    "marks": 1
+   },
+   {
+    "step": "4×",
+    "marks": 1
+   },
+   {
+    "step": "10×",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q17",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: adiabatic mixing",
+  "stem": "A mixing AHU supplies 8 m³/s with 25 % outdoor air (95 kJ/kg, 46 °C) and return air (48 kJ/kg, 24 °C); off-coil 33 kJ/kg. Find the mixed enthalpy, temperature and coil load (ρ = 1.15). Then explain what a single-point mixed-air sensor might read if the streams stay layered.",
+  "hint": "Mass-weighted mixing, then the coil balance.",
+  "model_answer": "**Approach:** adiabatic mixing, then steady-flow energy.\n\n**Given:** x = 0.25; $\\dot V$ = 8 m³/s<br>**To find:** $h_m$, $T_m$, load; sensor\n\n**Model:** complete mixing before the coil.\n\n$$h_m = 0.25 \\times 95 + 0.75 \\times 48$$\n\n$$h_m \\approx 59.8 \\text{ kJ/kg}$$\n\n$$T_m \\approx 0.25 \\times 46 + 0.75 \\times 24 = 29.5 \\text{ °C}$$\n\n$$\\boxed{\\dot Q \\approx 9.2 \\times 26.8 \\approx 246 \\text{ kW}}$$\n\nIf layered, a sensor in the return layer reads about 24 °C, in the outdoor layer about 46 °C: <mark>anything between</mark>, and the control acts on a wrong number.\n\n**Check:** 1.15 × 8 = 9.2 kg/s ✓.\n\n:::tip A complete answer shows\n- h mix\n- T mix\n- load\n- sensor error\n:::\n\n**Where people slip:** mixing by temperature for the load.\n\n**Going further:** where would you place an averaging sensor, and how long?",
+  "scheme": [
+   {
+    "step": "h_m",
+    "marks": 1
+   },
+   {
+    "step": "T_m",
+    "marks": 1
+   },
+   {
+    "step": "Load",
+    "marks": 1
+   },
+   {
+    "step": "Layering",
+    "marks": 1
+   },
+   {
+    "step": "Sensor",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q18",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: orifice flow",
+  "stem": "Convert AMCA class 1A (3 cfm/ft² at 1 in. w.g.) to m³/s·m² at 100 Pa, and compare with EN 1751 class 3 (0.008). Use 1 cfm = 0.000472 m³/s, 1 ft² = 0.0929 m², 1 in. w.g. ≈ 249 Pa.",
+  "hint": "Convert units, then scale by √(100/249).",
+  "model_answer": "**Approach:** unit conversion plus square-root pressure scaling.\n\n**Given:** 3 cfm/ft² at 249 Pa<br>**To find:** m³/s·m² at 100 Pa\n\n**Model:** q ∝ √Δp.\n\n$$3 \\times \\frac{0.000472}{0.0929} \\approx 0.0152 \\text{ m}^3\\text{/s·m}^2$$\n\n$$0.0152 \\times \\sqrt{100/249} \\approx 0.0097$$\n\n$$\\boxed{\\approx 0.0097 \\text{ vs } 0.008}$$\n\nAMCA 1A is <mark>close to, slightly looser than</mark> EN 1751 class 3.\n\n**Check:** √0.402 ≈ 0.63 ✓.\n\n:::tip A complete answer shows\n- unit conversion\n- pressure scaling\n- the comparison\n- its limit\n:::\n\n**Where people slip:** comparing ratings at different test pressures.\n\n**Going further:** test methods also differ (damper size, seals); why is this only a rough match?",
+  "scheme": [
+   {
+    "step": "Units",
+    "marks": 1
+   },
+   {
+    "step": "0.0152",
+    "marks": 1
+   },
+   {
+    "step": "Scaling",
+    "marks": 1
+   },
+   {
+    "step": "0.0097",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q19",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*A FAHU damper's actuator offers 10 N·m. The damper maker asks about 5 N·m per m² for this sealed aerofoil damper of 2.0 m²; the site is sandy.*",
+  "hint": "Need, margin, decision.",
+  "parts": [
+   {
+    "stem": "What torque does the damper need?",
+    "marks": 1,
+    "model_answer": "About 10 N·m."
+   },
+   {
+    "stem": "Is 10 N·m enough?",
+    "marks": 1,
+    "model_answer": "No margin; sand and racking will raise the need."
+   },
+   {
+    "stem": "Two fixes?",
+    "marks": 1,
+    "model_answer": "A larger actuator, or two actuators on a split shaft."
+   },
+   {
+    "stem": "What margin would you ask for?",
+    "marks": 1,
+    "model_answer": "A clear margin, e.g. 25–50 %, stated with the calculation."
+   }
+  ],
+  "model_answer": "**Approach:** torque need vs supply.\n\n**(i)** About 10 N·m.\n\n**(ii)** <mark>No margin</mark>.\n\n**(iii)** Bigger or split.\n\n**(iv)** Stated margin.\n\n:::tip A complete answer shows\n- need\n- verdict\n- fixes\n- margin\n:::\n\n**Where people slip:** matching torque exactly.\n\n**Going further:** what else raises torque over the years?"
+ },
+ {
+  "id": "hv-ahu-06-q20",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*On a fire-alarm test, one FAHU's outdoor-air damper drives open when power is cut.*",
+  "hint": "Spring direction.",
+  "parts": [
+   {
+    "stem": "What is wrong?",
+    "marks": 1,
+    "model_answer": "The spring-return direction is set to open."
+   },
+   {
+    "stem": "Why does it matter?",
+    "marks": 1,
+    "model_answer": "The unit stands open to weather and smoke when stopped."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Reset the actuator's spring direction and stroke; retest."
+   },
+   {
+    "stem": "Prevention?",
+    "marks": 1,
+    "model_answer": "Schedule states fail-closed; factory and site checklists test it."
+   }
+  ],
+  "model_answer": "**Approach:** fail-safe logic.\n\n**(i)** Wrong spring direction.\n\n**(ii)** Open to smoke and weather.\n\n**(iii)** Reset and retest.\n\n**(iv)** <mark>State and test fail-closed</mark>.\n\n:::tip A complete answer shows\n- cause\n- risk\n- fix\n- prevention\n:::\n\n**Where people slip:** checking only that the actuator moves.\n\n**Going further:** which dampers on a FAHU should fail open, if any?"
+ },
+ {
+  "id": "hv-ahu-06-q21",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Design a start/stop sequence for a FAHU with an outdoor-air damper, exhaust damper, enthalpy wheel and supply and exhaust fans, and explain each interlock from the physics of the casing and the fans.",
+  "hint": "Order of opening, proving, starting; and the reverse.",
+  "model_answer": "**Approach:** protect the casing and keep the unit sealed when off.\n\n**Given:** two dampers, two fans, a wheel<br>**To find:** sequence with reasons\n\n**Model:** fans at zero flow run at shut-off pressure; dampers fail closed.\n\n1. Open both dampers.\n2. Prove open by end switches (hardware interlock).\n3. Start supply and exhaust fans, ramp on VFD.\n4. Start the wheel once airflow is proven.\n5. Stop: wheel and fans off, then dampers close by spring.\n\n$$\\boxed{\\text{Open, prove, power; stop, then shut}}$$\n\nWhy: a fan on a shut damper sees shut-off suction or pressure beyond the casing's tested class; a wheel turning with no flow carries no energy and may cross-leak.\n\n:::tip A complete answer shows\n- damper first\n- proof\n- fans\n- wheel last\n- stop order\n:::\n\n**Where people slip:** starting the wheel before airflow.\n\n**Going further:** what changes in a fire-alarm stop?",
+  "scheme": [
+   {
+    "step": "Dampers open",
+    "marks": 1
+   },
+   {
+    "step": "Prove",
+    "marks": 1
+   },
+   {
+    "step": "Fans",
+    "marks": 1
+   },
+   {
+    "step": "Wheel",
+    "marks": 1
+   },
+   {
+    "step": "Stop order",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q22",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Bernoulli",
+  "stem": "Explain from first principles why closed-damper leakage scales with √Δp, and use it to find the leakage of a 3 m² class 2 damper (0.04 at 100 Pa) at 50, 200 and 600 Pa.",
+  "hint": "Bernoulli through a small gap.",
+  "model_answer": "**Approach:** flow through a small gap behaves like an orifice.\n\n**Given:** A = 3 m²; 0.04 m³/s·m² at 100 Pa<br>**To find:** leakage at three pressures\n\n**Model:** $v = \\sqrt{2\\Delta p/\\rho}$ through the gaps; fixed gap area, so $q \\propto \\sqrt{\\Delta p}$.\n\n50 Pa: $0.04 \\times 0.707 \\times 3 \\approx 0.085$ m³/s\n\n200 Pa: $0.04 \\times 1.414 \\times 3 \\approx 0.17$ m³/s\n\n$$\\boxed{600 \\text{ Pa: } 0.04 \\times 2.45 \\times 3 \\approx 0.29 \\text{ m}^3\\text{/s}}$$\n\n**Check:** 600/50 = 12, √12 ≈ 3.46; 0.29/0.085 ≈ 3.4 ✓.\n\n:::tip A complete answer shows\n- Bernoulli model\n- three leakages\n- the check\n- the limit\n:::\n\n**Where people slip:** applying the rule beyond the pressure the damper is rated for, where blades bend and gaps grow.\n\n**Going further:** why might a real damper leak more than √Δp predicts at high pressure?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "50 Pa",
+    "marks": 1
+   },
+   {
+    "step": "200 Pa",
+    "marks": 1
+   },
+   {
+    "step": "600 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q23",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'EN 1751 class 3, aerofoil, modulating, spring return' on the FAHU outdoor-air dampers.*",
+  "hint": "What would you change in the compliance line?",
+  "parts": [
+   {
+    "stem": "What is missing about leakage?",
+    "marks": 1,
+    "model_answer": "The casing class and the EN 1751 edition."
+   },
+   {
+    "stem": "Is modulating needed?",
+    "marks": 1,
+    "model_answer": "No: on a 100 % outdoor-air FAHU two-position with spring return does the job."
+   },
+   {
+    "stem": "What must the spring direction be?",
+    "marks": 1,
+    "model_answer": "Fail closed, stated."
+   },
+   {
+    "stem": "What would you add for the site?",
+    "marks": 1,
+    "model_answer": "External linkage and sealed bearings for sand."
+   }
+  ],
+  "model_answer": "**Approach:** turn the clause into what the unit needs.\n\n**(i)** Casing class and edition.\n\n**(ii)** <mark>Two-position</mark>.\n\n**(iii)** Fail closed.\n\n**(iv)** Sand-proof linkage.\n\n:::tip A complete answer shows\n- leakage detail\n- duty\n- direction\n- site\n:::\n\n**Where people slip:** copying the clause into 'complies'.\n\n**Going further:** what if the BMS sequence uses the damper to limit airflow at night?"
+ },
+ {
+  "id": "hv-ahu-06-q24",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): after the shamal season, FAHU-04's damper sticks at about 30 % open and the airflow is down by a third.*",
+  "hint": "From symptom to cause to fix.",
+  "parts": [
+   {
+    "stem": "Likely cause?",
+    "marks": 1,
+    "model_answer": "Sand packed in nylon bearings and an in-airstream link."
+   },
+   {
+    "stem": "How to confirm?",
+    "marks": 1,
+    "model_answer": "Disconnect the actuator and turn the shaft by hand; inspect bearings and links."
+   },
+   {
+    "stem": "Repair?",
+    "marks": 1,
+    "model_answer": "Clean, fit sealed bearings, move the linkage outside."
+   },
+   {
+    "stem": "Prevention?",
+    "marks": 1,
+    "model_answer": "Stroke checks in planned maintenance, especially after dust storms."
+   }
+  ],
+  "model_answer": "**Approach:** a stuck damper is a torque problem.\n\n**(i)** Sand in bearings and links.\n\n**(ii)** Hand test.\n\n**(iii)** <mark>Sealed bearings, external linkage</mark>.\n\n**(iv)** Stroke checks.\n\n:::tip A complete answer shows\n- cause\n- test\n- repair\n- prevention\n:::\n\n**Where people slip:** fitting a stronger actuator to force a jammed damper.\n\n**Going further:** what BMS alarm would have caught it earlier?"
+ },
+ {
+  "id": "hv-ahu-06-q25",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A customer says our dampers leak. How do you find out whether they are right?\"",
+  "hint": "Rating, pressure, installation.",
+  "model_answer": "**Approach:** fact-finding before defending the product.\n\n1. Check the <u>rated class and test pressure</u> against the real pressure across the damper (√Δp rule).\n2. Inspect <u>seals, jamb strips, frame squareness</u> and blade stops on site.\n3. Measure or smoke-test; compare with the rating, then <mark>agree the cause before the remedy</mark>.\n\n:::tip A complete answer shows\n- rating vs real pressure\n- site inspection\n- measurement first\n:::\n\n**Where people slip:** defending the catalogue figure without visiting the site.",
+  "scheme": [
+   {
+    "step": "Check the rated class and test pressure against the real pressure across the damper (√Δp r",
+    "marks": 1
+   },
+   {
+    "step": "Inspect seals, jamb strips, frame squareness and blade stops on site.",
+    "marks": 1
+   },
+   {
+    "step": "Measure or smoke-test; compare with the rating, then agree the cause before the remedy.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q26",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Opposed or parallel blades for a wheel bypass damper, and why?\"",
+  "hint": "Duty: modulating.",
+  "model_answer": "**Approach:** applying authority to a real choice.\n\n1. The bypass <u>modulates</u> to control the wheel's recovery or supply condition.\n2. Its authority is often low, so a parallel damper would do little for most of its stroke.\n3. So <mark>opposed blades</mark>, sized for useful authority.\n\n:::tip A complete answer shows\n- duty\n- authority\n- choice\n:::\n\n**Where people slip:** choosing by habit.",
+  "scheme": [
+   {
+    "step": "The bypass modulates to control the wheel's recovery or supply condition.",
+    "marks": 1
+   },
+   {
+    "step": "Its authority is often low, so a parallel damper would do little for most of its stroke.",
+    "marks": 1
+   },
+   {
+    "step": "So opposed blades, sized for useful authority.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q27",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Our dampers are bought in. A key client wants a 'Gulf-proof' damper. Do we develop one, change supplier, or package options?\"",
+  "hint": "Need, options, cost, risk, decision.",
+  "model_answer": "**Approach:** product strategy for a bought-in component.\n\n1. <u>Need</u>: what failures clients see: sand jamming, leakage, corrosion.\n2. <u>Options</u>: supplier's existing sealed-bearing, external-linkage, coastal-finish options.\n3. <u>Cost and lead time</u> of each, and margin.\n4. <u>Risk</u>: field data and tests to prove the claim.\n5. <u>Decision</u>: likely a <mark>packaged option from the current supplier</mark>, named and priced, before developing your own.\n\n:::tip A complete answer shows\n- need\n- options\n- cost\n- proof\n- decision\n:::\n\n**Where people slip:** promising a new product with no evidence.",
+  "scheme": [
+   {
+    "step": "Need",
+    "marks": 1
+   },
+   {
+    "step": "Options",
+    "marks": 1
+   },
+   {
+    "step": "Cost and lead time of each, and margin.",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-06-q28",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Sales say modulating actuators win tenders, engineering says two-position is enough on FAHUs. How do you settle it?\"",
+  "hint": "Customer value, cost, specs, risk, message.",
+  "model_answer": "**Approach:** balancing sales and engineering with evidence.\n\n1. <u>Specs</u>: how often tenders require modulating.\n2. <u>Value</u>: on 100 % outdoor-air units it adds little; on bypass or mixing duties it matters.\n3. <u>Cost</u> difference per unit.\n4. <u>Offer</u>: two-position standard on FAHU isolation, modulating where the sequence needs it, priced as an option.\n5. <u>Message</u>: give sales a <mark>one-line reason clients accept</mark>.\n\n:::tip A complete answer shows\n- spec data\n- value by duty\n- cost\n- offer rule\n- sales message\n:::\n\n**Where people slip:** taking one side without data.",
+  "scheme": [
+   {
+    "step": "Specs",
+    "marks": 1
+   },
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Cost difference per unit.",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Message",
+    "marks": 1
+   }
+  ]
+ }
+]

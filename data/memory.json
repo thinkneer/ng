@@ -6675,6 +6675,75 @@
    "card": true
   }
  ],
+ "ahu-book/ch-05": [
+  {
+   "id": "ch05-a1-rule",
+   "title": "Reading a louvre class",
+   "trick": "**Letter for water, number for air**, and both only **at a speed**",
+   "meaning": [
+    "The letter (A best to D) is rain kept out; the number (1 best to 4) is airflow (coefficient of entry).",
+    "Both hold only up to the face velocity stated, e.g. A2 up to 1 m/s."
+   ],
+   "prompt": "In \"Class A2 up to 1 m/s\", what do the A and the 2 mean?"
+  },
+  {
+   "id": "ch05-slow-sand",
+   "title": "Sand traps and speed",
+   "trick": "**Slow air, sand falls; fast air, sand flies**",
+   "meaning": [
+    "Halve the face velocity and the louvre catches far more sand (one maker: 65 % at 1.3 m/s, 98 % at 0.5 m/s)."
+   ],
+   "prompt": "What happens to a sand-trap louvre's efficiency when the face velocity rises?"
+  },
+  {
+   "id": "slow-sand",
+   "title": "Slow air, sand falls",
+   "trick": "Slow air, sand falls",
+   "meaning": [
+    "Slow air, sand falls; fast air, sand flies."
+   ],
+   "card": true
+  }
+ ],
+ "ahu-book/ch-06": [
+  {
+   "id": "ch06-opposed-parallel",
+   "title": "Which blades for which job?",
+   "trick": "**O**pposed **O**beys, **P**arallel **P**oints",
+   "meaning": [
+    "Opposed blades obey the controller: an even response for modulating control.",
+    "Parallel blades point the air: good for open/shut duty and for aiming streams together in a mixing box."
+   ],
+   "prompt": "Which blade type suits a modulating control damper?"
+  },
+  {
+   "id": "ch06-open-prove-power",
+   "title": "Start order for a damper and fan",
+   "trick": "**Open, Prove, then Power**",
+   "meaning": [
+    "Open the damper, prove it with the end switch, then start the fan; on stop, fan off first, then close."
+   ],
+   "prompt": "What must happen before a FAHU fan starts?"
+  },
+  {
+   "id": "oo-pp",
+   "title": "Opposed Obeys, Parallel Points",
+   "trick": "Opposed Obeys, Parallel Points",
+   "meaning": [
+    "Opposed for the controller; parallel to point the air."
+   ],
+   "card": true
+  },
+  {
+   "id": "open-prove",
+   "title": "Open, Prove, then Power",
+   "trick": "Open, Prove, then Power",
+   "meaning": [
+    "Open the damper, prove it by end switch, then start the fan. On stop: fan off, then close."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",

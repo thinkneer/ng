@@ -623,5 +623,125 @@
    }
   ],
   "model_answer": "**Approach:** allowance, gap, repair, proof.\n\n**(i)** About 17 L/s.\n\n**(ii)** About 9 L/s over.\n\n**(iii)** Reseal joint and glands.\n\n**(iv)** <mark>Retest and record</mark> (here 15 L/s).\n\n:::tip A complete answer shows\n- allowance\n- gap\n- repair\n- retest\n:::\n\n**Where people slip:** accepting the model-box certificate instead of retesting.\n\n**Going further:** which other penetrations would you smoke-test on this unit?"
+ },
+ {
+  "id": "hv-ahu-02-q25",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Explain EN 1886 D, L, F, T and TB to a new sales engineer in one minute each, and tell them the one question to ask about every certificate.\"",
+  "hint": "Letters, then the trap.",
+  "model_answer": "**Approach:** can you teach a standard simply and know its limits?\n\n1. D strength (deflection), L leakage, F filter bypass, T or U heat, TB the coldest spot.\n2. Each is a class from a test; <u>model box (M) or real unit (R)</u> matters.\n3. The one question: <mark>which edition, and model box or real unit?</mark>\n\n:::tip A complete answer shows\n- five plain definitions\n- M vs R\n- the edition question\n:::\n\n**Where people slip:** reciting numbers without saying what they protect.",
+  "scheme": [
+   {
+    "step": "D strength (deflection), L leakage, F filter bypass, T or U heat, TB the coldest spot.",
+    "marks": 1
+   },
+   {
+    "step": "Each is a class from a test; model box (M) or real unit (R) matters.",
+    "marks": 1
+   },
+   {
+    "step": "The one question",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q26",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A door after the fan blew open during commissioning. As the product engineer, what do you change in the product?\"",
+  "hint": "Physics, then the design rule.",
+  "model_answer": "**Approach:** do you fix the product, not just the incident?\n\n1. Force = Δp × A: about 1 kN at 1000 Pa on a full-height door.\n2. Design rule: positive-pressure doors <u>open inward or carry a two-stage catch</u>, built into the configurator.\n3. Check existing orders and drawings; <mark>issue a field notice</mark> for units already shipped.\n\n:::tip A complete answer shows\n- the force\n- a product rule\n- the installed base\n:::\n\n**Where people slip:** blaming the technician.",
+  "scheme": [
+   {
+    "step": "Force = Δp × A",
+    "marks": 1
+   },
+   {
+    "step": "Design rule",
+    "marks": 1
+   },
+   {
+    "step": "Check existing orders and drawings; issue a field notice for units already shipped.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q27",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"A competitor advertises 'EN 1886:2025 U1' while your range is certified T2 under 2007. Sales says we are losing. What is your plan?\"",
+  "hint": "Facts, message, certification, cost, timing.",
+  "model_answer": "**Approach:** the panel tests calm positioning and a real plan.\n\n1. <u>Facts</u>: U1 under 2025 covers what was T1 and T2; the measured U may be similar.\n2. <u>Message now</u>: give sales the measured U and kb, not just letters.\n3. <u>Certification</u>: plan and budget re-testing under 2025.\n4. <u>Product</u>: if the measured U is weak, a casing improvement on the roadmap.\n5. <u>Timing</u>: tell key consultants the date; <mark>never claim a class you have not tested</mark>.\n\n:::tip A complete answer shows\n- the technical fact\n- the short-term message\n- certification plan\n- product response\n- honesty\n:::\n\n**Where people slip:** promising U1 before testing.\n\n**Going further:** how would you price the re-certification against the expected wins?",
+  "scheme": [
+   {
+    "step": "Facts",
+    "marks": 1
+   },
+   {
+    "step": "Message now",
+    "marks": 1
+   },
+   {
+    "step": "Certification",
+    "marks": 1
+   },
+   {
+    "step": "Product",
+    "marks": 1
+   },
+   {
+    "step": "Timing",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-02-q28",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Should the factory invest in a real-unit casing leakage test station? Make the business case.\"",
+  "hint": "Costs, benefits, customers, risks.",
+  "model_answer": "**Approach:** can you turn a quality idea into numbers and a decision?\n\n1. <u>Cost</u>: rig, space, test time per unit, staff.\n2. <u>Benefit</u>: fewer site failures and retests; hospital and pharma tenders that require real-unit tests.\n3. <u>Evidence</u>: how many tenders asked, how many site leakage claims last year.\n4. <u>Option</u>: test a sample per order or every hygienic unit first.\n5. <u>Decision</u>: payback against the margin of the tenders it wins; <mark>start with the segment that pays</mark>.\n\n:::tip A complete answer shows\n- costs\n- benefits\n- evidence\n- a phased option\n- a decision rule\n:::\n\n**Where people slip:** arguing only that quality is good.",
+  "scheme": [
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Benefit",
+    "marks": 1
+   },
+   {
+    "step": "Evidence",
+    "marks": 1
+   },
+   {
+    "step": "Option",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
  }
 ]
