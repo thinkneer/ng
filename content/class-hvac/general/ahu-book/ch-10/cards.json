@@ -1,5 +1,29 @@
 [
  {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: A trap is a manometer",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">H = P/ρg + 25 mm</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">P with dirty filters</text></svg>",
+  "back": "In draw-through the trap outlet sits H below the pan outlet, with a seal J = H/2. Project: about 170 mm in all.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: A pan must empty itself",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Slope, flush outlet,</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">reach past the coil.</text></svg>",
+  "back": "Any water that stands in a pan grows slime in the air path. Slope it in two or three directions to a flush outlet.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: A dry trap is no trap",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Prime at start-up.</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Check after dry weeks.</text></svg>",
+  "back": "A dry trap lets the fan pull air up the drain, and the pan floods. It looks exactly like a good one.",
+  "stars": 3
+ },
+ {
   "id": "trap",
   "kind": "figure",
   "title": "Pan and P-trap",
@@ -29,7 +53,7 @@
   "legend": [
    "P = pan suction, dirty filters"
   ],
-  "back": "570 Pa → 58 mm of water → H ≈ 83 mm.",
+  "back": "610 Pa → 62 mm of water → H ≈ 87 mm.",
   "stars": 3
  },
  {
@@ -51,7 +75,7 @@
   "legend": [
    "L = room needed under the outlet"
   ],
-  "back": "Project: about 160 mm, more than a 150 mm base: plinth decided at submittal.",
+  "back": "Project: about 170 mm, more than a 150 mm base: plinth decided at submittal.",
   "stars": 3
  },
  {
