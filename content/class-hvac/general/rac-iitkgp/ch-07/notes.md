@@ -1,5 +1,15 @@
 # Lesson 7 · Review of Fundamentals: Heat and Mass Transfer
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 7 · Fundamentals of Heat Transfer
+youtube: https://www.youtube.com/watch?v=pXQjDvEg8Bw
+channel: nptelhrd
+note: Lecture 7 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 7.1 Introduction
 
 Heat transfer is defined as energy-in-transit due to temperature difference. Heat transfer takes place whenever there is a temperature gradient within a system or whenever two systems at different temperatures are brought into thermal contact. Heat, which is energy-in-transit cannot be measured or observed directly, but the effects produced by it can be observed and measured. Since heat transfer involves transfer and/or conversion of energy, all heat transfer processes must obey the first and second laws of thermodynamics. However unlike thermodynamics, heat transfer deals with systems not in thermal equilibrium and using the heat transfer laws it is possible to find the rate at which energy is transferred due to heat transfer. From the engineer’s point of view, estimating the rate of heat transfer is a key requirement. Refrigeration and air conditioning involves heat transfer, hence a good understanding of the fundamentals of heat transfer is a must for a student of refrigeration and air conditioning. This section deals with a brief review of heat transfer relevant to refrigeration and air conditioning.

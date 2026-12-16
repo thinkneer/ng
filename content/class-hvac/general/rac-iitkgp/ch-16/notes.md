@@ -1,5 +1,15 @@
 # Lesson 16 · Vapour Absorption Refrigeration Systems Based on Ammonia–Water Pair
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 16 · Vapour Absorption Refrigeration Systems (contd.)
+youtube: https://www.youtube.com/watch?v=It2ZlVcR-_4
+channel: nptelhrd
+note: Lecture 16 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour absorption systems over Lectures 14–17 ([Lecture 14](https://www.youtube.com/watch?v=wo2mGZzFBj0), [Lecture 15](https://www.youtube.com/watch?v=Ghp-O1bMMuU), [Lecture 16](https://www.youtube.com/watch?v=It2ZlVcR-_4), [Lecture 17](https://www.youtube.com/watch?v=SLuN4xxkTZE)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 16.1 Introduction
 
 In vapour absorption refrigeration systems based on ammonia-water pair, ammonia is the refrigerant and water is the absorbent. These systems are more versatile than systems based on water-lithium bromide as they can be used for both sub-zero (refrigeration) as well above 0 °C (air conditioning) applications. However, these systems are more complex in design and operation due to the smaller boiling point temperature difference between the refrigerant and absorbent (about 133 °C). Due to the smaller boiling point temperature difference the vapour generated in the generator consists of both ammonia as well as water. If water is allowed to circulate with ammonia in the refrigerant circuit, then:

@@ -1,5 +1,15 @@
 # Lesson 14 · Vapour Absorption Refrigeration Systems
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 14 · Vapour Absorption Refrigeration Systems
+youtube: https://www.youtube.com/watch?v=wo2mGZzFBj0
+channel: nptelhrd
+note: Lecture 14 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour absorption systems over Lectures 14–17 ([Lecture 14](https://www.youtube.com/watch?v=wo2mGZzFBj0), [Lecture 15](https://www.youtube.com/watch?v=Ghp-O1bMMuU), [Lecture 16](https://www.youtube.com/watch?v=It2ZlVcR-_4), [Lecture 17](https://www.youtube.com/watch?v=SLuN4xxkTZE)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 14.1 Introduction
 
 Vapour Absorption Refrigeration Systems (VARS) belong to the class of vapour cycles similar to vapour compression refrigeration systems. However, unlike vapour compression refrigeration systems, the required input to absorption systems is in the form of heat. Hence these systems are also called as heat operated or thermal energy driven systems. Since conventional absorption systems use liquids for absorption of refrigerant, these are also sometimes called as wet absorption systems. Similar to vapour compression refrigeration systems, vapour absorption refrigeration systems have also been commercialized and are widely used in various refrigeration and air conditioning applications. Since these systems run on low-grade thermal energy, they are preferred when low-grade energy such as waste heat or solar energy is available. Since conventional absorption systems use natural refrigerants such as water or ammonia they are environment friendly.

@@ -1,5 +1,15 @@
 # Lesson 6 · Review of Fundamentals: Fluid Flow
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 6 · Fundamentals of Fluid Flow
+youtube: https://www.youtube.com/watch?v=MHAAgGFvmJA
+channel: nptelhrd
+note: Lecture 6 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions.
+```
+
 ## 6.1 Fluid flow
 
 In refrigeration and air-conditioning systems various fluids such as air, water and refrigerants flow through pipes and ducts. The flow of these fluids is subjected to certain fundamental laws. The subject of “Fluid Mechanics” deals with these aspects. In the present lesson, fundamentals of fluid flow relevant to refrigeration and air conditioning is discussed. Fluid flow in general can be compressible, i.e., the density of the fluid may vary along the flow direction. However in most of the refrigeration and air conditioning applications the density variations may be assumed to be negligible. Hence, the fluid flow for such systems is treated as incompressible. This assumption simplifies the fluid flow problem considerably. This assumption is valid as long as the velocity fluid is considerably less than the velocity of sound (Mach number, ratio of fluid velocity to sonic velocity less than 0.3). To analyze the fluid flow problems, in addition to energy conservation (1<sup>st</sup> law of thermodynamics), one has to consider the conservation of mass and momentum.

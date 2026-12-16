@@ -1,5 +1,15 @@
 # Lesson 13 · Multi-Evaporator and Cascade Systems
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 13 · Vapour Compression Refrigeration Systems (contd.)
+youtube: https://www.youtube.com/watch?v=-H4E1yYmH_s
+channel: nptelhrd
+note: Lecture 13 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour compression systems over Lectures 10–13 ([Lecture 10](https://www.youtube.com/watch?v=x9yirfC8niI), [Lecture 11](https://www.youtube.com/watch?v=RR-3Uq--4Oo), [Lecture 12](https://www.youtube.com/watch?v=2B3DsUBYWVo), [Lecture 13](https://www.youtube.com/watch?v=-H4E1yYmH_s)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 13.1 Introduction
 
 As mentioned in Chapter 12, there are many applications where refrigeration is required at different temperatures. For example, in a typical food processing plant, cold air may be required at –30 °C for freezing and at +7 °C for cooling of food products or space cooling. One simple alternative is to use different refrigeration systems to cater to these different loads. However, this may not be economically viable due to the high total initial cost. Another alternative is to use a single refrigeration system with one compressor and two evaporators both operating at −30 °C. The schematic of such a system and corresponding operating cycle on P-h diagram are shown in Figs. 13.1(a) and (b). As shown in the figure the system consists of a single compressor and a single condenser but two evaporators. Both evaporators-I and II operate at same evaporator temperature (-30 °C) one evaporator (say Evaporator-I) caters to freezing while the other (Evaporator-II) caters to product cooling/space conditioning at 7 °C. It can be seen that operating the evaporator at – 30 °C when refrigeration is required at +7 °C is thermodynamically inefficient as the system irreversibilities increase with increasing temperature difference for heat transfer.

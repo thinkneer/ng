@@ -1,5 +1,15 @@
 # Lesson 17 · Vapour Absorption Refrigeration Systems Based on Ammonia–Water Pair (continued)
 
+## Watch the lecture
+
+```ng-video
+id: lecture-video
+title: Lecture 17 · Vapour Absorption Refrigeration Systems (contd.)
+youtube: https://www.youtube.com/watch?v=SLuN4xxkTZE
+channel: nptelhrd
+note: Lecture 17 of the NPTEL video course by Prof. M. Ramgopal, IIT Kharagpur (about an hour). Read the lesson once first, then watch: pause at each derivation and diagram, write it out on paper, and only then answer the lesson's questions. The video course teaches vapour absorption systems over Lectures 14–17 ([Lecture 14](https://www.youtube.com/watch?v=wo2mGZzFBj0), [Lecture 15](https://www.youtube.com/watch?v=Ghp-O1bMMuU), [Lecture 16](https://www.youtube.com/watch?v=It2ZlVcR-_4), [Lecture 17](https://www.youtube.com/watch?v=SLuN4xxkTZE)), and its split of topics is not the same as these lessons, so use the neighbouring lectures too.
+```
+
 ## 17.1 Introduction
 
 Vapour absorption refrigeration system based on ammonia-water is one of the oldest refrigeration systems. As mentioned earlier, in this system ammonia is used as refrigerant and water is used as absorbent. Since the boiling point temperature difference between ammonia and water is not very high, both ammonia and water are generated from the solution in the generator. Since presence of large amount of water in refrigerant circuit is detrimental to system performance, rectification of the generated vapour is carried out using a rectification column and a dephlegmator. Since ammonia is used as the refrigerant, these systems can be used for both refrigeration and air conditioning applications. They are available in very small (as pumpless systems) to large refrigeration capacities in applications ranging from domestic refrigerators to large cold storages. Since ammonia is not compatible with materials such as copper or brass, normally the entire system is fabricated out of steel. Another important difference between this system and water-lithium bromide systems is in the operating pressures. While water-lithium bromide systems operate under very low (high vacuum) pressures, the ammonia-water system is operated at pressures much higher than atmospheric. As a result, problem of air leakage into the system is eliminated. Also this system does not suffer from the problem of crystallization encountered in water-lithium bromide systems. However, unlike water, ammonia is both toxic and flammable. Hence, these systems need safety precautions.
