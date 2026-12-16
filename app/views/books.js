@@ -245,6 +245,12 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
   return reader({ cls, stream, sub, unit: unit || { colour, id: '', name: '' }, ch: ch || { id: meta.id, title: meta.title, number: '' }, book });
 }
 
+/** Names set in small capitals come out of the PDF as "D avID roth" or "bryanna t. PerkIns": on a short line (a
+ *  writer's name, a label) close up the split letter and give each such word a capital first letter only. */
+function smallCaps(t) {
+  if (t.length > 40 || !/[a-z][A-Z]|\b[A-Z] [a-z]/.test(t)) return t;
+  return t.replace(/\b([A-Z]) (?=[a-z]+[A-Z])/g, '$1').split(' ').map((w) => /[a-z][A-Z]/.test(w) || (/^[a-z]/.test(w) && /[a-z][A-Z]/.test(t)) ? w[0].toUpperCase() + w.slice(1).toLowerCase() : w).join(' ');
+}
 /** The book's blocks → one .prose element in sections (data-chunk), ready for highlights. */
 async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, stanzas = false, recipe = false, mapped = false, mixed = null, segsOf = null }) {
   const root = document.createElement('div');
@@ -280,7 +286,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     if (i === skipTitle || b.k === 'label') return;
     if (b.k === 'h2' || b.k === 'h1' || b.k === 'sec') chunk++;
     if (b.p !== page) { const first = !page; page = b.p; if (!first) html += `<div class="bk-pg hl-skip" data-chunk="${chunk}"><button type="button" data-page="${page}">p. ${page}</button></div>`; }
-    const t = esc(b.t), c = ` data-chunk="${chunk}"`;
+    const t = esc(smallCaps(b.t || "")), c = ` data-chunk="${chunk}"`;
     if (b.k === 'pic') html += picHtml({ ...b.crop, p: b.p, mask: b.mask, kind: b.tab ? 'table' : 'pic' }).replace('<figure class="bk-img', `<figure class="bk-img${b.tab ? ' bk-img--tab' : ''}`);
     else if (b.k === 'fig' && mapped) html += `<p class="bk-cap"${c}>${t}</p>`; // the caption, under its picture
     else if (b.k === 'sec') html += `<h2 id="bk-${i}" class="bk-sec hl-skip"${c}>${t}</h2>`; // our section name, from the recipe
@@ -292,6 +298,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
     else if (b.k === 'eq') html += `<p class="bk-eq"${c}><span>${t}</span><button type="button" class="bk-see hl-skip" data-page="${b.p}" aria-label="See this on page ${b.p}">p. ${b.p}</button></p>`;
     else if (b.k === 'small') html += `<p class="bk-small"${c}>${t}</p>`;
     else if (b.who) html += `<p class="bk-speech"${c}><b class="bk-who hl-skip">${esc(b.who)}</b> ${t}</p>`; // a play: who speaks, then the speech
+    else if (b.k === 'v') html += `<p class="bk-v${b.gap ? ' bk-v--gap' : ''}"${c}>${t}</p>`; // one printed verse line; a gap starts a stanza
     else html += `<p${stanzas ? ' class="bk-stanza"' : ''}${c}>${t}</p>`;
   });
   if (page) flush(page);
@@ -303,7 +310,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
   // In one breath lines are our Markdown (maths, bold): rendered small and safe
   if (breathNodes.length) {
     const { inlineHTML } = await import('../markdown.js');
-    await Promise.all([...root.querySelectorAll('[data-breath]')].map(async (n) => { const el = await inlineHTML(breathNodes[Number(n.dataset.breath)].replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1')); n.replaceChildren(...el.childNodes); }));
+    await Promise.all([...root.querySelectorAll('[data-breath]')].map(async (n) => { const el = await inlineHTML(breathNodes[Number(n.dataset.breath)].replace(/^([a-z])/, (m) => m.toUpperCase()).replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1')); n.replaceChildren(...el.childNodes); }));
   }
   if (root.querySelector('.bk-img')) drawPictures(root, meta);
   root._chunks = chunk + 1; root._done = new Set(Array.from({ length: chunk + 1 }, (_, k) => k));
