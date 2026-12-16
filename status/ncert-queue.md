@@ -39,7 +39,8 @@ Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are t
 - [x] english-core writing-article-report (6 → 25 Qs)
 - [x] english-core writing-invitation (6 → 25 Qs)
 - [x] english-core writing-letter (6 → 25 Qs)
-- [ ] english-core: other chapters under 10 questions (writing-notice 6, then the 8-question texts), one per run, lowest first
+- [ ] english-core writing-notice (6 Qs)
+- [ ] english-core: other chapters under 10 questions (the 8-question texts), one per run, lowest first
 
 ## Priority 2: Class 12 Science on the latest rules (Niyaz, 15 Dec 2026)
 _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per latest guidelines", then a task every 4 hours from Class 10 onwards. The audit of 15 Dec found every Class 12 chapter without videos; the thread "Audit Class 9 and 12, then schedule Class 10" added 33 checked videos to Physics (all 14 chapters) and 18 to Chemistry (all 10), plus "You need from earlier" boxes in Chemistry. What is left is below. **Runs take these after the Priority list above and before any class lane.**_
@@ -84,6 +85,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority (Class 12 English Core question banks), then Class 10. Class 9 finished on 16 Dec 2026: the hourly Class 9 task is off; the 4-hourly task (Niyaz, 15 Dec) carries on with Priority, Priority 2, then Class 10 (the 2-hourly task stays off, as Niyaz's later 4-hourly request replaced it). The 4-hourly task (from 15 Dec 2026): Priority (English Core banks), then Priority 2 (Class 12 latest rules), then Class 10
 
 ## Claimed
+- 12 english-core writing-notice · 2026-12-16 08:30 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
