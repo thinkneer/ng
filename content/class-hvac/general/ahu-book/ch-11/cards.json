@@ -1,0 +1,106 @@
+[
+ {
+  "id": "fan",
+  "kind": "figure",
+  "title": "Plug fan section",
+  "svg": "ref: notes#ch11-fan",
+  "back": "Inlet cone, open impeller, direct motor, base frame on AV mounts. No scroll: air leaves in any direction.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "curves",
+  "kind": "process",
+  "title": "Fan curve meets system curve",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"fan and system curves\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M20,80 H240 M20,80 V10\"/><path d=\"M20,20 Q140,25 230,75\" class=\"u\"/><path d=\"M20,80 Q120,70 200,15\" stroke=\"#E0B400\"/><text x=\"150\" y=\"30\" fill=\"currentColor\" stroke=\"none\">system</text><text x=\"60\" y=\"15\" fill=\"currentColor\" stroke=\"none\">fan</text></svg>",
+  "back": "The fan runs at the crossing. As filters load the system curve steepens and flow falls unless speed rises.",
+  "stars": 3
+ },
+ {
+  "id": "laws",
+  "kind": "formula",
+  "title": "Fan laws",
+  "tex": "\\begin{gathered}\\dot V\\propto n\\\\ \\Delta p\\propto n^2\\\\ P\\propto n^3\\end{gathered}",
+  "legend": [
+   "n = speed"
+  ],
+  "back": "80 % speed ≈ 51 % power, on a system curve through zero.",
+  "stars": 3
+ },
+ {
+  "id": "power",
+  "kind": "formula",
+  "title": "Fan electrical power",
+  "tex": "P_e=\\dfrac{\\dot V\\,\\Delta p_t}{\\eta}",
+  "legend": [
+   "η = fan × motor × drive"
+  ],
+  "back": "Project: 5.5 × 1000 / 0.6 ≈ 9.2 kW; SFP ≈ 1.7 kW per m³/s.",
+  "stars": 3
+ },
+ {
+  "id": "impellers",
+  "kind": "compare",
+  "title": "Impeller types",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"forward and backward curved\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><path d=\"M40,45 m-25,0 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0\"/><path d=\"M40,45 Q50,30 62,35 M40,45 Q30,30 18,35\" class=\"u\"/><path d=\"M190,45 m-25,0 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0\"/><path d=\"M190,45 Q200,60 212,55 M190,45 Q180,60 168,55\" stroke=\"#E0B400\"/><text x=\"10\" y=\"85\" fill=\"currentColor\" stroke=\"none\">forward</text><text x=\"165\" y=\"85\" fill=\"currentColor\" stroke=\"none\">backward</text></svg>",
+  "back": "Forward-curved: small, power rises with flow. Backward-curved: efficient, non-overloading. Plug: open impeller.",
+  "stars": 3
+ },
+ {
+  "id": "ec",
+  "kind": "compare",
+  "title": "EC motor vs IEC motor + VFD",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"EC vs motor and VFD\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"15\" y=\"25\" width=\"100\" height=\"40\" class=\"u\"/><text x=\"22\" y=\"50\" fill=\"currentColor\" stroke=\"none\">EC: built-in</text><rect x=\"140\" y=\"25\" width=\"50\" height=\"40\"/><rect x=\"200\" y=\"25\" width=\"45\" height=\"40\"/><text x=\"145\" y=\"50\" fill=\"currentColor\" stroke=\"none\">motor</text><text x=\"203\" y=\"50\" fill=\"currentColor\" stroke=\"none\">VFD</text></svg>",
+  "back": "EC: compact, efficient at part speed, ambient limit on electronics. IEC + VFD: standard, replaceable, harmonics.",
+  "stars": 3
+ },
+ {
+  "id": "heat",
+  "kind": "process",
+  "title": "Where the motor breathes",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"motor after coil\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"20\" y=\"25\" width=\"60\" height=\"40\"/><text x=\"26\" y=\"50\" fill=\"currentColor\" stroke=\"none\">coil</text><path d=\"M80,45 H140\"/><circle cx=\"170\" cy=\"45\" r=\"20\" class=\"u\"/><text x=\"150\" y=\"85\" fill=\"currentColor\" stroke=\"none\">12–14 °C air</text></svg>",
+  "back": "Draw-through: motor in air after the coil. Danger: coil off on a 46 °C day, or blow-through units.",
+  "stars": 3
+ },
+ {
+  "id": "bpf",
+  "kind": "formula",
+  "title": "Blade-pass frequency",
+  "tex": "f_{bp}=\\dfrac{z\\,n}{60}",
+  "legend": [
+   "z = blades",
+   "n = rpm"
+  ],
+  "back": "7 blades at 1450 rpm ≈ 169 Hz, in the 125 Hz octave band.",
+  "stars": 2
+ },
+ {
+  "id": "add",
+  "kind": "formula",
+  "title": "Adding identical sources",
+  "tex": "L_{w,N}=L_{w,1}+10\\log_{10}N",
+  "legend": [
+   "N = number of sources"
+  ],
+  "back": "Two fans +3 dB, four +6 dB. Judge arrays by octave-band data.",
+  "stars": 2
+ },
+ {
+  "id": "array",
+  "kind": "process",
+  "title": "N+1 fan array",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"fan array one out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"20\" y=\"15\" width=\"45\" height=\"30\" class=\"u\"/><rect x=\"75\" y=\"15\" width=\"45\" height=\"30\" class=\"u\"/><rect x=\"130\" y=\"15\" width=\"45\" height=\"30\" class=\"u\"/><rect x=\"185\" y=\"15\" width=\"45\" height=\"30\" stroke-dasharray=\"4 3\"/><text x=\"20\" y=\"70\" fill=\"currentColor\" stroke=\"none\">3 running carry design flow</text><text x=\"185\" y=\"85\" fill=\"currentColor\" stroke=\"none\">out</text></svg>",
+  "back": "Design flow with one fan out; damper per fan; drive per motor; select both duty points.",
+  "stars": 3
+ },
+ {
+  "id": "balance",
+  "kind": "event",
+  "title": "Balance and vibration",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"rotor balance\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><circle cx=\"60\" cy=\"45\" r=\"25\"/><circle cx=\"75\" cy=\"35\" r=\"4\" fill=\"currentColor\"/><path d=\"M120,45 Q135,25 150,45 T180,45 T210,45\" class=\"u\"/><text x=\"120\" y=\"85\" fill=\"currentColor\" stroke=\"none\">G 6.3, BV-3</text></svg>",
+  "back": "AMCA 204: HVAC fans above 3.7 kW are BV-3, balanced to G 6.3, with in-situ vibration limits by mounting.",
+  "stars": 2
+ }
+]

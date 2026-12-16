@@ -168,6 +168,42 @@
    ]
   },
   {
+   "id": "sound-power-level",
+   "word": "sound power level",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOWND POW-er LEV-ul",
+   "short": "The acoustic power a source emits, in dB re 1 pW.",
+   "senses": [
+    {
+     "meaning": "Lw = 10 log10(W / 10⁻¹² W). A property of the source, unlike sound pressure, which depends on the room and distance. Fan data give Lw by octave band for inlet, outlet and casing.",
+     "example": "The outlet sound power in the 125 Hz band set the silencer length.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "octave-band"
+   ]
+  },
+  {
+   "id": "specific-fan-power",
+   "word": "specific fan power",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spuh-SIF-ik FAN POW-er",
+   "short": "Fan electrical power per unit of airflow, in kW per m³/s.",
+   "senses": [
+    {
+     "meaning": "Electrical input of a fan (including motor and drive) divided by the airflow it moves. Energy codes and green building rules set upper limits.",
+     "example": "At 9.2 kW for 5.5 m³/s, the FAHU's specific fan power was about 1.7 kW per m³/s.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "affinity-laws"
+   ]
+  },
+  {
    "id": "specific-heat",
    "word": "specific heat",
    "kind": "term",
@@ -183,6 +219,25 @@
    ],
    "related": [
     "enthalpy"
+   ]
+  },
+  {
+   "id": "splitter-silencer",
+   "word": "splitter silencer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPLIT-er SY-len-ser",
+   "short": "A sound attenuator made of parallel absorbent pods with airways between them.",
+   "senses": [
+    {
+     "meaning": "Mineral-wool splitters (pods) behind a facing, set across a duct or AHU section with narrow airways; sound is absorbed as it travels along the airways. Thicker pods and longer silencers work at lower frequencies.",
+     "example": "A 1500 mm splitter silencer with 200 mm pods met the 63 Hz requirement.",
+     "subject": "ahu-book"
+    }
+   ],
+   "related": [
+    "insertion-loss",
+    "octave-band"
    ]
   },
   {

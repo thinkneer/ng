@@ -14560,22 +14560,76 @@
                       "number": 11,
                       "title": "Fans, motors and drives",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Impeller types, inlet cone, housing, bearings (L10), balance grade, AV mounts · fan and system curves, fan laws · fan power, SFP, IE classes, EU 327/2011 · EC vs IEC motor on a VFD in Gulf heat · sound by octave band · fan arrays and N+1 · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "compare": 1,
+                        "numerical": 3,
+                        "mnemonic": 1,
+                        "explain": 2,
+                        "fill": 1
+                      },
+                      "words": 3078,
+                      "read_minutes": 12,
+                      "cards": 11,
+                      "mnemonics": 1
                     },
                     {
                       "id": "ch-12",
                       "number": 12,
                       "title": "Silencers, humidifiers and UV lamps",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Splitter silencers: insertion loss by octave band, why low notes need thick pods, airway velocity, pressure drop, self-noise, facings for hospitals · humidifiers: when the Gulf needs them, steam, evaporative, spray · UV-C on coils: irradiance, derating, lamp life, interlocks · project file",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 8,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "numerical": 3,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "fill": 1,
+                        "explain": 1
+                      },
+                      "words": 2830,
+                      "read_minutes": 11,
+                      "cards": 10,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-13",
@@ -14659,10 +14713,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
-                "questions": 10,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 17
               },
               "exam_mode": null
