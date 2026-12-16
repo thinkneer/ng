@@ -1,0 +1,749 @@
+[
+ {
+  "id": "hv-ahu-15-q01",
+  "chapter": "ch-15",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Under Eurovent's 2016 AHU energy classes, the maximum air speed for class A+ is:",
+  "options": [
+   "1.4 m/s",
+   "1.8 m/s",
+   "2.2 m/s",
+   "2.5 m/s"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** 1.4 m/s (A 1.6, B 1.8)."
+ },
+ {
+  "id": "hv-ahu-15-q02",
+  "chapter": "ch-15",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "AHRI 1350/1351 certifies an AHU's:",
+  "options": [
+   "supply fan power",
+   "coil capacity",
+   "casing deflection, leakage, transmittance and bridging",
+   "sound power"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The casing."
+ },
+ {
+  "id": "hv-ahu-15-q03",
+  "chapter": "ch-15",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The fan's duty point should be selected with the filters at their:",
+  "options": [
+   "initial drop",
+   "design drop",
+   "final drop",
+   "clean drop minus 10 %"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Final drop; energy is quoted at the design drop."
+ },
+ {
+  "id": "hv-ahu-15-q04",
+  "chapter": "ch-15",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In a technical compliance statement, the answer 'noted' is usually treated as:",
+  "options": [
+   "a deviation",
+   "comply",
+   "an alternative",
+   "no answer, so ignored"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Comply, and enforced as such."
+ },
+ {
+  "id": "hv-ahu-15-q05",
+  "chapter": "ch-15",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A fan selected at clean filters may not reach its airflow later in the filters' life.<br>**Reason (R):** Filter pressure drop rises as dust loads.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-15-q06",
+  "chapter": "ch-15",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A Eurovent class A AHU is always the lowest-energy choice for a Gulf FAHU.<br>**Reason (R):** Eurovent's class criteria include heat recovery efficiency.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false (the class ignores the coil, the biggest Gulf energy user); R is true."
+ },
+ {
+  "id": "hv-ahu-15-q07",
+  "chapter": "ch-15",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A unit moves 6.0 m³/s through an internal casing of 2.3 m × 2.0 m. Find the casing velocity and the best Eurovent class its speed allows.",
+  "hint": "q / (W H), then the table.",
+  "model_answer": "**Approach:** continuity.\n\n$$v = \\frac{6.0}{2.3 \\times 2.0} \\approx 1.30 \\text{ m/s}$$\n\n$$\\boxed{1.30 \\text{ m/s: within A+ (1.4)}}$$\n\n**Where people slip:** using external dimensions.\n\n:::tip A complete answer shows\n- velocity\n- class\n:::",
+  "scheme": [
+   {
+    "step": "1.30 m/s",
+    "marks": 1
+   },
+   {
+    "step": "A+ on speed",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q08",
+  "chapter": "ch-15",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: gas law",
+  "stem": "A FAHU must deliver 5.0 kg/s. Its fan sits after the coil, where the air is at 10 °C and 101 325 Pa. Find the air density and the volume the fan moves.",
+  "hint": "ρ = p/(RT).",
+  "model_answer": "**Approach:** gas law, then q = ṁ/ρ.\n\n$$\\rho = \\frac{101\\,325}{287 \\times 283.15} \\approx 1.247 \\text{ kg/m}^3$$\n\n$$\\boxed{q \\approx 4.01 \\text{ m}^3/\\text{s}}$$\n\n**Where people slip:** using °C in the gas law.\n\n:::tip A complete answer shows\n- density\n- volume\n:::",
+  "scheme": [
+   {
+    "step": "1.247 kg/m³",
+    "marks": 1
+   },
+   {
+    "step": "4.01 m³/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q09",
+  "chapter": "ch-15",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A selection shows 4.0 m³/s at 900 Pa total with an overall efficiency of 0.62. Find the electrical power and the specific fan power.",
+  "hint": "P = q Δp / η.",
+  "model_answer": "**Approach:** air power over efficiency.\n\n$$P = \\frac{4.0 \\times 900}{0.62} \\approx 5.81 \\text{ kW}$$\n\n$$\\boxed{\\text{SFP} \\approx 1.45 \\text{ kW per m}^3/\\text{s}}$$\n\n**Where people slip:** forgetting the efficiency.\n\n:::tip A complete answer shows\n- power\n- SFP\n:::",
+  "scheme": [
+   {
+    "step": "5.81 kW",
+    "marks": 1
+   },
+   {
+    "step": "1.45",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q10",
+  "chapter": "ch-15",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A competing offer shows 5.5 m³/s at 1000 Pa for 6.5 kW electrical. Find the overall efficiency it implies and judge it.",
+  "hint": "Rearrange P = q Δp / η.",
+  "model_answer": "**Approach:** implied efficiency.\n\n$$\\eta = \\frac{5.5 \\times 1000}{6500} \\approx 0.85$$\n\n$$\\boxed{0.85: \\text{not believable}}$$\n\nFan × motor × drive rarely beats about 0.65; the offer is at another state (clean filters, lower pressure, standard air).\n\n**Where people slip:** accepting the lower power as a better fan.\n\n:::tip A complete answer shows\n- η\n- judgement\n:::",
+  "scheme": [
+   {
+    "step": "0.85",
+    "marks": 1
+   },
+   {
+    "step": "Judgement with reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q11",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why is a fan's duty selected at the final filter drop, but its energy quoted at the design (mid-life) drop?",
+  "hint": "Two different questions.",
+  "model_answer": "**Approach:** what each number is for.\n\n1. The duty must be met <u>all the time</u>, including just before the filters are changed: so the fan must reach the airflow at the <mark>final drop</mark>.\n2. Energy is spent across the filters' whole life; the <u>average</u> is near the design drop.\n3. Quoting energy at final overstates it; selecting the duty at clean understates the fan.\n\n**Where people slip:** one state for both.\n\n:::tip A complete answer shows\n- duty at final\n- energy at design\n- why each\n:::",
+  "scheme": [
+   {
+    "step": "Duty",
+    "marks": 1
+   },
+   {
+    "step": "Energy",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q12",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "List what a FAHU coil selection line must show and say why each matters.",
+  "hint": "Air side, water side, physical.",
+  "model_answer": "**Approach:** the FAHU's job is dry air.\n\n1. <u>Leaving dry-bulb and moisture</u> (dew point or humidity): proves the air is <mark>dry</mark>, not only cool.\n2. <u>Face velocity</u> against the fin's carryover limit: no water blown off.\n3. <u>Water flow, temperatures, pressure drop</u>: fits the chilled-water plant and pumps; rows and fins within the spec for cleaning.\n\n**Where people slip:** a dry-bulb-only line.\n\n:::tip A complete answer shows\n- moisture\n- velocity\n- water side\n:::",
+  "scheme": [
+   {
+    "step": "Moisture",
+    "marks": 1
+   },
+   {
+    "step": "Velocity",
+    "marks": 1
+   },
+   {
+    "step": "Water side",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q13",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why a Eurovent energy class says little about a Gulf FAHU's biggest energy user.",
+  "hint": "What do the criteria include?",
+  "model_answer": "**Approach:** what the class measures.\n\n1. The class rests on <u>air speed, heat recovery and fan efficiency</u>.\n2. In a Gulf FAHU on 100 % outdoor air, the <mark>coil and the chilled water behind it</mark> use the most energy.\n3. So use the class to compare casings and fans; judge the coil and wheel at the design day separately.\n\n**Where people slip:** buying on the label alone.\n\n:::tip A complete answer shows\n- criteria\n- coil dominates\n- how to use it\n:::",
+  "scheme": [
+   {
+    "step": "Criteria",
+    "marks": 1
+   },
+   {
+    "step": "Coil",
+    "marks": 1
+   },
+   {
+    "step": "Use",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q14",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Write one-line compliance answers: (a) 'EC fans' — you offer EC fans; (b) 'class A' — your unit is class B; (c) 'SS304 drain pan' — you offer SS316.",
+  "hint": "Comply, deviate or alternative, with evidence.",
+  "model_answer": "**Approach:** C-D-A.\n\n1. (a) <u>Comply</u>: EC plug-fan array, selection p. 3.\n2. (b) <u>Deviate</u>: class B (wheel 75 %), reason; <mark>alternative</mark> priced for class A.\n3. (c) <u>Comply (exceeds)</u>: SS316, a higher grade; data sheet attached.\n\n**Where people slip:** 'noted'.\n\n:::tip A complete answer shows\n- comply\n- deviate + alternative\n- exceeds\n:::",
+  "scheme": [
+   {
+    "step": "(a)",
+    "marks": 1
+   },
+   {
+    "step": "(b)",
+    "marks": 1
+   },
+   {
+    "step": "(c)",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q15",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: gas law and fan power",
+  "stem": "A FAHU must deliver 6.3 kg/s. The fan is after the coil at 12 °C, 101 325 Pa. The total pressure is 1000 Pa at the design filter drop and 1100 Pa at final; overall efficiency 0.62. Find the volume at the fan, the power at the duty point and at the design point, and the SFP at design.",
+  "hint": "Density first; then P = q Δp / η twice.",
+  "model_answer": "**Approach:** mass is what matters; convert to volume at the fan.\n\n**Given:** ṁ = 6.3 kg/s, 12 °C, η = 0.62<br>**To find:** q, P (final, design), SFP\n\n**Model:** $\\rho = p/(RT)$, $P = q\\Delta p/\\eta$.\n\n**Solution:**\n\n$$\\rho = \\frac{101\\,325}{287 \\times 285.15} \\approx 1.238$$\n\n$$q = 6.3/1.238 \\approx 5.09 \\text{ m}^3/\\text{s}$$\n\n$$P_{final} = 5.09 \\times 1100/0.62 \\approx 9.03 \\text{ kW}$$\n\n$$P_{design} \\approx 8.21 \\text{ kW}$$\n\n$$\\boxed{\\text{SFP} \\approx 1.61 \\text{ kW per m}^3/\\text{s}}$$\n\n**Check:** below the 9.2 kW of a 5.5 m³/s selection, as the fan moves cooler, denser air.\n\n:::tip A complete answer shows\n- density\n- volume\n- power at final\n- power at design\n- SFP\n:::\n\n**Where people slip:** selecting at 5.5 m³/s 'standard' without checking the mass.\n\n**Going further:** what changes if the fan were blow-through, before the coil?",
+  "scheme": [
+   {
+    "step": "Density",
+    "marks": 1
+   },
+   {
+    "step": "Volume",
+    "marks": 1
+   },
+   {
+    "step": "Power at final",
+    "marks": 1
+   },
+   {
+    "step": "Power at design",
+    "marks": 1
+   },
+   {
+    "step": "SFP",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q16",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A FAHU's drops with half-loaded filters: louvre 60, dampers 20, pre-filter 80, bag filter 170, wheel 160, wet coil 210, silencer 70, fan inlet/outlet 30, external 250 Pa. At final, the pre-filter adds 50 Pa and the bag 80 Pa. At 5.5 m³/s and 0.60 overall, find both totals and both powers, and say which number the fan is selected at.",
+  "hint": "Add, then P = q Δp / η.",
+  "model_answer": "**Approach:** build the total in airflow order.\n\n**Given:** the list; q = 5.5 m³/s; η = 0.60<br>**To find:** totals, powers\n\n**Solution:**\n\n$$\\Delta p_{design} = 1050 \\text{ Pa}$$\n\n$$\\Delta p_{final} = 1050 + 130 = 1180 \\text{ Pa}$$\n\n$$P_{design} = 5.5 \\times 1050/0.60 \\approx 9.63 \\text{ kW}$$\n\n$$P_{final} \\approx 10.8 \\text{ kW}$$\n\n<mark>Select the fan at 1180 Pa; quote energy at 1050 Pa.</mark>\n\n**Check:** 130 Pa more is about 12 % more power.\n\n:::tip A complete answer shows\n- design total\n- final total\n- two powers\n- which for duty\n- which for energy\n:::\n\n**Where people slip:** forgetting the external pressure in the total.\n\n**Going further:** what would a third filter stage add?",
+  "scheme": [
+   {
+    "step": "1050 Pa",
+    "marks": 1
+   },
+   {
+    "step": "1180 Pa",
+    "marks": 1
+   },
+   {
+    "step": "9.63 kW",
+    "marks": 1
+   },
+   {
+    "step": "10.8 kW",
+    "marks": 1
+   },
+   {
+    "step": "Which for what",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q17",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: gas law",
+  "stem": "The project needs 6.3 kg/s. Offer X states 5.5 m³/s of standard air (1.2 kg/m³). Offer Y states 5.5 m³/s at the intake at 46 °C, 101 325 Pa. Find each offer's mass flow, which meets the need, and the coil load Y would carry if its coil is sized for its own mass flow (the full duty is 213 kW at 6.3 kg/s).",
+  "hint": "Mass = ρ q; coil load scales with mass.",
+  "model_answer": "**Approach:** convert both to mass.\n\n**Given:** q = 5.5 m³/s; ρ_X = 1.2; 46 °C for Y<br>**To find:** ṁ_X, ṁ_Y, Y's coil\n\n**Solution:**\n\n$$\\dot m_X = 5.5 \\times 1.2 = 6.6 \\text{ kg/s}$$\n\n$$\\rho_Y = \\frac{101\\,325}{287 \\times 319.15} \\approx 1.106$$\n\n$$\\dot m_Y \\approx 6.08 \\text{ kg/s}$$\n\n$$Q_Y = 213 \\times 6.08/6.3 \\approx 206 \\text{ kW}$$\n\n$$\\boxed{X \\text{ meets it; Y is about 3.4 \\% short}}$$\n\n**Check:** same volume, different mass: hot air is lighter.\n\n:::tip A complete answer shows\n- ṁ_X\n- ρ_Y\n- ṁ_Y\n- coil load\n- verdict\n:::\n\n**Where people slip:** comparing volumes without densities.\n\n**Going further:** what one line in the tender query avoids this?",
+  "scheme": [
+   {
+    "step": "ṁ_X",
+    "marks": 1
+   },
+   {
+    "step": "ρ_Y",
+    "marks": 1
+   },
+   {
+    "step": "ṁ_Y",
+    "marks": 1
+   },
+   {
+    "step": "Coil load",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q18",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "A unit moves 5.0 m³/s through an internal casing 2.0 × 2.0 m with a heat recovery wheel of 76 % efficiency. Using the Eurovent 2016 speed and heat-recovery criteria, which class does each criterion allow? What wheel efficiency would class A and A+ need, and what else must you check?",
+  "hint": "Table: A+ 1.4/83, A 1.6/78, B 1.8/73.",
+  "model_answer": "**Approach:** test each criterion against the table.\n\n**Given:** q = 5.0, 2.0 × 2.0 m, HR 76 %<br>**To find:** classes per criterion\n\n**Solution:**\n\n$$v = 5.0/4.0 = 1.25 \\text{ m/s}$$\n\n1. Speed: 1.25 ≤ 1.4 → <u>A+</u>.\n2. Heat recovery: 76 % is ≥ 73 but < 78 → <u>B</u>.\n3. Class A needs <mark>78 %</mark>; A+ needs 83 %.\n4. Also check the HR pressure drop and fan efficiency criteria, and how RS 6/C/005 combines them: the certificate decides.\n\n$$\\boxed{\\text{speed A+, heat recovery B}}$$\n\n:::tip A complete answer shows\n- velocity\n- speed class\n- HR class\n- targets\n- other criteria\n:::\n\n**Where people slip:** calling it A+ on speed alone.\n\n**Going further:** what does a bigger wheel cost in pressure drop?",
+  "scheme": [
+   {
+    "step": "Velocity",
+    "marks": 1
+   },
+   {
+    "step": "Speed class",
+    "marks": 1
+   },
+   {
+    "step": "HR class",
+    "marks": 1
+   },
+   {
+    "step": "Targets",
+    "marks": 1
+   },
+   {
+    "step": "Other criteria",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q19",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "Offer P shows 7.9 kW at 900 Pa total, filters clean, external 200 Pa. Offer Q shows 9.2 kW at 1000 Pa, filters at design, external 250 Pa. Filters add 100 Pa from clean to design. Same airflow. Put P at Q's state (assume the same efficiency) and compare.",
+  "hint": "Power ∝ Δp at the same flow and efficiency.",
+  "model_answer": "**Approach:** same air, same dirt, same duct.\n\n**Given:** P: 7.9 kW, 900 Pa; Q: 9.2 kW, 1000 Pa<br>**To find:** P at Q's state\n\n**Solution:**\n\n$$\\Delta p_P = 900 + 100 + 50 = 1050 \\text{ Pa}$$\n\n$$P_P = 7.9 \\times 1050/900 \\approx 9.2 \\text{ kW}$$\n\nBut Q's 1000 Pa includes its own 250 Pa external; P at the same state is <u>1050 Pa</u>, so P's unit has 50 Pa more internal drop.\n\n$$\\boxed{\\text{About equal: 9.2 kW each}}$$\n\n**Check:** the 'saving' of 1.3 kW was the state, not the fan.\n\n:::tip A complete answer shows\n- filters\n- external\n- new total\n- new power\n- verdict\n:::\n\n**Where people slip:** comparing the printed powers.\n\n**Going further:** which other lines would you normalise?",
+  "scheme": [
+   {
+    "step": "Filter correction",
+    "marks": 1
+   },
+   {
+    "step": "External correction",
+    "marks": 1
+   },
+   {
+    "step": "1050 Pa",
+    "marks": 1
+   },
+   {
+    "step": "9.2 kW",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q20",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A 4-fan array (N+1) moves 5.5 m³/s at 1100 Pa with an overall efficiency of 0.62. With one fan out, the three left run at 0.57. Find the flow per fan in both cases, both powers, and what the selection must show.",
+  "hint": "Flow per fan; P = q Δp / η.",
+  "model_answer": "**Approach:** same duty, fewer fans, lower efficiency.\n\n**Given:** 5.5 m³/s, 1100 Pa; η 0.62 → 0.57<br>**To find:** per-fan flows, powers\n\n**Solution:**\n\n$$5.5/4 \\approx 1.38; \\quad 5.5/3 \\approx 1.83 \\text{ m}^3/\\text{s}$$\n\n$$P_4 = 5.5 \\times 1100/0.62 \\approx 9.76 \\text{ kW}$$\n\n$$P_3 = 5.5 \\times 1100/0.57 \\approx 10.6 \\text{ kW}$$\n\n$$\\boxed{\\text{about 9 \\% more with one out}}$$\n\nThe selection must show the 3-fan point inside each fan's curve, its speed and power, and the motors' rating for it.\n\n:::tip A complete answer shows\n- 4-fan flow\n- 3-fan flow\n- P_4\n- P_3\n- what to show\n:::\n\n**Where people slip:** assuming N+1 is free.\n\n**Going further:** what does a backdraft damper per fan prevent?",
+  "scheme": [
+   {
+    "step": "1.38",
+    "marks": 1
+   },
+   {
+    "step": "1.83",
+    "marks": 1
+   },
+   {
+    "step": "9.76 kW",
+    "marks": 1
+   },
+   {
+    "step": "10.6 kW",
+    "marks": 1
+   },
+   {
+    "step": "What to show",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q21",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: psychrometrics",
+  "stem": "A FAHU coil line shows: leaving 12.0 °C at 95 % RH, face velocity 2.6 m/s, hydrophilic fins. The spec asks for an off-coil dew point not above 11.0 °C and face velocity not above 2.5 m/s. Find the dew point (Magnus) and judge the line.",
+  "hint": "γ = ln RH + 17.625 T/(243.04 + T).",
+  "model_answer": "**Approach:** convert to dew point; compare both limits.\n\n**Given:** 12.0 °C, 95 %; 2.6 m/s<br>**To find:** dew point; verdict\n\n**Solution:**\n\n$$\\gamma = \\ln 0.95 + \\frac{17.625 \\times 12}{255.04} \\approx 0.778$$\n\n$$T_{dp} = \\frac{243.04 \\times 0.778}{17.625 - 0.778} \\approx 11.2 \\text{ °C}$$\n\n<mark>Fails both: 11.2 > 11.0 °C and 2.6 > 2.5 m/s.</mark>\n\nFix: a colder leaving condition or more rows, and a bigger face (or an eliminator if allowed).\n\n:::tip A complete answer shows\n- γ\n- dew point\n- dew-point verdict\n- velocity verdict\n- fix\n:::\n\n**Where people slip:** accepting 12 °C as 'compliant'.\n\n**Going further:** what does a 0.2 K dew-point miss mean for the rooms?",
+  "scheme": [
+   {
+    "step": "γ",
+    "marks": 1
+   },
+   {
+    "step": "11.2 °C",
+    "marks": 1
+   },
+   {
+    "step": "Dew-point verdict",
+    "marks": 1
+   },
+   {
+    "step": "Velocity verdict",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q22",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "List what an AHU submittal for a Dubai project should contain, and separate voluntary certificates from local approvals.",
+  "hint": "Documents, then who issues them.",
+  "model_answer": "**Approach:** what the consultant needs to approve.\n\n1. <u>Selection printouts</u> at the stated states, GA drawings and shipping splits.\n2. <u>Technical compliance statement</u>: C-D-A, with evidence.\n3. <u>Material data</u>: panel, insulation, skins, coil coating, drain pan.\n4. <u>Controls</u>: wiring, points list, written sequence; factory test plan.\n5. Voluntary: <u>Eurovent / AHRI</u> certificates (performance). Local: <mark>Dubai Central Laboratory conformity for insulation, Civil Defence for fire items, Al Sa'fat sheet</mark>; the authority sets the list.\n\n:::tip A complete answer shows\n- selections\n- TCS\n- materials\n- controls and tests\n- certificates vs approvals\n:::\n\n**Where people slip:** offering a Eurovent logo where a local approval is needed.\n\n**Going further:** which of these documents does the factory test use?",
+  "scheme": [
+   {
+    "step": "Selections",
+    "marks": 1
+   },
+   {
+    "step": "TCS",
+    "marks": 1
+   },
+   {
+    "step": "Materials",
+    "marks": 1
+   },
+   {
+    "step": "Controls and tests",
+    "marks": 1
+   },
+   {
+    "step": "Certificates vs approvals",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q23",
+  "chapter": "ch-15",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'Eurovent class A, face velocity ≤ 2.5 m/s, SFP ≤ 1.5 kW per m³/s, 5.5 m³/s'. The unit: internal 2.1 × 2.1 m, wheel 75 %, 1000 Pa at design, 0.60 overall.*",
+  "hint": "Check each number against the clause.",
+  "parts": [
+   {
+    "stem": "Casing speed and its class?",
+    "marks": 1,
+    "model_answer": "5.5/4.41 ≈ 1.25 m/s: A+ on speed."
+   },
+   {
+    "stem": "Heat recovery class?",
+    "marks": 1,
+    "model_answer": "75 %: B (A needs 78 %)."
+   },
+   {
+    "stem": "SFP at design?",
+    "marks": 1,
+    "model_answer": "5.5 × 1000/0.60 ≈ 9.2 kW → about 1.67."
+   },
+   {
+    "stem": "TCS answer?",
+    "marks": 1,
+    "model_answer": "Deviate on class and SFP with reasons; alternative: bigger casing, 78 % wheel, priced."
+   }
+  ],
+  "model_answer": "**Approach:** test each clause.\n\n**(i)** <mark>1.25 m/s</mark>.\n\n**(ii)** B.\n\n**(iii)** 1.67.\n\n**(iv)** Deviate + alternative.\n\n:::tip A complete answer shows\n- speed\n- wheel\n- SFP\n- TCS\n:::\n\n**Where people slip:** 'comply' from a clean-filter run.\n\n**Going further:** which query would you send before pricing?"
+ },
+ {
+  "id": "hv-ahu-15-q24",
+  "chapter": "ch-15",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the first selection showed 1.45 kW per m³/s at clean filters and standard air. In the first summer the client asks why power is higher than 'the brochure'.*",
+  "hint": "States.",
+  "parts": [
+   {
+    "stem": "Why was the first selection returned?",
+    "marks": 1,
+    "model_answer": "Clean filters and standard air: not the design state."
+   },
+   {
+    "stem": "What did the re-run show?",
+    "marks": 1,
+    "model_answer": "About 1.67 at the design filter drop."
+   },
+   {
+    "stem": "What does the factory test compare against?",
+    "marks": 1,
+    "model_answer": "The re-run selection."
+   },
+   {
+    "stem": "What do you tell the client?",
+    "marks": 1,
+    "model_answer": "The brochure was at clean filters and standard air; the TCS declared it."
+   }
+  ],
+  "model_answer": "**Approach:** state of every number.\n\n**(i)** Clean.\n\n**(ii)** 1.67.\n\n**(iii)** <mark>Re-run</mark>.\n\n**(iv)** TCS.\n\n:::tip A complete answer shows\n- why returned\n- re-run\n- test basis\n- client answer\n:::\n\n**Where people slip:** defending the brochure.\n\n**Going further:** how would you write brochures to avoid this?"
+ },
+ {
+  "id": "hv-ahu-15-q25",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A consultant rejects your selection because a competitor shows 20 % less fan power for the 'same' unit. How do you respond?",
+  "hint": "Normalise before you argue.",
+  "model_answer": "**Approach:** the panel wants calm, technical comparison rather than a price fight.\n\n1. <u>Ask for the competitor's state</u>: airflow and density, filter state, external pressure.\n2. <u>Re-run both at one state</u> and show the build-up of pressure; an implied efficiency above about 0.65 is a flag.\n3. <u>Offer the honest number</u> and, if useful, an alternative (bigger casing, lower velocity) that truly cuts power.\n\n:::tip A complete answer shows\n- ask the state\n- normalise\n- honest offer\n:::\n\n**Where people slip:** attacking the competitor before checking your own state.\n\n**Going further:** how would you put this check in your sales team's hands?",
+  "scheme": [
+   {
+    "step": "Ask for the competitor's state",
+    "marks": 1
+   },
+   {
+    "step": "Re-run both at one state and show the build-up of pressure; an implied efficiency above ab",
+    "marks": 1
+   },
+   {
+    "step": "Offer the honest number and, if useful, an alternative (bigger casing, lower velocity) tha",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q26",
+  "chapter": "ch-15",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a junior sales engineer, in two minutes, what Eurovent class B means and does not mean for a Gulf FAHU.",
+  "hint": "Plain words.",
+  "model_answer": "**Approach:** the panel tests explaining a label without overselling or underselling it.\n\n1. Class B: the unit's <u>casing speed, heat recovery and fan efficiency</u> meet the B limits in Eurovent's 2016 scheme, checked by tests.\n2. It does <u>not</u> rate the coil or chilled-water energy, which is the biggest user in a Gulf FAHU.\n3. So use it to compare casings and fans; sell the <mark>design-day coil and wheel performance</mark> on their own numbers.\n\n:::tip A complete answer shows\n- what B covers\n- what it does not\n- how to sell it\n:::\n\n**Where people slip:** saying 'B is bad' or 'the class is all that matters'.\n\n**Going further:** what would you put on a one-page sales sheet?",
+  "scheme": [
+   {
+    "step": "Class B",
+    "marks": 1
+   },
+   {
+    "step": "It does not rate the coil or chilled-water energy, which is the biggest user in a Gulf FAH",
+    "marks": 1
+   },
+   {
+    "step": "So use it to compare casings and fans; sell the design-day coil and wheel performance on t",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q27",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your selection software defaults to clean filters and standard air, and sales like the low numbers. Should you change the defaults? Build the case.",
+  "hint": "Trust, wins, losses, rework.",
+  "model_answer": "**Approach:** the panel tests honesty in published numbers against short-term sales.\n\n1. <u>Today</u>: attractive numbers win some tenders but get <u>returned at submittal</u> and argued at the factory test and handover.\n2. <u>Cost of the gap</u>: re-runs, deviations late in the job, penalties and lost repeat clients.\n3. <u>Proposal</u>: default to design filter drop and stated density, and print the <mark>state of every number</mark> on the sheet.\n4. <u>Risk</u>: a few tenders lost on paper to rivals who keep clean defaults; mitigate by teaching consultants to ask for the state.\n5. <u>Measure</u>: submittal returns, test disputes, win rate over a year.\n\n:::tip A complete answer shows\n- today\n- cost of the gap\n- proposal\n- risk\n- measure\n:::\n\n**Where people slip:** treating it as a software setting, not a trust decision.\n\n**Going further:** how would you get the sales director on side?",
+  "scheme": [
+   {
+    "step": "Today",
+    "marks": 1
+   },
+   {
+    "step": "Cost of the gap",
+    "marks": 1
+   },
+   {
+    "step": "Proposal",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Measure",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-15-q28",
+  "chapter": "ch-15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "A large tender asks for Eurovent class A; your range reaches B with the standard wheel. Do you develop a higher-efficiency wheel option or bid a deviation? Decide.",
+  "hint": "Market size, cost, time.",
+  "model_answer": "**Approach:** the panel tests a product decision driven by one tender versus a market trend.\n\n1. <u>Is it one tender or a trend?</u> Count recent specs asking for A or A+; check green-building rules heading that way.\n2. <u>Option cost</u>: a deeper or larger wheel adds pressure drop and price; may need a bigger casing.\n3. <u>Time</u>: can the option and its certification be ready for this tender? If not, bid a priced <mark>deviation with an alternative</mark> now.\n4. <u>Value</u>: in humid climates better recovery also cuts coil load, a real selling point.\n5. <u>Decision</u>: deviate now; develop the option if the trend count passes a set threshold.\n\n:::tip A complete answer shows\n- trend\n- cost\n- time\n- value\n- decision\n:::\n\n**Where people slip:** redesigning the range for one tender.\n\n**Going further:** what data would convince your board to fund the option?",
+  "scheme": [
+   {
+    "step": "Is it one tender or a trend? Count recent specs asking for A or A+; check green-building r",
+    "marks": 1
+   },
+   {
+    "step": "Option cost",
+    "marks": 1
+   },
+   {
+    "step": "Time",
+    "marks": 1
+   },
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ }
+]
