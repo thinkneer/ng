@@ -7119,6 +7119,44 @@
    "card": true
   }
  ],
+ "ashrae-companion/ch-01": [
+  {
+   "id": "ch01-eleven-kelvin",
+   "title": "How fast does the saturation pressure climb?",
+   "trick": "**Eleven up, twice the steam**",
+   "meaning": [
+    "Near room temperature, every **11 K** warmer roughly **doubles** the saturation pressure (2.3 kPa at 20 °C, 4.2 kPa at 30 °C, 7.4 kPa at 40 °C)."
+   ],
+   "prompt": "Roughly how many kelvin warmer doubles the saturation pressure near room temperature?"
+  },
+  {
+   "id": "ch01-point-six-two-two",
+   "title": "Where does 0.622 come from?",
+   "trick": "**Steam is 62 % of air**",
+   "meaning": [
+    "A water molecule (18) weighs **0.622** times an \"air molecule\" (29), so $W = 0.622\\,p_w/(p-p_w)$."
+   ],
+   "prompt": "What is the number 0.622 in the humidity-ratio formula?"
+  },
+  {
+   "id": "ch01-dry-wet-dew",
+   "title": "Which temperature is highest?",
+   "trick": "**Dry, Wet, Dew: down the stairs**",
+   "meaning": [
+    "For unsaturated air, **dry bulb > wet bulb > dew point**. All three are equal only at saturation."
+   ],
+   "prompt": "In what order do dry bulb, wet bulb and dew point sit for unsaturated air?"
+  },
+  {
+   "id": "dry-wet-dew",
+   "title": "Dry, Wet, Dew: down the stairs",
+   "trick": "Dry, Wet, Dew: down the stairs",
+   "meaning": [
+    "For unsaturated air, dry bulb > wet bulb > dew point. All three meet only at saturation."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",

@@ -40,6 +40,25 @@
    ]
   },
   {
+   "id": "partial-pressure",
+   "word": "partial pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAR-shul PRESH-er",
+   "short": "the pressure one gas in a mixture would exert if it filled the space alone",
+   "senses": [
+    {
+     "meaning": "In moist air, the pressure the dry air or the water vapour would exert alone in the same volume at the same temperature; by Dalton's law the two add up to the barometric pressure.",
+     "example": "At 35 °C and 50 % RH the vapour's partial pressure is 2.8 kPa.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "humidity-ratio",
+    "dew-point"
+   ]
+  },
+  {
    "id": "partial-storage",
    "word": "partial storage",
    "kind": "term",
@@ -407,6 +426,25 @@
    "related": [
     "decoupler",
     "variable-primary-flow"
+   ]
+  },
+  {
+   "id": "psychrometer",
+   "word": "psychrometer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sy-KROM-i-ter",
+   "short": "a pair of thermometers, one with a wet wick, for finding humidity",
+   "senses": [
+    {
+     "meaning": "An instrument with a dry bulb and a wet-wick bulb in moving air; the two readings give the humidity through the adiabatic saturation balance. The wick must be clean and wet and the airflow brisk.",
+     "example": "The sling psychrometer read 38 °C dry and 28 °C wet.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "wet-bulb-temperature",
+    "adiabatic-saturation"
    ]
   },
   {

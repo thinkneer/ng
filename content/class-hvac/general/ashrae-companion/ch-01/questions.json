@@ -1,0 +1,627 @@
+[
+  {
+    "id": "hv-ash-01-q01",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Moist air at 101.325 kPa has a water-vapour partial pressure of 2.0 kPa. Its humidity ratio is about",
+    "options": [
+      "8.6 g/kg",
+      "12.5 g/kg",
+      "19.7 g/kg",
+      "20.0 g/kg"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $W = 0.622 \\times 2.0/(101.325 - 2.0) = 0.01252$ kg/kg = 12.5 g/kg."
+  },
+  {
+    "id": "hv-ash-01-q02",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Air is cooled in a dry coil whose surface stays above the air's dew point. Which property stays constant?",
+    "options": [
+      "Relative humidity",
+      "Wet-bulb temperature",
+      "Humidity ratio",
+      "Enthalpy"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** No water is added or removed, so $W$ (and the dew point) stay constant; RH rises and enthalpy and wet bulb fall."
+  },
+  {
+    "id": "hv-ash-01-q03",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "The same air-handling unit and the same room conditions (dry bulb and RH) are moved from a coastal site to a site 1600 m up. At the high site the room air's humidity ratio is",
+    "options": [
+      "lower, because the air is thinner",
+      "the same, because RH is the same",
+      "higher, because $p - p_w$ is smaller",
+      "impossible to say without a chart"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $p_w$ is the same (same $t$ and RH) but $p$ is lower, so $W = 0.622\\,p_w/(p-p_w)$ rises: 9.3 to 11.3 g/kg at 24 °C, 50 %."
+  },
+  {
+    "id": "hv-ash-01-q04",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "For unsaturated moist air, which order is always true?",
+    "options": [
+      "Dew point > wet bulb > dry bulb",
+      "Dry bulb > dew point > wet bulb",
+      "Dry bulb > wet bulb > dew point",
+      "Wet bulb > dry bulb > dew point"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** Dry, wet, dew: down the stairs. The three meet only at saturation."
+  },
+  {
+    "id": "hv-ash-01-q05",
+    "chapter": "ch-01",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "**Assertion (A):** For air and water, a well-ventilated wet-wick thermometer reads very nearly the adiabatic saturation temperature.<br>**Reason (R):** For water vapour in air the Lewis number is close to 1.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** The wick's steady temperature is a heat- and mass-transfer balance; with Le ≈ 1 it lands at almost the same temperature as the thermodynamic (adiabatic saturation) balance."
+  },
+  {
+    "id": "hv-ash-01-q06",
+    "chapter": "ch-01",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "**Assertion (A):** Two moist-air states with the same wet-bulb temperature have exactly the same enthalpy.<br>**Reason (R):** In adiabatic saturation the air gains the enthalpy of the make-up water it evaporates.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** R is true, and that is exactly why A is false: along a wet-bulb line $h$ rises by $(W_{s}-W)h_f$, a small amount, so wet-bulb and enthalpy lines are nearly but not exactly parallel."
+  },
+  {
+    "id": "hv-ash-01-q07",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Textbook-style",
+    "stem": "Explain in two points why psychrometric balances are written per kg of dry air rather than per kg of moist air.",
+    "hint": "Which mass is the same at a coil's inlet and outlet?",
+    "model_answer": "**Approach:** pick the basis that is conserved through the process.\n\n1. In a coil, humidifier or mixing box the <u>water content changes</u> (condensate leaves, steam is added), so the moist-air mass flow in and out differ.\n2. The <u>dry-air mass flow is the same</u> in and out, so <mark>W, h and v per kg of dry air can be compared directly across a process</mark> and the balances need no correction.\n\n:::tip A complete answer shows\n- the changing water mass\n- dry air conserved, so the basis cancels cleanly\n:::\n\n**Where people slip:** mixing a moist-air mass flow with enthalpies per kg of dry air.",
+    "scheme": [
+      {
+        "step": "Water content changes through processes",
+        "marks": 1
+      },
+      {
+        "step": "Dry air is conserved, so per-kg-dry-air values compare directly",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q08",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A room is held at 24 °C and 50 % RH at sea level. Will an uninsulated chilled-water pipe at 7 °C running through it sweat? Show the number that decides.",
+    "hint": "Find the room air's dew point.",
+    "model_answer": "**Approach:** compare the surface temperature with the air's dew point.\n\n$p_w = 0.5 \\times 2.986 = 1.493$ kPa, and $p_{ws}(t_d) = 1.493$ kPa gives $t_d \\approx 12.9$ °C.\n\n<mark>The pipe at 7 °C is about 6 K below the dew point, so it will sweat.</mark> It needs insulation with a sealed vapour barrier.\n\n:::tip A complete answer shows\n- the dew point found from the vapour pressure\n- the comparison with the surface temperature\n:::\n\n**Where people slip:** comparing the pipe with the room's dry bulb or wet bulb (17 °C) instead of the dew point.",
+    "scheme": [
+      {
+        "step": "Dew point about 12.9 °C",
+        "marks": 1
+      },
+      {
+        "step": "7 °C below it, so it sweats; insulate and seal",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q09",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "Air at 35 °C and 50 % RH (sea level) has a degree of saturation of 0.486. Explain why it is not exactly 0.50, and when the difference matters.",
+    "hint": "Look at the denominator of $W$.",
+    "model_answer": "**Approach:** compare $\\mu = W/W_s$ with $\\varphi = p_w/p_{ws}$.\n\n1. $W = 0.622\\,p_w/(p - p_w)$, so $\\mu = \\varphi\\,\\dfrac{p - p_{ws}}{p - p_w}$. Since $p_{ws} > p_w$, <mark>$\\mu$ is always a little below $\\varphi$</mark>: here $0.5 \\times 95.70/98.51 = 0.486$.\n2. The gap grows with temperature (bigger $p_{ws}$); it matters in hot, humid air and at altitude, and whenever someone reads a chart's RH curve as half the saturation height.\n\n:::tip A complete answer shows\n- the relation between μ and φ\n- why the gap grows with temperature\n:::\n\n**Where people slip:** treating RH and degree of saturation as the same number.",
+    "scheme": [
+      {
+        "step": "Relation through (p − pws)/(p − pw), μ < φ",
+        "marks": 1
+      },
+      {
+        "step": "Gap grows with temperature and lower pressure",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q10",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "A coil leaves air at 13 °C and 95 % RH while its chilled water enters at 6 °C. Using the ADP and bypass-factor picture, explain in two points why the air is not saturated at 6 °C.",
+    "hint": "Not all the air touches a surface at the same temperature.",
+    "model_answer": "**Approach:** the ADP/bypass model of a wet coil.\n\n1. The coil surface is warmer than the water: heat crosses the tube wall, fins and the water film, so the <u>effective surface (the ADP)</u> sits a few kelvin above 6 °C, here about 12 °C.\n2. Only part of the air reaches the surface state; the rest acts as if it <u>bypassed</u> the coil. <mark>The leaving air is a mix of ADP air and bypassed air, so it is warmer than the ADP and below saturation.</mark>\n\n:::tip A complete answer shows\n- ADP above the water temperature\n- leaving state as a mix of surface and bypassed air\n:::\n\n**Where people slip:** expecting the leaving air to equal the chilled-water temperature.",
+    "scheme": [
+      {
+        "step": "ADP above water temperature, with reason",
+        "marks": 1
+      },
+      {
+        "step": "Bypass mixing gives warmer, unsaturated leaving air",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q11",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Textbook-style",
+    "topic": "First principles: mass and energy balance at a mixing box",
+    "stem": "2.0 kg/s (dry air) of return air at 24 °C, $W$ = 9.3 g/kg mixes with 0.5 kg/s of outdoor air at 46 °C, $W$ = 19.0 g/kg. Find the mixed humidity ratio, enthalpy and temperature.",
+    "hint": "Mass-weight $W$ and $h$; then solve the enthalpy formula for $t$.",
+    "model_answer": "**Approach:** adiabatic mixing conserves dry air, water and enthalpy.\n\n**Given:** $\\dot m_1 = 2.0$, $\\dot m_2 = 0.5$ kg/s<br>**To find:** $W_3$, $h_3$, $t_3$\n\n$$h_1 = 24.1 + 0.0093(2544.7)$$\n\n$$h_1 = 47.8\\ \\text{kJ/kg}$$\n\n$$h_2 = 46.2 + 0.019(2584.7)$$\n\n$$h_2 = 95.3\\ \\text{kJ/kg}$$\n\n$$W_3 = \\frac{2(9.3) + 0.5(19.0)}{2.5} = 11.24\\ \\text{g/kg}$$\n\n$$h_3 = \\frac{2(47.8) + 0.5(95.3)}{2.5} = 57.3\\ \\text{kJ/kg}$$\n\n$$t_3 = \\frac{57.3 - 2501(0.01124)}{1.005 + 1.82(0.01124)}$$\n\n$$\\boxed{t_3 \\approx 28.5\\ ^\\circ\\text{C}}$$\n\n**Check:** the mass-weighted temperature is 28.4 °C; <mark>the exact answer is within 0.1 K</mark>. ✓\n\n:::tip A complete answer shows\n- mass-weighted W and h\n- t solved from h, with unit\n:::\n\n**Where people slip:** averaging without weighting by the dry-air flows.",
+    "scheme": [
+      {
+        "step": "Both enthalpies",
+        "marks": 1
+      },
+      {
+        "step": "Mixed W and h",
+        "marks": 1
+      },
+      {
+        "step": "Mixed temperature about 28.5 °C",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q12",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "3.0 kg/s (dry air) leaving a cooling coil at 13 °C with $W$ = 8.9 g/kg is reheated to 18 °C before a hospital room. Find the reheat duty, and say how the dew point and RH change.",
+    "hint": "Sensible heating: humid specific heat times flow times rise.",
+    "model_answer": "**Approach:** sensible heating at constant $W$.\n\n**Given:** $\\dot m_a = 3.0$ kg/s, $W = 0.0089$, 13 → 18 °C<br>**To find:** $\\dot Q_s$\n\n$$c_{p} = 1.005 + 1.82(0.0089)$$\n\n$$c_{p} = 1.021\\ \\text{kJ/kg K}$$\n\n$$\\dot Q_s = 3.0 \\times 1.021 \\times 5$$\n\n$$\\boxed{\\dot Q_s \\approx 15.3\\ \\text{kW}}$$\n\n<mark>The dew point stays at about 12.3 °C</mark> because no water is added; the RH falls from about 96 % to about 69 %.\n\n**Check:** about 1 kW per 0.2 kg/s per K, the usual size for reheat. ✓\n\n:::tip A complete answer shows\n- humid specific heat\n- duty with unit\n- dew point constant, RH falls\n:::\n\n**Where people slip:** saying reheat dries the air; it only lowers RH.",
+    "scheme": [
+      {
+        "step": "Humid specific heat",
+        "marks": 1
+      },
+      {
+        "step": "Duty 15.3 kW",
+        "marks": 1
+      },
+      {
+        "step": "Dew point constant, RH falls",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q13",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Field-style",
+    "stem": "A fan is rated at 10 m³/s of outdoor air at 46 °C with $W$ = 15 g/kg, sea level. Find the dry-air mass flow, and the error if the designer had used 1.2 kg/m³.",
+    "hint": "Specific volume from the ideal gas law for the mixture.",
+    "model_answer": "**Approach:** mass flow = volume flow ÷ specific volume per kg dry air.\n\n$$v = 0.287(319.15)\\frac{1.0241}{101.325}$$\n\n$$v = 0.926\\ \\text{m}^3/\\text{kg}$$\n\n$$\\dot m_a = \\frac{10}{0.926} = 10.8\\ \\text{kg/s}$$\n\nWith 1.2 kg/m³: 12.0 kg/s, so <mark>the rule of thumb overstates the mass by about 11 %</mark>, and every load computed from it.\n\n$$\\boxed{\\dot m_a \\approx 10.8\\ \\text{kg/s}}$$\n\n**Check:** hot air is lighter, so the true mass must be below 12. ✓\n\n:::tip A complete answer shows\n- specific volume with W and absolute temperature\n- mass flow\n- the size of the 1.2 error\n:::\n\n**Where people slip:** using $t$ in °C in the ideal gas law.",
+    "scheme": [
+      {
+        "step": "v = 0.926 m³/kg",
+        "marks": 1
+      },
+      {
+        "step": "10.8 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "About 11 % error with 1.2",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q14",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Textbook-style",
+    "stem": "Air at 101.325 kPa has a humidity ratio of 20 g/kg. Find its vapour pressure and its dew point (use the Magnus fit or a steam table).",
+    "hint": "Invert $W = 0.622\\,p_w/(p-p_w)$, then find $t$ where $p_{ws}(t) = p_w$.",
+    "model_answer": "**Approach:** invert the humidity-ratio relation, then the saturation curve.\n\n$$p_w = \\frac{W\\,p}{0.622 + W}$$\n\n$$p_w = \\frac{0.020 \\times 101.325}{0.642} = 3.157\\ \\text{kPa}$$\n\nMagnus inverted: $a = \\ln(3.157/0.61094) = 1.642$, $t_d = 243.04a/(17.625 - a)$\n\n$$\\boxed{t_d \\approx 25.0\\ ^\\circ\\text{C}}$$\n\n(IAPWS gives 24.9 °C.)\n\n**Check:** $p_{ws}(25) = 3.17$ kPa, just above 3.157. ✓\n\n:::tip A complete answer shows\n- vapour pressure from W\n- dew point from the saturation curve\n- a check\n:::\n\n**Where people slip:** using $p_w = Wp/0.622$, which drops the $p_w$ in the denominator.",
+    "scheme": [
+      {
+        "step": "pw = 3.16 kPa",
+        "marks": 1
+      },
+      {
+        "step": "Saturation relation inverted",
+        "marks": 1
+      },
+      {
+        "step": "Dew point about 25 °C",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q15",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Textbook-style",
+    "topic": "First principles: adiabatic saturation balance",
+    "stem": "At sea level a well-ventilated psychrometer reads 40 °C dry bulb and 24 °C wet bulb. Taking the wet bulb as the adiabatic saturation temperature, derive the balance and find the humidity ratio and relative humidity. Then say how big an error a dirty, partly dry wick reading 1 K high would cause in $W$.",
+    "hint": "Water and energy balances on the saturator; $h_g \\approx 2501 + 1.82t$, $h_f \\approx 4.19t$.",
+    "model_answer": "**Approach:** water and energy balances on an adiabatic saturator, per kg dry air.\n\n**Given:** $t_1 = 40$ °C, $t_2 = 24$ °C, $p = 101.325$ kPa<br>**To find:** $W_1$, $\\varphi_1$\n\n**Model:** insulated duct; air leaves saturated at $t_2$; make-up water at $t_2$; ideal gases.\n\n**Solution:** $h_1 + (W_{s2} - W_1)h_{f2} = h_2$ rearranges to\n\n$$W_1 = \\frac{1.005(t_2 - t_1) + W_{s2}h_{fg2}}{h_{g1} - h_{f2}}$$\n\n$p_{ws}(24) = 2.986$ kPa, so $W_{s2} = 0.622 \\times 2.986/98.339 = 0.01889$.\n\n$h_{fg2} = 2544.7 - 100.6 = 2444.1$; $h_{g1} = 2573.8$ kJ/kg.\n\n$$W_1 = \\frac{-16.08 + 46.16}{2573.8 - 100.6} = 0.01216$$\n\n$$\\boxed{W_1 \\approx 12.2\\ \\text{g/kg}}$$\n\n$p_w = 0.01216 \\times 101.325/0.6342 = 1.943$ kPa; $p_{ws}(40) = 7.385$ kPa, so <mark>$\\varphi \\approx 26\\ \\%$</mark>.\n\nA wick reading 25 °C instead gives $W_1 \\approx 13.8$ g/kg: about 1.6 g/kg (13 %) too wet from a 1 K error.\n\n**Check:** CoolProp gives 12.22 g/kg; units kJ/kg ÷ kJ/kg = kg/kg. ✓\n\n:::tip A complete answer shows\n- the two balances and the rearranged formula\n- saturated W at the wet bulb\n- W and RH with units\n- the size of the wick error\n:::\n\n**Where people slip:** dropping the $h_{f2}$ term in the denominator, or using $h_{fg}$ at 0 °C.\n\n**Going further:** at 1600 m with the same two readings, would $W$ be higher or lower, and why?",
+    "scheme": [
+      {
+        "step": "Water and energy balances written",
+        "marks": 1
+      },
+      {
+        "step": "Formula for W1",
+        "marks": 1
+      },
+      {
+        "step": "Ws2 = 0.0189",
+        "marks": 1
+      },
+      {
+        "step": "W1 = 12.2 g/kg, RH about 26 %",
+        "marks": 1
+      },
+      {
+        "step": "Wick error about 1.6 g/kg",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q16",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: coil mass and energy balance",
+    "stem": "A coastal fresh-air unit takes 4.0 m³/s of outdoor air (measured at the intake) at 35 °C with a 30 °C dew point, sea level, and cools it to 12.5 °C saturated. Find the dry-air mass flow, the total coil load in kW and TR, its sensible and latent parts, and the condensate in L/h.",
+    "hint": "State the intake air fully first: $W$ from the dew point, $v$ for the mass.",
+    "model_answer": "**Approach:** dry-air, water and energy balances on the coil.\n\n**Given:** 4.0 m³/s at 35 °C, $t_d$ = 30 °C; leaving 12.5 °C saturated<br>**To find:** $\\dot m_a$, $\\dot Q$, split, condensate\n\n**Model:** steady; condensate-enthalpy term checked separately.\n\n**Solution:** $p_w = p_{ws}(30) = 4.247$ kPa, so $W_1 = 0.622 \\times 4.247/97.078 = 0.02721$.\n\n$h_1 = 35.2 + 0.02721(2564.7) = 105.0$ kJ/kg; $v_1 = 0.911$ m³/kg.\n\n$$\\dot m_a = 4.0/0.911 = 4.39\\ \\text{kg/s}$$\n\nLeaving: $p_{ws}(12.5) = 1.450$ kPa, $W_2 = 0.00903$, $h_2 = 35.3$ kJ/kg.\n\n$$\\dot Q = 4.39(105.0 - 35.3) = 306\\ \\text{kW}$$\n\n$$\\boxed{\\dot Q \\approx 306\\ \\text{kW} \\approx 87\\ \\text{TR}}$$\n\nSensible: $4.39 \\times 1.055 \\times 22.5 = 104$ kW; latent $\\approx 201$ kW, so <mark>about two thirds of the load is drying the air</mark>.\n\nCondensate: $4.39(0.02721 - 0.00903) = 0.0798$ kg/s ≈ **287 L/h**.\n\n**Check:** the condensate's latent heat, $0.0798 \\times 2470 \\approx 197$ kW, matches the latent part; the $h_f$ term is only 4 kW. ✓\n\n:::tip A complete answer shows\n- W, h and v of the intake air\n- dry-air mass flow\n- total load in kW and TR\n- sensible/latent split\n- condensate in L/h\n:::\n\n**Where people slip:** using 1.2 kg/m³, which overstates the load by about 9 %.\n\n**Going further:** a heat-recovery wheel precools the air to 30 °C at the same $W$; how much of the load does it take, and which part?",
+    "scheme": [
+      {
+        "step": "Intake W, h and v",
+        "marks": 1
+      },
+      {
+        "step": "Mass flow 4.39 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "Load about 306 kW, 87 TR",
+        "marks": 1
+      },
+      {
+        "step": "Sensible about 104, latent about 201 kW",
+        "marks": 1
+      },
+      {
+        "step": "Condensate about 287 L/h",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q17",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: room sensible and latent balances",
+    "stem": "An office is held at 24 °C, 50 % (sea level). Its sensible gain is 40 kW and its latent gain 10 kW. The supply air will enter at 13 °C. Find the supply dry-air flow, the humidity ratio and dew point the supply air must have, and the supply volume. Can a coil leaving air at 13 °C deliver it?",
+    "hint": "Sensible balance fixes the flow; the water balance fixes the supply $W$.",
+    "model_answer": "**Approach:** room sensible balance for flow, room water balance for supply humidity.\n\n**Given:** room 24 °C, $W_r$ = 9.30 g/kg; $\\dot Q_s$ = 40 kW, $\\dot Q_l$ = 10 kW; $t_s$ = 13 °C<br>**To find:** $\\dot m_a$, $W_s$, $t_{d,s}$, $\\dot V$\n\n**Solution:**\n\n$$\\dot m_a = \\frac{40}{1.022 \\times (24 - 13)} = 3.56\\ \\text{kg/s}$$\n\nLatent: $\\dot Q_l = \\dot m_a (W_r - W_s)(2501 + 1.82 \\times 24)$\n\n$$W_r - W_s = \\frac{10}{3.56 \\times 2544.7} = 0.00110$$\n\n$$\\boxed{W_s \\approx 8.2\\ \\text{g/kg}}$$\n\nIts dew point is about 11.1 °C, so at 13 °C the supply is about 88 % RH. Volume: $3.56 \\times 0.821 = 2.9$ m³/s.\n\n<mark>Yes: a wet coil leaving 13 °C at about 88 % RH (ADP near 10–11 °C) does it.</mark> SHR = 40/50 = 0.8, an ordinary office line.\n\n**Check:** latent per kg, $0.0011 \\times 2545 = 2.8$ kJ/kg, against sensible $1.022 \\times 11 = 11.2$ kJ/kg: ratio 0.8. ✓\n\n:::tip A complete answer shows\n- flow from the sensible balance\n- supply W from the water balance\n- dew point and RH of the supply\n- the volume and a judgement\n:::\n\n**Where people slip:** assuming any 13 °C supply removes the latent load; it must be dry enough.\n\n**Going further:** if the latent gain doubled at the same sensible gain, what supply W would you need, and could the coil still make it at 13 °C?",
+    "scheme": [
+      {
+        "step": "Flow 3.56 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "Latent balance set up",
+        "marks": 1
+      },
+      {
+        "step": "Supply W about 8.2 g/kg",
+        "marks": 1
+      },
+      {
+        "step": "Dew point about 11 °C, RH about 88 %",
+        "marks": 1
+      },
+      {
+        "step": "Volume 2.9 m³/s and judgement",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q18",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Field-style",
+    "topic": "First principles: ideal-gas mixture at altitude",
+    "stem": "An AHU selected for sea level supplies 5.0 m³/s at 13 °C, 95 % to rooms at 24 °C. It is installed unchanged at a site 1600 m up. Find the site pressure, the dry-air mass flow at both sites, and the sensible cooling at both. What must the designer change?",
+    "hint": "Pressure from the standard atmosphere; $v$ rises as $p$ falls.",
+    "model_answer": "**Approach:** standard-atmosphere pressure, then specific volume and a sensible balance at each site.\n\n**Given:** 5.0 m³/s, 13 °C 95 %, room 24 °C, $z$ = 1600 m<br>**To find:** $p$, $\\dot m_a$, $\\dot Q_s$\n\n$$p = 101.325\\,(0.96391)^{5.256}$$\n\n$$p = 83.5\\ \\text{kPa}$$\n\nSea level: $W$ = 8.86 g/kg, $v$ = 0.822, $\\dot m_a$ = 6.08 kg/s, $\\dot Q_s = 6.08 \\times 1.021 \\times 11 = 68.3$ kW.\n\nAt 1600 m: $W$ = 10.8 g/kg, $v$ = 1.000, $\\dot m_a$ = 5.00 kg/s.\n\n$$\\boxed{\\dot Q_s \\approx 56.3\\ \\text{kW}}$$\n\n<mark>The same volume carries about 18 % less mass and 18 % less cooling.</mark> The designer must raise the volume flow (fan speed and power), or lower the supply temperature, and recheck every load on the site's pressure; the room's own $W$ at 24 °C, 50 % is also higher (11.3 g/kg).\n\n**Check:** mass ratio ≈ pressure ratio 83.5/101.3 = 0.82. ✓\n\n:::tip A complete answer shows\n- the site pressure\n- specific volume and mass flow at both sites\n- sensible cooling at both\n- a fix\n:::\n\n**Where people slip:** using a sea-level chart and 1.2 kg/m³ at the high site.\n\n**Going further:** what happens to the fan's pressure rise and power at the high site at the same speed?",
+    "scheme": [
+      {
+        "step": "Site pressure 83.5 kPa",
+        "marks": 1
+      },
+      {
+        "step": "Specific volumes",
+        "marks": 1
+      },
+      {
+        "step": "Mass flows 6.08 and 5.00 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "Sensible 68 and 56 kW",
+        "marks": 1
+      },
+      {
+        "step": "A correct fix",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q19",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: adiabatic saturation process",
+    "stem": "A pad evaporative cooler of effectiveness 0.85 handles 10 kg/s (dry air). Compare a dry inland afternoon (45 °C DB, 23 °C WB) with a humid coastal afternoon (38 °C DB, 30 °C WB): leaving temperature, leaving RH and water evaporated per hour. Which site should use it?",
+    "hint": "The process follows the wet-bulb line; use the saturation balance for $W$ at each end.",
+    "model_answer": "**Approach:** adiabatic saturation along the wet-bulb line, with a water balance.\n\n**Given:** $\\varepsilon$ = 0.85, $\\dot m_a$ = 10 kg/s<br>**To find:** $t_2$, $\\varphi_2$, water/h at each site\n\n**Inland:** $t_2 = 45 - 0.85(22) = 26.3$ °C. $W$ rises from 8.6 to 16.4 g/kg (both from the saturation balance at $t_{wb}$ = 23 °C), so $\\varphi_2 \\approx 76\\ \\%$.\n\nWater: $10 \\times 0.0078 \\times 3600 \\approx 280$ kg/h.\n\n**Coast:** $t_2 = 38 - 0.85(8) = 31.2$ °C. $W$ rises from 23.8 to 26.7 g/kg, so $\\varphi_2 \\approx 92\\ \\%$; water ≈ 106 kg/h.\n\n$$\\boxed{t_\\text{inland} = 26.3\\ ^\\circ\\text{C}}$$\n\n$$\\boxed{t_\\text{coast} = 31.2\\ ^\\circ\\text{C}}$$\n\n<mark>Inland it gives a real 19 K drop; on the coast it gives under 7 K and saturated, sticky air.</mark> Use it inland (warehouses, workshops); on the coast use mechanical cooling.\n\n**Check:** enthalpy stays near 67–68 kJ/kg inland and 99–100 kJ/kg on the coast, as an adiabatic process should. ✓\n\n:::tip A complete answer shows\n- leaving temperatures from the effectiveness\n- leaving W and RH\n- water evaporated per hour\n- a reasoned choice\n:::\n\n**Where people slip:** expecting the pad to cool below the wet bulb.\n\n**Going further:** what limits an indirect evaporative cooler, which cools without adding moisture?",
+    "scheme": [
+      {
+        "step": "Leaving temperatures 26.3 and 31.2 °C",
+        "marks": 1
+      },
+      {
+        "step": "Leaving W at both sites",
+        "marks": 1
+      },
+      {
+        "step": "Leaving RH about 76 % and 92 %",
+        "marks": 1
+      },
+      {
+        "step": "Water about 280 and 106 kg/h",
+        "marks": 1
+      },
+      {
+        "step": "Choice with reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q20",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: dew point and surface temperature",
+    "stem": "In a coastal building the ceiling void leaks outdoor air and sits at 32 °C with $W$ = 20 g/kg. Below the ceiling the room has drifted to 26 °C, 65 % after a fresh-air unit tripped. Judge three surfaces: an insulated chilled-water pipe whose jacket is at 28 °C, a damaged length of the same pipe at 15 °C, and supply diffusers at 14 °C. Then give two fixes.",
+    "hint": "Find the dew point of the void air and of the room air.",
+    "model_answer": "**Approach:** a surface sweats when it is below the dew point of the air touching it.\n\n**Given:** void 32 °C, $W$ = 20 g/kg; room 26 °C, 65 %<br>**To find:** both dew points; verdicts\n\nVoid: $p_w = 0.020 \\times 101.325/0.642 = 3.157$ kPa, so $t_d \\approx 24.9$ °C.\n\nRoom: $p_w = 0.65 \\times 3.363 = 2.186$ kPa, so $t_d \\approx 18.9$ °C.\n\n1. Jacket at 28 °C > 24.9 °C: <u>dry</u>, with 3 K margin.\n2. Damaged length at 15 °C < 24.9 °C: <u>sweats</u> and soaks the insulation.\n3. Diffusers at 14 °C < 18.9 °C: <u>sweat</u> and drip.\n\n$$\\boxed{t_{d,\\text{void}} \\approx 24.9\\ ^\\circ\\text{C},\\ t_{d,\\text{room}} \\approx 18.9\\ ^\\circ\\text{C}}$$\n\n**Fixes:** <mark>remove the moisture source</mark>: restore the fresh-air unit and seal the void from outdoor air; repair the insulation and its vapour barrier; meanwhile raise the supply temperature only if the room can still be held.\n\n**Check:** each verdict compares a surface with the dew point of the air on its side. ✓\n\n:::tip A complete answer shows\n- both dew points\n- three verdicts\n- fixes at the source\n:::\n\n**Where people slip:** comparing surfaces with RH or dry bulb.\n\n**Going further:** why does a soaked insulation jacket get worse over time, not better?",
+    "scheme": [
+      {
+        "step": "Void dew point about 24.9 °C",
+        "marks": 1
+      },
+      {
+        "step": "Room dew point about 18.9 °C",
+        "marks": 1
+      },
+      {
+        "step": "Pipe verdicts",
+        "marks": 1
+      },
+      {
+        "step": "Diffuser verdict",
+        "marks": 1
+      },
+      {
+        "step": "Two fixes at the source",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "hv-ash-01-q21",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: adiabatic saturation balance",
+    "stem": "*On a site visit a sling psychrometer reads 38 °C dry bulb and 28 °C wet bulb, at sea level.*",
+    "hint": "Saturation balance at the wet bulb; then $p_w$ and the dew point.",
+    "parts": [
+      {
+        "stem": "Find the humidity ratio.",
+        "marks": 1,
+        "model_answer": "$W_{s,28} = 0.02412$; $W = [1.005(-10) + 0.02412 \\times 2434.6]/(2570.2 - 117.3) = 0.01985$, about 19.9 g/kg."
+      },
+      {
+        "stem": "Find the relative humidity.",
+        "marks": 1,
+        "model_answer": "$p_w = 0.01985 \\times 101.325/0.6419 = 3.133$ kPa; $p_{ws}(38) = 6.63$ kPa; RH ≈ 47 %."
+      },
+      {
+        "stem": "Find the dew point.",
+        "marks": 1,
+        "model_answer": "$p_{ws}(t_d) = 3.133$ kPa gives $t_d \\approx 24.8$ °C."
+      },
+      {
+        "stem": "Find the enthalpy.",
+        "marks": 1,
+        "model_answer": "$h = 1.005 \\times 38 + 0.01985(2501 + 69.2) = 89.2$ kJ/kg."
+      }
+    ],
+    "model_answer": "**Approach:** adiabatic saturation balance, then the definitions.\n\n**(i)** $W \\approx$ <mark>19.9 g/kg</mark>.\n\n**(ii)** RH ≈ 47 %.\n\n**(iii)** Dew point ≈ 24.8 °C.\n\n**(iv)** $h \\approx 89.2$ kJ/kg.\n\n**Check:** 38 > 28 > 24.8 °C, the right order. ✓\n\n:::tip A complete answer shows\n- the saturation balance\n- RH from vapour pressures\n- dew point\n- enthalpy with unit\n:::\n\n**Where people slip:** reading the wet bulb as the dew point.\n\n**Going further:** how much would a 0.5 K high wet-bulb reading change $W$?"
+  },
+  {
+    "id": "hv-ash-01-q22",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "*A BMS controls a laboratory to 24 °C, 50 % with an RH sensor accurate to ±3 % RH. An alternative is a chilled-mirror dew-point sensor accurate to ±0.2 K.*",
+    "hint": "Turn each sensor's band into a band of $W$ and dew point.",
+    "parts": [
+      {
+        "stem": "What range of dew point does ±3 % RH allow?",
+        "marks": 1,
+        "model_answer": "47 % → 12.0 °C, 53 % → 13.8 °C: about ±0.9 K around 12.9 °C."
+      },
+      {
+        "stem": "What range of humidity ratio is that?",
+        "marks": 1,
+        "model_answer": "8.74 to 9.87 g/kg, about ±0.57 g/kg around 9.30."
+      },
+      {
+        "stem": "What range of W does the ±0.2 K dew-point sensor allow?",
+        "marks": 1,
+        "model_answer": "12.75 → 9.18, 13.15 → 9.43 g/kg: about ±0.12 g/kg, five times tighter."
+      },
+      {
+        "stem": "Which would you specify for a space with a tight humidity band, and why?",
+        "marks": 1,
+        "model_answer": "The dew-point sensor: its error in the controlled quantity (water content) is about a fifth, and it does not drift with temperature changes."
+      }
+    ],
+    "model_answer": "**Approach:** propagate each sensor's error through the psychrometric relations.\n\n**(i)** ±0.9 K in dew point.\n\n**(ii)** ±0.57 g/kg.\n\n**(iii)** ±0.12 g/kg.\n\n**(iv)** <mark>The dew-point sensor, about five times tighter on water content.</mark>\n\n:::tip A complete answer shows\n- both bands in the same quantity\n- a choice tied to the numbers\n:::\n\n**Where people slip:** comparing ±3 % RH with ±0.2 K as if they were the same kind of number.\n\n**Going further:** how would a ±0.3 K error in the dry-bulb sensor alone change the RH the BMS computes at a fixed dew point?"
+  },
+  {
+    "id": "hv-ash-01-q23",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Field-style",
+    "stem": "*A coastal office's fresh-air units handle 10 000 L/s of outdoor air for 12 hours a day. On an average summer day the outdoor air (about 33 °C) holds 22 g/kg and leaves the coils at 9.0 g/kg.*",
+    "hint": "Dry-air mass from the specific volume, then a water balance.",
+    "parts": [
+      {
+        "stem": "Find the specific volume and dry-air mass flow.",
+        "marks": 1,
+        "model_answer": "$v = 0.287 \\times 306.15 \\times 1.0354/101.325 = 0.898$ m³/kg; $\\dot m_a = 10/0.898 = 11.1$ kg/s."
+      },
+      {
+        "stem": "Find the condensate flow in L/h.",
+        "marks": 1,
+        "model_answer": "$11.1 \\times 0.013 = 0.145$ kg/s ≈ 521 L/h."
+      },
+      {
+        "stem": "How much water a day?",
+        "marks": 1,
+        "model_answer": "$521 \\times 12 \\approx 6250$ L ≈ 6.3 m³ a day."
+      },
+      {
+        "stem": "Name two uses and one precaution.",
+        "marks": 1,
+        "model_answer": "Irrigation and cooling-tower make-up; the water is low in minerals but can carry bacteria and metals from coils and drain pans, so treat and test it."
+      }
+    ],
+    "model_answer": "**Approach:** water balance on the coils.\n\n**(i)** 11.1 kg/s.\n\n**(ii)** About 521 L/h.\n\n**(iii)** <mark>About 6.3 m³ a day</mark>.\n\n**(iv)** Irrigation or tower make-up, with treatment and testing.\n\n:::tip A complete answer shows\n- mass from specific volume\n- condensate as $\\dot m_a \\Delta W$\n- daily volume\n- uses and a precaution\n:::\n\n**Where people slip:** forgetting to convert g/kg to kg/kg.\n\n**Going further:** what share of a cooling tower's make-up could this replace if the plant evaporates about 1.5 m³/h?"
+  },
+  {
+    "id": "hv-ash-01-q24",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: room sensible and latent balances",
+    "stem": "*A hotel guest room at night needs 1.2 kW of sensible and 0.6 kW of latent cooling to stay at 24 °C, 50 % (sea level). Its fan-coil leaves air saturated at 11 °C.*",
+    "hint": "The latent load fixes the flow at the coil's W; then the sensible balance fixes the supply temperature.",
+    "parts": [
+      {
+        "stem": "What SHR does the room need, and what SHR does 11 °C saturated air give?",
+        "marks": 1,
+        "model_answer": "Needed 1.2/1.8 = 0.67. Supply $W$ = 8.17 g/kg; per kg: sensible $1.02 \\times 13 = 13.3$, latent $1.14 \\times 2.545 = 2.9$ kJ/kg: SHR ≈ 0.82."
+      },
+      {
+        "stem": "What dry-air flow removes the latent load?",
+        "marks": 1,
+        "model_answer": "$0.6/[(0.00930 - 0.00817) \\times 2544.7] = 0.208$ kg/s."
+      },
+      {
+        "stem": "At that flow, what supply temperature meets the sensible load, and how much reheat is needed?",
+        "marks": 1,
+        "model_answer": "$\\Delta t = 1.2/(0.208 \\times 1.020) = 5.7$ K, so supply 18.3 °C; reheat $0.208 \\times 1.020 \\times 7.3 = 1.55$ kW."
+      },
+      {
+        "stem": "Comment, and name a better way.",
+        "marks": 1,
+        "model_answer": "The reheat is more than the room's whole sensible load: energy wasted. Better: dry fresh air centrally (a DOAS at a low dew point) so the room unit handles only sensible load."
+      }
+    ],
+    "model_answer": "**Approach:** latent balance for flow, sensible balance for supply temperature.\n\n**(i)** Needs 0.67; coil gives about 0.82.\n\n**(ii)** 0.208 kg/s.\n\n**(iii)** Supply 18.3 °C, <mark>reheat about 1.55 kW</mark>.\n\n**(iv)** Reheat exceeds the room's sensible load; dry the fresh air centrally instead.\n\n:::tip A complete answer shows\n- both SHRs\n- flow from the latent balance\n- supply temperature and reheat\n- a better design\n:::\n\n**Where people slip:** sizing the flow on the sensible load and then finding the room too humid.\n\n**Going further:** what coil leaving temperature would meet both loads with no reheat?"
+  }
+]

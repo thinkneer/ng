@@ -29,8 +29,8 @@ A scheduled task writes the next unwritten chapter (lowest number first), runs `
 ## Chapters
 | Ch | Title | State |
 |---|---|---|
-| 1 | Psychrometrics | next |
-| 2 | Thermodynamics and Refrigeration Cycles | |
+| 1 | Psychrometrics | done 16 Dec 2026: moist air as two gases, Magnus fit checked against IAPWS, wet bulb from the saturation balance, chart built by hand, coil/mixing/evaporative processes, Gulf coast vs inland; 24 problems (10 deep), 13 cards, 8 glossary terms |
+| 2 | Thermodynamics and Refrigeration Cycles | next |
 | 3 | Fluid Flow | |
 | 4 | Heat Transfer | |
 | 5 | Two-Phase Flow | |

@@ -15448,11 +15448,41 @@
                       "number": 1,
                       "title": "Psychrometrics",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "Moist air as two ideal gases, pressure with height · saturation pressure · humidity ratio, RH, degree of saturation, dew point · enthalpy and specific volume · adiabatic saturation, wet bulb · the chart by hand · mixing, wet coils (ADP, bypass factor, SHR), evaporative cooling · Gulf",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 6,
+                        "graph": 1,
+                        "mnemonic": 3,
+                        "fill": 1,
+                        "figure": 3,
+                        "derive": 1,
+                        "explain": 2,
+                        "draw": 1,
+                        "compare": 1,
+                        "steps": 1
+                      },
+                      "words": 4747,
+                      "read_minutes": 18,
+                      "cards": 13,
+                      "mnemonics": 4
                     },
                     {
                       "id": "ch-02",
@@ -15972,10 +16002,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 0,
-                "mustknow": 0,
-                "formulas": 0,
-                "questions": 0,
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
                 "chapters": 41
               },
               "exam_mode": null

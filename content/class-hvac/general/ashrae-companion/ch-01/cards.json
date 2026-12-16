@@ -1,0 +1,133 @@
+[
+  {
+    "id": "big-idea-1",
+    "kind": "process",
+    "title": "Big idea 1: two gases, per kg dry air",
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">dry air + water vapour</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">p = pa + pw</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">count per kg dry air</text></svg>",
+    "back": "Moist air is two ideal gases in one volume. Dry air is the one mass that never changes, so W, h and v are all per kg of dry air.",
+    "stars": 3
+  },
+  {
+    "id": "big-idea-2",
+    "kind": "process",
+    "title": "Big idea 2: temperature sets the limit",
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">pws depends on t alone</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">cool below the dew point</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">and water must come out</text></svg>",
+    "back": "The saturation pressure roughly doubles every 11 K. The dew point is where the air's own vapour pressure becomes saturation.",
+    "stars": 3
+  },
+  {
+    "id": "big-idea-3",
+    "kind": "process",
+    "title": "Big idea 3: two balances",
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">water: ṁa W in = out</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">energy: ṁa h in = out</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">the chart only draws them</text></svg>",
+    "back": "Every duct process is a water balance and an energy balance per kg dry air; the chart line is just their picture.",
+    "stars": 3
+  },
+  {
+    "id": "chart",
+    "kind": "figure",
+    "title": "The psychrometric chart",
+    "svg": "ref: notes#ch01-chart",
+    "back": "Dry bulb across, W up, saturation curve at the edge, wet-bulb lines sloping down. One chart, one pressure.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "saturator",
+    "kind": "figure",
+    "title": "Adiabatic saturator",
+    "svg": "ref: notes#ch01-saturator",
+    "back": "Air cools only by evaporating water into itself and leaves saturated at t₂: the thermodynamic wet bulb.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "process-chart",
+    "kind": "figure",
+    "title": "Mixing and a wet coil",
+    "svg": "ref: notes#ch01-process-chart",
+    "back": "R and O mix on a straight line to M; the coil takes M to C, aimed at the ADP on the saturation curve.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "humidity-ratio",
+    "kind": "formula",
+    "title": "Humidity ratio",
+    "tex": "W=0.622\\,\\dfrac{p_w}{p-p_w}",
+    "legend": [
+      "W = kg water/kg dry air",
+      "pw = vapour pressure",
+      "p = barometric pressure"
+    ],
+    "back": "0.622 = 18.02/28.97. At 1600 m the same RH gives about 20 % more water.",
+    "stars": 3
+  },
+  {
+    "id": "enthalpy",
+    "kind": "formula",
+    "title": "Moist-air enthalpy",
+    "tex": "\\begin{gathered}h=1.005\\,t\\\\+\\,W(2501+1.82\\,t)\\end{gathered}",
+    "legend": [
+      "h = kJ/kg dry air",
+      "t = dry bulb, °C",
+      "W = kg/kg"
+    ],
+    "back": "The 2501 W term is latent heat; in humid air it is more than half of h.",
+    "stars": 3
+  },
+  {
+    "id": "specific-volume",
+    "kind": "formula",
+    "title": "Specific volume",
+    "tex": "\\begin{gathered}v=0.287\\,(t+273.15)\\\\\\times\\dfrac{1+1.608W}{p}\\end{gathered}",
+    "legend": [
+      "v = m³/kg dry air",
+      "p = kPa"
+    ],
+    "back": "Fans move volume, loads need mass. 35 °C, 50 %: 0.898 m³/kg, not 1/1.2.",
+    "stars": 2
+  },
+  {
+    "id": "bypass-factor",
+    "kind": "formula",
+    "title": "Coil bypass factor",
+    "tex": "BF=\\dfrac{t_2-t_{ADP}}{t_1-t_{ADP}}",
+    "legend": [
+      "ADP = apparatus dew point",
+      "t₁, t₂ = in, out"
+    ],
+    "back": "The share of air that acts as if it missed the coil. Deeper coils, smaller BF.",
+    "stars": 2
+  },
+  {
+    "id": "dry-wet-dew",
+    "kind": "mnemonic",
+    "title": "Dry, Wet, Dew: down the stairs",
+    "back": "For unsaturated air, dry bulb > wet bulb > dew point. All three meet only at saturation.",
+    "stars": 3,
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Dry, wet, dew\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">dry bulb</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">  > wet bulb</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">    > dew point</text></svg>"
+  },
+  {
+    "id": "five-processes",
+    "kind": "compare",
+    "title": "Five processes on the chart",
+    "back": "Sensible: horizontal. Mixing: straight line. Wet coil: towards the ADP. Evaporative: along the wet bulb. Steam: nearly vertical.",
+    "stars": 3,
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Five processes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">sensible: ⟷   mixing: straight</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">wet coil: to the ADP</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">evaporative: wet-bulb line</text></svg>"
+  },
+  {
+    "id": "gulf-evap",
+    "kind": "process",
+    "title": "Evaporative cooling: inland vs coast",
+    "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Evaporative cooling inland and coast\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">inland 45/23 → 26.3 °C</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">coast 38/30 → 31.2 °C, 92 %</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">the wet bulb sets the limit</text></svg>",
+    "back": "A pad of effectiveness 0.85 works on dry inland air and barely helps on the humid coast.",
+    "stars": 2
+  }
+]
