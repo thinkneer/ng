@@ -1,0 +1,101 @@
+[
+ {
+  "id": "mechanisms",
+  "kind": "figure",
+  "title": "How fibres catch particles",
+  "svg": "ref: notes#ch07-mechanisms",
+  "back": "Impaction (big), interception (middle), diffusion (tiny). Worst at about 0.1–0.3 µm.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "two-stage",
+  "kind": "process",
+  "title": "Two-stage FAHU filters",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"pre, main, (HEPA at room)\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">pre</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">main</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">(HEPA at room)</text></svg>",
+  "back": "Cheap pre-filter takes the dust mass; ePM1 or ePM2.5 main filter takes fine particles.",
+  "stars": 3
+ },
+ {
+  "id": "mpps",
+  "kind": "compare",
+  "title": "Most penetrating size",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"5 µm hit, 0.2 µm pass, 0.03 wander\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">5 µm hit</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">0.2 µm pass</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">0.03 wander</text></svg>",
+  "back": "Too small to impact, too big to diffuse well: about 0.1–0.3 µm gets through most.",
+  "stars": 3
+ },
+ {
+  "id": "iso16890",
+  "kind": "compare",
+  "title": "ISO 16890 groups",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"ePM1, ePM2.5, ePM10, Coarse\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">ePM1</text><rect x=\"70\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"73\" y=\"48\" fill=\"currentColor\" stroke=\"none\">ePM2.5</text><rect x=\"130\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">ePM10</text><rect x=\"190\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"193\" y=\"48\" fill=\"currentColor\" stroke=\"none\">Coarse</text></svg>",
+  "back": "At least 50 % of the fraction to qualify, tested discharged; written like ePM1 70 %.",
+  "stars": 3
+ },
+ {
+  "id": "en779",
+  "kind": "compare",
+  "title": "EN 779 vs ISO 16890",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"F7 (0.4 µm), ePM? %\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">F7 (0.4 µm)</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">ePM? %</text></svg>",
+  "back": "EN 779 tested one size and is withdrawn; no exact conversion. Ask for the ISO group and percentage.",
+  "stars": 3
+ },
+ {
+  "id": "filter-types",
+  "kind": "compare",
+  "title": "Filter types",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"panel, bag, V-bank, HEPA\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">panel</text><rect x=\"70\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"73\" y=\"48\" fill=\"currentColor\" stroke=\"none\">bag</text><rect x=\"130\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">V-bank</text><rect x=\"190\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"193\" y=\"48\" fill=\"currentColor\" stroke=\"none\">HEPA</text></svg>",
+  "back": "Panel pre-filters; bag and rigid V-bank main filters; HEPA at hospital terminals.",
+  "stars": 2
+ },
+ {
+  "id": "filter-energy",
+  "kind": "formula",
+  "title": "Filter energy",
+  "tex": "E=\\dfrac{\\dot V\\,\\overline{\\Delta p}\\,t}{\\eta_{fan}}",
+  "legend": [
+   "Δp̄ = average drop",
+   "t = running hours"
+  ],
+  "back": "5.5 m³/s: every 100 Pa of average drop costs about 8 000 kWh a year.",
+  "stars": 3
+ },
+ {
+  "id": "filter-life",
+  "kind": "formula",
+  "title": "Filter life",
+  "tex": "t=\\dfrac{m_{hold}}{c\\,\\dot V}",
+  "legend": [
+   "m = dust held",
+   "c = dust concentration"
+  ],
+  "back": "3.6 kg at 150 µg/m³ and 5.5 m³/s: about 50 days; with a 60 % pre-filter about 125.",
+  "stars": 3
+ },
+ {
+  "id": "big-hit",
+  "kind": "mnemonic",
+  "title": "Big hit, middle graze, small wander",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"hit, graze, wander\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">hit</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">graze</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">wander</text></svg>",
+  "back": "Impaction, interception, diffusion; the gap between is the most penetrating size.",
+  "stars": 2
+ },
+ {
+  "id": "gauge",
+  "kind": "mnemonic",
+  "title": "The gauge, not the calendar",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"Δp final, change\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">Δp final</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">change</text></svg>",
+  "back": "Change filters at the design final drop on the gauge, not by date.",
+  "stars": 2
+ },
+ {
+  "id": "project-filters",
+  "kind": "process",
+  "title": "Filter traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"G4/F9?, final Δp, handover\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">G4/F9?</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">final Δp</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">handover</text></svg>",
+  "back": "Convert EN 779 to ISO 16890, state final drops and frames, fit a clean set at handover.",
+  "stars": 3
+ }
+]

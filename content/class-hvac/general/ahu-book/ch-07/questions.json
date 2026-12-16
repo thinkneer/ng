@@ -1,0 +1,747 @@
+[
+ {
+  "id": "hv-ahu-07-q01",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Around which particle size are fibre filters least efficient?",
+  "options": [
+   "10 µm",
+   "2.5 µm",
+   "0.1–0.3 µm",
+   "0.001 µm"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Too small to impact, too large to diffuse well: the most penetrating size."
+ },
+ {
+  "id": "hv-ahu-07-q02",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "To be rated ePM1 under ISO 16890, a filter must remove at least:",
+  "options": [
+   "30 % of PM1",
+   "50 % of PM1 (minimum efficiency)",
+   "80 % of PM10",
+   "95 % at 0.4 µm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** At least 50 % of the PM1 fraction, using the minimum (discharged) efficiency."
+ },
+ {
+  "id": "hv-ahu-07-q03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why does ISO 16890 test filters after discharging them?",
+  "options": [
+   "To make them cleaner",
+   "Because electrostatic help fades in use, so the discharged value is what you can count on",
+   "To raise their rating",
+   "To test fire behaviour"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Charge fades; the minimum efficiency is the reliable one."
+ },
+ {
+  "id": "hv-ahu-07-q04",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Through clean filter media, pressure drop rises roughly:",
+  "options": [
+   "with velocity squared",
+   "in proportion to velocity",
+   "with velocity cubed",
+   "not at all"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Slow viscous flow between fibres: Darcy, about linear."
+ },
+ {
+  "id": "hv-ahu-07-q05",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** An EN 779 F7 filter can be converted exactly to one ISO 16890 class.<br>**Reason (R):** EN 779 tested at one particle size, 0.4 µm, while ISO 16890 weights three size fractions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: there is no exact conversion. R is true and is why."
+ },
+ {
+  "id": "hv-ahu-07-q06",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A cheap pre-filter can more than double the life of a FAHU's main filter.<br>**Reason (R):** Most of the dust mass is in larger particles that a pre-filter catches.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-07-q07",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "Find the yearly energy (8 760 h) of filters averaging 200 Pa in a 4 m³/s FAHU with a fan efficiency of 0.6.",
+  "hint": "$E = \\dot V \\overline{\\Delta p} t/\\eta$.",
+  "model_answer": "**Approach:** fan power for the filter's share of pressure.\n\n$$P = 4 \\times 200/0.6 \\approx 1333 \\text{ W}$$\n\n$$\\boxed{E \\approx 1.333 \\times 8760 \\approx 11\\,700 \\text{ kWh}}$$\n\n**Where people slip:** using the final drop instead of the average.\n\n:::tip A complete answer shows\n- power\n- energy\n:::",
+  "scheme": [
+   {
+    "step": "P ≈ 1.33 kW",
+    "marks": 1
+   },
+   {
+    "step": "E ≈ 11 700 kWh",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q08",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: continuity",
+  "stem": "Nine filters of 592 × 592 mm carry 5.5 m³/s. Find the face area and face velocity.",
+  "hint": "Area of nine squares.",
+  "model_answer": "**Approach:** continuity.\n\n$$A = 9 \\times 0.592^2 \\approx 3.15 \\text{ m}^2$$\n\n$$\\boxed{v = 5.5/3.15 \\approx 1.75 \\text{ m/s}}$$\n\n**Where people slip:** using the nominal 610 mm size.\n\n:::tip A complete answer shows\n- area\n- velocity\n:::",
+  "scheme": [
+   {
+    "step": "A ≈ 3.15 m²",
+    "marks": 1
+   },
+   {
+    "step": "v ≈ 1.75 m/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q09",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A bank holds 2 kg of dust before its final drop. Air at 3 m³/s reaches it with 200 µg/m³. Estimate its life.",
+  "hint": "Dust per day first.",
+  "model_answer": "**Approach:** holding capacity over arrival rate.\n\n$$\\text{per day} = 200\\times10^{-6} \\times 3 \\times 86\\,400$$\n\n$$\\text{per day} \\approx 51.8 \\text{ g}$$\n\n$$\\boxed{t \\approx 2000/51.8 \\approx 39 \\text{ days}}$$\n\n**Where people slip:** forgetting µg → g.\n\n:::tip A complete answer shows\n- daily dust\n- life\n:::",
+  "scheme": [
+   {
+    "step": "51.8 g/day",
+    "marks": 1
+   },
+   {
+    "step": "≈ 39 days",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q10",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Name two things in a holding frame that decide whether a filter's rating reaches the air.",
+  "hint": "Where can air get round?",
+  "model_answer": "**Approach:** the seal path.\n\n1. <u>Gaskets and clamps</u> on every filter.\n2. <u>Rail ends and gaps</u> in side-loading banks; front-loading frames seal better.\n\n**Where people slip:** checking only the filter's own class.\n\n:::tip A complete answer shows\n- gaskets and clamps\n- rail gaps\n:::",
+  "scheme": [
+   {
+    "step": "Gaskets/clamps",
+    "marks": 1
+   },
+   {
+    "step": "Rails",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q11",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain the three capture mechanisms of a fibre filter and why there is a most penetrating size.",
+  "hint": "Size against motion.",
+  "model_answer": "**Approach:** how a particle meets a fibre.\n\n1. <u>Impaction</u>: large particles cannot turn with the air.\n2. <u>Interception</u>: mid-sized particles on a streamline graze the fibre; <u>diffusion</u>: tiny ones wander onto it.\n3. Around 0.1–0.3 µm impaction and diffusion are both weak: <mark>the most penetrating size</mark>.\n\n**Where people slip:** describing a filter as a sieve.\n\n:::tip A complete answer shows\n- three mechanisms\n- the gap\n:::",
+  "scheme": [
+   {
+    "step": "Impaction",
+    "marks": 1
+   },
+   {
+    "step": "Interception and diffusion",
+    "marks": 1
+   },
+   {
+    "step": "MPPS",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q12",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A clause says 'F9 bag filters'. Explain why you query it and what you offer.",
+  "hint": "EN 779 is withdrawn.",
+  "model_answer": "**Approach:** turn a withdrawn class into a testable one.\n\n1. F9 is an <u>EN 779</u> class, tested at 0.4 µm only; EN 779 is withdrawn.\n2. There is no exact ISO 16890 match.\n3. Ask the intended <mark>ISO group and percentage</mark>; offer e.g. ePM1 80 % and state it as the basis.\n\n**Where people slip:** writing 'F9 equivalent' with no number.\n\n:::tip A complete answer shows\n- why query\n- no exact match\n- offer\n:::",
+  "scheme": [
+   {
+    "step": "Withdrawn",
+    "marks": 1
+   },
+   {
+    "step": "No match",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q13",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why must the fan be selected at the filters' final pressure drop, not their clean drop?",
+  "hint": "What happens late in filter life?",
+  "model_answer": "**Approach:** fan and system curve over the filter's life.\n\n1. As filters load, system resistance rises.\n2. A fan selected at clean filters <u>loses airflow</u> as they load.\n3. Select at the final drop (and use the VFD to trim when clean): <mark>design airflow all the way to the change</mark>.\n\n**Where people slip:** selecting at mid-life and calling it average.\n\n:::tip A complete answer shows\n- rising resistance\n- flow loss\n- selection rule\n:::",
+  "scheme": [
+   {
+    "step": "Rising resistance",
+    "marks": 1
+   },
+   {
+    "step": "Flow loss",
+    "marks": 1
+   },
+   {
+    "step": "Rule",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q14",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give three reasons construction-stage filters are replaced with a clean set at handover.",
+  "hint": "What did they collect?",
+  "model_answer": "**Approach:** filters during construction protect the coil, then are spent.\n\n1. They are loaded with <u>site dust</u>, near final drop.\n2. Commissioning needs a <u>clean initial drop</u> to record and balance against.\n3. The client should start with <mark>full filter life</mark>.\n\n**Where people slip:** balancing the system on dirty filters.\n\n:::tip A complete answer shows\n- dust loaded\n- commissioning baseline\n- client life\n:::",
+  "scheme": [
+   {
+    "step": "Loaded",
+    "marks": 1
+   },
+   {
+    "step": "Baseline",
+    "marks": 1
+   },
+   {
+    "step": "Client",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q15",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A FAHU (5.5 m³/s, fan efficiency 0.6) has main filters with a 100 Pa initial drop. Compare a final drop of 250 Pa with 400 Pa: average drop, extra fan power, and extra energy a year (8 760 h). If the 400 Pa choice halves filter changes saving 6 000 a year in filters and labour, and electricity costs 0.35 per kWh, which is cheaper?",
+  "hint": "Average drop ≈ (initial + final)/2.",
+  "model_answer": "**Approach:** energy of the extra pressure against the filter saving.\n\n**Given:** 100 → 250 or 400 Pa; 5.5 m³/s; η = 0.6; tariff 0.35<br>**To find:** extra energy and cost\n\n**Model:** drop rises steadily, so average ≈ mid-point.\n\n$$\\overline{\\Delta p} = 175 \\text{ vs } 250 \\text{ Pa}$$\n\n$$\\Delta P = 5.5 \\times 75/0.6 \\approx 690 \\text{ W}$$\n\n$$\\Delta E \\approx 0.69 \\times 8760 \\approx 6000 \\text{ kWh}$$\n\n$$\\boxed{\\text{Cost} \\approx 2100 \\text{ a year vs } 6000 \\text{ saved}}$$\n\nHere the 400 Pa choice is cheaper, <mark>if</mark> the fan can still give design flow at 400 Pa; the balance shifts with tariff, filter price and fan efficiency.\n\n**Check:** 690 × 8760 = 6.0 MWh ✓.\n\n:::tip A complete answer shows\n- averages\n- power\n- energy\n- the comparison\n- the condition\n:::\n\n**Where people slip:** forgetting that the fan and motor must be sized for the higher final drop.\n\n**Going further:** what does the comparison become at a tariff of 0.8?",
+  "scheme": [
+   {
+    "step": "Averages",
+    "marks": 1
+   },
+   {
+    "step": "ΔP ≈ 0.69 kW",
+    "marks": 1
+   },
+   {
+    "step": "ΔE ≈ 6 MWh",
+    "marks": 1
+   },
+   {
+    "step": "Cost comparison",
+    "marks": 1
+   },
+   {
+    "step": "Condition",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q16",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: Darcy flow",
+  "stem": "A filter bank of 3.15 m² runs at 120 Pa clean at 5.5 m³/s. The section is lengthened to take twelve filters (4.2 m²). Assuming clean drop proportional to velocity and dust life proportional to media area, find the new clean drop and the change in life, and the yearly energy saved on the clean drop alone (η = 0.6, 8 760 h).",
+  "hint": "Darcy: Δp ∝ v.",
+  "model_answer": "**Approach:** linear media resistance and area-scaled dust capacity.\n\n**Given:** 3.15 → 4.2 m²; 120 Pa<br>**To find:** new Δp, life, energy\n\n**Model:** Δp ∝ v ∝ 1/A; life ∝ A at the same dust load.\n\n$$v: 1.75 \\to 1.31 \\text{ m/s}$$\n\n$$\\Delta p \\approx 120 \\times 3.15/4.2 = 90 \\text{ Pa}$$\n\n$$\\text{Life} \\times 4.2/3.15 \\approx 1.33$$\n\n$$\\Delta P = 5.5 \\times 30/0.6 \\approx 275 \\text{ W}$$\n\n$$\\boxed{\\Delta E \\approx 2400 \\text{ kWh}}$$\n\n**Check:** 275 W × 8 760 h ≈ 2.4 MWh ✓.\n\n:::tip A complete answer shows\n- velocity\n- new drop\n- life\n- energy\n:::\n\n**Where people slip:** scaling clean-media drop with velocity squared.\n\n**Going further:** what does the longer section cost in casing, weight and roof space?",
+  "scheme": [
+   {
+    "step": "Velocities",
+    "marks": 1
+   },
+   {
+    "step": "90 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Life ×1.33",
+    "marks": 1
+   },
+   {
+    "step": "Power saved",
+    "marks": 1
+   },
+   {
+    "step": "Energy",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q17",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: penetration in series",
+  "stem": "A pre-filter removes 60 % of PM10 and 20 % of PM1; the main filter removes 90 % of PM10 and 80 % of PM1. Find the combined efficiency on each fraction; then redo PM1 if the main filter has 2 % bypass.",
+  "hint": "Penetrations multiply.",
+  "model_answer": "**Approach:** stages in series: penetrations multiply.\n\n**Given:** pre 0.6/0.2; main 0.9/0.8; k = 0.02<br>**To find:** combined efficiencies\n\n**Model:** independent stages; bypass air unfiltered by the main stage.\n\nPM10: $0.4 \\times 0.1 = 0.04$ → 96 %\n\nPM1: $0.8 \\times 0.2 = 0.16$ → 84 %\n\nMain with bypass: $\\eta = 0.98 \\times 0.8 = 0.784$\n\n$$\\boxed{\\text{PM1: } 0.8 \\times 0.216 = 0.173 \\to 82.7\\,\\%}$$\n\n**Check:** bypass adds 1.3 points of penetration, an 8 % rise in PM1 reaching the rooms.\n\n:::tip A complete answer shows\n- series rule\n- PM10\n- PM1\n- bypass effect\n:::\n\n**Where people slip:** adding efficiencies.\n\n**Going further:** which stage would you upgrade to reach 90 % on PM1?",
+  "scheme": [
+   {
+    "step": "Series rule",
+    "marks": 1
+   },
+   {
+    "step": "PM10 96 %",
+    "marks": 1
+   },
+   {
+    "step": "PM1 84 %",
+    "marks": 1
+   },
+   {
+    "step": "Main with bypass",
+    "marks": 1
+   },
+   {
+    "step": "82.7 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q18",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A main filter bank holds 4 kg of dust; the air reaching the FAHU carries 200 µg/m³ at 5.5 m³/s. Find its life with no pre-filter and with a pre-filter taking 50 % of the dust mass. Then explain why, in a dust-storm week, both numbers can drop sharply.",
+  "hint": "Mass balance per day.",
+  "model_answer": "**Approach:** holding capacity over arrival.\n\n**Given:** 4000 g; 200 µg/m³; 5.5 m³/s<br>**To find:** two lives; storm effect\n\n**Model:** steady load, capacity fixed.\n\n$$\\text{per day} = 200\\times10^{-6} \\times 5.5 \\times 86\\,400$$\n\n$$\\text{per day} \\approx 95 \\text{ g}$$\n\n$$t_0 \\approx 4000/95 \\approx 42 \\text{ days}$$\n\n$$\\boxed{t_{pre} \\approx 84 \\text{ days}}$$\n\nIn a storm the concentration can rise many times for days: <mark>life falls in proportion</mark>, so use the gauge.\n\n**Check:** 95 × 42 ≈ 4000 ✓.\n\n:::tip A complete answer shows\n- daily dust\n- life without\n- life with\n- storm effect\n:::\n\n**Where people slip:** setting change dates from a clean-season average.\n\n**Going further:** how does the louvre's efficiency (Ch 5) enter this calculation?",
+  "scheme": [
+   {
+    "step": "Per day",
+    "marks": 1
+   },
+   {
+    "step": "42 days",
+    "marks": 1
+   },
+   {
+    "step": "84 days",
+    "marks": 1
+   },
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "Storm",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q19",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: fan power",
+  "stem": "A system needs 900 Pa with clean filters (of which filters 150 Pa) at 5.5 m³/s; at final the filters reach 400 Pa. Find the total pressure the fan must give at final, the ratio of fan air power at final to clean, and explain how a VFD handles the whole filter life.",
+  "hint": "Add the extra drop.",
+  "model_answer": "**Approach:** system pressure over the filter's life.\n\n**Given:** 900 Pa clean; filters 150 → 400 Pa<br>**To find:** pressure at final; power ratio\n\n**Model:** same flow held throughout.\n\n$$\\Delta p_{final} = 900 + 250 = 1150 \\text{ Pa}$$\n\n$$\\frac{P_f}{P_c} = \\frac{1150}{900} \\approx 1.28$$\n\n$$\\boxed{\\text{Select at } 1150 \\text{ Pa}}$$\n\nThe VFD runs the fan slower when filters are clean and speeds it up as they load, holding airflow on a flow or pressure signal: <mark>no throttling, less energy early in life</mark>.\n\n**Check:** air power 5.5 × 1150 ≈ 6.3 kW at final ✓.\n\n:::tip A complete answer shows\n- final pressure\n- power ratio\n- selection\n- VFD role\n:::\n\n**Where people slip:** selecting the motor at clean conditions.\n\n**Going further:** what signal would you use to hold the airflow constant?",
+  "scheme": [
+   {
+    "step": "1150 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Ratio 1.28",
+    "marks": 1
+   },
+   {
+    "step": "Selection",
+    "marks": 1
+   },
+   {
+    "step": "VFD",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q20",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*At commissioning, one FAHU's main filters read 40 Pa less than three identical units at the same airflow.*",
+  "hint": "Lower drop means less resistance: why?",
+  "parts": [
+   {
+    "stem": "What does a lower drop suggest?",
+    "marks": 1,
+    "model_answer": "Air is bypassing: a torn bag, missing filter or open rail."
+   },
+   {
+    "stem": "How do you confirm?",
+    "marks": 1,
+    "model_answer": "Open the section, inspect bags and frame; smoke or light test."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Replace the torn bag, reseat clamps and gaskets."
+   },
+   {
+    "stem": "Why not ignore it?",
+    "marks": 1,
+    "model_answer": "Bypass passes unfiltered air to the coil and rooms."
+   }
+  ],
+  "model_answer": "**Approach:** pressure drop as a health check.\n\n**(i)** <mark>Bypass</mark>.\n\n**(ii)** Inspect.\n\n**(iii)** Replace and reseat.\n\n**(iv)** Dirty coil and air.\n\n:::tip A complete answer shows\n- meaning\n- test\n- fix\n- why\n:::\n\n**Where people slip:** treating a low drop as a good thing.\n\n**Going further:** what BMS alarm would catch this?"
+ },
+ {
+  "id": "hv-ahu-07-q21",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A clause asks 'G4 pre-filter, F9 bag filter' for a Gulf hospital FAHU.*",
+  "hint": "Convert and improve.",
+  "parts": [
+   {
+    "stem": "What standard are these from?",
+    "marks": 1,
+    "model_answer": "EN 779, withdrawn."
+   },
+   {
+    "stem": "How do you convert them?",
+    "marks": 1,
+    "model_answer": "Ask the intended ISO 16890 group and percentage; e.g. ISO Coarse 65 % and ePM1 80 %."
+   },
+   {
+    "stem": "What would you add for the Gulf?",
+    "marks": 1,
+    "model_answer": "An ePM10 pre-filter stage or option, with a life calculation."
+   },
+   {
+    "stem": "What else must the offer state?",
+    "marks": 1,
+    "model_answer": "Initial and final pressure drops and the frame type."
+   }
+  ],
+  "model_answer": "**Approach:** make the clause testable.\n\n**(i)** EN 779.\n\n**(ii)** <mark>ISO group and percentage</mark>.\n\n**(iii)** ePM10 pre-filter.\n\n**(iv)** Drops and frames.\n\n:::tip A complete answer shows\n- standard\n- conversion\n- Gulf addition\n- drops and frames\n:::\n\n**Where people slip:** 'F9 equivalent'.\n\n**Going further:** how would a hospital infection-control team want the main filter specified?"
+ },
+ {
+  "id": "hv-ahu-07-q22",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: filtration mechanisms",
+  "stem": "Explain why electrostatically charged synthetic media can show a high efficiency when new but a lower one after weeks in service, how ISO 16890 deals with it, and what you would ask a supplier whose data sheet shows only 'initial efficiency'.",
+  "hint": "Charge, discharge, minimum efficiency.",
+  "model_answer": "**Approach:** two capture effects, one fading.\n\n**Given:** charged synthetic media<br>**To find:** why it fades; the rating rule; the ask\n\n**Model:** electrostatic attraction adds capture for small particles until the charge is masked or lost.\n\n1. New: electrostatic force pulls small particles onto fibres: high efficiency.\n2. In service: fine dust, humidity and pollutants mask the charge; mechanical capture remains.\n3. ISO 16890 discharges the filter with isopropanol vapour and uses the <u>minimum</u> efficiency for ePM1 and ePM2.5.\n4. So the ISO rating is the efficiency you can count on.\n5. Ask for the <mark>ISO 16890 group and percentage</mark> with the test report, not initial efficiency.\n\n:::tip A complete answer shows\n- charge effect\n- fading\n- ISO method\n- what to ask\n:::\n\n**Where people slip:** comparing a charged initial efficiency with a competitor's ISO rating.\n\n**Going further:** why might a glass-fibre bag hold its efficiency better than a charged synthetic one?",
+  "scheme": [
+   {
+    "step": "Charge effect",
+    "marks": 1
+   },
+   {
+    "step": "Fading",
+    "marks": 1
+   },
+   {
+    "step": "Discharge test",
+    "marks": 1
+   },
+   {
+    "step": "Minimum used",
+    "marks": 1
+   },
+   {
+    "step": "Ask",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q23",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the maker offers 'ePM1 55 %, F9 equivalent' bag filters; the consultant expected a high-efficiency hospital main filter.*",
+  "hint": "Is ePM1 55 % what F9 meant?",
+  "parts": [
+   {
+    "stem": "What is wrong with 'F9 equivalent'?",
+    "marks": 1,
+    "model_answer": "No exact conversion; 55 % is near the bottom of ePM1."
+   },
+   {
+    "stem": "What would you resubmit?",
+    "marks": 1,
+    "model_answer": "ePM1 80 % (rigid or bag), with its test report."
+   },
+   {
+    "stem": "What changes in the unit?",
+    "marks": 1,
+    "model_answer": "Higher pressure drop: check the fan at the new final drop."
+   },
+   {
+    "stem": "What goes in the compliance line?",
+    "marks": 1,
+    "model_answer": "The ISO group and percentage as the basis of offer."
+   }
+  ],
+  "model_answer": "**Approach:** make the efficiency explicit.\n\n**(i)** 55 % is low.\n\n**(ii)** <mark>ePM1 80 %</mark>.\n\n**(iii)** Fan check.\n\n**(iv)** ISO basis.\n\n:::tip A complete answer shows\n- problem\n- resubmittal\n- fan\n- line\n:::\n\n**Where people slip:** arguing equivalence instead of stating numbers.\n\n**Going further:** what would infection-control staff ask next?"
+ },
+ {
+  "id": "hv-ahu-07-q24",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): facilities ask to stretch pre-filter changes from three to eight weeks in the shamal season.*",
+  "hint": "Where does the dust come from, and what can change?",
+  "parts": [
+   {
+    "stem": "Why are pre-filters loading so fast?",
+    "marks": 1,
+    "model_answer": "Sand passing the louvres (Ch 5) and a coarse pre-filter grade."
+   },
+   {
+    "stem": "First fix?",
+    "marks": 1,
+    "model_answer": "Slow the louvre: clear blocked faces, enlarge the plenum."
+   },
+   {
+    "stem": "Second fix?",
+    "marks": 1,
+    "model_answer": "An ePM10 pre-filter and more filter area."
+   },
+   {
+    "stem": "What should not be done?",
+    "marks": 1,
+    "model_answer": "Raise the final drop beyond the fan's selection."
+   }
+  ],
+  "model_answer": "**Approach:** treat the dust source, not the symptom.\n\n**(i)** Sand load.\n\n**(ii)** Louvre.\n\n**(iii)** <mark>Better, larger pre-filter</mark>.\n\n**(iv)** Not a higher final drop.\n\n:::tip A complete answer shows\n- cause\n- louvre fix\n- filter fix\n- what not to do\n:::\n\n**Where people slip:** changing the change interval without changing anything else.\n\n**Going further:** cost the three options over a season."
+ },
+ {
+  "id": "hv-ahu-07-q25",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A client says our FAHU filters block every three weeks. Walk me through your investigation.\"",
+  "hint": "Source, stages, seals, settings.",
+  "model_answer": "**Approach:** systematic field diagnosis.\n\n1. <u>Source</u>: louvre face velocity and blocked faces; dust season (Ch 5).\n2. <u>Stages</u>: pre-filter grade and area; which stage blocks first.\n3. <u>Settings</u>: final drop setting, gauge piping, fan selection; then <mark>fix the cause before the interval</mark>.\n\n:::tip A complete answer shows\n- source\n- stages\n- settings and fix\n:::\n\n**Where people slip:** blaming the filter brand first.",
+  "scheme": [
+   {
+    "step": "Source",
+    "marks": 1
+   },
+   {
+    "step": "Stages",
+    "marks": 1
+   },
+   {
+    "step": "Settings",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q26",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Explain ISO 16890 to a consultant who still writes F7 and F9.\"",
+  "hint": "Plain words, one example.",
+  "model_answer": "**Approach:** teaching a standard simply.\n\n1. ISO 16890 rates filters on three real particle fractions: PM1, PM2.5, PM10.\n2. It needs at least 50 % to qualify and tests the filter discharged, so the number holds in service.\n3. F7 or F9 has no exact match: <mark>tell me the ISO group and percentage you want</mark>, e.g. ePM1 80 %.\n\n:::tip A complete answer shows\n- the fractions\n- the 50 % and discharge rules\n- the ask\n:::\n\n**Where people slip:** giving a conversion table as if exact.",
+  "scheme": [
+   {
+    "step": "ISO 16890 rates filters on three real particle fractions",
+    "marks": 1
+   },
+   {
+    "step": "It needs at least 50 % to qualify and tests the filter discharged, so the number holds in ",
+    "marks": 1
+   },
+   {
+    "step": "F7 or F9 has no exact match",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q27",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Should we offer a 'Gulf filter package' with an ePM10 pre-filter and larger filter sections as standard on FAHUs?\"",
+  "hint": "Value, cost, competitors, size, proof.",
+  "model_answer": "**Approach:** turning field pain into an offer.\n\n1. <u>Value</u>: fewer changes, steadier airflow, cleaner coils.\n2. <u>Cost</u>: filters, longer section, weight.\n3. <u>Competitors</u>: what they include at the same price.\n4. <u>Footprint</u>: roof space and shipping limits.\n5. <u>Proof</u>: a <mark>life and energy calculator</mark> for sales with site data.\n\n:::tip A complete answer shows\n- value\n- cost\n- competitors\n- footprint\n- proof\n:::\n\n**Where people slip:** launching without a calculator or data.",
+  "scheme": [
+   {
+    "step": "Value",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Competitors",
+    "marks": 1
+   },
+   {
+    "step": "Footprint",
+    "marks": 1
+   },
+   {
+    "step": "Proof",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-07-q28",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Filter consumables are a recurring revenue stream. How would you build a filter-service offer around our FAHUs?\"",
+  "hint": "Customer, offer, pricing, data, risk.",
+  "model_answer": "**Approach:** aftermarket thinking.\n\n1. <u>Customer</u>: facilities teams who want fewer surprises.\n2. <u>Offer</u>: scheduled changes plus pressure-drop monitoring.\n3. <u>Pricing</u>: per unit per year, with storm-season clauses.\n4. <u>Data</u>: BMS pressure signals to change on condition.\n5. <u>Risk</u>: never stretch intervals by raising final drops; <mark>energy and airflow must stay in the promise</mark>.\n\n:::tip A complete answer shows\n- customer\n- offer\n- pricing\n- data\n- integrity\n:::\n\n**Where people slip:** selling more filters rather than better outcomes.",
+  "scheme": [
+   {
+    "step": "Customer",
+    "marks": 1
+   },
+   {
+    "step": "Offer",
+    "marks": 1
+   },
+   {
+    "step": "Pricing",
+    "marks": 1
+   },
+   {
+    "step": "Data",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "wheel",
+  "kind": "figure",
+  "title": "The enthalpy wheel",
+  "svg": "ref: notes#ch08-wheel",
+  "back": "Desiccant media, centre and rim seals, purge sector, hub, belt and motor. Turns exhaust → purge → supply.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "eff",
+  "kind": "formula",
+  "title": "Effectiveness",
+  "tex": "\\varepsilon=\\dfrac{\\dot m_s\\,\\Delta x_s}{\\dot m_{min}\\,(x_{s,in}-x_{e,in})}",
+  "legend": [
+   "x = T, w or h",
+   "m_min = smaller flow"
+  ],
+  "back": "Sensible (T), latent (w) or total (h): ask which.",
+  "stars": 3
+ },
+ {
+  "id": "slt",
+  "kind": "compare",
+  "title": "Sensible, latent, total",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"T, w, h\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">T</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">w</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">h</text></svg>",
+  "back": "A wheel can be 75 % sensible and 70 % latent; a plate is 0 % latent.",
+  "stars": 3
+ },
+ {
+  "id": "three-q",
+  "kind": "mnemonic",
+  "title": "Which one, which flows, which day?",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"which ε, flows, conditions\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">which ε</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">flows</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">conditions</text></svg>",
+  "back": "Ask all three before trusting any recovery efficiency.",
+  "stars": 2
+ },
+ {
+  "id": "eatr-oacf",
+  "kind": "compare",
+  "title": "EATR and OACF",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"EATR %, OACF ×\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">EATR %</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">OACF ×</text></svg>",
+  "back": "EATR: share of supply that came from exhaust. OACF: outdoor air needed per unit supplied.",
+  "stars": 3
+ },
+ {
+  "id": "fresh-pushes",
+  "kind": "mnemonic",
+  "title": "Fresh pushes, foul pulls",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"supply +, exhaust −\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">supply +</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">exhaust −</text></svg>",
+  "back": "Supply side at higher pressure at the wheel, so leaks go fresh to foul.",
+  "stars": 3
+ },
+ {
+  "id": "purge-dir",
+  "kind": "process",
+  "title": "Purge direction",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"exhaust, purge, supply\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">exhaust</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">purge</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">supply</text></svg>",
+  "back": "The rotor must turn from the exhaust side, through the purge, into the supply side.",
+  "stars": 3
+ },
+ {
+  "id": "devices",
+  "kind": "compare",
+  "title": "Recovery devices",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"wheel, plate, pipe, loop\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">wheel</text><rect x=\"70\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"73\" y=\"48\" fill=\"currentColor\" stroke=\"none\">plate</text><rect x=\"130\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">pipe</text><rect x=\"190\" y=\"25\" width=\"54\" height=\"36\"/><text x=\"193\" y=\"48\" fill=\"currentColor\" stroke=\"none\">loop</text></svg>",
+  "back": "Only wheels (and membrane plates) recover moisture; heat pipes and run-around loops have no leakage path.",
+  "stars": 3
+ },
+ {
+  "id": "unbalanced",
+  "kind": "formula",
+  "title": "Unbalanced flows",
+  "tex": "h_{s,out}=h_o-\\varepsilon\\,r\\,(h_o-h_e)",
+  "legend": [
+   "r = exhaust / supply"
+  ],
+  "back": "At r = 0.8 the project wheel's drop falls from 35 to 28 kJ/kg.",
+  "stars": 3
+ },
+ {
+  "id": "wheel-stop",
+  "kind": "process",
+  "title": "When to slow the wheel",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"h_out < h_exh, slow/stop\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"114\" height=\"36\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">h_out < h_exh</text><rect x=\"130\" y=\"25\" width=\"114\" height=\"36\" stroke=\"#E0B400\"/><text x=\"133\" y=\"48\" fill=\"currentColor\" stroke=\"none\">slow/stop</text></svg>",
+  "back": "When outdoor air is cooler and drier than the exhaust, recovery adds load: slow, stop or bypass.",
+  "stars": 2
+ },
+ {
+  "id": "project-wheel",
+  "kind": "process",
+  "title": "Wheel traps in the project file",
+  "svg": "<svg viewBox=\"0 0 260 90\" role=\"img\" aria-label=\"which ε, EATR, rotation\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\"><rect x=\"10\" y=\"25\" width=\"74\" height=\"36\" stroke=\"#E0B400\"/><text x=\"13\" y=\"48\" fill=\"currentColor\" stroke=\"none\">which ε</text><rect x=\"90\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"93\" y=\"48\" fill=\"currentColor\" stroke=\"none\">EATR</text><rect x=\"170\" y=\"25\" width=\"74\" height=\"36\"/><text x=\"173\" y=\"48\" fill=\"currentColor\" stroke=\"none\">rotation</text></svg>",
+  "back": "State effectiveness at real flows, EATR and OACF; check purge side, rotation, pressures; filter both sides.",
+  "stars": 3
+ }
+]

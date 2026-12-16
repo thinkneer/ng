@@ -1,0 +1,746 @@
+[
+ {
+  "id": "hv-ahu-08-q01",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Which device recovers moisture as well as heat?",
+  "options": [
+   "Heat pipe",
+   "Aluminium plate exchanger",
+   "Desiccant-coated enthalpy wheel",
+   "Run-around coils"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The desiccant moves water vapour between streams."
+ },
+ {
+  "id": "hv-ahu-08-q02",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "What does the purge sector of a wheel do?",
+  "options": [
+   "Cleans dust off the media",
+   "Flushes exhaust air out of the channels before they enter the supply side",
+   "Stops the wheel in winter",
+   "Drains condensate"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** It reduces carryover."
+ },
+ {
+  "id": "hv-ahu-08-q03",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An OACF of 1.06 means:",
+  "options": [
+   "6 % of the supply is exhaust air",
+   "You must draw 6 % more outdoor air than you supply",
+   "The wheel is 6 % more effective",
+   "The seals leak 6 Pa"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** OACF = entering outdoor air / leaving supply air."
+ },
+ {
+  "id": "hv-ahu-08-q04",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "For seal leakage to run the safe way at a wheel, the supply side should be:",
+  "options": [
+   "at lower pressure than the exhaust side",
+   "at higher pressure than the exhaust side",
+   "at the same pressure",
+   "open to atmosphere"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Then leaks go fresh to foul."
+ },
+ {
+  "id": "hv-ahu-08-q05",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A wheel selected at balanced flows overstates the recovery for a FAHU whose exhaust is 80 % of its supply.<br>**Reason (R):** Recovery is limited by the smaller of the two mass flows.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-ahu-08-q06",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A heat pipe is a good choice when exhaust from isolation rooms must not reach the supply.<br>**Reason (R):** A heat pipe has no moving parts and no leakage path through its tubes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A (the casing seal still matters)."
+ },
+ {
+  "id": "hv-ahu-08-q07",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: effectiveness",
+  "stem": "Outdoor air at 46 °C leaves a balanced plate exchanger at 30 °C; exhaust enters at 24 °C. Find the sensible effectiveness.",
+  "hint": "Gap closed over gap available.",
+  "model_answer": "**Approach:** effectiveness by temperatures.\n\n$$\\varepsilon_s = \\frac{46 - 30}{46 - 24} = \\frac{16}{22}$$\n\n$$\\boxed{\\varepsilon_s \\approx 73\\,\\%}$$\n\n**Where people slip:** dividing by the exhaust temperature change.\n\n:::tip A complete answer shows\n- ratio\n- value\n:::",
+  "scheme": [
+   {
+    "step": "Ratio",
+    "marks": 1
+   },
+   {
+    "step": "≈ 73 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q08",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A FAHU must supply 4.0 m³/s through a wheel with OACF 1.08. How much outdoor air must the unit take in, and what happens if the intake is sized for 4.0?",
+  "hint": "OACF × supply.",
+  "model_answer": "**Approach:** definition of OACF.\n\n$$\\boxed{\\dot V_{oa} = 1.08 \\times 4.0 = 4.32 \\text{ m}^3\\text{/s}}$$\n\nSized for 4.0, the louvre, filters and fan run 8 % over design: <mark>higher velocity and pressure drop</mark>, or less supply.\n\n**Where people slip:** treating OACF as an efficiency.\n\n:::tip A complete answer shows\n- value\n- consequence\n:::",
+  "scheme": [
+   {
+    "step": "4.32 m³/s",
+    "marks": 1
+   },
+   {
+    "step": "Consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q09",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: effectiveness",
+  "stem": "Outdoor air at 98 kJ/kg passes a balanced wheel of 70 % total effectiveness against exhaust at 50 kJ/kg. Find the supply enthalpy leaving the wheel.",
+  "hint": "Close 70 % of the gap.",
+  "model_answer": "**Approach:** total effectiveness.\n\n$$h = 98 - 0.7 \\times 48$$\n\n$$\\boxed{h \\approx 64.4 \\text{ kJ/kg}}$$\n\n**Where people slip:** applying ε to the exhaust state.\n\n:::tip A complete answer shows\n- gap\n- result\n:::",
+  "scheme": [
+   {
+    "step": "Gap 48",
+    "marks": 1
+   },
+   {
+    "step": "64.4 kJ/kg",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q10",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Give two ways exhaust air reaches the supply in a wheel.",
+  "hint": "Rotation and pressure.",
+  "model_answer": "**Approach:** two paths.\n\n1. <u>Carryover</u>: air trapped in channels rotates into the supply side.\n2. <u>Seal leakage</u>: pressure pushes air across rim and centre seals.\n\n**Where people slip:** forgetting carryover, which a purge sector reduces.\n\n:::tip A complete answer shows\n- carryover\n- seal leakage\n:::",
+  "scheme": [
+   {
+    "step": "Carryover",
+    "marks": 1
+   },
+   {
+    "step": "Seals",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q11",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare sensible, latent and total effectiveness, and say which matters most for a Gulf FAHU on a humid night.",
+  "hint": "Which share of the load is latent?",
+  "model_answer": "**Approach:** what each measures.\n\n1. <u>Sensible</u>: by dry-bulb temperature; <u>latent</u>: by humidity ratio; <u>total</u>: by enthalpy.\n2. On a humid night about two-thirds of the FAHU load is latent (Ch 1).\n3. So <mark>latent and total</mark> effectiveness matter most; a sensible-only device misses most of the load.\n\n**Where people slip:** comparing a wheel's total with a plate's sensible.\n\n:::tip A complete answer shows\n- three definitions\n- latent share\n- conclusion\n:::",
+  "scheme": [
+   {
+    "step": "Definitions",
+    "marks": 1
+   },
+   {
+    "step": "Latent share",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q12",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Explain why the wheel must turn from the exhaust side through the purge into the supply side.",
+  "hint": "What is in the channels?",
+  "model_answer": "**Approach:** follow a channel round.\n\n1. A channel leaving the exhaust side is full of exhaust air.\n2. The purge sector flushes it with outdoor air <u>before</u> it reaches the supply side.\n3. Turned the other way, the channel reaches the purge after it has already delivered its exhaust: <mark>the purge does nothing</mark>.\n\n**Where people slip:** not checking rotation at start-up.\n\n:::tip A complete answer shows\n- channel contents\n- purge timing\n- wrong rotation\n:::",
+  "scheme": [
+   {
+    "step": "Contents",
+    "marks": 1
+   },
+   {
+    "step": "Timing",
+    "marks": 1
+   },
+   {
+    "step": "Wrong way",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q13",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "When should a Gulf FAHU slow or stop its wheel, and how does the BMS know?",
+  "hint": "Compare the two streams.",
+  "model_answer": "**Approach:** recovery helps only when the exhaust is 'better'.\n\n1. If outdoor air is cooler and drier than the exhaust (mild winter days), recovery <u>adds</u> load.\n2. The BMS compares outdoor and exhaust <u>enthalpy</u> (temperature and humidity sensors).\n3. It slows or stops the wheel, or opens a bypass: <mark>recover only when it helps</mark>.\n\n**Where people slip:** running the wheel at full speed all year.\n\n:::tip A complete answer shows\n- when\n- signal\n- action\n:::",
+  "scheme": [
+   {
+    "step": "When",
+    "marks": 1
+   },
+   {
+    "step": "Signal",
+    "marks": 1
+   },
+   {
+    "step": "Action",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q14",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Why do wheel media load with dust from the exhaust side, and what is the fix?",
+  "hint": "Which side is filtered?",
+  "model_answer": "**Approach:** both streams pass the media.\n\n1. Supply filters protect the outdoor side only.\n2. Exhaust air carries lint and dust from the building onto the same channels.\n3. Fit a <mark>filter on the exhaust inlet</mark> and clean the media to the maker's method.\n\n**Where people slip:** assuming the supply filters protect the wheel.\n\n:::tip A complete answer shows\n- cause\n- exhaust filter\n- cleaning\n:::",
+  "scheme": [
+   {
+    "step": "Cause",
+    "marks": 1
+   },
+   {
+    "step": "Filter",
+    "marks": 1
+   },
+   {
+    "step": "Clean",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q15",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: effectiveness",
+  "stem": "The project FAHU (6.3 kg/s supply) has a wheel of 75 % total effectiveness; outdoor 95, exhaust 48, off-coil 33 kJ/kg. Find the coil load with balanced flows and with exhaust at 80 % of supply, and the energy recovered in the second case.",
+  "hint": "$h_{s,out} = h_o - \\varepsilon r (h_o - h_e)$.",
+  "model_answer": "**Approach:** effectiveness on the smaller flow, then the coil balance.\n\n**Given:** ε = 0.75; r = 1 or 0.8; gap 47 kJ/kg<br>**To find:** two coil loads; recovery\n\n**Model:** ε unchanged by the flow ratio (a simplification).\n\nBalanced: $h = 95 - 35.25 = 59.75$\n\n$$\\dot Q = 6.3 \\times 26.75 \\approx 169 \\text{ kW}$$\n\nr = 0.8: $h = 95 - 28.2 = 66.8$\n\n$$\\dot Q = 6.3 \\times 33.8 \\approx 213 \\text{ kW}$$\n\n$$\\boxed{\\text{Recovered} \\approx 6.3 \\times 28.2 \\approx 178 \\text{ kW}}$$\n\n**Check:** 213 + 178 ≈ 391 ≈ the unrecovered 390 ✓.\n\n:::tip A complete answer shows\n- model\n- balanced load\n- real-flow load\n- recovery\n- the check\n:::\n\n**Where people slip:** accepting the balanced selection for the coil.\n\n**Going further:** real effectiveness rises a little when one flow is smaller; how would that change the answer?",
+  "scheme": [
+   {
+    "step": "Balanced h",
+    "marks": 1
+   },
+   {
+    "step": "169 kW",
+    "marks": 1
+   },
+   {
+    "step": "Real h",
+    "marks": 1
+   },
+   {
+    "step": "213 kW",
+    "marks": 1
+   },
+   {
+    "step": "Recovered 178 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q16",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: effectiveness",
+  "stem": "On a humid night (outdoor 104 kJ/kg) the project FAHU (6.3 kg/s, balanced) has a 75 % total wheel; exhaust 48, off-coil 33 kJ/kg. Find the coil load with and without the wheel, and compare with a heat pipe of 60 % sensible effectiveness (outdoor 34 °C, w = 0.0271; exhaust 24 °C).",
+  "hint": "Wheel by enthalpy; heat pipe changes temperature only.",
+  "model_answer": "**Approach:** total effectiveness for the wheel; sensible only for the heat pipe.\n\n**Given:** 104/48/33 kJ/kg; 34 → 24 °C; w = 0.0271<br>**To find:** three coil loads\n\n**Model:** balanced flows; the heat pipe leaves w unchanged.\n\nNo recovery: $6.3 \\times 71 \\approx 447$ kW\n\nWheel: $h = 104 - 0.75 \\times 56 = 62$ → $6.3 \\times 29 \\approx 183$ kW\n\nHeat pipe: $T = 34 - 0.6 \\times 10 = 28$ °C, $h \\approx 97.4$\n\n$$\\boxed{6.3 \\times 64.4 \\approx 406 \\text{ kW}}$$\n\nThe heat pipe saves about 42 kW, the wheel about 265 kW: <mark>on a humid night the moisture is the load</mark>.\n\n**Check:** h at 28 °C, w 0.0271: 28.2 + 69.2 ≈ 97.4 ✓.\n\n:::tip A complete answer shows\n- no recovery\n- wheel\n- heat pipe\n- comparison\n:::\n\n**Where people slip:** comparing devices on sensible effectiveness alone.\n\n**Going further:** where would a heat pipe still make sense in this hospital?",
+  "scheme": [
+   {
+    "step": "447 kW",
+    "marks": 1
+   },
+   {
+    "step": "Wheel 183 kW",
+    "marks": 1
+   },
+   {
+    "step": "Heat-pipe state",
+    "marks": 1
+   },
+   {
+    "step": "406 kW",
+    "marks": 1
+   },
+   {
+    "step": "Comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q17",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass balance",
+  "stem": "A wheel has EATR 3 %. The FAHU must deliver 5.5 m³/s of net outdoor air. Find the gross supply needed, and the concentration of an exhaust contaminant in the supply if the exhaust carries 1000 units (any unit). What would you ask for in a hospital?",
+  "hint": "Net outdoor = supply × (1 − EATR).",
+  "model_answer": "**Approach:** mass balance on air and on a tracer.\n\n**Given:** EATR = 0.03; net OA 5.5 m³/s; C_e = 1000<br>**To find:** gross supply; C_s\n\n**Model:** EATR as the exhaust fraction of leaving supply.\n\n$$\\dot V_s = 5.5/0.97 \\approx 5.67 \\text{ m}^3\\text{/s}$$\n\n$$C_s = 0.03 \\times 1000 = 30$$\n\n$$\\boxed{5.67 \\text{ m}^3\\text{/s};\\ C_s = 30}$$\n\nIn a hospital: an EATR limit (often well under 1 % with purge), supply-side pressure higher, and <mark>no isolation or lab exhaust through the wheel</mark>.\n\n**Check:** 5.67 × 0.97 = 5.5 ✓.\n\n:::tip A complete answer shows\n- gross supply\n- contaminant\n- hospital asks\n- pressure rule\n:::\n\n**Where people slip:** forgetting that net outdoor air falls with EATR.\n\n**Going further:** how does a purge sector change EATR, and what does it cost in OACF?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "5.67 m³/s",
+    "marks": 1
+   },
+   {
+    "step": "C_s = 30",
+    "marks": 1
+   },
+   {
+    "step": "Hospital asks",
+    "marks": 1
+   },
+   {
+    "step": "Pressure rule",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q18",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: orifice flow",
+  "stem": "Seal leakage across a wheel is 0.05 m³/s at 100 Pa difference. Find it at 25 Pa and 400 Pa, explain which direction it flows if the exhaust side is higher, and how you would make it flow the safe way.",
+  "hint": "Leakage ∝ √Δp.",
+  "model_answer": "**Approach:** orifice-like leakage (Ch 6).\n\n**Given:** 0.05 m³/s at 100 Pa<br>**To find:** at 25 and 400 Pa; direction\n\n**Model:** $\\dot V \\propto \\sqrt{\\Delta p}$.\n\n25 Pa: $0.05 \\times 0.5 = 0.025$ m³/s\n\n$$\\boxed{400 \\text{ Pa: } 0.05 \\times 2 = 0.10 \\text{ m}^3\\text{/s}}$$\n\nExhaust side higher: leakage goes <mark>exhaust → supply</mark>. Fix: rearrange fans or set balance dampers so the supply side is higher at the wheel, keeping the difference small.\n\n**Check:** 4× pressure gives 2× leakage ✓.\n\n:::tip A complete answer shows\n- model\n- two values\n- direction\n- fix\n:::\n\n**Where people slip:** raising the pressure difference too far, which raises leakage the safe way but wastes outdoor air.\n\n**Going further:** where would you put the supply and exhaust fans relative to the wheel?",
+  "scheme": [
+   {
+    "step": "Model",
+    "marks": 1
+   },
+   {
+    "step": "25 Pa",
+    "marks": 1
+   },
+   {
+    "step": "400 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Direction",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q19",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: effectiveness",
+  "stem": "On a mild day the outdoor air is 20 °C, w = 0.008 (h ≈ 40.4 kJ/kg) and the exhaust 48 kJ/kg. The FAHU must deliver off-coil air at 33 kJ/kg. With a 75 % balanced wheel, find the air leaving the wheel and the coil load (6.3 kg/s) with the wheel on and off; conclude.",
+  "hint": "Which way does the wheel move energy now?",
+  "model_answer": "**Approach:** recovery moves energy from the higher stream to the lower.\n\n**Given:** h_o = 40.4; h_e = 48; ε = 0.75<br>**To find:** h after wheel; two loads\n\n**Model:** balanced; the wheel closes 75 % of the gap in either direction.\n\nWheel on: $h = 40.4 + 0.75 \\times 7.6 \\approx 46.1$\n\n$$\\dot Q_{on} = 6.3 \\times 13.1 \\approx 83 \\text{ kW}$$\n\n$$\\dot Q_{off} = 6.3 \\times 7.4 \\approx 47 \\text{ kW}$$\n\n$$\\boxed{\\text{Stop the wheel: saves about } 36 \\text{ kW}}$$\n\n<mark>Recovery adds load</mark> when the outdoor air is better than the exhaust.\n\n**Check:** 83 − 47 = 36 = 6.3 × 5.7 ✓.\n\n:::tip A complete answer shows\n- direction\n- wheel on\n- wheel off\n- decision\n:::\n\n**Where people slip:** assuming recovery always helps.\n\n**Going further:** what BMS logic would switch the wheel, and with what deadband?",
+  "scheme": [
+   {
+    "step": "Direction",
+    "marks": 1
+   },
+   {
+    "step": "46.1 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "83 kW",
+    "marks": 1
+   },
+   {
+    "step": "47 kW",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q20",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*After commissioning, staff notice a faint toilet-extract odour in hospital corridors. At the wheel the exhaust side reads 60 Pa above the supply side.*",
+  "hint": "Pressure direction.",
+  "parts": [
+   {
+    "stem": "What is happening?",
+    "marks": 1,
+    "model_answer": "Seal leakage and carryover carry exhaust into the supply."
+   },
+   {
+    "stem": "Why?",
+    "marks": 1,
+    "model_answer": "The exhaust side is at higher pressure."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Reset balance dampers or fan arrangement so the supply side is higher."
+   },
+   {
+    "stem": "Check after the fix?",
+    "marks": 1,
+    "model_answer": "Measure the pressure difference; confirm the odour has gone; check purge rotation."
+   }
+  ],
+  "model_answer": "**Approach:** leakage follows pressure.\n\n**(i)** Exhaust into supply.\n\n**(ii)** <mark>Wrong pressure direction</mark>.\n\n**(iii)** Reset.\n\n**(iv)** Verify.\n\n:::tip A complete answer shows\n- cause\n- reason\n- fix\n- verification\n:::\n\n**Where people slip:** blaming the toilets.\n\n**Going further:** would a tracer test add confidence here?"
+ },
+ {
+  "id": "hv-ahu-08-q21",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A hospital FAHU serves both general wards and an isolation ward; the exhaust from both is ducted to one wheel.*",
+  "hint": "Infection control first.",
+  "parts": [
+   {
+    "stem": "What is the problem?",
+    "marks": 1,
+    "model_answer": "Isolation exhaust must not be recovered through a wheel."
+   },
+   {
+    "stem": "Option for the isolation exhaust?",
+    "marks": 1,
+    "model_answer": "A separate path with a run-around coil or heat pipe, or no recovery."
+   },
+   {
+    "stem": "Option for general exhaust?",
+    "marks": 1,
+    "model_answer": "Keep the wheel with purge and correct pressures."
+   },
+   {
+    "stem": "Who decides?",
+    "marks": 1,
+    "model_answer": "Infection-control guidance and the consultant."
+   }
+  ],
+  "model_answer": "**Approach:** separate the streams that must never meet.\n\n**(i)** Isolation exhaust.\n\n**(ii)** <mark>Run-around or heat pipe</mark>.\n\n**(iii)** Wheel for general.\n\n**(iv)** Infection control.\n\n:::tip A complete answer shows\n- problem\n- isolation option\n- general option\n- authority\n:::\n\n**Where people slip:** trusting a low EATR for isolation exhaust.\n\n**Going further:** what does splitting the exhaust do to the wheel's flow ratio?"
+ },
+ {
+  "id": "hv-ahu-08-q22",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: mass transfer",
+  "stem": "Explain from the physics of adsorption why a desiccant wheel moves water from the humid outdoor stream to the drier exhaust, what limits it, and why a molecular sieve with small pores is chosen.",
+  "hint": "Vapour pressure difference.",
+  "model_answer": "**Approach:** water moves from higher to lower vapour pressure.\n\n**Given:** desiccant-coated media, two streams<br>**To find:** mechanism, limits, pore choice\n\n**Model:** the desiccant's surface comes near equilibrium with each stream in turn.\n\n1. In the humid stream, the air's vapour pressure is higher than the desiccant surface's: water adsorbs.\n2. Rotated into the drier exhaust, the surface's vapour pressure is now higher: water desorbs.\n3. Limits: the desiccant's capacity, the rotation speed, and the gap between the streams' humidity.\n4. Adsorption releases heat, warming the supply a little.\n5. Small pores (e.g. 3 Å) admit water but not larger odour molecules: <mark>less odour carryover</mark>.\n\n:::tip A complete answer shows\n- vapour-pressure drive\n- adsorb and desorb\n- limits\n- heat release\n- pore size\n:::\n\n**Where people slip:** describing the wheel as a sponge with no driving force.\n\n**Going further:** why does wheel speed affect latent more than sensible effectiveness?",
+  "scheme": [
+   {
+    "step": "Driving force",
+    "marks": 1
+   },
+   {
+    "step": "Adsorb/desorb",
+    "marks": 1
+   },
+   {
+    "step": "Limits",
+    "marks": 1
+   },
+   {
+    "step": "Heat",
+    "marks": 1
+   },
+   {
+    "step": "Pore size",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q23",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the clause asks for 'heat recovery wheel, efficiency ≥ 70 %'. The maker selects 78 % total at balanced flows; real exhaust is 80 % of supply.*",
+  "hint": "Basis and leakage.",
+  "parts": [
+   {
+    "stem": "What does the clause leave out?",
+    "marks": 1,
+    "model_answer": "Which effectiveness, at which flows and conditions; EATR and OACF."
+   },
+   {
+    "stem": "Does 78 % at balanced flow prove compliance?",
+    "marks": 1,
+    "model_answer": "No: at real flows the supply-side recovery is lower."
+   },
+   {
+    "stem": "What must be redone?",
+    "marks": 1,
+    "model_answer": "The wheel selection at real flows, and then the coil selection."
+   },
+   {
+    "stem": "What goes in the compliance line?",
+    "marks": 1,
+    "model_answer": "Total (and sensible, latent) effectiveness at real flows, EATR, OACF, purge."
+   }
+  ],
+  "model_answer": "**Approach:** state the basis.\n\n**(i)** Basis and leakage.\n\n**(ii)** <mark>Not at real flows</mark>.\n\n**(iii)** Wheel then coil.\n\n**(iv)** Full basis.\n\n:::tip A complete answer shows\n- gaps\n- balanced vs real\n- knock-on\n- line\n:::\n\n**Where people slip:** passing the balanced figure to the coil selection.\n\n**Going further:** what would the consultant ask about the exhaust sources?"
+ },
+ {
+  "id": "hv-ahu-08-q24",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): on first run the wheel turns the wrong way; months later its pressure drop has risen and recovery fallen; there is no exhaust-side filter.*",
+  "hint": "Two faults, two fixes.",
+  "parts": [
+   {
+    "stem": "What does wrong rotation do?",
+    "marks": 1,
+    "model_answer": "The purge sector no longer flushes before the supply side; carryover rises."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Reverse the motor; check purge side and seals."
+   },
+   {
+    "stem": "Why did recovery fall later?",
+    "marks": 1,
+    "model_answer": "Dust and lint from the exhaust coated the media."
+   },
+   {
+    "stem": "Fix?",
+    "marks": 1,
+    "model_answer": "Clean to the maker's method; add an exhaust-side filter."
+   }
+  ],
+  "model_answer": "**Approach:** rotation and fouling.\n\n**(i)** Purge useless.\n\n**(ii)** Reverse.\n\n**(iii)** <mark>Exhaust-side fouling</mark>.\n\n**(iv)** Clean and filter.\n\n:::tip A complete answer shows\n- rotation effect\n- fix\n- fouling cause\n- fix\n:::\n\n**Where people slip:** cleaning the media without adding the filter.\n\n**Going further:** how would you track wheel recovery on the BMS?"
+ },
+ {
+  "id": "hv-ahu-08-q25",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"A consultant asks you to guarantee 'no cross-contamination' with an enthalpy wheel for a hospital. What do you answer?\"",
+  "hint": "Honest physics, then options.",
+  "model_answer": "**Approach:** integrity and technical depth together.\n\n1. A wheel always has some transfer: carryover and seal leakage, measured as <u>EATR</u>.\n2. With a purge sector and the supply side at higher pressure it can be very low, stated as a tested EATR.\n3. Where <mark>no transfer is acceptable</mark> (isolation, labs), offer a run-around coil or heat pipe.\n\n:::tip A complete answer shows\n- honest physics\n- the controls and the number\n- the alternative\n:::\n\n**Where people slip:** promising zero to win the order.",
+  "scheme": [
+   {
+    "step": "A wheel always has some transfer",
+    "marks": 1
+   },
+   {
+    "step": "With a purge sector and the supply side at higher pressure it can be very low, stated as a",
+    "marks": 1
+   },
+   {
+    "step": "Where no transfer is acceptable (isolation, labs), offer a run-around coil or heat pipe.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q26",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "*Interview:* \"Our wheel selection says 78 %. Why might the site measure much less?\"",
+  "hint": "Basis, flows, maintenance.",
+  "model_answer": "**Approach:** knowing where ratings and reality part.\n\n1. <u>Basis</u>: rated at balanced flows and standard conditions; the site has unbalanced flows.\n2. <u>Leakage and bypass</u>: seals worn, bypass damper leaking, wrong rotation.\n3. <u>Fouling</u>: media loaded from an unfiltered exhaust; <mark>check each before blaming the wheel</mark>.\n\n:::tip A complete answer shows\n- basis\n- leakage\n- fouling\n:::\n\n**Where people slip:** measuring with a single temperature reading.",
+  "scheme": [
+   {
+    "step": "Basis",
+    "marks": 1
+   },
+   {
+    "step": "Leakage and bypass",
+    "marks": 1
+   },
+   {
+    "step": "Fouling",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q27",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"Gulf codes are tightening energy rules on fresh air. How would you shape our heat-recovery roadmap?\"",
+  "hint": "Regulation, customer, technology, cost, timing.",
+  "model_answer": "**Approach:** strategy from regulation to product.\n\n1. <u>Regulation</u>: track the code versions in each market and what they require for FAHUs.\n2. <u>Customer</u>: hospitals need low EATR; hotels want latent recovery; towers want compact units.\n3. <u>Technology</u>: wheels with purge and tested EATR, membrane plates, run-around options.\n4. <u>Cost</u> and supply chain for each.\n5. <u>Timing</u>: launch <mark>before the code date</mark>, with selection software and submittal sheets ready.\n\n:::tip A complete answer shows\n- regulation\n- segments\n- technology\n- cost\n- timing\n:::\n\n**Where people slip:** a technology list with no market logic.",
+  "scheme": [
+   {
+    "step": "Regulation",
+    "marks": 1
+   },
+   {
+    "step": "Customer",
+    "marks": 1
+   },
+   {
+    "step": "Technology",
+    "marks": 1
+   },
+   {
+    "step": "Cost and supply chain for each.",
+    "marks": 1
+   },
+   {
+    "step": "Timing",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ahu-08-q28",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "*Interview:* \"We buy wheels from a third party. A competitor now builds its own. Should we?\"",
+  "hint": "Make or buy with numbers.",
+  "model_answer": "**Approach:** make-or-buy reasoning for a key component.\n\n1. <u>Volume</u> of wheels per year and growth.\n2. <u>Capability</u>: media, desiccant coating and testing are specialist.\n3. <u>Cost and margin</u> vs supplier price.\n4. <u>Risk</u>: quality, certification, supply security.\n5. <u>Decision</u>: likely buy with a <mark>second source</mark> and joint testing, unless volume justifies a plant.\n\n:::tip A complete answer shows\n- volume\n- capability\n- margin\n- risk\n- decision\n:::\n\n**Where people slip:** copying the competitor without the numbers.",
+  "scheme": [
+   {
+    "step": "Volume of wheels per year and growth.",
+    "marks": 1
+   },
+   {
+    "step": "Capability",
+    "marks": 1
+   },
+   {
+    "step": "Cost and margin vs supplier price.",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ }
+]
