@@ -100,6 +100,14 @@
      "classes": [
       "9"
      ]
+    },
+    {
+     "meaning": "Spontaneous decay of unstable nuclei; every actinoid is radioactive, among lanthanoids only promethium.",
+     "example": "Plutonium is made in reactors and is strongly radioactive.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "forms": [
@@ -238,6 +246,93 @@
    ]
   },
   {
+   "id": "rate-constant",
+   "word": "rate constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAYT KON-stunt",
+   "short": "k in the rate law: the rate when every concentration is 1 mol L⁻¹",
+   "senses": [
+    {
+     "meaning": "The proportionality constant k in the rate law; it depends on temperature but not on concentration, and its units reveal the order.",
+     "example": "A rate constant in s⁻¹ belongs to a first-order reaction.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "rate-law",
+    "arrhenius-equation"
+   ]
+  },
+  {
+   "id": "rate-law",
+   "word": "rate law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAYT law",
+   "short": "rate = k[A]^x[B]^y, with powers found by experiment",
+   "senses": [
+    {
+     "meaning": "The experimental equation linking rate to concentrations, rate = k[A]ˣ[B]ʸ; the powers come from experiment, not from the balanced equation.",
+     "example": "The rate law for H₂O₂ with iodide is rate = k[H₂O₂][I⁻].",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "rate-constant",
+    "order-of-reaction"
+   ]
+  },
+  {
+   "id": "rate-of-reaction",
+   "word": "rate of reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAYT uv ree-AK-shun",
+   "short": "how fast a reactant's concentration falls or a product's rises, per unit time",
+   "senses": [
+    {
+     "meaning": "The change in concentration of a reactant or product per unit time, in mol L⁻¹ s⁻¹, divided by its coefficient in the balanced equation so every species gives one value.",
+     "example": "Milk sours faster in summer: its rate of reaction rises with temperature.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "rate-law",
+    "instantaneous-rate"
+   ]
+  },
+  {
+   "id": "rate-determining-step",
+   "word": "rate-determining step",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAYT di-TUR-mi-ning step",
+   "short": "the slowest step of a mechanism, which sets the overall rate",
+   "senses": [
+    {
+     "meaning": "The slowest elementary step in a mechanism; the overall rate cannot exceed it, so the rate law follows this step.",
+     "example": "Like the slowest runner in a relay, the rate-determining step fixes the team's time.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "reaction-mechanism"
+   ]
+  },
+  {
    "id": "reactance",
    "word": "reactance",
    "kind": "term",
@@ -259,6 +354,28 @@
     "impedance",
     "inductor",
     "capacitor"
+   ]
+  },
+  {
+   "id": "reaction-mechanism",
+   "word": "reaction mechanism",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-AK-shun MEK-uh-niz-um",
+   "short": "the sequence of elementary steps by which a reaction actually happens",
+   "senses": [
+    {
+     "meaning": "The series of elementary steps that add up to the overall reaction; the slowest step controls the rate law.",
+     "example": "The iodide-catalysed breakdown of H₂O₂ has a two-step mechanism.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "elementary-reaction",
+    "rate-determining-step"
    ]
   },
   {

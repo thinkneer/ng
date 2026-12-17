@@ -144,6 +144,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 88 (chemistry ch-03 + ch-04 latest rules): inorganic "property" sections (metallic bonding, size and IE, complexes, uses) take a 2-column property → reason ng-fill; every cell is the one-line reason examiners want, so the check doubles as revision.
+- Physical-chemistry sections that only describe (pseudo first order, collision theory) still take a number: k from k′ with [H₂O] = 55.5 mol L⁻¹ makes the excess visible; collision theory takes an ng-explain with an `answer:` naming Z, e^(−Ea/RT) and P.
+- Silent health depth found a home in every chemistry section: alcohol is the textbook zero-order case in the body, drug half-lives the first-order one, Gd³⁺ 4f⁷ in MRI the paramagnetism one.
+- A 4-column initial-rate table WARNs at 368 px: fold [A] and [B] into one cell ("0.10, 0.10") in notes and in old questions alike.
+- Linking helper that skips ng- blocks, figures, headings, asides and $…$ and wraps the first prose hit per section saved time; 29 new dictionary entries inserted in place without reformatting any letter file.
 - 17 Dec, run 87 (chemistry ch-01 + ch-02 latest rules): Class 12 Chemistry had no real dictionary entries at all, so the first chemistry pass costs ~30 new entries; later chemistry chapters can reuse anode, electrolyte, catalyst, equilibrium-type words (catalyst now exists for ch-03).
 - Electrochemistry's prose-only sections (conductivity, batteries, corrosion) took the chapter's own worked example turned into an ng-numerical with fresh numbers, or a 3-column fill; the "why" sections (salt bridge, zinc vs tin) took an ng-explain with an `answer:` because their *In one breath* does not cover the point.
 - Silent health depth fits as side notes (not counted as words): the K⁺ Nernst potential of a nerve (−89 mV at 310 K) and the pacemaker cell; both checked by computation or a known value.

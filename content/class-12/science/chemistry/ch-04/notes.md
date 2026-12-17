@@ -20,7 +20,7 @@ Two members of the 3d row break the expected pattern. Chromium is $3d^5\,4s^1$, 
 
 Why do the 4s electrons fill first but also leave first? In the neutral atom 4s is slightly lower in energy, so it fills before 3d. Once the 3d orbitals hold electrons, they sit closer to the nucleus on average and drop below 4s, so 4s is now the outermost, highest-energy level and its electrons are the first to go.
 
-A **transition element** is defined as one that has an incompletely filled d subshell in its atom or in any of its common oxidation states. By this test zinc, cadmium and mercury are not transition elements: they are $d^{10}$ in the atom and stay $d^{10}$ in their only common ion ($\ce{Zn^2+}$). Copper passes, because although the atom is $3d^{10}$, the common ion $\ce{Cu^2+}$ is $3d^9$. The same test settles two favourite questions: scandium counts, because its atom is $3d^1$ (a partly filled d subshell), even though $\ce{Sc^3+}$ is $d^0$; and silver counts, because in its +2 state it is $4d^9$.
+A **[[transition element|transition-element]]** is defined as one that has an incompletely filled d subshell in its atom or in any of its common oxidation states. By this test zinc, cadmium and mercury are not transition elements: they are $d^{10}$ in the atom and stay $d^{10}$ in their only common ion ($\ce{Zn^2+}$). Copper passes, because although the atom is $3d^{10}$, the common ion $\ce{Cu^2+}$ is $3d^9$. The same test settles two favourite questions: scandium counts, because its atom is $3d^1$ (a partly filled d subshell), even though $\ce{Sc^3+}$ is $d^0$; and silver counts, because in its +2 state it is $4d^9$.
 
 :::tip
 When a transition metal forms an ion, the **4s electrons leave first**, then 3d. So $\ce{Fe^2+}$ is $3d^6$ (not $3d^4\,4s^2$) and $\ce{Fe^3+}$ is $3d^5$.
@@ -70,9 +70,9 @@ step: Unpaired electrons $=$ **{{min(d,10-d)}}**
 
 *NCERT 4.3.1 · Fig. 4.1, 4.2 · Example 4.2 · Intext 4.2*
 
-Transition metals are hard, dense and high-melting, and they conduct well. The reason is the strength of their metallic bonding. In sodium only one electron per atom takes part; in a transition metal the $ns$ electrons *and* the $(n-1)d$ electrons can all join in.
+Transition metals are hard, dense and high-melting, and they conduct well. The reason is the strength of their [[metallic bonding|metallic-bonding]]. In sodium only one electron per atom takes part; in a transition metal the $ns$ electrons *and* the $(n-1)d$ electrons can all join in.
 
-The more unpaired d electrons an atom can contribute, the stronger the bonding. So melting points and enthalpies of atomisation rise to a maximum near the middle of each row, around $d^5$, and fall away again as the electrons pair up. Two metals fall out of line. Manganese melts lower than its neighbours because its stable $3d^5$ arrangement holds on to its d electrons. Zinc has the lowest enthalpy of atomisation in the row because it has no unpaired d electrons to offer at all; for the same reason mercury is a liquid.
+The more unpaired d electrons an atom can contribute, the stronger the bonding. So melting points and [[enthalpies of atomisation|enthalpy-of-atomisation]] rise to a maximum near the middle of each row, around $d^5$, and fall away again as the electrons pair up. Two metals fall out of line. Manganese melts lower than its neighbours because its stable $3d^5$ arrangement holds on to its d electrons. Zinc has the lowest enthalpy of atomisation in the row because it has no unpaired d electrons to offer at all; for the same reason mercury is a liquid.
 
 Metals of the 4d and 5d rows have higher enthalpies of atomisation than their 3d partners. Their larger d orbitals overlap better, giving stronger metal–metal bonds, which is part of why the heavier transition metals are so unreactive.
 
@@ -101,6 +101,16 @@ row: Compounds | often coloured, magnetic | colourless
 row: Catalysts, complexes | common | rare
 ```
 
+```ng-fill
+id: metal-oddities
+title: Which metal, and why?
+cols: Clue | Metal and reason
+row: Lowest enthalpy of atomisation in the 3d row | [[Zn: no unpaired d electrons]]
+row: Melts lower than both neighbours | [[Mn: stable 3d⁵ holds its d electrons]]
+row: Liquid at room temperature | [[Hg: no unpaired d electrons]]
+row: Higher atomisation enthalpy: 3d or 5d partner? | [[5d: larger d orbitals overlap better]]
+```
+
 **In one breath:** Both s and d electrons take part in metallic bonding, so strength peaks mid-row where unpaired d electrons are most numerous; Zn, with none, is the weakest.
 
 ## Size and ionisation enthalpy
@@ -109,9 +119,9 @@ row: Catalysts, complexes | common | rare
 
 Across a row the atoms get a little smaller, because nuclear charge increases while the added electrons go into an inner d subshell. But the change is slight, and towards the end the radii level off. The d electrons shield the outer electrons from the nucleus fairly well, so the extra pull is largely cancelled. Since mass rises while size barely changes, density increases from titanium to copper.
 
-Going *down* a group you would expect atoms to get bigger, and from the 3d to the 4d row they do. From 4d to 5d they do not: zirconium (160 pm) and hafnium (159 pm) are almost identical. The explanation is the **lanthanoid contraction**, met later in this chapter: fourteen elements with poorly shielding 4f electrons come before hafnium and shrink it.
+Going *down* a group you would expect atoms to get bigger, and from the 3d to the 4d row they do. From 4d to 5d they do not: zirconium (160 pm) and hafnium (159 pm) are almost identical. The explanation is the **[[lanthanoid contraction|lanthanoid-contraction]]**, met later in this chapter: fourteen elements with poorly shielding 4f electrons come before hafnium and shrink it.
 
-Ionisation enthalpies rise across the row, but only gradually and irregularly, again because of d-electron shielding. The irregularities make sense once you look at what configuration is being broken. The second ionisation enthalpies of chromium and copper are unusually high, because the second electron has to come out of a stable $d^5$ or $d^{10}$ core. The third ionisation enthalpy of manganese is very high for the same reason: $\ce{Mn^2+}$ is $3d^5$.
+[[Ionisation enthalpies|ionisation-energy]] rise across the row, but only gradually and irregularly, again because of d-electron shielding. The irregularities make sense once you look at what configuration is being broken. The second ionisation enthalpies of chromium and copper are unusually high, because the second electron has to come out of a stable $d^5$ or $d^{10}$ core. The third ionisation enthalpy of manganese is very high for the same reason: $\ce{Mn^2+}$ is $3d^5$.
 
 ```ng-figure
 id: radii-3d-4d-5d
@@ -125,6 +135,24 @@ caption: Radii fall then level off across each row; the 4d and 5d curves almost 
 part: 82, 82 | Zr and Hf | 160 and 159 pm: almost the same size.
 part: 188, 134 | 3d row levels off | d electrons shield the growing nuclear charge.
 part: 294, 117 | Rise at the end | Radii grow slightly as the d subshell fills (Zn 137 pm).
+```
+
+```ng-video
+id: watch-atomic-size
+title: Variation in atomic size | D and F block elements | Grade 12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=AxWQTXwtTVA
+channel: Khan Academy India - English
+note: Then draw radius against atomic number for the 3d, 4d and 5d rows on paper and mark where Zr and Hf sit, with one line on why.
+```
+
+```ng-fill
+id: size-ie-reasons
+title: Size and ionisation: the reason in a line
+cols: Observation | Reason
+row: Second ionisation enthalpy high for Cr and Cu | [[removes an electron from stable 3d⁵ / 3d¹⁰]]
+row: Third ionisation enthalpy very high for Mn | [[Mn²⁺ is 3d⁵]]
+row: Zr (160 pm) and Hf (159 pm) almost equal | [[lanthanoid contraction]]
+row: Density rises from Ti to Cu | [[mass rises, size barely changes]]
 ```
 
 **In one breath:** Radii and ionisation enthalpies change only slowly across a row because d electrons shield well; 4d and 5d metals are nearly the same size, and breaking a $d^5$ or $d^{10}$ arrangement always costs extra.
@@ -141,7 +169,7 @@ Three more points are worth knowing. First, the states differ by one unit ($\ce{
 
 Halides show the same idea. The highest halides are $\ce{TiX4}$, $\ce{VF5}$ and $\ce{CrF6}$, each reached only with fluorine, which stabilises high states through high lattice energy or strong bonds. At the other end, low states can be unstable: copper(II) iodide does not exist, because $\ce{Cu^2+}$ oxidises iodide, $\ce{2Cu^2+ + 4I-}$ $\ce{-> Cu2I2 + I2}$.
 
-Oxidation state also controls the character of an oxide. The higher the state, the more covalent and more acidic the oxide: $\ce{MnO}$ is basic, $\ce{MnO2}$ amphoteric and $\ce{Mn2O7}$ acidic; $\ce{CrO}$ is basic, $\ce{Cr2O3}$ amphoteric and $\ce{CrO3}$ acidic.
+Oxidation state also controls the character of an oxide. The higher the state, the more covalent and more acidic the oxide: $\ce{MnO}$ is basic, $\ce{MnO2}$ [[amphoteric]] and $\ce{Mn2O7}$ acidic; $\ce{CrO}$ is basic, $\ce{Cr2O3}$ amphoteric and $\ce{CrO3}$ acidic.
 
 ```ng-figure
 id: oxidation-states-3d
@@ -186,13 +214,13 @@ meaning: Low oxidation state → ionic, basic oxide; high oxidation state → co
 prompt: Is $\ce{Mn2O7}$ basic, amphoteric or acidic?
 ```
 
-**In one breath:** d and s electrons are close in energy, so both are used: oxidation states vary in steps of one, peak at Mn (+7), reach their highest in oxides and fluorides, and higher states give more acidic oxides.
+**In one breath:** d and s electrons are close in energy, so both are used: [[oxidation states|oxidation-state]] vary in steps of one, peak at Mn (+7), reach their highest in oxides and fluorides, and higher states give more acidic oxides.
 
 ## Reading the electrode potentials
 
 *NCERT 4.3.5–4.3.8 · Fig. 4.4 · Table 4.4 · Examples 4.4, 4.6, 4.7, 4.9 · Intext 4.4, 4.7, 4.9*
 
-Standard electrode potentials tell you which oxidation state is stable in water. They depend on three energy terms: the enthalpy of atomisation and the ionisation enthalpy, which cost energy, and the hydration enthalpy of the ion, which pays it back.
+Standard [[electrode]] potentials tell you which oxidation state is stable in water. They depend on three energy terms: the enthalpy of atomisation and the ionisation enthalpy, which cost energy, and the hydration enthalpy of the ion, which pays it back.
 
 For $\ce{M^2+/M}$, the values are negative for every 3d metal except copper, and become less negative across the row. Copper alone is positive (+0.34 V): its high enthalpy of atomisation and ionisation enthalpy are not repaid by hydration. That is why copper does not release hydrogen from acids, though it does dissolve in oxidising acids such as nitric acid. Every other 3d metal is electropositive enough to release hydrogen from dilute acids, though some (Ti, Cr) are protected by a thin oxide layer. Manganese and zinc are more negative than the trend predicts because of the stability of $d^5$ ($\ce{Mn^2+}$) and $d^{10}$ ($\ce{Zn^2+}$).
 
@@ -204,7 +232,7 @@ For $\ce{M^3+/M^2+}$ the same idea explains three favourite questions:
 
 Notice that $\ce{Cr^2+}$ and $\ce{Mn^3+}$ are both $d^4$, yet one reduces and the other oxidises; what matters is where each ends up.
 
-One more case. $\ce{Cu+}$ is not stable in water: it disproportionates, $\ce{2Cu+ -> Cu^2+ + Cu}$. Forming $\ce{Cu^2+}$ costs a second ionisation enthalpy, but the small, doubly charged ion has a much more negative hydration enthalpy, which more than makes up for it.
+One more case. $\ce{Cu+}$ is not stable in water: it [[disproportionates|disproportionation]], $\ce{2Cu+ -> Cu^2+ + Cu}$. Forming $\ce{Cu^2+}$ costs a second ionisation enthalpy, but the small, doubly charged ion has a much more negative hydration enthalpy, which more than makes up for it.
 
 ```ng-figure
 id: e-m2-m
@@ -235,7 +263,7 @@ lines: 3
 
 Both properties come from the d electrons.
 
-A substance with unpaired electrons is **paramagnetic**: it is pulled into a magnetic field. With all electrons paired it is **diamagnetic** and weakly repelled. Each unpaired electron behaves like a tiny magnet, and for 3d ions the size of the effect depends, to a good approximation, only on how many there are.
+A substance with unpaired electrons is **[[paramagnetic|paramagnetism]]**: it is pulled into a magnetic field. With all electrons paired it is **[[diamagnetic|diamagnetism]]** and weakly repelled. Each unpaired electron behaves like a tiny magnet, and for 3d ions the size of the effect depends, to a good approximation, only on how many there are.
 
 :::formula Spin-only magnetic moment
 Spin-only magnetic moment: $\mu=\sqrt{n(n+2)}$ BM, where $n$ = number of unpaired electrons
@@ -346,11 +374,11 @@ Four more characteristic properties, each with a one-line reason.
 
 **Complex formation.** Transition-metal ions are small and highly charged, and they have vacant d orbitals of suitable energy to accept electron pairs from surrounding ions or molecules. Hence $\ce{[Fe(CN)6]^4-}$, $\ce{[Cu(NH3)4]^2+}$ and thousands more; Chapter 5 is about them.
 
-**Catalysis.** Transition metals and their compounds catalyse many reactions: iron in the Haber process, $\ce{V2O5}$ in the Contact process, nickel in hydrogenation. Two abilities lie behind this. They can switch between oxidation states, so they can take part in a reaction and be regenerated. And they can bind reactant molecules, on a solid surface or in a complex, bringing them together with weakened bonds. Iron(III) speeding up the reaction between iodide and persulphate shows the first: $\ce{2Fe^3+ + 2I-}$ $\ce{-> 2Fe^2+ + I2}$, then $\ce{2Fe^2+ + S2O8^2-}$ $\ce{-> 2Fe^3+ + 2SO4^2-}$.
+**Catalysis.** Transition metals and their compounds [[catalyse|catalyst]] many reactions: iron in the Haber process, $\ce{V2O5}$ in the Contact process, nickel in hydrogenation. Two abilities lie behind this. They can switch between oxidation states, so they can take part in a reaction and be regenerated. And they can bind reactant molecules, on a solid surface or in a complex, bringing them together with weakened bonds. Iron(III) speeding up the reaction between iodide and persulphate shows the first: $\ce{2Fe^3+ + 2I-}$ $\ce{-> 2Fe^2+ + I2}$, then $\ce{2Fe^2+ + S2O8^2-}$ $\ce{-> 2Fe^3+ + 2SO4^2-}$.
 
-**Interstitial compounds.** Small atoms such as H, C and N can fit into the gaps of the metal lattice, giving compounds like $\ce{TiC}$, $\ce{Mn4N}$ and $\ce{Fe3H}$. Their formulas are usually non-stoichiometric. They are very hard, melt even higher than the pure metal, still conduct, and are chemically inert.
+**[[Interstitial compounds|interstitial-compound]].** Small atoms such as H, C and N can fit into the gaps of the metal lattice, giving compounds like $\ce{TiC}$, $\ce{Mn4N}$ and $\ce{Fe3H}$. Their formulas are usually non-stoichiometric. They are very hard, melt even higher than the pure metal, still conduct, and are chemically inert.
 
-**Alloys.** Because transition metals have similar atomic radii, the atoms of one can replace those of another in the lattice. Brass (copper–zinc), bronze (copper–tin) and the steels are examples.
+**[[Alloys|alloy]].** Because transition metals have similar atomic radii, the atoms of one can replace those of another in the lattice. Brass (copper–zinc), bronze (copper–tin) and the steels are examples.
 
 ```ng-figure
 id: interstitial-lattice
@@ -374,6 +402,18 @@ step: Persulphate oxidises the iron back: $\ce{2Fe^2+ + S2O8^2-}$ $\ce{-> 2Fe^3+
 step: Iron ends as it began: switching between +2 and +3 is what makes it a catalyst.
 ```
 
+<aside class="side-note"><b>Side note:</b> The body depends on these properties. The iron in haemoglobin is Fe²⁺ held in a complex; oxidised to Fe³⁺ (methaemoglobin) it can no longer carry oxygen. Vitamin B₁₂ is built round a cobalt ion, and the anticancer drug cisplatin is a platinum(II) complex.</aside>
+
+```ng-fill
+id: property-reason
+title: Property → reason
+cols: Property | One-line reason
+row: Form many complexes | [[small, highly charged ions with vacant d orbitals]]
+row: Good catalysts | [[change oxidation state; bind reactants on a surface]]
+row: Interstitial compounds are very hard | [[small H, C, N atoms fill lattice gaps]]
+row: Form alloys easily | [[similar atomic radii]]
+```
+
 **In one breath:** Small, highly charged ions with vacant d orbitals form complexes; variable oxidation states and surface binding make catalysts; small atoms fit in lattice gaps; similar sizes allow alloys.
 
 ## Potassium dichromate
@@ -392,7 +432,7 @@ $\ce{Na2Cr2O7 + 2KCl}$ $\ce{-> K2Cr2O7 + 2NaCl}$
 
 Chromate and dichromate are two forms of the same oxidation state (+6), linked by pH: $\ce{2CrO4^2- + 2H+}$ $\ce{<=> Cr2O7^2- + H2O}$. Acid pushes it to orange dichromate; alkali pulls it back to yellow chromate. The chromate ion is tetrahedral, and dichromate is two such tetrahedra sharing one oxygen corner, with a Cr–O–Cr angle of about 126°.
 
-In acid, dichromate is a strong oxidising agent. Each chromium goes from +6 to +3, so one dichromate ion takes six electrons.
+In acid, dichromate is a strong [[oxidising agent|oxidising-agent]]. Each chromium goes from +6 to +3, so one dichromate ion takes six electrons.
 
 :::formula Dichromate as an oxidising agent
 $\ce{Cr2O7^2- + 14H+ + 6e-}$ $\ce{-> 2Cr^3+ + 7H2O}$ ($E^\circ=1.33$ V)
@@ -560,13 +600,15 @@ meaning: $\ce{Cr2O7^2-}$ gains **6** electrons ($\ce{2Cr^6+ -> 2Cr^3+}$): six ba
 prompt: How many electrons do permanganate and dichromate each gain in acid?
 ```
 
+<aside class="side-note"><b>Side note:</b> A very dilute, pale pink solution of potassium permanganate is used as a mild antiseptic soak for skin and wounds: the same oxidising power that decolourises it in a titration attacks microbes. Strong solutions burn the skin and stain it brown with $\ce{MnO2}$.</aside>
+
 **In one breath:** Pyrolusite → green manganate → purple permanganate. $\ce{MnO4-}$ takes 5 electrons in acid (to $\ce{Mn^2+}$) and 3 in neutral solution (to $\ce{MnO2}$); build every equation by balancing electrons.
 
 ## The lanthanoids
 
 *NCERT 4.5 · Table 4.9 · Fig. 4.6*
 
-The f-block sits apart at the bottom of the table. In the **lanthanoids**, cerium (58) to lutetium (71), the 4f orbitals are being filled: $[\text{Xe}]\,4f^{1-14}\,5d^{0-1}\,6s^2$. These 4f electrons lie deep inside the atom and take almost no part in bonding, so the fourteen elements are chemically very alike. Their common oxidation state is +3.
+The f-block sits apart at the bottom of the table. In the **[[lanthanoids|lanthanoid]]**, cerium (58) to lutetium (71), the 4f orbitals are being filled: $[\text{Xe}]\,4f^{1-14}\,5d^{0-1}\,6s^2$. These 4f electrons lie deep inside the atom and take almost no part in bonding, so the fourteen elements are chemically very alike. Their common oxidation state is +3.
 
 A few show +2 or +4, and the reason is again a stable configuration. $\ce{Ce^4+}$ has the xenon core ($4f^0$); $\ce{Eu^2+}$ is $4f^7$ and $\ce{Yb^2+}$ is $4f^{14}$. But +3 remains the preferred state, so $\ce{Ce^4+}$ tends to drop back to +3 and is a good oxidising agent, while $\ce{Eu^2+}$ tends to climb to +3 and is a good reducing agent.
 
@@ -611,13 +653,15 @@ prompt: In three lines, give the consequences of lanthanoid contraction.
 lines: 3
 ```
 
+<aside class="side-note"><b>Side note:</b> Gadolinium(III) is $4f^7$, with seven unpaired electrons and a spin-only moment of $\sqrt{63}\approx7.9$ BM, the largest of any ion here. That strong paramagnetism is why gadolinium complexes are injected as contrast agents in MRI scans.</aside>
+
 **In one breath:** Lanthanoids fill 4f, are mostly +3 and very similar. Poor shielding by 4f electrons shrinks them steadily (lanthanoid contraction), making 4d and 5d metals the same size and the hydroxides less basic.
 
 ## The actinoids, and how they differ
 
 *NCERT 4.6 · Tables 4.10, 4.11 · Example 4.10 · Intext 4.10*
 
-The **actinoids**, thorium (90) to lawrencium (103), fill the 5f orbitals. All of them are radioactive, and the later ones exist only in tiny amounts with short half-lives, which makes them hard to study.
+The **[[actinoids|actinoid]]**, thorium (90) to lawrencium (103), fill the 5f orbitals. All of them are [[radioactive|radioactivity]], and the later ones exist only in tiny amounts with short [[half-lives|half-life]], which makes them hard to study.
 
 Their chemistry is more varied than that of the lanthanoids. The 5f, 6d and 7s levels are close in energy, so more electrons can be used: +3 is common, but uranium reaches +6 and neptunium and plutonium +7. There is an **actinoid contraction** too, and it is larger from element to element, because 5f electrons shield even more poorly than 4f.
 
@@ -635,12 +679,30 @@ row: Contraction | smooth, smaller | larger (5f shields worse)
 row: Oxo ions | do not form | form them, e.g. $\ce{UO2^2+}$
 ```
 
+```ng-explain
+id: why-actinoids-vary
+prompt: In three lines, explain why actinoids show more oxidation states than lanthanoids, and why their contraction is larger.
+lines: 3
+answer: In actinoids the 5f, 6d and 7s levels are close in energy, so more electrons can take part in bonding (uranium reaches +6). Lanthanoids keep 4f buried, so +3 dominates. 5f electrons shield even worse than 4f, so the actinoid contraction from element to element is larger.
+```
+
 **In one breath:** Actinoids fill 5f, are all radioactive and show more oxidation states than lanthanoids because 5f, 6d and 7s are close in energy; their contraction is greater because 5f shields worse.
 
 ## Where d- and f-block elements are used
 
 *NCERT 4.7*
 
-Most questions here are one-liners, so learn each use with its reason. Iron and steel in construction; $\ce{TiO2}$ as a white pigment; $\ce{MnO2}$ in dry cells; zinc and nickel–cadmium in batteries; copper, silver and gold as coinage metals; $\ce{TiCl4}$ with $\ce{Al(CH3)3}$ (the Ziegler catalyst) for polythene; $\ce{PdCl2}$ in the Wacker process for ethanal; and silver bromide in photography. Behind every one of them is a property from this chapter: strength from metallic bonding, catalysis from variable oxidation states, colour from the d electrons.
+Most questions here are one-liners, so learn each use with its reason. Iron and steel in construction; $\ce{TiO2}$ as a white [[pigment]]; $\ce{MnO2}$ in dry cells; zinc and nickel–cadmium in batteries; copper, silver and gold as coinage metals; $\ce{TiCl4}$ with $\ce{Al(CH3)3}$ (the Ziegler catalyst) for polythene; $\ce{PdCl2}$ in the Wacker process for ethanal; and silver bromide in photography. Behind every one of them is a property from this chapter: strength from metallic bonding, catalysis from variable oxidation states, colour from the d electrons.
+
+```ng-fill
+id: uses-match
+title: Use → substance
+cols: Use | Substance
+row: White pigment in paints | [[TiO₂]]
+row: Dry cells | [[MnO₂]]
+row: Making polythene (Ziegler) | [[TiCl₄ with Al(CH₃)₃]]
+row: Ethyne to ethanal (Wacker) | [[PdCl₂]]
+row: Photographic film | [[AgBr]]
+```
 
 **In one breath:** Iron and steel build, $\ce{TiO2}$ whitens, $\ce{MnO2}$ powers dry cells, Ziegler ($\ce{TiCl4}$ + $\ce{Al(CH3)3}$) makes polythene and $\ce{PdCl2}$ (Wacker) makes ethanal.

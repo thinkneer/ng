@@ -136,6 +136,72 @@
    ]
   },
   {
+   "id": "actinoid",
+   "word": "actinoid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AK-ti-noyd",
+   "short": "one of the 5f elements, thorium to lawrencium, all radioactive",
+   "senses": [
+    {
+     "meaning": "One of the fourteen elements after actinium (Th to Lr) in which 5f orbitals are filled; all radioactive, with many oxidation states.",
+     "example": "Uranium, an actinoid, reaches +6 in UO₂²⁺.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "lanthanoid",
+    "radioactivity"
+   ]
+  },
+  {
+   "id": "activated-complex",
+   "word": "activated complex",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AK-ti-vay-tid KOM-pleks",
+   "short": "the short-lived, highest-energy arrangement between reactants and products",
+   "senses": [
+    {
+     "meaning": "The unstable arrangement at the top of the energy barrier, with old bonds partly broken and new ones partly formed; it falls apart into products or reactants.",
+     "example": "In the SN2 reaction the activated complex has OH and Br both partly bonded to carbon.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "activation-energy"
+   ]
+  },
+  {
+   "id": "activation-energy",
+   "word": "activation energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ak-ti-VAY-shun EN-er-jee",
+   "short": "the extra energy reactants need to reach the activated complex",
+   "senses": [
+    {
+     "meaning": "The minimum extra energy, above the average energy of the reactants, needed to form the activated complex; a catalyst lowers it.",
+     "example": "Raising the temperature by 10 K roughly doubles the rate when the activation energy is about 50 kJ mol⁻¹.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "activated-complex",
+    "arrhenius-equation",
+    "catalyst"
+   ]
+  },
+  {
    "id": "adamant",
    "word": "adamant",
    "kind": "word",
@@ -409,6 +475,27 @@
    ]
   },
   {
+   "id": "amphoteric",
+   "word": "amphoteric",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "am-fuh-TER-ik",
+   "short": "able to react both as an acid and as a base",
+   "senses": [
+    {
+     "meaning": "Describes an oxide or hydroxide that reacts with both acids and bases; in the d-block, middle oxidation states give amphoteric oxides.",
+     "example": "Cr₂O₃ is amphoteric, while CrO₃ is acidic.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "oxidation-state"
+   ]
+  },
+  {
    "id": "amperes-circuital-law",
    "word": "Ampère's circuital law",
    "kind": "term",
@@ -643,6 +730,28 @@
    ],
    "related": [
     "ac-generator"
+   ]
+  },
+  {
+   "id": "arrhenius-equation",
+   "word": "Arrhenius equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-REE-nee-us i-KWAY-zhun",
+   "short": "k = A e^(−Ea/RT): how the rate constant grows with temperature",
+   "senses": [
+    {
+     "meaning": "The relation k = A e^(−Ea/RT) between rate constant, activation energy and temperature; a plot of ln k against 1/T is a straight line of slope −Ea/R.",
+     "example": "Two rate constants at two temperatures give Ea through the Arrhenius equation.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "activation-energy",
+    "rate-constant"
    ]
   },
   {
@@ -1603,6 +1712,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A metal mixed with other elements; transition metals form alloys easily because their atomic radii are similar.",
+     "example": "Brass is an alloy of copper and zinc.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
      ]
     }
    ],

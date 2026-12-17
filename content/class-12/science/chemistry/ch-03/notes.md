@@ -11,9 +11,9 @@ Thermodynamics tells you whether a reaction *can* happen. It says nothing about 
 
 ## What "rate of reaction" means
 
-The rate of a reaction is how fast concentration changes: the fall in concentration of a reactant, or the rise in concentration of a product, per unit time. Its unit is mol L$^{-1}$ s$^{-1}$.
+The [[rate of a reaction|rate-of-reaction]] is how fast concentration changes: the fall in concentration of a reactant, or the rise in concentration of a product, per unit time. Its unit is mol L$^{-1}$ s$^{-1}$.
 
-Measure the concentration at two times and divide the change by the time gap, and you have the **average rate** over that interval. But a reaction slows down as the reactant is used up, so the average hides what is happening at any one moment. The **instantaneous rate** is the rate at a particular instant.
+Measure the concentration at two times and divide the change by the time gap, and you have the **average rate** over that interval. But a reaction slows down as the reactant is used up, so the average hides what is happening at any one moment. The **[[instantaneous rate|instantaneous-rate]]** is the rate at a particular instant.
 
 ```ng-figure
 id: conc-time
@@ -73,12 +73,12 @@ step: $=$ **{{2*r:1}} × 10⁻⁴ mol L⁻¹ s⁻¹**
 
 Four things change the rate of a reaction: the concentration of the reactants (or pressure, for gases), the temperature, a catalyst, and the nature and surface area of the reactants. Take concentration first.
 
-Rate generally rises with concentration, because more molecules mean more collisions. The exact dependence is written as a **rate law**:
+Rate generally rises with concentration, because more molecules mean more collisions. The exact dependence is written as a **[[rate law|rate-law]]**:
 
 :::formula Rate law
 Rate $=k[\ce{A}]^x[\ce{B}]^y$
 
-$k$ = rate constant (the rate when every concentration is 1 mol L$^{-1}$); $x$ and $y$ = order with respect to A and B; $x+y$ = overall order.
+$k$ = [[rate constant|rate-constant]] (the rate when every concentration is 1 mol L$^{-1}$); $x$ and $y$ = order with respect to A and B; $x+y$ = overall [[order|order-of-reaction]].
 
 Units of $k$ for order $n$: $(\text{mol L}^{-1})^{1-n}\,\text{s}^{-1}$, that is mol L$^{-1}$ s$^{-1}$ (zero), s$^{-1}$ (first), L mol$^{-1}$ s$^{-1}$ (second)
 :::
@@ -92,11 +92,11 @@ The standard experiment is the **initial rate method**: change one concentration
 :::skeleton Worked example: order from initial rates
 *For $\ce{A + B -> products}$:*
 
-| Experiment | [A] / mol L$^{-1}$ | [B] / mol L$^{-1}$ | Initial rate / mol L$^{-1}$ s$^{-1}$ |
-|---|---|---|---|
-| 1 | 0.10 | 0.10 | $2.0\times10^{-3}$ |
-| 2 | 0.20 | 0.10 | $8.0\times10^{-3}$ |
-| 3 | 0.10 | 0.20 | $4.0\times10^{-3}$ |
+| Expt | [A], [B] (mol L⁻¹) | Rate (mol L⁻¹ s⁻¹) |
+|---|---|---|
+| 1 | 0.10, 0.10 | $2.0\times10^{-3}$ |
+| 2 | 0.20, 0.10 | $8.0\times10^{-3}$ |
+| 3 | 0.10, 0.20 | $4.0\times10^{-3}$ |
 
 *Find the rate law and the rate constant.*
 
@@ -117,6 +117,14 @@ step: Repeat with a pair where only [B] changes to get $y$.
 step: Write rate $=k[\ce A]^x[\ce B]^y$, then put one experiment's numbers in to find $k$ **with units**.
 ```
 
+```ng-video
+id: watch-rate-law
+title: Rate law and reaction order | Grade 12 | Chemistry | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=ENbx8c0Jqwc
+channel: Khan Academy India - English
+note: Then cover the screen, take the three experiments of the worked example above and find each order and $k$, with its units, on paper.
+```
+
 ```ng-numerical
 id: rate-law-factor
 title: How much faster? Fresh numbers
@@ -134,11 +142,11 @@ step: Factor $=({{a}})^2\times{{b}}=$ **{{a^2*b:2}}**
 
 ## Order and molecularity: what really happens in a reaction
 
-Why doesn't the rate law follow the balanced equation? Because most reactions do not happen in one step. The equation is only the overall result of a sequence of simpler steps, called the **mechanism**.
+Why doesn't the rate law follow the balanced equation? Because most reactions do not happen in one step. The equation is only the overall result of a sequence of simpler steps, called the **[[mechanism|reaction-mechanism]]**.
 
-A step that happens in a single collision event is an **elementary reaction**. The number of species that must collide in that step is its **molecularity**: one (unimolecular, like a molecule falling apart), two (bimolecular) or occasionally three. Higher than three is not seen, because the chance of four or more molecules meeting at the same instant with the right energy and direction is negligible.
+A step that happens in a single collision event is an **[[elementary reaction|elementary-reaction]]**. The number of species that must collide in that step is its **[[molecularity]]**: one (unimolecular, like a molecule falling apart), two (bimolecular) or occasionally three. Higher than three is not seen, because the chance of four or more molecules meeting at the same instant with the right energy and direction is negligible.
 
-A reaction made of several elementary steps is a **complex reaction**, and its speed is set by its slowest step, just as the slowest runner sets a relay team's time. That step is the **rate-determining step**. Take the decomposition of hydrogen peroxide catalysed by iodide ion. It goes in two steps:
+A reaction made of several elementary steps is a **complex reaction**, and its speed is set by its slowest step, just as the slowest runner sets a relay team's time. That step is the **[[rate-determining step|rate-determining-step]]**. Take the decomposition of hydrogen peroxide catalysed by iodide ion. It goes in two steps:
 
 $\ce{H2O2 + I- -> H2O + IO-}$ (slow)
 
@@ -170,13 +178,24 @@ meaning: Order is found by experiment (and can be zero or fractional); molecular
 prompt: Which one is found by experiment: order or molecularity?
 ```
 
+```ng-fill
+id: order-or-molecularity
+title: Order or molecularity? Fill the gaps
+cols: Statement | Order or molecularity?
+row: Can be zero or a fraction | [[order]]
+row: Counted from one elementary step | [[molecularity]]
+row: Found only by experiment | [[order]]
+row: Has no meaning for a complex reaction as a whole | [[molecularity]]
+row: $\ce{H2O2}$ with $\ce{I-}$: 1 in each, 2 overall | [[order (from the slow step)]]
+```
+
 **In one breath:** Reactions go by steps; the slowest step fixes the rate law. Order is measured for the overall reaction, molecularity is counted for one elementary step.
 
 ## Zero-order reactions: the integrated rate equation
 
 The rate law tells you the rate at an instant. Usually you want something more practical: how much is left after a given time? Integrating the rate law gives that.
 
-Start with the simplest case, a **zero-order** reaction, whose rate does not depend on concentration at all: $-\dfrac{d[R]}{dt}=k$. Rearranging, $d[R]=-k\,dt$, and integrating gives $[R]=-kt+I$. At $t=0$ the concentration is $[R]_0$, so the constant $I$ is $[R]_0$.
+Start with the simplest case, a **[[zero-order|zero-order-reaction]]** reaction, whose rate does not depend on concentration at all: $-\dfrac{d[R]}{dt}=k$. Rearranging, $d[R]=-k\,dt$, and integrating gives $[R]=-kt+I$. At $t=0$ the concentration is $[R]_0$, so the constant $I$ is $[R]_0$.
 
 :::formula Zero-order integrated rate equation
 Zero order: $[R]=[R]_0-kt$ , so $k=\dfrac{[R]_0-[R]}{t}$ (mol L$^{-1}$ s$^{-1}$)
@@ -224,11 +243,28 @@ check: Integrate: $[R]=-kt+I$; at $t=0$, $I=[R]_0$ | 1
 check: $k=\dfrac{[R]_0-[R]}{t}$ and $t_{1/2}=\dfrac{[R]_0}{2k}$ | 1
 ```
 
+<aside class="side-note"><b>Side note:</b> Alcohol in the blood is the best-known zero-order case in the body. The liver enzyme that breaks ethanol down is saturated even at modest levels, so roughly the same amount is cleared every hour whatever is in the blood, and waiting, not coffee, is the only thing that brings the level down.</aside>
+
+```ng-numerical
+id: zero-order-half-life
+title: Half-life of a zero-order reaction, fresh numbers
+question: A zero-order decomposition on a metal surface has $k={{k}}\times10^{-3}$ mol L⁻¹ s⁻¹ and $[R]_0={{R0}}$ mol L⁻¹. Find its half-life.
+var: R0 | 0.2 | 0.8 | 0.1
+var: k | 1 | 5 | 0.5
+let: kk = k/1000
+answer: R0/(2*kk)
+unit: s
+dp: 0
+tol: 2
+step: Zero order: $t_{1/2}=\dfrac{[R]_0}{2k}$ (it depends on $[R]_0$)
+step: $t_{1/2}=\dfrac{ {{R0}} }{2\times{{k}}\times10^{-3} }=$ **{{R0/(2*kk):0}} s**
+```
+
 **In one breath:** Zero order means a constant rate: concentration falls in a straight line, $[R]=[R]_0-kt$, typically because a catalyst surface is saturated.
 
 ## First-order reactions
 
-In a **first-order** reaction the rate is proportional to the concentration: $-\dfrac{d[R]}{dt}=k[R]$. Separate the variables, $\dfrac{d[R]}{[R]}=-k\,dt$, and integrate: $\ln[R]=-kt+I$. Again $t=0$ gives $I=\ln[R]_0$.
+In a **[[first-order|first-order-reaction]]** reaction the rate is proportional to the concentration: $-\dfrac{d[R]}{dt}=k[R]$. Separate the variables, $\dfrac{d[R]}{[R]}=-k\,dt$, and integrate: $\ln[R]=-kt+I$. Again $t=0$ gives $I=\ln[R]_0$.
 
 :::formula First-order integrated rate equation
 First order: $\ln[R]=\ln[R]_0-kt$ , or $[R]=[R]_0\,e^{-kt}$
@@ -263,6 +299,14 @@ $=115.15\times0.699=$ **80.5 min** [½]
 :::tip
 "80% complete" means 20% is *left*. Putting 80 in the denominator is the commonest slip. Also keep the units of $t$ matched to $k$: here $k$ is in min$^{-1}$, so $t$ comes out in minutes.
 :::
+
+```ng-video
+id: watch-first-order
+title: First-order reaction (with calculus) | Kinetics | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=Bt0mz4mGddk
+channel: Khan Academy Organic Chemistry
+note: Then close the video and derive $k=\dfrac{2.303}{t}\log\dfrac{[R]_0}{[R]}$ on paper, and sketch the straight line of $\ln[R]$ against $t$.
+```
 
 ```ng-derive
 id: derive-first-order
@@ -302,7 +346,7 @@ time: 3
 
 ## Half-life
 
-The **half-life**, $t_{1/2}$, is the time taken for the concentration of a reactant to fall to half its initial value. Put $[R]=[R]_0/2$ into each integrated equation.
+The **[[half-life]]**, $t_{1/2}$, is the time taken for the concentration of a reactant to fall to half its initial value. Put $[R]=[R]_0/2$ into each integrated equation.
 
 :::formula Half-life
 Zero order: $t_{1/2}=\dfrac{[R]_0}{2k}$ (proportional to the initial concentration)
@@ -357,13 +401,29 @@ meaning: **First** order: $t_{1/2}=0.693/k$ is fixed, whatever $[R]_0$ is.
 prompt: Which order has a half-life independent of initial concentration?
 ```
 
+<aside class="side-note"><b>Side note:</b> Most medicines leave the blood by first-order kinetics, so each has a fixed half-life. After five half-lives only $1/2^5\approx3\%$ of a dose is left, which is why a drug is treated as cleared after about five half-lives and why doses are spaced by its half-life.</aside>
+
 **In one breath:** A first-order half-life, $0.693/k$, never changes, so the amount left halves again and again; a zero-order half-life shrinks as the concentration falls.
 
 ## Pseudo first-order reactions
 
 Some reactions look first order when they are really not. The hydrolysis of ethyl ethanoate needs two molecules, the ester and water: $\begin{gathered}\ce{CH3COOC2H5 + H2O}\\ \ce{->[H+] CH3COOH + C2H5OH}\end{gathered}$, and its true rate law is $k[\text{ester}][\ce{H2O}]$. But water is the solvent, present in such huge excess that its concentration hardly changes while the ester is used up. It can be folded into the constant: rate $=k'[\text{ester}]$, with $k'=k[\ce{H2O}]$. The reaction *behaves* as first order.
 
-Such reactions are called **pseudo first order**. The inversion of cane sugar is the other standard example: $\ce{C12H22O11 + H2O ->[H+] C6H12O6 + C6H12O6}$, giving glucose and fructose, with rate $=k'[\text{sucrose}]$.
+Such reactions are called **[[pseudo first order|pseudo-first-order-reaction]]**. The inversion of cane sugar is the other standard example: $\ce{C12H22O11 + H2O ->[H+] C6H12O6 + C6H12O6}$, giving glucose and fructose, with rate $=k'[\text{sucrose}]$.
+
+```ng-numerical
+id: pseudo-first-order-k
+title: From the pseudo constant back to the true one
+question: The acid hydrolysis of an ester in water behaves as first order with $k'={{kp}}\times10^{-5}$ s⁻¹. Taking $[\ce{H2O}]=55.5$ mol L⁻¹, find the true second-order rate constant $k$ (answer in units of $10^{-7}$ L mol⁻¹ s⁻¹).
+var: kp | 2 | 6 | 0.5
+answer: kp*100/55.5
+unit: × 10⁻⁷ L mol⁻¹ s⁻¹
+dp: 2
+tol: 2
+step: $k'=k[\ce{H2O}]$, so $k=\dfrac{k'}{[\ce{H2O}]}$
+step: $k=\dfrac{ {{kp}}\times10^{-5} }{55.5}=$ **{{kp*100/55.5:2}} × 10⁻⁷ L mol⁻¹ s⁻¹**
+step: Water is 1000/18 = 55.5 mol L⁻¹: that is why its concentration hardly changes.
+```
 
 **In one breath:** When one reactant is in large excess its concentration is effectively constant, and a higher-order reaction behaves as first order.
 
@@ -371,7 +431,7 @@ Such reactions are called **pseudo first order**. The inversion of cane sugar is
 
 Warm a reaction by 10 K and its rate roughly doubles. That is odd at first sight, because the molecules move only a few percent faster. The explanation is that speed of collision is not the issue; *energy* is.
 
-For reactants to become products, old bonds must stretch and partly break before new ones form. The molecules pass through a high-energy arrangement called the **activated complex**, and the extra energy needed to reach it is the **activation energy**, $E_a$. Only collisions with at least this much energy can succeed.
+For reactants to become products, old bonds must stretch and partly break before new ones form. The molecules pass through a high-energy arrangement called the **[[activated complex|activated-complex]]**, and the extra energy needed to reach it is the **[[activation energy|activation-energy]]**, $E_a$. Only collisions with at least this much energy can succeed.
 
 ```ng-figure
 id: energy-profile
@@ -439,7 +499,7 @@ $E_a=\dfrac{0.4771\times2.303\times8.314\times96000}{20}=43850$ J mol$^{-1}=$ **
 With $R=8.314$ the answer comes out in joules; convert to kJ at the end. And use kelvin, never °C, in $T_1T_2$.
 :::
 
-A **catalyst** speeds up a reaction without being used up. It does so by offering a different route with a lower activation energy, so many more molecules can get over the barrier. Three things it does *not* do: it does not change $\Delta G$ or $\Delta H$, it does not shift the equilibrium (it speeds the forward and backward reactions equally, so equilibrium is only reached sooner), and it cannot make a non-spontaneous reaction happen.
+A **[[catalyst]]** speeds up a reaction without being used up. It does so by offering a different route with a lower activation energy, so many more molecules can get over the barrier. Three things it does *not* do: it does not change $\Delta G$ or $\Delta H$, it does not shift the equilibrium (it speeds the forward and backward reactions equally, so equilibrium is only reached sooner), and it cannot make a non-spontaneous reaction happen.
 
 ```ng-draw
 id: draw-energy-profile
@@ -500,18 +560,20 @@ meaning: $\Delta H$, $\Delta G$ and the equilibrium constant stay the same.
 prompt: Does a catalyst change ΔG or the equilibrium constant?
 ```
 
+<aside class="side-note"><b>Side note:</b> The body runs its chemistry at about 310 K, far too cool for most reactions to go at a useful speed unaided. Enzymes are the body's catalysts: they lower $E_a$ so much that reactions which would take years finish in milliseconds, and a high fever matters partly because enzyme shapes, and so their rates, are sensitive to temperature.</aside>
+
 **In one breath:** Only molecules with energy above $E_a$ react; raising $T$ swells that fraction and $k=Ae^{-E_a/RT}$ measures it. A catalyst lowers $E_a$ without changing where the equilibrium lies.
 
 ## Collision theory
 
-Collision theory gives a picture of where the Arrhenius equation comes from. Treat molecules as hard spheres. A reaction can occur only when they collide, and the number of collisions per second per unit volume is the **collision frequency**, $Z_{AB}$. Multiply by the fraction of collisions with enough energy, $e^{-E_a/RT}$, and you nearly have the rate.
+Collision theory gives a picture of where the [[Arrhenius equation|arrhenius-equation]] comes from. Treat molecules as hard spheres. A reaction can occur only when they collide, and the number of collisions per second per unit volume is the **[[collision frequency|collision-frequency]]**, $Z_{AB}$. Multiply by the fraction of collisions with enough energy, $e^{-E_a/RT}$, and you nearly have the rate.
 
 Nearly, because energy is not the only condition. The molecules must also hit the right way round. When bromomethane reacts with hydroxide ion to give methanol, the $\ce{OH-}$ must strike the carbon atom from the side opposite the bromine; a collision with the bromine end simply bounces off. A **probability (steric) factor**, $P$, allows for this.
 
 :::formula Rate from collision theory
 Rate $=P\,Z_{AB}\,e^{-E_a/RT}$
 
-An **effective collision** has both enough energy (at least the threshold energy) and the proper orientation.
+An **[[effective collision|effective-collision]]** has both enough energy (at least the threshold energy) and the proper orientation.
 :::
 
 So most collisions achieve nothing: they are too gentle, or the molecules are facing the wrong way. The theory's weakness is that it treats molecules as structureless spheres, which is why the factor $P$ has to be added by hand.
@@ -523,6 +585,13 @@ step: Molecules **collide**: the rate depends on how often, $Z_{AB}$.
 step: Only collisions with energy **at least the threshold energy** can react: the fraction $e^{-E_a/RT}$.
 step: They must also hit with the **proper orientation**: the factor $P$.
 step: Such an effective collision forms the **activated complex**, which falls apart into products.
+```
+
+```ng-explain
+id: why-most-collisions-fail
+prompt: In three lines, explain why only a tiny fraction of collisions between reactant molecules gives products, and what each of $Z_{AB}$, $e^{-E_a/RT}$ and $P$ in the collision-theory rate counts.
+lines: 3
+answer: Most collisions are either too gentle (energy below the threshold) or have the wrong orientation. $Z_{AB}$ counts all collisions per second per unit volume, $e^{-E_a/RT}$ the fraction with enough energy, and $P$ the fraction of those that are correctly oriented.
 ```
 
 **In one breath:** Molecules must collide with enough energy *and* the right orientation; rate $=PZ_{AB}e^{-E_a/RT}$ counts only those effective collisions.
