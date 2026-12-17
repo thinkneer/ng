@@ -1,8 +1,11 @@
 // Library: English and Hindi shelves (Class 9–12 and Beyond school), writers with bios, and the full text of free works.
 // Routes: #/library · #/library/book/<id> · #/library/writer/<id> · #/library/read/<id> (full-screen reader)
+//         #/library/cards/<id> (the book's card deck) · #/library/timeline/<id> (the book's timeline)
+// Collector's books (admin request, 17 Dec 2026): a work's `companion` says which extras sit in content/library/<id>/:
+// breaths.json (our In one breath notes, shown in the reader after the sections they follow), cards.json, timeline.json.
 // Data: data/library.json (CLAUDE.md §4g). A work's full text lives in its chapter (chapter.json → full_text) or in
 // content/library/<id>/fulltext.md. Copyright is worked out here from the years, so a work frees itself on 1 January.
-import { html, raw, esc, icon, largeTitle, emptyState, ensureCss } from '../ui.js';
+import { html, raw, esc, icon, largeTitle, emptyState, ensureCss, paperBox } from '../ui.js';
 import { store } from '../store.js';
 import { rights as sharedRights } from '../library-rights.js';
 
@@ -14,8 +17,8 @@ const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).th
 }).catch((e) => { LIB = null; throw e; }));
 
 const T = {
-  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning' },
-  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें' },
+  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning', cards: 'Cards', timeline: 'Timeline', breath: 'In one breath', ours: 'our note', paper: 'Answer on paper' },
+  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें', cards: 'कार्ड', timeline: 'समय-रेखा', breath: 'एक साँस में', ours: 'हमारी टिप्पणी', paper: 'काग़ज़ पर उत्तर दीजिए' },
 };
 const KIND = {
   en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', science: 'Science', philosophy: 'Philosophy', mathematics: 'Mathematics', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
@@ -79,6 +82,8 @@ export async function library(route) {
   if (kind === 'book' && id) return bookPage(lib, id);
   if (kind === 'writer' && id) return writerPage(lib, id);
   if (kind === 'read' && id) return readPage(lib, id);
+  if (kind === 'cards' && id) return bookCards(lib, id);
+  if (kind === 'timeline' && id) return bookTimeline(lib, id);
   return shelves(lib, route.sub === 'hi' || route.sub === 'en' ? route.sub : null);
 }
 
@@ -127,6 +132,8 @@ function bookPage(lib, id) {
   const actions = [
     hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${t.read}</a>` : '',
     readOnButtons(w, lib),
+    w.companion?.cards ? `<a class="btn btn--secondary" href="#/library/cards/${w.id}">${icon('cards')} ${t.cards}</a>` : '',
+    w.companion?.timeline ? `<a class="btn btn--secondary" href="#/library/timeline/${w.id}">${icon('clock')} ${t.timeline}</a>` : '',
     w.chapter ? `<a class="btn btn--secondary" href="${w.chapter}">${icon('note')} ${t.notes}</a>` : '',
   ].join('');
   const famous = w.lines ? `<section class="lb-lines" aria-label="${t.lines}"><h2 class="t-title3 mt-6 mb-3">${t.lines}</h2>${w.lines.map((q) => quote(q, w, lib)).join('')}</section>` : '';
@@ -195,5 +202,35 @@ async function readPage(lib, id) {
   if (w.chapter && !w.full_text) { location.replace(`${w.chapter}/text`); return { title: w.title, html: '' }; }
   const base = `content/library/${w.id}`;
   const { reader } = await import('./reader.js');
-  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
+  const breaths = w.companion?.breaths ? () => fetch(`${base}/breaths.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
+  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, breathWords: T[w.lang], load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
+}
+
+/** The book's card deck (content/library/<id>/cards.json, same schema as a chapter's cards). */
+async function bookCards(lib, id) {
+  const w = lib.workById.get(id);
+  const back = `#/library/book/${id}`;
+  const { deck } = await import('./cards.js');
+  const list = w?.companion?.cards ? await fetch(`content/library/${id}/cards.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []) : [];
+  const colour = w ? colourOf(w, lib) : '34495E';
+  const cards = list.map((c) => ({ ...c, cid: c.id, uid: `library/${id}/card:${c.id}`, id: `library/${id}/card:${c.id}`, colour }));
+  return { ...deck({ title: w?.title || 'Cards', cards, back, colour, plain: true, empty: 'This book’s cards are being drawn' }), tab: 'library' };
+}
+
+/** The book's timeline (content/library/<id>/timeline.json, same schema as a subject's big ideas timeline). */
+async function bookTimeline(lib, id) {
+  const w = lib.workById.get(id);
+  const back = `#/library/book/${id}`;
+  const tl = w?.companion?.timeline ? await fetch(`content/library/${id}/timeline.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
+  const colour = w ? colourOf(w, lib) : '34495E';
+  const { timelineList } = await import('./extras.js');
+  return {
+    title: `${w?.title || 'Book'} · ${T[w?.lang || 'en'].timeline}`, back, backLabel: w?.title || 'Library', unitColour: colour,
+    html: html`<div style="--unit:#${colour}"${w?.lang === 'hi' ? raw(' lang="hi"') : ''}>
+      <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(tl?.title || T[w?.lang || 'en'].timeline)}</h1>
+      ${tl?.intro ? raw(`<p class="t-2 t-subhead mb-4">${esc(tl.intro)}</p>`) : ''}
+      ${tl ? raw(timelineList(tl.events, { colour, picBase: `content/library/${id}` })) : emptyState({ icon: 'clock', title: 'No timeline yet' })}
+      ${tl?.paper ? raw(paperBox(tl.paper, { cls: 'mt-6', label: w?.lang === 'hi' ? 'काग़ज़ पर करके देखिए' : 'Try this on paper' })) : ''}
+    </div>`,
+  };
 }

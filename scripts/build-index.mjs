@@ -124,6 +124,39 @@ const libraryChecks = [];
           if (!w.text) err(path, `work ${w.id}: has a full text, so set "text": true`);
         } else if (w.text && !w.chapter) err(path, `work ${w.id}: "text": true but content/library/${w.id}/fulltext.md is missing`);
         if (w.chapter) libraryChecks.push({ path, w });
+        // Collector's books (17 Dec 2026): companion files beside the full text
+        if (w.companion) {
+          const dir = join(ROOT, 'content', 'library', w.id);
+          const need = (k, f) => { if (w.companion[k] && !existsSync(join(dir, f))) err(path, `work ${w.id}: companion.${k} is set but content/library/${w.id}/${f} is missing`); else if (!w.companion[k] && existsSync(join(dir, f))) warn(path, `work ${w.id}: ${f} exists; set companion.${k}: true to show it`); };
+          need('cards', 'cards.json'); need('timeline', 'timeline.json'); need('breaths', 'breaths.json');
+          if (w.companion.cards && existsSync(join(dir, 'cards.json'))) { const c = readJSON(join(dir, 'cards.json')); if (validate('cards', join(dir, 'cards.json'), c)) checkCards(join(dir, 'cards.json'), c, '', 'library'); }
+          if (w.companion.timeline && existsSync(join(dir, 'timeline.json'))) {
+            const tp = join(dir, 'timeline.json'), tl = readJSON(tp);
+            if (tl && validate('timeline', tp, tl)) tl.events.forEach((e, i) => {
+              if (e.chapter) err(tp, `events[${i}]: a Library timeline links with "further", not "chapter"`);
+              if (i && e.year < tl.events[i - 1].year) err(tp, `events[${i}] (${e.who}): years must run in order`);
+              if (e.further && !/^(https:\/\/|#\/)/.test(e.further.url)) err(tp, `events[${i}]: further.url must be https://… or an app route #/…`);
+              if (e.further && /github/i.test(e.further.url)) err(tp, `events[${i}]: no GitHub links`);
+              if (e.image) { const imf = join(dir, e.image.file); if (!existsSync(imf)) err(tp, `events[${i}]: image ${e.image.file} not found`); else if (statSync(imf).size > 120 * 1024) err(tp, `events[${i}]: image ${e.image.file} is over 120 KB`); }
+            });
+          }
+          if (w.companion.breaths && existsSync(join(dir, 'breaths.json')) && existsSync(ft)) {
+            const bp = join(dir, 'breaths.json'), b = readJSON(bp);
+            const heads = new Set([...readFileSync(ft, 'utf8').matchAll(/^#{2,3} (.+)$/gm)].map((m) => m[1].replace(/\s+/g, ' ').trim().toLowerCase()));
+            if (b?.paper !== undefined && (typeof b.paper !== 'string' || b.paper.length > 400)) err(bp, '"paper" is one question to answer on paper (≤ 400 characters)');
+            if (Object.keys(b || {}).some((k) => !['notes', 'paper'].includes(k))) err(bp, 'only "notes" and "paper"');
+            if (!Array.isArray(b?.notes) || !b.notes.length) err(bp, 'needs { "notes": [{ "after": "<heading>", "text": "…" }] }');
+            else b.notes.forEach((n, i) => {
+              if (typeof n.after !== 'string' || typeof n.text !== 'string' || Object.keys(n).some((k) => !['after', 'text'].includes(k))) err(bp, `notes[${i}]: only "after" and "text" (strings)`);
+              else {
+                if (!heads.has(n.after.replace(/\s+/g, ' ').trim().toLowerCase())) err(bp, `notes[${i}]: no heading "${n.after}" in fulltext.md`);
+                const words = (n.text.match(/\S+/g) || []).length;
+                if (words > 70) warn(bp, `notes[${i}] (${n.after}): ${words} words; In one breath is two lines (aim ≤ 60)`);
+                if (/\[\[|\]\(|<|https?:/.test(n.text)) err(bp, `notes[${i}]: plain text only (*italics* allowed)`);
+              }
+            });
+          }
+        }
         if (w.lines) {
           const free = libraryRights(w, authors).free, lim = QUOTE_LIMITS[free ? 'free' : 'protected'];
           const what = free ? 'a free work' : 'a work in copyright';
@@ -523,7 +556,7 @@ function checkFullText(path, chDir, meta) {
   }
   if (meta.plate) { if (!listed.has(meta.plate)) err(path, `full_text.plate ${meta.plate} must be one of full_text.images`); else if (!existsSync(join(chDir, meta.plate))) err(path, `plate ${meta.plate} not found`); listed.delete(meta.plate); }
   for (const f of listed.keys()) warn(path, `full_text.images lists ${f} but fulltext.md does not show it`);
-  if (!(meta.images || []).length) warn(path, 'full text without pictures: add an opening plate and 1–3 public-domain paintings (CLAUDE.md §4f)');
+  if (!(meta.images || []).length && !/<figure class="ink[" ]/.test(src)) warn(path, 'full text without pictures: add an opening plate and 1–3 public-domain paintings (CLAUDE.md §4f)');
   if (!meta.about) warn(path, 'full text without "about" (About this poem, in our own words)');
   return (src.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length;
 }

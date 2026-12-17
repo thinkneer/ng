@@ -346,3 +346,21 @@
 .bk-img + .bk-cap { margin-top: calc(-1 * var(--s-3)); }
 .bk-cap { margin: 0 0 var(--s-5); font-family: var(--font-sans); font-size: 0.82em; line-height: 1.4; color: var(--ink-2, var(--ink)); text-align: center; font-style: italic; }
 .bk-img--tab .bk-img__ph { max-width: 40rem; }
+
+/* Our "In one breath" notes inside a Library book (collector's books, 17 Dec 2026): set apart from the writer's text,
+   in the reader's sans face, with a thin unit-coloured rule, so the original stays the original. Aa → Hide removes them. */
+.ft-breath { margin: var(--s-5) 0 var(--s-6); padding: var(--s-2) 0 var(--s-2) var(--s-4); border-left: 2px solid var(--unit, var(--accent)); font-family: var(--font-sans); font-size: .86em; line-height: 1.5; color: var(--ink-2); }
+.ft-breath p { margin: 0; text-indent: 0; }
+.ft-breath p + p { margin-top: var(--s-1); }
+.ft-breath__k { font-size: .78em; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--unit, var(--accent)); margin-bottom: var(--s-1) !important; }
+.ft-breath__k span { font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-2); opacity: .8; }
+.ft-breath .ce-dc { all: unset; }
+.rd[data-breaths="off"] .ft-breath { display: none; }
+@media print { .ft-breath { break-inside: avoid; } }
+/* Ink plates (collector's pieces): our own fine line drawings in the unit colour with one gold accent */
+.rd--text figure.ink { margin: var(--s-6) auto; max-width: 30rem; text-align: center; color: var(--ink); }
+.rd--text figure.ink svg { width: 100%; height: auto; display: block; }
+.rd--text figure.ink svg .u { stroke: var(--unit, var(--accent)); }
+.rd--text figure.ink svg .uf { fill: var(--unit, var(--accent)); }
+.rd--text figure.ink figcaption { font: italic 0.72rem/1.4 var(--font-sans); color: var(--ink-2); margin-top: var(--s-2); }
+.ft-paper { margin: var(--s-8) 0 var(--s-4); font-family: var(--font-sans); }

@@ -2,7 +2,7 @@
 // Route: #/<class>/<stream>/<subject>/<chapter>/read
 // Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
-import { html, raw, icon, esc, emptyState, haptic, openSheet } from '../ui.js';
+import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox } from '../ui.js';
 import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 
@@ -106,6 +106,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           const n = await renderMarkdown(notes, { unitColour: unit.colour, ctx: { key: K, base }, imgBase: text ? (lib ? lib.artBase : `${sub.path}/${ch.id}`) : null });
           // pictures in fulltext.md are written art/<file>; they live in the chapter folder
           if (text) { const ab = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/art/`; n.querySelectorAll('img').forEach((img) => { if (!(img.getAttribute('src') || '').startsWith(ab)) img.remove(); }); }
+          if (lib?.breaths) await addBreaths(n, await lib.breaths(), lib.breathWords || {}, rd);
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
@@ -219,7 +220,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         const s = openSheet({ title: 'Read as', content: `<div class="list">${Object.entries(VIEWS).map(([k, v]) => `<button class="list__item has-leading" type="button" data-view="${k}"${k === sw.current ? ' aria-current="true"' : ''}><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon(v.icon)}</span><span class="list__body"><span class="list__title">${v.label}</span><span class="list__sub">${v.sub}</span></span>${k === sw.current ? `<span class="list__trailing">${icon('check')}</span>` : ''}</button>`).join('')}</div>` });
         s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-view]'); if (!b) return; s.close(); if (b.dataset.view !== sw.current) location.hash = sw.views[b.dataset.view](cur); });
       });
-      el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()) }));
+      el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()), breaths: !!rd.querySelector('.ft-breath') }));
 
       // ----- full screen (immersive): browser full screen where allowed, screen kept awake where allowed -----
       const exitBtn = el.querySelector('[data-exit]'), fullBtn = el.querySelector('[data-full]');
@@ -346,8 +347,32 @@ function dropCaps(root) {
   }
 }
 
+// Our "In one breath" notes inside a Library book (content/library/<id>/breaths.json: { notes: [{ after, text }] }).
+// Each note goes at the end of the section whose heading reads `after`, set apart from the original text, so nobody
+// takes our words for the writer's. Aa → "Our notes" hides them for a pure reading.
+async function addBreaths(root, data, words, rd) {
+  const notes = data?.notes || [];
+  if (!notes.length && !data?.paper) return;
+  const heads = [...root.querySelectorAll(':scope > h2, :scope > h3')];
+  const norm = (x) => x.replace(/\s+/g, ' ').trim().toLowerCase();
+  for (const b of notes) {
+    const h = heads.find((x) => norm(x.textContent) === norm(b.after));
+    if (!h) continue;
+    const level = Number(h.tagName[1]);
+    let end = h.nextElementSibling;
+    while (end && !(/^H[23]$/.test(end.tagName) && Number(end.tagName[1]) <= level)) end = end.nextElementSibling;
+    const box = document.createElement('aside');
+    box.className = 'ft-breath';
+    box.innerHTML = `<p class="ft-breath__k">${esc(words.breath || 'In one breath')} <span>· ${esc(words.ours || 'our note')}</span></p><p>${esc(b.text).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`;
+    root.insertBefore(box, end);
+  }
+  rd.dataset.breaths = prefs().breaths === 'off' ? 'off' : 'on';
+  // One question to answer on paper closes a piece (collector's pieces, 17 Dec 2026)
+  if (data.paper) root.insertAdjacentHTML('beforeend', paperBox(data.paper, { label: words.paper || 'Try this on paper', cls: 'ft-paper' }));
+}
+
 /* ---------- Aa sheet: size · font · paper · layout ---------- */
-function openAa({ rd, relayout }) {
+function openAa({ rd, relayout, breaths = false }) {
   const p = prefs();
   const seg = (name, opts, cur) => `<div class="segmented" style="position:static" role="group" data-seg="${name}">${opts.map(([v, l]) => `<button class="segmented__btn" type="button" data-v="${v}" aria-selected="${v === cur}">${l}</button>`).join('')}</div>`;
   const s = openSheet({
@@ -358,6 +383,7 @@ function openAa({ rd, relayout }) {
       <p class="list__header" style="padding-left:0">Page</p>
       <div class="rd__papers" data-seg="paper">${PAPERS.map(([v, l]) => `<button class="rd__paper" type="button" data-v="${v}" aria-pressed="${v === p.paper}"><span class="rd__sw rd__sw--${v}">Aa</span>${l}</button>`).join('')}</div>
       <p class="list__header" style="padding-left:0">Layout</p>${seg('mode', [['scroll', 'Scroll'], ['pages', 'Pages']], p.mode)}
+      ${breaths ? `<p class="list__header" style="padding-left:0">Our In one breath notes</p>${seg('breaths', [['on', 'Show'], ['off', 'Hide']], p.breaths === 'off' ? 'off' : 'on')}` : ''}
       <p class="t-footnote t-3 mt-4">Auto follows the app's light / dark setting. Pages: swipe or tap the edges to turn; ← → on a keyboard.</p>`,
   });
   const save = (patch) => { store.set('reader', { ...prefs(), ...patch }); };
@@ -370,7 +396,7 @@ function openAa({ rd, relayout }) {
     const name = b.closest('[data-seg]').dataset.seg, v = b.dataset.v;
     save({ [name]: v }); haptic();
     b.closest('[data-seg]').querySelectorAll('[data-v]').forEach((x) => { x.setAttribute(name === 'paper' ? 'aria-pressed' : 'aria-selected', String(x === b)); });
-    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); }
+    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); } else if (name === 'breaths') { rd.dataset.breaths = v; relayout(); }
   });
 }
 

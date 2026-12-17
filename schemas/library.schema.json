@@ -54,6 +54,8 @@
           "chapter": { "type": "string", "pattern": "^#/", "description": "route of the chapter notes on this site" },
           "note": { "type": "string", "maxLength": 240 },
           "intro": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "string", "maxLength": 600 }, "description": "Collector's intro (17 Dec 2026): 2–4 short paragraphs in our own words on why the book is worth owning; *italics* only" },
+          "companion": { "type": "object", "additionalProperties": false, "description": "Collector's books (17 Dec 2026): extras in content/library/<id>/",
+            "properties": { "cards": { "type": "boolean" }, "timeline": { "type": "boolean" }, "breaths": { "type": "boolean" } } },
           "text": { "type": "boolean", "description": "true when content/library/<id>/fulltext.md exists (or the chapter has a full text)" },
           "full_text": { "type": "object", "description": "same shape as chapter.json full_text, for texts in content/library/<id>/" },
           "read_on": {
