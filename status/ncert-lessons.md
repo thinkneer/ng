@@ -124,6 +124,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 17 Dec · Class 12 English poem-04 (A Roadside Stand, lefl114): the worst slip was *glance vs stop*: the stanza 1 drivers only glance aside at the ugly signs; the cars that stop (stanza 3) turn round, ask the way or want gas. A wrong 'reason' spread to 10 places (notes, mnemonic, 5 questions, Must know, formulas, cards): grep every file for the slip's key word before ticking.
+- Old notes merge separate images into one (flower of cities + the films' promise): list each image with its line position from the PDF and keep them apart.
+- Check form claims against the book's *Notice* box: 'single stanza, blank verse' was wrong for a rhymed poem in stanzas.
+- Rewriting notes in stanza order made the extract cases easy: one case per stanza, parts in line order.
+- Frost (published 1936) is still in US copyright: describe passages in our words and quote only short phrases, unlike Keats.
 - 16 Dec · Class 12 English poem-03 (A Thing of Beauty): Flamingo poems are lefl111 … lefl115 (poem-0N = lefl11N, so poem-03 = lefl113); prose ends at lefl108. ncert.nic.in refused TLS this run, but Drive's `read_file_content` gives a short poem's text cheaply (no base64 download needed).
 - Poetry extract cases are 6 × 1 (SQP Q7): split one passage into meaning, image, device, option, link-to-whole parts; build each part list so the tip lines double as the checklist.
 - The poem's own glossary (rills, brake) and its *Notice* box (balance, rhyme, line length) are where old notes slip and where good MCQs and 2-markers come from.

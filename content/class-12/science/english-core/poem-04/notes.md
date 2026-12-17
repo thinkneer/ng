@@ -1,84 +1,135 @@
 # A Roadside Stand — Robert Frost
 
-Text: NCERT *Flamingo*, Poem 4 ([ncert.nic.in](https://ncert.nic.in/textbook.php)). Robert Frost (1874–1963), America's great poet of rural New England, here turns angry. The poem is about a small farm stall on a highway and the city traffic that speeds past it, and underneath that about the **gap between rural poverty and urban wealth**, the **false promises** made to the poor, and the poet's own **pity** — which, in the last lines, he turns on himself.
+Text: NCERT *Flamingo*, Poem 4 ([ncert.nic.in](https://ncert.nic.in/textbook.php)). Robert Frost (1874–1963), the American poet of farms and New England landscapes, usually writes quietly; here he is angry. On the surface the poem is about a small farm stall on a highway and the city traffic that speeds past it. Underneath it is about the **gap between rural poverty and city wealth**, the **false help** offered to the poor, and the poet's own **pity**, which in the last lines he turns on himself. The book's own note says Frost shows these lives with pitiless clarity and deep sympathy: keep both words in mind as you read.
+
+:::tip You need from earlier
+- **Frost's short poems** (Class 10 *Dust of Snow*, *Fire and Ice*): a small everyday scene that opens into a big idea.
+- **Personification and metaphor** (Class 9–10 poems): giving a thing a human quality; a comparison without 'like'.
+- **Irony** (Class 12 *Lost Spring*, *The Rattrap*): the result is the opposite of what was expected.
+- **Extract questions** (Poem 1 and Poem 3): answer from the lines, one point a part.
+:::
 
 ## The shed by the highway
 
-A farm family has built a **little new shed** at the edge of their house, right beside the road, where the **traffic** flows past. They do not ask for charity — Frost is clear that it is not bread they beg — but for a little **city money**, the cash that flows through the cities and keeps them alive, so that the farmers too might feel a share of the **flower of cities** that the newspapers and films promise is the good life. They offer **wild berries in wooden quarts** and **crook-necked golden squash with silver warts**, and even the beauty of the mountain scene — honest country goods, priced for passers-by.
+A farm family has put a **little new shed** in front of its little old house, right at the edge of the road where the traffic speeds. The stand, Frost says, [[pled|plead]] almost too [[pathetically|pathetic]]. Then he corrects himself: it would not be fair to say it begged for a [[dole]] of bread. What it wants is **some of the city money**, the cash whose flow keeps the cities in bloom (*the flower of cities*) and stops them from withering.
 
-**In one breath:** poor farmers build a roadside stall hoping the city traffic will stop and spend a little of its money on their berries and squash.
+So the farmers are not beggars; they are sellers. Their signs offer wild berries in wooden [[quarts|quart]], crook-necked golden squash with silver warts, and even a *beauty rest* amid the mountain view (most readers take it as a rest stop with a fine scene to look at). Honest country goods, priced for passers-by.
+
+:::tip Not charity
+The first stanza draws the line itself: not a dole of bread but a share of city money. Write "trade, not charity" in every answer about the stand.
+:::
+
+```ng-explain
+id: explain-not-bread
+prompt: In three lines, explain why Frost corrects himself and says the stand is not asking for bread.
+lines: 3
+```
+
+**In one breath:** a poor farm family builds a stall by the highway, hoping to earn a little of the money that keeps the cities blooming; they want trade, not charity.
 
 ## The polished traffic passes
 
-The **polished traffic** — the shiny cars of the well-off — **passes with a mind ahead**, intent on its destination. If a car does stop, it is almost never to buy. The drivers stop to **complain**: the stand's crude signs with their letters **N and S turned wrong** spoil the landscape; the painted shed is an eyesore against the beautiful mountain background. Or they stop to **ask the way**, or to **turn the car around** in the yard, or to ask for a **gallon of gas** that the farmers do not sell. Each stop raises hope and leaves nothing.
+The cars are **polished**: shiny, expensive, owned by the well-off. They pass *with a mind ahead*, thinking only of where they are going. If a driver glances aside for a moment, it is only to feel **out of sorts**, annoyed that the landscape is [[marred|mar]] by the [[artless]] paint of the signs, on which the letters **N and S are turned the wrong way**. The farmers' own sign answers back, a little crossly: you have the money; if you want to be mean, keep it and go along.
 
-:::tip Why the cars stop
-A favourite 2-mark question. Four reasons, none of them buying: to complain about the signs/the shed spoiling the view; to ask the way; to use the yard to turn round; to ask for a gallon of gas.
-:::
-
-Frost calls the hope of the farmers a **childish longing** — not to mock it but to show how innocent and unrealistic it is: they wait all day for the sound of a car slowing, the squeal of brakes, the sight of a hand stretched out with money.
-
-```ng-mnemonic
-id: rs-why-stop
-title: Why the cars stop
-trick: **C-A-T-G**: Complain, Ask the way, Turn, Gas
-meaning: Complain about signs with N and S wrong and a shed spoiling the view · ask the way · use the yard to turn · ask for a gallon of gas. Never to buy.
-prompt: For what four reasons do cars stop at the roadside stand?
-```
+Frost then says what really hurts. It is not the damage to the scenery; it is the **trusting sorrow** of what the farmers leave unsaid. They want city money to feel in their hands, to see if it will make their lives *expand*, and to give them the life that the films promise, a life the party in power, they hear, is keeping from them. The plea is simple and trusting, and nobody hears it.
 
 ```ng-compare
 id: farmers-vs-traffic
 title: The farmers and the traffic
 cols: The farmers | The polished traffic
 row: Want | a little city money, fair trade | to get where it is going
-row: Offer | berries, squash, the mountain view | complaints, questions, demands
+row: Offer | berries, squash, a rest with a view | irritation, questions, demands
 row: Feeling | childish longing, sadness at the window | indifference, a mind ahead
 row: Frost's tone | sympathy | satire
 ```
 
-**In one breath:** the shiny traffic speeds past, stopping only to complain, ask directions, turn round or beg petrol — never to buy; the farmers' hope is childish and heartbreaking.
+:::tip The glance is not a stop
+In this stanza the drivers do not stop to complain: they glance aside and feel annoyed at the ugly signs. The cars that actually stop come later, at the window.
+:::
+
+```ng-explain
+id: explain-trusting-sorrow
+prompt: In three lines, say what the farmers' 'trusting sorrow' is and why it hurts the poet more than the spoiled view.
+lines: 3
+```
+
+**In one breath:** the rich traffic speeds past, annoyed only by the misspelled signs; what pains Frost is the farmers' unspoken, trusting wish for city money and the better life the films promise.
 
 ## The greedy good-doers
 
-The poem's bitterest stanza is about those who claim to help. The news is that these **pitiful kin** (the poor rural folk) are to be **bought out** and **relocated** in villages **next to the theatre and the store**, where they need not think for themselves. Frost calls these helpers **greedy good-doers** and **beneficent beasts of prey** — oxymorons that say the do-gooders are predators in disguise. They **swarm** over the lives of the poor, **enforcing benefits** that are **calculated** to **soothe them out of their wits**; they teach them to **sleep all day** and destroy their natural **sleep at night**, the ancient way of life.
+The second stanza is the bitterest. The news is that these pitiful [[kin]] are to be **bought out** and, as if by mercy, gathered in to live in villages **next to the theatre and the store**, where they won't have to think for themselves any more. Frost calls the planners **greedy good-doers** and **[[beneficent]] beasts of prey**. Both are [[oxymorons|oxymoron]]: a kind word joined to a cruel one, to show [[philanthropy]] that is really hunting.
 
-Frost's target is a kind of government or corporate "development" that uproots people from the land and their independence, makes them dependent consumers, and profits from them while pretending to be charity.
+They [[swarm]] over the lives of the poor like insects, *enforcing benefits*: help that cannot be refused. The benefits are calculated to [[soothe]] the farmers out of their wits, to keep them quiet and dependent. The last image is precise: taught new habits, they sleep all day and lose their old way of sleeping at night. A farmer's natural rhythm of work by day and rest by night is broken.
+
+Frost's target is a kind of development, by government or business, that moves people off their land ([[relocates|relocate]] them), takes away their independence and calls it charity.
 
 :::tip Explain the oxymorons
-"Greedy good-doers" and "beneficent beasts of prey" are **oxymorons**: two contradictory words joined. Say what each half means — *good-doers / beneficent* (appearing kind) versus *greedy / beasts of prey* (actually exploiting) — and that Frost uses them to expose false philanthropy.
+Say what each half means: *good-doers / beneficent* (seeming kind) versus *greedy / beasts of prey* (really exploiting). Then name the purpose: to expose false help.
 :::
 
 ```ng-mnemonic
 id: rs-oxymorons
 title: The two oxymorons
 trick: **Greedy Good-doers, Beneficent Beasts**
-meaning: Kind-sounding words joined to predatory ones: helpers who exploit. They relocate the poor near the theatre and store and soothe them out of their wits.
-prompt: Name the two oxymorons Frost uses for false philanthropists.
+meaning: Kind-sounding words joined to predatory ones: helpers who exploit. They move the poor near the theatre and store and soothe them out of their wits.
+prompt: Name the two oxymorons Frost uses for false helpers.
 ```
 
-**In one breath:** the so-called helpers who want to relocate the farmers to planned villages are greedy good-doers, predators who rob the poor of their independence in the name of benefit.
+```ng-explain
+id: explain-sleep-all-day
+prompt: In three lines, explain what is lost when the farmers are taught to 'sleep all day'.
+lines: 3
+```
 
-## The poet's pain
+**In one breath:** planners who would buy out the farmers and move them near the theatre and store are greedy good-doers, predators who take away independence in the name of help.
 
-Frost admits that he can hardly bear the thought of the farmers' **childish longing in vain**: the open window waiting all day for a car to slow, the sadness that **lurks** near the open window, the hope that dies every time a car passes. He describes the rare car that does stop — only to ask for gas — and the farmers' angry retort that they do not sell it.
+## The open window
 
-Then comes the double-edged ending. The poet says he cannot bear their pain; at times he thinks the kindest thing would be to **put them out of their pain at one stroke** — a terrible thought. But then he **turns it on himself**: if he, in his own city comfort, were ever in such pain, would he not also want someone to end it? The reversal is a confession — pity for the poor is easy; sharing their place is not. The poem ends on this uneasy honesty rather than a solution.
+In the third stanza the poet speaks for himself. He can hardly bear the thought of so much **childish longing in vain**: the sadness that [[lurks|lurk]] near the open window, waiting all day in almost open prayer for the **squeal of brakes**, for just one of the thousand **selfish cars** to stop and ask what a farmer's prices are. *Childish* is not a sneer: the hope is innocent and trusting, like a child's, and it is *in vain* because it is never met.
+
+Then come the cars that do stop. One stops only to plough up the grass while it backs and turns round in the yard. Another asks the way. Another asks if they can sell it a gallon of gas, and the reply is cross: they have none, can't it see? Not one stops to buy.
+
+```ng-mnemonic
+id: rs-why-stop
+title: Why the cars stop
+trick: **TAG**: Turn, Ask the way, Gas
+meaning: One car uses the yard to Turn round (ploughing up the grass), one Asks the way, one wants Gas. None stops to buy.
+prompt: For what three reasons do cars stop at the roadside stand?
+```
+
+:::tip Selfish cars
+*Selfish cars* is a [[transferred epithet|transferred-epithet]]: the selfishness belongs to the drivers, but the adjective is given to the cars.
+:::
+
+```ng-explain
+id: explain-childish-longing
+prompt: In three lines, explain what the 'childish longing' is and why it is 'in vain'.
+lines: 3
+```
+
+**In one breath:** the window waits all day for a car to stop and buy; the only cars that stop want to turn round, ask the way or get petrol.
+
+## The poet's turn
+
+The closing lines give the voice of the country one more complaint: in country money, at the country scale of gain, the **[[requisite]] lift of spirit** has never been found. Farm earnings are too small ever to lift the heart.
+
+Frost then confesses a dark thought. He cannot help admitting what a relief it would be to put these people **at one stroke out of their pain**, to end the [[plight]] all at once. But *next day*, when he comes back into the [[sane]], he wonders how he would like it if someone came to him and offered to put *him* gently out of *his* pain. The reversal is the poem's honesty: pity from a distance can turn into the same arrogance as the good-doers', deciding for others what is good for them.
 
 :::tip The ending is not a death wish
-Students misread the last lines as Frost wanting the farmers dead. The point is ironic self-criticism: the poet catches himself thinking a cruel "merciful" thought and recognises that he would resent such mercy if it were aimed at him. Say "irony" and "self-reflection".
+Students misread the last lines as Frost wanting the farmers dead. The point is ironic self-criticism: in a weak moment he thinks a cruel 'merciful' thought, and once sane again he sees he would resent such mercy aimed at himself. Say "irony" and "self-reflection".
 :::
 
 ```ng-steps
 id: roadside-stand-movement
 title: The poem's movement
 svg:
-<svg viewBox="0 0 320 200" role="img" aria-label="The poem's movement" fill="none" stroke="currentColor" stroke-width="1.5" font-size="10"><path d="M30,90 H290" stroke-width="1"/><g data-step="1"><circle cx="30.0" cy="90" r="12"/><text x="30.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">1</text><text x="30.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">The shed</text></g><g data-step="2"><circle cx="82.0" cy="90" r="12"/><text x="82.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">2</text><text x="82.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Traffic passes</text></g><g data-step="3"><circle cx="134.0" cy="90" r="12"/><text x="134.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">3</text><text x="134.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Why they stop</text></g><g data-step="4"><circle cx="186.0" cy="90" r="12"/><text x="186.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">4</text><text x="186.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Childish longing</text></g><g data-step="5"><circle cx="238.0" cy="90" r="12"/><text x="238.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">5</text><text x="238.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Good-doers</text></g><g data-step="6"><circle cx="290.0" cy="90" r="12" stroke="#E0B400"/><text x="290.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">6</text><text x="290.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Poet's pain</text></g></svg>
-step: Farmers build a stand; not bread, but city money.
-step: Polished cars, a mind ahead.
-step: Signs, the way, turning round, a gallon of gas — never to buy.
-step: The open window waits all day.
-step: Relocation near theatre and store; soothed out of their wits.
-step: End their pain at one stroke? — would he accept it for himself?
+<svg viewBox="0 0 320 200" role="img" aria-label="The poem's movement" fill="none" stroke="currentColor" stroke-width="1.5" font-size="10"><path d="M30,90 H290" stroke-width="1"/><g data-step="1"><circle cx="30.0" cy="90" r="12"/><text x="30.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">1</text><text x="30.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">The shed</text></g><g data-step="2"><circle cx="82.0" cy="90" r="12"/><text x="82.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">2</text><text x="82.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Traffic passes</text></g><g data-step="3"><circle cx="134.0" cy="90" r="12"/><text x="134.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">3</text><text x="134.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Good-doers</text></g><g data-step="4"><circle cx="186.0" cy="90" r="12"/><text x="186.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">4</text><text x="186.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Open window</text></g><g data-step="5"><circle cx="238.0" cy="90" r="12"/><text x="238.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">5</text><text x="238.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Three stops</text></g><g data-step="6"><circle cx="290.0" cy="90" r="12" stroke="#E0B400"/><text x="290.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">6</text><text x="290.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Poet's turn</text></g></svg>
+step: A little new shed by the highway asks for city money, not a dole of bread.
+step: Polished cars pass with a mind ahead; a glance only finds the signs ugly.
+step: The news: the poor are to be bought out and moved near the theatre and the store.
+step: The poet pictures the open window waiting all day for brakes to squeal.
+step: Three cars stop: one to turn round, one to ask the way, one for gas. None buys.
+step: He thinks of ending their pain at one stroke, then asks how he would like that offered to him.
 ```
 
 ```ng-explain
@@ -87,19 +138,20 @@ prompt: In three lines, explain the irony in the way the poem ends.
 lines: 3
 ```
 
-**In one breath:** Frost cannot bear the farmers' vain hope; for a moment he imagines ending their pain at a stroke, then checks himself — would he accept such mercy for his own pain?
+**In one breath:** Frost admits the wish to end the farmers' pain at a stroke, then, back in his right mind, asks how he would like such 'mercy' offered to him.
 
-## Poetic devices
+## Words and form
 
-- **Imagery:** the shed, the wooden quarts of berries, the golden squash with silver warts, the open window, the squeal of brakes.
-- **Alliteration:** repeated initial sounds run through the poem (the lines on the polished traffic, the greedy good-doers, the beneficent beasts — spot them in the text).
-- **Personification:** the traffic passes *with a mind ahead*; sadness *lurks* near the window.
-- **Transferred epithet:** the cars are called **selfish**, though it is the people in them who are selfish.
+- **[[imagery|Imagery]]:** the shed, berries in wooden quarts, golden squash with silver warts, the open window, the squeal of brakes.
+- **[[alliteration|Alliteration]]:** *greedy good-doers*, *beneficent beasts*; find two more in the opening lines.
+- **[[personification|Personification]]:** the traffic with *a mind ahead*; sadness that *lurks*.
+- **Transferred epithet:** *selfish cars*.
 - **Oxymoron:** *greedy good-doers*, *beneficent beasts of prey*.
-- **Metaphor:** the *flower of cities* (urban prosperity); *city money* (the cash economy).
-- **Irony:** help that hurts; the poet's "mercy" turned on himself.
-- **Tone:** sympathetic to the farmers, satirical towards the traffic and the do-gooders, self-questioning at the end.
-- **Form:** a long single stanza with irregular rhyme, conversational blank-verse rhythm.
+- **[[metaphor|Metaphor]]:** *the flower of cities* (city prosperity).
+- **[[irony|Irony]]:** help that harms; the poet's 'mercy' turned on himself.
+- **[[tone|Tone]]:** [[sympathy]] for the farmers, [[satire]] for the traffic and the good-doers, self-questioning at the end; the poet's real anger is at [[indifference]].
+
+**The book's *Notice* box.** The poem rhymes, but not in a fixed pattern. The opening lines keep one rhyme sound going for several lines, and later rhymes are spaced out and interlaced, so the [[rhyme scheme|rhyme-scheme]] bends to fit what Frost wants to say: thought leads, sound follows. The lines are long and talk-like. Each [[stanza]] break marks a shift: the stand and the passing traffic, then the news about the good-doers, then the poet's own feelings at the window and his final turn.
 
 ```ng-figure
 id: roadside-stand-images
@@ -122,20 +174,30 @@ cols: Device | Example
 row: Oxymoron | [[greedy good-doers; beneficent beasts of prey]]
 row: Transferred epithet | [[selfish cars]]
 row: Personification | [[traffic with a mind ahead; sadness that lurks]]
-row: Metaphor | flower of cities; city money
-row: Irony | help that hurts; the poet's mercy
+row: Metaphor | flower of cities
+row: Irony | [[help that harms; the poet's 'mercy']]
 ```
 
-**In one breath:** imagery, alliteration, personification, transferred epithet, oxymoron and irony carry Frost's anger and pity.
+**In one breath:** irregular rhyme, long talk-like lines and stanza turns carry the argument; oxymoron, transferred epithet, personification and irony carry Frost's anger and pity.
 
 ## Themes and the poet's message
 
-- **Rural–urban divide:** the poor who grow food and the rich who speed past them.
-- **Economic inequality and the lure of money:** the farmers' longing for a share of the cash that passes them.
-- **False philanthropy:** development that destroys independence; the greedy good-doers.
+- **Rural–urban divide:** the people who grow food and the people who speed past them.
+- **Inequality and the pull of money:** the farmers want a share of the cash that flows past, and the better life the films show.
+- **False help:** development that removes independence; the greedy good-doers.
 - **Indifference:** the polished traffic with its mind ahead.
-- **Empathy and its limits:** the poet's pain, and his honesty about the ease of pity.
+- **Empathy and its limits:** the poet's pain, and his honesty about how easily pity turns into deciding for others.
 
-Frost's message: the rural poor deserve a fair share of the nation's wealth and real respect, not the indifference of passing traffic or the calculated charity of those who would uproot them.
+The book asks you to discuss whether a country's well-being depends on villages and cities growing together. Frost's answer is in the poem: the rural poor need fair trade and respect, not a passing glance or a plan made for them without them.
 
-**In one breath:** a roadside stand becomes Frost's protest against indifference and false charity towards the rural poor — and a check on his own easy pity.
+:::tip Try this on paper
+Next time you pass a dhaba or a roadside stall, count how many travellers stop to buy and how many stop for something else. Write five lines comparing it with Frost's stand.
+:::
+
+```ng-explain
+id: explain-message
+prompt: In three lines, state the poem's message about how the city should treat the village.
+lines: 3
+```
+
+**In one breath:** a roadside stand becomes Frost's protest against indifference and false charity towards the rural poor, and a check on his own easy pity.

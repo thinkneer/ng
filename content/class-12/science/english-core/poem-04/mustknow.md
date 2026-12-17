@@ -5,7 +5,7 @@
 Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [marks · word limit]
 
 1. ★★★ Extract-based: the opening (shed, polished traffic, city money) or the greedy good-doers stanza. [6 × 1]
-2. ★★★ Why do the passing cars stop at the roadside stand? / What do the farmers hope for? [2 · 40–50]
+2. ★★★ Why do the passing cars stop at the roadside stand? / What is the farmers' plea? [2 · 40–50]
 3. ★★★ Who are the 'greedy good-doers' and 'beneficent beasts of prey'? Explain the oxymorons. [2 · 40–50]
 4. ★★ What is the 'childish longing' of the farmers? Why is it in vain? [2 · 40–50]
 5. ★★ What does the poet mean by 'city money' and 'the flower of cities'? [2 · 40–50]
@@ -15,27 +15,31 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Poet:** Robert Frost, American poet of rural New England.
+- **The poet:** Robert Frost, American poet of rural New England.
 - **The stand:** a little new shed built by farmers at the edge of the highway.
 - **What they sell:** wild berries in wooden quarts; crook-necked golden squash with silver warts.
-- **What they want:** not bread (charity) but a little city money — a share of the flower of cities.
-- **Flower of cities:** urban prosperity and the good life promised by films and papers.
+- **What they want:** not bread (charity) but a little city money.
+- **Flower of cities:** the cities' prosperity, kept blooming by the flow of money.
+- **Coming back into the sane:** the next day, in his right mind, the poet rejects his dark thought.
 - **Polished traffic:** shiny cars of the rich, passing with a mind ahead.
-- **Why cars stop:** to complain about signs (N and S turned wrong) and the shed spoiling the view; to ask the way; to turn the car round; to ask for a gallon of gas.
+- **Drivers' glance aside:** annoyed that the signs, N and S turned wrong, spoil the view.
+- **Why cars stop:** to turn round, to ask the way, to ask for gas.
+- **The farmers' plea:** city money to make life expand; the life the films promise.
 - **Childish longing:** the farmers' innocent, unrealistic hope that a car will stop and pay.
 - **Pitiful kin:** Frost's name for the poor rural folk.
 - **Greedy good-doers / beneficent beasts of prey:** oxymorons for false philanthropists who exploit while pretending to help.
 - **Their plan:** buy out the farmers, relocate them next to the theatre and store, make them dependent.
 - **Enforcing benefits:** calculated to soothe the poor out of their wits; teach them to sleep all day.
 - **Poet's pain:** cannot bear the open window waiting all day, the sadness that lurks.
-- **The ending:** poet imagines ending their pain at one stroke, then asks whether he would accept such 'mercy' for his own pain.
-- **Devices:** imagery, alliteration, personification (traffic with a mind ahead), transferred epithet (selfish cars), oxymoron, metaphor, irony.
-- **Themes:** rural–urban divide, inequality, false philanthropy, indifference, limits of pity.
+- **The ending:** wishing their pain ended at one stroke, he asks if he would accept such 'mercy'.
+- **Poetic devices:** imagery, alliteration, personification (traffic with a mind ahead), transferred epithet (selfish cars), oxymoron, metaphor, irony.
+- **Rhyme and form:** rhyme present but irregular; each stanza break marks a new idea.
+- **Main themes:** rural–urban divide, inequality, false philanthropy, indifference, limits of pity.
 
 ## Key formulas
 
 :::formula Why the cars stop — value points
-Complain about crude signs (N, S wrong) and the shed spoiling the view · ask the way · use the yard to turn round · ask for a gallon of gas · never to buy.
+Glance aside: annoyed at crude signs (N, S wrong) · stop to turn round in the yard · ask the way · ask for a gallon of gas · never to buy.
 :::
 
 :::formula Greedy good-doers — value points
@@ -80,7 +84,7 @@ The farmers do not beg; they sell and want fair trade with city money.
 :::
 
 :::tip The cars never buy
-List the four reasons they stop; buying is not one of them.
+They stop to turn, ask the way or want gas; buying is never one of them.
 :::
 
 :::tip Good-doers are the villains

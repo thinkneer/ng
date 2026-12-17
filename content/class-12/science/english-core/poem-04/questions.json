@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "device",
     "stem": "'Greedy good-doers' is an example of",
-    "options": ["simile", "oxymoron", "personification", "hyperbole"],
+    "options": [
+      "simile",
+      "oxymoron",
+      "personification",
+      "hyperbole"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** Two contradictory ideas — greed and doing good — are joined to expose false philanthropy."
+    "model_answer": "**(b)** *Greedy* and *good-doers* pull in opposite directions; joining them is an oxymoron that exposes false help.",
+    "hint": "Two words with opposite meanings placed side by side."
   },
   {
     "id": "eng-poem-04-q02",
@@ -22,13 +28,14 @@
     "topic": "plot",
     "stem": "Which of these is NOT a reason the cars stop at the roadside stand?",
     "options": [
-      "To complain about the badly painted signs",
+      "To turn round in the yard",
       "To ask the way",
       "To buy a basket of berries",
       "To ask for a gallon of gas"
     ],
     "answer": "C",
-    "model_answer": "**(c)** The cars never stop to buy; they complain, ask directions, turn round or want petrol."
+    "model_answer": "**(c)** One car turns round in the yard, one asks the way, one asks for gas; none stops to buy.",
+    "hint": "Recall the cars that stop near the open window: what did each want?"
   },
   {
     "id": "eng-poem-04-q03",
@@ -38,54 +45,90 @@
     "stars": 3,
     "label": "SQP-style",
     "topic": "extract-based",
-    "stem": "Read the opening lines of the poem, in which a little new shed stands at the edge of the road where the traffic passes, pleading not for bread but for some of the city money that flows through the cities, so that the farmers too might feel a share of the flower of cities; and in which the polished traffic passes with a mind ahead, or stops only to complain about the signs and the view. Answer the questions that follow.",
-    "hint": "Shed = roadside stand; not bread = not charity; city money, flower of cities = urban wealth; polished traffic = rich; mind ahead = personification; signs = N, S wrong.",
+    "stem": "Read the opening lines of the poem, in which a little new shed stands at the edge of the road where the traffic speeds, pleading not for a dole of bread but for some of the city money whose flow keeps the cities blooming; and in which the polished traffic passes with a mind ahead, or, glancing aside for a moment, is annoyed at the artless signs. Answer the questions that follow.",
+    "hint": "Shed = roadside stand; not bread = not charity; flower of cities = city prosperity; mind ahead = personification; signs with N and S turned wrong.",
     "parts": [
       {
         "id": "a",
         "stem": "Who built the shed and why?",
         "marks": 1,
-        "model_answer": "Poor farmers, to sell their produce to passing city traffic and earn a little money.",
-        "scheme": [{ "step": "Farmers; to sell produce / earn city money", "marks": 1 }]
+        "model_answer": "A poor farm family, to sell its produce to passing city traffic and earn a little city money.",
+        "scheme": [
+          {
+            "step": "Farmers; to sell produce / earn city money",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
-        "stem": "'Not bread' implies that the farmers (A) have plenty of food (B) are not begging for charity but want to trade (C) prefer cakes (D) sell only bread",
+        "stem": "'Not for a dole of bread' implies that the farmers (A) have plenty of food (B) are not begging for charity but want to trade (C) prefer cakes (D) sell only bread",
         "marks": 1,
-        "options": ["have plenty of food", "are not begging for charity but want to trade", "prefer cakes", "sell only bread"],
+        "options": [
+          "have plenty of food",
+          "are not begging for charity but want to trade",
+          "prefer cakes",
+          "sell only bread"
+        ],
         "answer": "B",
         "model_answer": "(B) They ask for fair trade, not alms.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "What is meant by 'the flower of cities'?",
         "marks": 1,
-        "model_answer": "The prosperity and good life of the cities that the poor want a share of.",
-        "scheme": [{ "step": "Urban prosperity / good life", "marks": 1 }]
+        "model_answer": "The cities' prosperity and good life, kept alive by the flow of money.",
+        "scheme": [
+          {
+            "step": "Urban prosperity / good life",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "Which device is used when the traffic is said to pass 'with a mind ahead'?",
         "marks": 1,
         "model_answer": "Personification (the traffic is given a mind, intent on its destination).",
-        "scheme": [{ "step": "Personification", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Personification",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
-        "stem": "What do the drivers complain about when they stop?",
+        "stem": "What annoys the drivers when they glance aside?",
         "marks": 1,
-        "model_answer": "The crude signs with letters painted wrong and the shed spoiling the beauty of the landscape.",
-        "scheme": [{ "step": "Signs / shed spoiling the view", "marks": 1 }]
+        "model_answer": "The artless signs, with N and S painted the wrong way, which they feel spoil the landscape.",
+        "scheme": [
+          {
+            "step": "Crude signs / N and S wrong / spoiled view",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What does 'polished' suggest about the traffic?",
         "marks": 1,
         "model_answer": "Shiny, expensive cars of the well-off — wealth and indifference.",
-        "scheme": [{ "step": "Wealth / sophistication / indifference of the rich", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Wealth / sophistication / indifference of the rich",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** A <u>poor farm family</u>, to <mark>sell produce and earn a little city money</mark>.\n\n**(b)** (B) they are <u>not begging for charity</u> but want to trade.\n\n**(c)** The <u>prosperity of the cities</u>, kept blooming by the flow of money.\n\n**(d)** <u>Personification</u>: the traffic is given a mind set on its destination.\n\n**(e)** The <u>artless signs</u> with N and S turned wrong, which they think spoil the view.\n\n**(f)** <u>Shiny, costly cars</u> of the well-off: wealth and indifference.\n\n:::tip Your answer must contain\n- farm family; trade for city money\n- option letter B\n- flower = city prosperity\n- personification named\n- the signs, not a stop\n- wealth and indifference\n:::\n\n**Marks are lost for:** saying the drivers stop to complain; in these lines they only glance aside."
   },
   {
     "id": "eng-poem-04-q04",
@@ -97,10 +140,16 @@
     "topic": "good-doers",
     "stem": "Who are the 'greedy good-doers' and 'beneficent beasts of prey'? What do they plan to do? (40–50 words)",
     "hint": "Oxymorons; false philanthropists; relocation near theatre and store; dependence.",
-    "model_answer": "Frost uses these oxymorons for the powerful people — officials and businessmen — who pretend to help the rural poor but actually exploit them. They plan to buy out the farmers and relocate them in planned villages next to the theatre and the store, where they need not think for themselves, destroying their independence under the name of benefit.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThey are the <u>planners and officials</u> who claim to help the rural poor but <mark>exploit them while pretending to be kind</mark>; each phrase is an <u>oxymoron</u>. They plan to <u>buy out the farmers</u> and move them near the theatre and the store, where they need not think for themselves.\n\n:::tip Your answer must contain\n- false helpers; oxymoron explained\n- plan: buy out, relocate, make dependent\n:::\n\n**Marks are lost for:** calling them genuine benefactors.",
     "scheme": [
-      { "step": "False philanthropists; oxymoron explained", "marks": 1 },
-      { "step": "Plan: buy out, relocate near theatre and store, make dependent", "marks": 1 }
+      {
+        "step": "False philanthropists; oxymoron explained",
+        "marks": 1
+      },
+      {
+        "step": "Plan: buy out, relocate near theatre and store, make dependent",
+        "marks": 1
+      }
     ]
   },
   {
@@ -113,10 +162,16 @@
     "topic": "longing",
     "stem": "What is the 'childish longing' of the people at the roadside stand, and why is it in vain? (40–50 words)",
     "hint": "Hope for a car to stop and buy; cars pass or stop for other reasons.",
-    "model_answer": "The farmers wait all day at the open window, hoping to hear a car slow down, brakes squeal and a hand reach out with money for their berries and squash. Frost calls the hope childish because it is innocent and unrealistic: the polished traffic speeds past, and the few cars that stop only complain, ask the way or want petrol.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe farmers wait all day at the open window, <u>praying to hear brakes squeal</u> and a car stop to ask their prices. The hope is <u>childish</u> because it is innocent and trusting, and <mark>in vain because no car stops to buy</mark>: cars stop only to turn round, ask the way or want gas.\n\n:::tip Your answer must contain\n- the hope: a car stops and buys\n- in vain: cars pass or stop for other reasons\n:::\n\n**Marks are lost for:** reading 'childish' as mockery of the farmers.",
     "scheme": [
-      { "step": "The hope: car stops and buys; waiting at the window", "marks": 1 },
-      { "step": "In vain: traffic passes; stops only for other reasons", "marks": 1 }
+      {
+        "step": "The hope: car stops and buys; waiting at the window",
+        "marks": 1
+      },
+      {
+        "step": "In vain: traffic passes; stops only to turn, ask the way, get gas",
+        "marks": 1
+      }
     ]
   },
   {
@@ -129,10 +184,16 @@
     "topic": "ending",
     "stem": "How does the poem end, and what does the ending reveal about the poet? (40–50 words)",
     "hint": "Thought of ending their pain at one stroke; turns it on himself; irony; honesty.",
-    "model_answer": "Unable to bear the farmers' vain longing, the poet briefly thinks the kindest thing would be to end their pain at one stroke. Then he checks himself, asking how he would feel if someone offered him such mercy for his own pain. The ironic reversal shows his honesty about how easy pity is and how hard real change is.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe poet admits he would feel relief if the farmers were put <u>out of their pain at one stroke</u>. Next day, back in his senses, he asks how he would like someone to offer <mark>him</mark> such mercy. The <u>ironic reversal</u> shows his honesty: pity can become as arrogant as the good-doers' help.\n\n:::tip Your answer must contain\n- the dark thought and the turn on himself\n- irony / self-reflection; honesty about pity\n:::\n\n**Marks are lost for:** saying Frost wishes the farmers dead.",
     "scheme": [
-      { "step": "Thought of ending their pain; turning the thought on himself", "marks": 1 },
-      { "step": "Irony / self-reflection; honesty about pity", "marks": 1 }
+      {
+        "step": "Thought of ending their pain; turning the thought on himself",
+        "marks": 1
+      },
+      {
+        "step": "Irony / self-reflection; honesty about pity",
+        "marks": 1
+      }
     ]
   },
   {
@@ -145,12 +206,24 @@
     "topic": "central idea",
     "stem": "How does Robert Frost bring out the plight of the rural poor and the indifference of the city in 'A Roadside Stand'? (120–150 words)",
     "hint": "Stand and goods → what they want → traffic's indifference and complaints → childish longing → good-doers → poet's pain and self-check.",
-    "model_answer": "Frost builds the poem around a small farm stall beside a highway. The family that runs it does not beg; it offers wild berries and golden squash and asks only for a little of the city money that flows past, a share of the prosperity the cities enjoy.\n\nThe city answers with indifference. The polished traffic passes with its mind on its destination; the cars that stop do so to complain that the crude signs and the painted shed spoil the view, to ask the way, to turn round, or to demand petrol. Nobody buys. The farmers' hope — Frost calls it a childish longing — waits all day at an open window and dies with every car.\n\nWorse than indifference is false help: greedy good-doers and beneficent beasts of prey plan to relocate the poor near the theatre and store, soothing them out of their wits and robbing them of independence.\n\nFrost can hardly bear their pain, and in the end turns his pity on himself, admitting how easy it is to feel sorry from a passing car.",
+    "model_answer": "*How much to write: 120–150 words · 8 minutes*\n\nFrost builds the poem round a <u>small farm stall</u> beside a highway. The family does not beg; it offers berries and golden squash and asks only for a little <u>city money</u>, a share of the prosperity that keeps the cities blooming.\n\nThe city answers with <mark>indifference</mark>. The <u>polished traffic</u> passes with its mind ahead; a glance aside only finds the signs ugly. The few cars that stop want to turn round, ask the way or buy petrol. Nobody buys. The farmers' <u>childish longing</u> waits at the open window and dies with every car.\n\nWorse is false help: <u>greedy good-doers</u> plan to move the poor near the theatre and store, soothing them out of their wits.\n\nFrost can hardly bear their pain, and in the end turns his pity on himself, asking how he would like such mercy offered to him.\n\n:::tip Your answer must contain\n- the stand and what the farmers want\n- indifference: the glance, the three stops, the longing\n- the good-doers and false help\n- the poet's turn on himself\n:::\n\n**Marks are lost for:** retelling the stand without the city's indifference, or misreading the ending as a death wish.",
     "scheme": [
-      { "step": "The stand, the goods, what the farmers want", "marks": 1 },
-      { "step": "Indifference of the traffic: reasons for stopping; childish longing", "marks": 2 },
-      { "step": "Greedy good-doers and false help", "marks": 1 },
-      { "step": "Poet's pain and ironic self-reflection; expression and length", "marks": 1 }
+      {
+        "step": "The stand, the goods, what the farmers want",
+        "marks": 1
+      },
+      {
+        "step": "Indifference of the traffic: glance, reasons for stopping; childish longing",
+        "marks": 2
+      },
+      {
+        "step": "Greedy good-doers and false help",
+        "marks": 1
+      },
+      {
+        "step": "Poet's pain and ironic self-reflection; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -163,7 +236,7 @@
     "topic": "theme",
     "stem": "In 'A Roadside Stand', Frost shows a gap between the poor farmers and the rich motorists who pass by. Discuss how the poet creates this gap and how he exposes false kindness. (120–150 words)",
     "hint": "Stand and what they want → the passing cars and why they stop → the benefactors' plan → the poet's own pain and ending.",
-    "model_answer": "*How much to write: 120–150 words · about 8 minutes*\n\nFrost sets the <u>roadside stand</u> against the <u>polished traffic</u> that rushes past it. The farmers sell wild berries and squash, but what they really want is a little city money, a share of the <u>flower of cities</u>. The rich drivers stop only to complain about the signs, to ask the way, or to buy a gallon of gas. Their <mark>indifference</mark> is the heart of the gap.\n\nThe poem also exposes false kindness. The <u>greedy good-doers</u> plan to buy the farmers out and move them beside the theatre and the store, so that they become dependent. Frost calls these benefactors <u>beneficent beasts of prey</u>: they claim to help while they exploit.\n\nThe poet's own <u>pain</u> grows as he watches the open window waiting all day. He imagines ending their suffering in one stroke, then asks whether he would accept such <u>mercy</u> for his own pain.\n\n:::tip Your answer must contain\n- The stand, and what the farmers sell and want\n- The cars: polished traffic and indifference\n- The benefactors' plan, with the oxymorons\n- The poet's pain and the closing question\n:::\n\n**Marks are lost for:** describing the stand without the contrast; missing the false kindness; no closing point about the poet's pain.",
+    "model_answer": "*How much to write: 120–150 words · about 8 minutes*\n\nFrost sets the <u>roadside stand</u> against the <u>polished traffic</u> that rushes past it. The farmers sell wild berries and squash, but what they really want is a little city money, a share of the <u>flower of cities</u>. A glance aside only finds the signs ugly; the few cars that stop want to turn round, ask the way or buy a gallon of gas. Their <mark>indifference</mark> is the heart of the gap.\n\nThe poem also exposes false kindness. The <u>greedy good-doers</u> plan to buy the farmers out and move them beside the theatre and the store, so that they become dependent. Frost calls these benefactors <u>beneficent beasts of prey</u>: they claim to help while they exploit.\n\nThe poet's own <u>pain</u> grows as he watches the open window waiting all day. He imagines ending their suffering in one stroke, then asks whether he would accept such <u>mercy</u> for his own pain.\n\n:::tip Your answer must contain\n- The stand, and what the farmers sell and want\n- The cars: polished traffic and indifference\n- The benefactors' plan, with the oxymorons\n- The poet's pain and the closing question\n:::\n\n**Marks are lost for:** describing the stand without the contrast; missing the false kindness; no closing point about the poet's pain.",
     "scheme": [
       {
         "step": "The stand and what the farmers sell and want",
@@ -182,5 +255,615 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "eng-poem-04-q09",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "stand",
+    "stem": "The farmers at the roadside stand mainly want",
+    "options": [
+      "a dole of bread from passers-by",
+      "some of the city money that flows past",
+      "to move to the city at once",
+      "free petrol for their truck"
+    ],
+    "answer": "B",
+    "hint": "The poet corrects himself in the first stanza.",
+    "model_answer": "**(b)** Frost says it would not be fair to call it a plea for bread; they want a share of city money.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q10",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "signs",
+    "stem": "What is wrong with the signs at the stand?",
+    "options": [
+      "They are in a foreign language",
+      "The letters N and S are painted the wrong way",
+      "They give the wrong prices",
+      "They hide the mountain completely"
+    ],
+    "answer": "B",
+    "hint": "Think of the artless paint the drivers dislike.",
+    "model_answer": "**(b)** The home-made signs have N and S turned wrong, which the passing drivers find ugly.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q11",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "device",
+    "stem": "'The thousand selfish cars' is an example of",
+    "options": [
+      "simile",
+      "transferred epithet",
+      "onomatopoeia",
+      "oxymoron"
+    ],
+    "answer": "B",
+    "hint": "Who is really selfish, the cars or the people in them?",
+    "model_answer": "**(b)** Selfishness belongs to the drivers but is given to the cars: a transferred epithet.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q12",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "good-doers",
+    "stem": "Where do the planners want to move the poor farmers?",
+    "options": [
+      "To the city centre",
+      "To villages next to the theatre and the store",
+      "To another country",
+      "To bigger farms in the hills"
+    ],
+    "answer": "B",
+    "hint": "The second stanza tells the news.",
+    "model_answer": "**(b)** They are to be bought out and gathered into villages next to the theatre and the store.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q13",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "ending",
+    "stem": "Choose the correct pair. Assertion (A): The poet wishes the farmers were dead. Reason (R): He asks how he would like being put out of his own pain.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "answer": "C",
+    "hint": "Read the last two lines as a turn, not a wish.",
+    "model_answer": "**(c)** A is false: the thought of ending their pain is a passing one, and R shows him rejecting it by turning it on himself.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q14",
+    "chapter": "poem-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "form",
+    "stem": "The rhyme in 'A Roadside Stand' is best described as",
+    "options": [
+      "absent: the poem is free verse",
+      "a fixed couplet pattern throughout",
+      "present but irregular, bending to the thought",
+      "only in the last stanza"
+    ],
+    "answer": "C",
+    "hint": "The book's Notice box asks whether the rhyme is consistent.",
+    "model_answer": "**(c)** Rhyme runs through the poem but not in a fixed pattern; thought leads and sound follows.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q15",
+    "chapter": "poem-04",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the lines of the second stanza in which the news says that the pitiful kin are to be bought out and gathered into villages next to the theatre and the store, where they won't have to think, while greedy good-doers and beneficent beasts of prey swarm over their lives, enforcing benefits that soothe them out of their wits and teach them to sleep all day. Answer the questions that follow.",
+    "hint": "Kin = rural poor; theatre and store = city comforts; oxymorons; swarm = insects; sleep = lost way of life.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Who are the 'pitiful kin'?",
+        "marks": 1,
+        "model_answer": "The <u>poor rural folk</u> who run roadside stands.",
+        "scheme": [
+          {
+            "step": "The rural poor",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The good-doers want the farmers to live where (A) they need not think for themselves (B) they can farm better (C) they are near schools (D) the land is cheaper",
+        "marks": 1,
+        "model_answer": "(A) where <mark>they need not think for themselves</mark>.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "they need not think for themselves",
+          "they can farm better",
+          "they are near schools",
+          "the land is cheaper"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "c",
+        "stem": "Name the figure of speech in 'beneficent beasts of prey'.",
+        "marks": 1,
+        "model_answer": "<u>Oxymoron</u> (with alliteration): kind and cruel joined.",
+        "scheme": [
+          {
+            "step": "Oxymoron",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What does the word 'swarm' suggest about the good-doers?",
+        "marks": 1,
+        "model_answer": "They come <u>in crowds, like insects</u>, and give the poor no space.",
+        "scheme": [
+          {
+            "step": "Crowds like insects / no escape",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "What does 'enforcing benefits' mean?",
+        "marks": 1,
+        "model_answer": "Help that is <u>forced on people</u>; they cannot refuse it.",
+        "scheme": [
+          {
+            "step": "Help forced on them",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What is lost when they 'sleep all day'?",
+        "marks": 1,
+        "model_answer": "Their <u>natural rhythm</u> of work by day and rest by night, the old way of life.",
+        "scheme": [
+          {
+            "step": "Lost old way of life / rhythm",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** The <u>poor rural folk</u> who run roadside stands.\n\n**(b)** (A) where <mark>they need not think for themselves</mark>.\n\n**(c)** <u>Oxymoron</u> (with alliteration): kind and cruel joined.\n\n**(d)** They come <u>in crowds, like insects</u>, and give the poor no space.\n\n**(e)** Help that is <u>forced on people</u>; they cannot refuse it.\n\n**(f)** Their <u>natural rhythm</u> of work by day and rest by night, the old way of life.\n\n:::tip Your answer must contain\n- kin = rural poor\n- option letter A\n- oxymoron named\n- swarm = crowding insects\n- benefits forced\n- the lost rhythm of life\n:::\n\n**Marks are lost for:** calling the good-doers kind people; the stanza is satire.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q16",
+    "chapter": "poem-04",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the lines in the third stanza in which the poet can hardly bear the childish longing in vain, the sadness that lurks near the open window waiting all day for the squeal of brakes, and the thousand selfish cars of which hardly one stops to ask a farmer's prices. Answer the questions that follow.",
+    "hint": "Longing = hope of a sale; in vain = never met; window = waiting; selfish cars = transferred epithet.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What is the 'childish longing'?",
+        "marks": 1,
+        "model_answer": "The farmers' <u>innocent hope</u> that a car will stop and buy.",
+        "scheme": [
+          {
+            "step": "Hope of a sale",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why is it 'in vain'?",
+        "marks": 1,
+        "model_answer": "<mark>No car stops to buy</mark>; the hope is never met.",
+        "scheme": [
+          {
+            "step": "Never fulfilled",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The sadness that 'lurks' near the window is an example of (A) simile (B) personification (C) hyperbole (D) pun",
+        "marks": 1,
+        "model_answer": "(B) <u>personification</u>: sadness waits like a person.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "simile",
+          "personification",
+          "hyperbole",
+          "pun"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "Why do the farmers wait for the 'squeal of brakes'?",
+        "marks": 1,
+        "model_answer": "It is the <u>sound of a car stopping</u>, perhaps a customer.",
+        "scheme": [
+          {
+            "step": "Sound of a stopping car",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Name the device in 'selfish cars'.",
+        "marks": 1,
+        "model_answer": "<u>Transferred epithet</u>: the drivers are selfish.",
+        "scheme": [
+          {
+            "step": "Transferred epithet",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What is the poet's feeling in these lines?",
+        "marks": 1,
+        "model_answer": "<u>Deep pity</u>, almost unbearable sympathy for the farmers.",
+        "scheme": [
+          {
+            "step": "Pity / sympathy",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** The farmers' <u>innocent hope</u> that a car will stop and buy.\n\n**(b)** <mark>No car stops to buy</mark>; the hope is never met.\n\n**(c)** (B) <u>personification</u>: sadness waits like a person.\n\n**(d)** It is the <u>sound of a car stopping</u>, perhaps a customer.\n\n**(e)** <u>Transferred epithet</u>: the drivers are selfish.\n\n**(f)** <u>Deep pity</u>, almost unbearable sympathy for the farmers.\n\n:::tip Your answer must contain\n- longing = hope of a sale\n- in vain = never met\n- option letter B\n- brakes = a stopping car\n- transferred epithet named\n- the poet's pity\n:::\n\n**Marks are lost for:** saying 'childish' mocks the farmers.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q17",
+    "chapter": "poem-04",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the closing lines, in which the country voice complains that country money never brings the needed lift of spirit, the poet admits the relief it would be to put these people out of their pain at one stroke, and then, next day, back in his senses, wonders how he would like someone to offer to put him gently out of his pain. Answer the questions that follow.",
+    "hint": "Country scale of gain = small earnings; one stroke = a sudden end; sane = in his right mind; irony.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does 'country money' fail to give?",
+        "marks": 1,
+        "model_answer": "The <u>needed lift of spirit</u>; farm earnings are too small.",
+        "scheme": [
+          {
+            "step": "No lift of spirit / too little",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "'Requisite' means (A) old (B) necessary (C) costly (D) hidden",
+        "marks": 1,
+        "model_answer": "(B) <u>necessary</u>, needed.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "old",
+          "necessary",
+          "costly",
+          "hidden"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "c",
+        "stem": "What dark thought does the poet admit?",
+        "marks": 1,
+        "model_answer": "Ending their <u>pain at one stroke</u>.",
+        "scheme": [
+          {
+            "step": "Ending their pain at once",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What does 'come back into the sane' mean?",
+        "marks": 1,
+        "model_answer": "He <u>returns to his right mind</u> the next day.",
+        "scheme": [
+          {
+            "step": "Back to sound mind",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Why does he turn the thought on himself?",
+        "marks": 1,
+        "model_answer": "To test it: he would <mark>resent such 'mercy'</mark>, so it is wrong for them too.",
+        "scheme": [
+          {
+            "step": "Tests and rejects the thought",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Name the device in the closing turn.",
+        "marks": 1,
+        "model_answer": "<u>Irony</u> (self-irony): mercy shown as arrogance.",
+        "scheme": [
+          {
+            "step": "Irony",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** The <u>needed lift of spirit</u>; farm earnings are too small.\n\n**(b)** (B) <u>necessary</u>, needed.\n\n**(c)** Ending their <u>pain at one stroke</u>.\n\n**(d)** He <u>returns to his right mind</u> the next day.\n\n**(e)** To test it: he would <mark>resent such 'mercy'</mark>, so it is wrong for them too.\n\n**(f)** <u>Irony</u> (self-irony): mercy shown as arrogance.\n\n:::tip Your answer must contain\n- farm money too small\n- option letter B\n- the dark thought\n- back in his senses\n- the self-test\n- irony named\n:::\n\n**Marks are lost for:** writing that the poet wants the farmers dead.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q18",
+    "chapter": "poem-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "plea",
+    "stem": "What is the plea of the people who put up the roadside stand? (40–50 words)",
+    "hint": "Not bread; city money; expand; films' promise.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThey plead <u>not for charity</u> but for <u>a little city money</u> to hold, hoping it will make their lives expand and give them <mark>the better life the films promise</mark>, a life they feel the party in power keeps from them.\n\n:::tip Your answer must contain\n- not charity but city money\n- the life the films promise\n:::\n\n**Marks are lost for:** calling the plea begging; the poem says it is not.",
+    "scheme": [
+      {
+        "step": "not charity but city money",
+        "marks": 1
+      },
+      {
+        "step": "the life the films promise",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q19",
+    "chapter": "poem-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "double standards",
+    "stem": "Which words show the double standards of the people who claim to help the poor? (40–50 words)",
+    "hint": "Oxymorons, 'enforcing', 'calculated', 'soothe'.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nFrost's words are <u>greedy good-doers</u>, <u>beneficent beasts of prey</u>, help that is <u>enforced</u> and benefits <u>calculated to soothe them out of their wits</u>. <mark>Each kind word hides a selfish purpose.</mark>\n\n:::tip Your answer must contain\n- two oxymorons quoted\n- enforced / calculated benefits explained\n:::\n\n**Marks are lost for:** listing words without saying what they reveal.",
+    "scheme": [
+      {
+        "step": "two oxymorons quoted",
+        "marks": 1
+      },
+      {
+        "step": "enforced / calculated benefits explained",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q20",
+    "chapter": "poem-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "traffic",
+    "stem": "What does the poet mean by 'polished traffic' passing 'with a mind ahead'? (40–50 words)",
+    "hint": "Polished = rich; mind ahead = personification of indifference.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\n<u>Polished</u> means the shiny cars of the well-off. They pass <u>with a mind ahead</u>, thinking only of where they are going. Together the words show <mark>wealth that does not even notice the poor</mark>.\n\n:::tip Your answer must contain\n- polished = rich cars\n- mind ahead = indifference\n:::\n\n**Marks are lost for:** explaining only one of the two phrases.",
+    "scheme": [
+      {
+        "step": "polished = rich cars",
+        "marks": 1
+      },
+      {
+        "step": "mind ahead = indifference",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q21",
+    "chapter": "poem-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "devices",
+    "stem": "Identify and explain any two figures of speech from the poem. (40–50 words)",
+    "hint": "Oxymoron, transferred epithet, personification, metaphor.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\n<u>Oxymoron</u>: 'greedy good-doers' joins kindness and greed to expose false help. <u>Transferred epithet</u>: 'selfish cars' gives the drivers' selfishness to the cars. <mark>Both point at the indifference of the rich.</mark>\n\n:::tip Your answer must contain\n- first device named with example and effect\n- second device named with example and effect\n:::\n\n**Marks are lost for:** naming a device without its example from the poem.",
+    "scheme": [
+      {
+        "step": "first device named with example and effect",
+        "marks": 1
+      },
+      {
+        "step": "second device named with example and effect",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q22",
+    "chapter": "poem-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "balance",
+    "stem": "The book asks whether a country's well-being depends on the balanced growth of villages and cities. How does the poem support this idea? (40–50 words)",
+    "hint": "Cities bloom on money; farmers left out; false help.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe poem shows money that <u>keeps the cities blooming</u> while the farm family by the road earns nothing. When growth reaches villages only as <u>forced relocation</u>, people lose independence. <mark>Real progress must include the village fairly.</mark>\n\n:::tip Your answer must contain\n- the imbalance shown in the poem\n- a clear conclusion about balanced growth\n:::\n\n**Marks are lost for:** a general essay on villages with no link to the poem.",
+    "scheme": [
+      {
+        "step": "the imbalance shown in the poem",
+        "marks": 1
+      },
+      {
+        "step": "a clear conclusion about balanced growth",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q23",
+    "chapter": "poem-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "traveller's diary",
+    "stem": "Imagine you are one of the drivers who stopped at the roadside stand only to ask the way. Later, having read Frost's poem, you write a diary entry about what you failed to see. (120–150 words)",
+    "hint": "Date and time; the stop; what you ignored; the farmers' hope; resolve.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n*17 December, 9 pm*\n\nToday I stopped at a little farm stall on the highway, only to <u>ask the way</u>. I did not look at the berries or the squash. I even thought the crooked signs spoiled the view.\n\nTonight I read Frost's *A Roadside Stand*, and I felt ashamed. For that family my car was a <u>hope at the window</u>, the squeal of brakes they had waited for all day. <mark>I took directions and gave nothing back.</mark>\n\nThey were not asking for charity, only for <u>fair trade</u>. Frost calls the passing cars selfish, and today mine was one of them.\n\nNext time I will stop, buy something, and look the seller in the eye. It costs me little; for them it may be the whole day's hope.\n\n:::tip Your answer must contain\n- date and a diary voice\n- the stop and what was ignored\n- the farmers' hope and the poem's ideas\n- a change or resolve\n:::\n\n**Marks are lost for:** a story with no feeling or reflection, or no link to the poem.",
+    "scheme": [
+      {
+        "step": "Format: date, first person, reflective tone",
+        "marks": 1
+      },
+      {
+        "step": "Content: the stop and what was missed",
+        "marks": 1
+      },
+      {
+        "step": "Content: the farmers' hope, fair trade, selfish cars",
+        "marks": 2
+      },
+      {
+        "step": "Expression and a clear resolve",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q24",
+    "chapter": "poem-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "article",
+    "stem": "Write an article for your school magazine on 'Fair Trade, Not Charity: Lessons from a Roadside Stand'. (120–150 words)",
+    "hint": "Title, by-line; the stand; indifference; false help; what students can do.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Fair Trade, Not Charity: Lessons from a Roadside Stand**\n*by a Class 12 student*\n\nRobert Frost's farmers ask for <u>a little city money</u>, not a dole of bread. That difference matters.\n\nAcross India, roadside sellers of fruit, pottery and snacks wait for travellers who rush past. Their problem is not laziness but <mark>indifference</mark>: our 'polished traffic' rarely stops to buy.\n\nFrost also warns against <u>false help</u>. Plans that move people off their land and make them dependent are not kindness, however they are labelled.\n\nWhat can we do? Buy from local sellers, pay a fair price without haggling over a few rupees, and value the skill behind farm produce. Fair trade gives people dignity; charity alone can take it away.\n\n:::tip Your answer must contain\n- title and by-line\n- the poem's idea of fair trade\n- indifference and false help\n- practical suggestions\n:::\n\n**Marks are lost for:** no title or by-line, or only a summary of the poem.",
+    "scheme": [
+      {
+        "step": "Format: title and by-line",
+        "marks": 1
+      },
+      {
+        "step": "Content: the poem's message, fair trade not charity",
+        "marks": 2
+      },
+      {
+        "step": "Content: practical suggestions",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-04-q25",
+    "chapter": "poem-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "compare",
+    "stem": "Compare the attitudes of the passing traffic, the 'good-doers' and the poet towards the rural poor. (120–150 words)",
+    "hint": "Three attitudes: indifference, false help, honest pity; conclude.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nThe <u>passing traffic</u> is indifferent. The polished cars pass with a mind ahead; a glance aside finds only ugly signs, and the few cars that stop want to turn round, ask the way or get petrol. They see the farmers as an obstacle or a service.\n\nThe <u>good-doers</u> are worse because they pretend to care. Greedy good-doers and beneficent beasts of prey plan to buy the poor out and move them near the theatre and store, forcing benefits on them and making them dependent.\n\nThe <u>poet</u> feels real pity; he can hardly bear their vain longing. Yet he is honest enough to catch himself: wishing to end their pain at a stroke is the same arrogance, and he would not accept it for himself.\n\n<mark>Only the poet questions his own attitude</mark>; that is what makes the poem humane.\n\n:::tip Your answer must contain\n- traffic: indifference with examples\n- good-doers: false help with the oxymorons\n- poet: pity and self-check\n- a conclusion comparing the three\n:::\n\n**Marks are lost for:** describing the three without comparing them.",
+    "scheme": [
+      {
+        "step": "Traffic: indifference",
+        "marks": 1
+      },
+      {
+        "step": "Good-doers: false help",
+        "marks": 1
+      },
+      {
+        "step": "Poet: pity and self-reflection",
+        "marks": 2
+      },
+      {
+        "step": "Comparison and expression",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
   }
 ]
