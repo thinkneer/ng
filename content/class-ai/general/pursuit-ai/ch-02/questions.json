@@ -636,5 +636,145 @@
     "model_answer": "**Approach:** a similarity measure is a claim about what \"alike\" means; choose it from the question, then test it.\n\n**(i) Model:** dot product mixes level and shape; cosine is shape up to a factor; distance is absolute difference.\n\n**(ii) Assumptions:** cosine treats a uniformly less efficient plant as identical.\n\n**(iii) Work it out:** the second profile is the first times 1.2.\n\n$$\\boxed{\\cos=1,\\quad\\lVert\\Delta\\rVert\\approx0.283\\text{ kW/ton}}$$\n\n**(iv) What if:** split level (mean) from shape (cosine of centred profiles = correlation), and validate against known labels.\n\n**Check:** the correlation of the two profiles is also 1, as expected for an exact rescaling.\n\n:::tip A complete answer shows\n- what each measure compares\n- the scale-blindness of cosine\n- cos = 1, distance ≈ 0.283\n- an own measure with a validation test\n:::\n\n**Where people slip:** picking a measure by habit; the same data gives different \"nearest buildings\" under each.\n\n**Going further:** weather differs between buildings. How would you remove the outdoor-temperature effect before comparing (Chapter 1's regression, then compare residuals)?",
     "hint": "Is the second profile a multiple of the first?",
     "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q25",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Mathematics",
+    "topic": "First principles: what word2vec's negative sampling converges to",
+    "stem": "Skip-gram with negative sampling gives each real pair $(w,c)$ the term $\\log\\sigma(x)$, $x=\\mathbf w\\cdot\\mathbf c$, and draws $k$ noise contexts from $P_N(c)=\\#(c)/\\lvert D\\rvert$, each giving $\\log\\sigma(-\\mathbf w\\cdot\\mathbf c_N)$. (a) Write the total objective as a sum of one term per cell $(w,c)$. (b) Assuming every $x$ can be set freely, find the best $x$ and show it is a maximum. (c) In the plant-room corpus ($\\lvert D\\rvert=80$), *chiller* has $\\#(w)=4$, *cools* has $\\#(c)=10$ and they meet twice. Find the best score for $k=1$ and $k=5$. (d) Name the assumption in (b) that fails in practice and what replaces the exact answer.",
+    "model_answer": "**Approach:** turn the noise expectation into a sum over contexts, so the objective splits into independent cells; then maximise one cell (Levy and Goldberg, 2014).\n\n**Given:** counts $\\#(w,c)$, $\\#(w)$, $\\#(c)$, $\\lvert D\\rvert$; $k$ noise samples per real pair.<br>**To find:** the optimal $x=\\mathbf w\\cdot\\mathbf c$.\n\n**(a)** $\\mathbb E_{c_N}\\log\\sigma(-\\mathbf w\\cdot\\mathbf c_N)=\\sum_c\\frac{\\#(c)}{\\lvert D\\rvert}\\log\\sigma(-\\mathbf w\\cdot\\mathbf c)$, and word $w$ appears in $\\#(w)$ real pairs, so\n\n$$\\begin{aligned}\\ell(w,c)&=\\#(w,c)\\log\\sigma(x)\\\\&\\quad+\\frac{k\\,\\#(w)\\#(c)}{\\lvert D\\rvert}\\log\\sigma(-x)\\end{aligned}$$\n\n**(b)** With $\\frac{d}{dx}\\log\\sigma(x)=\\sigma(-x)$ and $\\frac{d}{dx}\\log\\sigma(-x)=-\\sigma(x)$:\n\n$$\\#(w,c)\\,\\sigma(-x)=\\frac{k\\,\\#(w)\\#(c)}{\\lvert D\\rvert}\\,\\sigma(x)$$\n\nSince $\\sigma(x)/\\sigma(-x)=e^x$:\n\n$$\\begin{aligned}x^\\ast&=\\log\\frac{\\#(w,c)\\lvert D\\rvert}{\\#(w)\\#(c)}-\\log k\\\\&=\\operatorname{PMI}(w,c)-\\log k\\end{aligned}$$\n\nThe second derivative is $-\\sigma(x)\\sigma(-x)\\,(\\#(w,c)+k\\#(w)\\#(c)/\\lvert D\\rvert)<0$: a maximum.\n\n**(c)** $\\operatorname{PMI}=\\log\\frac{2\\cdot80}{4\\cdot10}=\\log4=1.386$.\n\n$$\\boxed{\\begin{aligned}k=1:&\\ x^\\ast=1.386\\\\k=5:&\\ x^\\ast=-0.223\\end{aligned}}$$\n\n**(d)** The cells are not free: with dimension $d$ far below the vocabulary, $W C^\\top$ has rank at most $d$, so training finds a <mark>weighted low-rank approximation of shifted PMI</mark>, weighted by how often each cell is seen. Unseen pairs want $-\\infty$, which no finite vectors reach.\n\n**Check:** a brute-force search of $\\ell(x)$ for this cell with $k=5$ peaks at $x=-0.2231$, matching $\\log0.8$. More noise samples ($k$ up) must lower every score: they do, by $\\log k$.\n\n:::tip A complete answer shows\n- the expectation written as a sum over c\n- one term per cell\n- the first-order condition solved with e^x\n- the second-derivative check\n- 1.386 and −0.223\n- the free-cell assumption and the low-rank weighted fit\n:::\n\n**Where people slip:** treating $\\#(w)\\#(c)/\\lvert D\\rvert$ as a probability instead of an expected count, which loses a factor $\\lvert D\\rvert$; and claiming \"word2vec *is* SVD of PMI\", which the proof does not say.\n\n**Going further:** word2vec draws noise from $\\#(c)^{0.75}$. Redo (b) with $P_N(c)\\propto\\#(c)^{0.75}$ and say what matrix is being factorised now.",
+    "scheme": [
+      {
+        "step": "Noise expectation as a sum; objective split into cells",
+        "marks": 1
+      },
+      {
+        "step": "First-order condition with the sigmoid derivatives",
+        "marks": 1
+      },
+      {
+        "step": "Solved to PMI − log k, with the maximum checked",
+        "marks": 1
+      },
+      {
+        "step": "1.386 for k = 1 and −0.223 for k = 5",
+        "marks": 1
+      },
+      {
+        "step": "Free-cell assumption named; weighted low-rank fit in practice",
+        "marks": 1
+      }
+    ],
+    "hint": "The expectation over noise is a sum over every context c, weighted by #(c)/|D|. After that, each pair (w, c) has its own term.",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q26",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Implementation",
+    "topic": "Shifted PPMI on the plant-room corpus",
+    "stem": "Using the chapter's plant-room code, build shifted positive PMI, $\\max(0,\\operatorname{PMI}-\\log k)$, for $k=1,2,5$. (a) Write the one line that does it. (b) Predict, before running, how many of the 38 non-zero cells survive each shift (all PMI values in this corpus lie between 0.288 and 2.303). (c) Run it and report the counts and *chiller*'s nearest neighbours. (d) Explain what $k$ trades off, and why a tiny corpus exaggerates it.",
+    "model_answer": "**Approach:** the shift is a threshold on surprise: a cell survives only if PMI $>\\log k$. Count the cells above each threshold, then rerun the neighbour search.\n\n**Given:** 14 words, 80 pairs, 38 seen cells, PMI in $[0.288,\\,2.303]$.<br>**To find:** surviving cells and neighbours for $k=1,2,5$.\n\n**(a)**\n```python\nsppmi = np.maximum(pmi - np.log(k), 0)\n```\n\n**(b) Prediction:** $\\log1=0$ keeps all 38; $\\log2=0.693$ drops every cell with PMI at most 0.693 (all the pairs with *the*); $\\log5=1.609$ keeps only the rarest pairings.\n\n**(c) Our run:**\n\n| $k$ | $\\log k$ | cells left |\n|---|---|---|\n| 1 | 0 | 38 |\n| 2 | 0.693 | 20 |\n| 5 | 1.609 | 2 |\n\nAt $k=1$ and $k=2$ *chiller*'s nearest word is *coil* (cosine 1.0). At $k=2$ the *chiller* row keeps only *cools* (0.693). At $k=5$ the only survivors are *tower*–*rejects* and *rejects*–*tower* (0.693 each), so the *chiller* row is all zeros and <mark>its neighbours become meaningless</mark>: every cosine is 0.\n\n**(d)** A larger $k$ means more noise per real pair, so a pair must be more surprising to keep a positive score: fewer, sharper associations, less noise from common contexts, but more words left with empty rows. In a real corpus PMI spans many units and most words keep many cells; with 80 pairs, the most surprising pair has PMI only $\\log10=2.303$, so $k=5$ wipes almost everything.\n\n**Check:** 2 surviving cells at $k=5$: their PMI $2.303-1.609=0.693=\\log2$, consistent with $\\log(10/5)$.\n\n:::tip A complete answer shows\n- the one-line shift and clip\n- a prediction written before running\n- 38, 20, 2 cells\n- the empty chiller row at k = 5\n- what k trades off and the small-corpus effect\n:::\n\n**Where people slip:** comparing cosines of a zero row (undefined; our code reports 0) as if they meant \"unrelated\"; and choosing $k$ on one corpus and reusing it on another of very different size.\n\n**Going further:** Levy, Goldberg and Dagan (2015) tune $k$ for count methods too. On your own corpus, plot the fraction of non-empty rows against $k$ and pick $k$ before looking at any neighbour list.",
+    "scheme": [
+      {
+        "step": "One-line shift and clip",
+        "marks": 1
+      },
+      {
+        "step": "Prediction made from the PMI range",
+        "marks": 1
+      },
+      {
+        "step": "Counts 38, 20, 2 from the run",
+        "marks": 1
+      },
+      {
+        "step": "Neighbours reported, empty row at k = 5 explained",
+        "marks": 1
+      },
+      {
+        "step": "Trade-off of k and the small-corpus effect",
+        "marks": 1
+      }
+    ],
+    "hint": "A cell survives the shift only if its PMI is larger than log k. Where do log 2 and log 5 fall in the range 0.288 to 2.303?",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q27",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Research",
+    "topic": "Reading Levy, Goldberg and Dagan (2015) critically",
+    "stem": "*Levy, Goldberg and Dagan (TACL, 2015) report that much of word2vec's advantage over counting methods comes from design choices and hyperparameters, not the algorithm, and that these choices transfer to count-based models. One such choice is* context distribution smoothing: *use $p_\\alpha(c)=\\#(c)^\\alpha/\\sum_{c'}\\#(c')^\\alpha$ with $\\alpha=0.75$ inside PMI.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: what exactly is being compared, and what would count as \"the algorithm\" as opposed to \"a hyperparameter\"?",
+        "marks": 1,
+        "model_answer": "Word representations from SGNS, GloVe, SVD of PPMI and raw PPMI, scored on similarity and analogy tests. The algorithm is the objective and how it is solved; hyperparameters are everything around it: window, subsampling of frequent words, the noise exponent, the shift $\\log k$, adding context vectors to word vectors."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what must hold for a comparison between methods to be fair?",
+        "marks": 1,
+        "model_answer": "Same corpus and preprocessing, same window, and each method tuned over the same budget of settings on held-out data; scored on several tasks, with the variation between runs reported."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: in the plant-room corpus *rejects* occurs in 2 of 80 pairs and *the* in 30. Find $p(c)$ and $p_{0.75}(c)$ for both, and the effect on PMI(tower, rejects) = 2.303 and PMI(chiller, the) = 0.288.",
+        "marks": 1,
+        "model_answer": "Our run: $p(\\textit{rejects})=0.025\\to0.0355$ and $p(\\textit{the})=0.375\\to0.271$. PMI(tower, rejects) falls to 1.951 and PMI(chiller, the) rises to 0.613: smoothing lifts rare contexts' probability, which cuts PMI's bias towards rare pairs."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: a new paper beats a counting baseline by 2 points, with the baseline run at its default settings. What would you ask before believing it?",
+        "marks": 1,
+        "model_answer": "Was the baseline given the same tuning budget and the same transferable tricks (smoothing, shift, subsampling)? How large is the run-to-run spread? Does the gain hold on other tasks and corpora? Without those, 2 points may be the tuning, not the method."
+      }
+    ],
+    "model_answer": "**Approach:** separate what a method *is* from what it is *run with*, then check that each method got the same help.\n\n**(i) Model:** SGNS, GloVe, SVD and PPMI vectors on the same benchmarks; algorithm = objective and solver, hyperparameters = everything transferable around it.\n\n**(ii) Assumptions:** same data, same window, equal tuning budget on held-out data, several tasks, spread reported.\n\n**(iii) Work it out:** PMI changes as follows. $p_{0.75}$ raises *rejects* from 0.025 to 0.0355 and lowers *the* from 0.375 to 0.271.\n\n$$\\boxed{\\begin{aligned}\\text{tower, rejects}&:2.303\\to1.951\\\\\\text{chiller, the}&:0.288\\to0.613\\end{aligned}}$$\n\nSmoothing <mark>shrinks PMI for rare contexts and raises it for common ones</mark>; word2vec builds it into its noise distribution, and a counting method can copy it in one line.\n\n**(iv) What if:** ask for the baseline tuned with the same budget and tricks, the spread over seeds, and other tasks.\n\n**Check:** $\\alpha=1$ gives back $p(c)$; $\\alpha=0$ makes every context equally likely. 0.75 sits between, so the effect has to be a partial flattening, and it is.\n\n:::tip A complete answer shows\n- algorithm versus hyperparameter, defined\n- what a fair comparison needs\n- 0.0355 and 0.271; 1.951 and 0.613\n- the questions to ask of a 2-point gain\n:::\n\n**Where people slip:** reading the paper as \"neural methods are useless\"; its claim is narrower: under equal tuning the methods are much closer than earlier reports suggested, and which one wins depends on the task.\n\n**Going further:** pick any recent embedding or retrieval paper. List which of its gains could transfer to its baseline, and whether the authors tried.",
+    "hint": "For (iii), raise each count to the power 0.75 before normalising, and remember PMI divides by p(c).",
+    "chapter": "ch-02"
+  },
+  {
+    "id": "pai-2-q28",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Original thinking",
+    "topic": "When a low-rank fit makes words alike",
+    "stem": "The plant-room PPMI matrix has rank 8, with singular values 2.941, 2.548, 2.377, 2.336, 2.217, 1.872, 1.760, 1.670. (a) What fraction of its squared size do the top 2 and the top 4 keep? (b) Our run: with full PPMI, *fan*'s nearest words are *pump* (1.0), *heat* (0.18), *air* (0.18); with rank-2 rows they are *pump*, *loop* and *heat*, all at 1.0. Explain what happened. (c) Word2vec at $d=300$ is a low-rank fit of shifted PMI. Design an experiment that tells whether low rank *helps* similarity (by merging true synonyms) or *hurts* it (by merging unrelated words). Say what result would prove each.",
+    "model_answer": "**Approach:** a rank-$r$ fit keeps the $r$ strongest directions; words that differ only along the dropped directions become identical. Whether that is generalisation or confusion is an empirical question, so design the test.\n\n**Given:** 8 singular values.<br>**To find:** kept energy; the reason for the merged neighbours; a test.\n\n**(a)** $\\sum\\sigma_i^2$ over all 8 is 40.55; the top 2 give 15.14 and the top 4 give 26.25:\n\n$$\\boxed{\\text{top }2:\\ 37.3\\,\\%,\\qquad\\text{top }4:\\ 64.7\\,\\%}$$\n\n**(b)** In two dimensions *fan*, *pump*, *loop* and *heat* project onto the same direction: their differences lie in the six dropped directions. Rank 2 cannot tell \"moves the air\" from \"rejects the heat\", so their cosines become 1. <mark>Low rank merges words whose differences are weak</mark>, and in a tiny corpus most differences are weak.\n\n**(c)** One possible design:\n1. Two word lists from outside the corpus: true synonym pairs, and unrelated pairs matched for frequency.\n2. Fit shifted PPMI on a large corpus; take rank $r=25,50,100,300$ and full.\n3. For each $r$ measure the cosine gap between synonym pairs and unrelated pairs, with confidence intervals over corpus resamples.\n4. *Helps* if the gap grows as $r$ falls to some middle value; *hurts* if unrelated pairs gain similarity faster than synonyms; also check rare words separately, where the effect should be largest.\n\n**Check:** (a) the fractions rise with $r$ and reach 100 % at $r=8$; (b) cosines of 1.0 between different words are only possible if their rows became parallel, which rank 2 forces for many words.\n\n:::tip A complete answer shows\n- 37.3 % and 64.7 %\n- the merge explained by dropped directions\n- a test with frequency-matched controls\n- a stated result for helps and for hurts\n:::\n\n**Where people slip:** judging by a handful of neighbour lists, which can be chosen to show either answer; and forgetting that rare words are where low rank changes most.\n\n**Going further:** in the weighted fit of word2vec, frequent cells weigh more. Predict whether rare words or common words get merged first, and how you would check it.",
+    "scheme": [
+      {
+        "step": "Squared singular values summed; 37.3 % and 64.7 %",
+        "marks": 1
+      },
+      {
+        "step": "Merge explained by the dropped directions",
+        "marks": 1
+      },
+      {
+        "step": "Experiment with external synonym and control pairs",
+        "marks": 1
+      },
+      {
+        "step": "Sweep over rank with intervals; rare words checked",
+        "marks": 1
+      },
+      {
+        "step": "Outcomes that would show helps and hurts",
+        "marks": 1
+      }
+    ],
+    "hint": "Square each singular value; the fraction kept is the sum of the top squares over the sum of all squares.",
+    "chapter": "ch-02"
   }
 ]
