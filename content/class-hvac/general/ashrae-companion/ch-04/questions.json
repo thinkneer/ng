@@ -1,0 +1,628 @@
+[
+ {
+  "id": "hv-ash-04-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A wall has films $R_{si}$ 0.13 and $R_{se}$ 0.04 m²K/W, 15 mm plaster ($k$ 0.72) on both faces, 200 mm block ($k$ 0.8) and 50 mm insulation ($k$ 0.034). Its U-value is about",
+  "options": [
+   "0.27 W/m²K",
+   "0.52 W/m²K",
+   "1.93 W/m²K",
+   "3.1 W/m²K"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $R = 0.13 + 0.021 + 0.25 + 1.471 + 0.021 + 0.04 = 1.93$ m²K/W, so $U = 1/1.93 = 0.52$ W/m²K. Option (c) is the resistance, not the U-value."
+ },
+ {
+  "id": "hv-ash-04-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "By Wien's law, sunlight (a source near 5800 K) peaks near",
+  "options": [
+   "0.05 µm",
+   "0.5 µm",
+   "5 µm",
+   "10 µm"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\lambda_\\text{max} = 2898/5800 = 0.50$ µm. A roof at 300 K peaks near 9.7 µm, which is why solar absorptivity and long-wave emissivity can differ."
+ },
+ {
+  "id": "hv-ash-04-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The linearised radiation coefficient $4\\varepsilon\\sigma T^3$ for a matt surface ($\\varepsilon$ = 0.9) near 300 K is about",
+  "options": [
+   "0.55 W/m²K",
+   "5.5 W/m²K",
+   "55 W/m²K",
+   "550 W/m²K"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $4 \\times 0.9 \\times 5.67\\times10^{-8} \\times 300^3 = 5.5$ W/m²K: larger than natural convection in still air (2–5 W/m²K)."
+ },
+ {
+  "id": "hv-ash-04-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Two identical insulated chilled-water pipes run in humid air, one with a black elastomeric jacket and one with bright aluminium cladding. Which statement is right?",
+  "options": [
+   "The clad pipe's surface runs warmer, so it is safer from sweating",
+   "Both surfaces run at the same temperature; cladding only protects against damage",
+   "The clad pipe's surface runs colder, so it needs thicker insulation to stay dry",
+   "The clad pipe gains more heat per metre"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Low emissivity cuts the outer film from about 8.6 to about 4 W/m²K, so more of the temperature drop falls outside and the surface runs colder. It actually gains *less* heat, which is why (d) is wrong."
+ },
+ {
+  "id": "hv-ash-04-q05",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** A white roof runs cooler than a black one because white paint has a lower long-wave emissivity.<br>**Reason (R):** White paint absorbs much less sunlight than black paint.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Both paints emit at about 0.9 in the long-wave infrared, so A's explanation is false. R is true and is the real reason: solar absorptivity about 0.25 against 0.9."
+ },
+ {
+  "id": "hv-ash-04-q06",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** In a balanced counterflow exchanger, halving the approach doubles the area needed for the same duty.<br>**Reason (R):** With equal capacity rates the temperature difference between the streams equals the approach along the whole exchanger.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** With a constant driving difference, $\\dot Q = UA\\cdot\\text{approach}$, so $A$ goes as one over the approach. R is exactly why A holds."
+ },
+ {
+  "id": "hv-ash-04-q07",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "An insulated wall has $U$ = 0.40 W/m²K. Uninsulated concrete columns with $U$ = 2.5 W/m²K make up 8 % of its area. Find the average U-value and say how much the columns add.",
+  "hint": "Add U-values weighted by area.",
+  "model_answer": "**Approach:** parallel paths, U-values weighted by area.\n\n$$\\begin{aligned}\\bar U &= 0.92 \\times 0.40 + 0.08 \\times 2.5\\\\ &= 0.568\\ \\text{W/m}^2\\text{K}\\end{aligned}$$\n\n<mark>The columns add 42 % to the wall's heat gain</mark> from 8 % of its area.\n\n:::tip A complete answer shows\n- average U\n- the increase\n:::\n\n**Where people slip:** averaging the R-values, which hides most of the bridge.",
+  "scheme": [
+   {
+    "step": "0.568 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "About 42 % more heat",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q08",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A 150 mm concrete roof slab ($k$ = 1.4 W/m K) has an outside film of $h$ = 20 W/m²K. Find its Biot number and say what it means.",
+  "hint": "Bi = hL/k.",
+  "model_answer": "**Approach:** compare the film with the internal resistance.\n\n$Bi = 20 \\times 0.15/1.4 = 2.1$\n\n<mark>Far above 0.1: the slab is not at one temperature</mark>; its inside lags the surface, so a lumped time constant is wrong and the heat equation (or the periodic solution) is needed.\n\n:::tip A complete answer shows\n- Bi = 2.1\n- what it means\n:::\n\n**Where people slip:** using the lumped model for a thick slab.",
+  "scheme": [
+   {
+    "step": "Bi = 2.1",
+    "marks": 1
+   },
+   {
+    "step": "Not lumped; inside lags",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q09",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "In a flooded evaporator the refrigerant boils at constant temperature. The water side has $NTU$ = 2. Find the effectiveness and the water leaving temperature if water enters at 12 °C and the refrigerant boils at 4 °C.",
+  "hint": "Boiling side: C_max is infinite, so C_r = 0.",
+  "model_answer": "**Approach:** $C_r = 0$, so $\\varepsilon = 1 - e^{-NTU}$ for any flow arrangement.\n\n$\\varepsilon = 1 - e^{-2} = 0.865$\n\n$T_\\text{out} = 12 - 0.865 \\times (12 - 4) = $ **5.1 °C**\n\n<mark>A further NTU would buy only about 0.12 more effectiveness.</mark>\n\n:::tip A complete answer shows\n- ε = 0.865\n- leaving 5.1 °C\n:::\n\n**Where people slip:** using the balanced formula when one side changes phase.",
+  "scheme": [
+   {
+    "step": "ε = 0.865",
+    "marks": 1
+   },
+   {
+    "step": "5.1 °C",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q10",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Use Berdahl–Martin, $\\varepsilon_\\text{sky} = 0.711 + 0.56(T_d/100) + 0.73(T_d/100)^2$, to find the clear-sky temperature on a day at 46 °C with a 20 °C dew point.",
+  "hint": "T_sky = ε^(1/4) T_air, in kelvin.",
+  "model_answer": "**Approach:** sky emissivity from the dew point, then the fourth root.\n\n$\\varepsilon_\\text{sky} = 0.711 + 0.112 + 0.029 = 0.852$\n\n$T_\\text{sky} = 0.852^{1/4} \\times 319.15 = 306.6$ K, <mark>about 33.5 °C</mark>, 12.5 K below the air.\n\n:::tip A complete answer shows\n- ε sky 0.852\n- T sky 33.5 °C\n:::\n\n**Where people slip:** taking the fourth root of a temperature in °C.",
+  "scheme": [
+   {
+    "step": "ε sky = 0.852",
+    "marks": 1
+   },
+   {
+    "step": "T sky ≈ 33.5 °C",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q11",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A DN100 chilled-water pipe at 6 °C has 19 mm of insulation: $R_\\text{ins}$ = 1.31 m K/W and $R_o$ = 0.243 m K/W, per metre. The air is at 35 °C with a 29 °C dew point. Find the surface temperature and the heat gain per metre, and say whether it sweats.",
+  "hint": "The surface sits where the resistance ratio puts it.",
+  "model_answer": "**Approach:** two resistances in series; the surface is the node between them.\n\n$$\\begin{aligned}T_s &= 35 - 29\\times\\frac{0.243}{1.553}\\\\ &= 30.5\\ ^\\circ\\text{C}\\end{aligned}$$\n\n$\\dot Q' = 29/1.553 = $ **18.7 W/m**\n\n<mark>30.5 °C is 1.5 K above the 29 °C dew point: dry, with a small margin.</mark>\n\n:::tip A complete answer shows\n- surface temperature\n- heat gain\n- verdict against the dew point\n:::\n\n**Where people slip:** checking only the heat gain and never the surface.",
+  "scheme": [
+   {
+    "step": "T_s = 30.5 °C",
+    "marks": 1
+   },
+   {
+    "step": "18.7 W/m",
+    "marks": 1
+   },
+   {
+    "step": "Dry, 1.5 K margin",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q12",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Water ($Pr$ = 10.5, $k$ = 0.572 W/m K) flows in a smooth 12.7 mm tube at $Re$ = 3000. Find $h$ by Gnielinski and by Dittus–Boelter ($Nu = 0.023Re^{0.8}Pr^{0.4}$), and say which to trust.",
+  "hint": "f = (0.790 ln Re − 1.64)^−2.",
+  "model_answer": "**Approach:** both correlations at the same $Re$ and $Pr$.\n\n$f = 0.0456$; Gnielinski $Nu$ = 25.8, $h$ = **1160 W/m²K**.\n\nDittus–Boelter $Nu$ = 35.6, $h$ = 1600 W/m²K.\n\n<mark>Trust Gnielinski: Dittus–Boelter is 38 % high near transition.</mark>\n\n:::tip A complete answer shows\n- Gnielinski h\n- Dittus–Boelter h\n- which to trust and why\n:::\n\n**Where people slip:** applying Dittus–Boelter below $Re$ ≈ 10 000.",
+  "scheme": [
+   {
+    "step": "Gnielinski 1160 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "Dittus–Boelter 1600 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "Gnielinski; DB high near transition",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q13",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Aerated concrete block has $\\alpha$ = 2.2 × 10⁻⁷ m²/s. Treating a 200 mm wall as a thick solid, find the daily penetration depth, the fraction of the surface swing left at 200 mm and its time lag.",
+  "hint": "δ = √(αP/π), P = 86 400 s.",
+  "model_answer": "**Approach:** periodic solution of the heat equation.\n\n$\\delta = \\sqrt{2.2\\times10^{-7}\\times86400/\\pi} = 77.8$ mm\n\n$e^{-200/77.8} = $ **0.077**\n\nLag $= (200/77.8)\\times24/2\\pi = $ **9.8 h**\n\n<mark>Low diffusivity damps the wave in a thinner layer.</mark>\n\n:::tip A complete answer shows\n- δ\n- amplitude fraction\n- lag\n:::\n\n**Where people slip:** using $k$ instead of $\\alpha$.",
+  "scheme": [
+   {
+    "step": "δ = 78 mm",
+    "marks": 1
+   },
+   {
+    "step": "0.077 of the swing",
+    "marks": 1
+   },
+   {
+    "step": "9.8 h lag",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q14",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A balanced counterflow plate exchanger must pass 3 MW with an 8 K change on each side and a 1.5 K approach. Clean $U$ = 5500 W/m²K. Find NTU, effectiveness and area.",
+  "hint": "NTU = ΔT/approach for balanced counterflow.",
+  "model_answer": "**Approach:** constant approach along a balanced counterflow exchanger.\n\n$NTU = 8/1.5 = 5.33$; $\\varepsilon = 8/9.5 = 0.842$\n\n$$\\begin{aligned}A &= \\frac{3\\times10^6}{5500\\times1.5}\\\\ &= 364\\ \\text{m}^2\\end{aligned}$$\n\n<mark>At 1 K approach it would need 545 m².</mark>\n\n:::tip A complete answer shows\n- NTU\n- ε\n- area\n:::\n\n**Where people slip:** using an LMTD from the inlet temperatures.",
+  "scheme": [
+   {
+    "step": "NTU 5.33",
+    "marks": 1
+   },
+   {
+    "step": "ε 0.842",
+    "marks": 1
+   },
+   {
+    "step": "364 m²",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q15",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: insulation against condensation",
+  "stem": "A DN100 steel pipe (outside diameter 114.3 mm) carries water at 6 °C through air at 35 °C with a 29 °C dew point. Insulation has $k$ = 0.035 W/m K; take the outer film as $h$ = 8.6 W/m²K (black jacket). Derive the per-metre resistances and find the thickness that keeps the surface at 30 °C or above, and the heat gain at that thickness.",
+  "hint": "Write T_s as a function of r2 and try thicknesses.",
+  "model_answer": "**Approach:** cylinder conduction in series with the outer film; the surface node must clear the dew point by 1 K.\n\n**Given:** $r_1$ = 57.15 mm, $T_w$ 6 °C, $T_a$ 35 °C, $k$ 0.035, $h$ 8.6<br>**To find:** thickness for $T_s \\ge$ 30 °C, heat gain\n\n**Model:** $R_\\text{ins} = \\ln(r_2/r_1)/2\\pi k$, $R_o = 1/(h\\,2\\pi r_2)$, $T_s = T_a - (T_a - T_w)R_o/(R_\\text{ins} + R_o)$.\n\n**Solution:** 13 mm gives 28.6 °C (sweats); 19 mm gives 30.4 °C. Solving exactly:\n\n$$\\boxed{t = 17.2\\ \\text{mm}\\ \\Rightarrow\\ 19\\ \\text{mm}}$$\n\nAt 19 mm: $R_\\text{ins}$ = 1.31, $R_o$ = 0.243 m K/W, gain **18.7 W/m**.\n\n**Check:** bare, the pipe would gain about 90 W/m and drip; the answer sits between. ✓\n\n:::tip A complete answer shows\n- both resistances\n- surface temperature at trial thicknesses\n- thickness\n- heat gain\n:::\n\n**Where people slip:** sizing on heat gain alone; ignoring radiation in $h$.\n\n**Going further:** with bright cladding ($h$ ≈ 4) what thickness is needed?",
+  "scheme": [
+   {
+    "step": "Cylinder resistance",
+    "marks": 1
+   },
+   {
+    "step": "Outer film resistance",
+    "marks": 1
+   },
+   {
+    "step": "T_s expression",
+    "marks": 1
+   },
+   {
+    "step": "Thickness ≈ 17 mm → 19 mm",
+    "marks": 1
+   },
+   {
+    "step": "18.7 W/m",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q16",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: thermal bridges and the wall limit",
+  "stem": "A wall has plaster 15 mm ($k$ 0.72) both sides, 200 mm block ($k$ 0.8) and insulation ($k$ 0.034), films 0.13 and 0.04 m²K/W. Columns, 10 % of the area, are 250 mm concrete ($k$ 1.7). The limit is an average of 0.48 W/m²K including columns. (a) Find the average U with 50 mm insulation in the field and bare columns. (b) What field thickness would meet 0.48 if columns stay bare? (c) What thickness meets it if the same insulation is wrapped over the columns too?",
+  "hint": "Bare columns alone contribute 0.1 × U_column to the average.",
+  "model_answer": "**Approach:** series layers for each path, parallel paths by area.\n\n**Given:** layers as stated<br>**To find:** average U in three cases\n\n**(a)** Field $U$ = 0.518; bare column $U$ = 2.79; average **0.745 W/m²K**: fails.\n\n**(b)** Bare columns contribute $0.1 \\times 2.79 = 0.279$, so the field must reach $(0.48 - 0.279)/0.9 = 0.224$, $R$ = 4.47:\n\n$$\\begin{aligned}t &= (4.47 - 0.46)\\times0.034\\\\ &= 0.136\\ \\text{m}\\end{aligned}$$\n\n**(c)** Wrapping both paths: solve $0.9U_f + 0.1U_c = 0.48$:\n\n$$\\boxed{t \\approx 56\\ \\text{mm}}$$\n\n<mark>Wrapping the columns saves 80 mm of insulation over the whole wall.</mark>\n\n**Check:** at 56 mm, $U_f$ = 0.478 and $U_c$ = 0.502. ✓\n\n:::tip A complete answer shows\n- average U with bare columns\n- field thickness with bare columns\n- thickness with wrapped columns\n- the lesson\n:::\n\n**Where people slip:** meeting the limit in the field and forgetting the columns count.\n\n**Going further:** how does a two-dimensional calculation change (a)?",
+  "scheme": [
+   {
+    "step": "Field and column U",
+    "marks": 1
+   },
+   {
+    "step": "Average 0.745",
+    "marks": 1
+   },
+   {
+    "step": "Bare columns: 136 mm",
+    "marks": 1
+   },
+   {
+    "step": "Wrapped: about 56 mm",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: wrap the bridges",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q17",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: the sunlit roof",
+  "stem": "A flat roof sees $G$ = 1000 W/m² at noon, air at 46 °C, sky at 33.5 °C, wind film $h$ = 17 W/m²K, $\\varepsilon$ = 0.9 and $U$ = 0.30 W/m²K to a room at 24 °C. Write the energy balance and find the surface temperature and heat into the room for (a) a dark finish, $\\alpha$ = 0.9, and (b) a white finish, $\\alpha$ = 0.3.",
+  "hint": "Iterate T_s; start near 70 °C for the dark roof.",
+  "model_answer": "**Approach:** steady energy balance on the roof surface; radiation in kelvin.\n\n**Model:** $\\alpha G = \\varepsilon\\sigma(T_s^4 - T_\\text{sky}^4) + h(T_s - T_a) + U(T_s - T_i)$\n\n**(a)** Iterating: $T_s$ = **78 °C**; radiation 329, convection 555, conduction **16.3 W/m²**.\n\n**(b)** $T_s$ = **55 °C**; radiation 139, convection 151, conduction **9.3 W/m²**.\n\n$$\\boxed{\\text{white roof: }43\\ \\%\\ \\text{less heat in}}$$\n\n**Check:** (a) $329 + 555 + 16 = 900 = 0.9 \\times 1000$. ✓\n\n:::tip A complete answer shows\n- the balance\n- dark T_s and flows\n- white T_s and flows\n- the comparison\n:::\n\n**Where people slip:** °C in the $T^4$ term; dropping the sky radiation.\n\n**Going further:** what if dust raises the white roof's absorptivity to 0.5?",
+  "scheme": [
+   {
+    "step": "Energy balance",
+    "marks": 1
+   },
+   {
+    "step": "Dark 78 °C",
+    "marks": 1
+   },
+   {
+    "step": "Dark 16.3 W/m²",
+    "marks": 1
+   },
+   {
+    "step": "White 55 °C, 9.3 W/m²",
+    "marks": 1
+   },
+   {
+    "step": "43 % less",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q18",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: approach and area at an ETS",
+  "stem": "An energy transfer station passes 5 MW in a balanced counterflow plate exchanger: network water 5 → 14 °C, building water 15 → 6 °C. Clean $U$ = 6000 W/m²K. Derive the NTU from the approach, find the area, then the area for a 0.5 K approach and for a 1 K approach with fouling 0.00002 m²K/W.",
+  "hint": "Balanced counterflow: the approach is constant.",
+  "model_answer": "**Approach:** equal capacity rates make the stream gap constant; $\\dot Q = UA\\cdot\\text{approach}$.\n\n**Given:** 5 MW, ΔT 9 K, approach 1 K, $U$ 6000<br>**To find:** NTU, areas\n\n**Model:** $C\\,dT_h = C\\,dT_c$, so the gap is constant: $NTU = \\Delta T/\\text{approach} = 9$, $\\varepsilon = 0.9$.\n\n$$\\begin{aligned}A &= \\frac{5\\times10^6}{6000\\times1}\\\\ &= 833\\ \\text{m}^2\\end{aligned}$$\n\n0.5 K: **1667 m²**. Fouled: $1/U = 1/6000 + 0.00002$, $U$ = 5360, $A$ = **933 m²**.\n\n<mark>Halving the approach doubles the area; fouling adds 12 %.</mark>\n\n**Check:** $\\varepsilon = NTU/(1 + NTU) = 0.9 = 9/10$. ✓\n\n:::tip A complete answer shows\n- derivation of NTU\n- 833 m²\n- 1667 m²\n- 933 m²\n:::\n\n**Where people slip:** treating approach as a small correction to area.\n\n**Going further:** how many degrees warmer could the network run if the approach fell to 0.5 K?",
+  "scheme": [
+   {
+    "step": "Constant gap derived",
+    "marks": 1
+   },
+   {
+    "step": "NTU 9, ε 0.9",
+    "marks": 1
+   },
+   {
+    "step": "833 m²",
+    "marks": 1
+   },
+   {
+    "step": "1667 m²",
+    "marks": 1
+   },
+   {
+    "step": "933 m² fouled",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q19",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: water-side h at part load",
+  "stem": "Chilled water at 7 °C ($\\nu$ = 1.427 mm²/s, $Pr$ = 10.5, $k$ = 0.572 W/m K) flows in 12.7 mm coil tubes at 1.5 m/s at full load and 0.4 m/s at part load. Find $Re$, $f$, $Nu$ and $h$ by Gnielinski at both speeds, compare Dittus–Boelter, and say what it means for the coil.",
+  "hint": "Re = VD/ν; Gnielinski needs f first.",
+  "model_answer": "**Approach:** Gnielinski at each speed; the friction factor carries the physics.\n\n**Given:** $D$ 12.7 mm, two speeds<br>**To find:** $h$ both ways\n\n**1.5 m/s:** $Re$ = 13 350, $f$ = 0.0291, $Nu$ = 120.6, $h$ = **5430 W/m²K** (Dittus–Boelter 5290).\n\n**0.4 m/s:** $Re$ = 3560, $f$ = 0.0430, $Nu$ = 31.9, $h$ = **1435 W/m²K** (Dittus–Boelter 1840, 28 % high).\n\n<mark>At part load the water film falls almost fourfold and nears transition</mark>: the coil's water side can become controlling, and a laminar drop below $Re$ ≈ 2300 would collapse it further.\n\n**Check:** $h$ ratio 3.8 for a speed ratio 3.75, as $Nu \\propto Re^{0.8}$ to $Re^{1}$ suggests near transition. ✓\n\n:::tip A complete answer shows\n- Re both\n- f both\n- h both\n- DB comparison\n- meaning\n:::\n\n**Where people slip:** using Dittus–Boelter at low $Re$.\n\n**Going further:** at what speed does the flow become laminar?",
+  "scheme": [
+   {
+    "step": "Re both speeds",
+    "marks": 1
+   },
+   {
+    "step": "f both",
+    "marks": 1
+   },
+   {
+    "step": "h full load 5430",
+    "marks": 1
+   },
+   {
+    "step": "h part load 1435",
+    "marks": 1
+   },
+   {
+    "step": "DB comparison and meaning",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q20",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: the daily heat wave",
+  "stem": "A thick dense-concrete roof slab ($k$ 1.4 W/m K, $\\rho$ 2300 kg/m³, $c$ 880 J/kg K) has its outer surface swinging ±25 K about its daily mean. Treating it as a semi-infinite solid, find $\\alpha$, the penetration depth, the swing and the lag at 150 mm, and say what the model leaves out.",
+  "hint": "δ = √(αP/π); lag = (x/δ)(P/2π).",
+  "model_answer": "**Approach:** periodic solution of the heat equation.\n\n$\\alpha = 1.4/(2300\\times880) = 6.92\\times10^{-7}$ m²/s\n\n$\\delta = \\sqrt{\\alpha \\times 86400/\\pi} = 138$ mm\n\nAt 150 mm: $e^{-1.087} = 0.337$, swing **±8.4 K**, lag **4.2 h**.\n\n<mark>Mass trims the peak and delays it; it does not change the daily mean.</mark>\n\n**Left out:** the slab is finite (the wave reflects at the inside face), insulation and the inside film change the result, and the real surface swing is not a pure sine. A load method that follows time does this properly (Ch 18).\n\n**Check:** 150 mm is about one δ, so about $e^{-1}$ of the swing. ✓\n\n:::tip A complete answer shows\n- α\n- δ\n- swing\n- lag\n- limits\n:::\n\n**Where people slip:** expecting mass to reduce the average heat flow.\n\n**Going further:** what is the swing at 300 mm?",
+  "scheme": [
+   {
+    "step": "α",
+    "marks": 1
+   },
+   {
+    "step": "δ = 138 mm",
+    "marks": 1
+   },
+   {
+    "step": "±8.4 K",
+    "marks": 1
+   },
+   {
+    "step": "4.2 h",
+    "marks": 1
+   },
+   {
+    "step": "What it leaves out",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-04-q21",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: wind on a roof",
+  "stem": "*A 20 m flat roof is in a 3 m/s wind. Air film properties at 55 °C: $\\nu$ = 1.847 × 10⁻⁵ m²/s, $k$ = 0.0284 W/m K, $Pr$ = 0.704. Mixed flat-plate correlation: $\\overline{Nu} = (0.037Re_L^{0.8} - 871)Pr^{1/3}$.*",
+  "hint": "Re_L = VL/ν.",
+  "parts": [
+   {
+    "stem": "Find $Re_L$.",
+    "marks": 1,
+    "model_answer": "3.25 × 10⁶: turbulent over most of the roof."
+   },
+   {
+    "stem": "Find $h$ from the correlation.",
+    "marks": 1,
+    "model_answer": "Nu = 4560, h = 6.5 W/m²K."
+   },
+   {
+    "stem": "Compare with the field fit $h = 5.7 + 3.8V$.",
+    "marks": 1,
+    "model_answer": "17.1 W/m²K, about 2.6 times more."
+   },
+   {
+    "stem": "Why the difference, and which to use?",
+    "marks": 1,
+    "model_answer": "Real roofs are rough, gusty and have sharp edges that trip turbulence; use field data for the number."
+   }
+  ],
+  "model_answer": "**Approach:** smooth-plate theory against field measurement.\n\n**(i)** $Re_L = 3\\times20/1.847\\times10^{-5} = 3.25\\times10^6$.\n\n**(ii)** $Nu = 4560$, $h = 4560\\times0.0284/20 = 6.5$ W/m²K.\n\n**(iii)** $5.7 + 3.8\\times3 = 17.1$ W/m²K.\n\n**(iv)** <mark>Roughness, gusts and edges raise the real coefficient</mark>; the theory gives trends, the field fit gives design numbers.\n\n**Check:** with 6.5 instead of 17 the dark roof would be about 99 °C, hotter than measured roofs. ✓\n\n:::tip A complete answer shows\n- Re\n- h from theory\n- field h\n- the reason\n:::\n\n**Where people slip:** trusting a smooth-plate correlation for a real roof."
+ },
+ {
+  "id": "hv-ash-04-q22",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cladding on cold pipes",
+  "stem": "*The DN100 pipe of Q15 is to get bright aluminium cladding over 19 mm insulation. The outer film falls from 8.6 to about 4.0 W/m²K (radiation 5.8 → 0.6).*",
+  "hint": "Same resistance ratio, smaller h.",
+  "parts": [
+   {
+    "stem": "Find the new outer resistance per metre.",
+    "marks": 1,
+    "model_answer": "1/(4.0 × 2π × 0.07615) = 0.52 m K/W."
+   },
+   {
+    "stem": "Find the surface temperature.",
+    "marks": 1,
+    "model_answer": "35 − 29 × 0.52/1.83 = 26.7 °C."
+   },
+   {
+    "stem": "Does it sweat?",
+    "marks": 1,
+    "model_answer": "Yes: 2.3 K below the 29 °C dew point."
+   },
+   {
+    "stem": "Give two fixes.",
+    "marks": 1,
+    "model_answer": "Thicker insulation (about 34 mm at constant h; 40 mm with the full model) or a high-emissivity cladding finish."
+   }
+  ],
+  "model_answer": "**Approach:** only $h$ changes; recompute the node.\n\n**(i)** $R_o = 0.52$ m K/W.\n\n**(ii)** $T_s = 26.7$ °C.\n\n**(iii)** <mark>Below the 29 °C dew point: it sweats.</mark>\n\n**(iv)** About 34 mm at a constant $h$ of 4 (40 mm once $h_c$ is recomputed), or painted / high-emissivity cladding.\n\n**Check:** heat gain falls to 15.9 W/m: less heat in, yet a wetter pipe. ✓\n\n:::tip A complete answer shows\n- R out\n- T_s\n- verdict\n- fixes\n:::\n\n**Where people slip:** thinking less heat gain means a safer pipe."
+ },
+ {
+  "id": "hv-ash-04-q23",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: dust on a condenser coil",
+  "stem": "*An air-cooled condenser coil has air-side $h$ = 60 W/m²K, fins 92 % of the air-side area at fin efficiency 0.80. Dust adds a fouling resistance of 0.004 m²K/W on the air side (our assumed value). The air side controls $UA$.*",
+  "hint": "η_o = 1 − (A_f/A)(1 − η_f).",
+  "parts": [
+   {
+    "stem": "Find the overall surface efficiency.",
+    "marks": 1,
+    "model_answer": "0.816."
+   },
+   {
+    "stem": "Find the clean and fouled air-side resistance per m² of air-side area.",
+    "marks": 1,
+    "model_answer": "1/(0.816 × 60) = 0.0204; fouled 0.0244 m²K/W."
+   },
+   {
+    "stem": "By how much does UA fall?",
+    "marks": 1,
+    "model_answer": "To 0.836 of clean, about 16 %."
+   },
+   {
+    "stem": "If the clean coil ran at an LMTD of 10 K, what happens to the condensing temperature?",
+    "marks": 1,
+    "model_answer": "LMTD rises to about 12 K, so condensing rises about 2 K: roughly 6–7 % more compressor power at 3.4 %/K."
+   }
+  ],
+  "model_answer": "**Approach:** resistances in series on the air side.\n\n**(i)** $\\eta_o = 1 - 0.92\\times0.20 = 0.816$.\n\n**(ii)** 0.0204 clean, 0.0244 fouled.\n\n**(iii)** $UA$ falls 16 %.\n\n**(iv)** <mark>LMTD 10 → 12 K: condensing about 2 K higher</mark>, about 7 % more compressor power (Ch 2).\n\n**Check:** same heat rejected, so $UA\\cdot LMTD$ is constant. ✓\n\n:::tip A complete answer shows\n- η_o\n- resistances\n- UA drop\n- effect on condensing\n:::\n\n**Where people slip:** treating dust as a small change; it is a resistance in series with the whole air film."
+ },
+ {
+  "id": "hv-ash-04-q24",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: a steel hanger through insulation",
+  "stem": "*The insulated pipe of Q15 (19 mm, 18.7 W/m) is hung every 2 m by a 10 mm steel rod ($k$ = 50 W/m K) clamped straight to the pipe, crossing 25 mm of insulation to the outside air.*",
+  "hint": "Rod conduction resistance R = L/(kA).",
+  "parts": [
+   {
+    "stem": "Find the rod's conduction resistance.",
+    "marks": 1,
+    "model_answer": "0.025/(50 × 7.85 × 10⁻⁵) = 6.4 K/W."
+   },
+   {
+    "stem": "Find the heat through one rod with 29 K across it.",
+    "marks": 1,
+    "model_answer": "About 4.6 W."
+   },
+   {
+    "stem": "Compare with the pipe's gain over 2 m.",
+    "marks": 1,
+    "model_answer": "About 12 % extra."
+   },
+   {
+    "stem": "What is the bigger problem, and the fix?",
+    "marks": 1,
+    "model_answer": "The rod's outer end is near the water temperature, far below the dew point, so it drips; use insulated pipe supports (load-bearing insulation blocks) with the vapour barrier continuous."
+   }
+  ],
+  "model_answer": "**Approach:** a steel rod is a parallel path through the insulation.\n\n**(i)** $R = L/kA = 6.4$ K/W.\n\n**(ii)** $29/6.4 = 4.6$ W.\n\n**(iii)** $4.6/(2\\times18.7) = 12\\ \\%$.\n\n**(iv)** <mark>The cold rod sweats and wets the insulation</mark>; use insulated supports with a continuous vapour barrier.\n\n**Check:** steel's $k$ is 1400 times the insulation's, so even a thin rod matters. ✓\n\n:::tip A complete answer shows\n- R\n- heat per rod\n- share\n- condensation and fix\n:::\n\n**Where people slip:** checking heat only and missing the sweating rod."
+ }
+]
