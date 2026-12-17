@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, poem-02 (Keeping Quiet): the commonest guide reading had crept in as the poet's words ('dead in winter, alive in spring' in 9 places); the book says only 'seems dead, later proves alive'. grep every file of the chapter (notes, Must know, formulas, cards, figure labels, old answers) for a disputed phrase before ticking.
+- Watch the pronouns in a poem: 'we will count' → 'I'll count … you keep quiet … I will go' is a clean 2-mark question and an extract part.
+- Hedges carry meaning: 'perhaps' and 'might' make the poem an invitation, not a promise; one extract part asks about them.
+- A translated poem: the side note names the original (title, collection, year) but the book's translation is the text; never quote more than a few words (the translator's work is in copyright).
+- content-check flags an ng-steps drawing reused on a card if circles touch the viewBox edge: widen the notes viewBox (-10 0 340 200), the card follows.
 - 17 Dec, poem-01 (short poem): even a one-sentence poem had 4 slips (destination, 'to play', 'says nothing', a placeholder device line). Read the poem as a chain of verbs (doze → realise → put away → look out → look again → say → smile) and test each one.
 - For a very short poem, the *About the poet*, *Before you read*, glossary and *Notice* box carry half the examinable facts: give them their own sections and an ng-fill each, and turn the *Before you read* question into the 5-mark article.
 - Never leave 'identify from the text' placeholders in notes: name a device with its words or drop it.

@@ -15,14 +15,16 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Poet:** Pablo Neruda, Chilean, Nobel laureate (1971).
+- **Poet of Keeping Quiet:** Pablo Neruda (1904–1973), Chilean, Nobel Prize 1971.
+- **Neruda's real name:** Neftali Ricardo Reyes Basoalto, born in Parral, Chile.
+- **Pablo Neruda is:** a pen name, not his birth name.
 - **The request:** count to twelve, then keep still — no speaking, no moving arms.
-- **Twelve:** hours on a clock, months of a year — a complete cycle, a small measurable pause.
-- **No language:** languages divide; silence unites.
+- **Significance of twelve:** clock hours, months of a year; a complete, measurable pause.
+- **Not speaking any language:** languages divide; silence unites.
 - **Not moving arms:** stop the restless activity that does harm.
 - **Exotic moment:** rare, never experienced — without rush or engines.
 - **Sudden strangeness:** the shared feeling that would unite everyone for once.
-- **Fishermen:** would stop harming whales — end of exploitation of nature.
+- **The fishermen in the cold sea:** would stop harming whales — end of exploitation of nature.
 - **Man gathering salt:** would look at his hurt hands — the worker finally notices his own wounds.
 - **Green wars:** wars against the environment / wars made to look new.
 - **Wars with gas, with fire:** chemical and conventional weapons.
@@ -30,12 +32,18 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Clean clothes:** free of blood and guilt.
 - **Walk with brothers in the shade:** enemies become brothers at rest.
 - **Not total inactivity:** the poet wants no truck with death; life is what it is about.
-- **Single-minded:** obsessed with keeping life moving; never understand ourselves.
+- **Single-minded about motion:** obsessed with keeping life moving; never understand ourselves.
 - **The sadness:** of never understanding ourselves and threatening ourselves with death.
-- **Earth's lesson:** seems dead in winter, proves alive in spring — stillness hides life.
-- **Ending:** count to twelve again, keep quiet, the poet goes.
-- **Devices:** symbolism, imagery, paradox/irony, repetition, antithesis, free verse, direct address.
-- **Themes:** introspection, peace, brotherhood, environment, critique of haste, renewal.
+- **The Earth's lesson:** seems dead, later proves alive; stillness hides life.
+- **Winter and spring:** our example of the Earth's lesson; the poem names no season.
+- **The ending:** count to twelve again; *you* keep quiet, *I* will go.
+- **Voice shift at the end:** 'we will count' becomes 'I'll count', 'you keep quiet'.
+- **Have no truck with:** to refuse to deal with or tolerate something.
+- **Stop for how long:** the poem asks us to stop for one second.
+- **Stanzas of Keeping Quiet:** eight, of very different lengths; length follows the thought.
+- **Try this out task:** sit still for about five minutes, then note any change.
+- **Devices in Keeping Quiet:** symbolism, imagery, paradox/irony, repetition, antithesis, free verse, direct address.
+- **Themes of Keeping Quiet:** introspection, peace, brotherhood, environment, critique of haste, renewal.
 
 ## Key formulas
 
@@ -52,7 +60,7 @@ Green wars (environment) · gas and fire (chemical, conventional) · victory wit
 :::
 
 :::formula Stillness vs death — value points
-Not total inactivity · no truck with death · life is the point · we are single-minded about motion · never understand ourselves · Earth: dead in winter, alive in spring · pause = renewal.
+Not total inactivity · no truck with death · life is the point · we are single-minded about motion · never understand ourselves · Earth: seems dead, proves alive · pause = renewal.
 :::
 
 ## Answer skeletons
@@ -76,6 +84,9 @@ Not total inactivity · no truck with death · life is the point · we are singl
 - The warriors would put on clean clothes.
 - The poet does not want total inactivity.
 - The Earth teaches that apparent death hides life.
+- The book glosses 'no truck with' as refusing to deal with something.
+- Neruda won the Nobel Prize for Literature in 1971.
+- The poem ends with the poet saying he will go.
 
 ## Mark-losing traps
 
@@ -89,6 +100,10 @@ Give the environmental reading; add the "fresh/new wars" reading as a second mea
 
 :::tip Twelve
 Clock and calendar, not an arbitrary number; mention the completed cycle.
+:::
+
+:::tip Winter is your example
+The poem says only that things seem dead and later prove alive. Winter to spring is a fine example, but do not quote it as the poet's words.
 :::
 
 :::tip Who is "we"

@@ -1,7 +1,7 @@
 # Keeping Quiet — value points
 
 :::formula Keeping Quiet — the poem in six moves
-Count to twelve, keep still · exotic moment without rush or engines · fishermen spare whales, salt-gatherer sees his hands · wars stop, clean clothes, brothers in shade · not death but life — understand ourselves · Earth's lesson, count again, poet goes
+Count to twelve, keep still · exotic moment without rush or engines · fishermen spare whales, salt-gatherer sees his hands · wars stop, clean clothes, brothers in shade · not death but life — understand ourselves · Earth's lesson, count again: you keep quiet, I will go
 :::
 
 :::formula Stillness requested — value points
@@ -17,9 +17,9 @@ No total inactivity · no truck with death · life is what it is about · single
 :::
 
 :::formula Earth's lesson — value points
-Winter looks dead · spring proves alive · stillness hides life getting ready · pause = renewal, not end · hope
+Seems dead, later proves alive · e.g. a tree in winter, a seed in soil · stillness hides life getting ready · pause = renewal, not end · hope
 :::
 
 :::formula Devices and themes — value points
-Symbolism (twelve, engines, clean clothes, winter) · imagery · paradox · repetition · antithesis · free verse, direct address · introspection · peace · brotherhood · environment · anti-haste
+Symbolism (twelve, engines, clean clothes, the sleeping Earth) · imagery · paradox · repetition · antithesis · free verse, direct address · introspection · peace · brotherhood · environment · anti-haste
 :::
