@@ -246,6 +246,27 @@
    ]
   },
   {
+   "id": "time-step",
+   "word": "time step",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TIME STEP",
+   "short": "the small interval ε by which a calculation moves forward",
+   "senses": [
+    {
+     "meaning": "The small interval of time, often written ε or Δt, by which a step-by-step calculation advances; smaller steps are more accurate but need more arithmetic.",
+     "example": "With a time step of 0.1 an orbit takes about 40 steps.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "numerical-method"
+   ]
+  },
+  {
    "id": "tirade",
    "word": "tirade",
    "kind": "word",
@@ -593,6 +614,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A straight line that touches a curve at one point and runs in the curve's direction there; its slope is the derivative at that point.",
+     "example": "The tangent to a distance–time curve gives the speed at that instant.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ]

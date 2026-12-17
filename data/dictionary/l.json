@@ -125,6 +125,28 @@
    ]
   },
   {
+   "id": "leapfrog-method",
+   "word": "leapfrog method",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LEEP-frog METH-ud",
+   "short": "stepping with velocities at half steps between the positions",
+   "senses": [
+    {
+     "meaning": "A step-by-step method that keeps positions at whole steps and velocities at half steps, each moving the other forward; it is far more accurate than using start-of-step velocities and keeps energy nearly constant.",
+     "example": "The leapfrog method traces a planet's ellipse and brings it back to its start.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "numerical-method",
+    "time-step"
+   ]
+  },
+  {
    "id": "leaving-group",
    "word": "leaving group",
    "kind": "term",
@@ -229,6 +251,28 @@
     "denticity",
     "chelate",
     "coordination-compound"
+   ]
+  },
+  {
+   "id": "limit",
+   "word": "limit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIM-it",
+   "short": "the value a quantity settles towards as something shrinks to zero",
+   "senses": [
+    {
+     "meaning": "In calculus, the value that a quantity gets closer and closer to as another quantity (such as a time interval) is made smaller without end.",
+     "example": "Average speeds over 0.1 s, 0.01 s and 0.001 s head towards a limit of 19.6 m/s.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "derivative",
+    "instantaneous-speed"
    ]
   },
   {

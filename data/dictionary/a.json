@@ -902,6 +902,27 @@
    ]
   },
   {
+   "id": "area-under-the-curve",
+   "word": "area under the curve",
+   "kind": "phrase",
+   "pos": "noun phrase",
+   "say": "AIR-ee-uh under the CURV",
+   "short": "the area between a graph and its axis; on a speed graph, the distance",
+   "senses": [
+    {
+     "meaning": "The area between a graph's line and the horizontal axis, found by adding thin strips. Under a speed–time graph it is the distance travelled; under an acceleration–time graph, the change of speed.",
+     "example": "Under a speed line rising from 0 to 29.4 m/s in 3 s, the area is a triangle of 44.1 m.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "integral"
+   ]
+  },
+  {
    "id": "armature",
    "word": "armature",
    "kind": "term",
@@ -1120,6 +1141,27 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "average-speed",
+   "word": "average speed",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AV-ridge SPEED",
+   "short": "total distance divided by the total time taken",
+   "senses": [
+    {
+     "meaning": "The distance covered in an interval divided by the time the interval lasts; it hides every speeding up and slowing down inside the interval.",
+     "example": "A bus covering 60 km in 2 hours has an average speed of 30 km/h, even if it sometimes went at 50.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "instantaneous-speed"
    ]
   },
   {
@@ -1426,6 +1468,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The rate of change of velocity, a = dv/dt, the second derivative of position; it can be non-zero while the speed is zero, as at the top of a throw.",
+     "example": "A ball at the top of its flight has zero speed but an acceleration of 9.8 m/s² downwards.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],
