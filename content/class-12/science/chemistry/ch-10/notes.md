@@ -11,17 +11,27 @@ A living cell is built from non-living molecules: carbohydrates for energy and s
 
 ## Carbohydrates: what they are and how they are sorted
 
-Carbohydrates are the sugars, starch and cellulose. Chemically they are **optically active polyhydroxy aldehydes or ketones**, or compounds that give these on hydrolysis. The old idea, "hydrates of carbon" with formula $\ce{C_x(H2O)_y}$, does not hold up: ethanoic acid, $\ce{C2H4O2}$, fits the formula and is no carbohydrate, while the sugar rhamnose, $\ce{C6H12O5}$, does not fit it.
+Carbohydrates are the sugars, starch and cellulose. Chemically they are **[[optically active|optical-activity]] polyhydroxy [[aldehydes|aldehyde]] or [[ketones|ketone]]**, or compounds that give these on [[hydrolysis]]. The old idea, "hydrates of carbon" with formula $\ce{C_x(H2O)_y}$, does not hold up: ethanoic acid, $\ce{C2H4O2}$, fits the formula and is no carbohydrate, while the sugar rhamnose, $\ce{C6H12O5}$, does not fit it.
 
 They are sorted by what hydrolysis does to them.
 
-- **Monosaccharides** cannot be hydrolysed to anything simpler: glucose, fructose, ribose.
+- **[[Monosaccharides|monosaccharide]]** cannot be hydrolysed to anything simpler: glucose, fructose, ribose.
 - **Oligosaccharides** give two to ten monosaccharide units. The important ones are **disaccharides**: sucrose, maltose, lactose.
 - **Polysaccharides** give a very large number of units: starch, cellulose, glycogen. They are not sweet and are called non-sugars.
 
-A second sorting is by behaviour. A **reducing sugar** reduces Tollens' reagent and Fehling's solution. All monosaccharides are reducing sugars, whether they are aldoses or ketoses.
+A second sorting is by behaviour. A **[[reducing sugar|reducing-sugar]]** reduces Tollens' reagent and [[Fehling's solution|fehlings-solution]]. All monosaccharides are reducing sugars, whether they are aldoses or ketoses.
 
 Monosaccharides are named by their carbonyl group and number of carbons. One with an aldehyde group is an **aldose**; one with a ketone group is a **ketose**. Glucose, with six carbons and –CHO, is an aldohexose. Fructose, with six carbons and C=O, is a ketohexose.
+
+```ng-fill
+id: sort-carbohydrates
+title: Sort the carbohydrate
+cols: Carbohydrate | Class | Reducing?
+row: glucose | [[monosaccharide, aldohexose]] | [[yes]]
+row: fructose | [[monosaccharide, ketohexose]] | [[yes]]
+row: sucrose | [[disaccharide]] | [[no]]
+row: starch | [[polysaccharide]] | [[no (a non-sugar)]]
+```
 
 **In one breath:** Carbohydrates are polyhydroxy aldehydes or ketones, sorted by hydrolysis into mono-, oligo- and polysaccharides; sugars that reduce Tollens' and Fehling's reagents are reducing sugars, and all monosaccharides are.
 
@@ -74,7 +84,7 @@ The open-chain structure explains a great deal, but three facts contradict it.
 
 All three are explained if the aldehyde group is not free. The –OH on C5 adds across the C1 aldehyde, inside the same molecule, to form a hemiacetal. The result is a six-membered ring of five carbons and one oxygen, called a **pyranose** ring.
 
-Ring closure makes C1 a new asymmetric carbon, so the –OH on it can point two ways. These are the two forms: **α-D-glucose**, with the C1 –OH below the plane of the ring in the usual drawing, and **β-D-glucose**, with it above. Isomers that differ only in configuration at C1 are **anomers**, and C1 is the anomeric carbon.
+Ring closure makes C1 a new asymmetric carbon, so the –OH on it can point two ways. These are the two forms: **α-D-glucose**, with the C1 –OH below the plane of the ring in the usual drawing, and **β-D-glucose**, with it above. Isomers that differ only in configuration at C1 are **[[anomers|anomer]]**, and C1 is the anomeric carbon.
 
 ```ng-figure
 id: haworth-glucose
@@ -118,11 +128,18 @@ channel: Khan Academy
 note: Then draw the open-chain glucose and its α and β Haworth rings, and mark the anomeric carbon C1.
 ```
 
+```ng-explain
+id: why-pentaacetate-no-oxime
+prompt: In three lines, explain why glucose pentaacetate does not react with hydroxylamine, though glucose itself forms an oxime.
+lines: 3
+answer: In the pentaacetate the C1 –OH of the ring is acetylated, so the ring cannot open and there is no free –CHO. Glucose itself has a free –OH at C1: in solution a little of it opens to the chain with –CHO, which reacts with hydroxylamine.
+```
+
 **In one breath:** Glucose fails Schiff's and $\ce{NaHSO3}$ tests and has α and β forms because C1 and the C5 –OH close a six-membered pyranose ring; the two forms differ only at C1 and are anomers. Fructose forms a five-membered furanose ring.
 
 ## Disaccharides: two units, one linkage
 
-Two monosaccharides join when an –OH of one reacts with an –OH of the other and water is lost. The oxygen bridge between them is a **glycosidic linkage**.
+Two monosaccharides join when an –OH of one reacts with an –OH of the other and water is lost. The oxygen bridge between them is a **[[glycosidic linkage|glycosidic-linkage]]**.
 
 Whether a disaccharide is a reducing sugar depends on one thing: is an anomeric carbon left free? A free anomeric –OH lets the ring open to show the carbonyl group, and the sugar reduces Tollens' and Fehling's reagents. If both anomeric carbons are used up in the linkage, neither ring can open.
 
@@ -135,6 +152,8 @@ Whether a disaccharide is a reducing sugar depends on one thing: is an anomeric 
 :::
 
 Sucrose is the odd one out: its linkage joins the two anomeric carbons to each other.
+
+<aside class="side-note"><b>Side note:</b> Lactose is split in the gut by the enzyme lactase. Many adults make little lactase, so lactose reaches the large intestine unsplit and gut bacteria ferment it, giving gas and cramps: lactose intolerance.</aside>
 
 Sucrose is dextrorotatory. Hydrolysis gives an equal mixture of glucose (+52.5°) and fructose (−92.4°). Fructose turns light to the left more strongly than glucose turns it to the right, so the mixture is laevorotatory. The sign of rotation has inverted, and the product is called **invert sugar**.
 
@@ -163,9 +182,9 @@ prompt: Why is sucrose a non-reducing sugar?
 
 ## Polysaccharides: storage and structure
 
-**Starch** is the energy store of plants. It is a polymer of α-glucose with two components. **Amylose**, about 15–20%, is water-soluble: a long *unbranched* chain of 200–1000 units joined C1–C4. **Amylopectin**, about 80–85%, is insoluble and *branched*: the chains are C1–C4 and the branches are attached through C1–C6 linkages.
+**Starch** is the energy store of plants. It is a [[polymer]] of α-glucose with two components. **Amylose**, about 15–20%, is water-soluble: a long *unbranched* chain of 200–1000 units joined C1–C4. **Amylopectin**, about 80–85%, is insoluble and *branched*: the chains are C1–C4 and the branches are attached through C1–C6 linkages.
 
-**Cellulose** is the structural material of plant cell walls and the most abundant organic substance on Earth. It is a straight chain made only of **β**-glucose, joined C1–C4. That one difference, β in place of α, changes everything: the chains pack into strong fibres, and human enzymes, which fit the α linkage, cannot digest it.
+**[[Cellulose|cellulose]]** is the structural material of plant cell walls and the most abundant organic substance on Earth. It is a straight chain made only of **β**-glucose, joined C1–C4. That one difference, β in place of α, changes everything: the chains pack into strong fibres, and human enzymes, which fit the α linkage, cannot digest it.
 
 **Glycogen** is the energy store of animals, found in liver, muscle and brain. Its structure is like amylopectin but more highly branched, and it is sometimes called animal starch. When the body needs glucose, enzymes break glycogen down.
 
@@ -179,38 +198,67 @@ row: Role | energy store in plants | cell walls of plants
 row: Digested by humans? | yes | no (we lack the enzyme for β-links)
 ```
 
+<aside class="side-note"><b>Side note:</b> The cellulose we eat passes through as dietary fibre. It holds water, adds bulk and keeps the gut moving, and bacteria in the large intestine ferment part of it.</aside>
+
+```ng-numerical
+id: starch-to-glucose
+title: Glucose from starch
+question: Each glucose unit in starch is $\ce{C6H10O5}$ (162 g mol⁻¹); hydrolysis adds one water to each unit. What mass of glucose (180 g mol⁻¹) does complete hydrolysis of {{m}} g of starch give?
+var: m | 10 | 100 | 5
+let: n = m/162
+answer: 180*n
+unit: g
+dp: 1
+tol: 2
+step: $(\ce{C6H10O5})_n + n\,\ce{H2O} \to n\,\ce{C6H12O6}$
+step: Units: $\dfrac{ {{m}} }{162}={{n:4}}$ mol
+step: Glucose: $ {{n:4}}\times180=$ **{{180*n:1}} g** (more than the starch: water has been added)
+```
+
 **In one breath:** Starch (plants) is α-glucose as unbranched amylose plus branched amylopectin; glycogen (animals) is like amylopectin but more branched; cellulose is straight-chain β-glucose, which is why it is fibrous and indigestible to us.
 
 ## Amino acids
 
-Proteins are polymers of **α-amino acids**: compounds with an amino group and a carboxyl group on the same carbon, $\ce{R-CH(NH2)-COOH}$. About twenty of them occur in proteins, differing only in the side chain R.
+Proteins are polymers of **α-[[amino acids|amino-acid]]**: compounds with an amino group and a carboxyl group on the same carbon, $\ce{R-CH(NH2)-COOH}$. About twenty of them occur in proteins, differing only in the side chain R.
 
 They are classed in two ways. By the balance of groups: **neutral** if amino and carboxyl groups are equal in number, **acidic** with more carboxyl groups, **basic** with more amino groups. And by diet: **non-essential** amino acids can be made in the body; **essential** amino acids cannot and must come from food. Valine, leucine and lysine are essential; glycine and alanine are not.
 
-Amino acids behave more like salts than like simple amines or acids: they are colourless crystalline solids, high-melting and water-soluble. The reason is that in water the carboxyl group loses a proton and the amino group gains one, giving a dipolar ion with both charges in one molecule.
+Amino acids behave more like salts than like simple amines or acids: they are colourless crystalline solids, high-melting and water-soluble. The reason is that in water the carboxyl group loses a proton and the amino group gains one, giving a dipolar ion with both charges in one molecule, a [[zwitterion]].
 
 :::formula Zwitterion
 **Zwitterion:** $\ce{H3N+-CHR-COO-}$, neutral overall, but carrying both a positive and a negative charge
 :::
 
-As a zwitterion an amino acid can react with both acids and bases; it is **amphoteric**.
+As a zwitterion an amino acid can react with both acids and bases; it is **[[amphoteric]]**.
 
 Every α-amino acid except glycine has four different groups on the α-carbon and is optically active. Glycine has two hydrogens there. Most naturally occurring amino acids have the L configuration.
+
+```ng-fill
+id: amino-acid-classes
+title: Describe the amino acid
+cols: Amino acid | Class and diet
+row: glycine | [[neutral; non-essential; not optically active]]
+row: valine | [[neutral; essential]]
+row: lysine | [[basic (extra –NH₂); essential]]
+row: aspartic acid | [[acidic (extra –COOH); non-essential]]
+```
 
 **In one breath:** α-Amino acids carry $\ce{-NH2}$ and –COOH on one carbon and exist as zwitterions, which makes them salt-like and amphoteric; essential ones must come from the diet; all but glycine are optically active, mostly L.
 
 ## Proteins: four levels of structure
 
-Amino acids join when the carboxyl group of one reacts with the amino group of the next, losing water. The amide bond formed, –CO–NH–, is a **peptide bond**. Two amino acids give a dipeptide (one peptide bond), three a tripeptide (two bonds), many a polypeptide. A polypeptide of more than about a hundred residues, with a molar mass above 10 000 u, is called a protein.
+Amino acids join when the carboxyl group of one reacts with the amino group of the next, losing water. The amide bond formed, –CO–NH–, is a **[[peptide bond|peptide-bond]]**. Two amino acids give a dipeptide (one peptide bond), three a tripeptide (two bonds), many a polypeptide. A polypeptide of more than about a hundred residues, with a molar mass above 10 000 u, is called a [[protein]].
 
 By overall shape there are two kinds. **Fibrous proteins** have chains lying side by side, held by hydrogen and disulphide bonds; they are insoluble in water. Keratin in hair and myosin in muscle are examples. **Globular proteins** have chains folded into a compact, roughly spherical shape and are usually soluble. Insulin and albumin are examples.
 
 The structure is described at four levels.
 
 - **Primary:** the sequence of amino acids in the chain. Change one and it is a different protein.
-- **Secondary:** the regular shape a chain takes because of hydrogen bonds between C=O and N–H groups of the backbone. In the **α-helix** one chain coils into a right-handed spiral, each N–H bonded to a C=O further along the same chain. In the **β-pleated sheet** chains lie stretched out side by side, hydrogen-bonded to their neighbours.
+- **Secondary:** the regular shape a chain takes because of [[hydrogen bonds|hydrogen-bond]] between C=O and N–H groups of the backbone. In the **α-helix** one chain coils into a right-handed spiral, each N–H bonded to a C=O further along the same chain. In the **β-pleated sheet** chains lie stretched out side by side, hydrogen-bonded to their neighbours.
 - **Tertiary:** the overall folding of the whole chain, which produces the fibrous or globular shape. It is held by hydrogen bonds, disulphide links, van der Waals forces and electrostatic attraction.
 - **Quaternary:** the arrangement of two or more polypeptide chains (subunits) relative to one another.
+
+<aside class="side-note"><b>Side note:</b> Sickle-cell disease comes from one change in primary structure: in the β-chain of haemoglobin, one glutamic acid is replaced by valine. The changed protein clumps when oxygen is low and bends red cells into stiff sickles that block small vessels.</aside>
 
 ```ng-figure
 id: protein-secondary
@@ -227,7 +275,7 @@ part: 230, 60 | β-pleated sheet | Stretched chains lying side by side.
 part: 210, 61 | H-bonds between chains | Link neighbouring strands.
 ```
 
-**Denaturation.** Heat, or a change in pH, breaks the hydrogen bonds that hold the folded shape. The helix uncoils, the globule unfolds, and the protein loses its biological activity. The secondary and tertiary structures are destroyed, but the **primary structure remains intact**: the peptide bonds are not broken. The coagulation of egg white on boiling and the curdling of milk are everyday examples.
+**[[Denaturation|denaturation]].** Heat, or a change in pH, breaks the hydrogen bonds that hold the folded shape. The helix uncoils, the globule unfolds, and the protein loses its biological activity. The secondary and tertiary structures are destroyed, but the **primary structure remains intact**: the peptide bonds are not broken. The [[coagulation]] of egg white on boiling and the curdling of milk are everyday examples.
 
 :::tip
 In denaturation the primary structure survives. Writing that "the protein breaks into amino acids" describes hydrolysis, not denaturation, and loses the mark.
@@ -258,19 +306,60 @@ step: The helix uncoils and the globule unfolds: **secondary and tertiary** stru
 step: The **peptide bonds stay intact**: primary structure survives, but biological activity is lost (denaturation).
 ```
 
+```ng-video
+id: watch-protein-structure
+title: Overview of protein structure | Macromolecules | Biology | Khan Academy
+youtube: https://www.youtube.com/watch?v=MODnIkQvyz0
+channel: Khan Academy
+note: Then draw a short chain of four amino acids, ring the three peptide bonds, and write one line for each of the four levels of structure.
+```
+
+```ng-numerical
+id: peptide-bonds-count
+title: Counting peptide bonds
+question: A single polypeptide chain is built from {{n}} amino acids. How many peptide bonds does it have, and how many water molecules were lost making it?
+var: n | 20 | 150 | 1
+answer: n-1
+unit: peptide bonds
+dp: 0
+tol: 1
+step: Each new amino acid joins with one peptide bond and loses one $\ce{H2O}$
+step: A chain of $n$ units has $n-1$ links: ${{n}}-1=$ **{{n-1}} peptide bonds**
+step: Water lost: also **{{n-1}}** molecules
+```
+
 **In one breath:** Peptide bonds (–CO–NH–) link amino acids. Primary structure is the sequence, secondary the α-helix or β-sheet from backbone hydrogen bonds, tertiary the overall fold, quaternary the assembly of subunits. Denaturation destroys all but the primary.
 
 ## Enzymes
 
-Enzymes are the catalysts of living cells, and almost all of them are globular proteins. Without them the reactions of life would be far too slow at body temperature. They work by lowering the activation energy of a reaction, as any catalyst does.
+[[Enzymes|enzyme]] are the [[catalysts|catalyst]] of living cells, and almost all of them are globular proteins. Without them the reactions of life would be far too slow at body temperature. They work by lowering the [[activation energy|activation-energy]] of a reaction, as any catalyst does.
 
 What sets them apart is how **specific** they are. Each enzyme acts on one reaction or one type of substrate: maltase hydrolyses maltose to glucose and nothing else. They are needed only in very small amounts, and they work best at a particular temperature and pH. Enzymes are usually named after the substrate or the reaction, with the ending *-ase*; those that catalyse oxidation of one substrate with reduction of another are oxidoreductases.
+
+Specificity comes from shape. The folded chain leaves a pocket, the active site, into which only the right substrate fits. Anything that unfolds the protein, such as heat or a wrong pH, destroys the pocket, and the enzyme stops working.
+
+<aside class="side-note"><b>Side note:</b> A blood test can measure enzymes. Liver cells hold enzymes such as ALT; when the cells are damaged they leak out, and a high ALT level in a blood test points to liver injury.</aside>
+
+```ng-video
+id: watch-enzymes
+title: Enzymes and activation energy | Grade 12 | Chemistry | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=cSjgcZqysP4
+channel: Khan Academy India - English
+note: Then sketch an energy profile with and without an enzyme, and mark the activation energy on both.
+```
+
+```ng-explain
+id: why-enzyme-fails-hot
+prompt: In three lines, explain why an enzyme from the human body stops working at 60 °C, though raising temperature usually speeds reactions up.
+lines: 3
+answer: An enzyme works only in its folded shape, whose active site fits the substrate. At 60 °C the hydrogen bonds holding the fold break, the protein is denatured, the active site is lost, and catalysis stops; the primary structure is still there.
+```
 
 **In one breath:** Enzymes are globular proteins that catalyse biological reactions by lowering activation energy; they are highly specific, needed in tiny amounts and work best at an optimum temperature and pH.
 
 ## Vitamins
 
-Vitamins are organic compounds needed in the diet in small amounts for particular biological functions. The body cannot make most of them, and a shortage of any one causes a specific deficiency disease.
+[[Vitamins|vitamin]] are organic compounds needed in the diet in small amounts for particular biological functions. The body cannot make most of them, and a shortage of any one causes a specific deficiency disease.
 
 They are classed by solubility, and the classification has a practical consequence. **Fat-soluble** vitamins, **A, D, E and K**, are stored in the liver and in fatty tissue. **Water-soluble** vitamins, the **B group and C**, are readily excreted in urine and cannot be stored, so they must be supplied regularly. Vitamin $\ce{B12}$ is the exception: it is water-soluble but is stored.
 
@@ -304,7 +393,7 @@ prompt: Name the fat-soluble vitamins.
 
 ## Nucleic acids
 
-Nucleic acids carry heredity. **DNA** stores the genetic information; **RNA** helps turn it into proteins. Both are long chains of **nucleotides**.
+Nucleic acids carry heredity. **[[DNA|dna]]** stores the genetic information; **RNA** helps turn it into proteins. Both are long chains of **[[nucleotides|nucleotide]]**.
 
 <aside class="discovery discovery--story" id="story-franklin"><span class="discovery__kicker">True story · London, 1952 to 1953</span><b class="discovery__title">Photo 51 and the double helix</b>
 <svg class="story__strip" viewBox="0 0 360 144" role="img" aria-label="Three panels: an X-ray photograph with an X-shaped pattern of spots; a double helix; a virus particle" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(4,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><rect x="22" y="12" width="70" height="80" rx="4"/><circle cx="57" cy="52" r="30" fill="currentColor" opacity="0.12" stroke="none"/><circle cx="41" cy="24" r="2.2" fill="#E0B400" stroke="none"/><circle cx="73" cy="24" r="2.2" fill="#E0B400" stroke="none"/><circle cx="45" cy="31" r="2.2" fill="#E0B400" stroke="none"/><circle cx="69" cy="31" r="2.2" fill="#E0B400" stroke="none"/><circle cx="49" cy="38" r="2.2" fill="#E0B400" stroke="none"/><circle cx="65" cy="38" r="2.2" fill="#E0B400" stroke="none"/><circle cx="53" cy="45" r="2.2" fill="#E0B400" stroke="none"/><circle cx="61" cy="45" r="2.2" fill="#E0B400" stroke="none"/><circle cx="61" cy="59" r="2.2" fill="#E0B400" stroke="none"/><circle cx="53" cy="59" r="2.2" fill="#E0B400" stroke="none"/><circle cx="65" cy="66" r="2.2" fill="#E0B400" stroke="none"/><circle cx="49" cy="66" r="2.2" fill="#E0B400" stroke="none"/><circle cx="69" cy="73" r="2.2" fill="#E0B400" stroke="none"/><circle cx="45" cy="73" r="2.2" fill="#E0B400" stroke="none"/><circle cx="73" cy="80" r="2.2" fill="#E0B400" stroke="none"/><circle cx="41" cy="80" r="2.2" fill="#E0B400" stroke="none"/></g><text x="60.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">May 1952:</text><text x="60.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">Photo 51</text><g transform="translate(123,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><path d="M30,10 C80,24 80,38 30,52 C80,66 80,80 30,94" class="u"/><path d="M84,10 C34,24 34,38 84,52 C34,66 34,80 84,94"/><path d="M44,17 H70" stroke-width="1.5"/><path d="M52,31 H62" stroke-width="1.5"/><path d="M44,45 H70" stroke-width="1.5"/><path d="M44,59 H70" stroke-width="1.5"/><path d="M52,73 H62" stroke-width="1.5"/><path d="M44,87 H70" stroke-width="1.5"/></g><text x="179.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">April 1953:</text><text x="179.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">the double helix</text><g transform="translate(242,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><path d="M56,24 L80,38 V66 L56,80 L32,66 V38 Z" class="u"/><path d="M56,24 V14 M80,38 l8,-5 M80,66 l8,5 M56,80 v10 M32,66 l-8,5 M32,38 l-8,-5" /><circle cx="56" cy="52" r="10" fill="#E0B400" stroke="currentColor" stroke-width="1.5"/></g><text x="298.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">Then: world-class</text><text x="298.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">virus research</text></svg>
@@ -401,8 +490,19 @@ prompt: Which bases are purines?
 
 ## Hormones
 
-Hormones are chemical messengers. They are made in the **endocrine glands**, released straight into the bloodstream, and carried to the organ where they act. Chemically they are a mixed group: **steroids** such as the sex hormones oestrogens and androgens; **polypeptides** such as insulin; and **amino acid derivatives** such as adrenaline and thyroxine.
+[[Hormones|hormone]] are chemical messengers. They are made in the **endocrine glands**, released straight into the bloodstream, and carried to the organ where they act. Chemically they are a mixed group: **steroids** such as the sex hormones oestrogens and androgens; **polypeptides** such as insulin; and **amino acid derivatives** such as adrenaline and thyroxine.
 
 Their job is to keep the body's activities in balance. **Insulin** and **glucagon**, both from the pancreas, hold blood glucose within a narrow range: insulin lowers it when it rises, glucagon raises it when it falls. **Adrenaline** and noradrenaline prepare the body to respond to stress. **Thyroxine**, made in the thyroid gland, contains iodine. Too little of it, hypothyroidism, causes lethargy and weight gain, and lack of iodine in the diet enlarges the thyroid gland (goitre); that is why table salt is iodised. Too much, hyperthyroidism, speeds everything up.
+
+```ng-fill
+id: hormone-fill
+title: Hormones: type and job
+cols: Hormone | Type | Job
+row: insulin | [[polypeptide]] | [[lowers blood glucose]]
+row: glucagon | polypeptide | [[raises blood glucose]]
+row: thyroxine | [[amino acid derivative (has iodine)]] | [[sets the pace of metabolism]]
+row: adrenaline | amino acid derivative | [[readies the body for stress]]
+row: oestrogens | [[steroid]] | sex hormones
+```
 
 **In one breath:** Hormones are messengers from endocrine glands carried by blood: steroids, polypeptides or amino acid derivatives. Insulin and glucagon balance blood glucose; thyroxine contains iodine, and its shortage is linked to hypothyroidism and goitre.
