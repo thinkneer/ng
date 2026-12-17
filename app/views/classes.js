@@ -16,6 +16,42 @@ const AFTER_12_NOTES = {
 // the stream's subjects (admin request, 17 Dec 2026: "Science is only Physics, Chemistry, Maths, Bio"). Data and routes
 // are unchanged: a language still lives in each stream's subject list.
 export const isLanguage = (id) => /^(english|hindi|sanskrit|urdu)(-|$)/.test(id);
+// Core, Elective… are CBSE's course names; students know the books. So a class shows one tile per language
+// ("English"), and its page lists the books by name with a small Core / Elective tag (admin decision, 17 Dec 2026).
+const family = (id) => id.split('-')[0];
+const familyName = (f) => ({ english: 'English', hindi: 'हिन्दी', sanskrit: 'संस्कृत', urdu: 'Urdu' }[f] || f);
+const courseTag = (sub) => sub.name.replace(/^(English|Hindi|Sanskrit|Urdu)\s*/i, '') || sub.name;
+/** A unit's book: "Literature: Flamingo (prose)" → Flamingo · prose; "Kaleidoscope: poetry" → Kaleidoscope · poetry.
+ *  Units without a book name (Reading Skills, Writing, Fiction) return book null. */
+function bookOf(u) {
+  if (u.book) return { book: u.book, part: u.part || '' };
+  const n = String(u.name || '').replace(/^Literature:\s*/i, '');
+  const m = n.match(/^([^:(]+?)\s*(?::\s*(.+)|\((.+)\))?$/);
+  if (!m || !/^Literature:|:/.test(u.name)) return { book: null, part: '' };
+  return { book: m[1].trim(), part: (m[2] || m[3] || '').trim() };
+}
+/** Every language subject of a class, one entry per family: { f, name, subs: [{ sub, stream }] } (live stream first). */
+function languagesOf(cls) {
+  const out = [];
+  const mine = store.settings.stream;
+  const streams = [...cls.streams].sort((a, b) => (b.status === 'live') - (a.status === 'live') || (b.id === mine) - (a.id === mine));
+  for (const st of streams) for (const x of st.subjects) {
+    if (!isLanguage(x.id)) continue;
+    let g = out.find((o) => o.f === family(x.id));
+    if (!g) out.push(g = { f: family(x.id), name: familyName(family(x.id)), subs: [] });
+    const have = g.subs.find((s) => s.sub.id === x.id);
+    const better = x.status === 'live' && st.status === 'live';
+    if (!have) g.subs.push({ sub: x, stream: st });
+    else if (better && !(have.sub.status === 'live' && have.stream.status === 'live')) Object.assign(have, { sub: x, stream: st });
+  }
+  const pos = (id) => cls.streams.flatMap((st) => st.subjects.map((x) => x.id)).indexOf(id);
+  for (const g of out) {
+    g.subs.sort((a, b) => pos(a.sub.id) - pos(b.sub.id));
+    g.live = g.subs.some((s) => s.sub.status === 'live' && s.stream.status === 'live');
+    g.books = [...new Set(g.subs.flatMap((s) => (s.sub.units || []).map((u) => bookOf(u).book).filter(Boolean)))];
+  }
+  return out;
+}
 
 const streamName = (id) => ({ general: 'All subjects', science: 'Science', commerce: 'Commerce', humanities: 'Humanities' }[id] || id);
 
@@ -45,18 +81,7 @@ export async function streams(route) {
   const { cls } = await data.resolve(route.classId);
   if (!cls) return notFound();
   if (streamless(cls.id)) return subjectsOf({ ...route, streamId: 'general' });
-  // One row per language subject, opening it in a stream where it is live (the student's own stream first).
-  const langs = [];
-  const order = [...cls.streams].sort((a, b) => (b.id === store.settings.stream) - (a.id === store.settings.stream));
-  for (const st of order) for (const x of st.subjects) {
-    if (!isLanguage(x.id)) continue;
-    const have = langs.find((l) => l.sub.id === x.id);
-    const href = x.status === 'live' && st.status === 'live' ? routeFor(cls.id, st.id, x.id) : '';
-    if (!have) langs.push({ sub: x, href });
-    else if (!have.href && href) { have.sub = x; have.href = href; }
-  }
-  const pos = (id) => cls.streams.flatMap((st) => st.subjects.map((x) => x.id)).indexOf(id);
-  langs.sort((a, b) => pos(a.sub.id) - pos(b.sub.id));
+  const langs = languagesOf(cls);
   return {
     title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/home',
     html: html`${largeTitle(cls.name, { eyebrow: 'Choose your stream' })}
@@ -69,10 +94,10 @@ export async function streams(route) {
         }))}
       </div>
       ${langs.length ? raw(`<div class="section-head"><h2>Languages</h2></div>
-      <div class="list">${langs.map(({ sub, href }) => String(listItem({
-        href, title: sub.name, sub: sub.status === 'live' ? 'For every stream' : 'Coming soon',
-        leading: icon('book'), leadingStyle: sub.status === 'live' ? '' : 'background:var(--surface-2);color:var(--text-2)',
-        trailing: sub.status === 'live' ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>',
+      <div class="list">${langs.map((g) => String(listItem({
+        href: `#/${cls.id}/${g.f}`, title: g.name, sub: g.books.length ? esc(g.books.join(' · ')) : (g.live ? 'Every stream' : 'Coming soon'),
+        leading: icon('book'), leadingStyle: g.live ? '' : 'background:var(--surface-2);color:var(--text-2)',
+        trailing: g.live ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>',
       }))).join('')}</div>`) : ''}`,
   };
 }
@@ -90,7 +115,7 @@ export async function subjectsOf(route) {
   const title = streamless(cls.id) ? cls.name : `${cls.name} ${stream.name}`;
   // Streams list only their own subjects; languages sit on a shelf of their own below (classes 9–10 keep one shelf).
   const split = !streamless(cls.id) && /^\d+$/.test(cls.id);
-  const langs = split ? shown.filter((s) => isLanguage(s.id)) : [];
+  const langs = split ? languagesOf(cls).filter((g) => g.subs.some((x) => x.stream.id === stream.id)) : [];
   const core = split ? shown.filter((s) => !isLanguage(s.id)) : shown;
   const shelf = (list) => list.map((s) => {
     const paper = exams?.papers?.find((p) => p.subject === s.id);
@@ -104,7 +129,7 @@ export async function subjectsOf(route) {
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}
       <div class="shelf rise">${shelf(core)}</div>
-      ${langs.length ? raw(`<div class="section-head"><h2>Languages</h2></div><div class="shelf rise">${shelf(langs).map(String).join('')}</div>`) : ''}
+      ${langs.length ? raw(`<div class="section-head"><h2>Languages</h2></div><div class="shelf rise">${langs.map((g) => String(cover({ id: g.f, name: g.name, colour: g.subs[0].sub.colour || '7A8699', metaLeft: g.books.join(' · ') }, { href: g.live ? `#/${cls.id}/${g.f}` : '', sub: g.live ? `${g.books.length || g.subs.length} books` : 'Soon', soon: !g.live }))).join('')}</div>`) : ''}
       ${cls.id === 'hvac' ? raw(`<div class="list mt-4">${String(listItem({ href: '#/glossary', title: 'HVAC glossary', sub: 'Every term you can tap in the HVAC books · only you see it', leading: icon('book'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }))}</div>`) : ''}
       ${hidden ? raw(`<p class="t-footnote t-2 mt-4">${hidden} more subject${hidden > 1 ? 's are' : ' is'} not open for you yet. Your admin decides which subjects you see.</p>`) : ''}
       ${/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">${esc(AFTER_12_NOTES[cls.id] || 'Books after Class 12. Each book names its sources on its subject page.')}</p>`)}${!/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Syllabus: the current rationalised CBSE syllabus${stream.subjects.find((s) => s.syllabus_year) ? ` (${esc(stream.subjects.find((s) => s.syllabus_year).syllabus_year)})` : ''}. Links to NCERT and CBSE are on each subject page.</p>`)}`,
@@ -128,6 +153,57 @@ export async function subjectsOf(route) {
         location.hash = '#/today';
       });
     },
+  };
+}
+
+/** #/12/english — one page for a language: every book of every course (Core, Elective…), by book name. */
+export async function language(route) {
+  const { cls } = await data.resolve(route.classId);
+  if (!cls) return notFound();
+  const g = languagesOf(cls).find((x) => x.f === route.lang);
+  if (!g) return notFound();
+  const progress = store.progress() || {};
+  const books = []; // { book, tag, parts: [{ part, unit, chapters }], sub, stream }
+  const other = [];
+  for (const { sub, stream } of g.subs) {
+    const tag = courseTag(sub);
+    for (const u of sub.units || []) {
+      const { book, part } = bookOf(u);
+      const list = book ? books : other;
+      const key = book || u.name;
+      let b = list.find((x) => x.book === key && x.sub.id === sub.id);
+      if (!b) list.push(b = { book: key, tag, parts: [], sub, stream });
+      b.parts.push({ part: book ? part : '', unit: u });
+    }
+  }
+  const live = (sub, stream) => sub.status === 'live' && stream.status === 'live';
+  const row = (c, u, sub, stream, part) => {
+    const avail = [c.items?.cards && `${c.cards} cards`, c.items?.questions && `${c.questions} Qs`].filter(Boolean);
+    const done = progress.tracker?.[`${sub.id}/${c.id}`]?.R1 ? '<span class="badge badge--live" title="Revised once">R1</span>' : '';
+    return String(listItem({ href: routeFor(cls.id, stream.id, sub.id, c.id), title: c.title, sub: esc([part, ...avail].filter(Boolean).join(' · ')), leading: esc(String(c.number ?? '')), leadingStyle: `--unit:#${u.colour || sub.colour || '7A8699'}`, trailing: done }));
+  };
+  const section = (b) => {
+    const ready = [], coming = [];
+    for (const { part, unit } of b.parts) for (const c of unit.chapters) (data.chapterReady(c) && live(b.sub, b.stream) ? ready : coming).push({ c, unit, part });
+    const multi = b.parts.length > 1;
+    return `<div class="section-head"><h2>${esc(b.book)} <span class="badge">${esc(b.tag)}</span></h2></div>
+      ${ready.length ? `<div class="list">${ready.map(({ c, unit, part }) => row(c, unit, b.sub, b.stream, multi ? part.replace(/^./, (x) => x.toUpperCase()) : '')).join('')}</div>` : ''}
+      ${coming.length ? `<p class="coming-line t-footnote t-2"><span class="badge badge--soon">Coming</span> ${coming.map(({ c }) => esc(c.title)).join(' &nbsp;·&nbsp; ')}</p>` : ''}`;
+  };
+  const exams = await data.examsFor(cls.id, g.subs[0].stream.id).catch(() => null);
+  const papers = g.subs.map(({ sub, stream }) => {
+    const paper = exams?.papers?.find((p) => p.subject === sub.id);
+    return String(listItem({ href: live(sub, stream) ? routeFor(cls.id, stream.id, sub.id) : '', title: `${courseTag(sub)} paper`, sub: esc([sub.name, paper && `Paper ${fmt(paper.date)}`, live(sub, stream) ? 'units and marks, exam mode, timeline' : 'Coming soon'].filter(Boolean).join(' · ')), leading: icon('clock'), leadingStyle: `--unit:#${sub.colour || '7A8699'}` }));
+  }).join('');
+  const back = cls.streams.some((s) => s.id === store.settings.stream) ? `#/${cls.id}/${store.settings.stream}` : `#/${cls.id}`;
+  return {
+    title: g.name, largeTitle: true, tab: 'subjects', back, wide: true,
+    html: html`${largeTitle(g.name, { eyebrow: cls.name })}
+      <p class="t-2 t-subhead mb-2">Every ${esc(g.name)} book for ${esc(cls.name)}, by name. The tag says which paper it is for: <span class="badge">Core</span> (every stream) or <span class="badge">Elective</span> (if you took it).</p>
+      ${raw(books.map(section).join(''))}
+      ${raw(other.map(section).join(''))}
+      <div class="section-head mt-6"><h2>Papers and marks</h2></div>
+      <div class="list">${raw(papers)}</div>`,
   };
 }
 
