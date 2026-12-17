@@ -1,6 +1,6 @@
 {
  "$schema": "../schemas/library.schema.json",
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
@@ -503,6 +503,77 @@
    "bio": "महादेवी वर्मा फ़र्रुख़ाबाद में जन्मीं और प्रयाग महिला विद्यापीठ की प्रधानाचार्य रहीं। वे छायावाद के चार स्तंभों में हैं; उनकी कविता में वेदना और करुणा है।\n\n*यामा* पर उन्हें ज्ञानपीठ पुरस्कार मिला। *स्मृति की रेखाएँ* और *अतीत के चलचित्र* में उन्होंने आसपास के लोगों और पशु-पक्षियों के मार्मिक रेखाचित्र लिखे। उनकी रचनाएँ कॉपीराइट में हैं।",
    "colour": "884EA0",
    "native": "Mahadevi Verma"
+  },
+  {
+   "id": "michael-faraday",
+   "name": "Michael Faraday",
+   "lang": "en",
+   "born": 1791,
+   "died": 1867,
+   "colour": "8C5A1E",
+   "line": "A blacksmith's son who taught himself science and gave the world the electric motor, the dynamo and the Christmas Lectures.",
+   "bio": "Faraday grew up poor in London and left school early. As a bookbinder's apprentice he read the books he bound, especially the science ones. In 1812 he heard Humphry Davy lecture, wrote out his notes neatly and sent them to him; within a year he was Davy's assistant at the Royal Institution.\n\nHe went on to build the first electric motor, discover electromagnetic induction (1831), which made the dynamo and the transformer possible, and find the laws of electrolysis. He had almost no mathematics, so he thought in pictures: lines of force spreading through space. He began the Royal Institution's Christmas Lectures for young people, which still run today."
+  },
+  {
+   "id": "charles-darwin",
+   "name": "Charles Darwin",
+   "lang": "en",
+   "born": 1809,
+   "died": 1882,
+   "colour": "4E6B3A",
+   "line": "The naturalist whose five-year voyage and twenty years of patient work explained how living things change.",
+   "bio": "Darwin was born in Shrewsbury, gave up medicine at Edinburgh and studied at Cambridge, where he loved collecting beetles more than his lectures. At 22 he joined HMS *Beagle* as a naturalist for a five-year voyage round the world, filling notebooks with fossils, finches and tortoises.\n\nBack home he worked quietly for twenty years on one idea: that species change through natural selection. A letter from Alfred Russel Wallace with the same idea pushed him to publish *On the Origin of Species* in 1859. He spent the rest of his life at Down House in Kent, studying earthworms, orchids and barnacles, and is buried in Westminster Abbey."
+  },
+  {
+   "id": "euclid",
+   "name": "Euclid",
+   "lang": "en",
+   "born": -325,
+   "died": -265,
+   "colour": "3D5A80",
+   "line": "The Greek teacher of Alexandria whose Elements taught the world what a proof is.",
+   "bio": "Almost nothing is known of Euclid's life. He taught mathematics in Alexandria around 300 BCE, under the first Ptolemy, and his dates are only guesses.\n\nHis *Elements* gathered the geometry and number theory of the Greeks before him into one order: a few definitions, five postulates and five common notions, and then hundreds of propositions, each proved from what came before. That way of building knowledge, from a small base to a great structure, is why the book was used to teach geometry for more than two thousand years, and why every proof you write today follows its pattern."
+  },
+  {
+   "id": "marcus-aurelius",
+   "name": "Marcus Aurelius",
+   "lang": "en",
+   "born": 121,
+   "died": 180,
+   "colour": "6B4E71",
+   "line": "Roman emperor and Stoic who wrote private notes to himself on how to live well.",
+   "bio": "Marcus Aurelius ruled the Roman Empire from 161 to his death in 180. He studied philosophy from boyhood and followed the Stoics, who taught that we control only our own judgements and actions, and should meet everything else calmly.\n\nHis reign was hard: plague, floods and long wars on the Danube frontier. In camp, at night, he wrote short notes to himself in Greek, reminding himself to be patient, fair and unafraid of death. He never meant them for readers. We call them the *Meditations*, and they are still read by soldiers, leaders and students everywhere."
+  },
+  {
+   "id": "charles-dickens",
+   "name": "Charles Dickens",
+   "lang": "en",
+   "born": 1812,
+   "died": 1870,
+   "colour": "7A2E2E",
+   "line": "The great Victorian storyteller of London's poor, its orphans, debtors and dreamers.",
+   "bio": "Dickens was born in Portsmouth. When he was twelve his father was jailed for debt, and the boy was sent to work in a factory pasting labels on pots of boot polish. He never forgot the shame, and it went into his books.\n\nHe became a reporter, then the most popular novelist of his age. His novels came out in monthly or weekly parts, and readers waited for each one: *Oliver Twist*, *A Christmas Carol*, *David Copperfield*, *Great Expectations*. He gave public readings to huge crowds and used his fame to campaign for poor children, better schools and kinder laws."
+  },
+  {
+   "id": "leo-tolstoy",
+   "name": "Leo Tolstoy",
+   "native": "Лев Толстой",
+   "lang": "en",
+   "born": 1828,
+   "died": 1910,
+   "colour": "5B4636",
+   "line": "Russian novelist of War and Peace and Anna Karenina who later gave his life to simple living and non-violence.",
+   "bio": "Tolstoy was born on his family's estate, Yasnaya Polyana, and fought as a young officer at Sevastopol in the Crimean War. He wrote two of the greatest novels ever written, *War and Peace* (1869) and *Anna Karenina* (1878).\n\nThen, in his fifties, a crisis about the meaning of life changed him. He wrote short, plain parables for ordinary people, worked in the fields, gave up meat and preached love and non-violence. Gandhi read him and wrote to him; Tolstoy's *A Letter to a Hindu* (1908) was one of the seeds of Gandhi's thinking. He died at a small railway station in 1910, having left home at 82."
+  },
+  {
+   "id": "henry-david-thoreau",
+   "name": "Henry David Thoreau",
+   "lang": "en",
+   "born": 1817,
+   "died": 1862,
+   "colour": "2F5D50",
+   "line": "The American who lived alone by a pond for two years to find out what life really needs.",
+   "bio": "Thoreau was born in Concord, Massachusetts, studied at Harvard and became a friend of the writer Ralph Waldo Emerson. On 4 July 1845 he moved into a small cabin he had built by Walden Pond, on Emerson's land, and lived there for two years and two months, growing beans, reading and walking.\n\nIn 1846 he spent a night in jail for refusing to pay a tax that supported slavery and war. His essay on it, *Civil Disobedience* (1849), was read by Tolstoy, Gandhi and Martin Luther King. *Walden*, his book about the pond years, came out in 1854."
   }
  ],
  "works": [
@@ -1657,6 +1728,11 @@
      "site": "Standard Ebooks",
      "url": "https://standardebooks.org/ebooks/rabindranath-tagore/gitanjali/text/single-page",
      "what": "all 103 songs on one page"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B018PMGRME",
+     "what": "with Yeats's introduction"
     }
    ],
    "lines": [
@@ -1680,6 +1756,11 @@
      "where": "Song 35",
      "note": "The last line of Song 35."
     }
+   ],
+   "intro": [
+    "*Gitanjali* means \"an offering of songs\". In 1912, recovering from an illness, Tagore began putting his Bengali songs into simple English prose, mostly for himself. The friends who read them in London, among them the painter William Rothenstein and the poet W. B. Yeats, were stunned, and the India Society printed them that November.",
+    "A year later Tagore became the first person from outside Europe to win the Nobel Prize in Literature. The 103 songs speak to God as a friend, a lover, a king and a guest; they find him in the dust of the road, in a child's play and at the door of death.",
+    "Read one song a day, slowly. Each is a page long, and each rewards a second reading more than the first."
    ]
   },
   {
@@ -2638,6 +2719,11 @@
     {
      "site": "Hindwi",
      "url": "https://www.hindwi.org/Play/andher-nagri-chaupatt-raja-take-ser-bhaji-take-ser-khaja-bharatendu-harishchandra-play"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/s?k=%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A5%87%E0%A4%B0+%E0%A4%A8%E0%A4%97%E0%A4%B0%E0%A5%80+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%81&i=digital-text",
+     "what": "amazon.in पर Kindle संस्करण खोजें"
     }
    ],
    "lines": [
@@ -2645,6 +2731,11 @@
      "text": "अंधेर नगरी चौपट्ट राजा,\nटके सेर भाजी टके सेर खाजा।",
      "note": "जहाँ राजा मूर्ख हो, वहाँ अच्छे-बुरे का भेद मिट जाता है: आज भी मुहावरा है।"
     }
+   ],
+   "intro": [
+    "*अंधेर नगरी* (1881) भारतेंदु का छोटा-सा प्रहसन है। एक महंत अपने दो चेलों के साथ ऐसे नगर में पहुँचता है जहाँ हर चीज़ टके सेर बिकती है। चेला गोवर्धनदास सस्ती मिठाई के लालच में वहीं रुक जाता है।",
+    "उस नगर का राजा मूर्ख है: एक बकरी के मरने पर न्याय की ऐसी उल्टी जंजीर चलती है कि फाँसी उसी को मिलनी है जिसकी गर्दन फंदे में ठीक बैठे, और वह गर्दन गोवर्धनदास की निकलती है।",
+    "हँसी के पीछे बड़ा प्रश्न है: जहाँ शासन बिना विवेक का हो, वहाँ सस्ता सब कुछ अंत में बहुत महँगा पड़ता है। एक बैठक में पढ़िए।"
    ]
   },
   {
@@ -2699,7 +2790,19 @@
     "hi-beyond"
    ],
    "by": "premchand",
-   "note": "होरी की एक गाय की चाह और किसान-जीवन का संघर्ष।"
+   "note": "होरी की एक गाय की चाह और किसान-जीवन का संघर्ष।",
+   "intro": [
+    "*गोदान* (1936) प्रेमचंद का आख़िरी पूरा उपन्यास है। बेलारी गाँव का ग़रीब किसान होरी जीवन भर एक ही सपना देखता है: दरवाज़े पर एक गाय बँधी हो। उस सपने के पीछे वह क़र्ज़, ज़मींदार, महाजन और पंचों के बीच पिसता चला जाता है।",
+    "साथ-साथ शहर की कहानी भी चलती है: लखनऊ के पढ़े-लिखे मेहता और मालती, मिल-मालिक, पत्रकार। दोनों कहानियाँ मिलकर 1930 के दशक का पूरा भारत दिखाती हैं।",
+    "इसे भारतीय किसान का महाकाव्य कहा जाता है। अंत का दृश्य, जहाँ धनिया गोदान करती है, हिन्दी साहित्य के सबसे मार्मिक पन्नों में है।"
+   ],
+   "read_on": [
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B01M4Q7BPQ",
+     "what": "राजपाल एंड संस"
+    }
+   ]
   },
   {
    "id": "aansu",
@@ -2735,6 +2838,11 @@
      "site": "Hindwi",
      "url": "https://hindwi.org/khand-kavya/kamayani-chinta-sarg-jaishankar-prasad-khand-kavya",
      "what": "चिंता सर्ग; बाकी सर्ग भी वहीं"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/s?k=%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A5%80+%E0%A4%9C%E0%A4%AF%E0%A4%B6%E0%A4%82%E0%A4%95%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%A6&i=digital-text",
+     "what": "amazon.in पर Kindle संस्करण खोजें"
     }
    ],
    "lines": [
@@ -2743,6 +2851,11 @@
      "where": "चिंता सर्ग",
      "note": "महाकाव्य का पहला दृश्य: प्रलय के बाद हिमालय पर अकेले बैठे मनु।"
     }
+   ],
+   "intro": [
+    "*कामायनी* (1936) छायावाद का शिखर है। प्रलय के बाद हिमालय की चोटी पर बचा अकेला मनु, फिर श्रद्धा (हृदय) और इड़ा (बुद्धि) से उसका मिलना: यह मनुष्य के मन की कहानी है।",
+    "इसके पंद्रह सर्गों के नाम ही भावनाएँ हैं: चिंता, आशा, श्रद्धा, काम, वासना, लज्जा, कर्म, ईर्ष्या, इड़ा, स्वप्न, संघर्ष, निर्वेद, दर्शन, रहस्य, आनंद। प्रसाद दिखाते हैं कि केवल बुद्धि या केवल भावना से नहीं, दोनों के मेल से आनंद मिलता है।",
+    "पहले *चिंता* और *श्रद्धा* सर्ग पढ़िए, धीरे, ऊँचे स्वर में।"
    ]
   },
   {
@@ -2814,6 +2927,11 @@
      "site": "Hindwi",
      "url": "https://www.hindwi.org/khand-kavya/vartmaan-bhaarat-maithilisharan-gupt-khand-kavya",
      "what": "वर्तमान खंड; बाकी खंड भी वहीं"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B07F7CSMHL",
+     "what": "लोकभारती प्रकाशन"
     }
    ],
    "lines": [
@@ -2821,6 +2939,11 @@
      "text": "हम कौन थे, क्या हो गए हैं, और क्या होंगे अभी\nआओ विचारें आज मिल कर, ये समस्याएँ सभी",
      "note": "पूरी पुस्तक का प्रश्न: अतीत, वर्तमान और भविष्य। देशभक्ति के निबंध की शुरुआत के लिए।"
     }
+   ],
+   "intro": [
+    "*भारत-भारती* (1912) ने हिन्दी पढ़ने वालों में देश-प्रेम जगाया। तीन खंड हैं: अतीत, वर्तमान और भविष्यत्। पहले भारत का गौरव, फिर उसकी आज की दुर्दशा, और अंत में जागने का आह्वान।",
+    "आज़ादी की लड़ाई के दिनों में इसकी पंक्तियाँ सभाओं में गाई जाती थीं। इसी ने मैथिलीशरण गुप्त को *राष्ट्रकवि* का नाम दिलाया।",
+    "खड़ी बोली हिन्दी कविता की शुरुआती बड़ी रचनाओं में से एक है; इसकी सरल भाषा पढ़कर देखिए कि खड़ी बोली में कविता कैसे बनी।"
    ]
   },
   {
@@ -2868,6 +2991,18 @@
      "text": "सच है, विपत्ति जब आती है,\nकायर को ही दहलाती है,",
      "note": "संकट केवल कायर को डराता है; वीर उसे अवसर मानता है।"
     }
+   ],
+   "intro": [
+    "*रश्मिरथी* (1952) का अर्थ है सूर्य की किरणों के रथ पर सवार, यानी सूर्य-पुत्र कर्ण। सात सर्गों में दिनकर कर्ण का जीवन कहते हैं: जन्म से त्यागा गया, जाति के कारण अपमानित, फिर भी दानी, वीर और मित्र के लिए सब कुछ दाँव पर लगाने वाला।",
+    "कृष्ण का दूत बनकर आना, कुंती का कर्ण से मिलना और इंद्र को कवच-कुंडल का दान, इसके सबसे प्रसिद्ध प्रसंग हैं।",
+    "यह आज भी मंचों पर सबसे ज़्यादा सुनाई जाने वाली हिन्दी कविता है। ऊँचे स्वर में पढ़िए।"
+   ],
+   "read_on": [
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/s?k=%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%B0%E0%A4%A5%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A4%95%E0%A4%B0&i=digital-text",
+     "what": "amazon.in पर Kindle संस्करण खोजें"
+    }
    ]
   },
   {
@@ -2885,6 +3020,18 @@
     {
      "text": "क्षमा शोभती उस भुजंग को\nजिसके पास गरल हो",
      "note": "क्षमा उसी की शोभा है जो दंड दे सकता हो; निर्बल की क्षमा को संसार कायरता समझता है।"
+    }
+   ],
+   "intro": [
+    "*कुरुक्षेत्र* (1946) महाभारत के युद्ध के बाद का संवाद है: शर-शय्या पर लेटे भीष्म और पछतावे से भरे युधिष्ठिर। प्रश्न एक ही है: क्या युद्ध कभी न्यायपूर्ण हो सकता है?",
+    "दिनकर ने इसे दूसरे विश्वयुद्ध के दिनों में लिखा। सात सर्गों में वे दिखाते हैं कि अन्याय के सामने चुप रहना भी हिंसा है, पर युद्ध की जीत भी विजेता को खोखला कर देती है।",
+    "हर विद्यार्थी के लिए सोचने लायक किताब: पढ़ते हुए अपने उत्तर काग़ज़ पर लिखिए।"
+   ],
+   "read_on": [
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B01M6B20CA",
+     "what": "राजपाल एंड संस"
     }
    ]
   },
@@ -3030,6 +3177,474 @@
     {
      "text": "मैं नीर भरी दुख की बदली!",
      "note": "कवयित्री स्वयं को आँसुओं से भरी बदली कहती हैं: करुणा जो बरसकर दूसरों को हरा करती है।"
+    }
+   ]
+  },
+  {
+   "id": "chemical-history-of-a-candle",
+   "title": "The Chemical History of a Candle",
+   "lang": "en",
+   "kind": "science",
+   "year": 1861,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "michael-faraday",
+   "note": "Six Christmas lectures for young people: all of chemistry, starting from one burning candle.",
+   "intro": [
+    "At Christmas 1860 Michael Faraday, then the most famous scientist in Britain, gave six lectures to a hall full of children at the Royal Institution. His subject was a single candle. Why does the flame stand up? Why is it bright? Where does the wax go?",
+    "Question by question, with experiments on the table, he leads his listeners from the flame to water, hydrogen and oxygen, to the air, to carbon dioxide, and finally to our own breathing, which he shows is a slow, gentle burning. The lectures were taken down and published the next year.",
+    "It is still the best first book of chemistry ever written. Read it with a candle and a glass jar beside you, and try each experiment that is safe to do."
+   ],
+   "read_on": [
+    {
+     "site": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/14474",
+     "what": "the whole book, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B005OQGBXA",
+     "what": "Oxford edition, intro by Frank James"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There is no better, there is no more open door by which you can enter into the study of natural philosophy, than by considering the physical phenomena of a candle.",
+     "where": "Lecture I",
+     "note": "Why a candle: every law of nature is at work in its small flame."
+    },
+    {
+     "text": "that you may, like it, shine as lights to those about you;",
+     "where": "Lecture VI, the close",
+     "note": "His farewell wish to the children: be useful and give light, as the candle does."
+    }
+   ]
+  },
+  {
+   "id": "on-the-origin-of-species",
+   "title": "On the Origin of Species",
+   "lang": "en",
+   "kind": "science",
+   "year": 1859,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "charles-darwin",
+   "note": "The book that explained how living things change: natural selection, argued with patient evidence.",
+   "intro": [
+    "Published on 24 November 1859, *On the Origin of Species* set out one long argument: that living things vary, that more are born than can survive, and that those with useful differences leave more offspring. Over vast time, this \"natural selection\" shapes new species.",
+    "Darwin wrote for ordinary readers, not specialists. He starts with pigeons and farm animals that breeders have changed, then turns to nature, fossils, islands and embryos, and faces every objection he can think of. The book has only one diagram, a branching tree of life.",
+    "The first edition of 1859 is the historic one; later editions added answers to critics. It is the deepest background to the evolution chapters of school Biology."
+   ],
+   "read_on": [
+    {
+     "site": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/1228",
+     "what": "the first edition, 1859, free"
+    },
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species",
+     "what": "the sixth edition, 1872, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B002RI94T6",
+     "what": "Penguin Classics, first edition text"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one;",
+     "where": "the last paragraph",
+     "note": "Darwin's answer to those who found evolution bleak."
+    },
+    {
+     "text": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+     "where": "the last sentence",
+     "note": "The book's closing words: evolution is still going on."
+    },
+    {
+     "text": "The affinities of all the beings of the same class have sometimes been represented by a great tree. I believe this simile largely speaks the truth.",
+     "where": "Chapter IV",
+     "note": "The tree of life: living species are the twigs, extinct ones the old branches."
+    }
+   ]
+  },
+  {
+   "id": "euclid-elements",
+   "title": "Elements",
+   "lang": "en",
+   "kind": "mathematics",
+   "year": -300,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "euclid",
+   "translator": "T. L. Heath",
+   "t_year": 1908,
+   "t_died": 1940,
+   "note": "Thirteen books of geometry and number, each result proved from a handful of first principles.",
+   "intro": [
+    "Around 300 BCE in Alexandria, Euclid did something new: he took the mathematics known to the Greeks and built it as one structure. He starts with 23 definitions, 5 postulates and 5 common notions, and then proves everything else, step by step, from those.",
+    "Books I to VI are plane geometry: triangles, parallels, Pythagoras' theorem, circles and similar figures. Books VII to IX are numbers, including the proof that there are infinitely many primes. Book X is about irrational lengths, and Books XI to XIII are solids, ending with the five regular solids.",
+    "No book except the scriptures has been copied and taught for so long. Read Book I with a compass, a ruler and paper, drawing every figure yourself."
+   ],
+   "read_on": [
+    {
+     "site": "Internet Archive",
+     "url": "https://archive.org/details/thirteenbookseu02heibgoog",
+     "what": "Heath's translation, vol. 1, scanned"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B00CB2MLHU",
+     "what": "Dover, Heath's translation, vol. 1"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A point is that which has no part.",
+     "where": "Book I, Definition 1",
+     "note": "The first line of the book: the smallest idea in geometry."
+    },
+    {
+     "text": "A line is breadthless length.",
+     "where": "Book I, Definition 2"
+    },
+    {
+     "text": "Things which are equal to the same thing are also equal to one another.",
+     "where": "Book I, Common Notion 1",
+     "note": "A rule you use in almost every proof without noticing."
+    },
+    {
+     "text": "The whole is greater than the part.",
+     "where": "Book I, Common Notion 5"
+    }
+   ]
+  },
+  {
+   "id": "meditations",
+   "title": "Meditations",
+   "lang": "en",
+   "kind": "philosophy",
+   "year": 180,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "marcus-aurelius",
+   "translator": "George Long",
+   "t_year": 1862,
+   "t_died": 1879,
+   "note": "An emperor's private notebook: how to stay calm, fair and brave when life is hard.",
+   "intro": [
+    "These are notes a Roman emperor wrote to himself, often at night in army camps on the Danube, nearly two thousand years ago. He never meant anyone else to read them, and that is why they are so honest.",
+    "Again and again he reminds himself of a few Stoic ideas: we cannot control events, only our judgement of them; every person we meet is doing what seems right to them; everything passes, so do the work in front of you well. The twelve short books can be opened anywhere.",
+    "George Long's 1862 translation keeps the old \"thou\" and \"thyself\", which suits a man talking to himself. Read a page before you sleep."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+     "what": "George Long's translation, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B00433SVME",
+     "what": "Penguin Great Ideas"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial.",
+     "where": "Book II",
+     "note": "Expect difficult people, and you will not be thrown by them."
+    },
+    {
+     "text": "The universe is transformation: life is opinion.",
+     "where": "Book IV",
+     "note": "Everything changes, and how we see it is up to us."
+    },
+    {
+     "text": "very little indeed is necessary for living a happy life.",
+     "where": "Book VII"
+    },
+    {
+     "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+     "where": "Book X",
+     "note": "Stop discussing goodness; practise it."
+    }
+   ]
+  },
+  {
+   "id": "great-expectations",
+   "title": "Great Expectations",
+   "lang": "en",
+   "kind": "novel",
+   "year": 1861,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "charles-dickens",
+   "note": "Pip, an orphan, is lifted into wealth by a secret benefactor, and must learn what a gentleman really is.",
+   "intro": [
+    "Pip is a village orphan raised by his harsh sister and her gentle husband Joe, a blacksmith. One evening on the marshes he helps an escaped convict. Years later money arrives from an unknown benefactor, and Pip is sent to London to become a gentleman.",
+    "He grows ashamed of Joe, falls hopelessly for the cold, beautiful Estella, raised by the strange Miss Havisham in a house where all the clocks have stopped, and only slowly learns where his fortune came from.",
+    "Dickens wrote it in weekly parts in 1860 and 1861. It is a mystery, a comedy and a story about snobbery and loyalty, and it has one of the best opening chapters in English."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/charles-dickens/great-expectations",
+     "what": "free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B007FXIGYM",
+     "what": "Penguin English Library"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In a word, I was too cowardly to do what I knew to be right, as I had been too cowardly to avoid doing what I knew to be wrong.",
+     "where": "Chapter 6",
+     "note": "Pip judging his younger self: fear as the root of wrong-doing."
+    },
+    {
+     "text": "suffering has been stronger than all other teaching,",
+     "where": "Chapter 59",
+     "note": "Estella near the end: pain taught her what kindness could not."
+    }
+   ]
+  },
+  {
+   "id": "anna-karenina",
+   "title": "Anna Karenina",
+   "lang": "en",
+   "kind": "novel",
+   "year": 1878,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "leo-tolstoy",
+   "translator": "Constance Garnett",
+   "t_year": 1901,
+   "t_died": 1946,
+   "note": "Two lives side by side: Anna's passion that breaks the rules, and Levin's search for meaning on the land.",
+   "intro": [
+    "Anna, the wife of a high official in St Petersburg, falls in love with the officer Vronsky and leaves her husband for him. Society forgives men such things but not women, and her story moves towards tragedy.",
+    "Beside it runs the story of Levin, a landowner who loves Kitty, works with his peasants and wrestles with faith and death; he is close to Tolstoy himself. Between the two, the novel shows almost every kind of family and every class of Russia in the 1870s.",
+    "It is long, but chapters are short, and the famous first sentence is a good place to begin. Constance Garnett's translation of 1901 is the classic English version."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett",
+     "what": "Garnett's translation, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B00A7LNA4K",
+     "what": "Oxford World's Classics, Maude tr."
+    }
+   ],
+   "lines": [
+    {
+     "text": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+     "where": "Part One, Chapter 1",
+     "note": "One of the most famous first lines in fiction."
+    }
+   ]
+  },
+  {
+   "id": "death-of-ivan-ilyich",
+   "title": "The Death of Ivan Ilyich",
+   "lang": "en",
+   "kind": "story",
+   "year": 1886,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "leo-tolstoy",
+   "note": "A successful judge falls ill and, facing death, asks whether he has lived at all.",
+   "intro": [
+    "Ivan Ilyich has done everything right: a good career, a proper marriage, a fine flat with fashionable furniture. Hanging curtains one day he knocks his side, and a pain begins that does not go away.",
+    "As the illness grows, the people around him pretend nothing is wrong, and only his servant Gerasim treats him honestly. In his last days Ivan asks the question the whole story builds to: what if my whole life was not the right one?",
+    "It is a short novel of about sixty pages, and one of the most searching ever written about how to live."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators",
+     "what": "in Tolstoy's Short Fiction, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B017F643SQ",
+     "what": "Penguin Little Black Classics"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The previous history of Ivan Ilyitch was the simplest, the most ordinary, and the most awful.",
+     "where": "Chapter II",
+     "note": "The line that sums up the story: an ordinary life, lived without thought, is the most frightening."
+    }
+   ]
+  },
+  {
+   "id": "how-much-land",
+   "title": "How Much Land Does a Man Need?",
+   "lang": "en",
+   "kind": "story",
+   "year": 1886,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "leo-tolstoy",
+   "translator": "Louise and Aylmer Maude",
+   "t_year": 1906,
+   "t_died": 1939,
+   "note": "A peasant who always wants more land is offered all he can walk round in one day.",
+   "intro": [
+    "Pahom, a peasant, believes that if only he had enough land he would fear nothing, not even the Devil. The Devil hears him. Pahom gets more land, then more, and at last travels to the Bashkirs, who offer him all the land he can walk round between sunrise and sunset, for one price.",
+    "Tolstoy told this parable in 1886 in plain words for ordinary readers. Its last line is one of the most famous answers in literature. James Joyce called it the greatest story ever written.",
+    "Read it in one sitting; it takes about twenty minutes."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators",
+     "what": "in Tolstoy's Short Fiction, free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B00T3QBHJU",
+     "what": "Penguin Little Black Classics"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Six feet from his head to his heels was all he needed.",
+     "where": "the last line",
+     "note": "The answer to the title, and to greed."
+    }
+   ]
+  },
+  {
+   "id": "the-tempest",
+   "title": "The Tempest",
+   "lang": "en",
+   "kind": "play",
+   "year": 1611,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "william-shakespeare",
+   "note": "A magician on an island raises a storm to bring his enemies to him, then chooses forgiveness.",
+   "intro": [
+    "Twelve years ago Prospero, Duke of Milan, was thrown out by his brother and set adrift with his little daughter Miranda. They landed on an island, where Prospero mastered magic and made the spirit Ariel and the wild Caliban serve him.",
+    "Now his enemies' ship sails near, and he raises a storm to wreck them on his shore. He has them in his power, but in the end he forgives, frees Ariel, and gives up his magic. It is probably the last play Shakespeare wrote alone, and many read Prospero's farewell as Shakespeare's own.",
+    "Short, musical and strange, it is the best Shakespeare play to read after school."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/william-shakespeare/the-tempest",
+     "what": "free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B002SV36XM",
+     "what": "Signet Classics, with notes"
+    }
+   ],
+   "lines": [
+    {
+     "text": "We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep.",
+     "where": "Act IV, Scene 1",
+     "note": "Prospero: life is as brief and as strange as a dream."
+    },
+    {
+     "text": "O brave new world,\nThat has such people in't!",
+     "where": "Act V, Scene 1",
+     "note": "Miranda seeing other people for the first time; the irony is that some of them are villains."
+    },
+    {
+     "text": "Hell is empty\nAnd all the devils are here.",
+     "where": "Act I, Scene 2",
+     "note": "Ariel reports the cry of a terrified traveller in the storm."
+    }
+   ]
+  },
+  {
+   "id": "walden",
+   "title": "Walden",
+   "lang": "en",
+   "kind": "essay",
+   "year": 1854,
+   "shelves": [
+    "en-beyond"
+   ],
+   "by": "henry-david-thoreau",
+   "note": "Two years alone in a cabin by a pond, and what they taught about how little we need.",
+   "intro": [
+    "In 1845 Henry David Thoreau built a one-room cabin by Walden Pond in Massachusetts and lived there for two years, growing beans, reading, walking and watching the seasons. *Walden* is his account, written over the next years and published in 1854.",
+    "It opens with \"Economy\": exactly what his cabin cost, to the half-cent, and why most people work far too hard for things they do not need. Later chapters are about reading, solitude, the pond in winter, ants at war and the sound of a train.",
+    "Read the chapter \"Where I Lived, and What I Lived For\" first. It is the heart of the book."
+   ],
+   "read_on": [
+    {
+     "site": "Standard Ebooks",
+     "url": "https://standardebooks.org/ebooks/henry-david-thoreau/walden",
+     "what": "free"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/dp/B006GODJ70",
+     "what": "Oxford World's Classics"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The mass of men lead lives of quiet desperation.",
+     "where": "Economy",
+     "note": "Why he left: most people never ask what their busy lives are for."
+    },
+    {
+     "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
+     "where": "Where I Lived, and What I Lived For",
+     "note": "The reason for the whole experiment."
+    }
+   ]
+  },
+  {
+   "id": "nirmala",
+   "title": "निर्मला",
+   "lang": "hi",
+   "kind": "novel",
+   "year": 1927,
+   "shelves": [
+    "hi-beyond"
+   ],
+   "by": "premchand",
+   "note": "दहेज़ के कारण पंद्रह बरस की निर्मला का ब्याह एक अधेड़ विधुर से, और उससे उपजी त्रासदी।",
+   "intro": [
+    "पिता की मृत्यु के बाद दहेज़ न जुट पाने से पंद्रह बरस की निर्मला का विवाह तोताराम से कर दिया जाता है, जो उम्र में उसके पिता जैसे हैं और जिनके तीन बेटे हैं। घर में शक, अकेलापन और अपमान धीरे-धीरे सबको तोड़ देते हैं।",
+    "*निर्मला* 1925–26 में पत्रिका *चाँद* में धारावाहिक छपा और 1927 में पुस्तक बना। प्रेमचंद ने इसमें दहेज़ और बेमेल विवाह को किसी भाषण से नहीं, एक घर की कहानी से दिखाया।",
+    "छोटा, कसा हुआ उपन्यास है; दो-तीन बैठकों में पढ़ा जा सकता है।"
+   ],
+   "read_on": [
+    {
+     "site": "विकिस्रोत",
+     "url": "https://hi.wikisource.org/wiki/%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B2%E0%A4%BE",
+     "what": "पूरा उपन्यास, मुफ़्त"
+    },
+    {
+     "site": "Kindle",
+     "url": "https://www.amazon.in/s?k=%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B2%E0%A4%BE+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6&i=digital-text",
+     "what": "amazon.in पर Kindle संस्करण खोजें"
     }
    ]
   }
