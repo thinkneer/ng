@@ -20,24 +20,29 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The king:** Maharaja of Pratibandapuram, known as the Tiger King.
 - **Royal prophecy:** great warrior, but will die; death to come from a tiger.
 - **Why a tiger:** born in the hour of the Bull; bull and tiger are enemies.
-- **Talking baby:** at ten days asked how he would die; warned tigers to beware.
-- **Royal upbringing:** English nurse, tutor and films; king at twenty.
+- **Talking baby:** at ten days said all must die; asked how; warned tigers.
+- **Narrator's opening:** reveals at once that the Tiger King is dead; only how is kept back.
+- **Royal upbringing:** English cow's milk, nanny, tutor and films; Court of Wards till twenty.
 - **Astrologer's refinement:** can kill 99 tigers; beware the hundredth.
 - **Astrologer's bet:** would cut his tuft and become an insurance agent if the king survived the hundredth.
-- **Royal monopoly:** only the king may hunt tigers; others lose all wealth.
+- **Royal monopoly:** only the king may hunt tigers; a thrown stone costs all property.
+- **The king's vow:** all other matters wait until a hundred tigers are killed.
 - **Ten years:** seventy tigers killed; tigers extinct in Pratibandapuram.
 - **British officer:** denied a hunt and even a photograph with a dead tiger.
-- **Fifty rings:** sent to the officer's wife, who kept all; cost three lakh rupees.
-- **Marriage hunts:** princess from a tiger-rich state; five or six killed per visit; 99 reached.
-- **Hundredth tiger search:** sheep vanishing in a village; three-year tax exemption; no tiger; land tax doubled.
-- **Dewan's trick:** old tiger from the People's Park, Madras, pushed into the forest.
+- **Reason for refusing:** giving in once would bring other British officers for hunts.
+- **About fifty rings:** sent to the officer's wife, who kept all; three lakh rupees.
+- **Marriage hunts:** bride from a tiger-rich state; five or six a visit; 99 skins.
+- **Hundredth tiger search:** sheep vanish; that village freed of taxes for three years.
+- **King's tantrum:** officers sacked; land tax doubled across the state.
+- **Dewan's trick:** old People's Park tiger, driven by car to the forest at midnight.
 - **The shot:** king missed; tiger fainted; hunters killed it secretly to keep their jobs.
 - **Victory celebration:** procession, grand burial, tomb for the hundredth tiger.
-- **Wooden tiger:** birthday gift for the son's third birthday; priced from a few annas to 300 rupees.
+- **Wooden tiger price:** worth 2¼ annas; quoted 300 rupees; taken free as an 'offering'.
+- **Why the shopkeeper lied:** feared punishment under the Emergency rules for a low price.
 - **Wooden toy sliver:** rough toy by an unskilled carpenter; sliver pierced the king's right hand.
 - **Final illness:** sore, infection; three surgeons from Madras; operation successful, Maharaja dead.
-- **Main themes:** arrogance of power, flattery, fate vs will, wildlife destruction, British–Indian relations.
-- **Literary devices:** satire, dramatic irony, hyperbole, humour, twist ending.
+- **Main themes:** conceit of power, servants' fear, fate vs will, wildlife destruction, colonial greed.
+- **Literary devices:** satire, dramatic irony, hyperbole, comic dialogue, allusion, twist ending.
 
 ## Key formulas
 
@@ -46,15 +51,15 @@ Death by a tiger · 99 safe, beware the hundredth · king kills 99, "kills" a fa
 :::
 
 :::formula Satire on power — value points
-Royal monopoly on tigers · threats to subjects · doubled taxes in anger · 50 rings for a British wife · marriage as hunting licence · 300 rupees for a cheap toy · dewan and hunters lie from fear · never time for his son.
+Royal monopoly on tigers · threats to subjects · doubled taxes in anger · 50 rings for a British wife · marriage as hunting licence · a toy taken free · dewan, hunters, shopkeeper lie from fear · never time for his son.
 :::
 
 :::formula The British officer episode — value points
-Wanted to hunt; refused · refused even a photo with a kill · fear of losing the kingdom · 50 diamond rings to the wife · she kept all · three lakh rupees · kingdom and monopoly saved · satire on colonial greed.
+Wanted to hunt; refused · refused even a photo with a kill (other officers would follow) · fear of losing the kingdom · 50 diamond rings to the wife · she kept all · three lakh rupees · kingdom and monopoly saved · satire on colonial greed.
 :::
 
 :::formula The hundredth tiger — value points
-Village sheep vanishing · tax exemption, then doubled tax · dewan's old zoo tiger · king shoots, misses · tiger faints · hunters shoot it · procession and tomb · king's victory is false.
+Village sheep vanishing · that village freed of tax · state land tax doubled in rage · dewan's old zoo tiger · king shoots, misses · tiger faints · hunters shoot it · procession and tomb · king's victory is false.
 :::
 
 ## Answer skeletons
@@ -66,7 +71,7 @@ Village sheep vanishing · tax exemption, then doubled tax · dewan's old zoo ti
 
 :::skeleton 5-mark on satire (120–150 words)
 1. What satire is; the target — 1<br>
-2. Three or four instances with details (monopoly, rings, taxes, toy price, flatterers) — 3<br>
+2. Three or four instances with details (monopoly, rings, taxes, toy, fearful servants) — 3<br>
 3. The ending as the final irony; conservation note; expression — 1
 :::
 
@@ -76,7 +81,8 @@ Village sheep vanishing · tax exemption, then doubled tax · dewan's old zoo ti
 - The king was born in the hour of the Bull.
 - The prince spoke when he was ten days old.
 - The king killed seventy tigers in ten years in his own state.
-- Fifty diamond rings were sent to the British officer's wife.
+- About fifty diamond rings were sent to the British officer's wife.
+- The king paid nothing for the wooden tiger.
 - The rings cost three lakh rupees.
 - The hundredth tiger came from the People's Park in Madras.
 - The king's bullet missed the hundredth tiger.
@@ -94,7 +100,15 @@ Fifty rings to the officer's wife, not to the officer; she kept them all.
 :::
 
 :::tip The toy's price
-A few annas raised to 300 rupees because a king cannot buy cheap — satire, not a real price.
+The shopkeeper, not the king, inflated it, out of fear of the Emergency rules; the king then took it free.
+:::
+
+:::tip The tax orders
+The sheep village got a three-year tax holiday; the doubled land tax was for the whole state, in a rage.
+:::
+
+:::tip Who says all must die
+The ten-day-old infant says it, not the astrologer or the narrator.
 :::
 
 :::tip The surgeons' line

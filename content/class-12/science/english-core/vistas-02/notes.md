@@ -1,81 +1,195 @@
 # The Tiger King — Kalki
 
-Text: NCERT *Vistas*, Chapter 2 ([ncert.nic.in](https://ncert.nic.in/textbook.php)). Kalki (R. Krishnamurthy, 1899–1954) was a Tamil writer, journalist and freedom fighter, and this is a **satire**: a comic story with a serious target. The target is the **arrogance of power** — kings who think they can defeat fate, flatterers who tell them what they want to hear, and the British who could be bought with jewellery. The humour comes from **exaggeration** and **irony**; the sting comes at the end, when the mightiest tiger hunter in India is killed by a toy.
+Text: NCERT *Vistas*, Chapter 2 ([ncert.nic.in](https://ncert.nic.in/textbook.php)). Kalki (R. Krishnamurthy, 1899–1954) was a Tamil writer, journalist and freedom fighter, and this story is a [[satire]]: a comic tale with a serious target. The target is the **[[conceit]] of those in power**: a king who thinks he can beat fate, servants who obey him out of fear, and British officials who can be bought with jewellery. The book's opening question asks how human beings generally treat wild animals; keep it in mind, because a hundred tigers die so that one man can feel safe. The fun comes from exaggeration and a chatty [[narrator]]; the sting comes at the end, when the greatest tiger hunter in the land is killed by a toy.
+
+:::tip You need from earlier
+- **Irony** (Class 12 *The Rattrap*, *The Third Level*): the result is the opposite of what was expected.
+- **A narrator who talks to the reader** (Class 12 *The Third Level*, *Going Places*): asides, jokes and hints about the ending.
+- **The British and the princely states** (Class 12 *Indigo*; Class 10 History): Indian rulers who kept their thrones by pleasing British officers.
+- **Extract questions** (Flamingo prose and poems): answer from the passage, one point a part.
+:::
+
+## A hero with a very long name
+
+The story is told in five numbered parts, and part I opens like a mock biography. The hero is the **Maharaja of Pratibandapuram**, and the narrator lists his titles at comic length: military ranks, a Sanskrit-sounding title that means "killer of a hundred tigers", "emperor of the whole world", a British knighthood and three sets of capital letters dressed up as degrees. Read them aloud: one of them spells M.A.D. The long name is shortened, the narrator says, to the **Tiger King**.
+
+Then the narrator chats with us. He promises not to wander off the point, and jokes that not even a dive-bomber from the war will make him retreat from his story. Then he says it is [[imperative]] to tell us one vital fact at once: anyone who reads about a man of such [[indomitable]] courage will want to meet him, but that is impossible, because the Tiger King is **dead**. He says it with an [[allusion]] to the *Ramayana*, the way Bharata told Rama that their father had gone to the final home of all living things. Only *how* he died is kept for the end.
+
+That choice shapes the whole story. We know from line one that the king dies; the pleasure is watching him try to escape a fate we already know will win.
+
+```ng-explain
+id: explain-long-title
+prompt: In three lines, say why the narrator gives the king such a long string of titles and then tells us he is dead.
+lines: 3
+```
+
+**In one breath:** a mock-grand list of titles, a chatty narrator with war jokes and an epic allusion, and the king's death revealed at the start: only the manner of it is kept back.
 
 ## The prophecy at birth
 
-The Maharaja of **Pratibandapuram** — his grand full title runs to many words, so he is simply the **Tiger King** — was, at birth, the subject of a prophecy. The **chief astrologer** predicted that the child would grow up to be a great warrior and hero, but would **die one day**. Everyone who is born must die, the narrator comments — a joke at the astrologer's expense. Then the **ten-day-old baby spoke**: he asked how he would die and challenged the astrologer. The astrologer, astonished, explained that the child was born in the hour of the **Bull**; the bull and the tiger are enemies, so **death would come from a tiger**. The baby growled that tigers should beware.
+When the prince was born, the [[astrologers|astrologer]] made a [[prophecy]]: they foretold that he would be a warrior of warriors and a hero of heroes, but... and then, swallowing hard, they said the child would one day **die**. At that moment the **ten-day-old** baby spoke. Everyone is born to die, he squeaked, so what use is that prediction? Tell us *how* he would die.
 
-Kalki's tone is set: a talking infant, a solemn astrologer, and a destiny that the story will fulfil in the most absurd way possible.
+Notice who says what. The obvious truth (everyone dies) comes from the **infant**, not the narrator or the astrologer; the joke is that a baby has more sense than the court's wise men. The chief astrologer, finger on his nose in wonder, gave the answer the story turns on: the prince was born in the **hour of the Bull**; the Bull and the Tiger are enemies; so **death will come from a tiger**. The baby did not tremble. He growled: tigers had better beware.
 
-**In one breath:** at birth an astrologer predicts death by a tiger; the ten-day-old prince answers that tigers should beware — the comic, fatal challenge begins.
+The narrator adds two sly touches. The talking baby is a miracle as believable as the bulletins issued by a war office, and the whole scene is only a **rumour** in Pratibandapuram, though, he says, looking back with [[hindsight]], it seems to have had some truth in it.
 
-## The hunt begins
+:::tip The infant asks the sensible question
+"All those who are born will die" is the baby's line, and so is "tell us the manner of death". The astrologer answers with the Bull and the Tiger. Answers that give the first line to the astrologer lose the joke and the mark.
+:::
 
-The prince grew up like other royal children of the time — **English nurse, English tutor, English films** — and became king at twenty. He remembered the prophecy and asked the astrologer again. The astrologer added a detail: the king could kill **ninety-nine tigers**, but must be very careful with the **hundredth**. If the king killed the hundredth and survived, the astrologer promised to **cut off his tuft, crop his hair short and become an insurance agent** — a joke that fixes the number one hundred in everyone's mind.
+```ng-explain
+id: explain-prophecy
+prompt: In three lines, give the prophecy, the reason for it, and the infant's reply.
+lines: 3
+```
 
-The Maharaja began a **tiger-killing campaign**. He killed his first tiger and was delighted. He made it a **royal monopoly**: only he could hunt tigers in Pratibandapuram; anyone else who threw even a stone at a tiger would lose all his wealth. The state's forests were fairly full, and over ten years he killed **seventy**. His single-mindedness was total: when a tiger escaped him he pursued it; when the dewan warned him that hunting could be dangerous he brushed it aside. The narrator notes the Maharaja's good luck — the only time he came close to death was when a tiger sprang on him, but he killed it with his gun (or his sword, in another near-miss).
+**In one breath:** astrologers foretell a hero's death; the ten-day-old prince asks how; born in the hour of the Bull, he will die by a tiger; he growls that tigers should beware.
+
+## An English upbringing and the first tiger
+
+Part II races through the prince's childhood with a list that is itself a joke: he drank the milk of an English cow, had an English nanny and an English tutor, and watched nothing but English films, just like the crown princes of every other Indian state. The kingdom had been run by the **[[Court of Wards|court-of-wards]]** (a body that looked after estates whose heirs were too young), and at **twenty** it came into his hands. The satire is aimed at princes raised to copy their British masters.
+
+The prophecy kept being discussed, and it reached the king's ears. His kingdom had countless forests full of tigers, and he remembered an old saying that you may even kill a cow in self-defence. Surely, then, killing tigers in self-defence was allowed. So the hunt began.
+
+After his **first tiger** he called the State astrologer and showed him the body. The astrologer hedged: the king might kill **ninety-nine** tigers in the same way, but he must be very careful with the **hundredth**. And if the hundredth were killed too? Then, said the astrologer, he would burn all his books on astrology, **cut off his tuft**, crop his hair and become an **insurance agent**. The comic bet fixes the number one hundred in our minds.
 
 ```ng-mnemonic
 id: tiger-king-numbers
 title: The numbers
-trick: **10 days · 20 years · 70 · 99 · 50 rings · 3 lakhs · 300 rupees**
-meaning: Spoke at ten days; king at twenty; seventy tigers in his own state; ninety-nine before the fake hundredth; fifty rings costing three lakhs; a three-hundred-rupee toy.
+trick: **10 days · 20 years · 70 · 99 · 50 rings · 3 lakhs · 2¼ annas → 300 rupees**
+meaning: Spoke at ten days; king at twenty; seventy tigers in his own state in ten years; ninety-nine skins before the hundredth; about fifty rings costing three lakh rupees; a toy worth two and a quarter annas quoted at three hundred rupees.
 prompt: Recall the numbers of The Tiger King.
 ```
 
-**In one breath:** king at twenty, told to beware the hundredth tiger, he makes tiger hunting a royal monopoly and kills seventy in ten years.
+```ng-explain
+id: explain-astrologer-bet
+prompt: In three lines, say what the astrologer warns after the first tiger and why his bet is funny.
+lines: 3
+```
+
+**In one breath:** raised in English style, king at twenty, he hunts tigers "in self-defence"; the astrologer allows ninety-nine but warns of the hundredth, betting his books and his tuft on it.
+
+## The royal ban and the vow
+
+Part III begins with a joke turned upside down: from that day, the narrator says, it was celebration time for the tigers. In fact it was the opposite. The State **banned tiger hunting by anyone but the Maharaja**, and a [[proclamation]] warned that anyone who threw so much as a stone at a tiger would have all his wealth and property [[confiscated|confiscate]]. The king **vowed** to attend to all other matters only after he had killed a hundred tigers.
+
+So a ruler puts his private fear above the business of governing, and makes a law that protects tigers only so that he can kill them himself. At first all went well. There were real dangers: sometimes the bullet missed, the tiger leapt on him and he fought it with his **bare hands**. Each time the Maharaja won. Kalki lets the king be brave; the target is not cowardice but a vanity that wastes courage and kingdom alike.
+
+```ng-explain
+id: explain-ban
+prompt: In three lines, explain why the ban on tiger hunting is ironic.
+lines: 3
+```
+
+**In one breath:** only the king may hunt tigers, others lose everything for a thrown stone, and state business waits for his vow of a hundred; he survives real dangers bare-handed.
 
 ## The British officer and the fifty rings
 
-Trouble came in the shape of a **high-ranking British officer** who wanted to hunt tigers in Pratibandapuram. The Maharaja refused him permission — and even refused the compromise of letting the officer be **photographed holding a gun** beside a tiger the Maharaja had killed. Refusing a British officer could cost a king his throne, so the Maharaja and his dewan found a remedy: they sent **fifty samples of expensive diamond rings** to the officer's **wife**, expecting her to choose one or two. The lady kept **all fifty** and sent a letter of thanks. The bill came to **three lakh rupees** — but the Maharaja kept his kingdom and his tiger monopoly.
+The next danger was to his **throne**. A high-ranking British officer came to Pratibandapuram; he loved hunting tigers and loved even more being photographed with the ones he shot. The Maharaja refused: a boar hunt, a mouse hunt, even a mosquito hunt, but not a tiger hunt. The officer's secretary sent word through the [[dewan]] that the officer need not kill the tiger himself; a **photograph** of himself with the gun, standing over a dead tiger, would do. The Maharaja refused that too, for a reason that shows his thinking: if he gave in now, what would he do when other British officers came wanting tigers?
 
-:::tip Why the rings matter
-Two points for the examiner: (1) satire on the greed of the British officials and the way Indian rulers bought their safety; (2) the Maharaja's extravagance — three lakhs spent to protect a hobby. Mention the number fifty and the wife keeping them all.
+Refusing a British officer could cost a king his kingdom. After talks with the dewan, a telegram went to a famous British firm of jewellers in Calcutta asking for samples of expensive diamond rings. About **fifty** arrived, and the king sent the whole lot to the *duraisani*, the wife of the [[durai]], expecting her to keep one or two. She kept them all and sent a polite note of thanks. Two days later a bill came for **three lakh rupees**. The king was happy: he had lost three lakhs but kept his kingdom.
+
+The episode mocks both sides: an officer who wants a trophy photograph without the hunt, his wife's greed, and a king who pays a fortune to protect a hobby.
+
+:::tip Why he refused the photograph
+Not because the officer's tiger would count against him: the book's reason is that giving in once would bring other British officers asking for tiger hunts. Write that, and the danger to his throne.
 :::
 
-**In one breath:** to pacify a British officer denied a hunt, the king sends fifty diamond rings to the officer's wife, who keeps them all — three lakhs for a tiger monopoly.
+```ng-explain
+id: explain-rings
+prompt: In three lines, say whom this episode mocks and how.
+lines: 3
+```
 
-## Marriage for tigers
+**In one breath:** refused a hunt and even a trophy photo, the British officer is calmed by about fifty diamond rings sent to his wife, who keeps them all: three lakhs to keep the throne.
 
-After ten years the tigers of Pratibandapuram were **extinct**, and the king had only seventy. Where were the other thirty to come from? The dewan was ordered to find a **bride** — but not any bride: the Maharaja asked for a princess from a state with **a large tiger population**. The dewan found one, and the Maharaja married her. On each visit to his father-in-law's kingdom he killed five or six tigers, and so the count reached **ninety-nine**. Marriage, in this story, is a hunting licence.
+## Seventy tigers and a marriage
 
-**In one breath:** when his own forests run out of tigers, he marries into a tiger-rich state and hunts the count up to ninety-nine.
+Part IV moves fast. In **ten years** the king killed **seventy** tigers, and then the tigers of Pratibandapuram were **[[extinct]]**. The narrator wonders, deadpan, whether they practised birth control, killed themselves, or left because they wished to be shot only by British hands. The jokes hide a grim fact: one man's vow emptied a whole state of tigers.
+
+Thirty were still needed. The king called the dewan and, waving his gun, reminded him of the thirty tigers still to be shot. The terrified dewan's replies make one of the funniest scenes in Vistas: he protests that he is not a tiger, then that he is not a gun; when the king says he has decided to marry, the dewan, babbling, worries about his own two wives. The king laughs and explains: draw up **statistics of tiger populations** in the princely states, then find him a bride from the royal family of a state with plenty of tigers.
+
+The dewan found one. On each visit to his father-in-law the king shot five or six tigers, and soon **ninety-nine** tiger skins hung on the walls of the palace reception hall. Marriage, in this story, is a hunting licence.
+
+```ng-mnemonic
+id: tiger-king-dewan
+title: The dewan's three panics
+trick: **Not a tiger · not a gun · two wives already**
+meaning: Each time the king speaks, the dewan fears the worst for himself: a fear-driven servant, played for laughs.
+prompt: What three panics does the dewan show when the king calls him?
+```
+
+```ng-explain
+id: explain-marriage
+prompt: In three lines, explain how the Maharaja chose his bride and what that shows about him.
+lines: 3
+```
+
+**In one breath:** seventy tigers in ten years empty his state; a comic scene with the panicking dewan ends in a bride chosen for her state's tigers; skins on the wall reach ninety-nine.
 
 ## The hundredth tiger
 
-Now the Maharaja's anxiety became unbearable; he thought of nothing but the hundredth tiger. But his father-in-law's tigers had also become extinct. Then a report came: **sheep** were disappearing from a hillside village, which could mean a tiger. The king announced a **three-year tax exemption** for the village and set off. No tiger appeared. In fury he **doubled the land tax** and dismissed many officers; the dewan feared for his own job.
+Part V is about **one** missing tiger. The king could think of nothing else; even his father-in-law's forests had run dry, and a live tiger seemed harder to find than tiger's milk. Then good news: sheep were vanishing from a hillside village in his own state. After checking, with a straight face, that the culprits were not two local men famous for swallowing sheep whole, the villagers reported a tiger. The king gave the village a **three-year exemption from all taxes** and set off.
 
-The dewan found a solution: an **old tiger** from the **People's Park in Madras**, which he and his wife dragged out and pushed into the forest where the king was hunting. The tiger wandered towards the king, who shot it; it collapsed. The Maharaja was overjoyed — the hundredth tiger, the prophecy defeated — and returned to his capital in triumph. But the **hunters** found the tiger **alive**: the bullet had **missed**, and the old beast had merely **fainted** in shock. Afraid of losing their jobs, they shot it themselves and carried it in procession through the town. The king, unknowing, held a grand burial for it and even had a tomb built.
+The tiger stayed hidden, as if to defy him. The king refused to leave the forest; his fury grew, many officers **lost their jobs**, and one day he ordered the dewan to **double the land tax** at once. The dewan warned that discontented people would turn to the Indian National Congress; the king told him he could resign. Note the two tax orders: a gift to one village for a tiger, a burden on the whole state for a tantrum.
+
+Frightened, the dewan used a secret he had kept at home: an **old tiger brought from the People's Park in Madras**. At midnight he and his aged wife dragged it into the car, and he drove it to the forest, where the tiger began a [[satyagraha]] of its own and refused to get out. The next day the same tired tiger wandered up to the king in humble [[supplication]], as if asking for orders. The king aimed, the tiger fell, and, full of [[elation]], he ordered a grand procession and drove away.
+
+The hunters looked closer. The tiger was **alive**: the bullet had **missed**, and the old beast had **fainted** from the shock of it whizzing past. Afraid of losing their jobs if the king learnt the truth, one hunter shot it from a foot away. The dead tiger was taken through the town, buried, and given a **tomb**.
 
 :::tip The hundredth tiger was not killed by the king
-The irony is layered: the hundredth kill was a sick zoo tiger, the king missed it, and his servants killed it secretly. So the king never really killed his hundredth tiger — and the prophecy still had to be fulfilled.
+He missed; the tiger only fainted; a hunter killed it to protect his job. The king's "victory" is false, so the prophecy is still waiting. The astrologer's bet is never settled either: the narrator mentions him only as "the late chief astrologer".
 :::
-
-**In one breath:** the "hundredth tiger" is an old zoo animal that the king misses and his hunters quietly kill; the king celebrates a victory he did not win.
-
-## The wooden tiger
-
-A few days later it was the king's son's **third birthday**. The Maharaja, who had never had time for his son, wanted a special gift, and in a toyshop he found a **wooden tiger** — the shopkeeper asked only two annas and a quarter but, since royalty cannot buy anything cheap, the price was raised to three hundred rupees. The toy was badly made by an **unskilled carpenter**: its rough surface was covered with tiny **slivers** of wood. As father and son played with it, a sliver **pierced the Maharaja's right hand**. He pulled it out, but the next day the wound turned into a suppurating **sore** and spread up the arm. **Three surgeons** were brought from Madras; they operated, and announced that the **operation was successful** — the Maharaja was **dead**. The hundredth tiger had taken its revenge.
 
 ```ng-steps
 id: vistas-02-plot
 title: The Tiger King in six beats
 svg:
 <svg viewBox="0 0 320 200" role="img" aria-label="Plot of Who is who in The Tiger King" fill="none" stroke="currentColor" stroke-width="1.5" font-size="10"><path d="M30,90 H290" stroke-width="1"/><g data-step="1"><circle cx="30.0" cy="90" r="12"/><text x="30.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">1</text><text x="30.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Prophecy</text></g><g data-step="2"><circle cx="82.0" cy="90" r="12"/><text x="82.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">2</text><text x="82.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Monopoly</text></g><g data-step="3"><circle cx="134.0" cy="90" r="12"/><text x="134.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">3</text><text x="134.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Fifty rings</text></g><g data-step="4"><circle cx="186.0" cy="90" r="12"/><text x="186.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">4</text><text x="186.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Marriage for tigers</text></g><g data-step="5"><circle cx="238.0" cy="90" r="12"/><text x="238.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">5</text><text x="238.0" y="120" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">The hundredth</text></g><g data-step="6"><circle cx="290.0" cy="90" r="12" stroke="#E0B400"/><text x="290.0" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none">6</text><text x="290.0" y="160" text-anchor="middle" font-size="9" fill="currentColor" stroke="none">Wooden tiger</text></g></svg>
-step: Death by a tiger; the ten-day-old baby says tigers beware.
-step: King at twenty; 70 tigers in ten years; nobody else may hunt.
-step: A British officer refused; three lakhs of rings for his wife.
-step: A bride from a tiger-rich state; the count reaches 99.
-step: An old zoo tiger; the shot misses; hunters finish it; a tomb.
+step: Death by a tiger foretold; the ten-day-old baby says tigers beware.
+step: King at twenty; nobody else may hunt; 70 tigers in ten years.
+step: A British officer refused; about fifty rings, three lakhs, for his wife.
+step: A bride from a tiger-rich state; 99 skins on the wall.
+step: An old zoo tiger; the shot misses; a hunter finishes it; a tomb.
 step: A sliver, a sore, three surgeons: operation successful, Maharaja dead.
+```
+
+```ng-explain
+id: explain-hundredth
+prompt: In three lines, say who really killed the hundredth tiger and why the king never knew.
+lines: 3
+```
+
+**In one breath:** a tax gift to one village, double tax for all, sacked officers; the dewan's old zoo tiger faints when the king misses, a hunter kills it secretly, and the king celebrates a false victory.
+
+## The wooden tiger
+
+A few days later came the crown prince's **third birthday**. Till now the king had given all his mind to tigers and no time to his son; now he wanted a special gift. He searched every shop in the town and chose a **wooden tiger** in a toyshop.
+
+The toy was worth **two annas and a quarter**. But the shopkeeper feared that quoting so low a price to the Maharaja would get him punished under the rules of the Emergency, so he called it a rare piece of craftsmanship, a bargain at **three hundred rupees**. The king approved and said: let it be your **offering** to the prince on his birthday. He took it away **without paying**. Fear inflates the price, and power takes the thing for nothing.
+
+The toy was crudely carved by an unskilled carpenter; tiny [[slivers|sliver]] of wood stood up all over it like quills. As father and son played, one pierced the king's **right hand**. He pulled it out with his left and played on. The next day the hand was infected; in four days it had become a [[suppurating]] sore spreading over the whole arm. A splinter wound looks small, but it can carry germs deep under the skin, which is why even small wounds are cleaned and watched; untreated, an infection can spread through the body. **Three famous surgeons** came from Madras, operated, and came out to announce that the **operation was successful** and the **Maharaja was dead**. So, the narrator ends, the hundredth tiger took its final revenge.
+
+```ng-numerical
+id: toy-markup
+title: How big was the shopkeeper's lie?
+question: A toy worth {{a}} annas is quoted at {{r}} rupees (16 annas = 1 rupee). How many times its real value is the quoted price?
+var: a | 2 | 4 | 0.25
+var: r | 100 | 400 | 50
+let: q = r*16
+answer: q/a
+unit: times
+dp: 0
+tol: 1
+step: Quoted price in annas $= {{r}}\times16={{q}}$
+step: Ratio $=\dfrac{ {{q}} }{ {{a}} }\approx$ **{{q/a:0}} times**
 ```
 
 ```ng-mnemonic
 id: tiger-king-irony
 title: The ending's irony
 trick: **Missed the real, killed by the wooden**
-meaning: He never killed the hundredth — the hunters did; the real hundredth tiger was a toy whose sliver infected his hand.
+meaning: He never killed the hundredth: a hunter did. The tiger that killed him was a toy he did not even pay for.
 prompt: Why is the Maharaja's death doubly ironic?
 ```
 
@@ -84,27 +198,27 @@ id: tiger-king-facts
 title: Facts to recall
 cols: Item | Answer
 row: Born in the hour of the | [[Bull]]
-row: Rings sent | [[fifty]]
+row: Rings sent | [[about fifty]]
 row: Cost | [[three lakh rupees]]
 row: Hundredth tiger from | [[People's Park, Madras]]
-row: Toy's price | [[300 rupees]]
+row: Toy's real price | [[two and a quarter annas]]
+row: What the king paid | [[nothing: an "offering"]]
 row: Surgeons | [[three, from Madras]]
 ```
 
-**In one breath:** a cheap, splintery wooden tiger — the king's birthday gift to his son — pierces his hand; the infection kills him, and the prophecy comes true.
+**In one breath:** a toy worth a few annas, priced at three hundred rupees out of fear and taken as an "offering", pricks the king's hand with a sliver; the infection spreads, the operation "succeeds", and the king dies: the hundredth tiger's revenge.
 
-## What the story satirises
+## How the satire works
 
-- **Arrogance of rulers:** a king who challenges fate, keeps a monopoly on tigers, doubles taxes in a fit of anger, raises a toy's price to suit his dignity, and never has time for his child.
-- **Flattery and fear at court:** the dewan and the hunters lie to keep their jobs; the astrologer hedges his prophecy with a joke.
-- **British–Indian relations:** the king fears a British officer more than a tiger, and buys him off through his wife's greed.
-- **Senseless killing of wildlife:** a hundred tigers slaughtered to prove a point; two states' tiger populations wiped out. The story reads today as an early plea for conservation.
-- **Fate vs free will:** the harder the king fights the prophecy, the more precisely it comes true — through a wooden tiger.
-- **Hypocrisy of ceremony:** the "operation successful, patient dead" line mocks pomp that hides failure.
+The book's *Reading with Insight* questions point to five ideas; here they are in our words.
 
-**Devices:** **dramatic irony** (we know what the king does not), **hyperbole** (the talking baby, fifty rings, three hundred rupees for a toy), **humour**, **satire**, and a **twist ending** that fulfils the prophecy literally.
+- **[[Dramatic irony|dramatic-irony]]:** we know things the king does not. We know from the first page that he dies; we know his hundredth tiger only fainted; we watch him give his son the very "tiger" that will kill him. Every boast ("Let tigers beware!", "My vow is fulfilled") is heard against what we know.
+- **The conceit of power:** a ban that protects tigers for his own gun, a vow that puts state business on hold, a bride chosen by tiger statistics, a tax gift and a tax doubling, sacked officers, a toy taken free.
+- **Servants ruled by fear:** the dewan panics at every summons and fakes a tiger; the hunters hide the miss; the shopkeeper lies about the price. None of them is loyal; all are afraid (the book calls them the king's [[minions|minion]]). They are [[sycophants|sycophant]] by necessity, and readers can see the same pattern wherever power is not answerable to anyone.
+- **Callousness towards wildlife:** a hundred tigers die to settle one man's fear; two states' forests are emptied; the officer wants a trophy photograph. Read today, the story is an early plea for wildlife, and for an age that cares for all life on Earth.
+- **Fate and the toy:** the harder the king fights the prophecy, the more exactly it comes true, through the one tiger he never thought of.
 
-Characters: **the Tiger King** (arrogant, obsessive, wilful), **the astrologer**, **the dewan** (frightened, resourceful flatterer), **the British officer and his wife**, **the hunters**, **the surgeons**.
+**Devices:** [[hyperbole]] (the talking baby, the titles, fifty rings), comic dialogue (the dewan's panics), the narrator's asides and allusions, deadpan [[irony]] ("celebration time for the tigers"), and a twist ending that fulfils the prophecy literally.
 
 ```ng-figure
 id: vistas-02-characters
@@ -135,4 +249,4 @@ prompt: In three lines, say what Kalki is satirising through the Tiger King.
 lines: 3
 ```
 
-**In one breath:** Kalki mocks kings, courtiers and colonisers, and lets fate win through a toy — a comedy with a conservationist's sting.
+**In one breath:** Kalki mocks a conceited king, fear-driven servants and greedy officials, lets dramatic irony do the work, and lets fate win through a toy: a comedy with a conservationist's sting.

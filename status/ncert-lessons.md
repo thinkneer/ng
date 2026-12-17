@@ -124,6 +124,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 17 Dec · Class 12 English vistas-02 (The Tiger King, levt102): old notes turned *who acted* round in satire: the shopkeeper inflated the toy's price out of fear and the king took it free; 'royalty cannot buy cheap' was invented. In a satire, check who does each foolish thing: the target shifts if you swap them.
+- Two similar events (a tax gift to one village, a tax doubling for the state) had been merged into one in two la5 answers; an A–R on the pair now tests it.
+- Old notes padded a king's bravery with invented warnings and a sword; list every danger from the PDF before writing the hunt section.
+- A chapter told in numbered parts (I–V) makes a clean notes order: one section per part, the satire section last from the Reading with Insight questions.
+- One silent health line fits a literature chapter where the plot turns on it (a splinter wound → spreading infection), as an extract part, never a lecture.
 - 17 Dec · Class 12 English vistas-01 (The Third Level, levt101): a twist story's old notes gave the twist away in the first section (the psychiatrist named as Sam from line one); keep a reveal where the author puts it and add a tip that the name is held back.
 - Who-said-what in reported speech again: the diagnosis (psychiatrist), the 'refuge' (the friends) and 'who doesn't want to escape?' (the narrator) were merged in 6 places; list each speaker's words from the PDF first.
 - Old notes invent 'atmosphere' in letters and endings (a band in the park): check every detail of a quoted letter against the PDF, then make one MCQ on it as a trap.

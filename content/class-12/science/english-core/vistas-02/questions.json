@@ -15,7 +15,8 @@
       "The prince was born in the year of the Tiger"
     ],
     "answer": "B",
-    "model_answer": "**(b)** Bull and tiger are enemies, so death would come from a tiger."
+    "model_answer": "**(b)** The Bull and the Tiger are enemies, so death would come from a tiger.",
+    "hint": "Think of the animal of the hour he was born in."
   },
   {
     "id": "eng-vistas-02-q02",
@@ -33,7 +34,8 @@
       "a tiger that attacked him during a hunt"
     ],
     "answer": "C",
-    "model_answer": "**(c)** A sliver from a cheap wooden tiger caused a fatal infection — the prophecy fulfilled through a toy."
+    "model_answer": "**(c)** A sliver from a cheap wooden tiger caused a fatal infection — the prophecy fulfilled through a toy.",
+    "hint": "The real hundredth tiger was one he never hunted."
   },
   {
     "id": "eng-vistas-02-q03",
@@ -50,47 +52,83 @@
         "id": "a",
         "stem": "Why did the Maharaja refuse the British officer permission to hunt?",
         "marks": 1,
-        "model_answer": "He had made tiger hunting his own monopoly and feared that any tiger the officer killed might bring the hundredth closer / would break his record.",
-        "scheme": [{ "step": "Royal monopoly / obsession with the count", "marks": 1 }]
+        "model_answer": "Tiger hunting was <u>his alone</u> under his vow, and if he gave in once, <u>other British officers</u> would come asking for tiger hunts too.",
+        "scheme": [
+          {
+            "step": "His monopoly; other officers would follow",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "The Maharaja feared that refusing the officer could (A) anger the tigers (B) cost him his kingdom (C) upset the astrologer (D) delay his marriage",
         "marks": 1,
-        "options": ["anger the tigers", "cost him his kingdom", "upset the astrologer", "delay his marriage"],
+        "options": [
+          "anger the tigers",
+          "cost him his kingdom",
+          "upset the astrologer",
+          "delay his marriage"
+        ],
         "answer": "B",
-        "model_answer": "(B) Offending the British could mean losing the throne.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) <mark>cost him his kingdom</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "What was the Maharaja's remedy?",
         "marks": 1,
-        "model_answer": "He sent fifty expensive diamond rings to the officer's wife, expecting her to pick one or two.",
-        "scheme": [{ "step": "Fifty diamond rings to the officer's wife", "marks": 1 }]
+        "model_answer": "He sent <u>about fifty expensive diamond rings</u> to the officer's <u>wife</u>, expecting her to keep one or two.",
+        "scheme": [
+          {
+            "step": "Fifty diamond rings to the officer's wife",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "How did the officer's wife respond, and what did it cost?",
         "marks": 1,
-        "model_answer": "She kept all fifty rings and sent a thank-you letter; the bill was three lakh rupees.",
-        "scheme": [{ "step": "Kept all; three lakh rupees", "marks": 1 }]
+        "model_answer": "She <u>kept them all</u> and sent a note of thanks; the bill was <mark>three lakh rupees</mark>.",
+        "scheme": [
+          {
+            "step": "Kept all; three lakh rupees",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "What is the author satirising in this episode?",
         "marks": 1,
-        "model_answer": "The greed of British officials and the way Indian rulers bought their safety with extravagant gifts.",
-        "scheme": [{ "step": "Colonial greed / rulers buying favour", "marks": 1 }]
+        "model_answer": "The <u>greed</u> of British officials and their wives, and rulers who <u>buy their safety</u> with extravagant gifts.",
+        "scheme": [
+          {
+            "step": "Colonial greed / rulers buying favour",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What did the Maharaja gain by this expense?",
         "marks": 1,
-        "model_answer": "He kept his kingdom and his exclusive right to hunt tigers.",
-        "scheme": [{ "step": "Kingdom and tiger monopoly saved", "marks": 1 }]
+        "model_answer": "He <u>kept his kingdom</u> and his right to be the only tiger hunter.",
+        "scheme": [
+          {
+            "step": "Kingdom and tiger monopoly saved",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Tiger hunting was <u>his alone</u> under his vow, and if he gave in once, <u>other British officers</u> would come asking for tiger hunts too.\n\n**(b)** (B) <mark>cost him his kingdom</mark>.\n\n**(c)** He sent <u>about fifty expensive diamond rings</u> to the officer's <u>wife</u>, expecting her to keep one or two.\n\n**(d)** She <u>kept them all</u> and sent a note of thanks; the bill was <mark>three lakh rupees</mark>.\n\n**(e)** The <u>greed</u> of British officials and their wives, and rulers who <u>buy their safety</u> with extravagant gifts.\n\n**(f)** He <u>kept his kingdom</u> and his right to be the only tiger hunter.\n\n:::tip Your answer must contain\n- monopoly; other officers would follow\n- the right option letter\n- about fifty rings to the wife\n- kept all; three lakhs\n- greed and bought safety\n- kingdom kept\n:::\n\n**Marks are lost for:** saying the rings went to the officer himself, or that the officer's kill would count against the king's hundred."
   },
   {
     "id": "eng-vistas-02-q04",
@@ -101,11 +139,17 @@
     "label": "PYQ-style",
     "topic": "prophecy",
     "stem": "What did the astrologer predict at the birth of the Tiger King, and how did the infant respond? (40–50 words)",
-    "hint": "Hero but will die; tiger because hour of the Bull; baby speaks at ten days.",
-    "model_answer": "The chief astrologer predicted that the prince would grow into a great warrior but would one day die. When the ten-day-old baby astonishingly asked how, the astrologer explained that he was born in the hour of the Bull, the tiger's enemy, so death would come from a tiger. The infant growled that tigers should beware.",
+    "hint": "Two speakers: the astrologers, then the infant.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe astrologers foretold a <u>great warrior</u> who would one day <u>die</u>. The ten-day-old prince replied that everyone born must die and asked <u>how</u>. The chief astrologer said he was born in the <u>hour of the Bull</u>, the tiger's enemy, so <mark>death would come from a tiger</mark>. The baby growled, 'Let tigers beware!'\n\n:::tip Your answer must contain\n- hero who will die\n- the infant's sensible question\n- hour of the Bull: death by a tiger\n- 'tigers beware'\n:::\n\n**Marks are lost for:** giving 'all who are born must die' to the astrologer.",
     "scheme": [
-      { "step": "Prophecy: hero, death from a tiger; hour of the Bull", "marks": 1 },
-      { "step": "Ten-day-old baby's question and challenge", "marks": 1 }
+      {
+        "step": "Prophecy: hero, death from a tiger; hour of the Bull",
+        "marks": 1
+      },
+      {
+        "step": "Ten-day-old baby's question and challenge",
+        "marks": 1
+      }
     ]
   },
   {
@@ -118,10 +162,16 @@
     "topic": "hundredth tiger",
     "stem": "Did the Maharaja really kill the hundredth tiger? What happened? (40–50 words)",
     "hint": "Zoo tiger; shot missed; fainted; hunters killed it; procession.",
-    "model_answer": "No. The hundredth tiger was an old animal from the People's Park in Madras that the dewan pushed into the forest. The king fired and the tiger collapsed, but the bullet had missed and the beast had only fainted. Fearing for their jobs, the hunters shot it themselves and the king celebrated a victory that was not his.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\n<mark>No.</mark> The hundredth was an <u>old tiger from the People's Park, Madras</u>, that the dewan secretly brought to the forest. The king's bullet <u>missed</u> and the tiger only <u>fainted</u>. Afraid of losing their jobs, the <u>hunters</u> shot it themselves, and the king celebrated a victory that was not his.\n\n:::tip Your answer must contain\n- old zoo tiger planted by the dewan\n- bullet missed; tiger fainted\n- hunters killed it from fear\n- false celebration\n:::\n\n**Marks are lost for:** saying the king killed it, or that it was a wild tiger from his father-in-law's state.",
     "scheme": [
-      { "step": "Old zoo tiger; the king missed; tiger fainted", "marks": 1 },
-      { "step": "Hunters killed it secretly; false celebration", "marks": 1 }
+      {
+        "step": "Old zoo tiger; the king missed; tiger fainted",
+        "marks": 1
+      },
+      {
+        "step": "Hunters killed it secretly; false celebration",
+        "marks": 1
+      }
     ]
   },
   {
@@ -134,10 +184,16 @@
     "topic": "marriage",
     "stem": "Why did the Tiger King decide to get married, and what kind of bride did he want? (40–50 words)",
     "hint": "Tigers extinct at 70; need 30 more; princess from a tiger-rich state; 5–6 per visit.",
-    "model_answer": "After ten years the tigers of Pratibandapuram were extinct and the king had killed only seventy. To reach a hundred he ordered the dewan to find him a bride from a royal family whose state had a large tiger population. He married such a princess and killed five or six tigers on each visit to his father-in-law, reaching ninety-nine.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAfter killing <u>seventy</u> tigers in ten years, the king found Pratibandapuram's tigers <u>extinct</u>; thirty more were needed. So he had the dewan study <u>tiger statistics</u> and find a bride from a royal family whose <mark>state had many tigers</mark>. Shooting five or six a visit to his father-in-law, he reached ninety-nine.\n\n:::tip Your answer must contain\n- seventy; tigers extinct\n- thirty needed\n- bride from a tiger-rich state\n- five or six a visit; 99\n:::\n\n**Marks are lost for:** saying he married for love or for an alliance.",
     "scheme": [
-      { "step": "Tigers extinct at seventy; needed thirty more", "marks": 1 },
-      { "step": "Bride from a tiger-rich state; hunts on visits to 99", "marks": 1 }
+      {
+        "step": "Tigers extinct at seventy; needed thirty more",
+        "marks": 1
+      },
+      {
+        "step": "Bride from a tiger-rich state; hunts on visits to 99",
+        "marks": 1
+      }
     ]
   },
   {
@@ -150,12 +206,24 @@
     "topic": "satire",
     "stem": "'The Tiger King' is a satire on the arrogance and whims of those in power. Discuss with examples from the story. (120–150 words)",
     "hint": "Define target → monopoly and threats → taxes → rings → marriage → toy price → flatterers → ending as final irony → conservation.",
-    "model_answer": "Kalki uses exaggeration and irony to mock rulers who believe their power can bend even fate. The Tiger King challenges the astrologer's prophecy as a ten-day-old infant and then spends his life trying to defeat it by slaughtering a hundred tigers.\n\nHis whims rule the state. Tiger hunting becomes a royal monopoly, and a subject who so much as throws a stone at a tiger loses his wealth. When a village fails to produce a tiger, he doubles its land tax. He refuses a British officer a hunt and then buys his safety with fifty diamond rings for the officer's wife, at a cost of three lakhs. He chooses a bride for the tiger population of her father's state. He pays three hundred rupees for a toy worth a few annas because royalty cannot buy anything cheap.\n\nAround him, the dewan and the hunters lie out of fear. The final irony — the hunter of a hundred tigers killed by a wooden one — exposes both his arrogance and the senseless destruction of wildlife it caused.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nKalki uses exaggeration and <u>irony</u> to mock rulers who think power can bend even fate. As a ten-day-old the Tiger King challenges the prophecy, and he spends his life trying to beat it by killing a hundred tigers.\n\nHis <u>whims rule the state</u>. Tiger hunting becomes his monopoly; anyone who throws a stone at a tiger loses all his property, and all other matters wait for his vow. He buys off a British officer with fifty rings for the officer's wife, at three lakhs. He picks a bride for her state's tigers. In a rage he sacks officers and <u>doubles the land tax</u> for everyone. He takes a toy as an 'offering' without paying.\n\nAround him the dewan, the hunters and the shopkeeper <u>lie out of fear</u>. <mark>The hunter of a hundred tigers is killed by a wooden one</mark>: arrogance defeated, and a hundred tigers dead for nothing.\n\n:::tip Your answer must contain\n- satire's target: conceit of power\n- four instances: ban, rings, bride, tax, toy\n- fearful servants\n- the ending as final irony\n- 120–150 words\n:::\n\n**Marks are lost for:** saying the king doubled the tax of the sheep village (that village was made tax-free), or that the king paid 300 rupees for the toy.",
     "scheme": [
-      { "step": "Satire's target: arrogance of power; challenge to fate", "marks": 1 },
-      { "step": "At least four instances: monopoly, taxes, rings, marriage, toy price", "marks": 2.5 },
-      { "step": "Courtiers' fear and flattery; wildlife destruction", "marks": 1 },
-      { "step": "Ending as final irony; expression and length", "marks": 0.5 }
+      {
+        "step": "Satire's target: arrogance of power; challenge to fate",
+        "marks": 1
+      },
+      {
+        "step": "At least four instances: ban, rings, bride, tax, toy",
+        "marks": 2.5
+      },
+      {
+        "step": "Courtiers' fear and flattery; wildlife destruction",
+        "marks": 1
+      },
+      {
+        "step": "Ending as final irony; expression and length",
+        "marks": 0.5
+      }
     ]
   },
   {
@@ -168,12 +236,634 @@
     "topic": "fate",
     "stem": "How does the story show that no one can escape fate? Trace the steps by which the prophecy about the Tiger King comes true. (120–150 words)",
     "hint": "Prophecy → precautions (monopoly, 99) → false hundredth → the wooden tiger → death → irony and message.",
-    "model_answer": "The astrologer's prophecy that the Maharaja would die from a tiger shapes his whole life. Told that he may kill ninety-nine tigers but must beware the hundredth, he sets out to defeat destiny by force.\n\nHe makes tiger hunting his monopoly and kills seventy in ten years until his state has no tigers left. He buys off a British officer with fifty diamond rings to protect his hunt, marries a princess for her father's tigers and reaches ninety-nine. For the hundredth he exempts and then doubles a village's taxes, and finally fires at an old zoo tiger his dewan has smuggled into the forest. He believes he has killed it and defeated fate, but the bullet missed, the tiger merely fainted, and his hunters killed it secretly.\n\nDays later a sliver from a cheap wooden tiger, a gift for his son, pierces his hand; the wound festers and he dies. The real hundredth tiger was a toy. Kalki's point is that arrogance cannot outwit destiny — and that the killing was pointless from the start.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nAt his birth the astrologers foretold that the prince would <u>die by a tiger</u>; later the State astrologer warned that ninety-nine were safe but the <u>hundredth</u> was dangerous. The king set out to defeat destiny by force.\n\nHe made tiger hunting his monopoly and killed seventy until his state had none. He paid three lakhs in rings to keep a British officer away, married a princess for her father's tigers and reached ninety-nine. For the hundredth he freed a sheep-losing village from taxes, then doubled the land tax in a rage. At last he fired at an old zoo tiger the dewan had planted. The bullet <u>missed</u>; the tiger fainted; a hunter killed it secretly.\n\nDays later a <u>sliver from a wooden toy tiger</u> pierced his hand; the wound festered and <mark>he died after a 'successful' operation</mark>. Fate won through the one tiger he never feared.\n\n:::tip Your answer must contain\n- the prophecy and the hundredth\n- precautions: ban, rings, marriage, 99\n- the false hundredth\n- the wooden tiger and death\n- irony; 120–150 words\n:::\n\n**Marks are lost for:** saying the king killed the hundredth tiger himself, or ending without the toy's sliver.",
     "scheme": [
-      { "step": "The prophecy and the king's resolve to defeat it", "marks": 1 },
-      { "step": "His precautions and hunts: monopoly, rings, marriage, 99", "marks": 1.5 },
-      { "step": "The false hundredth tiger and the wooden tiger's sliver", "marks": 1.5 },
-      { "step": "Irony and message; expression and length", "marks": 1 }
+      {
+        "step": "The prophecy and the king's resolve to defeat it",
+        "marks": 1
+      },
+      {
+        "step": "His precautions and hunts: monopoly, rings, marriage, 99",
+        "marks": 1.5
+      },
+      {
+        "step": "The false hundredth tiger and the wooden tiger's sliver",
+        "marks": 1.5
+      },
+      {
+        "step": "Irony and message; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-vistas-02-q09",
+    "chapter": "vistas-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "prophecy",
+    "stem": "At the naming of his fate, who says that everyone who is born must one day die?",
+    "options": [
+      "the chief astrologer",
+      "the narrator",
+      "the ten-day-old prince",
+      "the dewan"
+    ],
+    "answer": "C",
+    "hint": "The joke is that the wisest words come from the smallest mouth.",
+    "model_answer": "**(c)** The infant says it, then asks the astrologers to tell him *how* he will die.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q10",
+    "chapter": "vistas-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "narrator",
+    "stem": "Why does the narrator tell us at the very start that the Tiger King is dead?",
+    "options": [
+      "to make us sad",
+      "so that we watch how fate catches him, knowing more than he does",
+      "because the king died young",
+      "to hide the ending"
+    ],
+    "answer": "B",
+    "hint": "What do we know that the king does not?",
+    "model_answer": "**(b)** Knowing the end lets us enjoy the irony of every boast: dramatic irony.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q11",
+    "chapter": "vistas-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "British officer",
+    "stem": "The Maharaja refused even to let the British officer be photographed with a dead tiger because",
+    "options": [
+      "the photograph would cost three lakhs",
+      "he feared other British officers would then come for tiger hunts",
+      "the astrologer forbade it",
+      "the officer's gun was unsafe"
+    ],
+    "answer": "B",
+    "hint": "He thought one step ahead: what if he gave in once?",
+    "model_answer": "**(b)** Giving in once would invite other officers to ask for tiger hunts.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q12",
+    "chapter": "vistas-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "toy",
+    "stem": "The shopkeeper quoted three hundred rupees for a toy worth two and a quarter annas because",
+    "options": [
+      "it was a rare piece of carving",
+      "he feared punishment under the Emergency rules if he quoted so low a price to the king",
+      "the king asked for the costliest toy",
+      "the prince had chosen it"
+    ],
+    "answer": "B",
+    "hint": "The price came from fear, not from the king.",
+    "model_answer": "**(b)** He was afraid of being punished; the king then took the toy free as an 'offering'.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q13",
+    "chapter": "vistas-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "toy",
+    "stem": "What did the Maharaja pay for the wooden tiger?",
+    "options": [
+      "two annas and a quarter",
+      "three hundred rupees",
+      "three lakh rupees",
+      "nothing"
+    ],
+    "answer": "D",
+    "hint": "Read what he says after hearing the price.",
+    "model_answer": "**(d)** He told the shopkeeper to treat it as his offering to the prince and took it away.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q14",
+    "chapter": "vistas-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "taxes",
+    "stem": "Choose the correct option. Assertion (A): The Maharaja doubled the land tax of the village where sheep were vanishing. Reason (R): In his rage at not finding the hundredth tiger, the king ordered the land tax to be doubled.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "hint": "Which village got a tax gift, and whose tax was doubled?",
+    "model_answer": "**(d)** A is false: that village was given a three-year tax exemption. R is true: the doubling was ordered for the state in a rage.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q15",
+    "chapter": "vistas-02",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the astrologers foretell the prince's death, the ten-day-old infant speaks and asks a question, the chief astrologer explains the Bull and the Tiger, and the baby growls a warning; the narrator then calls the account a rumour. Answer the questions that follow.",
+    "hint": "Who speaks, what he asks, the reason given, the warning, the narrator's hedge, the tone.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What did the astrologers foretell?",
+        "marks": 1,
+        "model_answer": "A <u>warrior of warriors</u> and hero of heroes who would one day <u>die</u>.",
+        "scheme": [
+          {
+            "step": "Great hero who will die",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why is the infant's remark about death funny?",
+        "marks": 1,
+        "model_answer": "A <u>ten-day-old</u> points out the obvious truth that <u>all who are born must die</u>, and asks for the manner instead.",
+        "scheme": [
+          {
+            "step": "A baby states the obvious and asks how",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The chief astrologer links the prince's death to a tiger because (A) the forest was near (B) he was born in the hour of the Bull, the tiger's enemy (C) his father hunted tigers (D) a tiger was seen at his birth",
+        "marks": 1,
+        "model_answer": "(B) <mark>born in the hour of the Bull</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "the forest was near",
+          "he was born in the hour of the Bull, the tiger's enemy",
+          "his father hunted tigers",
+          "a tiger was seen at his birth"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "What were the baby's words on hearing 'tiger'?",
+        "marks": 1,
+        "model_answer": "He growled: <u>let tigers beware</u>.",
+        "scheme": [
+          {
+            "step": "Tigers beware",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "How does the narrator make us doubt the scene?",
+        "marks": 1,
+        "model_answer": "He calls it a <u>rumour</u> and compares the miracle to <u>war-office bulletins</u>.",
+        "scheme": [
+          {
+            "step": "Rumour; war bulletins",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What is the tone of the passage?",
+        "marks": 1,
+        "model_answer": "<u>Mock-serious and comic</u>: grand prophecy, absurd baby.",
+        "scheme": [
+          {
+            "step": "Mock-serious, comic",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** A <u>warrior of warriors</u> and hero of heroes who would one day <u>die</u>.\n\n**(b)** A <u>ten-day-old</u> points out the obvious truth that <u>all who are born must die</u>, and asks for the manner instead.\n\n**(c)** (B) <mark>born in the hour of the Bull</mark>.\n\n**(d)** He growled: <u>let tigers beware</u>.\n\n**(e)** He calls it a <u>rumour</u> and compares the miracle to <u>war-office bulletins</u>.\n\n**(f)** <u>Mock-serious and comic</u>: grand prophecy, absurd baby.\n\n:::tip Your answer must contain\n- hero who will die\n- the infant's question\n- the right option letter\n- tigers beware\n- rumour; bulletins\n- mock-serious tone\n:::\n\n**Marks are lost for:** giving the line about death to the astrologer, or calling the tone tragic.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q16",
+    "chapter": "vistas-02",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the Maharaja, gun in hand, reminds the dewan that thirty tigers remain, the frightened dewan protests that he is neither a tiger nor a gun and worries about his two wives, and the king explains the real plan: tiger statistics and a bride from a state with many tigers. Answer the questions that follow.",
+    "hint": "Why thirty; why the dewan panics; the plan; what it shows; the result.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why were thirty tigers 'still remaining'?",
+        "marks": 1,
+        "model_answer": "He had killed <u>seventy</u> and Pratibandapuram's tigers were <u>extinct</u>; a hundred was the goal.",
+        "scheme": [
+          {
+            "step": "Seventy killed; tigers extinct",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why does the dewan cry that he is not a tiger?",
+        "marks": 1,
+        "model_answer": "The king is <u>brandishing his gun</u>, and the dewan, <u>terrified</u>, fears for himself.",
+        "scheme": [
+          {
+            "step": "Gun waved; fear",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What makes the dewan mention his two wives?",
+        "marks": 1,
+        "model_answer": "He misunderstands 'I have decided to get married' in his panic: a <u>comic misunderstanding</u>.",
+        "scheme": [
+          {
+            "step": "Comic misunderstanding",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "The king asks the dewan first to (A) buy a tiger (B) draw up statistics of tiger populations in the states (C) call the astrologer (D) double the taxes",
+        "marks": 1,
+        "model_answer": "(B) <mark>draw up statistics of tiger populations</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "buy a tiger",
+          "draw up statistics of tiger populations in the states",
+          "call the astrologer",
+          "double the taxes"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "What does the choice of bride show about the king?",
+        "marks": 1,
+        "model_answer": "Even <u>marriage serves his obsession</u>: the bride is chosen for her state's tigers.",
+        "scheme": [
+          {
+            "step": "Marriage serves the obsession",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What did the marriage achieve?",
+        "marks": 1,
+        "model_answer": "Five or six tigers a visit: <u>ninety-nine skins</u> on his palace walls.",
+        "scheme": [
+          {
+            "step": "Ninety-nine",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** He had killed <u>seventy</u> and Pratibandapuram's tigers were <u>extinct</u>; a hundred was the goal.\n\n**(b)** The king is <u>brandishing his gun</u>, and the dewan, <u>terrified</u>, fears for himself.\n\n**(c)** He misunderstands 'I have decided to get married' in his panic: a <u>comic misunderstanding</u>.\n\n**(d)** (B) <mark>draw up statistics of tiger populations</mark>.\n\n**(e)** Even <u>marriage serves his obsession</u>: the bride is chosen for her state's tigers.\n\n**(f)** Five or six tigers a visit: <u>ninety-nine skins</u> on his palace walls.\n\n:::tip Your answer must contain\n- seventy; extinct\n- fear of the gun\n- comic misunderstanding\n- the right option letter\n- marriage as a means\n- ninety-nine\n:::\n\n**Marks are lost for:** saying the king wanted to marry the dewan's daughter, or that the dewan suggested the marriage.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q17",
+    "chapter": "vistas-02",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the Maharaja plays with his son and the wooden tiger, a sliver pierces his right hand, the hand becomes infected and the sore spreads, three surgeons from Madras operate and make their announcement, and the narrator gives the last line about the hundredth tiger. Answer the questions that follow.",
+    "hint": "The toy's surface, the wound, the speed of the infection, the announcement, the irony.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why was the toy dangerous?",
+        "marks": 1,
+        "model_answer": "It was carved by an <u>unskilled carpenter</u>; its rough surface had <u>slivers standing up like quills</u>.",
+        "scheme": [
+          {
+            "step": "Rough work; slivers",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "How did the king treat the wound at first?",
+        "marks": 1,
+        "model_answer": "He simply <u>pulled the sliver out</u> with his left hand and went on playing.",
+        "scheme": [
+          {
+            "step": "Pulled it out, carried on",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "How quickly did the infection grow?",
+        "marks": 1,
+        "model_answer": "Infected <u>the next day</u>; in <u>four days</u> a suppurating sore had spread over the arm.",
+        "scheme": [
+          {
+            "step": "Next day; four days; whole arm",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Why can a small splinter wound become serious?",
+        "marks": 1,
+        "model_answer": "It carries <u>germs deep under the skin</u>; left uncleaned, the infection can <u>spread through the body</u>.",
+        "scheme": [
+          {
+            "step": "Germs deep; spreading infection",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "The surgeons' announcement is an example of (A) simile (B) irony (C) alliteration (D) personification",
+        "marks": 1,
+        "model_answer": "(B) <mark>irony</mark>: the operation 'succeeds' and the patient dies.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "simile",
+          "irony",
+          "alliteration",
+          "personification"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "f",
+        "stem": "What does the last line mean?",
+        "marks": 1,
+        "model_answer": "The <u>hundredth tiger</u> was the <u>wooden toy</u>: the prophecy came true after all.",
+        "scheme": [
+          {
+            "step": "The toy was the hundredth tiger",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** It was carved by an <u>unskilled carpenter</u>; its rough surface had <u>slivers standing up like quills</u>.\n\n**(b)** He simply <u>pulled the sliver out</u> with his left hand and went on playing.\n\n**(c)** Infected <u>the next day</u>; in <u>four days</u> a suppurating sore had spread over the arm.\n\n**(d)** It carries <u>germs deep under the skin</u>; left uncleaned, the infection can <u>spread through the body</u>.\n\n**(e)** (B) <mark>irony</mark>: the operation 'succeeds' and the patient dies.\n\n**(f)** The <u>hundredth tiger</u> was the <u>wooden toy</u>: the prophecy came true after all.\n\n:::tip Your answer must contain\n- slivers like quills\n- pulled out, ignored\n- next day; four days\n- germs deep in a wound\n- the right option letter\n- the toy was the hundredth\n:::\n\n**Marks are lost for:** saying the toy cost the king three hundred rupees, or that a real tiger wounded him.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q18",
+    "chapter": "vistas-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "astrologer",
+    "stem": "What bet does the astrologer make about the hundredth tiger, and what makes it funny? (40–50 words)",
+    "hint": "What would he give up, and what would he become?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nIf the king killed the hundredth tiger too, the astrologer said he would <u>burn his books</u>, <u>cut off his tuft</u>, crop his hair and become an <u>insurance agent</u>. It is funny because he stakes his whole trade on the prophecy, and <mark>an insurance agent also sells protection against fate</mark>.\n\n:::tip Your answer must contain\n- books burnt, tuft cut\n- becomes an insurance agent\n- why it is comic\n:::\n\n**Marks are lost for:** saying the bet was about ninety-nine tigers.",
+    "scheme": [
+      {
+        "step": "The bet: books, tuft, insurance agent",
+        "marks": 1
+      },
+      {
+        "step": "Why it is comic",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q19",
+    "chapter": "vistas-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "taxes",
+    "stem": "How do the Maharaja's two tax orders in the hunt for the hundredth tiger expose his rule? (40–50 words)",
+    "hint": "One village and the whole state.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nTo find the tiger, he gave the sheep-losing village a <u>three-year tax exemption</u>. When the tiger stayed hidden, he <u>doubled the land tax</u> for everyone in a rage and sacked officers. <mark>Taxes swing with his moods, not his people's needs</mark>: rule by whim.\n\n:::tip Your answer must contain\n- the village's exemption\n- state tax doubled in rage\n- rule by whim\n:::\n\n**Marks are lost for:** mixing up which order applied to the village.",
+    "scheme": [
+      {
+        "step": "The two orders correctly placed",
+        "marks": 1
+      },
+      {
+        "step": "What they show: rule by whim",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q20",
+    "chapter": "vistas-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "dewan",
+    "stem": "How did the dewan produce the hundredth tiger? (40–50 words)",
+    "hint": "Where it came from; the night; the car; the joke.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nFearing disaster, the dewan took an <u>old tiger from the People's Park, Madras</u>, hidden at his house. At midnight he and his <u>aged wife</u> dragged it into the car and he drove it to the forest, where it comically <u>refused to get out</u>. <mark>The 'wild' hundredth tiger was a tired zoo animal.</mark>\n\n:::tip Your answer must contain\n- People's Park tiger hidden at home\n- midnight, wife, car\n- refused to get out\n- fake hunt\n:::\n\n**Marks are lost for:** saying the tiger came from the father-in-law's forest.",
+    "scheme": [
+      {
+        "step": "Source and secrecy of the tiger",
+        "marks": 1
+      },
+      {
+        "step": "How it reached the forest; the irony",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q21",
+    "chapter": "vistas-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "minions",
+    "stem": "Are the Maharaja's servants sincere, or driven by fear? Give two examples. (40–50 words)",
+    "hint": "The dewan and the hunters; what each hides.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThey are <u>driven by fear</u>. The dewan, warned that he could resign, <u>secretly plants a zoo tiger</u> to calm the king. The hunters, afraid of losing their jobs, <u>hide the missed shot</u> and kill the fainted tiger themselves. <mark>Fear, not loyalty, makes them obey.</mark>\n\n:::tip Your answer must contain\n- fear, not sincerity\n- the dewan's zoo tiger\n- the hunters' cover-up\n:::\n\n**Marks are lost for:** calling them loyal friends.",
+    "scheme": [
+      {
+        "step": "Fear, with the dewan's example",
+        "marks": 1
+      },
+      {
+        "step": "The hunters' example",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q22",
+    "chapter": "vistas-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "upbringing",
+    "stem": "What does the description of the prince's upbringing satirise? (40–50 words)",
+    "hint": "Milk, nanny, tutor, films.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe prince drank an <u>English cow's milk</u>, had an <u>English nanny and tutor</u> and saw only English films, like every other Indian crown prince, and took charge from the Court of Wards at twenty. Kalki mocks <mark>princes raised to copy their British masters</mark>, cut off from their own people.\n\n:::tip Your answer must contain\n- the four English things\n- like all crown princes\n- satire on copying the British\n:::\n\n**Marks are lost for:** listing the facts without saying what is mocked.",
+    "scheme": [
+      {
+        "step": "The details",
+        "marks": 1
+      },
+      {
+        "step": "The target of the satire",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q23",
+    "chapter": "vistas-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "dramatic irony",
+    "stem": "How does Kalki use dramatic irony in 'The Tiger King'? (120–150 words)",
+    "hint": "Define it → the opening → the hundredth tiger → the toy → effect.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n<u>Dramatic irony</u> means the reader knows what a character does not. Kalki builds the whole story on it by telling us in the first part that <u>the Tiger King is dead</u>; only how is kept back.\n\nSo every boast sounds hollow. The baby growls that tigers should beware; we know a tiger will win. The king shouts that his vow is fulfilled after shooting the hundredth tiger, but we learn that the bullet <u>missed</u> and a hunter killed the fainted beast. He never learns this, and we watch him celebrate a false victory.\n\nThe sharpest irony comes last. Looking for a birthday gift, the king chooses <mark>a wooden tiger</mark>, the one tiger he never fears, and a sliver from it kills him. Even the surgeons' 'successful operation' is ironic. The device makes the reader laugh at the king's conceit while seeing fate close in.\n\n:::tip Your answer must contain\n- definition of dramatic irony\n- death revealed at the start\n- the missed hundredth\n- the wooden tiger\n- effect on the reader\n:::\n\n**Marks are lost for:** retelling the story without naming what the reader knows and the king does not.",
+    "scheme": [
+      {
+        "step": "Definition and the opening",
+        "marks": 1
+      },
+      {
+        "step": "Two instances: boasts and the missed hundredth",
+        "marks": 1.5
+      },
+      {
+        "step": "The wooden tiger and the surgeons",
+        "marks": 1.5
+      },
+      {
+        "step": "Effect; expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q24",
+    "chapter": "vistas-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "wildlife",
+    "stem": "Write an article for your school magazine, 'Trophies or Tigers?', on the callousness of humans towards wildlife, with reference to 'The Tiger King'. (Use what you know of tiger protection in India today.) (120–150 words)",
+    "hint": "Title; the story's hundred tigers; hunting for pride; what changed; what we can do.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Trophies or Tigers?**\n\nIn Kalki's 'The Tiger King', a Maharaja kills <u>a hundred tigers</u> to escape a prophecy, emptying two states' forests, while a British officer only wants a photograph over a carcass. The story laughs, but the <u>callousness</u> was real: hunting for pride once pushed India's tigers towards extinction.\n\nThings changed when <u>Project Tiger began in 1973</u>, and the 2022 count put India's tigers at about 3,700. Yet poaching, shrinking forests and roads through corridors still threaten them. A tiger at the top of the food chain keeps deer numbers in check, so <mark>saving tigers saves whole forests</mark> and the rivers they feed.\n\nWe can help: visit parks responsibly, refuse products made from wild animals, report poaching and support reserves. The age of trophies must give way to an age of care for all life.\n\nBy a Class XII student\n\n:::tip Your answer must contain\n- title and byline\n- the story's hundred tigers\n- then and now: Project Tiger\n- why tigers matter\n- what students can do\n:::\n\n**Marks are lost for:** writing a story summary instead of an article, or giving no link to the chapter.",
+    "scheme": [
+      {
+        "step": "Format: title, byline, magazine style",
+        "marks": 1
+      },
+      {
+        "step": "Content: link to the story and the callousness shown",
+        "marks": 1.5
+      },
+      {
+        "step": "Content: conservation today and ways to help",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-02-q25",
+    "chapter": "vistas-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "You are the dewan. Write a diary entry on the night you took the tiger from your house to the forest. (120–150 words)",
+    "hint": "Date; why you are afraid; the midnight drive; the tiger's refusal; your hopes and fears.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n*Thursday, 2 a.m.*\n\nI write with trembling hands. For weeks His Majesty has refused to leave the forest; officers are sacked daily, and today he ordered the <u>land tax doubled</u>. When I warned him of the people's anger, he told me to resign.\n\nSo tonight I used my secret: the <u>old tiger from the People's Park</u> in Madras, hidden in our house. At midnight my poor wife and I dragged it into the car, and I drove to the forest. There the beast refused to move, a <u>satyagraha</u> of its own, and I nearly broke my back hauling it out.\n\nTomorrow it must wander before His Majesty's gun. <mark>If he gets his hundredth tiger, perhaps the kingdom will breathe again.</mark> If he ever learns the truth, I am finished. What a life, serving a king's vow!\n\n:::tip Your answer must contain\n- date and first person\n- why he acts: tax, sackings, threat\n- the midnight drive\n- the tiger's refusal\n- hopes and fears\n:::\n\n**Marks are lost for:** writing in the third person, or describing the missed shot the dewan could not yet know.",
+    "scheme": [
+      {
+        "step": "Format: date, first person, diary voice",
+        "marks": 1
+      },
+      {
+        "step": "Content: reasons and the midnight drive",
+        "marks": 2
+      },
+      {
+        "step": "Feelings and fears",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
   }
 ]
