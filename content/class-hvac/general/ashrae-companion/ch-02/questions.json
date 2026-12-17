@@ -1,0 +1,630 @@
+[
+ {
+  "id": "hv-ash-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A chiller evaporates at 5 °C and condenses at 40 °C. The highest COP the second law allows is about",
+  "options": [
+   "0.13",
+   "7.95",
+   "1.14",
+   "8.95"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $COP = T_L/(T_H - T_L) = 278.15/35 = 7.95$. Option (a) is $35/278.15$ upside down; (c) and (d) use °C."
+ },
+ {
+  "id": "hv-ash-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Refrigerant passes through an adiabatic expansion valve. Which property stays the same from inlet to outlet?",
+  "options": [
+   "Entropy",
+   "Temperature",
+   "Enthalpy",
+   "Pressure"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** No work and no heat cross the valve and the kinetic-energy change is tiny, so the steady-flow energy equation gives $h_4 = h_3$. Entropy rises, temperature and pressure fall."
+ },
+ {
+  "id": "hv-ash-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "An ideal cycle has a refrigerating effect of 145 kJ/kg and a compressor work of 22 kJ/kg. Its COP is",
+  "options": [
+   "6.6",
+   "7.6",
+   "0.15",
+   "1.15"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** $COP = q_e/w = 145/22 = 6.6$. The heat rejected, $145 + 22 = 167$ kJ/kg, is not the cooling."
+ },
+ {
+  "id": "hv-ash-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Near 5 °C evaporating and 40 °C condensing, raising the condensing temperature by 1 K changes a chiller's COP by about",
+  "options": [
+   "−0.3 %",
+   "−3 %",
+   "−10 %",
+   "−30 %"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** For our R-134a chiller with $\\eta_s = 0.75$, COP falls from 5.17 to 5.00 for 1 K: about 3.4 %. The Carnot fraction $T_L/(T_H - T_L)$ shows why: 1 K on a 35 K lift is about 3 %."
+ },
+ {
+  "id": "hv-ash-02-q05",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Subcooling the liquid leaving the condenser raises the refrigerating effect without extra compressor work.<br>**Reason (R):** A throttle keeps enthalpy constant, so a lower $h_3$ gives a lower $h_4$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Lower $h_3$ means lower $h_4$, so $h_1 - h_4$ grows, while states 1 and 2 are untouched. For the ideal R-134a cycle at 5/40 °C, 5 K of subcooling lifts COP from 6.55 to 6.88."
+ },
+ {
+  "id": "hv-ash-02-q06",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** An absorption chiller with a COP of 0.7 always uses more primary energy than an electric chiller with a COP of 5.<br>**Reason (R):** The absorption COP is cooling per kW of heat, while the electric COP is cooling per kW of electricity.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, which is exactly why A is false: the two COPs count different kinds of energy. Driven by waste heat that would otherwise be thrown away, an absorption chiller can use far less primary energy than an electric one."
+ },
+ {
+  "id": "hv-ash-02-q07",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Heat at 90 °C drives a chiller that rejects to a 35 °C sink and cools at 5 °C. Find the highest COP possible, and say what a real single-stage unit reaches.",
+  "hint": "Multiply a Carnot engine efficiency by a Carnot refrigerator COP.",
+  "model_answer": "**Approach:** an ideal engine between $T_g$ and $T_0$ driving an ideal refrigerator between $T_c$ and $T_0$.\n\n$$COP_\\text{max} = \\left(1 - \\frac{308.15}{363.15}\\right)\\frac{278.15}{30}$$\n\n$$\\boxed{COP_\\text{max} = 1.40}$$\n\nReal single-stage lithium bromide units reach <mark>about 0.70–0.79</mark> (US DOE), roughly half the limit.\n\n:::tip A complete answer shows\n- the formula with kelvin\n- 1.40\n- the real value and its ratio to the limit\n:::\n\n**Where people slip:** using the evaporator temperature in the engine bracket instead of the sink.",
+  "scheme": [
+   {
+    "step": "Formula and 1.40",
+    "marks": 1
+   },
+   {
+    "step": "Real COP about 0.7, half the limit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q08",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A water-cooled chiller runs at COP 5.17 with 40 °C condensing. The cooling tower's water arrives 5 K warmer on a humid afternoon, so the condensing temperature rises to 45 °C. Estimate the new COP and the extra power for 1000 kW of cooling.",
+  "hint": "Each kelvin of condensing costs about 3.4 %.",
+  "model_answer": "**Approach:** about 3.4 % of COP per kelvin of lift; check with the cycle.\n\nRule of thumb: $5.17 \\times (1 - 0.034)^5 \\approx 4.35$. Working the cycle again at 45 °C gives 4.38.\n\nPower: $1000/5.17 = 193$ kW becomes $1000/4.38 = 228$ kW, so <mark>about 35 kW more</mark>.\n\n:::tip A complete answer shows\n- the per-kelvin rule or a full cycle\n- the new COP\n- the extra kW\n:::\n\n**Where people slip:** scaling by the Carnot ratio of °C values.",
+  "scheme": [
+   {
+    "step": "New COP about 4.4",
+    "marks": 1
+   },
+   {
+    "step": "About 35 kW extra",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q09",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "In a real R-134a cycle the liquid enters the valve with $h_3$ = 249.0 kJ/kg. At the 5 °C evaporator $h_f$ = 206.8 and $h_g$ = 401.5 kJ/kg. What fraction flashes in the valve, and why does that fraction do no useful cooling?",
+  "hint": "Throttling keeps enthalpy constant.",
+  "model_answer": "**Approach:** $h_4 = h_3$, then the quality at the evaporator pressure.\n\n$$x_4 = \\frac{249.0 - 206.8}{401.5 - 206.8} = 0.217$$\n\n<mark>About 22 % leaves the valve as vapour.</mark> It became vapour by cooling the rest of the liquid down to 5 °C inside the valve, so it cannot absorb heat from the chilled water.\n\n:::tip A complete answer shows\n- $h_4 = h_3$\n- x about 0.22\n- why the flash gas does no cooling\n:::\n\n**Where people slip:** reading the quality at the condenser pressure instead of the evaporator pressure.",
+  "scheme": [
+   {
+    "step": "x4 about 0.22",
+    "marks": 1
+   },
+   {
+    "step": "Flash gas cooled the liquid, not the water",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q10",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A chiller gives 1000 kW of cooling between chilled water that acts as a 10 °C reservoir and condenser water that acts as a 35 °C reservoir. Find the least power any machine could use.",
+  "hint": "Write the Carnot COP between the reservoirs.",
+  "model_answer": "**Approach:** reversible refrigerator: $\\dot W_\\text{min} = \\dot Q_L (T_H/T_L - 1)$.\n\n$$\\dot W_\\text{min} = 1000\\left(\\frac{308.15}{283.15} - 1\\right)$$\n\n$$\\boxed{\\dot W_\\text{min} = 88.3\\ \\text{kW}}$$\n\nA real machine at COP 5.17 uses 193 kW, so its <mark>second-law efficiency is 0.46</mark>.\n\n:::tip A complete answer shows\n- minimum work formula in kelvin\n- 88.3 kW\n:::\n\n**Where people slip:** using 10 and 35 in °C, which gives 2.5 kW.",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "88.3 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q11",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: steady-flow energy equation on a compressor",
+  "stem": "A compressor takes 6.37 kg/s of R-134a from $h_1$ = 406.1 to $h_2$ = 436.5 kJ/kg and loses 5 kW of heat to the plant room. Find the shaft power and say what the 5 kW does to the discharge if the shaft power stays the same.",
+  "hint": "Heat out is negative $\\dot Q$; work in is negative $\\dot W$.",
+  "model_answer": "**Approach:** steady-flow energy equation on the compressor.\n\n**Given:** $\\dot m = 6.37$ kg/s, $\\dot Q = -5$ kW<br>**To find:** $\\dot W_\\text{in}$\n\n$$\\dot Q - \\dot W = \\dot m(h_2 - h_1)$$\n\n$$-5 + \\dot W_\\text{in} = 6.37 \\times 30.4$$\n\n$$\\boxed{\\dot W_\\text{in} \\approx 198\\ \\text{kW}}$$\n\n<mark>The heat lost leaves the gas cooler than an adiabatic machine would</mark>: if the shaft power were fixed, $h_2$ would be $5/6.37 = 0.8$ kJ/kg lower.\n\n**Check:** without the loss the power is 193 kW; 5 kW is 2.6 %. ✓\n\n:::tip A complete answer shows\n- signs in the energy equation\n- 198 kW\n- effect on discharge enthalpy\n:::\n\n**Where people slip:** subtracting the heat loss from the power.",
+  "scheme": [
+   {
+    "step": "Energy equation with signs",
+    "marks": 1
+   },
+   {
+    "step": "198 kW",
+    "marks": 1
+   },
+   {
+    "step": "Discharge about 0.8 kJ/kg lower",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q12",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The 1000 kW chiller above (COP 5.17) rejects its heat to condenser water that warms by 5 K. Find the heat rejected and the condenser water flow ($c_p$ = 4.18 kJ/kg K).",
+  "hint": "Heat rejected is cooling plus compressor power.",
+  "model_answer": "**Approach:** energy balance on the whole chiller, then on the water.\n\n$$\\dot Q_c = \\dot Q_e + \\dot W$$\n\n$$\\dot Q_c = 1000 + 193.4 = 1193\\ \\text{kW}$$\n\n$$\\dot m_w = \\frac{1193}{4.18 \\times 5}$$\n\n$$\\boxed{\\dot m_w \\approx 57.1\\ \\text{kg/s}}$$\n\n<mark>The condenser handles about 1.19 times the cooling.</mark>\n\n**Check:** about 0.057 m³/s per MW of cooling, the familiar 3 US gpm per ton order. ✓\n\n:::tip A complete answer shows\n- heat rejected = cooling + power\n- water flow with unit\n:::\n\n**Where people slip:** sizing the condenser water for the cooling alone, 19 % short.",
+  "scheme": [
+   {
+    "step": "1193 kW",
+    "marks": 1
+   },
+   {
+    "step": "Water balance",
+    "marks": 1
+   },
+   {
+    "step": "57.1 kg/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q13",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: isentropic efficiency from site readings",
+  "stem": "On site, R-134a enters a compressor at 350 kPa and 10 °C ($h_1$ = 406.1 kJ/kg) and leaves at 1017 kPa and 60 °C ($h_2$ = 441.2 kJ/kg). The isentropic outlet enthalpy is $h_{2s}$ = 428.9 kJ/kg. Find the isentropic efficiency and say what a design value of 0.75 would have meant for the discharge.",
+  "hint": "Ideal work on top, actual work below.",
+  "model_answer": "**Approach:** definition of isentropic efficiency, same inlet and pressure.\n\n$$\\eta_s = \\frac{428.9 - 406.1}{441.2 - 406.1}$$\n\n$$\\boxed{\\eta_s \\approx 0.65}$$\n\nAt 0.75 the discharge would be $h_2 = 436.5$ kJ/kg, about 55.5 °C: <mark>the 4.5 K hotter discharge points to a worn or overheated compressor</mark>, worth checking with the maker's curve.\n\n**Where people slip:** inverting the fraction and reporting 1.54.\n\n:::tip A complete answer shows\n- the definition\n- 0.65\n- what the hotter discharge says\n:::",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "0.65",
+    "marks": 1
+   },
+   {
+    "step": "Comparison with 0.75",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q14",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: Lorenz cycle for gliding streams",
+  "stem": "Chilled water goes from 12 °C to 7 °C and condenser water from 32 °C to 37 °C. Compare the Carnot limit for a pure refrigerant with the Lorenz limit.",
+  "hint": "Entropic mean temperature of each stream.",
+  "model_answer": "**Approach:** a pure refrigerant must boil below 7 °C and condense above 37 °C; the Lorenz cycle follows the streams.\n\n$$COP_\\text{Carnot} = \\frac{280.15}{30} = 9.34$$\n\n$$\\bar T_L = \\frac{5}{\\ln(285.15/280.15)} = 282.64\\ \\text{K}$$\n\n$$\\bar T_H = \\frac{5}{\\ln(310.15/305.15)} = 307.64\\ \\text{K}$$\n\n$$\\boxed{COP_\\text{Lorenz} = \\frac{282.64}{25.00} = 11.3}$$\n\n<mark>About 21 % more is possible in principle.</mark>\n\n:::tip A complete answer shows\n- Carnot 9.34\n- entropic means\n- Lorenz 11.3\n:::\n\n**Where people slip:** taking arithmetic means (282.65 and 307.65 K); close here, but wrong in principle.",
+  "scheme": [
+   {
+    "step": "Carnot 9.34",
+    "marks": 1
+   },
+   {
+    "step": "Both mean temperatures",
+    "marks": 1
+   },
+   {
+    "step": "Lorenz 11.3",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q15",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: the ideal vapour-compression cycle",
+  "stem": "Work the ideal R-134a cycle between 5 °C evaporating and 40 °C condensing for 500 kW of cooling. Property data: $h_1$ = 401.5, $h_{2s}$ = 423.7, $h_3$ = 256.4 kJ/kg; at 5 °C $h_f$ = 206.8 kJ/kg. Find the refrigerating effect, COP, quality after the valve, mass flow, power and heat rejected, and compare with Carnot.",
+  "hint": "Draw the p–h box first and mark each enthalpy.",
+  "model_answer": "**Approach:** four steady-flow devices; $h_4 = h_3$.\n\n**Given:** the four enthalpies<br>**To find:** $q_e$, COP, $x_4$, $\\dot m$, $\\dot W$, $\\dot Q_c$\n\n**Model:** isentropic compressor, saturated states at 1 and 3, adiabatic valve.\n\n**Solution:**\n\n$$q_e = 401.5 - 256.4 = 145.1\\ \\text{kJ/kg}$$\n\n$$w = 423.7 - 401.5 = 22.2\\ \\text{kJ/kg}$$\n\n$$COP = 145.1/22.2 = 6.55$$\n\n$$x_4 = \\frac{256.4 - 206.8}{401.5 - 206.8} = 0.255$$\n\n$$\\dot m = 500/145.1 = 3.45\\ \\text{kg/s}$$\n\n$$\\dot W = 3.45 \\times 22.2 = 76.4\\ \\text{kW}$$\n\n$$\\boxed{COP = 6.55,\\ \\dot Q_c = 576\\ \\text{kW}}$$\n\nCarnot is $278.15/35 = 7.95$: <mark>the ideal cycle reaches 82 % of it</mark>.\n\n**Check:** $\\dot Q_c = 500 + 76.4$ ✓; COP below Carnot ✓.\n\n:::tip A complete answer shows\n- all four enthalpy differences\n- COP and x4\n- flow, power and heat rejected\n- the Carnot comparison\n:::\n\n**Where people slip:** using $h_f$ at 5 °C as $h_4$.\n\n**Going further:** which two features of the cycle make up the missing 18 %?",
+  "scheme": [
+   {
+    "step": "qe and w",
+    "marks": 1
+   },
+   {
+    "step": "COP 6.55",
+    "marks": 1
+   },
+   {
+    "step": "x4 0.255",
+    "marks": 1
+   },
+   {
+    "step": "Flow, power, heat rejected",
+    "marks": 1
+   },
+   {
+    "step": "Carnot comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q16",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: a real chiller cycle",
+  "stem": "A 1000 kW water-cooled chiller on R-134a evaporates at 5 °C (350 kPa) and condenses at 40 °C (1017 kPa), with 5 K superheat, 5 K subcooling and $\\eta_s$ = 0.75. Property data: $h_1$ = 406.1 kJ/kg, $v_1$ = 0.0599 m³/kg, $h_{2s}$ = 428.9, $h_3$ = 249.0 kJ/kg. Find the discharge enthalpy, mass flow, power, COP, suction volume flow and heat rejected.",
+  "hint": "$h_2 = h_1 + (h_{2s} - h_1)/\\eta_s$.",
+  "model_answer": "**Approach:** the real cycle: actual compressor work from $\\eta_s$; $h_4 = h_3$.\n\n**Given:** as above<br>**To find:** $h_2$, $\\dot m$, $\\dot W$, COP, $\\dot V_1$, $\\dot Q_c$\n\n**Solution:**\n\n$$h_2 = 406.1 + \\frac{428.9 - 406.1}{0.75}$$\n\n$$h_2 = 436.5\\ \\text{kJ/kg}$$\n\n$$q_e = 406.1 - 249.0 = 157.1\\ \\text{kJ/kg}$$\n\n$$\\dot m = 1000/157.1 = 6.37\\ \\text{kg/s}$$\n\n$$\\dot W = 6.37 \\times 30.4 = 193\\ \\text{kW}$$\n\n$$\\boxed{COP = 5.17}$$\n\n$$\\dot V_1 = 6.37 \\times 0.0599 = 0.381\\ \\text{m}^3/\\text{s}$$\n\n$$\\dot Q_c = 1193\\ \\text{kW}$$\n\n<mark>The suction volume flow, not the mass flow, sizes the compressor.</mark>\n\n**Check:** 5.17/7.95 = 65 % of Carnot, sensible for a real machine. ✓\n\n:::tip A complete answer shows\n- h2 from the efficiency\n- flow, power, COP\n- suction volume\n- heat rejected\n:::\n\n**Where people slip:** using the discharge temperature's saturation enthalpy for $h_2$.\n\n**Going further:** what would R-32 do to the suction volume flow for the same duty?",
+  "scheme": [
+   {
+    "step": "h2 = 436.5",
+    "marks": 1
+   },
+   {
+    "step": "Mass flow 6.37",
+    "marks": 1
+   },
+   {
+    "step": "Power 193 kW, COP 5.17",
+    "marks": 1
+   },
+   {
+    "step": "Suction volume 0.381 m³/s",
+    "marks": 1
+   },
+   {
+    "step": "Heat rejected 1193 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q17",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: exergy audit of a chiller",
+  "stem": "For the 1000 kW chiller of the previous problem, the entropies are $s_1$ = 1.7408, $s_2$ = 1.7641, $s_3$ = 1.1666, $s_4$ = 1.1762 kJ/kg K. Treat the chilled water as a reservoir at 10 °C and the condenser water as one at 35 °C (= $T_0$). Find the minimum power and the lost work in each component, check they add up, and rank the fixes.",
+  "hint": "Heat leaving into a reservoir carries entropy $\\dot Q/T$ out of the device.",
+  "model_answer": "**Approach:** entropy balance on each device, then $\\dot W_\\text{lost} = T_0 \\dot S_\\text{gen}$.\n\n**Given:** $\\dot m = 6.366$ kg/s, $\\dot Q_c = 1193.4$ kW, $T_L = 283.15$ K, $T_0 = 308.15$ K<br>**To find:** $\\dot W_\\text{min}$ and four losses\n\n**Solution:**\n\n$$\\dot W_\\text{min} = 1000\\left(\\frac{308.15}{283.15} - 1\\right)$$\n\n$$\\dot W_\\text{min} = 88.3\\ \\text{kW}$$\n\nCompressor: $308.15 \\times 6.366 \\times 0.0234 = 45.8$ kW.\n\nCondenser: $308.15[6.366(1.1666 - 1.7641) + 1193.4/308.15] = 21.2$ kW.\n\nValve: $308.15 \\times 6.366 \\times 0.0096 = 18.8$ kW.\n\nEvaporator: $308.15[6.366(1.7408 - 1.1762) - 1000/283.15] = 19.3$ kW.\n\n$$88.3 + 45.8 + 21.2 + 18.8 + 19.3$$\n\n$$\\boxed{= 193.4\\ \\text{kW}}$$\n\n<mark>The compressor wastes the most; fix it first</mark>, then the two exchanger temperature differences, then the throttle.\n\n**Check:** the sum equals the actual power. ✓\n\n:::tip A complete answer shows\n- minimum work\n- the entropy balance for each device\n- four losses that add up\n- a ranking\n:::\n\n**Where people slip:** leaving out the reservoir term $\\dot Q/T$ in the exchanger balances.\n\n**Going further:** how much would halving the condenser's temperature difference save?",
+  "scheme": [
+   {
+    "step": "Minimum power 88.3 kW",
+    "marks": 1
+   },
+   {
+    "step": "Compressor 45.8 kW",
+    "marks": 1
+   },
+   {
+    "step": "Condenser and evaporator",
+    "marks": 1
+   },
+   {
+    "step": "Valve 18.8 kW",
+    "marks": 1
+   },
+   {
+    "step": "Sum checks and ranking",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q18",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: flash economiser",
+  "stem": "An R-134a chiller condenses at 60 °C and evaporates at 5 °C. A flash economiser at 767 kPa (29.8 °C) is proposed. Data: $h_3$ = 287.5; at 767 kPa $h_f$ = 241.5, $h_g$ = 414.7; at 5 °C $h_g$ = 401.5 kJ/kg. Find the flash fraction, the refrigerating effect per kg in the evaporator with and without the economiser, and explain why COP rises (a full calculation gives 2.63 → 3.09).",
+  "hint": "Energy balance on the tank: liquid in, saturated liquid and vapour out.",
+  "model_answer": "**Approach:** an energy balance on the flash tank; the evaporator gets saturated liquid at the middle pressure.\n\n**Given:** the enthalpies above<br>**To find:** $x$, $q_e$ both ways\n\n**Solution:**\n\n$$x = \\frac{287.5 - 241.5}{414.7 - 241.5} = 0.266$$\n\nWith the economiser: $q_e = 401.5 - 241.5 = 160.0$ kJ/kg.\n\nWithout: $q_e = 401.5 - 287.5 = 114.0$ kJ/kg.\n\n$$\\boxed{x = 0.266,\\ q_e: 114 \\to 160\\ \\text{kJ/kg}}$$\n\n<mark>The 27 % flash gas is compressed only from 767 kPa, not from 350 kPa</mark>, so it costs less work, while each kg reaching the evaporator carries 40 % more cooling. Together COP rises 17 %.\n\n**Check:** at 40 °C condensing only 15 % flashes and the gain is 8 %. ✓\n\n:::tip A complete answer shows\n- flash-tank balance\n- both refrigerating effects\n- why the work falls\n:::\n\n**Where people slip:** forgetting that only $1 - x$ of the condenser flow reaches the evaporator.\n\n**Going further:** why do screw and centrifugal chillers offer an economiser port but small scrolls rarely do?",
+  "scheme": [
+   {
+    "step": "x = 0.266",
+    "marks": 1
+   },
+   {
+    "step": "qe 160 with economiser",
+    "marks": 1
+   },
+   {
+    "step": "qe 114 without",
+    "marks": 1
+   },
+   {
+    "step": "Why flash gas costs less work",
+    "marks": 1
+   },
+   {
+    "step": "17 % gain explained",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q19",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy and water for two plant choices",
+  "stem": "A 1000 kW cooling duty runs for 2000 full-load hours a year in the Gulf. Option A: water-cooled chiller at COP 5.17. Option B: air-cooled chiller at COP 2.48 (condensing near 65 °C on peak). Compare chiller energy, and estimate option A's tower evaporation (take the evaporation enthalpy as 2420 kJ/kg).",
+  "hint": "Heat rejected = cooling + power; divide by the evaporation enthalpy.",
+  "model_answer": "**Approach:** energy = cooling/COP × hours; tower water from heat rejected.\n\n**Solution:**\n\n$$E_A = \\frac{1000}{5.17} \\times 2000 = 387\\ \\text{MWh}$$\n\n$$E_B = \\frac{1000}{2.48} \\times 2000 = 806\\ \\text{MWh}$$\n\nDifference: about 420 MWh a year.\n\nTower: $\\dot Q_c = 1193$ kW, so $1193/2420 = 0.493$ kg/s = 1.78 m³/h.\n\n$$\\boxed{\\approx 3600\\ \\text{m}^3\\ \\text{of water a year}}$$\n\n<mark>Option A saves about half the chiller energy but spends water</mark>; a fair comparison adds tower fans, condenser pumps, blowdown and the air-cooled unit's fans, and uses part-load COPs rather than the peak.\n\n**Check:** the COP ratio 2.08 matches the energy ratio. ✓\n\n:::tip A complete answer shows\n- both energies\n- the difference\n- tower evaporation\n- what the comparison leaves out\n:::\n\n**Where people slip:** using peak COPs for the whole year.\n\n**Going further:** how would treated sewage effluent change the water argument?",
+  "scheme": [
+   {
+    "step": "Energy A 387 MWh",
+    "marks": 1
+   },
+   {
+    "step": "Energy B 806 MWh",
+    "marks": 1
+   },
+   {
+    "step": "Heat rejected 1193 kW",
+    "marks": 1
+   },
+   {
+    "step": "Evaporation about 1.8 m³/h, 3600 m³/yr",
+    "marks": 1
+   },
+   {
+    "step": "Limits of the comparison",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q20",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: absorption chiller energy balance",
+  "stem": "A hotel has 90 °C waste heat from its generators. A single-stage absorption chiller (COP 0.75) would give 1000 kW of cooling with a 35 °C sink and a 5 °C evaporator. Find the heat input, the heat to be rejected, its second-law efficiency against the heat-driven limit, and compare the heat rejected with an electric chiller at COP 5.17.",
+  "hint": "An absorption chiller rejects both the cooling and the driving heat.",
+  "model_answer": "**Approach:** energy balance on the absorption chiller; the limit from an engine driving a refrigerator.\n\n**Solution:**\n\n$$\\dot Q_g = 1000/0.75 = 1333\\ \\text{kW}$$\n\n$$\\dot Q_\\text{rej} = 1000 + 1333 = 2333\\ \\text{kW}$$\n\n$$COP_\\text{max} = \\left(1 - \\frac{308.15}{363.15}\\right)\\frac{278.15}{30}$$\n\n$$COP_\\text{max} = 1.40$$\n\n$$\\eta_{II} = 0.75/1.40 = 0.54$$\n\nThe electric chiller rejects $1000 + 193 = 1193$ kW.\n\n$$\\boxed{\\text{about 1.96 times the heat to reject}}$$\n\n<mark>The heat is free, but the cooling tower and its water are not.</mark>\n\n**Check:** pump work is ignored, a few kW. ✓\n\n:::tip A complete answer shows\n- heat input\n- heat rejected\n- limit and second-law efficiency\n- the comparison\n:::\n\n**Where people slip:** comparing 0.75 with 5.17 as if heat and electricity were the same kind of energy.\n\n**Going further:** at what waste-heat temperature does a two-stage machine become possible?",
+  "scheme": [
+   {
+    "step": "1333 kW input",
+    "marks": 1
+   },
+   {
+    "step": "2333 kW rejected",
+    "marks": 1
+   },
+   {
+    "step": "Limit 1.40",
+    "marks": 1
+   },
+   {
+    "step": "Efficiency 0.54",
+    "marks": 1
+   },
+   {
+    "step": "1.96 times electric",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-02-q21",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: subcooling and superheat",
+  "stem": "*Ideal R-134a cycle, 5 °C / 40 °C: $q_e$ = 145.1 kJ/kg, $w$ = 22.2 kJ/kg. Our property calculations give: with 5 K subcooling $q_e$ = 152.5 kJ/kg, same work; with 5 K superheat in the evaporator $q_e$ = 149.7 and $w$ = 22.8 kJ/kg.*",
+  "hint": "COP = effect / work in every case.",
+  "parts": [
+   {
+    "stem": "Find the base COP.",
+    "marks": 1,
+    "model_answer": "$145.1/22.2 = 6.55$."
+   },
+   {
+    "stem": "Find the COP with 5 K subcooling.",
+    "marks": 1,
+    "model_answer": "$152.5/22.2 = 6.88$, 5 % higher."
+   },
+   {
+    "stem": "Find the COP with 5 K useful superheat.",
+    "marks": 1,
+    "model_answer": "$149.7/22.8 = 6.57$, about 0.3 % higher."
+   },
+   {
+    "stem": "Why keep superheat at all?",
+    "marks": 1,
+    "model_answer": "To make sure no liquid reaches the compressor."
+   }
+  ],
+  "model_answer": "**Approach:** COP from effect over work in each case.\n\n**(i)** $145.1/22.2 = 6.55$.\n\n**(ii)** $152.5/22.2 = 6.88$, <mark>5 % better</mark>.\n\n**(iii)** $149.7/22.8 = 6.57$, almost no change.\n\n**(iv)** Superheat is there to keep liquid out of the compressor; a hot or wet suction line costs more than it saves.\n\n**Check:** subcooling gives cooling at no work; superheat adds both effect and work. ✓\n\n:::tip A complete answer shows\n- three COPs\n- why superheat is kept small but not zero\n:::\n\n**Where people slip:** counting superheat picked up in the suction line outside the space as useful cooling.\n\n**Going further:** what does a liquid–suction heat exchanger do to these numbers?"
+ },
+ {
+  "id": "hv-ash-02-q22",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: volumetric capacity and refrigerant choice",
+  "stem": "*A designer compares R-134a and R-32 for a 1000 kW chiller at 5 °C / 40 °C, 5 K superheat and subcooling, $\\eta_s$ = 0.75. Our calculations: R-134a COP 5.17, volumetric capacity 2622 kJ/m³, condensing 1017 kPa, discharge 55.5 °C; R-32 COP 4.91, 6435 kJ/m³, 2478 kPa, discharge 81.9 °C.*",
+  "hint": "Divide the cooling by the volumetric capacity.",
+  "parts": [
+   {
+    "stem": "Find each suction volume flow.",
+    "marks": 1,
+    "model_answer": "0.381 and 0.155 m³/s."
+   },
+   {
+    "stem": "Find each compressor power.",
+    "marks": 1,
+    "model_answer": "$1000/5.17 = 193$ kW; $1000/4.91 = 204$ kW."
+   },
+   {
+    "stem": "What does R-32 gain and what does it cost in hardware?",
+    "marks": 1,
+    "model_answer": "A compressor about 2.5 times smaller; 2.5 times the pressure."
+   },
+   {
+    "stem": "What does its discharge temperature mean at Gulf peaks?",
+    "marks": 1,
+    "model_answer": "Hotter still at high condensing; care with oil and motor cooling."
+   }
+  ],
+  "model_answer": "**Approach:** suction volume = cooling / volumetric capacity.\n\n**(i)** R-134a: $1000/2622 = 0.381$ m³/s; R-32: $1000/6435 = 0.155$ m³/s.\n\n**(ii)** Power: 193 kW vs 204 kW.\n\n**(iii)** <mark>R-32 needs a compressor about 2.5 times smaller</mark> but pipes and vessels rated for 2.5 times the pressure.\n\n**(iv)** The 82 °C discharge, higher still at Gulf peaks, needs oil and motor cooling care.\n\n**Check:** the higher-pressure fluid has the higher volumetric capacity, as expected. ✓\n\n:::tip A complete answer shows\n- both suction flows\n- both powers\n- pressure and discharge trade-offs\n:::\n\n**Where people slip:** comparing refrigerants by mass flow; the compressor sees volume.\n\n**Going further:** what does R-32's lower GWP change in the choice, and what does its A2L class add on site?"
+ },
+ {
+  "id": "hv-ash-02-q23",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*A plant log shows a water-cooled R-134a chiller condensing at 42 °C while condenser water leaves at 37 °C. After the tubes are cleaned it condenses at 39 °C. Our cycle calculations (5 °C evaporating, $\\eta_s$ 0.75) give COP 4.83 before and 5.35 after.*",
+  "hint": "Approach is condensing temperature minus leaving condenser water.",
+  "parts": [
+   {
+    "stem": "Find the approach before and after.",
+    "marks": 1,
+    "model_answer": "5 K and 2 K."
+   },
+   {
+    "stem": "Find the power for 1000 kW of cooling before and after.",
+    "marks": 1,
+    "model_answer": "207 kW and 187 kW."
+   },
+   {
+    "stem": "How much is saved, in kW and per kelvin?",
+    "marks": 1,
+    "model_answer": "20 kW, about 3.4 % per kelvin."
+   },
+   {
+    "stem": "Why does fouling raise the condensing temperature?",
+    "marks": 1,
+    "model_answer": "An extra thermal resistance needs a larger temperature difference for the same heat."
+   }
+  ],
+  "model_answer": "**Approach:** approach = condensing minus leaving water; power = cooling/COP.\n\n**(i)** 5 K before, 2 K after.\n\n**(ii)** $1000/4.83 = 207$ kW; $1000/5.35 = 187$ kW.\n\n**(iii)** <mark>About 20 kW saved, 10 %</mark>: roughly 3.4 % per kelvin.\n\n**(iv)** Fouling adds a resistance between refrigerant and water; the same heat needs a larger temperature difference, which raises the lift.\n\n**Check:** 3 K × 3.4 % ≈ 10 %. ✓\n\n:::tip A complete answer shows\n- both approaches\n- both powers\n- the saving and the per-kelvin check\n:::\n\n**Where people slip:** measuring approach against entering condenser water.\n\n**Going further:** what would a 1 K warmer chilled-water set point save on the same machine?"
+ },
+ {
+  "id": "hv-ash-02-q24",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: lift at Gulf design temperatures",
+  "stem": "*A split unit on R-32 is rated at 35 °C outdoors (T1). Taking 10 °C evaporating, condensing 15 K above the air, 5 K superheat, 3 K subcooling and $\\eta_s$ = 0.70, our cycle calculations give COP 3.80 and discharge 98 °C at 35 °C, and COP 2.69 and discharge 119 °C at 46 °C (T3).*",
+  "hint": "Condensing = outdoor air + 15 K.",
+  "parts": [
+   {
+    "stem": "Find the two condensing temperatures.",
+    "marks": 1,
+    "model_answer": "50 °C and 61 °C."
+   },
+   {
+    "stem": "By how much does COP fall, and what is the power for 7 kW of cooling?",
+    "marks": 1,
+    "model_answer": "29 %; 1.8 kW becomes 2.6 kW."
+   },
+   {
+    "stem": "Compare with the Carnot drop.",
+    "marks": 1,
+    "model_answer": "Carnot 7.1 to 5.6, 22 %; the real drop is bigger."
+   },
+   {
+    "stem": "What should a submittal show for the Gulf?",
+    "marks": 1,
+    "model_answer": "T3 (46 °C) capacity and power, and operation at 52 °C."
+   }
+  ],
+  "model_answer": "**Approach:** read the effect of the hotter condenser from the two cycles.\n\n**(i)** 50 °C and 61 °C.\n\n**(ii)** $2.69/3.80 = 0.71$: <mark>29 % less COP</mark>; for a 7 kW room load, 1.8 kW becomes 2.6 kW.\n\n**(iii)** Carnot for the same temperatures falls from 7.1 to 5.6, a 22 % drop; the real machine falls further because its share of Carnot shrinks as the lift grows.\n\n**(iv)** Ask for the T3 capacity and power, and check the unit keeps running at 52 °C.\n\n**Check:** 11 K more lift × about 3 % ≈ 30 %. ✓\n\n:::tip A complete answer shows\n- both condensing temperatures\n- the COP drop and power\n- the Carnot comparison\n- what to ask on a submittal\n:::\n\n**Where people slip:** judging a Gulf unit by its T1 rating alone.\n\n**Going further:** how would shading the outdoor unit from the afternoon sun change the condensing temperature?"
+ }
+]

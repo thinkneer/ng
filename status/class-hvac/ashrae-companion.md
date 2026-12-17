@@ -30,8 +30,8 @@ A scheduled task writes the next unwritten chapter (lowest number first), runs `
 | Ch | Title | State |
 |---|---|---|
 | 1 | Psychrometrics | done 16 Dec 2026: moist air as two gases, Magnus fit checked against IAPWS, wet bulb from the saturation balance, chart built by hand, coil/mixing/evaporative processes, Gulf coast vs inland; 24 problems (10 deep), 13 cards, 8 glossary terms |
-| 2 | Thermodynamics and Refrigeration Cycles | next |
-| 3 | Fluid Flow | |
+| 2 | Thermodynamics and Refrigeration Cycles | done 17 Dec 2026: steady-flow and entropy balances, Carnot COP and lift (3.4 %/K), ideal and real R-134a cycles on p–h (CoolProp), exergy audit of a 1000 kW chiller, Lorenz cycle, flash economiser, absorption ceiling, Gulf air- vs water-cooled; 24 problems (10 deep), 13 cards, 5 glossary terms; HVAC Mastery roadmap `also` links to Ch 1–2 |
+| 3 | Fluid Flow | next |
 | 4 | Heat Transfer | |
 | 5 | Two-Phase Flow | |
 | 6 | Mass Transfer | |

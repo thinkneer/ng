@@ -1,0 +1,130 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: temperatures set the price",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">COP max = TL / (TH − TL)</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">lift = TH − TL</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">1 K of lift ≈ 3 % of COP</text></svg>",
+  "back": "The Carnot COP is the most cooling per kW of work between two temperatures. Every kelvin of lift costs about 3 %.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: minimum work plus lost work",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">W = Wmin + T0 · ΣSgen</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">each device: T0 · Sgen</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">audit → rank the fixes</text></svg>",
+  "back": "Each device wastes T0 times the entropy it makes. For our 1000 kW chiller: 88 kW minimum, 105 kW lost, the compressor the biggest loss.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: four steady-flow devices",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">compressor → condenser</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">→ valve → evaporator</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Q − W = m Δh each</text></svg>",
+  "back": "Each device obeys the steady-flow energy equation; the p–h chart draws them as four lines of a box.",
+  "stars": 3
+ },
+ {
+  "id": "ph-cycle",
+  "kind": "figure",
+  "title": "The cycle on a p–h chart",
+  "svg": "ref: notes#ch02-ph-cycle",
+  "back": "Evaporator along the bottom, compressor up and right, condenser along the top, valve straight down (constant enthalpy).",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "carnot-cop",
+  "kind": "formula",
+  "title": "Carnot COP of a refrigerator",
+  "tex": "COP=\\dfrac{T_L}{T_H-T_L}",
+  "legend": [
+   "TL = cold side, K",
+   "TH = hot side, K"
+  ],
+  "back": "5 °C / 40 °C: 278.15/35 = 7.95. Kelvin on top, always.",
+  "stars": 3
+ },
+ {
+  "id": "cycle-cop",
+  "kind": "formula",
+  "title": "Cycle COP from enthalpies",
+  "tex": "\\begin{gathered}COP=\\dfrac{h_1-h_4}{h_2-h_1}\\\\h_4=h_3\\end{gathered}",
+  "legend": [
+   "h1 = compressor inlet",
+   "h2 = compressor outlet",
+   "h3 = condenser outlet"
+  ],
+  "back": "Ideal R-134a at 5/40 °C: 145.1/22.2 = 6.55.",
+  "stars": 3
+ },
+ {
+  "id": "isentropic-eff",
+  "kind": "formula",
+  "title": "Isentropic efficiency",
+  "tex": "\\eta_s=\\dfrac{h_{2s}-h_1}{h_2-h_1}",
+  "legend": [
+   "h2s = ideal outlet",
+   "h2 = actual outlet"
+  ],
+  "back": "Ideal work over actual work: 0.65–0.80 in practice. A hotter discharge than expected means a lower value.",
+  "stars": 2
+ },
+ {
+  "id": "gouy-stodola",
+  "kind": "mnemonic",
+  "title": "Lost work = T-nought times S-gen",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Lost work\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">W lost = T0 · Sgen</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">T0 = sink, in K</text></svg>",
+  "back": "Multiply the entropy a device makes by the sink temperature in kelvin to get the work it wastes.",
+  "stars": 3
+ },
+ {
+  "id": "subcool-superheat",
+  "kind": "compare",
+  "title": "Subcooling vs superheat",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Subcooling vs superheat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">subcool 5 K: COP +5 %</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">superheat 5 K: COP ≈ 0</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">(ideal R-134a, 5/40 °C)</text></svg>",
+  "back": "Subcooling gives cooling at no extra work. Superheat protects the compressor and barely changes COP.",
+  "stars": 2
+ },
+ {
+  "id": "lorenz",
+  "kind": "formula",
+  "title": "Lorenz COP for gliding streams",
+  "tex": "\\begin{gathered}\\bar T=\\dfrac{T_{in}-T_{out}}{\\ln(T_{in}/T_{out})}\\\\COP=\\dfrac{\\bar T_L}{\\bar T_H-\\bar T_L}\\end{gathered}",
+  "legend": [
+   "T̄ = entropic mean, K"
+  ],
+  "back": "12→7 °C and 32→37 °C water: Lorenz 11.3 against Carnot 9.34.",
+  "stars": 2
+ },
+ {
+  "id": "economiser",
+  "kind": "process",
+  "title": "Flash economiser",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Flash economiser\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">valve 1 → flash tank</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">gas → mid-port of compressor</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">liquid → valve 2 → evaporator</text></svg>",
+  "back": "At 60 °C condensing R-134a gains about 17 % COP; at 40 °C only 8 %.",
+  "stars": 2
+ },
+ {
+  "id": "absorption-limit",
+  "kind": "formula",
+  "title": "Heat-driven COP ceiling",
+  "tex": "COP_{max}=\\left(1-\\dfrac{T_0}{T_g}\\right)\\dfrac{T_c}{T_0-T_c}",
+  "legend": [
+   "Tg = heat supply, K",
+   "T0 = sink, K",
+   "Tc = cold side, K"
+  ],
+  "back": "90 °C heat, 35 °C sink: 1.40. Real single-stage 0.70–0.79, two-stage 1.35–1.42 (US DOE).",
+  "stars": 2
+ },
+ {
+  "id": "gulf-lift",
+  "kind": "compare",
+  "title": "Water-cooled vs air-cooled at Gulf peaks",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Gulf lift\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">water: condense ≈ 40 °C, COP 5.2</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">air, 50 °C day: ≈ 65 °C</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">COP 2.5: twice the power</text></svg>",
+  "back": "Water-cooled plants reject heat at the wet bulb, air-cooled at the dry bulb. Ask for T3 (46 °C) ratings.",
+  "stars": 3
+ }
+]
