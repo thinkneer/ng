@@ -3,15 +3,15 @@
 // A layout map holds positions and kinds only, never NCERT text: the text always comes from the student's own PDF.
 
 /** Every page of an open pdf.js document as line segments (the stored form of a book's text). */
-export async function readPages(lib, doc, onProgress) {
+export async function readPages(lib, doc, onProgress, { from = 1, to = doc.numPages } = {}) {
   const pages = [];
-  for (let n = 1; n <= doc.numPages; n++) {
+  for (let n = from; n <= to; n++) {
     const page = await doc.getPage(n);
     const vp = page.getViewport({ scale: 1 });
     const tc = await page.getTextContent();
     pages.push({ n, W: Math.round(vp.width), H: Math.round(vp.height), segs: segments(tc.items, vp, lib.Util).map((x) => ({ t: x.t, x0: +x.x0.toFixed(1), x1: +x.x1.toFixed(1), y: +x.y.toFixed(1), size: +x.size.toFixed(2) })) });
     page.cleanup();
-    onProgress?.(n, doc.numPages);
+    onProgress?.(n - from + 1, to - from + 1);
   }
   return pages;
 }
@@ -395,15 +395,18 @@ export function notesSections(src) {
 export const slug = (t) => norm(t).replace(/ /g, '-').slice(0, 48);
 
 /** Pairs each book heading with at most one notes section (and the other way round), by shared words. */
-export function matchSections(blocks, sections) {
+// loose (a book we have no recipe for, e.g. the reader's own Handbook): words that share their first 5 letters count
+// as the same word ("humidity" and "humid", "psychrometric" and "psychrometrics")
+export function matchSections(blocks, sections, { loose = false } = {}) {
   const heads = blocks.map((b, i) => ({ b, i })).filter(({ b }) => b.k === 'h2' || b.k === 'h3');
   const pairs = [];
+  const same = (w, B) => B.has(w) || (loose && w.length >= 5 && [...B].some((x) => x.length >= 5 && x.slice(0, 5) === w.slice(0, 5)));
   for (const h of heads) {
     const A = new Set(words(h.b.t.replace(/^\d+(\.\d+)*\s*/, '')));
     if (!A.size) continue;
     sections.forEach((s, j) => {
       const B = new Set(words(s.heading));
-      const shared = [...A].filter((w) => B.has(w));
+      const shared = [...A].filter((w) => same(w, B));
       if (!shared.length || !shared.some((w) => w.length >= 4)) return;
       const score = shared.length / Math.min(A.size, B.size) + (h.b.k === 'h2' ? 0.05 : 0);
       if (score >= 0.5) pairs.push({ i: h.i, j, score });
