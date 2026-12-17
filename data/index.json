@@ -12465,6 +12465,313 @@
                 "chapters": 25
               },
               "exam_mode": null
+            },
+            {
+              "id": "english-elective",
+              "name": "English Elective",
+              "short": "Eng Elective",
+              "code": "001",
+              "status": "live",
+              "path": "content/class-12/science/english-elective",
+              "units": [
+                {
+                  "id": "C1",
+                  "name": "Kaleidoscope: short stories",
+                  "colour": "8A3B6E",
+                  "marks": 22,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "story-01",
+                      "number": 1,
+                      "title": "I Sell My Dreams",
+                      "unit": "C1",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Prose extract (6) · 2-mark (30–40 words), 3-mark (40–50 words) and 5-mark (120–150 words) answers (Section C, estimates)",
+                      "summary": "Gabriel García Márquez · Havana wave and the serpent ring · Frau Frieda sells her dreams in post-war Vienna · the brother and the caramel · Neruda in Barcelona, the double dream · 'Nothing. She dreamed.' · magical realism, irony, superstition",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 3,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "fill": 5,
+                        "explain": 8,
+                        "figure": 2,
+                        "compare": 1,
+                        "mnemonic": 3
+                      },
+                      "words": 4638,
+                      "read_minutes": 17,
+                      "cards": 11,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "story-02",
+                      "number": 2,
+                      "title": "Eveline",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "story-03",
+                      "number": 3,
+                      "title": "A Wedding in Brownsville",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C2",
+                  "name": "Kaleidoscope: poetry",
+                  "colour": "B0204F",
+                  "marks": 22,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "poem-01",
+                      "number": 1,
+                      "title": "A Lecture Upon the Shadow",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-02",
+                      "number": 2,
+                      "title": "Poems by Milton",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-03",
+                      "number": 3,
+                      "title": "Poems by Blake",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-04",
+                      "number": 4,
+                      "title": "Kubla Khan",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-05",
+                      "number": 5,
+                      "title": "Trees",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-06",
+                      "number": 6,
+                      "title": "The Wild Swans at Coole",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "poem-07",
+                      "number": 7,
+                      "title": "Time and Time Again",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C3",
+                  "name": "Kaleidoscope: non-fiction",
+                  "colour": "2B6F8F",
+                  "marks": 22,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "prose-01",
+                      "number": 1,
+                      "title": "Freedom",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "prose-02",
+                      "number": 2,
+                      "title": "The Mark on the Wall",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "prose-03",
+                      "number": 3,
+                      "title": "Film-making",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "prose-04",
+                      "number": 4,
+                      "title": "Why the Novel Matters",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "prose-05",
+                      "number": 5,
+                      "title": "The Argumentative Indian",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C4",
+                  "name": "Kaleidoscope: drama",
+                  "colour": "2E8B3A",
+                  "marks": 22,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "drama-01",
+                      "number": 1,
+                      "title": "Chandalika",
+                      "unit": "C4",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "Fiction (choose one novel)",
+                  "colour": "C2571A",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "fiction-tiger",
+                      "number": 1,
+                      "title": "A Tiger for Malgudi",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "fiction-financial-expert",
+                      "number": 2,
+                      "title": "The Financial Expert",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "8A3B6E",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Tomorrow",
+                "One Centimetre",
+                "Blood",
+                "On Science Fiction",
+                "Broken Images"
+              ],
+              "links": {
+                "ncert": "https://ncert.nic.in/textbook.php?lekl1=0-16",
+                "syllabus": "https://cbseacademic.nic.in/",
+                "sample_paper": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishElective-MS.pdf"
+              },
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 18
+              },
+              "exam_mode": null
             }
           ]
         },
@@ -19018,6 +19325,7 @@
     "12/biology": "data/patterns/class-12/biology.json",
     "12/chemistry": "data/patterns/class-12/chemistry.json",
     "12/english-core": "data/patterns/class-12/english-core.json",
+    "12/english-elective": "data/patterns/class-12/english-elective.json",
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",

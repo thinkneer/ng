@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "english-elective",
+  "name": "English Elective",
+  "code": "001",
+  "class": "12",
+  "stream": "science",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 20,
+  "internal_note": "Seminar 20 (internal): a talk on a book, play, short story or novella with questions after it; or a poetry reading with interpretive tasks; or a critical review of a film or play, or a theatre workshop with discussion.",
+  "duration_minutes": 180,
+  "colour": "8A3B6E",
+  "units": [
+    { "id": "C1", "name": "Kaleidoscope: short stories", "colour": "8A3B6E", "marks": 22, "marks_group": "C",
+      "chapters": [
+        { "id": "story-01", "number": 1, "title": "I Sell My Dreams" },
+        { "id": "story-02", "number": 2, "title": "Eveline" },
+        { "id": "story-03", "number": 3, "title": "A Wedding in Brownsville" }
+      ] },
+    { "id": "C2", "name": "Kaleidoscope: poetry", "colour": "B0204F", "marks": 22, "marks_group": "C",
+      "chapters": [
+        { "id": "poem-01", "number": 4, "title": "A Lecture Upon the Shadow" },
+        { "id": "poem-02", "number": 5, "title": "Poems by Milton" },
+        { "id": "poem-03", "number": 6, "title": "Poems by Blake" },
+        { "id": "poem-04", "number": 7, "title": "Kubla Khan" },
+        { "id": "poem-05", "number": 8, "title": "Trees" },
+        { "id": "poem-06", "number": 9, "title": "The Wild Swans at Coole" },
+        { "id": "poem-07", "number": 10, "title": "Time and Time Again" }
+      ] },
+    { "id": "C3", "name": "Kaleidoscope: non-fiction", "colour": "2B6F8F", "marks": 22, "marks_group": "C",
+      "chapters": [
+        { "id": "prose-01", "number": 11, "title": "Freedom" },
+        { "id": "prose-02", "number": 12, "title": "The Mark on the Wall" },
+        { "id": "prose-03", "number": 13, "title": "Film-making" },
+        { "id": "prose-04", "number": 14, "title": "Why the Novel Matters" },
+        { "id": "prose-05", "number": 15, "title": "The Argumentative Indian" }
+      ] },
+    { "id": "C4", "name": "Kaleidoscope: drama", "colour": "2E8B3A", "marks": 22, "marks_group": "C",
+      "chapters": [
+        { "id": "drama-01", "number": 16, "title": "Chandalika" }
+      ] },
+    { "id": "D", "name": "Fiction (choose one novel)", "colour": "C2571A", "marks": 10,
+      "chapters": [
+        { "id": "fiction-tiger", "number": 17, "title": "A Tiger for Malgudi" },
+        { "id": "fiction-financial-expert", "number": 18, "title": "The Financial Expert" }
+      ] }
+  ],
+  "not_in_syllabus": ["Tomorrow", "One Centimetre", "Blood", "On Science Fiction", "Broken Images"],
+  "content_note": "Chapter guides are summaries and analysis only, in our own words. The texts themselves are on ncert.nic.in (Kaleidoscope, file codes lekl1xx).",
+  "links": {
+    "ncert": "https://ncert.nic.in/textbook.php?lekl1=0-16",
+    "syllabus": "https://cbseacademic.nic.in/",
+    "sample_paper": "https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/EnglishElective-MS.pdf"
+  }
+}
