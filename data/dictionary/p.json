@@ -636,6 +636,50 @@
    ]
   },
   {
+   "id": "phoneme",
+   "word": "phoneme",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOH-neem",
+   "short": "the smallest sound that can change one word into another",
+   "senses": [
+    {
+     "meaning": "The smallest unit of sound that makes a difference of meaning in a language. English has about 44.",
+     "example": "/p/ and /b/ are different phonemes: 'pin' and 'bin' are different words.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "minimal-pair",
+    "ipa"
+   ]
+  },
+  {
+   "id": "phonology",
+   "word": "phonology",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fuh-NOL-uh-jee",
+   "short": "the sound system of a language and its study",
+   "senses": [
+    {
+     "meaning": "The study of which sounds a language uses, how they contrast and how they pattern together; the first level of grammar.",
+     "example": "Phonology explains why 'pin' and 'bin' count as different words in English.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "phoneme",
+    "morphology"
+   ]
+  },
+  {
    "id": "photocurrent",
    "word": "photocurrent",
    "kind": "term",
@@ -731,6 +775,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "place-of-articulation",
+   "word": "place of articulation",
+   "kind": "term",
+   "pos": "noun phrase",
+   "say": "PLAYS uv ar-tik-yoo-LAY-shun",
+   "short": "where in the mouth a consonant's air is stopped or squeezed",
+   "senses": [
+    {
+     "meaning": "The point where the tongue, lips or throat block or narrow the air for a consonant: bilabial, dental, alveolar, velar and so on.",
+     "example": "The place of articulation of /k/ is velar: the back of the tongue meets the soft palate.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "manner-of-articulation",
+    "consonant"
    ]
   },
   {
@@ -845,6 +911,29 @@
    "related": [
     "trudge",
     "stagger"
+   ]
+  },
+  {
+   "id": "plosive",
+   "word": "plosive",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "PLOH-siv",
+   "short": "a consonant made by stopping the air and then releasing it",
+   "senses": [
+    {
+     "meaning": "A consonant in which the air is stopped completely and then released with a small burst: English /p b t d k g/. Also called a stop.",
+     "example": "The /p/ in 'pen' is a plosive.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "fricative",
+    "affricate",
+    "manner-of-articulation"
    ]
   },
   {
@@ -1000,6 +1089,31 @@
    ]
   },
   {
+   "id": "prescriptive-grammar",
+   "word": "prescriptive grammar",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "prih-SKRIP-tiv GRAM-er",
+   "short": "grammar that lays down how people should use a language",
+   "senses": [
+    {
+     "meaning": "A grammar that tells people which forms are correct or preferred, usually those of the written standard.",
+     "example": "A prescriptive grammar might insist on 'Whom did you see?'.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "descriptive grammar"
+   ],
+   "related": [
+    "descriptive-grammar",
+    "standard-english"
+   ]
+  },
+  {
    "id": "prestige",
    "word": "prestige",
    "kind": "word",
@@ -1020,6 +1134,28 @@
     "status",
     "standing",
     "reputation"
+   ]
+  },
+  {
+   "id": "primary-stress",
+   "word": "primary stress",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "PRY-muh-ree STRES",
+   "short": "the strongest syllable in a word; a weaker one has secondary stress",
+   "senses": [
+    {
+     "meaning": "The syllable said with the most force in a word; a less prominent stressed syllable has secondary stress.",
+     "example": "In after-NOON the primary stress is on noon and the secondary stress on af.",
+     "subject": "english-elective",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "word-stress",
+    "syllable"
    ]
   },
   {

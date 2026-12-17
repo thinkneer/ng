@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "english-foundations",
+  "name": "Foundations of English",
+  "class": "languages",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No marks and no exam. The real check is on paper: the tables you rule by hand, the sentences you build yourself, and one rule you can explain to a friend without the book.",
+  "duration_minutes": 180,
+  "colour": "1F4E5F",
+  "units": [
+    {
+      "id": "A",
+      "name": "Step 1 · Sounds and letters",
+      "colour": "A0522D",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "Where English comes from"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "The sounds of English"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Spelling, stress and rhythm"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Step 2 · Words",
+      "colour": "2E6B4F",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "How words are built"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Where words come from"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Meaning, register and collocation"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Step 3 · The rules of grammar",
+      "colour": "2C5F8A",
+      "marks": 18,
+      "chapters": [
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Nouns, pronouns, determiners and adjectives"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Verbs: tense and aspect"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Modals, voice and mood"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Adverbs, prepositions and conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Step 4 · The sentence",
+      "colour": "7A3B69",
+      "marks": 14,
+      "chapters": [
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "The clause and its five patterns"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Joining clauses: relatives, reports and conditions"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Punctuation and correcting sentences"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Step 5 · Style",
+      "colour": "9A5B13",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Idioms and phrasal verbs"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Figures of speech"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "The paragraph and plain prose"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Step 6 · Poetic craft",
+      "colour": "4A4E8C",
+      "marks": 10,
+      "chapters": [
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Metre and rhythm"
+        },
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Form, tone and imagery"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Paragraphs, tables or exercises from any textbook or grammar book (every rule, example and drawing here is our own)",
+    "Full lines of poems still in copyright: a Library link and our own example lines instead"
+  ],
+  "content_note": "Our own book: English grammar and the craft of the language, from its sounds to its poetry, in six steps. The rules are those of the standard descriptive grammars of English; examples are our own; quoted lines come only from writers long out of copyright, briefly and credited.",
+  "links": {
+    "source": "https://ncert.nic.in/textbook.php"
+  }
+}

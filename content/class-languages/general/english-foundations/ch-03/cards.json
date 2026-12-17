@@ -1,0 +1,103 @@
+[
+ {
+  "id": "stress-bars",
+  "kind": "figure",
+  "title": "One family, three stresses",
+  "svg": "ref: notes#e03-stress-bars",
+  "back": "PHOtograph, phoTOGraphy, photoGRAPHic: the stress moves and the vowels change with it.",
+  "stars": 3
+ },
+ {
+  "id": "silent-family",
+  "kind": "compare",
+  "title": "The silent g of sign",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"sign and signal side by side, the g highlighted\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"56\" font-size=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">si<tspan fill=\"#E0B400\">g</tspan>n</text><text x=\"170\" y=\"56\" font-size=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">si<tspan fill=\"#E0B400\">g</tspan>nal</text><path d=\"M70,70 v14 M170,70 v14\" stroke-width=\"0.8\"/><text x=\"70\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">silent</text><text x=\"170\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">said</text></svg>",
+  "back": "Spelling keeps word families visible: sign/signal, bomb/bombard, muscle/muscular.",
+  "stars": 2
+ },
+ {
+  "id": "magic-e",
+  "kind": "compare",
+  "title": "Silent e says the vowel's name",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"hop and hope, the final e lengthening the vowel\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"56\" font-size=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">hop</text><text x=\"170\" y=\"56\" font-size=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">hop<tspan fill=\"#E0B400\">e</tspan></text><path d=\"M190,64 C186,78 160,80 156,66\" stroke=\"#E0B400\" stroke-width=\"1\"/><path d=\"M152,70 L156,64 L160,70\" stroke=\"#E0B400\" stroke-width=\"1\"/><text x=\"70\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">short /ɒ/</text><text x=\"170\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">long /əʊ/</text></svg>",
+  "back": "hop/hope, cut/cute, pin/pine: the silent e makes the vowel before it long.",
+  "stars": 2
+ },
+ {
+  "id": "doubling",
+  "kind": "process",
+  "title": "The doubling test",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Three yes-or-no gates leading to a doubled letter\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><g class=\"u\"><rect x=\"18\" y=\"38\" width=\"48\" height=\"26\" rx=\"4\"/><rect x=\"80\" y=\"38\" width=\"48\" height=\"26\" rx=\"4\"/><rect x=\"142\" y=\"38\" width=\"48\" height=\"26\" rx=\"4\"/></g><text x=\"42\" y=\"55\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">vowel?</text><text x=\"104\" y=\"55\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1 + 1?</text><text x=\"166\" y=\"55\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">stressed?</text><path d=\"M66,51 h14 M128,51 h14 M190,51 h14\" stroke-width=\"0.8\"/><text x=\"222\" y=\"57\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" fill=\"#E0B400\">pp</text><text x=\"120\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">beGIN → beginning · VISit → visiting</text></svg>",
+  "back": "Vowel suffix + one vowel, one consonant + stressed last syllable → double. hop → hopping; visit → visiting.",
+  "stars": 3
+ },
+ {
+  "id": "y-to-i",
+  "kind": "compare",
+  "title": "When y becomes i",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"happy becomes happiness; play stays played\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"64\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">happ<tspan fill=\"#E0B400\">y</tspan> → happ<tspan fill=\"#E0B400\">i</tspan>ness</text><text x=\"64\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">pla<tspan>y</tspan> → played</text><text x=\"186\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">consonant + y</text><text x=\"186\" y=\"84\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">vowel + y</text></svg>",
+  "back": "Consonant + y → i (happiness, carried); vowel + y keeps y (played, keys); -ing keeps y (carrying).",
+  "stars": 2
+ },
+ {
+  "id": "homo-three",
+  "kind": "compare",
+  "title": "Homophone, homograph, homonym",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Three pairs of words compared by sound and spelling\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"60\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">their / there</text><text x=\"60\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">lead / lead</text><text x=\"60\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">bank / bank</text><text x=\"176\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">same sound</text><text x=\"176\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">same spelling</text><text x=\"176\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">same both</text><path d=\"M118,30 H134 M118,60 H134 M118,90 H134\" stroke=\"#E0B400\" stroke-width=\"1\"/></svg>",
+  "back": "Homophone: same sound (their/there). Homograph: same spelling (lead/lead). Homonym: both (bank/bank).",
+  "stars": 3
+ },
+ {
+  "id": "noun-verb",
+  "kind": "mnemonic",
+  "title": "A REcord to reCORD",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Stress marks for noun and verb forms of record\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"56\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">RE·cord</text><text x=\"170\" y=\"56\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">re·CORD</text><path d=\"M46,30 v-8 M190,30 v-8\" stroke=\"#E0B400\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"70\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">noun</text><text x=\"170\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">verb</text></svg>",
+  "back": "Two-syllable noun–verb pairs: the noun stresses the first syllable, the verb the second. PREsent / preSENT.",
+  "stars": 3
+ },
+ {
+  "id": "suffix-stress",
+  "kind": "formula",
+  "title": "Suffixes that pull stress",
+  "tex": "\\begin{gathered}\\text{edu}\\mathbf{CA}\\text{tion}\\\\ \\text{e}\\mathbf{LEC}\\text{tric}\\\\ \\text{a}\\mathbf{BIL}\\text{ity}\\end{gathered}",
+  "legend": [
+   "-tion = stress before it",
+   "-ic = stress before it",
+   "-ity = stress before it"
+  ],
+  "back": "-tion, -sion, -ic, -ity: stress falls on the syllable just before the suffix.",
+  "stars": 2
+ },
+ {
+  "id": "weak-forms",
+  "kind": "compare",
+  "title": "Weak forms",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Function words shrinking to schwa\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"56\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">can</text><text x=\"56\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" fill=\"#E0B400\">/kən/</text><text x=\"120\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">to</text><text x=\"120\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" fill=\"#E0B400\">/tə/</text><text x=\"184\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">of</text><text x=\"184\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" fill=\"#E0B400\">/əv/</text><path d=\"M56,48 v14 M120,48 v14 M184,48 v14\" stroke-width=\"0.7\"/></svg>",
+  "back": "Function words weaken to schwa in running speech: I can go /kən/; want to go /tə/; cup of tea /əv/.",
+  "stars": 3
+ },
+ {
+  "id": "stress-timing",
+  "kind": "figure",
+  "title": "English keeps the beat",
+  "svg": "ref: notes#e03-rhythm",
+  "back": "Stressed syllables come at roughly even intervals; weak syllables squeeze between them. A tendency, not a law.",
+  "stars": 2
+ },
+ {
+  "id": "tunes",
+  "kind": "compare",
+  "title": "Rise or fall",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A falling and a rising pitch line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M24,40 C60,40 80,44 104,76\" stroke=\"#E0B400\" stroke-width=\"1.4\"/><path d=\"M98,72 L104,78 L106,70\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><path d=\"M136,76 C170,76 190,72 214,40\" class=\"u\"/><path d=\"M206,40 L214,38 L214,46\" class=\"u\"/><text x=\"64\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Where do you live?</text><text x=\"176\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Do you live here?</text></svg>",
+  "back": "Fall: statements, wh-questions, commands. Rise: yes/no questions. A falling tag expects agreement.",
+  "stars": 3
+ },
+ {
+  "id": "contrast-stress",
+  "kind": "compare",
+  "title": "Move the stress, move the meaning",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"The same sentence with stress on different words\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I didn't take <tspan fill=\"#E0B400\">your</tspan> pen</text><text x=\"120\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I didn't take your <tspan fill=\"#E0B400\">pen</tspan></text><text x=\"120\" y=\"104\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">someone else's · something else</text></svg>",
+  "back": "Contrastive stress: 'your pen' = I took someone else's; 'your pen' = I took something else of yours.",
+  "stars": 2
+ }
+]

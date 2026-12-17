@@ -1,6 +1,6 @@
 # Collector's pieces — 100 pieces read in one sitting
 
-_Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kindle); the Library's new focus is **short pieces from every field given in full** as collector's items. Top 100 approved the same evening (+ The Rime of the Ancient Mariner, admin request 17 Dec, first in the queue) ("Fit well, plan and execute in 3 weeks"): all 100 by **7 Jan 2027**. List and reasons: Claude Doc "Top 50 collector's pieces: list and 3-week plan". Pilot: The Bet (live 17 Dec, PR #91)._
+_Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kindle); the Library's new focus is **short pieces from every field given in full** as collector's items. Top 100 approved the same evening (+ The Rime of the Ancient Mariner, admin request 17 Dec, first in the queue) ("Fit well, plan and execute in 3 weeks"): all 100 by **7 Jan 2027**. **Re-paced 17 Dec (admin approved the leaner launch plan): 50 polished pieces by 10 Jan 2027** (the first 50 rows below, marked `next`); the rest are `after launch` and wait. List and reasons: Claude Doc "Top 50 collector's pieces: list and 3-week plan". Pilot: The Bet (live 17 Dec, PR #91)._
 
 ## The format (every piece)
 - **Shelf** `en-pieces` (*Read in one sitting*) or `hi-pieces` (*एक बैठक में*) in `data/library.json`; the work also keeps any other shelf it had. If the work already exists (a writer run added it), upgrade that entry: never a second id.
@@ -13,13 +13,13 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 - Read as a page or as cards: Aa → *Pages* gives the one-screen-at-a-time run.
 
 ## How a run works (scheduled, 3 a day: 06:10, 14:10, 22:10 Asia/Dubai)
-1. Read CLAUDE.md §4f–4g and this file. Take the **first two `next` pieces** in the queue below (mark them `in progress` in the PR).
+1. Read CLAUDE.md §4f–4g and this file. Take the **first `next` piece** in the queue below: **one piece a run, polished** (quality over count). Never touch `after launch` rows unless the admin says so.
 2. Build each piece as above. `node scripts/build-index.mjs` (0 warnings); screenshot `#/library/read/<id>` at 390 px light + dark (`node scripts/serve.mjs 4173 --test`, `http://localhost:4173/ng/?autologin#/…`) and look at the plate; `node tests/smoke.mjs` if app code changed (it shouldn't).
 3. One PR per run (`library: pieces <a>, <b>`), update from main, merge yourself when build + smoke are green (§6 step 6). Mark them **done <date>** here with anything left.
 4. A piece that is blocked (text not clearable, source unreachable) → mark `blocked: why`, take the next one; never ship a doubtful text.
 5. Finish the run with a 3-line summary. If the queue is empty, recheck every `read_on` link and famous line of the 100, then stop.
 
-## Queue (mixed fields; target ≈ 5 a day)
+## Queue (mixed fields; one piece a run, 50 by 10 Jan)
 | # | Piece | Field | Text | Status |
 |---|---|---|---|---|
 | 1 | The Bet (Chekhov, Garnett) | story | full | **done 17 Dec** |
@@ -72,54 +72,54 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | 82 | Pythagoras: Euclid I.47 and Bhaskara's "Behold!" | maths | own words + Heath | next |
 | 94 | Seneca Falls Declaration (1848) | civil movements | full | next |
 | 20 | Self-Reliance (Emerson) | essay | full | next |
-| 14 | बड़े घर की बेटी (प्रेमचंद) | Hindi story | full | next |
-| 46 | Plato's cave | philosophy | own words | next |
-| 55 | Ranjitsinhji, Jubilee Book of Cricket (1897), one chapter | sport | full | next |
-| 67 | The Raman effect, 28 Feb 1928 | science | own words | next |
-| 10 | The Country of the Blind (Wells) | story | full | next |
-| 74 | AC against DC | technology | own words | next |
-| 34 | रहीम: 20 दोहे | Hindi poem | full | next |
-| 83 | Aryabhatiya, Ganitapada (Clark 1930) | maths | full | next |
-| 95 | Pankhurst, Freedom or Death (1913) | civil movements | full | next |
-| 21 | On a Piece of Chalk (Huxley) | essay | full | next |
-| 44 | Schrödinger's cat | physics | own words | next |
-| 56 | Milkha Singh, Rome 1960 | sport | own words | next |
-| 17 | विक्रम-बेताल: five riddles | Hindi tale | own words | next |
-| 63 | J. C. Bose, The Voice of Life (1917) | science | full | next |
-| 3 | Kabuliwala (Tagore, English 1916) | story | full (check translator) | next |
-| 75 | Babbage's engines | technology | own words | next |
-| 84 | Brahmagupta's rules for zero | maths | own words | next |
-| 96 | Chief Joseph's surrender (1877) | civil movements | full | next |
-| 22 | Faraday, Observations on Mental Education (1854) | essay | full | next |
-| 35 | मीरा: पाँच पद | Hindi poem | full | next |
-| 49 | The bridges of Königsberg | maths | own words | next |
-| 58 | Why a cricket ball swings | sport | own words | next |
-| 64 | Semmelweis and handwashing | science | own words | next |
-| 4 | The Necklace (Maupassant) | story | full (check translation) | next |
-| 76 | Turing's imitation game | technology | own words | next |
-| 27 | भारतवर्ष की उन्नति कैसे हो सकती है (भारतेन्दु, 1884) | Hindi speech | full | next |
-| 97 | Savitribai Phule's poem on education (1854) | civil movements | our translation | next |
-| 23 | Dream Children (Lamb) | essay | full | next |
-| 86 | Young Gauss adds 1 to 100 | maths | own words | next |
-| 50 | The trolley problem | ethics | own words | next |
-| 68 | Rosalind Franklin's Photo 51 | science | own words | next |
-| 36 | सूरदास: पाँच पद | Hindi poem | full | next |
-| 51 | Coubertin, Ode to Sport (1912) | sport | our translation | next |
-| 77 | How GPS knows where you are | technology | own words | next |
-| 98 | Bhagat Singh, Why I Am an Atheist (1931) | civil movements | full from 1 Jan 2027 | next (not before 1 Jan) |
-| 28 | Keats, letter on negative capability (1817) | letter | full | next |
-| 87 | Fibonacci's rabbits | maths | own words | next |
-| 18 | पंचतंत्र: five tales | Hindi tale | own words | next |
-| 69 | Galileo sees Jupiter's moons (1610) | science | full (check translator) or own words | next |
-| 78 | Shannon's bit | technology | own words | next |
-| 99 | Rosa Parks, 1955 | civil movements | own words | next |
-| 29 | Nehru, Letters from a Father to His Daughter (3 letters) | letter | full | next |
-| 37 | जूही की कली (निराला) | Hindi poem | full | next |
-| 88 | Hilbert's hotel | maths | own words | next |
-| 62 | Marie Curie, The Discovery of Radium (1921) | science | full (check edition) | next |
-| 79 | Thumba, 1963 | technology | own words | next |
-| 100 | Raja Ram Mohan Roy and the end of sati, 1829 | civil movements | own words | next |
-| 32 | Where the Mind Is Without Fear (Tagore) | poem | full | next |
-| 38 | Meditations, Book II (Long) | philosophy | full | next |
-| 39 | The death of Socrates (Phaedo, Jowett) | philosophy | full (the closing pages) | next |
-| 89 | Euler's identity | maths | own words | next |
+| 14 | बड़े घर की बेटी (प्रेमचंद) | Hindi story | full | after launch |
+| 46 | Plato's cave | philosophy | own words | after launch |
+| 55 | Ranjitsinhji, Jubilee Book of Cricket (1897), one chapter | sport | full | after launch |
+| 67 | The Raman effect, 28 Feb 1928 | science | own words | after launch |
+| 10 | The Country of the Blind (Wells) | story | full | after launch |
+| 74 | AC against DC | technology | own words | after launch |
+| 34 | रहीम: 20 दोहे | Hindi poem | full | after launch |
+| 83 | Aryabhatiya, Ganitapada (Clark 1930) | maths | full | after launch |
+| 95 | Pankhurst, Freedom or Death (1913) | civil movements | full | after launch |
+| 21 | On a Piece of Chalk (Huxley) | essay | full | after launch |
+| 44 | Schrödinger's cat | physics | own words | after launch |
+| 56 | Milkha Singh, Rome 1960 | sport | own words | after launch |
+| 17 | विक्रम-बेताल: five riddles | Hindi tale | own words | after launch |
+| 63 | J. C. Bose, The Voice of Life (1917) | science | full | after launch |
+| 3 | Kabuliwala (Tagore, English 1916) | story | full (check translator) | after launch |
+| 75 | Babbage's engines | technology | own words | after launch |
+| 84 | Brahmagupta's rules for zero | maths | own words | after launch |
+| 96 | Chief Joseph's surrender (1877) | civil movements | full | after launch |
+| 22 | Faraday, Observations on Mental Education (1854) | essay | full | after launch |
+| 35 | मीरा: पाँच पद | Hindi poem | full | after launch |
+| 49 | The bridges of Königsberg | maths | own words | after launch |
+| 58 | Why a cricket ball swings | sport | own words | after launch |
+| 64 | Semmelweis and handwashing | science | own words | after launch |
+| 4 | The Necklace (Maupassant) | story | full (check translation) | after launch |
+| 76 | Turing's imitation game | technology | own words | after launch |
+| 27 | भारतवर्ष की उन्नति कैसे हो सकती है (भारतेन्दु, 1884) | Hindi speech | full | after launch |
+| 97 | Savitribai Phule's poem on education (1854) | civil movements | our translation | after launch |
+| 23 | Dream Children (Lamb) | essay | full | after launch |
+| 86 | Young Gauss adds 1 to 100 | maths | own words | after launch |
+| 50 | The trolley problem | ethics | own words | after launch |
+| 68 | Rosalind Franklin's Photo 51 | science | own words | after launch |
+| 36 | सूरदास: पाँच पद | Hindi poem | full | after launch |
+| 51 | Coubertin, Ode to Sport (1912) | sport | our translation | after launch |
+| 77 | How GPS knows where you are | technology | own words | after launch |
+| 98 | Bhagat Singh, Why I Am an Atheist (1931) | civil movements | full from 1 Jan 2027 | after launch |
+| 28 | Keats, letter on negative capability (1817) | letter | full | after launch |
+| 87 | Fibonacci's rabbits | maths | own words | after launch |
+| 18 | पंचतंत्र: five tales | Hindi tale | own words | after launch |
+| 69 | Galileo sees Jupiter's moons (1610) | science | full (check translator) or own words | after launch |
+| 78 | Shannon's bit | technology | own words | after launch |
+| 99 | Rosa Parks, 1955 | civil movements | own words | after launch |
+| 29 | Nehru, Letters from a Father to His Daughter (3 letters) | letter | full | after launch |
+| 37 | जूही की कली (निराला) | Hindi poem | full | after launch |
+| 88 | Hilbert's hotel | maths | own words | after launch |
+| 62 | Marie Curie, The Discovery of Radium (1921) | science | full (check edition) | after launch |
+| 79 | Thumba, 1963 | technology | own words | after launch |
+| 100 | Raja Ram Mohan Roy and the end of sati, 1829 | civil movements | own words | after launch |
+| 32 | Where the Mind Is Without Fear (Tagore) | poem | full | after launch |
+| 38 | Meditations, Book II (Long) | philosophy | full | after launch |
+| 39 | The death of Socrates (Phaedo, Jowett) | philosophy | full (the closing pages) | after launch |
+| 89 | Euler's identity | maths | own words | after launch |
