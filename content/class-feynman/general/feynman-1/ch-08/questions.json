@@ -1,0 +1,709 @@
+[
+  {
+    "id": "fy1-8-q01",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A stone dropped from rest falls $s = 4.9t^2$ metres in $t$ seconds. What is its average speed between $t = 1$ s and $t = 3$ s?",
+    "options": [
+      "9.8 m/s",
+      "19.6 m/s",
+      "22.05 m/s",
+      "29.4 m/s"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Distance in the interval $= 44.1 - 4.9 = 39.2$ m, over 2 s: 19.6 m/s. It equals the speed at the middle time, 2 s, because the speed grows steadily."
+  },
+  {
+    "id": "fy1-8-q02",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A body's position is $x = 2t^3$ metres. What is its speed at $t = 2$ s?",
+    "options": [
+      "16 m/s",
+      "24 m/s",
+      "12 m/s",
+      "48 m/s"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $v = dx/dt = 6t^2 = 24$ m/s. 16 m is the *position* at 2 s, and 8 m/s is only the average speed over the first 2 s."
+  },
+  {
+    "id": "fy1-8-q03",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "The area under a speed–time graph between two times gives",
+    "options": [
+      "the average acceleration",
+      "the distance travelled",
+      "the final speed",
+      "the rate of change of speed"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** Each thin strip has area $v\\,\\Delta t$, the distance gone in that slice; adding the strips adds the distances. The *slope* of the same graph is the acceleration."
+  },
+  {
+    "id": "fy1-8-q04",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A ball is thrown straight up. At the very top of its flight,",
+    "options": [
+      "its speed and acceleration are both zero",
+      "its speed is zero and its acceleration is g downwards",
+      "its speed is g and its acceleration is zero",
+      "its acceleration changes direction"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The speed is zero for an instant, but the speed is still *changing*, from upwards to downwards, at 9.8 m/s every second. Zero speed does not mean zero acceleration."
+  },
+  {
+    "id": "fy1-8-q05",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** Achilles, running at 10 m/s, catches a tortoise moving at 1 m/s from 100 m behind in a finite time.<br>**Reason (R):** An infinite number of ever-shorter time intervals can add up to a finite total.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A: Zeno's stages take 10, 1, 0.1, … s, summing to 11.1 s, the same as 100 m ÷ 9 m/s closing speed."
+  },
+  {
+    "id": "fy1-8-q06",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** A car rounding a bend at a steady 50 km/h is accelerating.<br>**Reason (R):** Acceleration is the rate of change of velocity, and velocity includes direction.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A. In components, $v_x$ and $v_y$ change as the car turns even though $\\sqrt{v_x^2+v_y^2}$ stays fixed, so the acceleration is not zero."
+  },
+  {
+    "id": "fy1-8-q07",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A train covers 200 km in 2 h 30 min. At one moment the driver's speedometer reads 110 km/h. Explain the difference between the two speeds, and what the 110 km/h really means.",
+    "model_answer": "**Approach:** average over an interval against the limit at an instant.\n\nThe average speed is $200 \\div 2.5 = 80$ km/h: total distance over total time, which hides every speeding up and slowing down.\n\nThe reading 110 km/h is the <u>speed at that instant</u>: if we measure the distance gone in a shorter and shorter time around that moment, distance ÷ time settles on 110 km/h. <mark>It says how fast the distance is growing right now</mark>, not how far the train will go in an hour.\n\n**Check:** an average of 80 with moments at 110 needs slower stretches (stations, curves), as real trains have.\n\n:::tip A complete answer shows\n- 80 km/h as total distance over total time\n- 110 km/h as the limit of short-interval averages\n:::\n\n**Where people slip:** saying 110 km/h means the train *will* cover 110 km in the next hour.",
+    "scheme": [
+      {
+        "step": "Average = 200/2.5 = 80 km/h over the whole trip",
+        "marks": 1
+      },
+      {
+        "step": "Instantaneous speed as the limit of averages over shrinking intervals",
+        "marks": 1
+      }
+    ],
+    "hint": "One number is about the whole trip, the other about a vanishing stretch of time."
+  },
+  {
+    "id": "fy1-8-q08",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A trolley's position is recorded every second: at $t = 0, 1, 2, 3$ s it is at $x = 0, 3, 12, 27$ m. Find its average velocity in each second and its acceleration.",
+    "model_answer": "**Approach:** first differences give velocities, second differences give acceleration.\n\nVelocities: $3 - 0 = 3$, $12 - 3 = 9$, $27 - 12 = 15$ m/s, belonging to the middle of each second.\n\nThey rise by 6 m/s every second:\n\n$$\\boxed{a = 6\\ \\text{m/s}^2}$$\n\n**Check:** the positions fit $x = 3t^2$, so $v = 6t$ and $a = 6$ m/s². ✓\n\n:::tip A complete answer shows\n- three average velocities 3, 9, 15 m/s\n- equal second differences, so uniform $a = 6$ m/s²\n:::\n\n**Where people slip:** dividing the position 27 m by 3 s and calling it the speed at 3 s.",
+    "scheme": [
+      {
+        "step": "Velocities 3, 9, 15 m/s",
+        "marks": 1
+      },
+      {
+        "step": "a = 6 m/s², uniform",
+        "marks": 1
+      }
+    ],
+    "hint": "Subtract neighbouring positions, then subtract neighbouring velocities."
+  },
+  {
+    "id": "fy1-8-q09",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Using only the definition of the derivative as a limit, show that the speed of a body with $s = ct^2$ is $2ct$.",
+    "model_answer": "**Approach:** expand $s(t+\\epsilon)$, divide by $\\epsilon$, let $\\epsilon\\to0$.\n\n$$\\begin{aligned}s(t+\\epsilon) - s(t) &= c(t^2 + 2t\\epsilon + \\epsilon^2) - ct^2 \\\\ &= 2ct\\epsilon + c\\epsilon^2\\end{aligned}$$\n\n$$\\frac{\\Delta s}{\\epsilon} = 2ct + c\\epsilon$$\n\nAs $\\epsilon \\to 0$ the last term vanishes:\n\n$$\\boxed{v = 2ct}$$\n\n**Check:** for $c = 4.9$ this gives $9.8t$, which is $g$ times the time for a falling stone. ✓\n\n:::tip A complete answer shows\n- the expansion with the $2t\\epsilon$ term\n- division by $\\epsilon$ and the limit\n:::\n\n**Where people slip:** putting $\\epsilon = 0$ before dividing, which gives $0/0$.",
+    "scheme": [
+      {
+        "step": "Expand and subtract: 2ctε + cε²",
+        "marks": 1
+      },
+      {
+        "step": "Divide by ε and let ε → 0: v = 2ct",
+        "marks": 1
+      }
+    ],
+    "hint": "Write $(t+\\epsilon)^2$ out in full before you divide."
+  },
+  {
+    "id": "fy1-8-q10",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A ball is thrown straight up at 15 m/s. Ignoring air, how long does it take to reach the top, and how high does it go? ($g = 9.8$ m/s²)",
+    "model_answer": "**Approach:** uniform acceleration $-g$; at the top $v = 0$.\n\n$$t = \\frac{u}{g} = \\frac{15}{9.8} = 1.53\\ \\text{s}$$\n\n$$h = \\frac{u^2}{2g} = \\frac{225}{19.6}$$\n\n$$\\boxed{t \\approx 1.53\\ \\text{s},\\ h \\approx 11.5\\ \\text{m}}$$\n\n**Check:** average speed on the way up is $15/2 = 7.5$ m/s, and $7.5 \\times 1.53 = 11.5$ m. ✓\n\n:::tip A complete answer shows\n- $v = 0$ at the top\n- $t = u/g$ and $h = u^2/2g$\n:::\n\n**Where people slip:** taking the acceleration as zero at the top.",
+    "scheme": [
+      {
+        "step": "t = u/g ≈ 1.53 s",
+        "marks": 1
+      },
+      {
+        "step": "h = u²/2g ≈ 11.5 m",
+        "marks": 1
+      }
+    ],
+    "hint": "The speed falls by 9.8 m/s every second until it reaches zero."
+  },
+  {
+    "id": "fy1-8-q11",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A ball is thrown straight up and caught at the same height. Sketch its velocity–time graph (up = positive). Explain (i) why the graph is a straight line with the same slope throughout, (ii) where it crosses the time axis, and (iii) what the areas above and below the axis tell you.",
+    "model_answer": "**Approach:** slope of a v–t graph = acceleration; area = displacement.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 240 140\" role=\"img\" aria-label=\"Velocity against time: a straight line falling from +u through zero at the top to −u when caught\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"11\">\n<path d=\"M30,10 V130 M25,70 H225\" stroke-width=\"1.2\"/>\n<path d=\"M30,20 L210,120\" class=\"u\" stroke-width=\"2\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"16\">+u</text><text x=\"120\" y=\"62\" text-anchor=\"middle\">top</text><text x=\"214\" y=\"134\">−u</text><text x=\"222\" y=\"84\" text-anchor=\"end\">t</text></g>\n</svg>\n<figcaption>v falls steadily from +u to −u.</figcaption>\n</figure>\n\n(i) The only acceleration is $g$ downwards, the same at every moment, so the slope is a constant $-9.8$ m/s²: <u>a straight line</u>.\n\n(ii) It crosses zero at the top, at $t = u/g$, halfway through the flight.\n\n(iii) The area above the axis is the height climbed; the area below is the distance fallen. <mark>They are equal, so the total displacement is zero</mark>: it is caught where it was thrown.\n\n**Check:** the line ends at $-u$: the ball returns with the speed it left with (no air).\n\n:::tip A complete answer shows\n- a straight line from $+u$ to $-u$\n- slope $= -g$ throughout, including the top\n- equal areas, zero net displacement\n:::\n\n**Where people slip:** drawing a V shape (speed instead of velocity), which hides that the acceleration never changes.",
+    "scheme": [
+      {
+        "step": "Straight line, slope −g everywhere",
+        "marks": 1
+      },
+      {
+        "step": "Crosses zero at the top, t = u/g",
+        "marks": 1
+      },
+      {
+        "step": "Equal areas: up = down, net displacement zero",
+        "marks": 1
+      }
+    ],
+    "hint": "Velocity can be negative; what is the slope of the graph?"
+  },
+  {
+    "id": "fy1-8-q12",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Spot the flaw: \"At the top of its flight a thrown ball has zero speed. Acceleration is the rate of change of speed, so at that instant the acceleration is zero and the ball hangs in the air for a moment.\"",
+    "model_answer": "**Approach:** acceleration is the *rate of change* of velocity, not the velocity itself.\n\nAt the top the velocity is zero, but just before it was slightly upwards and just after slightly downwards. Over a tiny interval $\\Delta t$ around the top, the velocity changes by $-g\\,\\Delta t$, so\n\n$$a = \\frac{\\Delta v}{\\Delta t} = -g \\neq 0$$\n\nThe flaw is to confuse <u>a quantity being zero</u> with <u>its rate of change being zero</u>. <mark>The ball spends no finite time at the top</mark>; it passes through zero speed in an instant.\n\n**Check:** a dropped stone also starts with zero speed at $t = 0$, and nobody thinks it hangs there.\n\n:::tip A complete answer shows\n- velocity zero, acceleration still $g$\n- the change of velocity across the top\n- the general point: value zero ≠ slope zero\n:::\n\n**Where people slip:** thinking \"zero speed\" and \"at rest\" are the same; at rest means zero speed for some *time*.",
+    "scheme": [
+      {
+        "step": "Velocity changes from up to down across the top",
+        "marks": 1
+      },
+      {
+        "step": "a = Δv/Δt = −g, not zero",
+        "marks": 1
+      },
+      {
+        "step": "Value zero is not the same as rate of change zero",
+        "marks": 1
+      }
+    ],
+    "hint": "Look at the velocity a moment before and a moment after the top."
+  },
+  {
+    "id": "fy1-8-q13",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A cart's speed is $v = 3t^2$ m/s, starting at $t = 0$. Find (i) its acceleration at $t = 4$ s, (ii) the distance it covers in the first 4 s, (iii) its average speed over those 4 s.",
+    "model_answer": "**Approach:** differentiate for acceleration, integrate for distance.\n\n(i)\n\n$$a = \\frac{dv}{dt} = 6t = 24\\ \\text{m/s}^2$$\n\n(ii)\n\n$$s = \\int_0^4 3t^2\\,dt = \\Big[t^3\\Big]_0^4 = 64\\ \\text{m}$$\n\n(iii)\n\n$$\\boxed{\\bar v = \\frac{64}{4} = 16\\ \\text{m/s}}$$\n\n**Check:** the final speed is 48 m/s; the average 16 m/s is a third of it, not half, because the cart spends most of the time going slowly ($v$ grows as $t^2$, not $t$).\n\n:::tip A complete answer shows\n- $a = 6t = 24$ m/s²\n- $s = t^3$ from 0 to 4: 64 m\n- average speed 16 m/s\n:::\n\n**Where people slip:** using $s = ut + \\tfrac12at^2$, which needs a constant acceleration.",
+    "scheme": [
+      {
+        "step": "a = 6t = 24 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "s = ∫3t² dt = 64 m",
+        "marks": 1
+      },
+      {
+        "step": "Average speed 16 m/s",
+        "marks": 1
+      }
+    ],
+    "hint": "Which rule has derivative $3t^2$?"
+  },
+  {
+    "id": "fy1-8-q14",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A stone falls from rest with $v = 9.8t$. Estimate the distance it falls in 3 s by adding three 1-second strips using (i) the speed at the start of each second, (ii) the speed at the end, (iii) the speed at the middle. Compare with the exact 44.1 m and explain why (iii) is exact.",
+    "model_answer": "**Approach:** distance ≈ Σ speed × 1 s; compare with the area under a straight line.\n\n(i) Start values: $0 + 9.8 + 19.6 = 29.4$ m (too small).\n\n(ii) End values: $9.8 + 19.6 + 29.4 = 58.8$ m (too big).\n\n(iii) Middle values: $4.9 + 14.7 + 24.5 = 44.1$ m, <mark>exactly right</mark>.\n\nOn a straight-line graph, a strip as tall as the line's midpoint cuts off a small triangle on one side and adds an equal one on the other, so its area <u>equals the area under the line</u> exactly.\n\n**Check:** the average of (i) and (ii) is also 44.1 m. ✓\n\n:::tip A complete answer shows\n- the three sums 29.4, 58.8, 44.1 m\n- the equal-triangles reason for the midpoint\n:::\n\n**Where people slip:** thinking more strips are the only way to improve; a smarter choice of height can do better with the same number.",
+    "scheme": [
+      {
+        "step": "Start-value sum 29.4 m and end-value sum 58.8 m",
+        "marks": 1
+      },
+      {
+        "step": "Midpoint sum 44.1 m, exact",
+        "marks": 1
+      },
+      {
+        "step": "Reason: equal triangles cut off and added",
+        "marks": 1
+      }
+    ],
+    "hint": "Draw the line and one strip; compare the bits of strip above and below the line."
+  },
+  {
+    "id": "fy1-8-q15",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "(a) Starting from a constant acceleration $a$ and initial speed $u$, derive $v = u + at$ and $s = ut + \\tfrac12at^2$ by integration, and then $v^2 = u^2 + 2as$. (b) A car at 100 km/h brakes at 7 m/s². Find its braking distance. (c) The driver takes 1.0 s to react before braking. Find the total stopping distance and explain why speeding is so dangerous.",
+    "model_answer": "**Approach:** integrate a constant twice; eliminate time for the third equation.\n\n**(a)** $dv/dt = a$ means $v$ grows by $a$ every second: $v = u + at$. Then $ds/dt = u + at$, and a rule whose derivative is $u + at$ is\n\n$$s = ut + \\tfrac12at^2$$\n\nFrom the first, $t = (v - u)/a$. Put it in the second:\n\n$$s = \\frac{u(v-u)}{a} + \\frac{(v-u)^2}{2a} = \\frac{v^2 - u^2}{2a}$$\n\n$$v^2 = u^2 + 2as$$\n\n**(b)** $u = 100/3.6 = 27.8$ m/s, $v = 0$, deceleration 7 m/s²:\n\n$$s = \\frac{u^2}{2a} = \\frac{27.8^2}{14} = 55.1\\ \\text{m}$$\n\n**(c)** Reaction: $27.8 \\times 1.0 = 27.8$ m at full speed.\n\n$$\\boxed{s_\\text{stop} \\approx 82.9\\ \\text{m}}$$\n\nThe reaction distance grows like $u$ but <mark>the braking distance grows like $u^2$</mark>: at 120 km/h the braking part alone is $1.44$ times as long.\n\n**Check:** units: (m/s)² ÷ m/s² = m. ✓ At $u = 0$ everything is zero. ✓\n\n:::tip A complete answer shows\n- both integrations and the elimination of $t$\n- 55.1 m braking, 27.8 m reaction, about 83 m total\n- the $u^2$ argument\n:::\n\n**Where people slip:** forgetting to convert km/h to m/s.\n\n**Going further:** on a wet road the deceleration may halve. What happens to the 55 m?",
+    "scheme": [
+      {
+        "step": "v = u + at and s = ut + ½at² by integration",
+        "marks": 1
+      },
+      {
+        "step": "Eliminate t: v² = u² + 2as",
+        "marks": 1
+      },
+      {
+        "step": "Braking distance ≈ 55.1 m",
+        "marks": 1
+      },
+      {
+        "step": "Total ≈ 82.9 m with reaction",
+        "marks": 1
+      },
+      {
+        "step": "Braking ∝ u², so speed is dangerous",
+        "marks": 1
+      }
+    ],
+    "hint": "Ask: which function of $t$ has derivative $u + at$?",
+    "topic": "First principles: the stopping-distance equations"
+  },
+  {
+    "id": "fy1-8-q16",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "Raindrops fall from clouds about 1 km up. (a) Ignoring air, find their speed at the ground. (b) Real large raindrops land at about 9 m/s. By what factor is the kinetic energy per drop reduced by the air? (c) What does the difference tell you, and why could kinematics alone never explain it?",
+    "model_answer": "**Approach:** free-fall kinematics, then compare energies, which go as $v^2$.\n\n**(a)**\n\n$$v = \\sqrt{2gh} = \\sqrt{2\\times9.8\\times1000}$$\n\n$$v = 140\\ \\text{m/s}$$\n\nabout 500 km/h.\n\n**(b)** Kinetic energy goes as $v^2$:\n\n$$\\left(\\frac{140}{9}\\right)^2 \\approx 240$$\n\n$$\\boxed{\\text{about 240 times less energy per drop}}$$\n\n**(c)** Something is <mark>holding the drop back: a force from the air</mark> that grows with speed until it balances the pull of gravity, after which the drop falls steadily. Kinematics only describes motion; to explain a change in motion you need forces, Lecture 9's subject.\n\n**Check:** 140 m/s from 1 km: time $= 140/9.8 \\approx 14$ s, average speed 70 m/s, $70 \\times 14 \\approx 1000$ m. ✓\n\n:::tip A complete answer shows\n- 140 m/s from $\\sqrt{2gh}$\n- energy ratio $(140/9)^2 \\approx 240$\n- the missing force from the air\n:::\n\n**Where people slip:** comparing speeds (factor 16) when the question asks about energy (factor 240).\n\n**Going further:** a hailstone is much bigger than a raindrop and lands faster. Why would size matter, if all bodies fall alike in a vacuum?",
+    "scheme": [
+      {
+        "step": "v = √(2gh) ≈ 140 m/s",
+        "marks": 1
+      },
+      {
+        "step": "Energy ∝ v²",
+        "marks": 1
+      },
+      {
+        "step": "Ratio ≈ 240",
+        "marks": 1
+      },
+      {
+        "step": "A force from the air must act",
+        "marks": 1
+      },
+      {
+        "step": "Kinematics describes, forces explain",
+        "marks": 1
+      }
+    ],
+    "hint": "With no air, how does speed depend on height fallen?"
+  },
+  {
+    "id": "fy1-8-q17",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "Zeno's race in full. Achilles runs at 10 m/s and gives a tortoise (1 m/s) a 90 m head start. (a) List the times of Zeno's first four stages. (b) Add the infinite series to find when Achilles reaches the tortoise. (c) Check with a one-line argument using the closing speed. (d) In general, with speeds $V > w$ and head start $D$, show that Zeno's series always sums to $D/(V - w)$, and say exactly which assumption in Zeno's argument fails.",
+    "model_answer": "**Approach:** each stage is $w/V$ times as long as the one before: a geometric series.\n\n**(a)** Stage 1: 90 m at 10 m/s = 9 s. Meanwhile the tortoise goes 9 m: stage 2 = 0.9 s; then 0.09 s; then 0.009 s.\n\n**(b)** Ratio $r = 1/10$:\n\n$$T = 9(1 + 0.1 + 0.01 + \\dots) = \\frac{9}{1-0.1}$$\n\n$$\\boxed{T = 10\\ \\text{s}}$$\n\n**(c)** Achilles gains $10 - 1 = 9$ m every second: $90/9 = 10$ s. ✓\n\n**(d)** First stage $D/V$, ratio $w/V$:\n\n$$T = \\frac{D/V}{1 - w/V} = \\frac{D}{V - w}$$\n\nZeno assumes that <mark>infinitely many stages must take infinitely long</mark>. They do not, when the stages shrink geometrically. This is the same idea that defines speed at an instant: a limit of infinitely many ever-smaller pieces can be a finite number.\n\n**Check:** if $w \\to V$ the time blows up, as it should: he never gains.\n\n:::tip A complete answer shows\n- stages 9, 0.9, 0.09, 0.009 s\n- the geometric sum 10 s and the closing-speed check\n- the general formula and the failed assumption\n:::\n\n**Where people slip:** stopping the sum after a few terms and calling it approximate; the infinite sum is exact.\n\n**Going further:** a ball bounces, each bounce lasting 0.7 times the one before, the first lasting 1 s. Does it make infinitely many bounces in a finite time? How long?",
+    "scheme": [
+      {
+        "step": "Stages 9, 0.9, 0.09, 0.009 s",
+        "marks": 1
+      },
+      {
+        "step": "Geometric sum = 10 s",
+        "marks": 1
+      },
+      {
+        "step": "Closing-speed check 90/9 = 10 s",
+        "marks": 1
+      },
+      {
+        "step": "General T = D/(V − w)",
+        "marks": 1
+      },
+      {
+        "step": "Failed assumption named",
+        "marks": 1
+      }
+    ],
+    "hint": "Each stage takes one-tenth as long as the stage before."
+  },
+  {
+    "id": "fy1-8-q18",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "You drop a stone into a well and hear the splash 4.0 s later. Sound travels at 340 m/s. (a) Explain why $h = 4.9 \\times 4.0^2 = 78.4$ m is wrong. (b) Set up the equation for the fall time $t_1$ and solve it. (c) Find the depth. (d) By how much was the naive answer off, and when can you ignore the sound's travel time?",
+    "model_answer": "**Approach:** the 4.0 s is fall time plus sound's return time.\n\n**(a)** The stone takes $t_1$ to fall; the sound then takes $h/340$ to come up. The 4.0 s is the sum, so the fall time is less than 4.0 s.\n\n**(b)**\n\n$$t_1 + \\frac{4.9t_1^2}{340} = 4.0$$\n\n$$0.01441\\,t_1^2 + t_1 - 4.0 = 0$$\n\n$$t_1 = \\frac{-1 + \\sqrt{1 + 4\\times0.01441\\times4.0}}{2\\times0.01441}$$\n\n$$t_1 = 3.79\\ \\text{s}$$\n\n**(c)**\n\n$$\\boxed{h = 4.9\\times3.79^2 \\approx 70.5\\ \\text{m}}$$\n\n**(d)** The naive 78.4 m is about 8 m (11 %) too deep. The sound took $70.5/340 = 0.21$ s. The sound time $h/340$ compared with the fall time $\\sqrt{2h/g}$ is $\\sqrt{gh/2}/340$: about 5.5 % here, so the depth (which goes as time squared) is about 11 % off. For a 10 m well the ratio is only 2 % and the depth error about 4 %: shallow wells can ignore the sound, deep ones cannot.\n\n**Check:** $3.79 + 0.21 = 4.00$ s. ✓\n\n:::tip A complete answer shows\n- the time split into fall + sound\n- the quadratic and $t_1 \\approx 3.79$ s\n- depth ≈ 70.5 m and the size of the error\n:::\n\n**Where people slip:** taking the negative root, or forgetting the sound entirely.\n\n**Going further:** your reaction time with a stopwatch is about 0.2 s, the same as the sound time. Which error matters more, and how could you cancel it?",
+    "scheme": [
+      {
+        "step": "Time = fall + sound",
+        "marks": 1
+      },
+      {
+        "step": "Equation t₁ + 4.9t₁²/340 = 4",
+        "marks": 1
+      },
+      {
+        "step": "t₁ ≈ 3.79 s",
+        "marks": 1
+      },
+      {
+        "step": "h ≈ 70.5 m",
+        "marks": 1
+      },
+      {
+        "step": "Error ≈ 8 m; when sound can be ignored",
+        "marks": 1
+      }
+    ],
+    "hint": "The 4.0 s has two parts. Write each in terms of $t_1$.",
+    "topic": "First principles: a well's depth by ear"
+  },
+  {
+    "id": "fy1-8-q19",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A rocket sled starts from rest and its acceleration grows steadily: $a = 2t$ m/s². (a) Find its speed and distance as functions of time. (b) Find both at $t = 6$ s. (c) Show that using $s = \\tfrac12at^2$ with the final acceleration would be badly wrong, and explain why.",
+    "model_answer": "**Approach:** integrate twice, starting from rest at the origin.\n\n**(a)** A rule whose derivative is $2t$ is $t^2$, so $v = t^2$. A rule whose derivative is $t^2$ is $t^3/3$, so\n\n$$s = \\frac{t^3}{3}$$\n\n**(b)**\n\n$$\\boxed{v = 36\\ \\text{m/s},\\quad s = 72\\ \\text{m}}$$\n\n**(c)** With $a = 12$ m/s² (its value at 6 s): $\\tfrac12\\times12\\times36 = 216$ m, three times too much. That formula assumes the acceleration was 12 m/s² <mark>all along</mark>; really it grew from zero, so the sled was slow for most of the run.\n\n**Check:** differentiate back: $d(t^3/3)/dt = t^2$, $d(t^2)/dt = 2t$. ✓\n\n:::tip A complete answer shows\n- $v = t^2$ and $s = t^3/3$\n- 36 m/s and 72 m at 6 s\n- why the constant-$a$ formula fails\n:::\n\n**Where people slip:** using the uniform-acceleration equations for a changing acceleration.\n\n**Going further:** what is the average acceleration over the 6 s, and is it the acceleration at the middle time?",
+    "scheme": [
+      {
+        "step": "v = t² by integration",
+        "marks": 1
+      },
+      {
+        "step": "s = t³/3",
+        "marks": 1
+      },
+      {
+        "step": "v = 36 m/s at 6 s",
+        "marks": 1
+      },
+      {
+        "step": "s = 72 m",
+        "marks": 1
+      },
+      {
+        "step": "Constant-a formula gives 216 m: why wrong",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the speed first; then the distance from the speed."
+  },
+  {
+    "id": "fy1-8-q20",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A car speeds past a parked police motorbike at a steady 30 m/s. At that instant the bike sets off with a constant acceleration of 3 m/s². (a) Sketch both distance–time graphs on one set of axes. (b) Find when and where the bike catches the car. (c) Find the bike's speed then. (d) Show that, whatever the numbers, a chaser starting from rest with constant acceleration is going exactly twice the target's speed when it catches up.",
+    "model_answer": "**Approach:** equal positions at the same time; then check the speed.\n\n**(a)** The car's graph is a straight line from the origin, slope 30 m/s; the bike's is a parabola starting flat at the origin. They cross once more, later.\n\n**(b)**\n\n$$30t = \\tfrac12\\times3\\times t^2 \\Rightarrow t = 20\\ \\text{s}$$\n\nPosition: $30 \\times 20 = 600$ m.\n\n**(c)** $v = at = 3\\times20 = 60$ m/s.\n\n**(d)** In general $Vt = \\tfrac12at^2$ gives $at = 2V$. The chaser's speed at that moment is $at$:\n\n$$\\boxed{v_\\text{chaser} = 2V}$$\n\nBoth cover the same distance in the same time, so they have the <u>same average speed</u>, $V$. The chaser's speed grew steadily from 0, so its average is half its final speed: <mark>final = 2V</mark>.\n\n**Check:** at 20 s the bike's average speed is $600/20 = 30$ m/s = the car's. ✓\n\n:::tip A complete answer shows\n- a line and a parabola crossing\n- 20 s, 600 m, 60 m/s\n- the average-speed argument for $2V$\n:::\n\n**Where people slip:** setting the *speeds* equal, which finds the moment the gap is largest (10 s), not the catch.\n\n**Going further:** at what time is the gap between them largest, and how large is it?",
+    "scheme": [
+      {
+        "step": "Sketch: line and parabola",
+        "marks": 1
+      },
+      {
+        "step": "t = 20 s",
+        "marks": 1
+      },
+      {
+        "step": "Position 600 m",
+        "marks": 1
+      },
+      {
+        "step": "Speed 60 m/s",
+        "marks": 1
+      },
+      {
+        "step": "General proof v = 2V",
+        "marks": 1
+      }
+    ],
+    "hint": "Same place at the same time: set the two positions equal."
+  },
+  {
+    "id": "fy1-8-q21",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*You film a falling ball against a metre rule, at 10 frames a second, and read its distance below the release point frame by frame: 0.196, 0.441, 0.784, 1.225 m.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: which differences of these numbers give velocities, and which give the acceleration?",
+        "marks": 1,
+        "model_answer": "First differences ÷ 0.1 s are average velocities at mid-frames; their differences ÷ 0.1 s are accelerations."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what must be true about the camera and the air for this to measure g?",
+        "marks": 1,
+        "model_answer": "Frames exactly 0.1 s apart; the ball small and dense so air drag is negligible; the rule in the same plane as the ball (no parallax)."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: find the velocities and the acceleration.",
+        "marks": 1,
+        "model_answer": "Differences 0.245, 0.343, 0.441 m → 2.45, 3.43, 4.41 m/s; these rise by 0.98 m/s per 0.1 s: a = 9.8 m/s²."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: when was the ball released relative to the first frame, and what changes if the phone actually films at 12 frames a second?",
+        "marks": 1,
+        "model_answer": "0.196 m = 4.9t² gives t = 0.2 s: released 0.2 s before the first frame. At 12 frames/s the real Δt is 1/12 s, so a = 0.098 × 144 = 14.1 m/s²: the wrong frame rate gives a wrong g."
+      }
+    ],
+    "model_answer": "**Approach:** second differences of equally spaced positions give acceleration.\n\n**(i) Model:** $v \\approx \\Delta s/\\Delta t$ belongs to the middle of each step; $a \\approx \\Delta v/\\Delta t$.\n\n**(ii) Assumptions:** exact 0.1 s spacing; negligible air drag; no parallax.\n\n**(iii) Work it out:**\n\n$$\\Delta s = 0.245,\\ 0.343,\\ 0.441\\ \\text{m}$$\n\n$$v = 2.45,\\ 3.43,\\ 4.41\\ \\text{m/s}$$\n\n$$\\boxed{a = \\frac{0.98}{0.1} = 9.8\\ \\text{m/s}^2}$$\n\n**(iv) Check and what if:** $0.196 = 4.9t^2$ gives $t = 0.2$ s, so the frames are at 0.2, 0.3, 0.4, 0.5 s after release. <mark>Equal second differences</mark> confirm uniform acceleration. If the true rate were 12 frames/s, $a = 0.098 \\times 12^2 = 14.1$ m/s²: an error in time enters squared.\n\n:::tip A complete answer shows\n- velocities 2.45, 3.43, 4.41 m/s\n- $a = 9.8$ m/s² from equal second differences\n- release 0.2 s before frame 1\n- time errors enter squared\n:::\n\n**Where people slip:** dividing a position by its frame time and calling it the speed.\n\n**Going further:** a feather filmed the same way gives second differences that shrink frame by frame. What is that telling you?",
+    "scheme": [
+      {
+        "step": "Model: first and second differences",
+        "marks": 1
+      },
+      {
+        "step": "Assumptions: timing, drag, parallax",
+        "marks": 1
+      },
+      {
+        "step": "a = 9.8 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "Release time and frame-rate what-if",
+        "marks": 1
+      }
+    ],
+    "hint": "Subtract neighbouring readings, twice.",
+    "topic": "First principles: measuring g from a video"
+  },
+  {
+    "id": "fy1-8-q22",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*A metro train runs between two stations 2.0 km apart. It accelerates at 1.0 m/s² to a top speed of 20 m/s, cruises, then brakes at 1.0 m/s² to stop.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: sketch the speed–time graph and say what its area must be.",
+        "marks": 1,
+        "model_answer": "A trapezium: a rising line, a flat top at 20 m/s, a falling line; its area is 2000 m."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: the time and distance for speeding up and for braking.",
+        "marks": 1,
+        "model_answer": "20 s each; ½ × 1 × 20² = 200 m each."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the cruise time, the total time and the average speed.",
+        "marks": 1,
+        "model_answer": "1600 m at 20 m/s = 80 s; total 120 s; average 2000/120 = 16.7 m/s."
+      },
+      {
+        "id": "iv",
+        "stem": "What if: the operator buys trains that accelerate and brake at 2.0 m/s². How much time is saved, and why is it small?",
+        "marks": 1,
+        "model_answer": "10 s and 100 m each way; cruise 1800 m in 90 s; total 110 s: 10 s saved. Most of the trip is cruising, so the top speed matters more."
+      }
+    ],
+    "model_answer": "**Approach:** the area under the speed–time graph is the distance.\n\n**(i) Model:** a trapezium whose area is 2000 m.\n\n**(ii)** Speeding up: $t = 20/1 = 20$ s, $s = \\tfrac12\\times1\\times20^2 = 200$ m; braking the same.\n\n**(iii)** Cruise: $2000 - 400 = 1600$ m at 20 m/s = 80 s.\n\n$$\\boxed{T = 120\\ \\text{s},\\quad \\bar v \\approx 16.7\\ \\text{m/s}}$$\n\n**(iv) What if:** at 2.0 m/s², 10 s and 100 m at each end; cruise 1800 m in 90 s; total 110 s. <mark>Only 10 s saved</mark>, because most of the time is spent cruising.\n\n**Check:** area of the trapezium $= \\tfrac12(120 + 80)\\times20 = 2000$ m. ✓\n\n:::tip A complete answer shows\n- the trapezium and its area\n- 20 s and 200 m for each ramp\n- 120 s total, 16.7 m/s average\n- the 10 s saving and why it is small\n:::\n\n**Where people slip:** dividing 2000 m by the top speed, which ignores the ramps.\n\n**Going further:** with stations only 400 m apart, does the faster acceleration matter more or less? Work it out.",
+    "scheme": [
+      {
+        "step": "Trapezium, area 2000 m",
+        "marks": 1
+      },
+      {
+        "step": "Ramps: 20 s, 200 m each",
+        "marks": 1
+      },
+      {
+        "step": "120 s total, 16.7 m/s",
+        "marks": 1
+      },
+      {
+        "step": "What-if: 110 s, 10 s saved",
+        "marks": 1
+      }
+    ],
+    "hint": "Distance is the area under the speed–time graph."
+  },
+  {
+    "id": "fy1-8-q23",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*A delivery drone's position, in metres with $t$ in seconds, is $x = 4t$, $y = 3t$, $z = t^2$.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: find the three velocity components as functions of time.",
+        "marks": 1,
+        "model_answer": "vₓ = 4, v_y = 3, v_z = 2t m/s."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: its speed at t = 2 s.",
+        "marks": 1,
+        "model_answer": "√(16 + 9 + 16) = √41 ≈ 6.40 m/s."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: its acceleration, in size and direction.",
+        "marks": 1,
+        "model_answer": "(0, 0, 2): 2 m/s² straight up, constant."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: describe the path seen from above and from the side. What would change if $z = 5$ m always?",
+        "marks": 1,
+        "model_answer": "From above: a straight line at 5 m/s. From the side: a parabola curving upward. With z constant it moves in a straight line at a steady 5 m/s: zero acceleration."
+      }
+    ],
+    "model_answer": "**Approach:** differentiate each coordinate separately; combine with Pythagoras.\n\n**(i)** $v_x = 4$, $v_y = 3$, $v_z = 2t$ m/s.\n\n**(ii)**\n\n$$v = \\sqrt{4^2 + 3^2 + (2\\times2)^2} = \\sqrt{41}$$\n\n$$\\boxed{v \\approx 6.40\\ \\text{m/s}}$$\n\n**(iii)** $a = (0, 0, 2)$ m/s²: 2 m/s² <u>straight up, constant</u>.\n\n**(iv)** From above, $x$ and $y$ grow in step: a straight line at $\\sqrt{4^2+3^2} = 5$ m/s. From the side the height grows as $t^2$: a parabola. <mark>Each direction moves independently</mark>. With $z$ fixed it is uniform motion, no acceleration.\n\n**Check:** at $t = 0$ the speed is 5 m/s, and it can only grow because $v_z$ grows. ✓\n\n:::tip A complete answer shows\n- components 4, 3, $2t$\n- speed √41 ≈ 6.40 m/s at 2 s\n- acceleration 2 m/s² upwards\n- the two views of the path\n:::\n\n**Where people slip:** adding components (4 + 3 + 4 = 11) instead of using Pythagoras.\n\n**Going further:** how would you write the drone's position if it rose at a steady 2 m/s instead? What shape is the path then?",
+    "scheme": [
+      {
+        "step": "Components 4, 3, 2t",
+        "marks": 1
+      },
+      {
+        "step": "Speed ≈ 6.40 m/s",
+        "marks": 1
+      },
+      {
+        "step": "Acceleration 2 m/s² up",
+        "marks": 1
+      },
+      {
+        "step": "Path: line from above, parabola from the side",
+        "marks": 1
+      }
+    ],
+    "hint": "Treat $x$, $y$ and $z$ as three separate one-dimensional motions."
+  },
+  {
+    "id": "fy1-8-q24",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "*An astronaut who can jump straight up with a take-off speed of 3.0 m/s on Earth tries the same jump on the Moon ($g_\\text{Moon} = 1.62$ m/s²).*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: which equation gives the height for a given take-off speed, and why does the jumper's mass not appear?",
+        "marks": 1,
+        "model_answer": "h = u²/2g from v² = u² + 2as with v = 0; kinematics only needs the acceleration, which is g for any mass."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: the height on Earth and on the Moon.",
+        "marks": 1,
+        "model_answer": "Earth 9/19.6 = 0.46 m; Moon 9/3.24 = 2.78 m."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the time in the air in each case.",
+        "marks": 1,
+        "model_answer": "2u/g: Earth 0.61 s; Moon 3.7 s."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: both ratios equal what? Would a bulky spacesuit change the take-off speed?",
+        "marks": 1,
+        "model_answer": "Both are 9.8/1.62 ≈ 6. The suit's extra mass and stiffness lower the take-off speed, so real Moon jumps were lower."
+      }
+    ],
+    "model_answer": "**Approach:** uniform deceleration $g$; $h = u^2/2g$ and $t = 2u/g$.\n\n**(i) Model:** at the top $v = 0$, so $h = u^2/2g$. The acceleration of free fall is the same for every mass.\n\n**(ii)**\n\n$$h_E = \\frac{3.0^2}{2\\times9.8} = 0.46\\ \\text{m}$$\n\n$$h_M = \\frac{3.0^2}{2\\times1.62} = 2.78\\ \\text{m}$$\n\n**(iii)**\n\n$$\\boxed{t_E = 0.61\\ \\text{s},\\quad t_M = 3.7\\ \\text{s}}$$\n\n**(iv)** Both ratios are $g_E/g_M \\approx 6$: <mark>height and hang time both scale as $1/g$</mark>. A suit adds mass and stiffness, so the legs give a lower take-off speed; real Moon hops were lower than this.\n\n**Check:** $h = \\tfrac12 u\\,t_\\text{up}$: Earth $\\tfrac12\\times3\\times0.306 = 0.46$ m. ✓\n\n:::tip A complete answer shows\n- $h = u^2/2g$, mass-free\n- 0.46 m and 2.78 m\n- 0.61 s and 3.7 s\n- the factor of 6\n:::\n\n**Where people slip:** thinking a lighter weight means a bigger take-off speed; the legs' push is limited by the same muscles either way.\n\n**Going further:** on a planet with $g = 25$ m/s², how high would the same jump go, and what would happen to the jumper's knees on landing?",
+    "scheme": [
+      {
+        "step": "h = u²/2g, independent of mass",
+        "marks": 1
+      },
+      {
+        "step": "Heights 0.46 m and 2.78 m",
+        "marks": 1
+      },
+      {
+        "step": "Times 0.61 s and 3.7 s",
+        "marks": 1
+      },
+      {
+        "step": "Factor ≈ 6 and the suit",
+        "marks": 1
+      }
+    ],
+    "hint": "At the top of the jump the speed is zero."
+  }
+]

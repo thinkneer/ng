@@ -1360,6 +1360,27 @@
    ]
   },
   {
+   "id": "infinitesimal",
+   "word": "infinitesimal",
+   "kind": "term",
+   "pos": "adjective, noun",
+   "say": "in-fin-i-TES-i-mul",
+   "short": "smaller than any size you can name, but with definite ratios",
+   "senses": [
+    {
+     "meaning": "A quantity imagined as smaller than any size you name; calculus uses the ratio of two such quantities, like ds/dt, which stays definite even as both shrink.",
+     "example": "Over an infinitesimal time dt the stone moves an infinitesimal distance ds = v dt.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "derivative"
+   ]
+  },
+  {
    "id": "inflation",
    "word": "inflation",
    "kind": "term",
@@ -1454,6 +1475,28 @@
       "9"
      ]
     }
+   ]
+  },
+  {
+   "id": "initial-conditions",
+   "word": "initial conditions",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-NISH-ul kun-DISH-unz",
+   "short": "where a body is and how fast it moves at the starting moment",
+   "senses": [
+    {
+     "meaning": "The position and velocity of a body at one chosen moment; together with the force law they fix its whole later motion.",
+     "example": "Released at 3 cm from rest or pushed at 0.4 m/s: different initial conditions give different swings on the same spring.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "determinism",
+    "differential-equation"
    ]
   },
   {
@@ -1631,6 +1674,28 @@
    ]
   },
   {
+   "id": "instantaneous-speed",
+   "word": "instantaneous speed",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-stun-TAY-nee-us SPEED",
+   "short": "the speed at one instant: the limit of averages over shrinking times",
+   "senses": [
+    {
+     "meaning": "The speed at a single moment, defined as the limit of the average speed over shorter and shorter intervals around that moment; it is what a speedometer shows.",
+     "example": "Two seconds after release a dropped stone's instantaneous speed is 19.6 m/s.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "average-speed",
+    "derivative"
+   ]
+  },
+  {
    "id": "instantaneous-velocity",
    "word": "instantaneous velocity",
    "kind": "term",
@@ -1733,6 +1798,29 @@
     }
    ],
    "tip": "Fractions such as ½ are not integers."
+  },
+  {
+   "id": "integral",
+   "word": "integral",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-ti-grul",
+   "short": "the sum of many thin pieces, like the area under a graph",
+   "senses": [
+    {
+     "meaning": "The limit of a sum of many thin pieces, such as speed × a tiny time, as the pieces get thinner without end; on a graph, the area under the curve. It undoes the derivative.",
+     "example": "The integral of speed over time gives the distance travelled.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "derivative",
+    "area-under-the-curve",
+    "calculus"
+   ]
   },
   {
    "id": "intensity",

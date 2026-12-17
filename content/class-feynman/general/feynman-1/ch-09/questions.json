@@ -1,0 +1,713 @@
+[
+  {
+    "id": "fy1-9-q01",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A 0.5 kg ball's momentum rises from 2 kg m/s to 8 kg m/s in 0.3 s. What is the average force on it?",
+    "options": [
+      "6 N",
+      "10 N",
+      "20 N",
+      "3.3 N"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $F = \\Delta p/\\Delta t = (8 - 2)/0.3 = 20$ N. The mass is not needed once the momenta are given."
+  },
+  {
+    "id": "fy1-9-q02",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A stone whirled on a string moves in a circle at a steady speed. Which statement is true?",
+    "options": [
+      "Its velocity is constant, so no force acts",
+      "Its speed is constant, so its acceleration is zero",
+      "Its velocity keeps changing, so a force acts on it",
+      "The force on it points along its motion"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** The direction changes, so the velocity changes, so by $F = dp/dt$ a force must act: the string's pull, towards the centre, at right angles to the motion."
+  },
+  {
+    "id": "fy1-9-q03",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A ball is hit at 10 m/s, 30° above the horizontal. Its vertical velocity component is",
+    "options": [
+      "8.7 m/s",
+      "5.0 m/s",
+      "10 m/s",
+      "3.0 m/s"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $v_y = v\\sin30° = 10\\times0.5 = 5.0$ m/s; the horizontal component is $10\\cos30° = 8.7$ m/s."
+  },
+  {
+    "id": "fy1-9-q04",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A 2 kg mass hangs on a spring of stiffness 50 N/m. Its period of oscillation is about",
+    "options": [
+      "0.20 s",
+      "0.63 s",
+      "1.26 s",
+      "6.28 s"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $T = 2\\pi\\sqrt{m/k} = 2\\pi\\sqrt{2/50} = 2\\pi\\times0.2 = 1.26$ s."
+  },
+  {
+    "id": "fy1-9-q05",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** A ball rolled off a table and a ball dropped from the same height at the same moment hit the floor together.<br>**Reason (R):** Newton's law holds separately for each direction, and gravity acts only vertically.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A. The vertical motion of each ball is the same free fall from rest; the rolled ball's horizontal speed does not affect it."
+  },
+  {
+    "id": "fy1-9-q06",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "**Assertion (A):** Taken entirely by itself, $F = ma$ predicts nothing about how a body will move.<br>**Reason (R):** To predict a motion we also need a law that tells us the force from the situation, such as Hooke's law or the law of gravitation.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Both true, and R explains A. If force were simply defined as $ma$, any motion would fit; a separate force law makes $F = ma$ a testable prediction."
+  },
+  {
+    "id": "fy1-9-q07",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A 10-tonne lorry and a 1-tonne car both move at 20 m/s and both brakes give 50 kN of stopping force. How long does each take to stop? Explain the difference using momentum.",
+    "model_answer": "**Approach:** $F\\,\\Delta t = \\Delta p$; same force, different momentum.\n\nLorry: $p = 10\\,000\\times20 = 2.0\\times10^5$ kg m/s, so $\\Delta t = 2.0\\times10^5/5.0\\times10^4 = 4.0$ s.\n\nCar: $p = 1000\\times20 = 2.0\\times10^4$ kg m/s, so $\\Delta t = 0.40$ s.\n\n$$\\boxed{4.0\\ \\text{s and}\\ 0.40\\ \\text{s}}$$\n\nThe lorry carries <mark>ten times the momentum</mark>, and the same force removes momentum at the same rate, so it takes ten times as long.\n\n**Check:** decelerations 5 m/s² and 50 m/s²: $20/5 = 4$ s, $20/50 = 0.4$ s. ✓\n\n:::tip A complete answer shows\n- both momenta\n- $\\Delta t = \\Delta p/F$ for each\n:::\n\n**Where people slip:** saying the heavier lorry stops faster because it \"presses harder\" on the road; the braking force is what is given.",
+    "scheme": [
+      {
+        "step": "Momenta 2.0 × 10⁵ and 2.0 × 10⁴ kg m/s",
+        "marks": 1
+      },
+      {
+        "step": "Times 4.0 s and 0.40 s from Δt = Δp/F",
+        "marks": 1
+      }
+    ],
+    "hint": "Force is the rate at which momentum is taken away."
+  },
+  {
+    "id": "fy1-9-q08",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "By what fraction does the mass of a jet airliner grow when it flies at 300 m/s? Use $m = m_0/\\sqrt{1 - v^2/c^2} \\approx m_0(1 + \\tfrac12v^2/c^2)$ for small $v/c$, and say what this means for using $F = ma$ in engineering.",
+    "model_answer": "**Approach:** small-speed form of the relativistic mass.\n\n$$\\frac{v}{c} = \\frac{300}{3\\times10^8} = 10^{-6}$$\n\n$$\\frac{\\Delta m}{m_0} \\approx \\tfrac12\\left(10^{-6}\\right)^2 = 5\\times10^{-13}$$\n\n$$\\boxed{\\text{about 5 parts in }10^{13}}$$\n\nFar below any engineering measurement: <mark>treating mass as fixed and using $F = ma$ is perfectly safe</mark> for aircraft, cars and rockets.\n\n**Check:** for a 300-tonne jet that is $1.5\\times10^{-7}$ kg, a fraction of a milligram.\n\n:::tip A complete answer shows\n- $v/c = 10^{-6}$\n- fractional growth $5\\times10^{-13}$\n:::\n\n**Where people slip:** forgetting to square $v/c$.",
+    "scheme": [
+      {
+        "step": "v/c = 10⁻⁶",
+        "marks": 1
+      },
+      {
+        "step": "Δm/m ≈ ½(v/c)² = 5 × 10⁻¹³; F = ma safe",
+        "marks": 1
+      }
+    ],
+    "hint": "The growth depends on $(v/c)^2$."
+  },
+  {
+    "id": "fy1-9-q09",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A rope pulls a box along the floor with a 50 N force, aimed up at an angle whose tangent is 3/4 (about 37°). Find the force's horizontal and vertical components and say what each does.",
+    "model_answer": "**Approach:** a 3-4-5 triangle: $\\cos\\theta = 4/5$, $\\sin\\theta = 3/5$.\n\n$$F_x = 50\\times\\tfrac45 = 40\\ \\text{N}$$\n\n$$F_y = 50\\times\\tfrac35 = 30\\ \\text{N}$$\n\n$$\\boxed{F_x = 40\\ \\text{N},\\ F_y = 30\\ \\text{N}}$$\n\nThe <u>horizontal part</u> drags the box along; the <u>vertical part</u> partly lifts it, easing its weight on the floor (and so the friction).\n\n**Check:** $\\sqrt{40^2+30^2} = 50$ N. ✓\n\n:::tip A complete answer shows\n- 40 N and 30 N\n- what each component does\n:::\n\n**Where people slip:** using sin for the horizontal part.",
+    "scheme": [
+      {
+        "step": "Fx = 40 N, Fy = 30 N",
+        "marks": 1
+      },
+      {
+        "step": "Horizontal pulls along, vertical lifts",
+        "marks": 1
+      }
+    ],
+    "hint": "If the tangent is 3/4, the sides of the triangle are 3, 4 and 5."
+  },
+  {
+    "id": "fy1-9-q10",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "In the step-by-step method, the position is moved using the velocity at the middle of the step, not at its start. Explain why this is so much more accurate.",
+    "model_answer": "**Approach:** the distance gone in a step is the area under the velocity graph over that step (Lecture 8).\n\nThe start-of-step velocity is the value at one end of the step, so it misjudges the whole step's average: too small if the body is speeding up, too large if slowing. The errors all lean the same way and pile up. The <u>midpoint value</u> is very nearly the average over the step (exactly, if the velocity changes steadily), so <mark>the area, and so the distance, comes out almost right</mark>.\n\n**Check:** with $\\epsilon = 0.2$ the midpoint method follows $\\cos t$ to two decimals; the start-of-step method makes the spring's swing grow by over 80 % in one period.\n\n:::tip A complete answer shows\n- distance = area under v over the step\n- midpoint ≈ average, start value is not\n:::\n\n**Where people slip:** thinking a smaller step is the only fix; it helps, but costs many more steps.",
+    "scheme": [
+      {
+        "step": "Distance in a step = average velocity × ε (an area)",
+        "marks": 1
+      },
+      {
+        "step": "Midpoint ≈ average; start value biased, errors pile up",
+        "marks": 1
+      }
+    ],
+    "hint": "Recall the midpoint strips under the speed graph in Lecture 8."
+  },
+  {
+    "id": "fy1-9-q11",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "A 0.5 kg mass on a spring of stiffness 200 N/m is pulled 4.0 cm from its natural length and let go. Find (i) its largest acceleration, (ii) its period, (iii) its largest speed.",
+    "model_answer": "**Approach:** Hooke's law and $F = ma$; $x = A\\cos\\omega t$.\n\n(i) Largest force at the largest stretch:\n\n$$a_\\text{max} = \\frac{kA}{m} = \\frac{200\\times0.04}{0.5} = 16\\ \\text{m/s}^2$$\n\n(ii)\n\n$$\\omega = \\sqrt{k/m} = 20\\ \\text{s}^{-1}$$\n\n$$T = \\frac{2\\pi}{\\omega} = 0.314\\ \\text{s}$$\n\n(iii) Differentiating $A\\cos\\omega t$ gives speeds up to $A\\omega$:\n\n$$\\boxed{v_\\text{max} = 0.04\\times20 = 0.80\\ \\text{m/s}}$$\n\n**Check:** $a_\\text{max} = \\omega^2A = 400\\times0.04 = 16$ m/s². ✓\n\n:::tip A complete answer shows\n- $a_\\text{max} = kA/m = 16$ m/s²\n- $T = 0.314$ s\n- $v_\\text{max} = A\\omega = 0.80$ m/s\n:::\n\n**Where people slip:** leaving $A$ in centimetres.",
+    "scheme": [
+      {
+        "step": "a_max = kA/m = 16 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "ω = 20 s⁻¹, T = 0.314 s",
+        "marks": 1
+      },
+      {
+        "step": "v_max = Aω = 0.80 m/s",
+        "marks": 1
+      }
+    ],
+    "hint": "The force is largest where the stretch is largest."
+  },
+  {
+    "id": "fy1-9-q12",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Spot the flaw: \"A puck slides across ice at a steady 5 m/s. Since it keeps moving, there must be a force pushing it forward; $F = ma$ says force causes motion.\"",
+    "model_answer": "**Approach:** Newton's second law links force to *change* of motion.\n\nThe puck's velocity is constant, so its acceleration is zero and, by $F = ma$, the <u>net force is zero</u>. No forward push is needed: by inertia, <mark>a body keeps moving unless a force changes its motion</mark>. The flaw is the old idea that motion needs a cause.\n\nWhat forces do act? Weight down and the ice pushing up, which cancel, and a tiny friction backwards, which slowly reduces the speed. If friction were zero it would slide for ever.\n\n**Check:** a puck on rough concrete stops quickly: a backward force changes its motion, as the law says.\n\n:::tip A complete answer shows\n- constant velocity ⇒ zero net force\n- inertia: motion needs no cause\n- the real forces and why they cancel\n:::\n\n**Where people slip:** inventing a forward \"force of motion\" that the hand gave the puck and it carries along.",
+    "scheme": [
+      {
+        "step": "Constant velocity ⇒ a = 0 ⇒ net force zero",
+        "marks": 1
+      },
+      {
+        "step": "Inertia: force changes motion, does not sustain it",
+        "marks": 1
+      },
+      {
+        "step": "Real forces named: weight, support, small friction",
+        "marks": 1
+      }
+    ],
+    "hint": "Does $F = ma$ link force to velocity or to acceleration?"
+  },
+  {
+    "id": "fy1-9-q13",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A mass on a spring with $k/m = 1$ s⁻² starts at $x = 1$ m at rest. Do two steps by hand of the half-step method with $\\epsilon = 0.5$ s, and compare with the exact $\\cos t$. What does the comparison suggest about step size?",
+    "model_answer": "**Approach:** $a = -x$; first half step, then alternate move and update.\n\nHalf step: $v_{1/2} = 0 + 0.25\\times(-1) = -0.25$.\n\nStep 1: $x = 1 + 0.5\\times(-0.25) = 0.875$ (exact $\\cos0.5 = 0.878$). New $a = -0.875$; $v_{3/2} = -0.25 + 0.5\\times(-0.875) = -0.6875$.\n\nStep 2: $x = 0.875 + 0.5\\times(-0.6875) = 0.531$ (exact $\\cos1 = 0.540$).\n\n$$\\boxed{x(0.5) = 0.875,\\ x(1.0) = 0.531}$$\n\nEven with steps as large as 0.5 s the error is under 0.01 m; <mark>halving the step cuts the error about four times</mark> for this method, so a modest step goes a long way.\n\n**Check:** with $\\epsilon = 0.2$ the notes' table gives 0.539 at $t = 1.0$, closer still.\n\n:::tip A complete answer shows\n- the first half step $v = -0.25$\n- positions 0.875 and 0.531\n- comparison with 0.878 and 0.540\n:::\n\n**Where people slip:** using a whole step $\\epsilon a$ for the very first velocity update.",
+    "scheme": [
+      {
+        "step": "First half step v = −0.25",
+        "marks": 1
+      },
+      {
+        "step": "x = 0.875 then 0.531",
+        "marks": 1
+      },
+      {
+        "step": "Comparison with cos t; step-size comment",
+        "marks": 1
+      }
+    ],
+    "hint": "The first velocity update uses only half a step."
+  },
+  {
+    "id": "fy1-9-q14",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "In units with $GM = 1$, a planet is at $x = 1$, $y = 0$. (i) Explain why its acceleration components are $-x/r^3$ and $-y/r^3$. (ii) Show that a speed of 1 would keep it on a circle. (iii) It actually moves at 0.8. What happens next, and why is its starting point the farthest it ever gets?",
+    "model_answer": "**Approach:** inverse-square pull aimed at the Sun; compare with the centripetal acceleration needed.\n\n(i) The pull has size $1/r^2$ and points from the planet to the Sun, along $(-x/r, -y/r)$. Multiplying: $a_x = -x/r^3$, $a_y = -y/r^3$.\n\n(ii) A circle of radius 1 needs $v^2/r = 1/r^2$, so $v = 1$.\n\n(iii) At $v = 0.8$ the turn needs only $0.64$ but gravity supplies 1: <mark>the pull bends the path more than a circle</mark>, so the planet falls inward, speeding up. Its velocity at the start is at right angles to the line to the Sun and it moves inward from there, so $r = 1$ is its largest distance.\n\n**Check:** energy $\\tfrac12(0.8)^2 - 1 = -0.68 < 0$: a bound, elliptical orbit. ✓\n\n:::tip A complete answer shows\n- components of a pull of size $1/r^2$\n- circular speed 1\n- too slow ⇒ falls inward; start is the farthest point\n:::\n\n**Where people slip:** writing $-x/r^2$, which gives the pull the wrong size.",
+    "scheme": [
+      {
+        "step": "Components −x/r³, −y/r³ from 1/r² along the line to the Sun",
+        "marks": 1
+      },
+      {
+        "step": "Circular speed 1",
+        "marks": 1
+      },
+      {
+        "step": "At 0.8 it falls inward; start is the farthest point",
+        "marks": 1
+      }
+    ],
+    "hint": "Compare the pull 1/r² with the $v^2/r$ needed for a circle."
+  },
+  {
+    "id": "fy1-9-q15",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "(a) A ball is thrown at speed $u$ at angle $\\theta$ with no air. Using Newton's law in components, find its time of flight and range on level ground. (b) Show the range is largest at 45° and equal for angles $\\theta$ and $90° - \\theta$. (c) For $u = 20$ m/s, find the range at 45° and at 30°.",
+    "model_answer": "**Approach:** $F_x = 0$ and $F_y = -mg$ give two independent motions.\n\n**(a)** Up: $y = ut\\sin\\theta - \\tfrac12gt^2 = 0$ again at\n\n$$t_f = \\frac{2u\\sin\\theta}{g}$$\n\nAcross, steady $u\\cos\\theta$:\n\n$$R = u\\cos\\theta\\cdot\\frac{2u\\sin\\theta}{g} = \\frac{u^2\\sin2\\theta}{g}$$\n\n**(b)** $\\sin2\\theta$ is largest, 1, at $2\\theta = 90°$, so $\\theta = 45°$. Since $\\sin(180° - 2\\theta) = \\sin2\\theta$, angles $\\theta$ and $90° - \\theta$ give the same range.\n\n**(c)**\n\n$$R_{45} = \\frac{400}{9.8},\\quad R_{30} = \\frac{400\\sin60°}{9.8}$$\n\n$$\\boxed{R_{45} = 40.8\\ \\text{m},\\ R_{30} = 35.3\\ \\text{m}}$$\n\n**Check:** $R$ in m: (m/s)² ÷ m/s². ✓ At $\\theta = 0$ or 90°, $R = 0$. ✓\n\n:::tip A complete answer shows\n- the two separate motions\n- $t_f$ and $R = u^2\\sin2\\theta/g$\n- 45° maximum and the complementary pair\n- 40.8 m and 35.3 m\n:::\n\n**Where people slip:** using the full $u$ for the horizontal speed.\n\n**Going further:** real balls meet air drag. Should a long throw then be launched above or below 45°? Reason it out.",
+    "scheme": [
+      {
+        "step": "Separate x and y motions",
+        "marks": 1
+      },
+      {
+        "step": "t_f = 2u sinθ/g",
+        "marks": 1
+      },
+      {
+        "step": "R = u² sin2θ/g",
+        "marks": 1
+      },
+      {
+        "step": "Max at 45°; θ and 90° − θ equal",
+        "marks": 1
+      },
+      {
+        "step": "40.8 m and 35.3 m",
+        "marks": 1
+      }
+    ],
+    "hint": "Find the flight time from the vertical motion alone.",
+    "topic": "First principles: the range of a throw"
+  },
+  {
+    "id": "fy1-9-q16",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A raindrop of radius 2 mm (mass $3.35\\times10^{-5}$ kg) feels air drag $F = bv^2$ with $b = 4.05\\times10^{-6}$ kg/m. (a) Find its terminal speed. (b) Its acceleration is $a = g(1 - v^2/v_t^2)$. Starting from rest, step forward with $\\epsilon = 0.25$ s for four steps (use the speed at the start of each step for the drag; this is rough but shows the trend). (c) Explain why the speed approaches but never passes $v_t$. (d) A drop of twice the radius has 8 times the mass and 4 times the drag constant. Find its terminal speed.",
+    "model_answer": "**Approach:** net force $mg - bv^2$; terminal speed where it vanishes.\n\n**(a)**\n\n$$v_t = \\sqrt{\\frac{mg}{b}} = \\sqrt{\\frac{3.35\\times10^{-5}\\times9.8}{4.05\\times10^{-6}}}$$\n\n$$v_t = 9.0\\ \\text{m/s}$$\n\n**(b)** With $a = 9.8(1 - v^2/81)$:\n\n| $t$ (s) | $a$ (m/s²) | $v$ after the step (m/s) |\n|---|---|---|\n| 0 → 0.25 | 9.80 | 2.45 |\n| 0.25 → 0.5 | 9.07 | 4.72 |\n| 0.5 → 0.75 | 7.11 | 6.50 |\n| 0.75 → 1.0 | 4.70 | 7.67 |\n\n**(c)** As $v$ nears $v_t$, the drag nearly cancels the weight, so the acceleration shrinks towards zero: each step adds less. If $v$ ever exceeded $v_t$, the drag would be larger than the weight and slow it back down. <mark>$v_t$ is a stable balance</mark>.\n\n**(d)** $v_t \\propto \\sqrt{m/b}$, so $\\sqrt{8/4} = \\sqrt2$ times larger:\n\n$$\\boxed{v_t \\approx 12.7\\ \\text{m/s}}$$\n\n**Check:** the drop reaches 85 % of $v_t$ in about 1 s, having fallen only a few metres: from a cloud, raindrops land at terminal speed. ✓\n\n:::tip A complete answer shows\n- $v_t = \\sqrt{mg/b} = 9.0$ m/s\n- four steps, speeds 2.45, 4.72, 6.50, 7.67 m/s\n- why $v_t$ is approached, not passed\n- $\\sqrt2$ scaling to 12.7 m/s\n:::\n\n**Where people slip:** setting drag equal to weight at the start, when $v = 0$ and there is no drag yet.\n\n**Going further:** a skydiver has a terminal speed of about 55 m/s. Roughly how far must they fall to get close to it?",
+    "scheme": [
+      {
+        "step": "v_t = √(mg/b) = 9.0 m/s",
+        "marks": 1
+      },
+      {
+        "step": "Step table correct",
+        "marks": 1
+      },
+      {
+        "step": "Approach without overshoot explained",
+        "marks": 1
+      },
+      {
+        "step": "Scaling v_t ∝ √(m/b)",
+        "marks": 1
+      },
+      {
+        "step": "Larger drop ≈ 12.7 m/s",
+        "marks": 1
+      }
+    ],
+    "hint": "At terminal speed the drag exactly balances the weight.",
+    "topic": "First principles: terminal speed of rain"
+  },
+  {
+    "id": "fy1-9-q17",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "A mass on a spring with $\\omega = \\sqrt{k/m} = 10$ s⁻¹ is at $x_0 = 0.03$ m moving at $v_0 = +0.4$ m/s at $t = 0$. (a) Show that the motion $x = A\\cos(\\omega t + \\phi)$ fits any initial conditions, and find $A$ and $\\phi$. (b) Find the largest speed. (c) Explain in what sense \"the present fixes the future\" here, and what extra information a different spring problem would need.",
+    "model_answer": "**Approach:** two initial conditions fix the two constants $A$ and $\\phi$.\n\n**(a)** $x = A\\cos(\\omega t+\\phi)$ has $a = -\\omega^2x$, which is the spring law for any $A$, $\\phi$. At $t = 0$:\n\n$$A\\cos\\phi = 0.03,\\quad -A\\omega\\sin\\phi = 0.4$$\n\n$$A\\sin\\phi = -0.04$$\n\n$$A = \\sqrt{0.03^2 + 0.04^2} = 0.05\\ \\text{m}$$\n\nwith $\\cos\\phi = 0.6$, $\\sin\\phi = -0.8$ ($\\phi \\approx -53°$).\n\n**(b)**\n\n$$\\boxed{v_\\text{max} = A\\omega = 0.50\\ \\text{m/s}}$$\n\n**(c)** The force law fixes the *family* of motions; the <mark>position and velocity at one instant pick exactly one member</mark>, so every later position follows. A different system (a planet, a pendulum) needs its own force law, but still just two numbers per direction at one moment.\n\n**Check:** energy per unit mass: $\\tfrac12(0.4)^2 + \\tfrac12(100)(0.03)^2 = 0.08 + 0.045 = 0.125 = \\tfrac12(0.5)^2$. ✓\n\n:::tip A complete answer shows\n- why $A\\cos(\\omega t+\\phi)$ fits\n- $A = 0.05$ m, $\\phi$ from $\\cos\\phi = 0.6$, $\\sin\\phi = -0.8$\n- $v_\\text{max} = 0.5$ m/s\n- two initial numbers fix the future\n:::\n\n**Where people slip:** setting $A = x_0$, forgetting the mass is already moving.\n\n**Going further:** if you knew only $x_0$, not $v_0$, how many different futures are possible?",
+    "scheme": [
+      {
+        "step": "A cos(ωt + φ) satisfies a = −ω²x",
+        "marks": 1
+      },
+      {
+        "step": "Initial conditions give two equations",
+        "marks": 1
+      },
+      {
+        "step": "A = 0.05 m and φ",
+        "marks": 1
+      },
+      {
+        "step": "v_max = 0.50 m/s",
+        "marks": 1
+      },
+      {
+        "step": "Present fixes future: two numbers pick one motion",
+        "marks": 1
+      }
+    ],
+    "hint": "Write $x(0)$ and $v(0)$ from the formula and match them.",
+    "topic": "First principles: initial conditions fix the swing"
+  },
+  {
+    "id": "fy1-9-q18",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "Two ways to step a spring ($k/m = 1$, start $x = 1$, $v = 0$): the naive method $x_{n+1} = x_n + \\epsilon v_n$, $v_{n+1} = v_n - \\epsilon x_n$, and the half-step method. (a) For the naive method, show that $x^2 + v^2$ is multiplied by exactly $1 + \\epsilon^2$ every step. (b) Why should $x^2 + v^2$ stay constant for the real spring? (c) With $\\epsilon = 0.2$, one period is about 31 steps. By what factor has the naive swing's size grown? (d) The half-step method gives $x = 0.997$ after the same 31 steps (exact $\\cos6.2 = 0.997$). What lesson does this hold for computing motion?",
+    "model_answer": "**Approach:** track the quantity that energy conservation says must not change.\n\n**(a)**\n\n$$\\begin{aligned}&(x + \\epsilon v)^2 + (v - \\epsilon x)^2 \\\\ &= x^2 + v^2 + \\epsilon^2(x^2 + v^2)\\end{aligned}$$\n\n$$= (1 + \\epsilon^2)(x^2 + v^2)$$\n\nThe cross terms $2\\epsilon xv$ cancel.\n\n**(b)** With $k/m = 1$, $\\tfrac12v^2 + \\tfrac12x^2$ is the energy per unit mass, kinetic plus spring. It is conserved, so $x^2 + v^2$ should stay 1.\n\n**(c)** The size $\\sqrt{x^2+v^2}$ grows by $\\sqrt{1.04}$ each step:\n\n$$\\boxed{(1.04)^{31/2} \\approx 1.84}$$\n\n**(d)** A method that looks reasonable step by step can <mark>steadily break a conservation law</mark> and create energy from nothing. The half-step method keeps the energy nearly fixed, so its errors do not pile up. Good numerical methods respect the physics, not just the arithmetic.\n\n**Check:** our own run of the naive method with $\\epsilon = 0.2$ gives $\\sqrt{x^2+v^2} = 1.837$ after 31 steps. ✓\n\n:::tip A complete answer shows\n- the factor $1 + \\epsilon^2$ with the cancelled cross terms\n- why $x^2 + v^2$ is energy\n- growth ≈ 1.84\n- the lesson about conservation\n:::\n\n**Where people slip:** blaming the step size alone; the half-step method with the same step is fine.\n\n**Going further:** for a planet, what would the naive method's energy gain do to the orbit over many turns?",
+    "scheme": [
+      {
+        "step": "Expansion gives (1 + ε²)(x² + v²)",
+        "marks": 1
+      },
+      {
+        "step": "x² + v² is twice the energy per mass: should be constant",
+        "marks": 1
+      },
+      {
+        "step": "Growth (1.04)^15.5 ≈ 1.84",
+        "marks": 1
+      },
+      {
+        "step": "Half-step keeps energy; errors don't pile up",
+        "marks": 1
+      },
+      {
+        "step": "Lesson: methods must respect conservation",
+        "marks": 1
+      }
+    ],
+    "hint": "Square and add the two update rules.",
+    "topic": "First principles: why the half step matters"
+  },
+  {
+    "id": "fy1-9-q19",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "The planet of 9-7 ($GM = 1$) starts at $r = 1$ moving at right angles to the Sun–planet line at speed 0.8. (a) Using conservation of energy, $\\tfrac12v^2 - 1/r$, and Kepler's equal areas, which for the closest and farthest points says $r v$ is the same, find the closest distance and the speed there. (b) For an ellipse, energy $= -1/(2a)$. Find $a$ and the period $T = 2\\pi a^{3/2}$. (c) Compare with the step-by-step results: closest 0.48 at $t = 2.0$, back at the start at about $t = 4.0$.",
+    "model_answer": "**Approach:** two conservation laws give two equations for $r_p$ and $v_p$.\n\n**(a)** Energy $E = \\tfrac12(0.8)^2 - 1 = -0.68$. Equal areas: $r_pv_p = 1\\times0.8$.\n\n$$\\frac{0.32}{r_p^2} - \\frac{1}{r_p} = -0.68$$\n\n$$0.68r_p^2 - r_p + 0.32 = 0$$\n\n$$r_p = \\frac{1 \\pm \\sqrt{1 - 0.8704}}{1.36} = \\frac{1 \\pm 0.36}{1.36}$$\n\nThe root 1 is the starting (farthest) point; the other is\n\n$$\\boxed{r_p = 0.471,\\quad v_p = 0.8/0.471 = 1.70}$$\n\n**(b)** $a = 1/(2\\times0.68) = 0.735$ (check: $(1 + 0.471)/2 = 0.735$ ✓) and $T = 2\\pi(0.735)^{1.5} = 3.96$.\n\n**(c)** The steps gave 0.48 and about 4.0: agreement to about 2 %. The perihelion comes at half the period, <mark>$3.96/2 = 1.98 \\approx 2.0$</mark>. ✓\n\n:::tip A complete answer shows\n- $E = -0.68$ and $r_pv_p = 0.8$\n- the quadratic with roots 1 and 0.471\n- $a = 0.735$, $T = 3.96$\n- the comparison with the steps\n:::\n\n**Where people slip:** dropping the root 1 without noticing it is the farthest point, a check on the algebra.\n\n**Going further:** what starting speed at $r = 1$ would let the planet escape completely? (Energy zero.)",
+    "scheme": [
+      {
+        "step": "Energy −0.68 and rv constant",
+        "marks": 1
+      },
+      {
+        "step": "Quadratic set up",
+        "marks": 1
+      },
+      {
+        "step": "r_p = 0.471, v_p = 1.70",
+        "marks": 1
+      },
+      {
+        "step": "a = 0.735, T = 3.96",
+        "marks": 1
+      },
+      {
+        "step": "Comparison with steps",
+        "marks": 1
+      }
+    ],
+    "hint": "At the closest and farthest points the velocity is at right angles to the line to the Sun.",
+    "topic": "First principles: checking an orbit by conservation"
+  },
+  {
+    "id": "fy1-9-q20",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "Estimate-style",
+    "stem": "A 70 kg sprinter goes from rest to 10 m/s in about 2 s. (a) Estimate the average forward force on the sprinter, and compare it with their weight. (b) Where does this forward force come from? (c) What does it tell you about the friction needed between shoe and track? (d) On ice with a friction limit of 0.1 × weight, how long would the same speed take?",
+    "model_answer": "**Approach:** $F = \\Delta p/\\Delta t$, then ask what outside body supplies it.\n\n**(a)**\n\n$$F = \\frac{70\\times10}{2} = 350\\ \\text{N}$$\n\nabout half the weight, $70\\times9.8 = 686$ N.\n\n**(b)** Only an <u>outside</u> force can change the body's momentum. The legs push the ground backwards; by the third law <mark>the ground pushes the sprinter forwards</mark>, through friction at the shoe.\n\n**(c)** Friction must reach at least $350/686 \\approx 0.5$ of the weight: spikes on a dry track easily manage that.\n\n**(d)** Maximum force $0.1\\times686 = 69$ N, so $a \\le 0.98$ m/s²:\n\n$$\\boxed{t \\ge \\frac{10}{0.98} \\approx 10\\ \\text{s}}$$\n\n**Check:** 350 N for 2 s is an impulse of 700 kg m/s, which is $70\\times10$. ✓\n\n:::tip A complete answer shows\n- 350 N, about half the weight\n- the ground's push via the third law\n- friction ratio ≈ 0.5\n- about 10 s on ice\n:::\n\n**Where people slip:** saying the muscles push the sprinter forward; internal forces cannot change the body's total momentum.\n\n**Going further:** a car's engine is also an internal force. What, then, actually pushes a car forward?",
+    "scheme": [
+      {
+        "step": "F ≈ 350 N",
+        "marks": 1
+      },
+      {
+        "step": "About half the weight",
+        "marks": 1
+      },
+      {
+        "step": "Ground pushes forward (third law, friction)",
+        "marks": 1
+      },
+      {
+        "step": "Friction ratio ≈ 0.5",
+        "marks": 1
+      },
+      {
+        "step": "Ice: about 10 s",
+        "marks": 1
+      }
+    ],
+    "hint": "Momentum gained divided by time; then ask which outside body supplies the push."
+  },
+  {
+    "id": "fy1-9-q21",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*A 60 kg student stands on a bathroom scale in a lift. The scale reads the force it pushes up with.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write Newton's law for the student, with the scale's push N and the weight mg.",
+        "marks": 1,
+        "model_answer": "N − mg = ma (up positive), so N = m(g + a)."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what are we taking as fixed, and is the lift's speed relevant?",
+        "marks": 1,
+        "model_answer": "The student moves with the lift; g = 9.8 m/s²; only the acceleration matters, not the speed."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the reading when the lift accelerates up at 1.5 m/s² and when it accelerates down at 1.5 m/s².",
+        "marks": 1,
+        "model_answer": "Up: 60 × 11.3 = 678 N; down: 60 × 8.3 = 498 N."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: the cable breaks and the lift falls freely. What does the scale read, and why?",
+        "marks": 1,
+        "model_answer": "a = −g, so N = 0: student and scale fall together, nothing presses on the scale: weightlessness."
+      }
+    ],
+    "model_answer": "**Approach:** the scale's push is the force that gives the student the lift's acceleration.\n\n**(i) Model:** $N - mg = ma$, so $N = m(g + a)$.\n\n**(ii) Assumptions:** student moves with the lift; only acceleration matters: a lift moving at a steady speed reads the same as one at rest.\n\n**(iii) Work it out:**\n\n$$N_\\text{up} = 60\\times11.3,\\quad N_\\text{down} = 60\\times8.3$$\n\n$$\\boxed{N_\\text{up} = 678\\ \\text{N},\\ N_\\text{down} = 498\\ \\text{N}}$$\n\n(the scale would show about 69 kg and 51 kg).\n\n**(iv) What if:** free fall, $a = -g$: $N = 0$. <mark>Scale and student fall together</mark>; nothing presses, as for astronauts in orbit (Lecture 7).\n\n**Check:** $a = 0$ gives $N = mg = 588$ N, the ordinary reading. ✓\n\n:::tip A complete answer shows\n- $N = m(g + a)$\n- 678 N and 498 N\n- speed irrelevant, acceleration matters\n- zero in free fall\n:::\n\n**Where people slip:** thinking a lift moving fast upwards makes you heavier; only speeding up does.\n\n**Going further:** what would the scale read if the lift accelerated downwards at 15 m/s² (pulled down faster than free fall)?",
+    "scheme": [
+      {
+        "step": "N = m(g + a)",
+        "marks": 1
+      },
+      {
+        "step": "Only acceleration matters",
+        "marks": 1
+      },
+      {
+        "step": "678 N and 498 N",
+        "marks": 1
+      },
+      {
+        "step": "Free fall: N = 0",
+        "marks": 1
+      }
+    ],
+    "hint": "Two forces act on the student: weight down, scale up."
+  },
+  {
+    "id": "fy1-9-q22",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*Two masses, 3.0 kg and 2.0 kg, hang on either side of a light string over a smooth, light pulley.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: write Newton's law for each mass (tension T in the string, downward positive for the heavy one).",
+        "marks": 1,
+        "model_answer": "3g − T = 3a; T − 2g = 2a."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: the acceleration.",
+        "marks": 1,
+        "model_answer": "Add: g = 5a, a = g/5 = 1.96 m/s²."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the tension, from each equation.",
+        "marks": 1,
+        "model_answer": "T = 2(g + a) = 23.5 N; check 3(g − a) = 23.5 N."
+      },
+      {
+        "id": "iv",
+        "stem": "Check limiting cases: equal masses, and one mass made tiny.",
+        "marks": 1,
+        "model_answer": "Equal: a = 0 (balance). m₂ → 0: a → g, free fall, T → 0. The formula a = (m₁ − m₂)g/(m₁ + m₂) passes both."
+      }
+    ],
+    "model_answer": "**Approach:** one law for each body, one shared acceleration.\n\n**(i) Model:** $3g - T = 3a$, $T - 2g = 2a$.\n\n**(ii)** Adding cancels $T$:\n\n$$a = \\frac{(3-2)g}{3+2} = 1.96\\ \\text{m/s}^2$$\n\n**(iii)**\n\n$$\\boxed{T = 2(9.8 + 1.96) = 23.5\\ \\text{N}}$$\n\nand $3(9.8 - 1.96) = 23.5$ N. ✓\n\n**(iv) Check:** $a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2}$: <mark>zero for equal masses, $g$ when one is negligible</mark>.\n\n:::tip A complete answer shows\n- two equations of motion\n- $a = 1.96$ m/s²\n- $T = 23.5$ N, checked both ways\n- both limits\n:::\n\n**Where people slip:** setting the tension equal to the heavy mass's weight; then nothing would accelerate.\n\n**Going further:** this device lets you measure $g$ with slow motion. Why was that useful before electronic timers?",
+    "scheme": [
+      {
+        "step": "Two equations of motion",
+        "marks": 1
+      },
+      {
+        "step": "a = 1.96 m/s²",
+        "marks": 1
+      },
+      {
+        "step": "T = 23.5 N",
+        "marks": 1
+      },
+      {
+        "step": "Limiting cases",
+        "marks": 1
+      }
+    ],
+    "hint": "The string makes both masses share one acceleration."
+  },
+  {
+    "id": "fy1-9-q23",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "Lecture-style",
+    "stem": "*Do the first step of 9-7's orbit by hand: $GM = 1$, start at $(1, 0)$ with velocity $(0, 0.8)$, step $\\epsilon = 0.1$.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: find the acceleration at the start and the half-step velocity.",
+        "marks": 1,
+        "model_answer": "a = (−1, 0); v at t = 0.05: (−0.05, 0.8)."
+      },
+      {
+        "id": "ii",
+        "stem": "Assumptions: what are we assuming about the Sun and the step size?",
+        "marks": 1,
+        "model_answer": "The Sun is so heavy it stays fixed at the origin; ε small enough that the acceleration hardly changes during one step."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the new position, its distance r and the new acceleration.",
+        "marks": 1,
+        "model_answer": "x = 0.995, y = 0.08; r = 0.9982; a = (−1.0004, −0.0804)."
+      },
+      {
+        "id": "iv",
+        "stem": "Check and what if: the next half-step velocity, and what you'd expect with ε = 0.5.",
+        "marks": 1,
+        "model_answer": "v = (−0.150, 0.792). With ε = 0.5 the near-Sun swing is badly undersampled: the orbit drifts and fails to close."
+      }
+    ],
+    "model_answer": "**Approach:** acceleration from position; half-step velocity; move; repeat.\n\n**(i)** $r = 1$: $a = (-1, 0)$. Half step: $v = (0 - 0.05,\\ 0.8) = (-0.05, 0.8)$.\n\n**(ii)** Sun fixed; acceleration nearly constant over a step.\n\n**(iii)**\n\n$$x = 1 + 0.1(-0.05) = 0.995$$\n\n$$y = 0 + 0.1(0.8) = 0.08$$\n\n$$r = \\sqrt{0.995^2 + 0.08^2} = 0.9982$$\n\n$$a = \\left(-\\frac{0.995}{0.9946},\\ -\\frac{0.08}{0.9946}\\right)$$\n\n$$\\boxed{a = (-1.0004,\\ -0.0804)}$$\n\n**(iv)** $v = (-0.05 - 0.1000,\\ 0.8 - 0.0080) = (-0.150, 0.792)$. With $\\epsilon = 0.5$ the planet would jump past the fast part near the Sun in two or three huge steps: <mark>the step must be small where things change fast</mark>.\n\n**Check:** $r$ barely changed (0.998) because the motion starts at right angles to the Sun's direction. ✓\n\n:::tip A complete answer shows\n- $a = (-1, 0)$ and the half step\n- the new position and $r$\n- the new acceleration\n- the next velocity and the step-size comment\n:::\n\n**Where people slip:** using $r^2$ instead of $r^3$ in the components.\n\n**Going further:** computers often shrink the step automatically near the Sun. Why does that save work overall?",
+    "scheme": [
+      {
+        "step": "a = (−1, 0); half-step velocity",
+        "marks": 1
+      },
+      {
+        "step": "Assumptions",
+        "marks": 1
+      },
+      {
+        "step": "New position, r, acceleration",
+        "marks": 1
+      },
+      {
+        "step": "Next velocity; step-size what-if",
+        "marks": 1
+      }
+    ],
+    "hint": "At $(1, 0)$ the pull is straight towards the Sun along $-x$.",
+    "topic": "First principles: an orbit by arithmetic"
+  },
+  {
+    "id": "fy1-9-q24",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "Lecture-style",
+    "stem": "*Sand pours at 5.0 kg/s onto a conveyor belt moving steadily at 2.0 m/s. A motor keeps the belt's speed constant.*",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Model: why does the belt need a force at all, if its speed is steady? Use $F = dp/dt$.",
+        "marks": 1,
+        "model_answer": "Each second 5 kg of sand gains 2 m/s of speed: momentum grows by 10 kg m/s every second, so a 10 N force is needed."
+      },
+      {
+        "id": "ii",
+        "stem": "Work it out: the force and the power the motor supplies.",
+        "marks": 1,
+        "model_answer": "F = 10 N; P = Fv = 20 W."
+      },
+      {
+        "id": "iii",
+        "stem": "Work it out: the rate at which the sand gains kinetic energy.",
+        "marks": 1,
+        "model_answer": "½ × 5 × 2² = 10 J each second: 10 W."
+      },
+      {
+        "id": "iv",
+        "stem": "Check: where does the other half of the power go?",
+        "marks": 1,
+        "model_answer": "Into heat (and noise) as the sand slides on the belt before it is up to speed: friction does work on the slipping sand."
+      }
+    ],
+    "model_answer": "**Approach:** $F = dp/dt$ applies even when the mass changes; then compare power with kinetic energy.\n\n**(i) Model:** momentum on the belt grows by $(dm/dt)\\,v = 5\\times2 = 10$ kg m/s every second, so $F = 10$ N even at constant speed.\n\n**(ii)**\n\n$$\\boxed{F = 10\\ \\text{N},\\quad P = Fv = 20\\ \\text{W}}$$\n\n**(iii)** $\\tfrac12(dm/dt)v^2 = \\tfrac12\\times5\\times4 = 10$ W.\n\n**(iv) Check:** half the motor's power, <mark>always exactly half</mark> whatever the numbers, is lost as heat while the sand slips and is dragged up to speed.\n\n:::tip A complete answer shows\n- $F = (dm/dt)v = 10$ N\n- 20 W supplied, 10 W into kinetic energy\n- the other 10 W as heat from slipping\n:::\n\n**Where people slip:** using $F = ma$ with $a = 0$ and concluding no force is needed; here the mass is not fixed.\n\n**Going further:** show the half-and-half split for any belt speed $v$ and pour rate $\\mu$: $P = \\mu v^2$, kinetic energy rate $\\tfrac12\\mu v^2$.",
+    "scheme": [
+      {
+        "step": "Momentum grows at (dm/dt)v",
+        "marks": 1
+      },
+      {
+        "step": "F = 10 N, P = 20 W",
+        "marks": 1
+      },
+      {
+        "step": "KE gain 10 W",
+        "marks": 1
+      },
+      {
+        "step": "Other 10 W is heat from slipping",
+        "marks": 1
+      }
+    ],
+    "hint": "Constant speed, but the moving mass keeps growing.",
+    "topic": "First principles: F = dp/dt when mass changes"
+  }
+]
