@@ -1,7 +1,7 @@
 # The Enemy — value points
 
 :::formula The Enemy — plot in six beats
-Sadao and Hana find a wounded U.S. Navy POW on the beach · dilemma; carry him in · servants refuse and leave; operation, bullet near kidney · unsent letter; confession to the General; assassins promised · three sleepless nights, nothing · boat, island, flashlight escape; General forgot · why could I not kill him?
+Sadao and Hana find a wounded U.S. Navy POW on the beach · dilemma; Hana: carry him in · Yumi refuses, Hana washes him · operation, bullet near kidney · unsent letter; servants leave · General offers assassins · three sleepless nights, nothing · boat, island, flashlight escape · General forgot · why could I not kill him?
 :::
 
 :::formula Dr Sadao Hoki — value points
@@ -9,19 +9,19 @@ Japanese surgeon · trained in America from 22 · famous, researching clean woun
 :::
 
 :::formula Hana — value points
-Met Sadao in America · traditional marriage · fears treason · washes the prisoner herself · assists operation, vomits, returns · manages servants and children · loyal, brave, compassionate
+Met Sadao in America · traditional marriage · fears treason · proposes carrying him in · washes the prisoner herself · retches, returns, gives the anaesthetic · manages servants and children · loyal, brave, compassionate
 :::
 
 :::formula The dilemma — value points
-Shelter = treason · hand over = death · push back = death · surgeon's instinct stops bleeding · decides to operate then report · letter never sent · tells General · lies awake · chooses escape
+Shelter = treason · hand over = death · push back = death · surgeon's instinct stops bleeding · carries him in, meaning to report · letter never sent · tells General · lies awake · chooses escape
 :::
 
 :::formula The General — value points
-Old, ill · trusts only Sadao · pure self-interest · promises private assassins · leave partition open · forgets · admits dereliction, asks silence · irony saves Sadao and Tom
+Old, ill · trusts only Sadao · pure self-interest · promises private assassins · leave partition open · forgets · fears it looks like disloyalty · irony saves Sadao and Tom
 :::
 
 :::formula The escape — value points
-Boat at night · food, water, clothes · Japanese dress, black cloth on blond hair · uninhabited, unpatrolled island · Korean fishing boat · flashlight: two = food, one = safe · no signal → gone
+Boat at night · food, water, two quilts · Japanese dress, black cloth on blond hair · unfortified island, empty because storms cover it · Korean fishing boat · flashlight at sunset: two = food gone, one = fine · no signal → gone
 :::
 
 :::formula Themes — value points

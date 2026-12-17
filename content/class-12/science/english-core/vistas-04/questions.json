@@ -1,174 +1,862 @@
 [
-  {
-    "id": "eng-vistas-04-q01",
-    "chapter": "vistas-04",
-    "type": "mcq",
+ {
+  "id": "eng-vistas-04-q01",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "plot",
+  "stem": "Why was Dr Sadao not sent to the war front with the troops?",
+  "options": [
+   "He was too old to serve",
+   "The old General might need an operation, and his research was valuable",
+   "He had refused to serve in the army",
+   "He was secretly an American citizen"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** He was perfecting a discovery to make <u>wounds entirely clean</u>, and the <u>old General</u> might need an operation.",
+  "hint": "Two reasons, both in the first page: his research and an old patient."
+ },
+ {
+  "id": "eng-vistas-04-q02",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "escape",
+  "stem": "What did two flashes from the island at sunset mean?",
+  "options": [
+   "The prisoner was safe",
+   "The prisoner needed food",
+   "A Korean boat had arrived",
+   "The police were coming"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** Two flashes = <u>food had run out</u>; one flash = all right but still there; no light = he had gone.",
+  "hint": "Think of what the prisoner would need most if no boat came."
+ },
+ {
+  "id": "eng-vistas-04-q03",
+  "chapter": "vistas-04",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "SQP-style",
+  "topic": "extract-based",
+  "stem": "Read the passage in which Sadao tells the old General about the prisoner, and the General — concerned only that his surgeon must not be arrested — promises to send his private assassins at night to kill the man quietly and remove the body, asking Sadao to leave the outer partition open. Answer the questions that follow.",
+  "hint": "General's self-interest; Sadao's honesty; the plan; what actually happened; irony.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Why did Sadao tell the General about the prisoner?",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "plot",
-    "stem": "Why was Dr Sadao not sent to the war front with the troops?",
+    "model_answer": "The General was his patient and could protect him; Sadao needed the matter <u>taken out of his hands</u>.",
+    "scheme": [
+     {
+      "step": "To be rid of the problem through the General's power",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "The General's chief concern was (A) the safety of Japan (B) the prisoner's health (C) that Sadao should not be arrested, since he alone could operate on him (D) Hana's feelings",
+    "marks": 1,
     "options": [
-      "He was too old to serve",
-      "The old General might need an operation, and his research was valuable",
-      "He had refused to serve in the army",
-      "He was secretly an American citizen"
+     "the safety of Japan",
+     "the prisoner's health",
+     "that Sadao should not be arrested, since he alone could operate on him",
+     "Hana's feelings"
     ],
-    "answer": "B",
-    "model_answer": "**(b)** The General trusted no other surgeon, and Sadao was perfecting a discovery about clean wounds."
-  },
-  {
-    "id": "eng-vistas-04-q02",
-    "chapter": "vistas-04",
-    "type": "mcq",
+    "answer": "C",
+    "model_answer": "(C) Pure self-interest — he trusted no other surgeon.",
+    "scheme": [
+     {
+      "step": "Option C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "What plan did the General propose?",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "escape",
-    "stem": "What did two flashes of the flashlight from the island mean?",
-    "options": ["The prisoner was safe", "The prisoner needed food", "A Korean boat had arrived", "The police were coming"],
-    "answer": "B",
-    "model_answer": "**(b)** Two flashes = food needed; one flash = safe; no signal = he had gone."
-  },
-  {
-    "id": "eng-vistas-04-q03",
-    "chapter": "vistas-04",
-    "type": "case",
-    "marks": 6,
-    "stars": 3,
-    "label": "SQP-style",
-    "topic": "extract-based",
-    "stem": "Read the passage in which Sadao tells the old General about the prisoner, and the General — concerned only that his surgeon must not be arrested — promises to send his private assassins at night to kill the man quietly and remove the body, asking Sadao to leave the outer partition open. Answer the questions that follow.",
-    "hint": "General's self-interest; Sadao's honesty; the plan; what actually happened; irony.",
-    "parts": [
-      {
-        "id": "a",
-        "stem": "Why did Sadao tell the General about the prisoner?",
-        "marks": 1,
-        "model_answer": "He wanted to be rid of the dilemma honestly and expected the authorities to deal with the man.",
-        "scheme": [{ "step": "To confess / resolve the dilemma through authority", "marks": 1 }]
-      },
-      {
-        "id": "b",
-        "stem": "The General's chief concern was (A) the safety of Japan (B) the prisoner's health (C) that Sadao should not be arrested, since he alone could operate on him (D) Hana's feelings",
-        "marks": 1,
-        "options": ["the safety of Japan", "the prisoner's health", "that Sadao should not be arrested, since he alone could operate on him", "Hana's feelings"],
-        "answer": "C",
-        "model_answer": "(C) Pure self-interest — he trusted no other surgeon.",
-        "scheme": [{ "step": "Option C", "marks": 1 }]
-      },
-      {
-        "id": "c",
-        "stem": "What plan did the General propose?",
-        "marks": 1,
-        "model_answer": "His private assassins would come at night, kill the prisoner quietly and carry the body away; Sadao had only to leave the partition open.",
-        "scheme": [{ "step": "Assassins at night; body removed; partition open", "marks": 1 }]
-      },
-      {
-        "id": "d",
-        "stem": "What actually happened over the next three nights?",
-        "marks": 1,
-        "model_answer": "Nothing — Sadao lay awake listening, and each morning the prisoner was still alive.",
-        "scheme": [{ "step": "Nothing; prisoner alive each morning", "marks": 1 }]
-      },
-      {
-        "id": "e",
-        "stem": "Why did the assassins never come?",
-        "marks": 1,
-        "model_answer": "The General, absorbed in his own illness, simply forgot.",
-        "scheme": [{ "step": "The General forgot", "marks": 1 }]
-      },
-      {
-        "id": "f",
-        "stem": "What is ironic about the General's role in the story?",
-        "marks": 1,
-        "model_answer": "His selfishness and forgetfulness end up saving both the prisoner's life and Sadao's position.",
-        "scheme": [{ "step": "Self-interest produces a good outcome", "marks": 1 }]
-      }
-    ]
-  },
-  {
-    "id": "eng-vistas-04-q04",
-    "chapter": "vistas-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "dilemma",
-    "stem": "What dilemma did Dr Sadao face on finding the wounded American on the beach? (40–50 words)",
-    "hint": "Doctor vs patriot; three options; first decision.",
-    "model_answer": "As a doctor Sadao felt bound to save the badly wounded man; as a Japanese he knew an escaped American prisoner was the enemy. Sheltering him would be treason, while handing him over or pushing him back into the sea would mean his death. He chose to operate first and decided to inform the police later.",
+    "model_answer": "His private assassins would come at night, kill the prisoner quietly and carry the body away; Sadao had only to leave the partition open.",
     "scheme": [
-      { "step": "Duty as doctor vs duty as citizen; the options and their consequences", "marks": 1 },
-      { "step": "His decision: operate, then report", "marks": 1 }
+     {
+      "step": "Assassins at night; body removed; partition open",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-vistas-04-q05",
-    "chapter": "vistas-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "escape",
-    "stem": "How did Dr Sadao help the American prisoner escape? (40–50 words)",
-    "hint": "Boat, food, clothes, island, Korean boat, flashlight code, disguise.",
-    "model_answer": "Sadao put his boat on the shore at night, stocked with food, water and clothing, dressed the prisoner in Japanese clothes with a cloth over his blond hair, and told him to row to an uninhabited, unpatrolled island and wait for a Korean fishing boat. A flashlight was to signal two flashes for food and one if he was safe.",
+   },
+   {
+    "id": "d",
+    "stem": "What actually happened over the next three nights?",
+    "marks": 1,
+    "model_answer": "Only wind, rain and a crash; each morning the prisoner was <u>still alive</u> and stronger.",
     "scheme": [
-      { "step": "Boat, supplies, disguise, island, Korean fishing boat", "marks": 1 },
-      { "step": "Flashlight signals explained", "marks": 1 }
+     {
+      "step": "Nothing; prisoner alive each morning",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-vistas-04-q06",
-    "chapter": "vistas-04",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "servants",
-    "stem": "How did the servants react to the presence of the American in the house? (40–50 words)",
-    "hint": "Yumi refuses; gardener's warning; cook's remark; leave within a week; do not inform.",
-    "model_answer": "The servants were frightened and hostile. Yumi refused to wash the white man, the gardener warned that healing what the gun and the sea had done would bring revenge on the household, and the cook said the master was too proud of his skill. Within a week they left the house, though they never informed on the family.",
+   },
+   {
+    "id": "e",
+    "stem": "Why did the assassins never come?",
+    "marks": 1,
+    "model_answer": "The General, absorbed in <u>his own pain</u>, simply forgot.",
     "scheme": [
-      { "step": "Yumi, gardener and cook's reactions", "marks": 1 },
-      { "step": "Left within a week; did not inform", "marks": 1 }
+     {
+      "step": "The General forgot",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-vistas-04-q07",
-    "chapter": "vistas-04",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "humanity vs patriotism",
-    "stem": "'The Enemy' shows that a doctor's duty to humanity is higher than loyalty to his nation. Discuss with reference to Dr Sadao's conduct. (120–150 words)",
-    "hint": "Dilemma → operation despite servants → unsent letter → General and assassins → escape → ending's unanswered question.",
-    "model_answer": "Dr Sadao Hoki is a loyal Japanese and a famous surgeon, and Pearl Buck sets the two loyalties against each other. When a wounded American prisoner is washed up on his beach, the patriot in him knows the man is the enemy and should be handed to the police; the doctor in him stops the bleeding before he has even decided.\n\nHe carries the man home, operates and removes the bullet near the kidney while his servants protest and finally desert the house. He writes a letter to the police and never sends it. He confesses to the General and agrees to let assassins kill the prisoner, then lies awake for three nights dreading it. In the end he acts himself: he gives the man his boat, food, clothes and a flashlight and sends him to an island to await a Korean fishing boat.\n\nAt the window Sadao still remembers the prejudice he suffered in America and still dislikes white faces, yet he cannot answer why he could not kill the man. His humanity acted before his nationalism could — which is Buck's answer.",
+   },
+   {
+    "id": "f",
+    "stem": "What is ironic about the General's role in the story?",
+    "marks": 1,
+    "model_answer": "His <mark>selfishness and forgetfulness</mark> end up saving both the prisoner and Sadao.",
     "scheme": [
-      { "step": "The two loyalties and the dilemma on the beach", "marks": 1 },
-      { "step": "Operation despite servants; unsent letter; General and sleepless nights", "marks": 2 },
-      { "step": "The escape he arranges", "marks": 1 },
-      { "step": "Ending and message; expression and length", "marks": 1 }
+     {
+      "step": "Self-interest produces a good outcome",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-vistas-04-q08",
-    "chapter": "vistas-04",
-    "type": "la5",
-    "marks": 5,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Hana",
-    "stem": "Give a character sketch of Hana, bringing out her role in the story. (120–150 words)",
-    "hint": "Background → fear and loyalty → washing the prisoner → assisting operation → facing servants → compassion and courage.",
-    "model_answer": "Hana is Dr Sadao's wife, whom he met in America and married in the traditional Japanese way. Educated abroad yet devoted to her home and children, she is the quiet strength of the story.\n\nWhen the wounded American is found, Hana shares her husband's fear: sheltering the enemy could ruin them. Yet she never opposes Sadao's decision to save him. When the nurse Yumi refuses to wash the white man, Hana, trembling and repelled, kneels and washes him herself. She assists at the operation, though she has never seen one, runs out to vomit and returns to her post. She manages the frightened, hostile servants, nurses the prisoner and keeps the household running after the servants leave.\n\nHana is not a heroine of speeches; she is a frightened woman who does the right thing anyway. Her compassion and courage make Sadao's humane choice possible, and her presence shows that conscience in this story is shared, not solitary.",
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** The General was his patient and could protect him; Sadao needed the matter <u>taken out of his hands</u>.\n\n**(b)** (C) Pure self-interest — he trusted no other surgeon.\n\n**(c)** His private assassins would come at night, kill the prisoner quietly and carry the body away; Sadao had only to leave the partition open.\n\n**(d)** Only wind, rain and a crash; each morning the prisoner was <u>still alive</u> and stronger.\n\n**(e)** The General, absorbed in <u>his own pain</u>, simply forgot.\n\n**(f)** His <mark>selfishness and forgetfulness</mark> end up saving both the prisoner and Sadao.\n\n:::tip Your answer must contain\n- handing the problem to the General\n- option C\n- assassins, open partition, body removed\n- nothing happened\n- he forgot\n- irony\n:::\n\n**Marks are lost for:** saying the General changed his mind out of mercy, or that Sadao asked about the assassins first."
+ },
+ {
+  "id": "eng-vistas-04-q04",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "dilemma",
+  "stem": "What dilemma did Dr Sadao face on finding the wounded American on the beach? (40–50 words)",
+  "hint": "Doctor against patriot; what each choice would cost; whose plan they followed.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAs a <u>doctor</u>, Sadao felt bound to save the bleeding man; as a <u>Japanese</u>, he knew an escaped American prisoner was the enemy. <mark>Sheltering him meant arrest, and handing him over meant his death.</mark> Unable to push him back into the sea, they carried him in to report later.\n\n:::tip Your answer must contain\n- doctor vs citizen\n- arrest if sheltered, death if handed over\n- the sea rejected\n- carried in, report later\n:::\n\n**Marks are lost for:** saying Sadao decided at once to operate and free him.",
+  "scheme": [
+   {
+    "step": "Duty as doctor vs duty as citizen; what each choice would cost",
+    "marks": 1
+   },
+   {
+    "step": "They carry him in, meaning to report him later",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-vistas-04-q05",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "escape",
+  "stem": "How did Dr Sadao help the American prisoner escape? (40–50 words)",
+  "hint": "Boat, supplies, island, disguise, the flashlight rules.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSadao left his <u>boat</u> on the shore with food, water and two quilts, and sent the prisoner to row to an <u>unfortified island</u> and wait for a <mark>Korean fishing boat</mark>. In Japanese clothes, he took a flashlight: <u>two flashes at sunset</u> if food ran out, one if all was well.\n\n:::tip Your answer must contain\n- boat and supplies\n- the island\n- Korean fishing boat\n- disguise\n- flashlight code\n:::\n\n**Marks are lost for:** reversing the signals, or saying he was told to signal at night.",
+  "scheme": [
+   {
+    "step": "Boat, supplies, island, Korean fishing boat, disguise",
+    "marks": 1
+   },
+   {
+    "step": "Flashlight signals explained",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-vistas-04-q06",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "servants",
+  "stem": "How did the servants react to the presence of the American in the house? (40–50 words)",
+  "hint": "Yumi refuses; gardener's warning; cook's remark; why they leave.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe servants were frightened and hostile. <u>Yumi refused</u> to wash the white man, the <u>gardener</u> warned that healing what the gun and sea had done would bring revenge, and the <u>cook</u> sneered at the master's pride in his skill. Afraid for the children, they finally <mark>left the house together</mark>.\n\n:::tip Your answer must contain\n- Yumi refuses\n- gardener's revenge fear\n- cook's sneer\n- the children\n- they leave\n:::\n\n**Marks are lost for:** giving the revenge warning to the cook, or saying they reported the family.",
+  "scheme": [
+   {
+    "step": "Yumi, gardener and cook's reactions",
+    "marks": 1
+   },
+   {
+    "step": "Fear for the children; they leave together",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-vistas-04-q07",
+  "chapter": "vistas-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "humanity vs patriotism",
+  "stem": "'The Enemy' shows that a doctor's duty to humanity is higher than loyalty to his nation. Discuss with reference to Dr Sadao's conduct. (120–150 words)",
+  "hint": "Dilemma → operation despite servants → unsent letter → General and assassins → escape → ending's unanswered question.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDr Sadao is a loyal Japanese and a famous surgeon, and Pearl Buck sets the two loyalties against each other. When a wounded American prisoner washes up on his beach, the patriot knows the man is the <u>enemy</u>; the doctor <u>stops the bleeding</u> before he has decided.\n\nHe operates and removes the bullet near the kidney while his servants protest and finally leave. He types one line of a letter to the police and hides it. He tells the General and accepts the offer of assassins, then lies awake three nights dreading them. At last he acts himself, sending the man by boat to an island to await a Korean fishing boat.\n\nOn the veranda Sadao still remembers American prejudice and still finds white faces repulsive, yet he cannot say why he could not kill the man. <mark>His humanity acted before his hatred could.</mark>\n\n:::tip Your answer must contain\n- the two loyalties\n- operation and unsent letter\n- the General and three nights\n- the escape\n- the unanswered question\n:::\n\n**Marks are lost for:** saying Sadao stopped disliking Americans, or retelling the plot without the duty-versus-humanity point.",
+  "scheme": [
+   {
+    "step": "The two loyalties and the dilemma on the beach",
+    "marks": 1
+   },
+   {
+    "step": "Operation despite servants; unsent letter; General and sleepless nights",
+    "marks": 2
+   },
+   {
+    "step": "The escape he arranges",
+    "marks": 1
+   },
+   {
+    "step": "Ending and message; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-vistas-04-q08",
+  "chapter": "vistas-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Hana",
+  "stem": "Give a character sketch of Hana, bringing out her role in the story. (120–150 words)",
+  "hint": "Background → her plan on the beach → washing him → the anaesthetic → servants → compassion without liking.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nHana met Sadao in America and married him in the traditional Japanese way. Educated abroad yet devoted to home and children, she is the <u>quiet strength</u> of the story.\n\nShe fears the enemy as much as anyone, yet on the beach it is Hana who says they must <u>carry him into the house</u>. When Yumi refuses to wash the white man, Hana, angry and repelled, washes him herself. She has never seen an operation; she runs out to retch, then returns to <u>give the anaesthetic</u>. She feeds the prisoner, faces the servants' protests, and runs the house alone after they leave.\n\nHana never likes the prisoner; she gives only a distant bow when he says his name. That is her greatness: <mark>she does the right thing without liking it</mark>, and her courage makes Sadao's choice possible.\n\n:::tip Your answer must contain\n- background\n- her plan on the beach\n- washing him\n- the anaesthetic\n- servants and housework\n- compassion without liking\n:::\n\n**Marks are lost for:** calling her fond of the prisoner, or leaving out that the carrying-in was her idea.",
+  "scheme": [
+   {
+    "step": "Background and position in the household",
+    "marks": 1
+   },
+   {
+    "step": "Fear yet loyalty; washing the prisoner; assisting the operation",
+    "marks": 2
+   },
+   {
+    "step": "Managing servants and nursing; her courage",
+    "marks": 1
+   },
+   {
+    "step": "Evaluation of her role; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-vistas-04-q09",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "background",
+  "stem": "Where did Sadao first meet Hana?",
+  "options": [
+   "At a hospital in Tokyo",
+   "At the house of an American professor",
+   "On the beach below his house",
+   "At his father's funeral"
+  ],
+  "answer": "B",
+  "hint": "It was in America, at a gathering he nearly skipped.",
+  "model_answer": "**(b)** At <u>Professor Harley's</u> house in America, where Hana was a new student; Sadao nearly did not go that night.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q10",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "beach",
+  "stem": "Who first said they must carry the wounded man into the house?",
+  "options": [
+   "Sadao",
+   "Yumi",
+   "Hana",
+   "The gardener"
+  ],
+  "answer": "C",
+  "hint": "Sadao spoke of the sea; someone else answered that neither of them could do it.",
+  "model_answer": "**(c)** <u>Hana</u>: since neither of them could push him back into the sea, they must take him in and tell the servants he would go to the police.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q11",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "servants",
+  "stem": "Why did the old gardener say the master should not heal the white man?",
+  "options": [
+   "The man was a spy who would report them",
+   "The gun and the sea had wounded him and would take revenge",
+   "The cook needed the room",
+   "White men brought illness"
+  ],
+  "answer": "B",
+  "hint": "He is superstitious; count what had already hurt the man.",
+  "model_answer": "**(b)** He was <u>superstitious</u>: if the master healed what the <u>gun and the sea</u> had done, they would take revenge on the household.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q12",
+  "chapter": "vistas-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "General",
+  "stem": "Choose the correct option. Assertion (A): The General did not want Sadao to be arrested for sheltering the prisoner. Reason (R): He trusted no other surgeon to operate on him.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is false but R is true",
+   "A is true but R is false"
+  ],
+  "answer": "A",
+  "hint": "Was his concern for Sadao, or for himself?",
+  "model_answer": "**(a)** Both are true and R explains A: the General could survive only one more attack and wanted <u>his own surgeon</u> free.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q13",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "General",
+  "stem": "What did the General say about the German-trained surgeons?",
+  "options": [
+   "They were too young",
+   "They would call an operation successful even if he died",
+   "They had all gone to the front",
+   "They charged too much"
+  ],
+  "answer": "B",
+  "hint": "He compares their ruthlessness with American sentimentality.",
+  "model_answer": "**(b)** They would think an operation <u>a success even if the patient died</u>; so he wanted Sadao.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q14",
+  "chapter": "vistas-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "ending",
+  "stem": "What was Sadao's real 'reward' on the night the General promised him one?",
+  "options": [
+   "A medal from the Emperor",
+   "Seeing no light on the island",
+   "A letter from Tom",
+   "The servants' apology"
+  ],
+  "answer": "B",
+  "hint": "He searched the twilit sea from the veranda.",
+  "model_answer": "**(b)** <u>No light</u> on the island: the prisoner had gone, safe, on a Korean fishing boat.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q15",
+  "chapter": "vistas-04",
+  "type": "case",
+  "marks": 6,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the passage in which Sadao and Hana find the wounded man on the beach, see the U.S. Navy cap, talk of putting him back into the sea, and decide to carry him into the house. Answer the questions that follow.",
+  "hint": "The wound, the cap, the two dangers, whose idea, what they told the servants, the room.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "What did Sadao do first for the wounded man?",
+    "marks": 1,
+    "model_answer": "He packed the wound with <u>sea moss</u> to stop the bleeding.",
     "scheme": [
-      { "step": "Background and position in the household", "marks": 1 },
-      { "step": "Fear yet loyalty; washing the prisoner; assisting the operation", "marks": 2 },
-      { "step": "Managing servants and nursing; her courage", "marks": 1 },
-      { "step": "Evaluation of her role; expression and length", "marks": 1 }
+     {
+      "step": "Packed the wound with sea moss",
+      "marks": 1
+     }
     ]
-  }
+   },
+   {
+    "id": "b",
+    "stem": "How did they know the man was an escaped prisoner of war?",
+    "marks": 1,
+    "model_answer": "His cap said <u>U.S. Navy</u>, and he had been shot <u>in the back</u>.",
+    "scheme": [
+     {
+      "step": "U.S. Navy cap; wound in the back",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "What were the two dangers Sadao named?",
+    "marks": 1,
+    "model_answer": "Sheltering him meant <u>arrest</u>; handing him over meant his <u>death</u>.",
+    "scheme": [
+     {
+      "step": "Arrest vs his death",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "Who proposed carrying him into the house? (A) Sadao (B) Hana (C) Yumi (D) the gardener",
+    "marks": 1,
+    "model_answer": "(B) <mark>Hana</mark>, since neither could push him back into the sea.",
+    "scheme": [
+     {
+      "step": "Option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "Sadao",
+     "Hana",
+     "Yumi",
+     "the gardener"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "e",
+    "stem": "What would they tell the servants?",
+    "marks": 1,
+    "model_answer": "That they meant to <u>hand him to the police</u>.",
+    "scheme": [
+     {
+      "step": "They would give him to the police",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "stem": "In whose room did they lay him?",
+    "marks": 1,
+    "model_answer": "In the empty room of <u>Sadao's father</u>.",
+    "scheme": [
+     {
+      "step": "Sadao's father's room",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** He packed the wound with <u>sea moss</u> to stop the bleeding.\n\n**(b)** His cap said <u>U.S. Navy</u>, and he had been shot <u>in the back</u>.\n\n**(c)** Sheltering him meant <u>arrest</u>; handing him over meant his <u>death</u>.\n\n**(d)** (B) <mark>Hana</mark>, since neither could push him back into the sea.\n\n**(e)** That they meant to <u>hand him to the police</u>.\n\n**(f)** In the empty room of <u>Sadao's father</u>.\n\n:::tip Your answer must contain\n- sea moss\n- U.S. Navy cap and wound in the back\n- arrest or death\n- option B\n- hand him to the police\n- father's room\n:::\n\n**Marks are lost for:** giving the idea of carrying him in to Sadao, or saying they decided at once to free him.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q16",
+  "chapter": "vistas-04",
+  "type": "case",
+  "marks": 6,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the passage in which Sadao operates while Hana gives the anaesthetic, Hana thinks of the rumours about prisoners and notices the scars, and Sadao finds the bullet and remembers his professor of anatomy. Answer the questions that follow.",
+  "hint": "Hana's first reaction, her thought of General Takima, the scars, where the bullet was, the professor, 'my friend'.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "What did Hana do when the bullet was found?",
+    "marks": 1,
+    "model_answer": "She turned pale, ran out and <u>retched</u> in the garden, then came back.",
+    "scheme": [
+     {
+      "step": "Ran out, retched, returned",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "Why did Hana think of General Takima?",
+    "marks": 1,
+    "model_answer": "He <u>beat his wife</u> at home; such a man might be cruel to prisoners too.",
+    "scheme": [
+     {
+      "step": "Cruel to his wife, so maybe to prisoners",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "What did the scars on the prisoner's neck suggest to her?",
+    "marks": 1,
+    "model_answer": "That he may have been <u>tortured</u> in captivity.",
+    "scheme": [
+     {
+      "step": "Possible torture",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "Where was the bullet lodged?",
+    "marks": 1,
+    "model_answer": "<u>Near the kidney</u>.",
+    "scheme": [
+     {
+      "step": "Near the kidney",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "stem": "'Cardinal sin' in the professor's saying means (A) a small error (B) the worst mistake possible (C) a religious duty (D) a medical term",
+    "marks": 1,
+    "model_answer": "(B) the <u>worst mistake</u> a surgeon can make: not knowing the body.",
+    "scheme": [
+     {
+      "step": "Option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "a small error",
+     "the worst mistake possible",
+     "a religious duty",
+     "a medical term"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "f",
+    "stem": "Why did Sadao call the enemy 'my friend'?",
+    "marks": 1,
+    "model_answer": "By <mark>habit</mark>, as he called every patient, forgetting who this one was.",
+    "scheme": [
+     {
+      "step": "Habit; forgot he was the enemy",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** She turned pale, ran out and <u>retched</u> in the garden, then came back.\n\n**(b)** He <u>beat his wife</u> at home; such a man might be cruel to prisoners too.\n\n**(c)** That he may have been <u>tortured</u> in captivity.\n\n**(d)** <u>Near the kidney</u>.\n\n**(e)** (B) the <u>worst mistake</u> a surgeon can make: not knowing the body.\n\n**(f)** By <mark>habit</mark>, as he called every patient, forgetting who this one was.\n\n:::tip Your answer must contain\n- retched and returned\n- General Takima\n- scars: torture\n- near the kidney\n- option B\n- habit of 'my friend'\n:::\n\n**Marks are lost for:** saying Hana fainted and never came back, or that Sadao called him 'friend' out of affection.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q17",
+  "chapter": "vistas-04",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the passage in which the recovering General, a week after his own operation, hears that the prisoner escaped, remembers his promise, and worries how his forgetfulness might look. Answer the questions that follow.",
+  "hint": "What operation, who raised the promise, why he forgot, what he feared, what Sadao saw, the reward.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "What operation had the General undergone?",
+    "marks": 1,
+    "model_answer": "An emergency <u>gall-bladder</u> operation, at night.",
+    "scheme": [
+     {
+      "step": "Emergency gall-bladder operation",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "Who brought up the promise of the assassins?",
+    "marks": 1,
+    "model_answer": "The <u>General himself</u>; Sadao only said the man had escaped.",
+    "scheme": [
+     {
+      "step": "The General",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "Why had the General forgotten?",
+    "marks": 1,
+    "model_answer": "He was <u>suffering</u> and thought of nothing but himself.",
+    "scheme": [
+     {
+      "step": "His own pain; self-absorption",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "What did he fear people might call it if the matter came out?",
+    "marks": 1,
+    "model_answer": "A lack of <u>patriotism</u> or a <u>dereliction of duty</u>.",
+    "scheme": [
+     {
+      "step": "Disloyalty or dereliction",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "stem": "Why did Sadao now feel 'perfectly safe'?",
+    "marks": 1,
+    "model_answer": "The General was <mark>in the palm of his hand</mark>: he needed Sadao's word.",
+    "scheme": [
+     {
+      "step": "The General now depended on him",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "stem": "What was the 'reward' Sadao actually received?",
+    "marks": 1,
+    "model_answer": "<u>No light</u> on the island that night: the prisoner was gone.",
+    "scheme": [
+     {
+      "step": "No signal; the prisoner gone",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** An emergency <u>gall-bladder</u> operation, at night.\n\n**(b)** The <u>General himself</u>; Sadao only said the man had escaped.\n\n**(c)** He was <u>suffering</u> and thought of nothing but himself.\n\n**(d)** A lack of <u>patriotism</u> or a <u>dereliction of duty</u>.\n\n**(e)** The General was <mark>in the palm of his hand</mark>: he needed Sadao's word.\n\n**(f)** <u>No light</u> on the island that night: the prisoner was gone.\n\n:::tip Your answer must contain\n- gall bladder\n- the General raised it\n- his own pain\n- disloyalty or dereliction\n- palm of his hand\n- no light\n:::\n\n**Marks are lost for:** saying Sadao asked about the assassins, or that the General spared the man out of mercy.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q18",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Hana",
+  "stem": "Why did Hana wash the wounded prisoner herself when Yumi refused? (40–50 words)",
+  "hint": "Not liking: anger, a sense of being above Yumi, a helpless man in front of her.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nYumi's stubborn refusal made Hana <u>angry</u>, and the anger gave her courage. Feeling above such narrow thinking, she saw only <mark>a wounded, helpless man</mark>. She washed his face and upper body carefully and covered him so he would not be chilled, though she still <u>did not like him</u>.\n\n:::tip Your answer must contain\n- Yumi's refusal\n- anger as courage\n- a helpless man\n- no liking\n:::\n\n**Marks are lost for:** calling it love or pity for Americans.",
+  "scheme": [
+   {
+    "step": "Anger at Yumi gives her courage",
+    "marks": 1
+   },
+   {
+    "step": "She sees a helpless man; washes him without liking him",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q19",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Tom",
+  "stem": "Why was the prisoner unwilling to leave the doctor's house, though he knew his stay was risky? (40–50 words)",
+  "hint": "Weakness, a safe roof, kind treatment, the danger of the open sea.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nTom was still <u>weak</u> after a serious operation, and the house was the only <u>safe and kind</u> place he had found in enemy country. Out there lay a lonely island, raw fish and the risk of capture. Yet he understood Sadao's danger and agreed <mark>without protest: 'Okay.'</mark>\n\n:::tip Your answer must contain\n- still weak\n- safety and kindness\n- dangers of the island\n- agrees anyway\n:::\n\n**Marks are lost for:** saying he refused to go or tried to stay by force.",
+  "scheme": [
+   {
+    "step": "Weakness; the house as a safe, kind refuge",
+    "marks": 1
+   },
+   {
+    "step": "Dangers outside; he understands and agrees",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q20",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "servants",
+  "stem": "What did the servants say about Sadao and Hana, and how did Sadao reply? (40–50 words)",
+  "hint": "America; forgotten their country; liking Americans. His training.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe servants said that Sadao and Hana had lived <u>so long in America</u> that they had forgotten to put their own country first; they must like Americans. Sadao answered that Americans were enemies, but he had been <mark>trained not to let a man die</mark> if he could help it.\n\n:::tip Your answer must contain\n- America, forgotten country\n- they like Americans\n- Americans are enemies\n- trained to save life\n:::\n\n**Marks are lost for:** saying Sadao admitted he liked Americans.",
+  "scheme": [
+   {
+    "step": "The servants' accusation",
+    "marks": 1
+   },
+   {
+    "step": "Sadao's reply about his training",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q21",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Hana",
+  "stem": "What do Hana's thoughts about General Takima and the prisoner's scars reveal? (40–50 words)",
+  "hint": "Newspapers vs rumours; a cruel man at home; red scars under the ear.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHana doubts the newspapers' happy reports. If <u>General Takima</u>, who beat his wife at home, was praised as a hero, such men might be cruel to prisoners too. The scars on the neck suggest <u>torture</u>. Her thoughts show a <mark>conscience that questions her own side</mark>.\n\n:::tip Your answer must contain\n- doubts the newspapers\n- Takima's cruelty\n- scars: torture\n- conscience\n:::\n\n**Marks are lost for:** treating the scars as proof the man was a criminal.",
+  "scheme": [
+   {
+    "step": "General Takima and the doubted newspapers",
+    "marks": 1
+   },
+   {
+    "step": "Scars suggest torture; her questioning conscience",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q22",
+  "chapter": "vistas-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "General",
+  "stem": "What explains the General's attitude towards the enemy soldier? (40–50 words)",
+  "hint": "Not mercy, not disloyalty: whose health was he thinking of?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe General's attitude was <mark>simple self-absorption</mark>. He wanted Sadao free only because he needed his surgeon, offered assassins to make the problem vanish, and then forgot them because of his own pain. It was neither <u>human consideration</u> nor <u>disloyalty</u>, as he anxiously insisted.\n\n:::tip Your answer must contain\n- self-absorption\n- needs his surgeon\n- forgets in pain\n- not mercy, not disloyalty\n:::\n\n**Marks are lost for:** calling the General kind-hearted or a traitor.",
+  "scheme": [
+   {
+    "step": "Self-absorption: needs his surgeon; forgets in pain",
+    "marks": 1
+   },
+   {
+    "step": "Rules out human consideration and disloyalty",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q23",
+  "chapter": "vistas-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "duty",
+  "stem": "There are moments when we must choose between our roles as private individuals and as citizens loyal to the nation. Discuss with reference to 'The Enemy'. (120–150 words)",
+  "hint": "The citizen's duty (servants, the letter); the private conscience (doctor, Hana); how Sadao balances both.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nSadao and Hana face such a moment when a wounded American prisoner washes up on their beach. As <u>citizens</u> in wartime, their duty is plain, and the servants state it: hand over the enemy, or let him bleed. Sadao himself types a report to the police and tells the General everything.\n\nAs <u>private individuals</u> they cannot do it. The doctor in Sadao has been trained not to let a man die; Hana, though she never likes the prisoner, washes and feeds him. They lose their servants, risk the charge of treason and endanger their children.\n\nSadao's final plan tries to <mark>honour both roles</mark>: the enemy leaves Japan, and no one dies by his hand. Buck does not pretend the choice is easy. Sadao still hates the enemy, yet humanity wins, quietly, in action.\n\n:::tip Your answer must contain\n- the citizen's duty\n- the private conscience\n- the cost\n- Sadao's plan honours both\n:::\n\n**Marks are lost for:** discussing duty in general without the story's events.",
+  "scheme": [
+   {
+    "step": "The citizen's duty: servants, report, the General",
+    "marks": 1.5
+   },
+   {
+    "step": "The private conscience: doctor and Hana; the cost",
+    "marks": 1.5
+   },
+   {
+    "step": "The final plan and evaluation",
+    "marks": 1
+   },
+   {
+    "step": "Expression and length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q24",
+  "chapter": "vistas-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "escape",
+  "stem": "Do you think the doctor's final solution was the best possible one in the circumstances? Give reasons. (120–150 words)",
+  "hint": "Other options and their costs; what the boat plan achieves; any risk; your judgement.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nYes. Every other choice cost a life or a family. <u>Handing Tom to the police</u> meant his certain death, and Sadao had not saved him to kill him. <u>Waiting for the General's assassins</u> had failed for three nights and was breaking Sadao's nerves. <u>Keeping him</u> meant the servants' anger, possible arrest and danger to the children.\n\nThe boat plan solved each problem. The prisoner left the house the servants feared; he had food, water, quilts, a disguise and a flashlight; the island was unfortified and Korean boats passed close. No one in Japan would have to know.\n\nIt was not risk-free: Tom could have been caught, and Sadao's lie to the General could have come out. But it was <mark>the only plan that kept both his duty as a doctor and his family safe</mark>.\n\n:::tip Your answer must contain\n- other options and costs\n- what the plan solves\n- its risks\n- clear judgement\n:::\n\n**Marks are lost for:** simply retelling the escape without judging it.",
+  "scheme": [
+   {
+    "step": "Other options weighed",
+    "marks": 1.5
+   },
+   {
+    "step": "Why the boat plan works",
+    "marks": 1.5
+   },
+   {
+    "step": "Risks and a clear judgement",
+    "marks": 1
+   },
+   {
+    "step": "Expression and length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ },
+ {
+  "id": "eng-vistas-04-q25",
+  "chapter": "vistas-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "prejudice",
+  "stem": "Hatred of an enemy may seem natural in wartime. What, in 'The Enemy', makes a human being rise above such prejudice? (120–150 words)",
+  "hint": "Sadao's training and conscience; Hana's sense of a helpless man; the contrast with the servants and the General.",
+  "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nPrejudice runs on both sides of this story. The servants call the white man an enemy who ought to die, Americans once refused Sadao a room, and Sadao himself finds white faces <u>repulsive</u> to the end.\n\nWhat lifts him above it is not a change of opinion but his <u>training and conscience</u>. His anatomy professor taught mercy with the knife, and his hands save the man before his mind can object. Hana rises the same way: she sees not an American but a <u>wounded, helpless man</u>, and she acts though she never likes him.\n\nThe story suggests that people rise above prejudice when they <mark>respond to the person in front of them</mark> rather than the label. Sadao's last question, why he could not kill the man, is the answer: decency acted before hatred could.\n\n:::tip Your answer must contain\n- prejudice on both sides\n- training and conscience\n- Hana and the helpless man\n- the person, not the label\n- the last question\n:::\n\n**Marks are lost for:** saying Sadao stopped disliking Americans.",
+  "scheme": [
+   {
+    "step": "Prejudice on both sides",
+    "marks": 1
+   },
+   {
+    "step": "Training, conscience; Hana's response",
+    "marks": 2
+   },
+   {
+    "step": "The person, not the label; the ending",
+    "marks": 1
+   },
+   {
+    "step": "Expression and length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+ }
 ]

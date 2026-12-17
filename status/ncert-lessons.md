@@ -116,6 +116,16 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Hindi poems:** two-column poems need `"columns": true` with `"verse": true`; a narrative ballad works as one section per episode in stanza order, with a schematic map when the poem names places; count matras on 3–4 lines before naming a chhand; hedge history facts in side notes.
 - **Exploration recipes:** skips fire from a table's first cell word; never drop "Chapter N" when a body line starts with it; lab sections map to the book's main Activity in book order; `curl -C -` resumes cut ncert.nic.in transfers.
 
+### English Core literature banks: Flamingo 07–08, poems 03–04, Vistas 01–04 (condensed 17 Dec 2026, run 76)
+- **Check the old notes line by line against the PDF before writing a single question.** Every bank found invented or shifted details that had spread to 5–10 places (notes, mnemonic, questions, Must know, formulas, cards): grep every file for the slip's key word before ticking.
+- The slips cluster in four places: **who said or did it** (reported speech, satire targets, who proposed a plan: list each speaker's lines and each decision's owner first); **numbers, settings and time words** ('within a week', 'for days', whose 3,000 copies): turn each into a fact check; **invented atmosphere or motives** (a band in the park, a general's hint, 'wars', 'gave nothing'): strike any trait or detail the PDF cannot show; **merged events or images** (two tax orders, two images in one stanza): keep them apart and test the pair with an A–R.
+- **Notes order = the book's order:** numbered parts, subheadings, stanzas or the questions of an interview, one section each, themes last, a *Words and form* section where the exercises ask about language. Keep a twist or reveal where the author puts it.
+- The book's *Reading with Insight* / *Understanding the text* questions and margin questions map straight onto 2- and 5-markers; a book exercise that points to another book's text (Cronin's *Birth*, *Adventure*) is left out unless that text is checked in the run.
+- Where the book is dated or its footnote wrong (Gondwana dates, Kimball O'Hara), keep the book's version for the exam and add one side note; never copy the slip into an answer.
+- Numbers hide even in literature (latitudes, a coin premium, a toy's markup): one honest `ng-numerical` quick check; one silent body or health line where the plot turns on it (a splinter wound, wound packing and blood flow).
+- Poems: poem-0N = lefl11N; Drive's `read_file_content` gives a short poem cheaply; extract cases 6 × 1 in line order; check form claims against the *Notice* box; Frost and other post-1930 poets: our words and short phrases only.
+- Mechanics: dictionary links are `[[shown|id]]` (check before the first build); insert new entries in place by word, never re-sort a letter file; plot-strip labels at font-size 11 and short last labels, never a wider viewBox; count model-answer bodies by script (40–50, 120–150 words).
+
 ### Carry into Class 10
 - Check which Class 10 book is current for 2026–27 before each subject's first chapter (new NCF books may have replaced the old ones); Class 10 is a **board year**: CBSE sample-paper pattern, "not in boards", PYQ labels only when verified, ★ estimates for board papers.
 - Keep the Class 9 recipe of a chapter: one question through every section, one number carried into notes + living graph + `ng-numerical` + Sheets + la5/case, picture → numbers → proof, traps at the point of error, ~150–180 words a section, discovery cards and side notes for one-fact paragraphs.
@@ -123,39 +133,4 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
-_Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
-- 17 Dec · Class 12 English vistas-03 (Journey to the End of the Earth, levt103): an essay's old notes softened or hardened quantities ('gave back only in a limited way' became 'gave nothing'; 'villages to megacities' grew 'wars'); grep every file for the changed word before ticking (5 places here).
-- An argument essay has no plot: order the notes by the book's subheadings (Part of history, Human impact, Walk on the ocean) and give each paragraph-idea its own section; the margin questions make ready 2-markers.
-- Where the book's science is dated (Gondwana 650 million years, break-up with the dinosaurs), keep the book's numbers for the exam and add one side note with today's view, never 'correct' the text.
-- Two latitudes in the text (13.09° N, 65.55° S) gave an honest ng-numerical; numbers hide even in a travelogue.
-- 17 Dec · Class 12 English vistas-02 (The Tiger King, levt102): old notes turned *who acted* round in satire: the shopkeeper inflated the toy's price out of fear and the king took it free; 'royalty cannot buy cheap' was invented. In a satire, check who does each foolish thing: the target shifts if you swap them.
-- Two similar events (a tax gift to one village, a tax doubling for the state) had been merged into one in two la5 answers; an A–R on the pair now tests it.
-- Old notes padded a king's bravery with invented warnings and a sword; list every danger from the PDF before writing the hunt section.
-- A chapter told in numbered parts (I–V) makes a clean notes order: one section per part, the satire section last from the Reading with Insight questions.
-- One silent health line fits a literature chapter where the plot turns on it (a splinter wound → spreading infection), as an extract part, never a lecture.
-- 17 Dec · Class 12 English vistas-01 (The Third Level, levt101): a twist story's old notes gave the twist away in the first section (the psychiatrist named as Sam from line one); keep a reveal where the author puts it and add a tip that the name is held back.
-- Who-said-what in reported speech again: the diagnosis (psychiatrist), the 'refuge' (the friends) and 'who doesn't want to escape?' (the narrator) were merged in 6 places; list each speaker's words from the PDF first.
-- Old notes invent 'atmosphere' in letters and endings (a band in the park): check every detail of a quoted letter against the PDF, then make one MCQ on it as a trap.
-- Even a story bank takes one number: a coin dealer's premium (300 dollars → under 200) became an ng-numerical quick check and an MCQ.
-- Book exercises that point to another book's chapter (Vistas Q7 → *Adventure*, Class 11) need that text checked; leave them out rather than write from memory, and say so in the status file.
-- 17 Dec · Class 12 English poem-04 (A Roadside Stand, lefl114): the worst slip was *glance vs stop*: the stanza 1 drivers only glance aside at the ugly signs; the cars that stop (stanza 3) turn round, ask the way or want gas. A wrong 'reason' spread to 10 places (notes, mnemonic, 5 questions, Must know, formulas, cards): grep every file for the slip's key word before ticking.
-- Old notes merge separate images into one (flower of cities + the films' promise): list each image with its line position from the PDF and keep them apart.
-- Check form claims against the book's *Notice* box: 'single stanza, blank verse' was wrong for a rhymed poem in stanzas.
-- Rewriting notes in stanza order made the extract cases easy: one case per stanza, parts in line order.
-- Frost (published 1936) is still in US copyright: describe passages in our words and quote only short phrases, unlike Keats.
-- 16 Dec · Class 12 English poem-03 (A Thing of Beauty): Flamingo poems are lefl111 … lefl115 (poem-0N = lefl11N, so poem-03 = lefl113); prose ends at lefl108. ncert.nic.in refused TLS this run, but Drive's `read_file_content` gives a short poem's text cheaply (no base64 download needed).
-- Poetry extract cases are 6 × 1 (SQP Q7): split one passage into meaning, image, device, option, link-to-whole parts; build each part list so the tip lines double as the checklist.
-- The poem's own glossary (rills, brake) and its *Notice* box (balance, rhyme, line length) are where old notes slip and where good MCQs and 2-markers come from.
-- For a public-domain poem (Keats) quoting a line in a question is fine; still describe the passage in our words in the stem, as the prose banks do.
-- Before writing links, re-read: `[[shown|id]]`. This run wrote them backwards once and swapped them with a regex before the build.
-- Inserting new dictionary entries: insert in place by word; re-sorting the whole letter file reorders hundreds of old entries (huge diff).
-- 16 Dec · Class 12 English flamingo-08 (Going Places): the old notes had the **plot order** wrong (match placed last); write the beat order from the PDF first and check plot steps, cards and the formulas plot box against it.
-- Who-said/who-did slips cluster in reported dialogue (who told the father, who asked for the autograph, who calls it nonsense): list each speaker's lines from the PDF before rewriting.
-- A shift of tense or person (present tense + 'you' in the arcade) is the story's evidence for 'imagined'; give it its own section and a hedged tip ('most likely imagined', two clues).
-- The book's *Understanding the text* questions (background indicators, what a character symbolises) map straight onto vsa2/la5 items; the *Talking about the text* prompt makes a good magazine article.
-- 16 Dec · Class 12 English flamingo-07 (The Interview): the worst slip was a swapped setting (the 3,000-copy forecast was the *American* publisher's for the US, not Italy): numbers in old notes are where wrong settings hide, so check each number's who and where against the book.
-- An interview chapter splits into one section per question asked, plus a *Words and form* section for its linker/signaller exercise; a 2-column fill (words → linker or signaller) makes a clean quick check.
-- Keep the order of a speaker's images (Eco's fist before the lift) and the exact framing of quoted remarks (an observation that turned into publication, not praise): extract cases test both.
-- When the book's own footnote is wrong (Kimball O'Hara is in *Kim*, not *The Jungle Book*), say so in a side note; never copy the slip into an answer.
-- Dictionary links are `[[shown|id]]`; writing `[[id|shown]]` fails build-index for every inflected form (lesson repeated: check before the first build).
-- Old plot strips with labels near x = 300 overflow a 320 viewBox; widening the viewBox shrinks labels under 9 px, so shorten or right-anchor the last labels instead.
+_Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._

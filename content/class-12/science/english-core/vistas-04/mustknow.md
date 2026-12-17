@@ -24,18 +24,23 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Family and servants:** two children; servants — gardener, cook, Yumi the nurse.
 - **The prisoner:** wounded white man washed ashore; gunshot wound; cap marked U.S. Navy.
 - **The dilemma:** shelter him = treason; hand him over or push him back = his death.
-- **First decision:** operate, then hand him to the police when well.
+- **Who said carry him in:** Hana, since neither could push him back.
+- **First decision:** nurse him, then hand him to the police.
 - **Yumi the nurse:** refused to wash the white man; Hana washed him herself.
 - **Gardener's warning:** healing what the gun and sea did would bring revenge on them all.
-- **Servants' exit:** left the house within a week, without informing on the family.
-- **The operation:** bullet lodged near the kidney, removed; Hana assisted and vomited.
-- **The letter:** to the police chief, written but never sent.
+- **Gardener's fear:** superstitious; gun and sea would take revenge.
+- **Servants' exit:** left together, seven days after the unfinished letter.
+- **The operation:** bullet near the kidney removed; Hana gave the anaesthetic.
+- **Hana's fear for prisoners:** General Takima beat his wife; scars on the prisoner's neck.
+- **The letter:** dated 21 February; one line typed, then a secret drawer.
 - **The General:** self-centred; trusted only Sadao as surgeon; promised private assassins.
 - **Three nights:** Sadao lay awake; prisoner alive each morning; assassins never came.
-- **Why no assassins:** the General forgot, absorbed in his own illness; asked Sadao not to mention it.
-- **Escape plan:** boat, food, clothes; empty island; wait for a Korean fishing boat.
-- **Flashlight signals:** two flashes = needs food; one flash = safe; none = gone.
+- **Why no assassins:** the General forgot, thinking only of his own pain.
+- **General's worry afterwards:** forgetting must not look like disloyalty or dereliction.
+- **Escape plan:** boat, food, water, two quilts; unfortified island; a Korean fishing boat.
+- **Flashlight signals:** two flashes at sunset = food gone; one = fine, still there.
 - **Prisoner's disguise:** Japanese clothes, black cloth over blond hair.
+- **Sadao's reward:** no light on the island; the prisoner had gone.
 - **Closing scene:** Sadao recalls American prejudice; yet asks why he could not kill him.
 - **Main themes:** humanity vs nationalism, duty vs conscience, prejudice on both sides, self-interest, courage.
 
@@ -46,15 +51,15 @@ Doctor: a wounded man must be saved · Citizen: an enemy POW must be reported ·
 :::
 
 :::formula The escape — value points
-Boat on the shore at night · food, water, extra clothing · row to the unpatrolled island · wait for a Korean fishing boat · flashlight: two = food, one = safe · Japanese clothes, cloth over hair · no signal → gone.
+Boat on the shore at night · food, water, two quilts · row to the unfortified island · wait for a Korean fishing boat · flashlight: two = food, one = safe · Japanese clothes, cloth over hair · no signal → gone.
 :::
 
 :::formula The General — value points
-Old, ill, dependent on Sadao · pure self-interest · promises assassins · forgets them · admits dereliction · asks for silence · irony: his selfishness saves two lives.
+Old, ill, dependent on Sadao · pure self-interest · promises assassins · forgets them · fears it may look like disloyalty · now needs Sadao's word · irony: his selfishness saves two lives.
 :::
 
 :::formula Hana — value points
-Educated in America yet traditional · fears treason yet supports Sadao · washes the prisoner when Yumi refuses · assists the operation, vomits, returns · faces the servants · loyal, brave, compassionate.
+Educated in America yet traditional · proposes carrying him in · washes the prisoner when Yumi refuses · gives the anaesthetic after retching · faces the servants · loyal, brave, compassionate.
 :::
 
 ## Answer skeletons
@@ -77,7 +82,8 @@ Educated in America yet traditional · fears treason yet supports Sadao · washe
 - The prisoner's cap bore the letters U.S. Navy.
 - The bullet was lodged near the prisoner's kidney.
 - Yumi refused to wash the prisoner.
-- The servants left the house within a week.
+- The servants left the house together, crying.
+- Hana told the waking prisoner not to be afraid.
 - The General promised to send private assassins.
 - The assassins never came because the General forgot.
 - The prisoner was to wait on the island for a Korean fishing boat.
@@ -94,10 +100,14 @@ At the end he still dislikes Americans; the humanity is in his actions, not a co
 The General forgot; he did not change his mind out of mercy.
 :::
 
-:::tip The servants did not inform
-They left out of fear and disapproval but stayed loyal enough to keep silent.
+:::tip Who proposed taking him in
+Hana, not Sadao: since neither could push him back, they must carry him indoors.
+:::
+
+:::tip Who raised the assassins
+The General recalled his own promise; Sadao only said the man escaped.
 :::
 
 :::tip Signals
-Two flashes = food needed, one = safe; do not reverse them.
+Two flashes at sunset = food gone, one = fine; never signal in darkness.
 :::
