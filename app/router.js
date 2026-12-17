@@ -2,9 +2,12 @@
 //   #/ = #/home (everything, every class)  #/today (the member's class)  #/subjects  #/classes  #/plan (→ Today)  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and ai → subject list; 11–12 → stream picker
 //   #/<class>/<stream>               subject list (11–12)
+//   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
 //   #/<class>[/<stream>]/<subject>   chapter list
 //   #/<class>[/<stream>]/<subject>/<chapter>[/<tab>[/<extra>]]   (quiz/<type>, read/<notes heading>, book/<where>)
 import { streamless } from './data.js';
+
+export const LANG_FAMILY = /^(english|hindi|sanskrit|urdu)$/;
 
 export function parseHash(hash = location.hash) {
   const raw = hash.replace(/^#\/?/, '').replace(/\/+$/, '');
@@ -16,6 +19,8 @@ export function parseHash(hash = location.hash) {
     const classId = top;
     let i = 1;
     let streamId = 'general';
+    // #/12/english — one page per language (English, Hindi…) with every book of every course on it, by book name.
+    if (!streamless(classId) && seg.length === 2 && LANG_FAMILY.test(seg[1])) return { name: 'language', classId, lang: seg[1], seg };
     if (!streamless(classId)) { streamId = seg[1] || null; i = 2; }
     const subjectId = seg[i] || null;
     const chapterId = seg[i + 1] || null;
