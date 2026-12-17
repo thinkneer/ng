@@ -79,6 +79,25 @@
    ]
   },
   {
+   "id": "schmidt-number",
+   "word": "Schmidt number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHMIT NUM-ber",
+   "short": "kinematic viscosity over mass diffusivity; the mass-transfer twin of Prandtl",
+   "senses": [
+    {
+     "meaning": "A dimensionless number, ν/D, comparing how fast momentum and a species spread. It plays the part of the Prandtl number in mass-transfer correlations; about 0.62 for water vapour in air.",
+     "example": "Swap Pr for the Schmidt number and a heat-transfer correlation becomes a mass-transfer one.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "sherwood-number",
+    "lewis-number"
+   ]
+  },
+  {
    "id": "screw-compressor",
    "word": "screw compressor",
    "kind": "term",
@@ -241,6 +260,25 @@
      "example": "After a week of shamal the FAHU pre-filters were at their final pressure drop.",
      "subject": "ahu-book"
     }
+   ]
+  },
+  {
+   "id": "sherwood-number",
+   "word": "Sherwood number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHER-wood NUM-ber",
+   "short": "dimensionless mass-transfer coefficient; the twin of the Nusselt number",
+   "senses": [
+    {
+     "meaning": "h_m L / D: the mass-transfer coefficient made dimensionless with a length and the mass diffusivity, as the Nusselt number does for heat.",
+     "example": "A Sherwood number of 100 over a 1 m plate means h_m is 100 D per metre.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "schmidt-number",
+    "ficks-law"
    ]
   },
   {

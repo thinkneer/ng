@@ -1,0 +1,137 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: vapour diffuses down its gradient, slowly",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">N = −cD dx/dz</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">D ≈ 2.5 × 10⁻⁵ m²/s</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">still trap: over a year</text></svg>",
+  "back": "Through still air a drain trap at 24 °C loses about 0.1 mm a day. If it dries in weeks, air is moving through it.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: heat and mass share a boundary layer",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Sh ↔ Nu, Sc ↔ Pr</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Le ≈ 0.88 for vapour</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">h_m ≈ h/(ρ cp)</text></svg>",
+  "back": "For water vapour in air the Lewis number is near 1, so a heat coefficient gives the mass coefficient almost directly.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: at a wet surface, enthalpy drives",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">q = (h/cp)(h_a − h_s)</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">towers, pads, wet coils</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">one potential</text></svg>",
+  "back": "Sensible and latent fluxes add into one enthalpy difference: the law behind cooling towers, evaporative pads and wet coils.",
+  "stars": 3
+ },
+ {
+  "id": "ch06-trap",
+  "kind": "figure",
+  "title": "A drain trap as a diffusion column",
+  "svg": "ref: notes#ch06-trap",
+  "back": "Saturated at the water, room humidity at the top, a straight fall between. Halve the air column and the rate doubles.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "stefan",
+  "kind": "formula",
+  "title": "Stefan's law",
+  "tex": "N=\\dfrac{cD}{L}\\ln\\dfrac{1-x_L}{1-x_0}",
+  "legend": [
+   "c = molar density of air",
+   "D = diffusivity, m²/s",
+   "x = vapour mole fraction"
+  ],
+  "back": "Fick plus the bulk flow of stagnant air: 2 % more at 24 °C, 13 % more from 60 °C water.",
+  "stars": 2
+ },
+ {
+  "id": "chilton-colburn",
+  "kind": "formula",
+  "title": "Chilton–Colburn analogy",
+  "tex": "\\dfrac{h}{h_m}=\\rho c_p\\,Le^{2/3}",
+  "legend": [
+   "Le = α/D ≈ 0.88",
+   "h_m = mass coefficient, m/s"
+  ],
+  "back": "Any Nu correlation becomes an Sh correlation by swapping Pr for Sc.",
+  "stars": 3
+ },
+ {
+  "id": "enthalpy-potential",
+  "kind": "formula",
+  "title": "Enthalpy potential at a wet surface",
+  "tex": "q''=\\dfrac{h}{c_{p,m}}(h_a-h_s)",
+  "legend": [
+   "h_a = air enthalpy, kJ/kg",
+   "h_s = saturated, at surface T"
+  ],
+  "back": "A wet fin in humid coastal air moves about three times its sensible heat.",
+  "stars": 3
+ },
+ {
+  "id": "pad",
+  "kind": "formula",
+  "title": "Evaporative pad effectiveness",
+  "tex": "\\begin{gathered}\\varepsilon=1-e^{-NTU}\\\\ NTU=\\dfrac{h\\,a\\,d}{\\rho V c_p}\\end{gathered}",
+  "legend": [
+   "a = wetted area per volume",
+   "d = depth",
+   "V = face velocity"
+  ],
+  "back": "200 mm pad at 2 m/s: about 0.79. Deeper pays less and less; faster air lowers it.",
+  "stars": 2
+ },
+ {
+  "id": "ch06-tower",
+  "kind": "figure",
+  "title": "Counterflow cooling tower",
+  "svg": "ref: notes#ch06-tower",
+  "back": "Water falls through fill against rising air; drift eliminators stop droplets; makeup replaces evaporation, drift and blowdown.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch06-merkel",
+  "kind": "figure",
+  "title": "Merkel's enthalpy chart",
+  "svg": "ref: notes#ch06-merkel",
+  "back": "Saturated-air line above, air operating line below. The gap is the driving force; it is smallest at the cold end.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "merkel",
+  "kind": "formula",
+  "title": "Merkel number",
+  "tex": "\\dfrac{KaV}{L}=\\displaystyle\\int\\frac{c_{p,w}\\,dT}{h_s-h_a}",
+  "legend": [
+   "L/G = water to air ratio",
+   "x = 0.1, 0.4, 0.6, 0.9 of range"
+  ],
+  "back": "37 → 32 °C at 29 °C wet bulb: 1.01. At 30 °C wet bulb the same duty needs 1.36.",
+  "stars": 3
+ },
+ {
+  "id": "tower-water",
+  "kind": "compare",
+  "title": "Tower water: range, approach, makeup",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Tower water terms\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">range = in − out</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">approach = out − WB</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">M = E·C/(C−1)</text></svg>",
+  "back": "About 1 % of flow per 6 K of range, 1.5 m³/h per MW rejected, plus blowdown set by the cycles.",
+  "stars": 3
+ },
+ {
+  "id": "wet-coil",
+  "kind": "process",
+  "title": "Wet coil: depth for dryness",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Wet coil depth\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">BF = e^(−NTU) on enthalpy</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">NTU 1.5 → 2.5: +18 % duty</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">leaving W sets depth</text></svg>",
+  "back": "Fresh air on the Gulf coast is two thirds latent; extra rows buy little duty but the dry supply the room needs.",
+  "stars": 2
+ }
+]

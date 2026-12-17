@@ -16290,11 +16290,37 @@
                       "number": 6,
                       "title": "Mass Transfer",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "Fick and Stefan diffusion (why a still drain trap lasts a year) · Sherwood, Schmidt and the heat–mass analogy · pool evaporation · the enthalpy potential at wet surfaces · pad effectiveness · Merkel and cooling towers · wet coils · Gulf wet bulbs and tower water",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 2,
+                        "numerical": 4,
+                        "compare": 1,
+                        "graph": 1,
+                        "fill": 1,
+                        "explain": 1
+                      },
+                      "words": 3998,
+                      "read_minutes": 15,
+                      "cards": 13
                     },
                     {
                       "id": "ch-07",
@@ -16759,10 +16785,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 41
               },
               "exam_mode": null
