@@ -282,6 +282,25 @@
    ]
   },
   {
+   "id": "slip-ratio",
+   "word": "slip ratio",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SLIP RAY-shee-oh",
+   "short": "vapour speed divided by liquid speed in a two-phase flow",
+   "senses": [
+    {
+     "meaning": "The ratio of the mean vapour velocity to the mean liquid velocity; above one in real tubes, it lowers the void fraction below the homogeneous value.",
+     "example": "Zivi's model takes the slip ratio as the cube root of the liquid-to-vapour density ratio, about 4.2 for R-134a at 5 °C.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "void-fraction",
+    "two-phase-flow"
+   ]
+  },
+  {
    "id": "smoke-damper",
    "word": "smoke damper",
    "kind": "term",
@@ -739,6 +758,24 @@
    ],
    "related": [
     "superheat"
+   ]
+  },
+  {
+   "id": "surface-tension",
+   "word": "surface tension",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-fis TEN-shun",
+   "short": "the energy per unit area of a liquid's surface, in N/m",
+   "senses": [
+    {
+     "meaning": "The property that pulls a liquid surface tight and raises the pressure inside a bubble by 2σ/r; refrigerants have much lower surface tension than water.",
+     "example": "Water at 100 °C has a surface tension of 0.059 N/m; R-134a at 5 °C only 0.011 N/m.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "nucleate-boiling"
    ]
   },
   {

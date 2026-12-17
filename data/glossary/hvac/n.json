@@ -63,6 +63,43 @@
    ]
   },
   {
+   "id": "non-condensable-gas",
+   "word": "non-condensable gas",
+   "kind": "term",
+   "pos": "noun",
+   "say": "non-kon-DEN-suh-bul GAS",
+   "short": "a gas such as air that does not condense at the condenser's conditions",
+   "senses": [
+    {
+     "meaning": "A gas trapped in a refrigerant circuit that collects at the condensing surface, slows condensation and adds its partial pressure to the condenser pressure.",
+     "example": "Air in a condenser shows as a pressure above the saturation pressure of the liquid leaving it.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "film-condensation"
+   ]
+  },
+  {
+   "id": "nucleate-boiling",
+   "word": "nucleate boiling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NYOO-klee-ut BOY-ling",
+   "short": "boiling in which bubbles grow from small pits in a heated wall",
+   "senses": [
+    {
+     "meaning": "The boiling regime between the onset of bubbles and the critical heat flux; bubbles from wall cavities stir the liquid, so the heat flux rises about as the cube of the wall superheat.",
+     "example": "The tubes of a flooded chiller evaporator work in nucleate boiling at a few kelvin of wall superheat.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "critical-heat-flux",
+    "superheat"
+   ]
+  },
+  {
    "id": "number-of-transfer-units",
    "word": "number of transfer units",
    "kind": "term",
