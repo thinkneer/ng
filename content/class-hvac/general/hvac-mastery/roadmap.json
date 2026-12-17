@@ -24,7 +24,8 @@
         "The state of refrigerant at any point in a circuit from two measured properties",
         "Whether a manufacturer's claimed COP is possible at given indoor and outdoor temperatures"
       ],
-      "checkpoint": "A split AC removes 3.5 kW from a room at 24 °C while it is 40 °C outside and draws 1.1 kW. Find the heat rejected outdoors, the actual COP, the Carnot COP between those temperatures, and the entropy generated per second. Then explain in three lines where the lost work goes."
+      "checkpoint": "A split AC removes 3.5 kW from a room at 24 °C while it is 40 °C outside and draws 1.1 kW. Find the heat rejected outdoors, the actual COP, the Carnot COP between those temperatures, and the entropy generated per second. Then explain in three lines where the lost work goes.",
+      "also": [{"label": "ASHRAE Fundamentals companion, Ch 2: Thermodynamics and Refrigeration Cycles", "url": "#/hvac/ashrae-companion/ch-02"}]
     },
     {
       "id": "heat-and-flow",
@@ -59,7 +60,8 @@
         "Why a system loses capacity on a hot day, worked out from the cycle, not guessed",
         "Whether a two-stage or cascade system is worth it for a given low temperature"
       ],
-      "checkpoint": "A cold room needs 20 kW at −25 °C evaporating, with 45 °C condensing. Solve a single-stage R-404A-like cycle and a two-stage cycle with flash intercooling on paper, compare power and discharge temperature, and argue which you would build."
+      "checkpoint": "A cold room needs 20 kW at −25 °C evaporating, with 45 °C condensing. Solve a single-stage R-404A-like cycle and a two-stage cycle with flash intercooling on paper, compare power and discharge temperature, and argue which you would build.",
+      "also": [{"label": "ASHRAE Fundamentals companion, Ch 2: Thermodynamics and Refrigeration Cycles", "url": "#/hvac/ashrae-companion/ch-02"}]
     },
     {
       "id": "components",
@@ -94,7 +96,8 @@
         "The state after mixing return and fresh air, and the coil load it creates",
         "Why a room feels clammy at 24 °C and what to change to fix it"
       ],
-      "checkpoint": "Plot, on a blank chart you draw yourself, the path of 1 kg/s of outdoor air at 38 °C and 50 % RH cooled to 13 °C saturated and reheated to 17 °C. Find the coil load, the water condensed and the reheat, and explain why the reheat is wasteful and how to avoid it."
+      "checkpoint": "Plot, on a blank chart you draw yourself, the path of 1 kg/s of outdoor air at 38 °C and 50 % RH cooled to 13 °C saturated and reheated to 17 °C. Find the coil load, the water condensed and the reheat, and explain why the reheat is wasteful and how to avoid it.",
+      "also": [{"label": "ASHRAE Fundamentals companion, Ch 1: Psychrometrics", "url": "#/hvac/ashrae-companion/ch-01"}]
     },
     {
       "id": "loads",

@@ -140,6 +140,26 @@
    ]
   },
   {
+   "id": "lorenz-cycle",
+   "word": "Lorenz cycle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOR-ents SY-kul",
+   "short": "the reversible cycle whose temperatures follow streams that change temperature",
+   "senses": [
+    {
+     "meaning": "An ideal refrigeration cycle that takes heat from, and gives heat to, streams whose temperatures change, staying just beside them all the way. Its COP uses the entropic mean temperature of each stream and is higher than the Carnot COP for the stream extremes.",
+     "example": "For water cooled from 12 to 7 °C and condenser water from 32 to 37 °C, the Lorenz COP is 11.3 against a Carnot 9.34.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "reversed-carnot-cycle",
+    "temperature-glide",
+    "zeotropic-blend"
+   ]
+  },
+  {
    "id": "loss-coefficient",
    "word": "loss coefficient",
    "kind": "term",

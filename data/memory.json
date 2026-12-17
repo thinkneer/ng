@@ -7157,6 +7157,35 @@
    "card": true
   }
  ],
+ "ashrae-companion/ch-02": [
+  {
+   "id": "ch02-box-on-ph",
+   "title": "Which way round the p–h box?",
+   "trick": "**Boil low, Squeeze up, Cool high, Drop down**",
+   "meaning": [
+    "**Evaporator** along the bottom, **compressor** up and to the right, **condenser** along the top, **valve** straight down."
+   ],
+   "prompt": "In what order do the four lines of the cycle run on a p–h chart?"
+  },
+  {
+   "id": "ch02-gouy-stodola",
+   "title": "How much work does a device waste?",
+   "trick": "**Lost work = T-nought times S-gen**",
+   "meaning": [
+    "Multiply the entropy a device makes by the **sink temperature in kelvin**: $\\dot W_\\text{lost} = T_0\\,\\dot S_\\text{gen}$."
+   ],
+   "prompt": "What do you multiply a device's entropy generation by to get its lost work?"
+  },
+  {
+   "id": "gouy-stodola",
+   "title": "Lost work = T-nought times S-gen",
+   "trick": "Lost work = T-nought times S-gen",
+   "meaning": [
+    "Multiply the entropy a device makes by the sink temperature in kelvin to get the work it wastes."
+   ],
+   "card": true
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",

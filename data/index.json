@@ -15489,11 +15489,39 @@
                       "number": 2,
                       "title": "Thermodynamics and Refrigeration Cycles",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "Steady-flow energy and entropy balances · Carnot COP and lift · the ideal vapour-compression cycle on p–h · superheat, subcooling, isentropic efficiency · exergy audit of a chiller · Lorenz cycle and glide · flash economiser · absorption limit · Gulf",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 5,
+                        "figure": 1,
+                        "draw": 1,
+                        "mnemonic": 2,
+                        "graph": 1,
+                        "fill": 1,
+                        "explain": 1,
+                        "steps": 1
+                      },
+                      "words": 3986,
+                      "read_minutes": 15,
+                      "cards": 13,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-03",
@@ -16002,10 +16030,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 41
               },
               "exam_mode": null
