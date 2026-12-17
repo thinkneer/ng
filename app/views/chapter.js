@@ -175,7 +175,6 @@ function chapterTiles(ctx) {
     ch.items?.fulltext ? chTile(r('text'), 'note', 'Full text', esc(ft.author || 'The whole work'), unit) : '',
     ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
     /^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : '',
-    sub.handbook ? chTile(r('book'), 'book', 'Handbook', 'Your PDF, with our notes', unit) : '',
     '<span data-linksbtn hidden></span>',
     chTile(null, 'highlight', hi ? 'हाइलाइट' : 'My highlights', hi ? 'आपके नोट्स' : 'And my notes', unit, 'data-hl'),
     chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),

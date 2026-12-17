@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 17 Dec, run 94 (english-elective story-03 A Wedding in Brownsville): a twist-ending ghost story is taught twice: once forwards in the book's order, then a "read it backwards" figure (the route with a pin on every planted clue) that becomes the draw, a card and the la5 plan.
+- Keep the open ending open in every file: "strongly suggests", a three-readings fill, a Must-know trap; never state the death as fact.
+- In-copyright story: describe each extract in the case stem in our words; the great line is a ≤ 8-word key phrase with `full_line: false`.
+- Card tags must be lower-case (`^[a-z0-9-]+$`): "Gretl" failed the build; the dictionary insert by word kept the letter files' diffs small.
+- Holocaust content: tell it through the text's own device (party talk listing the dead), keep the book's period words out of our notes, and add one factual side note (survivor guilt) rather than a history section.
 - 17 Dec, run 93 (english-elective story-02 Eveline): a public-domain story changes the method: extract questions can quote the text (3 cases quoted), great lines take full lines, and the Full text button gets the whole story (Gutenberg) with a plate; check §4f dates first (author's death + 60, publication before 1931).
 - A story where "nothing happens" works as one section per movement of her mind (window, field, home, father, Frank, organ, quay), then method, symbols, themes, language; the textbook's Appreciation questions name the symbols and images to teach.
 - One tug-of-war figure (STAY pins vs GO pins, a gold railing) carries the conflict into the ng-draw, a card and the la5 plan; pins on a small railing hide it, so enlarge the object before pinning it.

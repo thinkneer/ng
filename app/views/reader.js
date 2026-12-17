@@ -21,27 +21,12 @@ const VIEWS = {
   book: { label: 'Textbook', icon: 'book', sub: 'The NCERT text, with In one breath after each part' },
   mixed: { label: 'Mixed', icon: 'layers', sub: 'Each part of the textbook, then our notes on it' },
 };
-const HANDBOOK_VIEWS = {
-  notes: VIEWS.notes,
-  book: { label: 'Handbook', icon: 'book', sub: 'Your Handbook PDF as text, with In one breath where our notes match' },
-  mixed: { label: 'Mixed', icon: 'layers', sub: 'Each part of the Handbook, then our notes on it' },
-};
 export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null, book = null, jump = null }) {
   if (lib) { text = true; unit = { colour: lib.colour, id: '', name: '' }; ch = { id: lib.key, title: lib.title, number: '' }; }
   if (book) jump = book.jump;
   const BOOK = book; // (inside mount, `book` is the page element)
   // Our notes ↔ the student's NCERT book: one tap switches, at the same section
   let sw = book?.switch || null;
-  if (!book && !lib && !text && sub?.handbook) {
-    // a companion book: Notes · Handbook · Mixed once the reader's own Handbook PDF is on this phone
-    const H = await import('../handbook.js').catch(() => null);
-    const rec = H && await H.handbook.get(sub.id).catch(() => null);
-    if (rec?.starts?.[ch.id]) {
-      const { slug } = await import('../bookflow.js');
-      const at = (tab) => (h) => routeFor(cls.id, stream.id, sub.id, ch.id, tab) + (h ? '/n-' + slug(h.textContent) : '');
-      sw = { current: 'notes', names: HANDBOOK_VIEWS, views: { notes: () => null, book: at('book'), mixed: at('mixed') } };
-    }
-  }
   if (!book && !lib && !text && /^(9|10|11|12)$/.test(cls.id)) {
     const B = await import('../books.js').catch(() => null);
     const bk = B && await B.books.forChapter(sub.id, ch.id).catch(() => null);
@@ -67,7 +52,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
         <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
-          ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon((sw.names || VIEWS)[sw.current].icon)}<span>${(sw.names || VIEWS)[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
+          ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon(VIEWS[sw.current].icon)}<span>${VIEWS[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
           <button class="icon-btn" type="button" data-contents aria-label="Contents">${raw(icon('menu'))}</button>
           <button class="icon-btn" type="button" data-aa aria-label="Text and page settings"><span class="rd__aa">Aa</span></button>
         </div>
@@ -232,7 +217,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         if (prefs().mode === 'pages') { for (const h of hs) if (pageOf(h) <= R.page) cur = h; }
         else for (const h of hs) if (h.getBoundingClientRect().top <= top + rd.clientHeight / 3) cur = h;
         if (!BOOK) cur = cur && cur.tagName === 'H3' ? [...content.querySelectorAll('h2')].filter((h) => h.compareDocumentPosition(cur) & Node.DOCUMENT_POSITION_FOLLOWING).pop() || null : cur;
-        const s = openSheet({ title: 'Read as', content: `<div class="list">${Object.entries(sw.names || VIEWS).map(([k, v]) => `<button class="list__item has-leading" type="button" data-view="${k}"${k === sw.current ? ' aria-current="true"' : ''}><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon(v.icon)}</span><span class="list__body"><span class="list__title">${v.label}</span><span class="list__sub">${v.sub}</span></span>${k === sw.current ? `<span class="list__trailing">${icon('check')}</span>` : ''}</button>`).join('')}</div>` });
+        const s = openSheet({ title: 'Read as', content: `<div class="list">${Object.entries(VIEWS).map(([k, v]) => `<button class="list__item has-leading" type="button" data-view="${k}"${k === sw.current ? ' aria-current="true"' : ''}><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon(v.icon)}</span><span class="list__body"><span class="list__title">${v.label}</span><span class="list__sub">${v.sub}</span></span>${k === sw.current ? `<span class="list__trailing">${icon('check')}</span>` : ''}</button>`).join('')}</div>` });
         s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-view]'); if (!b) return; s.close(); if (b.dataset.view !== sw.current) location.hash = sw.views[b.dataset.view](cur); });
       });
       el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()), breaths: !!rd.querySelector('.ft-breath') }));
