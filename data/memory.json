@@ -7877,6 +7877,82 @@
    "card": true
   }
  ],
+ "feynman-1/ch-08": [
+  {
+   "id": "l08-zoom-in",
+   "title": "Speed at an instant",
+   "trick": "**Zoom in until the curve looks straight**",
+   "meaning": [
+    "On a tiny enough piece of the distance–time graph the curve is a straight line; its slope is the **speed at that instant**."
+   ],
+   "prompt": "How do you find the speed at an instant from a distance–time graph?"
+  },
+  {
+   "id": "l08-slope-and-area",
+   "title": "Climbing and descending the ladder",
+   "trick": "**Slope goes up the ladder, area comes back down**",
+   "meaning": [
+    "Position → (slope) → velocity → (slope) → acceleration. Going back: acceleration → (area) → velocity → (area) → position."
+   ],
+   "prompt": "How are position, velocity and acceleration linked by slopes and areas?"
+  },
+  {
+   "id": "zoom-in",
+   "title": "Zoom in until it's straight",
+   "trick": "Zoom in until it's straight",
+   "meaning": [
+    "On a tiny enough piece any smooth curve looks straight; its slope is the speed now."
+   ],
+   "card": true
+  },
+  {
+   "id": "slope-area-ladder",
+   "title": "Slope up, area down",
+   "trick": "Slope up, area down",
+   "meaning": [
+    "Slopes climb from position to velocity to acceleration; areas come back down."
+   ],
+   "card": true
+  }
+ ],
+ "feynman-1/ch-09": [
+  {
+   "id": "l09-each-direction",
+   "title": "Components keep to themselves",
+   "trick": "**Each direction minds its own business**",
+   "meaning": [
+    "$F_x$ changes only $v_x$, $F_y$ only $v_y$. A thrown ball: steady across, free fall down."
+   ],
+   "prompt": "How does Newton's law treat motion in different directions?"
+  },
+  {
+   "id": "l09-leapfrog",
+   "title": "The half-step trick",
+   "trick": "**Velocities live between the ticks**",
+   "meaning": [
+    "Keep positions at $t = 0, \\epsilon, 2\\epsilon, \\ldots$ and velocities at $\\epsilon/2, 3\\epsilon/2, \\ldots$: each moves the other along, like leapfrog."
+   ],
+   "prompt": "Where does the step method keep the velocities, and why?"
+  },
+  {
+   "id": "own-business",
+   "title": "Each direction minds its own business",
+   "trick": "Each direction minds its own business",
+   "meaning": [
+    "A thrown ball: steady across, free fall down, a parabola together."
+   ],
+   "card": true
+  },
+  {
+   "id": "leapfrog",
+   "title": "Velocities live between the ticks",
+   "trick": "Velocities live between the ticks",
+   "meaning": [
+    "Start-of-step velocities make a spring's swing grow by 80 % in one period at ε = 0.2; half steps keep it."
+   ],
+   "card": true
+  }
+ ],
  "ielts/ch-01": [
   {
    "id": "ie01-same-different",

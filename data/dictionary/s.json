@@ -620,6 +620,27 @@
    ]
   },
   {
+   "id": "simple-harmonic-motion",
+   "word": "simple harmonic motion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIM-pul har-MON-ik MOH-shun",
+   "short": "a smooth swing, x = A cos ωt, from a restoring force ∝ distance",
+   "senses": [
+    {
+     "meaning": "The back-and-forth motion x = A cos(ωt + φ) produced when the force pulling back is proportional to the distance from the centre; its period does not depend on how large the swing is.",
+     "example": "A mass on a spring and a small pendulum swing in simple harmonic motion.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "hookes-law"
+   ]
+  },
+  {
    "id": "single-minded",
    "word": "single-minded",
    "kind": "word",
@@ -963,6 +984,27 @@
     "unplanned",
     "natural",
     "impulsive"
+   ]
+  },
+  {
+   "id": "spring-constant",
+   "word": "spring constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPRING KON-stunt",
+   "short": "a spring's stiffness k: force per metre of stretch",
+   "senses": [
+    {
+     "meaning": "The stiffness k of a spring in Hooke's law F = −kx, measured in newtons per metre; a larger k means a stiffer spring and a faster swing.",
+     "example": "A spring with spring constant 50 N/m needs 5 N to stretch it 10 cm.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "hookes-law"
    ]
   },
   {
@@ -3311,6 +3353,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The steepness of a graph: rise divided by run. The slope of a distance–time graph is the speed; of a speed–time graph, the acceleration.",
+     "example": "The slope of the tangent to s = 4.9t² at t = 2 s is 19.6 m/s.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],

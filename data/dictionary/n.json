@@ -139,6 +139,29 @@
    ]
   },
   {
+   "id": "newtons-second-law",
+   "word": "Newton's second law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NYOO-tunz SEK-und LAW",
+   "short": "force equals the rate of change of momentum, F = dp/dt",
+   "senses": [
+    {
+     "meaning": "The force on a body equals the rate at which its momentum changes, F = dp/dt; for a fixed mass, F = ma. It predicts motion once a separate law says what the force is.",
+     "example": "By Newton's second law, 48 N stops a 0.16 kg ball at 30 m/s in 0.1 s.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "momentum",
+    "force",
+    "inertia"
+   ]
+  },
+  {
    "id": "nosey",
    "word": "nosey",
    "kind": "word",
@@ -293,6 +316,28 @@
    ],
    "related": [
     "dna"
+   ]
+  },
+  {
+   "id": "numerical-method",
+   "word": "numerical method",
+   "kind": "term",
+   "pos": "noun",
+   "say": "nyoo-MER-i-kul METH-ud",
+   "short": "solving an equation by plain arithmetic in small steps",
+   "senses": [
+    {
+     "meaning": "A way of solving equations with arithmetic rather than a formula, for example by moving a body forward in small time steps using the force at each step.",
+     "example": "A numerical method with steps of 0.2 s matches the spring's exact cos t to two decimals.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "time-step",
+    "leapfrog-method"
    ]
   },
   {

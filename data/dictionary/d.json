@@ -298,6 +298,29 @@
    ]
   },
   {
+   "id": "derivative",
+   "word": "derivative",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-RIV-uh-tiv",
+   "short": "the rate of change: a vanishing change in one thing over another",
+   "senses": [
+    {
+     "meaning": "The limit of the ratio of a small change in one quantity to the small change in another that causes it, as both shrink to zero; on a graph, the slope of the tangent. Speed is the derivative of distance with respect to time.",
+     "example": "The derivative of 4.9t² with respect to t is 9.8t.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "integral",
+    "limit",
+    "calculus"
+   ]
+  },
+  {
    "id": "despondent",
    "word": "despondent",
    "kind": "word",
@@ -437,6 +460,27 @@
     "dielectric-constant",
     "polarisation",
     "capacitor"
+   ]
+  },
+  {
+   "id": "differential-equation",
+   "word": "differential equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dif-uh-REN-shul i-KWAY-zhun",
+   "short": "an equation linking a quantity to its own rates of change",
+   "senses": [
+    {
+     "meaning": "An equation that connects a quantity with its derivatives, such as m d²x/dt² = −kx for a spring; solving it means finding how the quantity changes in time.",
+     "example": "Newton's law with a force law becomes a differential equation for the position.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "initial-conditions"
    ]
   },
   {
