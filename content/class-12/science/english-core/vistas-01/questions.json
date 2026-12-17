@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "plot",
     "stem": "What was the date on the newspaper Charley saw on the third level?",
-    "options": ["July 18, 1894", "June 11, 1894", "June 11, 1984", "July 18, 1984"],
+    "options": [
+      "July 18, 1894",
+      "June 11, 1894",
+      "June 11, 1984",
+      "July 18, 1984"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** The World, June 11, 1894; July 18, 1894 is the postmark on the first-day cover."
+    "model_answer": "**(b)** *The World* on the third level was later traced to June 11, 1894; July 18, 1894 is the postmark on Sam's first-day cover.",
+    "hint": "Two 1894 dates appear: one on a newspaper, one on a postmark."
   },
   {
     "id": "eng-vistas-01-q02",
@@ -28,7 +34,8 @@
       "The town already had a psychiatrist"
     ],
     "answer": "B",
-    "model_answer": "**(b)** The story's closing joke: in peaceful 1894 Galesburg nobody needs a psychiatrist, so Sam buys into hay, feed and grain."
+    "model_answer": "**(b)** The closing joke: in peaceful 1894 Galesburg nobody is anxious, so Sam, revealed in the last line as the psychiatrist, turns to hay, feed and grain.",
+    "hint": "Think about what a psychiatrist treats, and what peaceful Galesburg of 1894 lacked."
   },
   {
     "id": "eng-vistas-01-q03",
@@ -45,47 +52,83 @@
         "id": "a",
         "stem": "Name two details of the room that told Charley it was old-fashioned.",
         "marks": 1,
-        "model_answer": "Any two: wooden information booth, open-flame gaslights, brass spittoons, fewer ticket windows.",
-        "scheme": [{ "step": "Two correct details", "marks": 1 }]
+        "model_answer": "Any two: a <u>wooden information booth</u>, <u>open-flame gaslights</u>, <u>brass spittoons</u>, fewer ticket windows and train gates.",
+        "scheme": [
+          {
+            "step": "Two correct details",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "The man in the booth wore (A) a baseball cap (B) a green eyeshade and sleeve-protectors (C) a railway uniform with badges (D) a top hat",
         "marks": 1,
-        "options": ["a baseball cap", "a green eyeshade and sleeve-protectors", "a railway uniform with badges", "a top hat"],
-        "answer": "B",
-        "model_answer": "(B) The dress of a clerk of the 1890s.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) <mark>a green eyeshade and long black sleeve protectors</mark>, the dress of a clerk of the 1890s.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a baseball cap",
+          "a green eyeshade and sleeve-protectors",
+          "a railway uniform with badges",
+          "a top hat"
+        ],
+        "answer": "B"
       },
       {
         "id": "c",
         "stem": "What finally confirmed the year for Charley?",
         "marks": 1,
-        "model_answer": "A copy of The World — a paper no longer published — dated June 11, 1894, on the newsstand.",
-        "scheme": [{ "step": "The World dated June 11, 1894", "marks": 1 }]
+        "model_answer": "<mark>A copy of *The World*</mark>, a paper no longer published, in a newsboy's stack, with a story about President Cleveland; later traced in library files to <u>June 11, 1894</u>.",
+        "scheme": [
+          {
+            "step": "The World; June 11, 1894",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "How were the people dressed?",
         "marks": 1,
-        "model_answer": "In 1890s style — derby hats, four-button suits with tiny lapels, handlebar moustaches; women in leg-of-mutton sleeves and long skirts over high-buttoned shoes.",
-        "scheme": [{ "step": "1890s dress with one or two details", "marks": 1 }]
+        "model_answer": "In <u>1890s style</u>: derby hats, four-button suits with tiny lapels, handlebar moustaches; a woman in leg-of-mutton sleeves and skirts to her high-buttoned shoes.",
+        "scheme": [
+          {
+            "step": "1890s dress with one or two details",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "What effect do these precise details have on the reader?",
         "marks": 1,
-        "model_answer": "They make the impossible seem real and convincing — the fantasy gains credibility.",
-        "scheme": [{ "step": "Realism / credibility of the fantasy", "marks": 1 }]
+        "model_answer": "They make the impossible <u>seem real and convincing</u>: the fantasy gains <u>credibility</u>.",
+        "scheme": [
+          {
+            "step": "Realism / credibility of the fantasy",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What did Charley want to do as soon as he realised where he was?",
         "marks": 1,
-        "model_answer": "Buy two tickets to Galesburg, Illinois, for himself and Louisa.",
-        "scheme": [{ "step": "Two tickets to Galesburg", "marks": 1 }]
+        "model_answer": "Buy <u>two tickets to Galesburg, Illinois</u>, for himself and Louisa.",
+        "scheme": [
+          {
+            "step": "Two tickets to Galesburg",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Any two: a <u>wooden information booth</u>, <u>open-flame gaslights</u>, <u>brass spittoons</u>, fewer ticket windows and train gates.\n\n**(b)** (B) <mark>a green eyeshade and long black sleeve protectors</mark>, the dress of a clerk of the 1890s.\n\n**(c)** <mark>A copy of *The World*</mark>, a paper no longer published, in a newsboy's stack, with a story about President Cleveland; later traced in library files to <u>June 11, 1894</u>.\n\n**(d)** In <u>1890s style</u>: derby hats, four-button suits with tiny lapels, handlebar moustaches; a woman in leg-of-mutton sleeves and skirts to her high-buttoned shoes.\n\n**(e)** They make the impossible <u>seem real and convincing</u>: the fantasy gains <u>credibility</u>.\n\n**(f)** Buy <u>two tickets to Galesburg, Illinois</u>, for himself and Louisa.\n\n:::tip Your answer must contain\n- two old-fashioned details\n- the right option letter\n- The World and its date\n- 1890s dress\n- realism makes fantasy credible\n- two tickets to Galesburg\n:::\n\n**Marks are lost for:** giving July 18, 1894 (the postmark) as the newspaper's date, or listing modern details."
   },
   {
     "id": "eng-vistas-01-q04",
@@ -95,12 +138,18 @@
     "stars": 3,
     "label": "PYQ-style",
     "topic": "Sam's diagnosis",
-    "stem": "What did Sam, the psychiatrist, say about Charley's experience of the third level? (40–50 words)",
-    "hint": "Waking-dream wish fulfilment; unhappy; insecurity, fear, war, worry; escape; stamp collecting too.",
-    "model_answer": "Sam called the third level a waking-dream wish fulfilment. He said Charley was unhappy, because the modern world is full of insecurity, fear, war and worry, and he wanted to escape to a calmer time. When Louisa objected, Sam added that everybody wants to escape — even stamp collecting is a temporary refuge from reality.",
+    "stem": "What did the psychiatrist friend say about Charley's experience of the third level? (40–50 words)",
+    "hint": "Waking-dream wish fulfilment; unhappy; insecurity, fear, war, worry; the friends and the stamps.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe called it a <mark>waking-dream wish fulfilment</mark>. Charley was <u>unhappy</u>, he said, because the modern world is full of <u>insecurity, fear, war and worry</u>, and he simply wanted to <u>escape</u>. Charley's other friends agreed and even called his stamp collecting a temporary refuge from reality.\n\n:::tip Your answer must contain\n- waking-dream wish fulfilment\n- unhappy; modern insecurity; wish to escape\n- friends agree; stamps as refuge\n:::\n\n**Marks are lost for:** saying the psychiatrist believed in the third level, or giving Charley's retort as the psychiatrist's words.",
     "scheme": [
-      { "step": "Waking-dream wish fulfilment; Charley unhappy, wants to escape modern insecurity", "marks": 1 },
-      { "step": "Everybody escapes; stamp collecting as refuge", "marks": 1 }
+      {
+        "step": "Waking-dream wish fulfilment; Charley unhappy, wants to escape modern insecurity",
+        "marks": 1
+      },
+      {
+        "step": "Friends agree; stamp collecting as a refuge",
+        "marks": 1
+      }
     ]
   },
   {
@@ -112,11 +161,17 @@
     "label": "PYQ-style",
     "topic": "Galesburg",
     "stem": "Why did Charley want to go to Galesburg of 1894? (40–50 words)",
-    "hint": "Birthplace; grandfather's town; peace, lawns, long evenings; no wars.",
-    "model_answer": "Galesburg was Charley's birthplace, and from his grandfather he knew it as a wonderful town of big frame houses, huge lawns and trees meeting over the streets, where people sat out through long summer evenings among fireflies. In 1894 the world was peaceful — the two World Wars were decades away — and that calm was what Charley longed for.",
+    "hint": "The town of his schooldays; lawns, trees, long evenings; peace before the wars.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nGalesburg, where Charley went to school, was a <u>wonderful town</u> of big frame houses, huge lawns and trees roofing the streets. In 1894 <u>summer evenings were long</u>, people sat out among fireflies, and <mark>the world was peaceful, with both World Wars decades away</mark>. That calm was what he longed for.\n\n:::tip Your answer must contain\n- the town of his schooldays, with details\n- peace; wars decades away\n- escape from modern worry\n:::\n\n**Marks are lost for:** calling Galesburg his birthplace, or giving no reason beyond 'he liked it'.",
     "scheme": [
-      { "step": "Birthplace; grandfather's idyllic Galesburg with details", "marks": 1 },
-      { "step": "Peace, no wars — escape from modern worry", "marks": 1 }
+      {
+        "step": "Galesburg with two or three details",
+        "marks": 1
+      },
+      {
+        "step": "Peace, no wars: escape from modern worry",
+        "marks": 1
+      }
     ]
   },
   {
@@ -128,11 +183,17 @@
     "label": "PYQ-style",
     "topic": "first-day cover",
     "stem": "What was the first-day cover Charley found, and why was it significant? (40–50 words)",
-    "hint": "Envelope with stamp posted on issue day; to grandfather; Galesburg July 18, 1894; Sam's letter; never there before.",
-    "model_answer": "A first-day cover is an envelope carrying a new stamp, posted on the day the stamp is issued. Charley found one in his grandfather's collection addressed to his grandfather in Galesburg, postmarked July 18, 1894 — and it had never been there before. Inside was a letter from Sam saying he had reached the third level and Galesburg.",
+    "hint": "Envelope posted on a stamp's first day; addressed to the grandfather; July 18, 1894; sealed; Sam's letter.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nA first-day cover is an <u>envelope with a new stamp, posted on its first day</u> so the postmark proves the date. Charley found one addressed to his grandfather in Galesburg, <u>postmarked July 18, 1894</u>, sealed ever since. Inside was <mark>Sam's letter: he had found the third level</mark>.\n\n:::tip Your answer must contain\n- definition\n- grandfather, Galesburg, July 18, 1894, sealed\n- Sam's letter as proof\n:::\n\n**Marks are lost for:** saying Charley mailed it himself, or that it carried a June date.",
     "scheme": [
-      { "step": "Definition and the details (addressee, postmark, not there before)", "marks": 1 },
-      { "step": "Sam's letter — apparent proof of the third level", "marks": 1 }
+      {
+        "step": "Definition and the details (addressee, postmark, sealed)",
+        "marks": 1
+      },
+      {
+        "step": "Sam's letter: apparent proof of the third level",
+        "marks": 1
+      }
     ]
   },
   {
@@ -144,12 +205,21 @@
     "label": "PYQ-style",
     "topic": "escape vs reality",
     "stem": "Is the third level a real place or a medium of escape from the harsh realities of modern life? Discuss with reference to the story. (120–150 words)",
-    "hint": "Sam's view and its support → evidence for reality (details, clerk, cover, Sam's disappearance) → Finney's ambiguity → theme.",
-    "model_answer": "Finney builds the story so that both readings stand. Sam the psychiatrist calls the third level a waking-dream wish fulfilment: Charley is unhappy in a world of insecurity, fear, war and worry, and Galesburg of 1894 — long peaceful evenings on wide lawns — is the refuge his mind has invented. The reading fits: Charley stumbles on the level while lost in Grand Central's maze, and he can never find the corridor again. Even his stamp collecting is, in Sam's words, a temporary refuge from reality.\n\nYet the story resists this. The period details are exact, the clerk's suspicion of modern money is not what one dreams, and the first-day cover is a physical object with Sam's handwriting and an 1894 postmark. Sam really has disappeared, and the coin dealer confirms he bought eight hundred dollars of old currency.\n\nWhether real or imagined, the third level stands for the universal wish to escape the pressures of the present into a simpler, safer past — which is the story's true subject.",
+    "hint": "The psychiatrist's view and its support → evidence for reality (details, clerk, newspaper, cover, Sam) → ambiguity → theme.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nFinney builds the story so that both readings stand. Charley's psychiatrist friend calls the third level a <u>waking-dream wish fulfilment</u>: Charley is unhappy in a world of insecurity, fear, war and worry, and peaceful 1894 Galesburg is the refuge his mind invents. He finds the level while lost in Grand Central's maze and <u>can never find it again</u>.\n\nYet the story resists this. The period details are exact, the clerk's suspicion of modern money is not the stuff of dreams, and the newspaper is traced in library files. The <u>first-day cover</u>, sealed since 1894, holds Sam's letter, and the dealer confirms Sam's purchase of old currency.\n\nReal or imagined, <mark>the third level stands for the universal wish to escape the present into a simpler, safer past</mark>, which is the story's true subject.\n\n:::tip Your answer must contain\n- the diagnosis and evidence for escape\n- evidence for reality: details, clerk, newspaper, cover, Sam\n- ambiguity is deliberate\n- your conclusion on the theme\n:::\n\n**Marks are lost for:** retelling the plot without weighing evidence, or claiming one reading is certainly right.",
     "scheme": [
-      { "step": "Sam's view and the evidence supporting escape/fantasy", "marks": 2 },
-      { "step": "Evidence for reality: details, clerk, first-day cover, Sam's disappearance and purchase", "marks": 2 },
-      { "step": "Conclusion on ambiguity and the theme; expression and length", "marks": 1 }
+      {
+        "step": "The diagnosis and the evidence supporting escape/fantasy",
+        "marks": 2
+      },
+      {
+        "step": "Evidence for reality: details, clerk, newspaper, first-day cover, Sam",
+        "marks": 2
+      },
+      {
+        "step": "Conclusion on ambiguity and the theme; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -161,13 +231,631 @@
     "label": "PYQ-style",
     "topic": "Sam",
     "stem": "Sam, who explained away Charley's experience, ends up on the third level himself. Trace Sam's role in the story and explain the irony of the ending. (120–150 words)",
-    "hint": "Diagnosis → Louisa's objection → disappearance → first-day cover letter → 800 dollars, feed business → irony.",
-    "model_answer": "Sam enters the story as the voice of reason. A psychiatrist and Charley's friend, he explains the third level as a waking-dream wish fulfilment: Charley is unhappy, the modern world is full of insecurity, fear, war and worry, and he wants to escape. When Louisa bristles, Sam softens it — everyone wants to escape, even a stamp collector seeks a temporary refuge from reality.\n\nThen Sam vanishes. In his grandfather's stamp collection Charley finds a first-day cover postmarked Galesburg, July 18, 1894, containing a letter in Sam's handwriting: he has found the third level, Galesburg is as lovely as Charley said, and Charley and Louisa should keep looking. The coin dealer confirms Sam bought eight hundred dollars of old-style currency — enough, Charley notes, for a hay, feed and grain business.\n\nThe irony is complete: the man who diagnosed the escape wish has escaped, and he could never resume his old profession, for a psychiatrist has no clients in a town without worry.",
+    "hint": "Diagnosis → disappearance → first-day cover letter → 800 dollars, feed business → the last-line reveal and its irony.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nSam enters as the <u>voice of reason</u>. As Charley's psychiatrist friend, unnamed until the end, he calls the third level a waking-dream wish fulfilment: Charley is unhappy and wants to escape a world of insecurity, fear, war and worry.\n\nThen Sam Weiner vanishes. Among his oldest first-day covers Charley finds one addressed to his grandfather, <u>postmarked Galesburg, July 18, 1894</u>, with Sam's letter inside: he found the third level, a piano plays down the street, he is invited for lemonade, and Charley and Louisa should keep looking. Sam has bought eight hundred dollars of old currency for a hay, feed and grain business.\n\nThe last line reveals that <mark>Sam was the psychiatrist</mark>. The man who diagnosed the escape wish has escaped, and he cannot resume his old work, because peaceful 1894 Galesburg needs no psychiatrist.\n\n:::tip Your answer must contain\n- the diagnosis\n- disappearance and the first-day cover letter\n- 800 dollars; feed business\n- the reveal and the irony\n:::\n\n**Marks are lost for:** adding details the letter does not have, or missing that the name is revealed only at the end.",
     "scheme": [
-      { "step": "Sam's diagnosis and the stamp-collecting remark", "marks": 1.5 },
-      { "step": "Disappearance, first-day cover letter, purchase of old currency", "marks": 2 },
-      { "step": "The irony explained (sceptic escapes; psychiatrist useless in 1894)", "marks": 1 },
-      { "step": "Expression and length", "marks": 0.5 }
+      {
+        "step": "Sam's diagnosis",
+        "marks": 1.5
+      },
+      {
+        "step": "Disappearance, first-day cover letter, purchase of old currency",
+        "marks": 2
+      },
+      {
+        "step": "The irony explained (sceptic escapes; psychiatrist useless in 1894)",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 0.5
+      }
     ]
+  },
+  {
+    "id": "eng-vistas-01-q09",
+    "chapter": "vistas-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diagnosis",
+    "stem": "The psychiatrist friend describes Charley's third level as",
+    "options": [
+      "a forgotten railway platform",
+      "a waking-dream wish fulfilment",
+      "a joke to annoy his wife",
+      "a sign of overwork only"
+    ],
+    "answer": "B",
+    "hint": "His phrase joins dream and wish.",
+    "model_answer": "**(b)** He means Charley's mind created it out of a wish to escape.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q10",
+    "chapter": "vistas-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "When the 1894 clerk warns that Charley won't get far if he is trying to 'skin' him, he means Charley is trying to",
+    "options": [
+      "insult him",
+      "cheat him",
+      "frighten him",
+      "hurry him"
+    ],
+    "answer": "B",
+    "hint": "Old American slang about money.",
+    "model_answer": "**(b)** To *skin* someone is old slang for cheating them out of money; the bills look fake to him.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q11",
+    "chapter": "vistas-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "money",
+    "stem": "Charley's three hundred dollars bought less than two hundred dollars of old-style bills because",
+    "options": [
+      "the bank charged him a fee",
+      "coin dealers sell old money at a premium",
+      "1894 bills were worth less than modern ones",
+      "he spent part of it on stamps"
+    ],
+    "answer": "B",
+    "hint": "What does a collector pay above face value?",
+    "model_answer": "**(b)** Old money is a collector's item, so the dealer charges more than its face value.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q12",
+    "chapter": "vistas-01",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "stamp collecting",
+    "stem": "Choose the correct option. Assertion (A): Charley's grandfather took up stamp collecting as a refuge from reality. Reason (R): By all accounts, life in the grandfather's day was peaceful.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is false but R is true",
+      "A is true but R is false"
+    ],
+    "answer": "C",
+    "hint": "Charley uses the grandfather to argue against his friends.",
+    "model_answer": "**(c)** A is false: Charley says his grandfather needed no refuge. R is true, and it is exactly why he needed none.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q13",
+    "chapter": "vistas-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Sam's letter",
+    "stem": "Which of these does Sam's letter from Galesburg mention?",
+    "options": [
+      "a band playing in the park",
+      "a piano and singing on a neighbour's front porch",
+      "a baseball game on the lawn",
+      "a train ride to Chicago"
+    ],
+    "answer": "B",
+    "hint": "Read the letter for sounds and an invitation.",
+    "model_answer": "**(b)** Someone at the Daly's plays the piano, people on the porch sing an old song, and Sam is invited for lemonade.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q14",
+    "chapter": "vistas-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "first-day cover",
+    "stem": "Collectors never open a first-day cover because",
+    "options": [
+      "it may hold a private letter",
+      "its value lies in the sealed stamp and the postmark that proves the date",
+      "post offices forbid it",
+      "it is addressed to someone else"
+    ],
+    "answer": "B",
+    "hint": "What does the postmark prove?",
+    "model_answer": "**(b)** The stamp and postmark prove the first day of sale; only blank paper goes inside. That is why Sam's letter is such a shock.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q15",
+    "chapter": "vistas-01",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the opening passage in which the narrator says the presidents of two railroads would swear on a stack of timetables that Grand Central has only two levels, reports what his psychiatrist friend made of his claim and how his wife took it, and tells how his friends see his stamp collecting and his grandfather's. Answer the questions that follow.",
+    "hint": "Comic oath; the diagnosis; why the wife is annoyed; the refuge; the grandfather; the tone.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does 'swear on a stack of timetables' suggest about the railroad presidents?",
+        "marks": 1,
+        "model_answer": "They are <u>completely certain</u>, as if taking a solemn oath on the book of their own trade: a <u>comic</u> touch.",
+        "scheme": [
+          {
+            "step": "Certainty; comic oath",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "The psychiatrist calls the third level (A) a railway secret (B) a waking-dream wish fulfilment (C) a lie (D) a nightmare",
+        "marks": 1,
+        "model_answer": "(B) <mark>a waking-dream wish fulfilment</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a railway secret",
+          "a waking-dream wish fulfilment",
+          "a lie",
+          "a nightmare"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "c",
+        "stem": "Why is the narrator's wife annoyed?",
+        "marks": 1,
+        "model_answer": "The friend says her husband is <u>unhappy</u>, which seems to suggest she <u>does not make him happy</u>.",
+        "scheme": [
+          {
+            "step": "Unhappy seems to blame her",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What do the friends call a 'temporary refuge from reality'?",
+        "marks": 1,
+        "model_answer": "His <u>stamp collecting</u>.",
+        "scheme": [
+          {
+            "step": "Stamp collecting",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Why does the narrator bring in his grandfather?",
+        "marks": 1,
+        "model_answer": "The grandfather started the collection but <u>needed no refuge</u>: his times were <u>peaceful</u>.",
+        "scheme": [
+          {
+            "step": "Grandfather needed no refuge; peaceful times",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Describe the tone of the opening.",
+        "marks": 1,
+        "model_answer": "<u>Chatty, confident and lightly humorous</u>: he talks to us as if he expects disbelief.",
+        "scheme": [
+          {
+            "step": "Conversational, confident, humorous",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** They are <u>completely certain</u>, as if taking a solemn oath on the book of their own trade: a <u>comic</u> touch.\n\n**(b)** (B) <mark>a waking-dream wish fulfilment</mark>.\n\n**(c)** The friend says her husband is <u>unhappy</u>, which seems to suggest she <u>does not make him happy</u>.\n\n**(d)** His <u>stamp collecting</u>.\n\n**(e)** The grandfather started the collection but <u>needed no refuge</u>: his times were <u>peaceful</u>.\n\n**(f)** <u>Chatty, confident and lightly humorous</u>: he talks to us as if he expects disbelief.\n\n:::tip Your answer must contain\n- certainty; comic oath\n- the right option letter\n- unhappy seems to blame her\n- stamp collecting\n- grandfather needed no refuge\n- chatty, confident tone\n:::\n\n**Marks are lost for:** naming the psychiatrist as Sam here (the story keeps his name back), or calling the tone angry.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q16",
+    "chapter": "vistas-01",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Charley decides he wants two tickets to Galesburg, describes the town of 1894 with its frame houses, lawns, trees and long summer evenings, and then counts out his money at the window, where the clerk stares at the bills and glances at his cash drawer. Answer the questions that follow.",
+    "hint": "Two tickets; the town; the wars; the money; the clerk's hint; Charley's wry last thought.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why does Charley want two tickets?",
+        "marks": 1,
+        "model_answer": "For <u>himself and Louisa</u>, to live in the <u>peaceful past</u>.",
+        "scheme": [
+          {
+            "step": "Himself and Louisa; peaceful past",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Name two features of Galesburg in 1894.",
+        "marks": 1,
+        "model_answer": "Any two: big <u>frame houses</u>, huge <u>lawns</u>, trees roofing the streets, <u>long summer evenings</u> with fireflies.",
+        "scheme": [
+          {
+            "step": "Two features",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why does he mention the two World Wars?",
+        "marks": 1,
+        "model_answer": "To show 1894 was <mark>before the century's great wars</mark>: a world without that fear.",
+        "scheme": [
+          {
+            "step": "Peace before the wars",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Why does the clerk say 'that ain't money'?",
+        "marks": 1,
+        "model_answer": "Charley's bills are <u>modern</u>; the money of 1894 was <u>larger and looked different</u>.",
+        "scheme": [
+          {
+            "step": "Modern bills look fake",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "The clerk glances at the cash drawer to (A) count his change (B) hint that he can deal with a cheat (C) show it is empty (D) put the bills away",
+        "marks": 1,
+        "model_answer": "(B) <mark>hint that he can deal with a cheat</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "count his change",
+          "hint that he can deal with a cheat",
+          "show it is empty",
+          "put the bills away"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "f",
+        "stem": "What does Charley's remark about jail show about him?",
+        "marks": 1,
+        "model_answer": "<u>Wry humour</u> and good sense: he sees the danger and <u>leaves fast</u>.",
+        "scheme": [
+          {
+            "step": "Humour; quick sense of danger",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** For <u>himself and Louisa</u>, to live in the <u>peaceful past</u>.\n\n**(b)** Any two: big <u>frame houses</u>, huge <u>lawns</u>, trees roofing the streets, <u>long summer evenings</u> with fireflies.\n\n**(c)** To show 1894 was <mark>before the century's great wars</mark>: a world without that fear.\n\n**(d)** Charley's bills are <u>modern</u>; the money of 1894 was <u>larger and looked different</u>.\n\n**(e)** (B) <mark>hint that he can deal with a cheat</mark>.\n\n**(f)** <u>Wry humour</u> and good sense: he sees the danger and <u>leaves fast</u>.\n\n:::tip Your answer must contain\n- himself and Louisa\n- two features of the town\n- peace before the wars\n- the bills look fake\n- the right option letter\n- wry humour; he leaves\n:::\n\n**Marks are lost for:** saying Charley was short of money, or that the clerk called the police.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q17",
+    "chapter": "vistas-01",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the closing passage: Sam's letter from Galesburg, dated July 18, 1894, telling Charley what he did and what his evenings are like; then Charley's visit to the coin store, where he learns how much old currency Sam bought, his guess at Sam's new business, and the last line about Sam's old one. Answer the questions that follow.",
+    "hint": "Wish → belief → arrival; the evening; the advice; the money; the reveal; the irony.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "How did Sam come to find the third level?",
+        "marks": 1,
+        "model_answer": "He first <u>wished</u> Charley was right, then <u>believed</u> it, and then <u>found it</u>; he has been there two weeks.",
+        "scheme": [
+          {
+            "step": "Wish → belief → found it",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What picture of Galesburg does the letter give?",
+        "marks": 1,
+        "model_answer": "Neighbourly and unhurried: a <u>piano</u> down the street, people <u>singing on a porch</u>, an invitation to <u>lemonade</u>.",
+        "scheme": [
+          {
+            "step": "Piano, porch singing, lemonade",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Sam urges Charley and Louisa to (A) forget the third level (B) keep looking until they find it (C) send him more money (D) see another psychiatrist",
+        "marks": 1,
+        "model_answer": "(B) <mark>keep looking until they find it</mark>: it is worth it.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "forget the third level",
+          "keep looking until they find it",
+          "send him more money",
+          "see another psychiatrist"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "Why did Sam buy eight hundred dollars of old currency?",
+        "marks": 1,
+        "model_answer": "To set himself up in a <u>hay, feed and grain business</u> in 1894.",
+        "scheme": [
+          {
+            "step": "Feed business in 1894",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Why can't Sam go back to his old business?",
+        "marks": 1,
+        "model_answer": "He was a <u>psychiatrist</u>, and peaceful 1894 Galesburg has <u>no anxious patients</u>.",
+        "scheme": [
+          {
+            "step": "Psychiatrist; no patients in 1894",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What is ironic about the ending?",
+        "marks": 1,
+        "model_answer": "<mark>The psychiatrist who called the third level an escape has escaped through it himself.</mark>",
+        "scheme": [
+          {
+            "step": "The sceptic escapes",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** He first <u>wished</u> Charley was right, then <u>believed</u> it, and then <u>found it</u>; he has been there two weeks.\n\n**(b)** Neighbourly and unhurried: a <u>piano</u> down the street, people <u>singing on a porch</u>, an invitation to <u>lemonade</u>.\n\n**(c)** (B) <mark>keep looking until they find it</mark>: it is worth it.\n\n**(d)** To set himself up in a <u>hay, feed and grain business</u> in 1894.\n\n**(e)** He was a <u>psychiatrist</u>, and peaceful 1894 Galesburg has <u>no anxious patients</u>.\n\n**(f)** <mark>The psychiatrist who called the third level an escape has escaped through it himself.</mark>\n\n:::tip Your answer must contain\n- wish, belief, found it\n- piano, singing, lemonade\n- the right option letter\n- feed business\n- psychiatrist with no patients\n- the sceptic escapes\n:::\n\n**Marks are lost for:** adding a band in the park, or saying Sam wants Charley to stay away.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q18",
+    "chapter": "vistas-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "escape",
+    "stem": "Do you think the third level was a medium of escape for Charley? Why? (40–50 words)",
+    "hint": "His stress, Galesburg's peace, the psychiatrist's view; give your own answer.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nYes. Charley lives in a modern world of <u>insecurity, fear, war and worry</u>, and the third level offers <mark>a way back to a calm, unhurried 1894</mark>. He wants Galesburg's long evenings and peace before the World Wars. Even his stamps, his friends say, are a refuge from reality.\n\n:::tip Your answer must contain\n- clear yes or no\n- modern stress\n- 1894 Galesburg's peace\n- one supporting detail\n:::\n\n**Marks are lost for:** only retelling what Charley saw, without saying why he wants to escape.",
+    "scheme": [
+      {
+        "step": "Clear view with modern stress as the reason",
+        "marks": 1
+      },
+      {
+        "step": "Galesburg's peace or the stamps as support",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q19",
+    "chapter": "vistas-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Sam's letter",
+    "stem": "What do you infer from Sam's letter to Charley? (40–50 words)",
+    "hint": "What happened to Sam; what Galesburg is like; what it means for Charley.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe letter suggests <mark>Sam really found the third level</mark> and is happy in 1894 Galesburg, among neighbours, music and lemonade. The sceptic has become a believer and an escapee. It also gives Charley <u>proof</u>, so he and Louisa start searching every weekend.\n\n:::tip Your answer must contain\n- Sam found it and is happy\n- the sceptic believes\n- proof for Charley\n:::\n\n**Marks are lost for:** treating the letter as a fake without any reason from the story.",
+    "scheme": [
+      {
+        "step": "Sam found the third level and is content there",
+        "marks": 1
+      },
+      {
+        "step": "Sceptic turned believer; proof that drives Charley's search",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q20",
+    "chapter": "vistas-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Grand Central",
+    "stem": "Why does Charley imagine Grand Central 'growing like a tree'? What idea does he keep from his psychiatrist friend? (40–50 words)",
+    "hint": "His past wanderings; roots; the station as an exit.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHe often finds <u>new doorways, stairs and tunnels</u> there, as if the station sprouts roots under the city. He also wonders whether a tunnel formed because the station has been <mark>a way of escape for so many people</mark>. He never tells the psychiatrist, since it would prove the diagnosis.\n\n:::tip Your answer must contain\n- new corridors like roots\n- station as a way of escape\n- why he hides it\n:::\n\n**Marks are lost for:** describing the station's size without explaining the image.",
+    "scheme": [
+      {
+        "step": "Image explained: new corridors like roots",
+        "marks": 1
+      },
+      {
+        "step": "The escape idea and why he hides it",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q21",
+    "chapter": "vistas-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Louisa",
+    "stem": "Why do Charley and Louisa begin to search for the third level every weekend? (40–50 words)",
+    "hint": "Louisa's first reaction; what changed.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAt first Louisa was <u>worried</u> and did not want Charley to look, so he stopped. Then Sam vanished, and Charley found <u>Sam's letter in a first-day cover</u> postmarked July 18, 1894. Now they have <mark>proof that the third level is still there</mark>, so both search.\n\n:::tip Your answer must contain\n- Louisa's worry; he stopped\n- Sam's letter as proof\n- now both search\n:::\n\n**Marks are lost for:** saying Louisa searched from the beginning, or that she has reached the third level.",
+    "scheme": [
+      {
+        "step": "Louisa's first worry and Charley stopping",
+        "marks": 1
+      },
+      {
+        "step": "Sam's letter as proof; both search",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q22",
+    "chapter": "vistas-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "philately",
+    "stem": "'Philately helps keep the past alive.' How does the story show this? (40–50 words)",
+    "hint": "The grandfather's collection; first-day covers; the 1894 envelope.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nCharley's collection, begun by his grandfather, holds <u>first-day covers</u> whose postmarks fix a date. One sealed 1894 envelope carries Sam's letter into the present, so <mark>a stamp album becomes the bridge between 1894 and now</mark>. Stamps preserve the past exactly as it was.\n\n:::tip Your answer must contain\n- grandfather's collection\n- postmarks fix dates\n- the cover bridges past and present\n:::\n\n**Marks are lost for:** writing only about stamps in general, without the story.",
+    "scheme": [
+      {
+        "step": "Collection and first-day covers fix the past",
+        "marks": 1
+      },
+      {
+        "step": "The 1894 cover as a bridge to the present",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q23",
+    "chapter": "vistas-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "time and space",
+    "stem": "Do you see an intersection of time and space in 'The Third Level'? Can something that seems illogical turn out to be a glimpse of the future? Discuss. (120–150 words)",
+    "hint": "Grand Central as the place where 1894 and the present meet; the letter crossing time; illogical ideas that later come true.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nYes. In the story <u>one place holds two times</u>. A corridor in Grand Central opens on the same station as it was in 1894: gaslights, derby hats, an 1894 newspaper. Charley stands in the present and the past at once.\n\nTime is crossed again by objects. Sam's letter, written in July 1894, waits sealed in a first-day cover until Charley opens it decades later, and Sam, a modern man, now lives in old Galesburg. <mark>Past and present lie side by side, and a wrong turning joins them.</mark>\n\nSuch ideas look illogical, yet stories like this often run ahead of science. Flying machines, journeys to the Moon and video calls were once fantasy too. Time travel is still unproven, but Finney's tale shows how <u>imagination tests what may one day be possible</u>.\n\n:::tip Your answer must contain\n- one place, two times\n- the letter crossing time\n- Sam living in the past\n- illogical ideas that came true\n- balanced conclusion\n:::\n\n**Marks are lost for:** claiming time travel has been proved, or ignoring the story's details.",
+    "scheme": [
+      {
+        "step": "The station as a meeting of present and 1894, with details",
+        "marks": 2
+      },
+      {
+        "step": "Letter and Sam crossing time",
+        "marks": 1.5
+      },
+      {
+        "step": "Illogical ideas as glimpses of the future; balanced view and expression",
+        "marks": 1.5
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q24",
+    "chapter": "vistas-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "coping with stress",
+    "stem": "'The modern world is full of insecurity, fear, war, worry and stress.' Write an article for your school magazine on how we try to overcome them, with a reference to 'The Third Level'. (120–150 words)",
+    "hint": "Title; the story's escape; harmful and healthy ways; a practical close.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Beating Stress Without a Third Level**\n\nIn Jack Finney's story, Charley longs to <u>escape to 1894</u>, away from insecurity, fear and worry. Most of us cannot find a secret corridor, so we look for other exits.\n\nSome exits harm us: endless scrolling, junk food and late nights only <u>deepen anxiety</u>. Healthier ones work better. <mark>Regular sleep, daily exercise and talking to someone we trust</mark> calm the body's stress response. Hobbies help too; Charley's own stamp collecting gives him a quiet hour, and music, sport or gardening do the same for us.\n\nWhen worry stays for weeks, a counsellor or doctor can help, and asking is a sign of strength. We cannot step into the past, but we can build calm into the present, one habit at a time.\n\n:::tip Your answer must contain\n- title and magazine style\n- link to Charley's escape\n- harmful vs healthy ways\n- seeking help\n- a practical close\n:::\n\n**Marks are lost for:** writing a story summary instead of an article, or offering only escape as the answer.",
+    "scheme": [
+      {
+        "step": "Format: title, magazine style, link to the story",
+        "marks": 1
+      },
+      {
+        "step": "Ways to cope: harmful and healthy, with reasons",
+        "marks": 2
+      },
+      {
+        "step": "Seeking help; conclusion",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-01-q25",
+    "chapter": "vistas-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "You are Charley. Write a diary entry on the night you returned from the third level. (120–150 words)",
+    "hint": "Date and time; what you saw; the ticket window; your feelings; your plan.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n*Thursday, 11:30 p.m.*\n\nI still cannot sleep. Tonight, taking a short cut to the subway, I walked down a corridor at Grand Central and came out <u>in 1894</u>. Gaslights flickered, men wore derby hats and handlebar moustaches, and a newsboy was selling *The World*.\n\nI knew at once what I wanted: <mark>two tickets to Galesburg</mark> for Louisa and me, to the long, peaceful evenings Granddad's town once knew. Then the clerk stared at my modern bills and accused me of trying to cheat him. I left before he could call anyone.\n\nWas it real? Sam will say it was only a wish. But I saw it, and I can still hear the roar of that room. <u>Tomorrow I will buy old-style money</u> and find that corridor again.\n\n:::tip Your answer must contain\n- date and time\n- what he saw\n- the ticket window\n- feelings and doubt\n- his plan\n:::\n\n**Marks are lost for:** writing in the third person, or describing events Charley had not yet lived (Sam's letter).",
+    "scheme": [
+      {
+        "step": "Format: date, first person, diary voice",
+        "marks": 1
+      },
+      {
+        "step": "Content: the third level and the ticket window",
+        "marks": 2
+      },
+      {
+        "step": "Feelings, doubt and the plan",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
   }
 ]

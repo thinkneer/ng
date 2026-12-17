@@ -124,6 +124,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 17 Dec · Class 12 English vistas-01 (The Third Level, levt101): a twist story's old notes gave the twist away in the first section (the psychiatrist named as Sam from line one); keep a reveal where the author puts it and add a tip that the name is held back.
+- Who-said-what in reported speech again: the diagnosis (psychiatrist), the 'refuge' (the friends) and 'who doesn't want to escape?' (the narrator) were merged in 6 places; list each speaker's words from the PDF first.
+- Old notes invent 'atmosphere' in letters and endings (a band in the park): check every detail of a quoted letter against the PDF, then make one MCQ on it as a trap.
+- Even a story bank takes one number: a coin dealer's premium (300 dollars → under 200) became an ng-numerical quick check and an MCQ.
+- Book exercises that point to another book's chapter (Vistas Q7 → *Adventure*, Class 11) need that text checked; leave them out rather than write from memory, and say so in the status file.
 - 17 Dec · Class 12 English poem-04 (A Roadside Stand, lefl114): the worst slip was *glance vs stop*: the stanza 1 drivers only glance aside at the ugly signs; the cars that stop (stanza 3) turn round, ask the way or want gas. A wrong 'reason' spread to 10 places (notes, mnemonic, 5 questions, Must know, formulas, cards): grep every file for the slip's key word before ticking.
 - Old notes merge separate images into one (flower of cities + the films' promise): list each image with its line position from the PDF and keep them apart.
 - Check form claims against the book's *Notice* box: 'single stanza, blank verse' was wrong for a rhymed poem in stanzas.
