@@ -274,9 +274,19 @@ A graphical procedure for capillary tube selection has been presented in ASHRAE 
 
 These plots are for choked flow conditions. Corrections for non-choked flow conditions are given in ASHRAE Handbook.
 
-*[Figure 24.7 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).]*
+<figure class="fig" id="fig-24-07">
+<img src="content/class-hvac/general/rac-iitkgp/ch-24/fig-24-07.png" alt="Fig.24.7: Variation of refrigerant mass flow rate with inlet state for the standard capillary tube (Choked flow condition)" loading="lazy">
+<figcaption>Fig.24.7: Variation of refrigerant mass flow rate with inlet state for the standard capillary tube (Choked flow condition)</figcaption>
+</figure>
 
-*[Figure 24.8 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).]*
+*Our own notes on this topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).*
+
+<figure class="fig" id="fig-24-08">
+<img src="content/class-hvac/general/rac-iitkgp/ch-24/fig-24-08.png" alt="Fig.24.8: Variation of flow correction factor φ with capillary tube length and diameter (Choked flow condition)" loading="lazy">
+<figcaption>Fig.24.8: Variation of flow correction factor φ with capillary tube length and diameter (Choked flow condition)</figcaption>
+</figure>
+
+*Our own notes on this topic: [Fundamentals Ch 5, Two-Phase Flow](#/hvac/ashrae-companion/ch-05).*
 
 ### 24.2.4 Advantages and disadvantages of capillary tubes
 

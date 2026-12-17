@@ -19,7 +19,7 @@ _A fifth book in the HVAC class (admin request, 16 Dec 2026: "run ashrae handboo
 8. Never name the admin or his employer.
 
 ## Links already in place (16 Dec 2026)
-- `rac-iitkgp`: side notes before the ASHRAE mentions in Lessons 6 (→ Ch 3), 24 (→ Ch 5), 26 (→ Ch 29), 27 (→ Ch 1), 29 (→ Ch 9), 32 (→ Ch 14), 33 (→ Ch 15, Ch 16), 34 and 35 (→ Ch 18); the ten "taken from ASHRAE material" notes now also link: Figures 24.7–24.8 → Ch 5, Figure 29.3 and Table 29.3 → Ch 9, Tables 33.1–33.2 → Ch 15, Table 33.3 → Ch 16, Tables 34.4–34.5 and 35.2 → Ch 18. Lesson 40's reading list links the book.
+- `rac-iitkgp`: side notes before the ASHRAE mentions in Lessons 6 (→ Ch 3), 24 (→ Ch 5), 26 (→ Ch 29), 27 (→ Ch 1), 29 (→ Ch 9), 32 (→ Ch 14), 33 (→ Ch 15, Ch 16), 34 and 35 (→ Ch 18); the ten ASHRAE tables and figures (restored in the course on 17 Dec 2026, admin decision) are each followed by a link: Figures 24.7–24.8 → Ch 5, Figure 29.3 and Table 29.3 → Ch 9, Tables 33.1–33.2 → Ch 15, Table 33.3 → Ch 16, Tables 34.4–34.5 and 35.2 → Ch 18. Lesson 40's reading list links the book.
 - `hvac-mastery` Ch 36 (outdoor design points) → Ch 14.
 - Mentions of ASHRAE *Standards* (62.1, 90.1, Guideline 36…) are not Handbook chapters and are not linked. Lesson 3's mention is of the *Applications* volume (not covered).
 
