@@ -144,6 +144,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 92 (english-elective about-kaleidoscope, first book-name page): read the prelims (Foreword, Note for the Teacher, contents) before writing; the Note gave the one quotable hook ("symmetry and/or contrast" for paired poems) and never explains the name, so write "the name suggests".
+- A book-name page works as: the object (a figure + one number: 360/θ − 1 images), the word (roots fill + mnemonic), why it fits (3 bullets), the pieces by unit (one ng-figure with a pin per unit, colour per unit), using the title (tip + final ng-explain with `answer:`).
+- Name only what you can vouch for: texts not yet read against the PDF (Milton and Blake poem titles, Ramanujan) are named by poet; details get added when their chapters are written.
+- SVG slip: centred multi-line labels (text-anchor="middle" at the drawing's centre) instead of a long left-anchored label that ran past the viewBox; mirrors in a side view are parallel lines, not a V (a V reads as mirrors meeting at the far end).
+- Card per unit: the same rosette with only that unit's wedges coloured makes 4 cards from one generator; no new artwork needed.
 - 17 Dec, run 91 (chemistry ch-09 + ch-10 latest rules): Biomolecules is all description, so the quick checks are sorting fills (carbohydrate class, amino-acid class, hormone type/job) plus two mass numericals that show a hidden water (starch → glucose weighs more; n amino acids → n − 1 peptide bonds and waters).
 - Health side notes came easiest at a single structural fact: one Glu → Val swap (sickle cell) for primary structure, lactase for the lactose linkage, trimethylamine for "fishy smell", amine hydrochloride salts for basicity.
 - Wording slip caught: a side note began "Doctors measure…"; the standing rule says never mention doctors, so it became "A blood test can measure…". Grep new side notes for doctor/medicine/NEET before committing.
