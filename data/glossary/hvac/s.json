@@ -263,6 +263,25 @@
    ]
   },
   {
+   "id": "sky-temperature",
+   "word": "sky temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SKY TEM-pruh-cher",
+   "short": "temperature of a black body that would radiate like the sky",
+   "senses": [
+    {
+     "meaning": "The effective temperature of the sky for long-wave radiation exchange with a surface outdoors; it lies below the air temperature, further below in dry, clear air.",
+     "example": "At 46 °C with a 20 °C dew point the clear sky behaves like a black body at about 33.5 °C.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "radiative-cooling",
+    "emissivity"
+   ]
+  },
+  {
    "id": "smoke-damper",
    "word": "smoke damper",
    "kind": "term",
@@ -512,6 +531,25 @@
    ],
    "related": [
     "ejector"
+   ]
+  },
+  {
+   "id": "stefan-boltzmann-law",
+   "word": "Stefan–Boltzmann law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHTEF-ahn BOLTS-mahn LAW",
+   "short": "a black body emits σT⁴ watts per square metre",
+   "senses": [
+    {
+     "meaning": "The law that the total radiation emitted by a black body is proportional to the fourth power of its absolute temperature, with the constant σ = 5.67 × 10⁻⁸ W/m²K⁴; a real surface emits its emissivity times that.",
+     "example": "A matt surface near 300 K exchanges about 5.5 W/m²K by radiation with its surroundings.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "black-body",
+    "emissivity"
    ]
   },
   {

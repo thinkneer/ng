@@ -15890,11 +15890,40 @@
                       "number": 4,
                       "title": "Heat Transfer",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "Fourier and resistance networks · thermal bridges · cold pipes, dew point and cladding · boundary layers, Gnielinski, Rayleigh · radiation, sky temperature and the sunlit roof · ε-NTU and the cost of approach · Biot and the daily heat wave · Gulf codes",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 3,
+                        "draw": 2,
+                        "numerical": 5,
+                        "graph": 3,
+                        "compare": 1,
+                        "fill": 1,
+                        "mnemonic": 2,
+                        "derive": 1,
+                        "explain": 1
+                      },
+                      "words": 4508,
+                      "read_minutes": 17,
+                      "cards": 14,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-05",
@@ -16381,10 +16410,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 41
               },
               "exam_mode": null

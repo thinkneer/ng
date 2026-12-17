@@ -1,0 +1,147 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: heat flow is ΔT over a resistance",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">series: R adds</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">parallel: U adds by area</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">a bridge can carry the wall</text></svg>",
+  "back": "Conduction, convection and linearised radiation are all ΔT/R. One uninsulated column in ten added 44 % to a wall's heat gain.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: surfaces decide the outcome",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Ts above dew point: dry</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">colour sets solar α</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">ε ≈ 0.9 for most paints</text></svg>",
+  "back": "A cold surface sweats below the dew point; a roof's temperature follows its solar absorptivity, not its infrared colour.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: a closer approach costs area",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">balanced counterflow:</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">NTU = ΔT / approach</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">half the approach, twice A</text></svg>",
+  "back": "With equal capacity rates the approach is constant along the exchanger, so A = Q/(U·approach).",
+  "stars": 3
+ },
+ {
+  "id": "ch04-bridge",
+  "kind": "figure",
+  "title": "Wall with a thermal bridge",
+  "svg": "ref: notes#ch04-bridge",
+  "back": "Insulated wall 0.52 W/m²K, bare column 2.79; with columns on 10 % of the area the average is 0.75.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "parallel-path",
+  "kind": "formula",
+  "title": "Parallel-path U-value",
+  "tex": "\\bar U=\\sum f_j U_j",
+  "legend": [
+   "f = area fraction",
+   "U = path U-value"
+  ],
+  "back": "Add U-values by area, never the R-values. Codes count columns and beams in the wall average.",
+  "stars": 3
+ },
+ {
+  "id": "ch04-pipe",
+  "kind": "figure",
+  "title": "Insulated cold pipe",
+  "svg": "ref: notes#ch04-pipe",
+  "back": "The surface sits between R ins and R out. DN100 at 6 °C in 35 °C air: 19 mm black jacket keeps it at 30.5 °C, above a 29 °C dew point.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "pipe-surface",
+  "kind": "formula",
+  "title": "Cold-pipe surface temperature",
+  "tex": "\\begin{gathered}T_s=T_a-(T_a-T_w)\\\\ \\times\\dfrac{R_o}{R_{ins}+R_o}\\end{gathered}",
+  "legend": [
+   "Rins = ln(r2/r1)/2πk",
+   "Ro = 1/(h 2π r2)"
+  ],
+  "back": "Bright cladding halves h, so the surface runs colder: about 38 mm needed instead of 19.",
+  "stars": 3
+ },
+ {
+  "id": "gnielinski",
+  "kind": "formula",
+  "title": "Gnielinski correlation",
+  "tex": "\\begin{gathered}Nu=\\dfrac{(f/8)(Re-1000)Pr}{1+12.7\\sqrt{f/8}\\,(Pr^{2/3}-1)}\\end{gathered}",
+  "legend": [
+   "f = (0.790 ln Re − 1.64)^−2",
+   "Re = above 3000"
+  ],
+  "back": "Chilled water, 12.7 mm tube: 5430 W/m²K at 1.5 m/s, 1435 at 0.4 m/s. Dittus–Boelter runs high near transition.",
+  "stars": 2
+ },
+ {
+  "id": "stefan-boltzmann",
+  "kind": "formula",
+  "title": "Radiation, linearised",
+  "tex": "\\begin{gathered}q=\\varepsilon\\sigma(T_s^4-T_{surr}^4)\\\\ h_r\\approx4\\varepsilon\\sigma\\bar T^3\\end{gathered}",
+  "legend": [
+   "T = kelvin",
+   "σ = 5.67e−8 W/m²K⁴"
+  ],
+  "back": "Near 300 K a matt surface has hr ≈ 5.5–5.8 W/m²K, more than still-air convection.",
+  "stars": 3
+ },
+ {
+  "id": "ch04-roof",
+  "kind": "figure",
+  "title": "Sunlit roof balance",
+  "svg": "ref: notes#ch04-roof",
+  "back": "αG = sky radiation + convection + conduction. At 46 °C: dark roof 78 °C, white roof 55 °C, 43 % less heat into the room.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "balanced-ntu",
+  "kind": "formula",
+  "title": "Balanced counterflow area",
+  "tex": "\\begin{gathered}NTU=\\dfrac{\\Delta T}{\\text{approach}}\\\\ A=\\dfrac{\\dot Q}{U\\cdot\\text{approach}}\\end{gathered}",
+  "legend": [
+   "ΔT = change of each stream",
+   "A = plate area"
+  ],
+  "back": "5 MW ETS plate exchanger, U 6000: 833 m² at 1 K approach, 1667 m² at 0.5 K.",
+  "stars": 3
+ },
+ {
+  "id": "heat-wave",
+  "kind": "formula",
+  "title": "Daily penetration depth",
+  "tex": "\\begin{gathered}\\delta=\\sqrt{\\alpha P/\\pi}\\\\ \\text{swing}\\propto e^{-x/\\delta}\\end{gathered}",
+  "legend": [
+   "α = k/ρc",
+   "P = 86 400 s"
+  ],
+  "back": "Dense concrete: δ ≈ 138 mm; at 200 mm 23 % of the swing, 5.5 h late. Mass shifts the peak, not the mean.",
+  "stars": 2
+ },
+ {
+  "id": "ch04-short-long",
+  "kind": "mnemonic",
+  "title": "Colour versus emissivity",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Mnemonic\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Sun is short, roofs are long</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">colour: short waves</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">emissivity: long waves</text></svg>",
+  "back": "White paint absorbs about 0.25 of sunlight yet emits at 0.9 like black paint: that is why it runs cool.",
+  "stars": 2
+ },
+ {
+  "id": "ch04-convection",
+  "kind": "compare",
+  "title": "Forced vs natural convection",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Forced vs natural\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">forced: Re, 10–100 W/m²K</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">natural: Ra, 2–5 W/m²K</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">still air: radiation matters</text></svg>",
+  "back": "A fan, pump or wind drives forced flow; buoyancy drives natural flow, where radiation is as large as convection.",
+  "stars": 2
+ }
+]

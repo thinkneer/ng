@@ -7291,6 +7291,26 @@
    "prompt": "What is the pressure rise when a valve shuts faster than 2L/a?"
   }
  ],
+ "ashrae-companion/ch-04": [
+  {
+   "id": "ch04-short-long",
+   "title": "Colour versus emissivity",
+   "trick": "**Sun is short, roofs are long**: colour rules the short waves, emissivity the long.",
+   "meaning": [
+    "Solar absorptivity (0.3–3 µm) follows what we see as colour; at roof temperatures (peak near 10 µm) almost every painted surface has $\\varepsilon$ ≈ 0.9."
+   ],
+   "prompt": "Why does white paint keep a roof cool when its emissivity is the same as black paint's?"
+  },
+  {
+   "id": "ch04-biot-tenth",
+   "title": "When one temperature will do",
+   "trick": "**Bi below a tenth, one temperature is enough**",
+   "meaning": [
+    "$Bi = hL/k < 0.1$: lumped body, one time constant. Above it the inside lags the surface: use the heat equation or the periodic solution."
+   ],
+   "prompt": "When may a body be treated as having a single temperature?"
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",
