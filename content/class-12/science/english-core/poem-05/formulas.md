@@ -9,7 +9,7 @@ Embroidered · prance, pace · bright topaz · denizens of a world of green · d
 :::
 
 :::formula Aunt Jennifer — value points
-Old woman at embroidery · fluttering fingers · needle hard to pull · crushed by wedding band · terrified · mastered by ordeals · no freedom even in death · her spirit lives only in her art
+A woman at her embroidery · fluttering fingers · needle hard to pull · crushed by wedding band · terrified · mastered by ordeals · no freedom even in death · her spirit lives only in her art
 :::
 
 :::formula Wedding band — value points
@@ -17,7 +17,7 @@ Uncle's, not hers · massive weight · burden of marriage · male domination · 
 :::
 
 :::formula Devices — value points
-Symbolism · imagery · alliteration · metaphor (weight) · transferred epithet (terrified hands) · contrast · irony · three quatrains · rhyming couplets aabb
+Symbolism · imagery · colours (topaz, green, ivory) · alliteration (fingers fluttering; weight … wedding) · metaphor (weight) · transferred epithet (terrified hands) · contrast · irony · three quatrains · rhyming couplets aabb
 :::
 
 :::formula Themes — value points

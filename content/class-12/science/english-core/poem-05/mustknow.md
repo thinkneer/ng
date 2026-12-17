@@ -15,7 +15,9 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **The poet:** Adrienne Rich, American poet and feminist.
+- **The poet:** Adrienne Rich (1929–2012), born in Baltimore, USA; women's movement poet.
+- **The poem addresses:** the constraints a woman experiences in married life.
+- **The speaker:** a niece or nephew; sympathetic, admiring, quietly critical.
 - **Poem's form:** three quatrains in rhyming couplets (aabb).
 - **The tigers:** embroidered on a screen (panel) by Aunt Jennifer.
 - **Tigers prance:** move proudly and playfully — confidence and freedom.
@@ -23,11 +25,13 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Denizens of a world of green:** inhabitants of the jungle — their own free world.
 - **Do not fear the men beneath the tree:** fearless of male power, unlike the aunt.
 - **Chivalric certainty:** knightly confidence — noble, brave, graceful.
+- **The word 'sleek':** the book glosses it as elegant.
 - **Fingers fluttering through wool:** nervous, weak, trapped-bird movement.
 - **Ivory needle hard to pull:** even a light needle is an effort — physical and emotional exhaustion.
 - **Massive weight of Uncle's wedding band:** burden of marriage and male domination; she is his possession.
 - **Terrified hands:** transferred epithet — the aunt is terrified, not her hands.
 - **Ringed with ordeals she was mastered by:** even in death the trials of marriage mark and dominate her.
+- **Three meanings of 'ringed':** wearing the ring; encircled by ordeals; marked for life.
 - **Tigers go on prancing, proud and unafraid:** art outlives the artist; courage survives in the work.
 - **Tigers symbolise:** freedom, strength, fearlessness, the aunt's suppressed self.
 - **Wedding band symbolises:** oppressive marriage, patriarchy, bondage.
@@ -75,6 +79,8 @@ Symbolism (tigers, ring, screen, needle) · imagery (topaz, green, heavy ring) �
 - 'Terrified hands' is a transferred epithet.
 - The tigers will go on prancing after the aunt's death.
 - The poem has three stanzas in rhyming couplets.
+- 'Wool / pull' is a near rhyme, not a full one.
+- The Notice box: colours (topaz, green, ivory) and repeated sounds.
 
 ## Mark-losing traps
 
@@ -88,6 +94,10 @@ The ring is light; its massive weight is the burden of marriage.
 
 :::tip Death does not free her
 Her hands stay ringed with ordeals; only the tigers are free.
+:::
+
+:::tip Terrified of whom
+The poem never names it; write 'the poem suggests' her husband and the marriage.
 :::
 
 :::tip Name the contrast

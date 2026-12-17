@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "symbol",
     "stem": "The 'massive weight of Uncle's wedding band' symbolises",
-    "options": ["the aunt's love of jewellery", "the burden of an oppressive marriage", "the uncle's wealth", "the weight of the embroidery frame"],
+    "options": [
+      "the aunt's love of jewellery",
+      "the burden of an oppressive marriage",
+      "the uncle's wealth",
+      "the weight of the embroidery frame"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** The ring is light; its weight is the lifetime burden of marriage and male domination."
+    "model_answer": "**(b)** The ring is light; its weight is <mark>the burden of an oppressive marriage</mark> and male domination.",
+    "hint": "A ring weighs a few grams. What could make it 'massive'?"
   },
   {
     "id": "eng-poem-05-q02",
@@ -21,9 +27,15 @@
     "label": "SQP-style",
     "topic": "device",
     "stem": "'Terrified hands' is an example of",
-    "options": ["simile", "transferred epithet", "oxymoron", "onomatopoeia"],
+    "options": [
+      "simile",
+      "transferred epithet",
+      "oxymoron",
+      "onomatopoeia"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** The fear belongs to the aunt, but the adjective is transferred to her hands."
+    "model_answer": "**(b)** The fear belongs to the aunt, but the adjective is <mark>transferred to her hands</mark>.",
+    "hint": "Who really feels the terror: the hands or the aunt?"
   },
   {
     "id": "eng-poem-05-q03",
@@ -41,46 +53,82 @@
         "stem": "Where do the tigers 'prance'?",
         "marks": 1,
         "model_answer": "Across the screen or panel that Aunt Jennifer is embroidering.",
-        "scheme": [{ "step": "On the embroidered screen/panel", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "On the embroidered screen/panel",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "'Bright topaz' refers to (A) the tigers' eyes (B) the golden-yellow colour of the tigers (C) the aunt's ring (D) the green jungle",
         "marks": 1,
-        "options": ["the tigers' eyes", "the golden-yellow colour of the tigers", "the aunt's ring", "the green jungle"],
+        "options": [
+          "the tigers' eyes",
+          "the golden-yellow colour of the tigers",
+          "the aunt's ring",
+          "the green jungle"
+        ],
         "answer": "B",
-        "model_answer": "(B) Topaz is a golden gem — the tigers' brilliant colour and vitality.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) Topaz is a golden gem: the tigers' brilliant colour and vitality.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "What does the 'world of green' refer to?",
         "marks": 1,
-        "model_answer": "The jungle — the tigers' own free, natural world.",
-        "scheme": [{ "step": "The jungle / forest", "marks": 1 }]
+        "model_answer": "The jungle: the tigers' own free, natural world.",
+        "scheme": [
+          {
+            "step": "The jungle / forest",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "What is significant about the tigers not fearing the men beneath the tree?",
         "marks": 1,
         "model_answer": "Unlike Aunt Jennifer, who is dominated by her husband, the tigers are fearless of male power.",
-        "scheme": [{ "step": "Contrast with the aunt's fear of men / male domination", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Contrast with the aunt's fear of men / male domination",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "What does 'chivalric certainty' suggest about the tigers?",
         "marks": 1,
         "model_answer": "They move with the noble, brave, graceful confidence of knights.",
-        "scheme": [{ "step": "Knightly confidence, nobility, courage", "marks": 1 }]
+        "scheme": [
+          {
+            "step": "Knightly confidence, nobility, courage",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "Name the rhyme scheme of the stanza.",
         "marks": 1,
-        "model_answer": "aabb — rhyming couplets.",
-        "scheme": [{ "step": "aabb / rhyming couplets", "marks": 1 }]
+        "model_answer": "aabb: rhyming couplets.",
+        "scheme": [
+          {
+            "step": "aabb / rhyming couplets",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: six one-mark answers · about 8 minutes*\n\n(a) Across the <u>screen</u>, the panel she embroiders.<br>(b) (B) the <u>golden-yellow colour</u> of the tigers.<br>(c) The <u>jungle</u>, the tigers' own world.<br>(d) <mark>Unlike the aunt, they do not fear male power.</mark><br>(e) <u>Knightly</u> confidence: noble, brave, graceful.<br>(f) <u>aabb</u>, rhyming couplets.\n\n:::tip Your answer must contain\n- one exact point per part\n- the option letter for the MCQ part\n- the contrast with the aunt in (d)\n:::\n\n**Marks are lost for:** saying the tigers are real; a missing option letter."
   },
   {
     "id": "eng-poem-05-q04",
@@ -92,10 +140,16 @@
     "topic": "contrast",
     "stem": "How do Aunt Jennifer's tigers differ from Aunt Jennifer herself? (40–50 words)",
     "hint": "Fearless, proud, free vs terrified, weak, mastered; tigers as alter ego.",
-    "model_answer": "The tigers are bright, proud and fearless; they prance freely in their green world and do not fear the men beneath the tree. Aunt Jennifer, their maker, is their opposite: her fingers flutter weakly, she is terrified, crushed by the weight of her husband's wedding band and mastered by the ordeals of her marriage. The tigers are the free self she cannot be.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe tigers are <u>bright, proud and fearless</u>; they prance in their green world and do not fear the men beneath the tree. Aunt Jennifer is their opposite: her fingers flutter, she is <u>terrified</u> and weighed down by her husband's ring. <mark>The tigers are the free self she cannot be.</mark>\n\n:::tip Your answer must contain\n- the tigers: fearless, proud, free\n- the aunt: weak, terrified, dominated\n- tigers as her alter ego\n:::\n\n**Marks are lost for:** describing only the tigers or only the aunt.",
     "scheme": [
-      { "step": "Tigers: fearless, proud, free (with details)", "marks": 1 },
-      { "step": "Aunt: weak, terrified, dominated; tigers as her alter ego", "marks": 1 }
+      {
+        "step": "Tigers: fearless, proud, free (with details)",
+        "marks": 1
+      },
+      {
+        "step": "Aunt: weak, terrified, dominated; tigers as her alter ego",
+        "marks": 1
+      }
     ]
   },
   {
@@ -108,10 +162,16 @@
     "topic": "wedding band",
     "stem": "Why does Aunt Jennifer find the ivory needle hard to pull? What does the wedding band stand for? (40–50 words)",
     "hint": "Fluttering fingers; weight of Uncle's ring; burden of marriage; male domination.",
-    "model_answer": "Her fingers flutter nervously through the wool, and even the light ivory needle is an effort because the massive weight of her husband's wedding band sits heavily on her hand. The ring, physically light, symbolises the burden of an oppressive marriage and male domination that has drained her of strength and spirit over a lifetime.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nHer fingers <u>flutter</u> nervously, and even the light ivory needle is an effort because the <u>massive weight</u> of her husband's wedding band sits heavily on her hand. The ring stands for <mark>the burden of an oppressive marriage</mark> and male domination that has drained her strength.\n\n:::tip Your answer must contain\n- fluttering fingers and the needle\n- the ring as the burden of marriage\n:::\n\n**Marks are lost for:** saying the ring is literally heavy.",
     "scheme": [
-      { "step": "Fluttering fingers; weight of the ring makes the needle hard", "marks": 1 },
-      { "step": "Ring = burden of marriage / patriarchy", "marks": 1 }
+      {
+        "step": "Fluttering fingers; weight of the ring makes the needle hard",
+        "marks": 1
+      },
+      {
+        "step": "Ring = burden of marriage / patriarchy",
+        "marks": 1
+      }
     ]
   },
   {
@@ -124,10 +184,16 @@
     "topic": "death",
     "stem": "What will happen when Aunt Jennifer is dead? What is the poet's point? (40–50 words)",
     "hint": "Terrified hands still ringed with ordeals; tigers prance on; no freedom in death; art outlives artist.",
-    "model_answer": "When Aunt Jennifer dies, her terrified hands will lie still but will still be ringed with the ordeals that mastered her — even death will not free her from the marks of her marriage. Her tigers, however, will go on prancing, proud and unafraid. The poet's point is that the woman is defeated, but the spirit she put into her art survives.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nWhen she dies, her <u>terrified hands</u> will lie still but stay <u>ringed with ordeals</u> she was mastered by: even death will not free her. Her tigers, though, will go on prancing, proud and unafraid. <mark>The woman is defeated; the spirit in her art survives.</mark>\n\n:::tip Your answer must contain\n- no freedom even in death\n- the tigers outlive her: art survives\n:::\n\n**Marks are lost for:** saying death sets her free.",
     "scheme": [
-      { "step": "Hands still ringed with ordeals; no freedom in death", "marks": 1 },
-      { "step": "Tigers prance on — art and courage outlive her", "marks": 1 }
+      {
+        "step": "Hands still ringed with ordeals; no freedom in death",
+        "marks": 1
+      },
+      {
+        "step": "Tigers prance on — art and courage outlive her",
+        "marks": 1
+      }
     ]
   },
   {
@@ -140,12 +206,24 @@
     "topic": "theme",
     "stem": "'Aunt Jennifer's Tigers' is a protest against the oppression of women within marriage. Discuss how Adrienne Rich conveys this through contrast and symbol. (120–150 words)",
     "hint": "Tigers (symbol) → aunt's hands and ring → death stanza → contrast table → art as escape → feminist message.",
-    "model_answer": "Adrienne Rich never names oppression, yet every image in the poem points to it. The tigers Aunt Jennifer embroiders are bright topaz, prancing in their green world, unafraid of the men beneath the tree and pacing with knightly certainty. They are everything a free being should be.\n\nTheir maker is the opposite. Her fingers flutter through the wool, and even the light ivory needle is hard to pull because of the massive weight of her husband's wedding band. The ring, physically weightless, is the poem's central symbol: the burden of a marriage that has made her timid, exhausted and owned. The last stanza denies her even the freedom of death — her terrified hands will lie still, still ringed with the ordeals that mastered her.\n\nThe contrast is the protest. The courage and freedom the aunt was never allowed to live she pours into her art, and the tigers will go on prancing, proud and unafraid. Rich honours that art and quietly indicts the world that caged the woman.",
+    "model_answer": "*How much to write: 120–150 words · about 10 minutes*\n\nAdrienne Rich never names oppression, yet every image in the poem points to it. The tigers Aunt Jennifer embroiders are bright topaz, prancing in their green world, unafraid of the men beneath the tree and pacing with knightly certainty. They are <u>everything a free being should be</u>.\n\nTheir maker is the opposite. Her fingers flutter through the wool, and even the light ivory needle is hard to pull because of the massive weight of her husband's wedding band. The ring, physically weightless, is <mark>the poem's central symbol</mark>: the burden of a marriage that has made her timid, exhausted and owned. The last stanza denies her even the freedom of death: her terrified hands will lie still, still ringed with the ordeals that mastered her.\n\n<u>The contrast is the protest.</u> The courage and freedom the aunt was never allowed to live she pours into her art, and the tigers will go on prancing, proud and unafraid. Rich honours that art and quietly indicts the world that caged the woman.\n\n:::tip Your answer must contain\n- the tigers as a symbol of freedom\n- the aunt, the needle and the ring as the burden of marriage\n- the death stanza: no freedom, the tigers outlive her\n- a conclusion on the protest\n:::\n\n**Marks are lost for:** retelling the stanzas without explaining the symbols; no conclusion.",
     "scheme": [
-      { "step": "The tigers as symbol of freedom and fearlessness, with details", "marks": 1 },
-      { "step": "The aunt's weakness and the wedding band explained as symbol of oppressive marriage", "marks": 2 },
-      { "step": "Death stanza: no freedom; tigers outlive her; art as escape", "marks": 1 },
-      { "step": "Conclusion on the feminist protest; expression and length", "marks": 1 }
+      {
+        "step": "The tigers as symbol of freedom and fearlessness, with details",
+        "marks": 1
+      },
+      {
+        "step": "The aunt's weakness and the wedding band explained as symbol of oppressive marriage",
+        "marks": 2
+      },
+      {
+        "step": "Death stanza: no freedom; tigers outlive her; art as escape",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion on the protest; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -199,5 +277,584 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "eng-poem-05-q08",
+    "chapter": "poem-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the poet",
+    "stem": "According to the book's note, Adrienne Rich is widely known for her",
+    "options": [
+      "novels about American history",
+      "part in the women's movement as a poet and theorist",
+      "children's verse",
+      "translations of European poetry"
+    ],
+    "answer": "B",
+    "hint": "Read the About the poet note.",
+    "model_answer": "**(b)** Her <mark>part in the women's movement</mark>, as a poet and as a theorist.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q09",
+    "chapter": "poem-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "The book glosses 'sleek' in the poem as",
+    "options": [
+      "fast",
+      "elegant",
+      "dangerous",
+      "striped"
+    ],
+    "answer": "B",
+    "hint": "Look at the two words explained under the poem.",
+    "model_answer": "**(b)** <mark>Elegant</mark>: smooth, graceful movement.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q10",
+    "chapter": "poem-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "'Bright topaz denizens of a world of green' tells us that the tigers",
+    "options": [
+      "are visitors to a garden",
+      "are golden inhabitants who belong to the jungle",
+      "are jewels on a green cloth",
+      "are afraid of the forest"
+    ],
+    "answer": "B",
+    "hint": "Denizen = one who lives in a place; topaz = a golden gem.",
+    "model_answer": "**(b)** <mark>Golden creatures at home in the jungle</mark>: they belong to their world.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q11",
+    "chapter": "poem-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "contrast",
+    "stem": "Choose the correct option. Assertion (A): Aunt Jennifer's tigers do not fear the men beneath the tree. Reason (R): Aunt Jennifer stitches into them the courage she cannot show in her own life.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "A",
+    "hint": "Who made the tigers, and what did she lack?",
+    "model_answer": "**(a)** Both true, and R explains A: the tigers are her <mark>alter ego</mark>, fearless where she is afraid.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q12",
+    "chapter": "poem-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "form",
+    "stem": "The book's *Notice* box asks readers to notice",
+    "options": [
+      "the colours and the repeated sounds in the poem",
+      "the poet's use of free verse",
+      "the number of tigers in the panel",
+      "the names of the men beneath the tree"
+    ],
+    "answer": "A",
+    "hint": "Two things a careful reader sees and hears.",
+    "model_answer": "**(a)** <mark>The colours</mark> (topaz, green, ivory) <mark>and the repeated sounds</mark> (fingers fluttering, weight … wedding).",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q13",
+    "chapter": "poem-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "form",
+    "stem": "Which pair of line endings in the poem is only a near rhyme?",
+    "options": [
+      "screen / green",
+      "band / hand",
+      "wool / pull",
+      "made / unafraid"
+    ],
+    "answer": "C",
+    "hint": "Say each pair aloud.",
+    "model_answer": "**(c)** <mark>Wool / pull</mark> look alike but do not quite sound alike; the other pairs rhyme fully.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q14",
+    "chapter": "poem-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the second stanza of the poem, in which Aunt Jennifer's fingers flutter through her wool and find even the ivory needle hard to pull, because the massive weight of Uncle's wedding band sits heavily on her hand. Answer the questions that follow.",
+    "hint": "Fingers, needle, ring: what each shows about her life.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What is Aunt Jennifer doing in this stanza?",
+        "marks": 1,
+        "model_answer": "She is <u>embroidering</u> the tiger panel with wool.",
+        "scheme": [
+          {
+            "step": "embroidering / stitching the panel",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What does 'fluttering' suggest about her fingers?",
+        "marks": 1,
+        "model_answer": "They move <u>nervously and weakly</u>, like a frightened bird's wings.",
+        "scheme": [
+          {
+            "step": "nervous, weak, trembling",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why is it surprising that the needle is 'hard to pull'?",
+        "marks": 1,
+        "model_answer": "An ivory needle is <u>small and light</u>; only a heavy burden makes it hard.",
+        "scheme": [
+          {
+            "step": "the needle is light",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "The 'massive weight' of the band is an example of (A) simile (B) metaphor (C) personification (D) onomatopoeia",
+        "marks": 1,
+        "model_answer": "(B) <u>metaphor</u>: the weight is the burden of marriage.",
+        "scheme": [
+          {
+            "step": "option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "simile",
+          "metaphor",
+          "personification",
+          "onomatopoeia"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "Why is the band called 'Uncle's' wedding band?",
+        "marks": 1,
+        "model_answer": "It marks her as <mark>her husband's possession</mark>; the power in the marriage is his.",
+        "scheme": [
+          {
+            "step": "ownership / his power",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Name one example of alliteration in the stanza.",
+        "marks": 1,
+        "model_answer": "<u>Fingers fluttering</u> (or weight … wedding).",
+        "scheme": [
+          {
+            "step": "fingers fluttering / weight wedding",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: six one-mark answers · about 8 minutes*\n\n(a) She is <u>embroidering</u> the tiger panel with wool.<br>(b) They move <u>nervously and weakly</u>, like a frightened bird's wings.<br>(c) An ivory needle is <u>small and light</u>; only a heavy burden makes it hard.<br>(d) (B) <u>metaphor</u>: the weight is the burden of marriage.<br>(e) It marks her as <mark>her husband's possession</mark>; the power in the marriage is his.<br>(f) <u>Fingers fluttering</u> (or weight … wedding).\n\n:::tip Your answer must contain\n- one exact point per part\n- the option letter for the MCQ part\n- what the image means, not only the words\n:::\n\n**Marks are lost for:** copying the line without explaining it; a missing option letter.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q15",
+    "chapter": "poem-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the third stanza of the poem, in which the speaker imagines Aunt Jennifer dead, her terrified hands lying still and ringed with the ordeals she was mastered by, while the tigers in the panel she made go on prancing, proud and unafraid. Answer the questions that follow.",
+    "hint": "Death, the ring, the ordeals, the tigers that outlive her.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What will happen to Aunt Jennifer's hands when she dies?",
+        "marks": 1,
+        "model_answer": "They will <u>lie still</u>, still ringed with ordeals.",
+        "scheme": [
+          {
+            "step": "lie still, ringed",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "'Terrified hands' is an example of (A) transferred epithet (B) oxymoron (C) simile (D) hyperbole",
+        "marks": 1,
+        "model_answer": "(A) <u>transferred epithet</u>: the aunt, not her hands, is terrified.",
+        "scheme": [
+          {
+            "step": "option A",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "transferred epithet",
+          "oxymoron",
+          "simile",
+          "hyperbole"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "c",
+        "stem": "Give one meaning of 'ringed' here.",
+        "marks": 1,
+        "model_answer": "Still <u>wearing the wedding ring</u>; also encircled by ordeals.",
+        "scheme": [
+          {
+            "step": "wearing the ring / encircled",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What does 'mastered by' tell us about her life?",
+        "marks": 1,
+        "model_answer": "The ordeals of marriage <mark>defeated and ruled her</mark> all her life.",
+        "scheme": [
+          {
+            "step": "defeated, dominated",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "How are the tigers different from her at the end?",
+        "marks": 1,
+        "model_answer": "They go on prancing, <u>proud and unafraid</u>, while she lies still.",
+        "scheme": [
+          {
+            "step": "they live on, fearless",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What does the stanza suggest about art?",
+        "marks": 1,
+        "model_answer": "<mark>Art outlives the artist</mark>; her courage survives in her work.",
+        "scheme": [
+          {
+            "step": "art outlives the artist",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: six one-mark answers · about 8 minutes*\n\n(a) They will <u>lie still</u>, still ringed with ordeals.<br>(b) (A) <u>transferred epithet</u>: the aunt, not her hands, is terrified.<br>(c) Still <u>wearing the wedding ring</u>; also encircled by ordeals.<br>(d) The ordeals of marriage <mark>defeated and ruled her</mark> all her life.<br>(e) They go on prancing, <u>proud and unafraid</u>, while she lies still.<br>(f) <mark>Art outlives the artist</mark>; her courage survives in her work.\n\n:::tip Your answer must contain\n- one exact point per part\n- the option letter for the MCQ part\n- what the image means, not only the words\n:::\n\n**Marks are lost for:** copying the line without explaining it; a missing option letter.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q16",
+    "chapter": "poem-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the opening couplet and the closing couplet of the poem: the tigers prance across a screen as bright topaz denizens of a world of green, and at the end the tigers in the panel she made will go on prancing, proud and unafraid. Answer the questions that follow.",
+    "hint": "Compare the first and last pictures of the tigers.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Which verb describes the tigers in both couplets?",
+        "marks": 1,
+        "model_answer": "<u>Prance</u> (prancing).",
+        "scheme": [
+          {
+            "step": "prance",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What is the 'screen' or 'panel'?",
+        "marks": 1,
+        "model_answer": "The <u>embroidered cloth</u> on which the tigers are stitched.",
+        "scheme": [
+          {
+            "step": "embroidered cloth",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Which two colours does the first couplet give the tigers' world?",
+        "marks": 1,
+        "model_answer": "<u>Golden yellow (topaz) and green.</u>",
+        "scheme": [
+          {
+            "step": "topaz and green",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "The ending of the poem is mainly (A) hopeless for everyone (B) a triumph for the tigers but a defeat for the aunt (C) comic (D) angry at the tigers",
+        "marks": 1,
+        "model_answer": "(B) <mark>triumph for the tigers, defeat for the aunt</mark>.",
+        "scheme": [
+          {
+            "step": "option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "hopeless for everyone",
+          "a triumph for the tigers but a defeat for the aunt",
+          "comic",
+          "angry at the tigers"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "What new word in the last line shows the tigers' courage?",
+        "marks": 1,
+        "model_answer": "<u>Unafraid</u> (also proud).",
+        "scheme": [
+          {
+            "step": "unafraid / proud",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Why does the poet end with the tigers, not the aunt?",
+        "marks": 1,
+        "model_answer": "To show that <u>her art and spirit outlive her</u>, even though she was crushed.",
+        "scheme": [
+          {
+            "step": "art outlives her",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: six one-mark answers · about 8 minutes*\n\n(a) <u>Prance</u> (prancing).<br>(b) The <u>embroidered cloth</u> on which the tigers are stitched.<br>(c) <u>Golden yellow (topaz) and green.</u><br>(d) (B) <mark>triumph for the tigers, defeat for the aunt</mark>.<br>(e) <u>Unafraid</u> (also proud).<br>(f) To show that <u>her art and spirit outlive her</u>, even though she was crushed.\n\n:::tip Your answer must contain\n- one exact point per part\n- the option letter for the MCQ part\n- what the image means, not only the words\n:::\n\n**Marks are lost for:** copying the line without explaining it; a missing option letter.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q17",
+    "chapter": "poem-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "fear",
+    "stem": "Of what or of whom is Aunt Jennifer terrified in the third stanza? (40–50 words)",
+    "hint": "The only man named, and the only weight named.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe poem never says it plainly, but it <u>suggests</u> she is terrified of her husband and of a marriage that has <u>mastered</u> her. The only man named is Uncle, and his heavy ring sits on her hand. <mark>Her fear comes from a lifetime of domination</mark>, and it lasts even into death.\n\n:::tip Your answer must contain\n- the husband and the marriage, with the ring as evidence\n- a lifetime of fear that lasts into death\n:::\n\n**Marks are lost for:** saying she fears the tigers.",
+    "scheme": [
+      {
+        "step": "husband / marriage, linked to the ring",
+        "marks": 1
+      },
+      {
+        "step": "fear of domination lasting into death",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q18",
+    "chapter": "poem-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "the word 'ringed'",
+    "stem": "What are the 'ordeals' Aunt Jennifer is surrounded by, and why is the word 'ringed' significant? (40–50 words)",
+    "hint": "Count the meanings of 'ringed'.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe ordeals are the <u>hardships of an oppressive marriage</u>: fear, submission and a life ruled by her husband. 'Ringed' works three ways: she still <u>wears the wedding ring</u>, she is <u>encircled</u> by trials as if trapped, and <mark>the trials have marked her for life</mark>, even in death.\n\n:::tip Your answer must contain\n- what the ordeals are\n- at least two meanings of 'ringed'\n:::\n\n**Marks are lost for:** giving only one meaning of 'ringed'.",
+    "scheme": [
+      {
+        "step": "ordeals = hardships of the marriage",
+        "marks": 1
+      },
+      {
+        "step": "two or more meanings of 'ringed'",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q19",
+    "chapter": "poem-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the speaker",
+    "stem": "What is the speaker's attitude towards Aunt Jennifer? Do you sympathise with her? (40–50 words)",
+    "hint": "Who calls her 'Aunt'? What details does the speaker choose?",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe speaker, a niece or nephew who calls her 'Aunt', watches her <u>with sympathy</u>, admires the tigers she makes and quietly criticises her marriage. I sympathise with her, because the poem shows <mark>a gentle woman crushed by fear</mark> who still made something proud and free.\n\n:::tip Your answer must contain\n- the speaker's sympathy and admiration\n- your own view with a reason\n:::\n\n**Marks are lost for:** giving an opinion without a reason from the poem.",
+    "scheme": [
+      {
+        "step": "speaker's attitude: sympathy, admiration, criticism of the marriage",
+        "marks": 1
+      },
+      {
+        "step": "own view with a reason",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q20",
+    "chapter": "poem-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "colours",
+    "stem": "What do the colours in the poem tell us? (The book asks you to notice them.) (40–50 words)",
+    "hint": "Whose world is bright, and whose is pale?",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe tigers' world is <u>bright topaz and green</u>: rich, wild and full of life. The only colour in the aunt's world is the <u>pale ivory</u> of her needle. <mark>The bright colours belong to freedom; the pale one to her confined, domestic life.</mark>\n\n:::tip Your answer must contain\n- topaz and green for the tigers\n- ivory for the aunt and what the contrast shows\n:::\n\n**Marks are lost for:** listing colours without saying what they suggest.",
+    "scheme": [
+      {
+        "step": "bright colours of the tigers' world",
+        "marks": 1
+      },
+      {
+        "step": "pale ivory of the aunt's world; the contrast explained",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q21",
+    "chapter": "poem-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "title",
+    "stem": "What does the title 'Aunt Jennifer's Tigers' suggest before you read the poem? (40–50 words)",
+    "hint": "A family word joined to a wild animal.",
+    "model_answer": "*How much to write: 40–50 words · about 3 minutes*\n\nThe title joins a <u>gentle family word</u>, an aunt, to <u>fierce wild animals</u>, so it promises a surprise. The tigers belong to her: they turn out to be her own creation. <mark>The possessive hints that the tigers carry something of her</mark>, the brave self she cannot show.\n\n:::tip Your answer must contain\n- the surprise of aunt + tigers\n- the tigers as hers, carrying her hidden self\n:::\n\n**Marks are lost for:** only saying 'it is about tigers'.",
+    "scheme": [
+      {
+        "step": "the contrast in the title",
+        "marks": 1
+      },
+      {
+        "step": "the tigers belong to her / show her hidden self",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q22",
+    "chapter": "poem-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "why so different",
+    "stem": "Why do you think Aunt Jennifer created animals so different from her own character? What might the poet be suggesting through this difference? (120–150 words)",
+    "hint": "Her life (hands, ring, fear) → what she stitches → why → what the poet suggests about women and art.",
+    "model_answer": "*How much to write: 120–150 words · about 10 minutes*\n\nAunt Jennifer's own life is one of <u>fear and constraint</u>. Her fingers flutter through the wool, the light ivory needle is hard to pull, and the massive weight of Uncle's wedding band sits on her hand. Even in death her hands will be ringed with the ordeals that mastered her.\n\nThe tigers she stitches are the opposite. They prance, bright topaz, at home in their green world; they <u>do not fear the men</u> beneath the tree and move with chivalric certainty. She makes them so because art is the one place where she is free. The tigers are her <mark>alter ego</mark>: the brave self she was never allowed to be.\n\nThrough this difference Rich suggests that a marriage ruled by one partner can crush a woman's spirit, but cannot destroy it. The spirit escapes into art and outlives her.\n\n:::tip Your answer must contain\n- her fear and constraint, with details\n- the tigers' freedom, with details\n- why she makes them: art as escape, alter ego\n- the poet's suggestion about women and art\n:::\n\n**Marks are lost for:** describing tigers and aunt without saying why she made them so; no point about the poet's message.",
+    "scheme": [
+      {
+        "step": "Aunt's fearful, constrained life with details",
+        "marks": 1
+      },
+      {
+        "step": "Tigers' fearless freedom with details",
+        "marks": 1
+      },
+      {
+        "step": "Why: art as escape; tigers as alter ego",
+        "marks": 1.5
+      },
+      {
+        "step": "The poet's suggestion; expression and length",
+        "marks": 1.5
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+  },
+  {
+    "id": "eng-poem-05-q23",
+    "chapter": "poem-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "Imagine you are Aunt Jennifer. On the evening you finish the tiger panel, write a diary entry about what the tigers mean to you. (120–150 words)",
+    "hint": "Date and time; what you finished; how your hands felt; what the tigers have that you do not; a hope for the panel.",
+    "model_answer": "*How much to write: 120–150 words · about 10 minutes*\n\n<u>Monday, 14 September 2026</u> · 9 p.m.\n\nDear Diary,\n\nThe panel is finished. Tonight the last tiger stepped out of the green wool, golden as topaz, and I sat looking at it for a long time.\n\nMy fingers <u>shook again today</u>. Even the little ivory needle felt heavy, and the ring on my hand seemed to weigh more than the whole frame. I have learnt to be quiet and careful in this house. I am afraid more often than I can say.\n\nBut my tigers are <u>not afraid of anyone</u>. They walk past the men under the tree as if the jungle belonged to them, proud and easy, like knights. I gave them everything I never had.\n\nI shall not live for ever, and perhaps I shall never be free. <mark>Still, they will go on prancing long after me.</mark> That thought comforts me.\n\nJennifer\n\n:::tip Your answer must contain\n- date, time and diary format\n- the finished panel and the struggle of her hands\n- what the tigers have that she lacks\n- the comfort that the art will outlive her\n:::\n\n**Marks are lost for:** inventing events the poem cannot support (escaping, divorce); no date or signature; going far beyond 150 words.",
+    "scheme": [
+      {
+        "step": "Format: date, time, salutation, signature",
+        "marks": 1
+      },
+      {
+        "step": "Content: her struggle and the ring",
+        "marks": 1
+      },
+      {
+        "step": "Content: the tigers as her free self; art outliving her",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression: voice, organisation, length",
+        "marks": 1.5
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
   }
 ]

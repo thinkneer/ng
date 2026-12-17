@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, poem-05 (Aunt Jennifer's Tigers): old notes and formulas called her 'old'; the poem never gives her age. Strike every adjective the text does not give, even harmless-looking ones.
+- 'Of whom is she terrified?' has no stated answer: teach the hedge ('the poem suggests her husband and the marriage') and score the evidence (the only man named, the only weight named), not certainty.
+- A single word with several meanings ('ringed': wearing the ring, encircled, marked) makes a clean ng-fill quick check, a 2-marker and an extract part.
+- The *Notice* box (colours, sounds) is cheap marks: an MCQ on what it asks, a 2-marker on the colours (topaz/green vs ivory), real alliterations named in notes instead of 'identify in the text'.
+- Check the dictionary for a better device entry before writing a new one: heroic-couplet already existed and fits rhymed ten-syllable couplets.
 - 17 Dec, poem-02 (Keeping Quiet): the commonest guide reading had crept in as the poet's words ('dead in winter, alive in spring' in 9 places); the book says only 'seems dead, later proves alive'. grep every file of the chapter (notes, Must know, formulas, cards, figure labels, old answers) for a disputed phrase before ticking.
 - Watch the pronouns in a poem: 'we will count' → 'I'll count … you keep quiet … I will go' is a clean 2-mark question and an extract part.
 - Hedges carry meaning: 'perhaps' and 'might' make the poem an invitation, not a promise; one extract part asks about them.
