@@ -91,6 +91,29 @@
    "use": "End a speech, article or slogan on inclusion or the Paralympics on a strong, positive note."
   },
   {
+   "id": "ac-generator",
+   "word": "AC generator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AY-SEE JEN-uh-ray-ter",
+   "short": "a machine that makes alternating emf by turning a coil in a magnetic field",
+   "senses": [
+    {
+     "meaning": "A coil of N turns and area A rotating at ω in a field B has flux NBA cos ωt and so emf NBAω sin ωt; slip rings and brushes take the current out.",
+     "example": "A power station's turbine turns the coils of an AC generator.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "armature",
+    "slip-ring",
+    "electromagnetic-induction"
+   ]
+  },
+  {
    "id": "adamant",
    "word": "adamant",
    "kind": "word",
@@ -234,6 +257,28 @@
    ]
   },
   {
+   "id": "alternating-current",
+   "word": "alternating current",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AWL-ter-nay-ting KUR-unt",
+   "short": "current that reverses direction many times a second, usually as a sine wave",
+   "senses": [
+    {
+     "meaning": "A current whose direction and size change regularly with time, i = i_m sin ωt; Indian mains supply alternates at 50 Hz.",
+     "example": "AC can be stepped up and down with a transformer, which is why the grid uses it.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "rms-value",
+    "transformer"
+   ]
+  },
+  {
    "id": "ambiguous",
    "word": "ambiguous",
    "kind": "literary",
@@ -361,6 +406,28 @@
    ]
   },
   {
+   "id": "angular-frequency",
+   "word": "angular frequency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ANG-gyoo-ler FREE-kwen-see",
+   "short": "ω = 2πν, the rate in radians per second at which an AC phase turns",
+   "senses": [
+    {
+     "meaning": "For a sine wave sin ωt, ω is the angular frequency in rad/s; it is 2π times the ordinary frequency ν in hertz.",
+     "example": "For 50 Hz mains, ω = 2π × 50 ≈ 314 rad/s.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "frequency",
+    "hertz"
+   ]
+  },
+  {
    "id": "anthology",
    "word": "anthology",
    "kind": "word",
@@ -466,6 +533,27 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "armature",
+   "word": "armature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AR-muh-cher",
+   "short": "the rotating coil of a generator or motor",
+   "senses": [
+    {
+     "meaning": "The coil (with its iron core) that turns in the magnetic field of a generator or motor and in which the emf is induced or the force acts.",
+     "example": "Spinning the armature faster raises the peak emf NBAω.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ac-generator"
    ]
   },
   {

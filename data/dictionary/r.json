@@ -193,6 +193,30 @@
    ]
   },
   {
+   "id": "reactance",
+   "word": "reactance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-AK-tuns",
+   "short": "the opposition of an inductor (ωL) or capacitor (1/ωC) to AC, in ohm",
+   "senses": [
+    {
+     "meaning": "An inductor opposes AC with X_L = ωL and a capacitor with X_C = 1/ωC; unlike resistance, reactance uses no average power because current and voltage are 90° apart.",
+     "example": "At 50 Hz a 0.1 H coil has a reactance of about 31 Ω.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "X_L rises with frequency; X_C falls with frequency.",
+   "related": [
+    "impedance",
+    "inductor",
+    "capacitor"
+   ]
+  },
+  {
    "id": "reassure",
    "word": "reassure",
    "kind": "word",
@@ -515,6 +539,28 @@
    ]
   },
   {
+   "id": "resonance",
+   "word": "resonance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REZ-uh-nuns",
+   "short": "the frequency at which a driven system responds most strongly",
+   "senses": [
+    {
+     "meaning": "In a series LCR circuit X_L = X_C at ω₀ = 1/√(LC); the reactances cancel, Z = R and the current is largest. A radio uses it to pick one station.",
+     "example": "Turning a radio's tuning knob changes C until the circuit resonates with the station.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "impedance",
+    "reactance"
+   ]
+  },
+  {
    "id": "reverent",
    "word": "reverent",
    "kind": "word",
@@ -597,6 +643,27 @@
     }
    ],
    "tip": "Asokamitran's 'heard a bell ringing' is a play on this idiom."
+  },
+  {
+   "id": "rms-value",
+   "word": "rms value",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AR-em-ES VAL-yoo",
+   "short": "the steady DC value that would give the same heating as an alternating quantity",
+   "senses": [
+    {
+     "meaning": "The square root of the mean of the square over one cycle; for a sine wave it is the peak value divided by √2. Meters and the '220 V' of mains are rms values.",
+     "example": "220 V rms mains peaks at about 311 V.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "alternating-current"
+   ]
   },
   {
    "id": "romanticism",

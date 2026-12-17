@@ -413,6 +413,28 @@
    ]
   },
   {
+   "id": "phasor",
+   "word": "phasor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAY-zer",
+   "short": "a rotating arrow whose length is a peak value and whose angle shows phase",
+   "senses": [
+    {
+     "meaning": "In AC circuits each voltage and current is drawn as an arrow turning at ω; the arrows' angles show which leads and which lags, and they add like vectors.",
+     "example": "On the phasor diagram of an inductor, V points 90° ahead of I.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "impedance",
+    "reactance"
+   ]
+  },
+  {
    "id": "philanthropy",
    "word": "philanthropy",
    "kind": "word",
@@ -633,6 +655,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "power-factor",
+   "word": "power factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "POW-er FAK-ter",
+   "short": "cos φ = R/Z, the share of V_rms × I_rms that is really used as power",
+   "senses": [
+    {
+     "meaning": "Average power in an AC circuit is V I cos φ; cos φ is 1 for a resistor and 0 for a pure inductor or capacitor. A low power factor means more current and more line loss for the same work.",
+     "example": "Factories add capacitors to bring their power factor close to 1.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "wattless-current",
+    "impedance"
    ]
   },
   {

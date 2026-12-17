@@ -49,6 +49,27 @@
    ]
   },
   {
+   "id": "wattless-current",
+   "word": "wattless current",
+   "kind": "term",
+   "pos": "noun",
+   "say": "WOT-lus KUR-unt",
+   "short": "the part of an AC current 90° out of phase with the voltage, which carries no power",
+   "senses": [
+    {
+     "meaning": "The component I sin φ of the current is a quarter cycle out of step with the voltage, so over a cycle it delivers no average power; a pure inductor or capacitor draws only this.",
+     "example": "The current in an ideal choke is wattless: it flows but the coil does not heat.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "power-factor"
+   ]
+  },
+  {
    "id": "wavelength",
    "word": "wavelength",
    "kind": "term",
@@ -142,6 +163,28 @@
       "9"
      ]
     }
+   ]
+  },
+  {
+   "id": "weber",
+   "word": "weber",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAY-ber",
+   "short": "the SI unit of magnetic flux: 1 Wb = 1 T m²",
+   "senses": [
+    {
+     "meaning": "One weber is the flux of a uniform 1 T field through a flat area of 1 m² at right angles to it; a flux changing at 1 Wb per second induces 1 V.",
+     "example": "A 0.5 T field through a 0.02 m² loop gives a flux of 0.01 Wb.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-flux",
+    "tesla"
    ]
   },
   {

@@ -1,6 +1,6 @@
 # Ch 7 · Alternating Current
 
-The mains supply in your home is not steady DC: its voltage swings back and forth fifty times a second. Alternating current won because its voltage can be stepped up and down easily with transformers, so power can travel long distances at high voltage with little loss. This chapter explains how to measure an alternating current, how resistors, inductors and capacitors behave in an AC circuit, what resonance is, how much power is actually used, and how generators and transformers work.
+The mains supply in your home is not steady DC: its voltage swings back and forth fifty times a second (a [[frequency]] of 50 [[Hz|hertz]]). [[Alternating current|alternating-current]] won because its voltage can be stepped up and down easily with transformers, so power can travel long distances at high voltage with little loss. This chapter explains how to measure an alternating current, how resistors, inductors and capacitors behave in an AC circuit, what resonance is, how much power is actually used, and how generators and transformers work.
 
 :::tip You need from earlier
 - **Faraday's law and self-inductance** (Ch 6): $\varepsilon=-L\,dI/dt$.
@@ -11,7 +11,7 @@ The mains supply in your home is not steady DC: its voltage swings back and fort
 
 ## AC voltage and rms values
 
-An AC source gives a voltage that varies as a sine wave, and the current through a resistor follows it.
+An AC source gives a voltage that varies as a sine wave of [[angular frequency|angular-frequency]] $\omega$, and the current through a resistor follows it.
 
 :::formula Alternating voltage and current
 $v=v_m\sin\omega t$;   $i=i_m\sin\omega t$ (in a resistor), with $\omega=2\pi\nu$
@@ -19,7 +19,7 @@ $v=v_m\sin\omega t$;   $i=i_m\sin\omega t$ (in a resistor), with $\omega=2\pi\nu
 Indian mains: $\nu=50$ Hz
 :::
 
-Over a full cycle the current is positive half the time and negative half the time, so its average is zero. But the heating it produces is not zero: power $i^2R$ is always positive. So we describe AC by the steady DC current that would produce the same heating, the **root mean square** (rms) or effective value. The average of $\sin^2\omega t$ over a cycle is $\tfrac12$, so $\overline{i^2}=i_m^2/2$.
+Over a full cycle the current is positive half the time and negative half the time, so its average is zero. But the heating it produces is not zero: power $i^2R$ is always positive. So we describe AC by the steady DC current that would produce the same heating, the **[[root mean square|rms-value]]** (rms) or effective value. The average of $\sin^2\omega t$ over a cycle is $\tfrac12$, so $\overline{i^2}=i_m^2/2$.
 
 :::formula rms values
 $I=I_\text{rms}=\dfrac{i_m}{\sqrt2}=0.707\,i_m$;   $V=V_\text{rms}=\dfrac{v_m}{\sqrt2}$
@@ -28,6 +28,8 @@ Average power in a resistor: $P=I^2R=VI$
 :::
 
 AC meters read rms values. "220 V mains" is the rms voltage; the peak is $220\sqrt2\approx311$ V.
+
+<aside class="side-note"><b>Side note:</b> Mains AC is dangerous partly because of its frequency: a current of a few tens of milliamperes at 50 Hz across the chest can throw the heart into fibrillation, a useless quiver. At hundreds of kilohertz, currents no longer trigger nerves and muscles, which is why electrosurgery units use high-frequency AC to cut and seal tissue without making the patient's muscles jump.</aside>
 
 ```ng-video
 id: watch-rms
@@ -55,7 +57,7 @@ step: $P=V_\text{rms}I_\text{rms}={{V}}\times{{I}}=$ **{{V*I}} W** (resistor: in
 
 **Resistor.** $v=iR$ at every instant, so current and voltage are **in phase**: they peak together.
 
-**Inductor.** A pure inductor opposes changes in current. With $v=v_m\sin\omega t$ applied, $L\frac{di}{dt}=v$, which gives $i=-\frac{v_m}{\omega L}\cos\omega t=i_m\sin(\omega t-\pi/2)$. The current **lags** the voltage by $\pi/2$ (a quarter cycle), and its size is set by the **inductive reactance** $X_L=\omega L$.
+**Inductor.** A pure [[inductor]] opposes changes in current. With $v=v_m\sin\omega t$ applied, $L\frac{di}{dt}=v$, which gives $i=-\frac{v_m}{\omega L}\cos\omega t=i_m\sin(\omega t-\pi/2)$. The current **lags** the voltage by $\pi/2$ (a quarter cycle), and its size is set by the **inductive [[reactance]]** $X_L=\omega L$.
 
 ```ng-figure
 id: ch07-lag
@@ -67,7 +69,7 @@ part: 86.7, 30 | Voltage peak | v = $v_{m}$ sin ωt.
 part: 143.3, 50 | Current peak | Comes a quarter cycle later: lags by π/2.
 ```
 
-**Capacitor.** The capacitor's charge follows the voltage, $q=Cv$, and the current is $dq/dt=C\frac{dv}{dt}=\omega Cv_m\cos\omega t=i_m\sin(\omega t+\pi/2)$. The current **leads** the voltage by $\pi/2$, with **capacitive reactance** $X_C=1/\omega C$.
+**Capacitor.** The [[capacitor]]'s charge follows the voltage, $q=Cv$, and the current is $dq/dt=C\frac{dv}{dt}=\omega Cv_m\cos\omega t=i_m\sin(\omega t+\pi/2)$. The current **leads** the voltage by $\pi/2$, with **capacitive reactance** $X_C=1/\omega C$.
 
 :::formula Reactance
 $X_L=\omega L=2\pi\nu L$ (current lags $V$ by $\pi/2$)
@@ -109,17 +111,17 @@ prompt: In a pure inductor, does the current lead or lag the voltage, and by how
 ```ng-fill
 id: rlc-in-ac
 title: R, L and C on an AC supply
-cols: Element | Opposes by | Current | Power
-row: R | $R$ | [[in phase]] | $V I$
-row: L | [[$\omega L$]] | lags $\pi/2$ | [[zero]]
-row: C | $1/\omega C$ | [[leads $\pi/2$]] | zero
+cols: Element | Opposes by | Current; power
+row: R | $R$ | [[in phase; power $VI$]]
+row: L | [[$\omega L$]] | [[lags $\pi/2$; no power]]
+row: C | $1/\omega C$ | [[leads $\pi/2$; no power]]
 ```
 
 **In one breath:** In R, current and voltage are in phase. In L the current lags by $\pi/2$ with $X_L=\omega L$; in C it leads by $\pi/2$ with $X_C=1/\omega C$. Pure L or C use no average power.
 
 ## Series LCR circuit and phasors
 
-Connect a resistor, an inductor and a capacitor in series with an AC source. The same current flows through all three, but the voltages across them are out of step, so they cannot simply be added. We use **phasors**: rotating arrows whose lengths are the peak values and whose angles show the phase.
+Connect a resistor, an inductor and a capacitor in series with an AC source. The same current flows through all three, but the voltages across them are out of step, so they cannot simply be added. We use **[[phasors|phasor]]**: rotating arrows whose lengths are the peak values and whose angles show the phase.
 
 ```ng-figure
 id: ch07-phasor
@@ -190,7 +192,7 @@ time: 3
 
 ## Resonance
 
-$X_L$ rises with frequency and $X_C$ falls, so at one particular frequency they are equal. There they cancel, the impedance is just $R$ (its smallest value) and the current is largest. This is **resonance**.
+$X_L$ rises with frequency and $X_C$ falls, so at one particular frequency they are equal. There they cancel, the [[impedance]] is just $R$ (its smallest value) and the current is largest. This is **[[resonance]]**.
 
 :::formula Resonance in series LCR
 $X_L=X_C\Rightarrow\omega_0=\dfrac{1}{\sqrt{LC}}$, $\nu_0=\dfrac{1}{2\pi\sqrt{LC}}$
@@ -273,14 +275,14 @@ With voltage $v=v_m\sin\omega t$ and current $i=i_m\sin(\omega t-\phi)$, the ave
 :::formula Average power and power factor
 $P=V_\text{rms}I_\text{rms}\cos\phi=I^2Z\cos\phi$
 
-Power factor $\cos\phi=\dfrac{R}{Z}$
+[[Power factor|power-factor]] $\cos\phi=\dfrac{R}{Z}$
 :::
 
 - Pure resistor: $\phi=0$, $\cos\phi=1$, all the supplied power is used.
 - Pure inductor or capacitor: $\phi=\pm90^\circ$, $\cos\phi=0$, no average power even though a current flows. Such a current is called **wattless**.
 - At resonance in LCR: $\cos\phi=1$, maximum power.
 
-The current can be split into two components: $I\cos\phi$ in phase with the voltage, which carries the power, and $I\sin\phi$ at 90° to it, the **wattless current**, which carries none.
+The current can be split into two components: $I\cos\phi$ in phase with the voltage, which carries the power, and $I\sin\phi$ at 90° to it, the **[[wattless current|wattless-current]]**, which carries none.
 
 Power companies want a power factor close to 1. A low power factor means a larger current (and larger $I^2R$ losses in the lines) for the same useful power, so capacitors are added in factories with many motors to bring $\cos\phi$ up.
 
@@ -298,11 +300,35 @@ $P=VI\cos\phi=200\times4\times0.6=$ **480 W** (check: $I^2R=16\times30=480$ W) [
 Average power is always $I^2R$. Using $VI$ without the $\cos\phi$ gives the "apparent power", which is wrong unless the circuit is purely resistive.
 :::
 
+```ng-video
+id: watch-power-factor
+title: What is power factor? (Power in AC circuits) | Alternating current | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=OF4eBIdlmyc
+channel: Khan Academy India - English
+note: Then draw the phasor of a current lagging the voltage by $\phi$ and split it into $I\cos\phi$ (power) and $I\sin\phi$ (wattless).
+```
+
+```ng-numerical
+id: coil-power-factor
+title: Power drawn by a coil on the mains
+question: A coil of resistance {{R}} Ω and inductance {{L}} H is connected to a 220 V, 50 Hz supply. Find its power factor and the average power it draws.
+var: R | 10 | 50 | 10
+var: L | 0.05 | 0.3 | 0.05
+let: XL = 2*pi*50*L
+let: Z = sqrt(R^2+XL^2)
+let: I = 220/Z
+answer: I^2*R
+unit: W
+step: $X_L=2\pi\nu L=2\pi\times50\times{{L}}={{XL:1}}$ Ω; $Z=\sqrt{R^2+X_L^2}={{Z:1}}$ Ω
+step: $I=\dfrac{V}{Z}={{I:2}}$ A; $\cos\phi=\dfrac{R}{Z}={{R/Z:2}}$
+step: $P=I^2R=$ **{{I^2*R:0}} W** (not $VI$, which ignores $\cos\phi$)
+```
+
 **In one breath:** Average power is $VI\cos\phi$ with $\cos\phi=R/Z$; pure L or C draws wattless current, and a power factor near 1 keeps line losses low.
 
 ## The AC generator
 
-An AC generator turns mechanical energy into electrical energy by rotating a coil in a magnetic field.
+An [[AC generator|ac-generator]] turns mechanical energy into electrical energy by rotating a coil (the [[armature]]) in a [[magnetic field|magnetic-field]].
 
 ```ng-figure
 id: ch07-generator
@@ -324,7 +350,7 @@ $\varepsilon=-\dfrac{d}{dt}(NBA\cos\omega t)=NBA\omega\sin\omega t$
 $\varepsilon=NBA\omega\sin\omega t=\varepsilon_0\sin\omega t$, peak $\varepsilon_0=NBA\omega$
 :::
 
-The emf is greatest when the plane of the coil is parallel to the field (flux zero but changing fastest) and zero when the plane is perpendicular (flux greatest but momentarily not changing). The current is taken out through slip rings and brushes.
+The emf is greatest when the plane of the coil is parallel to the field (flux zero but changing fastest) and zero when the plane is perpendicular (flux greatest but momentarily not changing). The current is taken out through [[slip rings|slip-ring]] and brushes.
 
 :::skeleton Worked example: peak emf
 *A coil of 100 turns and area 0.1 m² rotates at 50 revolutions per second in a field of 0.01 T. Find the peak emf.*
@@ -350,11 +376,34 @@ svg: ref: notes#ch07-generator
 time: 3
 ```
 
+```ng-video
+id: watch-generator-emf
+title: EMF & flux equation (& graph) of AC generator | Electromagnetic induction | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=Sp1m6GYo5iw
+channel: Khan Academy India - English
+note: Then sketch flux and emf against $\omega t$ on one pair of axes and mark where the emf peaks.
+```
+
+```ng-numerical
+id: generator-peak-emf
+title: Peak emf of a generator
+question: A coil of {{N}} turns and area {{A}} cm² turns at {{f}} revolutions per second in a field of {{B}} T. Find the peak emf.
+var: N | 50 | 500 | 50
+var: A | 100 | 1000 | 100
+var: B | 0.01 | 0.1 | 0.01
+var: f | 10 | 50 | 10
+let: w = 2*pi*f
+answer: N*B*A*1e-4*w
+unit: V
+step: $\omega=2\pi\nu=2\pi\times{{f}}={{w:1}}$ rad s⁻¹
+step: $\varepsilon_0=NBA\omega={{N}}\times{{B}}\times{{A}}\times10^{-4}\times{{w:1}}=$ **{{N*B*A*1e-4*w}} V** (rms value $\varepsilon_0/\sqrt2$)
+```
+
 **In one breath:** A coil turning at $\omega$ in field $B$ has flux $NBA\cos\omega t$, so emf $NBA\omega\sin\omega t$: peak when the coil's plane lies along the field.
 
 ## The transformer
 
-A transformer changes an AC voltage up or down using mutual induction. Two coils, the primary ($N_p$ turns) and the secondary ($N_s$ turns), are wound on a common laminated soft-iron core.
+A [[transformer]] changes an AC voltage up or down using [[mutual induction|mutual-inductance]]. Two coils, the primary ($N_p$ turns) and the secondary ($N_s$ turns), are wound on a common [[laminated|lamination]] [[soft-iron]] core.
 
 <aside class="discovery discovery--story" id="story-tesla"><span class="discovery__kicker">True story · Budapest 1882 to Niagara 1896</span><b class="discovery__title">Tesla, Edison and the war of the currents</b>
 <svg class="story__strip" viewBox="0 0 360 144" role="img" aria-label="Three panels: Tesla beside a circle of turning arrows; a transformer with two coils; a waterfall sending power along a line to a city" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(4,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><circle cx="26" cy="43" r="8"/><path d="M26,51 V74 M26,74 L19,96 M26,74 L33,96"/><path d="M16,47 L26,57 L36,47"/><circle cx="76" cy="50" r="24" class="u"/><path d="M76,26 l8,-4 M76,26 l7,5 M52,50 l-4,8 M52,50 l5,7 M100,50 l4,-8 M100,50 l-5,-7" class="u"/><circle cx="76" cy="50" r="5" fill="#E0B400" stroke="currentColor"/></g><text x="60.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1882: a field</text><text x="60.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">that turns</text><g transform="translate(123,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><rect x="34" y="26" width="46" height="56" rx="3" stroke-width="5"/><path d="M14,40 h20 M14,70 h20 M80,36 h20 M80,74 h20"/><path d="M30,38 q8,4 0,8 q8,4 0,8 q8,4 0,8 q8,4 0,8 M84,32 q-8,3 0,6 q-8,3 0,6 q-8,3 0,6 q-8,3 0,6 q-8,3 0,6 q-8,3 0,6 q-8,3 0,6" class="u"/></g><text x="179.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">AC can be</text><text x="179.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">stepped up</text><g transform="translate(242,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><path d="M10,20 Q22,22 22,40 V92 M18,40 v50 M26,30 v60" class="u" stroke-width="1.5"/><path d="M30,90 h20 M40,90 V30 M32,36 h16" /><path d="M48,32 Q66,40 84,34" stroke-width="1.5"/><path d="M76,90 V58 h10 V90 M86,90 V46 h12 V90 M70,90 H104"/><path d="M90,52 h4 M90,62 h4 M78,66 h4" stroke="#E0B400" stroke-width="3"/></g><text x="298.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1896: Niagara</text><text x="298.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">lights Buffalo</text></svg>

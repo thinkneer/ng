@@ -389,6 +389,29 @@
    ]
   },
   {
+   "id": "impedance",
+   "word": "impedance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "im-PEE-duns",
+   "short": "the total opposition of an AC circuit, Z = √(R² + (X_L − X_C)²)",
+   "senses": [
+    {
+     "meaning": "In a series LCR circuit the voltages are out of phase, so resistance and reactance add like the sides of a right triangle to give the impedance Z; then I = V/Z.",
+     "example": "R = 30 Ω and a net reactance of 40 Ω give an impedance of 50 Ω.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "reactance",
+    "phasor",
+    "power-factor"
+   ]
+  },
+  {
    "id": "impenetrable",
    "word": "impenetrable",
    "kind": "word",
@@ -1001,6 +1024,28 @@
    "related": [
     "conductor",
     "earthing"
+   ]
+  },
+  {
+   "id": "inductor",
+   "word": "inductor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-DUK-ter",
+   "short": "a coil of wire used in a circuit for its inductance",
+   "senses": [
+    {
+     "meaning": "A coil, often wound on an iron or ferrite core, that resists changes in current and stores energy ½LI² in its magnetic field; in AC it has reactance ωL.",
+     "example": "A choke in an old tube-light fitting is an inductor.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "self-inductance",
+    "reactance"
    ]
   },
   {

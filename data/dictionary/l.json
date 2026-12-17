@@ -21,6 +21,28 @@
    ]
   },
   {
+   "id": "lamination",
+   "word": "lamination",
+   "kind": "term",
+   "pos": "noun",
+   "say": "lam-i-NAY-shun",
+   "short": "building a core from thin insulated sheets to cut eddy-current loss",
+   "senses": [
+    {
+     "meaning": "A transformer or motor core made of thin iron sheets with insulation between them, so that the induced eddy currents have only narrow paths and waste little heat.",
+     "example": "Laminations are why a transformer core is a stack of sheets, not a solid block.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "transformer",
+    "soft-iron"
+   ]
+  },
+  {
    "id": "landlocked",
    "word": "landlocked",
    "kind": "word",
@@ -54,6 +76,29 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "lenzs-law",
+   "word": "Lenz's law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LENTS-iz LAW",
+   "short": "the induced current always opposes the change in flux that causes it",
+   "senses": [
+    {
+     "meaning": "The direction of an induced emf or current is such that its effects oppose the change in magnetic flux that produced it; it follows from conservation of energy.",
+     "example": "As a north pole is pushed in, the near face of the coil becomes a north pole and repels it.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "It opposes the change, not the field: a falling flux gets an induced field in the same direction.",
+   "related": [
+    "electromagnetic-induction",
+    "conservation-of-energy"
    ]
   },
   {

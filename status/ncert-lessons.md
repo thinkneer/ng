@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, Priority 2 physics ch-06 + ch-07: both chapters had 0 real links again; 23 new entries were enough for 40 links. Check `not_in_syllabus` before writing entries (eddy currents, LC oscillations are out; I dropped Q-factor and bandwidth because the notes never teach them).
+- Before adding a quick check, read the section's existing numericals: ch-07's LCR numerical already asked for average power, so the power-section check became a coil (R, L) on the mains instead.
+- A 4-column ng-fill WARNs as wider than the screen: fold two columns into one cell ("lags π/2; no power"), each cell one whole [[…]].
+- Raising old figure labels to 14 px exposed pins sitting on labels (magnet N, coil face N): screenshot after every label change and move pins to a free edge of the drawn part.
+- Induction links to the body cleanly: TMS (Faraday's law in brain tissue), the cochlear implant's coil link through the skin, 50 Hz vs RF currents in electrosurgery.
 - 17 Dec, Priority 2 physics ch-04 + ch-05: old ch-05 queue count "13 links" was ng-fill cells; real links were 0 in both. Magnetism needs ~33 new entries for a pair of chapters; build them in one script that asserts short ≤ 90, unique ids and existing `related` ids.
 - My edit script used plain Python strings for new blocks: `\times`/`\theta` became TABs and `\vec` a vertical tab. Use r-strings for every replacement, then scan the file for control characters before building.
 - Old schemes still hide lost backslashes (`\x08oxed`, `chi`, `mu_r` in ch-05): scan questions.json for control characters and bare `chi`/`mu` on every pass.

@@ -284,6 +284,29 @@
    ]
   },
   {
+   "id": "self-inductance",
+   "word": "self-inductance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SELF in-DUK-tuns",
+   "short": "how strongly a coil opposes a change in its own current (L, in henry)",
+   "senses": [
+    {
+     "meaning": "The flux linked with a coil is proportional to its own current, NΦ = LI; when the current changes, the coil induces in itself an emf −L dI/dt that opposes the change.",
+     "example": "A long solenoid has self-inductance L = μ₀n²Al.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "inductor",
+    "henry",
+    "back-emf"
+   ]
+  },
+  {
    "id": "seminal",
    "word": "seminal",
    "kind": "word",
@@ -566,6 +589,27 @@
    "synonyms": [
     "elegant",
     "glossy"
+   ]
+  },
+  {
+   "id": "slip-ring",
+   "word": "slip ring",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SLIP RING",
+   "short": "a metal ring on a generator's shaft that passes current to a brush while turning",
+   "senses": [
+    {
+     "meaning": "Each end of a generator's coil is joined to its own ring turning with the shaft; carbon brushes press on the rings and lead the alternating current out.",
+     "example": "Slip rings give AC; a split-ring commutator would give DC.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ac-generator"
    ]
   },
   {
