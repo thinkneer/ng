@@ -16,41 +16,47 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Part I author:** Zitkala-Sa (Gertrude Simmons Bonnin), Native American of the Dakota people.
-- **Setting I:** Carlisle Indian School; her first day; bitter cold, snow.
-- **Discipline by bells:** one to pull chairs, one to sit, one to eat.
-- **Eating by formula:** a meal drilled by bells and rules — mechanical regimentation.
-- **Alien dress:** stiff shoes, tight clinging dresses; shame and discomfort.
-- **Judewin:** friend who knew some English; warned that their hair would be cut; advised submission.
-- **Hair in her culture:** shingled hair = cowards; hair cut short = mourners; long hair = dignity.
-- **Resistance:** hid under a bed in a large room upstairs.
-- **Capture:** dragged out kicking and scratching; carried downstairs; tied to a chair.
-- **The shears:** heard them gnaw off a thick braid; lost her spirit.
-- **Image:** felt like one of many little animals driven by a herder.
-- **Part II author:** Bama, Tamil Dalit writer; from her autobiography Karukku.
-- **Bama's age:** third standard.
-- **Walk home:** ten minutes stretched to an hour — monkey, snake charmer, cyclist, temple, Pongal, stalls, speeches, puppet show, stunts.
-- **The incident:** an elder from her street carried a packet of vadais by its string, bowed low, gave it to the landlord.
-- **Bama's first reaction:** laughed at the funny way of carrying it.
-- **Annan's explanation:** different castes; upper caste would not eat food touched by a low caste — untouchability.
-- **Bama's second reaction:** anger, sadness, provocation; wanted to touch the packet herself.
-- **Annan's experience:** asked which street he lived on — a way of finding his caste.
-- **Annan's advice:** study hard, make progress; people will come to you of their own accord.
-- **Bama's response:** studied hard, stood first in class; many became her friends.
-- **Shared theme:** discrimination (race, caste) seen through a child's eyes; dignity; resistance through learning.
+- **Part I author:** Zitkala-Sa (Gertrude Simmons Bonnin, born 1876), Native American writer.
+- **Zitkala-Sa's articles:** from 1900, criticising the Carlisle Indian school.
+- **Part II author:** Bama, Tamil Dalit writer from a Roman Catholic family.
+- **Meaning of Karukku:** palmyra leaves with serrated edges; karu = seed, so freshness.
+- **Setting of Part I:** first day at a boarding school, "the land of apples"; bitter cold, snow.
+- **What she lost first:** her blanket; her moccasins were later exchanged for shoes.
+- **The three bells:** pull out the chair, sit, then eat.
+- **Eating by formula:** a meal drilled by bells; she sat too soon and ended crying.
+- **Judewin's role:** knew a few English words; overheard the haircut plan; said submit.
+- **Zitkala-Sa's reply:** she would not submit; she would struggle first.
+- **Short hair among her people:** shingled by the enemy on captured warriors; mourners short; cowards shingled.
+- **Her hiding place:** under a bed in a dim upstairs room with three white beds.
+- **Her capture:** dragged out kicking and scratching; tied fast in a chair downstairs.
+- **The shears:** gnawed off one thick braid; then she lost her spirit.
+- **Puppet simile:** tossed about in the air like a wooden puppet.
+- **Herder metaphor:** one of many little animals driven by a herder.
+- **Bama's class then:** the third class.
+- **Bama's walk home:** ten minutes of distance, thirty minutes to an hour of watching.
+- **The threshing floor:** landlord on sacking; her people drive muzzled cattle in pairs.
+- **The elder's packet:** vadai or bhajji, held by its string; bowed low; landlord ate.
+- **Bama's first reaction:** laughter at a big man carrying a small packet so oddly.
+- **Annan's explanation:** upper-caste people believed a Dalit's touch would pollute them.
+- **Bama's second reaction:** sadness, then anger; wanted to touch the vadais herself.
+- **Bama's protest line:** we too are human beings; never run their petty errands.
+- **Annan's street question:** a landlord's man asked his street, to learn his caste.
+- **Annan's advice:** study and progress throw off indignity; people will come of their own accord.
+- **Bama's result:** studied hard, stood first in class; many became her friends.
+- **Shared theme of both parts:** discrimination met in childhood; race and caste; resistance.
 
 ## Key formulas
 
 :::formula Cutting of the hair — value points
-Carlisle school, first day · bells and formula · Judewin's warning · shingled hair = cowards, cut hair = mourners · hid under bed · dragged, tied, shorn · lost spirit · animal in a herd · attack on identity.
+First day, land of apples · blanket gone, three bells, eating by formula, tears · Judewin's warning · captured warrior, mourner, coward · "I will struggle first" · under a bed · dragged, tied, braid cut · spirit lost · puppet, herded animal · attack on identity.
 :::
 
 :::formula Bama's awakening — value points
-Dawdling walk home · elder carries vadai packet by its string · bows to landlord · Bama laughs · Annan: untouchability, caste · laughter turns to anger · Annan: study, progress, people will come · tops class, gains friends.
+Third class · ten-minute walk takes up to an hour · threshing floor, landlord, muzzled cattle · elder carries vadais by the string, bows · Bama laughs · Annan: they think our touch pollutes · sadness, anger, we too are human beings · street question · study, progress, first in class, friends.
 :::
 
 :::formula Comparison of the two parts — value points
-Same: marginalised communities, childhood discovery of discrimination, loss of dignity, autobiography as protest · Different: race vs caste, America vs India, physical resistance that fails vs education that succeeds, Judewin's submission vs Annan's advice.
+Same: marginalised communities, first-person childhood memory, discovery of discrimination, loss of dignity, early seeds of rebellion · Different: race and culture vs caste, America vs India, body resists and fails that day vs mind resists through study · Judewin: submit vs Annan: study · both became writers.
 :::
 
 ## Answer skeletons
@@ -71,13 +77,16 @@ Same: marginalised communities, childhood discovery of discrimination, loss of d
 
 - Zitkala-Sa was a Native American writer.
 - Her first day at the school was bitterly cold.
+- Zitkala-Sa calls the school's country the land of apples.
+- A second bell meant sit; a third meant eat.
 - Judewin warned her that their hair would be cut.
 - In her culture shingled hair was worn by cowards.
 - She hid under a bed before being captured.
 - Bama is a Tamil Dalit writer; the extract is from Karukku.
-- Bama was in the third standard at the time.
+- Bama was in the third class at the time.
 - The elder carried a packet of vadais by its string.
-- Annan was Bama's elder brother.
+- Annan was Bama's elder brother, a university student.
+- The landlord's man asked Annan which street he lived on.
 - Bama stood first in her class after Annan's advice.
 
 ## Mark-losing traps
@@ -87,7 +96,15 @@ Zitkala-Sa wrote Part I; Bama wrote Part II. Do not merge them into one narrator
 :::
 
 :::tip Why hair
-Cultural meaning (cowards, mourners), not vanity.
+Cultural meaning (captured warriors, mourners, cowards), not vanity.
+:::
+
+:::tip Name of the school
+The extract never names the school; write "the missionary boarding school", not a guessed name.
+:::
+
+:::tip Who said submit
+Judewin said submit because they are strong; Zitkala-Sa said she would struggle first.
 :::
 
 :::tip Bama laughed first

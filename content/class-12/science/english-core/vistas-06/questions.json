@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "Part I",
     "stem": "In Zitkala-Sa's culture, shingled (short) hair was worn by",
-    "options": ["warriors", "cowards and mourners", "children only", "chiefs"],
+    "options": [
+      "warriors",
+      "cowards and mourners",
+      "children only",
+      "chiefs"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** Short hair marked cowards; hair was cut short in mourning — which is why the cutting was an attack on her dignity."
+    "model_answer": "**(b)** Among her people <u>short hair was worn by mourners</u> and <mark>shingled hair by cowards</mark>; only captured warriors had it cut by the enemy. So the haircut was an attack on her dignity.",
+    "hint": "Two groups of people in her community wore short or shingled hair."
   },
   {
     "id": "eng-vistas-06-q02",
@@ -24,11 +30,12 @@
     "options": [
       "The packet was hot",
       "He did not want to spill the oil",
-      "He belonged to a low caste and the landlord would not eat food his hands had touched",
+      "Upper-caste people believed a Dalit's touch would pollute the food",
       "It was a local custom for gifts"
     ],
     "answer": "C",
-    "model_answer": "**(c)** Untouchability: an upper-caste landlord would not accept food touched by a Dalit."
+    "model_answer": "**(c)** <u>Untouchability</u>: upper-caste people believed that the touch of a Dalit would <mark>pollute</mark> them, so the elder held the packet by its string.",
+    "hint": "Annan's explanation: what did 'they' believe about being touched?"
   },
   {
     "id": "eng-vistas-06-q03",
@@ -38,54 +45,90 @@
     "stars": 3,
     "label": "SQP-style",
     "topic": "extract-based",
-    "stem": "Read the passage in which Zitkala-Sa, warned by Judewin that their hair is to be cut, creeps upstairs, hides under a bed in a dark corner, is found and dragged out kicking and scratching, is carried downstairs and tied to a chair, and hears the shears cut off one of her thick braids before she loses her spirit. Answer the questions that follow.",
-    "hint": "Judewin's warning; cultural meaning of hair; resistance and its defeat; herded-animal image; identity.",
+    "stem": "Read the passage in which Zitkala-Sa, warned by Judewin that their hair is to be cut, creeps upstairs, hides under a bed in a dim room, is found and dragged out kicking and scratching, is carried downstairs and tied to a chair, and hears the scissors gnaw off one of her thick braids before she loses her spirit. Answer the questions that follow.",
+    "hint": "Judewin's warning and advice; what cut hair meant; how she fought; the herder image; what the school was doing.",
     "parts": [
       {
         "id": "a",
         "stem": "Who had warned Zitkala-Sa about the cutting of hair, and what advice did she give?",
         "marks": 1,
-        "model_answer": "Her friend Judewin, who knew some English; she advised submission because the white people were strong.",
-        "scheme": [{ "step": "Judewin; submit", "marks": 1 }]
+        "model_answer": "Her friend <u>Judewin</u>, who knew a few words of English; she said they must <mark>submit, because they are strong</mark>.",
+        "scheme": [
+          {
+            "step": "Judewin; submit",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
-        "stem": "Zitkala-Sa hid because (A) she was afraid of the cold (B) in her culture cut hair meant cowardice and mourning (C) she disliked the dining room (D) she wanted to skip breakfast",
+        "stem": "Zitkala-Sa hid because",
         "marks": 1,
-        "options": ["she was afraid of the cold", "in her culture cut hair meant cowardice and mourning", "she disliked the dining room", "she wanted to skip breakfast"],
+        "options": [
+          "she was afraid of the cold",
+          "in her culture cut hair meant cowardice and mourning",
+          "she disliked the dining room",
+          "she wanted to skip breakfast"
+        ],
         "answer": "B",
-        "model_answer": "(B) Long hair was identity and dignity; shingled hair was a disgrace.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) Among her people shingled hair marked <mark>cowards</mark> and short hair mourners: the cut was a disgrace.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "How did she resist when she was found?",
         "marks": 1,
-        "model_answer": "She kicked and scratched wildly as she was dragged out and carried downstairs.",
-        "scheme": [{ "step": "Kicked and scratched", "marks": 1 }]
+        "model_answer": "She resisted by <u>kicking and scratching wildly</u> as she was dragged out and carried downstairs.",
+        "scheme": [
+          {
+            "step": "Kicked and scratched",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "What does she mean by saying she lost her spirit?",
         "marks": 1,
-        "model_answer": "With her hair went her sense of self and dignity; she felt broken and no longer herself.",
-        "scheme": [{ "step": "Loss of identity / dignity / will", "marks": 1 }]
+        "model_answer": "With her braid went her <mark>sense of self and dignity</mark>: she stopped fighting and felt broken.",
+        "scheme": [
+          {
+            "step": "Loss of identity / dignity / will",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "To what does she compare herself after the cutting?",
         "marks": 1,
-        "model_answer": "To one of many little animals driven by a herder.",
-        "scheme": [{ "step": "Herded animal", "marks": 1 }]
+        "model_answer": "To <u>one of many little animals driven by a herder</u>.",
+        "scheme": [
+          {
+            "step": "Herded animal",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What does the episode reveal about the school?",
         "marks": 1,
-        "model_answer": "That it forced Native children to abandon their culture, using discipline and force in the name of education.",
-        "scheme": [{ "step": "Forced assimilation / cultural oppression", "marks": 1 }]
+        "model_answer": "It forced Native children to give up their culture, using <mark>force in the name of education</mark>.",
+        "scheme": [
+          {
+            "step": "Forced assimilation / cultural oppression",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Her friend <u>Judewin</u>, who knew a few words of English; she said they must <mark>submit, because they are strong</mark>.\n\n**(b)** (B) Among her people shingled hair marked <mark>cowards</mark> and short hair mourners: the cut was a disgrace.\n\n**(c)** She resisted by <u>kicking and scratching wildly</u> as she was dragged out and carried downstairs.\n\n**(d)** With her braid went her <mark>sense of self and dignity</mark>: she stopped fighting and felt broken.\n\n**(e)** To <u>one of many little animals driven by a herder</u>.\n\n**(f)** It forced Native children to give up their culture, using <mark>force in the name of education</mark>.\n\n:::tip Your answer must contain\n- Judewin: submit\n- option B\n- kicking and scratching\n- loss of self and dignity\n- animals driven by a herder\n- forced loss of culture\n:::\n\n**Marks are lost for:** writing that she cut her hair willingly, or that Judewin advised her to hide."
   },
   {
     "id": "eng-vistas-06-q04",
@@ -96,11 +139,17 @@
     "label": "PYQ-style",
     "topic": "eating by formula",
     "stem": "What does Zitkala-Sa mean by 'eating by formula'? How did it make her feel? (40–50 words)",
-    "hint": "Three bells; rules she did not know; stared at; shame; regimentation.",
-    "model_answer": "At the Carlisle school even breakfast was drilled: one bell to pull out the chair, a second to sit, a third to begin eating. Not knowing the rules, Zitkala-Sa sat at the wrong moment and was stared at by a paleface woman. The mechanical routine made her feel confused, ashamed and crushed by regimentation.",
+    "hint": "Three bells: what each meant, what she got wrong, how she ended.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAt breakfast every step followed a bell: <u>one to draw out the chair, a second to sit, a third to eat</u>. Not knowing this, Zitkala-Sa sat too soon, had to rise and sit again, and felt a paleface woman watching her. Afraid to try anything more, <mark>she cried instead of eating</mark>.\n\n:::tip Your answer must contain\n- the three bells\n- sitting too soon\n- being watched\n- she cried\n:::\n\n**Marks are lost for:** calling it a school rule about table manners only, without her fear and shame.",
     "scheme": [
-      { "step": "The bell-driven routine described", "marks": 1 },
-      { "step": "Her confusion, shame, sense of regimentation", "marks": 1 }
+      {
+        "step": "The bell-driven routine described",
+        "marks": 1
+      },
+      {
+        "step": "Her confusion, shame, sense of regimentation",
+        "marks": 1
+      }
     ]
   },
   {
@@ -112,11 +161,17 @@
     "label": "PYQ-style",
     "topic": "Bama's awakening",
     "stem": "Which incident made Bama understand untouchability, and how did her reaction change? (40–50 words)",
-    "hint": "Elder with vadai packet by string; laughed; Annan explained; anger.",
-    "model_answer": "Walking home, Bama saw an elder from her street carrying a packet of vadais by its string, bowing low and handing it to the landlord. She laughed at the comic sight, but when her brother Annan explained that the man could not touch the food because of his low caste, her laughter turned to anger and hurt.",
+    "hint": "The elder and the packet; her laughter; Annan's explanation; her anger.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nComing home, Bama saw an elder of her street carry a packet of vadais <u>by its string</u>, bow low and hand it to the landlord. She found it comic and laughed. When Annan explained that upper-caste people thought <mark>a Dalit's touch would pollute them</mark>, her laughter turned to sadness and anger.\n\n:::tip Your answer must contain\n- the elder and the string\n- bowing to the landlord\n- her laughter\n- Annan's explanation\n- sadness and anger\n:::\n\n**Marks are lost for:** leaving out her first reaction (laughter) or saying the landlord explained it.",
     "scheme": [
-      { "step": "The incident with the packet and the landlord", "marks": 1 },
-      { "step": "Laughter → Annan's explanation → anger", "marks": 1 }
+      {
+        "step": "The incident with the packet and the landlord",
+        "marks": 1
+      },
+      {
+        "step": "Laughter → Annan's explanation → anger",
+        "marks": 1
+      }
     ]
   },
   {
@@ -128,11 +183,17 @@
     "label": "PYQ-style",
     "topic": "Annan's advice",
     "stem": "What advice did Annan give Bama, and what was its result? (40–50 words)",
-    "hint": "Study hard, make progress, people will come of their own accord; first in class; friends.",
-    "model_answer": "Annan told Bama that their community was never given honour or dignity by birth, but that if she studied hard and made progress she could throw off these indignities, and people would come to her of their own accord. Bama studied with all her being, stood first in her class, and many people became her friends.",
+    "hint": "Never given honour by birth; study and progress; people will come; what Bama did.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAnnan said that, born into their community, they were <u>never given honour or dignity</u>, but if they <mark>studied and made progress</mark> they could throw away these indignities, and people would come to them of their own accord. Bama studied with all her being, stood first in her class and won many friends.\n\n:::tip Your answer must contain\n- no honour given by birth\n- study and progress\n- people will come of their own accord\n- first in class, friends\n:::\n\n**Marks are lost for:** writing that Annan told her to fight or protest openly.",
     "scheme": [
-      { "step": "Advice: study, progress, dignity, people will come", "marks": 1 },
-      { "step": "Result: first in class, friends", "marks": 1 }
+      {
+        "step": "Advice: study, progress, dignity, people will come",
+        "marks": 1
+      },
+      {
+        "step": "Result: first in class, friends",
+        "marks": 1
+      }
     ]
   },
   {
@@ -144,13 +205,25 @@
     "label": "PYQ-style",
     "topic": "comparison",
     "stem": "Both Zitkala-Sa and Bama write about childhood encounters with discrimination. Compare their experiences and the ways they responded. (120–150 words)",
-    "hint": "Communities → Zitkala-Sa's hair and hiding → Bama's packet and Annan → common theme → different responses → both became writers.",
-    "model_answer": "Zitkala-Sa, a Native American, and Bama, a Tamil Dalit, grew up a world apart, yet both remember the day childhood taught them that society had placed them low.\n\nFor Zitkala-Sa it was her first day at the Carlisle school: marched by bells, dressed in alien clothes, and then told that her long hair would be cut — a disgrace among her people, where shingled hair marked cowards and mourners. She hid under a bed, kicked and scratched when found, and was tied to a chair and shorn. Her resistance was physical and failed; she felt her spirit leave her.\n\nFor Bama it was the sight of an elder carrying a landlord's snacks by a string so that his touch would not pollute them. She laughed until her brother Annan explained untouchability; then she burned with anger. Annan's advice was to study and win dignity through progress, and Bama stood first in her class.\n\nRace and caste, America and India — the humiliation was the same; the answer both finally found was education and writing.",
+    "hint": "Communities → Zitkala-Sa's haircut and resistance → Bama's packet and Annan → shared theme → different responses → both became writers.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nZitkala-Sa, a Native American, and Bama, a Tamil Dalit, grew up a world apart, yet each remembers the day childhood taught her that society had ranked her people low.\n\nFor Zitkala-Sa it was her first day at a missionary boarding school: marched by bells, stripped of her blanket, then told her long hair would be cut, a disgrace where <u>shingled hair marked cowards</u>. She hid under a bed, kicked and scratched, and was tied to a chair and shorn. Her resistance was physical and failed that day.\n\nFor Bama it was an elder carrying a landlord's vadais by a string so that his touch would not pollute them. She laughed until Annan explained; then she burned with anger. She took his advice to study and stood first in her class. <mark>Race or caste, the humiliation was the same</mark>; both women finally answered it by writing.\n\n:::tip Your answer must contain\n- both communities named\n- Zitkala-Sa's experience and resistance\n- Bama's experience and response\n- the shared theme\n- the contrast in responses\n:::\n\n**Marks are lost for:** retelling one story only, or saying both writers were Indian.",
     "scheme": [
-      { "step": "Both writers and their communities introduced", "marks": 1 },
-      { "step": "Zitkala-Sa's experience and response", "marks": 1.5 },
-      { "step": "Bama's experience and response", "marks": 1.5 },
-      { "step": "Common theme and contrast; expression and length", "marks": 1 }
+      {
+        "step": "Both writers and their communities introduced",
+        "marks": 1
+      },
+      {
+        "step": "Zitkala-Sa's experience and response",
+        "marks": 1.5
+      },
+      {
+        "step": "Bama's experience and response",
+        "marks": 1.5
+      },
+      {
+        "step": "Common theme and contrast; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -163,12 +236,634 @@
     "topic": "Bama",
     "stem": "Describe Bama's walk home from school and the incident at the threshing floor. How did the day change her? (120–150 words)",
     "hint": "Sights on the way → threshing floor, landlord, elder, packet → laughter → Annan's explanation → anger → advice → study and success.",
-    "model_answer": "Bama could reach home in ten minutes but took up to an hour, because the street was a festival to a child's eyes: a performing monkey, a snake charmer, a cyclist who had pedalled for days, the temple with its great bell, Pongal offerings being cooked, stalls of dried fish and sweets and fried snacks, political speeches, puppet shows and stunt acts.\n\nOne day, near the threshing floor, she saw a landlord seated on sacking and an elder from her own street approaching with a small packet held by its string, bowing low to offer it. The grown man's odd way of carrying a snack made her laugh, and she ran home to tell her brother.\n\nAnnan did not laugh. The elder was a Dalit; the upper-caste landlord would not eat food his hands had touched. Bama's amusement turned to anger and grief at such humiliation. Annan told her to study hard and win respect through progress. She did — standing first in class and gaining friends. The day that began in laughter ended her innocence and began her resistance.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nBama could walk home in ten minutes but took up to an hour, because the street was a feast: a <u>performing monkey</u>, a snake charmer, a cyclist who had pedalled for three days, the Maariyaata temple bell, coffee clubs and snack stalls.\n\nOne day, at a threshing floor near her street, she saw the landlord on a piece of sacking and an elder of her street carrying a packet of vadais <u>by its string</u>. He bowed low and handed it over. The odd sight made her laugh, and at home she told Annan.\n\nAnnan was not amused. Upper-caste people, he said, believed a Dalit's touch would pollute them. Bama's laughter turned to sadness and anger: <mark>we too are human beings</mark>. Annan urged her to study; she stood first in her class. The day ended her innocence and began her resistance.\n\n:::tip Your answer must contain\n- two or three sights on the walk\n- the threshing floor and the packet\n- her laughter\n- Annan's explanation\n- anger, study, first in class\n:::\n\n**Marks are lost for:** listing sights for half the answer, or writing that Bama ran home at once.",
     "scheme": [
-      { "step": "The walk home with several sights", "marks": 1 },
-      { "step": "The threshing-floor incident and her laughter", "marks": 1.5 },
-      { "step": "Annan's explanation, her anger, his advice", "marks": 1.5 },
-      { "step": "Her response and the change; expression and length", "marks": 1 }
+      {
+        "step": "The walk home with several sights",
+        "marks": 1
+      },
+      {
+        "step": "The threshing-floor incident and her laughter",
+        "marks": 1.5
+      },
+      {
+        "step": "Annan's explanation, her anger, his advice",
+        "marks": 1.5
+      },
+      {
+        "step": "Her response and the change; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-vistas-06-q09",
+    "chapter": "vistas-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "bells",
+    "stem": "At breakfast on her first day, what did Zitkala-Sa do when the first bell was tapped?",
+    "options": [
+      "She began to eat",
+      "She sat down on her chair",
+      "She bowed her head to pray",
+      "She ran out of the hall"
+    ],
+    "answer": "B",
+    "hint": "The first bell only told pupils to draw out their chairs.",
+    "model_answer": "**(b)** She <u>slipped into her chair</u>, thinking the bell meant *sit*; she was <mark>the only one seated</mark> and had to start rising again.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q10",
+    "chapter": "vistas-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "word meaning",
+    "stem": "Zitkala-Sa says the noises of the school made a 'bedlam'. What does 'bedlam' mean here?",
+    "options": [
+      "A quiet bedroom",
+      "A scene of noisy confusion",
+      "A prayer hall",
+      "A cold dormitory"
+    ],
+    "answer": "B",
+    "hint": "Bells crashing, shoes clattering, voices in an unknown tongue.",
+    "model_answer": "**(b)** <u>Bedlam</u> = <mark>a scene of noisy confusion</mark>: the bell, the clatter of shoes and the murmur of a strange language.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q11",
+    "chapter": "vistas-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Annan",
+    "stem": "Why did the landlord's man ask Annan which street he lived on?",
+    "options": [
+      "To give him directions home",
+      "To invite him to a festival",
+      "To find out his caste",
+      "To return a library book"
+    ],
+    "answer": "C",
+    "hint": "In the village, a street told people something about a family.",
+    "model_answer": "**(c)** <u>Streets were divided by caste</u>: knowing the street meant <mark>knowing his caste</mark>, and so how to treat him.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q12",
+    "chapter": "vistas-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Karukku",
+    "stem": "What does the Tamil word 'Karukku', the title of Bama's autobiography, mean?",
+    "options": [
+      "Rice fields after harvest",
+      "Palmyra leaves with serrated edges",
+      "A temple bell",
+      "A double-edged knife used in farming"
+    ],
+    "answer": "B",
+    "hint": "Leaves that cut on both sides; the word also holds 'karu', a seed.",
+    "model_answer": "**(b)** <u>Palmyra leaves</u> whose serrated edges cut like double-edged swords; the word holds *karu* (seed), so it also means <mark>freshness, newness</mark>.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q13",
+    "chapter": "vistas-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "walk home",
+    "stem": "Why did a ten-minute walk take Bama between half an hour and an hour?",
+    "options": [
+      "She had to carry a heavy bag",
+      "She stopped to watch the street's sights and shows",
+      "She ran errands for the landlord",
+      "She waited for her brother"
+    ],
+    "answer": "B",
+    "hint": "Monkey, snake charmer, a cyclist, stalls and speeches.",
+    "model_answer": "**(b)** She <u>dawdled to watch</u> everything: a performing monkey, a snake charmer, a three-day cyclist, stalls and speeches. The sights <mark>tethered her legs</mark>.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q14",
+    "chapter": "vistas-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "hair",
+    "stem": "Choose the correct option. Assertion (A): Zitkala-Sa resolved to struggle rather than let her hair be cut. Reason (R): Among her people, shingled hair was worn by cowards, and only captured warriors had their hair shingled by the enemy.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "A",
+    "hint": "What would short hair have said about her to her own people?",
+    "model_answer": "**(a)** Both true and R explains A: to her people a shingled head meant <mark>a coward or a captured warrior</mark>, so she <u>refused to submit</u>.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q15",
+    "chapter": "vistas-06",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage from Zitkala-Sa's first morning in the land of apples: the cold, the breakfast bell and the noise, the line of girls in stiff shoes, her stripped blanket and soft moccasins, the three bells in the dining hall, the man's voice, the watching paleface woman, and her tears. Answer the questions that follow.",
+    "hint": "Sounds, the blanket, the bells in order, the bowed heads, her fear, the phrase she uses.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Name two sounds that troubled Zitkala-Sa on her first morning.",
+        "marks": 1,
+        "model_answer": "The <u>breakfast bell</u> crashing from the belfry and the <u>clatter of shoes</u> on bare floors (also voices murmuring in a strange tongue).",
+        "scheme": [
+          {
+            "step": "Any two sounds",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What had been taken from her shoulders, and how did that make her feel?",
+        "marks": 1,
+        "model_answer": "Her <u>blanket</u>; without it she felt <mark>immodest</mark>, like sinking to the floor.",
+        "scheme": [
+          {
+            "step": "Blanket; felt exposed",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "How many bells were sounded before the pupils began to eat?",
+        "marks": 1,
+        "model_answer": "(C) Three: draw out the chair, sit, then eat.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "one",
+          "two",
+          "three",
+          "four"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "d",
+        "stem": "What did the other pupils do while a man's voice spoke at the end of the hall?",
+        "marks": 1,
+        "model_answer": "They <u>hung their heads over their plates</u>.",
+        "scheme": [
+          {
+            "step": "Heads bowed",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Why did Zitkala-Sa begin to cry instead of eating?",
+        "marks": 1,
+        "model_answer": "She had sat too soon and was watched; she was <mark>afraid to try anything more</mark>.",
+        "scheme": [
+          {
+            "step": "Fear after her mistakes",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What phrase does she use for this kind of meal?",
+        "marks": 1,
+        "model_answer": "<u>Eating by formula</u>: a meal run like a drill.",
+        "scheme": [
+          {
+            "step": "Eating by formula",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** The <u>breakfast bell</u> crashing from the belfry and the <u>clatter of shoes</u> on bare floors (also voices murmuring in a strange tongue).\n\n**(b)** Her <u>blanket</u>; without it she felt <mark>immodest</mark>, like sinking to the floor.\n\n**(c)** (C) Three: draw out the chair, sit, then eat.\n\n**(d)** They <u>hung their heads over their plates</u>.\n\n**(e)** She had sat too soon and was watched; she was <mark>afraid to try anything more</mark>.\n\n**(f)** <u>Eating by formula</u>: a meal run like a drill.\n\n:::tip Your answer must contain\n- two sounds\n- blanket; felt immodest\n- option C: three\n- heads bowed\n- afraid to try more\n- eating by formula\n:::\n\n**Marks are lost for:** saying she was punished for sitting, or that the man's voice was a teacher's scolding.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q16",
+    "chapter": "vistas-06",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Bama reaches her street, watches the threshing floor where her people drive cattle under the landlord's eye, and sees an elder come from the bazaar holding a small oil-stained packet by its string, bow to the landlord and hand it over. Answer the questions that follow.",
+    "hint": "Who sat where, the muzzles, the oily packet, the bow, the landlord's eating, the child's laughter.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Who watched the threshing, and from where?",
+        "marks": 1,
+        "model_answer": "The <u>landlord</u>, seated on a piece of sacking spread over a stone ledge.",
+        "scheme": [
+          {
+            "step": "Landlord on sacking",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why were the cattle muzzled?",
+        "marks": 1,
+        "model_answer": "So that they <u>could not eat the straw</u> while treading out the grain.",
+        "scheme": [
+          {
+            "step": "Could not eat",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What did Bama guess was in the packet, and why?",
+        "marks": 1,
+        "model_answer": "<u>Vadai or green banana bhajji</u>, because the wrapping paper was stained with oil.",
+        "scheme": [
+          {
+            "step": "Vadai/bhajji; oil stain",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "How did the elder hand over the packet?",
+        "marks": 1,
+        "model_answer": "(A) He bowed low and held it out, cupping the string hand with his other hand.",
+        "scheme": [
+          {
+            "step": "Option A",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "He bowed low and held it out, cupping the string hand with his other hand",
+          "He threw it to the landlord from a distance",
+          "He placed it on the stone ledge and walked away",
+          "He opened it and served the vadais on a leaf"
+        ],
+        "answer": "A"
+      },
+      {
+        "id": "e",
+        "stem": "What did the landlord do with it?",
+        "marks": 1,
+        "model_answer": "He <u>opened the parcel and began to eat</u> the vadais.",
+        "scheme": [
+          {
+            "step": "Opened and ate",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "Why did the sight make Bama want to laugh?",
+        "marks": 1,
+        "model_answer": "A <mark>big man, an elder, carrying a small packet so oddly</mark>, by its string, looked comic to a child.",
+        "scheme": [
+          {
+            "step": "Big man, small packet, odd way",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** The <u>landlord</u>, seated on a piece of sacking spread over a stone ledge.\n\n**(b)** So that they <u>could not eat the straw</u> while treading out the grain.\n\n**(c)** <u>Vadai or green banana bhajji</u>, because the wrapping paper was stained with oil.\n\n**(d)** (A) He bowed low and held it out, cupping the string hand with his other hand.\n\n**(e)** He <u>opened the parcel and began to eat</u> the vadais.\n\n**(f)** A <mark>big man, an elder, carrying a small packet so oddly</mark>, by its string, looked comic to a child.\n\n:::tip Your answer must contain\n- landlord on sacking\n- could not eat the straw\n- vadai or bhajji; oil stain\n- option A\n- opened and ate\n- why it looked comic\n:::\n\n**Marks are lost for:** saying the landlord paid the elder, or that Bama knew at once what it meant.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q17",
+    "chapter": "vistas-06",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Bama tells of Annan, home from university, being stopped near the irrigation tank by one of the landlord's men who asks his name and then his street, and of the advice Annan gives her afterwards and what she does with it. Answer the questions that follow.",
+    "hint": "Why he was home, where he walked, why the street, what they lack, what study does, what Bama did.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why was Annan at home, and where did he often go?",
+        "marks": 1,
+        "model_answer": "He was home from <u>university for the holidays</u> and often went to the <u>library in the neighbouring village</u>.",
+        "scheme": [
+          {
+            "step": "Holidays; library",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Where was he walking when the landlord's man stopped him?",
+        "marks": 1,
+        "model_answer": "Along the <u>banks of the irrigation tank</u>, on his way home.",
+        "scheme": [
+          {
+            "step": "Irrigation tank",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "The man asked which street Annan lived on because",
+        "marks": 1,
+        "model_answer": "(D) the street would reveal his caste.",
+        "scheme": [
+          {
+            "step": "Option D",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "he wanted to visit Annan",
+          "he had lost his way",
+          "he was collecting the street tax",
+          "the street would reveal his caste"
+        ],
+        "answer": "D"
+      },
+      {
+        "id": "d",
+        "stem": "According to Annan, what is their community never given?",
+        "marks": 1,
+        "model_answer": "<mark>Honour, dignity or respect</mark>; they are stripped of all that.",
+        "scheme": [
+          {
+            "step": "Honour, dignity, respect",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "What did Annan say study would do for them?",
+        "marks": 1,
+        "model_answer": "Help them <u>throw away these indignities</u>; if always ahead in lessons, people would come of their own accord.",
+        "scheme": [
+          {
+            "step": "Throw away indignities",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How did Bama act on his words, and with what result?",
+        "marks": 1,
+        "model_answer": "She studied hard, almost in a frenzy, <mark>stood first in her class</mark> and made many friends.",
+        "scheme": [
+          {
+            "step": "First in class; friends",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** He was home from <u>university for the holidays</u> and often went to the <u>library in the neighbouring village</u>.\n\n**(b)** Along the <u>banks of the irrigation tank</u>, on his way home.\n\n**(c)** (D) the street would reveal his caste.\n\n**(d)** <mark>Honour, dignity or respect</mark>; they are stripped of all that.\n\n**(e)** Help them <u>throw away these indignities</u>; if always ahead in lessons, people would come of their own accord.\n\n**(f)** She studied hard, almost in a frenzy, <mark>stood first in her class</mark> and made many friends.\n\n:::tip Your answer must contain\n- holidays; library\n- irrigation tank\n- option D\n- honour, dignity, respect\n- throw away indignities\n- first in class, friends\n:::\n\n**Marks are lost for:** writing that the man asked the street to deliver a letter, or that Annan advised revenge.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q18",
+    "chapter": "vistas-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "common theme",
+    "stem": "The two accounts come from two distant cultures. What theme do they share? (40–50 words)",
+    "hint": "Marginalised children, discrimination, dignity, resistance.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nBoth are first-person memories of girls from <u>marginalised communities</u>, Native American and Dalit, who meet discrimination in childhood: a forced haircut, a packet held by its string. Each loses dignity, and each feels the first stirring of <mark>resistance</mark>, one by struggling, the other by studying.\n\n:::tip Your answer must contain\n- two marginalised communities\n- childhood discovery of discrimination\n- loss of dignity\n- resistance\n:::\n\n**Marks are lost for:** retelling the two stories without naming the shared theme.",
+    "scheme": [
+      {
+        "step": "Shared situation: marginalised children meeting discrimination",
+        "marks": 1
+      },
+      {
+        "step": "Loss of dignity and resistance in both",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q19",
+    "chapter": "vistas-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Judewin",
+    "stem": "How did Judewin and Zitkala-Sa react differently to the news that their hair would be cut? (40–50 words)",
+    "hint": "One counselled one thing; the other refused.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nJudewin, who had overheard the plan, said they must <u>submit because they are strong</u>. Zitkala-Sa rebelled: she would not submit but <mark>struggle first</mark>. She slipped away, hid under a bed, and kicked and scratched when found. Judewin accepted power; Zitkala-Sa resisted it, though she lost.\n\n:::tip Your answer must contain\n- Judewin: submit, they are strong\n- Zitkala-Sa: struggle first\n- how she struggled\n:::\n\n**Marks are lost for:** mixing up who said submit.",
+    "scheme": [
+      {
+        "step": "Judewin's reaction and reason",
+        "marks": 1
+      },
+      {
+        "step": "Zitkala-Sa's refusal and action",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q20",
+    "chapter": "vistas-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "we too are human beings",
+    "stem": "Why did Bama feel that the elder's errand was humiliating for her people? (40–50 words)",
+    "hint": "An important elder, a man who sits and eats, four coins.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAn important elder had to fetch snacks and hand them over <u>bowing and shrinking</u> to a man who just sat and ate, only because that man thought himself upper caste. Owning a little money did not make him better: <mark>we too are human beings</mark>. Her people should never run such petty errands.\n\n:::tip Your answer must contain\n- elder bowing to a seated man\n- caste, not merit\n- we too are human beings\n- no petty errands\n:::\n\n**Marks are lost for:** writing only that she felt sad, without why.",
+    "scheme": [
+      {
+        "step": "The humiliating picture described",
+        "marks": 1
+      },
+      {
+        "step": "Her reasoning: equal humans, no errands",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q21",
+    "chapter": "vistas-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "indignities",
+    "stem": "What indignities had Zitkala-Sa suffered since she was taken from her mother? (40–50 words)",
+    "hint": "Stared at, tossed about, shingled, herded.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nSince leaving her mother she had been <u>stared at</u> by strangers and tossed about in the air <u>like a wooden puppet</u>. At school her long hair was shingled like a coward's, and no one reasoned with her as her mother did. She felt like <mark>one of many animals driven by a herder</mark>.\n\n:::tip Your answer must contain\n- stared at\n- tossed like a puppet\n- hair shingled like a coward's\n- no comfort; herded animal\n:::\n\n**Marks are lost for:** listing school rules only, without the feeling of being treated as less than human.",
+    "scheme": [
+      {
+        "step": "Two or more indignities named",
+        "marks": 1
+      },
+      {
+        "step": "Her feeling: no comfort, herded animal",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q22",
+    "chapter": "vistas-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Karukku",
+    "stem": "Explain the meaning of 'Karukku' and why it suits Bama's autobiography. (40–50 words)",
+    "hint": "Palmyra leaves that cut both ways; karu means seed.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nKarukku are <u>palmyra leaves</u> whose serrated edges cut on both sides like double-edged swords, and the word holds *karu*, a seed, so it also means freshness. It suits the book: caste <mark>cuts like a blade</mark>, yet Bama's study and writing are a new beginning.\n\n:::tip Your answer must contain\n- palmyra leaves, serrated\n- karu = seed, freshness\n- pain of caste\n- new beginning\n:::\n\n**Marks are lost for:** giving only one meaning of the pun.",
+    "scheme": [
+      {
+        "step": "Both meanings of the word",
+        "marks": 1
+      },
+      {
+        "step": "Link to the pain and hope of the book",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q23",
+    "chapter": "vistas-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "seeds of rebellion",
+    "stem": "'It may take a long time for oppression to be resisted, but the seeds of rebellion are sown early in life.' Do you agree that children notice injustice of any kind? Answer with reference to the two accounts. (120–150 words)",
+    "hint": "Bama felt it before she could name it; Zitkala-Sa knew what the scissors meant; what grew from those seeds.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nYes. Children may lack the words for injustice, but they <u>feel it sharply</u>, and both accounts show the seed being sown.\n\nBama had not heard untouchability spoken of in the third class, yet she says she had already seen, felt and been humiliated by it. When Annan explains the packet held by its string, her laughter turns to anger at once: she wants to touch the vadais herself and asks why her people must run errands. Zitkala-Sa, even younger, understands what a shingled head means to her people and declares that she will struggle first; she hides and fights.\n\nNeither child wins that day. But <mark>the seed grew</mark>: Bama studied, stood first and later wrote *Karukku*; Zitkala-Sa became a writer who attacked the boarding schools in print. Injustice noticed in childhood became resistance in adulthood.\n\n:::tip Your answer must contain\n- a clear yes or no\n- Bama's feeling before naming it\n- Bama's anger after Annan\n- Zitkala-Sa's refusal\n- what the seed grew into\n:::\n\n**Marks are lost for:** agreeing without evidence from both parts.",
+    "scheme": [
+      {
+        "step": "A clear position",
+        "marks": 1
+      },
+      {
+        "step": "Evidence from Bama",
+        "marks": 1.5
+      },
+      {
+        "step": "Evidence from Zitkala-Sa",
+        "marks": 1.5
+      },
+      {
+        "step": "Link to their later lives; expression",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q24",
+    "chapter": "vistas-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "kinds of discrimination",
+    "stem": "Bama's experience is that of a victim of the caste system. What kind of discrimination does Zitkala-Sa's experience show? How do the two respond to their situations? (120–150 words)",
+    "hint": "Race and culture (assimilation); her body resists; Bama's mind resists; both write.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nZitkala-Sa faces <u>racial and cultural discrimination</u>. The boarding school treats Native children as people to be remade: blankets stripped, moccasins swapped for shoes, meals run by bells, and long hair, a mark of dignity, cut by force. Her culture is treated as something to erase.\n\nHer response is <u>physical defiance</u>. She refuses Judewin's advice to submit, hides under a bed, and kicks and scratches when found, but she is tied to a chair and shorn, and her spirit breaks for a time.\n\nBama's response is <u>a growing mind</u>. She laughs at the elder's packet, then, after Annan explains, feels sadness and anger and declares that her people are human beings too. Taking Annan's advice, she studies and stands first. <mark>One resists with her body, the other with her mind</mark>, and both later fought back in writing.\n\n:::tip Your answer must contain\n- racial and cultural discrimination named\n- examples from the school\n- Zitkala-Sa's physical defiance\n- Bama's anger and study\n- contrast and common end in writing\n:::\n\n**Marks are lost for:** calling Zitkala-Sa's experience caste discrimination, or ignoring the second part of the question.",
+    "scheme": [
+      {
+        "step": "Kind of discrimination with evidence",
+        "marks": 1.5
+      },
+      {
+        "step": "Zitkala-Sa's response",
+        "marks": 1
+      },
+      {
+        "step": "Bama's response",
+        "marks": 1.5
+      },
+      {
+        "step": "Contrast; expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-06-q25",
+    "chapter": "vistas-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "You are Zitkala-Sa. On the night of your first day at the boarding school, write a diary entry about the day and what you have decided. (120–150 words)",
+    "hint": "Diary format; the bells, the warning, the hiding, the shears; feelings; a resolve true to her later life.",
+    "model_answer": "*How much to write: 120–150 words in a diary entry · 10 minutes (2 to plan, 8 to write)*\n\n*Night of my first day, the land of apples*\n\nDear Diary,\n\nToday began with a crashing bell and ended with a braid on the floor. They took my blanket and gave me squeaking shoes. At breakfast I sat at the wrong bell, a paleface woman stared, and I cried into my plate.\n\nThen Judewin heard that they would cut our hair. She said we must submit; I said I would struggle first. I hid under a bed upstairs, but they found me. I kicked and scratched; they tied me to a chair. When the scissors <u>gnawed off my braid</u>, my spirit went out of me. Among my people only cowards wear shingled hair.\n\nNo one reasoned with me as Mother does. Tonight I feel like a little animal in a herd. But I will remember everything, and <mark>one day I will tell it</mark>.\n\nZitkala-Sa\n\n:::tip Your answer must contain\n- diary format: heading, greeting, signature\n- first-person feelings\n- bells and blanket\n- Judewin and the hiding\n- the shears and a resolve\n:::\n\n**Marks are lost for:** retelling in the third person, or giving her a resolve that the text cannot support (e.g. running away home).",
+    "scheme": [
+      {
+        "step": "Format: heading, greeting, signature",
+        "marks": 1
+      },
+      {
+        "step": "Content: events of the day in order",
+        "marks": 2
+      },
+      {
+        "step": "Feelings and resolve true to the text",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
   }
 ]

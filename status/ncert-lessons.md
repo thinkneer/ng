@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, vistas-06 (memoir): old notes named the school 'Carlisle' in 8 places; the extract never names it (the book's bio mentions Carlisle only as the target of her later articles). When a fact comes from a guide, not the PDF, keep the book's wording and add one side note.
+- The *Before you read* box is exam material too (Karukku = palmyra leaves + karu = seed; Bonnin 1876; 1900 articles): give it its own section and an ng-fill.
+- Sequences of small actions (three bells: she sat at the first, crawled back at the second, cried at the third) are where old notes drift; a mnemonic of the sequence (Pull · Sit · Eat) plus an MCQ fixes it.
+- Two-part chapters: one extract case per part plus one on the turning point, and a 2-marker contrasting the two counsellors (Judewin vs Annan).
+- content-check flags a figure label past the right edge as 'outside its viewBox': widen the viewBox to 340 rather than moving absolute paths.
 - 17 Dec, vistas-05 (play): old notes, Must know, a card and the q03 extract all quoted Mr Lamb saying 'everyone has something': it is not in the play. Search the PDF text for every quoted phrase before reusing it.
 - A play's scene count is easy to get wrong (old notes said two; the book has three): count the 'Scene' headings in the extract.
 - In a play, check *who* says each line: Derry recites the 'worse off' comforts others gave him; Mr Lamb only says they are true. Who-said-it traps make good Must-know tips and MCQs.
