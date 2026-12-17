@@ -95,3 +95,10 @@
 .lb-plate { display: block; margin: var(--s-6) 0 0; max-width: 22rem; text-decoration: none; color: var(--text-2); }
 .lb-plate img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: contain; padding: 6px; background: var(--surface); border: 1px solid var(--separator); box-shadow: 0 10px 24px -16px rgba(0,0,0,.5); }
 .lb-plate span { display: block; font: italic var(--fs-caption)/1.4 var(--font-sans); margin-top: var(--s-2); }
+
+/* Collector's intro on a book page (17 Dec 2026): why the book is worth owning, in our words */
+.lb-intro { margin-top: var(--s-5); padding: var(--s-4) var(--s-4) var(--s-2); border-top: 1px solid color-mix(in srgb, var(--c, var(--accent)) 45%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--c, var(--accent)) 45%, transparent); max-width: var(--measure, 40rem); font-family: var(--serif, Georgia, serif); }
+.lb-intro__k { font: 700 0.68rem/1.3 var(--font-sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin: 0 0 var(--s-3); text-align: center; }
+.lb-intro p { margin: 0 0 var(--s-3); line-height: 1.6; }
+.lb-intro p:first-of-type::first-letter { font-size: 2.6em; float: left; line-height: 0.9; margin: 0.06em 0.08em 0 0; color: var(--c, var(--accent)); }
+.lb-intro[lang="hi"] p:first-of-type::first-letter { font-size: inherit; float: none; margin: 0; color: inherit; }

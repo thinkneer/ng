@@ -14,18 +14,19 @@ const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).th
 }).catch((e) => { LIB = null; throw e; }));
 
 const T = {
-  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work' },
-  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में' },
+  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning' },
+  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें' },
 };
 const KIND = {
-  en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
-  hi: { poem: 'कविता', story: 'कहानी', stories: 'कहानियाँ', novel: 'उपन्यास', play: 'नाटक', essay: 'निबंध', memoir: 'संस्मरण', history: 'इतिहास', interview: 'साक्षात्कार', letter: 'पत्र', travel: 'यात्रा-वृत्तांत', epic: 'महाकाव्य' },
+  en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', science: 'Science', philosophy: 'Philosophy', mathematics: 'Mathematics', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
+  hi: { poem: 'कविता', story: 'कहानी', stories: 'कहानियाँ', novel: 'उपन्यास', play: 'नाटक', essay: 'निबंध', memoir: 'संस्मरण', history: 'इतिहास', science: 'विज्ञान', philosophy: 'दर्शन', mathematics: 'गणित', interview: 'साक्षात्कार', letter: 'पत्र', travel: 'यात्रा-वृत्तांत', epic: 'महाकाव्य' },
 };
 
 export const rights = (w, lib) => sharedRights(w, lib.authorById);
 
 const initials = (name) => name.replace(/['‘’"]/g, '').split(/[\s.]+/).filter(Boolean).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
-const years = (a) => `${a.born < 1500 ? 'c. ' : ''}${a.born}–${a.died == null ? '' : a.died}`;
+const yr = (y) => (y < 0 ? `${-y} BCE` : y);
+const years = (a) => `${a.born < 1500 ? 'c. ' : ''}${yr(a.born)}–${a.died == null ? '' : yr(a.died)}`;
 const authorName = (w, lib) => (w.by ? lib.authorById.get(w.by)?.name : w.by_name) || '';
 const colourOf = (w, lib) => (w.by && lib.authorById.get(w.by)?.colour) || (w.lang === 'hi' ? '8D5524' : '34495E');
 const hasText = (w) => !!w.text;
@@ -132,13 +133,14 @@ function bookPage(lib, id) {
   const status = hasText(w) ? '' : r.free ? (w.read_on ? '' : `<p class="lb-status lb-status--free">${t.soon}</p>`) : `<p class="lb-status">© ${esc(r.why)}${w.chapter ? ' Our own notes are open.' : ''}${w.read_on ? ' Read it in full on the site below.' : ''}</p>`;
   return {
     title: w.title, back: '#/library/' + w.lang, backLabel: 'Library',
-    html: html`<div class="lb-bookpage">
+    html: html`<div class="lb-bookpage" style="--c:#${colourOf(w, lib)}">
       <div class="lb-bookpage__cover">${raw(bookCover(w, lib, { big: true }))}</div>
       <div class="lb-bookpage__body">
-        <p class="eyebrow">${KIND[w.lang][w.kind] || w.kind}${w.year ? ` · ${w.year}` : ''}</p>
+        <p class="eyebrow">${KIND[w.lang][w.kind] || w.kind}${w.year ? ` · ${yr(w.year)}` : ''}</p>
         <h1 class="t-title lb-bookpage__title">${w.title}</h1>
         <p class="t-headline">${a ? raw(`<a href="#/library/writer/${a.id}">${esc(a.name)}</a>`) : authorName(w, lib)}${w.translator ? raw(` <span class="t-2 t-subhead">· translated by ${esc(w.translator)}</span>`) : ''}</p>
         ${w.note ? raw(`<div class="lb-note" data-note></div>`) : ''}
+        ${w.intro ? raw(`<section class="lb-intro"${w.lang === 'hi' ? ' lang="hi"' : ''}><h2 class="lb-intro__k">${t.intro}</h2>${w.intro.map((p) => `<p>${inline(p)}</p>`).join('')}</section>`) : ''}
         ${raw(status)}
         <div class="row mt-4" style="gap:var(--s-2);flex-wrap:wrap">${raw(actions)}</div>
         ${w.read_on && !hasText(w) ? raw(`<p class="t-footnote t-3 mt-2">${t.away}</p>`) : ''}
