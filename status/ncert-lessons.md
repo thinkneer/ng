@@ -126,6 +126,16 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Poems: poem-0N = lefl11N; Drive's `read_file_content` gives a short poem cheaply; extract cases 6 × 1 in line order; check form claims against the *Notice* box; Frost and other post-1930 poets: our words and short phrases only.
 - Mechanics: dictionary links are `[[shown|id]]` (check before the first build); insert new entries in place by word, never re-sort a letter file; plot-strip labels at font-size 11 and short last labels, never a wider viewBox; count model-answer bodies by script (40–50, 120–150 words).
 
+### English Core poem/Vistas banks and Class 12 Physics latest-rules passes ch-02 to ch-11 (condensed 17 Dec 2026, run 84)
+- **Literature banks:** grep every file of the chapter (notes, Must know, formulas, cards, figure labels, old answers) for each slip's key phrase; the slips were invented adjectives ('old'), guide readings quoted as the poet's words ('winter/spring'), facts from guides not the PDF ('Carlisle'), wrong scene counts and who-said-it swaps. Search the PDF text for every quoted phrase before reusing it.
+- **Short poems and memoirs:** *About the poet*, *Before you read*, glossary and *Notice* box carry half the examinable facts: give them sections and an ng-fill each; read a poem as a chain of verbs and test each; hedges ('perhaps', 'the poem suggests') are taught and scored as evidence; one word with several meanings makes a clean fill + 2-marker + extract part; a translated poem names the original in a side note, quotes only a few words.
+- **Latest-rules passes (Class 12 Physics):** old notes had **0 real dictionary links** (the `[[…]]` hits were ng-fill cells): count links outside `ng-` blocks and expect 20–33 new physics entries per pair of chapters; check `not_in_syllabus` first; add a physics sense to an existing entry or widen a sense (superposition, quantisation) instead of new ids; build entries in one script asserting short ≤ 90, unique ids, existing `related`.
+- **Quick checks:** a numerical on the section's own formula with the trap in the last step (sphere centre = surface value, stretched wire n²R, λ/n with ν fixed); ng-fill or ng-explain for qualitative sections; read the section's existing numericals first so the check is not a repeat.
+- **Silent health side notes, one per idea:** membrane capacitor, defibrillator ½CV², skin resistance, MRI solenoid, heart fields, fMRI, gadolinium, PET isotopes, TMS, cochlear-implant coil, 50 Hz vs RF, cornea vs lens focusing, OCT, pupil diffraction limit, UV-B photons and thymine dimers, electron microscopes.
+- **Escapes:** write every replacement as an r-string, then scan decoded strings for control characters and for TeX words without a backslash (`\x08eta`, bare `lambda`, `chi`, `mu_r`, `propto`); questions repeat notes figures, so a label fix in notes is repeated in questions.json.
+- **Figures and layout:** raising labels to 14 px exposes pins on labels: screenshot and move pins; a 4-column ng-fill WARNs (fold two columns into one cell); widen a viewBox (-10 0 340 200) when a card's reused drawing touches the edge.
+- **Videos and X:** Khan Academy India - English has clips per Class 12 topic (worked examples too); oEmbed every id and copy titles exactly (double spaces included). X search for Class 12 physics and English poems found nothing credible in every run: say so.
+
 ### Carry into Class 10
 - Check which Class 10 book is current for 2026–27 before each subject's first chapter (new NCF books may have replaced the old ones); Class 10 is a **board year**: CBSE sample-paper pattern, "not in boards", PYQ labels only when verified, ★ estimates for board papers.
 - Keep the Class 9 recipe of a chapter: one question through every section, one number carried into notes + living graph + `ng-numerical` + Sheets + la5/case, picture → numbers → proof, traps at the point of error, ~150–180 words a section, discovery cards and side notes for one-fact paragraphs.
@@ -133,48 +143,4 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Every chapter ships with its recipe (`book.json` tested by `bookmap.mjs --review`), 1–4 timeline events, 2–5 oEmbed-checked videos and X cards only when a credible post exists.
 
 ## Run notes (newest first)
-_Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
-- 17 Dec, Priority 2 physics ch-10 + ch-11: optics and modern physics needed 28 new entries for 40 links; a widened sense (superposition: charges and waves; quantisation: charge and photons) beats a second physics sense on the same entry.
-- A qualitative section ("why the wave picture fails", "wavefronts") takes an ng-fill or ng-explain, not a forced numerical; a refraction section gets a one-line numerical on λ/n with the frequency trap stated in step 1.
-- Old ch-10 q11 scheme still had `\x08eta`/`\x08oxed` and bare `lambda`, `propto`, `Rightarrow`: scan decoded strings for control characters AND for TeX command words without a backslash.
-- Health fits optics and photons cleanly: cornea vs lens focusing, OCT (interference), pupil diffraction limit, UV-B photon energy vs red light (sunburn is per photon, not per brightness), electron microscopes for viruses.
-- Khan Academy India has worked-example clips per Wave Optics topic; for de Broglie the plain "Khan Academy Physics" channel came up; oEmbed titles may carry double spaces: copy them exactly.
-- 17 Dec, Priority 2 physics ch-06 + ch-07: both chapters had 0 real links again; 23 new entries were enough for 40 links. Check `not_in_syllabus` before writing entries (eddy currents, LC oscillations are out; I dropped Q-factor and bandwidth because the notes never teach them).
-- Before adding a quick check, read the section's existing numericals: ch-07's LCR numerical already asked for average power, so the power-section check became a coil (R, L) on the mains instead.
-- A 4-column ng-fill WARNs as wider than the screen: fold two columns into one cell ("lags π/2; no power"), each cell one whole [[…]].
-- Raising old figure labels to 14 px exposed pins sitting on labels (magnet N, coil face N): screenshot after every label change and move pins to a free edge of the drawn part.
-- Induction links to the body cleanly: TMS (Faraday's law in brain tissue), the cochlear implant's coil link through the skin, 50 Hz vs RF currents in electrosurgery.
-- 17 Dec, Priority 2 physics ch-04 + ch-05: old ch-05 queue count "13 links" was ng-fill cells; real links were 0 in both. Magnetism needs ~33 new entries for a pair of chapters; build them in one script that asserts short ≤ 90, unique ids and existing `related` ids.
-- My edit script used plain Python strings for new blocks: `\times`/`\theta` became TABs and `\vec` a vertical tab. Use r-strings for every replacement, then scan the file for control characters before building.
-- Old schemes still hide lost backslashes (`\x08oxed`, `chi`, `mu_r` in ch-05): scan questions.json for control characters and bare `chi`/`mu` on every pass.
-- Questions repeat notes figures as inline SVG: a label fix in notes must be repeated in questions.json (content-check shows the same WARN twice).
-- Magnetism links to the body cleanly: MRI solenoid via B = μ₀nI, picotesla heart fields, haemoglobin dia/para and fMRI, gadolinium contrast, cyclotron isotopes for PET. One side note per idea.
-- 17 Dec, Priority 2 physics ch-02 + ch-03 (latest-rules pass): the old Class 12 notes had zero real dictionary links (the `[[…]]` hits were ng-fill cells); count links outside blocks and expect to write ~20 new physics entries per pair of chapters. Insert by word, no re-sort, and add a physics sense to Class 9 science entries (potential-energy, power) instead of new ids.
-- A quick check per section is fastest as an ng-numerical on the section's own formula with a trap in the last step (centre of a charged sphere = surface value; stretched wire = n²R); an ng-explain suits a purely qualitative section (equipotentials).
-- Silent health depth fits as one side note per idea: membrane as a capacitor (~1 µF/cm², 70 mV over 5 nm ≈ 10⁷ V/m), defibrillator as ½CV², skin resistance dry vs wet in a shock; one sentence (thermistor in a clinical thermometer) can sit in prose.
-- Old figures reused on cards WARN for 11-px labels: raise them to 14 in the notes figure (the card follows) and then screenshot the figure: bigger labels can land under pins, so move labels or pins along the curve.
-- X search for Class 12 physics (capacitors, Kirchhoff, drift) again found nothing credible; say so and move on.
-- 17 Dec, poem-05 (Aunt Jennifer's Tigers): old notes and formulas called her 'old'; the poem never gives her age. Strike every adjective the text does not give, even harmless-looking ones.
-- 'Of whom is she terrified?' has no stated answer: teach the hedge ('the poem suggests her husband and the marriage') and score the evidence (the only man named, the only weight named), not certainty.
-- A single word with several meanings ('ringed': wearing the ring, encircled, marked) makes a clean ng-fill quick check, a 2-marker and an extract part.
-- The *Notice* box (colours, sounds) is cheap marks: an MCQ on what it asks, a 2-marker on the colours (topaz/green vs ivory), real alliterations named in notes instead of 'identify in the text'.
-- Check the dictionary for a better device entry before writing a new one: heroic-couplet already existed and fits rhymed ten-syllable couplets.
-- 17 Dec, poem-02 (Keeping Quiet): the commonest guide reading had crept in as the poet's words ('dead in winter, alive in spring' in 9 places); the book says only 'seems dead, later proves alive'. grep every file of the chapter (notes, Must know, formulas, cards, figure labels, old answers) for a disputed phrase before ticking.
-- Watch the pronouns in a poem: 'we will count' → 'I'll count … you keep quiet … I will go' is a clean 2-mark question and an extract part.
-- Hedges carry meaning: 'perhaps' and 'might' make the poem an invitation, not a promise; one extract part asks about them.
-- A translated poem: the side note names the original (title, collection, year) but the book's translation is the text; never quote more than a few words (the translator's work is in copyright).
-- content-check flags an ng-steps drawing reused on a card if circles touch the viewBox edge: widen the notes viewBox (-10 0 340 200), the card follows.
-- 17 Dec, poem-01 (short poem): even a one-sentence poem had 4 slips (destination, 'to play', 'says nothing', a placeholder device line). Read the poem as a chain of verbs (doze → realise → put away → look out → look again → say → smile) and test each one.
-- For a very short poem, the *About the poet*, *Before you read*, glossary and *Notice* box carry half the examinable facts: give them their own sections and an ng-fill each, and turn the *Before you read* question into the 5-mark article.
-- Never leave 'identify from the text' placeholders in notes: name a device with its words or drop it.
-- Three extract cases fit a short poem when each takes one move (window, airport, ending) and one part asks about the punctuation (the closing dots).
-- 17 Dec, vistas-06 (memoir): old notes named the school 'Carlisle' in 8 places; the extract never names it (the book's bio mentions Carlisle only as the target of her later articles). When a fact comes from a guide, not the PDF, keep the book's wording and add one side note.
-- The *Before you read* box is exam material too (Karukku = palmyra leaves + karu = seed; Bonnin 1876; 1900 articles): give it its own section and an ng-fill.
-- Sequences of small actions (three bells: she sat at the first, crawled back at the second, cried at the third) are where old notes drift; a mnemonic of the sequence (Pull · Sit · Eat) plus an MCQ fixes it.
-- Two-part chapters: one extract case per part plus one on the turning point, and a 2-marker contrasting the two counsellors (Judewin vs Annan).
-- content-check flags a figure label past the right edge as 'outside its viewBox': widen the viewBox to 340 rather than moving absolute paths.
-- 17 Dec, vistas-05 (play): old notes, Must know, a card and the q03 extract all quoted Mr Lamb saying 'everyone has something': it is not in the play. Search the PDF text for every quoted phrase before reusing it.
-- A play's scene count is easy to get wrong (old notes said two; the book has three): count the 'Scene' headings in the extract.
-- In a play, check *who* says each line: Derry recites the 'worse off' comforts others gave him; Mr Lamb only says they are true. Who-said-it traps make good Must-know tips and MCQs.
-- Reading with Insight questions map neatly onto the bank: Q1–Q3 as two-markers, Q4 as a 5-mark judgement, 'How about…' as a 5-mark creative ending with a checklist that keeps characters true.
-- Weekday check for diary dates: 14 Sep 2026 is a Monday (python datetime).
+_Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
