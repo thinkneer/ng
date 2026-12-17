@@ -124,6 +124,28 @@
    ]
   },
   {
+   "id": "depletion-layer",
+   "word": "depletion layer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-PLEE-shun LAY-er",
+   "short": "the thin region at a p-n junction with no free carriers",
+   "senses": [
+    {
+     "meaning": "The thin region on both sides of a p-n junction that has lost its mobile carriers and holds only fixed ions; about a micrometre wide.",
+     "example": "Reverse bias makes the depletion layer wider.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "barrier-potential",
+    "forward-bias"
+   ]
+  },
+  {
    "id": "derby",
    "word": "derby",
    "kind": "word",
@@ -450,6 +472,28 @@
    "tip": "Dole (charity) is not dole out (to hand out in small amounts), though the two are linked."
   },
   {
+   "id": "donor",
+   "word": "donor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DOH-ner",
+   "short": "a pentavalent impurity atom that gives a free electron",
+   "senses": [
+    {
+     "meaning": "A pentavalent impurity atom (P, As, Sb) in silicon that gives up its fifth electron and stays behind as a fixed positive ion.",
+     "example": "Arsenic acts as a donor in silicon.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "acceptor",
+    "doping"
+   ]
+  },
+  {
    "id": "doom",
    "word": "doom",
    "kind": "word",
@@ -469,6 +513,29 @@
    "forms": [
     "dooms",
     "doomed"
+   ]
+  },
+  {
+   "id": "doping",
+   "word": "doping",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DOH-ping",
+   "short": "adding a trace of impurity to a semiconductor on purpose",
+   "senses": [
+    {
+     "meaning": "Adding a tiny, controlled amount of a chosen impurity (about one part per million) to a pure semiconductor to raise its conductivity.",
+     "example": "Doping silicon with phosphorus makes it n-type.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "donor",
+    "acceptor",
+    "extrinsic-semiconductor"
    ]
   },
   {
@@ -1641,6 +1708,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "In a p-n junction, the spreading of holes and electrons across the junction from where they are crowded; it builds the depletion layer.",
+     "example": "Diffusion of electrons from n to p leaves positive ions behind.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],

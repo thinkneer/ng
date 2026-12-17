@@ -144,3 +144,8 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 85 (physics ch-12 + ch-14 latest rules): sections that only narrate (Rutherford's failure, de Broglie's orbit, the p-n junction) take an ng-explain that asks *why*, not a repeat number; a numerical fits where the section has one formula ($n_en_h=n_i^2$, $\sqrt2V-0.7$, $2\pi r_n/n$).
+- Bold terms in the book's style are the natural link points: wrap them as `**[[term|id]]**`; old fills with `[[…]]` cells are not links, so recount outside `ng-` blocks.
+- Large or tiny answers in ng-numerical: use a `let:` and `{{name}}` without dp (the engine writes powers of ten); dp on 1e11 prints a long number.
+- A 4-column ng-fill always WARNs: fold the two number columns into one ("Ends on $n_f$").
+- Khan Academy India's Grade 11 Chemistry Bohr derivation fits Class 12 Physics too; X search again found nothing credible.

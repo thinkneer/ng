@@ -1,6 +1,6 @@
 # Ch 14 · Semiconductor Electronics: Materials, Devices and Simple Circuits
 
-Every phone, computer and charger runs on semiconductors. This chapter explains why some solids conduct and others don't (energy bands), how adding a trace of impurity turns pure silicon into a useful material (doping), what happens where p-type and n-type silicon meet (the p-n junction), and how a junction diode converts AC into DC (rectifiers). It carries 7 marks, mostly from a small set of well-known diagrams and explanations.
+Every phone, computer and charger runs on [[semiconductors|semiconductor]]. This chapter explains why some solids conduct and others don't (energy bands), how adding a trace of impurity turns pure silicon into a useful material (doping), what happens where p-type and n-type silicon meet (the p-n junction), and how a junction diode converts AC into DC (rectifiers). It carries 7 marks, mostly from a small set of well-known diagrams and explanations.
 
 :::tip You need from earlier
 - **Conductors and insulators** (Ch 1 and Ch 3).
@@ -11,12 +11,12 @@ Every phone, computer and charger runs on semiconductors. This chapter explains 
 
 ## Energy bands: conductors, insulators and semiconductors
 
-In an isolated atom, electrons occupy sharp energy levels. In a crystal, billions of atoms sit close together, and each level spreads into a **band** of very closely spaced levels. Two bands matter:
+In an isolated atom, electrons occupy sharp energy levels. In a crystal, billions of atoms sit close together, and each level spreads into a **[[band|energy-band]]** of very closely spaced levels. Two bands matter:
 
-- The **valence band** holds the valence electrons. At absolute zero it is completely full.
-- The **conduction band** is the next band above. Electrons in it are free to move and carry current.
+- The **[[valence band|valence-band]]** holds the valence electrons. At absolute zero it is completely full.
+- The **[[conduction band|conduction-band]]** is the next band above. Electrons in it are free to move and carry current.
 
-Between them there may be a **forbidden energy gap** $E_g$ where no electron energy is allowed.
+Between them there may be a **forbidden energy gap** ([[band gap|band-gap]]) $E_g$ where no electron energy is allowed.
 
 ```ng-figure
 id: ch14-bands
@@ -29,9 +29,9 @@ part: 200, 90 | Insulator: wide gap | $E_{g}$ greater than 3 eV.
 part: 330, 90 | Semiconductor: small gap | Si 1.1 eV; heat can bridge it.
 ```
 
-- **Conductors** (metals): the valence and conduction bands overlap (or the conduction band is partly filled), so plenty of electrons are free to move.
-- **Insulators**: a wide gap, $E_g>3$ eV (diamond about 5.4 eV). Ordinary thermal energy cannot lift electrons across it, so there are practically no free carriers.
-- **Semiconductors**: a small gap, $E_g<3$ eV (silicon 1.1 eV, germanium 0.7 eV). At 0 K they are insulators, but at room temperature some electrons gain enough thermal energy to jump into the conduction band, so they conduct a little. Heating them frees more carriers, which is why their resistance falls with temperature.
+- **[[Conductors|conductor]]** (metals): the valence and conduction bands overlap (or the conduction band is partly filled), so plenty of electrons are free to move.
+- **[[Insulators|insulator]]**: a wide gap, $E_g>3$ eV (diamond about 5.4 eV). Ordinary thermal energy cannot lift electrons across it, so there are practically no free carriers.
+- **Semiconductors**: a small gap, $E_g<3$ eV (silicon 1.1 eV, germanium 0.7 eV). At 0 K they are insulators, but at room temperature some electrons gain enough thermal energy to jump into the conduction band, so they conduct a little. Heating them frees more carriers, which is why their resistance falls with temperature (the idea behind a [[thermistor]]).
 
 ```ng-fill
 id: band-gaps
@@ -41,6 +41,14 @@ row: Metal | [[overlap]] | none
 row: Diamond | wide gap | [[over 3 eV]]
 row: Silicon | small gap | [[1.1 eV]]
 row: Germanium | small gap | [[0.7 eV]]
+```
+
+```ng-video
+id: watch-bands
+title: Conductors, insulators, and semiconductors | Class 12 (India) | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=y865nLVyQsY
+channel: Khan Academy India - English
+note: Then draw the three band diagrams side by side from memory and write the gap of each under it.
 ```
 
 ```ng-draw
@@ -54,7 +62,7 @@ time: 3
 
 ## Intrinsic semiconductors: electrons and holes
 
-Pure silicon and germanium are **intrinsic semiconductors**. Each atom has four valence electrons and forms four covalent bonds with its neighbours. When thermal energy breaks a bond, an electron goes free and leaves behind a vacancy, a **hole**, which behaves like a positive charge. A neighbouring electron can jump into the hole, so the hole effectively moves, carrying current in the opposite direction to the electrons.
+Pure silicon and germanium are **[[intrinsic semiconductors|intrinsic-semiconductor]]**. Each atom has four valence electrons and forms four [[covalent bonds|covalent-bond]] with its neighbours. When thermal energy breaks a bond, an electron goes free and leaves behind a vacancy, a **[[hole]]**, which behaves like a positive charge. A neighbouring electron can jump into the hole, so the hole effectively moves, carrying current in the opposite direction to the electrons.
 
 In a pure semiconductor every free electron leaves a hole, so the numbers are equal.
 
@@ -66,15 +74,30 @@ Doped (in equilibrium): $n_en_h=n_i^2$
 
 Under an applied field the current is the sum of the electron current and the hole current, $I=I_e+I_h$.
 
+<aside class="side-note"><b>Side note:</b> Because warming a semiconductor frees more carriers, its resistance falls quickly with temperature. A digital fever thermometer uses this: a tiny semiconductor bead at its tip changes resistance by a few per cent for each degree, and the chip turns that into a reading near 37 °C.</aside>
+
+```ng-numerical
+id: minority-holes
+title: Holes in doped silicon
+question: Pure silicon at room temperature has $n_i=1.5\times10^{16}$ m⁻³. It is doped so that $n_e={{k}}\times10^{21}$ m⁻³. Find the hole concentration $n_h$.
+var: k | 1 | 9 | 1
+let: nh = 2.25e32/(k*1e21)
+answer: nh
+unit: m⁻³
+tol: 2
+step: $n_en_h=n_i^2$, so $n_h=\dfrac{n_i^2}{n_e}=\dfrac{(1.5\times10^{16})^2}{ {{k}}\times10^{21} }$
+step: $n_h=$ **{{nh}} m⁻³**, far fewer than the electrons: holes are now the minority
+```
+
 **In one breath:** In pure silicon, broken bonds give equal numbers of free electrons and holes; holes act as positive carriers, and both carry current.
 
 ## Extrinsic semiconductors: n-type and p-type
 
-The tiny intrinsic conductivity is not much use. Adding a very small amount of a suitable impurity (**doping**, about one part per million) raises the conductivity enormously and lets us choose the main carrier.
+The tiny intrinsic conductivity is not much use. Adding a very small amount of a suitable impurity (**[[doping]]**, about one part per million) raises the conductivity enormously and lets us choose the main carrier; the result is an [[extrinsic semiconductor|extrinsic-semiconductor]].
 
-**n-type.** Dope silicon with a **pentavalent** element (phosphorus, arsenic, antimony). Four of its five valence electrons form bonds; the fifth is so weakly held (about 0.01–0.05 eV) that it is set free almost at once. These impurity atoms are **donors**. Electrons become the **majority carriers**, holes the minority.
+**n-type.** Dope silicon with a **pentavalent** element (phosphorus, arsenic, antimony). Four of its five valence electrons form bonds; the fifth is so weakly held (about 0.01–0.05 eV) that it is set free almost at once. These impurity atoms are **[[donors|donor]]**. Electrons become the **[[majority carriers|majority-carrier]]**, holes the [[minority carriers|minority-carrier]].
 
-**p-type.** Dope silicon with a **trivalent** element (boron, aluminium, gallium, indium). It has only three valence electrons, so one bond is incomplete: a hole. Electrons from neighbouring bonds readily fill it, so the hole moves around. These atoms are **acceptors**. Holes are the majority carriers, electrons the minority.
+**p-type.** Dope silicon with a **trivalent** element (boron, aluminium, gallium, indium). It has only three valence electrons, so one bond is incomplete: a hole. Electrons from neighbouring bonds readily fill it, so the hole moves around. These atoms are **[[acceptors|acceptor]]**. Holes are the majority carriers, electrons the minority.
 
 In the band picture, donors add an energy level just below the conduction band, and acceptors a level just above the valence band.
 
@@ -93,6 +116,14 @@ row: Extra energy level | donor level just below the conduction band | acceptor 
 row: Overall charge | neutral | neutral
 ```
 
+```ng-video
+id: watch-n-type
+title: Extrinsic semiconductors N-type | Class 12 (India) | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=rJfOWb7zKmw
+channel: Khan Academy India - English
+note: Then draw a silicon lattice with one phosphorus atom and its fifth electron, and a second one with a boron atom and its hole.
+```
+
 ```ng-mnemonic
 id: pentavalent-negative
 title: Which dopant makes which type?
@@ -102,11 +133,21 @@ meaning: **Trivalent** (3: B, Al, Ga, In) → missing electron (hole) → **p-ty
 prompt: Which impurity makes an n-type semiconductor and which makes a p-type one?
 ```
 
+```ng-fill
+id: dopant-type
+title: Name the type each dopant makes
+cols: Dopant in Si | Valence electrons | Type and majority carrier
+row: Arsenic | [[5]] | [[n-type, electrons]]
+row: Gallium | 3 | [[p-type, holes]]
+row: Antimony | [[5]] | n-type, electrons
+row: Indium | [[3]] | [[p-type, holes]]
+```
+
 **In one breath:** Pentavalent donors (P, As, Sb) make n-type silicon with electrons as majority carriers; trivalent acceptors (B, Al, Ga, In) make p-type with holes as majority carriers; both stay neutral.
 
 ## The p-n junction
 
-Now join p-type and n-type regions in one crystal. Across the junction there are many holes on the p side and many electrons on the n side, so they **diffuse**: holes into the n side, electrons into the p side, where they recombine.
+Now join p-type and n-type regions in one crystal. Across the junction there are many holes on the p side and many electrons on the n side, so they **[[diffuse|diffusion]]**: holes into the n side, electrons into the p side, where they recombine.
 
 ```ng-figure
 id: ch14-junction
@@ -120,9 +161,9 @@ part: 170, 80 | Depletion region | Only fixed ions; no mobile carriers.
 part: 170, 136 | Barrier field | Points from n to p; opposes diffusion.
 ```
 
-Each electron that leaves the n side leaves behind a fixed positive donor ion; each hole that leaves the p side leaves a fixed negative acceptor ion. So a thin layer on either side of the junction loses its mobile carriers and keeps only these immobile ions. This is the **depletion region**, about a micrometre wide.
+Each electron that leaves the n side leaves behind a fixed positive donor ion; each hole that leaves the p side leaves a fixed negative acceptor ion. So a thin layer on either side of the junction loses its mobile carriers and keeps only these immobile ions. This is the **depletion region** (or [[depletion layer|depletion-layer]]), about a micrometre wide.
 
-The ions set up an electric field pointing from the n side to the p side, and a potential difference across the junction, the **barrier potential** (about 0.7 V for silicon, 0.3 V for germanium). This field pushes minority carriers across the junction (a **drift** current) and opposes further diffusion. Equilibrium is reached when the diffusion current and drift current are equal and opposite, so no net current flows.
+The ions set up an electric field pointing from the n side to the p side, and a potential difference across the junction, the **[[barrier potential|barrier-potential]]** (about 0.7 V for silicon, 0.3 V for germanium). This field pushes minority carriers across the junction (a **drift** current) and opposes further diffusion. Equilibrium is reached when the diffusion current and drift current are equal and opposite, so no net current flows.
 
 ```ng-steps
 id: junction-formation
@@ -141,6 +182,12 @@ svg: ref: notes#ch14-junction
 time: 3
 ```
 
+```ng-explain
+id: why-depletion-stops
+prompt: In three lines, explain why electrons do not keep diffusing from the n side to the p side until the two sides are mixed.
+lines: 3
+```
+
 ```ng-video
 id: watch-pn-junction
 title: The PN junction | Semiconductors | Class 12 | Physics | Khan Academy
@@ -155,9 +202,9 @@ note: Then draw the junction with the depletion layer, mark diffusion and drift 
 
 A p-n junction with metal contacts is a **semiconductor diode**. How it behaves depends on which way a battery is connected.
 
-**Forward bias**: p side to the positive terminal, n side to the negative. The applied voltage opposes the barrier, so the barrier height and the depletion width **decrease**. Once the applied voltage exceeds the barrier (the **threshold** or knee voltage, about 0.7 V for Si), majority carriers cross easily and the current rises steeply, in milliamperes.
+**[[Forward bias|forward-bias]]**: p side to the positive terminal, n side to the negative. The applied voltage opposes the barrier, so the barrier height and the depletion width **decrease**. Once the applied voltage exceeds the barrier (the **threshold** or knee voltage, about 0.7 V for Si), majority carriers cross easily and the current rises steeply, in milliamperes.
 
-**Reverse bias**: p side to negative, n side to positive. The applied voltage adds to the barrier, so the barrier and the depletion width **increase**. Majority carriers cannot cross; only the few minority carriers drift across, giving a tiny reverse current, in microamperes, almost independent of voltage. At a large reverse voltage the current suddenly rises sharply: **breakdown**.
+**[[Reverse bias|reverse-bias]]**: p side to negative, n side to positive. The applied voltage adds to the barrier, so the barrier and the depletion width **increase**. Majority carriers cannot cross; only the few minority carriers drift across, giving a tiny reverse current, in microamperes, almost independent of voltage. At a large reverse voltage the current suddenly rises sharply: **breakdown**.
 
 ```ng-figure
 id: ch14-iv
@@ -242,9 +289,9 @@ time: 3
 
 ## The diode as a rectifier
 
-Because a diode conducts in only one direction, it can turn AC into a one-way current. This is **rectification**.
+Because a diode conducts in only one direction, it can turn AC into a one-way current. This is **rectification**, and the circuit is a [[rectifier]].
 
-**Half-wave rectifier.** An AC supply (through a transformer) is connected to a diode in series with a load resistor $R_L$. In the half-cycle when the diode is forward biased, current flows and a voltage appears across $R_L$. In the other half-cycle the diode is reverse biased and no current flows. The output is a series of positive half-waves, one per cycle.
+**Half-wave rectifier.** An AC supply (through a [[transformer]]) is connected to a diode in series with a load resistor $R_L$. In the half-cycle when the diode is forward biased, current flows and a voltage appears across $R_L$. In the other half-cycle the diode is reverse biased and no current flows. The output is a series of positive half-waves, one per cycle.
 
 ```ng-figure
 id: ch14-half
@@ -277,7 +324,7 @@ Half-wave: output frequency = input frequency (50 Hz for mains)
 Full-wave: output frequency = 2 × input frequency (100 Hz)
 :::
 
-The output of either rectifier is unidirectional but pulsating. A capacitor connected across the load (a **filter**) charges up at each peak and discharges slowly between peaks, smoothing the output into a nearly steady DC.
+The output of either rectifier is unidirectional but pulsating. A [[capacitor]] connected across the load (a **filter**) charges up at each peak and discharges slowly between peaks, smoothing the output into a nearly steady DC with only a small [[ripple]] left.
 
 :::skeleton Answer skeleton: full-wave rectifier (3 marks)
 Labelled circuit: centre-tap transformer, diodes D₁ and D₂, load $R_L$ from the joined diode ends to the centre tap [1]
@@ -317,6 +364,20 @@ title: Full wave rectifiers | Class 12 (India) | Physics | Khan Academy
 youtube: https://www.youtube.com/watch?v=Oy4384Od1vA
 channel: Khan Academy India - English
 note: Then draw the centre-tap full-wave rectifier and its input and output waveforms one under the other.
+```
+
+```ng-numerical
+id: full-wave-peak
+title: Peak output of a full-wave rectifier
+question: Each half of a centre-tap secondary gives {{V}} V rms at 50 Hz. Each silicon diode drops 0.7 V when it conducts. Find the peak voltage across the load.
+var: V | 6 | 24 | 3
+let: Vm = sqrt(2)*V
+answer: Vm - 0.7
+unit: V
+dp: 1
+tol: 2
+step: Peak of each half: $V_m=\sqrt2\times{{V}}={{Vm:2}}$ V
+step: Peak across load $=V_m-0.7=$ **{{Vm-0.7:1}} V**, and the pulses come at **100 Hz**
 ```
 
 **In one breath:** A diode passes only one half of each AC cycle (half-wave, output at 50 Hz); two diodes with a centre-tap transformer use both halves (full-wave, 100 Hz); a capacitor smooths the pulses.

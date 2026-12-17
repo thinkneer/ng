@@ -1,6 +1,6 @@
 # Ch 12 · Atoms
 
-What does an atom look like inside? Thomson's model pictured a ball of positive charge with electrons stuck in it, like seeds in a watermelon. One experiment, Rutherford's alpha-particle scattering, overturned that and showed a tiny dense nucleus. But Rutherford's atom had a fatal flaw, and Bohr fixed it with a bold new rule that also explained the sharp lines of the hydrogen spectrum. This chapter follows that story.
+What does an atom look like inside? Thomson's model pictured a ball of positive charge with electrons stuck in it, like seeds in a watermelon. One experiment, Rutherford's [[alpha-particle|alpha-particle]] scattering, overturned that and showed a tiny dense nucleus. But Rutherford's atom had a fatal flaw, and Bohr fixed it with a bold new rule that also explained the sharp lines of the hydrogen spectrum. This chapter follows that story.
 
 :::tip You need from earlier
 - **Coulomb's law** (Ch 1).
@@ -11,7 +11,7 @@ What does an atom look like inside? Thomson's model pictured a ball of positive 
 
 ## Alpha-particle scattering and the nuclear atom
 
-In 1911 Geiger and Marsden, working with Rutherford, fired a narrow beam of alpha particles (helium nuclei, charge $+2e$, energy about 5.5 MeV) at a very thin gold foil. A movable zinc sulphide screen and microscope counted the alpha particles scattered at each angle.
+In 1911 Geiger and Marsden, working with Rutherford, fired a narrow beam of [[alpha particles|alpha-particle]] (helium nuclei, charge $+2e$, energy about 5.5 [[MeV|electron-volt]]) at a very thin gold foil. A movable zinc sulphide screen and microscope counted the alpha particles scattered at each angle.
 
 The results were startling:
 
@@ -22,7 +22,7 @@ The results were startling:
 Rutherford said it was as if you fired a shell at tissue paper and it came back and hit you. A spread-out positive charge (Thomson's model) could never turn an alpha particle back. The conclusions:
 
 - Most of the atom is **empty space**, which is why most alpha particles pass through.
-- All the positive charge and almost all the mass are concentrated in a tiny central **nucleus**, about $10^{-15}$ to $10^{-14}$ m across, some 10 000 to 100 000 times smaller than the atom. Only an alpha particle heading almost straight at it comes close enough to feel a huge repulsion and bounce back.
+- All the positive charge and almost all the mass are concentrated in a tiny central **[[nucleus]]**, about $10^{-15}$ to $10^{-14}$ m across, some 10 000 to 100 000 times smaller than the atom. Only an alpha particle heading almost straight at it (a small [[impact parameter|impact-parameter]]: the sideways distance of its starting line from the nucleus) comes close enough to feel a huge repulsion and bounce back.
 - Electrons move round the nucleus, like planets round the Sun, held by electrostatic attraction.
 
 ```ng-figure
@@ -69,6 +69,8 @@ channel: Khan Academy India - English
 note: Then draw the gold-foil set-up and three alpha paths (straight, slightly bent, bounced back) and write what each tells you.
 ```
 
+<aside class="side-note"><b>Side note:</b> An alpha particle is stopped by a sheet of paper or the dead outer layer of skin, so alpha sources outside the body do little harm. Breathed in (radon gas in badly ventilated rooms), an alpha emitter dumps all its energy into a few cells of lung tissue, which is why radon is a cause of lung cancer.</aside>
+
 ```ng-numerical
 id: closest-approach
 title: Distance of closest approach
@@ -92,22 +94,28 @@ time: 3
 
 ## Why Rutherford's model is not enough
 
-An electron orbiting a nucleus is accelerating (circular motion), and classical electromagnetism says an accelerated charge radiates energy. So the electron should lose energy continuously, spiral inward and crash into the nucleus in about $10^{-8}$ s. Atoms would not be stable. And as the orbit shrank, the frequency of the emitted light would change smoothly, giving a continuous spectrum. But atoms are stable, and each element emits light only at certain sharp wavelengths (a **line spectrum**). Rutherford's model explains neither.
+An electron orbiting a nucleus is accelerating (it needs a [[centripetal force|centripetal-force]] towards the nucleus), and classical electromagnetism says an accelerated charge radiates energy. So the electron should lose energy continuously, spiral inward and crash into the nucleus in about $10^{-8}$ s. Atoms would not be stable. And as the orbit shrank, the frequency of the emitted light would change smoothly, giving a continuous spectrum. But atoms are stable, and each element emits light only at certain sharp wavelengths (a **[[line spectrum|line-spectrum]]**). Rutherford's model explains neither.
+
+```ng-explain
+id: why-rutherford-fails
+prompt: In three lines, explain the two ways Rutherford's planetary atom disagrees with what we observe.
+lines: 3
+```
 
 **In one breath:** An orbiting electron should radiate, spiral in and give a continuous spectrum; real atoms are stable and give line spectra, so Rutherford's model fails.
 
 ## Bohr's model of the hydrogen atom
 
-In 1913 Bohr kept Rutherford's nucleus and orbits but added three postulates:
+In 1913 Bohr kept Rutherford's nucleus and orbits but added three [[postulates|postulate]]:
 
-1. **Stationary orbits.** An electron can revolve in certain stable orbits without radiating energy. Each has a definite energy.
-2. **Quantum condition.** The allowed orbits are those for which the angular momentum of the electron is a whole-number multiple of $h/2\pi$: $mvr=\dfrac{nh}{2\pi}$, $n=1,2,3,\dots$ ($n$ is the principal quantum number).
-3. **Frequency condition.** The atom emits (or absorbs) radiation only when the electron jumps from one allowed orbit to another; the photon carries away the energy difference: $h\nu=E_i-E_f$.
+1. **[[Stationary orbits|stationary-orbit]].** An electron can revolve in certain stable orbits without radiating energy. Each has a definite energy.
+2. **Quantum condition.** The allowed orbits are those for which the [[angular momentum|angular-momentum]] of the electron is a whole-number multiple of $h/2\pi$: $mvr=\dfrac{nh}{2\pi}$, $n=1,2,3,\dots$ ($n$ is the [[principal quantum number|principal-quantum-number]]).
+3. **Frequency condition.** The atom emits (or absorbs) radiation only when the electron jumps from one allowed orbit to another; the [[photon]] carries away the energy difference: $h\nu=E_i-E_f$.
 
 Combine the quantum condition with the force balance for a circular orbit, $\dfrac{mv^2}{r}=\dfrac{1}{4\pi\varepsilon_0}\dfrac{e^2}{r^2}$. Eliminating $v$ gives the radius of the $n$th orbit; putting that back gives the speed and the energy (kinetic $+$ potential).
 
 :::formula Bohr orbits in hydrogen
-Radius $r_n=\dfrac{n^2h^2\varepsilon_0}{\pi me^2}=n^2a_0$, with $a_0=0.529$ Å (Bohr radius)
+Radius $r_n=\dfrac{n^2h^2\varepsilon_0}{\pi me^2}=n^2a_0$, with $a_0=0.529$ Å ([[Bohr radius|bohr-radius]])
 
 Speed $v_n=\dfrac{e^2}{2\varepsilon_0nh}$ ($v_n\propto1/n$; $v_1\approx2.2\times10^6$ m s⁻¹)
 
@@ -116,7 +124,7 @@ Energy $E_n=-\dfrac{me^4}{8\varepsilon_0^2n^2h^2}=-\dfrac{13.6}{n^2}$ eV
 $K=-E$, $U=2E$ (kinetic energy is positive, potential energy negative and twice as large)
 :::
 
-The negative sign means the electron is bound: energy must be supplied to free it. The ground state ($n=1$) has $-13.6$ eV, so the **ionisation energy** of hydrogen is 13.6 eV. Lifting the electron from $n=1$ to $n=2$ needs $13.6-3.4=10.2$ eV, the **first excitation energy**.
+The negative sign means the electron is bound: energy must be supplied to free it. The [[ground state|ground-state]] ($n=1$) has $-13.6$ eV, so the **[[ionisation energy|ionisation-energy]]** of hydrogen is 13.6 eV. Lifting the electron from $n=1$ to $n=2$ needs $13.6-3.4=10.2$ eV, the **first [[excitation energy|excitation-energy]]**.
 
 :::skeleton Answer skeleton: radius and energy of the nth orbit (5 marks)
 Force balance: $\dfrac{mv^2}{r}=\dfrac{1}{4\pi\varepsilon_0}\dfrac{e^2}{r^2}$ [½]; Bohr's condition $mvr=\dfrac{nh}{2\pi}$ [½]
@@ -164,6 +172,14 @@ check: $K=\dfrac{e^2}{8\pi\varepsilon_0r}$, $U=-\dfrac{e^2}{4\pi\varepsilon_0r}$
 check: $E_n=-\dfrac{me^4}{8\varepsilon_0^2n^2h^2}=-\dfrac{13.6}{n^2}$ eV | 1.5
 ```
 
+```ng-video
+id: watch-bohr-energy
+title: Bohr model energy levels (derivation using physics) | Grade 11 | Chemistry | Khan Academy(IN accent)
+youtube: https://www.youtube.com/watch?v=Fvrf7W-8QzE
+channel: Khan Academy India - English
+note: Pause before the energy is added up, then finish the derivation of $E_n=-13.6/n^2$ eV on paper yourself and check it against the video.
+```
+
 ```ng-mnemonic
 id: u-do-guna
 title: Kinetic, potential and total energy in an orbit
@@ -199,17 +215,17 @@ $\dfrac1\lambda=R\left(\dfrac{1}{n_f^2}-\dfrac{1}{n_i^2}\right)$, Rydberg consta
 $h\nu=E_{n_i}-E_{n_f}=13.6\left(\dfrac1{n_f^2}-\dfrac1{n_i^2}\right)$ eV
 :::
 
-Lines sharing the same lower level form a **series**:
+Lines sharing the same lower level form a **series**, the [[Lyman|lyman-series]], [[Balmer|balmer-series]] and the rest; every line obeys one formula with the [[Rydberg constant|rydberg-constant]] $R$:
 
 ```ng-fill
 id: hydrogen-series
 title: Spectral series of hydrogen
-cols: Series | $n_f$ | $n_i$ | Region
-row: Lyman | 1 | 2, 3, … | [[UV]]
-row: Balmer | [[2]] | 3, 4, … | [[visible]]
-row: Paschen | 3 | [[4, 5, …]] | IR
-row: Brackett | [[4]] | 5, 6, … | IR
-row: Pfund | 5 | 6, 7, … | [[IR]]
+cols: Series | Ends on $n_f$ | Region
+row: Lyman | 1 | [[UV]]
+row: Balmer | [[2]] | [[visible]]
+row: Paschen | [[3]] | IR
+row: Brackett | [[4]] | IR
+row: Pfund | 5 | [[IR]]
 ```
 
 ```ng-mnemonic
@@ -224,6 +240,8 @@ prompt: Name the hydrogen series in order of their lower level $n_f$.
 The longest wavelength in a series comes from the smallest jump ($n_i=n_f+1$), the shortest (the **series limit**) from $n_i=\infty$. The first Balmer line, red H$_\alpha$ at 656 nm, is the $3\to2$ jump.
 
 An atom can also **absorb** a photon whose energy exactly matches a jump upward, which is why a cool gas shows dark lines at the same wavelengths it emits when hot.
+
+<aside class="side-note"><b>Side note:</b> Because each element absorbs only its own wavelengths, a hospital laboratory can measure the lead or calcium in a blood sample by shining light of that element's line through the vaporised sample (atomic absorption spectroscopy) and seeing how much is absorbed.</aside>
 
 :::skeleton Worked example: a spectral line
 *Find the wavelength of the photon emitted when a hydrogen electron falls from $n=3$ to $n=2$. Which series does it belong to?*
@@ -267,10 +285,24 @@ time: 4
 
 ## De Broglie's explanation of Bohr's condition
 
-Why should angular momentum be quantised? De Broglie's matter waves give a neat answer. An electron in orbit is a wave running round the circle. For it to be stable, the wave must join up with itself after one turn, forming a standing wave: the circumference must hold a whole number of wavelengths.
+Why should angular momentum be [[quantised|quantisation]]? De Broglie's matter waves give a neat answer. An electron in orbit is a wave running round the circle. For it to be stable, the wave must join up with itself after one turn, forming a [[standing wave|standing-wave]]: the circumference must hold a whole number of wavelengths.
 
-$2\pi r_n=n\lambda$, and with $\lambda=\dfrac{h}{mv}$ this gives $mvr_n=\dfrac{nh}{2\pi}$, exactly Bohr's second postulate.
+$2\pi r_n=n\lambda$, and with the [[de Broglie wavelength|de-broglie-wavelength]] $\lambda=\dfrac{h}{mv}$ this gives $mvr_n=\dfrac{nh}{2\pi}$, exactly Bohr's second postulate.
 
 Bohr's model works beautifully for hydrogen and hydrogen-like ions (He⁺, Li²⁺). It cannot handle atoms with more than one electron, does not explain the relative intensities of spectral lines, and was later replaced by full quantum mechanics.
+
+```ng-numerical
+id: orbit-wavelength
+title: Electron wavelength in a Bohr orbit
+question: Using $r_n=0.0529\,n^2$ nm and $2\pi r_n=n\lambda$, find the de Broglie wavelength of the electron in the $n={{n}}$ orbit of hydrogen.
+var: n | 1 | 5 | 1
+let: r = 0.0529*n^2
+answer: 2*pi*r/n
+unit: nm
+dp: 3
+tol: 2
+step: $r_{ {{n}} }=0.0529\times{{n}}^2={{r:4}}$ nm
+step: $\lambda=\dfrac{2\pi r_n}{n}=\dfrac{2\pi\times{{r:4}}}{ {{n}} }=$ **{{2*pi*r/n:3}} nm** (it grows as $n$: the orbit grows as $n^2$ but holds $n$ waves)
+```
 
 **In one breath:** If the orbit holds a whole number of electron wavelengths, $2\pi r=n\lambda$, Bohr's $mvr=nh/2\pi$ follows; the model works only for one-electron atoms.

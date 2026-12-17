@@ -244,6 +244,28 @@
    ]
   },
   {
+   "id": "rectifier",
+   "word": "rectifier",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REK-ti-fy-er",
+   "short": "a circuit that changes AC into one-way current",
+   "senses": [
+    {
+     "meaning": "A circuit that turns alternating current into one-way (pulsating) current using diodes; half-wave or full-wave.",
+     "example": "A phone charger has a rectifier inside.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ripple",
+    "forward-bias"
+   ]
+  },
+  {
    "id": "reflexive-pronoun",
    "word": "reflexive pronoun",
    "kind": "grammar",
@@ -607,6 +629,27 @@
    ]
   },
   {
+   "id": "reverse-bias",
+   "word": "reverse bias",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-VERS BY-us",
+   "short": "p side to −, n side to +: the diode blocks",
+   "senses": [
+    {
+     "meaning": "Connecting the p side to the negative terminal and the n side to the positive; the barrier rises and only a tiny minority-carrier current flows.",
+     "example": "A reverse-biased diode lets almost no current through.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "forward-bias"
+   ]
+  },
+  {
    "id": "right-hand-thumb-rule",
    "word": "right-hand thumb rule",
    "kind": "term",
@@ -664,6 +707,27 @@
     }
    ],
    "tip": "Asokamitran's 'heard a bell ringing' is a play on this idiom."
+  },
+  {
+   "id": "ripple",
+   "word": "ripple",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RIP-ul",
+   "short": "the small leftover wobble in a rectifier's DC output",
+   "senses": [
+    {
+     "meaning": "The small rise and fall left in the output of a rectifier after filtering; a bigger capacitor makes it smaller.",
+     "example": "A filter capacitor reduces the ripple.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "rectifier"
+   ]
   },
   {
    "id": "rms-value",
@@ -745,6 +809,27 @@
    ],
    "forms": [
     "ruthlessness (noun)"
+   ]
+  },
+  {
+   "id": "rydberg-constant",
+   "word": "Rydberg constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RID-berg KON-stunt",
+   "short": "the constant R ≈ 1.097 × 10⁷ m⁻¹ in the hydrogen line formula",
+   "senses": [
+    {
+     "meaning": "The constant R ≈ 1.097 × 10⁷ m⁻¹ in 1/λ = R(1/n_f² − 1/n_i²), which gives every hydrogen line.",
+     "example": "Bohr's model worked out the Rydberg constant from e, m and h.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "balmer-series"
    ]
   },
   {
