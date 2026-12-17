@@ -38,6 +38,26 @@
    ]
   },
   {
+   "id": "makeup-water",
+   "word": "makeup water",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MAYK-up WAW-ter",
+   "short": "water added to replace what a cooling tower loses",
+   "senses": [
+    {
+     "meaning": "The water fed into a cooling tower's basin to replace evaporation, drift and blowdown; at C cycles of concentration it is evaporation times C/(C − 1).",
+     "example": "At 5 cycles a tower evaporating 62 m³/h needs about 77 m³/h of makeup water.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "blowdown",
+    "cycles-of-concentration",
+    "cooling-tower"
+   ]
+  },
+  {
    "id": "manometer",
    "word": "manometer",
    "kind": "term",
@@ -76,6 +96,25 @@
    ]
   },
   {
+   "id": "mass-diffusivity",
+   "word": "mass diffusivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MASS dif-yoo-SIV-i-tee",
+   "short": "how fast one gas spreads through another, in m²/s",
+   "senses": [
+    {
+     "meaning": "The constant D in Fick's law. For water vapour in air it is about 2.5 × 10⁻⁵ m²/s at 25 °C and rises with temperature.",
+     "example": "Mass diffusivity of vapour in air is close to the thermal diffusivity of air, which is why the Lewis number is near 1.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "ficks-law",
+    "lewis-number"
+   ]
+  },
+  {
    "id": "mass-flux",
    "word": "mass flux",
    "kind": "term",
@@ -92,6 +131,25 @@
    "related": [
     "two-phase-flow",
     "vapour-quality"
+   ]
+  },
+  {
+   "id": "merkel-equation",
+   "word": "Merkel equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MER-kel ee-KWAY-zhun",
+   "short": "the integral of water heat over enthalpy gap that gives a tower's transfer units",
+   "senses": [
+    {
+     "meaning": "Merkel (1925) wrote a cooling tower's duty as an enthalpy-potential transfer: KaV/L equals the integral of cp dT over (h_s − h_a) from cold to hot water. It is evaluated with a four-point Chebyshev sum.",
+     "example": "The Merkel equation shows a 30 °C wet bulb needs a third more fill than 29 °C for the same water temperatures.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cooling-tower",
+    "enthalpy-potential"
    ]
   },
   {

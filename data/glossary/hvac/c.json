@@ -3,6 +3,26 @@
  "letter": "c",
  "entries": [
   {
+   "id": "cooling-tower-approach",
+   "word": "approach (cooling tower)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-PROHCH",
+   "short": "cold water leaving a cooling tower minus the entering wet bulb",
+   "senses": [
+    {
+     "meaning": "How close the tower's cold water gets to the entering air's wet bulb. Smaller approaches need much more fill or airflow.",
+     "example": "A 3 K approach at a 29 °C wet bulb gives 32 °C water.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cooling-tower",
+    "cooling-tower-range",
+    "wet-bulb-temperature"
+   ]
+  },
+  {
    "id": "caloric-cooling",
    "word": "caloric cooling",
    "kind": "term",
@@ -448,6 +468,26 @@
    ]
   },
   {
+   "id": "cooling-tower",
+   "word": "cooling tower",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOO-ling TOW-er",
+   "short": "a tower that cools condenser water by evaporating a little of it into air",
+   "senses": [
+    {
+     "meaning": "Warm water is spread over fill and meets a stream of air; a small part evaporates and the rest is cooled toward the air's wet bulb. It rejects a chiller plant's heat.",
+     "example": "A cooling tower evaporates about 1.5 m³ of water an hour for every megawatt it rejects.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cooling-tower-approach",
+    "cooling-tower-range",
+    "merkel-equation"
+   ]
+  },
+  {
    "id": "corrosivity-category",
    "word": "corrosivity category",
    "kind": "term",
@@ -596,6 +636,25 @@
    "related": [
     "blowdown",
     "treated-sewage-effluent"
+   ]
+  },
+  {
+   "id": "cooling-tower-range",
+   "word": "range (cooling tower)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAYNJ",
+   "short": "hot water in minus cold water out of a cooling tower",
+   "senses": [
+    {
+     "meaning": "The temperature drop of the water through a cooling tower; with the flow it fixes the heat rejected.",
+     "example": "A 5 K range on 100 kg/s rejects about 2.1 MW.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cooling-tower",
+    "cooling-tower-approach"
    ]
   }
  ]

@@ -1,0 +1,628 @@
+[
+ {
+  "id": "hv-ash-06-q01",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The diffusivity of water vapour in air at 25 °C and 1 atm is about",
+  "options": [
+   "2.5 × 10⁻⁹ m²/s",
+   "2.5 × 10⁻⁷ m²/s",
+   "2.5 × 10⁻⁵ m²/s",
+   "2.5 × 10⁻³ m²/s"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The Bolz–Tuve fit gives $1.87\\times10^{-10}\\times298^{2.072} = 2.5\\times10^{-5}$ m²/s, close to the thermal diffusivity of air. Option (a) is the order for liquids."
+ },
+ {
+  "id": "hv-ash-06-q02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The Lewis number of water vapour diffusing in air near room temperature is about",
+  "options": [
+   "0.1",
+   "0.9",
+   "3",
+   "10"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $Le = Sc/Pr = 0.62/0.71 = 0.88$. Because it is close to 1, $h_m \\approx h/(\\rho c_p)$ and the wet bulb nearly equals the adiabatic saturation temperature."
+ },
+ {
+  "id": "hv-ash-06-q03",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A cooling tower's approach is",
+  "options": [
+   "hot water in minus cold water out",
+   "cold water out minus entering wet bulb",
+   "hot water in minus the dry bulb",
+   "leaving air minus entering air temperature"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Approach = cold water leaving minus the entering air's wet bulb. Option (a) is the range."
+ },
+ {
+  "id": "hv-ash-06-q04",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A wet fin at 12 °C sees coastal air at 35 °C with a 30 °C dew point. Its total heat flux is about how many times its sensible flux?",
+  "options": [
+   "1",
+   "1.5",
+   "3",
+   "10"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Total over sensible $= (h_a - h_s)/(c_{p,m}\\Delta T) = (105.3 - 34.2)/(1.057\\times23) = 2.9$. Most of humid air's enthalpy is latent."
+ },
+ {
+  "id": "hv-ash-06-q05",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Making an evaporative pad deeper can never cool the air below its entering wet bulb.<br>**Reason (R):** The pad's effectiveness is $1 - e^{-NTU}$, which approaches 1 but never exceeds it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The wet surface sits near the wet bulb, so the air can only approach it. $\\varepsilon = 1 - e^{-NTU}$ is the mathematical form of that limit: R explains A."
+ },
+ {
+  "id": "hv-ash-06-q06",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Indoor pool halls are usually held a degree or two warmer than the pool water.<br>**Reason (R):** Warmer hall air at the same relative humidity raises the evaporation from the pool.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true: designers keep the hall warmer to limit evaporation and the chill on wet swimmers. R is false: warmer air at the same RH carries more vapour, so the vapour-density difference, and the evaporation, fall."
+ },
+ {
+  "id": "hv-ash-06-q07",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "The drain trap in the notes (24 °C, 40 % RH) lost 0.096 mm a day with 0.30 m of still air above the water. The trap is shortened so only 0.15 m of air sits above the seal. Find the new rate and explain the change.",
+  "hint": "Which length sits in the gradient?",
+  "model_answer": "**Approach:** Stefan's law, $N \\propto 1/L$ with everything else fixed.\n\n$N = 0.096\\times0.30/0.15 = $ **0.19 mm/day**\n\n<mark>Halving the diffusion path doubles the gradient and the flux.</mark> A 50 mm seal now lasts about 260 days.\n\n:::tip A complete answer shows\n- rate doubles\n- reason: gradient ∝ 1/L\n:::\n\n**Where people slip:** thinking the rate depends on the water depth; it depends on the air column.",
+  "scheme": [
+   {
+    "step": "0.19 mm/day",
+    "marks": 1
+   },
+   {
+    "step": "gradient ∝ 1/L",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q08",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Air flows over a wet plate with $h$ = 20 W/m²K. Take $\\rho c_p Le^{2/3}$ = 1073 J/(m³K). Find $h_m$ and the evaporation flux if the vapour-density difference is 8 g/m³.",
+  "hint": "h over ρ cp Le^(2/3).",
+  "model_answer": "**Approach:** Chilton–Colburn.\n\n$h_m = 20/1073 = 0.0186$ m/s\n\n$\\dot m'' = 0.0186\\times0.008$\n\n$$\\boxed{\\dot m'' = 1.5\\times10^{-4}\\ \\text{kg/m}^2\\text{s}}$$\n\n**Check:** that carries $1.5\\times10^{-4}\\times2440 = 360$ W/m² of latent heat. ✓\n\n:::tip A complete answer shows\n- h_m\n- flux with units\n:::\n\n**Where people slip:** leaving the density difference in g/m³.",
+  "scheme": [
+   {
+    "step": "h_m = 0.0186 m/s",
+    "marks": 1
+   },
+   {
+    "step": "1.5 × 10⁻⁴ kg/m²s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q09",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A cooling tower cools 100 kg/s of water through a 6 K range. Assuming all the heat leaves by evaporation ($h_{fg}$ = 2420 kJ/kg), find the evaporation rate in kg/s and m³/h, and as a percentage of the flow.",
+  "hint": "m cp ΔT = E hfg.",
+  "model_answer": "**Approach:** energy balance, water heat = latent heat of the vapour.\n\n$E = 100\\times4.18\\times6/2420 = 1.04$ kg/s $= 3.7$ m³/h\n\n<mark>About 1 % of the flow per 6 K of range.</mark>\n\n:::tip A complete answer shows\n- E in kg/s\n- E in m³/h\n- percentage\n:::\n\n**Where people slip:** forgetting that some heat leaves as sensible heat; this is an upper bound.",
+  "scheme": [
+   {
+    "step": "E = 1.04 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "3.7 m³/h, about 1 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q10",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A pad has $NTU$ = 2. Outdoor air is 44 °C with a 24 °C wet bulb. Find the effectiveness and the leaving dry bulb.",
+  "hint": "Effectiveness acts on the wet-bulb depression.",
+  "model_answer": "**Approach:** $\\varepsilon = 1 - e^{-NTU}$.\n\n$\\varepsilon = 1 - e^{-2} = 0.865$\n\n$$\\boxed{T_2 = 44 - 0.865\\times20 = 26.7\\ ^\\circ\\text{C}}$$\n\n:::tip A complete answer shows\n- ε\n- leaving temperature\n:::\n\n**Where people slip:** using the dew point instead of the wet bulb.",
+  "scheme": [
+   {
+    "step": "ε = 0.865",
+    "marks": 1
+   },
+   {
+    "step": "26.7 °C",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q11",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A tower rejects 3000 kW at 4 cycles of concentration. Find the evaporation, the blowdown and the makeup in m³/h ($h_{fg}$ = 2420 kJ/kg, all heat by evaporation, drift folded into blowdown).",
+  "hint": "Salts in with makeup = salts out with blowdown.",
+  "model_answer": "**Approach:** water balance on the basin, salts balance for the blowdown.\n\n$E = 3000/2420\\times3.6 = 4.46$ m³/h\n\n$B = E/(C - 1) = 1.49$ m³/h\n\n$$\\boxed{M = 5.95\\ \\text{m}^3/\\text{h}}$$\n\n**Check:** $M = E\\,C/(C-1) = 4.46\\times4/3$. ✓\n\n:::tip A complete answer shows\n- E\n- B from the salt balance\n- M\n:::\n\n**Where people slip:** writing $B = E/C$.",
+  "scheme": [
+   {
+    "step": "E = 4.46",
+    "marks": 1
+   },
+   {
+    "step": "B = 1.49",
+    "marks": 1
+   },
+   {
+    "step": "M = 5.95 m³/h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q12",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "For the tower in the notes (37 → 32 °C, wet bulb 29 °C, $L/G$ = 1), saturated-air enthalpy is 111.0 kJ/kg at 32 °C and 143.3 kJ/kg at 37 °C; the air enters at 94.9 kJ/kg. Find the enthalpy gap at each end and say which end limits the tower.",
+  "hint": "The air line starts at the cold-water end.",
+  "model_answer": "**Approach:** operating line $h_a = 94.9 + 4.18(T - 32)$.\n\nCold end: $111.0 - 94.9 = 16.1$ kJ/kg\n\nHot end: $143.3 - 115.8 = 27.5$ kJ/kg\n\n<mark>The cold end has the smaller gap, so most of the NTU is spent there.</mark> Pushing the approach lower shrinks that gap toward zero.\n\n:::tip A complete answer shows\n- cold-end gap\n- hot-end gap\n- which end limits\n:::\n\n**Where people slip:** using the air's dry bulb instead of its enthalpy.",
+  "scheme": [
+   {
+    "step": "16.1 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "27.5 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "cold end limits",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q13",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A wet coil with $NTU_\\text{wet}$ = 2 has a surface at saturated enthalpy 30 kJ/kg. Air enters at 80 kJ/kg. Find the bypass factor, the leaving enthalpy and the duty per kg/s of air.",
+  "hint": "Enthalpy, not temperature, decays.",
+  "model_answer": "**Approach:** exponential approach of enthalpy to the surface.\n\n$BF = e^{-2} = 0.135$\n\n$h_\\text{out} = 30 + 0.135\\times50 = 36.8$ kJ/kg\n\n$$\\boxed{\\dot Q = 80 - 36.8 = 43.2\\ \\text{kW per kg/s}}$$\n\n:::tip A complete answer shows\n- BF\n- leaving enthalpy\n- duty\n:::\n\n**Where people slip:** applying the bypass factor to temperature alone on a wet coil.",
+  "scheme": [
+   {
+    "step": "BF = 0.135",
+    "marks": 1
+   },
+   {
+    "step": "36.8 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "43.2 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q14",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Starting from separate sensible and latent fluxes at a wet surface, show that the total flux is $(h/c_p)(h_a - h_s)$ when $Le = 1$.",
+  "hint": "Moist-air enthalpy is cp T + W hfg.",
+  "model_answer": "**Approach:** add the two fluxes and use the analogy.\n\nSensible: $q_s = h(T_a - T_s)$. Latent: $q_l = \\rho h_m(W_a - W_s)h_{fg}$.\n\nAnalogy with $Le = 1$: $\\rho h_m = h/c_p$, so $q_l = (h/c_p)(W_a - W_s)h_{fg}$.\n\n$q = (h/c_p)[c_p(T_a - T_s) + h_{fg}(W_a - W_s)]$\n\n<mark>The bracket is the enthalpy difference</mark>: $q = (h/c_p)(h_a - h_s)$.\n\n:::tip A complete answer shows\n- both fluxes\n- ρ h_m = h/cp\n- the bracket as Δh\n:::\n\n**Where people slip:** forgetting that $h_s$ is saturated air at the surface temperature.",
+  "scheme": [
+   {
+    "step": "two fluxes",
+    "marks": 1
+   },
+   {
+    "step": "ρ h_m = h/cp",
+    "marks": 1
+   },
+   {
+    "step": "bracket = Δh",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q15",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a drying drain trap",
+  "stem": "A plant room runs at 45 °C and 20 % RH. A floor drain has 60 mm of water seal at room temperature, with 0.25 m of still air above it. Find the evaporation rate by Stefan's law, the days until the seal is gone, and say what to do on site.",
+  "hint": "Mole fractions from saturation pressure.",
+  "model_answer": "**Approach:** Stefan's law in the still column; then field judgement.\n\n**Given:** $T$ = 45 °C, RH 20 %, $L$ = 0.25 m<br>**To find:** rate, days\n\n**Model:** water surface saturated; still air; 1 atm.\n\n**Solution:** $x_0 = 9.59/101.3 = 0.0947$; $x_L = 0.0189$\n\n$c = 38.3$ mol/m³, $D = 2.87\\times10^{-5}$ m²/s\n\n$N = \\dfrac{cD}{L}\\ln\\dfrac{0.981}{0.905} = 3.5\\times10^{-4}$ mol/m²s\n\nThat is $6.4\\times10^{-6}$ kg/m²s, 0.55 mm/day\n\n$$\\boxed{t \\approx 108\\ \\text{days}}$$\n\n**Check:** Stefan is 6 % above Fick here, as expected at a warm surface. ✓\n\n:::tip A complete answer shows\n- x_0 and x_L\n- Stefan flux\n- days\n- a site fix\n:::\n\n**Where people slip:** using relative humidity as the concentration.\n\n**Going further:** with a draught over the drain the flux can be ten times higher: fit a trap primer or a waterless trap in rooms whose drains rarely see water.",
+  "scheme": [
+   {
+    "step": "x_0, x_L",
+    "marks": 1
+   },
+   {
+    "step": "c, D",
+    "marks": 1
+   },
+   {
+    "step": "N",
+    "marks": 1
+   },
+   {
+    "step": "108 days",
+    "marks": 1
+   },
+   {
+    "step": "site fix",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q16",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: pool hall evaporation",
+  "stem": "A hotel's indoor pool is 400 m² with water at 29 °C. The hall is held at 31 °C and 60 % RH and $h$ = 6 W/m²K over the water. Find the evaporation in kg/h, the latent load in kW and the water lost per day.",
+  "hint": "Surface air is saturated at the water temperature.",
+  "model_answer": "**Approach:** Chilton–Colburn for $h_m$, then a vapour-density difference.\n\n**Given:** $A$ = 400 m², $h$ = 6 W/m²K<br>**To find:** $\\dot m$, $\\dot Q_l$\n\n**Model:** $Le^{2/3}$ = 0.916, $\\rho c_p$ = 1172 J/m³K.\n\n**Solution:** $h_m = 6/(1172\\times0.916) = 5.59$ mm/s\n\n$\\rho_{v,s} = 28.8$ g/m³; $\\rho_{v,a} = 19.2$ g/m³\n\n$\\dot m = 0.00559\\times0.00953\\times400 = 0.0213$ kg/s $= 77$ kg/h\n\n$$\\boxed{\\dot Q_l = 0.0213\\times2430 \\approx 52\\ \\text{kW}}$$\n\nWater lost: 1.8 m³/day.\n\n**Check:** the hall dehumidifier must remove the same 77 kg/h or the RH climbs. ✓\n\n:::tip A complete answer shows\n- h_m\n- both vapour densities\n- kg/h\n- kW\n- per day\n:::\n\n**Where people slip:** using the hall temperature for the surface vapour density.\n\n**Going further:** a pool cover at night stops evaporation for those hours; how much does that save in a day?",
+  "scheme": [
+   {
+    "step": "h_m",
+    "marks": 1
+   },
+   {
+    "step": "vapour densities",
+    "marks": 1
+   },
+   {
+    "step": "77 kg/h",
+    "marks": 1
+   },
+   {
+    "step": "52 kW",
+    "marks": 1
+   },
+   {
+    "step": "1.8 m³/day",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q17",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a tower's Merkel number",
+  "stem": "A tower cools water 36 → 31 °C with entering wet bulb 28 °C and $L/G$ = 1.1. Saturated-air enthalpies (kJ/kg) are 89.98 at 28 °C, and at 31.5, 33, 34 and 35.5 °C: 108.2, 116.9, 123.0 and 132.8. Find the tower NTU by Chebyshev.",
+  "hint": "The air line starts where the cold water leaves.",
+  "model_answer": "**Approach:** Merkel integral, four-point Chebyshev.\n\n**Given:** range 5 K, approach 3 K<br>**To find:** $KaV/L$\n\n**Model:** air enters saturated at the wet bulb; $h_a = 89.98 + 1.1\\times4.18(T - 31)$.\n\n**Solution:** air at the four points: 92.3, 99.2, 103.8, 110.7\n\nGaps: 15.9, 17.7, 19.2, 22.1 kJ/kg\n\n$\\dfrac{4.18\\times5}{4}(0.0630 + 0.0565 + 0.0520 + 0.0452)$\n\n$$\\boxed{KaV/L \\approx 1.13}$$\n\n**Check:** the cold-end gap is smallest, as in the notes. ✓\n\n:::tip A complete answer shows\n- operating line\n- four gaps\n- NTU\n:::\n\n**Where people slip:** starting the air line at the hot-water end.\n\n**Going further:** what does the leaving air's enthalpy (113.0 kJ/kg) say about its temperature if it leaves saturated?",
+  "scheme": [
+   {
+    "step": "operating line",
+    "marks": 1
+   },
+   {
+    "step": "air enthalpies",
+    "marks": 1
+   },
+   {
+    "step": "gaps",
+    "marks": 1
+   },
+   {
+    "step": "sum",
+    "marks": 1
+   },
+   {
+    "step": "1.13",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q18",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water for a district-cooling plant",
+  "stem": "A 5000 RT water-cooled district-cooling plant runs at full load with a plant COP of 5. Find the heat rejected, the evaporation, and the makeup at 3 and at 6 cycles of concentration. How much water a day does better treatment save?",
+  "hint": "Rejected heat is cooling times (1 + 1/COP).",
+  "model_answer": "**Approach:** heat rejected = cooling + compressor work; evaporation carries it all (upper bound).\n\n**Given:** 5000 RT, COP 5<br>**To find:** $E$, $M$\n\n**Solution:** $\\dot Q_\\text{rej} = 5000\\times3.517\\times1.2 = 21\\,100$ kW\n\n$E = 21\\,100/2420\\times3.6 = 31.4$ m³/h\n\n$C$ = 3: $M = 47.1$ m³/h; $C$ = 6: $M = 37.7$ m³/h\n\n$$\\boxed{\\text{saving} \\approx 226\\ \\text{m}^3/\\text{day}}$$\n\n**Check:** about 6.2 L per RT-hour evaporated. ✓\n\n:::tip A complete answer shows\n- rejected heat\n- E\n- M at both C\n- daily saving\n:::\n\n**Where people slip:** rejecting only the cooling load and forgetting the compressor work.\n\n**Going further:** with treated effluent the cycles may be limited by silica or chloride; what does $C$ = 3 cost over a summer?",
+  "scheme": [
+   {
+    "step": "21 100 kW",
+    "marks": 1
+   },
+   {
+    "step": "E = 31.4",
+    "marks": 1
+   },
+   {
+    "step": "M at C = 3",
+    "marks": 1
+   },
+   {
+    "step": "M at C = 6",
+    "marks": 1
+   },
+   {
+    "step": "226 m³/day",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q19",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: coil depth for fresh air",
+  "stem": "A fresh-air unit takes 2 kg/s of air at 38 °C with a 28 °C dew point ($h$ = 100.5 kJ/kg, $W$ = 24.2 g/kg). The mean wet surface is 11 °C ($h_s$ = 31.7 kJ/kg). The room needs supply air at 8.5 g/kg, leaving at about 95 % RH (12.3 °C, 33.8 kJ/kg). Find the bypass factor and the $NTU_\\text{wet}$ needed, the duty and the condensate.",
+  "hint": "BF is the leaving-to-entering enthalpy excess over the surface.",
+  "model_answer": "**Approach:** enthalpy approach to the surface, $BF = e^{-NTU}$.\n\n**Given:** 2 kg/s, target $W$ = 8.5 g/kg<br>**To find:** $NTU$, duty, condensate\n\n**Solution:** $BF = \\dfrac{33.8 - 31.7}{100.5 - 31.7} = 0.031$\n\n$NTU_\\text{wet} = -\\ln 0.031 = 3.5$\n\nDuty $= 2(100.5 - 33.8) = 133$ kW\n\nCondensate $= 2(0.0242 - 0.0085)\\times3600$\n\n$$\\boxed{113\\ \\text{L/h}}$$\n\n**Check:** an NTU of 3.5 is a deep coil (often 8 rows or more); that is normal for 100 % outdoor air in humid climates. ✓\n\n:::tip A complete answer shows\n- BF\n- NTU\n- duty\n- condensate\n:::\n\n**Where people slip:** sizing the coil on duty alone; a shallower coil gives almost the same duty but too wet a supply.\n\n**Going further:** a heat-recovery wheel ahead of the coil lowers the entering enthalpy; does it change the NTU needed?",
+  "scheme": [
+   {
+    "step": "BF = 0.031",
+    "marks": 1
+   },
+   {
+    "step": "NTU = 3.5",
+    "marks": 1
+   },
+   {
+    "step": "133 kW",
+    "marks": 1
+   },
+   {
+    "step": "113 L/h",
+    "marks": 1
+   },
+   {
+    "step": "why depth",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q20",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: sizing an evaporative pad",
+  "stem": "An inland warehouse needs pad-cooled air at 28 °C or less on a 46 °C day with a 24 °C wet bulb. The pad has 440 m²/m³ of wetted area and $h$ = 40 W/m²K; $\\rho c_p$ = 1142 J/m³K. Find the depth needed at 2.5 m/s and at 2.0 m/s face velocity.",
+  "hint": "Invert ε = 1 − e^(−NTU).",
+  "model_answer": "**Approach:** required effectiveness, then $NTU$, then depth.\n\n**Given:** $T_1$ = 46, $T_{wb}$ = 24, $T_2$ = 28 °C<br>**To find:** $d$\n\n**Solution:** $\\varepsilon = 18/22 = 0.818$\n\n$NTU = -\\ln(1 - 0.818) = 1.70$\n\n$d = NTU\\,\\rho c_pV/(ha)$: 0.28 m at 2.5 m/s, 0.22 m at 2.0 m/s\n\n$$\\boxed{d_{2.5} \\approx 0.28\\ \\text{m},\\ d_{2.0} \\approx 0.22\\ \\text{m}}$$\n\n**Check:** slower face, shallower pad, but a bigger face area for the same airflow. ✓\n\n:::tip A complete answer shows\n- ε\n- NTU\n- both depths\n- trade-off\n:::\n\n**Where people slip:** treating effectiveness as linear in depth.\n\n**Going further:** the leaving air is at about 77 % RH; is that acceptable for the goods stored?",
+  "scheme": [
+   {
+    "step": "ε = 0.818",
+    "marks": 1
+   },
+   {
+    "step": "NTU = 1.70",
+    "marks": 1
+   },
+   {
+    "step": "0.28 m",
+    "marks": 1
+   },
+   {
+    "step": "0.22 m",
+    "marks": 1
+   },
+   {
+    "step": "trade-off",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-06-q21",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a tower on a humid day",
+  "stem": "*The tower in the notes (37 → 32 °C, 29 °C wet bulb, $L/G$ = 1, NTU 1.01) meets a humid day with a 30 °C wet bulb. Its fill and fans are unchanged.*",
+  "hint": "Keep the tower's NTU; let the water temperatures float.",
+  "parts": [
+   {
+    "stem": "What NTU would the old water temperatures need now?",
+    "marks": 1,
+    "model_answer": "1.36."
+   },
+   {
+    "stem": "With NTU fixed at 1.01 and a 5 K range, what cold-water temperature results?",
+    "marks": 1,
+    "model_answer": "About 32.8 °C (approach 2.8 K)."
+   },
+   {
+    "stem": "What does that do to the chiller?",
+    "marks": 1,
+    "model_answer": "Condensing rises about 0.8 K, roughly 2 % more compressor power."
+   },
+   {
+    "stem": "What design choice avoids it?",
+    "marks": 1,
+    "model_answer": "Select on the local design wet bulb with margin, and avoid recirculation."
+   }
+  ],
+  "model_answer": "**Approach:** fixed NTU and range; find the cold-water temperature that matches.\n\n**(i)** 1.36, a third more than the tower has.\n\n**(ii)** About 32.8 °C: approach 2.8 K.\n\n**(iii)** About 0.8 K more lift, roughly 2 % more compressor power.\n\n**(iv)** <mark>Size on the local design wet bulb</mark>, add cells or fill, and stop plume recirculation.\n\n**Check:** water warms by less than the wet-bulb rise, because the approach narrows. ✓\n\n:::tip A complete answer shows\n- NTU at old temperatures\n- new cold water\n- chiller effect\n- fix\n:::\n\n**Where people slip:** assuming the cold water rises by the full wet-bulb rise."
+ },
+ {
+  "id": "hv-ash-06-q22",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: the wet-fin multiplier",
+  "stem": "*A wet fin at 12 °C has $h$ = 60 W/m²K. Return air is 26 °C, 55 % RH ($h_a$ = 55.8 kJ/kg); saturated air at 12 °C has 34.2 kJ/kg.*",
+  "hint": "Total = (h/cp) Δh.",
+  "parts": [
+   {
+    "stem": "Find the sensible flux.",
+    "marks": 1,
+    "model_answer": "840 W/m²."
+   },
+   {
+    "stem": "Find the total flux.",
+    "marks": 1,
+    "model_answer": "1260 W/m²."
+   },
+   {
+    "stem": "Find the multiplier and compare with humid outdoor air.",
+    "marks": 1,
+    "model_answer": "1.5 here; 2.9 for 35 °C air with a 30 °C dew point."
+   },
+   {
+    "stem": "At what fin temperature does the multiplier drop to 1?",
+    "marks": 1,
+    "model_answer": "At or above the air's dew point, 16.3 °C."
+   }
+  ],
+  "model_answer": "**Approach:** Lewis relation.\n\n**(i)** $60\\times14 = 840$ W/m².\n\n**(ii)** $(60/1.028)(55.8 - 34.2) = 1260$ W/m².\n\n**(iii)** 1.5; coastal outdoor air gives 2.9.\n\n**(iv)** <mark>Above the dew point (16.3 °C) the fin is dry</mark> and only the sensible part flows.\n\n:::tip A complete answer shows\n- sensible\n- total\n- ratio\n- dry limit\n:::\n\n**Where people slip:** multiplying the sensible flux by the humidity ratio instead of using the enthalpy difference."
+ },
+ {
+  "id": "hv-ash-06-q23",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: a pool hall without dehumidification",
+  "stem": "*A 250 m² pool at 28 °C sits in a 30 °C hall. The hall dehumidifier trips and the RH rises from 55 % to 75 %. The glazing's inner surface is at 22 °C. Take $h_m$ = 4.66 mm/s.*",
+  "hint": "Evaporation needs a vapour-density difference.",
+  "parts": [
+   {
+    "stem": "Find the evaporation before and after.",
+    "marks": 1,
+    "model_answer": "About 44 kg/h, then about 19 kg/h."
+   },
+   {
+    "stem": "Why does evaporation fall?",
+    "marks": 1,
+    "model_answer": "The hall's vapour density rises toward the surface value."
+   },
+   {
+    "stem": "Find the hall dew point before and after.",
+    "marks": 1,
+    "model_answer": "About 20.0 °C, then 25.1 °C."
+   },
+   {
+    "stem": "What happens at the glazing?",
+    "marks": 1,
+    "model_answer": "It is below the new dew point, so it condenses."
+   }
+  ],
+  "model_answer": "**Approach:** vapour-density difference and dew point.\n\n**(i)** 44 → 19 kg/h.\n\n**(ii)** The air nears saturation at the water temperature, so the driving difference shrinks.\n\n**(iii)** 20.0 → 25.1 °C.\n\n**(iv)** <mark>The 22 °C glass is now below the dew point and sweats</mark>, and steel and timber in the roof follow.\n\n**Check:** falling evaporation is no comfort; the water now lands on the building. ✓\n\n:::tip A complete answer shows\n- both evaporation rates\n- why it falls\n- dew points\n- condensation risk\n:::\n\n**Where people slip:** reading falling evaporation as a sign the hall is fine."
+ },
+ {
+  "id": "hv-ash-06-q24",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: Stefan flow",
+  "stem": "*Water at 60 °C evaporates through 0.20 m of still air into a room at 30 °C, 50 % RH. Air does not dissolve in water.*",
+  "hint": "The air's net flux is zero.",
+  "parts": [
+   {
+    "stem": "Write the vapour flux with zero air flux.",
+    "marks": 1,
+    "model_answer": "N_v = −cD/(1 − x_v) dx_v/dz."
+   },
+   {
+    "stem": "Integrate over the column.",
+    "marks": 1,
+    "model_answer": "N_v = (cD/L) ln[(1 − x_L)/(1 − x_0)]."
+   },
+   {
+    "stem": "By how much does it exceed Fick's form here?",
+    "marks": 1,
+    "model_answer": "About 13 %."
+   },
+   {
+    "stem": "When does the correction become large?",
+    "marks": 1,
+    "model_answer": "As the surface nears boiling, x_0 → 1."
+   }
+  ],
+  "model_answer": "**Approach:** stagnant air, so the vapour carries a bulk flow.\n\n**(i)** $N_v = x_vN_v - cD\\,dx_v/dz$, so $N_v = -\\dfrac{cD}{1 - x_v}\\dfrac{dx_v}{dz}$.\n\n**(ii)** $N_v = \\dfrac{cD}{L}\\ln\\dfrac{1 - x_L}{1 - x_0}$.\n\n**(iii)** $x_0 = 0.197$, $x_L = 0.021$; <mark>Stefan is 13 % above Fick</mark>.\n\n**(iv)** It grows as $x_0 \\to 1$: near boiling the bulk flow dominates.\n\n:::tip A complete answer shows\n- air-flux zero\n- integration\n- the ratio\n- limit\n:::\n\n**Where people slip:** assuming the air diffuses down to the water; its net flux is zero."
+ }
+]
