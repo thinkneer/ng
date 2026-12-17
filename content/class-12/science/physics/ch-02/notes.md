@@ -1,6 +1,6 @@
 # Ch 2 · Electrostatic Potential and Capacitance
 
-In Chapter 1 we described charges with forces and fields, which are vectors. This chapter brings in an easier tool: **potential**, a scalar that tells you the energy story. It then uses that tool to understand conductors, insulators in a field, and the capacitor, a device that stores charge and energy and sits inside almost every circuit you use.
+In Chapter 1 we described charges with forces and fields, which are [[vectors|vector]]. This chapter brings in an easier tool: **potential**, a [[scalar]] that tells you the energy story. It then uses that tool to understand conductors, insulators in a field, and the capacitor, a device that stores charge and energy and sits inside almost every circuit you use.
 
 :::tip You need from earlier
 - **Work and potential energy** (Class 11, Work, Energy and Power): work done against a conservative force is stored as PE.
@@ -10,9 +10,9 @@ In Chapter 1 we described charges with forces and fields, which are vectors. Thi
 
 ## Potential energy and potential
 
-Lifting a stone against gravity stores energy in it; the work you do does not depend on the route you take. The electrostatic force behaves the same way: it is **conservative**, so the work done in moving a charge from one point to another depends only on the end points. That lets us define a potential energy, and from it a potential.
+Lifting a stone against gravity stores energy in it; the work you do does not depend on the route you take. The electrostatic force behaves the same way: it is **[[conservative|conservative-force]]**, so the work done in moving a charge from one point to another depends only on the end points. That lets us define a potential energy, and from it a potential.
 
-Bring a small positive test charge $q$ from infinity to a point P without speeding it up. The work done against the field, per unit charge, is the **electric potential** at P.
+Bring a small positive test charge $q$ from infinity to a point P without speeding it up. The work done against the field, per unit charge, is the **[[electric potential|electric-potential]]** at P.
 
 :::formula Electric potential
 $V_P=\dfrac{W_{\infty\to P}}{q}$; unit volt, 1 V = 1 J C⁻¹
@@ -63,7 +63,7 @@ step: $W=q_0V={{q0}}\times10^{-9}\times{{V:1}}=$ **{{q0*1e-9*V}} J**
 
 ## Potential of a dipole, and the link between E and V
 
-For a dipole, add the potentials of $+q$ and $-q$ at a point at distance $r$ from the centre, at angle $\theta$ to the axis. For $r\gg a$ the two distances are $r\mp a\cos\theta$, and the result simplifies neatly.
+For an [[electric dipole|electric-dipole]], add the potentials of $+q$ and $-q$ at a point at distance $r$ from the centre, at angle $\theta$ to the axis. For $r\gg a$ the two distances are $r\mp a\cos\theta$, and the result simplifies neatly.
 
 :::formula Potential of a dipole
 $V=\dfrac{1}{4\pi\varepsilon_0}\dfrac{p\cos\theta}{r^2}$ (for $r\gg a$)
@@ -89,11 +89,25 @@ $E=-\dfrac{dV}{dx}=-8x$ [½]
 At $x=1$ m: $E=-8$ V m⁻¹, i.e. **8 V m⁻¹ along $-x$** [½]
 :::
 
+```ng-numerical
+id: dipole-axial-potential
+title: Potential on a dipole's axis
+question: A dipole of moment {{p}} × 10⁻⁹ C m sits in air. Find the potential at a point on its axis {{r}} m from its centre (far compared with its length).
+var: p | 1 | 5 | 1
+var: r | 0.5 | 2 | 0.5
+answer: 9*p/r^2
+unit: V
+dp: 2
+tol: 2
+step: $V=\dfrac{kp}{r^2}=\dfrac{9\times10^9\times{{p}}\times10^{-9}}{ {{r}}^2 }$
+step: $V=$ **{{9*p/r^2:2}} V**; on the equatorial line at the same distance it is 0 V
+```
+
 **In one breath:** A dipole's potential is $kp\cos\theta/r^2$, zero on the equatorial line. The field is minus the slope of the potential, so it points from high to low $V$.
 
 ## Equipotential surfaces
 
-An **equipotential surface** joins points at the same potential. Moving a charge along it needs no work, because $\Delta V=0$. That has a direct consequence: the field can have no component along the surface, so **the field is always perpendicular to an equipotential surface**.
+An **[[equipotential surface|equipotential-surface]]** joins points at the same potential. Moving a charge along it needs no work, because $\Delta V=0$. That has a direct consequence: the field can have no component along the surface, so **the field is always perpendicular to an equipotential surface**.
 
 ```ng-figure
 id: ch02-equipotentials
@@ -126,11 +140,17 @@ channel: Khan Academy India - English
 note: Then sketch the equipotentials of a single point charge and of a uniform field, with the field lines crossing them at right angles.
 ```
 
+```ng-explain
+id: why-field-perpendicular
+prompt: In three lines, explain why the field meets an equipotential surface at right angles, and why two equipotentials can never cross.
+lines: 3
+```
+
 **In one breath:** Equipotentials are surfaces of equal $V$; no work is done along them, the field meets them at right angles, and they never cross.
 
 ## Potential energy of a system of charges
 
-The work needed to assemble a group of charges from infinity is stored as their **potential energy**. Bring $q_1$ in first: no work, since there is no field yet. Then bring $q_2$ to distance $r_{12}$ from it: work $kq_1q_2/r_{12}$. For three or more, add one term for every pair.
+The work needed to assemble a group of charges from infinity is stored as their **[[potential energy|potential-energy]]**. Bring $q_1$ in first: no work, since there is no field yet. Then bring $q_2$ to distance $r_{12}$ from it: work $kq_1q_2/r_{12}$. For three or more, add one term for every pair.
 
 :::formula Potential energy of charges
 Two charges: $U=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r_{12}}$ (positive for like charges, negative for unlike)
@@ -140,7 +160,7 @@ Many charges: $U=\dfrac{1}{4\pi\varepsilon_0}\sum_\text{all pairs}\dfrac{q_iq_j}
 Single charge in an external potential: $U=qV$
 :::
 
-A dipole in a uniform external field has potential energy that depends on how it points. Turning it from $\theta_1$ to $\theta_2$ against the torque $pE\sin\theta$ needs work $pE(\cos\theta_1-\cos\theta_2)$. Taking $U=0$ at $\theta=90^\circ$:
+A dipole in a uniform external field has potential energy that depends on how it points. Turning it from $\theta_1$ to $\theta_2$ against the [[torque]] $pE\sin\theta$ needs work $pE(\cos\theta_1-\cos\theta_2)$. Taking $U=0$ at $\theta=90^\circ$:
 
 :::formula Dipole in a uniform field
 $U=-\vec p\cdot\vec E=-pE\cos\theta$
@@ -169,7 +189,7 @@ step: $U=$ **{{-9e9*q1*q2*1e-12/(r/100)}} J** (negative: the pair attracts)
 
 ## Conductors in electrostatics
 
-A metal is full of free electrons. If any field existed inside it, they would move until it vanished. Once everything settles (electrostatic equilibrium), a conductor obeys a set of rules that are worth knowing word for word:
+A metal is full of free [[electrons|electron]]. If any field existed inside it, they would move until it vanished. Once everything settles (electrostatic equilibrium), a [[conductor]] obeys a set of rules that are worth knowing word for word:
 
 - The field **inside** the conductor is zero.
 - Just outside, the field is **perpendicular** to the surface, with size $\sigma/\varepsilon_0$; otherwise charges would slide along the surface.
@@ -177,18 +197,18 @@ A metal is full of free electrons. If any field existed inside it, they would mo
 - The whole conductor, inside and surface, is at **one potential**.
 - Surface charge density is greatest where the surface curves most sharply, which is why charge leaks from sharp points (the principle of the lightning conductor).
 
-A hollow conductor shields its cavity: whatever charges sit outside, the field inside an empty cavity is zero. This is **electrostatic shielding**, and it is why the inside of a car is a safe place in a thunderstorm.
+A hollow conductor shields its cavity: whatever charges sit outside, the field inside an empty cavity is zero. This is **[[electrostatic shielding|electrostatic-shielding]]**, and it is why the inside of a car is a safe place in a thunderstorm.
 
 ```ng-figure
 id: ch02-shell-graphs
 title: E and V for a charged shell
 svg:
-<svg viewBox="0 0 400 145" role="img" aria-label="E and V against distance for a charged spherical shell" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,125L190,125"/><path d="M190,125L185.4,127L185.4,123Z" fill="currentColor" stroke="none"/><path d="M30,125L30,17"/><path d="M30,17L32,21.6L28,21.6Z" fill="currentColor" stroke="none"/><path class="u" d="M30,125L80,125" stroke-width="2.4"/><path d="M80,125L80,35" stroke-dasharray="4 3"/><path class="u" d="M80,35L84.2,48.3L88.3,58.9L92.5,67.4L96.7,74.4L100.8,80.2L105,85L109.2,89.1L113.3,92.6L117.5,95.6L121.7,98.2L125.8,100.5L130,102.5L134.2,104.3L138.3,105.8L142.5,107.2L146.7,108.5L150.8,109.6L155,110.6L159.2,111.5L163.3,112.3L167.5,113.1L171.7,113.8L175.8,114.4L180,115" stroke-width="2"/><path d="M220,125L380,125"/><path d="M380,125L375.4,127L375.4,123Z" fill="currentColor" stroke="none"/><path d="M220,125L220,17"/><path d="M220,17L222,21.6L218,21.6Z" fill="currentColor" stroke="none"/><path class="u" d="M220,35L270,35" stroke-width="2"/><path d="M270,35L270,125" stroke-dasharray="4 3"/><path class="u" d="M270,35L274.2,41.9L278.3,47.9L282.5,53L286.7,57.5L290.8,61.5L295,65L299.2,68.2L303.3,71L307.5,73.6L311.7,75.9L315.8,78L320,80L324.2,81.8L328.3,83.5L332.5,85L336.7,86.4L340.8,87.8L345,89L349.2,90.2L353.3,91.2L357.5,92.3L361.7,93.2L365.8,94.1L370,95" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="190" y="138" text-anchor="end" font-style="italic">r</text><text x="26" y="21" text-anchor="end" font-style="italic">E</text><text x="80" y="138" font-style="italic">R</text><text x="130" y="53" text-anchor="start" font-size="11">E ∝ 1/r²</text><text x="380" y="138" text-anchor="end" font-style="italic">r</text><text x="216" y="21" text-anchor="end" font-style="italic">V</text><text x="270" y="138" font-style="italic">R</text><text x="224" y="29" text-anchor="start" font-size="11">constant inside</text><text x="325" y="77" text-anchor="start" font-size="11">V ∝ 1/r</text></g></svg>
+<svg viewBox="0 0 400 145" role="img" aria-label="E and V against distance for a charged spherical shell" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,125L190,125"/><path d="M190,125L185.4,127L185.4,123Z" fill="currentColor" stroke="none"/><path d="M30,125L30,17"/><path d="M30,17L32,21.6L28,21.6Z" fill="currentColor" stroke="none"/><path class="u" d="M30,125L80,125" stroke-width="2.4"/><path d="M80,125L80,35" stroke-dasharray="4 3"/><path class="u" d="M80,35L84.2,48.3L88.3,58.9L92.5,67.4L96.7,74.4L100.8,80.2L105,85L109.2,89.1L113.3,92.6L117.5,95.6L121.7,98.2L125.8,100.5L130,102.5L134.2,104.3L138.3,105.8L142.5,107.2L146.7,108.5L150.8,109.6L155,110.6L159.2,111.5L163.3,112.3L167.5,113.1L171.7,113.8L175.8,114.4L180,115" stroke-width="2"/><path d="M220,125L380,125"/><path d="M380,125L375.4,127L375.4,123Z" fill="currentColor" stroke="none"/><path d="M220,125L220,17"/><path d="M220,17L222,21.6L218,21.6Z" fill="currentColor" stroke="none"/><path class="u" d="M220,35L270,35" stroke-width="2"/><path d="M270,35L270,125" stroke-dasharray="4 3"/><path class="u" d="M270,35L274.2,41.9L278.3,47.9L282.5,53L286.7,57.5L290.8,61.5L295,65L299.2,68.2L303.3,71L307.5,73.6L311.7,75.9L315.8,78L320,80L324.2,81.8L328.3,83.5L332.5,85L336.7,86.4L340.8,87.8L345,89L349.2,90.2L353.3,91.2L357.5,92.3L361.7,93.2L365.8,94.1L370,95" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="190" y="138" text-anchor="end" font-style="italic">r</text><text x="26" y="21" text-anchor="end" font-style="italic">E</text><text x="80" y="138" font-style="italic">R</text><text x="130" y="53" text-anchor="start" font-size="14">E ∝ 1/r²</text><text x="380" y="138" text-anchor="end" font-style="italic">r</text><text x="216" y="21" text-anchor="end" font-style="italic">V</text><text x="270" y="138" font-style="italic">R</text><text x="278" y="27" text-anchor="start" font-size="14">← constant inside</text><text x="332" y="62" text-anchor="start" font-size="14">V ∝ 1/r</text></g></svg>
 caption: Charged shell (or any charged conductor) of radius R: E is zero inside and jumps at the surface; V is constant inside and equals its surface value.
 part: 55, 125 | E inside | Zero everywhere inside the shell.
 part: 80, 35 | E at the surface | Largest value, kq/R².
 part: 245, 35 | V inside | Constant, equal to the surface value kq/R.
-part: 330, 84 | V outside | Falls as 1/r.
+part: 357, 92 | V outside | Falls as 1/r.
 ```
 
 ```ng-video
@@ -199,16 +219,31 @@ channel: Khan Academy India - English
 note: Write the argument in three lines on paper: field inside is zero, so Gauss's law gives zero charge inside, so the charge sits on the surface.
 ```
 
+```ng-numerical
+id: sphere-centre-potential
+title: Potential at the centre of a charged metal sphere
+question: A metal sphere of radius {{R}} cm carries a charge of {{Q}} nC. Find the potential at its centre.
+var: Q | 1 | 10 | 1
+var: R | 5 | 20 | 5
+answer: 900*Q/R
+unit: V
+dp: 0
+tol: 2
+step: Inside a conductor $E=0$, so $V$ at the centre equals $V$ at the surface.
+step: $V=\dfrac{kQ}{R}=\dfrac{9\times10^9\times{{Q}}\times10^{-9}}{ {{R}}\times10^{-2} }$
+step: $V=$ **{{900*Q/R:0}} V** (the same as on the surface)
+```
+
 **In one breath:** In equilibrium a conductor has zero field and constant potential inside, all excess charge on the outer surface, and a field just outside that is normal to the surface; a hollow conductor shields its cavity.
 
 ## Dielectrics and polarisation
 
-Insulators have no free electrons, but their charges can still shift a little. In a **non-polar** molecule (O₂, H₂, CO₂) the positive and negative centres coincide; an external field pulls them apart slightly and creates an induced dipole. A **polar** molecule (H₂O, HCl, NH₃) already has a dipole moment, but the molecules point every which way; a field lines them up partly.
+[[Insulators|insulator]] have no free electrons, but their charges can still shift a little. In a **non-polar** [[molecule]] (O₂, H₂, CO₂) the positive and negative centres coincide; an external field pulls them apart slightly and creates an induced dipole. A **polar** molecule (H₂O, HCl, NH₃) already has a dipole moment, but the molecules point every which way; a field lines them up partly.
 
-Either way the material becomes **polarised**: it acquires a dipole moment per unit volume, $\vec P$. The result is a thin layer of bound charge on each face of the slab, opposite in sign to the charges producing the field. That bound charge sets up a field opposing the applied one, so the field inside the dielectric is reduced.
+Either way the material becomes **[[polarised|polarisation]]**: it acquires a dipole moment per unit volume, $\vec P$. The result is a thin layer of bound charge on each face of the slab, opposite in sign to the charges producing the field. That bound charge sets up a field opposing the applied one, so the field inside the [[dielectric]] is reduced.
 
 :::formula Field in a dielectric
-$E=\dfrac{E_0}{K}$, where $K$ (dielectric constant) $=\dfrac{\varepsilon}{\varepsilon_0}>1$
+$E=\dfrac{E_0}{K}$, where $K$ ([[dielectric constant|dielectric-constant]]) $=\dfrac{\varepsilon}{\varepsilon_0}>1$
 
 Polarisation $\vec P=\chi_e\varepsilon_0\vec E$, with $K=1+\chi_e$
 :::
@@ -223,14 +258,37 @@ row: In an external field | dipoles partly line up | dipoles are induced
 row: Examples | $\ce{H2O}$, $\ce{HCl}$, $\ce{NH3}$ | $\ce{O2}$, $\ce{H2}$, $\ce{CO2}$
 ```
 
+<aside class="side-note"><b>Side note:</b> Every living cell is wrapped in a capacitor. Its membrane is a fatty insulating layer about 5 nm thick between two salty, conducting solutions, which works out to roughly 1 µF for each square centimetre. A resting voltage of about 70 mV across 5 nm is a field of over 10<sup>7</sup> V/m, stronger than the field that makes lightning jump through air. Nerve signals are this capacitor charging and discharging.</aside>
+
+```ng-video
+id: watch-dielectrics
+title: Dielectrics in capacitors | Circuits | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=rkntp3_cZl4
+channel: khanacademymedicine
+note: Then draw a slab between two charged plates, mark the bound charges on its faces and the weaker field inside, and write $E=E_0/K$ under it.
+```
+
+```ng-numerical
+id: field-in-dielectric
+title: How much a dielectric weakens the field
+question: The field between two charged plates is {{E}} kV m⁻¹ in air. A slab of dielectric constant {{K}} now fills the gap (charge kept fixed). Find the field inside the slab.
+var: E | 10 | 60 | 10
+var: K | 2 | 8 | 1
+answer: E/K
+unit: kV/m
+tol: 2
+step: The bound charge on the slab's faces opposes the applied field: $E=\dfrac{E_0}{K}$
+step: $E=\dfrac{ {{E}} }{ {{K}} }=$ **{{E/K:2}} kV m⁻¹**
+```
+
 **In one breath:** A field induces or aligns molecular dipoles in an insulator; the bound surface charge opposes the field and reduces it by the factor $K$.
 
 ## Capacitors and capacitance
 
-A **capacitor** is two conductors separated by an insulator. Connect it to a battery and charge $+Q$ collects on one plate, $-Q$ on the other, with a potential difference $V$ between them. Doubling the charge doubles the voltage, so their ratio is fixed by the capacitor's geometry. That ratio is its **capacitance**.
+A **[[capacitor]]** is two conductors separated by an insulator. Connect it to a battery and charge $+Q$ collects on one plate, $-Q$ on the other, with a potential difference $V$ between them. Doubling the charge doubles the voltage, so their ratio is fixed by the capacitor's geometry. That ratio is its **[[capacitance]]**.
 
 :::formula Capacitance
-$C=\dfrac{Q}{V}$; unit farad, 1 F = 1 C V⁻¹ (practical units µF, nF, pF)
+$C=\dfrac{Q}{V}$; unit [[farad]], 1 F = 1 C V⁻¹ (practical units µF, nF, pF)
 :::
 
 The most important example is the **parallel-plate capacitor**: two plates of area $A$ a small distance $d$ apart. Between the plates each sheet contributes $\sigma/2\varepsilon_0$ in the same direction, so $E=\sigma/\varepsilon_0=Q/A\varepsilon_0$; outside, the two fields cancel. Then $V=Ed=Qd/A\varepsilon_0$, and dividing $Q$ by $V$ gives the capacitance.
@@ -436,5 +494,7 @@ meaning: Connected: $V$ fixed, so $C$, $Q$, $U$ all × K.
 meaning: Disconnected: $Q$ fixed, so $C$ × K while $V$, $E$, $U$ ÷ K.
 prompt: When a dielectric is inserted with the battery disconnected, which quantity stays fixed?
 ```
+
+<aside class="side-note"><b>Side note:</b> A heart defibrillator is a capacitor first. It is charged slowly from a battery to a few thousand volts and then emptied through the chest in a few milliseconds. With U = ½CV², a 100 µF capacitor at 2 000 V holds 200 J, the scale of energy such machines deliver.</aside>
 
 **In one breath:** A capacitor stores $U=\tfrac12CV^2=Q^2/2C$, which lives in the field at $\tfrac12\varepsilon_0E^2$ per unit volume; decide first whether $Q$ or $V$ is held fixed.

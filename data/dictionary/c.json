@@ -65,6 +65,51 @@
    ]
   },
   {
+   "id": "capacitance",
+   "word": "capacitance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-PAS-i-tunss",
+   "short": "the charge a capacitor holds per volt, C = Q/V",
+   "senses": [
+    {
+     "meaning": "The ratio C = Q/V of the charge on a capacitor to the potential difference across it; it depends only on the shape, size and insulator, and is measured in farads.",
+     "example": "Halving the gap between the plates doubles the capacitance.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "capacitor",
+    "farad"
+   ]
+  },
+  {
+   "id": "capacitor",
+   "word": "capacitor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-PAS-i-ter",
+   "short": "two conductors separated by an insulator, used to store charge and energy",
+   "senses": [
+    {
+     "meaning": "A device made of two conductors separated by an insulator; it holds +Q and −Q on its plates with a potential difference V between them.",
+     "example": "A camera flash dumps the energy of a charged capacitor into the bulb in a moment.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "capacitance",
+    "farad",
+    "dielectric"
+   ]
+  },
+  {
    "id": "capital",
    "word": "capital",
    "kind": "term",
@@ -871,6 +916,27 @@
    "forms": [
     "confiscated",
     "confiscation"
+   ]
+  },
+  {
+   "id": "conservative-force",
+   "word": "conservative force",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-SUR-vuh-tiv FORSS",
+   "short": "a force whose work depends only on the start and end points",
+   "senses": [
+    {
+     "meaning": "A force for which the work done in moving between two points does not depend on the path, so the work round a closed path is zero; gravity and the electrostatic force are conservative.",
+     "example": "Because the electrostatic force is a conservative force, we can define electric potential.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "potential-energy"
    ]
   },
   {

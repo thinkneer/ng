@@ -459,6 +459,71 @@
    ]
   },
   {
+   "id": "electric-current",
+   "word": "electric current",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trik KUR-unt",
+   "short": "the rate at which charge flows through a section, I = dq/dt",
+   "senses": [
+    {
+     "meaning": "The rate of flow of charge through a cross-section, I = dq/dt, measured in amperes; its direction is that of positive charge flow, opposite to the electrons.",
+     "example": "A current of 1 A carries one coulomb past a point every second.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "drift-velocity",
+    "ohms-law"
+   ]
+  },
+  {
+   "id": "electric-potential",
+   "word": "electric potential",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trik puh-TEN-shul",
+   "short": "work done per unit charge to bring a charge from infinity to a point",
+   "senses": [
+    {
+     "meaning": "The work needed, per unit positive charge, to bring a small test charge from infinity to a point without speeding it up; V = W/q, measured in volts.",
+     "example": "The electric potential 1 m from a +1 nC charge is 9 V.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "equipotential-surface",
+    "electric-field"
+   ]
+  },
+  {
+   "id": "electrostatic-shielding",
+   "word": "electrostatic shielding",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-lek-troh-STAT-ik SHEEL-ding",
+   "short": "the zero field inside a hollow conductor, whatever charges are outside",
+   "senses": [
+    {
+     "meaning": "The field inside an empty cavity of a conductor is zero whatever charges or fields are outside, so the cavity is shielded.",
+     "example": "Electrostatic shielding is why sitting inside a car is safer than standing outside in a thunderstorm.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "conductor"
+   ]
+  },
+  {
    "id": "emaciated",
    "word": "emaciated",
    "kind": "word",
@@ -501,6 +566,27 @@
    "forms": [
     "embroider (verb)",
     "embroidering"
+   ]
+  },
+  {
+   "id": "emf",
+   "word": "emf (electromotive force)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EE-em-EF",
+   "short": "the potential difference of a cell when no current flows",
+   "senses": [
+    {
+     "meaning": "The potential difference between the terminals of a cell when it gives no current; the energy it gives each coulomb that passes through it. Measured in volts; not a force.",
+     "example": "A dry cell has an emf of about 1.5 V.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "internal-resistance"
    ]
   },
   {
@@ -565,6 +651,27 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "equipotential-surface",
+   "word": "equipotential surface",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-kwee-puh-TEN-shul SUR-fis",
+   "short": "a surface on which every point has the same electric potential",
+   "senses": [
+    {
+     "meaning": "A surface joining points at the same potential; no work is done moving a charge along it, and the field always crosses it at right angles.",
+     "example": "The equipotential surfaces of a point charge are spheres around it.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electric-potential"
    ]
   },
   {

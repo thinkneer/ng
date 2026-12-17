@@ -10,7 +10,7 @@ Chapters 1 and 2 dealt with charges at rest. Now the charges move. This chapter 
 
 ## Electric current and drift velocity
 
-Current is the rate at which charge flows through a cross-section. If a net charge $\Delta q$ crosses in time $\Delta t$:
+[[Current|electric-current]] is the rate at which charge flows through a cross-section. If a net charge $\Delta q$ crosses in time $\Delta t$:
 
 :::formula Electric current
 $I=\dfrac{\Delta q}{\Delta t}$ (or $I=\dfrac{dq}{dt}$); unit ampere, 1 A = 1 C s⁻¹
@@ -18,12 +18,12 @@ $I=\dfrac{\Delta q}{\Delta t}$ (or $I=\dfrac{dq}{dt}$); unit ampere, 1 A = 1 C s
 Direction: that of positive charge flow, so opposite to the electrons' motion. Current is a scalar.
 :::
 
-Inside a copper wire there are about $10^{29}$ free electrons per cubic metre, rushing about at random with speeds near $10^5$ m s⁻¹. With no battery, their random velocities average to zero and no current flows. Apply a voltage and a field $\vec E$ appears along the wire. Each electron is now accelerated opposite to $\vec E$ at $a=eE/m$, but only until it collides with a vibrating ion and loses its extra velocity. On average it gains velocity for the **relaxation time** $\tau$ between collisions (around $10^{-14}$ s), so the whole electron cloud picks up a small average velocity, the **drift velocity**.
+Inside a copper wire there are about $10^{29}$ free [[electrons|electron]] per cubic metre, rushing about at random with speeds near $10^5$ m s⁻¹. With no battery, their random velocities average to zero and no current flows. Apply a voltage and a field $\vec E$ appears along the wire. Each electron is now accelerated opposite to $\vec E$ at $a=eE/m$, but only until it collides with a vibrating [[ion]] and loses its extra velocity. On average it gains velocity for the **[[relaxation time|relaxation-time]]** $\tau$ between collisions (around $10^{-14}$ s), so the whole electron cloud picks up a small average velocity, the **[[drift velocity|drift-velocity]]**.
 
 :::formula Drift velocity and mobility
 $\vec v_d=-\dfrac{e\vec E}{m}\tau$, so $v_d=\dfrac{eE\tau}{m}$ (opposite to $\vec E$ for electrons)
 
-Mobility $\mu=\dfrac{v_d}{E}=\dfrac{e\tau}{m}$; unit m² V⁻¹ s⁻¹
+[[Mobility|mobility]] $\mu=\dfrac{v_d}{E}=\dfrac{e\tau}{m}$; unit m² V⁻¹ s⁻¹
 :::
 
 Now count how much charge crosses a section. In time $\Delta t$, every free electron within a length $v_d\Delta t$ of the section gets across.
@@ -89,7 +89,7 @@ time: 2
 
 Combine the two results above: $I=neAv_d=neA\dfrac{eE\tau}{m}$. Along a wire of length $l$ the field is $E=V/l$, so
 
-$I=\dfrac{ne^2\tau A}{ml}V$, which is **Ohm's law**: $V=IR$, with $R=\dfrac{m}{ne^2\tau}\dfrac{l}{A}$.
+$I=\dfrac{ne^2\tau A}{ml}V$, which is **[[Ohm's law|ohms-law]]**: $V=IR$, with $R=\dfrac{m}{ne^2\tau}\dfrac{l}{A}$.
 
 So Ohm's law follows from the drift picture, and the resistance splits into a part set by the material and a part set by the shape.
 
@@ -99,7 +99,7 @@ $V=IR$;   $R=\rho\dfrac{l}{A}$;   $\rho=\dfrac{m}{ne^2\tau}$ (Ω m);   conductiv
 Vector form: $\vec j=\sigma\vec E$
 :::
 
-Resistivity depends only on the material (through $n$ and $\tau$) and its temperature, not on the length or thickness of the sample. Metals have tiny resistivities ($10^{-8}$ Ω m), insulators enormous ones, and semiconductors sit in between.
+[[Resistivity|resistivity]] depends only on the material (through $n$ and $\tau$) and its temperature, not on the length or thickness of the sample. Metals have tiny resistivities ($10^{-8}$ Ω m), [[insulators|insulator]] enormous ones, and [[semiconductors|semiconductor]] sit in between.
 
 Ohm's law is not universal. It fails when the $V$–$I$ graph is not a straight line through the origin (a bulb filament as it heats), when the current depends on the direction of $V$ (a diode), or when the same current occurs at more than one voltage (GaAs).
 
@@ -127,6 +127,22 @@ check: Compare with $R=\rho l/A$: $\rho=\dfrac{m}{ne^2\tau}$ | 0.5
 check: Metals: $\tau$ falls as $T$ rises, so $\rho$ rises | 0.5
 ```
 
+<aside class="side-note"><b>Side note:</b> In an electric shock, skin is the body's main resistor. As rough figures, dry skin can give about 100 kΩ hand to hand and wet skin about 1 kΩ. At 230 V, Ohm's law turns that into about 2 mA (a tingle) or about 230 mA, and a few tens of milliamperes across the chest can upset the heart's rhythm. That is why wet hands and switches never mix.</aside>
+
+```ng-numerical
+id: stretched-wire
+title: Stretch a wire, find its new resistance
+question: A wire of resistance {{R}} Ω is drawn out to {{n}} times its length (its volume stays the same). Find its new resistance.
+var: R | 2 | 10 | 1
+var: n | 2 | 4 | 1
+answer: n^2*R
+unit: Ω
+dp: 0
+tol: 1
+step: Volume fixed: $l\to nl$ and $A\to A/n$
+step: $R'=\rho\dfrac{nl}{A/n}=n^2R={{n}}^2\times{{R}}=$ **{{n^2*R:0}} Ω**
+```
+
 **In one breath:** Ohm's law $V=IR$ comes out of the drift model with $R=\rho l/A$ and $\rho=m/ne^2\tau$; resistivity belongs to the material and its temperature, not to the shape.
 
 ## How resistivity changes with temperature
@@ -141,15 +157,15 @@ $\rho_T=\rho_0\left[1+\alpha(T-T_0)\right]$, $\alpha$ = temperature coefficient 
 id: ch03-rho-t
 title: Resistivity against temperature
 svg:
-<svg viewBox="0 0 400 135" role="img" aria-label="Resistivity against temperature for a metal and a semiconductor" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,120L190,120"/><path d="M190,120L185.4,122L185.4,118Z" fill="currentColor" stroke="none"/><path d="M30,120L30,20"/><path d="M30,20L32,24.6L28,24.6Z" fill="currentColor" stroke="none"/><path class="u" d="M30,102L36,99.7L42.1,97.3L48.1,94.9L54.2,92.4L60.2,89.9L66.2,87.3L72.3,84.7L78.3,82L84.4,79.3L90.4,76.5L96.5,73.6L102.5,70.8L108.5,67.8L114.6,64.8L120.6,61.8L126.7,58.7L132.7,55.5L138.8,52.3L144.8,49.1L150.8,45.8L156.9,42.4L162.9,39L169,35.5L175,32" stroke-width="2"/><path d="M225,120L385,120"/><path d="M385,120L380.4,122L380.4,118Z" fill="currentColor" stroke="none"/><path d="M225,120L225,20"/><path d="M225,20L227,24.6L223,24.6Z" fill="currentColor" stroke="none"/><path class="u" d="M225,27L231,40L237.1,51.1L243.1,60.4L249.2,68.4L255.2,75.1L261.2,80.7L267.3,85.5L273.3,89.6L279.4,93L285.4,95.9L291.5,98.4L297.5,100.5L303.5,102.3L309.6,103.8L315.6,105L321.7,106.1L327.7,107L333.8,107.8L339.8,108.4L345.8,109L351.9,109.4L357.9,109.8L364,110.2L370,110.4" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="190" y="133" text-anchor="end" font-style="italic">T</text><text x="26" y="24" text-anchor="end" font-style="italic">ρ</text><text x="100" y="45" text-anchor="start" font-size="11">metal</text><text x="385" y="133" text-anchor="end" font-style="italic">T</text><text x="221" y="24" text-anchor="end" font-style="italic">ρ</text><text x="285" y="80" text-anchor="start" font-size="11">semiconductor</text></g></svg>
+<svg viewBox="0 0 400 135" role="img" aria-label="Resistivity against temperature for a metal and a semiconductor" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30,120L190,120"/><path d="M190,120L185.4,122L185.4,118Z" fill="currentColor" stroke="none"/><path d="M30,120L30,20"/><path d="M30,20L32,24.6L28,24.6Z" fill="currentColor" stroke="none"/><path class="u" d="M30,102L36,99.7L42.1,97.3L48.1,94.9L54.2,92.4L60.2,89.9L66.2,87.3L72.3,84.7L78.3,82L84.4,79.3L90.4,76.5L96.5,73.6L102.5,70.8L108.5,67.8L114.6,64.8L120.6,61.8L126.7,58.7L132.7,55.5L138.8,52.3L144.8,49.1L150.8,45.8L156.9,42.4L162.9,39L169,35.5L175,32" stroke-width="2"/><path d="M225,120L385,120"/><path d="M385,120L380.4,122L380.4,118Z" fill="currentColor" stroke="none"/><path d="M225,120L225,20"/><path d="M225,20L227,24.6L223,24.6Z" fill="currentColor" stroke="none"/><path class="u" d="M225,27L231,40L237.1,51.1L243.1,60.4L249.2,68.4L255.2,75.1L261.2,80.7L267.3,85.5L273.3,89.6L279.4,93L285.4,95.9L291.5,98.4L297.5,100.5L303.5,102.3L309.6,103.8L315.6,105L321.7,106.1L327.7,107L333.8,107.8L339.8,108.4L345.8,109L351.9,109.4L357.9,109.8L364,110.2L370,110.4" stroke-width="2"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="190" y="133" text-anchor="end" font-style="italic">T</text><text x="26" y="24" text-anchor="end" font-style="italic">ρ</text><text x="100" y="45" text-anchor="start" font-size="14">metal</text><text x="385" y="133" text-anchor="end" font-style="italic">T</text><text x="221" y="24" text-anchor="end" font-style="italic">ρ</text><text x="285" y="80" text-anchor="start" font-size="14">semiconductor</text></g></svg>
 caption: Metal: ρ rises with T (shorter relaxation time) and stays non-zero near 0 K. Semiconductor: ρ falls steeply because the number of carriers rises.
 part: 102, 71 | Metal | ρ rises with T because the relaxation time falls.
 part: 254, 74 | Semiconductor | ρ falls steeply because the number of carriers rises.
 ```
 
-The reason is in $\rho=m/ne^2\tau$. In a metal $n$ hardly changes with temperature, but the ions vibrate more strongly, collisions become more frequent and $\tau$ falls, so $\rho$ rises. In a semiconductor $\tau$ also falls, but far more carriers are freed as temperature rises, so $n$ increases sharply and $\rho$ falls: semiconductors have a negative temperature coefficient.
+The reason is in $\rho=m/ne^2\tau$. In a metal $n$ hardly changes with temperature, but the ions vibrate more strongly, collisions become more frequent and $\tau$ falls, so $\rho$ rises. In a semiconductor $\tau$ also falls, but far more carriers are freed as temperature rises, so $n$ increases sharply and $\rho$ falls: semiconductors have a negative temperature coefficient. A [[thermistor]], a tiny bead of semiconductor whose resistance falls sharply as it warms, is the sensor inside most digital clinical thermometers.
 
-Alloys such as nichrome, manganin and constantan have very small $\alpha$, so their resistance barely changes with temperature. That makes manganin and constantan good for standard resistors. Nichrome is used for heater elements because of its high resistivity and its high melting point.
+[[Alloys|alloy]] such as nichrome, manganin and constantan have very small $\alpha$, so their resistance barely changes with temperature. That makes manganin and constantan good for standard resistors. Nichrome is used for heater elements because of its high resistivity and its high melting point.
 
 ```ng-graph
 id: rho-temperature
@@ -162,6 +178,21 @@ slider: a | $\alpha$ (×10⁻³ K⁻¹) | 0.1 | 6 | 0.1 | 4.3
 preset: Copper | r0=1.7, a=4.3
 preset: Nichrome-like | r0=3, a=0.4
 note: A small α (nichrome, manganin) gives an almost flat line: resistance hardly changes with temperature.
+```
+
+```ng-numerical
+id: copper-coil-hot
+title: A copper coil warms up
+question: A copper coil has a resistance of {{R}} Ω at 0 °C. Find its resistance at {{T}} °C. ($\alpha=4.3\times10^{-3}$ K⁻¹)
+var: R | 10 | 50 | 5
+var: T | 50 | 200 | 25
+answer: R*(1+0.0043*T)
+unit: Ω
+dp: 2
+tol: 2
+step: $R_T=R_0\left[1+\alpha(T-T_0)\right]$
+step: $R_T={{R}}\times\left[1+4.3\times10^{-3}\times{{T}}\right]$
+step: $R_T=$ **{{R*(1+0.0043*T):2}} Ω**
 ```
 
 **In one breath:** Metals: $\tau$ falls with temperature, so $\rho$ rises. Semiconductors: $n$ rises much faster, so $\rho$ falls. Low-$\alpha$ alloys make stable standard resistors.
@@ -182,7 +213,7 @@ Series: $R=R_1+R_2+\dots$ (same current)
 Parallel: $\dfrac1R=\dfrac1{R_1}+\dfrac1{R_2}+\dots$ (same voltage)
 :::
 
-Power is transmitted at high voltage because the loss in the line is $I^2R$, and for the same power $P=VI$ a higher voltage means a smaller current.
+[[Power|power]] is transmitted at high voltage because the loss in the line is $I^2R$, and for the same power $P=VI$ a higher voltage means a smaller current.
 
 ```ng-fill
 id: series-parallel-resistors
@@ -197,7 +228,7 @@ row: Equivalent compared with each | [[larger than the largest]] | smaller than 
 
 ## EMF, internal resistance and cells
 
-A cell keeps a current going by pushing charge "uphill" inside itself, from its negative to its positive terminal, using chemical energy. The **emf** $\varepsilon$ is the potential difference between its terminals when no current flows (open circuit). But a real cell's electrolyte has resistance too, its **internal resistance** $r$.
+A cell keeps a current going by pushing charge "uphill" inside itself, from its negative to its positive terminal, using chemical energy. The **[[emf]]** $\varepsilon$ is the potential difference between its terminals when no current flows (open circuit). But a real cell's electrolyte has resistance too, its **[[internal resistance|internal-resistance]]** $r$.
 
 ```ng-figure
 id: ch03-cell
@@ -291,11 +322,11 @@ row: Comparison | the larger (when discharging) | less than ε while discharging
 
 ## Kirchhoff's rules
 
-Series and parallel formulas are not enough for circuits with several loops and several cells. Kirchhoff's two rules work for any circuit.
+Series and parallel formulas are not enough for circuits with several loops and several cells. [[Kirchhoff's rules|kirchhoffs-rules]] work for any circuit.
 
 **Junction rule.** At any junction, the total current entering equals the total current leaving. Charge cannot pile up at a point in a steady current: this is conservation of charge.
 
-**Loop rule.** Round any closed loop, the algebraic sum of the changes in potential is zero. A charge that goes round and comes back has the same potential energy it started with: this is conservation of energy.
+**Loop rule.** Round any closed loop, the algebraic sum of the changes in potential is zero. A charge that goes round and comes back has the same potential energy it started with: this is [[conservation of energy|conservation-of-energy]].
 
 Sign convention for the loop rule: going through a resistor in the direction of the current, the potential falls by $IR$ (write $-IR$); going through a cell from $-$ to $+$, it rises by $\varepsilon$ (write $+\varepsilon$).
 
@@ -346,11 +377,35 @@ meaning: **Loop rule** = conservation of **energy**: back at the start, back to 
 prompt: Which conservation law does each of Kirchhoff's rules express?
 ```
 
+```ng-video
+id: watch-kirchhoff-loop
+title: Kirchhoff's voltage law (conceptual) | Electricity | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=lsqIyTAGJnA
+channel: Khan Academy India - English
+note: Then draw a single loop with two cells and two resistors, walk round it once and write the loop equation with every sign.
+```
+
+```ng-numerical
+id: two-cells-one-loop
+title: Loop rule with two opposing cells
+question: Cells of emf {{E1}} V and {{E2}} V are joined in one loop, positive terminal facing positive terminal, with resistors of {{R1}} Ω and {{R2}} Ω (internal resistances included). Find the current.
+var: E1 | 8 | 12 | 1
+var: E2 | 2 | 6 | 1
+var: R1 | 1 | 5 | 1
+var: R2 | 1 | 5 | 1
+answer: (E1-E2)/(R1+R2)
+unit: A
+dp: 2
+tol: 2
+step: Go round in the direction the larger cell drives: $+{{E1}}-{{E2}}-I({{R1}}+{{R2}})=0$
+step: $I=\dfrac{ {{E1}}-{{E2}} }{ {{R1}}+{{R2}} }=$ **{{(E1-E2)/(R1+R2):2}} A**, out of the + terminal of the {{E1}} V cell
+```
+
 **In one breath:** Junction rule (charge conservation): currents in equal currents out. Loop rule (energy conservation): potential changes round a loop add to zero. Guess directions and let the signs decide.
 
 ## The Wheatstone bridge
 
-Four resistors $P$, $Q$, $R$, $S$ form a diamond, with a cell across one diagonal and a galvanometer across the other.
+Four resistors $P$, $Q$, $R$, $S$ form a diamond, with a cell across one diagonal and a [[galvanometer]] across the other.
 
 ```ng-figure
 id: ch03-wheatstone
@@ -365,7 +420,7 @@ part: 200, 130 | S (arm DC) | Unknown resistance S = RQ/P.
 part: 150, 95 | Galvanometer G | Reads zero at balance: B and D at the same potential.
 ```
 
-The bridge is **balanced** when the galvanometer shows no current. Then B and D are at the same potential, the current $I_1$ through $P$ also flows through $Q$, and $I_2$ through $R$ also flows through $S$.
+The [[Wheatstone bridge|wheatstone-bridge]] is **balanced** when the galvanometer shows no current. Then B and D are at the same potential, the current $I_1$ through $P$ also flows through $Q$, and $I_2$ through $R$ also flows through $S$.
 
 :::skeleton Answer skeleton: balance condition (3 marks)
 Diagram with $P$ (AB), $Q$ (BC), $R$ (AD), $S$ (DC), G across BD, cell across AC [½]

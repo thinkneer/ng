@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, Priority 2 physics ch-02 + ch-03 (latest-rules pass): the old Class 12 notes had zero real dictionary links (the `[[…]]` hits were ng-fill cells); count links outside blocks and expect to write ~20 new physics entries per pair of chapters. Insert by word, no re-sort, and add a physics sense to Class 9 science entries (potential-energy, power) instead of new ids.
+- A quick check per section is fastest as an ng-numerical on the section's own formula with a trap in the last step (centre of a charged sphere = surface value; stretched wire = n²R); an ng-explain suits a purely qualitative section (equipotentials).
+- Silent health depth fits as one side note per idea: membrane as a capacitor (~1 µF/cm², 70 mV over 5 nm ≈ 10⁷ V/m), defibrillator as ½CV², skin resistance dry vs wet in a shock; one sentence (thermistor in a clinical thermometer) can sit in prose.
+- Old figures reused on cards WARN for 11-px labels: raise them to 14 in the notes figure (the card follows) and then screenshot the figure: bigger labels can land under pins, so move labels or pins along the curve.
+- X search for Class 12 physics (capacitors, Kirchhoff, drift) again found nothing credible; say so and move on.
 - 17 Dec, poem-05 (Aunt Jennifer's Tigers): old notes and formulas called her 'old'; the poem never gives her age. Strike every adjective the text does not give, even harmless-looking ones.
 - 'Of whom is she terrified?' has no stated answer: teach the hedge ('the poem suggests her husband and the marriage') and score the evidence (the only man named, the only weight named), not certainty.
 - A single word with several meanings ('ringed': wearing the ring, encircled, marked) makes a clean ng-fill quick check, a 2-marker and an extract part.

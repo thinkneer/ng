@@ -257,6 +257,28 @@
    ]
   },
   {
+   "id": "relaxation-time",
+   "word": "relaxation time",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-lak-SAY-shun TYME",
+   "short": "the average time between collisions of a free electron in a conductor",
+   "senses": [
+    {
+     "meaning": "The average time τ a free electron moves between collisions with the vibrating ions; in copper it is about 10⁻¹⁴ s and it falls as the metal gets hotter.",
+     "example": "A shorter relaxation time means a larger resistivity.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "drift-velocity",
+    "resistivity"
+   ]
+  },
+  {
    "id": "relocate",
    "word": "relocate",
    "kind": "word",
@@ -420,6 +442,28 @@
    ],
    "synonyms": [
     "acceptance"
+   ]
+  },
+  {
+   "id": "resistivity",
+   "word": "resistivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-zis-TIV-i-tee",
+   "short": "the resistance a material gives per unit length and area, ρ = RA/l",
+   "senses": [
+    {
+     "meaning": "A property of a material, not of its shape: ρ = RA/l = m/ne²τ, in Ω m. It changes with temperature but not with length or thickness.",
+     "example": "Copper's resistivity is about 1.7 × 10⁻⁸ Ω m.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ohms-law",
+    "relaxation-time"
    ]
   },
   {
