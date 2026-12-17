@@ -167,7 +167,6 @@ async function openStandalone(id, where) {
 export async function chapterBook({ cls, stream, sub, unit, ch, where, view = 'book' }) {
   const meta = await books.forChapter(sub.id, ch.id).catch(() => null);
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
-  if (!meta && sub.handbook) return handbookBook({ cls, stream, sub, unit, ch, where, view });
   if (!meta) {
     const code = ch.book?.file;
     const buttons = code
@@ -184,38 +183,9 @@ export async function chapterBook({ cls, stream, sub, unit, ch, where, view = 'b
   return bookReader({ meta, where, cls, stream, sub, unit, ch, view });
 }
 
-/* ---------- a companion chapter read in the reader's own Handbook PDF (subject.json → handbook) ---------- */
-// The chapter's pages are read and reflowed on this phone each time (app/handbook.js readChapter); our notes'
-// In one breath goes after each Handbook section whose heading shares words with one of ours. No recipe or map:
-// we never read the Handbook ourselves (CLAUDE.md §1b), so matching is by heading words alone.
-async function handbookBook({ cls, stream, sub, unit, ch, where, view }) {
-  const H = await import('../handbook.js');
-  const rec = await H.handbook.get(sub.id).catch(() => null);
-  const hbRoute = routeFor(cls.id, stream.id, sub.id, 'handbook');
-  const base = routeFor(cls.id, stream.id, sub.id, ch.id);
-  if (!rec?.starts?.[ch.id]) {
-    return {
-      title: `Ch ${ch.number} · Handbook`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
-      html: html`<div class="bk-empty" style="--unit:#${unit.colour}">${raw(emptyState({ icon: 'book', title: rec ? 'This chapter was not found in your PDF' : 'Read the Handbook chapter here', text: rec ? `Set the page where “${ch.title}” starts, and it opens here as text with our notes.` : `Add your own Handbook PDF once. ng reads each chapter on this phone as text, with our notes in between. The file is never uploaded.`, action: `<a class="btn btn--unit" href="${hbRoute}">${icon(rec ? 'flag' : 'plusSquare')} ${rec ? 'Set its page' : 'Add your Handbook PDF'}</a>` }))}</div>`,
-    };
-  }
-  const chapters = data.allChapters(sub);
-  let got;
-  try { got = await H.readChapter(rec, chapters, ch.id); } catch (e) { console.warn('handbook', e); got = null; }
-  if (!got) return { title: `Ch ${ch.number} · Handbook`, tab: 'subjects', back: base, html: emptyState({ icon: 'book', title: 'Your Handbook PDF could not be opened', text: 'Remove it and add it again on the Handbook page.', action: `<a class="btn btn--secondary" href="${hbRoute}">Your Handbook PDF</a>` }) };
-  const { doc, range, pages } = got;
-  const meta = {
-    id: `handbook:${sub.id}:${ch.id}`, hb: true, doc, T: { pages }, start: range.start,
-    title: ch.title, pages: rec.pages, chars: pages.reduce((n, pg) => n + pg.segs.reduce((m, g) => m + g.t.length, 0), 0),
-    source: 'Your Handbook PDF', by: `Pages ${range.start}–${range.end} of your PDF`,
-    fix: routeFor(cls.id, stream.id, sub.id, 'handbook', ch.id),
-  };
-  return bookReader({ meta, where, cls, stream, sub, unit, ch, view, loose: true });
-}
-
 /* ---------- the reader, with the book's text ---------- */
-async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'book', loose = false }) {
-  const [{ reader }, T] = await Promise.all([import('./reader.js'), meta.T || books.text(meta)]);
+async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'book' }) {
+  const [{ reader }, T] = await Promise.all([import('./reader.js'), books.text(meta)]);
   const linked = !!(sub && ch);
   // the chapter's recipe, when this is the NCERT file it was written for: only the chapter's own text, in our sections
   const ours = linked && ch.book && meta.file === ch.book.file;
@@ -238,7 +208,7 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
     blocks.forEach((b, i) => { if (b.k === 'sec') { const j = noteOf(b.t); if (j >= 0) match.set(i, j); } });
     for (const [i, nj] of flow.match) { const j = noteOf(flow.notes?.[nj] ?? ''); if (j >= 0) match.set(i, j); }
   } else if (blocks.some((b) => b.k === 'sec')) blocks.forEach((b, i) => { if (b.k !== 'sec') return; const j = sections.findIndex((s) => s.heading.toLowerCase().startsWith(b.t.toLowerCase())); if (j >= 0) match.set(i, j); });
-  else match = matchSections(blocks, sections, { loose });
+  else match = matchSections(blocks, sections);
   const notesHref = (j) => routeFor(cls.id, stream.id, sub.id, ch.id, 'read') + (j != null && sections[j] ? '/' + encodeURIComponent(sections[j].slug) : '');
   // where: "n-<notes slug>" = the book section that matches that notes section; a number = a block
   let jump = null;
@@ -252,7 +222,7 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
     back, colour,
     title: linked ? ch.title : meta.title,
     topLabel: view === 'mixed' && notesSrc ? 'Mixed · ' : 'Book · ',
-    head: `<div class="rd__unit">${esc(meta.source || 'NCERT book')}${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc(meta.by || (recipe ? `${ch.book.verse || ch.book.stanzas ? 'The poem' : 'The text'} from pages ${recipe.pages[0]}–${recipe.pages[1]} of your PDF` : [meta.label, `${meta.pages} pages`].filter(Boolean).join(' · ')))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="${meta.start || 1}">${icon('eye')} See the pages as printed</button>${meta.fix ? ` <a class="bk-see" href="${meta.fix}">${icon('flag')} Wrong pages?</a>` : ''}</p>`,
+    head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc(recipe ? `${ch.book.verse || ch.book.stanzas ? 'The poem' : 'The text'} from pages ${recipe.pages[0]}–${recipe.pages[1]} of your PDF` : [meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
     foot: linked ? `<footer class="bk-end hl-skip"><div class="bk-end__k">Done reading? Now on paper</div><p>Close the book, write what you remember on a blank page, then check it.</p><div class="bk-end__row">
         <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Must know · recall</a>
         ${ch.items?.cards ? `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}">${icon('cards')} Cards</a>` : ''}
@@ -349,7 +319,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
 }
 
 function wirePages(root, meta) {
-  if (!meta.hb) root.insertAdjacentHTML('beforeend', `<p class="bk-remove hl-skip"><button type="button" class="btn btn--plain btn--sm" data-remove>${icon('trash')} Remove this PDF from this phone</button></p>`);
+  root.insertAdjacentHTML('beforeend', `<p class="bk-remove hl-skip"><button type="button" class="btn btn--plain btn--sm" data-remove>${icon('trash')} Remove this PDF from this phone</button></p>`);
   root.addEventListener('click', (e) => {
     if (e.target.closest('[data-remove]')) { e.preventDefault(); e.stopPropagation(); confirmRemove(meta); return; }
     const b = e.target.closest('[data-page]'); if (!b) return; e.preventDefault(); e.stopPropagation(); openPage(meta, Number(b.dataset.page));
@@ -641,7 +611,6 @@ function blockAt(h) {
 
 /* ---------- NCERT's pictures and equations, cropped from the PDF on this phone ---------- */
 async function getDoc(meta) {
-  if (meta.doc) return meta.doc; // the Handbook: already open (app/handbook.js)
   const fid = meta.pdf || meta.id;
   if (docCache?.id !== fid) { docCache?.doc.destroy(); const blob = await books.pdf(meta); if (!blob) throw new Error('missing'); docCache = { id: fid, doc: await openPdf(blob) }; }
   return docCache.doc;

@@ -1,14 +1,21 @@
 // Your Handbook PDF: #/<class>/<subject>/handbook[/<chapter>] for a companion book (subject.json → handbook).
 // The admin adds his own copy of the handbook; it stays on this phone (app/handbook.js). Each of our chapters shows
 // the handbook's pages for it ("Pages") beside our notes ("Notes"), and the page viewer has a Notes button.
-// Tapping a chapter opens it as reflowed text with our notes (…/<chapter>/book, app/views/books.js handbookBook).
 import { html, raw, icon, esc, largeTitle, openSheet, toast, listItem } from '../ui.js';
 import { data, routeFor } from '../data.js';
-import { handbook, openHandbook, closeHandbook, findChapters, rangeOf, handbookDoc, dropHandbookDoc } from '../handbook.js';
+import { handbook, openHandbook, closeHandbook, findChapters, rangeOf } from '../handbook.js';
 import { openPage } from './books.js';
 
 const MB = (n) => `${Math.round(n / 1048576)} MB`;
-const docFor = handbookDoc; // one handbook open at a time (app/handbook.js)
+let open = null; // { key, doc } — one handbook open at a time
+
+async function docFor(rec) {
+  const key = `${rec.id}:${rec.added}`;
+  if (open?.key === key) return open.doc;
+  if (open) closeHandbook(open.doc);
+  open = { key, doc: await openHandbook(rec.blob) };
+  return open.doc;
+}
 
 export async function handbookRoute({ cls, stream, sub, chId }) {
   const hb = sub.handbook;
@@ -25,7 +32,7 @@ export async function handbookRoute({ cls, stream, sub, chId }) {
       sub: esc([r ? `Handbook pages ${r.start}–${r.end}` : rec ? 'Not found in your PDF: tap to set its page' : 'Add your PDF to see its pages', written ? 'notes written' : 'notes coming'].join(' · ')),
       leading: String(c.number), leadingStyle: `background:#${sub.colour};color:#fff`,
       attrs: `data-ch="${esc(c.id)}"`,
-      trailing: `${r ? '<button class="btn btn--plain btn--sm" type="button" data-pages>Pages</button>' : ''}<a class="btn btn--plain btn--sm" href="${esc(notesOf(c))}" data-notes>Notes</a>`, chevron: false,
+      trailing: `<a class="btn btn--plain btn--sm" href="${esc(notesOf(c))}" data-notes>Notes</a>`, chevron: false,
     });
   }).join('');
   return {
@@ -34,7 +41,7 @@ export async function handbookRoute({ cls, stream, sub, chId }) {
       <div class="card">
         ${rec
           ? raw(`<p><strong>${esc(rec.name)}</strong> · ${rec.pages} pages · ${MB(rec.size)}. ${found} of ${chapters.length} chapters found${rec.how ? ` (from its ${rec.how})` : ''}.</p>`)
-          : raw('<p>Add your own copy of the Handbook (a PDF, for example downloaded from your Drive). ng finds where each chapter starts by its title, then reads it as text with our notes in between.</p>')}
+          : raw('<p>Add your own copy of the Handbook (a PDF, for example downloaded from your Drive). ng finds where each chapter starts by its title and puts our notes beside it.</p>')}
         <p class="t-footnote t-2">${raw(icon('lock', { size: 14 }))} The PDF stays on this phone and works offline. Nothing is uploaded, and no one else can see it.</p>
         <div class="row mt-3" style="gap:var(--s-2);flex-wrap:wrap">
           <button class="btn btn--unit" type="button" data-add style="--unit:#${sub.colour}">${raw(icon('plusSquare'))} ${rec ? 'Replace the PDF' : 'Add the Handbook PDF'}</button>
@@ -66,7 +73,7 @@ export async function handbookRoute({ cls, stream, sub, chId }) {
       });
       el.querySelector('[data-remove]')?.addEventListener('click', () => {
         const s = openSheet({ title: 'Remove the Handbook PDF?', content: '<p class="t-subhead">It comes off this phone. Our notes stay. You can add it again any time.</p><div class="row mt-4" style="gap:var(--s-2)"><button class="btn btn--plain" type="button" data-close>Keep it</button><button class="btn" type="button" data-yes style="background:var(--danger);color:#fff">Remove</button></div>' });
-        s.body.querySelector('[data-yes]').addEventListener('click', async () => { s.close(); dropHandbookDoc(); await handbook.remove(sub.id); toast('Removed from this phone'); dispatchEvent(new HashChangeEvent('hashchange')); });
+        s.body.querySelector('[data-yes]').addEventListener('click', async () => { s.close(); if (open) { closeHandbook(open.doc); open = null; } await handbook.remove(sub.id); toast('Removed from this phone'); dispatchEvent(new HashChangeEvent('hashchange')); });
       });
       el.querySelector('[data-list]').addEventListener('click', (e) => {
         if (e.target.closest('[data-notes]')) return; // the Notes link navigates
@@ -75,8 +82,7 @@ export async function handbookRoute({ cls, stream, sub, chId }) {
         const c = chapters.find((x) => x.id === row.dataset.ch);
         if (!rec) { toast('Add your Handbook PDF first'); return; }
         if (!rec.starts[c.id]) { setPage(rec, c); return; }
-        if (e.target.closest('[data-pages]')) { showChapter(rec, c); return; }
-        location.hash = routeFor(cls.id, stream.id, sub.id, c.id, 'book'); // the chapter as text, with our notes
+        showChapter(rec, c);
       });
       if (chId) { const c = chapters.find((x) => x.id === chId); if (c && rec?.starts[c.id]) showChapter(rec, c); else if (c && rec) setPage(rec, c); }
 

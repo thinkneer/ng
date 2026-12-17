@@ -3,10 +3,7 @@
 // (IndexedDB "ng-handbook"), never uploaded, synced or read by anything but pdf.js on this phone.
 // Chapters are found by title: first in the PDF's bookmarks (outline), else by scanning the top of each page for
 // "CHAPTER <n>". No text of the handbook is stored: only the page where each of our chapters starts.
-// Reading a chapter as text (…/<chapter>/book, Niyaz 18 Dec 2026): the chapter's pages are read with pdf.js on this
-// phone each time it opens and reflowed like an NCERT book; the text stays in memory only, never in storage.
 import { pdfjs } from './books.js';
-import { readPages } from './bookflow.js';
 
 const DB = 'ng-handbook';
 let dbP;
@@ -118,26 +115,4 @@ export function rangeOf(rec, chapters, chId) {
   const s = rec?.starts?.[chId]?.page; if (!s) return null;
   const later = chapters.map((c) => rec.starts[c.id]?.page).filter((p) => p && p > s);
   return { start: s, end: later.length ? Math.min(...later) - 1 : rec.pages };
-}
-
-/* ---------- one open handbook, shared by the page list and the reader ---------- */
-let open = null; // { key, doc }
-const texts = new Map(); // "<added>:<chapter>" → pages, this visit only
-export async function handbookDoc(rec) {
-  const key = `${rec.id}:${rec.added}`;
-  if (open?.key === key) return open.doc;
-  if (open) closeHandbook(open.doc);
-  texts.clear();
-  open = { key, doc: await openHandbook(rec.blob) };
-  return open.doc;
-}
-export function dropHandbookDoc() { if (open) { closeHandbook(open.doc); open = null; } texts.clear(); }
-
-/** One chapter's pages as line segments (for reflow), read on this phone. Returns { doc, range, pages }. */
-export async function readChapter(rec, chapters, chId, onProgress) {
-  const range = rangeOf(rec, chapters, chId); if (!range) return null;
-  const doc = await handbookDoc(rec);
-  const key = `${rec.added}:${chId}:${range.start}-${range.end}`;
-  if (!texts.has(key)) texts.set(key, await readPages(await pdfjs(), doc, onProgress, { from: range.start, to: Math.min(range.end, doc.numPages) }));
-  return { doc, range, pages: texts.get(key) };
 }
