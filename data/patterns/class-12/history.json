@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "12",
+  "subject": "history",
+  "syllabus_year": "2026-27",
+  "source": "CBSE Class 12 History sample question paper 2026-27 (cbseacademic.nic.in), checked 17 Dec 2026: 34 questions in five sections.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    { "id": "A", "name": "Section A", "count": 21, "marks_each": 1, "types": ["mcq", "ar"], "mix": { "mcq": 18, "ar": 3 }, "internal_choice": 0, "note": "Multiple choice, including assertion–reason and picture- or source-based MCQs." },
+    { "id": "B", "name": "Section B", "count": 6, "marks_each": 3, "types": ["sa3"], "internal_choice": 2, "note": "Short answers, 60–80 words." },
+    { "id": "C", "name": "Section C", "count": 3, "marks_each": 8, "types": ["la5"], "internal_choice": 3, "note": "Long answers, 300–350 words; an 8-mark question may be split 4 + 4." },
+    { "id": "D", "name": "Section D", "count": 3, "marks_each": 4, "types": ["case"], "internal_choice": 0, "note": "Source-based: read the source and answer three parts (1 + 1 + 2)." },
+    { "id": "E", "name": "Section E: Map", "marks": 5, "types": ["case"], "internal_choice": 1, "note": "One map question on an outline map of India: locate and label places from the CBSE map list (all three books)." }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices only in Sections B, C and E.",
+    "Long answers are 8 marks: in this bank they are type la5 with marks 8 (the app's long-answer type).",
+    "The map section is not a count × marks grid, so numbered papers are not built yet; practise map questions from each chapter's bank."
+  ]
+}

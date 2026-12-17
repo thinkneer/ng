@@ -411,7 +411,7 @@ if (classes) {
                   if (existsSync(qPath)) {
                     const q = readJSON(qPath);
                     if (validate('questions', qPath, q)) {
-                      checkQuestions(qPath, q, ch.id);
+                      checkQuestions(qPath, q, ch.id, patterns[`${cls.id}/${subj.id}`]);
                       for (const x of q) qByRef.set(`${ch.id}/${x.id}`, x);
                       outCh.items.questions = true;
                       outCh.questions = q.length;
@@ -647,8 +647,11 @@ function checkCards(path, cards, notesPath, subjectId) {
   });
 }
 
-function checkQuestions(path, questions, chapterId) {
+function checkQuestions(path, questions, chapterId, patRel) {
   const ids = new Set();
+  // a subject's paper pattern may set other marks for a type (Class 12 History: 8-mark long answers as la5)
+  const pat = patRel ? readJSON(join(ROOT, patRel)) : null;
+  const patMarks = (type) => pat?.sections?.find((s) => s.marks_each && (s.mix ? type in s.mix : s.types?.includes(type)))?.marks_each;
   questions.forEach((q, i) => {
     const where = `question[${i}] ${q.id}`;
     if (ids.has(q.id)) err(path, `${where}: duplicate id`);
@@ -671,7 +674,7 @@ function checkQuestions(path, questions, chapterId) {
       if (!/^[A-F]$/.test(key)) err(path, `${where}: answer must be an option letter (A–D), got "${q.answer}"`);
       else if (key.charCodeAt(0) - 65 >= q.options.length) err(path, `${where}: answer "${key}" has no matching option`);
     }
-    const expectedMarks = { vsa2: 2, sa3: 3, la5: 5 }[q.type];
+    const expectedMarks = (['vsa2', 'sa3', 'la5'].includes(q.type) && patMarks(q.type)) || { vsa2: 2, sa3: 3, la5: 5 }[q.type];
     if (expectedMarks && q.marks !== expectedMarks) warn(path, `${where}: type ${q.type} but marks ${q.marks}`);
   });
 }

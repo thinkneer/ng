@@ -12955,15 +12955,228 @@
         {
           "id": "humanities",
           "name": "Humanities",
-          "status": "coming-soon",
+          "status": "live",
           "subjects": [
             {
               "id": "history",
               "name": "History",
               "short": "History",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "027",
+              "status": "live",
+              "path": "content/class-12/humanities/history",
+              "units": [
+                {
+                  "id": "part-1",
+                  "name": "Themes in Indian History, Part I",
+                  "colour": "8C5A2B",
+                  "marks": 25,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Bricks, Beads and Bones: The Harappan Civilisation",
+                      "unit": "part-1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Kings, Farmers and Towns: Early States and Economies",
+                      "unit": "part-1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Kinship, Caste and Class: Early Societies",
+                      "unit": "part-1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Thinkers, Beliefs and Buildings: Cultural Developments",
+                      "unit": "part-1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "part-2",
+                  "name": "Themes in Indian History, Part II",
+                  "colour": "2E6B5E",
+                  "marks": 25,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Through the Eyes of Travellers",
+                      "unit": "part-2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Bhakti–Sufi Traditions",
+                      "unit": "part-2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "An Imperial Capital: Vijayanagara",
+                      "unit": "part-2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire",
+                      "unit": "part-2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "part-3",
+                  "name": "Themes in Indian History, Part III",
+                  "colour": "9C2F2F",
+                  "marks": 25,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Colonialism and the Countryside",
+                      "unit": "part-3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Rebels and the Raj: The Revolt of 1857 and its Representations",
+                      "unit": "part-3",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Part III carries 25 marks; this chapter often gives a 3-mark answer, a source-based question or an 8-mark long answer, plus places for the map question (estimate)",
+                      "summary": "Meerut to Delhi · the pattern of the mutinies · leaders and followers · rumours and prophecies · Awadh in revolt · what the rebels wanted · repression · images of the revolt · map work",
+                      "questions": 31,
+                      "question_types": {
+                        "mcq": 15,
+                        "ar": 3,
+                        "sa3": 6,
+                        "la5": 3,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "compare": 2,
+                        "explain": 5,
+                        "fill": 5,
+                        "mnemonic": 3,
+                        "figure": 2,
+                        "draw": 1
+                      },
+                      "words": 5067,
+                      "read_minutes": 19,
+                      "cards": 13,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Mahatma Gandhi and the Nationalist Movement",
+                      "unit": "part-3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Framing the Constitution",
+                      "unit": "part-3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "8A3A22",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "duration_minutes": 180,
+              "exam_date": "2027-03-27",
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Kings and Chronicles: The Mughal Courts (Part II; removed in the rationalised syllabus)",
+                "Colonial Cities: Urbanisation, Planning and Architecture (Part III; removed)",
+                "Understanding Partition: Politics, Memories, Experiences (Part III; removed)"
+              ],
+              "links": {
+                "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+                "CBSE curriculum": "https://cbseacademic.nic.in/curriculum_2027.html",
+                "CBSE sample papers": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html"
+              },
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 12
+              },
+              "exam_mode": null
             },
             {
               "id": "political-science",
@@ -19899,6 +20112,7 @@
     "12/chemistry": "data/patterns/class-12/chemistry.json",
     "12/english-core": "data/patterns/class-12/english-core.json",
     "12/english-elective": "data/patterns/class-12/english-elective.json",
+    "12/history": "data/patterns/class-12/history.json",
     "12/maths": "data/patterns/class-12/maths.json",
     "12/physics": "data/patterns/class-12/physics.json",
     "9/english": "data/patterns/class-9/english.json",

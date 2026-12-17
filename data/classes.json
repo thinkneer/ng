@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "classes": [
     {
       "id": "9",
@@ -311,13 +311,14 @@
         {
           "id": "humanities",
           "name": "Humanities",
-          "status": "coming-soon",
+          "status": "live",
           "subjects": [
             {
               "id": "history",
               "name": "History",
               "short": "History",
-              "status": "coming-soon"
+              "status": "live",
+              "code": "027"
             },
             {
               "id": "political-science",

@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "history",
+  "name": "History",
+  "code": "027",
+  "class": "12",
+  "stream": "humanities",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 20,
+  "internal_note": "Project work 20 (internal): one project on a theme of the syllabus, using sources (texts, pictures, maps, interviews, site visits), written up with a bibliography and defended in a viva.",
+  "duration_minutes": 180,
+  "exam_date": "2027-03-27",
+  "colour": "8A3A22",
+  "units": [
+    {
+      "id": "part-1",
+      "name": "Themes in Indian History, Part I",
+      "colour": "8C5A2B",
+      "marks": 25,
+      "chapters": [
+        { "id": "ch-01", "number": 1, "title": "Bricks, Beads and Bones: The Harappan Civilisation" },
+        { "id": "ch-02", "number": 2, "title": "Kings, Farmers and Towns: Early States and Economies" },
+        { "id": "ch-03", "number": 3, "title": "Kinship, Caste and Class: Early Societies" },
+        { "id": "ch-04", "number": 4, "title": "Thinkers, Beliefs and Buildings: Cultural Developments" }
+      ]
+    },
+    {
+      "id": "part-2",
+      "name": "Themes in Indian History, Part II",
+      "colour": "2E6B5E",
+      "marks": 25,
+      "chapters": [
+        { "id": "ch-05", "number": 5, "title": "Through the Eyes of Travellers" },
+        { "id": "ch-06", "number": 6, "title": "Bhakti–Sufi Traditions" },
+        { "id": "ch-07", "number": 7, "title": "An Imperial Capital: Vijayanagara" },
+        { "id": "ch-08", "number": 8, "title": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire" }
+      ]
+    },
+    {
+      "id": "part-3",
+      "name": "Themes in Indian History, Part III",
+      "colour": "9C2F2F",
+      "marks": 25,
+      "chapters": [
+        { "id": "ch-09", "number": 9, "title": "Colonialism and the Countryside" },
+        { "id": "ch-10", "number": 10, "title": "Rebels and the Raj: The Revolt of 1857 and its Representations" },
+        { "id": "ch-11", "number": 11, "title": "Mahatma Gandhi and the Nationalist Movement" },
+        { "id": "ch-12", "number": 12, "title": "Framing the Constitution" }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "Kings and Chronicles: The Mughal Courts (Part II; removed in the rationalised syllabus)",
+    "Colonial Cities: Urbanisation, Planning and Architecture (Part III; removed)",
+    "Understanding Partition: Politics, Memories, Experiences (Part III; removed)"
+  ],
+  "content_note": "Books: NCERT Themes in Indian History, Parts I–III (rationalised edition, reprint 2026-27; chapter numbers as in the CBSE 2026-27 syllabus). Board paper 80 marks: Parts I, II and III carry 25 marks each and the map question 5 (the map question tests places from all three parts). Map work: CBSE's list of places is in the syllabus on cbseacademic.nic.in. Pilot (17 Dec 2026): only Ch 10 is written so far.",
+  "links": {
+    "NCERT textbooks": "https://ncert.nic.in/textbook.php",
+    "CBSE curriculum": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "CBSE sample papers": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html"
+  }
+}
