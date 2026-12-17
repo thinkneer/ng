@@ -55,7 +55,20 @@ The term in square brackets for a single sheet, clear window glass (reference) i
 
 Thus SHGF is the heat flux due to solar radiation through the reference glass (SS). The maximum SHGF values for different latitudes, months and orientations have been obtained and are available in the form of Tables in ASHRAE handbooks. For example, Table 33.1 taken from ASHRAE Fundamentals shows the maximum SHGF values in W/m<sup>2</sup> for 32° N latitude for different months and orientations (direction a glass is facing).
 
-*[Table 33.1 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 15, Fenestration](#/hvac/ashrae-companion/ch-15).]*
+| Month | Orientation of the surface |   |   |   |   |   |
+|---|---|---|---|---|---|---|
+|   | N/shade | NE/NW | E/W | SE/SW | S | Horizontal |
+| December | 69 | 69 | 510 | 775 | 795 | 500 |
+| Jan, Nov | 75 | 90 | 550 | 785 | 775 | 555 |
+| Feb, Oct | 85 | 205 | 645 | 780 | 700 | 685 |
+| Mar, Sept | 100 | 330 | 695 | 700 | 545 | 780 |
+| April, Aug | 115 | 450 | 700 | 580 | 355 | 845 |
+| May, July | 120 | 530 | 685 | 480 | 230 | 865 |
+| June | 140 | 555 | 675 | 440 | 190 | 870 |
+
+*Table 33.1: Maximum SHGF factor for sunlit glass located at 32°N (W/m<sup>2</sup>)*
+
+*Our own notes on this topic: [Fundamentals Ch 15, Fenestration](#/hvac/ashrae-companion/ch-15).*
 
 The first column in the table gives the maximum SHGF values of a north facing glass or a glass shaded from solar radiation and oriented in any direction. Again it can be observed that, a glass facing south is desirable from cooling and heating loads points of view as it allows maximum heat transfer in winter (reduces required heating capacity) and minimum heat transfer in summer (reduces required cooling capacity). Similar tables are available for other latitudes also in ASHRAE Handbooks.
 
@@ -65,7 +78,20 @@ For fenestrations other than the reference SS glass, a Shading Coefficient (SC) 
 
 The shading coefficient depends upon the type of the glass and the type of internal shading devices. Typical values of SC for different types of glass with different types of internal shading devices have been measured and are tabulated in ASHRAE Handbooks. Table 33.2 taken from ASHRAE Fundamentals shows typical values of shading coefficients.
 
-*[Table 33.2 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 15, Fenestration](#/hvac/ashrae-companion/ch-15).]*
+|   | Shading Coefficient, SC |   |   |   |   |   |
+|---|---|---|---|---|---|---|
+| Type of glass | Thickness mm | No internal shading | Venetian blinds |   | Roller shades |   |
+|   |   |   | Medium | Light | Dark | Light |
+| Single glass Regular | 3 | 1.00 | 0.64 | 0.55 | 0.59 | 0.25 |
+| Single glass Plate | 6-12 | 0.95 | 0.64 | 0.55 | 0.59 | 0.25 |
+| Single glass Heat absorbing | 6 | 0.70 | 0.57 | 0.53 | 0.40 | 0.30 |
+| Double glass Regular | 3 | 0.90 | 0.57 | 0.51 | 0.60 | 0.25 |
+| Double glass Plate | 6 | 0.83 | 0.57 | 0.51 | 0.60 | 0.25 |
+| Double glass Reflective | 6 | 0.2-0.4 | 0.2-0.33 | - | - | - |
+
+*Table 33.2: Shading coefficients for different types of glass and internal shading*
+
+*Our own notes on this topic: [Fundamentals Ch 15, Fenestration](#/hvac/ashrae-companion/ch-15).*
 
 It can be inferred from the above table that the heat transferred through the glass due to solar radiation can be reduced considerably using suitable internal shadings, however, this will also reduce the amount of sunlight entering into the interior space. Values of SC for different types of curtains have also been evaluated and are available in ASHRAE handbooks. Thus from the type of the sunlit glass, its location and orientation and the type of internal shading one can calculate the maximum heat transfer rate due to solar radiation.
 
@@ -125,7 +151,18 @@ c) Pressurizing the escape routes in the event of fire
 
 Ventilation is one of the major contributors to total cooling and heating load on the system. From energy conservation point of view, it is important select the ventilation requirements suitably. The amount of air required for ventilation purposes depends on several factors such as: application, activity level, extent of cigarette smoking, presence of combustion sources etc. After several studies stretched over several years, standards for minimum ventilation requirements have been formulated. For example, ASHRAE standard 62-1989 provides a guideline for minimum ventilation requirements. Table 33.3 provides typical outdoor (OD) air requirement for the purpose of ventilation:
 
-*[Table 33.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 16, Ventilation and Infiltration](#/hvac/ashrae-companion/ch-16).]*
+| Function | Occupancy per 100 m<sup>2</sup> floor area | OD air requirement per person (L/s) |   |
+|---|---|---|---|
+|   |   | Smoking | Non-smoking |
+| Offices | 7 | 10 | 2.5 |
+| Operation theatres | 20 | - | 15 |
+| Lobbies | 30 | 7.5 | 2.5 |
+| Class rooms | 50 | - | 8.0 |
+| Meeting places | 60 | 17.5 | 3.5 |
+
+*Table 33.3: Typical outdoor air requirements for ventilation*
+
+*Our own notes on this topic: [Fundamentals Ch 16, Ventilation and Infiltration](#/hvac/ashrae-companion/ch-16).*
 
 It can be observed from the above table that the ventilation requirement increases with the occupancy. It can also be seen that the required amount of OD air increases significantly if smoking is permitted in the conditioned space.
 

@@ -361,11 +361,44 @@ iii. Inside temperature, T<sub>i</sub>
 
 Tables of ETD and CLTD have been prepared for fixed values of inside and outside temperatures, for different latitudes, orientations and different types of walls and roofs. For example, a typical CLTD table for a roof without suspended ceiling prepared and presented by ASHRAE is shown in Table 34.4:
 
-*[Table 34.4 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).]*
+| Roof type | Mass per unit area,kg/m<sup>2</sup> | Heat capacity, kJ/m<sup>2</sup>.K | Solar Time, h |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|   |   |   | 07 | 08 | 09 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| 3 | 90 | 90 | -2 | 1 | 5 | 11 | 18 | 25 | 31 | 36 | 39 | 40 | 40 | 37 | 32 | 25 |
+| 4 | 150 | 120 | 1 | 0 | 2 | 4 | 8 | 13 | 18 | 24 | 29 | 33 | 35 | 36 | 35 | 32 |
+| 5 | 250 | 230 | 4 | 4 | 6 | 8 | 11 | 15 | 18 | 22 | 25 | 28 | 29 | 30 | 29 | 27 |
+| 6 | 365 | 330 | 9 | 8 | 7 | 8 | 8 | 10 | 12 | 15 | 18 | 20 | 22 | 24 | 25 | 26 |
+
+*Table 34.4: CLTD values (in K) for flat roofs without suspended ceilings (ASHRAE Handbook)*
+
+Roof types: Type 3: 100 mm thick, lightweight concrete; Type 4: 150 mm thick, lightweight concrete; Type 5: 100 mm thick, heavyweight concrete; Type 6: Roof terrace systems.
+
+*Our own notes on this topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).*
 
 For vertical walls in addition to the other parameters, the orientation of the wall affects the incident solar radiation and hence the CLTD values. For example, Table 34.5 shows the CLTD values for a D-Type (100-mm face brick with 200-mm concrete block and interior finish or 100-mm face brick and 100-mm concrete brick with interior finish) wall with solar time for different orientations:
 
-*[Table 34.5 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).]*
+| Solar Time,h | Orientation |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|
+|   | N | NE | E | SE | S | SW | W | NW |
+| 7 | 3 | 4 | 5 | 5 | 4 | 6 | 7 | 6 |
+| 8 | 3 | 4 | 5 | 5 | 4 | 5 | 6 | 5 |
+| 9 | 3 | 6 | 7 | 5 | 3 | 5 | 5 | 4 |
+| 10 | 3 | 8 | 10 | 7 | 3 | 4 | 5 | 4 |
+| 11 | 4 | 10 | 13 | 10 | 4 | 4 | 5 | 4 |
+| 12 | 4 | 11 | 15 | 12 | 5 | 5 | 5 | 4 |
+| 13 | 5 | 12 | 17 | 14 | 7 | 6 | 6 | 5 |
+| 14 | 6 | 13 | 18 | 16 | 9 | 7 | 6 | 6 |
+| 15 | 6 | 13 | 18 | 17 | 11 | 9 | 8 | 7 |
+| 16 | 7 | 13 | 18 | 18 | 13 | 12 | 10 | 8 |
+| 17 | 8 | 14 | 18 | 18 | 15 | 15 | 13 | 10 |
+| 18 | 9 | 14 | 18 | 18 | 16 | 18 | 17 | 12 |
+| 19 | 10 | 14 | 17 | 17 | 16 | 20 | 20 | 15 |
+| 20 | 11 | 13 | 17 | 17 | 16 | 21 | 22 | 17 |
+| CLTD<sub>max</sub> | 11 | 14 | 18 | 18 | 16 | 21 | 23 | 18 |
+
+*Table 34.5: CLTD values (in K) for D-type walls (ASHRAE Handbook)*
+
+*Our own notes on this topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).*
 
 The above tables are valid for the following conditions:
 

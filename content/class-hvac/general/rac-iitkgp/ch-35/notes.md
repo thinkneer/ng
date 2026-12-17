@@ -103,7 +103,26 @@ where A<sub>unshaded</sub> is the area exposed to solar radiation, SHGF<sub>max<
 
 The Cooling Load Factor (CLF) accounts for the fact that all the radiant energy that enters the conditioned space at a particular time does not become a part of the cooling load<sup>1</sup> instantly. As solar radiation enters the conditioned space, only a negligible portion of it is absorbed by the air particles in the conditioned space instantaneously leading to a minute change in its temperature. Most of the radiation is first absorbed by the internal surfaces, which include ceiling, floor, internal walls, furniture etc. Due to the large but finite thermal capacity of the roof, floor, walls etc., their temperature increases slowly due to absorption of solar radiation. As the surface temperature increases, heat transfer takes place between these surfaces and the air in the conditioned space. Depending upon the thermal capacity of the wall and the outside temperature, some of the absorbed energy due to solar radiation may be conducted to the outer surface and may be lost to the outdoors. Only that fraction of the solar radiation that is transferred to the air in the conditioned space becomes a load on the building, the heat transferred to the outside is not a part of the cooling load. Thus it can be seen that the radiation heat transfer introduces a time lag and also a decrement factor depending upon the dynamic characteristics of the surfaces. Due to the time lag, the effect of radiation will be felt even when the source of radiation, in this case the sun is removed. The CLF values for various surfaces have been calculated as functions of solar time and orientation and are available in the form of tables in ASHRAE Handbooks. Table 35.2 gives typical CLF values for glass with interior shading.
 
-*[Table 35.2 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).]*
+| Solar Time, h | Direction the sunlit window is facing |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|
+|   | N | NE | E | SE | S | SW | W | NW | Horiz. |
+| 6 | 0.73 | 0.56 | 0.47 | 0.30 | 0.09 | 0.07 | 0.06 | 0.07 | 0.12 |
+| 7 | 0.66 | 0.76 | 0.72 | 0.57 | 0.16 | 0.11 | 0.09 | 0.11 | 0.27 |
+| 8 | 0.65 | 0.74 | 0.80 | 0.74 | 0.23 | 0.14 | 0.11 | 0.14 | 0.44 |
+| 9 | 0.73 | 0.58 | 0.76 | 0.81 | 0.38 | 0.16 | 0.13 | 0.17 | 0.59 |
+| 10 | 0.80 | 0.37 | 0.62 | 0.79 | 0.58 | 0.19 | 0.15 | 0.19 | 0.72 |
+| 11 | 0.86 | 0.29 | 0.41 | 0.68 | 0.75 | 0.22 | 0.16 | 0.20 | 0.81 |
+| 12 | 0.89 | 0.27 | 0.27 | 0.49 | 0.83 | 0.38 | 0.17 | 0.21 | 0.85 |
+| 13 | 0.89 | 0.26 | 0.26 | 0.33 | 0.80 | 0.59 | 0.31 | 0.22 | 0.85 |
+| 14 | 0.86 | 0.24 | 0.24 | 0.28 | 0.68 | 0.75 | 0.53 | 0.30 | 0.81 |
+| 15 | 0.82 | 0.22 | 0.22 | 0.25 | 0.50 | 0.83 | 0.72 | 0.52 | 0.71 |
+| 16 | 0.75 | 0.20 | 0.20 | 0.22 | 0.35 | 0.81 | 0.82 | 0.73 | 0.58 |
+| 17 | 0.78 | 0.16 | 0.16 | 0.18 | 0.27 | 0.69 | 0.81 | 0.82 | 0.42 |
+| 18 | 0.91 | 0.12 | 0.12 | 0.13 | 0.19 | 0.45 | 0.61 | 0.69 | 0.25 |
+
+*Table 35.2: Cooling Load Factor (CLF) for glass with interior shading and located in north latitudes (ASHRAE)*
+
+*Our own notes on this topic: [Fundamentals Ch 18, Nonresidential Cooling and Heating Load Calculations](#/hvac/ashrae-companion/ch-18).*
 
 c) Heat transfer due to infiltration: Heat transfer due to infiltration consists of both sensible as well as latent components. The sensible heat transfer rate due to infiltration is given by:
 
