@@ -6,6 +6,27 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 
 **Class by class (Niyaz, 10 Dec 2026, evening):** finish all of Class 9, then Class 10, then Class 11, then Class 12. No more alternating. The point is to learn on the way: every run reads `status/ncert-lessons.md` first and leaves notes for the next run, so the notes get better as the queue climbs from Class 9 to Class 12.
 
+## Priority 0: Class 12 English Elective, Kaleidoscope (Niyaz, 17 Dec 2026)
+
+_Niyaz, 17 Dec 2026 (decision card in the thread "Build I Sell My Dreams English Elective chapter"): the rest of Kaleidoscope comes **before every other lane**, one item per run. Subject `english-elective` (Class 12 Science) is set up; follow `status/class-12/english-elective.md` and story-01 as the worked example (notes only for texts in copyright; extracts described, not quoted; 2 marks = vsa2 30–40 words, 3 marks = sa3 40–50 words, 5 marks = la5 120–150 words, extracts = 6-mark case). PDFs: ncert.nic.in lekl1NN (lekl1ps = prelims)._
+
+- [ ] about-kaleidoscope (book-name page)
+- [ ] story-02 Eveline (James Joyce; died 1941, so check §4f for a full text)
+- [ ] story-03 A Wedding in Brownsville (Isaac Bashevis Singer)
+- [ ] poem-01 A Lecture Upon the Shadow (John Donne)
+- [ ] poem-02 Poems by Milton
+- [ ] poem-03 Poems by Blake
+- [ ] poem-04 Kubla Khan (Coleridge)
+- [ ] poem-05 Trees (Emily Dickinson)
+- [ ] poem-06 The Wild Swans at Coole (W.B. Yeats)
+- [ ] poem-07 Time and Time Again (A.K. Ramanujan)
+- [ ] prose-01 Freedom (G.B. Shaw)
+- [ ] prose-02 The Mark on the Wall (Virginia Woolf)
+- [ ] prose-03 Film-making (Ingmar Bergman)
+- [ ] prose-04 Why the Novel Matters (D.H. Lawrence)
+- [ ] prose-05 The Argumentative Indian (Amartya Sen)
+- [ ] drama-01 Chandalika (Rabindranath Tagore)
+
 ## Priority first: Class 12 question banks (Niyaz, 13 Dec 2026)
 Boards are close (Physics 16 Feb, Chemistry 27 Feb) and the Class 12 banks are thin (13 Dec: Physics about 12 questions a chapter, Chemistry about 16; bank-check gives Physics 3 fresh papers and Chemistry 2, target 4). **Until this list is empty, every run takes its first unticked item before any class lane.**
 - Each item: one chapter. Bring `questions.json` to **about 25 questions** as a ladder (warm-up → board level → harder), every type the pattern uses, new questions added **at the end** (ids never change), each with a hint, an answer-script model answer (CLAUDE.md §5) and a scheme that adds up; check every number by computation. Fix any old question in that chapter that lacks a hint or script-style answer. No other files need touching unless a question exposes a gap in the notes.
@@ -101,7 +122,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Next lane:** Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
+**Next lane:** Priority 0 (Kaleidoscope, Niyaz 17 Dec 2026: before everything else), then Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
 
