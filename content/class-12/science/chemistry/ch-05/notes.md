@@ -1,6 +1,6 @@
 # Ch 5 · Coordination Compounds
 
-Haemoglobin carries oxygen with an iron atom held in a ring of nitrogen atoms. Chlorophyll does its work around magnesium, vitamin B$_{12}$ around cobalt. The blue of copper sulphate solution, the deep blue made when ammonia is added to it, and the anticancer drug cis-platin all belong to the same family: a central metal surrounded by a fixed number of attached ions or molecules. This chapter gives the vocabulary, the naming rules, the ways they form isomers, and two theories of the bonding that explain their shapes, magnetism and colour.
+[[Haemoglobin|haemoglobin]] carries oxygen with an iron atom held in a ring of nitrogen atoms. Chlorophyll does its work around magnesium, vitamin B$_{12}$ around cobalt. The blue of copper sulphate solution, the deep blue made when ammonia is added to it, and the anticancer drug cis-platin all belong to the same family: a central metal surrounded by a fixed number of attached ions or molecules. This chapter gives the vocabulary, the naming rules, the ways they form [[isomers|isomer]], and two theories of the bonding that explain their shapes, magnetism and colour.
 
 *Read alongside NCERT Chemistry Part I, Unit 5 (in your textbook, or [ncert.nic.in/textbook/pdf/lech105.pdf](https://ncert.nic.in/textbook/pdf/lech105.pdf)). Each section below names the NCERT section, tables, figures and questions it explains.*
 
@@ -16,7 +16,7 @@ Haemoglobin carries oxygen with an iron atom held in a ring of nitrogen atoms. C
 
 In the 1890s chemists were puzzled by a set of compounds of cobalt(III) chloride with ammonia. Their formulas, $\ce{CoCl3.6NH3}$, $\ce{CoCl3.5NH3}$ and $\ce{CoCl3.4NH3}$, looked alike, but they had different colours and behaved differently. With excess silver nitrate, one mole of the first gave three moles of silver chloride, the second gave two, and the third only one. Evidently not all the chloride was the same. Two of them, a green and a violet form of $\ce{CoCl3.4NH3}$, even shared one formula: an early sign of isomerism. Conductivity told the same story: their solutions behaved as 1:3, 1:2 and 1:1 electrolytes, that is four, three and two ions per formula unit.
 
-Alfred Werner explained this by proposing that a metal has two kinds of valency. The **primary valency** is the ordinary, ionisable one. It equals the oxidation state and is satisfied by negative ions. The **secondary valency** is non-ionisable. It is satisfied by neutral molecules or negative ions bound directly to the metal, its number is fixed for a given metal (we now call it the coordination number), and these groups point in definite directions in space, giving the compound its shape. In today's language the primary valency is an ionic bond and the secondary valency a covalent (coordinate) bond.
+Alfred Werner explained this by proposing that a metal has two kinds of valency. The **primary valency** is the ordinary, ionisable one. It equals the [[oxidation state|oxidation-state]] and is satisfied by negative ions. The **secondary valency** is non-ionisable. It is satisfied by neutral molecules or negative ions bound directly to the metal, its number is fixed for a given metal (we now call it the [[coordination number|coordination-number]]), and these groups point in definite directions in space, giving the compound its shape. In today's language the primary valency is an ionic bond and the secondary valency a covalent (coordinate) bond.
 
 For cobalt(III) the secondary valency is six. So the three compounds are $\ce{[Co(NH3)6]Cl3}$, $\ce{[CoCl(NH3)5]Cl2}$ and $\ce{[CoCl2(NH3)4]Cl}$. Whatever is inside the square bracket is held firmly and does not ionise; only the chloride outside is free to be precipitated.
 
@@ -89,11 +89,11 @@ step: Ions $=1$ complex ion $+\,{{a}}$ chloride $=$ **{{a+1}}**
 
 *NCERT 5.2 · Fig. 5.1*
 
-A handful of terms describe every coordination compound. Take $\ce{K4[Fe(CN)6]}$ as the running example.
+A handful of terms describe every [[coordination compound|coordination-compound]]. Take $\ce{K4[Fe(CN)6]}$ as the running example.
 
-The **coordination entity** is the central metal with everything attached to it: $\ce{[Fe(CN)6]^4-}$. The **central atom or ion** ($\ce{Fe^2+}$) accepts electron pairs, so it is a Lewis acid. The **ligands** ($\ce{CN-}$) are the ions or molecules that donate those pairs. Everything in the square bracket is the **coordination sphere**; the ions outside ($\ce{K+}$) are **counter ions**.
+The **coordination entity** is the central metal with everything attached to it: $\ce{[Fe(CN)6]^4-}$. The **central atom or ion** ($\ce{Fe^2+}$) accepts electron pairs, so it is a [[Lewis acid|lewis-acid]]. The **[[ligands|ligand]]** ($\ce{CN-}$) are the ions or molecules that donate those pairs. Everything in the square bracket is the **coordination sphere**; the ions outside ($\ce{K+}$) are **counter ions**.
 
-Ligands are classified by how many donor atoms they use, their **denticity**. A **unidentate** ligand binds through one atom: $\ce{Cl-}$, $\ce{H2O}$, $\ce{NH3}$. A **didentate** ligand binds through two: ethane-1,2-diamine (en, $\ce{H2NCH2CH2NH2}$) uses both nitrogens, and oxalate ($\ce{C2O4^2-}$) two oxygens. EDTA$^{4-}$ is hexadentate. When a ligand grips the metal with two or more donor atoms it forms a ring, and the complex is called a **chelate**; chelates are more stable than similar complexes of unidentate ligands. An **ambidentate** ligand has two different possible donor atoms but uses one at a time: $\ce{NO2-}$ can bind through N or through O, and $\ce{SCN-}$ through S or N.
+Ligands are classified by how many donor atoms they use, their **[[denticity]]**. A **unidentate** ligand binds through one atom: $\ce{Cl-}$, $\ce{H2O}$, $\ce{NH3}$. A **didentate** ligand binds through two: ethane-1,2-diamine (en, $\ce{H2NCH2CH2NH2}$) uses both nitrogens, and oxalate ($\ce{C2O4^2-}$) two oxygens. EDTA$^{4-}$ is hexadentate. When a ligand grips the metal with two or more donor atoms it forms a ring, and the complex is called a **[[chelate]]**; chelates are more stable than similar complexes of unidentate ligands. An **[[ambidentate|ambidentate-ligand]]** ligand has two different possible donor atoms but uses one at a time: $\ce{NO2-}$ can bind through N or through O, and $\ce{SCN-}$ through S or N.
 
 The **coordination number** is the number of donor *atoms* bonded directly to the metal. Only σ bonds count: if a ligand also forms π bonds with the metal, as CO does, they add nothing to the coordination number. The **oxidation number** of the metal is the charge it would have if all ligands were removed with their electron pairs. A complex with only one kind of ligand is **homoleptic** ($\ce{[Co(NH3)6]^3+}$); with more than one kind it is **heteroleptic** ($\ce{[Co(NH3)4Cl2]+}$). The shape traced by the donor atoms is the **coordination polyhedron**: octahedral, tetrahedral or square planar.
 
@@ -233,7 +233,7 @@ row: en | [[ethane-1,2-diamine]]
 
 *NCERT 5.4.1–5.4.2 · Figs. 5.2–5.7 · Examples 5.4–5.6 · Intext 5.3*
 
-Coordination compounds show isomerism of two broad kinds. In **stereoisomers** the same atoms are bonded to the same atoms, but the arrangement in space differs; in **structural isomers** the bonds themselves differ. The map below is worth copying into your notebook.
+Coordination compounds show isomerism of two broad kinds. In **[[stereoisomers|stereoisomer]]** the same atoms are bonded to the same atoms, but the arrangement in space differs; in **structural isomers** the bonds themselves differ. The map below is worth copying into your notebook.
 
 ```ng-figure
 id: isomerism-map
@@ -313,7 +313,7 @@ title: Isomers of [CoCl₂(en)₂]⁺
 svg:
 <svg viewBox="0 0 362 200" role="img" aria-label="Geometrical and optical isomers of dichloridobis(ethane-1,2-diamine)cobalt(III) ion" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
 <circle cx="68" cy="96" r="3" fill="currentColor"/><path d="M68,96 L68.0,52.8" stroke-width="1.2"/><path d="M68,96 L68.0,139.2" stroke-width="1.2"/><path d="M68,96 L32.8,96.0" stroke-width="1.2"/><path d="M68,96 L103.2,96.0" stroke-width="1.2"/><path d="M68,96 L50.4,116.8" stroke-width="1.2"/><path d="M68,96 L85.6,76.8" stroke-dasharray="3 2" stroke-width="1"/><path d="M24.0,96.0 Q14.5,117.1 46.0,122.0" class="u" stroke-width="2"/><path d="M112.0,96.0 Q121.7,76.5 90.0,72.0" class="u" stroke-width="2"/><circle cx="180" cy="96" r="3" fill="currentColor"/><path d="M180,96 L180.0,52.8" stroke-width="1.2"/><path d="M180,96 L180.0,139.2" stroke-width="1.2"/><path d="M180,96 L144.8,96.0" stroke-width="1.2"/><path d="M180,96 L215.2,96.0" stroke-width="1.2"/><path d="M180,96 L162.4,116.8" stroke-width="1.2"/><path d="M180,96 L197.6,76.8" stroke-dasharray="3 2" stroke-width="1"/><path d="M136.0,96.0 Q126.5,117.1 158.0,122.0" class="u" stroke-width="2"/><path d="M202.0,72.0 Q204.0,128.7 180.0,150.0" class="u" stroke-width="2"/><circle cx="296" cy="96" r="3" fill="currentColor"/><path d="M296,96 L296.0,52.8" stroke-width="1.2"/><path d="M296,96 L296.0,139.2" stroke-width="1.2"/><path d="M296,96 L260.8,96.0" stroke-width="1.2"/><path d="M296,96 L331.2,96.0" stroke-width="1.2"/><path d="M296,96 L278.4,116.8" stroke-width="1.2"/><path d="M296,96 L313.6,76.8" stroke-dasharray="3 2" stroke-width="1"/><path d="M340.0,96.0 Q349.7,76.5 318.0,72.0" class="u" stroke-width="2"/><path d="M274.0,122.0 Q279.2,157.2 296.0,150.0" class="u" stroke-width="2"/><path d="M238,30 V178" stroke-dasharray="5 4" stroke-width="1"/>
-<g fill="currentColor" stroke="none"><text x="68" y="16" text-anchor="middle" font-size="11">trans</text><text x="68.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="68.0" y="160.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="16.39" y="120.3" text-anchor="middle" font-size="10">en</text><text x="119.8" y="81.17" text-anchor="middle" font-size="10">en</text><text x="62" y="90" text-anchor="end" font-size="9">Co</text><text x="180" y="16" text-anchor="middle" font-size="11">cis (d)</text><text x="180.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="230.0" y="100.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="128.4" y="120.3" text-anchor="middle" font-size="10">en</text><text x="202.8" y="131.1" text-anchor="middle" font-size="10">en</text><text x="174" y="90" text-anchor="end" font-size="9">Co</text><text x="296" y="16" text-anchor="middle" font-size="11">cis (l)</text><text x="296.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="246.0" y="100.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="347.8" y="81.17" text-anchor="middle" font-size="10">en</text><text x="279.7" y="159.3" text-anchor="middle" font-size="10">en</text><text x="290" y="90" text-anchor="end" font-size="9">Co</text><text x="238" y="192" text-anchor="middle" font-size="9">mirror</text></g>
+<g fill="currentColor" stroke="none"><text x="68" y="16" text-anchor="middle" font-size="11">trans</text><text x="68.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="68.0" y="160.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="16.39" y="120.3" text-anchor="middle" font-size="10">en</text><text x="119.8" y="81.17" text-anchor="middle" font-size="10">en</text><text x="62" y="90" text-anchor="end" font-size="11">Co</text><text x="180" y="16" text-anchor="middle" font-size="11">cis (d)</text><text x="180.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="230.0" y="100.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="128.4" y="120.3" text-anchor="middle" font-size="10">en</text><text x="202.8" y="131.1" text-anchor="middle" font-size="10">en</text><text x="174" y="90" text-anchor="end" font-size="11">Co</text><text x="296" y="16" text-anchor="middle" font-size="11">cis (l)</text><text x="296.0" y="40.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="246.0" y="100.0" text-anchor="middle" font-weight="700" style="fill:#E0B400">Cl</text><text x="347.8" y="81.17" text-anchor="middle" font-size="10">en</text><text x="279.7" y="159.3" text-anchor="middle" font-size="10">en</text><text x="290" y="90" text-anchor="end" font-size="11">Co</text><text x="238" y="192" text-anchor="middle" font-size="11">mirror</text></g>
 </svg>
 caption: Trans has a mirror plane, so it is optically inactive; the cis form exists as two non-superimposable mirror images.
 part: 68, 70 | trans: Cl opposite | 180° apart; the molecule has a plane of symmetry, so it is not chiral.
@@ -356,7 +356,20 @@ channel: Khan Academy India - English
 note: Then draw the cis and trans forms of $\ce{[Pt(NH3)2Cl2]}$ and of $\ce{[Co(NH3)4Cl2]+}$ side by side.
 ```
 
-**In one breath:** Geometrical isomers are cis/trans (or fac/mer) arrangements, impossible in tetrahedral complexes; optical isomers are non-superimposable mirror images, common with didentate ligands in octahedral complexes.
+<aside class="side-note"><b>Side note:</b> Geometry decides whether a drug works. cis-Platin, with its two chlorides side by side, binds to two neighbouring bases on one strand of DNA and stops a tumour cell copying it; the trans isomer, with the chlorides opposite, cannot make that bend and has almost no anticancer action.</aside>
+
+```ng-fill
+id: which-stereoisomers
+title: Which stereoisomers can it show?
+cols: Complex | Stereoisomers
+row: $\ce{[Pt(NH3)2Cl2]}$, square planar | [[geometrical (cis and trans); no optical]]
+row: Tetrahedral $\ce{MA2B2}$ | [[none: all four corners are neighbours]]
+row: $\ce{[Co(en)3]^3+}$ | [[optical: two mirror-image forms]]
+row: $\ce{[CoCl2(en)2]+}$ | [[cis and trans; only cis is optically active]]
+row: $\ce{[Co(NH3)3(NO2)3]}$ | [[fac and mer]]
+```
+
+**In one breath:** [[Geometrical isomers|geometrical-isomerism]] are cis/trans (or fac/mer) arrangements, impossible in tetrahedral complexes; [[optical isomers|optical-isomerism]] are non-superimposable mirror images, common with didentate ligands in octahedral complexes.
 
 ## Structural isomerism
 
@@ -366,11 +379,21 @@ Isomers have the same formula but different arrangements. In **structural** isom
 
 **Ionisation isomerism:** a ligand and a counter ion change places. $\ce{[Co(NH3)5(SO4)]Br}$ and $\ce{[Co(NH3)5Br]SO4}$ give different ions in solution, so the first gives a precipitate with silver nitrate and the second with barium chloride.
 
-**Linkage isomerism:** an ambidentate ligand binds through a different atom. $\ce{[Co(NH3)5(NO2)]Cl2}$, bonded through nitrogen, is yellow; $\ce{[Co(NH3)5(ONO)]Cl2}$, bonded through oxygen, is red.
+**[[Linkage isomerism|linkage-isomerism]]:** an ambidentate ligand binds through a different atom. $\ce{[Co(NH3)5(NO2)]Cl2}$, bonded through nitrogen, is yellow; $\ce{[Co(NH3)5(ONO)]Cl2}$, bonded through oxygen, is red.
 
 **Coordination isomerism:** when both cation and anion are complexes, ligands are exchanged between the two metals, as in $\ce{[Co(NH3)6][Cr(CN)6]}$ and $\ce{[Cr(NH3)6][Co(CN)6]}$.
 
 **Solvate (hydrate) isomerism:** water is either a ligand or merely water of crystallisation. $\ce{[Cr(H2O)6]Cl3}$ is violet and $\ce{[CrCl(H2O)5]Cl2.H2O}$ is grey-green.
+
+```ng-fill
+id: name-the-structural-isomerism
+title: Name the type from the pair
+cols: Pair | Type
+row: $\ce{[Co(NH3)5Br]SO4}$ and $\ce{[Co(NH3)5(SO4)]Br}$ | [[ionisation]]
+row: Co–$\ce{NO2}$ and Co–ONO in the same complex | [[linkage]]
+row: $\ce{[Cu(NH3)4][PtCl4]}$ and $\ce{[Pt(NH3)4][CuCl4]}$ | [[coordination]]
+row: $\ce{[Cr(H2O)6]Cl3}$ and $\ce{[CrCl(H2O)5]Cl2.H2O}$ | [[solvate (hydrate)]]
+```
 
 **In one breath:** Structural isomers differ in what is bonded to what: ion in or out of the sphere (ionisation), donor atom (linkage), ligands swapped between two metals (coordination), or water in or out (solvate).
 
@@ -378,7 +401,7 @@ Isomers have the same formula but different arrangements. In **structural** isom
 
 *NCERT 5.5.1–5.5.3 · Table 5.2 · Example 5.7 · Intext 5.5–5.8*
 
-Why are some complexes octahedral and others tetrahedral or square planar, some magnetic and others not? Valence bond theory (VBT) gives the first answer. The metal ion makes available empty orbitals, these **hybridise** to give a set of equivalent orbitals pointing in definite directions, and each one accepts an electron pair from a ligand.
+Why are some complexes octahedral and others tetrahedral or square planar, some magnetic and others not? Valence bond theory (VBT) gives the first answer. The metal ion makes available empty orbitals, these **[[hybridise|hybridisation]]** to give a set of equivalent orbitals pointing in definite directions, and each one accepts an electron pair from a ligand.
 
 :::formula Hybridisation and shape
 Coordination number 4: $sp^3$ → tetrahedral; $dsp^2$ → square planar
@@ -390,9 +413,9 @@ Coordination number 6: $d^2sp^3$ (inner d orbitals) or $sp^3d^2$ (outer d orbita
 
 The key question in any VBT problem is whether the ligands force the metal's d electrons to pair up. Compare two cobalt(III) complexes; $\ce{Co^3+}$ is $3d^6$.
 
-In $\ce{[Co(NH3)6]^3+}$, ammonia makes the six d electrons pair into three orbitals. That frees two 3d orbitals, which hybridise with 4s and three 4p: $d^2sp^3$. The complex is octahedral and, with no unpaired electrons, **diamagnetic**. Because it uses inner (3d) orbitals it is called an **inner-orbital** or **low-spin** complex.
+In $\ce{[Co(NH3)6]^3+}$, ammonia makes the six d electrons pair into three orbitals. That frees two 3d orbitals, which hybridise with 4s and three 4p: $d^2sp^3$. The complex is octahedral and, with no unpaired electrons, **[[diamagnetic|diamagnetism]]**. Because it uses inner (3d) orbitals it is called an **inner-orbital** or **[[low-spin|low-spin-complex]]** complex.
 
-In $\ce{[CoF6]^3-}$, fluoride is a weak ligand and does not force pairing. The 3d electrons stay as they are, with four unpaired, and the ligands must use 4s, 4p and two *outer* 4d orbitals: $sp^3d^2$. The complex is again octahedral but **paramagnetic**: an **outer-orbital** or **high-spin** complex.
+In $\ce{[CoF6]^3-}$, fluoride is a weak ligand and does not force pairing. The 3d electrons stay as they are, with four unpaired, and the ligands must use 4s, 4p and two *outer* 4d orbitals: $sp^3d^2$. The complex is again octahedral but **[[paramagnetic|paramagnetism]]**: an **outer-orbital** or **[[high-spin|high-spin-complex]]** complex.
 
 ```ng-figure
 id: vbt-boxes-co
@@ -516,7 +539,7 @@ prompt: Does a strong-field ligand give an inner- or outer-orbital complex?
 
 Crystal field theory (CFT) tackles what VBT could not, especially strong versus weak ligands and colour. It treats the ligands as point negative charges and asks what they do to the energies of the metal's five d orbitals.
 
-In a free ion the five d orbitals have equal energy. Now bring six ligands in along the x, y and z axes to make an octahedron. Two of the d orbitals, $d_{x^2-y^2}$ and $d_{z^2}$, point straight at the ligands, and electrons in them are repelled strongly, so their energy rises. The other three, $d_{xy}$, $d_{yz}$ and $d_{xz}$, point between the axes and are repelled less. The d level splits in two: an upper pair called $e_g$ and a lower trio called $t_{2g}$. The gap between them is the **crystal field splitting**, $\Delta_o$.
+In a free ion the five d orbitals have equal energy. Now bring six ligands in along the x, y and z axes to make an octahedron. Two of the d orbitals, $d_{x^2-y^2}$ and $d_{z^2}$, point straight at the ligands, and electrons in them are repelled strongly, so their energy rises. The other three, $d_{xy}$, $d_{yz}$ and $d_{xz}$, point between the axes and are repelled less. The d level splits in two: an upper pair called $e_g$ and a lower trio called $t_{2g}$. The gap between them is the **[[crystal field splitting|crystal-field-splitting]]**, $\Delta_o$.
 
 ```ng-figure
 id: crystal-field-splitting
@@ -524,7 +547,7 @@ title: Crystal-field splitting
 svg:
 <svg viewBox="0 0 350 152" role="img" aria-label="Crystal field splitting of d orbitals in octahedral and tetrahedral fields" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
 <path d="M8,100L16,100" stroke-width="2"/><path d="M19,100L27,100" stroke-width="2"/><path d="M30,100L38,100" stroke-width="2"/><path d="M41,100L49,100" stroke-width="2"/><path d="M52,100L60,100" stroke-width="2"/><path d="M100,58L111,58" stroke-width="2"/><path d="M116,58L127,58" stroke-width="2"/><path d="M92,128L103,128" stroke-width="2"/><path d="M108,128L119,128" stroke-width="2"/><path d="M124,128L135,128" stroke-width="2"/><path d="M64,100L98,58" stroke-dasharray="4 3" stroke-width="1"/><path d="M64,100L90,128" stroke-dasharray="4 3" stroke-width="1"/><path d="M92,100L150,100" stroke-dasharray="4 3" stroke-width="1"/><path d="M155,59L155,127" stroke-width="1"/><path d="M152.5,122.7L155,127L157.5,122.7" stroke-width="1"/><path d="M157.5,63.3L155,59L152.5,63.3" stroke-width="1"/><path d="M182,100L190,100" stroke-width="2"/><path d="M193,100L201,100" stroke-width="2"/><path d="M204,100L212,100" stroke-width="2"/><path d="M215,100L223,100" stroke-width="2"/><path d="M226,100L234,100" stroke-width="2"/><path d="M266,84L277,84" stroke-width="2"/><path d="M282,84L293,84" stroke-width="2"/><path d="M298,84L309,84" stroke-width="2"/><path d="M274,124L285,124" stroke-width="2"/><path d="M290,124L301,124" stroke-width="2"/><path d="M238,100L264,84" stroke-dasharray="4 3" stroke-width="1"/><path d="M238,100L272,124" stroke-dasharray="4 3" stroke-width="1"/><path d="M266,100L322,100" stroke-dasharray="4 3" stroke-width="1"/><path d="M327,85L327,123" stroke-width="1"/><path d="M324.5,118.7L327,123L329.5,118.7" stroke-width="1"/><path d="M329.5,89.3L327,85L324.5,89.3" stroke-width="1"/>
-<g fill="currentColor" stroke="none"><text x="85" y="14" text-anchor="middle">Octahedral</text><text x="34" y="116" text-anchor="middle" font-size="9">d orbitals</text><text x="113" y="50" text-anchor="middle">e<tspan dy="3" font-size="8">g</tspan></text><text x="113" y="144" text-anchor="middle">t<tspan dy="3" font-size="8">2g</tspan></text><text x="159" y="97">Δ<tspan dy="3" font-size="8">o</tspan></text><text x="124" y="84" text-anchor="middle" font-size="8">+0.6 Δ<tspan dy="3" font-size="8">o</tspan></text><text x="124" y="117" text-anchor="middle" font-size="8">−0.4 Δ<tspan dy="3" font-size="8">o</tspan></text><text x="255" y="14" text-anchor="middle">Tetrahedral</text><text x="208" y="116" text-anchor="middle" font-size="9">d orbitals</text><text x="287" y="76" text-anchor="middle">t<tspan dy="3" font-size="8">2</tspan></text><text x="287" y="140" text-anchor="middle">e</text><text x="331" y="108">Δ<tspan dy="3" font-size="8">t</tspan></text></g>
+<g fill="currentColor" stroke="none"><text x="85" y="14" text-anchor="middle">Octahedral</text><text x="34" y="116" text-anchor="middle" font-size="11">d orbitals</text><text x="113" y="50" text-anchor="middle">e<tspan dy="3" font-size="10">g</tspan></text><text x="113" y="144" text-anchor="middle">t<tspan dy="3" font-size="10">2g</tspan></text><text x="159" y="97">Δ<tspan dy="3" font-size="10">o</tspan></text><text x="124" y="84" text-anchor="middle" font-size="10">+0.6 Δ<tspan dy="3" font-size="10">o</tspan></text><text x="124" y="117" text-anchor="middle" font-size="10">−0.4 Δ<tspan dy="3" font-size="10">o</tspan></text><text x="255" y="14" text-anchor="middle">Tetrahedral</text><text x="208" y="116" text-anchor="middle" font-size="11">d orbitals</text><text x="287" y="76" text-anchor="middle">t<tspan dy="3" font-size="10">2</tspan></text><text x="287" y="140" text-anchor="middle">e</text><text x="331" y="108">Δ<tspan dy="3" font-size="10">t</tspan></text></g>
 </svg>
 caption: Octahedral field: eg raised by 0.6 Δo, t2g lowered by 0.4 Δo. Tetrahedral field: the order is inverted and the gap is smaller, Δt = 4/9 Δo.
 part: 34, 86 | Free-ion d orbitals | All five have the same energy before the ligands approach.
@@ -535,7 +558,7 @@ part: 287, 94 | $t_2$ (tetrahedral) | The order is inverted in a tetrahedral fie
 part: 327, 104 | $\Delta_t$ | Smaller: $\Delta_t=\tfrac49\Delta_o$, so tetrahedral complexes are high spin.
 ```
 
-How big $\Delta_o$ is depends on the ligand. Arranging ligands in order of the splitting they cause gives the **spectrochemical series**.
+How big $\Delta_o$ is depends on the ligand. Arranging ligands in order of the splitting they cause gives the **[[spectrochemical series|spectrochemical-series]]**.
 
 :::formula Spectrochemical series
 $\ce{I-}$ < $\ce{Br-}$ < $\ce{SCN-}$ < $\ce{Cl-}$ < $\ce{S^2-}$ < $\ce{F-}$ < $\ce{OH-}$ < $\ce{C2O4^2-}$ < $\ce{H2O}$ < $\ce{NCS-}$ < edta$^{4-}$ < $\ce{NH3}$ < en < $\ce{CN-}$ < CO
@@ -682,7 +705,7 @@ lines: 2
 
 Carbon monoxide forms compounds with metals in which the metal has an oxidation state of zero: $\ce{[Ni(CO)4]}$ is tetrahedral, $\ce{[Fe(CO)5]}$ trigonal bipyramidal and $\ce{[Cr(CO)6]}$ octahedral. Some have metal–metal bonds: in $\ce{[Mn2(CO)10]}$ two square pyramidal $\ce{Mn(CO)5}$ units are joined by an Mn–Mn bond, and $\ce{[Co2(CO)8]}$ has a Co–Co bond bridged by two CO groups.
 
-The bonding has two parts that reinforce each other. Carbon donates its lone pair into an empty metal orbital, forming a σ bond. At the same time the metal donates electrons from a filled d orbital back into an empty antibonding π* orbital of CO, forming a π bond. The σ donation makes the metal richer in electrons and so better at giving them back; the back-donation makes CO a better σ donor. This mutual strengthening is called **synergic bonding**. It makes the metal–carbon bond stronger than a single bond, and slightly weakens the C–O bond.
+The bonding has two parts that reinforce each other. Carbon donates its lone pair into an empty metal orbital, forming a σ bond. At the same time the metal donates electrons from a filled d orbital back into an empty antibonding π* orbital of CO, forming a π bond. The σ donation makes the metal richer in electrons and so better at giving them back; the back-donation makes CO a better σ donor. This mutual strengthening is called **[[synergic bonding|synergic-bonding]]**. It makes the metal–carbon bond stronger than a single bond, and slightly weakens the C–O bond.
 
 ```ng-figure
 id: carbonyl-shapes
@@ -719,7 +742,21 @@ svg: ref: notes#synergic-bonding
 time: 2
 ```
 
-**In one breath:** In carbonyls the metal is in the zero state; CO gives a σ pair to the metal and takes π electron density back, and the two effects strengthen each other (synergic bonding).
+<aside class="side-note"><b>Side note:</b> Carbon monoxide is poisonous for the same reason it makes good carbonyls: it is an excellent σ donor and π acceptor to iron(II). It binds to the iron of haemoglobin roughly 200 times more strongly than oxygen does, so even a small fraction of CO in the air takes over the oxygen sites; treatment is pure or high-pressure oxygen to push it off.</aside>
+
+```ng-fill
+id: carbonyl-facts
+title: Carbonyls at a glance
+cols: Question | Answer
+row: Oxidation state of Ni in $\ce{[Ni(CO)4]}$ | [[0]]
+row: Shape of $\ce{[Fe(CO)5]}$ | [[trigonal bipyramidal]]
+row: Shape of $\ce{[Cr(CO)6]}$ | [[octahedral]]
+row: The σ bond: who donates? | [[C of CO into an empty metal orbital]]
+row: The π bond: who donates? | [[filled metal d into empty π* of CO]]
+row: Effect on the C–O bond | [[slightly weaker and longer]]
+```
+
+**In one breath:** In [[carbonyls|metal-carbonyl]] the metal is in the zero state; CO gives a σ pair to the metal and takes π electron density back, and the two effects strengthen each other (synergic bonding).
 
 ## Why coordination compounds matter
 
@@ -741,4 +778,17 @@ step: Gold ore is treated with cyanide in air and water: $\ce{4Au + 8CN- + 2H2O 
 step: Zinc displaces gold from the soluble complex: $\ce{2[Au(CN)2]- + Zn}$ $\ce{-> [Zn(CN)4]^2- + 2Au}$.
 ```
 
-**In one breath:** Complexes are used to detect and estimate metals, extract and purify them, run biology (Mg, Fe, Co), catalyse reactions and treat disease.
+```ng-fill
+id: which-complex-does-the-job
+title: Which complex or reagent does the job?
+cols: Job | Complex or reagent
+row: Estimate the hardness of water | [[titration with Na₂EDTA]]
+row: Test for nickel(II): red precipitate | [[dimethylglyoxime]]
+row: Extract gold from its ore | [[cyanide: the dicyanidoaurate(I) ion]]
+row: Purify nickel (Mond process) | [[tetracarbonylnickel(0)]]
+row: Treat lead poisoning | [[EDTA, a chelate]]
+row: Remove excess copper from the body | [[D-penicillamine]]
+row: Stop tumour cells dividing | [[cis-platin]]
+```
+
+**In one breath:** Complexes are used to detect and estimate metals, extract and purify them, run biology (Mg, Fe, Co), [[catalyse|catalyst]] reactions and treat disease.

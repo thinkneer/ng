@@ -144,6 +144,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 89 (chemistry ch-05 + ch-06 latest rules): organic and coordination sections are mostly reagent → product or structure → name, so a 2-column ng-fill (pair → isomer type, reagent → product, case → SN1/SN2) is the natural quick check; one ng-explain for the "why" section and one numerical where a hazard has a mole ratio (chloroform → phosgene).
+- Hidden fill cells must avoid square brackets (they clash with `[[…]]`): write complex names ("dicyanidoaurate(I) ion", "tetracarbonylnickel(0)") instead of formulas in brackets; formulas in the visible cell inside `$\ce{…}$` are fine.
+- Organic chemistry needs its own vocabulary at first contact: 37 new entries for one pair (nucleophile, leaving group, carbocation, enantiomer …); ch-07 to ch-10 can now reuse most of them, so expect ~10 new each.
+- Health links for organic/coordination: cisplatin geometry, CO binding haem iron (~200×), enantiomer-selective drugs (ibuprofen), thyroxine as a natural aryl iodide, fluorinated ether anaesthetics.
+- Old card drawings with font-size 8–9 labels WARN at card scale: raise them to 10–11 inside the notes figure (the card reuses it by ref).
 - 17 Dec, run 88 (chemistry ch-03 + ch-04 latest rules): inorganic "property" sections (metallic bonding, size and IE, complexes, uses) take a 2-column property → reason ng-fill; every cell is the one-line reason examiners want, so the check doubles as revision.
 - Physical-chemistry sections that only describe (pseudo first order, collision theory) still take a number: k from k′ with [H₂O] = 55.5 mol L⁻¹ makes the excess visible; collision theory takes an ng-explain with an `answer:` naming Z, e^(−Ea/RT) and P.
 - Silent health depth found a home in every chemistry section: alcohol is the textbook zero-order case in the body, drug half-lives the first-order one, Gd³⁺ 4f⁷ in MRI the paramagnetism one.

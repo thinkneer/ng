@@ -1,17 +1,17 @@
 # Ch 6 · Haloalkanes and Haloarenes
 
-Replace a hydrogen atom of a hydrocarbon with a halogen and you get one of the most useful families in organic chemistry. Haloalkanes are the starting point for making alcohols, ethers, amines, nitriles and longer carbon chains, because the halogen can be swapped for almost anything. This chapter is the first of five organic chapters, and it introduces ideas you will use in all of them: nucleophiles, leaving groups, carbocations and mechanisms. Learn *why* each reaction goes the way it does here and the later chapters become much lighter.
+Replace a hydrogen atom of a hydrocarbon with a halogen and you get one of the most useful families in organic chemistry. Haloalkanes are the starting point for making alcohols, ethers, amines, nitriles and longer carbon chains, because the halogen can be swapped for almost anything. This chapter is the first of five organic chapters, and it introduces ideas you will use in all of them: [[nucleophiles|nucleophile]], leaving groups, carbocations and mechanisms. Learn *why* each reaction goes the way it does here and the later chapters become much lighter.
 
 :::tip You need from earlier
 - **IUPAC naming of organic compounds** (Class 11, Organic Chemistry: Some Basic Principles).
 - **Inductive effect, carbocations and nucleophiles/electrophiles** (Class 11, Organic Chemistry).
-- **Optical isomerism and chirality basics** (Class 11, Organic Chemistry).
-- **Benzene and electrophilic substitution** (Class 11, Hydrocarbons).
+- **Optical isomerism and [[chirality]] basics** (Class 11, Organic Chemistry).
+- **Benzene and [[electrophilic substitution|electrophile]]** (Class 11, Hydrocarbons).
 :::
 
 ## Kinds of halides and the C–X bond
 
-In a **haloalkane** (alkyl halide, R–X) the halogen is attached to an sp$^3$ carbon of an alkyl group. In a **haloarene** (aryl halide, Ar–X) it is attached directly to an sp$^2$ carbon of a benzene ring. That one difference, sp$^3$ against sp$^2$, controls most of the chemistry.
+In a **[[haloalkane]]** (alkyl halide, R–X) the halogen is attached to an sp$^3$ carbon of an alkyl group. In a **[[haloarene]]** (aryl halide, Ar–X) it is attached directly to an sp$^2$ carbon of a benzene ring. That one difference, sp$^3$ against sp$^2$, controls most of the chemistry.
 
 Haloalkanes are classed as primary (1°), secondary (2°) or tertiary (3°) by the number of carbons attached to the carbon bearing the halogen. Four special positions have names you must recognise:
 
@@ -20,13 +20,33 @@ Haloalkanes are classed as primary (1°), secondary (2°) or tertiary (3°) by t
 - **Vinylic:** halogen directly on a C=C carbon, as in $\ce{CH2=CHCl}$.
 - **Aryl:** halogen directly on the ring.
 
-Halogens are more electronegative than carbon, so the C–X bond is polar, with a partial positive charge on carbon. That positive carbon is what electron-rich reagents attack. Down the group the halogen atom gets bigger, so the bond gets longer and weaker: C–F is the shortest and strongest, C–I the longest and weakest.
+Halogens are more [[electronegative|electronegativity]] than carbon, so the C–X bond is polar, with a partial positive charge on carbon. That positive carbon is what electron-rich reagents attack. Down the group the halogen atom gets bigger, so the bond gets longer and weaker: C–F is the shortest and strongest, C–I the longest and weakest.
+
+```ng-video
+id: watch-classify-halides
+title: Classification of haloalkanes & haloarenes| Haloalkanes | Grade 12| Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=8TDpSbpAnrg
+channel: Khan Academy India - English
+note: Then draw one allylic, one benzylic, one vinylic and one aryl chloride on paper and circle the carbon that carries the chlorine.
+```
+
+```ng-fill
+id: classify-the-halide
+title: Classify the halide
+cols: Compound | Class
+row: $\ce{CH2=CH-CH2Cl}$ | [[allylic]]
+row: $\ce{C6H5CH2Cl}$ | [[benzylic]]
+row: $\ce{CH2=CHCl}$ | [[vinylic]]
+row: $\ce{(CH3)3CCl}$ | [[tertiary (3°) haloalkane]]
+row: $\ce{C6H5Cl}$ | [[aryl halide (haloarene)]]
+row: Strongest C–X bond | [[C–F: shortest]]
+```
 
 **In one breath:** Haloalkanes have halogen on sp$^3$ carbon, haloarenes on sp$^2$ ring carbon; the C–X bond is polar with δ+ on carbon, and it weakens from C–F to C–I.
 
 ## Making haloalkanes
 
-**From alcohols.** This is the most convenient route: replace –OH by –X. Hydrogen halides do it, with primary and secondary alcohols needing anhydrous zinc chloride as catalyst for HCl. Phosphorus halides and thionyl chloride work too.
+**From alcohols.** This is the most convenient route: replace –OH by –X. Hydrogen halides do it, with primary and secondary alcohols needing anhydrous zinc chloride as [[catalyst]] for HCl. Phosphorus halides and thionyl chloride work too.
 
 :::formula Haloalkanes from alcohols
 $\ce{R-OH + HX -> R-X + H2O}$ (with HCl: anhydrous $\ce{ZnCl2}$ for 1° and 2° alcohols)
@@ -38,7 +58,7 @@ $\begin{gathered}\ce{R-OH + SOCl2}\\ \ce{-> R-Cl + SO2 + HCl}\end{gathered}$
 
 Thionyl chloride is the preferred reagent, and the reason is practical: both by-products, $\ce{SO2}$ and HCl, are gases that escape, leaving pure chloroalkane behind.
 
-**From alkenes.** An alkene adds HX across the double bond. With an unsymmetrical alkene the hydrogen goes to the carbon that already has more hydrogens (**Markovnikov's rule**), so propene and HBr give mainly 2-bromopropane. If a peroxide is present, HBr adds the other way round and gives 1-bromopropane.
+**From alkenes.** An alkene adds HX across the double bond. With an unsymmetrical alkene the hydrogen goes to the carbon that already has more hydrogens (**[[Markovnikov's rule|markovnikov-rule]]**), so propene and HBr give mainly 2-bromopropane. If a peroxide is present, HBr adds the other way round and gives 1-bromopropane.
 
 :::tip
 The peroxide effect works only with HBr. HCl and HI always follow Markovnikov's rule.
@@ -54,13 +74,32 @@ The peroxide effect works only with HBr. HCl and HI always follow Markovnikov's 
 
 Why dry acetone in the Finkelstein reaction? Sodium iodide dissolves in acetone but sodium chloride and bromide do not. They precipitate, and by Le Chatelier's principle that pulls the reaction forward.
 
+```ng-video
+id: watch-halogen-exchange
+title: Halogen exchange method | Haloalkanes and haloarenes | Grade 12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=DgdG3nxZUG4
+channel: Khan Academy India - English
+note: Then write the Finkelstein and Swarts equations from memory and, beside the first, one line on why the acetone must be dry.
+```
+
+```ng-fill
+id: haloalkane-from-what
+title: Reagents in, product out
+cols: Starting material + reagent | Main product
+row: Propene + HBr | [[2-bromopropane (Markovnikov)]]
+row: Propene + HBr, with peroxide | [[1-bromopropane]]
+row: Ethanol + $\ce{SOCl2}$ | [[chloroethane; SO₂ and HCl escape]]
+row: Bromoethane + NaI, dry acetone | [[iodoethane (Finkelstein)]]
+row: Bromomethane + AgF | [[fluoromethane (Swarts)]]
+```
+
 **In one breath:** Haloalkanes come from alcohols (thionyl chloride is cleanest), from alkenes by adding HX (Markovnikov, except HBr with peroxide), and from other halides by Finkelstein (iodides) or Swarts (fluorides).
 
 ## Making haloarenes
 
-Benzene does not add halogens the way alkenes do; it undergoes **substitution**. Chlorine or bromine reacts with benzene in the dark in the presence of a Lewis acid such as iron or $\ce{FeCl3}$, replacing a ring hydrogen: $\ce{C6H6 + Cl2 ->[FeCl3] C6H5Cl + HCl}$.
+Benzene does not add halogens the way alkenes do; it undergoes **substitution**. Chlorine or bromine reacts with benzene in the dark in the presence of a [[Lewis acid|lewis-acid]] such as iron or $\ce{FeCl3}$, replacing a ring hydrogen: $\ce{C6H6 + Cl2 ->[FeCl3] C6H5Cl + HCl}$.
 
-Fluorine reacts too violently for this, and iodination is reversible, so those two are made another way: from a **diazonium salt**, which you will meet properly in the Amines chapter. Aniline is converted to benzenediazonium chloride, and the $\ce{-N2+}$ group is then replaced.
+Fluorine reacts too violently for this, and iodination is reversible, so those two are made another way: from a **[[diazonium salt|diazonium-salt]]**, which you will meet properly in the Amines chapter. Aniline is converted to benzenediazonium chloride, and the $\ce{-N2+}$ group is then replaced.
 
 :::formula Sandmeyer reaction
 **Sandmeyer reaction:** $\ce{ArN2+X- ->[CuCl/HCl] ArCl + N2}$ (CuBr/HBr gives ArBr)
@@ -68,23 +107,51 @@ Fluorine reacts too violently for this, and iodination is reversible, so those t
 With potassium iodide: $\ce{ArN2+X- + KI -> ArI + N2 + KX}$
 :::
 
+```ng-video
+id: watch-haloarene-prep
+title: Preparation of haloarenes by EAS reactions| Haloalkanes and Haloarenes | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=altGWvpLM3I
+channel: Khan Academy India - English
+note: Then write the chlorination of benzene with its catalyst and one line on why it is done in the dark.
+```
+
+```ng-fill
+id: haloarene-routes
+title: Which route to which aryl halide?
+cols: Reaction | Product
+row: Benzene + $\ce{Cl2}$, $\ce{FeCl3}$, dark | [[chlorobenzene]]
+row: Benzenediazonium chloride + CuBr/HBr | [[bromobenzene (Sandmeyer)]]
+row: Benzenediazonium chloride + KI | [[iodobenzene]]
+row: Why not iodinate benzene directly? | [[the reaction is reversible]]
+```
+
 **In one breath:** Chloro- and bromoarenes are made by substituting ring hydrogen using a Lewis acid catalyst; other aryl halides come from diazonium salts, as in the Sandmeyer reaction.
 
 ## Physical properties
 
 Three trends, each with a reason.
 
-**Boiling points** are higher than those of the parent hydrocarbons because the molecules are polar and heavier. For the same alkyl group the order is RI > RBr > RCl > RF, following size and mass. Among isomers, branching lowers the boiling point: a more compact molecule has less surface in contact with its neighbours.
+**Boiling points** are higher than those of the parent hydrocarbons because the molecules are polar and heavier. For the same alkyl group the order is RI > RBr > RCl > RF, following size and mass. Among [[isomers|isomer]], branching lowers the boiling point: a more compact molecule has less surface in contact with its neighbours.
 
 **Melting points** of the dihalobenzenes hold a small surprise. The para isomer melts well above the ortho and meta isomers, because its symmetrical shape packs more tightly into a crystal lattice.
 
 **Solubility in water** is very low, even though the molecules are polar. To dissolve, a haloalkane would have to break the hydrogen bonds between water molecules, and the weak attractions it can offer in return do not repay that energy. Haloalkanes dissolve readily in organic solvents instead.
 
+```ng-fill
+id: halide-property-reasons
+title: Higher or lower, and why
+cols: Question | Answer
+row: Higher boiling point: $\ce{CH3I}$ or $\ce{CH3Cl}$? | [[CH₃I: bigger, heavier molecule]]
+row: Higher boiling point: 1-bromobutane or 2-bromo-2-methylpropane? | [[1-bromobutane: less branching, more contact]]
+row: Highest melting dichlorobenzene | [[para: symmetrical, packs best]]
+row: Why so little dissolves in water | [[cannot repay breaking water's hydrogen bonds]]
+```
+
 **In one breath:** Boiling point rises with halogen size and falls with branching; para-dihalobenzenes melt highest because they pack best; haloalkanes barely dissolve in water because they cannot replace its hydrogen bonds.
 
 ## Nucleophilic substitution: the S<sub>N</sub>2 path
 
-The carbon bearing the halogen is slightly positive, so it attracts **nucleophiles**: species with a lone pair or negative charge seeking a positive centre. The nucleophile bonds to the carbon and the halide leaves, taking the bonding pair with it. The halide is the **leaving group**.
+The carbon bearing the halogen is slightly positive, so it attracts **nucleophiles**: species with a lone pair or negative charge seeking a positive centre. The nucleophile bonds to the carbon and the halide leaves, taking the bonding pair with it. The halide is the **[[leaving group|leaving-group]]**.
 
 This one reaction makes many families. Aqueous KOH gives alcohols, sodium alkoxide gives ethers, ammonia gives amines, and $\ce{LiAlH4}$ gives alkanes. Two nucleophiles are **ambident**: they have two possible attacking atoms. Cyanide from KCN, which is ionic, attacks through carbon and gives a nitrile, R–CN; AgCN, which is covalent, leaves only nitrogen's lone pair free and gives an isocyanide, R–NC. In the same way $\ce{KNO2}$ gives an alkyl nitrite, R–ONO, and $\ce{AgNO2}$ a nitroalkane, $\ce{R-NO2}$.
 
@@ -164,7 +231,7 @@ prompt: Which gives the nitrile: KCN or AgCN?
 
 Now take 2-bromo-2-methylpropane, a tertiary halide, with water. The rate depends only on the halide: rate $=k[\ce{(CH3)3CBr}]$. The nucleophile is not in the slow step at all.
 
-Here the reaction goes in two steps. First the C–Br bond breaks by itself, slowly, giving a **carbocation** and a bromide ion. Then the nucleophile attacks the carbocation, fast. Only one molecule takes part in the slow step, so this is **S$_\text{N}$1**: substitution, nucleophilic, unimolecular.
+Here the reaction goes in two steps. First the C–Br bond breaks by itself, slowly, giving a **[[carbocation]]** and a bromide ion. Then the nucleophile attacks the carbocation, fast. Only one molecule takes part in the slow step, so this is **S$_\text{N}$1**: substitution, nucleophilic, unimolecular.
 
 The slow step is forming the carbocation, so anything that stabilises the carbocation speeds up the reaction. Alkyl groups push electron density towards the positive carbon, so a tertiary carbocation is the most stable.
 
@@ -176,7 +243,7 @@ Leaving group, both mechanisms: R–I > R–Br > R–Cl > R–F
 
 The two orders are exact opposites, which makes prediction easy: primary halides go by S$_\text{N}$2, tertiary by S$_\text{N}$1, and secondary can do either. S$_\text{N}$1 is helped by polar protic solvents such as water and alcohols, which stabilise the ions.
 
-Allylic and benzylic halides are a special case. They look primary, yet they react very fast by S$_\text{N}$1, because their carbocations are stabilised by resonance with the neighbouring double bond or ring.
+Allylic and benzylic halides are a special case. They look primary, yet they react very fast by S$_\text{N}$1, because their carbocations are stabilised by [[resonance]] with the neighbouring double bond or ring.
 
 :::skeleton Worked example: which reacts faster?
 *In each pair, which compound reacts faster by the mechanism named, and why? (i) S$_\text{N}$2: 1-bromobutane or 2-bromo-2-methylpropane. (ii) S$_\text{N}$1: $\ce{CH2=CH-CH2Cl}$ or $\ce{CH3CH2CH2Cl}$.*
@@ -222,15 +289,26 @@ channel: Khan Academy India - English
 note: Then write the two steps of S<sub>N</sub>1 for tert-butyl bromide and order 1°, 2°, 3° halides for S<sub>N</sub>1 and for S<sub>N</sub>2.
 ```
 
+```ng-fill
+id: sn1-or-sn2
+title: Which path, and which is faster?
+cols: Case | Answer
+row: 1-Bromobutane + $\ce{OH-}$ | [[SN2: primary, open backside]]
+row: 2-Bromo-2-methylpropane in water | [[SN1: stable 3° carbocation]]
+row: Benzyl chloride in water | [[SN1: resonance-stabilised cation]]
+row: Faster leaving group: R–Cl or R–I? | [[R–I: weakest C–X bond]]
+row: Rate doubles when $[\ce{OH-}]$ doubles | [[SN2]]
+```
+
 **In one breath:** S$_\text{N}$1 goes through a carbocation in two steps, with rate depending on the halide alone, so 3° > 2° > 1°, the reverse of S$_\text{N}$2. Allylic and benzylic halides are fast because of resonance.
 
 ## What happens in space: stereochemistry
 
 The two mechanisms leave different fingerprints on the shape of the product. To see them you need **chirality**.
 
-A carbon with four *different* groups attached is an **asymmetric (chiral) carbon**. A molecule containing one cannot be superimposed on its mirror image, just as your left hand cannot be superimposed on your right. The two mirror-image forms are **enantiomers**. They have the same melting point, boiling point and solubility, but they rotate the plane of plane-polarised light in opposite directions: one to the right (dextrorotatory, +), the other to the left (laevorotatory, −). Such compounds are **optically active**. Butan-2-ol and 2-bromobutane are chiral; propan-2-ol is not, because its carbon carries two identical methyl groups.
+A carbon with four *different* groups attached is an **asymmetric (chiral) carbon**. A molecule containing one cannot be superimposed on its mirror image, just as your left hand cannot be superimposed on your right. The two mirror-image forms are **[[enantiomers|enantiomer]]**. They have the same melting point, boiling point and solubility, but they rotate the plane of plane-polarised light in opposite directions: one to the right (dextrorotatory, +), the other to the left (laevorotatory, −). Such compounds are **[[optically active|optical-activity]]**. Butan-2-ol and 2-bromobutane are chiral; propan-2-ol is not, because its carbon carries two identical methyl groups.
 
-A mixture of equal amounts of the two enantiomers has zero rotation, since each cancels the other. It is called a **racemic mixture**, and the process of forming one is racemisation.
+A mixture of equal amounts of the two enantiomers has zero rotation, since each cancels the other. It is called a **[[racemic mixture|racemic-mixture]]**, and the process of forming one is racemisation.
 
 Now the fingerprints. In S$_\text{N}$2 the nucleophile enters from the back while the leaving group departs from the front, so the configuration is turned inside out: **inversion**. Optically active (−)-2-bromooctane with hydroxide gives (+)-octan-2-ol with the opposite configuration. In S$_\text{N}$1 the carbocation intermediate is flat, sp$^2$ hybridised, and the nucleophile can attack either face with equal ease. Both enantiomers form, and the product is **racemic**.
 
@@ -260,13 +338,26 @@ svg: ref: notes#butanol-enantiomers
 time: 3
 ```
 
+<aside class="side-note"><b>Side note:</b> The body is built of chiral molecules, so it can tell enantiomers apart. Of the two forms of the painkiller ibuprofen, the (S) form does nearly all the work at the target enzyme; the tablet is sold as the racemic mixture partly because the body slowly converts much of the (R) form into (S).</aside>
+
+```ng-fill
+id: chiral-or-not
+title: Chiral, inverted or racemic?
+cols: Question | Answer
+row: Is butan-2-ol chiral? | [[yes: H, OH, CH₃ and C₂H₅ on C-2]]
+row: Is propan-2-ol chiral? | [[no: two identical CH₃ groups]]
+row: (−)-2-Bromooctane + $\ce{OH-}$ by SN2 | [[(+)-octan-2-ol, configuration inverted]]
+row: A chiral 3° halide by SN1 | [[racemic mixture]]
+row: Rotation of a racemic mixture | [[zero]]
+```
+
 **In one breath:** A carbon with four different groups is chiral and gives mirror-image enantiomers that rotate polarised light oppositely. S$_\text{N}$2 inverts the configuration; S$_\text{N}$1, through a flat carbocation, gives a racemic mixture.
 
 ## Elimination, and reactions with metals
 
-Change the conditions and a haloalkane does something different. Heated with *alcoholic* KOH it loses HX instead of swapping X: the base pulls a hydrogen off the carbon next door (the β-carbon), the halide leaves, and a double bond forms. This is **β-elimination** (dehydrohalogenation).
+Change the conditions and a haloalkane does something different. Heated with *alcoholic* KOH it loses HX instead of swapping X: the base pulls a hydrogen off the carbon next door (the β-carbon), the halide leaves, and a double bond forms. This is **[[β-elimination|beta-elimination]]** (dehydrohalogenation).
 
-When there is a choice of β-hydrogens, **Zaitsev's rule** applies: the preferred product is the alkene with more alkyl groups on the double-bond carbons. So 2-bromobutane gives mainly but-2-ene, with a little but-1-ene.
+When there is a choice of β-hydrogens, **[[Zaitsev's rule|zaitsev-rule]]** applies: the preferred product is the alkene with more alkyl groups on the double-bond carbons. So 2-bromobutane gives mainly but-2-ene, with a little but-1-ene.
 
 Substitution and elimination compete. A primary halide with a good nucleophile prefers substitution; a tertiary halide, or a strong bulky base, prefers elimination.
 
@@ -274,7 +365,7 @@ Substitution and elimination compete. A primary halide with a good nucleophile p
 Aqueous KOH substitutes (gives the alcohol); alcoholic KOH eliminates (gives the alkene). The solvent word decides the answer.
 :::
 
-Haloalkanes also react with metals. With magnesium in dry ether they form **Grignard reagents**, R–Mg–X, in which the carbon is bonded to a metal and carries a partial *negative* charge. That makes it a powerful nucleophile, and Grignard reagents are among the most useful tools for building carbon chains. They are destroyed by anything that can supply a proton, even traces of water: $\ce{RMgX + H2O -> RH + Mg(OH)X}$. So the ether must be perfectly dry.
+Haloalkanes also react with metals. With magnesium in dry ether they form **[[Grignard reagents|grignard-reagent]]**, R–Mg–X, in which the carbon is bonded to a metal and carries a partial *negative* charge. That makes it a powerful nucleophile, and Grignard reagents are among the most useful tools for building carbon chains. They are destroyed by anything that can supply a proton, even traces of water: $\ce{RMgX + H2O -> RH + Mg(OH)X}$. So the ether must be perfectly dry.
 
 With sodium, two alkyl groups join.
 
@@ -296,6 +387,16 @@ title: Making and using a Grignard reagent
 step: Haloalkane + Mg in **dry ether** → $\ce{R-MgX}$; carbon is now δ− and nucleophilic.
 step: Keep everything dry: water destroys it, $\ce{RMgX + H2O -> RH + Mg(OH)X}$.
 step: Use it to build carbon chains: with carbonyl compounds it gives alcohols (Ch 7), with $\ce{CO2}$ acids (Ch 8).
+```
+
+```ng-fill
+id: eliminate-or-substitute
+title: What comes out?
+cols: Reaction | Main product
+row: 2-Bromobutane + alcoholic KOH, heat | [[but-2-ene (Zaitsev)]]
+row: 2-Bromobutane + aqueous KOH | [[butan-2-ol]]
+row: $\ce{CH3MgBr}$ + water | [[methane]]
+row: Bromoethane + Na, dry ether | [[butane (Wurtz)]]
 ```
 
 **In one breath:** Alcoholic KOH removes HX to give the more substituted alkene (Zaitsev). Magnesium in dry ether gives Grignard reagents, which water destroys; sodium couples two alkyl groups (Wurtz).
@@ -339,14 +440,40 @@ row: Attack by Nu⁻ | easy | very hard (623 K, 300 atm)
 row: Ring | none | slow o/p substitution
 ```
 
+<aside class="side-note"><b>Side note:</b> Your thyroid makes haloarenes. Thyroxine, the hormone that sets the body's metabolic rate, carries four iodine atoms on two benzene rings; that is why the body needs iodine in the diet and why a shortage shows up as a swollen thyroid (goitre).</aside>
+
+```ng-explain
+id: why-chlorobenzene-resists
+prompt: In three lines, explain why chlorobenzene resists aqueous NaOH while 2,4-dinitrochlorobenzene reacts at about 368 K.
+lines: 3
+answer: Resonance gives the ring C–Cl bond partial double-bond character, and the sp² carbon holds it tightly, so the bond is hard to break and no stable phenyl cation forms. Nitro groups at ortho and para positions withdraw electrons and carry the negative charge of the intermediate, so the nucleophile can add and the chloride can leave.
+```
+
 **In one breath:** Resonance and sp$^2$ carbon make the aryl C–X bond strong, so haloarenes resist nucleophiles unless nitro groups sit at ortho or para; on the ring, halogens slow electrophilic substitution but send it ortho and para.
 
 ## Polyhalogen compounds
 
 A few compounds with more than one halogen are important enough to know by name, mostly for their uses and their harm.
 
-**Dichloromethane**, $\ce{CH2Cl2}$, is a solvent, paint remover and propellant; it harms the central nervous system. **Chloroform**, $\ce{CHCl3}$, is a solvent for fats and was once an anaesthetic. In air and light it slowly oxidises to phosgene, a very poisonous gas: $\ce{2CHCl3 + O2 ->[light] 2COCl2 + 2HCl}$. That is why it is stored in dark bottles filled to the brim. **Iodoform**, $\ce{CHI3}$, was used as an antiseptic because it releases iodine. **Tetrachloromethane**, $\ce{CCl4}$, was used in refrigerants and as a cleaning solvent; in the upper atmosphere it damages the ozone layer.
+**Dichloromethane**, $\ce{CH2Cl2}$, is a solvent, paint remover and propellant; it harms the central nervous system. **Chloroform**, $\ce{CHCl3}$, is a solvent for fats and was once an [[anaesthetic]]. In air and light it slowly oxidises to phosgene, a very poisonous gas: $\ce{2CHCl3 + O2 ->[light] 2COCl2 + 2HCl}$. That is why it is stored in dark bottles filled to the brim. **Iodoform**, $\ce{CHI3}$, was used as an antiseptic because it releases iodine. **Tetrachloromethane**, $\ce{CCl4}$, was used in refrigerants and as a cleaning solvent; in the upper atmosphere it damages the [[ozone layer|ozone-layer]].
 
-**Freons** are chlorofluorocarbons such as $\ce{CCl2F2}$ (freon-12). They are so stable and unreactive that they were ideal for refrigerators and aerosol cans, but the same stability lets them drift up to the stratosphere, where they break down and destroy ozone. **DDT** was the first chlorinated insecticide and hugely effective against malaria-carrying mosquitoes. It does not break down, builds up in the fatty tissue of animals, and insects became resistant to it, so many countries have banned it.
+**Freons** are chlorofluorocarbons such as $\ce{CCl2F2}$ (freon-12). They are so stable and unreactive that they were ideal for refrigerators and aerosol cans, but the same stability lets them drift up to the stratosphere, where they break down and destroy ozone. **DDT** was the first chlorinated [[insecticide]] and hugely effective against malaria-carrying mosquitoes. It does not break down, builds up in the fatty tissue of animals, and insects became resistant to it, so many countries have banned it.
+
+<aside class="side-note"><b>Side note:</b> Chloroform is no longer used to put patients to sleep because it damages the liver and heart. Today's inhaled anaesthetics are still polyhalogen compounds, but fluorinated ethers such as sevoflurane, whose strong C–F bonds make them far less reactive in the body.</aside>
+
+```ng-numerical
+id: chloroform-to-phosgene
+title: How much phosgene from a careless bottle?
+question: {{m}} g of chloroform is left in a half-empty clear bottle in sunlight and is completely oxidised by air. What mass of phosgene forms? ($\ce{CHCl3}$ = 119.5 g mol⁻¹, $\ce{COCl2}$ = 99 g mol⁻¹)
+var: m | 10 | 100 | 10
+let: n = m/119.5
+answer: n*99
+unit: g
+dp: 1
+tol: 2
+step: $\ce{2CHCl3 + O2 -> 2COCl2 + 2HCl}$: one mole of phosgene per mole of chloroform
+step: $n=\dfrac{ {{m}} }{119.5}={{n:3}}$ mol
+step: $m(\ce{COCl2})={{n:3}}\times99=$ **{{n*99:1}} g**
+```
 
 **In one breath:** Chloroform turns to phosgene in light and air; freons and $\ce{CCl4}$ destroy ozone; DDT persists and accumulates in fat. Their usefulness and their harm come from the same stability.

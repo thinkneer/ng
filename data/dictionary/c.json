@@ -167,6 +167,27 @@
    ]
   },
   {
+   "id": "carbocation",
+   "word": "carbocation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kar-boh-KAT-eye-on",
+   "short": "a positively charged carbon with only three bonds",
+   "senses": [
+    {
+     "meaning": "An ion in which a carbon carries a positive charge and three bonds; alkyl groups and resonance stabilise it, so tertiary ones form most easily.",
+     "example": "SN1 goes through a flat carbocation intermediate.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "nucleophilic-substitution"
+   ]
+  },
+  {
    "id": "carbon-footprint",
    "word": "carbon footprint",
    "kind": "term",
@@ -758,6 +779,28 @@
    ]
   },
   {
+   "id": "chelate",
+   "word": "chelate",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEE-layt",
+   "short": "a ring formed when one ligand grips a metal through two or more atoms",
+   "senses": [
+    {
+     "meaning": "A complex in which a ligand with two or more donor atoms binds the same metal, closing a ring; chelates are more stable than similar complexes of unidentate ligands.",
+     "example": "EDTA forms a stable chelate with lead, which is why it treats lead poisoning.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ligand",
+    "denticity"
+   ]
+  },
+  {
    "id": "chide",
    "word": "chide",
    "kind": "word",
@@ -783,6 +826,28 @@
     "chides",
     "chided",
     "chiding"
+   ]
+  },
+  {
+   "id": "chirality",
+   "word": "chirality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ky-RAL-i-tee",
+   "short": "handedness: a molecule that is not superimposable on its mirror image",
+   "senses": [
+    {
+     "meaning": "The property of a molecule that cannot be superimposed on its mirror image, usually because a carbon carries four different groups.",
+     "example": "Butan-2-ol shows chirality; propan-2-ol does not.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "enantiomer",
+    "optical-activity"
    ]
   },
   {
@@ -1185,6 +1250,50 @@
    ]
   },
   {
+   "id": "coordination-compound",
+   "word": "coordination compound",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-or-di-NAY-shun KOM-pound",
+   "short": "a compound in which a central metal is bonded to a fixed set of ligands",
+   "senses": [
+    {
+     "meaning": "A compound containing a central metal atom or ion joined by coordinate bonds to a fixed number of ions or molecules (ligands), written inside square brackets.",
+     "example": "K₄[Fe(CN)₆] is a coordination compound of iron(II).",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ligand",
+    "coordination-number"
+   ]
+  },
+  {
+   "id": "coordination-number",
+   "word": "coordination number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-or-di-NAY-shun NUM-ber",
+   "short": "the number of donor atoms bonded directly to the central metal",
+   "senses": [
+    {
+     "meaning": "The number of ligand donor atoms joined to the central metal by σ bonds; a didentate ligand counts twice.",
+     "example": "[Co(en)₃]³⁺ has three ligands but a coordination number of six.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ligand",
+    "denticity"
+   ]
+  },
+  {
    "id": "corpse",
    "word": "corpse",
    "kind": "word",
@@ -1348,6 +1457,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "crystal-field-splitting",
+   "word": "crystal field splitting",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KRIS-tul feeld SPLIT-ing",
+   "short": "the energy gap between d orbitals created by surrounding ligands",
+   "senses": [
+    {
+     "meaning": "The separation of a metal's five d orbitals into groups of different energy by the ligands around it; in an octahedron the gap between t₂g and e_g is Δₒ.",
+     "example": "A larger crystal field splitting means the complex absorbs light of shorter wavelength.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "spectrochemical-series",
+    "low-spin-complex"
    ]
   },
   {

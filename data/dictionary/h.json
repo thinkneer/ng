@@ -25,6 +25,49 @@
    ]
   },
   {
+   "id": "haloalkane",
+   "word": "haloalkane",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HAY-loh-AL-kayn",
+   "short": "a compound with a halogen on an sp³ carbon of an alkyl group",
+   "senses": [
+    {
+     "meaning": "An alkyl halide, R–X: a halogen bonded to an sp³ carbon; classed as primary, secondary or tertiary by the carbon bearing the halogen.",
+     "example": "2-Bromobutane is a secondary haloalkane.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "haloarene",
+    "nucleophilic-substitution"
+   ]
+  },
+  {
+   "id": "haloarene",
+   "word": "haloarene",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HAY-loh-AIR-een",
+   "short": "a compound with a halogen bonded directly to a benzene ring",
+   "senses": [
+    {
+     "meaning": "An aryl halide, Ar–X: a halogen bonded directly to an sp² carbon of an aromatic ring; it resists nucleophilic substitution.",
+     "example": "Chlorobenzene is the simplest haloarene with chlorine.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "haloalkane"
+   ]
+  },
+  {
    "id": "harangue",
    "word": "harangue",
    "kind": "word",
@@ -157,6 +200,27 @@
    ]
   },
   {
+   "id": "high-spin-complex",
+   "word": "high-spin complex",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HY spin KOM-pleks",
+   "short": "a complex with as many unpaired d electrons as possible",
+   "senses": [
+    {
+     "meaning": "A complex with weak-field ligands where the splitting is smaller than the pairing energy, so electrons occupy the upper orbitals before pairing.",
+     "example": "[CoF₆]³⁻ is a high-spin complex with four unpaired electrons.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "low-spin-complex"
+   ]
+  },
+  {
    "id": "hindsight",
    "word": "hindsight",
    "kind": "word",
@@ -219,6 +283,14 @@
      "meaning": "The iron-containing protein in red blood cells; with oxygen bound it is diamagnetic, without oxygen paramagnetic, which functional MRI uses.",
      "example": "Blood leaving an active brain area has more oxygen-rich, diamagnetic haemoglobin.",
      "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    },
+    {
+     "meaning": "A protein whose four haem groups each hold iron(II) in a ring of four nitrogen atoms, a coordination compound that binds O₂ and, far more strongly, CO.",
+     "example": "Carbon monoxide blocks the iron sites of haemoglobin.",
+     "subject": "chemistry",
      "classes": [
       "12"
      ]
@@ -1157,6 +1229,27 @@
    "related": [
     "wavefront",
     "secondary-wavelet"
+   ]
+  },
+  {
+   "id": "hybridisation",
+   "word": "hybridisation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "hy-bri-dy-ZAY-shun",
+   "short": "mixing atomic orbitals into equal new ones pointing in set directions",
+   "senses": [
+    {
+     "meaning": "Mixing of an atom's orbitals of similar energy to give the same number of equivalent hybrid orbitals, whose directions fix the shape of the molecule or complex.",
+     "example": "d²sp³ hybridisation gives an octahedral complex.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "crystal-field-splitting"
    ]
   },
   {
