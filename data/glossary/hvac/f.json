@@ -206,6 +206,24 @@
    ]
   },
   {
+   "id": "flow-coefficient",
+   "word": "flow coefficient (Kv)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FLOH koh-ih-FISH-unt",
+   "short": "water flow through a valve at a pressure drop of one unit",
+   "senses": [
+    {
+     "meaning": "Kv is the flow of water in m³/h that a valve passes with a 1 bar drop across it, so Q = Kv√Δp; the US Cv uses gallons per minute and psi (Cv ≈ 1.16 Kv).",
+     "example": "A valve with Kv 40 passing 30 m³/h drops 0.56 bar.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "loss-coefficient"
+   ]
+  },
+  {
    "id": "forced-convection",
    "word": "forced convection",
    "kind": "term",
