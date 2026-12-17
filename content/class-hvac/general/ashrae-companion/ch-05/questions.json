@@ -1,0 +1,628 @@
+[
+ {
+  "id": "hv-ash-05-q01",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A refrigerant with a liquid-to-vapour density ratio of 75 flows at quality 0.1. Its homogeneous void fraction is about",
+  "options": [
+   "0.10",
+   "0.50",
+   "0.89",
+   "0.99"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\alpha = 1/(1 + 9/75) = 1/1.12 = 0.89$. A tenth of the mass is nine tenths of the volume; option (a) confuses void fraction with quality."
+ },
+ {
+  "id": "hv-ash-05-q02",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Along a horizontal DX evaporator tube, the flow pattern with the highest boiling coefficient, before dryout, is usually",
+  "options": [
+   "bubbly",
+   "slug",
+   "annular",
+   "mist"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** In annular flow a thin, fast liquid film covers the wall and heat conducts straight across it to evaporate at its surface. Mist (d) comes after dryout, when the wall is dry and $h$ falls to the vapour value."
+ },
+ {
+  "id": "hv-ash-05-q03",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An R-134a system evaporating near 5 °C loses 24 kPa in its suction line. The saturation temperature the compressor sees is lower by about",
+  "options": [
+   "0.2 K",
+   "0.8 K",
+   "2 K",
+   "5 K"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Near 5 °C R-134a's saturation slope is 0.082 K/kPa, about 12 kPa per kelvin: $24 \\times 0.082 = 2.0$ K."
+ },
+ {
+  "id": "hv-ash-05-q04",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "R-134a liquid leaves a water-cooled condenser at 40 °C (saturation pressure 1017 kPa) while the condenser gauge reads 1100 kPa absolute. The most likely cause is",
+  "options": [
+   "too much refrigerant charge",
+   "about 83 kPa of air or other non-condensable gas",
+   "fouled condenser tubes",
+   "a faulty liquid-line thermometer, since the two must agree"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** By Dalton's law the pressure is the refrigerant's saturation pressure plus the air's partial pressure: $1100 - 1017 = 83$ kPa. Fouling (c) would raise the liquid temperature *with* the pressure, keeping them on the saturation line."
+ },
+ {
+  "id": "hv-ash-05-q05",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Two void-fraction models can differ by a factor of two in the refrigerant charge they predict for an evaporator.<br>**Reason (R):** Slip between the phases lowers the void fraction, so the tube holds more liquid than the homogeneous model says.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** For R-134a at 5 °C the homogeneous model gives 1.6 g/m averaged along the tube and Zivi's slip model 3.6 g/m. The liquid is almost all the charge, and slip, by slowing the liquid, leaves more of it in the tube: R explains A."
+ },
+ {
+  "id": "hv-ash-05-q06",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** Raising the wall superheat beyond the critical heat flux raises the heat flux further, as in nucleate boiling.<br>**Reason (R):** Beyond the critical heat flux vapour blankets part of the wall and insulates it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Past CHF the flux *falls* through the transition region as vapour patches spread (R is true and is why A is false), and only rises again in film boiling at much higher wall temperatures."
+ },
+ {
+  "id": "hv-ash-05-q07",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "R-134a at 5 °C ($\\rho_l$ = 1278, $\\rho_g$ = 17.1 kg/m³) flows at quality 0.1. Find the void fraction with Zivi's slip ratio and compare it with the homogeneous value.",
+  "hint": "S is the cube root of the density ratio.",
+  "model_answer": "**Approach:** void fraction with slip.\n\n$S = 74.6^{1/3} = 4.21$\n\n$$\\begin{aligned}\\alpha &= \\frac{1}{1 + 9\\times4.21/74.6}\\\\ &= 0.663\\end{aligned}$$\n\n<mark>Homogeneous gives 0.892; slip lowers it to 0.663.</mark>\n\n:::tip A complete answer shows\n- slip ratio\n- Zivi void fraction\n- comparison\n:::\n\n**Where people slip:** multiplying by $S$ in the wrong place; slip raises the vapour's share of mass for a given area, so $\\alpha$ falls.",
+  "scheme": [
+   {
+    "step": "S = 4.21",
+    "marks": 1
+   },
+   {
+    "step": "α = 0.663 vs 0.892",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q08",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A flooded R-134a evaporator has $h$ = 2990 W/m²K at 20 kW/m². At part load the flux halves. Find the new coefficient and the new wall superheat.",
+  "hint": "h goes as the 0.67 power of the flux.",
+  "model_answer": "**Approach:** Cooper's exponent.\n\n$h_2 = 2990 \\times 0.5^{0.67} = 1880$ W/m²K\n\n$\\Delta T = 10\\,000/1880 = $ **5.3 K** (was 6.7 K).\n\n<mark>Halving the flux cuts the superheat by only a fifth</mark>, because $q'' \\propto \\Delta T^3$.\n\n:::tip A complete answer shows\n- new h\n- new superheat\n:::\n\n**Where people slip:** halving $h$ along with the flux.",
+  "scheme": [
+   {
+    "step": "h = 1880 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "ΔT = 5.3 K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q09",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "An R-410A split system evaporating near 5 °C has 30 kPa of suction-line loss. Its saturation slope there is 0.035 K/kPa and its suction capacity falls from 5612 to 5428 kJ/m³ per kelvin. Find the temperature penalty and the capacity lost.",
+  "hint": "Turn kPa into K first.",
+  "model_answer": "**Approach:** Clausius–Clapeyron slope, then capacity per kelvin.\n\n$\\Delta T = 30 \\times 0.035 = 1.05$ K\n\nPer kelvin: $(5612 - 5428)/5612 = 3.3$ %, so lost ≈ **3.4 %**.\n\n<mark>30 kPa in R-410A costs about what 13 kPa costs in R-134a.</mark>\n\n:::tip A complete answer shows\n- ΔT\n- capacity lost\n:::\n\n**Where people slip:** using R-134a's 12 kPa per kelvin for an R-410A system.",
+  "scheme": [
+   {
+    "step": "1.05 K",
+    "marks": 1
+   },
+   {
+    "step": "≈ 3.4 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q10",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Using $\\Delta T \\approx 2\\sigma T_\\text{sat}/(\\rho_g h_{fg} r)$, the superheat to grow a bubble from a 5 µm pit is 0.36 K for R-134a at 5 °C and 6.5 K for water at 100 °C. Give two property reasons for the difference.",
+  "hint": "Look at σ and ρg in the formula.",
+  "model_answer": "**Approach:** read the formula.\n\n- <u>Surface tension</u>: water 0.059 N/m against 0.011 for R-134a, five times more.\n- <u>Vapour density</u>: R-134a vapour at 5 °C is 17.1 kg/m³, water vapour at 100 °C only 0.60; dense vapour needs a smaller temperature rise to reach the bubble pressure.\n\n<mark>Refrigerants boil off ordinary surfaces at a few kelvin; water needs more.</mark>\n\n:::tip A complete answer shows\n- surface tension\n- vapour density\n:::\n\n**Where people slip:** saying refrigerants boil easily because they are \"colder\"; the reason is in σ and ρg.",
+  "scheme": [
+   {
+    "step": "Surface tension",
+    "marks": 1
+   },
+   {
+    "step": "Vapour density",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q11",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "R-134a boils at 5 °C in an 8 mm tube, $G$ = 300 kg/m²s, $x$ = 0.3. $\\mu_l$ = 2.50 × 10⁻⁴ Pa s, $k_l$ = 0.0898 W/m K, $Pr_l$ = 3.77, $X_{tt}$ = 0.339. Find the convective boiling coefficient by Chen's $F h_l$.",
+  "hint": "Re_l uses the liquid's share of the flow.",
+  "model_answer": "**Approach:** liquid-alone Dittus–Boelter, then Chen's $F$.\n\n$Re_l = 300\\times0.7\\times0.008/2.50\\times10^{-4} = 6720$\n\n$h_l = 0.023\\times6720^{0.8}\\times3.77^{0.4}\\times0.0898/0.008 = 506$ W/m²K\n\n$F = 2.35(2.95 + 0.213)^{0.736} = 5.48$\n\n$$\\boxed{Fh_l = 2770\\ \\text{W/m}^2\\text{K}}$$\n\n:::tip A complete answer shows\n- Re_l\n- h_l\n- F\n- F h_l\n:::\n\n**Where people slip:** using the total flow in $Re_l$.",
+  "scheme": [
+   {
+    "step": "h_l = 506 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "F = 5.48",
+    "marks": 1
+   },
+   {
+    "step": "2770 W/m²K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q12",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "R-134a condensing at 40 °C on a 19.05 mm tube gives $\\bar h$ = 1990 W/m²K at a 5 K wall difference. Without recomputing the properties, find $\\bar h$ and the heat flux at 10 K, and explain the trend.",
+  "hint": "h goes as ΔT to the −1/4.",
+  "model_answer": "**Approach:** Nusselt scaling (the small change in $h'_{fg}$ ignored).\n\n$\\bar h = 1990\\times(5/10)^{1/4} = 1670$ W/m²K\n\n$q'' = 1670\\times10 = $ **16.7 kW/m²** (was 9.97)\n\n<mark>A colder wall condenses more, the film is thicker, and h falls</mark>; the flux still rises, as $\\Delta T^{3/4}$. (Full recompute: 1690.)\n\n:::tip A complete answer shows\n- new h\n- new flux\n- reason\n:::\n\n**Where people slip:** thinking the flux falls because $h$ falls.",
+  "scheme": [
+   {
+    "step": "h ≈ 1670 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "q ≈ 16.7 kW/m²",
+    "marks": 1
+   },
+   {
+    "step": "Thicker film",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q13",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A technician measures 10 °C on the suction line at an R-134a evaporator outlet, but reads pressure at the compressor service port: 330 kPa. The evaporator outlet is really at 350 kPa (5.0 °C saturation). Find the superheat the technician reports, the true superheat, and the error per 10 kPa.",
+  "hint": "Use 0.082 K/kPa or find T_sat at 330 kPa.",
+  "model_answer": "**Approach:** the gauge must read where the bulb is.\n\n$T_\\text{sat}$(330 kPa) = 3.3 °C, so reported superheat = $10 - 3.3 = $ **6.7 K**.\n\nTrue: $10 - 5.0 = $ **5.0 K**.\n\n<mark>About 0.8 K of false superheat per 10 kPa of line loss</mark>; the valve gets opened further than it should be.\n\n:::tip A complete answer shows\n- reported\n- true\n- error rate\n:::\n\n**Where people slip:** reading suction pressure far from the bulb.",
+  "scheme": [
+   {
+    "step": "6.7 K reported",
+    "marks": 1
+   },
+   {
+    "step": "5.0 K true",
+    "marks": 1
+   },
+   {
+    "step": "≈ 0.8 K per 10 kPa",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q14",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "R-410A evaporates at 5 °C ($h_l$ = 207.7, $h_g$ = 422.8 kJ/kg). Saturated liquid enters the valve at 45 °C ($h$ = 275.8 kJ/kg) on a mild day and 60 °C ($h$ = 308.5 kJ/kg) on a Gulf design day. Find the inlet quality and the refrigerating effect in each case.",
+  "hint": "x = (h_in − h_l)/(h_g − h_l).",
+  "model_answer": "**Approach:** isenthalpic expansion.\n\n45 °C: $x = 68.1/215.2 = 0.317$, effect $422.8 - 275.8 = 147.0$ kJ/kg\n\n60 °C: $x = 100.8/215.2 = 0.469$, effect $422.8 - 308.5 = 114.3$ kJ/kg\n\n<mark>22 % less effect, and nearly half the entering mass is already vapour.</mark>\n\n:::tip A complete answer shows\n- both qualities\n- both effects\n- the comparison\n:::\n\n**Where people slip:** taking the evaporator's $h_l$ as the valve inlet enthalpy.",
+  "scheme": [
+   {
+    "step": "x = 0.317 and 0.469",
+    "marks": 1
+   },
+   {
+    "step": "147.0 and 114.3 kJ/kg",
+    "marks": 1
+   },
+   {
+    "step": "22 % less",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q15",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: void fraction and charge",
+  "stem": "A DX evaporator has 24 circuits, each 6 m of 8 mm bore tube. R-134a enters at quality 0.255 and leaves just saturated, at 5 °C ($\\rho_l$ = 1278, $\\rho_g$ = 17.1 kg/m³). Taking quality as rising linearly along each circuit, the mean density of the tube contents is 31 kg/m³ by the homogeneous model and 72 kg/m³ with Zivi slip. Find the inlet void fraction by both models, the refrigerant held in the evaporator by both, and what this means for charging.",
+  "hint": "Mass = mean density × internal volume.",
+  "model_answer": "**Approach:** void fraction sets the liquid held; mass = volume × mean density.\n\n**Given:** $L$ = 144 m, $D$ = 8 mm, density ratio 74.6<br>**To find:** inlet $\\alpha$, charge in the evaporator\n\n**Model:** $\\alpha = 1/(1 + \\tfrac{1-x}{x}\\tfrac{\\rho_g}{\\rho_l}S)$, $S$ = 1 or $74.6^{1/3}$ = 4.21.\n\n**Solution:** inlet $\\alpha$ = 0.962 (homogeneous), 0.858 (Zivi).\n\nVolume $= 144\\times\\pi\\times0.008^2/4 = 7.24\\times10^{-3}$ m³.\n\n$$\\boxed{\\begin{aligned}m_\\text{hom} &= 0.22\\ \\text{kg}\\\\ m_\\text{Zivi} &= 0.52\\ \\text{kg}\\end{aligned}}$$\n\n**Check:** full of liquid the coil would hold 9.3 kg; both answers are a few per cent of that, as expected for a mostly-vapour tube. ✓\n\n<mark>The model choice more than doubles the predicted charge</mark>, so charge by subcooling or superheat on site, never by a computed mass alone.\n\n:::tip A complete answer shows\n- both void fractions\n- internal volume\n- both charges\n- the charging conclusion\n:::\n\n**Where people slip:** using quality as the volume share, which would predict about 3.4 kg.\n\n**Going further:** how does the evaporator charge change at 60 °C condensing, when the inlet quality is higher?",
+  "scheme": [
+   {
+    "step": "Inlet α both models",
+    "marks": 1
+   },
+   {
+    "step": "Internal volume",
+    "marks": 1
+   },
+   {
+    "step": "0.22 kg",
+    "marks": 1
+   },
+   {
+    "step": "0.52 kg",
+    "marks": 1
+   },
+   {
+    "step": "Charge by superheat/subcooling",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q16",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a flooded evaporator and its limit",
+  "stem": "R-134a boils at 5 °C outside the tubes of a flooded evaporator at $q''$ = 30 kW/m². $p_r$ = 0.0861, $M$ = 102.0, $h_{fg}$ = 194.7 kJ/kg, $\\rho_l$ = 1278, $\\rho_g$ = 17.1 kg/m³, $\\sigma$ = 0.0107 N/m. Find the Cooper coefficient, the wall superheat, the Zuber critical heat flux and the margin. Then say what really limits such an evaporator.",
+  "hint": "Evaluate Cooper term by term.",
+  "model_answer": "**Approach:** Cooper for $h$, Zuber for the ceiling.\n\n**Given:** as stated<br>**To find:** $h$, $\\Delta T$, $q''_\\text{max}$\n\n**Solution:**\n\n$$\\begin{aligned}h &= 55\\times0.745\\times0.966\\\\ &\\quad\\times0.0990\\times999\\\\ &= 3920\\ \\text{W/m}^2\\text{K}\\end{aligned}$$\n\n$\\Delta T = 30\\,000/3920 = $ **7.7 K**\n\n$$\\begin{aligned}q''_\\text{max} &= 0.131\\times194\\,700\\times17.1^{1/2}\\\\ &\\quad\\times[0.0107\\times9.81\\times1261]^{1/4}\\\\ &= 358\\ \\text{kW/m}^2\\end{aligned}$$\n\n$$\\boxed{\\text{margin} \\approx 12\\times}$$\n\n**Check:** water at 1 atm by the same formula gives 1.11 MW/m², the textbook value. ✓\n\n<mark>The limit is not CHF but the water side, oil in the pool, and the liquid head that raises the saturation temperature of the lower tubes.</mark>\n\n:::tip A complete answer shows\n- h by Cooper\n- wall superheat\n- CHF\n- margin\n- real limits\n:::\n\n**Where people slip:** using $q''$ in kW/m² inside Cooper.\n\n**Going further:** with $C$ = 0.149 what is the margin?",
+  "scheme": [
+   {
+    "step": "h = 3920 W/m²K",
+    "marks": 1
+   },
+   {
+    "step": "ΔT = 7.7 K",
+    "marks": 1
+   },
+   {
+    "step": "CHF 358 kW/m²",
+    "marks": 1
+   },
+   {
+    "step": "Margin ≈ 12",
+    "marks": 1
+   },
+   {
+    "step": "Real limits named",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q17",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: sizing a shell-and-tube condenser",
+  "stem": "A 1000 kW R-134a condenser works at 40 °C with cooling water 30 → 35 °C. Tubes are plain, 19.05 mm outside, 10 rows deep. One tube at the wall difference that results gives $h_1$ ≈ 1940 W/m²K (Nusselt). Water-side $h$ = 8000 W/m²K and wall plus fouling 0.0001 m²K/W (both on the outside area for simplicity). Find the bank coefficient, $U_o$, the LMTD, the flux, the film difference and the area.",
+  "hint": "Kern for the bank; then series resistances.",
+  "model_answer": "**Approach:** Nusselt film on the tubes, Kern for the bank, resistances in series.\n\n**Given:** $\\dot Q$ = 1000 kW, $N$ = 10<br>**To find:** $A$\n\n**Solution:** $\\bar h = 1940\\times10^{-1/6} = 1320$ W/m²K\n\n$U_o = 1/(1/1320 + 1/8000 + 0.0001) = 1020$ W/m²K\n\nLMTD $= (10 - 5)/\\ln 2 = 7.21$ K, so $q'' = 7360$ W/m²\n\nFilm difference $= 7360/1320 = 5.6$ K (consistent with $h_1$ at about 5.6 K)\n\n$$\\boxed{A = \\frac{10^6}{7360} \\approx 136\\ \\text{m}^2}$$\n\n**Check:** the condensing film is 77 % of the total resistance; that is why real condensers use low-finned or enhanced tubes, which can cut the area several-fold. ✓\n\n:::tip A complete answer shows\n- bank h\n- U_o\n- LMTD\n- area\n- the dominant resistance\n:::\n\n**Where people slip:** using the top-row coefficient for the whole bank.\n\n**Going further:** with 5 % air the condensing coefficient may halve; what happens to the area or the head pressure?",
+  "scheme": [
+   {
+    "step": "Bank h ≈ 1320",
+    "marks": 1
+   },
+   {
+    "step": "U_o ≈ 1020",
+    "marks": 1
+   },
+   {
+    "step": "LMTD 7.21 K",
+    "marks": 1
+   },
+   {
+    "step": "A ≈ 136 m²",
+    "marks": 1
+   },
+   {
+    "step": "Film dominates",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q18",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: two-phase friction and its temperature cost",
+  "stem": "R-134a at 5 °C flows in an 8 mm tube, $G$ = 300 kg/m²s, $x$ = 0.5. $\\mu_l$ = 2.50 × 10⁻⁴, $\\mu_g$ = 1.09 × 10⁻⁵ Pa s, $\\rho_l$ = 1278, $\\rho_g$ = 17.1 kg/m³. Use Blasius $f = 0.316Re^{-0.25}$. Find the Lockhart–Martinelli gradient, compare with the homogeneous one (2.9 kPa/m), and turn it into kelvin per metre at 0.082 K/kPa. If this gradient held along a circuit, how long could the circuit be for 1.5 K, allowing 0.3 K for acceleration?",
+  "hint": "Each phase alone uses its own share of G.",
+  "model_answer": "**Approach:** separated-flow multiplier, then the saturation slope.\n\n**Given:** as stated<br>**To find:** $(dp/dz)_{tp}$, K/m, circuit length\n\n**Solution:** $Re_l$ = 4800, $(dp/dz)_l$ = 0.042 kPa/m; $Re_g$ = 110 000, $(dp/dz)_g$ = 1.42 kPa/m.\n\n$X = \\sqrt{0.042/1.42} = 0.171$\n\n$\\phi_l^2 = 1 + 117 + 34 = 152$\n\n$(dp/dz)_{tp} = $ **6.3 kPa/m**, twice the homogeneous value.\n\nPenalty: $6.3\\times0.082 = $ **0.52 K/m**.\n\n$$\\boxed{L \\approx \\frac{1.5 - 0.3}{0.52} \\approx 2.3\\ \\text{m}}$$\n\n**Check:** the gradient is lower near the inlet (low quality), so real circuits run longer; the order of a few metres is right for this flux. ✓\n\n:::tip A complete answer shows\n- both single-phase gradients\n- X and φ²\n- two-phase gradient\n- K/m\n- length\n:::\n\n**Where people slip:** using total $G$ in each single-phase gradient.\n\n**Going further:** split the circuit in two, halving $G$; by roughly what factor does the gradient fall?",
+  "scheme": [
+   {
+    "step": "Single-phase gradients",
+    "marks": 1
+   },
+   {
+    "step": "X = 0.171, φ² = 152",
+    "marks": 1
+   },
+   {
+    "step": "6.3 kPa/m",
+    "marks": 1
+   },
+   {
+    "step": "0.52 K/m",
+    "marks": 1
+   },
+   {
+    "step": "≈ 2.3 m",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q19",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: suction lines for two refrigerants",
+  "stem": "A 100 kW system (5 °C evaporating, 40 °C condensing) has 30 m equivalent suction line and a 1 K loss budget. R-134a: 0.689 kg/s, 12.2 kPa per K; R-410A: 0.639 kg/s, 28.6 kPa per K. Our friction calculation gives, per metre: R-134a 0.59 kPa/m in 53.5 mm bore and 0.21 kPa/m in 66.2 mm; R-410A 2.07 kPa/m in 34.9 mm and 0.90 kPa/m in 41.2 mm. Choose each line and explain why the R-410A line is smaller.",
+  "hint": "Allowable kPa = budget in K × kPa per K; compare with 30 m × gradient.",
+  "model_answer": "**Approach:** turn the kelvin budget into kPa with each refrigerant's slope, then pick the smallest pipe that fits.\n\n**Given:** 30 m, 1 K<br>**To find:** bores\n\n**Solution:** R-134a allows 12.2 kPa: 53.5 mm gives $30\\times0.59 = 17.7$ kPa (1.45 K), too much; 66.2 mm gives 6.2 kPa (0.5 K).\n\nR-410A allows 28.6 kPa: 34.9 mm gives 62 kPa, too much; 41.2 mm gives 27.1 kPa (0.95 K).\n\n$$\\boxed{\\begin{aligned}&\\text{R-134a: 66 mm bore}\\\\ &\\text{R-410A: 41 mm bore}\\end{aligned}}$$\n\n**Check:** R-410A vapour is twice as dense (35.9 vs 17.1 kg/m³), so its velocity is half for the same mass flow, and each kelvin buys 2.3 times the pressure drop. ✓\n\n<mark>High-pressure refrigerants allow smaller pipes because their saturation line is flatter in kPa per kelvin.</mark>\n\n:::tip A complete answer shows\n- kPa budgets\n- trial losses\n- chosen sizes\n- the two reasons\n:::\n\n**Where people slip:** comparing pipe sizes at equal kPa instead of equal kelvin.",
+  "scheme": [
+   {
+    "step": "Budgets 12.2 and 28.6 kPa",
+    "marks": 1
+   },
+   {
+    "step": "R-134a trials",
+    "marks": 1
+   },
+   {
+    "step": "R-410A trials",
+    "marks": 1
+   },
+   {
+    "step": "Sizes chosen",
+    "marks": 1
+   },
+   {
+    "step": "Density and slope reasons",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q20",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: oil return in a suction riser",
+  "stem": "A 40 kW R-134a system (5 °C evaporating) unloads to 10 kW. Its suction riser must carry oil ($\\rho$ ≈ 950 kg/m³) up with the vapour ($\\rho_g$ = 17.1 kg/m³). Keep $j_g^* \\ge 1$. For bores of 26.1, 41.2 and 53.5 mm the minimum velocities are 3.7, 4.7 and 5.4 m/s, which correspond to 5.0, 15.5 and 29.9 kW. Choose a riser arrangement and check it at full and part load.",
+  "hint": "Velocity scales with load for a given pipe.",
+  "model_answer": "**Approach:** Wallis flooding: the vapour must drag the oil film up at the lowest load.\n\n**Given:** 40 kW full, 10 kW minimum<br>**To find:** riser\n\n**Model:** $j_g^* = j_g\\sqrt{\\rho_g/[gD(\\rho_l - \\rho_g)]}$; for a fixed pipe velocity ∝ load.\n\n**Solution:** 41.2 mm: full load $4.7\\times40/15.5 = 12.1$ m/s ✓, but at 10 kW only 3.0 m/s, below 4.7: oil stays. ✗\n\n26.1 mm alone: 10 kW gives $3.7\\times10/5 = 7.5$ m/s ✓, but 40 kW would give 30 m/s, a large loss. ✗\n\n$$\\boxed{\\begin{aligned}&\\text{Double riser, 26 + 41 mm}\\\\ &\\text{with a trap at the base}\\end{aligned}}$$\n\nAt part load the trap fills with oil, closing the large riser, and the 26 mm one carries 10 kW at 7.5 m/s; at full load both flow.\n\n**Check:** 53.5 mm would need 30 kW to lift oil: never pick a riser on pressure drop alone. ✓\n\n:::tip A complete answer shows\n- single-riser checks\n- part-load failure\n- double riser\n- how the trap works\n:::\n\n**Where people slip:** sizing a riser for full-load pressure drop only.\n\n**Going further:** if the system has a variable-speed compressor down to 25 %, what else could replace the double riser?",
+  "scheme": [
+   {
+    "step": "j_g* criterion",
+    "marks": 1
+   },
+   {
+    "step": "41 mm fails at part load",
+    "marks": 1
+   },
+   {
+    "step": "26 mm too small at full load",
+    "marks": 1
+   },
+   {
+    "step": "Double riser",
+    "marks": 1
+   },
+   {
+    "step": "Trap explained",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-05-q21",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: air in a condenser",
+  "stem": "*An R-134a condenser's liquid outlet is at 38 °C, where saturation pressure is 963 kPa. The gauge reads 1050 kPa absolute.*",
+  "hint": "Dalton: total = saturation + air.",
+  "parts": [
+   {
+    "stem": "Find the air's partial pressure.",
+    "marks": 1,
+    "model_answer": "87 kPa."
+   },
+   {
+    "stem": "What condensing temperature does the compressor work against?",
+    "marks": 1,
+    "model_answer": "1050 kPa is saturation at 41.2 °C: about 3 K of extra lift."
+   },
+   {
+    "stem": "Why does a little air cut the condensing coefficient so much?",
+    "marks": 1,
+    "model_answer": "It collects at the wall, and vapour must diffuse through it to condense."
+   },
+   {
+    "stem": "How do you tell air from a fouled condenser on site?",
+    "marks": 1,
+    "model_answer": "Fouling raises liquid temperature and pressure together; air raises pressure above the liquid's saturation pressure."
+   }
+  ],
+  "model_answer": "**Approach:** Dalton's law on the gauge.\n\n**(i)** $1050 - 963 = 87$ kPa.\n\n**(ii)** $T_\\text{sat}$(1050 kPa) = 41.2 °C, about 3 K above the liquid.\n\n**(iii)** <mark>Air blankets the wall</mark>; the vapour must diffuse through it.\n\n**(iv)** Compare gauge pressure with the saturation pressure of the liquid temperature.\n\n**Check:** 3 K of lift is roughly 3–4 % more compressor power for the same duty. ✓\n\n:::tip A complete answer shows\n- partial pressure\n- apparent temperature\n- mechanism\n- field test\n:::\n\n**Where people slip:** washing the tubes when the problem is air."
+ },
+ {
+  "id": "hv-ash-05-q22",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: flash gas on a Gulf design day",
+  "stem": "*A 100 kW R-410A system evaporates at 5 °C. The condensing temperature rises from 45 °C (refrigerating effect 147.0 kJ/kg, inlet quality 0.317) to 60 °C (114.3 kJ/kg, 0.469). Suction vapour is 35.9 kg/m³.*",
+  "hint": "Mass flow = capacity / effect.",
+  "parts": [
+   {
+    "stem": "Find the mass flow at each condition.",
+    "marks": 1,
+    "model_answer": "0.680 and 0.875 kg/s."
+   },
+   {
+    "stem": "Find the suction volume flow the compressor must take.",
+    "marks": 1,
+    "model_answer": "19.0 and 24.4 L/s: 29 % more."
+   },
+   {
+    "stem": "Where is R-410A's critical point, and why does it matter?",
+    "marks": 1,
+    "model_answer": "71.3 °C; near it latent heat shrinks, so flash gas grows."
+   },
+   {
+    "stem": "Name one design response.",
+    "marks": 1,
+    "model_answer": "Subcool the liquid, or choose a refrigerant with a higher critical point for the hottest duty."
+   }
+  ],
+  "model_answer": "**Approach:** refrigerating effect sets mass flow; suction density sets volume.\n\n**(i)** $100/147.0 = 0.680$ kg/s; $100/114.3 = 0.875$ kg/s.\n\n**(ii)** $\\div 35.9$: 19.0 and **24.4 L/s**.\n\n**(iii)** Critical 71.3 °C; at 60 °C $p_r$ = 0.78 and $h_{fg}$ = 105 kJ/kg.\n\n**(iv)** <mark>Subcooling</mark> moves the valve inlet back down the liquid line.\n\n**Check:** a fixed compressor that cannot take 29 % more volume loses capacity just when the load peaks. ✓\n\n:::tip A complete answer shows\n- mass flows\n- volume flows\n- critical point\n- a response\n:::\n\n**Where people slip:** assuming the mass flow stays fixed when the condensing temperature rises."
+ },
+ {
+  "id": "hv-ash-05-q23",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: what superheat costs a DX tube",
+  "stem": "*In an 8 mm R-134a DX tube at $G$ = 300 kg/m²s the convective boiling coefficient is about 3600 W/m²K at mid-tube; vapour alone gives 605 W/m²K. Per kilogram, 5 K of superheat needs 4.6 kJ while boiling from the valve needs 145 kJ.*",
+  "hint": "Area ∝ duty / h, other things equal.",
+  "parts": [
+   {
+    "stem": "What share of the duty is superheat?",
+    "marks": 1,
+    "model_answer": "4.6/149.7 = 3 %."
+   },
+   {
+    "stem": "How do the coefficients compare?",
+    "marks": 1,
+    "model_answer": "Vapour is about one sixth of the two-phase value."
+   },
+   {
+    "stem": "Estimate the share of tube length the superheat takes.",
+    "marks": 1,
+    "model_answer": "About 3 % × 6 ≈ 18 %, more since its temperature difference also shrinks."
+   },
+   {
+    "stem": "Why not run with zero superheat?",
+    "marks": 1,
+    "model_answer": "Liquid droplets would reach the compressor, and the valve could not sense the outlet."
+   }
+  ],
+  "model_answer": "**Approach:** area ∝ duty ÷ coefficient.\n\n**(i)** 3 % of the duty.\n\n**(ii)** $605/3600$ ≈ 1/6.\n\n**(iii)** <mark>About a fifth of the tube for 3 % of the duty.</mark>\n\n**(iv)** Liquid carry-over; the valve needs a measurable superheat.\n\n**Check:** this is why electronic valves that hold 3 K instead of 8 K gain coil capacity. ✓\n\n:::tip A complete answer shows\n- duty share\n- h ratio\n- length share\n- why some superheat\n:::\n\n**Where people slip:** judging the superheat zone by its share of the duty alone."
+ },
+ {
+  "id": "hv-ash-05-q24",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: inside Nusselt's film",
+  "stem": "*R-134a condenses at 40 °C on a vertical plate 0.3 m tall at 35 °C. Nusselt's theory gives a film 0.077 mm thick at the bottom ($k_l$ = 0.0747 W/m K).*",
+  "hint": "Local h = k/δ.",
+  "parts": [
+   {
+    "stem": "Find the local coefficient at the bottom.",
+    "marks": 1,
+    "model_answer": "0.0747/0.077×10⁻³ ≈ 970 W/m²K."
+   },
+   {
+    "stem": "Find the mean over the plate.",
+    "marks": 1,
+    "model_answer": "4/3 of the bottom value: about 1300 W/m²K."
+   },
+   {
+    "stem": "How does the mean change if the plate is 1.2 m tall?",
+    "marks": 1,
+    "model_answer": "Divides by 4^{1/4} = 1.41: about 920 W/m²K."
+   },
+   {
+    "stem": "Why do real long plates often beat this?",
+    "marks": 1,
+    "model_answer": "The film turns wavy, then turbulent, which thins it on average."
+   }
+  ],
+  "model_answer": "**Approach:** the film is the resistance.\n\n**(i)** $h = k/\\delta \\approx 970$ W/m²K.\n\n**(ii)** $\\bar h = \\tfrac43 h_L \\approx 1300$ W/m²K (formula: 1296).\n\n**(iii)** $\\bar h \\propto L^{-1/4}$: about 920.\n\n**(iv)** <mark>Waves thin the film</mark>; Nusselt is a lower bound for long surfaces.\n\n**Check:** the horizontal 19 mm tube gave 1990: short drainage paths win. ✓\n\n:::tip A complete answer shows\n- local h\n- mean h\n- scaling\n- waves\n:::\n\n**Where people slip:** taking the local value at the bottom as the plate's mean."
+ }
+]

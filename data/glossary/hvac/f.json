@@ -111,6 +111,25 @@
    ]
   },
   {
+   "id": "film-condensation",
+   "word": "film condensation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FILM kon-den-SAY-shun",
+   "short": "condensation in which the liquid forms a continuous film that drains off the wall",
+   "senses": [
+    {
+     "meaning": "The usual way vapour condenses on a cool wall; the film itself is the main resistance, and Nusselt's theory gives its coefficient.",
+     "example": "R-134a in film condensation on a 19 mm tube gives about 2000 W/m²K at a 5 K wall difference.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "saturation-temperature",
+    "latent-heat"
+   ]
+  },
+  {
    "id": "film-temperature",
    "word": "film temperature",
    "kind": "term",
@@ -203,6 +222,24 @@
     "throttling",
     "vapour-quality",
     "compressor"
+   ]
+  },
+  {
+   "id": "flooding",
+   "word": "flooding",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FLUD-ing",
+   "short": "the point where upward gas can no longer carry a liquid film up a pipe",
+   "senses": [
+    {
+     "meaning": "In vertical two-phase flow, the limit below which the gas is too slow to drag a liquid film upward, so the film falls back; it sets the minimum vapour velocity for oil return in suction risers.",
+     "example": "A 28 mm R-134a suction riser floods with oil below about 3.7 m/s of vapour.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "two-phase-flow"
    ]
   },
   {

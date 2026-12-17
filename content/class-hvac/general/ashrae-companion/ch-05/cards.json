@@ -1,0 +1,138 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: by volume, a two-phase tube is mostly vapour",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">x = 0.25 by mass</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">α = 0.86–0.96 by volume</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">charge = hidden liquid</text></svg>",
+  "back": "R-134a at 5 °C has a density ratio of 75: a quarter of the mass as vapour fills 86–96 % of the tube. Slip models can double the predicted charge.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: phase change gives big h, with limits",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">boiling: CHF, dryout</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">condensing: film, air</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">h in thousands W/m²K</text></svg>",
+  "back": "Nucleate boiling stops at the critical heat flux, flow boiling collapses at dryout, and the condensate film and trapped air insulate the wall.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: pressure drop is temperature drop",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">R-134a: 12 kPa = 1 K</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">R-410A: 29 kPa = 1 K</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">1 K suction ≈ 3.7 %</text></svg>",
+  "back": "Every kPa lost on the saturation line is a temperature lost; each kelvin at the suction costs about 4 % of capacity.",
+  "stars": 3
+ },
+ {
+  "id": "ch05-patterns",
+  "kind": "figure",
+  "title": "Flow patterns in an evaporator tube",
+  "svg": "ref: notes#ch05-patterns",
+  "back": "Bubbly, slug, annular, then mist after dryout. Annular gives the best coefficient; after dryout h falls to the vapour value.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "void-fraction",
+  "kind": "formula",
+  "title": "Homogeneous void fraction",
+  "tex": "\\alpha=\\dfrac{1}{1+\\dfrac{1-x}{x}\\dfrac{\\rho_g}{\\rho_l}}",
+  "legend": [
+   "α = vapour share of area",
+   "x = vapour share of mass",
+   "ρg/ρl = density ratio"
+  ],
+  "back": "With slip S, multiply the density ratio term by S; Zivi: S = cube root of ρl/ρg.",
+  "stars": 3
+ },
+ {
+  "id": "ch05-curve",
+  "kind": "figure",
+  "title": "The boiling curve",
+  "svg": "ref: notes#ch05-curve",
+  "back": "Natural convection, nucleate boiling, critical heat flux, transition, film boiling. Chillers work low on the nucleate line.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cooper",
+  "kind": "formula",
+  "title": "Cooper nucleate boiling",
+  "tex": "\\begin{gathered}h=55\\,p_r^{0.12}(-\\log p_r)^{-0.55}\\\\ \\times M^{-0.5}q''^{0.67}\\end{gathered}",
+  "legend": [
+   "pr = p/pc",
+   "M = molar mass, kg/kmol",
+   "q'' = heat flux, W/m²"
+  ],
+  "back": "R-134a at 5 °C and 20 kW/m²: about 3000 W/m²K and 6.7 K of wall superheat.",
+  "stars": 3
+ },
+ {
+  "id": "zuber",
+  "kind": "formula",
+  "title": "Zuber critical heat flux",
+  "tex": "\\begin{gathered}q''_{max}=0.131\\,h_{fg}\\rho_g^{1/2}\\\\ \\times[\\sigma g(\\rho_l-\\rho_g)]^{1/4}\\end{gathered}",
+  "legend": [
+   "σ = surface tension",
+   "hfg = latent heat"
+  ],
+  "back": "Water at 1 atm: 1.1 MW/m². R-134a at 5 °C: about 360 kW/m², far above any chiller tube.",
+  "stars": 2
+ },
+ {
+  "id": "ch05-film",
+  "kind": "figure",
+  "title": "Condensate film on tubes",
+  "svg": "ref: notes#ch05-film",
+  "back": "The film is the resistance: thin at the tube top, thick at the bottom; drips thicken lower rows. Kern: mean over N rows = N^(−1/6) of the top row.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "nusselt-tube",
+  "kind": "formula",
+  "title": "Nusselt condensation, horizontal tube",
+  "tex": "\\bar h=0.728\\left[\\dfrac{\\rho_l\\Delta\\rho\\,g\\,h'_{fg}k_l^3}{\\mu_l D\\,\\Delta T}\\right]^{1/4}",
+  "legend": [
+   "Δρ = ρl − ρg",
+   "ΔT = Tsat − Tw",
+   "D = tube diameter"
+  ],
+  "back": "R-134a at 40 °C on a 19 mm tube, 5 K: about 2000 W/m²K. A colder wall gives a thicker film.",
+  "stars": 3
+ },
+ {
+  "id": "clausius",
+  "kind": "formula",
+  "title": "Saturation slope (Clausius–Clapeyron)",
+  "tex": "\\dfrac{dT_{sat}}{dp}=\\dfrac{T_{sat}(v_g-v_l)}{h_{fg}}",
+  "legend": [
+   "Tsat = saturation temperature, K",
+   "vg − vl = volume change"
+  ],
+  "back": "Turns pressure drop into temperature drop: 0.082 K/kPa for R-134a and 0.035 K/kPa for R-410A near 5 °C.",
+  "stars": 3
+ },
+ {
+  "id": "ch05-twelve",
+  "kind": "mnemonic",
+  "title": "Kilopascals per kelvin",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Kilopascals per kelvin\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">R-134a: twelve</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">R-410A: thirty</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">(kPa per kelvin, 5 °C)</text></svg>",
+  "back": "Near 5 °C one kelvin of suction loss is about 12 kPa in R-134a and 29 kPa in R-410A or R-32.",
+  "stars": 2
+ },
+ {
+  "id": "ch05-flooded-dx",
+  "kind": "compare",
+  "title": "Flooded vs DX evaporator",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Flooded versus DX\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">flooded: pool, nucleate</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">DX: in tube, convective</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">DX: superheat 3–8 K</text></svg>",
+  "back": "Flooded: pool boiling outside tubes, big charge. DX: boiling inside tubes, small charge, superheated outlet.",
+  "stars": 2
+ }
+]
