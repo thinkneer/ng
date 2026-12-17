@@ -609,6 +609,27 @@
    ]
   },
   {
+   "id": "in-phase",
+   "word": "in phase",
+   "kind": "phrase",
+   "pos": "adverb",
+   "say": "in FAYZ",
+   "short": "reaching peaks and zeros at the same moment",
+   "senses": [
+    {
+     "meaning": "Two oscillations are in phase when they reach their maximum and zero values together.",
+     "example": "In an EM wave the electric and magnetic fields are in phase.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "amplitude"
+   ]
+  },
+  {
    "id": "inaccessible",
    "word": "inaccessible",
    "kind": "word",
@@ -1286,6 +1307,27 @@
     }
    ],
    "tip": "Close with Yours affectionately or Yours lovingly, never Yours faithfully."
+  },
+  {
+   "id": "infrared",
+   "word": "infrared",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-fruh-RED",
+   "short": "EM waves just longer than red light; felt as heat",
+   "senses": [
+    {
+     "meaning": "Electromagnetic waves from about 1 mm down to 700 nm, given out by hot bodies; used in remote controls and physiotherapy.",
+     "example": "Your skin feels the infrared from a heater before the air warms.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electromagnetic-spectrum"
+   ]
   },
   {
    "id": "infrasonic-wave",
@@ -2313,6 +2355,14 @@
      "classes": [
       "9"
      ]
+    },
+    {
+     "meaning": "Nuclides with the same mass number A but different atomic numbers Z.",
+     "example": "Tritium and helium-3 are isobars.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
@@ -2361,6 +2411,28 @@
    ]
   },
   {
+   "id": "isotone",
+   "word": "isotone",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EYE-soh-tohn",
+   "short": "nuclei with the same number of neutrons",
+   "senses": [
+    {
+     "meaning": "One of two or more nuclides with the same neutron number N but different atomic numbers.",
+     "example": "Mercury-198 and gold-197 are isotones: 118 neutrons each.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "isotope",
+    "isobar"
+   ]
+  },
+  {
    "id": "isotope",
    "word": "isotope",
    "kind": "term",
@@ -2374,6 +2446,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "Nuclides with the same atomic number Z but different neutron numbers N, and so different mass numbers.",
+     "example": "Hydrogen, deuterium and tritium are isotopes of hydrogen.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],

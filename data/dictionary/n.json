@@ -161,6 +161,50 @@
    ]
   },
   {
+   "id": "nuclear-fission",
+   "word": "nuclear fission",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NEW-klee-ur FISH-un",
+   "short": "a heavy nucleus splitting into two medium ones",
+   "senses": [
+    {
+     "meaning": "The splitting of a heavy nucleus, such as U-235 after it absorbs a slow neutron, into two medium nuclei plus 2–3 neutrons and about 200 MeV.",
+     "example": "Nuclear power stations run on fission.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "chain-reaction",
+    "nuclear-fusion"
+   ]
+  },
+  {
+   "id": "nuclear-fusion",
+   "word": "nuclear fusion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NEW-klee-ur FYOO-zhun",
+   "short": "light nuclei joining into a heavier one",
+   "senses": [
+    {
+     "meaning": "The joining of light nuclei into a heavier nucleus, releasing energy; it needs temperatures of about 10⁷ K and powers the Sun.",
+     "example": "In the Sun, fusion turns hydrogen into helium.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "nuclear-fission",
+    "binding-energy"
+   ]
+  },
+  {
    "id": "navneet",
    "word": "नवनीत",
    "kind": "word",
@@ -701,6 +745,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The attraction between nucleons that holds a nucleus together: the strongest force, short-range (a few fm), charge-independent, repulsive below about 0.8 fm.",
+     "example": "At 1 fm the nuclear force easily beats two protons' 230 N repulsion.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
@@ -721,6 +773,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A proton or neutron in a nucleus; the mass number A counts the nucleons.",
+     "example": "Uranium-235 has 235 nucleons: 92 protons and 143 neutrons.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],

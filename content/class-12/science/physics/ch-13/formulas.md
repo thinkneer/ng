@@ -16,4 +16,4 @@ Mass defect $\Delta M=[Zm_p+(A-Z)m_n]-M$;   $E_b=\Delta M\,c^2$;   $Q=(\Sigma m_
 - Fission: ${}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}\to{}^{144}_{56}\text{Ba}+{}^{89}_{36}\text{Kr}+3\,{}^{1}_{0}\text{n}+{\approx}\,200$ MeV.
 - Fusion (Sun): $4\,{}^{1}_{1}\text{H}+2e^-\to{}^{4}_{2}\text{He}+2\nu+6\gamma+26.7$ MeV.
 - $Q>0$: exothermic. $Q$ = (total BE of products) − (total BE of reactants).
-- Constants: $m_p=1.007276$ u, $m_n=1.008665$ u, $N_A=6.02\times10^{23}$ mol⁻¹. Not in boards: radioactivity, decay law, isotopes/isobars as a topic.
+- Constants: $m_p=1.007276$ u, $m_n=1.008665$ u, $N_A=6.02\times10^{23}$ mol⁻¹. Not in boards: radioactivity and the decay law.

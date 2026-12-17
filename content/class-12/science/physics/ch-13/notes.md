@@ -1,6 +1,6 @@
 # Ch 13 · Nuclei
 
-Chapter 12 found a tiny nucleus at the centre of every atom. This chapter looks inside it: what it is made of, how big and how dense it is, why it holds together at all when its protons repel each other, and how rearranging nuclei releases the enormous energy of nuclear reactors and the Sun.
+Chapter 12 found a tiny [[nucleus]] at the centre of every atom. This chapter looks inside it: what it is made of, how big and how dense it is, why it holds together at all when its protons repel each other, and how rearranging nuclei releases the enormous energy of nuclear reactors and the Sun.
 
 :::tip You need from earlier
 - **Structure of the atom** (Ch 12): a tiny, heavy nucleus.
@@ -11,9 +11,13 @@ Chapter 12 found a tiny nucleus at the centre of every atom. This chapter looks 
 
 ## Composition and size of the nucleus
 
-A nucleus contains **protons** (charge $+e$) and **neutrons** (no charge), together called **nucleons**. The atomic number $Z$ is the number of protons, the neutron number $N$ the number of neutrons, and the mass number $A=Z+N$ the total number of nucleons. A nucleus is written $^A_ZX$, for example $^{197}_{79}$Au.
+A nucleus contains **[[protons|proton]]** (charge $+e$) and **[[neutrons|neutron]]** (no charge), together called **[[nucleons|nucleon]]**. The [[atomic number|atomic-number]] $Z$ is the number of protons, the neutron number $N$ the number of neutrons, and the [[mass number|mass-number]] $A=Z+N$ the total number of nucleons. A nucleus is written $^A_ZX$, for example $^{197}_{79}$Au.
 
-Nuclear masses are measured in **atomic mass units**: 1 u is one-twelfth of the mass of a carbon-12 atom, $1.660539\times10^{-27}$ kg. A proton is 1.007276 u and a neutron 1.008665 u, slightly heavier.
+Nuclear masses are measured in **[[atomic mass units|atomic-mass-unit]]**: 1 u is one-twelfth of the mass of a carbon-12 atom, $1.660539\times10^{-27}$ kg. A proton is 1.007276 u and a neutron 1.008665 u, slightly heavier.
+
+Nuclei of the same element can differ in $N$. Same $Z$, different $A$: [[isotopes|isotope]], such as ${}^1_1\text{H}$, ${}^2_1\text{H}$ and ${}^3_1\text{H}$. Same $A$, different $Z$: [[isobars|isobar]], such as ${}^3_1\text{H}$ and ${}^3_2\text{He}$. Same $N$, different $Z$: [[isotones|isotone]], such as ${}^{198}_{80}\text{Hg}$ and ${}^{197}_{79}\text{Au}$ (118 neutrons each).
+
+<aside class="side-note"><b>Side note:</b> Isotopes of an element behave the same in chemistry, because chemistry depends on the electrons and so on $Z$ alone. That is why a breath test for the stomach bacterium <i>H. pylori</i> can use urea made with stable carbon-13: the bacteria split it, and extra carbon-13 in the breathed-out CO₂ shows they are there.</aside>
 
 Scattering experiments show that nuclei are roughly spherical, with a radius that grows as the cube root of the mass number.
 
@@ -62,13 +66,13 @@ note: Eight times the mass number only doubles the radius. Volume ∝ A and mass
 
 ## Mass–energy and mass defect
 
-Einstein showed that mass is a form of energy: a mass $m$ is equivalent to energy $E=mc^2$. In nuclear physics it is convenient to remember that 1 u of mass corresponds to 931.5 MeV.
+Einstein showed that mass is a form of energy ([[mass–energy equivalence|mass-energy-equivalence]]): a mass $m$ is equivalent to energy $E=mc^2$. In nuclear physics it is convenient to remember that 1 u of mass corresponds to 931.5 MeV.
 
 :::formula Mass–energy equivalence
 $E=mc^2$;   1 u $\equiv931.5$ MeV
 :::
 
-Add up the masses of the separate protons and neutrons in a nucleus and compare with the measured mass of the nucleus: the nucleus is always **lighter**. The difference is the **mass defect**.
+Add up the masses of the separate protons and neutrons in a nucleus and compare with the measured mass of the nucleus: the nucleus is always **lighter**. The difference is the **[[mass defect|mass-defect]]**.
 
 :::formula Mass defect and binding energy
 $\Delta M=\left[Zm_p+(A-Z)m_n\right]-M_\text{nucleus}$
@@ -76,7 +80,7 @@ $\Delta M=\left[Zm_p+(A-Z)m_n\right]-M_\text{nucleus}$
 Binding energy $E_b=\Delta M\,c^2$ ($=\Delta M$ in u × 931.5 MeV)
 :::
 
-Where did the mass go? When nucleons come together to form a nucleus, energy is released, and that energy carries away the mass $\Delta M$. To pull the nucleus apart into separate nucleons you must put the same energy back. That is the **binding energy**: the energy needed to separate a nucleus completely into its nucleons. The larger it is, the more tightly bound the nucleus.
+Where did the mass go? When nucleons come together to form a nucleus, energy is released, and that energy carries away the mass $\Delta M$. To pull the nucleus apart into separate nucleons you must put the same energy back. That is the **[[binding energy|binding-energy]]**: the energy needed to separate a nucleus completely into its nucleons. The larger it is, the more tightly bound the nucleus.
 
 :::skeleton Worked example: binding energy
 *Find the binding energy of $^{16}_8$O (nuclear mass 15.99053 u). Take $m_p=1.00728$ u, $m_n=1.00867$ u.*
@@ -99,6 +103,14 @@ unit: MeV per nucleon
 dp: 2
 step: $E_b=\Delta M\times931.5={{dm}}\times931.5={{Eb}}$ MeV
 step: $\dfrac{E_b}{A}=\dfrac{ {{Eb}} }{ {{A}} }=$ **{{Eb/A:2}} MeV per nucleon**
+```
+
+```ng-video
+id: watch-mass-defect
+title: Mass defect and binding energy | Nuclear chemistry | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=9b8qZ6OHZ5s
+channel: Khan Academy Organic Chemistry
+note: Then work out the mass defect and binding energy of helium-4 on paper ($m_\text{He}=4.00151$ u for the nucleus).
 ```
 
 ```ng-mnemonic
@@ -134,7 +146,7 @@ Features of the curve, all asked often:
 - It is lower for light nuclei ($A<30$), with He-4, C-12 and O-16 standing out as unusually stable.
 - It falls gradually for heavy nuclei (about 7.6 MeV for uranium), because the growing Coulomb repulsion between many protons loosens them.
 
-The curve tells us where nuclear energy comes from. Splitting a heavy nucleus into two medium ones (**fission**), or joining two light nuclei into a heavier one (**fusion**), moves the nucleons towards the peak, to a more tightly bound state. The increase in total binding energy is released.
+The curve tells us where nuclear energy comes from. Splitting a heavy nucleus into two medium ones (**[[fission|nuclear-fission]]**), or joining two light nuclei into a heavier one (**[[fusion|nuclear-fusion]]**), moves the nucleons towards the peak, to a more tightly bound state. The increase in total binding energy is released.
 
 ```ng-draw
 id: draw-be-curve
@@ -161,7 +173,7 @@ lines: 3
 
 ## The nuclear force
 
-Protons in a nucleus are only a few femtometres apart, so their Coulomb repulsion is huge. Something much stronger must hold the nucleus together. That is the **nuclear force**, with some unusual properties:
+Protons in a nucleus are only a few femtometres apart, so their Coulomb repulsion is huge. Something much stronger must hold the nucleus together. That is the **[[nuclear force|nuclear-force]]**, with some unusual properties:
 
 - It is the **strongest** force known, much stronger than the Coulomb force at nuclear distances.
 - It is **short-range**: strongly attractive at about 1 fm, negligible beyond a few femtometres. That is why it saturates.
@@ -195,6 +207,19 @@ svg: ref: notes#ch13-force
 time: 2
 ```
 
+```ng-numerical
+id: proton-repulsion
+title: How strongly do two protons repel?
+question: Two protons in a nucleus are {{r}} fm apart. Find the Coulomb force of repulsion between them. ($k=9\times10^9$ N m² C⁻², $e=1.6\times10^{-19}$ C)
+var: r | 1 | 4 | 0.5
+answer: 230.4/r^2
+unit: N
+dp: 1
+tol: 2
+step: $F=\dfrac{ke^2}{r^2}=\dfrac{9\times10^9\times(1.6\times10^{-19})^2}{({{r}}\times10^{-15})^2}$
+step: $F=$ **{{230.4/r^2:1}} N**, the weight of a few kilograms acting on one proton: only a much stronger attraction can hold the nucleus together.
+```
+
 **In one breath:** The nuclear force is the strongest force, short-range (a few fm), attractive at about 1 fm and repulsive below 0.8 fm, and the same between any two nucleons.
 
 ## Nuclear energy: fission and fusion
@@ -203,7 +228,9 @@ time: 2
 
 $$\begin{aligned}{}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}&\rightarrow{}^{236}_{92}\text{U}\\&\rightarrow{}^{144}_{56}\text{Ba}+{}^{89}_{36}\text{Kr}+3\,{}^{1}_{0}\text{n}+\text{energy}\end{aligned}$$
 
-The energy appears mostly as kinetic energy of the fragments. Because each fission releases more neutrons, which can cause further fissions, a **chain reaction** is possible. In a nuclear reactor it is controlled so that, on average, exactly one neutron from each fission causes another.
+The energy appears mostly as kinetic energy of the fragments. Because each fission releases more neutrons, which can cause further fissions, a **[[chain reaction|chain-reaction]]** is possible. In a nuclear reactor it is controlled so that, on average, exactly one neutron from each fission causes another: a [[moderator]] (water, heavy water or graphite) slows the fast neutrons so that U-235 can capture them, and [[control rods|control-rod]] of cadmium or boron soak up the extra ones.
+
+<aside class="side-note"><b>Side note:</b> Reactors also make isotopes for hospitals. Molybdenum-99, one of the fragments of U-235 fission, decays into technetium-99m, the tracer used in tens of millions of scans of bones, heart and kidneys every year.</aside>
 
 **Fusion.** When two very light nuclei join to form a heavier one, energy is released too. In the Sun, a chain of reactions effectively turns four hydrogen nuclei into one helium nucleus, releasing about 26.7 MeV:
 
@@ -241,6 +268,14 @@ step: U-236 splits into two medium nuclei (e.g. Ba and Kr), releasing about 200 
 step: Two or three fast neutrons are released.
 step: Each of these can split another U-235 nucleus, so the number of fissions can multiply.
 step: In a reactor, control rods absorb extra neutrons so that on average exactly one neutron from each fission causes another.
+```
+
+```ng-video
+id: watch-fission
+title: Nuclear fission | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=5jDFqpoTgDo
+channel: Khan Academy
+note: Then draw the chain reaction for three generations of neutrons and mark where a control rod would stop it growing.
 ```
 
 ```ng-numerical

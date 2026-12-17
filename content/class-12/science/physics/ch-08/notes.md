@@ -10,7 +10,7 @@ Chapters 4 to 7 showed that a changing magnetic field makes an electric field (i
 
 ## Displacement current
 
-Ampère's law says $\oint\vec B\cdot d\vec l=\mu_0I$, where $I$ is the current through any surface bounded by the loop. Maxwell spotted a problem with a charging capacitor.
+[[Ampère's law|amperes-circuital-law]] says $\oint\vec B\cdot d\vec l=\mu_0I$, where $I$ is the current through any surface bounded by the loop. Maxwell spotted a problem with a charging [[capacitor]].
 
 ```ng-figure
 id: ch08-displacement
@@ -25,7 +25,7 @@ part: 140, 40 | Plate +q | Charge grows, so the field in the gap grows.
 
 Take a small loop round the wire leading to one plate. For a flat surface bounded by the loop, the wire's current $i_c$ passes through it, so $\oint\vec B\cdot d\vec l=\mu_0i_c$. Now stretch the surface, keeping the same loop, into a pouch that passes between the plates. No charge crosses the gap, so the current through this surface is zero. Same loop, same $\oint\vec B\cdot d\vec l$, two different answers: the law as written cannot be right.
 
-What does exist in the gap is a **changing electric field**. As the plates charge, $E=Q/\varepsilon_0A$ grows, and so does the electric flux $\Phi_E=EA=Q/\varepsilon_0$. Its rate of change is $\frac{d\Phi_E}{dt}=\frac{1}{\varepsilon_0}\frac{dQ}{dt}=\frac{i_c}{\varepsilon_0}$. So $\varepsilon_0\frac{d\Phi_E}{dt}$ is exactly equal to the current in the wire. Maxwell called this term the **displacement current** and added it to Ampère's law.
+What does exist in the gap is a **changing electric field**. As the plates charge, $E=Q/\varepsilon_0A$ grows, and so does the [[electric flux|electric-flux]] $\Phi_E=EA=Q/\varepsilon_0$. Its rate of change is $\frac{d\Phi_E}{dt}=\frac{1}{\varepsilon_0}\frac{dQ}{dt}=\frac{i_c}{\varepsilon_0}$. So $\varepsilon_0\frac{d\Phi_E}{dt}$ is exactly equal to the current in the wire. Maxwell called this term the **[[displacement current|displacement-current]]** and added it to Ampère's law.
 
 :::formula Displacement current
 $i_d=\varepsilon_0\dfrac{d\Phi_E}{dt}$
@@ -79,7 +79,7 @@ row: Makes a B field | yes | yes
 
 ## Electromagnetic waves and their properties
 
-A charge at rest has only an electric field. A charge moving steadily (a current) also has a magnetic field, but neither changes. An **accelerated** charge is different: its fields change, the changing fields create each other, and energy is radiated outward as an electromagnetic wave. A charge oscillating with frequency $\nu$ radiates an EM wave of the same frequency; that is how a radio aerial transmits.
+A charge at rest has only an electric field. A charge moving steadily (a current) also has a magnetic field, but neither changes. An **accelerated** charge is different: its fields change, the changing fields create each other, and energy is radiated outward as an [[electromagnetic wave|electromagnetic-wave]]. A charge oscillating with [[frequency]] $\nu$ radiates an EM wave of the same frequency; that is how a radio aerial transmits.
 
 ```ng-figure
 id: ch08-wave
@@ -102,18 +102,18 @@ $k=\dfrac{2\pi}{\lambda}$, $\omega=2\pi\nu$, $c=\nu\lambda=\dfrac{\omega}{k}$
 
 The properties to know:
 
-- EM waves are **transverse**: $\vec E$ and $\vec B$ are perpendicular to each other and to the direction of travel, which is the direction of $\vec E\times\vec B$.
-- $E$ and $B$ oscillate **in phase**, reaching their peaks together.
+- EM waves are **[[transverse|transverse-wave]]**: $\vec E$ and $\vec B$ are perpendicular to each other and to the direction of travel, which is the direction of $\vec E\times\vec B$.
+- $E$ and $B$ oscillate **[[in phase|in-phase]]**, reaching their peaks together.
 - They need **no medium**: they travel through vacuum.
-- Their speed in vacuum is set by the constants of electricity and magnetism, and comes out equal to the measured speed of light. That is how Maxwell realised light is an EM wave.
+- Their speed in vacuum is set by the constants of electricity and magnetism (the [[permittivity]] $\varepsilon_0$ and [[permeability]] $\mu_0$ of free space), and comes out equal to the measured speed of light. That is how Maxwell realised light is an EM wave.
 
 :::formula Speed of EM waves
 In vacuum $c=\dfrac{1}{\sqrt{\mu_0\varepsilon_0}}=3\times10^8$ m s⁻¹;   in a medium $v=\dfrac{1}{\sqrt{\mu\varepsilon}}$
 
-Ratio of amplitudes: $\dfrac{E_0}{B_0}=c$
+Ratio of [[amplitudes|amplitude]]: $\dfrac{E_0}{B_0}=c$
 :::
 
-- EM waves carry **energy** and **momentum**, so they exert a pressure on a surface (radiation pressure). Energy is shared equally between the electric and magnetic fields.
+- EM waves carry **energy** and **momentum**, so they exert a pressure on a surface ([[radiation pressure|radiation-pressure]]). Energy is shared equally between the electric and magnetic fields.
 
 :::skeleton Worked example: amplitudes
 *The magnetic field of an EM wave in vacuum has amplitude $B_0=4\times10^{-8}$ T. Find the amplitude of the electric field.*
@@ -176,7 +176,7 @@ time: 3
 
 ## The electromagnetic spectrum
 
-All EM waves travel at $c$ in vacuum; they differ only in wavelength (and so frequency). Arranged in order they form the **electromagnetic spectrum**. There are no sharp boundaries; neighbouring regions overlap.
+All EM waves travel at $c$ in vacuum; they differ only in [[wavelength]] (and so frequency). Arranged in order they form the **[[electromagnetic spectrum|electromagnetic-spectrum]]**. There are no sharp boundaries; neighbouring regions overlap.
 
 ```ng-figure
 id: ch08-spectrum
@@ -230,10 +230,14 @@ row: Gamma rays | [[cancer treatment]]
 
 A few facts that come up in 1-mark questions:
 
-- Microwave ovens heat food because microwaves at the right frequency are absorbed by water molecules.
-- Infrared is sometimes called heat waves; it keeps the Earth warm through the greenhouse effect.
-- The ozone layer absorbs most ultraviolet from the Sun; UV in large doses harms the skin and eyes.
-- Order of increasing frequency: radio, microwave, infrared, visible, UV, X-rays, gamma. Wavelength runs the other way.
+- Microwave ovens heat food because [[microwaves|microwave]] at the right frequency are absorbed by water molecules.
+- [[Infrared]] is sometimes called heat waves; it keeps the Earth warm through the [[greenhouse effect|greenhouse-effect]].
+- The [[ozone layer|ozone-layer]] absorbs most [[ultraviolet]] from the Sun; UV in large doses harms the skin and eyes.
+- Order of increasing frequency: radio, microwave, infrared, visible, UV, [[X-rays|x-ray]], [[gamma rays|gamma-ray]]. Wavelength runs the other way.
+
+<aside class="side-note"><b>Side note:</b> A pulse oximeter on a fingertip shines red light (about 660 nm) and infrared (about 940 nm) through it. Blood rich in oxygen absorbs more infrared and less red than blood poor in oxygen, so the ratio of the two signals gives the oxygen saturation, and its rise and fall with each heartbeat gives the pulse.</aside>
+
+<aside class="side-note"><b>Side note:</b> Bones look white on an X-ray picture because calcium, a heavier atom, absorbs X-rays far more strongly than the light atoms (H, C, O) of soft tissue. A CT scanner takes such pictures from many angles and builds slices of the body by computer.</aside>
 
 :::tip Remember the order
 Use "**R**aging **M**artians **I**nvaded **V**enus **U**sing **X**-ray **G**uns": radio, microwave, infrared, visible, ultraviolet, X-rays, gamma (increasing frequency).
@@ -245,6 +249,14 @@ title: Order of the EM spectrum
 trick: **"Raging Martians Invaded Venus Using X-ray Guns"**
 meaning: Radio, Microwave, Infrared, Visible, Ultraviolet, X-rays, Gamma: increasing frequency, decreasing wavelength.
 prompt: Arrange the EM spectrum in order of increasing frequency.
+```
+
+```ng-video
+id: watch-em-spectrum
+title: Electromagnetic waves and the electromagnetic spectrum | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=7eutept5h0Q
+channel: khanacademymedicine
+note: Then write the seven bands in order of increasing frequency from memory and put one use beside each.
 ```
 
 ```ng-graph
