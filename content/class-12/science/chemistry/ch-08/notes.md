@@ -1,21 +1,35 @@
 # Ch 8 · Aldehydes, Ketones and Carboxylic Acids
 
-Vanilla, cinnamon, the sharpness of vinegar, the sting of an ant: these smells and tastes come from compounds built around the carbonyl group, C=O. This chapter carries the highest marks in organic chemistry, and it looks long, but nearly everything in it follows from one picture: the carbon of C=O is short of electrons, so electron-rich species attack it. Aldehydes and ketones let the attacker *add*. Carboxylic acids have an –OH on the same carbon, which makes them acids and changes what the carbon will do.
+Vanilla, cinnamon, the sharpness of vinegar, the sting of an ant: these smells and tastes come from compounds built around the [[carbonyl group|carbonyl-group]], C=O. This chapter carries the highest marks in organic chemistry, and it looks long, but nearly everything in it follows from one picture: the carbon of C=O is short of electrons, so electron-rich species attack it. Aldehydes and ketones let the attacker *add* ([[nucleophilic addition|nucleophilic-addition]]). Carboxylic acids have an –OH on the same carbon, which makes them acids and changes what the carbon will do.
 
 :::tip You need from earlier
 - **Polarity of bonds and electronegativity** (Class 11, Chemical Bonding).
-- **Resonance and inductive effect** (Class 11, Organic Chemistry: Some Basic Principles).
+- **[[Resonance|resonance]] and [[inductive effect|inductive-effect]]** (Class 11, Organic Chemistry: Some Basic Principles).
 - **Oxidation of alcohols** (Ch 7 Alcohols, Phenols and Ethers).
 - **Acid strength and $pK_a$** (Class 11, Equilibrium).
 :::
 
 ## The carbonyl group
 
-In an **aldehyde** the carbonyl carbon carries at least one hydrogen (R–CHO). In a **ketone** it carries two carbon groups (R–CO–R′). In a **carboxylic acid** it carries an –OH (R–COOH).
+In an **[[aldehyde]]** the carbonyl carbon carries at least one hydrogen (R–CHO). In a **[[ketone]]** it carries two carbon groups (R–CO–R′). In a **[[carboxylic acid|carboxylic-acid]]** it carries an –OH (R–COOH).
 
-The carbonyl carbon is sp$^2$ hybridised, so the three atoms attached to it lie in a plane with angles of about 120°, and the C=O bond is one σ bond plus one π bond. Oxygen is much more electronegative than carbon and pulls the shared electrons, especially the loose π pair, towards itself. The result is a strongly polar bond: carbon is partially positive and an **electrophile**; oxygen is partially negative.
+The carbonyl carbon is sp$^2$ [[hybridised|hybridisation]], so the three atoms attached to it lie in a plane with angles of about 120°, and the C=O bond is one σ bond plus one π bond. Oxygen is much more [[electronegative|electronegativity]] than carbon and pulls the shared electrons, especially the loose π pair, towards itself. The result is a strongly polar bond: carbon is partially positive and an **[[electrophile]]**; oxygen is partially negative.
 
 That polarity raises the boiling points of aldehydes and ketones above those of hydrocarbons and ethers of similar mass. But they have no O–H, so they cannot hydrogen-bond with each other and they boil below the corresponding alcohols. They can accept hydrogen bonds from water, so the small ones, methanal, ethanal and propanone, mix with water completely.
+
+<aside class="side-note"><b>Side note:</b> When the body runs short of usable glucose, as in fasting or uncontrolled diabetes, the liver turns fats into ketone bodies; one of them is propanone, which leaves through the lungs and gives the breath a fruity smell.</aside>
+
+```ng-fill
+id: carbonyl-family-boiling
+title: Family and boiling point (molar masses about 58–60)
+cols: Compound | Family | Boiling-point rank
+row: butane, $\ce{C4H10}$ | alkane | [[lowest: only weak dispersion forces]]
+row: propanal, $\ce{CH3CH2CHO}$ | [[aldehyde]] | [[middle: polar C=O, no O–H]]
+row: propanone, $\ce{CH3COCH3}$ | [[ketone]] | [[middle: polar C=O, no O–H]]
+row: propan-1-ol, $\ce{C3H7OH}$ | alcohol | [[highest: hydrogen bonds]]
+```
+
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/ChinChemLett/status/1868640216917106918">Functional groups in organic chemistry</a> · Chinese Chemical Letters (@ChinChemLett), 2024. A one-page chart (by Compound Interest) of the functional groups; find every group that contains C=O and copy just those into your notes with one example each. <i>Opens X in a new tab.</i></aside>
 
 **In one breath:** The carbonyl carbon is flat, sp$^2$ and electron-poor; the polar C=O gives boiling points between ethers and alcohols and lets small aldehydes and ketones dissolve in water.
 
@@ -39,9 +53,9 @@ The remaining methods are named reactions, and the common thread for aldehydes i
 **Gatterman–Koch reaction:** $\begin{gathered}\ce{C6H6 + CO + HCl}\\ \ce{->[anhyd. AlCl3/CuCl] C6H5CHO}\end{gathered}$
 :::
 
-In the Rosenmund reduction the palladium catalyst is deliberately weakened ("poisoned") by barium sulphate so that it reduces the acid chloride to the aldehyde and no further. Nitriles and esters can also be reduced to aldehydes with DIBAL-H. In the Etard reaction, chromyl chloride oxidises the methyl group of toluene only as far as the aldehyde.
+In the Rosenmund reduction the palladium [[catalyst]] is deliberately weakened ("poisoned") by barium sulphate so that it reduces the acid chloride to the aldehyde and no further. Nitriles and esters can also be reduced to aldehydes with DIBAL-H. In the Etard reaction, chromyl chloride oxidises the methyl group of toluene only as far as the aldehyde.
 
-Ketones have their own routes. An acid chloride reacts with a dialkylcadmium: $\begin{gathered}\ce{2RCOCl + R{'}2Cd}\\ \ce{-> 2RCOR{'} + CdCl2}\end{gathered}$. A nitrile treated with a Grignard reagent and then hydrolysed gives a ketone. And **Friedel–Crafts acylation** puts an acyl group on a benzene ring: $\begin{gathered}\ce{C6H6 + CH3COCl}\\ \ce{->[anhyd. AlCl3] C6H5COCH3}\\ \text{+ }\ce{HCl}\end{gathered}$, giving acetophenone.
+Ketones have their own routes. An acid chloride reacts with a dialkylcadmium: $\begin{gathered}\ce{2RCOCl + R{'}2Cd}\\ \ce{-> 2RCOR{'} + CdCl2}\end{gathered}$. A nitrile treated with a [[Grignard reagent|grignard-reagent]] and then hydrolysed gives a ketone. And **Friedel–Crafts acylation** puts an acyl group on a benzene ring: $\begin{gathered}\ce{C6H6 + CH3COCl}\\ \ce{->[anhyd. AlCl3] C6H5COCH3}\\ \text{+ }\ce{HCl}\end{gathered}$, giving acetophenone.
 
 ```ng-fill
 id: aldehyde-routes
@@ -65,7 +79,7 @@ prompt: Which reaction turns a nitrile into an aldehyde?
 
 ## Nucleophilic addition: the central reaction
 
-Because the carbonyl carbon is electron-poor, a nucleophile attacks it. The mechanism is the same every time.
+Because the carbonyl carbon is electron-poor, a [[nucleophile]] attacks it. The mechanism is the same every time.
 
 :::skeleton Mechanism: nucleophilic addition (HCN as the example)
 Step 1, the base generates the nucleophile: $\ce{HCN + OH- <=> CN- + H2O}$ [½]
@@ -77,7 +91,7 @@ Step 3 (fast), the alkoxide picks up a proton to give the cyanohydrin, with –O
 
 Pure HCN reacts very slowly because it is a weak acid and supplies few cyanide ions. A trace of base makes the far stronger nucleophile $\ce{CN-}$, and the reaction speeds up.
 
-**Aldehydes are more reactive than ketones**, for two reasons. *Steric:* a ketone has two alkyl groups crowding the carbon, an aldehyde only one. *Electronic:* alkyl groups release electrons and reduce the positive charge on the carbon, and a ketone has two of them. So the order is methanal > ethanal > propanone. Benzaldehyde is less reactive than an aliphatic aldehyde, because resonance with the ring feeds electron density to the carbonyl carbon.
+**Aldehydes are more reactive than ketones**, for two reasons. *[[Steric|steric-hindrance]]:* a ketone has two alkyl groups crowding the carbon, an aldehyde only one. *Electronic:* alkyl groups release electrons and reduce the positive charge on the carbon, and a ketone has two of them. So the order is methanal > ethanal > propanone. Benzaldehyde is less reactive than an aliphatic aldehyde, because resonance with the ring feeds electron density to the carbonyl carbon.
 
 Other nucleophiles follow the same pattern:
 
@@ -140,6 +154,14 @@ row: semicarbazide | [[semicarbazone]]
 row: 2,4-DNP | [[2,4-dinitrophenylhydrazone (orange-red precipitate)]]
 ```
 
+```ng-video
+id: watch-nucleophilic-addition
+title: Mechanism of nucleophilic addition reactions | Aldehydes and Ketones | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=6yFzZu_SxHI
+channel: Khan Academy India - English
+note: Then draw, on paper, the mechanism for HCN adding to propanone, marking where carbon changes from sp² to sp³.
+```
+
 **In one breath:** A nucleophile attacks the electron-poor carbon to give a tetrahedral intermediate, which is then protonated. Aldehydes beat ketones for steric and electronic reasons, and $\ce{H2N-Z}$ reagents add then lose water to give C=N products.
 
 ## Reduction, oxidation and the tests that tell them apart
@@ -154,11 +176,11 @@ row: 2,4-DNP | [[2,4-dinitrophenylhydrazone (orange-red precipitate)]]
 
 **Oxidation** is where aldehydes and ketones part company. An aldehyde has a hydrogen on the carbonyl carbon and is oxidised very easily to a carboxylic acid, even by mild reagents. A ketone has none; it resists, and only drastic conditions break it up. Two mild oxidants turn this difference into tests.
 
-**Tollens' test.** Ammoniacal silver nitrate is reduced by any aldehyde to metallic silver, which coats the test tube as a mirror: $\begin{gathered}\ce{RCHO + 2[Ag(NH3)2]+}\\ \text{+ }\ce{3OH-}\\ \ce{-> RCOO- + 2Ag + 2H2O}\\ \text{+ }\ce{4NH3}\end{gathered}$. Ketones give nothing.
+**[[Tollens' test|tollens-reagent]].** Ammoniacal silver nitrate is reduced by any aldehyde to metallic silver, which coats the test tube as a mirror: $\begin{gathered}\ce{RCHO + 2[Ag(NH3)2]+}\\ \text{+ }\ce{3OH-}\\ \ce{-> RCOO- + 2Ag + 2H2O}\\ \text{+ }\ce{4NH3}\end{gathered}$. Ketones give nothing.
 
-**Fehling's test.** An alkaline copper(II) tartrate solution is reduced by *aliphatic* aldehydes to a red-brown precipitate of copper(I) oxide: $\begin{gathered}\ce{RCHO + 2Cu^2+ + 5OH-}\\ \ce{-> RCOO- + Cu2O + 3H2O}\end{gathered}$. Aromatic aldehydes such as benzaldehyde do not respond.
+**[[Fehling's test|fehlings-solution]].** An alkaline copper(II) tartrate solution is reduced by *aliphatic* aldehydes to a red-brown precipitate of copper(I) oxide: $\begin{gathered}\ce{RCHO + 2Cu^2+ + 5OH-}\\ \ce{-> RCOO- + Cu2O + 3H2O}\end{gathered}$. Aromatic aldehydes such as benzaldehyde do not respond.
 
-**Iodoform test.** This one picks out a structure, not a family. Any compound with a $\ce{CH3CO-}$ group, or a $\ce{CH3CH(OH)-}$ group that can be oxidised to one, reacts with iodine and sodium hydroxide to give a yellow precipitate of iodoform, $\ce{CHI3}$. Ethanal, propanone, acetophenone, ethanol and propan-2-ol give it; methanal, propanal, pentan-3-one and benzaldehyde do not.
+**[[Iodoform test|iodoform-test]].** This one picks out a structure, not a family. Any compound with a $\ce{CH3CO-}$ group, or a $\ce{CH3CH(OH)-}$ group that can be oxidised to one, reacts with iodine and sodium hydroxide to give a yellow precipitate of iodoform, $\ce{CHI3}$. Ethanal, propanone, acetophenone, ethanol and propan-2-ol give it; methanal, propanal, pentan-3-one and benzaldehyde do not.
 
 :::tip
 Benzaldehyde gives Tollens' test but **not** Fehling's. That pair of results separates an aromatic aldehyde from an aliphatic one.
@@ -213,13 +235,23 @@ meaning: $\ce{CH3CO-}$ compounds (and $\ce{CH3CH(OH)-}$, which oxidise to them) 
 prompt: Which group must a compound have to give the iodoform test?
 ```
 
+```ng-video
+id: watch-tollens
+title: Oxidation of aldehydes using Tollens' reagent | Grade 12 | Chemistry | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=Y4y5lDLEBKc
+channel: Khan Academy India - English
+note: Then write the balanced ionic equation for the silver mirror on paper and say why a ketone gives no mirror.
+```
+
+<aside class="side-note"><b>Side note:</b> Benedict's solution, a gentler cousin of Fehling's (copper(II) with citrate), was long used to test urine for glucose: the open-chain form of glucose has an aldehyde group and reduces copper(II) to red-brown copper(I) oxide. Enzyme strips have largely replaced it.</aside>
+
 **In one breath:** Clemmensen and Wolff–Kishner turn C=O into $\ce{CH2}$. Aldehydes are easily oxidised and give Tollens' (all) and Fehling's (aliphatic only); ketones do not; iodoform detects the $\ce{CH3CO-}$ group.
 
 ## The α-hydrogen: aldol and Cannizzaro
 
-The carbon next to the carbonyl group is the α-carbon, and its hydrogens are unusually acidic. The carbonyl group pulls electrons away, and when a base removes an α-hydrogen the negative charge left behind is shared with the oxygen by resonance. This **enolate ion** is a carbon nucleophile, and it can attack another carbonyl molecule.
+The carbon next to the carbonyl group is the α-carbon, and its hydrogens are unusually acidic. The carbonyl group pulls electrons away, and when a base removes an α-hydrogen the negative charge left behind is shared with the oxygen by resonance. This **[[enolate ion|enolate]]** is a carbon nucleophile, and it can attack another carbonyl molecule.
 
-That is the **aldol reaction**. In dilute alkali, two molecules of an aldehyde or ketone *with* α-hydrogen join: the α-carbon of one bonds to the carbonyl carbon of the other. The product has both an –OH and a carbonyl group, a β-hydroxy aldehyde ("ald-ol") or ketone. On heating it loses water to give an α,β-unsaturated compound; the whole sequence is aldol condensation.
+That is the **[[aldol reaction|aldol-reaction]]**. In dilute alkali, two molecules of an aldehyde or ketone *with* α-hydrogen join: the α-carbon of one bonds to the carbonyl carbon of the other. The product has both an –OH and a carbonyl group, a β-hydroxy aldehyde ("ald-ol") or ketone. On heating it loses water to give an α,β-unsaturated compound; the whole sequence is aldol condensation.
 
 :::formula Aldol condensation
 **Aldol condensation:** $\begin{gathered}\ce{2CH3CHO}\\ \ce{->[dil. NaOH] CH3CH(OH)CH2CHO}\\ \ce{->[heat] CH3CH=CHCHO}\\ \text{+ }\ce{H2O}\end{gathered}$
@@ -229,7 +261,7 @@ That is the **aldol reaction**. In dilute alkali, two molecules of an aldehyde o
 
 If two different carbonyl compounds are used and both have α-hydrogens, four products form (**cross aldol**), which is rarely useful. If only one of them has α-hydrogens, a single main product results: benzaldehyde and acetophenone give benzalacetophenone.
 
-What if there is *no* α-hydrogen? Then aldol is impossible, and with concentrated alkali something else happens. One molecule of the aldehyde is oxidised to the acid salt while another is reduced to the alcohol. This self oxidation–reduction (disproportionation) is the **Cannizzaro reaction**.
+What if there is *no* α-hydrogen? Then aldol is impossible, and with concentrated alkali something else happens. One molecule of the aldehyde is oxidised to the acid salt while another is reduced to the alcohol. This self oxidation–reduction ([[disproportionation]]) is the **[[Cannizzaro reaction|cannizzaro-reaction]]**.
 
 :::formula Cannizzaro reaction
 **Cannizzaro reaction:** $\begin{gathered}\ce{2HCHO + KOH(conc.)}\\ \ce{-> CH3OH + HCOOK}\end{gathered}$
@@ -281,6 +313,17 @@ audience: admin
 note: The mechanism here goes beyond what the board asks. Write the aldol and aldol-condensation products of ethanal on paper.
 ```
 
+```ng-fill
+id: aldol-or-cannizzaro
+title: Aldol or Cannizzaro?
+cols: Compound + alkali | Reaction | Why
+row: ethanal + dil. NaOH | [[aldol]] | has α-hydrogens
+row: methanal + conc. KOH | [[Cannizzaro]] | [[no α-carbon at all]]
+row: benzaldehyde + conc. NaOH | [[Cannizzaro]] | the ring carbon has no H
+row: propanone + dil. NaOH | [[aldol]] | six α-hydrogens
+row: 2,2-dimethylpropanal + conc. NaOH | [[Cannizzaro]] | [[α-carbon carries three methyls, no H]]
+```
+
 **In one breath:** α-Hydrogens are acidic because the enolate is resonance-stabilised. With them, dilute alkali gives aldol addition then condensation; without them, concentrated alkali gives Cannizzaro's alcohol plus acid salt.
 
 ## Making carboxylic acids
@@ -288,8 +331,19 @@ note: The mechanism here goes beyond what the board asks. Write the aldol and al
 Again, most routes are familiar reactions seen from the other end.
 
 - **Oxidation.** Primary alcohols and aldehydes are oxidised to acids by acidified or alkaline potassium permanganate or by dichromate. An alkylbenzene is oxidised at its side chain: whatever its length, the whole chain becomes one –COOH, so toluene and propylbenzene both give benzoic acid. A tertiary alkyl group, with no hydrogen on the carbon next to the ring, is not oxidised.
-- **Hydrolysis.** Nitriles and amides give acids on heating with acid or alkali. Esters, acid chlorides and anhydrides are hydrolysed too; hydrolysis of an ester with alkali gives the salt and is called saponification.
+- **[[Hydrolysis|hydrolysis]].** Nitriles and amides give acids on heating with acid or alkali. Esters, acid chlorides and anhydrides are hydrolysed too; hydrolysis of an ester with alkali gives the salt and is called [[saponification]].
 - **From Grignard reagents.** R–MgX attacks carbon dioxide (dry ice), and acid then gives R–COOH, an acid with one carbon more than the starting halide.
+
+```ng-fill
+id: acid-from-what
+title: Which acid forms? Count the carbons
+cols: Start and reagent | Acid formed
+row: toluene + alkaline $\ce{KMnO4}$, then $\ce{H3O+}$ | [[benzoic acid (same carbons on the ring side)]]
+row: propylbenzene + alkaline $\ce{KMnO4}$, then $\ce{H3O+}$ | [[benzoic acid (two carbons lost)]]
+row: $\ce{CH3CH2MgBr}$ + dry ice, then $\ce{H3O+}$ | [[propanoic acid (one carbon gained)]]
+row: $\ce{CH3CN}$ + $\ce{H3O+}$, heat | [[ethanoic acid]]
+row: tert-butylbenzene + $\ce{KMnO4}$ | [[no side-chain oxidation (no benzylic H)]]
+```
 
 **In one breath:** Acids are made by oxidising 1° alcohols, aldehydes or the side chain of alkylbenzenes, by hydrolysing nitriles, amides and esters, and by adding a Grignard reagent to $\ce{CO2}$ (one extra carbon).
 
@@ -299,7 +353,7 @@ Carboxylic acids have even higher boiling points than alcohols of similar mass. 
 
 Their defining property is acidity. They turn litmus red, react with metals and alkalis, and, unlike phenols, release carbon dioxide from sodium hydrogencarbonate. Why are they so much stronger than alcohols and phenols? Once more, look at the ion left behind.
 
-In the **carboxylate ion** the negative charge is shared between two oxygen atoms through two resonance structures that are exactly equivalent. Both oxygens are electronegative and happy to carry the charge. In the phenoxide ion the resonance structures are not equivalent, and most of them put the charge on carbon, which is less able to hold it. So the carboxylate ion is the better stabilised, and the acid the stronger.
+In the **carboxylate ion** the negative charge is shared between two oxygen atoms through two [[resonance]] structures that are exactly equivalent. Both oxygens are electronegative and happy to carry the charge. In the phenoxide ion the resonance structures are not equivalent, and most of them put the charge on carbon, which is less able to hold it. So the carboxylate ion is the better stabilised, and the acid the stronger.
 
 ```ng-figure
 id: carboxylate-resonance
@@ -354,6 +408,16 @@ prompt: In three lines, explain why ethanoic acid is a stronger acid than phenol
 lines: 3
 ```
 
+```ng-video
+id: watch-substituent-acidity
+title: Substituent effects on acidic strength | Aldehydes, ketones & carb. acids | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=mTE-ySIIk4w
+channel: Khan Academy India - English
+note: Then rank, on paper, ethanoic, chloroethanoic, dichloroethanoic and fluoroethanoic acid, with one reason for each step.
+```
+
+<aside class="side-note"><b>Side note:</b> In a hard sprint, muscles make lactic acid (2-hydroxypropanoic acid) faster than blood can clear it. Its –OH next to –COOH withdraws electrons, so it is about ten times stronger than propanoic acid, and at body pH it is almost entirely lactate.</aside>
+
 **In one breath:** The carboxylate ion shares its charge equally between two oxygens, which makes these acids stronger than phenols; electron-withdrawing groups strengthen the acid, more so when numerous and near.
 
 ## Reactions of carboxylic acids
@@ -363,7 +427,7 @@ Unlike aldehydes and ketones, carboxylic acids do not give addition reactions at
 What they do is exchange the –OH for something else.
 
 :::formula Replacing the –OH of an acid
-With alcohols: $\ce{RCOOH + R{'}OH <=>[H+] RCOOR{'} + H2O}$ (esterification)
+With alcohols: $\ce{RCOOH + R{'}OH <=>[H+] RCOOR{'} + H2O}$ ([[esterification]])
 
 With $\ce{SOCl2}$, $\ce{PCl5}$ or $\ce{PCl3}$: acid chloride, $\ce{RCOCl}$
 
@@ -374,7 +438,7 @@ Two molecules heated with a dehydrating agent ($\ce{P2O5}$): acid anhydride
 
 **Reduction** to a primary alcohol needs $\ce{LiAlH4}$ or diborane. Sodium borohydride is not strong enough.
 
-**Decarboxylation** removes the carboxyl carbon. Heating the sodium salt with soda lime (NaOH and CaO) gives a hydrocarbon with one carbon *fewer*: $\begin{gathered}\ce{RCOONa + NaOH}\\ \ce{->[CaO, heat] RH}\\ \text{+ }\ce{Na2CO3}\end{gathered}$. Electrolysing a solution of the salt joins two alkyl groups instead (Kolbe electrolysis).
+**[[Decarboxylation|decarboxylation]]** removes the carboxyl carbon. Heating the sodium salt with soda lime (NaOH and CaO) gives a hydrocarbon with one carbon *fewer*: $\begin{gathered}\ce{RCOONa + NaOH}\\ \ce{->[CaO, heat] RH}\\ \text{+ }\ce{Na2CO3}\end{gathered}$. [[Electrolysing|electrolysis]] a solution of the salt joins two alkyl groups instead (Kolbe electrolysis).
 
 **Halogenation at the α-carbon** is the last named reaction of the chapter.
 
@@ -404,6 +468,20 @@ step: One more carbon: go through a **nitrile** (KCN) or a **Grignard reagent + 
 step: One fewer carbon: **soda lime** decarboxylation or **Hoffmann bromamide** (Ch 9).
 step: Same carbons: change the functional group (oxidise, reduce, $\ce{SOCl2}$, Rosenmund).
 step: Write each step with reagent and conditions over the arrow.
+```
+
+```ng-numerical
+id: soda-lime-methane
+title: Methane by decarboxylation
+question: {{m}} g of sodium ethanoate ($\ce{CH3COONa}$, 82 g mol⁻¹) is heated with soda lime until reaction is complete. What mass of methane forms? ($\ce{CH4}$ = 16 g mol⁻¹)
+var: m | 41 | 410 | 41
+let: n = m/82
+answer: 16*n
+unit: g
+dp: 1
+tol: 2
+step: $\ce{CH3COONa + NaOH ->[CaO] CH4 + Na2CO3}$: one mole of salt gives one mole of methane.
+step: Moles $=\dfrac{ {{m}} }{82}={{n:1}}$; methane $={{n:1}}\times16=$ **{{16*n:1}} g**
 ```
 
 **In one breath:** Resonance makes the acid's carbonyl carbon unreactive to addition; instead –OH is replaced to give esters, acid chlorides, amides and anhydrides. Soda lime removes a carbon, HVZ halogenates the α-carbon, and –COOH directs meta.

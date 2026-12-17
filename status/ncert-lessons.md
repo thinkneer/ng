@@ -144,6 +144,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 90 (chemistry ch-07 + ch-08 latest rules): preparation sections ("Making alcohols / phenol / acids") take a start → product fill that makes the student count carbons (Grignard + which carbonyl, side-chain oxidation of propylbenzene, Grignard + CO₂); industrial routes take a mole-ratio numerical (cumene → phenol + acetone, glucose → ethanol, soda lime → methane).
+- Physical-property sections compare same-mass molecules: ethanol vs methoxymethane (Δbp 103 K) as an ng-explain with `answer:`, four compounds of M ≈ 58–60 ranked in a fill.
+- A 3-column ng-fill with two hidden formula cells WARNs at 332 px; fold the pair into one cell ("C₂H₅ONa + CH₃Br").
+- Bold named reactions and tests are the link points (`**[[Tollens' test|tollens-reagent]].**`); apostrophes and en-dashes need the explicit id.
+- Health homes for these chapters: methanol → formic acid and the ethanol antidote, ether anaesthesia 1846, acetone of ketone bodies, Benedict's urine glucose test, lactic acid ~10× propanoic acid.
+- X: a journal account sharing Compound Interest's functional-groups chart was the one credible post; mechanism posts are papers, not explanations.
 - 17 Dec, run 89 (chemistry ch-05 + ch-06 latest rules): organic and coordination sections are mostly reagent → product or structure → name, so a 2-column ng-fill (pair → isomer type, reagent → product, case → SN1/SN2) is the natural quick check; one ng-explain for the "why" section and one numerical where a hazard has a mole ratio (chloroform → phosgene).
 - Hidden fill cells must avoid square brackets (they clash with `[[…]]`): write complex names ("dicyanidoaurate(I) ion", "tetracarbonylnickel(0)") instead of formulas in brackets; formulas in the visible cell inside `$\ce{…}$` are fine.
 - Organic chemistry needs its own vocabulary at first contact: 37 new entries for one pair (nucleophile, leaving group, carbocation, enantiomer …); ch-07 to ch-10 can now reuse most of them, so expect ~10 new each.

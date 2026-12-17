@@ -1,10 +1,10 @@
 # Ch 7 · Alcohols, Phenols and Ethers
 
-Ethanol in sanitiser, phenol in antiseptics, ether as a solvent: three families built around one oxygen atom. An **alcohol** has an –OH group on an sp$^3$ carbon. A **phenol** has –OH directly on a benzene ring. An **ether** has an oxygen joined to two carbon groups, R–O–R′. The questions to keep in mind as you read are simple. What does the O–H hydrogen do? What does the C–O bond do? And how does a benzene ring next to the oxygen change both?
+Ethanol in sanitiser, phenol in antiseptics, ether as a solvent: three families built around one oxygen atom. An **[[alcohol]]** has an –OH group on an sp$^3$ carbon. A **[[phenol]]** has –OH directly on a benzene ring. An **[[ether]]** has an oxygen joined to two carbon groups, R–O–R′. The questions to keep in mind as you read are simple. What does the O–H hydrogen do? What does the C–O bond do? And how does a benzene ring next to the oxygen change both?
 
 :::tip You need from earlier
 - **Hydrogen bonding** (Class 11, Chemical Bonding).
-- **Resonance and inductive effect** (Class 11, Organic Chemistry: Some Basic Principles).
+- **[[Resonance|resonance]] and [[inductive effect|inductive-effect]]** (Class 11, Organic Chemistry: Some Basic Principles).
 - **Haloalkanes and S<sub>N</sub>1 / S<sub>N</sub>2** (Ch 6).
 - **Electrophilic substitution in benzene** (Class 11, Hydrocarbons).
 :::
@@ -13,23 +13,35 @@ Ethanol in sanitiser, phenol in antiseptics, ether as a solvent: three families 
 
 Alcohols are classed as primary, secondary or tertiary by the carbon that carries the –OH, and as monohydric, dihydric or trihydric by the number of –OH groups. Ethers are simple (both groups the same, as in ethoxyethane) or mixed (different groups, as in methoxybenzene, known as anisole).
 
-In all three the oxygen is sp$^3$ hybridised with two lone pairs, so the molecules are bent. In methanol the C–O–H angle is 108.9°, a little less than the tetrahedral angle because the lone pairs push the bonds together. In an ether the two bulky alkyl groups push apart, opening the angle to about 111.7°. In phenol the C–O bond is shorter than in an alcohol: the carbon is sp$^2$, and a lone pair on oxygen is partly shared with the ring, giving the bond some double-bond character. That sharing explains most of phenol's special behaviour.
+In all three the oxygen is sp$^3$ [[hybridised|hybridisation]] with two lone pairs, so the molecules are bent. In methanol the C–O–H angle is 108.9°, a little less than the tetrahedral angle because the lone pairs push the bonds together. In an ether the two bulky alkyl groups push apart, opening the angle to about 111.7°. In phenol the C–O bond is shorter than in an alcohol: the carbon is sp$^2$, and a lone pair on oxygen is partly shared with the ring, giving the bond some double-bond character. That sharing explains most of phenol's special behaviour.
+
+```ng-fill
+id: classify-oh-compounds
+title: Alcohol, phenol or ether? And which class?
+cols: Compound | Family and class
+row: $\ce{CH3CH2CH2OH}$ | [[alcohol, primary (1°)]]
+row: $\ce{(CH3)2CHOH}$ | [[alcohol, secondary (2°)]]
+row: $\ce{(CH3)3COH}$ | [[alcohol, tertiary (3°)]]
+row: $\ce{C6H5OH}$ | [[phenol]]
+row: $\ce{C6H5CH2OH}$ | [[alcohol, primary (–OH on sp³ carbon)]]
+row: $\ce{C6H5OCH3}$ | [[ether, mixed (anisole)]]
+```
 
 **In one breath:** Alcohols have –OH on sp$^3$ carbon, phenols have it on the ring, ethers have C–O–C; in phenol the oxygen lone pair is shared with the ring, shortening and strengthening the C–O bond.
 
 ## Making alcohols
 
-**From alkenes.** Water adds across a double bond in the presence of acid, following Markovnikov's rule, so propene gives propan-2-ol. The mechanism has three steps and is worth knowing.
+**From alkenes.** Water adds across a double bond in the presence of acid, following [[Markovnikov's rule|markovnikov-rule]], so propene gives propan-2-ol. The mechanism has three steps and is worth knowing.
 
 :::skeleton Mechanism: acid-catalysed hydration of ethene
-Step 1, protonation of the alkene to give a carbocation: $\begin{gathered}\ce{CH2=CH2 + H3O+}\\ \ce{-> CH3-CH2+ + H2O}\end{gathered}$ [1]
+Step 1, protonation of the alkene to give a [[carbocation]]: $\begin{gathered}\ce{CH2=CH2 + H3O+}\\ \ce{-> CH3-CH2+ + H2O}\end{gathered}$ [1]
 
 Step 2, water attacks the carbocation: $\begin{gathered}\ce{CH3-CH2+ + H2O}\\ \ce{-> CH3-CH2-OH2+}\end{gathered}$ [1]
 
 Step 3, loss of a proton gives the alcohol: $\begin{gathered}\ce{CH3-CH2-OH2+ + H2O}\\ \ce{-> CH3CH2OH + H3O+}\end{gathered}$ [1]
 :::
 
-To get the *other* alcohol, use **hydroboration–oxidation**. Diborane adds to the alkene, and the product is oxidised with hydrogen peroxide in alkali. The net result is addition of water the anti-Markovnikov way, in excellent yield: propene gives propan-1-ol.
+To get the *other* alcohol, use **[[hydroboration–oxidation|hydroboration-oxidation]]**. Diborane adds to the alkene, and the product is oxidised with hydrogen peroxide in alkali. The net result is addition of water the anti-Markovnikov way, in excellent yield: propene gives propan-1-ol.
 
 :::tip
 Same alkene, two alcohols: acid and water give the Markovnikov product (propan-2-ol from propene); hydroboration–oxidation gives the anti-Markovnikov one (propan-1-ol).
@@ -37,7 +49,7 @@ Same alkene, two alcohols: acid and water give the Markovnikov product (propan-2
 
 **From carbonyl compounds.** Reduction adds hydrogen across C=O. Aldehydes give primary alcohols and ketones give secondary alcohols, using hydrogen with a catalyst, $\ce{NaBH4}$ or $\ce{LiAlH4}$. Carboxylic acids need the stronger $\ce{LiAlH4}$ and give primary alcohols.
 
-**From Grignard reagents.** The carbon of R–MgX attacks the carbonyl carbon, and water then releases the alcohol. This builds a bigger carbon skeleton, and the choice of carbonyl compound fixes the class of alcohol: methanal gives a primary alcohol, any other aldehyde a secondary alcohol, and a ketone a tertiary alcohol.
+**From [[Grignard reagents|grignard-reagent]].** The carbon of R–MgX attacks the carbonyl carbon, and water then releases the alcohol. This builds a bigger carbon skeleton, and the choice of carbonyl compound fixes the class of alcohol: methanal gives a primary alcohol, any other aldehyde a secondary alcohol, and a ketone a tertiary alcohol.
 
 ```ng-compare
 id: hydration-two-ways
@@ -49,6 +61,15 @@ row: From propene | propan-2-ol | propan-1-ol
 row: Via | a carbo­cation | no carbo­cation
 ```
 
+```ng-fill
+id: grignard-alcohol-class
+title: Grignard reagent + carbonyl compound: which alcohol?
+cols: $\ce{CH3MgBr}$ + … , then water | Alcohol formed
+row: methanal, $\ce{HCHO}$ | [[ethanol (1°)]]
+row: ethanal, $\ce{CH3CHO}$ | [[propan-2-ol (2°)]]
+row: propanone, $\ce{CH3COCH3}$ | [[2-methylpropan-2-ol (3°)]]
+```
+
 **In one breath:** Alcohols come from alkenes (acid hydration, or hydroboration for the anti-Markovnikov product), from reduction of aldehydes, ketones and acids, and from Grignard reagents with carbonyl compounds.
 
 ## Making phenol
@@ -57,7 +78,7 @@ Phenol cannot be made by simply treating chlorobenzene with dilute alkali; as yo
 
 - **From chlorobenzene**, by brute force: fuse with NaOH at 623 K and 300 atm, then acidify.
 - **From benzenesulphonic acid**, by fusing its sodium salt with NaOH and acidifying.
-- **From a diazonium salt**, by warming with water: $\begin{gathered}\ce{C6H5N2+Cl- + H2O}\\ \ce{-> C6H5OH + N2 + HCl}\end{gathered}$.
+- **From a [[diazonium salt|diazonium-salt]]**, by warming with water: $\begin{gathered}\ce{C6H5N2+Cl- + H2O}\\ \ce{-> C6H5OH + N2 + HCl}\end{gathered}$.
 - **From cumene**, the industrial method. Cumene (isopropylbenzene) is oxidised by air to cumene hydroperoxide, which dilute acid converts to phenol. The by-product is acetone, itself valuable, which is why this route dominates.
 
 ```ng-steps
@@ -68,15 +89,36 @@ step: Oxidise with **air** to cumene hydroperoxide.
 step: Treat with **dilute acid**: it splits into **phenol** and **acetone** (a valuable by-product).
 ```
 
+```ng-numerical
+id: cumene-phenol-mass
+title: Phenol and acetone from cumene
+question: A plant converts {{m}} kg of cumene ($M$ = 120 g mol⁻¹) completely by the cumene process. What mass of phenol ($M$ = 94 g mol⁻¹) does it make?
+var: m | 60 | 600 | 60
+let: n = m/120
+answer: 94*n
+unit: kg
+dp: 1
+tol: 2
+step: Moles of cumene $=\dfrac{ {{m}}\times10^3 }{120}={{n*1000:1}}$ mol; one mole of cumene gives one mole of phenol and one of acetone.
+step: Phenol $={{n*1000:1}}\times94$ g $=$ **{{94*n:1}} kg**; acetone $={{58*n:1}}$ kg comes with it.
+```
+
 **In one breath:** Phenol is made from chlorobenzene under drastic conditions, from benzenesulphonic acid, from diazonium salts with warm water, and industrially from cumene, with acetone as a useful by-product.
 
 ## Hydrogen bonding decides the physical properties
 
 An O–H group can form hydrogen bonds, and that single fact explains the boiling points and solubilities of all three families.
 
-Alcohols and phenols boil far higher than hydrocarbons, haloalkanes or ethers of similar molar mass, because their molecules are held together by intermolecular hydrogen bonds. Ethanol boils at 351 K; methoxymethane, with the same formula, boils at 248 K. Ethers have no O–H, cannot hydrogen-bond with each other, and boil at about the same temperature as alkanes.
+Alcohols and phenols boil far higher than hydrocarbons, haloalkanes or ethers of similar molar mass, because their molecules are held together by intermolecular [[hydrogen bonds|hydrogen-bond]]. Ethanol boils at 351 K; methoxymethane, with the same formula, boils at 248 K. Ethers have no O–H, cannot hydrogen-bond with each other, and boil at about the same temperature as alkanes.
 
 Solubility in water is a different story. Both alcohols and ethers can hydrogen-bond *with water*, the ether through its oxygen. So small alcohols and small ethers dissolve to a similar extent. In both families solubility falls as the hydrocarbon part grows.
+
+```ng-explain
+id: ethanol-vs-methoxymethane
+prompt: Ethanol and methoxymethane have the same formula, $\ce{C2H6O}$. In three lines, explain why ethanol boils 103 K higher, yet both dissolve well in water.
+lines: 3
+answer: Ethanol molecules hydrogen-bond to each other through O–H, so more energy is needed to separate them. Methoxymethane has no O–H and cannot. Both oxygens accept hydrogen bonds from water, so both dissolve.
+```
 
 **In one breath:** O–H···O hydrogen bonds between molecules give alcohols and phenols high boiling points; ethers lack them and boil like alkanes, yet dissolve in water about as well as alcohols because their oxygen can accept hydrogen bonds.
 
@@ -86,7 +128,7 @@ Alcohols and phenols both react with sodium to give hydrogen, so both are acids 
 
 **Alcohols** are weaker acids than water. An alkyl group pushes electron density towards the oxygen, making the O–H bond less polar and the alkoxide ion less stable. More alkyl groups make it worse, so acidity falls from primary to secondary to tertiary.
 
-**Phenol** is about a million times more acidic than ethanol. It dissolves in sodium hydroxide, which alcohols do not. The reason is what happens *after* the proton leaves. In the phenoxide ion the negative charge is not stuck on oxygen; it is spread over the ring by resonance. A delocalised charge is a stabilised charge, so phenol gives up its proton far more readily. An ethoxide ion has no such option.
+**Phenol** is about a million times more acidic than ethanol. It dissolves in sodium hydroxide, which alcohols do not. The reason is what happens *after* the proton leaves. In the phenoxide ion the negative charge is not stuck on oxygen; it is spread over the ring by [[resonance]]. A delocalised charge is a stabilised charge, so phenol gives up its proton far more readily. An ethoxide ion has no such option.
 
 ```ng-figure
 id: phenoxide-resonance
@@ -162,11 +204,11 @@ lines: 3
 
 An alcohol can react in two ways: by breaking the O–H bond, where it acts as a nucleophile, or by breaking the C–O bond, where the –OH is replaced or lost.
 
-**Esterification (O–H breaks).** Alcohols and phenols react with carboxylic acids, acid chlorides and anhydrides to form esters. With an acid the reaction is reversible and needs a little concentrated sulphuric acid. With an acid chloride a base such as pyridine is added to mop up the HCl. Aspirin is made this way, by acetylating salicylic acid with acetic anhydride.
+**[[Esterification|esterification]] (O–H breaks).** Alcohols and phenols react with carboxylic acids, acid chlorides and anhydrides to form esters. With an acid the reaction is reversible and needs a little concentrated sulphuric acid. With an acid chloride a base such as pyridine is added to mop up the HCl. Aspirin is made this way, by acetylating salicylic acid with acetic anhydride.
 
-**With hydrogen halides (C–O breaks).** This gives haloalkanes, and the speed depends on the class of alcohol. The **Lucas test** uses it: with concentrated HCl and $\ce{ZnCl2}$, a tertiary alcohol turns cloudy at once, a secondary alcohol in about five minutes, and a primary alcohol not at all at room temperature. The cloudiness is the insoluble chloroalkane.
+**With hydrogen halides (C–O breaks).** This gives haloalkanes, and the speed depends on the class of alcohol. The **[[Lucas test|lucas-test]]** uses it: with concentrated HCl and $\ce{ZnCl2}$, a tertiary alcohol turns cloudy at once, a secondary alcohol in about five minutes, and a primary alcohol not at all at room temperature. The cloudiness is the insoluble chloroalkane.
 
-**Dehydration (C–O breaks).** Heated with concentrated sulphuric acid at 443 K, ethanol loses water to give ethene. The mechanism is the hydration mechanism run backwards.
+**[[Dehydration|dehydration]] (C–O breaks).** Heated with concentrated sulphuric acid at 443 K, ethanol loses water to give ethene. The mechanism is the hydration mechanism run backwards.
 
 :::skeleton Mechanism: dehydration of ethanol to ethene
 Step 1, protonation of the alcohol (fast): $\ce{CH3CH2OH + H+ -> CH3CH2OH2+}$ [1]
@@ -210,9 +252,9 @@ row: tertiary | [[no reaction (Cu gives alkene)]] | resists oxidation
 
 ## Reactions of the phenol ring
 
-The –OH group pushes electron density into the ring, especially to the ortho and para positions. So phenol undergoes electrophilic substitution much more readily than benzene, and the incoming group goes ortho and para.
+The –OH group pushes electron density into the ring, especially to the ortho and para positions. So phenol undergoes [[electrophilic substitution|electrophilic-substitution]] much more readily than benzene, and the incoming group goes ortho and para.
 
-**Nitration.** With dilute nitric acid at room temperature phenol gives a mixture of ortho- and para-nitrophenol. The two can be separated by steam distillation. In the ortho isomer the –OH and $\ce{-NO2}$ are close enough to hydrogen-bond *within* one molecule, so molecules do not stick together and it is volatile in steam. The para isomer hydrogen-bonds *between* molecules and stays behind. With concentrated nitric acid all three positions react, giving picric acid.
+**Nitration.** With dilute nitric acid at room temperature phenol gives a mixture of ortho- and para-nitrophenol. The two can be separated by [[steam distillation|steam-distillation]]. In the ortho isomer the –OH and $\ce{-NO2}$ are close enough to hydrogen-bond *within* one molecule, so molecules do not stick together and it is volatile in steam. The para isomer hydrogen-bonds *between* molecules and stays behind. With concentrated nitric acid all three positions react, giving picric acid.
 
 **Bromination.** In a non-polar solvent such as $\ce{CS2}$ at low temperature, phenol gives monobromophenols. With bromine water the ring is so activated that all three positions react at once, giving a white precipitate of 2,4,6-tribromophenol. No Lewis acid is needed.
 
@@ -224,12 +266,12 @@ Two named reactions put a carbon group on the ring, ortho to the –OH.
 **Reimer–Tiemann reaction:** phenol + $\ce{CHCl3}$ + aqueous NaOH (340 K), then acid → 2-hydroxybenzaldehyde (salicylaldehyde)
 :::
 
-Kolbe's reaction works because the phenoxide ion is even more reactive than phenol, enough to be attacked by the weak electrophile $\ce{CO2}$.
+[[Kolbe's reaction|kolbe-reaction]] works because the phenoxide ion is even more reactive than phenol, enough to be attacked by the weak electrophile $\ce{CO2}$.
 
 Two more reactions to know: heating phenol with zinc dust removes the oxygen and gives benzene, and oxidation with chromic acid gives benzoquinone.
 
 :::tip
-Kolbe gives the *acid* (salicylic acid); Reimer–Tiemann gives the *aldehyde* (salicylaldehyde). They are swapped in answers more often than any other pair in this chapter.
+Kolbe gives the *acid* (salicylic acid); [[Reimer–Tiemann|reimer-tiemann-reaction]] gives the *aldehyde* (salicylaldehyde). They are swapped in answers more often than any other pair in this chapter.
 :::
 
 ```ng-compare
@@ -259,13 +301,48 @@ meaning: In o-nitrophenol the H-bond is inside one molecule (intramolecular), so
 prompt: Why can o-nitrophenol be steam-distilled but not p-nitrophenol?
 ```
 
+```ng-video
+id: watch-phenol-bromination
+title: Bromination of Phenols | Electrophilic aromatic substitution | Organic Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=grlzyqZNTNU
+channel: Khan Academy India - English
+note: Then write, on paper, the products of phenol with bromine in $\ce{CS2}$ and with bromine water, and say why no Lewis acid is needed.
+```
+
+```ng-fill
+id: phenol-ring-products
+title: Phenol + reagent: what forms?
+cols: Reagent and conditions | Main product
+row: dilute $\ce{HNO3}$, 298 K | [[o- and p-nitrophenol (separate by steam distillation)]]
+row: conc. $\ce{HNO3}$ | [[2,4,6-trinitrophenol (picric acid)]]
+row: $\ce{Br2}$ in $\ce{CS2}$, 273 K | [[o- and p-bromophenol (para major)]]
+row: bromine water | [[2,4,6-tribromophenol, white precipitate]]
+row: zinc dust, heat | [[benzene]]
+```
+
 **In one breath:** –OH activates the ring at ortho and para: dilute nitric acid gives separable nitrophenols, bromine water gives the tribromo precipitate, Kolbe adds –COOH and Reimer–Tiemann adds –CHO at the ortho position.
 
 ## Two alcohols made on a large scale
 
-**Methanol**, once called wood spirit, is made by hydrogenating carbon monoxide at 200–300 atm and 573–673 K over a $\ce{ZnO-Cr2O3}$ catalyst: $\ce{CO + 2H2 -> CH3OH}$. It is a solvent for paints and varnishes and the starting material for methanal. It is also highly poisonous: a small amount causes blindness and a larger amount death.
+**Methanol**, once called wood spirit, is made by hydrogenating carbon monoxide at 200–300 atm and 573–673 K over a $\ce{ZnO-Cr2O3}$ [[catalyst]]: $\ce{CO + 2H2 -> CH3OH}$. It is a solvent for paints and varnishes and the starting material for methanal. It is also highly poisonous: a small amount causes blindness and a larger amount death.
 
-**Ethanol** is made by fermenting sugars. In molasses or fruit juice, the enzyme invertase splits sucrose into glucose and fructose, and zymase then converts these to ethanol and carbon dioxide. Both enzymes come from yeast, and the process runs without air. Industrial ethanol is made unfit to drink by adding copper sulphate, for colour, and pyridine, for a foul smell; it is then called **denatured alcohol**.
+**Ethanol** is made by [[fermenting|fermentation]] sugars. In molasses or fruit juice, the [[enzyme]] invertase splits sucrose into glucose and fructose, and zymase then converts these to ethanol and carbon dioxide. Both enzymes come from yeast, and the process runs without air. Industrial ethanol is made unfit to drink by adding copper sulphate, for colour, and pyridine, for a foul smell; it is then called **[[denatured alcohol|denatured-alcohol]]**.
+
+<aside class="side-note"><b>Side note:</b> In the body, methanol is oxidised by the liver enzyme alcohol dehydrogenase to methanal and then methanoic (formic) acid, which damages the optic nerve and acidifies the blood. Ethanol is one antidote: it occupies the same enzyme, so methanol is broken down slowly and leaves the body unchanged.</aside>
+
+```ng-numerical
+id: fermentation-ethanol
+title: Ethanol from glucose by fermentation
+question: Yeast ferments {{m}} g of glucose completely: $\ce{C6H12O6 -> 2C2H5OH + 2CO2}$. What mass of ethanol forms? ($\ce{C6H12O6}$ = 180, $\ce{C2H5OH}$ = 46 g mol⁻¹)
+var: m | 90 | 900 | 90
+let: n = m/180
+answer: 92*n
+unit: g
+dp: 1
+tol: 2
+step: Moles of glucose $=\dfrac{ {{m}} }{180}={{n:2}}$ mol; each gives 2 mol ethanol.
+step: Ethanol $=2\times{{n:2}}\times46=$ **{{92*n:1}} g**
+```
 
 **In one breath:** Methanol comes from CO and hydrogen over a catalyst and is very toxic; ethanol comes from fermentation by yeast enzymes, and is denatured with copper sulphate and pyridine for industrial use.
 
@@ -273,7 +350,7 @@ prompt: Why can o-nitrophenol be steam-distilled but not p-nitrophenol?
 
 **By dehydrating alcohols.** The same reagents that gave ethene at 443 K give an ether at the lower temperature of 413 K, with the alcohol in excess. Here one protonated alcohol molecule is attacked by a second alcohol molecule in an S$_\text{N}$2 step, and water leaves. Temperature decides between the two products. The method suits only primary alcohols; secondary and tertiary ones give alkenes.
 
-**Williamson synthesis.** This is the general laboratory method and the one that makes mixed ethers. A sodium alkoxide attacks an alkyl halide in an S$_\text{N}$2 reaction.
+**[[Williamson synthesis|williamson-synthesis]].** This is the general laboratory method and the one that makes mixed ethers. A sodium [[alkoxide]] attacks an alkyl halide in an S$_\text{N}$2 ([[nucleophilic substitution|nucleophilic-substitution]]) reaction.
 
 :::formula Williamson synthesis
 **Williamson synthesis:** $\ce{R-X + R{'}-ONa -> R-O-R{'} + NaX}$
@@ -296,6 +373,23 @@ step: Split the ether R–O–R′ into two pieces: an **alkoxide** and an **alk
 step: Make the **alkyl halide the less crowded piece** (methyl or primary): the reaction is S$_\text{N}$2.
 step: Put any bulky (tertiary) group on the **alkoxide** side.
 step: Check: a tertiary halide with a strong base would give an alkene by elimination instead.
+```
+
+```ng-video
+id: watch-williamson
+title: Williamson ether synthesis | Grade 12 | Chemistry | NCERT | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=WaBubY-7CCk
+channel: Khan Academy India - English
+note: Then choose, on paper, the alkoxide and the alkyl halide for ethoxyethane and for tert-butyl ethyl ether, and say why the halide must be primary.
+```
+
+```ng-fill
+id: williamson-pairs
+title: Williamson synthesis: pick the right pair
+cols: Target ether | Alkoxide + alkyl halide
+row: $\ce{CH3-O-C2H5}$ | [[$\ce{C2H5ONa}$ + $\ce{CH3Br}$ (either way round works)]]
+row: $\ce{(CH3)3C-O-C2H5}$ | [[$\ce{(CH3)3C-ONa}$ + $\ce{C2H5Br}$ (primary halide)]]
+row: $\ce{C6H5-O-CH3}$ | [[sodium phenoxide + $\ce{CH3I}$]]
 ```
 
 **In one breath:** Alcohols give ethers at 413 K (alkenes at 443 K); Williamson synthesis joins an alkoxide to an alkyl halide by S$_\text{N}$2, so the halide must be primary.
@@ -322,5 +416,7 @@ row: $\ce{CH3-O-C2H5}$ | [[$\ce{CH3I}$ + $\ce{C2H5OH}$: I⁻ takes the smaller g
 row: $\ce{(CH3)3C-O-CH3}$ | [[$\ce{(CH3)3C-I}$ + $\ce{CH3OH}$: stable 3° cation (S$_\text{N}$1)]]
 row: anisole | [[$\ce{C6H5OH}$ + $\ce{CH3I}$: the O–aryl bond holds]]
 ```
+
+<aside class="side-note"><b>Side note:</b> Ethoxyethane was the first general anaesthetic shown in public, in Boston in 1846; it was later replaced because its vapour is highly flammable and it irritates the airways. The same low reactivity that makes it a good solvent means most of it leaves through the lungs unchanged.</aside>
 
 **In one breath:** HX cleaves ethers: the halide takes the smaller group by S$_\text{N}$2, or the tertiary group by S$_\text{N}$1; anisole always gives phenol plus the alkyl halide, and its ring substitutes at ortho and para.
