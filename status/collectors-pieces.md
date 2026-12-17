@@ -1,6 +1,6 @@
 # Collector's pieces — 100 pieces read in one sitting
 
-_Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kindle); the Library's new focus is **short pieces from every field given in full** as collector's items. Top 100 approved the same evening ("Fit well, plan and execute in 3 weeks"): all 100 by **7 Jan 2027**. List and reasons: Claude Doc "Top 50 collector's pieces: list and 3-week plan". Pilot: The Bet (live 17 Dec, PR #91)._
+_Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kindle); the Library's new focus is **short pieces from every field given in full** as collector's items. Top 100 approved the same evening (+ The Rime of the Ancient Mariner, admin request 17 Dec, first in the queue) ("Fit well, plan and execute in 3 weeks"): all 100 by **7 Jan 2027**. List and reasons: Claude Doc "Top 50 collector's pieces: list and 3-week plan". Pilot: The Bet (live 17 Dec, PR #91)._
 
 ## The format (every piece)
 - **Shelf** `en-pieces` (*Read in one sitting*) or `hi-pieces` (*एक बैठक में*) in `data/library.json`; the work also keeps any other shelf it had. If the work already exists (a writer run added it), upgrade that entry: never a second id.
@@ -23,6 +23,7 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | # | Piece | Field | Text | Status |
 |---|---|---|---|---|
 | 1 | The Bet (Chekhov, Garnett) | story | full | **done 17 Dec** |
+| 101 | The Rime of the Ancient Mariner (Coleridge, 1798; text of 1834) | poem | full, all seven parts, with the 1817 margin glosses as side notes; plate = our ink drawing; 3–5 of Doré's 1876 engravings (PD, Commons) as pictures inside the parts, kept as images (shaded engravings go muddy when traced). Admin request 17 Dec | next (first) |
 | 11 | उसने कहा था (गुलेरी, 1915) | Hindi story | full (hi.wikisource) | next |
 | 40 | Galileo's falling stones | physics | own words | next |
 | 5 | The Gift of the Magi (O. Henry) | story | full | next |
