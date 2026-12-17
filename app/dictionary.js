@@ -5,6 +5,10 @@
 // and a tap opens showWord(): the meaning in a sheet, with "Open in Dictionary" (#/dictionary/<id>).
 import { esc, openSheet, icon } from './ui.js';
 import { parseHash } from './router.js';
+import { canSpeak, wireSay } from './speak.js';
+
+/** A speaker button for an English word (the phone's own voice; app/speak.js). Hindi words get none for now. */
+const sayBtn = (e) => (canSpeak() && /^[A-Za-z]/.test(e.word) ? (wireSay(), `<button class="say-btn" type="button" data-say="${esc(e.word)}" aria-label="Hear ${esc(e.word)}">${icon('speaker')}</button>`) : '');
 
 const BASE = new URL('../data/', import.meta.url).href;
 const letters = new Map();
@@ -48,7 +52,7 @@ export function senseFor(e, subject) {
   return e.senses.find((s) => s.subject && s.subject === subject) || e.senses.find((s) => !s.subject) || e.senses[0];
 }
 
-const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi' };
+const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi', 'hindi-foundations': 'हिन्दी भाषा की नींव', 'english-foundations': 'Foundations of English', ielts: 'IELTS', 'pursuit-ai': 'AI' };
 export const subjectName = (id) => SUBJECT_NAMES[id] || id;
 
 /** One entry as HTML: used by the sheet (compact) and the entry page (full). */
@@ -59,7 +63,7 @@ export function entryHtml(e, { subject = null, full = false } = {}) {
   const meta = [e.pos, e.say ? `say ${e.say}` : ''].filter(Boolean).map(esc).join(' · ');
   const list = (label, arr) => (arr?.length ? `<p class="dict__line"><span class="dict__label">${label}</span> ${arr.map(esc).join(', ')}</p>` : '');
   return `<div class="dict-entry">
-    <div class="dict__head"><span class="dict__word">${esc(e.word)}</span><span class="chip chip--outline dict__kind">${esc(KINDS[e.kind] || e.kind)}</span></div>
+    <div class="dict__head"><span class="dict__word">${esc(e.word)}</span>${sayBtn(e)}<span class="chip chip--outline dict__kind">${esc(KINDS[e.kind] || e.kind)}</span></div>
     ${meta ? `<p class="dict__meta">${meta}</p>` : ''}
     <p class="dict__short">${esc(e.short)}</p>
     ${senses.map((s, i) => `<div class="dict__sense">

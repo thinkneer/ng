@@ -318,3 +318,17 @@ svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
 .ngl__neutral path { stroke: #E0B400; stroke-width: 2.2; }
 .ngl__neutral text { fill: var(--text); font-size: 10px; font-weight: 700; }
 .ngl__probe { stroke: var(--unit, var(--accent)); fill: var(--unit, var(--accent)); stroke-width: 2; }
+
+/* ng-say: words to hear (app/blocks/say.js) */
+.ngs { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.ngs__row { display: grid; grid-template-columns: auto 1fr; align-items: start; column-gap: var(--s-3); }
+.ngs__btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--unit, var(--accent)); background: transparent; color: var(--unit, var(--accent)); display: inline-grid; place-items: center; cursor: pointer; }
+.ngs__btn svg { width: 20px; height: 20px; }
+.ngs__btn.is-saying, .say-btn.is-saying { background: var(--unit, var(--accent)); color: #fff; }
+.ngs__main { padding-top: 2px; }
+.ngs__word { font-weight: 600; }
+.ngs__ipa { color: var(--text-2); font-style: italic; }
+.ngs__real { font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; color: #8a6d00; border: 1px solid #E0B400; border-radius: 6px; padding: 0 4px; vertical-align: 2px; }
+.ngs__note { color: var(--text-2); font-size: 0.92em; }
+.ngs__foot { margin-top: var(--s-3); }
+@media print { .ngs__btn { display: none; } }
