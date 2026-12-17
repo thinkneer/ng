@@ -39,6 +39,13 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 | | 18 | Form, tone and imagery | 7 Jan | |
 | | | Final read-through on a phone, links, roadmap | 8 Jan | |
 
+## Pronunciation (admin decision, 18 Dec 2026: "phone voice plus real recordings")
+- Every English Dictionary word has a speaker button (`app/speak.js`): the phone's own English voice (Web Speech API, en-GB first, then en-IN, then any English).
+- `ng-say` block (keys id, title, word ★ = `text | /ipa/ | note | audio file`, note): a list of words to hear. A row with an audio file plays a real recording (shown **rec**); the others use the phone voice. Audio files live in the chapter's `audio/` folder as small mono MP3s (converted from Commons Ogg, silence trimmed); build-index checks they exist.
+- Recordings must be free (PD or CC BY / BY-SA) and credited here. Commons file names to try: `En-uk-<word>.ogg`, then `En-us-<word>.ogg`; read the licence from `commons.wikimedia.org/w/index.php?title=File:…&action=raw`; download from `upload.wikimedia.org/wikipedia/commons/<a>/<ab>/<name>` slowly (429 for many minutes is normal; a browser-style User-Agent and 40 s waits helped).
+- **Credits, ch-02** (Wikimedia Commons): *pin*, *bin*, *this* (En-us-*, public domain, by the uploader); *banana* (En-uk-banana.ogg, public domain, User:D3VIL); *think*, *vest*, *police* (En-us-*, User:Dvortygirl, CC BY-SA 3.0 / GFDL). Still on the phone voice, to fetch when Commons allows: *west* (En-uk-west.ogg, Shtooka, CC BY 3.0 US), *thin*, *tin*, *measure*, *sing* (UK).
+- The mouth figure (ch-02, and the Hindi book's ch-02) was redrawn on 18 Dec 2026 at Niyaz's request as a head profile with labels outside and dotted leaders; each place lists English (IPA) and Hindi sounds. Palatal = hard palate; dental row त थ द ध न.
+
 ## Done
 - 17 Dec 2026, batch 1: book shell (subject, roadmap in English, pattern, classes.json live, Library English card, Today line, smoke routes), Step 1 complete: ch-01–03, each with notes (own ink SVG figures, ng-figure with parts, ng-draw, ng-steps, two or more mnemonics, a quick check per section), Must know, Key rules, 24 problems and 12 cards; 52 new Dictionary entries plus English senses on arbitrary, aspiration and intonation. build-index 0 warnings; content-check 0 FAIL / 0 WARN.
 

@@ -30,6 +30,16 @@ row: box | 3 | [[4 · /bɒks/]]
 row: knee | 4 | [[2 · /niː/]]
 ```
 
+```ng-say
+id: e02-hear-pairs
+title: Hear the minimal pairs
+word: pin | /pɪn/ | voiceless /p/, with a puff of air | content/class-languages/general/english-foundations/ch-02/audio/pin.mp3
+word: bin | /bɪn/ | voiced /b/: only the first sound changes | content/class-languages/general/english-foundations/ch-02/audio/bin.mp3
+word: think | /θɪŋk/ | voiceless *th* /θ/ | content/class-languages/general/english-foundations/ch-02/audio/think.mp3
+word: this | /ðɪs/ | voiced *th* /ð/ | content/class-languages/general/english-foundations/ch-02/audio/this.mp3
+note: Say each word after the speaker, then write the pair and its two phonemes in your notebook.
+```
+
 **In one breath:** English has 26 letters but about 44 sounds, so spelling is a poor guide to sound. A phoneme is the smallest sound that changes meaning (*pin/bin*), and the IPA writes each phoneme with one symbol.
 
 ## Three questions for every consonant
@@ -73,35 +83,30 @@ lines: 3
 ## The map of the mouth
 
 <figure class="fig" id="e02-mouth">
-<svg viewBox="0 0 340 250" role="img" aria-label="Side view of the mouth and throat with the places where English consonants are made" fill="none" stroke="currentColor" stroke-width="1.2">
-<path d="M84,94 C100,46 214,28 290,70" stroke-dasharray="4 4" stroke-width="0.9"/>
-<path d="M56,246 V150 C56,114 78,98 104,96"/>
-<path d="M104,104 C120,98 136,92 156,88" class="u" stroke-width="2.2"/>
-<path d="M104,104 C98,110 98,118 104,121"/>
-<path d="M156,88 C186,80 220,80 240,86" stroke-width="1.8"/>
-<g stroke-width="0.6" opacity="0.7"><path d="M164,84 L170,76 M174,82 L180,74 M184,80 L190,72 M194,79 L200,71 M204,79 L210,71 M214,79 L220,71 M224,81 L230,73 M234,83 L240,75"/></g>
-<path d="M240,86 C250,88 254,92 258,98" stroke-width="1.8"/>
-<path d="M260,98 L262,114 L268,114 L266,98"/>
-<path d="M268,92 C284,92 292,100 290,110 C288,116 280,118 272,117"/>
-<path d="M272,132 C284,130 292,138 288,148 C284,156 274,156 266,152"/>
-<path d="M262,132 L262,146 L268,146 L268,132"/>
-<path d="M84,246 V206 C96,160 150,128 210,124 C236,122 254,126 258,132 C258,138 250,142 240,144 C200,152 150,172 118,214"/>
-<g stroke-width="0.5" opacity="0.5"><path d="M110,200 C140,168 180,150 230,138 M104,214 C132,184 170,164 214,152"/></g>
-<path d="M84,206 C76,200 72,192 74,184"/>
-<path d="M58,226 L68,222 M82,226 L72,222" stroke="#E0B400" stroke-width="2"/>
-<g fill="currentColor" stroke="none" font-size="11">
-<text x="190" y="22">nasal cavity</text>
-<text x="196" y="104" text-anchor="middle">hard palate</text>
-<text x="6" y="66">soft palate</text>
-<text x="338" y="62" text-anchor="end">alveolar ridge</text>
-<text x="338" y="104" text-anchor="end">teeth</text>
-<text x="338" y="168" text-anchor="end">lips</text>
-<text x="150" y="196">tongue</text>
-<text x="96" y="240">vocal folds</text>
+<svg viewBox="0 0 360 380" role="img" aria-label="Side view of the head with the places of articulation, each with its English and Hindi sounds" fill="none" stroke="currentColor">
+<g stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 161.8,70.0 C 137.5,80.8 113.2,97.0 99.7,115.9 C 91.6,129.4 75.4,145.6 67.3,156.4 C 75.4,161.8 86.2,164.5 94.3,161.8 C 88.9,169.9 78.1,172.6 75.4,180.7 C 74.0,188.8 78.1,192.9 83.5,194.2"/>
+<path d="M 83.5,201.0 C 75.4,203.7 74.0,213.1 78.1,221.2 C 83.5,226.6 91.6,226.6 94.3,232.0 C 86.2,245.5 80.8,261.7 88.9,277.9 C 102.4,291.4 151.0,294.1 199.6,296.8 C 213.1,302.2 218.5,321.1 221.2,361.6"/>
+<path d="M 288.7,161.8 C 294.1,199.6 294.1,280.6 291.4,361.6"/>
+<path d="M 326.5,159.1 C 334.6,226.6 340.0,294.1 342.7,361.6"/>
 </g>
-<g stroke-width="0.6"><path d="M42,70 L118,96 M296,66 L254,90 M306,100 L270,104 M318,160 L290,144 M94,236 L76,226"/></g>
+<path d="M 102.4,140.2 C 137.5,118.6 205.0,107.8 259.0,126.7 C 275.2,134.8 283.3,148.3 288.7,161.8" stroke-width="1.2"/>
+<path d="M126.7,160.4 L133.4,146.9 M136.2,160.4 L142.9,146.9 M145.6,160.4 L152.4,146.9 M155.1,160.4 L161.8,146.9 M164.5,160.4 L171.2,146.9 M173.9,160.4 L180.7,146.9 M183.4,160.4 L190.2,146.9 M192.9,160.4 L199.6,146.9 M202.3,160.4 L209.1,146.9" stroke-width="0.6" opacity="0.6"/>
+<path d="M 97.0,178.0 C 102.4,169.9 110.5,167.2 118.6,168.6 C 137.5,159.1 171.2,153.7 205.0,156.4" stroke-width="2.2"/>
+<path d="M 205.0,156.4 C 229.3,159.1 248.2,169.9 256.3,186.1 C 259.0,196.9 253.6,205.0 248.2,199.6" class="u" stroke-width="2.6"/>
+<path d="M 94.3,176.7 L 93.0,190.2 L 101.0,190.2 L 102.4,176.7" stroke-width="1.4"/>
+<path d="M 94.3,205.0 L 95.7,217.2 L 103.8,217.2 L 102.4,203.7" stroke-width="1.4"/>
+<path d="M 107.8,199.6 C 124.0,186.1 164.5,175.3 199.6,178.0 C 232.0,180.7 253.6,199.6 259.0,229.3 C 263.1,256.3 256.3,286.0 250.9,310.3" stroke-width="1.8"/>
+<path d="M 107.8,199.6 C 113.2,213.1 137.5,226.6 167.2,242.8 C 191.5,256.3 213.1,269.8 226.6,288.7" stroke-width="1.2"/>
+<path d="M 250.9,310.3 C 242.8,302.2 240.1,291.4 242.8,280.6" stroke-width="1.2"/>
+<path d="M 253.6,348.1 V 361.6" stroke-width="1.2"/>
+<path d="M 253.6,342.7 L 269.8,337.3 M 288.7,342.7 L 272.5,337.3" stroke="#E0B400" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M48,66 L98.3,183.4 M136,66 L114.6,169.2 M224,66 L137.5,161.8 M312,66 L183.4,155.7 M284,112 L242.8,173.9 M36,230 L78.1,197.6 M130,320 L271.1,340.0" stroke-width="0.9" stroke-dasharray="1.5 3" stroke-linecap="round"/>
+<g fill="currentColor" stroke="none" text-anchor="middle">
+<text x="48" y="23" font-weight="bold" font-size="12">Dental</text><text x="48" y="36" font-size="10" font-style="italic">(teeth)</text><text x="48" y="49" font-size="11">θ ð (think, this)</text><text x="48" y="62" font-size="11">त थ द ध न</text><text x="136" y="23" font-weight="bold" font-size="12">Alveolar</text><text x="136" y="36" font-size="10" font-style="italic">(ridge)</text><text x="136" y="49" font-size="11">t d s z n l</text><text x="136" y="62" font-size="11">स ज़ र ल</text><text x="224" y="23" font-weight="bold" font-size="12">Retroflex</text><text x="224" y="36" font-size="10" font-style="italic">(tongue curled)</text><text x="224" y="49" font-size="11">none in English</text><text x="224" y="62" font-size="11">ट ठ ड ढ ण</text><text x="312" y="23" font-weight="bold" font-size="12">Palatal</text><text x="312" y="36" font-size="10" font-style="italic">(hard palate)</text><text x="312" y="49" font-size="11">j (yes), ʃ ʒ</text><text x="312" y="62" font-size="11">च छ ज झ ञ य श</text><text x="318" y="103" font-weight="bold" font-size="12">Velar</text><text x="318" y="116" font-size="10" font-style="italic">(soft palate)</text><text x="318" y="129" font-size="11">k g ŋ</text><text x="318" y="142" font-size="11">क ख ग घ ङ</text><text x="36" y="243" font-weight="bold" font-size="12">Bilabial</text><text x="36" y="256" font-size="10" font-style="italic">(both lips)</text><text x="36" y="269" font-size="11">p b m w</text><text x="36" y="282" font-size="11">प फ ब भ म</text><text x="130" y="333" font-weight="bold" font-size="12">Glottal</text><text x="130" y="346" font-size="10" font-style="italic">(vocal folds)</text><text x="130" y="359" font-size="11">h</text><text x="130" y="372" font-size="11">ह</text>
+</g>
 </svg>
-<figcaption>Our own side view of the mouth, facing right. Front to back: lips, teeth, alveolar ridge, hard palate, soft palate (velum, in the deck colour); the vocal folds (gold) sit low in the throat.</figcaption>
+<figcaption>Our own side view of the head, facing left. Each place where a consonant is made is labelled with its English sounds (IPA) and the nearest Hindi letters. The soft palate is in the deck colour; the vocal folds are gold.</figcaption>
 </figure>
 
 Run your tongue tip from your upper teeth backwards. Just behind the teeth you feel a bony ridge: the [[alveolar ridge|alveolar-ridge]]. Behind it the roof rises into the hard **palate**, and further back it turns soft: the **soft palate**, or [[velum]], which ends in the little hanging uvula. English uses these places, front to back:
@@ -117,13 +122,13 @@ id: e02-mouth-parts
 title: Name the place
 svg: ref: notes#e02-mouth
 caption: Tap a point to see which part it is and which English sounds are made there.
-part: 284, 140 | Lips | Bilabial /p b m w/ and, with the teeth, labiodental /f v/.
-part: 264, 106 | Teeth | Dental /θ ð/: tongue tip against the upper teeth, as in *think*, *this*.
-part: 250, 90 | Alveolar ridge | /t d s z n l/: the busiest place in English.
-part: 200, 82 | Hard palate | Palatal /j/ as in *yes*; /ʃ ʒ/ are made just in front of it.
-part: 130, 93 | Soft palate | Velar /k g ŋ/; lowered, it opens the nose for /m n ŋ/.
-part: 70, 224 | Vocal folds | Buzzing = voiced; apart = voiceless; /h/ is made here.
-part: 180, 58 | Nasal cavity | Air goes here for the nasals /m n ŋ/.
+part: 78, 198 | Lips | Bilabial /p b m w/ (Hindi प फ ब भ म); with the teeth, labiodental /f v/.
+part: 98, 183 | Teeth | Dental /θ ð/ in *think*, *this*. Hindi त थ द ध न are dental stops.
+part: 115, 169 | Alveolar ridge | /t d s z n l/: the busiest place in English.
+part: 137, 162 | Just behind the ridge | Retroflex: Hindi ट ठ ड ढ ण, tongue tip curled back. English has none.
+part: 183, 156 | Hard palate | Palatal /j/ as in *yes*; Hindi च छ ज झ ञ य श.
+part: 243, 174 | Soft palate | Velar /k g ŋ/ (Hindi क ख ग घ ङ); lowered, it opens the nose for /m n ŋ/.
+part: 271, 340 | Vocal folds | Buzzing = voiced; apart = voiceless; /h/ (ह) is made here.
 ```
 
 ```ng-draw
@@ -201,6 +206,15 @@ English vowels are also **short** or **long** (marked ː): *ship* /ɪ/ against *
 
 The most frequent vowel of all has no letter of its own. It is the [[schwa]], /ə/: the short, relaxed, mid-mouth "uh" in the unstressed parts of words. You hear it in the first *a* of *about*, both *a*s of *banana* except the stressed one (/bəˈnɑːnə/), the *e* of *the* before a consonant, the *o* of *police*. Schwa can be spelt with any vowel letter, and it exists only where the syllable is weak. Chapter 3 shows why that matters.
 
+```ng-say
+id: e02-hear-schwa
+title: Hear the schwa
+word: banana | /bəˈnɑːnə/ | two schwas around one stressed /ɑː/ (British recording) | content/class-languages/general/english-foundations/ch-02/audio/banana.mp3
+word: police | /pəˈliːs/ | the *o* is a schwa | content/class-languages/general/english-foundations/ch-02/audio/police.mp3
+word: about | /əˈbaʊt/ | the first *a* is a schwa
+note: Listen for the quiet, short "uh"; then mark each schwa on paper with a small ə above the letter.
+```
+
 ```ng-mnemonic
 id: e02-schwa
 title: The lazy vowel
@@ -231,6 +245,17 @@ Every speaker hears a new language through the sound system of their first one. 
 - **Aspiration.** In English, /p t k/ at the start of a stressed syllable come with a puff of air, called [[aspiration]] (*pin* = [pʰɪn]), but not after *s* (*spin*). English never uses the puff to tell words apart; Hindi does (पल / फल). Hold a strip of paper before your lips and say *pin*, then *spin*: it flutters for the first.
 - **z and zh.** /z/ (*zoo*) and /ʒ/ (*measure*) often become ज. Hold a long hiss *ssss*, then turn on the voice: that is /z/.
 - **Clusters at the start.** English allows *sp-, st-, sk-, spr-, str-* at the start of a word; some speakers add a vowel before them (*school* as *iskool*). Practise the hiss straight into the stop.
+
+```ng-say
+id: e02-hear-indian-pairs
+title: Hear the pairs Hindi ears merge
+word: vest | /vest/ | upper teeth on the lower lip | content/class-languages/general/english-foundations/ch-02/audio/vest.mp3
+word: west | /west/ | rounded lips, no teeth
+word: thin | /θɪn/ | tongue between the teeth, air never stops
+word: tin | /tɪn/ | tongue on the ridge, a stop
+word: measure | /ˈmeʒə/ | the voiced /ʒ/, not ज
+note: Say each pair in front of a mirror. Then write the pair and one line on what your lips or tongue do differently.
+```
 
 ```ng-compare
 id: e02-hindi-english-sounds

@@ -18,6 +18,7 @@ export const BLOCKS = {
   fill: { keys: { id: one, title: one, cols: one, row: many }, required: ['id', 'title', 'cols', 'row'] },
   video: { keys: { id: one, title: one, youtube: one, channel: one, start: one, end: one, note: one, audience: one }, required: ['id', 'title', 'youtube', 'channel'] },
   lab: { keys: { id: one, title: one, kind: one, note: one }, required: ['id', 'title', 'kind'] },
+  say: { keys: { id: one, title: one, word: many, note: one }, required: ['id', 'title', 'word'] },
 };
 /** Ready-made living diagrams (app/blocks/lab.js draws them). */
 export const LAB_KINDS = ['lens-bench', 'field-lines'];
@@ -125,6 +126,7 @@ export function normalise(type, s) {
     case 'compare': return { ...s, heads: cells(s.cols), rows: lines(s.row).map(cells) };
     case 'fill': return { ...s, heads: cells(s.cols), rows: lines(s.row).map(cells) };
     case 'lab': return { ...s, kind: String(s.kind || '').trim() };
+    case 'say': return { ...s, words: lines(s.word).map((w) => { const [text, ipa, note, audio] = cells(w); return { text, ipa: ipa || '', note: note || '', audio: audio || '' }; }) };
     case 'video': return { ...s, vid: youtubeId(s.youtube), from: seconds(s.start), to: seconds(s.end) };
   }
   return s;
@@ -216,6 +218,7 @@ export function validate(block, ctx = {}) {
       if (!hidden) errs.push('fill: hide at least one cell with [[ … ]]');
       break;
     }
+    case 'say': n.words.forEach((w, i) => { if (!w.text) errs.push(`word ${i + 1}: write "text | /ipa/ | note | audio file (optional)"`); if (w.audio && !/^content\/[a-z0-9/_.-]+\.(ogg|mp3|m4a)$/.test(w.audio)) errs.push(`word ${i + 1}: audio must be a content/… .ogg, .mp3 or .m4a file in the repo`); }); break;
     case 'explain': if (n.lines < 1 || n.lines > 8) errs.push('lines: 1 to 8'); break;
     case 'video': {
       if (!n.vid) errs.push(`youtube: give a YouTube link (youtube.com/watch?v=…, youtu.be/…) or the 11-character video id`);

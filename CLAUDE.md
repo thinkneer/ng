@@ -271,6 +271,14 @@ note: Pause at the voltmeter reading, then draw the cell and mark the electron f
 ```
 Keys: id, title, youtube (a youtube.com / youtu.be link or the bare 11-character id), channel; start, end (`m:ss` or seconds, optional); note (optional, Markdown). Shown as a thumbnail tile (§1e); `audience: admin` (optional) = only the admin sees it. The player loads only when the student taps Play; then the privacy-enhanced player (youtube-nocookie.com) plays it inside the page, from `start` to `end`. Offline it says videos need the internet; a printout shows the title and link. Only in `notes.md`. The chapter list shows "N videos".
 
+```ng-say
+id: hear-th
+title: Hear the two th sounds
+word: think | /θɪŋk/ | voiceless | content/class-languages/general/english-foundations/ch-02/audio/think.mp3
+word: this | /ðɪs/ | voiced
+```
+Keys: id, title, word ★ = `text | /ipa/ | note | audio file (optional)`, note. Words to hear (admin decision, 18 Dec 2026): a row with an audio file (a free, credited recording in the chapter's `audio/`, small MP3) plays it; others are read by the phone's own English voice (`app/speak.js`). Every English Dictionary word also has a speaker button. Credits go in the subject's status file.
+
 **cards.json** (one file per chapter; front = visual + title, back = 1–3 lines; tap flips, swipe moves, Recall mode schedules them):
 ```json
 [

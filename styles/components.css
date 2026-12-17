@@ -722,3 +722,8 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 .deck-badge::after { display: none; }
 .list__leading svg.deck-badge__ic { width: 0.7rem; height: 0.7rem; position: absolute; right: -3px; bottom: -3px; padding: 2px; box-sizing: content-box; border-radius: 5px; background: var(--surface); color: var(--unit); box-shadow: var(--shadow-1); }
 .order-switch .segmented__btn { flex: 1 1 0; }
+
+/* Speaker button beside a Dictionary word (app/speak.js) */
+.say-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line, currentColor); background: transparent; color: var(--accent); display: inline-grid; place-items: center; cursor: pointer; padding: 0; }
+.say-btn svg { width: 18px; height: 18px; }
+@media print { .say-btn { display: none; } }
