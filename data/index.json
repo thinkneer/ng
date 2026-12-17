@@ -15441,6 +15441,314 @@
               "exam_mode": null
             },
             {
+              "id": "chiller-book",
+              "name": "Air-Cooled Chillers: Component by Component",
+              "short": "Chillers",
+              "status": "live",
+              "path": "content/class-hvac/general/chiller-book",
+              "units": [
+                {
+                  "id": "P",
+                  "name": "Primer: water, boiling and the cycle",
+                  "colour": "5B6770",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-00",
+                      "number": 0,
+                      "title": "Before the chiller: water, boiling, the cycle and the air",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "Primer: heat carried by water · pressure is temperature, gauge vs absolute · the four-step cycle, superheat and subcooling · heat rejected, COP, kW per ton and the price of lift · condenser air and recirculation · the hospital chiller plant in numbers",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 4,
+                        "numerical": 3,
+                        "mnemonic": 3,
+                        "fill": 1,
+                        "figure": 1,
+                        "steps": 1,
+                        "draw": 1,
+                        "graph": 1
+                      },
+                      "words": 2922,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "A",
+                  "name": "The machine",
+                  "colour": "1F6FB2",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "The family: scroll, screw and oil-free, and how to read a chiller",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Product depth, not marks",
+                      "summary": "The parts of every air-cooled chiller · circuits as redundancy · scroll, screw and oil-free centrifugal · steps, slide valves and inverters; minimum capacity · nominal vs project conditions · reading nozzles, name plate and GA · project file: the substitute",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 6,
+                        "la5": 10,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 5,
+                        "figure": 1,
+                        "draw": 1,
+                        "compare": 1,
+                        "fill": 1,
+                        "numerical": 2,
+                        "mnemonic": 1
+                      },
+                      "words": 2850,
+                      "read_minutes": 11,
+                      "cards": 11,
+                      "mnemonics": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Following the water and the heat it carries",
+                  "colour": "2F7D4F",
+                  "marks": 40,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Water in: connections, strainers, flow switches and flow limits",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Evaporators: brazed plate, DX shell-and-tube, flooded and falling film",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Compressors: scroll, screw, slide valves, drives and oil",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Condenser coils: fin-and-tube vs microchannel, and coatings",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Condenser fans: AC vs EC, head pressure and sound",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Expansion valves and economisers",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Refrigerants: R-134a to R-1234ze, safety and the phase-down",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Water out: leaving-water control, pumps and buffer tanks",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Power, control and the Gulf",
+                  "colour": "B5651D",
+                  "marks": 15,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Electrical: starters, drives, inrush and the panel in the sun",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Controls and BMS: staging, BACnet and alarms",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Engineering for 46 to 55 °C",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "From selection to site",
+                  "colour": "8A5A2B",
+                  "marks": 15,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Selection, submittals and the factory performance test",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Installation, start-up and maintenance",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "An air-cooled chiller site casebook",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "0F7C86",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Refrigeration cycle theory beyond what the primer needs (it lives in HVAC Mastery and the IIT Kharagpur book)",
+                "Water-cooled chillers, cooling towers and district cooling plants (HVAC Mastery Unit H)",
+                "Brand comparisons and prices",
+                "Any one maker's catalogue copied: every market claim is sourced and summarised in our own words"
+              ],
+              "links": {},
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
+                "chapters": 16
+              },
+              "exam_mode": null
+            },
+            {
               "id": "ashrae-companion",
               "name": "ASHRAE Fundamentals: Companion Notes",
               "short": "ASHRAE notes",

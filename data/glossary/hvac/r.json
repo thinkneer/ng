@@ -22,6 +22,25 @@
    ]
   },
   {
+   "id": "rating-conditions",
+   "word": "rating conditions",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAY-ting kun-DISH-unz",
+   "short": "the water, air and fouling values at which a capacity is stated",
+   "senses": [
+    {
+     "meaning": "The set of conditions (entering and leaving water temperatures, outdoor air temperature, fouling allowance) behind a chiller's published capacity and efficiency. Standard conditions for air-cooled chillers are 12 → 7 °C water and 35 °C air.",
+     "example": "The brochure's 1200 kW was at standard rating conditions, not at 46 °C.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "ahri-550-590",
+    "eurovent-certification"
+   ]
+  },
+  {
    "id": "refrigerant",
    "word": "refrigerant",
    "kind": "term",
@@ -39,6 +58,25 @@
     "refrigeration",
     "compressor",
     "global-warming-potential"
+   ]
+  },
+  {
+   "id": "refrigerant-circuit",
+   "word": "refrigerant circuit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-FRIJ-er-unt SER-kit",
+   "short": "one complete refrigerant loop inside a chiller",
+   "senses": [
+    {
+     "meaning": "A closed loop with its own compressor (or compressors), condenser section and expansion valve, sharing the evaporator's water with the other circuits. Two or more circuits give redundancy and capacity steps.",
+     "example": "When circuit 1 tripped, circuit 2 kept about half the chiller's cooling.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "chiller",
+    "compressor"
    ]
   },
   {

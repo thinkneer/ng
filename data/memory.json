@@ -7137,6 +7137,64 @@
    "card": true
   }
  ],
+ "chiller-book/ch-00": [
+  {
+   "id": "ch00-m-c-dt",
+   "title": "What water carries",
+   "trick": "**\"Em-see-delta-tee\"**",
+   "meaning": [
+    "heat = mass flow × specific heat × temperature difference. Halve the difference and you need twice the flow."
+   ],
+   "prompt": "What three things set the heat carried by water?"
+  },
+  {
+   "id": "ch00-p-is-t",
+   "title": "Reading a refrigerant gauge",
+   "trick": "**Pressure is temperature**",
+   "meaning": [
+    "where liquid and vapour meet, a pressure maps to one temperature. Add about 1 bar to a gauge reading first."
+   ],
+   "prompt": "What does a refrigerant pressure tell you where liquid and vapour meet?"
+  },
+  {
+   "id": "ch00-hot-air-back",
+   "title": "The chiller's worst enemy on a roof",
+   "trick": "**Never breathe your own breath**",
+   "meaning": [
+    "hot exhaust air drawn back into the coil raises the condensing temperature, exactly like a hotter day."
+   ],
+   "prompt": "Why must a chiller's hot exhaust air not return to its coils?"
+  },
+  {
+   "id": "own-breath",
+   "title": "Never breathe your own breath",
+   "trick": "Never breathe your own breath",
+   "meaning": [
+    "Recirculated air raises the condensing temperature: less capacity, more power, nearer the high-pressure trip."
+   ],
+   "card": true
+  }
+ ],
+ "chiller-book/ch-01": [
+  {
+   "id": "ch01-pair",
+   "title": "Reading any capacity",
+   "trick": "**\"At what?\"**",
+   "meaning": [
+    "never accept a kW figure without asking: at what air temperature, at what water temperatures, at what fouling?"
+   ],
+   "prompt": "What must you ask whenever you see a chiller capacity?"
+  },
+  {
+   "id": "substitute",
+   "title": "A substitute is a new submittal",
+   "trick": "A substitute is a new submittal",
+   "meaning": [
+    "Ask for a selection at project conditions, the physical and electrical fit, and every compliance item again."
+   ],
+   "card": true
+  }
+ ],
  "ashrae-companion/ch-01": [
   {
    "id": "ch01-eleven-kelvin",
