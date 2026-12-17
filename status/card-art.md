@@ -13,6 +13,7 @@ Rules: CLAUDE.md §4c → *Card and figure art*.
 
 ## Per deck
 - Look at every picture card on a 390 px phone (dark and light). Redo any that is a cartoon/icon, shows no idea, or ignores the deck colours. Keep ids.
+- Pick the best viewing angle first (one frame that holds the whole idea); add a memory anchor where it helps, with a one-line note on the back if it is from a later time.
 - A `ref:` card: improve the notes figure itself (pins of its `ng-figure` stay ≥ 20 units clear of labels).
 - build-index 0 warnings, content-check 0 FAIL / WARN on the chapter; merge.
 
