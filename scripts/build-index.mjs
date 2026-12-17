@@ -416,6 +416,8 @@ if (classes) {
                       outCh.items.questions = true;
                       outCh.questions = q.length;
                       for (const x of q) outCh.question_types[x.type] = (outCh.question_types[x.type] ?? 0) + 1;
+                      // written types whose marks differ from the usual 2 / 3 / 5 (e.g. History long answers = 8): the Practice list labels them by real marks
+                      for (const x of q) if ({ vsa2: 2, sa3: 3, la5: 5 }[x.type] && x.marks !== { vsa2: 2, sa3: 3, la5: 5 }[x.type]) (outCh.type_marks ||= {})[x.type] = x.marks;
                       counts.questions++;
                     }
                   }

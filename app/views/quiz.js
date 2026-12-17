@@ -7,7 +7,10 @@ import { store } from '../store.js';
 
 export const TYPE_LABEL = { mcq: 'MCQ', ar: 'A–R', case: 'Case', vsa2: '2 marks', sa3: '3 marks', la5: '5 marks' };
 /** "MCQ · 1 mark", "Case · 4 marks", but just "3 marks" when the type label already says it. */
-export const typeMarks = (q) => { const t = TYPE_LABEL[q.type] || q.type; const m = `${q.marks} mark${q.marks === 1 ? '' : 's'}`; return t === m ? t : `${t} · ${m}`; };
+const USUAL_MARKS = { vsa2: 2, sa3: 3, la5: 5 };
+/** A written type's label from its real marks: History's long answers are 8 marks, not "5 marks". */
+export const typeLabel = (t, marks) => (marks && USUAL_MARKS[t] && marks !== USUAL_MARKS[t] ? `${marks} marks` : TYPE_LABEL[t] || t);
+export const typeMarks = (q) => { const t = typeLabel(q.type, q.marks); const m = `${q.marks} mark${q.marks === 1 ? '' : 's'}`; return t === m ? t : `${t} · ${m}`; };
 const KEYS = 'ABCDEF';
 
 /** …/<chapter>/quiz/<type|all> */
@@ -155,7 +158,7 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
             <div class="rc__big tnum">${got}<span class="t-2" style="font-size:.5em"> / ${total}</span></div>
             <div class="t-headline mt-2">${low.length === 0 ? 'All good.' : low.length <= 2 ? 'Nearly there.' : 'Worth a second go.'}</div>
             <p class="t-2 t-subhead mt-2">${low.length ? `${low.length} question${low.length === 1 ? '' : 's'} added to your Mistakes list.` : 'Nothing added to your Mistakes list.'}</p>
-            ${low.length ? `<ul class="pq__lowlist">${low.map((r) => `<li>${esc(r.q._ch.title)} · ${TYPE_LABEL[r.q.type]} · ${r.got}/${r.q.marks}</li>`).join('')}</ul>` : ''}
+            ${low.length ? `<ul class="pq__lowlist">${low.map((r) => `<li>${esc(r.q._ch.title)} · ${typeLabel(r.q.type, r.q.marks)} · ${r.got}/${r.q.marks}</li>`).join('')}</ul>` : ''}
           </div>`;
         foot.innerHTML = `<div class="rc__btns">${low.length ? `<a class="btn btn--plain" href="#/practice/retry">Retry mistakes</a>` : ''}<a class="btn" href="${back}">Done</a></div>`;
       };
