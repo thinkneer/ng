@@ -15,19 +15,25 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 ## Must-know lines and definitions
 
 - **Poet's name:** Kamala Das (also wrote as Madhavikutty).
-- **Poem's situation:** driving from her parent's home to Cochin airport on a Friday morning.
+- **Poet's life:** born 1934 in Malabar, Kerala; died 2009; wrote in English and Malayalam.
+- **Poem's situation:** driving from her parent's home to Cochin one Friday morning, to the airport.
 - **Mother in the car:** dozing, mouth open, face ashen like a corpse.
 - **Ashen face:** grey, colourless like ash — a sign of age and lifelessness.
-- **Poet's response:** pain; looks out of the window to escape the thought.
+- **Sudden realisation:** her mother is as old as she looks.
+- **Poet's response:** puts the thought away; looks out of the window.
 - **Outside the car:** young trees sprinting; merry children spilling out of their homes.
 - **Meaning of trees and children:** youth, energy, life — contrast to the mother's age.
 - **Why the trees sprint:** the moving car makes them seem to race; personification of youthful energy.
 - **At the airport:** after the security check, mother stands a few yards away, wan and pale.
 - **Second comparison:** pale as a late winter's moon — dim, fading, the year's end.
 - **The ache:** the old familiar childhood fear of losing her mother.
-- **The ending:** poet smiles again and again, promising to see her soon.
+- **Parting words:** only 'see you soon'; the fear stays unspoken.
+- **The ending:** poet smiles again and again; the poem trails off in dots.
 - **Why the repeated smile:** to hide fear, to comfort her mother, to hold on to hope.
 - **Poetic form:** one long sentence, free verse, no stanza break, enjambment.
+- **Notice box point:** a single sentence punctuated by commas = one thread of thought.
+- **Glossed word sprinting:** running fast over a short distance.
+- **Glossed word wan:** colourless.
 - **Poem's tone:** quiet, reflective, tender, anxious.
 - **Literary devices:** simile, imagery, contrast, personification, repetition, symbolism.
 - **Main themes:** ageing, mortality, fear of separation, love and helplessness, brave face.
@@ -63,7 +69,7 @@ Simile (corpse, winter's moon) · personification (trees sprint) · contrast (ag
 
 ## Quick 1-mark facts (MCQ, A–R)
 
-- The poet is on her way to Cochin airport.
+- The poet drives from her parent's home to Cochin, to the airport.
 - The mother is sixty-six years old.
 - The mother's face is compared to a corpse.
 - The poet sees young trees and children outside the car.
@@ -88,4 +94,8 @@ The repetition shows effort to hide fear; a spontaneous happy smile is the wrong
 
 :::tip Fear, not grief
 The mother is alive; the poet feels fear of future loss, not mourning.
+:::
+
+:::tip She does speak
+She says 'see you soon'; what she never speaks is her fear.
 :::

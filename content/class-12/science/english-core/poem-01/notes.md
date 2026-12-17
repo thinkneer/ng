@@ -2,11 +2,40 @@
 
 Text: NCERT *Flamingo*, Poem 1 ([ncert.nic.in](https://ncert.nic.in/textbook.php)). Read the poem twice from the textbook before this guide — it is short (a single long sentence), and the questions depend on knowing which image comes where. Kamala Das (1934–2009), one of India's best-known English-language poets, writes here about something every one of us will face: the moment you realise a parent is growing old.
 
+:::tip You need from earlier
+- **Simile and metaphor:** comparison with and without *like* or *as* (Class 10 *First Flight* poems).
+- **Personification and imagery:** things given human actions; word-pictures for the senses (Class 9–10 poems).
+- **Free verse and run-on lines:** poems without fixed rhyme or metre (Class 11 *Hornbill* poems).
+- **Theme vs subject:** what a poem is about vs what it says about it (Class 10 literature answers).
+:::
+
+## The poet and the question before the poem
+
+Kamala Das was born in 1934 in Malabar, Kerala, and died in 2009. She wrote poetry in English and fiction in both English and Malayalam; her Malayalam stories and novels appeared under the name **Madhavikutty**. Readers value her for her honesty and for the [[indigenous]] flavour of her writing: her images come from her own soil and her own home. She writes about close relationships in a personal, [[lyric]] voice, and this poem is a small, perfect example.
+
+The book opens with a question to think about before reading: ageing is natural, so what do our elderly parents expect from us? Keep it in mind. The poem never answers it in words; it shows a daughter who loves her mother and still cannot say what she feels.
+
+```ng-fill
+id: poet-facts
+title: The poet in four facts
+cols: Question | Answer
+row: Born and died | [[1934–2009]]
+row: Where she was born | [[Malabar, Kerala]]
+row: Pen name in Malayalam | [[Madhavikutty]]
+row: Languages she wrote in | [[English and Malayalam]]
+```
+
+**In one breath:** Kamala Das, a Kerala poet who wrote in English and Malayalam, turns one ordinary drive into a poem about what we owe ageing parents.
+
 ## What happens in the poem
 
-The poem is one continuous thought. The poet is **driving from her parent's home to Cochin airport** on a Friday morning, her mother **dozing beside her**. She looks at the sleeping face — mouth open, the colour drained from it — and it strikes her that her mother looks like a **corpse**. The thought hurts, so she **looks away**, out of the window, at the **young trees** that seem to be sprinting past the car and at the **children** pouring out of their homes to play. At the airport, after the **security check**, she looks back at her mother standing a few yards away — **pale** now, like the **late winter's moon** — and her **old familiar ache**, the **childhood fear** of losing her mother, returns. But she says nothing of it. She **smiles and smiles**, telling her mother she will see her soon.
+The poem is one continuous thought. The poet is **driving from her parent's home to Cochin** one Friday morning, on her way to the airport, with her mother [[dozing|doze]] beside her. She looks at the sleeping face, mouth open, the colour drained from it, and it strikes her that it looks like a [[corpse]]. She **realises with pain that her mother is as old as she looks**. She **puts that thought away** and looks out of the window at the **young trees** that seem to be sprinting past the car and at the **merry children** spilling out of their homes. At the airport, after the **security check**, she looks back at her mother standing a few yards away — **pale** now, like the **late winter's moon** — and her **old familiar ache**, the **childhood fear** of losing her mother, returns. But she says nothing of it. She **smiles and smiles**, telling her mother she will see her soon.
 
 That is the whole poem: a look, a fear, a turning away, a second look, and a smile that hides everything.
+
+:::tip Who says what
+The poet does speak at the parting, but only a few words: that she will see her mother soon. The fear itself is never spoken. Write "she says nothing **of her fear**", not "she says nothing".
+:::
 
 ```ng-steps
 id: mother-sixty-six-movement
@@ -21,16 +50,24 @@ step: The old familiar ache of losing her mother.
 step: Says nothing; promises to see her soon.
 ```
 
+```ng-explain
+id: explain-movement
+prompt: In three lines, retell the poem's single sentence: the two looks, the turning away and the ending.
+lines: 3
+```
+
 **In one breath:** on the way to the airport the poet sees how old and death-like her sleeping mother looks, fights the pain by looking at young life outside, and parts from her with a brave, repeated smile.
 
 ## The two faces of the mother
 
 The poem gives two pictures of the mother, and the examiner loves to ask about both:
 
-1. **In the car:** dozing with her mouth open, her face **ashen** — the grey of ash, lifeless — which the poet compares to a **corpse**. The simile is shocking on purpose; it is the daughter's sudden, unwanted recognition that her mother is nearing death.
-2. **At the airport:** standing a few yards away, **wan and pale**, compared to the **late winter's moon**. The winter moon is dim, colourless, often hidden by mist, and winter is the season of the year's end — all of which suggest age, fading and the approach of death.
+1. **In the car:** dozing with her mouth open, her face [[ashen]], the grey of ash and lifeless, which the poet compares to a corpse in a [[simile]]. The simile is shocking on purpose; it is the daughter's sudden, unwanted recognition that her mother is nearing death.
+2. **At the airport:** standing a few yards away, [[wan]] and pale, compared to the **late winter's moon**. The winter moon is dim, colourless, often hidden by mist, and winter is the season of the year's end — all of which suggest age, fading and the approach of death.
 
 Both comparisons say the same thing in two registers: the first is raw (a dead body), the second is softer and more poetic (a fading moon), as if the poet has steadied herself a little between the two looks.
+
+<aside class="side-note"><b>Side note:</b> why a sleeping face can shock. In sleep the jaw muscles relax and the mouth falls open, and with age the skin thins and loses some of its colour. A face we see awake every day can look suddenly old when it is unguarded: exactly the moment the poem catches.</aside>
 
 :::tip "Ashen" and "wan"
 Students lose marks by writing that the mother "was sick". She is not ill; she is old. Use the poem's own key words — *ashen*, *corpse-like*, *wan, pale*, *late winter's moon* — and explain them as signs of age and approaching death.
@@ -44,13 +81,19 @@ meaning: In the car: face ashen like a corpse. At the airport: pale as a late wi
 prompt: To what two things is the mother compared, and where?
 ```
 
+```ng-explain
+id: explain-two-faces
+prompt: In three lines, say how the corpse image and the winter-moon image differ, and what they share.
+lines: 3
+```
+
 **In one breath:** in the car the mother is ashen and corpse-like; at the airport she is pale as a late winter's moon — two images of ageing and death.
 
 ## The world outside the window: contrast
 
-Why does the poet look out of the window? To **escape the painful thought**. And what does she see? **Young trees sprinting** and **merry children spilling out of their homes** — images of **youth, energy, movement and life**. The trees do not really sprint; the car's motion makes them seem to race backwards, but the word also gives them the energy of young runners. The children are the beginning of life, the opposite of the mother's end.
+Why does the poet look out of the window? To **escape the painful thought**; in her own telling she simply puts it away. And what does she see? Young trees [[sprinting|sprint]] and **merry children spilling out of their homes** — images of **youth, energy, movement and life**. The trees do not really sprint; the car's motion makes them seem to race backwards, but the word also gives them the energy of young runners. The children are the beginning of life, the opposite of the mother's end.
 
-This is the poem's central **contrast**: inside the car, age, stillness, a face like death; outside, youth, speed, laughter. The poet puts them side by side so that the mother's age is felt more sharply — and so that we see the daughter trying to distract herself with life.
+This is the poem's central contrast, a [[juxtaposition]]: inside the car, age, stillness, a face like death; outside, youth, speed, laughter. The poet puts them side by side so that the mother's age is felt more sharply — and so that we see the daughter trying to distract herself with life.
 
 ```ng-compare
 id: inside-outside-car
@@ -61,17 +104,29 @@ row: Quality | stillness, age, death-like pallor | movement, youth, laughter
 row: Effect | pain, fear | escape, contrast that sharpens the pain
 ```
 
+```ng-explain
+id: explain-window
+prompt: In two lines, explain why the poet looks out of the window and what the view does to her pain.
+lines: 2
+```
+
 **In one breath:** the sprinting trees and merry children outside are youth and life, set against the mother's stillness and age inside the car.
 
 ## The childhood fear
 
-At the airport the poet feels her **old familiar ache** — a **childhood fear**. Every child fears losing its mother; the fear usually fades as we grow up and the parent seems permanent. Here it returns, because the poet now sees that the separation it dreaded is genuinely coming: not today's goodbye at the airport but the final one. The word *familiar* matters — this is not a new feeling but one she has carried all her life, suddenly awake again.
+At the airport the poet feels her **old familiar ache**, a **childhood fear**: the loss every child has [[dreaded|dread]]. Every child fears losing its mother; the fear usually fades as we grow up and the parent seems permanent. Here it returns, because the poet now sees that the separation it dreaded is genuinely coming: not today's goodbye at the airport but the final one. The word *familiar* matters — this is not a new feeling but one she has carried all her life, suddenly awake again. It is not a [[pang]] that passes; it is an ache that has always been there.
+
+```ng-explain
+id: explain-fear
+prompt: In two lines, explain what the 'old familiar ache' is and why the airport brings it back.
+lines: 2
+```
 
 **In one breath:** the parting revives the poet's lifelong childhood fear of losing her mother, now made real by her mother's visible age.
 
 ## The smile
 
-The poem ends with the poet smiling **again and again** as she says goodbye and promises to see her mother soon. The repetition is the key. One smile would be natural; the repeated smile is **effort** — a mask the daughter puts on to **hide her fear**, to **reassure her mother**, and perhaps to reassure herself. There is also the hope in the promise: she wants to believe there will be another meeting. Grief, love, pretence and hope are packed into that single repeated word, and the poem's single sentence ends on it.
+The poem ends with the poet smiling **again and again** as she says goodbye and promises to see her mother soon. The [[repetition]] is the key. One smile would be natural; the repeated smile is **effort** — a mask the daughter puts on to **hide her fear**, to [[reassure]] her mother, and perhaps to reassure herself. There is also the hope in the promise: she wants to believe there will be another meeting. Grief, love, pretence and hope are packed into that single repeated word, and the poem's single sentence ends on it.
 
 :::tip Why "smile, smile, smile"?
 Three reasons the examiner expects: (1) to hide her own pain and fear; (2) to put on a brave face and comfort her mother, who should not see her anxiety at parting; (3) the promise to meet again expresses hope. Repetition shows the smile is forced, not spontaneous.
@@ -95,15 +150,16 @@ lines: 3
 
 ## Poetic devices you must be able to name
 
-- **Simile:** the mother's face compared to a *corpse*; her paleness to the *late winter's moon*.
-- **Imagery:** visual images of the ashen face, the sprinting trees, the children spilling out, the pale moon.
+- **[[Simile|simile]]:** the mother's face compared to a *corpse*; her paleness to the *late winter's moon*.
+- **[[Imagery|imagery]]:** visual images of the ashen face, the sprinting trees, the children spilling out, the pale moon.
 - **Contrast / juxtaposition:** age and death inside the car versus youth and life outside.
-- **Personification:** trees that *sprint* — given the action of young runners.
+- **[[Personification|personification]]:** trees that *sprint* — given the action of young runners.
 - **Repetition:** the smile repeated three times, showing effort and emotion held back.
-- **Alliteration:** can be found in the sound patterns of the lines on the children and the moon (identify from the text).
-- **Symbolism:** the winter moon (age, fading life); children and young trees (youth, continuity of life); the airport (departure, separation, mortality).
-- **Form:** a single long sentence in **free verse** with no stanza break — the unbroken flow of a thought the poet cannot stop; enjambment throughout.
-- **Tone:** quiet, reflective, tender, with an undercurrent of fear.
+- **[[Metaphor|metaphor]]:** children *spilling* out of their homes, pictured as a liquid overflowing.
+- **Sound:** soft *s* sounds run through the poem (sprinting, spilling, security, smile), a hush under the rush of the drive; call it [[alliteration]] only where the sound begins nearby words.
+- **[[Symbolism|symbolism]]:** the winter moon (age, fading life); children and young trees (youth, continuity of life); the airport (departure, separation, mortality).
+- **Form:** a single long sentence in [[free verse|free-verse]] with no [[stanza]] break, the unbroken flow of a thought the poet cannot stop; [[enjambment]] throughout.
+- **[[Tone|tone]]:** quiet, reflective, tender, with an undercurrent of fear.
 
 ```ng-figure
 id: mother-sixty-six-images
@@ -131,14 +187,40 @@ row: Form | [[one long sentence, free verse]]
 
 **In one breath:** simile, contrast, personification, repetition, symbolism and a single-sentence free-verse form carry the poem's feeling.
 
+## Words and form the exercises ask about
+
+The book glosses two words, and both carry the poem. **Sprinting** is running fast over a short distance: the trees are young runners in a short race, full of energy that will not last for ever either. **Wan** means colourless: the mother's face at the airport has lost its glow, like a dim moon.
+
+The book's *Notice* box points to the form: the whole poem is **one sentence, punctuated by commas**. It is a single thread of thought, broken in again and again by what the poet sees around her: trees, children, the airport. Notice also how it ends, not with a full stop but with trailing dots, an [[ellipsis]]: the smile and the fear go on after the words stop.
+
+The five *Think it out* questions follow the poem's order and are answered section by section above: the pain and the ache (*The childhood fear*), the sprinting trees and the merry children (*The world outside the window*), the late winter's moon (*The two faces of the mother*) and the parting words and smile (*The smile*).
+
+```ng-fill
+id: words-and-form
+title: Words and form
+cols: Word or feature | What it means here
+row: sprinting | [[running fast over a short distance: young energy]]
+row: wan | [[colourless, pale: fading life]]
+row: one sentence, commas | [[a single unbroken thread of thought]]
+row: ending in dots | [[the feeling goes on, unspoken]]
+```
+
+**In one breath:** *sprinting* and *wan* are the poem's two glossed words, and its one comma-joined sentence ending in dots is a thought that never stops.
+
 ## Themes and the poet's message
 
-- **Ageing and mortality:** parents grow old; a child must face that they will die.
+- **Ageing and [[mortality]]:** parents grow old; a child must face that they will die.
 - **Fear of separation and loss:** the childhood ache that never fully goes.
 - **Love and helplessness:** the daughter can do nothing about time; all she can do is smile.
 - **Putting on a brave face:** emotions hidden for the sake of someone we love.
 - **The cycle of life:** the children outside will one day sit where the poet sits.
 
-The poem's message is not despair. It accepts the inevitability of ageing and death while showing the dignity of love that hides its fear to spare the beloved.
+The poem's message is not despair. It accepts that ageing and death are [[inevitable]], while showing the dignity of love that hides its fear to spare the beloved.
+
+```ng-explain
+id: explain-theme
+prompt: In three lines, answer the book's opening question from the poem: what does the daughter give her ageing mother, and what can she not give?
+lines: 3
+```
 
 **In one breath:** a daughter's love confronts a mother's ageing; the poem accepts mortality and honours the brave smile that love wears.

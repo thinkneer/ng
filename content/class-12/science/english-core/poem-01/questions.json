@@ -1,208 +1,875 @@
 [
-  {
-    "id": "eng-poem-01-q01",
-    "chapter": "poem-01",
-    "type": "mcq",
+ {
+  "id": "eng-poem-01-q01",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "imagery",
+  "stem": "The poet compares her mother's face in the car to",
+  "options": [
+   "a late winter's moon",
+   "a corpse",
+   "a sprinting tree",
+   "a merry child"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** In the car the dozing, ashen face is compared to a corpse; the winter's moon comes at the airport.",
+  "hint": "Two looks at the mother: which one happens in the car?"
+ },
+ {
+  "id": "eng-poem-01-q02",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "SQP-style",
+  "topic": "device",
+  "stem": "The repetition of the word 'smile' at the end of the poem mainly conveys",
+  "options": [
+   "the poet's happiness at reaching the airport",
+   "the poet's effort to hide her fear and reassure her mother",
+   "the mother's cheerful nature",
+   "the poet's relief at leaving home"
+  ],
+  "answer": "B",
+  "model_answer": "**(b)** The repeated smile is forced — a brave face that hides the ache of parting.",
+  "hint": "Is a smile repeated three times at a painful parting a happy one?"
+ },
+ {
+  "id": "eng-poem-01-q03",
+  "chapter": "poem-01",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "SQP-style",
+  "topic": "extract-based",
+  "stem": "Read the opening lines of the poem, in which the poet describes driving from her parent's home to Cochin one Friday morning with her mother dozing beside her, notices how ashen and corpse-like her mother's face looks, feels a pang, and turns to look out at the young trees and the children. Answer the questions that follow.",
+  "hint": "Setting (the drive to Cochin), image (ashen, corpse), feeling (pain), reaction (puts the thought away, looks out), contrast (trees, children), device.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Where is the poet going, and who is with her?",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "imagery",
-    "stem": "The poet compares her mother's face in the car to",
-    "options": ["a late winter's moon", "a corpse", "a sprinting tree", "a merry child"],
-    "answer": "B",
-    "model_answer": "**(b)** In the car the dozing, ashen face is compared to a corpse; the winter's moon comes at the airport."
-  },
-  {
-    "id": "eng-poem-01-q02",
-    "chapter": "poem-01",
-    "type": "mcq",
+    "model_answer": "She is driving from her parent's home to <u>Cochin</u>, on her way to the airport, with her <u>mother dozing beside her</u>.",
+    "scheme": [
+     {
+      "step": "Cochin (the airport); mother beside her",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "The word 'ashen' suggests that the mother's face is (A) flushed with sleep (B) grey and drained of colour (C) covered with dust (D) glowing in the morning light",
     "marks": 1,
-    "stars": 2,
-    "label": "SQP-style",
-    "topic": "device",
-    "stem": "The repetition of the word 'smile' at the end of the poem mainly conveys",
     "options": [
-      "the poet's happiness at reaching the airport",
-      "the poet's effort to hide her fear and reassure her mother",
-      "the mother's cheerful nature",
-      "the poet's relief at leaving home"
+     "flushed with sleep",
+     "grey and drained of colour",
+     "covered with dust",
+     "glowing in the morning light"
     ],
     "answer": "B",
-    "model_answer": "**(b)** The repeated smile is forced — a brave face that hides the ache of parting."
-  },
-  {
-    "id": "eng-poem-01-q03",
-    "chapter": "poem-01",
-    "type": "case",
-    "marks": 6,
-    "stars": 3,
-    "label": "SQP-style",
-    "topic": "extract-based",
-    "stem": "Read the opening lines of the poem, in which the poet describes driving to Cochin airport on a Friday morning with her mother dozing beside her, notices how ashen and corpse-like her mother's face looks, feels a pang, and turns to look out at the young trees and the children. Answer the questions that follow.",
-    "hint": "Setting (car to airport), image (ashen, corpse), feeling (pain, fear), reaction (looks away), contrast (trees, children), device (simile, personification).",
-    "parts": [
-      {
-        "id": "a",
-        "stem": "Where is the poet going, and who is with her?",
-        "marks": 1,
-        "model_answer": "She is driving to Cochin airport, with her mother dozing beside her.",
-        "scheme": [{ "step": "Cochin airport; mother", "marks": 1 }]
-      },
-      {
-        "id": "b",
-        "stem": "The word 'ashen' suggests that the mother's face is (A) flushed with sleep (B) grey and drained of colour (C) covered with dust (D) glowing in the morning light",
-        "marks": 1,
-        "options": ["flushed with sleep", "grey and drained of colour", "covered with dust", "glowing in the morning light"],
-        "answer": "B",
-        "model_answer": "(B) Grey like ash — lifeless, aged.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
-      },
-      {
-        "id": "c",
-        "stem": "Name the figure of speech in the comparison of the mother's face to a corpse.",
-        "marks": 1,
-        "model_answer": "Simile.",
-        "scheme": [{ "step": "Simile", "marks": 1 }]
-      },
-      {
-        "id": "d",
-        "stem": "Why does the poet turn to look out of the window?",
-        "marks": 1,
-        "model_answer": "To escape the painful thought of her mother's age and approaching death.",
-        "scheme": [{ "step": "To escape / distract herself from the painful thought", "marks": 1 }]
-      },
-      {
-        "id": "e",
-        "stem": "What do the young trees and the children stand for?",
-        "marks": 1,
-        "model_answer": "Youth, energy and life — a contrast to the mother's stillness and age.",
-        "scheme": [{ "step": "Youth / life / energy in contrast to age", "marks": 1 }]
-      },
-      {
-        "id": "f",
-        "stem": "Which device is used when the trees are described as sprinting?",
-        "marks": 1,
-        "model_answer": "Personification (the trees are given the action of young runners).",
-        "scheme": [{ "step": "Personification", "marks": 1 }]
-      }
-    ]
-  },
-  {
-    "id": "eng-poem-01-q04",
-    "chapter": "poem-01",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "contrast",
-    "stem": "Why does the poet look out of the car window, and what is the significance of what she sees? (40–50 words)",
-    "hint": "Escape the thought; trees and children = youth and life; contrast.",
-    "model_answer": "The sight of her mother's ashen, corpse-like face pains the poet, so she looks out of the window to escape the thought of her mother's approaching death. She sees young trees that seem to sprint past and children spilling out of their homes — images of youth, energy and life that contrast sharply with her mother's age.",
+    "model_answer": "(B) <u>grey like ash</u>: lifeless, aged.",
     "scheme": [
-      { "step": "To escape the painful thought of the mother's age/death", "marks": 1 },
-      { "step": "Trees and children = youth and life; contrast with the mother", "marks": 1 }
+     {
+      "step": "Option B",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-poem-01-q05",
-    "chapter": "poem-01",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "smile",
-    "stem": "Why does the poet smile again and again while parting from her mother? (40–50 words)",
-    "hint": "Hide fear; comfort mother; hope.",
-    "model_answer": "The repeated smile is a brave face. The poet hides her childhood fear of losing her mother so that the old lady is not distressed at parting, and she reassures her with the promise of meeting again. The repetition shows that the smile is an effort, masking pain with love and a little hope.",
+   },
+   {
+    "id": "c",
+    "stem": "Name the figure of speech in the comparison of the mother's face to a corpse.",
+    "marks": 1,
+    "model_answer": "A <u>simile</u>: the face is compared to a corpse with 'like'.",
     "scheme": [
-      { "step": "To hide her own fear/pain and reassure her mother", "marks": 1 },
-      { "step": "Repetition shows effort; promise = hope", "marks": 1 }
+     {
+      "step": "Simile",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-poem-01-q06",
-    "chapter": "poem-01",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "winter's moon",
-    "stem": "Why is the mother compared to the late winter's moon? (40–50 words)",
-    "hint": "Pale, dim, misty; winter = end of year; age and fading life.",
-    "model_answer": "Standing at the airport, the mother looks wan and pale. The late winter's moon is dim and colourless, often hidden by mist, and winter marks the end of the year's cycle. The comparison suggests that the mother, too, is in the last phase of life — fading, losing her glow, nearing her end.",
+   },
+   {
+    "id": "d",
+    "stem": "Why does the poet turn to look out of the window?",
+    "marks": 1,
+    "model_answer": "To <mark>put away the painful thought</mark> of her mother's age and approaching death.",
     "scheme": [
-      { "step": "Mother pale and wan; moon dim, colourless, misty", "marks": 1 },
-      { "step": "Winter = end of the cycle; suggests age and approaching death", "marks": 1 }
+     {
+      "step": "To escape / distract herself from the painful thought",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-poem-01-q07",
-    "chapter": "poem-01",
-    "type": "la5",
-    "marks": 5,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "theme",
-    "stem": "How does Kamala Das convey the pain of watching a parent grow old in 'My Mother at Sixty-six'? Discuss the images, the contrast and the ending. (120–150 words)",
-    "hint": "Situation → corpse image → window contrast → winter's moon → childhood fear → repeated smile → form.",
-    "model_answer": "Kamala Das builds the poem as a single unbroken sentence, like a thought the poet cannot stop, during a drive to Cochin airport with her mother dozing beside her.\n\nThe pain begins with an image: the mother's open-mouthed, ashen face looks like a corpse. The daughter's sudden recognition of death is so sharp that she looks away, and the window gives her the opposite picture — young trees sprinting past and merry children pouring out of their homes, all energy and life. The contrast makes the mother's stillness more terrible.\n\nAt the airport the image softens but does not lighten: the mother is pale as a late winter's moon, dim and near the end of her season. The poet's old childhood fear of losing her mother returns in full force.\n\nShe hides it. Smiling again and again, she promises to see her mother soon. The forced repetition carries the whole poem's feeling: love that spares the beloved by concealing its fear, and quiet acceptance of what cannot be changed.",
+   },
+   {
+    "id": "e",
+    "stem": "What do the young trees and the children stand for?",
+    "marks": 1,
+    "model_answer": "<u>Youth, energy and life</u>: a contrast to the mother's stillness and age.",
     "scheme": [
-      { "step": "Situation and the single-sentence form", "marks": 1 },
-      { "step": "Corpse image and the contrast of trees and children", "marks": 1.5 },
-      { "step": "Winter's moon image and the childhood fear", "marks": 1.5 },
-      { "step": "The repeated smile and the message; expression and length", "marks": 1 }
+     {
+      "step": "Youth / life / energy in contrast to age",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-w20261122-poem-01-01",
-    "chapter": "poem-01",
-    "type": "la5",
-    "marks": 5,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "time and seasons",
-    "stem": "In 'My Mother at Sixty-six', the poet's grief is carried by time and the seasons. Discuss how the images of the outside world and of the airport express the mother's ageing and the poet's fear of loss. (120–150 words)",
-    "hint": "Time frame: Friday drive → airport → year's close. Outside = youth (trees, children). Ashen face and winter moon = fading life. Fear returns; the smile hides it.",
-    "model_answer": "*How much to write: 120–150 words · about 10 minutes*\n\nKamala Das carries her grief through <u>time and the seasons</u>. The poem is set on a single <u>Friday morning</u> drive, yet it holds a whole life: <mark>a mother already fading</mark> beside a world of youth outside.\n\nOutside, the world is full of <u>youth</u>: young trees sprinting past and children pouring out of their homes. It makes the mother's stillness harder to bear. Her <u>ashen face</u> looks like a corpse, and the poet turns away from it.\n\nAt the airport the image moves towards <u>the year's close</u>. The mother is <mark>pale as a late-winter moon</mark>, dim and near the end of its cycle: a <u>symbol of fading life</u>, not mere tiredness.\n\nHer old fear of losing her mother returns, and the repeated smile is a plea to meet again. A daughter cannot stop her parent's ageing; she can only love her across the time left.\n\n:::tip Your answer must contain\n- Time and the seasons as the frame: the Friday drive, the airport, the year's close\n- The world of youth outside set against the mother's age\n- The ashen face and the winter moon as symbols of fading life\n- The childhood fear and the repeated smile as the poet's response\n:::\n\n**Marks are lost for:** retelling the drive without reading the images; naming the moon without saying what it stands for; missing the link between the images and the poet's fear.",
+   },
+   {
+    "id": "f",
+    "stem": "Which device is used when the trees are described as sprinting?",
+    "marks": 1,
+    "model_answer": "<u>Personification</u>: the trees are given the action of young runners.",
     "scheme": [
-      {
-        "step": "Time and seasons as the frame: Friday drive, airport, year's close",
-        "marks": 1
-      },
-      {
-        "step": "Youth outside (trees, children) contrasted with the mother's ageing",
-        "marks": 1
-      },
-      {
-        "step": "Ashen face and late-winter moon as symbols of fading life (two marks)",
-        "marks": 2
-      },
-      {
-        "step": "Poet's fear of loss and the repeated smile; expression and length",
-        "marks": 1
-      }
+     {
+      "step": "Personification",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "eng-w20261122-poem-01-02",
-    "chapter": "poem-01",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "poet's fear",
-    "stem": "What is the poet's childhood fear, and why does it return at the airport? (40–50 words)",
-    "hint": "Old fear of losing a parent; the sight of ageing and the parting; fear of death hidden behind the smile.",
-    "model_answer": "*How much to write: 40–50 words · about 4 minutes*\n\nThe poet has always dreaded losing her mother; that <u>childhood fear</u> is an old, familiar ache. Seeing her mother's age and the <mark>parting at the airport</mark> brings it back: the fear that the mother may not live long. She hides it behind her smile.\n\n:::tip Your answer must contain\n- The childhood fear of losing her mother\n- Why it returns: the mother's age and the parting\n:::\n\n**Marks are lost for:** naming the fear without saying why it returns.",
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** She is driving from her parent's home to <u>Cochin</u>, on her way to the airport, with her <u>mother dozing beside her</u>.\n\n**(b)** (B) <u>grey like ash</u>: lifeless, aged.\n\n**(c)** A <u>simile</u>: the face is compared to a corpse with 'like'.\n\n**(d)** To <mark>put away the painful thought</mark> of her mother's age and approaching death.\n\n**(e)** <u>Youth, energy and life</u>: a contrast to the mother's stillness and age.\n\n**(f)** <u>Personification</u>: the trees are given the action of young runners.\n\n:::tip Your answer must contain\n- Cochin (the airport); mother beside her\n- Option B\n- Simile\n- To escape / distract herself from the painful thought\n- Youth / life / energy in contrast to age\n- Personification\n:::\n\n**Marks are lost for:** calling the mother ill, or naming a device without the words it is found in."
+ },
+ {
+  "id": "eng-poem-01-q04",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "contrast",
+  "stem": "Why does the poet look out of the car window, and what is the significance of what she sees? (40–50 words)",
+  "hint": "Escape the thought; trees and children = youth and life; contrast.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe sight of her mother's <u>ashen, corpse-like face</u> pains the poet, so she puts the thought away and looks out. She sees <u>young trees sprinting</u> and <u>merry children spilling out</u> of their homes: <mark>youth and life that contrast with her mother's age</mark> and briefly ease her pain.\n\n:::tip Your answer must contain\n- To escape the painful thought of the mother's age\n- Trees and children = youth and life; contrast with the mother\n:::\n\n**Marks are lost for:** describing the trees and children as scenery without saying what they contrast with.",
+  "scheme": [
+   {
+    "step": "To escape the painful thought of the mother's age/death",
+    "marks": 1
+   },
+   {
+    "step": "Trees and children = youth and life; contrast with the mother",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-poem-01-q05",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "smile",
+  "stem": "Why does the poet smile again and again while parting from her mother? (40–50 words)",
+  "hint": "Hide fear; comfort mother; hope.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe repeated smile is a <u>brave face</u>. The poet <u>hides her childhood fear</u> of losing her mother so that the old lady is not upset at parting, and her 'see you soon' carries hope. <mark>The repetition shows the smile is an effort</mark>: pain masked by love.\n\n:::tip Your answer must contain\n- To hide her own fear and reassure her mother\n- Repetition shows effort; the promise = hope\n:::\n\n**Marks are lost for:** reading the smile as happiness or relief at leaving.",
+  "scheme": [
+   {
+    "step": "To hide her own fear/pain and reassure her mother",
+    "marks": 1
+   },
+   {
+    "step": "Repetition shows effort; promise = hope",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-poem-01-q06",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "winter's moon",
+  "stem": "Why is the mother compared to the late winter's moon? (40–50 words)",
+  "hint": "Pale, dim, misty; winter = end of year; age and fading life.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAfter the security check the mother, a few yards away, looks <u>wan and pale</u>. A <u>late winter's moon</u> is dim and colourless, and late winter is the end of the year's cycle. <mark>The simile suggests the mother is in the last phase of life</mark>, fading and losing her glow.\n\n:::tip Your answer must contain\n- Mother pale and wan; moon dim and colourless\n- Late winter = end of the cycle; age and approaching death\n:::\n\n**Marks are lost for:** explaining the moon without linking 'late winter' to the end of life.",
+  "scheme": [
+   {
+    "step": "Mother pale and wan; moon dim, colourless, misty",
+    "marks": 1
+   },
+   {
+    "step": "Winter = end of the cycle; suggests age and approaching death",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-poem-01-q07",
+  "chapter": "poem-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "theme",
+  "stem": "How does Kamala Das convey the pain of watching a parent grow old in 'My Mother at Sixty-six'? Discuss the images, the contrast and the ending. (120–150 words)",
+  "hint": "Situation → corpse image → window contrast → winter's moon → childhood fear → repeated smile → form.",
+  "model_answer": "*How much to write: 120–150 words in four short paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nKamala Das writes the poem as <u>one unbroken sentence</u>, like a thought the poet cannot stop, on a drive to Cochin with her mother dozing beside her.\n\nThe pain begins with an image: the open-mouthed, <u>ashen face looks like a corpse</u>, and she realises her mother is as old as she looks. She puts the thought away and looks out at <u>sprinting young trees</u> and <u>merry children</u>, all energy and life. The contrast makes the mother's stillness sharper.\n\nAt the airport the image softens but does not lighten: the mother is <u>pale as a late winter's moon</u>, near the end of her season, and the old <u>childhood fear</u> returns.\n\nShe hides it. Saying only 'see you soon' and smiling again and again, she shows <mark>love that spares the beloved by hiding its fear</mark>.\n\n:::tip Your answer must contain\n- situation and the single-sentence form\n- corpse image and the contrast outside\n- winter's moon and the childhood fear\n- the repeated smile and what it means\n:::\n\n**Marks are lost for:** retelling the poem without naming the images and what each one does.",
+  "scheme": [
+   {
+    "step": "Situation and the single-sentence form",
+    "marks": 1
+   },
+   {
+    "step": "Corpse image and the contrast of trees and children",
+    "marks": 1.5
+   },
+   {
+    "step": "Winter's moon image and the childhood fear",
+    "marks": 1.5
+   },
+   {
+    "step": "The repeated smile and the message; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-w20261122-poem-01-01",
+  "chapter": "poem-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "time and seasons",
+  "stem": "In 'My Mother at Sixty-six', the poet's grief is carried by time and the seasons. Discuss how the images of the outside world and of the airport express the mother's ageing and the poet's fear of loss. (120–150 words)",
+  "hint": "Time frame: Friday drive → airport → year's close. Outside = youth (trees, children). Ashen face and winter moon = fading life. Fear returns; the smile hides it.",
+  "model_answer": "*How much to write: 120–150 words · about 10 minutes*\n\nKamala Das carries her grief through <u>time and the seasons</u>. The poem is set on a single <u>Friday morning</u> drive, yet it holds a whole life: <mark>a mother already fading</mark> beside a world of youth outside.\n\nOutside, the world is full of <u>youth</u>: young trees sprinting past and children pouring out of their homes. It makes the mother's stillness harder to bear. Her <u>ashen face</u> looks like a corpse, and the poet turns away from it.\n\nAt the airport the image moves towards <u>the year's close</u>. The mother is <mark>pale as a late-winter moon</mark>, dim and near the end of its cycle: a <u>symbol of fading life</u>, not mere tiredness.\n\nHer old fear of losing her mother returns, and the repeated smile is a plea to meet again. A daughter cannot stop her parent's ageing; she can only love her across the time left.\n\n:::tip Your answer must contain\n- Time and the seasons as the frame: the Friday drive, the airport, the year's close\n- The world of youth outside set against the mother's age\n- The ashen face and the winter moon as symbols of fading life\n- The childhood fear and the repeated smile as the poet's response\n:::\n\n**Marks are lost for:** retelling the drive without reading the images; naming the moon without saying what it stands for; missing the link between the images and the poet's fear.",
+  "scheme": [
+   {
+    "step": "Time and seasons as the frame: Friday drive, airport, year's close",
+    "marks": 1
+   },
+   {
+    "step": "Youth outside (trees, children) contrasted with the mother's ageing",
+    "marks": 1
+   },
+   {
+    "step": "Ashen face and late-winter moon as symbols of fading life (two marks)",
+    "marks": 2
+   },
+   {
+    "step": "Poet's fear of loss and the repeated smile; expression and length",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-w20261122-poem-01-02",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "poet's fear",
+  "stem": "What is the poet's childhood fear, and why does it return at the airport? (40–50 words)",
+  "hint": "Old fear of losing a parent; the sight of ageing and the parting; fear of death hidden behind the smile.",
+  "model_answer": "*How much to write: 40–50 words · about 4 minutes*\n\nThe poet has always dreaded losing her mother; that <u>childhood fear</u> is an old, familiar ache. Seeing her mother's age and the <mark>parting at the airport</mark> brings it back: the fear that the mother may not live long. She hides it behind her smile.\n\n:::tip Your answer must contain\n- The childhood fear of losing her mother\n- Why it returns: the mother's age and the parting\n:::\n\n**Marks are lost for:** naming the fear without saying why it returns.",
+  "scheme": [
+   {
+    "step": "Childhood fear of losing her mother named",
+    "marks": 1
+   },
+   {
+    "step": "Why it returns: the mother's ageing and the airport parting; the smile hides it",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-poem-01-q08",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "vocabulary",
+  "stem": "In the poem, the word 'wan' describes the mother as",
+  "options": [
+   "colourless and pale",
+   "angry and tense",
+   "cheerful and lively",
+   "sleepy and yawning"
+  ],
+  "answer": "A",
+  "hint": "The book's glossary gives one word for it.",
+  "model_answer": "**(a)** *Wan* means <mark>colourless</mark>, pale: the second image of her age.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q09",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "realisation",
+  "stem": "The poet realises with pain that her mother is as old as she looks when",
+  "options": [
+   "her mother tells her she is unwell",
+   "she watches her mother dozing beside her in the car",
+   "she sees the children outside",
+   "the flight is announced"
+  ],
+  "answer": "B",
+  "hint": "Where is the mother when her face looks like a corpse's?",
+  "model_answer": "**(b)** In the car, the <mark>dozing, open-mouthed face</mark> brings the sudden realisation.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q10",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "parting words",
+  "stem": "At the parting, the poet tells her mother",
+  "options": [
+   "that she is afraid of losing her",
+   "that she will see her soon",
+   "that she should see a doctor",
+   "nothing at all"
+  ],
+  "answer": "B",
+  "hint": "'All I said was …'",
+  "model_answer": "**(b)** She says only that she will <mark>see her soon</mark>; the fear stays unspoken.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q11",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "form",
+  "stem": "The book's *Notice* box points out that the whole poem is",
+  "options": [
+   "a sonnet of fourteen lines",
+   "a single sentence punctuated by commas",
+   "four rhymed stanzas",
+   "a dialogue between mother and daughter"
+  ],
+  "answer": "B",
+  "hint": "Look for full stops in the poem.",
+  "model_answer": "**(b)** <mark>One sentence, joined by commas</mark>: a single thread of thought mixed with what she sees.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q12",
+  "chapter": "poem-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "setting",
+  "stem": "When the poet looks at her mother the second time, the mother is",
+  "options": [
+   "dozing beside her in the car",
+   "standing a few yards away after the airport's security check",
+   "waving from the door of her home",
+   "sitting in the plane beside her"
+  ],
+  "answer": "B",
+  "hint": "The second look comes after a check.",
+  "model_answer": "**(b)** After the <mark>security check</mark>, a few yards away: the winter-moon image.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q13",
+  "chapter": "poem-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "contrast",
+  "stem": "Choose the correct option. Assertion (A): The poet puts away the thought of her mother's age and looks out at young trees and merry children. Reason (R): Images of youth and energy outside help her escape the painful thought of ageing.",
+  "options": [
+   "Both A and R are true, and R explains A",
+   "Both A and R are true, but R does not explain A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "answer": "A",
+  "hint": "Why does she turn to the window at all?",
+  "model_answer": "**(a)** Both true, and R explains A: <mark>young life outside</mark> is her escape from the thought.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q14",
+  "chapter": "poem-01",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the lines in the middle of the poem, in which the poet puts away the painful thought and looks out of the car at young trees sprinting and merry children spilling out of their homes. Answer the questions that follow.",
+  "hint": "What she escapes; two word meanings; the contrast; one device.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "What does the poet do with the painful thought before she looks out?",
+    "marks": 1,
+    "model_answer": "She <u>puts it away</u>: she refuses to dwell on it.",
     "scheme": [
-      {
-        "step": "Childhood fear of losing her mother named",
-        "marks": 1
-      },
-      {
-        "step": "Why it returns: the mother's ageing and the airport parting; the smile hides it",
-        "marks": 1
-      }
+     {
+      "step": "puts the thought away",
+      "marks": 1
+     }
     ]
-  }
+   },
+   {
+    "id": "b",
+    "stem": "Here 'sprinting' means (A) walking slowly (B) running fast over a short distance (C) swaying in the wind (D) standing still",
+    "marks": 1,
+    "model_answer": "(B) <u>running fast over a short distance</u>.",
+    "scheme": [
+     {
+      "step": "option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "walking slowly",
+     "running fast over a short distance",
+     "swaying in the wind",
+     "standing still"
+    ],
+    "answer": "B"
+   },
+   {
+    "id": "c",
+    "stem": "Why do the trees seem to sprint?",
+    "marks": 1,
+    "model_answer": "The <u>moving car</u> makes them seem to race past; the word also gives them young energy.",
+    "scheme": [
+     {
+      "step": "motion of the car + youthful energy",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "What does 'spilling out' suggest about the children?",
+    "marks": 1,
+    "model_answer": "They pour out <u>eagerly and in numbers</u>, overflowing with energy.",
+    "scheme": [
+     {
+      "step": "eager, many, overflowing energy",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "stem": "What contrast do these images create?",
+    "marks": 1,
+    "model_answer": "<mark>Youth and life outside</mark> against the mother's age and stillness inside.",
+    "scheme": [
+     {
+      "step": "youth outside vs age inside",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "stem": "'Children spilling out of their homes' is an example of (A) simile (B) metaphor (C) alliteration (D) onomatopoeia",
+    "marks": 1,
+    "model_answer": "(B) <u>metaphor</u>: the children are pictured as a liquid overflowing.",
+    "scheme": [
+     {
+      "step": "option B",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "simile",
+     "metaphor",
+     "alliteration",
+     "onomatopoeia"
+    ],
+    "answer": "B"
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** She <u>puts it away</u>: she refuses to dwell on it.\n\n**(b)** (B) <u>running fast over a short distance</u>.\n\n**(c)** The <u>moving car</u> makes them seem to race past; the word also gives them young energy.\n\n**(d)** They pour out <u>eagerly and in numbers</u>, overflowing with energy.\n\n**(e)** <mark>Youth and life outside</mark> against the mother's age and stillness inside.\n\n**(f)** (B) <u>metaphor</u>: the children are pictured as a liquid overflowing.\n\n:::tip Your answer must contain\n- puts the thought away\n- option B\n- motion of the car + youthful energy\n- eager, many, overflowing energy\n- youth outside vs age inside\n- option B\n:::\n\n**Marks are lost for:** describing the scene without saying why the poet looks at it, or giving an option's text without its letter.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q15",
+  "chapter": "poem-01",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the lines set at the airport, in which the poet, after the security check, looks again at her mother standing a few yards away, finds her wan and pale as a late winter's moon, and feels the old familiar ache of her childhood's fear. Answer the questions that follow.",
+  "hint": "Where, what she sees, the simile, why 'late', the ache, why 'familiar'.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "Where is the mother when the poet looks at her again?",
+    "marks": 1,
+    "model_answer": "<u>A few yards away</u>, after the airport's security check.",
+    "scheme": [
+     {
+      "step": "a few yards away, after security",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "The word 'wan' means (A) colourless (B) angry (C) sleepy (D) cheerful",
+    "marks": 1,
+    "model_answer": "(A) <u>colourless</u>, pale.",
+    "scheme": [
+     {
+      "step": "option A",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "colourless",
+     "angry",
+     "sleepy",
+     "cheerful"
+    ],
+    "answer": "A"
+   },
+   {
+    "id": "c",
+    "stem": "Name the figure of speech in 'pale as a late winter's moon'.",
+    "marks": 1,
+    "model_answer": "A <u>simile</u>: the comparison uses 'as'.",
+    "scheme": [
+     {
+      "step": "simile",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "Why a *late* winter's moon?",
+    "marks": 1,
+    "model_answer": "Late winter is the <mark>end of the year's cycle</mark>: the mother is in the last phase of life.",
+    "scheme": [
+     {
+      "step": "end of the cycle = last phase of life",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "stem": "What is the 'old familiar ache'?",
+    "marks": 1,
+    "model_answer": "Her <u>childhood fear of losing her mother</u>.",
+    "scheme": [
+     {
+      "step": "childhood fear of losing mother",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "stem": "Why is the ache called 'familiar'?",
+    "marks": 1,
+    "model_answer": "She has <u>felt it since childhood</u>; it is old, not new, and now wakes again.",
+    "scheme": [
+     {
+      "step": "felt since childhood",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** <u>A few yards away</u>, after the airport's security check.\n\n**(b)** (A) <u>colourless</u>, pale.\n\n**(c)** A <u>simile</u>: the comparison uses 'as'.\n\n**(d)** Late winter is the <mark>end of the year's cycle</mark>: the mother is in the last phase of life.\n\n**(e)** Her <u>childhood fear of losing her mother</u>.\n\n**(f)** She has <u>felt it since childhood</u>; it is old, not new, and now wakes again.\n\n:::tip Your answer must contain\n- a few yards away, after security\n- option A\n- simile\n- end of the cycle = last phase of life\n- childhood fear of losing mother\n- felt since childhood\n:::\n\n**Marks are lost for:** calling the moon image 'beautiful' without linking it to age, or writing that the mother is ill.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q16",
+  "chapter": "poem-01",
+  "type": "case",
+  "marks": 6,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "extract-based",
+  "stem": "Read the closing lines of the poem, in which the poet, feeling her childhood fear, says only that she will see her mother soon, calls her 'Amma', and does nothing but smile and smile and smile. Answer the questions that follow.",
+  "hint": "What she says; Amma; 'all I said'; the device; what the smile hides; the trailing dots.",
+  "parts": [
+   {
+    "id": "a",
+    "stem": "What are the poet's parting words?",
+    "marks": 1,
+    "model_answer": "That she will <u>see her mother soon</u>.",
+    "scheme": [
+     {
+      "step": "see you soon",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "b",
+    "stem": "What does the word 'Amma' add?",
+    "marks": 1,
+    "model_answer": "<u>Closeness and affection</u>: the Malayalam word a child uses for her mother.",
+    "scheme": [
+     {
+      "step": "affection, intimacy",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "stem": "What do 'all I said' and 'all I did' suggest?",
+    "marks": 1,
+    "model_answer": "She <mark>holds back her real feelings</mark>; this is all she allows herself.",
+    "scheme": [
+     {
+      "step": "holds back her feelings",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "stem": "The device in 'smile and smile and smile' is (A) repetition (B) simile (C) personification (D) oxymoron",
+    "marks": 1,
+    "model_answer": "(A) <u>repetition</u>.",
+    "scheme": [
+     {
+      "step": "option A",
+      "marks": 1
+     }
+    ],
+    "options": [
+     "repetition",
+     "simile",
+     "personification",
+     "oxymoron"
+    ],
+    "answer": "A"
+   },
+   {
+    "id": "e",
+    "stem": "What does the smile hide?",
+    "marks": 1,
+    "model_answer": "Her <u>fear and pain</u> at her mother's ageing.",
+    "scheme": [
+     {
+      "step": "fear and pain",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "f",
+    "stem": "Why does the poem end in dots, not a full stop?",
+    "marks": 1,
+    "model_answer": "The feeling <u>does not end</u>: the smile and the fear trail on, unspoken.",
+    "scheme": [
+     {
+      "step": "feeling continues, unspoken",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for each part · 6 minutes*\n\n**(a)** That she will <u>see her mother soon</u>.\n\n**(b)** <u>Closeness and affection</u>: the Malayalam word a child uses for her mother.\n\n**(c)** She <mark>holds back her real feelings</mark>; this is all she allows herself.\n\n**(d)** (A) <u>repetition</u>.\n\n**(e)** Her <u>fear and pain</u> at her mother's ageing.\n\n**(f)** The feeling <u>does not end</u>: the smile and the fear trail on, unspoken.\n\n:::tip Your answer must contain\n- see you soon\n- affection, intimacy\n- holds back her feelings\n- option A\n- fear and pain\n- feeling continues, unspoken\n:::\n\n**Marks are lost for:** explaining the smile as joy, or skipping the letter in the option part.",
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q17",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "pain and ache",
+  "stem": "What kind of pain and ache does the poet feel? (40–50 words)",
+  "hint": "Two feelings: the sudden pain, and the old ache.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe poet feels <u>sudden pain</u> when she sees her dozing mother's ashen face and realises she is as old as she looks. At the airport comes the <u>old familiar ache</u>: <mark>her childhood fear of losing her mother</mark>, now real because death is nearer.\n\n:::tip Your answer must contain\n- Pain on realising the mother's age\n- Ache = childhood fear of losing her, now nearer\n:::\n\n**Marks are lost for:** writing only 'sadness' without saying what causes each feeling.",
+  "scheme": [
+   {
+    "step": "Pain on realising the mother's age",
+    "marks": 1
+   },
+   {
+    "step": "Ache = childhood fear of losing her, now nearer",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q18",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "merry children",
+  "stem": "Why has the poet brought in the image of merry children 'spilling out of their homes'? (40–50 words)",
+  "hint": "What are children at the start of? What is the mother near?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe children stand for <u>the beginning of life</u>: joy, energy and a long future. Placed beside the dozing mother, they <mark>sharpen the contrast between youth and old age</mark>. They also give the poet something cheerful to look at while she pushes the painful thought away.\n\n:::tip Your answer must contain\n- Children = youth, energy, beginning of life\n- Contrast with the mother; escape from the thought\n:::\n\n**Marks are lost for:** describing the children without saying what they contrast with.",
+  "scheme": [
+   {
+    "step": "Children = youth, energy, beginning of life",
+    "marks": 1
+   },
+   {
+    "step": "Contrast with the mother; escape from the thought",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q19",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "single sentence",
+  "stem": "What does the poem gain by being written as a single sentence? (40–50 words)",
+  "hint": "The book's Notice box; one thread of thought.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe whole poem is <u>one sentence joined by commas</u>. It reads like <mark>a single thread of thought</mark> that the poet cannot stop, broken only by what she sees: trees, children, the airport. Her feeling runs on without a pause, just as her fear does.\n\n:::tip Your answer must contain\n- One sentence, commas, no full stop\n- Unbroken thought mixed with what she sees\n:::\n\n**Marks are lost for:** naming the form without saying what it does to the feeling.",
+  "scheme": [
+   {
+    "step": "One sentence, commas, no full stop",
+    "marks": 1
+   },
+   {
+    "step": "Unbroken thought mixed with what she sees",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q20",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "putting the thought away",
+  "stem": "Why does the poet 'put that thought away', and what does it show about her? (40–50 words)",
+  "hint": "What thought? Can she bear it? Is it gone?",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe thought is that her mother is <u>old and nearing death</u>. It hurts too much, so she pushes it aside and looks at young life outside. <mark>It shows a natural human wish not to face loss</mark>; but the thought returns at the airport.\n\n:::tip Your answer must contain\n- The thought: mother's age and death; too painful\n- Human avoidance; it returns later\n:::\n\n**Marks are lost for:** saying she forgets the thought for good.",
+  "scheme": [
+   {
+    "step": "The thought: mother's age and death; too painful",
+    "marks": 1
+   },
+   {
+    "step": "Human avoidance; it returns later",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q21",
+  "chapter": "poem-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "sudden realisation",
+  "stem": "Why does the poet realise her mother's age so suddenly, though she sees her often? (40–50 words)",
+  "hint": "Awake vs asleep; how children see parents.",
+  "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nChildren see a parent as <u>strong and unchanging</u>, so age goes unnoticed in everyday life. Asleep, open-mouthed and unguarded, the mother's face shows its age plainly. <mark>One unguarded moment breaks the poet's old picture</mark> and she realises the truth at once.\n\n:::tip Your answer must contain\n- Children see parents as unchanging\n- The unguarded sleeping face reveals age suddenly\n:::\n\n**Marks are lost for:** saying the mother has suddenly fallen ill.",
+  "scheme": [
+   {
+    "step": "Children see parents as unchanging",
+    "marks": 1
+   },
+   {
+    "step": "The unguarded sleeping face reveals age suddenly",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q22",
+  "chapter": "poem-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "elderly parents",
+  "stem": "'Ageing is a natural process; what do our elderly parents expect from us?' Taking 'My Mother at Sixty-six' as your starting point, write an article for your school magazine titled 'Time With Them'. (120–150 words)",
+  "hint": "Title and by-line; the poem's moment; what elders need (time, attention, patience, health care); a closing call.",
+  "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Time With Them**<br>*by Arjun, XII B*\n\nIn Kamala Das's poem, a daughter suddenly sees that her dozing mother looks <u>as old as she is</u>. Most of us have such a moment, and most of us, like her, look away.\n\nOur grandparents and ageing parents rarely ask for gifts. They want <u>time</u>: a phone call that is not hurried, a meal eaten together, a walk at their pace. They want to be <u>heard</u>, even when the story is told for the third time. They want help that keeps their <u>dignity</u>, such as a reminder for medicines or a ride to the check-up, not a lecture.\n\nA busy life makes this hard, yet small habits work: one fixed call a day, weekend tea together, learning their stories before they are lost. <mark>The poet could only smile; we can still act while there is time.</mark>\n\n:::tip Your answer must contain\n- title and by-line\n- the poem's moment as the opening\n- three things elders expect\n- practical steps and a closing line\n:::\n\n**Marks are lost for:** writing a summary of the poem instead of an article, or leaving out the title and by-line.",
+  "scheme": [
+   {
+    "step": "Format: title and by-line",
+    "marks": 1
+   },
+   {
+    "step": "Link to the poem's realisation",
+    "marks": 1
+   },
+   {
+    "step": "What elders expect: time, attention, dignity, care",
+    "marks": 1.5
+   },
+   {
+    "step": "Practical suggestions and closing call",
+    "marks": 1
+   },
+   {
+    "step": "Expression and length",
+    "marks": 0.5
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ },
+ {
+  "id": "eng-poem-01-q23",
+  "chapter": "poem-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "diary",
+  "stem": "Imagine you are the poet. That night, after the flight, you write a diary entry about the drive to Cochin and the parting. (120–150 words)",
+  "hint": "Date, day, time; the drive and the sleeping face; what you looked at; the airport; what you said and what you felt; a resolve.",
+  "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nMonday, 14 September 2026 · 10:30 p.m.\n\nDear Diary,\n\nI cannot stop seeing Amma's face. In the car she dozed beside me, mouth open, her face <u>ashen like a corpse</u>, and it hit me that she is as old as she looks. I could not bear it, so I pushed the thought away and stared at the trees racing past and the children tumbling out of their homes, so full of life.\n\nAt the airport, after the security check, I turned. She stood a few yards away, <u>pale as a late winter's moon</u>, and the <u>old ache came back</u>, the fear I carried as a little girl of losing her.\n\nI said only, 'See you soon.' I smiled and smiled. <mark>I hid my fear so she would not see it.</mark> Next time I will stay longer and tell her what I could not say today.\n\nKamala\n\n:::tip Your answer must contain\n- date, day and time\n- the sleeping face and the realisation\n- the airport and the childhood fear\n- the smile and a resolve\n:::\n\n**Marks are lost for:** adding events the poem does not have (an illness, a quarrel), or writing in the third person.",
+  "scheme": [
+   {
+    "step": "Format: date, day, time, salutation, signature",
+    "marks": 1
+   },
+   {
+    "step": "The drive and the realisation",
+    "marks": 1
+   },
+   {
+    "step": "The airport image and the fear",
+    "marks": 1
+   },
+   {
+    "step": "The smile and what it hid; a resolve",
+    "marks": 1
+   },
+   {
+    "step": "Expression, first person, length",
+    "marks": 1
+   }
+  ],
+  "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT poem and its Think it out questions, never copied)"
+ }
 ]

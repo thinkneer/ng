@@ -1,11 +1,11 @@
 # My Mother at Sixty-six — value points
 
 :::formula My Mother at Sixty-six — the poem in five moves
-Drive to Cochin airport · mother dozing, ashen, corpse-like · poet looks away: sprinting trees, merry children · airport: mother pale as late winter's moon, childhood fear returns · smile, smile, smile — see you soon
+Drive from her parent's home to Cochin · mother dozing, ashen, corpse-like · poet looks away: sprinting trees, merry children · airport: mother pale as late winter's moon, childhood fear returns · smile, smile, smile — see you soon
 :::
 
 :::formula Images of the mother — value points
-Dozing, open mouth · ashen face · simile: corpse · later: wan, pale · simile: late winter's moon · age, fading, approaching death
+Dozing, open mouth · ashen face · simile: corpse · realises she is as old as she looks · later: wan, pale · simile: late winter's moon · age, fading, approaching death
 :::
 
 :::formula Images of life — value points

@@ -134,6 +134,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, poem-01 (short poem): even a one-sentence poem had 4 slips (destination, 'to play', 'says nothing', a placeholder device line). Read the poem as a chain of verbs (doze → realise → put away → look out → look again → say → smile) and test each one.
+- For a very short poem, the *About the poet*, *Before you read*, glossary and *Notice* box carry half the examinable facts: give them their own sections and an ng-fill each, and turn the *Before you read* question into the 5-mark article.
+- Never leave 'identify from the text' placeholders in notes: name a device with its words or drop it.
+- Three extract cases fit a short poem when each takes one move (window, airport, ending) and one part asks about the punctuation (the closing dots).
 - 17 Dec, vistas-06 (memoir): old notes named the school 'Carlisle' in 8 places; the extract never names it (the book's bio mentions Carlisle only as the target of her later articles). When a fact comes from a guide, not the PDF, keep the book's wording and add one side note.
 - The *Before you read* box is exam material too (Karukku = palmyra leaves + karu = seed; Bonnin 1876; 1900 articles): give it its own section and an ng-fill.
 - Sequences of small actions (three bells: she sat at the first, crawled back at the second, cried at the third) are where old notes drift; a mnemonic of the sequence (Pull · Sit · Eat) plus an MCQ fixes it.
