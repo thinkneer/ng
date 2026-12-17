@@ -284,7 +284,8 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
 - [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
 - [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
-- [ ] english-elective setup (add it to the Science stream in data/classes.json) + about-kaleidoscope, then Kaleidoscope texts (lekl1), one per run
+- [x] english-elective setup (Science stream) + story-01 I Sell My Dreams (17 Dec 2026, urgent thread request; status/class-12/english-elective.md)
+- [ ] english-elective about-kaleidoscope, then the other Kaleidoscope texts (lekl1), one per run
 - [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra 2 chapters (lhat1), one per run
 - [ ] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 

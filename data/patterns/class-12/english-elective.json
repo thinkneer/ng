@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "12",
+  "subject": "english-elective",
+  "syllabus_year": "2026-27",
+  "source": "CBSE 2026-27 sample question paper and marking scheme for English Elective (001), cbseacademic.nic.in, read 17 Dec 2026.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    { "id": "A", "name": "Section A: Reading Comprehension", "marks": 20, "types": ["mcq"], "internal_choice": 0,
+      "note": "A literary or discursive passage (12 one-mark items), a poem (4 of 5) and a case-based factual passage with a chart (4 of 5)." },
+    { "id": "B", "name": "Section B: Applied Grammar and Creative Writing", "marks": 28, "types": ["mcq", "la5"], "internal_choice": 2,
+      "note": "Sentence transformation (8 of 10, 1 mark each), three of four writing tasks of 120–150 words (5 marks each) and one article, report or speech of 120–150 words (5 marks, 1 of 2)." },
+    { "id": "C", "name": "Section C: Kaleidoscope", "marks": 22, "types": ["case", "vsa2", "sa3", "la5"], "internal_choice": 5,
+      "note": "One prose extract (6 marks, 1 of 2) and one poetry extract (6 marks, 1 of 2); a 2-mark answer in 30–40 words, a 3-mark answer in 40–50 words and a 5-mark answer in 120–150 words, each with a choice of two." },
+    { "id": "D", "name": "Section C: Fiction", "marks": 10, "types": ["vsa2", "sa3", "la5"], "internal_choice": 3,
+      "note": "On the one novel the school chose: 2 marks (30–40 words), 3 marks (40–50 words), 5 marks (120–150 words), each with a choice of two." }
+  ],
+  "notes": [
+    "Like English Core, English Elective does not fit a fixed count × marks grid; exam mode will use fixed paper files once enough chapters are written.",
+    "Section marks: Reading 20, Grammar and Writing 28, Kaleidoscope 22, Fiction 10. Seminar 20 is internal."
+  ]
+}
