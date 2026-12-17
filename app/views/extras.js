@@ -60,28 +60,35 @@ export async function chapterSheets({ cls, stream, sub, unit, ch }) {
   };
 }
 
-export async function subjectTimeline({ cls, stream, sub }) {
-  const back = routeFor(cls.id, stream.id, sub.id);
-  const tl = await data.timeline(sub).catch(() => null);
-  const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
+/** The events of a timeline as <li> items in eras (subject timelines and Library books share it).
+ *  chapterOf(e) → a chapter object or null; chapterChip(c) → its link; wrap: true returns the whole <ol>. */
+export function timelineList(events, { colour, picBase, chapterOf = () => null, chapterChip = () => '', wrap = true }) {
   const era = (y) => (y < 0 ? 'Before the Common Era' : y < 1000 ? '1 – 999 CE' : y < 1600 ? '1000 – 1599' : y < 1800 ? '1600 – 1799' : y < 1900 ? '1800 – 1899' : y < 1950 ? '1900 – 1949' : '1950 onwards');
   const wide = (im) => !!im && im.width > im.height * 1.25; // maps, diagrams, manuscripts: full width under the text
-  const pic = (im) => (im ? `<figure class="tl__pic${wide(im) ? ' tl__pic--wide' : ''}"><img src="${esc(`${sub.path}/${im.file}`)}" alt="${esc(im.alt)}" loading="lazy" width="${im.width}" height="${im.height}"><figcaption>${esc(im.credit)}</figcaption></figure>` : '');
-  const chLabel = (c) => (/^ch-/.test(c.id) ? `Ch ${c.number} · ${c.title}` : c.title); // English chapters have named ids
+  const pic = (im) => (im ? `<figure class="tl__pic${wide(im) ? ' tl__pic--wide' : ''}"><img src="${esc(`${picBase}/${im.file}`)}" alt="${esc(im.alt)}" loading="lazy" width="${im.width}" height="${im.height}"><figcaption>${esc(im.credit)}</figcaption></figure>` : '');
   let lastEra = null;
-  const items = (tl?.events || []).map((e) => {
-    const c = e.chapter ? chapters.get(e.chapter) : null;
+  const items = events.map((e) => {
+    const c = chapterOf(e);
     const head = era(e.year) !== lastEra ? `<li class="tl__era">${esc((lastEra = era(e.year)))}</li>` : '';
     const year = e.year < 0 ? `${-e.year} BCE` : `${e.circa ? 'c. ' : ''}${e.year}`;
-    return `${head}<li class="tl__item" style="--unit:#${c?.unitObj.colour || sub.colour}">
+    return `${head}<li class="tl__item" style="--unit:#${c?.unitObj?.colour || colour}">
       <div class="tl__year tnum">${esc(year)}</div>
       <div class="tl__main">${wide(e.image) ? '' : pic(e.image)}<div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
         <div class="tl__idea">${esc(e.idea)}</div>
         ${e.then ? `<div class="tl__then t-2">${esc(e.then)}</div>` : ''}
         ${wide(e.image) ? pic(e.image) : ''}
-        <div class="tl__links">${c ? (c.items?.notes ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">${esc(chLabel(c))}</a>` : `<span class="chip tl__soon" title="Being written">${esc(chLabel(c))} · soon</span>`) : ''}${e.further ? `<a class="chip chip--outline" href="${esc(e.further.url)}"${/^https?:/.test(e.further.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(e.further.label)}</a>` : ''}</div></div>
+        <div class="tl__links">${c ? chapterChip(c) : ''}${e.further ? `<a class="chip chip--outline" href="${esc(e.further.url)}"${/^https?:/.test(e.further.url) ? ' target="_blank" rel="noopener"' : ''}>${esc(e.further.label)}</a>` : ''}</div></div>
     </li>`;
   }).join('');
+  return wrap ? (items ? `<ol class="tl">${items}</ol>` : '') : items;
+}
+
+export async function subjectTimeline({ cls, stream, sub }) {
+  const back = routeFor(cls.id, stream.id, sub.id);
+  const tl = await data.timeline(sub).catch(() => null);
+  const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
+  const chLabel = (c) => (/^ch-/.test(c.id) ? `Ch ${c.number} · ${c.title}` : c.title); // English chapters have named ids
+  const items = timelineList(tl?.events || [], { colour: sub.colour, picBase: sub.path, chapterOf: (e) => (e.chapter ? chapters.get(e.chapter) : null), chapterChip: (c) => (c.items?.notes ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">${esc(chLabel(c))}</a>` : `<span class="chip tl__soon" title="Being written">${esc(chLabel(c))} · soon</span>`), wrap: false });
   return {
     title: `${sub.name} · ${depthFirst(cls.id) && !sub.roadmap ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
     actions: `<button class="icon-btn hide-phone" type="button" onclick="window.print()" aria-label="Print" title="Print">${icon('print')}</button>`,
