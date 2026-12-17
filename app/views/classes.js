@@ -12,6 +12,11 @@ const AFTER_12_NOTES = {
   ielts: 'Our own guide to the IELTS test for study abroad: the format, a study roadmap and every module explained. Official practice material is on ielts.org.',
 };
 
+// Language subjects (English, Hindi, …) are taken by every stream, so the stream pages list them on their own, below
+// the stream's subjects (admin request, 17 Dec 2026: "Science is only Physics, Chemistry, Maths, Bio"). Data and routes
+// are unchanged: a language still lives in each stream's subject list.
+export const isLanguage = (id) => /^(english|hindi|sanskrit|urdu)(-|$)/.test(id);
+
 const streamName = (id) => ({ general: 'All subjects', science: 'Science', commerce: 'Commerce', humanities: 'Humanities' }[id] || id);
 
 /** #/classes — pick a class. */
@@ -40,17 +45,35 @@ export async function streams(route) {
   const { cls } = await data.resolve(route.classId);
   if (!cls) return notFound();
   if (streamless(cls.id)) return subjectsOf({ ...route, streamId: 'general' });
+  // One row per language subject, opening it in a stream where it is live (the student's own stream first).
+  const langs = [];
+  const order = [...cls.streams].sort((a, b) => (b.id === store.settings.stream) - (a.id === store.settings.stream));
+  for (const st of order) for (const x of st.subjects) {
+    if (!isLanguage(x.id)) continue;
+    const have = langs.find((l) => l.sub.id === x.id);
+    const href = x.status === 'live' && st.status === 'live' ? routeFor(cls.id, st.id, x.id) : '';
+    if (!have) langs.push({ sub: x, href });
+    else if (!have.href && href) { have.sub = x; have.href = href; }
+  }
+  const pos = (id) => cls.streams.flatMap((st) => st.subjects.map((x) => x.id)).indexOf(id);
+  langs.sort((a, b) => pos(a.sub.id) - pos(b.sub.id));
   return {
     title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/home',
     html: html`${largeTitle(cls.name, { eyebrow: 'Choose your stream' })}
       <div class="list">
         ${cls.streams.map((s) => listItem({
           href: `#/${cls.id}/${s.id}`, title: s.name,
-          sub: s.subjects.map((x) => x.short).join(' · '),
+          sub: s.subjects.filter((x) => !isLanguage(x.id)).map((x) => x.short).join(' · '),
           leading: icon('layers'), leadingStyle: s.status === 'live' ? '' : 'background:var(--surface-2);color:var(--text-2)',
           trailing: s.status === 'live' ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>',
         }))}
-      </div>`,
+      </div>
+      ${langs.length ? raw(`<div class="section-head"><h2>Languages</h2></div>
+      <div class="list">${langs.map(({ sub, href }) => String(listItem({
+        href, title: sub.name, sub: sub.status === 'live' ? 'For every stream' : 'Coming soon',
+        leading: icon('book'), leadingStyle: sub.status === 'live' ? '' : 'background:var(--surface-2);color:var(--text-2)',
+        trailing: sub.status === 'live' ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>',
+      }))).join('')}</div>`) : ''}`,
   };
 }
 
@@ -65,19 +88,23 @@ export async function subjectsOf(route) {
   const shown = stream.subjects.filter((s) => subjectAllowed(cls.id, stream.id, s.id));
   const hidden = stream.subjects.length - shown.length;
   const title = streamless(cls.id) ? cls.name : `${cls.name} ${stream.name}`;
+  // Streams list only their own subjects; languages sit on a shelf of their own below (classes 9–10 keep one shelf).
+  const split = !streamless(cls.id) && /^\d+$/.test(cls.id);
+  const langs = split ? shown.filter((s) => isLanguage(s.id)) : [];
+  const core = split ? shown.filter((s) => !isLanguage(s.id)) : shown;
+  const shelf = (list) => list.map((s) => {
+    const paper = exams?.papers?.find((p) => p.subject === s.id);
+    const chapters = s.units?.reduce((n, u) => n + u.chapters.length, 0) || 0;
+    const liveS = s.status === 'live';
+    return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
+  });
   return {
     title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/home' : `#/${cls.id}`,
     html: html`${largeTitle(title, { eyebrow: live ? 'Subjects' : 'Coming soon' })}
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}
-      <div class="shelf rise">
-        ${shown.map((s) => {
-          const paper = exams?.papers?.find((p) => p.subject === s.id);
-          const chapters = s.units?.reduce((n, u) => n + u.chapters.length, 0) || 0;
-          const liveS = s.status === 'live';
-          return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
-        })}
-      </div>
+      <div class="shelf rise">${shelf(core)}</div>
+      ${langs.length ? raw(`<div class="section-head"><h2>Languages</h2></div><div class="shelf rise">${shelf(langs).map(String).join('')}</div>`) : ''}
       ${cls.id === 'hvac' ? raw(`<div class="list mt-4">${String(listItem({ href: '#/glossary', title: 'HVAC glossary', sub: 'Every term you can tap in the HVAC books · only you see it', leading: icon('book'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }))}</div>`) : ''}
       ${hidden ? raw(`<p class="t-footnote t-2 mt-4">${hidden} more subject${hidden > 1 ? 's are' : ' is'} not open for you yet. Your admin decides which subjects you see.</p>`) : ''}
       ${/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">${esc(AFTER_12_NOTES[cls.id] || 'Books after Class 12. Each book names its sources on its subject page.')}</p>`)}${!/^\d+$/.test(cls.id) ? '' : raw(`<p class="t-footnote t-3 mt-4">Syllabus: the current rationalised CBSE syllabus${stream.subjects.find((s) => s.syllabus_year) ? ` (${esc(stream.subjects.find((s) => s.syllabus_year).syllabus_year)})` : ''}. Links to NCERT and CBSE are on each subject page.</p>`)}`,
