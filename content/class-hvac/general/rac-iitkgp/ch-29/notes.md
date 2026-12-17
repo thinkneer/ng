@@ -195,7 +195,14 @@ T<sub>op</sub> between 20.0 to 23.5 °C at a RH of 60% T<sub>op</sub> between 20
 
 Inside design conditions for Summer:
 
-*[Figure 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).]*
+T<sub>op</sub> between 22.5 to 26.0 °C at a RH of 60% T<sub>op</sub> between 23.5 to 27.0 °C at a DPT of 2 °C
+
+<figure class="fig" id="fig-29-03">
+<img src="content/class-hvac/general/rac-iitkgp/ch-29/fig-29-03.png" alt="Fig.29.3: ASHRAE comfort chart for a sedentary person (activity ≈ 1.2 met)" loading="lazy">
+<figcaption>Fig.29.3: ASHRAE comfort chart for a sedentary person (activity ≈ 1.2 met)</figcaption>
+</figure>
+
+*Our own notes on this topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).*
 
 Table 29.2 shows the recommended comfort conditions for different seasons and clothing suitable at 50 % RH, air velocity of 0.15 m/s and an activity
 
@@ -261,7 +268,24 @@ Similar to summer, it is not economical to design a winter air conditioning for 
 
 Table 29.3 shows the ASHRAE recommended summer design conditions for major Indian cities. In the table DB stands for the design DBT and MWB stands for mean coincident WBT.
 
-*[Table 29.3 is taken from ASHRAE material, which this app does not reproduce. See it in the lesson on [NPTEL](https://nptel.ac.in/courses/112105129?tab=lessons). Our own notes on the topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).]*
+| City | 0.4% value |   | 1.0% value |   | 2.0% value |   | Daily range |
+|---|---|---|---|---|---|---|---|
+|   | DB | MWB | DB | MWB | DB | MWB |   |
+| Ahmadabad | 42.2°C | 23.3°C | 41.1°C | 23.3°C | 39.4°C | 23.9°C | 12.7°C |
+| Bangalore | 34.4°C | 19.4°C | 33.3°C | 19.4°C | 32.8°C | 19.4°C | 10.7 °C |
+| Bombay | 35.0°C | 22.8°C | 33.9°C | 23.3°C | 33.3°C | 23.9°C | 5.2 °C |
+| Calcutta | 37.2°C | 25.6°C | 36.1°C | 26.1°C | 35.0°C | 26.1°C | 10.0°C |
+| Hyderabad | 40.6°C | 21.7°C | 39.4°C | 21.7°C | 39.4°C | 21.7°C | 10.5°C |
+| Jaipur | 42.2°C | 20.6°C | 40.6°C | 20.6°C | 39.4°C | 20.6°C | 12.4 °C |
+| Madras | 38.3°C | 25.0°C | 37.2°C | 25.0°C | 36.1°C | 25.0°C | 8.1 °C |
+| Nagpur | 43.3°C | 21.7°C | 42.2°C | 21.7°C | 41.1°C | 21.7°C | 12.7°C |
+| New Delhi | 41.7°C | 22.2°C | 40.6°C | 22.2°C | 39.4°C | 22.8°C | 12.0°C |
+| Poona | 37.8°C | 19.4°C | 37.2°C | 19.4°C | 36.1°C | 19.4°C | 16.1 °C |
+| Trivendrum | 33.3 °C | 25.6 °C | 32.8 °C | 25.6 °C | 32.2 °C | 25.6 °C | 6.5 °C |
+
+*Table 29.3: Design summer outside conditions for some Indian cities (ASHRAE)*
+
+*Our own notes on this topic: [Fundamentals Ch 9, Thermal Comfort](#/hvac/ashrae-companion/ch-09).*
 
 ## Questions and answers
 
