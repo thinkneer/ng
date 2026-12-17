@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "plot",
     "stem": "How did Derry enter Mr Lamb's garden?",
-    "options": ["Through the open gate", "By climbing over the wall", "Through a hole in the hedge", "Mr Lamb invited him in from the road"],
+    "options": [
+      "Through the open gate",
+      "By climbing over the wall",
+      "Through a hole in the hedge",
+      "Mr Lamb invited him in from the road"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** He climbed the wall thinking the garden was empty; Mr Lamb pointed out that the gate is always open."
+    "model_answer": "**(b)** He <u>climbed the wall</u>, thinking the house empty; Mr Lamb says the <mark>gate is always open</mark>.",
+    "hint": "He thought the house was empty; Mr Lamb then mentions the gate."
   },
   {
     "id": "eng-vistas-05-q02",
@@ -28,7 +34,8 @@
       "Accidents happen only indoors"
     ],
     "answer": "B",
-    "model_answer": "**(b)** The man avoided every risk and was killed by a falling picture — shutting out life gives no safety."
+    "model_answer": "**(b)** The man hid from every risk and a <u>falling picture</u> killed him: <mark>hiding from life brings no safety</mark>.",
+    "hint": "What killed the man who hid from every danger?"
   },
   {
     "id": "eng-vistas-05-q03",
@@ -38,54 +45,90 @@
     "stars": 3,
     "label": "SQP-style",
     "topic": "extract-based",
-    "stem": "Read the part of Scene 1 in which Derry says he hates the story of Beauty and the Beast, describes how people stare at his face and look away, and claims his own mother kisses him only on the other side of his face; Mr Lamb replies that everyone has something and that hating can burn worse than acid. Answer the questions that follow.",
-    "hint": "Derry's bitterness and self-pity; Beauty and the Beast — no kiss will change him; Mr Lamb's answers; the acid metaphor.",
+    "stem": "Read the part of Scene One in which Mr Lamb says 'Beauty and the beast', Derry retells the fairy tale and insists he will never change, says only his mother kisses him and on the other side of his face, and Mr Lamb replies that the world has a whole face to be looked at. Answer the questions that follow.",
+    "hint": "Derry's retort to the tale; the mother's kiss; Mr Lamb's turn from being kissed to kissing; half a face and the world's whole face.",
     "parts": [
       {
         "id": "a",
         "stem": "Why does Derry dislike the story of Beauty and the Beast?",
         "marks": 1,
-        "model_answer": "In the story love turns the beast into a prince; Derry believes no one will ever kiss his burnt face, so the story mocks him.",
-        "scheme": [{ "step": "No kiss will transform him; the tale mocks his situation", "marks": 1 }]
+        "model_answer": "In the tale love turns the beast into a prince; Derry says in real life the beast would <u>stay a beast</u>, and so will he.",
+        "scheme": [
+          {
+            "step": "Real beasts do not change; nor will he",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "Derry says his mother kisses him on the other side of his face. This shows (A) his mother dislikes him (B) his belief that even his mother is repelled by his face (C) a family custom (D) that his face no longer hurts",
         "marks": 1,
-        "options": ["his mother dislikes him", "his belief that even his mother is repelled by his face", "a family custom", "that his face no longer hurts"],
-        "answer": "B",
-        "model_answer": "(B) It reveals how deeply he feels rejected — he reads even affection as avoidance.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) He reads even his mother's affection as <mark>duty and avoidance</mark>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "his mother dislikes him",
+          "his belief that even his mother is repelled by his face",
+          "a family custom",
+          "that his face no longer hurts"
+        ],
+        "answer": "B"
       },
       {
         "id": "c",
-        "stem": "What does Mr Lamb mean by 'everyone has something'?",
+        "stem": "How does Mr Lamb turn Derry's complaint about not being kissed?",
         "marks": 1,
-        "model_answer": "Every person carries some flaw, fear or disability — a tin leg, a burnt face, fear of the dark — and all are the same inside.",
-        "scheme": [{ "step": "Everyone has a flaw/disability; all alike inside", "marks": 1 }]
+        "model_answer": "He asks whether Derry would mind <u>never kissing</u> anyone, girls or people he loves: what Derry gives matters too.",
+        "scheme": [
+          {
+            "step": "Asks if he cares about never kissing others",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
-        "stem": "Explain the comparison between hatred and acid.",
+        "stem": "What does Derry mean by 'half a face'?",
         "marks": 1,
-        "model_answer": "Acid burnt Derry's face once; hatred, if he keeps it, will go on burning him from inside and damage him far more.",
-        "scheme": [{ "step": "Hatred damages the self more lastingly than the acid did", "marks": 1 }]
+        "model_answer": "One side of his face was <u>burnt by acid</u>, and he believes it will look the same when he is old.",
+        "scheme": [
+          {
+            "step": "Acid burn; permanent",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
-        "stem": "What attitude of Derry's does this exchange reveal?",
+        "stem": "Explain 'the world's got a whole face'.",
         "marks": 1,
-        "model_answer": "Bitterness, self-pity and a belief that his face has decided his whole life.",
-        "scheme": [{ "step": "Bitterness / self-pity / defeatism", "marks": 1 }]
+        "model_answer": "Derry's face will not change, but the world is <mark>whole and there to be looked at</mark>; he should look outward, not at himself.",
+        "scheme": [
+          {
+            "step": "Look outward at the whole world",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
-        "stem": "How does Mr Lamb's way of talking to Derry differ from that of others?",
+        "stem": "What attitude of Derry's does this exchange reveal?",
         "marks": 1,
-        "model_answer": "He neither pities him nor compares him with worse cases; he treats him as a person and answers with ideas and questions.",
-        "scheme": [{ "step": "No pity or comparison; respect and ideas", "marks": 1 }]
+        "model_answer": "<u>Bitterness and self-pity</u>: he believes his face has decided his whole life.",
+        "scheme": [
+          {
+            "step": "Bitterness / self-pity",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** In the tale love turns the beast into a prince; Derry says in real life the beast would <u>stay a beast</u>, and so will he.\n\n**(b)** (B) He reads even his mother's affection as <mark>duty and avoidance</mark>.\n\n**(c)** He asks whether Derry would mind <u>never kissing</u> anyone, girls or people he loves: what Derry gives matters too.\n\n**(d)** One side of his face was <u>burnt by acid</u>, and he believes it will look the same when he is old.\n\n**(e)** Derry's face will not change, but the world is <mark>whole and there to be looked at</mark>; he should look outward, not at himself.\n\n**(f)** <u>Bitterness and self-pity</u>: he believes his face has decided his whole life.\n\n:::tip Your answer must contain\n- the beast stays a beast\n- option B\n- never kissing others\n- acid, permanent\n- look outward\n- bitterness\n:::\n\n**Marks are lost for:** writing that Mr Lamb promises Derry's face will heal, or that Mr Lamb himself retells the fairy tale."
   },
   {
     "id": "eng-vistas-05-q04",
@@ -97,10 +140,16 @@
     "topic": "Derry's bitterness",
     "stem": "Why does Derry keep away from people? What has made him so bitter? (40–50 words)",
     "hint": "Burnt face; stares, whispers, pity; even mother; wants to be alone.",
-    "model_answer": "One side of Derry's face was burnt by acid, and since then people have stared and looked away, whispered that only a mother could love such a face, and offered pity he hates. He feels even his mother kisses him on the other side. Convinced that his face has decided his life, he prefers to be alone.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nOne side of Derry's face was <u>burnt by acid</u>. People stare, pity him or say others are worse off. At a bus-stop a woman whispered that only a mother could love such a face. He believes <mark>everyone is afraid of him</mark>, so he keeps away from people.\n\n:::tip Your answer must contain\n- acid-burnt face\n- stares, pity, comparisons\n- the bus-stop whisper\n- people are afraid of him\n:::\n\n**Marks are lost for:** placing the whisper on a bus or blaming Mr Lamb for the comparisons.",
     "scheme": [
-      { "step": "Burnt face; stares, whispers, pity (with examples)", "marks": 1 },
-      { "step": "Feels rejected even at home; chooses solitude", "marks": 1 }
+      {
+        "step": "Burnt face; stares, whispers, pity (with examples)",
+        "marks": 1
+      },
+      {
+        "step": "Feels rejected even at home; chooses solitude",
+        "marks": 1
+      }
     ]
   },
   {
@@ -111,12 +160,18 @@
     "stars": 3,
     "label": "PYQ-style",
     "topic": "weeds",
-    "stem": "What does Mr Lamb mean when he says there are no weeds in his garden, only growing things? (40–50 words)",
-    "hint": "Labels are choices; apply to ugly/beautiful; acceptance.",
-    "model_answer": "Mr Lamb refuses to divide plants into flowers and weeds; a weed is simply a plant someone has decided not to like. He means that labels such as ugly or beautiful, useful or useless, are human choices, not facts — and that Derry's face, like a so-called weed, is only ugly if people choose to call it so.",
+    "stem": "Mr Lamb grows weeds by the far wall and asks why one plant is called a weed and another a flower. What does he mean? (40–50 words)",
+    "hint": "A label, not a fact; 'same as you and me'; apply it to Derry's face.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nMr Lamb keeps a <u>weed garden</u> on purpose. Weeds and flowers are all growing life; calling one ugly and the other beautiful is a <mark>human label, not a fact</mark>. He adds 'same as you and me': Derry's face, like a weed, is judged by appearance.\n\n:::tip Your answer must contain\n- he grows weeds on purpose\n- weed vs flower is a label\n- same as you and me\n- Derry's face\n:::\n\n**Marks are lost for:** writing that Mr Lamb's garden has no weeds.",
     "scheme": [
-      { "step": "All plants are growing things; weed is a label", "marks": 1 },
-      { "step": "Application to appearance / Derry's face", "marks": 1 }
+      {
+        "step": "Weed garden; weed vs flower is only a label",
+        "marks": 1
+      },
+      {
+        "step": "Applied to people and Derry's face",
+        "marks": 1
+      }
     ]
   },
   {
@@ -128,11 +183,17 @@
     "label": "PYQ-style",
     "topic": "return",
     "stem": "Why does Derry insist on returning to Mr Lamb's garden despite his mother's objection? (40–50 words)",
-    "hint": "Learnt more there than anywhere; face not important; wants to be with people; if not now, never.",
-    "model_answer": "Derry tells his mother that in one afternoon with Mr Lamb he has learnt more than anywhere else — that his face is not what matters and that he wants to be with people and do things. He feels that if he does not go back now he will never go anywhere, so he runs back to the garden.",
+    "hint": "Bees singing, him talking; nothing to do with his face; never go anywhere again.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nDerry wants to hear the <u>bees singing</u> and Mr Lamb talking. When his mother forgives him out of pity, he says it has <u>nothing to do with his face</u>. If he does not go back, he will <mark>never go anywhere in this world again</mark>. He wants the world.\n\n:::tip Your answer must contain\n- bees and Mr Lamb's talk\n- nothing to do with his face\n- never go anywhere again\n- I want the world\n:::\n\n**Marks are lost for:** saying he returns only out of pity for a lonely old man.",
     "scheme": [
-      { "step": "Learnt more there; face not important; wants people and action", "marks": 1 },
-      { "step": "If not now, never — runs back", "marks": 1 }
+      {
+        "step": "What draws him: bees, talk, things that matter; face not the point",
+        "marks": 1
+      },
+      {
+        "step": "Never go anywhere again; wants the world",
+        "marks": 1
+      }
     ]
   },
   {
@@ -144,13 +205,25 @@
     "label": "PYQ-style",
     "topic": "Mr Lamb's influence",
     "stem": "How does Mr Lamb succeed in changing Derry's outlook on life? Discuss with reference to the play. (120–150 words)",
-    "hint": "Derry at entry → Mr Lamb's method (welcome, bees, weeds, everyone has something, frightened man, hatred) → Derry's change → return → ending.",
-    "model_answer": "When Derry climbs into the garden he is a bitter, withdrawn boy who believes his acid-burnt face has fixed his fate; he hates stares, pity and the story of Beauty and the Beast, and wants to be alone.\n\nMr Lamb changes him without a sermon. He welcomes him — the gate is always open — and refuses to be shocked by his face. He makes him listen to the bees, which sing rather than buzz. He says there are no weeds in his garden, only growing things, so ugliness is a label, not a fact. He tells of the man who locked himself in his room for safety and was killed by a falling picture: hiding brings no safety. Everyone, he says, has something, and hatred can burn worse than acid. Above all he treats Derry as a person with arms, legs and a brain.\n\nDerry begins to ask questions, promises to return, defies his mother, declares that his face does not matter and that he wants to be with people, and runs back — to kneel weeping beside the fallen old man. The lesson has taken root.",
+    "hint": "Derry at entry → Mr Lamb's method (open gate, weeds, the world's whole face, bees, frightened man, hatred) → Derry's change → return.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDerry climbs into the garden <u>bitter and withdrawn</u>. He believes his acid-burnt face has fixed his fate, hates pity and Beauty and the Beast, and says people are afraid of him.\n\nMr Lamb changes him without a sermon. The <u>gate is always open</u>, and he is not shocked. He grows weeds to show that labels are choices, says the world has a whole face to look at, and hears his bees sing. The man who hid in his room and was killed by a falling picture shows that hiding brings no safety; <mark>hatred, he warns, burns worse than acid</mark>. Above all he treats Derry as a friend with arms, legs and a brain.\n\nDerry laughs, asks questions, gives his name and promises to return. He defies his mother, saying his face is not the point, and runs back, only to kneel weeping beside the fallen old man.\n\n:::tip Your answer must contain\n- Derry on arrival\n- three of Mr Lamb's images or stories\n- respect, not pity\n- Derry's change and return\n- the ending\n:::\n\n**Marks are lost for:** listing Mr Lamb's sayings without showing Derry's change, or writing that the garden has no weeds.",
     "scheme": [
-      { "step": "Derry's attitude on arrival", "marks": 1 },
-      { "step": "Mr Lamb's method: at least three images/stories explained", "marks": 2 },
-      { "step": "Derry's change: questions, promise, defiance of mother, return", "marks": 1 },
-      { "step": "Ending and conclusion; expression and length", "marks": 1 }
+      {
+        "step": "Derry's attitude on arrival",
+        "marks": 1
+      },
+      {
+        "step": "Mr Lamb's method: at least three images or stories explained",
+        "marks": 2
+      },
+      {
+        "step": "Derry's change: laughs, asks, promises, defies mother, returns",
+        "marks": 1
+      },
+      {
+        "step": "Ending and conclusion; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -162,13 +235,635 @@
     "label": "PYQ-style",
     "topic": "two attitudes",
     "stem": "Derry and Mr Lamb both live with disabilities but respond to them very differently. Compare the two characters and explain what the comparison teaches. (120–150 words)",
-    "hint": "Derry: face, bitterness, withdrawal, self-pity. Mr Lamb: leg, openness, cheerfulness by choice, loneliness accepted. Lesson: attitude, not disability, decides.",
-    "model_answer": "Derry, fourteen, has an acid-burnt face; Mr Lamb, an old man, has a tin leg. The disabilities are comparable, the responses are opposite.\n\nDerry has let other people's reactions define him. Stares, whispers and pity have made him bitter and withdrawn; he reads even his mother's kiss as avoidance, hates stories of transformation, and wants to be alone. His intelligence is turned against himself.\n\nMr Lamb has been taunted for years — children call him Lamey-Lamb — and has no family or close friends, yet he keeps his gate open, hears the bees sing, calls weeds growing things and welcomes any stranger. His cheerfulness is not naivety but a daily choice; he knows the man who hid from life died anyway, and that hatred burns worse than acid.\n\nThe comparison teaches that disability does not decide a life; attitude does. Mr Lamb's openness is what Derry learns, and his return to the garden — even to grief — proves he has learnt it.",
+    "hint": "Derry: face, bitterness, withdrawal, self-pity. Mr Lamb: leg, open gate, cheerfulness by choice, hidden loneliness. Lesson: attitude decides.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDerry, fourteen, has an <u>acid-burnt face</u>; Mr Lamb, an old man, lost a leg to a bomb in the war and wears a <u>tin leg</u>. The injuries are alike; the responses are opposite.\n\nDerry lets other people's reactions define him. Stares, whispers and pity have made him bitter; he reads even his mother's kiss as duty and wants to be alone. Mr Lamb is called Lamey-Lamb by children, yet says it does not trouble him. He keeps his gate open and his windows uncurtained, hears his bees sing and welcomes strangers. His cheerfulness is a choice: alone, he tells his bees that people never come back.\n\nThe comparison teaches that <mark>attitude, not disability, decides a life</mark>. Derry learns it in one afternoon, and his return to the garden proves it.\n\n:::tip Your answer must contain\n- the two injuries\n- Derry's bitterness with details\n- Mr Lamb's openness and hidden loneliness\n- the lesson\n:::\n\n**Marks are lost for:** giving Mr Lamb 'no family' (the play never says so) or forgetting his loneliness.",
     "scheme": [
-      { "step": "The two disabilities set side by side", "marks": 1 },
-      { "step": "Derry's response with details", "marks": 1.5 },
-      { "step": "Mr Lamb's response, including his loneliness and choice", "marks": 1.5 },
-      { "step": "The lesson drawn; expression and length", "marks": 1 }
+      {
+        "step": "The two disabilities set side by side",
+        "marks": 1
+      },
+      {
+        "step": "Derry's response with details",
+        "marks": 1.5
+      },
+      {
+        "step": "Mr Lamb's response, including his loneliness and choice",
+        "marks": 1.5
+      },
+      {
+        "step": "The lesson drawn; expression and length",
+        "marks": 1
+      }
     ]
+  },
+  {
+    "id": "eng-vistas-05-q09",
+    "chapter": "vistas-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "opening",
+    "stem": "What are Mr Lamb's first words to Derry?",
+    "options": [
+      "Get out of my garden!",
+      "Mind the apples!",
+      "Who are you?",
+      "The gate is open."
+    ],
+    "answer": "B",
+    "hint": "A warning about what lies in the long grass.",
+    "model_answer": "**(b)** <u>Mind the apples</u>: crab-apple windfalls lie in the grass and Derry could trip. A warning, not a challenge.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q10",
+    "chapter": "vistas-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "acid",
+    "stem": "According to Derry, how was his face burnt?",
+    "options": [
+      "In a house fire",
+      "By acid",
+      "In a bomb blast",
+      "By boiling water"
+    ],
+    "answer": "B",
+    "hint": "Mr Lamb guesses fire; Derry corrects him.",
+    "model_answer": "**(b)** Mr Lamb guesses a fire; Derry says <u>acid</u> ran down that side of his face and 'ate' it.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q11",
+    "chapter": "vistas-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "bees",
+    "stem": "What does Mr Lamb say about his bees?",
+    "options": [
+      "They sting visitors",
+      "Listen long enough and they hum, which means they sing",
+      "They are noisy pests",
+      "They make him lonely"
+    ],
+    "answer": "B",
+    "hint": "Buzz, hum, sing: three ways to hear the same sound.",
+    "model_answer": "**(b)** Some say bees buzz; listen long and they hum, and <mark>hum means sing</mark>. How you listen decides what you hear.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q12",
+    "chapter": "vistas-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "curtains",
+    "stem": "Why are there no curtains on Mr Lamb's windows?",
+    "options": [
+      "He cannot afford them",
+      "He dislikes shutting things out and shutting things in",
+      "Derry tore them down",
+      "The house is empty"
+    ],
+    "answer": "B",
+    "hint": "Think of light, darkness and the wind.",
+    "model_answer": "**(b)** He is <u>not fond of curtains</u>: they shut things out and in; he wants the light, the dark and the wind.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q13",
+    "chapter": "vistas-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Scene Two",
+    "stem": "Why does Derry's mother forbid him to go back?",
+    "options": [
+      "Mr Lamb asked him to stay away",
+      "She has heard things about Mr Lamb",
+      "Derry hurt himself there",
+      "The farm is too far for a child"
+    ],
+    "answer": "B",
+    "hint": "The family has lived there under three months.",
+    "model_answer": "**(b)** She has been <u>told and warned</u> about him: she acts on <mark>hearsay</mark>, though they have lived there under three months.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q14",
+    "chapter": "vistas-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "excuse",
+    "stem": "Choose the correct option. Assertion (A): Mr Lamb says that calling him daft is 'a good excuse'. Reason (R): He believes Derry is looking for a reason not to come back, as others use Derry's face as an excuse to avoid him.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": "A",
+    "hint": "Excuse for what, and whose excuse is the face?",
+    "model_answer": "**(a)** Both true and R explains A: calling him daft is <u>Derry's excuse</u> not to return, as the burnt face is <mark>other people's excuse</mark>.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q15",
+    "chapter": "vistas-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the part of Scene One in which Mr Lamb tells of the man who was afraid of everything, locked himself in his room and was killed by a falling picture; Derry laughs, asks what Mr Lamb does all day and learns that the house is full of books and has no curtains. Answer the questions that follow.",
+    "hint": "The list of fears, the ending, Derry's reaction, the full house, the curtains, what the story teaches.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Name two things the man was afraid of.",
+        "marks": 1,
+        "model_answer": "A bus running him over; <u>germs</u> someone might breathe on him (also a donkey's kick, lightning, a girl leaving him).",
+        "scheme": [
+          {
+            "step": "Any two fears",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "How did the man die?",
+        "marks": 1,
+        "model_answer": "A <u>picture fell off the wall</u> onto his head in the room where he hid.",
+        "scheme": [
+          {
+            "step": "Picture fell on his head",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What is the point of the story? (A) accidents can be avoided (B) hiding from life gives no safety (C) pictures should be fixed firmly (D) fear is wise",
+        "marks": 1,
+        "model_answer": "(B) <mark>Hiding from life gives no safety</mark>, only loneliness.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "accidents can be avoided",
+          "hiding from life gives no safety",
+          "pictures should be fixed firmly",
+          "fear is wise"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "d",
+        "stem": "How does Derry react to the story, and why does it matter?",
+        "marks": 1,
+        "model_answer": "He <u>laughs a lot</u>, for the first time; his anger begins to give way to curiosity.",
+        "scheme": [
+          {
+            "step": "Laughs; first sign of change",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "Why does Mr Lamb say the 'empty' house is full?",
+        "marks": 1,
+        "model_answer": "It is full of <u>books</u> and other things he reads and enjoys.",
+        "scheme": [
+          {
+            "step": "Full of books",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What do the missing curtains show about Mr Lamb?",
+        "marks": 1,
+        "model_answer": "He refuses to <mark>shut things out or in</mark>: an open life, like his open gate.",
+        "scheme": [
+          {
+            "step": "Openness",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** A bus running him over; <u>germs</u> someone might breathe on him (also a donkey's kick, lightning, a girl leaving him).\n\n**(b)** A <u>picture fell off the wall</u> onto his head in the room where he hid.\n\n**(c)** (B) <mark>Hiding from life gives no safety</mark>, only loneliness.\n\n**(d)** He <u>laughs a lot</u>, for the first time; his anger begins to give way to curiosity.\n\n**(e)** It is full of <u>books</u> and other things he reads and enjoys.\n\n**(f)** He refuses to <mark>shut things out or in</mark>: an open life, like his open gate.\n\n:::tip Your answer must contain\n- two fears\n- the falling picture\n- option B\n- Derry laughs\n- books\n- no shutting out or in\n:::\n\n**Marks are lost for:** saying the story teaches that accidents cannot be avoided, or that Derry is offended by it.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q16",
+    "chapter": "vistas-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the part of Scene One in which Derry says there are people he hates, Mr Lamb replies that hatred would harm him more than any bottle of acid, Derry repeats a woman's remark that he would be better off in hospital with others like himself, and Mr Lamb says everything is the same but everything is different. Answer the questions that follow.",
+    "hint": "Acid vs hatred; the bomb; the hospital remark; Mr Lamb's question; same yet different; how he knows.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Why does Mr Lamb say hatred would harm Derry more than acid?",
+        "marks": 1,
+        "model_answer": "Acid only burnt his face; hatred would <mark>burn him away inside</mark>.",
+        "scheme": [
+          {
+            "step": "Hatred burns inside",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What comparison does Mr Lamb make with his own leg?",
+        "marks": 1,
+        "model_answer": "A bomb <u>only blew up his leg</u>; worse things can happen to a person within.",
+        "scheme": [
+          {
+            "step": "The bomb only took his leg",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What did the woman say after Derry came home from hospital?",
+        "marks": 1,
+        "model_answer": "That he would be better off in hospital, <u>with others like himself</u>.",
+        "scheme": [
+          {
+            "step": "Better off with others like himself",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Mr Lamb's question 'What kind of a world would that be?' suggests that such a world would be (A) peaceful (B) divided and unkind (C) fair to all (D) safer for the disabled",
+        "marks": 1,
+        "model_answer": "(B) A world that sorts people by their injuries is <u>divided and unkind</u>.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "peaceful",
+          "divided and unkind",
+          "fair to all",
+          "safer for the disabled"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "Explain 'everything's the same, but everything is different'.",
+        "marks": 1,
+        "model_answer": "All people are alike as living beings, yet <mark>each is himself</mark>: no two burnt faces are the same person.",
+        "scheme": [
+          {
+            "step": "Alike, yet each individual",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How does Mr Lamb say he learnt this?",
+        "marks": 1,
+        "model_answer": "By <u>watching, listening, thinking</u>.",
+        "scheme": [
+          {
+            "step": "Watching, listening, thinking",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Acid only burnt his face; hatred would <mark>burn him away inside</mark>.\n\n**(b)** A bomb <u>only blew up his leg</u>; worse things can happen to a person within.\n\n**(c)** That he would be better off in hospital, <u>with others like himself</u>.\n\n**(d)** (B) A world that sorts people by their injuries is <u>divided and unkind</u>.\n\n**(e)** All people are alike as living beings, yet <mark>each is himself</mark>: no two burnt faces are the same person.\n\n**(f)** By <u>watching, listening, thinking</u>.\n\n:::tip Your answer must contain\n- hatred burns inside\n- the bomb and the leg\n- with others like himself\n- option B\n- alike yet individual\n- watching, listening, thinking\n:::\n\n**Marks are lost for:** turning the hospital remark into Mr Lamb's opinion, or missing that hatred is the greater harm.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q17",
+    "chapter": "vistas-05",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read Scene Three: apples thump down, the ladder falls back with Mr Lamb, Derry opens the gate saying he came back, stops dead, kneels, says 'Lamey-Lamb' and begins to weep. Answer the questions that follow.",
+    "hint": "Sounds, the fall, Derry's first words, his last words, the irony, what the ending suggests.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "How does the audience learn that Mr Lamb has fallen?",
+        "marks": 1,
+        "model_answer": "Only through <u>sounds</u>: a creak, a crash, a thump, then silence.",
+        "scheme": [
+          {
+            "step": "Through sounds",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What was Mr Lamb doing when he fell?",
+        "marks": 1,
+        "model_answer": "Picking <u>crab apples</u> from a ladder, to make jelly.",
+        "scheme": [
+          {
+            "step": "Picking crab apples",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What are Derry's first words in the garden?",
+        "marks": 1,
+        "model_answer": "'<u>You see, I came back</u>': he is proud to keep his promise.",
+        "scheme": [
+          {
+            "step": "I came back",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "What is ironic about the moment? (A) Derry is late for dinner (B) Mr Lamb falls just as someone does come back (C) the apples are unripe (D) the gate is locked",
+        "marks": 1,
+        "model_answer": "(B) Mr Lamb had said <mark>they never come back</mark>; he falls just as Derry does.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "Derry is late for dinner",
+          "Mr Lamb falls just as someone does come back",
+          "the apples are unripe",
+          "the gate is locked"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "Why does Derry call him 'Lamey-Lamb' now?",
+        "marks": 1,
+        "model_answer": "The children's taunt becomes a word of <u>affection</u> and grief.",
+        "scheme": [
+          {
+            "step": "Affection, not taunt",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What does Derry's weeping show?",
+        "marks": 1,
+        "model_answer": "He <mark>cares for someone else</mark>; the boy who wanted to be alone has changed.",
+        "scheme": [
+          {
+            "step": "He has learnt to care",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Only through <u>sounds</u>: a creak, a crash, a thump, then silence.\n\n**(b)** Picking <u>crab apples</u> from a ladder, to make jelly.\n\n**(c)** '<u>You see, I came back</u>': he is proud to keep his promise.\n\n**(d)** (B) Mr Lamb had said <mark>they never come back</mark>; he falls just as Derry does.\n\n**(e)** The children's taunt becomes a word of <u>affection</u> and grief.\n\n**(f)** He <mark>cares for someone else</mark>; the boy who wanted to be alone has changed.\n\n:::tip Your answer must contain\n- sounds\n- crab apples\n- I came back\n- option B\n- affection\n- care for another\n:::\n\n**Marks are lost for:** stating as a fact that Mr Lamb is dead (the play leaves it open) or missing the irony.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q18",
+    "chapter": "vistas-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "what draws Derry",
+    "stem": "What draws Derry towards Mr Lamb in spite of himself? (40–50 words)",
+    "hint": "The book's first Reading with Insight question: respect, not pity; the garden; the talk.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nMr Lamb is the first person who neither <u>pities</u> nor fears Derry. He asks about the face plainly, then talks of weeds, bees and the world. Derry also loves the garden and the curtainless house. Above all, Mr Lamb <mark>treats him as a person and a friend</mark>.\n\n:::tip Your answer must contain\n- no pity, no fear\n- plain question about the face\n- the garden and the talk\n- treated as a friend\n:::\n\n**Marks are lost for:** saying Derry pities the old man or wants his apples.",
+    "scheme": [
+      {
+        "step": "No pity or fear; asks plainly",
+        "marks": 1
+      },
+      {
+        "step": "Garden, talk, treated as a friend",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q19",
+    "chapter": "vistas-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Mr Lamb's loneliness",
+    "stem": "Where does Mr Lamb show signs of loneliness and disappointment? How does he overcome them? (40–50 words)",
+    "hint": "Alone with the bees at the end of Scene One; then his ways of filling the days.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAlone with his bees after Derry runs off, he says people promise to come back but <mark>never do</mark>. He fights loneliness by keeping the gate open, welcoming children with apples and honey toffee, reading, making jelly and <u>listening to his bees</u>.\n\n:::tip Your answer must contain\n- end of Scene One, to the bees\n- they never come back\n- open gate, visitors\n- books, jelly, toffee, bees\n:::\n\n**Marks are lost for:** placing the lines in Scene Three or giving him 'no family'.",
+    "scheme": [
+      {
+        "step": "Where: alone to his bees; they never come back",
+        "marks": 1
+      },
+      {
+        "step": "How he overcomes it",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q20",
+    "chapter": "vistas-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "behaviour expected",
+    "stem": "The pain of a disability is often less than the alienation felt. What behaviour does a person with a disability expect from others? (40–50 words)",
+    "hint": "Not stares, pity or comparisons; ordinary respect, as Mr Lamb gives.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nDerry's face no longer hurts him; the <u>stares, whispers and pity</u> do. He wants people to neither fear nor pity him, nor compare him with the worse-off, but to <mark>treat him as an ordinary person</mark>, ask plainly and include him, as Mr Lamb does.\n\n:::tip Your answer must contain\n- the hurt comes from others\n- no stares, pity, comparisons\n- treated as ordinary\n- Mr Lamb as example\n:::\n\n**Marks are lost for:** writing only about the physical pain of the burn.",
+    "scheme": [
+      {
+        "step": "Alienation, not pain, hurts: stares and pity",
+        "marks": 1
+      },
+      {
+        "step": "Expected: ordinary respect, like Mr Lamb's",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q21",
+    "chapter": "vistas-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "the world's whole face",
+    "stem": "Explain Mr Lamb's remark that the world has a whole face and is there to be looked at. (40–50 words)",
+    "hint": "Derry's half face; where his eyes have been turned.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nDerry says he will always have <u>half a face</u>. Mr Lamb agrees, but says the world has not changed: it is whole and full of things to look at, crab apples, spiders, sunflowers. Derry should <mark>stop watching people watch him</mark> and look outward.\n\n:::tip Your answer must contain\n- half a face\n- the world is whole\n- things to look at\n- look outward\n:::\n\n**Marks are lost for:** saying Mr Lamb promises the face will heal.",
+    "scheme": [
+      {
+        "step": "Derry's half face vs the whole world",
+        "marks": 1
+      },
+      {
+        "step": "Look outward, not inward",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q22",
+    "chapter": "vistas-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "they or you",
+    "stem": "'Once you got home, you'd never let yourself come back.' What does Mr Lamb mean? (40–50 words)",
+    "hint": "Derry blames 'they'; Mr Lamb changes one word.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nDerry says his family would never let him come back. Mr Lamb changes the pronoun: the real barrier is <u>Derry's own fear</u>, not his parents. Once safe at home, he would find excuses. The choice, Mr Lamb says, is <mark>Derry's alone</mark>, and Derry later proves it.\n\n:::tip Your answer must contain\n- they vs yourself\n- his own fear is the barrier\n- excuses at home\n- his choice; he returns\n:::\n\n**Marks are lost for:** reading it as a criticism of Derry's parents.",
+    "scheme": [
+      {
+        "step": "They vs yourself: the barrier is within",
+        "marks": 1
+      },
+      {
+        "step": "The choice is his; he proves it",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q23",
+    "chapter": "vistas-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "future",
+    "stem": "Will Derry go back to his old seclusion, or will his brief friendship with Mr Lamb change the life he leads? Give reasons. (120–150 words)",
+    "hint": "The book's fourth question: evidence of change in Scenes Two and Three; what may test it.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDerry arrives believing his face has decided his life. He wants to be alone and thinks everyone is afraid of him. One afternoon with Mr Lamb shakes that belief.\n\nThe evidence points to change. He laughs at the man killed by the picture, gives his name and accepts that he is a friend. At home he refuses his mother's pity, saying his face is not the point, and runs three miles back: <mark>if he does not go back, he will never go anywhere</mark>. In Scene Three he kneels beside Mr Lamb and weeps for someone else. The fall may hurt him deeply, but he has learnt to <u>watch, listen and think</u>, to choose people over hiding, and that hatred burns worse than acid.\n\nSo Derry is unlikely to return to his seclusion; he has walked through the open gate himself.\n\n:::tip Your answer must contain\n- his state on arrival\n- evidence from Scene Two\n- evidence from Scene Three\n- what may test him\n- a clear judgement\n:::\n\n**Marks are lost for:** giving an opinion without evidence from the scenes.",
+    "scheme": [
+      {
+        "step": "Derry before the meeting",
+        "marks": 1
+      },
+      {
+        "step": "Evidence of change in Scenes Two and Three",
+        "marks": 2
+      },
+      {
+        "step": "A reasoned judgement; the fall considered",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q24",
+    "chapter": "vistas-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "another ending",
+    "stem": "Write another ending to the play, from the moment Derry opens the gate in Scene Three, keeping both characters true to themselves. (120–150 words)",
+    "hint": "The book's 'How about…': Mr Lamb injured, Derry helps; keep their voices.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDerry opens the gate, panting. 'You see? I came back!' Silence. Then he sees the ladder on its side and Mr Lamb in the long grass, holding his leg where the tin meets it.\n\n'Steady, boy. Only winded,' says Mr Lamb. Derry kneels. He does not run. He fetches water, props the old man against the tree and, though his hands shake, climbs the ladder himself. Apples thump down, orange and golden. 'They said I wouldn't come,' says Derry. '<mark>You let yourself come</mark>,' says Mr Lamb.\n\nAt dusk, two boys from the village peer over the wall. Derry stiffens, then calls, 'The gate's always open.' They come in. They look at his face, then at the apples. Mr Lamb smiles and says nothing. The bees go on <u>singing</u>.\n\n:::tip Your answer must contain\n- starts at the gate\n- Mr Lamb injured, not dead\n- Derry acts, not weeps\n- a callback to the play's lines\n- others welcomed\n:::\n\n**Marks are lost for:** changing the characters (a cruel Mr Lamb, a bitter Derry) or retelling the old ending.",
+    "scheme": [
+      {
+        "step": "Starts at the gate; plausible event",
+        "marks": 1
+      },
+      {
+        "step": "Characters true to the play",
+        "marks": 1.5
+      },
+      {
+        "step": "Callbacks: gate, bees, coming back",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-05-q25",
+    "chapter": "vistas-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Mr Lamb's diary",
+    "stem": "You are Mr Lamb. Write your diary entry on the evening after Derry's first visit. (120–150 words)",
+    "hint": "Date, time, the boy over the wall, what you tried, the lines to the bees, hope against experience.",
+    "model_answer": "*How much to write: 120–150 words · 10 minutes (2 to plan, 8 to write)*\n\n**Monday, 14 September 2026 · 9 p.m.**\n\nA boy climbed the wall today, though the gate stands open. Fourteen, he said, and one side of his face eaten by acid. He told me first that people are afraid of him. I did not argue. I showed him the weeds by the far wall, let him hear the bees, and told him of the man the picture killed. He laughed. That was the first door to open.\n\nHe is sharp, that one, and angry. He hates some people already, and <u>hatred would burn him worse than acid</u>. He gave me his name: Derry. He called me daft and shouted he would come back.\n\nThey all say that. They never do. Still, I'll leave the ladder out by the crab apples tomorrow. <mark>The gate stays open.</mark>\n\n:::tip Your answer must contain\n- date and time\n- what happened, in his voice\n- what he tried: weeds, bees, the story\n- his doubt: they never come back\n- hope: gate open\n:::\n\n**Marks are lost for:** writing as Derry, or giving a report instead of feelings.",
+    "scheme": [
+      {
+        "step": "Format: date, time, first person",
+        "marks": 1
+      },
+      {
+        "step": "Events of the visit",
+        "marks": 1.5
+      },
+      {
+        "step": "Mr Lamb's feelings: doubt and hope",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
   }
 ]

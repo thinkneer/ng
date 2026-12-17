@@ -7,7 +7,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 1. ★★★ How does Mr Lamb try to change Derry's attitude to life? / Mr Lamb's philosophy of life. [5 · 120–150]
 2. ★★★ Why does Derry stay away from people? What has made him bitter? [2 · 40–50]
 3. ★★★ What is the significance of the story of the man who locked himself in his room? [2 · 40–50]
-4. ★★ What does Mr Lamb mean by saying he has no weeds, only growing things? [2 · 40–50]
+4. ★★ Why does Mr Lamb grow weeds? What is the difference between a weed and a flower? [2 · 40–50]
 5. ★★ Why does Derry insist on going back to Mr Lamb despite his mother's objection? [2 · 40–50]
 6. ★★ How does the play end? What is its significance? [2 · 40–50 / 5]
 7. ★★ Is Mr Lamb lonely? Give evidence. [2 · 40–50]
@@ -17,45 +17,52 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 ## Must-know lines and definitions
 
-- **Author:** Susan Hill, English novelist and playwright; the piece is a radio play in two scenes.
-- **Derry:** fourteen; one side of his face burnt by acid; bitter, withdrawn.
+- **Author and form:** Susan Hill, English novelist; a radio play in three scenes.
+- **Derry, the boy:** fourteen; one side of his face burnt by acid; bitter, withdrawn.
 - **Mr Lamb:** old man with a tin leg (lost in the war); children call him Lamey-Lamb.
-- **Setting:** Mr Lamb's garden — gate always open, bees, crab-apple trees, a ladder.
+- **Setting of the play:** Mr Lamb's garden: gate always open, bees, crab apples, weeds, a ladder.
+- **Season of the play:** September; crab apples ripe for jelly.
 - **How Derry enters:** climbs over the wall, thinking the garden empty.
-- **Derry's complaints:** people stare and look away; whispers on the bus; mother kisses the other side of his face; hates pity and comparisons.
-- **Beauty and the Beast:** Derry hates it — no one will ever kiss his face and turn him into a prince.
+- **Derry's complaints:** stares, pity, comparisons; mother kisses the other side of his face.
+- **The bus-stop whisper:** "a face only a mother could love", between two women.
+- **People are afraid of me:** Derry's claim; he fears his own mirror too.
+- **Beauty and the Beast:** Derry says a real beast would stay a beast.
 - **Derry's wish at first:** to be alone, away from people.
-- **Bees:** Derry hears buzzing; Mr Lamb hears singing — same world, different attitude.
-- **Weeds and flowers:** Mr Lamb calls all plants growing things; labels are choices.
+- **Mr Lamb's bees:** some hear buzzing; listen long and they hum, which means sing.
+- **Mr Lamb's weed garden:** he grows weeds; why call one plant weed, another flower?
+- **The world's whole face:** Derry keeps half a face; the world is there to be looked at.
 - **The frightened man:** locked himself in his room; a picture fell on his head and killed him.
 - **Lesson of the story:** hiding from life does not make you safe, only alone.
-- **Everyone has something:** burnt face, tin leg, fear of the dark — all the same inside.
-- **Mr Lamb's advice:** watch, listen, think; use your arms, legs, eyes, ears, brain.
-- **On hatred:** hating burns worse than acid.
-- **Mr Lamb's loneliness:** no family; people come and go; children taunt him; cheerfulness is a choice.
-- **Derry's promise:** to come back and help with the apples after telling his mother.
+- **Same but different:** everything's the same, but everything is different, itself.
+- **Mr Lamb's method:** watching, listening, thinking.
+- **Derry's abilities:** two arms, two legs, eyes, ears, tongue, brain; can do better.
+- **Hatred and acid:** hate harms more than acid; it burns you away inside.
+- **Derry's face as excuse:** it is other people's excuse to avoid him.
+- **No curtains:** Mr Lamb won't shut things out or in.
+- **Mr Lamb's loneliness:** alone, he tells his bees people never come back.
+- **Derry's promise:** shouted as he leaves: he will come back.
 - **Mother's ban:** forbids him to return on hearsay about the old man.
-- **Derry's reply:** his face is not important; he wants to be with people and do things; runs back.
-- **Ending:** Mr Lamb falls from the ladder picking apples; Derry kneels beside him weeping.
-- **Title:** pun on judging by appearances.
-- **Themes:** appearance vs reality, disability and society, isolation vs engagement, hatred, loneliness, change.
+- **Derry's reply:** face not important; else he'll never go anywhere; "I want the world".
+- **Ending of the play:** the ladder falls; Derry kneels, says "Lamey-Lamb", weeps; death left open.
+- **Meaning of the title:** pun on judging by appearances.
+- **Themes of the play:** appearance vs reality, disability and society, isolation vs engagement, hatred, loneliness, change.
 
 ## Key formulas
 
 :::formula Mr Lamb's philosophy — value points
-Open gate, anyone welcome · bees sing, not buzz · no weeds, only growing things · everyone has something · watch, listen, think · the frightened man died anyway · hatred burns worse than acid · live, don't hide.
+Open gate, anyone welcome · bees sing, not buzz · a weed garden: labels are choices · the world's whole face · same but different · watch, listen, think · the frightened man died anyway · hatred burns worse than acid · live, don't hide.
 :::
 
 :::formula Derry's bitterness — value points
-Acid-burnt face · stares and whispers · "only a mother could love" · mother kisses the other side · hates pity · hates Beauty and the Beast · wants to be alone · expects nothing.
+Acid-burnt face · stares and pity · the bus-stop whisper · mother kisses the other side · hates pity · hates Beauty and the Beast · wants to be alone · expects nothing.
 :::
 
 :::formula Derry's change — value points
-Listens to the bees · asks questions · promises to return for apples · tells mother his face is not important · wants to be with people · runs back · kneels beside the fallen Mr Lamb — cares.
+Laughs at the frightened man · asks questions · gives his name · promises to come back · tells mother his face is not important · "I want the world" · runs back · kneels beside the fallen Mr Lamb and weeps.
 :::
 
 :::formula The ending — value points
-Ladder slips, Mr Lamb falls · Derry arrives too late · weeps · tragedy: the one who accepted him is lost · hope: Derry came back · irony: the welcoming man falls alone · open ending.
+Ladder falls, Mr Lamb with it · Derry arrives · kneels, weeps · tragedy: the one who accepted him is lost · hope: Derry came back · irony: "they never do come back" · open ending.
 :::
 
 ## Answer skeletons
@@ -80,10 +87,12 @@ Ladder slips, Mr Lamb falls · Derry arrives too late · weeps · tragedy: the o
 - Children call Mr Lamb Lamey-Lamb.
 - Mr Lamb's garden gate is always open.
 - The frightened man was killed by a falling picture.
-- Mr Lamb calls weeds growing things.
+- Mr Lamb grows weeds by the far wall.
+- Derry's family moved there under three months ago.
 - Derry hates the story of Beauty and the Beast.
 - Mr Lamb falls from a ladder while picking crab apples.
-- The play has two scenes.
+- The play has three scenes.
+- Derry lives three miles away across the fields.
 
 ## Mark-losing traps
 
@@ -92,7 +101,11 @@ Refer to scenes and dialogue; the characters speak, there is no narrator.
 :::
 
 :::tip Mr Lamb is lonely too
-His cheerfulness is chosen; he has no family and children taunt him. Mention this for the full picture.
+His cheerfulness is chosen; alone, he tells his bees that people never come back.
+:::
+
+:::tip A bus-stop, not a bus
+The whisper was at a bus-stop; Derry, not Mr Lamb, recites the 'worse off' comparisons.
 :::
 
 :::tip The frightened man's story

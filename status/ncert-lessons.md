@@ -134,3 +134,8 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, vistas-05 (play): old notes, Must know, a card and the q03 extract all quoted Mr Lamb saying 'everyone has something': it is not in the play. Search the PDF text for every quoted phrase before reusing it.
+- A play's scene count is easy to get wrong (old notes said two; the book has three): count the 'Scene' headings in the extract.
+- In a play, check *who* says each line: Derry recites the 'worse off' comforts others gave him; Mr Lamb only says they are true. Who-said-it traps make good Must-know tips and MCQs.
+- Reading with Insight questions map neatly onto the bank: Q1–Q3 as two-markers, Q4 as a 5-mark judgement, 'How about…' as a 5-mark creative ending with a checklist that keeps characters true.
+- Weekday check for diary dates: 14 Sep 2026 is a Monday (python datetime).
