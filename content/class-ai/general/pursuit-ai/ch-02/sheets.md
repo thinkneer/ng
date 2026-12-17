@@ -47,6 +47,42 @@ $$\boxed{\lVert\mathbf x\rVert\approx\sqrt d\pm\tfrac1{\sqrt2}}$$
 
 **What a complete derivation shows:** the rotation argument · the sign symmetry · equal second moments summing to 1 · mean and variance of the squared norm · the square-root expansion.
 
+## Derivation sheet: What word2vec's negative sampling converges to
+
+*About 10 lines on paper, then the curve from memory. Source: Levy and Goldberg (NeurIPS 2014).*
+
+**To prove:** if every score $x=\mathbf w\cdot\mathbf c$ can be set freely, skip-gram with $k$ negative samples is maximised at
+$$x^\ast=\operatorname{PMI}(w,c)-\log k$$
+so the word vectors and context vectors factorise a shifted PMI matrix.
+
+<figure class="fig">
+<svg viewBox="0 0 320 170" role="img" aria-label="A concave curve of the objective for one word-context pair, with its peak marked at PMI minus log k" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
+<path d="M30,145 H312" stroke-width="1"/>
+<path d="M40,99 L51,89 L62,79 L74,69 L85,60 L96,52 L108,44 L119,38 L130,33 L141,29 L152,26 L164,25 L175,26 L186,28 L198,32 L209,37 L220,44 L231,53 L242,62 L254,73 L265,84 L276,96 L288,109 L299,122 L310,135" class="u" stroke-width="2.5"/>
+<path d="M165,25 V145" stroke="#E0B400" stroke-width="2" stroke-dasharray="5 3"/>
+<g fill="currentColor" stroke="none">
+<text x="172" y="162">x* = PMI − log k</text><text x="290" y="162">x</text><text x="30" y="14">objective for one pair (w, c)</text><text x="56" y="106">real pairs pull up</text><text x="56" y="122">noise pushes down</text>
+</g>
+</svg>
+<figcaption>One cell of the objective: real pairs pull the score up, noise samples push it down, and the peak sits at shifted PMI.</figcaption>
+</figure>
+
+1. **Setup.** The corpus gives $\lvert D\rvert$ word–context pairs, with counts $\#(w,c)$, $\#(w)=\sum_c\#(w,c)$ and $\#(c)=\sum_w\#(w,c)$. For each real pair, skip-gram with negative sampling raises $\log\sigma(x)$ and draws $k$ noise contexts $c_N$ from $P_N(c)=\#(c)/\lvert D\rvert$, raising $\log\sigma(-\mathbf w\cdot\mathbf c_N)$ for each.
+2. **Sum over the corpus:**
+$$\begin{aligned}\ell&=\sum_{w,c}\#(w,c)\log\sigma(\mathbf w\cdot\mathbf c)\\&\quad+\sum_w\#(w)\,k\,\mathbb E_{c_N\sim P_N}\log\sigma(-\mathbf w\cdot\mathbf c_N)\end{aligned}$$
+3. **Write out the expectation:** $\mathbb E_{c_N}\log\sigma(-\mathbf w\cdot\mathbf c_N)=\sum_c\frac{\#(c)}{\lvert D\rvert}\log\sigma(-\mathbf w\cdot\mathbf c)$. Now every term belongs to one cell $(w,c)$:
+$$\begin{aligned}\ell(w,c)&=\#(w,c)\log\sigma(x)\\&\quad+\frac{k\,\#(w)\,\#(c)}{\lvert D\rvert}\log\sigma(-x)\end{aligned}$$
+4. **The key assumption:** the dimension is large enough that each cell's $x$ can be chosen on its own. Use $\frac{d}{dx}\log\sigma(x)=\sigma(-x)$ and $\frac{d}{dx}\log\sigma(-x)=-\sigma(x)$:
+$$\#(w,c)\,\sigma(-x)=\frac{k\,\#(w)\,\#(c)}{\lvert D\rvert}\,\sigma(x)$$
+5. **Solve.** $\sigma(x)/\sigma(-x)=e^x$, so
+$$e^{x}=\frac{\#(w,c)\,\lvert D\rvert}{\#(w)\,\#(c)}\cdot\frac1k$$
+6. **A maximum, not a minimum:** the second derivative is $-\sigma(x)\sigma(-x)\big(\#(w,c)+k\#(w)\#(c)/\lvert D\rvert\big)<0$.
+$$\boxed{\mathbf w\cdot\mathbf c=\operatorname{PMI}(w,c)-\log k}$$
+7. **Check on the plant-room corpus** (one word each side, $\lvert D\rvert=80$): *chiller* has $\#(w)=4$, *cools* has $\#(c)=10$, and they meet twice. With $k=5$: $x^\ast=\log\frac{2\cdot80}{4\cdot10\cdot5}=\log0.8=-0.223$. A brute-force search over $x$ for the same cell gives $-0.2231$.
+8. **What the proof does not say.** With fewer dimensions than words, the cells are not free: training finds a *weighted* low-rank fit, not the SVD. Pairs never seen want $x=-\infty$, which no finite vectors give. And word2vec actually draws noise from $\#(c)^{0.75}$, which replaces $p(c)$ by a smoothed $p_{0.75}(c)$ inside the PMI (Problem 27).
+
+**What a complete derivation shows:** the noise expectation written as a sum · the objective split into cells · the free-cell assumption named · the first-order condition with $\sigma(x)/\sigma(-x)=e^x$ · the second-derivative check · what changes when $d$ is small.
+
 ## Famous problem: The orange in a thousand dimensions
 
 Peel an orange whose skin is 1 % of its radius. In three dimensions the peel is a small part of the fruit. What fraction of a $d$-dimensional orange is peel, and what happens to the volume of the unit ball itself as $d$ grows?
