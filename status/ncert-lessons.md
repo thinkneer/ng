@@ -124,6 +124,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 68 were folded into Lessons on 16 Dec 2026 (run 68). Next condense at run 76 or 40 lines._
+- 17 Dec · Class 12 English vistas-03 (Journey to the End of the Earth, levt103): an essay's old notes softened or hardened quantities ('gave back only in a limited way' became 'gave nothing'; 'villages to megacities' grew 'wars'); grep every file for the changed word before ticking (5 places here).
+- An argument essay has no plot: order the notes by the book's subheadings (Part of history, Human impact, Walk on the ocean) and give each paragraph-idea its own section; the margin questions make ready 2-markers.
+- Where the book's science is dated (Gondwana 650 million years, break-up with the dinosaurs), keep the book's numbers for the exam and add one side note with today's view, never 'correct' the text.
+- Two latitudes in the text (13.09° N, 65.55° S) gave an honest ng-numerical; numbers hide even in a travelogue.
 - 17 Dec · Class 12 English vistas-02 (The Tiger King, levt102): old notes turned *who acted* round in satire: the shopkeeper inflated the toy's price out of fear and the king took it free; 'royalty cannot buy cheap' was invented. In a satire, check who does each foolish thing: the target shifts if you swap them.
 - Two similar events (a tax gift to one village, a tax doubling for the state) had been merged into one in two la5 answers; an A–R on the pair now tests it.
 - Old notes padded a king's bravery with invented warnings and a sword; list every danger from the PDF before writing the hunt section.

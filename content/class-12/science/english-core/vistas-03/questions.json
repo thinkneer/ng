@@ -8,9 +8,15 @@
     "label": "SQP-style",
     "topic": "facts",
     "stem": "The author travelled to Antarctica aboard",
-    "options": ["a Canadian icebreaker", "the Russian research vessel Akademik Shokalskiy", "an Indian naval ship", "a cruise liner from Madras"],
+    "options": [
+      "a Canadian icebreaker",
+      "the Russian research vessel Akademik Shokalskiy",
+      "an Indian naval ship",
+      "a cruise liner from Madras"
+    ],
     "answer": "B",
-    "model_answer": "**(b)** The Akademik Shokalskiy, a Russian research vessel."
+    "model_answer": "**(b)** The <u>Akademik Shokalskiy</u>, a Russian research vessel.",
+    "hint": "Its name is Russian, and it is a research ship, not a tourist liner."
   },
   {
     "id": "eng-vistas-03-q02",
@@ -28,7 +34,8 @@
       "feed only on krill"
     ],
     "answer": "B",
-    "model_answer": "**(b)** These single-celled plants — the grasses of the sea — feed the whole Southern Ocean food chain and absorb carbon."
+    "model_answer": "**(b)** These single-celled plants, the <u>grasses of the sea</u>, feed the whole Southern Ocean food chain through photosynthesis and take in carbon.",
+    "hint": "Think of what 'grasses of the sea' do for everything that lives in the sea."
   },
   {
     "id": "eng-vistas-03-q03",
@@ -38,54 +45,90 @@
     "stars": 3,
     "label": "SQP-style",
     "topic": "extract-based",
-    "stem": "Read the passage in which the author describes Gondwana — the southern supercontinent of 650 million years ago of which India and Antarctica were part, where the climate was warm and life flourished until the dinosaurs died out and the landmass broke into the countries we know today — and explains why visiting Antarctica helps us understand where we have come from and where we may be going. Answer the questions that follow.",
+    "stem": "Read the passage in which the author explains Gondwana, the southern supercontinent of 650 million years ago that joined India and Antarctica, when the climate was warm and life varied, until around the time the dinosaurs died out the landmass was forced apart, and why visiting Antarctica helps us see where we have come from and where we may be going. Answer the questions that follow.",
     "hint": "Gondwana facts; no humans then; drift; Antarctica preserves the record; past–present–future.",
     "parts": [
       {
         "id": "a",
         "stem": "What was Gondwana?",
         "marks": 1,
-        "model_answer": "A giant southern supercontinent of about 650 million years ago that included India and Antarctica.",
-        "scheme": [{ "step": "Southern supercontinent, 650 million years ago, India + Antarctica", "marks": 1 }]
+        "model_answer": "A giant <u>southern supercontinent</u> of about <u>650 million years ago</u>, centred near today's Antarctica, that joined India and Antarctica.",
+        "scheme": [
+          {
+            "step": "Southern supercontinent, 650 million years ago, India + Antarctica",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "b",
         "stem": "Gondwana existed at a time when (A) humans had just appeared (B) there were no humans at all (C) India was an island (D) Antarctica was frozen",
         "marks": 1,
-        "options": ["humans had just appeared", "there were no humans at all", "India was an island", "Antarctica was frozen"],
+        "options": [
+          "humans had just appeared",
+          "there were no humans at all",
+          "India was an island",
+          "Antarctica was frozen"
+        ],
         "answer": "B",
-        "model_answer": "(B) Humans had not yet arrived; the climate was warm and life flourished.",
-        "scheme": [{ "step": "Option B", "marks": 1 }]
+        "model_answer": "(B) <u>Humans had not yet arrived</u>; the climate was much warmer and flora and fauna were varied.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "c",
         "stem": "What caused the landmass to separate into today's continents?",
         "marks": 1,
-        "model_answer": "After the dinosaurs died out and the age of mammals began, the landmass broke apart and drifted into the present continents.",
-        "scheme": [{ "step": "Break-up and drift after the dinosaurs' extinction", "marks": 1 }]
+        "model_answer": "Around the time the <u>dinosaurs were wiped out</u> and the age of mammals began, the landmass was <u>forced to separate</u> into the countries we know.",
+        "scheme": [
+          {
+            "step": "Break-up and drift after the dinosaurs' extinction",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "d",
         "stem": "Why does Antarctica preserve this history better than other places?",
         "marks": 1,
-        "model_answer": "It is pristine, with no human population ever, and its ice-cores hold half a million years of carbon records.",
-        "scheme": [{ "step": "Pristine / no humans / ice-core records", "marks": 1 }]
+        "model_answer": "It has <u>never had a human population</u>, so it is relatively pristine, and its <mark>ice-cores hold carbon records half a million years old</mark>.",
+        "scheme": [
+          {
+            "step": "Pristine / no humans / ice-core records",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "e",
         "stem": "What does the author mean by understanding 'where we are going'?",
         "marks": 1,
-        "model_answer": "Antarctica shows the effects of warming and ozone loss, and so what the planet's future may be if we do not change.",
-        "scheme": [{ "step": "The planet's future under climate change", "marks": 1 }]
+        "model_answer": "Seeing the past and the present damage helps us guess <u>the planet's future</u>, and what may happen if we do not change.",
+        "scheme": [
+          {
+            "step": "The planet's future under climate change",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "f",
         "stem": "What feeling does the author convey about human beings in geological time?",
         "marks": 1,
-        "model_answer": "Humility — we are a very recent, tiny part of the Earth's long history.",
-        "scheme": [{ "step": "Humility / human insignificance", "marks": 1 }]
+        "model_answer": "<u>Humility</u>: humans are a very recent, tiny part of the Earth's long history.",
+        "scheme": [
+          {
+            "step": "Humility / human insignificance",
+            "marks": 1
+          }
+        ]
       }
-    ]
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** A giant <u>southern supercontinent</u> of about <u>650 million years ago</u>, centred near today's Antarctica, that joined India and Antarctica.\n\n**(b)** (B) <u>Humans had not yet arrived</u>; the climate was much warmer and flora and fauna were varied.\n\n**(c)** Around the time the <u>dinosaurs were wiped out</u> and the age of mammals began, the landmass was <u>forced to separate</u> into the countries we know.\n\n**(d)** It has <u>never had a human population</u>, so it is relatively pristine, and its <mark>ice-cores hold carbon records half a million years old</mark>.\n\n**(e)** Seeing the past and the present damage helps us guess <u>the planet's future</u>, and what may happen if we do not change.\n\n**(f)** <u>Humility</u>: humans are a very recent, tiny part of the Earth's long history.\n\n:::tip Your answer must contain\n- supercontinent, 650 million years, India + Antarctica\n- no humans then\n- separation around the dinosaurs' end\n- pristine; ice-core carbon records\n- the planet's future\n- humility\n:::\n\n**Marks are lost for:** writing 500 million years ago for Gondwana's age (500 million is how long it thrived), or saying humans saw Gondwana."
   },
   {
     "id": "eng-vistas-03-q04",
@@ -97,10 +140,16 @@
     "topic": "why Antarctica",
     "stem": "Why is Antarctica the best place to study the Earth's past, present and future? (40–50 words)",
     "hint": "Past: Gondwana, ice-cores; present: warming, ozone; future: melting; pristine.",
-    "model_answer": "Antarctica is pristine, never settled by humans, so it preserves the planet's history: the story of Gondwana and continental drift, and ice-cores holding half a million years of carbon records. Its ice shows the present effects of warming and ozone loss, and whether its ice sheets melt will decide the future of the whole planet.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nAntarctica has <u>never had a human population</u>, so it is relatively pristine. Its rocks keep the story of <u>Gondwana and drifting continents</u>, and its <mark>ice-cores hold carbon records half a million years old</mark>. Watching its glaciers retreat today, we can judge what <u>warming may do next</u> to the planet.\n\n:::tip Your answer must contain\n- pristine, no humans\n- past: Gondwana, drift\n- ice-core carbon records\n- present and future: warming\n:::\n\n**Marks are lost for:** listing only the past, or saying Antarctica's melting is certain (the writer says maybe, maybe not).",
     "scheme": [
-      { "step": "Past: pristine, Gondwana, ice-core records", "marks": 1 },
-      { "step": "Present and future: warming, ozone, melting ice sheets", "marks": 1 }
+      {
+        "step": "Past: pristine, Gondwana, ice-core records",
+        "marks": 1
+      },
+      {
+        "step": "Present and future: warming, ozone, melting ice sheets",
+        "marks": 1
+      }
     ]
   },
   {
@@ -112,11 +161,17 @@
     "label": "PYQ-style",
     "topic": "Students on Ice",
     "stem": "What is the Students on Ice programme, and why does Geoff Green take high-school students rather than celebrities? (40–50 words)",
-    "hint": "Canadian; students to the poles; future policy-makers; seeing changes minds; celebrities gave nothing back.",
-    "model_answer": "Students on Ice is a programme run by the Canadian Geoff Green that takes high-school students to the ends of the Earth. Green gave up taking celebrities and wealthy curiosity-seekers because they could give nothing back; students are future policy-makers at an age when they absorb, learn and act, and seeing glaciers retreat changes them for life.",
+    "hint": "Canadian; students to the poles; future policy-makers; seeing changes minds; the rich gave back only a little.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nStudents on Ice, headed by the Canadian <u>Geoff Green</u>, takes <u>high-school students</u> to the ends of the world. Celebrities and rich curiosity-seekers could give back only in a limited way; students are <mark>future policy-makers</mark>, at an age to absorb, learn and act, and seeing glaciers retreat changes them for life.\n\n:::tip Your answer must contain\n- who runs it and what it does\n- why not celebrities\n- future policy-makers; absorb, learn, act\n:::\n\n**Marks are lost for:** saying the celebrities gave nothing at all, or naming the writer as the founder.",
     "scheme": [
-      { "step": "What the programme is and who runs it", "marks": 1 },
-      { "step": "Why students: future policy-makers, ready to act; seeing is believing", "marks": 1 }
+      {
+        "step": "What the programme is and who runs it",
+        "marks": 1
+      },
+      {
+        "step": "Why students: future policy-makers, ready to act; seeing changes them",
+        "marks": 1
+      }
     ]
   },
   {
@@ -129,10 +184,16 @@
     "topic": "small things",
     "stem": "'Take care of the small things and the big things will fall into place.' Explain with reference to phytoplankton. (40–50 words)",
     "hint": "Grasses of the sea; photosynthesis; food chain; ozone depletion; carbon cycle.",
-    "model_answer": "Phytoplankton are tiny single-celled plants, the grasses of the sea, which feed the whole marine food chain through photosynthesis and absorb carbon dioxide. Ozone depletion lets in ultraviolet light that harms them, and any damage would ripple up to fish, seals and whales and upset the carbon cycle. Protecting the smallest organisms protects the whole system.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nPhytoplankton are single-celled plants, the <u>grasses of the sea</u>, which feed the whole Southern Ocean food chain and take in carbon through photosynthesis. Further <u>ozone depletion</u> would harm them, and with them every marine animal, bird and the carbon cycle. <mark>Guard the smallest link and the whole chain stays safe.</mark>\n\n:::tip Your answer must contain\n- what phytoplankton are and do\n- ozone threat\n- ripple to animals, birds, carbon cycle\n- the moral\n:::\n\n**Marks are lost for:** explaining the saying in general words without phytoplankton, or blaming warming instead of ozone loss.",
     "scheme": [
-      { "step": "What phytoplankton are and do (food chain, carbon)", "marks": 1 },
-      { "step": "Threat from ozone loss; why small things uphold the big", "marks": 1 }
+      {
+        "step": "What phytoplankton are and do (food chain, carbon)",
+        "marks": 1
+      },
+      {
+        "step": "Threat from ozone loss; why small things uphold the big",
+        "marks": 1
+      }
     ]
   },
   {
@@ -145,12 +206,24 @@
     "topic": "lessons of Antarctica",
     "stem": "What lessons about the Earth's past, present and future does Tishani Doshi draw from her journey to Antarctica? (120–150 words)",
     "hint": "Journey → Gondwana and records → human impact in 12,000 years → phytoplankton/ozone → Students on Ice → walk and question.",
-    "model_answer": "Tishani Doshi's hundred-hour journey from Madras to Antarctica aboard the Akademik Shokalskiy becomes a lesson in time. The white continent tells the past: 650 million years ago it lay at the heart of Gondwana, joined to India, and its rocks and ice-cores still hold the record of continental drift and half a million years of climate.\n\nAgainst that span, human civilisation is only 12,000 years old, yet in that blink we have burned fossil fuels and wrapped the planet in a carbon-dioxide blanket. Antarctica shows the present consequences first — retreating glaciers, collapsing ice shelves — and raises the question whether the West Antarctic ice sheet will melt and disrupt the Gulf Stream. The threat to phytoplankton from ozone loss teaches that the smallest things uphold the largest systems.\n\nFor the future, Doshi points to Geoff Green's Students on Ice: young people who see the ice become the policy-makers who will protect it. Walking on a metre of ice over the ocean, she wonders whether Antarctica will one day be warm — the question we must answer.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nTishani Doshi's hundred-hour journey from Madras to Antarctica on the <u>Akademik Shokalskiy</u> becomes a lesson in time. The continent tells the <u>past</u>: 650 million years ago it lay at the heart of <u>Gondwana</u>, joined to India, and its rocks record how drifting continents raised the Himalayas.\n\nThe <u>present</u> is a warning. Human civilisation is only 12,000 years old, yet fossil fuels have wrapped the planet in a carbon-dioxide blanket. Pristine Antarctica, whose ice-cores hold half-million-year-old carbon records, shows glaciers retreating. The threat to phytoplankton from ozone loss teaches that small things uphold big ones.\n\nFor the <u>future</u>, Doshi trusts Geoff Green's Students on Ice: young people who see the ice become policy-makers who act. Walking on a metre of ice over the sea, she wonders whether Antarctica will be warm again, yet ends in hope: <mark>one day can change a young mind</mark>.\n\n:::tip Your answer must contain\n- journey and Gondwana\n- drift; ice-core records\n- 12,000 years and the carbon blanket\n- phytoplankton and the moral\n- Students on Ice and the hopeful ending\n:::\n\n**Marks are lost for:** retelling the trip without the three time frames, or ending without the writer's hope.",
     "scheme": [
-      { "step": "The journey and the past: Gondwana, ice-core records", "marks": 1.5 },
-      { "step": "The present: human impact in 12,000 years; phytoplankton and ozone", "marks": 1.5 },
-      { "step": "The future: melting, Students on Ice, youth as policy-makers", "marks": 1 },
-      { "step": "Conclusion with the closing question; expression and length", "marks": 1 }
+      {
+        "step": "The journey and the past: Gondwana, ice-core records",
+        "marks": 1.5
+      },
+      {
+        "step": "The present: human impact in 12,000 years; phytoplankton and ozone",
+        "marks": 1.5
+      },
+      {
+        "step": "The future: melting, Students on Ice, youth as policy-makers",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion with the closing question; expression and length",
+        "marks": 1
+      }
     ]
   },
   {
@@ -162,13 +235,635 @@
     "label": "PYQ-style",
     "topic": "human impact",
     "stem": "How has the human race, in a very short time, put the planet at risk? How does Antarctica make this visible, and what does the author suggest as a way forward? (120–150 words)",
-    "hint": "12,000 years vs geological time → wars, cities, resources, fossil fuels, carbon blanket → ice sheets, Gulf Stream, ozone, phytoplankton → education of the young → humility.",
-    "model_answer": "Set against the Earth's history, humans are newcomers: civilisation is about 12,000 years old, a few seconds on the geological clock. Yet in that time we have multiplied, built cities, fought wars and battled other species for limited resources. By burning fossil fuels we have wrapped the planet in a blanket of carbon dioxide and pushed up its temperature.\n\nAntarctica makes the danger visible. Its ice sheets hold most of the world's fresh water, and glaciers there are already retreating and ice shelves collapsing. If the West Antarctic ice sheet melts, sea levels and the Gulf Stream could change for the whole world. Ozone depletion over the Southern Ocean threatens the phytoplankton on which every marine creature depends.\n\nDoshi's way forward is education and humility. Geoff Green's Students on Ice takes future policy-makers to see the ice for themselves, because seeing moves people to act. And her closing thought — will Antarctica one day be warm? — asks each of us to take care of the small things before the big ones fail.",
+    "hint": "12,000 years vs geological time → cities, resources, fossil fuels, carbon blanket → ice sheets, Gulf Stream, ozone, phytoplankton → seeing the ice, small things, hope.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nAgainst the Earth's history, humans are newcomers: civilisation is about <u>12,000 years</u> old, a few seconds on the geological clock. Yet we have spread villages, towns and megacities, competed with other species for <u>limited resources</u> and, by burning fossil fuels, wrapped the world in a <mark>blanket of carbon dioxide</mark> that is raising its temperature.\n\nAntarctica makes this visible. It stores 90 per cent of the Earth's ice; there one can <u>see glaciers retreating</u> and ice shelves collapsing. Doshi asks whether the West Antarctic ice sheet will melt and the Gulf Stream be disrupted, and further ozone loss threatens the phytoplankton on which marine life depends.\n\nHer way forward is to take the young to <u>see for themselves</u>, as Geoff Green's Students on Ice does, and to care for small things first. Teenagers with the idealism to save the world give her hope.\n\n:::tip Your answer must contain\n- 12,000 years vs geological time\n- activities and the carbon blanket\n- what Antarctica shows: ice, Gulf Stream, ozone, phytoplankton\n- the way forward: students, small things, hope\n:::\n\n**Marks are lost for:** adding wars or famines the text does not mention, or claiming the writer says the world will certainly end.",
     "scheme": [
-      { "step": "Human time vs geological time; human activities and the carbon blanket", "marks": 1.5 },
-      { "step": "Antarctica's evidence: glaciers, ice sheets, Gulf Stream, ozone and phytoplankton", "marks": 2 },
-      { "step": "Way forward: Students on Ice, small things, humility", "marks": 1 },
-      { "step": "Expression and length", "marks": 0.5 }
+      {
+        "step": "Human time vs geological time; cities, resources and the carbon blanket",
+        "marks": 1.5
+      },
+      {
+        "step": "Antarctica's evidence: glaciers, ice sheets, Gulf Stream, ozone and phytoplankton",
+        "marks": 2
+      },
+      {
+        "step": "Way forward: Students on Ice, small things, humility",
+        "marks": 1
+      },
+      {
+        "step": "Expression and length",
+        "marks": 0.5
+      }
     ]
+  },
+  {
+    "id": "eng-vistas-03-q09",
+    "chapter": "vistas-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "journey",
+    "stem": "Doshi's journey to Antarctica began in",
+    "options": [
+      "Chennai's port, 31.09° south",
+      "Madras, 13.09 degrees north of the Equator",
+      "Cape Town, at the southern tip of Africa",
+      "Ottawa, with Geoff Green"
+    ],
+    "answer": "B",
+    "hint": "She is a South Indian, and the first number of the essay is a latitude.",
+    "model_answer": "**(b)** <u>Madras</u>, 13.09° north of the Equator; from there it took over 100 hours.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q10",
+    "chapter": "vistas-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "drift",
+    "stem": "According to the writer, what opened the Drake Passage?",
+    "options": [
+      "India pushing north into Asia",
+      "South America drifting off to join North America",
+      "the melting of the West Antarctic ice sheet",
+      "the calving of an iceberg the size of Belgium"
+    ],
+    "answer": "B",
+    "hint": "Which continent moved away from Antarctica?",
+    "model_answer": "**(b)** <u>South America drifted</u> to join North America; the passage that opened lets a cold current circle Antarctica.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q11",
+    "chapter": "vistas-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "ping-pong ball",
+    "stem": "Why does the writer compare Antarctica to walking into a giant ping-pong ball?",
+    "options": [
+      "It is round and bounces sound back",
+      "It is white all over, with no trees, buildings or other human markers",
+      "It is small enough to cross in a day",
+      "Its ice is light and hollow"
+    ],
+    "answer": "B",
+    "hint": "Think of the colour, and of what is missing.",
+    "model_answer": "**(b)** All <u>white, with no human markers</u>, so one loses perspective and the sense of time.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q12",
+    "chapter": "vistas-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "small changes",
+    "stem": "Choose the correct option. Assertion (A): Antarctica is a good place to study how small changes in the environment have big effects. Reason (R): Antarctica has a simple ecosystem with little biodiversity.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "In a short food chain, what happens when one link weakens?",
+    "model_answer": "**(a)** Both are true, and R explains A: with few species and a <u>simple ecosystem</u>, a change in one link such as phytoplankton shows its ripple clearly.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q13",
+    "chapter": "vistas-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "walk on the ocean",
+    "stem": "Why did the Shokalskiy turn back north just short of the Antarctic Circle?",
+    "options": [
+      "A storm broke over the peninsula",
+      "It was wedged in thick ice between the peninsula and Tadpole Island",
+      "Its fuel was running out",
+      "The students had to return for exams"
+    ],
+    "answer": "B",
+    "hint": "Where exactly was the ship, and what stopped it?",
+    "model_answer": "**(b)** It was <u>wedged in thick white ice</u> near Tadpole Island; before turning, everyone walked on the ocean.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q14",
+    "chapter": "vistas-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "devices",
+    "stem": "In 'two weeks … is a chilling prospect', the word 'chilling' works as",
+    "options": [
+      "a simile",
+      "a pun: both cold and frightening",
+      "alliteration",
+      "onomatopoeia"
+    ],
+    "answer": "B",
+    "hint": "How many meanings does 'chilling' carry for someone from Madras?",
+    "model_answer": "**(b)** A <u>pun</u>: the place is literally cold, and the thought of it is frightening.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q15",
+    "chapter": "vistas-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the ship, stuck in thick ice just short of the Antarctic Circle, is about to turn north, all fifty-two people climb down to walk on a metre-thick ice pack over deep salt water, and the writer watches Crabeater seals on ice floes and has a revelation. Answer the questions that follow.",
+    "hint": "Where, why they walked, what was below, the seals, the device, the revelation.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "Where was the ship when the walk took place?",
+        "marks": 1,
+        "model_answer": "Just short of the <u>Antarctic Circle</u>, at 65.55° S, wedged in ice near Tadpole Island.",
+        "scheme": [
+          {
+            "step": "65.55° S / near Tadpole Island, stuck in ice",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "What lay beneath the walkers' feet?",
+        "marks": 1,
+        "model_answer": "A <u>metre-thick ice pack</u>, and below it <u>180 metres</u> of salt water.",
+        "scheme": [
+          {
+            "step": "Metre of ice; 180 m of sea",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "To what does the writer compare the seals sunning themselves?",
+        "marks": 1,
+        "model_answer": "To <u>stray dogs</u> lying in the shade of a <u>banyan tree</u>.",
+        "scheme": [
+          {
+            "step": "Stray dogs under a banyan",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "The comparison in (c) is (A) a metaphor (B) a simile (C) a pun (D) an alliteration",
+        "marks": 1,
+        "model_answer": "(B) a <u>simile</u>, using a homely Indian image for a strange place.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "a metaphor",
+          "a simile",
+          "a pun",
+          "an alliteration"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "Why does the writer call the sea water 'living, breathing'?",
+        "marks": 1,
+        "model_answer": "It is <u>full of life</u> under the ice; the personification makes the ocean feel alive.",
+        "scheme": [
+          {
+            "step": "Full of life; personification",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What revelation does the walk bring?",
+        "marks": 1,
+        "model_answer": "<mark>Everything is connected</mark>: ice, sea, seals and people are parts of one balance.",
+        "scheme": [
+          {
+            "step": "Everything connects",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Just short of the <u>Antarctic Circle</u>, at 65.55° S, wedged in ice near Tadpole Island.\n\n**(b)** A <u>metre-thick ice pack</u>, and below it <u>180 metres</u> of salt water.\n\n**(c)** To <u>stray dogs</u> lying in the shade of a <u>banyan tree</u>.\n\n**(d)** (B) a <u>simile</u>, using a homely Indian image for a strange place.\n\n**(e)** It is <u>full of life</u> under the ice; the personification makes the ocean feel alive.\n\n**(f)** <mark>Everything is connected</mark>: ice, sea, seals and people are parts of one balance.\n\n:::tip Your answer must contain\n- 65.55° S, stuck in ice\n- metre of ice, 180 m of sea\n- stray dogs, banyan\n- option B\n- life under the ice\n- everything connects\n:::\n\n**Marks are lost for:** saying the ship had crossed the Antarctic Circle, or that the seals were in the water.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q16",
+    "chapter": "vistas-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the writer sets human civilisation's twelve thousand years against geological time, lists how humans have stamped their dominance on nature and warmed the planet with fossil fuels, raises three questions about the future, and gives two reasons why Antarctica matters in the climate debate. Answer the questions that follow.",
+    "hint": "The clock, the ruckus, the blanket, the questions, the two reasons, the tone.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does 'barely a few seconds on the geological clock' mean?",
+        "marks": 1,
+        "model_answer": "Human civilisation, about <u>12,000 years</u>, is tiny against the Earth's history of hundreds of millions of years.",
+        "scheme": [
+          {
+            "step": "Humans very recent on Earth's time scale",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Name two ways humans have made a 'ruckus'.",
+        "marks": 1,
+        "model_answer": "Spreading <u>villages, towns, cities and megacities</u>, and competing with other species for limited resources.",
+        "scheme": [
+          {
+            "step": "Any two: settlements, population, resources, fossil fuels",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "What is the 'blanket of carbon dioxide', and what does it do?",
+        "marks": 1,
+        "model_answer": "Gas from burning <u>fossil fuels</u> that wraps the Earth and <u>raises the average temperature</u>.",
+        "scheme": [
+          {
+            "step": "Fossil-fuel CO₂; warming",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Which is NOT one of the writer's questions about the future? (A) Will the West Antarctic ice sheet melt? (B) Will the Gulf Stream be disrupted? (C) Will the Himalayas stop rising? (D) Will it be the end of the world as we know it?",
+        "marks": 1,
+        "model_answer": "(C) She never asks about the <u>Himalayas</u> here.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "Will the West Antarctic ice sheet melt?",
+          "Will the Gulf Stream be disrupted?",
+          "Will the Himalayas stop rising?",
+          "Will it be the end of the world as we know it?"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "e",
+        "stem": "Give the two reasons why Antarctica is crucial in this debate.",
+        "marks": 1,
+        "model_answer": "It has <u>never had a human population</u>, so it is pristine; and its <mark>ice-cores hold half-million-year-old carbon records</mark>.",
+        "scheme": [
+          {
+            "step": "Pristine; ice-core carbon records",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "What tone does 'Maybe. Maybe not.' show?",
+        "marks": 1,
+        "model_answer": "A <u>balanced, honest</u> tone: she does not claim certainty about a debated question.",
+        "scheme": [
+          {
+            "step": "Balanced / honest uncertainty",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Human civilisation, about <u>12,000 years</u>, is tiny against the Earth's history of hundreds of millions of years.\n\n**(b)** Spreading <u>villages, towns, cities and megacities</u>, and competing with other species for limited resources.\n\n**(c)** Gas from burning <u>fossil fuels</u> that wraps the Earth and <u>raises the average temperature</u>.\n\n**(d)** (C) She never asks about the <u>Himalayas</u> here.\n\n**(e)** It has <u>never had a human population</u>, so it is pristine; and its <mark>ice-cores hold half-million-year-old carbon records</mark>.\n\n**(f)** A <u>balanced, honest</u> tone: she does not claim certainty about a debated question.\n\n:::tip Your answer must contain\n- 12,000 years vs geological time\n- settlements and resources\n- fossil fuels; warming\n- option C\n- pristine + ice-cores\n- balanced tone\n:::\n\n**Marks are lost for:** giving only one reason in (e), or calling the tone panicky.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q17",
+    "chapter": "vistas-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "extract-based",
+    "stem": "Read the passage in which the writer describes the Students on Ice programme, the Canadian who heads it and the kind of visitors he grew tired of taking, explains why young people are chosen, and says why no one comes back from the South Pole unaffected. Answer the questions that follow.",
+    "hint": "Aim, the head, why not tourists, why students, blasé, seeing.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What does Students on Ice aim to do?",
+        "marks": 1,
+        "model_answer": "Take <u>high-school students</u> to the ends of the world so they understand and respect the planet.",
+        "scheme": [
+          {
+            "step": "Students to the poles for understanding and respect",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "Why did Geoff Green stop taking celebrities and rich tourists?",
+        "marks": 1,
+        "model_answer": "They could give back only in a <u>limited way</u>.",
+        "scheme": [
+          {
+            "step": "Gave back only a little",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "stem": "Why are high-school students the right choice?",
+        "marks": 1,
+        "model_answer": "They are <mark>future policy-makers</mark>, at an age to <u>absorb, learn and act</u>.",
+        "scheme": [
+          {
+            "step": "Future policy-makers; absorb, learn, act",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "'Blasé' here means (A) angry (B) unconcerned because it feels far away (C) frightened (D) well informed",
+        "marks": 1,
+        "model_answer": "(B) <u>unconcerned</u>, because melting ice feels far from our own comfort zone.",
+        "scheme": [
+          {
+            "step": "Option B",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "angry",
+          "unconcerned because it feels far away",
+          "frightened",
+          "well informed"
+        ],
+        "answer": "B"
+      },
+      {
+        "id": "e",
+        "stem": "What makes the threat of global warming 'very real' to visitors?",
+        "marks": 1,
+        "model_answer": "<u>Seeing</u> glaciers retreat and ice shelves collapse with their own eyes.",
+        "scheme": [
+          {
+            "step": "Seeing glaciers retreat",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How long had the programme been running?",
+        "marks": 1,
+        "model_answer": "About <u>six years</u> at the time of the writer's journey.",
+        "scheme": [
+          {
+            "step": "Six years",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** Take <u>high-school students</u> to the ends of the world so they understand and respect the planet.\n\n**(b)** They could give back only in a <u>limited way</u>.\n\n**(c)** They are <mark>future policy-makers</mark>, at an age to <u>absorb, learn and act</u>.\n\n**(d)** (B) <u>unconcerned</u>, because melting ice feels far from our own comfort zone.\n\n**(e)** <u>Seeing</u> glaciers retreat and ice shelves collapse with their own eyes.\n\n**(f)** About <u>six years</u> at the time of the writer's journey.\n\n:::tip Your answer must contain\n- the programme's aim\n- limited giving back\n- future policy-makers\n- option B\n- seeing, not reading\n- six years\n:::\n\n**Marks are lost for:** writing that Tishani Doshi founded the programme, or that the tourists gave nothing at all.",
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q18",
+    "chapter": "vistas-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "geology and history",
+    "stem": "How do geological phenomena help us know about the history of humankind? (40–50 words)",
+    "hint": "Drift, the Himalayas, the Drake Passage; humans arrive late.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nRocks and ice record changes over millions of years: <u>India pushing north</u> raised the Himalayas, and <u>South America's drift</u> opened the Drake Passage that keeps Antarctica frozen. Read together, they show the stage on which humans arrived very late, <mark>and how fragile our place on it is</mark>.\n\n:::tip Your answer must contain\n- two phenomena: Himalayas, Drake Passage\n- the record in rocks and ice\n- humans arrive late\n:::\n\n**Marks are lost for:** describing drift without linking it to human history.",
+    "scheme": [
+      {
+        "step": "Two phenomena explained",
+        "marks": 1
+      },
+      {
+        "step": "What they tell us about humankind",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q19",
+    "chapter": "vistas-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "ending",
+    "stem": "Explain the ending: a lot can happen in a million years, 'but what a difference a day makes'. (40–50 words)",
+    "hint": "Slow geological change vs one day's experience; the teenagers.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nGeological change is slow: in a <u>million years</u> continents drift and Antarctica may warm. But a single <u>day</u> on the ice, like the walk on the ocean, can change how a young person thinks. Seeing teenagers with the <mark>idealism to save the world</mark>, Doshi ends in hope.\n\n:::tip Your answer must contain\n- million years: slow change\n- one day: a changed mind\n- hope in the teenagers\n:::\n\n**Marks are lost for:** explaining only the million years, or reading the ending as despair.",
+    "scheme": [
+      {
+        "step": "The contrast of time scales",
+        "marks": 1
+      },
+      {
+        "step": "The day's change and the hope",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q20",
+    "chapter": "vistas-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "perspective",
+    "stem": "How does Antarctica make a visitor lose the sense of perspective and time? (40–50 words)",
+    "hint": "White everywhere, no markers, scale, 24-hour light.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nEverything is white, with <u>no human markers</u> such as trees or buildings, so distances are hard to judge. Things range from midges to icebergs as big as countries. In summer the <u>light lasts 24 hours</u>, so day and night blur, and <mark>a deep silence makes time seem to stop</mark>.\n\n:::tip Your answer must contain\n- no human markers\n- scale from tiny to huge\n- 24-hour light\n- silence\n:::\n\n**Marks are lost for:** saying it is dark all the time: the journey was in the austral summer.",
+    "scheme": [
+      {
+        "step": "Loss of perspective: white, no markers, scale",
+        "marks": 1
+      },
+      {
+        "step": "Loss of time: 24-hour light, silence",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q21",
+    "chapter": "vistas-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "comfort zone",
+    "stem": "Why does the writer say it is easy to be blasé about melting ice caps 'from our respective latitude and longitude'? (40–50 words)",
+    "hint": "Distance makes it abstract; seeing makes it real.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nFar from the poles, in our <u>comfort zone</u>, melting ice is only news, so we stay unconcerned. Near the South Pole one <u>sees</u> glaciers retreat and ice shelves collapse. <mark>Seeing turns an abstract threat into a real one</mark>, which is why Students on Ice takes the young there.\n\n:::tip Your answer must contain\n- distance breeds unconcern\n- seeing glaciers retreat\n- link to Students on Ice\n:::\n\n**Marks are lost for:** explaining 'blasé' without saying why seeing changes it.",
+    "scheme": [
+      {
+        "step": "Why we stay unconcerned far away",
+        "marks": 1
+      },
+      {
+        "step": "Why seeing makes it real",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q22",
+    "chapter": "vistas-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "devices",
+    "stem": "Name two devices Doshi uses in the essay, with an example and the effect of each. (40–50 words)",
+    "hint": "Simile, metaphor, personification, rhetorical question, pun: pick two.",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nA <u>simile</u>: seals lie on the floes like stray dogs under a banyan tree, making a strange, frozen place feel familiar to an Indian reader. A <u>metaphor</u>: phytoplankton are the grasses of the sea, showing at once that, like grass on land, <mark>they feed everything above them</mark>.\n\n:::tip Your answer must contain\n- device 1 + example + effect\n- device 2 + example + effect\n:::\n\n**Marks are lost for:** naming devices with no example or no effect.",
+    "scheme": [
+      {
+        "step": "First device, example and effect",
+        "marks": 1
+      },
+      {
+        "step": "Second device, example and effect",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q23",
+    "chapter": "vistas-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "despair and hope",
+    "stem": "How does Tishani Doshi balance warning and hope in 'Journey to the End of the Earth'? (120–150 words)",
+    "hint": "Warning: time, carbon, ice, ozone → honest uncertainty → hope: students, small things, the last line.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDoshi's essay is a <u>warning</u> first. Against 650 million years of the Earth's story, humans have had only 12,000 years, yet fossil fuels have wrapped the planet in carbon. She asks whether the West Antarctic ice sheet will melt and the Gulf Stream fail, and notes that ozone loss threatens the phytoplankton that feed the Southern Ocean.\n\nShe does not exaggerate. To 'the end of the world as we know it' she answers <u>maybe, maybe not</u>, and her prognosis for humans is gloomy but not final.\n\nThe <u>hope</u> lies in people and small acts. Students on Ice takes future policy-makers to see glaciers retreat, and the phytoplankton teach that caring for small things saves big ones. After two weeks with idealistic teenagers she ends: a million years change continents, but <mark>one day can change a mind</mark>.\n\n:::tip Your answer must contain\n- the warning: time, carbon, ice, ozone\n- honest uncertainty\n- hope: students and small things\n- the closing line\n:::\n\n**Marks are lost for:** writing only about the dangers, or only about the trip.",
+    "scheme": [
+      {
+        "step": "The warning",
+        "marks": 1.5
+      },
+      {
+        "step": "Honest uncertainty",
+        "marks": 1
+      },
+      {
+        "step": "The hope: students, small things, ending",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q24",
+    "chapter": "vistas-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "diary",
+    "stem": "You are a high-school student on the Students on Ice expedition. Write your diary entry for the evening of the walk on the ocean. (120–150 words)",
+    "hint": "Date and place → the ship stuck in ice → the walk: ice, sea, seals → what you understood → what you will do.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\n**Aboard the Akademik Shokalskiy, 65.55° S**\n\nDear Diary,\n\nToday the ship could go no further. Thick white ice held us near <u>Tadpole Island</u>, and the Captain said we would turn north. First, though, all fifty-two of us climbed down the gangplank and <u>walked on the ocean</u>.\n\nUnder my boots was a metre of ice, and under that, 180 metres of sea full of life. Crabeater seals dozed on the floes like stray dogs in the shade. I kept thinking of the phytoplankton we had learnt about: tiny plants that feed every creature here, harmed if the ozone thins.\n\nBack home, melting ice was just a headline. Here I saw glaciers retreating. <mark>Everything really is connected.</mark> I want to study climate science, and I will start small: less plastic, fewer car rides, and telling my class what I saw.\n\n:::tip Your answer must contain\n- diary format: place, salutation\n- the walk: ice, sea, seals\n- a link to the essay's ideas\n- a personal resolve\n:::\n\n**Marks are lost for:** retelling the essay in the third person instead of writing as a student on the ship.",
+    "scheme": [
+      {
+        "step": "Format and voice",
+        "marks": 1
+      },
+      {
+        "step": "The walk described",
+        "marks": 1.5
+      },
+      {
+        "step": "Ideas: phytoplankton, seeing, connection",
+        "marks": 1.5
+      },
+      {
+        "step": "Resolve; expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
+  },
+  {
+    "id": "eng-vistas-03-q25",
+    "chapter": "vistas-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "speech",
+    "stem": "Write a speech for your school assembly on 'Take care of the small things, and the big things will fall into place', using the essay's phytoplankton as your starting point. (120–150 words)",
+    "hint": "Greeting → phytoplankton and the chain → small acts at school and home → close with the saying.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nGood morning, everyone.\n\nIn the icy seas around Antarctica live <u>phytoplankton</u>, single-celled plants we cannot even see. Yet they feed krill, fish, seals, whales and birds, and they take in carbon. If the ozone layer thins further, they suffer, and so does <u>the whole food chain</u>. Tishani Doshi calls this a parable.\n\nThe lesson fits our lives. A tap left dripping wastes litres a day; a fan left running adds up on the bill and in the air. A ten-minute daily revision beats a night of panic before the exam. Small things decide big results.\n\nSo let us switch off what we do not use, carry a bottle, and keep our promises in small matters. <mark>Take care of the small things, and the big things will fall into place.</mark>\n\nThank you.\n\n:::tip Your answer must contain\n- greeting and close\n- phytoplankton and the chain\n- two or three everyday applications\n- the saying as the conclusion\n:::\n\n**Marks are lost for:** a speech with no greeting or close, or one that never mentions phytoplankton.",
+    "scheme": [
+      {
+        "step": "Format: greeting and close",
+        "marks": 1
+      },
+      {
+        "step": "Phytoplankton and the food chain",
+        "marks": 1.5
+      },
+      {
+        "step": "Everyday applications",
+        "marks": 1.5
+      },
+      {
+        "step": "Expression and length",
+        "marks": 1
+      }
+    ],
+    "source_note": "Question-bank run 2026-12-17 (own task; ideas from the NCERT chapter and its Reading with Insight questions, never copied)"
   }
 ]

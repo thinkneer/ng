@@ -19,21 +19,30 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The ship:** Akademik Shokalskiy, a Russian research vessel.
 - **Starting point:** Madras, 13.09 degrees north of the Equator.
 - **The journey:** over 100 hours, nine time zones, six checkpoints, three bodies of water.
-- **First impression:** expansive white landscape, uninterrupted blue horizon; relief and wonder.
+- **Doshi's first feelings:** relief, then wonder that India and Antarctica were once joined.
 - **Gondwana supercontinent:** southern, about 650 million years ago; India and Antarctica were part of it.
-- **Gondwana's fate:** flourished 500 million years; dinosaurs died; landmass broke into today's continents.
-- **Why Antarctica matters:** pristine; ice-cores hold half a million years of carbon records; shows drift, evolution, extinction.
+- **Gondwana's fate:** thrived 500 million years; split around the dinosaurs' end.
+- **How the Himalayas rose:** India pushed north and jammed against Asia.
+- **Drake Passage opening:** South America drifted to North America; a cold current circles Antarctica.
+- **Antarctica's ice share:** about 90 per cent of the Earth's ice.
+- **Giant ping-pong ball:** all white, no human markers; perspective and time are lost.
+- **Austral summer light:** 24 hours of daylight; silence broken by avalanches and calving.
+- **Why Antarctica matters:** never inhabited, so pristine; ice-cores hold half-million-year-old carbon records.
 - **Human time:** about 12,000 years of civilisation — a blink in geological time.
-- **Human impact:** fossil fuels, carbon-dioxide blanket, global warming, fight over resources.
+- **Human impact:** villages to megacities, resources, fossil fuels, a carbon-dioxide blanket.
 - **Questions for the future:** will the West Antarctic ice sheet melt? will the Gulf Stream be disrupted?
-- **Students on Ice:** programme by Canadian Geoff Green taking high-school students to the poles.
-- **Why students:** future policy-makers; ready to absorb, learn and act; seeing beats reading.
+- **Students on Ice:** headed by Canadian Geoff Green; takes high-school students; six years old.
+- **Why not celebrities:** rich visitors could give back only in a limited way.
+- **Why students:** future policy-makers, ready to absorb, learn and act.
 - **Phytoplankton, sea grasses:** single-celled plants; photosynthesis; base of the marine food chain; absorb carbon.
-- **Threat to phytoplankton:** ozone depletion lets in UV light that harms them.
+- **Threat to phytoplankton:** further ozone depletion; marine animals, birds and the carbon cycle suffer.
 - **The lesson:** care for small things and big things will follow.
-- **The walk:** 52 people cross a metre-thick ice pack over 180 metres of sea.
-- **Author's feeling:** beauty of balance; wonder whether Antarctica will one day be warm.
-- **Main themes:** geological vs human time, climate change, interdependence, education, humility.
+- **Where they walked:** 65.55° S, ship stuck in ice near Tadpole Island.
+- **The walk:** 52 people on a metre-thick ice pack over 180 metres of sea.
+- **The seals simile:** Crabeater seals like stray dogs under a banyan tree.
+- **The ending's contrast:** a million years reshape continents; one day can change a person.
+- **Hope at the end:** teenagers with the idealism to save the world.
+- **Main themes:** geological vs human time, climate change, interdependence, education, humility and hope.
 
 ## Key formulas
 
@@ -56,7 +65,7 @@ Geoff Green, Canadian · tired of celebrities who give nothing back · takes hig
 ## Answer skeletons
 
 :::skeleton 2-mark (40–50 words)
-1. Direct answer with the fact/number — 1<br>
+1. Direct answer with the fact or number — 1<br>
 2. Explanation or significance — 1
 :::
 
@@ -73,10 +82,14 @@ Geoff Green, Canadian · tired of celebrities who give nothing back · takes hig
 - The journey from Madras took over 100 hours.
 - Gondwana existed about 650 million years ago.
 - Human civilisation is about 12,000 years old.
-- Geoff Green founded Students on Ice.
+- Geoff Green heads Students on Ice.
 - Phytoplankton are called the grasses of the sea.
 - Ozone depletion threatens phytoplankton.
 - The ice pack walked on was about a metre thick.
+- The walk took place at 65.55° S, short of the Antarctic Circle.
+- The Drake Passage opened when South America drifted north.
+- 'A chilling prospect' is a pun.
+- Students on Ice had run for six years.
 - Below the ice were 180 metres of sea water.
 - Crabeater seals were seen on the ice floes.
 
@@ -87,11 +100,15 @@ Geoff Green, Canadian · tired of celebrities who give nothing back · takes hig
 :::
 
 :::tip Why students, not celebrities
-Celebrities could give nothing back; students are future policy-makers who will act.
+Rich visitors gave back only in a limited way; students are future policy-makers who will act.
 :::
 
 :::tip Ozone, not warming, for phytoplankton
-The direct threat to phytoplankton is ozone depletion letting in UV light.
+The text names further ozone depletion as the threat to phytoplankton.
+:::
+
+:::tip No wars in the list
+The text lists villages, towns, cities and megacities; do not add wars or famines it never mentions.
 :::
 
 :::tip Name the ship
