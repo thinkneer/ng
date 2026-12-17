@@ -14,3 +14,11 @@ _Paper: date not yet in the 2027 date sheet file (recheck cbse.gov.in and add it
 ## Next
 - `about-kaleidoscope` book-name page (should come before the first text; skipped for the urgent chapter).
 - Stories 2–3, then poems, non-fiction, Chandalika, the two novels; then Reading and Grammar/Writing chapters for Sections A–B.
+
+## Scene pictures pilot (17 Dec 2026, Niyaz's request; story-01 only until he approves)
+- Read: three public-domain pictures as `<figure class="fig scene">` after the paragraph they show (files in `story-01/art/`):
+  - `havana-malecon-storm.jpg`: *Habana: temporal frente al Malecón*, postcard c.1920, Carlos Jordi (publisher), printed in the USA; PD-Cuba and published before 1931. https://commons.wikimedia.org/wiki/File:Habana_-_Temporal_Malecon.jpg
+  - `vienna-graben.jpg`: *The Graben, Vienna*, photochrom 1890–1900, Detroit Publishing Co., Library of Congress; PD-1923. https://commons.wikimedia.org/wiki/File:The_Graben,_Vienna,_Austro-Hungary-LCCN2002708406.jpg
+  - `goya-sleep-of-reason.jpg`: Goya, *Capricho 43*, etching 1799, Cleveland Museum of Art; CC0. https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Caprichos-_The_Sleep_of_Reason_Produces_Monsters_-_1922.638_-_Cleveland_Museum_of_Art.jpg
+- Cards: seven event/compare cards redrawn as storybook silhouette scenes (our own SVG): havana-wave, serpent-ring, caramel, dreamed-away, neruda-vs-frieda-card, double-dream, she-dreamed.
+- Next: roll out to other literature chapters only after Niyaz approves.
