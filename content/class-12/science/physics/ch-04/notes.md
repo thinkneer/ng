@@ -1,6 +1,6 @@
 # Ch 4 · Moving Charges and Magnetism
 
-In 1820 Oersted noticed that a compass needle swung when a nearby wire carried current. That one observation joined electricity and magnetism: moving charges create magnetic fields, and magnetic fields push on moving charges. This chapter covers both directions. First, the force a magnetic field exerts on a moving charge and on a wire. Then, the field a current produces (Biot–Savart and Ampère). Finally, the torque on a current loop, which is how a galvanometer works.
+In 1820 Oersted noticed that a compass needle swung when a nearby wire carried current. That one observation joined electricity and magnetism: moving charges create [[magnetic fields|magnetic-field]], and magnetic fields push on moving charges. This chapter covers both directions. First, the force a magnetic field exerts on a moving charge and on a wire. Then, the field a current produces (Biot–Savart and Ampère). Finally, the torque on a current loop, which is how a galvanometer works.
 
 :::tip You need from earlier
 - **Cross product** (Class 11, System of Particles and Rotational Motion): $|\vec A\times\vec B|=AB\sin\theta$, right-hand rule.
@@ -21,11 +21,11 @@ Zero when $\vec v$ is parallel or antiparallel to $\vec B$; maximum $qvB$ when p
 Unit of $B$: tesla, 1 T = 1 N A⁻¹ m⁻¹ (1 gauss = $10^{-4}$ T)
 :::
 
-With an electric field present too, the total is the **Lorentz force**, $\vec F=q(\vec E+\vec v\times\vec B)$.
+With an electric field present too, the total is the **[[Lorentz force|lorentz-force]]**, $\vec F=q(\vec E+\vec v\times\vec B)$.
 
-Because the magnetic force is always perpendicular to the velocity, **it does no work**: it can change the direction of motion but never the speed or kinetic energy.
+Because the magnetic force is always perpendicular to the velocity, **it does no work**: it can change the direction of motion but never the speed or [[kinetic energy|kinetic-energy]].
 
-The direction comes from the cross product: point the fingers of your right hand along $\vec v$, curl them towards $\vec B$, and your thumb gives $\vec F$ for a positive charge. For an electron, reverse it.
+The unit of field is the [[tesla]]. The direction comes from the cross product: point the fingers of your right hand along $\vec v$, curl them towards $\vec B$, and your thumb gives $\vec F$ for a positive charge. For an electron, reverse it.
 
 ```ng-mnemonic
 id: fleming-left-hand
@@ -36,11 +36,26 @@ meaning: For an electron, the force is the other way.
 prompt: Which rule gives the force on a current in a magnetic field, and what does each finger show?
 ```
 
+```ng-numerical
+id: force-on-proton
+title: Force on a proton crossing a field at an angle
+question: A proton moves at {{v}} × 10⁶ m/s at {{th}}° to a uniform field of {{B}} T. Find the magnetic force on it, in units of 10⁻¹⁴ N.
+var: v | 1 | 5 | 1
+var: th | 30 | 90 | 30
+var: B | 0.1 | 1 | 0.1
+answer: 1.6e-19*v*1e6*B*sin(th*pi/180)*1e14
+unit: × 10⁻¹⁴ N
+dp: 2
+tol: 2
+step: $F=qvB\sin\theta=1.6\times10^{-19}\times{{v}}\times10^6\times{{B}}\times\sin{{th}}^\circ$
+step: $F=$ **{{1.6e-19*v*1e6*B*sin(th*pi/180)*1e14:2}} × 10⁻¹⁴ N**; $\theta$ is the angle between $\vec v$ and $\vec B$, not the angle to the page
+```
+
 **In one breath:** A magnetic field pushes a moving charge with $q\vec v\times\vec B$, perpendicular to both; it never changes the speed, only the direction.
 
 ## Motion of a charge in a uniform magnetic field
 
-If a charge enters a uniform field with $\vec v\perp\vec B$, the force $qvB$ always points at right angles to its motion, exactly like the string on a whirled stone. The charge moves in a circle, with the magnetic force supplying the centripetal force.
+If a charge enters a uniform field with $\vec v\perp\vec B$, the force $qvB$ always points at right angles to its motion, exactly like the string on a whirled stone. The charge moves in a circle, with the magnetic force supplying the [[centripetal force|centripetal-force]].
 
 ```ng-figure
 id: ch04-circle
@@ -62,9 +77,9 @@ $r=\dfrac{mv}{qB}=\dfrac{p}{qB}=\dfrac{\sqrt{2mK}}{qB}$
 Period $T=\dfrac{2\pi m}{qB}$, frequency $\nu=\dfrac{qB}{2\pi m}$ (independent of speed and radius)
 :::
 
-If the velocity has a component along $\vec B$ as well, that component is unaffected, and the charge moves in a **helix** around the field lines.
+If the velocity has a component along $\vec B$ as well, that component is unaffected, and the charge moves in a **[[helix]]** around the field lines.
 
-When an electric field and a magnetic field are crossed (perpendicular to each other and to $\vec v$), the electric and magnetic forces can be opposite. They cancel when $qE=qvB$, so only particles with speed $v=E/B$ go through undeflected. This **velocity selector** picks out one speed from a beam.
+When an electric field and a magnetic field are crossed (perpendicular to each other and to $\vec v$), the electric and magnetic forces can be opposite. They cancel when $qE=qvB$, so only particles with speed $v=E/B$ go through undeflected. This **[[velocity selector|velocity-selector]]** picks out one speed from a beam.
 
 :::skeleton Worked example: radius of the path
 *A proton ($m=1.67\times10^{-27}$ kg) moves at $2\times10^6$ m s⁻¹ perpendicular to a field of 0.5 T. Find the radius of its path.*
@@ -77,6 +92,8 @@ $=\dfrac{1.67\times10^{-27}\times2\times10^6}{1.6\times10^{-19}\times0.5}=$ **$4
 :::tip The period does not depend on speed
 A faster particle moves in a bigger circle, but it takes exactly the same time per turn. Questions that double $v$ and ask about $T$ expect "unchanged".
 :::
+
+<aside class="side-note"><b>Side note:</b> Many large hospitals run a small cyclotron of their own to make fluorine-18, a radioactive isotope with a half-life of about 110 minutes, used in PET scans. The trick that makes a cyclotron work is the one in the tip above: the turning frequency $qB/2\pi m$ does not depend on speed, so a fixed-frequency voltage keeps pushing the ions in step.</aside>
 
 ```ng-video
 id: watch-cyclotron-energies
@@ -104,19 +121,35 @@ step: $r=$ **{{1.67e-27*v*1e6/(1.6e-19*B)*100:2}} cm**; the period $2\pi m/qB$ w
 
 ## Force on a current-carrying conductor
 
-A current in a wire is a stream of drifting charges, so a wire in a magnetic field feels the sum of the forces on them. For a straight wire of length $l$ carrying current $I$:
+A current in a wire is a stream of [[drifting|drift-velocity]] charges, so a wire in a magnetic field feels the sum of the forces on them. For a straight wire of length $l$ carrying current $I$:
 
 :::formula Force on a current-carrying wire
 $\vec F=I\,\vec l\times\vec B$, magnitude $F=IlB\sin\theta$ ($\vec l$ along the current)
 :::
 
-Use Fleming's left-hand rule or the cross product for the direction. A wire along the field feels no force.
+Use [[Fleming's left-hand rule|flemings-left-hand-rule]] or the cross product for the direction. A wire along the field feels no force.
+
+```ng-numerical
+id: force-on-wire
+title: Force on a straight wire in a field
+question: A straight wire {{l}} cm long carries {{I}} A at {{th}}° to a uniform field of {{B}} T. Find the force on it.
+var: l | 10 | 50 | 10
+var: I | 1 | 10 | 1
+var: th | 30 | 90 | 30
+var: B | 0.1 | 0.5 | 0.1
+answer: I*l/100*B*sin(th*pi/180)
+unit: N
+dp: 3
+tol: 2
+step: $F=IlB\sin\theta={{I}}\times{{l/100}}\times{{B}}\times\sin{{th}}^\circ$ (length in metres)
+step: $F=$ **{{I*l/100*B*sin(th*pi/180):3}} N**, perpendicular to both the wire and $\vec B$
+```
 
 **In one breath:** A wire carrying current $I$ in a field feels $I\vec l\times\vec B$, the total of the forces on its drifting charges.
 
 ## The Biot–Savart law
 
-Now the other direction: how does a current make a field? Biot and Savart found that a small element $d\vec l$ of a wire carrying current $I$ produces at a point a distance $r$ away a field proportional to $I\,dl$, to $\sin\theta$ (the angle between $d\vec l$ and the line to the point), and to $1/r^2$.
+Now the other direction: how does a current make a field? The **[[Biot–Savart law|biot-savart-law]]** answers it. Biot and Savart found that a small element $d\vec l$ of a wire carrying current $I$ produces at a point a distance $r$ away a field proportional to $I\,dl$, to $\sin\theta$ (the angle between $d\vec l$ and the line to the point), and to $1/r^2$.
 
 :::formula Biot–Savart law
 $d\vec B=\dfrac{\mu_0}{4\pi}\dfrac{I\,d\vec l\times\hat r}{r^2}$, magnitude $dB=\dfrac{\mu_0}{4\pi}\dfrac{I\,dl\sin\theta}{r^2}$
@@ -124,7 +157,19 @@ $d\vec B=\dfrac{\mu_0}{4\pi}\dfrac{I\,d\vec l\times\hat r}{r^2}$, magnitude $dB=
 $\mu_0=4\pi\times10^{-7}$ T m A⁻¹ (permeability of free space)
 :::
 
-Compare it with Coulomb's law: both fall as $1/r^2$. But the source here is a current element, a vector, and the field is perpendicular to both $d\vec l$ and $\hat r$. There is no field along the line of the element itself ($\theta=0$).
+The constant $\mu_0$ is the [[permeability]] of free space. Compare it with [[Coulomb's law|coulombs-law]]: both fall as $1/r^2$. But the source here is a current element, a vector, and the field is perpendicular to both $d\vec l$ and $\hat r$. There is no field along the line of the element itself ($\theta=0$).
+
+<aside class="side-note"><b>Side note:</b> Every current makes a field, including the ion currents that spread through the heart muscle with each beat. At the chest their field is only tens of picotesla, about a millionth of the Earth's field, yet very sensitive detectors can map it (magnetocardiography) without touching the skin.</aside>
+
+```ng-fill
+id: biot-savart-changes
+title: What happens to dB?
+cols: Change | Effect on $dB$
+row: Point on the line of $d\vec l$ ($\theta=0$) | [[zero]]
+row: Point at right angles ($\theta=90^\circ$) | [[largest]]
+row: Distance $r$ doubled | [[one quarter]]
+row: Current reversed | [[same size, reversed]]
+```
 
 **In one breath:** Each current element gives $dB=\frac{\mu_0}{4\pi}\frac{I\,dl\sin\theta}{r^2}$, perpendicular to $d\vec l$ and $\hat r$; add up all the elements to get the field.
 
@@ -136,7 +181,7 @@ Take a circular loop of radius $R$ carrying current $I$, and a point P on its ax
 id: ch04-loop
 title: Field on the axis of a loop
 svg:
-<svg viewBox="0 0 400 176" role="img" aria-label="Field on the axis of a circular current loop" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse class="u" cx="80" cy="110" rx="16" ry="62" fill="none"/><path class="uf" d="M78,48L83.5,45.6L83.5,50.4Z" stroke="none"/><path d="M80,110L380,110" stroke-dasharray="4 3"/><circle cx="80" cy="110" r="2.2" fill="currentColor"/><path d="M80,48L230,110" stroke-dasharray="4 3"/><path d="M80,110L80,48" stroke-width="1"/><circle cx="230" cy="110" r="2.2" fill="currentColor"/><path d="M80,140L230,140"/><path d="M230,140L226.3,141.6L226.3,138.4Z" fill="currentColor" stroke="none"/><path d="M80,140L83.7,138.4L83.7,141.6Z" fill="currentColor" stroke="none"/><path d="M230,110L256.7,45.3" stroke="#E0B400" stroke-width="2"/><path d="M256.7,45.3L256.9,51.3L252.4,49.4Z" fill="#E0B400" stroke="none"/><path class="u" d="M230,110L256.7,110" stroke-width="2.4"/><path class="uf" d="M256.7,110L251.3,112.4L251.3,107.6Z" stroke="none"/><path d="M256.7,45.3L256.7,110" stroke-width="1" stroke-dasharray="4 3"/><path d="M230,110L230,45.3" stroke-width="1" stroke-dasharray="4 3"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="72" y="42" text-anchor="end" font-style="italic">I</text><text x="74" y="126" text-anchor="end">O</text><text x="150" y="66" font-style="italic">r</text><text x="86" y="80" text-anchor="start" font-style="italic">R</text><text x="230" y="128">P</text><text x="155" y="154" font-style="italic">x</text><text x="262.7" y="45.3" text-anchor="start">dB</text><text x="226" y="49.3" text-anchor="end" font-size="11">cancels round the loop</text><text class="uf" x="262.7" y="104" text-anchor="start" font-size="11">adds</text></g></svg>
+<svg viewBox="0 0 400 176" role="img" aria-label="Field on the axis of a circular current loop" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse class="u" cx="80" cy="110" rx="16" ry="62" fill="none"/><path class="uf" d="M78,48L83.5,45.6L83.5,50.4Z" stroke="none"/><path d="M80,110L380,110" stroke-dasharray="4 3"/><circle cx="80" cy="110" r="2.2" fill="currentColor"/><path d="M80,48L230,110" stroke-dasharray="4 3"/><path d="M80,110L80,48" stroke-width="1"/><circle cx="230" cy="110" r="2.2" fill="currentColor"/><path d="M80,140L230,140"/><path d="M230,140L226.3,141.6L226.3,138.4Z" fill="currentColor" stroke="none"/><path d="M80,140L83.7,138.4L83.7,141.6Z" fill="currentColor" stroke="none"/><path d="M230,110L256.7,45.3" stroke="#E0B400" stroke-width="2"/><path d="M256.7,45.3L256.9,51.3L252.4,49.4Z" fill="#E0B400" stroke="none"/><path class="u" d="M230,110L256.7,110" stroke-width="2.4"/><path class="uf" d="M256.7,110L251.3,112.4L251.3,107.6Z" stroke="none"/><path d="M256.7,45.3L256.7,110" stroke-width="1" stroke-dasharray="4 3"/><path d="M230,110L230,45.3" stroke-width="1" stroke-dasharray="4 3"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="72" y="42" text-anchor="end" font-style="italic">I</text><text x="74" y="126" text-anchor="end">O</text><text x="150" y="66" font-style="italic">r</text><text x="86" y="80" text-anchor="start" font-style="italic">R</text><text x="230" y="128">P</text><text x="155" y="154" font-style="italic">x</text><text x="262.7" y="45.3" text-anchor="start">dB</text><text x="222" y="49.3" text-anchor="end" font-size="13">cancels</text><text class="uf" x="262.7" y="102" text-anchor="start" font-size="13">adds</text></g></svg>
 caption: Each element dl gives a dB perpendicular to the line joining it to P. Round the loop the components perpendicular to the axis cancel; the axial components add.
 part: 80, 48 | Current element dl | Perpendicular to the line joining it to P.
 part: 80, 110 | Centre O | B = μ₀I/2R here, the largest value.
@@ -155,7 +200,7 @@ On the axis: $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$ (for $N$ turns multiply by 
 At the centre ($x=0$): $B=\dfrac{\mu_0NI}{2R}$
 :::
 
-The direction along the axis follows the **right-hand thumb rule**: curl your fingers with the current, and your thumb points along $\vec B$. Seen from one side, an anticlockwise current makes that face a north pole.
+The direction along the axis follows the **[[right-hand thumb rule|right-hand-thumb-rule]]**: curl your fingers with the current, and your thumb points along $\vec B$. Seen from one side, an anticlockwise current makes that face a north pole.
 
 :::skeleton Answer skeleton: field on the axis of a loop (3 marks)
 Diagram: loop of radius $R$, element $d\vec l$, point P at distance $x$, $r=\sqrt{R^2+x^2}$ [½]
@@ -197,11 +242,34 @@ svg: ref: notes#ch04-loop
 time: 3
 ```
 
+```ng-video
+id: watch-loop-axis
+title: Magnetic field on the axis of a circular loop | Moving charges & magnetism | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=5r-rxd3T2L4
+channel: Khan Academy India - English
+note: Then close the notes and derive $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$ on paper, with the figure, and put $x=0$ to get the centre.
+```
+
+```ng-numerical
+id: coil-centre-field
+title: Field at the centre of a flat coil
+question: A flat circular coil of {{N}} turns and radius {{R}} cm carries {{I}} A. Find the field at its centre, in µT.
+var: N | 10 | 100 | 10
+var: R | 5 | 20 | 5
+var: I | 1 | 5 | 1
+answer: 2*pi*1e-7*N*I/(R/100)*1e6
+unit: µT
+dp: 1
+tol: 2
+step: $B=\dfrac{\mu_0NI}{2R}=\dfrac{4\pi\times10^{-7}\times{{N}}\times{{I}} }{2\times{{R/100}} }$ T
+step: $B=$ **{{2*pi*1e-7*N*I/(R/100)*1e6:1}} µT**; $R$ is the radius, not the diameter
+```
+
 **In one breath:** On the axis of a loop the sideways parts cancel and the axial parts add to $\mu_0IR^2/2(R^2+x^2)^{3/2}$, which is $\mu_0I/2R$ at the centre.
 
 ## Ampère's circuital law and a long straight wire
 
-For symmetric currents there is a shortcut, like Gauss's law for charges. Take any closed loop (an "Amperian loop") and add up $\vec B\cdot d\vec l$ all the way round.
+For symmetric currents there is a shortcut, [[Ampère's circuital law|amperes-circuital-law]], like Gauss's law for charges. Take any closed loop (an "Amperian loop") and add up $\vec B\cdot d\vec l$ all the way round.
 
 :::formula Ampère's circuital law
 $\displaystyle\oint\vec B\cdot d\vec l=\mu_0I_\text{enclosed}$
@@ -225,7 +293,7 @@ part: 290, 95 | Force between the wires | μ₀I₁I₂/2πd per metre; like cur
 $B=\dfrac{\mu_0I}{2\pi r}$, in circles round the wire (right-hand thumb rule)
 :::
 
-A long **solenoid** (a closely wound coil much longer than its radius) has a strong, uniform field inside along its axis, and almost no field outside. Ampère's law gives $B=\mu_0nI$ inside, where $n$ is the number of turns per unit length. At the board you only need this result and the qualitative picture: the solenoid's field pattern looks like that of a bar magnet.
+A long **[[solenoid]]** (a closely wound coil much longer than its radius) has a strong, uniform field inside along its axis, and almost no field outside. Ampère's law gives $B=\mu_0nI$ inside, where $n$ is the number of turns per unit length. At the board you only need this result and the qualitative picture: the solenoid's field pattern looks like that of a bar magnet.
 
 :::formula Field inside a long solenoid
 $B=\mu_0nI$, $n$ = turns per unit length (uniform, along the axis); about half this at the ends
@@ -249,6 +317,21 @@ channel: Khan Academy India - English
 note: Then use a circular Amperian loop to derive $B=\mu_0 I/2\pi r$ for a long straight wire, with the loop drawn.
 ```
 
+<aside class="side-note"><b>Side note:</b> The main magnet of an MRI scanner is a large superconducting solenoid with 1.5 T or 3 T inside the bore, tens of thousands of times the Earth's field of about 50 µT. From $B=\mu_0nI$, 3 T needs $nI\approx2.4\times10^6$ ampere-turns per metre, a current that only superconducting wire can carry for years without heating. A steel object near the bore is pulled in hard, so every patient is checked for metal before a scan.</aside>
+
+```ng-numerical
+id: wire-equals-earth
+title: When does a wire beat the Earth's field?
+question: A long straight wire carries {{I}} A. At what distance is its field equal to the Earth's field of 50 µT, so that a compass there is badly disturbed?
+var: I | 5 | 50 | 5
+answer: 2e-7*I/50e-6*100
+unit: cm
+dp: 1
+tol: 2
+step: $B=\dfrac{\mu_0I}{2\pi r}\Rightarrow r=\dfrac{\mu_0I}{2\pi B}=\dfrac{2\times10^{-7}\times{{I}} }{50\times10^{-6}}$ m
+step: $r=$ **{{2e-7*I/50e-6*100:1}} cm**; closer than this the wire's field wins
+```
+
 **In one breath:** Ampère's law $\oint\vec B\cdot d\vec l=\mu_0I$ gives $\mu_0I/2\pi r$ round a long wire; a long solenoid has a uniform $\mu_0nI$ inside.
 
 ## Force between two parallel currents and the ampere
@@ -261,7 +344,7 @@ $\dfrac{F}{L}=\dfrac{\mu_0I_1I_2}{2\pi d}$ (newtons per metre)
 Currents in the same direction attract; in opposite directions they repel.
 :::
 
-This defines the ampere: one ampere is the current which, flowing in two infinitely long, straight, parallel wires of negligible cross-section one metre apart in vacuum, produces between them a force of $2\times10^{-7}$ N per metre of length.
+This defines the [[ampere]]: one ampere is the current which, flowing in two infinitely long, straight, parallel wires of negligible cross-section one metre apart in vacuum, produces between them a force of $2\times10^{-7}$ N per metre of length.
 
 :::tip Like currents attract
 For charges, like repels. For currents, like (parallel) currents **attract**. Students mix the two up under exam pressure.
@@ -293,9 +376,9 @@ prompt: Do two parallel wires carrying current in the same direction attract or 
 
 ## Torque on a current loop: the magnetic dipole
 
-Put a rectangular loop (sides $a$ and $b$, $N$ turns) carrying current $I$ in a uniform field $\vec B$. The forces on opposite sides are equal and opposite, so the **net force is zero**. But the two sides perpendicular to the field get forces along different lines, forming a couple. With $\theta$ the angle between the field and the normal to the loop, the torque is $\tau=NIAB\sin\theta$.
+Put a rectangular loop (sides $a$ and $b$, $N$ turns) carrying current $I$ in a uniform field $\vec B$. The forces on opposite sides are equal and opposite, so the **net force is zero**. But the two sides perpendicular to the field get forces along different lines, forming a [[couple]]. With $\theta$ the angle between the field and the normal to the loop, the torque is $\tau=NIAB\sin\theta$.
 
-This looks exactly like the electric dipole: define the loop's **magnetic dipole moment**, and the torque takes the same form $\vec m\times\vec B$.
+This looks exactly like the electric dipole: define the loop's **[[magnetic dipole moment|magnetic-dipole-moment]]**, and the [[torque]] takes the same form $\vec m\times\vec B$.
 
 :::formula Magnetic moment and torque of a loop
 $\vec m=NI\vec A$ (direction by the right-hand thumb rule; unit A m²)
@@ -303,13 +386,31 @@ $\vec m=NI\vec A$ (direction by the right-hand thumb rule; unit A m²)
 $\vec\tau=\vec m\times\vec B$, $\tau=NIAB\sin\theta$; potential energy $U=-\vec m\cdot\vec B$
 :::
 
-An electron going round a nucleus is a tiny current loop too. Its current is $e/T=ev/2\pi r$ and its area $\pi r^2$, so its magnetic moment is $\mu_l=evr/2$. Writing the angular momentum as $l=m_evr$ gives $\mu_l=\frac{e}{2m_e}l$. With Bohr's $l=nh/2\pi$, the smallest value ($n=1$) is the **Bohr magneton**, $\mu_B=\frac{eh}{4\pi m_e}=9.27\times10^{-24}$ A m².
+An electron going round a nucleus is a tiny current loop too. Its current is $e/T=ev/2\pi r$ and its area $\pi r^2$, so its magnetic moment is $\mu_l=evr/2$. Writing the [[angular momentum|angular-momentum]] as $l=m_evr$ gives $\mu_l=\frac{e}{2m_e}l$. With Bohr's $l=nh/2\pi$, the smallest value ($n=1$) is the **[[Bohr magneton|bohr-magneton]]**, $\mu_B=\frac{eh}{4\pi m_e}=9.27\times10^{-24}$ A m².
+
+```ng-numerical
+id: torque-on-coil
+title: Torque on a square coil
+question: A square coil of side {{a}} cm and {{N}} turns carries {{I}} A in a uniform field of {{B}} T. The normal to the coil makes {{th}}° with the field. Find the torque.
+var: a | 2 | 6 | 1
+var: N | 50 | 200 | 50
+var: I | 0.1 | 1 | 0.1
+var: B | 0.1 | 0.5 | 0.1
+var: th | 30 | 90 | 30
+let: A = (a/100)^2
+answer: N*I*A*B*sin(th*pi/180)
+unit: N m
+tol: 2
+step: $A=({{a/100}})^2={{A}}$ m²
+step: $\tau=NIAB\sin\theta={{N}}\times{{I}}\times{{A}}\times{{B}}\times\sin{{th}}^\circ$
+step: $\tau=$ **{{N*I*A*B*sin(th*pi/180)}} N m**; $\theta$ is measured from the normal, so a coil whose plane lies along $\vec B$ has $\theta=90^\circ$ and the largest torque
+```
 
 **In one breath:** In a uniform field a current loop feels no net force but a torque $\vec m\times\vec B$ with $m=NIA$, the magnetic twin of the electric dipole; an orbiting electron has $\mu=evr/2$.
 
 ## The moving coil galvanometer
 
-A galvanometer detects and measures small currents using that torque. A rectangular coil of $N$ turns, on a soft-iron core, can turn between concave pole pieces of a magnet. A spring (or suspension fibre) provides a restoring torque $k\phi$ when the coil turns through angle $\phi$.
+A [[galvanometer]] detects and measures small currents using that torque. A rectangular coil of $N$ turns, on a soft-iron core, can turn between concave pole pieces of a magnet. A spring (or suspension fibre) provides a restoring torque $k\phi$ when the coil turns through angle $\phi$.
 
 ```ng-figure
 id: ch04-mcg
@@ -323,7 +424,7 @@ part: 170, 100 | Soft-iron core | Makes the field radial and stronger.
 part: 122, 100 | Coil side | Deflecting torque NIAB, balanced by kφ.
 ```
 
-The concave poles and the iron core make the field **radial**: whichever way the coil turns, its plane stays along the field lines, so $\sin\theta=1$ and the deflecting torque is simply $NIAB$. The soft-iron core also makes the field stronger. In equilibrium the deflecting torque equals the restoring torque.
+The concave poles and the iron core make the field **radial**: whichever way the coil turns, its plane stays along the field lines, so $\sin\theta=1$ and the deflecting torque is simply $NIAB$. The [[soft-iron|soft-iron]] core also makes the field stronger. In equilibrium the deflecting torque equals the restoring torque.
 
 :::formula Galvanometer
 $NIAB=k\phi\Rightarrow\phi=\dfrac{NAB}{k}I$ (deflection proportional to current)
@@ -333,7 +434,7 @@ Current sensitivity $\dfrac{\phi}{I}=\dfrac{NAB}{k}$;   voltage sensitivity $\df
 
 Doubling the number of turns doubles the current sensitivity, but it also doubles the coil's resistance, so the voltage sensitivity stays the same.
 
-A galvanometer is converted into an **ammeter** by connecting a small resistance (shunt) in parallel, so most of the current bypasses the coil. It becomes a **voltmeter** with a large resistance in series, so it draws very little current.
+A galvanometer is converted into an **[[ammeter]]** by connecting a small resistance ([[shunt]]) in parallel, so most of the current bypasses the coil. It becomes a **[[voltmeter]]** with a large resistance in series, so it draws very little current.
 
 :::formula Conversion to ammeter and voltmeter
 Ammeter (range $I$): shunt $S=\dfrac{I_gG}{I-I_g}$ in parallel

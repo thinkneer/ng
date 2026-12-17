@@ -255,6 +255,72 @@
    ]
   },
   {
+   "id": "ammeter",
+   "word": "ammeter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AM-ee-ter",
+   "short": "an instrument that measures current; joined in series",
+   "senses": [
+    {
+     "meaning": "A meter of very low resistance, joined in series in a circuit, that measures current; it is a galvanometer with a shunt in parallel.",
+     "example": "An ideal ammeter has zero resistance, so it does not change the current it measures.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "shunt",
+    "voltmeter",
+    "galvanometer"
+   ]
+  },
+  {
+   "id": "ampere",
+   "word": "ampere",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AM-pair",
+   "short": "the SI unit of electric current (A)",
+   "senses": [
+    {
+     "meaning": "The SI unit of current. Once defined by the force between two parallel wires 1 m apart (2 × 10⁻⁷ N per metre); since 2019 it is fixed by the exact value of the electron's charge.",
+     "example": "A phone charger gives about 2 amperes.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electric-current"
+   ]
+  },
+  {
+   "id": "amperes-circuital-law",
+   "word": "Ampère's circuital law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AM-pairz SUR-kew-i-tul LAW",
+   "short": "the line integral of B round a closed loop is μ₀ times the current through it",
+   "senses": [
+    {
+     "meaning": "Going round any closed loop, the sum of B·dl equals μ₀ times the net current passing through the loop; it gives fields quickly when the current is symmetric.",
+     "example": "Ampère's circuital law gives μ₀I/2πr round a long straight wire.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "biot-savart-law",
+    "solenoid"
+   ]
+  },
+  {
    "id": "anaesthetic",
    "word": "anaesthetic",
    "kind": "term",
@@ -1648,6 +1714,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "For a particle moving in a circle, l = mvr; an orbiting electron's magnetic moment is e/2m times its angular momentum.",
+     "example": "Bohr took the angular momentum of an electron to be nh/2π.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],

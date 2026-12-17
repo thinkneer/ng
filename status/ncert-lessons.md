@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, Priority 2 physics ch-04 + ch-05: old ch-05 queue count "13 links" was ng-fill cells; real links were 0 in both. Magnetism needs ~33 new entries for a pair of chapters; build them in one script that asserts short ≤ 90, unique ids and existing `related` ids.
+- My edit script used plain Python strings for new blocks: `\times`/`\theta` became TABs and `\vec` a vertical tab. Use r-strings for every replacement, then scan the file for control characters before building.
+- Old schemes still hide lost backslashes (`\x08oxed`, `chi`, `mu_r` in ch-05): scan questions.json for control characters and bare `chi`/`mu` on every pass.
+- Questions repeat notes figures as inline SVG: a label fix in notes must be repeated in questions.json (content-check shows the same WARN twice).
+- Magnetism links to the body cleanly: MRI solenoid via B = μ₀nI, picotesla heart fields, haemoglobin dia/para and fMRI, gadolinium contrast, cyclotron isotopes for PET. One side note per idea.
 - 17 Dec, Priority 2 physics ch-02 + ch-03 (latest-rules pass): the old Class 12 notes had zero real dictionary links (the `[[…]]` hits were ng-fill cells); count links outside blocks and expect to write ~20 new physics entries per pair of chapters. Insert by word, no re-sort, and add a physics sense to Class 9 science entries (potential-energy, power) instead of new ids.
 - A quick check per section is fastest as an ng-numerical on the section's own formula with a trap in the last step (centre of a charged sphere = surface value; stretched wire = n²R); an ng-explain suits a purely qualitative section (equipotentials).
 - Silent health depth fits as one side note per idea: membrane as a capacitor (~1 µF/cm², 70 mV over 5 nm ≈ 10⁷ V/m), defibrillator as ½CV², skin resistance dry vs wet in a shock; one sentence (thermistor in a clinical thermometer) can sit in prose.

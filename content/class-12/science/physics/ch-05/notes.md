@@ -1,6 +1,6 @@
 # Ch 5 · Magnetism and Matter
 
-Chapter 4 showed that currents make magnetic fields. This short chapter turns to magnets themselves and to materials. It explains why a bar magnet behaves exactly like a current-carrying solenoid, how a magnet sits in a field, and why some materials are pulled into a field, some are pushed out, and iron is grabbed strongly. For the board, most of this chapter is **qualitative**: know the ideas, the comparisons and the examples.
+Chapter 4 showed that currents make magnetic fields. This short chapter turns to magnets themselves and to materials. It explains why a bar magnet behaves exactly like a current-carrying [[solenoid]], how a magnet sits in a field, and why some materials are pulled into a field, some are pushed out, and iron is grabbed strongly. For the board, most of this chapter is **qualitative**: know the ideas, the comparisons and the examples.
 
 :::tip You need from earlier
 - **Magnetic field of a loop and a solenoid** (Ch 4).
@@ -27,7 +27,7 @@ part: 160, 95 | South pole | Outside lines enter here.
 part: 190, 64 | Closed field line | Continues inside from S to N: no monopoles.
 ```
 
-Electric field lines start on positive charges and end on negative ones. Magnetic field lines never start or end, because there are no isolated magnetic poles (no "magnetic monopoles"). Break a bar magnet in half and you get two smaller magnets, each with its own north and south pole. This fact is written as Gauss's law for magnetism: the net magnetic flux through any closed surface is zero.
+[[Electric field|electric-field]] lines start on positive charges and end on negative ones. Magnetic field lines never start or end, because there are no isolated magnetic poles (no "[[magnetic monopoles|magnetic-monopole]]"). Break a bar magnet in half and you get two smaller magnets, each with its own north and south pole. This fact is written as Gauss's law for magnetism: the net [[magnetic flux|magnetic-flux]] through any closed surface is zero.
 
 :::formula Gauss's law for magnetism
 $\displaystyle\oint\vec B\cdot d\vec S=0$ (as many field lines leave a closed surface as enter it)
@@ -35,15 +35,30 @@ $\displaystyle\oint\vec B\cdot d\vec S=0$ (as many field lines leave a closed su
 
 The poles are named for how a freely hanging magnet settles: its north pole points roughly towards geographic north. Like poles repel and unlike poles attract.
 
+```ng-video
+id: watch-gauss-magnetism
+title: Gauss's law for Magnetism | EMI | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=h7P9DZ4UE_c
+channel: Khan Academy India - English
+note: Then draw a bar magnet, put a closed dotted surface round its N pole and count the lines going out and coming in: write why the net flux is zero.
+```
+
+```ng-explain
+id: explain-broken-magnet
+prompt: A bar magnet is cut into three pieces. In three lines, say how many poles you get and why no piece can be a single north pole.
+lines: 3
+answer: Six poles: each piece is a complete magnet with its own N and S. Magnetism comes from aligned atomic current loops, and every loop has both faces, so field lines stay closed and no isolated pole (monopole) appears; the flux through any closed surface stays zero.
+```
+
 **In one breath:** A bar magnet's field lines are closed loops, N to S outside and S to N inside; there are no monopoles, so the flux through any closed surface is zero.
 
 ## A bar magnet is an equivalent solenoid
 
 Compare the field-line pattern of a bar magnet with that of a current-carrying solenoid of the same size: they are practically identical. Outside, both look like the field of a magnetic dipole; inside, both have a nearly uniform field along the axis.
 
-The reason is that a solenoid is a stack of current loops, each a small magnetic dipole, and a bar magnet is built from countless atomic current loops (electrons orbiting and spinning) lined up together. So a bar magnet has a magnetic dipole moment $\vec m$, pointing from its S pole to its N pole, just like a solenoid with $m=NIA$.
+The reason is that a solenoid is a stack of current loops, each a small magnetic dipole, and a bar magnet is built from countless atomic current loops (electrons orbiting and spinning) lined up together. So a bar magnet has a [[magnetic dipole moment|magnetic-dipole-moment]] $\vec m$, pointing from its S pole to its N pole, just like a solenoid with $m=NIA$.
 
-Far from a short magnet, its field has the same form as the field of an electric dipole, with $\mu_0/4\pi$ in place of $1/4\pi\varepsilon_0$ and $m$ in place of $p$. The board treats this qualitatively, but the forms help you remember the pattern.
+Far from a short magnet, its field has the same form as the field of an [[electric dipole|electric-dipole]], with $\mu_0/4\pi$ in place of $1/4\pi\varepsilon_0$ and $m$ in place of $p$. The board treats this qualitatively, but the forms help you remember the pattern.
 
 :::formula Field of a short bar magnet (for comparison)
 Axial point: $B=\dfrac{\mu_0}{4\pi}\dfrac{2m}{r^3}$ (along $\vec m$) · equatorial point: $B=\dfrac{\mu_0}{4\pi}\dfrac{m}{r^3}$ (opposite to $\vec m$)
@@ -64,7 +79,7 @@ row: Field lines | start and end on charges | [[closed loops]]
 
 ## A magnet in a uniform field
 
-Place a magnet (or any magnetic dipole) in a uniform field. The forces on its two poles are equal and opposite, so there is **no net force**, but they form a couple. The magnet is turned until $\vec m$ points along $\vec B$, exactly as a compass needle swings to line up with the field.
+Place a magnet (or any magnetic dipole) in a uniform field. The forces on its two poles are equal and opposite, so there is **no net force**, but they form a [[couple]]. The magnet is turned until $\vec m$ points along $\vec B$, exactly as a compass needle swings to line up with the field.
 
 :::formula Torque and energy of a magnetic dipole
 $\vec\tau=\vec m\times\vec B$, $\tau=mB\sin\theta$;   $U=-\vec m\cdot\vec B=-mB\cos\theta$
@@ -93,16 +108,16 @@ step: $\tau=$ **{{m*B*sin(th*pi/180)}} N m**
 
 When a material is placed in a magnetising field, its atomic magnetic moments respond, and the material itself becomes magnetised. We need a few quantities to describe this.
 
-- **Magnetisation** $\vec M$: the net magnetic moment per unit volume of the material (unit A m⁻¹).
-- **Magnetic intensity** $\vec H$: the part of the field due to the external currents, $H=B_0/\mu_0$ (unit A m⁻¹). Inside a solenoid, $H=nI$.
+- **[[Magnetisation|magnetisation]]** $\vec M$: the net magnetic moment per unit volume of the material (unit A m⁻¹).
+- **[[Magnetic intensity|magnetic-intensity]]** $\vec H$: the part of the field due to the external currents, $H=B_0/\mu_0$ (unit A m⁻¹). Inside a solenoid, $H=nI$.
 - The total field inside the material comes from both: $\vec B=\mu_0(\vec H+\vec M)$.
 
-For most materials $\vec M$ is proportional to $\vec H$. The constant is the **magnetic susceptibility** $\chi$, a pure number that measures how readily the material is magnetised.
+For most materials $\vec M$ is proportional to $\vec H$. The constant is the **[[magnetic susceptibility|magnetic-susceptibility]]** $\chi$, a pure number that measures how readily the material is magnetised.
 
 :::formula Magnetic susceptibility and permeability
 $\vec M=\chi\vec H$;   $\vec B=\mu_0(1+\chi)\vec H=\mu\vec H$
 
-Relative permeability $\mu_r=\dfrac{\mu}{\mu_0}=1+\chi$
+[[Relative permeability|relative-permeability]] $\mu_r=\dfrac{\mu}{\mu_0}=1+\chi$; $\mu$ is the [[permeability]] of the material
 :::
 
 ```ng-video
@@ -143,21 +158,19 @@ part: 205, 80 | Paramagnetic sample | Draws lines in slightly; χ small and posi
 part: 335, 80 | Ferromagnetic sample | Concentrates lines strongly; χ very large.
 ```
 
-**Diamagnetic** materials have atoms with no net magnetic moment. An external field induces a small moment **opposite** to the field (a consequence of the induced change in the orbital motion of electrons). So $\chi$ is small and negative, $\mu_r$ is slightly less than 1, field lines are pushed out of the sample, and it moves from stronger to weaker parts of a field. Examples: bismuth, copper, lead, silicon, water, nitrogen, sodium chloride. A **superconductor** is a perfect diamagnet: it expels the field completely ($\chi=-1$), the **Meissner effect**.
+**[[Diamagnetic|diamagnetism]]** materials have atoms with no net magnetic moment. An external field induces a small moment **opposite** to the field (a consequence of the induced change in the orbital motion of electrons). So $\chi$ is small and negative, $\mu_r$ is slightly less than 1, field lines are pushed out of the sample, and it moves from stronger to weaker parts of a field. Examples: bismuth, copper, lead, silicon, water, nitrogen, sodium chloride. A **[[superconductor]]** is a perfect diamagnet: it expels the field completely ($\chi=-1$), the **[[Meissner effect|meissner-effect]]**.
 
-**Paramagnetic** materials have atoms with permanent magnetic moments, but thermal agitation keeps them pointing randomly. An external field lines them up a little. So $\chi$ is small and positive, $\mu_r$ slightly more than 1, field lines are drawn in slightly, and the material is weakly attracted towards stronger field. Examples: aluminium, sodium, calcium, oxygen, copper chloride. Heat randomises the moments, so the susceptibility falls as temperature rises: **Curie's law**, $\chi=C\mu_0/T$.
+**[[Paramagnetic|paramagnetism]]** materials have atoms with permanent magnetic moments, but thermal agitation keeps them pointing randomly. An external field lines them up a little. So $\chi$ is small and positive, $\mu_r$ slightly more than 1, field lines are drawn in slightly, and the material is weakly attracted towards stronger field. Examples: aluminium, sodium, calcium, oxygen, copper chloride. Heat randomises the moments, so the susceptibility falls as temperature rises: **[[Curie's law|curies-law]]**, $\chi=C\mu_0/T$.
 
-**Ferromagnetic** materials (iron, cobalt, nickel, gadolinium) also have permanent atomic moments, but neighbouring moments spontaneously line up in small regions called **domains**, each fully magnetised. Without a field the domains point in different directions. An external field makes domains aligned with it grow and others rotate, giving a huge magnetisation. So $\chi$ and $\mu_r$ are very large (thousands), field lines crowd strongly into the sample, and it is strongly attracted. Above a certain temperature, the **Curie temperature** $T_c$, the domain order is destroyed and the material becomes paramagnetic.
+**[[Ferromagnetic|ferromagnetism]]** materials (iron, cobalt, nickel, gadolinium) also have permanent atomic moments, but neighbouring moments spontaneously line up in small regions called **[[domains|magnetic-domain]]**, each fully magnetised. Without a field the domains point in different directions. An external field makes domains aligned with it grow and others rotate, giving a huge magnetisation. So $\chi$ and $\mu_r$ are very large (thousands), field lines crowd strongly into the sample, and it is strongly attracted. Above a certain temperature, the **[[Curie temperature|curie-temperature]]** $T_c$ (about 770 °C for iron), the domain order is destroyed and the material becomes paramagnetic.
 
 ```ng-fill
 id: dia-para-ferro
 title: Dia, para and ferromagnetic materials
-cols: Property | Dia | Para | Ferro
-row: $\chi$ | small, − | [[small, +]] | [[huge, +]]
-row: $\mu_r$ | [[just < 1]] | just > 1 | ≫ 1
-row: Non-uniform field | [[to weaker field]] | to stronger, weakly | [[strongly pulled in]]
-row: Field lines | pushed out | [[drawn in a little]] | crowd in
-row: Heating | [[no effect]] | $\chi\propto1/T$ | [[para above $T_c$]]
+cols: Material | $\chi$ and $\mu_r$ | In a field
+row: Dia | [[small −; $\mu_r$ just < 1]] | [[to weaker field; lines pushed out; heat: no effect]]
+row: Para | small +; $\mu_r$ just > 1 | [[weakly pulled in; lines drawn in a little; $\chi\propto1/T$]]
+row: Ferro | [[huge +; $\mu_r\gg1$]] | strongly pulled in; lines crowd in; para above $T_c$
 ```
 
 ```ng-mnemonic
@@ -226,5 +239,9 @@ Every material has a diamagnetic response; in para- and ferromagnets it is simpl
 :::tip Which way does it move?
 A diamagnetic liquid in a U-tube between magnet poles is pushed **down** in the arm in the field; a paramagnetic one rises. A diamagnetic rod hung between poles turns **across** the field; a paramagnetic rod lines up along it.
 :::
+
+The body itself is mostly water, which is diamagnetic, and [[haemoglobin]] changes its magnetism as it works: with oxygen bound it is diamagnetic, without oxygen it is paramagnetic. Brain scans that show which areas are active (functional MRI) use exactly this difference in the blood.
+
+<aside class="side-note"><b>Side note:</b> Strong enough fields can lift diamagnetic things. In 1997 Andre Geim's team at Nijmegen floated a live frog inside a 16 T solenoid: the water in its body was pushed out of the field just hard enough to balance its weight. Paramagnetism is used in hospitals too: MRI contrast agents are built round the gadolinium ion, which has seven unpaired electrons and a large magnetic moment.</aside>
 
 **In one breath:** Dia: $\chi<0$, pushed out, unaffected by temperature (superconductor $\chi=-1$). Para: small $\chi>0$, weakly pulled in, $\chi\propto1/T$. Ferro: domains give huge $\chi$, lost above the Curie temperature.

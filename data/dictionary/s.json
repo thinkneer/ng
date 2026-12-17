@@ -410,6 +410,28 @@
    ]
   },
   {
+   "id": "shunt",
+   "word": "shunt",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHUNT",
+   "short": "a small resistance joined in parallel to carry most of the current",
+   "senses": [
+    {
+     "meaning": "A low resistance connected in parallel with a galvanometer so that most of the current bypasses the coil, turning it into an ammeter.",
+     "example": "A 0.01 Ω shunt lets a galvanometer read up to 6 A.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ammeter",
+    "galvanometer"
+   ]
+  },
+  {
    "id": "sideburns",
    "word": "sideburns",
    "kind": "word",
@@ -565,6 +587,50 @@
    ],
    "synonyms": [
     "splinter"
+   ]
+  },
+  {
+   "id": "soft-iron",
+   "word": "soft iron",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOFT EYE-urn",
+   "short": "pure iron that is magnetised and demagnetised very easily",
+   "senses": [
+    {
+     "meaning": "Nearly pure iron with high permeability that loses its magnetism as soon as the field is removed; used for cores of galvanometers, electromagnets and transformers.",
+     "example": "The soft-iron core of a galvanometer makes the field radial and stronger.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "permeability",
+    "ferromagnetism"
+   ]
+  },
+  {
+   "id": "solenoid",
+   "word": "solenoid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOH-luh-noyd",
+   "short": "a long coil of wire that gives a uniform field inside when current flows",
+   "senses": [
+    {
+     "meaning": "A long, closely wound coil; with current I and n turns per metre the field inside is uniform, μ₀nI along the axis, and almost zero outside.",
+     "example": "A current-carrying solenoid has the same field pattern as a bar magnet.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-field",
+    "amperes-circuital-law"
    ]
   },
   {
@@ -882,6 +948,28 @@
    "related": [
     "bail",
     "prosecutor"
+   ]
+  },
+  {
+   "id": "superconductor",
+   "word": "superconductor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOO-per-kun-DUK-ter",
+   "short": "a material with zero resistance that pushes magnetic fields out",
+   "senses": [
+    {
+     "meaning": "A material that, below a critical temperature, has zero electrical resistance and expels magnetic field completely (χ = −1), so it is a perfect diamagnet.",
+     "example": "The coils of an MRI magnet are superconductors cooled by liquid helium.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "meissner-effect",
+    "diamagnetism"
    ]
   },
   {

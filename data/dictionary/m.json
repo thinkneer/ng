@@ -3,6 +3,50 @@
  "letter": "m",
  "entries": [
   {
+   "id": "magnetic-dipole-moment",
+   "word": "magnetic dipole moment",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik DY-pohl MOH-ment",
+   "short": "the strength and direction of a small magnet or current loop (m)",
+   "senses": [
+    {
+     "meaning": "For a current loop, m = NIA, pointing along the normal by the right-hand rule; for a magnet it points from S to N. A field B turns it with torque m × B.",
+     "example": "A coil of 100 turns, 1 cm² in area, carrying 0.5 A has a magnetic dipole moment of 5 × 10⁻³ A m².",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "torque",
+    "bohr-magneton"
+   ]
+  },
+  {
+   "id": "magnetic-domain",
+   "word": "magnetic domain",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik doh-MAYN",
+   "short": "a tiny region of a ferromagnet in which all atomic moments point the same way",
+   "senses": [
+    {
+     "meaning": "A small region (about a millimetre or less across) in a ferromagnet, fully magnetised in one direction; in an unmagnetised piece the domains point every way.",
+     "example": "Stroking a needle with a magnet lines up its magnetic domains.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ferromagnetism",
+    "curie-temperature"
+   ]
+  },
+  {
    "id": "magnetic-field",
    "word": "magnetic field",
    "kind": "term",
@@ -17,11 +61,63 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The field B made by currents and magnets; it pushes a moving charge with qv × B and a current-carrying wire with Il × B. Unit tesla.",
+     "example": "A long wire with 5 A gives a magnetic field of 20 µT at 5 cm.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
     "electric-field",
     "electromagnetism"
+   ]
+  },
+  {
+   "id": "magnetic-flux",
+   "word": "magnetic flux",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik FLUKS",
+   "short": "how much magnetic field passes through a surface (weber)",
+   "senses": [
+    {
+     "meaning": "The field component along the normal times the area, summed over a surface; its unit is the weber (T m²). Through any closed surface it is zero.",
+     "example": "A 0.2 T field through a 0.5 m² loop at right angles gives a magnetic flux of 0.1 Wb.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-field",
+    "electric-flux"
+   ]
+  },
+  {
+   "id": "magnetic-intensity",
+   "word": "magnetic intensity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik in-TEN-si-tee",
+   "short": "the magnetising field H set up by outside currents (A m⁻¹)",
+   "senses": [
+    {
+     "meaning": "H, the part of the field due to the external (free) currents, H = B₀/μ₀; inside a long solenoid H = nI. Unit A m⁻¹.",
+     "example": "A solenoid with 1000 turns per metre and 2 A gives a magnetic intensity of 2000 A m⁻¹.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetisation",
+    "magnetic-susceptibility"
    ]
   },
   {
@@ -43,6 +139,71 @@
    ],
    "related": [
     "friction"
+   ]
+  },
+  {
+   "id": "magnetic-monopole",
+   "word": "magnetic monopole",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik MON-oh-pohl",
+   "short": "an isolated north or south pole; none has ever been found",
+   "senses": [
+    {
+     "meaning": "A single magnetic pole on its own. None has been found: cut a magnet and each piece has both poles, which is why magnetic field lines form closed loops.",
+     "example": "Because there is no magnetic monopole, the magnetic flux through any closed surface is zero.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-flux"
+   ]
+  },
+  {
+   "id": "magnetic-susceptibility",
+   "word": "magnetic susceptibility",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-NET-ik suh-SEP-tuh-BIL-i-tee",
+   "short": "how readily a material is magnetised (χ = M/H)",
+   "senses": [
+    {
+     "meaning": "The pure number χ = M/H; negative for diamagnets, small and positive for paramagnets, very large for ferromagnets.",
+     "example": "Copper has a tiny negative magnetic susceptibility, about −10⁻⁵.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetisation",
+    "relative-permeability"
+   ]
+  },
+  {
+   "id": "magnetisation",
+   "word": "magnetisation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mag-nuh-ty-ZAY-shun",
+   "short": "the net magnetic moment per unit volume of a material (M)",
+   "senses": [
+    {
+     "meaning": "The net magnetic dipole moment per unit volume of a material, M, in A m⁻¹; it shows how strongly the material has been magnetised.",
+     "example": "In a weak field iron gains a huge magnetisation; aluminium gains very little.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-susceptibility",
+    "magnetic-intensity"
    ]
   },
   {
@@ -148,6 +309,28 @@
    ],
    "opposites": [
     "boldly"
+   ]
+  },
+  {
+   "id": "meissner-effect",
+   "word": "Meissner effect",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MYS-ner i-FEKT",
+   "short": "a superconductor throws out the magnetic field from inside it",
+   "senses": [
+    {
+     "meaning": "The complete expulsion of a magnetic field from a superconductor as it is cooled below its critical temperature; B = 0 inside.",
+     "example": "The Meissner effect lets a small magnet float above a cooled superconductor.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "superconductor",
+    "diamagnetism"
    ]
   },
   {

@@ -614,6 +614,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The net inward force mv²/r on a body moving in a circle; for a charge in a magnetic field the force qvB supplies it.",
+     "example": "For a proton circling in a magnetic field, qvB is the centripetal force.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
@@ -959,6 +967,48 @@
    "tip": "Corpse is a dead body; corps (no e, said KOR) is a group, as in the Army Medical Corps."
   },
   {
+   "id": "coulombs-law",
+   "word": "Coulomb's law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOO-lomz LAW",
+   "short": "the force between two point charges, proportional to q₁q₂/r²",
+   "senses": [
+    {
+     "meaning": "Two point charges push or pull each other with a force kq₁q₂/r² along the line joining them; like charges repel, unlike attract.",
+     "example": "Coulomb's law and the Biot–Savart law both fall off as 1/r².",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electric-field"
+   ]
+  },
+  {
+   "id": "couple",
+   "word": "couple",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KUP-ul",
+   "short": "two equal, opposite forces along different lines: they turn but do not move a body",
+   "senses": [
+    {
+     "meaning": "A pair of equal and opposite forces whose lines of action are apart; the net force is zero but the torque is not, so the body turns without moving off.",
+     "example": "A magnet in a uniform field feels a couple that lines it up with the field.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "torque"
+   ]
+  },
+  {
    "id": "court-of-wards",
    "word": "Court of Wards",
    "kind": "term",
@@ -1039,6 +1089,51 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "curie-temperature",
+   "word": "Curie temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KYOOR-ee TEM-pruh-cher",
+   "short": "the temperature above which a ferromagnet becomes paramagnetic",
+   "senses": [
+    {
+     "meaning": "The temperature Tc at which heat destroys the domain order of a ferromagnet, so it becomes paramagnetic; about 770 °C (1043 K) for iron.",
+     "example": "Heat a magnet past its Curie temperature and it no longer picks up pins.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ferromagnetism",
+    "curies-law"
+   ]
+  },
+  {
+   "id": "curies-law",
+   "word": "Curie's law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KYOOR-eez LAW",
+   "short": "a paramagnet's susceptibility is inversely proportional to absolute temperature",
+   "senses": [
+    {
+     "meaning": "For a paramagnet χ = Cμ₀/T: heat jumbles the atomic moments, so halving the absolute temperature doubles the susceptibility.",
+     "example": "By Curie's law, cooling a paramagnetic salt from 300 K to 3 K makes it 100 times more magnetic.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Use kelvin, never °C, in Curie's law.",
+   "related": [
+    "paramagnetism",
+    "curie-temperature"
    ]
   },
   {

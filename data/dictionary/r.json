@@ -257,6 +257,28 @@
    ]
   },
   {
+   "id": "relative-permeability",
+   "word": "relative permeability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REL-uh-tiv pur-mee-uh-BIL-i-tee",
+   "short": "how many times a material multiplies the field: μᵣ = 1 + χ",
+   "senses": [
+    {
+     "meaning": "The ratio μ/μ₀ = 1 + χ; just under 1 for diamagnets, just over 1 for paramagnets and in the thousands for ferromagnets.",
+     "example": "A core with relative permeability 1000 makes a coil's field about a thousand times stronger.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "permeability",
+    "magnetic-susceptibility"
+   ]
+  },
+  {
    "id": "relaxation-time",
    "word": "relaxation time",
    "kind": "term",
@@ -515,6 +537,28 @@
    ],
    "opposites": [
     "irreverent"
+   ]
+  },
+  {
+   "id": "right-hand-thumb-rule",
+   "word": "right-hand thumb rule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RITE-hand THUM ROOL",
+   "short": "curl the fingers with the current; the thumb gives the field (or the reverse)",
+   "senses": [
+    {
+     "meaning": "Grip a straight wire with the right thumb along the current and the fingers curl the way the field lines go; for a loop, curl the fingers with the current and the thumb points along the field at the centre.",
+     "example": "By the right-hand thumb rule, an anticlockwise loop seen from the front makes its front face a north pole.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "magnetic-field",
+    "solenoid"
    ]
   },
   {

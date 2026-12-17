@@ -237,15 +237,15 @@
     "model_answer": "*How much to write: three short parts, 1–2 lines each · 6 minutes*\n\n**(a)** For a paramagnetic substance the <u>susceptibility</u> is inversely proportional to the absolute temperature: $\\chi=C/T$ (Curie's law), where $C$ is the Curie constant.\n\n**(b)** **Given:** $\\chi_{300}=3.6\\times10^{-3}$, $T_1=300$ K, $T_2=600$ K\n\n$$\\chi_{600}=\\chi_{300}\\times\\frac{T_1}{T_2}=3.6\\times10^{-3}\\times\\frac{300}{600}$$\n\n$$\\boxed{\\chi_{600}=1.8\\times10^{-3}}$$\n\n**(c)** For a weakly magnetic material $\\mu_r=1+\\chi$:\n\n$$\\boxed{\\mu_r=1.0018}$$\n\n<mark>Heating a paramagnet weakens its alignment, so its susceptibility falls.</mark>\n\n:::tip Your answer must contain\n- $\\chi=C/T$, so $\\chi\\propto1/T$\n- the ratio of the temperatures, 300/600\n- $\\mu_r=1+\\chi$ with the value\n:::\n\n**Marks are lost for:** writing $\\chi\\propto T$; multiplying by 600/300; giving $\\mu_r$ as $\\chi$ alone.",
     "scheme": [
       {
-        "step": "(a) $chi=C/T$, so $chipropto1/T$ (Curie's law)",
+        "step": "(a) $\\chi=C/T$, so $\\chi\\propto1/T$ (Curie's law)",
         "marks": 1
       },
       {
-        "step": "(b) $chi_{600}=3.6\times10^{-3}\times300/600=\boxed{1.8\times10^{-3}}$",
+        "step": "(b) $\\chi_{600}=3.6\\times10^{-3}\\times300/600=\\boxed{1.8\\times10^{-3}}$",
         "marks": 1
       },
       {
-        "step": "(c) $mu_r=1+chi=\boxed{1.0018}$",
+        "step": "(c) $\\mu_r=1+\\chi=\\boxed{1.0018}$",
         "marks": 1
       }
     ],
