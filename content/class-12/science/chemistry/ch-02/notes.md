@@ -11,7 +11,7 @@ A torch cell turns a chemical reaction into electric current. A plating bath doe
 
 ## Two kinds of cell
 
-Dip a zinc rod in copper sulphate solution and the blue colour fades while copper deposits on the zinc. Zinc atoms are handing electrons directly to copper ions: $\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$. The energy comes out as heat and is wasted.
+Dip a zinc rod in copper sulphate solution and the blue colour fades while copper deposits on the zinc. Zinc atoms are handing electrons directly to copper [[ions|ion]]: $\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$. The energy comes out as heat and is wasted.
 
 <aside class="discovery discovery--story" id="story-volta"><span class="discovery__kicker">True story · Bologna and Pavia, 1780 to 1800</span><b class="discovery__title">Twitching frogs and the first battery</b>
 <svg class="story__strip" viewBox="0 0 360 144" role="img" aria-label="Three panels: frog legs hanging from a metal hook; two scientists arguing; a stack of metal discs, the voltaic pile" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(4,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><path d="M20,14 H92 M56,14 V30 q0,8 -6,8" stroke-width="3"/><path d="M50,38 L38,62 L44,86 M50,38 L64,62 L58,86 M44,86 l-8,4 M58,86 l8,4" class="u"/><path d="M26,62 l-6,-4 M76,62 l6,-4 M28,72 l-6,0 M74,72 l6,0" stroke="#E0B400" stroke-width="2.5"/></g><text x="60.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1780s: frog legs</text><text x="60.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">twitch on metal</text><g transform="translate(123,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><circle cx="28" cy="46" r="7"/><path d="M28,54 V75 M28,75 L22,96 M28,75 L34,96"/><path d="M18,50 L28,59 L38,50"/><circle cx="86" cy="46" r="7"/><path d="M86,54 V75 M86,75 L80,96 M86,75 L92,96"/><path d="M76,50 L86,59 L96,50"/><path d="M12,6 H46 Q52,6 52,12 V18 Q52,24 46,24 H31 L24,31 L23,24 H12 Q6,24 6,18 V12 Q6,6 12,6 Z" stroke-width="1.5"/><text x="29.0" y="19" font-size="10" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">Frog!</text><path d="M68,6 H102 Q108,6 108,12 V18 Q108,24 102,24 H89 L82,31 L81,24 H68 Q62,24 62,18 V12 Q62,6 68,6 Z" stroke-width="1.5"/><text x="85.0" y="19" font-size="10" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">Metals!</text></g><text x="179.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">Galvani or Volta:</text><text x="179.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">where from?</text><g transform="translate(242,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><rect x="34" y="20" width="46" height="6" rx="2" fill="#E0B400" stroke="currentColor"/><rect x="34" y="29" width="46" height="6" rx="2" class="uf" fill="currentColor" stroke="currentColor" opacity="0.5"/><rect x="34" y="38" width="46" height="6" rx="2" fill="#E0B400" stroke="currentColor"/><rect x="34" y="47" width="46" height="6" rx="2" class="uf" fill="currentColor" stroke="currentColor" opacity="0.5"/><rect x="34" y="56" width="46" height="6" rx="2" fill="#E0B400" stroke="currentColor"/><rect x="34" y="65" width="46" height="6" rx="2" class="uf" fill="currentColor" stroke="currentColor" opacity="0.5"/><rect x="34" y="74" width="46" height="6" rx="2" fill="#E0B400" stroke="currentColor"/><rect x="34" y="83" width="46" height="6" rx="2" class="uf" fill="currentColor" stroke="currentColor" opacity="0.5"/><path d="M34,26 H20 V96 M80,85 H96 V96" /><text x="20" y="18" font-size="12" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">−</text><text x="98" y="80" font-size="12" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">+</text></g><text x="298.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1800: the pile,</text><text x="298.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">a first battery</text></svg>
@@ -20,9 +20,9 @@ Dip a zinc rod in copper sulphate solution and the blue colour fades while coppe
 <p class="story__myth"><b>Myth check:</b> Galvani was not simply wrong. Nerves and muscles really do work by electrical signals, the idea he defended all his life. Both men were half right, and both are remembered here: a galvanic cell is also called a voltaic cell.</p>
 <p class="discovery__why"><b>Why it matters here:</b> Volta's two metals in a salt solution are the two half-cells of this section: one metal gives up electrons more readily than the other, and the difference drives a current through the wire.</p></aside>
 
-Now separate the two halves. Put zinc in zinc sulphate solution in one beaker and copper in copper sulphate in another, join the metals by a wire and the solutions by a salt bridge. The electrons must now travel through the wire to get from zinc to copper ions, and that flow is a usable current. This is the **Daniell cell**, a **galvanic** (or voltaic) cell: it converts the chemical energy of a spontaneous redox reaction into electrical energy.
+Now separate the two halves. Put zinc in zinc sulphate solution in one beaker and copper in copper sulphate in another, join the metals by a wire and the solutions by a [[salt bridge|salt-bridge]]. The electrons must now travel through the wire to get from zinc to copper ions, and that flow is a usable current. This is the **Daniell cell**, a **galvanic** (or voltaic) cell: it converts the chemical energy of a [[spontaneous]] redox reaction into electrical energy.
 
-Each beaker is a **half-cell**. Oxidation happens at the **anode** (zinc, $\ce{Zn -> Zn^2+ + 2e-}$) and reduction at the **cathode** (copper, $\ce{Cu^2+ + 2e- -> Cu}$). Because the anode is where electrons are released, it is the *negative* terminal of a galvanic cell. The salt bridge, a tube of $\ce{KCl}$ or $\ce{KNO3}$ in agar, lets ions move so that neither solution builds up charge; without it the current stops almost at once.
+Each beaker is a **half-cell**. [[Oxidation|oxidation]] happens at the **[[anode]]** (zinc, $\ce{Zn -> Zn^2+ + 2e-}$) and [[reduction]] at the **[[cathode]]** (copper, $\ce{Cu^2+ + 2e- -> Cu}$). Because the anode is where electrons are released, it is the *negative* terminal of a galvanic cell. The salt bridge, a tube of $\ce{KCl}$ or $\ce{KNO3}$ in agar, lets ions move so that neither solution builds up charge; without it the current stops almost at once.
 
 ```ng-figure
 id: daniell-cell
@@ -124,13 +124,20 @@ channel: Khan Academy
 note: Then draw the Daniell cell from memory: anode, cathode, salt bridge, the direction of electron flow, and the cell written in shorthand.
 ```
 
+```ng-explain
+id: why-salt-bridge
+prompt: In three lines, explain what happens to a Daniell cell if the salt bridge is lifted out, and why.
+lines: 3
+answer: The current stops at once. Without the bridge, positive charge piles up around the zinc (more $\ce{Zn^2+}$) and negative charge around the copper (fewer $\ce{Cu^2+}$), and this charge build-up opposes any further electron flow. The bridge's ions move in to keep each half neutral and close the circuit.
+```
+
 **In one breath:** A galvanic cell separates oxidation (anode, −) from reduction (cathode, +) so electrons flow through a wire; drive it backwards with a larger outside voltage and it becomes an electrolytic cell.
 
 ## Electrode potential and the standard hydrogen electrode
 
-Why does the Daniell cell give 1.10 V and not some other value? Each metal dipped in a solution of its ions has a tendency to gain or lose electrons, and this sets up a potential difference between metal and solution called the **electrode potential**. When every species is at unit concentration (1 M, gases at 1 bar) it is the **standard electrode potential**, $E^\circ$. By convention we always quote *reduction* potentials.
+Why does the Daniell cell give 1.10 V and not some other value? Each metal dipped in a solution of its ions has a tendency to gain or lose electrons, and this sets up a potential difference between metal and solution called the **[[electrode]] potential**. When every species is at unit concentration (1 M, gases at 1 bar) it is the **standard electrode potential**, $E^\circ$. By convention we always quote *reduction* potentials.
 
-A single electrode potential cannot be measured, because a half-cell cannot work alone; a voltmeter only reads differences. So chemists picked a reference: the **standard hydrogen electrode** (SHE), platinum coated with platinum black dipping in 1 M $\ce{H+}$ with hydrogen gas bubbling at 1 bar, written $\ce{Pt(s) | H2(g, 1 bar) | H+(aq, 1 M)}$. Its potential is taken as exactly zero. Couple any other half-cell with the SHE and the cell voltage is that half-cell's $E^\circ$.
+A single electrode potential cannot be measured, because a half-cell cannot work alone; a voltmeter only reads differences. So chemists picked a reference: the **[[standard hydrogen electrode|standard-hydrogen-electrode]]** (SHE), platinum coated with platinum black dipping in 1 M $\ce{H+}$ with hydrogen gas bubbling at 1 bar, written $\ce{Pt(s) | H2(g, 1 bar) | H+(aq, 1 M)}$. Its potential is taken as exactly zero. Couple any other half-cell with the SHE and the cell voltage is that half-cell's $E^\circ$.
 
 The cell voltage (emf) is the potential difference between the electrodes when no current is drawn.
 
@@ -140,7 +147,7 @@ $E^\circ_\text{cell}=E^\circ_\text{cathode}-E^\circ_\text{anode}$ (both as reduc
 Daniell cell: $0.34-(-0.76)=1.10$ V
 :::
 
-Listing half-cells in order of $E^\circ$ gives the **electrochemical series**, and it tells you a great deal. A large positive $E^\circ$ means the species is easily reduced, so it is a strong oxidising agent; fluorine tops the list at +2.87 V. A large negative $E^\circ$ means the reduced form readily gives up electrons, so it is a strong reducing agent; lithium sits at −3.05 V. A metal lower in $E^\circ$ displaces one higher in $E^\circ$ from its salt solution, which is why zinc displaces copper, and why metals with negative $E^\circ$ liberate hydrogen from acids while copper (+0.34 V) does not.
+Listing half-cells in order of $E^\circ$ gives the **[[electrochemical series|electrochemical-series]]**, and it tells you a great deal. A large positive $E^\circ$ means the species is easily reduced, so it is a strong oxidising agent; fluorine tops the list at +2.87 V. A large negative $E^\circ$ means the reduced form readily gives up electrons, so it is a strong reducing agent; lithium sits at −3.05 V. A metal lower in $E^\circ$ displaces one higher in $E^\circ$ from its salt solution, which is why zinc displaces copper, and why metals with negative $E^\circ$ liberate hydrogen from acids while copper (+0.34 V) does not.
 
 ```ng-fill
 id: standard-potentials
@@ -243,6 +250,8 @@ prompt: In three lines, explain why the voltage of a Daniell cell falls as it ru
 lines: 3
 ```
 
+<aside class="side-note"><b>Side note:</b> Every nerve cell is a small concentration cell. Potassium ions are about 140 mM inside and 5 mM outside, so the Nernst equation at body temperature (310 K) gives about −89 mV across the membrane, close to the resting voltage measured in nerve and muscle. Change the potassium outside, as kidney failure can, and the heart's rhythm changes with it.</aside>
+
 **In one breath:** Cell voltage falls as products build up; $E=E^\circ-\frac{0.059}{n}\log Q$ at 298 K, with solids left out of $Q$.
 
 ## Cell potential, Gibbs energy and the equilibrium constant
@@ -283,15 +292,29 @@ $\log K_c=\dfrac{nE^\circ_\text{cell}}{0.059}=\dfrac{2\times1.56}{0.059}=52.88$ 
 $K_c=$ **$7.6\times10^{52}$** (the reaction goes practically to completion) [½]
 :::
 
+```ng-numerical
+id: k-from-e
+title: Equilibrium constant from E°, fresh numbers
+question: A cell reaction transfers $n={{n}}$ electrons and has $E^\circ_\text{cell}={{E}}$ V at 298 K. Find $\log K_c$.
+var: n | 1 | 3 | 1
+var: E | 0.10 | 0.60 | 0.05
+answer: n*E/0.059
+dp: 2
+tol: 2
+step: $\log K_c=\dfrac{nE^\circ_\text{cell}}{0.059}=\dfrac{ {{n}}\times{{E}} }{0.059}$
+step: $\log K_c=$ **{{n*E/0.059:2}}**, so $K_c=10^{ {{n*E/0.059:2}} }$
+step: Also $\Delta_rG^\circ=-nFE^\circ=$ {{-n*96.5*E:1}} kJ mol⁻¹ (negative: the reaction goes forward)
+```
+
 **In one breath:** A cell is a Gibbs-energy machine: $\Delta G^\circ=-nFE^\circ$, and at equilibrium the voltage is zero, giving $\log K_c=nE^\circ/0.059$.
 
 ## How solutions conduct: conductivity and molar conductivity
 
-Inside the cell, current is carried by ions, not electrons. To describe how well a solution conducts, start from what you know about wires. Resistance is $R=\rho\,l/A$. Chemists prefer the inverses: **conductance** $G=1/R$, in siemens (S), and **conductivity** $\kappa=1/\rho$, the conductance of a solution of unit length and unit cross-section.
+Inside the cell, current is carried by ions, not electrons. To describe how well a solution conducts, start from what you know about wires. Resistance is $R=\rho\,l/A$. Chemists prefer the inverses: **conductance** $G=1/R$, in siemens (S), and **[[conductivity]]** $\kappa=1/\rho$, the conductance of a solution of unit length and unit cross-section.
 
 Conductivity is measured in a conductivity cell: two platinised platinum plates a fixed distance apart, placed in one arm of a Wheatstone bridge. Alternating current is used, because direct current would electrolyse the solution and change its concentration. The cell's geometry, $l/A$, is its **cell constant** $G^*$. It is found once, by measuring the resistance of a standard KCl solution of known $\kappa$, and then used for every other solution.
 
-Conductivity alone is not a fair way to compare electrolytes, because it depends on how many ions happen to be in each cubic centimetre. Dividing by concentration gives the conducting power of the ions from *one mole* of electrolyte, the **molar conductivity**.
+Conductivity alone is not a fair way to compare [[electrolytes|electrolyte]], because it depends on how many ions happen to be in each cubic centimetre. Dividing by concentration gives the conducting power of the ions from *one mole* of electrolyte, the **[[molar conductivity|molar-conductivity]]**.
 
 :::formula Conductivity and cell constant
 $\kappa=\dfrac{G^*}{R}$ , with cell constant $G^*=\dfrac{l}{A}=R\,\kappa$ (cm$^{-1}$)
@@ -315,11 +338,29 @@ $\Lambda_m=\dfrac{1000\,\kappa}{M}=\dfrac{1000\times4.39\times10^{-3}}{0.05}=$ *
 
 Conductivity depends on the nature of the electrolyte, the size and solvation of its ions, the solvent and its viscosity, the concentration and the temperature. Unlike metals, solutions conduct *better* when warmed, because the ions move faster.
 
+```ng-numerical
+id: cell-constant-lambda
+title: Cell constant, then molar conductivity
+question: A conductivity cell filled with 0.1 M KCl ($\kappa=0.0129$ S cm⁻¹) shows {{R1}} Ω. Filled with a {{c}} M solution of an electrolyte it shows {{R2}} Ω. Find $\Lambda_m$ of the electrolyte.
+var: R1 | 60 | 120 | 5
+var: R2 | 150 | 600 | 25
+var: c | 0.02 | 0.10 | 0.02
+let: G = R1*0.0129
+let: k = G/R2
+answer: 1000*k/c
+unit: S cm² mol⁻¹
+dp: 1
+tol: 2
+step: $G^*=R\kappa={{R1}}\times0.0129={{G:4}}$ cm⁻¹
+step: $\kappa=\dfrac{G^*}{R}=\dfrac{ {{G:4}} }{ {{R2}} }={{k:6}}$ S cm⁻¹
+step: $\Lambda_m=\dfrac{1000\kappa}{M}=$ **{{1000*k/c:1}} S cm² mol⁻¹**
+```
+
 **In one breath:** Conductivity is conductance per unit geometry; molar conductivity divides it by concentration so electrolytes can be compared mole for mole.
 
 ## Dilution, strong and weak electrolytes, and Kohlrausch's law
 
-What happens when you dilute a solution? There are fewer ions in each cubic centimetre, so conductivity **falls**. Molar conductivity, however, **rises**, and the reason differs for the two kinds of electrolyte.
+What happens when you [[dilute|dilution]] a solution? There are fewer ions in each cubic centimetre, so conductivity **falls**. Molar conductivity, however, **rises**, and the reason differs for the two kinds of electrolyte.
 
 A **strong electrolyte** such as KCl is fully ionised at every concentration. Dilution just moves the ions further apart, so they drag on each other less and move more freely. The rise is small and regular.
 
@@ -339,7 +380,7 @@ A **weak electrolyte** such as ethanoic acid is only slightly ionised. Dilution 
 <figcaption>Figure 2.3 Strong electrolyte: a straight line that can be extended to the axis to read Λm°. Weak electrolyte: rises steeply at low concentration, so it cannot be extrapolated.</figcaption>
 </figure>
 
-For the strong electrolyte you can extend the straight line back to zero concentration and read off $\Lambda_m^\circ$. For the weak one you cannot; the curve is too steep to extrapolate. Kohlrausch found the way round this. At infinite dilution every ion moves independently of its partner, so each makes its own fixed contribution.
+For the strong electrolyte you can [[extend|extrapolate]] the straight line back to zero concentration and read off $\Lambda_m^\circ$. For the weak one you cannot; the curve is too steep to extrapolate. Kohlrausch found the way round this. At infinite dilution every ion moves independently of its partner, so each makes its own fixed contribution.
 
 ```ng-graph
 id: lambda-graph
@@ -384,11 +425,33 @@ $\alpha=\dfrac{\Lambda_m}{\Lambda_m^\circ}=\dfrac{16.3}{390.5}=$ **0.042** [1]
 $K_a=\dfrac{c\,\alpha^2}{1-\alpha}=\dfrac{0.010\times(0.0417)^2}{1-0.0417}=$ **$1.8\times10^{-5}$** [1]
 :::
 
+```ng-video
+id: watch-kohlrausch
+title: Kohlrausch's law of independent migration | Electrochemistry | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=ExoR98GwjSs
+channel: Khan Academy India - English
+note: Then write, without looking, how $\Lambda^\circ$ of ethanoic acid is found from three strong electrolytes, and say which ion contributions cancel.
+```
+
+```ng-numerical
+id: alpha-from-lambda
+title: Degree of dissociation and Ka of a weak acid
+question: For a weak acid HA, $\Lambda_m^\circ=390.5$ S cm² mol⁻¹. A {{c}} M solution has $\Lambda_m={{L}}$ S cm² mol⁻¹. Find the degree of dissociation $\alpha$.
+var: c | 0.005 | 0.050 | 0.005
+var: L | 5 | 40 | 0.5
+let: a = L/390.5
+answer: a
+dp: 4
+tol: 2
+step: $\alpha=\dfrac{\Lambda_m}{\Lambda_m^\circ}=\dfrac{ {{L}} }{390.5}=$ **{{a:4}}**
+step: $K_a=\dfrac{c\alpha^2}{1-\alpha}=$ {{1e5*c*a*a/(1-a):2}} $\times10^{-5}$
+```
+
 **In one breath:** On dilution $\kappa$ falls but $\Lambda_m$ rises, gently for strong electrolytes and steeply for weak ones; Kohlrausch's law gives $\Lambda_m^\circ$ of a weak electrolyte by adding ion contributions.
 
 ## Electrolysis and Faraday's laws
 
-In an electrolytic cell an outside source forces ions to the electrodes, where they are discharged. Faraday measured how much.
+In an electrolytic cell an outside source forces ions to the electrodes, where they are discharged: this is [[electrolysis]]. Faraday measured how much.
 
 **First law:** the amount of chemical change at an electrode is proportional to the quantity of electricity passed. **Second law:** when the same charge passes through different electrolytes, the masses liberated are proportional to their chemical equivalent masses (molar mass divided by the number of electrons needed per ion).
 
@@ -438,7 +501,7 @@ step: $m=\dfrac{MQ}{nF}=\dfrac{108\times{{Q}}}{1\times96500}$
 step: $m=$ **{{108*Q/96500:2}} g**
 ```
 
-*Which* product forms is decided by electrode potentials: at the cathode the species with the higher reduction potential is reduced; at the anode the one that is more easily oxidised reacts. Compare molten and aqueous sodium chloride. Molten $\ce{NaCl}$ has only $\ce{Na+}$ and $\ce{Cl-}$, so it gives sodium and chlorine. In water there is competition. At the cathode, water ($E^\circ=-0.83$ V) is far easier to reduce than $\ce{Na+}$ (−2.71 V), so hydrogen comes off and the solution turns alkaline with $\ce{NaOH}$. At the anode you would expect oxygen from water, but oxygen needs a large extra voltage (overpotential) to form, so chlorine is produced instead.
+*Which* product forms is decided by electrode potentials: at the cathode the species with the higher reduction potential is reduced; at the anode the one that is more easily oxidised reacts. Compare molten and aqueous sodium chloride. Molten $\ce{NaCl}$ has only $\ce{Na+}$ and $\ce{Cl-}$, so it gives sodium and chlorine. In water there is competition. At the cathode, water ($E^\circ=-0.83$ V) is far easier to reduce than $\ce{Na+}$ (−2.71 V), so hydrogen comes off and the solution turns alkaline with $\ce{NaOH}$. At the anode you would expect oxygen from water, but oxygen needs a large extra voltage ([[overpotential]]) to form, so chlorine is produced instead.
 
 The electrode can matter too. With copper electrodes in copper sulphate, the anode itself dissolves ($\ce{Cu -> Cu^2+ + 2e-}$) while copper plates on the cathode; that is how copper is refined. With inert platinum electrodes, oxygen is released at the anode. Dilute sulphuric acid gives oxygen at the anode, but the concentrated acid gives peroxodisulphate, $\ce{S2O8^2-}$.
 
@@ -448,7 +511,7 @@ The electrode can matter too. With copper electrodes in copper sulphate, the ano
 
 A battery is a galvanic cell packaged for use. A good one is light, compact and holds its voltage. There are two families.
 
-**Primary batteries** run once and are thrown away. In the **dry cell** (Leclanché cell) of torches, a zinc can is the anode and a graphite rod surrounded by $\ce{MnO2}$ and carbon is the cathode, with a paste of $\ce{NH4Cl}$ and $\ce{ZnCl2}$ between them. Zinc is oxidised to $\ce{Zn^2+}$ and manganese is reduced from +4 to +3: $\begin{gathered}\ce{MnO2 + NH4+ + e-}\\ \ce{-> MnO(OH) + NH3}\end{gathered}$. It gives about 1.5 V. The **mercury cell** of watches and hearing aids uses zinc amalgam and a paste of $\ce{HgO}$ and carbon in $\ce{KOH}$. Its overall reaction, $\ce{Zn(Hg) + HgO -> ZnO + Hg}$, contains no ions in solution whose concentration could change, so its voltage stays steady at 1.35 V throughout its life.
+**Primary batteries** run once and are thrown away. In the **dry cell** (Leclanché cell) of torches, a zinc can is the anode and a graphite rod surrounded by $\ce{MnO2}$ and carbon is the cathode, with a paste of $\ce{NH4Cl}$ and $\ce{ZnCl2}$ between them. Zinc is oxidised to $\ce{Zn^2+}$ and manganese is reduced from +4 to +3: $\begin{gathered}\ce{MnO2 + NH4+ + e-}\\ \ce{-> MnO(OH) + NH3}\end{gathered}$. It gives about 1.5 V. The **mercury cell** of watches and hearing aids uses zinc [[amalgam]] and a paste of $\ce{HgO}$ and carbon in $\ce{KOH}$. Its overall reaction, $\ce{Zn(Hg) + HgO -> ZnO + Hg}$, contains no ions in solution whose concentration could change, so its voltage stays steady at 1.35 V throughout its life.
 
 **Secondary batteries** can be recharged by passing current in the opposite direction. The **lead storage battery** of cars has a lead anode, a grid of lead packed with $\ce{PbO2}$ as cathode, and 38% sulphuric acid.
 
@@ -462,11 +525,25 @@ Overall (discharge): $\begin{gathered}\ce{Pb + PbO2 + 2H2SO4}\\ \ce{-> 2PbSO4 + 
 
 Discharge uses up sulphuric acid and makes water, so the acid's density falls; that is how a mechanic checks the charge. Charging reverses every arrow. The nickel–cadmium cell is another rechargeable type, longer-lived but costlier.
 
+<aside class="side-note"><b>Side note:</b> Heart pacemakers have long run on a lithium–iodine primary cell: about 2.8 V, sealed for life, and lasting many years because it draws only microamps. When it runs low the whole pacemaker is replaced in a small operation.</aside>
+
+<aside class="side-note x-link"><b>Explained on X:</b> <a href="https://x.com/JonBruner/status/1993811646763159586">CT scans inside a power bank</a> · Jon Bruner (@JonBruner), 2025. X-ray slices show the cells, electrodes and wiring inside a real battery pack. Sketch one cylindrical cell on paper and label anode, cathode and separator. <i>Opens X in a new tab.</i></aside>
+
+```ng-fill
+id: battery-facts
+title: Which cell is which?
+cols: Cell | Anode | Recharge?
+row: Dry (Leclanché) cell | [[zinc can]] | [[no]]
+row: Mercury cell | [[zinc amalgam]] | [[no]]
+row: Lead storage battery | [[lead]] | [[yes]]
+row: Nickel–cadmium cell | [[cadmium]] | [[yes]]
+```
+
 **In one breath:** Primary cells (dry, mercury) are used once; secondary cells (lead storage, Ni–Cd) are recharged by reversing the reaction. The mercury cell's voltage is constant because no ion concentrations change.
 
 ## Fuel cells and corrosion
 
-Burning a fuel to raise steam to turn a turbine wastes most of its energy as heat; a thermal power plant is about 40% efficient. A **fuel cell** is a galvanic cell that converts the energy of combustion of a fuel such as hydrogen directly into electricity, at about 70% efficiency. In the hydrogen–oxygen cell, the gases are bubbled through porous carbon electrodes, containing catalysts like finely divided platinum, into concentrated $\ce{NaOH}$ solution.
+Burning a fuel to raise steam to turn a turbine wastes most of its energy as heat; a thermal power plant is about 40% efficient. A **[[fuel cell|fuel-cell]]** is a galvanic cell that converts the energy of combustion of a fuel such as hydrogen directly into electricity, at about 70% efficiency. In the hydrogen–oxygen cell, the gases are bubbled through porous carbon electrodes, containing [[catalysts|catalyst]] like finely divided platinum, into concentrated $\ce{NaOH}$ solution.
 
 :::formula Hydrogen–oxygen fuel cell
 Cathode: $\ce{O2 + 2H2O + 4e- -> 4OH-}$
@@ -478,8 +555,23 @@ Overall: $\ce{2H2 + O2 -> 2H2O}$
 
 It runs for as long as the gases are supplied, and its only product is water, which the Apollo astronauts drank.
 
-**Corrosion** is a galvanic cell we do not want. On a damp iron surface, one spot acts as anode and iron dissolves, $\ce{2Fe -> 2Fe^2+ + 4e-}$ ($E^\circ_{\ce{Fe^2+/Fe}}=-0.44$ V). The electrons travel through the metal to another spot that acts as cathode, where oxygen is reduced in the presence of $\ce{H+}$ from dissolved carbon dioxide: $\ce{O2 + 4H+ + 4e- -> 2H2O}$ ($E^\circ=1.23$ V). The overall cell has $E^\circ=1.67$ V, so rusting is strongly spontaneous. The $\ce{Fe^2+}$ is further oxidised by air and comes out as rust, hydrated ferric oxide $\ce{Fe2O3.xH2O}$.
+**[[Corrosion|corrosion]]** is a galvanic cell we do not want. On a damp iron surface, one spot acts as anode and iron dissolves, $\ce{2Fe -> 2Fe^2+ + 4e-}$ ($E^\circ_{\ce{Fe^2+/Fe}}=-0.44$ V). The electrons travel through the metal to another spot that acts as cathode, where oxygen is reduced in the presence of $\ce{H+}$ from dissolved carbon dioxide: $\ce{O2 + 4H+ + 4e- -> 2H2O}$ ($E^\circ=1.23$ V). The overall cell has $E^\circ=1.67$ V, so rusting is strongly spontaneous. The $\ce{Fe^2+}$ is further oxidised by air and comes out as rust, hydrated ferric oxide $\ce{Fe2O3.xH2O}$.
 
-Since rusting is electrochemical, anything that helps ions move speeds it up, which is why iron rusts fastest in salty water. Prevention follows the same logic. Paint or grease keeps water and air away. Coating iron with zinc (galvanising) or wiring it to a block of magnesium gives **sacrificial protection**: the more active metal has the lower reduction potential, so it is oxidised in place of the iron, even if the coating is scratched.
+Since rusting is electrochemical, anything that helps ions move speeds it up, which is why iron rusts fastest in salty water. Prevention follows the same logic. Paint or grease keeps water and air away. Coating iron with zinc ([[galvanising|galvanisation]]) or wiring it to a block of magnesium gives **[[sacrificial protection|sacrificial-protection]]**: the more active metal has the lower reduction potential, so it is oxidised in place of the iron, even if the coating is scratched.
+
+```ng-video
+id: watch-rusting
+title: Electrochemistry 3: Why iron rusts and how galvanising and chrome plating work.
+youtube: https://www.youtube.com/watch?v=lpRBnmSNea8
+channel: FranklyChemistry
+note: Then draw a water drop on an iron sheet: mark the anode spot, the cathode spot, the electron path through the metal and where rust forms.
+```
+
+```ng-explain
+id: scratched-zinc-vs-tin
+prompt: In four lines, explain why scratched galvanised (zinc-coated) iron still does not rust, but scratched tin-plated iron rusts faster than bare iron.
+lines: 4
+answer: Zinc has a lower reduction potential than iron, so at a scratch zinc becomes the anode and is oxidised instead of the iron (sacrificial protection). Tin has a higher reduction potential than iron, so at a scratch iron becomes the anode of a tin–iron cell and is eaten away faster.
+```
 
 **In one breath:** A fuel cell turns combustion straight into electricity with water as the only product; rusting is an unwanted galvanic cell on the iron surface, stopped by barriers or by a more active sacrificial metal.

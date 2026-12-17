@@ -354,6 +354,24 @@
    "tip": "Outside poetry, a catalogue is a list of goods or books, like a shop's or a library's."
   },
   {
+   "id": "catalyst",
+   "word": "catalyst",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAT-uh-list",
+   "short": "a substance that speeds up a reaction and is left unchanged at the end",
+   "senses": [
+    {
+     "meaning": "A substance that increases the rate of a reaction by giving it a lower-energy path, and is recovered chemically unchanged.",
+     "example": "Finely divided platinum is the catalyst on the electrodes of a fuel cell.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
    "id": "catapult-into",
    "word": "catapulted into",
    "kind": "phrase",
@@ -397,6 +415,29 @@
    ],
    "related": [
     "legend"
+   ]
+  },
+  {
+   "id": "cathode",
+   "word": "cathode",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KATH-ohd",
+   "short": "the electrode where reduction takes place",
+   "senses": [
+    {
+     "meaning": "The electrode at which reduction (gain of electrons) happens; positive in a galvanic cell, negative in electrolysis.",
+     "example": "Copper ions are reduced at the copper cathode of a Daniell cell.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "anode",
+    "electrode",
+    "reduction"
    ]
   },
   {
@@ -875,6 +916,29 @@
    ]
   },
   {
+   "id": "colligative-property",
+   "word": "colligative property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-LIG-uh-tiv PROP-er-tee",
+   "short": "a property that depends on the number of solute particles, not their kind",
+   "senses": [
+    {
+     "meaning": "A property of a dilute solution that depends only on how many solute particles there are: lowering of vapour pressure, rise in boiling point, fall in freezing point, osmotic pressure.",
+     "example": "Salt spread on icy roads lowers the freezing point of water, a colligative effect.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "molality",
+    "osmotic-pressure",
+    "vant-hoff-factor"
+   ]
+  },
+  {
    "id": "colloquial",
    "word": "colloquial",
    "kind": "grammar",
@@ -991,6 +1055,28 @@
    ]
   },
   {
+   "id": "conductivity",
+   "word": "conductivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kon-duk-TIV-i-tee",
+   "short": "how well a unit cube of a material or solution conducts electricity",
+   "senses": [
+    {
+     "meaning": "The conductance of a sample of unit length and unit cross-section; the inverse of resistivity, symbol κ, unit S cm⁻¹.",
+     "example": "Sea water has a far higher conductivity than tap water.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "molar-conductivity",
+    "electrolyte"
+   ]
+  },
+  {
    "id": "confiscate",
    "word": "confiscate",
    "kind": "word",
@@ -1095,6 +1181,28 @@
     }
    ],
    "tip": "Corpse is a dead body; corps (no e, said KOR) is a group, as in the Army Medical Corps."
+  },
+  {
+   "id": "corrosion",
+   "word": "corrosion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-ROH-zhun",
+   "short": "the slow eating away of a metal by reaction with its surroundings",
+   "senses": [
+    {
+     "meaning": "The slow electrochemical attack of a metal by air, water and other substances, turning its surface into oxides, salts or rust.",
+     "example": "Corrosion of iron in damp air is called rusting.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "galvanisation",
+    "sacrificial-protection"
+   ]
   },
   {
    "id": "coulombs-law",

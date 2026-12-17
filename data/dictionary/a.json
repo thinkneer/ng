@@ -323,6 +323,27 @@
    ]
   },
   {
+   "id": "amalgam",
+   "word": "amalgam",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-MAL-gum",
+   "short": "an alloy of mercury with another metal",
+   "senses": [
+    {
+     "meaning": "A solution of a metal in mercury, or of mercury in a metal; liquid or solid depending on the proportions.",
+     "example": "The mercury cell uses zinc amalgam as its anode.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "alloy"
+   ]
+  },
+  {
    "id": "ambiguous",
    "word": "ambiguous",
    "kind": "literary",
@@ -469,6 +490,30 @@
    "related": [
     "frequency",
     "hertz"
+   ]
+  },
+  {
+   "id": "anode",
+   "word": "anode",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AN-ohd",
+   "short": "the electrode where oxidation takes place",
+   "senses": [
+    {
+     "meaning": "The electrode at which oxidation (loss of electrons) happens; negative in a galvanic cell, positive in electrolysis.",
+     "example": "Zinc is the anode of a Daniell cell.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Its sign changes between galvanic and electrolytic cells; oxidation at the anode never does.",
+   "related": [
+    "cathode",
+    "electrode",
+    "oxidation"
    ]
   },
   {
@@ -794,6 +839,29 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "azeotrope",
+   "word": "azeotrope",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ay-ZEE-uh-trope",
+   "short": "a mixture that boils with vapour of the same composition as the liquid",
+   "senses": [
+    {
+     "meaning": "A liquid mixture that boils at a constant temperature and gives vapour of the same composition, so distillation cannot separate it.",
+     "example": "About 95% ethanol in water is an azeotrope, so plain distillation stops there.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Positive deviation gives a minimum-boiling azeotrope; negative deviation a maximum-boiling one.",
+   "related": [
+    "ideal-solution",
+    "fractional-distillation"
    ]
   },
   {

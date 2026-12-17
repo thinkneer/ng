@@ -41,6 +41,28 @@
    ]
   },
   {
+   "id": "sacrificial-protection",
+   "word": "sacrificial protection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sak-ri-FISH-ul pruh-TEK-shun",
+   "short": "protecting a metal by joining it to a more reactive metal that corrodes instead",
+   "senses": [
+    {
+     "meaning": "Connecting iron to a more active metal (zinc, magnesium) with a lower reduction potential, so that metal is oxidised in place of the iron.",
+     "example": "Ships' hulls carry zinc blocks for sacrificial protection.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "galvanisation",
+    "corrosion"
+   ]
+  },
+  {
    "id": "sage",
    "word": "sage",
    "kind": "word",
@@ -101,6 +123,28 @@
     "main",
     "key",
     "chief"
+   ]
+  },
+  {
+   "id": "salt-bridge",
+   "word": "salt bridge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAWLT BRIJ",
+   "short": "a tube of salt jelly that joins two half-cells and keeps both neutral",
+   "senses": [
+    {
+     "meaning": "A U-tube of an inert electrolyte such as KCl in agar that completes the circuit between two half-cells and stops charge building up.",
+     "example": "Remove the salt bridge and the cell's current stops.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electrode",
+    "electrolyte"
    ]
   },
   {
@@ -841,6 +885,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "A change that, once started, can go on by itself without outside energy; ΔG < 0, or a positive cell voltage.",
+     "example": "Rusting is spontaneous; charging a battery is not.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "synonyms": [
@@ -912,6 +964,28 @@
     }
    ],
    "tip": "Also spelt 'staunch'; the adjective 'staunch' (loyal) is a different sense."
+  },
+  {
+   "id": "standard-hydrogen-electrode",
+   "word": "standard hydrogen electrode",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAN-derd HY-druh-jen i-LEK-trohd",
+   "short": "the reference electrode whose potential is taken as zero",
+   "senses": [
+    {
+     "meaning": "Platinum coated with platinum black, dipping in 1 M H⁺ with hydrogen gas at 1 bar bubbling over it; its potential is defined as 0 V at every temperature.",
+     "example": "All standard electrode potentials are measured against the standard hydrogen electrode.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electrode",
+    "electrochemical-series"
+   ]
   },
   {
    "id": "standing-wave",

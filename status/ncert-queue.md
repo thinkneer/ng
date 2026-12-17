@@ -71,7 +71,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [x] physics ch-10 + ch-11 (quick checks now 5/5 and 5/5; dictionary links 20 and 20)
 - [x] physics ch-12 + ch-14 (quick checks now 5/5 and 6/6; dictionary links 22 and 26)
 - [x] physics ch-08 + ch-13 (quick checks now 3/3 and 5/5; dictionary links 21 and 19)
-- [ ] chemistry ch-01 + ch-02 (quick checks 7/9 and 3/9; one more video for ch-01)
+- [x] chemistry ch-01 + ch-02 (quick checks now 9/9 and 9/9; videos 3 and 5; dictionary links 22 and 23)
 - [ ] chemistry ch-03 + ch-04 (quick checks 5/9 and 7/12; ch-03 needs a second video)
 - [ ] chemistry ch-05 + ch-06 (quick checks 6/10 and 1/10)
 - [ ] chemistry ch-07 + ch-08 (quick checks 3/10 and 4/8; one more video each)
@@ -104,7 +104,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
-- 12 chemistry ch-01 + ch-02 (Priority 2) · 2026-12-17 16:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -386,3 +385,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-17 13:26 UTC · Class 12 · Priority 2: physics ch-10 + ch-11 latest rules · 4 quick checks (ch-10: wavefront-shape fill, wavelength in a medium; ch-11: intensity/frequency/metal fill, ng-explain on the threshold), 40 dictionary links (28 new physics entries + 7 physics senses), 5 silent health side notes (eye's refracting media, OCT, pupil diffraction limit, UV-B photons and DNA, electron microscopes), old ch-10 q11 scheme control characters fixed · videos +2 for all (Khan Academy: central maximum, de Broglie wavelength; now 3 + 3) / 0 admin-only / 0 X cards (none credible) · timeline already covered · next: physics ch-12 + ch-14
 - 2026-12-17 14:26 UTC · Class 12 · Priority 2: physics ch-12 + ch-14 latest rules · 6 quick checks (ch-12: ng-explain on Rutherford's failure, de Broglie wavelength in orbit n; ch-14: holes from n_e n_h = n_i², dopant → type fill, ng-explain on why diffusion stops, full-wave peak output), 48 dictionary links (31 new physics entries + 3 physics senses), 3 silent health side notes (radon alpha dose, atomic absorption for blood lead, fever-thermometer bead), hydrogen-series fill cut to 3 columns · videos +3 for all (Khan Academy India: Bohr energy derivation, bands, n-type; now 3 + 4) / 0 admin-only / 0 X cards (none credible) · timeline already covered · next: physics ch-08 + ch-13
 - 2026-12-17 15:25 UTC · Class 12 · Priority 2: physics ch-08 + ch-13 latest rules · 1 quick check (ch-13: Coulomb repulsion of two protons at r fm), 40 dictionary links (19 new physics entries + 5 physics senses), isotopes/isobars/isotones defined, moderator + control rods, 4 silent health side notes (pulse oximeter, X-ray contrast of bone, C-13 urea breath test, Mo-99 → Tc-99m), 1 timeline event (Einstein 1905 E = mc²) · videos +3 for all (khanacademymedicine EM spectrum; Khan Academy mass defect, fission; now 3 + 4) / 0 admin-only / 0 X cards (none credible) · **Physics Priority 2 done** · next: chemistry ch-01 + ch-02
+- 2026-12-17 16:27 UTC · Class 12 · Priority 2: chemistry ch-01 + ch-02 latest rules · 8 quick checks (ch-01: solution-types fill, deviation-pairs fill; ch-02: ng-explain on the salt bridge, log K from E°, cell constant → Λm, α and Ka from Λm, battery fill, ng-explain on zinc vs tin coating), 45 dictionary links (34 new chemistry entries + 4 chemistry senses; chemistry had no real links before), 2 silent health side notes (nerve K⁺ Nernst potential, pacemaker lithium–iodine cell) · videos 4 for all / 0 admin-only (Raoult's law, ideal vs non-ideal, Kohlrausch, rusting) · X cards 1 (Jon Bruner CT of a power bank) · next: chemistry ch-03 + ch-04

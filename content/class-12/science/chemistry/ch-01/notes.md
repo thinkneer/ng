@@ -11,9 +11,21 @@ Most chemistry around you happens in solution: sea water, blood, the acid in a c
 
 ## What a solution is
 
-A solution is a homogeneous mixture: the same composition and the same properties all the way through. In this chapter we deal with binary solutions, which have two components. The one present in the larger amount is the **solvent**, and it decides the physical state of the solution. The other is the **solute**. By convention the solvent gets subscript 1 and the solute subscript 2, so $n_1$ is moles of solvent and $M_2$ is the molar mass of the solute. Keep this straight now and every formula later reads easily.
+A solution is a [[homogeneous mixture|homogeneous-mixture]]: the same composition and the same properties all the way through. In this chapter we deal with binary solutions, which have two components. The one present in the larger amount is the **[[solvent]]**, and it decides the physical state of the solution. The other is the **[[solute]]**. By convention the solvent gets subscript 1 and the solute subscript 2, so $n_1$ is moles of solvent and $M_2$ is the molar mass of the solute. Keep this straight now and every formula later reads easily.
 
-Either component can be a solid, a liquid or a gas, so nine types are possible: air is gas in gas, soda water is gas in liquid, brass is solid in solid. The chapter concentrates on liquid solutions: solids in liquids (sugar in water), gases in liquids (oxygen in water) and liquids in liquids (ethanol in water).
+Either component can be a solid, a liquid or a gas, so nine types are possible: air is gas in gas, soda water is gas in liquid, [[brass]] is solid in solid. The chapter concentrates on liquid solutions: solids in liquids (sugar in water), gases in liquids (oxygen in water) and liquids in liquids (ethanol in water).
+
+```ng-fill
+id: solution-types
+title: Which is the solute, which the solvent?
+cols: Solution | Solute in solvent
+row: Air (oxygen in nitrogen) | [[gas in gas]]
+row: Soda water | [[gas in liquid]]
+row: Brass (zinc in copper) | [[solid in solid]]
+row: Sodium amalgam (mercury in sodium) | [[liquid in solid]]
+row: Camphor vapour in nitrogen | [[solid in gas]]
+row: Saline drip (salt in water) | [[solid in liquid]]
+```
 
 **In one breath:** A solution is a uniform mixture; the solvent (1) is the major component and sets the state, the solute (2) is the minor one.
 
@@ -25,7 +37,7 @@ Either component can be a solid, a liquid or a gas, so nine types are possible: 
 
 **Mole fraction** counts molecules, not grams. It is the moles of one component divided by the total moles, and the fractions of all components add up to 1. It is the natural unit for vapour pressure, as you will see.
 
-**Molarity** is moles of solute per litre of *solution*. It is the handiest unit in the lab because we measure solutions by volume. **Molality** is moles of solute per kilogram of *solvent*.
+**[[Molarity|molarity]]** is moles of solute per litre of *solution*. It is the handiest unit in the lab because we measure solutions by volume. **Molality** is moles of solute per kilogram of *solvent*.
 
 :::formula Mole fraction
 $x_2=\dfrac{n_2}{n_1+n_2}$ , with $x_1+x_2=1$
@@ -35,7 +47,7 @@ Molarity $M=\dfrac{n_2}{V_\text{solution in L}}$ (mol L$^{-1}$)
 Molality $m=\dfrac{n_2}{W_\text{solvent in kg}}=\dfrac{1000\,w_2}{M_2\,w_1}$ (mol kg$^{-1}$), with $w_1$, $w_2$ in grams
 :::
 
-Why keep both molarity and molality? Because liquids expand on heating. The volume of a solution changes with temperature, so its molarity changes too. Mass does not change, so molality, mole fraction and mass percent stay the same at every temperature. That is why the colligative-property formulas later in the chapter use molality.
+Why keep both molarity and [[molality]]? Because liquids expand on heating. The volume of a solution changes with temperature, so its molarity changes too. Mass does not change, so molality, [[mole fraction|mole-fraction]] and mass percent stay the same at every temperature. That is why the colligative-property formulas later in the chapter use molality.
 
 :::tip
 Molality divides by the mass of the **solvent**, not the solution. If 10 g of solute is dissolved to make 100 g of solution, the solvent is 90 g.
@@ -80,13 +92,13 @@ prompt: Which concentration terms do not depend on temperature?
 
 ## How much will dissolve: solubility and Henry's law
 
-Add sugar to water and it dissolves, until at some point no more will. The solution is then **saturated**: dissolving and crystallising go on at the same rate, a dynamic equilibrium. The concentration at that point is the **solubility**.
+Add sugar to water and it dissolves, until at some point no more will. The solution is then **saturated**: dissolving and crystallising go on at the same rate, a dynamic equilibrium. The concentration at that point is the **[[solubility]]**.
 
 What decides solubility? First, the nature of the two substances: "like dissolves like". Polar and ionic solutes dissolve in polar solvents such as water; non-polar solutes such as naphthalene dissolve in benzene. Second, temperature. For a solid, apply Le Chatelier's principle: if dissolving absorbs heat, solubility rises on heating; if it gives out heat, solubility falls. Pressure hardly matters for solids, because solids and liquids are almost incompressible.
 
 Gases are different, and here pressure matters a great deal. Picture a gas sitting above water in a closed cylinder. Push the piston down and more gas molecules strike the surface each second, so more enter the liquid. William Henry put this in numbers.
 
-**Henry's law:** at a constant temperature, the partial pressure of a gas above a liquid is directly proportional to the mole fraction of the gas dissolved in it.
+**[[Henry's law|henrys-law]]:** at a constant temperature, the partial pressure of a gas above a liquid is directly proportional to the mole fraction of the gas dissolved in it.
 
 :::formula Henry's law
 $p=K_H\,x$
@@ -140,11 +152,11 @@ prompt: Does a higher $K_H$ mean a gas is more or less soluble?
 
 ## Vapour pressure of a liquid mixture: Raoult's law
 
-Every liquid in a closed container evaporates until its vapour exerts a steady pressure, the vapour pressure. What happens when two volatile liquids are mixed?
+Every liquid in a closed container evaporates until its vapour exerts a steady pressure, the [[vapour pressure|vapour-pressure]]. What happens when two [[volatile]] liquids are mixed?
 
 Think about the surface. In pure liquid A, the whole surface is A molecules. In a mixture, only a fraction of the surface is A, so fewer A molecules escape each second. It is reasonable to expect A's share of the vapour pressure to shrink in proportion to its share of the molecules. That is exactly Raoult's law.
 
-**Raoult's law:** for a solution of volatile liquids, the partial vapour pressure of each component is directly proportional to its mole fraction in the solution.
+**[[Raoult's law|raoults-law]]:** for a solution of volatile liquids, the partial vapour pressure of each component is directly proportional to its mole fraction in the solution.
 
 :::formula Raoult's law
 $p_1=x_1\,p_1^\circ$ and $p_2=x_2\,p_2^\circ$
@@ -201,6 +213,14 @@ preset: Very different | a=100, b=700
 note: Every line is straight for an ideal solution. The total always lies between $p_1^\circ$ and $p_2^\circ$.
 ```
 
+```ng-video
+id: watch-raoult
+title: Raoult's Law | Solutions | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=9iHiPaiPwmY
+channel: Khan Academy India - English
+note: Then draw the vapour-pressure–composition diagram for two volatile liquids from memory: both partial-pressure lines and the total line, with $p_1^\circ$ and $p_2^\circ$ marked.
+```
+
 ```ng-numerical
 id: raoult-total
 title: Total vapour pressure with fresh numbers
@@ -226,7 +246,7 @@ lines: 3
 
 ## Ideal and non-ideal solutions
 
-A solution that obeys Raoult's law at every composition is called **ideal**. When does that happen? When the attraction between A and B molecules is about the same as A with A and B with B. Then a molecule cannot "tell" who its neighbours are, mixing neither absorbs nor releases heat, and the volumes simply add up: $\Delta_\text{mix}H=0$ and $\Delta_\text{mix}V=0$. Pairs of very similar liquids come close: n-hexane with n-heptane, benzene with toluene, bromoethane with chloroethane.
+A solution that obeys Raoult's law at every composition is called **[[ideal|ideal-solution]]**. When does that happen? When the attraction between A and B molecules is about the same as A with A and B with B. Then a molecule cannot "tell" who its neighbours are, mixing neither absorbs nor releases heat, and the volumes simply add up: $\Delta_\text{mix}H=0$ and $\Delta_\text{mix}V=0$. Pairs of very similar liquids come close: n-hexane with n-heptane, benzene with toluene, bromoethane with chloroethane.
 
 Most real mixtures are not so obliging, and they deviate in one of two directions.
 
@@ -249,7 +269,7 @@ part: 260, 104 | Minimum in total pressure | Negative deviation: A–B attractio
 part: 40, 100 | $p_1^\circ$ | Vapour pressure of pure component 1.
 ```
 
-Those maxima and minima lead to **azeotropes**: mixtures that boil at a constant temperature with the liquid and the vapour having the same composition. Since boiling no longer changes the composition, fractional distillation cannot separate an azeotrope. A large positive deviation gives a maximum in vapour pressure, so the mixture boils at a *lower* temperature than either component: a **minimum-boiling azeotrope**, such as ethanol–water at about 95% ethanol by volume. A large negative deviation gives a **maximum-boiling azeotrope**, such as nitric acid–water at 68% acid by mass, boiling at 393.5 K.
+Those maxima and minima lead to **[[azeotropes|azeotrope]]**: mixtures that boil at a constant temperature with the liquid and the vapour having the same composition. Since boiling no longer changes the composition, fractional distillation cannot separate an azeotrope. A large positive deviation gives a maximum in vapour pressure, so the mixture boils at a *lower* temperature than either component: a **minimum-boiling azeotrope**, such as ethanol–water at about 95% ethanol by volume. A large negative deviation gives a **maximum-boiling azeotrope**, such as nitric acid–water at 68% acid by mass, boiling at 393.5 K.
 
 :::tip
 Link them through vapour pressure: positive deviation → higher vapour pressure → boils more easily → **minimum**-boiling azeotrope. Negative → **maximum**-boiling. Students swap these every year.
@@ -299,11 +319,30 @@ svg: ref: notes#deviation-curves
 time: 4
 ```
 
+```ng-video
+id: watch-ideal-non-ideal
+title: Ideal and Non - Ideal Solutions | Solutions| Grade 12 | Chemistry | Khan Academy
+youtube: https://www.youtube.com/watch?v=PzMmWwaEWLc
+channel: Khan Academy India - English
+note: Then make a two-column table on paper: positive and negative deviation, with the A–B forces, the sign of $\Delta_\text{mix}H$ and $\Delta_\text{mix}V$, the azeotrope and one example each.
+```
+
+```ng-fill
+id: deviation-pairs
+title: Which way does each mixture deviate?
+cols: Mixture | Deviation | Heat on mixing
+row: Benzene + toluene | [[nearly ideal]] | [[about zero]]
+row: Ethanol + acetone | [[positive]] | [[absorbed]]
+row: Carbon disulphide + acetone | [[positive]] | [[absorbed]]
+row: Chloroform + acetone | [[negative]] | [[released]]
+row: Phenol + aniline | [[negative]] | [[released]]
+```
+
 **In one breath:** Ideal means A–B forces equal A–A and B–B. Weaker A–B forces give positive deviation and a minimum-boiling azeotrope; stronger ones give negative deviation and a maximum-boiling azeotrope.
 
 ## Colligative properties: lowering of vapour pressure
 
-Here is the big idea of the chapter. Dissolve a non-volatile solute in a solvent and four properties change: the vapour pressure falls, the boiling point rises, the freezing point falls and an osmotic pressure appears. In dilute solutions all four depend only on *how many* solute particles are present, not on what they are. A mole of glucose and a mole of urea have the same effect. Such properties are called **colligative**, and because they count particles they let us find molar mass.
+Here is the big idea of the chapter. Dissolve a non-volatile solute in a solvent and four properties change: the vapour pressure falls, the boiling point rises, the freezing point falls and an osmotic pressure appears. In dilute solutions all four depend only on *how many* solute particles are present, not on what they are. A mole of glucose and a mole of urea have the same effect. Such properties are called **[[colligative|colligative-property]]**, and because they count particles they let us find molar mass.
 
 Start with vapour pressure. For a non-volatile solute, $p_1=x_1p_1^\circ$. The lowering is $p_1^\circ-p_1=p_1^\circ(1-x_1)=p_1^\circ x_2$. Divide by $p_1^\circ$ and you get the **relative** lowering, which equals the mole fraction of the solute.
 
@@ -430,7 +469,7 @@ step: $T_f=273.15-{{dT:2}}=$ **{{273.15-dT:2}} K** (the freezing point, not just
 
 ## Osmosis and osmotic pressure
 
-Put a raw mango in strong brine and it shrivels; put wilted flowers in fresh water and they revive. Both are **osmosis**: the flow of solvent through a semipermeable membrane, one that lets solvent molecules through but not solute particles. The solvent always moves from the side where it is more concentrated (pure solvent or dilute solution) to the more concentrated solution.
+Put a raw mango in strong brine and it shrivels; put wilted flowers in fresh water and they revive. Both are **osmosis**: the flow of solvent through a [[semipermeable|selectively-permeable]] membrane, one that lets solvent molecules through but not solute particles. The solvent always moves from the side where it is more concentrated (pure solvent or dilute solution) to the more concentrated solution.
 
 ```ng-figure
 id: osmosis
@@ -452,7 +491,7 @@ part: 220, 75 | Piston | The pressure that just stops the flow is the osmotic pr
 part: 128, 176 | Solvent flow | Always from solvent (or dilute) to solution (or concentrated).
 ```
 
-That stopping pressure is the **osmotic pressure**, $\pi$. For dilute solutions it follows an equation that looks just like the gas law.
+That stopping pressure is the **[[osmotic pressure|osmotic-pressure]]**, $\pi$. For dilute solutions it follows an equation that looks just like the gas law.
 
 :::formula Osmotic pressure
 $\pi=CRT=\dfrac{n_2}{V}RT$ , so $M_2=\dfrac{w_2RT}{\pi V}$
@@ -478,9 +517,9 @@ $=$ **$1.66\times10^{5}$ g mol$^{-1}$** [1]
 In $\pi=CRT$ the volume must be in litres and the temperature in kelvin, and $R$ must match the pressure unit (0.083 for bar, 0.0821 for atm).
 :::
 
-Two solutions with the same osmotic pressure are **isotonic**; no net osmosis occurs between them. A 0.9% (mass by volume) sodium chloride solution, normal saline, is isotonic with the fluid inside blood cells, which is why it is safe to inject. In a more concentrated (hypertonic) solution cells lose water and shrink; in a more dilute (hypotonic) one they take in water and swell.
+Two solutions with the same osmotic pressure are **[[isotonic]]**; no net osmosis occurs between them. A 0.9% (mass by volume) sodium chloride solution, normal saline, is isotonic with the fluid inside blood cells, which is why it is safe to inject. In a more concentrated ([[hypertonic]]) solution cells lose water and shrink; in a more dilute ([[hypotonic]]) one they take in water and swell.
 
-Finally, if you press on the solution side with a pressure *greater* than $\pi$, the flow reverses: pure solvent is squeezed out of the solution. This **reverse osmosis** is how sea water is desalinated, using membranes such as cellulose acetate.
+Finally, if you press on the solution side with a pressure *greater* than $\pi$, the flow reverses: pure solvent is squeezed out of the solution. This **[[reverse osmosis|reverse-osmosis]]** is how sea water is desalinated, using membranes such as cellulose acetate.
 
 ```ng-steps
 id: osmosis-steps
@@ -551,7 +590,7 @@ Corrected equations: $\Delta T_b=iK_bm$ , $\Delta T_f=iK_fm$ , $\pi=iCRT$ , $\df
 Dissociation into $n$ ions: $\alpha=\dfrac{i-1}{n-1}$. Association of $n$ molecules: $\alpha=\dfrac{1-i}{1-\frac{1}{n}}$
 :::
 
-So $i$ is greater than 1 for dissociation, less than 1 for association and exactly 1 for solutes like glucose and urea that do neither. For complete dissociation, $i$ is simply the number of ions per formula unit: 2 for $\ce{NaCl}$ and $\ce{KCl}$, 3 for $\ce{CaCl2}$ and $\ce{K2SO4}$, 4 for $\ce{AlCl3}$, 5 for $\ce{Al2(SO4)3}$. This lets you rank solutions at a glance: at the same molality, the one with the largest $i$ has the lowest freezing point, the highest boiling point and the highest osmotic pressure.
+So $i$ is greater than 1 for [[dissociation]], less than 1 for association and exactly 1 for solutes like glucose and urea that do neither. For complete dissociation, $i$ is simply the number of ions per formula unit: 2 for $\ce{NaCl}$ and $\ce{KCl}$, 3 for $\ce{CaCl2}$ and $\ce{K2SO4}$, 4 for $\ce{AlCl3}$, 5 for $\ce{Al2(SO4)3}$. This lets you rank solutions at a glance: at the same molality, the one with the largest $i$ has the lowest freezing point, the highest boiling point and the highest osmotic pressure.
 
 :::tip
 For any electrolyte, write the dissociation equation and the value of $i$ before you touch the formula. Forgetting $i$ for $\ce{NaCl}$ or $\ce{CaCl2}$ is the commonest slip in this chapter.

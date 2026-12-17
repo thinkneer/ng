@@ -641,6 +641,96 @@
    ]
   },
   {
+   "id": "molality",
+   "word": "molality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mo-LAL-i-tee",
+   "short": "moles of solute per kilogram of solvent",
+   "senses": [
+    {
+     "meaning": "The amount of solute, in moles, dissolved in one kilogram of the solvent (unit mol kg⁻¹, written m).",
+     "example": "1 mol of urea in 1 kg of water is a 1 m solution.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Kilograms of solvent, not of solution; it does not change with temperature.",
+   "related": [
+    "molarity",
+    "colligative-property"
+   ]
+  },
+  {
+   "id": "molar-conductivity",
+   "word": "molar conductivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOH-ler kon-duk-TIV-i-tee",
+   "short": "conductivity divided by molar concentration",
+   "senses": [
+    {
+     "meaning": "The conducting power of all the ions from one mole of electrolyte: Λm = κ/c; it rises on dilution.",
+     "example": "Molar conductivity of ethanoic acid rises steeply as the solution is diluted.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "conductivity",
+    "extrapolate"
+   ]
+  },
+  {
+   "id": "molarity",
+   "word": "molarity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mo-LAR-i-tee",
+   "short": "moles of solute in one litre of solution",
+   "senses": [
+    {
+     "meaning": "The amount of solute, in moles, in one litre of the whole solution (unit mol L⁻¹, written M).",
+     "example": "0.5 mol of glucose made up to 1 L of solution is 0.5 M.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "It changes slightly with temperature, because the volume does.",
+   "related": [
+    "molality",
+    "mole-fraction"
+   ]
+  },
+  {
+   "id": "mole-fraction",
+   "word": "mole fraction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOHL FRAK-shun",
+   "short": "the share of all the moles in a mixture that belong to one component",
+   "senses": [
+    {
+     "meaning": "Moles of one component divided by the total moles of every component; all the mole fractions add up to 1.",
+     "example": "In air, nitrogen has a mole fraction of about 0.78.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "molarity",
+    "raoults-law"
+   ]
+  },
+  {
    "id": "monochromatic",
    "word": "monochromatic",
    "kind": "term",

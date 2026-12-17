@@ -144,6 +144,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 87 (chemistry ch-01 + ch-02 latest rules): Class 12 Chemistry had no real dictionary entries at all, so the first chemistry pass costs ~30 new entries; later chemistry chapters can reuse anode, electrolyte, catalyst, equilibrium-type words (catalyst now exists for ch-03).
+- Electrochemistry's prose-only sections (conductivity, batteries, corrosion) took the chapter's own worked example turned into an ng-numerical with fresh numbers, or a 3-column fill; the "why" sections (salt bridge, zinc vs tin) took an ng-explain with an `answer:` because their *In one breath* does not cover the point.
+- Silent health depth fits as side notes (not counted as words): the K⁺ Nernst potential of a nerve (−89 mV at 310 K) and the pacemaker cell; both checked by computation or a known value.
+- No Khan Academy clip on corrosion at Class 12 level (only Grade 10 ones); FranklyChemistry's electrochemistry series teaches the anode/cathode spots on iron exactly.
 - 17 Dec, run 86 (physics ch-08 + ch-13 latest rules): a short chapter's quick checks were already there; the work was links (both had 0 real ones) and the one narrative section (nuclear force) took a numerical that *motivates* the idea (230 N between two protons at 1 fm) rather than restating properties.
 - Check formulas.md "not in boards" lines against the book: ch-13 called isotopes/isobars not in boards though the book defines them in the composition section; definitions added, radioactivity kept out.
 - Khan Academy's main channels (khanacademymedicine, Khan Academy Organic Chemistry, Khan Academy) fill gaps when Khan Academy India has no clip (EM spectrum, mass defect); oEmbed gives the exact channel name.
