@@ -1082,6 +1082,28 @@
    "tip": "Mail here means metal armour, not letters."
   },
   {
+   "id": "cognate",
+   "word": "cognate",
+   "kind": "term",
+   "pos": "noun / adjective",
+   "say": "KOG-nayt",
+   "short": "a word in a related language from the same ancestor word",
+   "senses": [
+    {
+     "meaning": "A word that shares its origin with a word in another language because both grew from one ancestor word; not a borrowing.",
+     "example": "English 'mother' and Sanskrit 'mātā' are cognates.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "indo-european",
+    "grimms-law"
+   ]
+  },
+  {
    "id": "coherent-sources",
    "word": "coherent sources",
    "kind": "term",
@@ -1349,6 +1371,50 @@
    ]
   },
   {
+   "id": "consonant",
+   "word": "consonant",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "KON-suh-nunt",
+   "short": "a speech sound made by stopping or squeezing the air",
+   "senses": [
+    {
+     "meaning": "A speech sound made by blocking or narrowing the air somewhere between the throat and the lips; also a letter that stands for such a sound.",
+     "example": "In 'cat' the sounds /k/ and /t/ are consonants.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "vowel",
+    "place-of-articulation"
+   ]
+  },
+  {
+   "id": "consonant-cluster",
+   "word": "consonant cluster",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "KON-suh-nunt KLUS-ter",
+   "short": "two or more consonant sounds together with no vowel between",
+   "senses": [
+    {
+     "meaning": "A group of consonant sounds said together within a syllable, as /str/ in 'street'. English allows long clusters.",
+     "example": "'Strengths' ends in the cluster /ŋθs/.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "consonant",
+    "syllable"
+   ]
+  },
+  {
    "id": "constructive-interference",
    "word": "constructive interference",
    "kind": "term",
@@ -1368,6 +1434,51 @@
    "related": [
     "destructive-interference",
     "interference"
+   ]
+  },
+  {
+   "id": "content-word",
+   "word": "content word",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "KON-tent WURD",
+   "short": "a word that carries the main meaning: noun, main verb, adjective, adverb",
+   "senses": [
+    {
+     "meaning": "A word with real meaning of its own (noun, main verb, adjective, adverb, question word); content words are normally stressed in speech.",
+     "example": "In 'The train leaves at six', the content words are train, leaves, six.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "function word"
+   ],
+   "related": [
+    "function-word"
+   ]
+  },
+  {
+   "id": "contrastive-stress",
+   "word": "contrastive stress",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "kun-TRAS-tiv STRES",
+   "short": "extra stress on a word to set it against another",
+   "senses": [
+    {
+     "meaning": "Stress placed on a word that would not normally carry it, to contrast it with something else and change what the sentence implies.",
+     "example": "'I wanted TEA, not coffee' uses contrastive stress.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "word-stress"
    ]
   },
   {
