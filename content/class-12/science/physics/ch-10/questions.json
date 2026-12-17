@@ -283,15 +283,15 @@
     "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $d=0.3$ mm, $D=1.5$ m, $\\lambda=600$ nm<br>\n**To find:** $\\beta$; the 4th bright fringe; $\\beta$ when $d$ is doubled\n\n**(i)** <u>Fringe width</u>:\n\n$$\\beta=\\frac{\\lambda D}{d}=\\frac{600\\times10^{-9}\\times1.5}{0.3\\times10^{-3}}$$\n\n$$\\boxed{\\beta=3\\ \\text{mm}}$$\n\n**(ii)** Bright fringes lie at $y_n=n\\beta$ from the centre, so for $n=4$:\n\n$$\\boxed{y_4=4\\beta=12\\ \\text{mm}}$$\n\n**(iii)** $\\beta\\propto 1/d$, so doubling $d$ halves the width:\n\n$$\\boxed{\\beta'=1.5\\ \\text{mm}}$$\n\n<mark>A wider slit separation squeezes the fringes closer together.</mark>\n\n:::tip Your answer must contain\n- $\\beta=\\lambda D/d$ with every unit converted to metres\n- $y_n=n\\beta$ for the bright fringe\n- $\\beta\\propto 1/d$ for the new value\n:::\n\n**Marks are lost for:** forgetting to convert 0.3 mm to metres; $D/\\lambda$ in place of $\\lambda D/d$; giving 6 mm in part (iii).",
     "scheme": [
       {
-        "step": "(i) $\beta=lambda D/d=\boxed{3\text{ mm}}$",
+        "step": "(i) $\\beta=\\lambda D/d=\\boxed{3\\text{ mm}}$",
         "marks": 1
       },
       {
-        "step": "(ii) $y_4=4\beta=\boxed{12\text{ mm}}$",
+        "step": "(ii) $y_4=4\\beta=\\boxed{12\\text{ mm}}$",
         "marks": 1
       },
       {
-        "step": "(iii) $\betapropto1/dRightarrow\boxed{\beta'=1.5\text{ mm}}$",
+        "step": "(iii) $\\beta\\propto1/d\\Rightarrow\\boxed{\\beta'=1.5\\text{ mm}}$",
         "marks": 1
       }
     ],

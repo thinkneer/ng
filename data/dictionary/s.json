@@ -188,6 +188,27 @@
    "tip": "Satire criticises in order to correct; plain humour only amuses."
   },
   {
+   "id": "saturation-current",
+   "word": "saturation current",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sach-uh-RAY-shun KUR-unt",
+   "short": "the largest current, when every emitted electron is collected",
+   "senses": [
+    {
+     "meaning": "The constant photocurrent reached when the collector is positive enough to collect every emitted electron; it grows with intensity.",
+     "example": "The saturation current doubles when the intensity doubles.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "photocurrent"
+   ]
+  },
+  {
    "id": "satyagraha",
    "word": "satyagraha",
    "kind": "word",
@@ -281,6 +302,27 @@
    ],
    "forms": [
     "secluded (adjective)"
+   ]
+  },
+  {
+   "id": "secondary-wavelet",
+   "word": "secondary wavelet",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-un-dree WAYV-lit",
+   "short": "a small wave sent out by one point of a wavefront",
+   "senses": [
+    {
+     "meaning": "A spherical wavelet sent out by a point on a wavefront in Huygens' picture; it moves at the speed of the wave in that medium.",
+     "example": "In glass the secondary wavelets grow more slowly than in air.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "huygens-principle"
    ]
   },
   {
@@ -634,6 +676,27 @@
    ]
   },
   {
+   "id": "snells-law",
+   "word": "Snell's law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SNELZ LAW",
+   "short": "the rule n₁ sin i = n₂ sin r for a ray crossing a boundary",
+   "senses": [
+    {
+     "meaning": "The law of refraction: sin i / sin r = v₁/v₂ = n₂/n₁ is constant for a given pair of media.",
+     "example": "By Snell's law a ray bends towards the normal on entering glass.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "refractive-index"
+   ]
+  },
+  {
    "id": "soft-iron",
    "word": "soft iron",
    "kind": "term",
@@ -866,6 +929,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "stopping-potential",
+   "word": "stopping potential",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STOP-ing puh-TEN-shul",
+   "short": "the reverse voltage that just stops the fastest photoelectrons",
+   "senses": [
+    {
+     "meaning": "The negative collector potential V₀ at which the photocurrent becomes zero; eV₀ = K_max, and it depends on frequency, not intensity.",
+     "example": "A stopping potential of 1.1 V means K_max = 1.1 eV.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "photoelectric-effect",
+    "threshold-frequency"
    ]
   },
   {
@@ -4226,7 +4311,7 @@
    "short": "adding the effects of several causes, each worked out alone",
    "senses": [
     {
-     "meaning": "The rule that the total force or field from many charges is the vector sum of the forces or fields from each charge taken by itself.",
+     "meaning": "The rule that the total effect of several causes is the sum of each taken alone: forces and fields of charges add as vectors, and overlapping waves add their displacements.",
      "example": "By superposition, the field at the centre of a square of equal charges is zero.",
      "subject": "physics",
      "classes": [

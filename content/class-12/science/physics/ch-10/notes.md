@@ -10,7 +10,7 @@ Ray optics explains mirrors and lenses but not why light passing through two sli
 
 ## Wavefronts and Huygens' principle
 
-Drop a stone in a pond and circular ripples spread out. Every point on one ripple is moving up and down in step with every other point on it. A surface joining points that vibrate in the same phase is a **wavefront**. The direction in which the wave travels, the ray, is always perpendicular to the wavefront.
+Drop a stone in a pond and circular ripples spread out. Every point on one ripple is moving up and down in step with every other point on it. A surface joining points that vibrate in the same phase is a **[[wavefront]]**. The direction in which the wave travels, the ray, is always perpendicular to the wavefront.
 
 ```ng-figure
 id: ch10-wavefronts
@@ -26,9 +26,9 @@ part: 270, 90 | Spherical wavefront | Points on it vibrate in the same phase.
 
 A point source sends out **spherical** wavefronts. Far from the source, a small part of a huge sphere is practically flat, so light from a distant source (the Sun, a star) arrives as **plane** wavefronts. A line source (a slit) gives cylindrical wavefronts.
 
-**Huygens' principle** tells us how a wavefront moves on:
+**[[Huygens' principle|huygens-principle]]** tells us how a wavefront moves on:
 
-1. Every point on a wavefront acts as a source of secondary wavelets, which spread out in all directions with the speed of the wave.
+1. Every point on a wavefront acts as a source of [[secondary wavelets|secondary-wavelet]], which spread out in all directions with the speed of the wave.
 2. The new wavefront a short time later is the surface that touches all these wavelets in the forward direction (their forward envelope).
 
 The backward wavelets are ignored; a full wave theory shows their effect cancels.
@@ -39,6 +39,17 @@ title: Huygen's principle of secondary waves | Wave optics | Physics | Khan Acad
 youtube: https://www.youtube.com/watch?v=4JjhiyXcPl8
 channel: Khan Academy India - English
 note: Then draw a plane wavefront, five secondary wavelets on it and the new wavefront as their common tangent.
+```
+
+```ng-fill
+id: wavefront-shapes
+title: Which wavefront?
+cols: Source of light | Shape of the wavefront
+row: A point source close by | [[spherical]]
+row: A distant star or the Sun | [[plane]]
+row: A narrow slit lit from behind | [[cylindrical]]
+row: A point source at the focus of a convex lens, after the lens | [[plane]]
+row: Angle between a ray and its wavefront | [[90°]]
 ```
 
 **In one breath:** A wavefront joins points in the same phase, with rays perpendicular to it; by Huygens' principle every point on it sends out wavelets, and their forward envelope is the next wavefront.
@@ -67,11 +78,11 @@ In triangle ABC, $\sin i=\dfrac{BC}{AC}=\dfrac{v_1\tau}{AC}$. In triangle AEC, $
 $\dfrac{\sin i}{\sin r}=\dfrac{v_1}{v_2}=n_{21}$, and since $n=\dfrac cv$: $n_1\sin i=n_2\sin r$
 :::
 
-This is Snell's law, with a bonus: it shows light travels **slower** in the denser medium ($v_2<v_1$ when $r<i$), the opposite of what Newton's particle theory predicted. Experiments agree with Huygens.
+This is [[Snell's law|snells-law]], with a bonus: it shows light travels **slower** in the denser medium ($v_2<v_1$ when $r<i$), the opposite of what Newton's particle theory predicted. Experiments agree with Huygens. Here $n_{21}=n_2/n_1$, and each [[refractive index]] is $n=c/v$.
 
 For **reflection**, the wavelet from A grows in the same medium, so its radius $AE$ equals $BC=v\tau$. The two right-angled triangles ABC and AEC share the hypotenuse AC and have equal sides, so they are congruent, and the angle of incidence equals the angle of reflection.
 
-The frequency does not change on refraction, because it is set by the source. Since $v=\nu\lambda$, the wavelength shortens in a denser medium: $\lambda_2=\lambda_1v_2/v_1$.
+The [[frequency]] does not change on refraction, because it is set by the source. Since $v=\nu\lambda$, the [[wavelength]] shortens in a denser medium: $\lambda_2=\lambda_1v_2/v_1$.
 
 :::skeleton Answer skeleton: Snell's law using Huygens (3 marks)
 Diagram: incident wavefront AB, surface AC, wavelet of radius $v_2\tau$ about A, refracted wavefront CE, angles $i$ and $r$ marked [1]
@@ -108,13 +119,27 @@ svg: ref: notes#ch10-huygens
 time: 4
 ```
 
+```ng-numerical
+id: wavelength-in-glass
+title: What changes when light enters a medium
+question: Yellow light of wavelength 589 nm in air enters a medium of refractive index {{n}}. Find its wavelength in the medium. (Its frequency stays the same.)
+var: n | 1.3 | 1.7 | 0.05
+answer: 589/n
+unit: nm
+dp: 0
+step: $\nu$ is fixed by the source, and $v=c/n$, so $\lambda'=\dfrac{v}{\nu}=\dfrac{\lambda}{n}$
+step: $\lambda'=\dfrac{589}{ {{n}} }=$ **{{589/n:0}} nm**
+```
+
+<aside class="side-note"><b>Side note:</b> The eye is a stack of media: light slows from air into the cornea ($n\approx1.38$), the watery aqueous humour ($1.34$) and the lens ($1.41$). Most of the bending happens at the air–cornea surface, where the change in speed is largest; that is why the cornea, not the lens, does about two-thirds of the eye's focusing, and why swimmers see blurred under water.</aside>
+
 **In one breath:** Huygens' construction gives $\sin i/\sin r=v_1/v_2$, which is Snell's law and shows light is slower in a denser medium; for reflection the congruent triangles give $i=r$.
 
 ## Coherent sources and interference
 
-When two waves overlap, the resulting displacement at each point is the sum of the individual ones (**superposition**). Where crest meets crest the waves reinforce (**constructive interference**, bright); where crest meets trough they cancel (**destructive interference**, dark).
+When two waves overlap, the resulting displacement at each point is the sum of the individual ones (**[[superposition]]**). Where crest meets crest the waves reinforce (**[[constructive interference|constructive-interference]]**, bright); where crest meets trough they cancel (**[[destructive interference|destructive-interference]]**, dark).
 
-Whether a point is bright or dark depends on the **path difference** $\Delta x$ from the two sources, which sets the phase difference $\phi$.
+Whether a point is bright or dark depends on the **[[path difference|path-difference]]** $\Delta x$ from the two sources, which sets the [[phase difference|phase-difference]] $\phi$.
 
 :::formula Conditions for interference
 Phase difference $\phi=\dfrac{2\pi}{\lambda}\Delta x$
@@ -124,9 +149,9 @@ Constructive (bright): $\Delta x=n\lambda$, $\phi=2n\pi$ · destructive (dark): 
 Resultant intensity: $I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi$; for equal sources $I=4I_0\cos^2\dfrac\phi2$
 :::
 
-For a steady pattern the phase difference at each point must stay the same in time. Sources that keep a **constant phase difference** are **coherent**. Two separate bulbs are not: the light from each comes from billions of atoms emitting at random, so the phase difference changes about $10^8$ times a second and the pattern averages out to uniform brightness. Coherent sources are made by taking two parts of the light from a single source, as Young did with two slits.
+For a steady pattern the phase difference at each point must stay the same in time. Sources that keep a **constant phase difference** are **[[coherent|coherent-sources]]**. Two separate bulbs are not: the light from each comes from billions of atoms emitting at random, so the phase difference changes about $10^8$ times a second and the pattern averages out to uniform brightness. Coherent sources are made by taking two parts of the light from a single source, as Young did with two slits.
 
-Conditions for a sustained interference pattern: the sources must be coherent, of the same wavelength, of nearly equal amplitude (so the dark fringes are really dark), and close together.
+Conditions for a sustained interference pattern: the sources must be coherent, of the same wavelength, of nearly equal [[amplitude]] (so the dark fringes are really dark), and close together.
 
 ```ng-numerical
 id: resultant-intensity
@@ -141,11 +166,13 @@ step: $\phi=\dfrac{2\pi}{\lambda}\cdot\dfrac{\lambda}{ {{k}} }={{phi:3}}$ rad
 step: $I=4I_0\cos^2\dfrac{\phi}{2}=$ **{{4*cos(phi/2)^2:2}} $I_0$**
 ```
 
+<aside class="side-note"><b>Side note:</b> Eye clinics scan the retina with interference. Optical coherence tomography splits low-coherence infrared light into two beams, one into the eye and one to a mirror; fringes appear only when the two paths match to within a few micrometres, so the machine maps the retina's layers depth by depth, without a cut.</aside>
+
 **In one breath:** Waves add: path difference $n\lambda$ gives bright, $(n+\frac12)\lambda$ gives dark; a steady pattern needs coherent sources, which come from splitting light from one source.
 
 ## Young's double-slit experiment
 
-Young passed light from one slit S through two narrow slits S₁ and S₂, a small distance $d$ apart, onto a screen a distance $D$ away. The two slits act as coherent sources, and the screen shows alternate bright and dark bands (fringes).
+Young passed light from one slit S through two narrow slits S₁ and S₂, a small distance $d$ apart, onto a screen a distance $D$ away. The two slits act as coherent sources, and the screen shows alternate bright and dark bands ([[fringes|fringe-width]]). Sharp fringes need [[monochromatic]] light.
 
 ```ng-figure
 id: ch10-ydse
@@ -159,7 +186,7 @@ part: 300, 68 | Point P on the screen | Path difference yd/D.
 part: 306, 100 | Central bright fringe | Zero path difference; fringe width λD/d.
 ```
 
-For a point P at height $y$ above the centre, with $D\gg d$, the path difference is $S_2P-S_1P\approx\dfrac{yd}{D}$. Bright fringes are where this is $n\lambda$, dark ones where it is $(n+\tfrac12)\lambda$. The distance between two neighbouring bright (or dark) fringes is the **fringe width** $\beta$. For the board you need the result, not the derivation.
+For a point P at height $y$ above the centre, with $D\gg d$, the path difference is $S_2P-S_1P\approx\dfrac{yd}{D}$. Bright fringes are where this is $n\lambda$, dark ones where it is $(n+\tfrac12)\lambda$. The distance between two neighbouring bright (or dark) fringes is the **fringe width** $\beta$, which measures how spread out the [[interference]] pattern is. For the board you need the result, not the derivation.
 
 :::formula Young's double slit
 Fringe width $\beta=\dfrac{\lambda D}{d}$
@@ -238,7 +265,7 @@ time: 3
 
 ## Diffraction at a single slit
 
-Light passing through a single narrow slit also spreads out and forms a pattern on a distant screen: a broad bright central band with weaker bands on either side. This bending of waves around edges into the geometrical shadow is **diffraction**.
+Light passing through a single narrow slit also spreads out and forms a pattern on a distant screen: a broad bright central band with weaker bands on either side. This bending of waves around edges into the geometrical shadow is **[[diffraction]]**.
 
 Huygens' principle explains it. Treat every point of the slit (width $a$) as a source of wavelets. At the centre of the screen they all arrive in phase, so it is bright. Now look at a direction $\theta$ where the path difference between the two edges is $a\sin\theta=\lambda$. Split the slit into two halves: for every point in the upper half there is a point in the lower half whose wavelet is half a wavelength behind, so the pairs cancel and the screen is dark. In the same way there is darkness wherever $a\sin\theta$ is a whole number of wavelengths.
 
@@ -258,7 +285,7 @@ part: 105, 25 | Double-slit fringes | Equal width and equal brightness.
 part: 295, 18 | Single-slit central maximum | Twice as wide as the others; width 2λD/a.
 ```
 
-The central maximum is twice as wide as the others, and the secondary maxima get much fainter. A narrower slit gives a **wider** central maximum.
+The [[central maximum]] is twice as wide as the others, and the secondary maxima get much fainter: their [[intensity]] falls quickly. A narrower slit gives a **wider** central maximum.
 
 ```ng-compare
 id: interference-vs-diffraction
@@ -303,6 +330,16 @@ meaning: Interference: waves from **two** coherent sources.
 meaning: Diffraction: wavelets from **one** wavefront bending round an edge.
 prompt: What is the basic difference between interference and diffraction?
 ```
+
+```ng-video
+id: watch-central-maximum
+title: Worked example: Size and Intensity of central maximum | Wave Optics | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=LjQKxEcAEOA
+channel: Khan Academy India - English
+note: Then, on paper, find the width of the central maximum for a 0.2 mm slit, 600 nm light and a screen 2 m away, and say what happens if the slit is halved.
+```
+
+<aside class="side-note"><b>Side note:</b> Your pupil is a small round opening, so even a perfect eye spreads a point of light into a tiny disc. With a 3 mm pupil and 550 nm light, $\lambda/a\approx2\times10^{-4}$ rad, under one minute of arc: close to the finest detail healthy eyes resolve. Diffraction sets a limit no lens can beat; only a wider opening, like a bigger telescope mirror, sees finer detail.</aside>
 
 ```ng-explain
 id: explain-coherent

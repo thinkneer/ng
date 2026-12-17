@@ -200,6 +200,28 @@
    ]
   },
   {
+   "id": "path-difference",
+   "word": "path difference",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAATH DIF-runs",
+   "short": "how much farther one wave travels than another to reach a point",
+   "senses": [
+    {
+     "meaning": "The difference in distances from two sources to a point; it sets the phase difference φ = (2π/λ)Δx and so decides bright or dark.",
+     "example": "A path difference of 2λ gives a bright fringe.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "phase-difference",
+    "interference"
+   ]
+  },
+  {
    "id": "pathetic",
    "word": "pathetic",
    "kind": "word",
@@ -413,6 +435,27 @@
    ]
   },
   {
+   "id": "phase-difference",
+   "word": "phase difference",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAYZ DIF-runs",
+   "short": "how far one wave is ahead of another in its cycle, as an angle",
+   "senses": [
+    {
+     "meaning": "The difference in phase angle between two waves at a point; 0, 2π, 4π … give reinforcement, π, 3π … cancellation.",
+     "example": "Waves with a phase difference of π cancel if their amplitudes are equal.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "path-difference"
+   ]
+  },
+  {
    "id": "phasor",
    "word": "phasor",
    "kind": "term",
@@ -460,6 +503,50 @@
    ]
   },
   {
+   "id": "photocurrent",
+   "word": "photocurrent",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOH-toh-kur-unt",
+   "short": "the current carried by electrons that light has knocked out",
+   "senses": [
+    {
+     "meaning": "The current due to photoelectrons collected at the anode; it is proportional to the intensity of light of a given frequency.",
+     "example": "Brighter light gives a larger photocurrent.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "saturation-current"
+   ]
+  },
+  {
+   "id": "photoelectric-effect",
+   "word": "photoelectric effect",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-toh-i-LEK-trik i-FEKT",
+   "short": "light knocking electrons out of a metal surface",
+   "senses": [
+    {
+     "meaning": "Emission of electrons from a metal when light of high enough frequency falls on it; explained by photons, K_max = hν − φ₀.",
+     "example": "A light meter works by the photoelectric effect.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "work-function",
+    "stopping-potential",
+    "photon"
+   ]
+  },
+  {
    "id": "phytoplankton",
    "word": "phytoplankton",
    "kind": "term",
@@ -493,6 +580,27 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "plancks-constant",
+   "word": "Planck's constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PLANKS KON-stunt",
+   "short": "the number h = 6.63 × 10⁻³⁴ J s linking a photon's energy to its frequency",
+   "senses": [
+    {
+     "meaning": "The constant h = 6.63 × 10⁻³⁴ J s in E = hν and λ = h/p; Millikan measured it from the slope h/e of stopping potential against frequency.",
+     "example": "Planck's constant is so small that single photons go unnoticed in daily life.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "photon"
    ]
   },
   {
@@ -2083,6 +2191,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "A quantum of light of energy E = hν = hc/λ and momentum h/λ; it moves at c and has no charge or rest mass.",
+     "example": "A 1 mW laser emits about 3 × 10¹⁵ photons a second.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],

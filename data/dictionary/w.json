@@ -70,6 +70,28 @@
    ]
   },
   {
+   "id": "wavefront",
+   "word": "wavefront",
+   "kind": "term",
+   "pos": "noun",
+   "say": "WAYV-frunt",
+   "short": "a surface joining points of a wave that vibrate in the same phase",
+   "senses": [
+    {
+     "meaning": "The locus of points vibrating in the same phase; rays are always perpendicular to it. A point source gives spherical wavefronts, a distant source plane ones.",
+     "example": "Sunlight reaches a classroom window as plane wavefronts.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "huygens-principle",
+    "secondary-wavelet"
+   ]
+  },
+  {
    "id": "wavelength",
    "word": "wavelength",
    "kind": "term",
@@ -100,11 +122,41 @@
      "classes": [
       "9"
      ]
+    },
+    {
+     "meaning": "For light, the distance between two crests; it shortens to λ/n in a medium, while the frequency stays fixed by the source.",
+     "example": "600 nm light has a wavelength of 450 nm in water.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
     "frequency",
     "electromagnetic-spectrum"
+   ]
+  },
+  {
+   "id": "wave-particle-duality",
+   "word": "wave–particle duality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "WAYV PAR-ti-kul dyoo-AL-i-tee",
+   "short": "light and matter behaving as waves in some experiments and particles in others",
+   "senses": [
+    {
+     "meaning": "The dual nature of radiation and matter: light interferes like a wave but delivers energy in photons; electrons are particles yet diffract like waves.",
+     "example": "The photoelectric effect and Young's fringes together show wave–particle duality.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "photon",
+    "matter-wave"
    ]
   },
   {
@@ -586,6 +638,28 @@
     }
    ],
    "tip": "Usually after 'pass' or 'come through'."
+  },
+  {
+   "id": "work-function",
+   "word": "work function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "WURK FUNK-shun",
+   "short": "the least energy needed to pull an electron out of a metal",
+   "senses": [
+    {
+     "meaning": "The minimum energy φ₀ needed to free an electron from a metal surface, usually in eV; φ₀ = hν₀.",
+     "example": "Caesium has a low work function, about 2.1 eV.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "threshold-frequency",
+    "photoelectric-effect"
+   ]
   },
   {
    "id": "work-ones-fingers-to-the-bone",

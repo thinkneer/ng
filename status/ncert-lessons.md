@@ -134,6 +134,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 76 were folded into Lessons on 17 Dec 2026 (run 76). Next condense at run 84 or 40 lines._
+- 17 Dec, Priority 2 physics ch-10 + ch-11: optics and modern physics needed 28 new entries for 40 links; a widened sense (superposition: charges and waves; quantisation: charge and photons) beats a second physics sense on the same entry.
+- A qualitative section ("why the wave picture fails", "wavefronts") takes an ng-fill or ng-explain, not a forced numerical; a refraction section gets a one-line numerical on λ/n with the frequency trap stated in step 1.
+- Old ch-10 q11 scheme still had `\x08eta`/`\x08oxed` and bare `lambda`, `propto`, `Rightarrow`: scan decoded strings for control characters AND for TeX command words without a backslash.
+- Health fits optics and photons cleanly: cornea vs lens focusing, OCT (interference), pupil diffraction limit, UV-B photon energy vs red light (sunburn is per photon, not per brightness), electron microscopes for viruses.
+- Khan Academy India has worked-example clips per Wave Optics topic; for de Broglie the plain "Khan Academy Physics" channel came up; oEmbed titles may carry double spaces: copy them exactly.
 - 17 Dec, Priority 2 physics ch-06 + ch-07: both chapters had 0 real links again; 23 new entries were enough for 40 links. Check `not_in_syllabus` before writing entries (eddy currents, LC oscillations are out; I dropped Q-factor and bandwidth because the notes never teach them).
 - Before adding a quick check, read the section's existing numericals: ch-07's LCR numerical already asked for average power, so the power-section check became a coil (R, L) on the mains instead.
 - A 4-column ng-fill WARNs as wider than the screen: fold two columns into one cell ("lags π/2; no power"), each cell one whole [[…]].

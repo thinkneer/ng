@@ -10,7 +10,7 @@ By 1900 light was firmly a wave: it interferes and diffracts. Then the photoelec
 
 ## Electron emission and the photoelectric effect
 
-Metals have free electrons, but these cannot simply leave the surface: the positive ions hold them back. The minimum energy needed to pull an electron out of a metal is its **work function** $\phi_0$, usually quoted in electron volts (1 eV $=1.6\times10^{-19}$ J). Caesium has about 2.1 eV, zinc and copper around 4–5 eV. Electrons can get this energy by heating (thermionic emission), by a strong field (field emission) or from light (**photoelectric emission**).
+Metals have free electrons, but these cannot simply leave the surface: the positive ions hold them back. The minimum energy needed to pull an electron out of a metal is its **[[work function|work-function]]** $\phi_0$, usually quoted in [[electron volts|electron-volt]] (1 eV $=1.6\times10^{-19}$ J). Caesium has about 2.1 eV, zinc and copper around 4–5 eV. Electrons can get this energy by heating ([[thermionic emission|thermionic-emission]]), by a strong field ([[field emission|field-emission]]) or from light (**[[photoelectric emission|photoelectric-effect]]**).
 
 Hertz first noticed that ultraviolet light helped sparks jump between electrodes; Hallwachs and Lenard then showed that light falling on a metal surface knocks out electrons.
 
@@ -26,12 +26,12 @@ part: 40, 40 | Incident light | Frequency ν must exceed ν₀.
 part: 130, 165 | Microammeter | Reads the photocurrent.
 ```
 
-In the apparatus, light shines on the emitter C inside an evacuated tube, and the electrons are collected at A, giving a photocurrent read by a microammeter. The potential of A relative to C can be varied, positive or negative. The experiments gave these results:
+In the apparatus, light shines on the emitter C inside an evacuated tube, and the electrons are collected at A, giving a [[photocurrent]] read by a microammeter. The potential of A relative to C can be varied, positive or negative. The experiments gave these results:
 
-- **Intensity**: for a given frequency, the photocurrent is proportional to the intensity of the light.
-- **Potential**: as A is made more positive, the current rises to a **saturation** value when all emitted electrons are collected. Making A negative reduces the current, and at a certain negative potential, the **stopping potential** $V_0$, it falls to zero. Then even the fastest electrons are turned back, so $eV_0$ equals their maximum kinetic energy.
-- **Frequency**: $V_0$ (so the maximum kinetic energy) depends on the frequency of the light but not on its intensity. It increases linearly with frequency.
-- **Threshold**: for each metal there is a **threshold frequency** $\nu_0$ below which no electrons come out at all, however intense the light.
+- **Intensity**: for a given frequency, the photocurrent is proportional to the [[intensity]] of the light.
+- **Potential**: as A is made more positive, the current rises to a **[[saturation|saturation-current]]** value when all emitted electrons are collected. Making A negative reduces the current, and at a certain negative potential, the **[[stopping potential|stopping-potential]]** $V_0$, it falls to zero. Then even the fastest electrons are turned back, so $eV_0$ equals their maximum kinetic energy.
+- **Frequency**: $V_0$ (so the maximum kinetic energy) depends on the [[frequency]] of the light but not on its intensity. It increases linearly with frequency.
+- **Threshold**: for each metal there is a **[[threshold frequency|threshold-frequency]]** $\nu_0$ below which no electrons come out at all, however intense the light.
 - **No delay**: emission starts instantly (within about $10^{-9}$ s), even with very dim light.
 
 ```ng-figure
@@ -54,6 +54,17 @@ channel: Khan Academy India - English
 note: Then draw the photocurrent against collector potential for two intensities and mark the stopping potential.
 ```
 
+```ng-fill
+id: intensity-or-frequency
+title: What does each result depend on?
+cols: Quantity measured | Depends on
+row: Photocurrent at a fixed frequency | [[intensity of the light]]
+row: Saturation current | [[intensity of the light]]
+row: Stopping potential $V_0$ | [[frequency of the light]]
+row: Threshold frequency $\nu_0$ | [[the metal (its work function)]]
+row: Delay before emission starts | [[nothing: it is instant]]
+```
+
 **In one breath:** Light ejects electrons from a metal; the current grows with intensity, but the stopping potential (maximum kinetic energy) depends only on frequency, there is a threshold frequency, and there is no time lag.
 
 ## Why the wave picture fails
@@ -66,11 +77,18 @@ In the wave picture, light energy is spread evenly over the wavefront and its in
 
 All three observations contradict the wave picture.
 
+```ng-explain
+id: explain-no-threshold
+prompt: In three lines, explain why the wave picture cannot explain a threshold frequency, and how the photon picture does.
+lines: 3
+answer: In the wave picture energy arrives continuously, so even low-frequency light, if bright enough or given enough time, should free electrons: no threshold. In the photon picture one photon gives its whole energy $h\nu$ to one electron; if $h\nu<\phi_0$ no single photon can free it, however many arrive.
+```
+
 **In one breath:** A wave spreads energy smoothly, so it predicts intensity-dependent energies, no threshold and a time lag, all of which are wrong.
 
 ## Einstein's photoelectric equation
 
-Einstein proposed that light energy comes in packets, **photons**, each carrying energy $h\nu$, where $h=6.63\times10^{-34}$ J s is Planck's constant. A photon gives all its energy to one electron in a single collision. Part of it, at least $\phi_0$, is used to get the electron out; the rest is kinetic energy. The fastest electrons are those that lose only $\phi_0$.
+Einstein proposed that light energy comes in packets, **[[photons|photon]]**, each carrying energy $h\nu$, where $h=6.63\times10^{-34}$ J s is [[Planck's constant|plancks-constant]]. A photon gives all its energy to one electron in a single collision. Part of it, at least $\phi_0$, is used to get the electron out; the rest is kinetic energy. The fastest electrons are those that lose only $\phi_0$.
 
 <aside class="discovery discovery--story" id="story-einstein"><span class="discovery__kicker">True story · Bern, 1905</span><b class="discovery__title">The patent clerk who said light comes in packets</b>
 <svg class="story__strip" viewBox="0 0 360 144" role="img" aria-label="Three panels: a clerk at a desk with papers marked 1905; packets of light knocking electrons out of a metal plate; a Nobel medal marked 1921" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(4,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><circle cx="36" cy="34" r="9"/><path d="M36,43 V70 M36,70 L28,96 M36,70 L44,96"/><path d="M25,60 L36,50 L48,58"/><path d="M46,62 H104 M56,62 V96 M98,62 V96"/><path d="M62,50 h16 v12 h-16 Z M80,46 h16 v16 h-16 Z" stroke-width="1.5"/><text x="80" y="34" font-size="11" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">1905</text></g><text x="60.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1905: a clerk's</text><text x="60.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">spare-time paper</text><g transform="translate(123,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><rect x="70" y="20" width="12" height="76" class="uf" fill="currentColor" stroke="none" opacity="0.35"/><rect x="70" y="20" width="12" height="76"/><path d="M8,34 q4,-5 8,0 t8,0 t8,0 t8,0" stroke="#E0B400" stroke-width="3"/><path d="M44,34 l6,0 m-4,-4 l4,4 l-4,4" /><path d="M8,58 q4,-5 8,0 t8,0 t8,0 t8,0" stroke="#E0B400" stroke-width="3"/><path d="M44,58 l6,0 m-4,-4 l4,4 l-4,4" /><path d="M8,82 q4,-5 8,0 t8,0 t8,0 t8,0" stroke="#E0B400" stroke-width="3"/><path d="M44,82 l6,0 m-4,-4 l4,4 l-4,4" /><circle cx="96" cy="40" r="4" fill="currentColor"/><path d="M100,38 l8,-6"/><circle cx="96" cy="72" r="4" fill="currentColor"/><path d="M100,72 l8,4"/></g><text x="179.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">Light comes in</text><text x="179.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">packets of hf</text><g transform="translate(242,4)"><rect x="0" y="0" width="113" height="104" rx="10" stroke-width="1.5"/><path d="M46,20 L52,38 M66,20 L60,38" class="u"/><circle cx="56" cy="58" r="22" fill="#E0B400" stroke="currentColor"/><circle cx="56" cy="58" r="16"/><text x="56" y="62" font-size="11" text-anchor="middle" fill="currentColor" stroke="none" font-weight="700">1921</text></g><text x="298.5" y="123" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">Nobel for this,</text><text x="298.5" y="137" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">not relativity</text></svg>
@@ -85,7 +103,7 @@ $K_\text{max}=h\nu-\phi_0=eV_0$
 Work function and threshold: $\phi_0=h\nu_0=\dfrac{hc}{\lambda_0}$
 :::
 
-Every observation now follows:
+The energy comes in fixed lumps, a [[quantisation]] of light. Every observation now follows:
 
 - If $h\nu<\phi_0$ no single photon can free an electron, however many arrive: that is the threshold, $\nu_0=\phi_0/h$.
 - $K_\text{max}$ depends on $h\nu$, so on frequency, and rises linearly with it.
@@ -197,6 +215,10 @@ Handy form: $E(\text{eV})=\dfrac{1240}{\lambda(\text{nm})}$
 - In a photon–particle collision, energy and momentum are conserved, but the number of photons need not be (they can be absorbed or created).
 - A more intense beam has more photons crossing unit area per second, not more energetic ones.
 
+The [[momentum]] $h/\lambda$ is tiny for one photon, but a strong beam presses measurably on a mirror. Across the [[electromagnetic spectrum|electromagnetic-spectrum]], photon energy rises from radio to gamma rays.
+
+<aside class="side-note"><b>Side note:</b> Sunburn is a photon-energy effect, not a brightness effect. A UV-B photon (about 300 nm) carries $1240/300\approx4.1$ eV, enough to lock two neighbouring bases of DNA together (a thymine dimer) and garble the code there; a red photon (700 nm) carries only 1.8 eV, so hours under a bright red lamp do no such harm. Sunscreen works by absorbing those high-energy photons.</aside>
+
 ```ng-numerical
 id: photons-per-second
 title: Photons per second from a source
@@ -214,7 +236,7 @@ step: $n=\dfrac{P}{E}=\dfrac{ {{P}}\times10^{-3} }{ {{E}} }=$ **{{P*1e-3/E}} pho
 
 ## Matter waves: the de Broglie relation
 
-Light behaves as a wave (interference, diffraction) and as particles (photoelectric effect). In 1924 de Broglie suggested that nature is symmetric: moving particles of matter should also have a wave nature. He proposed that a particle of momentum $p$ has a wavelength given by the same relation as a photon.
+Light behaves as a wave (interference, diffraction) and as particles (photoelectric effect). In 1924 de Broglie suggested that nature is symmetric: moving particles of matter should also have a wave nature: [[wave–particle duality|wave-particle-duality]] for matter too. He proposed that a particle of momentum $p$ has a wavelength, its [[de Broglie wavelength|de-broglie-wavelength]], given by the same relation as a photon.
 
 :::formula de Broglie wavelength
 $\lambda=\dfrac{h}{p}=\dfrac{h}{mv}$
@@ -224,7 +246,7 @@ From kinetic energy $K$: $\lambda=\dfrac{h}{\sqrt{2mK}}$;   charge $q$ accelerat
 Electron through $V$ volts: $\lambda=\dfrac{1.227}{\sqrt V}$ nm
 :::
 
-For everyday objects $\lambda$ is absurdly small. A 0.12 kg ball at 20 m s⁻¹ has $\lambda\approx2.8\times10^{-34}$ m, far too small to detect, which is why we never see a cricket ball diffract. For an electron accelerated through 100 V, $\lambda\approx0.12$ nm, about the spacing of atoms in a crystal, so crystals can diffract electrons. Electron diffraction has been observed, confirming matter waves (the experimental details are not in the board syllabus).
+For everyday objects $\lambda$ is absurdly small. A 0.12 kg ball at 20 m s⁻¹ has $\lambda\approx2.8\times10^{-34}$ m, far too small to detect, which is why we never see a cricket ball diffract. For an electron accelerated through 100 V, $\lambda\approx0.12$ nm, about the spacing of atoms in a crystal, so crystals can diffract electrons. Electron diffraction has been observed, confirming [[matter waves|matter-wave]] (the experimental details are not in the board syllabus).
 
 :::skeleton Worked example: de Broglie wavelength of an electron
 *An electron is accelerated from rest through 54 V. Find its de Broglie wavelength.*
@@ -234,7 +256,7 @@ $\lambda=\dfrac{1.227}{\sqrt V}$ nm [½]
 $=\dfrac{1.227}{\sqrt{54}}=\dfrac{1.227}{7.35}=$ **0.167 nm** [½]
 :::
 
-Comparing particles: for the same accelerating voltage, $\lambda=h/\sqrt{2mqV}$, so a lighter particle (or one with less charge) has a longer wavelength: $\lambda_e>\lambda_p>\lambda_\alpha$. For the same kinetic energy, the lighter particle again has the longer wavelength; for the same momentum, all have the same wavelength.
+Comparing particles: for the same accelerating voltage, $\lambda=h/\sqrt{2mqV}$, so a lighter particle (or one with less charge) has a longer wavelength: $\lambda_e>\lambda_p>\lambda_\alpha$. For the same [[kinetic energy|kinetic-energy]], the lighter particle again has the longer wavelength; for the same momentum, all have the same wavelength.
 
 :::tip Same what?
 Read the question carefully: same **momentum** means same $\lambda$; same **kinetic energy** means $\lambda\propto1/\sqrt m$; same **voltage** means $\lambda\propto1/\sqrt{mq}$.
@@ -266,6 +288,16 @@ title: de Broglie wavelength
 trick: **"λ = h/p — remember the HP printer"**
 meaning: $\lambda=\dfrac hp=\dfrac{h}{mv}=\dfrac{h}{\sqrt{2mK}}$; through a voltage $V$: $\dfrac{h}{\sqrt{2mqV}}$.
 prompt: Write the de Broglie relation and its form for a charge accelerated through V.
+```
+
+<aside class="side-note"><b>Side note:</b> Light cannot show detail much smaller than its own wavelength (about 500 nm), so a light microscope just sees bacteria but not most viruses, which are about 100 nm across. Electrons accelerated through tens of kilovolts have wavelengths of a few picometres; electron microscopes use them to image viruses, cell membranes and even the shapes of protein molecules.</aside>
+
+```ng-video
+id: watch-de-broglie
+title: De Broglie wavelength  | Physics | Khan Academy
+youtube: https://www.youtube.com/watch?v=iTRxuBxttj8
+channel: Khan Academy Physics
+note: Then work out on paper the de Broglie wavelength of an electron accelerated through 150 V, and of a 60 g ball at 30 m/s, and compare them with the size of an atom.
 ```
 
 ```ng-fill

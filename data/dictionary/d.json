@@ -32,6 +32,28 @@
    ]
   },
   {
+   "id": "de-broglie-wavelength",
+   "word": "de Broglie wavelength",
+   "kind": "term",
+   "pos": "noun",
+   "say": "duh BROY WAYV-length",
+   "short": "the wavelength λ = h/p of a moving particle",
+   "senses": [
+    {
+     "meaning": "The wavelength of a matter wave, λ = h/p = h/√(2mK); for an electron through V volts, about 1.227/√V nm.",
+     "example": "An electron through 100 V has a de Broglie wavelength of 0.12 nm.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "matter-wave",
+    "plancks-constant"
+   ]
+  },
+  {
    "id": "deadlock",
    "word": "deadlock",
    "kind": "word",
@@ -164,6 +186,28 @@
    "opposites": [
     "hopeful",
     "cheerful"
+   ]
+  },
+  {
+   "id": "destructive-interference",
+   "word": "destructive interference",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dis-TRUK-tiv in-ter-FEER-uns",
+   "short": "waves meeting out of step and cancelling each other",
+   "senses": [
+    {
+     "meaning": "Overlap of waves half a cycle apart (path difference (n + ½)λ), giving minimum intensity: a dark fringe.",
+     "example": "Noise-cancelling headphones use destructive interference of sound.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "constructive-interference",
+    "interference"
    ]
   },
   {
@@ -1560,6 +1604,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The spreading of light round an edge or through a narrow opening into the geometrical shadow; a slit of width a gives dark bands where a sin θ = nλ.",
+     "example": "Light through a 0.1 mm slit shows clear diffraction.",
+     "subject": "physics",
+     "classes": [
+      "12"
      ]
     }
    ],
