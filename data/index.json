@@ -15536,11 +15536,40 @@
                       "number": 3,
                       "title": "Fluid Flow",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "Viscosity and laminar flow (f = 64/Re) · turbulence, the sublayer and Colebrook · local losses from momentum (Borda–Carnot) · Kv, Venturis and orifices · series and parallel networks, balancing · water hammer (Joukowsky) · cavitation and NPSH · Gulf district cooling",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "derive": 2,
+                        "figure": 2,
+                        "draw": 2,
+                        "numerical": 7,
+                        "graph": 1,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "fill": 1,
+                        "steps": 1
+                      },
+                      "words": 4428,
+                      "read_minutes": 18,
+                      "cards": 14,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-04",
@@ -16038,10 +16067,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 41
               },
               "exam_mode": null

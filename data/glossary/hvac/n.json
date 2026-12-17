@@ -44,6 +44,25 @@
    ]
   },
   {
+   "id": "net-positive-suction-head",
+   "word": "net positive suction head (NPSH)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "NET POZ-ih-tiv SUK-shun HED",
+   "short": "suction head above vapour pressure at a pump inlet",
+   "senses": [
+    {
+     "meaning": "The head at a pump's inlet above the liquid's vapour pressure. The site offers NPSH available; the pump needs NPSH3 (the value at which its head falls 3 %). Available must stay above required with a margin, or the pump cavitates.",
+     "example": "A tower pump with 6.1 m available and 4.5 m required has a margin ratio of 1.36.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cavitation",
+    "vapour-pressure"
+   ]
+  },
+  {
    "id": "number-of-transfer-units",
    "word": "number of transfer units",
    "kind": "term",

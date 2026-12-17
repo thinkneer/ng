@@ -1,0 +1,628 @@
+[
+ {
+  "id": "hv-ash-03-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Chilled water at 7 °C ($\\nu$ = 1.43 mm²/s) flows at 1.34 m/s in a pipe of 202.7 mm bore. The Reynolds number is about",
+  "options": [
+   "1.9 × 10³",
+   "1.9 × 10⁵",
+   "2.7 × 10⁵",
+   "1.9 × 10⁸"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $Re = VD/\\nu = 1.34 \\times 0.2027/1.427\\times10^{-6} = 1.9\\times10^5$: well turbulent. Option (d) forgets the mm²/s → m²/s factor; (c) uses the viscosity of water near 20 °C wrongly scaled."
+ },
+ {
+  "id": "hv-ash-03-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "Glycol flows in a tube at a Reynolds number of 800. Its Darcy friction factor is",
+  "options": [
+   "0.008",
+   "0.032",
+   "0.080",
+   "0.80"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Laminar flow: $f = 64/Re = 64/800 = 0.080$. Roughness plays no part."
+ },
+ {
+  "id": "hv-ash-03-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A pipe enlarges suddenly so that its diameter doubles. The loss coefficient on the upstream velocity is",
+  "options": [
+   "0.25",
+   "0.50",
+   "0.5625",
+   "0.75"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Area ratio $A_1/A_2 = (1/2)^2 = 0.25$, so $K_1 = (1 - 0.25)^2 = 0.5625$. Option (d) forgets to square."
+ },
+ {
+  "id": "hv-ash-03-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A valve with $K_v$ = 25 passes 20 m³/h of water. Its pressure drop is",
+  "options": [
+   "0.8 kPa",
+   "64 kPa",
+   "80 kPa",
+   "640 kPa"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\Delta p = (Q/K_v)^2 = (20/25)^2 = 0.64$ bar $= 64$ kPa."
+ },
+ {
+  "id": "hv-ash-03-q05",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** 40 % propylene glycol at −5 °C flowing at 0.8 m/s in a 15 mm tube is turbulent, like chilled water.<br>**Reason (R):** The glycol mix is about eleven times as viscous (kinematic) as water at 7 °C.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** $Re = 0.8 \\times 0.015/15.4\\times10^{-6} = 780$: laminar, so A is false. R is true, and it is why A fails."
+ },
+ {
+  "id": "hv-ash-03-q06",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** A valve that shuts in 0.3 s on a 500 m steel main gives the full Joukowsky pressure rise.<br>**Reason (R):** The relief wave from the tank end returns only after the round trip $2L/a$, about 0.76 s here.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** With $a$ ≈ 1315 m/s, $2L/a$ = 0.76 s. Closure in 0.3 s ends before any relief arrives, so the whole $\\rho a \\Delta V$ appears."
+ },
+ {
+  "id": "hv-ash-03-q07",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "In a new steel DN200 chilled-water main ($\\varepsilon$ = 0.045 mm) the viscous sublayer is about 0.11 mm thick. In an old corroded main ($\\varepsilon$ ≈ 0.5 mm) it is about 0.09 mm. Explain why ageing raises the loss by about half.",
+  "hint": "Compare each roughness with the sublayer.",
+  "model_answer": "**Approach:** compare the roughness with the sublayer thickness.\n\nNew steel bumps (0.045 mm) are mostly buried in the 0.11 mm sublayer, so the pipe is nearly smooth: $f$ = 0.0174 against 0.0158 for a smooth pipe. Corroded bumps (0.5 mm) stand five times proud of the sublayer and shed eddies: <mark>$f$ rises to 0.0256, 48 % more loss</mark>.\n\n:::tip A complete answer shows\n- both comparisons with the sublayer\n- the new and aged friction factors\n:::\n\n**Where people slip:** saying roughness always matters in turbulent flow.",
+  "scheme": [
+   {
+    "step": "New bumps hidden in sublayer",
+    "marks": 1
+   },
+   {
+    "step": "Corroded bumps poke through, f 0.0174 → 0.0256",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q08",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "For $Re$ = 1.91 × 10⁵ and $\\varepsilon/D$ = 0.00247, Colebrook gives $f$ = 0.0256. Use Haaland, $1/\\sqrt f = -1.8\\log_{10}[(\\varepsilon/D/3.7)^{1.11} + 6.9/Re]$, and compare.",
+  "hint": "Work the bracket first, then square the reciprocal.",
+  "model_answer": "**Approach:** evaluate the explicit form once; no iteration.\n\n$(0.00247/3.7)^{1.11} = 2.99\\times10^{-4}$; $6.9/Re = 3.61\\times10^{-5}$.\n\n$$\\begin{aligned}1/\\sqrt f &= -1.8\\log_{10}(3.35\\times10^{-4})\\\\ &= 6.25\\end{aligned}$$\n\n$$\\boxed{f = 0.0256}$$\n\n<mark>Within 0.2 % of Colebrook</mark>: good enough for any design.\n\n:::tip A complete answer shows\n- the two bracket terms\n- $f$ and the comparison\n:::\n\n**Where people slip:** using natural log instead of base 10.",
+  "scheme": [
+   {
+    "step": "Bracket evaluated",
+    "marks": 1
+   },
+   {
+    "step": "f = 0.0256, close to Colebrook",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q09",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A DN65 valve body has $K_v$ = 63. Find its loss coefficient $K$ using $K \\approx 1.6\\times10^9 D^4/K_v^2$, and say what that means for a designer.",
+  "hint": "D in metres.",
+  "model_answer": "**Approach:** put $D$ = 0.065 m into the link between $K$ and $K_v$.\n\n$$K = \\frac{1.6\\times10^9 \\times 0.065^4}{63^2} = 7.2$$\n\n<mark>The valve fully open loses about seven velocity pressures</mark>, as much as several metres of pipe of the same size; it belongs in the index-circuit pressure drop.\n\n:::tip A complete answer shows\n- $K$ about 7.2\n- what it means\n:::\n\n**Where people slip:** using $D$ in mm.",
+  "scheme": [
+   {
+    "step": "K = 7.2",
+    "marks": 1
+   },
+   {
+    "step": "Meaning for the index circuit",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q10",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Water vapour pressure is 5.95 kPa at 36 °C and 47.4 kPa at 80 °C. Find each as a head of water and say when vapour pressure dominates an NPSH check.",
+  "hint": "Head = p/(ρg).",
+  "model_answer": "**Approach:** convert each pressure to metres of water.\n\n36 °C: $5950/(993.7 \\times 9.807) = 0.61$ m. 80 °C: $47400/(971.8 \\times 9.807) = 4.97$ m.\n\n<mark>Vapour pressure dominates only in hot-water circuits</mark>; in tower water it is a small term beside suction losses.\n\n:::tip A complete answer shows\n- both heads\n- when it matters\n:::\n\n**Where people slip:** leaving out vapour pressure because it looks small.",
+  "scheme": [
+   {
+    "step": "0.61 m and about 5.0 m",
+    "marks": 1
+   },
+   {
+    "step": "Matters in hot water, small in tower water",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q11",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "The DN200 main of 1000 kW at 5.5 K runs 300 m (straight pipe only). New it loses 77.2 Pa/m; corroded 114 Pa/m. Find both losses, and the extra pump power at 70 % efficiency for 43.3 L/s.",
+  "hint": "Extra power = flow × extra Δp / efficiency.",
+  "model_answer": "**Approach:** loss per metre × length, then hydraulic power.\n\nNew: $77.2 \\times 300 = 23.2$ kPa. Corroded: $114 \\times 300 = 34.2$ kPa.\n\n$$P = \\frac{0.0433 \\times 11000}{0.70} = 0.68\\ \\text{kW}$$\n\n$$\\boxed{23.2\\ \\text{and}\\ 34.2\\ \\text{kPa};\\ +0.68\\ \\text{kW}}$$\n\n**Check:** 0.68 kW on 1000 kW of cooling is small, but it runs every hour the plant runs. ✓\n\n:::tip A complete answer shows\n- both losses\n- the extra power\n:::\n\n**Where people slip:** forgetting to divide by efficiency.",
+  "scheme": [
+   {
+    "step": "23.2 kPa new",
+    "marks": 1
+   },
+   {
+    "step": "34.2 kPa corroded",
+    "marks": 1
+   },
+   {
+    "step": "0.68 kW extra",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q12",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Two coils on one direct-return riser each need 10 L/s. The far path drops 100 kPa at design, the near path 60 kPa. The pump gives exactly 100 kPa. Find the near coil's flow without balancing and the $K_v$ of the balancing valve that fixes it.",
+  "hint": "Parallel paths share one pressure drop.",
+  "model_answer": "**Approach:** $\\Delta p = RQ^2$ on each path; both see 100 kPa.\n\nNear flow: $10\\sqrt{100/60} = 12.9$ L/s, <mark>29 % over</mark>.\n\nValve must take 40 kPa (0.4 bar) at 36 m³/h:\n\n$$K_v = \\frac{36}{\\sqrt{0.4}} = 57$$\n\n$$\\boxed{12.9\\ \\text{L/s};\\ K_v = 57}$$\n\n**Check:** with the valve, both paths need 100 kPa at 10 L/s. ✓\n\n:::tip A complete answer shows\n- near flow\n- valve drop and $K_v$\n:::\n\n**Where people slip:** using 100 kPa, not the 40 kPa difference, for the valve.",
+  "scheme": [
+   {
+    "step": "Near flow 12.9 L/s",
+    "marks": 1
+   },
+   {
+    "step": "Valve takes 40 kPa",
+    "marks": 1
+   },
+   {
+    "step": "Kv = 57",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q13",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "A 150 mm pipe carries water ($\\rho$ = 999.9 kg/m³) with a 90 mm throat Venturi ($C$ = 0.98) reading 20 kPa. Find the flow. If an orifice plate of the same bore ($C$ = 0.61) read the same 20 kPa, what flow would that mean, and roughly how much pressure would it waste?",
+  "hint": "β = 0.6; permanent orifice loss ≈ (1 − β^1.9) Δp.",
+  "model_answer": "**Approach:** the meter equation with $\\beta$ = 0.6 for both devices.\n\n$A_t = 6.36\\times10^{-3}$ m², $1 - \\beta^4 = 0.870$.\n\n$$\\begin{aligned}Q &= 0.98 A_t\\sqrt{\\frac{2\\times20000}{999.9\\times0.870}}\\\\ &= 0.0423\\ \\text{m}^3/\\text{s}\\end{aligned}$$\n\n**152 m³/h** for the Venturi; the orifice: $152 \\times 0.61/0.98 = $ **95 m³/h**. <mark>Permanent orifice loss ≈ 0.62 × 20 = 12 kPa.</mark>\n\n:::tip A complete answer shows\n- Venturi flow\n- orifice flow\n- permanent loss\n:::\n\n**Where people slip:** forgetting $1 - \\beta^4$.",
+  "scheme": [
+   {
+    "step": "Venturi 152 m³/h",
+    "marks": 1
+   },
+   {
+    "step": "Orifice 95 m³/h",
+    "marks": 1
+   },
+   {
+    "step": "About 12 kPa wasted",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q14",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "Air at 20 °C ($\\rho$ = 1.205 kg/m³) moves at 20 m/s in a duct. Find its velocity pressure, the fractional change in density this implies, and the Mach number (speed of sound 343 m/s). Is the incompressible model safe?",
+  "hint": "Δρ/ρ ≈ Δp/p.",
+  "model_answer": "**Approach:** compare the velocity pressure with absolute pressure.\n\n$p_v = 1.205 \\times 20^2/2 = 241$ Pa. $\\Delta\\rho/\\rho \\approx 241/101325 = 0.24$ %. $Ma = 20/343 = 0.058$.\n\n<mark>Safe: density changes by a quarter of a percent</mark>; the usual limit is $Ma$ < 0.3.\n\n:::tip A complete answer shows\n- velocity pressure\n- density change\n- Mach number and verdict\n:::\n\n**Where people slip:** comparing with gauge pressure.",
+  "scheme": [
+   {
+    "step": "241 Pa",
+    "marks": 1
+   },
+   {
+    "step": "0.24 %",
+    "marks": 1
+   },
+   {
+    "step": "Ma 0.058, safe",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q15",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: laminar pipe flow",
+  "stem": "Derive the laminar velocity profile and $f = 64/Re$ for a round pipe. Then find the loss per metre for 40 % propylene glycol at −5 °C ($\\rho$ = 1044 kg/m³, $\\mu$ = 16.1 mPa·s) at 0.8 m/s in a 15 mm tube, and compare with water at 7 °C (690 Pa/m).",
+  "hint": "Force balance on a cylinder of radius r, no slip at the wall.",
+  "model_answer": "**Approach:** force balance on a fluid cylinder, Newton's law of viscosity, no slip.\n\n**Given:** fully developed laminar flow<br>**To find:** $u(r)$, $f$, $\\Delta p/L$\n\n**Solution:** $\\Delta p\\,\\pi r^2 = \\tau\\,2\\pi rL$ with $\\tau = -\\mu\\,du/dr$:\n\n$$u = \\frac{\\Delta p}{4\\mu L}(R^2 - r^2)$$\n\nMean speed $V = \\Delta p R^2/(8\\mu L)$, so $\\Delta p = 32\\mu LV/D^2$; equate to $f(L/D)\\rho V^2/2$: $f = 64/Re$.\n\nGlycol: $Re = 1044\\times0.8\\times0.015/0.0161 = 780$, $f = 0.082$.\n\n$$\\boxed{\\Delta p/L = 1830\\ \\text{Pa/m}}$$\n\n<mark>2.6 times the water loss, though laminar.</mark>\n\n**Check:** $32\\mu V/D^2 = 32\\times0.0161\\times0.8/0.015^2 = 1830$. ✓\n\n:::tip A complete answer shows\n- the force balance and profile\n- $f = 64/Re$\n- Re 780\n- 1830 Pa/m and the comparison\n:::\n\n**Where people slip:** using the centre-line speed as $V$.\n\n**Going further:** why does a laminar glycol coil also lose heat-transfer performance badly (Ch 4)?",
+  "scheme": [
+   {
+    "step": "Force balance",
+    "marks": 1
+   },
+   {
+    "step": "Parabolic profile",
+    "marks": 1
+   },
+   {
+    "step": "f = 64/Re",
+    "marks": 1
+   },
+   {
+    "step": "Re 780, laminar",
+    "marks": 1
+   },
+   {
+    "step": "1830 Pa/m, 2.6 × water",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q16",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Textbook-style",
+  "topic": "First principles: sudden-expansion loss",
+  "stem": "Derive the Borda–Carnot loss for a sudden expansion from momentum and energy. Apply it to a 100 mm branch at 2.0 m/s entering a 300 mm header (water, 999.9 kg/m³), and compare with discharge into an open tank.",
+  "hint": "Pressure p₁ acts on the whole step face.",
+  "model_answer": "**Approach:** momentum and energy on a control volume from the step to the fully mixed section.\n\nMomentum: $(p_1 - p_2)A_2 = \\rho Q(V_2 - V_1)$, $Q = V_2A_2$, so $p_1 - p_2 = \\rho V_2(V_2 - V_1)$.\n\nEnergy: $\\Delta p_\\text{loss} = p_1 - p_2 + \\rho(V_1^2 - V_2^2)/2 = \\rho(V_1 - V_2)^2/2$.\n\n$V_2 = 2.0/9 = 0.222$ m/s; $K = (1 - 1/9)^2 = 0.790$.\n\n$$\\boxed{\\Delta p = 1.58\\ \\text{kPa}}$$\n\nInto a tank ($V_2 \\to 0$): <mark>2.0 kPa, the whole velocity pressure</mark>.\n\n**Check:** $999.9\\times(2.0 - 0.222)^2/2 = 1580$ Pa. ✓\n\n:::tip A complete answer shows\n- momentum equation\n- energy equation\n- the result\n- both numbers\n:::\n\n**Where people slip:** leaving out the step-face pressure.\n\n**Going further:** how much would a 15° diffuser save here, and why?",
+  "scheme": [
+   {
+    "step": "Momentum",
+    "marks": 1
+   },
+   {
+    "step": "Energy",
+    "marks": 1
+   },
+   {
+    "step": "Borda–Carnot result",
+    "marks": 1
+   },
+   {
+    "step": "1.58 kPa",
+    "marks": 1
+   },
+   {
+    "step": "2.0 kPa into a tank",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q17",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: turbulent friction in a main",
+  "stem": "A 1000 kW chiller works at 5.5 K ΔT with water at 7 °C ($c_p$ = 4.195 kJ/kg K, $\\rho$ = 999.9 kg/m³, $\\nu$ = 1.427 mm²/s) in DN200 steel, 202.7 mm bore. Find the flow, speed, $Re$, and $f$ and loss per metre for new pipe ($\\varepsilon$ = 0.045 mm) by Swamee–Jain.",
+  "hint": "Mass flow from Q = ṁ cp ΔT.",
+  "model_answer": "**Approach:** energy balance for the flow, then $Re$, Swamee–Jain and Darcy–Weisbach.\n\n**Given:** 1000 kW, 5.5 K, DN200<br>**To find:** $Q$, $V$, $Re$, $f$, $\\Delta p/L$\n\n$\\dot m = 1000/(4.195\\times5.5) = 43.3$ kg/s; $Q$ = 43.3 L/s; $A = 0.03227$ m², $V$ = 1.34 m/s.\n\n$Re = 1.34\\times0.2027/1.427\\times10^{-6} = 1.91\\times10^5$.\n\n$$\\begin{aligned}f &= \\frac{0.25}{[\\log_{10}(1.61\\times10^{-4})]^2}\\\\ &= 0.0174\\end{aligned}$$\n\n$$\\boxed{\\Delta p/L = 77\\ \\text{Pa/m}}$$\n\n**Check:** inside the 100–400 Pa/m most designers use. ✓\n\n:::tip A complete answer shows\n- flow and speed\n- Re\n- f\n- loss per metre\n:::\n\n**Where people slip:** using ε in mm with D in m.\n\n**Going further:** at what flow would this pipe reach 300 Pa/m?",
+  "scheme": [
+   {
+    "step": "43.3 L/s",
+    "marks": 1
+   },
+   {
+    "step": "1.34 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Re 1.91 × 10⁵",
+    "marks": 1
+   },
+   {
+    "step": "f 0.0174",
+    "marks": 1
+   },
+   {
+    "step": "77 Pa/m",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q18",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water hammer",
+  "stem": "The DN200 main (1.34 m/s, 500 m long) could be steel (E = 200 GPa, 8.18 mm wall) or HDPE SDR 11 (E ≈ 0.9 GPa). With K = 2.2 GPa and ρ = 1000 kg/m³, find each wave speed, the instant-closure rise and the round-trip time. Then estimate the rise in steel for a 10 s closure.",
+  "hint": "a = √(K/ρ)/√(1 + KD/Ee); D/e = 11 for SDR 11.",
+  "model_answer": "**Approach:** Joukowsky with the pipe-elastic wave speed; slow closure ≈ $2\\rho LV/t$.\n\n$\\sqrt{K/\\rho} = 1483$ m/s.\n\nSteel: $KD/(Ee) = 2.2\\times0.2027/(200\\times0.00818) = 0.273$, so $a = 1483/\\sqrt{1.273} = 1315$ m/s; $\\Delta p = 1000\\times1315\\times1.34 = 1.77$ MPa; $2L/a$ = 0.76 s.\n\nHDPE: $a = 1483/\\sqrt{1 + 2.2\\times11/0.9} = 281$ m/s; $\\Delta p$ = 377 kPa; $2L/a$ = 3.6 s.\n\n10 s in steel: $2\\times1000\\times500\\times1.34/10 = 134$ kPa.\n\n$$\\boxed{\\begin{gathered}17.7\\ \\text{bar steel},\\ 3.8\\ \\text{bar HDPE}\\\\ 1.3\\ \\text{bar slow}\\end{gathered}}$$\n\n<mark>Closure time matters more than material.</mark>\n\n**Check:** 1483 m/s is sound in water; pipes can only lower it. ✓\n\n:::tip A complete answer shows\n- both wave speeds\n- both rises\n- both round trips\n- slow-closure estimate\n:::\n\n**Where people slip:** using the free-water wave speed for plastic pipe.\n\n**Going further:** what does the low-pressure half of the cycle risk at a high point of the line?",
+  "scheme": [
+   {
+    "step": "Steel a 1315 m/s",
+    "marks": 1
+   },
+   {
+    "step": "HDPE a 281 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Rises 1.77 MPa and 377 kPa",
+    "marks": 1
+   },
+   {
+    "step": "Round trips 0.76 s and 3.6 s",
+    "marks": 1
+   },
+   {
+    "step": "134 kPa for 10 s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q19",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: NPSH of a tower pump",
+  "stem": "A condenser-water pump takes 36 °C water ($p_v$ = 5.95 kPa, ρ = 993.7 kg/m³) from a tower basin 0.5 m above its centre line. Barometer 99.5 kPa. Suction loss is 0.8 m with a clean strainer and 4.0 m after a sandstorm. NPSH3 = 4.5 m at duty. Find NPSH available both ways, the margin ratios, and what to do.",
+  "hint": "Absolute pressure on the surface.",
+  "model_answer": "**Approach:** NPSH available from the free surface to the pump eye.\n\n$$\\frac{p_s - p_v}{\\rho g} = \\frac{99500 - 5950}{993.7\\times9.807} = 9.60\\ \\text{m}$$\n\nClean: $9.60 + 0.5 - 0.8 = 9.3$ m, ratio 2.07. Clogged: $9.60 + 0.5 - 4.0 = 6.1$ m, ratio 1.36.\n\n$$\\boxed{9.3\\ \\text{m}\\ \\text{and}\\ 6.1\\ \\text{m}}$$\n\n<mark>The strainer cost 3.2 m; the warm water only about 0.25 m.</mark> Fit a differential-pressure gauge across the strainer and clean it after dust events; check NPSH3 at the real duty flow.\n\n**Check:** 10 m is the most the atmosphere can give. ✓\n\n:::tip A complete answer shows\n- the pressure head\n- both NPSH values\n- both ratios\n- the action\n:::\n\n**Where people slip:** using gauge pressure, which gives NPSH near zero.\n\n**Going further:** what happens to NPSH3 if the pump runs out to the right of its curve when one of two pumps trips?",
+  "scheme": [
+   {
+    "step": "Pressure head 9.60 m",
+    "marks": 1
+   },
+   {
+    "step": "Clean 9.3 m",
+    "marks": 1
+   },
+   {
+    "step": "Clogged 6.1 m",
+    "marks": 1
+   },
+   {
+    "step": "Ratios 2.07 and 1.36",
+    "marks": 1
+   },
+   {
+    "step": "Strainer action",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q20",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: pumping power and low ΔT",
+  "stem": "A chilled-water loop with fixed pipes and valves is designed for 5.5 K ΔT; its pump draws 15.5 kW. Buildings return water too cold and ΔT falls to 4.0 K for the same cooling. Assuming fully rough flow and constant pump efficiency, find the new flow ratio, head ratio and pump power. Why is the real penalty often handled by running more pumps and chillers?",
+  "hint": "Same cooling: Q·ΔT constant.",
+  "model_answer": "**Approach:** flow from the energy balance, head ∝ $Q^2$, power ∝ $Q\\times$head.\n\nFlow ratio $5.5/4.0 = 1.375$. Head ratio $1.375^2 = 1.89$. Power ratio $1.375^3 = 2.60$.\n\n$$\\boxed{15.5 \\to 40.3\\ \\text{kW}}$$\n\n<mark>A 27 % fall in ΔT costs 2.6 times the pumping.</mark> A real pump cannot make 1.89 times the head, so plants start another pump and another chiller instead, each running part-loaded and less efficient.\n\n**Check:** cube law for a system with no fixed head. ✓\n\n:::tip A complete answer shows\n- flow ratio\n- head ratio\n- power\n- why more machines run\n:::\n\n**Where people slip:** taking power proportional to flow only.\n\n**Going further:** how does a pressure-independent control valve at each coil help hold ΔT?",
+  "scheme": [
+   {
+    "step": "Flow ×1.375",
+    "marks": 1
+   },
+   {
+    "step": "Head ×1.89",
+    "marks": 1
+   },
+   {
+    "step": "Power ×2.60",
+    "marks": 1
+   },
+   {
+    "step": "40.3 kW",
+    "marks": 1
+   },
+   {
+    "step": "More pumps and chillers explained",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-03-q21",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: glycol in a coil",
+  "stem": "*A process coil is switched from water at 7 °C to 40 % propylene glycol at −5 °C, in 15 mm tubes at 0.8 m/s. Water: $Re$ = 8400, $h$ ≈ 2980 W/m²K (Gnielinski). Glycol: $\\nu$ = 15.4 mm²/s, $k$ = 0.385 W/m K.*",
+  "hint": "Laminar fully developed: Nu = 3.66.",
+  "parts": [
+   {
+    "stem": "Find the glycol Reynolds number and regime.",
+    "marks": 1,
+    "model_answer": "780: laminar."
+   },
+   {
+    "stem": "Find the glycol-side coefficient for fully developed laminar flow.",
+    "marks": 1,
+    "model_answer": "h = 3.66 × 0.385/0.015 = 94 W/m²K."
+   },
+   {
+    "stem": "Compare with water.",
+    "marks": 1,
+    "model_answer": "About 32 times lower."
+   },
+   {
+    "stem": "What speed brings the glycol to Re 2300, and is that sensible?",
+    "marks": 1,
+    "model_answer": "About 2.4 m/s; high loss and noise, so turbulators or more circuits are used instead."
+   }
+  ],
+  "model_answer": "**Approach:** Reynolds number first; laminar Nusselt number for the heat side.\n\n**(i)** $Re = 0.8\\times0.015/15.4\\times10^{-6} = 780$, laminar.\n\n**(ii)** $h = 3.66\\times0.385/0.015 = 94$ W/m²K.\n\n**(iii)** <mark>About 32 times below water's 2980.</mark>\n\n**(iv)** $V = 2300\\times15.4\\times10^{-6}/0.015 = 2.4$ m/s; at that speed the loss is huge, so designers add tube inserts or more circuits.\n\n**Check:** entry effects raise the real laminar $h$ a little, not 30 times. ✓\n\n:::tip A complete answer shows\n- Re\n- laminar h\n- the ratio\n- the speed and fix\n:::\n\n**Where people slip:** assuming glycol behaves like water."
+ },
+ {
+  "id": "hv-ash-03-q22",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: balancing a riser",
+  "stem": "*A direct-return riser feeds four identical fan-coil branches, each 0.5 L/s at 30 kPa across coil and valve. Riser pipe between branches adds 8 kPa (supply + return) per floor at full flow; the pump is set to cover the farthest branch.*",
+  "hint": "Each branch sees the pressure the pump leaves at its floor.",
+  "parts": [
+   {
+    "stem": "Find the pressure available at branches 4 (far) to 1 (near).",
+    "marks": 1,
+    "model_answer": "30, 38, 46, 54 kPa (friction falls as flow drops up the riser is ignored here)."
+   },
+   {
+    "stem": "Flow in branch 1 without balancing.",
+    "marks": 1,
+    "model_answer": "0.5 × √(54/30) = 0.67 L/s, 34 % over."
+   },
+   {
+    "stem": "Balancing valve drop for branch 1.",
+    "marks": 1,
+    "model_answer": "24 kPa at 0.5 L/s."
+   },
+   {
+    "stem": "What does reverse return change?",
+    "marks": 1,
+    "model_answer": "Each path has about the same pipe length, so each branch sees about 42 kPa and balancing is light."
+   }
+  ],
+  "model_answer": "**Approach:** parallel branches see the pressure left at their floor; $Q \\propto \\sqrt{\\Delta p}$.\n\n**(i)** Far branch 30 kPa; each floor nearer adds 8: 38, 46, 54 kPa.\n\n**(ii)** $0.5\\sqrt{54/30} = 0.67$ L/s.\n\n**(iii)** $54 - 30 = 24$ kPa.\n\n**(iv)** <mark>Reverse return equalises path lengths</mark>, so the branches start nearly balanced.\n\n**Check:** this simple model overstates near-end pressure a little, because riser friction falls as branches take their flow. ✓\n\n:::tip A complete answer shows\n- pressures at each floor\n- overflow\n- valve drop\n- reverse return\n:::\n\n**Where people slip:** balancing the far branch instead of the near ones."
+ },
+ {
+  "id": "hv-ash-03-q23",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: district cooling main",
+  "stem": "*A 10,000 RT (35.2 MW) district plant uses a 9 K design ΔT and a 900 mm steel main (ε = 0.045 mm, 12.7 mm wall). Water at 7 °C.*",
+  "hint": "Q = cooling/(ρ cp ΔT).",
+  "parts": [
+   {
+    "stem": "Find the flow and speed.",
+    "marks": 1,
+    "model_answer": "0.93 m³/s; 1.46 m/s."
+   },
+   {
+    "stem": "Find f and the loss per km.",
+    "marks": 1,
+    "model_answer": "f = 0.0128; 15.2 kPa per km."
+   },
+   {
+    "stem": "If ΔT falls to 6 K, what happens to loss and pumping power?",
+    "marks": 1,
+    "model_answer": "Flow ×1.5, 2.2 m/s, 32.7 kPa/km, power ×3.2."
+   },
+   {
+    "stem": "Find the instant-stop surge at design flow.",
+    "marks": 1,
+    "model_answer": "a ≈ 1110 m/s; about 1.63 MPa, 16 bar."
+   }
+  ],
+  "model_answer": "**Approach:** energy balance → flow, Colebrook → loss, cube law, Joukowsky.\n\n**(i)** $Q = 35169/(4.195\\times9\\times999.9) = 0.93$ m³/s; $V$ = 1.46 m/s.\n\n**(ii)** $Re = 9.2\\times10^5$, $f$ = 0.0128, <mark>15.2 kPa/km</mark>; about 19 kW of pumping per km at 75 %.\n\n**(iii)** 1.40 m³/s, 2.20 m/s, 32.7 kPa/km; power ×3.2.\n\n**(iv)** $KD/(Ee) = 0.780$, so $a = 1483/\\sqrt{1.780} = 1112$ m/s; $\\Delta p = 1000\\times1112\\times1.46 = 1.63$ MPa.\n\n**Check:** big pipes have low loss per km but large surges. ✓\n\n:::tip A complete answer shows\n- flow and speed\n- loss per km\n- the low-ΔT penalty\n- the surge\n:::\n\n**Where people slip:** taking power ∝ $Q^2$ instead of $Q^3$."
+ },
+ {
+  "id": "hv-ash-03-q24",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: air density at Gulf temperatures",
+  "stem": "*An air system moves 10 m³/s through ducts that drop 800 Pa at 20 °C ($\\rho$ = 1.205 kg/m³). On a 50 °C day the same fan moves the same volume of hotter air ($\\rho$ = 1.093 kg/m³) through the same ducts.*",
+  "hint": "Δp and mass flow both scale with ρ at fixed volume flow.",
+  "parts": [
+   {
+    "stem": "Find the density ratio.",
+    "marks": 1,
+    "model_answer": "0.907."
+   },
+   {
+    "stem": "Find the new duct pressure drop.",
+    "marks": 1,
+    "model_answer": "About 726 Pa."
+   },
+   {
+    "stem": "Find the mass flows.",
+    "marks": 1,
+    "model_answer": "12.05 kg/s and 10.93 kg/s."
+   },
+   {
+    "stem": "What does it mean for cooling?",
+    "marks": 1,
+    "model_answer": "9 % less mass, so 9 % less sensible cooling for the same supply ΔT; size on mass flow."
+   }
+  ],
+  "model_answer": "**Approach:** at fixed volume flow, both Δp and mass flow scale with density.\n\n**(i)** $1.093/1.205 = 0.907$.\n\n**(ii)** $800\\times0.907 = 726$ Pa.\n\n**(iii)** 12.05 and 10.93 kg/s.\n\n**(iv)** <mark>9 % less cooling for the same supply-air ΔT.</mark> Fan power at constant volume also falls 9 %.\n\n**Check:** ρ ∝ 1/T: 293/323 = 0.907. ✓\n\n:::tip A complete answer shows\n- density ratio\n- pressure drop\n- mass flows\n- what it means\n:::\n\n**Where people slip:** rating a fresh-air unit on volume at 20 °C for a 50 °C intake."
+ }
+]

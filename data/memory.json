@@ -7195,6 +7195,26 @@
    "card": true
   }
  ],
+ "ashrae-companion/ch-03": [
+  {
+   "id": "ch03-sixty-four",
+   "title": "Laminar friction factor",
+   "trick": "**Laminar is a sixty-four: f = 64 over Re**",
+   "meaning": [
+    "Only in laminar flow; above $Re$ ≈ 4000 use **Colebrook** (or Swamee–Jain), where roughness joins in."
+   ],
+   "prompt": "What is the friction factor in laminar pipe flow?"
+  },
+  {
+   "id": "ch03-rho-a-v",
+   "title": "Size of a water-hammer surge",
+   "trick": "**Hammer = rho, a, V** (\"rav\")",
+   "meaning": [
+    "Instant closure raises pressure by $\\rho\\,a\\,\\Delta V$; it is instant if shorter than the **round trip** $2L/a$."
+   ],
+   "prompt": "What is the pressure rise when a valve shuts faster than 2L/a?"
+  }
+ ],
  "pursuit-ai/ch-01": [
   {
    "id": "c01-right-angle",

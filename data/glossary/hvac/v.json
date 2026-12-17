@@ -18,6 +18,25 @@
    ]
   },
   {
+   "id": "vapour-pressure",
+   "word": "vapour pressure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAY-per PRESH-er",
+   "short": "pressure at which a liquid boils at a given temperature",
+   "senses": [
+    {
+     "meaning": "The pressure at which a liquid at a given temperature boils; if the pressure anywhere in a liquid flow falls to it, vapour bubbles form. For water it is 1.0 kPa at 7 °C, 5.9 kPa at 36 °C and 47 kPa at 80 °C.",
+     "example": "Hot water has a high vapour pressure, so its pumps need more suction head.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "cavitation",
+    "net-positive-suction-head"
+   ]
+  },
+  {
    "id": "vapour-quality",
    "word": "vapour quality (dryness fraction)",
    "kind": "term",
@@ -122,6 +141,25 @@
    ]
   },
   {
+   "id": "vena-contracta",
+   "word": "vena contracta",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VEE-nuh kun-TRAK-tuh",
+   "short": "narrowest point of a jet just past a sharp edge",
+   "senses": [
+    {
+     "meaning": "The neck a jet forms just downstream of a sharp-edged opening, narrower than the opening itself; the loss of a contraction or orifice comes from the re-expansion after it.",
+     "example": "A rounded inlet removes the vena contracta and most of the entry loss.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "orifice-plate",
+    "loss-coefficient"
+   ]
+  },
+  {
    "id": "ventilation-rate-procedure",
    "word": "ventilation rate procedure",
    "kind": "term",
@@ -137,6 +175,25 @@
    ],
    "related": [
     "fresh-air-handling-unit"
+   ]
+  },
+  {
+   "id": "venturi-meter",
+   "word": "Venturi meter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ven-TOO-ree MEE-ter",
+   "short": "smooth narrowing tube that measures flow with little loss",
+   "senses": [
+    {
+     "meaning": "A pipe section that narrows smoothly to a throat and widens slowly again; the pressure drop to the throat gives the flow (coefficient about 0.98) and the slow cone recovers most of it.",
+     "example": "A 90 mm throat Venturi in a 150 mm pipe reading 20 kPa passes 152 m³/h.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "orifice-plate",
+    "bernoulli-equation"
    ]
   },
   {
@@ -156,6 +213,25 @@
    "related": [
     "reynolds-number",
     "laminar-flow"
+   ]
+  },
+  {
+   "id": "viscous-sublayer",
+   "word": "viscous sublayer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VIS-kus SUB-lay-er",
+   "short": "thin film at a wall where viscosity still rules in turbulent flow",
+   "senses": [
+    {
+     "meaning": "A very thin layer next to the wall in turbulent flow where eddies die out and the flow is controlled by viscosity; roughness smaller than it hardly adds friction, roughness that pokes through does.",
+     "example": "In a chilled-water main the viscous sublayer is about 0.1 mm thick.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "boundary-layer",
+    "relative-roughness"
    ]
   },
   {
