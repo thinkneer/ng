@@ -1,0 +1,115 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: Water: flow × ΔT",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Q = m × cp × ΔT</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Half the ΔT,</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">twice the flow</text></svg>",
+  "back": "Water carries heat by flow times temperature difference. A small ΔT starves the chiller of load.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Pressure is temperature",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Liquid + vapour together:</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">one pressure,</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">one temperature</text></svg>",
+  "back": "Where liquid and vapour meet, pressure fixes temperature. A standing pressure tells temperature, not charge.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Hot day, hard lift",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Hotter air → hotter condenser</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">→ more lift</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">→ less cooling, more power</text></svg>",
+  "back": "The condenser must run hotter than the air; each kelvin of lift costs capacity and efficiency.",
+  "stars": 3
+ },
+ {
+  "id": "water-heat",
+  "kind": "formula",
+  "title": "Heat carried by water",
+  "tex": "\\dot Q=\\dot m\\,c_p\\,\\Delta T",
+  "legend": [
+   "c_p = 4.19 kJ/(kg·K)",
+   "ΔT = in minus out"
+  ],
+  "back": "1200 kW at 13 → 6 °C needs about 41 L/s. Halve ΔT and you need twice the flow.",
+  "stars": 3
+ },
+ {
+  "id": "saturation",
+  "kind": "compare",
+  "title": "R-134a: pressure is temperature",
+  "svg": "<svg viewBox=\"0 0 260 120\" role=\"img\" aria-label=\"R-134a saturation table\" fill=\"none\" stroke=\"currentColor\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"112\" rx=\"8\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"16\" y=\"28\">4 °C → 3.4 bar abs</text><text x=\"16\" y=\"52\">25 °C → 6.7 bar abs</text><text x=\"16\" y=\"76\">46 °C → 11.9 bar abs</text><text x=\"16\" y=\"100\">60 °C → 16.8 bar abs</text></g></svg>",
+  "back": "Where liquid and vapour meet, pressure fixes temperature. Gauges read about 1 bar less than absolute.",
+  "stars": 3
+ },
+ {
+  "id": "cycle",
+  "kind": "figure",
+  "title": "The four-step cycle",
+  "svg": "ref: notes#ch00-cycle",
+  "back": "Evaporate (takes heat from water) → compress → condense (gives heat to air) → expand. Only the compressor takes power.",
+  "stars": 3
+ },
+ {
+  "id": "sh-sc",
+  "kind": "compare",
+  "title": "Superheat and subcooling",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Superheat and subcooling\" fill=\"none\" stroke=\"currentColor\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"14\" y=\"30\">Superheat = pipe − sat</text><text x=\"14\" y=\"52\">(suction side)</text><text x=\"14\" y=\"74\">Subcooling = sat − pipe</text></g></svg>",
+  "back": "Superheat proves dry vapour reaches the compressor; subcooling proves the liquid line is full. Both read at steady load.",
+  "stars": 3
+ },
+ {
+  "id": "rejected",
+  "kind": "formula",
+  "title": "Heat rejected",
+  "tex": "\\dot Q_{rej}=\\dot Q_{evap}+P",
+  "legend": [
+   "P = compressor power"
+  ],
+  "back": "1200 kW at COP 2.6: about 1660 kW goes into the air.",
+  "stars": 3
+ },
+ {
+  "id": "carnot",
+  "kind": "formula",
+  "title": "Ideal COP",
+  "tex": "\\text{COP}_{ideal}=\\dfrac{T_e}{T_c-T_e}",
+  "legend": [
+   "T = kelvin",
+   "T_c − T_e = lift"
+  ],
+  "back": "4 °C and 60 °C: about 4.9. A good real machine reaches about half.",
+  "stars": 3
+ },
+ {
+  "id": "kw-ton",
+  "kind": "formula",
+  "title": "COP and kW per ton",
+  "tex": "\\text{kW/ton}=\\dfrac{3.517}{\\text{COP}}",
+  "legend": [
+   "lower = better"
+  ],
+  "back": "COP 2.8 ≈ 1.26 kW/ton.",
+  "stars": 2
+ },
+ {
+  "id": "air",
+  "kind": "formula",
+  "title": "Condenser air",
+  "tex": "\\dot Q_{rej}=\\dot m_a\\,c_p\\,\\Delta T_a",
+  "legend": [
+   "c_p = 1.006 kJ/(kg·K)"
+  ],
+  "back": "1660 kW with a 10 K rise: about 165 kg/s, about 150 m³/s at 46 °C.",
+  "stars": 2
+ },
+ {
+  "id": "own-breath",
+  "kind": "mnemonic",
+  "title": "Never breathe your own breath",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Recirculation\" fill=\"none\" stroke=\"currentColor\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"14\" y=\"40\">Hot exhaust back in</text><text x=\"14\" y=\"64\">= a hotter day</text></g></svg>",
+  "back": "Recirculated air raises the condensing temperature: less capacity, more power, nearer the high-pressure trip.",
+  "stars": 2
+ }
+]

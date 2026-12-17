@@ -1,0 +1,94 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: The compressor names it",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Scroll, screw, oil-free:</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">size, slowing down,</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">what it needs</text></svg>",
+  "back": "The compressor sets the family: its size range, how it follows load and what it needs (oil, drives).",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: Capacity is a pair",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">A number</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">and its conditions:</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">air, water, fouling</text></svg>",
+  "back": "1200 kW at 35 °C is not 1200 kW at 46 °C. Ask 'at what?' every time.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: Read the water end",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">In, out, flow direction</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">sensors at the nozzles</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">flow switch</text></svg>",
+  "back": "The nozzles and their sensors tell you how the chiller is controlled, and what goes wrong if piped backwards.",
+  "stars": 3
+ },
+ {
+  "id": "parts",
+  "kind": "figure",
+  "title": "Parts of an air-cooled chiller",
+  "svg": "ref: notes#ch01-chiller",
+  "back": "Water connections, evaporator, compressors on two or more circuits, V-coils, fans on top, expansion valves, panel.",
+  "stars": 3
+ },
+ {
+  "id": "circuits",
+  "kind": "process",
+  "title": "Why two circuits",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Two circuits\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Two loops, one evaporator</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">One trips:</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">half the cooling stays</text></svg>",
+  "back": "Each circuit has its own compressor and valve. They share capacity and add redundancy; they do not double the size.",
+  "stars": 3
+ },
+ {
+  "id": "family",
+  "kind": "compare",
+  "title": "The family",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Chiller family\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Scroll: small, on/off</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Screw: large, smooth</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Oil-free: large, speed</text></svg>",
+  "back": "Scroll for small and modular plants; screw for most large Gulf air-cooled plants; oil-free centrifugal for large plants with long part-load hours.",
+  "stars": 3
+ },
+ {
+  "id": "steps",
+  "kind": "process",
+  "title": "Three ways to follow load",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Capacity control\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Steps: compressors on/off</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Slide valve: screw unloads</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Speed: inverter drive</text></svg>",
+  "back": "Below the minimum capacity the chiller short-cycles. Inverters also start gently.",
+  "stars": 2
+ },
+ {
+  "id": "qmin",
+  "kind": "formula",
+  "title": "Minimum capacity",
+  "tex": "Q_{min}=\\dfrac{Q}{n}\\,f_{min}",
+  "legend": [
+   "n = compressors",
+   "f = lowest fraction"
+  ],
+  "back": "1200 kW, four compressors, 40 %: 120 kW.",
+  "stars": 2
+ },
+ {
+  "id": "nominal",
+  "kind": "compare",
+  "title": "Nominal vs the roof",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Nominal vs project\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Nominal: 12→7 °C, 35 °C air</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Project: 13→6 °C, 46 °C air</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">≈ 15 % less (our model)</text></svg>",
+  "back": "Always ask for the maker's selection at the project's air, water and fouling conditions, and at the 52 °C point.",
+  "stars": 3
+ },
+ {
+  "id": "nozzles",
+  "kind": "process",
+  "title": "Reading the water end",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Water end\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">In and out nozzles</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Entering + leaving sensors</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Flow switch, vent, drain</text></svg>",
+  "back": "The controller holds the leaving water. Piped backwards, the leaving sensor reads the warm entering water.",
+  "stars": 2
+ },
+ {
+  "id": "substitute",
+  "kind": "mnemonic",
+  "title": "A substitute is a new submittal",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Substitute\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">Same conditions</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">Same fit</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">Same compliance</text></svg>",
+  "back": "Ask for a selection at project conditions, the physical and electrical fit, and every compliance item again.",
+  "stars": 2
+ }
+]

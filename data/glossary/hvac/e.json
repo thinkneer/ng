@@ -357,6 +357,26 @@
    ]
   },
   {
+   "id": "evaporator",
+   "word": "evaporator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-VAP-uh-ray-ter",
+   "short": "the heat exchanger where refrigerant boils and takes heat from the water",
+   "senses": [
+    {
+     "meaning": "The heat exchanger in which the refrigerant boils at low pressure, taking heat from the chilled water (or air) on its other side. In a chiller it may be a brazed plate, a DX shell-and-tube or a flooded shell-and-tube.",
+     "example": "Water enters the evaporator at 13 °C and leaves at 6 °C while the R-134a inside boils at about 4 °C.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "condenser",
+    "superheat",
+    "chiller"
+   ]
+  },
+  {
    "id": "exergy",
    "word": "exergy",
    "kind": "term",
@@ -392,6 +412,26 @@
    ],
    "related": [
     "enthalpy-wheel"
+   ]
+  },
+  {
+   "id": "expansion-valve",
+   "word": "expansion valve",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ik-SPAN-shun valv",
+   "short": "the valve that drops liquid refrigerant to the low pressure of the evaporator",
+   "senses": [
+    {
+     "meaning": "A restriction that drops the liquid refrigerant from condensing to evaporating pressure, so that it boils cold; it also meters how much refrigerant feeds the evaporator. Thermostatic (TXV) and electronic (EXV) types are used.",
+     "example": "After the expansion valve, part of the liquid flashes to vapour and the mix enters the evaporator at about 4 °C.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "throttling",
+    "superheat",
+    "evaporator"
    ]
   },
   {

@@ -1,0 +1,126 @@
+{
+ "title": "Air-cooled chillers: the road to knowing every part",
+ "intro": "This book takes an air-cooled chiller apart in the order the heat travels: warm chilled water coming back from the building, into the evaporator, through the refrigerant circuit (compressor, condenser coil, fans, expansion valve) that throws the heat into the outdoor air, and out again as cold water. Each part goes down to its sub-components, materials, market options, performance data, submittal checks and site faults, for a working engineer on Gulf projects.",
+ "how": [
+  "Read a chapter once, then draw the water circuit and the refrigerant circuit from memory and write the temperatures and pressures on them.",
+  "Work the numbers yourself: water flow from load, saturation pressures, heat rejected, capacity at a hotter day. A choice you can calculate is a choice you can defend.",
+  "For each component, write the three lines you would put in a technical compliance statement.",
+  "Take the site faults seriously: for each one, write symptom, cause, test and fix before reading the answer."
+ ],
+ "stages": [
+  {
+   "id": "primer",
+   "title": "Primer: water, boiling and the cycle",
+   "goal": "You can size a chilled-water flow from a load, read a refrigerant's pressure as a temperature, follow the vapour-compression cycle and see why a hot afternoon costs capacity and power.",
+   "chapters": [
+    "ch-00"
+   ],
+   "learn": [
+    "Heat carried by water: load equals mass flow times specific heat times temperature difference",
+    "Boiling and condensing temperature fixed by pressure, and how to read a pressure-temperature table",
+    "The four steps of the cycle: evaporate, compress, condense, expand",
+    "Energy balance: heat rejected equals cooling plus compressor power; COP, EER and kW per ton",
+    "Lift, the Carnot limit, and why condensing temperature follows the outdoor air"
+   ],
+   "solve": [
+    "The chilled-water flow and pipe velocity a 1200 kW chiller needs at a 7 K difference",
+    "Whether a standing pressure on a stopped chiller means too much refrigerant",
+    "How much capacity and efficiency a chiller loses between a 35 °C and a 46 °C afternoon"
+   ],
+   "checkpoint": "A chiller cools water from 13 to 6 °C at 1200 kW on a 46 °C day, evaporating at 4 °C and condensing at 60 °C with R-134a. On paper, find the water flow, the two saturation pressures, the ideal COP, a realistic COP, the heat thrown into the air and the airflow needed for a 10 K air temperature rise."
+  },
+  {
+   "id": "machine",
+   "title": "The machine and the water side",
+   "goal": "You can name the family a chiller belongs to, read its rating basis and data sheet, and protect its evaporator with the right water connections, flow limits and switches.",
+   "chapters": [
+    "ch-01",
+    "ch-02",
+    "ch-03"
+   ],
+   "learn": [
+    "Scroll, screw and oil-free centrifugal machines: capacity ranges, part-load steps and where each fits",
+    "Standard rating conditions (12/7 °C water, 35 °C air) against Gulf design conditions",
+    "Minimum and maximum evaporator flow, strainers and flow proving",
+    "Brazed plate, DX shell-and-tube, flooded and falling-film evaporators: approach, fouling and freezing"
+   ],
+   "solve": [
+    "Whether an offered chiller really delivers its capacity at the project's ambient and water temperatures",
+    "The evaporator pressure drop and approach at part flow",
+    "Why a chiller trips on low water flow or freeze protection, and how to prove which"
+   ],
+   "checkpoint": "A data sheet shows 1400 kW at 35 °C air and 12/7 °C water. The project needs 13/6 °C water at 46 °C air. On paper, estimate the capacity on the project's day, the flow at the new range, and list four lines you would ask the maker to confirm."
+  },
+  {
+   "id": "circuit",
+   "title": "The refrigerant circuit",
+   "goal": "You can follow the refrigerant from the evaporator through compressor, condenser coil, fans and expansion valve, and judge each part's options for a hot, sandy, salty site.",
+   "chapters": [
+    "ch-04",
+    "ch-05",
+    "ch-06",
+    "ch-07",
+    "ch-08"
+   ],
+   "learn": [
+    "Compression ratio, volumetric efficiency, slide valves, variable volume ratio and speed control",
+    "Condenser coil construction, approach and the coatings that survive the coast",
+    "Head-pressure control with fan staging and speed; fan sound by octave band",
+    "Electronic expansion valves, superheat and subcooling, economisers",
+    "Refrigerant pressures, safety classes and the phase-down"
+   ],
+   "solve": [
+    "How much capacity a fouled or corroded condenser coil costs on a 46 °C day",
+    "The superheat and subcooling that show a correct charge",
+    "Which refrigerant, coil and coating to accept for a coastal roof"
+   ],
+   "checkpoint": "A chiller's condensing temperature rises from 60 to 64 °C after two summers on a coast. On paper, estimate the capacity and power change, list the likely causes in the coil and fans, and the tests that tell them apart."
+  },
+  {
+   "id": "plant",
+   "title": "Water out, power and control",
+   "goal": "You can specify how a chiller hands cold water to the building, how it is powered and protected, and how a plant of several chillers is staged and watched.",
+   "chapters": [
+    "ch-09",
+    "ch-10",
+    "ch-11"
+   ],
+   "learn": [
+    "Leaving-water control, reset, loop volume and buffer tanks",
+    "Pump kits, expansion vessels and isolation",
+    "Starting current, drives, harmonics and the panel in the sun",
+    "Staging, lead-lag, alarms and the BACnet points of a chiller"
+   ],
+   "solve": [
+    "The loop volume that stops a chiller short-cycling at low load",
+    "The current and power-quality limits a chiller must meet",
+    "A staging sequence that keeps three duty chillers and one standby healthy"
+   ],
+   "checkpoint": "Write, on paper, the sequence for a plant of four 1200 kW chillers (three duty, one standby): when the next chiller starts, when one stops, what happens on a fault, and which points the BMS must see."
+  },
+  {
+   "id": "site",
+   "title": "The Gulf, the submittal and the site",
+   "goal": "You can select, check, witness, install, start and keep an air-cooled chiller working on a 46–55 °C coastal roof, and diagnose its common faults.",
+   "chapters": [
+    "ch-12",
+    "ch-13",
+    "ch-14",
+    "ch-15"
+   ],
+   "learn": [
+    "Rating at design ambient, hot-air recirculation and spacing",
+    "The submittal: compliance statement, certificates and the factory performance test",
+    "Lifting, clearances, flushing, start-up and maintenance",
+    "Site faults: symptom, cause, test, fix"
+   ],
+   "solve": [
+    "Whether a layout of four chillers on a roof will recirculate its own hot air",
+    "Whether a factory test result meets the offer within tolerance",
+    "The cause of a high-pressure trip at 3 pm in August"
+   ],
+   "checkpoint": "On paper, take one chiller of the project from tender to its first summer: the clause, the query, the compliance line, the factory test, the installation checks, the start-up readings and the first fault, with numbers at each stage."
+  }
+ ],
+ "paper": "Draw an air-cooled chiller as two loops: the water loop (in, evaporator, out) and the refrigerant loop (evaporator, compressor, condenser coil and fans, expansion valve). Write a typical Gulf design temperature and pressure at each point, and beside each component write the options the market offers and one reason to choose each."
+}

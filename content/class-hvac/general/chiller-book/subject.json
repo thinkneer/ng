@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "chiller-book",
+  "name": "Air-Cooled Chillers: Component by Component",
+  "class": "hvac",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No internal marks. The paper work is the test: draw the water and refrigerant circuits from memory, work the numbers by hand, and write the submittal check for each component.",
+  "duration_minutes": 180,
+  "colour": "0F7C86",
+  "not_in_syllabus": [
+    "Refrigeration cycle theory beyond what the primer needs (it lives in HVAC Mastery and the IIT Kharagpur book)",
+    "Water-cooled chillers, cooling towers and district cooling plants (HVAC Mastery Unit H)",
+    "Brand comparisons and prices",
+    "Any one maker's catalogue copied: every market claim is sourced and summarised in our own words"
+  ],
+  "units": [
+    {
+      "id": "P",
+      "name": "Primer: water, boiling and the cycle",
+      "colour": "5B6770",
+      "marks": 0,
+      "chapters": [
+        {
+          "id": "ch-00",
+          "number": 0,
+          "title": "Before the chiller: water, boiling, the cycle and the air"
+        }
+      ]
+    },
+    {
+      "id": "A",
+      "name": "The machine",
+      "colour": "1F6FB2",
+      "marks": 10,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "The family: scroll, screw and oil-free, and how to read a chiller"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Following the water and the heat it carries",
+      "colour": "2F7D4F",
+      "marks": 40,
+      "chapters": [
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Water in: connections, strainers, flow switches and flow limits"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Evaporators: brazed plate, DX shell-and-tube, flooded and falling film"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Compressors: scroll, screw, slide valves, drives and oil"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Condenser coils: fin-and-tube vs microchannel, and coatings"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Condenser fans: AC vs EC, head pressure and sound"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Expansion valves and economisers"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Refrigerants: R-134a to R-1234ze, safety and the phase-down"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Water out: leaving-water control, pumps and buffer tanks"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Power, control and the Gulf",
+      "colour": "B5651D",
+      "marks": 15,
+      "chapters": [
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Electrical: starters, drives, inrush and the panel in the sun"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Controls and BMS: staging, BACnet and alarms"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Engineering for 46 to 55 °C"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "From selection to site",
+      "colour": "8A5A2B",
+      "marks": 15,
+      "chapters": [
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Selection, submittals and the factory performance test"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Installation, start-up and maintenance"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "An air-cooled chiller site casebook"
+        }
+      ]
+    }
+  ]
+}

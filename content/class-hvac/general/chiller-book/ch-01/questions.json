@@ -1,0 +1,701 @@
+[
+ {
+  "id": "hv-chl-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An air-cooled chiller whose compressor turns on magnetic bearings with no oil is a:",
+  "options": [
+   "scroll chiller",
+   "screw chiller",
+   "oil-free centrifugal chiller",
+   "absorption chiller"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Oil-free centrifugal, speed-controlled."
+ },
+ {
+  "id": "hv-chl-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Standard (nominal) ratings of air-cooled chillers use outdoor air at:",
+  "options": [
+   "27 °C",
+   "35 °C",
+   "46 °C",
+   "52 °C"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 35 °C, with 12 → 7 °C water."
+ },
+ {
+  "id": "hv-chl-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A chiller's controller normally holds which temperature at its set point?",
+  "options": [
+   "entering water",
+   "leaving water",
+   "outdoor air",
+   "condensing"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The leaving chilled water."
+ },
+ {
+  "id": "hv-chl-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A unit made of four equal scroll compressors follows the load mainly by:",
+  "options": [
+   "a slide valve",
+   "switching compressors on and off",
+   "an expansion valve",
+   "fan speed"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Steps of about 25 %."
+ },
+ {
+  "id": "hv-chl-01-q05",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** A chiller sold as 1200 kW nominal gives less than 1200 kW on a 46 °C roof.<br>**Reason (R):** Nominal ratings are at 35 °C air and 7 °C leaving water.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; R explains A."
+ },
+ {
+  "id": "hv-chl-01-q06",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** Two refrigerant circuits double a chiller's capacity.<br>**Reason (R):** Each circuit has its own compressor and expansion valve.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the circuits share the capacity; they add redundancy, not size. R is true."
+ },
+ {
+  "id": "hv-chl-01-q07",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 1000 kW chiller has two equal screw compressors; each can run alone down to 30 % of itself. Find the unit's minimum capacity.",
+  "hint": "One compressor, at its minimum.",
+  "model_answer": "**Approach:** one compressor alone at its lowest.\n\n$$Q_{min} = \\frac{1000}{2} \\times 0.30$$\n\n$$\\boxed{150 \\text{ kW (15 \\% of the unit)}}$$\n\n:::tip A complete answer shows\n- one compressor's share\n- minimum\n:::\n\n**Where people slip:** multiplying the whole unit by 30 %.",
+  "scheme": [
+   {
+    "step": "Share",
+    "marks": 1
+   },
+   {
+    "step": "150 kW",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q08",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A 480 kW modular unit has four equal scrolls. The load is steady at 300 kW. What happens?",
+  "hint": "Find the steps.",
+  "model_answer": "**Approach:** steps of one quarter.\n\nSteps: 120, 240, 360, 480 kW. At 300 kW no step fits: the unit swaps between 240 and 360 kW.\n\n$$\\boxed{\\begin{aligned}&\\text{It cycles the third}\\\\&\\text{compressor on and off}\\end{aligned}}$$\n\n:::tip A complete answer shows\n- steps\n- consequence\n:::\n\n**Where people slip:** expecting it to run at exactly 300 kW.",
+  "scheme": [
+   {
+    "step": "Steps",
+    "marks": 1
+   },
+   {
+    "step": "Cycling",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q09",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: rating",
+  "stem": "A brochure gives 1500 kW nominal. Estimate the capacity at 46 °C air and 6 °C leaving water, using the notes' model ratios (0.879 and 0.963).",
+  "hint": "Multiply both ratios.",
+  "model_answer": "**Approach:** the model estimate.\n\n$$Q \\approx 1500 \\times 0.879 \\times 0.963$$\n\n$$\\boxed{\\approx 1270 \\text{ kW}}$$\n\nOnly the maker's selection at project conditions counts.\n\n:::tip A complete answer shows\n- calculation\n- the caveat\n:::\n\n**Where people slip:** using only the air ratio.",
+  "scheme": [
+   {
+    "step": "Calculation",
+    "marks": 1
+   },
+   {
+    "step": "1270 kW, with caveat",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q10",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "At nominal conditions (12 → 7 °C) a 1200 kW chiller passes about 57 L/s; at the project's 13 → 6 °C, about 41 L/s. Why does this difference matter on a submittal?",
+  "hint": "What else changes with flow?",
+  "model_answer": "**Approach:** flow sets the evaporator's water side.\n\n1. The evaporator pressure drop and velocity are quoted at a flow; at 41 L/s they differ from the nominal sheet.\n2. <mark>Minimum flow limits</mark> and the flow switch setting must suit 41 L/s, not 57.\n\n:::tip A complete answer shows\n- pressure drop at the real flow\n- minimum flow and switch\n:::\n\n**Where people slip:** copying the nominal water pressure drop into the pump selection.",
+  "scheme": [
+   {
+    "step": "Pressure drop",
+    "marks": 1
+   },
+   {
+    "step": "Flow limits",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q11",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Pick a family for each, with one reason: (a) a 150 kW clinic; (b) the hospital's 3 × 1200 kW duty plant; (c) a 2.5 MW data hall that runs at part load most of the year.",
+  "hint": "Size range and part load.",
+  "model_answer": "**Approach:** match size and part-load needs to the family.\n\n**(a)** <u>Scroll</u> (modular): small, simple, cheap steps.\n\n**(b)** <u>Screw</u>: the usual range for 1200 kW air-cooled, smooth capacity.\n\n**(c)** <u>Oil-free centrifugal</u> (or inverter screw): <mark>strong part-load efficiency</mark> in its size range.\n\n:::tip A complete answer shows\n- clinic\n- hospital\n- data hall\n:::\n\n**Where people slip:** choosing by brand habit rather than size and load profile.",
+  "scheme": [
+   {
+    "step": "Clinic",
+    "marks": 1
+   },
+   {
+    "step": "Hospital",
+    "marks": 1
+   },
+   {
+    "step": "Data hall",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q12",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Name three things you read on a chiller's name plate and say why each matters on site.",
+  "hint": "Refrigerant, electrical, pressures.",
+  "model_answer": "**Approach:** the plate is the machine's identity card.\n\n1. <u>Refrigerant and charge per circuit</u>: for top-ups, leak checks and safety.\n2. <u>Electrical supply and current</u>: cables, breakers, the utility's limits.\n3. <u>Design pressures</u>: test pressures and relief valves must not exceed them.\n\n:::tip A complete answer shows\n- refrigerant and charge\n- electrical\n- pressures\n:::\n\n**Where people slip:** reading the model number only.",
+  "scheme": [
+   {
+    "step": "Refrigerant",
+    "marks": 1
+   },
+   {
+    "step": "Electrical",
+    "marks": 1
+   },
+   {
+    "step": "Pressures",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q13",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A chiller's water is piped into the outlet nozzle and out of the inlet nozzle. Explain what the controller now sees and two things that can go wrong.",
+  "hint": "Which sensor reads which water?",
+  "model_answer": "**Approach:** the sensors are fixed to the nozzles.\n\n1. The 'leaving' sensor now reads the <u>warm water coming in</u>.\n2. The controller keeps loading to pull that down: the real leaving water runs <mark>too cold</mark>, towards low-temperature or freeze trips.\n3. The evaporator may also run in the wrong flow pattern, losing some capacity.\n\n:::tip A complete answer shows\n- what the sensor sees\n- overcooling and trips\n- capacity\n:::\n\n**Where people slip:** assuming the chiller 'does not care' which way water flows.",
+  "scheme": [
+   {
+    "step": "Sensor swap",
+    "marks": 1
+   },
+   {
+    "step": "Overcooling",
+    "marks": 1
+   },
+   {
+    "step": "Trips or capacity",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q14",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "On the design day, one of CH-02's two circuits trips. What capacity is left on CH-02, what does the plant have, and what should happen next?",
+  "hint": "Half a chiller.",
+  "model_answer": "**Approach:** two equal circuits share the unit.\n\nCH-02 keeps about <u>600 kW</u>. The plant has about $1200 + 600 + 1200 = 3000$ kW against 3600.\n\n$$\\boxed{\\text{600 kW short: start the standby}}$$\n\nThen find why the circuit tripped.\n\n:::tip A complete answer shows\n- circuit left\n- plant total\n- action\n:::\n\n**Where people slip:** waiting for the water to warm before starting the standby.",
+  "scheme": [
+   {
+    "step": "CH-02 left",
+    "marks": 1
+   },
+   {
+    "step": "Plant",
+    "marks": 1
+   },
+   {
+    "step": "Action",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q15",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "On the design day CH-04 gives only 1020 kW at the design flow of 41 L/s with 13 °C water entering. Find its leaving temperature, the mixed header temperature with CH-02 and CH-03 at 6 °C, and explain why the plant keeps warming through the afternoon.",
+  "hint": "Leaving = entering − Q/(ṁc_p).",
+  "model_answer": "**Approach:** energy balance on CH-04, then a mixing balance.\n\n**Given:** 1020 kW, 41 L/s, 13 °C in; others 6 °C<br>**Model:** equal flows; building load steady at 3600 kW.\n\n$$t_{out} = 13 - \\frac{1020}{41 \\times 4.19} \\approx 7.1 \\text{ °C}$$\n\n$$t_{mix} = \\frac{6 + 6 + 7.1}{3} \\approx 6.4 \\text{ °C}$$\n\nThe building still takes 3600 kW but gets 3420: 180 kW stays in the water. The return warms, so every chiller sees warmer water, and the header creeps up until capacity and load meet at a higher temperature.\n\n$$\\boxed{7.1 \\text{ °C; } 6.4 \\text{ °C at first, then rising}}$$\n\n**Check:** the 180 kW gap is 5 % of the load.\n\n:::tip A complete answer shows\n- CH-04 leaving\n- mix\n- why it keeps rising\n:::\n\n**Where people slip:** treating the first mixed temperature as the end state.\n\n**Going further:** what limits how high the header can drift?",
+  "scheme": [
+   {
+    "step": "CH-04 leaving",
+    "marks": 2
+   },
+   {
+    "step": "Mixed",
+    "marks": 1
+   },
+   {
+    "step": "The drift",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q16",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: rating",
+  "stem": "In our cycle model, the suction vapour carries 16.69 kg/m³ and 143.7 kJ/kg at nominal conditions (evaporating 5 °C, condensing 49 °C), and 16.14 kg/m³ and 126.1 kJ/kg on the project day (4 °C, 60 °C). For a compressor that draws the same volume each second, find the capacity ratio.",
+  "hint": "Capacity ∝ density × refrigerating effect.",
+  "model_answer": "**Approach:** fixed swept volume: capacity per cubic metre drawn in.\n\n**Given:** ρ and q_e at both points<br>**Model:** volumetric efficiency the same at both.\n\n$$\\frac{16.14 \\times 126.1}{16.69 \\times 143.7} = \\frac{2035}{2398}$$\n\n$$\\boxed{\\approx 0.85}$$\n\n**Check:** about 12 % from the air and 4 % from the water, multiplied.\n\n:::tip A complete answer shows\n- both products\n- ratio\n:::\n\n**Where people slip:** comparing refrigerating effects only and forgetting the thinner vapour.\n\n**Going further:** why does real volumetric efficiency make it worse?",
+  "scheme": [
+   {
+    "step": "Product at nominal",
+    "marks": 2
+   },
+   {
+    "step": "Product on the project day",
+    "marks": 2
+   },
+   {
+    "step": "Ratio",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q17",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: capacity control",
+  "stem": "At 3 am the whole hospital plant load is 250 kW. Option A: one chiller with two fixed-speed screws, each able to run down to 50 % of itself. Option B: one chiller with an inverter screw able to run down to 15 % of the unit. Both 1200 kW. Which one short-cycles, and why does it matter?",
+  "hint": "Find both minimums.",
+  "model_answer": "**Approach:** minimum capacity against the load.\n\n**Given:** 250 kW load; A: 1200/2 × 0.5; B: 0.15 × 1200<br>**Model:** one chiller running.\n\nA: $1200/2 \\times 0.5 = 300$ kW > 250 kW: <u>cycles</u>.\n\nB: $0.15 \\times 1200 = 180$ kW < 250 kW: <u>runs steadily</u>.\n\n$$\\boxed{\\text{A short-cycles; B follows the load}}$$\n\nEach start wears the compressor and swings the water temperature; a buffer volume (Ch 9) or a smaller step helps A.\n\n**Check:** A's minimum is above the load.\n\n:::tip A complete answer shows\n- both minimums\n- verdict\n- why it matters\n:::\n\n**Where people slip:** assuming any chiller can turn down to zero.\n\n**Going further:** how much loop volume would let A run at least 10 minutes at a time?",
+  "scheme": [
+   {
+    "step": "A's minimum",
+    "marks": 1
+   },
+   {
+    "step": "B's minimum",
+    "marks": 1
+   },
+   {
+    "step": "Verdict",
+    "marks": 1
+   },
+   {
+    "step": "Consequences and fixes",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q18",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: electrical",
+  "stem": "A fixed-speed compressor motor runs at 350 A. Started across the line it draws about 6 times that for a few seconds; with a drive, about its running current. The utility limits starting current. Find both starting currents and explain why Gulf specifications favour drives or soft starting on large chillers. (Numbers illustrative.)",
+  "hint": "Ratio of six.",
+  "model_answer": "**Approach:** compare starting current to running current.\n\n**Given:** 350 A running; 6× across the line<br>**Model:** illustrative motor.\n\n$$I_{DOL} \\approx 6 \\times 350 = 2100 \\text{ A}$$\n\n$$I_{drive} \\approx 350 \\text{ A}$$\n\n$$\\boxed{2100 \\text{ A vs about } 350 \\text{ A}}$$\n\nLarge starting currents dip the building's voltage and load the transformer; utilities therefore limit them, and drives or reduced-voltage starters are specified (Ch 10).\n\n**Check:** a sixfold peak is typical of across-the-line starts.\n\n:::tip A complete answer shows\n- two currents\n- why utilities care\n- what specs ask\n:::\n\n**Where people slip:** comparing running currents only.\n\n**Going further:** what else does a drive add to the electrical system?",
+  "scheme": [
+   {
+    "step": "Across the line",
+    "marks": 1
+   },
+   {
+    "step": "With a drive",
+    "marks": 1
+   },
+   {
+    "step": "Why it matters",
+    "marks": 3
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q19",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Write the technical compliance line you would send for the project's chiller clause, stating capacity, conditions, refrigerant, circuits, high-ambient point and coil protection, and one deviation honestly flagged.",
+  "hint": "Every number with its conditions.",
+  "model_answer": "**Approach:** a compliance line must be checkable.\n\n**Model line:** *Offered: four air-cooled screw chillers, each <u>1200 kW at 46 °C ambient, 13/6 °C, evaporator fouling 0.018 m²·K/kW</u>; R-134a (R-513A selection attached); two circuits; minimum capacity X kW; <mark>capacity at 52 °C ambient: Y kW</mark> (unit runs to 55 °C); factory coil coating as per attached data. Deviation: sound data at the design point only, not at 52 °C.*\n\n:::tip A complete answer shows\n- capacity with conditions\n- refrigerant options\n- circuits and minimum\n- 52 °C capacity\n- coating\n- a flagged deviation\n:::\n\n**Where people slip:** writing 'Complied' with no numbers.\n\n**Going further:** what would the consultant check first?",
+  "scheme": [
+   {
+    "step": "Capacity with conditions",
+    "marks": 2
+   },
+   {
+    "step": "Refrigerant, circuits, minimum",
+    "marks": 1
+   },
+   {
+    "step": "52 °C point and coating",
+    "marks": 1
+   },
+   {
+    "step": "Honest deviation",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q20",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: rating",
+  "stem": "Our model says the project day gives 0.85 of nominal capacity at 1.19 of nominal power. A brochure gives a nominal EER of 3.2. Estimate the EER on the project day and the power drawn by a unit that gives 1200 kW then.",
+  "hint": "EER scales as capacity over power.",
+  "model_answer": "**Approach:** ratios on both terms.\n\n**Given:** EER_nom 3.2; capacity 0.85; power 1.19<br>**Model:** fans scale with compressors (rough).\n\n$$\\text{EER}_{site} \\approx 3.2 \\times \\frac{0.85}{1.19} \\approx 2.29$$\n\n$$P \\approx \\frac{1200}{2.29} \\approx 524 \\text{ kW}$$\n\n$$\\boxed{\\text{EER} \\approx 2.3; \\ \\approx 520 \\text{ kW}}$$\n\n**Check:** close to the primer's 2.4 for the project unit.\n\n:::tip A complete answer shows\n- EER ratio\n- power\n:::\n\n**Where people slip:** applying only the capacity ratio.\n\n**Going further:** why would a specification state EER at 46 °C rather than nominal?",
+  "scheme": [
+   {
+    "step": "EER ratio",
+    "marks": 2
+   },
+   {
+    "step": "Site EER",
+    "marks": 1
+   },
+   {
+    "step": "Power",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q21",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Compare a plant of 150 kW modular scroll units with the hospital's 4 × 1200 kW screws for 3600 kW duty plus one spare. Give the number of modules for duty + one spare, the smallest capacity step, and two practical pros and cons.",
+  "hint": "Count, step, then judgement.",
+  "model_answer": "**Approach:** redundancy and steps from the numbers.\n\n**Given:** 3600 kW; modules 150 kW with four scrolls each<br>**Model:** modules identical.\n\n$$n = 3600/150 = 24 \\text{ duty}$$\n\n$$24 + 1 = 25 \\text{ modules}$$\n\nSmallest step: $150/4 = 37.5$ kW.\n\nPros: fine steps, small spare, a fault removes only 150 kW. Cons: <mark>many more parts</mark> to maintain, more connections and controls, roof space and air paths.\n\n$$\\boxed{25 \\text{ modules; } 37.5 \\text{ kW steps}}$$\n\n**Check:** the spare is 4 % of duty against 33 % for 3+1.\n\n:::tip A complete answer shows\n- module count\n- step\n- pros\n- cons\n:::\n\n**Where people slip:** ignoring the roof area and recirculation of many small units.\n\n**Going further:** which would you choose for a hospital, and why?",
+  "scheme": [
+   {
+    "step": "Count",
+    "marks": 1
+   },
+   {
+    "step": "Step",
+    "marks": 1
+   },
+   {
+    "step": "Pros",
+    "marks": 1
+   },
+   {
+    "step": "Cons",
+    "marks": 1
+   },
+   {
+    "step": "Judgement",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q22",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: rating",
+  "stem": "Using the notes' model (1.1 % per kelvin of air, 0.963 for 6 °C water), a unit gives 1200 kW at 46 °C. Estimate its nominal capacity and its capacity at 52 °C. With three duty units on a 52 °C day, can the plant meet 3600 kW? What does that mean for the standby?",
+  "hint": "Back to nominal, then forward to 52 °C.",
+  "model_answer": "**Approach:** model ratios backwards and forwards.\n\n**Given:** 1200 kW at 46 °C<br>**Model:** same water; linear air ratio.\n\n$$Q_{nom} \\approx \\frac{1200}{0.879 \\times 0.963} \\approx 1418 \\text{ kW}$$\n\n$$Q_{52} \\approx 1418 \\times 0.813 \\times 0.963$$\n\n$$Q_{52} \\approx 1110 \\text{ kW}$$\n\nThree units: about 3330 kW < 3600. Four: about 4440 kW.\n\n$$\\boxed{\\text{On a 52 °C day the standby must run}}$$\n\n**Check:** 52 °C costs about 7.5 % against 46 °C.\n\n:::tip A complete answer shows\n- nominal\n- 52 °C capacity\n- plant check\n- standby meaning\n:::\n\n**Where people slip:** assuming 'runs to 52 °C' means 'full capacity at 52 °C'.\n\n**Going further:** what would you write in the operating manual?",
+  "scheme": [
+   {
+    "step": "Nominal",
+    "marks": 1
+   },
+   {
+    "step": "At 52 °C",
+    "marks": 1
+   },
+   {
+    "step": "Plant check",
+    "marks": 2
+   },
+   {
+    "step": "Standby",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q23",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): CH-04, a late substitute from stock, was accepted on a brochure page saying 1200 kW. On the first 46 °C day on duty it falls short.*",
+  "hint": "Nominal or project conditions?",
+  "parts": [
+   {
+    "stem": "What did 1200 kW mean?",
+    "marks": 1,
+    "model_answer": "Nominal: 12 → 7 °C, 35 °C air."
+   },
+   {
+    "stem": "About what does it give?",
+    "marks": 1,
+    "model_answer": "About 1020 kW in our model."
+   },
+   {
+    "stem": "Why did start-up not show it?",
+    "marks": 1,
+    "model_answer": "Cool March, part load."
+   },
+   {
+    "stem": "The rule for next time?",
+    "marks": 1,
+    "model_answer": "A substitute is a new submittal at the same conditions."
+   }
+  ],
+  "model_answer": "**Approach:** capacity is a pair.\n\n**(i)** <mark>Nominal</mark>.\n\n**(ii)** About 1020 kW.\n\n**(iii)** Mild test conditions.\n\n**(iv)** New selection.\n\n:::tip A complete answer shows\n- rating basis\n- estimate\n- why hidden\n- rule\n:::\n\n**Where people slip:** comparing name plates.\n\n**Going further:** how would you test CH-04 on site to prove the shortfall?"
+ },
+ {
+  "id": "hv-chl-01-q24",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): the tender clause asks for four 1200 kW air-cooled screw chillers, 13/6 °C, R-134a or lower-GWP, two circuits, operation to 52 °C, coastal coil protection.*",
+  "hint": "Find the gaps.",
+  "parts": [
+   {
+    "stem": "Capacity gap?",
+    "marks": 1,
+    "model_answer": "No air temperature or fouling stated."
+   },
+   {
+    "stem": "52 °C gap?",
+    "marks": 1,
+    "model_answer": "Running is not capacity: ask for kW at 52 °C."
+   },
+   {
+    "stem": "Refrigerant gap?",
+    "marks": 1,
+    "model_answer": "Ask for selections with both refrigerants."
+   },
+   {
+    "stem": "Circuits gap?",
+    "marks": 1,
+    "model_answer": "Ask for minimum capacity and steps."
+   }
+  ],
+  "model_answer": "**Approach:** every number needs its conditions.\n\n**(i)** Air and fouling.\n\n**(ii)** <mark>Capacity at 52 °C</mark>.\n\n**(iii)** Both refrigerants.\n\n**(iv)** Steps and minimum.\n\n:::tip A complete answer shows\n- capacity\n- 52 °C\n- refrigerant\n- steps\n:::\n\n**Where people slip:** pricing the nominal capacity.\n\n**Going further:** which of these gaps costs most money if missed?"
+ },
+ {
+  "id": "hv-chl-01-q25",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A contractor asks you to approve a 'same capacity' substitute chiller from stock. What do you ask for before saying yes?",
+  "hint": "Conditions, fit, approvals.",
+  "model_answer": "**Approach:** the panel tests whether you protect the project under schedule pressure.\n\n1. A <u>selection at the project's conditions</u>: 46 °C, 13/6 °C, fouling, and the 52 °C point.\n2. <u>Fit</u>: weights, footprint, clearances, connection sizes, electrical supply and current.\n3. <u>Compliance</u>: refrigerant, coating, sound, efficiency and certificates against the approved submittal.\n\n:::tip A complete answer shows\n- selection at conditions\n- physical and electrical fit\n- compliance items\n:::\n\n**Where people slip:** accepting a brochure page.\n\n**Going further:** what would you do if the substitute is 5 % short?",
+  "scheme": [
+   {
+    "step": "A selection at the project's conditions",
+    "marks": 1
+   },
+   {
+    "step": "Fit",
+    "marks": 1
+   },
+   {
+    "step": "Compliance",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q26",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain, without jargon, why a chiller has more than one refrigerant circuit.",
+  "hint": "Redundancy, steps, service.",
+  "model_answer": "**Approach:** the panel tests plain explanation of design intent.\n\n1. Each circuit is a <u>separate loop</u> with its own compressor and valve.\n2. If one fails, <mark>the other keeps cooling</mark>: half a chiller instead of none.\n3. They also give capacity steps and let one side be serviced while the other runs.\n\n:::tip A complete answer shows\n- separate loops\n- keeps cooling\n- steps and service\n:::\n\n**Where people slip:** saying it doubles capacity.\n\n**Going further:** when would a single circuit be acceptable?",
+  "scheme": [
+   {
+    "step": "Each circuit is a separate loop with its own compressor and valve.",
+    "marks": 1
+   },
+   {
+    "step": "If one fails, the other keeps cooling",
+    "marks": 1
+   },
+   {
+    "step": "They also give capacity steps and let one side be serviced while the other runs.",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your regional sales team keeps quoting nominal capacity because competitors do. Propose a policy and how you would roll it out.",
+  "hint": "Honesty vs competitiveness.",
+  "model_answer": "**Approach:** the panel tests whether you can change sales behaviour without losing deals.\n\n1. <u>Policy</u>: every Gulf quotation shows capacity and EER at the project's conditions; nominal only as a second line.\n2. <u>Tools</u>: selection software defaults to 46 °C and the project's water temperatures.\n3. <u>Sales kit</u>: a one-page 'ask your competitor at what conditions' sheet.\n4. <u>Proof</u>: track returned submittals and site disputes before and after.\n5. <u>Risk</u>: early deals look smaller; mitigate with consultant briefings.\n\n:::tip A complete answer shows\n- policy\n- tools\n- sales kit\n- measure\n- risk\n:::\n\n**Where people slip:** announcing a rule without the tools to follow it.\n\n**Going further:** how would you handle a key account that insists on nominal figures?",
+  "scheme": [
+   {
+    "step": "Policy",
+    "marks": 1
+   },
+   {
+    "step": "Tools",
+    "marks": 1
+   },
+   {
+    "step": "Sales kit",
+    "marks": 1
+   },
+   {
+    "step": "Proof",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Should your range add an oil-free centrifugal air-cooled model for the Gulf, or extend the inverter screw? Lay out how you would decide.",
+  "hint": "Market, cost, risk.",
+  "model_answer": "**Approach:** the panel tests a structured make-or-extend decision.\n\n1. <u>Market</u>: size of the 1–3 MW air-cooled segment, part-load hours, who specifies oil-free.\n2. <u>Performance</u>: part-load and design-day efficiency at 46–55 °C, sound, footprint.\n3. <u>Cost</u>: development or sourcing, service training, spare parts in the region.\n4. <u>Risk</u>: high-ambient reliability of drives and bearings; field references.\n5. <u>Decision path</u>: pilot sites, then a launch gate with clear numbers.\n\n:::tip A complete answer shows\n- market\n- performance\n- cost\n- risk\n- decision path\n:::\n\n**Where people slip:** deciding by technology fashion.\n\n**Going further:** what single number would most change your decision?",
+  "scheme": [
+   {
+    "step": "Market",
+    "marks": 1
+   },
+   {
+    "step": "Performance",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision path",
+    "marks": 1
+   }
+  ]
+ }
+]

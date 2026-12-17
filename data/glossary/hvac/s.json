@@ -79,6 +79,44 @@
    ]
   },
   {
+   "id": "screw-compressor",
+   "word": "screw compressor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SKROO kum-PRES-er",
+   "short": "a compressor that squeezes vapour between turning rotors",
+   "senses": [
+    {
+     "meaning": "A positive-displacement compressor in which one or two meshing rotors trap vapour and squeeze it along their length. Capacity is varied smoothly by a slide valve or by speed; the usual compressor in large air-cooled chillers.",
+     "example": "Each 1200 kW chiller has two screw compressors, one per circuit.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "scroll-compressor",
+    "compressor"
+   ]
+  },
+  {
+   "id": "scroll-compressor",
+   "word": "scroll compressor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SKROHL kum-PRES-er",
+   "short": "a small sealed compressor of two interleaved spirals",
+   "senses": [
+    {
+     "meaning": "A compressor in which one spiral orbits inside a fixed one, trapping vapour in pockets that shrink towards the centre. Small, sealed and usually fully on or off; several are combined in one chiller or module.",
+     "example": "A 150 kW module with four scroll compressors follows the load in steps of about 25 %.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "screw-compressor",
+    "compressor"
+   ]
+  },
+  {
    "id": "second-law-efficiency",
    "word": "second-law efficiency",
    "kind": "term",
@@ -203,6 +241,25 @@
      "example": "After a week of shamal the FAHU pre-filters were at their final pressure drop.",
      "subject": "ahu-book"
     }
+   ]
+  },
+  {
+   "id": "short-cycling",
+   "word": "short-cycling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "short-SY-kling",
+   "short": "a machine stopping and starting again and again in a short time",
+   "senses": [
+    {
+     "meaning": "Frequent stops and restarts, usually because the load is below the machine's minimum capacity and the water volume is small. It wears compressors and contactors and swings the water temperature.",
+     "example": "At 250 kW the chiller with a 300 kW minimum kept short-cycling.",
+     "subject": "chiller-book"
+    }
+   ],
+   "related": [
+    "chiller",
+    "chiller-staging"
    ]
   },
   {

@@ -1,0 +1,701 @@
+[
+ {
+  "id": "hv-chl-00-q01",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A chiller keeps the same load, but the water temperature difference doubles. The water flow it needs:",
+  "options": [
+   "doubles",
+   "stays the same",
+   "halves",
+   "falls to a quarter"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** $\\dot m = \\dot Q/(c_p\\Delta T)$: double ΔT, half the flow."
+ },
+ {
+  "id": "hv-chl-00-q02",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "One ton of refrigeration is about:",
+  "options": [
+   "1.0 kW",
+   "3.517 kW",
+   "12 kW",
+   "0.284 kW"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 12 000 Btu/h ≈ 3.517 kW."
+ },
+ {
+  "id": "hv-chl-00-q03",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "In the vapour-compression cycle, the part that takes the electrical power is the:",
+  "options": [
+   "evaporator",
+   "condenser coil",
+   "compressor",
+   "expansion valve"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The compressor. (The condenser fans also take power, but they are not part of the refrigerant loop.)"
+ },
+ {
+  "id": "hv-chl-00-q04",
+  "chapter": "ch-00",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A stopped R-134a chiller on a 46 °C afternoon reads about 10.9 bar on its gauges. This most likely means:",
+  "options": [
+   "it is overcharged",
+   "it is normal: saturation pressure at about 46 °C",
+   "it has air in it",
+   "the gauges are faulty"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** 10.9 bar gauge ≈ 11.9 bar absolute = saturation at 46 °C."
+ },
+ {
+  "id": "hv-chl-00-q05",
+  "chapter": "ch-00",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** An air-cooled chiller gives less cooling on a hotter afternoon.<br>**Reason (R):** The condenser must run hotter than the air, so the lift from evaporating to condensing grows.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true; the bigger lift cuts capacity and raises power."
+ },
+ {
+  "id": "hv-chl-00-q06",
+  "chapter": "ch-00",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** The heat a chiller's condenser throws into the air equals its cooling capacity.<br>**Reason (R):** Energy is conserved.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: heat rejected = cooling + compressor power. R is true."
+ },
+ {
+  "id": "hv-chl-00-q07",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water",
+  "stem": "A chiller cools 900 kW with water entering at 12 °C and leaving at 6 °C. Find the water flow.",
+  "hint": "ṁ = Q/(c_p ΔT).",
+  "model_answer": "**Approach:** energy carried by water.\n\n**Given:** 900 kW, ΔT = 6 K<br>**To find:** flow\n\n$$\\dot m = \\frac{900}{4.19 \\times 6}$$\n\n$$\\boxed{\\dot m \\approx 35.8 \\text{ kg/s} \\approx 35.8 \\text{ L/s}}$$\n\n**Check:** $35.8 \\times 4.19 \\times 6 \\approx 900$ kW.\n\n:::tip A complete answer shows\n- formula\n- answer with unit\n:::\n\n**Where people slip:** using 4.19 with ΔT in °F, or mixing L/s and m³/h.",
+  "scheme": [
+   {
+    "step": "Formula with c_p",
+    "marks": 1
+   },
+   {
+    "step": "35.8 L/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q08",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: saturation",
+  "stem": "An R-134a suction gauge reads 3.0 bar; the suction pipe at the evaporator outlet is 15 °C. Find the superheat. (Saturation at 4.0 bar absolute ≈ 9.0 °C.)",
+  "hint": "Gauge to absolute, then table.",
+  "model_answer": "**Approach:** superheat = pipe temperature − saturation temperature.\n\n**Given:** 3.0 bar gauge, pipe 15 °C<br>**To find:** superheat\n\n$$p_{abs} \\approx 3.0 + 1.0 = 4.0 \\text{ bar}$$\n\n$$T_{sat} \\approx 9.0 \\text{ °C}$$\n\n$$\\boxed{\\text{superheat} \\approx 15 - 9 = 6 \\text{ K}}$$\n\n**Check:** a few kelvin is normal for a dry-expansion evaporator.\n\n:::tip A complete answer shows\n- absolute pressure and saturation\n- superheat\n:::\n\n**Where people slip:** looking up the gauge figure as if it were absolute.",
+  "scheme": [
+   {
+    "step": "Absolute pressure, saturation temperature",
+    "marks": 1
+   },
+   {
+    "step": "Superheat 6 K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q09",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "A data sheet gives a COP of 2.8. Express it in kW per ton and say whether higher or lower is better.",
+  "hint": "kW/ton = 3.517/COP.",
+  "model_answer": "**Approach:** convert units of efficiency.\n\n$$\\text{kW/ton} = 3.517/2.8$$\n\n$$\\boxed{\\approx 1.26 \\text{ kW/ton}}$$\n\nLower kW/ton is better (less power per ton); higher COP is better.\n\n**Check:** air-cooled chillers on hot days are often above 1 kW/ton.\n\n:::tip A complete answer shows\n- conversion\n- which way is better\n:::\n\n**Where people slip:** reading a high kW/ton as 'better'.",
+  "scheme": [
+   {
+    "step": "1.26 kW/ton",
+    "marks": 1
+   },
+   {
+    "step": "Lower is better",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q10",
+  "chapter": "ch-00",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "Find the ideal (Carnot) COP for evaporating at 5 °C and condensing at 55 °C.",
+  "hint": "Kelvin on top; difference below.",
+  "model_answer": "**Approach:** the reversed Carnot limit.\n\n$$\\text{COP}_{ideal} = \\frac{278.15}{55 - 5} \\approx 5.56$$\n\n$$\\boxed{\\approx 5.6}$$\n\n**Check:** a real machine reaches about half: about 2.8.\n\n:::tip A complete answer shows\n- kelvin numerator\n- answer\n:::\n\n**Where people slip:** putting °C in the numerator.",
+  "scheme": [
+   {
+    "step": "Formula in kelvin",
+    "marks": 1
+   },
+   {
+    "step": "5.6",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q11",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "A chiller cools 800 kW at a COP of 2.9. Its condenser air warms by 12 K from 45 °C. Find the heat rejected and the airflow in m³/s.",
+  "hint": "Q_rej = Q + P; then ṁ c_p ΔT; density at 45 °C.",
+  "model_answer": "**Approach:** energy balance, then air as the carrier.\n\n**Given:** 800 kW, COP 2.9, air 45 °C, +12 K<br>**To find:** heat rejected, airflow\n\n$$P = 800/2.9 \\approx 276 \\text{ kW}$$\n\n$$\\dot Q_{rej} \\approx 1076 \\text{ kW}$$\n\n$$\\dot m = \\frac{1076}{1.006 \\times 12} \\approx 89.1 \\text{ kg/s}$$\n\n$$\\rho = \\frac{101\\,325}{287 \\times 318.15} \\approx 1.11 \\text{ kg/m}^3$$\n\n$$\\boxed{q \\approx 80 \\text{ m}^3/\\text{s}}$$\n\n**Check:** about 0.1 m³/s per kW of cooling, like the project chiller.\n\n:::tip A complete answer shows\n- power and heat rejected\n- mass flow of air\n- volume flow\n:::\n\n**Where people slip:** using the cooling load instead of the heat rejected for the air.",
+  "scheme": [
+   {
+    "step": "Heat rejected 1076 kW",
+    "marks": 1
+   },
+   {
+    "step": "89 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "80 m³/s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q12",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water",
+  "stem": "A 1200 kW chiller is designed for 41 L/s at 13 → 6 °C. The building returns water at 10 °C at the same flow. What load does the chiller see, and what flow would carry 1200 kW at that smaller difference?",
+  "hint": "Same formula twice.",
+  "model_answer": "**Approach:** $\\dot Q = \\dot m c_p \\Delta T$ with the real ΔT.\n\n$$\\dot Q = 41 \\times 4.19 \\times 4 \\approx 687 \\text{ kW}$$\n\n$$\\dot m = \\frac{1200}{4.19 \\times 4} \\approx 71.6 \\text{ L/s}$$\n\n$$\\boxed{687 \\text{ kW; } 72 \\text{ L/s}}$$\n\n**Check:** 4/7 of design load at design flow.\n\n:::tip A complete answer shows\n- load at 4 K\n- flow for full load\n- what it means\n:::\n\n**Where people slip:** blaming the chiller for a load the water never brought.",
+  "scheme": [
+   {
+    "step": "687 kW",
+    "marks": 1
+   },
+   {
+    "step": "72 L/s",
+    "marks": 1
+   },
+   {
+    "step": "The chiller is starved of load by a small ΔT",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q13",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: saturation",
+  "stem": "An R-134a liquid-line gauge reads 15.0 bar and the liquid pipe leaving the condenser is 54 °C. Find the subcooling and say what it proves. (Saturation at 16.0 bar absolute ≈ 57.9 °C.)",
+  "hint": "Absolute, saturation, difference.",
+  "model_answer": "**Approach:** subcooling = saturation temperature − liquid temperature.\n\n$$p_{abs} \\approx 16.0 \\text{ bar} \\Rightarrow T_{sat} \\approx 57.9 \\text{ °C}$$\n\n$$\\boxed{\\text{subcooling} \\approx 3.9 \\text{ K}}$$\n\nIt proves the line carries liquid only. Too little suggests a short charge or flash gas; too much, an overcharge or a backed-up condenser. Judge against the maker's figure at steady load.\n\n:::tip A complete answer shows\n- saturation\n- subcooling\n- meaning\n:::\n\n**Where people slip:** reading 15.0 bar as absolute.",
+  "scheme": [
+   {
+    "step": "Saturation 57.9 °C",
+    "marks": 1
+   },
+   {
+    "step": "3.9 K",
+    "marks": 1
+   },
+   {
+    "step": "What it shows",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q14",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "Using the cycle-model numbers in the notes (refrigerating effect 141.6 → 126.1 kJ/kg, work 41.6 → 49.0 kJ/kg from a 50 °C to a 60 °C condensing temperature), explain in numbers why a hot afternoon costs capacity and power.",
+  "hint": "Per kilogram first.",
+  "model_answer": "**Approach:** a fixed-speed compressor moves about the same mass of vapour, so compare per kilogram.\n\n1. Cooling per kg falls $126.1/141.6 \\approx 0.89$: about <u>11 % less capacity</u>.\n2. Work per kg rises $49.0/41.6 \\approx 1.18$: about <u>18 % more power</u>.\n3. COP falls $3.40 \\to 2.58$: <mark>about 24 % worse</mark>.\n\n:::tip A complete answer shows\n- capacity change\n- power change\n- COP change\n:::\n\n**Where people slip:** assuming the compressor power stays the same on a hotter day.",
+  "scheme": [
+   {
+    "step": "Capacity",
+    "marks": 1
+   },
+   {
+    "step": "Power",
+    "marks": 1
+   },
+   {
+    "step": "COP",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q15",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "The hospital runs three 1200 kW chillers at 13 → 6 °C on the hottest day. Find the total water flow, the velocity in a 300 mm header (bore 0.305 m), the total heat rejected at COP 2.6, and the total condenser airflow at a 10 K rise and 1.11 kg/m³.",
+  "hint": "One chiller first, then three.",
+  "model_answer": "**Approach:** energy balances on water and air.\n\n**Given:** 3 × 1200 kW, 7 K, COP 2.6, air +10 K<br>**Model:** each chiller identical; header carries all three.\n\n$$\\dot m_w = \\frac{3600}{4.19 \\times 7} \\approx 123 \\text{ L/s}$$\n\n$$v = \\frac{0.123}{\\pi \\times 0.305^2/4} \\approx 1.68 \\text{ m/s}$$\n\n$$\\dot Q_{rej} = 3600 + 3600/2.6 \\approx 4985 \\text{ kW}$$\n\n$$q_{air} = \\frac{4985}{1.006 \\times 10 \\times 1.11} \\approx 446 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{\\begin{aligned}&123 \\text{ L/s}, \\ 1.7 \\text{ m/s}\\\\&\\approx 5.0 \\text{ MW}, \\ \\approx 450 \\text{ m}^3/\\text{s}\\end{aligned}}$$\n\n**Check:** 1.7 m/s is a normal header velocity; rejection is about 1.4 × cooling.\n\n:::tip A complete answer shows\n- water flow\n- velocity\n- heat rejected\n- airflow\n:::\n\n**Where people slip:** forgetting the compressor power in the heat rejected.\n\n**Going further:** what happens to the air figure if one chiller breathes 4 K hotter air?",
+  "scheme": [
+   {
+    "step": "Water flow",
+    "marks": 1
+   },
+   {
+    "step": "Header velocity",
+    "marks": 1
+   },
+   {
+    "step": "Heat rejected",
+    "marks": 2
+   },
+   {
+    "step": "Airflow",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q16",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "A fixed-speed compressor moves the same mass of R-134a on a 35 °C and a 46 °C day. With the notes' cycle model (refrigerating effect 141.6 and 126.1 kJ/kg, work 41.6 and 49.0 kJ/kg), a chiller gives 1200 kW on the 46 °C day. Estimate its capacity and compressor power on the 35 °C day, and the COP on each.",
+  "hint": "Find the mass flow from the hot day.",
+  "model_answer": "**Approach:** same mass flow; per-kilogram effects from the model.\n\n**Given:** 1200 kW at 126.1 kJ/kg on the hot day<br>**Model:** volumetric efficiency unchanged (in reality it improves on the cooler day too).\n\n$$\\dot m = 1200/126.1 \\approx 9.52 \\text{ kg/s}$$\n\nCooler day: $\\dot Q = 9.52 \\times 141.6 \\approx 1348$ kW; $P = 9.52 \\times 41.6 \\approx 396$ kW.\n\nHot day: $P = 9.52 \\times 49.0 \\approx 466$ kW.\n\n$$\\boxed{\\begin{aligned}&35 \\text{ °C: } \\approx 1350 \\text{ kW, COP } 3.4\\\\&46 \\text{ °C: } 1200 \\text{ kW, COP } 2.6\\end{aligned}}$$\n\n**Check:** the cooler day gives about 12 % more cooling for 15 % less power.\n\n:::tip A complete answer shows\n- mass flow\n- capacity\n- power\n- both COPs\n:::\n\n**Where people slip:** assuming power stays the same on both days.\n\n**Going further:** why would a real compressor's volumetric efficiency also be better on the cooler day?",
+  "scheme": [
+   {
+    "step": "Mass flow",
+    "marks": 1
+   },
+   {
+    "step": "Capacity on the cool day",
+    "marks": 1
+   },
+   {
+    "step": "Power on both days",
+    "marks": 2
+   },
+   {
+    "step": "COPs",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q17",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "A chiller on a crowded roof draws in its own hot exhaust: the air reaching its coils is 4 K hotter than the weather. With evaporating at 4 °C and a 14 K condenser approach on a 46 °C day, estimate the change in ideal COP, and say what it does to the real machine.",
+  "hint": "Condensing temperature rises 4 K.",
+  "model_answer": "**Approach:** ideal COP before and after; real COP scales roughly with it.\n\n**Given:** T_e 4 °C; T_c 60 °C becomes 64 °C<br>**Model:** approach unchanged.\n\n$$\\text{before: } \\frac{277.15}{56} \\approx 4.95$$\n\n$$\\text{after: } \\frac{277.15}{60} \\approx 4.62$$\n\n$$\\boxed{\\approx 7 \\% \\text{ lower ideal COP}}$$\n\nThe real machine loses a similar share of efficiency, and some capacity too, and runs closer to its high-pressure limit.\n\n**Check:** 4 K of extra lift on 56 K is about 7 %.\n\n:::tip A complete answer shows\n- both ideal COPs\n- percentage\n- effect on the machine\n:::\n\n**Where people slip:** treating recirculation as a comfort issue instead of a lift issue.\n\n**Going further:** how would you measure recirculation on site?",
+  "scheme": [
+   {
+    "step": "Ideal COP before",
+    "marks": 1
+   },
+   {
+    "step": "After",
+    "marks": 1
+   },
+   {
+    "step": "Percentage",
+    "marks": 1
+   },
+   {
+    "step": "Effect on capacity, power and limits",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q18",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "The project chiller's refrigerating effect is 126.1 kJ/kg and the suction vapour has a specific volume of about 0.062 m³/kg. Find the refrigerant mass flow and the volume of vapour the compressors must draw in each second at 1200 kW.",
+  "hint": "Mass from energy; volume from specific volume.",
+  "model_answer": "**Approach:** refrigerant as the carrier.\n\n**Given:** 1200 kW, 126.1 kJ/kg, 0.062 m³/kg<br>**Model:** steady flow.\n\n$$\\dot m = \\frac{1200}{126.1} \\approx 9.5 \\text{ kg/s}$$\n\n$$\\dot V = 9.5 \\times 0.062 \\approx 0.59 \\text{ m}^3/\\text{s}$$\n\n$$\\boxed{9.5 \\text{ kg/s; } 0.59 \\text{ m}^3/\\text{s}}$$\n\n**Check:** far less than the water's 41 kg/s: boiling carries much more heat per kilogram than warming water by 7 K.\n\n:::tip A complete answer shows\n- mass flow\n- volume flow\n- comparison\n:::\n\n**Where people slip:** using the enthalpy of the vapour alone instead of the difference.\n\n**Going further:** what happens to the volume per second if the evaporating temperature falls 2 K?",
+  "scheme": [
+   {
+    "step": "Mass flow",
+    "marks": 2
+   },
+   {
+    "step": "Volume flow",
+    "marks": 2
+   },
+   {
+    "step": "Comparison with water",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q19",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: saturation",
+  "stem": "A technician reads 8.6 bar on both gauges of a stopped R-134a chiller on a 38 °C morning and suspects too much refrigerant. Decide, with numbers, and write what you would ask for instead. (Saturation at 38 °C ≈ 9.63 bar absolute.)",
+  "hint": "Compare with saturation.",
+  "model_answer": "**Approach:** a stopped closed system sits at saturation for its temperature.\n\n**Given:** 8.6 bar gauge, 38 °C<br>**Model:** the machine has been off long enough to settle.\n\n$$8.6 + 1.0 \\approx 9.6 \\text{ bar abs}$$\n\n$$p_{sat}(38 \\text{ °C}) \\approx 9.63 \\text{ bar abs}$$\n\n$$\\boxed{\\text{Normal: no sign of overcharge}}$$\n\nAsk for running readings at steady load: subcooling at the condenser outlet and superheat at the evaporator outlet, against the maker's figures; check the name-plate charge and the service log.\n\n**Check:** a standing pressure tells temperature, not charge.\n\n:::tip A complete answer shows\n- absolute pressure\n- comparison\n- the right test\n:::\n\n**Where people slip:** comparing with a reading taken on a cooler day.\n\n**Going further:** why might a stopped chiller in direct sun read above the shade-temperature saturation?",
+  "scheme": [
+   {
+    "step": "Absolute pressure",
+    "marks": 1
+   },
+   {
+    "step": "Comparison with saturation",
+    "marks": 2
+   },
+   {
+    "step": "Running checks instead",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q20",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: cycle",
+  "stem": "The operator lowers the chilled-water set point from 6 to 5 °C, so the evaporating temperature falls 1 K (4 → 3 °C). With condensing at 60 °C, estimate the change in ideal COP. Then say when a lower set point is still worth it.",
+  "hint": "Ideal COP twice.",
+  "model_answer": "**Approach:** ideal COP before and after.\n\n**Given:** T_e 4 → 3 °C, T_c 60 °C<br>**Model:** real COP follows the same trend.\n\n$$\\frac{277.15}{56} \\approx 4.95 \\to \\frac{276.15}{57} \\approx 4.84$$\n\n$$\\boxed{\\approx 2 \\% \\text{ worse per kelvin}}$$\n\nWorth it only if the building needs colder water: for example the FAHU coils cannot reach their dew-point target, or a wider ΔT saves more pump power than the chiller loses.\n\n**Check:** a kelvin out of 56 is about 2 %.\n\n:::tip A complete answer shows\n- two ideal COPs\n- percentage\n- when it pays\n:::\n\n**Where people slip:** lowering the set point to 'help' a building whose real problem is low flow or low ΔT.\n\n**Going further:** what would you check on the FAHUs before agreeing?",
+  "scheme": [
+   {
+    "step": "Ideal COPs",
+    "marks": 2
+   },
+   {
+    "step": "Percentage",
+    "marks": 1
+   },
+   {
+    "step": "When it pays",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q21",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: energy balance",
+  "stem": "Each project chiller moves about 150 m³/s of condenser air through a coil and fans with about 120 Pa of pressure rise, at a fan efficiency of 0.45. Its compressors take about 465 kW for 1200 kW. Find the fan power and the whole-unit EER.",
+  "hint": "P = qΔp/η.",
+  "model_answer": "**Approach:** fan power from the air side; unit EER includes it.\n\n**Given:** 150 m³/s, 120 Pa, η 0.45, compressors 465 kW<br>**Model:** the controls' power is small and ignored.\n\n$$P_{fan} = \\frac{150 \\times 120}{0.45}$$\n\n$$P_{fan} = 40\\,000 \\text{ W} = 40 \\text{ kW}$$\n\n$$\\text{EER} = \\frac{1200}{465 + 40} \\approx 2.38$$\n\n$$\\boxed{40 \\text{ kW; EER} \\approx 2.4}$$\n\n**Check:** fans are about 8 % of the unit's power here.\n\n:::tip A complete answer shows\n- fan power\n- total power\n- EER\n:::\n\n**Where people slip:** quoting the compressor-only COP as the unit's efficiency.\n\n**Going further:** why do makers lower fan speed at night?",
+  "scheme": [
+   {
+    "step": "Fan power",
+    "marks": 2
+   },
+   {
+    "step": "Total power",
+    "marks": 1
+   },
+   {
+    "step": "EER",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q22",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: water",
+  "stem": "A consultant asks whether the plant should run 12 → 7 °C (5 K) instead of 13 → 6 °C (7 K). For one 1200 kW chiller, compare the water flows and, assuming pump power goes roughly as flow cubed in the same pipes, the pump power. Then name the chiller-side cost of the 7 K choice.",
+  "hint": "Flow, then the cube.",
+  "model_answer": "**Approach:** flow from load; affinity for pumps.\n\n**Given:** 1200 kW; 5 K or 7 K<br>**Model:** same pipes and fittings; pump power ∝ q³.\n\n$$q_{5K} = \\frac{1200}{4.19 \\times 5} \\approx 57.3 \\text{ L/s}$$\n\n$$q_{7K} \\approx 40.9 \\text{ L/s}$$\n\n$$\\left(\\frac{40.9}{57.3}\\right)^3 \\approx 0.36$$\n\n$$\\boxed{\\begin{aligned}&\\text{7 K: about 29 \\% less flow}\\\\&\\text{and about 64 \\% less pump power}\\end{aligned}}$$\n\nCost: 6 °C leaving water instead of 7 °C lowers the evaporating temperature about 1 K, about 2 % on the chiller's ideal COP; the coils must be selected for the wider ΔT.\n\n**Check:** the pump saving is large; the chiller penalty small.\n\n:::tip A complete answer shows\n- both flows\n- pump ratio\n- chiller penalty\n:::\n\n**Where people slip:** forgetting that coils and valves must also suit 7 K.\n\n**Going further:** what goes wrong if the coils were selected for 5 K?",
+  "scheme": [
+   {
+    "step": "Both flows",
+    "marks": 2
+   },
+   {
+    "step": "Pump power ratio",
+    "marks": 2
+   },
+   {
+    "step": "Chiller penalty",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q23",
+  "chapter": "ch-00",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): a stopped CH-02 read about 11 bar on a 46 °C June afternoon; a technician took refrigerant out of circuit 1; in July circuit 1 trips on low pressure.*",
+  "hint": "Pressure means temperature.",
+  "parts": [
+   {
+    "stem": "Was 11 bar abnormal?",
+    "marks": 1,
+    "model_answer": "No: about saturation at 46 °C."
+   },
+   {
+    "stem": "What did removing refrigerant do?",
+    "marks": 1,
+    "model_answer": "Left circuit 1 short of charge."
+   },
+   {
+    "stem": "Why does it trip in the afternoon?",
+    "marks": 1,
+    "model_answer": "Short charge lowers evaporating pressure most at high load."
+   },
+   {
+    "stem": "The right check?",
+    "marks": 1,
+    "model_answer": "Running subcooling and superheat against the maker's figures."
+   }
+  ],
+  "model_answer": "**Approach:** pressure as temperature, then the running checks.\n\n**(i)** <mark>Normal</mark> saturation.\n\n**(ii)** Undercharge.\n\n**(iii)** Low suction at high load.\n\n**(iv)** Subcooling and superheat.\n\n:::tip A complete answer shows\n- standing pressure read right\n- effect of the removal\n- trip mechanism\n- correct test\n:::\n\n**Where people slip:** comparing pressures taken on days of different temperature.\n\n**Going further:** what should the service sheet record next to every pressure?"
+ },
+ {
+  "id": "hv-chl-00-q24",
+  "chapter": "ch-00",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "*Project file (imagined): four 1200 kW chillers, three duty and one standby, 13 → 6 °C, R-134a, 46 °C design day.*",
+  "hint": "Primer numbers.",
+  "parts": [
+   {
+    "stem": "Water flow per chiller?",
+    "marks": 1,
+    "model_answer": "About 41 L/s."
+   },
+   {
+    "stem": "Evaporating pressure?",
+    "marks": 1,
+    "model_answer": "About 3.4 bar absolute at 4 °C."
+   },
+   {
+    "stem": "Condensing pressure on the design day?",
+    "marks": 1,
+    "model_answer": "About 16.8 bar absolute at 60 °C."
+   },
+   {
+    "stem": "Heat into the air per chiller?",
+    "marks": 1,
+    "model_answer": "About 1660 kW."
+   }
+  ],
+  "model_answer": "**Approach:** the primer's four formulas.\n\n**(i)** 41 L/s.\n\n**(ii)** 3.4 bar.\n\n**(iii)** 16.8 bar.\n\n**(iv)** <mark>1660 kW</mark>.\n\n:::tip A complete answer shows\n- flow\n- low side\n- high side\n- rejection\n:::\n\n**Where people slip:** giving gauge and absolute pressures without saying which.\n\n**Going further:** how much does the standby chiller change these on the design day?"
+ },
+ {
+  "id": "hv-chl-00-q25",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "A site engineer phones: a stopped chiller reads 11 bar on a hot afternoon and they want to recover refrigerant. What do you tell them, in under two minutes?",
+  "hint": "Pressure is temperature.",
+  "model_answer": "**Approach:** the panel tests calm, correct field guidance that prevents damage.\n\n1. <u>Stop</u>: do not remove refrigerant on a standing pressure.\n2. <u>Explain</u>: a stopped chiller sits at the <mark>saturation pressure of its temperature</mark>; 11 bar gauge is about 46 °C for R-134a.\n3. <u>Ask</u> for running subcooling and superheat at steady load, and check for leaks if they are off.\n\n:::tip A complete answer shows\n- stop the removal\n- why the reading is normal\n- the right test\n:::\n\n**Where people slip:** agreeing to 'just take a little out'.\n\n**Going further:** how would you change the service checklist so it does not happen again?",
+  "scheme": [
+   {
+    "step": "Stop",
+    "marks": 1
+   },
+   {
+    "step": "Explain",
+    "marks": 1
+   },
+   {
+    "step": "Ask for running subcooling and superheat at steady load, and check for leaks if they are o",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q26",
+  "chapter": "ch-00",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Interview-style",
+  "topic": "Interview: product engineer",
+  "stem": "Explain to a sales colleague, in plain words, why a chiller sold as 1200 kW may not give 1200 kW on a Gulf roof.",
+  "hint": "Rating conditions and lift.",
+  "model_answer": "**Approach:** the panel tests whether you can make the physics simple and honest.\n\n1. Capacity is always <u>at stated conditions</u>: water temperatures and outdoor air.\n2. Many data sheets use <u>35 °C air and 12/7 °C water</u>; a Gulf roof is 46 °C or more.\n3. Hotter air means a <mark>hotter condenser, more lift</mark>: less cooling, more power. Always quote at the project's conditions.\n\n:::tip A complete answer shows\n- conditions\n- standard vs site\n- lift in plain words\n:::\n\n**Where people slip:** saying 'it is the same chiller, so the same capacity'.\n\n**Going further:** what one line would you add to every Gulf quotation?",
+  "scheme": [
+   {
+    "step": "Capacity is always at stated conditions",
+    "marks": 1
+   },
+   {
+    "step": "Many data sheets use 35 °C air and 12/7 °C water; a Gulf roof is 46 °C or more.",
+    "marks": 1
+   },
+   {
+    "step": "Hotter air means a hotter condenser, more lift",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q27",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "Your range is published at standard conditions (35 °C air). Gulf customers keep asking for 46 °C ratings. Do you publish 46 °C ratings as standard for the region? Build the case.",
+  "hint": "Value, cost, risk.",
+  "model_answer": "**Approach:** the panel tests whether you can turn a field pain into a product decision.\n\n1. <u>Problem</u>: offers compared at different conditions; capacity disputes at site.\n2. <u>Option</u>: print capacity and EER at 46 °C (and the maximum running ambient) on every regional data sheet.\n3. <u>Cost</u>: selection software and test or certified data at high ambient.\n4. <u>Risk</u>: the numbers look smaller than competitors' nominal figures.\n5. <u>Decision</u>: publish both, lead with 46 °C, and train sales to ask competitors for the same basis.\n\n:::tip A complete answer shows\n- the problem\n- the option\n- cost\n- risk\n- a decision\n:::\n\n**Where people slip:** assuming the smaller number loses deals without testing it.\n\n**Going further:** which consultants would you ask first, and what would you ask them?",
+  "scheme": [
+   {
+    "step": "Problem",
+    "marks": 1
+   },
+   {
+    "step": "Option",
+    "marks": 1
+   },
+   {
+    "step": "Cost",
+    "marks": 1
+   },
+   {
+    "step": "Risk",
+    "marks": 1
+   },
+   {
+    "step": "Decision",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-chl-00-q28",
+  "chapter": "ch-00",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Interview-style",
+  "topic": "Interview: product manager",
+  "stem": "A competitor advertises a higher EER than your chiller. How do you check, before reacting, that the two numbers are comparable?",
+  "hint": "Same basis, same scope, certified.",
+  "model_answer": "**Approach:** the panel tests disciplined competitor analysis.\n\n1. <u>Conditions</u>: same air temperature and water temperatures?\n2. <u>Scope</u>: does their figure include the fans and controls, or only the compressor?\n3. <u>Load</u>: full load or a part-load value such as IPLV?\n4. <u>Proof</u>: certified (e.g. AHRI or Eurovent) or a brochure claim?\n5. <u>Then</u> compare on the project's day and decide whether it is a real gap.\n\n:::tip A complete answer shows\n- conditions\n- scope\n- load point\n- certification\n- the decision\n:::\n\n**Where people slip:** cutting price before checking the basis.\n\n**Going further:** what would you do if the gap is real?",
+  "scheme": [
+   {
+    "step": "Conditions",
+    "marks": 1
+   },
+   {
+    "step": "Scope",
+    "marks": 1
+   },
+   {
+    "step": "Load",
+    "marks": 1
+   },
+   {
+    "step": "Proof",
+    "marks": 1
+   },
+   {
+    "step": "Then compare on the project's day and decide whether it is a real gap.",
+    "marks": 1
+   }
+  ]
+ }
+]
