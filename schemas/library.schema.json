@@ -14,8 +14,8 @@
       "items": {
         "type": "object", "required": ["id", "lang", "level", "title"], "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^(en|hi)-(9|10|11|12|beyond)$" },
-          "lang": { "enum": ["en", "hi"] }, "level": { "enum": ["9", "10", "11", "12", "beyond"] },
+          "id": { "type": "string", "pattern": "^(en|hi)-(pieces|9|10|11|12|beyond)$" },
+          "lang": { "enum": ["en", "hi"] }, "level": { "enum": ["pieces", "9", "10", "11", "12", "beyond"] },
           "title": { "type": "string" }, "note": { "type": "string" }
         }
       }
@@ -50,7 +50,7 @@
           "by_name": { "type": "string", "description": "author shown without a page" },
           "died": { "type": "integer", "description": "with by_name: the year that author died" },
           "translator": { "type": "string" }, "t_year": { "type": "integer" }, "t_died": { "type": "integer" },
-          "rights": { "enum": ["unknown", "translation"], "description": "unknown: source or date unclear; translation: the English here is a modern translation" },
+          "rights": { "enum": ["unknown", "translation", "own"], "description": "unknown: source or date unclear; translation: the English here is a modern translation; own: the text is our own retelling, free to show" },
           "chapter": { "type": "string", "pattern": "^#/", "description": "route of the chapter notes on this site" },
           "note": { "type": "string", "maxLength": 240 },
           "intro": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "string", "maxLength": 600 }, "description": "Collector's intro (17 Dec 2026): 2–4 short paragraphs in our own words on why the book is worth owning; *italics* only" },

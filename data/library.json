@@ -4,6 +4,13 @@
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
+   "id": "en-pieces",
+   "lang": "en",
+   "level": "pieces",
+   "title": "Read in one sitting",
+   "note": "Collector's pieces from every field: stories, speeches, letters, true stories and thought experiments, each in full with an ink drawing, *In one breath* and a question for paper."
+  },
+  {
    "id": "en-9",
    "lang": "en",
    "level": "9",
@@ -37,6 +44,13 @@
    "level": "beyond",
    "title": "Beyond school",
    "note": "Classics worth reading for their own sake."
+  },
+  {
+   "id": "hi-pieces",
+   "lang": "hi",
+   "level": "pieces",
+   "title": "एक बैठक में",
+   "note": "हर क्षेत्र से संग्रह के योग्य रचनाएँ: कहानियाँ, भाषण, पत्र और सच्ची कथाएँ, पूरी, एक रेखाचित्र, *एक साँस में* और काग़ज़ पर एक प्रश्न के साथ।"
   },
   {
    "id": "hi-9",
@@ -1836,7 +1850,7 @@
    "kind": "story",
    "year": 1889,
    "shelves": [
-    "en-beyond"
+    "en-pieces"
    ],
    "by": "anton-chekhov",
    "note": "A banker and a young lawyer bet two millions on fifteen years of solitary confinement. Read it whole, here.",
