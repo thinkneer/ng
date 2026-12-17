@@ -43,7 +43,7 @@
         "relation": { "type": "string", "maxLength": 300, "description": "How the textbook chapter relates to the full work (shown at the top)" },
         "source": { "type": "string", "description": "e.g. 'Project Gutenberg eBook #24280'" },
         "source_url": { "type": "string", "pattern": "^https://" },
-        "licence": { "type": "string", "enum": ["public-domain", "cc-by", "cc-by-sa"] },
+        "licence": { "type": "string", "enum": ["public-domain", "cc-by", "cc-by-sa", "own"], "description": "own: written fresh for ng in our own words (Library collector's pieces: thought experiments, true stories, retold tales)" },
         "reason": { "type": "string", "description": "Why it is free in India and in the US (the site is served from the US)" },
         "form": { "enum": ["poem", "story", "essays", "book", "play"], "description": "What the work is: names the 'About this …' heading" },
         "about": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string", "maxLength": 700 }, "description": "About this poem: 1–3 short paragraphs in our own words (what it is, when and why it was written, what to notice). *italics* allowed." },

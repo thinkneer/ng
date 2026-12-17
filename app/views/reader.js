@@ -307,10 +307,10 @@ function fullTextHead(ft, ch, artBase) {
   </header>`;
 }
 function fullTextFoot(ft, notesHref, backLabel = 'Back to the notes') {
-  const hi = HI(ft.title);
+  const hi = HI(ft.title), own = ft.licence === 'own';
   const src = ft.source_url && /^https:\/\//.test(ft.source_url) ? `<a href="${esc(ft.source_url)}" target="_blank" rel="noopener">${esc(ft.source || 'source')}</a>` : esc(ft.source || '');
   const pics = (ft.images || []).length ? `<p><strong>Pictures:</strong> ${ft.images.map(credit).join(' ')}</p>` : '';
-  return `<div class="ce-tail" aria-hidden="true">❧</div><footer class="rd__source"><p><strong>${hi ? 'स्रोत' : 'Source'}:</strong> ${src}.</p><p><strong>${hi ? 'यह पाठ मुक्त क्यों है' : 'Why it is free to read'}:</strong> ${esc(ft.reason || '')}</p>${pics}<p><a class="btn btn--plain btn--sm" href="${notesHref}">${backLabel}</a></p></footer>`;
+  return `<div class="ce-tail" aria-hidden="true">❧</div><footer class="rd__source"><p><strong>${own ? (hi ? 'आधार' : 'Based on') : hi ? 'स्रोत' : 'Source'}:</strong> ${src}.</p><p><strong>${own ? (hi ? 'यह पाठ' : 'This text') : hi ? 'यह पाठ मुक्त क्यों है' : 'Why it is free to read'}:</strong> ${esc(ft.reason || '')}</p>${pics}<p><a class="btn btn--plain btn--sm" href="${notesHref}">${backLabel}</a></p></footer>`;
 }
 
 // The writer's medallion under the plate: portrait from the Library (data/library.json), else a monogram.

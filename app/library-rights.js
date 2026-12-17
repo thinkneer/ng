@@ -4,6 +4,7 @@
 /** Is this work free to show in full? `authorById` maps author ids to { died }. */
 export function rights(w, authorById, year = new Date().getFullYear()) {
   const a = w.by ? authorById.get(w.by) : null;
+  if (w.rights === 'own') return { free: true }; // our own retelling (collector's pieces, 18 Dec 2026)
   if (w.rights === 'unknown') return { free: false, why: 'Its source and date are not clear, so we treat it as in copyright.' };
   if (w.rights === 'translation') return { free: false, why: 'The original may be old, but the English version used in class is a modern translation, which is in copyright.' };
   const died = a ? a.died : w.died;
