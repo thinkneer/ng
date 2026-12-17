@@ -144,6 +144,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 84 were folded into Lessons on 17 Dec 2026 (run 84). Next condense at run 92 or 40 lines._
+- 17 Dec, run 91 (chemistry ch-09 + ch-10 latest rules): Biomolecules is all description, so the quick checks are sorting fills (carbohydrate class, amino-acid class, hormone type/job) plus two mass numericals that show a hidden water (starch → glucose weighs more; n amino acids → n − 1 peptide bonds and waters).
+- Health side notes came easiest at a single structural fact: one Glu → Val swap (sickle cell) for primary structure, lactase for the lactose linkage, trimethylamine for "fishy smell", amine hydrochloride salts for basicity.
+- Wording slip caught: a side note began "Doctors measure…"; the standing rule says never mention doctors, so it became "A blood test can measure…". Grep new side notes for doctor/medicine/NEET before committing.
+- A 3-column ng-fill with an IUPAC-name column was wider than the phone: fold class and name into one cell ("1°: 2-methyl­propan-2-amine", soft hyphens). Figure labels at font-size 9 fail the 9 px check; use 11.
+- Khan Academy India - English has Gabriel and Hoffmann clips for amines but nothing reputable on diazonium salts; Khan Academy's biology "Overview of protein structure" suits Class 12.
 - 17 Dec, run 90 (chemistry ch-07 + ch-08 latest rules): preparation sections ("Making alcohols / phenol / acids") take a start → product fill that makes the student count carbons (Grignard + which carbonyl, side-chain oxidation of propylbenzene, Grignard + CO₂); industrial routes take a mole-ratio numerical (cumene → phenol + acetone, glucose → ethanol, soda lime → methane).
 - Physical-property sections compare same-mass molecules: ethanol vs methoxymethane (Δbp 103 K) as an ng-explain with `answer:`, four compounds of M ≈ 58–60 ranked in a fill.
 - A 3-column ng-fill with two hidden formula cells WARNs at 332 px; fold the pair into one cell ("C₂H₅ONa + CH₃Br").

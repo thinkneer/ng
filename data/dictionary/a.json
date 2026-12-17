@@ -202,6 +202,27 @@
    ]
   },
   {
+   "id": "acylation",
+   "word": "acylation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ay-sil-AY-shun",
+   "short": "putting an acyl group (R–CO–) on an atom in place of H",
+   "senses": [
+    {
+     "meaning": "A reaction that replaces a hydrogen (as on N–H or O–H) with an acyl group R–CO–, usually from an acid chloride or anhydride.",
+     "example": "Acylation of aniline with acetic anhydride gives acetanilide.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "amine"
+   ]
+  },
+  {
    "id": "adamant",
    "word": "adamant",
    "kind": "word",
@@ -542,6 +563,31 @@
    ]
   },
   {
+   "id": "amine",
+   "word": "amine",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-MEEN",
+   "short": "ammonia with one, two or three H replaced by carbon groups",
+   "senses": [
+    {
+     "meaning": "An organic base made by replacing one, two or three hydrogens of ammonia with carbon groups; the lone pair on nitrogen makes it basic and nucleophilic.",
+     "example": "Methylamine, CH₃NH₂, is a primary amine.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "forms": [
+    "amines"
+   ],
+   "related": [
+    "nucleophile",
+    "diazonium-salt"
+   ]
+  },
+  {
    "id": "ammeter",
    "word": "ammeter",
    "kind": "term",
@@ -720,6 +766,31 @@
     "cathode",
     "electrode",
     "oxidation"
+   ]
+  },
+  {
+   "id": "anomer",
+   "word": "anomer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AN-uh-mer",
+   "short": "sugar rings that differ only at the carbon that closed the ring",
+   "senses": [
+    {
+     "meaning": "One of two ring forms of a sugar that differ only in configuration at the anomeric carbon (C1 in glucose), named α and β.",
+     "example": "α-D-glucose and β-D-glucose are anomers.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "forms": [
+    "anomers",
+    "anomeric"
+   ],
+   "related": [
+    "monosaccharide"
    ]
   },
   {
@@ -1090,6 +1161,30 @@
    "related": [
     "ideal-solution",
     "fractional-distillation"
+   ]
+  },
+  {
+   "id": "azo-dye",
+   "word": "azo dye",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AY-zoh dy",
+   "short": "a coloured compound with two rings joined by –N=N–",
+   "senses": [
+    {
+     "meaning": "A dye with two aromatic rings joined by an azo group, –N=N–, made by coupling a diazonium salt with phenol or an aromatic amine; the long conjugated system absorbs visible light.",
+     "example": "Benzenediazonium chloride and alkaline phenol give an orange azo dye.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "forms": [
+    "azo dyes"
+   ],
+   "related": [
+    "diazonium-salt"
    ]
   },
   {
@@ -1962,6 +2057,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "A compound with an –NH₂ and a –COOH group on the same carbon (α-amino acid); about twenty of them, joined by peptide bonds, make proteins.",
+     "example": "Glycine is the simplest amino acid.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
      ]
     }
    ],
