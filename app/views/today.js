@@ -145,7 +145,7 @@ async function nothingYet(s) {
   const more = [
     { href: '#/mind', title: 'How to study', line: 'One idea a day, each with a task on paper', ic: 'sparkle' },
     { href: '#/library', title: 'Library', line: 'English and Hindi books worth reading', ic: 'book' },
-    { href: '#/languages/hindi-foundations', title: 'Language Foundations', line: 'Hindi grammar, step by step', ic: 'note' },
+    { href: '#/languages/hindi-foundations', title: 'Language Foundations', line: 'Hindi and English grammar, step by step', ic: 'note' },
   ];
   const item = (x) => `<a class="list__item has-leading" href="${x.href}"${x.colour ? ` style="--unit:#${x.colour}"` : ''}><span class="list__leading${x.colour ? '' : ' list__leading--soft'}">${icon(x.ic || 'book')}</span><span class="list__body"><span class="list__title">${esc(x.title)}</span><span class="list__sub">${esc(x.line)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`;
   return {

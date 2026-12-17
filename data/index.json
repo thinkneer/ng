@@ -19491,9 +19491,366 @@
               "id": "english-foundations",
               "name": "Foundations of English",
               "short": "English",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "status": "live",
+              "path": "content/class-languages/general/english-foundations",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "Step 1 · Sounds and letters",
+                  "colour": "A0522D",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Where English comes from",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "What a language is · grammar as a map (descriptive vs prescriptive) · the four levels · English and Hindi as Indo-European cousins and Grimm's law · Old English · Middle English and the French layer · print, the Great Vowel Shift and Johnson · English in the world and Indian English",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "compare": 2,
+                        "fill": 4,
+                        "figure": 1,
+                        "mnemonic": 3,
+                        "steps": 1,
+                        "draw": 1
+                      },
+                      "words": 3082,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "The sounds of English",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "Letters vs sounds · phonemes and minimal pairs · the IPA · voice, place and manner · the map of the mouth · the 24 consonants · vowels: height, frontness, rounding, length, diphthongs · schwa · where Hindi and English sounds differ",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 3,
+                        "steps": 1,
+                        "mnemonic": 4,
+                        "explain": 2,
+                        "figure": 1,
+                        "draw": 1,
+                        "compare": 1
+                      },
+                      "words": 2610,
+                      "read_minutes": 9,
+                      "cards": 12,
+                      "mnemonics": 6
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Spelling, stress and rhythm",
+                      "unit": "A",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": null,
+                      "summary": "Why English spelling looks wrong · spelling that keeps word families · five spelling rules (silent e, doubling, e-drop, y to i, i before e) · homophones, homographs, homonyms · syllables and word stress · noun–verb and suffix stress · sentence stress and weak forms · stress-timed rhythm · intonation",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "explain": 2,
+                        "steps": 1,
+                        "mnemonic": 3,
+                        "compare": 1,
+                        "figure": 1,
+                        "draw": 1
+                      },
+                      "words": 2388,
+                      "read_minutes": 8,
+                      "cards": 12,
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Step 2 · Words",
+                  "colour": "2E6B4F",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "How words are built",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Where words come from",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Meaning, register and collocation",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C",
+                  "name": "Step 3 · The rules of grammar",
+                  "colour": "2C5F8A",
+                  "marks": 18,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Nouns, pronouns, determiners and adjectives",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Verbs: tense and aspect",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Modals, voice and mood",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Adverbs, prepositions and conjunctions",
+                      "unit": "C",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "D",
+                  "name": "Step 4 · The sentence",
+                  "colour": "7A3B69",
+                  "marks": 14,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "The clause and its five patterns",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Joining clauses: relatives, reports and conditions",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Punctuation and correcting sentences",
+                      "unit": "D",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "E",
+                  "name": "Step 5 · Style",
+                  "colour": "9A5B13",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Idioms and phrasal verbs",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Figures of speech",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "The paragraph and plain prose",
+                      "unit": "E",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "F",
+                  "name": "Step 6 · Poetic craft",
+                  "colour": "4A4E8C",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Metre and rhythm",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Form, tone and imagery",
+                      "unit": "F",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F4E5F",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Paragraphs, tables or exercises from any textbook or grammar book (every rule, example and drawing here is our own)",
+                "Full lines of poems still in copyright: a Library link and our own example lines instead"
+              ],
+              "links": {
+                "source": "https://ncert.nic.in/textbook.php"
+              },
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
+                "chapters": 18
+              },
+              "exam_mode": "built"
             }
           ]
         }
@@ -19525,6 +19882,7 @@
     "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",
     "ielts/ielts": "data/patterns/class-ielts/ielts.json",
+    "languages/english-foundations": "data/patterns/class-languages/english-foundations.json",
     "languages/hindi-foundations": "data/patterns/class-languages/hindi-foundations.json"
   }
 }
