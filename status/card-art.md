@@ -5,10 +5,10 @@ Rules: CLAUDE.md §4c → *Card and figure art*.
 ## Scope
 275 decks, about 3,000 cards. Formula cards (~780) stay `tex`. About 1,800 picture cards: ~1,150 own SVG, ~650 `ref: notes#…` (fixing the notes figure fixes the card too).
 
-## Order (target 10 Jan 2027 for steps 1–3)
+## Order (leaner plan, admin OK 17 Dec 2026)
 1. Style agreed (17 Dec): pilot Class 12 English Elective story-01 (ring, caramel, double dream). Samples: animal cell plate, Pythagoras, Bastille (project files `scene-pictures/`).
-2. Class 12 Physics, Chemistry, Biology, Maths (boards Feb), ~56 decks, 20–31 Dec.
-3. Literature: English 9 and 12, Hindi 9, English Elective, ~56 decks, 1–10 Jan.
+2. Class 12 Physics, Chemistry, Biology, Maths (boards Feb), ~56 decks, done by 31 Dec: ready for the student test on 1 Jan 2027. The only deck redraw before the 10 Jan launch.
+3. After launch (deferred 17 Dec): literature decks (English 9 and 12, Hindi 9, English Elective, ~56 decks).
 4. After 10 Jan: Class 9–10 Science, Maths, Social Science; then HVAC, Feynman, AI, IELTS, Hindi Foundations.
 
 ## Per deck
