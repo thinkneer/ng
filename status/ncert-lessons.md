@@ -163,6 +163,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 107 (english-elective drama-01 Chandalika, Tagore): a play is one section per movement of the action (who enters, what turns) plus characters, title, images and technique; the book's introduction often states the theme in a phrase (here "self-consciousness overreaching its limit"): build a section and the arc figure on it.
+- Check the PDF code by downloading, not guessing: Kaleidoscope drama is lekl131 (lekl126 is a deleted text); a cut ncert.nic.in transfer resumes with `curl -C -`.
+- Translations decide copyright: a free author (Tagore d. 1941) in a living-era translation (Sykes d. 1995) is notes only.
+- When a character speaks only through others (Ananda via memory and the mirror), say so in a trap tip: students write "Ananda told her" for scenes that are only reported.
+- Pins drawn in the middle of small sketches cover them: in a 4-sector figure put each pin on the edge of its sketch, not at the sector centre.
 - 18 Dec, run 106 (english-elective prose-05 The Argumentative Indian, Sen): an essay that piles up evidence works as one section per example plus a "claim → evidence" fill, which answers the Appreciation question directly.
 - Ethics debates (duty vs results) get honest, exactly-on-topic videos from CrashCourse Philosophy (#35 Kant, #36 Utilitarianism); naming the two ethics (deontology, consequentialism) gives students a sharper 5-marker.
 - A "chain of voices" timeline figure (nodes on one line, labels alternating above and below) carries a survey of examples across centuries; pins on the nodes clear the labels.
