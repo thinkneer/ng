@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 98 (english-elective poem-04 Kubla Khan): a dream poem is taught by its landscape: one figure of the river's journey (fountain → meander → caverns → sunless sea, dome and ice above) carries the draw, a card, a mnemonic and the extract questions.
+- Put the poet's own prose note in fulltext.md when he wrote one (Coleridge's 1816 preface): the "person from Porlock" story is half of why the poem is taught; strip the editor's square-bracket insertions and footnote marks.
+- When the book's question numbers stanzas differently from the edition, say which line it means and why in one sentence, rather than guessing silently.
+- Wikimedia refused every fetch for ten minutes; a background retry loop (60 s gaps, original then 1280px thumb) got the plate on the 8th try while I wrote. Start it first thing.
+- Answer the book's "find out where X is" honestly when X is invented (Alph): name the hedged guesses, never a location.
 - 18 Dec, run 97 (english-elective poem-03 Poems by Blake): a matched Innocence/Experience pair works as one question through the chapter (what happens to a virtue when it becomes a cold idea?) and one compare table of the same four words in both poems; the book's Q1, Q3 and Q4 all fall out of it.
 - Draw the allegory as one object: the tree of Deceit (root, shade, fruit, raven, Cruelty's foot) gave the figure, the draw, the ng-steps, a mnemonic and the la5 plan. Pins on a small drawing hide the very part they name: offset each pin 10–15 units off the part and screenshot before shipping.
 - Wikimedia: thumbnails 429 at once, but the *original* file URL (upload.wikimedia.org/wikipedia/commons/a/ab/<name>) downloaded both pictures at the first try; en.wikipedia `action=raw` of the poem's article gives the exact Commons file name of the poet's own plate.

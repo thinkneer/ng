@@ -12906,11 +12906,71 @@
                       "number": 4,
                       "title": "Kubla Khan",
                       "unit": "C2",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "fulltext": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (6) · 2-mark (30–40 words), 3-mark (40–50 words) and 5-mark (120–150 words) answers (Section C, estimates)",
+                      "summary": "S.T. Coleridge · a dream-vision fragment of 1797: Kubla Khan decrees a sunny pleasure-dome, a sacred river bursts from a savage chasm and sinks into a sunless sea, voices prophesy war, and the poet longs to rebuild the dome in song · real and imaginary, contrasts, magic, why a fragment lasts",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 3,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "numerical": 1,
+                        "figure": 2,
+                        "draw": 1,
+                        "explain": 4,
+                        "mnemonic": 2,
+                        "compare": 1,
+                        "steps": 2,
+                        "video": 1
+                      },
+                      "words": 3846,
+                      "read_minutes": 15,
+                      "full_text": {
+                        "title": "Kubla Khan",
+                        "author": "Samuel Taylor Coleridge",
+                        "published": "Christabel, Kubla Khan, and The Pains of Sleep, London: John Murray, 1816 (written 1797 or 1798)",
+                        "relation": "The whole poem, with Coleridge's own prose note of 1816 on how it was dreamt and interrupted. The textbook prints the same fifty-four lines with small differences (honeydew, pleasure dome in line 36).",
+                        "source": "Project Gutenberg eBook #29090, The Complete Poetical Works of Samuel Taylor Coleridge, ed. Ernest Hartley Coleridge (1912)",
+                        "source_url": "https://www.gutenberg.org/ebooks/29090",
+                        "reason": "Coleridge died in 1834 and the poem was printed in 1816, so the text is free in India (author dead more than 60 years) and in the US (published before 1931).",
+                        "form": "poem",
+                        "about": [
+                          "Coleridge said he dreamt this poem in the summer of 1797, asleep in a lonely farmhouse on Exmoor after taking a prescribed medicine, with a travel book about Kubla Khan open beside him. He woke, began writing, and was called away by a visitor; when he came back the rest had gone. He kept the fragment for nearly twenty years and printed it in 1816, at Lord Byron's urging.",
+                          "Read it in three movements: the emperor's decreed dome and walled gardens; the savage, holy chasm where a sacred river bursts out and sinks into a sunless sea while voices prophesy war; and the poet, remembering a girl with a dulcimer, who wishes he could build that dome again out of music.",
+                          "What to notice: Coleridge's own note before the poem, which tells the famous story of the person from Porlock; the pairs of opposites, a sunny dome on caves of ice; and the sound of the lines, which read aloud like a spell."
+                        ],
+                        "plate": "art/coleridge-allston.jpg",
+                        "ornaments": true,
+                        "images": [
+                          {
+                            "file": "art/coleridge-allston.jpg",
+                            "title": "Samuel Taylor Coleridge at age 42",
+                            "creator": "Samuel Cousins, after Washington Allston",
+                            "date": "1854 (mezzotint after the 1814 painting)",
+                            "licence": "public-domain",
+                            "source_url": "https://commons.wikimedia.org/wiki/File:Samuel_Taylor_Coleridge_at_age_42.jpg",
+                            "width": 1000,
+                            "height": 1370
+                          }
+                        ],
+                        "minutes": 4
+                      },
+                      "cards": 11,
+                      "mnemonics": 3
                     },
                     {
                       "id": "poem-05",
@@ -13084,10 +13144,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 7,
-                "mustknow": 7,
-                "formulas": 7,
-                "questions": 7,
+                "notes": 8,
+                "mustknow": 8,
+                "formulas": 8,
+                "questions": 8,
                 "chapters": 19
               },
               "exam_mode": null
