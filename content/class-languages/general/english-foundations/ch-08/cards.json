@@ -1,0 +1,98 @@
+[
+ {
+  "id": "aspect-line",
+  "kind": "figure",
+  "title": "Three views of an action",
+  "svg": "ref: notes#e08-aspect-line",
+  "back": "Simple: a whole event. Progressive: caught in the middle. Perfect: finished, looked back on from now.",
+  "stars": 3
+ },
+ {
+  "id": "five-forms",
+  "kind": "compare",
+  "title": "Five forms of a verb",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"write, writes, wrote, writing, written\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"30\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">write</text><text x=\"75\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">writes</text><text x=\"120\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">wrote</text><text x=\"165\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">writing</text><text x=\"210\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">written</text><text x=\"30\" y=\"78\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">base</text><text x=\"75\" y=\"78\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">-s</text><text x=\"120\" y=\"78\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">past</text><text x=\"165\" y=\"78\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">-ing</text><text x=\"210\" y=\"78\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">participle</text></svg>",
+  "back": "Base, -s, past, -ing, past participle. Irregular verbs show past (wrote) and participle (written) apart.",
+  "stars": 3
+ },
+ {
+  "id": "two-tenses",
+  "kind": "mnemonic",
+  "title": "Two tenses, three views",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A grid of two tenses by three aspects\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M70,30 H220 M70,58 H220 M70,86 H220 M120,20 V96 M170,20 V96\" stroke-width=\"0.6\" opacity=\"0.7\"/><text x=\"95\" y=\"24\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">simple</text><text x=\"145\" y=\"24\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">progressive</text><text x=\"195\" y=\"24\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">perfect</text><text x=\"44\" y=\"48\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">present</text><text x=\"44\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">past</text><text x=\"95\" y=\"48\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">write</text><text x=\"145\" y=\"48\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">am writing</text><text x=\"195\" y=\"48\" font-size=\"9\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">have written</text><text x=\"95\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">wrote</text><text x=\"145\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">was writing</text><text x=\"195\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">had written</text></svg>",
+  "back": "Present or past × simple, progressive, perfect. Add will for the future: the 'twelve tenses'.",
+  "stars": 3
+ },
+ {
+  "id": "no-future",
+  "kind": "compare",
+  "title": "No future form",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"walk and walked are forms; will walk uses a helper\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">walk · walked</text><text x=\"174\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">will</tspan> walk</text><text x=\"66\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">tense forms</text><text x=\"174\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a helper</text><path d=\"M120,26 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "English verbs change form only for present and past. The future uses helpers: will, going to.",
+  "stars": 2
+ },
+ {
+  "id": "states",
+  "kind": "mnemonic",
+  "title": "States don't move",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"I know with a tick; I am knowing crossed out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I <tspan fill=\"#E0B400\">know</tspan> the answer</text><text x=\"120\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I am knowing</text><path d=\"M76,80 H164\" stroke-width=\"1\"/></svg>",
+  "back": "Know, like, own, believe, see are states: keep them simple. I know, not I am knowing.",
+  "stars": 3
+ },
+ {
+  "id": "past-or-perfect",
+  "kind": "compare",
+  "title": "Closed time or open time",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A closed box for yesterday, an open box for today\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><rect x=\"30\" y=\"30\" width=\"72\" height=\"40\"/><path d=\"M138,30 H210 V70 H138\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><text x=\"66\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">yesterday</text><text x=\"174\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">today</text><text x=\"66\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I saw him</text><text x=\"174\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I have seen him</text></svg>",
+  "back": "Finished time: simple past (I saw him yesterday). Open time: present perfect (I have seen him today).",
+  "stars": 3
+ },
+ {
+  "id": "since-for",
+  "kind": "mnemonic",
+  "title": "Since a point, for a stretch",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A post marked since and a stretch marked for\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M40,80 H210\" stroke-width=\"0.8\"/><path d=\"M60,80 V40\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M120,66 H200 M120,60 V72 M200,60 V72\" class=\"u\" stroke-width=\"1.4\"/><text x=\"60\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">since 2020</text><text x=\"160\" y=\"56\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">for three years</text></svg>",
+  "back": "Since + a point (since 2020, since Monday). For + a length (for three years, for a week).",
+  "stars": 3
+ },
+ {
+  "id": "past-perfect",
+  "kind": "process",
+  "title": "The past before the past",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Two past events in order before now\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M20,70 H220\" stroke-width=\"0.7\"/><circle cx=\"70\" cy=\"70\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"140\" cy=\"70\" r=\"5\" class=\"uf\" stroke=\"none\"/><path d=\"M200,56 V84\" stroke-dasharray=\"3 3\" stroke-width=\"0.7\"/><text x=\"70\" y=\"52\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">had left</text><text x=\"140\" y=\"52\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">we arrived</text><text x=\"200\" y=\"98\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">now</text></svg>",
+  "back": "When we arrived, the train had left. The earlier past event takes had + participle.",
+  "stars": 2
+ },
+ {
+  "id": "participle-trap",
+  "kind": "compare",
+  "title": "Have + participle",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"has went crossed out, has gone ticked\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">has went</text><path d=\"M34,48 H98\" stroke-width=\"1\"/><text x=\"174\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">has <tspan fill=\"#E0B400\">gone</tspan></text><text x=\"66\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">past ✗</text><text x=\"174\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">participle ✓</text></svg>",
+  "back": "The perfect needs the past participle: has gone, have written, had eaten. Never has went.",
+  "stars": 3
+ },
+ {
+  "id": "futures",
+  "kind": "compare",
+  "title": "Four ways to the future",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Four future forms with their uses\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">will</text><text x=\"174\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">going to</text><text x=\"66\" y=\"52\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">decide now</text><text x=\"174\" y=\"52\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">plan made</text><text x=\"66\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">am meeting</text><text x=\"174\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">leaves at 6</text><text x=\"66\" y=\"96\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">arrangement</text><text x=\"174\" y=\"96\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">timetable</text><path d=\"M120,22 V104 M30,64 H210\" stroke-width=\"0.5\" opacity=\"0.5\"/></svg>",
+  "back": "will: decision, prediction; going to: plan, evidence; present progressive: arrangement; simple present: timetable.",
+  "stars": 2
+ },
+ {
+  "id": "simple-present",
+  "kind": "compare",
+  "title": "Habit or right now",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"She walks to school (habit) and she is walking today\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">she walks</text><text x=\"174\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">she is walking</text><text x=\"66\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">habit, truth</text><text x=\"174\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">now, for now</text><path d=\"M120,26 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Simple present: habits and truths (Water boils at 100 °C). Progressive: now or temporary.",
+  "stars": 2
+ },
+ {
+  "id": "auxiliaries",
+  "kind": "compare",
+  "title": "The helpers",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"be, have and do and what each builds\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"50\" y=\"46\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">be</text><text x=\"120\" y=\"46\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">have</tspan></text><text x=\"190\" y=\"46\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">do</text><text x=\"50\" y=\"74\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">-ing, passive</text><text x=\"120\" y=\"74\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">perfect</text><text x=\"190\" y=\"74\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">questions, not</text></svg>",
+  "back": "be builds the progressive and passive; have the perfect; do questions and negatives.",
+  "stars": 2
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "article-tree",
+  "kind": "figure",
+  "title": "Choosing the article",
+  "svg": "ref: notes#e07-article-tree",
+  "back": "Known or unique: the. New, countable, singular: a or an. New plural or mass: no article.",
+  "stars": 3
+ },
+ {
+  "id": "job-not-meaning",
+  "kind": "compare",
+  "title": "Class is the job",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"fast as adjective, adverb, verb and noun\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a <tspan fill=\"#E0B400\">fast</tspan> car</text><text x=\"174\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">run <tspan fill=\"#E0B400\">fast</tspan></text><text x=\"66\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">they <tspan fill=\"#E0B400\">fast</tspan></text><text x=\"174\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a long <tspan fill=\"#E0B400\">fast</tspan></text><text x=\"66\" y=\"52\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">adjective</text><text x=\"174\" y=\"52\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">adverb</text><text x=\"66\" y=\"94\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">verb</text><text x=\"174\" y=\"94\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">noun</text><path d=\"M120,20 V104 M30,64 H210\" stroke-width=\"0.5\" opacity=\"0.5\"/></svg>",
+  "back": "The same word changes class with its job: a fast car, run fast, they fast, a long fast.",
+  "stars": 2
+ },
+ {
+  "id": "count-mass",
+  "kind": "compare",
+  "title": "Countable or uncountable",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Separate chairs beside a heap of rice\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M28,84 V60 H44 V84 M28,72 H44\"/><path d=\"M52,84 V60 H68 V84 M52,72 H68\"/><path d=\"M76,84 V60 H92 V84 M76,72 H92\"/><path d=\"M150,86 C160,58 200,58 210,86 Z\" stroke=\"#E0B400\" stroke-width=\"1.1\"/><text x=\"56\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">three chairs</text><text x=\"180\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">some rice</text></svg>",
+  "back": "Countable: a chair, three chairs, many. Uncountable: rice, advice, information: no a, no -s, much.",
+  "stars": 3
+ },
+ {
+  "id": "piece-of",
+  "kind": "formula",
+  "title": "Counting a mass noun",
+  "tex": "\\begin{gathered}\\text{a piece of advice}\\\\ \\text{an item of luggage}\\end{gathered}",
+  "legend": [
+   "advice = no plural",
+   "luggage = no plural"
+  ],
+  "back": "Never advices, informations, furnitures, luggages. Count them with a piece of or an item of.",
+  "stars": 3
+ },
+ {
+  "id": "drop-test",
+  "kind": "process",
+  "title": "I or me: the drop test",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Rahul and me went, with Rahul struck out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Rahul and ___ went</text><path d=\"M58,38 H123\" stroke-width=\"1\"/><text x=\"120\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">I</tspan> went ✓   me went ✗</text></svg>",
+  "back": "Drop the other person and test the pronoun alone: Rahul and I went; they invited Rahul and me.",
+  "stars": 3
+ },
+ {
+  "id": "cases",
+  "kind": "compare",
+  "title": "Pronouns keep their case",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Subject, object and possessive forms\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"50\" y=\"32\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">subject</text><text x=\"120\" y=\"32\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">object</text><text x=\"190\" y=\"32\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">owner</text><text x=\"50\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I</text><text x=\"120\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">me</text><text x=\"190\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">my</text><text x=\"50\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">they</text><text x=\"120\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">them</text><text x=\"190\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">their</tspan></text></svg>",
+  "back": "English nouns lost case; pronouns kept it: I, me, my; they, them, their; who, whom, whose.",
+  "stars": 2
+ },
+ {
+  "id": "reflexive",
+  "kind": "compare",
+  "title": "Myself points back",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"An arrow curving back from myself to I\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"56\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I hurt myself</text><path d=\"M150,64 C140,86 90,86 76,64\" stroke=\"#E0B400\" stroke-width=\"1.1\"/><path d=\"M72,70 L76,63 L82,69\" stroke=\"#E0B400\" stroke-width=\"1.1\"/><text x=\"120\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">not: Myself Rohan</text></svg>",
+  "back": "A reflexive points back to the subject (I hurt myself). It never replaces I or me: say I am Rohan.",
+  "stars": 3
+ },
+ {
+  "id": "a-an-sound",
+  "kind": "compare",
+  "title": "A or an: listen, don't look",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"an hour and a university\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"52\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">an hour</text><text x=\"174\" y=\"52\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a university</text><text x=\"66\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">vowel sound</text><text x=\"174\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">'yoo' sound</text><path d=\"M120,26 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "The next sound decides: an hour, an MP, an honest man; a university, a one-day match.",
+  "stars": 3
+ },
+ {
+  "id": "a-then-the",
+  "kind": "process",
+  "title": "A introduces, the refers back",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A dog, then the dog\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I saw <tspan fill=\"#E0B400\">a</tspan> dog.</text><text x=\"170\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">The</tspan> dog was limping.</text><path d=\"M76,58 C78,72 90,78 104,80\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"/></svg>",
+  "back": "First mention: a (new to the listener). After that: the (known). Unique things: the sun.",
+  "stars": 3
+ },
+ {
+  "id": "few-a-few",
+  "kind": "compare",
+  "title": "Few or a few",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Half-empty and half-full glasses\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M44,40 L50,96 H82 L88,40\"/><path d=\"M48,74 H84\" class=\"u\"/><path d=\"M152,40 L158,96 H190 L196,40\"/><path d=\"M154,58 H194\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><text x=\"66\" y=\"112\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">few: hardly any</text><text x=\"174\" y=\"112\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a few: some</text></svg>",
+  "back": "Few students came (hardly any: bad news). A few students came (some: better news).",
+  "stars": 2
+ },
+ {
+  "id": "osascomp",
+  "kind": "mnemonic",
+  "title": "OSASCOMP",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Eight letters of the adjective order\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"22\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">O</text><text x=\"50\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"78\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"106\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"134\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"162\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"190\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"218\" y=\"54\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"120\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a big red ball · a lovely old house</text></svg>",
+  "back": "Opinion, size, age, shape, colour, origin, material, purpose: a lovely old Banarasi silk saree.",
+  "stars": 3
+ },
+ {
+  "id": "compare-once",
+  "kind": "compare",
+  "title": "Compare once",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"taller and more beautiful, with more better struck out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">taller</text><text x=\"174\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">more beautiful</text><text x=\"120\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">more better</text><path d=\"M80,82 H160\" stroke-width=\"1.1\"/></svg>",
+  "back": "Short adjectives take -er, long ones more. Never both: not more better, not most fastest.",
+  "stars": 2
+ }
+]
