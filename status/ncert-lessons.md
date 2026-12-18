@@ -150,50 +150,21 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Videos:** Khan Academy India - English and FranklyChemistry cover most Class 12 chemistry; Khan Academy's main channels fill gaps; X gave one credible post (a functional-groups chart) in five runs.
 - **Book-name pages:** read the prelims (Foreword, Note for the Teacher, contents); if the book never explains its name, write "the name suggests". Shape: the object (figure + one number), the word (roots fill + mnemonic), why it fits, the pieces by unit (one figure, a pin per unit), using the title (tip + final explain). Name only texts already checked against the PDF.
 
+### Kaleidoscope literature (condensed 18 Dec 2026, run 102, from runs 93–101)
+- **Copyright first, per text:** author's death + 60 (India) *and* first printing before 1931 (US). Check the first printing of each poem or talk, not just the death (Dickinson's *Trees* 1930s; Shaw's *Freedom* 1935). In copyright: key phrases ≤ 8 words, extracts described in the case stem, great lines `full_line: false`.
+- **PDF codes:** stories lekl101–103, poems lekl111–117, non-fiction from lekl121 (intro + prose 1); deleted texts still have PDFs (104, 105, 118) and some codes return an HTML page: check `head -c 5`.
+- **Shape:** one section per movement of the text in the book's order (per stanza, per step of an argument, per movement of a mind), then method, symbols/themes, Language Work, answering. The book's own questions name what to teach; every Stop and Think, Understanding, Talking and Appreciation question must be answerable from the notes.
+- **One object carries the chapter** (tug-of-war railing, river journey, tree of Deceit, weight-driven clock, three towers, Shaw's 24-hour bar): it gives the figure, the draw, a card, a mnemonic and the la5 plan. Pins 10–15 units off small parts; enlarge objects and crop the viewBox; screenshot before shipping.
+- **Give the text a real number:** shadow length, plummet pace, sound lag between clocks, cricket thermometer, years asleep: a literature chapter's quick checks become concrete.
+- **Readings:** keep open endings open ("strongly suggests"), name a book's misprint or numbering slip once in a tip, hedge what is not verified (first collections, unlocated places), and keep communal themes even-handed.
+- **Full texts:** Gutenberg / Wikisource (`Page:…djvu/<n>` with `action=raw`) compared line by line with the book; strip editors' insertions; check a cover's licence before planning it. Wikimedia rate-limits: start a 60 s retry loop for the plate first, use the original file URL, ship plate-only and say so.
+- **Videos:** credible clips on Kaleidoscope texts are rare; museums' channels (British Library, Ashmolean) and craft essays (Nerdwriter) worked; random uploads never. None is fine.
+- **content-check** treats case model answers as written answers: length line, `:::tip Your answer must contain`, **Marks are lost for**. Card tags lower-case.
+
 ## Run notes (newest first)
-_Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
-- 18 Dec, run 101 (english-elective poem-07 Time and Time Again): a poem built on one sustained image (clocks = communities) is taught by turning each of its "reasons" into a value point and a mnemonic (A Mad Donor's Whim); the book's Q3 then answers itself.
-- Literal physics behind a metaphor sells it: "mutual distances" really do put honest clocks out of step (Δd ÷ 343 m/s), and flash-to-thunder gives lightning a number; both make good quick checks in a literature chapter.
-- For "which attitude?" MCQs (condemnation / acceptance / lament), teach the evidence test: is anyone blamed, how calm is the voice, which image carries feeling; then let students argue the second choice too.
-- Communal themes: name all three faiths together, never one against another, and keep the poet's hedges; the article la5 turns the poem into a positive civic piece.
-- Run notes now pass 40 lines: next run should condense (run 102).
-- 18 Dec, run 100 (english-elective poem-06 The Wild Swans at Coole): a then-and-now poem is taught stanza by stanza with one compare (then 1897 / now 1916) and one fill (swans vs poet); the book's four questions fall out of those two blocks.
-- Wikisource `Page:<book>.djvu/<n>` with `action=raw` gives proofread page text of the old edition fast; use it when Gutenberg has no clean copy, and list the punctuation differences from the textbook in `relation`.
-- Check a book cover's licence before planning it as a picture: the 1919 Wild Swans cover on Wikipedia is non-free. A plate-only full text is fine; say so in the status file.
-- The book's rhyme key can carry a slip (G beside line 7): teach the strict letters and the shape, and name the slip once in a tip rather than copying it.
-- Small swan glyphs need a body and an S-neck to read as swans at 360 px; draw one helper and reuse it in the figure and the cards, and pin 15 units beside each bird, never on it.
-- 18 Dec, run 99 (english-elective poem-05 Trees): check *first printing*, not only the poet's death: Dickinson died in 1886 but this poem was first printed in the 1930s, so it is notes only; the Wikipedia list of her poems gives the first-publication year per poem.
-- A poem kept to short phrases is taught stanza by stanza with the book open: one key phrase per idea (tassels, psalteries, estates of cloud, hindered flags), extract cases described in our words, and a Must-know trap telling students to learn six phrases rather than half-remember lines.
-- A nature poem takes real numbers: cloud shade crossing the Sun (width ÷ wind speed) and Dolbear's cricket thermometer made "close observation" (the book's Q6) something to calculate.
-- Draw the hardest image as stages (bud in calyx → calyx slit → hindered flag); the first draft was too small and the pins hid the bud: enlarge the objects, crop the viewBox, put each pin 10–15 units off the part, screenshot again.
-- No good psaltery demonstration on a reputable channel turned up in four searches; one craft video (Nerdwriter on Dickinson) beat a weak instrument clip.
-- 18 Dec, run 98 (english-elective poem-04 Kubla Khan): a dream poem is taught by its landscape: one figure of the river's journey (fountain → meander → caverns → sunless sea, dome and ice above) carries the draw, a card, a mnemonic and the extract questions.
-- Put the poet's own prose note in fulltext.md when he wrote one (Coleridge's 1816 preface): the "person from Porlock" story is half of why the poem is taught; strip the editor's square-bracket insertions and footnote marks.
-- When the book's question numbers stanzas differently from the edition, say which line it means and why in one sentence, rather than guessing silently.
-- Wikimedia refused every fetch for ten minutes; a background retry loop (60 s gaps, original then 1280px thumb) got the plate on the 8th try while I wrote. Start it first thing.
-- Answer the book's "find out where X is" honestly when X is invented (Alph): name the hedged guesses, never a location.
-- 18 Dec, run 97 (english-elective poem-03 Poems by Blake): a matched Innocence/Experience pair works as one question through the chapter (what happens to a virtue when it becomes a cold idea?) and one compare table of the same four words in both poems; the book's Q1, Q3 and Q4 all fall out of it.
-- Draw the allegory as one object: the tree of Deceit (root, shade, fruit, raven, Cruelty's foot) gave the figure, the draw, the ng-steps, a mnemonic and the la5 plan. Pins on a small drawing hide the very part they name: offset each pin 10–15 units off the part and screenshot before shipping.
-- Wikimedia: thumbnails 429 at once, but the *original* file URL (upload.wikimedia.org/wikipedia/commons/a/ab/<name>) downloaded both pictures at the first try; en.wikipedia `action=raw` of the poem's article gives the exact Commons file name of the poet's own plate.
-- Museums' YouTube channels (British Library, Ashmolean) have short, credible clips on how a poet made his books: search the museum, not the poem.
-- content-check counts case model answers as written answers: give them the length line, a `:::tip Your answer must contain` and **Marks are lost for**, or it reports INFO.
-- 18 Dec, run 96 (english-elective poem-02 Poems by Milton): a two-poem chapter works as one section per half of each poem, then a "side by side" section built on the Note for the Teacher's "symmetry and contrast" (compare + fill), so answers never mix the poems.
-- Find the object behind an old image and draw it: the "Plummets pace" is a weight-driven clock, so a labelled clock figure, a fall-per-minute numerical and the manuscript heading "To be set on a clock case" made a dull line concrete.
-- Beeching's Oxford Milton (Gutenberg #1745) prints the 1645 spellings; compare it line by line with a normalising script (strip line numbers, lower-case) before shipping fulltext.md.
-- Wikimedia: the first thumbnail fetch works, then 429 / robot-policy refusals follow even 60 s later; get the plate first and ship it alone if the second picture is refused.
-- Dictionary inserts: insert at the first entry whose word sorts after (lower-case); a full re-sort or indent change rewrites whole letter files. Timeline files use indent 2.
-- 18 Dec, run 95 (english-elective poem-01 A Lecture Upon the Shadow): Kaleidoscope's rationalised PDFs skip deleted texts: poetry starts at lekl111 (intro + poem 1), so poem-0N = lekl11N; lekl106–110 return an HTML page, not a PDF (check `head -c 5`).
-- A conceit poem is taught as an argument: one section per step of the proof (facts → first reading → rule → warning → conclusion), an ng-steps of the argument, and the conceit decoded in a fill (sun = love, shadow = secrecy …).
-- Give the poem's own science a number: shadow length h/tan(a) as an ng-numerical and a shadow-through-the-day ng-graph make "morning shadows wear away, these grow longer" visible.
-- Compare the textbook's text with a reliable old edition (Gutenberg Grierson): the book prints "were away" where editions read "weare away"; keep the book's line for exams and mention the other reading once.
-- Commons file names cannot be guessed (four tries failed): if the first portrait works, ship the plate alone and say so in the status file rather than spend the run hunting.
-- 17 Dec, run 94 (english-elective story-03 A Wedding in Brownsville): a twist-ending ghost story is taught twice: once forwards in the book's order, then a "read it backwards" figure (the route with a pin on every planted clue) that becomes the draw, a card and the la5 plan.
-- Keep the open ending open in every file: "strongly suggests", a three-readings fill, a Must-know trap; never state the death as fact.
-- In-copyright story: describe each extract in the case stem in our words; the great line is a ≤ 8-word key phrase with `full_line: false`.
-- Card tags must be lower-case (`^[a-z0-9-]+$`): "Gretl" failed the build; the dictionary insert by word kept the letter files' diffs small.
-- Holocaust content: tell it through the text's own device (party talk listing the dead), keep the book's period words out of our notes, and add one factual side note (survivor guilt) rather than a history section.
-- 17 Dec, run 93 (english-elective story-02 Eveline): a public-domain story changes the method: extract questions can quote the text (3 cases quoted), great lines take full lines, and the Full text button gets the whole story (Gutenberg) with a plate; check §4f dates first (author's death + 60, publication before 1931).
-- A story where "nothing happens" works as one section per movement of her mind (window, field, home, father, Frank, organ, quay), then method, symbols, themes, language; the textbook's Appreciation questions name the symbols and images to teach.
-- One tug-of-war figure (STAY pins vs GO pins, a gold railing) carries the conflict into the ng-draw, a card and the la5 plan; pins on a small railing hide it, so enlarge the object before pinning it.
-- Commons category pages were empty for Dublin photochroms; a painting that matches the mood (Hammershøi, same year) with an honest caption ("not Dublin") was quicker than hunting for a place photo.
-- YouTube had only random uploads on Eveline; no student video is better than a weak one.
+_Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 102 (english-elective prose-01 Freedom, Shaw + Krishnamurti): a two-author prose chapter works as two runs of sections (Shaw's argument step by step, then Krishnamurti's), joined by one compare table that answers all three Appreciation questions; a "keep the two writers apart" trap guards the commonest slip.
+- Ironic prose needs its irony named in the notes ("I draw no conclusions", Aristotle's splendid rulers) and in a Must-know trap, or students quote it as the writer's view.
+- Date a talk from internal evidence when no broadcast record turns up (More canonised May 1935, the New Deal) and say so; it also settles the US copyright question.
+- Don't repeat a text's muddled arithmetic: Shaw's "twelve hours … four hours" was redrawn as our own 8 + 2 + 2 + 8 + 4 bar, and his conundrum became a numerical whose two plans tie at a start age of 20.
+- Fictional article bylines: "by a Class XII student", never an invented name.

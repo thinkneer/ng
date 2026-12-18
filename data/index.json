@@ -13135,11 +13135,39 @@
                       "number": 1,
                       "title": "Freedom",
                       "unit": "C3",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Prose extract (6) · 2-mark (30–40 words), 3-mark (40–50 words) and 5-mark (120–150 words) answers (Section C, estimates)",
+                      "summary": "G.B. Shaw's 1930s radio talk: Nature's kind slavery vs man's cruel slavery, votes and schoolbook myths, laws, landlords, strikes, freedom as leisure · J. Krishnamurti to students: discipline vs freedom, tradition, inquiry, fear and sensitivity · clauses, rhetorical questions",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 3,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "numerical": 2,
+                        "compare": 2,
+                        "mnemonic": 3,
+                        "explain": 7,
+                        "steps": 1,
+                        "figure": 1,
+                        "draw": 1
+                      },
+                      "words": 4713,
+                      "read_minutes": 18,
+                      "cards": 11,
+                      "mnemonics": 5
                     },
                     {
                       "id": "prose-02",
@@ -13260,10 +13288,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 11,
-                "mustknow": 11,
-                "formulas": 11,
-                "questions": 11,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 19
               },
               "exam_mode": null
