@@ -502,6 +502,29 @@
    ]
   },
   {
+   "id": "elastic-collision",
+   "word": "elastic collision",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LAS-tik kuh-LIZH-un",
+   "short": "a collision in which kinetic energy as well as momentum is conserved",
+   "senses": [
+    {
+     "meaning": "A bounce in which no kinetic energy is turned into heat or sound. Head-on, equal masses swap velocities.",
+     "example": "In an elastic collision a moving snooker ball stops dead and the ball it hits moves off at its speed.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "inelastic-collision",
+    "kinetic-energy",
+    "conservation-of-momentum"
+   ]
+  },
+  {
    "id": "electric-current",
    "word": "electric current",
    "kind": "term",
@@ -1433,6 +1456,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "exhaust-velocity",
+   "word": "exhaust velocity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ig-ZAWST vuh-LOS-i-tee",
+   "short": "how fast a rocket throws its gases out, measured from the rocket",
+   "senses": [
+    {
+     "meaning": "The speed of the gases leaving a rocket engine, measured relative to the rocket. Thrust is this speed times the mass thrown out each second.",
+     "example": "With an exhaust velocity of 3000 m/s and 250 kg/s of gas, the thrust is 750 kN.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "thrust",
+    "conservation-of-momentum"
    ]
   },
   {
@@ -3303,6 +3348,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A force on a group of bodies from something outside the group; only external forces change the group's total momentum or move its centre of mass.",
+     "example": "Gravity is the external force that keeps a burst firework's centre of mass on its parabola.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],

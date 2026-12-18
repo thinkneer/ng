@@ -18922,11 +18922,41 @@
                       "number": 10,
                       "title": "Conservation of Momentum",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Lets you settle collisions, recoils, rockets and explosions from before and after alone, without knowing the forces in between",
+                      "summary": "Newton's third law and why internal forces cancel · the centre of mass · conservation of momentum, recoil, measuring mass, rockets · momentum from symmetry and a moving observer · elastic and inelastic collisions · relativistic momentum, light's push, field momentum",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 3,
+                        "derive": 1,
+                        "figure": 2,
+                        "draw": 1,
+                        "numerical": 5,
+                        "mnemonic": 2,
+                        "steps": 1,
+                        "fill": 1,
+                        "compare": 1,
+                        "graph": 1
+                      },
+                      "words": 2820,
+                      "read_minutes": 10,
+                      "cards": 13,
+                      "mnemonics": 3
                     },
                     {
                       "id": "ch-11",
@@ -19473,10 +19503,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 9,
-                "mustknow": 9,
-                "formulas": 9,
-                "questions": 9,
+                "notes": 10,
+                "mustknow": 10,
+                "formulas": 10,
+                "questions": 10,
                 "chapters": 52
               },
               "exam_mode": "built"

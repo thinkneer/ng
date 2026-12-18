@@ -1256,6 +1256,28 @@
    ]
   },
   {
+   "id": "inelastic-collision",
+   "word": "inelastic collision",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-i-LAS-tik kuh-LIZH-un",
+   "short": "a collision in which some kinetic energy turns into heat, sound or bending",
+   "senses": [
+    {
+     "meaning": "A collision in which momentum is conserved but some kinetic energy is not; when the bodies stick together the loss is the most momentum allows.",
+     "example": "Two equal trolleys that lock together after an inelastic collision keep the momentum but lose half the kinetic energy.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "elastic-collision",
+    "kinetic-energy"
+   ]
+  },
+  {
    "id": "initialism",
    "word": "initialism",
    "kind": "grammar",
@@ -1384,6 +1406,28 @@
    "related": [
     "verb",
     "participle"
+   ]
+  },
+  {
+   "id": "isolated-system",
+   "word": "isolated system",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EYE-suh-lay-tid SIS-tum",
+   "short": "a group of bodies on which no outside force acts",
+   "senses": [
+    {
+     "meaning": "A chosen group of bodies that only push and pull on each other, with no net force from anything outside. Its total momentum is constant.",
+     "example": "Two skaters on smooth ice pushing each other apart are, very nearly, an isolated system.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
+     ]
+    }
+   ],
+   "related": [
+    "conservation-of-momentum",
+    "external-force"
    ]
   },
   {
@@ -2324,6 +2368,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A force between two members of a chosen group; it comes with an equal and opposite partner, so internal forces cannot change the group's total momentum.",
+     "example": "The push between a rocket and its exhaust is an internal force of the rocket-plus-exhaust system.",
+     "subject": "feynman-1",
+     "classes": [
+      "feynman"
      ]
     }
    ],
