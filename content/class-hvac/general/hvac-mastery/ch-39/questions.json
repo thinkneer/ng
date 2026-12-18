@@ -1,0 +1,594 @@
+[
+  {
+    "id": "hv-39-q01",
+    "chapter": "ch-39",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "stem": "Four buildings peak at 4000, 2500, 3000 and 3500 TR, but the network's highest hourly total is 9800 TR. The diversity factor (coincident ÷ sum) is about",
+    "options": [
+      "0.63",
+      "0.75",
+      "1.00",
+      "1.33"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $9800/13\\,000 = 0.75$. 1.33 is the same ratio inverted, a convention some reports use.",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q02",
+    "chapter": "ch-39",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "stem": "One refrigeration ton-hour (RTh), the unit district cooling consumption is billed in, equals about",
+    "options": [
+      "1 kWh",
+      "3.517 kWh",
+      "12 kWh",
+      "3517 kWh"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** 1 TR = 3.517 kW, held for one hour = 3.517 kWh (12 000 BTU).",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q03",
+    "chapter": "ch-39",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "stem": "In a typical energy transfer station, the valve that controls the building's supply temperature sits on",
+    "options": [
+      "the building's secondary supply",
+      "the district (primary) return",
+      "the building's expansion vessel line",
+      "the plate heat exchanger's drain"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** The primary control valve on the DC return throttles district flow to hold the building supply temperature; the provider usually owns it with the meter.",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q04",
+    "chapter": "ch-39",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "stem": "A district plant designed for a 9 K ΔT delivers 1000 TR. The chilled-water flow is about",
+    "options": [
+      "53 L/s",
+      "93 L/s",
+      "153 L/s",
+      "210 L/s"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** $3517/(4.19 \\times 9) = 93$ L/s. At 5.5 K it would be 153 L/s.",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q05",
+    "chapter": "ch-39",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "stem": "**Assertion (A):** Through a counterflow ETS with equal approaches at both ends, the district ΔT can never exceed the building's ΔT.<br>**Reason (R):** The primary return can be no warmer than the building return minus the hot-end approach, and the primary supply is colder than the building supply by the cold-end approach.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** R is exactly the derivation of A: $\\Delta T_p \\le \\Delta T_s + a_c - a_h$, which is $\\Delta T_s$ when the approaches are equal.",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q06",
+    "chapter": "ch-39",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "stem": "**Assertion (A):** A district cooling capacity charge is billed on the RTh the meter records.<br>**Reason (R):** A consumption charge is billed on the RTh the meter records.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** A is false: the capacity charge is billed per contracted RT a year, used or not. R is true.",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q07",
+    "chapter": "ch-39",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "stem": "Give two reasons why a 60-storey tower on a district network is connected through plate heat exchangers rather than directly.",
+    "hint": "Think about pressure, and about whose water it is.",
+    "model_answer": "**Approach:** an indirect connection separates two hydraulic systems.\n\n1. <u>Pressure:</u> the tower's static head (about 9.8 kPa per metre of height) would otherwise load the whole network, or the network's pump pressure would load the building's lowest floors; the heat exchanger <mark>separates the two pressure systems</mark>.\n2. <u>Water and ownership:</u> the provider's treated water stays in its network; dirt, air or a leak in the building loop cannot reach other customers, and each owner treats and maintains its own side.\n\n**Where people slip:** naming only pressure; the water-quality and ownership boundary matters just as much.\n\n:::tip A complete answer shows\n- the pressure separation, with the static-head idea\n- the water-quality and ownership boundary\n:::",
+    "scheme": [
+      {
+        "step": "Pressure separation explained",
+        "marks": 1
+      },
+      {
+        "step": "Water quality and ownership boundary",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q08",
+    "chapter": "ch-39",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "stem": "A district plant pipes two chillers in series on the chilled water to make 14 → 5 °C. Explain in two points why this uses less power than two chillers in parallel each doing 14 → 5 °C on half the flow.",
+    "hint": "Which evaporating temperature does the upstream machine need?",
+    "model_answer": "**Approach:** compressor power follows lift (Ch 37).\n\n1. In series the <u>upstream chiller</u> only cools 14 → about 9 °C, so its evaporator runs several kelvin warmer: <mark>lower lift, lower kW/TR</mark>.\n2. In parallel both machines must make 5 °C water, so both run at the coldest evaporating temperature and the highest lift. Series-counterflow piping of the condenser water evens the lift between the two machines further.\n\n**Where people slip:** thinking series simply doubles the pressure drop and so must cost more; the chiller saving is usually far larger than the extra pump head.\n\n:::tip A complete answer shows\n- the upstream machine's warmer evaporating temperature\n- lift and power linked\n:::",
+    "scheme": [
+      {
+        "step": "Upstream machine at warmer evaporating temperature",
+        "marks": 1
+      },
+      {
+        "step": "Lower lift so lower power; parallel both at coldest",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q09",
+    "chapter": "ch-39",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "stem": "A new residential tower is still empty in its first summer, yet the district cooling bill is large. Explain in two points.",
+    "hint": "Which part of the bill does not depend on use?",
+    "model_answer": "**Approach:** split the bill into its two charges.\n\n1. The <u>capacity charge</u> is billed per contracted RT a year whether or not cooling is used, because it pays for the plant, network and finance built for this building: <mark>it is due even in an empty month</mark>.\n2. The <u>consumption charge</u> is small, since few RTh are metered; so almost the whole bill is capacity.\n\n**Where people slip:** assuming no use means no bill.\n\n:::tip A complete answer shows\n- capacity charge and what it pays for\n- consumption charge small\n:::",
+    "scheme": [
+      {
+        "step": "Capacity charge due regardless, with reason",
+        "marks": 1
+      },
+      {
+        "step": "Consumption small, so bill mostly capacity",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q10",
+    "chapter": "ch-39",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "stem": "A network carries 1000 TR at a 9 K ΔT (93 L/s). Its pump draws 100 kW, and 2 km of supply pipe gains 20 W/m from the ground. Which heat source warms the water more? Show the numbers.",
+    "hint": "Both go into $\\dot m c_p \\Delta T$.",
+    "model_answer": "**Approach:** every watt of pump power and ground gain becomes heat in the water.\n\n$$\\Delta T_\\text{pump} = \\frac{100}{93.3 \\times 4.19} = 0.26\\ \\text{K}$$\n\n$$\\Delta T_\\text{ground} = \\frac{20 \\times 2000/1000}{93.3 \\times 4.19} = 0.10\\ \\text{K}$$\n\n<mark>The pump warms the water more than twice as much as the ground.</mark>\n\n**Where people slip:** treating pump power as lost to the motor room; friction turns it into heat in the water.\n\n:::tip A complete answer shows\n- both heats as $\\dot m c_p \\Delta T$\n- the comparison stated\n:::",
+    "scheme": [
+      {
+        "step": "Pump 0.26 K",
+        "marks": 1
+      },
+      {
+        "step": "Ground 0.10 K; pump larger",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q11",
+    "chapter": "ch-39",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "topic": "First principles: continuity and energy balance",
+    "stem": "A branch main must carry 5000 TR at a 9 K ΔT with a design velocity of 2.4 m/s. Find the flow and the inside diameter.",
+    "hint": "Flow from $\\dot Q = \\rho \\dot V c_p \\Delta T$, then continuity.",
+    "model_answer": "**Approach:** energy balance for flow, then continuity for the diameter.\n\n**Given:** 5000 TR, ΔT = 9 K, $v$ = 2.4 m/s<br>**To find:** $\\dot V$, $D$\n\n**Model:** water, ρ = 1000 kg/m³, $c_p$ = 4.19 kJ/kg K.\n\n$$\\dot V = \\frac{5000 \\times 3.517}{1000 \\times 4.19 \\times 9}$$\n\n$$\\dot V = 0.466\\ \\text{m}^3/\\text{s}$$\n\n$$D = \\sqrt{\\frac{4 \\times 0.466}{\\pi \\times 2.4}}$$\n\n$$\\boxed{D \\approx 0.50\\ \\text{m}}$$\n\n**Check:** 93 L/s per 1000 TR × 5 = 466 L/s. ✓\n\n:::tip A complete answer shows\n- flow from the energy balance\n- diameter from continuity\n- units carried through\n:::\n\n**Where people slip:** using kW for TR, or forgetting the 4 in $\\pi D^2/4$.",
+    "scheme": [
+      {
+        "step": "Flow 0.466 m³/s",
+        "marks": 1
+      },
+      {
+        "step": "Continuity set up",
+        "marks": 1
+      },
+      {
+        "step": "D ≈ 0.50 m",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q12",
+    "chapter": "ch-39",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "topic": "First principles: mass and energy balance on a tower",
+    "stem": "A 10 000 TR plant runs at a COP of 6 with four cycles of concentration. Find the evaporation, the make-up and the blowdown in m³/h ($h_{fg}$ = 2430 kJ/kg; ignore drift).",
+    "hint": "Heat rejected is cooling plus compressor work.",
+    "model_answer": "**Approach:** energy balance for evaporation, then a solids balance for blowdown.\n\n**Given:** 10 000 TR, COP 6, C = 4<br>**To find:** evaporation, make-up, blowdown\n\n**Model:** steady; all rejected heat leaves as latent heat of evaporation.\n\n$$\\dot Q_\\text{rej} = 35\\,170 \\times (1 + 1/6) = 41\\,032\\ \\text{kW}$$\n\n$$\\dot m_\\text{ev} = \\frac{41\\,032}{2430} \\times 3.6 = 60.8\\ \\text{m}^3/\\text{h}$$\n\n$$\\text{Blowdown} = \\frac{60.8}{4 - 1} = 20.3\\ \\text{m}^3/\\text{h}$$\n\n$$\\boxed{\\text{Make-up} = 81.1\\ \\text{m}^3/\\text{h}}$$\n\n**Check:** make-up = evaporation + blowdown = 60.8 + 20.3. ✓\n\n:::tip A complete answer shows\n- heat rejected including compressor work\n- evaporation from $h_{fg}$\n- blowdown from cycles, make-up as the sum\n:::\n\n**Where people slip:** using the cooling load alone, missing the compressor heat.",
+    "scheme": [
+      {
+        "step": "Heat rejected 41 MW",
+        "marks": 1
+      },
+      {
+        "step": "Evaporation 60.8 m³/h",
+        "marks": 1
+      },
+      {
+        "step": "Blowdown 20.3, make-up 81.1 m³/h",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q13",
+    "chapter": "ch-39",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "topic": "First principles: counterflow heat exchanger limits",
+    "stem": "An ETS receives district water at 4.5 °C and gives the building 5.5 °C water; the building returns 14.0 °C. The hot-end approach is 1.5 K. Find the largest possible district ΔT, and say who can raise it.",
+    "hint": "Find the warmest the primary return can be.",
+    "model_answer": "**Approach:** the hot-end approach caps the primary return temperature.\n\n**Given:** $T_{ps}$ = 4.5 °C, $T_{ss}$ = 5.5 °C, $T_{sr}$ = 14.0 °C, $a_h$ = 1.5 K<br>**To find:** largest $\\Delta T_p$\n\n$$T_{pr} \\le 14.0 - 1.5 = 12.5\\ ^\\circ\\text{C}$$\n\n$$\\boxed{\\Delta T_p \\le 8.0\\ \\text{K}}$$\n\nThe building ΔT is 8.5 K; $8.5 + 1.0 - 1.5 = 8.0$. ✓ <mark>Only the building can raise it</mark>, by returning warmer water (good coil valves, no bypasses); a bigger plate pack (smaller hot-end approach) helps a little.\n\n:::tip A complete answer shows\n- the primary return cap from the approach\n- the ΔT cap\n- who controls it\n:::\n\n**Where people slip:** subtracting the cold-end approach twice.",
+    "scheme": [
+      {
+        "step": "Primary return ≤ 12.5 °C",
+        "marks": 1
+      },
+      {
+        "step": "ΔTp ≤ 8.0 K",
+        "marks": 1
+      },
+      {
+        "step": "Building controls it",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q14",
+    "chapter": "ch-39",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "stem": "A building contracts 800 RT at AED 750 per RT a year and meters 2.4 million RTh a year at AED 0.568 per RTh (illustrative tariff). Find the annual bill, the EFLH and the all-in price per RTh.",
+    "hint": "Two charges; EFLH = RTh ÷ contracted RT.",
+    "model_answer": "**Approach:** add the two charges, then divide.\n\n$$\\text{Capacity} = 750 \\times 800 = 600\\,000\\ \\text{AED}$$\n\n$$\\begin{aligned}\\text{Cons.} &= 0.568 \\times 2.4 \\times 10^6 \\\\ &= 1\\,363\\,200\\ \\text{AED}\\end{aligned}$$\n\n$$B = 1\\,963\\,200\\ \\text{AED}$$\n\n$$\\text{EFLH} = 2.4 \\times 10^6/800 = 3000\\ \\text{h}$$\n\n$$p = \\frac{1\\,963\\,200}{2.4 \\times 10^6}$$\n\n$$\\boxed{p = 0.818\\ \\text{AED/RTh}}$$\n\n**Check:** $750/3000 + 0.568 = 0.818$. ✓\n\n:::tip A complete answer shows\n- both charges\n- EFLH\n- all-in price, checked by the short formula\n:::\n\n**Where people slip:** dividing the capacity charge by 8760 h instead of the EFLH.",
+    "scheme": [
+      {
+        "step": "Bill AED 1.96 million",
+        "marks": 1
+      },
+      {
+        "step": "EFLH 3000 h",
+        "marks": 1
+      },
+      {
+        "step": "0.818 AED/RTh",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q15",
+    "chapter": "ch-39",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "topic": "First principles: energy balance over a day",
+    "stem": "A Dubai mixed-use district has an office block (peak 6000 TR at 15:00), a residential cluster (4000 TR, peak at 22:00), a mall (3000 TR, peak at 19:00) and a hotel (2000 TR, nearly flat). Load fractions: at 15:00 office 1.00, residential 0.55, mall 0.85, hotel 1.00; at 19:00 office 0.60, residential 0.80, mall 1.00, hotel 1.00; at 22:00 office 0.25, residential 1.00, mall 0.70, hotel 0.95. (a) Find the coincident peak and the diversity factor. (b) Size the plant with a 10 % margin in 2500 TR chiller modules, with one standby. (c) Find the network flow at a 9 K ΔT.",
+    "hint": "Total each hour; the largest total is the coincident peak.",
+    "model_answer": "**Approach:** the plant meets the largest hourly total, not the sum of peaks.\n\n**Given:** peaks 6000, 4000, 3000, 2000 TR; fractions at three hours<br>**To find:** coincident peak, DF, modules, flow\n\n**Model:** the three hours given bracket the peak (a full study would use all 24 hours).\n\n**Solution:**\n\n15:00: $6000 + 2200 + 2550 + 2000 = 12\\,750$ TR\n\n19:00: $3600 + 3200 + 3000 + 2000 = 11\\,800$ TR\n\n22:00: $1500 + 4000 + 2100 + 1900 = 9500$ TR\n\n$$\\text{DF} = \\frac{12\\,750}{15\\,000} = 0.85$$\n\n$$1.1 \\times 12\\,750 = 14\\,025\\ \\text{TR}$$\n\n$14\\,025/2500 = 5.6$, so 6 duty modules + 1 standby = <mark>7 × 2500 TR</mark>.\n\n$$\\dot m = \\frac{12\\,750 \\times 3.517}{4.19 \\times 9}$$\n\n$$\\boxed{\\dot m \\approx 1190\\ \\text{L/s}}$$\n\n**Check:** 93 L/s per 1000 TR × 12.75 = 1190. ✓ The sum of peaks would have asked for 15 000 TR before margin.\n\n:::tip A complete answer shows\n- hourly totals and the coincident peak\n- the diversity factor\n- modules with margin and standby\n- flow from the energy balance\n:::\n\n**Where people slip:** sizing on 15 000 TR, or adding the margin before finding the coincident peak twice.\n\n**Going further:** the office dominates this district. What happens to the DF if a second office block of 6000 TR is added, and why?",
+    "scheme": [
+      {
+        "step": "Three hourly totals",
+        "marks": 1
+      },
+      {
+        "step": "Coincident peak 12 750 TR, DF 0.85",
+        "marks": 1
+      },
+      {
+        "step": "14 025 TR with margin",
+        "marks": 1
+      },
+      {
+        "step": "7 modules incl. standby",
+        "marks": 1
+      },
+      {
+        "step": "Flow ≈ 1190 L/s",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q16",
+    "chapter": "ch-39",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "topic": "First principles: steady-flow energy equation",
+    "stem": "A district network carries 30 000 TR at a 9 K ΔT. The network pumps develop 700 kPa at 82 % efficiency. The supply and return mains are each 6 km long and gain 25 W per metre from the ground. (a) Find the flow and the pump power. (b) Find the total heat added to the water and the extra chiller load in TR. (c) What fraction of the 9 K ΔT does it use up? Which source dominates?",
+    "hint": "Every watt of pump power and ground gain ends up in the water.",
+    "model_answer": "**Approach:** steady-flow energy equation round the loop: pump work and ground heat both appear as a temperature rise.\n\n**Given:** 30 000 TR, ΔT 9 K; Δp 700 kPa, η 0.82; 12 km of main at 25 W/m<br>**To find:** flow, pump power, heat added, fraction of ΔT\n\n**Model:** water ρ = 1000 kg/m³, $c_p$ = 4.19 kJ/kg K; all pump shaft power becomes heat in the water.\n\n**Solution:**\n\n$$\\dot m = \\frac{30\\,000 \\times 3.517}{4.19 \\times 9} = 2798\\ \\text{kg/s}$$\n\n$$P = \\frac{700 \\times 2.798}{0.82} = 2388\\ \\text{kW}$$\n\n$$\\dot Q_g = 25 \\times 12\\,000 = 300\\ \\text{kW}$$\n\n$$\\dot Q_\\text{add} = 2688\\ \\text{kW} \\approx 764\\ \\text{TR}$$\n\n$$\\Delta T = \\frac{2688}{2798 \\times 4.19} = 0.23\\ \\text{K}$$\n\n$$\\boxed{0.23/9 \\approx 2.5\\ \\%\\ \\text{of the ΔT}}$$\n\n<mark>Pumping is about 89 % of the heat added</mark>; the ground only 11 %.\n\n**Check:** 2.5 % of 30 000 TR ≈ 760 TR. ✓\n\n:::tip A complete answer shows\n- flow and pump power\n- pump heat and ground heat added\n- extra load in TR and as a fraction of ΔT\n- which source dominates\n:::\n\n**Where people slip:** charging only the motor's electrical loss as heat, or forgetting that the return main also gains heat.\n\n**Going further:** if the buildings' ΔT fell to 7 K at the same load, by roughly how much would the pump heat grow on a friction-only network?",
+    "scheme": [
+      {
+        "step": "Flow 2798 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "Pump 2388 kW",
+        "marks": 1
+      },
+      {
+        "step": "Heat added 2688 kW ≈ 764 TR",
+        "marks": 1
+      },
+      {
+        "step": "0.23 K ≈ 2.5 % of ΔT",
+        "marks": 1
+      },
+      {
+        "step": "Pumping dominates",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q17",
+    "chapter": "ch-39",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "topic": "First principles: counterflow heat exchanger",
+    "stem": "An ETS for a 1500 TR hotel is designed for district water 4.5 → 13.5 °C and building water 14.5 → 5.5 °C, in counterflow. (a) Find both flows. (b) Find the LMTD and the UA. (c) With a clean-plate U of 6 kW/m²K (*typical*), find the plate area. (d) In service the building returns only 12.0 °C at full load with the same approaches. Find the new primary flow and the percentage rise.",
+    "hint": "Equal flows and equal approaches: the temperature gap is the same all along.",
+    "model_answer": "**Approach:** energy balance for flows, LMTD for size, the ΔT cap for the in-service case.\n\n**Given:** 1500 TR = 5275.5 kW; primary 4.5 → 13.5 °C; secondary 14.5 → 5.5 °C<br>**To find:** flows, LMTD, UA, area, new primary flow\n\n**Model:** counterflow, steady, $c_p$ = 4.19 kJ/kg K both sides.\n\n**Solution:**\n\n$$\\dot m_p = \\dot m_s = \\frac{5275.5}{4.19 \\times 9} = 139.9\\ \\text{kg/s}$$\n\nEnd gaps: 14.5 − 13.5 = 1 K and 5.5 − 4.5 = 1 K, so $\\Delta T_\\text{lm}$ = 1 K.\n\n$$UA = 5275.5\\ \\text{kW/K}$$\n\n$$A = \\frac{5275.5}{6} \\approx 879\\ \\text{m}^2$$\n\nIn service: primary return ≤ 12.0 − 1 = 11.0 °C, so $\\Delta T_p$ = 6.5 K.\n\n$$\\dot m_p = \\frac{5275.5}{4.19 \\times 6.5} = 193.7\\ \\text{kg/s}$$\n\n$$\\boxed{+38\\ \\%\\ \\text{district flow}}$$\n\n**Check:** $9/6.5 = 1.385$. ✓ <mark>The building's ΔT sets the district's.</mark>\n\n:::tip A complete answer shows\n- both flows from one energy balance\n- LMTD equal to the approach\n- UA and area\n- the new primary flow from the ΔT cap\n:::\n\n**Where people slip:** using the arithmetic mean of four temperatures as the LMTD, or keeping the 9 K primary ΔT in service.\n\n**Going further:** why do designers often split this duty into two plate packs of about 60 % each?",
+    "scheme": [
+      {
+        "step": "Flows 139.9 kg/s",
+        "marks": 1
+      },
+      {
+        "step": "LMTD 1 K",
+        "marks": 1
+      },
+      {
+        "step": "UA ≈ 5276 kW/K, area ≈ 880 m²",
+        "marks": 1
+      },
+      {
+        "step": "Primary return capped at 11.0 °C",
+        "marks": 1
+      },
+      {
+        "step": "Flow 193.7 kg/s, +38 %",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q18",
+    "chapter": "ch-39",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "stem": "A Business Bay office tower meters 5.6 million RTh a year. Its consultant proposes a contracted capacity of 2000 RT; a review of the load calculation, with internal diversity, gives a peak of 1650 RT, so 1700 RT is proposed instead. With an illustrative tariff of AED 750 per RT a year and AED 0.568 per RTh: (a) find both annual bills; (b) find the EFLH and all-in price for each; (c) find the saving over a 25-year contract at constant prices; (d) state two risks of the lower figure and how to manage them.",
+    "hint": "Consumption does not change; only capacity does.",
+    "model_answer": "**Approach:** the consumption charge is the same in both cases; the capacity charge scales with contracted RT.\n\n**Given:** 5.6 × 10⁶ RTh a year; 2000 or 1700 RT; AED 750/RT·yr, AED 0.568/RTh<br>**To find:** bills, EFLH, price, saving, risks\n\n**Solution:**\n\nConsumption, both: $0.568 \\times 5.6 \\times 10^6 = 3\\,180\\,800$ AED\n\n$$\\begin{aligned}B_{2000} &= 1\\,500\\,000 + 3\\,180\\,800 \\\\ &= 4\\,680\\,800\\end{aligned}$$\n\n$$\\begin{aligned}B_{1700} &= 1\\,275\\,000 + 3\\,180\\,800 \\\\ &= 4\\,455\\,800\\end{aligned}$$\n\nEFLH 2800 h → 0.836 AED/RTh; EFLH 3294 h → 0.796 AED/RTh.\n\n$$\\text{Saving} = 225\\,000 \\times 25$$\n\n$$\\boxed{\\approx 5.6\\ \\text{million AED}}$$\n\n**(d)** Risks: (1) a hotter year or a denser fit-out pushes the peak above 1700 RT, triggering an excess-load surcharge or warm water; manage with a load study by floor, a contract clause to review capacity, and demand limiting through the BMS. (2) Future tenants with higher loads; manage with a staged capacity schedule written into the contract. <mark>Size the contract on the building's diversified peak, not the sum of AHU peaks.</mark>\n\n**Check:** $750/2800 + 0.568 = 0.836$. ✓\n\n:::tip A complete answer shows\n- the unchanged consumption charge\n- both bills and both all-in prices\n- the life-of-contract saving\n- two risks with a management step each\n:::\n\n**Where people slip:** discounting consumption too, or adding margins at every stage of the load calculation.\n\n**Going further:** how would thermal storage inside the building change the contracted capacity it needs?",
+    "scheme": [
+      {
+        "step": "Consumption unchanged 3.18 M",
+        "marks": 1
+      },
+      {
+        "step": "Both bills",
+        "marks": 1
+      },
+      {
+        "step": "EFLH and all-in prices",
+        "marks": 1
+      },
+      {
+        "step": "25-year saving 5.6 M AED",
+        "marks": 1
+      },
+      {
+        "step": "Two risks with management",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q19",
+    "chapter": "ch-39",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "topic": "First principles: mass balance on a cooling tower",
+    "stem": "A 40 000 TR district plant rejects heat through cooling towers at a chiller COP of 5.5. (a) Find the evaporation at full load. (b) Find make-up and blowdown at 3 cycles (on TSE) and at 6 cycles. (c) If the plant averages 70 % load around the clock, find the daily make-up for each case. (d) Compare the litres per day per RT of capacity with Abu Dhabi's reported average of about 150 000 m³/day for about 600 000 RT, and suggest one reason for any gap.",
+    "hint": "Heat rejected = cooling × (1 + 1/COP); make-up = evaporation × C/(C − 1).",
+    "model_answer": "**Approach:** energy balance for evaporation, solids balance for blowdown.\n\n**Given:** 40 000 TR, COP 5.5, $h_{fg}$ = 2430 kJ/kg, C = 3 or 6, average load 70 %<br>**To find:** evaporation, make-up, blowdown, daily water, comparison\n\n**Model:** steady; drift ignored; all rejected heat leaves as latent heat.\n\n**Solution:**\n\n$$\\dot Q_\\text{rej} = 140\\,680 \\times 1.182 = 166\\,258\\ \\text{kW}$$\n\n$$\\dot m_\\text{ev} = \\frac{166\\,258}{2430} \\times 3.6 = 246.3\\ \\text{m}^3/\\text{h}$$\n\nC = 3: blowdown 123.2, make-up 369.5 m³/h. C = 6: blowdown 49.3, make-up 295.6 m³/h.\n\nDaily at 70 %: C = 3: $369.5 \\times 0.7 \\times 24 = 6207$ m³; C = 6: 4966 m³.\n\nPer RT of capacity: 155 and 124 L/day.\n\nAbu Dhabi: $150\\,000\\ \\text{m}^3 / 600\\,000\\ \\text{RT}$\n\n$$\\boxed{\\approx 250\\ \\text{L/day per RT}}$$\n\n<mark>The reported average is higher than our estimate</mark>; possible reasons: lower cycles in older plants, drift and leaks, or capacity counted differently from load. We cannot say which from the figures alone.\n\n**Check:** make-up = evaporation + blowdown in both cases. ✓\n\n:::tip A complete answer shows\n- heat rejected with compressor heat\n- evaporation, blowdown and make-up at both cycles\n- daily totals\n- an honest comparison\n:::\n\n**Where people slip:** treating the reported average as a design figure, or ignoring blowdown.\n\n**Going further:** what limits how high the cycles can go on TSE, and what does a side-stream filter change?",
+    "scheme": [
+      {
+        "step": "Heat rejected and evaporation 246 m³/h",
+        "marks": 1
+      },
+      {
+        "step": "Make-up and blowdown at C = 3",
+        "marks": 1
+      },
+      {
+        "step": "Make-up and blowdown at C = 6",
+        "marks": 1
+      },
+      {
+        "step": "Daily totals",
+        "marks": 1
+      },
+      {
+        "step": "Comparison with a reason",
+        "marks": 1
+      }
+    ],
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q20",
+    "chapter": "ch-39",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "stem": "*A residential tower's contract (illustrative) sets a ΔT of 8 K and adds a surcharge each month equal to the consumption charge × (contract ΔT − actual ΔT) ÷ contract ΔT when the monthly average ΔT is below 8 K. In August the tower meters 600 000 RTh at AED 0.568 per RTh with an average ΔT of 6 K.*",
+    "hint": "Flow ratio first, then the contract formula.",
+    "parts": [
+      {
+        "stem": "How much more district flow does the tower draw than at 8 K, for the same cooling?",
+        "marks": 1,
+        "model_answer": "$8/6 = 1.33$: 33 % more flow."
+      },
+      {
+        "stem": "Find August's surcharge.",
+        "marks": 1,
+        "model_answer": "$0.568 \\times 600\\,000 \\times 2/8 = 85\\,200$ AED."
+      },
+      {
+        "stem": "Name two likely causes inside the tower.",
+        "marks": 1,
+        "model_answer": "Three-way valves or open bypasses on FCU risers; coil valves that cannot close against the pump pressure (no PICVs, DP setpoint too high)."
+      },
+      {
+        "stem": "Give two fixes and how you would prove them.",
+        "marks": 1,
+        "model_answer": "Close or convert bypasses, fit PICVs or lower the DP setpoint; prove by trending the ETS secondary ΔT for a month and checking the next bill."
+      }
+    ],
+    "model_answer": "**Approach:** a low ΔT means proportionally more flow; the contract prices it.\n\n**(i)** 33 % more district flow.\n\n**(ii)** <mark>AED 85 200 in one month</mark>.\n\n**(iii)** Bypasses or three-way valves; valves that cannot close.\n\n**(iv)** Remove bypasses, PICVs or a lower DP setpoint; trend the ΔT and compare bills.\n\n:::tip A complete answer shows\n- the flow ratio\n- the surcharge from the clause\n- causes inside the building\n- fixes with a proof\n:::\n\n**Where people slip:** blaming the provider's supply temperature; the ΔT is the building's.\n\n**Going further:** read your real contract: is the surcharge on consumption, on capacity, or on extra flow?",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q21",
+    "chapter": "ch-39",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "topic": "First principles: continuity and pump power",
+    "stem": "*A branch main must carry 12 000 TR at a 9 K ΔT with a velocity of no more than 2.5 m/s. The nearest pipe sizes have inside diameters of 0.70 m and 0.80 m.*",
+    "hint": "Flow from the energy balance, then $v = \\dot V/(\\pi D^2/4)$.",
+    "parts": [
+      {
+        "stem": "Find the flow and the smallest diameter for 2.5 m/s.",
+        "marks": 1,
+        "model_answer": "$\\dot V$ = 1.119 m³/s; $D$ = 0.755 m."
+      },
+      {
+        "stem": "Which pipe do you pick, and at what velocity does it run?",
+        "marks": 1,
+        "model_answer": "0.80 m: 2.23 m/s (0.70 m would run at 2.91 m/s, too fast)."
+      },
+      {
+        "stem": "If the buildings return only 7 K at the same load, what is the new velocity?",
+        "marks": 1,
+        "model_answer": "Flow × 9/7: 1.439 m³/s, 2.86 m/s, above the limit."
+      },
+      {
+        "stem": "By about what factor does friction pump power rise?",
+        "marks": 1,
+        "model_answer": "$(9/7)^3 \\approx 2.1$ on a friction-only network."
+      }
+    ],
+    "model_answer": "**Approach:** energy balance, continuity, then the affinity idea for power.\n\n**(i)** 1.119 m³/s; 0.755 m minimum.\n\n**(ii)** <mark>0.80 m, 2.23 m/s</mark>.\n\n**(iii)** 2.86 m/s at 7 K.\n\n**(iv)** About 2.1 times the pump power.\n\n**Check:** 93 L/s per 1000 TR × 12 = 1119 L/s. ✓\n\n:::tip A complete answer shows\n- flow and minimum diameter\n- the chosen size and its velocity\n- the low-ΔT velocity\n- the power factor\n:::\n\n**Where people slip:** picking the smaller pipe because 0.70 is \"closer\" to 0.755.\n\n**Going further:** why do networks often plan for a future ΔT lower than the design one?",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q22",
+    "chapter": "ch-39",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "stem": "*A hotel complains that \"district cooling is warm\". At the ETS at 3 pm: primary supply 5.0 °C (contract 4.5 ± 0.5 °C), primary return 10.0 °C, building supply 8.0 °C, building return 13.0 °C. The primary strainer reads 80 kPa; the commissioning record shows 15 kPa clean. Design approach was 1 K.*",
+    "hint": "Compare the primary supply with the contract, then look at the cold-end approach.",
+    "parts": [
+      {
+        "stem": "Is the network delivering to contract?",
+        "marks": 1,
+        "model_answer": "Yes: 5.0 °C is within 4.5 ± 0.5 °C."
+      },
+      {
+        "stem": "What is the cold-end approach now, and what does it tell you?",
+        "marks": 1,
+        "model_answer": "8.0 − 5.0 = 3 K against 1 K design: the exchanger is not getting enough primary flow, or its plates are fouled."
+      },
+      {
+        "stem": "What does the strainer reading suggest?",
+        "marks": 1,
+        "model_answer": "A blocked primary strainer: 80 kPa vs 15 kPa clean, so primary flow is starved."
+      },
+      {
+        "stem": "What do you do first, and what then?",
+        "marks": 1,
+        "model_answer": "Clean the strainer (with the provider, since it is on their side); then recheck the approach. If it stays high, open and clean the plate pack and review the building's water treatment."
+      }
+    ],
+    "model_answer": "**Approach:** check the contract supply first, then work along the heat path.\n\n**(i)** The network is within contract.\n\n**(ii)** <mark>3 K cold-end approach, three times design</mark>: starved or fouled exchanger.\n\n**(iii)** Strainer blocked.\n\n**(iv)** Clean the strainer, recheck; then the plates.\n\n:::tip A complete answer shows\n- primary supply judged against the contract\n- the approach used as the diagnostic\n- the strainer reading interpreted\n- an ordered fix\n:::\n\n**Where people slip:** asking the provider to lower the supply temperature, which treats the symptom and raises their costs.\n\n**Going further:** which two trends would you add to the BMS so that this is caught before the guests notice?",
+    "label": "Field-style"
+  },
+  {
+    "id": "hv-39-q23",
+    "chapter": "ch-39",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "topic": "First principles: measurement uncertainty",
+    "stem": "*An ETS meter bills 3 million RTh a year at AED 0.568 per RTh. The design ΔT is 9 K. A check finds the return sensor reads 0.15 K high and the flow meter reads 1 % high.*",
+    "hint": "The meter multiplies flow by ΔT; errors multiply.",
+    "parts": [
+      {
+        "stem": "By what fraction does the ΔT read high?",
+        "marks": 1,
+        "model_answer": "0.15/9 = 1.67 %."
+      },
+      {
+        "stem": "By what fraction does the meter over-read the energy?",
+        "marks": 1,
+        "model_answer": "$1.01 \\times 9.15/9 - 1 = 2.68$ %."
+      },
+      {
+        "stem": "What is the yearly over-billing?",
+        "marks": 1,
+        "model_answer": "$3 \\times 10^6 \\times 0.568 \\times 0.0268 \\approx 45\\,700$ AED."
+      },
+      {
+        "stem": "What do you ask the provider for?",
+        "marks": 1,
+        "model_answer": "Calibration certificates, a matched sensor pair check and a joint test against a reference; a refund clause if the contract has one."
+      }
+    ],
+    "model_answer": "**Approach:** energy = flow × ΔT, so the relative errors multiply (about add).\n\n**(i)** 1.67 % on ΔT.\n\n**(ii)** <mark>About 2.7 % on energy</mark>.\n\n**(iii)** About AED 45 700 a year.\n\n**(iv)** Calibration evidence and a joint test.\n\n**Check:** adding 1.67 % and 1 % gives 2.67 %, close to the exact 2.68 %. ✓\n\n:::tip A complete answer shows\n- the ΔT error as a fraction\n- combined energy error\n- money per year\n- the request to the provider\n:::\n\n**Where people slip:** treating a 0.15 K offset as negligible; on a 9 K ΔT it is not.\n\n**Going further:** why does a higher ΔT make the same sensor error matter less?",
+    "label": "Field-style"
+  }
+]

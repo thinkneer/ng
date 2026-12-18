@@ -6581,6 +6581,37 @@
    "card": true
   }
  ],
+ "hvac-mastery/ch-39": [
+  {
+   "id": "ch39-dt-owner",
+   "title": "Who owns the district ΔT?",
+   "trick": "**The plant can only send back what the building gives**",
+   "meaning": [
+    "Through a counterflow ETS with equal approaches, the district ΔT is at most the building's ΔT.",
+    "A low building ΔT reaches the plant, the network pumps and the bill."
+   ],
+   "prompt": "Can an ETS return the district a bigger ΔT than the building's?"
+  },
+  {
+   "id": "ch39-seat-ride",
+   "title": "Two charges, two things paid for",
+   "trick": "**Capacity books the seat, consumption pays the ride**",
+   "meaning": [
+    "Capacity charge: the TR reserved for you, paid every year whether you use it or not.",
+    "Consumption charge: the RTh you actually metered."
+   ],
+   "prompt": "Which charge do you still pay in a month with no cooling?"
+  },
+  {
+   "id": "seat-ride",
+   "title": "Capacity books the seat",
+   "trick": "Capacity books the seat",
+   "meaning": [
+    "Capacity charge: the TR reserved for you, paid whether you use it or not. Consumption charge: the RTh you metered."
+   ],
+   "card": true
+  }
+ ],
  "hvac-history/ch-01": [
   {
    "id": "h01-four-old-tricks",

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "big-idea-diversity",
+    "kind": "formula",
+    "title": "Diversity factor",
+    "tex": "\\text{DF}=\\dfrac{\\text{coincident peak}}{\\sum\\text{peaks}}",
+    "legend": [
+      "DF = diversity factor, ≤ 1 here"
+    ],
+    "back": "Buildings peak at different hours, so a district plant is sized for the coincident peak: 13 000 TR of peaks may need only 9800 TR.",
+    "stars": 3
+  },
+  {
+    "id": "ets",
+    "kind": "figure",
+    "title": "Energy transfer station",
+    "svg": "ref: notes#ch39-ets",
+    "back": "Counterflow plates: district water rises, building water falls. Valve on the DC return, meter on the primary side.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "dt-cap",
+    "kind": "formula",
+    "title": "The ETS ΔT cap",
+    "tex": "\\Delta T_p\\le\\Delta T_s+a_c-a_h",
+    "legend": [
+      "ΔTp = district ΔT",
+      "ΔTs = building ΔT",
+      "a = approach at each end"
+    ],
+    "back": "With equal approaches the district can never get back a bigger ΔT than the building gives it.",
+    "stars": 3
+  },
+  {
+    "id": "makeup",
+    "kind": "formula",
+    "title": "Tower make-up water",
+    "tex": "\\begin{gathered}\\dot m_\\text{mu}=\\dot m_\\text{ev}\\dfrac{C}{C-1}\\\\ \\dot m_\\text{ev}=\\dfrac{\\dot Q(1+1/\\text{COP})}{h_{fg}}\\end{gathered}",
+    "legend": [
+      "C = cycles of concentration",
+      "hfg = about 2430 kJ/kg"
+    ],
+    "back": "About 8 L/h of make-up per running TR at COP 6 and four cycles: why TSE and seawater matter.",
+    "stars": 2
+  },
+  {
+    "id": "pump-heat",
+    "kind": "formula",
+    "title": "Pump heat in the network",
+    "tex": "\\Delta T=\\dfrac{P}{\\dot m\\,c_p}",
+    "legend": [
+      "P = pump shaft power",
+      "ṁ = water flow"
+    ],
+    "back": "Friction turns all pump work into heat in the water: 1400 kW of pumping is about 400 TR of extra chiller load.",
+    "stars": 2
+  },
+  {
+    "id": "low-dt-flow",
+    "kind": "formula",
+    "title": "Low ΔT means more flow",
+    "tex": "\\dfrac{\\dot m_a}{\\dot m_d}=\\dfrac{\\Delta T_d}{\\Delta T_a}",
+    "legend": [
+      "d = design",
+      "a = actual"
+    ],
+    "back": "A building returning 6 K instead of 9 K pulls 50 % more district water for the same cooling; Dubai's rules allow a low ΔT surcharge.",
+    "stars": 3
+  },
+  {
+    "id": "bill",
+    "kind": "formula",
+    "title": "Annual district cooling bill",
+    "tex": "\\begin{gathered}B=c_\\text{cap}\\,\\text{RT}\\\\+\\,c_\\text{cons}\\,E\\end{gathered}",
+    "legend": [
+      "RT = contracted capacity",
+      "E = metered RTh a year"
+    ],
+    "back": "Capacity pays for plant and network, due every year; consumption pays for the energy actually metered.",
+    "stars": 3
+  },
+  {
+    "id": "all-in-price",
+    "kind": "formula",
+    "title": "All-in price per RTh",
+    "tex": "p=\\dfrac{c_\\text{cap}}{\\text{EFLH}}+c_\\text{cons}",
+    "legend": [
+      "EFLH = RTh ÷ contracted RT"
+    ],
+    "back": "Few full-load hours make each RTh dear: at AED 750/RT·yr and 3500 h, capacity adds about 0.21 AED per RTh.",
+    "stars": 2
+  },
+  {
+    "id": "capacity-vs-consumption",
+    "kind": "compare",
+    "title": "Capacity vs consumption charge",
+    "svg": "<svg viewBox=\"0 0 300 150\" fill=\"none\" stroke=\"currentColor\" font-size=\"12\"><rect class=\"uf\" fill-opacity=\"0.15\" stroke=\"none\" x=\"10\" y=\"10\" width=\"135\" height=\"130\"/><rect fill=\"#E0B400\" fill-opacity=\"0.18\" stroke=\"none\" x=\"155\" y=\"10\" width=\"135\" height=\"130\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"20\" y=\"32\" font-weight=\"bold\">Capacity</text><text x=\"20\" y=\"62\">per contracted RT</text><text x=\"20\" y=\"86\">every year</text><text x=\"20\" y=\"110\">plant, network</text><text x=\"165\" y=\"32\" font-weight=\"bold\">Consumption</text><text x=\"165\" y=\"62\">per metered RTh</text><text x=\"165\" y=\"86\">only when used</text><text x=\"165\" y=\"110\">power, water</text></g></svg>",
+    "back": "Capacity books the seat, consumption pays the ride. Over-contracting wastes the capacity charge every year.",
+    "stars": 3
+  },
+  {
+    "id": "seat-ride",
+    "kind": "mnemonic",
+    "title": "Capacity books the seat",
+    "svg": "<svg viewBox=\"0 0 300 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" font-size=\"12\"><rect x=\"30\" y=\"40\" width=\"60\" height=\"50\" rx=\"6\" class=\"u\"/><path d=\"M30,90 V105 M90,90 V105\"/><path d=\"M130,65 H250\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M240,58 L252,65 L240,72\" stroke=\"#E0B400\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"28\" y=\"30\">seat = RT</text><text x=\"150\" y=\"50\">ride = RTh</text></g></svg>",
+    "back": "Capacity charge: the TR reserved for you, paid whether you use it or not. Consumption charge: the RTh you metered.",
+    "stars": 2
+  },
+  {
+    "id": "ets-commissioning",
+    "kind": "process",
+    "title": "Bringing an ETS online",
+    "svg": "<svg viewBox=\"0 0 300 130\" fill=\"none\" stroke=\"currentColor\" font-size=\"11\"><g stroke-width=\"1.5\"><circle cx=\"30\" cy=\"40\" r=\"14\" class=\"u\"/><circle cx=\"105\" cy=\"40\" r=\"14\" class=\"u\"/><circle cx=\"180\" cy=\"40\" r=\"14\" class=\"u\"/><circle cx=\"255\" cy=\"40\" r=\"14\" stroke=\"#E0B400\"/><path d=\"M44,40 H91 M119,40 H166 M194,40 H241\"/></g><g fill=\"currentColor\" stroke=\"none\"><text x=\"10\" y=\"80\">Flush</text><text x=\"10\" y=\"96\">and test</text><text x=\"85\" y=\"80\">Fill and</text><text x=\"85\" y=\"96\">vent</text><text x=\"160\" y=\"80\">Meter,</text><text x=\"160\" y=\"96\">tune valve</text><text x=\"235\" y=\"80\">Prove</text><text x=\"235\" y=\"96\">the ΔT</text></g></svg>",
+    "back": "Flush and test the building loop, fill and vent the primary, commission the meter, tune the valve, then trend the ΔT for a week.",
+    "stars": 2
+  }
+]
