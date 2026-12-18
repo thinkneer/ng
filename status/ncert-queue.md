@@ -125,6 +125,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority 0 (Kaleidoscope, Niyaz 17 Dec 2026: before everything else), then Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
+- 12 english-elective poem-05 Trees · 2026-12-18 04:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
