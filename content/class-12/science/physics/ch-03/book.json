@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "leph103",
+  "book": "Physics Part I (NCERT, Class 12), Chapter 3",
+  "pages": [
+    1,
+    26
+  ],
+  "start_at": "3.1 INTRODUCTION",
+  "end_before": "=SUMMARY",
+  "drop": [
+    "=Physics",
+    "=Electricity"
+  ],
+  "maths": true,
+  "sections": [
+    {
+      "at": "3.2 ELECTRIC CURRENT",
+      "notes": "Electric current and drift velocity"
+    },
+    {
+      "at": "3.4 OHM’S LAW",
+      "notes": "Ohm's law, resistance and resistivity"
+    },
+    {
+      "at": "3.8 TEMPERATURE DEPENDENCE OF",
+      "notes": "How resistivity changes with temperature"
+    },
+    {
+      "at": "3.9 ELECTRICAL ENERGY, POWER",
+      "notes": "Power and resistors in combination"
+    },
+    {
+      "at": "3.10 CELLS, EMF, INTERNAL",
+      "notes": "EMF, internal resistance and cells"
+    },
+    {
+      "at": "3.12 KIRCHHOFF’S RULES",
+      "notes": "Kirchhoff's rules"
+    },
+    {
+      "at": "3.13 WHEATSTONE BRIDGE",
+      "notes": "The Wheatstone bridge"
+    }
+  ],
+  "checked": "2026-12-18"
+}

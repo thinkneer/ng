@@ -172,7 +172,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
   if (recipe) {
     const [p0, p1] = recipe.pages || [1, N];
     // a line matches an anchor when it starts with it and the anchor ends a word ("II" is not "II Would…" … unless it is the whole line)
-    const at = (s, a) => { if (!a) return false; const t = normLine(s.t), n = normLine(a); return t === n || (n.length > 3 && t.startsWith(n)); };
+    const at = (s, a) => { if (!a) return false; const t = normLine(s.t); if (a[0] === '=') return t === normLine(a.slice(1)); const n = normLine(a); return t === n || (n.length > 3 && t.startsWith(n)); }; // "=Nuclei": the whole line, not a line that starts with it
     let on = !recipe.start_after && !recipe.start_at, done = false, skipping = null, nextSkip = 0;
     const play = !!recipe.play; // a play: speaker names and "ACT II" sit outside the text column, so anchors are tested on them too
     for (const pg of pages) {
@@ -472,7 +472,9 @@ export function pictureBoxes(blocks, imgs, pages) {
     // on the page the text starts, a picture above it (the writer's portrait beside the intro) stays;
     // the chapter header band at the top of the page (QR code, chapter-number art) does not
     let list = mergeBoxes((imgs.get(p) || []).filter((q) => seen.get(key(q)) < 3 && !texty(q, p)))
-      .filter((q) => (q.y1 > r.top - 40 || (p === first && q.y0 > 0.22 * H)) && q.y0 < r.bottom + 40).map((q) => ({ x0: q.x0, y0: q.y0, x1: q.x1, y1: q.y1, p }));
+      .filter((q) => (q.y1 > r.top - 40 || (p === first && q.y0 > 0.22 * H)) && q.y0 < r.bottom + 40)
+      // (the chapter's QR code: a small square on its first page)
+      .filter((q) => !(p === first && q.x1 - q.x0 < 95 && Math.abs((q.x1 - q.x0) / Math.max(1, q.y1 - q.y0) - 1) < 0.03)).map((q) => ({ x0: q.x0, y0: q.y0, x1: q.x1, y1: q.y1, p }));
     // pictures side by side ((a), (b), (c) of one figure) are one figure, with the labels set round them
     list = rowMerge(list);
     const segs = segsOf(p), body = bodySize(segs), mine = new Set(r.list.flatMap((b) => (b.src || []).filter(([n]) => n === p).map(([, g]) => g)));

@@ -650,11 +650,13 @@ async function findPictures(blocks, meta, segsOf) {
   const seen = new Map(); for (const list of imgs.values()) for (const q of list) seen.set(key(q), (seen.get(key(q)) || 0) + 1);
   const texty = (q, p) => (segsOf ? segsOf(p) : []).filter((g) => g.t.length > 15 && g.x0 >= q.x0 - 2 && g.x1 <= q.x1 + 2 && g.y >= q.y0 && g.y <= q.y1).length > 2;
   for (const [p, list] of imgs) imgs.set(p, mergeBoxes(list.filter((q) => seen.get(key(q)) < 3 && !texty(q, p))));
-  const out = new Map();
+  const out = new Map(), first = Math.min(...byPage.keys());
   for (const [p, r] of byPage) {
     const page = await doc.getPage(p); const { width: W } = page.getViewport({ scale: 1 });
     // only pictures between the chapter's first and last line on this page (not the exercises' pictures)
-    const list = (imgs.get(p) || []).filter((q) => q.y1 > r.top - 40 && q.y0 < r.bottom + 40).map((q) => ({ ...q, p }));
+    const list = (imgs.get(p) || []).filter((q) => q.y1 > r.top - 40 && q.y0 < r.bottom + 40)
+      .filter((q) => !(p === first && q.x1 - q.x0 < 95 && Math.abs((q.x1 - q.x0) / Math.max(1, q.y1 - q.y0) - 1) < 0.03)) // (the chapter's QR code: a small square on its first page)
+      .map((q) => ({ ...q, p }));
     // a figure drawn with lines (no picture inside): the empty band above its caption
     for (const f of r.list.filter((b) => b.k === 'fig')) {
       if (list.some((q) => q.y1 <= f.y && q.y1 > f.y - 60)) continue;
