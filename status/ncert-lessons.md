@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 95 (english-elective poem-01 A Lecture Upon the Shadow): Kaleidoscope's rationalised PDFs skip deleted texts: poetry starts at lekl111 (intro + poem 1), so poem-0N = lekl11N; lekl106–110 return an HTML page, not a PDF (check `head -c 5`).
+- A conceit poem is taught as an argument: one section per step of the proof (facts → first reading → rule → warning → conclusion), an ng-steps of the argument, and the conceit decoded in a fill (sun = love, shadow = secrecy …).
+- Give the poem's own science a number: shadow length h/tan(a) as an ng-numerical and a shadow-through-the-day ng-graph make "morning shadows wear away, these grow longer" visible.
+- Compare the textbook's text with a reliable old edition (Gutenberg Grierson): the book prints "were away" where editions read "weare away"; keep the book's line for exams and mention the other reading once.
+- Commons file names cannot be guessed (four tries failed): if the first portrait works, ship the plate alone and say so in the status file rather than spend the run hunting.
 - 17 Dec, run 94 (english-elective story-03 A Wedding in Brownsville): a twist-ending ghost story is taught twice: once forwards in the book's order, then a "read it backwards" figure (the route with a pin on every planted clue) that becomes the draw, a card and the la5 plan.
 - Keep the open ending open in every file: "strongly suggests", a three-readings fill, a Must-know trap; never state the death as fact.
 - In-copyright story: describe each extract in the case stem in our words; the great line is a ≤ 8-word key phrase with `full_line: false`.

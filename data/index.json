@@ -12684,11 +12684,71 @@
                       "number": 1,
                       "title": "A Lecture Upon the Shadow",
                       "unit": "C2",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "fulltext": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (6) · 2-mark (30–40 words), 3-mark (40–50 words) and 5-mark (120–150 words) answers (Section C, estimates)",
+                      "summary": "John Donne · two lovers stop at noon after a three-hour walk · morning shadows = disguises that hid young love from others · after noon, new shadows = lies between the lovers · love must grow or stay full; its first minute after noon is night · metaphysical conceit, wit, two mirrored stanzas",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 3,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 5,
+                        "figure": 1,
+                        "draw": 1,
+                        "numerical": 1,
+                        "explain": 3,
+                        "compare": 1,
+                        "mnemonic": 2,
+                        "graph": 1,
+                        "steps": 1
+                      },
+                      "words": 3432,
+                      "read_minutes": 12,
+                      "full_text": {
+                        "title": "A Lecture upon the Shadow",
+                        "author": "John Donne",
+                        "published": "1635 (in the second edition of Donne's Poems, headed \"Song\")",
+                        "relation": "The whole poem, 26 lines, as Grierson printed it in 1912. The textbook prints the same poem with modernised punctuation in places, \"falsely\" for \"falsly\" and \"were away\" for \"weare away\" (wear away) in line 22.",
+                        "source": "Project Gutenberg eBook #48688, The Poems of John Donne, Volume 1, edited by H.J.C. Grierson (1912)",
+                        "source_url": "https://www.gutenberg.org/ebooks/48688",
+                        "reason": "Donne died in 1631 and the poem was printed in 1635; the 1912 edition's editor died in 1960, more than 60 years ago, so the text is free in India, and it was published before 1931, so it is free in the US.",
+                        "form": "poem",
+                        "about": [
+                          "Donne wrote his love poems, the *Songs and Sonnets*, mostly as a young man in the 1590s and early 1600s, and passed them round in handwritten copies among friends. They were printed only after his death: this one first appeared in the 1635 edition of his *Poems*, simply headed \"Song\"; later editions gave it the title it has now.",
+                          "The poem is a short demonstration. At noon, after a three-hour walk, the speaker shows his beloved that the shadows of the morning were the disguises of young love, and warns that if love declines, new shadows will fall the other way. The portrait is Donne in later life, when he was Dean of St Paul's, from a miniature by Isaac Oliver.",
+                          "What to notice: the two stanzas mirror each other (thirteen lines each, the same rhyme pattern, a couplet that states a rule); the old spellings (*houres*, *Sunne*, *noone*); and how cool reasoning breaks once into feeling, with \"But oh\"."
+                        ],
+                        "plate": "art/donne-isaac-oliver.jpg",
+                        "ornaments": true,
+                        "images": [
+                          {
+                            "file": "art/donne-isaac-oliver.jpg",
+                            "title": "John Donne",
+                            "creator": "after Isaac Oliver",
+                            "date": "late 17th-century copy of a 1616 miniature",
+                            "licence": "public-domain",
+                            "source_url": "https://commons.wikimedia.org/wiki/File:John_Donne_by_Isaac_Oliver.jpg",
+                            "width": 1000,
+                            "height": 1194
+                          }
+                        ],
+                        "minutes": 1
+                      },
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "poem-02",
@@ -12895,10 +12955,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 4,
-                "mustknow": 4,
-                "formulas": 4,
-                "questions": 4,
+                "notes": 5,
+                "mustknow": 5,
+                "formulas": 5,
+                "questions": 5,
                 "chapters": 19
               },
               "exam_mode": null
