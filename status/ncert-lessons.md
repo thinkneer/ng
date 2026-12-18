@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 99 (english-elective poem-05 Trees): check *first printing*, not only the poet's death: Dickinson died in 1886 but this poem was first printed in the 1930s, so it is notes only; the Wikipedia list of her poems gives the first-publication year per poem.
+- A poem kept to short phrases is taught stanza by stanza with the book open: one key phrase per idea (tassels, psalteries, estates of cloud, hindered flags), extract cases described in our words, and a Must-know trap telling students to learn six phrases rather than half-remember lines.
+- A nature poem takes real numbers: cloud shade crossing the Sun (width ÷ wind speed) and Dolbear's cricket thermometer made "close observation" (the book's Q6) something to calculate.
+- Draw the hardest image as stages (bud in calyx → calyx slit → hindered flag); the first draft was too small and the pins hid the bud: enlarge the objects, crop the viewBox, put each pin 10–15 units off the part, screenshot again.
+- No good psaltery demonstration on a reputable channel turned up in four searches; one craft video (Nerdwriter on Dickinson) beat a weak instrument clip.
 - 18 Dec, run 98 (english-elective poem-04 Kubla Khan): a dream poem is taught by its landscape: one figure of the river's journey (fountain → meander → caverns → sunless sea, dome and ice above) carries the draw, a card, a mnemonic and the extract questions.
 - Put the poet's own prose note in fulltext.md when he wrote one (Coleridge's 1816 preface): the "person from Porlock" story is half of why the poem is taught; strip the editor's square-bracket insertions and footnote marks.
 - When the book's question numbers stanzas differently from the edition, say which line it means and why in one sentence, rather than guessing silently.
