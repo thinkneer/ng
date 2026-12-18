@@ -163,6 +163,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 106 (english-elective prose-05 The Argumentative Indian, Sen): an essay that piles up evidence works as one section per example plus a "claim → evidence" fill, which answers the Appreciation question directly.
+- Ethics debates (duty vs results) get honest, exactly-on-topic videos from CrashCourse Philosophy (#35 Kant, #36 Utilitarianism); naming the two ethics (deontology, consequentialism) gives students a sharper 5-marker.
+- A "chain of voices" timeline figure (nodes on one line, labels alternating above and below) carries a survey of examples across centuries; pins on the nodes clear the labels.
+- Case questions need the "answer must contain" tip and "Marks are lost for" in their top model_answer too, or content-check gives an INFO.
 - 18 Dec, run 105 (english-elective prose-04 Why the Novel Matters, Lawrence): an argument essay with no plot works as one section per move of the argument plus a rhetoric section; the Appreciation questions (catch phrases, devices) become one la5 and one fill.
 - Check first printing, not death year: Lawrence d. 1930 is free in India, but the essay first appeared in *Phoenix* (1936), so it is not free in the US: notes only.
 - A bodily image in a literary text (finger in the fire, fingernails) gives honest silent-health numericals (reflex time, nail growth) and a Class 10 Science video that truly fits.

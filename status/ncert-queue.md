@@ -24,7 +24,7 @@ _Niyaz, 17 Dec 2026 (decision card in the thread "Build I Sell My Dreams English
 - [x] prose-02 The Mark on the Wall (Virginia Woolf) · 18 Dec 2026 (full text from the 1921 text + Beresford plate + two Carrington woodcuts)
 - [x] prose-03 Film-making (Ingmar Bergman) · 18 Dec 2026 (notes only: Bergman d. 2007, Eco d. 2016)
 - [x] prose-04 Why the Novel Matters (D.H. Lawrence) · 18 Dec 2026 (notes only: first printed 1936, so not free in the US)
-- [ ] prose-05 The Argumentative Indian (Amartya Sen)
+- [x] prose-05 The Argumentative Indian (Amartya Sen) · 18 Dec 2026 (notes only: Sen is living)
 - [ ] drama-01 Chandalika (Rabindranath Tagore)
 
 ## Priority first: Class 12 question banks (Niyaz, 13 Dec 2026)
@@ -125,7 +125,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority 0 (Kaleidoscope, Niyaz 17 Dec 2026: before everything else), then Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
-- 12 english-elective prose-05 The Argumentative Indian · 18 Dec 2026 11:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -427,3 +426,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-18 08:32 UTC · Priority 0 · Class 12 english-elective prose-02 The Mark on the Wall (Woolf, lekl122 from ncert.nic.in) · all six files + fulltext.md (Gutenberg #29220, the 1921 text the book follows; Beresford 1902 plate; two Carrington 1917 woodcuts in text and notes), 14 sections in the essay's order, mark-map figure (5 pins) + draw, one-loop steps, 2 compares, Tube and snail numericals, 4 mnemonics, Hogarth discovery card, 2 silent health side notes, 27 questions (3 quoted extracts), 11 cards, 17 new dictionary entries + 1 great line (22 links), timeline +2 (1917, 1921) · videos 1 for all (TED-Ed) / 0 admin / X 0 · next: prose-03 Film-making (Bergman, lekl123)
 - 2026-12-18 09:38 UTC · Class 12 · english-elective prose-03 Film-making (Bergman + Eco interview) · new chapter, notes only: 17 sections, frames-and-darkness and Chartres figures with pins + draws, 3 numericals, 27 questions, 11 cards, 16 new dictionary entries + 1 great line, timeline +3 · videos 2 for all / 0 admin-only / 0 X cards · next: english-elective prose-04 Why the Novel Matters
 - 2026-12-18 10:55 UTC · Priority 0 · Class 12 english-elective prose-04 Why the Novel Matters (Lawrence, lekl124 from ncert.nic.in) · new chapter, notes only (first printed 1936): 12 sections, me-alive hand and whole-tree figures with pins + draws, 2 numericals, 27 questions, 11 cards, 18 new dictionary entries + 1 great line + 4 senses (27 links), timeline +2 · videos 1 for all / 0 admin / 0 X · next: Priority 0 prose-05 The Argumentative Indian
+- 2026-12-18 11:30 UTC · Priority 0 · Class 12 english-elective prose-05 The Argumentative Indian (Sen, lekl125 from Drive) · new chapter, notes only (Sen living): 14 sections, duty-vs-consequences balance and voices-across-time figures with pins + draws, 2 numericals (epic length, Trinity energy), 27 questions, 11 cards, 15 new dictionary entries + 1 great line + 2 senses (25 links), timeline +3 (1945, 1998, 2005) · videos 2 for all (CrashCourse Philosophy #35 Kant, #36 Utilitarianism) / 0 admin-only · X 0 · next: Priority 0 drama-01 Chandalika
