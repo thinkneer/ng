@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "leph202",
+  "book": "Physics Part II (NCERT, Class 12), Chapter 10",
+  "pages": [
+    1,
+    19
+  ],
+  "start_at": "10.1 INTRODUCTION",
+  "end_before": "=SUMMARY",
+  "drop": [
+    "=Physics",
+    "=Wave Optics"
+  ],
+  "maths": true,
+  "sections": [
+    {
+      "at": "10.2 HUYGENS PRINCIPLE",
+      "notes": "Wavefronts and Huygens' principle"
+    },
+    {
+      "at": "10.3 REFRACTION AND REFLECTION",
+      "notes": "Refraction and reflection by Huygens' construction"
+    },
+    {
+      "at": "10.4 COHERENT AND INCOHERENT",
+      "notes": "Coherent sources and interference"
+    },
+    {
+      "at": "10.5 INTERFERENCE OF LIGHT",
+      "notes": "Young's double-slit experiment"
+    },
+    {
+      "at": "10.6 DIFFRACTION",
+      "notes": "Diffraction at a single slit"
+    }
+  ],
+  "checked": "2026-12-18"
+}

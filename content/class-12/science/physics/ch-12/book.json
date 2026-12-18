@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "leph204",
+  "book": "Physics Part II (NCERT, Class 12), Chapter 12",
+  "pages": [
+    1,
+    16
+  ],
+  "start_at": "12.1 INTRODUCTION",
+  "end_before": "=SUMMARY",
+  "drop": [
+    "=Physics",
+    "=Atoms"
+  ],
+  "maths": true,
+  "sections": [
+    {
+      "at": "12.2 ALPHA-PAR",
+      "notes": "Alpha-particle scattering and the nuclear atom"
+    },
+    {
+      "at": "12.2.2 Electron orbits",
+      "notes": "Why Rutherford's model is not enough"
+    },
+    {
+      "at": "12.4 BOHR MODEL OF",
+      "notes": "Bohr's model of the hydrogen atom"
+    },
+    {
+      "at": "12.4.1 Energy levels",
+      "notes": "Energy levels and the hydrogen spectrum"
+    },
+    {
+      "at": "12.6 DE BROGLIE’S EXPLANATION",
+      "notes": "De Broglie's explanation of Bohr's condition"
+    }
+  ],
+  "checked": "2026-12-18"
+}

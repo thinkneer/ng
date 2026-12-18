@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "leph107",
+  "book": "Physics Part I (NCERT, Class 12), Chapter 7",
+  "pages": [
+    1,
+    24
+  ],
+  "start_at": "7.1 INTRODUCTION",
+  "end_before": "=SUMMARY",
+  "drop": [
+    "=Physics",
+    "=Alternating Current"
+  ],
+  "maths": true,
+  "sections": [
+    {
+      "at": "7.2 AC VOLTAGE APPLIED",
+      "notes": "AC voltage and rms values"
+    },
+    {
+      "at": "7.4 AC VOLTAGE APPLIED",
+      "notes": "Resistor, inductor and capacitor in AC"
+    },
+    {
+      "at": "7.6 AC VOLTAGE APPLIED",
+      "notes": "Series LCR circuit and phasors"
+    },
+    {
+      "at": "7.6.2 Resonance",
+      "notes": "Resonance"
+    },
+    {
+      "at": "7.7 POWER IN AC",
+      "notes": "Power in AC circuits and power factor"
+    },
+    {
+      "at": "7.8 TRANSFORMERS",
+      "notes": "The transformer"
+    }
+  ],
+  "checked": "2026-12-18"
+}

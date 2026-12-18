@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "leph206",
+  "book": "Physics Part II (NCERT, Class 12), Chapter 14",
+  "pages": [
+    1,
+    21
+  ],
+  "start_at": "14.1 INTRODUCTION",
+  "end_before": "=SUMMARY",
+  "drop": [
+    "=Physics",
+    "=Simple Circuits"
+  ],
+  "maths": true,
+  "sections": [
+    {
+      "at": "14.2 CLASSIFICATION OF METALS,",
+      "notes": "Energy bands: conductors, insulators and semiconductors"
+    },
+    {
+      "at": "14.3 INTRINSIC SEMICONDUCTOR",
+      "notes": "Intrinsic semiconductors: electrons and holes"
+    },
+    {
+      "at": "14.4 EXTRINSIC SEMICONDUCTOR",
+      "notes": "Extrinsic semiconductors: n-type and p-type"
+    },
+    {
+      "at": "14.5 p-n JUNCTION",
+      "notes": "The p-n junction"
+    },
+    {
+      "at": "14.6 SEMICONDUCTOR DIODE",
+      "notes": "The junction diode: forward and reverse bias"
+    },
+    {
+      "at": "14.7 APPLICATION OF JUNCTION",
+      "notes": "The diode as a rectifier"
+    }
+  ],
+  "checked": "2026-12-18"
+}
