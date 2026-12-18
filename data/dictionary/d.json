@@ -3,6 +3,50 @@
  "letter": "d",
  "entries": [
   {
+   "id": "dangling-modifier",
+   "word": "dangling modifier",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "DANG-gling MOD-ih-fy-er",
+   "short": "an opening phrase with no proper subject to describe",
+   "senses": [
+    {
+     "meaning": "An opening phrase that does not describe the subject that follows it, so it seems to describe the wrong thing.",
+     "example": "'Walking to school, the rain started' has a dangling modifier.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "misplaced-modifier",
+    "modify"
+   ]
+  },
+  {
+   "id": "dash",
+   "word": "dash",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "DASH",
+   "short": "the mark — for a sharp break or an aside",
+   "senses": [
+    {
+     "meaning": "A punctuation mark (—) for a sudden break, a turn or an aside; a pair of dashes works like a louder pair of commas.",
+     "example": "'She opened the box and found — nothing.'",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "hyphen",
+    "punctuation"
+   ]
+  },
+  {
    "id": "dawdle",
    "word": "dawdle",
    "kind": "word",
@@ -142,6 +186,34 @@
    "related": [
     "inference",
     "modal-auxiliary"
+   ]
+  },
+  {
+   "id": "defining-relative-clause",
+   "word": "defining relative clause",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "dih-FY-ning REL-uh-tiv KLAWZ",
+   "short": "a relative clause that says which one, with no commas",
+   "senses": [
+    {
+     "meaning": "A relative clause that identifies which person or thing is meant; it takes no commas and may begin with that.",
+     "example": "'Students who finish early may leave' has a defining relative clause.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "synonyms": [
+    "restrictive clause"
+   ],
+   "opposites": [
+    "non-defining relative clause"
+   ],
+   "related": [
+    "non-defining-relative-clause",
+    "relative-clause"
    ]
   },
   {
@@ -737,6 +809,28 @@
    ]
   },
   {
+   "id": "direct-object",
+   "word": "direct object",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "dy-REKT OB-jikt",
+   "short": "the thing the action of the verb reaches",
+   "senses": [
+    {
+     "meaning": "The noun or pronoun that receives the action of a transitive verb: 'a poem' in 'She wrote a poem'.",
+     "example": "In 'He kicked the ball', 'the ball' is the direct object.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "indirect-object",
+    "transitive-verb"
+   ]
+  },
+  {
    "id": "direct-speech",
    "word": "direct speech",
    "kind": "grammar",
@@ -750,6 +844,14 @@
      "subject": "english-core",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "A speaker's exact words inside quotation marks, after or before a reporting verb.",
+     "example": "She said, \"I am tired.\"",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
      ]
     }
    ],
