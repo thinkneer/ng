@@ -16,6 +16,22 @@ export async function readPages(lib, doc, onProgress) {
   return pages;
 }
 
+// Fake-bold and outlined titles are printed several times, each copy nudged a fraction of a point
+// (Kaleidoscope: "I S" ×4 + "I Sell my Dreams" + "ell my Dreams" ×4; "Stop and Think" ×5).
+// Keep one copy: drop a piece whose text lies inside a longer (or earlier equal) piece of the same size
+// printed over the same spot. Words that merely repeat on a line sit elsewhere and stay.
+function dropOverprint(its) {
+  for (let i = 0; i < its.length; i++) {
+    const a = its[i], sa = a.s.trim();
+    if (!sa) continue;
+    const tol = Math.max(1, 0.1 * a.size);
+    a.gone = its.some((b, j) => j !== i && !b.gone && b.s.trim() && Math.abs(b.size - a.size) <= 0.05 * a.size &&
+      Math.abs(b.y - a.y) <= tol && b.x - tol <= a.x && a.x + a.w <= b.x + b.w + tol &&
+      b.s.includes(sa) && (b.s.trim().length > sa.length || j < i));
+  }
+  for (let i = its.length - 1; i >= 0; i--) if (its[i].gone) its.splice(i, 1);
+}
+
 // Text items → line segments (a line split where a wide gap shows a second column), in reading order.
 function segments(items, vp, Util) {
   const its = [];
@@ -27,6 +43,7 @@ function segments(items, vp, Util) {
     if (t[4] < -2 || t[4] > vp.width + 2 || t[5] < 0 || t[5] > vp.height + 2) continue; // printer's marks outside the page
     its.push({ s: it.str, x: t[4], y: t[5], w: (it.width || 0) * vp.scale, size });
   }
+  dropOverprint(its);
   its.sort((a, b) => a.y - b.y || a.x - b.x);
   const lines = [];
   for (const it of its) {
