@@ -58,7 +58,8 @@
      "example": "x² + 9x + 20 factorises as (x + 4)(x + 5).",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -702,6 +703,29 @@
       "languages"
      ]
     }
+   ]
+  },
+  {
+   "id": "first-derivative-test",
+   "word": "first derivative test",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FURST di-RIV-uh-tiv TEST",
+   "short": "read the sign change of f′ around a critical point",
+   "senses": [
+    {
+     "meaning": "At a critical point c: f′ changing from + to − means a local maximum, from − to + a local minimum, and no change of sign means neither.",
+     "example": "For x² − 4x, f′ goes from − to + at x = 2: a local minimum.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "critical-point",
+    "local-maximum",
+    "second-derivative"
    ]
   },
   {

@@ -445,6 +445,50 @@
    ]
   },
   {
+   "id": "marginal-cost",
+   "word": "marginal cost",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MAR-jin-ul KOST",
+   "short": "the extra cost of making one more unit: dC/dx",
+   "senses": [
+    {
+     "meaning": "The rate of change of total cost C with the number of units x, dC/dx; roughly the cost of making one more unit.",
+     "example": "If C(x) = 0.5x² + 20x, the marginal cost at x = 10 is 10 + 20 = 30 rupees.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "marginal-revenue",
+    "rate-of-change"
+   ]
+  },
+  {
+   "id": "marginal-revenue",
+   "word": "marginal revenue",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MAR-jin-ul REV-uh-nyoo",
+   "short": "the extra income from selling one more unit: dR/dx",
+   "senses": [
+    {
+     "meaning": "The rate of change of total revenue R with the number of units sold x, dR/dx.",
+     "example": "If R(x) = 50x − x², the marginal revenue at x = 10 is 50 − 20 = 30.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "marginal-cost",
+    "rate-of-change"
+   ]
+  },
+  {
    "id": "marginalised",
    "word": "marginalised",
    "kind": "word",

@@ -99,7 +99,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [x] chemistry ch-09 + ch-10 (quick checks now 8/8 and 11/11; videos 3 and 3 + 1 admin; dictionary links 20 and 26)
 - [x] maths ch-01 + ch-02 (quick checks now 4/4 and 6/6; videos 2 + 1 admin and 3; dictionary links 22 and 16)
 - [x] maths ch-03 + ch-04 (quick checks now 4/4 and 5/5; videos 3 and 4; dictionary links 17 and 17)
-- [ ] maths ch-05 + ch-06
+- [x] maths ch-05 + ch-06 (quick checks now 7/7 and 5/5; videos 3 and 3; dictionary links 18 and 21)
 - [ ] maths ch-07 + ch-08
 - [ ] maths ch-09 + ch-10
 - [ ] maths ch-11 + ch-12
@@ -125,7 +125,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority 0 (Kaleidoscope, Niyaz 17 Dec 2026: before everything else), then Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
-- Class 12 maths ch-05 + ch-06 (Priority 2) · 2026-12-18 15:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -431,3 +430,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-18 12:31 UTC · Priority 0 · Class 12 english-elective drama-01 Chandalika (Tagore, tr. Sykes; lekl131 from ncert.nic.in) · new chapter, notes only: 14 sections, Prakriti's-arc and magic-mirror figures with pins + draws, 2 numericals (sweat in the noon sun, the waxing moon), 27 questions, 11 cards, 10 new dictionary entries incl. 1 great line, 20 links, timeline +2 · videos 0 / admin 0 / X 0 (no credible clips or posts) · Priority 0 (Kaleidoscope) finished · next: Priority 2, maths ch-01 + ch-02
 - 2026-12-18 13:27 UTC · Class 12 · Priority 2: maths ch-01 + ch-02 latest rules · 2 You need from earlier boxes, 5 quick checks (ch-01: which-property-fails fill, one-one/onto fill; ch-02: why-restrict explain, cos⁻¹ of a negative, domain end point), R/S/T compare → 3-column fill (phone width), 38 dictionary links (24 new maths entries + Class 12 on 10 reused senses) · videos 5 for all (Khan Academy: relations, onto/one-one, arcsin, arcsin/arccos graphs, arccos) / 1 admin-only (MIT OCW equivalence relations) / 0 X cards (none credible) · timeline already 2 + 1 · next: maths ch-03 + ch-04
 - 2026-12-18 14:55 UTC · Class 12 · Priority 2: maths ch-03 + ch-04 latest rules · 2 You need from earlier boxes, 4 quick checks (ch-03: name-the-matrix fill, symmetric/skew split fill; ch-04: |adj A| numerical, 2×2 matrix-method numerical), ch-04 AB=I worked example restacked row by row (phone width), one-word recall front fixed, 34 dictionary links (20 new maths entries + scalar maths sense + Class 12 on 6 reused senses) · videos 7 for all (Khan Academy: intro to matrices, matrix product, transpose, 3×3 determinant, minors and cofactors, adjugate, matrix equation) / 0 admin-only / 0 X cards (none credible) · timeline already 2 + 1 · next: maths ch-05 + ch-06
+- 2026-12-18 15:27 UTC · Class 12 · Priority 2: maths ch-05 + ch-06 latest rules · 2 You need from earlier boxes, 9 quick checks (ch-05: continuous/differentiable fill, chain-rule, implicit, xˣ and parametric numericals, clear-the-fraction explain; ch-06: increasing fill, local-max and absolute-max numericals), 2 graph y labels and 1 card back fixed for phone, 39 dictionary links (19 new maths entries + 5 Class 12 senses + Class 12 on 7 reused senses) · videos 6 for all (Khan Academy: differentiability graphical, chain rule, implicit differentiation, falling ladder, second derivative test, box volume) / 0 admin-only / 0 X cards (none credible) · timeline already had events · next: maths ch-07 + ch-08

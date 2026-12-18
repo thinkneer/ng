@@ -1,10 +1,17 @@
 # Ch 6 · Application of Derivatives
 
-In the last chapter you learnt how to find a derivative. This chapter is about what a derivative is *for*. It answers three practical questions: how fast is something changing right now, where is a function going up or down, and where does it reach its highest or lowest value. The third question drives the 5-mark word problems and most case studies, so that is where the marks are.
+In the last chapter you learnt how to find a derivative. This chapter is about what a [[derivative]] is *for*. It answers three practical questions: how fast is something changing right now, where is a function going up or down, and where does it reach its highest or lowest value. The third question drives the 5-mark word problems and most case studies, so that is where the marks are.
+
+:::tip You need from earlier
+- **Differentiation rules**, the chain rule and the second derivative (Class 12 Ch 5).
+- **Slope of a line** and what its sign means (Class 11, Straight Lines).
+- **Areas and volumes** of the cylinder, cone and sphere (Class 10, Surface Areas and Volumes).
+- **Intervals** on the number line, open and closed (Class 11, Sets).
+:::
 
 ## Rate of change
 
-$\dfrac{dy}{dx}$ measures how fast $y$ changes per unit change in $x$. In most problems the quantities change with *time*, and the link between them is the chain rule. If the area of a circle depends on its radius, and the radius is growing with time, then $\dfrac{dA}{dt}=\dfrac{dA}{dr}\cdot\dfrac{dr}{dt}$.
+$\dfrac{dy}{dx}$ is the [[rate of change|rate-of-change]] of $y$: how fast $y$ changes per unit change in $x$. In most problems the quantities change with *time*, and the link between them is the [[chain rule|chain-rule]]. If the area of a circle depends on its radius, and the radius is growing with time, then $\dfrac{dA}{dt}=\dfrac{dA}{dr}\cdot\dfrac{dr}{dt}$.
 
 The method never changes: write the relation between the quantities, differentiate both sides with respect to $t$, and only then put in the numbers for the instant asked.
 
@@ -26,7 +33,15 @@ The height is decreasing at $\boxed{\dfrac83\text{ cm/s}}$ [½]
 If you put $x=4$ into $x^2+y^2=25$ before differentiating, everything becomes a constant and the derivative is zero. Numbers for the instant go in *after* the differentiation step.
 :::
 
-A negative rate means the quantity is decreasing; say so in words in the last line. In economics questions, **marginal cost** is $\dfrac{dC}{dx}$ and **marginal revenue** is $\dfrac{dR}{dx}$: for $R(x)=3x^2+36x+5$, the marginal revenue at $x=15$ is $6(15)+36=126$.
+A negative rate means the quantity is decreasing; say so in words in the last line. In economics questions, **[[marginal cost]]** is $\dfrac{dC}{dx}$ and **[[marginal revenue]]** is $\dfrac{dR}{dx}$: for $R(x)=3x^2+36x+5$, the marginal revenue at $x=15$ is $6(15)+36=126$.
+
+```ng-video
+id: video-falling-ladder
+title: Related rates: the falling ladder
+youtube: https://www.youtube.com/watch?v=kBVDSu7v8os
+channel: Khan Academy
+note: Pause before the differentiation step and write the relation yourself. Then redo the 5 m ladder above on paper with the foot at 3 m from the wall.
+```
 
 ```ng-numerical
 id: num-area-rate
@@ -54,14 +69,14 @@ prompt: Water leaks from a tank at 5 cm³/s. What is dV/dt?
 
 ## Increasing and decreasing functions
 
-A function is increasing on an interval if its graph climbs as you move right, and decreasing if it falls. The derivative is the slope, so the sign of $f'(x)$ tells you which.
+A function is [[increasing|increasing-function]] on an [[interval]] if its graph climbs as you move right, and [[decreasing|decreasing-function]] if it falls. The derivative is the slope, so the sign of $f'(x)$ tells you which.
 
 :::formula Test for increasing / decreasing
 $f'(x)>0$ on an interval $\Rightarrow$ $f$ is strictly increasing there<br>
 $f'(x)<0$ on an interval $\Rightarrow$ $f$ is strictly decreasing there
 :::
 
-To find the intervals: differentiate, factorise, find where $f'(x)=0$, and check the sign of $f'$ in each gap between those points.
+To find the intervals: differentiate, [[factorise]], find where $f'(x)=0$, and check the sign of $f'$ in each gap between those points on a [[number line|number-line]].
 
 :::skeleton Worked example: intervals of increase and decrease (3 marks)
 *Find the intervals in which $f(x)=2x^3-3x^2-36x+7$ is increasing or decreasing.*
@@ -96,7 +111,7 @@ Sometimes you are asked to *show* that a function is increasing everywhere. Then
 id: graph-cubic-and-slope
 title: A curve and its derivative
 x: x | -3 | 3
-y: y | -12 | 12
+y: f and f′ | -12 | 12
 curve: f(x) = x³ − 3ax | x^3 - 3*a*x
 curve: f′(x) = 3x² − 3a | 3*x^2 - 3*a
 slider: a | $a$ | 0 | 4 | 0.5 | 1
@@ -121,11 +136,21 @@ svg: ref: notes#ch06-sign-line
 time: 2
 ```
 
+```ng-fill
+id: fill-where-increasing
+title: Where is it increasing?
+cols: $f(x)$ | $f'(x)$ | Increasing for
+row: $x^2$ | $2x$ | [[$x\ge0$]]
+row: $e^x$ | $e^x$ | [[every real $x$]]
+row: $x^3-12x$ | $3x^2-12$ | [[$x\le-2$ or $x\ge2$]]
+row: $5-3x$ | $-3$ | [[nowhere: it always decreases]]
+```
+
 **In one breath:** Factorise $f'(x)$, mark its zeros on a number line, read the sign in each interval: plus means increasing, minus means decreasing.
 
 ## Local maxima and minima
 
-A local maximum is a point higher than its neighbours; a local minimum is lower than its neighbours. Such points can only occur at **critical points**, where $f'(c)=0$ or $f$ is not differentiable. But not every critical point is a maximum or minimum, so you need a test.
+A [[local maximum]] is a point higher than its neighbours; a [[local minimum]] is lower than its neighbours. Such points can only occur at **[[critical points|critical-point]]**, where $f'(c)=0$ or $f$ is not differentiable. But not every critical point is a maximum or minimum, so you need a test.
 
 :::formula Second derivative test
 If $f'(c)=0$ and $f''(c)<0$: local maximum at $c$<br>
@@ -133,7 +158,7 @@ If $f'(c)=0$ and $f''(c)>0$: local minimum at $c$<br>
 If $f''(c)=0$: the test fails; use the first derivative test
 :::
 
-The **first derivative test** looks at the sign of $f'$ on either side of $c$: plus to minus means a maximum, minus to plus means a minimum, and no change of sign means neither (a point of inflection, as $x^3$ has at 0).
+The **[[first derivative test]]** looks at the sign of $f'$ on either side of $c$: plus to minus means a maximum, minus to plus means a minimum, and no change of sign means neither (a [[point of inflection]], as $x^3$ has at 0).
 
 :::skeleton Worked example: local maximum and minimum values (3 marks)
 *Find the local maximum and local minimum values of $f(x)=x^3-6x^2+9x+15$.*
@@ -158,6 +183,27 @@ meaning: If $f''(c)=0$ the test fails: go back to the sign change of $f'$.
 prompt: f′(c) = 0 and f″(c) < 0. Maximum or minimum?
 ```
 
+```ng-video
+id: video-second-derivative-test
+title: The second derivative test
+youtube: https://www.youtube.com/watch?v=-cW5hCsc9Yc
+channel: Khan Academy
+note: Watch how concave down at a critical point means a maximum. Then test $f(x)=x^3-3x$ at $x=\pm1$ on paper and write the local maximum and minimum values.
+```
+
+```ng-numerical
+id: num-local-max-value
+title: Local maximum value with fresh numbers
+question: $f(x)=x^3-{{3*a^2:0}}x+{{c}}$. Find the local maximum value of $f$.
+var: a | 1 | 4 | 1
+var: c | 1 | 10 | 1
+answer: 2*a^3+c
+dp: 0
+step: $f'(x)=3x^2-{{3*a^2:0}}=3(x-{{a}})(x+{{a}})=0\Rightarrow x=\pm{{a}}$
+step: $f''(x)=6x$; $f''(-{{a}})=-{{6*a:0}}<0$, so the maximum is at $x=-{{a}}$.
+step: $f(-{{a}})=-{{a^3:0}}+{{3*a^3:0}}+{{c}}=$ **{{2*a^3+c:0}}**
+```
+
 ```ng-compare
 id: local-vs-absolute
 title: Local vs absolute extreme values
@@ -171,7 +217,7 @@ row: How many | can be several | one greatest value, one least value
 
 ## Absolute maximum and minimum on a closed interval
 
-On a closed interval $[a,b]$ a continuous function must reach a greatest and a least value. These can sit at a critical point inside the interval or at an end point, so compare the function's values at all of them. No second-derivative test is needed here; the table of values is the proof.
+On a [[closed interval]] $[a,b]$ a continuous function must reach a greatest and a least value. These can sit at a critical point inside the interval or at an end point, so compare the function's values at all of them. No second-derivative test is needed here; the table of values is the proof.
 
 :::skeleton Worked example: absolute extremes (3 marks)
 *Find the absolute maximum and minimum values of $f(x)=2x^3-15x^2+36x+1$ on $[1,5]$.*
@@ -187,11 +233,25 @@ Absolute maximum $\boxed{56}$ at $x=5$; absolute minimum $\boxed{24}$ at $x=1$ [
 The largest value here is at an end point, not at a critical point. Leaving out $f(a)$ and $f(b)$ is the most common way to lose this question.
 :::
 
+```ng-numerical
+id: num-absolute-max
+title: Absolute maximum: check the end point
+question: $f(x)=2x^3-3x^2-12x+{{c}}$ on $[-2,{{b}}]$. Find the absolute maximum value.
+var: b | 3 | 4 | 0.5
+var: c | 1 | 10 | 1
+let: fb = 2*b^3-3*b^2-12*b+c
+answer: max(c+7, fb)
+dp: 2
+step: $f'(x)=6(x+1)(x-2)=0\Rightarrow x=-1,\ 2$
+step: $f(-2)={{c-4:0}}$, $f(-1)={{c+7:0}}$, $f(2)={{c-20:0}}$, $f({{b}})={{fb:2}}$
+step: Largest of these: **{{max(c+7, fb):2}}**
+```
+
 **In one breath:** Evaluate $f$ at the critical points inside the interval and at both ends; the biggest number is the absolute maximum, the smallest is the absolute minimum.
 
 ## Optimisation word problems
 
-These are the 5-markers: the largest box, the cheapest tank, the cone of greatest volume. Every one of them is marked on the same five things.
+These [[optimisation]] problems are the 5-markers: the largest box, the cheapest tank, the [[cone]] of greatest [[volume]]. Every one of them is marked on the same five things.
 
 1. A figure with the variables named.
 2. The quantity to be optimised, written as a function of **one** variable (use the given condition to remove the other).
@@ -232,7 +292,7 @@ $\dfrac{d^2V}{dx^2}=-2(18-6x)-6(18-2x)=24x-144=-72<0$ at $x=3$, so $V$ is maximu
 Cut off squares of side $\boxed{3\text{ cm}}$; maximum volume $=3\times12^2=\boxed{432\text{ cm}^3}$ [½]
 :::
 
-Often the figure involves two variables tied by a fixed quantity. Use that tie first.
+Often the figure involves two variables tied by a fixed quantity, such as a [[cylinder]] inside a [[sphere]] of fixed radius. Use that tie first.
 
 :::skeleton Worked example: cylinder inside a sphere (5 marks)
 *Show that the height of the cylinder of maximum volume that can be inscribed in a sphere of radius $R$ is $\dfrac{2R}{\sqrt3}$. Find the maximum volume.*
@@ -260,6 +320,14 @@ step: Write the quantity to be maximised or minimised.
 step: Use the given condition to remove one variable, so the quantity depends on one variable only.
 step: Differentiate and put the derivative equal to zero.
 step: Confirm with the second derivative (sign only), then answer what was asked, with units.
+```
+
+```ng-video
+id: video-box-volume
+title: Optimisation: the open box
+youtube: https://www.youtube.com/watch?v=MC0tq6fNRwU
+channel: Khan Academy
+note: Watch how one cut length $x$ controls the whole box. Then, on paper, redo it for a $24$ cm square sheet with all five marked steps and check you get $1024\text{ cm}^3$.
 ```
 
 ```ng-numerical

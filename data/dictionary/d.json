@@ -237,6 +237,28 @@
    ]
   },
   {
+   "id": "decreasing-function",
+   "word": "decreasing function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dee-KREES-ing FUNK-shun",
+   "short": "a function whose value falls as x rises",
+   "senses": [
+    {
+     "meaning": "f is strictly decreasing on an interval if x₁ < x₂ gives f(x₁) > f(x₂) there; f′(x) < 0 on the interval guarantees it.",
+     "example": "f(x) = 7 − 2x is decreasing everywhere: f′(x) = −2.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "increasing-function",
+    "critical-point"
+   ]
+  },
+  {
    "id": "decree",
    "word": "decree",
    "kind": "word",
@@ -669,6 +691,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The limit of [f(x + h) − f(x)] / h as h → 0: the slope of the tangent and the rate of change of f.",
+     "example": "The derivative of x³ is 3x²; at x = 2 the slope is 12.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
@@ -929,6 +959,29 @@
     "dielectric-constant",
     "polarisation",
     "capacitor"
+   ]
+  },
+  {
+   "id": "differentiability",
+   "word": "differentiability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dif-uh-ren-shee-uh-BIL-uh-tee",
+   "short": "having one clear slope (a derivative) at a point",
+   "senses": [
+    {
+     "meaning": "A function is differentiable at a point when its left-hand and right-hand derivatives there are equal and finite: the graph has one clear slope, with no corner, jump or vertical tangent.",
+     "example": "y = |x| is continuous at 0 but fails differentiability there: the slope jumps from −1 to +1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Differentiable implies continuous; continuous does not imply differentiable.",
+   "related": [
+    "continuity",
+    "derivative"
    ]
   },
   {

@@ -479,6 +479,28 @@
    ]
   },
   {
+   "id": "second-derivative",
+   "word": "second derivative",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-und di-RIV-uh-tiv",
+   "short": "the derivative of the derivative: d²y/dx²",
+   "senses": [
+    {
+     "meaning": "The derivative of dy/dx, written d²y/dx² or y₂; it tells how fast the slope itself changes, and its sign shows whether a curve bends up or down.",
+     "example": "For y = x³, y₁ = 3x² and the second derivative y₂ = 6x.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "derivative",
+    "local-maximum"
+   ]
+  },
+  {
    "id": "secondary-wavelet",
    "word": "secondary wavelet",
    "kind": "term",
@@ -4534,7 +4556,8 @@
      "example": "y = 3x − 2 has slope 3: each step of 1 across goes 3 up.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     },
     {
@@ -5009,7 +5032,8 @@
      "example": "A ball of radius 3 cm has a surface of 36π cm².",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

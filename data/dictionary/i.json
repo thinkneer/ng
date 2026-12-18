@@ -615,6 +615,28 @@
    ]
   },
   {
+   "id": "implicit-function",
+   "word": "implicit function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "im-PLIS-it FUNK-shun",
+   "short": "y tied to x by an equation, not written as y = …",
+   "senses": [
+    {
+     "meaning": "A relation in which y is not written alone as y = f(x) but is tied to x by an equation; you differentiate every term with respect to x and attach dy/dx to each y term.",
+     "example": "x² + y² = 25 gives y as an implicit function of x; its slope is −x/y.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "chain-rule",
+    "derivative"
+   ]
+  },
+  {
    "id": "implies",
    "word": "implies",
    "kind": "term",
@@ -1105,6 +1127,28 @@
    ],
    "related": [
     "system-of-linear-equations"
+   ]
+  },
+  {
+   "id": "increasing-function",
+   "word": "increasing function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-KREES-ing FUNK-shun",
+   "short": "a function whose value rises as x rises",
+   "senses": [
+    {
+     "meaning": "f is strictly increasing on an interval if x₁ < x₂ gives f(x₁) < f(x₂) there; f′(x) > 0 on the interval guarantees it.",
+     "example": "eˣ is increasing on every interval: its derivative eˣ is always positive.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "decreasing-function",
+    "critical-point"
    ]
   },
   {

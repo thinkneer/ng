@@ -280,6 +280,27 @@
    ]
   },
   {
+   "id": "parameter",
+   "word": "parameter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "puh-RAM-i-ter",
+   "short": "a third variable through which x and y are both given",
+   "senses": [
+    {
+     "meaning": "A variable, such as t or θ, in terms of which both x and y are written; then dy/dx = (dy/dt) ÷ (dx/dt).",
+     "example": "x = 2t², y = 4t is a parabola given through the parameter t; its slope is 1/t.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "derivative"
+   ]
+  },
+  {
    "id": "parenthetical",
    "word": "parenthetical",
    "kind": "grammar",
@@ -1277,6 +1298,28 @@
     }
    ],
    "tip": "Same root as plumber and Pb, the symbol for lead: Latin plumbum."
+  },
+  {
+   "id": "point-of-inflection",
+   "word": "point of inflection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "POINT uv in-FLEK-shun",
+   "short": "a point where a curve changes the way it bends",
+   "senses": [
+    {
+     "meaning": "A point where the curve changes from bending up to bending down or back; if f′ = 0 there and does not change sign, it is neither a maximum nor a minimum.",
+     "example": "y = x³ has a point of inflection at the origin.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "critical-point",
+    "second-derivative"
+   ]
   },
   {
    "id": "polarisation",

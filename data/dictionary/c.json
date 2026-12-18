@@ -1126,6 +1126,29 @@
    ]
   },
   {
+   "id": "chain-rule",
+   "word": "chain rule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "CHAYN rool",
+   "short": "derivative of f(g(x)) = derivative of the outside × derivative of the inside",
+   "senses": [
+    {
+     "meaning": "The rule for differentiating a composite function: dy/dx = (dy/du)·(du/dx). Differentiate the outer function with the inside unchanged, then multiply by the derivative of the inside.",
+     "example": "d/dx of (3x + 1)⁴ is 4(3x + 1)³ × 3 = 12(3x + 1)³.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Forgetting to multiply by the derivative of the inside is the commonest slip.",
+   "related": [
+    "composite-function",
+    "derivative"
+   ]
+  },
+  {
    "id": "chameleon",
    "word": "chameleon",
    "kind": "word",
@@ -1513,6 +1536,27 @@
    "related": [
     "blend",
     "acronym"
+   ]
+  },
+  {
+   "id": "closed-interval",
+   "word": "closed interval",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLOHZD IN-ter-vul",
+   "short": "all numbers from a to b, both ends included: [a, b]",
+   "senses": [
+    {
+     "meaning": "The set of all real x with a ≤ x ≤ b, written [a, b]; a continuous function on a closed interval always has an absolute maximum and minimum.",
+     "example": "[1, 5] includes 1 and 5; (1, 5) leaves both out.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "interval"
    ]
   },
   {
@@ -1993,6 +2037,28 @@
    ],
    "related": [
     "vector"
+   ]
+  },
+  {
+   "id": "composite-function",
+   "word": "composite function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kom-PO-zit FUNK-shun",
+   "short": "a function applied to the output of another: f(g(x))",
+   "senses": [
+    {
+     "meaning": "A function made by feeding the output of one function into another, written f(g(x)) or (f∘g)(x); it is differentiated by the chain rule.",
+     "example": "sin(x²) is a composite function: square first, then take the sine.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "chain-rule",
+    "function"
    ]
   },
   {
@@ -2920,6 +2986,30 @@
    ]
   },
   {
+   "id": "critical-point",
+   "word": "critical point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KRIT-i-kul POINT",
+   "short": "a point where f′(x) = 0 or f′ does not exist",
+   "senses": [
+    {
+     "meaning": "A point c in the domain where f′(c) = 0 or f is not differentiable; local maxima and minima can only occur there.",
+     "example": "f(x) = x² − 6x has one critical point, x = 3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "A critical point need not be a maximum or minimum: x³ at 0 is neither.",
+   "related": [
+    "local-maximum",
+    "local-minimum",
+    "point-of-inflection"
+   ]
+  },
+  {
    "id": "crofter",
    "word": "crofter",
    "kind": "word",
@@ -3300,6 +3390,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A straight segment joining two points of a curve; its slope tends to the slope of the tangent as the points come together.",
+     "example": "The chord of y = x² from x = 1 to x = 1.1 has slope 2.1.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],
@@ -4520,7 +4618,8 @@
      "example": "An ice-cream cone of radius 2 cm and height 9 cm holds 12π cm³.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -4883,6 +4982,14 @@
      "subject": "social-science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A function is continuous at x = a when the left-hand limit, the right-hand limit and f(a) are all equal: its graph has no break there.",
+     "example": "f(x) = x² is continuous everywhere; 1/x has no continuity at x = 0.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ]
@@ -5821,7 +5928,8 @@
      "example": "A can of radius 3 cm and height 10 cm is a cylinder of volume about 283 cm³.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

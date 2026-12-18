@@ -332,6 +332,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The value f(x) gets closer and closer to as x approaches a number a, from the left (left-hand limit) or the right (right-hand limit).",
+     "example": "As x → 0, (sin x)/x approaches the limit 1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "related": [
@@ -588,6 +596,51 @@
    ]
   },
   {
+   "id": "local-maximum",
+   "word": "local maximum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOH-kul MAK-si-mum",
+   "short": "a point higher than all points near it",
+   "senses": [
+    {
+     "meaning": "f has a local maximum at c if f(c) ≥ f(x) for every x close to c; there f′ changes sign from + to −, or f′(c) = 0 with f″(c) < 0.",
+     "example": "x³ − 3x has a local maximum value 2 at x = −1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "local-minimum",
+    "critical-point",
+    "second-derivative"
+   ]
+  },
+  {
+   "id": "local-minimum",
+   "word": "local minimum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOH-kul MIN-i-mum",
+   "short": "a point lower than all points near it",
+   "senses": [
+    {
+     "meaning": "f has a local minimum at c if f(c) ≤ f(x) for every x close to c; there f′ changes sign from − to +, or f′(c) = 0 with f″(c) > 0.",
+     "example": "x³ − 3x has a local minimum value −2 at x = 1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "local-maximum",
+    "critical-point"
+   ]
+  },
+  {
    "id": "locomotive",
    "word": "locomotive",
    "kind": "word",
@@ -603,6 +656,50 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "logarithm",
+   "word": "logarithm",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOG-uh-rith-um",
+   "short": "the power to which a base is raised to give a number",
+   "senses": [
+    {
+     "meaning": "log_b x is the power to which b must be raised to give x. In Class 12 calculus log means the natural log, base e, and d/dx (log x) = 1/x.",
+     "example": "log₁₀ 1000 = 3, because 10³ = 1000; log(ab) = log a + log b.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "log(a + b) is not log a + log b.",
+   "related": [
+    "logarithmic-differentiation"
+   ]
+  },
+  {
+   "id": "logarithmic-differentiation",
+   "word": "logarithmic differentiation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "log-uh-RITH-mik dif-uh-ren-shee-AY-shun",
+   "short": "take logs first, then differentiate: for powers like xˣ",
+   "senses": [
+    {
+     "meaning": "A method for functions whose base and power both contain x, or long products: take the log of both sides, differentiate, then multiply back by y.",
+     "example": "For y = xˣ: log y = x log x, so dy/dx = xˣ(1 + log x).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "logarithm",
+    "implicit-function"
    ]
   },
   {

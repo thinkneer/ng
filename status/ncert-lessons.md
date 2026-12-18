@@ -161,42 +161,15 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Videos:** credible clips on Kaleidoscope texts are rare; museums' channels (British Library, Ashmolean) and craft essays (Nerdwriter) worked; random uploads never. None is fine.
 - **content-check** treats case model answers as written answers: length line, `:::tip Your answer must contain`, **Marks are lost for**. Card tags lower-case.
 
+### Kaleidoscope prose and drama, Class 12 Maths latest-rules ch-01 to ch-06 (condensed 18 Dec 2026, run 110, from runs 102–110)
+- **Prose with no plot:** one section per move of the argument or per train of thought; a hub figure (one spoke per thought, clockwise in text order) or a chain-of-voices line carries the chapter; a claim → evidence fill answers Appreciation questions. Two-author chapters: two runs of sections joined by one compare, plus a "keep the writers apart" trap. Plays: one section per movement of the action; name a character known only through others in a trap tip.
+- **Copyright by first printing and translation:** check the first printing (Lawrence's essay 1936 → not free in the US) and the translator (Tagore in Sykes' translation → notes only); word-diff the book against a free edition before choosing it; Gutenberg illustrated editions are a quick source of first-printing pictures.
+- **Honest numbers in literature:** keep the writer's own figures and build numericals on them (Bergman's Fahrenheit snow, Shaw's day redrawn as our bar); date a talk from internal evidence and say so; fictional bylines are "by a Class XII student".
+- **Pins and figures:** pins on an edge of a small sketch, never its centre; hub spokes stop at the label box; leader lines from end-anchored labels start past the label.
+- **Class 12 Maths had no dictionary links:** reuse Class 9 maths entries by adding "12" to their sense, then write the Class 12 terms fresh; insert entries at their place and never re-sort a letter file; no `[[a, b]]`-looking matrix notation in examples.
+- **Phone fixes that recur:** `\lvert x\rvert` inside fill and compare cells; 4-column compares become 3-column fills; long sets named $R_1$… above the fill; 3×3 products row by row; one-letter `ng-graph` y labels WARN (use two words, never a `|`).
+- **Quick checks:** one fresh-number `ng-numerical` per technique (chain, implicit, xˣ, parametric) with ranges that never give 0; "name the matrix" and split fills; an end-point numerical for absolute extremes.
+- **Videos:** Khan Academy (US AP Calculus, Precalculus) covers Class 12 Maths section by section; rosetta.to / letsplayindex give the ids; MIT OCW goes `audience: admin`; CrashCourse Philosophy fits ethics essays.
+
 ## Run notes (newest first)
-_Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
-- 18 Dec, run 109 (Class 12 maths ch-03 + ch-04 latest rules): Khan Academy's Precalculus matrices playlist covers the whole NCERT order (intro, product, transpose, 3×3 determinant, minors/cofactors, adjugate, AX=B); rosetta.to pages give the ids in one fetch each.
-- Dictionary letter files are not in strict Python lower() order: insert new entries at their place and never re-sort the file (a re-sort rewrote 13 000 lines).
-- `[[a, b], [c, d]]` matrix notation in dictionary examples looks like a link: write "the matrix with rows (a, b) and (c, d)".
-- A 3×3 product written as one bmatrix of sums overflows a phone: write it row by row, one display line each.
-- Quick checks for matrix sections that need no new figure: a "name the matrix" fill and a split-into-P-and-Q fill work as well as a numerical.
-- 18 Dec, run 108 (Class 12 maths ch-01 + ch-02 latest rules): Class 12 Maths had no dictionary links at all; the Class 9 maths entries (function, subset, ordered pair, quadrant…) reuse well: add "12" to their sense's classes instead of new ids, then write the Class 12 terms (domain, codomain, range, principal value…) fresh.
-- `|x|` inside an `ng-fill` or `ng-compare` cell splits the cell: write `\lvert x\rvert`.
-- A 4-column `ng-compare` (aspect + 3) WARNs even with short cells; turn it into a 3-column `ng-fill` with the same id and move the example rows into one prose line.
-- Long cell contents (whole relations as sets) overflow: name them $R_1$, $R_2$, $R_3$ in a line above the fill and keep the cells short.
-- Khan Academy (US) has clean short videos for Class 12 maths ideas (arcsin, arccos, arc graphs, onto/one-one); rosetta.to and letsplayindex pages give the ids; university lectures (MIT OCW) go `audience: admin`.
-- 18 Dec, run 107 (english-elective drama-01 Chandalika, Tagore): a play is one section per movement of the action (who enters, what turns) plus characters, title, images and technique; the book's introduction often states the theme in a phrase (here "self-consciousness overreaching its limit"): build a section and the arc figure on it.
-- Check the PDF code by downloading, not guessing: Kaleidoscope drama is lekl131 (lekl126 is a deleted text); a cut ncert.nic.in transfer resumes with `curl -C -`.
-- Translations decide copyright: a free author (Tagore d. 1941) in a living-era translation (Sykes d. 1995) is notes only.
-- When a character speaks only through others (Ananda via memory and the mirror), say so in a trap tip: students write "Ananda told her" for scenes that are only reported.
-- Pins drawn in the middle of small sketches cover them: in a 4-sector figure put each pin on the edge of its sketch, not at the sector centre.
-- 18 Dec, run 106 (english-elective prose-05 The Argumentative Indian, Sen): an essay that piles up evidence works as one section per example plus a "claim → evidence" fill, which answers the Appreciation question directly.
-- Ethics debates (duty vs results) get honest, exactly-on-topic videos from CrashCourse Philosophy (#35 Kant, #36 Utilitarianism); naming the two ethics (deontology, consequentialism) gives students a sharper 5-marker.
-- A "chain of voices" timeline figure (nodes on one line, labels alternating above and below) carries a survey of examples across centuries; pins on the nodes clear the labels.
-- Case questions need the "answer must contain" tip and "Marks are lost for" in their top model_answer too, or content-check gives an INFO.
-- 18 Dec, run 105 (english-elective prose-04 Why the Novel Matters, Lawrence): an argument essay with no plot works as one section per move of the argument plus a rhetoric section; the Appreciation questions (catch phrases, devices) become one la5 and one fill.
-- Check first printing, not death year: Lawrence d. 1930 is free in India, but the essay first appeared in *Phoenix* (1936), so it is not free in the US: notes only.
-- A bodily image in a literary text (finger in the fire, fingernails) gives honest silent-health numericals (reflex time, nail growth) and a Class 10 Science video that truly fits.
-- Leader lines from text-anchor="end" labels run through the text: drop them or start them past the label's left edge; pins on small parts (nails) go on the lowest one, away from neighbours.
-- 18 Dec, run 104 (english-elective prose-03 Film-making, Bergman + Eco interview): a two-part prose chapter with an interview works as the book's headed parts in order, then the interview, then one compare that answers the "compare their views" question; a "who said it?" fill guards the commonest slip.
-- Read numbers in a translated text for their units: Bergman's "30 degrees" in May snow is Fahrenheit; a conversion numerical turns a puzzle into a lesson.
-- A writer's own sums make honest quick checks (27 dark minutes an hour; 10–15 million copies of 6 billion): keep the writer's figure and work from it, never correct it silently.
-- Link budget: the first draft had 35 real links; count them outside blocks and asides before the build and drop the easy words (yarn, imperative) first.
-- Pins first drafted at the centre of small drawings covered the drawing (a frame's figure, the angel): put pins on an edge or corner of the part and screenshot.
-- 18 Dec, run 103 (english-elective prose-02 The Mark on the Wall, Woolf): a stream-of-consciousness text has no plot, so the "one object" is the fixed point itself: a hub figure with one spoke per train of thought (clockwise in text order) gives the figure, the draw, a card and the la5 plan.
-- Word-diff the book against the free edition before choosing it (difflib on word lists): the book followed Woolf's 1921 revision, not the 1917 first printing, so Gutenberg's *Monday or Tuesday* was the right source.
-- Gutenberg's illustrated editions are a quick source of first-printing pictures (Carrington's 1917 woodcuts, #63230): no Wikimedia rate limit, and the illustrator's death year settles India.
-- Hub figures: stop each spoke at the label's box (march along the ray in the script), font 12, then pins at spoke midpoints clear labels by ≥ 27 units.
-- 18 Dec, run 102 (english-elective prose-01 Freedom, Shaw + Krishnamurti): a two-author prose chapter works as two runs of sections (Shaw's argument step by step, then Krishnamurti's), joined by one compare table that answers all three Appreciation questions; a "keep the two writers apart" trap guards the commonest slip.
-- Ironic prose needs its irony named in the notes ("I draw no conclusions", Aristotle's splendid rulers) and in a Must-know trap, or students quote it as the writer's view.
-- Date a talk from internal evidence when no broadcast record turns up (More canonised May 1935, the New Deal) and say so; it also settles the US copyright question.
-- Don't repeat a text's muddled arithmetic: Shaw's "twelve hours … four hours" was redrawn as our own 8 + 2 + 2 + 8 + 4 bar, and his conundrum became a numerical whose two plans tie at a start age of 20.
-- Fictional article bylines: "by a Class XII student", never an invented name.
+_Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
