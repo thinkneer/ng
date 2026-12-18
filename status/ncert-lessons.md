@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 101 (english-elective poem-07 Time and Time Again): a poem built on one sustained image (clocks = communities) is taught by turning each of its "reasons" into a value point and a mnemonic (A Mad Donor's Whim); the book's Q3 then answers itself.
+- Literal physics behind a metaphor sells it: "mutual distances" really do put honest clocks out of step (Δd ÷ 343 m/s), and flash-to-thunder gives lightning a number; both make good quick checks in a literature chapter.
+- For "which attitude?" MCQs (condemnation / acceptance / lament), teach the evidence test: is anyone blamed, how calm is the voice, which image carries feeling; then let students argue the second choice too.
+- Communal themes: name all three faiths together, never one against another, and keep the poet's hedges; the article la5 turns the poem into a positive civic piece.
+- Run notes now pass 40 lines: next run should condense (run 102).
 - 18 Dec, run 100 (english-elective poem-06 The Wild Swans at Coole): a then-and-now poem is taught stanza by stanza with one compare (then 1897 / now 1916) and one fill (swans vs poet); the book's four questions fall out of those two blocks.
 - Wikisource `Page:<book>.djvu/<n>` with `action=raw` gives proofread page text of the old edition fast; use it when Gutenberg has no clean copy, and list the punctuation differences from the textbook in `relation`.
 - Check a book cover's licence before planning it as a picture: the 1919 Wild Swans cover on Wikipedia is non-free. A plate-only full text is fine; say so in the status file.

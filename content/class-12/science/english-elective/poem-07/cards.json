@@ -1,0 +1,138 @@
+[
+ {
+  "id": "old-city-clocks",
+  "kind": "event",
+  "title": "Clocks of an old city",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Clocks of an old city\"><path d=\"M10,130 H230\"/><path d=\"M44,130 V48 H76 V130 M40,48 L60,28 L80,48\" class=\"u\"/><circle cx=\"60\" cy=\"68\" r=\"11\"/><path d=\"M60,68 L60,58 M60,68 L69,71\"/><path d=\"M104,130 V48 H136 V130 M100,48 L120,28 L140,48\" class=\"u\"/><circle cx=\"120\" cy=\"68\" r=\"11\"/><path d=\"M120,68 L122,58 M120,68 L113,71\"/><path d=\"M164,130 V48 H196 V130 M160,48 L180,28 L200,48\" class=\"u\"/><circle cx=\"180\" cy=\"68\" r=\"11\"/><path d=\"M180,68 L178,58 M180,68 L188,71\"/><path d=\"M80,62 q5,6 0,12 M140,62 q5,6 0,12\" stroke-width=\"1\"/><text x=\"120\" y=\"146\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">each slightly off</text></svg>",
+  "back": "Clock towers of an old, \"well-managed\" city strike round the clock, each slightly off the others' time.",
+  "stars": 3,
+  "tags": [
+   "stanza-1",
+   "image"
+  ]
+ },
+ {
+  "id": "four-reasons",
+  "kind": "process",
+  "title": "Why no two clocks agree",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Why no two clocks agree\"><circle cx=\"40\" cy=\"50\" r=\"16\" class=\"u\"/><circle cx=\"100\" cy=\"50\" r=\"16\" class=\"u\"/><circle cx=\"160\" cy=\"50\" r=\"16\" class=\"u\"/><circle cx=\"210\" cy=\"50\" r=\"16\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"40\" y=\"54\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"100\" y=\"54\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">M</text><text x=\"160\" y=\"54\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">D</text><text x=\"210\" y=\"54\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">W</text><text x=\"40\" y=\"90\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">alloy</text><text x=\"100\" y=\"90\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">maker</text><text x=\"160\" y=\"90\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">distance</text><text x=\"210\" y=\"90\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">whim</text><text x=\"120\" y=\"128\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">accidents, not plans</text></svg>",
+  "back": "Accidents of alloy, a maker's shaking hand, mutual distances, a donor's whim: all accidental.",
+  "stars": 3,
+  "tags": [
+   "stanza-1",
+   "value-points"
+  ]
+ },
+ {
+  "id": "sound-lag",
+  "kind": "formula",
+  "title": "Sound arrives late",
+  "back": "Even clocks striking together sound out of step: sound covers about 343 m each second.",
+  "stars": 2,
+  "tags": [
+   "stanza-1",
+   "number"
+  ],
+  "tex": "\\text{lag}=\\dfrac{\\Delta d}{343}",
+  "legend": [
+   "Δd = extra distance (m)",
+   "343 = speed of sound (m/s)"
+  ]
+ },
+ {
+  "id": "clocks-are-communities",
+  "kind": "compare",
+  "title": "Clocks = communities",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Clocks = communities\"><path d=\"M39,130 V48 H71 V130 M35,48 L55,28 L75,48\" class=\"u\"/><circle cx=\"55\" cy=\"68\" r=\"11\"/><path d=\"M55,68 L55,58 M55,68 L64,71\"/><path d=\"M169,130 V48 H201 V130 M165,48 L185,28 L205,48\" class=\"u\"/><circle cx=\"185\" cy=\"68\" r=\"11\"/><path d=\"M185,68 L187,58 M185,68 L178,71\"/><path d=\"M90,70 H150\" stroke=\"#E0B400\" stroke-width=\"2.4\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"62\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">implicit</text><path d=\"M10,130 H230\"/><text x=\"120\" y=\"146\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">own time · feuds · alliances</text></svg>",
+  "back": "Without \"like\", the clocks become Hindu, Christian and Muslim communities, each keeping its own time.",
+  "stars": 3,
+  "tags": [
+   "stanza-1",
+   "comparison"
+  ]
+ },
+ {
+  "id": "perennial-seasonal",
+  "kind": "compare",
+  "title": "Perennial feuds, seasonal alliance",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Perennial feuds, seasonal alliance\"><path d=\"M20,40 H110 V110 H20 Z\" class=\"u\"/><path d=\"M130,40 H220 V110 H130 Z\"/><path d=\"M40,90 L90,60 M40,60 L90,90\" stroke-width=\"2.4\"/><path d=\"M150,80 q20,-25 50,0\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"65\" y=\"130\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">feuds: all year</text><text x=\"175\" y=\"130\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">alliance: a season</text></svg>",
+  "back": "The quarrels last year after year; the friendships come and go like the seasons.",
+  "stars": 2,
+  "tags": [
+   "stanza-1",
+   "phrase"
+  ]
+ },
+ {
+  "id": "wind-mind-siren",
+  "kind": "process",
+  "title": "Cut off by wind, mind, siren",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Cut off by wind, mind, siren\"><path d=\"M20,60 q15,-10 30,0 q15,10 30,0\" /><circle cx=\"120\" cy=\"60\" r=\"14\"/><path d=\"M114,56 h0.1 M126,56 h0.1 M114,66 q6,-4 12,0\"/><path d=\"M180,72 V52 H210 V72 Z\" class=\"u\"/><path d=\"M195,52 V44\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M216,50 l8,-6 M216,60 h10\" stroke-width=\"1\"/><text x=\"50\" y=\"100\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">wind</text><text x=\"120\" y=\"100\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">mind</text><text x=\"195\" y=\"100\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">siren</text><text x=\"120\" y=\"130\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">nature → mood → alarm</text></svg>",
+  "back": "The clocks' sound is cut off by a change of wind, a change of mind or a siren in a backstreet quarrel.",
+  "stars": 2,
+  "tags": [
+   "stanza-1",
+   "image"
+  ]
+ },
+ {
+  "id": "eyeless-clock",
+  "kind": "event",
+  "title": "Eyeless, silent",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Eyeless, silent\"><path d=\"M104,130 V48 H136 V130 M100,48 L120,28 L140,48\" class=\"u\"/><circle cx=\"120\" cy=\"68\" r=\"11\" stroke-dasharray=\"3 3\"/><path d=\"M112,60 L118,68 L114,72 L124,78 L121,82\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M10,130 H230\"/><text x=\"194\" y=\"70\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">face smashed</text><text x=\"194\" y=\"86\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">zigzag sky</text></svg>",
+  "back": "One day a clock is eyeless and silent, a zigzag sky showing through its knocked-out works.",
+  "stars": 3,
+  "tags": [
+   "stanza-2",
+   "image"
+  ]
+ },
+ {
+  "id": "three-causes",
+  "kind": "process",
+  "title": "Riot, bomb or lightning?",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Riot, bomb or lightning?\"><path d=\"M25,60 l10,-14 l10,14 l10,-14 l10,14\" class=\"u\"/><circle cx=\"120\" cy=\"54\" r=\"12\"/><path d=\"M120,42 V36 l6,-4\" stroke-width=\"1.4\"/><path d=\"M190,28 L178,50 L186,52 L174,74\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"45\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">riot</text><text x=\"120\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">peace-march</text><text x=\"120\" y=\"110\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">time bomb</text><text x=\"185\" y=\"96\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">lightning</text><text x=\"120\" y=\"138\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">the poet does not choose</text></svg>",
+  "back": "A riot, a time bomb at a peace march (bitter irony), or lightning: any of the three is believable.",
+  "stars": 3,
+  "tags": [
+   "stanza-2",
+   "value-points"
+  ]
+ },
+ {
+  "id": "precise-act",
+  "kind": "event",
+  "title": "A precise act of nature",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"A precise act of nature\"><path d=\"M150,10 L128,52 L140,55 L118,100\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M80,130 V100 H100 V130\" class=\"u\"/><path d=\"M20,130 H220\"/><text x=\"60\" y=\"40\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">exact spot</text><text x=\"60\" y=\"56\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">exact instant</text><text x=\"190\" y=\"80\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">no hatred</text></svg>",
+  "back": "Lightning strikes exactly, on time and without hatred, unlike the slightly-off clocks and the rioters: ironic.",
+  "stars": 3,
+  "tags": [
+   "stanza-2",
+   "phrase"
+  ]
+ },
+ {
+  "id": "title-pun",
+  "kind": "mnemonic",
+  "title": "Time and time again",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Time and time again\"><circle cx=\"70\" cy=\"65\" r=\"30\" class=\"u\"/><path d=\"M70,65 V42 M70,65 L86,72\"/><path d=\"M140,50 a22,22 0 1 1 0,30\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M140,80 l-6,-2 M140,80 l2,-6\"/><text x=\"70\" y=\"120\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">clock time</text><text x=\"160\" y=\"120\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">again and again</text></svg>",
+  "back": "Again and again (violence recurs); also clock time and each community's own time.",
+  "stars": 3,
+  "tags": [
+   "title",
+   "pun"
+  ]
+ },
+ {
+  "id": "listen-look",
+  "kind": "mnemonic",
+  "title": "Listen in 14, look in 5",
+  "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-label=\"Listen in 14, look in 5\"><path d=\"M30,40 q-12,20 0,40\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M42,50 q-6,10 0,20\"/><ellipse cx=\"170\" cy=\"60\" rx=\"26\" ry=\"14\"/><circle cx=\"170\" cy=\"60\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"110\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">14 lines: listen</text><text x=\"170\" y=\"110\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\">5 lines: look up</text></svg>",
+  "back": "Two sentences of free verse: listen to the clocks (14 lines), then look up at the smashed one (5 lines).",
+  "stars": 2,
+  "tags": [
+   "form",
+   "mnemonic"
+  ]
+ }
+]
