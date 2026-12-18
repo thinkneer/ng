@@ -16981,11 +16981,37 @@
                       "number": 7,
                       "title": "Fundamentals of Control",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Principles: depth, not marks",
+                      "summary": "The feedback loop and the FOPDT bump test · on/off cycling and why compressors short-cycle · P offset and PI · SIMC and Ziegler–Nichols tuning, windup and scan time · valve Kv, authority and the equal-percentage valve on a coil · cascades, resets and BACnet · low ΔT in the Gulf",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 1,
+                        "draw": 1,
+                        "graph": 2,
+                        "numerical": 3,
+                        "steps": 1,
+                        "fill": 1,
+                        "explain": 2
+                      },
+                      "words": 3870,
+                      "read_minutes": 15,
+                      "cards": 13
                     },
                     {
                       "id": "ch-08",
@@ -17439,10 +17465,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 41
               },
               "exam_mode": null

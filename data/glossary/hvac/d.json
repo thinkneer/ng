@@ -40,6 +40,24 @@
    ]
   },
   {
+   "id": "dead-time",
+   "word": "dead time",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DED tym",
+   "short": "the delay before a process output starts to respond",
+   "senses": [
+    {
+     "meaning": "The time between a change in the controller's output and the first movement of the measured variable, from transport delay and sensor and actuator lags; it limits how fast any loop can be tuned.",
+     "example": "Moving the sensor 60 m down the pipe added 50 s of dead time.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "time-constant"
+   ]
+  },
+  {
    "id": "decoupler",
    "word": "decoupler",
    "kind": "term",

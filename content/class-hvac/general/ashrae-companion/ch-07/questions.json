@@ -1,0 +1,609 @@
+[
+ {
+  "id": "hv-ash-07-q01",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "In a first-order-plus-dead-time model fitted to a bump test, the time constant τ is",
+  "options": [
+   "the time from the step until the output first moves",
+   "the time from when the output first moves until it has made 63 % of its final change",
+   "the total time to reach 95 % of the final change",
+   "the final change divided by the input change"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The delay before anything moves is the dead time θ; the extra time to 63 % is τ. Option (d) is the gain."
+ },
+ {
+  "id": "hv-ash-07-q02",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A temperature controller has a proportional band of 4 K. Its proportional gain is",
+  "options": [
+   "4 %/K",
+   "25 %/K",
+   "40 %/K",
+   "0.25 %/K"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** The band is the error that drives the output through 100 %: $K_c = 100/4 = 25$ %/K."
+ },
+ {
+  "id": "hv-ash-07-q03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "The main reason PI control replaced P control on most HVAC loops is that integral action",
+  "options": [
+   "makes the loop respond faster to every disturbance",
+   "removes the steady-state offset",
+   "filters sensor noise",
+   "makes the loop stable whatever the gain"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Integral action keeps moving the output while any error remains, so the loop can only settle at zero error. It does not guarantee stability; too much of it causes oscillation."
+ },
+ {
+  "id": "hv-ash-07-q04",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A control valve with $K_v$ = 40 passes 20 m³/h of water. Its pressure drop is about",
+  "options": [
+   "12.5 kPa",
+   "25 kPa",
+   "50 kPa",
+   "100 kPa"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** $\\Delta p = (Q/K_v)^2\\times100 = (0.5)^2\\times100 = 25$ kPa."
+ },
+ {
+  "id": "hv-ash-07-q05",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Textbook-style",
+  "stem": "**Assertion (A):** A thermostat with a fixed differential cycles a fixed-speed compressor most often at about half load.<br>**Reason (R):** The on-time plus off-time, $C\\Delta T\\,Q_c/[Q(Q_c-Q)]$, is smallest when $Q = Q_c/2$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true and R is the reason: the cycle period is shortest, so the cycling rate is highest, where $Q(Q_c - Q)$ peaks, at half load."
+ },
+ {
+  "id": "hv-ash-07-q06",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "**Assertion (A):** An equal-percentage valve is the usual choice for a modulating chilled-water coil.<br>**Reason (R):** An equal-percentage valve always has a larger $K_v$ than a linear valve of the same body size.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true because the valve's curve cancels the coil's concave output curve. R is false: the characteristic is about the shape of flow against stroke, not the size of $K_v$."
+ },
+ {
+  "id": "hv-ash-07-q07",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "An AHU's valve is stepped from 30 % to 50 %. The supply air starts to fall after 20 s, settles from 16.0 °C to 14.4 °C, and reaches 14.99 °C at 110 s. Find $K$, θ and τ.",
+  "hint": "63 % of the final change marks θ + τ.",
+  "model_answer": "**Approach:** read the FOPDT model off the curve.\n\n**Solution:** $K = (14.4 - 16.0)/(50 - 30) = -0.08$ K/%. θ = 20 s. 63 % of the 1.6 K fall is 1.01 K, reached at 14.99 °C at 110 s, so τ = 110 − 20 = 90 s.\n\n$$\\boxed{K=-0.08\\ \\text{K/\\%},\\ \\theta=20\\ \\text{s},\\ \\tau=90\\ \\text{s}}$$\n\n**Check:** θ/τ = 0.22, an easy loop. ✓\n\n:::tip A complete answer shows\n- K with its sign\n- θ\n- τ from the 63 % point\n:::\n\n**Where people slip:** taking τ as 110 s, without removing the dead time.",
+  "scheme": [
+   {
+    "step": "K = −0.08 K/% and θ = 20 s",
+    "marks": 1
+   },
+   {
+    "step": "τ = 90 s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q08",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A P-only loop has $|K|$ = 0.1 K/% and a 4 K proportional band. A disturbance would move the output by 2 K with the valve held. Find the steady offset.",
+  "hint": "Loop gain first.",
+  "model_answer": "**Approach:** offset of a proportional loop.\n\n**Solution:** $K_c = 100/4 = 25$ %/K; loop gain $= 25\\times0.1 = 2.5$.\n\n$e_\\text{ss} = 2/(1 + 2.5)$\n\n$$\\boxed{e_\\text{ss} = 0.57\\ \\text{K}}$$\n\n**Check:** the offset is less than the 2 K open-loop shift, as it must be. ✓\n\n:::tip A complete answer shows\n- loop gain\n- offset in K\n:::\n\n**Where people slip:** dividing by the loop gain alone, without the 1.",
+  "scheme": [
+   {
+    "step": "loop gain 2.5",
+    "marks": 1
+   },
+   {
+    "step": "0.57 K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q09",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A coil needs 25 m³/h with a design valve drop of 30 kPa. Find the $K_v$ and, choosing a standard $K_v$ of 40, the actual drop.",
+  "hint": "Q = Kv √(Δp/100 kPa).",
+  "model_answer": "**Approach:** valve sizing equation.\n\n**Solution:** $K_v = 25/\\sqrt{0.3} = 45.6$.\n\nWith $K_v$ 40: $\\Delta p = (25/40)^2\\times100$\n\n$$\\boxed{\\Delta p = 39\\ \\text{kPa}}$$\n\n**Check:** the smaller valve drops more, which raises its authority. ✓\n\n:::tip A complete answer shows\n- required Kv\n- actual drop\n:::\n\n**Where people slip:** using kPa directly in the square root instead of bar.",
+  "scheme": [
+   {
+    "step": "Kv 45.6",
+    "marks": 1
+   },
+   {
+    "step": "39 kPa",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q10",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A linear valve drops 20 kPa when fully open in a branch whose coil and pipes drop 60 kPa. Find its authority and the flow fraction at half stroke.",
+  "hint": "q/q100 = f/√(N + (1−N)f²).",
+  "model_answer": "**Approach:** authority, then the installed characteristic.\n\n**Solution:** $N = 20/80 = 0.25$.\n\n$q/q_{100} = 0.5/\\sqrt{0.25 + 0.75\\times0.25}$\n\n$$\\boxed{q/q_{100} = 0.76}$$\n\n**Check:** low authority bends the curve up: three quarters of the flow at half stroke. ✓\n\n:::tip A complete answer shows\n- N\n- installed flow fraction\n:::\n\n**Where people slip:** using the inherent characteristic (0.5) and forgetting the branch takes more drop as flow rises.",
+  "scheme": [
+   {
+    "step": "N = 0.25",
+    "marks": 1
+   },
+   {
+    "step": "0.76",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q11",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: on/off cycling",
+  "stem": "A 10 kW fixed-speed unit serves a room with an effective capacitance of 800 kJ/K and a 1.5 K differential. Find the maximum cycling rate and the rate at a 2.5 kW load.",
+  "hint": "N = Q(Qc − Q)/(Qc C ΔT).",
+  "model_answer": "**Approach:** lumped room, on/off cycling.\n\n**Model:** room well mixed; capacity and load constant over a cycle.\n\n**Solution:** $N_\\text{max} = 10/(4\\times800\\times1.5) = 2.08\\times10^{-3}$ /s $= 7.5$ /h.\n\nAt 2.5 kW: $N = 2.5\\times7.5/(10\\times800\\times1.5)\\times3600$\n\n$$\\boxed{N = 5.6\\ \\text{cycles/h}}$$\n\n**Check:** quarter load gives ¾ of the peak rate, since $Q(Q_c-Q)$ falls from 25 to 18.75. ✓\n\n:::tip A complete answer shows\n- the formula\n- N max\n- N at 2.5 kW\n:::\n\n**Where people slip:** forgetting to convert per second to per hour.",
+  "scheme": [
+   {
+    "step": "formula",
+    "marks": 1
+   },
+   {
+    "step": "7.5 /h",
+    "marks": 1
+   },
+   {
+    "step": "5.6 /h",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q12",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Textbook-style",
+  "stem": "A bump test gives $|K|$ = 0.05 K/%, θ = 40 s, τ = 200 s. Find SIMC PI settings with $\\tau_c = \\theta$, and the proportional band.",
+  "hint": "Kc = (1/|K|)·τ/(τc + θ).",
+  "model_answer": "**Approach:** SIMC rules.\n\n**Solution:** $K_c = (1/0.05)(200/80) = 50$ %/K, a band of $100/50 = 2$ K.\n\n$\\tau_I = \\min(200,\\ 320)$\n\n$$\\boxed{K_c = 50\\ \\text{\\%/K},\\ \\tau_I = 200\\ \\text{s}}$$\n\n**Check:** the small process gain is why $K_c$ is large; the loop gain $K_c|K|$ = 2.5 is moderate. ✓\n\n:::tip A complete answer shows\n- Kc\n- band\n- τI\n:::\n\n**Where people slip:** using θ alone in the denominator instead of τc + θ.",
+  "scheme": [
+   {
+    "step": "Kc 50 %/K",
+    "marks": 1
+   },
+   {
+    "step": "band 2 K",
+    "marks": 1
+   },
+   {
+    "step": "τI 200 s",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q13",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A PI loop ($K_c$ = 20 %/K, $\\tau_I$ = 150 s) without anti-windup sits at 100 % with a 4 K error for 8 minutes. How much excess integral builds up, and roughly how long does a −1 K error take to unwind it?",
+  "hint": "Integral grows at Kc e/τI per second.",
+  "model_answer": "**Approach:** integrate the error while saturated.\n\n**Model:** P term ignored in the unwind estimate.\n\n**Solution:** Excess $= 20\\times4\\times480/150 = 256$ %.\n\nUnwind rate at −1 K: $20\\times1/150 = 0.133$ %/s, so $256/0.133$\n\n$$\\boxed{t \\approx 1900\\ \\text{s} \\approx 32\\ \\text{min}}$$\n\n**Check:** half an hour of overcooling from 8 minutes of saturation: windup is not a small effect. ✓\n\n:::tip A complete answer shows\n- excess integral\n- unwind rate\n- time\n:::\n\n**Where people slip:** thinking the integral stops at 100 % by itself; without anti-windup it does not.",
+  "scheme": [
+   {
+    "step": "256 %",
+    "marks": 1
+   },
+   {
+    "step": "unwind rate",
+    "marks": 1
+   },
+   {
+    "step": "about 32 min",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q14",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A loop has $|K|$ = 0.1 K/%, θ = 20 s, τ = 100 s. Find the SIMC gain ($\\tau_c = \\theta_\\text{eff}$) with a 1 s scan and with a 30 s network-polled scan.",
+  "hint": "A scan adds about half its period to θ.",
+  "model_answer": "**Approach:** sampling as extra dead time.\n\n**Solution:** 1 s: $\\theta_\\text{eff}$ = 20.5 s, $K_c = 10\\times100/41 = 24.4$ %/K.\n\n30 s: $\\theta_\\text{eff}$ = 35 s, $K_c = 10\\times100/70$\n\n$$\\boxed{K_c = 14.3\\ \\text{\\%/K}}$$\n\n**Check:** a slow scan costs 40 % of the gain, and the loop is slower by the same factor. ✓\n\n:::tip A complete answer shows\n- θ eff for each\n- both gains\n:::\n\n**Where people slip:** keeping the old tuning after moving a loop onto a slow network.",
+  "scheme": [
+   {
+    "step": "θ eff values",
+    "marks": 1
+   },
+   {
+    "step": "24.4 %/K",
+    "marks": 1
+   },
+   {
+    "step": "14.3 %/K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q15",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: deriving the cycling rate",
+  "stem": "Derive the cycling rate of a room with capacitance $C$, load $Q$, capacity $Q_c$ and differential ΔT under two-position control. Apply it to a 3.5 kW hotel-room unit with $C$ = 300 kJ/K and a 1 K differential: find the worst-case starts per hour and the differential needed for six.",
+  "hint": "Time to cross ΔT warming and cooling.",
+  "model_answer": "**Approach:** energy balance on a lumped room for each half-cycle.\n\n**Given:** $Q_c$ = 3.5 kW, $C$ = 300 kJ/K, ΔT = 1 K<br>**To find:** N max, ΔT for 6 /h\n\n**Model:** room well mixed; sensor lag ignored.\n\n**Solution:** Off: $C\\,dT/dt = Q$, so $t_\\text{off} = C\\Delta T/Q$. On: $t_\\text{on} = C\\Delta T/(Q_c - Q)$.\n\n$N = \\dfrac{1}{t_\\text{on}+t_\\text{off}} = \\dfrac{Q(Q_c-Q)}{Q_c C\\Delta T}$, largest at $Q = Q_c/2$.\n\n$N_\\text{max} = 3.5/(4\\times300\\times1)\\times3600 = 10.5$ /h\n\nFor 6 /h: $\\Delta T = 10.5/6\\times1$\n\n$$\\boxed{N_\\text{max} = 10.5\\ /\\text{h},\\ \\Delta T = 1.75\\ \\text{K}}$$\n\n**Check:** units: kW/(kJ/K·K) = 1/s. ✓ Sensor lag adds overshoot, so the real swing is wider still.\n\n:::tip A complete answer shows\n- the two half-cycle times\n- the general formula\n- N max\n- the differential\n:::\n\n**Where people slip:** assuming cycling is worst at full load.\n\n**Going further:** an inverter unit modulates instead of cycling; a two-stage unit halves $Q_c$ at low load and moves the peak.",
+  "scheme": [
+   {
+    "step": "half-cycle times",
+    "marks": 1
+   },
+   {
+    "step": "formula",
+    "marks": 1
+   },
+   {
+    "step": "maximum at half load",
+    "marks": 1
+   },
+   {
+    "step": "10.5 /h",
+    "marks": 1
+   },
+   {
+    "step": "1.75 K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q16",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: valve and coil together",
+  "stem": "Our coil model gives 19 % of design cooling at 5.8 % flow and 69 % at 26 % flow, 41 % at 12.6 % flow and 88 % at 50 % flow. With authority 0.57, an equal-percentage valve ($R$ = 50) gives 5.8 % flow at 20 % stroke and 12.6 % at 40 %; a linear valve gives 26 % and 50 %. Compare the cooling at 20 % and 40 % stroke, and the loop-gain change from 20 % to 80 % stroke (we computed the slopes: equal percentage 0.75 and 0.71, linear 1.75 and 0.12 per unit stroke).",
+  "hint": "Gain = slope of cooling against stroke.",
+  "model_answer": "**Approach:** chain the valve's installed curve with the coil's curve.\n\n**Given:** N = 0.57, R = 50, coil model<br>**To find:** cooling at two strokes, gain ratio\n\n**Model:** air side fixed; dry coil; water-side coefficient constant.\n\n**Solution:** Equal percentage: 19 % at 20 % stroke, 41 % at 40 %.\n\nLinear: 69 % at 20 %, 88 % at 40 %.\n\nGain ratio, 20 % to 80 % stroke:\n\n$$\\begin{aligned}\\text{eq\\%:}&\\ 0.75/0.71 = 1.06\\\\ \\text{linear:}&\\ 1.75/0.12 = 15\\end{aligned}$$\n\n$$\\boxed{\\text{linear valve gain varies }15\\times}$$\n\n**Check:** the equal-percentage chain is nearly a straight line from 0 to 100 %, so one tuning fits. ✓\n\n:::tip A complete answer shows\n- both chains at both strokes\n- both gain ratios\n- the tuning consequence\n:::\n\n**Where people slip:** judging a valve by its inherent curve without the coil.\n\n**Going further:** at N = 0.15 even the equal-percentage chain bends; size the valve drop before blaming the tuning.",
+  "scheme": [
+   {
+    "step": "eq% cooling values",
+    "marks": 1
+   },
+   {
+    "step": "linear cooling values",
+    "marks": 1
+   },
+   {
+    "step": "gain ratio eq%",
+    "marks": 1
+   },
+   {
+    "step": "gain ratio linear",
+    "marks": 1
+   },
+   {
+    "step": "tuning consequence",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q17",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Textbook-style",
+  "topic": "First principles: two tuning rules",
+  "stem": "A hot-water reheat loop has $|K|$ = 0.15 K/%, θ = 15 s, τ = 60 s. Find PI settings by SIMC ($\\tau_c = \\theta$) and by Ziegler–Nichols, show that their gain ratio is the same for every FOPDT process, and say which you would commission.",
+  "hint": "Write the ZN gain over the SIMC gain symbolically.",
+  "model_answer": "**Approach:** both rule sets, then their ratio.\n\n**Given:** |K| = 0.15, θ = 15 s, τ = 60 s<br>**To find:** Kc, τI by each; ratio\n\n**Solution:** SIMC: $K_c = (1/0.15)(60/30) = 13.3$ %/K, $\\tau_I = \\min(60, 120) = 60$ s.\n\nZN: $K_c = 0.9\\times60/(0.15\\times15) = 24$ %/K, $\\tau_I = 50$ s.\n\nRatio: $\\dfrac{0.9\\tau/(|K|\\theta)}{\\tau/(2|K|\\theta)} = 1.8$\n\n$$\\boxed{K_{c,\\text{ZN}}/K_{c,\\text{SIMC}} = 1.8}$$\n\n**Check:** for our AHU loop ZN overshot 53 % against SIMC's 4 % in simulation, consistent with this ratio. ✓\n\n:::tip A complete answer shows\n- SIMC settings\n- ZN settings\n- the symbolic ratio\n- a choice with reason\n:::\n\n**Where people slip:** thinking ZN is 'optimal' for HVAC: it was aimed at quick disturbance recovery with a quarter decay ratio.\n\n**Going further:** commission SIMC, then raise the gain a little if the loop is sluggish at low load.",
+  "scheme": [
+   {
+    "step": "SIMC Kc, τI",
+    "marks": 1
+   },
+   {
+    "step": "ZN Kc, τI",
+    "marks": 1
+   },
+   {
+    "step": "ratio derivation",
+    "marks": 2
+   },
+   {
+    "step": "choice",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q18",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: stuck valves and building ΔT",
+  "stem": "A building has 20 coils like the notes' (300 kW, 11.93 kg/s at 6 K at design). Five valves are stuck wide open and pass 1.5 times design flow, where the coil model gives 312 kW. The other 15 are at design. Find the building's flow, cooling and ΔT, and the extra pumped flow.",
+  "hint": "Add the flows and loads; ΔT = Q/(ṁ cp).",
+  "model_answer": "**Approach:** energy balance on the mixed return.\n\n**Given:** 20 coils, 5 at 1.5× flow<br>**To find:** total flow, ΔT, extra flow\n\n**Model:** design air side; return streams mix fully.\n\n**Solution:** Flow $= 15\\times11.93 + 5\\times17.90 = 268.5$ kg/s.\n\nCooling $= 15\\times300 + 5\\times312 = 6061$ kW.\n\n$\\Delta T = 6061/(4.19\\times268.5)$\n\n$$\\boxed{\\Delta T = 5.4\\ \\text{K}}$$\n\n**Check:** 12.5 % more water for 1 % more cooling; the stuck coils alone run at 4.2 K. ✓\n\n:::tip A complete answer shows\n- flow\n- cooling\n- ΔT\n- extra flow\n:::\n\n**Where people slip:** assuming extra flow brings proportional extra cooling.\n\n**Going further:** at part load the healthy valves throttle and the stuck ones dominate the return, so the building ΔT falls much further.",
+  "scheme": [
+   {
+    "step": "flow 268.5 kg/s",
+    "marks": 1
+   },
+   {
+    "step": "cooling 6061 kW",
+    "marks": 1
+   },
+   {
+    "step": "ΔT 5.4 K",
+    "marks": 2
+   },
+   {
+    "step": "extra 12.5 %",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q19",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: tuning a cascade",
+  "stem": "In a VAV cascade, 1 K more supply air raises the room by 0.5 K at steady state, with θ = 60 s and τ = 1200 s. The inner supply-air loop settles in about 50 s. Tune the outer PI by SIMC with $\\tau_c$ = 300 s, and check the speed separation.",
+  "hint": "Units of Kc here are K of setpoint per K of room error.",
+  "model_answer": "**Approach:** SIMC on the outer process.\n\n**Given:** K = 0.5, θ = 60 s, τ = 1200 s, τc = 300 s<br>**To find:** Kc, τI, separation\n\n**Model:** inner loop treated as fast and ideal.\n\n**Solution:** $K_c = (1/0.5)(1200/360) = 6.7$ K/K.\n\n$\\tau_I = \\min(1200,\\ 1440) = 1200$ s.\n\nSeparation: $300/50 = 6$\n\n$$\\boxed{K_c = 6.7\\ \\text{K/K},\\ \\tau_I = 1200\\ \\text{s}}$$\n\n**Check:** the ratio of 6 meets the 3–5× rule. ✓ A 0.75 K room error moves the setpoint 5 K: clamp it to 13–18 °C with anti-windup.\n\n:::tip A complete answer shows\n- Kc with units\n- τI\n- separation check\n- clamp\n:::\n\n**Where people slip:** tuning the outer loop first; the inner loop must be tuned and working before the outer is tested.\n\n**Going further:** with $\\tau_c = \\theta$ the gain would be 20 K/K and the setpoint would bang between its clamps.",
+  "scheme": [
+   {
+    "step": "Kc",
+    "marks": 2
+   },
+   {
+    "step": "τI",
+    "marks": 1
+   },
+   {
+    "step": "separation",
+    "marks": 1
+   },
+   {
+    "step": "clamp/anti-windup",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q20",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: where to put the sensor",
+  "stem": "A plant's supply-temperature loop has $|K|$ = 0.04 K/% and τ = 180 s. Its sensor can go near the chiller (θ = 10 s) or 60 m down a pipe at 1.2 m/s. Find the transport delay, then SIMC PI settings for both places.",
+  "hint": "Transport delay = length / velocity, added to θ.",
+  "model_answer": "**Approach:** dead time from transport, then SIMC.\n\n**Given:** |K| 0.04, τ 180 s, two θ<br>**To find:** delay, both tunings\n\n**Model:** plug flow in the pipe; the far sensor's θ ≈ 10 + 50 = 60 s.\n\n**Solution:** Delay $= 60/1.2 = 50$ s.\n\nNear: $K_c = 25\\times180/20 = 225$ %/K, $\\tau_I = \\min(180, 80) = 80$ s.\n\nFar: $K_c = 25\\times180/120$, $\\tau_I = 180$ s\n\n$$\\boxed{K_c = 37.5\\ \\text{\\%/K (far)}}$$\n\n**Check:** six times less gain and a slower reset: the far loop is six times slower. ✓\n\n:::tip A complete answer shows\n- the delay\n- both Kc\n- both τI\n:::\n\n**Where people slip:** treating transport delay as part of τ; it is pure dead time.\n\n**Going further:** put the control sensor near the plant and use the far sensor only for monitoring or a slow reset.",
+  "scheme": [
+   {
+    "step": "50 s delay",
+    "marks": 1
+   },
+   {
+    "step": "near settings",
+    "marks": 2
+   },
+   {
+    "step": "far settings",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "hv-ash-07-q21",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a fresh-air unit whose gain changes",
+  "stem": "*A coastal FAHU's leaving-air loop was bump-tested in August: $|K|$ = 0.04 K/%, θ = 30 s, τ = 150 s. In January a repeat test gives $|K|$ = 0.12 K/% with the same θ and τ.*",
+  "hint": "Loop gain is Kc times |K|.",
+  "parts": [
+   {
+    "stem": "SIMC gain from the August test ($\\tau_c = \\theta$)?",
+    "marks": 1,
+    "model_answer": "62.5 %/K."
+   },
+   {
+    "stem": "By what factor does the loop gain rise in January?",
+    "marks": 1,
+    "model_answer": "Three times."
+   },
+   {
+    "stem": "What does the loop do?",
+    "marks": 1,
+    "model_answer": "It behaves like a loop tuned three times too hot: it rings or oscillates."
+   },
+   {
+    "stem": "What setting works all year?",
+    "marks": 1,
+    "model_answer": "Tune at the high-gain end: 20.8 %/K, or schedule the gain with load."
+   }
+  ],
+  "model_answer": "**Approach:** SIMC, then compare loop gains.\n\n**(i)** $K_c = 25\\times150/60 = 62.5$ %/K.\n\n**(ii)** $0.12/0.04 = 3$.\n\n**(iii)** Loop gain triples: it oscillates.\n\n**(iv)** <mark>Tune at the high-gain end</mark>: $K_c = (1/0.12)(150/60) = 20.8$ %/K, or gain-schedule.\n\n**Check:** a loop tuned for the highest gain is merely sluggish elsewhere, never unstable. ✓\n\n:::tip A complete answer shows\n- summer Kc\n- gain ratio\n- behaviour\n- robust setting\n:::\n\n**Where people slip:** tuning on the design day and never retesting at low load."
+ },
+ {
+  "id": "hv-ash-07-q22",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: a split unit at mid load",
+  "stem": "*The office in the notes: 7 kW fixed-speed split, $C$ = 500 kJ/K, 1 K differential.*",
+  "hint": "Worst case at half load.",
+  "parts": [
+   {
+    "stem": "Worst-case cycling rate?",
+    "marks": 1,
+    "model_answer": "12.6 per hour."
+   },
+   {
+    "stem": "Differential for six starts an hour?",
+    "marks": 1,
+    "model_answer": "2.1 K."
+   },
+   {
+    "stem": "What do occupants notice?",
+    "marks": 1,
+    "model_answer": "A 2 K swing and poor humidity removal at short run times."
+   },
+   {
+    "stem": "Better fix?",
+    "marks": 1,
+    "model_answer": "An inverter unit that modulates."
+   }
+  ],
+  "model_answer": "**Approach:** cycling formula at $Q = Q_c/2$.\n\n**(i)** $7/(4\\times500\\times1)\\times3600 = 12.6$ /h.\n\n**(ii)** $\\Delta T = 12.6/6 = 2.1$ K.\n\n**(iii)** A noticeable swing; short runs also leave the coil too little time to drain and dry the air.\n\n**(iv)** <mark>Modulate instead of cycling</mark>: an inverter compressor.\n\n**Check:** rate falls in inverse proportion to ΔT. ✓\n\n:::tip A complete answer shows\n- N max\n- differential\n- comfort effect\n- fix\n:::\n\n**Where people slip:** widening the differential and calling it solved."
+ },
+ {
+  "id": "hv-ash-07-q23",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: choosing a valve",
+  "stem": "*A 150 kW coil runs at a 7 K ΔT; its coil and branch piping drop 30 kPa. Standard $K_v$ sizes are 25 and 40.*",
+  "hint": "Flow, then Kv for N = 0.5.",
+  "parts": [
+   {
+    "stem": "Design flow?",
+    "marks": 1,
+    "model_answer": "18.4 m³/h."
+   },
+   {
+    "stem": "Kv for an equal 30 kPa valve drop?",
+    "marks": 1,
+    "model_answer": "33.6."
+   },
+   {
+    "stem": "Authority with Kv 40 and with 25?",
+    "marks": 1,
+    "model_answer": "0.41 (21 kPa) and 0.64 (54 kPa)."
+   },
+   {
+    "stem": "Which do you pick?",
+    "marks": 1,
+    "model_answer": "Usually 40: 0.41 is acceptable and saves 33 kPa of pump head; 25 if the index circuit has head to spare."
+   }
+  ],
+  "model_answer": "**Approach:** flow, sizing, authority.\n\n**(i)** $150/(4.19\\times7) = 5.11$ kg/s = 18.4 m³/h.\n\n**(ii)** $18.4/\\sqrt{0.3} = 33.6$.\n\n**(iii)** $K_v$ 40: 21.2 kPa, $N$ = 0.41. $K_v$ 25: 54.2 kPa, $N$ = 0.64.\n\n**(iv)** <mark>Kv 40 unless the pump has head to spare</mark>; on the index circuit the extra 33 kPa is paid by every pump hour.\n\n**Check:** both lie between 0.25 and 0.7, a workable range. ✓\n\n:::tip A complete answer shows\n- flow\n- Kv\n- both authorities\n- a reasoned pick\n:::\n\n**Where people slip:** choosing the next size up by habit and ending with N below 0.25."
+ },
+ {
+  "id": "hv-ash-07-q24",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: the morning pull-down",
+  "stem": "*The supply-air loop from the notes ($K_c$ = 26.7 %/K, $\\tau_I$ = 120 s), without anti-windup, is saturated wide open for 15 minutes with a 4 K error during the morning start.*",
+  "hint": "Kc e t / τI.",
+  "parts": [
+   {
+    "stem": "Excess integral?",
+    "marks": 1,
+    "model_answer": "About 800 %."
+   },
+   {
+    "stem": "What happens when the air reaches setpoint?",
+    "marks": 1,
+    "model_answer": "The valve stays open and the supply air undershoots for many minutes."
+   },
+   {
+    "stem": "Fix in the controller?",
+    "marks": 1,
+    "model_answer": "Anti-windup: stop or back-calculate the integral at the output limits."
+   },
+   {
+    "stem": "Fix in the sequence?",
+    "marks": 1,
+    "model_answer": "Ramp the setpoint during start-up, or start the loop when the error is small."
+   }
+  ],
+  "model_answer": "**Approach:** integrate the error while saturated.\n\n**(i)** $26.7\\times4\\times900/120 = 800$ %.\n\n**(ii)** The integral must unwind before the valve moves: a long undershoot.\n\n**(iii)** <mark>Anti-windup at the output limits</mark>.\n\n**(iv)** A setpoint ramp keeps the error small.\n\n**Check:** twice the time at saturation, twice the windup. ✓\n\n:::tip A complete answer shows\n- the number\n- the effect\n- both fixes\n:::\n\n**Where people slip:** blaming the tuning instead of the missing anti-windup."
+ }
+]

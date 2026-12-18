@@ -160,6 +160,25 @@
    ]
   },
   {
+   "id": "pid-controller",
+   "word": "PI and PID controller",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pee-EYE, pee-eye-DEE kun-TROH-lur",
+   "short": "a controller with proportional, integral and sometimes derivative action",
+   "senses": [
+    {
+     "meaning": "A controller whose output is the gain times the error plus its integral over the reset time (PI), and sometimes plus its rate of change (PID); PI is the standard for HVAC loops.",
+     "example": "The DDC used a PI controller with 26.7 %/K and a 120 s reset time.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "integral-windup",
+    "proportional-band"
+   ]
+  },
+  {
    "id": "pitot-tube",
    "word": "pitot tube",
    "kind": "term",
@@ -464,6 +483,25 @@
    "related": [
     "decoupler",
     "variable-primary-flow"
+   ]
+  },
+  {
+   "id": "proportional-band",
+   "word": "proportional band",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pruh-POR-shuh-nul BAND",
+   "short": "the error span that moves a controller's output from 0 to 100 %",
+   "senses": [
+    {
+     "meaning": "The range of error over which a proportional controller drives its output through its full range; a 5 K band equals a gain of 20 % per kelvin.",
+     "example": "Narrowing the proportional band from 5 K to 2 K made the loop hunt.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "control-offset",
+    "pid-controller"
    ]
   },
   {

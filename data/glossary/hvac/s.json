@@ -249,6 +249,25 @@
    ]
   },
   {
+   "id": "setpoint",
+   "word": "setpoint",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SET-poynt",
+   "short": "the value a controller tries to hold",
+   "senses": [
+    {
+     "meaning": "The desired value of a controlled variable, such as 13 °C supply air or 24 °C room temperature; it may itself be reset by another loop or a schedule.",
+     "example": "Trim and respond raised the static-pressure setpoint when three boxes were wide open.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "feedback-loop",
+    "trim-and-respond"
+   ]
+  },
+  {
    "id": "settling-velocity",
    "word": "settling velocity",
    "kind": "term",

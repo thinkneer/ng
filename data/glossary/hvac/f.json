@@ -93,6 +93,25 @@
    ]
   },
   {
+   "id": "feedback-loop",
+   "word": "feedback loop",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FEED-bak loop",
+   "short": "a control loop that measures its output and corrects it",
+   "senses": [
+    {
+     "meaning": "A loop in which a sensor measures the controlled variable and the controller compares it with the setpoint and moves the valve, damper or fan to cut the error; without the feedback the loop is open and cannot correct disturbances.",
+     "example": "The feedback loop on the coil held 13 °C supply air when the entering air warmed.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "setpoint",
+    "pid-controller"
+   ]
+  },
+  {
    "id": "ficks-law",
    "word": "Fick's law",
    "kind": "term",

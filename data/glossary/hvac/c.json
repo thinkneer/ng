@@ -79,6 +79,25 @@
    ]
   },
   {
+   "id": "cascade-control",
+   "word": "cascade control",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kas-KAYD kun-TROHL",
+   "short": "an outer loop that sets the setpoint of an inner loop",
+   "senses": [
+    {
+     "meaning": "Two loops in series: the outer (master) loop, such as room temperature, sets the setpoint of a faster inner (slave) loop, such as supply-air temperature, which catches upsets before the outer variable sees them.",
+     "example": "In cascade control the room loop asked for 14 °C supply air and the coil loop delivered it.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "pid-controller",
+    "setpoint"
+   ]
+  },
+  {
    "id": "cavitation",
    "word": "cavitation",
    "kind": "term",
@@ -501,6 +520,24 @@
    "related": [
     "affinity-laws",
     "system-curve"
+   ]
+  },
+  {
+   "id": "control-offset",
+   "word": "control offset",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OF-set",
+   "short": "the steady error left by proportional-only control",
+   "senses": [
+    {
+     "meaning": "The steady difference between setpoint and measurement that a proportional controller keeps after a load change, equal to the disturbance divided by one plus the loop gain; integral action removes it.",
+     "example": "With P control the supply air settled 1 K above setpoint: an offset.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "proportional-band"
    ]
   },
   {
