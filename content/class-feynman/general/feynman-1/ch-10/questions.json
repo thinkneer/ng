@@ -1,0 +1,714 @@
+[
+ {
+  "id": "fy1-10-q01",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "You stand on the ground. The Earth pulls you down with your weight. Which force is the third-law partner of that pull?",
+  "options": [
+   "The ground pushing you up",
+   "Your pull on the Earth, upwards",
+   "Your push on the ground, downwards",
+   "Air pressure on you"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A third-law pair is the *same kind* of interaction acting on the *other* body: the Earth pulls you gravitationally, so you pull the Earth gravitationally, upwards, with the same size. The ground's push on you is a different (contact) force that happens to balance your weight; it is a second-law balance, not a third-law pair.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q02",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A 2 kg trolley at 3 m/s runs into a 1 kg trolley at rest and they stick. Their speed afterwards is",
+  "options": [
+   "1 m/s",
+   "1.5 m/s",
+   "2 m/s",
+   "3 m/s"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Momentum before $= 2\\times3 = 6$ kg m/s, shared by 3 kg: $v = 6/3 = 2$ m/s.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q03",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A snooker ball moving at 2 m/s hits an identical ball at rest head-on, elastically. Afterwards,",
+  "options": [
+   "both move at 1 m/s",
+   "the first stops; the second moves at 2 m/s",
+   "the first bounces back at 2 m/s",
+   "both stop"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** For equal masses an elastic head-on collision swaps the velocities: $v_1 = \\frac{m-m}{2m}u = 0$, $v_2 = \\frac{2m}{2m}u = u$. Option (a) keeps momentum but loses half the kinetic energy, so it cannot be elastic.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q04",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A 10 g bullet leaves a 4 kg rifle at 800 m/s. The rifle's recoil speed is",
+  "options": [
+   "0.2 m/s",
+   "2 m/s",
+   "20 m/s",
+   "3.2 m/s"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Total momentum stays zero: $4v = 0.010\\times800 = 8$ kg m/s, so $v = 2$ m/s.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q05",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** Forces between the parts of a system cannot change the system's total momentum.<br>**Reason (R):** Internal forces come in equal and opposite pairs, each acting for the same time.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true, and R explains A: each pair gives equal and opposite changes of momentum to two members, so the total is unchanged.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q06",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** When two lumps of clay collide and stick, their total kinetic energy is conserved.<br>**Reason (R):** When two lumps of clay collide and stick, their total momentum is conserved.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: a sticky collision turns part of the kinetic energy into heat and deformation. R is true: no outside force acts during the impact, so momentum is kept.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q07",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Two skaters of 50 kg and 75 kg stand at rest on smooth ice and push each other apart with a steady 150 N for 0.4 s. Find the speed of each afterwards.",
+  "model_answer": "**Approach:** each gets the same impulse $F\\Delta t$ (third law), in opposite directions.\n\nImpulse on each: $150\\times0.4 = 60$ kg m/s.\n\n$$v_{50} = \\frac{60}{50},\\quad v_{75} = \\frac{60}{75}$$\n\n$$\\boxed{1.2\\ \\text{m/s and}\\ 0.8\\ \\text{m/s, opposite ways}}$$\n\n**Check:** total momentum $50\\times1.2 - 75\\times0.8 = 0$, as at the start. ✓\n\n:::tip A complete answer shows\n- equal impulses of 60 kg m/s\n- both speeds with opposite directions\n:::\n\n**Where people slip:** giving the heavier skater the bigger push; the forces are equal, so the lighter one moves faster.",
+  "scheme": [
+   {
+    "step": "Equal impulses 60 kg m/s each",
+    "marks": 1
+   },
+   {
+    "step": "Speeds 1.2 m/s and 0.8 m/s, opposite",
+    "marks": 1
+   }
+  ],
+  "hint": "The push on each lasts the same time with the same size.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q08",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A 60-tonne rocket on the launch pad burns 250 kg of propellant a second and throws it out at 3000 m/s. Find the thrust, and decide whether the rocket lifts off and with what acceleration ($g = 9.8$ m/s²).",
+  "model_answer": "**Approach:** thrust is the exhaust's momentum per second, $F = \\mu u$; compare with the weight.\n\n$$F = 250\\times3000 = 7.5\\times10^5\\ \\text{N}$$\n\nWeight $= 60\\,000\\times9.8 = 5.88\\times10^5$ N, so the net upward force is $1.62\\times10^5$ N.\n\n$$a = \\frac{1.62\\times10^5}{6.0\\times10^4}$$\n\n$$\\boxed{F = 750\\ \\text{kN};\\ \\text{lifts off at } a \\approx 2.7\\ \\text{m/s}^2}$$\n\n**Check:** thrust/weight $\\approx 1.3$: a slow, realistic lift-off. ✓\n\n:::tip A complete answer shows\n- $F = \\mu u = 750$ kN\n- comparison with the weight 588 kN\n- $a \\approx 2.7$ m/s²\n:::\n\n**Where people slip:** forgetting the weight and taking $a = F/m = 12.5$ m/s².",
+  "scheme": [
+   {
+    "step": "Thrust 750 kN from μu",
+    "marks": 1
+   },
+   {
+    "step": "Net force over weight gives a ≈ 2.7 m/s²",
+    "marks": 1
+   }
+  ],
+  "hint": "Each second the rocket gives 250 kg of gas a speed of 3000 m/s.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q09",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 1,
+  "stem": "Sunlight near the Earth delivers 1361 W/m². Find the force on a 1 m² panel that absorbs it all, and on a 1 m² mirror facing the Sun.",
+  "model_answer": "**Approach:** light carries momentum $E/c$; the momentum arriving per second per m² is $I/c$.\n\nAbsorbed: momentum stops in the panel.\n\n$$F = \\frac{I}{c}A = \\frac{1361\\times1}{3.0\\times10^8}$$\n\n$$F = 4.5\\times10^{-6}\\ \\text{N}$$\n\nMirror: the light bounces back, so its momentum reverses and the change doubles.\n\n$$\\boxed{4.5\\times10^{-6}\\ \\text{N and}\\ 9.1\\times10^{-6}\\ \\text{N}}$$\n\n**Check:** about the weight of a grain of fine sand: tiny, as expected. ✓\n\n:::tip A complete answer shows\n- $p = E/c$, so force $= IA/c$\n- doubling for reflection\n:::\n\n**Where people slip:** using the same force for the mirror; a reversal is twice the change of a stop.",
+  "scheme": [
+   {
+    "step": "IA/c = 4.5 × 10⁻⁶ N absorbed",
+    "marks": 1
+   },
+   {
+    "step": "Doubled to 9.1 × 10⁻⁶ N for a mirror, with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Compare a ball caught with a ball that bounces back.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q10",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Estimate-style",
+  "stem": "A 60 kg person jumps straight up, leaving the ground at 3 m/s. Estimate the speed with which the Earth ($6.0\\times10^{24}$ kg) recoils, and say why nobody notices.",
+  "model_answer": "**Approach:** person + Earth is an isolated system; momenta equal and opposite.\n\n$$v_E = \\frac{60\\times3}{6.0\\times10^{24}}$$\n\n$$\\boxed{v_E \\approx 3\\times10^{-23}\\ \\text{m/s}}$$\n\nIn the 0.6 s flight the Earth moves less than $2\\times10^{-23}$ m, far smaller than a proton, and gravity then brings both back: the centre of mass never moves.\n\n**Check:** same momentum 180 kg m/s on both sides. ✓\n\n:::tip A complete answer shows\n- equal and opposite momenta\n- $3\\times10^{-23}$ m/s\n- why it is unobservable\n:::\n\n**Where people slip:** saying the Earth does not move at all; it does, by an unmeasurably small amount.",
+  "scheme": [
+   {
+    "step": "Equal and opposite momenta, 180 kg m/s",
+    "marks": 1
+   },
+   {
+    "step": "3 × 10⁻²³ m/s and why unnoticed",
+    "marks": 1
+   }
+  ],
+  "hint": "Your momentum up equals the Earth's momentum down."
+ },
+ {
+  "id": "fy1-10-q11",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A firework shell is at the top of its flight, moving horizontally at 20 m/s, when it bursts into two equal halves. One half falls straight down from rest (no horizontal speed). (a) Find the other half's horizontal speed. (b) Explain why the centre of mass of the pieces keeps following the shell's parabola.",
+  "model_answer": "**Approach:** the burst is internal; only gravity acts from outside, and it is vertical.\n\n**(a)** Horizontal momentum before: $m\\times20$. After: $\\tfrac m2\\times0 + \\tfrac m2\\times v$.\n\n$$\\boxed{v = 40\\ \\text{m/s}}$$\n\n**(b)** $dP/dt = F_\\text{ext}$ and the outside force is still just the total weight $mg$. So the centre of mass moves like a single body of mass $m$ under gravity: <mark>the burst cannot change its path</mark>, until a piece hits the ground and the ground's push joins in.\n\n**Check:** the two pieces leave from the same height with zero vertical speed, so they land together, at distances in the ratio 0 : 40 from below the burst; their average is the 20 m/s point the shell would have reached. ✓\n\n:::tip A complete answer shows\n- horizontal momentum kept\n- 40 m/s\n- centre of mass driven only by external forces\n:::\n\n**Where people slip:** giving each half the shell's full momentum, or thinking the burst bends the centre of mass's path; internal forces cannot.",
+  "scheme": [
+   {
+    "step": "Horizontal momentum conserved in the burst",
+    "marks": 1
+   },
+   {
+    "step": "Other half at 40 m/s",
+    "marks": 1
+   },
+   {
+    "step": "CM path set by external force only",
+    "marks": 1
+   }
+  ],
+  "hint": "Gravity is vertical, so the burst cannot change horizontal momentum.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q12",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A 1200 kg car at 20 m/s runs into a stationary 1800 kg car and they lock together. Find their common speed, the kinetic energy before and after, and the fraction lost. Where did it go?",
+  "model_answer": "**Approach:** momentum across the impact; kinetic energy only to see what is lost.\n\n$$v = \\frac{1200\\times20}{3000} = 8.0\\ \\text{m/s}$$\n\n$$K_0 = \\tfrac12\\times1200\\times20^2 = 240\\ \\text{kJ}$$\n\n$$K_1 = \\tfrac12\\times3000\\times8^2 = 96\\ \\text{kJ}$$\n\n$$\\boxed{v = 8.0\\ \\text{m/s};\\ 144\\ \\text{kJ lost} = 60\\,\\%}$$\n\nThe lost energy became <u>bent metal, heat and sound</u>; total energy is conserved, but not as kinetic energy.\n\n**Check:** fraction lost $= m_2/(m_1+m_2) = 1800/3000 = 0.6$. ✓\n\n:::tip A complete answer shows\n- common speed from momentum\n- both kinetic energies\n- 60 % lost and where it went\n:::\n\n**Where people slip:** using kinetic energy conservation to find the speed after a sticky impact.",
+  "scheme": [
+   {
+    "step": "v = 8.0 m/s from momentum",
+    "marks": 1
+   },
+   {
+    "step": "K = 240 kJ and 96 kJ",
+    "marks": 1
+   },
+   {
+    "step": "60 % lost to deformation and heat",
+    "marks": 1
+   }
+  ],
+  "hint": "Find the speed from momentum first, then compare the energies.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q13",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "On a space station there are no scales that work. A cart of unknown mass and a 2.0 kg standard cart are pushed apart by a spring from rest. The unknown cart moves off at 0.30 m/s and the standard at 0.45 m/s. Find the unknown mass and explain why the method does not need gravity.",
+  "model_answer": "**Approach:** from rest the total momentum stays zero, so $m_1v_1 = m_2v_2$ in size.\n\n$$m = \\frac{2.0\\times0.45}{0.30}$$\n\n$$\\boxed{m = 3.0\\ \\text{kg}}$$\n\nThe method compares <u>inertia</u>, how hard each body is to set moving, through equal and opposite pushes. Weight never enters, so it works in orbit where everything is weightless.\n\n**Check:** heavier cart, slower: 3.0 kg at 0.30 m/s against 2.0 kg at 0.45 m/s; both 0.90 kg m/s. ✓\n\n:::tip A complete answer shows\n- $m_1v_1 = m_2v_2$\n- 3.0 kg\n- inertia, not weight, is compared\n:::\n\n**Where people slip:** inverting the ratio and getting 1.3 kg.",
+  "scheme": [
+   {
+    "step": "Equal and opposite momenta",
+    "marks": 1
+   },
+   {
+    "step": "m = 3.0 kg",
+    "marks": 1
+   },
+   {
+    "step": "No gravity needed: compares inertia",
+    "marks": 1
+   }
+  ],
+  "hint": "Which cart must be heavier, the faster or the slower?",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q14",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Two identical blocks slide towards each other on ice, each at 1.5 m/s, and stick. (a) Use symmetry to say what happens. (b) In a second event one block is at rest and an identical block comes in at 3.0 m/s and sticks. Use a change of frame and part (a) to predict the stuck pair's speed, then check it with momentum.",
+  "model_answer": "**Approach:** symmetry in one frame, then shift the frame (Galilean relativity).\n\n**(a)** Nothing tells left from right, so the joined pair cannot move either way: <mark>it stops</mark>.\n\n**(b)** Watch the symmetric collision from a frame moving at 1.5 m/s to the left. In that frame the left block (at +1.5) appears to move at +3.0 m/s, the right block (at −1.5) appears at rest, and the stopped pair appears to move at +1.5 m/s. That is exactly the new event, so\n\n$$\\boxed{v = 1.5\\ \\text{m/s}}$$\n\n**Check:** $m\\times3.0 = 2m\\times1.5$. ✓ Momentum conservation and the frame argument agree.\n\n:::tip A complete answer shows\n- the pair stops by symmetry\n- the frame shift adds 1.5 m/s to every velocity\n- 1.5 m/s, checked with momentum\n:::\n\n**Where people slip:** shifting only one block's velocity; a frame change shifts every velocity by the same amount.",
+  "scheme": [
+   {
+    "step": "Symmetric case: pair at rest",
+    "marks": 1
+   },
+   {
+    "step": "Frame shift adds 1.5 m/s to all velocities",
+    "marks": 1
+   },
+   {
+    "step": "1.5 m/s, checked by momentum",
+    "marks": 1
+   }
+  ],
+  "hint": "Change frame so that the right-hand block is at rest.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q15",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "topic": "First principles: the elastic collision",
+  "stem": "A ball of mass $m_1$ moving at $u$ hits a ball of mass $m_2$ at rest, head-on and elastically. (a) Using conservation of momentum and of kinetic energy, find both speeds afterwards. (b) Show that the balls' relative speed is the same before and after. (c) Describe what happens when $m_1 = m_2$, $m_1 \\gg m_2$ and $m_1 \\ll m_2$, and give one real example of each.",
+  "model_answer": "**Approach:** two unknowns, two conservation laws.\n\n**(a)** Momentum: $m_1(u - v_1) = m_2v_2$. Energy: $m_1(u^2 - v_1^2) = m_2v_2^2$, that is $m_1(u - v_1)(u + v_1) = m_2v_2^2$. Divide the second by the first:\n\n$$u + v_1 = v_2$$\n\nPut back into momentum:\n\n$$v_1 = \\frac{m_1 - m_2}{m_1 + m_2}u,\\quad v_2 = \\frac{2m_1}{m_1 + m_2}u$$\n\n**(b)** $v_2 - v_1 = u$: <mark>they separate as fast as they approached</mark>.\n\n**(c)**\n- $m_1 = m_2$: $v_1 = 0$, $v_2 = u$, a swap (snooker straight hit).\n- $m_1 \\gg m_2$: $v_1 \\approx u$, $v_2 \\approx 2u$ (a bat hitting a ball; a truck hitting a pebble).\n- $m_1 \\ll m_2$: $v_1 \\approx -u$, $v_2 \\approx 0$ (a ball bouncing off a wall).\n\n$$\\boxed{v_1 = \\tfrac{m_1-m_2}{m_1+m_2}u,\\ v_2 = \\tfrac{2m_1}{m_1+m_2}u}$$\n\n**Check:** for $m_1 = 2$, $m_2 = 1$, $u = 3$: $v_1 = 1$, $v_2 = 4$. Momentum $6 = 2 + 4$ ✓; energy $9 = 1 + 8$ ✓.\n\n:::tip A complete answer shows\n- both conservation laws written\n- the factorising step to $u + v_1 = v_2$\n- both formulas\n- the three limits with examples\n:::\n\n**Where people slip:** solving the quadratic the long way and losing the trivial root $v_1 = u$ (no collision) in the algebra.\n\n**Going further:** in the centre-of-mass frame, show that each ball simply reverses its velocity. Why does that make (b) obvious?",
+  "scheme": [
+   {
+    "step": "Momentum and energy equations",
+    "marks": 1
+   },
+   {
+    "step": "Factor to u + v₁ = v₂",
+    "marks": 1
+   },
+   {
+    "step": "v₁ and v₂ formulas",
+    "marks": 1
+   },
+   {
+    "step": "Relative speed unchanged",
+    "marks": 1
+   },
+   {
+    "step": "Three limits with examples",
+    "marks": 1
+   }
+  ],
+  "hint": "Write energy as a difference of squares and divide by the momentum equation.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q16",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "topic": "First principles: slowing neutrons",
+  "stem": "A nuclear reactor needs its fast neutrons (about 2 MeV) slowed to about 0.025 eV. A neutron hits a nucleus of mass number $A$ (mass $A$ times the neutron's) at rest, head-on and elastically. (a) Show that the fraction of its kinetic energy it keeps is $\\left(\\frac{A-1}{A+1}\\right)^2$. (b) Evaluate this for hydrogen ($A = 1$), deuterium ($A = 2$) and carbon ($A = 12$). (c) How many head-on collisions with carbon would bring 2 MeV down to 0.025 eV? Why are light nuclei chosen to slow neutrons?",
+  "model_answer": "**Approach:** elastic collision with the target at rest (this lecture's result).\n\n**(a)** $v_1 = \\frac{1-A}{1+A}u$, so the kinetic energy kept is\n\n$$\\frac{K_1}{K_0} = \\left(\\frac{v_1}{u}\\right)^2 = \\left(\\frac{A-1}{A+1}\\right)^2$$\n\n**(b)** Hydrogen: 0 (all lost in one head-on hit). Deuterium: $1/9 = 0.11$. Carbon: $(11/13)^2 = 0.716$.\n\n**(c)** Need $0.716^n = 0.025/(2\\times10^6) = 1.25\\times10^{-8}$:\n\n$$n = \\frac{\\ln(1.25\\times10^{-8})}{\\ln0.716} \\approx 54$$\n\n$$\\boxed{\\text{about 55 head-on hits with carbon}}$$\n\nA light target takes away a large share of the energy at each hit; a heavy one hardly moves and the neutron bounces off almost as fast (a ball off a wall). So <mark>moderators use light nuclei</mark> such as hydrogen in water, deuterium in heavy water, or carbon in graphite.\n\n**Check:** $0.716^{55} \\approx 1.0\\times10^{-8}$ ✓. Real collisions are mostly glancing, which take away less, so the true number is larger.\n\n:::tip A complete answer shows\n- the fraction kept from $v_1$\n- the three values\n- about 54–55 collisions\n- why light targets work best\n:::\n\n**Where people slip:** using the speed ratio instead of its square for the energy.\n\n**Going further:** hydrogen stops a neutron best, yet many reactors prefer heavy water or graphite. Find out what hydrogen does to neutrons besides slowing them.",
+  "scheme": [
+   {
+    "step": "Energy fraction from v₁",
+    "marks": 1
+   },
+   {
+    "step": "Values 0, 0.11, 0.716",
+    "marks": 1
+   },
+   {
+    "step": "Equation 0.716ⁿ = 1.25 × 10⁻⁸",
+    "marks": 1
+   },
+   {
+    "step": "n ≈ 54–55",
+    "marks": 1
+   },
+   {
+    "step": "Light nuclei take more energy per hit",
+    "marks": 1
+   }
+  ],
+  "hint": "Square the ratio of the neutron's speed after to before.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q17",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "topic": "First principles: the ballistic pendulum",
+  "stem": "A 10 g bullet is fired into a 2.0 kg wooden block hanging on strings; it stays in, and the block swings up by 20 cm. (a) Find the bullet's speed. (b) Explain carefully why energy cannot be used through the impact but can be used for the swing. (c) What fraction of the bullet's kinetic energy ends up as heat?",
+  "model_answer": "**Approach:** two stages: a sticky collision (momentum), then a swing (energy).\n\n**(a)** Swing: $\\tfrac12V^2 = gh$:\n\n$$V = \\sqrt{2\\times9.8\\times0.20} = 1.98\\ \\text{m/s}$$\n\nImpact: $0.010\\,u = 2.010\\,V$:\n\n$$\\boxed{u \\approx 398\\ \\text{m/s}}$$\n\n**(b)** In the impact the bullet tears wood and heats it: kinetic energy is not conserved, but no outside horizontal force acts in that instant, so <u>momentum is</u>. In the swing, only gravity does work (the string pulls at right angles to the motion), so kinetic plus potential energy is conserved.\n\n**(c)** Kept fraction $= \\frac{m}{m+M} = \\frac{0.010}{2.010} = 0.5\\,\\%$, so\n\n$$\\text{heat} \\approx 99.5\\,\\%$$\n\n**Check:** bullet's $K = \\tfrac12\\times0.010\\times398^2 \\approx 790$ J; block's $K = \\tfrac12\\times2.01\\times1.98^2 \\approx 3.9$ J; ratio 0.5 %. ✓\n\n:::tip A complete answer shows\n- the swing speed 1.98 m/s\n- momentum across the impact, energy after it\n- bullet speed ≈ 398 m/s\n- 99.5 % turned to heat\n:::\n\n**Where people slip:** setting $\\tfrac12mu^2 = (m+M)gh$, which gives about 28 m/s, fourteen times too small.\n\n**Going further:** why does a ballistic pendulum work better with a heavy block than a light one? Think about how high it swings and how well you can measure it.",
+  "scheme": [
+   {
+    "step": "Swing speed from energy",
+    "marks": 1
+   },
+   {
+    "step": "Momentum across the impact",
+    "marks": 1
+   },
+   {
+    "step": "u ≈ 398 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Why energy fails in impact but works in swing",
+    "marks": 1
+   },
+   {
+    "step": "≈ 99.5 % to heat",
+    "marks": 1
+   }
+  ],
+  "hint": "Work backwards: first the swing, then the impact.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q18",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "topic": "First principles: the rocket equation",
+  "stem": "A rocket in empty space throws out exhaust at speed $u$ relative to itself. (a) By applying conservation of momentum to a small mass $dm$ of exhaust, show that $dv = -u\\,dm/m$ and hence $\\Delta v = u\\ln(m_0/m_1)$. (b) For $u = 3000$ m/s, find $\\Delta v$ when 90 % of the starting mass is propellant. (c) Reaching low orbit needs about 9.4 km/s including losses to gravity and air. What starting-to-final mass ratio would one stage need, and why are rockets built in stages?",
+  "model_answer": "**Approach:** in the rocket's frame at one instant, total momentum is zero before and after a small burn.\n\n**(a)** The rocket (mass $m$) throws out $|dm|$ backwards at $u$ and gains $dv$:\n\n$$m\\,dv = u\\,|dm| = -u\\,dm$$\n\n(the rocket's mass falls, $dm < 0$). Integrate from $m_0$ to $m_1$:\n\n$$\\Delta v = u\\ln\\frac{m_0}{m_1}$$\n\n**(b)** $m_0/m_1 = 10$:\n\n$$\\boxed{\\Delta v = 3000\\ln10 \\approx 6.9\\ \\text{km/s}}$$\n\n**(c)** $m_0/m_1 = e^{9400/3000} \\approx 23$: only about 4 % of the lift-off mass could be tank, engine and payload. Dropping empty tanks part-way means later stages do not waste thrust speeding up dead mass, so <mark>staging beats the logarithm</mark>.\n\n**Check:** $u\\ln(m_0/m_1)$ has the units of speed ✓; doubling the mass ratio adds only $u\\ln2 \\approx 2.1$ km/s: the logarithm is why rockets are mostly fuel.\n\n:::tip A complete answer shows\n- momentum balance for $dm$\n- the integral to $u\\ln(m_0/m_1)$\n- 6.9 km/s\n- mass ratio ≈ 23 and the reason for stages\n:::\n\n**Where people slip:** using the exhaust speed relative to the ground, which changes as the rocket speeds up.\n\n**Going further:** a rocket can end up faster than its own exhaust. What mass ratio does that need, and is anything paradoxical about it?",
+  "scheme": [
+   {
+    "step": "Momentum balance m dv = −u dm",
+    "marks": 1
+   },
+   {
+    "step": "Integration to u ln(m₀/m₁)",
+    "marks": 1
+   },
+   {
+    "step": "Δv ≈ 6.9 km/s",
+    "marks": 1
+   },
+   {
+    "step": "Mass ratio ≈ 23",
+    "marks": 1
+   },
+   {
+    "step": "Why staging helps",
+    "marks": 1
+   }
+  ],
+  "hint": "Look from the rocket's own frame just before a small puff of exhaust.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q19",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "topic": "First principles: sailing on sunlight",
+  "stem": "A spacecraft carries a perfectly reflecting square sail 100 m on a side; sail plus craft have a mass of 100 kg. Near the Earth, sunlight gives 1361 W/m². (a) Find the push of the light and the acceleration. (b) Estimate the speed gained in one year if the push stayed constant. (c) The Sun's gravity at the Earth's distance gives $5.9\\times10^{-3}$ m/s². Can this craft hover against the Sun? Both forces fall as $1/r^2$; find the largest mass per square metre of sail that could hover anywhere.",
+  "model_answer": "**Approach:** reflected light reverses its momentum: pressure $2I/c$.\n\n**(a)**\n\n$$F = \\frac{2IA}{c} = \\frac{2\\times1361\\times10^4}{3.0\\times10^8} = 0.091\\ \\text{N}$$\n\n$$a = \\frac{0.091}{100} = 9.1\\times10^{-4}\\ \\text{m/s}^2$$\n\n**(b)** $\\Delta v = a\\,t = 9.1\\times10^{-4}\\times3.16\\times10^7 \\approx 29$ km/s: tiny push, huge time.\n\n**(c)** Gravity on 100 kg: $100\\times5.9\\times10^{-3} = 0.59$ N, more than 0.091 N, so <u>it cannot hover</u>; the Sun wins. Since both fall as $1/r^2$, the balance does not depend on distance: hovering needs\n\n$$\\frac{m}{A} \\le \\frac{2I}{c\\,g_\\text{Sun}} = \\frac{9.1\\times10^{-6}}{5.9\\times10^{-3}}$$\n\n$$\\boxed{m/A \\le 1.5\\ \\text{g/m}^2}$$\n\nOur craft has $100/10^4 = 10$ g/m², about seven times too heavy.\n\n**Check:** $F/(mg) = 0.091/0.59 = 0.15 = 1.5/10$. ✓\n\n:::tip A complete answer shows\n- $2IA/c = 0.091$ N and $a$\n- about 29 km/s in a year\n- comparison with gravity\n- the distance-free limit 1.5 g/m²\n:::\n\n**Where people slip:** using $I/c$ for a mirror, or forgetting that both forces weaken together.\n\n**Going further:** a sail need not hover to be useful. How could tilting it let the craft spiral inward or outward round the Sun?",
+  "scheme": [
+   {
+    "step": "Force 0.091 N with 2I/c",
+    "marks": 1
+   },
+   {
+    "step": "a = 9.1 × 10⁻⁴ m/s²",
+    "marks": 1
+   },
+   {
+    "step": "≈ 29 km/s in a year",
+    "marks": 1
+   },
+   {
+    "step": "Gravity 0.59 N wins",
+    "marks": 1
+   },
+   {
+    "step": "Hover limit ≈ 1.5 g/m²",
+    "marks": 1
+   }
+  ],
+  "hint": "A mirror reverses the light's momentum.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q20",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 1,
+  "topic": "First principles: why nothing reaches light speed",
+  "stem": "An electron has rest mass $9.11\\times10^{-31}$ kg. (a) Find its momentum at $0.9c$, by the relativistic formula and by $m_0v$. (b) A steady force acts on it, so its momentum grows as $p = Ft$. By solving $p = m_0v/\\sqrt{1 - v^2/c^2}$ for $v$, show that $v = \\dfrac{p}{\\sqrt{m_0^2 + p^2/c^2}}$, and find $v/c$ when $p = m_0c$ and $p = 10\\,m_0c$. (c) Explain in words why a steady force can never bring it to light speed.",
+  "model_answer": "**Approach:** momentum, not speed, is what a force adds at a steady rate.\n\n**(a)** $\\gamma = 1/\\sqrt{1 - 0.81} = 2.29$.\n\n$$p = \\gamma m_0v$$\n\n$$p = 2.29\\times9.11\\times10^{-31}\\times2.70\\times10^8$$\n\n$$p = 5.6\\times10^{-22}\\ \\text{kg m/s}$$\n\nNewtonian $m_0v = 2.5\\times10^{-22}$ kg m/s: less than half.\n\n**(b)** Square: $p^2(1 - v^2/c^2) = m_0^2v^2$, so $p^2 = v^2(m_0^2 + p^2/c^2)$ and\n\n$$v = \\frac{p}{\\sqrt{m_0^2 + p^2/c^2}}$$\n\n$p = m_0c$: $v = c/\\sqrt2$; $p = 10\\,m_0c$: $v = 10c/\\sqrt{101}$.\n\n$$\\boxed{v = 0.707c\\ \\text{and}\\ 0.995c}$$\n\n**(c)** The force keeps adding momentum at the same rate for ever, but as $p$ grows the formula's denominator grows almost as fast, so <mark>$v$ creeps towards $c$ without reaching it</mark>. More push gives more momentum, almost no more speed.\n\n**Check:** small $p$: $v \\approx p/m_0$, the everyday result. ✓ Large $p$: $v \\to c$. ✓\n\n:::tip A complete answer shows\n- both momenta\n- the algebra to $v(p)$\n- 0.707c and 0.995c\n- why $c$ is a limit\n:::\n\n**Where people slip:** taking $v = Ft/m_0$, which passes $c$ after a finite time.\n\n**Going further:** particle accelerators push electrons to energies thousands of times $m_0c^2$. Estimate how close to $c$ that brings them.",
+  "scheme": [
+   {
+    "step": "p = 5.6 × 10⁻²² vs 2.5 × 10⁻²² kg m/s",
+    "marks": 1
+   },
+   {
+    "step": "Algebra to v(p)",
+    "marks": 1
+   },
+   {
+    "step": "0.707c",
+    "marks": 1
+   },
+   {
+    "step": "0.995c",
+    "marks": 1
+   },
+   {
+    "step": "Explanation of the limit",
+    "marks": 1
+   }
+  ],
+  "hint": "Square both sides and collect the v² terms.",
+  "label": "Lecture-style"
+ },
+ {
+  "id": "fy1-10-q21",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "*Newton's cradle: a row of identical steel balls hangs touching. Pull one ball aside and release it: exactly one ball flies out at the other end, at the same speed.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: which two conservation laws act in each collision, and why both?",
+    "marks": 1,
+    "model_answer": "Momentum (no outside horizontal force during the brief impact) and kinetic energy (steel balls bounce almost elastically)."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what are we taking as given about the balls and the impacts?",
+    "marks": 1,
+    "model_answer": "Identical masses; perfectly elastic; the impact passes along the row; strings do no work during it."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: one ball comes in at u. Compare 'one ball out at u' with 'two balls out at u/2'.",
+    "marks": 1,
+    "model_answer": "Both give momentum mu. Energy: one ball ½mu²; two balls 2 × ½m(u/2)² = ¼mu², half: not allowed. Only one ball at u keeps both."
+   },
+   {
+    "id": "iv",
+    "stem": "Check and what if: two balls released together. What comes out, and why?",
+    "marks": 1,
+    "model_answer": "Two balls at u: the only way to keep momentum 2mu and energy mu² with equal balls is two balls out at u."
+   }
+  ],
+  "model_answer": "**Approach:** each impact must keep both momentum and kinetic energy.\n\n**(i) Model:** momentum (impulsive, internal forces only) and kinetic energy (elastic steel).\n\n**(ii) Assumptions:** equal masses, elastic, strings vertical during impact.\n\n**(iii) Work it out:** incoming momentum $mu$, energy $\\tfrac12mu^2$.\n\n$$\\text{two at } \\tfrac u2:\\ p = mu,\\ K = \\tfrac14mu^2$$\n\nThat keeps momentum but <mark>loses half the energy</mark>, so it cannot happen in an elastic system.\n\n$$\\boxed{\\text{one ball out at } u}$$\n\n**(iv) What if:** two in at $u$ means two out at $u$, by the same reasoning.\n\n**Check:** this is the equal-mass swap of 10-4 passed along the row. ✓\n\n:::tip A complete answer shows\n- both conservation laws\n- the energy test that rules out two at u/2\n- the two-ball case\n:::\n\n**Where people slip:** thinking momentum alone decides the outcome; many outcomes keep momentum.\n\n**Going further:** real cradles slowly settle into all balls swinging together. Which assumption is failing?",
+  "scheme": [
+   {
+    "step": "Momentum and kinetic energy both conserved",
+    "marks": 1
+   },
+   {
+    "step": "Assumptions stated",
+    "marks": 1
+   },
+   {
+    "step": "Two at u/2 halves the energy: ruled out",
+    "marks": 1
+   },
+   {
+    "step": "Two in, two out at u",
+    "marks": 1
+   }
+  ],
+  "hint": "Many outcomes keep momentum. Which also keep kinetic energy?",
+  "topic": "First principles: why one ball flies out"
+ },
+ {
+  "id": "fy1-10-q22",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "*A 1500 kg car hits a 1000 kg parked car. They lock together and skid 12 m before stopping. Road tests give a friction coefficient of 0.7 for skidding tyres. An investigator wants the first car's speed.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: split the event into stages and name the law for each.",
+    "marks": 1,
+    "model_answer": "Stage 1, the impact: momentum. Stage 2, the skid: friction force μ(m₁+m₂)g does work, so v² = 2μgd."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what are we taking as fixed?",
+    "marks": 1,
+    "model_answer": "Impact very short (friction during it negligible); constant μ; level road; locked wheels."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: the speed just after impact and the first car's speed before it.",
+    "marks": 1,
+    "model_answer": "V = √(2 × 0.7 × 9.8 × 12) = 12.8 m/s; u = (2500/1500) × 12.8 = 21.4 m/s ≈ 77 km/h."
+   },
+   {
+    "id": "iv",
+    "stem": "Check and what if: if the investigator had wrongly used kinetic energy through the impact, would the speed come out higher or lower?",
+    "marks": 1,
+    "model_answer": "½(1500)u² = ½(2500)V² gives u = 16.6 m/s, too low: energy was lost in the crash."
+   }
+  ],
+  "model_answer": "**Approach:** momentum through the crash, energy (work of friction) for the skid.\n\n**(i) Model:** impact: $m_1u = (m_1 + m_2)V$. Skid: $V^2 = 2\\mu gd$.\n\n**(ii) Assumptions:** short impact, constant $\\mu$, level road.\n\n**(iii) Work it out:**\n\n$$V = \\sqrt{2\\times0.7\\times9.8\\times12} = 12.8\\ \\text{m/s}$$\n\n$$u = \\frac{2500}{1500}\\times12.8$$\n\n$$\\boxed{u \\approx 21.4\\ \\text{m/s} \\approx 77\\ \\text{km/h}}$$\n\n**(iv) What if:** energy through the impact would give $u = 12.8\\sqrt{2500/1500} = 16.6$ m/s, <u>an underestimate</u>, because the crash turned kinetic energy into bent metal.\n\n**Check:** units ✓; the momentum method gives the larger speed, as it must. ✓\n\n:::tip A complete answer shows\n- two stages, two laws\n- 12.8 m/s after impact\n- about 21 m/s (77 km/h) before\n- why energy across the impact underestimates\n:::\n\n**Where people slip:** using one law for the whole event.\n\n**Going further:** how would the answer change if the parked car had its handbrake off and rolled freely instead of skidding?",
+  "scheme": [
+   {
+    "step": "Two stages: momentum, then friction work",
+    "marks": 1
+   },
+   {
+    "step": "Assumptions stated",
+    "marks": 1
+   },
+   {
+    "step": "V = 12.8 m/s, u ≈ 21.4 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Energy method underestimates, with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Work backwards from the skid."
+ },
+ {
+  "id": "fy1-10-q23",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "*An 80 kg astronaut floats 20 m from the space station, at rest relative to it, with a 2.0 kg tool and no thruster.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what is conserved, and what can the astronaut do?",
+    "marks": 1,
+    "model_answer": "Total momentum of astronaut + tool is zero and stays zero: throwing the tool away from the station sends the astronaut towards it."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what are we ignoring?",
+    "marks": 1,
+    "model_answer": "Gravity differences across 20 m, the station's motion relative to the astronaut, and air; the throw is short."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: the tool is thrown at 6.0 m/s. Find the astronaut's speed and the time to reach the station.",
+    "marks": 1,
+    "model_answer": "v = 2.0 × 6.0/80 = 0.15 m/s; t = 20/0.15 ≈ 133 s, a little over 2 minutes."
+   },
+   {
+    "id": "iv",
+    "stem": "Check and what if: how would the trip change if the astronaut threw the 2.0 kg tool at 6.0 m/s *towards* the station?",
+    "marks": 1,
+    "model_answer": "The astronaut would drift away at 0.15 m/s: the throw direction is everything."
+   }
+  ],
+  "model_answer": "**Approach:** the astronaut and tool form an isolated system starting at rest.\n\n**(i) Model:** $Mv = m_tw$ in size, opposite directions.\n\n**(ii) Assumptions:** isolated, starting at rest relative to the station.\n\n**(iii) Work it out:**\n\n$$v = \\frac{2.0\\times6.0}{80} = 0.15\\ \\text{m/s},\\quad t = \\frac{20}{0.15}$$\n\n$$\\boxed{v = 0.15\\ \\text{m/s},\\ t \\approx 133\\ \\text{s}}$$\n\n**(iv) What if:** thrown towards the station, the astronaut moves away. <mark>Throw away from where you want to go.</mark>\n\n**Check:** both momenta 12 kg m/s. ✓\n\n:::tip A complete answer shows\n- the recoil equation\n- 0.15 m/s and about 133 s\n- the correct throwing direction\n:::\n\n**Where people slip:** thinking that swimming motions with arms and legs can move the astronaut; they only move parts against each other.\n\n**Going further:** the astronaut could instead throw the tool in two halves. Is the final speed the same? Compare with how a rocket works.",
+  "scheme": [
+   {
+    "step": "Momentum of astronaut + tool stays zero",
+    "marks": 1
+   },
+   {
+    "step": "Assumptions stated",
+    "marks": 1
+   },
+   {
+    "step": "0.15 m/s and ≈ 133 s",
+    "marks": 1
+   },
+   {
+    "step": "Throw away from the station",
+    "marks": 1
+   }
+  ],
+  "hint": "The astronaut and the tool start with zero total momentum."
+ },
+ {
+  "id": "fy1-10-q24",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "*A 60 kg person stands at one end of a 240 kg boat floating at rest on still water, and walks 4.0 m to the other end.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what is fixed while the person walks, and why?",
+    "marks": 1,
+    "model_answer": "No horizontal outside force (water drag ignored), so total momentum stays zero and the centre of mass of person + boat stays put."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what are we ignoring?",
+    "marks": 1,
+    "model_answer": "Water drag on the boat while the person walks, wind; the boat moves only along its length."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: how far does the boat move, and how far does the person move relative to the shore?",
+    "marks": 1,
+    "model_answer": "Person moves 4.0 − d, boat d the other way: 60(4.0 − d) = 240d, so d = 0.80 m; person moves 3.2 m."
+   },
+   {
+    "id": "iv",
+    "stem": "Check and what if: the person stops at the far end. What does the boat do, and what would real water change?",
+    "marks": 1,
+    "model_answer": "The boat stops when the person stops (total momentum zero). Real drag lets the water push a little, so the boat ends slightly less displaced and may drift."
+   }
+  ],
+  "model_answer": "**Approach:** an isolated system starting at rest keeps its centre of mass fixed.\n\n**(i) Model:** $\\sum m\\,\\Delta x = 0$.\n\n**(ii) Assumptions:** no water drag or wind.\n\n**(iii) Work it out:** person moves $4.0 - d$ forward relative to shore, boat $d$ back.\n\n$$60(4.0 - d) = 240d$$\n\n$$\\boxed{d = 0.80\\ \\text{m};\\ \\text{person moves } 3.2\\ \\text{m}}$$\n\n**(iv) What if:** when the person stops, <u>the boat stops too</u>: momentum is still zero. Drag adds a small outside force and spoils the exact answer.\n\n**Check:** $60\\times3.2 = 240\\times0.80 = 192$ kg m. ✓\n\n:::tip A complete answer shows\n- centre of mass fixed\n- the shift equation\n- 0.80 m and 3.2 m\n- boat stops when the person stops\n:::\n\n**Where people slip:** taking 4.0 m as the person's motion relative to the shore; it is relative to the boat.\n\n**Going further:** a person in a stuck lift cannot reach a button 10 cm too high by jumping and staying up. Why can the boat trick not lift them either?",
+  "scheme": [
+   {
+    "step": "Centre of mass stays fixed",
+    "marks": 1
+   },
+   {
+    "step": "Assumptions stated",
+    "marks": 1
+   },
+   {
+    "step": "d = 0.80 m, person 3.2 m",
+    "marks": 1
+   },
+   {
+    "step": "Boat stops when person stops",
+    "marks": 1
+   }
+  ],
+  "hint": "The 4.0 m is measured along the boat, which itself moves.",
+  "topic": "First principles: the centre of mass stays put"
+ }
+]
