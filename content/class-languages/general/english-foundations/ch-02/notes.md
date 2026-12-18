@@ -252,7 +252,7 @@ title: Hear the pairs Hindi ears merge
 word: vest | /vest/ | upper teeth on the lower lip | content/class-languages/general/english-foundations/ch-02/audio/vest.mp3
 word: west | /west/ | rounded lips, no teeth
 word: thin | /θɪn/ | tongue between the teeth, air never stops
-word: tin | /tɪn/ | tongue on the ridge, a stop
+word: tin | /tɪn/ | tongue on the ridge, a stop | content/class-languages/general/english-foundations/ch-02/audio/tin.mp3
 word: measure | /ˈmeʒə/ | the voiced /ʒ/, not ज
 note: Say each pair in front of a mirror. Then write the pair and one line on what your lips or tongue do differently.
 ```

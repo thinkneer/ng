@@ -1,0 +1,103 @@
+[
+ {
+  "id": "word-tree",
+  "kind": "figure",
+  "title": "A word built in layers",
+  "svg": "ref: notes#e04-word-tree",
+  "back": "believe → believable → unbelievable → unbelievably: each joining makes a real word.",
+  "stars": 3
+ },
+ {
+  "id": "free-bound",
+  "kind": "compare",
+  "title": "Free and bound",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"happy stands alone; un- and -ness must attach\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"58\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">un<tspan fill=\"#E0B400\"> happy </tspan>ness</text><path d=\"M70,70 v12 M120,70 v12 M176,70 v12\" stroke-width=\"0.8\"/><text x=\"70\" y=\"98\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">bound</text><text x=\"120\" y=\"98\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">free</text><text x=\"176\" y=\"98\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">bound</text></svg>",
+  "back": "Free morphemes stand alone (happy); bound ones must attach (un-, -ness, -s).",
+  "stars": 3
+ },
+ {
+  "id": "infl-deriv",
+  "kind": "compare",
+  "title": "walks or walker?",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"walk plus s stays a verb; walk plus er becomes a noun\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"46\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">walk + s</text><text x=\"174\" y=\"46\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">walk + er</text><path d=\"M66,56 v18 M174,56 v18\" stroke-width=\"0.8\"/><text x=\"66\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">still a verb</text><text x=\"174\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">a new noun</text></svg>",
+  "back": "Inflection fits a word to its sentence (walks). Derivation makes a new word (walker).",
+  "stars": 3
+ },
+ {
+  "id": "eight-endings",
+  "kind": "mnemonic",
+  "title": "The eight endings",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Two noun, four verb and two adjective endings\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><g class=\"u\"><circle cx=\"30\" cy=\"56\" r=\"9\"/><circle cx=\"56\" cy=\"56\" r=\"9\"/><circle cx=\"82\" cy=\"56\" r=\"9\"/><circle cx=\"108\" cy=\"56\" r=\"9\"/><circle cx=\"134\" cy=\"56\" r=\"9\"/><circle cx=\"160\" cy=\"56\" r=\"9\"/><circle cx=\"186\" cy=\"56\" r=\"9\"/><circle cx=\"212\" cy=\"56\" r=\"9\"/></g><text x=\"43\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">noun</text><text x=\"121\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">verb</text><text x=\"199\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">adjective</text><path d=\"M69,44 V68 M173,44 V68\" stroke=\"#E0B400\" stroke-width=\"1\"/></svg>",
+  "back": "Noun: -s, 's. Verb: -s, -ed, -ing, -en. Adjective: -er, -est. Every other affix is derivation.",
+  "stars": 2
+ },
+ {
+  "id": "in-faces",
+  "kind": "compare",
+  "title": "The four faces of in-",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"im-possible, il-legal, ir-regular, in-active\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">im</tspan>possible</text><text x=\"174\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">il</tspan>legal</text><text x=\"66\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">ir</tspan>regular</text><text x=\"174\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">in</tspan>active</text><path d=\"M120,20 V100 M30,62 H210\" stroke-width=\"0.5\" opacity=\"0.5\"/></svg>",
+  "back": "im- before b, m, p; il- before l; ir- before r; in- elsewhere. Hence two l's in illegal.",
+  "stars": 3
+ },
+ {
+  "id": "suffix-class",
+  "kind": "formula",
+  "title": "The suffix names the class",
+  "tex": "\\begin{gathered}\\text{kind}\\mathbf{ness}\\;(n)\\\\ \\text{hope}\\mathbf{ful}\\;(adj)\\\\ \\text{modern}\\mathbf{ise}\\;(v)\\end{gathered}",
+  "legend": [
+   "-ness = noun",
+   "-ful = adjective",
+   "-ise = verb"
+  ],
+  "back": "Prefixes change meaning; suffixes change class. -ly usually marks an adverb.",
+  "stars": 3
+ },
+ {
+  "id": "blend",
+  "kind": "process",
+  "title": "Blending",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"smoke and fog fuse into smog\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"60\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">sm</tspan>oke</text><text x=\"180\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">f<tspan fill=\"#E0B400\">og</tspan></text><path d=\"M72,50 L112,76 M168,50 L128,76\" stroke-width=\"0.9\"/><text x=\"120\" y=\"98\" font-size=\"20\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">sm<tspan>og</tspan></text></svg>",
+  "back": "Start of one word + end of another: smog, brunch, motel.",
+  "stars": 2
+ },
+ {
+  "id": "clipping",
+  "kind": "process",
+  "title": "Clipping",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"laboratory cut down to lab\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"46\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">lab</tspan>oratory</text><path d=\"M104,30 V58\" stroke=\"#E0B400\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"120\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">lab · exam · flu · ad</text></svg>",
+  "back": "A long word cut short: laboratory → lab, examination → exam, influenza → flu.",
+  "stars": 2
+ },
+ {
+  "id": "conversion",
+  "kind": "compare",
+  "title": "Conversion",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"a text and to text: same form, new class\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a text</text><text x=\"174\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">to text</text><text x=\"66\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">noun</text><text x=\"174\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">verb</text><path d=\"M102,46 H136 M130,42 L136,46 L130,50\" stroke-width=\"0.9\"/></svg>",
+  "back": "Same form, new class: a text → to text; Google → to google; a chair → to chair.",
+  "stars": 2
+ },
+ {
+  "id": "back-formation",
+  "kind": "compare",
+  "title": "Back-formation",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"editor came first, edit was cut from it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">edit<tspan fill=\"#E0B400\">or</tspan></text><text x=\"176\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">edit</text><path d=\"M104,46 H140 M134,42 L140,46 L134,50\" stroke-width=\"0.9\"/><text x=\"70\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">older</text><text x=\"176\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">newer</text></svg>",
+  "back": "A false suffix cut off: editor → edit, burglar → burgle, babysitter → babysit.",
+  "stars": 2
+ },
+ {
+  "id": "roots",
+  "kind": "compare",
+  "title": "Roots that open words",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Roots port, dict, graph, bio with meanings\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">port: carry</text><text x=\"174\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">dict: say</text><text x=\"66\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">graph: write</text><text x=\"174\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">bio: life</text><path d=\"M30,48 H102\" stroke=\"#E0B400\" stroke-width=\"1\"/></svg>",
+  "back": "port carry · dict say · graph write · bio life · scrib write · tele far.",
+  "stars": 2
+ },
+ {
+  "id": "decode",
+  "kind": "process",
+  "title": "Reading an unknown word",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"inaudible split into in, aud, ible\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"52\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">in</text><text x=\"118\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">aud</text><text x=\"188\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ible</text><path d=\"M80,36 V66 M152,36 V66\" stroke-width=\"0.6\"/><text x=\"52\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">not</text><text x=\"118\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">hear</text><text x=\"188\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">able to be</text></svg>",
+  "back": "Root first, then prefix, then suffix, then check in the sentence: inaudible = not able to be heard.",
+  "stars": 3
+ }
+]
