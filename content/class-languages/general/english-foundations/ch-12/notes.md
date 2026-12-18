@@ -138,14 +138,14 @@ A [[conditional]] sentence has two parts: an *if*-clause that states a condition
 <rect x="137" y="118" width="157" height="22" rx="4" class="u"/>
 <text x="143" y="133" font-size="10" fill="currentColor" stroke="none" text-anchor="start">second</text>
 <rect x="58" y="146" width="72" height="22" rx="4" stroke="#E0B400" stroke-width="1.4"/>
-<text x="64" y="161" font-size="10" fill="currentColor" stroke="none" text-anchor="start" fill="#E0B400">third</text>
+<text x="64" y="161" font-size="10" stroke="none" text-anchor="start" fill="#E0B400">third</text>
 <text x="54" y="194" font-size="9" fill="currentColor" stroke="none" text-anchor="end" font-weight="bold">zero:</text>
 <text x="60" y="194" font-size="9" fill="currentColor" stroke="none" text-anchor="start">if + present → present</text>
 <text x="54" y="206" font-size="9" fill="currentColor" stroke="none" text-anchor="end" font-weight="bold">first:</text>
 <text x="60" y="206" font-size="9" fill="currentColor" stroke="none" text-anchor="start">if + present → will</text>
 <text x="54" y="218" font-size="9" fill="currentColor" stroke="none" text-anchor="end" font-weight="bold">second:</text>
 <text x="60" y="218" font-size="9" fill="currentColor" stroke="none" text-anchor="start">if + past → would</text>
-<text x="54" y="230" font-size="9" fill="currentColor" stroke="none" text-anchor="end" font-weight="bold" fill="#E0B400">third:</text>
+<text x="54" y="230" font-size="9" stroke="none" text-anchor="end" font-weight="bold" fill="#E0B400">third:</text>
 <text x="60" y="230" font-size="9" fill="currentColor" stroke="none" text-anchor="start">if + had + participle → would have + participle</text>
 </svg>
 <figcaption>The four conditionals, by time and by reality. The dashed lane holds what is imagined, not real; the third conditional (gold) is the language of regret.</figcaption>

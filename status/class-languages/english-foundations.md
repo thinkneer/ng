@@ -32,9 +32,9 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 | 4 The sentence | 11 | The clause and its five patterns | 1 Jan | ✓ 18 Dec |
 | | 12 | Joining clauses: relatives, reports and conditions | 1 Jan | ✓ 18 Dec |
 | | 13 | Punctuation and correcting sentences | 1 Jan | ✓ 18 Dec |
-| 5 Style | 14 | Idioms and phrasal verbs | 4 Jan | |
-| | 15 | Figures of speech | 4 Jan | |
-| | 16 | The paragraph and plain prose | 4 Jan | |
+| 5 Style | 14 | Idioms and phrasal verbs | 4 Jan | ✓ 18 Dec |
+| | 15 | Figures of speech | 4 Jan | ✓ 18 Dec |
+| | 16 | The paragraph and plain prose | 4 Jan | ✓ 18 Dec |
 | 6 Poetic craft | 17 | Metre and rhythm | 7 Jan | |
 | | 18 | Form, tone and imagery | 7 Jan | |
 | | | Final read-through on a phone, links, roadmap | 8 Jan | |
@@ -54,6 +54,8 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 
 - 18 Dec 2026, batch 4: Step 4 complete (two weeks early): ch-11 The clause and its five patterns (slot-row figure SV → SVOC, objects vs complements, agreement with the real subject, simple/compound/complex, English SVO vs Hindi SOV), ch-12 Joining clauses (relative pronouns, defining vs non-defining and the comma-handles test, reported speech and backshift with the Hindi कि contrast, a time × reality chart of the four conditionals, mixed conditionals, unless / in case), ch-13 Punctuation and correcting sentences (five ways to join two main clauses with the comma splice in gold, comma jobs, semicolon, colon, dash, apostrophe and its/it's, hyphen, proofreading in five passes, dangling modifiers); each with notes, Must know, Key rules, 24 problems and 12 cards; 33 new Dictionary entries plus English senses on 8 existing ones. Recordings of *thin* and *measure* added to ch-02. build-index 0 warnings; content-check 0 FAIL / 0 WARN; smoke OK.
 
+- 18 Dec 2026, batch 5: Step 5 complete (over two weeks early): ch-14 Idioms and phrasal verbs (literal to figurative, dead metaphors and clichés, mixed metaphors, separable vs inseparable phrasal verbs with the pronoun-between rule in a figure, register), ch-15 Figures of speech (tenor / vehicle / ground in a Venn figure, simile and metaphor, personification, antithesis, oxymoron vs paradox, three ironies, sound devices, hyperbole and litotes, metonymy and synecdoche, name → quote → unpack → effect, English names beside अलंकार), ch-16 The paragraph and plain prose (paragraph shape with the topic sentence in gold, unity, PEEL, cohesion vs coherence, linkers by job, nominalisation, end-focus, plain English that stays formal, revising in four rounds); each with notes, Must know, Key rules, 24 problems and 12 cards; 19 new Dictionary entries plus English senses on 11 existing ones. Gold labels in the ch-12 and ch-13 figures fixed (a duplicate fill showed them white). build-index 0 warnings; content-check 0 FAIL / 0 WARN (ch-12–16); smoke OK. Commons still 429 for *west*.
+
 ## What's next
-- Step 5 (ch-14 Idioms and phrasal verbs, ch-15 Figures of speech, ch-16 The paragraph and plain prose), due 4 Jan; then step 6 (ch-17–18, due 7 Jan) and the read-through on 8 Jan.
+- Step 6 (ch-17 Metre and rhythm, ch-18 Form, tone and imagery; unit F, colour 4A4E8C), due 7 Jan; then the final read-through on 8 Jan.
 - Words already in the Dictionary that later chapters can link: clause, subordinate-clause, conjunction, subordinating-conjunction, parallelism, subjunctive, hypothetical, passive-voice, agent, transitive-verb, suffix and prefix (English sense), compound-word, metaphor, simile, metre, rhythm, etymology, register.
