@@ -94,6 +94,24 @@
    ]
   },
   {
+   "id": "integral-windup",
+   "word": "integral windup",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-ti-grul WYND-up",
+   "short": "integral action growing while the output is saturated",
+   "senses": [
+    {
+     "meaning": "The build-up of a PI controller's integral term while its output sits at a limit; when the error reverses the stored integral must unwind first, causing a long overshoot. Anti-windup stops it.",
+     "example": "Integral windup during the morning pull-down kept the valve open long after the air was cold.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "pid-controller"
+   ]
+  },
+  {
    "id": "integrated-part-load-value",
    "word": "integrated part load value (IPLV)",
    "kind": "term",

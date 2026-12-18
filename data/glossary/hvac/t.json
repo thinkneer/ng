@@ -318,6 +318,24 @@
    ]
   },
   {
+   "id": "time-constant",
+   "word": "time constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TYM KON-stunt",
+   "short": "the time a first-order process takes to make 63 % of a change",
+   "senses": [
+    {
+     "meaning": "In a first-order process stepped once, the time from when the output first moves until it has made 63 % of its final change; three time constants make 95 %.",
+     "example": "With a 120 s time constant the supply air was 95 % settled six minutes after the step.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "dead-time"
+   ]
+  },
+  {
    "id": "ton-of-refrigeration",
    "word": "ton of refrigeration (TR)",
    "kind": "term",
@@ -466,6 +484,24 @@
    ],
    "related": [
     "vapour-quality"
+   ]
+  },
+  {
+   "id": "two-position-control",
+   "word": "two-position control",
+   "kind": "term",
+   "pos": "noun",
+   "say": "too puh-ZISH-un kun-TROHL",
+   "short": "on/off control between two switching points",
+   "senses": [
+    {
+     "meaning": "Control that switches equipment fully on or off at the edges of a differential, so the controlled variable swings in a sawtooth; it cycles fastest at half load.",
+     "example": "Two-position control on a 7 kW split made it start 12 times an hour at mid load.",
+     "subject": "ashrae-companion"
+    }
+   ],
+   "related": [
+    "short-cycling"
    ]
   }
  ]

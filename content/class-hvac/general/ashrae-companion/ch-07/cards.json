@@ -1,0 +1,130 @@
+[
+ {
+  "id": "big-idea-1",
+  "kind": "process",
+  "title": "Big idea 1: the process sets the speed limit",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">bump test → K, θ, τ</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">θ/τ small: easy loop</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">dead time: the enemy</text></svg>",
+  "back": "One step test gives gain, dead time and time constant. No controller can correct what it cannot yet see, so θ limits every loop.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-2",
+  "kind": "process",
+  "title": "Big idea 2: P leaves an offset, PI removes it",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">P: e = d/(1 + KcK)</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">PI: rests only at e = 0</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">PID: seldom worth it</text></svg>",
+  "back": "Proportional action needs an error to hold a new load. Integral action keeps moving until the error is zero, so PI is HVAC's default.",
+  "stars": 3
+ },
+ {
+  "id": "big-idea-3",
+  "kind": "process",
+  "title": "Big idea 3: the valve is part of the controller",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Big idea 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">coil: concave</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">eq % valve: convex</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">together: near linear</text></svg>",
+  "back": "An equal-percentage valve with authority near 0.5 makes cooling follow stroke almost linearly, so one tuning fits every load.",
+  "stars": 3
+ },
+ {
+  "id": "loop-diagram",
+  "kind": "figure",
+  "title": "The feedback loop",
+  "svg": "ref: notes#ch07-loop",
+  "back": "Setpoint minus measurement gives the error; controller, valve and coil act; the sensor closes the loop. The load enters the process.",
+  "stars": 3
+ },
+ {
+  "id": "fopdt",
+  "kind": "formula",
+  "title": "First order plus dead time",
+  "tex": "\\begin{gathered}y=y_0+K\\Delta u\\,(1-e^{-s})\\\\ s=(t-\\theta)/\\tau\\end{gathered}",
+  "legend": [
+   "K = process gain",
+   "θ = dead time, s",
+   "τ = time constant, s"
+  ],
+  "back": "Our AHU: K −0.09 K/%, θ 25 s, τ 120 s; 63 % of the change at 145 s.",
+  "stars": 3
+ },
+ {
+  "id": "cycling",
+  "kind": "figure",
+  "title": "Two-position cycling",
+  "svg": "ref: notes#ch07-sawtooth",
+  "back": "Fastest at half load: Nmax = Qc/(4CΔT). A 7 kW unit, C 500 kJ/K, 1 K band: 12.6 starts an hour.",
+  "stars": 2
+ },
+ {
+  "id": "p-offset",
+  "kind": "formula",
+  "title": "Proportional offset",
+  "tex": "e_{ss}=\\dfrac{d}{1+K_c|K|}",
+  "legend": [
+   "d = open-loop shift, K",
+   "Kc = gain, %/K",
+   "K = process gain"
+  ],
+  "back": "Loop gain 1.8 and a 3 K disturbance leave 1.07 K. More gain shrinks it but never removes it.",
+  "stars": 2
+ },
+ {
+  "id": "simc",
+  "kind": "formula",
+  "title": "SIMC PI tuning",
+  "tex": "\\begin{gathered}K_c=\\dfrac{1}{|K|}\\dfrac{\\tau}{\\tau_c+\\theta}\\\\ \\tau_I=\\min[\\tau,4(\\tau_c+\\theta)]\\end{gathered}",
+  "legend": [
+   "τc = chosen loop time",
+   "θ = dead time",
+   "τ = time constant"
+  ],
+  "back": "Take τc = θ. Ziegler–Nichols gives 1.8 times this gain and rings: 53 % overshoot against 4 % on our AHU.",
+  "stars": 3
+ },
+ {
+  "id": "windup",
+  "kind": "process",
+  "title": "Integral windup",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Integral windup\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">valve stuck at 100 %</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">integral keeps growing</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">overshoot on recovery</text></svg>",
+  "back": "3 K error for 10 min at Kc 26.7, τI 120 s stores 400 % of unusable output. Fit anti-windup and ramp setpoints at start-up.",
+  "stars": 2
+ },
+ {
+  "id": "valve-kv",
+  "kind": "formula",
+  "title": "Valve sizing by Kv",
+  "tex": "Q=K_v\\sqrt{\\Delta p/100\\ \\text{kPa}}",
+  "legend": [
+   "Q = flow, m³/h",
+   "Kv = flow at 1 bar",
+   "Δp = valve drop, kPa"
+  ],
+  "back": "300 kW at 6 K is 43 m³/h; Kv 63 drops 46.5 kPa.",
+  "stars": 2
+ },
+ {
+  "id": "authority",
+  "kind": "formula",
+  "title": "Valve authority",
+  "tex": "N=\\dfrac{\\Delta p_v}{\\Delta p_v+\\Delta p_r}",
+  "legend": [
+   "Δpv = open-valve drop",
+   "Δpr = rest of branch"
+  ],
+  "back": "Aim near 0.5. With N 0.25 a linear valve gives 76 % of the flow at half stroke: nearly on/off.",
+  "stars": 3
+ },
+ {
+  "id": "eq-vs-linear",
+  "kind": "compare",
+  "title": "Equal-percentage vs linear valve on a coil",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Cooling against stroke\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">eq %: 19 · 41 · 70 · 91 %</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">linear: 69 · 88 · 95 · 98 %</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">stroke: 20 · 40 · 60 · 80 %</text></svg>",
+  "back": "With N 0.57 the equal-percentage chain is near linear; the linear valve's gain changes 15 times across the stroke.",
+  "stars": 3
+ },
+ {
+  "id": "cascade",
+  "kind": "process",
+  "title": "Cascade control",
+  "svg": "<svg viewBox=\"0 0 260 100\" role=\"img\" aria-label=\"Cascade control\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"13\"><rect x=\"4\" y=\"4\" width=\"252\" height=\"92\" rx=\"8\" class=\"u\"/><text x=\"14\" y=\"28\" fill=\"currentColor\" stroke=\"none\">room loop → SAT setpoint</text><text x=\"14\" y=\"50\" fill=\"currentColor\" stroke=\"none\">SAT loop → valve</text><text x=\"14\" y=\"72\" fill=\"currentColor\" stroke=\"none\">inner 3–5× faster</text></svg>",
+  "back": "The inner loop catches chilled-water and entering-air upsets before the room sees them. Tune inside-out; clamp the setpoint.",
+  "stars": 2
+ }
+]
