@@ -138,6 +138,19 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
     if (R - L < pg.W * 0.3) continue;
     for (const s of pg.segs) if (s.x1 < L - 4 || s.x0 > R + 4) s.side = true;
   }
+  // …except a numbered section heading set in the margin beside its first lines ("1.2 Expressing" / "Concentration of" / "Solutions"):
+  // it stays, its lines joined into one, placed where it starts
+  for (const pg of pages) {
+    // (new objects, never edits: the phone keeps the pages it read and may reflow them again)
+    const side = pg.segs.filter((s) => s.side).sort((a, b) => a.y - b.y), gone = new Set(), heads = new Map();
+    for (const h of side) {
+      if (gone.has(h) || heads.has(h) || !/^\d{1,2} ?\. ?\d{1,2}( ?\. ?\d{1,2}){0,2}\.?(\s*[A-Za-z].*)?$/.test(h.t) || h.size < pg.body * 0.97) continue;
+      let t = h.t, last = h;
+      for (const c of side) if (c !== h && !gone.has(c) && !heads.has(c) && c.y > last.y && c.y - last.y < 1.8 * h.size && Math.abs(c.size - h.size) < 0.5 && Math.abs(c.x0 - h.x0) < 30 && !/^\d{1,2} ?\. ?\d/.test(c.t)) { t += ' ' + c.t; gone.add(c); last = c; }
+      heads.set(h, { ...h, t, side: false });
+    }
+    if (heads.size) pg.segs = pg.segs.filter((c) => !gone.has(c)).map((c) => heads.get(c) || c);
+  }
   // a recipe's "beside": smaller type set beside the text on the same lines (Flamingo's margin questions) is a side note too
   if (recipe?.beside) for (const pg of pages) {
     for (const s of pg.segs) if (pg.segs.some((b) => s.size < b.size * 0.96 && b.t.length > 10 && (b.x1 < s.x0 - 6 || b.x0 > s.x1 + 6) && Math.abs(b.y - s.y) < 1.2 * b.size)) s.side = true;
@@ -178,6 +191,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
     for (const pg of pages) {
       const inRange = pg.n >= p0 && pg.n <= p1;
       pg.segs = pg.segs.filter((s) => {
+        if (inRange && !done && s.side && on && recipe.end_before?.[0] === '=' && at(s, recipe.end_before)) { done = true; return false; } // (a whole-line end, "=Summary", may sit in the margin)
         if (!inRange || done || (s.side && !play)) return false;
         if (!on) { if (at(s, recipe.start_at)) on = true; else if (at(s, recipe.start_after)) { on = true; return false; } else return false; }
         if (at(s, recipe.end_before)) { done = true; return false; }
