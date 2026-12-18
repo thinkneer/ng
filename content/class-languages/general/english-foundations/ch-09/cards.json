@@ -1,0 +1,107 @@
+[
+ {
+  "id": "certainty-scale",
+  "kind": "figure",
+  "title": "How sure is the speaker?",
+  "svg": "ref: notes#e09-certainty",
+  "back": "must (sure yes) · should (expected) · may · might, could (possible) · can't (sure no).",
+  "stars": 3
+ },
+ {
+  "id": "modal-form",
+  "kind": "compare",
+  "title": "Modal + bare verb",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"she can swim; she cans to swim crossed out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"46\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">she <tspan fill=\"#E0B400\">can</tspan> swim</text><text x=\"120\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">she cans to swim</text><path d=\"M66,80 H174\" stroke-width=\"1\"/></svg>",
+  "back": "Modals take no -s, no to and no -ing: she can swim, you must wait.",
+  "stars": 3
+ },
+ {
+  "id": "two-musts",
+  "kind": "compare",
+  "title": "Two jobs of must",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"You must leave (a rule) and you must be tired (a guess)\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">You must leave.</text><text x=\"174\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">You must be tired.</text><text x=\"66\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a rule</text><text x=\"174\" y=\"78\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">a sure guess</text><path d=\"M120,24 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Job one: obligation, permission, ability. Job two: how sure the speaker is.",
+  "stars": 3
+ },
+ {
+  "id": "wall-door",
+  "kind": "mnemonic",
+  "title": "Wall or open door",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A brick wall for mustn't and an open door for don't have to\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><g class=\"u\" stroke-width=\"0.8\"><path d=\"M30,40 H100\"/><path d=\"M30,52 H100\"/><path d=\"M30,64 H100\"/><path d=\"M30,76 H100\"/><rect x=\"30\" y=\"28\" width=\"70\" height=\"60\"/><path d=\"M48,28 V40\"/><path d=\"M66,28 V40\"/><path d=\"M84,28 V40\"/><path d=\"M40,40 V52\"/><path d=\"M58,40 V52\"/><path d=\"M76,40 V52\"/><path d=\"M94,40 V52\"/><path d=\"M48,52 V64\"/><path d=\"M66,52 V64\"/><path d=\"M84,52 V64\"/><path d=\"M40,64 V76\"/><path d=\"M58,64 V76\"/><path d=\"M76,64 V76\"/><path d=\"M94,64 V76\"/><path d=\"M48,76 V88\"/><path d=\"M66,76 V88\"/><path d=\"M84,76 V88\"/></g><path d=\"M150,88 V28 H200 V88\"/><path d=\"M150,28 L176,36 V96 L150,88 Z\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><text x=\"65\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">mustn't</text><text x=\"175\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">don't have to</text></svg>",
+  "back": "mustn't = forbidden (a wall). don't have to = not needed, your choice (an open door).",
+  "stars": 3
+ },
+ {
+  "id": "cant-not-mustnt",
+  "kind": "compare",
+  "title": "The opposite of must",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"He must be rich; he can't be rich\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">He <tspan fill=\"#E0B400\">must</tspan> be rich.</text><text x=\"174\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">He <tspan fill=\"#E0B400\">can't</tspan> be rich.</text><text x=\"66\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">sure: yes</text><text x=\"174\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">sure: no</text><path d=\"M120,26 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "In deduction the opposite of must is can't. He mustn't be rich means something else.",
+  "stars": 2
+ },
+ {
+  "id": "past-deduction",
+  "kind": "formula",
+  "title": "Deducing the past",
+  "tex": "\\begin{gathered}\\text{must}\\\\ \\text{might}\\\\ \\text{can't}\\end{gathered}+\\text{have}+\\text{done}",
+  "legend": [
+   "must = sure",
+   "might = perhaps",
+   "can't = sure not"
+  ],
+  "back": "The road is wet: it must have rained. He can't have seen us. Never should of.",
+  "stars": 3
+ },
+ {
+  "id": "should-have",
+  "kind": "event",
+  "title": "Should have: the road not taken",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A fork in a road: one path taken, one dotted path not taken\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M120,104 V70\" stroke-width=\"1.4\"/><path d=\"M120,70 C110,50 80,40 60,28\" stroke-width=\"1.4\"/><path d=\"M120,70 C130,50 160,40 180,28\" stroke=\"#E0B400\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><text x=\"60\" y=\"20\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">what you did</text><text x=\"180\" y=\"20\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">what was right</text></svg>",
+  "back": "Should have + participle: the right thing, which did not happen. You should have told me.",
+  "stars": 2
+ },
+ {
+  "id": "passive-build",
+  "kind": "formula",
+  "title": "Building the passive",
+  "tex": "\\text{be}+\\text{past participle}",
+  "legend": [
+   "be = in the active verb's tense",
+   "by = only if the doer matters"
+  ],
+  "back": "They are building a bridge → A bridge is being built. They have finished → It has been finished.",
+  "stars": 3
+ },
+ {
+  "id": "active-passive",
+  "kind": "process",
+  "title": "Turning the sentence round",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"The chef cooked the rice becomes the rice was cooked\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">The chef cooked <tspan fill=\"#E0B400\">the rice</tspan>.</text><text x=\"120\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">The rice</tspan> was cooked.</text><path d=\"M168,48 C168,64 72,60 72,76\" stroke=\"#E0B400\" stroke-width=\"1\"/><path d=\"M68,70 L72,78 L77,71\" stroke=\"#E0B400\" stroke-width=\"1\"/></svg>",
+  "back": "The object moves to the front; be + participle follows; the doer goes to by or disappears.",
+  "stars": 3
+ },
+ {
+  "id": "by-zombies",
+  "kind": "mnemonic",
+  "title": "The zombie test",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"The house was painted (by zombies)\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">The house was painted</text><text x=\"120\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-style=\"italic\">(by zombies)</text></svg>",
+  "back": "If 'by zombies' fits after the verb, it is passive. The house is old (by zombies) fails.",
+  "stars": 2
+ },
+ {
+  "id": "no-passive",
+  "kind": "compare",
+  "title": "No object, no passive",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"The accident happened; was happened crossed out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">The accident <tspan fill=\"#E0B400\">happened</tspan>.</text><text x=\"120\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">The accident was happened.</text><path d=\"M44,80 H196\" stroke-width=\"1\"/></svg>",
+  "back": "Happen, arrive, fall take no object, so they have no passive: the accident happened.",
+  "stars": 2
+ },
+ {
+  "id": "three-moods",
+  "kind": "compare",
+  "title": "State, command, imagine",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"You are careful; be careful; if I were careful\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"44\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">You are</text><text x=\"44\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">careful.</text><text x=\"120\" y=\"57\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Be careful.</text><text x=\"196\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">If I <tspan fill=\"#E0B400\">were</tspan></text><text x=\"196\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">careful…</text><text x=\"44\" y=\"92\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">indicative</text><text x=\"120\" y=\"92\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">imperative</text><text x=\"196\" y=\"92\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">subjunctive</text><path d=\"M82,30 V100 M158,30 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Indicative states, imperative commands, subjunctive imagines or wishes: if I were you.",
+  "stars": 2
+ }
+]

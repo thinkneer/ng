@@ -243,6 +243,31 @@
    ]
   },
   {
+   "id": "active-voice",
+   "word": "active voice",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "AK-tiv VOYS",
+   "short": "the doer of the action is the subject",
+   "senses": [
+    {
+     "meaning": "The usual sentence form, in which the subject does the action of the verb: The dog chased the ball.",
+     "example": "'The committee rejected the plan' is in the active voice.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "passive voice"
+   ],
+   "related": [
+    "passive-voice",
+    "agent"
+   ]
+  },
+  {
    "id": "acylation",
    "word": "acylation",
    "kind": "term",
@@ -287,6 +312,29 @@
    ]
   },
   {
+   "id": "adjective",
+   "word": "adjective",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "AJ-ik-tiv",
+   "short": "a word that describes a noun",
+   "senses": [
+    {
+     "meaning": "A word that describes or limits a noun, standing before it or after a verb like 'be': a tall tree, the tree is tall.",
+     "example": "'Old' and 'wooden' are adjectives in 'an old wooden door'.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "word-class",
+    "attributive",
+    "predicative"
+   ]
+  },
+  {
    "id": "adolescent",
    "word": "adolescent",
    "kind": "word",
@@ -306,6 +354,29 @@
    "synonyms": [
     "teenage",
     "youthful"
+   ]
+  },
+  {
+   "id": "adverb",
+   "word": "adverb",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "AD-vurb",
+   "short": "a word telling how, when, where, how often or how much",
+   "senses": [
+    {
+     "meaning": "A word that modifies a verb, an adjective, another adverb or a whole sentence, answering how, when, where, how often or how much.",
+     "example": "In 'She spoke softly', 'softly' is an adverb.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "adjective",
+    "flat-adverb",
+    "word-class"
    ]
   },
   {
@@ -380,6 +451,28 @@
    ]
   },
   {
+   "id": "agent",
+   "word": "agent (in grammar)",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "AY-junt",
+   "short": "the doer of the action, shown with by in a passive",
+   "senses": [
+    {
+     "meaning": "The doer of the action; in a passive sentence it moves into a by-phrase or is left out.",
+     "example": "In 'The plan was rejected by the committee', 'the committee' is the agent.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "passive-voice",
+    "active-voice"
+   ]
+  },
+  {
    "id": "agnostic",
    "word": "agnostic",
    "kind": "word",
@@ -395,6 +488,30 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "agreement",
+   "word": "agreement",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "uh-GREE-munt",
+   "short": "a verb matching its subject in number and person",
+   "senses": [
+    {
+     "meaning": "The matching of a verb with its subject in number and person: she writes, they write.",
+     "example": "'The list of books is long' shows agreement with 'list', not 'books'.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "synonyms": [
+    "concord"
+   ],
+   "related": [
+    "verb"
    ]
   },
   {
@@ -1282,6 +1399,27 @@
    ]
   },
   {
+   "id": "article",
+   "word": "article",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "AR-tih-kul",
+   "short": "the words a, an and the",
+   "senses": [
+    {
+     "meaning": "The determiners 'a' and 'an' (indefinite) and 'the' (definite), which show whether a noun is new or already known.",
+     "example": "'The' is the definite article.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "determiner"
+   ]
+  },
+  {
    "id": "artless",
    "word": "artless",
    "kind": "word",
@@ -1330,6 +1468,29 @@
    ],
    "related": [
     "wan"
+   ]
+  },
+  {
+   "id": "aspect",
+   "word": "aspect",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "AS-pekt",
+   "short": "how an action is viewed in time: whole, ongoing or completed",
+   "senses": [
+    {
+     "meaning": "The way a verb presents an action in time: simple (as a whole), progressive (in progress) or perfect (complete, looked back on).",
+     "example": "'Was writing' shows progressive aspect.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "tense",
+    "progressive",
+    "perfect"
    ]
   },
   {
@@ -1471,6 +1632,31 @@
    ]
   },
   {
+   "id": "attributive",
+   "word": "attributive",
+   "kind": "grammar",
+   "pos": "adjective",
+   "say": "uh-TRIB-yoo-tiv",
+   "short": "placed before the noun it describes",
+   "senses": [
+    {
+     "meaning": "Of an adjective: standing before the noun it describes, as 'tall' in 'a tall tree'.",
+     "example": "'Main' can only be used in the attributive position.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "predicative"
+   ],
+   "related": [
+    "adjective",
+    "predicative"
+   ]
+  },
+  {
    "id": "autobiography",
    "word": "autobiography",
    "kind": "literary",
@@ -1486,6 +1672,31 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "auxiliary-verb",
+   "word": "auxiliary verb",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "awg-ZIL-yuh-ree VURB",
+   "short": "a helping verb: be, have, do, or a modal",
+   "senses": [
+    {
+     "meaning": "A helping verb that carries grammar for the main verb: be (progressive, passive), have (perfect), do (questions, negatives), and the modals.",
+     "example": "In 'has written', 'has' is the auxiliary verb.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "synonyms": [
+    "helping verb"
+   ],
+   "related": [
+    "main-verb",
+    "modal-auxiliary"
    ]
   },
   {

@@ -190,6 +190,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "Using the same grammatical form for parts that do the same job, as after both halves of a correlative pair.",
+     "example": "'Not only clever but also kind' is parallel: two adjectives.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "related": [
@@ -263,6 +271,14 @@
      "subject": "english-core",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "A non-finite verb form: the present participle ends in -ing (writing), the past participle usually in -ed or -en (walked, written) and builds the perfect and passive.",
+     "example": "'Written' is the past participle of 'write'.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
      ]
     }
    ]
@@ -466,6 +482,29 @@
    ]
   },
   {
+   "id": "perfect",
+   "word": "perfect",
+   "kind": "grammar",
+   "pos": "adjective",
+   "say": "PUR-fikt",
+   "short": "showing a completed action: have + past participle",
+   "senses": [
+    {
+     "meaning": "Of a verb form: made with have + the past participle, presenting an action as complete and looked back on from a later point.",
+     "example": "'Has finished' is in the present perfect.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "aspect",
+    "present-perfect-tense",
+    "past-perfect-tense"
+   ]
+  },
+  {
    "id": "periphery",
    "word": "periphery",
    "kind": "word",
@@ -503,6 +542,28 @@
    "related": [
     "relative-permeability",
     "magnetic-susceptibility"
+   ]
+  },
+  {
+   "id": "permission",
+   "word": "permission",
+   "kind": "word",
+   "pos": "noun",
+   "say": "per-MISH-un",
+   "short": "being allowed to do something",
+   "senses": [
+    {
+     "meaning": "The fact of being allowed to do something; in grammar, one meaning of can and may.",
+     "example": "'You may leave now' gives permission.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "obligation",
+    "modal-auxiliary"
    ]
   },
   {
@@ -1162,6 +1223,31 @@
    ]
   },
   {
+   "id": "predicative",
+   "word": "predicative",
+   "kind": "grammar",
+   "pos": "adjective",
+   "say": "pree-DIK-uh-tiv",
+   "short": "placed after a verb like 'be' or 'seem'",
+   "senses": [
+    {
+     "meaning": "Of an adjective: standing after a linking verb such as be, seem or become, as 'tall' in 'the tree is tall'.",
+     "example": "'Asleep' is used only in the predicative position.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "attributive"
+   ],
+   "related": [
+    "adjective",
+    "attributive"
+   ]
+  },
+  {
    "id": "prejudice",
    "word": "prejudice",
    "kind": "word",
@@ -1180,6 +1266,27 @@
    ],
    "forms": [
     "prejudiced (adjective)"
+   ]
+  },
+  {
+   "id": "prepositional-phrase",
+   "word": "prepositional phrase",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "prep-uh-ZISH-uh-nul FRAYZ",
+   "short": "a preposition with its noun: in the morning, under the bridge",
+   "senses": [
+    {
+     "meaning": "A preposition together with the noun or pronoun that follows it, working as one unit: in the morning, under the bridge, with her.",
+     "example": "'Beside the river' is a prepositional phrase.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "preposition"
    ]
   },
   {
@@ -1438,6 +1545,77 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "progressive",
+   "word": "progressive",
+   "kind": "grammar",
+   "pos": "adjective",
+   "say": "pruh-GRES-iv",
+   "short": "showing an action in progress: be + -ing",
+   "senses": [
+    {
+     "meaning": "Of a verb form: made with be + the -ing form, presenting an action as in progress; also called continuous.",
+     "example": "'They are playing' is in the present progressive.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "synonyms": [
+    "continuous"
+   ],
+   "related": [
+    "aspect",
+    "stative-verb"
+   ]
+  },
+  {
+   "id": "pronoun",
+   "word": "pronoun",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "PROH-nown",
+   "short": "a word that stands in for a noun",
+   "senses": [
+    {
+     "meaning": "A word such as he, it, them or myself used in place of a noun phrase already known.",
+     "example": "In 'Meera lost her pen', 'her' is a pronoun.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "noun",
+    "case"
+   ]
+  },
+  {
+   "id": "proper-noun",
+   "word": "proper noun",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "PROP-er NOWN",
+   "short": "the name of one particular person, place or thing",
+   "senses": [
+    {
+     "meaning": "A noun that names one particular person, place or thing and begins with a capital letter.",
+     "example": "'Ganga' and 'Meera' are proper nouns.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "common noun"
+   ],
+   "related": [
+    "noun"
    ]
   },
   {
@@ -2079,6 +2257,14 @@
     {
      "meaning": "A sentence form in which the subject receives the action: be + past participle (+ by the doer). 'The mail is delivered by the GDS.'",
      "example": "Rules are often written in the passive voice: 'Phones must be switched off.'"
+    },
+    {
+     "meaning": "be + past participle, with the object of the active sentence as subject and the doer in a by-phrase or left out; useful when the doer is unknown or not the topic.",
+     "example": "'The results will be announced on Monday.'",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "tip": "Keep the tense of the active sentence: delivers → is delivered; delivered → was delivered."
@@ -2094,6 +2280,14 @@
      "meaning": "The tense made with 'had' + past participle (had gone, had finished). It shows which of two past actions happened first.",
      "example": "When we reached the station, the train had already left.",
      "subject": "english"
+    },
+    {
+     "meaning": "Had + past participle: the earlier of two past events, the past before the past.",
+     "example": "'The train had left when we reached the station.'",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "tip": "Use it only when another past action follows; for a single past action the simple past is enough."
@@ -3547,6 +3741,14 @@
     {
      "meaning": "A word placed before a noun or pronoun to show how it relates to the rest of the sentence: its place (under, behind), direction (across, towards) or time (before, during).",
      "example": "The cat jumped over the wall and hid behind the shed."
+    },
+    {
+     "meaning": "A word linking a noun or pronoun to the rest of the sentence to show place, direction, time or relation; at is a point, on a surface, in a space.",
+     "example": "'At 6, on Monday, in June.'",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "related": [
@@ -3564,6 +3766,14 @@
      "meaning": "The tense made with 'has' or 'have' + past participle (has made, have worked). It shows a past action whose result still matters, or one just completed.",
      "example": "I have finished my homework, so I can go out now.",
      "subject": "english"
+    },
+    {
+     "meaning": "Have/has + past participle: a past action linked to now, with no finished time named (ever, yet, since, for).",
+     "example": "'I have lived here since 2020' means I still live here.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "tip": "Don't use it with a finished past time: say 'I saw it yesterday', not 'I have seen it yesterday'.",

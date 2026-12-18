@@ -506,6 +506,14 @@
      "meaning": "A verb form that gives a command, request or advice: 'Sit down', 'Check your answers'.",
      "example": "In 'If you finish early, check your work', 'check' is an imperative.",
      "subject": "english"
+    },
+    {
+     "meaning": "The mood of commands, requests and instructions, made with the base form and usually no subject: Be careful. Open your books.",
+     "example": "Recipes are written in the imperative.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
     }
    ],
    "forms": [
@@ -1020,6 +1028,29 @@
    ]
   },
   {
+   "id": "indicative",
+   "word": "indicative",
+   "kind": "grammar",
+   "pos": "noun",
+   "say": "in-DIK-uh-tiv",
+   "short": "the verb mood for facts and questions",
+   "senses": [
+    {
+     "meaning": "The mood of the verb used for stating facts and asking questions, as in 'She is careful' and 'Is she careful?'",
+     "example": "Most sentences in a news report are in the indicative.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "mood",
+    "imperative",
+    "subjunctive"
+   ]
+  },
+  {
    "id": "indifference",
    "word": "indifference",
    "kind": "word",
@@ -1172,6 +1203,52 @@
    ],
    "related": [
     "phoneme"
+   ]
+  },
+  {
+   "id": "intransitive-verb",
+   "word": "intransitive verb",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "in-TRAN-zih-tiv VURB",
+   "short": "a verb that takes no object: arrive, fall, happen",
+   "senses": [
+    {
+     "meaning": "A verb that takes no direct object (arrive, sleep, happen) and so has no passive.",
+     "example": "'Happen' is intransitive, so 'was happened' is wrong.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "opposites": [
+    "transitive verb"
+   ],
+   "related": [
+    "transitive-verb"
+   ]
+  },
+  {
+   "id": "irregular-verb",
+   "word": "irregular verb",
+   "kind": "grammar",
+   "pos": "noun phrase",
+   "say": "ih-REG-yuh-ler VURB",
+   "short": "a verb that does not make its past with -ed",
+   "senses": [
+    {
+     "meaning": "A verb whose past and past participle are not made with -ed, such as go, went, gone; most are old, common Old English verbs.",
+     "example": "'Write' is an irregular verb: wrote, written.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "verb",
+    "participle"
    ]
   },
   {

@@ -25,10 +25,10 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 | 2 Words | 4 | How words are built | 24 Dec | ✓ 18 Dec |
 | | 5 | Where words come from | 24 Dec | ✓ 18 Dec |
 | | 6 | Meaning, register and collocation | 24 Dec | ✓ 18 Dec |
-| 3 Grammar | 7 | Nouns, pronouns, determiners and adjectives | 29 Dec | next |
-| | 8 | Verbs: tense and aspect | 29 Dec | |
-| | 9 | Modals, voice and mood | 29 Dec | |
-| | 10 | Adverbs, prepositions and conjunctions | 29 Dec | |
+| 3 Grammar | 7 | Nouns, pronouns, determiners and adjectives | 29 Dec | ✓ 18 Dec |
+| | 8 | Verbs: tense and aspect | 29 Dec | ✓ 18 Dec |
+| | 9 | Modals, voice and mood | 29 Dec | ✓ 18 Dec |
+| | 10 | Adverbs, prepositions and conjunctions | 29 Dec | ✓ 18 Dec |
 | 4 The sentence | 11 | The clause and its five patterns | 1 Jan | |
 | | 12 | Joining clauses: relatives, reports and conditions | 1 Jan | |
 | | 13 | Punctuation and correcting sentences | 1 Jan | |
@@ -50,7 +50,8 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 - 17 Dec 2026, batch 1: book shell (subject, roadmap in English, pattern, classes.json live, Library English card, Today line, smoke routes), Step 1 complete: ch-01–03, each with notes (own ink SVG figures, ng-figure with parts, ng-draw, ng-steps, two or more mnemonics, a quick check per section), Must know, Key rules, 24 problems and 12 cards; 52 new Dictionary entries plus English senses on arbitrary, aspiration and intonation. build-index 0 warnings; content-check 0 FAIL / 0 WARN.
 
 - 18 Dec 2026, batch 2: Step 2 complete: ch-04 How words are built (word tree of *unbelievably*), ch-05 Where words come from (vocabulary as rock layers, Indian loanwords, four paths of meaning change), ch-06 Meaning, register and collocation (three kinds of opposite, register steps, make vs do); each with notes, Must know, Key rules, 24 problems and 12 cards; 39 new Dictionary entries plus English senses on prefix, suffix, assimilation, compound-word, etymology, synonym, collocation, register, ambiguous, phrasal-verb, metaphor. Fixed a card bug in ch-03 to ch-05: a second `fill` on `<text>` was ignored, so gold words showed white (card generator now drops the default fill). Recording of *tin* added to ch-02. build-index 0 warnings; content-check 0 FAIL / 0 WARN; smoke OK.
+- 18 Dec 2026, batch 3: Step 3 complete (11 days early): ch-07 Nouns, pronouns, determiners and adjectives (article decision tree, countable vs mass, the drop test for I/me), ch-08 Verbs: tense and aspect (two tenses × three aspects timeline, stative verbs, past vs present perfect, futures), ch-09 Modals, voice and mood (certainty scale must → can't, mustn't vs don't have to, modal + have + participle, the passive and when to use it, subjunctive), ch-10 Adverbs, prepositions and conjunctions (flat adverbs, where *only* goes, at/on/in as point/surface/space, dependent prepositions and Indian English patterns, FANBOYS, never *although … but*); each with notes, Must know, Key rules, 24 problems and 12 cards; 51 new Dictionary entries plus English senses on 15 existing ones (clause, conjunction, adverb, the moods, voice…). build-index 0 warnings; content-check 0 FAIL / 0 WARN; smoke OK. Commons still 429 for *west, thin, measure*.
 
 ## What's next
-- Step 3 (ch-07 Nouns, pronouns, determiners and adjectives, ch-08 Verbs: tense and aspect, ch-09 Modals, voice and mood, ch-10 Adverbs, prepositions and conjunctions), due 29 Dec; then steps 4–6 in order, one step a batch.
-- Words already in the Dictionary that later chapters can link: suffix and prefix (English sense), compound-word, metaphor, simile, metre, rhythm, etymology, register.
+- Step 4 (ch-11 The clause and its five patterns, ch-12 Joining clauses: relatives, reports and conditions, ch-13 Punctuation and correcting sentences), due 1 Jan; then steps 5–6, one step a batch. ch-09 promised that ch-12 covers the unreal conditionals (*If I had known…*); ch-10 promised ch-11 builds sentences from subordinate clauses.
+- Words already in the Dictionary that later chapters can link: clause, subordinate-clause, conjunction, subordinating-conjunction, parallelism, subjunctive, hypothetical, passive-voice, agent, transitive-verb, suffix and prefix (English sense), compound-word, metaphor, simile, metre, rhythm, etymology, register.
