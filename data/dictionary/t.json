@@ -755,6 +755,29 @@
    ]
   },
   {
+   "id": "transpose",
+   "word": "transpose",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TRANS-pohz",
+   "short": "the matrix A′ made by turning rows into columns",
+   "senses": [
+    {
+     "meaning": "The matrix A′ (or Aᵀ) whose row i is column i of A; an m × n matrix has an n × m transpose, and (AB)′ = B′A′.",
+     "example": "The transpose of [1 2 3] is a column of 1, 2, 3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "symmetric-matrix",
+    "skew-symmetric-matrix"
+   ],
+   "tip": "The transpose of a product reverses the order: (AB)′ = B′A′."
+  },
+  {
    "id": "trauma",
    "word": "trauma",
    "kind": "word",

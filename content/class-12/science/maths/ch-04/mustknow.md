@@ -14,7 +14,7 @@ Type tags: `S` solve / find · `W` word problem · `MCQ` 1-mark objective / A–
 
 ## Must-know lines and definitions
 
-- **Determinant:** a number associated with a square matrix.
+- **Determinant of a square matrix:** a single number worked out from it, written $|A|$.
 - **Minor $M_{ij}$:** determinant left after deleting row $i$ and column $j$.
 - **Cofactor $A_{ij}$:** $(-1)^{i+j}M_{ij}$.
 - **Adjoint of $A$:** transpose of the matrix of cofactors.

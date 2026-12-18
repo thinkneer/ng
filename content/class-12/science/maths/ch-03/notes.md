@@ -1,12 +1,19 @@
 # Ch 3 · Matrices
 
-A matrix is a rectangular table of numbers treated as a single object. A shop's weekly sales, the coefficients of three simultaneous equations, the fees of three schools: each can be packed into one matrix, and the rules of this chapter let you add, scale and multiply such tables. The chapter is light on theory and heavy on careful arithmetic, and together with determinants it is worth 10 marks, often through a case study.
+A [[matrix]] is a rectangular table of numbers treated as a single object. A shop's weekly sales, the [[coefficients|coefficient]] of three simultaneous equations, the fees of three schools: each can be packed into one matrix, and the rules of this chapter let you add, scale and multiply such tables. The chapter is light on theory and heavy on careful arithmetic, and together with determinants it is worth 10 marks, often through a case study.
+
+:::tip You need from earlier
+- **Linear equations in two variables** and solving a pair of them (Class 10, Pair of Linear Equations in Two Variables).
+- **Commutative, associative and distributive laws** for real numbers (Class 9, Number Systems).
+- **Algebraic identities** such as $(a+b)^2=a^2+2ab+b^2$ (Class 9, Polynomials): this chapter shows where they break.
+- **Sets and ordered pairs**, rows and columns of a table (Class 11, Sets; Class 12 Ch 1).
+:::
 
 ## What a matrix is
 
-A matrix with $m$ rows and $n$ columns has **order** $m\times n$ and $mn$ elements. The element in row $i$ and column $j$ is written $a_{ij}$: row first, column second.
+A matrix with $m$ rows and $n$ columns has **[[order|order-of-a-matrix]]** $m\times n$ and $mn$ elements. The element in row $i$ and column $j$ is written $a_{ij}$: row first, column second.
 
-A few shapes have names. A **square** matrix has as many rows as columns. A **diagonal** matrix is square with zeros everywhere off the main diagonal. A **scalar** matrix is diagonal with all diagonal entries equal, and the **identity** matrix $I$ is the scalar matrix with 1s. The **zero** matrix $O$ has every entry 0.
+A few shapes have names. A **[[square matrix|square-matrix]]** has as many rows as columns. A **[[diagonal matrix|diagonal-matrix]]** is square with zeros everywhere off the main diagonal. A **[[scalar matrix|scalar-matrix]]** is diagonal with all diagonal entries equal, and the **[[identity matrix|identity-matrix]]** $I$ is the scalar matrix with 1s. The **[[zero matrix|zero-matrix]]** $O$ has every entry 0.
 
 :::skeleton Worked example: build a matrix from a rule (2 marks)
 *Construct a $2\times2$ matrix $A=[a_{ij}]$ whose elements are given by $a_{ij}=\dfrac{(i+j)^2}{2}$.*
@@ -27,13 +34,32 @@ meaning: A matrix with 12 elements can have 6 possible orders: $1\times12$, $2\t
 prompt: In the order m × n and the element a_ij, which comes first: row or column?
 ```
 
+```ng-video
+id: video-intro-matrices
+title: Introduction to matrices
+youtube: https://www.youtube.com/watch?v=xyAuNHPsq-g
+channel: Khan Academy
+note: Watch how a table of numbers becomes one object with an order and named entries. Then write on paper a $3\times2$ matrix of your own and name $a_{21}$ and $a_{32}$.
+```
+
+```ng-fill
+id: fill-matrix-types
+title: Name the matrix
+cols: Matrix | Its name
+row: $\begin{bmatrix}5&0\\0&5\end{bmatrix}$ | [[scalar (and diagonal)]]
+row: $\begin{bmatrix}1&0\\0&1\end{bmatrix}$ | [[identity $I$]]
+row: $\begin{bmatrix}2&0\\0&-7\end{bmatrix}$ | [[diagonal]]
+row: $\begin{bmatrix}0&0&0\end{bmatrix}$ | [[zero matrix of order $1\times3$]]
+row: Elements in a $3\times4$ matrix | [[12]]
+```
+
 **In one breath:** Order is rows × columns; $a_{ij}$ sits in row $i$, column $j$. Know diagonal, scalar, identity and zero matrices by sight.
 
 ## Operations on matrices
 
 Two matrices are **equal** when they have the same order and every pair of corresponding elements is equal. That turns one matrix equation into several ordinary equations.
 
-**Addition** and **subtraction** work element by element and need the same order. **Scalar multiplication** multiplies every element by the number.
+**Addition** and **subtraction** work element by element and need the same order. **Scalar multiplication** multiplies every element by a [[scalar]], an ordinary number.
 
 :::skeleton Worked example: equality of matrices (2 marks)
 *Find $x$ and $y$ if $2\begin{bmatrix}1&3\\0&x\end{bmatrix}+\begin{bmatrix}y&0\\1&2\end{bmatrix}=\begin{bmatrix}5&6\\1&8\end{bmatrix}$.*
@@ -53,13 +79,13 @@ $A$ is $1\times3$ and $B$ is $3\times1$, so $AB$ is $1\times1$: $AB=[1(2)+(-2)(3
 $BA$ is $3\times3$, so $AB$ and $BA$ are not even of the same order [1]
 :::
 
-Matrix multiplication breaks three habits from ordinary algebra.
+Matrix multiplication breaks three habits from ordinary algebra; above all it is not [[commutative]].
 
 :::tip Three things that fail for matrices
 $AB\ne BA$ in general. $AB=O$ does not mean $A=O$ or $B=O$. $AB=AC$ does not mean $B=C$.
 :::
 
-Because $AB$ and $BA$ differ, $(A+B)^2=A^2+AB+BA+B^2$; it becomes $A^2+2AB+B^2$ only when $AB=BA$. Multiplication is still associative, $A(BC)=(AB)C$, and distributive, $A(B+C)=AB+AC$, and $AI=IA=A$.
+Because $AB$ and $BA$ differ, $(A+B)^2=A^2+AB+BA+B^2$; it becomes $A^2+2AB+B^2$ only when $AB=BA$. Multiplication is still [[associative]], $A(BC)=(AB)C$, and [[distributive]], $A(B+C)=AB+AC$, and $AI=IA=A$.
 
 ```ng-steps
 id: steps-matrix-product
@@ -68,6 +94,14 @@ step: Check the orders: $A$ is $m\times n$ and $B$ is $n\times p$. The inner num
 step: The product $AB$ has the outer numbers as its order: $m\times p$.
 step: Entry in row $i$, column $j$ of $AB$ = (row $i$ of $A$) · (column $j$ of $B$): multiply in pairs and add.
 step: Fill every entry this way. Never assume $AB=BA$.
+```
+
+```ng-video
+id: video-matrix-product
+title: Multiplying a matrix by a matrix | Matrices | Precalculus | Khan Academy
+youtube: https://www.youtube.com/watch?v=OMA2Mwo0aZg
+channel: Khan Academy
+note: Watch the row-times-column pattern. Then multiply $\begin{bmatrix}1&2\\3&4\end{bmatrix}$ by $\begin{bmatrix}0&1\\1&0\end{bmatrix}$ both ways on paper and see that $AB\ne BA$.
 ```
 
 ```ng-numerical
@@ -98,13 +132,13 @@ prompt: Expand (A + B)² for matrices. When does it equal A² + 2AB + B²?
 
 ## Transpose, symmetric and skew-symmetric matrices
 
-The **transpose** $A'$ (also written $A^T$) is obtained by turning rows into columns.
+The **[[transpose]]** $A'$ (also written $A^T$) is obtained by turning rows into columns.
 
 :::formula Properties of the transpose
 $(A')'=A$   $(kA)'=kA'$   $(A+B)'=A'+B'$   $(AB)'=B'A'$
 :::
 
-Note the reversal in the last one. A square matrix is **symmetric** if $A'=A$ (it is its own mirror image in the diagonal) and **skew-symmetric** if $A'=-A$. In a skew-symmetric matrix $a_{ii}=-a_{ii}$, so every diagonal element is zero.
+Note the reversal in the last one. A square matrix is **[[symmetric|symmetric-matrix]]** if $A'=A$ (it is its own mirror image in the diagonal) and **[[skew-symmetric|skew-symmetric-matrix]]** if $A'=-A$. In a skew-symmetric matrix $a_{ii}=-a_{ii}$, so every diagonal element is zero.
 
 Every square matrix can be split into a symmetric part and a skew-symmetric part, and boards ask you to do it.
 
@@ -152,13 +186,31 @@ check: $Q=\dfrac12(A-A')=\begin{bmatrix}0&2\\-2&0\end{bmatrix}$, and $Q'=-Q$, so
 check: Verify $P+Q=A$ | 0.5
 ```
 
+```ng-video
+id: video-transpose
+title: Transpose of a matrix | Matrices | Precalculus | Khan Academy
+youtube: https://www.youtube.com/watch?v=TZrKrNVhbjI
+channel: Khan Academy
+note: Watch rows turn into columns. Then write the transpose of a $2\times3$ matrix of your own on paper and check that its order became $3\times2$.
+```
+
+```ng-fill
+id: fill-split-symmetric-skew
+title: Split $A=\begin{bmatrix}1&4\\-2&5\end{bmatrix}$ into $P+Q$
+cols: Entry | Symmetric part $P$ | Skew part $Q$
+row: row 1, column 1 | [[1]] | [[0]]
+row: row 1, column 2 | [[1]] | [[3]]
+row: row 2, column 1 | [[1]] | [[−3]]
+row: row 2, column 2 | [[5]] | [[0]]
+```
+
 **In one breath:** Transpose swaps rows and columns and reverses a product. $A=\frac12(A+A')+\frac12(A-A')$ splits any square matrix into symmetric and skew-symmetric parts; verify both and their sum.
 
 ## Invertible matrices and matrix polynomials
 
-A square matrix $A$ is **invertible** if there is a matrix $B$ of the same order with $AB=BA=I$. Then $B$ is the inverse of $A$, written $A^{-1}$, and it is unique. Two facts follow: $(AB)^{-1}=B^{-1}A^{-1}$ (reversed again) and $(A')^{-1}=(A^{-1})'$.
+A [[square matrix|square-matrix]] $A$ is **[[invertible|invertible-matrix]]** if there is a matrix $B$ of the same order with $AB=BA=I$. Then $B$ is the inverse of $A$, written $A^{-1}$, and it is unique. Two facts follow: $(AB)^{-1}=B^{-1}A^{-1}$ (reversed again) and $(A')^{-1}=(A^{-1})'$.
 
-The general method for finding an inverse uses the adjoint and belongs to the next chapter. But when a question first makes you prove a polynomial relation such as $A^2-4A+7I=O$, the inverse drops out of it in one line.
+The general method for finding an inverse uses the adjoint and belongs to the next chapter. But when a question first makes you prove a [[polynomial]] relation such as $A^2-4A+7I=O$, the inverse drops out of it in one line.
 
 :::skeleton Worked example: matrix polynomial, hence the inverse (3 marks)
 *If $A=\begin{bmatrix}2&3\\-1&2\end{bmatrix}$, show that $A^2-4A+7I=O$. Hence find $A^{-1}$.*

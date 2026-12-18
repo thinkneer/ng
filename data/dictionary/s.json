@@ -314,6 +314,28 @@
    ]
   },
   {
+   "id": "scalar-matrix",
+   "word": "scalar matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SKAY-lur MAY-triks",
+   "short": "a diagonal matrix with all its diagonal entries equal",
+   "senses": [
+    {
+     "meaning": "A diagonal matrix whose diagonal entries are all the same number k; it equals kI.",
+     "example": "The matrix with rows (5, 0) and (0, 5) is the scalar matrix 5I.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "diagonal-matrix",
+    "identity-matrix"
+   ]
+  },
+  {
    "id": "sceptic",
    "word": "sceptic",
    "kind": "word",
@@ -1131,6 +1153,28 @@
    ]
   },
   {
+   "id": "singular-matrix",
+   "word": "singular matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SING-gyuh-lur MAY-triks",
+   "short": "a square matrix whose determinant is 0, so it has no inverse",
+   "senses": [
+    {
+     "meaning": "A square matrix with |A| = 0; it has no inverse. A matrix with |A| ≠ 0 is non-singular.",
+     "example": "The matrix with rows (2, 4) and (1, 2) is singular: 4 − 4 = 0.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "invertible-matrix",
+    "determinant"
+   ]
+  },
+  {
    "id": "sinuous",
    "word": "sinuous",
    "kind": "word",
@@ -1164,6 +1208,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "skew-symmetric-matrix",
+   "word": "skew-symmetric matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "skyoo si-MET-rik MAY-triks",
+   "short": "a square matrix with A′ = −A; its diagonal is all zeros",
+   "senses": [
+    {
+     "meaning": "A square matrix whose transpose is its negative, so a_ij = −a_ji and every diagonal entry is 0.",
+     "example": "The matrix with rows (0, 2) and (−2, 0) is skew-symmetric.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "symmetric-matrix",
+    "transpose"
    ]
   },
   {
@@ -1639,6 +1705,28 @@
    "synonyms": [
     "dash",
     "race"
+   ]
+  },
+  {
+   "id": "square-matrix",
+   "word": "square matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "skwair MAY-triks",
+   "short": "a matrix with as many rows as columns",
+   "senses": [
+    {
+     "meaning": "A matrix of order n × n; only square matrices have a determinant, a main diagonal and possibly an inverse.",
+     "example": "The matrix with rows (1, 2) and (3, 4) is a square matrix of order 2.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "determinant",
+    "diagonal-matrix"
    ]
   },
   {
@@ -2584,6 +2672,28 @@
    ]
   },
   {
+   "id": "symmetric-matrix",
+   "word": "symmetric matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "si-MET-rik MAY-triks",
+   "short": "a square matrix equal to its own transpose",
+   "senses": [
+    {
+     "meaning": "A square matrix with A′ = A, so a_ij = a_ji: it is a mirror image of itself across the main diagonal.",
+     "example": "The matrix with rows (3, 3) and (3, −1) is symmetric.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "transpose",
+    "skew-symmetric-matrix"
+   ]
+  },
+  {
    "id": "synecdoche",
    "word": "synecdoche",
    "kind": "literary",
@@ -2646,6 +2756,28 @@
     "morphology",
     "semantics",
     "grammar"
+   ]
+  },
+  {
+   "id": "system-of-linear-equations",
+   "word": "system of linear equations",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIS-tum uv LIN-ee-ur i-KWAY-zhunz",
+   "short": "several linear equations in the same unknowns, solved together",
+   "senses": [
+    {
+     "meaning": "A set of linear equations in the same unknowns, to be satisfied at once; it can be written as one matrix equation AX = B.",
+     "example": "x + y = 3 and 2x − y = 0 form a system with x = 1, y = 2.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "inconsistent-system",
+    "coefficient"
    ]
   },
   {
@@ -3346,6 +3478,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In matrices, an ordinary number, as opposed to a matrix; multiplying a matrix by a scalar k multiplies every entry by k.",
+     "example": "3 times the matrix with rows (1, 2) and (0, −1) is the matrix with rows (3, 6) and (0, −3).",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],

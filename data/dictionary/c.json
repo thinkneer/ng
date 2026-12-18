@@ -1563,6 +1563,28 @@
    ]
   },
   {
+   "id": "cofactor",
+   "word": "cofactor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOH-fak-tur",
+   "short": "a minor with its chessboard sign: A_ij = (−1)^(i+j) M_ij",
+   "senses": [
+    {
+     "meaning": "The signed minor A_ij = (−1)^(i+j) M_ij; signs follow a chessboard starting with + at the top left.",
+     "example": "The cofactor at position (1, 2) is minus its minor.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "minor-of-an-element",
+    "adjoint"
+   ]
+  },
+  {
    "id": "cognate",
    "word": "cognate",
    "kind": "term",
@@ -3728,7 +3750,8 @@
      "example": "In 5 − 8x the coefficient of x is −8.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -3906,7 +3929,8 @@
      "example": "(0, 0), (1, 2) and (2, 4) are collinear.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ]
@@ -4125,7 +4149,8 @@
      "example": "2/3 × 5/7 = 5/7 × 2/3, so multiplication is commutative.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

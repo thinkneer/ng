@@ -163,6 +163,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 109 (Class 12 maths ch-03 + ch-04 latest rules): Khan Academy's Precalculus matrices playlist covers the whole NCERT order (intro, product, transpose, 3×3 determinant, minors/cofactors, adjugate, AX=B); rosetta.to pages give the ids in one fetch each.
+- Dictionary letter files are not in strict Python lower() order: insert new entries at their place and never re-sort the file (a re-sort rewrote 13 000 lines).
+- `[[a, b], [c, d]]` matrix notation in dictionary examples looks like a link: write "the matrix with rows (a, b) and (c, d)".
+- A 3×3 product written as one bmatrix of sums overflows a phone: write it row by row, one display line each.
+- Quick checks for matrix sections that need no new figure: a "name the matrix" fill and a split-into-P-and-Q fill work as well as a numerical.
 - 18 Dec, run 108 (Class 12 maths ch-01 + ch-02 latest rules): Class 12 Maths had no dictionary links at all; the Class 9 maths entries (function, subset, ordered pair, quadrant…) reuse well: add "12" to their sense's classes instead of new ids, then write the Class 12 terms (domain, codomain, range, principal value…) fresh.
 - `|x|` inside an `ng-fill` or `ng-compare` cell splits the cell: write `\lvert x\rvert`.
 - A 4-column `ng-compare` (aspect + 3) WARNs even with short cells; turn it into a 3-column `ng-fill` with the same id and move the example rows into one prose line.

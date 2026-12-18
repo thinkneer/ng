@@ -751,6 +751,29 @@
    ]
   },
   {
+   "id": "determinant",
+   "word": "determinant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-TUR-mi-nunt",
+   "short": "the single number |A| attached to a square matrix",
+   "senses": [
+    {
+     "meaning": "A number worked out from a square matrix, written |A| or det A; it is ad − bc for order 2, and A has an inverse exactly when it is not 0.",
+     "example": "The matrix with rows (2, 3) and (1, −4) has determinant −8 − 3 = −11.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "square-matrix",
+    "minor-of-an-element",
+    "singular-matrix"
+   ]
+  },
+  {
    "id": "dewan",
    "word": "dewan",
    "kind": "word",
@@ -768,6 +791,28 @@
     }
    ],
    "tip": "Also spelt diwan."
+  },
+  {
+   "id": "diagonal-matrix",
+   "word": "diagonal matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-AG-uh-nul MAY-triks",
+   "short": "a square matrix that is zero everywhere off the main diagonal",
+   "senses": [
+    {
+     "meaning": "A square matrix whose only non-zero entries, if any, lie on the main diagonal from top left to bottom right.",
+     "example": "The matrix with rows (2, 0) and (0, −7) is diagonal; its diagonal entries need not be equal.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "scalar-matrix",
+    "identity-matrix"
+   ]
   },
   {
    "id": "dialectical",
@@ -1251,6 +1296,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "distributive",
+   "word": "distributive",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "di-STRIB-yoo-tiv",
+   "short": "multiplication spreads over addition: a(b + c) = ab + ac",
+   "senses": [
+    {
+     "meaning": "Multiplication is distributive over addition when a(b + c) = ab + ac; for matrices both A(B + C) = AB + AC and (A + B)C = AC + BC hold, in that order.",
+     "example": "(A + B)² = A² + AB + BA + B² comes from the distributive law.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "associative",
+    "commutative"
    ]
   },
   {

@@ -248,6 +248,29 @@
    ]
   },
   {
+   "id": "identity-matrix",
+   "word": "identity matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-DEN-ti-tee MAY-triks",
+   "short": "the square matrix I with 1s on the diagonal and 0s elsewhere",
+   "senses": [
+    {
+     "meaning": "The square matrix I with 1 on the main diagonal and 0 elsewhere; AI = IA = A, so it plays the part of the number 1.",
+     "example": "In A² − 4A + 7I = O the constant term is 7I, not 7.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "scalar-matrix",
+    "zero-matrix",
+    "invertible-matrix"
+   ]
+  },
+  {
    "id": "idiom",
    "word": "idiom",
    "kind": "grammar",
@@ -1064,6 +1087,27 @@
    "tip": "Adjective: incongruous."
   },
   {
+   "id": "inconsistent-system",
+   "word": "inconsistent (system)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-kun-SIS-tunt",
+   "short": "a system of equations with no solution at all",
+   "senses": [
+    {
+     "meaning": "A system of equations that no set of values satisfies; with |A| = 0 and (adj A)B ≠ O, the matrix method shows it is inconsistent.",
+     "example": "x + y = 2 and x + y = 5 are inconsistent: parallel lines never meet.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "system-of-linear-equations"
+   ]
+  },
+  {
    "id": "incredulous",
    "word": "incredulous",
    "kind": "word",
@@ -1610,6 +1654,29 @@
     "principal-value",
     "principal-branch",
     "inverse-function"
+   ]
+  },
+  {
+   "id": "invertible-matrix",
+   "word": "invertible matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-VUR-ti-bul MAY-triks",
+   "short": "a square matrix A with an inverse A⁻¹, so that AA⁻¹ = I",
+   "senses": [
+    {
+     "meaning": "A square matrix A for which a matrix B exists with AB = BA = I; B is unique and written A⁻¹. It happens exactly when |A| ≠ 0.",
+     "example": "The matrix with rows (2, 3) and (−1, 2) is invertible because its determinant is 7.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "singular-matrix",
+    "identity-matrix",
+    "adjoint"
    ]
   },
   {

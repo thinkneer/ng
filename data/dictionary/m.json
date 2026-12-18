@@ -578,6 +578,28 @@
    ]
   },
   {
+   "id": "matrix",
+   "word": "matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MAY-triks",
+   "short": "a rectangular table of numbers treated as one object",
+   "senses": [
+    {
+     "meaning": "A rectangular arrangement of numbers in rows and columns, handled as a single object that can be added, scaled and multiplied. Plural: matrices.",
+     "example": "The marks of 3 students in 2 tests form a 3 × 2 matrix.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "order-of-a-matrix",
+    "determinant"
+   ]
+  },
+  {
    "id": "matter-wave",
    "word": "matter wave",
    "kind": "term",
@@ -916,6 +938,28 @@
       "12"
      ]
     }
+   ]
+  },
+  {
+   "id": "minor-of-an-element",
+   "word": "minor (of an element)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MY-nur",
+   "short": "the determinant left after deleting an element's row and column",
+   "senses": [
+    {
+     "meaning": "The minor M_ij of the element in row i, column j is the determinant of what remains when that row and column are deleted.",
+     "example": "In a 3 × 3 determinant every minor is a 2 × 2 determinant.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "cofactor",
+    "determinant"
    ]
   },
   {

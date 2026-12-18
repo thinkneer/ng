@@ -470,6 +470,29 @@
    ]
   },
   {
+   "id": "adjoint",
+   "word": "adjoint",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AJ-oynt",
+   "short": "the transpose of the matrix of cofactors, adj A",
+   "senses": [
+    {
+     "meaning": "The adjoint adj A of a square matrix is the transpose of its matrix of cofactors; A(adj A) = |A| I. Also called the adjugate.",
+     "example": "For the matrix with rows (a, b) and (c, d), the adjoint has rows (d, −b) and (−c, a).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "cofactor",
+    "invertible-matrix"
+   ],
+   "tip": "Transpose the cofactor matrix; writing cofactors in place is the commonest slip."
+  },
+  {
    "id": "adjunct",
    "word": "adjunct",
    "kind": "grammar",
@@ -1832,6 +1855,28 @@
    ]
   },
   {
+   "id": "associative",
+   "word": "associative",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "uh-SOH-see-uh-tiv",
+   "short": "grouping does not matter: (ab)c = a(bc)",
+   "senses": [
+    {
+     "meaning": "An operation is associative when the way you group three terms does not change the result; matrix multiplication is associative though not commutative.",
+     "example": "(AB)C = A(BC), so A²·A = A·A².",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "commutative",
+    "distributive"
+   ]
+  },
+  {
    "id": "assonance",
    "word": "assonance",
    "kind": "literary",
@@ -2324,7 +2369,8 @@
      "example": "|−7| = 7 and |7| = 7, so −7 and 7 are both 7 units from 0.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
