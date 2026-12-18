@@ -15,7 +15,7 @@ _Niyaz, 17 Dec 2026 (decision card in the thread "Build I Sell My Dreams English
 - [x] story-03 A Wedding in Brownsville · 17 Dec 2026 (notes only, in copyright)
 - [x] poem-01 A Lecture Upon the Shadow (John Donne) · 18 Dec 2026 (full text + Donne plate)
 - [x] poem-02 Poems by Milton · 18 Dec 2026 (full text + Faithorne plate)
-- [ ] poem-03 Poems by Blake
+- [x] poem-03 Poems by Blake · 18 Dec 2026 (full text + Blake's own Divine Image plate)
 - [ ] poem-04 Kubla Khan (Coleridge)
 - [ ] poem-05 Trees (Emily Dickinson)
 - [ ] poem-06 The Wild Swans at Coole (W.B. Yeats)
@@ -125,7 +125,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Priority 0 (Kaleidoscope, Niyaz 17 Dec 2026: before everything else), then Priority (Class 12 English Core question banks), then Priority 2 (Class 12 latest rules), then Class 10 (book-name backfills first), Class 11, Class 12. Since 16 Dec 2026 the hourly task "ng: NCERT notes, Class 12 first then Class 10 → 11 → 12" carries the whole queue and switches itself off only when every lane through Class 12 is ticked.
 
 ## Claimed
-- 12 english-elective poem-03 Poems by Blake · 2026-12-18 03:05 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -418,3 +417,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-17 23:30 UTC · Priority 0 · Class 12 english-elective story-03 A Wedding in Brownsville · new chapter, notes only (Singer in copyright): 11 sections, route figure + draw, Raizel steps, 3 mnemonics, 11 quick checks, 3 silent health side notes; 27 questions (3 described extracts), 11 cards, 22 dictionary links (13 new entries + 1 sense), timeline +2 (1935, 1978) · videos 0 for all / 1 admin-only (Singer's Nobel speeches) / X 0 (nothing credible) · next: poem-01 A Lecture Upon the Shadow
 - 2026-12-18 01:00 UTC · Priority 0 · Class 12 english-elective poem-01 A Lecture Upon the Shadow · new chapter (lekl111; 10 sections, noon-shadows figure + draw, shadow-length numerical + living shadow graph, 2 mnemonics, 9 quick checks), 27 questions (3 quoted extracts, the poem is public domain), 11 cards, 22 dictionary links (8 new + 1 great line + conceit sense), full text from Grierson 1912 with Donne plate, timeline +2 (1635, 1921) · videos 0 for all / 0 admin-only / X 0 (nothing credible) · next: poem-02 Poems by Milton (lekl112)
 - 2026-12-18 01:42 UTC · Priority 0 · Class 12 english-elective poem-02 Poems by Milton (On Time, On Shakespear) · new chapter (lekl112; 8 sections, weight-clock and two-monuments figures + draws, plummet-pace numerical, 2 compares, 2 mnemonics, 9 quick checks, Second Folio discovery card), 27 questions (3 quoted extracts), 12 cards, 21 dictionary links (10 new + 2 great lines), full text from Beeching 1900 with Faithorne plate, timeline +2 (1630, 1645) · videos 0 for all / 0 admin-only / X 0 (nothing credible) · next: poem-03 Poems by Blake (lekl113)
+- 2026-12-18 03:55 UTC · P0 · Class 12 english-elective poem-03 Poems by Blake (The Divine Image, The Human Abstract) · all six files + fulltext.md (Gutenberg #1934; plate = Blake's own hand-coloured Divine Image page, copy G 1789; Phillips 1807 portrait in the text), 9 sections, 2 own figures with pins + 2 draws, 3 steps, 3 mnemonics, 9 quick checks, discovery card, 27 questions, 11 cards, 15 new dictionary entries + 2 great lines (21 links), timeline +2 (1789, 1794) · videos 2 for all (British Library, Ashmolean) / 0 admin / X 0 · next: poem-04 Kubla Khan

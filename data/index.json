@@ -12825,11 +12825,81 @@
                       "number": 3,
                       "title": "Poems by Blake",
                       "unit": "C2",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "fulltext": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Poetry extract (6) · 2-mark (30–40 words), 3-mark (40–50 words) and 5-mark (120–150 words) answers (Section C, estimates)",
+                      "summary": "William Blake · The Divine Image (Innocence, 1789): Mercy, Pity, Peace and Love are God and man in one human form, in every clime and faith · The Human Abstract (Experience, 1794): the same virtues twisted into a tree of Deceit that grows in the human brain · contraries, capitals, metre",
+                      "questions": 27,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 1,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 3,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "video": 2,
+                        "fill": 5,
+                        "mnemonic": 3,
+                        "explain": 3,
+                        "figure": 2,
+                        "draw": 2,
+                        "compare": 1,
+                        "steps": 3,
+                        "numerical": 1
+                      },
+                      "words": 3808,
+                      "read_minutes": 14,
+                      "full_text": {
+                        "title": "The Divine Image · The Human Abstract",
+                        "author": "William Blake",
+                        "published": "The Divine Image: Songs of Innocence, 1789; The Human Abstract: Songs of Experience, 1794 (both in Songs of Innocence and of Experience, 1794)",
+                        "relation": "Both whole poems, as the Project Gutenberg edition prints them. The textbook prints the same twenty-four and twenty lines with small differences of punctuation and capitals (Man, Poor, Caterpillar, Fly, Raven, thro').",
+                        "source": "Project Gutenberg eBook #1934, Songs of Innocence and of Experience",
+                        "source_url": "https://www.gutenberg.org/ebooks/1934",
+                        "reason": "Blake died in 1827 and the poems were printed in 1789 and 1794, so the text is free in India (author dead more than 60 years) and in the US (published before 1931).",
+                        "form": "poem",
+                        "about": [
+                          "Blake wrote, drew, etched, printed and coloured these poems himself. The Divine Image appeared in Songs of Innocence in 1789; five years later he joined it to Songs of Experience under one title page, Shewing the Two Contrary States of the Human Soul. The Human Abstract is the Experience poem that answers it.",
+                          "Read them as a pair. The first is a hymn: Mercy, Pity, Peace and Love are God, and they are also man, in every land and every faith. The second shows the same virtues as the world of experience uses them: pity that needs the poor, peace kept by fear, and a dark tree of Deceit that grows not in nature but in the human brain.",
+                          "What to notice: the plate is Blake's own page of The Divine Image, words and picture etched together on copper and coloured by hand (copy G, 1789). The steady eight-and-six beat of the hymn; the capitals that turn qualities into actors; and how the four virtues return, changed, in the second poem."
+                        ],
+                        "plate": "art/blake-divine-image.jpg",
+                        "ornaments": true,
+                        "images": [
+                          {
+                            "file": "art/blake-divine-image.jpg",
+                            "title": "The Divine Image, Songs of Innocence, copy G",
+                            "creator": "William Blake",
+                            "date": "1789",
+                            "licence": "public-domain",
+                            "source_url": "https://commons.wikimedia.org/wiki/File:Songs_of_Innocence_copy_G_object_12_The_Divine_Image.jpg",
+                            "width": 886,
+                            "height": 1346
+                          },
+                          {
+                            "file": "art/blake-phillips.jpg",
+                            "title": "William Blake",
+                            "creator": "Thomas Phillips",
+                            "date": "1807",
+                            "licence": "public-domain",
+                            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_by_Thomas_Phillips.jpg",
+                            "width": 800,
+                            "height": 1027
+                          }
+                        ],
+                        "minutes": 1
+                      },
+                      "cards": 11,
+                      "mnemonics": 4
                     },
                     {
                       "id": "poem-04",
@@ -13014,10 +13084,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 19
               },
               "exam_mode": null
