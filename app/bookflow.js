@@ -138,6 +138,17 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
     if (R - L < pg.W * 0.3) continue;
     for (const s of pg.segs) if (s.x1 < L - 4 || s.x0 > R + 4) s.side = true;
   }
+  // a chapter's contents box set beside its opening text ("6.1 Origin of Life" / "6.2 Evolution of Life Forms - A" / "Theory" …)
+  // is a side note too, even when its lines are long enough to pass for the main column (Biology, Class 12)
+  for (const pg of pages) {
+    const items = pg.segs.filter((s) => !s.side && /^\d{1,2}\.\d{1,2} [A-Z][a-z]/.test(s.t) && s.size < pg.body * 0.97);
+    if (items.length < 3) continue;
+    const x0 = Math.min(...items.map((s) => s.x0)), z = items[0].size;
+    if (items.some((s) => Math.abs(s.x0 - x0) > 2 || Math.abs(s.size - z) > 0.3)) continue;
+    const x1 = Math.max(...items.map((s) => s.x1)), y0 = Math.min(...items.map((s) => s.y)), y1 = Math.max(...items.map((s) => s.y)) + 2 * z;
+    if (pg.segs.filter((s) => s.x0 > x1 && s.y >= y0 - z && s.y <= y1 && s.size >= pg.body * 0.97).length < 3) continue;
+    for (const s of pg.segs) if (s.x0 >= x0 - 2 && s.x1 <= x1 + 2 && s.y >= y0 - 1 && s.y <= y1 && Math.abs(s.size - z) < 0.3) s.side = true;
+  }
   // …except a numbered section heading set in the margin beside its first lines ("1.2 Expressing" / "Concentration of" / "Solutions"):
   // it stays, its lines joined into one, placed where it starts
   for (const pg of pages) {
@@ -260,7 +271,9 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
     let pageStart = true;
     for (let s of pg.segs) {
       const s0 = s;
-      const k = kindOf(s, pg.body);
+      let k = kindOf(s, pg.body);
+      // a page with little text can make body type look like a heading: a line that starts lower-case, runs on and follows text is text
+      if (k === 'h2' && cur?.k === 'p' && /^[a-z]/.test(s.t) && (s.t.split(/\s+/).length > 5 || (/[.!?]$/.test(s.t) && !/[.!?:;]$/.test(cur.t.trim())))) k = 'p';
       const body = pg.body;
       let join = false;
       if (play && k === 'h2') s = { ...s, t: tidyAct(s.t) };
