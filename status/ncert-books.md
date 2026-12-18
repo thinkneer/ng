@@ -88,6 +88,32 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 12 English Elective · prose-04 Why the Novel Matters (two skips; 9/9; bookmap.json written, reads back exactly) | lekl124 | 1–8 | 2026-12-18 |
 | Class 12 English Elective · prose-05 The Argumentative Indian (two skips; 11/11; map check: 2 boxes catch extra lines but the text reads back exactly; bookmap.json written, reads back exactly) | lekl125 | 1–12 | 2026-12-18 |
 | Class 12 English Elective · drama-01 Chandalika (from ACT I, three *Read and find out* skips (speakers are "MOTHER.", not play mode); 8/8; bookmap.json written, reads back exactly) | lekl131 | 4–21 | 2026-12-18 |
+| Class 12 English Core · flamingo-01 The Last Lesson (`beside`: Flamingo's margin questions left out; drop the map labels; 7/7; bookmap.json written, reads back exactly) | lefl101 | 2–8 | 2026-12-18 |
+| Class 12 English Core · flamingo-02 Lost Spring (`beside`; 8/8; bookmap.json written, reads back exactly) | lefl102 | 1–10 | 2026-12-18 |
+| Class 12 English Core · flamingo-03 Deep Water (`beside`; Yakima note skipped; 6/6; bookmap.json written, reads back exactly) | lefl103 | 1–9 | 2026-12-18 |
+| Class 12 English Core · flamingo-04 The Rattrap (`beside`; 7/7; bookmap.json written, reads back exactly) | lefl104 | 1–13 | 2026-12-18 |
+| Class 12 English Core · flamingo-05 Indigo (`beside`; 8/8; bookmap.json written, reads back exactly) | lefl105 | 1–11 | 2026-12-18 |
+| Class 12 English Core · flamingo-06 Poets and Pancakes (`beside`; footnotes 1–3 skipped, 5 dropped; 8/8; one margin question ("6. Why is the Englishman's visit…") overlaps a body line and stays inside it; bookmap.json written, reads back exactly) | lefl106 | 1–9 | 2026-12-18 |
+| Class 12 English Core · flamingo-07 The Interview (`beside`; footnote skips; 8/8, three inside Part I's long paragraphs; bookmap.json written, reads back exactly) | lefl107 | 1–6 | 2026-12-18 |
+| Class 12 English Core · flamingo-08 Going Places (`beside`; 9/9; bookmap.json written, reads back exactly) | lefl108 | 1–9 | 2026-12-18 |
+| Class 12 English Core · poem-01 My Mother at Sixty-six (`verse`, end before the gloss; 5/5; bookmap.json written, reads back exactly) | lefl111 | 2–3 | 2026-12-18 |
+| Class 12 English Core · poem-02 Keeping Quiet (`verse`; 7/7; bookmap.json written, reads back exactly) | lefl112 | 1–2 | 2026-12-18 |
+| Class 12 English Core · poem-03 A Thing of Beauty (`verse`; 5/5; the page-2 background picture no longer swallows short lines; bookmap.json written, reads back exactly) | lefl113 | 1–2 | 2026-12-18 |
+| Class 12 English Core · poem-04 A Roadside Stand (`verse`; 5/5; bookmap.json written, reads back exactly) | lefl114 | 1–2 | 2026-12-18 |
+| Class 12 English Core · poem-05 Aunt Jennifer's Tigers (`verse`; 3/3; bookmap.json written, reads back exactly) | lefl115 | 1 | 2026-12-18 |
+| Class 12 English Core · vistas-01 The Third Level (`beside`; 7/7; bookmap.json written, reads back exactly) | levt101 | 1–7 | 2026-12-18 |
+| Class 12 English Core · vistas-02 The Tiger King (`beside`, drop the running head; 8/8; bookmap.json written, reads back exactly) | levt102 | 1–10 | 2026-12-18 |
+| Class 12 English Core · vistas-03 Journey to the End of the Earth (`beside`, drop "20 Vistas"; 9/9; bookmap.json written, reads back exactly) | levt103 | 1–6 | 2026-12-18 |
+| Class 12 English Core · vistas-04 The Enemy (`beside`; two footnote skips; 10/10; bookmap.json written, reads back exactly) | levt104 | 1–23 | 2026-12-18 |
+| Class 12 English Core · vistas-05 On the Face of It (`play` + `beside`: speakers printed as "D erry :" on the speech's own line with hanging indents; 9/9; bookmap.json written, reads back exactly) | levt105 | 1–14 | 2026-12-18 |
+| Class 12 English Core · vistas-06 Memories of Childhood (`beside`, from the book's intro note; 9/9; bookmap.json written, reads back exactly) | levt106 | 1–7 | 2026-12-18 |
+
+Reader changes with the English Core recipes (18 Dec 2026), checked against every Class 9 recipe:
+- `"beside": true` leaves out smaller type set beside the text on the same lines (Flamingo's and Vistas' margin questions).
+- A change of type size across a gap wider than 1.2× the type size now starts a new piece of text (was 12 % size change only): margin notes no longer run into body lines (Class 9 Science, Physics ch-01); some Class 9 Science margin-panel words that used to be read into the text now drop out with the panel.
+- A verse line, or a sentence of six words or more, over a background picture is text, not a picture label (A Thing of Beauty lost three lines).
+- Plays: speaker labels with a space before the colon ("D erry :"), hanging-indent speeches, small-caps "S cene T wO" headings, and a page of small stage directions no longer turns speeches into headings.
+- Only the English (literature) chapters without an NCERT text are left: reading-*, writing-* and the about-* book pages.
 
 Notes from the Kaveri run (9 Dec 2026, real PDFs from Niyaz's Drive, tested with the real `reflow()` and in the app at 390 px):
 - A text with several *Check Your Understanding* boxes lists one skip per box, in order (Vitamin-M: to `II`, then to `III`).
