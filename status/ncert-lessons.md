@@ -163,6 +163,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 104 (english-elective prose-03 Film-making, Bergman + Eco interview): a two-part prose chapter with an interview works as the book's headed parts in order, then the interview, then one compare that answers the "compare their views" question; a "who said it?" fill guards the commonest slip.
+- Read numbers in a translated text for their units: Bergman's "30 degrees" in May snow is Fahrenheit; a conversion numerical turns a puzzle into a lesson.
+- A writer's own sums make honest quick checks (27 dark minutes an hour; 10–15 million copies of 6 billion): keep the writer's figure and work from it, never correct it silently.
+- Link budget: the first draft had 35 real links; count them outside blocks and asides before the build and drop the easy words (yarn, imperative) first.
+- Pins first drafted at the centre of small drawings covered the drawing (a frame's figure, the angel): put pins on an edge or corner of the part and screenshot.
 - 18 Dec, run 103 (english-elective prose-02 The Mark on the Wall, Woolf): a stream-of-consciousness text has no plot, so the "one object" is the fixed point itself: a hub figure with one spoke per train of thought (clockwise in text order) gives the figure, the draw, a card and the la5 plan.
 - Word-diff the book against the free edition before choosing it (difflib on word lists): the book followed Woolf's 1921 revision, not the 1917 first printing, so Gutenberg's *Monday or Tuesday* was the right source.
 - Gutenberg's illustrated editions are a quick source of first-printing pictures (Carrington's 1917 woodcuts, #63230): no Wikimedia rate limit, and the illustrator's death year settles India.
