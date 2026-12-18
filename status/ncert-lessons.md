@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 100 (english-elective poem-06 The Wild Swans at Coole): a then-and-now poem is taught stanza by stanza with one compare (then 1897 / now 1916) and one fill (swans vs poet); the book's four questions fall out of those two blocks.
+- Wikisource `Page:<book>.djvu/<n>` with `action=raw` gives proofread page text of the old edition fast; use it when Gutenberg has no clean copy, and list the punctuation differences from the textbook in `relation`.
+- Check a book cover's licence before planning it as a picture: the 1919 Wild Swans cover on Wikipedia is non-free. A plate-only full text is fine; say so in the status file.
+- The book's rhyme key can carry a slip (G beside line 7): teach the strict letters and the shape, and name the slip once in a tip rather than copying it.
+- Small swan glyphs need a body and an S-neck to read as swans at 360 px; draw one helper and reuse it in the figure and the cards, and pin 15 units beside each bird, never on it.
 - 18 Dec, run 99 (english-elective poem-05 Trees): check *first printing*, not only the poet's death: Dickinson died in 1886 but this poem was first printed in the 1930s, so it is notes only; the Wikipedia list of her poems gives the first-publication year per poem.
 - A poem kept to short phrases is taught stanza by stanza with the book open: one key phrase per idea (tassels, psalteries, estates of cloud, hindered flags), extract cases described in our words, and a Must-know trap telling students to learn six phrases rather than half-remember lines.
 - A nature poem takes real numbers: cloud shade crossing the Sun (width ÷ wind speed) and Dolbear's cricket thermometer made "close observation" (the book's Q6) something to calculate.
