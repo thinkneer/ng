@@ -163,6 +163,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 105 (english-elective prose-04 Why the Novel Matters, Lawrence): an argument essay with no plot works as one section per move of the argument plus a rhetoric section; the Appreciation questions (catch phrases, devices) become one la5 and one fill.
+- Check first printing, not death year: Lawrence d. 1930 is free in India, but the essay first appeared in *Phoenix* (1936), so it is not free in the US: notes only.
+- A bodily image in a literary text (finger in the fire, fingernails) gives honest silent-health numericals (reflex time, nail growth) and a Class 10 Science video that truly fits.
+- Leader lines from text-anchor="end" labels run through the text: drop them or start them past the label's left edge; pins on small parts (nails) go on the lowest one, away from neighbours.
 - 18 Dec, run 104 (english-elective prose-03 Film-making, Bergman + Eco interview): a two-part prose chapter with an interview works as the book's headed parts in order, then the interview, then one compare that answers the "compare their views" question; a "who said it?" fill guards the commonest slip.
 - Read numbers in a translated text for their units: Bergman's "30 degrees" in May snow is Fahrenheit; a conversion numerical turns a puzzle into a lesson.
 - A writer's own sums make honest quick checks (27 dark minutes an hour; 10–15 million copies of 6 billion): keep the writer's figure and work from it, never correct it silently.
