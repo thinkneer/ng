@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "lekl102",
+  "book": "Kaleidoscope (NCERT, Class 12 English Elective), Short stories 2",
+  "pages": [1, 7],
+  "start_at": "She sat at the window",
+  "end_before": "Understanding the Text",
+  "skip": [
+    { "from": "nix: an old slang", "to": "print of the promises" },
+    { "from": "Stop and Think", "to": "She was about to explore" },
+    { "from": "Derevaun.... Seraun, possibly", "to": "She stood up in a" }
+  ],
+  "drop": ["*"],
+  "sections": [
+    { "at": "She sat at the window", "notes": "The window at evening" },
+    { "at": "Home! She looked round", "notes": "Home: dust, a photograph" },
+    { "at": "But in her new home,", "notes": "Her father, money and a hard life" },
+    { "at": "She was about to explore", "notes": "Frank and the sound" },
+    { "at": "The evening deepened in the", "notes": "Two letters and a street organ" },
+    { "at": "She stood up in a", "notes": "Escape! The night boat" }
+  ],
+  "checked": "2026-12-18"
+}
