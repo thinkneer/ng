@@ -5,6 +5,7 @@
 import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox, mostlyHindi } from '../ui.js';
 import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
+import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
 const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark']];
@@ -44,6 +45,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   const posKey = `reader.pos.${K}${text ? '/text' : book ? '/book' : ''}`;
   const ft = lib ? lib.ft : text ? (ch.full_text || {}) : null;
   const p = prefs();
+  // English, Hindi and Library reading: the words inside quotation marks in gold (Aa → Colour dialogue)
+  const lit = !!lib || isLanguage(sub);
 
   return {
     title: book ? `${book.title} · book` : text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
@@ -123,6 +126,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         }
         measure();
       }
+
+      if (lit) colourDialogue(content);
 
       // ----- layout: scroll or pages -----
       const fraction = () => (prefs().mode === 'pages' ? (R.pages > 1 ? R.page / (R.pages - 1) : 0) : (rd.scrollHeight - rd.clientHeight > 0 ? rd.scrollTop / (rd.scrollHeight - rd.clientHeight) : 0));
@@ -221,7 +226,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         const s = openSheet({ title: 'Read as', content: `<div class="list">${Object.entries(VIEWS).map(([k, v]) => `<button class="list__item has-leading" type="button" data-view="${k}"${k === sw.current ? ' aria-current="true"' : ''}><span class="list__leading" style="background:var(--accent-soft);color:var(--accent-text)">${icon(v.icon)}</span><span class="list__body"><span class="list__title">${v.label}</span><span class="list__sub">${v.sub}</span></span>${k === sw.current ? `<span class="list__trailing">${icon('check')}</span>` : ''}</button>`).join('')}</div>` });
         s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-view]'); if (!b) return; s.close(); if (b.dataset.view !== sw.current) location.hash = sw.views[b.dataset.view](cur); });
       });
-      el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()), breaths: !!rd.querySelector('.ft-breath') }));
+      el.querySelector('[data-aa]').addEventListener('click', () => openAa({ rd, relayout: () => layout(fraction()), breaths: !!rd.querySelector('.ft-breath'), dialogue: lit }));
 
       // ----- full screen (immersive): browser full screen where allowed, screen kept awake where allowed -----
       const exitBtn = el.querySelector('[data-exit]'), fullBtn = el.querySelector('[data-full]');
@@ -373,7 +378,7 @@ async function addBreaths(root, data, words, rd) {
 }
 
 /* ---------- Aa sheet: size · font · paper · layout ---------- */
-function openAa({ rd, relayout, breaths = false }) {
+function openAa({ rd, relayout, breaths = false, dialogue = false }) {
   const p = prefs();
   const seg = (name, opts, cur) => `<div class="segmented" style="position:static" role="group" data-seg="${name}">${opts.map(([v, l]) => `<button class="segmented__btn" type="button" data-v="${v}" aria-selected="${v === cur}">${l}</button>`).join('')}</div>`;
   const s = openSheet({
@@ -384,8 +389,9 @@ function openAa({ rd, relayout, breaths = false }) {
       <p class="list__header" style="padding-left:0">Page</p>
       <div class="rd__papers" data-seg="paper">${PAPERS.map(([v, l]) => `<button class="rd__paper" type="button" data-v="${v}" aria-pressed="${v === p.paper}"><span class="rd__sw rd__sw--${v}">Aa</span>${l}</button>`).join('')}</div>
       <p class="list__header" style="padding-left:0">Layout</p>${seg('mode', [['scroll', 'Scroll'], ['pages', 'Pages']], p.mode)}
+      ${dialogue ? `<p class="list__header" style="padding-left:0">Colour dialogue</p>${seg('dialogue', [['on', 'On'], ['off', 'Off']], p.dialogue === 'off' ? 'off' : 'on')}` : ''}
       ${breaths ? `<p class="list__header" style="padding-left:0">Our In one breath notes</p>${seg('breaths', [['on', 'Show'], ['off', 'Hide']], p.breaths === 'off' ? 'off' : 'on')}` : ''}
-      <p class="t-footnote t-3 mt-4">Auto follows the app's light / dark setting. Pages: swipe or tap the edges to turn; ← → on a keyboard.</p>`,
+      <p class="t-footnote t-3 mt-4">${dialogue ? 'Colour dialogue: the words inside quotation marks in gold. ' : ''}Auto follows the app's light / dark setting. Pages: swipe or tap the edges to turn; ← → on a keyboard.</p>`,
   });
   const save = (patch) => { store.set('reader', { ...prefs(), ...patch }); };
   s.body.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => {
@@ -397,7 +403,7 @@ function openAa({ rd, relayout, breaths = false }) {
     const name = b.closest('[data-seg]').dataset.seg, v = b.dataset.v;
     save({ [name]: v }); haptic();
     b.closest('[data-seg]').querySelectorAll('[data-v]').forEach((x) => { x.setAttribute(name === 'paper' ? 'aria-pressed' : 'aria-selected', String(x === b)); });
-    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); } else if (name === 'breaths') { rd.dataset.breaths = v; relayout(); }
+    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); } else if (name === 'breaths') { rd.dataset.breaths = v; relayout(); } else if (name === 'dialogue') applyDialoguePref(v !== 'off');
   });
 }
 

@@ -121,6 +121,8 @@ async function renderTab(tab, ctx) {
         panel.appendChild(det);
       }
       panel.appendChild(node);
+      // English and Hindi chapters: the words inside quotation marks in gold, as in the reader (Aa → Colour dialogue)
+      if (/^(english|hindi)/.test(sub.id)) import('../dialogue.js').then((m) => m.colourDialogue(node)).catch(() => {});
     }
     const { attach } = await hlP;
     attach(node, `${sub.id}/${ch.id}/${tab}`);

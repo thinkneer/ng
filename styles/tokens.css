@@ -71,6 +71,7 @@
   --accent: #2563EB;
   --accent-2: #38BDF8;
   --accent-text: #1D4ED8;
+  --dialogue: #8A5410; /* words inside quotation marks in English / Hindi / Library reading (app/dialogue.js) */
   --accent-soft: rgba(37, 99, 235, 0.10);
   --accent-grad: linear-gradient(135deg, #1F5FAD 0%, #2F7FE0 55%, #38BDF8 100%);
   --accent-glow: 0 8px 22px -8px rgba(37, 99, 235, 0.6);
@@ -109,6 +110,7 @@
   --accent: #5B9CF6;
   --accent-2: #38BDF8;
   --accent-text: #8DB7F0;
+  --dialogue: #E7C67E;
   --accent-soft: rgba(91, 156, 246, 0.16);
   --accent-grad: linear-gradient(135deg, #2F6FD6 0%, #3B8BEF 55%, #38BDF8 100%);
   --accent-glow: 0 8px 26px -8px rgba(91, 156, 246, 0.55);
@@ -134,6 +136,7 @@
     --bg: #0B1220; --bg-elevated: #121B2C; --surface: #121B2C; --surface-2: #192439; --surface-pressed: #213050;
     --text: #E8EEF7; --text-2: #A3B1C6; --text-3: #8795AB;
     --separator: rgba(255, 255, 255, 0.10); --separator-strong: rgba(255, 255, 255, 0.2);
+    --dialogue: #E7C67E;
     --accent: #5B9CF6; --accent-2: #38BDF8; --accent-text: #8DB7F0; --accent-soft: rgba(91, 156, 246, 0.16); --accent-grad: linear-gradient(135deg, #2F6FD6 0%, #3B8BEF 55%, #38BDF8 100%); --accent-glow: 0 8px 26px -8px rgba(91, 156, 246, 0.55); --on-accent: #06152B; --glow-1: rgba(37, 99, 235, 0.22); --glow-2: rgba(56, 189, 248, 0.10); --glow-3: rgba(176, 32, 79, 0.10);
     --success: #5BC26A; --success-soft: rgba(91, 194, 106, 0.16);
     --warning: #E6B84A; --warning-soft: rgba(230, 184, 74, 0.18);
