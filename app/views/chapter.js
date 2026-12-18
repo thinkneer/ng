@@ -135,8 +135,9 @@ async function renderTab(tab, ctx) {
     const q = ch.items?.questions ? await data.questions(sub, ch.id).catch(() => null) : null;
     if (!q?.length) { panel.innerHTML = String(emptyState({ icon: 'practice', title: 'No practice questions yet', text: 'Each question comes with a hint, a model answer and a step-mark scheme so you can mark yourself.', action: requestLink })); return; }
     if (ctx.deep) { problemsPanel(ctx, q); return; }
-    const { TYPE_LABEL } = await import('./quiz.js');
-    const counts = {}; for (const x of q) counts[x.type] = (counts[x.type] || 0) + 1;
+    const { typeLabel } = await import('./quiz.js');
+    const counts = {}, marksOf = {}; for (const x of q) { counts[x.type] = (counts[x.type] || 0) + 1; (marksOf[x.type] ||= new Set()).add(x.marks); }
+    const caseMarks = [...(marksOf.case || [4])].sort((a, b) => a - b); const caseLine = caseMarks.length > 1 ? `${caseMarks[0]}–${caseMarks.at(-1)}` : caseMarks[0];
     const order = ['mcq', 'ar', 'case', 'vsa2', 'sa3', 'la5'].filter((t) => counts[t]);
     const attempts = store.progress().attempts || [];
     const done = new Set(attempts.filter((a) => a.key === key).map((a) => a.id)).size;
@@ -146,7 +147,7 @@ async function renderTab(tab, ctx) {
         <div class="row"><span class="list__leading">${icon('practice')}</span><div class="grow"><div class="t-headline">${q.length} questions</div><div class="t-2 t-footnote">${done ? `${done} attempted` : 'One at a time, hint first, mark yourself'}${wrong ? ` · <strong>${wrong} in Mistakes</strong>` : ''}</div></div><a class="btn btn--unit btn--sm" href="${quiz('all')}">Start</a></div>
       </div>
       <div class="list__header" style="padding-left:0">By type</div>
-      <div class="list">${order.map((t) => `<a class="list__item has-leading pressable" href="${quiz(t)}" style="--unit:#${unit.colour}"><span class="list__leading">${counts[t]}</span><span class="list__body"><span class="list__title">${TYPE_LABEL[t]}</span><span class="list__sub">${{ mcq: '1 mark · marked for you', ar: 'Assertion–Reason · 1 mark · marked for you', case: 'Case / source-based · 4 marks · mark yourself', vsa2: 'Very short answer · mark yourself', sa3: 'Short answer · step marks', la5: 'Long answer · step marks' }[t]}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('')}</div>
+      <div class="list">${order.map((t) => `<a class="list__item has-leading pressable" href="${quiz(t)}" style="--unit:#${unit.colour}"><span class="list__leading">${counts[t]}</span><span class="list__body"><span class="list__title">${typeLabel(t, marksOf[t]?.size === 1 ? [...marksOf[t]][0] : 0)}</span><span class="list__sub">${{ mcq: '1 mark · marked for you', ar: 'Assertion–Reason · 1 mark · marked for you', case: `Case / source-based · ${caseLine} marks · mark yourself`, vsa2: 'Very short answer · mark yourself', sa3: 'Short answer · step marks', la5: 'Long answer · step marks' }[t]}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('')}</div>
       ${wrong ? `<div class="list mt-4"><a class="list__item has-leading pressable" href="#/practice/retry" style="--unit:var(--danger)"><span class="list__leading">${icon('flag')}</span><span class="list__body"><span class="list__title">Retry mistakes</span><span class="list__sub">All chapters in your Mistakes list</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a></div>` : ''}`;
   }
 }
