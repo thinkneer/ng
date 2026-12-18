@@ -63,7 +63,7 @@ When two complete thoughts sit side by side, the writer must choose how tightly 
 <text x="80" y="198" font-size="10" fill="currentColor" stroke="none" text-anchor="start" font-style="italic">We stayed in: it was raining.</text>
 <circle cx="12" cy="227" r="3" class="uf" stroke="none"/>
 <rect x="26" y="216" width="34" height="22" rx="4" stroke="#E0B400" stroke-width="1.3"/>
-<text x="43" y="232" font-size="13" fill="currentColor" stroke="none" text-anchor="middle" font-weight="bold" fill="#E0B400">,</text>
+<text x="43" y="232" font-size="13" stroke="none" text-anchor="middle" font-weight="bold" fill="#E0B400">,</text>
 <text x="80" y="228" font-size="10" fill="currentColor" stroke="none" text-anchor="start" font-weight="bold">comma alone: a comma splice</text>
 <text x="80" y="244" font-size="10" fill="currentColor" stroke="none" text-anchor="start" font-style="italic">It was raining, we stayed in.</text>
 <path d="M78,239 H228" stroke="#E0B400" stroke-width="1"/>
