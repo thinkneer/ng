@@ -145,6 +145,7 @@ NEOM: only facts from official or reputable public sources, checked at the time 
 After Unit H, add a Unit H stage to `roadmap.json` (once the depth-first PR #10 has merged) and return to ch-07 of the Sapali spine.
 
 ## Claimed
+- ch-39 · 2026-12-18 00:56 UTC
 
 ## Done
 - **Sources (7 Dec 2026, later):** admin made Sapali and ASHRAE Fundamentals top priority. Sapali split into 18 chapter PDFs with an OCR text layer in Drive (HVAC → Sapali chapters (for ng)); scheduled runs read the mapped chapter in full. ASHRAE checklist per chapter added above. ch-01 checked against Sapali ch 1 sections 1.1–1.11 (1.12–1.14 go to ch-02 and ch-03).
