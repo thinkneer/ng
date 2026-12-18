@@ -2,7 +2,7 @@
 // Route: #/<class>/<stream>/<subject>/<chapter>/read
 // Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
-import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox } from '../ui.js';
+import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox, mostlyHindi } from '../ui.js';
 import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 
@@ -107,6 +107,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           // pictures in fulltext.md are written art/<file>; they live in the chapter folder
           if (text) { const ab = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/art/`; n.querySelectorAll('img').forEach((img) => { if (!(img.getAttribute('src') || '').startsWith(ab)) img.remove(); }); }
           if (lib?.breaths) await addBreaths(n, await lib.breaths(), lib.breathWords || {}, rd);
+          if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
