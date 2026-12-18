@@ -1,0 +1,103 @@
+[
+ {
+  "id": "at-on-in",
+  "kind": "figure",
+  "title": "Point, surface, space",
+  "svg": "ref: notes#e10-at-on-in",
+  "back": "at a point (at 6, at the gate) · on a surface (on Monday) · in a space (in June, in the box).",
+  "stars": 3
+ },
+ {
+  "id": "adverb-questions",
+  "kind": "process",
+  "title": "What an adverb answers",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Five questions an adverb answers\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"22\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">how?</text><text x=\"64\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">when?</text><text x=\"106\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">where?</text><text x=\"156\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">how often?</text><text x=\"210\" y=\"46\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">how much?</text><text x=\"22\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">softly</text><text x=\"64\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">today</text><text x=\"106\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">here</text><text x=\"156\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">always</text><text x=\"210\" y=\"74\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">very</text></svg>",
+  "back": "Adverbs modify verbs, adjectives, other adverbs or whole sentences: how, when, where, how often, how much.",
+  "stars": 2
+ },
+ {
+  "id": "hard-hardly",
+  "kind": "compare",
+  "title": "Hard or hardly",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"She works hard; she hardly works\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">She works <tspan fill=\"#E0B400\">hard</tspan></text><text x=\"174\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">She <tspan fill=\"#E0B400\">hardly</tspan> works</text><text x=\"66\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">with effort</text><text x=\"174\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">almost not</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Flat adverbs and their -ly partners are different words: hard/hardly, late/lately, near/nearly.",
+  "stars": 3
+ },
+ {
+  "id": "good-well",
+  "kind": "compare",
+  "title": "Good or well",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"a good singer; she sings well\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">a <tspan fill=\"#E0B400\">good</tspan> singer</text><text x=\"174\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">she sings <tspan fill=\"#E0B400\">well</tspan></text><text x=\"66\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">adjective: a noun</text><text x=\"174\" y=\"80\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">adverb: a verb</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Good describes a noun; well describes a verb. She sings well, not she sings good.",
+  "stars": 2
+ },
+ {
+  "id": "only-guard",
+  "kind": "mnemonic",
+  "title": "Only stands guard",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Only placed beside her and beside I\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"120\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I saw <tspan fill=\"#E0B400\">only her</tspan>.</text><text x=\"120\" y=\"60\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">no one else</text><text x=\"120\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">Only I</tspan> saw her.</text><text x=\"120\" y=\"108\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">nobody else saw</text></svg>",
+  "back": "Put only directly before the word it limits. Moving it changes the meaning.",
+  "stars": 3
+ },
+ {
+  "id": "time-ladder",
+  "kind": "formula",
+  "title": "At, on, in for time",
+  "tex": "\\begin{gathered}\\text{at 6:00}\\\\ \\text{on Monday}\\\\ \\text{in June}\\end{gathered}",
+  "legend": [
+   "at = clock time",
+   "on = day, date",
+   "in = month, year"
+  ],
+  "back": "Small to big: a point, a day, a space of time. Learn at night and in the morning as fixed phrases.",
+  "stars": 3
+ },
+ {
+  "id": "bus-car",
+  "kind": "compare",
+  "title": "On the bus, in the car",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A bus you stand on and a car you sit in\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><rect x=\"24\" y=\"44\" width=\"84\" height=\"36\" rx=\"5\"/><path d=\"M30,52 H102 M38,52 V64 M56,52 V64 M74,52 V64 M92,52 V64\" stroke-width=\"0.7\"/><circle cx=\"42\" cy=\"84\" r=\"6\"/><circle cx=\"92\" cy=\"84\" r=\"6\"/><path d=\"M140,80 V66 L156,52 H192 L208,66 V80 Z\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><circle cx=\"156\" cy=\"84\" r=\"6\"/><circle cx=\"194\" cy=\"84\" r=\"6\"/><text x=\"66\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">on the bus</text><text x=\"174\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">in the car</text><text x=\"66\" y=\"108\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">stand, walk: a platform</text><text x=\"174\" y=\"108\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">sit inside: a space</text></svg>",
+  "back": "Buses, trains and planes are platforms you walk on: on. A car is a space you sit in: in.",
+  "stars": 2
+ },
+ {
+  "id": "redundant",
+  "kind": "compare",
+  "title": "Say it once",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"discuss about and return back with the extra word crossed out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"48\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">discuss</text><text x=\"74\" y=\"48\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">about</text><path d=\"M73,44 H111\" stroke-width=\"1\"/><text x=\"178\" y=\"48\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">return</text><text x=\"182\" y=\"48\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">back</text><path d=\"M181,44 H212\" stroke-width=\"1\"/><text x=\"66\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">discuss it</text><text x=\"174\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">return it</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "discuss, return, cope with, comprise: the extra word repeats what the verb already says.",
+  "stars": 3
+ },
+ {
+  "id": "dependent",
+  "kind": "compare",
+  "title": "The word picks its preposition",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"depend on, interested in, different from, married to\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">depend <tspan fill=\"#E0B400\">on</tspan></text><text x=\"174\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">interested <tspan fill=\"#E0B400\">in</tspan></text><text x=\"66\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">different <tspan fill=\"#E0B400\">from</tspan></text><text x=\"174\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">married <tspan fill=\"#E0B400\">to</tspan></text><path d=\"M120,24 V100 M30,62 H210\" stroke-width=\"0.5\" opacity=\"0.5\"/></svg>",
+  "back": "Dependent prepositions follow usage, not logic: learn each word with its preposition.",
+  "stars": 2
+ },
+ {
+  "id": "fanboys",
+  "kind": "mnemonic",
+  "title": "FANBOYS",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"The seven coordinating conjunctions\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"30\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">F</text><text x=\"60\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">A</text><text x=\"90\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">N</text><text x=\"120\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">B</text><text x=\"150\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">O</text><text x=\"180\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">Y</text><text x=\"210\" y=\"52\" font-size=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\" font-weight=\"bold\">S</text><text x=\"30\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">for</text><text x=\"60\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">and</text><text x=\"90\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">nor</text><text x=\"120\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">but</text><text x=\"150\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">or</text><text x=\"180\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">yet</text><text x=\"210\" y=\"76\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">so</text></svg>",
+  "back": "for, and, nor, but, or, yet, so: the seven joiners of equals.",
+  "stars": 3
+ },
+ {
+  "id": "although-but",
+  "kind": "compare",
+  "title": "One relation, one joiner",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Although it rained, but we went: but crossed out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"140\" y=\"46\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\"><tspan fill=\"#E0B400\">Although</tspan> it rained,</text><text x=\"146\" y=\"46\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">but</text><path d=\"M145,42 H166\" stroke-width=\"1\"/><text x=\"170\" y=\"46\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">we went.</text><text x=\"120\" y=\"84\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">one contrast = one conjunction</text></svg>",
+  "back": "Although … but doubles the contrast. Keep one: Although it rained, we went.",
+  "stars": 3
+ },
+ {
+  "id": "parallel-pair",
+  "kind": "compare",
+  "title": "Balanced pairs",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"not only clever but also kind, two matching pans\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><path d=\"M120,30 V92 M60,40 H180\" stroke-width=\"1\"/><path d=\"M60,40 L44,66 H76 Z M180,40 L164,66 H196 Z\" stroke-width=\"0.9\"/><text x=\"60\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">clever</text><text x=\"180\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">kind</text><text x=\"60\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">not only</text><text x=\"180\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">but also</text></svg>",
+  "back": "Correlative pairs need parallel halves: not only clever but also kind (adjective + adjective).",
+  "stars": 2
+ }
+]
