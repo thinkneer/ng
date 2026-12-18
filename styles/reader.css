@@ -92,6 +92,9 @@
 .rd--text .prose h2 { font-size: 1.15em; letter-spacing: 0.06em; text-transform: uppercase; margin: var(--s-10) 0 var(--s-5); }
 .rd--text .prose h3 { text-align: center; font-style: italic; font-weight: 600; }
 .rd--text .prose p { hyphens: auto; }
+/* Hindi: browsers that hyphenate Devanagari break words like सु-निए at line ends. Hindi pages carry lang="hi"
+   (reader.js, books.js, library.js), and here they wrap at spaces only. English keeps hyphens: auto. */
+:lang(hi), :lang(hi) * { -webkit-hyphens: manual !important; hyphens: manual !important; }
 .rd--text .prose .verse p { text-indent: 0; margin: 0 0 1.1em; line-height: 1.55; }
 .rd--text .prose .line-no { float: right; font-family: var(--font-sans); font-size: 0.65em; color: var(--text-3); opacity: 0.6; }
 .rd--text .prose figure.art { margin: var(--s-8) 0; text-align: center; break-inside: avoid; }

@@ -2,7 +2,7 @@
 // The student adds their own NCERT chapter PDF; it is read on this device and kept only here (app/books.js).
 // The book opens in the same reader as the notes, with "In one breath" from our notes after each matching section
 // and one tap to switch between the book and our notes at the same place.
-import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem } from '../ui.js';
+import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem, mostlyHindi } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
 import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes, applyMap } from '../books.js';
 import { session } from '../auth.js';
@@ -315,6 +315,7 @@ async function renderBlocks(blocks, { meta, sections, match, notesHref, colour, 
   if (root.querySelector('.bk-img')) drawPictures(root, meta);
   root._chunks = chunk + 1; root._done = new Set(Array.from({ length: chunk + 1 }, (_, k) => k));
   wirePages(root, meta);
+  if (mostlyHindi(root.textContent)) root.lang = 'hi';
   return root;
 }
 

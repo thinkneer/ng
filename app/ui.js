@@ -166,3 +166,6 @@ export function ensureCss(href = 'styles/interactive.css') {
   cssLoads.set(href, p);
   return p;
 }
+
+/** More Devanagari letters than Latin ones in the first 4 000 characters: the text is Hindi (lang="hi" turns hyphenation off, styles/reader.css). */
+export const mostlyHindi = (s) => { const t = (s || '').slice(0, 4000); return (t.match(/[\u0900-\u097F]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
