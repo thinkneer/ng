@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 96 (english-elective poem-02 Poems by Milton): a two-poem chapter works as one section per half of each poem, then a "side by side" section built on the Note for the Teacher's "symmetry and contrast" (compare + fill), so answers never mix the poems.
+- Find the object behind an old image and draw it: the "Plummets pace" is a weight-driven clock, so a labelled clock figure, a fall-per-minute numerical and the manuscript heading "To be set on a clock case" made a dull line concrete.
+- Beeching's Oxford Milton (Gutenberg #1745) prints the 1645 spellings; compare it line by line with a normalising script (strip line numbers, lower-case) before shipping fulltext.md.
+- Wikimedia: the first thumbnail fetch works, then 429 / robot-policy refusals follow even 60 s later; get the plate first and ship it alone if the second picture is refused.
+- Dictionary inserts: insert at the first entry whose word sorts after (lower-case); a full re-sort or indent change rewrites whole letter files. Timeline files use indent 2.
 - 18 Dec, run 95 (english-elective poem-01 A Lecture Upon the Shadow): Kaleidoscope's rationalised PDFs skip deleted texts: poetry starts at lekl111 (intro + poem 1), so poem-0N = lekl11N; lekl106–110 return an HTML page, not a PDF (check `head -c 5`).
 - A conceit poem is taught as an argument: one section per step of the proof (facts → first reading → rule → warning → conclusion), an ng-steps of the argument, and the conceit decoded in a fill (sun = love, shadow = secrecy …).
 - Give the poem's own science a number: shadow length h/tan(a) as an ng-numerical and a shadow-through-the-day ng-graph make "morning shadows wear away, these grow longer" visible.

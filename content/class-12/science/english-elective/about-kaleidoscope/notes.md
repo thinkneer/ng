@@ -99,7 +99,7 @@ part: 108, 59 | Drama (1) | Tagore's Chandalika: a girl who refuses to be "untou
 
 **Short stories.** García Márquez's *I Sell My Dreams* mixes the magical with the real ([[magical realism|magical-realism]]). Joyce's *Eveline* stops a young woman at the very moment of leaving Dublin. Singer's *A Wedding in Brownsville* lets a survivor of the Holocaust meet his past, and leaves us unsure who is alive.
 
-**Poetry.** Donne's *A Lecture Upon the Shadow* measures love by the length of shadows. Milton and Blake come in pairs. Coleridge's *Kubla Khan* is a dream of a pleasure-dome; Dickinson, Yeats (*The Wild Swans at Coole*) and A.K. Ramanujan bring the voice closer to our own time.
+**Poetry.** Donne's *A Lecture Upon the Shadow* measures love by the length of shadows. Milton's pair sets Time against eternity (*On Time*) and against a poet's fame (*On Shakespear*); Blake's poems also come as a pair. Coleridge's *Kubla Khan* is a dream of a pleasure-dome; Dickinson, Yeats (*The Wild Swans at Coole*) and A.K. Ramanujan bring the voice closer to our own time.
 
 **Non-fiction.** Shaw asks what freedom really is. Woolf follows a mind wandering from one small mark on a wall, an early example of [[stream of consciousness|stream-of-consciousness]]. Bergman writes about making films, Lawrence about why the novel matters, and Amartya Sen about India's long habit of argument, starting from the Krishna–Arjuna dialogue.
 
