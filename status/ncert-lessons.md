@@ -163,6 +163,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 103 (english-elective prose-02 The Mark on the Wall, Woolf): a stream-of-consciousness text has no plot, so the "one object" is the fixed point itself: a hub figure with one spoke per train of thought (clockwise in text order) gives the figure, the draw, a card and the la5 plan.
+- Word-diff the book against the free edition before choosing it (difflib on word lists): the book followed Woolf's 1921 revision, not the 1917 first printing, so Gutenberg's *Monday or Tuesday* was the right source.
+- Gutenberg's illustrated editions are a quick source of first-printing pictures (Carrington's 1917 woodcuts, #63230): no Wikimedia rate limit, and the illustrator's death year settles India.
+- Hub figures: stop each spoke at the label's box (march along the ray in the script), font 12, then pins at spoke midpoints clear labels by ≥ 27 units.
 - 18 Dec, run 102 (english-elective prose-01 Freedom, Shaw + Krishnamurti): a two-author prose chapter works as two runs of sections (Shaw's argument step by step, then Krishnamurti's), joined by one compare table that answers all three Appreciation questions; a "keep the two writers apart" trap guards the commonest slip.
 - Ironic prose needs its irony named in the notes ("I draw no conclusions", Aristotle's splendid rulers) and in a Must-know trap, or students quote it as the writer's view.
 - Date a talk from internal evidence when no broadcast record turns up (More canonised May 1935, the New Deal) and say so; it also settles the US copyright question.
