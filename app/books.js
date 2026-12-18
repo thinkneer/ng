@@ -101,7 +101,7 @@ export async function readPdf(file, onProgress) {
   const doc = await openPdf(file);
   try { return await readPages(lib, doc, onProgress); } finally { doc.destroy(); }
 }
-export { reflow, mergeBoxes, words, slug, notesSections, matchSections, applyMap };
+export { reflow, mergeBoxes, words, norm, slug, notesSections, matchSections, applyMap };
 export const pageImages = async (doc, pageNums) => pageImagesOf(await pdfjs(), doc, pageNums);
 
 /* ---------- which of our chapters is this? ---------- */
