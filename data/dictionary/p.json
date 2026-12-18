@@ -589,6 +589,27 @@
    ]
   },
   {
+   "id": "periodic-function",
+   "word": "periodic function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "peer-ee-OD-ik FUNK-shun",
+   "short": "a function whose values repeat after a fixed step",
+   "senses": [
+    {
+     "meaning": "f is periodic with period T if f(x + T) = f(x) for all x; sine and cosine repeat every 2π, so they are not one-one on ℝ.",
+     "example": "sin(π/6) = sin(13π/6) = ½ because sine has period 2π.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "inverse-trigonometric-function"
+   ]
+  },
+  {
    "id": "periodic-sentence",
    "word": "periodic sentence",
    "kind": "grammar",
@@ -1460,6 +1481,28 @@
    ]
   },
   {
+   "id": "pre-image",
+   "word": "pre-image",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PREE-im-ij",
+   "short": "an input x that a function sends to a given output y",
+   "senses": [
+    {
+     "meaning": "If f(x) = y, then x is a pre-image of y; onto means every y in the codomain has at least one pre-image.",
+     "example": "Under f(x) = x², the pre-images of 9 are 3 and −3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "onto-function",
+    "range"
+   ]
+  },
+  {
    "id": "precedency",
    "word": "precedency",
    "kind": "word",
@@ -1692,6 +1735,50 @@
    ],
    "related": [
     "stationary-orbit"
+   ]
+  },
+  {
+   "id": "principal-value",
+   "word": "principal value",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PRIN-suh-pul VAL-yoo",
+   "short": "the one answer of an inverse trig function that lies in its principal branch",
+   "senses": [
+    {
+     "meaning": "Of all angles with a given ratio, the one in the function's principal branch; sin⁻¹x always gives it.",
+     "example": "Many angles have sine ½; the principal value of sin⁻¹½ is π/6.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "principal-branch",
+    "inverse-trigonometric-function"
+   ]
+  },
+  {
+   "id": "principal-branch",
+   "word": "principal value branch",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PRIN-suh-pul VAL-yoo branch",
+   "short": "the agreed interval of angles where an inverse trig function gives its answer",
+   "senses": [
+    {
+     "meaning": "The range chosen for an inverse trig function so that it is one-one: [−π/2, π/2] for sin⁻¹, [0, π] for cos⁻¹, (−π/2, π/2) for tan⁻¹.",
+     "example": "cos⁻¹(−½) = 2π/3 because the answer must lie in the branch [0, π].",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "principal-value",
+    "inverse-trigonometric-function"
    ]
   },
   {

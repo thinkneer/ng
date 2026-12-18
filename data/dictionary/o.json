@@ -420,6 +420,33 @@
    "full_line": false
   },
   {
+   "id": "one-one-function",
+   "word": "one-one function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "wun-WUN FUNK-shun",
+   "short": "different inputs always give different outputs (injective)",
+   "senses": [
+    {
+     "meaning": "f is one-one (injective) when f(x₁) = f(x₂) forces x₁ = x₂; in an arrow diagram no two arrows end at the same point.",
+     "example": "f(x) = 2x + 1 is one-one on ℝ; x² is not, since f(2) = f(−2).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "injective",
+    "one-to-one"
+   ],
+   "related": [
+    "onto-function",
+    "bijective",
+    "function"
+   ]
+  },
+  {
    "id": "only-poetry-is-clairvoyant",
    "word": "Only poetry is clairvoyant",
    "kind": "quote",
@@ -458,6 +485,32 @@
     "alliteration",
     "imagery",
     "hum"
+   ]
+  },
+  {
+   "id": "onto-function",
+   "word": "onto function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ON-too FUNK-shun",
+   "short": "every element of the codomain is the image of some input (surjective)",
+   "senses": [
+    {
+     "meaning": "f : A → B is onto (surjective) when every y in B equals f(x) for some x in A, so range = codomain.",
+     "example": "f(x) = x³ from ℝ to ℝ is onto: any y has the pre-image ∛y.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "surjective"
+   ],
+   "related": [
+    "one-one-function",
+    "bijective",
+    "codomain"
    ]
   },
   {
@@ -719,7 +772,8 @@
      "example": "(2, 7) and (7, 2) are different ordered pairs and different points.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

@@ -706,6 +706,30 @@
    ]
   },
   {
+   "id": "transitive",
+   "word": "transitive (relation)",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "TRAN-zi-tiv",
+   "short": "a related to b and b related to c means a related to c",
+   "senses": [
+    {
+     "meaning": "A relation R is transitive when (a, b) and (b, c) in R always give (a, c) in R: every chain closes.",
+     "example": "'Is less than' is transitive: 2 < 5 and 5 < 9 give 2 < 9.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Not the grammar word 'transitive verb': here it is about chains of related elements.",
+   "related": [
+    "reflexive",
+    "symmetric",
+    "equivalence-relation"
+   ]
+  },
+  {
    "id": "transitive-verb",
    "word": "transitive verb",
    "kind": "grammar",

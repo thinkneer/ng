@@ -163,6 +163,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 101 were folded into Lessons on 18 Dec 2026 (run 102). Next condense at run 110 or 40 lines._
+- 18 Dec, run 108 (Class 12 maths ch-01 + ch-02 latest rules): Class 12 Maths had no dictionary links at all; the Class 9 maths entries (function, subset, ordered pair, quadrant…) reuse well: add "12" to their sense's classes instead of new ids, then write the Class 12 terms (domain, codomain, range, principal value…) fresh.
+- `|x|` inside an `ng-fill` or `ng-compare` cell splits the cell: write `\lvert x\rvert`.
+- A 4-column `ng-compare` (aspect + 3) WARNs even with short cells; turn it into a 3-column `ng-fill` with the same id and move the example rows into one prose line.
+- Long cell contents (whole relations as sets) overflow: name them $R_1$, $R_2$, $R_3$ in a line above the fill and keep the cells short.
+- Khan Academy (US) has clean short videos for Class 12 maths ideas (arcsin, arccos, arc graphs, onto/one-one); rosetta.to and letsplayindex pages give the ids; university lectures (MIT OCW) go `audience: admin`.
 - 18 Dec, run 107 (english-elective drama-01 Chandalika, Tagore): a play is one section per movement of the action (who enters, what turns) plus characters, title, images and technique; the book's introduction often states the theme in a phrase (here "self-consciousness overreaching its limit"): build a section and the arc figure on it.
 - Check the PDF code by downloading, not guessing: Kaleidoscope drama is lekl131 (lekl126 is a deleted text); a cut ncert.nic.in transfer resumes with `curl -C -`.
 - Translations decide copyright: a free author (Tagore d. 1941) in a living-era translation (Sykes d. 1995) is notes only.

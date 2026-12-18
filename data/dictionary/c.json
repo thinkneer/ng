@@ -533,6 +533,28 @@
    ]
   },
   {
+   "id": "cartesian-product",
+   "word": "Cartesian product",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kar-TEE-zhun PROD-ukt",
+   "short": "the set of all ordered pairs (a, b) with a from A and b from B",
+   "senses": [
+    {
+     "meaning": "A × B is the set of every ordered pair (a, b) with a ∈ A and b ∈ B; if A has m elements and B has n, A × B has mn.",
+     "example": "{1, 2} × {x, y} = {(1, x), (1, y), (2, x), (2, y)}: four pairs.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ordered-pair",
+    "relation"
+   ]
+  },
+  {
    "id": "cartilage",
    "word": "cartilage",
    "kind": "term",
@@ -1515,6 +1537,30 @@
     "armour"
    ],
    "tip": "Mail here means metal armour, not letters."
+  },
+  {
+   "id": "codomain",
+   "word": "codomain",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-doh-MAYN",
+   "short": "the set B in f : A → B where outputs are allowed to land",
+   "senses": [
+    {
+     "meaning": "The set B named in f : A → B; the outputs must lie in it, but not every element of it need be used.",
+     "example": "For f(x) = x² written as ℝ → ℝ, the codomain is ℝ but −1 is never reached.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Codomain is chosen when the function is written; range is what the rule actually produces.",
+   "related": [
+    "domain",
+    "range",
+    "onto-function"
+   ]
   },
   {
    "id": "cognate",
@@ -5156,7 +5202,8 @@
      "example": "25 is a counterexample to 'every number ending in 5 is a multiple of 10'.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

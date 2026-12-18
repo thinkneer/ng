@@ -2561,6 +2561,29 @@
    ]
   },
   {
+   "id": "symmetric",
+   "word": "symmetric (relation)",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "si-MET-rik",
+   "short": "if a is related to b, then b is related to a",
+   "senses": [
+    {
+     "meaning": "A relation R is symmetric when (a, b) ∈ R always gives (b, a) ∈ R; one pair whose reverse is missing disproves it.",
+     "example": "'Is a sibling of' is symmetric; 'is taller than' is not.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "reflexive",
+    "transitive",
+    "symmetry"
+   ]
+  },
+  {
    "id": "synecdoche",
    "word": "synecdoche",
    "kind": "literary",
@@ -5510,7 +5533,8 @@
      "example": "{5, 6} is a subset of {1, 2, 3, 4, 5, 6}.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

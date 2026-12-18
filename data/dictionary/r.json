@@ -24,6 +24,28 @@
    ]
   },
   {
+   "id": "radian",
+   "word": "radian",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAY-dee-un",
+   "short": "the angle that cuts an arc as long as the radius; π radians = 180°",
+   "senses": [
+    {
+     "meaning": "The angle at the centre of a circle subtended by an arc equal in length to the radius; 2π radians make a full turn, so 1 rad ≈ 57.3°.",
+     "example": "π/3 radians = 60°.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "arc",
+    "radius"
+   ]
+  },
+  {
    "id": "radiant-energy",
    "word": "radiant energy",
    "kind": "term",
@@ -249,6 +271,29 @@
     "diffusion",
     "brownian-motion",
     "mean-free-path"
+   ]
+  },
+  {
+   "id": "range",
+   "word": "range (of a function)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "raynj",
+   "short": "the set of outputs a function actually produces",
+   "senses": [
+    {
+     "meaning": "The set of all values f(x) as x runs through the domain; it is a part of the codomain, and equals it exactly when f is onto.",
+     "example": "The range of x² on ℝ is [0, ∞), smaller than the codomain ℝ.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "domain",
+    "codomain",
+    "onto-function"
    ]
   },
   {
@@ -574,6 +619,29 @@
    ]
   },
   {
+   "id": "reflexive",
+   "word": "reflexive",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ri-FLEK-siv",
+   "short": "every element is related to itself: (a, a) is in R for all a",
+   "senses": [
+    {
+     "meaning": "A relation R on A is reflexive when (a, a) ∈ R for every a in A; missing even one such pair breaks it.",
+     "example": "'Has the same birthday as' is reflexive: everyone shares a birthday with themselves.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "symmetric",
+    "transitive",
+    "equivalence-relation"
+   ]
+  },
+  {
    "id": "reflexive-pronoun",
    "word": "reflexive pronoun",
    "kind": "grammar",
@@ -659,6 +727,29 @@
    "related": [
     "kolbe-reaction",
     "phenol"
+   ]
+  },
+  {
+   "id": "relation",
+   "word": "relation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-LAY-shun",
+   "short": "a set of ordered pairs that says which elements are linked",
+   "senses": [
+    {
+     "meaning": "A relation R on a set A is any subset of A × A; writing (a, b) ∈ R means a is related to b.",
+     "example": "On {1, 2, 3}, 'is less than' is the relation {(1, 2), (1, 3), (2, 3)}.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ordered-pair",
+    "cartesian-product",
+    "equivalence-relation"
    ]
   },
   {
@@ -1682,7 +1773,8 @@
      "example": "−7, 0.25, √5 and π are all real numbers.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -1832,7 +1924,8 @@
      "example": "A reflection in the y-axis takes (x, y) to (−x, y).",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

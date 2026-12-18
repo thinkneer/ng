@@ -2,11 +2,18 @@
 
 This chapter is less about calculation and more about saying things exactly. A relation is a way of pairing up elements; a function is a special, well-behaved relation. The board asks two kinds of question again and again: show that a given relation is an equivalence relation, and decide whether a given function is one-one, onto, or both. Both are marked on how clearly you write the argument, so the layout of the answer matters as much as the idea.
 
+:::tip You need from earlier
+- **Sets, subsets and ordered pairs** (Class 11, Sets): $A\times B$ is the set of all pairs $(a,b)$.
+- **Domain and range of a function** (Class 11, Relations and Functions).
+- **Divisibility and integers**: $a-b=4k$ means "multiple of 4" (Class 9–10, Number systems and Real numbers).
+- **The multiplication principle** for counting choices (Class 11, Permutations and Combinations).
+:::
+
 ## Relations and their three properties
 
-A **relation** $R$ on a set $A$ is any set of ordered pairs of elements of $A$, that is, a subset of $A\times A$. Writing $(a,b)\in R$ means "$a$ is related to $b$".
+A **[[relation]]** $R$ on a set $A$ is any set of [[ordered pairs|ordered-pair]] of elements of $A$, that is, a [[subset]] of the [[Cartesian product|cartesian-product]] $A\times A$. Writing $(a,b)\in R$ means "$a$ is related to $b$".
 
-Three properties are tested.
+Three properties are tested: [[reflexive]], [[symmetric]] and [[transitive]].
 
 - **Reflexive:** every element is related to itself. $(a,a)\in R$ for *all* $a\in A$.
 - **Symmetric:** the relation works both ways. If $(a,b)\in R$ then $(b,a)\in R$.
@@ -14,10 +21,10 @@ Three properties are tested.
 
 Take $A=\{1,2,3\}$ and $R=\{(1,1),(2,2),(3,3),(1,2),(2,3)\}$. It is reflexive, because all of $(1,1),(2,2),(3,3)$ are present. It is not symmetric: $(1,2)$ is there but $(2,1)$ is not. It is not transitive: $(1,2)$ and $(2,3)$ are there but $(1,3)$ is not.
 
-Notice the difference between proving and disproving. To prove a property you must argue with *arbitrary* elements $a$, $b$, $c$. To disprove one, a single counter-example is a complete answer.
+Notice the difference between proving and disproving. To prove a property you must argue with *arbitrary* elements $a$, $b$, $c$. To disprove one, a single [[counter-example|counterexample]] is a complete answer.
 
 :::skeleton Worked example: disproving properties (2 marks)
-*Show that the relation $R=\{(a,b):a\le b^2\}$ on the set of real numbers is neither reflexive nor symmetric.*
+*Show that the relation $R=\{(a,b):a\le b^2\}$ on the set of [[real numbers|real-number]] is neither reflexive nor symmetric.*
 
 Not reflexive: $\dfrac12\le\left(\dfrac12\right)^2=\dfrac14$ is false, so $\left(\dfrac12,\dfrac12\right)\notin R$ [1]
 
@@ -38,21 +45,41 @@ meaning: **T**ransitive: a **chain** closes, $(a,b)$ and $(b,c)\Rightarrow(a,c)$
 prompt: What do reflexive, symmetric and transitive each ask you to check?
 ```
 
-```ng-compare
+```ng-fill
 id: reflexive-symmetric-transitive
 title: Reflexive, symmetric, transitive: what to check
-cols: Reflexive | Symmetric | Transitive
-row: Condition | $(a,a)\in R$ for every $a\in A$ | $(a,b)\in R\Rightarrow(b,a)\in R$ | $(a,b),(b,c)\in R\Rightarrow(a,c)\in R$
-row: To disprove | one element with $(a,a)\notin R$ | one pair whose reverse is missing | one chain that does not close
-row: $R=\{(a,b):a\le b\}$ on $\mathbb R$ | yes | no: $(1,2)$ but not $(2,1)$ | yes
-row: $R=\{(a,b):a\perp b\}$ on lines | no | yes | no
+cols: Property | Check | Disprove with
+row: Reflexive | [[$(a,a)$ for all $a$]] | one $(a,a)$ missing
+row: Symmetric | [[$(a,b)\Rightarrow(b,a)$]] | one reverse missing
+row: Transitive | [[$(a,b),(b,c)$ give $(a,c)$]] | one open chain
+```
+
+Two to remember: $a\le b$ on $\mathbb R$ is reflexive and transitive but not symmetric; "is perpendicular to" on lines is symmetric only.
+
+```ng-video
+id: video-relations-intro
+title: Relations and functions | Functions and their graphs | Algebra II | Khan Academy
+youtube: https://www.youtube.com/watch?v=Uz0MtFlLD-k
+channel: Khan Academy
+note: A relation is just a set of pairs. Afterwards, write three relations on $\{1,2,3\}$ of your own on paper and test each one for self, swap and chain.
+```
+
+Quick check on $A=\{1,2,3\}$: $R_1=\{(1,1),(2,2),(3,3),(1,2)\}$, $R_2=\{(1,1),(2,2),(1,2),(2,1)\}$, and $R_3$ = all three $(a,a)$ with $(1,2),(2,1),(2,3),(3,2)$. Each fails exactly one property.
+
+```ng-fill
+id: fill-which-property-fails
+title: Which property fails?
+cols: Relation | Fails | Because
+row: $R_1$ | [[symmetric]] | [[no $(2,1)$]]
+row: $R_2$ | [[reflexive]] | [[no $(3,3)$]]
+row: $R_3$ | [[transitive]] | [[$(1,2),(2,3)$ but no $(1,3)$]]
 ```
 
 **In one breath:** Reflexive: $(a,a)$ always. Symmetric: $(a,b)$ gives $(b,a)$. Transitive: $(a,b)$ and $(b,c)$ give $(a,c)$. Prove with general elements; disprove with one example.
 
 ## Equivalence relations and equivalence classes
 
-A relation that is reflexive, symmetric **and** transitive is an **equivalence relation**. Such a relation sorts the set into groups of mutually related elements. The group containing $a$ is its **equivalence class**, $[a]=\{x\in A:(x,a)\in R\}$. Different classes never overlap, and together they cover the whole set.
+A relation that is reflexive, symmetric **and** transitive is an **[[equivalence relation|equivalence-relation]]**. Such a relation sorts the set into groups of mutually related elements. The group containing $a$ is its **[[equivalence class|equivalence-class]]**, $[a]=\{x\in A:(x,a)\in R\}$. Different classes never overlap, and together they cover the whole set.
 
 :::skeleton Worked example: equivalence relation and a class (3 marks)
 *Let $A=\{x\in\mathbb{Z}:0\le x\le12\}$ and $R=\{(a,b):|a-b|\text{ is a multiple of }4\}$. Show that $R$ is an equivalence relation and find the equivalence class of 1.*
@@ -68,7 +95,7 @@ Hence $R$ is reflexive, symmetric and transitive, i.e. an equivalence relation [
 $[1]=\{x\in A:|x-1|\text{ is a multiple of }4\}=\boxed{\{1,5,9\}}$ [½]
 :::
 
-The 5-mark version uses pairs of numbers. The method is the same; only the algebra in the transitive step is longer.
+The 5-mark version uses pairs of [[natural numbers|natural-number]]. The method is the same; only the algebra in the transitive step is longer.
 
 :::skeleton Worked example: a relation on $\mathbb{N}\times\mathbb{N}$ (5 marks)
 *On $\mathbb{N}\times\mathbb{N}$, $(a,b)\,R\,(c,d)$ if and only if $a+d=b+c$. Show that $R$ is an equivalence relation, and write the equivalence class of $(2,5)$.*
@@ -87,6 +114,15 @@ $[(2,5)]=\{(a,b):a+5=b+2\}=\{(a,b):b=a+3\}=\boxed{\{(1,4),(2,5),(3,6),\dots\}}$ 
 :::tip Name all three in the conclusion
 The last line, "reflexive, symmetric and transitive, hence an equivalence relation", carries its own ½ mark. Do not stop after the transitive step.
 :::
+
+```ng-video
+id: video-equivalence-relations
+title: 2.7.4 Equivalence Relations: Video
+youtube: https://www.youtube.com/watch?v=s-E5T3igntw
+channel: MIT OpenCourseWare
+audience: admin
+note: A university view of the same idea: an equivalence relation is "same value of some function", and its classes split the set. Afterwards, write the classes of "same remainder on division by 3" on $\{0,1,\dots,8\}$ on paper.
+```
 
 ```ng-derive
 id: derive-equivalence-divisible
@@ -108,12 +144,12 @@ lines: 3
 
 ## One-one and onto functions
 
-A function $f:A\to B$ sends each element of $A$ (the domain) to exactly one element of $B$ (the codomain). Two questions describe how it behaves.
+A [[function]] $f:A\to B$ sends each element of $A$ (the [[domain]]) to exactly one element of $B$ (the [[codomain]]). Two questions describe how it behaves.
 
 - **One-one (injective):** different inputs give different outputs. Test: $f(x_1)=f(x_2)\Rightarrow x_1=x_2$.
 - **Onto (surjective):** every element of the codomain is used. Test: for every $y\in B$ there is some $x\in A$ with $f(x)=y$.
 
-A function that is both is **bijective**.
+A function that is both [[one-one|one-one-function]] and [[onto|onto-function]] is **[[bijective]]**. For an onto function the [[range]], the set of outputs actually produced, is the whole codomain.
 
 <figure class="fig" id="ch01-arrow-diagrams">
 <svg viewBox="0 0 320 170" role="img" aria-label="Two arrow diagrams: on the left a one-one function that is not onto, on the right an onto function that is not one-one">
@@ -143,7 +179,7 @@ A function that is both is **bijective**.
 
 One-one: let $f(x_1)=f(x_2)$. Then $\dfrac{x_1-2}{x_1-3}=\dfrac{x_2-2}{x_2-3}$, so $(x_1-2)(x_2-3)=(x_2-2)(x_1-3)$, which simplifies to $x_1=x_2$. So $f$ is one-one [1½]
 
-Onto: let $y\in\mathbb{R}-\{1\}$. Solving $y=\dfrac{x-2}{x-3}$ gives $x=\dfrac{3y-2}{y-1}$, which is real because $y\ne1$, and is never 3 (that would need $3y-2=3y-3$). So every $y$ has a pre-image and $f$ is onto [1]
+Onto: let $y\in\mathbb{R}-\{1\}$. Solving $y=\dfrac{x-2}{x-3}$ gives $x=\dfrac{3y-2}{y-1}$, which is real because $y\ne1$, and is never 3 (that would need $3y-2=3y-3$). So every $y$ has a [[pre-image]] and $f$ is onto [1]
 
 Hence $f$ is bijective [½]
 :::
@@ -164,7 +200,7 @@ $f$ is onto but not one-one, so it is not bijective [½]
 $f(x)=x^2$ is not onto as a function $\mathbb{R}\to\mathbb{R}$ (nothing maps to $-1$), but the same rule is onto as a function $\mathbb{R}\to[0,\infty)$. Read the sets in $f:A\to B$ before you decide.
 :::
 
-A few standard cases are worth recognising. From $\mathbb{R}$ to $\mathbb{R}$: $x^3$ is bijective; $x^2$, $|x|$ and the greatest integer function $[x]$ are neither one-one nor onto. From $\mathbb{N}$ to $\mathbb{N}$: $x^2$ and $2x$ are one-one but not onto. For a *finite* set $A$, a function $A\to A$ is one-one exactly when it is onto.
+A few standard cases are worth recognising. From $\mathbb{R}$ to $\mathbb{R}$: $x^3$ is bijective; $x^2$, $|x|$ and the [[greatest integer function|greatest-integer-function]] $[x]$ are neither one-one nor onto. From $\mathbb{N}$ to $\mathbb{N}$: $x^2$ and $2x$ are one-one but not onto. For a *finite* set $A$, a function $A\to A$ is one-one exactly when it is onto.
 
 ```ng-mnemonic
 id: one-one-onto-arrows
@@ -192,6 +228,24 @@ step: Solve for $x$ in terms of $y$ and check that this $x$ lies in the domain.
 step: Write: "every $y$ has a pre-image, so range = codomain and $f$ is onto". To disprove either, one counter-example is enough.
 ```
 
+```ng-video
+id: video-onto-one-one
+title: Surjective (onto) and injective (one-to-one) functions | Linear Algebra | Khan Academy
+youtube: https://www.youtube.com/watch?v=xKNX8BUWR0g
+channel: Khan Academy
+note: Watch the arrow pictures, not the linear-algebra words. Then draw one arrow diagram on paper for each case: one-one only, onto only, both, neither.
+```
+
+```ng-fill
+id: fill-one-one-onto
+title: One-one? Onto?
+cols: Function | One-one? | Onto?
+row: $x^3$, $\mathbb R\to\mathbb R$ | [[yes]] | [[yes]]
+row: $x^2$, $\mathbb R\to\mathbb R$ | [[no: $f(2)=f(-2)$]] | [[no: nothing gives $-1$]]
+row: $2x$, $\mathbb N\to\mathbb N$ | [[yes]] | [[no: 3 has no pre-image]]
+row: $\lvert x\rvert$, $\mathbb R\to[0,\infty)$ | [[no: $f(1)=f(-1)$]] | [[yes]]
+```
+
 **In one breath:** One-one: start from $f(x_1)=f(x_2)$ and reach $x_1=x_2$. Onto: take any $y$ in the codomain, solve for $x$, and check that $x$ lies in the domain.
 
 ## Counting relations and functions
@@ -204,7 +258,7 @@ One-one functions: $n(n-1)(n-2)\cdots(n-m+1)$ if $n\ge m$, otherwise $0$<br>
 Bijections from $A$ to itself: $m!$
 :::
 
-So with 3 elements in $A$ and 4 in $B$ there are $4^3=64$ functions, of which $4\times3\times2=24$ are one-one, and none is onto.
+So with 3 elements in $A$ and 4 in $B$ there are $4^3=64$ functions, of which $4\times3\times2=24$ are one-one, and none is onto. A set with 3 elements has $3!=6$ bijections to itself: that is a [[factorial]].
 
 The 2026–27 syllabus stops here: composition of functions, invertible functions and binary operations are not in boards.
 

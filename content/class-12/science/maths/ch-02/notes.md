@@ -1,12 +1,19 @@
 # Ch 2 · Inverse Trigonometric Functions
 
-"$\sin\dfrac\pi6=\dfrac12$" answers the question *what is the sine of this angle?* An inverse trigonometric function asks it the other way round: *which angle has sine $\dfrac12$?* The difficulty is that many angles do: $\dfrac\pi6$, $\dfrac{5\pi}{6}$, $\dfrac{13\pi}{6}$ and so on. This short chapter is about agreeing on one answer, called the principal value, and using it correctly. It is worth about 3 marks, almost always as MCQs and a 2-marker, and they are quick marks once the branches are memorised.
+"$\sin\dfrac\pi6=\dfrac12$" answers the question *what is the sine of this angle?* An [[inverse trigonometric function|inverse-trigonometric-function]] asks it the other way round: *which angle has sine $\dfrac12$?* The difficulty is that many angles do: $\dfrac\pi6$, $\dfrac{5\pi}{6}$, $\dfrac{13\pi}{6}$ and so on. This short chapter is about agreeing on one answer, called the principal value, and using it correctly. It is worth about 3 marks, almost always as MCQs and a 2-marker, and they are quick marks once the branches are memorised.
+
+:::tip You need from earlier
+- **Trig ratios of $\dfrac\pi6,\dfrac\pi4,\dfrac\pi3$** (Class 10, Introduction to Trigonometry).
+- **Radian measure and allied angles** $\pi-\theta$, $2\pi-\theta$ (Class 11, Trigonometric Functions).
+- **Graphs of $\sin x$, $\cos x$, $\tan x$** (Class 11, Trigonometric Functions).
+- **One-one and onto functions** (Class 12, Ch 1).
+:::
 
 ## Why a restricted branch is needed
 
-A function has an inverse only if it is one-one and onto. $\sin x$ on the whole real line is not one-one, because it repeats. So we cut it down to a piece on which it takes every value from $-1$ to $1$ exactly once: the interval $\left[-\dfrac\pi2,\dfrac\pi2\right]$. On that piece the inverse exists, and it is written $\sin^{-1}x$.
+A function has an [[inverse|inverse-function]] only if it is [[one-one|one-one-function]] and [[onto|onto-function]]. $\sin x$ on the whole real line is not one-one, because it is [[periodic|periodic-function]]: it repeats every $2\pi$. So we cut it down to a piece on which it takes every value from $-1$ to $1$ exactly once: the [[interval]] $\left[-\dfrac\pi2,\dfrac\pi2\right]$. On that piece the inverse exists, and it is written $\sin^{-1}x$.
 
-So $\sin^{-1}x$ has domain $[-1,1]$ and its answers always lie in $\left[-\dfrac\pi2,\dfrac\pi2\right]$. That interval is the **principal value branch**, and the answer in it is the **principal value**.
+So $\sin^{-1}x$ has [[domain]] $[-1,1]$ and its answers, its [[range]], always lie in $\left[-\dfrac\pi2,\dfrac\pi2\right]$. That interval is the **[[principal value branch|principal-branch]]**, and the answer in it is the **[[principal value|principal-value]]**.
 
 <figure class="fig" id="ch02-arcsin-graph">
 <svg viewBox="0 0 320 195" role="img" aria-label="Graph of y equals inverse sine of x, rising from the point minus 1, minus pi by 2 to the point 1, pi by 2">
@@ -26,13 +33,27 @@ So $\sin^{-1}x$ has domain $[-1,1]$ and its answers always lie in $\left[-\dfrac
 <figcaption>y = sin⁻¹x: domain [−1, 1], range [−π/2, π/2]. It is the graph of y = sin x on that branch, reflected in the line y = x.</figcaption>
 </figure>
 
-Note that $\sin^{-1}x$ is an angle. It is not $(\sin x)^{-1}$, which means $\dfrac{1}{\sin x}$.
+Note that $\sin^{-1}x$ is an angle. It is not $(\sin x)^{-1}$, which means $\dfrac{1}{\sin x}$. Its graph is the [[reflection]] of the sine branch in the line $y=x$.
 
 ```ng-draw
 id: draw-arcsin-graph
 title: Sketch the graph of sin⁻¹x
 svg: ref: notes#ch02-arcsin-graph
 time: 3
+```
+
+```ng-video
+id: video-arcsin
+title: Inverse trig functions: arcsin | Trigonometry | Khan Academy
+youtube: https://www.youtube.com/watch?v=JGU74wbZMLg
+channel: Khan Academy
+note: Watch why the answer has to be pinned to one piece of the circle. Then write on paper why $\sin^{-1}\dfrac12$ is $\dfrac\pi6$ and not $\dfrac{5\pi}{6}$.
+```
+
+```ng-explain
+id: explain-why-restrict
+prompt: In three lines, explain why $\sin x$ has no inverse on all of $\mathbb R$, and what cutting it down to $\left[-\dfrac\pi2,\dfrac\pi2\right]$ fixes.
+lines: 3
 ```
 
 **In one breath:** A trig function must be restricted to a branch where it is one-one before it can be inverted. $\sin^{-1}x$ takes $x\in[-1,1]$ and returns the one angle in $\left[-\dfrac\pi2,\dfrac\pi2\right]$ whose sine is $x$.
@@ -50,7 +71,15 @@ Each of the six functions gets its own branch. These must be known exactly, incl
 | $\sec^{-1}x$ | $\mathbb{R}-(-1,1)$ | $[0,\pi]-\left\{\dfrac\pi2\right\}$ |
 | $\operatorname{cosec}^{-1}x$ | $\mathbb{R}-(-1,1)$ | $\left[-\dfrac\pi2,\dfrac\pi2\right]-\{0\}$ |
 
-A way to hold them in your head: $\sin^{-1}$, $\tan^{-1}$ and $\operatorname{cosec}^{-1}$ live between $-\dfrac\pi2$ and $\dfrac\pi2$ (quadrants I and IV), so they *can* be negative. $\cos^{-1}$, $\cot^{-1}$ and $\sec^{-1}$ live between $0$ and $\pi$ (quadrants I and II), so they are *never* negative.
+A way to hold them in your head: $\sin^{-1}$, $\tan^{-1}$ and $\operatorname{cosec}^{-1}$ live between $-\dfrac\pi2$ and $\dfrac\pi2$ ([[quadrants|quadrant]] I and IV), so they *can* be negative. $\cos^{-1}$, $\cot^{-1}$ and $\sec^{-1}$ live between $0$ and $\pi$ (quadrants I and II), so they are *never* negative. $\tan^{-1}$ and $\cot^{-1}$ accept every [[real number|real-number]]; $\sec^{-1}$ and $\operatorname{cosec}^{-1}$ accept only numbers at least 1 in size.
+
+```ng-video
+id: video-arcsin-arccos-graphs
+title: Graphs of arccos and arcsin | Precalculus | Khan Academy
+youtube: https://www.youtube.com/watch?v=UinjqPjVrWU
+channel: Khan Academy
+note: Watch how each graph is the mirror image of one branch. Then sketch $y=\sin^{-1}x$ and $y=\cos^{-1}x$ on one pair of axes on paper and mark the four end points.
+```
 
 ```ng-fill
 id: fill-principal-branches
@@ -77,7 +106,7 @@ prompt: Which inverse functions give π − (…) for a negative input?
 
 ## Finding principal values
 
-For a positive argument the principal value is the familiar first-quadrant angle: $\sin^{-1}\dfrac12=\dfrac\pi6$, $\cos^{-1}\dfrac12=\dfrac\pi3$, $\tan^{-1}\sqrt3=\dfrac\pi3$. For a negative argument, use the rule for that function's branch.
+For a positive argument the principal value is the familiar first-quadrant angle, in [[radians|radian]]: $\sin^{-1}\dfrac12=\dfrac\pi6$, $\cos^{-1}\dfrac12=\dfrac\pi3$, $\tan^{-1}\sqrt3=\dfrac\pi3$. For a negative argument, use the rule for that function's branch.
 
 :::formula Negative arguments
 $\sin^{-1}(-x)=-\sin^{-1}x$   $\tan^{-1}(-x)=-\tan^{-1}x$   $\operatorname{cosec}^{-1}(-x)=-\operatorname{cosec}^{-1}x$<br>
@@ -120,6 +149,28 @@ step: Rewrite it as a trigonometric equation: $\cos y=-\dfrac12$.
 step: Write the principal branch of that function: for $\cos^{-1}$ it is $[0,\pi]$.
 step: Pick the one angle in the branch: $\cos\dfrac{2\pi}{3}=-\dfrac12$ and $\dfrac{2\pi}{3}\in[0,\pi]$.
 step: State the answer: the principal value is $\dfrac{2\pi}{3}$.
+```
+
+```ng-video
+id: video-arccos
+title: Inverse trig functions: arccos | Trigonometry | Khan Academy
+youtube: https://www.youtube.com/watch?v=eTDaJ4ebK28
+channel: Khan Academy
+note: A negative input to $\cos^{-1}$ lands in the second quadrant. Afterwards, find $\cos^{-1}\left(-\dfrac{\sqrt3}{2}\right)$ on paper using the five steps above.
+```
+
+```ng-numerical
+id: num-arccos-negative
+title: cos⁻¹ of a negative value
+question: Find the principal value of $\cos^{-1}(-\cos {{a}}^\circ)$ in degrees.
+var: a | 10 | 80 | 5
+answer: 180-a
+unit: °
+dp: 0
+tol: 0.5
+step: $\cos^{-1}(-x)=180^\circ-\cos^{-1}x$, because the branch is $[0^\circ,180^\circ]$.
+step: ${{a}}^\circ$ lies in $[0^\circ,180^\circ]$, so $\cos^{-1}(\cos{{a}}^\circ)={{a}}^\circ$.
+step: Value $=180^\circ-{{a}}^\circ=$ **{{180-a:0}}°**
 ```
 
 **In one breath:** Find each term on its own branch; for a negative argument use "minus" for sin, tan, cosec and "$\pi$ minus" for cos, cot, sec. Give the answer in radians.
@@ -173,7 +224,7 @@ step: ${{180-t:0}}^\circ$ lies in $[-90^\circ,90^\circ]$, so the value is **{{18
 
 ## Domain questions
 
-To find the domain of something like $\sin^{-1}(2x-1)$, the expression inside must lie in the domain of $\sin^{-1}$, which is $[-1,1]$. Write that as an inequality and solve.
+To find the domain of something like $\sin^{-1}(2x-1)$, the expression inside must lie in the domain of $\sin^{-1}$, which is $[-1,1]$. Write that as an [[inequality]] and solve.
 
 :::skeleton Worked example: domain (2 marks)
 *Find the domain of $f(x)=\sin^{-1}(x^2-4)$.*
@@ -187,11 +238,25 @@ Domain $=\boxed{[-\sqrt5,-\sqrt3]\cup[\sqrt3,\sqrt5]}$ [½]
 
 For $\sec^{-1}$ and $\operatorname{cosec}^{-1}$ the inside must satisfy $|\text{inside}|\ge1$: the domain of $\sec^{-1}(2x)$ is $x\le-\dfrac12$ or $x\ge\dfrac12$.
 
+```ng-numerical
+id: num-domain-end
+title: Domain of sin⁻¹(ax − b)
+question: The domain of $\sin^{-1}({{a}}x-{{b}})$ is $[p,q]$. Find $q$.
+var: a | 2 | 5 | 1
+var: b | 1 | 6 | 1
+answer: (b+1)/a
+dp: 2
+tol: 1
+step: Need $-1\le {{a}}x-{{b}}\le 1$.
+step: Add ${{b}}$: ${{b-1:0}}\le {{a}}x\le {{b+1:0}}$.
+step: Divide by ${{a}}$: $q=\dfrac{ {{b+1:0}} }{ {{a}} }=$ **{{(b+1)/a:2}}**
+```
+
 **In one breath:** Put the inside expression into the allowed set of the outer function and solve the inequality.
 
 ## Simplifying with a substitution
 
-Some expressions collapse to something simple once the right substitution or half-angle identity is used. The aim is to turn the inside into $\tan(\text{something})$, so that $\tan^{-1}$ can cancel it.
+Some expressions collapse to something simple once the right substitution or half-angle [[identity]] is used. The aim is to turn the inside into $\tan(\text{something})$, so that $\tan^{-1}$ can cancel it.
 
 :::skeleton Worked example: simplest form (3 marks)
 *Write $\tan^{-1}\dfrac{\cos x}{1-\sin x}$, $-\dfrac{3\pi}{2}<x<\dfrac\pi2$, in the simplest form.*

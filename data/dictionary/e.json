@@ -1297,6 +1297,50 @@
    ]
   },
   {
+   "id": "equivalence-class",
+   "word": "equivalence class",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunss klahss",
+   "short": "all the elements related to a given element",
+   "senses": [
+    {
+     "meaning": "For an equivalence relation R, the class [a] is the set of all x related to a; two classes are either equal or share nothing.",
+     "example": "For 'same remainder on division by 4', the class of 1 in {0, …, 12} is {1, 5, 9}.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "equivalence-relation"
+   ]
+  },
+  {
+   "id": "equivalence-relation",
+   "word": "equivalence relation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWIV-uh-lunss ri-LAY-shun",
+   "short": "a relation that is reflexive, symmetric and transitive",
+   "senses": [
+    {
+     "meaning": "A relation that is reflexive, symmetric and transitive; it sorts a set into non-overlapping groups called equivalence classes.",
+     "example": "On the integers, 'a − b is divisible by 3' is an equivalence relation with three classes.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "relation",
+    "equivalence-class",
+    "reflexive"
+   ]
+  },
+  {
    "id": "escapism",
    "word": "escapism",
    "kind": "word",

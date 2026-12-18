@@ -2,6 +2,12 @@
 
 _Last updated 22 Nov 2026 (weekly refresh: layout fixes in ch-02, 05, 09, 11, 13; six bank questions added)._ Previously 21 Nov 2026 (Maths chat: ch-07 Integrals deepened before Pre-board 2; story opening and hook cards). Board paper: 9 Mar 2027. Boards only.
 
+## Latest-rules pass ch-01 + ch-02 (18 Dec 2026, hourly NCERT run, queue Priority 2)
+- **ch-01 Relations and Functions:** You need from earlier box; quick checks now 4/4 (new: which-property-fails fill, one-one/onto fill); the 4-column R/S/T compare became a 3-column fill (same id) so it fits a phone; 0 → 22 dictionary links; videos 2 for all (Khan Academy: relations and functions; onto and one-one) + 1 admin-only (MIT OCW equivalence relations); X cards 0 (none credible).
+- **ch-02 Inverse Trigonometric Functions:** You need from earlier box; quick checks now 6/6 (new: why-restrict explain, cos⁻¹ of a negative numerical, domain end-point numerical); 0 → 16 dictionary links; videos 3 for all (Khan Academy: arcsin, arcsin/arccos graphs, arccos); X cards 0.
+- 24 new Dictionary entries (relation, Cartesian product, reflexive, symmetric, transitive, equivalence relation/class, domain, codomain, range, one-one, onto, bijective, pre-image, greatest integer function, factorial, inverse function, inverse trigonometric function, principal value, principal value branch, periodic function, interval, radian, inequality); Class 12 added to 10 reused maths senses. Timeline already had 2 + 1 events.
+- content-check ch-01, ch-02: 0 FAIL, 0 WARN (INFO: 12 older answers not yet in script style; a later bank pass).
+
 ## Done on the site
 **Batch 1 — Unit III Calculus (35 marks): ch-05 to ch-09.** Each chapter has all five files.
 

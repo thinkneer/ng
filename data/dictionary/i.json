@@ -228,7 +228,8 @@
      "example": "3(x + 2) = 3x + 6 is an identity: try x = 0, 5 or −1 and both sides always match.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     },
     {
@@ -1372,6 +1373,27 @@
    ]
   },
   {
+   "id": "inequality",
+   "word": "inequality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ee-KWOL-uh-tee",
+   "short": "a statement with <, >, ≤ or ≥ instead of =",
+   "senses": [
+    {
+     "meaning": "A statement that one expression is less than, greater than, or at most/at least another; solving it gives an interval or a union of intervals.",
+     "example": "−1 ≤ 2x − 1 ≤ 1 gives 0 ≤ x ≤ 1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "interval"
+   ]
+  },
+  {
    "id": "initialism",
    "word": "initialism",
    "kind": "grammar",
@@ -1496,6 +1518,28 @@
    ]
   },
   {
+   "id": "interval",
+   "word": "interval",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-ter-vul",
+   "short": "all real numbers between two end points, with or without the ends",
+   "senses": [
+    {
+     "meaning": "A stretch of the number line: [a, b] includes both ends, (a, b) leaves both out, [a, b) keeps only a.",
+     "example": "tan⁻¹x takes values in the open interval (−π/2, π/2): the ends are never reached.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "real-number",
+    "domain"
+   ]
+  },
+  {
    "id": "intransitive-verb",
    "word": "intransitive verb",
    "kind": "grammar",
@@ -1517,6 +1561,55 @@
    ],
    "related": [
     "transitive-verb"
+   ]
+  },
+  {
+   "id": "inverse-function",
+   "word": "inverse function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-verss FUNK-shun",
+   "short": "the function that undoes f, sending each output back to its input",
+   "senses": [
+    {
+     "meaning": "If f : A → B is bijective, its inverse f⁻¹ : B → A sends y back to the one x with f(x) = y; its graph is the mirror image of f's in y = x.",
+     "example": "The inverse of f(x) = 2x + 3 is f⁻¹(x) = (x − 3)/2.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "f⁻¹(x) is not 1/f(x).",
+   "related": [
+    "bijective",
+    "inverse-trigonometric-function"
+   ]
+  },
+  {
+   "id": "inverse-trigonometric-function",
+   "word": "inverse trigonometric function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-verss trig-uh-nuh-MET-rik FUNK-shun",
+   "short": "sin⁻¹x and the rest: they take a ratio and give back an angle",
+   "senses": [
+    {
+     "meaning": "One of sin⁻¹, cos⁻¹, tan⁻¹, cot⁻¹, sec⁻¹, cosec⁻¹: each takes a value and returns the angle in its principal branch with that ratio.",
+     "example": "tan⁻¹1 = π/4, because π/4 is the angle in (−π/2, π/2) whose tangent is 1.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "arc function"
+   ],
+   "related": [
+    "principal-value",
+    "principal-branch",
+    "inverse-function"
    ]
   },
   {
@@ -2341,7 +2434,8 @@
      "example": "A debt of ₹40 can be written as the integer −40.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

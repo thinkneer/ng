@@ -25,6 +25,27 @@
    ]
   },
   {
+   "id": "factorial",
+   "word": "factorial",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fak-TOR-ee-ul",
+   "short": "n! = n × (n − 1) × … × 2 × 1",
+   "senses": [
+    {
+     "meaning": "The product of all natural numbers from 1 to n, written n!; it counts the ways to arrange n things, and the bijections of an n-element set to itself.",
+     "example": "4! = 24, so a set with 4 elements has 24 bijections to itself.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "bijective"
+   ]
+  },
+  {
    "id": "factorise",
    "word": "factorise",
    "kind": "term",
@@ -1944,7 +1965,8 @@
      "example": "For p(x) = 2x + 3, the input −6 gives the output p(−6) = −9.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
