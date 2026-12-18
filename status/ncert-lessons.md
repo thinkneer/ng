@@ -152,6 +152,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 92 were folded into Lessons on 17 Dec 2026 (run 93). Next condense at run 101 or 40 lines._
+- 18 Dec, run 97 (english-elective poem-03 Poems by Blake): a matched Innocence/Experience pair works as one question through the chapter (what happens to a virtue when it becomes a cold idea?) and one compare table of the same four words in both poems; the book's Q1, Q3 and Q4 all fall out of it.
+- Draw the allegory as one object: the tree of Deceit (root, shade, fruit, raven, Cruelty's foot) gave the figure, the draw, the ng-steps, a mnemonic and the la5 plan. Pins on a small drawing hide the very part they name: offset each pin 10–15 units off the part and screenshot before shipping.
+- Wikimedia: thumbnails 429 at once, but the *original* file URL (upload.wikimedia.org/wikipedia/commons/a/ab/<name>) downloaded both pictures at the first try; en.wikipedia `action=raw` of the poem's article gives the exact Commons file name of the poet's own plate.
+- Museums' YouTube channels (British Library, Ashmolean) have short, credible clips on how a poet made his books: search the museum, not the poem.
+- content-check counts case model answers as written answers: give them the length line, a `:::tip Your answer must contain` and **Marks are lost for**, or it reports INFO.
 - 18 Dec, run 96 (english-elective poem-02 Poems by Milton): a two-poem chapter works as one section per half of each poem, then a "side by side" section built on the Note for the Teacher's "symmetry and contrast" (compare + fill), so answers never mix the poems.
 - Find the object behind an old image and draw it: the "Plummets pace" is a weight-driven clock, so a labelled clock figure, a fall-per-minute numerical and the manuscript heading "To be set on a clock case" made a dull line concrete.
 - Beeching's Oxford Milton (Gutenberg #1745) prints the 1645 spellings; compare it line by line with a normalising script (strip line numbers, lower-case) before shipping fulltext.md.
