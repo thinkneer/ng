@@ -41,6 +41,25 @@
    ]
   },
   {
+   "id": "capacity-charge",
+   "word": "capacity charge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ka-PASS-i-tee charj",
+   "short": "yearly price per TR of contracted district cooling capacity",
+   "senses": [
+    {
+     "meaning": "The part of a district cooling bill priced per tonne of refrigeration of contracted capacity per year. It pays for the plant, the network and their finance, so it is due even when no cooling is used.",
+     "example": "The tower paid the capacity charge all through the empty summer before its tenants moved in.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "consumption-charge",
+    "contracted-capacity"
+   ]
+  },
+  {
    "id": "carnot-principle",
    "word": "Carnot principle",
    "kind": "term",
@@ -409,6 +428,25 @@
    ]
   },
   {
+   "id": "consumption-charge",
+   "word": "consumption charge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kon-SUMP-shun charj",
+   "short": "price per metered ton-hour of district cooling actually used",
+   "senses": [
+    {
+     "meaning": "The part of a district cooling bill priced per refrigeration ton-hour read from the energy meter. It pays mainly for the electricity, water and chemicals used to make the cooling.",
+     "example": "A better ΔT and a warmer set point lowered the consumption charge but not the capacity charge.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "capacity-charge",
+    "refrigeration-ton-hour"
+   ]
+  },
+  {
    "id": "continuity-equation",
    "word": "continuity equation",
    "kind": "term",
@@ -425,6 +463,25 @@
    "related": [
     "incompressible-flow",
     "steady-flow"
+   ]
+  },
+  {
+   "id": "contracted-capacity",
+   "word": "contracted capacity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kon-TRAK-tid ka-PASS-i-tee",
+   "short": "the peak cooling, in TR, a district provider promises to a building",
+   "senses": [
+    {
+     "meaning": "The peak cooling load, in tons of refrigeration, that a district cooling provider agrees to supply to a building whenever asked. The capacity charge is billed on it, so over-contracting costs money every year.",
+     "example": "The designer cut the contracted capacity from 1200 to 1050 RT after checking the diversity inside the building.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "capacity-charge",
+    "diversity-factor"
    ]
   },
   {
@@ -465,6 +522,25 @@
    ],
    "related": [
     "steady-flow"
+   ]
+  },
+  {
+   "id": "cooling-energy-meter",
+   "word": "cooling energy meter",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOO-ling EN-er-jee MEE-ter",
+   "short": "flow meter plus matched temperature pair that measures cooling delivered",
+   "senses": [
+    {
+     "meaning": "A meter that multiplies chilled-water flow by the temperature difference between a matched pair of sensors and adds it up over time, giving the cooling energy delivered; district cooling bills are read from it.",
+     "example": "A drifting return sensor made the cooling energy meter over-read by two per cent.",
+     "subject": "hvac-mastery"
+    }
+   ],
+   "related": [
+    "refrigeration-ton-hour",
+    "energy-transfer-station"
    ]
   },
   {

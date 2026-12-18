@@ -734,5 +734,39 @@
     ],
     "hint": "Find the air density from $p = \\rho RT$ first: volume flow is not mass flow.",
     "topic": "First principles: the load on an air-handling coil"
+  },
+  {
+    "id": "hv-1-q30",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "Field-style",
+    "topic": "First principles: mixing and fan work in an air handler",
+    "stem": "A Dubai air-handling unit mixes **2.0 m³/s** of outdoor air at **46 °C** with **3.0 m³/s** of return air at **24 °C** (both at 101.3 kPa, treat as dry air). After the cooling coil, a draw-through fan raises the total pressure by **1.2 kPa** with a fan efficiency of **65 %**, driven by a motor of **92 %** efficiency that sits in the airstream. (a) Find the mixed-air temperature from the first law. (b) Find the electrical power and the heat the fan adds to the air. (c) If the coil leaves the air at 13 °C, find the supply temperature after the fan, and the fan heat in TR.",
+    "hint": "Mix by mass, not by volume; every watt the motor draws ends up in the air.",
+    "model_answer": "**Approach:** two steady-flow control volumes: an adiabatic mixing box, then a fan whose work (and motor loss) all ends up as heat in the air.\n\n**Given:** 2.0 m³/s at 46 °C, 3.0 m³/s at 24 °C; Δp = 1.2 kPa, η_fan 0.65, η_motor 0.92; coil leaving 13 °C<br>**To find:** mixed temperature, fan heat, supply temperature\n\n**Model:** dry air, ideal gas, $R$ = 287 J/kg K, $c_p$ = 1.005 kJ/kg K; no heat loss; kinetic and potential energy neglected.\n\n**Solution:**\n\n$$\\rho_1 = \\frac{101\\,325}{287 \\times 319.15} = 1.106\\ \\text{kg/m}^3$$\n\n$$\\rho_2 = \\frac{101\\,325}{287 \\times 297.15} = 1.188\\ \\text{kg/m}^3$$\n\n$$\\dot m_1 = 2.212,\\quad \\dot m_2 = 3.564\\ \\text{kg/s}$$\n\n$$T_m = \\frac{2.212 \\times 46 + 3.564 \\times 24}{5.777}$$\n\n$$T_m = 32.4\\ ^\\circ\\text{C}$$\n\n$$P_\\text{shaft} = \\frac{5.0 \\times 1.2}{0.65} = 9.23\\ \\text{kW}$$\n\n$$P_\\text{el} = \\frac{9.23}{0.92} = 10.03\\ \\text{kW}$$\n\nMotor in the airstream, so all 10.03 kW heats the air:\n\n$$\\Delta T = \\frac{10.03}{5.777 \\times 1.005} = 1.73\\ \\text{K}$$\n\n$$\\boxed{\\begin{gathered}T_\\text{supply} \\approx 14.7\\ ^\\circ\\text{C}\\\\ \\text{fan heat} \\approx 2.9\\ \\text{TR}\\end{gathered}}$$\n\n**Check:** the mixed temperature lies between 24 and 46 °C, nearer 24 because more (and denser) return air. The volume-weighted average, 32.8 °C, is close but wrong in principle.\n\n:::tip A complete answer shows\n- densities and mass flows before mixing\n- a mass-weighted energy balance\n- fan shaft and electrical power, all as heat in the air\n- the supply temperature and the load in TR\n:::\n\n**Where people slip:** averaging by volume, or counting only the shaft power when the motor sits in the airstream.\n\n**Going further:** the air also carries moisture; on a humid day the mixed air's enthalpy, not its temperature, sets the coil load (Unit D).",
+    "scheme": [
+      {
+        "step": "Densities and mass flows",
+        "marks": 1
+      },
+      {
+        "step": "Mixed temperature 32.4 °C by mass",
+        "marks": 1
+      },
+      {
+        "step": "Shaft 9.23 kW, electrical 10.03 kW",
+        "marks": 1
+      },
+      {
+        "step": "All motor power to air, ΔT 1.73 K",
+        "marks": 1
+      },
+      {
+        "step": "Supply ≈ 14.7 °C, ≈ 2.9 TR",
+        "marks": 1
+      }
+    ]
   }
 ]
