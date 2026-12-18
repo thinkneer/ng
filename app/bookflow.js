@@ -68,7 +68,7 @@ function segments(items, vp, Util) {
       if (!it.s.trim()) { if (cur) cur.space = true; continue; }
       const gap = cur ? it.x - cur.x1 : 0;
       // a wide gap, or a change of type size across a gap (a margin note beside the text), starts a new segment
-      if (cur && (gap > 2 * L.size || (gap > 0.6 * it.size && Math.abs(it.size - cur.lastSize) > 0.12 * cur.lastSize))) { segs.push(cur); cur = null; }
+      if (cur && (gap > 2 * L.size || (gap > 0.6 * it.size && Math.abs(it.size - cur.lastSize) > 0.12 * cur.lastSize) || (gap > 1.2 * it.size && Math.abs(it.size - cur.lastSize) > 0.07 * cur.lastSize))) { segs.push(cur); cur = null; }
       if (!cur) { cur = { t: '', x0: it.x, x1: it.x, y: L.y, size: 0, chars: 0, space: false }; }
       if (cur.t && (cur.space || gap > wordGap * it.size) && !/\s$/.test(cur.t) && !/^\s/.test(it.s)) cur.t += ' ';
       cur.t += it.s; cur.space = false; cur.lastSize = it.size;
@@ -90,13 +90,15 @@ const NUM_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'
 const FIG = /^(fig(ure)?\.?|FIGURE)\s*\d+(\.\d+)*[a-z]?\b/i;
 const BOILER = /^(reprint|rationalised|rationalized)\s*\d{4}(\s*[-–]\s*\d{2,4})?$|^\d{4}\s*[-–]\s*\d{2,4}$|^not to be republished$|^©\s*ncert|\.indd\b|^\d{1,2}-[a-z]{3}-\d{2}/i;
 // plays: "ACT II", "Scene 3" and speaker labels ("Peter:", small caps that come out as "P eter:" or "avInash:")
-const ACT = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
-const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))?:$/;
-const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Za-z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?):\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
+const ACT_RE = /^(act|scene)\s+([ivx]+|\d+|one|two|three|four|five)\b.{0,30}$/i;
+const ACT = { test: (t) => ACT_RE.test(t) || ACT_RE.test(String(t).replace(/\b([A-Za-z]) (?=[A-Za-z])/g, '$1')) }; // (small caps: "S cene T wO")
+const tidyAct = (t) => (ACT_RE.test(t) || !ACT.test(t) ? t : t.replace(/\b([A-Za-z]) (?=[A-Za-z])/g, '$1').toLowerCase().replace(/(^|\s)([a-z])/g, (m, a, b) => a + b.toUpperCase())); // "S cene T wO" → "Scene Two"
+const WHO = /^[A-Za-z][A-Za-z. ]{0,28}(?:\s*\([^()]{1,40}\))? ?:$/;
+const WHO_INLINE = /^((?:[A-Z][a-z]{0,3}\. )?[A-Za-z](?: ?[A-Za-z]){1,18}(?:\s*\([^()]{1,40}\))?) ?:\s+(\S.*)$/; // Iqbal: Why not? · Dr. MalIk: Sit down.
 /** "P eter:" → "Peter", "Dr. MalIk:" → "Dr. Malik" */
 /** a stage direction printed with the name ("Iqbal (a little loudly):") goes before the speech */
 const direction = (t) => (String(t).match(/\(([^()]{1,40})\)\s*:?$/) || [])[1] || '';
-const speaker = (t) => t.replace(/:$/, '').replace(/\s*\([^()]*\)\s*$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
+const speaker = (t) => t.replace(/\s?:$/, '').replace(/\s*\([^()]*\)\s*$/, '').replace(/\b([A-Za-z]) (?=[a-z])/g, '$1').replace(/\s+/g, ' ').trim()
   .toLowerCase().replace(/(^|[\s.])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 const LABEL = /^(chapter|unit|lesson)\s+([a-z]+|\d+)$/i;
 const SIDE_HEAD = /^(summary|exercises?|points to ponder|additional exercises|activity\s*[\d.]*|example\s*[\d.]+|solution|what you have learnt|questions|in-?text questions|think and act|let us recall|keywords?|key terms|glossary)\s*:?$/i;
@@ -135,6 +137,10 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
     const L = xs0[Math.floor(xs0.length * 0.15)], R = xs1[Math.floor(xs1.length * 0.85)];
     if (R - L < pg.W * 0.3) continue;
     for (const s of pg.segs) if (s.x1 < L - 4 || s.x0 > R + 4) s.side = true;
+  }
+  // a recipe's "beside": smaller type set beside the text on the same lines (Flamingo's margin questions) is a side note too
+  if (recipe?.beside) for (const pg of pages) {
+    for (const s of pg.segs) if (pg.segs.some((b) => s.size < b.size * 0.96 && b.t.length > 10 && (b.x1 < s.x0 - 6 || b.x0 > s.x1 + 6) && Math.abs(b.y - s.y) < 1.2 * b.size)) s.side = true;
   }
 
   // a play's speakers: names given by the recipe, or labels that come back (a margin glossary word ending ':' shows up once)
@@ -200,6 +206,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
       const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
       if (top && top[1] > 300) pg.body = top[0]; else if (kept) pg.body = kept;
       if (recipe.maths && kept && (h.get(kept) || 0) > 300) pg.body = kept; // maths books: worked examples set smaller do not shrink the page's body
+      if (recipe.play && kept) pg.body = kept; // plays: a page of small stage directions does not make the speeches headings
     }
   }
 
@@ -242,6 +249,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
       const k = kindOf(s, pg.body);
       const body = pg.body;
       let join = false;
+      if (play && k === 'h2') s = { ...s, t: tidyAct(s.t) };
       const inline = play && k === 'p' && s.t.match(WHO_INLINE), inl = inline && isWho(inline[1]) ? inline : null; // a label printed on the same line as its speech
       if (inl) { push(); who = speaker(inl[1]); dir = direction(inl[1]); s = { ...s, t: inl[2] }; }
       else if (k === 'who') { push(); who = speaker(s.t); dir = direction(s.t); whoLine = [pg.n, s0]; prev = s; pageStart = false; continue; } // the speech after it starts a new paragraph
@@ -259,6 +267,9 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
           // a short line ends a paragraph, unless this line is as narrow (text set beside a picture)
           const short = prev.x1 < (pg.cols ? prev.x0 + (right - prev.x0) * 0.75 : Math.min(right, s.x1) - 3 * body) && ends(prev.t);
           const indent = s.x0 > prev.x0 + 1.2 * body && !short && ends(prev.t); // text wrapped round a picture shifts its edge without starting a paragraph
+          // (a play set with hanging indents: the speech's next lines sit to the right of its speaker's name)
+          if (play && cur.who && cur.hang && cur.src.length === 1 && s.x0 > prev.x0 + 1.2 * body && gap < 2.0 * Math.max(s.size, prev.size)) { join = true; }
+          else
           join = gap < (recipe?.stanzas ? 1.45 : 2.0) * Math.max(s.size, prev.size) && !short && !indent; // stanzas: a slightly wider gap is a new stanza
         }
       } else if (cur && cur.k === k && (k === 'h1' || k === 'h2' || k === 'h3') && !pageStart && !/^[IVX]{1,5}$/.test(s.t) && !(play && ACT.test(s.t))) {
@@ -268,7 +279,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
         cur.t = /[a-z]-$/.test(cur.t) && /^[a-z]/.test(s.t) ? cur.t.slice(0, -1) + s.t : `${cur.t} ${s.t}`;
         if (pg.n === cur.p && s.y > cur.y1) cur.y1 = s.y; // (a paragraph that runs onto the next page keeps its first page’s lines)
         cur.src.push([pg.n, s0]);
-      } else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size, src: [[pg.n, s0]] }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; cur.w = true; if (whoLine && !inl) cur.src.unshift(whoLine); } who = null; dir = ''; whoLine = null; }
+      } else { push(); cur = { k, t: s.t, p: pg.n, y: s.y, y1: s.y, z: s.size, src: [[pg.n, s0]] }; if (who && k === 'p') { cur.who = who; if (dir) cur.t = `(${dir}) ${cur.t}`; cur.w = true; if (inl) cur.hang = true; if (whoLine && !inl) cur.src.unshift(whoLine); } who = null; dir = ''; whoLine = null; }
       prev = s; pageStart = false;
       if (k !== 'p' && k !== 'small' && k !== 'h1' && k !== 'h2' && k !== 'h3' && k !== 'v') { push(); }
     }
@@ -498,7 +509,8 @@ export function dropLabels(blocks, pics) {
   const inPic = (p, g) => (pics.get(p) || []).some((q) => { const cx = (g.x0 + g.x1) / 2, cy = g.y - 0.3 * g.size; return cx >= q.x0 && cx <= q.x1 && cy >= q.y0 && cy <= q.y1; });
   const out = [];
   for (const b of blocks) {
-    if (b.src?.length && !['fig', 'h1', 'h2', 'label', 'sec'].includes(b.k) && b.src.every(([p, g]) => g.t.length <= 40 && inPic(p, g))) continue;
+    // (a verse line or a whole sentence over a background picture is the text, not a label)
+    if (b.src?.length && !['fig', 'h1', 'h2', 'label', 'sec', 'v'].includes(b.k) && b.t.split(/\s+/).length < 6 && b.src.every(([p, g]) => g.t.length <= 40 && inPic(p, g))) continue;
     // an "equation" made only of loose words is a badge or a stray label ("Next Level Up", "Displacement")
     if (b.k === 'eq' && b.src?.length && b.src.every(([, g]) => /^[A-Za-z][A-Za-z .,'’-]*$/.test(g.t))) continue;
     // a caption's second line (set small, straight under it) is the caption
@@ -568,6 +580,7 @@ export function applyMap(pages, map) {
     if (f.includes('+') && last && last.k === k) { last.t = joinText(last.t, t); if (last.p === p) last.y1 = Math.max(last.y1, ylast); return; }
     const b = { k, t: (carry ? `${carry} ` : '') + (t || (k === 'eq' ? 'Equation' : '')), p, y, y1: ylast, z }; carry = '';
     if (f.includes('|')) b.gap = true;
+    if (k === 'h2') b.t = tidyAct(b.t);
     if (k === 'eq') { b.crop = { x0, y0, x1, y1 }; b.mask = maskFor((byP.get(p)?.segs || []).filter(cut), b.crop); }
     if (f.includes('w')) { const m = b.t.match(WHO_INLINE) || b.t.match(/^(.{1,60}?):\s+(\S.*)$/); if (m) { b.who = speaker(m[1]); const d = direction(m[1]); b.t = d ? `(${d}) ${m[2]}` : m[2]; } }
     add(b); last = MAP_CROP.has(k) ? null : b;
