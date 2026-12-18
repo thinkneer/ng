@@ -4,7 +4,7 @@
 // and one tap to switch between the book and our notes at the same place.
 import { html, raw, icon, esc, emptyState, largeTitle, openSheet, toast, haptic, listItem, mostlyHindi } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
-import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes, applyMap } from '../books.js';
+import { books, bookHref, readPdf, reflow, fileCode, guessChapter, allChapters, notesSections, matchSections, slug, openPdf, ncertPdfUrl, ncertDirect, fetchNcert, pageImages, cropPage, mergeBoxes, applyMap, words, norm } from '../books.js';
 import { session } from '../auth.js';
 import { db, errText } from '../db.js';
 
@@ -80,11 +80,19 @@ async function addOne(file, preset) {
   const newId = (k) => 'b' + Date.now().toString(36) + k + Math.random().toString(36).slice(2, 5);
   // An NCERT unit PDF our recipes know: link every chapter it holds (a story and its poem) without asking
   const known = code ? (await allChapters()).filter((g) => g.ch.book?.file === code) : [];
+  // Added from a chapter's page: the PDF must be that chapter (by its NCERT file code or its title), else say so and keep nothing
+  const target = preset ? (await allChapters()).find((g) => g.link.ch === preset.ch && g.link.sub === preset.sub && (!preset.cls || g.link.cls === preset.cls)) : null;
+  if (target && known.length && !known.some((g) => g.link.ch === target.link.ch && g.link.sub === target.link.sub)) { wrongPdf(file.name, target, known.map((g) => g.ch.title).join(' · ')); return null; }
   if (known.length) {
     const metas = await saveKnown(file, pages, parsed, code, known);
     if (!metas) return null;
     if (known.length > 1) toast(`Added to ${known.length} chapters: ${known.map((g) => g.ch.title).join(' · ')}`, { duration: 6000 });
     return metas.find((m) => preset && m.link.ch === preset.ch && m.link.sub === preset.sub) || metas[0];
+  }
+  if (target) {
+    if (chars < 300 || !titleFits(parsed, file.name, target.ch.title)) { wrongPdf(file.name, target, chars < 300 ? '' : parsed.title); return null; }
+    const meta = { ...base, id: newId(0), title: target.ch.title, link: target.link };
+    return (await keep([meta], pdfId, pages, file)) ? meta : null;
   }
   const guesses = await guessChapter(parsed, file.name);
   if (preset && !guesses.some((g) => g.link.ch === preset.ch && g.link.sub === preset.sub)) {
@@ -103,6 +111,20 @@ async function keep(metas, pdfId, pages, file) {
   } catch (e) { console.error(e); toast('Not enough space on this phone to keep this PDF'); return false; }
   haptic('success');
   return true;
+}
+
+/** Does the PDF carry this chapter's name? Its title, its first pages or the file name must hold most of the title's words. */
+function titleFits(parsed, fileName, chTitle) {
+  const tw = words(chTitle); if (!tw.length) return false;
+  const nt = norm(chTitle), t = norm(parsed.title);
+  if (t && nt.length > 4 && (t.includes(nt) || nt.includes(t))) return true;
+  const head = new Set(words([parsed.title, fileName, ...parsed.blocks.slice(0, 60).map((b) => b.t)].join(' ')));
+  return tw.filter((w) => head.has(w)).length / tw.length >= 0.75;
+}
+/** The PDF added from a chapter is not that chapter: say which it seems to be, keep nothing. */
+function wrongPdf(name, target, found) {
+  haptic('medium');
+  openSheet({ title: 'Not this chapter’s PDF', content: `<div class="notice notice--warn mb-3">${icon('alert')}<div><strong>${esc(name)}</strong> does not look like <strong>${esc(target.ch.title)}</strong>${found ? `: it reads as <em>${esc(found)}</em>` : ': it has little or no text (a scan)'}. Nothing was added.</div></div><p class="t-footnote t-2">Get the PDF from this chapter's <em>Get it from NCERT</em> button, or open the right chapter first and add it there. To add any other PDF, use My books.</p>` });
 }
 
 /** Sheet: "Which chapter is this?" Resolves to a link, null (not one of ours) or undefined (closed). */
@@ -177,7 +199,7 @@ export async function chapterBook({ cls, stream, sub, unit, ch, where, view = 'b
       html: html`<div class="bk-empty" style="--unit:#${unit.colour}">
         ${raw(emptyState({ icon: 'book', title: `Read the NCERT chapter here`, text: `${code ? `Get “${ch.title}” from NCERT` : `Add the PDF of “${ch.title}” from NCERT`}. ng reads it on this phone, in the same reader as our notes, with In one breath after each section. The file is never uploaded.`, action: `<div class="row" style="gap:var(--s-2);flex-wrap:wrap;justify-content:center">${buttons}</div>` }))}
         <input type="file" accept="application/pdf,.pdf" hidden data-file></div>`,
-      mount(el) { wireAdd(el, { sub: sub.id, ch: ch.id }); el.querySelector('[data-get]')?.addEventListener('click', () => getFromNcert(code, { sub: sub.id, ch: ch.id })); },
+      mount(el) { wireAdd(el, { cls: cls.id, sub: sub.id, ch: ch.id }); el.querySelector('[data-get]')?.addEventListener('click', () => getFromNcert(code, { cls: cls.id, sub: sub.id, ch: ch.id })); },
     };
   }
   return bookReader({ meta, where, cls, stream, sub, unit, ch, view });
