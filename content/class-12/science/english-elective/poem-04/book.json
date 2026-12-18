@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "lekl114",
+  "book": "Kaleidoscope (NCERT, Class 12 English Elective), Poetry 4",
+  "pages": [
+    1,
+    3
+  ],
+  "start_at": "In Xanadu did Kubla Khan",
+  "end_before": "Understanding the Poem",
+  "verse": true,
+  "skip": [
+    {
+      "from": "Kubla Khan founded the",
+      "to": "Where blossomed many an"
+    }
+  ],
+  "drop": [
+    "*"
+  ],
+  "sections": [
+    {
+      "at": "In Xanadu did Kubla Khan",
+      "notes": "Lines 1–11"
+    },
+    {
+      "at": "But oh! that deep romantic",
+      "notes": "Lines 12–24"
+    },
+    {
+      "at": "Five miles meandering with a",
+      "notes": "Lines 25–36"
+    },
+    {
+      "at": "A damsel with a dulcimer",
+      "notes": "Lines 37–54"
+    }
+  ],
+  "checked": "2026-12-18"
+}

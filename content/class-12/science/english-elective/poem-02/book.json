@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../../schemas/book.schema.json",
+  "file": "lekl112",
+  "book": "Kaleidoscope (NCERT, Class 12 English Elective), Poetry 2",
+  "pages": [
+    1,
+    3
+  ],
+  "start_at": "On Time",
+  "end_before": "*Notice the spelling of",
+  "verse": true,
+  "skip": [
+    {
+      "from": "NOTES",
+      "to": "II"
+    },
+    {
+      "from": "II",
+      "to": "What needs my Shakespear"
+    }
+  ],
+  "sections": [
+    {
+      "at": "Fly envious Time, till thou",
+      "notes": "On Time, lines 1–8"
+    },
+    {
+      "at": "For when as each thing",
+      "notes": "On Time, lines 9–22"
+    },
+    {
+      "at": "What needs my Shakespear for",
+      "notes": "On Shakespear, lines 1–8"
+    },
+    {
+      "at": "For whilst to th’shame",
+      "notes": "On Shakespear, lines 9–16"
+    }
+  ],
+  "checked": "2026-12-18"
+}

@@ -25,9 +25,14 @@ function dropOverprint(its) {
     const a = its[i], sa = a.s.trim();
     if (!sa) continue;
     const tol = Math.max(1, 0.1 * a.size);
-    a.gone = its.some((b, j) => j !== i && !b.gone && b.s.trim() && Math.abs(b.size - a.size) <= 0.05 * a.size &&
-      Math.abs(b.y - a.y) <= tol && b.x - tol <= a.x && a.x + a.w <= b.x + b.w + tol &&
-      b.s.includes(sa) && (b.s.trim().length > sa.length || j < i));
+    a.gone = its.some((b, j) => {
+      if (j === i || b.gone || Math.abs(b.size - a.size) > 0.05 * a.size || Math.abs(b.y - a.y) > tol) return false;
+      const sb = b.s.trim();
+      if (sb === sa) return j < i && Math.abs(b.x - a.x) <= tol; // the same words printed twice: keep the first
+      if (sb.length <= sa.length || sa.length < 2) return false;
+      // a piece of a longer copy, lying on its start or its end (never a letter inside a word: Hindi and kerned titles split into pieces)
+      return (sb.startsWith(sa) && Math.abs(b.x - a.x) <= tol) || (sb.endsWith(sa) && Math.abs(b.x + b.w - (a.x + a.w)) <= tol);
+    });
   }
   for (let i = its.length - 1; i >= 0; i--) if (its[i].gone) its.splice(i, 1);
 }
@@ -273,12 +278,12 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
   // 7 · the recipe's sections: a marker before the line (or the words inside a paragraph) where each starts,
   //     naming the notes section it goes with
   if (recipe?.sections?.length) {
-    let from = 0, secCarry = 0;
+    let from = 0, secCarry = 0, marked = null;
     for (const sec of recipe.sections) {
       const a = normLine(sec.at);
       for (let i = from; i < blocks.length; i++) {
         const b = blocks[i]; const t = normLine(b.t); const at = t.indexOf(a);
-        if (at < 0) continue;
+        if (at < 0 || (b === marked && at === 0)) continue; // (a repeated anchor means the next place it appears)
         if (at > 0) {
           // split the paragraph where the section starts (positions agree: normLine only drops quotes and squeezes spaces)
           const cut = splitAt(b.t, a);
@@ -290,14 +295,19 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
               one.src = b.src.slice(0, k + 1); two.src = b.src.slice(k + 1);
               if (!two.src.length) two.src = one.src.splice(-1);
               // (trace) the words of the shared line that belong to the new section
-              else { const rest = two.src.map(([, s]) => s.t).join(' ').split(/\s+/).filter(Boolean).length; carry = Math.max(0, two.t.split(/\s+/).length - rest); }
+              else {
+                // count the words before the next line starts (a word joined across a line-end hyphen makes counting from the end come out short)
+                const head = two.src[0][1].t.split(/\s+/).filter(Boolean).slice(0, 4).join(' '), at = head ? two.t.indexOf(head) : -1;
+                const rest = two.src.map(([, s]) => s.t).join(' ').split(/\s+/).filter(Boolean).length;
+                carry = at >= 0 ? two.t.slice(0, at).split(/\s+/).filter(Boolean).length : Math.max(0, two.t.split(/\s+/).length - rest);
+              }
             }
             blocks.splice(i, 1, one, two); i++;
             if (carry) secCarry = carry;
           }
         }
         blocks.splice(i, 0, { k: 'sec', t: sec.notes, p: blocks[i].p, ...(trace && secCarry ? { carry: secCarry } : {}) }); secCarry = 0;
-        from = i + 2; // past the marker and the block it marks, so a repeated anchor finds the next one
+        marked = blocks[i + 1]; from = i + 1; // past the marker: the next anchor may sit later in the same paragraph
         break;
       }
     }
@@ -445,10 +455,13 @@ export function pictureBoxes(blocks, imgs, pages) {
   const seen = new Map(); for (const list of imgs.values()) for (const q of list) seen.set(key(q), (seen.get(key(q)) || 0) + 1);
   const texty = (q, p) => segsOf(p).filter((g) => g.t.length > 15 && g.x0 >= q.x0 - 2 && g.x1 <= q.x1 + 2 && g.y >= q.y0 && g.y <= q.y1).length > 2;
   const out = new Map();
+  const first = Math.min(...byPage.keys());
   for (const [p, r] of byPage) {
-    const W = pages.find((pg) => pg.n === p)?.W || 595;
+    const W = pages.find((pg) => pg.n === p)?.W || 595, H = pages.find((pg) => pg.n === p)?.H || 842;
+    // on the page the text starts, a picture above it (the writer's portrait beside the intro) stays;
+    // the chapter header band at the top of the page (QR code, chapter-number art) does not
     let list = mergeBoxes((imgs.get(p) || []).filter((q) => seen.get(key(q)) < 3 && !texty(q, p)))
-      .filter((q) => q.y1 > r.top - 40 && q.y0 < r.bottom + 40).map((q) => ({ x0: q.x0, y0: q.y0, x1: q.x1, y1: q.y1, p }));
+      .filter((q) => (q.y1 > r.top - 40 || (p === first && q.y0 > 0.22 * H)) && q.y0 < r.bottom + 40).map((q) => ({ x0: q.x0, y0: q.y0, x1: q.x1, y1: q.y1, p }));
     // pictures side by side ((a), (b), (c) of one figure) are one figure, with the labels set round them
     list = rowMerge(list);
     const segs = segsOf(p), body = bodySize(segs), mine = new Set(r.list.flatMap((b) => (b.src || []).filter(([n]) => n === p).map(([, g]) => g)));
@@ -579,7 +592,7 @@ export function makeMap({ file, sha256, pages, flow, pics, notes = [], heads = n
     if (b.k === 'sec') { items.push(b.carry ? ['sec', noteIdx(b.t), b.carry] : ['sec', noteIdx(b.t)]); want.push(null); return; }
     if (!b.src?.length) return;
     if (b.p !== page && page) flush(page);
-    if (!(b.k === 'v' && !b.gap)) flush(b.p, b.y);
+    if (!(b.k === 'v' && !b.gap) || b.p !== page) flush(b.p, b.y); // (a picture above a page's first verse line goes before it)
     page = b.p;
     // the block's lines, page by page
     const runs = []; for (const [p, s] of b.src) { const L = runs[runs.length - 1]; if (L && L.p === p) L.segs.push(s); else runs.push({ p, segs: [s] }); }
