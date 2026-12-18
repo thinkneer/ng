@@ -1,6 +1,6 @@
 {
  "$schema": "../schemas/library.schema.json",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
@@ -108,6 +108,16 @@
    "line": "The poet of the Lake District who wrote of daffodils, mountains and the growth of a mind.",
    "bio": "Wordsworth was born in Cockermouth in the Lake District of England and spent most of his life among its lakes and hills. In 1798 he and his friend Samuel Taylor Coleridge published *Lyrical Ballads*, which began the Romantic age in English poetry: plain words, ordinary people and nature as a teacher.\n\nHe said poetry is \"emotion recollected in tranquillity\": you feel something strongly, then write it down later in calm. He became Poet Laureate in 1843.",
    "colour": "2E6B4F"
+  },
+  {
+   "id": "samuel-taylor-coleridge",
+   "name": "Samuel Taylor Coleridge",
+   "lang": "en",
+   "born": 1772,
+   "died": 1834,
+   "line": "The Romantic poet of dream and mystery who wrote The Rime of the Ancient Mariner and Kubla Khan.",
+   "bio": "Coleridge was born in 1772 in Ottery St Mary, Devon, the youngest child of the town's vicar, and was a famous reader and talker from boyhood. In 1797 he and William Wordsworth became close friends, and in 1798 they published *Lyrical Ballads*, which opened with his ballad of the Ancient Mariner.\n\nHe also wrote *Kubla Khan* and *Christabel*, haunting poems of dream and mystery, and later turned to criticism and philosophy: his *Biographia Literaria* (1817) is still read on how the imagination works. Ill health and a long dependence on opium troubled much of his life. He spent his last eighteen years in Highgate, London, where he died in 1834.",
+   "colour": "2B4A6B"
   },
   {
    "id": "john-keats",
@@ -1907,6 +1917,89 @@
     "about": [
      "Chekhov first published this story in a Petersburg newspaper on 1 January 1889. It has two parts: a banker remembering, on a dark autumn night, the party where the bet was made, and the night the fifteen years run out.",
      "What to notice: we never hear the prisoner speak except through his notes and his last letter, and we watch him only through the banker's eyes. The changes in his reading tell his whole inner story. The ink drawing that opens the story is our own, made for this edition."
+    ]
+   },
+   "companion": {
+    "breaths": true
+   }
+  },
+  {
+   "id": "the-rime-of-the-ancient-mariner",
+   "title": "The Rime of the Ancient Mariner",
+   "lang": "en",
+   "kind": "poem",
+   "year": 1798,
+   "shelves": [
+    "en-pieces"
+   ],
+   "by": "samuel-taylor-coleridge",
+   "note": "An old sailor stops a wedding guest to tell how one shot at an albatross brought thirst, death and a long penance on his ship. Read it whole, here, with Coleridge's own margin notes.",
+   "intro": [
+    "Coleridge began this poem in November 1797, on a walking tour of the Quantock Hills with William and Dorothy Wordsworth, and it opened their *Lyrical Ballads* in 1798. Wordsworth suggested the crime at its heart, the shooting of an albatross, from a sea captain's book of voyages. Coleridge kept reworking it for the rest of his life; the text here is his last, of 1834.",
+    "It is a ghost story told at a wedding. An old sailor stops a guest at the door and will not let him go until he has heard how one careless shot brought thirst, death and a long penance on a whole ship. Read it aloud if you can: it was written as a ballad, to be heard, and its short stanzas roll like waves.",
+    "The notes set off in italics beside the verse are Coleridge's own, added in 1817 in the voice of an old scholar explaining the tale. Read the verse first and the notes after, or both together, and watch for the turn in Part IV: the Mariner is saved by no great deed, only by a moment of seeing the sea-snakes as beautiful."
+   ],
+   "read_on": [
+    {
+     "site": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/29090",
+     "what": "Complete Poetical Works (1912), with the margin notes"
+    },
+    {
+     "site": "Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/151",
+     "what": "the poem alone, without the margin notes"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Water, water, every where,\nNor any drop to drink.",
+     "where": "Part II",
+     "note": "The becalmed crew dying of thirst on the open sea: the most quoted lines in the poem, now used for any plenty that cannot help you."
+    },
+    {
+     "text": "Alone, alone, all, all alone,\nAlone on a wide wide sea!",
+     "where": "Part IV",
+     "note": "The Mariner among his dead shipmates; the repeated words make the loneliness heavy. Use it in an answer on guilt or isolation."
+    },
+    {
+     "text": "He prayeth best, who loveth best\nAll things both great and small;",
+     "where": "Part VII",
+     "note": "The poem's lesson in two lines: love of every living creature is the truest prayer."
+    },
+    {
+     "text": "A sadder and a wiser man,\nHe rose the morrow morn.",
+     "where": "Part VII, the last lines",
+     "note": "The Wedding-Guest after hearing the tale: a story can change the listener too."
+    }
+   ],
+   "text": true,
+   "full_text": {
+    "title": "The Rime of the Ancient Mariner",
+    "author": "Samuel Taylor Coleridge",
+    "author_died": 1834,
+    "published": "1798 in Lyrical Ballads; margin notes added 1817 in Sibylline Leaves; this text 1834",
+    "relation": "The whole poem, all seven parts and 625 lines, in Coleridge's last text of 1834, with his margin notes of 1817 and the Latin motto from Thomas Burnet.",
+    "source": "The Complete Poetical Works of Samuel Taylor Coleridge, ed. Ernest Hartley Coleridge (Oxford, 1912), Project Gutenberg transcription; the editor's footnotes and variant readings left out",
+    "source_url": "https://www.gutenberg.org/ebooks/29090",
+    "licence": "public-domain",
+    "reason": "Coleridge died in 1834, so the poem is free in India; it was published in 1798–1834, and the 1912 edition and Doré's 1876 engravings are long free in the US (before 1931).",
+    "form": "poem",
+    "about": [
+     "Coleridge first printed the poem in 1798 in old-fashioned spelling as *The Rime of the Ancyent Marinere*. He modernised it in 1800 and in 1817 added the prose notes that run beside the verse, written as if by a learned editor of an old tale. The last text he saw through the press, in 1834, is the one printed here.",
+     "What to notice: the frame of the wedding, which keeps breaking in; the sun and moon, which mark every change in the Mariner's fate; and the quiet turn in Part IV, when he blesses the water-snakes without meaning to. The ink drawing that opens the poem is our own, made for this edition; the engravings inside it are by Gustave Doré, for an edition of 1876."
+    ],
+    "images": [
+     {
+      "file": "art/hellish-thing-dore.jpg",
+      "title": "And I had done a hellish thing",
+      "creator": "Gustave Doré",
+      "date": "1876",
+      "licence": "public-domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dore-I_had_done_a_hellish_thing.jpg",
+      "width": 600,
+      "height": 781
+     }
     ]
    },
    "companion": {
