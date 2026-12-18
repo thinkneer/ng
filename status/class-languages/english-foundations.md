@@ -22,10 +22,10 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 | 1 Sounds and letters | 1 | Where English comes from | 20 Dec | ✓ 17 Dec |
 | | 2 | The sounds of English | 20 Dec | ✓ 17 Dec |
 | | 3 | Spelling, stress and rhythm | 20 Dec | ✓ 17 Dec |
-| 2 Words | 4 | How words are built | 24 Dec | next |
-| | 5 | Where words come from | 24 Dec | |
-| | 6 | Meaning, register and collocation | 24 Dec | |
-| 3 Grammar | 7 | Nouns, pronouns, determiners and adjectives | 29 Dec | |
+| 2 Words | 4 | How words are built | 24 Dec | ✓ 18 Dec |
+| | 5 | Where words come from | 24 Dec | ✓ 18 Dec |
+| | 6 | Meaning, register and collocation | 24 Dec | ✓ 18 Dec |
+| 3 Grammar | 7 | Nouns, pronouns, determiners and adjectives | 29 Dec | next |
 | | 8 | Verbs: tense and aspect | 29 Dec | |
 | | 9 | Modals, voice and mood | 29 Dec | |
 | | 10 | Adverbs, prepositions and conjunctions | 29 Dec | |
@@ -43,12 +43,14 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 - Every English Dictionary word has a speaker button (`app/speak.js`): the phone's own English voice (Web Speech API, en-GB first, then en-IN, then any English).
 - `ng-say` block (keys id, title, word ★ = `text | /ipa/ | note | audio file`, note): a list of words to hear. A row with an audio file plays a real recording (shown **rec**); the others use the phone voice. Audio files live in the chapter's `audio/` folder as small mono MP3s (converted from Commons Ogg, silence trimmed); build-index checks they exist.
 - Recordings must be free (PD or CC BY / BY-SA) and credited here. Commons file names to try: `En-uk-<word>.ogg`, then `En-us-<word>.ogg`; read the licence from `commons.wikimedia.org/w/index.php?title=File:…&action=raw`; download from `upload.wikimedia.org/wikipedia/commons/<a>/<ab>/<name>` slowly (429 for many minutes is normal; a browser-style User-Agent and 40 s waits helped).
-- **Credits, ch-02** (Wikimedia Commons): *pin*, *bin*, *this* (En-us-*, public domain, by the uploader); *banana* (En-uk-banana.ogg, public domain, User:D3VIL); *think*, *vest*, *police* (En-us-*, User:Dvortygirl, CC BY-SA 3.0 / GFDL). Still on the phone voice, to fetch when Commons allows: *west* (En-uk-west.ogg, Shtooka, CC BY 3.0 US), *thin*, *tin*, *measure*, *sing* (UK).
+- **Credits, ch-02** (Wikimedia Commons): *pin*, *bin*, *this* (En-us-*, public domain, by the uploader); *banana* (En-uk-banana.ogg, public domain, User:D3VIL); *think*, *vest*, *police*, *tin* (En-us-*, User:Dvortygirl, CC BY-SA 3.0 / GFDL). Still on the phone voice, to fetch when Commons allows: *west* (En-uk-west.ogg, Shtooka, CC BY 3.0 US), *thin*, *measure*. (En-uk-sing.ogg is PD-self if a later chapter needs it.)
 - The mouth figure (ch-02, and the Hindi book's ch-02) was redrawn on 18 Dec 2026 at Niyaz's request as a head profile with labels outside and dotted leaders; each place lists English (IPA) and Hindi sounds. Palatal = hard palate; dental row त थ द ध न.
 
 ## Done
 - 17 Dec 2026, batch 1: book shell (subject, roadmap in English, pattern, classes.json live, Library English card, Today line, smoke routes), Step 1 complete: ch-01–03, each with notes (own ink SVG figures, ng-figure with parts, ng-draw, ng-steps, two or more mnemonics, a quick check per section), Must know, Key rules, 24 problems and 12 cards; 52 new Dictionary entries plus English senses on arbitrary, aspiration and intonation. build-index 0 warnings; content-check 0 FAIL / 0 WARN.
 
+- 18 Dec 2026, batch 2: Step 2 complete: ch-04 How words are built (word tree of *unbelievably*), ch-05 Where words come from (vocabulary as rock layers, Indian loanwords, four paths of meaning change), ch-06 Meaning, register and collocation (three kinds of opposite, register steps, make vs do); each with notes, Must know, Key rules, 24 problems and 12 cards; 39 new Dictionary entries plus English senses on prefix, suffix, assimilation, compound-word, etymology, synonym, collocation, register, ambiguous, phrasal-verb, metaphor. Fixed a card bug in ch-03 to ch-05: a second `fill` on `<text>` was ignored, so gold words showed white (card generator now drops the default fill). Recording of *tin* added to ch-02. build-index 0 warnings; content-check 0 FAIL / 0 WARN; smoke OK.
+
 ## What's next
-- Step 2 (ch-04 How words are built, ch-05 Where words come from, ch-06 Meaning, register and collocation), then steps 3–6 in order, one step a batch.
+- Step 3 (ch-07 Nouns, pronouns, determiners and adjectives, ch-08 Verbs: tense and aspect, ch-09 Modals, voice and mood, ch-10 Adverbs, prepositions and conjunctions), due 29 Dec; then steps 4–6 in order, one step a batch.
 - Words already in the Dictionary that later chapters can link: suffix and prefix (English sense), compound-word, metaphor, simile, metre, rhythm, etymology, register.
