@@ -231,6 +231,7 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
       const top = [...h.entries()].sort((a, b) => b[1] - a[1])[0];
       if (top && top[1] > 300) pg.body = top[0]; else if (kept) pg.body = kept;
       if (recipe.maths && kept && (h.get(kept) || 0) > 300) pg.body = kept; // maths books: worked examples set smaller do not shrink the page's body
+      if (recipe.sideheads && kept && top && top[0] < kept && (h.get(kept) || 0) >= 200) pg.body = kept; // a page crowded with smaller source boxes still has the book's text size (History)
       if (recipe.play && kept) pg.body = kept; // plays: a page of small stage directions does not make the speeches headings
     }
   }
@@ -273,6 +274,8 @@ export function reflow(pages, recipe = null, { trace = false } = {}) {
       const s0 = s;
       let k = kindOf(s, pg.body);
       // a page with little text can make body type look like a heading: a line that starts lower-case, runs on and follows text is text
+      // a numbered side heading set in the book's own text size on a short line of its own ("1.2 Lines of communication", History)
+      if (recipe?.sideheads && k === 'p' && /^\d{1,2}\.\d{1,2}\s+[A-Z“"‘]/.test(s.t) && s.t.length < 60 && !/[.,;:]$/.test(s.t) && s.x1 < right - 40) k = 'h2';
       if (k === 'h2' && cur?.k === 'p' && /^[a-z]/.test(s.t) && (s.t.split(/\s+/).length > 5 || (/[.!?]$/.test(s.t) && !/[.!?:;]$/.test(cur.t.trim())))) k = 'p';
       const body = pg.body;
       let join = false;

@@ -22,6 +22,7 @@
     "speakers": { "type": "array", "items": { "type": "string" }, "description": "A play's speaker names as printed (optional; without it a label counts as a speaker when it appears at least twice)" },
     "maths": { "type": "boolean", "description": "A maths or science book: pieces of a printed equation collapse into one 'Equation (n)' line that opens the page, worked examples set smaller keep the page's body size, and a line with no word is never a heading" },
     "beside": { "type": "boolean", "description": "Smaller type set beside the text on the same lines (Flamingo's margin questions) is left out" },
+    "sideheads": { "type": "boolean", "description": "History layout (Class 12 Themes in Indian History): numbered subheadings set in the book's own text size on a short line of their own (\"1.2 Lines of communication\") are headings, and a page crowded with smaller source boxes keeps the book's text size" },
     "verse": { "type": "boolean", "description": "A poem with one printed line per verse line" },
     "sections": { "type": "array", "items": { "type": "object", "required": ["at", "notes"], "additionalProperties": false, "properties": { "at": { "type": "string", "description": "First words of the section in the book (may be inside a paragraph)" }, "notes": { "type": "string", "description": "Start of the notes.md ## heading this section goes with" } } } },
     "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the recipe was checked against the PDF" }
