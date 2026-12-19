@@ -488,7 +488,7 @@ function splitParts(root) {
   parts.forEach((w, i) => {
     const nx = parts[i + 1], pv = parts[i - 1];
     if (!nx && !pv) return;
-    if (pv) (w.querySelector(':scope > .ch-open') || w).insertAdjacentHTML('afterbegin', `<button class="ch-prev" type="button" data-part="${i - 1}" data-end>${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>`);
+    if (pv) (w.querySelector(':scope > .ch-open') || w).insertAdjacentHTML('afterbegin', `<button class="ch-prev" type="button" data-part="${i - 1}">${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>`);
     const card = document.createElement('nav'); card.className = 'ch-next'; card.setAttribute('aria-label', hi ? 'अगला भाग' : 'Next chapter');
     card.innerHTML = `${nx ? `<button class="ch-next__go" type="button" data-part="${i + 1}"><span class="ch-next__k">${hi ? 'आगे पढ़िए' : 'Next'}</span><span class="ch-next__t">${esc(name(nx))}</span>${icon('chevronRight')}</button>` : ''}${pv ? `<button class="ch-next__back" type="button" data-part="${i - 1}">${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>` : ''}`;
     w.appendChild(card);
