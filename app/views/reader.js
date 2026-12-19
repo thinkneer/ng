@@ -144,8 +144,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         let done;
         if (prefs().mode === 'pages') { done = R.pages > 1 ? (R.page + 1) / R.pages : 1; left.textContent = `${R.page + 1} of ${R.pages}`; }
         else { done = fraction(); left.textContent = `${Math.round(done * 100)}%`; }
-        const mn = Math.ceil(R.minutes * (1 - done)), pl = R.pages - R.page - 1, hi = rd.querySelector('#rd-content > [lang="hi"]');
-        const where = parts.length ? (hi ? ' इस भाग में' : ' in chapter') : '';
+        const mn = Math.ceil(R.minutes * (1 - done)), pl = (R.starts && R.starts[R.part + 1] != null ? R.starts[R.part + 1] : R.pages) - R.page - 1, hi = rd.querySelector('#rd-content > [lang="hi"]');
+        const where = paged() ? (hi ? ' इस भाग में' : ' in chapter') : '';
         right.textContent = prefs().mode === 'pages' && R.pages > 1
           ? (pl > 0 ? (hi ? `${pl} पृष्ठ बाक़ी${where}` : `${pl} page${pl > 1 ? 's' : ''} left${where}`) : (hi ? 'अंतिम पृष्ठ' : 'Last page'))
           : mn > 0 ? (hi ? `${mn} मिनट बाक़ी${where}` : `${mn} min left${where}`) : 'Done';
@@ -159,27 +159,27 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       const before = around.filter((x) => x.compareDocumentPosition(content) & Node.DOCUMENT_POSITION_FOLLOWING);
       const after = around.filter((x) => !before.includes(x));
       R.part = parts.length ? Math.max(0, Math.min(parts.length - 1, store.get(`${posKey}.part`, 0))) : 0;
-      const pk = () => (parts.length ? `${posKey}.c${R.part}` : posKey);
+      // The whole book flows as one, every part opening on a fresh page (Niyaz, 19 Dec 2026: going back between parts
+      // got stuck on his phone; "remove lock … just ensure that new chapter starts at new page"). One place per layout.
+      const paged = () => parts.length && prefs().mode === 'pages';
+      const flow = () => parts.length > 0;
+      const pk = () => (!parts.length ? posKey : paged() ? `${posKey}.pages` : `${posKey}.flow`);
       const showPart = (i) => {
         R.part = i; store.set(`${posKey}.part`, i);
-        parts.forEach((x, k) => { x.hidden = k !== i; });
-        before.forEach((x) => { x.hidden = i !== 0; });
-        after.forEach((x) => { x.hidden = i !== parts.length - 1; });
-        R.headings.length && (R.minutes = Math.max(1, Math.round((parts[i].textContent.match(/\S+/g) || []).length / 200)));
+        const all = flow();
+        parts.forEach((x, k) => { x.hidden = !all && k !== i; });
+        before.forEach((x) => { x.hidden = !all && i !== 0; });
+        after.forEach((x) => { x.hidden = !all && i !== parts.length - 1; });
+        R.headings.length && (R.minutes = Math.max(1, Math.round(((paged() ? parts[i] : content).textContent.match(/\S+/g) || []).length / 200)));
       };
-      // Next / Previous part: full screen stays as it is, bars stay hidden (Niyaz, 19 Dec 2026: the tap "removed full
-      // screen"); the new part opens at its first page / its top.
-      const turnPart = (i, atEnd = false) => { if (i < 0 || i >= parts.length) return; unpin(); showPart(i); haptic(); layout(atEnd ? 1 : 0); if (!rd.classList.contains('is-full')) rd.classList.remove('is-immersed'); };
       if (parts.length) {
         showPart(R.part);
-        content.addEventListener('click', (e) => { const b = e.target.closest('[data-part]'); if (!b) return; e.preventDefault(); e.stopPropagation(); turnPart(Number(b.dataset.part), b.hasAttribute('data-end')); });
       }
       const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(pk(), f); if (!text && cls) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
       const goTo = (n, animate = true) => {
         // turning past the last page of a part opens the next part (and before the first, the end of the one before)
-        if (parts.length && prefs().mode === 'pages' && n >= R.pages && R.part < parts.length - 1) { turnPart(R.part + 1); return; }
-        if (parts.length && prefs().mode === 'pages' && n < 0 && R.part > 0) { turnPart(R.part - 1, true); return; }
         R.page = Math.max(0, Math.min(R.pages - 1, n));
+        if (paged() && R.starts) { let i = 0; R.starts.forEach((p, k) => { if (p <= R.page) i = k; }); if (i !== R.part) { R.part = i; store.set(`${posKey}.part`, i); R.minutes = Math.max(1, Math.round((parts[i].textContent.match(/\S+/g) || []).length / 200)); } }
         book.style.transition = animate && !reduced() ? '' : 'none';
         book.style.transform = `translate3d(${-R.page * R.W}px,0,0)`;
         foot(); savePos();
@@ -187,6 +187,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       let typesetDone = false;
       const layout = (f = fraction()) => {
         rd.dataset.mode = prefs().mode;
+        if (parts.length) showPart(R.part); // also sets the minutes for this layout (a part in Pages, the book in Scroll)
         if (prefs().mode === 'pages' && !typesetDone && R.typesetAll) { typesetDone = true; R.typesetAll().then(() => layout()); } // relayout at the current place, not the one from before typesetting
         if (prefs().mode !== 'pages') {
           ['width', 'height', 'columnWidth', 'columnGap', 'transition', 'transform'].forEach((k) => { book.style[k] = ''; });
@@ -201,20 +202,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         R.W = W;
         const pr = book.getBoundingClientRect(), er = el.querySelector('#rd-end').getBoundingClientRect();
         R.pages = Math.max(1, Math.floor((er.left - pr.left + 1) / W) + 1);
-        // The Next card belongs under the last line: if it was pushed alone onto a page of its own, make it compact
-        // and lay out once more so it fits where it can (Niyaz, 19 Dec 2026)
-        const card = parts[R.part]?.querySelector(':scope > .ch-next');
-        if (card && !card.classList.contains('is-tight') && R.pages > 1) {
-          const prevEl = card.previousElementSibling;
-          const endLeft = prevEl && Math.max(...[...prevEl.getClientRects()].map((r) => r.left), prevEl.getBoundingClientRect().left);
-          if (prevEl && pageOf(card) > Math.floor((endLeft - book.getBoundingClientRect().left + 2) / W)) { card.classList.add('is-tight'); return layout(f); }
-        } else if (card && R.pages > 1) {
-          // still no room: drop the card's lone page; turning on from the last page opens the next part anyway
-          const prevEl = card.previousElementSibling;
-          const endLeft = prevEl && Math.max(...[...prevEl.getClientRects()].map((r) => r.left), prevEl.getBoundingClientRect().left);
-          const last = prevEl ? Math.floor((endLeft - book.getBoundingClientRect().left + 2) / W) : R.pages - 1;
-          if (pageOf(card) > last && R.part < parts.length - 1) R.pages = last + 1;
-        }
+        R.starts = paged() ? parts.map((x) => pageOf(x.querySelector(':scope > .ch-open') || x)) : null;
         goTo(Math.round(f * (R.pages - 1)), false);
       };
       const pageOf = (node) => Math.max(0, Math.floor((node.getBoundingClientRect().left - book.getBoundingClientRect().left + 2) / (R.W || 1)));
@@ -241,8 +229,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       const jumpId = !jump ? null : el.querySelector('#' + CSS.escape(jump)) ? jump : [...content.querySelectorAll('h2')].find((h) => slugOf(h.textContent) === jump)?.id || null;
 
       // first layout at the remembered position; again when fonts / maths settle and on resize
-      const saved = jumpId ? 0 : store.get(pk(), 0);
-      requestAnimationFrame(() => { layout(saved); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId)); });
+      const fresh = flow() && store.get(pk(), null) == null && R.part > 0; // first open since the change: at the part last read
+      const was = R.part, saved = jumpId || fresh ? 0 : store.get(pk(), 0);
+      requestAnimationFrame(() => { layout(saved); if (fresh) jumpTo((parts[was].querySelector(':scope > .ch-open h2') || parts[was].querySelector('h2'))?.id || ''); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId)); });
       // fonts still arriving (KaTeX, a web font): lay out again once they are in, in a frame, not mid-task
       if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(() => requestAnimationFrame(() => layout()));
       let rt; const onResize = () => { clearTimeout(rt); rt = setTimeout(() => layout(), 120); };
@@ -478,23 +467,12 @@ async function chapterOpeners(root, spec, artBase) {
 function splitParts(root) {
   const opens = [...root.querySelectorAll(':scope > .ch-open')];
   if (opens.length < 3) return;
-  const hi = root.lang === 'hi';
-  const parts = opens.map((o, i) => {
+  opens.forEach((o, i) => {
     const w = document.createElement('div'); w.className = 'ch-part'; w.dataset.i = i;
     let x = i === 0 ? root.firstChild : o;
     root.insertBefore(w, i === 0 ? root.firstChild : o);
     const stop = opens[i + 1] || null;
     while (x && x !== stop) { const nx = x.nextSibling; w.appendChild(x); x = nx; }
-    return w;
-  });
-  const name = (w) => w.querySelector('.ch-open h2')?.textContent.trim() || '';
-  parts.forEach((w, i) => {
-    const nx = parts[i + 1], pv = parts[i - 1];
-    if (!nx && !pv) return;
-    if (pv) (w.querySelector(':scope > .ch-open') || w).insertAdjacentHTML('afterbegin', `<button class="ch-prev" type="button" data-part="${i - 1}">${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>`);
-    const card = document.createElement('nav'); card.className = 'ch-next'; card.setAttribute('aria-label', hi ? 'अगला भाग' : 'Next chapter');
-    card.innerHTML = `${nx ? `<button class="ch-next__go" type="button" data-part="${i + 1}"><span class="ch-next__k">${hi ? 'आगे पढ़िए' : 'Next'}</span><span class="ch-next__t">${esc(name(nx))}</span>${icon('chevronRight')}</button>` : ''}${pv ? `<button class="ch-next__back" type="button" data-part="${i - 1}">${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>` : ''}`;
-    w.appendChild(card);
   });
 }
 
