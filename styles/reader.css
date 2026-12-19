@@ -136,6 +136,17 @@
 .ce-ft__about { font-size: 0.92em; line-height: 1.6; }
 .ce-ft__about p { margin: 0 0 var(--s-3); }
 .ce-ft__rel { font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-2); }
+/* Themed title page: war (उसने कहा था; Niyaz, 19 Dec 2026). A field dispatch: khaki paper, a heavy olive frame with
+   rivets, a censor-style stamp, barbed wire for the rule, a sandbag parapet under a gold star-shell. */
+.ce-ft--war { --war: color-mix(in srgb, #6B6A2C 72%, var(--ink)); }
+.ce-ft--war .ce-ft__plate { background: color-mix(in srgb, #8C7A45 11%, var(--paper)); border: 2px solid var(--war); outline: 1px solid color-mix(in srgb, var(--war) 55%, transparent); outline-offset: -8px; padding-bottom: 0; overflow: hidden; }
+.ce-ft--war .ce-ft__corner { color: var(--war); width: 24px; height: 24px; }
+.ce-ft--war .ce-ft__kicker { display: inline-block; color: #A0302A; border: 1.5px solid currentColor; border-radius: 3px; padding: 0.3em 0.7em; transform: rotate(-2.5deg); letter-spacing: 0.12em; opacity: 0.88; }
+.ce-ft--war .ce-ft__title { font-size: 2.3em; letter-spacing: 0; }
+.ce-ft__wire { color: var(--war); margin: var(--s-3) auto; max-width: 16rem; } .ce-ft__wire svg { display: block; width: 100%; height: auto; }
+.ce-ft--war .ce-ft__corner--bl, .ce-ft--war .ce-ft__corner--br { display: none; }
+.ce-ft__parapet .h { stroke-width: .55; opacity: .7; }
+.ce-ft__parapet { display: block; max-width: none; width: calc(100% + 2 * var(--s-5)); margin: var(--s-5) calc(-1 * var(--s-5)) 0; height: auto; color: var(--war); }
 /* drop caps */
 .rd--text .prose .ce-dc { float: left; font-size: 3.4em; line-height: 0.82; padding: 0.06em 0.08em 0 0; margin-right: 0.04em; color: var(--orn); font-weight: 600; }
 .rd--text .prose .ce-dw { font-size: 1.45em; font-weight: 700; color: var(--orn); line-height: 1; }
