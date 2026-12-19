@@ -377,3 +377,7 @@
 .rd[data-paper="gray"]  { --dialogue: #F2D58E; }
 .rd[data-paper="dark"]  { --dialogue: #E7C67E; }
 @media print { .dlg { color: inherit; } }
+
+/* Streamed books (app/stream.js): the source's centred lines (title page, places, stage directions) */
+.rd--text .prose p.st-c { text-align: center; text-indent: 0; margin: 0.3em 0; }
+.rd--text .prose p.st-c i { color: var(--text-2, inherit); }
