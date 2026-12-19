@@ -39,28 +39,26 @@ prompt: What three things happen to every piece of ng before the next step?
 
 ## Install the three tools
 
-You need three free programs: **Python** (the language your code is written in), **VS Code** (where you write and run it) and **git** (which keeps every version of your work). Install them in this order.
+You need three free programs: **Python** (the language your code is written in), **VS Code** (where you write and run it) and **git** (which keeps every version of your work). This book is written for **Windows 10 or 11**: every command is typed in **PowerShell**, and every path looks like `C:\Users\you\Documents\ng-llm`. Install the three in this order.
 
-**On Windows**
-
-1. **Python.** Go to python.org → *Downloads* → *Download Python 3.13* (or the newest 3.x). Run the installer. On the first screen tick **Add python.exe to PATH**, then click *Install Now*.
+1. **Python.** Go to python.org → *Downloads* → *Download Python 3.13* (or the newest 3.x) for Windows. Run the installer. On the first screen tick **Add python.exe to PATH**, then click *Install Now*.
 2. **git.** Go to git-scm.com → *Download for Windows*. Run it and keep every default option.
-3. **VS Code.** Go to code.visualstudio.com, download it and install it with the defaults.
+3. **VS Code.** Go to code.visualstudio.com → *Download for Windows*. Install it with the defaults; tick *Add to PATH* if the box is offered.
 
-**On a Mac**
+<aside class="side-note"><b>Side note:</b> Windows also has a built-in installer, <b>winget</b>. In PowerShell, <code>winget install -e --id Python.Python.3.13</code>, then <code>Git.Git</code> and <code>Microsoft.VisualStudioCode</code> the same way, does all three. Close and reopen the terminal afterwards. If <code>python --version</code> then fails, use the python.org installer above.</aside>
 
-1. **Python.** Go to python.org → *Downloads* → *Download Python 3.13* for macOS and run the installer. At the end, open *Applications → Python 3.13* and double-click **Install Certificates.command** once.
-2. **git.** Open *Terminal* (press ⌘ Space, type Terminal) and run `xcode-select --install`. Click *Install* in the box that appears.
-3. **VS Code.** Go to code.visualstudio.com, download it and drag it into *Applications*.
+**Check all three.** Open VS Code and choose *Terminal → New Terminal* from the menu. A panel opens at the bottom: the **terminal**, where you type commands. On Windows it is **PowerShell**; its line starts with `PS C:\Users\…>`. Type each line and press Enter:
 
-**Check all three.** Open VS Code and choose *Terminal → New Terminal* from the menu. A panel opens at the bottom: the **terminal**, where you type commands. Type each line and press Enter:
-
-```bash
+```powershell
 python --version
 git --version
 ```
 
-On a Mac type `python3` instead of `python` (and keep doing so wherever this lecture says `python`). You should see something like `Python 3.13.1` and `git version 2.47.1`. Your numbers may differ; any Python from 3.10 up is fine.
+You should see something like `Python 3.13.1` and `git version 2.47.1`. Your numbers may differ; any Python from 3.10 up is fine. If Windows opens the Microsoft Store instead, Python is not on PATH: run the installer again, choose *Modify*, and tick *Add Python to environment variables*.
+
+<details class="side-note"><summary>On a Mac instead?</summary>
+Install Python from python.org (then double-click <b>Install Certificates.command</b> in Applications → Python 3.13), git with <code>xcode-select --install</code> in Terminal, and VS Code from code.visualstudio.com. Wherever this book says <code>python</code>, type <code>python3</code>.
+</details>
 
 Last, in VS Code open the *Extensions* panel (the four-squares icon on the left), search for **Python** and install the one published by Microsoft.
 
@@ -71,13 +69,13 @@ lines: 3
 answer: Python is the language the program is written in and the engine that runs it. VS Code is the notebook where you write the program and type commands. git keeps every saved version, so a mistake can always be undone.
 ```
 
-**In one breath:** install Python (tick *Add to PATH* on Windows), git and VS Code, then check with `python --version` and `git --version` in VS Code's terminal.
+**In one breath:** install Python (tick *Add python.exe to PATH*), git and VS Code on Windows, then check with `python --version` and `git --version` in VS Code's PowerShell terminal.
 
 ## A project folder of your own
 
 Every lecture adds to one folder. Make it in the terminal now.
 
-**On Windows** (VS Code's terminal is PowerShell):
+In VS Code's PowerShell terminal:
 
 ```powershell
 mkdir $HOME\Documents\ng-llm
@@ -86,16 +84,11 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-**On a Mac:**
+<details class="side-note"><summary>On a Mac instead?</summary>
+<code>mkdir -p ~/Documents/ng-llm</code>, <code>cd ~/Documents/ng-llm</code>, <code>python3 -m venv .venv</code>, <code>source .venv/bin/activate</code>.
+</details>
 
-```bash
-mkdir -p ~/Documents/ng-llm
-cd ~/Documents/ng-llm
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Line by line: make the folder, go into it, make a **virtual environment** (a private box of Python libraries for this project only, so nothing installed here can break anything else), and switch it on. You know it is on when the terminal line starts with `(.venv)`. Each time you open a new terminal for this project, run the last line again.
+Line by line: make the folder (`$HOME` is your user folder, `C:\Users\you`), go into it, make a **virtual environment** (a private box of Python libraries for this project only, so nothing installed here can break anything else), and switch it on. You know it is on when the terminal line starts with `(.venv)`. Each time you open a new terminal for this project, run the last line again.
 
 Now open the folder in VS Code: *File → Open Folder*, choose `Documents/ng-llm`. Everything you write from now on goes in here.
 
@@ -106,14 +99,14 @@ cols: Command | What it does
 row: `mkdir …/ng-llm` | [[makes the project folder]]
 row: `cd …/ng-llm` | [[moves the terminal into that folder]]
 row: `python -m venv .venv` | [[makes a private box of libraries for this project]]
-row: `Activate.ps1` or `source …/activate` | [[switches the box on; the line starts with (.venv)]]
+row: `Activate.ps1` | [[switches the box on; the line starts with (.venv)]]
 ```
 
 **In one breath:** one folder, `ng-llm`, with its own virtual environment that you switch on each session; you know it is on when the line starts with `(.venv)`.
 
 ## Your first line of code
 
-In VS Code choose *File → New File*, name it `hello.py` and save it in the `ng-llm` folder. Type exactly this one line and save (Ctrl S, or ⌘ S on a Mac):
+In VS Code choose *File → New File*, name it `hello.py` and save it in the `ng-llm` folder. Type exactly this one line and save (Ctrl S):
 
 ```python
 print("ng is alive")
@@ -121,7 +114,7 @@ print("ng is alive")
 
 Run it in the terminal:
 
-```bash
+```powershell
 python hello.py
 ```
 
@@ -278,7 +271,7 @@ A **commit** is a saved snapshot of the folder that git keeps forever. Make a fi
 
 Then, in the terminal:
 
-```bash
+```powershell
 git init
 git add hello.py first_test.py tokenizer.py .gitignore
 git commit -m "Lecture 1: first line, first test, tokenizer"
@@ -302,7 +295,9 @@ Find the message you saw in the left column.
 | You see | What to do |
 | --- | --- |
 | `python` is not recognized | Python is not on PATH. Rerun the installer, choose *Modify*, tick *Add to PATH*. Or type `py` instead of `python`. |
-| `Activate.ps1` cannot be loaded (Windows) | Run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, answer `Y`, then activate again. |
+| `Activate.ps1` cannot be loaded because running scripts is disabled | Run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, answer `Y`, then activate again. |
+| Typing `python` opens the Microsoft Store | Python is not on PATH yet. Rerun the python.org installer, choose *Modify*, tick *Add Python to environment variables*, and open a new terminal. |
+| git says `LF will be replaced by CRLF` | Only a note about Windows line endings, not an error. The commit still worked. |
 | `can't open file 'hello.py'` | The terminal is in another folder, or the file is not saved. Run `cd` into `ng-llm` and save the file. |
 | `SyntaxError` | A quote, bracket or colon is missing. Look at the line it names, and the line before it. |
 | `IndentationError` | The line under `def` must start with 4 spaces. VS Code adds them when you press Enter after the colon. |
