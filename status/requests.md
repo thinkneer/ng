@@ -22,10 +22,13 @@ Rule: CLAUDE.md §6a.
 ## The run, step by step (the scheduled task's prompt says the same)
 1. Run order (§6 step 7, `status/run-order.md`).
 2. `cd ng && NODE_USE_ENV_PROXY=1 node --no-warnings scripts/requests.mjs open`. `[]` → end at once: no branch, no PR, no message beyond one line. Exit code 2 → say why in one line and end.
-3. Take the oldest open request (read its `result`: a line from an earlier run means carry on from there). Read CLAUDE.md, the subject's status file, the roadmap/plan and the chapter recipe for its class. Build one small block that ends well inside 4 hours (one chapter with all its layers, or one upgrade, or one book set-up + chapter 1). If time is left and the next request is small, take it too.
+3. Take the oldest open request (read its `result`: a line from an earlier run means carry on from there). Read CLAUDE.md, the subject's status file, the roadmap/plan and the chapter recipe for its class. Before every story drawing follow CLAUDE.md §4c *Picture brief before every story drawing* (hidden brief above the plate, then pen-and-ink with `scripts/art/ink.py`). Build one small block that ends well inside 4 hours (one chapter with all its layers, or one upgrade, or one book set-up + chapter 1). If time is left and the next request is small, take it too.
 4. build-index + content-check, PR, merge (§6 step 6), status file updated.
 5. `done <id> "<what was built> · <route>"`, or `progress <id> "<how far, what is next>"` when it did not fit.
 6. One short summary: what was built, links, what is still open.
+
+## Scheduled task
+`ng: build requested chapters (every 4 h)` (trig_01SH4aP7oqByxcuHJXFEPStU), :39 every 4 hours UTC, a new thread per run named `ng: requests run`.
 
 ## Log
 - 19 Dec 2026: built (PR in thread "Build read-and-request chapter system"). Suggestions seeded for Alice and HVAC History.
