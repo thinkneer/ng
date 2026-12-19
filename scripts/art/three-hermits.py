@@ -104,6 +104,12 @@ f0 = hands[0][0]
 fig_paths.append(brush([f0, (f0[0] - 9, f0[1] - 2), (f0[0] - 17, f0[1] - 8)], w=1.0))
 figs.append(LineString([f0, (f0[0] - 17, f0[1] - 8)]).buffer(3))
 FIG = unary_union(figs)
+# The hermits we drew above are replaced by ones traced from an AI-assisted sketch of this plate
+# (scripts/art/trace-hermits.py); the Bishop, ship, sea and gold path stay ours.
+import json, shapely.wkt
+_HD = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'three-hermits-hermits.json')))
+FIG = shapely.wkt.loads(_HD['wkt'])
+fig_paths = [f'<path fill-rule="evenodd" d="{_HD["d"]}"/>']
 
 # ---- the ship's stern (foreground) and the Bishop ----
 rail_top = [(-5, 300), (80, 306), (170, 318), (240, 336), (285, 362), (306, 404)]
@@ -167,9 +173,6 @@ while y < H:
         x += L + gap
     y += 3.2 + t * 14
 out.append(f'<path d="{"".join(sea)}"/>')
-# a little ripple under each pair of bare feet
-for (fx, fy) in [(366, 270), (392, 269), (405, 268), (426, 267), (452, 266), (490, 265)]:
-    out.append(brush([(fx - 4, fy + 3), (fx + 4, fy + 3.5)], w=0.6, wob=0))
 out += fig_paths
 
 # ---- rigging: two stays running up out of the frame ----

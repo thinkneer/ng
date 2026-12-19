@@ -118,3 +118,13 @@
 .lb-cover--pic .lb-cover__by { font-size: .6rem; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
 .lb-cover--big.lb-cover--pic .lb-cover__title { font-size: 1.05rem; }
 .lb-cover--big.lb-cover--pic .lb-cover__by { font-size: .8rem; }
+
+/* Ink covers (19 Dec 2026): our own plate in gold lines on the cloth, inside the frame, under the title; a soft wash
+   behind it and edges that fade into the cloth (the SVG is art/cover.svg, written by build-index from the plate). */
+.lb-cover--ink::after { content: ""; position: absolute; inset: 38% 10% 6% 14%; background: radial-gradient(ellipse 60% 55% at 50% 55%, rgba(255, 228, 160, .16), transparent 72%); pointer-events: none; }
+.lb-cover__ink { position: absolute; left: 15px; right: 10px; bottom: 13px; width: calc(100% - 25px); height: 42%; object-fit: contain; object-position: center bottom; opacity: .92;
+  -webkit-mask-image: radial-gradient(ellipse 62% 70% at 50% 58%, #000 58%, transparent 100%); mask-image: radial-gradient(ellipse 62% 70% at 50% 58%, #000 58%, transparent 100%); }
+.lb-cover--ink .lb-cover__frame { justify-content: flex-start; padding-top: 12%; gap: 4px; }
+.lb-cover--ink .lb-cover__title { -webkit-line-clamp: 3; font-size: .78rem; }
+.lb-cover--ink.lb-cover--hi .lb-cover__title { font-size: .88rem; }
+.lb-cover--big.lb-cover--ink .lb-cover__title { font-size: 1.12rem; }

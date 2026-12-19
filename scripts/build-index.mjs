@@ -8,7 +8,7 @@
  * Usage:  node scripts/build-index.mjs            (writes index, exits 1 on any error)
  *         node scripts/build-index.mjs --check    (validate only, don't write)
  */
-import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, statSync, mkdirSync } from 'node:fs';
 import { join, relative, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
@@ -139,6 +139,19 @@ const libraryChecks = [];
           if (!w.text) err(path, `work ${w.id}: has a full text, so set "text": true`);
         } else if (w.text && !w.chapter) err(path, `work ${w.id}: "text": true but content/library/${w.id}/fulltext.md is missing`);
         if (w.chapter) libraryChecks.push({ path, w });
+        // Cloth covers from our own ink plate (Niyaz, 19 Dec 2026: "our drawing in lines of matching colour on the cloth
+        // inside a frame"): the plate's SVG is copied to art/cover.svg with its ink lines in cover gold.
+        {
+          const m = existsSync(ft) && readFileSync(ft, 'utf8').match(/<figure class="ink">\s*(<svg[\s\S]*?<\/svg>)/);
+          if (m) {
+            const svg = m[1].replace(/ role="img"| aria-label="[^"]*"/g, '').replace(/^<svg /, '<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" ')
+              .replace(/currentColor/g, '#E8C878').replace(/#E0B400/gi, '#FFE08A');
+            const out = join(ROOT, 'content', 'library', w.id, 'art', 'cover.svg');
+            mkdirSync(dirname(out), { recursive: true });
+            if (!existsSync(out) || readFileSync(out, 'utf8') !== svg) writeFileSync(out, svg);
+            if (w.cover !== 'art/cover.svg') warn(path, `work ${w.id}: has an ink plate; set "cover": "art/cover.svg" to put it on the cloth cover`);
+          } else if (w.cover) err(path, `work ${w.id}: "cover" needs a <figure class="ink"> plate in content/library/${w.id}/fulltext.md`);
+        }
         // Collector's books (17 Dec 2026): companion files beside the full text
         if (w.companion) {
           const dir = join(ROOT, 'content', 'library', w.id);
