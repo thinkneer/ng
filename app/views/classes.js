@@ -121,7 +121,7 @@ export async function subjectsOf(route) {
     const paper = exams?.papers?.find((p) => p.subject === s.id);
     const chapters = s.units?.reduce((n, u) => n + u.chapters.length, 0) || 0;
     const liveS = s.status === 'live';
-    return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
+    return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS || store.get('session', null)?.role === 'admin' ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
   });
   return {
     title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/home' : `#/${cls.id}`,

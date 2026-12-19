@@ -73,6 +73,21 @@ function validate(schemaName, path, data) {
   return ok;
 }
 
+// ---------- data/suggestions.json (read and request: books like a finished book, names only; CLAUDE.md §6a) ----------
+const suggestionChecks = [];
+{
+  const path = join(ROOT, 'data', 'suggestions.json');
+  if (existsSync(path)) {
+    const d = readJSON(path);
+    if (validate('suggestions', path, d)) for (const [key, list] of Object.entries(d)) {
+      if (key === 'note' || key === '$schema') continue;
+      const ids = new Set();
+      for (const s of list) { if (ids.has(s.id)) err(path, `${key}: duplicate suggestion id ${s.id}`); ids.add(s.id); }
+      suggestionChecks.push({ path, key });
+    }
+  }
+}
+
 // ---------- data/mind-tools.json (Mind tools: the same for every member) ----------
 {
   const path = join(ROOT, 'data', 'mind-tools.json');
@@ -737,6 +752,14 @@ const dictIndex = wordIndex(books.get('dictionary'));
     if (!ch) { err(path, `work ${w.id}: chapter ${w.chapter} does not exist`); continue; }
     if (!!ch.items?.fulltext !== !!w.text && !existsSync(join(ROOT, 'content', 'library', w.id, 'fulltext.md'))) err(path, `work ${w.id}: "text" must be ${!!ch.items?.fulltext} (its chapter ${ch.items?.fulltext ? 'has' : 'has no'} full text)`);
   }
+}
+
+// suggestions point to a real book: a subject of a class or a Library work
+for (const { path, key } of suggestionChecks) {
+  const [a, b] = key.split('/');
+  const ok = a === 'library' ? existsSync(join(ROOT, 'content', 'library', b)) || readJSON(join(ROOT, 'data', 'library.json'))?.works?.some((w) => w.id === b)
+    : index.classes.some((c) => c.id === a && c.streams.some((st) => st.subjects.some((x) => x.id === b)));
+  if (!ok) err(path, `${key}: no such book (use <class>/<subject> or library/<work id>)`);
 }
 
 // ---------- report & write ----------

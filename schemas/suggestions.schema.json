@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "suggestions.schema.json",
+  "title": "Books and articles like a finished book (data/suggestions.json): names only, shown to the admin at the end of the book with Request / Discard (CLAUDE.md §6a). Keys: '<class>/<subject>' or 'library/<work id>'.",
+  "type": "object",
+  "propertyNames": { "pattern": "^(\\$schema|note|library/[a-z0-9-]+|[a-z0-9]+/[a-z0-9-]+)$" },
+  "additionalProperties": {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 8,
+    "items": {
+      "type": "object",
+      "required": ["id", "title", "kind"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Never renamed: requests and discards point to it." },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "by": { "type": "string", "maxLength": 80 },
+        "year": { "type": ["integer", "string"] },
+        "kind": { "enum": ["book", "article", "essay", "lecture", "paper", "course", "story", "poem"] }
+      }
+    }
+  },
+  "properties": { "$schema": { "type": "string" }, "note": { "type": "string" } }
+}

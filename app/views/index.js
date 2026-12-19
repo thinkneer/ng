@@ -27,6 +27,7 @@ const L = {
   books: () => import('./books.js'),
   students: () => import('./students.js'),
   write: () => import('./write.js'),
+  requests: () => import('./requests.js'),
 };
 
 export const views = {
@@ -66,4 +67,5 @@ export const views = {
     title: 'Not found', tab: 'today',
     html: emptyState({ icon: 'alert', title: 'That page does not exist', text: 'Check the link, or start from Home.', action: '<a class="btn btn--secondary" href="#/home">Go to Home</a>' }),
   }),
+  requests: lazy(L.requests, 'requests'),
 };
