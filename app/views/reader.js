@@ -43,7 +43,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   const base = lib ? lib.back : book ? book.back : routeFor(cls.id, stream.id, sub.id, ch.id);
   const K = lib ? `library/${lib.key}` : book ? book.key : `${sub.id}/${ch.id}`;
   const posKey = `reader.pos.${K}${text ? '/text' : book ? '/book' : ''}`;
-  const ft = lib ? lib.ft : text ? (ch.full_text || {}) : null;
+  const ft = lib ? (lib.stream ? { ...lib.ft, streamed: true } : lib.ft) : text ? (ch.full_text || {}) : null;
   const p = prefs();
   // English, Hindi and Library reading: the words inside quotation marks in gold (Aa → Colour dialogue)
   const lit = !!lib || isLanguage(sub);
@@ -87,13 +87,17 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       applyPaper(rd, prefs().paper);
 
       // ----- content -----
-      const [notes, formulas] = BOOK ? [null, null] : text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
+      let loadErr = null;
+      const [notes, formulas] = BOOK ? [null, null] : text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch((e) => { loadErr = e; return null; }), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
       if (BOOK) {
         const { attach } = await import('../highlights.js');
         const n = await BOOK.render();
         content.replaceChildren(n); attach(n, `${K}/book`);
         R.headings = [...content.querySelectorAll('h2')].map((h) => ({ id: h.id, text: h.textContent }));
         R.minutes = Math.max(1, Math.round((content.textContent.match(/\S+/g) || []).length / 200));
+      } else if (!notes && lib?.stream) {
+        content.innerHTML = streamFail(lib, loadErr);
+        content.querySelector('[data-retry]')?.addEventListener('click', () => location.reload());
       } else if (!notes && !formulas) {
         content.innerHTML = String(emptyState({ icon: 'book', title: 'Nothing to read yet', text: 'Notes for this chapter are on their way.', action: `<a class="btn btn--secondary" href="${base}">Back to chapter</a>` }));
       } else {
@@ -303,7 +307,7 @@ function fullTextHead(ft, ch, artBase) {
   const about = (ft.about || []).length ? `<section class="ce-ft__about"${hi ? ' lang="hi"' : ''}><h2 class="ce-ft__label">${hi ? `इस ${form[1]} के बारे में` : `About this ${form[0]}`}</h2>${ft.about.map((p) => `<p>${esc(p).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`).join('')}${ft.relation ? `<p class="ce-ft__rel">${esc(ft.relation)}</p>` : ''}</section>` : (ft.relation ? `<p class="rd__rel">${esc(ft.relation)}</p>` : '');
   return `<header class="ce-ft"${hi ? ' lang="hi"' : ''}>
     <div class="ce-ft__plate">${corner('tl')}${corner('tr')}${corner('bl')}${corner('br')}
-      <p class="ce-ft__kicker">${hi ? 'पूरा पाठ · संग्रह संस्करण' : 'Full text · Collector’s edition'}</p>
+      <p class="ce-ft__kicker">${ft.streamed ? (hi ? 'पूरा पाठ · विकिस्रोत से सीधे' : 'Full text · live from Wikisource') : hi ? 'पूरा पाठ · संग्रह संस्करण' : 'Full text · Collector’s edition'}</p>
       ${(() => { const parts = String(ft.title || ch.title).split(' · '); return parts.length > 1 ? `<h1 class="ce-ft__title ce-ft__title--parts">${parts.map((x) => `<span>${esc(x)}</span>`).join('')}</h1>` : `<h1 class="ce-ft__title">${esc(parts[0])}</h1>`; })()}
       ${fleuron()}
       <p class="ce-ft__by">${esc(ft.author || '')}</p>
@@ -314,6 +318,16 @@ function fullTextHead(ft, ch, artBase) {
     ${about}
     ${fleuron('ce-orn-rule ce-orn-rule--big')}
   </header>`;
+}
+// A streamed book (app/stream.js) could not be fetched: say why, offer to try again or read it on the source.
+function streamFail(lib, e) {
+  const hi = lib.lang === 'hi', kind = e?.kind || 'source';
+  const T = hi
+    ? { offline: ['इंटरनेट नहीं है', 'यह किताब फ़ोन में सहेजी नहीं जाती: हर बार विकिस्रोत से सीधे आती है। इंटरनेट से जुड़कर फिर खोलिए।'], blocked: ['विकिस्रोत ने अभी रोक दिया', 'बहुत सारे अनुरोध एक साथ गए। एक-दो मिनट बाद फिर कोशिश कीजिए।'], source: ['विकिस्रोत से पाठ नहीं आ सका', 'स्रोत अभी नहीं खुल रहा। थोड़ी देर बाद फिर कोशिश कीजिए, या वहीं पढ़िए।'], empty: ['पाठ नहीं मिला', 'विकिस्रोत पर यह पन्ना बदल गया लगता है। वहीं पढ़िए; हम इसे ठीक करेंगे।'], retry: 'फिर कोशिश करें', there: 'विकिस्रोत पर पढ़ें' }
+    : { offline: ['You are offline', 'This book is not stored in the app: it comes live from Wikisource each time. Connect to the internet and open it again.'], blocked: ['Wikisource asked us to wait', 'Too many requests at once. Try again in a minute or two.'], source: ['Could not reach Wikisource', 'The source is not answering right now. Try again in a little while, or read it there.'], empty: ['No text came back', 'The page on Wikisource seems to have changed. Read it there; we will fix the link.'], retry: 'Try again', there: 'Read on Wikisource' };
+  const [title, text] = T[kind] || T.source;
+  const S = lib.stream, url = `https://${S.site}/wiki/${encodeURIComponent(S.pages[0].replace(/ /g, '_')).replace(/%2F/g, '/')}`;
+  return String(emptyState({ icon: 'alert', title, text, action: `<button class="btn btn--secondary" type="button" data-retry>${T.retry}</button> <a class="btn btn--plain" href="${esc(url)}" target="_blank" rel="noopener">${T.there}</a>` }));
 }
 function fullTextFoot(ft, notesHref, backLabel = 'Back to the notes') {
   const hi = HI(ft.title), own = ft.licence === 'own';
