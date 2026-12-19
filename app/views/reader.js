@@ -169,49 +169,10 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         content.addEventListener('click', (e) => { const b = e.target.closest('[data-part]'); if (!b) return; e.stopPropagation(); unpin(); showPart(Number(b.dataset.part)); haptic(); layout(0); rd.classList.remove('is-immersed'); });
       }
       const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(pk(), f); if (!text && cls) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
-      // Page turn (Niyaz, 19 Dec 2026: "flip animation would do wonders"): a one-page copy of the book, the "leaf",
-      // turns about the spine on the left. Forward: the leaf holds the page being left and lifts away, the next page
-      // already under it. Back: the leaf holds the page before and falls back into place. The copy is made once and
-      // rebuilt in idle time after the text changes, so a turn only moves a layer (smooth on mid-range phones).
-      let leaf = null, leafDirty = true, leafT = 0, flip = null;
-      const buildLeaf = () => {
-        leaf?.remove(); leaf = null;
-        if (prefs().mode !== 'pages' || reduced()) return;
-        const wrap = document.createElement('div');
-        wrap.className = 'rd__leaf'; wrap.setAttribute('aria-hidden', 'true'); wrap.inert = true;
-        const c = book.cloneNode(true);
-        c.querySelectorAll('[id]').forEach((x) => x.removeAttribute('id'));
-        c.querySelectorAll('audio, video, iframe, .ls-bar').forEach((x) => x.remove());
-        c.removeAttribute('id'); c.style.transition = 'none';
-        const shade = document.createElement('div'); shade.className = 'rd__leaf-shade';
-        wrap.append(c, shade); stage.appendChild(wrap);
-        leaf = { wrap, book: c, shade }; leafDirty = false;
-      };
-      const soonLeaf = () => { leafDirty = true; clearTimeout(leafT); leafT = setTimeout(() => (window.requestIdleCallback || setTimeout)(() => { if (leafDirty) buildLeaf(); }, { timeout: 1500 }), 600); };
-      new MutationObserver((ms) => { if (ms.some((m) => !leaf || !leaf.wrap.contains(m.target))) soonLeaf(); })
-        .observe(book, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden', 'src', 'open'] });
-      const place = (b, p) => { b.style.transform = `translate3d(${-p * R.W}px,0,0)`; };
       const goTo = (n, animate = true) => {
-        const from = R.page;
         R.page = Math.max(0, Math.min(R.pages - 1, n));
-        flip?.finish();
-        const turn = animate && !reduced() && Math.abs(R.page - from) === 1 && prefs().mode === 'pages';
-        if (turn && (leafDirty || !leaf)) buildLeaf();
-        if (turn && leaf) {
-          const fwd = R.page > from, { wrap, book: c, shade } = leaf;
-          book.style.transition = 'none';
-          place(c, fwd ? from : R.page);
-          if (fwd) place(book, R.page);
-          wrap.classList.add('is-turning');
-          const o = { duration: 460, easing: 'cubic-bezier(0.45, 0.05, 0.25, 1)' };
-          const a = wrap.animate(fwd ? [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-90deg)' }] : [{ transform: 'rotateY(-90deg)' }, { transform: 'rotateY(0deg)' }], o);
-          shade.animate(fwd ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 1 }, { opacity: 0 }], o);
-          flip = a;
-          a.onfinish = a.oncancel = () => { if (flip === a) flip = null; if (!fwd) place(book, R.page); wrap.classList.remove('is-turning'); };
-        } else {
-          book.style.transition = animate && !reduced() ? '' : 'none';
-          place(book, R.page);
-        }
+        book.style.transition = animate && !reduced() ? '' : 'none';
+        book.style.transform = `translate3d(${-R.page * R.W}px,0,0)`;
         foot(); savePos();
       };
       let typesetDone = false;
@@ -228,7 +189,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         const W = stage.clientWidth, H = stage.clientHeight, M = W < 520 ? 20 : 48;
         const colW = W - 2 * M;
         Object.assign(book.style, { width: colW + 'px', height: H + 'px', columnWidth: colW + 'px', columnGap: (2 * M) + 'px', transition: 'none', transform: 'translate3d(0,0,0)' });
-        R.W = W; soonLeaf();
+        R.W = W;
         const pr = book.getBoundingClientRect(), er = el.querySelector('#rd-end').getBoundingClientRect();
         R.pages = Math.max(1, Math.floor((er.left - pr.left + 1) / W) + 1);
         goTo(Math.round(f * (R.pages - 1)), false);
@@ -367,7 +328,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       return () => {
         document.removeEventListener('keydown', onKey); document.removeEventListener('fullscreenchange', onFsChange); document.removeEventListener('webkitfullscreenchange', onFsChange); document.removeEventListener('visibilitychange', onVis);
         window.removeEventListener('resize', onResize); ro.disconnect(); wake?.release?.();
-        clearTimeout(fadeT); clearTimeout(leafT); document.documentElement.classList.remove('rd-full');
+        clearTimeout(fadeT); document.documentElement.classList.remove('rd-full');
         if (isFull()) document.exitFullscreen?.().catch(() => {});
         document.querySelector('meta[name="theme-color"]:not([media])')?.remove();
       };

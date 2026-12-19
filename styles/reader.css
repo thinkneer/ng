@@ -480,17 +480,9 @@
    exit-full-screen button below), and they fade again after a few seconds (reader.js fadeLater). */
 .rd.is-full .rd__exit { display: none; }
 
-/* Page turn in Pages (reader.js buildLeaf): the leaf is a copy of the page turning about the spine on the left */
-.rd[data-mode="pages"] .rd__stage { perspective: 1800px; }
-.rd__leaf { position: absolute; inset: 0; overflow: hidden; background: var(--paper); visibility: hidden; pointer-events: none; transform-origin: 0 50%; backface-visibility: hidden; z-index: 2; }
-.rd__leaf.is-turning { visibility: visible; will-change: transform; box-shadow: 0 0 24px rgba(0,0,0,0.18); }
-.rd__leaf-shade { position: absolute; inset: 0; opacity: 0; background: linear-gradient(to left, rgba(0,0,0,0.28), rgba(0,0,0,0.04) 60%, transparent); pointer-events: none; }
-.rd:not([data-mode="pages"]) .rd__leaf { display: none; }
-@media print { .rd__leaf { display: none !important; } }
 
 /* Night ink: pictures and colour plates dimmed a little so they don't flare on black; line drawings (currentColor)
    float in ivory; panels keep only their hairline */
 .rd[data-paper="night"] img { filter: brightness(0.72); }
 .rd[data-paper="night"] .prose { font-weight: 450; -webkit-font-smoothing: antialiased; }
 .rd[data-paper="night"] :is(.box--formula, .box--skeleton, .discovery, .side-note) { background: transparent; }
-.rd[data-paper="night"] .rd__leaf { box-shadow: none; }
