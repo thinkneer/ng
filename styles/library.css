@@ -119,12 +119,29 @@
 .lb-cover--big.lb-cover--pic .lb-cover__title { font-size: 1.05rem; }
 .lb-cover--big.lb-cover--pic .lb-cover__by { font-size: .8rem; }
 
-/* Ink covers (19 Dec 2026): our own plate in gold lines on the cloth, inside the frame, under the title; a soft wash
-   behind it and edges that fade into the cloth (the SVG is art/cover.svg, written by build-index from the plate). */
-.lb-cover--ink::after { content: ""; position: absolute; inset: 38% 10% 6% 14%; background: radial-gradient(ellipse 60% 55% at 50% 55%, rgba(255, 228, 160, .16), transparent 72%); pointer-events: none; }
-.lb-cover__ink { position: absolute; left: 15px; right: 10px; bottom: 13px; width: calc(100% - 25px); height: 42%; object-fit: contain; object-position: center bottom; opacity: .92;
-  -webkit-mask-image: radial-gradient(ellipse 62% 70% at 50% 58%, #000 58%, transparent 100%); mask-image: radial-gradient(ellipse 62% 70% at 50% 58%, #000 58%, transparent 100%); }
-.lb-cover--ink .lb-cover__frame { justify-content: flex-start; padding-top: 12%; gap: 4px; }
-.lb-cover--ink .lb-cover__title { -webkit-line-clamp: 3; font-size: .78rem; }
-.lb-cover--ink.lb-cover--hi .lb-cover__title { font-size: .88rem; }
-.lb-cover--big.lb-cover--ink .lb-cover__title { font-size: 1.12rem; }
+/* Ink covers (19 Dec 2026, laid out like Niyaz's cover for उसने कहा था): a big title between two gold rules, the writer
+   under it, and our own plate in bold gold lines filling the lower half, fading into the cloth
+   (the SVG is art/cover.svg, written by build-index from the plate). */
+.lb-cover--ink::after { content: ""; position: absolute; inset: 40% 8% 4% 12%; background: radial-gradient(ellipse 62% 58% at 50% 58%, rgba(255, 228, 160, .18), transparent 72%); pointer-events: none; }
+.lb-cover__ink { position: absolute; left: 13px; right: 8px; bottom: 11px; width: calc(100% - 21px); height: 52%; object-fit: cover; object-position: center bottom;
+  -webkit-mask-image: radial-gradient(ellipse 70% 72% at 50% 62%, #000 60%, transparent 100%); mask-image: radial-gradient(ellipse 70% 72% at 50% 62%, #000 60%, transparent 100%); }
+.lb-cover--ink .lb-cover__frame { justify-content: flex-start; padding-top: 11%; gap: 5px; }
+.lb-cover--long .lb-cover__ink { height: 42%; }
+.lb-cover--ink.lb-cover--long .lb-cover__title { font-size: .8rem; }
+.lb-cover--ink.lb-cover--long .lb-cover__by { font-size: .62rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.lb-cover--big.lb-cover--ink.lb-cover--long .lb-cover__title { font-size: 1.2rem; }
+.lb-cover--ink .lb-cover__frame::before { content: ""; width: 52%; height: 1px; margin-bottom: 2px; background: linear-gradient(90deg, transparent, #E8C878, transparent); }
+.lb-cover--ink .lb-cover__orn { display: none; }
+.lb-cover--ink .lb-cover__rule { width: 52%; }
+.lb-cover--ink .lb-cover__title { -webkit-line-clamp: 3; font-size: .98rem; line-height: 1.12; color: #F3D98E; }
+.lb-cover--ink.lb-cover--hi .lb-cover__title { font-size: 1.12rem; line-height: 1.3; }
+.lb-cover--ink .lb-cover__by { color: #F3D98E; font-size: .7rem; }
+.lb-cover--big.lb-cover--ink .lb-cover__title { font-size: 1.45rem; }
+.lb-cover--big.lb-cover--ink.lb-cover--hi .lb-cover__title { font-size: 1.6rem; }
+.lb-cover--big.lb-cover--ink .lb-cover__by { font-size: .95rem; }
+
+/* A finished cover picture (art/cover.jpg) is shown as it is; the title stays in the page for screen readers. */
+.lb-cover__full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lb-cover--full::before { z-index: 1; }
+.lb-cover--full .lb-cover__frame { clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; border: 0; outline: 0; padding: 0; }
+.lb-cover--big.lb-cover--ink.lb-cover--long .lb-cover__by { white-space: normal; font-size: .85rem; }
