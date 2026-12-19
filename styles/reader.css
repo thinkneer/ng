@@ -26,8 +26,8 @@
 .rd[data-paper="sepia"] { --paper: #F8F1E3; --ink: #3B2F24; --ink-2: #7A6A55; --ink-3: #A08F78; --sep: rgba(59,47,36,0.12); --fill: rgba(59,47,36,0.06); --fill-2: rgba(59,47,36,0.12); --glass: rgba(248,241,227,0.88); --tip-surface: #FBF1C4; --tip-border: #C9A227; --tip-text: #3A3000; }
 .rd[data-paper="gray"]  { --paper: #48484A; --ink: #ECECEF; --ink-2: #C3C3C9; --ink-3: #9A9AA3; --sep: rgba(255,255,255,0.12); --fill: rgba(255,255,255,0.08); --fill-2: rgba(255,255,255,0.14); --glass: rgba(72,72,74,0.9); color-scheme: dark; --tip-surface: rgba(224,180,0,0.16); --tip-border: rgba(224,180,0,0.6); --tip-text: #F6E9B0; --accent-text: #9EC5F5; --star: #F0C040; }
 /* Night ink (Niyaz, 19 Dec 2026, for AMOLED phones): true black, so the page edge melts into the bezel and the
-   pixels are off; ivory text at about 85 % (pure white glows on OLED); the gold accent kept; no tinted panels. */
-.rd[data-paper="night"] { --paper: #000000; --ink: #D8D3C6; --ink-2: #A29D91; --ink-3: #726E66; --sep: rgba(216,211,198,0.14); --fill: rgba(216,211,198,0.05); --fill-2: rgba(216,211,198,0.12); --glass: rgba(0,0,0,0.86); color-scheme: dark; --tip-surface: transparent; --tip-border: rgba(224,180,0,0.55); --tip-text: #EADBA6; --accent-text: #8DB7F0; --star: #E0B400; }
+   pixels are off; warm amber-grey text at about 70 % (white on black glares, like a Kindle dark page; Niyaz sets brightness on the phone); the gold accent kept; no tinted panels. */
+.rd[data-paper="night"] { --paper: #000000; --ink: #BBAE97; --ink-2: #8E8473; --ink-3: #665E52; --sep: rgba(187,174,151,0.16); --fill: rgba(187,174,151,0.05); --fill-2: rgba(187,174,151,0.12); --glass: rgba(0,0,0,0.86); color-scheme: dark; --tip-surface: transparent; --tip-border: rgba(224,180,0,0.55); --tip-text: #CDB97F; --accent-text: #8FA9C9; --star: #D4AA20; line-height: 1.72; }
 .rd[data-paper="dark"]  { --paper: #101418; --ink: #E6E9ED; --ink-2: #A3ABB5; --ink-3: #6E7883; --sep: rgba(255,255,255,0.10); --fill: rgba(255,255,255,0.06); --fill-2: rgba(255,255,255,0.12); --glass: rgba(16,20,24,0.9); color-scheme: dark; --tip-surface: rgba(224,180,0,0.14); --tip-border: rgba(224,180,0,0.6); --tip-text: #F3E6A8; --accent-text: #8DB7F0; --star: #F0C040; }
 :root[data-theme="dark"] .rd[data-paper="auto"] { --paper: #101418; --ink: #E6E9ED; --ink-2: #A3ABB5; --ink-3: #6E7883; --sep: rgba(255,255,255,0.10); --fill: rgba(255,255,255,0.06); --fill-2: rgba(255,255,255,0.12); --glass: rgba(16,20,24,0.9); color-scheme: dark; --tip-surface: rgba(224,180,0,0.14); --tip-border: rgba(224,180,0,0.6); --tip-text: #F3E6A8; --accent-text: #8DB7F0; --star: #F0C040; }
 @media (prefers-color-scheme: dark) {
@@ -209,7 +209,7 @@
 .rd__sw--sepia { background: #F8F1E3; color: #3B2F24; }
 .rd__sw--gray { background: #48484A; color: #ECECEF; }
 .rd__sw--dark { background: #101418; color: #E6E9ED; }
-.rd__sw--night { background: #000000; color: #D8D3C6; }
+.rd__sw--night { background: #000000; color: #BBAE97; }
 
 @media print { .rd { position: static; overflow: visible; } .rd__top, .rd__foot, .rd__nav, .rd__exit { display: none !important; } }
 
@@ -390,7 +390,8 @@
 .rd[data-paper="light"] { --dialogue: #8A5410; }
 .rd[data-paper="sepia"] { --dialogue: #7A4A0C; }
 .rd[data-paper="gray"]  { --dialogue: #F2D58E; }
-.rd[data-paper="dark"], .rd[data-paper="night"] { --dialogue: #E7C67E; }
+.rd[data-paper="dark"]  { --dialogue: #E7C67E; }
+.rd[data-paper="night"] { --dialogue: #D2AE5E; }
 @media print { .dlg { color: inherit; } }
 
 /* Plays in full text (e.g. अंधेर नगरी): centred lines for places and stage directions */
@@ -489,6 +490,7 @@
 
 /* Night ink: pictures and colour plates dimmed a little so they don't flare on black; line drawings (currentColor)
    float in ivory; panels keep only their hairline */
-.rd[data-paper="night"] img { filter: brightness(0.8) contrast(1.05); }
+.rd[data-paper="night"] img { filter: brightness(0.72); }
+.rd[data-paper="night"] .prose { font-weight: 450; -webkit-font-smoothing: antialiased; }
 .rd[data-paper="night"] :is(.box--formula, .box--skeleton, .discovery, .side-note) { background: transparent; }
 .rd[data-paper="night"] .rd__leaf { box-shadow: none; }
