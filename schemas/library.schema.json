@@ -50,7 +50,7 @@
           "by_name": { "type": "string", "description": "author shown without a page" },
           "died": { "type": "integer", "description": "with by_name: the year that author died" },
           "translator": { "type": "string" }, "t_year": { "type": "integer" }, "t_died": { "type": "integer" },
-          "cover": { "type": "string", "pattern": "^art/cover\\.svg$", "description": "Cloth cover drawn from our own ink plate (CLAUDE.md §4g): build-index writes art/cover.svg from the <figure class=\"ink\"> in fulltext.md, the lines in cover gold" },
+          "cover": { "type": "string", "pattern": "^art/cover\\.(svg|jpg)$", "description": "Cloth cover (CLAUDE.md §4g): art/cover.svg = build-index draws our ink plate in cover gold under the title; art/cover.jpg = a finished cover picture (title and drawing in it), shown as it is" },
           "rights": { "enum": ["unknown", "translation", "own"], "description": "unknown: source or date unclear; translation: the English here is a modern translation; own: the text is our own retelling, free to show" },
           "chapter": { "type": "string", "pattern": "^#/", "description": "route of the chapter notes on this site" },
           "note": { "type": "string", "maxLength": 240 },

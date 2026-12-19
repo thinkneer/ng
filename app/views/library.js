@@ -63,11 +63,13 @@ function coverPic(w, lib) {
 
 function bookCover(w, lib, { big = false } = {}) {
   // Our own ink plate drawn in gold lines on the cloth, inside the frame (Niyaz, 19 Dec 2026), comes before any picture.
+  // A finished cover picture (art/cover.jpg, title drawn in) is shown as it is.
   const ink = w.cover === 'art/cover.svg' ? `content/library/${w.id}/art/cover.svg` : '';
-  const r = rights(w, lib), pic = ink ? '' : coverPic(w, lib);
+  const full = w.cover === 'art/cover.jpg' ? `content/library/${w.id}/art/cover.jpg` : '';
+  const r = rights(w, lib), pic = ink || full ? '' : coverPic(w, lib);
   const badge = hasText(w) ? `<span class="lb-badge lb-badge--text">${w.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-badge">${w.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : '<span class="lb-badge lb-badge--c" title="In copyright">©</span>';
-  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}${ink ? ' lb-cover--ink' : ''}" style="--c:#${colourOf(w, lib)}">
-    ${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}${ink ? `<img class="lb-cover__ink" src="${esc(ink)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
+  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}${ink ? ` lb-cover--ink${w.title.length > 20 ? ' lb-cover--long' : ''}` : ''}${full ? ' lb-cover--full' : ''}" style="--c:#${colourOf(w, lib)}">
+    ${full ? `<img class="lb-cover__full" src="${esc(full)}" alt="" loading="lazy" decoding="async">` : ''}${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}${ink ? `<img class="lb-cover__ink" src="${esc(ink)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
     <span class="lb-cover__title">${esc(w.title)}</span>
     <span class="lb-cover__rule" aria-hidden="true"></span>
     <span class="lb-cover__by">${esc(authorName(w, lib))}</span></span>${badge}</span>`;

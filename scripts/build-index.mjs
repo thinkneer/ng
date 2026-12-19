@@ -145,11 +145,16 @@ const libraryChecks = [];
           const m = existsSync(ft) && readFileSync(ft, 'utf8').match(/<figure class="ink">\s*(<svg[\s\S]*?<\/svg>)/);
           if (m) {
             const svg = m[1].replace(/ role="img"| aria-label="[^"]*"/g, '').replace(/^<svg /, '<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" ')
-              .replace(/currentColor/g, '#E8C878').replace(/#E0B400/gi, '#FFE08A');
+              .replace(/currentColor/g, '#E8C878').replace(/#E0B400/gi, '#FFE08A')
+              // bolder lines: a cover is small on a phone (Niyaz, 19 Dec 2026)
+              .replace(/stroke-width="([\d.]+)"/g, (_, n) => `stroke-width="${+(n * 1.7).toFixed(2)}"`)
+              .replace(/^(<svg[^>]*?) stroke="none"/, '$1 stroke="#E8C878" stroke-width="1.1"')
+              .replace(/^(<svg(?![^>]*stroke-width)[^>]*?) stroke="#E8C878"/, '$1 stroke="#E8C878" stroke-width="1.7"');
             const out = join(ROOT, 'content', 'library', w.id, 'art', 'cover.svg');
             mkdirSync(dirname(out), { recursive: true });
             if (!existsSync(out) || readFileSync(out, 'utf8') !== svg) writeFileSync(out, svg);
-            if (w.cover !== 'art/cover.svg') warn(path, `work ${w.id}: has an ink plate; set "cover": "art/cover.svg" to put it on the cloth cover`);
+            if (w.cover === 'art/cover.jpg') { if (!existsSync(join(ROOT, 'content', 'library', w.id, 'art', 'cover.jpg'))) err(path, `work ${w.id}: "cover" names art/cover.jpg, which is missing`); }
+            else if (w.cover !== 'art/cover.svg') warn(path, `work ${w.id}: has an ink plate; set "cover": "art/cover.svg" to put it on the cloth cover`);
           } else if (w.cover) err(path, `work ${w.id}: "cover" needs a <figure class="ink"> plate in content/library/${w.id}/fulltext.md`);
         }
         // Collector's books (17 Dec 2026): companion files beside the full text
