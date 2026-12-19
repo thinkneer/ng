@@ -177,6 +177,8 @@ function bookPage(lib, id) {
   const status = hasText(w) ? '' : r.free ? (w.read_on ? '' : `<p class="lb-status lb-status--free">${t.soon}</p>`) : `<p class="lb-status">© ${esc(r.why)}${w.chapter ? ' Our own notes are open.' : ''}${w.read_on ? ' Read it in full on the site below.' : ''}</p>`;
   return {
     title: w.title, back: '#/library/' + w.lang, backLabel: 'Library',
+    // Share (Niyaz, 19 Dec 2026): a link to this book page; a friend who is not signed in lands on Sign in, then here
+    actions: `<button class="icon-btn" type="button" data-share="page" data-share-title="${esc(`${w.title}${a ? ` · ${a.name}` : ''}`)}" aria-label="${w.lang === 'hi' ? 'यह किताब भेजें' : 'Share this book'}">${icon('share')}</button><button class="icon-btn" type="button" data-search aria-label="Search">${icon('search')}</button>`,
     html: html`<div class="lb-bookpage" style="--c:#${colourOf(w, lib)}">
       <div class="lb-bookpage__cover">${raw(bookCover(w, lib, { big: true }))}</div>
       <div class="lb-bookpage__body">
