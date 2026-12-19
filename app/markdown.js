@@ -185,7 +185,23 @@ function decorate(root) {
   const first = root.firstElementChild;
   if (first && first.tagName === 'H1') first.remove();
   // "Explained on X" and "Watch on YouTube" link cards: admin only (access.js)
-  if (!seesXLinks()) for (const el of root.querySelectorAll('aside.x-link, aside.admin-link')) el.remove();
+  if (!seesXLinks()) for (const el of root.querySelectorAll('aside.x-link, aside.admin-link, aside.picture-prompt')) el.remove();
+  // "Picture prompt" boxes (admin only): a Copy button for the prompt text, to paste into an AI image tool
+  for (const el of root.querySelectorAll('aside.picture-prompt')) {
+    const text = el.querySelector('.picture-prompt__text');
+    if (!text || el.querySelector('.picture-prompt__copy')) continue;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'btn btn--secondary picture-prompt__copy';
+    b.innerHTML = `${icon('copy')} Copy prompt`;
+    b.addEventListener('click', async () => {
+      const t = text.textContent.replace(/\s+/g, ' ').trim();
+      try { await navigator.clipboard.writeText(t); }
+      catch { const r = document.createRange(); r.selectNodeContents(text); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand?.('copy'); }
+      b.innerHTML = `${icon('copy')} Copied`;
+      setTimeout(() => { b.innerHTML = `${icon('copy')} Copy prompt`; }, 2000);
+    });
+    el.appendChild(b);
+  }
   // external links
   for (const a of root.querySelectorAll('a[href^="http"]')) { a.target = '_blank'; a.rel = 'noopener'; }
   // star ratings

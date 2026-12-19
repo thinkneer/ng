@@ -3,6 +3,8 @@
 <figcaption>The White Sea by moonlight: the Bishop at the stern, and the three hermits coming over the water. Ink drawing for this edition.</figcaption>
 </figure>
 
+<aside class="side-note picture-prompt"><b>Picture prompt</b><span class="picture-prompt__text">Fine pen-and-ink illustration, 19th-century fable-book style, few confident lines, generous white space, cross-hatching only for shadow, no colour except one small gold accent, no text, no signature. The moment: night on the White Sea, seen from just above and behind the stern of an old Russian sailing ship; the Bishop stands at the rail, and far out on the moon's path three barefoot old men run towards him over the water, hand in hand, their white beards shining. The thought: simple faith outruns learning. Only these details: the Bishop's tall black monastic hat and long robe; the three hermits, one bent in a priest's cassock, one in a peasant coat, the tallest with only a mat tied round his waist; a pilgrim asleep on the deck beside a bundle. The symbol: the Bishop's closed prayer book in his hands, against the hermits' empty joined hands. The gold accent: the moon's path on the water, nothing else. Landscape frame, 3:2.</span></aside>
+
 *An Old Legend Current in the Volga District*
 
 > <small>“And in praying use not vain repetitions, as the Gentiles do: for they think that they shall be heard for their much speaking. Be not therefore like unto them: for your Father knoweth what things ye have need of, before ye ask Him.”</small>

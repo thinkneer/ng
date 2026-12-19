@@ -138,6 +138,13 @@ const libraryChecks = [];
           else { validate('chapter', path, { id: 'x', number: 1, title: 'x', unit: 'x', full_text: w.full_text }); checkFullText(ft, join(ROOT, 'content', 'library', w.id), w.full_text); }
           if (!w.text) err(path, `work ${w.id}: has a full text, so set "text": true`);
         } else if (w.text && !w.chapter) err(path, `work ${w.id}: "text": true but content/library/${w.id}/fulltext.md is missing`);
+        // Streamed books (19 Dec 2026, app/stream.js): read live from Wikisource, never stored here; free works only
+        if (w.stream) {
+          if (existsSync(ft) || w.text || w.chapter) err(path, `work ${w.id}: a streamed book has no fulltext.md, "text" or "chapter"`);
+          if (!w.full_text) err(path, `work ${w.id}: "stream" needs "full_text" (title, author, source, source_url, licence, reason)`);
+          else validate('chapter', path, { id: 'x', number: 1, title: 'x', unit: 'x', full_text: w.full_text });
+          if (!libraryRights(w, authors).free) err(path, `work ${w.id}: only public-domain works may be streamed`);
+        }
         if (w.chapter) libraryChecks.push({ path, w });
         // Collector's books (17 Dec 2026): companion files beside the full text
         if (w.companion) {

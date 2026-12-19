@@ -32,7 +32,7 @@ const yr = (y) => (y < 0 ? `${-y} BCE` : y);
 const years = (a) => `${a.born < 1500 ? 'c. ' : ''}${yr(a.born)}–${a.died == null ? '' : yr(a.died)}`;
 const authorName = (w, lib) => (w.by ? lib.authorById.get(w.by)?.name : w.by_name) || '';
 const colourOf = (w, lib) => (w.by && lib.authorById.get(w.by)?.colour) || (w.lang === 'hi' ? '8D5524' : '34495E');
-const hasText = (w) => !!w.text;
+const hasText = (w) => !!w.text || !!w.stream; // stream: read live from Wikisource, nothing stored (app/stream.js)
 const textHref = (w) => (w.chapter && !w.full_text ? `${w.chapter}/text` : `#/library/read/${w.id}`);
 const linked = (w) => hasText(w) || !!w.chapter || !!w.read_on || !!w.lines;
 const inline = (t) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -203,7 +203,8 @@ async function readPage(lib, id) {
   const base = `content/library/${w.id}`;
   const { reader } = await import('./reader.js');
   const breaths = w.companion?.breaths ? () => fetch(`${base}/breaths.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
-  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
+  const load = w.stream ? () => import('../stream.js').then((S) => S.streamBook(w.stream)) : () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); });
+  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], load, stream: w.stream || null, lang: w.lang } });
 }
 
 /** The book's card deck (content/library/<id>/cards.json, same schema as a chapter's cards). */
