@@ -41,7 +41,8 @@ export const classLocked = () => !!access().cls;
 
 /** "Explained on X" and "Watch on YouTube" link cards (`<aside class="side-note x-link">` / `admin-link` in notes) are for the admin only (admin decision,
  *  15 Dec 2026: students get our redrawn explanation with a credit line; the links to X stay with the admin so nobody
- *  else is sent to the feed). markdown.js removes the cards for everyone else. The local test server shows them. */
+ *  else is sent to the feed). markdown.js removes the cards for everyone else. The local test server shows them.
+ *  The same rule hides "Picture prompt" boxes (`<aside class="side-note picture-prompt">`, admin decision 19 Dec 2026). */
 export function seesXLinks() {
   const s = store.get('session', null) || {};
   return !s.db || s.role === 'admin';
