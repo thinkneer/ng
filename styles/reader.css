@@ -509,3 +509,16 @@
 .rd[data-align="justify"] .prose p:is(.ch-open__line, .ch-open__title) { text-align: inherit; }
 .rd .prose { text-rendering: optimizeLegibility; font-kerning: normal; font-variant-ligatures: common-ligatures; }
 .rd.is-immersed.is-full #rd-right { opacity: 0.5; pointer-events: none; position: absolute; right: 0; left: 0; bottom: calc(var(--sab) + 0.35rem); text-align: center; font-weight: 500; font-size: 0.68rem; letter-spacing: 0.04em; color: var(--ink-3); }
+/* Rolling page (app/blind.js): the copy of the next page above a thin gold line; nothing slides */
+.rd[data-mode="pages"] .rd__blind-go { display: none; }
+.rd__blind { position: fixed; inset: 0; z-index: 2; pointer-events: none; }
+.rd__blind-win { position: absolute; left: 0; right: 0; top: 0; height: 0; overflow: hidden; background: var(--paper); }
+.rd.is-blind .rd__blind-win { border-bottom: 1px solid color-mix(in srgb, #E0B400 55%, transparent); }
+.rd__blind-win:empty, .rd__blind-win[style*="height: 0px"] { border-bottom: 0 !important; }
+.rd__blind-copy { pointer-events: none; }
+.rd__blind-mask { position: absolute; left: 0; right: 0; bottom: 0; background: var(--paper); }
+.rd.is-blind .prose--long > * { content-visibility: visible; }
+.rd__blindbar { position: fixed; left: 50%; bottom: calc(var(--foot-h) + var(--s-3)); transform: translateX(-50%); z-index: 4; display: flex; align-items: center; gap: var(--s-1); padding: 0 var(--s-2); border-radius: 999px; background: var(--glass); border: 1px solid var(--sep); color: var(--ink-2); font-family: var(--font-sans); font-size: var(--fs-footnote); white-space: nowrap; transition: opacity var(--t-slow) var(--ease-out); }
+.rd__blindbar .icon-btn { color: var(--ink-2); font-size: 1.2rem; }
+.rd__blindbar.is-running { opacity: 0; pointer-events: none; }
+@media print { .rd__blind, .rd__blindbar { display: none !important; } }
