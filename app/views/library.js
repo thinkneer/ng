@@ -92,7 +92,10 @@ function shelves(lib, forced) {
   const t = T[lang];
   const free = lib.works.filter((w) => hasText(w)).length;
   const shelfHtml = lib.shelves.filter((s) => s.lang === lang).map((s) => {
-    const works = lib.works.filter((w) => w.shelves.includes(s.id));
+    // Whole books you can read here come first, then other full texts, then the rest: a long row scrolls sideways
+    // with no scrollbar, so a book at the far end was never seen (Niyaz, 19 Dec 2026: Alice and अंधेर नगरी).
+    const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : 1) : 2);
+    const works = lib.works.filter((w) => w.shelves.includes(s.id)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
     if (!works.length) return ''; // an empty shelf waits off-screen until its first book (review 13 Dec 2026)
     return `<section class="lb-shelf" aria-label="${esc(s.title)}">
       <div class="lb-shelf__head"><h2 class="t-title3">${esc(lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title)}</h2><span class="t-footnote t-2">${works.length || ''}</span></div>
