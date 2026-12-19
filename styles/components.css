@@ -613,12 +613,6 @@ a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: 
 /* "Explained on X" link cards (admin only, access.js): a clear card, not a faint note */
 .prose .side-note.x-link { padding: var(--s-2) var(--s-3); border: 1px solid var(--separator-strong); border-left: 4px solid var(--text); border-radius: var(--r-md); background: var(--surface-2); color: var(--text); font-size: var(--fs-subhead); }
 .prose .side-note.x-link b:first-child { display: block; font-size: var(--fs-footnote); letter-spacing: .02em; }
-/* "Picture prompt" boxes (admin only): the AI image prompt for a picture that has no public-domain period art */
-.prose .side-note.picture-prompt { font-size: var(--fs-footnote); padding: var(--s-2) var(--s-3); border: 1px dashed var(--separator-strong); border-left: 4px solid #E0B400; border-radius: var(--r-md); background: var(--surface-2); color: var(--text); }
-.prose .side-note.picture-prompt b:first-child { display: block; letter-spacing: .02em; }
-.prose .picture-prompt__text { display: block; margin: .3em 0 .6em; user-select: text; }
-.prose .picture-prompt__copy { font-size: var(--fs-footnote); }
-@media print { .prose .side-note.picture-prompt { display: none; } }
 @media (min-width: 720px) {
   .prose .discovery { float: right; clear: right; width: 40%; margin: 0.2em 0 1em var(--s-5); }
   .prose .discovery--story { float: none; width: auto; margin: 1.2em 0; }
