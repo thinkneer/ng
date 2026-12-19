@@ -58,6 +58,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
           ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon(VIEWS[sw.current].icon)}<span>${VIEWS[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
+          <button class="icon-btn rd__blind-go" type="button" data-blind aria-label="Rolling page: read hands-free" title="Rolling page">${raw(icon('play'))}</button>
           <button class="icon-btn" type="button" data-contents aria-label="Contents">${raw(icon('menu'))}</button>
           <button class="icon-btn" type="button" data-aa aria-label="Text and page settings"><span class="rd__aa">Aa</span></button>
         </div>
@@ -184,9 +185,10 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         book.style.transform = `translate3d(${-R.page * R.W}px,0,0)`;
         foot(); savePos();
       };
-      let typesetDone = false;
+      let typesetDone = false, blind = null;
       const layout = (f = fraction()) => {
         rd.dataset.mode = prefs().mode;
+        if (prefs().mode === 'pages' && blind?.active()) blind.stop();
         if (parts.length) showPart(R.part); // also sets the minutes for this layout (a part in Pages, the book in Scroll)
         if (prefs().mode === 'pages' && !typesetDone && R.typesetAll) { typesetDone = true; R.typesetAll().then(() => layout()); } // relayout at the current place, not the one from before typesetting
         if (prefs().mode !== 'pages') {
@@ -248,8 +250,12 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       }, { passive: true });
 
       // tap: in Pages the left / right third turns a page, the middle toggles the bars; in Scroll a tap toggles the bars
+      // Rolling page (Scroll mode): the text stays still and the next page's lines take the place of read ones
+      blind = (await import('../blind.js')).setupBlind({ rd, stage });
+      el.querySelector('[data-blind]').addEventListener('click', () => { if (prefs().mode === 'pages') return; blind?.active() ? blind.stop() : blind.start(); });
       stage.addEventListener('click', (e) => {
         if (e.target.closest('a, button, select, input, textarea, summary, mark.hl')) return;
+        if (blind?.active()) { blind.toggle(); return; }
         if (!window.getSelection()?.isCollapsed) return; // selecting text to highlight
         if (prefs().mode === 'pages') {
           const x = (e.clientX - stage.getBoundingClientRect().left) / stage.clientWidth;
@@ -339,7 +345,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
 
       return () => {
         document.removeEventListener('keydown', onKey); document.removeEventListener('fullscreenchange', onFsChange); document.removeEventListener('webkitfullscreenchange', onFsChange); document.removeEventListener('visibilitychange', onVis);
-        window.removeEventListener('resize', onResize); ro.disconnect(); wake?.release?.();
+        window.removeEventListener('resize', onResize); ro.disconnect(); wake?.release?.(); blind?.cleanup();
         clearTimeout(fadeT); document.documentElement.classList.remove('rd-full');
         if (isFull()) document.exitFullscreen?.().catch(() => {});
         document.querySelector('meta[name="theme-color"]:not([media])')?.remove();
