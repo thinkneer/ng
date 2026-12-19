@@ -26,7 +26,7 @@ export function addListen(root, audio, { key, title, rd }) {
   bar.className = 'ls-bar'; bar.hidden = true;
   bar.innerHTML = `<button class="ls-bar__btn ls-bar__play" type="button" data-play aria-label="Play">${icon('play')}</button>
     <div class="ls-bar__body"><span class="ls-bar__name truncate" data-name></span><span class="ls-bar__meta tnum" data-meta></span>
-    <div class="ls-bar__track" data-seek><span data-fill></span></div></div>
+    <input class="ls-bar__seek" type="range" min="0" max="1000" step="1" value="0" data-seek aria-label="Seek: drag to move through the recording"></div>
     <button class="ls-bar__btn ls-bar__txt" type="button" data-back aria-label="Back 15 seconds">−15</button>
     <button class="ls-bar__btn ls-bar__txt" type="button" data-rate aria-label="Speed">1×</button>
     <button class="ls-bar__btn" type="button" data-close aria-label="Close the player">${icon('x')}</button>`;
@@ -51,9 +51,14 @@ export function addListen(root, audio, { key, title, rd }) {
     $('[data-play]').innerHTML = icon(on ? 'pause' : 'play'); $('[data-play]').setAttribute('aria-label', on ? 'Pause' : 'Play');
     chips.forEach((c, i) => { if (!c) return; const p = i === cur && on; c.classList.toggle('is-on', p); c.querySelector('span').textContent = (p ? 'Pause' : i === cur ? 'Resume' : 'Listen') + (tracks[i].title ? ` · ${tracks[i].title}` : ''); c.firstElementChild.outerHTML = icon(p ? 'pause' : 'play'); });
   };
+  // Seek (Niyaz, 19 Dec 2026): a slider that can be dragged; while it is held the time shown follows the finger
+  let dragging = false;
+  const total = () => el.duration || (tracks[cur]?.minutes || 0) * 60;
+  const showSeek = (frac) => { const sk = $('[data-seek]'); sk.value = String(Math.round(frac * 1000)); sk.style.setProperty('--p', `${(frac * 100).toFixed(2)}%`); };
   const tick = () => {
-    $('[data-meta]').textContent = `${fmt(el.currentTime)} / ${fmt(el.duration || (tracks[cur]?.minutes || 0) * 60)}`;
-    $('[data-fill]').style.width = el.duration ? `${(100 * el.currentTime) / el.duration}%` : '0';
+    if (dragging) return;
+    $('[data-meta]').textContent = `${fmt(el.currentTime)} / ${fmt(total())}`;
+    showSeek(el.duration ? el.currentTime / el.duration : 0);
   };
   let last = 0;
   el.addEventListener('timeupdate', () => { tick(); if (Math.abs(el.currentTime - last) > 15) { last = el.currentTime; save({ at: { ...saved().at, [cur]: el.currentTime } }); } });
@@ -78,15 +83,20 @@ export function addListen(root, audio, { key, title, rd }) {
   }
 
   $('[data-play]').addEventListener('click', () => (el.paused ? play(cur < 0 ? 0 : cur) : el.pause()));
-  $('[data-back]').addEventListener('click', () => { el.currentTime = Math.max(0, el.currentTime - 15); });
+  $('[data-back]').addEventListener('click', () => skip(-15));
   $('[data-rate]').addEventListener('click', () => { const r = RATES[(RATES.indexOf(el.playbackRate) + 1) % RATES.length]; el.playbackRate = r; save({ rate: r }); $('[data-rate]').textContent = `${r}×`; });
   $('[data-close]').addEventListener('click', () => { el.pause(); bar.hidden = true; rd.classList.remove('has-player'); });
-  $('[data-seek]').addEventListener('click', (e) => { if (!el.duration) return; const r = e.currentTarget.getBoundingClientRect(); el.currentTime = el.duration * Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)); });
+  const skip = (d) => { el.currentTime = Math.max(0, Math.min(el.duration || Infinity, el.currentTime + d)); tick(); };
+  const sk = $('[data-seek]');
+  sk.addEventListener('input', () => { dragging = true; const f = sk.value / 1000; showSeek(f); $('[data-meta]').textContent = `${fmt(f * total())} / ${fmt(total())}`; });
+  sk.addEventListener('change', () => { const f = sk.value / 1000; dragging = false; if (el.duration) el.currentTime = f * el.duration; else if (cur >= 0) el.addEventListener('loadedmetadata', () => { el.currentTime = f * el.duration; }, { once: true }); tick(); save({ at: { ...saved().at, [cur]: f * total() } }); });
   if ('mediaSession' in navigator) {
     try {
       navigator.mediaSession.setActionHandler('play', () => play(cur < 0 ? 0 : cur));
       navigator.mediaSession.setActionHandler('pause', () => el.pause());
-      navigator.mediaSession.setActionHandler('seekbackward', () => { el.currentTime = Math.max(0, el.currentTime - 15); });
+      navigator.mediaSession.setActionHandler('seekbackward', () => skip(-15));
+      navigator.mediaSession.setActionHandler('seekforward', () => skip(15));
+      navigator.mediaSession.setActionHandler('seekto', (d) => { if (d.seekTime != null) { el.currentTime = d.seekTime; tick(); } });
     } catch { /* not supported */ }
   }
   // Leaving the reader stops the sound
