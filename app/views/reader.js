@@ -187,7 +187,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       let typesetDone = false;
       const layout = (f = fraction()) => {
         rd.dataset.mode = prefs().mode;
-        if (prefs().mode === 'pages' && !typesetDone && R.typesetAll) { typesetDone = true; R.typesetAll().then(() => layout(f)); }
+        if (prefs().mode === 'pages' && !typesetDone && R.typesetAll) { typesetDone = true; R.typesetAll().then(() => layout()); } // relayout at the current place, not the one from before typesetting
         if (prefs().mode !== 'pages') {
           ['width', 'height', 'columnWidth', 'columnGap', 'transition', 'transform'].forEach((k) => { book.style[k] = ''; });
           R.pages = 1; R.page = 0;
