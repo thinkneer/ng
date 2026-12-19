@@ -56,7 +56,7 @@
           "note": { "type": "string", "maxLength": 240 },
           "intro": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "string", "maxLength": 600 }, "description": "Collector's intro (17 Dec 2026): 2–4 short paragraphs in our own words on why the book is worth owning; *italics* only" },
           "companion": { "type": "object", "additionalProperties": false, "description": "Collector's books (17 Dec 2026): extras in content/library/<id>/",
-            "properties": { "cards": { "type": "boolean" }, "timeline": { "type": "boolean" }, "breaths": { "type": "boolean" } } },
+            "properties": { "cards": { "type": "boolean" }, "timeline": { "type": "boolean" }, "breaths": { "type": "boolean" }, "openers": { "type": "boolean", "description": "openers.json + openers/<n>.svg: our own drawn chapter openers (19 Dec 2026)" } } },
           "audio": { "type": "object", "additionalProperties": false, "required": ["source", "reader", "url", "licence", "tracks"],
             "description": "Listen (19 Dec 2026, app/listen.js): a free public-domain recording streamed from its source; ng hosts no audio. One track per ## heading of fulltext.md.",
             "properties": {

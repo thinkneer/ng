@@ -120,7 +120,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (lib?.audio) (await import('../listen.js')).addListen(n, lib.audio, { key: lib.key, title: lib.title, rd });
           if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
-          if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
+          if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
@@ -176,13 +176,29 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         goTo(Math.round(f * (R.pages - 1)), false);
       };
       const pageOf = (node) => Math.max(0, Math.floor((node.getBoundingClientRect().left - book.getBoundingClientRect().left + 2) / (R.W || 1)));
-      const jumpTo = (id, now = false) => { const node = el.querySelector('#' + CSS.escape(id)); if (!node) return; if (prefs().mode === 'pages') goTo(pageOf(node), !now); else node.scrollIntoView({ block: 'start', behavior: now || reduced() ? 'auto' : 'smooth' }); };
+      // A jump lands on the section itself (a chapter's opening page when it has one) and is pinned there for a
+      // moment, so pictures or fonts settling above it can't push it away; any touch or wheel lets go at once.
+      let unpin = () => {}, lastY = 0;
+      const jumpTo = (id) => {
+        let node = el.querySelector('#' + CSS.escape(id)); if (!node) return;
+        node = node.closest('.ch-open') || node;
+        unpin();
+        if (prefs().mode === 'pages') { goTo(pageOf(node), false); return; }
+        rd.classList.add('is-immersed');
+        const off = () => node.getBoundingClientRect().top - rd.getBoundingClientRect().top;
+        const pin = () => { rd.scrollTo({ top: rd.scrollTop + off(), behavior: 'instant' }); lastY = rd.scrollTop; };
+        pin();
+        let n = 0; const iv = setInterval(() => { if (++n > 16) unpin(); else if (Math.abs(off()) > 1) pin(); }, 125);
+        const stop = () => unpin();
+        unpin = () => { clearInterval(iv); rd.removeEventListener('touchstart', stop); rd.removeEventListener('wheel', stop); unpin = () => {}; foot(); savePos(); };
+        rd.addEventListener('touchstart', stop, { passive: true }); rd.addEventListener('wheel', stop, { passive: true });
+      };
       // a notes heading named by its slug (from the book's "Notes" switch or an In one breath link)
       const jumpId = !jump ? null : el.querySelector('#' + CSS.escape(jump)) ? jump : [...content.querySelectorAll('h2')].find((h) => slugOf(h.textContent) === jump)?.id || null;
 
       // first layout at the remembered position; again when fonts / maths settle and on resize
       const saved = jumpId ? 0 : store.get(posKey, 0);
-      requestAnimationFrame(() => { layout(saved); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId, true)); });
+      requestAnimationFrame(() => { layout(saved); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId)); });
       // fonts still arriving (KaTeX, a web font): lay out again once they are in, in a frame, not mid-task
       if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(() => requestAnimationFrame(() => layout()));
       let rt; const onResize = () => { clearTimeout(rt); rt = setTimeout(() => layout(), 120); };
@@ -191,7 +207,6 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       ro.observe(content);
 
       // scroll: progress, auto-hide bars, position
-      let lastY = 0;
       rd.addEventListener('scroll', () => {
         if (prefs().mode === 'pages') return;
         const y = rd.scrollTop;
@@ -221,8 +236,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       // ----- sheets -----
       el.querySelector('[data-contents]').addEventListener('click', () => {
         if (!R.headings.length) return;
-        const s = openSheet({ title: 'Contents', content: `<div class="list">${R.headings.map((h) => `<button class="list__item" type="button" data-id="${esc(h.id)}"><span class="list__body"><span class="list__title">${esc(h.text)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></button>`).join('')}</div>` });
-        s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-id]'); if (!b) return; s.close(); setTimeout(() => jumpTo(b.dataset.id), 60); });
+        let pick = null;
+        const s = openSheet({ title: 'Contents', onClose: () => { if (pick) requestAnimationFrame(() => jumpTo(pick)); }, content: `<div class="list">${R.headings.map((h) => `<button class="list__item" type="button" data-id="${esc(h.id)}"><span class="list__body"><span class="list__title">${esc(h.text)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></button>`).join('')}</div>` });
+        s.body.addEventListener('click', (e) => { const b = e.target.closest('[data-id]'); if (!b) return; pick = b.dataset.id; s.close(); });
       });
       // Book ⇄ Notes: the section heading on screen now decides where the other one opens
       el.querySelector('[data-switch]')?.addEventListener('click', () => {
@@ -343,6 +359,42 @@ async function poetCard(el, { lib, chRoute }) {
   const face = a.portrait ? `<img src="${esc(a.portrait.file)}" alt="${esc(a.name)}" loading="lazy" decoding="async">` : `<span class="ce-ft__mono" aria-hidden="true">${esc(mono)}</span>`;
   box.innerHTML = `<a class="ce-ft__medal" href="#/library/writer/${esc(a.id)}" style="--c:#${esc(a.colour || '8A6D3B')}">${face}</a><div class="ce-ft__who"${hi ? ' lang="hi"' : ''}><p class="ce-ft__label">${hi ? 'रचनाकार' : 'The writer'}</p><p class="ce-ft__name"><a href="#/library/writer/${esc(a.id)}">${esc(name)}</a> <span class="tnum">${esc(years)}</span></p><p class="ce-ft__line">${esc((a.line || '').replace(/\*([^*]+)\*/g, '$1'))}</p>${a.portrait ? `<p class="ce-ft__credit">Portrait: ${credit(a.portrait)}</p>` : ''}</div>`;
   box.hidden = false;
+}
+
+// Chapter openers (Niyaz, 19 Dec 2026): in a full text of three or more parts, every part starts on a fresh page.
+// A book may draw its own opener for each chapter (content/…/openers.json → { openers: [{ after, svg, line }] },
+// our own SVG where the title's type carries the chapter's idea); any other part gets a plain numbered opener.
+// The heading stays inside the opener, so Contents, Listen and In one breath still find it.
+const ROMAN = /^(?:(chapter|part|book|act|canto|scene)\s+)?([ivxlcdm]+|\d+|[०-९]+)(?=$|[\s.:])[.:]?\s*(.*)$/i;
+async function chapterOpeners(root, spec, artBase) {
+  const heads = [...root.querySelectorAll(':scope > h2')];
+  if (heads.length < 3) return;
+  const norm = (x) => String(x || '').replace(/\s+/g, ' ').trim().toLowerCase();
+  const list = spec?.openers || [];
+  const ok = (f) => /^openers\/[\w.-]+\.svg$/.test(f || '');
+  const P = list.some((o) => ok(o.svg)) ? (await import('../../vendor/purify.es.mjs')).default : null;
+  const arts = await Promise.all(heads.map((h) => { const o = list.find((x) => norm(x.after) === norm(h.textContent)); return o && ok(o.svg) && P ? fetch(`${artBase}/${o.svg}`).then((r) => (r.ok ? r.text() : '')).catch(() => '').then((t) => ({ o, svg: t ? P.sanitize(t, { USE_PROFILES: { svg: true }, ADD_ATTR: ['href', 'startOffset', 'textLength', 'lengthAdjust'] }) : '' })) : { o }; }));
+  heads.forEach((h, i) => {
+    const { o, svg } = arts[i];
+    const prev = h.previousElementSibling; if (prev?.classList.contains('ce-orn-rule--h')) prev.remove();
+    const sec = document.createElement('section');
+    sec.className = `ch-open${svg ? ' ch-open--art' : ''}${i === 0 ? ' ch-open--first' : ''}`;
+    h.before(sec);
+    if (svg) {
+      sec.insertAdjacentHTML('beforeend', `<div class="ch-open__art">${svg}</div>`);
+      sec.querySelector('svg')?.setAttribute('aria-hidden', 'true');
+      h.classList.add('sr-only'); sec.append(h);
+    } else {
+      const m = h.textContent.trim().match(ROMAN);
+      const kick = m?.[1] || '', num = m?.[2] || '', title = m?.[3] || '';
+      // the number large, its word ("Part", "Chapter") small above it, the title under it; the real heading stays for screen readers
+      const show = m ? title : h.textContent.trim();
+      sec.insertAdjacentHTML('beforeend', `${kick && num ? `<p class="ch-open__k" aria-hidden="true">${esc(kick)}</p>` : ''}${num ? `<p class="ch-open__num" aria-hidden="true">${esc(num)}</p>` : ''}${show ? `<p class="ch-open__title" aria-hidden="true">${esc(show)}</p>` : ''}`);
+      h.classList.add('sr-only'); sec.append(h);
+    }
+    if (o?.line) sec.insertAdjacentHTML('beforeend', `<p class="ch-open__line">${esc(o.line)}</p>`);
+    sec.insertAdjacentHTML('beforeend', fleuron('ce-orn-rule ch-open__orn'));
+  });
 }
 
 // Drop caps: the first paragraph of the text and of every section. Latin script gets a three-line initial;
