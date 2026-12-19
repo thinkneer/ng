@@ -62,19 +62,25 @@ export function initPWA() {
   window.addEventListener('load', async () => {
     try {
       const reg = await navigator.serviceWorker.register('sw.js', { scope: './' });
-      const offerUpdate = (worker) => {
-        toast('New version available', {
-          action: 'Refresh', sticky: true,
-          onAction: () => { worker.postMessage({ type: 'SKIP_WAITING' }); },
-        });
+      // Updates apply themselves (19 Dec 2026: members never saw new versions because the toast was missed,
+      // or its Refresh went to a worker that a newer deploy had already replaced).
+      // A new version takes over: right away when the app was just opened, when the app goes to the background,
+      // or when the member taps Refresh. Always the worker waiting *now*, never an older one.
+      const openedAt = Date.now();
+      let hideToast = null;
+      const apply = () => { reg.waiting?.postMessage({ type: 'SKIP_WAITING' }); };
+      const offerUpdate = () => {
+        if (!reg.waiting || !navigator.serviceWorker.controller) return;
+        if (document.visibilityState === 'hidden' || Date.now() - openedAt < 20000) { apply(); return; }
+        if (hideToast) return;
+        hideToast = toast('New version available', { action: 'Refresh', sticky: true, onAction: apply });
       };
-      if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg.waiting);
+      offerUpdate();
       reg.addEventListener('updatefound', () => {
         const nw = reg.installing;
-        nw?.addEventListener('statechange', () => {
-          if (nw.state === 'installed' && navigator.serviceWorker.controller) offerUpdate(nw);
-        });
+        nw?.addEventListener('statechange', () => { if (nw.state === 'installed') offerUpdate(); });
       });
+      reg.update().catch(() => {});
       // Only reload when an *update* takes control, never on the first install (clients.claim fires controllerchange too).
       let hadController = !!navigator.serviceWorker.controller;
       let refreshing = false;
@@ -83,7 +89,10 @@ export function initPWA() {
         if (refreshing) return; refreshing = true; location.reload();
       });
       // Check for updates when the app comes back to the foreground.
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') reg.update().catch(() => {});
+        else if (reg.waiting && navigator.serviceWorker.controller) apply();
+      });
     } catch (e) {
       console.warn('SW registration failed', e);
     }
