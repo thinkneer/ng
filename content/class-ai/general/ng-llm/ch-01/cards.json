@@ -1,0 +1,86 @@
+[
+ {
+  "id": "tokenizer-round-trip",
+  "kind": "figure",
+  "title": "A tokenizer's round trip",
+  "svg": "ref: notes#tokenizer-round-trip",
+  "back": "encode turns text into numbers; decode turns them back. The test: decode(encode(text)) must equal text exactly.",
+  "stars": 3
+ },
+ {
+  "id": "char-vocab",
+  "kind": "formula",
+  "title": "Character vocabulary",
+  "tex": "\\texttt{sorted(set(text))}",
+  "legend": [
+   "set = each character once",
+   "sorted = in code order"
+  ],
+  "back": "Every distinct character once, in order. For \"light bends\" that is 11, and the space comes first.",
+  "stars": 3
+ },
+ {
+  "id": "stoi-itos",
+  "kind": "compare",
+  "title": "stoi vs itos",
+  "tex": "\\begin{gathered}\\text{stoi: char}\\to\\text{number}\\\\ \\text{itos: number}\\to\\text{char}\\end{gathered}",
+  "back": "encode uses stoi; decode uses itos. One table is the other turned round.",
+  "stars": 3
+ },
+ {
+  "id": "round-trip-test",
+  "kind": "formula",
+  "title": "The tokenizer test",
+  "tex": "\\begin{gathered}\\texttt{decode(encode(t))}\\\\ \\texttt{== t}\\end{gathered}",
+  "back": "A tokenizer must lose nothing: the model works in numbers, and we read its answers only after decoding.",
+  "stars": 3
+ },
+ {
+  "id": "assert-test",
+  "kind": "process",
+  "title": "Add one tested step",
+  "tex": "\\begin{gathered}\\text{write}\\\\ \\downarrow\\\\ \\text{assert}\\\\ \\downarrow\\\\ \\text{break it once}\\\\ \\downarrow\\\\ \\text{commit}\\end{gathered}",
+  "back": "Write the smallest piece, state the expected answer with assert, see it fail once, then save the passing version.",
+  "stars": 3
+ },
+ {
+  "id": "read-errors",
+  "kind": "process",
+  "title": "Reading an error",
+  "tex": "\\begin{gathered}\\text{last line}\\\\ \\downarrow\\\\ \\text{line number}\\\\ \\downarrow\\\\ \\text{fix one thing}\\end{gathered}",
+  "back": "SyntaxError: nothing ran. AssertionError: a test failed. KeyError in encode: a character is not in the vocabulary.",
+  "stars": 2
+ },
+ {
+  "id": "venv",
+  "kind": "compare",
+  "title": "Environment on or off",
+  "tex": "\\begin{gathered}\\texttt{(.venv)}\\text{ shown: on}\\\\ \\text{missing: off}\\end{gathered}",
+  "back": "Off means pip installs into a different Python. Switch it on in every new terminal before installing or running.",
+  "stars": 2
+ },
+ {
+  "id": "win-vs-mac",
+  "kind": "compare",
+  "title": "Windows vs Mac commands",
+  "tex": "\\begin{gathered}\\texttt{python}\\;/\\;\\texttt{python3}\\\\ \\texttt{Activate.ps1}\\;/\\;\\texttt{source}\\end{gathered}",
+  "back": "Windows: python and .venv\\Scripts\\Activate.ps1. Mac: python3 and source .venv/bin/activate.",
+  "stars": 2
+ },
+ {
+  "id": "write-test-keep",
+  "kind": "mnemonic",
+  "title": "The rule of the road",
+  "tex": "\\text{write one, test one, keep one}",
+  "back": "Every piece of ng is written small, tested until it passes, and committed before the next step leans on it.",
+  "stars": 3
+ },
+ {
+  "id": "char-vs-word",
+  "kind": "compare",
+  "title": "Character vs word tokens",
+  "tex": "\\begin{gathered}\\text{chars: tiny vocab, long}\\\\ \\text{words: big vocab, short}\\end{gathered}",
+  "back": "Characters never meet an unknown word but make long sequences. Real models use pieces of words, in between.",
+  "stars": 2
+ }
+]

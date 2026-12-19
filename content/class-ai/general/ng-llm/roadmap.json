@@ -1,0 +1,65 @@
+{
+  "title": "ng: the road to your own AI worker",
+  "intro": "One small, tested step at a time, and only when you ask for the next one. The road runs in three dimensions, each built only from the one below it: 1D (a line of things), 2D (tables built from lines), 3D (stacks of tables). It ends at ng-LLM, which turns any PDF into notes at four levels, and a small model you can train cheaply.",
+  "how": [
+    "Do every lecture on your own laptop. Type the code yourself; never paste it.",
+    "Write one, test one, keep one: each piece gets an assert test and a git commit before the next.",
+    "Predict on paper what a program will print before you run it, then compare.",
+    "When a lecture uses a new idea (some maths, a new kind of model), ask for its short chapter.",
+    "Ask for the next lecture only when the gate of this one holds."
+  ],
+  "stages": [
+    {
+      "id": "one-d",
+      "title": "1D · The bedrock: a line of things",
+      "goal": "You can turn text into a line of numbers and back, count what follows what, and nudge one number to make a model better: the whole idea of learning, in one dimension.",
+      "chapters": [
+        "ch-01"
+      ],
+      "learn": [
+        "Python, tests and git as everyday tools",
+        "A vector is a list of numbers; text becomes a line of tokens",
+        "Counting which token follows which: a bigram model",
+        "One weight and one nudge: gradient descent on a single dial"
+      ],
+      "solve": [
+        "A tested character tokenizer for any text file",
+        "A model that guesses the next letter by counting, and writes its first gibberish",
+        "A single dial tuned by gradient descent, with the loss falling on screen"
+      ],
+      "checkpoint": "On paper, draw a tokenizer's round trip and a bigram count table for a five-letter word. Then rebuild both from a blank file and run their tests."
+    },
+    {
+      "id": "two-d",
+      "title": "2D · Tables built from lines",
+      "goal": "You can stack vectors into matrices, give every token an embedding row, build a neural layer as a matrix times a vector, and see attention as a table of who looks at whom.",
+      "learn": [
+        "Many vectors stacked make a matrix",
+        "Embeddings: one learnt row per token",
+        "A neural layer: matrix times vector, then a squash",
+        "Attention: a table of how much each token looks at each other token"
+      ],
+      "solve": [
+        "A tiny one-block GPT that writes short physics-like sentences",
+        "A training loop you wrote yourself, with a loss curve you can explain"
+      ],
+      "checkpoint": "On paper, compute one attention table for a three-token sentence by hand. Then match it with your code to four decimal places."
+    },
+    {
+      "id": "three-d",
+      "title": "3D · Stacks of tables",
+      "goal": "You can work with tensors (batches × tokens × features), stack heads and layers, train and fine-tune cheaply, and measure quality honestly on a fixed test.",
+      "learn": [
+        "Tensors: batches of sequences of vectors",
+        "Many heads and many layers",
+        "Fine-tuning a small open model cheaply (LoRA)",
+        "Measuring quality and cost on a fixed test"
+      ],
+      "solve": [
+        "ng-LLM: a PDF section in, notes at four levels out (Class 10, Class 12, bachelor's, master's)",
+        "A small model trained your way that beats a baseline per dollar on one narrow task"
+      ],
+      "checkpoint": "Run ng-LLM on a section it has never seen, check every number in its notes by hand, and report its cost and quality against your baseline."
+    }
+  ]
+}

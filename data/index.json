@@ -22767,6 +22767,83 @@
                 "chapters": 53
               },
               "exam_mode": "built"
+            },
+            {
+              "id": "ng-llm",
+              "name": "ng: Build Your Own AI Worker",
+              "short": "ng",
+              "status": "live",
+              "path": "content/class-ai/general/ng-llm",
+              "units": [
+                {
+                  "id": "L",
+                  "name": "Lectures: building ng-LLM",
+                  "colour": "0F7B6C",
+                  "marks": 80,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Lecture 1 · Set Up Your Laptop and Write Your First Tested Line",
+                      "unit": "L",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Lectures · building ng-LLM",
+                      "summary": "Where ng is going, one small step at a time · Python, VS Code and git on Windows or Mac · a project folder with its own environment · your first line of code and your first test · a character tokenizer with a round-trip test · your first git commit",
+                      "questions": 18,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 3,
+                        "sa3": 3,
+                        "la5": 4,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "steps": 1,
+                        "mnemonic": 2,
+                        "explain": 5,
+                        "fill": 1,
+                        "numerical": 1,
+                        "figure": 1,
+                        "derive": 1
+                      },
+                      "words": 2851,
+                      "read_minutes": 11,
+                      "cards": 10,
+                      "mnemonics": 3
+                    }
+                  ]
+                }
+              ],
+              "colour": "0F7B6C",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-28",
+              "not_in_syllabus": [
+                "Text, figures and exercises from other books: the program turns a PDF you are allowed to use into your own study pages, kept on your laptop and never published",
+                "Training a large model from scratch: that costs millions; we build a pipeline around a ready model and later teach a small open model our way"
+              ],
+              "links": {},
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 1
+              },
+              "exam_mode": "built"
             }
           ]
         }
@@ -25280,6 +25357,7 @@
     "9/maths": "data/patterns/class-9/maths.json",
     "9/science": "data/patterns/class-9/science.json",
     "9/social-science": "data/patterns/class-9/social-science.json",
+    "ai/ng-llm": "data/patterns/class-ai/ng-llm.json",
     "ai/pursuit-ai": "data/patterns/class-ai/pursuit-ai.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
