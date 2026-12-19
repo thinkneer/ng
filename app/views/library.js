@@ -62,10 +62,12 @@ function coverPic(w, lib) {
 }
 
 function bookCover(w, lib, { big = false } = {}) {
-  const r = rights(w, lib), pic = coverPic(w, lib);
+  // Our own ink plate drawn in gold lines on the cloth, inside the frame (Niyaz, 19 Dec 2026), comes before any picture.
+  const ink = w.cover === 'art/cover.svg' ? `content/library/${w.id}/art/cover.svg` : '';
+  const r = rights(w, lib), pic = ink ? '' : coverPic(w, lib);
   const badge = hasText(w) ? `<span class="lb-badge lb-badge--text">${w.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-badge">${w.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : '<span class="lb-badge lb-badge--c" title="In copyright">©</span>';
-  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}" style="--c:#${colourOf(w, lib)}">
-    ${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
+  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}${ink ? ' lb-cover--ink' : ''}" style="--c:#${colourOf(w, lib)}">
+    ${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}${ink ? `<img class="lb-cover__ink" src="${esc(ink)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
     <span class="lb-cover__title">${esc(w.title)}</span>
     <span class="lb-cover__rule" aria-hidden="true"></span>
     <span class="lb-cover__by">${esc(authorName(w, lib))}</span></span>${badge}</span>`;
