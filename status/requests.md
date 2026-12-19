@@ -33,3 +33,4 @@ Rule: CLAUDE.md §6a.
 ## Log
 - 19 Dec 2026: built (PR in thread "Build read-and-request chapter system"). Suggestions seeded for Alice and HVAC History.
 - 19 Dec 2026: Read in order for every member (app/locks.js; CLAUDE.md §6a): AI, Feynman, HVAC and Alice open a chapter at a time, 2 new chapters per 4 hours; NCERT never locks (Niyaz).
+- 19 Dec 2026 (request run): suggestions for उसने कहा था (Guleri: सुखमय जीवन, बुद्धू का काँटा; Premchand: पूस की रात, कफ़न; Prasad: आकाशदीप), request 98aa705f.
