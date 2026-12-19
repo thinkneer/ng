@@ -471,6 +471,14 @@
 .ch-next__t { font-size: 1.08em; font-weight: 600; line-height: 1.3; }
 .ch-next__back { display: inline-flex; align-items: center; gap: 0.3em; border: 0; background: none; color: var(--ink-2); font-family: var(--font-sans); font-size: 0.8rem; padding: var(--s-2); cursor: pointer; }
 .ch-next__back svg { width: 1em; height: 1em; }
+.rd[data-mode="pages"] .ch-next { margin: 1.5em 0 0.5em; }
+.ch-prev { display: inline-flex; align-items: center; gap: 0.3em; border: 0; background: none; color: var(--ink-3); font-family: var(--font-sans); font-size: 0.78rem; padding: var(--s-2) 0; cursor: pointer; }
+.ch-prev svg { width: 1em; height: 1em; }
+.ch-open > .ch-prev { position: absolute; top: 0; left: 0; z-index: 1; }
+@media print { .ch-prev { display: none !important; } }
+.rd[data-mode="pages"] .ch-next.is-tight { margin: 0.6em 0 0; gap: var(--s-1); }
+.ch-next.is-tight .ch-next__go { padding: var(--s-2) var(--s-4); }
+.ch-next.is-tight .ch-next__back { padding: 0 var(--s-2); }
 .ch-part > .ch-open { margin-top: 0.5em; }
 .ch-part > .ch-open::before { display: none; }
 @media print { .ch-part > .ch-open::before { display: none; } }
