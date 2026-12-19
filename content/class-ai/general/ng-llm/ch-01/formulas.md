@@ -19,9 +19,9 @@
 ## Everyday commands
 
 :::formula Switch the environment on
-Windows: `.venv\Scripts\Activate.ps1`
+`.venv\Scripts\Activate.ps1` (PowerShell, Windows)
 
-Mac: `source .venv/bin/activate`
+Scripts blocked? Once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
 :::
 
 :::formula Save a version

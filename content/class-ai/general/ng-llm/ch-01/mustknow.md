@@ -14,7 +14,8 @@ No board sets this book. These are the problem types the lecture teaches; stars 
 ## Must-know lines and definitions
 
 - **Python on Windows:** tick Add python.exe to PATH in the installer's first screen.
-- **Python command on a Mac:** type python3 where Windows uses python.
+- **Windows terminal in VS Code:** PowerShell; its line starts with PS C:\Users\….
+- **Python opens the Microsoft Store:** Python is not on PATH; rerun the installer.
 - **The terminal in VS Code:** the panel opened with Terminal → New Terminal, where commands run.
 - **Virtual environment:** a private box of libraries for one project, made with python -m venv .venv.
 - **Environment switched on:** the terminal line starts with (.venv).
@@ -47,8 +48,8 @@ No board sets this book. These are the problem types the lecture teaches; stars 
 
 :::skeleton Set up a new project folder
 1. `mkdir` the folder, then `cd` into it.
-2. `python -m venv .venv` (Mac: `python3`).
-3. Switch it on: `.venv\Scripts\Activate.ps1` (Windows) or `source .venv/bin/activate` (Mac).
+2. `python -m venv .venv` in PowerShell.
+3. Switch it on: `.venv\Scripts\Activate.ps1`.
 4. Check the line starts with `(.venv)`.
 :::
 

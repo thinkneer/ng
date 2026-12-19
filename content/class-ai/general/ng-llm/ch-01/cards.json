@@ -62,9 +62,9 @@
  {
   "id": "win-vs-mac",
   "kind": "compare",
-  "title": "Windows vs Mac commands",
-  "tex": "\\begin{gathered}\\texttt{python}\\;/\\;\\texttt{python3}\\\\ \\texttt{Activate.ps1}\\;/\\;\\texttt{source}\\end{gathered}",
-  "back": "Windows: python and .venv\\Scripts\\Activate.ps1. Mac: python3 and source .venv/bin/activate.",
+  "title": "Windows: switch the box on",
+  "tex": "\\begin{gathered}\\texttt{.venv\\textbackslash Scripts}\\\\ \\texttt{\\textbackslash Activate.ps1}\\end{gathered}",
+  "back": "Run it in PowerShell each session. The line then starts with (.venv).",
   "stars": 2
  },
  {
