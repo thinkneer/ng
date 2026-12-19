@@ -66,7 +66,7 @@ function bookCover(w, lib, { big = false } = {}) {
 function platePic(w) {
   const ft = w.full_text, i = ft?.plate && (ft.images || []).find((x) => x.file === ft.plate);
   if (!i || !/^art\/[\w.-]+$/.test(i.file)) return '';
-  return `<a class="lb-plate" href="#/library/read/${esc(w.id)}"><img src="content/library/${esc(w.id)}/${esc(i.file)}" alt="${esc(i.title)}"${i.width ? ` width="${i.width}" height="${i.height}"` : ''} loading="lazy" decoding="async"><span>${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. Public domain, via Wikimedia Commons.</span></a>`;
+  return `<a class="lb-plate" href="#/library/read/${esc(w.id)}"><img src="content/library/${esc(w.id)}/${esc(i.file)}" alt="${esc(i.title)}"${i.width ? ` width="${i.width}" height="${i.height}"` : ''} loading="lazy" decoding="async"><span>${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. Public domain, via ${/gutenberg\.org/.test(i.source_url || '') ? 'Project Gutenberg' : 'Wikimedia Commons'}.</span></a>`;
 }
 
 function avatar(a, size = '') {
@@ -204,7 +204,7 @@ async function readPage(lib, id) {
   const { reader } = await import('./reader.js');
   const breaths = w.companion?.breaths ? () => fetch(`${base}/breaths.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
   const load = w.stream ? () => import('../stream.js').then((S) => S.streamBook(w.stream)) : () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); });
-  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, breathWords: T[w.lang], load, stream: w.stream || null, lang: w.lang } });
+  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], load, stream: w.stream || null, lang: w.lang } });
 }
 
 /** The book's card deck (content/library/<id>/cards.json, same schema as a chapter's cards). */

@@ -164,6 +164,14 @@ const libraryChecks = [];
             });
           }
         }
+        // Listen (19 Dec 2026): each track sits under a ## heading of the full text
+        if (w.audio) {
+          if (!existsSync(ft)) err(path, `work ${w.id}: "audio" needs content/library/${w.id}/fulltext.md`);
+          else {
+            const heads = new Set([...readFileSync(ft, 'utf8').matchAll(/^## (.+)$/gm)].map((m) => m[1].replace(/\s+/g, ' ').trim().toLowerCase()));
+            w.audio.tracks.forEach((t, i) => { if (!heads.has(t.after.replace(/\s+/g, ' ').trim().toLowerCase())) err(path, `work ${w.id}: audio.tracks[${i}]: no heading "## ${t.after}" in fulltext.md`); });
+          }
+        }
         if (w.lines) {
           const free = libraryRights(w, authors).free, lim = QUOTE_LIMITS[free ? 'free' : 'protected'];
           const what = free ? 'a free work' : 'a work in copyright';

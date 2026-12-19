@@ -114,6 +114,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           // pictures in fulltext.md are written art/<file>; they live in the chapter folder
           if (text) { const ab = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/art/`; n.querySelectorAll('img').forEach((img) => { if (!(img.getAttribute('src') || '').startsWith(ab)) img.remove(); }); }
           if (lib?.breaths) await addBreaths(n, await lib.breaths(), lib.breathWords || {}, rd);
+          if (lib?.audio) (await import('../listen.js')).addListen(n, lib.audio, { key: lib.key, title: lib.title, rd });
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
@@ -291,7 +292,9 @@ const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u09
    or a monogram), "About this poem" in our own words, then the text with drop caps, stanza ornaments and a tailpiece. */
 const HI = (s) => /[ऀ-ॿ]/.test(s || '');
 const FORMS = { poem: ['poem', 'कविता'], story: ['story', 'कहानी'], essays: ['essays', 'संस्मरण'], book: ['book', 'पुस्तक'], play: ['play', 'नाटक'] };
-const credit = (i) => i ? `${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. ${i.licence === 'public-domain' ? 'Public domain' : i.licence === 'cc0' ? 'CC0' : esc(i.licence.toUpperCase())}, via Wikimedia Commons.` : '';
+const credit = (i) => i ? `${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. ${i.licence === 'public-domain' ? 'Public domain' : i.licence === 'cc0' ? 'CC0' : esc(i.licence.toUpperCase())}, via ${viaSite(i.source_url)}.` : '';
+// where a picture came from, named from its source page (most come from Wikimedia Commons)
+export const viaSite = (u = '') => /gutenberg\.org/.test(u) ? 'Project Gutenberg' : /standardebooks\.org/.test(u) ? 'Standard Ebooks' : 'Wikimedia Commons';
 const corner = (c) => `<svg class="ce-ft__corner ce-ft__corner--${c}" viewBox="0 0 40 40" aria-hidden="true"><path d="M2 38V14C2 7 7 2 14 2h24M8 38V18c0-6 4-10 10-10h20" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="14" cy="14" r="2.4" fill="currentColor"/></svg>`;
 export const fleuron = (cls = 'ce-orn-rule') => `<div class="${cls}" aria-hidden="true"><svg viewBox="0 0 120 16"><path d="M0 8h44M76 8h44" stroke="currentColor" stroke-width="0.8"/><path d="M60 2c4 3 8 4 12 6-4 2-8 3-12 6-4-3-8-4-12-6 4-2 8-3 12-6z" fill="currentColor"/><circle cx="40" cy="8" r="1.6" fill="currentColor"/><circle cx="80" cy="8" r="1.6" fill="currentColor"/></svg></div>`;
 
