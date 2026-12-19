@@ -167,3 +167,5 @@
 }
 .offline-strip svg { width: 1rem; height: 1rem; }
 @keyframes pop-in { from { opacity: 0; transform: translate(-50%, -8px) scale(0.96); } to { opacity: 1; transform: translateX(-50%) scale(1); } }
+/* Not over the full-screen reader: saved pages work there anyway (Niyaz, 19 Dec 2026) */
+html.rd-full .offline-strip { display: none; }
