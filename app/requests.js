@@ -115,7 +115,7 @@ export async function chapterEnd(root, { cls, stream, sub, ch }) {
       const asked = chapterRow(st.rows, cls, sub, next);
       host.innerHTML = `<section class="req card" aria-label="Request the next chapter">
         <p class="req__k">${icon('lock', { size: 14 })} Only you see this · read and request</p>
-        <h2 class="t-headline">Next: Ch ${esc(String(next.number))} · ${esc(next.title)}</h2>
+        <p class="t-headline" role="heading" aria-level="2">Next: Ch ${esc(String(next.number))} · ${esc(next.title)}</p>
         ${asked
           ? `<p class="t-footnote t-2 mt-1">Requested ${fmt(asked.created_at)}${asked.note ? ` · “${esc(asked.note)}”` : ''}. ${RUN}</p>
              <div class="row mt-3" style="gap:var(--s-2)"><a class="btn btn--plain btn--sm" href="#/requests">All requests</a><button class="btn btn--plain btn--sm" type="button" data-req="cancel" data-id="${esc(asked.id)}">Cancel request</button></div>`
@@ -146,7 +146,7 @@ async function finishedBox(host, st, { key, name, cls = null, stream = null, sub
   const sugAsked = openFor(st.rows, (r) => r.kind === 'suggest' && r.ref === key);
   host.innerHTML = `<section class="req card" aria-label="What to read next">
     <p class="req__k">${icon('lock', { size: 14 })} Only you see this · read and request</p>
-    <h2 class="t-headline">You have reached the end of ${esc(name)}</h2>
+    <p class="t-headline" role="heading" aria-level="2">You have reached the end of ${esc(name)}</p>
     ${fresh.length ? `<p class="t-footnote t-2 mt-1">Books and articles like it. Request one and the next run starts it; discard the rest.</p>
       <ul class="req__list">${fresh.map((s) => `<li class="req__item"><span class="req__t"><b>${esc(s.title)}</b><span class="t-2">${esc([s.by, s.year, s.kind].filter(Boolean).join(' · '))}</span></span>
         <span class="req__acts"><button class="btn btn--unit btn--sm" type="button" data-req="take" data-id="${esc(s.id)}">Request</button><button class="btn btn--plain btn--sm" type="button" data-req="drop" data-id="${esc(s.id)}" aria-label="Discard ${esc(s.title)}">Discard</button></span></li>`).join('')}</ul>`

@@ -39,7 +39,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   }
   const all = lib || book ? [] : data.allChapters(sub);
   const i = all.findIndex((c) => c.id === ch.id);
-  const prev = all[i - 1], next = all[i + 1];
+  const prev = all[i - 1];
+  let next = all[i + 1];
+  if (next && cls) { const { locked } = await import('../locks.js'); if (locked(cls, sub, next)) next = null; }
   const base = lib ? lib.back : book ? book.back : routeFor(cls.id, stream.id, sub.id, ch.id);
   const K = lib ? `library/${lib.key}` : book ? book.key : `${sub.id}/${ch.id}`;
   const posKey = `reader.pos.${K}${text ? '/text' : book ? '/book' : ''}`;
@@ -65,7 +67,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
           ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
-          ${store.get('session', null)?.role === 'admin' && !book && (lib || !text) ? raw('<div class="req-end" id="rd-req"></div>') : ''}
+          ${!book && (lib || !text) ? raw('<div class="req-end" id="rd-req"></div>') : ''}
           <nav class="rd__nav" aria-label="Chapters"${text || book ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
             ${next ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, next.id, 'read')}"><span class="truncate">Ch ${next.number} · ${esc(next.title)}</span>${icon('chevronRight')}</a>`) : ''}
@@ -84,7 +86,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
     async mount(el) {
       // Read and request (admin only): an upgrade, and the next chapter or a book like this one (app/requests.js)
       const rq = el.querySelector('#rd-req');
-      if (rq) import('../requests.js').then((m) => (lib ? m.libraryEnd(rq, { key: lib.key, title: lib.title }) : m.chapterEnd(rq, { cls, stream, sub, ch }))).catch(() => {});
+      if (rq && store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => (lib ? m.libraryEnd(rq, { key: lib.key, title: lib.title }) : m.chapterEnd(rq, { cls, stream, sub, ch }))).catch(() => {});
+      else if (rq && !lib) import('../locks.js').then((m) => m.memberEnd(rq, { cls, stream, sub, ch }, { reader: true })).catch(() => {});
       const rd = el.querySelector('#rd'), stage = el.querySelector('#rd-stage'), book = el.querySelector('#rd-book'), content = el.querySelector('#rd-content');
       const left = el.querySelector('#rd-left'), right = el.querySelector('#rd-right'), bar = el.querySelector('#rd-bar');
       const R = { pages: 1, page: 0, W: 0, minutes: 1, headings: [] };
@@ -115,6 +118,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (text) { const ab = `${lib ? lib.artBase : `${sub.path}/${ch.id}`}/art/`; n.querySelectorAll('img').forEach((img) => { if (!(img.getAttribute('src') || '').startsWith(ab)) img.remove(); }); }
           if (lib?.breaths) await addBreaths(n, await lib.breaths(), lib.breathWords || {}, rd);
           if (lib?.audio) (await import('../listen.js')).addListen(n, lib.audio, { key: lib.key, title: lib.title, rd });
+          if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);

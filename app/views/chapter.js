@@ -2,6 +2,7 @@ import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openShee
 import { data, routeFor, unitTag, className, depthFirst, LEVELS, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
+import { locked, lockedPage, memberEnd } from '../locks.js';
 
 // Three tabs only: Read (full notes), Must know (recall lines), Practice (questions). Highlights + My notes live in a sheet.
 const TABS = [{ id: 'notes', label: 'Read' }, { id: 'mustknow', label: 'Must know' }, { id: 'practice', label: 'Practice' }];
@@ -25,6 +26,8 @@ export async function chapter(route) {
   if (route.chapterId === 'exam-eve') { const { examEve } = await import('./exameve.js'); return examEve({ cls, stream, sub }); }
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
+  // Books after Class 12 are read in order (app/locks.js): a chapter not opened yet shows where to go instead.
+  if (locked(cls, sub, ch)) return { title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, html: lockedPage({ cls, stream, sub, ch }) };
   if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, jump: route.extra }); }
   if (route.tab === 'book' || route.tab === 'mixed') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra, view: route.tab }); }
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
@@ -40,7 +43,7 @@ export async function chapter(route) {
   const key = `${sub.id}/${ch.id}`;
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
   // Previous / next follow the book's order and skip chapters that are not written yet.
-  const all = data.bookOrder(sub).filter((c) => c.id === ch.id || data.chapterReady(c));
+  const all = data.bookOrder(sub).filter((c) => c.id === ch.id || (data.chapterReady(c) && !locked(cls, sub, c)));
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
   const ctx = { sub, ch, unit, key, cls, stream, base, deep };
@@ -76,11 +79,12 @@ export async function chapter(route) {
   };
 }
 
-/** Read and request (admin only, app/requests.js): an upgrade for this chapter and, after the last written one, the next. */
+/** End of the Read tab. Admin: read and request (app/requests.js), an upgrade and, after the last written chapter, the next.
+ *  Members, in books read in order (app/locks.js): open the next chapter. */
 function requestEnd(ctx, panel) {
-  if (store.get('session', null)?.role !== 'admin') return;
   const host = document.createElement('div'); host.className = 'req-end'; panel.appendChild(host);
-  import('../requests.js').then((m) => m.chapterEnd(host, ctx)).catch(() => {});
+  if (store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => m.chapterEnd(host, ctx)).catch(() => {});
+  else memberEnd(host, ctx); // books read in order: open the next chapter here
 }
 
 async function renderTab(tab, ctx) {

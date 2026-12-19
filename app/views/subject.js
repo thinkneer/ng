@@ -2,6 +2,7 @@ import { html, raw, icon, largeTitle, esc, fmtDate, parseDate, daysBetween, toda
 import { data, routeFor, unitTag, streamless, afterTwelve, depthFirst, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { subjectAllowed } from '../access.js';
+import { locked } from '../locks.js';
 
 export async function subject(route) {
   const { cls, stream, subject: sub } = await data.resolve(route.classId, route.streamId, route.subjectId);
@@ -33,10 +34,11 @@ export async function subject(route) {
       ? `<a class="list__leading deck-badge" href="${routeFor(cls.id, stream.id, sub.id, c.id, 'cards')}" style="--unit:#${u.colour}" title="Open the cards" aria-label="Chapter ${esc(String(c.number))} cards">${c.number}${icon('cards', { size: 11, class: 'deck-badge__ic' })}</a>`
       : `<span class="list__leading" style="--unit:#${u.colour}">${c.number}</span>`;
     const hint = withUnit ? `${esc(unitTag(u))}${esc(u.name)}` : (!deep && shortHint(c.marks_hint, u) ? esc(shortHint(c.marks_hint, u)) : '');
-    return `<div class="list__item has-leading pressable row-link">
+    const shut = locked(cls, sub, c); // books read in order: opens in its turn
+    return `<div class="list__item has-leading pressable row-link${shut ? ' is-locked' : ''}">
       ${badge}
       <a class="list__body row-link__main" href="${routeFor(cls.id, stream.id, sub.id, c.id)}"><span class="list__title">${esc(c.title)}</span><span class="list__sub">${avail.join(' · ')}${hint ? ' · ' + hint : ''}</span></a>
-      <span class="list__trailing">${tr.R1 ? `<span class="badge badge--live" title="Revised once">R1</span>` : ''}${conf}${icon('chevronRight', { class: 'chev' })}</span></div>`;
+      <span class="list__trailing">${tr.R1 ? `<span class="badge badge--live" title="Revised once">R1</span>` : ''}${conf}${shut ? `<span class="t-3" title="Opens in its turn" aria-label="Locked">${icon('lock', { size: 16 })}</span>` : icon('chevronRight', { class: 'chev' })}</span></div>`;
   };
   // Chapters not written yet fold into one quiet line, so the ready ones are what the page shows.
   const comingLine = (list) => (list.length ? `<p class="coming-line t-footnote t-2" data-ids="${list.map((c) => esc(c.id)).join(',')}"><span class="badge badge--soon">Coming</span> ${list.map((c) => `Ch ${esc(String(c.number))} · ${esc(c.title)}`).join(' &nbsp;·&nbsp; ')}</p>` : '');

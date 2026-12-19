@@ -749,3 +749,6 @@ textarea.req__note { resize: vertical; min-height: 4.5rem; }
 .req-row__note { display: block; margin-top: var(--s-1); font-size: var(--fs-footnote, .85rem); }
 .req-row .list__title { color: inherit; text-decoration: none; }
 @media print { .req-end, .req, [data-req-book], [data-req-start] { display: none !important; } }
+/* Read in order (app/locks.js): chapters that open in their turn */
+.list__item.is-locked .list__title, .list__item.is-locked .list__sub { color: var(--text-3); }
+.list__item.is-locked .list__leading { opacity: .55; }
