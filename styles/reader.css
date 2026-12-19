@@ -10,13 +10,13 @@
   /* paper palette (light by default) */
   --paper: #FFFFFF; --ink: #1A1A1E; --ink-2: #5C5C64; --ink-3: #8A8A92; --sep: rgba(0,0,0,0.09); --fill: rgba(0,0,0,0.05); --fill-2: rgba(0,0,0,0.09);
   --glass: rgba(255,255,255,0.86);
-  --serif: ui-serif, "New York", "Iowan Old Style", Charter, "Source Serif 4", Georgia, "Times New Roman", serif;
+  --serif: "Literata", ui-serif, "New York", "Iowan Old Style", Charter, "Source Serif 4", Georgia, "Times New Roman", serif;
   --rd-size: 18px; --rd-font: var(--serif);
   --top-h: calc(var(--topbar-h) + var(--sat)); --foot-h: calc(2.25rem + var(--sab));
   position: fixed; inset: 0; z-index: 50;
   background: var(--paper); color: var(--ink);
   overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
-  font-family: var(--rd-font); font-size: var(--rd-size); line-height: 1.65;
+  font-family: var(--rd-font); font-size: var(--rd-size); line-height: var(--rd-lh, 1.65);
   animation: fade-in var(--t-med) var(--ease-out);
   /* app tokens remapped so shared components follow the paper */
   --bg: var(--paper); --surface: var(--paper); --surface-2: var(--fill); --surface-pressed: var(--fill-2);
@@ -494,3 +494,13 @@
 .rd[data-paper="night"] img { filter: brightness(0.72); }
 .rd[data-paper="night"] .prose { font-weight: 450; -webkit-font-smoothing: antialiased; }
 .rd[data-paper="night"] :is(.box--formula, .box--skeleton, .discovery, .side-note) { background: transparent; }
+
+/* Lithium-style polish (Niyaz, 19 Dec 2026): Literata, justified English with hyphenation, three line spacings,
+   and a quiet "pages left in chapter" line in full screen */
+.rd[data-spacing="compact"] { --rd-lh: 1.5; }
+.rd[data-spacing="airy"] { --rd-lh: 1.85; }
+.rd[data-align="justify"] .prose p { text-align: justify; text-align-last: start; hyphens: auto; -webkit-hyphens: auto; }
+.rd[data-align="justify"] .prose :is(.verse, .ch-open, .ch-next, figure, .box, .ft-breath, blockquote, td, th) p,
+.rd[data-align="justify"] .prose p:is(.ch-open__line, .ch-open__title) { text-align: inherit; }
+.rd .prose { text-rendering: optimizeLegibility; font-kerning: normal; font-variant-ligatures: common-ligatures; }
+.rd.is-immersed.is-full #rd-right { opacity: 0.5; pointer-events: none; position: absolute; right: 0; left: 0; bottom: calc(var(--sab) + 0.35rem); text-align: center; font-weight: 500; font-size: 0.68rem; letter-spacing: 0.04em; color: var(--ink-3); }

@@ -9,3 +9,6 @@
 | @supabase/supabase-js | 2.119.0 | MIT | supabase.mjs (esbuild bundle, ESM; loaded only in db mode) |
 
 Served from the repo so the site works offline and never depends on a CDN. To upgrade: `npm i <pkg>@<version>` in a scratch folder, copy the same files here, update this table and bump `CACHE_VERSION` in `sw.js`.
+
+## fonts/
+Literata (v40, Google Fonts, latin + latin-ext, roman + italic, variable 400–700) and Noto Serif Devanagari (v34, devanagari subset, variable 400–700), woff2 from fonts.gstatic.com, 19 Dec 2026. SIL Open Font License 1.1 (`OFL-*.txt`). Faces in `styles/fonts.css`.

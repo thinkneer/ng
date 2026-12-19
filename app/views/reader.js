@@ -9,7 +9,7 @@ import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
 const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark'], ['night', 'Night']];
-const DEFAULTS = { size: 18, font: 'serif', paper: 'auto', mode: 'scroll' };
+const DEFAULTS = { size: 18, font: 'serif', paper: 'auto', mode: 'scroll', align: 'justify', spacing: 'normal' };
 const prefs = () => ({ ...DEFAULTS, ...store.get('reader', {}) });
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -52,7 +52,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
 
   return {
     title: book ? `${book.title} · book` : text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
-    html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
+    html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" data-align="${p.align}" data-spacing="${p.spacing}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
       <header class="rd__top" id="rd-top">
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
         <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
@@ -144,8 +144,11 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         let done;
         if (prefs().mode === 'pages') { done = R.pages > 1 ? (R.page + 1) / R.pages : 1; left.textContent = `${R.page + 1} of ${R.pages}`; }
         else { done = fraction(); left.textContent = `${Math.round(done * 100)}%`; }
-        const mn = Math.ceil(R.minutes * (1 - done));
-        right.textContent = mn > 0 ? `${mn} min left` : 'Done';
+        const mn = Math.ceil(R.minutes * (1 - done)), pl = R.pages - R.page - 1, hi = rd.querySelector('#rd-content > [lang="hi"]');
+        const where = parts.length ? (hi ? ' इस भाग में' : ' in chapter') : '';
+        right.textContent = prefs().mode === 'pages' && R.pages > 1
+          ? (pl > 0 ? (hi ? `${pl} पृष्ठ बाक़ी${where}` : `${pl} page${pl > 1 ? 's' : ''} left${where}`) : (hi ? 'अंतिम पृष्ठ' : 'Last page'))
+          : mn > 0 ? (hi ? `${mn} मिनट बाक़ी${where}` : `${mn} min left${where}`) : 'Done';
         bar.style.width = (done * 100).toFixed(1) + '%';
       };
       let saveT;
@@ -550,6 +553,8 @@ function openAa({ rd, relayout, breaths = false, dialogue = false }) {
       <p class="list__header" style="padding-left:0">Page</p>
       <div class="rd__papers" data-seg="paper">${PAPERS.map(([v, l]) => `<button class="rd__paper" type="button" data-v="${v}" aria-pressed="${v === p.paper}"><span class="rd__sw rd__sw--${v}">Aa</span>${l}</button>`).join('')}</div>
       <p class="list__header" style="padding-left:0">Layout</p>${seg('mode', [['scroll', 'Scroll'], ['pages', 'Pages']], p.mode)}
+      <p class="list__header" style="padding-left:0">Lines</p>${seg('spacing', [['compact', 'Compact'], ['normal', 'Normal'], ['airy', 'Airy']], p.spacing)}
+      <p class="list__header" style="padding-left:0">Text edge</p>${seg('align', [['justify', 'Justified'], ['left', 'Ragged']], p.align)}
       ${dialogue ? `<p class="list__header" style="padding-left:0">Colour dialogue</p>${seg('dialogue', [['on', 'On'], ['off', 'Off']], p.dialogue === 'off' ? 'off' : 'on')}` : ''}
       ${breaths ? `<p class="list__header" style="padding-left:0">Our In one breath notes</p>${seg('breaths', [['on', 'Show'], ['off', 'Hide']], p.breaths === 'off' ? 'off' : 'on')}` : ''}
       <p class="t-footnote t-3 mt-4">${dialogue ? 'Colour dialogue: the words inside quotation marks in gold. ' : ''}Auto follows the app's light / dark setting. Pages: swipe or tap the edges to turn; ← → on a keyboard.</p>`,
@@ -564,7 +569,7 @@ function openAa({ rd, relayout, breaths = false, dialogue = false }) {
     const name = b.closest('[data-seg]').dataset.seg, v = b.dataset.v;
     save({ [name]: v }); haptic();
     b.closest('[data-seg]').querySelectorAll('[data-v]').forEach((x) => { x.setAttribute(name === 'paper' ? 'aria-pressed' : 'aria-selected', String(x === b)); });
-    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); } else if (name === 'breaths') { rd.dataset.breaths = v; relayout(); } else if (name === 'dialogue') applyDialoguePref(v !== 'off');
+    if (name === 'paper') applyPaper(rd, v); else if (name === 'font') { rd.dataset.font = v; relayout(); } else if (name === 'mode') { rd.dataset.mode = v; relayout(); } else if (name === 'breaths') { rd.dataset.breaths = v; relayout(); } else if (name === 'dialogue') applyDialoguePref(v !== 'off'); else if (name === 'spacing' || name === 'align') { rd.dataset[name] = v; relayout(); }
   });
 }
 
