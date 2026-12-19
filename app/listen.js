@@ -1,6 +1,7 @@
 // Listen (admin request, 19 Dec 2026; pilot Alice's Adventures in Wonderland): a free public-domain recording
 // (LibriVox) streamed straight from its source (archive.org). ng hosts no audio.
-// data/library.json → work.audio = { source, reader, url, licence, tracks: [{ after: "<## heading>", src, minutes }] }.
+// data/library.json → work.audio = { source, reader, url, licence, tracks: [{ after: "<## heading>", src, minutes, title? }] }.
+// title (optional) names a track that is more than its heading, e.g. one recording of a whole poem under Part I.
 // A "Listen" chip goes under each chapter heading; one small player bar (play/pause, back 15 s, speed, close) floats
 // above the reader's footer and remembers the chapter, the place and the speed on this phone.
 import { icon, esc } from './ui.js';
@@ -39,7 +40,7 @@ export function addListen(root, audio, { key, title, rd }) {
     if (!h) return;
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'ft-listen'; b.dataset.i = i;
-    b.innerHTML = `${icon('play')}<span>Listen</span><small>${t.minutes ? `${t.minutes} min · ` : ''}${esc(credit)}</small>`;
+    b.innerHTML = `${icon('play')}<span>Listen${t.title ? ` · ${esc(t.title)}` : ''}</span><small>${t.minutes ? `${t.minutes} min · ` : ''}${esc(credit)}</small>`;
     b.addEventListener('click', () => (cur === i && !el.paused ? el.pause() : play(i)));
     h.insertAdjacentElement('afterend', b);
     chips[i] = b;
@@ -48,7 +49,7 @@ export function addListen(root, audio, { key, title, rd }) {
   const paint = () => {
     const on = !el.paused;
     $('[data-play]').innerHTML = icon(on ? 'pause' : 'play'); $('[data-play]').setAttribute('aria-label', on ? 'Pause' : 'Play');
-    chips.forEach((c, i) => { if (!c) return; const p = i === cur && on; c.classList.toggle('is-on', p); c.querySelector('span').textContent = p ? 'Pause' : i === cur ? 'Resume' : 'Listen'; c.firstElementChild.outerHTML = icon(p ? 'pause' : 'play'); });
+    chips.forEach((c, i) => { if (!c) return; const p = i === cur && on; c.classList.toggle('is-on', p); c.querySelector('span').textContent = (p ? 'Pause' : i === cur ? 'Resume' : 'Listen') + (tracks[i].title ? ` · ${tracks[i].title}` : ''); c.firstElementChild.outerHTML = icon(p ? 'pause' : 'play'); });
   };
   const tick = () => {
     $('[data-meta]').textContent = `${fmt(el.currentTime)} / ${fmt(el.duration || (tracks[cur]?.minutes || 0) * 60)}`;
@@ -65,10 +66,10 @@ export function addListen(root, audio, { key, title, rd }) {
       cur = i; el.src = tracks[i].src; last = 0;
       const at = saved().at[i] || 0;
       if (at > 3) el.addEventListener('loadedmetadata', () => { el.currentTime = at; }, { once: true });
-      $('[data-name]').textContent = tracks[i].after;
+      $('[data-name]').textContent = tracks[i].title || tracks[i].after;
       save({ track: i });
       if ('mediaSession' in navigator && window.MediaMetadata) {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: tracks[i].after, artist: audio.reader, album: title });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: tracks[i].title || tracks[i].after, artist: audio.reader, album: title });
       }
     }
     el.playbackRate = saved().rate || 1; $('[data-rate]').textContent = `${el.playbackRate}×`;
