@@ -76,6 +76,13 @@ export async function chapter(route) {
   };
 }
 
+/** Read and request (admin only, app/requests.js): an upgrade for this chapter and, after the last written one, the next. */
+function requestEnd(ctx, panel) {
+  if (store.get('session', null)?.role !== 'admin') return;
+  const host = document.createElement('div'); host.className = 'req-end'; panel.appendChild(host);
+  import('../requests.js').then((m) => m.chapterEnd(host, ctx)).catch(() => {});
+}
+
 async function renderTab(tab, ctx) {
   const { panel, rail, sub, ch, unit, key } = ctx;
   const requestLink = ''; // empty chapters just say they are coming
@@ -121,6 +128,7 @@ async function renderTab(tab, ctx) {
         panel.appendChild(det);
       }
       panel.appendChild(node);
+      requestEnd(ctx, panel);
       // English and Hindi chapters: the words inside quotation marks in gold, as in the reader (Aa → Colour dialogue)
       if (/^(english|hindi)/.test(sub.id)) import('../dialogue.js').then((m) => m.colourDialogue(node)).catch(() => {});
     }

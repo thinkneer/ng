@@ -1,0 +1,31 @@
+# Read and request: how the 4-hourly run works
+
+_Admin decisions, 19 Dec 2026 (Niyaz): "Rather than creating everything in one go … I read a book and request a new chapter. Scheduler runs every 4 hours, picks what is requested (only by admin) and makes those things." · "No new request → it doesn't create anything." · "This goes for NCERT and everything from now." · "For existing chapters and books: request upgrade, and let me type what is needed." · "Nothing gets created until requested, within 4-hour limits, and it can carry on in the next run: small blocks of creation." · "Whenever you create something remember our rules, logics, decided plans; just improve things over it, nothing over the top."_
+Rule: CLAUDE.md §6a.
+
+## Pieces
+| Piece | Where |
+|---|---|
+| Table, admin-only rows, run functions | `supabase/migrations/015_requests.sql` (Niyaz runs it once in the SQL editor) |
+| App: buttons, upgrade box, suggestions, `#/requests` | `app/requests.js`, `app/views/requests.js` (hooks in chapter.js, reader.js, subject.js) |
+| Books like a finished book (names only) | `data/suggestions.json` (`schemas/suggestions.schema.json`; build-index checks keys) |
+| The run's door to Supabase | `scripts/requests.mjs open · progress · done` |
+| Run key | `/mnt/project-files/requests/run-key.txt` (private project folder; never committed; its SHA-256 is in 015) |
+| Network | the cloud environment allows `kschtxkqurkzhfencyko.supabase.co` (added 19 Dec 2026) |
+
+## Request kinds
+- `chapter`: write that chapter (class, subject, chapter id). Done when it is written; the admin's phone also marks a chapter request done once the chapter is in the index.
+- `upgrade`: change a written chapter (chapter id set) or a whole book (chapter empty; `ref` = `library/<id>` for a Library book) exactly as the note says.
+- `book`: `ref` empty = set up that subject (it exists in classes.json as coming soon) with roadmap/plan and chapter 1. `ref` = `<book key>#<suggestion id>` = a suggested book: add it the way its kind belongs (a Library work with intro + Kindle link per §4g, a piece in full per collector's pieces if free and short, or a new book after Class 12 with its own status file); if unsure where it belongs, build the smallest sensible start and say so in the done line.
+- `suggest`: add 3–6 real titles (checked: author, year) for `ref` (the book key) to `data/suggestions.json`.
+
+## The run, step by step (the scheduled task's prompt says the same)
+1. Run order (§6 step 7, `status/run-order.md`).
+2. `cd ng && NODE_USE_ENV_PROXY=1 node --no-warnings scripts/requests.mjs open`. `[]` → end at once: no branch, no PR, no message beyond one line. Exit code 2 → say why in one line and end.
+3. Take the oldest open request (read its `result`: a line from an earlier run means carry on from there). Read CLAUDE.md, the subject's status file, the roadmap/plan and the chapter recipe for its class. Build one small block that ends well inside 4 hours (one chapter with all its layers, or one upgrade, or one book set-up + chapter 1). If time is left and the next request is small, take it too.
+4. build-index + content-check, PR, merge (§6 step 6), status file updated.
+5. `done <id> "<what was built> · <route>"`, or `progress <id> "<how far, what is next>"` when it did not fit.
+6. One short summary: what was built, links, what is still open.
+
+## Log
+- 19 Dec 2026: built (PR in thread "Build read-and-request chapter system"). Suggestions seeded for Alice and HVAC History.

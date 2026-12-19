@@ -7,7 +7,8 @@ export async function subject(route) {
   const { cls, stream, subject: sub } = await data.resolve(route.classId, route.streamId, route.subjectId);
   if (!sub || sub.status !== 'live') {
     return { title: 'Coming soon', tab: 'subjects', back: `#/${route.classId}${streamless(route.classId) ? '' : '/' + route.streamId}`,
-      html: html`<div class="empty">${raw(icon('clock'))}<h3 class="t-headline">${sub ? sub.name : 'This subject'} is coming soon</h3><p class="t-subhead mt-2">Content is added subject by subject. If you need it soon, tell your teacher or the admin.</p><a class="btn btn--secondary" href="#/${route.classId}${streamless(route.classId) ? '' : '/' + route.streamId}">See what is ready</a></div>` };
+      html: html`<div class="empty">${raw(icon('clock'))}<h3 class="t-headline">${sub ? sub.name : 'This subject'} is coming soon</h3><p class="t-subhead mt-2">Content is added subject by subject. If you need it soon, tell your teacher or the admin.</p><a class="btn btn--secondary" href="#/${route.classId}${streamless(route.classId) ? '' : '/' + route.streamId}">See what is ready</a></div><div data-req-start></div>`,
+      mount(el) { if (sub && cls && store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => m.subjectStart(el.querySelector('[data-req-start]'), { cls, stream, sub })).catch(() => {}); } };
   }
   const progress = store.progress();
   const t0 = today();
@@ -38,7 +39,7 @@ export async function subject(route) {
       <span class="list__trailing">${tr.R1 ? `<span class="badge badge--live" title="Revised once">R1</span>` : ''}${conf}${icon('chevronRight', { class: 'chev' })}</span></div>`;
   };
   // Chapters not written yet fold into one quiet line, so the ready ones are what the page shows.
-  const comingLine = (list) => (list.length ? `<p class="coming-line t-footnote t-2"><span class="badge badge--soon">Coming</span> ${list.map((c) => `Ch ${esc(String(c.number))} · ${esc(c.title)}`).join(' &nbsp;·&nbsp; ')}</p>` : '');
+  const comingLine = (list) => (list.length ? `<p class="coming-line t-footnote t-2" data-ids="${list.map((c) => esc(c.id)).join(',')}"><span class="badge badge--soon">Coming</span> ${list.map((c) => `Ch ${esc(String(c.number))} · ${esc(c.title)}`).join(' &nbsp;·&nbsp; ')}</p>` : '');
 
   return {
     title: sub.name, largeTitle: true, tab: 'subjects', back, backLabel: streamless(cls.id) ? cls.name : stream.name, unitColour: sub.colour, wide: true,
@@ -55,6 +56,7 @@ export async function subject(route) {
         ${unitBar(u, { href: u.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', u.id) : null, label: `${esc(unitTag(u))}${esc(u.name)}`, marks: sub.verbatim || deep ? '' : `${!u.marks_group ? '' : /^[IVXLC0-9A-Z][IVXLC0-9A-Z,–\- ]*$/.test(u.marks_group) ? `Units ${esc(u.marks_group)} · ` : 'Shared · '}${u.marks} marks` })}
         ${u.chapters.some((c) => data.chapterReady(c)) ? `<div class="list">${u.chapters.filter((c) => data.chapterReady(c)).map((c) => row(c, u)).join('')}</div>` : ''}
         ${comingLine(u.chapters.filter((c) => !data.chapterReady(c)))}`))}
+      <div data-req-book class="mt-6"></div>
       ${sub.not_in_syllabus?.length ? raw(`<div class="card mt-6"><div class="t-headline">${/^\d+$/.test(cls.id) ? (cls.board_year ? 'Not in boards (2026–27)' : 'Not in syllabus (2026–27)') : 'Left out on purpose'}</div><p class="t-2 t-footnote mt-2">${sub.not_in_syllabus.map(esc).join(' · ')}</p></div>`) : ''}
       ${sub.verbatim || (!/^\d+$/.test(cls.id) && sub.content_note) ? raw(`<div class="card mt-6"><div class="t-headline">${sub.verbatim ? 'Source and licence' : 'Source'}</div><p class="t-2 t-footnote mt-2">${esc(sub.content_note || '')}</p>${sub.links?.source ? `<p class="t-footnote mt-2"><a href="${esc(sub.links.source)}" target="_blank" rel="noopener">${'Read the original online'} ${icon('external')}</a></p>` : ''}</div>`) : ''}
       <div class="list mt-6"${/^\d+$/.test(cls.id) ? '' : ' hidden'}>
@@ -63,6 +65,7 @@ export async function subject(route) {
       </div>
       <p class="legend"${sub.verbatim || deep ? ' hidden' : ''}>${raw('<span><span class="stars">★★★</span> most years</span><span><span class="stars">★★</span> often</span><span><span class="stars">★</span> sometimes</span><span>· stars are estimates</span>')}</p>`,
     mount(el) {
+      if (store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => { m.subjectComing(el, { cls, stream, sub }); m.bookUpgrade(el.querySelector('[data-req-book]'), { cls, stream, sub }); }).catch(() => {});
       const nb = el.querySelector('[data-ncertbook]');
       if (nb) import('./books.js').then((m) => m.subjectBookCard(nb, { cls, stream, sub })).catch(() => {});
       for (const o of el.querySelectorAll('[data-order]')) o.addEventListener('click', () => { store.set(`order.${cls.id}.${sub.id}`, o.dataset.order); window.dispatchEvent(new HashChangeEvent('hashchange')); });
