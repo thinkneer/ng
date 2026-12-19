@@ -73,10 +73,7 @@ _The Library (`#/library`, CLAUDE.md §4g) is filled one writer a day by a sched
 - **8 Dec 2026:** Library built: 10 shelves, 39 writers with bios (no portraits yet), 86 works. Full texts: *Endymion* (Class 12 poem-03), *The Last Lesson* (flamingo-01), Zitkála-Šá's three essays (vistas-06).
 - **9 Dec 2026 (Hindi run):** सुभद्रा कुमारी चौहान: bio + 7 works; full texts of *झाँसी की रानी* and *मेरा नया बचपन* (from the *मुकुल* scan); whole *मुकुल* still to do (see queue).
 
-## Streamed books (pilot, 19 Dec 2026)
-- Niyaz asked for books "streamed" from links: the app fetches the text live, stores nothing. Pilot: *अंधेर नगरी* (Bharatendu, 1881) from Hindi Wikisource, *भारतेंदु-नाटकावली* (Indian Press, 1935), 6 pages = 6 acts. `app/stream.js`, `works[].stream` in `data/library.json`.
-- Works: headings per act, speaker names bold, songs as verse, stage directions in italics, gold dialogue, Aa, highlights, Pages layout. Editor's footnotes are dropped. Offline / blocked / changed page each show a message with *Read on Wikisource*.
-- Limits: the text is only as good as the Wikisource transcription (a few OCR slips here, e.g. "दॉत"); a speaker split across a printed page can stay unbolded; the cloud sandbox gets 429 from the API (shared IP), phones do not.
-- Can scale to: any *.wikisource.org work (hi, en, sa, bn…), whose API is open and whose texts are public domain. Next easiest: Standard Ebooks (its single-page HTML sends `access-control-allow-origin: *`, checked 19 Dec), for English classics, would need a small converter. Not Project Gutenberg (no CORS on its files, so it would need a proxy) and never Hindwi, Rekhta, Kavita Kosh (terms and copyright).
-- To add one: find the work's page titles on Wikisource (one per chapter or act), add `stream` + `full_text` to the work, check it in the app on a phone.
-
+## अंधेर नगरी: stored full text (19 Dec 2026)
+- A one-day pilot streamed this play live from Wikisource (PR 130). Niyaz then decided (19 Dec) that public-domain books are **stored** as full texts instead: they always load, work offline, and we control the text and flow. Streaming code and its rule were removed; only audio stays streamed (Listen).
+- Text: `content/library/andher-nagari/fulltext.md` from *भारतेंदु-नाटकावली* (Indian Press, 1935) on Hindi Wikisource, converted once and proofread: about 80 OCR slips fixed against the *भारतेन्दु समग्र* transcription (e.g. दॉत → दाँत, फॉसी → फाँसी, श्राबजोश → आबजोश), speaker names bold, stage directions centred, editor's footnotes dropped. Act 6 lost a passage in the नाटकावली transcription (the guru's entry up to "मुझको चढ़ने दे"); it is filled from *समग्र*.
+- Still bare: no plate or pictures and no portrait of Bharatendu yet (a PD portrait on Commons would do).

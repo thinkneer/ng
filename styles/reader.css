@@ -378,7 +378,7 @@
 .rd[data-paper="dark"]  { --dialogue: #E7C67E; }
 @media print { .dlg { color: inherit; } }
 
-/* Streamed books (app/stream.js): the source's centred lines (title page, places, stage directions) */
+/* Plays in full text (e.g. अंधेर नगरी): centred lines for places and stage directions */
 .rd--text .prose p.st-c { text-align: center; text-indent: 0; margin: 0.3em 0; }
 .rd--text .prose p.st-c i { color: var(--text-2, inherit); }
 /* Listen (19 Dec 2026, app/listen.js): a chip under each chapter heading + one floating player bar */
