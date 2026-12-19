@@ -120,7 +120,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (lib?.audio) (await import('../listen.js')).addListen(n, lib.audio, { key: lib.key, title: lib.title, rd });
           if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
-          if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); }
+          if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); splitParts(n); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
@@ -149,7 +149,26 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         bar.style.width = (done * 100).toFixed(1) + '%';
       };
       let saveT;
-      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(posKey, f); if (!text && cls) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
+      // One chapter at a time (Niyaz, 19 Dec 2026: "chapter must not scroll up or after current chapter"): a full text in
+      // parts shows only the part being read; its end card, Contents or the Previous link change part, each opening at the top.
+      const parts = [...content.querySelectorAll('.ch-part')];
+      const around = parts.length ? [...book.children].filter((x) => x !== content && !x.matches('.rd__nav, .rd__end')) : [];
+      const before = around.filter((x) => x.compareDocumentPosition(content) & Node.DOCUMENT_POSITION_FOLLOWING);
+      const after = around.filter((x) => !before.includes(x));
+      R.part = parts.length ? Math.max(0, Math.min(parts.length - 1, store.get(`${posKey}.part`, 0))) : 0;
+      const pk = () => (parts.length ? `${posKey}.c${R.part}` : posKey);
+      const showPart = (i) => {
+        R.part = i; store.set(`${posKey}.part`, i);
+        parts.forEach((x, k) => { x.hidden = k !== i; });
+        before.forEach((x) => { x.hidden = i !== 0; });
+        after.forEach((x) => { x.hidden = i !== parts.length - 1; });
+        R.headings.length && (R.minutes = Math.max(1, Math.round((parts[i].textContent.match(/\S+/g) || []).length / 200)));
+      };
+      if (parts.length) {
+        showPart(R.part);
+        content.addEventListener('click', (e) => { const b = e.target.closest('[data-part]'); if (!b) return; e.stopPropagation(); unpin(); showPart(Number(b.dataset.part)); haptic(); layout(0); rd.classList.remove('is-immersed'); });
+      }
+      const savePos = () => { clearTimeout(saveT); saveT = setTimeout(() => { const f = fraction(); store.set(pk(), f); if (!text && cls) store.set('reader.last', { cls: cls.id, stream: stream.id, sub: sub.id, ch: ch.id, title: ch.title, number: ch.number, subject: sub.name, colour: unit.colour, f, t: Date.now() }); }, 300); };
       const goTo = (n, animate = true) => {
         R.page = Math.max(0, Math.min(R.pages - 1, n));
         book.style.transition = animate && !reduced() ? '' : 'none';
@@ -183,6 +202,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         let node = el.querySelector('#' + CSS.escape(id)); if (!node) return;
         node = node.closest('.ch-open') || node;
         unpin();
+        const inPart = node.closest('.ch-part');
+        if (inPart && inPart.hidden) { showPart(parts.indexOf(inPart)); if (prefs().mode === 'pages') layout(0); }
         if (prefs().mode === 'pages') { goTo(pageOf(node), false); return; }
         rd.classList.add('is-immersed');
         const off = () => node.getBoundingClientRect().top - rd.getBoundingClientRect().top;
@@ -197,7 +218,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       const jumpId = !jump ? null : el.querySelector('#' + CSS.escape(jump)) ? jump : [...content.querySelectorAll('h2')].find((h) => slugOf(h.textContent) === jump)?.id || null;
 
       // first layout at the remembered position; again when fonts / maths settle and on resize
-      const saved = jumpId ? 0 : store.get(posKey, 0);
+      const saved = jumpId ? 0 : store.get(pk(), 0);
       requestAnimationFrame(() => { layout(saved); if (jumpId) requestAnimationFrame(() => jumpTo(jumpId)); });
       // fonts still arriving (KaTeX, a web font): lay out again once they are in, in a frame, not mid-task
       if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(() => requestAnimationFrame(() => layout()));
@@ -385,6 +406,7 @@ async function chapterOpeners(root, spec, artBase) {
   heads.forEach((h, i) => {
     const { o, svg } = arts[i];
     const prev = h.previousElementSibling; if (prev?.classList.contains('ce-orn-rule--h')) prev.remove();
+    const chip = h.nextElementSibling?.classList.contains('ft-listen') ? h.nextElementSibling : null;
     const sec = document.createElement('section');
     sec.className = `ch-open${svg ? ' ch-open--art' : ''}${i === 0 ? ' ch-open--first' : ''}`;
     h.before(sec);
@@ -402,6 +424,42 @@ async function chapterOpeners(root, spec, artBase) {
     }
     if (o?.line) sec.insertAdjacentHTML('beforeend', `<p class="ch-open__line">${esc(o.line)}</p>`);
     sec.insertAdjacentHTML('beforeend', fleuron('ce-orn-rule ch-open__orn'));
+    // Listen sits on the opening page itself (Niyaz, 19 Dec 2026)
+    if (chip) sec.append(chip);
+    // a plate that came straight after the heading waits until the reader is a few paragraphs in
+    const lead = [];
+    for (let x = sec.nextElementSibling; x && x.matches('figure.art'); x = x.nextElementSibling) lead.push(x);
+    if (lead.length) {
+      let at = null, n = 0;
+      for (let x = lead[lead.length - 1].nextElementSibling; x && !x.matches('h2, h3, .ch-open, figure, .ft-breath'); x = x.nextElementSibling) {
+        if (x.matches('p, .verse, blockquote')) { at = x; if (++n === 3) break; }
+      }
+      if (at && n >= 2) at.after(...lead);
+    }
+  });
+}
+
+// Wrap each part of a full text (from its opener up to the next one) in .ch-part, and end every part with a card that
+// opens the next one (and a quiet link back). Words come from the heading, so Hindi books get Hindi labels.
+function splitParts(root) {
+  const opens = [...root.querySelectorAll(':scope > .ch-open')];
+  if (opens.length < 3) return;
+  const hi = root.lang === 'hi';
+  const parts = opens.map((o, i) => {
+    const w = document.createElement('div'); w.className = 'ch-part'; w.dataset.i = i;
+    let x = i === 0 ? root.firstChild : o;
+    root.insertBefore(w, i === 0 ? root.firstChild : o);
+    const stop = opens[i + 1] || null;
+    while (x && x !== stop) { const nx = x.nextSibling; w.appendChild(x); x = nx; }
+    return w;
+  });
+  const name = (w) => w.querySelector('.ch-open h2')?.textContent.trim() || '';
+  parts.forEach((w, i) => {
+    const nx = parts[i + 1], pv = parts[i - 1];
+    if (!nx && !pv) return;
+    const card = document.createElement('nav'); card.className = 'ch-next'; card.setAttribute('aria-label', hi ? 'अगला भाग' : 'Next chapter');
+    card.innerHTML = `${nx ? `<button class="ch-next__go" type="button" data-part="${i + 1}"><span class="ch-next__k">${hi ? 'आगे पढ़िए' : 'Next'}</span><span class="ch-next__t">${esc(name(nx))}</span>${icon('chevronRight')}</button>` : ''}${pv ? `<button class="ch-next__back" type="button" data-part="${i - 1}">${icon('chevronLeft')}<span>${hi ? 'पिछला' : 'Previous'}: ${esc(name(pv))}</span></button>` : ''}`;
+    w.appendChild(card);
   });
 }
 
