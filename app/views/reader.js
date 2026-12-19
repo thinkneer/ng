@@ -8,7 +8,7 @@ import { store } from '../store.js';
 import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
-const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark']];
+const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark'], ['night', 'Night']];
 const DEFAULTS = { size: 18, font: 'serif', paper: 'auto', mode: 'scroll' };
 const prefs = () => ({ ...DEFAULTS, ...store.get('reader', {}) });
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -590,7 +590,7 @@ function applyPaper(rd, paper) {
   rd.dataset.paper = paper;
   const dark = document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
   const eff = paper === 'auto' ? (dark ? 'dark' : 'light') : paper;
-  const colours = { light: '#FFFFFF', sepia: '#F8F1E3', gray: '#48484A', dark: '#101418' };
+  const colours = { light: '#FFFFFF', sepia: '#F8F1E3', gray: '#48484A', dark: '#101418', night: '#000000' };
   let meta = document.querySelector('meta[name="theme-color"]:not([media])');
   if (!meta) { meta = document.createElement('meta'); meta.name = 'theme-color'; document.head.appendChild(meta); }
   meta.content = colours[eff];
