@@ -1,0 +1,454 @@
+[
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Intuition",
+  "stem": "What does the line `assert count_words(\"ng is alive\") == 3` do when the function is correct?",
+  "options": [
+   "It prints True.",
+   "It does nothing visible and the program carries on.",
+   "It prints test passed.",
+   "It stops the program with an AssertionError."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A true `assert` is silent; only a false one stops the program with an `AssertionError`. The words *test passed* in the lecture come from the separate `print` line after it.",
+  "id": "ng-1-q01",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Implementation",
+  "stem": "How many characters are in the vocabulary `sorted(set(\"ng is alive\"))`?",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "8"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The distinct characters are the space, a, e, g, i, l, n, s, v: **9**. The letter i appears twice and counts once; the two spaces count once.",
+  "id": "ng-1-q02",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Implementation",
+  "stem": "With the vocabulary of `\"light bends\"`, what does `encode(\"bend\")` return?",
+  "options": [
+   "[1, 3, 8, 2]",
+   "[2, 4, 9, 3]",
+   "[0, 1, 2, 3]",
+   "['b', 'e', 'n', 'd']"
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The sorted vocabulary is space, b, d, e, g, h, i, l, n, s, t, numbered from 0. So b = 1, e = 3, n = 8, d = 2. Option (b) counts from 1, which Python does not.",
+  "id": "ng-1-q03",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Analysis",
+  "stem": "You run `python hello.py` and Python says `SyntaxError`. What is true?",
+  "options": [
+   "The first lines ran, then it stopped.",
+   "Nothing in the file ran: Python could not understand how it is written.",
+   "The file was not saved.",
+   "Python is not installed."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Python reads the whole file before running anything. A `SyntaxError` means it could not understand the writing (a missing quote, bracket or colon), so no line ran.",
+  "id": "ng-1-q04",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Intuition",
+  "stem": "**Assertion (A):** In the sorted vocabulary of `\"light bends\"`, the space gets the number 0.<br>**Reason (R):** `sorted` orders characters by their code, and the space's code is smaller than any letter's.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true and R explains A: characters sort by their code numbers (the space is 32, lower-case letters 97 to 122), so the space comes first and gets position 0.",
+  "id": "ng-1-q05",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Analysis",
+  "stem": "**Assertion (A):** A test you have never seen fail proves your code is right.<br>**Reason (R):** An `assert` stops the program when its claim is false.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: a test that never fails may be checking the wrong thing, or nothing at all, which is why you break it once on purpose. R is true.",
+  "id": "ng-1-q06",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Implementation",
+  "stem": "Write a function `count_chars(text)` that returns how many characters a text has, and one `assert` that tests it on `\"ng\"`.",
+  "model_answer": "**Approach:** `len` counts the items of anything countable; a string's items are its characters.\n\n```python\ndef count_chars(text):\n    return len(text)\n\nassert count_chars(\"ng\") == 2\n```\n\n**Check:** an empty text gives 0, and a space counts as a character.\n\n:::tip A complete answer shows\n- a function defined with `def` that returns `len(text)`\n- an `assert` with the expected value 2\n:::\n\n**Where people slip:** writing `len(text.split())`, which counts words, not characters.",
+  "scheme": [
+   {
+    "step": "Function returns len(text)",
+    "marks": 1
+   },
+   {
+    "step": "assert with the right expected value",
+    "marks": 1
+   }
+  ],
+  "hint": "`len` of a string counts its characters.",
+  "id": "ng-1-q07",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Analysis",
+  "stem": "A friend's terminal line does not start with `(.venv)`, and `pip install pypdf` seemed to work, but their program says `No module named 'pypdf'`. Explain what happened and the fix.",
+  "model_answer": "**Approach:** where did the library go?\n\nThe environment was off, so `pip` installed pypdf into the main Python, while the program runs with the project's environment (or the other way round): <u>two different boxes of libraries</u>.\n\n**Fix:** switch the environment on (the line must start with `(.venv)`), install again, and run the program from that same terminal.\n\n:::tip A complete answer shows\n- the library went into a different Python\n- switch on, reinstall, run from the same terminal\n:::\n\n**Where people slip:** reinstalling Python, which does not touch the real cause.",
+  "scheme": [
+   {
+    "step": "Installed into a different Python/environment",
+    "marks": 1
+   },
+   {
+    "step": "Fix: activate, reinstall, run in that terminal",
+    "marks": 1
+   }
+  ],
+  "hint": "Which box of libraries was open when pip ran?",
+  "id": "ng-1-q08",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Intuition",
+  "stem": "Why must `decode(encode(text))` return exactly `text`? Give the reason in terms of what a language model reads and writes.",
+  "model_answer": "**Approach:** follow the text through the model.\n\nThe model only ever sees and writes numbers. We read its answers <u>only after decoding</u>. If the round trip changed anything, the model would learn from text that was not written, and we would read back something it did not mean. A tokenizer must <mark>lose nothing</mark>.\n\n:::tip A complete answer shows\n- the model works in numbers only\n- anything lost in the round trip is lost for both learning and reading\n:::\n\n**Where people slip:** saying it only matters for printing.",
+  "scheme": [
+   {
+    "step": "Model reads and writes numbers only",
+    "marks": 1
+   },
+   {
+    "step": "A lossy round trip corrupts what it learns and what we read",
+    "marks": 1
+   }
+  ],
+  "hint": "What does the model see: letters or numbers?",
+  "id": "ng-1-q09",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Implementation",
+  "stem": "Extend the tokenizer so that `encode` gives a clear message instead of a `KeyError` when a character is not in the vocabulary. Write the new `encode` and a test that shows the message appears.",
+  "model_answer": "**Approach:** check before looking the character up.\n\n```python\ndef encode(s):\n    bad = [c for c in s if c not in stoi]\n    if bad:\n        raise ValueError(f\"not in vocabulary: {bad}\")\n    return [stoi[c] for c in s]\n\ntry:\n    encode(\"z\")\n    assert False, \"should have failed\"\nexcept ValueError as e:\n    print(e)\n```\n\nWith the vocabulary of `\"light bends\"` it prints `not in vocabulary: ['z']`.\n\n**Check:** `encode(\"bend\")` still returns `[1, 3, 8, 2]`.\n\n:::tip A complete answer shows\n- a check for unknown characters before the lookup\n- a named error with the offending characters\n- a test that the error really happens\n:::\n\n**Where people slip:** silently skipping unknown characters, which breaks the round-trip test without warning.",
+  "scheme": [
+   {
+    "step": "Unknown characters found before lookup",
+    "marks": 1
+   },
+   {
+    "step": "Clear error raised naming them",
+    "marks": 1
+   },
+   {
+    "step": "A test proving the error is raised and good input still works",
+    "marks": 1
+   }
+  ],
+  "hint": "Collect the characters that are not in stoi first.",
+  "id": "ng-1-q10",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Analysis",
+  "stem": "`\"light bends in glass\"` is tokenized character by character. (a) How many tokens does `encode` return? (b) How big is the vocabulary? (c) Which is bigger, and why will that always be so for long text?",
+  "model_answer": "**Approach:** tokens = every character; vocabulary = distinct characters.\n\n**(a)** The text has 20 characters (spaces included), so <mark>20 tokens</mark>.\n\n**(b)** Distinct: space, a, b, d, e, g, h, i, l, n, s, t = **12**.\n\n**(c)** The token count grows with the length of the text; the vocabulary stops growing once every character has appeared, so for long text the token count is far bigger.\n\n**Check:** `len(encode(text))` and `len(chars)` in Python print 20 and 12.\n\n:::tip A complete answer shows\n- 20 tokens\n- 12 in the vocabulary\n- length grows, vocabulary saturates\n:::\n\n**Where people slip:** forgetting the spaces in both counts.",
+  "scheme": [
+   {
+    "step": "20 tokens",
+    "marks": 1
+   },
+   {
+    "step": "Vocabulary of 12",
+    "marks": 1
+   },
+   {
+    "step": "Explains why tokens outgrow the vocabulary",
+    "marks": 1
+   }
+  ],
+  "hint": "Count every character for (a); count each distinct one once for (b).",
+  "id": "ng-1-q11",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Research",
+  "stem": "Real language models do not use one token per character. Write down one advantage and one cost of character tokens compared with word tokens, and say how you would test your guess on your own laptop.",
+  "model_answer": "**Approach:** compare vocabulary size against sequence length.\n\n- **Advantage of characters:** a tiny vocabulary that can spell any word, so no word is ever unknown.\n- **Cost:** every word becomes many tokens, so the model must look much further back to see the same amount of meaning, which costs memory and time.\n\n**Test:** on a page of text, compare `len(set(text))` with `len(set(text.split()))` (vocabulary sizes) and `len(text)` with `len(text.split())` (sequence lengths).\n\n:::tip A complete answer shows\n- one advantage and one cost, both correct\n- a measurement on real text\n:::\n\n**Where people slip:** naming only the advantage. Real models split the difference with pieces of words, which a later chapter covers.",
+  "scheme": [
+   {
+    "step": "Correct advantage",
+    "marks": 1
+   },
+   {
+    "step": "Correct cost",
+    "marks": 1
+   },
+   {
+    "step": "A concrete measurement to test it",
+    "marks": 1
+   }
+  ],
+  "hint": "Think about how many distinct items there are, and how long each sentence becomes.",
+  "id": "ng-1-q12",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Implementation",
+  "topic": "First principles: a tokenizer built from a file",
+  "stem": "Write a program that builds the character vocabulary from a text file `notes.txt` (read with `open(\"notes.txt\", encoding=\"utf-8\").read()`), prints the vocabulary size, and tests the round trip on the whole file. Then say what happens to the vocabulary if the file contains the symbol `°`, and why that matters for physics text.",
+  "model_answer": "**Approach:** the same tokenizer, with the text read from a file instead of typed in.\n\n```python\ntext = open(\"notes.txt\", encoding=\"utf-8\").read()\nchars = sorted(set(text))\nstoi = {c: i for i, c in enumerate(chars)}\nitos = {i: c for c, i in stoi.items()}\n\ndef encode(s):\n    return [stoi[c] for c in s]\n\ndef decode(ids):\n    return \"\".join(itos[i] for i in ids)\n\nprint(len(chars), \"characters\")\nassert decode(encode(text)) == text\nprint(\"round trip ok\")\n```\n\n**The ° symbol:** it simply becomes one more character in the vocabulary, as do new lines (`\\n`). It matters because physics text is full of symbols (°, Ω, μ, ×) that must survive the round trip: a tokenizer that dropped them would teach the model wrong physics.\n\n**Check:** the size printed equals the number of distinct characters, including `\\n`.\n\n:::tip A complete answer shows\n- the file read with utf-8\n- vocabulary, tables, encode and decode\n- the round-trip test on the whole file\n- symbols become characters and must survive\n:::\n\n**Where people slip:** opening without `encoding=\"utf-8\"`, which can garble symbols on Windows.\n\n**Going further:** count how often each character appears with `text.count(c)`; the rarest ones are where a model will be weakest.",
+  "scheme": [
+   {
+    "step": "File read with utf-8",
+    "marks": 1
+   },
+   {
+    "step": "Vocabulary and both tables built",
+    "marks": 1
+   },
+   {
+    "step": "encode and decode correct",
+    "marks": 1
+   },
+   {
+    "step": "Round-trip test on the whole file",
+    "marks": 1
+   },
+   {
+    "step": "Explains symbols and why they must survive",
+    "marks": 1
+   }
+  ],
+  "hint": "Only the first line changes from the lecture's tokenizer.",
+  "id": "ng-1-q13",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Mathematics",
+  "topic": "Counting tokens and vocabulary",
+  "stem": "A page has 1 800 characters and uses 64 distinct characters. A word tokenizer on the same page finds 320 words, 190 of them distinct. (a) How many tokens does each tokenizer produce? (b) What is the size of each vocabulary? (c) If a model can read at most 256 tokens at once, what fraction of the page fits in one go with each? (d) Which would you choose for a tiny first model, and why?",
+  "model_answer": "**Approach:** tokens follow length; vocabulary follows distinct items.\n\n**(a)** Characters: 1 800 tokens. Words: 320 tokens.\n\n**(b)** 64 and 190.\n\n**(c)** Characters: $256/1800\\approx0.14$, about 14 % of the page. Words: $256/320=0.80$, so 80 %.\n\n$$\\boxed{14\\,\\%\\text{ vs }80\\,\\%}$$\n\n**(d)** Characters for a first model: a vocabulary of 64 is tiny, nothing is ever unknown, and the code is the simplest. Words see more of the page but meet unknown words and need a far bigger vocabulary as the text grows.\n\n**Check:** 1800/320 ≈ 5.6 characters per word, a sensible English average with spaces.\n\n:::tip A complete answer shows\n- both token counts\n- both vocabularies\n- both fractions\n- a reasoned choice\n:::\n\n**Where people slip:** confusing the number of tokens with the vocabulary size.\n\n**Going further:** pieces of words land between the two; estimate where on your own text.",
+  "scheme": [
+   {
+    "step": "Token counts 1800 and 320",
+    "marks": 1
+   },
+   {
+    "step": "Vocabularies 64 and 190",
+    "marks": 1
+   },
+   {
+    "step": "Fraction for characters ≈14%",
+    "marks": 1
+   },
+   {
+    "step": "Fraction for words 80%",
+    "marks": 1
+   },
+   {
+    "step": "Reasoned choice",
+    "marks": 1
+   }
+  ],
+  "hint": "Divide the window by each token count.",
+  "id": "ng-1-q14",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Analysis",
+  "topic": "Finding a bug from its error",
+  "stem": "A friend's tokenizer is below. It prints `round trip ok` for `\"light\"` but crashes with a `KeyError` on another sentence. Find the bug, explain why the first test did not catch it, fix it, and write a better test.\n\n```python\ntext = \"light\"\nchars = sorted(set(text))\nstoi = {c: i for i, c in enumerate(chars)}\nitos = {i: c for c, i in stoi.items()}\n```",
+  "model_answer": "**Approach:** the error names a missing key, so look at what built the vocabulary.\n\n**The bug:** the vocabulary is built from the word `\"light\"` alone, so it holds only g, h, i, l, t. Any sentence with another character (even a space) makes `stoi[c]` fail with a `KeyError`.\n\n**Why the test missed it:** it tested the round trip on the same text the vocabulary came from, which <u>can never fail</u>.\n\n**Fix:** build the vocabulary from all the text the tokenizer must handle (the whole file, later the whole corpus).\n\n**Better test:** test on text that was not used to build it, and expect the clear error from the earlier problem:\n\n```python\nfor s in [\"light bends\", \"glass\"]:\n    assert decode(encode(s)) == s\n```\n\n:::tip A complete answer shows\n- the narrow vocabulary as the cause\n- why a self-test cannot catch it\n- a fix\n- a test on unseen text\n:::\n\n**Where people slip:** catching the error and skipping characters, which hides the bug.\n\n**Going further:** this is the first appearance of an idea you will meet again: testing only on what you built from proves nothing about new data.",
+  "scheme": [
+   {
+    "step": "Bug: vocabulary built from too little text",
+    "marks": 1
+   },
+   {
+    "step": "KeyError explained",
+    "marks": 1
+   },
+   {
+    "step": "Why the original test cannot fail",
+    "marks": 1
+   },
+   {
+    "step": "Fix",
+    "marks": 1
+   },
+   {
+    "step": "Test on unseen text",
+    "marks": 1
+   }
+  ],
+  "hint": "Which characters does the vocabulary contain?",
+  "id": "ng-1-q15",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Original thinking",
+  "topic": "A tokenizer for physics",
+  "stem": "Design, on paper, a tokenizer for Class 10 physics notes that uses fewer tokens than one per character but never meets an unknown word. Describe it in steps, give one example of how it would split `\"refraction\"`, and say how you would test that it never loses text.",
+  "model_answer": "**Approach:** keep characters as a safety net, add frequent pieces on top.\n\n**One design:**\n1. Start with every character as a token, so nothing is ever unknown.\n2. Count which pairs of tokens appear side by side most often in the notes.\n3. Add the most frequent pair as a new token, and repeat until the vocabulary reaches a chosen size.\n\nOn physics notes it might learn `re`, `fr`, `ac`, `tion`, so `\"refraction\"` could become `re · fr · ac · tion`: <mark>4 tokens instead of 10</mark>.\n\n**Test:** the same round trip, on notes not used to build it, plus a count of tokens per page before and after.\n\n:::tip A complete answer shows\n- characters kept as the fallback\n- a rule for adding bigger pieces\n- a worked split\n- a round-trip test on unseen text\n:::\n\n**Where people slip:** a fixed word list, which fails on the first new word.\n\n**Going further:** this is the idea behind byte-pair encoding, which real models use; a later lecture builds it.",
+  "scheme": [
+   {
+    "step": "Characters as the fallback",
+    "marks": 1
+   },
+   {
+    "step": "A rule that adds frequent pieces",
+    "marks": 1
+   },
+   {
+    "step": "A sensible example split",
+    "marks": 1
+   },
+   {
+    "step": "Round-trip test on unseen text",
+    "marks": 1
+   },
+   {
+    "step": "States the saving in tokens",
+    "marks": 1
+   }
+  ],
+  "hint": "Which pairs of letters occur together again and again in physics words?",
+  "id": "ng-1-q16",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Implementation",
+  "topic": "Your first commit",
+  "stem": "*You have `hello.py`, `first_test.py` and `tokenizer.py`, all passing, in your `ng-llm` folder with its `.venv`.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what is a commit, in one line?",
+    "marks": 1,
+    "model_answer": "A saved snapshot of the chosen files that git keeps and can bring back at any time."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: why must `.venv/` be in `.gitignore`?",
+    "marks": 1,
+    "model_answer": "It holds installed libraries that can be rebuilt with pip; it is large, specific to this laptop, and would clutter every snapshot."
+   },
+   {
+    "id": "iii",
+    "stem": "Solve: write the three commands that make the first commit.",
+    "marks": 1,
+    "model_answer": "`git init`, `git add hello.py first_test.py tokenizer.py .gitignore`, `git commit -m \"Lecture 1: first line, first test, tokenizer\"`."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: tomorrow you break tokenizer.py. How does the commit help?",
+    "marks": 1,
+    "model_answer": "`git diff` shows what changed since the snapshot, and `git restore tokenizer.py` brings back the last committed version."
+   }
+  ],
+  "model_answer": "**Approach:** a commit is a known-good snapshot.\n\n(i) a saved snapshot git can bring back. (ii) `.venv/` is rebuildable, large and laptop-specific. (iii) `git init`; `git add …`; `git commit -m \"…\"`. (iv) `git diff` shows the change; `git restore tokenizer.py` returns the last good version.\n\n:::tip A complete answer shows\n- what a commit is\n- why the environment stays out\n- the three commands\n- how to recover\n:::\n\n**Where people slip:** committing only at the end of a lecture, so a bad change cannot be undone cleanly.",
+  "hint": "Think of a commit as a photograph of the folder.",
+  "id": "ng-1-q17",
+  "chapter": "ch-01"
+ },
+ {
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Research",
+  "topic": "Predict before you run",
+  "stem": "*A good engineer writes down what a program will print before running it, then compares. Use the lecture's tokenizer, built from `\"light bends\"`.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Predict what `encode(\"gil\")` prints.",
+    "marks": 1,
+    "model_answer": "g = 4, i = 6, l = 7, so `[4, 6, 7]`."
+   },
+   {
+    "id": "ii",
+    "stem": "Predict what `decode([10, 5, 3])` prints.",
+    "marks": 1,
+    "model_answer": "10 = t, 5 = h, 3 = e: `the`."
+   },
+   {
+    "id": "iii",
+    "stem": "Predict what `encode(\"z\")` does.",
+    "marks": 1,
+    "model_answer": "It stops with `KeyError: 'z'`, because z is not in the vocabulary."
+   },
+   {
+    "id": "iv",
+    "stem": "Run all three. If a prediction was wrong, write which belief it corrected.",
+    "marks": 1,
+    "model_answer": "Most first mistakes come from counting from 1 instead of 0, or forgetting that the space takes number 0."
+   }
+  ],
+  "model_answer": "**Approach:** read the numbers off the sorted vocabulary: space 0, b 1, d 2, e 3, g 4, h 5, i 6, l 7, n 8, s 9, t 10.\n\n(i) `[4, 6, 7]`. (ii) `the`. (iii) `KeyError: 'z'`. (iv) Compare and note the corrected belief, usually counting from 0.\n\n:::tip A complete answer shows\n- predictions written before running\n- the three results\n- what a wrong prediction taught\n:::\n\n**Where people slip:** running first and then 'predicting'.",
+  "hint": "Write the vocabulary out with its numbers first.",
+  "id": "ng-1-q18",
+  "chapter": "ch-01"
+ }
+]

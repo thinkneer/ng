@@ -1,6 +1,7 @@
 """Run every Python block of a Pursuit of AI chapter, so no program in the book is untested.
 
 Usage: python3 scripts/ai/run-code.py ch-01 [ch-02 ...]
+       python3 scripts/ai/run-code.py --book ng-llm ch-01   (another book of the AI class)
 
 The ```python blocks of notes.md run in order as one program (later blocks may use names from earlier ones).
 A block that reads sys.argv (a dragon step, which takes the reader's own corpus) runs on its own,
@@ -9,7 +10,11 @@ with this repository's CLAUDE.md as a stand-in corpus. Prints each program's out
 import os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-BOOK = os.path.join(ROOT, 'content', 'class-ai', 'general', 'pursuit-ai')
+ARGS = sys.argv[1:]
+BOOK_ID = 'pursuit-ai'
+if ARGS[:1] == ['--book']:
+    BOOK_ID, ARGS = ARGS[1], ARGS[2:]
+BOOK = os.path.join(ROOT, 'content', 'class-ai', 'general', BOOK_ID)
 CORPUS = os.path.join(ROOT, 'CLAUDE.md')
 
 
@@ -28,7 +33,7 @@ def run(code, args, label):
 
 
 ok = True
-for ch in sys.argv[1:] or sorted(x for x in os.listdir(BOOK) if x.startswith('ch-')):
+for ch in ARGS or sorted(x for x in os.listdir(BOOK) if x.startswith('ch-')):
     path = os.path.join(BOOK, ch, 'notes.md')
     if not os.path.exists(path):
         continue

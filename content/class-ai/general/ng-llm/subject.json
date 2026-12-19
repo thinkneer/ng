@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "ng-llm",
+  "name": "ng: Build Your Own AI Worker",
+  "class": "ai",
+  "stream": "general",
+  "syllabus_year": "2026-28",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No marks and no exams. A lecture is done when its program runs on your own laptop and you can rebuild it from a blank file.",
+  "duration_minutes": 180,
+  "colour": "0F7B6C",
+  "not_in_syllabus": [
+    "Text, figures and exercises from other books: the program turns a PDF you are allowed to use into your own study pages, kept on your laptop and never published",
+    "Training a large model from scratch: that costs millions; we build a pipeline around a ready model and later teach a small open model our way"
+  ],
+  "content_note": "A hands-on book, one small lecture at a time and only when the reader asks for the next one. The goal is ng-LLM: a worker of your own that takes any PDF and writes an original view plus notes at four levels (Class 10, Class 12, bachelor's, master's). Every concept a lecture uses gets its own short chapter. Everything runs on your own laptop.",
+  "units": [
+    {
+      "id": "L",
+      "name": "Lectures: building ng-LLM",
+      "colour": "0F7B6C",
+      "marks": 80,
+      "chapters": [
+        { "id": "ch-01", "number": 1, "title": "Lecture 1 · Set Up Your Laptop and Write Your First Tested Line" }
+      ]
+    }
+  ]
+}

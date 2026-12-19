@@ -8126,6 +8126,35 @@
    "card": true
   }
  ],
+ "ng-llm/ch-01": [
+  {
+   "id": "ng-one-step",
+   "title": "The rule of the road",
+   "trick": "\"**Write one, test one, keep one**\"",
+   "meaning": [
+    "Write one small piece, test it until it passes, keep it (save it with git), then take the next step."
+   ],
+   "prompt": "What three things happen to every piece of ng before the next step?"
+  },
+  {
+   "id": "ng-stoi-itos",
+   "title": "Which table goes which way?",
+   "trick": "\"**S**tring **TO** **I**nteger, **I**nteger **TO** **S**tring\"",
+   "meaning": [
+    "stoi turns a character into its number (encode); itos turns a number back into its character (decode)."
+   ],
+   "prompt": "Which table does encode use, stoi or itos?"
+  },
+  {
+   "id": "write-test-keep",
+   "title": "The rule of the road",
+   "trick": "The rule of the road",
+   "meaning": [
+    "Every piece of ng is written small, tested until it passes, and committed before the next step leans on it."
+   ],
+   "card": true
+  }
+ ],
  "feynman-1/ch-01": [
   {
    "id": "l01-jiggle-hug-shove",
