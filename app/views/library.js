@@ -52,11 +52,20 @@ function quote(q, w, lib, { credit = true } = {}) {
   return `<figure class="lb-q${w.lang === 'hi' ? ' lb-q--hi' : ''}" style="--c:#${colourOf(w, lib)}"><blockquote lang="${w.lang}">${lines}</blockquote>${credit ? `<figcaption>${cite}</figcaption>` : ''}${q.note ? `<p class="lb-q__note">${inline(q.note)}</p>` : ''}</figure>`;
 }
 
+// A cover picture (19 Dec 2026, Niyaz: "can't we have cover pages?"): the work's own public-domain plate when it has
+// one, else the writer's public-domain portrait; never a modern publisher's cover. Without either, the cloth tile stays.
+function coverPic(w, lib) {
+  const ft = w.full_text, i = ft?.plate && (ft.images || []).find((x) => x.file === ft.plate);
+  if (i && /^art\/[\w.-]+$/.test(i.file)) return `content/library/${w.id}/${i.file}`;
+  const a = w.by ? lib.authorById.get(w.by) : null;
+  return a?.portrait?.file || '';
+}
+
 function bookCover(w, lib, { big = false } = {}) {
-  const r = rights(w, lib);
+  const r = rights(w, lib), pic = coverPic(w, lib);
   const badge = hasText(w) ? `<span class="lb-badge lb-badge--text">${w.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-badge">${w.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : '<span class="lb-badge lb-badge--c" title="In copyright">©</span>';
-  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}" style="--c:#${colourOf(w, lib)}">
-    <span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
+  return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}" style="--c:#${colourOf(w, lib)}">
+    ${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
     <span class="lb-cover__title">${esc(w.title)}</span>
     <span class="lb-cover__rule" aria-hidden="true"></span>
     <span class="lb-cover__by">${esc(authorName(w, lib))}</span></span>${badge}</span>`;
@@ -84,7 +93,29 @@ export async function library(route) {
   if (kind === 'read' && id) return readPage(lib, id);
   if (kind === 'cards' && id) return bookCards(lib, id);
   if (kind === 'timeline' && id) return bookTimeline(lib, id);
+  if (kind === 'shelf' && id) return shelfPage(lib, id);
   return shelves(lib, route.sub === 'hi' || route.sub === 'en' ? route.sub : null);
+}
+
+// Whole books you can read here come first, then other full texts, then the rest (Niyaz, 19 Dec 2026).
+function shelfWorks(lib, s) {
+  const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : 1) : 2);
+  return lib.works.filter((w) => w.shelves.includes(s.id)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
+}
+const bookLink = (w, lib) => `<a class="lb-book${linked(w) || rights(w, lib).free ? '' : ' lb-book--c'} pressable" href="#/library/book/${w.id}">${bookCover(w, lib)}</a>`;
+const shelfTitle = (s) => (s.lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : s.lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title);
+
+// One shelf as a full page: every book in a grid, nothing hidden off to the side.
+function shelfPage(lib, id) {
+  const s = lib.shelves.find((x) => x.id === id);
+  if (!s) return { title: 'Not found', back: '#/library', html: emptyState({ icon: 'alert', title: 'No such shelf in the Library' }) };
+  const works = shelfWorks(lib, s);
+  return {
+    title: shelfTitle(s), back: `#/library/${s.lang}`,
+    html: html`${largeTitle(shelfTitle(s), { eyebrow: `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${works.length}` })}
+      ${s.note ? raw(`<p class="t-2 mb-4">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`) : ''}
+      <div class="lb-grid">${raw(works.map((w) => bookLink(w, lib)).join(''))}</div>`,
+  };
 }
 
 function shelves(lib, forced) {
@@ -94,13 +125,12 @@ function shelves(lib, forced) {
   const shelfHtml = lib.shelves.filter((s) => s.lang === lang).map((s) => {
     // Whole books you can read here come first, then other full texts, then the rest: a long row scrolls sideways
     // with no scrollbar, so a book at the far end was never seen (Niyaz, 19 Dec 2026: Alice and अंधेर नगरी).
-    const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : 1) : 2);
-    const works = lib.works.filter((w) => w.shelves.includes(s.id)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
+    const works = shelfWorks(lib, s);
     if (!works.length) return ''; // an empty shelf waits off-screen until its first book (review 13 Dec 2026)
     return `<section class="lb-shelf" aria-label="${esc(s.title)}">
-      <div class="lb-shelf__head"><h2 class="t-title3">${esc(lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title)}</h2><span class="t-footnote t-2">${works.length || ''}</span></div>
+      <div class="lb-shelf__head"><h2 class="t-title3"><a class="lb-shelf__link" href="#/library/shelf/${s.id}">${esc(shelfTitle(s))}</a></h2><a class="lb-all t-footnote" href="#/library/shelf/${s.id}">${lang === 'hi' ? 'सब देखें' : 'See all'} ${works.length}${icon('chevronRight', { size: 14 })}</a></div>
       ${s.note ? `<p class="t-footnote t-2 lb-shelf__note">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>` : ''}
-      ${works.length ? `<div class="lb-row">${works.map((w) => linked(w) || rights(w, lib).free ? `<a class="lb-book pressable" href="#/library/book/${w.id}">${bookCover(w, lib)}</a>` : `<a class="lb-book lb-book--c pressable" href="#/library/book/${w.id}">${bookCover(w, lib)}</a>`).join('')}</div><div class="lb-plank" aria-hidden="true"></div>` : '<div class="lb-empty t-footnote t-3">This shelf is being filled.</div>'}
+      <div class="lb-row">${works.map((w) => bookLink(w, lib)).join('')}</div><div class="lb-plank" aria-hidden="true"></div>
     </section>`;
   }).join('');
   const writers = lib.authors.filter((a) => a.lang === lang);

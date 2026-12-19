@@ -102,3 +102,19 @@
 .lb-intro p { margin: 0 0 var(--s-3); line-height: 1.6; }
 .lb-intro p:first-of-type::first-letter { font-size: 2.6em; float: left; line-height: 0.9; margin: 0.06em 0.08em 0 0; color: var(--c, var(--accent)); }
 .lb-intro[lang="hi"] p:first-of-type::first-letter { font-size: inherit; float: none; margin: 0; color: inherit; }
+
+/* Shelf as a full page (#/library/shelf/<id>) and its link (19 Dec 2026). */
+.lb-shelf__link { color: inherit; text-decoration: none; }
+.lb-all { display: inline-flex; align-items: center; gap: 2px; color: var(--accent-text, var(--accent)); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.lb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.6rem, 1fr)); gap: var(--s-4) var(--s-3); margin-bottom: var(--s-8); }
+.lb-grid .lb-book { width: auto; }
+
+/* Picture covers: a public-domain plate or the writer's portrait set into the top of the cloth cover. */
+.lb-cover__img { position: absolute; top: 9px; left: 13px; right: 8px; height: 50%; width: calc(100% - 21px); object-fit: cover; object-position: center 25%; border-radius: 2px; box-shadow: 0 0 0 1px rgba(232, 200, 120, .75), 0 0 0 3px rgba(0,0,0,.15); filter: sepia(.15) contrast(1.02); }
+.lb-cover--pic .lb-cover__frame { top: calc(50% + 14px); justify-content: center; gap: 2px; padding: 2px 4px; }
+.lb-cover--pic .lb-cover__orn { display: none; }
+.lb-cover--pic .lb-cover__title { -webkit-line-clamp: 3; font-size: .72rem; line-height: 1.12; }
+.lb-cover--pic.lb-cover--hi .lb-cover__title { font-size: .84rem; }
+.lb-cover--pic .lb-cover__by { font-size: .6rem; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.lb-cover--big.lb-cover--pic .lb-cover__title { font-size: 1.05rem; }
+.lb-cover--big.lb-cover--pic .lb-cover__by { font-size: .8rem; }
