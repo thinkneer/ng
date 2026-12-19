@@ -416,3 +416,37 @@
 .rd.has-player .rd__book { padding-bottom: calc(var(--foot-h) + 6rem); }
 .rd.is-immersed .ls-bar { bottom: var(--s-3); }
 @media print { .ft-listen, .ls-bar { display: none !important; } }
+
+/* ---------- Chapter openers (19 Dec 2026): every part of a long full text starts on a fresh page ----------
+   .ch-open holds either our drawn opener (.ch-open__art, an SVG where the title's type carries the chapter's idea)
+   or a plain numbered one (kicker · large number · title). The real <h2> sits inside, visually hidden. */
+.ch-open { position: relative; min-height: calc(100svh - 3rem); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; margin: 4em 0 1.5em; padding: 2.5em 0 1.5em; break-before: column; break-inside: avoid; }
+.ch-open::before { content: ""; position: absolute; top: 0; left: 18%; right: 18%; border-top: 1px solid var(--sep); }
+.ch-open--first { margin-top: 1.5em; }
+.ch-open--first::before { display: none; }
+.ch-open__art { width: 100%; max-width: 30rem; color: var(--ink); }
+.ch-open__art svg { display: block; width: 100%; height: auto; max-height: calc(100svh - 9rem); margin: 0 auto; overflow: visible; }
+.ch-open__art svg text { fill: currentColor; stroke: none; font-family: var(--serif); }
+.ch-open__art svg .k { font-family: var(--font-sans); font-weight: 600; fill: var(--orn); }
+.ch-open__art svg .m { opacity: 0.72; }
+.ch-open__art svg .g { fill: #E0B400; }
+.ch-open__art svg .u { stroke: var(--unit, var(--accent)); }
+.ch-open__art svg .uf { fill: var(--unit, var(--accent)); }
+.ch-open__art svg .ut { fill-opacity: 0.14; }
+.rd--text .prose .ch-open__line { font-style: italic; color: var(--ink-2); max-width: 24em; margin: 1.1em auto 0; font-size: 0.92em; line-height: 1.5; text-indent: 0; hyphens: manual; }
+.rd--text .prose .ch-open__k { margin: 0; font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--orn); text-indent: 0; }
+.rd--text .prose .ch-open__num { margin: 0.1em 0 0; font-size: 5.5em; line-height: 1; font-weight: 400; color: var(--orn); text-indent: 0; }
+.rd--text .prose .ch-open__title { margin: 0.35em 0 0; font-size: 1.55em; line-height: 1.25; font-weight: 600; text-indent: 0; text-wrap: balance; hyphens: manual; }
+.ch-open__orn { margin-top: 1.4em; }
+.rd[data-mode="pages"] .ch-open { min-height: 0; margin: 0; padding: 1em 0; }
+.rd[data-mode="pages"] .ch-open::before { display: none; }
+.rd[data-mode="pages"] .ch-open__art svg { max-height: 62vh; }
+@media print {
+  .ch-open { break-before: page; min-height: 0; margin: 0; padding: 4em 0 2em; }
+  .ch-open--first { break-before: auto; }
+  .ch-open::before { display: none; }
+  .ch-open__art svg { max-height: 80vh; }
+  /* a full text prints as a whole book, not as the one screen the reader shows */
+  .app.is-reading, .app.is-reading .main, .rd, .rd__stage, .rd__book { position: static !important; height: auto !important; overflow: visible !important; transform: none !important; columns: auto !important; }
+  .ls-bar, .ft-listen, .req-end { display: none !important; }
+}

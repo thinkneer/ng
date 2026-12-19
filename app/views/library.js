@@ -240,7 +240,7 @@ async function readPage(lib, id) {
   const base = `content/library/${w.id}`;
   const { reader } = await import('./reader.js');
   const breaths = w.companion?.breaths ? () => fetch(`${base}/breaths.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
-  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
+  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], openers: w.companion?.openers ? () => fetch(`${base}/openers.json`).then((r) => (r.ok ? r.json() : null)) : null, load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
 }
 
 /** The book's card deck (content/library/<id>/cards.json, same schema as a chapter's cards). */
