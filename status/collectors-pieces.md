@@ -28,6 +28,9 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | 11 | उसने कहा था (गुलेरी, 1915) | Hindi story | full (hi.wikisource) | **done 18 Dec** (hi.wikisource has no copy; text of the first printing, *सरस्वती* vol. 16, June 1915, from its archive.org scan, proofread word by word against two later printings (NBT *उसने कहा था और अन्य कहानियां*, anthology *कहानी-प्रवेश*, both archive.org OCR) and checked at doubtful spots against Hindwi; 1915 wording kept, incl. the Punjabi song and "आँख! मीन गौट्ट" that some later school editions cut. New writer: गुलेरी (no PD portrait found yet). Note for a Site chat: `.rd--text .prose p { hyphens: auto }` splits Hindi words with a hyphen at line ends ("सु-निए") in the reader) |
 | 102 | The Three Hermits (Tolstoy, 1886; Louise and Aylmer Maude, *Twenty-three Tales*, 1906) | story | full; admin request 18 Dec | **done 18 Dec** (Standard Ebooks text, translator checked on Wikisource; three parts I–III added by us at the sea / island / sea breaks; ink plate = the stern at night, hermits hand in hand on the moon path) |
 | 103 | सुखमय जीवन (गुलेरी, 1911) | Hindi story | full; admin request 19 Dec (उसने कहा था suggestion, request d4a8f9f0) | **done 19 Dec** (first printing, *भारतमित्र* 1911, not online; text from *गुलेरी रचनावली* खंड 1 (Kitab Ghar 1991, prints from first publication), voted word by word against *गुलेरी साहित्यालोक* (1984) and the NBT *उसने कहा था और अन्य कहानियां* (all archive.org OCR), Hindwi at doubtful spots; NBT drops words the two scholarly editions keep (‘भाषण’, ‘एक अधेड़’, ‘कुछ … ही नहीं’), so their reading wins; NBT spelling. Ink plate `scripts/art/sukhmay-jivan.py`, cover from the plate) |
+| 104 | सदा न संग सहेलियाँ (राजस्थानी नीति-दोहे) | Hindi poem | full; admin request 20 Dec | **done 20 Dec** (the four dohas as the admin sent them, the commonly recited text; no old printing found, credited by some to the Dadupanthi saint Vajid, so shown as traditional, poet unknown; `by_name` + `died: 1700` only so the rights rule treats it as old. Ink plate `scripts/art/short-poems.py sada-na`) |
+| 105 | Invictus (Henley, 1888) | poem | full; admin request 20 Dec ("poems like If") | **done 20 Dec** (Poems 1907, Gutenberg #1568, with the I. M. dedication; new writer Henley) |
+| 106 | The Road Not Taken (Frost, 1915) | poem | full; admin request 20 Dec | **done 20 Dec** (Mountain Interval 1916, Gutenberg #29345) |
 | 40 | Galileo's falling stones | physics | own words | next |
 | 5 | The Gift of the Magi (O. Henry) | story | full | next |
 | 45 | Ship of Theseus | philosophy | own words | next |
@@ -54,7 +57,7 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | 19 | Of Studies (Bacon) | essay | full | next |
 | 65 | Eratosthenes measures the Earth | science | own words | next |
 | 92 | Sojourner Truth, Ain't I a Woman? (1851) | civil movements | full (check which version) | next |
-| 30 | If— (Kipling) | poem | full | next |
+| 30 | If— (Kipling) | poem | full | **done 20 Dec** (admin request; Rewards and Fairies 1910, Gutenberg #556; new writer Kipling, no portrait yet) |
 | 13 | नमक का दारोगा (प्रेमचंद) | Hindi story | full | next |
 | 57 | Roger Bannister, 1954 | sport | own words | next |
 | 42 | Maxwell's demon | physics | own words | next |
