@@ -77,3 +77,9 @@ _The Library (`#/library`, CLAUDE.md §4g) is filled one writer a day by a sched
 - A one-day pilot streamed this play live from Wikisource (PR 130). Niyaz then decided (19 Dec) that public-domain books are **stored** as full texts instead: they always load, work offline, and we control the text and flow. Streaming code and its rule were removed; only audio stays streamed (Listen).
 - Text: `content/library/andher-nagari/fulltext.md` from *भारतेंदु-नाटकावली* (Indian Press, 1935) on Hindi Wikisource, converted once and proofread: about 80 OCR slips fixed against the *भारतेन्दु समग्र* transcription (e.g. दॉत → दाँत, फॉसी → फाँसी, श्राबजोश → आबजोश), speaker names bold, stage directions centred, editor's footnotes dropped. Act 6 lost a passage in the नाटकावली transcription (the guru's entry up to "मुझको चढ़ने दे"); it is filled from *समग्र*.
 - Still bare: no plate or pictures and no portrait of Bharatendu yet (a PD portrait on Commons would do).
+
+## Admin requests, 20 Dec 2026 (short poems)
+- Full on the one-sitting shelves: सदा न संग सहेलियाँ, If—, Invictus, The Road Not Taken (rows 104–106 and 30 in `status/collectors-pieces.md`).
+- In copyright, listed with note and ≤ 3 lines only (Beyond school): कारवाँ गुज़र गया (नीरज, d. 2018; Read on Rekhta, lines checked there), जो पुल बनाएँगे (अज्ञेय, d. 1987; no legitimate reading online found, so no Read on; line checked against two copies). New writers: नीरज, अज्ञेय, Kipling, Henley (no portraits yet).
+- Held: *मन ही मन को जानता…* (from a picture the admin sent): poet unknown, nothing older than social media found; waits for the admin to name the poet.
+
