@@ -55,7 +55,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
     html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" data-align="${p.align}" data-spacing="${p.spacing}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
       <header class="rd__top" id="rd-top">
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
-        <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">Full text · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
+        <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">${ft.form === 'summary' ? 'Summary' : 'Full text'} · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
           ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon(VIEWS[sw.current].icon)}<span>${VIEWS[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
           <button class="icon-btn rd__blind-go" type="button" data-blind aria-label="Rolling page: read hands-free" title="Rolling page">${raw(icon('play'))}</button>
@@ -361,7 +361,7 @@ const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u09
    An opening plate (framed title, the plate picture with its credit), the writer's medallion (portrait from the Library,
    or a monogram), "About this poem" in our own words, then the text with drop caps, stanza ornaments and a tailpiece. */
 const HI = (s) => /[ऀ-ॿ]/.test(s || '');
-const FORMS = { poem: ['poem', 'कविता'], story: ['story', 'कहानी'], essays: ['essays', 'संस्मरण'], book: ['book', 'पुस्तक'], play: ['play', 'नाटक'] };
+const FORMS = { poem: ['poem', 'कविता'], story: ['story', 'कहानी'], essays: ['essays', 'संस्मरण'], book: ['book', 'पुस्तक'], play: ['play', 'नाटक'], summary: ['summary', 'सार'] };
 const credit = (i) => i ? `${esc(i.title)}, ${esc(i.creator)}${i.date ? ', ' + esc(i.date) : ''}. ${i.licence === 'public-domain' ? 'Public domain' : i.licence === 'cc0' ? 'CC0' : esc(i.licence.toUpperCase())}, via ${viaSite(i.source_url)}.` : '';
 // where a picture came from, named from its source page (most come from Wikimedia Commons)
 export const viaSite = (u = '') => /gutenberg\.org/.test(u) ? 'Project Gutenberg' : /standardebooks\.org/.test(u) ? 'Standard Ebooks' : 'Wikimedia Commons';
@@ -385,7 +385,7 @@ function fullTextHead(ft, ch, artBase) {
   const cn = th?.corner || corner;
   return `<header class="ce-ft${th ? ` ce-ft--${esc(ft.theme)}` : ''}"${hi ? ' lang="hi"' : ''}>
     <div class="ce-ft__plate">${cn('tl')}${cn('tr')}${cn('bl')}${cn('br')}
-      <p class="ce-ft__kicker">${th ? th.kicker[hi ? 1 : 0] : hi ? 'पूरा पाठ · संग्रह संस्करण' : 'Full text · Collector’s edition'}</p>
+      <p class="ce-ft__kicker">${th ? th.kicker[hi ? 1 : 0] : ft.form === 'summary' ? (hi ? 'सार · हमारे अपने शब्दों में' : 'Summary · In our own words') : hi ? 'पूरा पाठ · संग्रह संस्करण' : 'Full text · Collector’s edition'}</p>
       ${(() => { const parts = String(ft.title || ch.title).split(' · '); return parts.length > 1 ? `<h1 class="ce-ft__title ce-ft__title--parts">${parts.map((x) => `<span>${esc(x)}</span>`).join('')}</h1>` : `<h1 class="ce-ft__title">${esc(parts[0])}</h1>`; })()}
       ${th ? th.rule : fleuron()}
       <p class="ce-ft__by">${esc(ft.author || '')}</p>

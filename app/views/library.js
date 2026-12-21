@@ -17,8 +17,8 @@ const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).th
 }).catch((e) => { LIB = null; throw e; }));
 
 const T = {
-  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning', cards: 'Cards', timeline: 'Timeline', breath: 'In one breath', ours: 'our note', paper: 'Answer on paper' },
-  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें', cards: 'कार्ड', timeline: 'समय-रेखा', breath: 'एक साँस में', ours: 'हमारी टिप्पणी', paper: 'काग़ज़ पर उत्तर दीजिए' },
+  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', readSummary: 'Read the summary', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning', cards: 'Cards', timeline: 'Timeline', breath: 'In one breath', ours: 'our note', paper: 'Answer on paper' },
+  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', readSummary: 'सार पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें', cards: 'कार्ड', timeline: 'समय-रेखा', breath: 'एक साँस में', ours: 'हमारी टिप्पणी', paper: 'काग़ज़ पर उत्तर दीजिए' },
 };
 const KIND = {
   en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', science: 'Science', philosophy: 'Philosophy', mathematics: 'Mathematics', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
@@ -33,6 +33,8 @@ const years = (a) => `${a.born < 1500 ? 'c. ' : ''}${yr(a.born)}–${a.died == n
 const authorName = (w, lib) => (w.by ? lib.authorById.get(w.by)?.name : w.by_name) || '';
 const colourOf = (w, lib) => (w.by && lib.authorById.get(w.by)?.colour) || (w.lang === 'hi' ? '8D5524' : '34495E');
 const hasText = (w) => !!w.text;
+// A summary in our own words (full_text.form "summary", e.g. Deep Work, 21 Dec 2026) is labelled as one, never as the full text.
+const textLabel = (w) => (w.full_text?.form === 'summary' ? (w.lang === 'hi' ? 'सार' : 'Summary') : w.lang === 'hi' ? 'पूरा पाठ' : 'Full text');
 const textHref = (w) => (w.chapter && !w.full_text ? `${w.chapter}/text` : `#/library/read/${w.id}`);
 const linked = (w) => hasText(w) || !!w.chapter || !!w.read_on || !!w.lines;
 const inline = (t) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -67,7 +69,7 @@ function bookCover(w, lib, { big = false } = {}) {
   const ink = w.cover === 'art/cover.svg' ? `content/library/${w.id}/art/cover.svg` : '';
   const full = w.cover === 'art/cover.jpg' ? `content/library/${w.id}/art/cover.jpg` : '';
   const r = rights(w, lib), pic = ink || full ? '' : coverPic(w, lib);
-  const badge = hasText(w) ? `<span class="lb-badge lb-badge--text">${w.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-badge">${w.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : '<span class="lb-badge lb-badge--c" title="In copyright">©</span>';
+  const badge = hasText(w) ? `<span class="lb-badge lb-badge--text">${textLabel(w)}</span>` : r.free ? `<span class="lb-badge">${w.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : '<span class="lb-badge lb-badge--c" title="In copyright">©</span>';
   return `<span class="lb-cover${big ? ' lb-cover--big' : ''}${w.lang === 'hi' ? ' lb-cover--hi' : ''}${pic ? ' lb-cover--pic' : ''}${ink ? ` lb-cover--ink${w.title.length > 20 ? ' lb-cover--long' : ''}` : ''}${full ? ' lb-cover--full' : ''}" style="--c:#${colourOf(w, lib)}">
     ${full ? `<img class="lb-cover__full" src="${esc(full)}" alt="" loading="lazy" decoding="async">` : ''}${pic ? `<img class="lb-cover__img" src="${esc(pic)}" alt="" loading="lazy" decoding="async">` : ''}${ink ? `<img class="lb-cover__ink" src="${esc(ink)}" alt="" loading="lazy" decoding="async">` : ''}<span class="lb-cover__frame"><span class="lb-cover__orn" aria-hidden="true">❦</span>
     <span class="lb-cover__title">${esc(w.title)}</span>
@@ -167,7 +169,7 @@ function bookPage(lib, id) {
   const t = T[w.lang], a = w.by ? lib.authorById.get(w.by) : null, r = rights(w, lib);
   const shelfNames = w.shelves.map((s) => lib.shelves.find((x) => x.id === s)).filter(Boolean).map((s) => `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${s.title}`);
   const actions = [
-    hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${t.read}</a>` : '',
+    hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${w.full_text?.form === 'summary' ? t.readSummary : t.read}</a>` : '',
     readOnButtons(w, lib),
     w.companion?.cards ? `<a class="btn btn--secondary" href="#/library/cards/${w.id}">${icon('cards')} ${t.cards}</a>` : '',
     w.companion?.timeline ? `<a class="btn btn--secondary" href="#/library/timeline/${w.id}">${icon('clock')} ${t.timeline}</a>` : '',
@@ -205,7 +207,7 @@ function writerPage(lib, id) {
   const works = lib.works.filter((w) => w.by === a.id);
   const item = (w) => {
     const r = rights(w, lib);
-    const tag = hasText(w) ? `<span class="lb-tag lb-tag--text">${a.lang === 'hi' ? 'पूरा पाठ' : 'Full text'}</span>` : r.free ? `<span class="lb-tag">${a.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : `<span class="lb-tag lb-tag--c">©${r.from && r.from !== Infinity ? ' ' + r.from : ''}</span>`;
+    const tag = hasText(w) ? `<span class="lb-tag lb-tag--text">${textLabel(w)}</span>` : r.free ? `<span class="lb-tag">${a.lang === 'hi' ? 'मुक्त' : 'Free'}</span>` : `<span class="lb-tag lb-tag--c">©${r.from && r.from !== Infinity ? ' ' + r.from : ''}</span>`;
     const head = `<span class="lb-wk__title">${esc(w.title)}</span><span class="lb-wk__meta t-footnote t-2">${esc(KIND[a.lang][w.kind] || w.kind)}${w.year ? ' · ' + w.year : ''}</span>${tag}`;
     if (!w.read_on && !w.lines) return linked(w) || r.free ? `<a class="lb-wk pressable" href="#/library/book/${w.id}">${head}</a>` : `<div class="lb-wk lb-wk--plain">${head}</div>`;
     // A "Read on …" card: title, our note, one or two famous lines, the link out (admin decision, 9 Dec 2026).
@@ -216,7 +218,7 @@ function writerPage(lib, id) {
       ${w.note ? `<p class="lb-card__note">${inline(w.note)}</p>` : ''}
       ${lines}${more}
       ${!hasText(w) && !w.read_on && !w.chapter ? `<p class="lb-card__off t-footnote t-3">${t.offline}</p>` : ''}
-      <div class="lb-card__actions">${hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${t.read}</a>` : readOnButtons(w, lib, { first: true })}${w.chapter ? `<a class="btn btn--secondary" href="${w.chapter}">${icon('note')} ${a.lang === 'hi' ? 'नोट्स' : 'Notes'}</a>` : ''}</div>
+      <div class="lb-card__actions">${hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${w.full_text?.form === 'summary' ? t.readSummary : t.read}</a>` : readOnButtons(w, lib, { first: true })}${w.chapter ? `<a class="btn btn--secondary" href="${w.chapter}">${icon('note')} ${a.lang === 'hi' ? 'नोट्स' : 'Notes'}</a>` : ''}</div>
     </article>`;
   };
   return {
