@@ -57,7 +57,8 @@ self.addEventListener('fetch', (event) => {
   // Navigations: serve the cached shell (hash routing means one HTML document)
   if (request.mode === 'navigate') { event.respondWith(shellFirst(request)); return; }
   if (path === 'data/users.json') { event.respondWith(networkFirst(request, CONTENT)); return; } // approvals must show up at once
-  if (FRESH.has(path)) { event.respondWith(freshFirst(request, CONTENT)); return; }
+  // Dictionary and glossary letter files: network-first too, so a richer entry shows on the first open, not the second.
+  if (FRESH.has(path) || path.startsWith('data/dictionary/') || path.startsWith('data/glossary/')) { event.respondWith(freshFirst(request, CONTENT)); return; }
   if (path.startsWith('vendor/')) { event.respondWith(cacheFirst(request, LIBS)); return; }
   if (path.startsWith('content/') || path.startsWith('data/')) { event.respondWith(staleWhileRevalidate(request, CONTENT)); return; }
   // Everything else in the shell: cache, falling back to network (and cache it for next time)
