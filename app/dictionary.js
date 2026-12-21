@@ -52,16 +52,30 @@ export function senseFor(e, subject) {
   return e.senses.find((s) => s.subject && s.subject === subject) || e.senses.find((s) => !s.subject) || e.senses[0];
 }
 
-const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi', 'hindi-foundations': 'हिन्दी भाषा की नींव', 'english-foundations': 'Foundations of English', ielts: 'IELTS', 'pursuit-ai': 'AI', 'econ-first-principles': 'Economics' };
+const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', 'english-elective': 'English Elective', history: 'History', 'feynman-1': 'Feynman Lectures', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi', 'hindi-foundations': 'हिन्दी भाषा की नींव', 'english-foundations': 'Foundations of English', ielts: 'IELTS', 'pursuit-ai': 'AI', 'econ-first-principles': 'Economics' };
 export const subjectName = (id) => SUBJECT_NAMES[id] || id;
 
-/** One entry as HTML: used by the sheet (compact) and the entry page (full). */
-export function entryHtml(e, { subject = null, full = false } = {}) {
+const isHindi = (e) => /[\u0900-\u097F]/.test(e.word);
+/** Labels in the entry's own language (Hindi words get Hindi labels). */
+const LABELS = {
+  en: { story: 'Word story', similar: 'Similar', opposite: 'Opposite', shades: 'How they differ:', goes: 'Goes with', forms: 'Forms:' },
+  hi: { story: 'शब्द की कहानी', similar: 'पर्यायवाची', opposite: 'विलोम', shades: 'अंतर:', goes: 'ऐसे प्रयोग होता है', forms: 'रूप:' },
+};
+
+/** One entry as HTML: used by the sheet (compact) and the entry page (full).
+ *  `link(word)` (entry page only) returns the route of another entry with that word, so similar and opposite words open it. */
+export function entryHtml(e, { subject = null, full = false, link = null } = {}) {
   if (e.kind === 'quote') return quoteHtml(e);
+  const L = LABELS[isHindi(e) ? 'hi' : 'en'];
   const main = senseFor(e, subject);
   const senses = full ? e.senses : [main];
   const meta = [e.pos, e.say ? `say ${e.say}` : ''].filter(Boolean).map(esc).join(' · ');
   const list = (label, arr) => (arr?.length ? `<p class="dict__line"><span class="dict__label">${label}</span> ${arr.map(esc).join(', ')}</p>` : '');
+  const chips = (label, arr, cls) => (arr?.length ? `<div class="dict__words ${cls}"><span class="dict__label">${label}</span><span class="dict__chips">${arr.map((w) => {
+    const href = link?.(w);
+    return href ? `<a class="dict__w is-link" href="${esc(href)}">${esc(w)}</a>` : `<span class="dict__w">${esc(w)}</span>`;
+  }).join('')}</span></div>` : '');
+  const syn = full ? e.synonyms : e.synonyms?.slice(0, 4);
   return `<div class="dict-entry">
     <div class="dict__head"><span class="dict__word">${esc(e.word)}</span>${sayBtn(e)}<span class="chip chip--outline dict__kind">${esc(KINDS[e.kind] || e.kind)}</span></div>
     ${meta ? `<p class="dict__meta">${meta}</p>` : ''}
@@ -71,7 +85,12 @@ export function entryHtml(e, { subject = null, full = false } = {}) {
       <div>${s.subject && full ? `<span class="dict__subject">${esc(subjectName(s.subject))}</span> ` : ''}${esc(s.meaning)}
       ${s.example ? `<p class="dict__example">${esc(s.example)}</p>` : ''}</div></div>`).join('')}
     ${!full && e.senses.length > 1 ? `<p class="dict__more">${e.senses.length - 1} more meaning${e.senses.length > 2 ? 's' : ''} in the Dictionary</p>` : ''}
-    ${list('Similar:', e.synonyms)}${list('Opposite:', e.opposites)}${full ? list('Forms:', e.forms) : ''}
+    ${chips(L.similar, syn, 'dict__words--syn')}
+    ${full && e.shades ? `<p class="dict__shades"><span class="dict__label">${L.shades}</span> ${esc(e.shades)}</p>` : ''}
+    ${chips(L.opposite, e.opposites, 'dict__words--opp')}
+    ${full && e.goes_with?.length ? `<div class="dict__goes"><span class="dict__label">${L.goes}</span><ul>${e.goes_with.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
+    ${e.origin ? `<div class="dict__story"><span class="dict__story-k">${L.story}</span><p>${esc(e.origin)}</p></div>` : ''}
+    ${full ? list(L.forms, e.forms) : ''}
     ${e.tip ? `<p class="dict__tip">${esc(e.tip)}</p>` : ''}
   </div>`;
 }

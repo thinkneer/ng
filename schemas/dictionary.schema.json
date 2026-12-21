@@ -119,14 +119,34 @@
             "items": {
               "type": "string"
             },
-            "maxItems": 6
+            "maxItems": 8,
+            "description": "Similar words, closest first (Hindi: पर्यायवाची)."
+          },
+          "shades": {
+            "type": "string",
+            "maxLength": 260,
+            "description": "How the similar words differ from this one and from each other (which is stronger, more formal, used where)."
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 260,
+            "description": "Word story: where the word comes from and how its parts make the meaning (Latin/Greek roots; Hindi: तत्सम/तद्भव/देशज/विदेशज and the source word). Only what is well established."
+          },
+          "goes_with": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 6,
+            "description": "Words it is often used with (collocations), as short phrases: 'deeply abhor', 'abhor violence'."
           },
           "opposites": {
             "type": "array",
             "items": {
               "type": "string"
             },
-            "maxItems": 4
+            "maxItems": 6,
+            "description": "Opposite words (Hindi: विलोम)."
           },
           "forms": {
             "type": "array",

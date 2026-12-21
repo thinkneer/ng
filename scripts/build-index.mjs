@@ -749,6 +749,7 @@ for (const r of dictRefs) {
 const wordIndex = (bk) => [...bk.entries.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })).map((e) => ({
   id: e.id, w: e.word, k: e.kind, ...(e.pos ? { p: e.pos } : {}), s: e.short, ...(e.kind === 'quote' ? { by: e.by, from: e.from } : {}),
   sub: [...new Set(e.senses.map((x) => x.subject).filter(Boolean))], cls: [...new Set(e.senses.flatMap((x) => x.classes || []))],
+  ...(e.synonyms?.length ? { y: e.synonyms } : {}), ...(e.origin ? { o: 1 } : {}),
   ...(bk.seen.get(e.id) ? { seen: bk.seen.get(e.id) } : {}),
 }));
 const dictIndex = wordIndex(books.get('dictionary'));
