@@ -22875,6 +22875,44 @@
                   "marks_group": null,
                   "chapters": [
                     {
+                      "id": "ch-00",
+                      "number": 0,
+                      "title": "Economics in Sixteen Ideas",
+                      "unit": "I",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Stage 1 · The map of the book",
+                      "summary": "Scarcity, the margin and trade · prices as signals, demand and supply, competition and market failure · GDP, growth and recessions · money, inflation, interest and banks · central banks and governments",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 7,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "numerical": 3,
+                        "figure": 1,
+                        "draw": 1,
+                        "fill": 1,
+                        "graph": 2,
+                        "mnemonic": 2,
+                        "explain": 2
+                      },
+                      "words": 4414,
+                      "read_minutes": 18,
+                      "cards": 14,
+                      "mnemonics": 4
+                    },
+                    {
                       "id": "ch-01",
                       "number": 1,
                       "title": "Scarcity, Choice and Opportunity Cost",
@@ -23176,11 +23214,11 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
-                "chapters": 20
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
+                "chapters": 21
               },
               "exam_mode": "built"
             }

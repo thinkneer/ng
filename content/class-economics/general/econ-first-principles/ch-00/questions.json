@@ -1,0 +1,690 @@
+[
+ {
+  "id": "efp-0-q01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Estimate-style",
+  "stem": "An economy grows steadily at 2 % a year. About how long does its output take to double?",
+  "options": [
+   "7 years",
+   "20 years",
+   "35 years",
+   "70 years"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Rule of 70: $70\\div2=35$ years. (d) is the time at 1 %.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "A savings account pays 4 % a year while prices rise 5 % a year. What happens to what your savings can buy?",
+  "options": [
+   "It rises by about 4 % a year",
+   "It rises by about 9 % a year",
+   "It falls by about 1 % a year",
+   "It stays the same"
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Real rate ≈ quoted − inflation $=4-5=-1$ %. The balance grows, but prices grow faster.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Which of these is a public good?",
+  "options": [
+   "A cinema ticket",
+   "A lighthouse's light",
+   "A school uniform",
+   "A taxi ride"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Every passing ship gets the light whether it pays or not, and one ship's use does not use it up, so no firm can charge for it. The others can be sold to one buyer at a time.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Which is the common rule of thumb for a recession?",
+  "options": [
+   "Inflation above 6 %",
+   "Two quarters in a row of falling GDP",
+   "Unemployment above 10 %",
+   "A fall in the stock market"
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** A recession means output is falling; the news usually calls it one after two quarters in a row of falling real GDP.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** A cap on rents set below the market rent leads to long waiting lists for flats.<br>**Reason (R):** At a capped price, the number of flats people want is larger than the number landlords offer.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both true, and R explains A: the shortage at the capped rent cannot show up as a higher price, so it shows up as waiting lists.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "**Assertion (A):** When a bank makes a loan, it hands the borrower other customers' savings.<br>**Reason (R):** Most of the money people hold is bank deposits rather than notes and coins.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, A is false: a loan creates a new deposit in the borrower's account, new money that did not exist before.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Estimate-style",
+  "stem": "A country's output grows 3.5 % a year. Use the rule of 70 to say when it doubles and when it is four times as large.",
+  "model_answer": "**Approach:** years to double ≈ 70 ÷ growth rate; four times = two doublings.\n\n$$\\frac{70}{3.5}=20\\text{ years to double}$$\n\n$$\\boxed{\\text{four times in about }40\\text{ years}}$$\n\n**Check:** $1.035^{20}\\approx1.99$. ✓\n\n:::tip A complete answer shows\n- 20 years to double\n- 40 years to quadruple\n:::\n\n**Where people slip:** dividing 70 by 0.035 instead of by 3.5.",
+  "scheme": [
+   {
+    "step": "Doubling 70 ÷ 3.5 = 20 years",
+    "marks": 1
+   },
+   {
+    "step": "Four times = two doublings ≈ 40 years",
+    "marks": 1
+   }
+  ],
+  "hint": "Four times is two doublings.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "A village trades 100 different goods. Without money, how many swap rates would people need to know? How many prices with money?",
+  "model_answer": "**Approach:** barter needs one rate for every pair of goods; money needs one price per good.\n\n$$\\frac{100\\times99}{2}=4\\,950\\text{ swap rates}$$\n\n$$\\boxed{\\text{with money: }100\\text{ prices}}$$\n\nThat is why money became the <mark>unit of account</mark>.\n\n:::tip A complete answer shows\n- 4 950 pairs\n- 100 prices with money\n:::\n\n**Where people slip:** counting each pair twice (9 900).",
+  "scheme": [
+   {
+    "step": "4 950 swap rates",
+    "marks": 1
+   },
+   {
+    "step": "100 prices with money",
+    "marks": 1
+   }
+  ],
+  "hint": "Count the pairs: each good with each other good, once.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "Field-style",
+  "stem": "Headline: \"Tomato prices treble after heavy rain floods fields.\" Which side of the market moved, which way, and why did the price rise so much?",
+  "model_answer": "**Approach:** ask whether buyers or growers changed.\n\nThe rain destroyed crops, so <u>supply fell</u>: fewer tomatoes at every price. Buyers have few substitutes for tomatoes in daily cooking, so demand is <mark>inelastic</mark> and the price must rise a lot before enough buyers cut back.\n\n:::tip A complete answer shows\n- supply fell (decrease)\n- low elasticity explains the big rise\n:::\n\n**Where people slip:** blaming buyers; nobody wanted tomatoes less.",
+  "scheme": [
+   {
+    "step": "Supply fell",
+    "marks": 1
+   },
+   {
+    "step": "Inelastic demand explains the size",
+    "marks": 1
+   }
+  ],
+  "hint": "Did people stop wanting tomatoes, or did tomatoes become harder to grow?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "A district's unemployment rate fell from 8 % to 6 % in a year, yet no new jobs were created. How is this possible?",
+  "model_answer": "**Approach:** the rate counts only people who are looking for work.\n\nIf some job-seekers <u>gave up looking</u> (or went back to study), they leave the count altogether: the unemployed fall and so does the rate, with <mark>no one finding work</mark>.\n\n:::tip A complete answer shows\n- only active job-seekers count\n- giving up lowers the rate\n:::\n\n**Where people slip:** reading a falling rate as more jobs.",
+  "scheme": [
+   {
+    "step": "Only those looking are counted",
+    "marks": 1
+   },
+   {
+    "step": "Discouraged workers drop out, rate falls",
+    "marks": 1
+   }
+  ],
+  "hint": "Who counts as unemployed?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "Lecture-style",
+  "stem": "Water keeps us alive; diamonds do not. Yet diamonds cost far more. Explain with the idea of the margin, and say when a glass of water could cost more than a diamond.",
+  "model_answer": "**Approach:** price follows the value of the next unit.\n\nEach extra unit of a thing is worth less than the one before. Water is <u>plentiful</u>, so the next glass adds little: its <u>marginal value</u> is low and so is its price, though the <u>total value</u> of all water is enormous. Diamonds are <u>rare</u>, so the next one adds a lot.\n\nLost in a desert with one diamond and no water, the next glass would be worth <mark>far more than any diamond</mark>.\n\n:::tip A complete answer shows\n- marginal vs total value\n- plentiful water, rare diamonds\n- desert reversal\n:::\n\n**Where people slip:** saying diamonds are more useful.",
+  "scheme": [
+   {
+    "step": "Price follows the next unit's value",
+    "marks": 1
+   },
+   {
+    "step": "Applied to water and diamonds",
+    "marks": 1
+   },
+   {
+    "step": "Scarce water reverses it",
+    "marks": 1
+   }
+  ],
+  "hint": "Think of the next glass, not all water.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Field-style",
+  "stem": "Three cafés open on a street where one café used to make large profits. (a) What happens to prices and profits? (b) A medicine maker earns very high profits for fifteen years. What is probably keeping rivals out?",
+  "model_answer": "**Approach:** profits attract entry; entry pushes price towards cost.\n\n**(a)** The newcomers must win customers, usually by <u>charging less</u>, so prices fall until profits are back to ordinary levels: <mark>competition pulls price towards cost</mark>.\n\n**(b)** Something blocks entry: most likely a <u>patent</u>, which gives one maker the sole right to the medicine for a period. A licence, a network or sheer size can do the same.\n\n:::tip A complete answer shows\n- entry lowers prices\n- profits fall to normal\n- patent or other barrier\n:::\n\n**Where people slip:** thinking high profits prove the firm is simply better.",
+  "scheme": [
+   {
+    "step": "Prices fall as sellers enter",
+    "marks": 1
+   },
+   {
+    "step": "Profits back to normal",
+    "marks": 1
+   },
+   {
+    "step": "Barrier named: patent",
+    "marks": 1
+   }
+  ],
+  "hint": "What does a large profit tell other businesses?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "No company in your town sells street lighting. Explain why, name the kind of good, and say how it gets paid for.",
+  "model_answer": "**Approach:** can anyone be charged for using it?\n\nOnce a street is lit, <u>everyone</u> walking down it gets the light, paid or not, and one walker's use does not use it up. No firm can charge, so none supplies it: it is a <mark>public good</mark>. Markets make too little of such goods, so the <u>government pays from taxes</u> (here, the municipality).\n\n:::tip A complete answer shows\n- cannot exclude non-payers\n- named a public good\n- paid by taxes\n:::\n\n**Where people slip:** saying nobody wants street lights; everyone does, but nobody can be charged.",
+  "scheme": [
+   {
+    "step": "Non-payers cannot be kept out",
+    "marks": 1
+   },
+   {
+    "step": "Public good named",
+    "marks": 1
+   },
+   {
+    "step": "Funded by taxes",
+    "marks": 1
+   }
+  ],
+  "hint": "Could a company stop someone who has not paid from using the light?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "Lecture-style",
+  "stem": "Give one everyday example of each of money's three jobs, and explain why a ₹500 note, which is only paper, has value.",
+  "model_answer": "**Approach:** pay, price, park; value from trust.\n\n- <u>Pay</u> (medium of exchange): buying vegetables with a note.\n- <u>Price</u> (unit of account): comparing a ₹40 notebook with a ₹200 book.\n- <u>Park</u> (store of value): keeping ₹500 to spend next month.\n\nThe note has value because people <mark>trust that others will accept it</mark>, and the government accepts it for taxes. It is worth exactly what it can buy.\n\n:::tip A complete answer shows\n- three jobs with examples\n- trust and tax acceptance\n:::\n\n**Where people slip:** saying the note is backed by gold.",
+  "scheme": [
+   {
+    "step": "Three jobs with examples",
+    "marks": 2
+   },
+   {
+    "step": "Value from trust and acceptance",
+    "marks": 1
+   }
+  ],
+  "hint": "Why would a shopkeeper take it from you?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q15",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: the shortage from a rent cap",
+  "stem": "In a city, flats wanted $Q_d=100-2P$ and flats offered $Q_s=20+2P$ (Q in thousands, P = monthly rent in ₹ thousand). (a) Find the market rent and number of flats. (b) The city caps rent at ₹12 000. Find flats wanted, flats offered and the shortage. (c) How does the shortage show up? (d) What would people pay, under the table, for the flats that are offered?",
+  "model_answer": "**Approach:** equilibrium where $Q_d=Q_s$; a cap below it leaves a gap.\n\n**Given:** $Q_d=100-2P$, $Q_s=20+2P$.<br>**To find:** equilibrium, shortage, black-market rent.\n\n**(a)**\n\n$$100-2P=20+2P\\Rightarrow P=20$$\n\nRent ₹20 000, 60 thousand flats.\n\n**(b)** At $P=12$:\n\n$$Q_d=76,\\quad Q_s=44$$\n\n$$\\boxed{\\text{shortage}=32\\text{ thousand flats}}$$\n\n**(c)** Not as a higher rent, which is not allowed, but as <u>waiting lists, queues and favours</u>.\n\n**(d)** For only 44 thousand flats, the last buyer would pay $100-2P=44$, so $P=28$: about <mark>₹28 000, more than the free-market ₹20 000</mark>.\n\n**Check:** both curves give 60 at $P=20$. ✓\n\n:::tip A complete answer shows\n- equilibrium ₹20 000, 60 thousand\n- 76 wanted, 44 offered, 32 short\n- queues, not prices\n- ₹28 000 under the table\n:::\n\n**Where people slip:** thinking the cap makes flats cheaper for everyone; 16 thousand fewer are offered.\n\n**Going further:** what happens to the 44 thousand flats over ten years if landlords earn too little to repair them?",
+  "scheme": [
+   {
+    "step": "Equilibrium P = 20, Q = 60",
+    "marks": 1
+   },
+   {
+    "step": "Qd = 76 and Qs = 44",
+    "marks": 1
+   },
+   {
+    "step": "Shortage 32 thousand",
+    "marks": 1
+   },
+   {
+    "step": "Shows as queues and waiting lists",
+    "marks": 1
+   },
+   {
+    "step": "Black-market rent ₹28 000",
+    "marks": 1
+   }
+  ],
+  "hint": "Put P = 12 in both equations.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q16",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Estimate-style",
+  "topic": "First principles: what a deposit really earns",
+  "stem": "You put ₹1 lakh in a deposit at 7 % a year for 10 years, compounding yearly. Prices rise 6 % a year. (a) Find the amount after 10 years. (b) Find what it can buy in today's rupees. (c) Compare with the rule 'real rate ≈ 7 − 6 = 1 %'. (d) What if inflation were 8 %?",
+  "model_answer": "**Approach:** grow the money at 7 %, shrink its buying power at 6 %.\n\n**Given:** ₹1 lakh, 7 %, 6 %, 10 years.<br>**To find:** nominal and real value.\n\n**(a)**\n\n$$1\\times1.07^{10}=1.967\\text{ lakh}$$\n\n**(b)**\n\n$$\\frac{1.967}{1.06^{10}}=\\frac{1.967}{1.791}$$\n\n$$\\boxed{\\approx1.098\\text{ lakh in today's rupees}}$$\n\n**(c)** At 1 % a year: $1.01^{10}=1.105$ lakh, close to 1.098: the simple rule is a good guide when rates are small.\n\n**(d)** Real rate ≈ $7-8=-1$ %: the ₹1.97 lakh would buy <mark>less than ₹1 lakh buys today</mark> (about 0.91 lakh).\n\n**Check:** the balance nearly doubles, but most of the gain is eaten by prices.\n\n:::tip A complete answer shows\n- ₹1.967 lakh nominal\n- ≈ ₹1.10 lakh real\n- 1 % rule close\n- negative real rate at 8 %\n:::\n\n**Where people slip:** stopping at ₹1.97 lakh and calling it a near-doubling.",
+  "scheme": [
+   {
+    "step": "1.07¹⁰ = 1.967",
+    "marks": 1
+   },
+   {
+    "step": "Divide by 1.06¹⁰ = 1.791",
+    "marks": 1
+   },
+   {
+    "step": "≈ ₹1.098 lakh real",
+    "marks": 1
+   },
+   {
+    "step": "Rule of thumb compared",
+    "marks": 1
+   },
+   {
+    "step": "8 % inflation: real loss",
+    "marks": 1
+   }
+  ],
+  "hint": "Grow the money first, then divide by how much prices have grown.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q17",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Estimate-style",
+  "topic": "First principles: small differences in growth",
+  "stem": "Two countries start with the same income per person, 100. A grows 7 % a year, B 4 %. (a) Find each one's doubling time by the rule of 70 and check A exactly. (b) Find each one's income after 30 years. (c) How many times richer is A than B then? (d) What lasting source of growth must A have?",
+  "model_answer": "**Approach:** growth compounds; the rule of 70 estimates doubling time.\n\n**(a)** A: $70\\div7=10$ years (exact: $\\ln2/\\ln1.07=10.2$). B: $70\\div4=17.5$ years.\n\n**(b)**\n\n$$A: 100\\times1.07^{30}\\approx761$$\n\n$$B: 100\\times1.04^{30}\\approx324$$\n\n**(c)**\n\n$$\\boxed{\\frac{761}{324}\\approx2.3\\text{ times}}$$\n\nA gap of 3 points a year becomes <mark>more than double the income</mark> in one working life.\n\n**(d)** Rising <u>productivity</u>: more output per hour from better tools, skills and organisation.\n\n**Check:** A doubles three times in 30 years: $100\\to800$, close to 761. ✓\n\n:::tip A complete answer shows\n- 10 and 17.5 years\n- 761 and 324\n- about 2.3 times\n- productivity\n:::\n\n**Where people slip:** adding 3 % a year for 30 years (90 %) instead of compounding.",
+  "scheme": [
+   {
+    "step": "Doubling times 10 and 17.5",
+    "marks": 1
+   },
+   {
+    "step": "A ≈ 761",
+    "marks": 1
+   },
+   {
+    "step": "B ≈ 324",
+    "marks": 1
+   },
+   {
+    "step": "Ratio ≈ 2.3",
+    "marks": 1
+   },
+   {
+    "step": "Productivity named",
+    "marks": 1
+   }
+  ],
+  "hint": "Three doublings at 7 % in 30 years.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q18",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: elasticity and a seller's revenue",
+  "stem": "A seller raises prices by 10 %. (a) For home electricity, the quantity bought falls 2 %. (b) For one brand of biscuits, it falls 25 %. For each, find the elasticity and the change in revenue. (c) Explain the difference. (d) Why do prices of necessities often rise fastest?",
+  "model_answer": "**Approach:** elasticity = % change in quantity ÷ % change in price; revenue = price × quantity.\n\n**(a)** Electricity:\n\n$$\\frac{-2}{10}=-0.2$$\n\n$$1.10\\times0.98=1.078\\Rightarrow+7.8\\%\\text{ revenue}$$\n\n**(b)** Biscuits:\n\n$$\\frac{-25}{10}=-2.5$$\n\n$$\\boxed{1.10\\times0.75=0.825\\Rightarrow-17.5\\%}$$\n\n**(c)** Homes have <u>no substitute</u> for electricity; other biscuit brands are <u>close substitutes</u>.\n\n**(d)** Where buyers have no alternative, a price rise loses few sales, so <mark>sellers gain by raising prices</mark> there.\n\n:::tip A complete answer shows\n- −0.2, +7.8 %\n- −2.5, −17.5 %\n- substitutes explain it\n- necessities: inelastic\n:::\n\n**Where people slip:** calling the biscuit price rise good for the seller because the price went up.",
+  "scheme": [
+   {
+    "step": "Electricity elasticity −0.2",
+    "marks": 1
+   },
+   {
+    "step": "Revenue +7.8 %",
+    "marks": 1
+   },
+   {
+    "step": "Biscuits −2.5, revenue −17.5 %",
+    "marks": 1
+   },
+   {
+    "step": "Substitutes explain",
+    "marks": 1
+   },
+   {
+    "step": "Necessities reasoning",
+    "marks": 1
+   }
+  ],
+  "hint": "Multiply the price factor by the quantity factor.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q19",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "Field-style",
+  "topic": "First principles: pricing in the harm",
+  "stem": "A brick kiln sells bricks at ₹8 each (its cost). Its smoke does ₹2 of harm per brick to the village downwind. Buyers want $Q=3-0.25P$ million bricks a month. (a) How many bricks are made, and what is the monthly harm? (b) A tax of ₹2 a brick is charged. Find the new price, quantity and harm. (c) How much tax is raised? (d) Why is this better than banning the kiln?",
+  "model_answer": "**Approach:** the market leaves out the harm; a tax equal to it puts it back.\n\n**(a)** At ₹8:\n\n$$Q=3-2=1\\text{ million}$$\n\nHarm $=1\\text{ million}\\times2=$ ₹20 lakh a month.\n\n**(b)** Price ₹10:\n\n$$Q=3-2.5=0.5\\text{ million}$$\n\n$$\\boxed{\\text{harm}=₹10\\text{ lakh a month}}$$\n\n**(c)** $0.5\\text{ million}\\times2=$ ₹10 lakh, enough to <u>compensate the village</u> for the harm that remains.\n\n**(d)** Buyers still get bricks they value at more than the <mark>full cost</mark> (₹10); a ban would lose those useful bricks too.\n\n**Check:** full cost = price + cost to others = 8 + 2 = ₹10. ✓\n\n:::tip A complete answer shows\n- 1 million, ₹20 lakh harm\n- ₹10, 0.5 million, ₹10 lakh harm\n- ₹10 lakh tax\n- full cost logic, not a ban\n:::\n\n**Where people slip:** thinking the tax must stop all harm; it prices it in.",
+  "scheme": [
+   {
+    "step": "1 million bricks, ₹20 lakh harm",
+    "marks": 1
+   },
+   {
+    "step": "New price ₹10",
+    "marks": 1
+   },
+   {
+    "step": "0.5 million, ₹10 lakh harm",
+    "marks": 1
+   },
+   {
+    "step": "Tax ₹10 lakh",
+    "marks": 1
+   },
+   {
+    "step": "Why not a ban",
+    "marks": 1
+   }
+  ],
+  "hint": "The full cost of a brick is its price plus the harm.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q20",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: counting the unemployed",
+  "stem": "In a town of working age, 560 people have jobs, 40 are looking for work, and 400 are students, homemakers, retired or have stopped looking. (a) Find the labour force and the unemployment rate. (b) Ten job-seekers give up looking. Find the new rate. (c) Instead, a factory hires 10 of the job-seekers. Find the rate. (d) Why should a reader of the news ask which of (b) or (c) happened?",
+  "model_answer": "**Approach:** labour force = employed + those looking; rate = looking ÷ labour force.\n\n**(a)** Labour force $=600$;\n\n$$\\frac{40}{600}=6.7\\%$$\n\n**(b)**\n\n$$\\frac{30}{590}=5.1\\%$$\n\n**(c)**\n\n$$\\boxed{\\frac{30}{600}=5.0\\%}$$\n\n**(d)** The rate falls almost the same in both, but only (c) means <mark>more people at work</mark>. Check the number employed, not just the rate.\n\n:::tip A complete answer shows\n- labour force 600, 6.7 %\n- give-up case 5.1 %\n- hiring case 5.0 %\n- read employment too\n:::\n\n**Where people slip:** counting students and retired people as unemployed.",
+  "scheme": [
+   {
+    "step": "Labour force 600",
+    "marks": 1
+   },
+   {
+    "step": "6.7 %",
+    "marks": 1
+   },
+   {
+    "step": "5.1 % after giving up",
+    "marks": 1
+   },
+   {
+    "step": "5.0 % after hiring",
+    "marks": 1
+   },
+   {
+    "step": "Why the cause matters",
+    "marks": 1
+   }
+  ],
+  "hint": "Those not looking are outside the labour force.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q21",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "First principles: a bank's cash and a run",
+  "stem": "A bank has ₹1 000 crore of deposits and keeps 4 % as cash. (a) How much cash does it hold? (b) It lends ₹10 crore to a builder. What happens to the deposits in the economy? (c) Rumours start, and depositors ask for ₹60 crore in one day. What happens? (d) Name two things that stop runs.",
+  "model_answer": "**Approach:** a bank holds only a little cash; loans create deposits.\n\n**(a)**\n\n$$0.04\\times1\\,000=40\\text{ crore}$$\n\n**(b)** The loan adds a <u>new ₹10 crore deposit</u> to the builder's account: money that did not exist before. Repaid, it disappears.\n\n**(c)** Demand 60 against cash 40:\n\n$$\\boxed{\\text{short by }₹20\\text{ crore}}$$\n\nEven a sound bank, with good loans, cannot pay at once: a <mark>bank run</mark>.\n\n**(d)** <u>Deposit insurance</u> (so small savers need not rush) and the <u>central bank lending</u> cash to banks in trouble.\n\n:::tip A complete answer shows\n- ₹40 crore cash\n- loan creates a deposit\n- ₹20 crore short: run\n- insurance and lender of last resort\n:::\n\n**Where people slip:** assuming the bank lost the money; it is lent out, not gone.",
+  "scheme": [
+   {
+    "step": "Cash ₹40 crore",
+    "marks": 1
+   },
+   {
+    "step": "Loan creates new deposit",
+    "marks": 1
+   },
+   {
+    "step": "Short by ₹20 crore",
+    "marks": 1
+   },
+   {
+    "step": "Run explained",
+    "marks": 1
+   },
+   {
+    "step": "Two safeguards",
+    "marks": 1
+   }
+  ],
+  "hint": "Compare the cash with what is asked for.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q22",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "Estimate-style",
+  "topic": "Real growth from the news",
+  "stem": "*A news report says: \"GDP rose 11 % last year in current prices; prices rose 4 %.\"*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what is the rough real growth?",
+    "marks": 1,
+    "model_answer": "About 11 − 4 = 7 %."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what does real growth remove, and why?",
+    "marks": 1,
+    "model_answer": "The rise in prices: otherwise GDP looks bigger just because the same goods cost more."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: find real growth exactly.",
+    "marks": 1,
+    "model_answer": "1.11 ÷ 1.04 = 1.0673: 6.7 %."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: at that real rate, how long until output doubles?",
+    "marks": 1,
+    "model_answer": "70 ÷ 6.7 ≈ 10.4 years."
+   }
+  ],
+  "model_answer": "**Approach:** real growth = nominal growth with price rises taken out.\n\n**(i)** ≈ 7 %.\n\n**(ii)** Removes inflation so only <u>more goods and services</u> count.\n\n**(iii)**\n\n$$\\frac{1.11}{1.04}=1.0673$$\n\n$$\\boxed{6.7\\%}$$\n\n**(iv)** $70\\div6.7\\approx$ <mark>10 years</mark> to double.\n\n:::tip A complete answer shows\n- ≈ 7 %\n- prices removed\n- 6.7 % exact\n- ≈ 10 years\n:::\n\n**Where people slip:** subtracting is close, but dividing the factors is exact.",
+  "scheme": [
+   {
+    "step": "≈ 7 %",
+    "marks": 1
+   },
+   {
+    "step": "Why remove prices",
+    "marks": 1
+   },
+   {
+    "step": "6.7 %",
+    "marks": 1
+   },
+   {
+    "step": "≈ 10 years",
+    "marks": 1
+   }
+  ],
+  "hint": "Divide the two growth factors.",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q23",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Field-style",
+  "topic": "A central bank decides",
+  "stem": "*Inflation in a country has run at 7 % for six months; the central bank's target is 4 %, with a band of 2 to 6 %.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: which way should the policy rate move, and why?",
+    "marks": 1,
+    "model_answer": "Up: inflation is above the band, so borrowing must get dearer to slow spending."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: what must the bank assume about the next two years?",
+    "marks": 1,
+    "model_answer": "A forecast of inflation, because the full effect of the change arrives over about two years."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: put loans, prices and jobs in the order they feel the change.",
+    "marks": 1,
+    "model_answer": "Loan rates within weeks; then prices and jobs over the next one to two years."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: the bank raises rates too far. What is the risk?",
+    "marks": 1,
+    "model_answer": "Spending falls too much: slower growth or a recession, with jobs lost."
+   }
+  ],
+  "model_answer": "**Approach:** a higher rate slows spending, with a long delay.\n\n**(i)** <u>Raise</u> the rate.\n\n**(ii)** It acts on a <u>forecast</u>, not today's number.\n\n**(iii)** Loans first, then prices and jobs: <mark>up to about two years</mark>.\n\n**(iv)** Too far: a slowdown or recession.\n\n:::tip A complete answer shows\n- raise\n- forecast\n- loans → prices, jobs\n- overshoot risk\n:::\n\n**Where people slip:** expecting prices to fall the month after the rate rises.",
+  "scheme": [
+   {
+    "step": "Raise",
+    "marks": 1
+   },
+   {
+    "step": "Forecast",
+    "marks": 1
+   },
+   {
+    "step": "Order of effects",
+    "marks": 1
+   },
+   {
+    "step": "Overshoot risk",
+    "marks": 1
+   }
+  ],
+  "hint": "Which gets dearer first when the rate rises?",
+  "chapter": "ch-00"
+ },
+ {
+  "id": "efp-0-q24",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "Estimate-style",
+  "topic": "A government's budget",
+  "stem": "*A government spends 50 and collects 44 in taxes this year (in ₹ lakh crore). Its debt at the start was 80, and GDP was 100. Next year GDP is 110 in current prices.*",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Model: what is the deficit?",
+    "marks": 1,
+    "model_answer": "50 − 44 = 6."
+   },
+   {
+    "id": "ii",
+    "stem": "Assumptions: how is the deficit covered?",
+    "marks": 1,
+    "model_answer": "By borrowing, which adds to the debt."
+   },
+   {
+    "id": "iii",
+    "stem": "Work it out: find debt as a share of GDP before and after.",
+    "marks": 1,
+    "model_answer": "Before 80/100 = 80 %; after 86/110 = 78 %."
+   },
+   {
+    "id": "iv",
+    "stem": "What if: the deficit were covered by printing money instead. Who pays?",
+    "marks": 1,
+    "model_answer": "Everyone holding rupees, through higher prices: inflation."
+   }
+  ],
+  "model_answer": "**Approach:** deficit = spending − taxes; it adds to debt.\n\n**(i)** Deficit 6.\n\n**(ii)** Borrowed; debt becomes 86.\n\n**(iii)**\n\n$$\\frac{80}{100}=80\\%,\\quad\\frac{86}{110}\\approx78\\%$$\n\nThe share <u>can fall</u> even with a deficit when GDP grows faster than the debt.\n\n**(iv)** Printing means <mark>inflation</mark>: taxes, borrowing or inflation, always.\n\n:::tip A complete answer shows\n- deficit 6\n- borrowed, debt 86\n- 80 % → 78 %\n- printing → inflation\n:::\n\n**Where people slip:** assuming a deficit must raise the debt share.",
+  "scheme": [
+   {
+    "step": "Deficit 6",
+    "marks": 1
+   },
+   {
+    "step": "Borrowing, debt 86",
+    "marks": 1
+   },
+   {
+    "step": "80 % to 78 %",
+    "marks": 1
+   },
+   {
+    "step": "Inflation pays",
+    "marks": 1
+   }
+  ],
+  "hint": "Debt next year = debt + deficit.",
+  "chapter": "ch-00"
+ }
+]
