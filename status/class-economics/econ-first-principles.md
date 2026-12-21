@@ -17,8 +17,9 @@ I Thinking like an economist (1–3) · II How markets work (4–8) · III When 
 ## Done
 - 21 Dec 2026: class set up (data/classes.json, app support, schemas), roadmap, subject plan, Ch 1 *Scarcity, Choice and Opportunity Cost* (notes, must know, key equations, 12 cards, 24 problems), 5 new Dictionary entries (sunk cost, incentive, marginal benefit, command economy, specialisation) + an economics sense of marginal cost.
 
+- 21 Dec 2026: Ch 0 *Economics in Sixteen Ideas*, a one-sitting map of the book built from the admin's X post (@BookNoteApp, "Economics Explained in 8 Pages", sent as 8 screenshots): the same sixteen ideas in our own words with Indian examples (RBI 4 % target, rupee figures), 10 redrawn SVG figures each credited "Idea from a chart by @BookNoteApp on X" (no link for students), an admin-only `x-link` card, 14 cards, 24 problems, 12 new Dictionary entries + an economics sense of division of labour. Facts checked: Smith 1776 pins, Hayek 1945 tin, rule of 70, BoE 2014 (97 % deposits, UK), RBI target 4 % ± 2 % through March 2031.
+
 ## Open
-- The admin's X post (BookNoteApp, 21 Dec 2026): waiting for its text to place it as an admin-only card in the right chapter.
 - No Big ideas timeline yet (add one with Ch 2–3: Smith 1776, Ricardo 1817, Bastiat 1850, Robbins 1932).
 - Optional SQL: `admin_create_user` / `group_save` do not list `economics` (like `ai`); only needed to create members whose class is Economics.
 
