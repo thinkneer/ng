@@ -8,7 +8,7 @@ import { store } from './store.js';
 import { data, routeFor } from './data.js';
 import { esc, icon, toast, haptic } from './ui.js';
 
-export const LOCKED_CLASSES = ['ai', 'feynman', 'hvac'];
+export const LOCKED_CLASSES = ['ai', 'feynman', 'hvac', 'economics'];
 export const PER_WINDOW = 2;
 export const WINDOW_MS = 4 * 3600 * 1000;
 

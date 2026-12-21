@@ -52,7 +52,7 @@ export function senseFor(e, subject) {
   return e.senses.find((s) => s.subject && s.subject === subject) || e.senses.find((s) => !s.subject) || e.senses[0];
 }
 
-const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi', 'hindi-foundations': 'हिन्दी भाषा की नींव', 'english-foundations': 'Foundations of English', ielts: 'IELTS', 'pursuit-ai': 'AI' };
+const SUBJECT_NAMES = { 'hvac-mastery': 'HVAC Mastery', 'rac-iitkgp': 'RAC (IIT Kharagpur)', 'hvac-history': 'HVAC History', english: 'English', 'english-core': 'English', maths: 'Maths', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', science: 'Science', 'social-science': 'Social Science', hindi: 'Hindi', 'hindi-foundations': 'हिन्दी भाषा की नींव', 'english-foundations': 'Foundations of English', ielts: 'IELTS', 'pursuit-ai': 'AI', 'econ-first-principles': 'Economics' };
 export const subjectName = (id) => SUBJECT_NAMES[id] || id;
 
 /** One entry as HTML: used by the sheet (compact) and the entry page (full). */
