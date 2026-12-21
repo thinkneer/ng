@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/classes.schema.json",
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "classes": [
     {
       "id": "9",
@@ -421,6 +421,27 @@
               "id": "ng-llm",
               "name": "ng: Build Your Own AI Worker",
               "short": "ng",
+              "status": "live"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "econ-first-principles",
+              "name": "Economics from First Principles",
+              "short": "Economics",
               "status": "live"
             }
           ]

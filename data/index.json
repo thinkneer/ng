@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "classes": [
     {
       "id": "9",
@@ -22850,6 +22850,345 @@
       ]
     },
     {
+      "id": "economics",
+      "name": "Economics",
+      "board_year": false,
+      "status": "live",
+      "streams": [
+        {
+          "id": "general",
+          "name": "All subjects",
+          "status": "live",
+          "subjects": [
+            {
+              "id": "econ-first-principles",
+              "name": "Economics from First Principles",
+              "short": "Economics",
+              "status": "live",
+              "path": "content/class-economics/general/econ-first-principles",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "Thinking like an economist",
+                  "colour": "8C5A1E",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Scarcity, Choice and Opportunity Cost",
+                      "unit": "I",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Stage 1 · Thinking like an economist",
+                      "summary": "Scarcity and why every choice costs something · opportunity cost, seen and unseen · sunk costs and thinking at the margin · the production possibility frontier and why it bows out · what, how and for whom",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 4,
+                        "ar": 2,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 7,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "numerical": 2,
+                        "mnemonic": 3,
+                        "fill": 1,
+                        "figure": 1,
+                        "graph": 1,
+                        "steps": 1,
+                        "draw": 1,
+                        "compare": 1
+                      },
+                      "words": 3148,
+                      "read_minutes": 11,
+                      "cards": 12,
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Trade and Comparative Advantage",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Incentives and Thinking at the Margin",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "How markets work",
+                  "colour": "1F6FB2",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Demand: What Buyers Will Pay",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Supply: Costs and the Firm",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Equilibrium: How Prices Carry Information",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Elasticity: How Much People Respond",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Surplus, Taxes and Price Controls",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "When markets fail",
+                  "colour": "A23B3B",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Market Power: Monopoly and Competition",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Externalities and Public Goods",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Information, Risk and How People Really Decide",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Strategy: Game Theory",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "The whole economy",
+                  "colour": "2E7D5B",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Measuring an Economy: GDP and Its Limits",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Why Some Countries Grow Rich",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Money, Banks and Inflation",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Jobs, Cycles and Policy",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Trade, Exchange Rates and the Balance of Payments",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "India and the world",
+                  "colour": "6B3FA0",
+                  "marks": 16,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "India's Economy from 1947 to Today",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-19",
+                      "number": 19,
+                      "title": "Development, Inequality and Capabilities",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "ch-20",
+                      "number": 20,
+                      "title": "The Great Economists: How the Ideas Grew",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "8C5A1E",
+              "theory_marks": 80,
+              "internal_marks": 0,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Text, tables and figures from other books or posts: every line, example and drawing here is our own; books and good explainers are linked, never copied",
+                "Investment tips, trading or advice on what to buy: this book explains how economies work, it does not tell anyone what to do with their money"
+              ],
+              "links": {},
+              "papers": [],
+              "roadmap": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 20
+              },
+              "exam_mode": "built"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "feynman",
       "name": "Feynman Lectures",
       "board_year": false,
@@ -25359,6 +25698,7 @@
     "9/social-science": "data/patterns/class-9/social-science.json",
     "ai/ng-llm": "data/patterns/class-ai/ng-llm.json",
     "ai/pursuit-ai": "data/patterns/class-ai/pursuit-ai.json",
+    "economics/econ-first-principles": "data/patterns/class-economics/econ-first-principles.json",
     "feynman/feynman-1": "data/patterns/class-feynman/feynman-1.json",
     "hvac/hvac-history": "data/patterns/class-hvac/hvac-history.json",
     "hvac/hvac-mastery": "data/patterns/class-hvac/hvac-mastery.json",

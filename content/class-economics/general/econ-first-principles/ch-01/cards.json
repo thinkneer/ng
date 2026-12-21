@@ -1,0 +1,109 @@
+[
+  {
+    "id": "scarcity",
+    "kind": "figure",
+    "title": "Scarcity",
+    "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Many wants, few resources\" fill=\"none\" stroke=\"currentColor\"><g stroke-width=\"1.5\"><rect x=\"20\" y=\"20\" width=\"90\" height=\"110\" rx=\"8\"/><rect x=\"140\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" class=\"u\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"38\" y=\"40\">Wants</text><text x=\"30\" y=\"62\">college</text><text x=\"30\" y=\"80\">phone</text><text x=\"30\" y=\"98\">trip</text><text x=\"30\" y=\"116\">books</text><text x=\"146\" y=\"100\">Resources</text><text x=\"158\" y=\"118\">₹500</text></g><path d=\"M112,75 L136,100\" stroke=\"#E0B400\" stroke-width=\"2.5\"/></svg>",
+    "back": "Wants are larger than the resources to meet them, for the rich and the poor alike. So every choice is a trade-off.",
+    "stars": 3
+  },
+  {
+    "id": "opportunity-cost",
+    "kind": "formula",
+    "title": "Opportunity cost",
+    "tex": "\\begin{gathered}\\text{cost}=\\text{best alternative}\\\\\\text{given up}\\end{gathered}",
+    "legend": [
+      "explicit = money paid",
+      "implicit = income or time given up"
+    ],
+    "back": "Count only the best alternative, and only what differs between the paths. Costs on both paths cancel.",
+    "stars": 3
+  },
+  {
+    "id": "degree-cost",
+    "kind": "process",
+    "title": "The real cost of a degree",
+    "tex": "\\begin{gathered}6\\text{ (fees)}\\\\+\\,9\\text{ (lost pay)}\\\\=15\\text{ lakh}\\end{gathered}",
+    "back": "Fees ₹2 lakh a year and a ₹3 lakh job given up, for 3 years. Rent and food you would pay anyway are left out.",
+    "stars": 2
+  },
+  {
+    "id": "broken-window",
+    "kind": "event",
+    "title": "Bastiat's broken window (1850)",
+    "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"A broken window and the shoes never bought\" fill=\"none\" stroke=\"currentColor\"><rect x=\"25\" y=\"25\" width=\"90\" height=\"100\" stroke-width=\"2\"/><path d=\"M70,25 V125 M25,75 H115\" stroke-width=\"1\"/><path d=\"M50,45 L62,60 L48,68 L66,74\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M150,110 h55 q8,0 8,-8 v-6 q-20,-2 -32,-18 h-14 v32 z\" stroke-dasharray=\"5 4\" class=\"u\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"40\" y=\"142\">seen</text><text x=\"150\" y=\"142\">not seen</text></g></svg>",
+    "back": "The glazier's pay is seen; the shoes the shopkeeper would have bought are not. Breaking things does not make a town richer.",
+    "stars": 2
+  },
+  {
+    "id": "sunk-cost",
+    "kind": "mnemonic",
+    "title": "Sunk cost",
+    "tex": "\\text{Don't swim after a sunk boat}",
+    "back": "Money already spent is gone on every path. Decide only on what lies ahead.",
+    "stars": 3
+  },
+  {
+    "id": "margin-rule",
+    "kind": "formula",
+    "title": "Rule of the margin",
+    "tex": "\\begin{gathered}MB>MC\\Rightarrow\\text{more}\\\\MB=MC\\Rightarrow\\text{stop}\\end{gathered}",
+    "legend": [
+      "MB = benefit of one more unit",
+      "MC = cost of one more unit"
+    ],
+    "back": "Marginal benefit usually falls and marginal cost usually rises, so the best amount is in the middle.",
+    "stars": 3
+  },
+  {
+    "id": "water-diamonds",
+    "kind": "compare",
+    "title": "Water is cheap, diamonds are dear",
+    "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Plentiful water, rare diamond\" fill=\"none\" stroke=\"currentColor\"><path d=\"M60,30 C40,60 35,80 35,95 a25,25 0 0 0 50,0 C85,80 80,60 60,30 z\" class=\"u\" stroke-width=\"2\"/><path d=\"M150,60 h50 l14,16 -39,44 -39,-44 z M150,60 l11,16 h53 M161,76 l14,44 M200,60 l-11,16\" stroke=\"#E0B400\" stroke-width=\"2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"22\" y=\"140\">plenty: low MB</text><text x=\"140\" y=\"140\">rare: high MB</text></g></svg>",
+    "back": "Price follows the value of one more unit. One more litre of water adds little; one more diamond adds a lot.",
+    "stars": 2
+  },
+  {
+    "id": "ppf",
+    "kind": "figure",
+    "title": "The production possibility frontier",
+    "svg": "ref: notes#ppf-village",
+    "back": "On it: efficient. Inside: idle resources. Outside: out of reach today. Its slope is the opportunity cost.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "bowed-out",
+    "kind": "figure",
+    "title": "Why the frontier bows out",
+    "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Equal steps of wheat cost more and more cloth\" fill=\"none\" stroke=\"currentColor\"><path d=\"M25,10 V130 H230\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M25,20 Q150,20 190,130\" stroke-width=\"2.5\"/><path d=\"M60,22 H100 V30\" stroke-dasharray=\"3 3\"/><path d=\"M140,52 H175 V100\" stroke-dasharray=\"3 3\"/><path d=\"M175,52 V100\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M100,22 V30\" stroke=\"#E0B400\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"70\" y=\"45\">small</text><text x=\"180\" y=\"80\">large</text><text x=\"190\" y=\"146\">wheat</text></g></svg>",
+    "back": "Equal steps of wheat cost more and more cloth, because resources suit some jobs better than others.",
+    "stars": 3
+  },
+  {
+    "id": "ppf-shifts",
+    "kind": "process",
+    "title": "How the frontier moves",
+    "svg": "ref: notes#c01-ppf-shifts",
+    "back": "Better technology for one good pivots it at that end. More workers or machines push it all out. A war or flood pulls it in.",
+    "stars": 2
+  },
+  {
+    "id": "three-questions",
+    "kind": "mnemonic",
+    "title": "What, how, for whom",
+    "tex": "\\text{W–H–W}",
+    "back": "Every economy decides what to make, how to make it and for whom. Markets use prices, planners use orders; real economies mix both.",
+    "stars": 2
+  },
+  {
+    "id": "systems",
+    "kind": "compare",
+    "title": "Market, command, mixed",
+    "svg": "<svg viewBox=\"0 0 240 150\" role=\"img\" aria-label=\"Three systems\" fill=\"none\" stroke=\"currentColor\"><g stroke-width=\"1.5\"><circle cx=\"45\" cy=\"60\" r=\"30\" class=\"u\"/><rect x=\"95\" y=\"30\" width=\"55\" height=\"60\"/><circle cx=\"198\" cy=\"60\" r=\"28\" class=\"u\"/><rect x=\"180\" y=\"42\" width=\"36\" height=\"36\" stroke=\"#E0B400\" stroke-width=\"2\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"22\" y=\"115\">market</text><text x=\"96\" y=\"115\">command</text><text x=\"176\" y=\"115\">mixed</text><text x=\"16\" y=\"135\">prices</text><text x=\"98\" y=\"135\">planners</text><text x=\"180\" y=\"135\">both</text></g></svg>",
+    "back": "Market: prices decide. Command: planners decide. Mixed: markets mostly, the state where markets fail. India is mixed.",
+    "stars": 2
+  }
+]

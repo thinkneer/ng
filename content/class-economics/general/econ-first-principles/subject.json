@@ -1,0 +1,160 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "econ-first-principles",
+  "name": "Economics from First Principles",
+  "class": "economics",
+  "stream": "general",
+  "syllabus_year": "2026-27",
+  "theory_marks": 80,
+  "internal_marks": 0,
+  "internal_note": "No marks and no exams. A chapter is done when you can rebuild its main idea on a blank page, solve its deep problems with real numbers and say where the idea stops being true.",
+  "duration_minutes": 180,
+  "colour": "8C5A1E",
+  "not_in_syllabus": [
+    "Text, tables and figures from other books or posts: every line, example and drawing here is our own; books and good explainers are linked, never copied",
+    "Investment tips, trading or advice on what to buy: this book explains how economies work, it does not tell anyone what to do with their money"
+  ],
+  "content_note": "A depth-first book after Class 12 for every reader: economics built from a few principles (scarcity, trade-offs, incentives, exchange) and tried on real numbers on paper. Chapters are written one at a time, on request. Class 11–12 Economics is a help but not needed.",
+  "units": [
+    {
+      "id": "I",
+      "name": "Thinking like an economist",
+      "colour": "8C5A1E",
+      "marks": 16,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "Scarcity, Choice and Opportunity Cost"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Trade and Comparative Advantage"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Incentives and Thinking at the Margin"
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "name": "How markets work",
+      "colour": "1F6FB2",
+      "marks": 16,
+      "chapters": [
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Demand: What Buyers Will Pay"
+        },
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Supply: Costs and the Firm"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Equilibrium: How Prices Carry Information"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Elasticity: How Much People Respond"
+        },
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Surplus, Taxes and Price Controls"
+        }
+      ]
+    },
+    {
+      "id": "III",
+      "name": "When markets fail",
+      "colour": "A23B3B",
+      "marks": 16,
+      "chapters": [
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Market Power: Monopoly and Competition"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Externalities and Public Goods"
+        },
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Information, Risk and How People Really Decide"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Strategy: Game Theory"
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "name": "The whole economy",
+      "colour": "2E7D5B",
+      "marks": 16,
+      "chapters": [
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Measuring an Economy: GDP and Its Limits"
+        },
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Why Some Countries Grow Rich"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Money, Banks and Inflation"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Jobs, Cycles and Policy"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Trade, Exchange Rates and the Balance of Payments"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "India and the world",
+      "colour": "6B3FA0",
+      "marks": 16,
+      "chapters": [
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "India's Economy from 1947 to Today"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Development, Inequality and Capabilities"
+        },
+        {
+          "id": "ch-20",
+          "number": 20,
+          "title": "The Great Economists: How the Ideas Grew"
+        }
+      ]
+    }
+  ]
+}

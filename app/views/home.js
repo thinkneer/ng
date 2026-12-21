@@ -7,7 +7,7 @@ import { classAllowed } from '../access.js';
 import { summary as recallSummary } from '../recall.js';
 import { mindTools, toolOfTheDay } from './mind.js';
 
-const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad', languages: 'Grammar, style and poetry craft', ai: 'From the mathematics of learning to the frontier' };
+const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad', languages: 'Grammar, style and poetry craft', ai: 'From the mathematics of learning to the frontier', economics: 'Scarcity, markets, money and growth from first principles' };
 const soft = 'background:var(--accent-soft);color:var(--accent-text)';
 
 function classTile(c, mine) {
