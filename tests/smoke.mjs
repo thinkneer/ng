@@ -19,6 +19,30 @@ const AS = {
   'hvac|general': ['/hvac/hvac-mastery', '/hvac/ashrae-companion', '/hvac/ashrae-companion/roadmap', '/hvac/ashrae-companion/handbook', '/hvac/ashrae-companion/handbook/ch-01', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice', '/languages/hindi-foundations', '/languages/hindi-foundations/roadmap', '/languages/hindi-foundations/ch-01', '/languages/hindi-foundations/ch-02/practice', '/languages/hindi-foundations/ch-02/paper', '/languages/hindi-foundations/ch-02/cards', '/languages/english-foundations', '/languages/english-foundations/roadmap', '/languages/english-foundations/ch-01', '/languages/english-foundations/ch-02/practice', '/ai/pursuit-ai', '/ai/pursuit-ai/roadmap', '/ai/pursuit-ai/ch-01', '/ai/pursuit-ai/ch-01/practice', '/ai/pursuit-ai/ch-01/paper', '/ai/pursuit-ai/ch-01/sheets', '/ai/pursuit-ai/ch-01/read', '/ai/ng-llm', '/ai/ng-llm/roadmap', '/ai/ng-llm/ch-01', '/ai/ng-llm/ch-01/read'],
 };
 
+/** The daily pile: the same on Home, School and both old routes; lines and a picture card; at most 20; then "Done for today". */
+async function dailyPile(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`pile: ${msg}`); };
+  await page.goto(BASE + '#/more');
+  await page.evaluate(async () => {
+    const [{ store }, { data }, { cardsFrom }] = await Promise.all(['store', 'data', 'recall'].map((m) => import(`./app/${m}.js`)));
+    const { subject: sub } = await data.resolve('12', 'science', 'physics'), recall = {};
+    for (const ch of ['ch-01', 'ch-02']) for (const c of cardsFrom(await data.mustknow(sub, ch), { subject: 'physics', chapter: ch })) recall[c.id] = { box: 1, due: '2026-12-02', key: c.key };
+    const card = (await data.cards(sub, 'ch-01'))[0].id;
+    recall[`physics/ch-01/card:${card}`] = { box: 1, due: '2026-12-01', key: 'physics/ch-01', deck: 1 };
+    store.saveProgress((p) => ({ ...p, tracker: {}, recall, pile: null, timetable: null }));
+  });
+  const text = async (r, sel) => { await page.goto(BASE + '#' + r); await page.waitForSelector(sel); return page.locator(sel).first().innerText(); };
+  const home = await text('/home', '.home-task'), school = await text('/school', 'a.card[href="#/recall"]');
+  say(/Today’s pile/.test(home) && /20 to recall/.test(home) && /20 to recall/.test(school), `Home: ${home} | School: ${school}`);
+  for (const r of ['/cards/today', '/recall']) { const t = await text(r, '#rc-count:not(:empty)'); say(t === '1 of 20', `${r}: ${t}`); }
+  say(await page.locator('.rc__prompt .dk__svg svg, .rc__prompt .dk__tex').count() === 1, 'the picture card is not drawn');
+  for (let k = 1; k <= 20; k++) { await page.waitForFunction((n) => document.querySelector('#rc-count').textContent === `${n} of 20`, k); await page.click('[data-reveal]'); await page.click('[data-grade="1"]'); }
+  say(/Done for today/.test(await text('/recall', '.rc__stage, .empty')), 'no "Done for today" after 20');
+  await page.goto(BASE + '#/home'); await page.goto(BASE + '#/recall'); await page.waitForSelector('.empty');
+  say(/Done for today/.test(await page.locator('.empty').innerText()), 'the pile opens again after 20 on the same day');
+  say(!/pile/.test(await text('/home', '.home-task')), 'Home still offers the pile after 20');
+}
+
 /** Home at 1:08 PM with a morning session: not kept → the chapter being read, kept → "Done for today" and nothing under it.
  *  Then the three doors, and Career as a student: HVAC must not show anywhere. */
 async function homeAndDoors(page) {
@@ -66,7 +90,8 @@ async function listAndSteps(page) {
   await page.click('.done-fold summary'); say(await page.locator('[data-ch="ch-01"]').isVisible(), 'the done line does not open');
   const task = async () => { await page.goto(BASE + '#/home'); await page.waitForSelector('.home-task'); return page.evaluate(() => { const t = document.querySelector('.home-task'); return `${t.getAttribute('href')} ${document.querySelectorAll('.card.continue').length}`; }); };
   const old = { cls: '12', stream: 'science', sub: 'physics', ch: 'ch-01', title: 'x', number: 1, subject: 'Physics', colour: '1F5FAD', f: 0.4, t: 1 };
-  const steps = [[{ L: true }, 'ch-02/cards'], [{ L: true, cards: '2026-12-04' }, 'ch-02/paper'], [{ L: true, cards: '2026-12-04', paper: '2026-12-05' }, 'ch-03/read']];
+  const d = new Date(), cards = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; // finished today: its lines join the daily pile tomorrow
+  const steps = [[{ L: true }, 'ch-02/cards'], [{ L: true, cards }, 'ch-02/paper'], [{ L: true, cards, paper: cards }, 'ch-03/read']];
   for (const [t, want] of steps) { await set({ 'physics/ch-02': { ...t, updated: '2026-12-05T08:00:00Z' } }, old); const is = await task(); say(is === `#/12/science/physics/${want} 0`, `Home after ${JSON.stringify(t)}: ${is}`); }
 }
 
@@ -92,7 +117,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'doors'; await homeAndDoors(page); }
+  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); }
   await ctx.close();
 }
 await browser.close();
