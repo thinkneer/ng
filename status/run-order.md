@@ -2,6 +2,8 @@
 
 _Admin decision, 18 Dec 2026 (Niyaz): "ensure no two runs overlap … delay next run until current run is completed and 20 mins are done, even if it means delaying the 10th deadline". Lean plan of 17 Dec: NCERT (student content) hourly; the admin-only books one chapter a day each._
 
+**Hold (Niyaz, 22 Dec 2026):** from now until every block of `status/site-trim.md` is ticked, only the hourly *ng: site trim* run works (from Wed 23 Dec, 11 PM Dubai). The requests run stays off until then.
+
 ## The rule (step 0 of every scheduled task's prompt)
 Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writes and pushes to shared branches), so they take turns through the project's thread list:
 1. Read your own thread id (`read_thread` with no id), then `list_threads`. A **scheduled run** is a thread whose title starts with `ng:`, `ng `, `Feynman`, `ASHRAE notes`, `HVAC Mastery`, `Chiller book`, `FCU book`, `Library` or `AI mentor`. Ignore your own thread and any thread idle for more than 120 minutes (a run that died).
