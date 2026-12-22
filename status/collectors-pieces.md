@@ -73,7 +73,7 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | 9 | The Happy Prince (Wilde) | story | full | next |
 | 54 | Jesse Owens and Luz Long, 1936 | sport | own words | next |
 | 43 | Einstein's lift | physics | own words | next |
-| 16 | आकाशदीप (प्रसाद) | Hindi story | full | next |
+| 16 | आकाशदीप (प्रसाद, 1929) | Hindi story | full; admin request 19 Dec (उसने कहा था suggestion, request 2ae1f901) | **done 22 Dec** (text from *आकाश-दीप*, Bharati Bhandar 4th ed. 1950 (publisher's note 1929), proofread on hi.wikisource from the scan (index `आकाश -दीप -जयशंकर प्रसाद .pdf`, story = pages 5–21); its typing slips fixed against the archive.org OCR of the same edition; compared word by word with *प्रतिनिधि कहानियाँ* (Rajkamal) and *श्रेष्ठ कहानियाँ*, read against *हिन्दी कहानियाँ* (ed. श्रीकृष्ण लाल). Later collections change the text (‘बुधगुप्त’, ‘शुद्ध नक्षत्रों’, ‘उन लहरों में’, ‘एकान्त कामना’): do not follow them. ‘कायर आँखें’ in the 1950 printing read as a misprint for ‘कातर’. Ink plate `scripts/art/akashdeep.py`, cover from the plate. No portrait of Prasad added yet) |
 | 66 | Rutherford's gold foil | science | own words | next |
 | 31 | Ulysses (Tennyson) | poem | full | next |
 | 73 | Bell's first telephone call, 1876 | technology | own words | next |
