@@ -8,7 +8,7 @@ Starts **Wed 23 Dec 2026, 11 PM Dubai**, one block per hourly run, in this order
 1. **Chapter list:** the chapter's name and one mark: new, in progress, done. Done chapters fold into one line that opens on a tap.
 2. **Open a chapter:** only **Read**, and one line saying what comes next.
 3. **Finish reading → Cards appears. Finish the cards → Paper appears.** Always one clear button to the next milestone.
-4. **Finish the core paper set → Done.** The extras then open: true story, Big ideas, videos, sheets, links.
+4. **Finish the core paper set → Done.** The extras then open: true story, Big ideas, sheets, links. Videos stay in Read, beside the idea they explain (Niyaz, 22 Dec 2026).
 5. The next chapter is suggested in one quiet line. No points, badges, confetti or streaks.
 
 ## Rules for every block
@@ -28,7 +28,7 @@ Tick a block in the PR that finishes it and add one line to the log.
 - [ ] **2. Paper page.** `…/paper` opens on the core set ("5 tasks for paper"), each with its own *Done on paper* tick; written questions show the question, a hint, then the model answer to check against. Everything else on today's page and in Practice sits under *More practice*. Printing gives the core set, with a choice to print all. The last tick marks the chapter Done, with one calm line and the next chapter.
 - [ ] **3. Cards page.** The picture deck ends with *Done with the cards · go to Paper*. Must-know lines join it as *Quick lines* (optional here, they come back in the daily pile). The Must know page, formulas and traps stay one tap away from the deck. Old `…/mustknow` and `…/recall` links still open.
 - [ ] **4. Chapter page.** The tabs and tiles give way to the steps: Read open, then Cards, then Paper, a milestone line, and *Show everything*. The end of Read (page and full-screen reader) has one button: *I have read this · go to Cards*. Admin tools in one fold.
-- [ ] **5. Extras.** True stories, videos, Big ideas, sheets, links, full text of a chapter and Share move to *Extras* at the end of the chapter and open when it is Done (or with *Show everything*). In Read, a story or video leaves no gap and no broken reference; a full text of a poem or story the chapter is about stays reachable from Read, because it is the reading itself.
+- [ ] **5. Extras.** True stories, Big ideas, sheets, links, full text of a chapter and Share move to *Extras* at the end of the chapter and open when it is Done (or with *Show everything*). **Videos stay in Read** (Niyaz's choice, 22 Dec). In Read, a hidden story leaves no gap and no broken reference; a full text of a poem or story the chapter is about stays reachable from Read, because it is the reading itself.
 - [ ] **6. Lists and Home.** Chapter rows on the subject page show only the name and one mark, with done chapters folded. Exam mode, Exam eve, Formula sheet, Big ideas and True stories move below the chapter list. Home's next task, Continue reading, the timetable's next chapter, My progress and the teacher summary all read the steps engine (summary keys unchanged, no SQL).
 - [ ] **7. One daily pile.** Recall lines and Cards for today become one pile on Home and School: at most 20 a day, ending with *Done for today*. A chapter's lines join it after its Cards step, a few a day. Existing schedules carry over; the old routes open the pile.
 - [ ] **8. Two shelves.** AI, Economics, Feynman, IELTS and Language Foundations show in the Library under *Books to study* and leave School; HVAC there too, for the admin only. All routes, progress and reading locks stay. School shows Classes 9–12.
@@ -46,4 +46,4 @@ Tick a block in the PR that finishes it and add one line to the log.
 8. After block 10: switch off this hourly task, switch the requests run back on, tell Niyaz it is done and what to test. The tasks paused for DCS stay off until he says "resume".
 
 ## Log
-- 22 Dec: simpler Home, School and Library doors, streaks and points off the screen (PR 170). Plan written.
+- 22 Dec: simpler Home, School and Library doors, streaks and points off the screen (PR 170). Plan written (PR 171). Niyaz chose to keep teaching videos in Read.
