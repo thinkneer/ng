@@ -71,7 +71,7 @@ export function timelineList(events, { colour, picBase, chapterOf = () => null, 
     const c = chapterOf(e);
     const head = era(e.year) !== lastEra ? `<li class="tl__era">${esc((lastEra = era(e.year)))}</li>` : '';
     const year = e.year < 0 ? `${-e.year} BCE` : `${e.circa ? 'c. ' : ''}${e.year}`;
-    return `${head}<li class="tl__item" style="--unit:#${c?.unitObj?.colour || colour}">
+    return `${head}<li class="tl__item"${e.chapter ? ` data-ch="${esc(e.chapter)}"` : ''} style="--unit:#${c?.unitObj?.colour || colour}">
       <div class="tl__year tnum">${esc(year)}</div>
       <div class="tl__main">${wide(e.image) ? '' : pic(e.image)}<div class="tl__who">${esc(e.who)}${e.where ? ` <span class="t-2">· ${esc(e.where)}</span>` : ''}</div>
         <div class="tl__idea">${esc(e.idea)}</div>
@@ -83,14 +83,16 @@ export function timelineList(events, { colour, picBase, chapterOf = () => null, 
   return wrap ? (items ? `<ol class="tl">${items}</ol>` : '') : items;
 }
 
-export async function subjectTimeline({ cls, stream, sub }) {
-  const back = routeFor(cls.id, stream.id, sub.id);
+/** chId: opened from a chapter's Extras: starts at that chapter's first event, and Back goes to the chapter. */
+export async function subjectTimeline({ cls, stream, sub, chId = null }) {
+  const from = chId ? data.chapterOf(sub, chId).chapter : null;
+  const back = routeFor(cls.id, stream.id, sub.id, from?.id);
   const tl = await data.timeline(sub).catch(() => null);
   const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
   const chLabel = (c) => (/^ch-/.test(c.id) ? `Ch ${c.number} · ${c.title}` : c.title); // English chapters have named ids
   const items = timelineList(tl?.events || [], { colour: sub.colour, picBase: sub.path, chapterOf: (e) => (e.chapter ? chapters.get(e.chapter) : null), chapterChip: (c) => (c.items?.notes ? `<a class="chip chip--outline" href="${routeFor(cls.id, stream.id, sub.id, c.id)}">${esc(chLabel(c))}</a>` : `<span class="chip tl__soon" title="Being written">${esc(chLabel(c))} · soon</span>`), wrap: false });
   return {
-    title: `${sub.name} · ${depthFirst(cls.id) && !sub.roadmap ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: sub.name, unitColour: sub.colour,
+    title: `${sub.name} · ${depthFirst(cls.id) && !sub.roadmap ? 'Timeline guide' : 'Big ideas'}`, tab: 'subjects', back, backLabel: from ? `Ch ${from.number}` : sub.name, unitColour: sub.colour,
     actions: `<button class="icon-btn hide-phone" type="button" onclick="window.print()" aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`<div style="--unit:#${sub.colour}">
       <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${esc(tl?.title || 'Big ideas timeline')}</h1>
@@ -98,6 +100,10 @@ export async function subjectTimeline({ cls, stream, sub }) {
       ${items ? raw(`<ol class="tl">${items}</ol>`) : emptyState({ icon: 'clock', title: 'No timeline yet' })}
       ${tl?.paper ? raw(paperBox(tl.paper, { cls: 'mt-6' })) : ''}
     </div>`,
+    mount(el) {
+      const at = from && el.querySelector(`.tl__item[data-ch="${CSS.escape(from.id)}"]`);
+      if (at) requestAnimationFrame(() => requestAnimationFrame(() => at.scrollIntoView({ block: 'center' })));
+    },
   };
 }
 

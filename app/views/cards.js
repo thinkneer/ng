@@ -30,7 +30,7 @@ export async function chapterDeck({ cls, stream, sub, unit, ch }) {
     must: ch.items?.mustknow ? to('mustknow') : null,
     /** The end of the deck: the Cards step is finished. A chapter with no paper work is Done here, so its next chapter is named. */
     async finish(host) {
-      if (mark(sub, ch, 'cards').done && !this.paper) { const { chapterFinish } = await import('./paper.js'); chapterFinish(host, { cls, stream, sub, ch }); }
+      if (mark(sub, ch, 'cards').done && !this.paper) { const { chapterFinish } = await import('./paper.js'); chapterFinish(host, { cls, stream, sub, ch, away: true }); }
     },
   };
   return deck({ title: `Ch ${ch.number} · ${ch.title}`, cards, back: to(), colour: unit.colour, empty: 'This chapter’s cards are being drawn', start: place.get(step.key) || 0, step });

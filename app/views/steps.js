@@ -1,8 +1,8 @@
 // The chapter page as steps (status/site-trim.md, block 4): Read, then Cards, then Paper, each shown once the one before is
 // finished (app/steps.js). Here: the list of steps with its milestone line, the one button at the end of Read (chapter page
-// and full-screen reader), "Show everything", and the folded Admin line. Nothing is locked: every route still opens.
+// and full-screen reader), "Show everything", the Extras, and the folded Admin line. Nothing is locked: every route still opens.
 import { icon, esc, haptic } from '../ui.js';
-import { routeFor, hindiBook } from '../data.js';
+import { data, routeFor, className, depthFirst, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { chapterSteps, mark, setShowAll, showAll, state } from '../steps.js';
 import { memberEnd } from '../locks.js';
@@ -15,6 +15,7 @@ const WORDS = {
     then: { cards: 'Paper comes next, a few tasks with a pen.', paper: 'This is the last step.' },
     readTo: { cards: 'I have read this · go to Cards', paper: 'I have read this · go to Paper' }, to: { cards: 'Go to Cards', paper: 'Go to Paper' }, readOnly: 'I have read this',
     all: 'Show everything', less: 'Show it step by step', more: 'More in this chapter',
+    extras: 'Extras', story: 'True story', ideas: 'Big ideas', guide: 'Timeline guide', ideasSub: 'Where these ideas came from', sheets: 'Sheets', sheetsSub: 'Derivations to print', links: 'Links', nLinks: (n) => `${n} to read outside ng`, share: 'Share', shareSub: 'Send to a friend',
   },
   hi: {
     read: 'पढ़ें', cards: 'कार्ड', paper: 'काग़ज़ पर', done: 'पूरा',
@@ -23,6 +24,7 @@ const WORDS = {
     then: { cards: 'इसके बाद काग़ज़ पर कुछ काम।', paper: 'यह आख़िरी क़दम है।' },
     readTo: { cards: 'मैंने पढ़ लिया · अब कार्ड', paper: 'मैंने पढ़ लिया · अब काग़ज़ पर' }, to: { cards: 'कार्ड पर जाएँ', paper: 'काग़ज़ पर जाएँ' }, readOnly: 'मैंने पढ़ लिया',
     all: 'सब कुछ दिखाएँ', less: 'क़दम-क़दम दिखाएँ', more: 'इस अध्याय में और',
+    extras: 'और भी', story: 'सच्ची कहानी', ideas: 'बड़े विचार', guide: 'समयरेखा', ideasSub: 'ये विचार कहाँ से आए', sheets: 'शीट', sheetsSub: 'छापने के लिए', links: 'लिंक', nLinks: (n) => `${n} बाहर के पन्ने`, share: 'भेजें', shareSub: 'किसी दोस्त को',
   },
 };
 export const stepWords = (sub) => WORDS[hindiBook(sub) ? 'hi' : 'en'];
@@ -59,11 +61,13 @@ export function readEnd(host, ctx, { reader = false } = {}) {
   const T = stepWords(sub), next = steps.find((s) => s !== 'read');
   const was = !!store.tracker(`${sub.id}/${ch.id}`).L || state(sub, ch).done;
   const box = document.createElement('div'); box.className = 'read-end'; host.appendChild(box);
-  if (!next && was) { finish(box, ctx); return; }
+  if (!next && was) { finish(box, { ...ctx, away: reader }); return; }
   box.innerHTML = `<button class="btn btn--block" type="button" data-read-done>${next ? (was ? T.to : T.readTo)[next] : T.readOnly}</button><div data-box></div>`;
   box.querySelector('[data-read-done]').addEventListener('click', () => {
     mark(sub, ch, 'read'); haptic('success');
-    if (next) location.hash = routeFor(cls.id, stream.id, sub.id, ch.id, PAGE[next]); else finish(box, ctx);
+    if (next) location.hash = routeFor(cls.id, stream.id, sub.id, ch.id, PAGE[next]);
+    else if (reader) finish(box, { ...ctx, away: true });
+    else { const base = routeFor(cls.id, stream.id, sub.id, ch.id); if (location.hash === base) window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = base; } // the chapter page, now with its Extras
   });
   if (next && state(sub, ch).read) memberEnd(box.querySelector('[data-box]'), ctx, { reader });
 }
@@ -79,6 +83,65 @@ export function mountShowAll(root) {
     setShowAll(e.currentTarget.dataset.showall, e.currentTarget.getAttribute('aria-pressed') !== 'true'); haptic();
     window.dispatchEvent(new HashChangeEvent('hashchange'));
   });
+}
+
+/* ---------- Extras (block 5): shown at the end of the chapter once it is Done, or with "Show everything" ---------- */
+/** A small tile: a link, or a button when there is no href. */
+export const chTile = (href, ic, title, line, unit, extra = '') => `<${href ? `a href="${href}"` : 'button type="button"'} class="tool pressable" style="--unit:#${unit.colour}" ${extra}><span class="tool__ic">${icon(ic, { size: 18 })}</span><span class="tool__txt"><span class="tool__t">${title}</span><span class="tool__s">${line}</span></span></${href ? 'a' : 'button'}>`;
+
+/** Does the chapter have a story, a timeline or sheets to go on to? (Links and Share alone are not worth a line.) */
+export const hasExtras = (sub, ch) => !!(sub.timeline || ch.items?.sheets || (sub.stories || []).some((s) => s.chapter === ch.id));
+/** True stories, Big ideas, sheets, outside links and Share, at the end of the chapter page and of Read. */
+export function extras(host, ctx) {
+  const { cls, stream, sub, ch, unit } = ctx, T = stepWords(sub);
+  if (!host || !chapterSteps(sub, ch).length || !state(sub, ch).open.extras) return;
+  const r = (t) => routeFor(cls.id, stream.id, sub.id, ch.id, t);
+  const stories = (sub.stories || []).filter((s) => s.chapter === ch.id);
+  const box = document.createElement('section'); box.className = 'extras mt-6'; box.id = 'extras';
+  box.innerHTML = `<h2 class="t-headline">${T.extras}</h2><div class="tools">${[
+    ...stories.map((s) => chTile(`${r('read')}/${esc(s.id)}`, 'book', T.story, esc(s.title), unit)),
+    sub.timeline ? chTile(`${routeFor(cls.id, stream.id, sub.id, 'timeline')}/${ch.id}`, 'clock', depthFirst(cls.id) && !sub.roadmap ? T.guide : T.ideas, T.ideasSub, unit) : '',
+    ch.items?.sheets ? chTile(r('sheets'), 'paper', T.sheets, T.sheetsSub, unit) : '',
+    '<span data-linksbtn hidden></span>',
+    chTile(null, 'share', T.share, T.shareSub, unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
+  ].join('')}</div>`;
+  host.appendChild(box);
+  if (ch.items?.notes) data.notes(sub, ch.id).then((src) => linksTile(box, outsideLinks(src), T, unit)).catch(() => {});
+}
+
+const siteOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+/** Every outside link of a chapter's notes, read from the Markdown: once each, in order, without the blocks (videos stay in
+ *  Read) and without the link cards only the admin sees (they sit in the Admin fold). → [{ href, title, sub }] */
+export function outsideLinks(src) {
+  const text = String(src || '').replace(/^```[\s\S]*?^```/gm, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<aside class="[^"]*\b(?:x-link|admin-link)\b[\s\S]*?<\/aside>/g, '');
+  const plain = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  const seen = new Set(), out = [];
+  for (const m of text.matchAll(/(?<!!)\[([^\]]*)\]\((https?:\/\/(?:[^\s()]|\([^\s()]*\))+)[^)]*\)|<a\b[^>]*?href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const href = (m[2] || m[3]).replace(/&amp;/g, '&');
+    if (seen.has(href)) continue;
+    seen.add(href);
+    const site = siteOf(href), title = plain(m[1] ?? m[4]) || site;
+    // the card a link sits in names it: "Read the lecture", "Side note" …
+    const card = text.lastIndexOf('<aside', m.index), kind = card > text.lastIndexOf('</aside>', m.index) ? plain(text.slice(card, m.index).match(/<b[^>]*>([\s\S]*?)<\/b>/)?.[1] || '').replace(/:$/, '') : '';
+    out.push({ href, title, sub: [kind && kind !== title ? kind : '', site !== title ? site : ''].filter(Boolean).join(' · ') });
+  }
+  return out;
+}
+function linksTile(box, links, T, unit) {
+  const slot = box.querySelector('[data-linksbtn]');
+  if (!links.length) { slot.remove(); return; }
+  slot.outerHTML = chTile(null, 'external', T.links, T.nLinks(links.length), unit, 'data-links aria-expanded="false" aria-controls="ch-links"');
+  box.insertAdjacentHTML('beforeend', `<div class="ch-links list" id="ch-links" hidden>${links.map((l) => `<a class="list__item pressable" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer"><span class="list__body"><span class="list__title">${esc(l.title)}</span><span class="list__sub">${esc(l.sub)}</span></span><span class="list__trailing">${icon('external', { class: 'chev' })}</span></a>`).join('')}</div>`);
+  const btn = box.querySelector('[data-links]'), list = box.querySelector('#ch-links');
+  btn.addEventListener('click', () => { list.hidden = !list.hidden; btn.setAttribute('aria-expanded', String(!list.hidden)); haptic(); });
+}
+
+/** Read without its true stories until the extras are open. A story stays in its place when a link leads to it (`jump` = its
+ *  id) or when the reader has highlighted words in it. Hidden, not removed: highlights near it keep their anchors. */
+export function foldStories(node, { sub, ch }, jump = null) {
+  if (state(sub, ch).open.extras) return;
+  const marked = Object.values(store.progress().highlights?.[`${sub.id}/${ch.id}/notes`] || {});
+  for (const s of node.querySelectorAll('aside.discovery--story')) if (s.id !== jump && !marked.some((h) => s.textContent.includes(h.exact))) s.hidden = true;
 }
 
 /** The admin's tools in one folded line (admin only): `fill(root)` runs on the first open. `notes` = the rendered notes: the

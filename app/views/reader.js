@@ -7,7 +7,7 @@ import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
 import { state } from '../steps.js';
-import { adminFold, readEnd } from './steps.js';
+import { adminFold, foldStories, readEnd } from './steps.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
 const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark'], ['night', 'Night'], ['bedtime', 'Dim']];
@@ -126,7 +126,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); splitParts(n); }
-          if (!text) tools(n);
+          if (!text) { tools(n); foldStories(n, { sub, ch }, jump); }
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
@@ -224,7 +224,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         if (inPart && inPart.hidden) { showPart(parts.indexOf(inPart)); if (prefs().mode === 'pages') layout(0); }
         if (prefs().mode === 'pages') { goTo(pageOf(node), false); return; }
         rd.classList.add('is-immersed');
-        const off = () => node.getBoundingClientRect().top - rd.getBoundingClientRect().top;
+        const gap = node.matches('.discovery--story') ? 72 : 0; // a story card has no heading above it: keep it clear of the top bar
+        const off = () => node.getBoundingClientRect().top - rd.getBoundingClientRect().top - gap;
         const pin = () => { rd.scrollTo({ top: rd.scrollTop + off(), behavior: 'instant' }); lastY = rd.scrollTop; };
         pin();
         let n = 0; const iv = setInterval(() => { if (++n > 16) unpin(); else if (Math.abs(off()) > 1) pin(); }, 125);
