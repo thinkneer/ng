@@ -1,5 +1,5 @@
 // Library: English and Hindi shelves (Class 9–12 and Beyond school), writers with bios, and the full text of free works.
-// Routes: #/library · #/library/book/<id> · #/library/writer/<id> · #/library/read/<id> (full-screen reader)
+// Routes: #/library · #/library/book/<id> · #/library/writer/<id> · #/library/read/<id>[/<n>] (full-screen reader, at the nth piece of a collection)
 //         #/library/cards/<id> (the book's card deck) · #/library/timeline/<id> (the book's timeline)
 // Collector's books (admin request, 17 Dec 2026): a work's `companion` says which extras sit in content/library/<id>/:
 // breaths.json (our In one breath notes, shown in the reader after the sections they follow), cards.json, timeline.json.
@@ -17,8 +17,8 @@ const load = () => (LIB ||= fetch('data/library.json', { cache: 'no-cache' }).th
 }).catch((e) => { LIB = null; throw e; }));
 
 const T = {
-  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', readSummary: 'Read the summary', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning', cards: 'Cards', timeline: 'Timeline', breath: 'In one breath', ours: 'our note', paper: 'Answer on paper' },
-  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', readSummary: 'सार पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें', cards: 'कार्ड', timeline: 'समय-रेखा', breath: 'एक साँस में', ours: 'हमारी टिप्पणी', paper: 'काग़ज़ पर उत्तर दीजिए' },
+  en: { lang: 'English', writers: 'Poets and writers', works: 'Works', read: 'Read the full text', readSummary: 'Read the summary', notes: 'Study notes for this chapter', free: 'Free to read', soon: 'Free to read: the full text is being added.', by: 'by', shelf: 'On the shelves', readOn: 'Read on', lines: 'Famous lines', all: 'All famous lines', away: 'Opens the other site in a new tab. Its text belongs to that site.', offline: 'Not free online yet: read it from a library or a bookshop.', more: 'More about this work', intro: 'Why this book is worth owning', cards: 'Cards', timeline: 'Timeline', breath: 'In one breath', ours: 'our note', paper: 'Answer on paper', contents: 'Contents', min: 'min' },
+  hi: { lang: 'हिन्दी', writers: 'कवि और लेखक', works: 'रचनाएँ', read: 'पूरा पाठ पढ़ें', readSummary: 'सार पढ़ें', notes: 'इस पाठ के नोट्स', free: 'पढ़ने के लिए मुक्त', soon: 'मुक्त रचना: पूरा पाठ जल्द जोड़ा जाएगा।', by: '', shelf: 'किन अलमारियों में', readOn: 'पढ़ें', lines: 'प्रसिद्ध पंक्तियाँ', all: 'सारी प्रसिद्ध पंक्तियाँ', away: 'दूसरी साइट नए टैब में खुलेगी। पाठ उसी साइट का है।', offline: 'अभी किसी मुक्त साइट पर नहीं: पुस्तकालय या किताब की दुकान से पढ़ें।', more: 'इस रचना के बारे में', intro: 'यह किताब क्यों पढ़ें', cards: 'कार्ड', timeline: 'समय-रेखा', breath: 'एक साँस में', ours: 'हमारी टिप्पणी', paper: 'काग़ज़ पर उत्तर दीजिए', contents: 'विषय-सूची', min: 'मिनट' },
 };
 const KIND = {
   en: { poem: 'Poem', story: 'Story', stories: 'Stories', novel: 'Novel', play: 'Play', essay: 'Essay', memoir: 'Memoir', history: 'History', science: 'Science', philosophy: 'Philosophy', mathematics: 'Mathematics', interview: 'Interview', letter: 'Letter', travel: 'Travel', epic: 'Epic' },
@@ -93,10 +93,10 @@ export async function library(route) {
   await ensureCss('styles/library.css');
   const lib = await load().catch(() => null);
   if (!lib) return { title: 'Library', html: emptyState({ icon: 'book', title: 'The Library could not load', text: navigator.onLine ? 'Please try again in a moment.' : 'You are offline. Open the Library once while online and it works offline after that.' }) };
-  const [, kind, id] = route.seg;
+  const [, kind, id, nth] = route.seg;
   if (kind === 'book' && id) return bookPage(lib, id);
   if (kind === 'writer' && id) return writerPage(lib, id);
-  if (kind === 'read' && id) return readPage(lib, id);
+  if (kind === 'read' && id) return readPage(lib, id, nth);
   if (kind === 'cards' && id) return bookCards(lib, id);
   if (kind === 'timeline' && id) return bookTimeline(lib, id);
   if (kind === 'shelf' && id) return shelfPage(lib, id);
@@ -165,6 +165,13 @@ async function md(src) {
   return renderMarkdown(src, { eager: true });
 }
 
+/** Contents on the book's own page (Niyaz, 22 Dec 2026): a collection lists its pieces; each opens the reader at its own opening page. */
+function contentsList(w) {
+  if (!w.contents || !hasText(w)) return '';
+  const t = T[w.lang];
+  return `<section class="lb-toc"${w.lang === 'hi' ? ' lang="hi"' : ''} aria-label="${t.contents}"><h2 class="lb-intro__k">${t.contents}</h2><ol>${w.contents.map((c, i) => `<li><a class="pressable" href="${textHref(w)}/${i + 1}"><span class="lb-toc__t">${esc(c.title)}</span><span class="lb-toc__by t-footnote t-2">${esc(c.by)} · ${c.minutes} ${t.min}</span>${icon('chevronRight', { class: 'chev' })}</a></li>`).join('')}</ol></section>`;
+}
+
 function bookPage(lib, id) {
   const w = lib.workById.get(id);
   if (!w) return { title: 'Not found', back: '#/library', html: emptyState({ icon: 'alert', title: 'No such book in the Library' }) };
@@ -190,6 +197,7 @@ function bookPage(lib, id) {
         <h1 class="t-title lb-bookpage__title">${w.title}</h1>
         <p class="t-headline">${a ? raw(`<a href="#/library/writer/${a.id}">${esc(a.name)}</a>`) : authorName(w, lib)}${w.translator ? raw(` <span class="t-2 t-subhead">· translated by ${esc(w.translator)}</span>`) : ''}</p>
         ${w.note ? raw(`<div class="lb-note" data-note></div>`) : ''}
+        ${raw(contentsList(w))}
         ${w.intro ? raw(`<section class="lb-intro"${w.lang === 'hi' ? ' lang="hi"' : ''}><h2 class="lb-intro__k">${t.intro}</h2>${w.intro.map((p) => `<p>${inline(p)}</p>`).join('')}</section>`) : ''}
         ${raw(status)}
         <div class="row mt-4" style="gap:var(--s-2);flex-wrap:wrap">${raw(actions)}</div>
@@ -239,14 +247,15 @@ function writerPage(lib, id) {
   };
 }
 
-async function readPage(lib, id) {
+async function readPage(lib, id, nth = null) {
   const w = lib.workById.get(id);
   if (!w || !hasText(w)) return { title: 'Not found', back: '#/library', html: emptyState({ icon: 'alert', title: 'No full text for this book yet' }) };
   if (w.chapter && !w.full_text) { location.replace(`${w.chapter}/text`); return { title: w.title, html: '' }; }
   const base = `content/library/${w.id}`;
-  const { reader } = await import('./reader.js');
+  const { reader, slugOf } = await import('./reader.js');
+  const piece = w.contents?.[nth - 1]; // …/read/<id>/2 opens at the second piece of a collection
   const breaths = w.companion?.breaths ? () => fetch(`${base}/breaths.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
-  return reader({ lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], openers: w.companion?.openers ? () => fetch(`${base}/openers.json`).then((r) => (r.ok ? r.json() : null)) : null, load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
+  return reader({ jump: piece ? slugOf(piece.title) : null, lib: { key: w.id, title: w.full_text?.title || w.title, ft: w.full_text || {}, colour: colourOf(w, lib), back: `#/library/book/${w.id}`, artBase: base, breaths, audio: w.audio || null, breathWords: T[w.lang], openers: w.companion?.openers ? () => fetch(`${base}/openers.json`).then((r) => (r.ok ? r.json() : null)) : null, load: () => fetch(`${base}/fulltext.md`).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }) } });
 }
 
 /** The book's card deck (content/library/<id>/cards.json, same schema as a chapter's cards). */

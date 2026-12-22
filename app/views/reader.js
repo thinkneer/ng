@@ -207,7 +207,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         const colW = W - 2 * M;
         Object.assign(book.style, { width: colW + 'px', height: H + 'px', columnWidth: colW + 'px', columnGap: (2 * M) + 'px', transition: 'none', transform: 'translate3d(0,0,0)' });
         R.W = W;
-        const pr = book.getBoundingClientRect(), er = el.querySelector('#rd-end').getBoundingClientRect();
+        const end = el.querySelector('#rd-end'); if (!end) return; // the reader was left while a re-layout was waiting
+        const pr = book.getBoundingClientRect(), er = end.getBoundingClientRect();
         R.pages = Math.max(1, Math.floor((er.left - pr.left + 1) / W) + 1);
         R.starts = paged() ? parts.map((x) => pageOf(x.querySelector(':scope > .ch-open') || x)) : null;
         goTo(Math.round(f * (R.pages - 1)), false);
@@ -360,7 +361,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   };
 }
 
-const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
+export const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
 
 /* ---------- full text: title page and source note ---------- */
 /* ---------- Full text: a collector's edition (CLAUDE.md §4f) ----------

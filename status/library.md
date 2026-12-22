@@ -115,5 +115,5 @@ Two notebooks to test the idea, three complete free articles each; both sit on *
 | | धर्म की आड़, गणेशशंकर विद्यार्थी (*प्रताप*, 27 Oct 1924) | 1964 collection, two Internet Archive scans | Gadya Kosh, for torn lines |
 
 - **Shape of an article:** `## title`, an italic byline, a `side-note` *Before you read* (who, when, hard words, any remark of its time that needs a word), the whole text, a `paperbox` task; then one line in `breaths.json` and its own drawn opener.
-- **To add one:** check it is free in India and the US (§4f) and fit for a 14-year-old, put it at the **end** of `fulltext.md`, add its breath and opener (`openers.json`, `openers/<n>.svg`, drawn in `scripts/art/articles.py`), then update `year`, `died`, `reason`, `author` and `published` in `data/library.json`.
+- **To add one:** check it is free in India and the US (§4f) and fit for a 14-year-old, put it at the **end** of `fulltext.md`, add its breath and opener (`openers.json`, `openers/<n>.svg`, drawn in `scripts/art/articles.py`), then update `contents` (the list on the book page), `year`, `died`, `reason`, `author` and `published` in `data/library.json`.
 - **Left out:** Mishra's परीक्षा and दाँत (remarks unfit for school readers).

@@ -160,6 +160,11 @@ const libraryChecks = [];
             if (!existsSync(join(ROOT, 'content', 'library', w.id, 'art', 'cover.jpg'))) err(path, `work ${w.id}: "cover" names art/cover.jpg, which is missing`);
           } else if (w.cover) err(path, `work ${w.id}: "cover" needs a <figure class="ink"> plate in content/library/${w.id}/fulltext.md`);
         }
+        // Contents on the book page (22 Dec 2026): exactly the ## headings of the full text, in order
+        if (w.contents) {
+          const heads = existsSync(ft) ? [...readFileSync(ft, 'utf8').matchAll(/^## (.+)$/gm)].map((m) => m[1].trim()) : [];
+          if (heads.join('\n') !== w.contents.map((c) => c.title).join('\n')) err(path, `work ${w.id}: "contents" must list the ## headings of fulltext.md in order: ${heads.join(' · ')}`);
+        }
         // Collector's books (17 Dec 2026): companion files beside the full text
         if (w.companion) {
           const dir = join(ROOT, 'content', 'library', w.id);
