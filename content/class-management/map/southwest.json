@@ -1,0 +1,51 @@
+{
+ "id": "southwest",
+ "in": "value-chain",
+ "title": "Southwest: the plane that never rests",
+ "line": "True case 2. Ten small choices that each make the same thing possible: a quick turn at the gate.",
+ "layers": [
+  {
+   "id": "story",
+   "title": "What happened",
+   "text": "Southwest Airlines began flying inside Texas in the 1970s. In Porter’s 1996 description it turned a plane round at the gate in about **15 minutes**. That was not done by running faster. Look down the drawing: no meals to load, no seats to assign, no bags passed to other airlines, one type of aircraft that every crew knows, short trips between quieter airports.\n\nEach choice looks like a small saving. Together they do something bigger: they give the plane back its day."
+  },
+  {
+   "id": "why",
+   "title": "Why rivals could not copy it",
+   "text": "A rival could drop meals next Monday. But its planes would still wait for connecting bags. It could stop the transfers, and then its big hub airports would make no sense. To copy one choice well it had to copy them all, and so give up its own passengers.\n\nThis is fit with a cost to the imitator. Continental’s try is told in *Choose, and give something up*."
+  },
+  {
+   "id": "now",
+   "title": "The story did not stop there",
+   "text": "Under pressure from investors to earn more, Southwest ended free checked bags for most passengers in May 2025, and in January 2026 it replaced open seating with assigned seats.\n\nIs that a wise change for new times, or the slow loss of a strategy? Good analysts disagree. A chain lets you ask properly: which activities now fit less well, what does each earn, and what will the clock at the gate say in two years? **Never learn a case as a fairy tale with a last page.**"
+  },
+  {
+   "id": "source",
+   "title": "Sources",
+   "text": "M. E. Porter, “What Is Strategy?”, *Harvard Business Review*, November–December 1996. [Fortune, 28 January 2026](https://fortune.com/2026/01/28/50-year-tradition-of-southwest-airlines-letting-you-choose-your-own-seat-comes-to-an-end/) on the end of open seating and of free bags."
+  }
+ ],
+ "solve": [
+  {
+   "id": "day",
+   "title": "The plane’s day",
+   "q": "A plane works 15 hours a day on one-hour flights. How many flights can it make with 15 minutes at each gate? With 45? If each flight earns 2,000 after fuel and crew (an example), what is the short stop worth in a year of 350 days?",
+   "check": "15 hours = 900 minutes. With 15 at the gate: 900 ÷ 75 = **12 flights**. With 45: 900 ÷ 105 = 8.6, so **8 flights**.\n\nFour more flights a day from the same plane: 4 × 2,000 × 350 = **2.8 million a year, for each plane**. The plane’s cost hardly changes, so the driver at work is *capacity use*.\n\nNow see why a meal is dear. Its cost is not the sandwich. It is the minutes."
+  }
+ ],
+ "links": [
+  {
+   "to": "drivers",
+   "why": "capacity use is the driver"
+  },
+  {
+   "to": "choose",
+   "why": "fit, and the rival who tried to copy"
+  },
+  {
+   "to": "ikea",
+   "why": "another chain that fits together"
+  }
+ ],
+ "paper": "Draw circles for six of Southwest’s choices and join each pair where one makes the other easier. Then cross out “no assigned seats”. Which lines vanish with it?"
+}

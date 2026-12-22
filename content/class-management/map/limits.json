@@ -1,0 +1,53 @@
+{
+ "id": "limits",
+ "in": "value-chain",
+ "title": "Where the tool bends",
+ "line": "Skill 8. A master knows what a tool cannot see, and what to use then.",
+ "layers": [
+  {
+   "id": "shapes",
+   "title": "Three shapes of value",
+   "text": "The chain was drawn from firms that turn inputs into products. In 1998 Charles Stabell and Øystein Fjeldstad argued that two other shapes exist:\n\n- the **shop**: solves one person’s problem, going round and round: find the problem, choose, act, check. A hospital, a law firm, an architect. Reputation matters more than scale.\n- the **network**: earns by joining people to each other. A bank, a telephone company, a marketplace. Each new member makes it worth more to the rest.\n\nForce a bank into a chain and you must call its savers “raw material”. When the words turn silly, change the shape."
+  },
+  {
+   "id": "digital",
+   "title": "When the product talks back",
+   "text": "The nine activities were named in 1985. Since then, information has stopped being just a helper. A chiller that reports its own health turns *service* from repair into prevention, gives *technology* a million hours of real use to learn from, and lets *marketing* sell cooling by the hour instead of machines.\n\nPorter himself, with James Heppelmann, wrote in 2014 about how smart, connected products reshape the chain. The boxes stay. The links between them grow thicker and faster, and new questions appear, such as who owns the data."
+  },
+  {
+   "id": "blind",
+   "title": "What a chain does not show",
+   "text": "- **Whether the industry is any good.** A perfect chain in a dying trade still starves. Look at the industry first (Porter’s five forces).\n- **The future.** It is a photograph of this year. Draw the next one too.\n- **Why buyers care.** It shows where value is made and not what people long for. Go and ask them.\n- **Harm to others.** Smoke, waste and unfair pay cost someone, even when no activity is charged. Add a line for them, before a law does."
+  },
+  {
+   "id": "use",
+   "title": "When to use it, in one line each",
+   "text": "- *Is this industry attractive?* Five forces.\n- *Where do we win or waste?* **Value chain.**\n- *Where does this product wait?* Value stream map.\n- *How do goods flow between firms?* Supply chain.\n- *What do we do, all together, that others will not?* Activity map (skill 7).\n\nTools are lenses. Pick the question first."
+  }
+ ],
+ "solve": [
+  {
+   "id": "shape",
+   "title": "Name the shape",
+   "q": "Chain, shop or network? (a) a cement plant, (b) a tax lawyer, (c) a used-phone marketplace app, (d) a cancer hospital, (e) a stock exchange, (f) a coaching institute with 5,000 students and one timetable. For (d) and (f), argue both sides.",
+   "check": "(a) chain · (b) shop · (c) network · (e) network.\n\n(d) Mostly a **shop**: each patient is a new problem. But its laboratory, kitchen and pharmacy are chains, and a hospital that does one operation thousands of times can run it like a chain. See *Aravind*.\n\n(f) It looks like a **chain**, with one process for many. Yet a good teacher helping one stuck student is a shop. The best answer names the shape *for each activity* and not for the whole firm."
+  },
+  {
+   "id": "cooling",
+   "title": "Selling cold, not chillers",
+   "q": "Barchan thinks of keeping ownership of its chillers and charging hospitals for each hour of cooling. Go through the chain: which activities grow, which shrink, and what new risk appears? Who now cares most about electricity?",
+   "check": "**Grow:** service (now the heart of the firm), firm infrastructure (finance, because Barchan waits years for its money), technology (watching machines from afar). **Shrink:** quotations for each machine. **Operations** will want sturdier parts, because Barchan pays for every failure.\n\nIf the price includes power, *Barchan* now cares most about electricity, so the good coil sells itself: it saves the firm’s own money.\n\n**New risk:** money. 100 chillers a year at 364,000 each is AED 36.4 million paid out before the income arrives. Many good ideas die here, in *finance*, and not in the factory."
+  }
+ ],
+ "links": [
+  {
+   "to": "aravind",
+   "why": "a hospital that chose to work like a chain"
+  },
+  {
+   "to": "choose",
+   "why": "the activity map"
+  }
+ ],
+ "paper": "Choose a bank, a doctor or an app you use. Try to draw it as a chain. Where do the words turn silly? Redraw it as a shop or a network."
+}

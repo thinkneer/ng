@@ -1,0 +1,51 @@
+{
+ "id": "ikea",
+ "in": "value-chain",
+ "title": "IKEA: the customer does the work",
+ "line": "True case 1. A chain redrawn by asking which activities the buyer could do more cheaply.",
+ "layers": [
+  {
+   "id": "story",
+   "title": "What happened",
+   "text": "In the 1950s a small Swedish firm sold furniture by post, and tables were bulky to send. IKEA’s own museum tells how the LÖVET side table, in its 1956 catalogue, could be packed flat. It was not the first piece the buyer put together, but the idea grew into a whole way of working.\n\nLook at the drawing. The ordinary furniture shop has salespeople, a small display and a van that comes in eight weeks. IKEA shows whole rooms, keeps the boxes on shelves in the same building, and lets you fetch, carry and build."
+  },
+  {
+   "id": "why",
+   "title": "Why it works",
+   "text": "Some activities did not become cheaper. They **moved** to the buyer, who does them free and gets a lower price in return. Porter used IKEA in 1996 to show a strategy made of activities that fit:\n\n- flat design makes cheap transport possible\n- cheap transport makes keeping stock possible\n- stock on site makes carrying it home today possible\n- clear displays make a shop with few salespeople possible\n\nHe also noted small helps that suit exactly these buyers: long hours and child care in the store."
+  },
+  {
+   "id": "give",
+   "title": "What it gives up",
+   "text": "People who want advice, a special size, or two men who carry it up the stairs. For them IKEA is the wrong shop, and that is not a mistake. It is the price of being so right for the others.\n\nOver the years IKEA has added home delivery and paid assembly in many places. A good question for a master: do these weaken the old fit, or serve the same buyer who now has less time?"
+  },
+  {
+   "id": "source",
+   "title": "Sources",
+   "text": "M. E. Porter, “What Is Strategy?”, *Harvard Business Review*, November–December 1996. [IKEA Museum: the LÖVET table](https://ikeamuseum.com/en/explore/product-stories/lovet-coffee-table-1956/). The drawing and the words are ours."
+  }
+ ],
+ "solve": [
+  {
+   "id": "truck",
+   "title": "Air is expensive",
+   "q": "Example numbers: a truck trip costs 8,000 and holds 80 assembled tables or 320 flat ones. What does transport cost for each table? Buyers spend 40 minutes building it. If the flat table sells for 300 less, what is their time being “paid” an hour? What does that tell you about who shops there?",
+   "check": "Assembled: 8,000 ÷ 80 = **100** a table. Flat: 8,000 ÷ 320 = **25**. Most of what the first truck carried was air.\n\nBuyer’s “pay”: 300 for 40 minutes = **450 an hour**. Anyone who earns less than that for an hour, or enjoys building, gains. Someone very busy or unable to do it loses. The price chooses the customer."
+  }
+ ],
+ "links": [
+  {
+   "to": "outbound",
+   "why": "the activity that moved to the buyer"
+  },
+  {
+   "to": "choose",
+   "why": "what it will not do"
+  },
+  {
+   "to": "southwest",
+   "why": "another chain that fits together"
+  }
+ ],
+ "paper": "Choose a business near you and ask IKEA’s question: which one activity could the customer do more cheaply than the firm? Write what the firm must change in two other activities to make that easy."
+}

@@ -1,0 +1,57 @@
+{
+ "id": "system",
+ "in": "value-chain",
+ "title": "The river from mine to user",
+ "line": "Skill 5. Every firm’s chain is one stretch of a longer river: suppliers, you, channels, buyers.",
+ "layers": [
+  {
+   "id": "river",
+   "title": "Follow the owner’s money",
+   "text": "The building’s owner pays **AED 460,000** for a chiller working on the roof. Here is where it lands (AED thousand):\n\n| Who | Their own costs | Their margin |\n|---|---|---|\n| Part makers | 187 | 33 |\n| Barchan | 144 | 36 |\n| Contractor | 40 | 20 |\n| **Total** | **371** | **89** |\n\n371 + 89 = 460. Porter called the whole river the **value system**. Your margin depends on where you stand in it and on how well your stretch joins the next."
+  },
+  {
+   "id": "join",
+   "title": "Make the river cheaper, then share",
+   "text": "Barchan could fit the pump module in its own factory for **AED 9,000**. On a hot roof the same job costs the contractor **AED 20,000**. The river becomes AED 11,000 cheaper.\n\nIf Barchan raises its price by AED 14,000, it gains 5,000 and the contractor gains 6,000. The owner pays the same and gets it a week sooner.\n\nThis is different from squeezing the contractor for AED 5,000. Squeezing only moves money from one bank of the river to the other. Joining makes more of it."
+  },
+  {
+   "id": "power",
+   "title": "Who keeps the margin?",
+   "text": "Usually whoever is hardest to replace. If only two firms make the right compressor, much of the river’s profit will rest with them, whoever does the hardest work.\n\nSo draw the river and ask at each stretch: how many could do this? How hard is it to change to another? The stretch with few firms and costly change holds the margin. Three moves follow: go there, make yourself harder to replace, or help a second supplier to grow."
+  },
+  {
+   "id": "slip",
+   "title": "Where people slip",
+   "text": "**A value chain is not a supply chain.** A supply chain is the route goods take, and its aim is to flow well at low cost. A value chain is all the activities of *one firm*, including selling, design and people, and its aim is advantage.\n\n**A value stream** is a third idea: the steps one product passes through, timed, to find the waiting. All three are useful. Say which one you mean."
+  }
+ ],
+ "solve": [
+  {
+   "id": "module",
+   "title": "Check the module",
+   "q": "Redraw the table after the pump module moves into Barchan’s factory: its cost is up 9, its price up 14; the contractor’s own cost is down 20; the owner still pays 460. Find each margin, and check that the river still adds up.",
+   "check": "Barchan: margin 36 + 14 − 9 = **41**. Contractor: pays 14 more and saves 20, so 20 + 6 = **26**. Part makers: 33.\n\nMargins: 33 + 41 + 26 = **100**. Costs: 187 + 153 + 20 = **360**. 360 + 100 = **460** ✓\n\nThe river’s costs fell by 11 and its margins rose by 11. Nobody lost. When someone does lose, expect that person to block the idea."
+  },
+  {
+   "id": "compressor",
+   "title": "Leaning on one maker",
+   "q": "Barchan buys every compressor (AED 70,000 each, one per circuit, two per chiller) from one maker, who announces a 10 % rise. What happens to the margin? Name three answers, and what each costs in time or money.",
+   "check": "Rise: 2 × 70,000 × 0.10 = AED 14,000 a chiller. Margin: 36,000 − 14,000 = **AED 22,000**, down by nearly two-fifths.\n\n1. **A second maker**: months of redesign and testing, then lasting calm.\n2. **A longer promise**: a three-year order in return for the old price. Costs freedom.\n3. **Pass it on**: possible only if rivals use the same maker or buyers find it hard to leave.\n\nThe best time for answer 1 was a year ago. The river should be drawn *before* the letter arrives."
+  }
+ ],
+ "links": [
+  {
+   "to": "procurement",
+   "why": "the upstream wall"
+  },
+  {
+   "to": "outbound",
+   "why": "the downstream wall"
+  },
+  {
+   "to": "amul",
+   "why": "a river whose margin belongs to its source"
+  }
+ ],
+ "paper": "Draw the river for a cup of roadside tea: tea garden, milk, sugar, gas, stall, you. Guess who keeps what from the price. Who would be hardest to replace?"
+}

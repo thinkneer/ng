@@ -26,7 +26,9 @@ test('done for today only when every session was kept, not when its time has pas
   assert.equal(day({ a: 'done', b: 'done' }), true); assert.equal(dayDone([], at, {}, at), false);
 });
 test('every class sits behind one door', () => {
-  assert.deepEqual([...CAREER.flatMap((g) => g.classes), 'languages'].sort(), [...AFTER_12].sort());
+  // Management sits in Career as one drawn topic (app/maps.js), not a class a member can be in
+  assert.deepEqual([...CAREER.flatMap((g) => g.classes), 'languages'].sort(), [...AFTER_12, 'management'].sort());
+  assert.equal(AFTER_12.includes('management'), false);
   assert.deepEqual(['9', '12', 'ai', 'hvac', 'languages'].map(doorOf), ['school', 'school', 'career', 'career', 'library']);
   assert.deepEqual(['9', 'hvac', 'languages'].map(toolsOf), ['school', 'career', 'school']);
 });

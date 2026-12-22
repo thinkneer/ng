@@ -1,0 +1,42 @@
+{
+ "id": "service",
+ "in": "value-chain",
+ "title": "Service",
+ "line": "Keeping the product’s value alive after the sale: installing, training, repair, spares.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Installation, starting up, training the user, repairs, spare parts, and adjusting the product as needs change.\n\nIt is the last activity in the chain and the first one a buyer talks about. It is also the best listener in the company: every fault in design, buying or assembly ends up here with a name and a date."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 14,000 a chiller",
+   "text": "AED 8,000 goes on starting up each chiller. The other AED 6,000 is warranty: one chiller in five needs a visit, and a visit costs AED 30,000 with crane, gas and overtime. 0.2 × 30,000 = 6,000.\n\nTo the hospital that bought it, the same fault costs far more than AED 30,000. That gap, between what a failure costs *us* and what it costs *them*, is where good service earns its price."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- What are the five commonest faults, and in which activity was each one born?\n- Does that news travel back to the designers in a week, or never?\n- Is service a cost we cut, or a promise we sell?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "born",
+   "title": "Where was the fault born?",
+   "q": "Last year’s 40 warranty visits: 14 leaks at pipe joints, 10 wrong settings by the site team, 8 fan motors from one supplier, 5 coils bent on the truck, 3 unknown. Name the activity where each was born. If you may fix only two causes, which two?",
+   "check": "Leaks → **operations** (14). Wrong settings → **service** training, or **technology** if the controls are confusing (10). Fan motors → **procurement** (8). Bent coils → **outbound logistics** (5).\n\nBy count, fix leaks and settings: 24 of 40. By ease, fan motors may come first, because one phone call to a supplier could end 8 visits (AED 240,000). A master ranks by *visits saved for each dirham spent*, not by count alone."
+  }
+ ],
+ "links": [
+  {
+   "to": "operations",
+   "why": "most faults that arrive here were born there"
+  },
+  {
+   "to": "technology",
+   "why": "should hear every fault within a week"
+  }
+ ],
+ "paper": "Remember the last thing that broke in your house. Write which activity of its maker’s chain most likely caused it, and what small change there would have prevented it."
+}

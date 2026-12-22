@@ -128,7 +128,7 @@ export const data = {
 export const AFTER_12 = ['hvac', 'feynman', 'ielts', 'languages', 'ai', 'economics'];
 // The three doors (admin decision, 22 Dec 2026): School = Classes 9–12, Career = these groups, Library = books and languages.
 export const CAREER = [
-  { id: 'fields', title: 'Fields', classes: ['ai', 'economics', 'hvac'] },
+  { id: 'fields', title: 'Fields', classes: ['ai', 'economics', 'management', 'hvac'] },
   { id: 'deep', title: 'Deep study', classes: ['feynman'] },
   { id: 'abroad', title: 'Study abroad', classes: ['ielts'] },
 ];
@@ -154,7 +154,7 @@ export const LEVELS = [
 export const levelOf = (type) => LEVELS.find((l) => l.types.includes(type)) || LEVELS[1];
 export function streamless(classId) { return classId === '9' || classId === '10' || afterTwelve(classId); }
 // "Class 12" for school classes; a class after Class 12 is just its name.
-const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS', languages: 'Language Foundations', ai: 'AI', economics: 'Economics' };
+const CLASS_NAMES = { hvac: 'HVAC', feynman: 'Feynman Lectures', ielts: 'IELTS', languages: 'Language Foundations', ai: 'AI', economics: 'Economics', management: 'Management' };
 /** "Unit II · " for a real unit number (II, B, C2, 3, u3 → 3); nothing for a short code id (phy, bio, nos), so codes never show. */
 /** A book written in Hindi (its name in Devanagari): the app's own labels on its pages switch to Hindi. */
 export const hindiBook = (sub) => /[\u0900-\u097F]/.test(String(sub?.name || ''));

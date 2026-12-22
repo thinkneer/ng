@@ -1,0 +1,42 @@
+{
+ "id": "outbound",
+ "in": "value-chain",
+ "title": "Outbound logistics",
+ "line": "From “finished” to “in the buyer’s hands”: warehousing, order handling, loading, delivery.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Finished stock, order processing, planning deliveries, trucks and ships, and getting the product to the exact place the buyer wants it.\n\nFor a service firm this activity can be tiny. For a dairy or a newspaper it can be the whole battle, because the product loses its worth by the hour."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 12,000 a chiller",
+   "text": "A crane-truck run costs AED 16,000 whether it carries one chiller or two. Half the chillers travel alone (16,000 each) and half travel in pairs (8,000 each), so the average is AED 12,000.\n\nNobody in the dispatch yard can fix this. The pairs are made or lost months earlier, when the sales team agrees the delivery dates. This is what Porter means by a **link**: the cost shows up in one activity and its cause sits in another."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- Is the vehicle full? A half-empty truck is the easiest money to see and the hardest to fix from inside this activity.\n- What does the buyer do in the first hour after delivery? That is where the next idea is hiding.\n- Could the buyer do this step more cheaply than we can? IKEA’s whole business begins with that question."
+  }
+ ],
+ "solve": [
+  {
+   "id": "pairs",
+   "title": "Fill the truck",
+   "q": "Sales starts offering two delivery weeks a month instead of any date. Now 80 % of chillers travel in pairs. What is the new average cost, and the saving on 200 chillers? How much could Barchan give each buyer as a thank-you and still gain?",
+   "check": "New average: 0.8 × 8,000 + 0.2 × 16,000 = 6,400 + 3,200 = **AED 9,600**. Saving: 2,400 × 200 = **AED 480,000 a year**.\n\nAny discount below AED 2,400 a chiller leaves both sides better off. But a hospital with a fixed crane day may not care about AED 1,000. Ask what the date is worth to that buyer before giving money away."
+  }
+ ],
+ "links": [
+  {
+   "to": "marketing",
+   "why": "agrees the dates that fill or empty the truck"
+  },
+  {
+   "to": "different",
+   "why": "the buyer’s first hour is a chance to be worth more"
+  }
+ ],
+ "paper": "Follow one parcel you received. Draw every hand and vehicle it must have passed through, then mark the one step you think cost the most and say why."
+}

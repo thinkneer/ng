@@ -1,0 +1,42 @@
+{
+ "id": "procurement",
+ "in": "value-chain",
+ "title": "Procurement",
+ "line": "The work of buying, for every activity: choosing suppliers, agreeing terms, checking they keep them.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Procurement is the **act of buying**, not the things bought. The people, the rules, the systems and the supplier visits belong here. The steel belongs in operations and the advertising space belongs in marketing.\n\nIt is a *support* activity because it serves the whole chain. The office buys laptops, the sales team buys flights, the service team buys tools. In many firms only the factory’s buying is managed, and the rest leaks quietly."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 4,000 a chiller",
+   "text": "The smallest number on the page steers the biggest. AED 4,000 of buying work decides AED 220,000 of parts.\n\nIf better buying brings parts down by just 2 %, that is AED 4,400 a chiller, more than the entire cost of the buying team. This is why a master never judges an activity by its own cost. They ask what it *moves*."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- What does this part cost us **after** we have paid for it: storing, fitting, failing?\n- Does the supplier know what we find hard? Often they can fix it for almost nothing.\n- Are buyers praised for a low price or for a low total cost?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "total",
+   "title": "Cheap or dear?",
+   "q": "Fan motor A costs AED 900 and 4 in 100 fail under warranty. Motor B costs AED 1,150 and 1 in 200 fails. A failure means a AED 30,000 visit. Each chiller has 10 motors. Which is cheaper for a chiller, and by how much?",
+   "check": "**A:** 10 × 900 = 9,000. Expected failures: 10 × 0.04 = 0.4, so 0.4 × 30,000 = 12,000. Total **AED 21,000**.\n\n**B:** 10 × 1,150 = 11,500. Failures: 10 × 0.005 = 0.05, so 1,500. Total **AED 13,000**.\n\nThe “dear” motor is AED 8,000 cheaper. A buyer rewarded only on price would pick A, look AED 2,500 better, and the loss would appear under *service* with someone else’s name on it."
+  }
+ ],
+ "links": [
+  {
+   "to": "operations",
+   "why": "uses what is bought here"
+  },
+  {
+   "to": "service",
+   "why": "meets the parts that were too cheap"
+  }
+ ],
+ "paper": "Choose something you bought cheap and regretted. Work out what it really cost you: price, repairs, time and replacement."
+}

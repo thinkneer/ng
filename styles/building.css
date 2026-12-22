@@ -104,3 +104,19 @@
 .hb__zoom.is-tracing [data-part].is-now .hit { stroke: var(--gold); stroke-width: 2.5; }
 .hb__zoom.is-tracing [data-part].is-now .w { fill-opacity: .55; }
 @media print { .hb__ripple { display: none; } }
+
+/* the value chain (#/management): tables of numbers, problems for paper with their check behind a tap */
+.hb__layer ul, .hb__layer ol { margin: 0 0 var(--s-2); padding-inline-start: 1.3rem; }
+.hb__layer li { margin-bottom: var(--s-1); }
+.hb__layer table { width: 100%; margin: var(--s-2) 0; border-collapse: collapse; font-size: var(--fs-subhead); font-variant-numeric: tabular-nums; }
+.hb__layer th, .hb__layer td { padding: var(--s-1) var(--s-2) var(--s-1) 0; border-bottom: 1px solid var(--separator); text-align: start; vertical-align: top; }
+.hb__layer th { font-weight: 650; color: var(--text-2); }
+.hb__layer :is(th, td):not(:first-child) { padding-right: 0; text-align: end; }
+.hb__solve details { border-top: 1px dashed var(--separator-strong); }
+.hb__solve summary { display: flex; align-items: center; min-height: 2.75rem; color: var(--accent-text); font-weight: 600; cursor: pointer; }
+.hb__solve summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r-sm); }
+.hb-svg .gold { fill: var(--gold); fill-opacity: .85; stroke: none; }
+.hb-svg .ong { fill: #2B2208; }
+.hb-svg .goldl { stroke: var(--gold); stroke-width: 2.4; }
+.hb-svg .you { fill: var(--c, var(--accent)); fill-opacity: .4; stroke: none; }
+@media print { .hb__solve details:not([open]) > div { display: none; } }

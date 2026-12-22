@@ -1,0 +1,42 @@
+{
+ "id": "technology",
+ "in": "value-chain",
+ "title": "Technology development",
+ "line": "Know-how in every activity: product design, process design, software, methods.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Porter did not call this “research and development”, because know-how lives everywhere. A better way to plan truck loads is technology. So is a quotation tool, a welding jig or a new coil.\n\nTwo kinds matter: **product** technology changes what you sell, and **process** technology changes how you make, move or sell it."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 16,000 a chiller",
+   "text": "Designers spend a small part of the money and fix most of it. Once the drawing says “ten fans and four circuits”, the price of parts, the hours of assembly, the size of the truck and the spares to stock are nearly settled.\n\nSuppose a new design removes a third of the pipe joints. Assembly is quicker, leaks fall, the store holds fewer fittings and the service van carries fewer spares. One decision, five activities."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- Does our know-how lower cost, raise value, or only impress other engineers?\n- Will rivals copy it within a year? If yes, what will we have learned by then?\n- Whose voice reaches the designer: the welder’s, the driver’s, the repair technician’s?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "joints",
+   "title": "Fewer joints",
+   "q": "Today’s design has 90 brazed joints. Each takes AED 40 of work, and 1 joint in 1,000 leaks, costing AED 20,000 to find and fix at the final test. A redesign to 60 joints costs AED 300,000 once. When has it paid for itself, at 200 chillers a year?",
+   "check": "Work saved: 30 × 40 = AED 1,200 a chiller. Leaks avoided: 30 ÷ 1,000 × 20,000 = AED 600. Together **AED 1,800 a chiller**, or AED 360,000 a year.\n\n300,000 ÷ 360,000 = 0.83 year, about **10 months**. Not yet counted: fewer leaks on site, fewer spares, shorter training. The real answer is sooner."
+  }
+ ],
+ "links": [
+  {
+   "to": "operations",
+   "why": "half its cost is fixed on the drawing"
+  },
+  {
+   "to": "different",
+   "why": "where a lasting difference often starts"
+  }
+ ],
+ "paper": "Take apart (or imagine taking apart) a pen. Count its parts. Redesign it with one part fewer and list every activity that becomes easier."
+}

@@ -1,0 +1,53 @@
+{
+ "id": "rival",
+ "in": "value-chain",
+ "title": "Put a rival beside you",
+ "line": "Skill 6. A chain means little alone. Drawn next to a rival’s, it shows where you win, lose and waste.",
+ "layers": [
+  {
+   "id": "gap",
+   "title": "Read the gap",
+   "text": "Lowline (also imagined) ships plain chillers from overseas at **AED 340,000**. Its chain costs AED 310,000 and leaves AED 30,000: 8.8 % of the price, against Barchan’s 9 %.\n\nBarchan spends **54,000 more**. The bars show where: parts 15, factory work 11, sales 12, technology 10, service 6, firm infrastructure 6, inbound 4, people 3, buying 1. In one place Barchan is cheaper: delivery, by 14, because it is close.\n\nIt charges **60,000 more**. So all that being different earns only 60 − 54 = AED 6,000 a chiller. That is the most important number on this page."
+  },
+  {
+   "id": "question",
+   "title": "Ask one question of every bar",
+   "text": "For each activity where you spend more, ask: **does the buyer get something for it?**\n\n- Technology +10, service +6, better parts +15: yes. Lower bills, fewer failures.\n- Sales +12: partly. Half of it is quotations for jobs never won.\n- Firm infrastructure +6: mostly not. No buyer ever chose Barchan for its paperwork.\n\nNow the plan writes itself. Keep what the buyer feels. Cut hard what the buyer never notices. If sales falls by 6 and infrastructure by 4, the margin goes from 36 to **AED 46,000**, and the chiller is every bit as good."
+  },
+  {
+   "id": "find",
+   "title": "How to find a rival’s numbers",
+   "text": "You will never see them all, and you do not need to. Use what is open: annual reports, prices, job advertisements, factory visits, taking a product apart, talking to suppliers and to people who have worked in the trade.\n\nEstimate a range, not a point. Write down how you got each number. Ask the same question in two ways and see whether the answers meet. Never use stolen papers or a false name; it is wrong, and it ends careers."
+  },
+  {
+   "id": "slip",
+   "title": "Where people slip",
+   "text": "**Copying the lowest bar everywhere.** If you match Lowline in every activity, you become a second Lowline with a later start. A gap is a question and not a fault.\n\n**Comparing with an average.** “The industry spends 5 % on sales” is a soup of firms with different strategies. Compare with one real rival who wants the same buyer."
+  }
+ ],
+ "solve": [
+  {
+   "id": "war",
+   "title": "A price cut",
+   "q": "Lowline cuts its price by 10 %. What does it now earn on each chiller? Should Barchan answer with a cut of its own? Use the numbers of both chains.",
+   "check": "Lowline: 340 × 0.9 = 306, less cost 310 = **a loss of AED 4,000 each**. So it cannot last, unless it is clearing stock, or its costs are lower than we think. Check that first.\n\nIf Barchan also cuts 10 %: 360 − 364 = a loss of 4,000. Both bleed, and buyers learn to wait for discounts.\n\nBetter: hold the price, and spend a little on the buyers most likely to leave. The premium is now 400 − 306 = 94. Show that the electricity saving is still worth it, and offer a plainer model for the jobs where it is not."
+  },
+  {
+   "id": "delivery",
+   "title": "The one place we win",
+   "q": "Barchan’s delivery costs 12 and Lowline’s 26. Lowline also needs 9 weeks at sea against Barchan’s 1 week by road. Turn this into an advantage a buyer would pay for. Which buyers? Which activities must change to keep the promise?",
+   "check": "Being near saves AED 14,000 and, more importantly, **8 weeks**. Who pays for weeks? Hospitals and data centres with a failed chiller, and contractors who are late.\n\nOffer a “ten-day chiller”: two common sizes kept nearly finished. Then the chain must change: *inbound* holds compressors for those two sizes, *operations* finishes to order, *marketing* sells speed at a higher price, *service* starts it up the same day.\n\nThat is a strategy: one promise, five activities, and a rival at sea who cannot follow."
+  }
+ ],
+ "links": [
+  {
+   "to": "cost",
+   "why": "needs an honest chain of our own first"
+  },
+  {
+   "to": "choose",
+   "why": "what to do about what you find"
+  }
+ ],
+ "paper": "Choose two shops that sell the same thing near you. Draw their chains side by side with + and − signs. Where does each spend more, and does the customer get anything for it?"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "infrastructure",
+ "in": "value-chain",
+ "title": "Firm infrastructure",
+ "line": "What holds the whole firm together: general management, finance, planning, law, quality systems.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "General management, planning, finance and accounts, legal work, dealing with government, and quality management. Unlike the other support activities, it usually serves the whole chain and not one part of it.\n\nIt is often called “overhead”, as if it made nothing. Yet it decides how money is measured, who may say yes, and how long a decision waits."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 16,000 a chiller",
+   "text": "Barchan’s buyers in the public sector accept only chillers with certain approvals. One small team in the office holds them. Without that paperwork the factory’s best work could not be sold at all.\n\nAnd the accounts team decides what everyone can see. If it reports only “materials, salaries, rent”, no manager will ever notice that half the trucks run half empty."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- Which decision waits longest here, and what does the waiting cost?\n- Do our reports follow the activities, or only the tax form?\n- Which rule was made for a problem that no longer exists?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "wait",
+   "title": "The price of a slow yes",
+   "q": "Every order waits 3 weeks for a credit check. Sales believes 5 orders a year are lost to faster rivals because of it. One lost order means giving up AED 129,000 (price minus the costs that order would have caused). A quicker check costs AED 250,000 a year and may let through one bad debt of AED 200,000 every two years. Decide.",
+   "check": "Gain: 5 × 129,000 = **AED 645,000**. Cost: 250,000 + 100,000 (half a bad debt each year) = **AED 350,000**. Better by about **AED 295,000 a year**.\n\nHow sure are we of the 5? It breaks even at 350 ÷ 129 = 2.7, so even 3 orders a year are enough. Finding the number that would change your mind is worth more than arguing about the guess."
+  }
+ ],
+ "links": [
+  {
+   "to": "cost",
+   "why": "decides what the firm is able to see"
+  },
+  {
+   "to": "people",
+   "why": "the two strips that hold the rest up"
+  }
+ ],
+ "paper": "Name one rule at your school or office that slows everyone. Write what it was made to prevent, what it costs now, and a lighter rule that would do the same job."
+}

@@ -1,0 +1,42 @@
+{
+ "id": "operations",
+ "in": "value-chain",
+ "title": "Operations",
+ "line": "Where inputs become the product: cutting, assembling, testing, packing, and keeping the machines alive.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "For a factory: machining, assembly, testing, packing, maintenance, and running the building. For an airline it is flying and turning the aircraft round. For a hospital it is the operating theatre.\n\nEach activity holds three kinds of work, and a good analyst separates them:\n- **direct**: makes value itself (brazing the copper pipes)\n- **indirect**: lets direct work go on (maintenance, scheduling)\n- **quality assurance**: checks the rest (testing, inspection)\n\nIndirect and checking work often hide inside “overheads” and grow without anyone deciding it."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 262,000 a chiller",
+   "text": "AED 220,000 of this is bought-in parts: compressors, coils, fans, steel, controls. Only AED 42,000 is Barchan’s own factory work.\n\nSo a manager who fights only over factory wages is fighting over a tenth of the price. The big money is decided earlier: by the designers who choose the parts and the buyers who choose who makes them."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- Which step is the narrowest, and what does it cost when it stops?\n- How much work is done twice? Rework is an activity too, one that no plan ever shows.\n- Which step does the buyer actually feel: the weld, the test, the finish?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "rework",
+   "title": "The hidden factory",
+   "q": "8 in every 100 chillers leak at the final test. Finding and fixing each one costs AED 20,000. What does this add to every chiller Barchan makes? A leak detector for each assembly station costs AED 60,000 a year in all and would bring leaks down to 3 in 100. Worth it at 200 chillers a year?",
+   "check": "Today: 0.08 × 20,000 = **AED 1,600** on every chiller, good ones included.\n\nWith detectors: 0.03 × 20,000 = AED 600. Saving AED 1,000 × 200 = AED 200,000 a year, against AED 60,000. **Worth it: AED 140,000 a year.**\n\nThe deeper point: checking early, where the fault is made, is cheaper than checking late. The best place for quality work is usually one step before the fault."
+  }
+ ],
+ "links": [
+  {
+   "to": "service",
+   "why": "pays for what is not caught here"
+  },
+  {
+   "to": "technology",
+   "why": "decides how hard the product is to make"
+  }
+ ],
+ "paper": "Choose something you make at home, a meal for example. List its direct, indirect and checking work in three columns. Which column was longer than you expected?"
+}

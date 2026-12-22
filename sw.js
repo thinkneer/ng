@@ -4,11 +4,11 @@
      the lists in FRESH (data/index.json …) are network-first with a 3 s limit, so new chapters show at once.
    - Vendored libraries (vendor/**: KaTeX, marked, DOMPurify, fonts): cache-first, version-pinned.
    Updates: the new worker waits; the page shows "New version available" and posts SKIP_WAITING. */
-const CACHE_VERSION = 'dev155';
+const CACHE_VERSION = 'dev156';
 const SHELL = `ng-shell-${CACHE_VERSION}`;
 const CONTENT = 'ng-content-v2'; // v2 (Dec 2026): drops the old content cache once
 // Lists that say what exists (chapters, Library, Dictionary): always try the network first so a new chapter shows at once.
-const FRESH = new Set(['content/class-ai/road/road.json', 'data/index.json', 'data/classes.json', 'data/library.json', 'data/dictionary-index.json', 'data/glossary/hvac-index.json', 'data/hvac-building.json', 'data/economics-map.json', 'data/memory.json']);
+const FRESH = new Set(['content/class-ai/road/road.json', 'data/index.json', 'data/classes.json', 'data/library.json', 'data/dictionary-index.json', 'data/glossary/hvac-index.json', 'data/hvac-building.json', 'data/economics-map.json', 'data/value-chain.json', 'data/memory.json']);
 const LIBS = 'ng-libs-v1';
 const KEEP = new Set([SHELL, CONTENT, LIBS]);
 
@@ -59,7 +59,7 @@ self.addEventListener('fetch', (event) => {
   if (request.mode === 'navigate') { event.respondWith(shellFirst(request)); return; }
   if (path === 'data/users.json') { event.respondWith(networkFirst(request, CONTENT)); return; } // approvals must show up at once
   // Dictionary and glossary letter files: network-first too, so a richer entry shows on the first open, not the second.
-  if (FRESH.has(path) || path.startsWith('data/dictionary/') || path.startsWith('data/glossary/') || path.startsWith('content/class-hvac/building/') || path.startsWith('content/class-economics/map/')) { event.respondWith(freshFirst(request, CONTENT)); return; }
+  if (FRESH.has(path) || path.startsWith('data/dictionary/') || path.startsWith('data/glossary/') || path.startsWith('content/class-hvac/building/') || path.startsWith('content/class-economics/map/') || path.startsWith('content/class-management/map/')) { event.respondWith(freshFirst(request, CONTENT)); return; }
   if (path.startsWith('vendor/')) { event.respondWith(cacheFirst(request, LIBS)); return; }
   if (path.startsWith('content/') || path.startsWith('data/')) { event.respondWith(staleWhileRevalidate(request, CONTENT)); return; }
   // Everything else in the shell: cache, falling back to network (and cache it for next time)

@@ -1,0 +1,53 @@
+{
+ "id": "drivers",
+ "in": "value-chain",
+ "title": "Why a cost is what it is",
+ "line": "Skill 2. Every cost has a cause. Find the driver and you know what can move it.",
+ "layers": [
+  {
+   "id": "graph",
+   "title": "Read the curve",
+   "text": "Some of Barchan’s costs come with each chiller: parts, factory hours, freight, start-up. Together **AED 271,000**. The rest are there even if nothing is sold: machines, designers, salespeople, offices. Together **AED 18.6 million a year**.\n\nSo one chiller costs 271,000 + 18,600,000 ÷ (chillers sold).\n\n- at 200 a year: 271 + 93 = **AED 364,000**\n- at 240: 271 + 77.5 = **AED 348,500**\n- at 120: 271 + 155 = **AED 426,000**, more than the price\n\nNothing in the factory got better or worse. Only the number of chillers changed."
+  },
+  {
+   "id": "ten",
+   "title": "The ten drivers",
+   "text": "Porter named ten. Learn them as questions:\n\n1. **Scale**: are we big enough to do this well?\n2. **Learning**: do we get better each time, and do rivals learn from us?\n3. **Capacity use**: how full are we, in a good month and a bad one?\n4. **Links**: is another activity causing this cost?\n5. **Sharing** with a sister business: could two firms use one van?\n6. **Integration**: should we make this or buy it?\n7. **Timing**: did we gain by being first, or by waiting?\n8. **Our own choices**: the range, the service, the finish, the pay.\n9. **Location**: near whom, and far from what?\n10. **Rules**: approvals, duties, unions, tax.\n\nFor each big activity, name the two that matter most. Listing all ten every time is a sign of not having decided."
+  },
+  {
+   "id": "learning",
+   "title": "Learning, with numbers",
+   "text": "A rough rule seen in many factories: each time the total number made doubles, the hours for one unit fall by a steady share. Say to 85 %.\n\nIf the first chiller of a new model takes 100 hours, the 2nd takes 85, the 4th 72, the 8th 61, the 16th 52 and the 32nd 44.\n\nTwo lessons. The early chillers look like failures and are not. And learning is lost if the design changes every year or the people do. It is a rule of thumb; measure your own rate before you bet on it."
+  },
+  {
+   "id": "slip",
+   "title": "Where people slip",
+   "text": "**Scale is not the same as being full.** A big factory running half empty has scale and still loses money. A small one that is always busy may beat it.\n\n**Do not call every cost “fixed” or “variable” for ever.** Over a week almost everything is fixed. Over five years nothing is."
+  }
+ ],
+ "solve": [
+  {
+   "id": "slump",
+   "title": "A bad year",
+   "q": "Orders fall from 200 to 120 at the same price of AED 400,000. Work out the profit before and after. How many chillers must Barchan sell just to lose nothing?",
+   "check": "Each chiller brings 400,000 − 271,000 = **AED 129,000** towards the yearly AED 18.6 million.\n\nAt 200: 25.8 − 18.6 = **AED 7.2 million profit**. At 120: 15.48 − 18.6 = **AED 3.12 million loss**.\n\nBreak-even: 18,600,000 ÷ 129,000 = 144.2, so **145 chillers**.\n\nOrders fell 40 % and a good profit became a loss. In a firm like this, protecting volume in a bad year is a strategy question and not only a sales one."
+  },
+  {
+   "id": "cheap",
+   "title": "The tempting order",
+   "q": "The factory has room. A buyer wants 40 extra chillers but will pay only AED 340,000 each, below the full cost of 364,000. Accept or refuse? Give the sum, and then the argument against the sum.",
+   "check": "**The sum says yes.** Each brings 340,000 − 271,000 = AED 69,000 that would not come otherwise. 40 × 69,000 = **AED 2.76 million** more profit.\n\n**The argument against:** other buyers will hear of 340,000. If the usual 200 then ask for the same, Barchan loses 200 × 60,000 = AED 12 million to gain 2.76. And a factory full of cheap orders has no room when a good one arrives.\n\nSo: yes only if the order is truly separate (another country, another model, a one-time project) and the factory is truly idle. The number opens the discussion; it does not end it."
+  }
+ ],
+ "links": [
+  {
+   "to": "cost",
+   "why": "the picture these causes explain"
+  },
+  {
+   "to": "links",
+   "why": "driver 4 is big enough to be a skill of its own"
+  }
+ ],
+ "paper": "Draw the curve for a school bus: a fixed cost each month, a small cost for each child. Mark the point where half the seats are empty. Which two drivers matter most for a bus?"
+}
