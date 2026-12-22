@@ -32,7 +32,7 @@ export async function recallFormulas({ cls, stream, sub }) {
 /** #/recall — everything due today across the student's subjects. */
 export async function recallDue() {
   const s = store.settings;
-  if (!s.class) return { title: 'Recall', tab: 'today', html: emptyState({ icon: 'bolt', title: 'Choose your class first', action: '<a class="btn" href="#/classes">Choose class</a>' }) };
+  if (!s.class) return { title: 'Recall', tab: 'home', html: emptyState({ icon: 'bolt', title: 'Choose your class first', action: '<a class="btn" href="#/classes">Choose class</a>' }) };
   const subjects = (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id));
   const sum = summary();
   const dueKeys = Object.entries(sum.byChapter).filter(([, v]) => v.due > 0).map(([k]) => k);
@@ -48,15 +48,15 @@ export async function recallDue() {
   }
   const list = session(cards, { max: 40, onlyDue: true });
   if (!list.length) {
-    return { title: 'Recall', tab: 'today', back: '#/today', html: html`${emptyState({ icon: 'check', title: sum.seen ? 'Nothing due today' : 'No cards yet', text: sum.seen ? 'Come back tomorrow, or open any chapter\'s Must know tab and tap Recall to go beyond the schedule.' : 'Open a chapter, go to Must know and tap Recall. Every line becomes a card; the ones you miss come back tomorrow, the ones you know come back later.', action: `<a class="btn btn--secondary" href="#/subjects">Open a subject</a>` })}` };
+    return { title: 'Recall', tab: 'home', back: '#/home', html: html`${emptyState({ icon: 'check', title: sum.seen ? 'Nothing due today' : 'No cards yet', text: sum.seen ? 'Come back tomorrow, or open any chapter\'s Must know tab and tap Recall to go beyond the schedule.' : 'Open a chapter, go to Must know and tap Recall. Every line becomes a card; the ones you miss come back tomorrow, the ones you know come back later.', action: `<a class="btn btn--secondary" href="#/subjects">Open a subject</a>` })}` };
   }
-  return build({ title: 'Recall · due today', cards: list, back: '#/today', colour: null, cls: s.class, stream: s.stream, total: list.length });
+  return build({ title: 'Recall · due today', cards: list, back: '#/home', colour: null, cls: s.class, stream: s.stream, total: list.length });
 }
 
 function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle, emptyText }) {
   const unitStyle = colour ? `--unit:#${colour}` : '';
   return {
-    title, tab: 'today', fullscreen: true, unitColour: colour,
+    title, tab: 'home', fullscreen: true, unitColour: colour,
     html: html`<div class="rc" id="rc" style="${unitStyle}">
       <header class="rc__top">
         <a class="icon-btn" href="${back}" aria-label="Close">${raw(icon('x'))}</a>

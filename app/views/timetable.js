@@ -1,6 +1,6 @@
 // #/timetable — the student's week: sessions from their free time, filled with their active subjects and the
 // next chapter of each. One tap says a session was done (paper work happens off the phone); the app also
-// counts a session it saw in that subject. Kept sessions build points and a streak.
+// counts a session it saw in that subject. No streaks or points on screen (admin decision, 22 Dec 2026).
 import { html, raw, icon, largeTitle, esc, toast, haptic, openSheet, today as todayDate } from '../ui.js';
 import { routeFor } from '../data.js';
 import { data } from '../data.js';
@@ -31,7 +31,7 @@ function setup(s, ctx, existing = null) {
       </div>
     </div>`;
   return {
-    title: 'Timetable', largeTitle: true, tab: 'timetable', back: existing ? '#/timetable' : '#/today',
+    title: 'Timetable', largeTitle: true, tab: 'timetable', back: existing ? '#/timetable' : '#/school',
     html: html`${largeTitle(existing ? 'Change my free time' : 'Make your timetable', { eyebrow: 'Timetable' })}
       <p class="t-2 t-subhead mb-4">Tell us when you can study. We fill it with ${ctx.subjects.length ? raw(ctx.subjects.map((x) => `<strong>${esc(x.short || x.name)}</strong>`).join(', ')) : 'your subjects'} and the next chapter of each, and every session ends on paper.</p>
       <div class="card">
@@ -78,20 +78,16 @@ async function week(s, tt, ctx) {
   const sc = T.score(tt, ctx);
   const yesterday = T.iso(new Date(t0.getTime() - 864e5));
   return {
-    title: 'Timetable', largeTitle: true, tab: 'timetable', back: '#/today',
+    title: 'Timetable', largeTitle: true, tab: 'timetable', back: '#/school',
     actions: `<a class="icon-btn" href="#/timetable/setup" aria-label="Change my free time" title="Change my free time">${icon('settings')}</a>`,
     html: html`${largeTitle('Timetable', { eyebrow: 'This week' })}
-      <div class="stats stats--3 mb-4">
-        ${raw(`<div class="stat"><div class="stat__value tnum tt-flame">${icon('flame')}${sc.streak}</div><div class="stat__label">day streak${sc.best > sc.streak ? ` · best ${sc.best}` : ''}</div></div>`)}
-        ${raw(`<div class="stat"><div class="stat__value tnum">${sc.points}</div><div class="stat__label">points</div></div>`)}
-        ${raw(`<div class="stat"><div class="stat__value tnum">${sc.keptToday}/${sc.totalToday}</div><div class="stat__label">kept today</div></div>`)}
-      </div>
+      ${sc.totalToday ? raw(`<p class="t-2 t-subhead mb-4">${sc.keptToday} of ${sc.totalToday} sessions kept today.</p>`) : ''}
       <div class="tt-days" role="tablist" aria-label="Day of the week">
         ${dates.map((d) => raw(`<button class="tt-day ${T.iso(d) === T.iso(t0) ? 'is-today' : ''}" type="button" role="tab" data-dow="${d.getDay()}" aria-selected="${d.getDay() === sel.getDay()}"><span>${T.DAY_SHORT[d.getDay()]}</span><span class="tt-day__n tnum">${d.getDate()}</span><span class="tt-day__dots">${dots(tt, ctx, d)}</span></button>`))}
       </div>
       <div id="tt-list">${raw(dayList(s, tt, ctx, sel, yesterday))}</div>
       <button class="btn btn--secondary btn--block mt-3" type="button" id="tt-add">${raw(icon('plusSquare'))} Add a session on ${T.DAY_NAMES[sel.getDay()]}</button>
-      <p class="t-footnote t-3 mt-6">${T.POINTS.kept} points a kept session (${T.POINTS.part} for partly), +${T.POINTS.fullDay} for a full day. A streak day = ¾ of that day's sessions kept; days with no sessions don't break it. A session counts as kept when you tap Done, or when the app sees you study that subject for a third of it. You can mark today and yesterday.</p>`,
+      <p class="t-footnote t-3 mt-6">A session counts as kept when you tap Done, or when the app sees you study that subject for a third of it. You can mark today and yesterday.</p>`,
     mount(el) {
       el.querySelector('.tt-days').addEventListener('click', (e) => {
         const b = e.target.closest('[data-dow]'); if (!b) return;
@@ -107,7 +103,7 @@ async function week(s, tt, ctx) {
           const v = prev === m.dataset.mark ? null : m.dataset.mark;
           T.mark(item.dataset.day, item.dataset.slot, v);
           haptic(v === 'done' ? 'success' : 'light');
-          if (v === 'done') toast(`+${T.POINTS.kept} points · nice work`);
+          if (v === 'done') toast('Marked as done');
           window.dispatchEvent(new HashChangeEvent('hashchange'));
           return;
         }

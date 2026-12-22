@@ -1,5 +1,5 @@
 // Hash router. Routes:
-//   #/ = #/home (everything, every class)  #/today (the member's class)  #/subjects  #/classes  #/plan (→ Today)  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)
+//   #/ = #/home (one next task, two doors)  #/school (the member's class, then every class)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages, ai and economics → subject list; 11–12 → stream picker
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
@@ -12,8 +12,7 @@ export const LANG_FAMILY = /^(english|hindi|sanskrit|urdu)$/;
 export function parseHash(hash = location.hash) {
   const raw = hash.replace(/^#\/?/, '').replace(/\/+$/, '');
   const seg = raw.split('/').filter(Boolean).map(decodeURIComponent);
-  if (seg.length === 0 || seg[0] === 'home') return { name: 'home', seg };
-  if (seg[0] === 'today') return { name: 'today', seg };
+  if (seg.length === 0 || ['home', 'today', 'plan'].includes(seg[0])) return { name: 'home', seg };
   const top = seg[0];
   if (/^(9|10|11|12|hvac|feynman|ielts|languages|ai|economics)$/.test(top)) {
     const classId = top;
@@ -32,7 +31,7 @@ export function parseHash(hash = location.hash) {
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }
   if (top === 'more') return { name: 'more', sub: seg[1] || null, seg };
-  if (['subjects', 'classes', 'plan', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests'].includes(top)) return { name: top, sub: seg[1] || null, seg };
+  if (['school', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests'].includes(top)) return { name: top, sub: seg[1] || null, seg };
   return { name: 'not-found', seg };
 }
 

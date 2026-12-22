@@ -23,7 +23,7 @@ export async function cardsRoute(route) {
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
   if (route.sub === 'mine') {
     const cards = await cardsByUid(myCards(), subjects);
-    return deck({ title: 'My cards', cards, back: '#/today', empty: 'No saved cards yet', emptyText: 'Tap the heart on any card to keep it here.' });
+    return deck({ title: 'My cards', cards, back: '#/school', empty: 'No saved cards yet', emptyText: 'Tap the heart on any card to keep it here.' });
   }
   const due = summary().cardsDueIds;
   const last = store.get('reader.last', null);
@@ -36,13 +36,13 @@ export async function cardsRoute(route) {
   const dueCards = await cardsByUid(due, subjects);
   const seen = new Set(); const cards = [];
   for (const c of [...dueCards, ...session(current, { max: 15 })]) if (!seen.has(c.uid)) { seen.add(c.uid); cards.push(c); }
-  return deck({ title: 'Cards for today', cards, back: '#/today', recall: true, empty: 'No cards for today', emptyText: 'Open a chapter and tap its coloured number to go through its cards.' });
+  return deck({ title: 'Cards for today', cards, back: '#/home', recall: true, empty: 'No cards for today', emptyText: 'Open a chapter and tap its coloured number to go through its cards.' });
 }
 
 /** The swipe deck. `start` opens at that card; `plain` hides Recall mode and the heart (decks outside the chapters, e.g. Mind tools). */
 export function deck({ title, cards, back, colour, recall = false, empty, emptyText, start = 0, plain = false }) {
   return {
-    title, tab: 'today', fullscreen: true, unitColour: colour,
+    title, tab: 'home', fullscreen: true, unitColour: colour,
     html: html`<div class="rc dk" id="dk" style="${colour ? `--unit:#${colour}` : ''}">
       <header class="rc__top dk__top">
         <a class="icon-btn" href="${back}" aria-label="Close">${raw(icon('x'))}</a>

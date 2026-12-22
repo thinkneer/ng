@@ -45,7 +45,6 @@ function headLine(st) {
   if (st.status === 'suspended') return 'paused';
   if (!h) return 'No progress yet: it appears once they open the app';
   const bits = [];
-  if (h.has_timetable) bits.push(h.streak ? `${h.streak}-day streak` : 'no streak');
   bits.push(`${h.read}/${h.chapters} chapters read`);
   if (h.last_pct != null) bits.push(`last paper ${h.last_pct}%`);
   if (h.mistakes) bits.push(`${h.mistakes} mistake${h.mistakes > 1 ? 's' : ''}`);
@@ -91,7 +90,7 @@ async function overview() {
     body += un.length ? `<div class="list">${un.map(studentRow).join('')}</div>` : '<p class="t-subhead t-2">Every student is in a group.</p>';
   } else {
     body = groups.length ? groups.map((g) => groupCard(idx, g, true)).join('')
-      : `<div class="card"><div class="t-headline">Start with a group</div><p class="t-subhead t-2 mt-1">A group is the students you teach, for example <em>Class 12 Physics</em>. Students join the app themselves; you pick them into your group and then see their papers, marks, study streak and mistakes.</p></div>`;
+      : `<div class="card"><div class="t-headline">Start with a group</div><p class="t-subhead t-2 mt-1">A group is the students you teach, for example <em>Class 12 Physics</em>. Students join the app themselves; you pick them into your group and then see their papers, marks and mistakes.</p></div>`;
   }
   const teacherCount = admin ? (o.teachers || []).filter((t) => t.role === 'teacher').length : 0;
   return {
@@ -99,7 +98,7 @@ async function overview() {
     html: raw(`${largeTitle(title, { eyebrow: admin ? `${teacherCount} teacher${teacherCount === 1 ? '' : 's'} · ${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} in groups` : `${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} student${nStudents === 1 ? '' : 's'}` })}
       <button class="btn btn--block mb-4" type="button" id="new-group">${icon('plusSquare')} New group</button>
       <div id="groups">${body}</div>
-      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, timetable streak, chapters read, recall cards, mistakes and study minutes. Highlights and notes stay private on their phone.</p>`),
+      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, chapters read, recall cards, mistakes and study minutes. Highlights and notes stay private on their phone.</p>`),
     mount(el) {
       el.querySelector('#new-group').addEventListener('click', () => editGroup(c, idx, null, o.teachers || []));
       el.querySelector('#groups').addEventListener('click', (e) => {
@@ -210,8 +209,6 @@ async function detail(id) {
     html += `<div class="card mb-4"><div class="t-headline">No progress yet</div><p class="t-subhead t-2 mt-1">Their phone saves a summary while they use the app. It appears here after they next open it (they may need to close and reopen the app once to get today’s version).</p></div>`;
   } else {
     html += `<div class="stats stats--3 mb-2">
-        ${stat(h.has_timetable ? `${h.streak}` : '–', h.has_timetable ? 'day streak' : 'no timetable')}
-        ${stat(`${h.points}`, 'points')}
         ${stat(`${h.read}/${h.chapters}`, 'chapters read')}
         ${stat(`${h.learnt}`, 'recall learnt')}
         ${stat(`${h.due}`, 'recall due')}

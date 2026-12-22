@@ -78,7 +78,7 @@ export async function subject(route) {
         if (on === null) { toast('Keep at least one subject'); haptic('medium'); return; }
         b.className = `chip ${on ? 'is-on' : 'chip--outline'}`; b.setAttribute('aria-pressed', String(on));
         b.innerHTML = `${icon(on ? 'check' : 'plusSquare')}<span>${on ? 'My subject' : 'Add to my subjects'}</span>`;
-        haptic(on ? 'success' : 'light'); toast(on ? `${sub.name} is back in Today and your plan` : `${sub.name} removed from Today and your plan`);
+        haptic(on ? 'success' : 'light'); toast(on ? `${sub.name} is back in School and your plan` : `${sub.name} removed from School and your plan`);
       });
     },
   };

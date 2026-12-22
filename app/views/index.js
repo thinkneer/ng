@@ -8,7 +8,7 @@ export function prefetchView(name) { const load = L[ROUTE_MODULE[name] || name];
 const lazy = (load, name) => async (r, ctx) => (await load())[name](r, ctx);
 const L = {
   home: () => import('./home.js'),
-  today: () => import('./today.js'),
+  school: () => import('./school.js'),
   classes: () => import('./classes.js'),
   subject: () => import('./subject.js'),
   // a chapter route also warms up the notes renderer (marked, DOMPurify, KaTeX) and the chapter list
@@ -32,7 +32,7 @@ const L = {
 
 export const views = {
   home: lazy(L.home, 'home'),
-  today: lazy(L.today, 'today'),
+  school: lazy(L.school, 'school'),
   classes: lazy(L.classes, 'classes'),
   streams: lazy(L.classes, 'streams'),
   'subjects-of': lazy(L.classes, 'subjectsOf'),
@@ -43,7 +43,6 @@ export const views = {
   chapter: lazy(L.chapter, 'chapter'),
   practice: lazy(L.practice, 'practice'),
   progress: lazy(L.progress, 'progress'),
-  plan: lazy(L.today, 'today'), // Board plan now lives on Today
   more: lazy(L.more, 'more'),
   recall: lazy(L.recall, 'recallDue'),
   about: async (r) => (await L.more()).more({ ...r, sub: 'about' }),
@@ -64,7 +63,7 @@ export const views = {
   write: lazy(L.write, 'write'),
   timetable: async (r, ctx) => { const m = await L.timetable(); return r.sub === 'setup' ? m.timetableSetup(r, ctx) : m.timetable(r, ctx); },
   'not-found': async () => ({
-    title: 'Not found', tab: 'today',
+    title: 'Not found', tab: 'home',
     html: emptyState({ icon: 'alert', title: 'That page does not exist', text: 'Check the link, or start from Home.', action: '<a class="btn btn--secondary" href="#/home">Go to Home</a>' }),
   }),
   requests: lazy(L.requests, 'requests'),

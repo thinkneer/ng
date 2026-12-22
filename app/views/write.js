@@ -146,7 +146,7 @@ function base(extra = {}) { return { tab: 'write', actions: syncPill(), ...extra
 function booksPage() {
   const list = W.books();
   return base({
-    title: 'Writing', largeTitle: true, back: '#/home', backLabel: 'Home',
+    title: 'Writing', largeTitle: true, back: '#/more', backLabel: 'More',
     html: html`${largeTitle('Writing', { eyebrow: 'Only you can see this' })}
       ${raw(setupNote())}
       ${list.length ? raw(`<div class="list">${list.map((b) => { const w = W.wordStats(b.id); return String(listItem({ href: `#/write/${b.id}`, title: b.title, sub: esc(`${w.total.toLocaleString('en-IN')} words · ${plural(W.chapters(b.id).length, 'chapter')}${b.subtitle ? ' · ' + b.subtitle : ''}`), leading: icon('note'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })); }).join('')}</div>`)

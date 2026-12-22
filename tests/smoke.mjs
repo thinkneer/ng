@@ -7,14 +7,14 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
-const COMMON = ['/home', '/today', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
+const COMMON = ['/home', '/today', '/school', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
   '/mind', '/mind/pareto', '/dictionary', '/library', '/library/shelf/en-beyond', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/economics', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/english'],
   '12|science': ['/12/science/physics', '/12/science/physics/ch-09', '/12/science/physics/ch-09/read', '/12/science/physics/ch-09/mustknow',
     '/12/science/physics/ch-09/practice', '/12/science/physics/ch-09/paper', '/12/science/physics/ch-09/cards', '/12/science/physics/ch-09/recall',
-    '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01', '/plan'],
+    '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01'],
   'hvac|general': ['/hvac/hvac-mastery', '/hvac/ashrae-companion', '/hvac/ashrae-companion/roadmap', '/hvac/ashrae-companion/handbook', '/hvac/ashrae-companion/handbook/ch-01', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice', '/languages/hindi-foundations', '/languages/hindi-foundations/roadmap', '/languages/hindi-foundations/ch-01', '/languages/hindi-foundations/ch-02/practice', '/languages/english-foundations', '/languages/english-foundations/roadmap', '/languages/english-foundations/ch-01', '/languages/english-foundations/ch-02/practice', '/ai/pursuit-ai', '/ai/pursuit-ai/roadmap', '/ai/pursuit-ai/ch-01', '/ai/pursuit-ai/ch-01/practice', '/ai/pursuit-ai/ch-01/sheets', '/ai/pursuit-ai/ch-01/read', '/ai/ng-llm', '/ai/ng-llm/roadmap', '/ai/ng-llm/ch-01', '/ai/ng-llm/ch-01/read'],
 };
 
@@ -28,7 +28,7 @@ for (const [who, routes] of Object.entries(AS)) {
   let at = '';
   page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource.*(favicon|supabase)/i.test(m.text())) problems.push(`${who} ${at}: console: ${m.text()}`); });
   page.on('pageerror', (e) => problems.push(`${who} ${at}: page error: ${e.message}`));
-  await page.goto(BASE + '?autologin#/today');
+  await page.goto(BASE + '?autologin#/home');
   await page.waitForFunction(() => !location.hash.includes('signin'), null, { timeout: 15000 }).catch(() => {});
   await page.evaluate(([c, s]) => localStorage.setItem('ng.settings', JSON.stringify({ class: c, stream: s, subjects: [] })), [cls, stream]);
   for (const r of [...COMMON, ...routes]) {
