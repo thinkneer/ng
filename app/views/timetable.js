@@ -2,7 +2,7 @@
 // next chapter of each. One tap says a session was done (paper work happens off the phone); the app also
 // counts a session it saw in that subject. No streaks or points on screen (admin decision, 22 Dec 2026).
 import { html, raw, icon, largeTitle, esc, toast, haptic, openSheet, today as todayDate } from '../ui.js';
-import { routeFor } from '../data.js';
+import { routeFor, toolsOf } from '../data.js';
 import { data } from '../data.js';
 import { store } from '../store.js';
 import * as T from '../timetable.js';
@@ -31,7 +31,7 @@ function setup(s, ctx, existing = null) {
       </div>
     </div>`;
   return {
-    title: 'Timetable', largeTitle: true, tab: 'timetable', back: existing ? '#/timetable' : '#/school',
+    title: 'Timetable', largeTitle: true, tab: 'timetable', back: existing ? '#/timetable' : `#/${toolsOf(store.settings.class)}`,
     html: html`${largeTitle(existing ? 'Change my free time' : 'Make your timetable', { eyebrow: 'Timetable' })}
       <p class="t-2 t-subhead mb-4">Tell us when you can study. We fill it with ${ctx.subjects.length ? raw(ctx.subjects.map((x) => `<strong>${esc(x.short || x.name)}</strong>`).join(', ')) : 'your subjects'} and the next chapter of each, and every session ends on paper.</p>
       <div class="card">
@@ -78,7 +78,7 @@ async function week(s, tt, ctx) {
   const sc = T.score(tt, ctx);
   const yesterday = T.iso(new Date(t0.getTime() - 864e5));
   return {
-    title: 'Timetable', largeTitle: true, tab: 'timetable', back: '#/school',
+    title: 'Timetable', largeTitle: true, tab: 'timetable', back: `#/${toolsOf(store.settings.class)}`,
     actions: `<a class="icon-btn" href="#/timetable/setup" aria-label="Change my free time" title="Change my free time">${icon('settings')}</a>`,
     html: html`${largeTitle('Timetable', { eyebrow: 'This week' })}
       ${sc.totalToday ? raw(`<p class="t-2 t-subhead mb-4">${sc.keptToday} of ${sc.totalToday} sessions kept today.</p>`) : ''}

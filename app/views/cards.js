@@ -4,7 +4,7 @@
 // Must-know lines, …/<chapter>/recall/quick) and the Must know page one tap away. Reaching the end finishes the step.
 // Routes: …/<subject>/<chapter>/cards · …/<subject>/cards/<unitId> · #/cards/today · #/cards/mine
 import { html, raw, icon, esc, emptyState, haptic, toast, ensureCss } from '../ui.js';
-import { data, routeFor, unitTag, hindiBook } from '../data.js';
+import { data, routeFor, unitTag, hindiBook, toolsOf } from '../data.js';
 import { store } from '../store.js';
 import { chapterCards, unitCards, cardsByUid, isMine, toggleMine, myCards } from '../cards.js';
 import { answer, session, summary, cardState } from '../recall.js';
@@ -47,7 +47,7 @@ export async function cardsRoute(route) {
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
   if (route.sub === 'mine') {
     const cards = await cardsByUid(myCards(), subjects);
-    return deck({ title: 'My cards', cards, back: '#/school', empty: 'No saved cards yet', emptyText: 'Tap the heart on any card to keep it here.' });
+    return deck({ title: 'My cards', cards, back: `#/${toolsOf(store.settings.class)}`, empty: 'No saved cards yet', emptyText: 'Tap the heart on any card to keep it here.' });
   }
   const due = summary().cardsDueIds;
   const last = store.get('reader.last', null);

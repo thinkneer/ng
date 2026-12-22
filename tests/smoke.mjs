@@ -8,7 +8,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
-const COMMON = ['/home', '/today', '/school', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
+const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
   '/mind', '/mind/pareto', '/dictionary', '/library', '/library/shelf/en-beyond', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/economics', '/no-such-page'];
 const AS = {
@@ -18,6 +18,35 @@ const AS = {
     '/12/science/physics/formulas', '/12/science/physics/exam', '/12/science/physics/exam/P-01', '/12/science/chemistry/ch-01', '/12/science/english-core/flamingo-01/paper'],
   'hvac|general': ['/hvac/hvac-mastery', '/hvac/ashrae-companion', '/hvac/ashrae-companion/roadmap', '/hvac/ashrae-companion/handbook', '/hvac/ashrae-companion/handbook/ch-01', '/feynman/feynman-1', '/feynman/feynman-1/ch-01', '/ielts/ielts', '/ielts/ielts/ch-01', '/ielts/ielts/ch-05/practice', '/languages/hindi-foundations', '/languages/hindi-foundations/roadmap', '/languages/hindi-foundations/ch-01', '/languages/hindi-foundations/ch-02/practice', '/languages/hindi-foundations/ch-02/paper', '/languages/hindi-foundations/ch-02/cards', '/languages/english-foundations', '/languages/english-foundations/roadmap', '/languages/english-foundations/ch-01', '/languages/english-foundations/ch-02/practice', '/ai/pursuit-ai', '/ai/pursuit-ai/roadmap', '/ai/pursuit-ai/ch-01', '/ai/pursuit-ai/ch-01/practice', '/ai/pursuit-ai/ch-01/paper', '/ai/pursuit-ai/ch-01/sheets', '/ai/pursuit-ai/ch-01/read', '/ai/ng-llm', '/ai/ng-llm/roadmap', '/ai/ng-llm/ch-01', '/ai/ng-llm/ch-01/read'],
 };
+
+/** Home at 1:08 PM with a morning session: not kept → the chapter being read, kept → "Done for today" and nothing under it.
+ *  Then the three doors, and Career as a student: HVAC must not show anywhere. */
+async function homeAndDoors(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`doors: ${msg}`); };
+  await page.clock.setFixedTime(new Date(2026, 11, 22, 13, 8));
+  const seen = async (log) => {
+    await page.goto(BASE + '#/more');
+    await page.evaluate(async (ttLog) => {
+      const { store } = await import('./app/store.js');
+      const slot = [{ id: 'morning', start: '09:00', mins: 45, subject: 'physics' }];
+      store.saveProgress((p) => ({ ...p, recall: {}, mycards: [], timetable: { v: 1, session: 45, brk: 10, days: {}, slots: Object.fromEntries([0, 1, 2, 3, 4, 5, 6].map((d) => [d, slot])) }, tt_log: ttLog }));
+      store.set('reader.last', { cls: '12', stream: 'science', sub: 'physics', ch: 'ch-02', title: 'Potential', number: 2, subject: 'Physics', colour: '1F5FAD', f: 0, t: 1 });
+    }, log);
+    await page.goto(BASE + '#/home');
+    await page.waitForSelector('.home-task');
+    return page.evaluate(() => ({ task: document.querySelector('.home-task').innerText, under: !!document.querySelector('.card.continue'), doors: [...document.querySelectorAll('.door')].map((d) => d.getAttribute('href')).join(' ') }));
+  };
+  const missed = await seen({}), did = await seen({ '2026-12-22': { morning: 'done' } });
+  say(!/Done for today/.test(missed.task) && /Continue reading/i.test(missed.task), `a session that passed without work shows: ${missed.task}`);
+  say(/Done for today/.test(did.task) && !did.under, `a kept day shows: ${did.task}${did.under ? ' + Continue reading' : ''}`);
+  say(did.doors === '#/school #/library #/career', `doors on Home: ${did.doors}`);
+  const list = async (route) => { await page.goto(BASE + '#' + route); await page.waitForSelector('.option, .career-row'); await page.waitForTimeout(300); return page.locator('#view').innerText(); };
+  say(/HVAC/.test(await list('/career')), 'the admin does not see HVAC on Career');
+  say(!/HVAC|AI\b|IELTS|Feynman/.test(await list('/school')), 'School still lists a class after Class 12');
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('ng.session')); localStorage.setItem('ng.session', JSON.stringify({ ...s, db: true, role: 'student', class: 'any' })); });
+  const asStudent = await list('/career') + await list('/classes');
+  say(/IELTS/.test(asStudent) && !/HVAC|cooling/i.test(asStudent), 'a student sees HVAC on Career or in the class picker');
+}
 
 const browser = await chromium.launch();
 const problems = [];
@@ -41,6 +70,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
+  if (who === '12|science') await homeAndDoors(page);
   await ctx.close();
 }
 await browser.close();

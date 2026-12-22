@@ -9,6 +9,7 @@ const lazy = (load, name) => async (r, ctx) => (await load())[name](r, ctx);
 const L = {
   home: () => import('./home.js'),
   school: () => import('./school.js'),
+  career: () => import('./career.js'),
   classes: () => import('./classes.js'),
   subject: () => import('./subject.js'),
   // a chapter route also warms up the notes renderer (marked, DOMPurify, KaTeX) and the chapter list
@@ -33,6 +34,7 @@ const L = {
 export const views = {
   home: lazy(L.home, 'home'),
   school: lazy(L.school, 'school'),
+  career: lazy(L.career, 'career'),
   classes: lazy(L.classes, 'classes'),
   streams: lazy(L.classes, 'streams'),
   'subjects-of': lazy(L.classes, 'subjectsOf'),

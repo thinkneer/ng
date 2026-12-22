@@ -734,6 +734,22 @@ a.dict__w.is-link { color: var(--accent-text); text-decoration: underline dotted
 .door__ic { color: var(--accent-text); margin-bottom: auto; padding-bottom: var(--s-4); }
 .door__t { font-size: 1.35rem; font-weight: 700; margin-bottom: var(--s-1); }
 .door__s { font-size: var(--fs-footnote); line-height: 1.4; color: var(--text-2); }
+/* the third door runs the full width under the two, so all three stay readable on a 360 px phone */
+.door--career { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: var(--s-4); min-height: 0; color: #EEF3FA; background: radial-gradient(100% 160% at 0% 0%, #2F5673, #16283B 75%); }
+.door--career .door__ic { margin: 0; padding: 0; line-height: 0; color: #E8C66A; }
+.door--career .door__t, .door--career .door__s { display: block; }
+.door--career .door__s { color: rgba(238,243,250,.85); }
+@media (min-width: 768px) {
+  .doors { grid-template-columns: repeat(3, 1fr); }
+  .door--career { grid-column: auto; flex-direction: column; align-items: stretch; gap: 0; min-height: 11rem; }
+  .door--career .door__ic { margin-bottom: auto; padding-bottom: var(--s-4); }
+}
+/* Career page rows (app/views/career.js) */
+.career-row .chev { flex: 0 0 auto; }
+.career-list { display: grid; gap: var(--s-3); }
+a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: var(--text); text-decoration: none; }
+.career-row__s, .career-row__b { display: block; font-size: var(--fs-footnote); line-height: 1.4; }
+.career-row__b { color: var(--text-2); }
 .door--library { color: #FBF4E4; background: radial-gradient(100% 120% at 0% 0%, #6B3F24, #3A2214 70%); }
 .door--library .door__ic { color: #E8C66A; }
 .door--library .door__t { font-family: ui-serif, Georgia, serif; }
