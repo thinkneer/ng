@@ -31,7 +31,7 @@ The drawing script checks these totals. Change a number in one place and every p
 
 ## Rules
 - Own words, own firm, own drawings; Porter's text is never copied. Sources are named on the first page and on each case.
-- Imagined firms are called imagined. Case facts carry a source (checked 22 Dec 2026); a claim by an interested party is called a claim (Amul's farmer share). Recheck Southwest, Amul and Aravind figures when a case is touched.
+- Imagined firms are called imagined. Case facts carry a source, the labels in the drawings included (checked 22 Dec 2026); a claim by an interested party is called a claim (Amul's farmer share). Recheck Southwest, Amul and Aravind figures when a case is touched.
 - Nothing may name the admin, his work or his employer. Barchan is not modelled on any real firm.
 - No `$` for dollars in the text (it starts a formula).
 
