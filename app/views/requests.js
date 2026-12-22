@@ -2,6 +2,7 @@
 // newest first, with Cancel / Ask again. Chapters that are now written are marked done here.
 import { html, raw, icon, esc, largeTitle, emptyState, toast } from '../ui.js';
 import { data, routeFor, className } from '../data.js';
+import { mapOf, partHref } from '../maps.js';
 import { canRequest, list, setStatus, settle, onChange } from '../requests.js';
 
 const KIND = { chapter: 'New chapter', upgrade: 'Upgrade', book: 'Book', suggest: 'Suggestions' };
@@ -43,7 +44,8 @@ export async function requests(route) {
 }
 
 function where(r, idx) {
-  if (r.ref.startsWith('building/')) return { label: 'HVAC building', href: `#/hvac/building/${r.ref.slice(9)}` };
+  const map = mapOf(r.ref);
+  if (map) return { label: map.name, href: partHref(map, r.ref.slice(map.ref.length)) };
   if (r.ref.startsWith('library/')) return { label: 'Library', href: `#/library/book/${r.ref.slice(8).split('#')[0]}` };
   const cls = idx.classes.find((c) => c.id === r.class);
   if (!cls) return { label: '', href: '' };

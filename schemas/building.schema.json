@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "building.schema.json",
-  "title": "One part of the HVAC building (content/class-hvac/building/<id>.json): its drawing, the parts inside it, its own layers, what to read in the books, and links to other parts. Rules: status/class-hvac/building.md.",
+  "title": "One part of a drawn map (the HVAC building, content/class-hvac/building/<id>.json; the economy, content/class-economics/map/<id>.json): its drawing, the parts inside it, its own layers, what to read in the books, and links to other parts. Rules: status/class-hvac/building.md, status/class-economics/map.md.",
   "definitions": {
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 50 },
     "ref": { "type": "string", "pattern": "^[a-z0-9-]+/ch-[0-9]+(#.+)?$", "description": "<book>/<chapter> or <book>/<chapter>#<## heading, exactly>" },
@@ -20,11 +20,14 @@
     "parts": { "type": "array", "minItems": 3, "items": { "type": "object", "required": ["id", "title", "line"], "additionalProperties": false, "properties": {
       "id": { "$ref": "#/definitions/id" }, "title": { "type": "string", "maxLength": 60 }, "line": { "type": "string", "maxLength": 170 },
       "at": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }, "read": { "$ref": "#/definitions/refs" },
+      "group": { "type": "string", "maxLength": 40, "description": "Heading this place is listed under (all parts of the page need one, or none)." }, "word": { "$ref": "#/definitions/id", "description": "Dictionary entry shown on the page of a part that is not drawn yet." },
       "focus": { "type": "boolean", "description": "Being studied now: listed first." }, "later": { "type": "boolean", "description": "Set aside for later: drawn faint, listed last, never the next step." } } } },
     "read": { "$ref": "#/definitions/refs" },
     "site": { "$ref": "#/definitions/refs" },
     "problems": { "$ref": "#/definitions/refs" },
     "links": { "type": "array", "items": { "type": "object", "required": ["to", "why"], "additionalProperties": false, "properties": { "to": { "$ref": "#/definitions/id" }, "why": { "type": "string", "maxLength": 100 } } } },
+    "ripples": { "type": "array", "minItems": 1, "description": "What happens if…: one change followed from place to place of this drawing.", "items": { "type": "object", "required": ["id", "title", "steps", "end"], "additionalProperties": false, "properties": { "id": { "$ref": "#/definitions/id" }, "title": { "type": "string", "maxLength": 50 }, "end": { "type": "string", "maxLength": 200 },
+      "steps": { "type": "array", "minItems": 3, "maxItems": 8, "items": { "type": "object", "required": ["at", "text"], "additionalProperties": false, "properties": { "at": { "$ref": "#/definitions/id" }, "text": { "type": "string", "maxLength": 160 } } } } } } },
     "paper": { "type": "string", "maxLength": 240 }
   }
 }

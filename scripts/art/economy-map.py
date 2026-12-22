@@ -4,6 +4,7 @@ level (a price, one share, inflation). Same rules, helpers and classes as hvac-b
 group of places, b = the group's name, cash = a flow of money. Run: python3 scripts/art/economy-map.py [id …]
 writes content/class-economics/map/<id>.svg. Our own drawings, not to scale."""
 import importlib.util, os, sys
+sys.dont_write_bytecode = True
 _s = importlib.util.spec_from_file_location('hb', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hvac-building.py'))
 _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m)
 R, D, C, E, T, P, box, svg, hatch, person, n, arrow = (getattr(_m, k) for k in 'R D C E T P box svg hatch person n arrow'.split())
@@ -78,7 +79,7 @@ def firms():
     b = [D('M0 252H360'), hatch(0, 253, 360, 7, 6), R(12, 64, 336, 188, 'p'), D('M12 252V64l42-34v34l42-34v34l42-34v34l42-34v34l42-34v34l42-34v34l42-34v34l42-34v222M12 158H348M124 64v188M236 64v188'), D('M12 64H348', 'thin')]
     b += [cell('revenue-profit', GREEN, 12, 64, 112, 94, 'Sales and profit', R(30, 84, 22, 52, 'p'), R(30, 84, 22, 52), R(30, 84, 22, 18, 'w'), R(30, 84, 22, 18), T(58, 97, 'profit', 's'), T(58, 124, 'costs', 's'), D('M24 136h76'))]
     b += [cell('new-ideas', PURPLE, 124, 64, 112, 94, 'New ideas, risk', D('M136 136h88M146 136v-14h20v14'), W('M184 118q-12-6-12-17a14 14 0 0 1 28 0q0 11-12 17z'), D('M181 122h10M182 126h8M186 82v-6M168 90l-5-4M204 90l5-4'), D('M150 122v-10h-3l5-10h4l5 10h-3v10', 'thin'))]
-    b += [cell('scale', BROWN, 236, 64, 112, 94, 'Size', box(250, 112, 20, 22), box(290, 84, 48, 50), D('M255 134v-9h8v9M296 92h8v8h-8zM310 92h8v8h-8zM324 92h8v8h-8zM296 106h8v8h-8zM310 106h8v8h-8zM324 106h8v8h-8zM309 134v-12h10v12M244 134h98', 'thin'), T(267, 106, '₹10 each', 's', 'middle'), T(314, 80, '₹6 each', 's', 'middle'))]
+    b += [cell('scale', BROWN, 236, 64, 112, 94, 'Size', box(250, 112, 20, 22), box(290, 84, 48, 50), D('M255 134v-9h8v9M296 92h8v8h-8zM310 92h8v8h-8zM324 92h8v8h-8zM296 106h8v8h-8zM310 106h8v8h-8zM324 106h8v8h-8zM309 134v-12h10v12M244 134h98', 'thin'), T(263, 106, '₹10 each', 's', 'middle'), T(314, 80, '₹6 each', 's', 'middle'))]
     b += [cell('inputs-costs', ORANGE, 12, 158, 112, 94, 'Costs', W('M26 230v-22h24v22zM52 230v-22h24v22zM39 208v-20h24v20z'), D('M26 208l24 22M50 208l-24 22M52 208l24 22M76 208l-24 22M39 188l24 20M63 188l-24 20', 'thin'), W('M94 230q-12-2-10-16 4-12 10-12t10 12q2 14-10 16z'), D('M89 202l5 4 5-4'), T(94, 222, '₹', 's', 'middle'))]
     gear = ''.join(D(f'M{n(168+13*c)} {n(198+13*s)}L{n(168+18*c)} {n(198+18*s)}', 'fat') for c, s in ((1, 0), (.707, .707), (0, 1), (-.707, .707), (-1, 0), (-.707, -.707), (0, -1), (.707, -.707)))
     b += [cell('capital-machines', STEEL, 124, 158, 112, 94, 'Machines', gear, C(168, 198, 13, 'p'), C(168, 198, 13, 'w'), C(168, 198, 5), box(192, 186, 26, 36, 2), D('M196 194h18M196 200h12M134 230h92M140 230v-6h80v6'), D('M181 198h11', ''))]

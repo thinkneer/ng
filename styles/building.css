@@ -75,3 +75,32 @@
 .hb__ask { margin-top: var(--s-6); display: grid; gap: var(--s-3); }
 @media (prefers-reduced-motion: reduce) { .hb__zoom, .hb-svg .flow { animation: none; } .hb__zoom.is-diving { transition: none; } }
 @media print { .hb__ask, .hb__next, .hb__tick, .hb__trail { display: none !important; } }
+
+/* the economy map (#/economics): places grouped as micro, money, macro and world; green = money on the move */
+.hb { --cash: #2E8B57; }
+:root[data-theme="dark"] .hb { --cash: #6CCB95; }
+.hb-svg .band { fill: currentColor; fill-opacity: .045; stroke: none; }
+.hb-svg .b { fill: var(--text-2); stroke: none; font: 700 8.5px var(--font-sans); letter-spacing: .07em; }
+.hb-svg .cash { stroke: var(--cash); stroke-width: 1.6; }
+.hb-svg .grow { stroke: var(--cash); }
+.hb-svg .ink { fill: currentColor; fill-opacity: .7; }
+/* What happens if…: the place it has reached is lit, the places behind it stay tinted, the rest wait */
+.hb__ripple { margin: var(--s-6) 0 var(--s-4); }
+.hb__ripple.is-on { position: sticky; bottom: var(--s-2); z-index: 5; }
+.hb__rp-h { margin: 0; font-size: var(--fs-title3, 1.25rem); }
+.hb__rp-list { display: grid; margin-top: var(--s-2); border-radius: var(--r-md); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; }
+.hb__rp-go { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); min-height: 2.9rem; padding: var(--s-2) var(--s-4); border: 0; border-top: 1px solid var(--separator); background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+.hb__rp-go:first-child { border-top: 0; }
+.hb__rp-go svg { flex: none; color: var(--text-3); }
+.hb__rp-go:focus-visible { box-shadow: inset var(--focus); outline: 2px solid var(--accent); outline-offset: -2px; }
+.hb__rp-run { padding: var(--s-2) var(--s-4) var(--s-3); border-radius: var(--r-md); background: var(--surface); box-shadow: inset 0 3px 0 var(--gold), 0 6px 24px rgba(0, 0, 0, .28); }
+.hb__rp-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.hb__rp-t { margin: 0 0 var(--s-2); min-height: 4.2em; }
+.hb__rp-nav { display: flex; justify-content: flex-end; gap: var(--s-2); }
+.hb__zoom.is-tracing [data-part] { opacity: .38; transition: opacity .3s; }
+.hb__zoom.is-tracing [data-part].is-past { opacity: .8; }
+.hb__zoom.is-tracing [data-part].is-now { opacity: 1; }
+.hb__zoom.is-tracing [data-part] .hit { stroke: none; }
+.hb__zoom.is-tracing [data-part].is-now .hit { stroke: var(--gold); stroke-width: 2.5; }
+.hb__zoom.is-tracing [data-part].is-now .w { fill-opacity: .55; }
+@media print { .hb__ripple { display: none; } }

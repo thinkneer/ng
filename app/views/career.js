@@ -24,7 +24,7 @@ export async function career() {
   const row = (c) => {
     const books = c.streams.flatMap((st) => st.subjects).filter((x) => x.status === 'live');
     return `<a class="card career-row pressable" href="#/${esc(c.id)}" style="--unit:#${LOOK[c.id]?.[1] || '1F5FAD'}"><span class="list__leading">${icon(LOOK[c.id]?.[0] || 'book')}</span><span class="grow"><span class="t-headline">${esc(c.name)}</span>${c.id === s.class ? ' <span class="badge badge--new">Your class</span>' : ''}
-      <span class="career-row__s">${esc(LEADS[c.id] || '')}</span><span class="career-row__b">${c.id === 'ai' ? 'One long road, milestone after milestone' : books.length === 1 ? esc(books[0].name) : `${books.length} books`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+      <span class="career-row__s">${esc(LEADS[c.id] || '')}</span><span class="career-row__b">${c.id === 'ai' ? 'One long road, milestone after milestone' : c.id === 'economics' ? 'One map: homes, markets, shares, banks and the whole country' : books.length === 1 ? esc(books[0].name) : `${books.length} books`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
   };
   return {
     title: 'Career', largeTitle: true, tab: 'career', back: '#/home',

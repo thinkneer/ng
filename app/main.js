@@ -8,6 +8,7 @@ import { views, prefetchView } from './views/index.js';
 import { verifySession, verifyDbSession, isDbMode } from './auth.js';
 import { classAllowed, subjectAllowed, classVisible } from './access.js';
 import { parseHash } from './router.js';
+import { MAPS, partHref } from './maps.js';
 
 const PUBLIC_ROUTES = new Set(['signin', 'request', 'access', 'login', 'awaiting', 'reset']);
 let sessionChecked = null;
@@ -171,9 +172,9 @@ async function render(route) {
 async function openSearch() {
   const s = store.settings;
   const idx = await data.index();
-  const [lib, dict, glossary, hb] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null),
+  const [lib, dict, glossary, ...maps] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null),
     classVisible('hvac') ? fetch('data/glossary/hvac-index.json').then((r) => r.json()).catch(() => null) : null,
-    classVisible('hvac') ? fetch('data/hvac-building.json').then((r) => r.json()).catch(() => null) : null]);
+    ...Object.values(MAPS).map((m) => (classVisible(m.cls) ? fetch(m.index).then((r) => r.json()).then((d) => ({ ...m, parts: d.parts })).catch(() => null) : null))]);
   const items = [{ own: s.class === 'ai', kind: 'road', href: '#/ai', icon: 'route', colour: '4C5FA8', title: 'The AI road', sub: 'Career · AI, milestone after milestone', hay: 'the ai road artificial intelligence milestone' }];
   for (const c of idx.classes) for (const st of c.streams) {
     if (!classAllowed(c.id, st.id) || !classVisible(c.id)) continue;
@@ -188,7 +189,7 @@ async function openSearch() {
   for (const a of lib?.authors || []) items.push({ kind: 'lib', href: `#/library/writer/${a.id}`, icon: 'user', colour: a.colour || '5A3A22', title: a.name, sub: `Library · writer${a.native ? ' · ' + a.native : ''}`, hay: `${a.name} ${a.native || ''}`.toLowerCase() });
   for (const e of dict?.entries || []) items.push({ kind: 'word', href: `#/dictionary/${e.id}`, icon: 'book', colour: '1F5FAD', title: e.k === 'quote' ? `“${e.w}”` : e.w, sub: `Dictionary · ${e.s || ''}`, hay: `${e.w}`.toLowerCase() });
   for (const e of glossary?.entries || []) items.push({ kind: 'word', href: `#/glossary/${e.id}`, icon: 'book', colour: '0E7C86', title: e.w, sub: `HVAC glossary · ${e.s || ''}`, hay: `${e.w}`.toLowerCase() });
-  for (const [id, p] of Object.entries(hb?.parts || {})) items.push({ kind: 'word', href: `#/hvac/building/${id}`, icon: 'layers', colour: '0E7C86', title: p.t, sub: `HVAC building${p.in ? ` · ${hb.parts[p.in].t}` : ''}`, hay: `${p.t}`.toLowerCase() });
+  for (const m of maps) for (const [id, p] of Object.entries(m?.parts || {})) items.push({ kind: 'word', href: partHref(m, id), icon: 'layers', colour: m.colour, title: p.t, sub: `${m.name}${p.in ? ` · ${m.parts[p.in].t}` : ''}`, hay: `${p.t}`.toLowerCase() });
   const panel = document.createElement('div');
   panel.innerHTML = `<input type="search" placeholder="Chapters, books, writers, words…" aria-label="Search everything" autocomplete="off"><div class="list mt-4" id="search-results"></div>`;
   const input = panel.querySelector('input');
