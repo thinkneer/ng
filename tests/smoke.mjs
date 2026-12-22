@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],

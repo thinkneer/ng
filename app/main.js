@@ -26,10 +26,10 @@ const TABS = [
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
 /** Which tab / side link a screen belongs to. */
-const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more' };
+const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more', articles: 'articles' };
 
 function renderTabbar(active) {
-  const a = { school: 'home', career: 'home', library: 'home', dictionary: 'more', write: 'more' }[active] || active;
+  const a = { school: 'home', career: 'home', library: 'home', dictionary: 'more', write: 'more', articles: 'more' }[active] || active;
   $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${a === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
 }
 
@@ -47,7 +47,7 @@ async function renderSidebar(active, route) {
     ${door('career', 'Career', 'route')}
     ${link('#/practice', 'Practice', 'practice', 'practice')}
     ${link('#/dictionary', 'Dictionary', 'note', 'dictionary')}
-    ${store.get('session', null)?.role === 'admin' ? link('#/write', 'Writing', 'note', 'write') : ''}
+    ${store.get('session', null)?.role === 'admin' ? link('#/articles', 'My articles', 'note', 'articles') + link('#/write', 'Writing', 'note', 'write') : ''}
     <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
     ${s.class === 'ai' ? link('#/ai', 'The AI road', 'route', 'road') : subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name.length > 26 && sub.short ? sub.short : sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
     ${s.class && s.class !== 'ai' ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
@@ -109,7 +109,7 @@ async function render(route) {
   }
   // Admin-only classes (HVAC), their glossary and the admin's writing space do not exist for anyone else
   if ((route.classId && !classVisible(route.classId)) || (route.name === 'glossary' && !classVisible('hvac'))
-    || (['write', 'requests'].includes(route.name) && store.get('session', null)?.role !== 'admin')) route = { name: 'not-found', seg: route.seg };
+    || (['write', 'requests', 'articles'].includes(route.name) && store.get('session', null)?.role !== 'admin')) route = { name: 'not-found', seg: route.seg };
   // Class and subject access set by the admin (db mode; admins are never limited)
   else if (route.classId && !PUBLIC_ROUTES.has(route.name)
     && (!classAllowed(route.classId, route.streamId) || (route.subjectId && !subjectAllowed(route.classId, route.streamId, route.subjectId)))) {

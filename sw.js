@@ -4,7 +4,7 @@
      the lists in FRESH (data/index.json …) are network-first with a 3 s limit, so new chapters show at once.
    - Vendored libraries (vendor/**: KaTeX, marked, DOMPurify, fonts): cache-first, version-pinned.
    Updates: the new worker waits; the page shows "New version available" and posts SKIP_WAITING. */
-const CACHE_VERSION = 'dev151';
+const CACHE_VERSION = 'dev152';
 const SHELL = `ng-shell-${CACHE_VERSION}`;
 const CONTENT = 'ng-content-v2'; // v2 (Dec 2026): drops the old content cache once
 // Lists that say what exists (chapters, Library, Dictionary): always try the network first so a new chapter shows at once.
@@ -16,7 +16,7 @@ const SHELL_FILES = [
   './', './index.html', './manifest.webmanifest',
   './styles/tokens.css', './styles/base.css', './styles/layout.css', './styles/components.css', './styles/fonts.css', './styles/reader.css', './styles/print.css', './styles/interactive.css', './styles/exam.css',
   './app/main.js', './app/router.js', './app/store.js', './app/access.js', './app/timetable.js', './app/data.js', './app/ui.js', './app/icons.js', './app/theme.js', './app/pwa.js', './app/markdown.js',
-  './app/views/index.js', './app/views/school.js', './app/views/career.js', './app/road.js', './app/views/road.js', './app/views/classes.js', './app/views/subject.js', './app/views/chapter.js',
+  './app/views/index.js', './app/views/school.js', './app/views/career.js', './app/road.js', './app/views/road.js', './app/articles.js', './app/article-live.js', './app/views/articles.js', './app/views/classes.js', './app/views/subject.js', './app/views/chapter.js',
   './app/views/practice.js', './app/views/progress.js', './app/views/home.js', './app/views/more.js', './app/views/reader.js', './app/views/recall.js', './app/views/formulas.js', './app/views/exameve.js', './app/views/quiz.js', './app/views/exam.js', './app/exam-builder.js', './app/db.js', './app/recall.js', './app/pile.js', './app/highlights.js', './app/auth.js', './app/quotes.js', './app/views/signin.js', './app/views/admin.js', './app/cards.js', './app/views/cards.js', './app/blocks/parse.js', './app/blocks/expr.js', './app/blocks/engine.js', './app/blocks/kit.js', './app/blocks/figure.js', './app/blocks/graph.js', './app/blocks/steps.js', './app/blocks/numerical.js', './app/blocks/mnemonic.js', './app/blocks/draw.js', './app/blocks/derive.js', './app/blocks/explain.js', './app/blocks/compare.js', './app/blocks/fill.js', './app/blocks/video.js', './app/blocks/lab.js', './app/blocks/say.js', './app/speak.js', './app/dialogue.js', './app/listen.js', './app/blind.js', './app/views/extras.js', './app/views/paper.js', './app/views/timetable.js', './app/views/mind.js', './app/views/students.js', './app/sync.js', './app/dictionary.js', './app/views/dictionary.js', './app/views/library.js', './styles/library.css', './app/books.js', './app/bookflow.js', './app/views/books.js', './app/handbook.js', './app/views/handbook.js', './app/unzip.js', './app/share.js', './app/writing.js', './app/views/write.js', './app/requests.js', './app/views/requests.js', './app/locks.js', './app/steps.js', './app/views/steps.js', './app/views/building.js', './styles/building.css', './styles/write.css',
   './assets/icons/icon-192.png', './assets/icons/icon-64.png', './assets/icons/icon-512.png', './assets/icons/favicon.svg',
   './assets/doors/school.svg', './assets/doors/library.svg', './assets/doors/career.svg',
