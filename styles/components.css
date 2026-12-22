@@ -788,10 +788,12 @@ a.dict__w.is-link { color: var(--accent-text); text-decoration: underline dotted
 .ch-more > summary .chev, .admin-fold > summary .chev { transition: transform 0.2s; }
 .ch-more[open] > summary .chev, .admin-fold[open] > summary .chev { transform: rotate(90deg); }
 .ch-more .tools { margin-top: var(--s-2); }
+/* Extras at the end of a chapter that is done (app/views/steps.js) */
+.extras > h2 { margin: 0 0 var(--s-3); }
 .admin-fold { margin-top: var(--s-4); font-size: var(--fs-footnote); }
 .admin-fold > summary { color: var(--text-2); }
 .admin-fold__tools { display: grid; gap: var(--s-3); margin-top: var(--s-3); }
-@media print { .read-end, .ch-more, .admin-fold, [data-showall] { display: none !important; } }
+@media print { .read-end, .ch-more, .extras, .admin-fold, [data-showall] { display: none !important; } }
 .req { border: 1px dashed color-mix(in srgb, var(--unit, var(--accent)) 45%, var(--border, #ccc)); }
 .req__k { display: flex; align-items: center; gap: var(--s-1); margin: 0 0 var(--s-1); font-size: var(--fs-caption, .75rem); font-weight: 600; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; }
 .req--up summary { display: grid; gap: 2px; cursor: pointer; list-style: none; }

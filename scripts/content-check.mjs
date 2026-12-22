@@ -103,6 +103,7 @@ const page = await ctx.newPage();
 const pageErrors = [];
 page.on('pageerror', (e) => pageErrors.push(e.message));
 await page.goto(`${BASE}?autologin${route()}`, { waitUntil: 'networkidle' });
+await page.evaluate(() => localStorage.setItem('ng.showall.tester', JSON.stringify({ always: true }))); // check hidden steps and stories too
 await page.addStyleTag({ content: '#tabbar, .tabbar { display: none !important; }' });
 const go = async (hash, sel) => { await page.evaluate((h) => { location.hash = h; }, hash); if (sel) await page.waitForSelector(sel, { timeout: 15000 }); await page.waitForTimeout(250); };
 const shot = async (handle, name) => { if (!SHOTS || !handle) return undefined; const p = join(SHOTS, name.replace(/[^a-z0-9.-]+/gi, '_') + '.png'); try { await handle.screenshot({ path: p }); return p; } catch { return undefined; } };

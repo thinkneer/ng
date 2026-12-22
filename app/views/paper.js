@@ -9,6 +9,7 @@ import { setPaperDone, interpolate, num, head, md, store } from '../blocks/kit.j
 import { compile } from '../blocks/expr.js';
 import { coreSet, mark, state, ticked } from '../steps.js';
 import { locked, memberEnd } from '../locks.js';
+import { hasExtras } from './steps.js';
 import { schemeOf, typeLabel, typeMarks } from './quiz.js';
 
 const WORDS = {
@@ -18,7 +19,7 @@ const WORDS = {
     count: (d, n) => (d === n ? 'All done on paper' : `${d} of ${n} done`), tick: 'Done on paper', print: 'Print these tasks (A4)', printAll: 'Print the full worksheet (A4)',
     hint: 'Hint', answer: 'Check with the model answer', solution: 'Check with the worked solution', scheme: 'Where the marks are', checks: 'Check your working',
     more: 'More practice', moreSub: 'When you want more. The chapter does not need it.', draw: 'Draw it', derive: 'Derivations', nums: 'Numericals · fresh numbers', questions: 'Questions', all: (n) => `All ${n} questions`, allDeep: (n) => `All ${n} problems`,
-    done: 'This chapter is done.', next: (c) => `Next: Ch ${c.number} · ${c.title}`, end: 'It is the last one written so far.',
+    done: 'This chapter is done.', next: (c) => `Next: Ch ${c.number} · ${c.title}`, end: 'It is the last one written so far.', extras: 'Extras for this chapter',
   },
   hi: {
     title: (n) => `काग़ज़ के लिए ${n} काम`,
@@ -26,7 +27,7 @@ const WORDS = {
     count: (d, n) => (d === n ? 'सब काग़ज़ पर हो गए' : `${n} में से ${d} हुए`), tick: 'काग़ज़ पर हो गया', print: 'ये काम छापें (A4)', printAll: 'पूरी वर्कशीट छापें (A4)',
     hint: 'संकेत', answer: 'आदर्श उत्तर से मिलाइए', solution: 'हल से मिलाइए', scheme: 'अंक कहाँ हैं', checks: 'अपना हल जाँचिए',
     more: 'और अभ्यास', moreSub: 'जब और मन हो। अध्याय इसके बिना भी पूरा है।', draw: 'चित्र बनाइए', derive: 'व्युत्पत्तियाँ', nums: 'संख्यात्मक प्रश्न', questions: 'प्रश्न', all: (n) => `सभी ${n} प्रश्न`, allDeep: (n) => `सभी ${n} प्रश्न`,
-    done: 'यह अध्याय पूरा हुआ।', next: (c) => `आगे: अध्याय ${c.number} · ${c.title}`, end: 'अभी तक का यह आख़िरी अध्याय है।',
+    done: 'यह अध्याय पूरा हुआ।', next: (c) => `आगे: अध्याय ${c.number} · ${c.title}`, end: 'अभी तक का यह आख़िरी अध्याय है।', extras: 'इस अध्याय में और भी',
   },
 };
 
@@ -91,7 +92,7 @@ export async function paperChapter({ cls, stream, sub, unit, ch }) {
         if (n === core.length && !store.tracker(key).paper) mark(sub, ch, 'paper'); // older paper ticks count too
         el.querySelector('[data-count]').textContent = T.count(n, core.length);
         for (const b of items.querySelectorAll('[data-pid]')) { const on = ticked(key, b.dataset.pid); b.setAttribute('aria-pressed', String(on)); b.className = `chip ngp__done ${on ? 'is-on' : 'chip--outline'}`; }
-        if (state(sub, ch).done && !finish.firstChild) finishLine(finish, { cls, stream, sub, ch, T });
+        if (state(sub, ch).done && !finish.firstChild) finishLine(finish, { cls, stream, sub, ch, T, away: true });
       };
       refresh();
       const { mountBlocks } = await import('../blocks/engine.js');
@@ -117,11 +118,12 @@ function setTick(key, pid, on) {
 /** The same line for a chapter whose last step is its cards (no paper work). */
 export const chapterFinish = (host, ctx) => finishLine(host, { ...ctx, T: WORDS[hindiBook(ctx.sub) ? 'hi' : 'en'] });
 
-/** One calm line when the chapter is done, and the next chapter (in books read in order, the box that opens it). */
-function finishLine(host, { cls, stream, sub, ch, T }) {
+/** One calm line when the chapter is done, the next chapter (in books read in order, the box that opens it) and, away from
+ *  the chapter page, a way to its Extras. */
+function finishLine(host, { cls, stream, sub, ch, T, away = false }) {
   const all = data.bookOrder(sub), next = all.slice(all.findIndex((c) => c.id === ch.id) + 1).find((c) => data.chapterReady(c));
   const shut = next && locked(cls, sub, next);
-  host.innerHTML = `<div class="ngp__finish"><p class="t-headline">${icon('check')} ${T.done}</p>${shut ? '' : next ? `<a href="${routeFor(cls.id, stream.id, sub.id, next.id)}">${esc(T.next(next))}</a>` : `<p class="t-2 t-footnote">${T.end}</p>`}<div data-unlock-next></div></div>`;
+  host.innerHTML = `<div class="ngp__finish"><p class="t-headline">${icon('check')} ${T.done}</p>${shut ? '' : next ? `<a href="${routeFor(cls.id, stream.id, sub.id, next.id)}">${esc(T.next(next))}</a>` : `<p class="t-2 t-footnote">${T.end}</p>`}${away && hasExtras(sub, ch) ? `<a href="${routeFor(cls.id, stream.id, sub.id, ch.id)}">${T.extras}</a>` : ''}<div data-unlock-next></div></div>`;
   if (shut) memberEnd(host.querySelector('[data-unlock-next]'), { cls, stream, sub, ch });
 }
 

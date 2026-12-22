@@ -1,10 +1,10 @@
 import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openSheet, unitBar } from '../ui.js';
-import { data, routeFor, unitTag, className, depthFirst, LEVELS, hindiBook } from '../data.js';
+import { data, routeFor, unitTag, depthFirst, LEVELS, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 import { locked, lockedPage, memberEnd } from '../locks.js';
 import { chapterSteps, state } from '../steps.js';
-import { adminFold, firstLine, mountShowAll, mountSteps, readEnd, showAllLink, stepWords, stepsList } from './steps.js';
+import { adminFold, chTile, extras, firstLine, foldStories, mountShowAll, mountSteps, readEnd, showAllLink, stepWords, stepsList } from './steps.js';
 
 // The chapter page is its steps (./steps.js): a chapter not read yet opens on Read, later ones on the list of steps.
 // Read (…/notes), Must know (…/mustknow) and Practice (…/practice) are pages of their own. Highlights + My notes live in a sheet.
@@ -24,7 +24,7 @@ export async function chapter(route) {
   if (route.chapterId === 'formulas') { const { formulaSheet } = await import('./formulas.js'); return formulaSheet({ cls, stream, sub }); }
   if (route.chapterId === 'cards') { const { unitDeck } = await import('./cards.js'); return unitDeck({ cls, stream, sub, unitId: route.tab }); }
   if (route.chapterId === 'exam') { const [{ examRoute }] = await Promise.all([import('./exam.js'), import('../exam-builder.js'), data.pattern(cls.id, sub.id).catch(() => null)]); return examRoute({ cls, stream, sub, paperId: route.tab, extra: route.extra }); }
-  if (route.chapterId === 'timeline' && sub.timeline) { const { subjectTimeline } = await import('./extras.js'); return subjectTimeline({ cls, stream, sub }); }
+  if (route.chapterId === 'timeline' && sub.timeline) { const { subjectTimeline } = await import('./extras.js'); return subjectTimeline({ cls, stream, sub, chId: route.tab }); }
   if (route.chapterId === 'stories' && sub.stories?.length) { const { subjectStories } = await import('./extras.js'); return subjectStories({ cls, stream, sub }); }
   if (route.chapterId === 'exam-eve') { const { examEve } = await import('./exameve.js'); return examEve({ cls, stream, sub }); }
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
@@ -86,8 +86,8 @@ export async function chapter(route) {
 
 const tabLabel = ({ sub, deep }, tab) => (hindiBook(sub) ? { notes: 'पढ़ें', mustknow: 'ज़रूरी बातें', practice: 'प्रश्न' }[tab] : tab === 'practice' && deep ? 'Problems' : TABS.find((t) => t.id === tab).label);
 
-/** The foot of the chapter page and of Read: the rest of the chapter in one fold (only what its open steps allow), "Show
- *  everything", and the admin's tools (app/requests.js: an upgrade and, after the last written chapter, the next). */
+/** The foot of the chapter page and of Read: the rest of the chapter in one fold (only what its open steps allow), the Extras
+ *  once it is done, "Show everything", and the admin's tools (app/requests.js: an upgrade and, after the last written chapter, the next). */
 function pageFoot(host, ctx, tab) {
   const { cls, stream, sub, ch, unit } = ctx, st = state(sub, ch), hi = hindiBook(sub);
   const r = (t) => routeFor(cls.id, stream.id, sub.id, ch.id, t);
@@ -95,10 +95,10 @@ function pageFoot(host, ctx, tab) {
     tab === 'steps' ? readTiles(ctx) : '',
     tab !== 'mustknow' && ch.items?.mustknow && st.open.cards ? chTile(r('mustknow'), 'bolt', tabLabel(ctx, 'mustknow'), hi ? 'याद रखने की पंक्तियाँ' : 'Lines, formulas and traps', unit) : '',
     ch.items?.questions && (st.open.paper || st.open.extras) ? chTile(r('practice'), 'practice', tabLabel(ctx, 'practice'), hi ? `${ch.questions} प्रश्न` : `${ch.questions} ${ctx.deep ? 'problems' : 'questions'}`, unit) : '',
-    ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
-    chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
   ].join('');
-  if (chapterSteps(sub, ch).length) host.insertAdjacentHTML('beforeend', `<details class="ch-more mt-6"><summary><span class="grow t-headline">${stepWords(sub).more}</span>${icon('chevronRight', { size: 18, class: 'chev' })}</summary><div class="tools mb-4">${rest}</div></details>${showAllLink(sub, ch)}`);
+  if (rest) host.insertAdjacentHTML('beforeend', `<details class="ch-more mt-6"><summary><span class="grow t-headline">${stepWords(sub).more}</span>${icon('chevronRight', { size: 18, class: 'chev' })}</summary><div class="tools mb-4">${rest}</div></details>`);
+  extras(host, ctx);
+  if (chapterSteps(sub, ch).length) host.insertAdjacentHTML('beforeend', showAllLink(sub, ch));
   bookButton(ctx, host.querySelector('[data-bookbtn]'));
   mountShowAll(host);
   adminFold(host, (root) => import('../requests.js').then((m) => m.chapterEnd(root, ctx)).catch(() => {}), document.querySelector('#tab-content'));
@@ -131,10 +131,11 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key, ctx.deep));
       mountProgress(panel, key);
     } else {
-      // Read on the page, or: full screen, the original text, the NCERT book, the links
-      panel.innerHTML = `${firstLine(sub, ch)}<div class="tools mb-4">${chTile(`${ctx.base}/read`, 'book', hindiBook(sub) ? 'पूरे पन्ने पर पढ़ें' : 'Full screen', ch.read_minutes ? (hindiBook(sub) ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min`) : '', unit)}${readTiles(ctx)}<span data-linksbtn hidden></span></div>`;
+      // Read on the page, or: full screen, the original text, the NCERT book, the videos
+      panel.innerHTML = `${firstLine(sub, ch)}<div class="tools mb-4">${chTile(`${ctx.base}/read`, 'book', hindiBook(sub) ? 'पूरे पन्ने पर पढ़ें' : 'Full screen', ch.read_minutes ? (hindiBook(sub) ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min`) : '', unit)}${readTiles(ctx)}<span data-videosbtn hidden></span></div>`;
       bookButton(ctx, panel.querySelector('[data-bookbtn]'));
-      linksTile(ctx, panel, node, src);
+      videosTile(ctx, panel, node, src);
+      foldStories(node, ctx);
       const breath = breathMarkdown(src);
       if (breath.count) {
         const open = !!store.get('breath.open', false);
@@ -191,15 +192,13 @@ async function bookButton({ cls, stream, sub, ch, unit }, slot) {
   slot.outerHTML = chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'book'), bk ? 'book' : 'plusSquare', 'NCERT book', bk ? 'On this phone' : 'Add the chapter PDF', unit);
 }
 
-const chTile = (href, ic, title, line, unit, extra = '') => `<${href ? `a href="${href}"` : 'button type="button"'} class="tool pressable" style="--unit:#${unit.colour}" ${extra}><span class="tool__ic">${icon(ic, { size: 18 })}</span><span class="tool__txt"><span class="tool__t">${title}</span><span class="tool__s">${line}</span></span></${href ? 'a' : 'button'}>`;
-
 /** Other ways to read the chapter: the whole original work (public domain only) and the student's own NCERT book. */
 function readTiles({ cls, stream, sub, ch, unit }) {
   return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', 'Full text', esc(ch.full_text?.author || 'The whole work'), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
 }
 
-/* ---------- Links: every video and outside link in the chapter's notes, listed under the tiles (Niyaz, 15 Dec 2026) ---------- */
-// Built from the rendered notes, so whatever this member may not see (admin-only videos, X cards) is already gone.
+/* ---------- Videos: every video of the chapter, listed under the tiles (Niyaz, 15 Dec 2026); outside links are in Extras ---------- */
+// Built from the rendered notes, so an admin-only video is already gone for everyone else.
 function videoMeta(src) {
   const out = {};
   for (const m of src.matchAll(/^```ng-video\s*\n([\s\S]*?)^```/gm)) {
@@ -209,35 +208,21 @@ function videoMeta(src) {
   return out;
 }
 const ytId = (s = '') => (s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || s.match(/^([\w-]{11})$/) || [])[1] || '';
-const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
-function linksTile(ctx, panel, node, src) {
-  const slot = panel.querySelector('[data-linksbtn]'); if (!slot) return;
+function videosTile(ctx, panel, node, src) {
+  const slot = panel.querySelector('[data-videosbtn]'); if (!slot) return;
   const hi = hindiBook(ctx.sub), unit = ctx.unit;
   const meta = videoMeta(src);
   const videos = [...node.querySelectorAll('.ngb--video[id]')].map((el) => ({ el, ...(meta[el.id.replace(/^ngb-/, '')] || {}) })).filter((v) => v.title);
-  const seen = new Set(), links = [];
-  for (const a of node.querySelectorAll('a[href^="http"]')) {
-    if (a.closest('.ngb, aside.x-link, aside.admin-link') || seen.has(a.href)) continue; // the admin's own links sit in the Admin fold
-    seen.add(a.href);
-    const card = a.closest('aside');
-    const kind = card?.querySelector('b')?.textContent.replace(/:$/, '').trim();
-    links.push({ href: a.href, title: a.textContent.trim() || host(a.href), sub: [kind && kind !== a.textContent.trim() ? kind : '', host(a.href)].filter(Boolean).join(' · ') });
-  }
-  if (!videos.length && !links.length) { slot.remove(); return; }
-  const n = (k, one, many) => (k ? `${k} ${k === 1 ? one : many}` : '');
-  const line = hi ? [videos.length ? `${videos.length} वीडियो` : '', links.length ? `${links.length} लिंक` : ''].filter(Boolean).join(' · ') : [n(videos.length, 'video', 'videos'), n(links.length, 'link', 'links')].filter(Boolean).join(' · ');
-  slot.outerHTML = chTile(null, 'play', hi ? 'लिंक' : 'Links', line, unit, 'data-links aria-expanded="false" aria-controls="ch-links"');
+  if (!videos.length) { slot.remove(); return; }
+  slot.outerHTML = chTile(null, 'play', hi ? 'वीडियो' : 'Videos', hi ? `${videos.length} वीडियो` : `${videos.length} in this chapter`, unit, 'data-videos aria-expanded="false" aria-controls="ch-videos"');
   const fmt = (t) => { if (!t) return ''; if (/:/.test(t)) return t; const s = Number(t); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
   const box = document.createElement('div');
-  box.id = 'ch-links'; box.className = 'ch-links mb-4'; box.hidden = true; box.style.setProperty('--unit', `#${unit.colour}`);
-  box.innerHTML = `${videos.length ? `<div class="list__header" style="padding-left:0">${hi ? 'वीडियो' : 'Videos'}</div>
-    <div class="list">${videos.map((v, i) => `<button type="button" class="list__item has-leading pressable ch-links__v" data-v="${i}"><img class="ch-links__thumb" src="https://i.ytimg.com/vi/${encodeURIComponent(ytId(v.youtube))}/mqdefault.jpg" alt="" loading="lazy" width="80" height="45"><span class="list__body"><span class="list__title">${esc(v.title)}</span><span class="list__sub">${esc(v.channel || 'YouTube')}${v.start ? ` · ${esc(fmt(v.start))}${v.end ? `–${esc(fmt(v.end))}` : ''}` : ''}</span></span><span class="list__trailing">${icon('play', { class: 'chev' })}</span></button>`).join('')}</div>` : ''}
-    ${links.length ? `<div class="list__header" style="padding-left:0;margin-top:var(--s-3)">${hi ? 'लिंक' : 'Links'}</div>
-    <div class="list">${links.map((l) => `<a class="list__item has-leading pressable" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer"><span class="list__leading">${icon('external')}</span><span class="list__body"><span class="list__title">${esc(l.title)}</span><span class="list__sub">${esc(l.sub)}</span></span><span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`).join('')}</div>` : ''}`;
+  box.id = 'ch-videos'; box.className = 'ch-links mb-4'; box.hidden = true; box.style.setProperty('--unit', `#${unit.colour}`);
+  box.innerHTML = `<div class="list">${videos.map((v, i) => `<button type="button" class="list__item has-leading pressable ch-links__v" data-v="${i}"><img class="ch-links__thumb" src="https://i.ytimg.com/vi/${encodeURIComponent(ytId(v.youtube))}/mqdefault.jpg" alt="" loading="lazy" width="80" height="45"><span class="list__body"><span class="list__title">${esc(v.title)}</span><span class="list__sub">${esc(v.channel || 'YouTube')}${v.start ? ` · ${esc(fmt(v.start))}${v.end ? `–${esc(fmt(v.end))}` : ''}` : ''}</span></span><span class="list__trailing">${icon('play', { class: 'chev' })}</span></button>`).join('')}</div>`;
   const tools = panel.querySelector('.tools');
   tools.after(box);
-  const btn = tools.querySelector('[data-links]');
+  const btn = tools.querySelector('[data-videos]');
   btn.addEventListener('click', () => { box.hidden = !box.hidden; btn.setAttribute('aria-expanded', String(!box.hidden)); haptic(); });
   // A video row opens the video where it sits in the notes and starts it.
   box.addEventListener('click', (e) => {
