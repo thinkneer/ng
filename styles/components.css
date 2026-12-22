@@ -744,6 +744,17 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .door--library .door__ic { color: #E8C66A; }
 .door--library .door__t { font-family: ui-serif, Georgia, serif; }
 .door--library .door__s { color: rgba(251,244,228,.85); }
+/* one quiet line drawing under the words of each door (scripts/art/home-doors.py): a mask, so it takes the tile's own colour */
+.door { position: relative; overflow: hidden; isolation: isolate; }
+.door::after { content: ''; position: absolute; z-index: -1; pointer-events: none; background: currentColor; -webkit-mask: var(--door-art) no-repeat center / contain, linear-gradient(200deg, #000 45%, rgba(0,0,0,.3) 80%); -webkit-mask-composite: source-in; mask: var(--door-art) no-repeat center / contain, linear-gradient(200deg, #000 45%, rgba(0,0,0,.3) 80%); mask-composite: intersect; }
+.door--school::after { --door-art: url('../assets/doors/school.svg'); top: .35rem; right: -.6rem; width: 7rem; height: 7.2rem; background: var(--accent-text); opacity: .17; }
+.door--library::after { --door-art: url('../assets/doors/library.svg'); top: .3rem; right: -.4rem; width: 7.1rem; height: 7.1rem; background: #E8C66A; opacity: .26; }
+.door--career::after { --door-art: url('../assets/doors/career.svg'); right: 0; bottom: 0; width: 11rem; height: 4.8rem; background: #E8C66A; opacity: .26; }
+@media (min-width: 768px) {
+  .door--school::after, .door--library::after { width: 9rem; height: 9.2rem; }
+  .door--career::after { top: .6rem; bottom: auto; width: 14rem; height: 6.2rem; }
+}
+@media print { .door::after { display: none; } }
 .option .badge svg { width: 0.75rem; height: 0.75rem; vertical-align: -1px; }
 
 /* Subject page tools: one compact grid of small tiles above the chapter list (review 13 Dec 2026) */
