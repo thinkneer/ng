@@ -1,0 +1,117 @@
+{
+ "id": "bank",
+ "in": "economy",
+ "title": "Banks",
+ "line": "A bank sits between those who have money now and those who need it now.",
+ "layers": [
+  {
+   "id": "two-sides",
+   "title": "The same money, seen from both sides",
+   "text": "To you, a deposit is something you own. To the bank it is something it **owes**. A loan is the reverse: your debt is the bank’s property. Every bank is a stack of promises in both directions."
+  },
+  {
+   "id": "margin-sum",
+   "title": "How a bank earns, and how it can sink",
+   "text": "Take ₹100 crore of deposits at 4 %: the bank pays ₹4 crore. It lends ₹80 crore at 9 % and keeps ₹20 crore in government bonds at 6 %, earning ₹7.2 crore + ₹1.2 crore = ₹8.4 crore. That leaves ₹4.4 crore for staff, branches and profit.\n\nNow let 5 % of the loans fail. That is ₹4 crore gone, and the year’s work with it. This is why a careful bank says no so often."
+  },
+  {
+   "id": "trust",
+   "title": "What really holds a bank up",
+   "text": "A bank lends for twenty years and promises your money back today. Both can be true only while people trust it. In India the DICGC, owned by the RBI, insures up to ₹5 lakh for each depositor in each bank (checked December 2026)."
+  }
+ ],
+ "parts": [
+  {
+   "id": "deposits",
+   "title": "Deposits",
+   "line": "Your money in the bank is a loan from you to it.",
+   "word": "fixed-deposit",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "loans",
+   "title": "Loans",
+   "line": "Tomorrow’s income used today, for a price.",
+   "word": "emi",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "interest-margin",
+   "title": "The margin",
+   "line": "Borrow at one rate, lend at a higher one: most of a bank’s living.",
+   "word": "real-interest-rate",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "money-creation",
+   "title": "New money",
+   "line": "A loan is typed into an account, and money exists that did not exist before.",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "bad-loans",
+   "title": "Bad loans",
+   "line": "When borrowers cannot pay, the loss falls on the bank first.",
+   "word": "collateral",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "cash-reserve",
+   "title": "Cash kept ready",
+   "line": "Only a small part, because on most days few people come for theirs.",
+   "word": "liquidity",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "deposit-insurance",
+   "title": "Deposit insurance",
+   "line": "A promise that small savers are safe, so that nobody needs to run.",
+   "word": "insurance",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "bank-run",
+   "title": "A bank run",
+   "line": "Everyone asks at once, and even a sound bank cannot pay.",
+   "word": "bank-run",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Money, inflation, interest and banks"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "homes",
+   "why": "brings the savings"
+  },
+  {
+   "to": "firms",
+   "why": "comes for the loan"
+  },
+  {
+   "to": "central-bank",
+   "why": "sets the rate and lends when nobody else will"
+  }
+ ],
+ "paper": "Draw the bank’s two sides as a T: what it owes on the right, what it owns on the left. Put in the ₹100 crore example, then cross out the bad loans."
+}

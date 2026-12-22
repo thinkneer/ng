@@ -1,0 +1,96 @@
+{
+ "id": "price",
+ "in": "market",
+ "title": "The price",
+ "line": "The one number at which the amount people want equals the amount on offer.",
+ "layers": [
+  {
+   "id": "find-it",
+   "title": "Finding the price",
+   "text": "In a small market, buyers want **100 − p** kilos a day when the price is ₹p, and sellers bring **1.5p**. They agree when $100-p=1.5p$, so $p=40$ and 60 kilos change hands.\n\nTry ₹50: buyers want 50 kilos, sellers bring 75, and 25 kilos rot. Try ₹30 and the shelf is bare by noon."
+  },
+  {
+   "id": "shift-it",
+   "title": "Now the harvest is poor",
+   "text": "Sellers bring 20 kilos less at every price: $1.5p-20=100-p$. The new price is ₹48, and 52 kilos are sold. The price rose by 20 %, but the amount fell by only about 13 %, because the higher price called out extra supply and sent some buyers away."
+  },
+  {
+   "id": "hold-it",
+   "title": "And if a rule holds it at ₹30?",
+   "text": "With the ordinary harvest, buyers want 70 kilos and sellers bring 45. Twenty-five kilos of wanting go unmet. Someone still decides who gets the onions: the first in the queue, the shopkeeper’s friend, or a second price at the back door."
+  }
+ ],
+ "parts": [
+  {
+   "id": "equilibrium",
+   "title": "Where they agree",
+   "line": "Above it goods pile up; below it shelves empty. Both push the price back.",
+   "word": "market-equilibrium",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "shift-demand",
+   "title": "When buyers change",
+   "line": "A festival, a fashion or a pay rise moves the whole line, not a point on it.",
+   "word": "demand",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "shift-supply",
+   "title": "When sellers change",
+   "line": "A flood, a new machine or a tax moves the other line.",
+   "word": "supply",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "price-ceiling",
+   "title": "A price held too low",
+   "line": "The price looks kind, and the queue pays the difference.",
+   "word": "price-ceiling",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "price-signal",
+   "title": "A price is a message",
+   "line": "It tells a stranger to use less or make more, without saying why.",
+   "word": "incentive",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "elasticity",
+   "title": "How strongly people react",
+   "line": "Salt can double and you still buy it; a film ticket cannot.",
+   "word": "elasticity",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "inflation",
+   "why": "is what we call it when almost all prices rise"
+  },
+  {
+   "to": "indirect-tax",
+   "why": "slips between what you pay and what the seller gets"
+  }
+ ],
+ "paper": "With the numbers above, draw both lines. Mark the price, then the poor harvest, then the rule at ₹30, each in its own colour."
+}

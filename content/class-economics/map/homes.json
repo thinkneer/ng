@@ -1,0 +1,102 @@
+{
+ "id": "homes",
+ "in": "economy",
+ "title": "Homes",
+ "line": "A home sells its time, buys what it needs, and keeps something for later.",
+ "layers": [
+  {
+   "id": "two-hats",
+   "title": "Every home wears two hats",
+   "text": "In the morning a family is a **seller**: of work, and of the use of its savings. In the evening it is a **buyer**. What firms pay the first hat, the second hat spends in the market."
+  },
+  {
+   "id": "equation",
+   "title": "The family equation",
+   "text": "Income goes to three places only: **income = taxes + spending + saving.** Take ₹60,000 a month. If ₹5,000 goes in tax and ₹46,000 is spent, then ₹9,000 is saved, which is 15 % of income.\n\nIf spending is larger than what is left after tax, saving is negative: the family is borrowing, or using up what it saved before. A country’s books obey the same rule."
+  },
+  {
+   "id": "price-rise",
+   "title": "What happens when a price rises",
+   "text": "Milk goes up by ₹6 a litre. Few families stop buying milk. They cut the thing they can do without: a film, a new shirt. So a rise in one price is often felt by a quite different seller."
+  }
+ ],
+ "parts": [
+  {
+   "id": "household-budget",
+   "title": "The family budget",
+   "line": "What comes in, what must go out, and what is left to decide about.",
+   "word": "budget",
+   "read": [
+    "econ-first-principles/ch-01#Opportunity cost: the value of what you give up"
+   ]
+  },
+  {
+   "id": "wages",
+   "title": "Work and wages",
+   "line": "A wage is the price of an hour, set by skill, scarcity and bargaining.",
+   "word": "income",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "choice",
+   "title": "Choosing",
+   "line": "Every yes is a no to something else: the real cost is the best thing given up.",
+   "word": "opportunity-cost",
+   "read": [
+    "econ-first-principles/ch-01#Opportunity cost: the value of what you give up",
+    "econ-first-principles/ch-01#Sunk costs and thinking at the margin"
+   ]
+  },
+  {
+   "id": "savings",
+   "title": "Savings",
+   "line": "Spending moved from today to a later day.",
+   "word": "saving",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "skills",
+   "title": "Skills and schooling",
+   "line": "Years of study cost income now and usually raise it for a lifetime.",
+   "word": "investment",
+   "read": [
+    "econ-first-principles/ch-01#Opportunity cost: the value of what you give up"
+   ]
+  },
+  {
+   "id": "unpaid-work",
+   "title": "Unpaid work",
+   "line": "Cooking, cleaning and care: real work that no wage and no GDP figure records.",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade",
+  "econ-first-principles/ch-01#Opportunity cost: the value of what you give up",
+  "econ-first-principles/ch-01#Sunk costs and thinking at the margin"
+ ],
+ "problems": [
+  "econ-first-principles/ch-01"
+ ],
+ "links": [
+  {
+   "to": "firms",
+   "why": "pays the wages"
+  },
+  {
+   "to": "bank",
+   "why": "keeps the savings and lends for a house"
+  },
+  {
+   "to": "price",
+   "why": "is what the family meets at the shop"
+  }
+ ],
+ "paper": "Write one month of an imagined family’s budget with real local prices. Raise the rent by 10 % and show what you would cut, and why that."
+}

@@ -1,0 +1,97 @@
+{
+ "id": "firms",
+ "in": "economy",
+ "title": "Firms",
+ "line": "A firm bets that people will pay more for the finished thing than it cost to make.",
+ "layers": [
+  {
+   "id": "bakery",
+   "title": "One day in a bakery",
+   "text": "400 loaves at ₹50 bring in ₹20,000. Flour and fuel cost ₹8,000, wages ₹5,000, rent and power ₹3,000. That leaves a profit of ₹4,000.\n\nAn economist asks one more question. If the owner could earn ₹1,500 a day working elsewhere, that is a cost too. The bakery is really ₹2,500 better than the next best life."
+  },
+  {
+   "id": "one-more",
+   "title": "One more loaf",
+   "text": "The oven and the rent are paid already. One more loaf costs only its flour and fuel: ₹8,000 ÷ 400 = ₹20. So late in the evening, selling the last loaves at ₹30 is sensible, though the average loaf costs ₹40 to make.\n\nDecide by the **next** unit, not by the average."
+  },
+  {
+   "id": "who-decides",
+   "title": "Who tells a firm what to make?",
+   "text": "Nobody orders a city’s bakers to bake the right number of loaves. Unsold bread is a loss tonight, and an empty shelf is a sale missed. Profit and loss carry the message, one shop at a time."
+  }
+ ],
+ "parts": [
+  {
+   "id": "revenue-profit",
+   "title": "Sales and profit",
+   "line": "What is left after every cost, and the reason to try again tomorrow.",
+   "word": "profit"
+  },
+  {
+   "id": "new-ideas",
+   "title": "New ideas and risk",
+   "line": "Most new things fail; the few that work change how everyone lives.",
+   "word": "entrepreneurship",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  },
+  {
+   "id": "scale",
+   "title": "Size",
+   "line": "A large plant spreads one rent over many units, until it grows clumsy.",
+   "word": "fixed-cost"
+  },
+  {
+   "id": "inputs-costs",
+   "title": "Costs",
+   "line": "Some costs come with each unit; others arrive even if nothing is made.",
+   "word": "variable-cost",
+   "read": [
+    "econ-first-principles/ch-01#Sunk costs and thinking at the margin"
+   ]
+  },
+  {
+   "id": "capital-machines",
+   "title": "Machines and capital",
+   "line": "Tools made now so that each hour produces more later.",
+   "word": "capital",
+   "read": [
+    "econ-first-principles/ch-01#The production possibility frontier"
+   ]
+  },
+  {
+   "id": "hiring",
+   "title": "Workers",
+   "line": "A firm hires as long as one more person brings in more than they cost.",
+   "word": "productivity",
+   "read": [
+    "econ-first-principles/ch-01#Sunk costs and thinking at the margin"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-01#Sunk costs and thinking at the margin",
+  "econ-first-principles/ch-01#The production possibility frontier",
+  "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00",
+  "econ-first-principles/ch-01"
+ ],
+ "links": [
+  {
+   "to": "homes",
+   "why": "sends the workers and buys the goods"
+  },
+  {
+   "to": "shares",
+   "why": "sells slices of the firm to raise money"
+  },
+  {
+   "to": "bank",
+   "why": "lends for the new machine"
+  }
+ ],
+ "paper": "Pick a stall you know. Estimate one day: units sold, price, each cost, profit. Then find the cost of one more unit."
+}

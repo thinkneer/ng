@@ -1,0 +1,31 @@
+// The drawn maps: a subject opened as one picture whose places open into their own parts, with no fixed bottom.
+//   HVAC (#/hvac, admin only) = a building cut open · Economics (#/economics, every member) = one economy on a page.
+// One page draws both (app/views/building.js); what differs is here. Data per map: <dir><part>.json + .svg, and an
+// index written by build-index. Rules: status/class-hvac/building.md, status/class-economics/map.md.
+export const MAPS = {
+  hvac: {
+    cls: 'hvac', root: 'building', dir: 'content/class-hvac/building/', index: 'data/hvac-building.json', content: 'content/class-hvac/general/',
+    base: '#/hvac/building', home: '#/hvac', progress: 'building', ref: 'building/', colour: '0E7C86', wordBook: 'hvac',
+    title: 'HVAC', name: 'HVAC building', eyebrow: 'The building, cut open', it: 'the building', rest: 'The rest of the building', later: 'Later: water-cooled',
+    books: { 'hvac-mastery': ['Mastery', '1F6FB2'], 'rac-iitkgp': ['IIT KGP', '8E2B1E'], 'hvac-history': ['History', '8A5A2B'], 'ahu-book': ['AHU', '1F6FB2'], 'chiller-book': ['Chillers', '0E7C66'], 'ashrae-companion': ['ASHRAE notes', '1F5F99'] },
+    also: [['#/hvac/books', 'See as books', 'The six books on their shelf, as before', 'book'], ['#/glossary', 'HVAC glossary', 'Every term, in one place', 'note']],
+    pencil: true, // a part nobody has asked for yet is drawn in pencil
+    foot: 'A part fills with colour once you have drawn and explained it on paper. The gold frame shows where to go next. Our own drawings, not to scale.',
+    partNote: 'its own drawing, the parts inside it, how it works, what fails on site and what it connects to', partHint: 'e.g. materials on the Gulf market, how to size it',
+    moreHint: 'e.g. a part that is missing here, another layer on how it is made, how to choose one for a coastal job',
+  },
+  economics: {
+    cls: 'economics', root: 'economy', dir: 'content/class-economics/map/', index: 'data/economics-map.json', content: 'content/class-economics/general/',
+    base: '#/economics/map', home: '#/economics', progress: 'economy', ref: 'economy/', colour: '2E6B4F', wordBook: 'dictionary', wordSubject: 'econ-first-principles',
+    title: 'Economics', name: 'Economy map', eyebrow: 'The whole economy, on one page', it: 'the map', rest: 'The rest of the map', later: 'Later',
+    books: { 'econ-first-principles': ['First Principles', '8C5A1E'] },
+    also: [['#/economics/books', 'See as a book', 'Economics from First Principles, chapter by chapter', 'book']],
+    paper: 'Explain this to a friend on paper, in three lines: what it is, one example with numbers, and who it touches next on the map.',
+    foot: 'A place fills with colour once you have drawn and explained it on paper. The gold frame shows where to go next. Our own drawings, not to scale; this map explains how an economy works and never says what to buy.',
+    partNote: 'its own drawing, the parts inside it, how it works with real numbers, and what it connects to', partHint: 'e.g. an Indian example, the numbers behind it',
+    moreHint: 'e.g. a place that is missing, one more layer, another “what happens if”',
+  },
+};
+/** The map a request belongs to, from its ref (building/<part>, economy/<part>). */
+export const mapOf = (ref) => Object.values(MAPS).find((m) => String(ref).startsWith(m.ref)) || null;
+export const partHref = (m, id) => `${m.base}${id === m.root ? '' : `/${id}`}`;

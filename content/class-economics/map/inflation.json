@@ -1,0 +1,88 @@
+{
+ "id": "inflation",
+ "in": "whole-economy",
+ "title": "Inflation",
+ "line": "When almost every price rises, it is the money that is shrinking.",
+ "layers": [
+  {
+   "id": "measure",
+   "title": "How it is measured",
+   "text": "Officials price a fixed basket in towns and villages every month. Each part has a weight, the share of an ordinary family’s spending. In India’s present index food and drink weigh a little over a third.\n\nIf food becomes 10 % dearer and nothing else moves, inflation is about 0.37 × 10 = 3.7 %. Your own inflation differs, because your basket does."
+  },
+  {
+   "id": "halving",
+   "title": "How fast money melts",
+   "text": "Divide 70 by the rate. At 5 % a year, cash loses half its worth in about 14 years. At 10 %, in seven. Look at the shrinking note: after 20 years at 5 %, ₹100 buys what about ₹38 buys today."
+  },
+  {
+   "id": "winners",
+   "title": "Who gains and who loses",
+   "text": "Someone with savings in cash loses. So does a worker whose pay is fixed. A borrower gains, for the debt is repaid in smaller rupees. Inflation is a quiet transfer that nobody voted for, which is why a small, steady rate matters more than a perfect one."
+  }
+ ],
+ "parts": [
+  {
+   "id": "price-basket",
+   "title": "The basket",
+   "line": "The same shopping list, priced every month. India’s index is built on it.",
+   "word": "inflation",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "demand-pull",
+   "title": "Too much money",
+   "line": "Spending grows faster than the things there are to buy.",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "cost-push",
+   "title": "Dearer to make",
+   "line": "Fuel or grain jumps, and the rise travels into everything.",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "real-value",
+   "title": "What money buys",
+   "line": "The note stays the same; what it brings home gets smaller.",
+   "word": "purchasing-power",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "expectations",
+   "title": "Expecting it",
+   "line": "If all expect prices to rise, they raise their own, and so prices rise.",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Money, inflation, interest and banks"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "repo-rate",
+   "why": "is the main tool against it"
+  },
+  {
+   "to": "savings",
+   "why": "lose their worth to it"
+  },
+  {
+   "to": "oil-imports",
+   "why": "is where a price shock often starts"
+  }
+ ],
+ "paper": "Make a basket of six things your family buys each month. Price them now, and ask an older person what they cost ten years ago. Find the yearly rate."
+}

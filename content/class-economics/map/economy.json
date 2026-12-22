@@ -1,0 +1,252 @@
+{
+ "id": "economy",
+ "title": "The economy",
+ "line": "One country on a page. Tap a place to go inside it; the green lines are money on the move.",
+ "layers": [
+  {
+   "id": "one-loop",
+   "title": "Every rupee spent is someone’s income",
+   "text": "A family pays ₹100 for vegetables. The seller pays the farmer, the farmer pays a worker, and the worker buys a school notebook. The same note has been income four times.\n\nThis is why the map is a loop and not a list. Homes spend, firms earn and pay wages, and the wages come home again. Banks, taxes and trade take money out of the loop in one place and put it back in another."
+  },
+  {
+   "id": "two-distances",
+   "title": "Micro and macro: one economy, two distances",
+   "text": "**Micro** stands close: one family, one shop, one price. **Macro** climbs the hill: all the families, all the shops, all the prices together.\n\nNeither is enough alone. A rise in the price of onions is micro. A rise in almost every price at once is macro, and no single shopkeeper caused it."
+  },
+  {
+   "id": "parts-and-whole",
+   "title": "Why the whole is not just the parts added up",
+   "text": "One family that saves more grows safer. If every family cuts its spending in the same month, shops sell less, firms cut hours, and incomes fall; the country may end up saving no more than before. John Maynard Keynes made this *paradox of thrift* famous in 1936.\n\nWhat is wise for one can hurt when all do it together. That is the reason macro exists as a subject."
+  }
+ ],
+ "parts": [
+  {
+   "id": "homes",
+   "title": "Homes",
+   "line": "Families work, spend, save and choose. Most of what a country makes ends up here.",
+   "group": "Up close: micro"
+  },
+  {
+   "id": "market",
+   "title": "Markets",
+   "line": "Where buyers and sellers meet, and a price settles between them.",
+   "group": "Up close: micro"
+  },
+  {
+   "id": "firms",
+   "title": "Firms",
+   "line": "They turn work, machines and materials into things people will pay for.",
+   "group": "Up close: micro"
+  },
+  {
+   "id": "bank",
+   "title": "Banks",
+   "line": "They hold savings, make loans, and create most of our money as they lend.",
+   "group": "Money and shares"
+  },
+  {
+   "id": "shares",
+   "title": "The share market",
+   "line": "Where slices of companies are sold, and priced again every second.",
+   "group": "Money and shares"
+  },
+  {
+   "id": "central-bank",
+   "title": "The central bank (RBI)",
+   "line": "Sets the price of borrowing, and tries to keep prices steady.",
+   "group": "From above: macro"
+  },
+  {
+   "id": "government",
+   "title": "The government",
+   "line": "Collects taxes, borrows, and pays for what markets leave out.",
+   "group": "From above: macro"
+  },
+  {
+   "id": "whole-economy",
+   "title": "The lookout: the whole economy",
+   "line": "Too big to see from the street, so it is watched through a few numbers.",
+   "group": "From above: macro"
+  },
+  {
+   "id": "world",
+   "title": "World trade",
+   "line": "What we sell abroad, what we buy, and the price of one money in another.",
+   "group": "The rest of the world"
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade",
+  "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+ ],
+ "ripples": [
+  {
+   "id": "rate-up",
+   "title": "The RBI raises its interest rate",
+   "steps": [
+    {
+     "at": "central-bank",
+     "text": "Prices are rising too fast, so the RBI makes money dearer for banks to borrow."
+    },
+    {
+     "at": "bank",
+     "text": "Banks charge more on new loans, and on many old ones. In time they pay a little more on deposits."
+    },
+    {
+     "at": "homes",
+     "text": "A home loan costs more each month. Some families wait to buy a house or a scooter."
+    },
+    {
+     "at": "firms",
+     "text": "Fewer orders and dearer loans: the new machine is put off, and so is some hiring."
+    },
+    {
+     "at": "shares",
+     "text": "Safe deposits now pay more, and profits look smaller, so many share prices slip."
+    },
+    {
+     "at": "market",
+     "text": "With fewer buyers in a hurry, sellers find it harder to raise prices."
+    },
+    {
+     "at": "whole-economy",
+     "text": "Months later inflation cools. The cost is slower growth and fewer new jobs."
+    }
+   ],
+   "end": "Now trace a rate cut on paper. Which steps simply reverse, and which might not?"
+  },
+  {
+   "id": "oil-up",
+   "title": "Oil becomes dearer",
+   "steps": [
+    {
+     "at": "world",
+     "text": "India buys most of its crude oil abroad, so the same barrels now cost more dollars."
+    },
+    {
+     "at": "firms",
+     "text": "Trucks, factories and farms pay more for fuel. Each thing costs more to make and carry."
+    },
+    {
+     "at": "market",
+     "text": "Part of that cost shows up in prices, even of vegetables, which travel by truck."
+    },
+    {
+     "at": "homes",
+     "text": "The same salary buys less, so families cut something else."
+    },
+    {
+     "at": "government",
+     "text": "It must choose: cut fuel tax and lose income, or let people pay the full price."
+    },
+    {
+     "at": "central-bank",
+     "text": "A hard choice. A higher rate slows prices but also slows a country already hurt."
+    },
+    {
+     "at": "whole-economy",
+     "text": "Prices rise while output slows, the hardest mix to treat."
+    }
+   ],
+   "end": "Oil becomes cheaper instead. Write who gains, in order, and who loses."
+  },
+  {
+   "id": "rains-fail",
+   "title": "The rains fail",
+   "steps": [
+    {
+     "at": "firms",
+     "text": "A farm is a firm too. The harvest is small, and many farmers earn less."
+    },
+    {
+     "at": "market",
+     "text": "Less grain and fewer vegetables arrive, so food prices climb."
+    },
+    {
+     "at": "homes",
+     "text": "Poorer families spend the largest share of their income on food, so they are hurt most."
+    },
+    {
+     "at": "government",
+     "text": "It may release grain from its stores, pay relief, and limit food exports."
+    },
+    {
+     "at": "world",
+     "text": "Imports can fill part of the gap, if other countries have a surplus."
+    },
+    {
+     "at": "whole-economy",
+     "text": "Inflation rises because of food, and villages buy fewer goods from towns."
+    },
+    {
+     "at": "central-bank",
+     "text": "A higher rate cannot make rain. The RBI watches whether other prices start to follow."
+    }
+   ],
+   "end": "The rains are very good instead. Can a farmer with a bumper crop still earn less? Explain with a price."
+  },
+  {
+   "id": "new-road",
+   "title": "The government builds a highway",
+   "steps": [
+    {
+     "at": "government",
+     "text": "It pays for the road with taxes, or by borrowing."
+    },
+    {
+     "at": "firms",
+     "text": "Builders buy cement and steel, and hire workers."
+    },
+    {
+     "at": "homes",
+     "text": "Those workers have wages, and spend them."
+    },
+    {
+     "at": "market",
+     "text": "Shops near the work sell more. One rupee of road becomes more than a rupee of income."
+    },
+    {
+     "at": "bank",
+     "text": "If the government borrows a great deal, less may be left for others, and rates can rise."
+    },
+    {
+     "at": "whole-economy",
+     "text": "If the road is useful, goods move faster for decades. If it leads nowhere, only the debt remains."
+    }
+   ],
+   "end": "Think of a road, bridge or line near you. List three people whose cost or time it cut."
+  },
+  {
+   "id": "crash",
+   "title": "Share prices crash",
+   "steps": [
+    {
+     "at": "shares",
+     "text": "Many holders lose faith at once. Prices fall far in a few days."
+    },
+    {
+     "at": "homes",
+     "text": "Families who own shares or funds feel poorer. Most families own none and feel nothing yet."
+    },
+    {
+     "at": "firms",
+     "text": "Selling new shares now brings in less money, so some plans wait."
+    },
+    {
+     "at": "bank",
+     "text": "If people bought shares with borrowed money, some loans go bad. This decides how far it spreads."
+    },
+    {
+     "at": "central-bank",
+     "text": "It stands ready to lend to sound banks, so that fear does not empty them."
+    },
+    {
+     "at": "whole-economy",
+     "text": "Some crashes stay in the share market. Those that reach the banks can bring a recession."
+    }
+   ],
+   "end": "Why can a market fall by a third while the factories stand exactly as they were? Answer in three lines."
+  }
+ ],
+ "paper": "Draw the map from memory: nine places and the money that moves between them. Mark each place M for macro or m for micro."
+}
