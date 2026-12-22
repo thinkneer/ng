@@ -360,7 +360,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   };
 }
 
-const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
+export const slugOf = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48);
 
 /* ---------- full text: title page and source note ---------- */
 /* ---------- Full text: a collector's edition (CLAUDE.md §4f) ----------

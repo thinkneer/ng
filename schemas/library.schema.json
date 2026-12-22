@@ -55,6 +55,8 @@
           "chapter": { "type": "string", "pattern": "^#/", "description": "route of the chapter notes on this site" },
           "note": { "type": "string", "maxLength": 240 },
           "intro": { "type": "array", "minItems": 2, "maxItems": 4, "items": { "type": "string", "maxLength": 600 }, "description": "Collector's intro (17 Dec 2026): 2–4 short paragraphs in our own words on why the book is worth owning; *italics* only" },
+          "contents": { "type": "array", "minItems": 2, "description": "A collection's pieces, listed on its book page (22 Dec 2026): one per ## heading of fulltext.md, in order; each opens the reader there",
+            "items": { "type": "object", "additionalProperties": false, "required": ["title", "by", "minutes"], "properties": { "title": { "type": "string" }, "by": { "type": "string", "maxLength": 60 }, "minutes": { "type": "integer", "minimum": 1 } } } },
           "companion": { "type": "object", "additionalProperties": false, "description": "Collector's books (17 Dec 2026): extras in content/library/<id>/",
             "properties": { "cards": { "type": "boolean" }, "timeline": { "type": "boolean" }, "breaths": { "type": "boolean" }, "openers": { "type": "boolean", "description": "openers.json + openers/<n>.svg: our own drawn chapter openers (19 Dec 2026)" } } },
           "audio": { "type": "object", "additionalProperties": false, "required": ["source", "reader", "url", "licence", "tracks"],
