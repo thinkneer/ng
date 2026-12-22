@@ -100,3 +100,19 @@ Niyaz: "in library a book called Ideas and one or 2 page each explanations" for 
 - **Pictures** (`python3 scripts/art/ideas.py <outdir>`): twelve openers where the title's type does the idea (the Ponzo illusion set with the word BIAS, SYSTEMS as a mobile, the I's of STOICISM as columns), twelve figures (also the 12 cards), the plate and the cover drawing (a reader under a dandelion, twelve seeds, one gold), composed on plum cloth with Playwright.
 - **Checked against sources**: Woollett & Maguire 2011; Wason 1960 (6 of 29); Tversky & Kahneman 1974 (25% / 45%); Karpicke & Roediger 2008; Thaler & Benartzi 2004 (78%, 3.5 → 13.6%); Gneezy & Rustichini 2000; Vann on Hanoi 1902 (the Delhi cobras are unproven, and the text says so); Frank et al. 2025 on the sparrows (19.6% of the crop loss, a working paper); Faraday's 1829 letter to Paris; Diogenes Laertius on Zeno. The tails/rats figure is labelled a sketch, not data.
 - **More ideas** go at the end as a new `##` section with an opener, a figure, a card and a breath, only when Niyaz asks.
+
+## Great Articles and कालजयी लेख: the articles notebooks (admin request, 22 Dec 2026)
+Two notebooks to test the idea, three complete free articles each; both sit on *Read in one sitting* and *Beyond school*. More articles only when Niyaz asks.
+
+| Notebook | Article | Text from | Checked against |
+|---|---|---|---|
+| `great-articles` | Of Studies, Bacon (1625) | Gutenberg 575 | same |
+| | On the Rule of the Road, A. G. Gardiner (1918) | Gutenberg 37858 (one misprint fixed: Horne Tooke) | same |
+| | On Running After One's Hat, Chesterton (1908) | Gutenberg 11505 | same |
+| `kaaljayi-lekh` | आप, प्रतापनारायण मिश्र (early 1890s) | प्रताप पीयूष, 1933 (Wikisource) | ग्रंथावली, 1958 |
+| | बातचीत, बालकृष्ण भट्ट (Aug 1891) | हिंदी निबंधमाला, 1930 (Wikisource) | भट्ट निबन्धावली, 1942 (one dropped sentence restored) |
+| | धर्म की आड़, गणेशशंकर विद्यार्थी (*प्रताप*, 27 Oct 1924) | 1964 collection, two Internet Archive scans | Gadya Kosh, for torn lines |
+
+- **Shape of an article:** `## title`, an italic byline, a `side-note` *Before you read* (who, when, hard words, any remark of its time that needs a word), the whole text, a `paperbox` task; then one line in `breaths.json` and its own drawn opener.
+- **To add one:** check it is free in India and the US (§4f) and fit for a 14-year-old, put it at the **end** of `fulltext.md`, add its breath and opener (`openers.json`, `openers/<n>.svg`, drawn in `scripts/art/articles.py`), then update `year`, `died`, `reason`, `author` and `published` in `data/library.json`.
+- **Left out:** Mishra's परीक्षा and दाँत (remarks unfit for school readers).

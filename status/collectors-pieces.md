@@ -54,7 +54,7 @@ _Admin decisions, 17 Dec 2026: no full-text books (the admin reads those on Kind
 | 71 | Orville Wright, How We Made the First Flight (1913) | technology | full | next |
 | 7 | The Monkey's Paw (Jacobs) | story | full | next |
 | 85 | Ramanujan's letter to Hardy (1913) | maths | full | next |
-| 19 | Of Studies (Bacon) | essay | full | next |
+| 19 | Of Studies (Bacon) | essay | full | done: in *Great Articles* (22 Dec 2026) |
 | 65 | Eratosthenes measures the Earth | science | own words | next |
 | 92 | Sojourner Truth, Ain't I a Woman? (1851) | civil movements | full (check which version) | next |
 | 30 | If— (Kipling) | poem | full | **done 20 Dec** (admin request; Rewards and Fairies 1910, Gutenberg #556; new writer Kipling, no portrait yet) |
