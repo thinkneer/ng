@@ -6,6 +6,8 @@ import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox, mostlyHi
 import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
+import { state } from '../steps.js';
+import { adminFold, readEnd } from './steps.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
 const PAPERS = [['auto', 'Auto'], ['light', 'Light'], ['sepia', 'Sepia'], ['gray', 'Gray'], ['dark', 'Dark'], ['night', 'Night'], ['bedtime', 'Dim']];
@@ -69,7 +71,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
           ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
           ${!book && (lib || !text) ? raw('<div class="req-end" id="rd-req"></div>') : ''}
-          <nav class="rd__nav" aria-label="Chapters"${text || book ? ' hidden' : ''}>
+          <nav class="rd__nav" aria-label="Chapters"${text || book || !state(sub, ch).open.extras ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
             ${next ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, next.id, 'read')}"><span class="truncate">Ch ${next.number} · ${esc(next.title)}</span>${icon('chevronRight')}</a>`) : ''}
           </nav>
@@ -85,10 +87,12 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       <button class="rd__exit" type="button" data-exit hidden aria-label="Exit full screen">${raw(icon('x'))}</button>
     </div>`,
     async mount(el) {
-      // Read and request (admin only): an upgrade, and the next chapter or a book like this one (app/requests.js)
+      // The end of Read: one button on to the next step (./steps.js). Folded, for the admin only: an upgrade, and the next
+      // chapter or a book like this one (app/requests.js), and the Explained on X cards of the notes.
       const rq = el.querySelector('#rd-req');
-      if (rq && store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => (lib ? m.libraryEnd(rq, { key: lib.key, title: lib.title }) : m.chapterEnd(rq, { cls, stream, sub, ch }))).catch(() => {});
-      else if (rq && !lib) import('../locks.js').then((m) => m.memberEnd(rq, { cls, stream, sub, ch }, { reader: true })).catch(() => {});
+      const tools = (n = null) => adminFold(rq, (root) => import('../requests.js').then((m) => (lib ? m.libraryEnd(root, { key: lib.key, title: lib.title }) : m.chapterEnd(root, { cls, stream, sub, ch }))).catch(() => {}), n);
+      if (rq && !lib) readEnd(rq, { cls, stream, sub, ch }, { reader: true });
+      tools();
       const rd = el.querySelector('#rd'), stage = el.querySelector('#rd-stage'), book = el.querySelector('#rd-book'), content = el.querySelector('#rd-content');
       const left = el.querySelector('#rd-left'), right = el.querySelector('#rd-right'), bar = el.querySelector('#rd-bar');
       const R = { pages: 1, page: 0, W: 0, minutes: 1, headings: [] };
@@ -122,6 +126,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); splitParts(n); }
+          if (!text) tools(n);
           content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
@@ -239,7 +244,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       let rt; const onResize = () => { clearTimeout(rt); rt = setTimeout(() => layout(), 120); };
       window.addEventListener('resize', onResize);
       const ro = new ResizeObserver(() => { if (prefs().mode === 'pages') { clearTimeout(rt); rt = setTimeout(() => layout(), 150); } });
-      ro.observe(content);
+      ro.observe(content); if (rq) ro.observe(rq);
 
       // scroll: progress, auto-hide bars, position
       rd.addEventListener('scroll', () => {

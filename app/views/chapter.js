@@ -3,9 +3,11 @@ import { data, routeFor, unitTag, className, depthFirst, LEVELS, hindiBook } fro
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 import { locked, lockedPage, memberEnd } from '../locks.js';
-import { chapterSteps } from '../steps.js';
+import { chapterSteps, state } from '../steps.js';
+import { adminFold, firstLine, mountShowAll, mountSteps, readEnd, showAllLink, stepWords, stepsList } from './steps.js';
 
-// Three tabs only: Read (full notes), Must know (recall lines), Practice (questions). Highlights + My notes live in a sheet.
+// The chapter page is its steps (./steps.js): a chapter not read yet opens on Read, later ones on the list of steps.
+// Read (…/notes), Must know (…/mustknow) and Practice (…/practice) are pages of their own. Highlights + My notes live in a sheet.
 const TABS = [{ id: 'notes', label: 'Read' }, { id: 'mustknow', label: 'Must know' }, { id: 'practice', label: 'Practice' }];
 const TRACK = [['L', 'Learnt'], ['R1', 'Revised 1'], ['PYQ', 'PYQ set'], ['R2', 'Revised 2'], ['E', 'Exam-ready']];
 
@@ -39,8 +41,10 @@ export async function chapter(route) {
   if (route.tab === 'quiz') { const { quizChapter } = await import('./quiz.js'); return quizChapter({ cls, stream, sub, unit, ch, type: route.extra || 'all' }); }
   if (route.tab === 'formulas') route = { ...route, tab: 'mustknow' }; // old links
   if (route.tab === 'mynotes') route = { ...route, tab: null, openHighlights: true }; // old links: the sheet now
-  const defaultTab = ch.items?.notes ? 'notes' : ch.items?.mustknow ? 'mustknow' : 'notes';
-  const tab = TABS.some((t) => t.id === route.tab) ? route.tab : defaultTab;
+  const readTab = !ch.items?.notes && ch.items?.mustknow ? 'mustknow' : 'notes';
+  const st = state(sub, ch), steps = chapterSteps(sub, ch);
+  const home = !TABS.some((t) => t.id === route.tab); // the chapter's own page
+  const tab = !home ? route.tab : steps.includes('read') && (st.read || st.open.extras) ? 'steps' : readTab;
   const key = `${sub.id}/${ch.id}`;
   const base = routeFor(cls.id, stream.id, sub.id, ch.id);
   // Previous / next follow the book's order and skip chapters that are not written yet.
@@ -48,25 +52,23 @@ export async function chapter(route) {
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
   const ctx = { sub, ch, unit, key, cls, stream, base, deep };
-  const HI = { notes: 'पढ़ें', mustknow: 'ज़रूरी बातें', practice: 'प्रश्न' };
-  const tabs = hindiBook(sub) ? TABS.map((t) => ({ ...t, label: HI[t.id] })) : deep ? TABS.map((t) => (t.id === 'practice' ? { ...t, label: 'Problems' } : t)) : TABS;
+  const label = tab === 'steps' ? 'Steps of this chapter' : tabLabel(ctx, tab);
 
   return {
-    title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, unitColour: unit.colour, wide: true,
+    title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: home ? routeFor(cls.id, stream.id, sub.id) : base, backLabel: home ? sub.name : `Ch ${ch.number}`, unitColour: unit.colour, wide: true,
     actions: `<button class="icon-btn" type="button" data-highlights aria-label="Highlights and my notes" title="Highlights and my notes">${icon('highlight')}</button><button class="icon-btn hide-phone" type="button" data-print aria-label="Print" title="Print">${icon('print')}</button>`,
     html: html`
       ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, ...(deep || sub.verbatim ? { marks: '' } : {}), style: 'margin-top:var(--s-3)' }))}
       <h1 class="t-title" style="margin:var(--s-2) 0 var(--s-3)"><span class="t-2" style="font-weight:600">${ch.number}.</span> ${ch.title}</h1>
-      <div class="segmented" role="tablist" aria-label="Chapter sections" style="--unit:#${unit.colour}">
-        ${tabs.map((t) => raw(`<a class="segmented__btn" role="tab" href="${base}/${t.id}" aria-selected="${t.id === tab}" ${t.id === tab ? 'aria-current="page"' : ''}>${t.label}</a>`))}
-      </div>
+      ${!home && tab !== 'notes' ? raw(`<p class="t-headline" style="color:color-mix(in srgb, #${unit.colour} 68%, var(--text))">${label}</p>`) : ''}
       <div class="with-rail mt-4">
-        <section id="tab-content" role="tabpanel" aria-label="${tabs.find((t) => t.id === tab).label}" style="--unit:#${unit.colour};min-height:100vh">${skeletonList(3)}</section>
+        <section id="tab-content" aria-label="${label}" style="--unit:#${unit.colour};min-height:100vh">${skeletonList(3)}</section>
         <aside class="rail only-desktop" id="rail"></aside>
       </div>
-      <div class="row row--between mt-8" style="gap:var(--s-3)">
-        ${prev ? raw(`<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, prev.id, tab)}">${icon('chevronLeft')} Ch ${prev.number}</a>`) : raw('<span></span>')}
-        ${next ? raw(`<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, next.id, tab)}">Ch ${next.number} ${icon('chevronRight')}</a>`) : ''}
+      <div data-foot></div>
+      ${st.open.extras ? raw('<div class="row row--between mt-8" style="gap:var(--s-3)">') : raw('<div hidden>')}
+        ${prev ? raw(`<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, prev.id, home ? null : tab)}">${icon('chevronLeft')} Ch ${prev.number}</a>`) : raw('<span></span>')}
+        ${next ? raw(`<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, next.id, home ? null : tab)}">Ch ${next.number} ${icon('chevronRight')}</a>`) : ''}
       </div>`,
     async mount(el) {
       document.querySelector('[data-print]')?.addEventListener('click', async () => { const { printWithBlocks } = await import('../blocks/engine.js'); printWithBlocks(); });
@@ -74,18 +76,32 @@ export async function chapter(route) {
       if (route.openHighlights) setTimeout(() => openHighlights(ctx), 50);
       const panel = el.querySelector('#tab-content');
       const rail = el.querySelector('#rail');
-      await renderTab(tab, { ...ctx, panel, rail });
+      if (tab === 'steps') { panel.innerHTML = stepsList(ctx) + (st.done ? '' : '<div class="mt-4" data-box></div>'); mountSteps(panel, ctx); memberEnd(panel.querySelector('[data-box]'), ctx); }
+      else await renderTab(tab, { ...ctx, panel, rail });
+      if (home || tab === 'notes') pageFoot(el.querySelector('[data-foot]'), ctx, tab);
       panel.style.minHeight = ''; // held the page height while loading so the Ch ‹ › row didn't jump
     },
   };
 }
 
-/** End of the Read tab. Admin: read and request (app/requests.js), an upgrade and, after the last written chapter, the next.
- *  Members, in books read in order (app/locks.js): open the next chapter. */
-function requestEnd(ctx, panel) {
-  const host = document.createElement('div'); host.className = 'req-end'; panel.appendChild(host);
-  if (store.get('session', null)?.role === 'admin') import('../requests.js').then((m) => m.chapterEnd(host, ctx)).catch(() => {});
-  else memberEnd(host, ctx); // books read in order: open the next chapter here
+const tabLabel = ({ sub, deep }, tab) => (hindiBook(sub) ? { notes: 'पढ़ें', mustknow: 'ज़रूरी बातें', practice: 'प्रश्न' }[tab] : tab === 'practice' && deep ? 'Problems' : TABS.find((t) => t.id === tab).label);
+
+/** The foot of the chapter page and of Read: the rest of the chapter in one fold (only what its open steps allow), "Show
+ *  everything", and the admin's tools (app/requests.js: an upgrade and, after the last written chapter, the next). */
+function pageFoot(host, ctx, tab) {
+  const { cls, stream, sub, ch, unit } = ctx, st = state(sub, ch), hi = hindiBook(sub);
+  const r = (t) => routeFor(cls.id, stream.id, sub.id, ch.id, t);
+  const rest = [
+    tab === 'steps' ? readTiles(ctx) : '',
+    tab !== 'mustknow' && ch.items?.mustknow && st.open.cards ? chTile(r('mustknow'), 'bolt', tabLabel(ctx, 'mustknow'), hi ? 'याद रखने की पंक्तियाँ' : 'Lines, formulas and traps', unit) : '',
+    ch.items?.questions && (st.open.paper || st.open.extras) ? chTile(r('practice'), 'practice', tabLabel(ctx, 'practice'), hi ? `${ch.questions} प्रश्न` : `${ch.questions} ${ctx.deep ? 'problems' : 'questions'}`, unit) : '',
+    ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
+    chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
+  ].join('');
+  if (chapterSteps(sub, ch).length) host.insertAdjacentHTML('beforeend', `<details class="ch-more mt-6"><summary><span class="grow t-headline">${stepWords(sub).more}</span>${icon('chevronRight', { size: 18, class: 'chev' })}</summary><div class="tools mb-4">${rest}</div></details>${showAllLink(sub, ch)}`);
+  bookButton(ctx, host.querySelector('[data-bookbtn]'));
+  mountShowAll(host);
+  adminFold(host, (root) => import('../requests.js').then((m) => m.chapterEnd(root, ctx)).catch(() => {}), document.querySelector('#tab-content'));
 }
 
 async function renderTab(tab, ctx) {
@@ -115,10 +131,9 @@ async function renderTab(tab, ctx) {
       panel.insertAdjacentHTML('beforeend', progressSection(key, ctx.deep));
       mountProgress(panel, key);
     } else {
-      // The chapter's doors as small tiles, like the subject page (Niyaz, 13 Dec 2026: no wall of buttons, no More sheet).
-      panel.innerHTML = chapterTiles(ctx);
+      // Read on the page, or: full screen, the original text, the NCERT book, the links
+      panel.innerHTML = `${firstLine(sub, ch)}<div class="tools mb-4">${chTile(`${ctx.base}/read`, 'book', hindiBook(sub) ? 'पूरे पन्ने पर पढ़ें' : 'Full screen', ch.read_minutes ? (hindiBook(sub) ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min`) : '', unit)}${readTiles(ctx)}<span data-linksbtn hidden></span></div>`;
       bookButton(ctx, panel.querySelector('[data-bookbtn]'));
-      panel.querySelector('[data-hl]')?.addEventListener('click', () => openHighlights(ctx));
       linksTile(ctx, panel, node, src);
       const breath = breathMarkdown(src);
       if (breath.count) {
@@ -133,7 +148,7 @@ async function renderTab(tab, ctx) {
         panel.appendChild(det);
       }
       panel.appendChild(node);
-      requestEnd(ctx, panel);
+      readEnd(panel, ctx);
       // English and Hindi chapters: the words inside quotation marks in gold, as in the reader (Aa → Colour dialogue)
       if (/^(english|hindi)/.test(sub.id)) import('../dialogue.js').then((m) => m.colourDialogue(node)).catch(() => {});
     }
@@ -178,24 +193,9 @@ async function bookButton({ cls, stream, sub, ch, unit }, slot) {
 
 const chTile = (href, ic, title, line, unit, extra = '') => `<${href ? `a href="${href}"` : 'button type="button"'} class="tool pressable" style="--unit:#${unit.colour}" ${extra}><span class="tool__ic">${icon(ic, { size: 18 })}</span><span class="tool__txt"><span class="tool__t">${title}</span><span class="tool__s">${line}</span></span></${href ? 'a' : 'button'}>`;
 
-/** Read, cards, paper work, full text, sheets, the NCERT book, highlights and share as one grid of small tiles. */
-function chapterTiles(ctx) {
-  const { cls, stream, sub, ch, unit } = ctx;
-  const r = (tab) => routeFor(cls.id, stream.id, sub.id, ch.id, tab);
-  const hi = hindiBook(sub);
-  const ft = ch.full_text || {};
-  const t = [
-    chTile(r('read'), 'book', hi ? 'पढ़ें' : 'Read', ch.read_minutes ? (hi ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min, full screen`) : (hi ? 'पूरे पन्ने पर' : 'Full screen'), unit),
-    ch.items?.cards ? chTile(r('cards'), 'cards', hi ? 'कार्ड' : 'Cards', hi ? `${ch.cards} कार्ड` : `${ch.cards} to swipe`, unit) : '',
-    chapterSteps(sub, ch).includes('paper') ? chTile(r('paper'), 'paper', hi ? 'काग़ज़ पर' : 'On paper', hi ? 'बनाइए, लिखिए, हल कीजिए' : 'A few tasks with a pen', unit) : '',
-    ch.items?.fulltext ? chTile(r('text'), 'note', 'Full text', esc(ft.author || 'The whole work'), unit) : '',
-    ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
-    /^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : '',
-    '<span data-linksbtn hidden></span>',
-    chTile(null, 'highlight', hi ? 'हाइलाइट' : 'My highlights', hi ? 'आपके नोट्स' : 'And my notes', unit, 'data-hl'),
-    chTile(null, 'share', hi ? 'भेजें' : 'Share', hi ? 'किसी दोस्त को' : 'Send to a friend', unit, `data-share="page" data-share-title="${esc(`Ch ${ch.number} · ${ch.title} (${sub.name}, ${className(cls.id)})`)}"`),
-  ].filter(Boolean);
-  return `<div class="tools mb-4">${t.join('')}</div>`;
+/** Other ways to read the chapter: the whole original work (public domain only) and the student's own NCERT book. */
+function readTiles({ cls, stream, sub, ch, unit }) {
+  return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', 'Full text', esc(ch.full_text?.author || 'The whole work'), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
 }
 
 /* ---------- Links: every video and outside link in the chapter's notes, listed under the tiles (Niyaz, 15 Dec 2026) ---------- */
@@ -218,7 +218,7 @@ function linksTile(ctx, panel, node, src) {
   const videos = [...node.querySelectorAll('.ngb--video[id]')].map((el) => ({ el, ...(meta[el.id.replace(/^ngb-/, '')] || {}) })).filter((v) => v.title);
   const seen = new Set(), links = [];
   for (const a of node.querySelectorAll('a[href^="http"]')) {
-    if (a.closest('.ngb') || seen.has(a.href)) continue;
+    if (a.closest('.ngb, aside.x-link, aside.admin-link') || seen.has(a.href)) continue; // the admin's own links sit in the Admin fold
     seen.add(a.href);
     const card = a.closest('aside');
     const kind = card?.querySelector('b')?.textContent.replace(/:$/, '').trim();

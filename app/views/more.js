@@ -1,6 +1,7 @@
 import { html, raw, icon, largeTitle, esc, listItem, toast, haptic, openSheet } from '../ui.js';
 import { data, className, depthFirst } from '../data.js';
 import { store } from '../store.js';
+import { setShowAll, showAll } from '../steps.js';
 import { classLocked } from '../access.js';
 import { applyTheme } from '../theme.js';
 import { pwa } from '../pwa.js';
@@ -67,6 +68,8 @@ async function settings() {
         </div>
         <p class="t-footnote t-3 mt-3">Text size follows your phone or browser setting.</p>
       </div>
+      <div class="list__header">Chapters</div>
+      <div class="card row"><div class="grow"><div id="showall-l">Always show everything</div><p class="t-footnote t-2">A chapter opens step by step: Read, then Cards, then Paper. Turn this on to see all of it at once.</p></div><button class="switch" type="button" role="switch" data-always aria-labelledby="showall-l" aria-checked="${showAll(null)}"></button></div>
       <div class="list__header">Data</div>
       <div class="list">
         ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Export or import your progress as a file', leading: icon('download'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
@@ -83,6 +86,7 @@ async function settings() {
         store.theme = b.dataset.theme; applyTheme(); haptic();
         for (const x of el.querySelectorAll('[data-theme]')) { const on = x === b; x.setAttribute('aria-checked', on); x.setAttribute('aria-selected', on); }
       });
+      el.querySelector('[data-always]')?.addEventListener('click', (e) => { const on = e.currentTarget.getAttribute('aria-checked') !== 'true'; setShowAll(null, on); e.currentTarget.setAttribute('aria-checked', String(on)); haptic(); });
       el.querySelector('[data-reset]')?.addEventListener('click', () => {
         const backup = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('ng.')) backup[k] = localStorage.getItem(k); }
         for (const k of Object.keys(backup)) localStorage.removeItem(k);
