@@ -4,6 +4,7 @@
 // study minutes. Highlights, notes and the recall schedule itself stay on the device.
 import { store } from './store.js';
 import { data } from './data.js';
+import { state } from './steps.js';
 
 const MIN_GAP = 5 * 60000; // at most once every 5 minutes unless something important (marks) changed
 let busy = false;
@@ -14,16 +15,15 @@ export async function buildSummary() {
   const recall = p.recall || {};
   const today = new Date().toISOString().slice(0, 10);
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
-  const isRead = (sub, c) => !!p.tracker?.[`${sub.id}/${c.id}`]?.L || store.get(`reader.pos.${sub.id}/${c.id}`, 0) >= 0.95;
   const subs = subjects.map((sub) => {
     const chapters = data.allChapters(sub);
     let learnt = 0, seen = 0;
     for (const x of Object.values(recall)) if (!x.deck && x.key?.startsWith(sub.id + '/')) { seen++; if (x.box >= 1) learnt++; }
-    const ticks = chapters.map((c) => ({ c, t: p.tracker?.[`${sub.id}/${c.id}`] || {} }));
+    const at = chapters.map((c) => state(sub, c, p));
     return {
       id: sub.id, name: sub.short || sub.name, chapters: chapters.length,
-      read: chapters.filter((c) => isRead(sub, c)).length,
-      revised: ticks.filter(({ t }) => t.R1 || t.R2).length,
+      read: at.filter((x) => x.read).length,
+      revised: at.filter((x) => x.done).length, // the key keeps its old name; since 22 Dec 2026 it counts chapters done
       learnt, seen,
       paper: Object.entries(p.paper || {}).filter(([k]) => k.startsWith(sub.id + '/')).reduce((n, [, m]) => n + Object.keys(m).length, 0),
     };

@@ -4,8 +4,8 @@
 import { icon, esc, haptic } from '../ui.js';
 import { data, routeFor, className, depthFirst, hindiBook } from '../data.js';
 import { store } from '../store.js';
-import { chapterSteps, mark, setShowAll, showAll, state } from '../steps.js';
-import { memberEnd } from '../locks.js';
+import { chapterSteps, glance, mark, setShowAll, showAll, state } from '../steps.js';
+import { locked, memberEnd } from '../locks.js';
 
 const WORDS = {
   en: {
@@ -15,6 +15,7 @@ const WORDS = {
     then: { cards: 'Paper comes next, a few tasks with a pen.', paper: 'This is the last step.' },
     readTo: { cards: 'I have read this · go to Cards', paper: 'I have read this · go to Paper' }, to: { cards: 'Go to Cards', paper: 'Go to Paper' }, readOnly: 'I have read this',
     all: 'Show everything', less: 'Show it step by step', more: 'More in this chapter',
+    marks: { new: 'not started', doing: 'in progress', done: 'done', lock: 'opens in its turn' }, nDone: (n) => (n === 1 ? '1 chapter done' : `${n} chapters done`),
     extras: 'Extras', story: 'True story', ideas: 'Big ideas', guide: 'Timeline guide', ideasSub: 'Where these ideas came from', sheets: 'Sheets', sheetsSub: 'Derivations to print', links: 'Links', nLinks: (n) => `${n} to read outside ng`, share: 'Share', shareSub: 'Send to a friend',
   },
   hi: {
@@ -24,12 +25,28 @@ const WORDS = {
     then: { cards: 'इसके बाद काग़ज़ पर कुछ काम।', paper: 'यह आख़िरी क़दम है।' },
     readTo: { cards: 'मैंने पढ़ लिया · अब कार्ड', paper: 'मैंने पढ़ लिया · अब काग़ज़ पर' }, to: { cards: 'कार्ड पर जाएँ', paper: 'काग़ज़ पर जाएँ' }, readOnly: 'मैंने पढ़ लिया',
     all: 'सब कुछ दिखाएँ', less: 'क़दम-क़दम दिखाएँ', more: 'इस अध्याय में और',
+    marks: { new: 'अभी शुरू नहीं', doing: 'चल रहा है', done: 'पूरा', lock: 'अपनी बारी पर खुलेगा' }, nDone: (n) => `${n} पाठ पूरे`,
     extras: 'और भी', story: 'सच्ची कहानी', ideas: 'बड़े विचार', guide: 'समयरेखा', ideasSub: 'ये विचार कहाँ से आए', sheets: 'शीट', sheetsSub: 'छापने के लिए', links: 'लिंक', nLinks: (n) => `${n} बाहर के पन्ने`, share: 'भेजें', shareSub: 'किसी दोस्त को',
   },
 };
 export const stepWords = (sub) => WORDS[hindiBook(sub) ? 'hi' : 'en'];
 const PAGE = { read: 'notes', cards: 'cards', paper: 'paper' };
 const isAdmin = () => store.get('session', null)?.role === 'admin';
+
+/** A chapter list (block 6): the number, the name and one mark. Done chapters fold into one line that opens on a tap.
+ *  `list` = [{ ch, unit }] in the order to show. */
+export function chapterRows({ cls, stream, sub }, list) {
+  if (!list.length) return '';
+  const T = stepWords(sub), p = store.progress(), done = [], open = [];
+  for (const { ch, unit } of list) {
+    const shut = locked(cls, sub, ch), at = shut ? 'lock' : glance(sub, ch, p);
+    const mark = shut ? icon('lock', { size: 16 }) : `<span class="ch-mark ch-mark--${at}">${at === 'done' ? icon('check', { size: 18 }) : ''}</span>`;
+    (at === 'done' ? done : open).push(`<a class="list__item has-leading pressable${shut ? ' is-locked' : ''}" href="${routeFor(cls.id, stream.id, sub.id, ch.id)}" data-ch="${esc(ch.id)}" style="--unit:#${unit.colour || sub.colour || '7A8699'}">
+      <span class="list__leading">${esc(String(ch.number ?? ''))}</span><span class="list__body"><span class="list__title">${esc(ch.title)}</span></span>
+      <span class="list__trailing">${mark}<span class="sr-only">${T.marks[at]}</span></span></a>`);
+  }
+  return `${done.length ? `<details class="done-fold"><summary><span class="ch-mark ch-mark--done">${icon('check', { size: 18 })}</span><span class="grow">${T.nDone(done.length)}</span>${icon('chevronRight', { size: 16, class: 'chev' })}</summary><div class="list">${done.join('')}</div></details>` : ''}${open.length ? `<div class="list">${open.join('')}</div>` : ''}`;
+}
 
 /** The line above the notes of a chapter not read yet: what comes after reading. */
 export function firstLine(sub, ch) {

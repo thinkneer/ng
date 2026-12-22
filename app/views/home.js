@@ -6,6 +6,7 @@ import { store } from '../store.js';
 import { pwa } from '../pwa.js';
 import { summary as recallSummary } from '../recall.js';
 import { locked } from '../locks.js';
+import { glance, state } from '../steps.js';
 import * as T from '../timetable.js';
 
 function greeting() {
@@ -13,10 +14,37 @@ function greeting() {
   return h < 5 ? 'Late night' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
 }
 
-const PAPER_BLOCKS = ['figure', 'draw', 'derive', 'numerical', 'explain'];
+/** A chapter's next step as the one task (app/steps.js): Read, then Cards, then Paper. `fresh` = the kicker of a
+ *  chapter not begun; `begun` = it was opened, even at 0 %. */
+function stepTask({ cls, stream, sub, ch }, fresh = 'Next chapter', begun = false) {
+  const at = `${sub.short || sub.name} Ch ${ch.number}`, st = state(sub, ch), page = { read: 'read', cards: 'cards', paper: 'paper' }[st.next];
+  const task = { href: routeFor(cls.id, stream.id, sub.id, ch.id, page), colour: ch.unitObj?.colour, reading: true };
+  if (st.next === 'cards') return { ...task, kicker: 'Next · cards', title: ch.title, sub: `You have read ${at}. Go through its ${ch.cards} cards, then put it on paper.` };
+  if (st.next === 'paper') return { ...task, kicker: 'Next · on paper', title: 'Now put it on paper', sub: `${at}, ${ch.title}. Take a pen, do a few tasks, then check here.` };
+  const f = readSoFar(sub, ch);
+  if (begun || glance(sub, ch) !== 'new') return { ...task, kicker: 'Continue reading', title: ch.title, sub: `${at} · ${Math.round(f * 100)}% read. Then close the phone and write what you remember.` };
+  return { ...task, kicker: fresh, title: ch.title, sub: `${at}${ch.read_minutes ? ` · about ${ch.read_minutes} min` : ''}. Read it once, then write what you remember on paper.` };
+}
+const readSoFar = (sub, ch) => Number(store.get(`reader.pos.${sub.id}/${ch.id}`, 0)) || 0;
+
+/** The chapter worked on last: the one open in the reader, or one of the member's own with a newer tick (read on the chapter
+ *  page, cards or paper finished). → { cls, stream, sub, ch } or null. */
+async function currentChapter(s, mine) {
+  const last = store.get('reader.last', null), tracker = store.progress().tracker || {};
+  let at = last?.t || 0, own = null;
+  for (const sub of mine) for (const ch of data.allChapters(sub)) {
+    const t = Date.parse(tracker[`${sub.id}/${ch.id}`]?.updated || '') || 0;
+    if (t > at) { at = t; own = { sub, ch }; }
+  }
+  const where = own ? [s.class, s.stream, own.sub.id, own.ch.id] : last ? [last.cls, last.stream, last.sub, last.ch] : null;
+  if (!where) return null;
+  const { cls, stream, subject: sub } = await data.resolve(...where).catch(() => ({}));
+  const ch = cls && stream && sub ? data.chapterOf(sub, where[3]).chapter : null;
+  return ch ? { cls, stream, sub, ch: { unitObj: data.chapterOf(sub, ch.id).unit, ...ch } } : null;
+}
 
 /** The one thing to do next: { kicker, title, sub, href, colour?, reading? }. First match wins. */
-async function nextTask(s, mine, last) {
+async function nextTask(s, mine, cur) {
   if (!s.class) return { kicker: 'Start here', title: 'Choose your class', sub: 'It sets your subjects and your next task. You can still read every class.', href: '#/school' };
 
   // 1. a timetable session happening now
@@ -26,7 +54,7 @@ async function nextTask(s, mine, last) {
     const { now, plan } = T.nowAndNext(tt, await T.context());
     if (now?.sub && !T.kept(T.status(now, new Date()))) {
       const ch = now.ch && now.task !== 'exam' ? now.ch : null;
-      const tab = { revise: 'mustknow', practise: 'practice' }[now.task] || 'read';
+      const tab = T.taskPage(now.task);
       return { kicker: `Now · until ${T.fmtTime(T.toHHMM(T.toMin(now.start) + now.mins))}`, title: ch ? ch.title : now.sub.name, sub: `${ch ? `${now.sub.short || now.sub.name} Ch ${ch.number}. ` : ''}${T.taskText(now)}`,
         href: now.task === 'exam' ? routeFor(s.class, s.stream, now.sub.id, 'exam-eve') : ch ? routeFor(s.class, s.stream, now.sub.id, ch.id, tab) : routeFor(s.class, s.stream, now.sub.id), colour: now.sub.colour };
     }
@@ -41,28 +69,21 @@ async function nextTask(s, mine, last) {
   // 3. today's sessions were all kept and nothing is due: a quiet finish (time that passed without work is not "done")
   if (over) return { done: true, title: 'Done for today', sub: 'You kept today’s sessions and nothing is due. Close the phone.', href: '#/timetable' };
 
-  // 4. the chapter being read: finish it, put it on paper, then the next one
-  if (last) {
-    const { cls, subject: sub } = await data.resolve(last.cls, last.stream, last.sub).catch(() => ({}));
-    const ch = cls && sub ? data.chapterOf(sub, last.ch).chapter : null;
-    if (ch) {
-      const name = sub.short || sub.name;
-      const go = (c, tab) => routeFor(last.cls, last.stream, last.sub, c.id, tab);
-      if ((last.f || 0) < 0.95) return { kicker: 'Continue reading', title: ch.title, sub: `${name} Ch ${ch.number} · ${Math.round((last.f || 0) * 100)}% read. Then close the phone and write what you remember.`, href: go(ch, 'read'), colour: last.colour, reading: true };
-      if (PAPER_BLOCKS.some((k) => ch.blocks?.[k]) && !Object.values(store.progress().paper?.[`${sub.id}/${ch.id}`] || {}).some(Boolean)) return { kicker: 'Next · on paper', title: 'Now put it on paper', sub: `You have read ${name} Ch ${ch.number}, ${ch.title}. Take a pen: draw, derive and solve, then check here.`, href: go(ch, 'paper'), colour: last.colour, reading: true };
-      const order = data.bookOrder(sub);
-      const nx = order.slice(order.findIndex((c) => c.id === ch.id) + 1).find((c) => c.items?.notes);
-      // books read in order: the next chapter is opened by hand at the end of this one
-      if (nx && locked(cls, sub, nx)) return { kicker: 'Next chapter', title: nx.title, sub: `Open it at the end of ${name} Ch ${ch.number}.`, href: go(ch, 'notes'), colour: last.colour, reading: true };
-      if (nx) return { kicker: 'Next chapter', title: nx.title, sub: `${name} Ch ${nx.number}${nx.read_minutes ? ` · about ${nx.read_minutes} min` : ''}. Read it once, then write what you remember on paper.`, href: go(nx, 'read'), colour: nx.unitObj?.colour, reading: true };
-    }
+  // 4. the chapter being worked on, at its next step; once it is done, the next one in the book that is not
+  if (cur) {
+    const { cls, stream, sub, ch } = cur, go = (c, tab) => routeFor(cls.id, stream.id, sub.id, c.id, tab);
+    if (state(sub, ch).next) return stepTask(cur, '', true);
+    const order = data.bookOrder(sub);
+    const nx = order.slice(order.findIndex((c) => c.id === ch.id) + 1).find((c) => state(sub, c).next);
+    // books read in order: the next chapter is opened by hand at the end of this one
+    if (nx && locked(cls, sub, nx)) return { kicker: 'Next chapter', title: nx.title, sub: `Open it at the end of ${sub.short || sub.name} Ch ${ch.number}.`, href: go(ch), colour: nx.unitObj?.colour, reading: true };
+    if (nx) return stepTask({ cls, stream, sub, ch: nx }, 'Next chapter');
   }
 
-  // 5. first visit, or a finished book: the first chapter not read yet
-  const tracker = store.progress().tracker || {};
+  // 5. first visit, or a finished book: the first chapter not done yet
   for (const sub of mine) {
-    const ch = data.bookOrder(sub).find((c) => c.items?.notes && !locked(s.class, sub, c) && !tracker[`${sub.id}/${c.id}`]?.L && store.get(`reader.pos.${sub.id}/${c.id}`, 0) < 0.95);
-    if (ch) return { kicker: 'Start here', title: ch.title, sub: `${sub.short || sub.name} Ch ${ch.number}${ch.read_minutes ? ` · about ${ch.read_minutes} min` : ''}. Read it once, then close the phone and write what you remember on paper.`, href: routeFor(s.class, s.stream, sub.id, ch.id, 'read'), colour: ch.unitObj?.colour };
+    const ch = data.bookOrder(sub).find((c) => state(sub, c).next && !locked(s.class, sub, c));
+    if (ch) return { ...stepTask({ cls: { id: s.class }, stream: { id: s.stream }, sub, ch }, 'Start here'), reading: false };
   }
   return { kicker: 'Next', title: 'Read something good', sub: 'A story, a poem or a big idea from the Library.', href: '#/library' };
 }
@@ -74,8 +95,9 @@ export async function home() {
   const mine = subjects.filter((x) => store.isMine(x.id)).sort((a, b) => dateOf(a.id).localeCompare(dateOf(b.id)));
   const t0 = todayDate();
   const paper = (exams?.papers || []).filter((p) => mine.some((m) => m.id === p.subject)).map((p) => ({ ...p, days: daysBetween(t0, parseDate(p.date)) })).filter((p) => p.days >= 0).sort((a, b) => a.days - b.days)[0];
-  const last = store.get('reader.last', null);
-  const task = await nextTask(s, mine, last);
+  const cur = await currentChapter(s, mine);
+  const task = await nextTask(s, mine, cur);
+  const step = cur && !task.reading && !task.done && state(cur.sub, cur.ch).next; // the chapter in hand, when the task is something else
   const mineName = s.class ? `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}` : 'Classes 9 to 12';
   const career = isCareer(s.class);
   const paperLine = paper ? (paper.days === 0 ? `${paper.name} paper today` : `${paper.name} paper in ${paper.days} ${paper.days === 1 ? 'day' : 'days'}`) : '';
@@ -89,9 +111,9 @@ export async function home() {
         <span class="home-task__title">${esc(task.title)}</span>
         <span class="home-task__sub">${esc(task.sub)}</span>
         <span class="home-task__go">${icon(task.done ? 'check' : 'arrowRight', { size: 24 })}</span></a>`)}
-      ${last && !task.reading && !task.done ? raw(`<a class="card continue pressable mt-4" href="${routeFor(last.cls, last.stream, last.sub, last.ch, 'read')}" style="--unit:#${esc(last.colour)}">
-        ${String(cover({ colour: last.colour, name: last.subject }, { small: true }))}
-        <span class="continue__main"><span class="continue__sec">Continue reading</span><span class="continue__title truncate" style="display:block">Ch ${esc(String(last.number))} · ${esc(last.title)}</span><span class="continue__sec">${esc(last.subject)} · ${Math.round((last.f || 0) * 100)}% read</span></span>
+      ${step ? raw(`<a class="card continue pressable mt-4" href="${routeFor(cur.cls.id, cur.stream.id, cur.sub.id, cur.ch.id, step)}" style="--unit:#${esc(cur.ch.unitObj?.colour || cur.sub.colour)}">
+        ${String(cover({ colour: cur.ch.unitObj?.colour || cur.sub.colour, name: cur.sub.name }, { small: true }))}
+        <span class="continue__main"><span class="continue__sec">${{ read: 'Continue reading', cards: 'Next · cards', paper: 'Next · on paper' }[step]}</span><span class="continue__title truncate" style="display:block">Ch ${esc(String(cur.ch.number))} · ${esc(cur.ch.title)}</span><span class="continue__sec">${esc(cur.sub.name)}${step === 'read' ? ` · ${Math.round(readSoFar(cur.sub, cur.ch) * 100)}% read` : ''}</span></span>
         ${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       <nav class="doors" aria-label="School, Library and Career">
         <a class="door door--school pressable" href="#/school"><span class="door__ic">${raw(icon('layers', { size: 26 }))}</span><span class="door__t">School</span><span class="door__s">${career ? 'Classes 9 to 12' : mineName}</span>${paperLine && !career ? raw(`<span class="door__s">${esc(paperLine)}</span>`) : ''}</a>

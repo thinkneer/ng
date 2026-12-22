@@ -3,6 +3,7 @@
 import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
 import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
+import { state } from '../steps.js';
 import { summary as recallSummary } from '../recall.js';
 import * as T from '../timetable.js';
 
@@ -79,9 +80,9 @@ export async function classTools(s) {
         ${mine.map((sub) => {
           const chapters = data.allChapters(sub);
           const withNotes = chapters.filter((c) => c.items?.notes || c.items?.mustknow).length;
-          const revised = chapters.filter((c) => progress.tracker?.[`${sub.id}/${c.id}`]?.R1).length;
+          const done = chapters.filter((c) => state(sub, c, progress).done).length;
           const paper = papers.find((p) => p.subject === sub.id);
-          return cover({ ...sub, metaLeft: withNotes ? `${withNotes}/${chapters.length} notes` : `${chapters.length} chapters` }, { href: routeFor(s.class, s.stream, sub.id), sub: paper ? `${paper.days} days` : className(s.class), pct: revised ? Math.round((revised / chapters.length) * 100) : null });
+          return cover({ ...sub, metaLeft: withNotes ? `${withNotes}/${chapters.length} notes` : `${chapters.length} chapters` }, { href: routeFor(s.class, s.stream, sub.id), sub: paper ? `${paper.days} days` : className(s.class), pct: done ? Math.round((done / chapters.length) * 100) : null });
         })}
       </div>
       ${next || boardYear ? raw('<div class="section-head"><h2>Papers</h2></div>') : ''}
@@ -121,7 +122,7 @@ function trickOfTheDay(mine, progress, last, t0) {
   for (const sub of mine) for (const c of data.allChapters(sub)) {
     if (!c.mnemonics) continue;
     const key = `${sub.id}/${c.id}`;
-    const read = progress.tracker?.[key]?.L || store.get(`reader.pos.${key}`, 0) >= 0.25 || (last && last.sub === sub.id && last.ch === c.id);
+    const read = state(sub, c, progress).read || store.get(`reader.pos.${key}`, 0) >= 0.25 || (last && last.sub === sub.id && last.ch === c.id);
     if (read) for (let k = 0; k < c.mnemonics; k++) pool.push({ sub, ch: c, k, key, colour: c.unitObj.colour });
   }
   if (!pool.length) return null;

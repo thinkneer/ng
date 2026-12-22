@@ -131,7 +131,7 @@ function dayList(s, tt, ctx, date, yesterday) {
     const st = T.status(p, date, progress);
     const end = T.toHHMM(T.toMin(p.start) + p.mins);
     const colour = p.sub?.colour || '8795AB';
-    const link = !p.sub ? '#/subjects' : p.task === 'exam' ? routeFor(s.class, s.stream, p.sub.id, 'exam-eve') : p.ch ? routeFor(s.class, s.stream, p.sub.id, p.ch.id, p.task === 'revise' ? 'mustknow' : p.task === 'practise' ? 'practice' : 'read') : routeFor(s.class, s.stream, p.sub.id);
+    const link = !p.sub ? '#/subjects' : p.task === 'exam' ? routeFor(s.class, s.stream, p.sub.id, 'exam-eve') : p.ch ? routeFor(s.class, s.stream, p.sub.id, p.ch.id, T.taskPage(p.task)) : routeFor(s.class, s.stream, p.sub.id);
     const what = p.task === 'exam' ? 'Exam eve + timed paper' : p.ch ? `Ch ${p.ch.number} · ${esc(p.ch.title)}` : 'Choose a chapter';
     const badge = before ? '' : st === 'ask' && !canMark && day < T.iso(todayDate()) ? '<span class="badge">Not marked</span>' : { done: `<span class="badge badge--live">${icon('check')} Done</span>`, seen: `<span class="badge badge--live" title="The app saw you study this">${icon('check')} Seen</span>`, part: '<span class="badge badge--soon">Partly</span>', missed: '<span class="badge">Missed</span>', now: '<span class="badge badge--new">Now</span>' }[st] || '';
     const ask = canMark && (st === 'ask' || st === 'now' || st === 'done' || st === 'part' || st === 'missed');
@@ -159,7 +159,7 @@ function editSlot(tt, ctx, dow, slotId) {
   const panel = document.createElement('div');
   const chapterOptions = (subId, chosen) => {
     const sub = ctx.subjects.find((x) => x.id === subId); if (!sub) return '';
-    return `<option value="">Next chapter, from your ticks</option>${data.allChapters(sub).map((c) => `<option value="${esc(c.id)}" ${c.id === chosen ? 'selected' : ''}>Ch ${c.number} · ${esc(c.title)}</option>`).join('')}`;
+    return `<option value="">Next chapter, where you left off</option>${data.allChapters(sub).map((c) => `<option value="${esc(c.id)}" ${c.id === chosen ? 'selected' : ''}>Ch ${c.number} · ${esc(c.title)}</option>`).join('')}`;
   };
   panel.innerHTML = `
     <label for="ts-sub">Subject</label>
