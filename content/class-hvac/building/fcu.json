@@ -1,0 +1,95 @@
+{
+ "id": "fcu",
+ "in": "building",
+ "title": "Fan coil unit",
+ "line": "Pulls the room’s own air in, cools and dries it over a small coil, and blows it back.",
+ "parts": [
+  {
+   "id": "fcu-filter",
+   "title": "Return grille and filter",
+   "line": "Room air comes back through the ceiling; a thin filter keeps lint and dust off the coil.",
+   "read": [
+    "rac-iitkgp/ch-36#36.5 All water systems",
+    "ahu-book/ch-07#What the filters are there for"
+   ]
+  },
+  {
+   "id": "fcu-fan",
+   "title": "Fan and motor",
+   "line": "A small quiet fan; changing its speed changes the cooling and the noise.",
+   "read": [
+    "rac-iitkgp/ch-36#36.5 All water systems",
+    "ahu-book/ch-11#Fan curve, system curve and the fan laws"
+   ]
+  },
+  {
+   "id": "fcu-coil",
+   "title": "Chilled-water coil",
+   "line": "Finned tubes with cold water inside: the room’s air leaves cooler and drier.",
+   "read": [
+    "rac-iitkgp/ch-36#36.5 All water systems",
+    "ahu-book/ch-09#What a cooling coil does to the air"
+   ]
+  },
+  {
+   "id": "fcu-drain",
+   "title": "Drain tray and pipe",
+   "line": "Catches the water the coil takes out of the air; a blocked one drips through the ceiling.",
+   "read": [
+    "rac-iitkgp/ch-36#36.5 All water systems",
+    "ahu-book/ch-10#How much water arrives"
+   ]
+  },
+  {
+   "id": "fcu-valve",
+   "title": "Control valve and pipes",
+   "line": "Opens and closes the chilled water on the thermostat’s word.",
+   "read": [
+    "rac-iitkgp/ch-36#36.5 All water systems",
+    "ashrae-companion/ch-07#Valves and dampers: the part of the controller you buy"
+   ]
+  },
+  {
+   "id": "fcu-thermostat",
+   "title": "Room thermostat",
+   "line": "Feels the room and drives the valve and the fan: the smallest control loop in the building.",
+   "read": [
+    "ashrae-companion/ch-07#On/off, proportional and the offset"
+   ]
+  },
+  {
+   "id": "fcu-supply",
+   "title": "Supply side",
+   "line": "A short duct and a diffuser that spread the cool air without a draught.",
+   "read": [
+    "rac-iitkgp/ch-39"
+   ]
+  }
+ ],
+ "read": [
+  "rac-iitkgp/ch-36#36.5 All water systems",
+  "rac-iitkgp/ch-36#36.6 Air-water systems"
+ ],
+ "problems": [
+  "rac-iitkgp/ch-36"
+ ],
+ "links": [
+  {
+   "to": "ahu",
+   "why": "dries the fresh air first, so the small coil has less water to remove"
+  },
+  {
+   "to": "roof",
+   "why": "where the cold water in this coil was made"
+  },
+  {
+   "to": "bms",
+   "why": "can watch and switch every unit from one screen"
+  },
+  {
+   "to": "cooling-coil",
+   "why": "the same coil idea, many times larger"
+  }
+ ],
+ "paper": "Draw a fan coil unit above a ceiling. Trace the air with one arrow, the chilled water with another and the drain with a third, then mark where the thermostat acts."
+}

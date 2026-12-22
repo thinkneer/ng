@@ -40,6 +40,7 @@
 .hb-svg [data-part] { cursor: pointer; outline: none; }
 .hb-svg [data-part].is-new { stroke-opacity: .5; stroke-dasharray: 2.5 2; }
 .hb-svg [data-part].is-new .w { fill-opacity: 0; }
+.hb-svg [data-part].is-later { opacity: .38; }
 .hb-svg [data-part].is-part .w { fill-opacity: .32; }
 .hb-svg [data-part].is-done .w { fill-opacity: .55; }
 .hb-svg [data-part].is-next .hit { stroke: var(--gold); stroke-width: 2; }

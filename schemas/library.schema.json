@@ -14,8 +14,8 @@
       "items": {
         "type": "object", "required": ["id", "lang", "level", "title"], "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^(en|hi)-(pieces|9|10|11|12|beyond)$" },
-          "lang": { "enum": ["en", "hi"] }, "level": { "enum": ["pieces", "9", "10", "11", "12", "beyond"] },
+          "id": { "type": "string", "pattern": "^(en|hi)-(stories|poems|articles|books|pieces|9|10|11|12|beyond)$" },
+          "lang": { "enum": ["en", "hi"] }, "level": { "enum": ["stories", "poems", "articles", "books", "pieces", "9", "10", "11", "12", "beyond"] },
           "title": { "type": "string" }, "note": { "type": "string" }
         }
       }
