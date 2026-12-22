@@ -2,6 +2,7 @@
 // Read and request (CLAUDE.md §6a): the scheduled run's only door to the admin's requests in Supabase.
 //   node scripts/requests.mjs open                     → the open requests, oldest first (JSON); "[]" = nothing to build
 //   node scripts/requests.mjs progress <id> "<line>"   → a request too big for one run: how far this run got (stays open)
+//   node scripts/requests.mjs article-text <id>        → the saved text of a pasted link (rows with "saved": true)
 //   node scripts/requests.mjs article <id> <notes.md>  → save our notes on a pasted link (status/articles.md); marks it done
 //   node scripts/requests.mjs article-fail <id> "<why>" → the article could not be read: nothing written, the reason shown
 //   node scripts/requests.mjs done <id> "<line>"       → after the PR is merged: what was built (≤ 300 characters, with its app route)
@@ -15,10 +16,10 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'data', 'supabase.json'), 'utf8'));
 const keyFile = process.env.NG_RUN_KEY_FILE || '/mnt/project-files/requests/run-key.txt';
-const key = (process.env.NG_RUN_KEY || (existsSync(keyFile) ? readFileSync(keyFile, 'utf8') : '')).trim();
+export const key = (process.env.NG_RUN_KEY || (existsSync(keyFile) ? readFileSync(keyFile, 'utf8') : '')).trim();
 const [cmd, id, line = ''] = process.argv.slice(2);
 
-async function rpc(name, body) {
+export async function rpc(name, body) {
   const r = await fetch(`${cfg.url}/rest/v1/rpc/${name}`, {
     method: 'POST',
     headers: { apikey: cfg.key, Authorization: `Bearer ${cfg.key}`, 'Content-Type': 'application/json' },
@@ -29,13 +30,17 @@ async function rpc(name, body) {
   return text ? JSON.parse(text) : null;
 }
 
-try {
+if (process.argv[1] === fileURLToPath(import.meta.url)) try {
   if (!key) throw new Error(`no run key (set NG_RUN_KEY or put it in ${keyFile})`);
   if (cmd === 'open') {
     const rows = await rpc('requests_for_run', { p_key: key });
     // pasted links (migration 016, status/articles.md); before 016 is run there are simply none
     const links = await rpc('articles_for_run', { p_key: key }).catch((e) => { if (/PGRST202/.test(e.message)) return []; throw e; });
-    console.log(JSON.stringify([...rows, ...links].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
+    console.log(JSON.stringify([...rows, ...links.map(({ page, ...a }) => ({ ...a, saved: !!page }))].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
+  } else if (cmd === 'article-text') {
+    const p = (await rpc('articles_for_run', { p_key: key })).find((a) => a.id === id)?.page;
+    if (!p) throw new Error(`no saved text for ${id}`);
+    console.log([p.title, [p.author, p.site, p.published].filter(Boolean).join(' · '), ...p.blocks.map((b) => (/^h/.test(b.k) ? `## ${b.t}` : b.t))].join('\n\n'));
   } else if (cmd === 'article' || cmd === 'article-fail') {
     if (!/^[0-9a-f-]{36}$/i.test(id || '') || !line.trim()) throw new Error(`usage: article <id> <notes.md> | article-fail <id> "<why>"`);
     let art = { result: line.slice(0, 300) };
@@ -53,7 +58,7 @@ try {
     const ok = await rpc(cmd === 'done' ? 'request_done_by_run' : 'request_progress_by_run', { p_key: key, p_id: id, p_result: line.slice(0, 300) });
     console.log(ok ? `${cmd}: ${id}` : `not open (already done or cancelled): ${id}`);
   } else {
-    console.log('usage: node scripts/requests.mjs open | progress <id> "<line>" | done <id> "<line>" | article <id> <notes.md> | article-fail <id> "<why>"');
+    console.log('usage: node scripts/requests.mjs open | progress <id> "<line>" | done <id> "<line>" | article-text <id> | article <id> <notes.md> | article-fail <id> "<why>"');
     process.exit(1);
   }
 } catch (e) {

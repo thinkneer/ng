@@ -1,4 +1,4 @@
-// Picks the article out of a news page's HTML for the reader (#/articles/<id>/live): headline, writer, date and the text
+// Picks the article out of a news page's HTML for the reader (#/articles/<id>/read): headline, writer, date and the text
 // itself, without menus, ads, comments or scripts. Everything is rebuilt from plain text, so nothing of the page's own
 // code, styling or tracking reaches the app. A paid article is not opened: `paid` sends the reader to the site.
 const JUNK = 'script, style, noscript, template, iframe, form, button, nav, aside, footer, svg, video, audio, figure, select, [hidden], [aria-hidden="true"], #comments, .comments, .comment-list, .comment-content, .related-posts, .newsletter, .advertisement';
@@ -27,6 +27,11 @@ export function extract(html) {
     paid: /^false$/i.test(String(ld.isAccessibleForFree ?? '')) || /^(locked|metered)$/i.test(meta('article:content_tier')),
   };
   doc.querySelectorAll(JUNK).forEach((x) => x.remove());
+  // sites that write paragraphs as bare <div>s: a div holding only words and inline tags counts as a paragraph
+  for (const d of doc.querySelectorAll('div')) {
+    if (words(d.textContent) < 8 || d.querySelector('div, p, ul, ol, table, section, article, h1, h2, h3, h4, h5, blockquote')) continue;
+    const p = doc.createElement('p'); p.append(...d.childNodes); d.replaceWith(p);
+  }
   // the text's home: the element whose own paragraphs hold the most words (its parent gets half, for split layouts)
   const score = new Map();
   const give = (el, n) => { if (el && el !== doc.documentElement) score.set(el, (score.get(el) || 0) + n); };
