@@ -1,9 +1,10 @@
 // Recall session: flashcards from Must-know lines. One chapter's Quick lines (…/<chapter>/recall, or …/recall/quick from its
-// cards, which leads back to them and on to Paper) or everything due (#/recall).
-import { html, raw, icon, esc, emptyState, haptic } from '../ui.js';
+// cards, which leads back to them and on to Paper) or the daily pile (#/recall).
+import { html, raw, icon, esc, emptyState, haptic, ensureCss } from '../ui.js';
 import { data, routeFor, hindiBook } from '../data.js';
 import { store } from '../store.js';
-import { cardsFrom, session, answer, summary, cardState, memoryCards } from '../recall.js';
+import { cardsFrom, session, answer, cardState, memoryCards } from '../recall.js';
+import { pile, count as countPile } from '../pile.js';
 import { chapterSteps } from '../steps.js';
 
 export async function recallChapter({ cls, stream, sub, unit, ch, quick }) {
@@ -34,31 +35,27 @@ export async function recallFormulas({ cls, stream, sub }) {
   return build({ title: `Drill formulas · ${sub.name}`, cards: session(cards, { max: 30 }), back: routeFor(cls.id, stream.id, sub.id, 'formulas'), colour: sub.colour, cls, stream, sub, total: cards.length, emptyTitle: 'No formula cards yet', emptyText: 'Titled :::formula boxes in each chapter’s Must know, and the memory tricks, become drill cards.' });
 }
 
-/** #/recall — everything due today across the student's subjects. */
+/** #/recall (and the older #/cards/today): today's pile, lines and picture cards together, at most 20 a day (app/pile.js). */
 export async function recallDue() {
   const s = store.settings;
-  if (!s.class) return { title: 'Recall', tab: 'home', html: emptyState({ icon: 'bolt', title: 'Choose your class first', action: '<a class="btn" href="#/classes">Choose class</a>' }) };
+  if (!s.class) return { title: 'Today’s pile', tab: 'home', html: emptyState({ icon: 'bolt', title: 'Choose your class first', action: '<a class="btn" href="#/classes">Choose class</a>' }) };
   const subjects = (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id));
-  const sum = summary();
-  const dueKeys = Object.entries(sum.byChapter).filter(([, v]) => v.due > 0).map(([k]) => k);
-  let cards = [];
-  let memory = null;
-  for (const key of dueKeys) {
-    const [subId, chId] = key.split('/');
-    const sub = subjects.find((x) => x.id === subId); if (!sub) continue;
-    const { unit, chapter } = data.chapterOf(sub, chId); if (!chapter) continue;
-    const meta = { subject: sub.id, chapter: chId, chapterTitle: chapter.title, colour: unit.colour };
-    if (chapter.items?.mustknow) cards.push(...cardsFrom(await data.mustknow(sub, chId), meta));
-    if (chapter.mnemonics) cards.push(...memoryCards(memory ||= await data.memory(), meta));
+  const today = await pile(subjects);
+  if (!today.n) {
+    const met = today.begun || Object.keys(store.progress().recall || {}).length > 0;
+    return { title: 'Today’s pile', tab: 'home', back: '#/home', html: html`${emptyState({ icon: 'check', title: met ? 'Done for today' : 'Your pile is empty', text: met ? 'Nothing more to recall today. The next pile is here tomorrow.' : 'Read a chapter and go through its cards. From the next day a few of its lines come here, and each one comes back just before you would forget it.', action: '<a class="btn btn--secondary" href="#/home">Home</a>' })}` };
   }
-  const list = session(cards, { max: 40, onlyDue: true });
-  if (!list.length) {
-    return { title: 'Recall', tab: 'home', back: '#/home', html: html`${emptyState({ icon: 'check', title: sum.seen ? 'Nothing due today' : 'No cards yet', text: sum.seen ? 'Come back tomorrow, or open any chapter\'s Must know tab and tap Recall to go beyond the schedule.' : 'Open a chapter, go to Must know and tap Recall. Every line becomes a card; the ones you miss come back tomorrow, the ones you know come back later.', action: `<a class="btn btn--secondary" href="#/subjects">Open a subject</a>` })}` };
-  }
-  return build({ title: 'Recall · due today', cards: list, back: '#/home', colour: null, cls: s.class, stream: s.stream, total: list.length });
+  return build({ title: 'Today’s pile', cards: today.items, back: '#/home', colour: null, cls: s.class, stream: s.stream, total: today.n, daily: true });
 }
 
-function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle, emptyText, next }) {
+/** A picture card of the pile, drawn the way its deck draws it (cards.js): the picture asks, the back answers. */
+async function pictureCard({ id, sub, ch, unit }) {
+  const [{ chapterCards }, { cardFace }] = await Promise.all([import('../cards.js'), import('./cards.js'), ensureCss()]);
+  const c = (await chapterCards(sub, ch, unit)).find((x) => x.uid === id);
+  return c ? { ...c, face: await cardFace(c) } : null;
+}
+
+function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle, emptyText, next, daily = false }) {
   const unitStyle = colour ? `--unit:#${colour}` : '';
   return {
     title, tab: 'home', fullscreen: true, unitColour: colour,
@@ -79,17 +76,19 @@ function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle
       if (!cards.length) { stage.innerHTML = String(emptyState({ icon: 'bolt', title: emptyTitle || 'No cards in this chapter yet', text: emptyText || 'Must-know lines appear here as flashcards once the chapter has them.', action: `<a class="btn btn--secondary" href="${back}">Back</a>` })); return; }
       const md = async (s) => { const n = await renderMarkdown(s, { unitColour: colour || undefined, eager: true }); n.classList.add('rc__md'); return n; };
       const show = async () => {
-        const c = cards[i]; revealed = false;
+        let c = cards[i]; revealed = false; foot.innerHTML = '';
+        if (c.deck && !c.face) { const k = i; c = await pictureCard(c).catch(() => null); if (k !== i) return; if (!c) { cards.splice(i, 1); if (i < cards.length) show(); else finish(); return; } cards[i] = c; }
         count.textContent = `${i + 1} of ${cards.length}`;
         bar.style.width = ((i) / cards.length * 100).toFixed(1) + '%';
         const st = cardState(c.id);
         stage.innerHTML = `<div class="rc__card" style="--unit:#${c.colour}">
-            <div class="rc__meta"><span class="chip chip--unit">${esc(c.chapterTitle)}</span><span class="t-footnote t-3">${esc(c.section)}${st ? ` · box ${st.box + 1}` : ' · new'}</span></div>
+            <div class="rc__meta"><span class="chip chip--unit">${esc(c.chapterTitle)}</span><span class="t-footnote t-3">${c.deck ? 'Card' : esc(c.section)}${st ? ` · box ${st.box + 1}` : ' · new'}</span></div>
             <div class="rc__prompt" id="rc-prompt"></div>
             <div class="rc__answer" id="rc-answer" hidden></div>
           </div>`;
-        stage.querySelector('#rc-prompt').appendChild(await md(c.prompt));
-        stage.querySelector('#rc-answer').appendChild(await md(c.answer));
+        const ask = stage.querySelector('#rc-prompt'), tell = stage.querySelector('#rc-answer');
+        if (c.deck) { ask.innerHTML = `${c.face.visual}<h2 class="dk__title">${esc(c.title)}</h2>`; tell.innerHTML = c.face.back; }
+        else { ask.appendChild(await md(c.prompt)); tell.appendChild(await md(c.answer)); }
         foot.innerHTML = `<button class="btn btn--block" type="button" data-reveal>Show answer <span class="kbd only-desktop" style="margin-left:.5rem">space</span></button>`;
       };
       const reveal = () => {
@@ -98,7 +97,7 @@ function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle
         foot.innerHTML = `<div class="rc__btns"><button class="btn btn--plain" type="button" data-grade="0">${icon('x')} Again <span class="kbd only-desktop">1</span></button><button class="btn" type="button" data-grade="1">${icon('check')} Got it <span class="kbd only-desktop">2</span></button></div>`;
       };
       const grade = (got) => {
-        const c = cards[i]; answer(c, got); haptic(got ? 'success' : 'medium');
+        const c = cards[i]; if (daily) countPile(!cardState(c.id)); answer(c, got); haptic(got ? 'success' : 'medium');
         if (got) results.got++; else { results.again++; results.againCards.push(c); }
         i++;
         if (i < cards.length) show(); else finish();
@@ -107,16 +106,15 @@ function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle
         bar.style.width = '100%'; count.textContent = 'Done';
         const byCh = {}; for (const c of results.againCards) byCh[c.chapterTitle] = (byCh[c.chapterTitle] || 0) + 1;
         const worst = Object.entries(byCh).sort((a, b) => b[1] - a[1])[0];
-        const sum = summary();
         stage.innerHTML = `<div class="rc__card center">
-            <div class="rc__big tnum">${results.got}<span class="t-2" style="font-size:.5em"> / ${cards.length}</span></div>
+            ${daily ? '<p class="t-title mb-4">Done for today</p>' : ''}<div class="rc__big tnum">${results.got}<span class="t-2" style="font-size:.5em"> / ${cards.length}</span></div>
             <div class="t-headline mt-2">${results.again === 0 ? 'Clean sweep.' : results.again <= 3 ? 'Nearly there.' : 'Those will come back tomorrow.'}</div>
             <p class="t-2 t-subhead mt-2">${results.again} to see again tomorrow · the rest return in 3 days or later.</p>
             ${worst ? `<p class="t-subhead mt-4"><strong>Revise next:</strong> ${esc(worst[0])} (${worst[1]} missed)</p>` : ''}
-            <p class="t-footnote t-3 mt-4">${sum.due ? `${sum.due} more due today across your subjects.` : 'Nothing else due today.'}</p>
+            ${daily ? `<p class="t-subhead mt-4">${results.again ? 'Write the ones you missed on paper, then close the phone.' : 'Write two of them on paper from memory, then close the phone.'}</p>` : ''}
           </div>`;
         foot.innerHTML = next ? `<div class="rc__btns"><a class="btn btn--plain" href="${back}">${next.back}</a><a class="btn" href="${next.href}">${next.label}</a></div>`
-          : `<div class="rc__btns">${sum.due ? `<a class="btn btn--plain" href="#/recall">Do the rest</a>` : ''}<a class="btn" href="${back}">Done</a></div>`;
+          : `<a class="btn btn--block" href="${back}">Done</a>`;
       };
       foot.addEventListener('click', (e) => { if (e.target.closest('[data-reveal]')) reveal(); const g = e.target.closest('[data-grade]'); if (g) grade(g.dataset.grade === '1'); });
       stage.addEventListener('click', (e) => { if (!e.target.closest('a')) reveal(); });
