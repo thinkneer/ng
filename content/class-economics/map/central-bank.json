@@ -1,0 +1,99 @@
+{
+ "id": "central-bank",
+ "in": "economy",
+ "title": "The central bank (RBI)",
+ "line": "One rate, moved a little at a time, that reaches almost every loan in the country.",
+ "layers": [
+  {
+   "id": "one-rate",
+   "title": "How one rate reaches a family",
+   "text": "A family owes ₹20 lakh on a home, to be repaid over 20 years. At 8 % the monthly payment is about ₹16,730. At 9 % it is about ₹18,000. Nothing in the house has changed, but ₹1,270 a month no longer reaches the shops.\n\nMultiply that by lakhs of families and firms, and one small change slows a whole country’s spending."
+  },
+  {
+   "id": "delay",
+   "title": "Steering with a delay",
+   "text": "A change takes many months, up to about two years, to have its full effect on prices. It is like a shower whose hot tap answers late: turn it too far because nothing happened yet, and you are scalded. So the RBI must act on forecasts, and forecasts are sometimes wrong."
+  },
+  {
+   "id": "limits",
+   "title": "What it cannot do",
+   "text": "It can make borrowing dear or cheap. It cannot grow onions, build a port or teach a skill. If prices rise because a crop failed, a higher rate can only stop the rise from spreading to everything else."
+  }
+ ],
+ "parts": [
+  {
+   "id": "repo-rate",
+   "title": "The repo rate",
+   "line": "What the RBI charges banks for very short loans: the first price in the chain.",
+   "word": "central-bank",
+   "read": [
+    "econ-first-principles/ch-00#Who steers: central banks and governments"
+   ]
+  },
+  {
+   "id": "inflation-target",
+   "title": "The inflation target",
+   "line": "4 %, with room from 2 to 6: low enough to forget about.",
+   "word": "inflation",
+   "read": [
+    "econ-first-principles/ch-00#Who steers: central banks and governments"
+   ]
+  },
+  {
+   "id": "banknotes",
+   "title": "Notes and coins",
+   "line": "The RBI issues every note except the ₹1; the government mints the coins.",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "forex-reserves",
+   "title": "Reserves",
+   "line": "Dollars, gold and other money kept for the day the country needs them.",
+   "read": [
+    "econ-first-principles/ch-00#Who steers: central banks and governments"
+   ]
+  },
+  {
+   "id": "last-resort",
+   "title": "Lender of last resort",
+   "line": "Lends to a sound bank in a panic, when nobody else will.",
+   "word": "bank-run",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "bank-supervision",
+   "title": "Watching the banks",
+   "line": "Checks the books before trouble starts, not after.",
+   "word": "regulator",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Who steers: central banks and governments",
+  "econ-first-principles/ch-00#Money, inflation, interest and banks"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "inflation",
+   "why": "is what it is trying to hold steady"
+  },
+  {
+   "to": "bank",
+   "why": "passes the rate on"
+  },
+  {
+   "to": "exchange-rate",
+   "why": "moves when interest rates here and abroad differ"
+  }
+ ],
+ "paper": "Draw the chain from the repo rate to the price of a shirt, one arrow per step. Under each arrow write what could weaken it."
+}

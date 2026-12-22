@@ -1,0 +1,100 @@
+{
+ "id": "whole-economy",
+ "in": "economy",
+ "title": "The lookout: the whole economy",
+ "line": "No one can see an economy. We count, and try to count honestly.",
+ "layers": [
+  {
+   "id": "three-numbers",
+   "title": "Three numbers on every front page",
+   "text": "**Growth** asks if we are making more. **Inflation** asks if money still buys the same. **Unemployment** asks if those who want work can find it.\n\nRead them together. Fast growth with fast-rising prices is an economy running hot. Low inflation with many out of work is one that has gone cold."
+  },
+  {
+   "id": "real",
+   "title": "Take out the price rise",
+   "text": "A country’s output was worth 100 last year and 110 this year. Has it grown 10 %? Not if prices rose 4 %. The true growth is $110/104-1$, about 5.8 %. This is called **real** growth, and it is the figure to look for."
+  },
+  {
+   "id": "blind-spots",
+   "title": "What the numbers do not see",
+   "text": "GDP counts the meal in a restaurant and misses the one cooked at home. It counts the hospital bill after an accident as output. It says how much was made, never who got it or what was used up in making it. A good number, for the question it answers."
+  }
+ ],
+ "parts": [
+  {
+   "id": "gdp",
+   "title": "Output: GDP",
+   "line": "The value of everything finished and sold in a year.",
+   "word": "gross-domestic-product",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  },
+  {
+   "id": "growth",
+   "title": "Growth",
+   "line": "At 7 % a year, output doubles in about ten years; at 2 %, in thirty-five.",
+   "word": "productivity",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  },
+  {
+   "id": "inflation",
+   "title": "Prices: inflation",
+   "line": "Not one price rising, but the whole basket.",
+   "word": "inflation",
+   "read": [
+    "econ-first-principles/ch-00#Money, inflation, interest and banks"
+   ]
+  },
+  {
+   "id": "unemployment",
+   "title": "Jobs: unemployment",
+   "line": "Those who want work, look for it and cannot find it.",
+   "word": "unemployment",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  },
+  {
+   "id": "business-cycle",
+   "title": "Ups and downs",
+   "line": "Growth comes in waves, and nobody has learned to time them.",
+   "word": "business-cycle",
+   "read": [
+    "econ-first-principles/ch-00#The whole economy: output, growth and recessions"
+   ]
+  },
+  {
+   "id": "inequality",
+   "title": "Who gets what",
+   "line": "An average can rise while most people stand still.",
+   "read": [
+    "econ-first-principles/ch-01#What, how and for whom: choices for a whole society"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#The whole economy: output, growth and recessions",
+  "econ-first-principles/ch-00#Money, inflation, interest and banks"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "central-bank",
+   "why": "acts on what is seen from here"
+  },
+  {
+   "to": "unpaid-work",
+   "why": "is what the count leaves out"
+  },
+  {
+   "to": "stock-index",
+   "why": "is often mistaken for this"
+  }
+ ],
+ "paper": "From this week’s news write down growth, inflation and unemployment for India, each with its month and its source. In three lines, say what kind of weather they describe."
+}

@@ -1,0 +1,78 @@
+{
+ "id": "one-share",
+ "in": "shares",
+ "title": "One share",
+ "line": "A slice of a real company, with a real claim on what it earns.",
+ "layers": [
+  {
+   "id": "one-slice",
+   "title": "What one slice is worth on paper",
+   "text": "A company has 1,00,000 shares and each trades at ₹500. The market values the whole company at ₹5 crore. It earned ₹40 lakh this year, which is ₹40 for each share.\n\nSo a buyer pays ₹500 for a claim on ₹40 a year: **12.5 times** its earnings. The figure is called the price–earnings ratio."
+  },
+  {
+   "id": "where-profit-goes",
+   "title": "Where the ₹40 goes",
+   "text": "The company pays ₹10 a share as a dividend, 2 % of the price, and keeps ₹30 for a new machine. If the machine is a good one, next year’s profit is larger. If not, the owners would have been better off with the ₹30."
+  },
+  {
+   "id": "two-reasons",
+   "title": "Two reasons a price can double",
+   "text": "Profit can double: ₹80 at 12.5 times is ₹1,000. Or people can simply grow more hopeful: ₹40 at 25 times is also ₹1,000. The first rests on something made and sold. The second can vanish in a week."
+  }
+ ],
+ "parts": [
+  {
+   "id": "market-value",
+   "title": "The whole company’s value",
+   "line": "Price of one share × number of shares, called market capitalisation."
+  },
+  {
+   "id": "ownership-slice",
+   "title": "A slice of ownership",
+   "line": "You own a part of the whole, not a particular machine or window.",
+   "word": "share"
+  },
+  {
+   "id": "dividend",
+   "title": "The dividend",
+   "line": "The part of the profit handed to owners; the rest stays to grow the firm.",
+   "word": "dividend"
+  },
+  {
+   "id": "share-price",
+   "title": "Its price",
+   "line": "What the last buyer and seller agreed, and nothing more certain than that.",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "voting",
+   "title": "A vote",
+   "line": "One ordinary share, one vote: so large owners decide.",
+   "word": "stakeholder"
+  },
+  {
+   "id": "limited-liability",
+   "title": "Limited loss",
+   "line": "If the company fails, you lose what you paid, not your house."
+  },
+  {
+   "id": "share-risk",
+   "title": "The risk",
+   "line": "Owners are paid last: first in the good years, last in the bad ones.",
+   "word": "risk"
+  }
+ ],
+ "links": [
+  {
+   "to": "revenue-profit",
+   "why": "is where the owner’s claim comes from"
+  },
+  {
+   "to": "bonds",
+   "why": "is the other way to give a company money"
+  }
+ ],
+ "paper": "A company has 2,00,000 shares at ₹300 and earns ₹50 lakh. Find its value, the earnings per share and the price–earnings ratio. Then write one line on what the ratio cannot tell you."
+}

@@ -1,0 +1,105 @@
+{
+ "id": "world",
+ "in": "economy",
+ "title": "World trade",
+ "line": "No country makes everything it uses. It sells what it makes well, and buys the rest.",
+ "layers": [
+  {
+   "id": "pays-for",
+   "title": "Exports pay for imports",
+   "text": "A ship of medicines earns dollars, and the dollars buy oil. If a country buys more than it sells, year after year, others must be willing to lend to it or to buy things in it. That is not always bad. It depends on what the borrowed money builds."
+  },
+  {
+   "id": "exchange",
+   "title": "When the rupee slips",
+   "text": "Say a barrel of oil costs $80. At ₹85 to the dollar that is ₹6,800. At ₹90 it is ₹7,200, about 6 % more, though the oil seller has not changed the price.\n\nThe same slip helps an exporter: $1,000 of shirts now brings home ₹90,000, not ₹85,000. A weak currency is good news and bad news in different houses. (These rates are examples; look up today’s.)"
+  },
+  {
+   "id": "oil",
+   "title": "One import that matters most",
+   "text": "In 2025–26 India brought in about 89 of every 100 barrels of crude oil it used, by the government’s provisional figure. So a quarrel far away can reach the price of vegetables here within weeks."
+  }
+ ],
+ "parts": [
+  {
+   "id": "exchange-rate",
+   "title": "The exchange rate",
+   "line": "The price of one country’s money in another’s.",
+   "word": "exchange-rate"
+  },
+  {
+   "id": "balance-of-payments",
+   "title": "Money in and out",
+   "line": "Every rupee that crosses the border, written down on two sides."
+  },
+  {
+   "id": "exports",
+   "title": "Exports",
+   "line": "What the world buys from us: medicines, software, machines, cloth and rice.",
+   "read": [
+    "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade"
+   ]
+  },
+  {
+   "id": "imports",
+   "title": "Imports",
+   "line": "What we buy from the world, and must earn foreign money to pay for.",
+   "read": [
+    "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade"
+   ]
+  },
+  {
+   "id": "tariffs",
+   "title": "Tariffs",
+   "line": "A tax at the border: it shelters a maker here and charges a buyer here.",
+   "word": "indirect-tax",
+   "read": [
+    "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade"
+   ]
+  },
+  {
+   "id": "oil-imports",
+   "title": "Oil",
+   "line": "The purchase India cannot skip, paid mostly in dollars."
+  },
+  {
+   "id": "foreign-investment",
+   "title": "Foreign money",
+   "line": "A factory built here by a company from there.",
+   "word": "investment"
+  },
+  {
+   "id": "why-trade",
+   "title": "Why trade at all?",
+   "line": "Even the one who is better at everything gains by trading.",
+   "word": "comparative-advantage",
+   "read": [
+    "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade",
+    "econ-first-principles/ch-01#The production possibility frontier"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#One person choosing: scarcity, the margin and trade",
+  "econ-first-principles/ch-01#The production possibility frontier"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00",
+  "econ-first-principles/ch-01"
+ ],
+ "links": [
+  {
+   "to": "market",
+   "why": "puts the foreign goods beside our own"
+  },
+  {
+   "to": "inflation",
+   "why": "can arrive by ship"
+  },
+  {
+   "to": "forex-reserves",
+   "why": "is the cushion when less foreign money comes in"
+  }
+ ],
+ "paper": "Pick five things in your room. Write where each was made, and for one of them what India might have sold to pay for it."
+}

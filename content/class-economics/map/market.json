@@ -1,0 +1,100 @@
+{
+ "id": "market",
+ "in": "economy",
+ "title": "Markets",
+ "line": "Many people who never meet agree on a number.",
+ "layers": [
+  {
+   "id": "nobody-in-charge",
+   "title": "Nobody is in charge",
+   "text": "No office decides how many onions a city needs. Each trader watches one number. When onions run short the price climbs, buyers take fewer, and lorries turn towards the city that pays more."
+  },
+  {
+   "id": "rivals",
+   "title": "What a second stall does",
+   "text": "Alone, a seller can ask ₹60 for what cost ₹30. A second stall opens and asks ₹50, and the first answers with ₹45. The price slides towards the cost of making and carrying the thing, including a fair living for the seller. This is what competition does for a buyer who never says a word."
+  },
+  {
+   "id": "when-it-fails",
+   "title": "Three times the market gets it wrong",
+   "text": "**One seller:** no rival pulls the price down. **Side effects:** the river pays for the dye, not the shirt’s buyer. **Hidden facts:** the seller knows the scooter is faulty and you do not.\n\nIn each case the price is still a number, but it no longer tells the whole truth. That is where rules, taxes and honest labels come in."
+  }
+ ],
+ "parts": [
+  {
+   "id": "price",
+   "title": "The price",
+   "line": "Found by nobody, felt by everybody: the point where buying and selling plans agree.",
+   "word": "market-equilibrium",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "demand",
+   "title": "Buyers: demand",
+   "line": "The dearer it gets, the less people buy.",
+   "word": "demand",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "supply",
+   "title": "Sellers: supply",
+   "line": "The dearer it sells, the more it pays to make.",
+   "word": "supply",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "competition",
+   "title": "Rivals: competition",
+   "line": "The next stall is what keeps this one honest.",
+   "word": "competition",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "monopoly",
+   "title": "One seller: monopoly",
+   "line": "With no rival, selling less at a higher price can pay better.",
+   "word": "monopoly",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "side-effects",
+   "title": "Side effects",
+   "line": "Smoke lands on people who were never part of the deal.",
+   "word": "externality",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+ ],
+ "problems": [
+  "econ-first-principles/ch-00"
+ ],
+ "links": [
+  {
+   "to": "homes",
+   "why": "walks in as the buyer"
+  },
+  {
+   "to": "firms",
+   "why": "stands behind the counter"
+  },
+  {
+   "to": "government",
+   "why": "sets the rules and taxes"
+  }
+ ],
+ "paper": "Find one price near you that changed this month. Write whether buyers, sellers or a rule moved it, and what you saw that proves it."
+}

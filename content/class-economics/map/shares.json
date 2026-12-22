@@ -1,0 +1,92 @@
+{
+ "id": "shares",
+ "in": "economy",
+ "title": "The share market",
+ "line": "A company is cut into equal slices, and anyone may buy a slice or sell it to someone else.",
+ "layers": [
+  {
+   "id": "why-sell",
+   "title": "Why would an owner sell slices?",
+   "text": "A loan must be repaid even in a bad year. Money raised by selling shares never has to be repaid. The price is that the owner now shares every future profit, and every decision, with strangers.\n\nThe Dutch East India Company sold shares to the public in 1602, to pay for voyages no single merchant would risk. Trading in them followed in Amsterdam."
+  },
+  {
+   "id": "what-moves",
+   "title": "What moves a share price?",
+   "text": "A share is worth the profits people **expect** from it, not those already earned. So a price can fall on the day a company reports good profits, if people had hoped for better.\n\nTwo things shift nearly all shares together: news about the whole economy, and interest rates. When a safe deposit pays more, a risky profit years away is worth less today."
+  },
+  {
+   "id": "not-the-economy",
+   "title": "The share market is not the economy",
+   "text": "The index counts a few dozen large companies. The tea stall, the tailor and the farm, where most of India works, are not in it. In 2008 the Sensex fell from nearly 21,000 in January to about 8,500 in late October, around 60 %. India’s output did not fall by anything like that.\n\nThis page explains how the market works. It never tells you what to buy."
+  }
+ ],
+ "parts": [
+  {
+   "id": "stock-index",
+   "title": "The index",
+   "line": "The Sensex follows 30 large companies and the Nifty 50: a thermometer, not the whole body.",
+   "word": "stock-index"
+  },
+  {
+   "id": "market-regulator",
+   "title": "The regulator: SEBI",
+   "line": "Makes companies tell the truth, and punishes those who trade on secrets.",
+   "word": "regulator"
+  },
+  {
+   "id": "ipo",
+   "title": "New shares: the first sale",
+   "line": "The one time the money goes to the company itself.",
+   "word": "investment"
+  },
+  {
+   "id": "trading",
+   "title": "Trading",
+   "line": "After the first sale, shares only pass from one owner to another.",
+   "read": [
+    "econ-first-principles/ch-00#Markets: prices, demand and supply, and where they fail"
+   ]
+  },
+  {
+   "id": "one-share",
+   "title": "One share",
+   "line": "The smallest slice of a company: a claim on its profit, and one vote.",
+   "word": "share"
+  },
+  {
+   "id": "funds",
+   "title": "Funds",
+   "line": "Many small savers buy a mixed basket together, so one failure hurts less.",
+   "word": "mutual-fund"
+  },
+  {
+   "id": "bonds",
+   "title": "Bonds",
+   "line": "Not a slice but a loan: fixed interest, paid before owners get anything.",
+   "word": "bond"
+  },
+  {
+   "id": "booms-crashes",
+   "title": "Booms and crashes",
+   "line": "Prices feed on hope on the way up, and on fear on the way down."
+  }
+ ],
+ "read": [
+  "econ-first-principles/ch-00#Money, inflation, interest and banks"
+ ],
+ "links": [
+  {
+   "to": "firms",
+   "why": "are what the slices are slices of"
+  },
+  {
+   "to": "central-bank",
+   "why": "moves nearly all share prices when it moves its rate"
+  },
+  {
+   "to": "business-cycle",
+   "why": "is what the market keeps trying to guess"
+  }
+ ],
+ "paper": "Follow one company in the news for two weeks. Each day write its price and the reason given. At the end, mark which reasons were about the company and which about the whole economy."
+}
