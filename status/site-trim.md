@@ -2,7 +2,7 @@
 
 _Admin decisions, 22 Dec 2026 (Niyaz): "Make a plan and scheduler (stop everything else by then). From Wednesday 11pm implement it, run every hour until done." · "We will use hide and show tactic, doesn't remove anything. Hide things for all users, open when new chapter is clicked, and mark it done once user has done all exercises." · "Adding data and notes is admin part. Reading and reaching next milestone must be easy for readers." · "Yes good to go with both" (hide but never lock school chapters; Done = the core exercises, not every question). This work was marked "after student testing"; he brought it forward, so it is exempt from the scope freeze._
 
-Starts **Wed 23 Dec 2026, 11 PM Dubai**, one block per hourly run, in this order. No other scheduled run works until the last block is ticked.
+Starts **now, Tue 22 Dec 2026, 11 AM Dubai, a run every 30 minutes** (Niyaz, 22 Dec: "start scheduler now, every 30 mins runs, next run doesn't run if previous is working"; this replaces the Wednesday 11 PM hourly start). One block per run, in this order. No other scheduled run works until the last block is ticked.
 
 ## What a reader sees when it is finished
 1. **Chapter list:** the chapter's name and one mark: new, in progress, done. Done chapters fold into one line that opens on a tap.
@@ -36,14 +36,14 @@ Tick a block in the PR that finishes it and add one line to the log.
 - [ ] **10. Final check.** Walk one chapter from new to Done as a Class 9, 10, 11 and 12 student, in a Hindi book, an AI chapter, a Library book and as admin; full smoke test; Lighthouse; new screenshots in `docs/screenshots/`. Fix what is found. Then finish (below).
 
 ## How a run works
-1. Before Wed 23 Dec 2026 19:00 UTC: do nothing and end.
-2. If another *ng: site trim* thread is still working, end: that run has the block. Otherwise wait your turn by `status/run-order.md`.
+1. If another *ng: site trim* thread is still working, change nothing and end: that run has the block, and the next slot tries again.
+2. No 20-minute gap between trim runs, and nothing else to wait for: every other scheduled run is on hold.
 3. Read `CLAUDE.md` (§4c, §6, §9) and this file on the latest `main`. Check open PRs: an unfinished trim PR from an earlier run is finished first.
 4. Do the first unticked block, and only that one. If it is too big for one run, split it here into a and b, ship a.
 5. Test: `node scripts/build-index.mjs` (no warnings), `node tests/steps.mjs`, `node tests/smoke.mjs`, and phone pictures (390 px, light and dark) of each changed screen, looked at. Bump `CACHE_VERSION` in `sw.js`. Never skip or weaken a test.
 6. PR `site: trim <n>, <what>`, checks green, merge it, confirm the Pages deploy succeeded.
 7. **A doubt:** choose the option closest to the decisions above, build it, and ask Niyaz on one decision card. Stop and wait only for something that cannot be undone, changes who can see something, or needs SQL. If a block cannot be finished, write why in the log; if the same block fails twice, ask Niyaz.
-8. After block 10: switch off this hourly task, switch the requests run back on, tell Niyaz it is done and what to test. The tasks paused for DCS stay off until he says "resume".
+8. After block 10: switch off the site trim task, switch the requests run back on, tell Niyaz it is done and what to test. The tasks paused for DCS stay off until he says "resume".
 
 ## Log
 - 22 Dec: simpler Home, School and Library doors, streaks and points off the screen (PR 170). Plan written (PR 171). Niyaz chose to keep teaching videos in Read, then replaced the two shelves with three doors: School, Library, Career.

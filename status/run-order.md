@@ -2,7 +2,7 @@
 
 _Admin decision, 18 Dec 2026 (Niyaz): "ensure no two runs overlap … delay next run until current run is completed and 20 mins are done, even if it means delaying the 10th deadline". Lean plan of 17 Dec: NCERT (student content) hourly; the admin-only books one chapter a day each._
 
-**Hold (Niyaz, 22 Dec 2026):** from now until every block of `status/site-trim.md` is ticked, only the hourly *ng: site trim* run works (from Wed 23 Dec, 11 PM Dubai). The requests run stays off until then.
+**Hold (Niyaz, 22 Dec 2026):** from now until every block of `status/site-trim.md` is ticked, only the *ng: site trim* run works (every 30 minutes from 22 Dec; a run ends at once if the one before it is still working, and the 20-minute gap does not apply to it). The requests run stays off until then.
 
 ## The rule (step 0 of every scheduled task's prompt)
 Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writes and pushes to shared branches), so they take turns through the project's thread list:
