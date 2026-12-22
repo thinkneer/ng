@@ -49,8 +49,8 @@ async function renderSidebar(active, route) {
     ${link('#/dictionary', 'Dictionary', 'note', 'dictionary')}
     ${store.get('session', null)?.role === 'admin' ? link('#/write', 'Writing', 'note', 'write') : ''}
     <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
-    ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name.length > 26 && sub.short ? sub.short : sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
-    ${s.class ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
+    ${s.class === 'ai' ? link('#/ai', 'The AI road', 'route', 'road') : subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name.length > 26 && sub.short ? sub.short : sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
+    ${s.class && s.class !== 'ai' ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
     <div class="sidebar__spacer"></div>
     <a class="side-link" href="#/more" data-share="app" role="button">${icon('share')}<span>Share ng with friends</span></a>
     ${link('#/more', 'Settings & account', 'settings', 'more')}
@@ -174,7 +174,7 @@ async function openSearch() {
   const [lib, dict, glossary, hb] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null),
     classVisible('hvac') ? fetch('data/glossary/hvac-index.json').then((r) => r.json()).catch(() => null) : null,
     classVisible('hvac') ? fetch('data/hvac-building.json').then((r) => r.json()).catch(() => null) : null]);
-  const items = [];
+  const items = [{ own: s.class === 'ai', kind: 'road', href: '#/ai', icon: 'route', colour: '4C5FA8', title: 'The AI road', sub: 'Career · AI, milestone after milestone', hay: 'the ai road artificial intelligence milestone' }];
   for (const c of idx.classes) for (const st of c.streams) {
     if (!classAllowed(c.id, st.id) || !classVisible(c.id)) continue;
     const own = c.id === s.class && (streamless(c.id) || st.id === s.stream);

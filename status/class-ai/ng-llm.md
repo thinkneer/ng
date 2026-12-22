@@ -2,6 +2,8 @@
 
 _A second book in class `ai` (admin request, 19 Dec 2026, thread "Realign AI book to the IIT Delhi course"): id `ng-llm`, route `#/ai/ng-llm`, folder `content/class-ai/general/ng-llm/`. Visible to every member like the rest of class `ai`, so never name the admin, his job or employer; the reader's own files and outputs never enter the repo._
 
+_Since 22 Dec 2026 the AI page is the **AI road** (`status/class-ai/road.md`): this book is hidden from it, not removed, and new work goes into milestones._
+
 ## The admin's brief (his words win)
 - "The most important thing I want to learn and train an LLM on is to take a PDF … and create HTML with animations, explanations, questions, exercises … from 10th, 12th, degree, masters: 4 levels." The goal is **ng-LLM**, a worker "which can live along with the site and keep doing daily work like I go to office".
 - "Take it slow." "Setup and very first step, even if it's writing one line of code and testing it."

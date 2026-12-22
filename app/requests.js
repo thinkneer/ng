@@ -239,6 +239,29 @@ export async function libraryEnd(root, { key, title }) {
   await draw();
 }
 
+/* ---------- the AI road: the milestone after the last one (app/views/road.js) ---------- */
+
+/** Shown only once the last milestone is passed. A request is a chapter request with subject "road" and chapter "mile-<n>". */
+export async function nextMile(host, next, asked) {
+  if (!canRequest()) return;
+  const draw = async () => {
+    let st; try { st = await list(); } catch { return; }
+    const a = openFor(st.rows, (r) => r.kind === 'chapter' && r.class === 'ai' && r.subject === 'road' && r.chapter === next.id);
+    host.innerHTML = `<section class="req card" aria-label="Ask for the next milestone"><p class="req__k">${icon('lock', { size: 14 })} Only you see this · read and request</p>
+      ${a ? `<p class="t-headline" role="heading" aria-level="2">The next milestone is asked for</p><p class="t-footnote t-2 mt-1">Requested ${fmt(a.created_at)}${a.note ? ` · “${esc(a.note)}”` : ''}. ${RUN} It appears on the road when it is ready.</p><div class="row mt-3"><button class="btn btn--plain btn--sm" type="button" data-req="cancel" data-id="${esc(a.id)}">Cancel request</button></div>`
+        : `<p class="t-headline" role="heading" aria-level="2">Ready for the next milestone?</p><p class="t-footnote t-2 mt-1">It is built when you ask for it.</p>
+          <label class="req__label t-footnote" for="req-mile">Note for the writer (optional)</label><input id="req-mile" class="req__note" type="text" maxlength="300" placeholder="e.g. slower, more pictures" autocomplete="off">
+          <div class="row mt-3"><button class="btn btn--unit btn--sm" type="button" data-req="ask">Ask for the next milestone</button></div>`}
+      ${missingNote(st)}</section>`;
+    wire(host.firstElementChild, {
+      ask: async () => { await request({ cls: 'ai', stream: 'general', sub: 'road', ch: next.id, title: `The AI road · Milestone ${next.number}`, note: host.querySelector('#req-mile')?.value }); asked(); toast('Requested. The next run builds it.'); },
+      cancel: async (b) => { await setStatus(b.dataset.id, 'discarded'); toast('Request cancelled'); },
+    });
+  };
+  live(host, draw);
+  await draw();
+}
+
 /* ---------- subject page: chapters still to come ---------- */
 
 /** Replace the quiet "Coming" lines with rows the admin can request from. Every `.coming-line[data-ids]` names its chapters. */

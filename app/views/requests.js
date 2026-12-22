@@ -47,6 +47,7 @@ function where(r, idx) {
   if (r.ref.startsWith('library/')) return { label: 'Library', href: `#/library/book/${r.ref.slice(8).split('#')[0]}` };
   const cls = idx.classes.find((c) => c.id === r.class);
   if (!cls) return { label: '', href: '' };
+  if (r.subject === 'road') return { label: 'The AI road', href: '#/ai' };
   const st = cls.streams.find((s) => s.id === r.stream) || cls.streams.find((s) => s.subjects.some((x) => x.id === r.subject));
   const sub = st?.subjects.find((x) => x.id === r.subject);
   if (!sub) return { label: className(cls.id), href: '' };

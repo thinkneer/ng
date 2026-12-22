@@ -847,3 +847,24 @@ textarea.req__note { resize: vertical; min-height: 4.5rem; }
 /* Read in order (app/locks.js): chapters that open in their turn */
 .list__item.is-locked .list__title, .list__item.is-locked .list__sub { color: var(--text-3); }
 .list__item.is-locked .list__leading { opacity: .55; }
+
+/* The AI road (app/views/road.js): the drawing, its kilometre stones, the gate's check boxes */
+.road { max-width: 30rem; margin-inline: auto; color: color-mix(in srgb, #5268C4 62%, var(--text)); border-radius: var(--r-xl); overflow: hidden; background: var(--surface); box-shadow: var(--shadow-1); padding-top: var(--s-4); }
+.road__tile { position: relative; }
+.road__tile > svg { display: block; width: 100%; height: auto; }
+.road__stone { position: absolute; left: 73%; top: 41%; width: 17%; display: grid; justify-items: center; color: inherit; text-decoration: none; }
+.road__stone svg { width: 100%; height: auto; }
+.road__face { fill: var(--surface); }
+.road__cap { fill: #E0B400; }
+.road__stone text { stroke: none; text-anchor: middle; font-weight: 700; }
+.road__ai { fill: #2A2300; font-size: 13px; }
+.road__n { fill: currentColor; font-size: 25px; }
+.road__tag { position: absolute; top: 100%; display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; padding: 2px var(--s-2); border-radius: var(--r-pill); font-size: var(--fs-caption); font-weight: 600; background: var(--unit); color: #fff; }
+.road__stone .road__tag svg { width: 14px; }
+.road__tag--done { background: var(--success); color: var(--surface); }
+.road-can { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.road-can li { display: flex; gap: var(--s-2); }
+.road-can svg { flex: 0 0 auto; margin-top: 3px; color: var(--success); }
+.prose ul.road-gate { list-style: none; padding: 0; margin-inline: 0; }
+.road-gate__line { font-size: var(--fs-body); font-weight: 400; color: var(--text); display: flex; gap: var(--s-3); padding: var(--s-3) 0; min-height: var(--tap); cursor: pointer; border-bottom: 1px solid var(--separator); }
+.road-gate__line input { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--success); }

@@ -68,7 +68,11 @@ async function nextTask(s, mine, cur) {
   // 3. today's sessions were all kept and nothing is due: a quiet finish (time that passed without work is not "done")
   if (over) return { done: true, title: 'Done for today', sub: 'You kept today’s sessions and nothing is due. Close the phone.', href: '#/timetable' };
 
-  // 4. the chapter being worked on, at its next step; once it is done, the next one in the book that is not
+  // 4. AI is walked milestone by milestone (app/road.js), unless a chapter is half read
+  const roadTask = s.class === 'ai' ? await import('../road.js').then(async (R) => R.roadTask(await R.loadRoad())).catch(() => null) : null;
+  if (roadTask && !(cur && state(cur.sub, cur.ch).next === 'read')) return roadTask;
+
+  // 5. the chapter being worked on, at its next step; once it is done, the next one in the book that is not
   if (cur) {
     const { cls, stream, sub, ch } = cur, go = (c, tab) => routeFor(cls.id, stream.id, sub.id, c.id, tab);
     if (state(sub, ch).next) return stepTask(cur, '', true);
@@ -79,7 +83,7 @@ async function nextTask(s, mine, cur) {
     if (nx) return stepTask({ cls, stream, sub, ch: nx }, 'Next chapter');
   }
 
-  // 5. first visit, or a finished book: the first chapter not done yet
+  // 6. first visit, or a finished book: the first chapter not done yet
   for (const sub of mine) {
     const ch = data.bookOrder(sub).find((c) => state(sub, c).next && !locked(s.class, sub, c));
     if (ch) return { ...stepTask({ cls: { id: s.class }, stream: { id: s.stream }, sub, ch }, 'Start here'), reading: false };

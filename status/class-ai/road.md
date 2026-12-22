@@ -1,0 +1,30 @@
+# The AI road: rules, recipe and progress
+
+_Admin decisions, 22 Dec 2026 (Niyaz): "Having chapters for AI is quite silly. It must be a big road map and chapters and exercises and videos, like walking on a very long highway, milestone after milestone." · "Second mile not visible until first mile is done and next is requested." · "Start with set-up and all, no second milestone added now."_
+
+Route `#/ai` (Career → AI), for every member. App: `app/road.js` (state, tested by `tests/road.mjs`), `app/views/road.js`. Drawing: `scripts/art/ai-road.py`.
+
+## Rules
+- **One milestone at a time, only on request.** `road.json` lists what is built and nothing else. Never name, count or hint at a coming milestone on any page, in a milestone's text or in search.
+- A reader sees milestone n+1 only after passing n **and** tapping *Ask for the next milestone*. If it is not built, the admin's tap makes a request (class `ai`, subject `road`, chapter `mile-<n>`) for the requests run; members read that the road stops here for now.
+- No percentages, streaks or points. A passed milestone says only what the reader can now do (`can`, starting with "I").
+- The books `pursuit-ai` and `ng-llm` are hidden from the AI page, never removed. Reuse what they already teach.
+- Visible to every member: nothing about the admin, his job or his files (CLAUDE.md §1h).
+
+## Recipe for a milestone
+1. **One idea**, small enough for one or two sittings, resting only on the milestones before it. Backbone: 1D (lines of numbers) → 2D (tables, a tiny GPT) → 3D (stacks, training) → agents and research.
+2. `mile-<n>/mile.md` with exactly these headings (`###` inside them):
+   - `## Watch`: one `ng-video`, clipped to about 3–8 minutes, plus one thing to write down while watching. Check title and channel with YouTube's oEmbed (WebFetch reaches it when the shell cannot).
+   - `## Read`: one or two pages, the why before the what, one own SVG figure, ends with **In one breath:**.
+   - `## On paper`: the idea worked by hand (trace, compute, predict what the code will do), with checks to tap.
+   - `## Build`: Windows first, small parts, each with **It works when**. Code lines at most 33 characters so a 360 px phone shows them whole. Run every program before commit. Fold-outs for *When it goes wrong* and *On a Mac instead?*. Recheck install steps on the official sites.
+   - `## Gate`: at least 3 lines `- [ ] …`, each something the reader did without the page; the last one is explained by hand on paper. All ticked = passed.
+3. Every 5 or 6 milestones a bigger stop: something real is built.
+4. `scene` = the drawn stretch (`art/<scene>.svg`, 360×300, joins the next at the same road width and slope). The village covers the first stretch; a new scene comes with a new stretch.
+5. `node scripts/build-index.mjs`, `node tests/road.mjs`, phone pictures of the five steps in light and dark, `CACHE_VERSION` only when app files change.
+
+## Done
+- **22 Dec 2026 · Milestone 1 · Set up your workshop**: Python, VS Code, git; first line, first test (`count`), first commit. Drawn from Lecture 1 of `ng-llm`, with today's Python install manager (python.org made it the main Windows download; Lecture 1 still describes the older installer). The tokenizer of Lecture 1 is not in it.
+
+## Next
+Nothing until Niyaz has passed the last milestone and asks. When he does: the first idea after set-up in the backbone is text as a line of numbers (the tokenizer already written in `ng-llm` Lecture 1). Keep this note here; never show it in the app.
