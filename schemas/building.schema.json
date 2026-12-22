@@ -19,7 +19,8 @@
     "layers": { "type": "array", "items": { "type": "object", "required": ["id", "title", "text"], "additionalProperties": false, "properties": { "id": { "$ref": "#/definitions/id" }, "title": { "type": "string", "maxLength": 80 }, "text": { "type": "string", "maxLength": 1600 } } } },
     "parts": { "type": "array", "minItems": 3, "items": { "type": "object", "required": ["id", "title", "line"], "additionalProperties": false, "properties": {
       "id": { "$ref": "#/definitions/id" }, "title": { "type": "string", "maxLength": 60 }, "line": { "type": "string", "maxLength": 170 },
-      "at": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }, "read": { "$ref": "#/definitions/refs" } } } },
+      "at": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }, "read": { "$ref": "#/definitions/refs" },
+      "focus": { "type": "boolean", "description": "Being studied now: listed first." }, "later": { "type": "boolean", "description": "Set aside for later: drawn faint, listed last, never the next step." } } } },
     "read": { "$ref": "#/definitions/refs" },
     "site": { "$ref": "#/definitions/refs" },
     "problems": { "$ref": "#/definitions/refs" },

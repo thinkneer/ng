@@ -24,6 +24,8 @@ A **drawn** part has its own JSON. A **named** part is only a line in its parent
 - `paper`: one task on paper.
 - `figure`: `{ "at": "ahu-book/ch-09", "id": "ch09-coil" }`.
 
+- On a part: `"focus": true` = being studied now (listed first, under *Focus now*); `"later": true` = set aside (faint in the drawing, listed last, never the gold next step). Both are data only.
+
 Ids are unique across the whole building and **never renamed** (they key requests and paper ticks).
 
 ## Answering a request (`ref` = `building/<id>`)
@@ -34,13 +36,18 @@ Ids are unique across the whole building and **never renamed** (they key request
 5. `node scripts/build-index.mjs`; open `#/hvac/building/<id>` at 390 px in light and dark and look: labels clear of lines, pins clear of labels, nothing wider than the screen. Then `node tests/smoke.mjs http://localhost:4173/ng/ hvac`.
 6. Tick it in the list below. One part per request; do not draw its children too.
 
+## Focus (admin decision, 22 Dec 2026)
+"Focus on air cooled chillers, AHUs, FCUs and controls and rest all. Water cooled we will learn later."
+- **First:** `roof` (air-cooled chillers), `ahu`, `fcu`, `bms`. The gold walk goes through them in that order, then the rest of the building.
+- **Later:** water-cooled plant: cooling towers, water-cooled chillers, district cooling and its exchanger, absorption machines. Nothing is deleted. Any such part added before he asks for it gets `"later": true`; leave water-cooled examples out of new layers.
+
 ## Look
 Thin ink lines, one colour family per kind of thing, gold only for *where to go next*. A part starts as pencil and fills with colour once ticked on paper. No percentages, streaks or badges.
 
-## Drawn so far (22 Dec 2026: 22 parts, about 138 named)
-- **The building:** roof, AHU room, ducts and rooms, BMS room, site office, plant room, archive.
+## Drawn so far (22 Dec 2026: 23 parts, about 145 named)
+- **The building:** air-cooled chillers on the roof, AHU room, fan coil units, BMS room, ducts and rooms, site office, plant room, archive.
 - **AHU:** air intake, dampers, filters, heat recovery, cooling coil, drain pan, fans, silencers, fire dampers, casing frame, insulation, panel skins, controls.
 - **Cooling coil → fins** (the sample of a deeper level).
 
 ## Next
-Only what Niyaz requests. Natural candidates: the chiller on the roof (from `chiller-book`), the fan impeller, the chilled-water valve.
+Only what Niyaz requests. Natural candidates: the chiller on the roof (from `chiller-book`), the fan coil's drain tray, the control valve.

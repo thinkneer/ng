@@ -854,7 +854,7 @@ let building = null;
         if (parts[p.id] && !nodes.has(p.id)) err(path, `part ${p.id} is also in ${parts[p.id].in}: a shared part needs its own file, else give it another id`);
         const own = nodes.get(p.id)?.d;
         if (own && own.in !== d.id) continue; // shared: described where it lives
-        parts[p.id] = { t: own?.title || p.title, l: own?.line || p.line, in: d.id, ...(own ? { own: 1 } : {}), ...(p.read ? { r: p.read.map((r) => use(path, r)).filter(Boolean) } : {}) };
+        parts[p.id] = { t: own?.title || p.title, l: own?.line || p.line, in: d.id, ...(own ? { own: 1 } : {}), ...(p.later ? { later: 1 } : {}), ...(p.read ? { r: p.read.map((r) => use(path, r)).filter(Boolean) } : {}) };
       }
       for (const r of [...(d.read || []), ...(d.site || []), ...(d.problems || [])]) use(path, r);
     }
@@ -866,7 +866,7 @@ let building = null;
       else (parts[l.to].by ||= []).push(d.id);
     }
     const order = []; // the walk: each drawn part, then the drawn parts inside it
-    const walk = (id) => { if (order.includes(id)) return; order.push(id); for (const p of nodes.get(id).d.parts) if (nodes.get(p.id)?.d.in === id) walk(p.id); };
+    const walk = (id) => { if (order.includes(id)) return; order.push(id); for (const p of nodes.get(id).d.parts) if (!p.later && nodes.get(p.id)?.d.in === id) walk(p.id); };
     if (root) walk('building');
     building = { order: order.slice(1), parts, sections };
   }

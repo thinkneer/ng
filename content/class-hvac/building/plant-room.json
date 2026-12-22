@@ -53,8 +53,11 @@
    "line": "Passes the cold from the district network to the building without mixing the water.",
    "read": [
     "hvac-mastery/ch-39#The energy transfer station",
-    "ashrae-companion/ch-04#Heat exchangers: effectiveness and the cost of approach"
-   ]
+    "ashrae-companion/ch-04#Heat exchangers: effectiveness and the cost of approach",
+    "hvac-mastery/ch-39#Why one big plant: diversity and scale",
+    "hvac-mastery/ch-39#Commissioning an ETS and the faults you will meet"
+   ],
+   "later": true
   },
   {
    "id": "thermal-storage",
@@ -73,20 +76,16 @@
     "rac-iitkgp/ch-15",
     "rac-iitkgp/ch-16",
     "ashrae-companion/ch-02#Heat-driven cycles: absorption"
-   ]
+   ],
+   "later": true
   }
  ],
  "read": [
   "hvac-mastery/ch-38#The plant on one page: flow, ΔT and where the kilowatts go",
-  "hvac-mastery/ch-38#Optimising a running plant",
-  "hvac-mastery/ch-39#Why one big plant: diversity and scale"
- ],
- "site": [
-  "hvac-mastery/ch-39#Commissioning an ETS and the faults you will meet"
+  "hvac-mastery/ch-38#Optimising a running plant"
  ],
  "problems": [
   "hvac-mastery/ch-38",
-  "hvac-mastery/ch-39",
   "ashrae-companion/ch-03"
  ],
  "links": [
@@ -97,6 +96,10 @@
   {
    "to": "cooling-coil",
    "why": "where the water picks up the heat of the air"
+  },
+  {
+   "to": "fcu",
+   "why": "the other place the cold water goes: one small coil a room"
   },
   {
    "to": "plant-optimisation",
