@@ -119,6 +119,8 @@ function shelfWorks(lib, s) {
   const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : w.shelves.some((x) => x.endsWith('-pieces')) ? 1 : 2) : 3);
   return lib.works.filter((w) => onShelf(w, s)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
 }
+// the admin's own pasted links (#/articles) are reached from the Articles shelves; nobody else sees the line
+const myArticles = (s) => (s.level === 'articles' && store.get('session', null)?.role === 'admin' ? `<p class="mt-3"><a class="btn btn--secondary btn--sm" href="#/articles">${s.lang === 'hi' ? 'मेरे लेख' : 'My articles'}</a> <span class="t-footnote t-2">${s.lang === 'hi' ? 'सिर्फ़ आपको दिखता है' : 'Only you see this'}</span></p>` : '');
 const bookLink = (w, lib) => `<a class="lb-book${linked(w) || rights(w, lib).free ? '' : ' lb-book--c'} pressable" href="#/library/book/${w.id}">${bookCover(w, lib)}</a>`;
 const shelfTitle = (s) => (s.lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : s.lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title);
 
@@ -132,7 +134,8 @@ function shelfPage(lib, id) {
     html: html`${largeTitle(shelfTitle(s), { eyebrow: `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${works.length}` })}
       ${s.note ? raw(`<p class="t-2 mb-4">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`) : ''}
       <div class="lb-grid">${raw(works.map((w) => bookLink(w, lib)).join(''))}</div>
-      ${s.level === 'articles' ? raw(works.map((w) => contentsList(w, { head: false })).join('')) : ''}`,
+      ${s.level === 'articles' ? raw(works.map((w) => contentsList(w, { head: false })).join('')) : ''}
+      ${raw(myArticles(s))}`,
   };
 }
 
@@ -150,6 +153,7 @@ function shelves(lib, forced) {
       ${s.note ? `<span class="t-footnote t-2 lb-shelf__note">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</span>` : ''}</a>
       <div class="lb-row">${works.map((w) => bookLink(w, lib)).join('')}</div><div class="lb-plank" aria-hidden="true"></div>
       ${s.level === 'articles' ? works.map((w) => contentsList(w, { head: false })).join('') : ''}
+      ${myArticles(s)}
     </section>`;
   }).join('');
   const writers = lib.authors.filter((a) => a.lang === lang);

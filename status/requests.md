@@ -20,6 +20,7 @@ Rule: CLAUDE.md §6a.
 - `upgrade` with `ref` = `building/<part>`: a part of the HVAC building (`#/hvac`). Draw that part, or add the layer the note names, as `status/class-hvac/building.md` → *Answering a request* says; data only, no app code. Done route: `#/hvac/building/<part>`.
 - `upgrade` with `ref` = `economy/<part>`: a place or part of the economy map (`#/economics`, every member sees it). Same job, by `status/class-economics/map.md` → *Answering a request*.
 - `book`: `ref` empty = set up that subject (it exists in classes.json as coming soon) with roadmap/plan and chapter 1. `ref` = `<book key>#<suggestion id>` = a suggested book: add it the way its kind belongs (a Library work with intro + Kindle link per §4g, a piece in full per collector's pieces if free and short, or a new book after Class 12 with its own status file); if unsure where it belongs, build the smallest sensible start and say so in the done line.
+- `article`: a link the admin pasted in *My articles* (`#/articles`). Write our notes straight to Supabase as `status/articles.md` says: no branch, no PR, nothing about it in the repo.
 - `suggest`: add 3–6 real titles (checked: author, year) for `ref` (the book key) to `data/suggestions.json`.
 
 ## The run, step by step (the scheduled task's prompt says the same)
