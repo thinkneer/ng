@@ -156,6 +156,8 @@ const libraryChecks = [];
             if (!existsSync(out) || readFileSync(out, 'utf8') !== svg) writeFileSync(out, svg);
             if (w.cover === 'art/cover.jpg') { if (!existsSync(join(ROOT, 'content', 'library', w.id, 'art', 'cover.jpg'))) err(path, `work ${w.id}: "cover" names art/cover.jpg, which is missing`); }
             else if (w.cover !== 'art/cover.svg') warn(path, `work ${w.id}: has an ink plate; set "cover": "art/cover.svg" to put it on the cloth cover`);
+          } else if (w.cover === 'art/cover.jpg') { // a finished cover on a book we only point to (मधुशाला, in copyright): the picture alone, no text
+            if (!existsSync(join(ROOT, 'content', 'library', w.id, 'art', 'cover.jpg'))) err(path, `work ${w.id}: "cover" names art/cover.jpg, which is missing`);
           } else if (w.cover) err(path, `work ${w.id}: "cover" needs a <figure class="ink"> plate in content/library/${w.id}/fulltext.md`);
         }
         // Collector's books (17 Dec 2026): companion files beside the full text
