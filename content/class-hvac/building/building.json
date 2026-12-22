@@ -5,18 +5,27 @@
  "parts": [
   {
    "id": "roof",
-   "title": "Roof: chillers",
-   "line": "Air-cooled chillers make the cold water and throw the heat into the sky."
-  },
-  {
-   "id": "plant-room",
-   "title": "Plant room",
-   "line": "Pumps move the cold water; the refrigeration cycle explains how the cold is made."
+   "title": "Air-cooled chillers",
+   "line": "On the roof: they make the cold water and throw the heat into the sky.",
+   "focus": true
   },
   {
    "id": "ahu",
    "title": "AHU room",
-   "line": "One long box that lets fresh air in, cleans it, dries it, cools it and moves it."
+   "line": "One long box that lets fresh air in, cleans it, dries it, cools it and moves it.",
+   "focus": true
+  },
+  {
+   "id": "fcu",
+   "title": "Fan coil units",
+   "line": "A small fan and a small cold coil above the ceiling, one for each room.",
+   "focus": true
+  },
+  {
+   "id": "bms",
+   "title": "Controls: BMS room",
+   "line": "Sensors, controllers and the rules that run the plant.",
+   "focus": true
   },
   {
    "id": "air-side",
@@ -24,9 +33,9 @@
    "line": "Where the air meets people, walls and the sun."
   },
   {
-   "id": "bms",
-   "title": "BMS room",
-   "line": "Sensors, controllers and the rules that run the plant."
+   "id": "plant-room",
+   "title": "Plant room",
+   "line": "Pumps move the cold water; the refrigeration cycle explains how the cold is made."
   },
   {
    "id": "site-office",
@@ -39,5 +48,5 @@
    "line": "The old machines and the people behind them."
   }
  ],
- "paper": "Draw the building from memory: one line for the cold water from the chiller to the coil and back, one line for the air from the louvre to a person."
+ "paper": "Draw the building from memory: one line for the cold water from the chiller to the AHU coil, the fan coils and back, and one line for the air from the louvre to a person."
 }

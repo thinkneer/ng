@@ -53,7 +53,7 @@ def ahu_mini(x, y, w, h):
 def building():
     L, X, W = 8, 118, 220
     def label(y, a, b): return T(L, y, a) + T(L, y + 13, b, 's') + D(f'M{n(L)} {n(y+20)}H112', 'lead')
-    b = [C(46, 40, 13, 'sun'), D('M46 19v-6M46 61v6M25 40h-6M67 40h6M31 25l-4-4M61 25l4-4M31 55l-4 4M61 55l4 4', 'sunray')]
+    b = [C(46, 28, 12, 'sun'), D('M46 11v-6M46 45v6M29 28h-6M63 28h6M34 16l-4-4M58 16l4-4M34 40l-4 4M58 40l4 4', 'sunray')]
     b += [D('M0 466H112M344 466H360', ''), D('M4 474h.1M30 473h.1M62 475h.1M94 474h.1M20 528h.1M54 526h.1M84 529h.1M12 602h.1M58 600h.1M94 602h.1M352 486h.1M350 524h.1M354 560h.1M352 596h.1', 'sand')]
     b += [D('M98 466q-3-20 2-34M100 432q-10-6-15 2M100 432q-9-1-11 8M100 432q8-8 14 0M100 432q9-1 10 8M100 432q-1-10 -8-12', 'far')]
     # chillers on the roof
@@ -63,23 +63,23 @@ def building():
         ch += box(x, 80, 84, 28, 2) + ''.join(vfan(x + 14 + j * 28, 79, 11) for j in range(3))
         ch += D('M' + 'L'.join(f'{n(x+4+j*12.7)} {84 if j%2==0 else 98}' for j in range(7))) + R(x + 22, 100, 46, 6, '', 3)
         ch += ''.join(D(f'M{n(x+14+j*28)} 72q-4-5 0-9t0-9', 'warm thin') for j in range(3))
-    b += [P('roof', BLUE, (0, 52, 350, 62), label(84, 'Roof', 'chillers'), ch)]
+    b += [P('roof', BLUE, (0, 56, 350, 58), label(80, 'Chillers', 'air-cooled, roof'), ch)]
     b += [slab(112, 112, 232, 6)]
     # AHU room
     b += [P('ahu', TEAL, (0, 119, 350, 70), label(146, 'AHU room', 'air handling'), ahu_mini(126, 138, 168, 40), D('M126 184h168', 'thin'),
             D('M294 146h12v50M294 170h4v26', ''), arrow(112, 158, 124, 158))]
     b += [slab(112, 187, 232)]
-    # two floors of rooms
-    r = ''
-    for y in (192, 266):
-        r += D(f'M118 {y+20}H338', 'thin') + R(126, y + 5, 178, 9, 'p') + R(126, y + 5, 178, 9, 'w')
-        for x in (150, 210, 270):
-            r += D(f'M{x-4} {y+14}l-3 6h14l-3-6') + D(f'M{x-6} {y+24}q-3 8-9 11M{x} {y+24}v13M{x+6} {y+24}q3 8 9 11', 'air')
-        r += R(122, y + 27, 9, 30, 'glass')
-    r += D('M160 256h30v-10h-26M176 246v-9h12v9M240 256v-12h44v12M240 244v-8') + person(152, 257) + person(262, 244, .8) + D('M226 250h9')
-    r += D('M146 330v-12h40v12M146 318v-7M192 330v-22h16v22') + person(168, 318, .8) + person(224, 331) + person(248, 331) + D('M270 330v-14h34v14M276 316v-8h16v8')
-    r += R(300, 270, 18, 11, 'p') + R(300, 270, 18, 11, 'w')
-    b += [P('air-side', GREEN, (0, 193, 350, 146), label(236, 'Ducts, rooms', 'air and comfort'), r)]
+    # a floor served by ducts, and a floor of rooms with a fan coil each
+    r = D('M118 212H338', 'thin') + box(126, 197, 178, 9)
+    for x in (150, 210, 270):
+        r += D(f'M{x-4} 206l-3 6h14l-3-6') + D(f'M{x-6} 216q-3 8-9 11M{x} 216v13M{x+6} 216q3 8 9 11', 'air')
+    r += R(122, 219, 9, 30, 'glass') + D('M160 256h30v-10h-26M176 246v-9h12v9M240 256v-12h44v12M240 244v-8M226 250h9') + person(152, 257) + person(262, 244, .8)
+    b += [P('air-side', GREEN, (0, 193, 350, 67), label(224, 'Ducts, rooms', 'air and comfort'), r)]
+    r = D('M118 290H338', 'thin') + D('M222 290V335') + R(122, 297, 9, 28, 'glass')
+    for x in (138, 240):
+        r += box(x, 270, 56, 16, 2) + fan(x + 13, 278, 6) + hatch(x + 27, 272, 11, 12, 3) + R(x + 27, 272, 11, 12) + D(f'M{x+56} 274h12v16M{x+56} 282h5v8') + D(f'M{x+60} 294q-3 7-9 10M{x+65} 294v12M{x+70} 294q3 7 8 10', 'air') + D(f'M{x-6} 304v-9M{x-9} 298l3-3 3 3', 'air')
+    r += D('M142 334v-12h52v12M142 322v-7M142 326h52', '') + C(150, 318, 3, 'p') + R(214, 306, 5, 7, 'w') + R(214, 306, 5, 7) + D('M262 334v-14h34v14M268 320v-8h16v8') + person(248, 335)
+    b += [P('fcu', BLUE, (0, 267, 350, 68), label(296, 'Fan coils', 'one in each room'), r)]
     b += [slab(112, 261, 232), slab(112, 335, 232)]
     # BMS room
     s = box(150, 350, 74, 30, 2) + D('M158 372l10-10 10 5 12-11 12 8 14-6', 'cold') + D('M187 380v6M172 386h30M140 390H250') + person(262, 393) + D('M254 393h16')
@@ -102,9 +102,9 @@ def building():
     s += ''.join(D(f'M{x} 588v-{h}h5v{h}') for x, h in ((132, 14), (137, 16), (142, 12), (150, 15), (155, 13), (178, 15), (183, 12), (188, 16), (200, 14), (274, 13), (279, 16), (292, 14), (297, 12))) + D('M232 588v-10q0-6 6-6t6 6v10z')
     b += [P('archive', BROWN, (0, 541, 350, 55), label(562, 'Archive', 'old machines'), s), slab(112, 592, 232, 6)]
     # the water that ties it together: down from the chillers, through the pumps, up to the coil
-    b += [R(322, 118, 14, 474, 'shaft'), D('M326 104V492H316', 'cold flow'), D('M332 482V104', 'warm flow back'), D('M326 176H212', 'cold flow'),
+    b += [R(322, 118, 14, 474, 'shaft'), D('M326 104V492H316', 'cold flow'), D('M332 482V104', 'warm flow back'), D('M326 176H212', 'cold flow'), D('M326 268H170', 'cold flow'),
           R(112, 112, 6, 486, 'slab'), R(338, 112, 6, 486, 'slab')]
-    return svg(360, 604, 'A Gulf tower cut open: chillers on the roof, AHU room, ducts and rooms, BMS room, site office, plant room and archive, joined by chilled-water pipes', *b)
+    return svg(360, 604, 'A Gulf tower cut open: air-cooled chillers on the roof, AHU room, ducts and rooms, rooms with fan coil units, BMS room, site office, plant room and archive, joined by chilled-water pipes', *b)
 
 def roof():
     b = [D('M0 256H360'), hatch(0, 257, 360, 8, 6)]
@@ -250,7 +250,20 @@ def ahu_controls():
     b += [D('M57 32V14H326V94M148 32V14M208 44V14M270 32V14', 'dash')]
     return svg(360, 246, 'The FAHU\'s nervous system: unit panel, points list, valve, dew-point sensor, fan drive and duct smoke detector wired together', *b)
 
-ALL = {'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
+def fcu():
+    b = [slab(0, 10, 360, 8), hatch(0, 0, 360, 10, 6), D('M0 150H36M76 150H282M322 150H360', 'fat'), D('M0 262H360'), hatch(0, 263, 360, 8, 6)]
+    b += [D('M96 58H264V122H96z', 'p'), D('M96 58H264V122H96zM110 58V18M250 58V18')]
+    b += [P('fcu-filter', GREEN, (28, 52, 84, 124), D('M36 150V76q0-8 8-8h52M76 150V112h20'), D('M36 150h40M42 146v8M50 146v8M58 146v8M66 146v8'), R(98, 60, 10, 60, 'w'), D('M98 60l10 6-10 6 10 6-10 6 10 6-10 6 10 6-10 6 10 6-10 6'), arrow(56, 192, 56, 162), arrow(56, 140, 56, 104), T(8, 170, 'Filter'))]
+    b += [P('fcu-fan', PURPLE, (114, 54, 58, 72), fan(143, 90, 24), T(143, 44, 'Fan', 't', 'middle'), D('M143 48v16', 'lead'))]
+    b += [P('fcu-coil', BLUE, (180, 54, 36, 58), R(184, 62, 28, 46, 'w'), D(''.join(f'M184 {66+k*5}h28' for k in range(9)), 'thin'), R(184, 62, 28, 46), ''.join(C(191 + i * 14, 70 + j * 14, 3, 'p') for i in range(2) for j in range(3)), T(172, 44, 'Coil'), D('M186 48l6 14', 'lead'))]
+    b += [P('fcu-valve', TEAL, (218, 20, 138, 36), D('M356 28H198V62', 'cold flow'), D('M208 62V40H356', 'warm flow back'), D('M262 21l16 14M278 21l-16 14M262 21v14M278 21v14', ''), D('M270 28v-7M264 21h12', ''), C(270, 28, 1.6, 'dot'), T(284, 54, 'Valve, pipes'))]
+    b += [P('fcu-drain', STEEL, (176, 112, 66, 58), D('M178 110v7l42 3v-10', 'fat'), D('M188 109v4M198 109v5M208 109v5', 'cold'), D('M220 119h16v50', 'cold'), T(232, 184, 'Drain', 't', 'middle'))]
+    b += [P('fcu-supply', ORANGE, (248, 60, 88, 150), D('M264 68H314q8 0 8 8V150M264 112H282V150'), D('M276 150l-6 7h64l-6-7M290 150l-2 7M302 150v7M314 150l2 7'), arrow(226, 90, 252, 90), arrow(272, 90, 298, 90), D('M280 164q-6 18-24 28M302 164v34M324 164q6 18 22 28', 'air'), T(302, 212, 'Supply', 't', 'middle'))]
+    b += [P('fcu-thermostat', BROWN, (96, 186, 62, 70), box(114, 192, 26, 34, 3), D('M119 199h16v9h-16z', 'thin'), C(127, 217, 3.4), T(127, 242, 'Thermostat', 't', 'middle')), D('M127 192V136H166V26H262', 'dash')]
+    b += [person(56, 262, 2.2), D('M196 262v-26h70v26M206 236v-14h26v14', '')]
+    return svg(360, 272, 'A fan coil unit above a ceiling: room air rises through the grille and filter, the fan pushes it over the chilled-water coil, and it returns through the supply diffuser; drain, valve and room thermostat', *b)
+
+ALL = {'fcu': fcu, 'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
 if __name__ == '__main__':
     for k in (sys.argv[1:] or ALL):
         s = ALL[k](); open(os.path.join(OUT, k + '.svg'), 'w').write(s); print(k, len(s))

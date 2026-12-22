@@ -48,7 +48,7 @@ export async function building(route) {
   const nextId = map.order.find((k) => !done[k] && k !== id) || null;
   const onWay = nextId ? trailOf(map, nextId) : [];
   const anyInside = (k) => Object.keys(done).some((d) => d !== k && trailOf(map, d).includes(k));
-  const state = (k) => [done[k] ? 'is-done' : anyInside(k) ? 'is-part' : '', map.parts[k].own ? 'is-own' : '', !map.parts[k].own && !map.parts[k].r && !node?.figure ? 'is-new' : '', onWay.includes(k) && k !== id ? 'is-next' : ''].filter(Boolean).join(' ');
+  const state = (k) => [done[k] ? 'is-done' : anyInside(k) ? 'is-part' : '', map.parts[k].own ? 'is-own' : '', map.parts[k].later ? 'is-later' : '', !map.parts[k].own && !map.parts[k].r && !node?.figure ? 'is-new' : '', onWay.includes(k) && k !== id ? 'is-next' : ''].filter(Boolean).join(' ');
   const parts = node ? node.parts : [];
 
   const art = node?.figure
@@ -60,9 +60,13 @@ export async function building(route) {
 
   const row = (p, i) => {
     const x = map.parts[p.id];
-    const n = x.own || x.r || node.figure ? '' : 'To request';
+    const n = x.own || x.r || node.figure || x.later ? '' : 'To request';
     return String(listItem({ href: link(p.id), title: p.title, sub: esc(p.line), leading: done[p.id] ? icon('check') : String(i + 1), leadingStyle: '--unit:#0E7C86', trailing: `<span class="t-footnote t-3" data-asked="${p.id}">${n}</span>`, attrs: `data-row="${p.id}"` })).replace('class="list__leading"', `class="list__leading ${done[p.id] ? 'is-done' : x.own ? '' : 'is-new'}"`);
   };
+  // what is being studied now, the rest, and what is set aside for later (the numbers stay those of the drawing's pins)
+  const rows = parts.map((p, i) => ({ p, html: row(p, i) })), pick = (f) => rows.filter(({ p }) => f(p)).map((r) => r.html);
+  const focused = parts.some((p) => p.focus);
+  const groups = [['Focus now', pick((p) => p.focus)], [focused ? 'The rest of the building' : 'Parts inside', pick((p) => !p.focus && !p.later)], ['Later: water-cooled', pick((p) => p.later)]];
   const readRow = (ref, tab = 'read') => {
     const s = map.sections[ref]; if (!s) return '';
     const [book, ch] = ref.split('#')[0].split('/');
@@ -90,7 +94,7 @@ export async function building(route) {
       ${next && root ? raw(nextBox) : ''}
       ${node ? '' : raw('<div class="hb__ask" data-ask></div>')}
       ${node?.layers?.length ? raw(`<div class="section-head mt-6"><h2>Layer by layer</h2></div>${node.layers.map((l) => `<section class="hb__layer"><h3>${esc(l.title)}</h3><div data-md="${esc(l.text)}"></div>${canRequest() ? `<button class="btn btn--plain btn--sm hb__deeper" type="button" data-deeper="${esc(l.title)}">Go deeper on this</button>` : ''}</section>`).join('')}`) : ''}
-      ${raw(parts.length ? `<div class="section-head mt-6"><h2>${root ? 'Places' : 'Parts inside'}</h2></div><div class="list">${parts.map(row).join('')}</div>` : '')}
+      ${raw(groups.map(([h, l]) => (l.length ? `<div class="section-head mt-6"><h2>${h}</h2></div><div class="list">${l.join('')}</div>` : '')).join(''))}
       ${raw(list('Read about it', own.map((r) => readRow(r))))}
       ${raw(list('Read around it', borrowed.map((r) => readRow(r)), `These sections cover ${esc(map.parts[parent]?.t || '')}, the part it sits in.`))}
       ${raw(list('On site', (node?.site || []).map((r) => readRow(r))))}
