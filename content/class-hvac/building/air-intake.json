@@ -1,0 +1,76 @@
+{
+ "id": "air-intake",
+ "in": "ahu",
+ "title": "Air intake: sand-trap louvre",
+ "line": "Turns the air sharply so that heavy sand flies out of it.",
+ "figure": {
+  "at": "ahu-book/ch-05",
+  "id": "ch05-sandtrap"
+ },
+ "parts": [
+  {
+   "id": "sand-front-channel",
+   "title": "Front-row channel",
+   "line": "Vertical U-channel; turns the air and catches some sand.",
+   "at": [
+    150,
+    76
+   ]
+  },
+  {
+   "id": "sand-back-channel",
+   "title": "Back-row channel with sand",
+   "line": "Sand that cannot turn lands here and slides down to the drain holes.",
+   "at": [
+    180,
+    118
+   ]
+  },
+  {
+   "id": "sand-air-path",
+   "title": "Air path",
+   "line": "The air turns twice; the tighter the turns, the more sand is caught and the higher the pressure drop.",
+   "at": [
+    150,
+    164
+   ]
+  },
+  {
+   "id": "intake-mesh",
+   "title": "Bird or insect mesh",
+   "line": "On the inside face; insect mesh clogs fast with sand.",
+   "read": [
+    "ahu-book/ch-05#Mesh, hoods, drains and materials"
+   ],
+   "at": [
+    300,
+    146
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-05#What an intake has to do",
+  "ahu-book/ch-05#Weather louvres: water penetration and pressure drop",
+  "ahu-book/ch-05#Sand-trap louvres: how they catch sand",
+  "ahu-book/ch-05#Sizing the intake: area against efficiency",
+  "ahu-book/ch-05#Where the intake sits"
+ ],
+ "site": [
+  "ahu-book/ch-05#Site walk",
+  "ahu-book/ch-05#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-05"
+ ],
+ "links": [
+  {
+   "to": "filters",
+   "why": "every grain it misses lands there"
+  },
+  {
+   "to": "gulf-climate",
+   "why": "shamal dust and salt"
+  }
+ ],
+ "paper": "Draw the sand trap from above and one grain of sand that is caught, one that is not."
+}

@@ -1,0 +1,104 @@
+{
+ "id": "air-side",
+ "in": "building",
+ "title": "Ducts and rooms",
+ "line": "The part people feel: cool dry air arrives quietly, mixes, and carries the heat away.",
+ "parts": [
+  {
+   "id": "cooling-load",
+   "title": "Cooling load",
+   "line": "Sun, walls, people, lights and fresh air: the heat the system has to remove.",
+   "read": [
+    "rac-iitkgp/ch-32",
+    "rac-iitkgp/ch-33",
+    "rac-iitkgp/ch-34",
+    "rac-iitkgp/ch-35",
+    "ashrae-companion/ch-04#Radiation: the sun, the sky and the roof"
+   ]
+  },
+  {
+   "id": "envelope",
+   "title": "Walls and roof",
+   "line": "Slow the outdoor heat down; thickness and insulation decide how much and how late.",
+   "read": [
+    "rac-iitkgp/ch-34",
+    "hvac-mastery/ch-04#Thermal resistance and composite walls",
+    "ashrae-companion/ch-04#When temperatures change: Biot and the daily heat wave"
+   ]
+  },
+  {
+   "id": "fcu",
+   "title": "Fan coil unit",
+   "line": "A small fan and a small coil above the ceiling: most of the room cooling in a Gulf building."
+  },
+  {
+   "id": "supply-duct",
+   "title": "Supply duct",
+   "line": "Carries the air; its size trades steel against fan power and noise.",
+   "read": [
+    "rac-iitkgp/ch-37",
+    "rac-iitkgp/ch-38",
+    "hvac-mastery/ch-05#Rectangular ducts and equivalent diameter",
+    "hvac-mastery/ch-05#Fitting losses: K and equivalent length"
+   ]
+  },
+  {
+   "id": "vav-box",
+   "title": "VAV box",
+   "line": "A damper that meters the air each room needs."
+  },
+  {
+   "id": "diffuser",
+   "title": "Diffusers and grilles",
+   "line": "Throw the air so that it mixes before it reaches anyone.",
+   "read": [
+    "rac-iitkgp/ch-39"
+   ]
+  },
+  {
+   "id": "comfort",
+   "title": "People and comfort",
+   "line": "Temperature, humidity, air speed and radiant heat, felt together.",
+   "read": [
+    "rac-iitkgp/ch-29",
+    "hvac-history/ch-04#Cool air for crowds, then for homes"
+   ]
+  },
+  {
+   "id": "ventilation",
+   "title": "Fresh air",
+   "line": "What keeps the room healthy, and the wettest load in the Gulf.",
+   "read": [
+    "hvac-mastery/ch-36#How much fresh air: ASHRAE 62.1 in one page",
+    "rac-iitkgp/ch-40"
+   ]
+  }
+ ],
+ "read": [
+  "rac-iitkgp/ch-30",
+  "rac-iitkgp/ch-36",
+  "ashrae-companion/ch-01#Processes are two balances",
+  "ashrae-companion/ch-01#In the Gulf",
+  "hvac-mastery/ch-05#The system curve, fans and pumps"
+ ],
+ "problems": [
+  "ashrae-companion/ch-01",
+  "hvac-mastery/ch-04",
+  "hvac-mastery/ch-05"
+ ],
+ "links": [
+  {
+   "to": "ahu",
+   "why": "where the air was cleaned and dried"
+  },
+  {
+   "to": "fans",
+   "why": "give the pressure the ducts use up"
+  },
+  {
+   "to": "silencers",
+   "why": "keep the fan out of the room"
+  }
+ ],
+ "paper": "Sketch the room you are in and list every source of heat with a rough number in watts. Add them up."
+}

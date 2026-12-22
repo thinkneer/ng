@@ -773,6 +773,74 @@ const dictIndex = wordIndex(books.get('dictionary'));
   }
 }
 
+// ---------- the HVAC building (#/hvac/building): content/class-hvac/building/<id>.json + <id>.svg → data/hvac-building.json ----------
+let building = null;
+{
+  const dir = join(ROOT, 'content', 'class-hvac', 'building');
+  if (existsSync(dir)) {
+    const nodes = new Map();
+    for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
+      const path = join(dir, f), d = readJSON(path);
+      if (!validate('building', path, d)) continue;
+      if (d.id !== f.slice(0, -5)) err(path, `id must be "${f.slice(0, -5)}"`);
+      nodes.set(d.id, { d, path });
+    }
+    const parts = {}, sections = {};
+    const books = new Map(index.classes.find((c) => c.id === 'hvac')?.streams.flatMap((st) => st.subjects).map((x) => [x.id, x]) || []);
+    const slugOf = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().replace(/ /g, '-').slice(0, 48); // as in app/views/reader.js
+    const notesOf = (ref) => join(ROOT, 'content', 'class-hvac', 'general', ref.split('#')[0], 'notes.md');
+    const use = (path, ref) => {
+      if (sections[ref]) return ref;
+      const [at, h] = ref.split(/#(.+)/), [book, chapter] = at.split('/');
+      const ch = books.get(book)?.units?.flatMap((u) => u.chapters).find((c) => c.id === chapter);
+      if (!ch || !existsSync(notesOf(ref))) { err(path, `${ref}: no such written chapter`); return null; }
+      const sec = { n: ch.number, t: ch.title };
+      if (h) {
+        const plain = (x) => x.replace(/\*\*/g, '').replace(/\[\[([^\]|]+)(\|[^\]]*)?\]\]/g, '$1').trim();
+        const chunk = readFileSync(notesOf(ref), 'utf8').split(/^## /m).slice(1).find((x) => plain(x.split('\n')[0]) === h);
+        if (!chunk) { err(path, `${ref}: no such ## heading in its notes`); return null; }
+        sec.h = h; sec.j = slugOf(h);
+        const b = chunk.match(/^\*\*In one breath:\*\*\s*(.+)$/m);
+        if (b) sec.b = plain(b[1]);
+      }
+      sections[ref] = sec;
+      return ref;
+    };
+    for (const { d, path } of nodes.values()) {
+      if (d.id === 'building' ? d.in : !nodes.has(d.in)) err(path, `"in" must name the drawn part this one sits in (the building itself has none)`);
+      else if (d.in && !nodes.get(d.in).d.parts.some((p) => p.id === d.id)) err(path, `${d.in}.json does not list ${d.id} in its parts`);
+      let svg;
+      if (d.figure) { const np = notesOf(d.figure.at); svg = existsSync(np) ? resolveRef(d.figure.id, readFileSync(np, 'utf8')) : null; }
+      else { const sp = join(dir, `${d.id}.svg`); svg = existsSync(sp) ? readFileSync(sp, 'utf8') : null; }
+      if (!svg) err(path, d.figure ? `figure ${d.figure.at}#${d.figure.id} not found` : `${d.id}.svg is missing`);
+      else for (const x of svgProblems(svg)) err(path, `drawing: ${x}`);
+      const drawn = new Set([...(svg || '').matchAll(/data-part="([^"]+)"/g)].map((m) => m[1]));
+      for (const id of drawn) if (!d.parts.some((p) => p.id === id)) err(path, `the drawing has a part "${id}" that is not in parts`);
+      const seen = new Set();
+      for (const p of d.parts) {
+        if (seen.has(p.id)) err(path, `part ${p.id} is listed twice`); seen.add(p.id);
+        if (!d.figure && !drawn.has(p.id)) err(path, `part ${p.id} is not in the drawing (<g data-part="${p.id}">)`);
+        if (parts[p.id] && !nodes.has(p.id)) err(path, `part ${p.id} is also in ${parts[p.id].in}: a shared part needs its own file, else give it another id`);
+        const own = nodes.get(p.id)?.d;
+        if (own && own.in !== d.id) continue; // shared: described where it lives
+        parts[p.id] = { t: own?.title || p.title, l: own?.line || p.line, in: d.id, ...(own ? { own: 1 } : {}), ...(p.read ? { r: p.read.map((r) => use(path, r)).filter(Boolean) } : {}) };
+      }
+      for (const r of [...(d.read || []), ...(d.site || []), ...(d.problems || [])]) use(path, r);
+    }
+    const root = nodes.get('building');
+    if (root) parts.building = { t: root.d.title, l: root.d.line, own: 1 };
+    for (const { d, path } of nodes.values()) for (const l of d.links || []) {
+      if (!parts[l.to]) err(path, `link to "${l.to}": no such part`);
+      else if (l.to === d.id) err(path, 'a part cannot link to itself');
+      else (parts[l.to].by ||= []).push(d.id);
+    }
+    const order = []; // the walk: each drawn part, then the drawn parts inside it
+    const walk = (id) => { if (order.includes(id)) return; order.push(id); for (const p of nodes.get(id).d.parts) if (nodes.get(p.id)?.d.in === id) walk(p.id); };
+    if (root) walk('building');
+    building = { order: order.slice(1), parts, sections };
+  }
+}
+
 // suggestions point to a real book: a subject of a class or a Library work
 for (const { path, key } of suggestionChecks) {
   const [a, b] = key.split('/');
@@ -807,6 +875,7 @@ if (!CHECK_ONLY) {
   writeFileSync(join(ROOT, 'data', 'memory.json'), JSON.stringify(memory, null, 1) + '\n');
   writeFileSync(join(ROOT, 'data', 'dictionary-index.json'), JSON.stringify({ generated: index.generated, count: dictIndex.length, entries: dictIndex }) + '\n');
   for (const c of GLOSSARY_CLASSES) { const gi = wordIndex(books.get(c)); writeFileSync(join(ROOT, 'data', 'glossary', `${c}-index.json`), JSON.stringify({ generated: index.generated, count: gi.length, entries: gi }) + '\n'); }
+  if (building) writeFileSync(join(ROOT, 'data', 'hvac-building.json'), JSON.stringify(building) + '\n');
   console.log(`wrote data/index.json (${warnings.length} warning(s))`);
 } else {
   console.log(`check passed (${warnings.length} warning(s))`);

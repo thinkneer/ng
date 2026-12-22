@@ -1,0 +1,105 @@
+{
+ "id": "drain-pan",
+ "in": "ahu",
+ "title": "Drain pan and trap",
+ "line": "A trap is a manometer: its water must out-pull the fan.",
+ "figure": {
+  "at": "ahu-book/ch-10",
+  "id": "ch10-trap"
+ },
+ "parts": [
+  {
+   "id": "pan-tray",
+   "title": "Drain pan",
+   "line": "Stainless steel, sloped to the outlet in two or three directions, extending past the coil downstream.",
+   "at": [
+    55,
+    70
+   ]
+  },
+  {
+   "id": "pan-insulation",
+   "title": "Insulation under the pan",
+   "line": "Stops the cold pan sweating on its underside into the casing.",
+   "at": [
+    130,
+    77
+   ]
+  },
+  {
+   "id": "trap-inlet-leg",
+   "title": "Inlet leg",
+   "line": "Water rises in it when the fan pulls; the outlet leg must sit H below the pan outlet.",
+   "read": [
+    "ahu-book/ch-10#The trap: sized from the fan pressure"
+   ],
+   "at": [
+    185,
+    120
+   ]
+  },
+  {
+   "id": "trap-water-seal",
+   "title": "Water seal",
+   "line": "The water held in the U; it blocks air while letting condensate through.",
+   "read": [
+    "ahu-book/ch-10#The trap: sized from the fan pressure"
+   ],
+   "at": [
+    205,
+    190
+   ]
+  },
+  {
+   "id": "trap-outlet",
+   "title": "Trap outlet",
+   "line": "Its overflow level is H below the pan outlet.",
+   "at": [
+    280,
+    140
+   ]
+  },
+  {
+   "id": "trap-air-break",
+   "title": "Air break",
+   "line": "An open gap into a funnel or tundish before the waste pipe; no back-flow, no sewer air.",
+   "read": [
+    "ahu-book/ch-10#Where the water goes"
+   ],
+   "at": [
+    320,
+    160
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-10#How much water arrives",
+  "ahu-book/ch-10#The pan, part by part",
+  "ahu-book/ch-10#The trap: sized from the fan pressure",
+  "ahu-book/ch-10#Where the water goes",
+  "ahu-book/ch-10#Hygiene and site faults"
+ ],
+ "site": [
+  "ahu-book/ch-10#Site walk",
+  "ahu-book/ch-17#Water where it should not be",
+  "ahu-book/ch-10#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-10"
+ ],
+ "links": [
+  {
+   "to": "cooling-coil",
+   "why": "where the water comes from"
+  },
+  {
+   "to": "fans",
+   "why": "their suction sets the depth of the trap"
+  },
+  {
+   "to": "casing-frame",
+   "why": "the base must be high enough for the trap"
+  }
+ ],
+ "paper": "Draw the trap for a draw-through unit and mark H and J with numbers for 500 Pa."
+}

@@ -1,0 +1,99 @@
+{
+ "id": "cooling-coil",
+ "in": "ahu",
+ "title": "Cooling coil",
+ "line": "Copper tubes through thin fins: cold water inside, wet air outside.",
+ "figure": {
+  "at": "ahu-book/ch-09",
+  "id": "ch09-coil"
+ },
+ "parts": [
+  {
+   "id": "coil-tubes",
+   "title": "Tubes",
+   "line": "Copper, typically 3/8, 1/2 or 5/8 in, in staggered rows; chilled water flows inside.",
+   "read": [
+    "ahu-book/ch-09#The water side: velocity, circuits and pressure"
+   ],
+   "at": [
+    155,
+    70
+   ]
+  },
+  {
+   "id": "fins",
+   "title": "Fins",
+   "line": "Thin aluminium (or copper) plates pressed onto the tubes; most of the heat passes through them.",
+   "at": [
+    165,
+    140
+   ]
+  },
+  {
+   "id": "coil-casing",
+   "title": "Coil casing",
+   "line": "The frame that holds the tube sheets; stainless or galvanised steel; sits in the drain pan.",
+   "at": [
+    120,
+    112
+   ]
+  },
+  {
+   "id": "eliminator",
+   "title": "Eliminator",
+   "line": "Zig-zag blades that catch drops blown off a wet coil.",
+   "read": [
+    "ahu-book/ch-09#Rows, fins and face velocity"
+   ],
+   "at": [
+    246,
+    120
+   ]
+  },
+  {
+   "id": "drain-pan",
+   "title": "Drain pan",
+   "line": "Runs under the coil and past it downstream.",
+   "at": [
+    240,
+    175
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-09#What a cooling coil does to the air",
+  "ahu-book/ch-09#The coil, part by part",
+  "ahu-book/ch-09#Rows, fins and face velocity",
+  "ahu-book/ch-09#The water side: velocity, circuits and pressure",
+  "ahu-book/ch-09#Coatings for salt, sand and kitchens",
+  "ahu-book/ch-09#Heating coils, DX coils and site faults",
+  "ashrae-companion/ch-06#Dehumidifying coils as mass exchangers"
+ ],
+ "site": [
+  "ahu-book/ch-09#Site walk",
+  "ahu-book/ch-17#Water where it should not be",
+  "ahu-book/ch-09#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-09"
+ ],
+ "links": [
+  {
+   "to": "plant-room",
+   "why": "sends its chilled water"
+  },
+  {
+   "to": "drain-pan",
+   "why": "takes the water it wrings out of the air"
+  },
+  {
+   "to": "heat-recovery",
+   "why": "decides how hard it must work"
+  },
+  {
+   "to": "chw-control-valve",
+   "why": "sets its flow"
+  }
+ ],
+ "paper": "Draw the coil section from the side: tubes, fins, eliminator, pan. Add one arrow for the air and one for the water."
+}

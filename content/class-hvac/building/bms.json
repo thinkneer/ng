@@ -1,0 +1,95 @@
+{
+ "id": "bms",
+ "in": "building",
+ "title": "BMS room",
+ "line": "Measure, decide, act: the loop that turns equipment into a system.",
+ "parts": [
+  {
+   "id": "sensors",
+   "title": "Sensors",
+   "line": "Tell the controller what is true, or what it believes is true.",
+   "read": [
+    "ahu-book/ch-14#Sensors and what their accuracy means"
+   ]
+  },
+  {
+   "id": "ddc-controller",
+   "title": "Controller",
+   "line": "Compares the reading with the target and decides how hard to push.",
+   "read": [
+    "ashrae-companion/ch-07#On/off, proportional and the offset",
+    "ashrae-companion/ch-07#PI control and tuning from one test"
+   ]
+  },
+  {
+   "id": "actuators",
+   "title": "Valves and actuators",
+   "line": "The muscle: they turn a signal into flow.",
+   "read": [
+    "ashrae-companion/ch-07#Valves and dampers: the part of the controller you buy",
+    "ahu-book/ch-06#Actuators, spring return and end switches"
+   ]
+  },
+  {
+   "id": "bacnet-network",
+   "title": "BACnet network",
+   "line": "The common language between panels from different makers.",
+   "read": [
+    "ahu-book/ch-14#BACnet and the BMS",
+    "ashrae-companion/ch-07#Cascades, resets and networks"
+   ]
+  },
+  {
+   "id": "bms-workstation",
+   "title": "Operator screen",
+   "line": "Where a command and its proof should sit side by side.",
+   "read": [
+    "ahu-book/ch-14#The puzzle: the unit that stayed off"
+   ]
+  },
+  {
+   "id": "sequences",
+   "title": "Sequences of operation",
+   "line": "The plant written in words: what happens in every case, including the bad ones.",
+   "read": [
+    "ahu-book/ch-14#Sequences of operation"
+   ]
+  },
+  {
+   "id": "plant-optimisation",
+   "title": "Plant tuning",
+   "line": "Resets and staging that find the lowest total power.",
+   "read": [
+    "hvac-mastery/ch-38#Optimising a running plant"
+   ]
+  }
+ ],
+ "read": [
+  "ashrae-companion/ch-07#The loop and the process it controls",
+  "ahu-book/ch-14#A FAHU points list",
+  "ashrae-companion/ch-07#In the Gulf"
+ ],
+ "site": [
+  "ahu-book/ch-17#Controls that fight",
+  "ahu-book/ch-14#Site walk"
+ ],
+ "problems": [
+  "ashrae-companion/ch-07",
+  "ahu-book/ch-14"
+ ],
+ "links": [
+  {
+   "to": "ahu-controls",
+   "why": "the panel this room talks to"
+  },
+  {
+   "to": "chw-pumps",
+   "why": "slowed and staged from here"
+  },
+  {
+   "to": "low-delta-t",
+   "why": "often starts with a badly tuned valve"
+  }
+ ],
+ "paper": "Draw one control loop for a coil valve: sensor, controller, actuator, coil. Mark where a wrong reading would enter."
+}
