@@ -21,6 +21,8 @@ const SCREENS = [
   { name: 'signin', hash: '#/home', fresh: true },
   { name: 'request', hash: '#/request', fresh: true },
   { name: 'school', hash: '#/school' },
+  { name: 'library', hash: '#/library' },
+  { name: 'career', hash: '#/career' },
   { name: 'subjects', hash: '#/subjects' },
   { name: 'physics', hash: '#/12/science/physics' },
   { name: 'chapter', hash: '#/12/science/chemistry/ch-01' },
@@ -35,6 +37,7 @@ const SCREENS = [
   { name: 'progress', hash: '#/progress' },
   { name: 'home', hash: '#/home' },
   { name: 'more', hash: '#/more' },
+  { name: 'how-to-study', hash: '#/mind' },
 ];
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=exam,exam-paper
 if (ONLY) SCREENS.splice(0, SCREENS.length, ...SCREENS.filter((x) => ONLY.includes(x.name)));
@@ -57,11 +60,12 @@ for (const bname of browsers) {
         colorScheme: scheme, serviceWorkers: 'block',
       });
       const page = await ctx.newPage();
-      const errors = [];
-      page.on('pageerror', (e) => errors.push(e.message));
-      page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+      const errors = []; let at = '';
+      page.on('pageerror', (e) => errors.push(`${at}: ${e.message}`));
+      page.on('console', (m) => { if (m.type() === 'error') errors.push(`${at}: ${m.text()}`); });
       for (const screen of SCREENS) {
-        await page.goto(BASE + '?nosw', { waitUntil: 'load' });
+        at = screen.name;
+        await page.goto(BASE + 'assets/icons/favicon.svg'); // same site, no app: leaving the app while it still loads is an error in WebKit
         await page.evaluate(() => localStorage.clear());
         // signed-in screens: the local server (--test) injects a session for the test member on ?autologin
         await page.goto(BASE + (screen.fresh ? '?nosw' : '?nosw&autologin') + screen.hash, { waitUntil: 'networkidle' });

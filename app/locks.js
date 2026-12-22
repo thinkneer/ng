@@ -7,6 +7,7 @@
 import { store } from './store.js';
 import { data, routeFor } from './data.js';
 import { esc, icon, toast, haptic } from './ui.js';
+import { state as stepsOf } from './steps.js';
 
 export const LOCKED_CLASSES = ['ai', 'feynman', 'hvac', 'economics'];
 export const PER_WINDOW = 2;
@@ -87,12 +88,12 @@ export function memberEnd(host, { cls, stream, sub, ch }, { reader = false } = {
   const f = nextFor(cls, sub, ch);
   if (!host || !f) return;
   const { next, ready, wait } = f;
-  const href = routeFor(cls.id, stream.id, sub.id, next.id, reader ? 'read' : null);
+  const href = routeFor(cls.id, stream.id, sub.id, next.id, reader ? 'read' : null), done = stepsOf(sub, ch).done; // done: no need to ask whether it was read
   host.innerHTML = box(!ready
     ? `<p class="t-headline" role="heading" aria-level="2">Next: Ch ${esc(String(next.number))} · ${esc(next.title)}</p><p class="t-footnote t-2 mt-1">It is being written. It opens here once it is ready.</p>`
     : wait
       ? `<p class="t-headline" role="heading" aria-level="2">Next: Ch ${esc(String(next.number))} · ${esc(next.title)}</p><p class="t-footnote t-2 mt-1">${rule} The next one opens at <b>${freeAt(wait)}</b>. Till then: close the phone and write this chapter's ideas from memory on paper.</p>`
-      : `<p class="t-headline" role="heading" aria-level="2">Read it all? Open Ch ${esc(String(next.number))}</p><p class="t-footnote t-2 mt-1">${esc(next.title)}. ${rule}</p><div class="row mt-3"><button class="btn btn--unit btn--sm" type="button" data-unlock>I have read this · open the next chapter</button></div>`);
+      : `<p class="t-headline" role="heading" aria-level="2">${done ? 'Next:' : 'Read it all? Open'} Ch ${esc(String(next.number))}</p><p class="t-footnote t-2 mt-1">${esc(next.title)}. ${rule}</p><div class="row mt-3"><button class="btn btn--unit btn--sm" type="button" data-unlock>${done ? 'Open the next chapter' : 'I have read this · open the next chapter'}</button></div>`);
   host.querySelector('[data-unlock]')?.addEventListener('click', () => {
     if (!unlockNext(sub)) { toast(`${PER_WINDOW} chapters already opened in the last 4 hours`); return; }
     haptic('success'); toast(`Ch ${next.number} is open`); location.hash = href;

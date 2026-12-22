@@ -21,8 +21,8 @@ export async function chapterSheets({ cls, stream, sub, unit, ch }) {
     title: `Sheets · Ch ${ch.number}`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
     actions: src ? `<button class="icon-btn" type="button" data-print aria-label="Print sheets" title="Print sheets (A4)">${icon('print')}</button>` : '',
     html: html`<div class="nb-wrap" style="--unit:#${unit.colour}">
-      <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">Derivation sheets and famous problems</h1>
-      <p class="t-2 t-subhead mb-4">${ch.number}. ${ch.title}. Read a sheet once, cover it, and write it out by hand from the top. For a famous problem, try it on paper before you open our solution.</p>
+      <h1 class="t-title" style="margin:var(--s-4) 0 var(--s-1)">${/^## Derivation sheet/m.test(src || '') ? 'Derivation sheets and famous problems' : 'Famous problems'}</h1>
+      <p class="t-2 t-subhead mb-4">${ch.number}. ${ch.title}. ${/^## Derivation sheet/m.test(src || '') ? 'Read a sheet once, cover it, and write it out by hand from the top. ' : ''}For a famous problem, try it on paper before you open our solution.</p>
       ${src ? raw(`<div class="row mb-4 no-print" style="gap:var(--s-2);flex-wrap:wrap"><button class="btn btn--unit btn--sm" type="button" data-print>${icon('print')} Print sheets (A4)</button><span class="t-footnote t-2" data-count></span></div><div id="nb"></div>`)
         : emptyState({ icon: 'paper', title: 'No sheets for this chapter yet', action: `<a class="btn btn--secondary" href="${base}">Back to the chapter</a>` })}
     </div>`,
