@@ -35,7 +35,7 @@ Ids are unique across the whole building and **never renamed** (they key request
 6. Tick it in the list below. One part per request; do not draw its children too.
 
 ## Look
-Thin ink lines, one colour family per kind of thing (`t-…` classes in the generator), gold only for *where to go next*. A part starts as pencil and fills with colour once ticked on paper. No percentages, streaks or badges.
+Thin ink lines, one colour family per kind of thing, gold only for *where to go next*. A part starts as pencil and fills with colour once ticked on paper. No percentages, streaks or badges.
 
 ## Drawn so far (22 Dec 2026: 22 parts, about 138 named)
 - **The building:** roof, AHU room, ducts and rooms, BMS room, site office, plant room, archive.
