@@ -84,6 +84,15 @@ export function state(sub, ch, p = store.progress()) {
   return out;
 }
 
+/** The one mark a chapter list shows: 'done', 'doing' (anything read, ticked or done on paper) or 'new'. */
+export function glance(sub, ch, p = store.progress()) {
+  const key = keyOf(sub, ch), st = state(sub, ch, p);
+  if (st.done) return 'done';
+  const { updated, ...ticks } = p.tracker?.[key] || {};
+  const begun = st.read || Object.values(ticks).some(Boolean) || Object.values(p.paper?.[key] || {}).some(Boolean) || Number(store.get(`reader.pos.${key}`, 0)) > 0.02;
+  return begun ? 'doing' : 'new';
+}
+
 /** Finish a step ('read' | 'cards' | 'paper'), or the whole chapter ('done'). A first date is kept, and once a chapter is
  *  done it stays done, even when work is added to it later. Returns the new state. */
 export function mark(sub, ch, step) {

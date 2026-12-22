@@ -7,7 +7,7 @@ import { readFileSync, existsSync } from 'node:fs';
 const mem = new Map();
 globalThis.localStorage = { getItem: (k) => (mem.has(k) ? mem.get(k) : null), setItem: (k, v) => mem.set(k, String(v)), removeItem: (k) => mem.delete(k) };
 const { store } = await import('../app/store.js');
-const { chapterSteps, coreSet, state, mark, showAll, setShowAll, ticked } = await import('../app/steps.js');
+const { chapterSteps, coreSet, glance, state, mark, showAll, setShowAll, ticked } = await import('../app/steps.js');
 
 let n = 0;
 const test = (name, fn) => { mem.clear(); try { fn(); n++; } catch (e) { console.error(`FAIL ${name}\n${e.message}`); process.exitCode = 1; } };
@@ -17,7 +17,7 @@ const K = 'physics/ch-01';
 const track = (patch) => store.setTracker(K, patch);
 const flags = (s) => [s.read, s.cards, s.paper, s.done, s.next];
 
-const { dayDone } = await import('../app/timetable.js');
+const { dayDone, nextChapter, taskPage } = await import('../app/timetable.js');
 const { CAREER, AFTER_12, doorOf, toolsOf } = await import('../app/data.js');
 test('done for today only when every session was kept, not when its time has passed', () => {
   const at = new Date(2026, 11, 22, 13, 8), plan = [{ id: 'a', start: '09:00', mins: 45 }, { id: 'b', start: '10:00', mins: 45 }];
@@ -68,6 +68,26 @@ test('a chapter without some steps skips them', () => {
   assert.deepEqual(chapterSteps({ id: 'physics', verbatim: true }, verbatim), ['read', 'cards']);
   mark(sub, verbatim, 'read'); assert.equal(mark(sub, verbatim, 'cards').done, true);
   mem.clear(); assert.equal(mark(sub, { id: 'ch-01', items: { notes: true } }, 'read').done, true);
+});
+test('one mark a chapter: new, in progress, done', () => {
+  assert.equal(glance(sub, full), 'new');
+  store.set(`reader.pos.${K}`, 0.01); assert.equal(glance(sub, full), 'new'); // only opened
+  store.set(`reader.pos.${K}`, 0.3); assert.equal(glance(sub, full), 'doing');
+  mem.clear(); track({ L: true }); assert.equal(glance(sub, full), 'doing');
+  mem.clear(); track({ L: false }); assert.equal(glance(sub, full), 'new'); // ticked and unticked
+  mem.clear(); store.saveProgress((p) => ({ ...p, paper: { [K]: { 'draw:a': '2026-12-01' } } })); assert.equal(glance(sub, full), 'doing');
+  mem.clear(); track({ R2: true }); assert.equal(glance(sub, full), 'done');
+});
+test('the timetable takes the first chapter not done, in book order, at its next step', () => {
+  const ch = (n) => ({ ...full, id: `ch-0${n}`, number: n });
+  const book = { id: 'physics', units: [{ id: 'a', chapters: [ch(1), ch(3)] }, { id: 'b', chapters: [ch(2), { id: 'ch-04', number: 4 }] }] };
+  const next = () => { const x = nextChapter(book); return [x.ch.id, x.step, taskPage(x.step)]; };
+  assert.deepEqual(next(), ['ch-01', 'learn', 'read']);
+  mark(book, ch(1), 'read'); assert.deepEqual(next(), ['ch-01', 'cards', 'cards']);
+  mark(book, ch(1), 'cards'); assert.deepEqual(next(), ['ch-01', 'write', 'paper']);
+  mark(book, ch(1), 'paper'); assert.deepEqual(next(), ['ch-02', 'learn', 'read']);
+  mark(book, ch(2), 'done'); mark(book, ch(3), 'done'); assert.deepEqual(next(), ['ch-01', 'revise', 'mustknow']);
+  assert.equal(nextChapter({ id: 'x', units: [] }), null);
 });
 test('a chapter still to be written has no steps and is never done', () => {
   const s = state(sub, { id: 'ch-01' });

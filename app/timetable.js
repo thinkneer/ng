@@ -10,6 +10,7 @@
 // subject around its time. Paper work happens off the phone, so "Done" is always one tap away.
 import { store } from './store.js';
 import { data } from './data.js';
+import { chapterSteps, state } from './steps.js';
 
 export const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 export const DAY_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -60,7 +61,7 @@ export async function context() {
   const papers = (exams?.papers || []).filter((p) => mine.some((m) => m.id === p.subject)).sort((a, b) => a.date.localeCompare(b.date));
   const byDate = (id) => papers.find((p) => p.subject === id)?.date || '9999';
   mine.sort((a, b) => byDate(a.id).localeCompare(byDate(b.id)) || a.name.localeCompare(b.name));
-  return { subjects: mine, papers, tracker: store.progress().tracker || {} };
+  return { subjects: mine, papers, progress: store.progress() };
 }
 
 /** Exam season: the days after one paper (or the 3 days before the first) belong to the next paper's subject. */
@@ -84,17 +85,22 @@ function rotation(ctx, date) {
   return out;
 }
 
-/** The next chapter to work on in a subject, from the student's ticks (L learnt, R1, R2 revised, E exam-ready). */
-export function nextChapter(sub, tracker = {}) {
-  const chapters = data.allChapters(sub).filter((c) => c.items?.notes || c.items?.mustknow);
+/** The next chapter to work on in a subject, in the book's order: the first one not Done, at its next step (app/steps.js).
+ *  When every chapter is done, the older ticks lead: R1 (revised), then E (exam-ready), then full papers. */
+const TASK = { read: 'learn', cards: 'cards', paper: 'write' };
+export function nextChapter(sub, p = store.progress()) {
+  const chapters = data.bookOrder(sub).filter((c) => chapterSteps(sub, c).length);
   if (!chapters.length) return null;
-  const t = (c) => tracker[`${sub.id}/${c.id}`] || {};
-  for (const [flag, step] of [['L', 'learn'], ['R1', 'revise'], ['R2', 'revise'], ['E', 'practise']]) {
+  for (const c of chapters) { const { done, next } = state(sub, c, p); if (!done && next) return { ch: c, step: TASK[next] }; }
+  const t = (c) => p.tracker?.[`${sub.id}/${c.id}`] || {};
+  for (const [flag, step] of [['R1', 'revise'], ['E', 'practise']]) {
     const c = chapters.find((x) => !t(x)[flag]);
     if (c) return { ch: c, step };
   }
   return { ch: chapters[0], step: 'paper' };
 }
+/** The page of the chapter a session's task opens. */
+export const taskPage = (task) => ({ cards: 'cards', write: 'paper', revise: 'mustknow', practise: 'practice' }[task] || 'read');
 
 /** A day's sessions with subject, chapter and the task, ready to show. */
 export function planDay(tt, ctx, date) {
@@ -112,7 +118,7 @@ export function planDay(tt, ctx, date) {
     if (!sub) return { ...s, sub: null };
     if (!fixed && gap) return { ...s, sub, task: 'exam', auto: true };
     const pinned = s.chapter && data.allChapters(sub).find((c) => c.id === s.chapter);
-    const next = pinned ? { ch: pinned, step: 'chosen' } : nextChapter(sub, ctx.tracker);
+    const next = pinned ? { ch: pinned, step: 'chosen' } : nextChapter(sub, ctx.progress);
     return { ...s, sub, ch: next?.ch || null, task: next?.step || 'paper', auto: !fixed };
   });
 }
@@ -122,6 +128,8 @@ export function taskText(p) {
   const learn = Math.max(10, p.mins - 15), paper = Math.min(15, p.mins - 10);
   switch (p.task) {
     case 'learn': return `Read ${learn} min, then ${paper} min on paper: write what you remember, then one question.`;
+    case 'cards': return `Go through the cards, then ${paper} min on paper: draw or write three of them from memory.`;
+    case 'write': return `Take a pen: the chapter's paper tasks, then check them here.`;
     case 'revise': return `Must know + Recall, then ${paper} min on paper: rewrite the key lines and formulas from memory.`;
     case 'practise': return `Practice questions on paper, then mark yourself with the scheme.`;
     case 'chosen': return `Your chosen chapter: read or recall, then ${paper} min on paper.`;
