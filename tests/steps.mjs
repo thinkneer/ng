@@ -133,6 +133,46 @@ test('older paper ticks count for the core set', () => {
   assert.equal(ticked(K, 'num:n1'), true); assert.equal(ticked(K, 'num:n'), false); assert.equal(ticked(K, 'draw:fig-a'), true); assert.equal(ticked(K, 'derive:d1'), false);
 });
 
+// The daily pile (app/pile.js): 20 a day at most, due first, then a few new lines from chapters whose cards are finished.
+const { pile, count, PILE, FRESH } = await import('../app/pile.js');
+const { data } = await import('../app/data.js');
+const { cardsFrom } = await import('../app/recall.js');
+const lines = Array.from({ length: 12 }, (_, k) => `- **Fact number ${k + 1}:** answer ${k + 1}`).join('\n');
+data.mustknow = async (s, id) => `## Must-know lines and definitions\n${id === 'ch-01' ? lines : lines.replace(/Fact/g, `Fact of ${id}`)}`;
+data.cards = async () => [{ id: 'cell' }];
+data.memory = async () => ({});
+const two = [{ id: 'physics', units: [{ id: 'a', chapters: [full, { ...full, id: 'ch-02', number: 2 }] }] }];
+const ids = async (ch) => cardsFrom(await data.mustknow(two[0], ch), { subject: 'physics', chapter: ch }).map((c) => c.id);
+const noon = new Date(2026, 11, 22, 12), y = '2026-12-21', tomorrow = new Date(2026, 11, 23, 12);
+const recall = (list, due, more = {}) => store.saveProgress((p) => ({ ...p, recall: { ...(p.recall || {}), ...Object.fromEntries(list.map((id) => [id, { box: 1, due, key: id.split('/').slice(0, 2).join('/'), ...more }])) } }));
+const atest = async (name, fn) => { mem.clear(); try { await fn(); n++; } catch (e) { console.error(`FAIL ${name}\n${e.message}`); process.exitCode = 1; } };
+await atest('pile: a chapter joins the day after its cards, a few lines a day', async () => {
+  assert.equal((await pile(two, noon)).n, 0);
+  track({ L: true }); assert.equal((await pile(two, noon)).n, 0); // read only
+  track({ cards: '2026-12-22' }); assert.equal((await pile(two, noon)).n, 0); // finished today
+  assert.equal((await pile(two, tomorrow)).n, FRESH);
+  store.setTracker('physics/ch-02', { L: true, cards: '2026-12-20' });
+  assert.deepEqual((await pile(two, noon)).items.map((c) => c.id), (await ids('ch-02')).slice(0, FRESH));
+  for (let k = 0; k < FRESH; k++) count(true, noon);
+  assert.equal((await pile(two, noon)).n, 0); assert.equal((await pile(two, noon)).begun, true);
+  mem.clear(); track({ R2: true }); assert.equal((await pile(two, new Date(Date.now() + 864e5))).n, FRESH); // done with the older ticks
+});
+await atest('pile: 20 a day, oldest due first, picture cards among the lines', async () => {
+  const all = [...await ids('ch-01'), ...await ids('ch-02')];
+  recall(all, y); recall(['physics/ch-01/card:cell'], '2026-12-01', { deck: 1 });
+  const p = await pile(two, noon);
+  assert.equal(p.n, PILE); assert.equal(p.items[0].id, 'physics/ch-01/card:cell'); assert.equal(p.items[0].deck, true); assert.equal(p.items.filter((c) => c.deck).length, 1);
+  for (let k = 0; k < 18; k++) count(false, noon);
+  assert.equal((await pile(two, noon)).n, 2);
+  count(false, noon); count(false, noon); assert.equal((await pile(two, noon)).n, 0);
+  assert.equal((await pile(two, tomorrow)).n, PILE); // the rest waits for the next day
+});
+await atest('pile: reworded lines, lost cards and other subjects never leave it stuck', async () => {
+  recall(['physics/ch-01/zzz', 'physics/ch-01/card:gone', 'maths/ch-01/abc'], y); recall(['physics/ch-01/card:gone'], y, { deck: 1 });
+  assert.equal((await pile(two, noon)).n, 0);
+  recall(await ids('ch-01'), '2026-12-30'); track({ L: true, cards: y }); assert.equal((await pile(two, noon)).n, 0); // every line met, none due
+});
+
 // Every chapter of the real index: the Paper step is offered exactly when there is something to put on paper.
 mem.clear();
 const index = JSON.parse(readFileSync('data/index.json', 'utf8'));

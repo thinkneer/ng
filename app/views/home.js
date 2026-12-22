@@ -4,7 +4,7 @@ import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate,
 import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
 import { pwa } from '../pwa.js';
-import { summary as recallSummary } from '../recall.js';
+import { pile } from '../pile.js';
 import { locked } from '../locks.js';
 import { glance, state } from '../steps.js';
 import * as T from '../timetable.js';
@@ -61,10 +61,9 @@ async function nextTask(s, mine, cur) {
     over = T.dayDone(plan);
   }
 
-  // 2. lines or cards due back today
-  const rs = recallSummary();
-  if (rs.due) return { kicker: 'Next', title: `Recall ${rs.due} ${rs.due === 1 ? 'line' : 'lines'}`, sub: `About ${rs.minutes} min. Say each answer before you tap, then write the ones you missed on paper.`, href: '#/recall' };
-  if (rs.cardsDue) return { kicker: 'Next', title: `Go through ${rs.cardsDue} ${rs.cardsDue === 1 ? 'card' : 'cards'}`, sub: 'Then draw one of them on paper from memory.', href: '#/cards/today' };
+  // 2. today's pile: lines and cards due back, and a few new ones
+  const today = await pile(mine).catch(() => ({ n: 0 }));
+  if (today.n) return { kicker: 'Next', title: 'Today’s pile', sub: `${today.n} to recall, about ${today.minutes} min. Say each answer before you tap, then write the ones you missed on paper.`, href: '#/recall' };
 
   // 3. today's sessions were all kept and nothing is due: a quiet finish (time that passed without work is not "done")
   if (over) return { done: true, title: 'Done for today', sub: 'You kept today’s sessions and nothing is due. Close the phone.', href: '#/timetable' };
