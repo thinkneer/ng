@@ -114,6 +114,9 @@ function setTick(key, pid, on) {
   setPaperDone(key, pid, on);
 }
 
+/** The same line for a chapter whose last step is its cards (no paper work). */
+export const chapterFinish = (host, ctx) => finishLine(host, { ...ctx, T: WORDS[hindiBook(ctx.sub) ? 'hi' : 'en'] });
+
 /** One calm line when the chapter is done, and the next chapter (in books read in order, the box that opens it). */
 function finishLine(host, { cls, stream, sub, ch, T }) {
   const all = data.bookOrder(sub), next = all.slice(all.findIndex((c) => c.id === ch.id) + 1).find((c) => data.chapterReady(c));

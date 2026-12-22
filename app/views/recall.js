@@ -1,14 +1,19 @@
-// Recall session: flashcards from Must-know lines. One chapter (…/<chapter>/recall) or everything due (#/recall).
+// Recall session: flashcards from Must-know lines. One chapter's Quick lines (…/<chapter>/recall, or …/recall/quick from its
+// cards, which leads back to them and on to Paper) or everything due (#/recall).
 import { html, raw, icon, esc, emptyState, haptic } from '../ui.js';
-import { data, routeFor } from '../data.js';
+import { data, routeFor, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { cardsFrom, session, answer, summary, cardState, memoryCards } from '../recall.js';
+import { chapterSteps } from '../steps.js';
 
-export async function recallChapter({ cls, stream, sub, unit, ch }) {
+export async function recallChapter({ cls, stream, sub, unit, ch, quick }) {
   const src = ch.items?.mustknow ? await data.mustknow(sub, ch.id) : null;
   const meta = { subject: sub.id, chapter: ch.id, chapterTitle: ch.title, colour: unit.colour };
   const cards = [...(src ? cardsFrom(src, meta) : []), ...(ch.mnemonics ? memoryCards(await data.memory(), meta) : [])];
-  return build({ title: `Recall · Ch ${ch.number}`, cards: session(cards, { max: 25 }), back: routeFor(cls.id, stream.id, sub.id, ch.id, 'mustknow'), colour: unit.colour, cls, stream, sub, total: cards.length });
+  const hi = hindiBook(sub), steps = chapterSteps(sub, ch), to = (tab) => routeFor(cls.id, stream.id, sub.id, ch.id, tab);
+  const fromCards = quick && steps.includes('cards');
+  const next = fromCards && steps.includes('paper') ? { href: to('paper'), label: hi ? 'अब काग़ज़ पर' : 'Go to Paper', back: hi ? 'कार्ड' : 'Cards' } : null;
+  return build({ title: `${hi ? 'झटपट पंक्तियाँ · अध्याय' : 'Quick lines · Ch'} ${ch.number}`, cards: session(cards, { max: 25 }), back: to(fromCards ? 'cards' : 'mustknow'), next, colour: unit.colour, cls, stream, sub, total: cards.length });
 }
 
 /** All formula cards of one subject (every chapter's :::formula boxes), same Leitner schedule as chapter Recall. */
@@ -53,7 +58,7 @@ export async function recallDue() {
   return build({ title: 'Recall · due today', cards: list, back: '#/home', colour: null, cls: s.class, stream: s.stream, total: list.length });
 }
 
-function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle, emptyText }) {
+function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle, emptyText, next }) {
   const unitStyle = colour ? `--unit:#${colour}` : '';
   return {
     title, tab: 'home', fullscreen: true, unitColour: colour,
@@ -110,7 +115,8 @@ function build({ title, cards, back, colour, cls, stream, sub, total, emptyTitle
             ${worst ? `<p class="t-subhead mt-4"><strong>Revise next:</strong> ${esc(worst[0])} (${worst[1]} missed)</p>` : ''}
             <p class="t-footnote t-3 mt-4">${sum.due ? `${sum.due} more due today across your subjects.` : 'Nothing else due today.'}</p>
           </div>`;
-        foot.innerHTML = `<div class="rc__btns">${sum.due ? `<a class="btn btn--plain" href="#/recall">Do the rest</a>` : ''}<a class="btn" href="${back}">Done</a></div>`;
+        foot.innerHTML = next ? `<div class="rc__btns"><a class="btn btn--plain" href="${back}">${next.back}</a><a class="btn" href="${next.href}">${next.label}</a></div>`
+          : `<div class="rc__btns">${sum.due ? `<a class="btn btn--plain" href="#/recall">Do the rest</a>` : ''}<a class="btn" href="${back}">Done</a></div>`;
       };
       foot.addEventListener('click', (e) => { if (e.target.closest('[data-reveal]')) reveal(); const g = e.target.closest('[data-grade]'); if (g) grade(g.dataset.grade === '1'); });
       stage.addEventListener('click', (e) => { if (!e.target.closest('a')) reveal(); });
