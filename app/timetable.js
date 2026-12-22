@@ -171,6 +171,11 @@ export function status(p, date, progress = store.progress(), now = new Date()) {
 }
 export const kept = (st) => st === 'done' || st === 'seen';
 
+/** Every session of the day kept (said or seen)? Only then is it "done for today": sessions whose time simply passed don't count. */
+export function dayDone(plan, date = new Date(), progress = store.progress(), now = new Date()) {
+  return plan.length > 0 && plan.every((p) => kept(status(p, date, progress, now)));
+}
+
 /** Points and streak, from the last 60 days. Today counts once it is kept; it never breaks the streak early. */
 export function score(tt, ctx, now = new Date()) {
   const progress = store.progress();

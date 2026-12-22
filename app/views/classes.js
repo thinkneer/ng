@@ -1,5 +1,5 @@
 import { html, raw, icon, largeTitle, listItem, esc, toast, haptic, cover } from '../ui.js';
-import { data, routeFor, streamless } from '../data.js';
+import { data, routeFor, streamless, CAREER, doorOf, toolsOf } from '../data.js';
 import { store } from '../store.js';
 import { access, classLocked, subjectAllowed } from '../access.js';
 
@@ -61,17 +61,17 @@ export async function classes() {
   if (classLocked()) return subjectsTab(); // the admin set this member's class
   const idx = await data.index();
   const chosen = store.settings.class;
+  const at = (door) => idx.classes.filter((c) => doorOf(c.id) === door);
+  const groups = [{ list: at('school') }, { title: 'Career', list: CAREER.flatMap((g) => g.classes).map((id) => idx.classes.find((c) => c.id === id)).filter(Boolean) }, { title: 'Library', list: at('library') }].filter((g) => g.list.length);
   return {
-    title: 'Choose your class', largeTitle: true, tab: 'classes', back: '#/school',
+    title: 'Choose your class', largeTitle: true, tab: 'classes', back: chosen ? `#/${toolsOf(chosen)}` : '#/school',
     html: html`${largeTitle('Choose your class', { eyebrow: 'CBSE' })}
-      <p class="t-2 t-subhead mb-4">Your class sets your next task, your subjects and your plan. You can still open every class from School.</p>
-      <div class="option-grid">
-        ${idx.classes.map((c) => raw(`<a class="option pressable" href="${c.status === 'live' ? `#/${c.id}` : `#/${c.id}`}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
+      <p class="t-2 t-subhead mb-4">Your class sets your next task, your subjects and your plan. You can still open every other class.</p>
+      ${groups.map((g) => raw(`${g.title ? `<div class="section-head"><h2>${g.title}</h2></div>` : ''}<div class="option-grid">${g.list.map((c) => `<a class="option pressable" href="#/${c.id}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
           <span class="num ${/^\d+$/.test(c.id) ? '' : 'num--word'}">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
-          <span><span class="t-subhead" style="font-weight:600">${/^\d+$/.test(c.id) ? esc(c.name) : 'After Class 12'}</span><br>
-          ${c.status === 'live' ? `<span class="badge badge--live">Live</span>` : `<span class="badge badge--soon">Coming soon</span>`}${c.board_year ? ` <span class="badge">Board year</span>` : ''}</span>
-        </a>`))}
-      </div>
+          <span>${/^\d+$/.test(c.id) ? `<span class="t-subhead" style="font-weight:600">${esc(c.name)}</span><br>` : ''}
+          ${c.status === 'live' ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>'}${c.board_year ? ' <span class="badge">Board year</span>' : ''}</span>
+        </a>`).join('')}</div>`))}
       <a class="lb-tile pressable" href="#/library"><span class="lb-tile__books" aria-hidden="true"><span style="--c:#8A3B6B"></span><span style="--c:#2E6B4F"></span><span style="--c:#B5651D"></span><span style="--c:#2C5F8A"></span><span style="--c:#C0392B"></span></span><span><span class="lb-tile__t">Library</span><br><span class="lb-tile__s">English and हिन्दी books, poets and writers, Class 9 to beyond school</span></span></a>
       <p class="t-footnote t-3 mt-6">Classes and subjects open as their material is ready; the ones marked Live have content now.</p>`,
   };
@@ -125,7 +125,7 @@ export async function subjectsOf(route) {
     return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS || store.get('session', null)?.role === 'admin' ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
   });
   return {
-    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/school' : `#/${cls.id}`,
+    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? `#/${doorOf(cls.id)}` : `#/${cls.id}`,
     html: html`${largeTitle(title, { eyebrow: live ? 'Subjects' : 'Coming soon' })}
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}
@@ -150,8 +150,8 @@ export async function subjectsOf(route) {
       el.querySelector('[data-choose]')?.addEventListener('click', () => {
         store.setSettings({ class: cls.id, stream: stream.id, subjects: shown.filter((s) => s.status === 'live').map((s) => s.id) });
         haptic('success');
-        toast(`${title} is now your class`, { action: 'School', onAction: () => { location.hash = '#/school'; } });
-        location.hash = '#/school';
+        toast(`${title} is now your class`, { action: 'Open', onAction: () => { location.hash = `#/${toolsOf(cls.id)}`; } });
+        location.hash = `#/${toolsOf(cls.id)}`;
       });
     },
   };

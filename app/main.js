@@ -1,6 +1,6 @@
 import { createRouter } from './router.js';
 import { store } from './store.js';
-import { data, className, streamless } from './data.js';
+import { data, className, streamless, doorOf, toolsOf } from './data.js';
 import { initTheme } from './theme.js';
 import { initPWA } from './pwa.js';
 import { $, $$, html, raw, icon, esc, openSheet, emptyState } from './ui.js';
@@ -29,7 +29,7 @@ const TABS = [
 const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more' };
 
 function renderTabbar(active) {
-  const a = { school: 'home', library: 'home', dictionary: 'more', write: 'more' }[active] || active;
+  const a = { school: 'home', career: 'home', library: 'home', dictionary: 'more', write: 'more' }[active] || active;
   $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${a === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
 }
 
@@ -37,17 +37,19 @@ async function renderSidebar(active, route) {
   const s = store.settings;
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
   const link = (href, label, ic, id, extra = '') => `<a class="side-link" href="${href}" ${active === id ? 'aria-current="page"' : ''} ${extra}>${icon(ic)}<span>${esc(label)}</span></a>`;
+  const door = (id, label, ic) => `<a class="side-link" href="#/${id}" ${active === id && !route?.subjectId ? 'aria-current="page"' : ''}>${icon(ic)}<span class="side-link__two"><span>${label}</span>${toolsOf(s.class) === id ? '<span class="side-link__sub" data-tt-side></span>' : ''}</span></a>`; // the session now or next sits under the door of the member's own class
   $('#sidebar').innerHTML = `
     <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">Study app · read, recall, write</div></div></div>
     <button class="side-search" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
     ${link('#/home', 'Home', 'home', 'home')}
-    <a class="side-link" href="#/school" ${active === 'school' && !route?.subjectId ? 'aria-current="page"' : ''}>${icon('layers')}<span class="side-link__two"><span>School</span><span class="side-link__sub" data-tt-side></span></span></a>
-    ${link('#/practice', 'Practice', 'practice', 'practice')}
+    ${door('school', 'School', 'layers')}
     ${link('#/library', 'Library', 'book', 'library')}
+    ${door('career', 'Career', 'route')}
+    ${link('#/practice', 'Practice', 'practice', 'practice')}
     ${link('#/dictionary', 'Dictionary', 'note', 'dictionary')}
     ${store.get('session', null)?.role === 'admin' ? link('#/write', 'Writing', 'note', 'write') : ''}
     <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
-    ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
+    ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name.length > 26 && sub.short ? sub.short : sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
     ${s.class ? link('#/subjects', 'All subjects', 'subjects', 'subjects') : ''}
     <div class="sidebar__spacer"></div>
     <a class="side-link" href="#/more" data-share="app" role="button">${icon('share')}<span>Share ng with friends</span></a>
@@ -55,7 +57,7 @@ async function renderSidebar(active, route) {
     <div class="sidebar__foot">Free · members only · no ads</div>`;
   fillSideTimetable();
 }
-/** Side panel: the session now / next under "School". */
+/** Side panel: the session now / next, under School or Career. */
 async function fillSideTimetable() {
   const slot = $('#sidebar [data-tt-side]'); if (!slot) return;
   try {
@@ -63,9 +65,9 @@ async function fillSideTimetable() {
     const tt = T.getTimetable();
     if (!tt) { slot.textContent = ''; return; }
     const ctx = await T.context();
-    const { now, next } = T.nowAndNext(tt, ctx);
+    const { now, next, plan } = T.nowAndNext(tt, ctx);
     const p = now || next;
-    slot.textContent = p ? `${now ? 'Now' : T.fmtTime(p.start)} · ${p.sub?.short || p.sub?.name || 'Free'}` : 'Done for today';
+    slot.textContent = p ? `${now ? 'Now' : T.fmtTime(p.start)} · ${p.sub?.short || p.sub?.name || 'Free'}` : T.dayDone(plan) ? 'Done for today' : '';
   } catch { slot.textContent = ''; }
 }
 
@@ -126,7 +128,9 @@ async function render(route) {
   currentCleanup?.();
   currentCleanup = null;
   // Tab / sidebar
-  const tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  let tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
+  if (tab === 'school' && route.classId) tab = doorOf(route.classId); // a class after Class 12 sits behind Career, a language book behind the Library
+  else if (tab === 'school' && route.name !== 'school') tab = toolsOf(store.settings.class);
   renderTabbar(tab);
   renderSidebar(tab, route);
   // Top bar

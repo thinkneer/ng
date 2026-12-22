@@ -126,6 +126,17 @@ export const data = {
 // The Pursuit of Artificial Intelligence (admin decision, 14 Dec 2026): the admin's own 24-month AI book, admin only, depth-first.
 // Economics (admin request, 21 Dec 2026): Economics from First Principles, for every member, depth-first.
 export const AFTER_12 = ['hvac', 'feynman', 'ielts', 'languages', 'ai', 'economics'];
+// The three doors (admin decision, 22 Dec 2026): School = Classes 9–12, Career = these groups, Library = books and languages.
+export const CAREER = [
+  { id: 'fields', title: 'Fields', classes: ['ai', 'economics', 'hvac'] },
+  { id: 'deep', title: 'Deep study', classes: ['feynman'] },
+  { id: 'abroad', title: 'Study abroad', classes: ['ielts'] },
+];
+export function isCareer(classId) { return CAREER.some((g) => g.classes.includes(String(classId))); }
+/** The door a class sits behind: Back from its page, and the side panel's mark. */
+export function doorOf(classId) { return isCareer(classId) ? 'career' : String(classId) === 'languages' ? 'library' : 'school'; }
+/** The page with a member's own subjects, recall and timetable: Career when their class is there, else School. */
+export function toolsOf(classId) { return isCareer(classId) ? 'career' : 'school'; }
 export function afterTwelve(classId) { return AFTER_12.includes(String(classId)); }
 /** What a full paper follows: the board pattern (Class 10, 12), the school's (9, 11) or a self-test (after Class 12). */
 export function patternWord(classId) { return afterTwelve(classId) ? 'self-test' : ['10', '12'].includes(String(classId)) ? 'board' : 'school exam'; }

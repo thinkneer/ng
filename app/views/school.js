@@ -1,7 +1,7 @@
-// School (#/school): the member's class. Subjects first, then paper dates, recall, cards and the timetable; every other
-// class sits at the foot. Home (home.js) carries only the one next task.
+// School (#/school): the member's class. Subjects first, then paper dates, recall, cards and the timetable; Classes 9–12 sit
+// at the foot. A member whose class is a Career one finds the same tools on Career (career.js). Home carries the one next task.
 import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
-import { data, routeFor, className } from '../data.js';
+import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
 import { summary as recallSummary } from '../recall.js';
 import * as T from '../timetable.js';
@@ -14,27 +14,20 @@ async function timetableCard(tt, s) {
   const sc = T.score(tt, ctx);
   const p = now || next;
   if (!plan.length) return `<a class="card continue pressable" href="#/timetable"><span class="list__leading" style="--unit:#8795AB">${icon('calendar')}</span><span class="continue__main"><span class="continue__title">No sessions today</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">A day off on your timetable. Rest is part of revision.</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
-  if (!p) return `<a class="card continue pressable" href="#/timetable"><span class="list__leading" style="--unit:var(--success)">${icon('check')}</span><span class="continue__main"><span class="continue__title">Today's sessions are over</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${sc.keptToday} of ${sc.totalToday} kept. Tap to mark any you did on paper.</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+  if (!p) return `<a class="card continue pressable" href="#/timetable"><span class="list__leading" style="--unit:var(--success)">${icon('check')}</span><span class="continue__main"><span class="continue__title">Today's sessions are over</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${sc.keptToday === sc.totalToday ? 'All kept.' : 'Tap to mark any you did on paper.'}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
   const end = T.toHHMM(T.toMin(p.start) + p.mins);
   const what = p.task === 'exam' ? 'Exam eve + timed paper' : p.ch ? `Ch ${p.ch.number} · ${esc(p.ch.title)}` : '';
   return `<a class="card continue pressable" href="#/timetable" style="--unit:#${p.sub?.colour || '8795AB'}"><span class="list__leading">${icon('calendar')}</span><span class="continue__main"><span class="continue__title">${now ? 'Now' : `Next at ${T.fmtTime(p.start)}`} · ${esc(p.sub?.name || 'Free session')}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${what}${what ? ' · ' : ''}until ${T.fmtTime(end)} · ${sc.keptToday}/${sc.totalToday} kept today</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
 }
 
-const AFTER_LINE = { hvac: 'Refrigeration and air conditioning', feynman: 'Physics, lecture by lecture', ielts: 'English test for study abroad', languages: 'Grammar, style and poetry craft', ai: 'From the mathematics of learning to the frontier', economics: 'Scarcity, markets, money and growth from first principles' };
-function classTile(c, mine) {
-  const school = /^\d+$/.test(c.id);
-  const badges = [mine ? '<span class="badge badge--new">Your class</span>' : '', c.status === 'live' ? '' : '<span class="badge badge--soon">Coming soon</span>'].filter(Boolean).join(' ');
-  return `<a class="option pressable" href="#/${esc(c.id)}" ${mine ? 'aria-pressed="true"' : ''}>
-    <span class="num ${school ? '' : 'num--word'}">${school ? esc(c.id) : esc(c.name)}</span>
-    <span><span class="t-subhead" style="font-weight:600">${school ? esc(c.name) : esc(AFTER_LINE[c.id] || 'Book after Class 12')}</span>${badges ? `<br>${badges}` : ''}</span></a>`;
-}
-/** Every class, the member's own marked. Opening another class only browses it. */
+/** Classes 9–12, the member's own marked. Opening another class only browses it. */
 function allClasses(idx, mine) {
-  const school = idx.classes.filter((c) => /^\d+$/.test(c.id)), after = idx.classes.filter((c) => !/^\d+$/.test(c.id));
+  const tile = (c) => {
+    const badges = [c.id === mine ? '<span class="badge badge--new">Your class</span>' : '', c.status === 'live' ? '' : '<span class="badge badge--soon">Coming soon</span>'].filter(Boolean).join(' ');
+    return `<a class="option pressable" href="#/${esc(c.id)}" ${c.id === mine ? 'aria-pressed="true"' : ''}><span class="num">${esc(c.id)}</span><span><span class="t-subhead" style="font-weight:600">${esc(c.name)}</span>${badges ? `<br>${badges}` : ''}</span></a>`;
+  };
   return `<div class="section-head"><h2>Classes</h2></div>
-      <div class="option-grid">${school.map((c) => classTile(c, c.id === mine)).join('')}</div>
-      <div class="section-head"><h2>After Class 12</h2></div>
-      <div class="option-grid">${after.map((c) => classTile(c, c.id === mine)).join('')}</div>
+      <div class="option-grid">${idx.classes.filter((c) => /^\d+$/.test(c.id)).map(tile).join('')}</div>
       <p class="t-footnote t-3 mt-6">Opening another class only lets you look around. Your class changes only when you tap “Make this my class” on its page.</p>`;
 }
 const mineName = (s) => `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}`;
@@ -43,6 +36,23 @@ export async function school() {
   const s = store.settings;
   const idx = await data.index();
   if (!s.class) return welcome(idx);
+  if (isCareer(s.class)) return { title: 'School', largeTitle: true, tab: 'school', back: '#/home', html: html`${largeTitle('School', { eyebrow: 'Classes 9 to 12' })}${raw(allClasses(idx, s.class))}` };
+  const tools = await classTools(s);
+  if (!tools) return nothingYet(s, idx);
+  return {
+    title: 'School', largeTitle: true, tab: 'school', back: '#/home',
+    html: html`${largeTitle('School', { eyebrow: mineName(s) })}
+      ${raw(tools.html)}
+      ${raw(allClasses(idx, s.class))}
+      ${raw(tools.foot)}`,
+    mount: tools.mount,
+  };
+}
+
+/** A member's own class: subjects, paper dates, recall, cards, trick of the day and timetable, on School or on Career.
+ *  → { html, foot, mount } or null when the class has nothing written yet. */
+export async function classTools(s) {
+  const idx = await data.index();
   const [subjects, exams] = await Promise.all([data.liveSubjects(s.class, s.stream), data.examsFor(s.class, s.stream).catch(() => null)]);
   const order = (id) => { const p = exams?.papers?.find((x) => x.subject === id); return p ? p.date : '9999'; };
   const mine = subjects.filter((x) => store.isMine(x.id)).sort((a, b) => order(a.id).localeCompare(order(b.id)));
@@ -60,13 +70,11 @@ export async function school() {
   const curCards = lastCh?.items?.cards ? lastCh.cards : 0;
   const saved = (progress.mycards || []).length;
   const trick = trickOfTheDay(mine, progress, last, t0);
-  if (!subjects.length) return nothingYet(s, idx);
+  if (!subjects.length) return null;
   const tt = T.getTimetable();
   const ttCard = await timetableCard(tt, s);
   return {
-    title: 'School', largeTitle: true, tab: 'school', back: '#/home',
-    html: html`${largeTitle('School', { eyebrow: mineName(s) })}
-      <div class="section-head"><h2>Your subjects</h2><a href="#/subjects">Add or remove</a></div>
+    html: String(html`<div class="section-head"><h2>Your subjects</h2><a href="#/subjects">Add or remove</a></div>
       <div class="shelf rise">
         ${mine.map((sub) => {
           const chapters = data.allChapters(sub);
@@ -101,9 +109,8 @@ export async function school() {
       ${saved ? raw(`<a class="card continue pressable mt-3" href="#/cards/mine" style="--unit:#B0204F"><span class="list__leading">${icon('heart')}</span><span class="continue__main"><span class="continue__title">My cards</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${saved} saved</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${trick ? raw(`<div class="card trick mt-3" id="trick" style="--unit:#${trick.colour}"><div class="trick__head">${icon('sparkle')}<span>Trick of the day</span><span class="trick__ch">${esc(trick.sub.short || trick.sub.name)} · Ch ${trick.ch.number}</span></div><div class="trick__body" aria-live="polite"><span class="skeleton" style="display:block;height:1.4em;width:70%"></span><span class="skeleton mt-2" style="display:block;height:1em;width:90%"></span></div></div>`) : ''}
       <div class="section-head"><h2>Timetable</h2></div>
-      ${raw(ttCard)}
-      ${raw(allClasses(idx, s.class))}
-      ${boardYear ? raw(`<p class="t-footnote t-3 mt-8">Board dates from the CBSE date sheet${exams?.date_checked ? `, checked ${fmtDate(exams.date_checked, { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}. Recheck on cbse.gov.in.</p>`) : ''}`,
+      ${raw(ttCard)}`),
+    foot: boardYear ? `<p class="t-footnote t-3 mt-8">Board dates from the CBSE date sheet${exams?.date_checked ? `, checked ${fmtDate(exams.date_checked, { day: 'numeric', month: 'short', year: 'numeric' })}` : ''}. Recheck on cbse.gov.in.</p>` : '',
     mount(el) { if (trick) fillTrick(el.querySelector('#trick'), trick); },
   };
 }

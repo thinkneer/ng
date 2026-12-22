@@ -17,6 +17,19 @@ const K = 'physics/ch-01';
 const track = (patch) => store.setTracker(K, patch);
 const flags = (s) => [s.read, s.cards, s.paper, s.done, s.next];
 
+const { dayDone } = await import('../app/timetable.js');
+const { CAREER, AFTER_12, doorOf, toolsOf } = await import('../app/data.js');
+test('done for today only when every session was kept, not when its time has passed', () => {
+  const at = new Date(2026, 11, 22, 13, 8), plan = [{ id: 'a', start: '09:00', mins: 45 }, { id: 'b', start: '10:00', mins: 45 }];
+  const day = (log) => dayDone(plan, at, { tt_log: { '2026-12-22': log } }, at);
+  assert.equal(day({}), false); assert.equal(day({ a: 'done' }), false); assert.equal(day({ a: 'done', b: 'missed' }), false);
+  assert.equal(day({ a: 'done', b: 'done' }), true); assert.equal(dayDone([], at, {}, at), false);
+});
+test('every class sits behind one door', () => {
+  assert.deepEqual([...CAREER.flatMap((g) => g.classes), 'languages'].sort(), [...AFTER_12].sort());
+  assert.deepEqual(['9', '12', 'ai', 'hvac', 'languages'].map(doorOf), ['school', 'school', 'career', 'career', 'library']);
+  assert.deepEqual(['9', 'hvac', 'languages'].map(toolsOf), ['school', 'career', 'school']);
+});
 test('a new chapter opens with Read only', () => {
   const s = state(sub, full);
   assert.deepEqual(flags(s), [false, false, false, false, 'read']);

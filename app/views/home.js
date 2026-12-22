@@ -1,7 +1,7 @@
-// Home (#/, #/home; old #/today and #/plan links land here): one next task, Continue reading, then two doors,
-// School and Library (admin decision, 22 Dec 2026: "one home page, one task"). Everything else is one door away.
+// Home (#/, #/home; old #/today and #/plan links land here): one next task, Continue reading, then three doors,
+// School, Library and Career (admin decisions, 22 Dec 2026: "one home page, one task", then Career as the third door). Everything else is one door away.
 import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
-import { data, routeFor, className } from '../data.js';
+import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
 import { pwa } from '../pwa.js';
 import { summary as recallSummary } from '../recall.js';
@@ -23,14 +23,14 @@ async function nextTask(s, mine, last) {
   const tt = T.getTimetable();
   let over = false;
   if (tt) {
-    const { now, next, plan } = T.nowAndNext(tt, await T.context());
-    if (now?.sub) {
+    const { now, plan } = T.nowAndNext(tt, await T.context());
+    if (now?.sub && !T.kept(T.status(now, new Date()))) {
       const ch = now.ch && now.task !== 'exam' ? now.ch : null;
       const tab = { revise: 'mustknow', practise: 'practice' }[now.task] || 'read';
       return { kicker: `Now · until ${T.fmtTime(T.toHHMM(T.toMin(now.start) + now.mins))}`, title: ch ? ch.title : now.sub.name, sub: `${ch ? `${now.sub.short || now.sub.name} Ch ${ch.number}. ` : ''}${T.taskText(now)}`,
         href: now.task === 'exam' ? routeFor(s.class, s.stream, now.sub.id, 'exam-eve') : ch ? routeFor(s.class, s.stream, now.sub.id, ch.id, tab) : routeFor(s.class, s.stream, now.sub.id), colour: now.sub.colour };
     }
-    over = plan.length > 0 && !next;
+    over = T.dayDone(plan);
   }
 
   // 2. lines or cards due back today
@@ -38,8 +38,8 @@ async function nextTask(s, mine, last) {
   if (rs.due) return { kicker: 'Next', title: `Recall ${rs.due} ${rs.due === 1 ? 'line' : 'lines'}`, sub: `About ${rs.minutes} min. Say each answer before you tap, then write the ones you missed on paper.`, href: '#/recall' };
   if (rs.cardsDue) return { kicker: 'Next', title: `Go through ${rs.cardsDue} ${rs.cardsDue === 1 ? 'card' : 'cards'}`, sub: 'Then draw one of them on paper from memory.', href: '#/cards/today' };
 
-  // 3. today's sessions are over and nothing is due: a quiet finish
-  if (over) return { done: true, title: 'Done for today', sub: 'Today’s sessions are over and nothing is due. Close the phone.', href: '#/timetable' };
+  // 3. today's sessions were all kept and nothing is due: a quiet finish (time that passed without work is not "done")
+  if (over) return { done: true, title: 'Done for today', sub: 'You kept today’s sessions and nothing is due. Close the phone.', href: '#/timetable' };
 
   // 4. the chapter being read: finish it, put it on paper, then the next one
   if (last) {
@@ -76,7 +76,8 @@ export async function home() {
   const paper = (exams?.papers || []).filter((p) => mine.some((m) => m.id === p.subject)).map((p) => ({ ...p, days: daysBetween(t0, parseDate(p.date)) })).filter((p) => p.days >= 0).sort((a, b) => a.days - b.days)[0];
   const last = store.get('reader.last', null);
   const task = await nextTask(s, mine, last);
-  const mineName = s.class ? `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}` : 'Classes 9 to 12 and beyond';
+  const mineName = s.class ? `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}` : 'Classes 9 to 12';
+  const career = isCareer(s.class);
   const paperLine = paper ? (paper.days === 0 ? `${paper.name} paper today` : `${paper.name} paper in ${paper.days} ${paper.days === 1 ? 'day' : 'days'}`) : '';
 
   return {
@@ -88,13 +89,14 @@ export async function home() {
         <span class="home-task__title">${esc(task.title)}</span>
         <span class="home-task__sub">${esc(task.sub)}</span>
         <span class="home-task__go">${icon(task.done ? 'check' : 'arrowRight', { size: 24 })}</span></a>`)}
-      ${last && !task.reading ? raw(`<a class="card continue pressable mt-4" href="${routeFor(last.cls, last.stream, last.sub, last.ch, 'read')}" style="--unit:#${esc(last.colour)}">
+      ${last && !task.reading && !task.done ? raw(`<a class="card continue pressable mt-4" href="${routeFor(last.cls, last.stream, last.sub, last.ch, 'read')}" style="--unit:#${esc(last.colour)}">
         ${String(cover({ colour: last.colour, name: last.subject }, { small: true }))}
         <span class="continue__main"><span class="continue__sec">Continue reading</span><span class="continue__title truncate" style="display:block">Ch ${esc(String(last.number))} · ${esc(last.title)}</span><span class="continue__sec">${esc(last.subject)} · ${Math.round((last.f || 0) * 100)}% read</span></span>
         ${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
-      <nav class="doors" aria-label="School and Library">
-        <a class="door door--school pressable" href="#/school"><span class="door__ic">${raw(icon('layers', { size: 26 }))}</span><span class="door__t">School</span><span class="door__s">${mineName}</span>${paperLine ? raw(`<span class="door__s">${esc(paperLine)}</span>`) : ''}</a>
+      <nav class="doors" aria-label="School, Library and Career">
+        <a class="door door--school pressable" href="#/school"><span class="door__ic">${raw(icon('layers', { size: 26 }))}</span><span class="door__t">School</span><span class="door__s">${career ? 'Classes 9 to 12' : mineName}</span>${paperLine && !career ? raw(`<span class="door__s">${esc(paperLine)}</span>`) : ''}</a>
         <a class="door door--library pressable" href="#/library"><span class="door__ic">${raw(icon('book', { size: 26 }))}</span><span class="door__t">Library</span><span class="door__s">Stories, poems and big ideas</span><span class="door__s">English and हिन्दी</span></a>
+        <a class="door door--career pressable" href="#/career"><span class="door__ic">${raw(icon('route', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Career</span><span class="door__s">${career ? `Your class: ${mineName}` : 'Fields to work in, deep study, study abroad'}</span></span></a>
       </nav>
       ${pwa.installable && !store.flag('install-dismissed') ? raw(`<div class="card mt-6 install-banner" id="install-card"><div class="row"><span class="list__leading list__leading--soft">${icon('install')}</span><div class="grow"><div class="t-headline">Install ng on this device</div><div class="t-2 t-footnote">Opens full-screen and works offline.</div></div></div><div class="row mt-4"><button class="btn btn--sm" type="button" data-install>Install</button><button class="btn btn--sm btn--ghost" type="button" data-install-later>Not now</button></div></div>`) : ''}`,
     mount(el) {
