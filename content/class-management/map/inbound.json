@@ -1,0 +1,42 @@
+{
+ "id": "inbound",
+ "in": "value-chain",
+ "title": "Inbound logistics",
+ "line": "Everything between the supplier’s gate and the moment a part is needed: receiving, checking, storing, moving.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Unloading, inspection of what arrives, the store, stock control, moving parts to the line, and sending bad parts back.\n\nBuying the parts is **not** here. Choosing a supplier and signing the order is *procurement*. The parts themselves are paid for in the activity that uses them. Mixing these three up is the most common mistake in a first value chain."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 10,000 a chiller",
+   "text": "Compressors come by sea and wait in the store, on average, for seven weeks. The rent, the forklift and two storekeepers are easy to see. The money asleep on the shelf is not.\n\nIf AED 6 million of parts is always in the store, and that money costs 8 % a year, the store quietly costs 6,000,000 × 0.08 = **AED 480,000 a year**, or AED 2,400 on each of the 200 chillers."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- How many days does a part sleep here, and which part sleeps longest?\n- Whose habit causes that: ours, the supplier’s, or the salesperson who promised early delivery?\n- What would break if the store were half this size? The answer names the link that needs work."
+  }
+ ],
+ "solve": [
+  {
+   "id": "stock",
+   "title": "Cut the sleep",
+   "q": "Barchan’s supplier offers to deliver compressors every week, not every two months. Average stock falls from AED 6 million to AED 3.5 million, but freight rises by AED 90,000 a year. Money costs 8 % a year. Is it worth it, and what else must you check before saying yes?",
+   "check": "Money saved: (6.0 − 3.5) million × 0.08 = **AED 200,000 a year**. After the extra freight: 200,000 − 90,000 = **AED 110,000 a year** better, or AED 550 a chiller.\n\nNow the other activities. *Operations*: a late truck now stops the line within a week, so what does one lost day cost? *Procurement*: we lean harder on one supplier. The sum says yes; the links say try it with the most reliable supplier first."
+  }
+ ],
+ "links": [
+  {
+   "to": "procurement",
+   "why": "chooses the supplier; this activity lives with the choice"
+  },
+  {
+   "to": "operations",
+   "why": "waits for the part"
+  }
+ ],
+ "paper": "Pick any shop or canteen you know. Draw the path of one item from the delivery van to the hands that use it, and write how long it rests at each stop."
+}

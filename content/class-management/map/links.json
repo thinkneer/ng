@@ -1,0 +1,57 @@
+{
+ "id": "links",
+ "in": "value-chain",
+ "title": "One activity moves another",
+ "line": "Skill 3. The best gains hide between activities, where no department is looking.",
+ "layers": [
+  {
+   "id": "test",
+   "title": "Spend here, save there",
+   "text": "Barchan starts running every chiller at full load in the factory before it leaves. The test costs **AED 2,000** more in operations.\n\nFaults now show up in the yard and not on a hospital roof. Warranty visits fall from 1 chiller in 5 to 1 in 20. At AED 30,000 a visit, service falls from 6,000 to 1,500: a saving of **AED 4,500**.\n\nNet gain: AED 2,500 a chiller, **AED 500,000 a year**. The factory manager’s cost went *up*. A manager judged only on the factory’s own cost will fight the best idea of the year."
+  },
+  {
+   "id": "kinds",
+   "title": "Four links to look for",
+   "text": "1. **The same job can be done in two ways**: test more or repair more.\n2. **Better work before makes later work cheaper**: a clean design, a straight coil, a full order form.\n3. **Better timing between activities needs less waiting stock**: tell the store what the line will need on Tuesday.\n4. **Checking can move**: from the end to the start, or from us to the supplier.\n\nLinks also cross the wall of the firm, to suppliers and buyers. Those are the next skills."
+  },
+  {
+   "id": "hard",
+   "title": "Why rivals cannot copy them",
+   "text": "A rival can see your price, buy your product and take it apart. It cannot see the Tuesday phone call between your dispatcher and your salesperson.\n\nLinks are hard to find because the accounts never show them, and hard to manage because they cross borders between people. That is exactly why they last. Many firms own the same ten activities. Few have joined them well."
+  },
+  {
+   "id": "slip",
+   "title": "Where people slip",
+   "text": "Drawing arrows between everything. A link is worth naming only if you can finish this sentence with a number: “*If we do more of ___ here, then ___ falls (or rises) there, by about ___.*”"
+  }
+ ],
+ "solve": [
+  {
+   "id": "coil",
+   "title": "The cheaper coil",
+   "q": "Procurement finds a coil AED 3,000 cheaper. Its thinner fins bend in assembly, adding AED 1,000 of rework. In salty air, 1 coil in 10 fails inside the warranty, and replacing it costs AED 40,000. Draw the arrows and find the true saving.",
+   "check": "Procurement: +3,000. Operations: −1,000. Service: 0.1 × 40,000 = −4,000. Total: 3,000 − 1,000 − 4,000 = **−AED 2,000 a chiller**. The cheap coil is dearer.\n\nAnd one cost has no number yet: ten hospitals a year telling their friends. Then ask the master’s question: for a dry inland site, where coils do not corrode, is the answer different? There it is +3,000 − 1,000 = **+AED 2,000**. Same part, two answers."
+  },
+  {
+   "id": "promise",
+   "title": "Four weeks, not ten",
+   "q": "To win an order, sales promises delivery in 4 weeks instead of 10. Compressors must come by air (+AED 9,000), the line works overtime (+AED 3,000) and the truck leaves with one chiller (+AED 4,000 against the average). What is left of the AED 36,000 margin? When is the promise still right?",
+   "check": "Extra cost: 9,000 + 3,000 + 4,000 = AED 16,000. Margin left: **AED 20,000**. More than two-fifths of it went on a sentence spoken in a meeting.\n\nIt is right when speed is worth more than AED 16,000 to the buyer *and the buyer pays for it*. A hospital with a dead chiller in June would gladly pay. So do not forbid the promise. Put a price on it."
+  }
+ ],
+ "links": [
+  {
+   "to": "operations",
+   "why": "where the extra test is done"
+  },
+  {
+   "to": "service",
+   "why": "where the saving appears"
+  },
+  {
+   "to": "system",
+   "why": "links that cross the firm’s wall"
+  }
+ ],
+ "paper": "In your own home or office, find one link: something done carelessly in one place that costs time in another. Write it with the three blanks filled in: here, there, by how much."
+}

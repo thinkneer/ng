@@ -1,0 +1,42 @@
+{
+ "id": "margin",
+ "in": "value-chain",
+ "title": "The margin",
+ "line": "What is left when buyers pay more than all the activities cost. The point of the arrow.",
+ "layers": [
+  {
+   "id": "three",
+   "title": "Three heights, not two",
+   "text": "Think of three heights for one chiller:\n\n| | AED |\n|---|---|\n| What it is **worth** to the buyer | 440,000 |\n| The **price** | 400,000 |\n| The **cost** of all activities | 364,000 |\n\nPrice minus cost is our margin: AED 36,000. Worth minus price is the buyer’s gain: AED 40,000, and it is the reason they choose us at all.\n\nA firm makes value by widening the gap between *worth* and *cost*. The price only shares that gap out."
+  },
+  {
+   "id": "advantage",
+   "title": "Where an advantage really comes from",
+   "text": "There are only two ways to earn more than a rival who sells to the same buyers:\n\n1. do the activities at a **lower cost**, or\n2. do them in a way that makes the product **worth more**, and so earn a higher price.\n\nThat is all. Every clever plan must end up as one or the other, in some activity you can point at. If you cannot point at the activity, you have a wish and not an advantage."
+  },
+  {
+   "id": "trap",
+   "title": "Where people slip",
+   "text": "**Margin is not markup.** On AED 364,000 of cost, AED 36,000 is a markup of 9.9 %, but the margin is 36 ÷ 400 = 9 % of the price.\n\n**“Value added” is not value.** Sales minus bought materials (400 − 220 = 180) treats AED 220,000 of parts as outside our control. They are not. Choosing and using them well is part of the job, so Porter counts all costs."
+  }
+ ],
+ "solve": [
+  {
+   "id": "ten",
+   "title": "Ten per cent",
+   "q": "A buyer asks for 10 % off. Costs stay the same. What happens to Barchan’s margin on that chiller, in dirhams and as a share of what it was? How much would costs have to fall to keep the old margin?",
+   "check": "New price: 360,000. Margin: 360,000 − 364,000 = **−AED 4,000**. A 10 % cut in price removes more than the whole margin.\n\nTo earn AED 36,000 again, cost must fall to 324,000: AED 40,000, or 11 %. Few discounts come with a plan for that. Before touching the price, ask which *activity* the buyer could do without, and take that out instead."
+  }
+ ],
+ "links": [
+  {
+   "to": "cost",
+   "why": "finds the AED 364,000, activity by activity"
+  },
+  {
+   "to": "different",
+   "why": "lifts what the chiller is worth"
+  }
+ ],
+ "paper": "Draw the three heights (worth, price, cost) for something you buy every week. Guess the numbers. Who gets more of the gap, you or the seller?"
+}

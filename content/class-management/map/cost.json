@@ -1,0 +1,48 @@
+{
+ "id": "cost",
+ "in": "value-chain",
+ "title": "Where the money goes",
+ "line": "Skill 1. Turn a list of bills into a chain of activities, each with its own cost.",
+ "layers": [
+  {
+   "id": "two",
+   "title": "One firm, two pictures",
+   "text": "Barchan’s accountant says one chiller costs:\n\n| Bill | AED thousand |\n|---|---|\n| Parts | 220 |\n| Salaries | 78 |\n| Freight | 16 |\n| Machines wearing out | 15 |\n| Rent | 10 |\n| Other | 25 |\n| **Total** | **364** |\n\nTrue, and useless for strategy. *Salaries* tells you nothing about whether the money went on brazing pipes or on quoting for lost projects. The drawing above is the same AED 364,000, sorted by **what was being done**. Now you can ask of each bar: does the buyer feel it, and does a rival do it for less?"
+  },
+  {
+   "id": "how",
+   "title": "How to do it, step by step",
+   "text": "1. **List the real activities.** Not departments. Ask people what they did yesterday.\n2. **Split** an activity when its parts behave differently: when one grows with volume and another does not, when one matters to the buyer and another does not, or when it is big or growing fast.\n3. **Give each cost to the activity that caused it.** Shared costs go by a fair measure: rent by floor area, a manager by hours.\n4. **Add the machines and stock** each activity ties up. An activity can be cheap to run and still hold a lot of money asleep.\n5. **Check the total** against the accounts. If it does not match, something is missing or counted twice.\n\nDo not chase decimals. Being roughly right about every activity beats being exactly right about salaries."
+  },
+  {
+   "id": "slip",
+   "title": "Where people slip",
+   "text": "- Copying the organisation chart. A “quality department” may really be six small activities in six places.\n- Putting everything hard into *firm infrastructure*. If that strip is the biggest after operations, look again.\n- Leaving out bought-in parts, or adding them twice.\n- Stopping at the picture. The chain is a question machine; its worth is in the next seven skills."
+  }
+ ],
+ "solve": [
+  {
+   "id": "rent",
+   "title": "Share out the rent",
+   "q": "Barchan’s rent is AED 2 million a year for 200 chillers. The factory uses 70 % of the floor, the parts store 15 %, the spare-parts room 5 % and the offices 10 %. Give each activity its rent for one chiller.",
+   "check": "2,000,000 ÷ 200 = AED 10,000 a chiller.\n\nOperations 7,000 · inbound logistics 1,500 · service 500 · firm infrastructure 1,000. Check: 7,000 + 1,500 + 500 + 1,000 = **10,000**.\n\nThe offices also hold the sales and buying teams, so a careful analyst splits that last 1,000 again. Is it worth your time? For AED 1,000 out of 364,000, no."
+  },
+  {
+   "id": "sort",
+   "title": "Sort these",
+   "q": "Put each in its activity: (a) the buyer’s salary, (b) gas for brazing, (c) the welder’s training course, (d) the warranty engineer’s car, (e) software that plans truck loads, (f) the price of the compressors, (g) the fee for a safety approval of the whole range.",
+   "check": "(a) procurement · (b) operations · (c) human resource management · (d) service · (e) technology development, used in outbound logistics · (f) operations, because that is where compressors are used · (g) firm infrastructure or technology development; either is fine if you are consistent.\n\nIf you put (f) under procurement, read *Inbound logistics* again. It is everyone’s first mistake."
+  }
+ ],
+ "links": [
+  {
+   "to": "drivers",
+   "why": "next: why each cost is as big as it is"
+  },
+  {
+   "to": "infrastructure",
+   "why": "the accounts team owns the other picture"
+  }
+ ],
+ "paper": "Take one month of your household’s spending. Sort it first by bill, then by activity (feeding, travelling, learning, resting…). Write one thing the second list shows that the first one hid."
+}

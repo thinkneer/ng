@@ -1,0 +1,42 @@
+{
+ "id": "people",
+ "in": "value-chain",
+ "title": "Human resource management",
+ "line": "Finding, training, paying and keeping the people of every activity.",
+ "layers": [
+  {
+   "id": "what",
+   "title": "What sits here",
+   "text": "Hiring, training, pay, promotion, and settling disputes, for the whole firm. Wages themselves are counted in the activity where the person works; only the *managing* of people is counted here.\n\nThe cost of doing this badly never appears in this strip. It shows up as rework in operations, as missed calls in service, and as orders lost by a salesperson who joined last month."
+  },
+  {
+   "id": "barchan",
+   "title": "At Barchan: AED 6,000 a chiller",
+   "text": "A skilled brazer takes about a year to train. When one leaves, Barchan pays twice: for the hiring, and for a year of slower work and extra leaks.\n\nA firm’s lead often lives in such people. A rival can buy the same machine next month. It cannot buy ten years of hands that know the machine’s moods."
+  },
+  {
+   "id": "master",
+   "title": "What a master asks",
+   "text": "- Which ten people would hurt us most by leaving, and in which activities do they sit?\n- What do we reward: the number of welds, or the number of welds that never leak?\n- Do people in one activity ever spend a week in the next one?"
+  }
+ ],
+ "solve": [
+  {
+   "id": "school",
+   "title": "A training school",
+   "q": "Training would cost AED 1,500 on every chiller. Leaks at the test fall from 8 to 3 in 100 (AED 20,000 each), and warranty cost falls from AED 6,000 to AED 4,500 because technicians fix faults on the first visit. Does it pay? In which activities does the gain show?",
+   "check": "Operations: (0.08 − 0.03) × 20,000 = AED 1,000 saved. Service: AED 1,500 saved. Total AED 2,500 against AED 1,500, so **AED 1,000 better on each chiller**, AED 200,000 a year.\n\nThe cost sits in the people strip and the gains sit in two other places. In a firm where each department is judged on its own cost, this good idea is refused. That is the real lesson."
+  }
+ ],
+ "links": [
+  {
+   "to": "operations",
+   "why": "skill shows up as work done once"
+  },
+  {
+   "to": "service",
+   "why": "skill shows up as one visit, not three"
+  }
+ ],
+ "paper": "Think of the best teacher or shopkeeper you know. List the things they do that a new person could not do in the first month. That list is what the firm would lose."
+}

@@ -1,7 +1,10 @@
 // The drawn maps: a subject opened as one picture whose places open into their own parts, with no fixed bottom.
-//   HVAC (#/hvac, admin only) = a building cut open · Economics (#/economics, every member) = one economy on a page.
+//   HVAC (#/hvac, admin only) = a building cut open · Economics (#/economics, every member) = one economy on a page ·
+//   Management (#/management, every member) = Porter's value chain, one topic to mastery. It has no books and is not a class
+//   in data/classes.json: Career lists it from here.
 // One page draws both (app/views/building.js); what differs is here. Data per map: <dir><part>.json + .svg, and an
-// index written by build-index. Rules: status/class-hvac/building.md, status/class-economics/map.md.
+// index written by build-index. Rules: status/class-hvac/building.md, status/class-economics/map.md,
+// status/class-management/value-chain.md.
 export const MAPS = {
   hvac: {
     cls: 'hvac', root: 'building', dir: 'content/class-hvac/building/', index: 'data/hvac-building.json', content: 'content/class-hvac/general/',
@@ -24,6 +27,17 @@ export const MAPS = {
     foot: 'A place fills with colour once you have drawn and explained it on paper. The gold frame shows where to go next. Our own drawings, not to scale; this map explains how an economy works and never says what to buy.',
     partNote: 'its own drawing, the parts inside it, how it works with real numbers, and what it connects to', partHint: 'e.g. an Indian example, the numbers behind it',
     moreHint: 'e.g. a place that is missing, one more layer, another “what happens if”',
+  },
+  management: {
+    cls: 'management', root: 'value-chain', dir: 'content/class-management/map/', index: 'data/value-chain.json', content: 'content/class-management/general/',
+    base: '#/management/chain', home: '#/management', progress: 'valuechain', ref: 'value-chain/', colour: '7A3E57', wordBook: 'dictionary',
+    title: 'The value chain', name: 'Value chain', eyebrow: 'Management · one idea, to mastery', it: 'the value chain', rest: 'The rest of the chain', later: 'Later',
+    books: {}, also: [],
+    foot: 'A place fills with colour once you have worked it out on paper. The gold frame shows where to go next. Barchan, Lowline and Subah are imagined firms and their numbers are examples; the four true cases name their sources.',
+    ripplePick: 'Pick one change and follow it along the chain.', rippleGuess: 'Guess first. On paper, write which activities will feel it, and by how much.', rippleNote: 'Barchan is imagined. In a real firm, measure before you believe the sum.',
+    tick: 'I worked it out on paper',
+    partNote: 'its own drawing, what sits inside it and problems for paper', partHint: 'e.g. an example from another trade',
+    moreHint: 'e.g. another true case, a harder problem, explain this step more slowly',
   },
 };
 /** The map a request belongs to, from its ref (building/<part>, economy/<part>). */

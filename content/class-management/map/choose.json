@@ -1,0 +1,57 @@
+{
+ "id": "choose",
+ "in": "value-chain",
+ "title": "Choose, and give something up",
+ "line": "Skill 7. Strategy is a set of activities that fit each other, and a list of things you will not do.",
+ "layers": [
+  {
+   "id": "ways",
+   "title": "The ways to win",
+   "text": "Porter’s choices are few:\n\n- **Lowest cost** for a broad set of buyers.\n- **Being different** in ways many buyers will pay for.\n- **Focus**: serving a narrow group better than anyone who serves everybody, by lower cost or by being different.\n\nThe danger is standing in the middle: too costly to win on price and too ordinary to earn more. You reach the middle one kind “yes” at a time."
+  },
+  {
+   "id": "fit",
+   "title": "Fit: activities that need each other",
+   "text": "Being *good* at an activity is not strategy. Rivals can learn it. In 1996 Porter wrote that lasting advantage comes from **fit**, at three levels: activities agree with the strategy; activities strengthen each other; the whole effort is arranged so that nothing is done twice.\n\nThe arithmetic is the best argument. Suppose a rival has a 90 % chance of copying any one activity well. To copy one: 0.9. To copy five that must all work together: 0.9⁵ = **0.59**. To copy ten: 0.9¹⁰ = **0.35**.\n\nThat is why the drawing above has lines between the circles. The lines are the strategy."
+  },
+  {
+   "id": "barchan",
+   "title": "Barchan’s three doors",
+   "text": "**Door 1: match Lowline’s price.** At 340,000 each chiller brings 340 − 271 = AED 69,000. To earn today’s profit it must sell (18.6 + 7.2) million ÷ 69,000 = **374 chillers**, nearly twice as many. Door closed.\n\n**Door 2: carry on.** AED 6,000 better than Lowline. One bad year from trouble.\n\n**Door 3: the hardest sites only**: hospitals and data centres, by the sea, at 50 °C, where a failure is a disaster. Price 430,000; tougher parts add 12,000. And stop making the ordinary range, with its catalogues, spares and salespeople.\n\nIs door 3 good? You will work it out below."
+  },
+  {
+   "id": "tradeoff",
+   "title": "The price of a yes",
+   "text": "In the 1990s Continental tried to add a cheap, quick airline, Continental Lite, while keeping its full-service one. It cut meals and first class, but kept travel agents, a mixed fleet and baggage transfers. Late planes, angry agents and hundreds of millions of dollars lost: it had tried to be both.\n\nSo a strategy has two lists. The second is harder to write: **what we will not do**, even when a good customer asks. If nobody in the room is unhappy with the second list, it is not finished."
+  }
+ ],
+ "solve": [
+  {
+   "id": "door",
+   "title": "Work out door 3",
+   "q": "Price 430,000. Costs that come with each chiller: 271,000 + 12,000 = 283,000. First keep the yearly AED 18.6 million. How many must Barchan sell to earn today’s AED 7.2 million? Now suppose dropping the ordinary range saves AED 3 million a year. How many now? If you believe this market is 150 a year, what do you advise?",
+   "check": "Each brings 430 − 283 = **AED 147,000**.\n\nWith 18.6 million: (18.6 + 7.2) ÷ 0.147 = 175.5, so **176 chillers**. With 15.6 million: (15.6 + 7.2) ÷ 0.147 = 155.1, so **156**.\n\nAt 150: 150 × 147,000 − 15.6 million = **AED 6.45 million**. A little less than today, but earned from buyers who do not choose on price. Compare a bad year of 120 orders: door 3 makes 17.64 − 15.6 = **+2.04 million**; today’s Barchan would *lose* 3.12 million.\n\nMy advice would be door 3, if the AED 3 million of cuts is real. Without them it is only a smaller Barchan. **The strategy lives in what you stop doing.**"
+  },
+  {
+   "id": "list",
+   "title": "Write the second list",
+   "q": "For door 3, write five things Barchan will do in five different activities, so that each makes another one stronger. Then write three things it will no longer do.",
+   "check": "One good answer:\n\n**Will do.** Technology: one coated, salt-proof coil design. Operations: a full-load test at 50 °C for every unit. Marketing: sell to owners and hospital engineers, with the test as proof. Service: a four-hour promise near the coast. Inbound: spare compressors always in stock, for both the line and the service vans.\n\nThe test proves the coil; the proof helps the seller; the stock makes the four hours possible; the service visits teach the designer.\n\n**Will not do.** No plain chillers for offices. No bids judged on lowest price. No sites more than four hours away.\n\nCheck yours: cross out any one line. If nothing else becomes weaker, it was not part of a strategy."
+  }
+ ],
+ "links": [
+  {
+   "to": "rival",
+   "why": "shows where you are not different"
+  },
+  {
+   "to": "southwest",
+   "why": "fit, in one famous example"
+  },
+  {
+   "to": "ikea",
+   "why": "a clear “will not do” list"
+  }
+ ],
+ "paper": "Write a strategy for a small bookshop near a giant online store, in five activities joined by lines. Then write three things it refuses to do."
+}

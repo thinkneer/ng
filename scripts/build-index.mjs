@@ -807,6 +807,7 @@ const dictIndex = wordIndex(books.get('dictionary'));
 
 // ---------- the drawn maps (app/maps.js): <dir>/<id>.json + <id>.svg → an index in data/ ----------
 // HVAC: content/class-hvac/building → data/hvac-building.json · Economics: content/class-economics/map → data/economics-map.json
+// Management: content/class-management/map → data/value-chain.json (no books)
 const drawnMaps = [];
 for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
   const dir = join(ROOT, at0);
@@ -816,7 +817,7 @@ for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
       const path = join(dir, f), d = readJSON(path);
       if (!validate('building', path, d)) continue;
       if (d.id !== f.slice(0, -5)) err(path, `id must be "${f.slice(0, -5)}"`);
-      nodes.set(d.id, { d, path });
+      nodes.set(d.id, { d: { parts: [], ...d }, path });
     }
     const parts = {}, sections = {};
     const shelf = new Map(index.classes.find((c) => c.id === cls)?.streams.flatMap((st) => st.subjects).map((x) => [x.id, x]) || []);
@@ -841,7 +842,7 @@ for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
     };
     for (const { d, path } of nodes.values()) {
       if (d.id === rootId ? d.in : !nodes.has(d.in)) err(path, `"in" must name the drawn part this one sits in (${rootId} itself has none)`);
-      else if (d.in && !nodes.get(d.in).d.parts.some((p) => p.id === d.id)) err(path, `${d.in}.json does not list ${d.id} in its parts`);
+      else if (d.in && !nodes.get(d.in).d.parts?.some((p) => p.id === d.id)) err(path, `${d.in}.json does not list ${d.id} in its parts`);
       let svg;
       if (d.figure) { const np = notesOf(d.figure.at); svg = existsSync(np) ? resolveRef(d.figure.id, readFileSync(np, 'utf8')) : null; }
       else { const sp = join(dir, `${d.id}.svg`); svg = existsSync(sp) ? readFileSync(sp, 'utf8') : null; }

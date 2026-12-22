@@ -1,5 +1,6 @@
 // The drawn maps (app/maps.js): #/hvac[/building/<part>] = the HVAC building cut open (admin decision, 22 Dec 2026), and
 // #/economics[/map/<part>] = one economy on a page (Niyaz, 22 Dec 2026: "like map, macro micro shares … a wholesome view").
+// #/management[/chain/<part>] = Porter's value chain (Niyaz, 22 Dec 2026: "only one topic but must make me master").
 // A system, not a road: tap or pinch a place and it opens as its own drawing, then its parts, with no fixed bottom.
 //   - <map dir>/<id>.json (+ <id>.svg, or a drawing of a book page) = one drawn part; everything it lists in
 //     `parts` can be opened too. A part without a file of its own shows its place in the drawing above it and can be asked for;
@@ -8,6 +9,7 @@
 //   - the map's index in data/ (built) = every part's name, line and place, the walk order, and the book sections with their
 //     "In one breath" lines. The books themselves stay as they are, on …/books.
 //   - `ripples` on a page: "What happens if…", one change followed from place to place, step by step (ripple() below).
+//   - `solve` on a page: problems of its own for paper, each check behind a tap.
 //   - A part is inked in colour once the reader ticks its paper task (progress.building / progress.economy [id] = date). No percentages.
 import { html, raw, icon, esc, largeTitle, listItem, paperBox, emptyState, ensureCss, haptic, toast } from '../ui.js';
 import { data, routeFor } from '../data.js';
@@ -50,7 +52,7 @@ export async function building(route) {
   const onWay = nextId ? trailOf(map, nextId) : [];
   const anyInside = (k) => Object.keys(done).some((d) => d !== k && trailOf(map, d).includes(k));
   const state = (k) => [done[k] ? 'is-done' : anyInside(k) ? 'is-part' : '', map.parts[k].own ? 'is-own' : '', map.parts[k].later ? 'is-later' : '', M.pencil && !map.parts[k].own && !map.parts[k].r && !node?.figure ? 'is-new' : '', onWay.includes(k) && k !== id ? 'is-next' : ''].filter(Boolean).join(' ');
-  const parts = node ? node.parts : [];
+  const parts = node?.parts || [];
 
   const art = node?.figure
     ? (() => {
@@ -92,12 +94,13 @@ export async function building(route) {
       ${root ? '' : raw(`<nav class="hb__trail" aria-label="Where you are">${trail.slice(0, -1).map((k) => `<a href="${link(k)}">${esc(map.parts[k].t)}</a><span aria-hidden="true">›</span>`).join('')}</nav>`)}
       ${largeTitle(root ? M.title : me.t, root ? { eyebrow: M.eyebrow } : {})}
       <p class="t-2">${me.l}</p>
-      <div class="hb__art" role="group" aria-label="${esc(node ? `${me.t}: tap a part to open it` : `Where ${me.t} sits`)}"><div class="hb__zoom">${raw(art)}</div>${node ? '' : raw(`<p class="hb__peeknote">Its place in: ${esc(map.parts[parent].t)}. Not drawn on its own yet.</p>`)}</div>
+      <div class="hb__art" role="group" aria-label="${esc(node ? `${me.t}${parts.length ? ': tap a part to open it' : ''}` : `Where ${me.t} sits`)}"><div class="hb__zoom">${raw(art)}</div>${node ? '' : raw(`<p class="hb__peeknote">Its place in: ${esc(map.parts[parent].t)}. Not drawn on its own yet.</p>`)}</div>
       ${next && root ? raw(nextBox) : ''}
-      ${node?.ripples ? raw(rippleHtml(node.ripples)) : ''}
+      ${node?.ripples ? raw(rippleHtml(node.ripples, M)) : ''}
       ${me.w && !node ? raw('<div class="hb__layer mt-4" data-word hidden></div>') : ''}
       ${node ? '' : raw('<div class="hb__ask" data-ask></div>')}
       ${node?.layers?.length ? raw(`<div class="section-head mt-6"><h2>Layer by layer</h2></div>${node.layers.map((l) => `<section class="hb__layer"><h3>${esc(l.title)}</h3><div data-md="${esc(l.text)}"></div>${canRequest() ? `<button class="btn btn--plain btn--sm hb__deeper" type="button" data-deeper="${esc(l.title)}">Go deeper on this</button>` : ''}</section>`).join('')}`) : ''}
+      ${node?.solve ? raw(`<div class="section-head mt-6"><h2>Solve on paper</h2></div>${node.solve.map((s) => `<section class="hb__layer hb__solve"><h3>${esc(s.title)}</h3><div data-md="${esc(s.q)}"></div><details><summary>Check your working</summary><div data-md="${esc(s.check)}"></div></details></section>`).join('')}`) : ''}
       ${raw(groups.map(([h, l]) => (l.length ? `<div class="section-head mt-6"><h2>${h}</h2></div><div class="list">${l.join('')}</div>` : '')).join(''))}
       ${raw(list('Read about it', own.map((r) => readRow(r))))}
       ${raw(list('Read around it', borrowed.map((r) => readRow(r)), `These sections cover ${esc(map.parts[parent]?.t || '')}, the part it sits in.`))}
@@ -167,7 +170,7 @@ export async function building(route) {
       // short lines from the books and our layers carry bold and formulas
       import('../blocks/kit.js').then(async (k) => { for (const m of el.querySelectorAll('[data-md]')) { const t = m.dataset.md; m.innerHTML = m.tagName === 'SPAN' ? await k.mdInline(t) : await k.md(t); } });
       const tick = el.querySelector('[data-tick]');
-      const label = () => { const on = !!learnt()[id]; tick.setAttribute('aria-pressed', String(on)); tick.innerHTML = on ? `${icon('check')} Done on paper · inked in` : 'I drew and explained it on paper'; const nx = el.querySelector('[data-next]'); if (nx && !root) nx.hidden = !on; };
+      const label = () => { const on = !!learnt()[id]; tick.setAttribute('aria-pressed', String(on)); tick.innerHTML = on ? `${icon('check')} Done on paper · inked in` : M.tick || 'I drew and explained it on paper'; const nx = el.querySelector('[data-next]'); if (nx && !root) nx.hidden = !on; };
       label();
       tick.addEventListener('click', () => {
         store.saveProgress((p) => { const done = { ...(p[M.progress] || {}) }; p[M.progress] = done; if (done[id]) delete done[id]; else done[id] = new Date().toISOString().slice(0, 10); return p; });
@@ -178,7 +181,7 @@ export async function building(route) {
         b.disabled = true;
         try { await request({ kind: 'upgrade', cls: M.cls, ref: `${M.ref}${id}`, title: `${M.name} · ${me.t}`, note: `Go deeper: ${b.dataset.deeper}` }); toast('Requested. The next run adds the layer.'); b.textContent = 'Asked for'; } catch (err) { toast(err.message); b.disabled = false; }
       });
-      if (node?.ripples) ripple(box, node.ripples);
+      if (node?.ripples) ripple(box, node.ripples, M);
       const word = el.querySelector('[data-word]');
       if (word) import('../dictionary.js').then(async (d) => { const e = await d.getEntry(me.w, M.wordBook); if (e) { word.innerHTML = d.entryHtml(e, { subject: M.wordSubject }); word.hidden = false; } });
       const ask = el.querySelector('[data-ask]');
@@ -190,14 +193,14 @@ export async function building(route) {
 }
 
 /* ---------- "What happens if…": one change followed through the whole map ---------- */
-function rippleHtml(list) {
+function rippleHtml(list, M) {
   return `<section class="hb__ripple" data-ripple aria-label="What happens if">
-    <div data-rp-pick><h2 class="hb__rp-h">What happens if…</h2><p class="t-footnote t-2">Pick one, and follow it from place to place on the map.</p>
+    <div data-rp-pick><h2 class="hb__rp-h">What happens if…</h2><p class="t-footnote t-2">${M.ripplePick || 'Pick one, and follow it from place to place on the map.'}</p>
       <div class="hb__rp-list">${list.map((r, i) => `<button class="hb__rp-go pressable" type="button" data-rp="${i}">${esc(r.title)}${icon('chevronRight', { size: 16 })}</button>`).join('')}</div></div>
     <div class="hb__rp-run" data-rp-run aria-live="polite" hidden></div></section>`;
 }
 /** Guess on paper first, then one tap per step: the place lights up on the map and the panel stays at the bottom of the screen. */
-function ripple(box, list) {
+function ripple(box, list, M) {
   const host = box.querySelector('[data-ripple]'), pickEl = host.querySelector('[data-rp-pick]'), run = host.querySelector('[data-rp-run]'), art = box.querySelector('.hb__zoom');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches, how = still ? 'auto' : 'smooth';
   const g = (id) => art.querySelector(`[data-part="${id}"]`);
@@ -213,10 +216,10 @@ function ripple(box, list) {
     host.classList.toggle('is-on', !!r); pickEl.hidden = !!r; run.hidden = !r; paint();
     if (!r) return;
     const n = r.steps.length, end = k >= n;
-    const text = k < 0 ? 'Guess first. On paper, write which places will feel it, and in what order.' : end ? r.end : r.steps[k].text;
+    const text = k < 0 ? M.rippleGuess || 'Guess first. On paper, write which places will feel it, and in what order.' : end ? r.end : r.steps[k].text;
     run.innerHTML = `<div class="hb__rp-top"><span class="t-footnote t-2">${esc(r.title)}${k >= 0 && !end ? ` · ${k + 1} of ${n}` : ''}</span><button class="btn btn--plain btn--sm" type="button" data-rp-close>Close</button></div>
       <p class="hb__rp-t">${k >= 0 && !end ? `<b>${esc(g(r.steps[k].at).getAttribute('aria-label'))}.</b> ` : end ? '<b>On paper.</b> ' : ''}${esc(text)}</p>
-      ${end ? '<p class="t-footnote t-3">This is the usual direction, not a law. Real economies get several shocks at once.</p>' : ''}
+      ${end ? `<p class="t-footnote t-3">${M.rippleNote || 'This is the usual direction, not a law. Real economies get several shocks at once.'}</p>` : ''}
       <div class="hb__rp-nav">${k >= 0 ? '<button class="btn btn--secondary btn--sm" type="button" data-rp-back>Back</button>' : ''}<button class="btn btn--unit btn--sm" type="button" data-rp-next>${k < 0 ? 'Start' : end ? 'Done' : k === n - 1 ? 'And now?' : 'Next'}</button></div>`;
   };
   const close = () => { r = null; k = -1; draw(); pickEl.scrollIntoView({ block: 'center', behavior: how }); };
