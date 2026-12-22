@@ -35,7 +35,7 @@ export async function chapter(route) {
   if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
-  if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch }); }
+  if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch, quick: route.extra === 'quick' }); }
   if (route.tab === 'quiz') { const { quizChapter } = await import('./quiz.js'); return quizChapter({ cls, stream, sub, unit, ch, type: route.extra || 'all' }); }
   if (route.tab === 'formulas') route = { ...route, tab: 'mustknow' }; // old links
   if (route.tab === 'mynotes') route = { ...route, tab: null, openHighlights: true }; // old links: the sheet now
@@ -106,7 +106,7 @@ async function renderTab(tab, ctx) {
       const { cardsFrom, summary } = await import('../recall.js');
       const n = cardsFrom(src, { subject: sub.id, chapter: ch.id }).length;
       const due = summary().byChapter[key]?.due || 0;
-      panel.innerHTML = `<div class="card card--tint row mb-4" style="--unit:#${unit.colour}"><span class="list__leading">${icon('bolt')}</span><div class="grow"><div class="t-headline">Recall this chapter</div><div class="t-2 t-footnote">${n} lines${n > 25 ? ', 25 a round' : ''}${due ? ` · <strong>${due} due today</strong>` : ''} · about ${Math.max(1, Math.ceil(Math.min(n, 25) / 4))} min</div></div><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'recall')}">Start</a></div>${ch.items?.cards ? `<div class="row mb-4" style="gap:var(--s-2)">${cardsButton(ctx)}</div>` : ''}`;
+      panel.innerHTML = `<div class="card card--tint row mb-4" style="--unit:#${unit.colour}"><span class="list__leading">${icon('bolt')}</span><div class="grow"><div class="t-headline">${hindiBook(sub) ? 'झटपट पंक्तियाँ' : 'Quick lines'}</div><div class="t-2 t-footnote">${n} lines${n > 25 ? ', 25 a round' : ''}${due ? ` · <strong>${due} due today</strong>` : ''} · about ${Math.max(1, Math.ceil(Math.min(n, 25) / 4))} min</div></div><a class="btn btn--unit btn--sm" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'recall')}">Start</a></div>${ch.items?.cards ? `<div class="row mb-4" style="gap:var(--s-2)">${cardsButton(ctx)}</div>` : ''}`;
       if (ctx.deep) dropSection(node, /^Most-repeated/i);
       // School years (Class 9, 11) have no board paper: the same section reads "Most-asked questions" there.
       else if (/^(9|11)$/.test(ctx.cls.id)) for (const h of node.querySelectorAll('h2')) if (/^Most-repeated board questions/i.test(h.textContent)) h.textContent = 'Most-asked questions';
