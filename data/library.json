@@ -4,6 +4,34 @@
  "rule": "Full text only for works free in India (author and translator died more than 60 years ago) and in the US (published more than 95 years ago); see CLAUDE.md §4f.",
  "shelves": [
   {
+   "id": "en-stories",
+   "lang": "en",
+   "level": "stories",
+   "title": "Short stories",
+   "note": "A whole world in a few pages."
+  },
+  {
+   "id": "en-poems",
+   "lang": "en",
+   "level": "poems",
+   "title": "Poems",
+   "note": "Read them aloud, slowly, twice."
+  },
+  {
+   "id": "en-articles",
+   "lang": "en",
+   "level": "articles",
+   "title": "Articles and essays",
+   "note": "Short pieces that change how you see one thing. Tap a title to read it."
+  },
+  {
+   "id": "en-books",
+   "lang": "en",
+   "level": "books",
+   "title": "Books and plays",
+   "note": "Whole books, plays and our own summaries, for longer evenings."
+  },
+  {
    "id": "en-pieces",
    "lang": "en",
    "level": "pieces",
@@ -44,6 +72,34 @@
    "level": "beyond",
    "title": "Beyond school",
    "note": "Classics worth reading for their own sake."
+  },
+  {
+   "id": "hi-stories",
+   "lang": "hi",
+   "level": "stories",
+   "title": "कहानियाँ",
+   "note": "कुछ ही पन्नों में एक पूरी दुनिया।"
+  },
+  {
+   "id": "hi-poems",
+   "lang": "hi",
+   "level": "poems",
+   "title": "कविताएँ",
+   "note": "धीरे-धीरे, बोलकर, दो बार पढ़िए।"
+  },
+  {
+   "id": "hi-articles",
+   "lang": "hi",
+   "level": "articles",
+   "title": "लेख और निबंध",
+   "note": "छोटे लेख, जो किसी एक बात को नई नज़र से दिखाते हैं। पढ़ने के लिए शीर्षक छुइए।"
+  },
+  {
+   "id": "hi-books",
+   "lang": "hi",
+   "level": "books",
+   "title": "किताबें, महाकाव्य और नाटक",
+   "note": "लंबी शामों के लिए पूरी किताबें, महाकाव्य और नाटक।"
   },
   {
    "id": "hi-pieces",
@@ -3977,7 +4033,7 @@
    "id": "walden",
    "title": "Walden",
    "lang": "en",
-   "kind": "essay",
+   "kind": "memoir",
    "year": 1854,
    "shelves": [
     "en-beyond"
