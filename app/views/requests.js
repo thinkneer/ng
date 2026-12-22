@@ -43,6 +43,7 @@ export async function requests(route) {
 }
 
 function where(r, idx) {
+  if (r.ref.startsWith('building/')) return { label: 'HVAC building', href: `#/hvac/building/${r.ref.slice(9)}` };
   if (r.ref.startsWith('library/')) return { label: 'Library', href: `#/library/book/${r.ref.slice(8).split('#')[0]}` };
   const cls = idx.classes.find((c) => c.id === r.class);
   if (!cls) return { label: '', href: '' };

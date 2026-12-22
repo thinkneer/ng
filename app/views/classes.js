@@ -125,7 +125,7 @@ export async function subjectsOf(route) {
     return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS || store.get('session', null)?.role === 'admin' ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
   });
   return {
-    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? `#/${doorOf(cls.id)}` : `#/${cls.id}`,
+    title, largeTitle: true, tab: 'subjects', back: cls.id === 'hvac' ? '#/hvac' : streamless(cls.id) ? `#/${doorOf(cls.id)}` : `#/${cls.id}`,
     html: html`${largeTitle(title, { eyebrow: live ? 'Subjects' : 'Coming soon' })}
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}

@@ -1,0 +1,98 @@
+{
+ "id": "insulation",
+ "in": "ahu",
+ "title": "Panel insulation",
+ "line": "PUF wins on heat and weight, mineral wool on fire and sound.",
+ "figure": {
+  "at": "ahu-book/ch-03",
+  "id": "ch03-panel"
+ },
+ "parts": [
+  {
+   "id": "panel-outer-skin",
+   "title": "Outer skin",
+   "line": "Pre-painted galvanised steel as standard; carries weather and knocks.",
+   "at": [
+    290,
+    48
+   ]
+  },
+  {
+   "id": "panel-core",
+   "title": "Insulation core",
+   "line": "PUF, PIR or mineral wool; sets the U-value, fire behaviour and sound.",
+   "read": [
+    "ahu-book/ch-03#PUF, PIR and mineral wool side by side"
+   ],
+   "at": [
+    280,
+    92
+   ]
+  },
+  {
+   "id": "panel-inner-skin",
+   "title": "Inner skin",
+   "line": "Faces the air stream; galvanised as standard, stainless in wet or hygienic sections.",
+   "at": [
+    305,
+    136
+   ]
+  },
+  {
+   "id": "thermal-break",
+   "title": "Thermal break",
+   "line": "Nylon strip splitting the profile; it decides the coldest outer spot.",
+   "read": [
+    "ahu-book/ch-03#Where a casing sweats: thermal bridges"
+   ],
+   "at": [
+    52,
+    92
+   ]
+  },
+  {
+   "id": "frame-profile",
+   "title": "Frame profile",
+   "line": "Extruded aluminium; without a break it is a straight heat path.",
+   "at": [
+    40,
+    132
+   ]
+  },
+  {
+   "id": "panel-gasket",
+   "title": "Gasket",
+   "line": "Seals panel to frame; it sets the casing's air leakage class.",
+   "at": [
+    80,
+    40
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-03#The double-skin panel, layer by layer",
+  "ahu-book/ch-03#Heat through a panel: the U-value",
+  "ahu-book/ch-03#Where a casing sweats: thermal bridges",
+  "ahu-book/ch-03#PUF, PIR and mineral wool side by side",
+  "ahu-book/ch-03#Fire: who decides, and what to ask for",
+  "ahu-book/ch-03#Air leakage: the heat gain you forget"
+ ],
+ "site": [
+  "ahu-book/ch-03#Site walk",
+  "ahu-book/ch-03#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-03"
+ ],
+ "links": [
+  {
+   "to": "panel-skins",
+   "why": "the two sheets that hold it"
+  },
+  {
+   "to": "codes-rulebook",
+   "why": "fire rules often choose the core"
+  }
+ ],
+ "paper": "Draw a panel joint and mark the coldest spot on the outside."
+}

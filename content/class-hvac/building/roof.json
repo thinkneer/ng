@@ -1,0 +1,117 @@
+{
+ "id": "roof",
+ "in": "building",
+ "title": "Air-cooled chiller",
+ "line": "Takes heat out of the water that runs through the building and gives it to the outdoor air.",
+ "parts": [
+  {
+   "id": "water-connections",
+   "title": "Water in and out",
+   "line": "Warm water enters, cold water leaves; the sensors and flow switch sit here.",
+   "read": [
+    "chiller-book/ch-01#Reading a chiller from its water connections"
+   ]
+  },
+  {
+   "id": "evaporator",
+   "title": "Evaporator",
+   "line": "Refrigerant boils here and takes its heat from the water.",
+   "read": [
+    "chiller-book/ch-00#The cycle in four steps",
+    "rac-iitkgp/ch-22",
+    "rac-iitkgp/ch-23"
+   ]
+  },
+  {
+   "id": "compressor",
+   "title": "Compressor",
+   "line": "Lifts the refrigerant vapour to a pressure where the hot outdoor air can cool it.",
+   "read": [
+    "hvac-mastery/ch-37#The compressors: scroll, screw, centrifugal",
+    "chiller-book/ch-01#The family, sorted by compressor",
+    "rac-iitkgp/ch-18",
+    "rac-iitkgp/ch-19",
+    "rac-iitkgp/ch-20",
+    "rac-iitkgp/ch-21"
+   ]
+  },
+  {
+   "id": "condenser-coil",
+   "title": "Condenser coils",
+   "line": "The refrigerant turns back to liquid here and gives its heat to the air.",
+   "read": [
+    "chiller-book/ch-00#The air carries the heat away",
+    "rac-iitkgp/ch-22",
+    "rac-iitkgp/ch-23"
+   ]
+  },
+  {
+   "id": "condenser-fans",
+   "title": "Condenser fans",
+   "line": "Pull outdoor air through the coils and blow it up and away.",
+   "read": [
+    "chiller-book/ch-00#The air carries the heat away"
+   ]
+  },
+  {
+   "id": "expansion-valve",
+   "title": "Expansion valve",
+   "line": "Drops the liquid to low pressure, so it can boil cold.",
+   "read": [
+    "rac-iitkgp/ch-24",
+    "chiller-book/ch-00#The cycle in four steps"
+   ]
+  },
+  {
+   "id": "refrigerant",
+   "title": "Refrigerant",
+   "line": "The fluid that carries the heat round the circuit.",
+   "read": [
+    "hvac-mastery/ch-37#Refrigerants: what a chiller will run on for twenty years",
+    "rac-iitkgp/ch-26",
+    "hvac-history/ch-05#From ozone to climate: HCFCs, HFCs and Kigali"
+   ]
+  },
+  {
+   "id": "chiller-panel",
+   "title": "Power and control panel",
+   "line": "Starters or drives and the controller, sitting in the sun.",
+   "read": [
+    "chiller-book/ch-01#Fixed speed, inverter and steps of capacity"
+   ]
+  }
+ ],
+ "read": [
+  "chiller-book/ch-01#What every air-cooled chiller has",
+  "chiller-book/ch-00#Heat in, heat out, and the price of lift",
+  "hvac-mastery/ch-37#What a chiller data sheet is telling you",
+  "hvac-mastery/ch-37#Lift: the number that rules every chiller",
+  "hvac-mastery/ch-37#Air-cooled or water-cooled in the Gulf",
+  "hvac-mastery/ch-37#Selecting a chiller for a Gulf project"
+ ],
+ "site": [
+  "hvac-mastery/ch-37#Faults you will meet in a Gulf summer",
+  "chiller-book/ch-01#Site walk",
+  "chiller-book/ch-01#Project file: the coastal hospital chillers"
+ ],
+ "problems": [
+  "chiller-book/ch-00",
+  "chiller-book/ch-01",
+  "hvac-mastery/ch-37"
+ ],
+ "links": [
+  {
+   "to": "plant-room",
+   "why": "sends its cold water down to the pumps"
+  },
+  {
+   "to": "cooling-coil",
+   "why": "the cold water ends its trip in this coil"
+  },
+  {
+   "to": "gulf-climate",
+   "why": "a hotter day means more lift and less capacity"
+  }
+ ],
+ "paper": "Draw the chiller from the side and trace the heat: water, evaporator, compressor, condenser coil, sky."
+}

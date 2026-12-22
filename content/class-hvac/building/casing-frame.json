@@ -1,0 +1,99 @@
+{
+ "id": "casing-frame",
+ "in": "ahu",
+ "title": "Frame, base and doors",
+ "line": "A casing leaks at its joints, not its panels.",
+ "figure": {
+  "at": "ahu-book/ch-02",
+  "id": "ch02-door"
+ },
+ "parts": [
+  {
+   "id": "door-hinge",
+   "title": "Hinge",
+   "line": "Lift-off or fixed; stainless or nylon on coastal units.",
+   "at": [
+    40,
+    57
+   ]
+  },
+  {
+   "id": "door-handle",
+   "title": "Handle",
+   "line": "Lever or lockable; at least two on a tall door so it seals along its length.",
+   "at": [
+    132,
+    81
+   ]
+  },
+  {
+   "id": "door-viewport",
+   "title": "Viewport",
+   "line": "Toughened or double glass to see the filter or fan without opening.",
+   "at": [
+    90,
+    70
+   ]
+  },
+  {
+   "id": "door-light",
+   "title": "Inside light",
+   "line": "Lets you inspect through the viewport; sealed fitting, switched outside.",
+   "at": [
+    77,
+    129
+   ]
+  },
+  {
+   "id": "door-gasket",
+   "title": "Door gasket",
+   "line": "EPDM or silicone; it sets the door's leakage and wears first.",
+   "read": [
+    "ahu-book/ch-02#Gaskets: where the leaks live"
+   ],
+   "at": [
+    112,
+    175
+   ]
+  },
+  {
+   "id": "door-inward",
+   "title": "Inward-opening door",
+   "line": "Pressure behind it pushes it shut; outward-opening doors here need a safety catch.",
+   "at": [
+    265,
+    122
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-02#The frame: profiles, corners and frameless casings",
+  "ahu-book/ch-02#The base frame and what stands on it",
+  "ahu-book/ch-02#Access doors, hinges and handles",
+  "ahu-book/ch-02#Gaskets: where the leaks live",
+  "ahu-book/ch-02#EN 1886: how a casing is tested",
+  "ahu-book/ch-02#Leakage and filter bypass: L and F classes"
+ ],
+ "site": [
+  "ahu-book/ch-02#Site walk",
+  "ahu-book/ch-02#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-02"
+ ],
+ "links": [
+  {
+   "to": "filters",
+   "why": "a gap here lets dust round them"
+  },
+  {
+   "to": "insulation",
+   "why": "the frame is the cold bridge"
+  },
+  {
+   "to": "drain-pan",
+   "why": "needs height under the unit"
+  }
+ ],
+ "paper": "Draw a door on the suction side and one on the pressure side, with the way each opens and why."
+}

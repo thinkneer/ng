@@ -1,0 +1,109 @@
+{
+ "id": "ahu",
+ "in": "building",
+ "title": "Fresh-air handling unit",
+ "line": "Five jobs in one box, in the order the air meets them: let air in, clean it, recover energy, cool and dry it, move it.",
+ "parts": [
+  {
+   "id": "air-intake",
+   "title": "Air intake",
+   "line": "Keeps out rain, birds and most of the sand."
+  },
+  {
+   "id": "dampers",
+   "title": "Dampers",
+   "line": "Shut the unit off and set the fresh-air flow."
+  },
+  {
+   "id": "filters",
+   "title": "Filters",
+   "line": "Catch the dust, and protect the wheel, the coil and the people."
+  },
+  {
+   "id": "heat-recovery",
+   "title": "Heat-recovery wheel",
+   "line": "Swaps heat and moisture between exhaust and fresh air."
+  },
+  {
+   "id": "cooling-coil",
+   "title": "Cooling coil",
+   "line": "Cools the air and pulls the water out of it."
+  },
+  {
+   "id": "drain-pan",
+   "title": "Drain pan and trap",
+   "line": "Catches the condensate and lets it out without letting air in."
+  },
+  {
+   "id": "fans",
+   "title": "Fans and motors",
+   "line": "Give the pressure for the unit and the ducts."
+  },
+  {
+   "id": "silencers",
+   "title": "Silencer",
+   "line": "Takes the fan noise out before the duct."
+  },
+  {
+   "id": "fire-dampers",
+   "title": "Fire damper",
+   "line": "Closes the duct in a fire."
+  },
+  {
+   "id": "casing-frame",
+   "title": "Frame, base and doors",
+   "line": "Hold the box together, and are where it leaks."
+  },
+  {
+   "id": "insulation",
+   "title": "Panel insulation",
+   "line": "PUF or mineral wool between two skins."
+  },
+  {
+   "id": "panel-skins",
+   "title": "Panel skins",
+   "line": "Galvanised, painted or stainless steel: what the salt air meets."
+  },
+  {
+   "id": "ahu-controls",
+   "title": "Power and controls",
+   "line": "Panel, drives, sensors and the points the BMS reads."
+  }
+ ],
+ "read": [
+  "ahu-book/ch-01#Five jobs in one box",
+  "ahu-book/ch-01#The family: which unit does which job",
+  "ahu-book/ch-01#Why the Gulf FAHU is the hard one",
+  "ahu-book/ch-01#The order of the sections, and why",
+  "ahu-book/ch-01#Sizing the box: face velocity",
+  "ahu-book/ch-01#Reading a unit: the GA drawing and the section list",
+  "ahu-book/ch-15#What a selection printout contains"
+ ],
+ "site": [
+  "ahu-book/ch-01#Site walk",
+  "ahu-book/ch-16#Installation",
+  "ahu-book/ch-17#A method for any fault",
+  "ahu-book/ch-01#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-01",
+  "ahu-book/ch-15",
+  "ahu-book/ch-16",
+  "ahu-book/ch-17"
+ ],
+ "links": [
+  {
+   "to": "plant-room",
+   "why": "sends the chilled water for the coil"
+  },
+  {
+   "to": "air-side",
+   "why": "takes the air this unit has dried"
+  },
+  {
+   "to": "bms",
+   "why": "reads and commands it"
+  }
+ ],
+ "paper": "Draw the unit from memory in airflow order, nine sections, and write one word under each for its job."
+}

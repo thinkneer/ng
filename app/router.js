@@ -2,6 +2,7 @@
 //   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
 //   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
+//   #/hvac = #/hvac/building[/<part>]  the building cut open, part inside part (admin only)   #/hvac/books  its books on a shelf
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
 //   #/<class>[/<stream>]/<subject>   chapter list
@@ -17,6 +18,8 @@ export function parseHash(hash = location.hash) {
   const top = seg[0];
   if (/^(9|10|11|12|hvac|feynman|ielts|languages|ai|economics)$/.test(top)) {
     const classId = top;
+    if (classId === 'hvac' && (!seg[1] || seg[1] === 'building')) return { name: 'building', classId, part: seg[2] || 'building', seg };
+    if (classId === 'hvac' && seg[1] === 'books') return { name: 'subjects-of', classId, streamId: 'general', seg };
     let i = 1;
     let streamId = 'general';
     // AI is one road of milestones (app/road.js); its two earlier books keep their own routes below.

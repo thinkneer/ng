@@ -1,0 +1,88 @@
+{
+ "id": "fire-dampers",
+ "in": "ahu",
+ "title": "Fire damper",
+ "line": "Heat melts a link, a spring drops the curtain, and the wall is whole again.",
+ "figure": {
+  "at": "ahu-book/ch-13",
+  "id": "ch13-fd"
+ },
+ "parts": [
+  {
+   "id": "fd-curtain",
+   "title": "Folded curtain",
+   "line": "Interlocking steel blades that drop across the sleeve when released; closing springs help in vertical or horizontal mounting.",
+   "at": [
+    172,
+    45
+   ]
+  },
+  {
+   "id": "fd-link",
+   "title": "Fusible link",
+   "line": "Melts at its rated temperature and releases the curtain; must be a listed link of the same rating if replaced.",
+   "at": [
+    205,
+    74
+   ]
+  },
+  {
+   "id": "fd-sleeve",
+   "title": "Sleeve",
+   "line": "The steel tube the damper sits in, through the fire separation; part of the tested assembly.",
+   "read": [
+    "ahu-book/ch-13#Installation is part of the rating"
+   ],
+   "at": [
+    120,
+    48
+   ]
+  },
+  {
+   "id": "fd-angle",
+   "title": "Retaining angle",
+   "line": "Steel angles on both faces that fix the sleeve to the wall or slab, leaving the tested gap.",
+   "read": [
+    "ahu-book/ch-13#Installation is part of the rating"
+   ],
+   "at": [
+    115,
+    128
+   ]
+  },
+  {
+   "id": "fd-access-door",
+   "title": "Access door",
+   "line": "In the duct beside the damper, to inspect, test and reset it.",
+   "at": [
+    260,
+    152
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-13#Fire dampers, part by part",
+  "ahu-book/ch-13#Smoke dampers and duct smoke detectors",
+  "ahu-book/ch-13#Reading the ratings: UL and EN",
+  "ahu-book/ch-13#The FAHU in a fire: static or dynamic?",
+  "ahu-book/ch-13#Installation is part of the rating"
+ ],
+ "site": [
+  "ahu-book/ch-13#Site walk",
+  "ahu-book/ch-13#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-13"
+ ],
+ "links": [
+  {
+   "to": "duct-smoke-detector",
+   "why": "sends the signal that stops the fan"
+  },
+  {
+   "to": "codes-rulebook",
+   "why": "the authority decides which rating counts"
+  }
+ ],
+ "paper": "Draw the damper in its wall: sleeve, angles, gap, link and curtain."
+}

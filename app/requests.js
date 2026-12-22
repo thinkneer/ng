@@ -167,7 +167,7 @@ async function finishedBox(host, st, { key, name, cls = null, stream = null, sub
 
 /** Upgrade a written chapter or a book: the admin says in his own words what is needed (more pictures, a harder
  *  problem, a missing section…). Any number may be open at once; the run does them in order. */
-export async function upgradeBox(host, { cls = null, stream = null, sub = null, ch = null, ref = '', label, title }) {
+export async function upgradeBox(host, { cls = null, stream = null, sub = null, ch = null, ref = '', label, title, head = 'Ask for an upgrade', hint = 'e.g. a picture for the cooling tower, two deeper problems, explain the second law more slowly' }) {
   if (!host || !canRequest()) return;
   const mine = (r) => r.kind === 'upgrade' && r.class === (cls?.id || '') && r.subject === (sub?.id || '') && r.chapter === (ch?.id || '') && r.ref === ref;
   let opened = false;
@@ -177,10 +177,10 @@ export async function upgradeBox(host, { cls = null, stream = null, sub = null, 
     const box = host.querySelector('details');
     if (box) opened = box.open;
     host.innerHTML = `<details class="req req--up card"${opened ? ' open' : ''}>
-      <summary><span class="req__k">${icon('lock', { size: 14 })} Only you see this</span><span class="t-headline">Ask for an upgrade</span><span class="t-footnote t-2">${open.length ? `${open.length} asked, waiting for the next run` : `Say what ${esc(label)} needs`}</span></summary>
+      <summary><span class="req__k">${icon('lock', { size: 14 })} Only you see this</span><span class="t-headline">${esc(head)}</span><span class="t-footnote t-2">${open.length ? `${open.length} asked, waiting for the next run` : `Say what ${esc(label)} needs`}</span></summary>
       ${open.length ? `<ul class="req__asked">${open.map((r) => `<li><span>${esc(r.note)}</span> <span class="t-3">${fmt(r.created_at)}</span> <button class="btn btn--plain btn--sm" type="button" data-req="cancel" data-id="${esc(r.id)}">Cancel</button></li>`).join('')}</ul>` : ''}
       <label class="req__label t-footnote" for="req-up-${esc(ch?.id || 'book')}">What is needed</label>
-      <textarea id="req-up-${esc(ch?.id || 'book')}" class="req__note" rows="3" maxlength="500" placeholder="e.g. a picture for the cooling tower, two deeper problems, explain the second law more slowly"></textarea>
+      <textarea id="req-up-${esc(ch?.id || 'book')}" class="req__note" rows="3" maxlength="500" placeholder="${esc(hint)}"></textarea>
       <div class="row mt-3" style="gap:var(--s-2)"><button class="btn btn--unit btn--sm" type="button" data-req="ask">Request upgrade</button><a class="btn btn--plain btn--sm" href="#/requests">All requests</a></div>
       ${missingNote(st)}</details>`;
     wire(host.firstElementChild, {
@@ -195,6 +195,37 @@ export async function upgradeBox(host, { cls = null, stream = null, sub = null, 
   };
   live(host, draw);
   await draw();
+}
+
+/** A part of the HVAC building (app/views/building.js) that has no drawing of its own yet: one tap asks for it, with an
+ *  optional note. Kept as an upgrade with ref building/<part>, so no database step is needed. */
+export async function partRequest(host, { id, title, path }) {
+  if (!host || !canRequest()) return;
+  const draw = async () => {
+    let st; try { st = await list(); } catch { return; }
+    const a = openFor(st.rows, (r) => r.kind === 'upgrade' && r.ref === `building/${id}`);
+    host.innerHTML = `<section class="req card" aria-label="Request this part">
+      <p class="t-headline" role="heading" aria-level="2">${a ? 'Asked for' : 'Open this part up'}</p>
+      ${a ? `<p class="t-footnote t-2 mt-1">Requested ${fmt(a.created_at)}${a.note && a.note !== PART_NOTE ? ` · “${esc(a.note)}”` : ''}. The next run draws it, with its own parts inside.</p>
+          <div class="row mt-3" style="gap:var(--s-2)"><a class="btn btn--plain btn--sm" href="#/requests">All requests</a><button class="btn btn--plain btn--sm" type="button" data-req="cancel" data-id="${esc(a.id)}">Cancel request</button></div>`
+        : `<p class="t-footnote t-2 mt-1">Ask, and the next run adds a new layer: its own drawing, the parts inside it, how it works, what fails on site and what it connects to.</p>
+          <label class="req__label t-footnote" for="req-part">What matters most to you (optional)</label>
+          <input id="req-part" class="req__note" type="text" maxlength="300" placeholder="e.g. materials on the Gulf market, how to size it" autocomplete="off">
+          <div class="row mt-3"><button class="btn btn--unit btn--sm" type="button" data-req="ask">Request ${esc(title)}</button></div>`}
+      ${missingNote(st)}</section>`;
+    wire(host.firstElementChild, {
+      ask: async () => { await request({ kind: 'upgrade', cls: 'hvac', ref: `building/${id}`, title: `HVAC building · ${path}`, note: host.querySelector('#req-part').value.trim() || PART_NOTE }); toast('Requested. The next run draws it.'); },
+      cancel: async (b) => { await setStatus(b.dataset.id, 'discarded'); toast('Request cancelled'); },
+    });
+  };
+  live(host, draw);
+  await draw();
+}
+const PART_NOTE = 'Draw this part and open the parts inside it.';
+/** Parts of the building with an open request (ids). */
+export async function askedParts() {
+  if (!canRequest()) return new Set();
+  try { return new Set((await list()).rows.filter((r) => r.status === 'open' && r.ref.startsWith('building/')).map((r) => r.ref.slice(9))); } catch { return new Set(); }
 }
 
 /** End of a Library book read in full (Alice…): an upgrade, and what to read next. */
