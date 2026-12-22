@@ -238,7 +238,7 @@ async function detail(id) {
     // subjects
     html += `<div class="list__header" style="padding-left:0">Subjects</div><div class="list mb-4">${(sm.subjects || []).map((s) => {
       const info = sub(s.id);
-      return `<div class="list__item has-leading"><span class="list__leading" style="--unit:#${esc(info.colour)}">${esc((info.short || info.name).slice(0, 2))}</span><span class="list__body"><span class="list__title">${esc(info.name)}</span><span class="list__sub">${s.read}/${s.chapters} read · ${s.revised} revised · ${s.learnt} recall learnt${s.paper ? ` · ${s.paper} on paper` : ''}</span></span></div>`;
+      return `<div class="list__item has-leading"><span class="list__leading" style="--unit:#${esc(info.colour)}">${esc((info.short || info.name).slice(0, 2))}</span><span class="list__body"><span class="list__title">${esc(info.name)}</span><span class="list__sub">${s.read}/${s.chapters} read · ${s.revised} done · ${s.learnt} recall learnt${s.paper ? ` · ${s.paper} on paper` : ''}</span></span></div>`;
     }).join('') || '<div class="list__item t-2">No subjects</div>'}</div>`;
     // mistakes
     const ms = [...(sm.mistakes || [])].reverse();

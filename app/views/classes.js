@@ -1,6 +1,7 @@
 import { html, raw, icon, largeTitle, listItem, esc, toast, haptic, cover } from '../ui.js';
 import { data, routeFor, streamless, CAREER, doorOf, toolsOf } from '../data.js';
 import { store } from '../store.js';
+import { chapterRows } from './steps.js';
 import { access, classLocked, subjectAllowed } from '../access.js';
 
 // Footnote under the subject shelf of each class after Class 12.
@@ -162,7 +163,6 @@ export async function language(route) {
   if (!cls) return notFound();
   const g = languagesOf(cls).find((x) => x.f === route.lang);
   if (!g) return notFound();
-  const progress = store.progress() || {};
   const books = []; // { book, tag, parts: [{ part, unit, chapters }], sub, stream }
   const other = [];
   for (const { sub, stream } of g.subs) {
@@ -177,17 +177,16 @@ export async function language(route) {
     }
   }
   const live = (sub, stream) => sub.status === 'live' && stream.status === 'live';
-  const row = (c, u, sub, stream, part) => {
-    const avail = [c.items?.cards && `${c.cards} cards`, c.items?.questions && `${c.questions} Qs`].filter(Boolean);
-    const done = progress.tracker?.[`${sub.id}/${c.id}`]?.R1 ? '<span class="badge badge--live" title="Revised once">R1</span>' : '';
-    return String(listItem({ href: routeFor(cls.id, stream.id, sub.id, c.id), title: c.title, sub: esc([part, ...avail].filter(Boolean).join(' · ')), leading: esc(String(c.number ?? '')), leadingStyle: `--unit:#${u.colour || sub.colour || '7A8699'}`, trailing: done }));
-  };
   const section = (b) => {
-    const ready = [], coming = [];
-    for (const { part, unit } of b.parts) for (const c of unit.chapters) (data.chapterReady(c) && live(b.sub, b.stream) ? ready : coming).push({ c, unit, part });
-    const multi = b.parts.length > 1;
+    const coming = [];
+    // a book in parts (prose, poetry) names each part above its own chapters
+    const lists = b.parts.map(({ part, unit }) => {
+      const ready = [];
+      for (const c of unit.chapters) (data.chapterReady(c) && live(b.sub, b.stream) ? ready : coming).push({ ch: c, c, unit });
+      return ready.length ? `${part && b.parts.length > 1 ? `<h3 class="list__header">${esc(part)}</h3>` : ''}${chapterRows({ cls, stream: b.stream, sub: b.sub }, ready)}` : '';
+    }).join('');
     return `<div class="section-head"><h2>${esc(b.book)} <span class="badge">${esc(b.tag)}</span></h2></div>
-      ${ready.length ? `<div class="list">${ready.map(({ c, unit, part }) => row(c, unit, b.sub, b.stream, multi ? part.replace(/^./, (x) => x.toUpperCase()) : '')).join('')}</div>` : ''}
+      ${lists}
       ${coming.length ? `<p class="coming-line t-footnote t-2"><span class="badge badge--soon">Coming</span> ${coming.map(({ c }) => esc(c.title)).join(' &nbsp;·&nbsp; ')}</p>` : ''}`;
   };
   const exams = await data.examsFor(cls.id, g.subs[0].stream.id).catch(() => null);

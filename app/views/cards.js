@@ -60,7 +60,7 @@ export async function cardsRoute(route) {
   const dueCards = await cardsByUid(due, subjects);
   const seen = new Set(); const cards = [];
   for (const c of [...dueCards, ...session(current, { max: 15 })]) if (!seen.has(c.uid)) { seen.add(c.uid); cards.push(c); }
-  return deck({ title: 'Cards for today', cards, back: '#/home', recall: true, empty: 'No cards for today', emptyText: 'Open a chapter and tap its coloured number to go through its cards.' });
+  return deck({ title: 'Cards for today', cards, back: '#/home', recall: true, empty: 'No cards for today', emptyText: 'Read a chapter and its cards come next.' });
 }
 
 /** The swipe deck. `start` opens at that card; `plain` hides Recall mode and the heart (decks outside the chapters, e.g. Mind tools).

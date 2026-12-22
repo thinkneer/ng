@@ -9,6 +9,7 @@ import { html, raw, icon, esc, emptyState, haptic, paperBox } from '../ui.js';
 import { data, routeFor, depthFirst } from '../data.js';
 import { paperDone, setPaperDone } from '../blocks/kit.js';
 import { store } from '../store.js';
+import { state } from '../steps.js';
 
 const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '').slice(0, 48);
 
@@ -138,8 +139,8 @@ export async function subjectStories({ cls, stream, sub }) {
 
 // Words on the roadmap page; roadmap.json → lang picks the set (Hindi books are read in Hindi).
 const RM_WORDS = {
-  en: { title: 'Roadmap', ch: 'Ch', soon: 'soon', being: 'Being written', chapters: 'Chapters', written: (a, b) => `${a} of ${b} written`, learn: 'First principles you build', solve: 'Problems you will be able to solve', check: 'Checkpoint on paper · no clock', also: 'Read alongside', howTitle: 'How to work through a stage', paper: 'Try this on paper', here: 'You are here', reached: (n, t) => `You are on stage ${n} of ${t}.`, all: 'Every stage is done.', how: 'A stage is done when you have ticked L (learnt) on each of its chapters.' },
-  hi: { title: 'रोडमैप', ch: 'पाठ', soon: 'जल्द', being: 'लिखा जा रहा है', chapters: 'पाठ', written: (a, b) => `${b} में से ${a} लिखे गए`, learn: 'इस क़दम पर आप सीखेंगे', solve: 'इसके बाद आप कर सकेंगे', check: 'काग़ज़ पर जाँच · कोई घड़ी नहीं', also: 'साथ में पढ़ें (पुस्तकालय)', howTitle: 'हर क़दम पर कैसे चलें', paper: 'काग़ज़ पर करके देखिए', here: 'आप यहाँ हैं', reached: (n, t) => `आप ${t} में से क़दम ${n} पर हैं।`, all: 'सारे क़दम पूरे हो गए।', how: 'किसी क़दम के हर पाठ पर L (सीख लिया) लगाते ही वह क़दम पूरा माना जाता है।' },
+  en: { title: 'Roadmap', ch: 'Ch', soon: 'soon', being: 'Being written', chapters: 'Chapters', written: (a, b) => `${a} of ${b} written`, learn: 'First principles you build', solve: 'Problems you will be able to solve', check: 'Checkpoint on paper · no clock', also: 'Read alongside', howTitle: 'How to work through a stage', paper: 'Try this on paper', here: 'You are here', reached: (n, t) => `You are on stage ${n} of ${t}.`, all: 'Every stage is done.', how: 'A stage is done when you have read each of its chapters.' },
+  hi: { title: 'रोडमैप', ch: 'पाठ', soon: 'जल्द', being: 'लिखा जा रहा है', chapters: 'पाठ', written: (a, b) => `${b} में से ${a} लिखे गए`, learn: 'इस क़दम पर आप सीखेंगे', solve: 'इसके बाद आप कर सकेंगे', check: 'काग़ज़ पर जाँच · कोई घड़ी नहीं', also: 'साथ में पढ़ें (पुस्तकालय)', howTitle: 'हर क़दम पर कैसे चलें', paper: 'काग़ज़ पर करके देखिए', here: 'आप यहाँ हैं', reached: (n, t) => `आप ${t} में से क़दम ${n} पर हैं।`, all: 'सारे क़दम पूरे हो गए।', how: 'किसी क़दम के सारे पाठ पढ़ लेने पर वह क़दम पूरा माना जाता है।' },
 };
 
 /** …/<subject>/roadmap: a depth-first book's way through, stage by stage (admin decision, 12 Dec 2026).
@@ -150,9 +151,10 @@ export async function subjectRoadmap({ cls, stream, sub }) {
   const rm = await data.roadmap(sub).catch(() => null);
   const L = { ...(RM_WORDS[rm?.lang] || RM_WORDS.en), ...(rm?.rule ? { how: rm.rule } : {}) }; // a book may say what "done" means
   const chapters = new Map(data.allChapters(sub).map((c) => [c.id, c]));
-  const learnt = (id) => !!store.tracker(`${sub.id}/${id}`).L; // the L tick on a chapter's Must know / Problems tab
+  const p = store.progress();
+  const learnt = (id) => { const c = chapters.get(id); return !!c && state(sub, c, p).read; };
   const list = (title, items) => (items?.length ? `<div class="rm__label">${title}</div><ul class="rm__list">${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
-  // Where the learner has reached: a stage is done when every written chapter in it has its L tick.
+  // Where the learner has reached: a stage is done when every written chapter in it has been read.
   const done = (rm?.stages || []).map((st) => { const w = (st.chapters || []).filter((id) => chapters.get(id)?.items?.notes); return w.length > 0 && w.every(learnt); });
   const here = done.indexOf(false);
   const stages = (rm?.stages || []).map((st, i) => {

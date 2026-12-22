@@ -29,7 +29,7 @@ async function homeAndDoors(page) {
     await page.evaluate(async (ttLog) => {
       const { store } = await import('./app/store.js');
       const slot = [{ id: 'morning', start: '09:00', mins: 45, subject: 'physics' }];
-      store.saveProgress((p) => ({ ...p, recall: {}, mycards: [], timetable: { v: 1, session: 45, brk: 10, days: {}, slots: Object.fromEntries([0, 1, 2, 3, 4, 5, 6].map((d) => [d, slot])) }, tt_log: ttLog }));
+      store.saveProgress((p) => ({ ...p, tracker: {}, recall: {}, mycards: [], timetable: { v: 1, session: 45, brk: 10, days: {}, slots: Object.fromEntries([0, 1, 2, 3, 4, 5, 6].map((d) => [d, slot])) }, tt_log: ttLog }));
       store.set('reader.last', { cls: '12', stream: 'science', sub: 'physics', ch: 'ch-02', title: 'Potential', number: 2, subject: 'Physics', colour: '1F5FAD', f: 0, t: 1 });
     }, log);
     await page.goto(BASE + '#/home');
@@ -66,6 +66,28 @@ async function aiRoad(page) {
   say(/What you can do now/.test(end) && /all the road there is for now/.test(end) && !/Milestone 2/.test(end), `after passing: ${end}`);
 }
 
+/** The chapter list of a book: a name and one mark, done chapters in one folded line, the book's tools below; then Home at each step. */
+async function listAndSteps(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`lists: ${msg}`); };
+  const set = async (tracker, last = null) => {
+    await page.goto(BASE + '#/more');
+    await page.evaluate(async ([t, l]) => { const { store } = await import('./app/store.js'); store.saveProgress((p) => ({ ...p, tracker: t, paper: {}, recall: {}, mycards: [], timetable: null })); store.set('reader.last', l); store.set('reader.pos.physics/ch-02', 0); }, [tracker, last]);
+  };
+  await set({ 'physics/ch-01': { L: true, cards: '2026-12-01', paper: '2026-12-02', updated: '2026-12-02T08:00:00Z' }, 'physics/ch-02': { L: true, updated: '2026-12-03T08:00:00Z' } });
+  await page.goto(BASE + '#/12/science/physics'); await page.waitForSelector('.done-fold');
+  const got = await page.evaluate(() => {
+    const y = (s) => document.querySelector(s)?.getBoundingClientRect().top ?? NaN, row = (id) => document.querySelector(`[data-ch="${id}"]`);
+    return { fold: document.querySelector('.done-fold summary').innerText.trim(), hidden: !row('ch-01').checkVisibility(), doing: !!row('ch-02').querySelector('.ch-mark--doing'), fresh: !!row('ch-03').querySelector('.ch-mark--new'),
+      sub: document.querySelectorAll('[data-ch] .list__sub').length, rows: document.querySelectorAll('[data-ch]').length, below: y('.tools') > y('[data-ch="ch-14"]') };
+  });
+  say(got.fold === '1 chapter done' && got.hidden && got.doing && got.fresh && !got.sub && got.rows === 14 && got.below, JSON.stringify(got));
+  await page.click('.done-fold summary'); say(await page.locator('[data-ch="ch-01"]').isVisible(), 'the done line does not open');
+  const task = async () => { await page.goto(BASE + '#/home'); await page.waitForSelector('.home-task'); return page.evaluate(() => { const t = document.querySelector('.home-task'); return `${t.getAttribute('href')} ${document.querySelectorAll('.card.continue').length}`; }); };
+  const old = { cls: '12', stream: 'science', sub: 'physics', ch: 'ch-01', title: 'x', number: 1, subject: 'Physics', colour: '1F5FAD', f: 0.4, t: 1 };
+  const steps = [[{ L: true }, 'ch-02/cards'], [{ L: true, cards: '2026-12-04' }, 'ch-02/paper'], [{ L: true, cards: '2026-12-04', paper: '2026-12-05' }, 'ch-03/read']];
+  for (const [t, want] of steps) { await set({ 'physics/ch-02': { ...t, updated: '2026-12-05T08:00:00Z' } }, old); const is = await task(); say(is === `#/12/science/physics/${want} 0`, `Home after ${JSON.stringify(t)}: ${is}`); }
+}
+
 const browser = await chromium.launch();
 const problems = [];
 let count = 0;
@@ -88,7 +110,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { await homeAndDoors(page); await aiRoad(page); }
+  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); }
   await ctx.close();
 }
 await browser.close();
