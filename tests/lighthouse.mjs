@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Lighthouse (mobile) on Today, a chapter page and Practice. Usage: node tests/lighthouse.mjs [baseUrl]
+// Lighthouse (mobile) on Home, School, a chapter page and Practice. Usage: node tests/lighthouse.mjs [baseUrl]
 import { execFileSync } from 'node:child_process';
 import { readFileSync, mkdirSync } from 'node:fs';
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
-const PAGES = { signin: '', today: '#/today', chapter: '#/12/science/chemistry/ch-01', reader: '#/12/science/chemistry/ch-01/read', practice: '#/practice' };
+const PAGES = { signin: '', home: '#/home', school: '#/school', chapter: '#/12/science/chemistry/ch-01', reader: '#/12/science/chemistry/ch-01/read', practice: '#/practice' };
 mkdirSync('lighthouse', { recursive: true });
 const rows = [];
 for (const [name, hash] of Object.entries(PAGES)) {

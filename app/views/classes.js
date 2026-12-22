@@ -62,12 +62,12 @@ export async function classes() {
   const idx = await data.index();
   const chosen = store.settings.class;
   return {
-    title: 'Choose your class', largeTitle: true, tab: 'classes', back: '#/home',
+    title: 'Choose your class', largeTitle: true, tab: 'classes', back: '#/school',
     html: html`${largeTitle('Choose your class', { eyebrow: 'CBSE' })}
-      <p class="t-2 t-subhead mb-4">Your class sets Today, your subjects and your plan. You can still open every class from Home.</p>
+      <p class="t-2 t-subhead mb-4">Your class sets your next task, your subjects and your plan. You can still open every class from School.</p>
       <div class="option-grid">
         ${idx.classes.map((c) => raw(`<a class="option pressable" href="${c.status === 'live' ? `#/${c.id}` : `#/${c.id}`}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
-          <span class="num">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
+          <span class="num ${/^\d+$/.test(c.id) ? '' : 'num--word'}">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
           <span><span class="t-subhead" style="font-weight:600">${/^\d+$/.test(c.id) ? esc(c.name) : 'After Class 12'}</span><br>
           ${c.status === 'live' ? `<span class="badge badge--live">Live</span>` : `<span class="badge badge--soon">Coming soon</span>`}${c.board_year ? ` <span class="badge">Board year</span>` : ''}</span>
         </a>`))}
@@ -84,7 +84,7 @@ export async function streams(route) {
   if (streamless(cls.id)) return subjectsOf({ ...route, streamId: 'general' });
   const langs = languagesOf(cls);
   return {
-    title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/home',
+    title: `${cls.name}`, largeTitle: true, tab: 'subjects', back: '#/school',
     html: html`${largeTitle(cls.name, { eyebrow: 'Choose your stream' })}
       <div class="list">
         ${cls.streams.map((s) => listItem({
@@ -125,7 +125,7 @@ export async function subjectsOf(route) {
     return cover({ ...s, colour: s.colour || '7A8699', metaLeft: liveS ? (s.counts?.notes ? `${s.counts.notes}/${chapters} notes` : `${chapters} chapters`) : '' }, { href: liveS || store.get('session', null)?.role === 'admin' ? routeFor(cls.id, stream.id, s.id) : '', sub: paper ? `Paper ${fmt(paper.date)}` : (liveS ? cls.name : 'Soon'), soon: !liveS, toggle: liveS && isCurrent ? { on: store.isMine(s.id) } : null });
   });
   return {
-    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/home' : `#/${cls.id}`,
+    title, largeTitle: true, tab: 'subjects', back: streamless(cls.id) ? '#/school' : `#/${cls.id}`,
     html: html`${largeTitle(title, { eyebrow: live ? 'Subjects' : 'Coming soon' })}
       ${!live ? raw(`<div class="notice notice--warn mb-4">${icon('clock')}<div><strong>Coming soon.</strong> This class is set up but has no content yet. You can still choose it so the app is ready when material lands.</div></div>`) : ''}
       ${!isCurrent && !classLocked() ? raw(`<button class="btn btn--block mb-4" type="button" data-choose>${icon('check')} Make this my class</button>`) : raw(`<p class="t-2 t-subhead mb-4">Tap <span class="pin-demo">${icon('check')}</span> to drop a subject from Today, Practice, Recall and your plan; tap <span class="pin-demo pin-demo--off">${icon('plusSquare')}</span> to bring it back. Every subject stays readable here.</p>`)}
@@ -150,8 +150,8 @@ export async function subjectsOf(route) {
       el.querySelector('[data-choose]')?.addEventListener('click', () => {
         store.setSettings({ class: cls.id, stream: stream.id, subjects: shown.filter((s) => s.status === 'live').map((s) => s.id) });
         haptic('success');
-        toast(`${title} is now your class`, { action: 'Today', onAction: () => { location.hash = '#/today'; } });
-        location.hash = '#/today';
+        toast(`${title} is now your class`, { action: 'School', onAction: () => { location.hash = '#/school'; } });
+        location.hash = '#/school';
       });
     },
   };

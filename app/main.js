@@ -22,15 +22,14 @@ const topbarEnd = $('#topbar-end');
 
 const TABS = [
   { id: 'home', label: 'Home', href: '#/home', icon: 'home' },
-  { id: 'today', label: 'Today', href: '#/today', icon: 'today' },
   { id: 'practice', label: 'Practice', href: '#/practice', icon: 'practice' },
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
 /** Which tab / side link a screen belongs to. */
-const TAB_OF = { subjects: 'today', timetable: 'today', plan: 'today', recall: 'today', cards: 'today', progress: 'more', mind: 'home', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'home', classes: 'home', write: 'write', requests: 'more' };
+const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more' };
 
 function renderTabbar(active) {
-  const a = { library: 'home', dictionary: 'home', write: 'home' }[active] || active;
+  const a = { school: 'home', library: 'home', dictionary: 'more', write: 'more' }[active] || active;
   $('#tabbar').innerHTML = TABS.map((t) => `<a class="tab" href="${t.href}" ${a === t.id ? 'aria-current="page"' : ''}>${icon(t.icon)}<span class="tab__label">${t.label}</span></a>`).join('');
 }
 
@@ -42,10 +41,10 @@ async function renderSidebar(active, route) {
     <div class="sidebar__brand"><img src="assets/icons/icon-64.png" alt="" width="32" height="32"><div><div class="name">ng</div><div class="sub">Study app · read, recall, write</div></div></div>
     <button class="side-search" type="button" data-search>${icon('search')}<span>Search</span><span class="kbd">/</span></button>
     ${link('#/home', 'Home', 'home', 'home')}
-    <a class="side-link" href="#/today" ${active === 'today' && !route?.subjectId ? 'aria-current="page"' : ''}>${icon('today')}<span class="side-link__two"><span>Today</span><span class="side-link__sub" data-tt-side></span></span></a>
+    <a class="side-link" href="#/school" ${active === 'school' && !route?.subjectId ? 'aria-current="page"' : ''}>${icon('layers')}<span class="side-link__two"><span>School</span><span class="side-link__sub" data-tt-side></span></span></a>
     ${link('#/practice', 'Practice', 'practice', 'practice')}
-    ${link('#/library', 'Library', 'layers', 'library')}
-    ${link('#/dictionary', 'Dictionary', 'book', 'dictionary')}
+    ${link('#/library', 'Library', 'book', 'library')}
+    ${link('#/dictionary', 'Dictionary', 'note', 'dictionary')}
     ${store.get('session', null)?.role === 'admin' ? link('#/write', 'Writing', 'note', 'write') : ''}
     <div class="sidebar__section">${s.class ? `${esc(className(s.class))}${s.stream && s.stream !== 'general' ? ' · ' + esc(s.stream) : ''}` : 'Your class'}</div>
     ${subjects.length ? subjects.map((sub) => `<a class="side-link" href="${routeOf(s.class, s.stream, sub.id)}" ${route?.subjectId === sub.id ? 'aria-current="page"' : ''}><span class="dot" style="--unit:#${sub.colour}"></span><span>${esc(sub.name)}</span></a>`).join('') : link('#/classes', 'Choose your class', 'layers', 'classes')}
@@ -56,7 +55,7 @@ async function renderSidebar(active, route) {
     <div class="sidebar__foot">Free · members only · no ads</div>`;
   fillSideTimetable();
 }
-/** Side panel: the session now / next under "Timetable", with the streak. */
+/** Side panel: the session now / next under "School". */
 async function fillSideTimetable() {
   const slot = $('#sidebar [data-tt-side]'); if (!slot) return;
   try {
@@ -65,9 +64,8 @@ async function fillSideTimetable() {
     if (!tt) { slot.textContent = ''; return; }
     const ctx = await T.context();
     const { now, next } = T.nowAndNext(tt, ctx);
-    const sc = T.score(tt, ctx);
     const p = now || next;
-    slot.textContent = [p ? `${now ? 'Now' : T.fmtTime(p.start)} · ${p.sub?.short || p.sub?.name || 'Free'}` : 'Done for today', sc.streak ? `${sc.streak}-day streak` : ''].filter(Boolean).join(' · ');
+    slot.textContent = p ? `${now ? 'Now' : T.fmtTime(p.start)} · ${p.sub?.short || p.sub?.name || 'Free'}` : 'Done for today';
   } catch { slot.textContent = ''; }
 }
 
@@ -121,16 +119,14 @@ async function render(route) {
     result = await view(route, { store, data });
   } catch (e) {
     console.error(e);
-    result = { title: 'Something went wrong', html: emptyState({ icon: 'alert', title: 'This page could not load', text: navigator.onLine ? e.message : 'You are offline and this page is not saved yet.', action: `<a class="btn btn--secondary" href="#/today">Go to Today</a>` }) };
+    result = { title: 'Something went wrong', html: emptyState({ icon: 'alert', title: 'This page could not load', text: navigator.onLine ? e.message : 'You are offline and this page is not saved yet.', action: `<a class="btn btn--secondary" href="#/home">Go to Home</a>` }) };
   }
   if (seq !== renderSeq) return; // a newer navigation started while this one loaded
   for (const d of $$('#sheets dialog')) { try { d.close(); } catch { /* ignore */ } d.remove(); }
   currentCleanup?.();
   currentCleanup = null;
   // Tab / sidebar
-  const tab0 = TAB_OF[result.tab || route.name] || result.tab || route.name;
-  // Browsing a class that is not the member's own belongs to Home, not Today.
-  const tab = tab0 === 'today' && route.classId && String(route.classId) !== String(store.settings.class || '') ? 'home' : tab0;
+  const tab = TAB_OF[result.tab || route.name] || result.tab || route.name;
   renderTabbar(tab);
   renderSidebar(tab, route);
   // Top bar

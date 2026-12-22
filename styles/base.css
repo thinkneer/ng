@@ -87,7 +87,7 @@ label { display: block; font-size: var(--fs-footnote); color: var(--text-2); mar
 .stack-l > * + * { margin-top: var(--s-6); }
 .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .center { text-align: center; }
-.mt-2 { margin-top: var(--s-2); } .mt-4 { margin-top: var(--s-4); } .mt-6 { margin-top: var(--s-6); } .mt-8 { margin-top: var(--s-8); }
+.mt-2 { margin-top: var(--s-2); } .mt-3 { margin-top: var(--s-3); } .mt-4 { margin-top: var(--s-4); } .mt-6 { margin-top: var(--s-6); } .mt-8 { margin-top: var(--s-8); }
 .mb-2 { margin-bottom: var(--s-2); } .mb-4 { margin-bottom: var(--s-4); }
 .hide-phone { display: none; }
 @media (min-width: 768px) { .hide-phone { display: initial; } .hide-tablet-up { display: none !important; } }

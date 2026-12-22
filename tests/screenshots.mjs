@@ -18,9 +18,9 @@ const SIZES = [
   { name: 'pc-1440', width: 1440, height: 900, mobile: false },
 ];
 const SCREENS = [
-  { name: 'signin', hash: '#/today', fresh: true },
+  { name: 'signin', hash: '#/home', fresh: true },
   { name: 'request', hash: '#/request', fresh: true },
-  { name: 'today', hash: '#/today' },
+  { name: 'school', hash: '#/school' },
   { name: 'subjects', hash: '#/subjects' },
   { name: 'physics', hash: '#/12/science/physics' },
   { name: 'chapter', hash: '#/12/science/chemistry/ch-01' },

@@ -25,7 +25,7 @@ function shell(inner) {
 /** Live site without its sign-in config (offline first visit, or the config file failed to load). */
 function unreachable() {
   return {
-    title: 'Sign in', tab: 'today', fullscreen: true,
+    title: 'Sign in', tab: 'home', fullscreen: true,
     html: shell(html`<div class="card auth__card center">
         <div class="auth__wait">${raw(icon('alert'))}</div>
         <h1 class="t-title2">Can’t reach sign-in</h1>
@@ -42,7 +42,7 @@ export async function signin(route) {
   const next = route?.next || '#/home';
   let q = randomQuote();
   return {
-    title: 'Sign in', tab: 'today', fullscreen: true,
+    title: 'Sign in', tab: 'home', fullscreen: true,
     html: shell(html`
       <button class="auth__quote" type="button" id="quote" title="Tap for another line"><span class="auth__qmark" aria-hidden="true">“</span><span id="quote-text">${q}</span></button>
       <form class="card auth__card" id="signin" novalidate>
@@ -88,7 +88,7 @@ export async function request(route) {
   const liveClasses = idx.classes.filter((c) => c.status === 'live');
   const liveOpts = liveClasses.flatMap((c) => c.streams.filter((s) => s.status === 'live').map((s) => ({ value: `${c.id}|${s.id}`, label: `${c.name}${s.id !== 'general' ? ' ' + s.name : ''}` })));
   return {
-    title: 'Request access', tab: 'today', fullscreen: true,
+    title: 'Request access', tab: 'home', fullscreen: true,
     html: shell(html`
       <form class="card auth__card" id="req" novalidate>
         <h1 class="t-title2">Request access</h1>
@@ -158,7 +158,7 @@ async function emailSignin(route) {
   const remembered = store.get('signin.email', '');
   const notice = store.get('signin.notice', '');
   return {
-    title: signup ? 'Join' : 'Sign in', tab: 'today', fullscreen: true,
+    title: signup ? 'Join' : 'Sign in', tab: 'home', fullscreen: true,
     html: shell(html`
       <button class="auth__quote" type="button" id="quote" title="Tap for another line"><span class="auth__qmark" aria-hidden="true">“</span><span id="quote-text">${q}</span></button>
       <form class="card auth__card" id="em" novalidate>
@@ -255,7 +255,7 @@ async function emailSignin(route) {
 export async function reset() {
   const first = !!session()?.must_change; // signed in with a temporary password from the admin
   return {
-    title: 'New password', tab: 'today', fullscreen: true,
+    title: 'New password', tab: 'home', fullscreen: true,
     html: shell(html`
       <form class="card auth__card" id="rs" novalidate>
         <h1 class="t-title2">${first ? 'Choose your own password' : 'Choose a new password'}</h1>
@@ -292,7 +292,7 @@ export async function awaiting(route) {
   const paused = p.status === 'suspended';
   const msg = `Hi! Please approve my ng access.\nNickname: ${p.nickname || '(see email)'}`;
   return {
-    title: 'Access awaited', tab: 'today', fullscreen: true,
+    title: 'Access awaited', tab: 'home', fullscreen: true,
     html: shell(html`
       <div class="card auth__card center">
         <div class="auth__wait">${raw(icon('clock'))}</div>
@@ -303,7 +303,7 @@ export async function awaiting(route) {
         <div class="auth__foot"><button class="btn btn--ghost btn--sm" type="button" id="aw-out">Sign out · use another account</button></div>
       </div>`),
     mount(el) {
-      el.querySelector('#aw-check').addEventListener('click', () => { window.dispatchEvent(new Event('ng:auth')); if (location.hash === '#/today') window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = '#/today'; });
+      el.querySelector('#aw-check').addEventListener('click', () => { window.dispatchEvent(new Event('ng:auth')); if (location.hash === '#/home') window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = '#/home'; });
       el.querySelector('#aw-out').addEventListener('click', async (e) => { e.currentTarget.disabled = true; e.currentTarget.textContent = 'Signing out…'; await signOut(); location.hash = '#/signin'; });
     },
   };
