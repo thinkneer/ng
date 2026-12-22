@@ -7,7 +7,7 @@ import { html, raw, icon, esc, emptyState, haptic, toast, ensureCss } from '../u
 import { data, routeFor, unitTag, hindiBook, toolsOf } from '../data.js';
 import { store } from '../store.js';
 import { chapterCards, unitCards, cardsByUid, isMine, toggleMine, myCards } from '../cards.js';
-import { answer, session, summary, cardState } from '../recall.js';
+import { answer, session, cardState } from '../recall.js';
 import { chapterSteps, mark } from '../steps.js';
 
 const EN = {
@@ -41,7 +41,7 @@ export async function unitDeck({ cls, stream, sub, unitId }) {
   const cards = await unitCards(sub, unit);
   return deck({ title: `${unitTag(unit)}${unit.name}`, cards, back: routeFor(cls.id, stream.id, sub.id), colour: unit.colour, empty: 'Cards for this unit are being drawn' });
 }
-/** #/cards/today (the chapter being read + due cards, Recall mode) and #/cards/mine (hearted). */
+/** #/cards/mine (hearted) and #/cards/today (now the daily pile). */
 export async function cardsRoute(route) {
   const s = store.settings;
   const subjects = s.class ? (await data.liveSubjects(s.class, s.stream)).filter((x) => store.isMine(x.id)) : [];
@@ -49,18 +49,16 @@ export async function cardsRoute(route) {
     const cards = await cardsByUid(myCards(), subjects);
     return deck({ title: 'My cards', cards, back: `#/${toolsOf(store.settings.class)}`, empty: 'No saved cards yet', emptyText: 'Tap the heart on any card to keep it here.' });
   }
-  const due = summary().cardsDueIds;
-  const last = store.get('reader.last', null);
-  let current = [];
-  if (last) {
-    const sub = subjects.find((x) => x.id === last.sub);
-    const { unit, chapter } = sub ? data.chapterOf(sub, last.ch) : {};
-    if (chapter) current = await chapterCards(sub, chapter, unit);
-  }
-  const dueCards = await cardsByUid(due, subjects);
-  const seen = new Set(); const cards = [];
-  for (const c of [...dueCards, ...session(current, { max: 15 })]) if (!seen.has(c.uid)) { seen.add(c.uid); cards.push(c); }
-  return deck({ title: 'Cards for today', cards, back: '#/home', recall: true, empty: 'No cards for today', emptyText: 'Read a chapter and its cards come next.' });
+  const { recallDue } = await import('./recall.js'); return recallDue(); // #/cards/today: the daily pile
+}
+
+/** A card's two sides as HTML: { visual, back }. The daily pile (recall.js) shows the same faces. */
+export async function cardFace(c) {
+  const { cleanSvg, texHTML, inlineHTML } = await import('../markdown.js');
+  const visual = c.tex
+    ? `<div class="dk__tex">${await texHTML(c.tex)}</div>${c.legend?.length ? `<ul class="dk__legend">${(await Promise.all(c.legend.map(async (l, k) => { const [sym, ...rest] = l.split('='); return `<li style="--k:${k}"><span class="dk__sym">${await texHTML(sym.trim(), false)}</span><span>${esc(rest.join('=').trim())}</span></li>`; }))).join('')}</ul>` : ''}`
+    : `<div class="dk__svg">${await cleanSvg(c.svg)}</div>`;
+  return { visual, back: (await inlineHTML(c.back)).innerHTML };
 }
 
 /** The swipe deck. `start` opens at that card; `plain` hides Recall mode and the heart (decks outside the chapters, e.g. Mind tools).
@@ -86,22 +84,12 @@ export function deck({ title, cards, back, colour, recall = false, empty, emptyT
       const stage = el.querySelector('#dk-stage'), foot = el.querySelector('#dk-foot'), count = el.querySelector('#dk-count'), bar = el.querySelector('#dk-bar');
       const modeBtn = el.querySelector('[data-mode]');
       if (!cards.length) { modeBtn.hidden = true; el.querySelector('[data-print]').hidden = true; stage.innerHTML = String(emptyState({ icon: 'cards', title: empty || 'No cards yet', text: emptyText || 'Each chapter gets 8–15 picture cards: key diagrams, formulas in words, process frames.', action: `<a class="btn btn--secondary" href="${back}">Back</a>` })); return; }
-      const { cleanSvg, texHTML, inlineHTML } = await import('../markdown.js');
       let mode = recall ? 'recall' : 'browse';
       let list = mode === 'recall' ? session(cards, { max: 40 }) : cards;
       let i = Math.min(Math.max(0, start | 0), list.length - 1), flipped = false, ended = false; const res = { got: 0, again: 0 };
       const cache = new Map();
 
-      async function face(c) {
-        if (cache.has(c.uid)) return cache.get(c.uid);
-        const visual = c.tex
-          ? `<div class="dk__tex">${await texHTML(c.tex)}</div>${c.legend?.length ? `<ul class="dk__legend">${(await Promise.all(c.legend.map(async (l, k) => { const [sym, ...rest] = l.split('='); return `<li style="--k:${k}"><span class="dk__sym">${await texHTML(sym.trim(), false)}</span><span>${esc(rest.join('=').trim())}</span></li>`; }))).join('')}</ul>` : ''}`
-          : `<div class="dk__svg">${await cleanSvg(c.svg)}</div>`;
-        const backNode = await inlineHTML(c.back);
-        const out = { visual, back: backNode.innerHTML };
-        cache.set(c.uid, out);
-        return out;
-      }
+      async function face(c) { if (!cache.has(c.uid)) cache.set(c.uid, await cardFace(c)); return cache.get(c.uid); }
       const stars = (n) => (n ? `<span class="stars" aria-label="${n} star${n > 1 ? 's' : ''} (estimate)">${'★'.repeat(n)}</span>` : '');
       const kindLabel = { figure: 'Diagram', formula: 'Formula', process: 'Process', event: 'Event', mnemonic: 'Memory trick', compare: 'Compare', mind: 'Mind tool' };
 

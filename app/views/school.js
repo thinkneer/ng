@@ -4,7 +4,7 @@ import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate,
 import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
 import { state } from '../steps.js';
-import { summary as recallSummary } from '../recall.js';
+import { pile } from '../pile.js';
 import * as T from '../timetable.js';
 
 /** Today's timetable at a glance: the session now or next, with one tap to start or to say it's done. */
@@ -64,16 +64,12 @@ export async function classTools(s) {
   const nextSubj = next && mine.find((m) => m.id === next.subject);
   const progress = store.progress();
   const last = store.get('reader.last', null);
-  const rs = recallSummary();
-  // Cards for today: the chapter being read + picture cards due on the Leitner schedule
-  const lastSub = last && mine.find((m) => m.id === last.sub);
-  const lastCh = lastSub && data.chapterOf(lastSub, last.ch).chapter;
-  const curCards = lastCh?.items?.cards ? lastCh.cards : 0;
   const saved = (progress.mycards || []).length;
   const trick = trickOfTheDay(mine, progress, last, t0);
   if (!subjects.length) return null;
   const tt = T.getTimetable();
-  const ttCard = await timetableCard(tt, s);
+  const [ttCard, todays] = await Promise.all([timetableCard(tt, s), pile(mine).catch(() => ({ n: 0 }))]);
+  const met = todays.begun || Object.keys(progress.recall || {}).length > 0;
   return {
     html: String(html`<div class="section-head"><h2>Your subjects</h2><a href="#/subjects">Add or remove</a></div>
       <div class="shelf rise">
@@ -102,11 +98,10 @@ export async function classTools(s) {
 
       <div class="section-head"><h2>Recall</h2></div>
       <a class="card continue pressable" href="#/recall">
-        <span class="list__leading" style="--unit:${rs.due ? 'var(--accent)' : '#8795AB'}">${raw(icon('bolt'))}</span>
-        <span class="continue__main"><span class="continue__title">${rs.due ? `${rs.due} lines due today` : rs.seen ? 'Nothing due today' : 'Start recalling'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${rs.due ? `about ${rs.minutes} min · tap to go` : rs.seen ? `${rs.seen} cards on your schedule · come back tomorrow` : 'After a chapter: Must know → Recall. Missed lines come back tomorrow.'}</span></span>
+        <span class="list__leading" style="--unit:${todays.n ? 'var(--accent)' : '#8795AB'}">${raw(icon(todays.n || !met ? 'bolt' : 'check'))}</span>
+        <span class="continue__main"><span class="continue__title">${todays.n || !met ? 'Today’s pile' : 'Done for today'}</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${todays.n ? `${todays.n} to recall · about ${todays.minutes} min` : met ? 'The next pile is here tomorrow' : 'After a chapter’s cards, a few of its lines come here each day'}</span></span>
         ${raw(icon('chevronRight', { class: 'chev', size: 20 }))}
       </a>
-      ${curCards || rs.cardsDue ? raw(`<a class="card continue pressable mt-3" href="#/cards/today" style="--unit:#${curCards ? last.colour : '0E8A7E'}"><span class="list__leading">${icon('cards')}</span><span class="continue__main"><span class="continue__title">Cards for today</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${[rs.cardsDue ? `${rs.cardsDue} due` : '', curCards ? `Ch ${lastCh.number} · ${esc(lastCh.title)}` : ''].filter(Boolean).join(' · ')} · swipe through</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${saved ? raw(`<a class="card continue pressable mt-3" href="#/cards/mine" style="--unit:#B0204F"><span class="list__leading">${icon('heart')}</span><span class="continue__main"><span class="continue__title">My cards</span><span class="continue__sec" style="color:var(--text-2);font-weight:500">${saved} saved</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
       ${trick ? raw(`<div class="card trick mt-3" id="trick" style="--unit:#${trick.colour}"><div class="trick__head">${icon('sparkle')}<span>Trick of the day</span><span class="trick__ch">${esc(trick.sub.short || trick.sub.name)} · Ch ${trick.ch.number}</span></div><div class="trick__body" aria-live="polite"><span class="skeleton" style="display:block;height:1.4em;width:70%"></span><span class="skeleton mt-2" style="display:block;height:1em;width:90%"></span></div></div>`) : ''}
       <div class="section-head"><h2>Timetable</h2></div>
