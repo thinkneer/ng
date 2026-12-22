@@ -103,11 +103,24 @@ export async function library(route) {
   return shelves(lib, route.sub === 'hi' || route.sub === 'en' ? route.sub : null);
 }
 
-// Whole books you can read here come first, then other full texts, then the rest (Niyaz, 19 Dec 2026).
+// Shelves by kind (Niyaz, 22 Dec 2026: "Read in one sitting" did not click; "short stories, poems, articles"): every work
+// tagged pieces or beyond stands on the shelf of its kind. Nobody writes these shelves into a work: its `kind` decides.
+const BY_KIND = {
+  stories: ['story', 'stories'], poems: ['poem'], articles: ['essay', 'letter', 'interview'],
+  books: ['novel', 'play', 'epic', 'memoir', 'history', 'science', 'philosophy', 'mathematics', 'travel'],
+};
+const OLD_SHELF = /^(pieces|beyond)$/; // tags only: not shown as shelves, though their old links still open
+const tagged = (w) => w.shelves.some((s) => OLD_SHELF.test(s.slice(3)));
+const kindShelf = (w) => (w.full_text?.form === 'summary' ? 'books' : Object.keys(BY_KIND).find((k) => BY_KIND[k].includes(w.kind)) || 'books');
+const onShelf = (w, s) => (BY_KIND[s.level] ? w.lang === s.lang && tagged(w) && kindShelf(w) === s.level : w.shelves.includes(s.id));
+
+// Whole books you can read here come first, then the short pieces, other full texts and the rest (Niyaz, 19 Dec 2026).
 function shelfWorks(lib, s) {
-  const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : 1) : 2);
-  return lib.works.filter((w) => w.shelves.includes(s.id)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
+  const rank = (w) => (hasText(w) ? (/^(novel|play|book)$/.test(w.kind) ? 0 : w.shelves.some((x) => x.endsWith('-pieces')) ? 1 : 2) : 3);
+  return lib.works.filter((w) => onShelf(w, s)).map((w, i) => [w, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([w]) => w);
 }
+// the admin's own pasted links (#/articles) are reached from the Articles shelves; nobody else sees the line
+const myArticles = (s) => (s.level === 'articles' && store.get('session', null)?.role === 'admin' ? `<p class="mt-3"><a class="btn btn--secondary btn--sm" href="#/articles">${s.lang === 'hi' ? 'मेरे लेख' : 'My articles'}</a> <span class="t-footnote t-2">${s.lang === 'hi' ? 'सिर्फ़ आपको दिखता है' : 'Only you see this'}</span></p>` : '');
 const bookLink = (w, lib) => `<a class="lb-book${linked(w) || rights(w, lib).free ? '' : ' lb-book--c'} pressable" href="#/library/book/${w.id}">${bookCover(w, lib)}</a>`;
 const shelfTitle = (s) => (s.lang === 'hi' && /^\d/.test(s.level) ? `कक्षा ${s.level}` : s.lang === 'hi' && s.level === 'beyond' ? 'स्कूल के आगे' : s.title);
 
@@ -120,7 +133,9 @@ function shelfPage(lib, id) {
     title: shelfTitle(s), back: `#/library/${s.lang}`,
     html: html`${largeTitle(shelfTitle(s), { eyebrow: `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${works.length}` })}
       ${s.note ? raw(`<p class="t-2 mb-4">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>`) : ''}
-      <div class="lb-grid">${raw(works.map((w) => bookLink(w, lib)).join(''))}</div>`,
+      <div class="lb-grid">${raw(works.map((w) => bookLink(w, lib)).join(''))}</div>
+      ${s.level === 'articles' ? raw(works.map((w) => contentsList(w, { head: false })).join('')) : ''}
+      ${raw(myArticles(s))}`,
   };
 }
 
@@ -128,15 +143,17 @@ function shelves(lib, forced) {
   const lang = forced || store.get('library.lang', 'en');
   const t = T[lang];
   const free = lib.works.filter((w) => hasText(w)).length;
-  const shelfHtml = lib.shelves.filter((s) => s.lang === lang).map((s) => {
+  const shelfHtml = lib.shelves.filter((s) => s.lang === lang && !OLD_SHELF.test(s.level)).map((s) => {
     // Whole books you can read here come first, then other full texts, then the rest: a long row scrolls sideways
     // with no scrollbar, so a book at the far end was never seen (Niyaz, 19 Dec 2026: Alice and अंधेर नगरी).
     const works = shelfWorks(lib, s);
     if (!works.length) return ''; // an empty shelf waits off-screen until its first book (review 13 Dec 2026)
     return `<section class="lb-shelf" aria-label="${esc(s.title)}">
-      <div class="lb-shelf__head"><h2 class="t-title3"><a class="lb-shelf__link" href="#/library/shelf/${s.id}">${esc(shelfTitle(s))}</a></h2><a class="lb-all t-footnote" href="#/library/shelf/${s.id}">${lang === 'hi' ? 'सब देखें' : 'See all'} ${works.length}${icon('chevronRight', { size: 14 })}</a></div>
-      ${s.note ? `<p class="t-footnote t-2 lb-shelf__note">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</p>` : ''}
+      <a class="lb-shelf__head pressable" href="#/library/shelf/${s.id}"><span class="lb-shelf__top"><h2 class="t-title3">${esc(shelfTitle(s))}</h2><span class="lb-all t-footnote">${lang === 'hi' ? 'सब देखें' : 'See all'} ${works.length}${icon('chevronRight', { size: 14 })}</span></span>
+      ${s.note ? `<span class="t-footnote t-2 lb-shelf__note">${esc(s.note).replace(/\*([^*]+)\*/g, '<em>$1</em>')}</span>` : ''}</a>
       <div class="lb-row">${works.map((w) => bookLink(w, lib)).join('')}</div><div class="lb-plank" aria-hidden="true"></div>
+      ${s.level === 'articles' ? works.map((w) => contentsList(w, { head: false })).join('') : ''}
+      ${myArticles(s)}
     </section>`;
   }).join('');
   const writers = lib.authors.filter((a) => a.lang === lang);
@@ -166,17 +183,17 @@ async function md(src) {
 }
 
 /** Contents on the book's own page (Niyaz, 22 Dec 2026): a collection lists its pieces; each opens the reader at its own opening page. */
-function contentsList(w) {
+function contentsList(w, { head = true } = {}) {
   if (!w.contents || !hasText(w)) return '';
   const t = T[w.lang];
-  return `<section class="lb-toc"${w.lang === 'hi' ? ' lang="hi"' : ''} aria-label="${t.contents}"><h2 class="lb-intro__k">${t.contents}</h2><ol>${w.contents.map((c, i) => `<li><a class="pressable" href="${textHref(w)}/${i + 1}"><span class="lb-toc__t">${esc(c.title)}</span><span class="lb-toc__by t-footnote t-2">${esc(c.by)} · ${c.minutes} ${t.min}</span>${icon('chevronRight', { class: 'chev' })}</a></li>`).join('')}</ol></section>`;
+  return `<section class="lb-toc"${w.lang === 'hi' ? ' lang="hi"' : ''} aria-label="${t.contents}">${head ? `<h2 class="lb-intro__k">${t.contents}</h2>` : ''}<ol>${w.contents.map((c, i) => `<li><a class="pressable" href="${textHref(w)}/${i + 1}"><span class="lb-toc__t">${esc(c.title)}</span><span class="lb-toc__by t-footnote t-2">${esc(c.by)} · ${c.minutes} ${t.min}</span>${icon('chevronRight', { class: 'chev' })}</a></li>`).join('')}</ol></section>`;
 }
 
 function bookPage(lib, id) {
   const w = lib.workById.get(id);
   if (!w) return { title: 'Not found', back: '#/library', html: emptyState({ icon: 'alert', title: 'No such book in the Library' }) };
   const t = T[w.lang], a = w.by ? lib.authorById.get(w.by) : null, r = rights(w, lib);
-  const shelfNames = w.shelves.map((s) => lib.shelves.find((x) => x.id === s)).filter(Boolean).map((s) => `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${s.title}`);
+  const shelfNames = lib.shelves.filter((s) => !OLD_SHELF.test(s.level) && onShelf(w, s)).map((s) => `${s.lang === 'hi' ? 'हिन्दी' : 'English'} · ${s.title}`);
   const actions = [
     hasText(w) ? `<a class="btn btn--unit" style="--unit:#${colourOf(w, lib)}" href="${textHref(w)}">${icon('book')} ${w.full_text?.form === 'summary' ? t.readSummary : t.read}</a>` : '',
     readOnButtons(w, lib),
