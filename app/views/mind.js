@@ -1,7 +1,7 @@
-// Mind tools: ideas about how people think and work, each with what it means for exams and one task on paper.
+// How to study: how a chapter works (Read, Cards, Paper), then the Mind tools: ideas about how people think and work, each with what it means for exams and one task on paper.
 // Content: data/mind-tools.json (our own sketches; validated by build-index). The same for every member, any class.
 // Routes: #/mind (all tools) · #/mind/<id> (the deck, opened at that tool)
-import { html, raw, icon, largeTitle, esc, emptyState } from '../ui.js';
+import { html, raw, icon, largeTitle, esc, emptyState, chapterHow } from '../ui.js';
 import { data } from '../data.js';
 import { deck } from './cards.js';
 
@@ -25,11 +25,13 @@ export async function mind(route) {
     const cards = tools.map((t) => ({ id: `mind:${t.id}`, uid: `mind:${t.id}`, kind: 'mind', title: t.title, svg: t.svg, back: backOf(t), colour: t.colour, dense: true }));
     return { ...deck({ title: 'Mind tools', cards, back: '#/mind', start, plain: true, empty: 'Mind tools are on their way' }), tab: 'mind' };
   }
-  if (!tools.length) return { title: 'Mind tools', tab: 'mind', html: emptyState({ icon: 'mind', title: 'Mind tools are on their way', text: 'Check your connection and open this page again.' }) };
+  if (!tools.length) return { title: 'How to study', tab: 'mind', back: '#/more', html: emptyState({ icon: 'mind', title: 'Mind tools are on their way', text: 'Check your connection and open this page again.' }) };
   const today = toolOfTheDay(tools);
   return {
-    title: 'Mind tools', largeTitle: true, tab: 'mind',
-    html: html`${largeTitle('Mind tools', { eyebrow: `${tools.length} ideas for every class` })}
+    title: 'How to study', largeTitle: true, tab: 'mind', back: '#/more',
+    html: html`${largeTitle('How to study', { eyebrow: 'Read, cards, paper' })}
+      ${raw(chapterHow())}
+      <div class="section-head"><h2>Mind tools</h2></div>
       <p class="t-2 mb-4">How people think and work, and what each idea means for your exams. Every card ends with a task for pen and paper.</p>
       <a class="btn btn--block mb-4" href="#/mind/${today.id}">${raw(icon('cards'))}<span>Swipe through all ${tools.length}</span></a>
       <div class="mind-grid">

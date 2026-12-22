@@ -61,6 +61,14 @@ export function paperBox(text, { label = 'Try this on paper', cls = '' } = {}) {
   return `<aside class="paperbox ${cls}" role="note"><div class="paperbox__label">${icon('paper', { size: 14 })} ${esc(label)}</div><p class="paperbox__text">${esc(text)}</p></aside>`;
 }
 
+/** How a chapter works, in four lines (How to study, and School before a class is chosen). */
+export function chapterHow() {
+  const rows = [['Read', 'The chapter, explained. At the end, tap “I have read this”.'], ['Cards', 'Its main pictures and facts, one at a time.'], ['Paper', 'Up to six tasks with a pen. Use the screen only to check.']];
+  return `<section class="card how"><h2 class="t-headline">How a chapter works</h2><ol>${rows.map(([t, line], i) => `<li><span class="step__n">${i + 1}</span><span><b>${t}</b><span>${line}</span></span></li>`).join('')}</ol>
+    <p class="t-footnote t-2">Then the chapter is done, and its extras open: true stories, big ideas, sheets to print. From the next day a few of its lines come back in <b>Today’s pile</b>, so you keep them.</p>
+    <p class="t-footnote t-2">Each step shows up when the one before is finished. To see all of a chapter at once, tap <b>Show everything</b> on its page, or turn it on for every chapter in <a href="#/more/settings">Settings</a>.</p></section>`;
+}
+
 export function emptyState({ icon: ic = 'sparkle', title, text, action }) {
   return html`<div class="empty">${raw(icon(ic))}<h2 class="t-headline" style="color:var(--text)">${title}</h2>${text ? html`<p class="t-subhead mt-2">${text}</p>` : ''}${action ? raw(action) : ''}</div>`;
 }

@@ -5,7 +5,6 @@
 .lb-row { display: flex; gap: var(--s-3); overflow-x: auto; scroll-snap-type: x proximity; padding: var(--s-2) 2px var(--s-3); margin: 0 calc(-1 * var(--s-1)); -webkit-overflow-scrolling: touch; scrollbar-width: none; }
 .lb-row::-webkit-scrollbar { display: none; }
 .lb-plank { height: 10px; margin-top: -6px; border-radius: 3px; background: linear-gradient(180deg, #8B5E3C, #5A3A22); box-shadow: 0 6px 12px -6px rgba(0,0,0,.5); opacity: .85; }
-.lb-empty { padding: var(--s-4); border: 1px dashed var(--separator-strong); border-radius: var(--r-sm); text-align: center; }
 .lb-book { flex: 0 0 auto; width: 7.4rem; scroll-snap-align: start; text-decoration: none; color: inherit; }
 .lb-book--c .lb-cover { filter: saturate(.55); }
 

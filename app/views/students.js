@@ -98,7 +98,7 @@ async function overview() {
     html: raw(`${largeTitle(title, { eyebrow: admin ? `${teacherCount} teacher${teacherCount === 1 ? '' : 's'} · ${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} in groups` : `${groups.length} group${groups.length === 1 ? '' : 's'} · ${nStudents} student${nStudents === 1 ? '' : 's'}` })}
       <button class="btn btn--block mb-4" type="button" id="new-group">${icon('plusSquare')} New group</button>
       <div id="groups">${body}</div>
-      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, chapters read, recall cards, mistakes and study minutes. Highlights and notes stay private on their phone.</p>`),
+      <p class="t-footnote t-3 mt-4">Progress is a summary each student's phone saves while they use the app: papers and marks, chapters read and done, lines learnt, mistakes and study minutes. Highlights and notes stay private on their phone.</p>`),
     mount(el) {
       el.querySelector('#new-group').addEventListener('click', () => editGroup(c, idx, null, o.teachers || []));
       el.querySelector('#groups').addEventListener('click', (e) => {

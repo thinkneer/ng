@@ -130,7 +130,7 @@ export function taskText(p) {
     case 'learn': return `Read ${learn} min, then ${paper} min on paper: write what you remember, then one question.`;
     case 'cards': return `Go through the cards, then ${paper} min on paper: draw or write three of them from memory.`;
     case 'write': return `Take a pen: the chapter's paper tasks, then check them here.`;
-    case 'revise': return `Must know + Recall, then ${paper} min on paper: rewrite the key lines and formulas from memory.`;
+    case 'revise': return `Must know and Quick lines, then ${paper} min on paper: rewrite the key lines and formulas from memory.`;
     case 'practise': return `Practice questions on paper, then mark yourself with the scheme.`;
     case 'chosen': return `Your chosen chapter: read or recall, then ${paper} min on paper.`;
     case 'exam': return `Paper coming: Exam eve page, then a timed section on paper.`;

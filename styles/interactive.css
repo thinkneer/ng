@@ -4,7 +4,7 @@
    ------------------------------------------------------------------ */
 
 /* Own drawings everywhere: currentColor + unit colour via class="u" (stroke) / "uf" (fill) */
-.dk__svg svg, .pc .dk__svg svg, :where(.ngf__art, .ngs__art, .ngg__plot, .ngd__art, .ngp__art) > svg { width: 100%; height: auto; color: var(--text); overflow: visible; }
+.dk__svg svg, .pc .dk__svg svg, :where(.ngf__art, .ngs__art, .ngg__plot, .ngd__art) > svg { width: 100%; height: auto; color: var(--text); overflow: visible; }
 .ngb .btn svg, .ngb .chip svg { width: 1.05rem; height: 1.05rem; flex: 0 0 auto; }
 svg .u { stroke: var(--unit, var(--accent)); }
 svg .uf { fill: var(--unit, var(--accent)); }

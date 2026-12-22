@@ -1,6 +1,6 @@
 /* ---------- App frame ----------
    Phone (<768): top bar + scrolling main + bottom tab bar.
-   Tablet (768–1023): same, wider content; chapter pages go two-column.
+   Tablet (768–1023): same, wider content.
    Desktop (≥1024): left sidebar, main, optional right rail. No tab bar.
 */
 .app {
@@ -51,7 +51,6 @@
 .topbar.is-scrolled .topbar__title, .topbar.no-large-title .topbar__title { opacity: 1; transform: none; }
 .topbar__start { grid-column: 1; display: flex; align-items: center; }
 .topbar__end { grid-column: 3; display: flex; align-items: center; justify-content: flex-end; gap: var(--s-1); }
-.topbar.has-tint { --tint: var(--accent); }
 
 /* View area */
 .view {
@@ -100,8 +99,6 @@
 /* ---------- Tablet ---------- */
 @media (min-width: 768px) {
   .view { padding-left: max(var(--s-6), var(--sal)); padding-right: max(var(--s-6), var(--sar)); }
-  .two-col { display: grid; grid-template-columns: 17rem 1fr; gap: var(--s-6); align-items: start; }
-  .two-col > .two-col__aside { position: sticky; top: calc(var(--topbar-h) + var(--s-4)); }
 }
 
 /* ---------- Desktop ---------- */
@@ -150,7 +147,7 @@
   .rail { position: sticky; top: calc(var(--topbar-h) + var(--s-4)); font-size: var(--fs-subhead); }
   .rail h4 { font-size: var(--fs-caption); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); margin-bottom: var(--s-2); }
   .rail a { display: block; padding: 0.3rem 0; color: var(--text-2); border-left: 2px solid var(--separator); padding-left: var(--s-3); }
-  .rail a:hover, .rail a.is-active { color: var(--text); border-left-color: var(--unit, var(--accent)); text-decoration: none; }
+  .rail a:hover { color: var(--text); border-left-color: var(--unit, var(--accent)); text-decoration: none; }
 }
 
 /* Standalone (installed) tweaks */

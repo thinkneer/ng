@@ -1,6 +1,6 @@
 // School (#/school): the member's class. Subjects first, then paper dates, recall, cards and the timetable; Classes 9–12 sit
 // at the foot. A member whose class is a Career one finds the same tools on Career (career.js). Home carries the one next task.
-import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
+import { html, raw, icon, largeTitle, esc, cover, chapterHow, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
 import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
 import { state } from '../steps.js';
@@ -143,7 +143,7 @@ function nothingYet(s, idx) {
     for (const sub of st?.subjects || []) if (sub.status === 'live') near.push({ href: routeFor(c.id, st.id, sub.id), title: `${c.name} ${sub.name}`, line: why, colour: sub.colour });
   }
   const more = [
-    { href: '#/mind', title: 'How to study', line: 'One idea a day, each with a task on paper', ic: 'sparkle' },
+    { href: '#/mind', title: 'How to study', line: 'How a chapter works, and ideas worth trying', ic: 'sparkle' },
     { href: '#/library', title: 'Library', line: 'English and Hindi books worth reading', ic: 'book' },
     { href: '#/languages/hindi-foundations', title: 'Language Foundations', line: 'Hindi and English grammar, step by step', ic: 'note' },
   ];
@@ -156,7 +156,7 @@ function nothingYet(s, idx) {
       <div class="section-head"><h2>Read and think</h2></div>
       <div class="list">${raw(more.map(item).join(''))}</div>
       ${raw(allClasses(idx, s.class))}
-      <p class="t-footnote t-3 mt-3">Picked the wrong class? Change it under More → Class, subjects &amp; appearance.</p>`,
+      <p class="t-footnote t-3 mt-3">Picked the wrong class? Change it under More → Settings.</p>`,
   };
 }
 
@@ -166,6 +166,7 @@ function welcome(idx) {
     title: 'School', largeTitle: true, tab: 'school', back: '#/home',
     html: html`${largeTitle('School', { eyebrow: 'Choose your class' })}
       <p class="t-2 mb-4">Open your class and tap “Make this my class”. It sets your subjects and your next task; you can still read every class.</p>
-      ${raw(allClasses(idx, null))}`,
+      ${raw(allClasses(idx, null))}
+      <div class="mt-6">${raw(chapterHow())}</div>`,
   };
 }

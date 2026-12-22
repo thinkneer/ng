@@ -26,11 +26,11 @@ async function hub() {
     title: 'More', largeTitle: true, tab: 'more',
     html: html`${largeTitle('More')}
       <div class="list">
-        ${listItem({ href: '#/more/settings', title: 'Class, subjects & appearance', sub: cls, leading: icon('settings'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Chapters read, recall cards learnt; export or import', leading: icon('progress'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
+        ${listItem({ href: '#/more/settings', title: 'Settings', sub: `${cls} · subjects, light or dark, how chapters open`, leading: icon('settings'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
+        ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Chapters done and lines learnt; export or import', leading: icon('progress'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/timetable', title: 'Timetable', sub: 'Your study week and the sessions you kept', leading: icon('calendar'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/dictionary', title: 'Dictionary', sub: 'Every word you can tap in the notes', leading: icon('note'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ href: '#/mind', title: 'How to study', sub: 'Ideas about how people learn, each with a task on paper', leading: icon('mind'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
+        ${listItem({ href: '#/mind', title: 'How to study', sub: 'How a chapter works, then ideas about how people learn', leading: icon('mind'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
         ${listItem({ href: '#/books', title: 'My books', sub: 'Your NCERT chapter PDFs, read inside ng; kept only on this phone', leading: icon('book'), leadingStyle: 'background:#2F6FDE;color:#fff' })}
         ${listItem({ title: 'Share ng with friends', sub: 'Send the link on WhatsApp or any app', leading: icon('share'), leadingStyle: 'background:#25A35A;color:#fff', attrs: 'data-share="app"', chevron: false })}
         ${pwa.installable ? listItem({ href: '#/more/install', title: 'Install app', sub: 'Full-screen, works offline', leading: icon('install'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' }) : ''}
@@ -73,7 +73,7 @@ async function settings() {
       <div class="list__header">Data</div>
       <div class="list">
         ${listItem({ href: '#/progress', title: 'Progress & backup', sub: 'Export or import your progress as a file', leading: icon('download'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)' })}
-        ${listItem({ title: 'Clear everything on this device', sub: 'Settings, tracker and your notes', leading: icon('trash'), leadingStyle: 'background:var(--danger-soft);color:var(--danger)', attrs: 'data-reset', chevron: false })}
+        ${listItem({ title: 'Clear everything on this device', sub: 'Settings, progress and your notes', leading: icon('trash'), leadingStyle: 'background:var(--danger-soft);color:var(--danger)', attrs: 'data-reset', chevron: false })}
       </div>`,
     mount(el) {
       el.querySelector('[data-subjects]')?.addEventListener('change', () => {
@@ -105,7 +105,7 @@ async function access() {
   return {
     title: 'Account', tab: 'more', back: '#/more',
     html: html`<h1 class="t-title" style="margin:var(--s-4) 0">Account</h1>
-      <div class="card row"><span class="list__leading" style="--unit:var(--accent)">${raw(esc((s?.nickname || '?').slice(0, 2).toUpperCase()))}</span><div class="grow"><div class="t-headline">${s?.nickname || ''}</div><div class="t-2 t-footnote">${roleName} · Class ${s?.class || '–'}${s?.stream && s.stream !== 'general' ? ' ' + cap(s.stream) : ''}${email ? ` · ${email}` : ''}</div></div></div>
+      <div class="card row"><span class="list__leading" style="--unit:var(--accent)">${raw(esc((s?.nickname || '?').slice(0, 2).toUpperCase()))}</span><div class="grow"><div class="t-headline">${s?.nickname || ''}</div><div class="t-2 t-footnote">${roleName} · ${!s?.class ? 'No class yet' : s.class === 'any' ? 'Any class' : className(s.class)}${s?.stream && s.stream !== 'general' ? ' ' + cap(s.stream) : ''}${email ? ` · ${email}` : ''}</div></div></div>
       <div class="list mt-4">
         ${dbMode ? listItem({ title: 'Change password', sub: 'Pick a new one; you stay signed in here', leading: icon('lock'), leadingStyle: 'background:var(--accent-soft);color:var(--accent-text)', attrs: 'data-changepw', chevron: false }) : ''}
         ${listItem({ title: 'Sign out', sub: dbMode ? 'This device only' : 'Your highlights and progress stay on this device', leading: icon('logout'), leadingStyle: 'background:var(--danger-soft);color:var(--danger)', attrs: 'data-signout', chevron: false })}
@@ -113,7 +113,7 @@ async function access() {
       </div>
       <div class="card mt-6 stack-s">
         <div class="t-headline">How membership works</div>
-        <p class="t-2 t-subhead">${dbMode ? 'You joined with a nickname, email and password; the admin approved you. Only your nickname is ever shown to others. One device is signed in at a time: signing in elsewhere signs this one out.' : 'Every member is a nickname the admin approved.'} Your highlights, notes, recall schedule and tracker are saved on this device under your nickname; use Progress → export to move them.</p>
+        <p class="t-2 t-subhead">${dbMode ? 'You joined with a nickname, email and password; the admin approved you. Only your nickname is ever shown to others. One device is signed in at a time: signing in elsewhere signs this one out.' : 'Every member is a nickname the admin approved.'} Your highlights, notes, recall schedule and progress are saved on this device under your nickname; use Progress → export to move them.</p>
         <p class="t-2 t-subhead">${dbMode ? 'Forgot your password? Sign out, then use “Forgot password” on the sign-in page. To change your nickname or close your account, ask the admin.' : 'This is a static site: sign-in decides who uses the app, it is not a vault.'} Never put personal details in notes.</p>
       </div>`,
     mount(el) {
@@ -145,11 +145,12 @@ async function about() {
     title: 'About', tab: 'more', back: '#/more',
     html: html`<h1 class="t-title" style="margin:var(--s-4) 0">About ng</h1>
       <div class="prose">
-        <p>A free study app for CBSE Classes 9–12, for school and board exams. Read and recall on your phone, then do the real work on paper: draw, derive, solve and write answers by hand, the way the exam is marked. Notes written for marks, formula sheets, practice by question type, worksheets to print, timed papers and a countdown to each of your papers.</p>
+        <p>A free study app for CBSE Classes 9–12, for school and board exams, with a Library in English and Hindi and books for what comes after school. Each chapter has three steps: read it, go through its cards, then put it on paper: draw, derive, solve and write answers by hand, the way the exam is marked. Then it is done. Formula sheets, more practice, worksheets to print and timed papers are there when you want them.</p>
+        <p>No feeds, no points, no streaks. When the day’s work is done, ng says so and you can close the phone.</p>
         <h3>Honest labels</h3>
         <ul><li>Stars (★★★ / ★★ / ★) are <em>estimates</em> of how often a question type appears, not counts.</li><li>"PYQ (year)" only when verified; otherwise "PYQ-style".</li><li>Syllabus: the current rationalised CBSE syllabus for each class. Deleted topics are left out or marked "not in syllabus".</li><li>Board dates come from the CBSE date sheet; always recheck on cbse.gov.in.</li></ul>
         <h3>Privacy</h3>
-        <ul><li><strong>Sign-in email and password:</strong> kept only by our sign-in service (Supabase Auth), to sign you in and reset your password. The app never shows it to anyone; the admin can see it in Supabase only to help with sign-in.</li><li><strong>Nickname, role and class:</strong> stored in our database. Your teachers see your nickname, role and class.</li><li><strong>Live quiz answers and scores:</strong> stored in the database for that quiz.</li><li><strong>Your study data</strong> (highlights, notes, recall, practice, mistakes, tracker, papers and marks): saved on this device. Clearing the browser deletes it; export it from Progress to move it.</li><li><strong>Progress summary for your teachers:</strong> while you use the app, your phone saves a summary (papers and marks, timetable streak and points, chapters read, recall cards, mistakes and minutes of study) to our database. Only the teachers whose groups you are in and the admin can see it. Highlights and notes are never included.</li><li><strong>My books:</strong> textbook PDFs you add or get from NCERT are read and kept only on this phone. They are never uploaded, synced or shown to anyone. When a teacher shares a book with you, only the book’s NCERT file name and title are stored, seen by you, that teacher and the admin.</li><li>Photos of answer sheets sent for marking are used only to mark them and are never saved.</li><li>No ads, no tracking, no analytics. We never ask for your real name, phone, school or photo.</li></ul>
+        <ul><li><strong>Sign-in email and password:</strong> kept only by our sign-in service (Supabase Auth), to sign you in and reset your password. The app never shows it to anyone; the admin can see it in Supabase only to help with sign-in.</li><li><strong>Nickname, role and class:</strong> stored in our database. Your teachers see your nickname, role and class.</li><li><strong>Your study data</strong> (highlights, notes, recall, practice, mistakes, chapters done, papers and marks): saved on this device. Clearing the browser deletes it; export it from Progress to move it.</li><li><strong>Progress summary for your teachers:</strong> while you use the app, your phone saves a summary (papers and marks, timetable sessions and days kept, chapters read and done, lines learnt, mistakes and minutes of study) to our database. Only the teachers whose groups you are in and the admin can see it. Highlights and notes are never included.</li><li><strong>My books:</strong> textbook PDFs you add or get from NCERT are read and kept only on this phone. They are never uploaded, synced or shown to anyone. When a teacher shares a book with you, only the book’s NCERT file name and title are stored, seen by you, that teacher and the admin.</li><li>Photos of answer sheets sent for marking are used only to mark them and are never saved.</li><li>No ads, no tracking, no analytics. We never ask for your real name, phone, school or photo.</li></ul>
         <h3>Sources and copyright</h3>
         <p>Nothing here copies NCERT or CBSE text. We write our own notes, summaries and questions and link to <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">ncert.nic.in</a> and <a href="https://cbseacademic.nic.in/" target="_blank" rel="noopener">cbseacademic.nic.in</a> for the originals.</p>
         <h3>Keyboard</h3>

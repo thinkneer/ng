@@ -64,7 +64,6 @@
 .hb__breath { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-top: 2px; }
 .hb__next b { display: block; }
 .hb__next .grow { flex: 1; min-width: 0; }
-.hb__n { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1.5px solid currentColor; font-size: .75rem; font-weight: 700; }
 .hb .list__leading.is-new { background: transparent; border: 1.5px dashed var(--separator-strong); color: var(--text-2); }
 .hb .list__leading.is-done { background: var(--success); color: #fff; }
 .hb__layer { padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--surface); box-shadow: var(--shadow-1); margin-bottom: var(--s-3); }
