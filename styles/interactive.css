@@ -258,6 +258,19 @@ svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
 .ngp__item .ngb { margin: 0 0 var(--s-2); }
 .ngp__done { margin: 0 0 var(--s-5) auto; display: flex; width: max-content; }
 .ngp .ngd [data-done] { display: none; }
+.ngp__h { padding-left: 0; margin: var(--s-5) 0 var(--s-2); }
+/* On this page an explanation is written on paper: only the prompt and Compare are shown */
+.ngp .nge :is(textarea, label, [data-status]) { display: none; }
+.ngp__mark { cursor: default; }
+.ngp__finish { margin: 0 0 var(--s-5); padding: var(--s-4) 0; border-top: 1px solid var(--separator); border-bottom: 1px solid var(--separator); }
+.ngp__finish .t-headline { display: flex; align-items: center; gap: var(--s-2); }
+.ngp__finish .t-headline svg { width: 1.25rem; height: 1.25rem; color: var(--success); }
+.ngp__finish > a { display: flex; align-items: center; min-height: var(--tap); color: var(--accent); }
+.ngp__more > summary { display: flex; align-items: center; gap: var(--s-3); min-height: var(--tap); padding: var(--s-3) 0; border-top: 1px solid var(--separator); cursor: pointer; list-style: none; }
+.ngp__more > summary::-webkit-details-marker { display: none; }
+.ngp__more > summary .grow > span { display: block; }
+.ngp__more > summary .chev { transition: transform 0.2s; }
+.ngp__more[open] > summary .chev { transform: rotate(90deg); }
 .ws { font-family: var(--font-sans); color: #000; }
 @media print {
   .ws__top { display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; border-bottom: 2px solid #000; padding-bottom: 2mm; margin-bottom: 4mm; font-size: 10pt; }
@@ -266,6 +279,7 @@ svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
   .ws__item { break-inside: avoid; margin-bottom: 5mm; font-size: 10.5pt; }
   .ws__q .prose { font-size: inherit; max-width: none; display: inline; }
   .ws__q .prose p { display: inline; margin: 0; }
+  .ws__item--long { break-inside: auto; } .ws__item--long .ws__q { break-after: avoid; } .ws__part { margin-top: 2mm; }
   .ws__fig { max-width: 120mm; margin: 2mm auto; }
   .ws__fig svg { width: 100%; height: auto; color: #000; }
   .ws__blanks { columns: 2; margin: 2mm 0 0; padding-left: 6mm; }

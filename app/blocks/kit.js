@@ -10,6 +10,7 @@ export const KIND = {
   figure: ['eye', 'Diagram'], graph: ['progress', 'Graph'], steps: ['play', 'Step by step'], numerical: ['formula', 'Numerical'],
   mnemonic: ['sparkle', 'Memory trick'], draw: ['paper', 'Draw it'], derive: ['timer', 'Derivation'], explain: ['message', 'Explain it'],
   compare: ['layers', 'Compare'], fill: ['note', 'Fill the table'], video: ['play', 'Video'], lab: ['sparkle', 'Living diagram'], say: ['speaker', 'Listen'],
+  question: ['practice', 'Question'], // a written question on the paper page
 };
 
 /** Block header: kind label + title. */

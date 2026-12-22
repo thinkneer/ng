@@ -11,6 +11,8 @@ const USUAL_MARKS = { vsa2: 2, sa3: 3, la5: 5 };
 /** A written type's label from its real marks: History's long answers are 8 marks, not "5 marks". */
 export const typeLabel = (t, marks) => (marks && USUAL_MARKS[t] && marks !== USUAL_MARKS[t] ? `${marks} marks` : TYPE_LABEL[t] || t);
 export const typeMarks = (q) => { const t = typeLabel(q.type, q.marks); const m = `${q.marks} mark${q.marks === 1 ? '' : 's'}`; return t === m ? t : `${t} · ${m}`; };
+/** The step marks of a question; a case question's parts one after the other. */
+export const schemeOf = (q) => q.scheme?.length ? q.scheme : q.parts?.length ? q.parts.flatMap((p, k) => (p.scheme?.length ? p.scheme.map((s) => ({ ...s, step: `(${p.id || k + 1}) ${s.step}` })) : [{ step: `(${p.id || k + 1}) ${p.answer ? `Answer: ${p.answer}` : p.model_answer || p.stem}`, marks: p.marks }])) : [{ step: 'Full answer', marks: q.marks }];
 const KEYS = 'ABCDEF';
 
 /** …/<chapter>/quiz/<type|all> */
@@ -63,7 +65,6 @@ function build({ title, questions, back, colour, emptyTitle, emptyText }) {
       let i = 0, state = null; // state: { q, revealed, got, ticks }
       const results = [];
       const autoMarked = (q) => q.type === 'mcq' || q.type === 'ar';
-      const schemeOf = (q) => q.scheme?.length ? q.scheme : q.parts?.length ? q.parts.flatMap((p, k) => (p.scheme?.length ? p.scheme.map((s) => ({ ...s, step: `(${p.id || k + 1}) ${s.step}` })) : [{ step: `(${p.id || k + 1}) ${p.answer ? `Answer: ${p.answer}` : p.model_answer || p.stem}`, marks: p.marks }])) : [{ step: 'Full answer', marks: q.marks }];
 
       const show = async () => {
         const q = questions[i]; state = { q, revealed: false, hinted: false, got: null, ticks: new Set() };
