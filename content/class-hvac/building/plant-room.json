@@ -1,0 +1,107 @@
+{
+ "id": "plant-room",
+ "in": "building",
+ "title": "Plant room",
+ "line": "The heart of the water side: it keeps the cold water moving and at the right temperature.",
+ "parts": [
+  {
+   "id": "refrigeration-cycle",
+   "title": "The refrigeration cycle",
+   "line": "Boil, squeeze, condense, expand: the loop behind every chiller, fridge and split unit.",
+   "read": [
+    "rac-iitkgp/ch-10",
+    "rac-iitkgp/ch-11",
+    "rac-iitkgp/ch-12",
+    "ashrae-companion/ch-02#The ideal vapour-compression cycle",
+    "ashrae-companion/ch-02#The real cycle",
+    "hvac-mastery/ch-03#The reversed Carnot cycle and why we cannot build it"
+   ]
+  },
+  {
+   "id": "chw-pumps",
+   "title": "Chilled-water pumps",
+   "line": "Push the water round the building against its friction.",
+   "read": [
+    "hvac-mastery/ch-38#Pumps, the system curve and control head",
+    "hvac-mastery/ch-38#Constant primary, variable secondary",
+    "hvac-mastery/ch-38#Variable primary flow",
+    "ashrae-companion/ch-03#Cavitation and NPSH: boiling at the pump inlet"
+   ]
+  },
+  {
+   "id": "chw-pipes",
+   "title": "Pipes and headers",
+   "line": "Carry flow out and back; their size sets the friction.",
+   "read": [
+    "ashrae-companion/ch-03#Pipe networks: series, parallel and balance",
+    "ashrae-companion/ch-04#Cold pipes in humid air",
+    "hvac-mastery/ch-39#The network: pipes, pumps and heat gain"
+   ]
+  },
+  {
+   "id": "low-delta-t",
+   "title": "Valves and low ΔT",
+   "line": "When the water comes back too cold, every pump and chiller works harder for the same cooling.",
+   "read": [
+    "hvac-mastery/ch-38#Low ΔT syndrome",
+    "ashrae-companion/ch-03#Valves and meters: flow from a pressure drop"
+   ]
+  },
+  {
+   "id": "plate-heat-exchanger",
+   "title": "Plate heat exchanger",
+   "line": "Passes the cold from the district network to the building without mixing the water.",
+   "read": [
+    "hvac-mastery/ch-39#The energy transfer station",
+    "ashrae-companion/ch-04#Heat exchangers: effectiveness and the cost of approach"
+   ]
+  },
+  {
+   "id": "thermal-storage",
+   "title": "Thermal storage tank",
+   "line": "Makes cold at night and spends it at the afternoon peak.",
+   "read": [
+    "hvac-mastery/ch-38#Thermal energy storage: shifting the peak"
+   ]
+  },
+  {
+   "id": "absorption-machine",
+   "title": "Absorption machine",
+   "line": "Makes cold from heat instead of a compressor.",
+   "read": [
+    "rac-iitkgp/ch-14",
+    "rac-iitkgp/ch-15",
+    "rac-iitkgp/ch-16",
+    "ashrae-companion/ch-02#Heat-driven cycles: absorption"
+   ]
+  }
+ ],
+ "read": [
+  "hvac-mastery/ch-38#The plant on one page: flow, ΔT and where the kilowatts go",
+  "hvac-mastery/ch-38#Optimising a running plant",
+  "hvac-mastery/ch-39#Why one big plant: diversity and scale"
+ ],
+ "site": [
+  "hvac-mastery/ch-39#Commissioning an ETS and the faults you will meet"
+ ],
+ "problems": [
+  "hvac-mastery/ch-38",
+  "hvac-mastery/ch-39",
+  "ashrae-companion/ch-03"
+ ],
+ "links": [
+  {
+   "to": "roof",
+   "why": "where the water is cooled"
+  },
+  {
+   "to": "cooling-coil",
+   "why": "where the water picks up the heat of the air"
+  },
+  {
+   "to": "plant-optimisation",
+   "why": "the rules that run this room for the fewest kilowatts"
+  }
+ ],
+ "paper": "Draw one loop: chiller, pump, coil and back. Write the flow and the ΔT on it, and work out the cooling in kW."
+}

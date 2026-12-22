@@ -1,0 +1,86 @@
+{
+ "id": "panel-skins",
+ "in": "ahu",
+ "title": "Panel skins",
+ "line": "What the salt air meets first, a few hundredths of a millimetre deep.",
+ "figure": {
+  "at": "ahu-book/ch-04",
+  "id": "ch04-ppgi"
+ },
+ "parts": [
+  {
+   "id": "skin-top-coat",
+   "title": "Top coat",
+   "line": "Polyester, PVDF or another paint; sets colour, UV and chemical resistance.",
+   "at": [
+    40,
+    36
+   ]
+  },
+  {
+   "id": "skin-primer",
+   "title": "Primer",
+   "line": "Bonds the paint to the zinc and adds corrosion resistance.",
+   "at": [
+    95,
+    49
+   ]
+  },
+  {
+   "id": "skin-zinc",
+   "title": "Zinc layer",
+   "line": "Sacrificial protection; Z275 is about 20 µm a face.",
+   "read": [
+    "ahu-book/ch-04#Galvanised steel: how zinc protects"
+   ],
+   "at": [
+    150,
+    60
+   ]
+  },
+  {
+   "id": "skin-steel",
+   "title": "Steel core",
+   "line": "Carries the load; 0.5 to 1.5 mm in AHU skins.",
+   "at": [
+    100,
+    100
+   ]
+  },
+  {
+   "id": "skin-back-coat",
+   "title": "Back coat",
+   "line": "Thinner coat on the hidden face, against the insulation.",
+   "at": [
+    150,
+    153
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-04#What a skin has to do",
+  "ahu-book/ch-04#Galvanised steel: how zinc protects",
+  "ahu-book/ch-04#Pre-painted GI: the standard outer skin",
+  "ahu-book/ch-04#Stainless steel: 304 and 316",
+  "ahu-book/ch-04#Mixing metals: galvanic corrosion",
+  "ahu-book/ch-04#Choosing skins by location"
+ ],
+ "site": [
+  "ahu-book/ch-04#Site walk",
+  "ahu-book/ch-04#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-04"
+ ],
+ "links": [
+  {
+   "to": "gulf-climate",
+   "why": "salt and humidity set the class"
+  },
+  {
+   "to": "fin-coating",
+   "why": "the same fight, on the coil"
+  }
+ ],
+ "paper": "Draw the five layers of a painted sheet and a scratch through them. Mark what protects the steel."
+}

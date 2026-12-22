@@ -1,0 +1,88 @@
+{
+ "id": "ahu-controls",
+ "in": "ahu",
+ "title": "Power and controls",
+ "line": "The unit’s nerves: it dries air by watching a dew point, and stops by watching for smoke.",
+ "parts": [
+  {
+   "id": "unit-panel",
+   "title": "Unit panel",
+   "line": "Isolator, protection and controller on the side of the unit, or in an MCC.",
+   "read": [
+    "ahu-book/ch-14#Power to the unit"
+   ]
+  },
+  {
+   "id": "points-list",
+   "title": "Points list",
+   "line": "Every signal the unit gives and takes, one line each.",
+   "read": [
+    "ahu-book/ch-14#A FAHU points list"
+   ]
+  },
+  {
+   "id": "chw-control-valve",
+   "title": "Chilled-water valve",
+   "line": "Sets the water through the coil; its minimum opening matters.",
+   "read": [
+    "ahu-book/ch-14#Sequences of operation",
+    "ashrae-companion/ch-07#Valves and dampers: the part of the controller you buy"
+   ]
+  },
+  {
+   "id": "dew-point-sensor",
+   "title": "Dew-point sensor",
+   "line": "Temperature and humidity after the coil: the number a fresh-air unit is there to hold.",
+   "read": [
+    "ahu-book/ch-14#Sensors and what their accuracy means"
+   ]
+  },
+  {
+   "id": "fan-drive",
+   "title": "Fan drive",
+   "line": "A VFD or an EC motor: soft start, speed control, and harmonics to check.",
+   "read": [
+    "ahu-book/ch-14#Power to the unit",
+    "ahu-book/ch-11#Motors, drives and the Gulf heat"
+   ]
+  },
+  {
+   "id": "duct-smoke-detector",
+   "title": "Duct smoke detector",
+   "line": "Sees particles, not fire, so where it sits decides what it sees.",
+   "read": [
+    "ahu-book/ch-13#Smoke dampers and duct smoke detectors"
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-14#Power to the unit",
+  "ahu-book/ch-14#Sensors and what their accuracy means",
+  "ahu-book/ch-14#A FAHU points list",
+  "ahu-book/ch-14#Sequences of operation",
+  "ahu-book/ch-14#BACnet and the BMS"
+ ],
+ "site": [
+  "ahu-book/ch-14#Site walk",
+  "ahu-book/ch-17#Controls that fight",
+  "ahu-book/ch-14#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-14"
+ ],
+ "links": [
+  {
+   "to": "bms",
+   "why": "the room it reports to"
+  },
+  {
+   "to": "fire-dampers",
+   "why": "close when it says stop"
+  },
+  {
+   "to": "cooling-coil",
+   "why": "held by the valve and the sensor"
+  }
+ ],
+ "paper": "Write the sequence for starting this unit in six short lines, each with the proof you wait for."
+}
