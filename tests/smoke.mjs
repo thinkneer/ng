@@ -113,6 +113,31 @@ async function listAndSteps(page) {
   for (const [t, want] of steps) { await set({ 'physics/ch-02': { ...t, updated: '2026-12-05T08:00:00Z' } }, old); const is = await task(); say(is === `#/12/science/physics/${want} 0`, `Home after ${JSON.stringify(t)}: ${is}`); }
 }
 
+/** One chapter from new to Done with real taps, as a student: Read → Cards → Paper → Done → the next one on Home. */
+async function walkChapter(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`walk: ${msg}`); };
+  const ch = '/12/science/physics/ch-06';
+  await page.goto(BASE + '#/more');
+  await page.evaluate(async () => {
+    const { store } = await import('./app/store.js');
+    store.saveProgress((p) => ({ ...p, tracker: {}, paper: {}, recall: {}, mycards: [], pile: null, timetable: null })); store.set('reader.last', null); store.set('reader.pos.physics/ch-06', 0);
+    localStorage.setItem('ng.session', JSON.stringify({ ...JSON.parse(localStorage.getItem('ng.session')), db: true, role: 'student', class: '12', stream: 'science' }));
+  });
+  await page.goto(BASE + '#' + ch); await page.waitForSelector('[data-read-done]');
+  say(!await page.locator('.admin-fold, .x-link, .extras, .step').count(), 'a new chapter shows more than Read');
+  await page.click('[data-read-done]'); await page.waitForSelector('#dk-flip');
+  for (let k = 0; k < 40 && !await page.locator('.dk__end').count(); k++) { await page.click('[data-next]'); await page.waitForTimeout(40); }
+  await page.click('.rc__foot .btn--block'); await page.waitForSelector('#ngp-items [data-pid]');
+  const ticks = page.locator('#ngp-items > .ngp__item [data-pid]'), n = await ticks.count();
+  say(n > 0 && n <= 6, `${n} tasks for paper`);
+  for (let k = 0; k < n; k++) { say(!await page.locator('.ngp__finish').count(), 'done before the last task'); await ticks.nth(k).click(); }
+  say(/This chapter is done/.test(await page.locator('.ngp__finish').innerText()), 'no finish line after the last task');
+  await page.goto(BASE + '#' + ch); await page.waitForSelector('.extras');
+  say(await page.locator('.step .is-done').count() === 3 && /True story/.test(await page.locator('.extras').innerText()), 'a done chapter lacks its steps or its story');
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.home-task');
+  say(/ch-07\/read$/.test(await page.locator('.home-task').getAttribute('href')), 'Home does not offer the next chapter');
+}
+
 const browser = await chromium.launch();
 const problems = [];
 let count = 0;
@@ -135,7 +160,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); }
+  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); }
   await ctx.close();
 }
 await browser.close();

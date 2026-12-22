@@ -16,7 +16,7 @@ const WORDS = {
     readTo: { cards: 'I have read this · go to Cards', paper: 'I have read this · go to Paper' }, to: { cards: 'Go to Cards', paper: 'Go to Paper' }, readOnly: 'I have read this',
     all: 'Show everything', less: 'Show it step by step', more: 'More in this chapter',
     marks: { new: 'not started', doing: 'in progress', done: 'done', lock: 'opens in its turn' }, nDone: (n) => (n === 1 ? '1 chapter done' : `${n} chapters done`),
-    extras: 'Extras', story: 'True story', ideas: 'Big ideas', guide: 'Timeline guide', ideasSub: 'Where these ideas came from', sheets: 'Sheets', sheetsSub: 'Derivations to print', links: 'Links', nLinks: (n) => `${n} to read outside ng`, share: 'Share', shareSub: 'Send to a friend',
+    extras: 'Extras', story: 'True story', ideas: 'Big ideas', guide: 'Timeline guide', ideasSub: 'Where these ideas came from', sheets: 'Sheets', sheetsSub: 'To work out by hand', links: 'Links', nLinks: (n) => `${n} to read outside ng`, share: 'Share', shareSub: 'Send to a friend',
   },
   hi: {
     read: 'पढ़ें', cards: 'कार्ड', paper: 'काग़ज़ पर', done: 'पूरा',
@@ -26,7 +26,7 @@ const WORDS = {
     readTo: { cards: 'मैंने पढ़ लिया · अब कार्ड', paper: 'मैंने पढ़ लिया · अब काग़ज़ पर' }, to: { cards: 'कार्ड पर जाएँ', paper: 'काग़ज़ पर जाएँ' }, readOnly: 'मैंने पढ़ लिया',
     all: 'सब कुछ दिखाएँ', less: 'क़दम-क़दम दिखाएँ', more: 'इस अध्याय में और',
     marks: { new: 'अभी शुरू नहीं', doing: 'चल रहा है', done: 'पूरा', lock: 'अपनी बारी पर खुलेगा' }, nDone: (n) => `${n} पाठ पूरे`,
-    extras: 'और भी', story: 'सच्ची कहानी', ideas: 'बड़े विचार', guide: 'समयरेखा', ideasSub: 'ये विचार कहाँ से आए', sheets: 'शीट', sheetsSub: 'छापने के लिए', links: 'लिंक', nLinks: (n) => `${n} बाहर के पन्ने`, share: 'भेजें', shareSub: 'किसी दोस्त को',
+    extras: 'और भी', story: 'सच्ची कहानी', ideas: 'बड़े विचार', guide: 'समयरेखा', ideasSub: 'ये विचार कहाँ से आए', sheets: 'शीट', sheetsSub: 'हाथ से हल करने के लिए', links: 'लिंक', nLinks: (n) => `${n} बाहर के पन्ने`, share: 'भेजें', shareSub: 'किसी दोस्त को',
   },
 };
 export const stepWords = (sub) => WORDS[hindiBook(sub) ? 'hi' : 'en'];

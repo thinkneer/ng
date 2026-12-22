@@ -67,7 +67,7 @@ export async function classes() {
     title: 'Choose your class', largeTitle: true, tab: 'classes', back: chosen ? `#/${toolsOf(chosen)}` : '#/school',
     html: html`${largeTitle('Choose your class', { eyebrow: 'CBSE' })}
       <p class="t-2 t-subhead mb-4">Your class sets your next task, your subjects and your plan. You can still open every other class.</p>
-      ${groups.map((g) => raw(`${g.title ? `<div class="section-head"><h2>${g.title}</h2></div>` : ''}<div class="option-grid">${g.list.map((c) => `<a class="option pressable" href="#/${c.id}" ${chosen === c.id ? 'aria-pressed="true"' : ''}>
+      ${groups.map((g) => raw(`${g.title ? `<div class="section-head"><h2>${g.title}</h2></div>` : ''}<div class="option-grid">${g.list.map((c) => `<a class="option pressable" href="#/${c.id}" ${chosen === c.id ? 'aria-current="true"' : ''}>
           <span class="num ${/^\d+$/.test(c.id) ? '' : 'num--word'}">${/^\d+$/.test(c.id) ? c.id : esc(c.name)}</span>
           <span>${/^\d+$/.test(c.id) ? `<span class="t-subhead" style="font-weight:600">${esc(c.name)}</span><br>` : ''}
           ${c.status === 'live' ? '<span class="badge badge--live">Live</span>' : '<span class="badge badge--soon">Coming soon</span>'}${c.board_year ? ' <span class="badge">Board year</span>' : ''}</span>

@@ -91,7 +91,7 @@ export function skeletonList(n = 4) {
 
 /** Coloured unit bar; with href it opens that unit's card deck. `label` is already escaped HTML. */
 export function unitBar(u, { href, label, marks, style = '' } = {}) {
-  const inner = `<span>${label}</span><span class="marks">${href ? `${icon('cards')} ` : ''}${marks ?? `${u.marks} marks`}${href ? '<span class="sr-only"> · open the unit’s cards</span>' : ''}</span>`;
+  const inner = `<span>${label}</span><span class="marks">${href ? `${icon('cards')} ` : ''}${marks ?? (u.marks ? `${u.marks} marks` : '')}${href ? '<span class="sr-only"> · open the unit’s cards</span>' : ''}</span>`;
   return href
     ? `<a class="unit-bar unit-bar--link pressable" href="${href}" style="--unit:#${u.colour};${style}" title="Open this unit’s cards">${inner}</a>`
     : `<div class="unit-bar" style="--unit:#${u.colour};${style}">${inner}</div>`;
