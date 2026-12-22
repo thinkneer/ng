@@ -1,0 +1,100 @@
+{
+ "id": "heat-recovery",
+ "in": "ahu",
+ "title": "Heat-recovery wheel",
+ "line": "A slow wheel that carries heat and moisture from one air stream to the other.",
+ "figure": {
+  "at": "ahu-book/ch-08",
+  "id": "ch08-wheel"
+ },
+ "parts": [
+  {
+   "id": "wheel-media",
+   "title": "Media (rotor)",
+   "line": "Corrugated aluminium foil coated with a desiccant; thousands of small channels.",
+   "at": [
+    112,
+    128
+   ]
+  },
+  {
+   "id": "wheel-purge",
+   "title": "Purge sector",
+   "line": "A small wedge where outdoor air flushes exhaust out of the channels before they turn into the supply side.",
+   "read": [
+    "ahu-book/ch-08#Leakage between the streams: EATR and OACF"
+   ],
+   "at": [
+    205,
+    98
+   ]
+  },
+  {
+   "id": "wheel-centre-seal",
+   "title": "Centre seal",
+   "line": "Brush or labyrinth seal across the face; with the rim seals it limits leakage between streams.",
+   "read": [
+    "ahu-book/ch-08#Leakage between the streams: EATR and OACF"
+   ],
+   "at": [
+    86,
+    105
+   ]
+  },
+  {
+   "id": "wheel-hub",
+   "title": "Hub and bearings",
+   "line": "Carries the rotor; bearing life and access matter on a 2 m wheel.",
+   "at": [
+    150,
+    125
+   ]
+  },
+  {
+   "id": "wheel-belt",
+   "title": "Drive belt",
+   "line": "Turns the rim from the motor; tension and wear checked in maintenance.",
+   "at": [
+    280,
+    70
+   ]
+  },
+  {
+   "id": "wheel-motor",
+   "title": "Drive motor",
+   "line": "Constant speed or on a VFD; speed sets the recovery.",
+   "read": [
+    "ahu-book/ch-08#Unbalanced flows and speed control"
+   ],
+   "at": [
+    313,
+    101
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-08#Effectiveness: sensible, latent and total",
+  "ahu-book/ch-08#The enthalpy wheel, part by part",
+  "ahu-book/ch-08#Leakage between the streams: EATR and OACF",
+  "ahu-book/ch-08#Plates, heat pipes and run-around coils",
+  "ahu-book/ch-08#Unbalanced flows and speed control"
+ ],
+ "site": [
+  "ahu-book/ch-08#Site walk",
+  "ahu-book/ch-08#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-08"
+ ],
+ "links": [
+  {
+   "to": "cooling-coil",
+   "why": "a good wheel makes this coil much smaller"
+  },
+  {
+   "to": "filters",
+   "why": "both streams need one before the wheel"
+  }
+ ],
+ "paper": "Draw the wheel with both air streams, the direction of turn and the purge sector."
+}

@@ -1,0 +1,99 @@
+{
+ "id": "fins",
+ "in": "cooling-coil",
+ "title": "Fins",
+ "line": "Thin plates that give the air something large and cold to touch.",
+ "layers": [
+  {
+   "id": "why-fins",
+   "title": "Why a tube needs fins",
+   "text": "Water carries heat to the tube wall easily. Air does not: a still film of it clings to every surface. So the air side needs far more area than the water side. Fins give it that area without more copper.\n\nThe price is that heat now has to travel along a thin sheet to reach the tube. The far edge of a fin is always a little warmer than its root."
+  },
+  {
+   "id": "spacing",
+   "title": "Close fins or open fins",
+   "text": "Closer fins give more surface in the same box. They also cost more pressure drop, hold more dust and are harder to clean. One maker’s catalogue runs from about 6 to 15 fins per inch; the hospital project settles on **10**, so that the coil can be cleaned.\n\nTry it: at 10 fins per inch the pitch is 25.4 ÷ 10 = **2.54 mm.** Take away a fin of about 0.15 mm and the air has some 2.4 mm to pass through. Now picture dust and a water film on both sides."
+  },
+  {
+   "id": "wet",
+   "title": "What water does on a fin",
+   "text": "On a wet coil the condensate either spreads into a film and runs down, or sits as beads between the fins. Beads narrow the gap and can be blown off into the fan. A **hydrophilic** coating helps the water spread. It is not a corrosion barrier.\n\nAny coating changes how drops wet the fin, so the carryover limit must be checked again **with the coating on.**"
+  },
+  {
+   "id": "salt",
+   "title": "Why fins crumble at the coast",
+   "text": "The weak point is the collar, where aluminium grips copper. Add salt water and the pair behaves like a small battery: the aluminium is eaten away. The fin loses its grip on the tube, so capacity falls long before anything leaks.\n\nFin stock that was coated before stamping still has bare cut edges and collars. Coating the **whole coil after assembly** covers them, for a small loss that the selection should show."
+  }
+ ],
+ "parts": [
+  {
+   "id": "fin-shape",
+   "title": "Fin shape",
+   "line": "Flat, wavy or louvred: each trades heat transfer against pressure drop and cleaning.",
+   "read": [
+    "ahu-book/ch-09#The coil, part by part"
+   ]
+  },
+  {
+   "id": "fin-collar",
+   "title": "Fin collar",
+   "line": "The small turned-out ring that grips the tube. Heat crosses here, and so does the trouble.",
+   "read": [
+    "ahu-book/ch-09#Coatings for salt, sand and kitchens"
+   ]
+  },
+  {
+   "id": "fin-spacing",
+   "title": "Fin spacing",
+   "line": "How many fins to the inch: surface against pressure drop, dust and drops.",
+   "read": [
+    "ahu-book/ch-09#Rows, fins and face velocity"
+   ]
+  },
+  {
+   "id": "condensate-film",
+   "title": "Condensate film",
+   "line": "Water on the fin: a thin film drains, a bead gets blown off.",
+   "read": [
+    "ahu-book/ch-09#Rows, fins and face velocity",
+    "ashrae-companion/ch-06#Wet surfaces: enthalpy is the driving force"
+   ]
+  },
+  {
+   "id": "fin-coating",
+   "title": "Fin coating",
+   "line": "A few hundredths of a millimetre between salt water and aluminium.",
+   "read": [
+    "ahu-book/ch-09#Coatings for salt, sand and kitchens"
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-09#The coil, part by part",
+  "ahu-book/ch-09#Rows, fins and face velocity",
+  "ahu-book/ch-09#Coatings for salt, sand and kitchens",
+  "hvac-mastery/ch-04#Fins and extended surfaces"
+ ],
+ "site": [
+  "ahu-book/ch-09#Heating coils, DX coils and site faults"
+ ],
+ "problems": [
+  "ahu-book/ch-09",
+  "hvac-mastery/ch-04"
+ ],
+ "links": [
+  {
+   "to": "panel-skins",
+   "why": "the same salt, on steel instead of aluminium"
+  },
+  {
+   "to": "filters",
+   "why": "what they miss lodges between the fins"
+  },
+  {
+   "to": "condenser-coil",
+   "why": "the same idea, blowing hot air"
+  }
+ ],
+ "paper": "Draw two tubes and five fins edge on. Mark the pitch, one collar, a water film and the place where corrosion starts."
+}

@@ -1,0 +1,103 @@
+{
+ "id": "site-office",
+ "in": "building",
+ "title": "Site office",
+ "line": "What changes when the drawing meets the Gulf: heat, salt, sand, codes and people.",
+ "parts": [
+  {
+   "id": "gulf-climate",
+   "title": "Gulf climate",
+   "line": "Two design days: the hottest afternoon and the wettest night.",
+   "read": [
+    "hvac-mastery/ch-36#Why the Gulf is a different design problem",
+    "hvac-mastery/ch-36#Two design days, not one"
+   ]
+  },
+  {
+   "id": "landmark-projects",
+   "title": "Landmark projects",
+   "line": "Burj Khalifa, district cooling at city scale and the Qatar stadiums.",
+   "read": [
+    "hvac-mastery/ch-36#Case study: Burj Khalifa, cooling a vertical city",
+    "hvac-mastery/ch-36#Case study: district cooling at city scale",
+    "hvac-mastery/ch-36#Case study: cooling open-air stadiums in Qatar"
+   ]
+  },
+  {
+   "id": "factory-delivery",
+   "title": "Factory, delivery and lifting",
+   "line": "Witness tests, storage in the sun and the crane.",
+   "read": [
+    "ahu-book/ch-16#Factory tests",
+    "ahu-book/ch-16#Delivery, lifting and storage",
+    "ahu-book/ch-16#Installation"
+   ]
+  },
+  {
+   "id": "codes-rulebook",
+   "title": "Codes and approvals",
+   "line": "Who signs what, and which edition counts.",
+   "read": [
+    "hvac-mastery/ch-36#The rulebook: who signs what",
+    "ahu-book/ch-15#Approvals in the UAE"
+   ]
+  },
+  {
+   "id": "submittals",
+   "title": "Submittals",
+   "line": "The data sheet and the compliance statement: where a job is won or stored up as trouble.",
+   "read": [
+    "ahu-book/ch-15#What a selection printout contains",
+    "ahu-book/ch-15#The technical compliance statement",
+    "ahu-book/ch-15#What certificates prove"
+   ]
+  },
+  {
+   "id": "commissioning",
+   "title": "Testing and balancing",
+   "line": "Proves that the air and water go where the drawing says.",
+   "read": [
+    "ahu-book/ch-16#Pre-commissioning and start-up",
+    "ahu-book/ch-16#Testing, adjusting and balancing",
+    "hvac-mastery/ch-39#Commissioning an ETS and the faults you will meet"
+   ]
+  },
+  {
+   "id": "fault-casebook",
+   "title": "Fault log",
+   "line": "Symptom, cause, test, fix.",
+   "read": [
+    "ahu-book/ch-17#A method for any fault",
+    "ahu-book/ch-17#Water where it should not be",
+    "ahu-book/ch-17#Rooms warm or humid",
+    "ahu-book/ch-17#Airflow falling",
+    "hvac-mastery/ch-37#Faults you will meet in a Gulf summer"
+   ]
+  }
+ ],
+ "read": [
+  "hvac-mastery/ch-36#Your role in the project chain",
+  "hvac-mastery/ch-36#Efficiency language: kW/TR, COP and EER"
+ ],
+ "problems": [
+  "hvac-mastery/ch-36",
+  "ahu-book/ch-15",
+  "ahu-book/ch-16",
+  "ahu-book/ch-17"
+ ],
+ "links": [
+  {
+   "to": "ahu",
+   "why": "the hospital project follows this unit from tender to first summer"
+  },
+  {
+   "to": "roof",
+   "why": "selected here at the real design day"
+  },
+  {
+   "to": "panel-skins",
+   "why": "what the salt air attacks first"
+  }
+ ],
+ "paper": "Take one item on your desk or on a real job. Write its symptom, two possible causes and the one test that separates them."
+}

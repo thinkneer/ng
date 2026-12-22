@@ -1,0 +1,94 @@
+{
+ "id": "fans",
+ "in": "ahu",
+ "title": "Fans, motors and drives",
+ "line": "Flow times pressure, divided by efficiency, for every hour of the year.",
+ "figure": {
+  "at": "ahu-book/ch-11",
+  "id": "ch11-fan"
+ },
+ "parts": [
+  {
+   "id": "fan-inlet-cone",
+   "title": "Inlet cone",
+   "line": "Guides air smoothly into the impeller eye; the gap to the impeller must be small and even.",
+   "at": [
+    75,
+    78
+   ]
+  },
+  {
+   "id": "fan-impeller",
+   "title": "Impeller",
+   "line": "Backward-curved or aerofoil blades between a back plate and a shroud; steel, aluminium or composite.",
+   "read": [
+    "ahu-book/ch-11#Fan curve, system curve and the fan laws"
+   ],
+   "at": [
+    112,
+    120
+   ]
+  },
+  {
+   "id": "fan-motor",
+   "title": "Motor",
+   "line": "IEC motor on a VFD, or an EC motor; direct drive in a plug fan.",
+   "read": [
+    "ahu-book/ch-11#Motors, drives and the Gulf heat"
+   ],
+   "at": [
+    195,
+    112
+   ]
+  },
+  {
+   "id": "fan-base",
+   "title": "Base frame",
+   "line": "Carries fan and motor as one rigid assembly.",
+   "at": [
+    215,
+    158
+   ]
+  },
+  {
+   "id": "fan-mounts",
+   "title": "Anti-vibration mounts",
+   "line": "Springs or rubber that stop vibration reaching the casing and the roof.",
+   "at": [
+    160,
+    172
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-11#The fan section, part by part",
+  "ahu-book/ch-11#Fan curve, system curve and the fan laws",
+  "ahu-book/ch-11#Fan power and efficiency rules",
+  "ahu-book/ch-11#Motors, drives and the Gulf heat",
+  "ahu-book/ch-11#Sound by octave band",
+  "ahu-book/ch-11#Fan arrays and redundancy"
+ ],
+ "site": [
+  "ahu-book/ch-11#Site walk",
+  "ahu-book/ch-17#Noise and vibration",
+  "ahu-book/ch-11#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-11"
+ ],
+ "links": [
+  {
+   "to": "filters",
+   "why": "as they load, the fan works harder"
+  },
+  {
+   "to": "silencers",
+   "why": "catch the noise it makes"
+  },
+  {
+   "to": "supply-duct",
+   "why": "spends the pressure it gives"
+  }
+ ],
+ "paper": "Draw a fan curve and two system curves, clean and dirty. Mark both duty points."
+}

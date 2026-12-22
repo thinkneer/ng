@@ -1,0 +1,81 @@
+{
+ "id": "filters",
+ "in": "ahu",
+ "title": "Filters",
+ "line": "Fibres that catch particles by touch, not by sieving.",
+ "figure": {
+  "at": "ahu-book/ch-07",
+  "id": "ch07-mechanisms"
+ },
+ "parts": [
+  {
+   "id": "impaction",
+   "title": "Impaction",
+   "line": "Large or fast particles (several µm and up) cannot follow the bend and hit the fibre.",
+   "at": [
+    150,
+    100
+   ]
+  },
+  {
+   "id": "interception",
+   "title": "Interception",
+   "line": "A particle on a streamline passing within one radius of the fibre touches it.",
+   "at": [
+    214,
+    60
+   ]
+  },
+  {
+   "id": "diffusion",
+   "title": "Diffusion",
+   "line": "Tiny particles (well under 0.1 µm) jiggle by Brownian motion until they touch a fibre.",
+   "at": [
+    120,
+    158
+   ]
+  },
+  {
+   "id": "filter-fibre",
+   "title": "Fibre",
+   "line": "Glass or synthetic; finer fibres catch more and cost more pressure.",
+   "read": [
+    "ahu-book/ch-07#Filter types, frames and seals"
+   ],
+   "at": [
+    228,
+    126
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-07#What the filters are there for",
+  "ahu-book/ch-07#How a fibre catches a particle",
+  "ahu-book/ch-07#ISO 16890 and the old EN 779 classes",
+  "ahu-book/ch-07#Filter types, frames and seals",
+  "ahu-book/ch-07#Pressure drop, dust and energy"
+ ],
+ "site": [
+  "ahu-book/ch-07#Site walk",
+  "ahu-book/ch-17#Airflow falling",
+  "ahu-book/ch-07#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-07"
+ ],
+ "links": [
+  {
+   "to": "air-intake",
+   "why": "decides how much sand arrives"
+  },
+  {
+   "to": "fans",
+   "why": "pay for every pascal of dust"
+  },
+  {
+   "to": "casing-frame",
+   "why": "a leaking seal beats any filter class"
+  }
+ ],
+ "paper": "Draw one fibre and three particles, big, middle and tiny, with the path each takes."
+}

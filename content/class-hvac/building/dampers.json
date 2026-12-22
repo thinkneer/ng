@@ -1,0 +1,88 @@
+{
+ "id": "dampers",
+ "in": "ahu",
+ "title": "Dampers",
+ "line": "Blades that shut the unit off or set the flow, if they really move.",
+ "figure": {
+  "at": "ahu-book/ch-06",
+  "id": "ch06-damper"
+ },
+ "parts": [
+  {
+   "id": "damper-blade",
+   "title": "Blade",
+   "line": "Aerofoil aluminium or roll-formed steel; blade-edge seals close the gap between neighbours.",
+   "at": [
+    120,
+    58
+   ]
+  },
+  {
+   "id": "damper-jamb-seal",
+   "title": "Jamb seal",
+   "line": "Flexible stainless strip between blade ends and the frame; a big share of leakage is here.",
+   "read": [
+    "ahu-book/ch-06#How tight is shut? Leakage classes"
+   ],
+   "at": [
+    36,
+    150
+   ]
+  },
+  {
+   "id": "damper-frame",
+   "title": "Frame",
+   "line": "Galvanised steel or aluminium channel; it must stay square or the blades bind.",
+   "at": [
+    160,
+    20
+   ]
+  },
+  {
+   "id": "damper-linkage",
+   "title": "Linkage",
+   "line": "Rods and cranks joining the blade shafts; outside the airstream it stays clear of sand.",
+   "at": [
+    214,
+    90
+   ]
+  },
+  {
+   "id": "damper-actuator",
+   "title": "Actuator",
+   "line": "Turns the drive shaft; on/off or modulating, with or without spring return.",
+   "read": [
+    "ahu-book/ch-06#Actuators, spring return and end switches"
+   ],
+   "at": [
+    286,
+    106
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-06#What a damper is made of",
+  "ahu-book/ch-06#Opposed or parallel blades",
+  "ahu-book/ch-06#How tight is shut? Leakage classes",
+  "ahu-book/ch-06#Actuators, spring return and end switches",
+  "ahu-book/ch-06#Mixing boxes and stratification"
+ ],
+ "site": [
+  "ahu-book/ch-06#Site walk",
+  "ahu-book/ch-06#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-06"
+ ],
+ "links": [
+  {
+   "to": "actuators",
+   "why": "the same muscle, seen from the BMS"
+  },
+  {
+   "to": "fans",
+   "why": "never start one against a shut damper"
+  }
+ ],
+ "paper": "Draw four opposed blades half open and four parallel ones, with the air leaving each."
+}

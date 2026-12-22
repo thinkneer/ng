@@ -1,0 +1,77 @@
+/* The HVAC building (#/hvac/building, app/views/building.js): one drawing per part, opened level after level. */
+.hb { --cold: #2F7FC4; --warm: #C4583A; --air: #4F93A8; --gold: #E0B400; }
+:root[data-theme="dark"] .hb { --cold: #63A9E6; --warm: #E58A6C; --air: #7FC0D2; }
+.hb__trail { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-1); margin: 0 0 var(--s-1); font-size: var(--fs-footnote); }
+.hb__trail a { display: inline-flex; align-items: center; min-height: 2rem; color: var(--accent-text); text-decoration: none; }
+.hb__trail span { color: var(--text-3); }
+.hb__art { position: relative; margin: var(--s-3) auto var(--s-4); padding: var(--s-3) var(--s-2); max-width: 34rem; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; touch-action: pan-y; }
+.hb__zoom { position: relative; transform-origin: 50% 50%; animation: hb-in .42s var(--ease-out); will-change: transform; }
+.hb.from-inside .hb__zoom { animation-name: hb-out; }
+@keyframes hb-in { from { transform: scale(.72); opacity: 0; } }
+@keyframes hb-out { from { transform: scale(1.35); opacity: 0; } }
+.hb__zoom.is-diving { transition: transform .38s cubic-bezier(.5, 0, .7, .4), opacity .38s ease-in; animation: none; }
+.hb svg.hb-svg { display: block; width: 100%; height: auto; color: var(--text); }
+.hb-svg .w { fill: var(--c, var(--accent)); fill-opacity: .17; stroke: none; transition: fill-opacity .3s; }
+.hb-svg .p { fill: var(--surface); }
+.hb-svg .hit { fill: transparent; stroke: none; pointer-events: all; }
+.hb-svg .t, .hb-svg .s, .hb-svg .q { fill: currentColor; stroke: none; font: 650 11.5px var(--font-sans); }
+.hb-svg .s { font-weight: 450; font-size: 10.5px; fill: var(--text-2); }
+.hb-svg .q { font-size: 26px; }
+.hb-svg .thin { stroke-width: .7; stroke-opacity: .75; }
+.hb-svg .fat { stroke-width: 2; }
+.hb-svg .lead { stroke-width: .7; stroke-opacity: .4; }
+.hb-svg .far { stroke-width: .8; stroke-opacity: .28; }
+.hb-svg .sand { stroke-width: 1.6; stroke-opacity: .3; }
+.hb-svg .slab { fill: currentColor; fill-opacity: .82; stroke: none; }
+.hb-svg .shaft { fill: var(--surface); stroke: none; }
+.hb-svg .glass { fill: #8CC4E8; fill-opacity: .22; }
+.hb-svg .dot { fill: currentColor; stroke: none; }
+.hb-svg .dash { stroke-dasharray: 3 3; }
+.hb-svg .sun { fill: #F2A33A; fill-opacity: .3; stroke: #D98A1E; }
+.hb-svg .sunray { stroke: #D98A1E; }
+.hb-svg .cold { stroke: var(--cold); }
+.hb-svg .warm { stroke: var(--warm); }
+.hb-svg .air { stroke: var(--air); stroke-width: 1; }
+.hb-svg .cold.dot { fill: var(--cold); }
+.hb-svg .drop { fill: var(--cold); fill-opacity: .55; stroke: var(--cold); stroke-width: .8; }
+.hb-svg .flow { stroke-width: 1.8; stroke-dasharray: 5 3; animation: hb-flow 1.6s linear infinite; }
+@keyframes hb-flow { to { stroke-dashoffset: -16; } }
+/* state of a part: pencil (nothing written), open (ink), part (something inside is learnt), done (inked in colour), next (gold) */
+.hb-svg [data-part] { cursor: pointer; outline: none; }
+.hb-svg [data-part].is-new { stroke-opacity: .5; stroke-dasharray: 2.5 2; }
+.hb-svg [data-part].is-new .w { fill-opacity: 0; }
+.hb-svg [data-part].is-part .w { fill-opacity: .32; }
+.hb-svg [data-part].is-done .w { fill-opacity: .55; }
+.hb-svg [data-part].is-next .hit { stroke: var(--gold); stroke-width: 2; }
+.hb-svg [data-part]:hover .hit, .hb-svg [data-part]:focus-visible .hit { fill: var(--c); fill-opacity: .1; }
+.hb-svg [data-part]:focus-visible .hit { stroke: var(--accent); stroke-width: 2; }
+/* a drawing taken from a book page: numbered pins sit on it */
+.hb__book svg { display: block; width: 100%; height: auto; overflow: visible; color: var(--text); }
+.hb__pin { position: absolute; transform: translate(-50%, -50%); width: 1.65rem; height: 1.65rem; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--unit); background: var(--surface); color: var(--text); font-size: .78rem; font-weight: 750; text-decoration: none; }
+.hb__pin::before { content: ""; position: absolute; inset: -.55rem; }
+.hb__pin.is-own { background: var(--unit); color: #fff; }
+.hb__pin.is-done { background: var(--success); border-color: var(--success); color: #fff; }
+.hb__pin.is-next { box-shadow: 0 0 0 3px var(--gold); }
+.hb__pin:focus-visible { box-shadow: var(--focus); }
+/* a part not drawn yet: its place in the drawing above it, in pencil */
+.hb__peek { filter: grayscale(1); opacity: .62; }
+.hb__peek svg { display: block; width: 100%; height: auto; color: var(--text); }
+.hb__peeknote { margin: var(--s-2) 0 0; text-align: center; font-size: var(--fs-footnote); color: var(--text-2); }
+.hb__next { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--surface); box-shadow: inset 3px 0 0 var(--gold), var(--shadow-1); color: var(--text); text-decoration: none; }
+.hb__next[hidden] { display: none; }
+.hb__next svg { flex: none; }
+.hb__tick + .hb__next { margin-top: var(--s-3); }
+.hb__breath { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-top: 2px; }
+.hb__next b { display: block; }
+.hb__next .grow { flex: 1; min-width: 0; }
+.hb__n { display: inline-grid; place-items: center; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1.5px solid currentColor; font-size: .75rem; font-weight: 700; }
+.hb .list__leading.is-new { background: transparent; border: 1.5px dashed var(--separator-strong); color: var(--text-2); }
+.hb .list__leading.is-done { background: var(--success); color: #fff; }
+.hb__layer { padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--surface); box-shadow: var(--shadow-1); margin-bottom: var(--s-3); }
+.hb__layer h3 { margin: 0 0 var(--s-1); font-size: var(--fs-headline); }
+.hb__layer p { margin: 0 0 var(--s-2); }
+.hb__deeper { margin-left: calc(-1 * var(--s-2)); }
+.hb__tick { margin-top: var(--s-3); }
+.hb__ask { margin-top: var(--s-6); display: grid; gap: var(--s-3); }
+@media (prefers-reduced-motion: reduce) { .hb__zoom, .hb-svg .flow { animation: none; } .hb__zoom.is-diving { transition: none; } }
+@media print { .hb__ask, .hb__next, .hb__tick, .hb__trail { display: none !important; } }

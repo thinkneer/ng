@@ -1,0 +1,101 @@
+{
+ "id": "silencers",
+ "in": "ahu",
+ "title": "Silencer, humidifier and UV lamps",
+ "line": "Thick pods for low notes, and two guests that sometimes share the section.",
+ "figure": {
+  "at": "ahu-book/ch-12",
+  "id": "ch12-silencer"
+ },
+ "parts": [
+  {
+   "id": "silencer-splitter",
+   "title": "Splitter (pod)",
+   "line": "Mineral wool in a frame; thickness sets how low a frequency it absorbs.",
+   "at": [
+    110,
+    100
+   ]
+  },
+  {
+   "id": "silencer-airway",
+   "title": "Airway",
+   "line": "The gap between splitters; narrower airways absorb more and cost more pressure.",
+   "read": [
+    "ahu-book/ch-12#Choosing a silencer: loss, pressure and self-noise"
+   ],
+   "at": [
+    140,
+    60
+   ]
+  },
+  {
+   "id": "silencer-facing",
+   "title": "Facing",
+   "line": "Perforated sheet, glass cloth or film; keeps fibres in the wool and the wool cleanable.",
+   "at": [
+    240,
+    130
+   ]
+  },
+  {
+   "id": "silencer-nose",
+   "title": "Nose",
+   "line": "A rounded entry that cuts pressure drop and the noise the silencer itself makes.",
+   "at": [
+    170,
+    186
+   ]
+  },
+  {
+   "id": "silencer-casing",
+   "title": "Casing",
+   "line": "The duct-shaped box the splitters sit in; in an AHU, part of the unit casing.",
+   "at": [
+    70,
+    140
+   ]
+  },
+  {
+   "id": "humidifier",
+   "title": "Humidifier",
+   "line": "Adds water to the air for theatres, labs and archives; it must vanish before it touches anything.",
+   "read": [
+    "ahu-book/ch-12#Humidifiers: when the Gulf needs water added"
+   ]
+  },
+  {
+   "id": "uv-lamps",
+   "title": "UV-C lamps",
+   "line": "Keep a wet coil cleaner, only where their light lands.",
+   "read": [
+    "ahu-book/ch-12#UV-C lamps on coils"
+   ]
+  }
+ ],
+ "read": [
+  "ahu-book/ch-12#How a splitter silencer works",
+  "ahu-book/ch-12#Choosing a silencer: loss, pressure and self-noise",
+  "ahu-book/ch-12#Humidifiers: when the Gulf needs water added",
+  "ahu-book/ch-12#UV-C lamps on coils"
+ ],
+ "site": [
+  "ahu-book/ch-12#Site walk",
+  "ahu-book/ch-12#Site faults",
+  "ahu-book/ch-12#Project file: the coastal hospital FAHUs"
+ ],
+ "problems": [
+  "ahu-book/ch-12"
+ ],
+ "links": [
+  {
+   "to": "fans",
+   "why": "where the noise begins"
+  },
+  {
+   "to": "comfort",
+   "why": "a quiet room is part of it"
+  }
+ ],
+ "paper": "Draw one airway between two pods and show where the low note slips through."
+}
