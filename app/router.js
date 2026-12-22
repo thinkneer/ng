@@ -1,5 +1,5 @@
 // Hash router. Routes:
-//   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)
+//   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)  #/articles[/<id>[/live]] (admin: pasted links, our notes, the original live)
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
 //   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
 //   #/hvac = #/hvac/building[/<part>]  the building cut open, part inside part (admin only)   #/hvac/books  its books on a shelf
@@ -38,7 +38,7 @@ export function parseHash(hash = location.hash) {
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }
   if (top === 'more') return { name: 'more', sub: seg[1] || null, seg };
-  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests'].includes(top)) return { name: top, sub: seg[1] || null, seg };
+  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests', 'articles'].includes(top)) return { name: top, sub: seg[1] || null, seg };
   return { name: 'not-found', seg };
 }
 
