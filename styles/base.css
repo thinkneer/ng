@@ -45,19 +45,14 @@ textarea { resize: vertical; line-height: 1.5; }
 label { display: block; font-size: var(--fs-footnote); color: var(--text-2); margin-bottom: var(--s-1); font-weight: 600; }
 
 /* Type scale */
-.t-large-title { font-size: var(--fs-large-title); font-weight: 700; line-height: var(--lh-tight); letter-spacing: -0.02em; }
 .t-title { font-size: var(--fs-title); font-weight: 700; line-height: var(--lh-tight); letter-spacing: -0.015em; }
 .t-title2 { font-size: var(--fs-title2); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
 .t-title3 { font-size: var(--fs-title3); font-weight: 600; line-height: 1.3; }
 .t-headline { font-size: var(--fs-headline); font-weight: 600; }
-.t-body { font-size: var(--fs-body); }
-.t-callout { font-size: var(--fs-callout); }
 .t-subhead { font-size: var(--fs-subhead); }
 .t-footnote { font-size: var(--fs-footnote); }
-.t-caption { font-size: var(--fs-caption); }
 .t-2 { color: var(--text-2); }
 .t-3 { color: var(--text-3); }
-.t-accent { color: var(--accent-text); }
 .t-mono { font-family: var(--font-mono); }
 
 /* Entry rise for lists of cards */
@@ -84,12 +79,11 @@ label { display: block; font-size: var(--fs-footnote); color: var(--text-2); mar
 .wrap { flex-wrap: wrap; }
 .stack > * + * { margin-top: var(--s-4); }
 .stack-s > * + * { margin-top: var(--s-2); }
-.stack-l > * + * { margin-top: var(--s-6); }
 .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .center { text-align: center; }
 .mt-2 { margin-top: var(--s-2); } .mt-3 { margin-top: var(--s-3); } .mt-4 { margin-top: var(--s-4); } .mt-6 { margin-top: var(--s-6); } .mt-8 { margin-top: var(--s-8); }
 .mb-2 { margin-bottom: var(--s-2); } .mb-4 { margin-bottom: var(--s-4); }
 .hide-phone { display: none; }
-@media (min-width: 768px) { .hide-phone { display: initial; } .hide-tablet-up { display: none !important; } }
+@media (min-width: 768px) { .hide-phone { display: initial; } }
 @media (min-width: 1024px) { .hide-desktop { display: none !important; } }
 @media (max-width: 1023.98px) { .only-desktop { display: none !important; } }

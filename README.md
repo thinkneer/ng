@@ -4,18 +4,21 @@
 
 A free study app for CBSE school and board exams, Classes 9–12, any stream and subject, for members the admin approves. The idea: **learn on the phone, practise on paper.** The app teaches, tests and plans; students draw, derive, solve and write answers by hand, the way exams are marked.
 
-Live now: **Class 12 Science** (Physics, Chemistry, Mathematics, Biology, English Core) for the 2027 boards, and **Class 9 Social Science** (new NCERT book, in progress). Other classes and subjects show as "Coming soon" (see `data/classes.json`).
+What is live is in `data/classes.json`; other classes and subjects show as "Coming soon". New chapters are written on request.
 
-What members get:
-- Notes per chapter in three layers: Read (the chapter explained), Must know (recall lines, titled formula boxes, traps → flashcards) and Practice.
-- **Practice on paper**: diagrams to draw, derivations, fresh numericals and short explanations, with a printable A4 worksheet per chapter.
-- Model answers written like a full-marks answer script, so students copy the layout on paper.
-- Formula and facts sheets, card decks, live quizzes.
-- **Timetable**: tell it your free time once; it plans your week with your subjects and the next chapter in each, checks which sessions you kept (tap Done after paper work, or it notices you studying).
-- Short YouTube videos inside the notes, only where moving pictures teach better than a page (played in the page, loaded only when tapped).
-- Timed 3-hour papers on the CBSE pattern: the questions on the phone, the answers on paper; teachers mark the sheet (or paste it into Claude with photos) and send back marks.
-- A distraction-free reading mode (full screen, text size, light / sepia / dark) on every chapter.
-- **Board plan**: days left to each of your papers, in order.
+Home shows **one next task** and three doors:
+- **School**: Classes 9–12, subject by subject.
+- **Library**: stories, poems, whole books and big ideas in English and Hindi, a Dictionary, and *Language Foundations*.
+- **Career**: books for what comes after school (AI, Economics, the Feynman Lectures, IELTS), read in depth.
+
+A chapter opens one step at a time, and nothing in Classes 9–12 is locked (*Show everything* shows it all at once):
+1. **Read**: the chapter explained, with diagrams to label, graphs to move, and a short video only where moving pictures teach better.
+2. **Cards**: its pictures, formulas and must-know lines, one at a time.
+3. **Paper**: up to six tasks with a pen (draw, derive, solve, write), each with a hint and a model answer to check against; prints as an A4 worksheet.
+
+Then the chapter is done and its extras open: true stories, big ideas, sheets to print. A few of its lines come back each day in **one small pile**, at most 20, which ends with *Done for today*.
+
+Also there when wanted: formula sheets, more practice by question type, a timetable that plans the week, timed 3-hour papers on the CBSE pattern (questions on the phone, answers on paper), days left to each paper, and a distraction-free reader with text size and paper colours. No feeds, points, badges or streaks.
 
 Install it on your phone (Share → Add to Home Screen on iPhone; "Install app" on Android/Chrome). It works offline once opened.
 
@@ -30,21 +33,22 @@ Install it on your phone (Share → Add to Home Screen on iPhone; "Install app" 
 - **What is stored where:**
   - Sign-in email and password: only in Supabase Auth (the sign-in service). The app never shows the email; the admin can see it in Supabase only to help with sign-in.
   - Nickname, role, class and approval status: in the Supabase database (`profiles`). Other members see nickname and role only.
-  - Live quiz answers and scores: in the database for that quiz.
-  - Study data (highlights, notes, recall schedule, practice, mistakes, tracker, papers, marks): **on the device only, for now**. Export from Progress to move devices.
+  - Study data (highlights, notes, recall schedule, practice, mistakes, chapters done, papers, marks): on the device. Export from Progress to move devices.
+  - A progress summary (papers and marks, timetable sessions, chapters read and done, lines learnt, mistakes, study minutes): in the database, seen only by the member, their teachers and the admin. Never highlights or notes.
 - We never ask for real names, phone numbers, schools, cities or photos. Use a nickname, not your real name. Don't reuse a password from anywhere else. Photos of answer sheets sent for marking are used only to mark them and are never saved.
 - The study content is public in this repo, so sign-in controls who uses the app; it is not a vault. The site asks search engines not to index it.
 
 ## Requests
-Members ask for a topic, a chapter, a kind of question, or report a mistake from More → Request something: the app prepares the text and the student sends it to the admin by message. Students never need a GitHub account.
+Members ask for a topic, a chapter or report a mistake by messaging the admin. Students never need a GitHub account.
 
 ## For contributors / maintainers
 - Content is Markdown + JSON under `content/`; the app is a fixed shell. Adding content never means editing app code. See `CLAUDE.md`.
 - `node scripts/build-index.mjs` validates every JSON file against `schemas/` and writes `data/index.json`. It runs in CI on every push.
+- `node tests/steps.mjs` (the chapter steps) and `node tests/smoke.mjs` (every screen on a phone, against `node scripts/serve.mjs 4173 --test`) run in CI.
 - Status per subject: `status/class-<N>/<subject>.md`.
 
 ## Tech
-Plain HTML/CSS/JS (ES modules), hash routing, no build step to view. Vendored, pinned libraries: marked, KaTeX (+ mhchem), DOMPurify — no CDN, works offline. PWA with a service worker. GitHub Pages for the site, Supabase (free tier) for sign-in, roles and live quizzes.
+Plain HTML/CSS/JS (ES modules), hash routing, no build step to view. Vendored, pinned libraries: marked, KaTeX (+ mhchem), DOMPurify — no CDN, works offline. PWA with a service worker. GitHub Pages for the site, Supabase (free tier) for sign-in, roles and progress summaries.
 
 ## Licence
 Site code: MIT. Content (notes and questions): CC BY-NC-SA 4.0. NCERT and CBSE materials belong to their owners and are linked, not copied.

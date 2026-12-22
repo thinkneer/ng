@@ -52,7 +52,7 @@ export async function chapter(route) {
   const i = all.findIndex((c) => c.id === ch.id);
   const prev = all[i - 1], next = all[i + 1];
   const ctx = { sub, ch, unit, key, cls, stream, base, deep };
-  const label = tab === 'steps' ? 'Steps of this chapter' : tabLabel(ctx, tab);
+  const label = tab === 'steps' ? (hindiBook(sub) ? 'इस अध्याय के क़दम' : 'Steps of this chapter') : tabLabel(ctx, tab);
 
   return {
     title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: home ? routeFor(cls.id, stream.id, sub.id) : base, backLabel: home ? sub.name : `Ch ${ch.number}`, unitColour: unit.colour, wide: true,
@@ -106,12 +106,11 @@ function pageFoot(host, ctx, tab) {
 
 async function renderTab(tab, ctx) {
   const { panel, rail, sub, ch, unit, key } = ctx;
-  const requestLink = ''; // empty chapters just say they are coming
   if (tab === 'notes' || tab === 'mustknow') {
     const exists = tab === 'notes' ? ch.items?.notes : ch.items?.mustknow;
     const src = !exists ? null : tab === 'notes' ? await data.notes(sub, ch.id) : await data.mustknow(sub, ch.id);
     if (!src) {
-      const other = tab === 'notes' && ch.items?.mustknow ? `<a class="btn btn--secondary" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'mustknow')}">Open Must know</a>` : requestLink;
+      const other = tab === 'notes' && ch.items?.mustknow ? `<a class="btn btn--secondary" href="${routeFor(ctx.cls.id, ctx.stream.id, sub.id, ch.id, 'mustknow')}">Open Must know</a>` : '';
       panel.innerHTML = String(emptyState({ icon: tab === 'notes' ? 'book' : 'bolt', title: tab === 'notes' ? 'The full explanation for this chapter is being written' : 'Must-know lines for this chapter are coming', text: tab === 'notes' ? 'Read is the chapter explained like a tutor would; it is added chapter by chapter.' : 'Short lines and boxed formulas you can turn into flashcards.', action: other }));
       return;
     }
@@ -138,14 +137,15 @@ async function renderTab(tab, ctx) {
       foldStories(node, ctx);
       const breath = breathMarkdown(src);
       if (breath.count) {
-        const open = !!store.get('breath.open', false);
+        const open = !!store.get('breath.open', false), hi = hindiBook(sub);
+        const tapLine = (shown) => (hi ? `${breath.count} भाग · ${shown ? 'छिपाने' : 'देखने'} के लिए छुएँ` : `${breath.count} sections · tap to ${shown ? 'hide' : 'show'}`);
         const det = document.createElement('details'); det.className = 'breath'; det.open = open;
-        det.innerHTML = `<summary><span class="breath__title">${icon('bolt')} 2-minute version</span><span class="t-footnote t-2">${breath.count} sections · tap to ${open ? 'hide' : 'show'}</span></summary>`;
+        det.innerHTML = `<summary><span class="breath__title">${icon('bolt')} ${hi ? 'पूरा अध्याय, दो मिनट में' : '2-minute version'}</span><span class="t-footnote t-2">${tapLine(open)}</span></summary>`;
         // Rendered the first time it is opened (most visits leave it shut, so the page doesn't pay for it).
         let built = null;
         const build = () => (built ||= renderMarkdown(breath.md, { unitColour: unit.colour, eager: true }).then((b) => { b.classList.add('breath__body'); det.appendChild(b); hlP.then((m) => m.attach(b, `${sub.id}/${ch.id}/breath`)); }));
         if (open) await build();
-        det.addEventListener('toggle', () => { if (det.open) build(); store.set('breath.open', det.open); det.querySelector('summary .t-footnote').textContent = `${breath.count} sections · tap to ${det.open ? 'hide' : 'show'}`; });
+        det.addEventListener('toggle', () => { if (det.open) build(); store.set('breath.open', det.open); det.querySelector('summary .t-footnote').textContent = tapLine(det.open); });
         panel.appendChild(det);
       }
       panel.appendChild(node);
@@ -164,7 +164,7 @@ async function renderTab(tab, ctx) {
   }
   if (tab === 'practice') {
     const q = ch.items?.questions ? await data.questions(sub, ch.id).catch(() => null) : null;
-    if (!q?.length) { panel.innerHTML = String(emptyState({ icon: 'practice', title: 'No practice questions yet', text: 'Each question comes with a hint, a model answer and a step-mark scheme so you can mark yourself.', action: requestLink })); return; }
+    if (!q?.length) { panel.innerHTML = String(emptyState({ icon: 'practice', title: 'No practice questions yet', text: 'Each question comes with a hint, a model answer and a step-mark scheme so you can mark yourself.' })); return; }
     if (ctx.deep) { problemsPanel(ctx, q); return; }
     const { typeLabel } = await import('./quiz.js');
     const counts = {}, marksOf = {}; for (const x of q) { counts[x.type] = (counts[x.type] || 0) + 1; (marksOf[x.type] ||= new Set()).add(x.marks); }
@@ -183,18 +183,17 @@ async function renderTab(tab, ctx) {
   }
 }
 
-/** "Cards" button at the top of Read and Must know (only when the chapter has a deck). */
-// Full text: the whole original work, only where it is public domain or openly licensed (chapter.json → full_text).
 /** NCERT book button: "Book" when this phone has the chapter's PDF, "Add NCERT book" otherwise (Classes 9–12). */
 async function bookButton({ cls, stream, sub, ch, unit }, slot) {
   if (!slot || !/^(9|10|11|12)$/.test(cls.id)) return;
-  const bk = await import('../books.js').then((m) => m.books.forChapter(sub.id, ch.id)).catch(() => null);
-  slot.outerHTML = chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'book'), bk ? 'book' : 'plusSquare', 'NCERT book', bk ? 'On this phone' : 'Add the chapter PDF', unit);
+  const hi = hindiBook(sub), bk = await import('../books.js').then((m) => m.books.forChapter(sub.id, ch.id)).catch(() => null);
+  slot.outerHTML = chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'book'), bk ? 'book' : 'plusSquare', hi ? 'NCERT की किताब' : 'NCERT book', bk ? (hi ? 'इस फ़ोन में है' : 'On this phone') : hi ? 'अध्याय की PDF जोड़ें' : 'Add the chapter PDF', unit);
 }
 
 /** Other ways to read the chapter: the whole original work (public domain only) and the student's own NCERT book. */
 function readTiles({ cls, stream, sub, ch, unit }) {
-  return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', 'Full text', esc(ch.full_text?.author || 'The whole work'), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
+  const hi = hindiBook(sub);
+  return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', hi ? 'पूरा पाठ' : 'Full text', esc(ch.full_text?.author || (hi ? 'पूरी रचना' : 'The whole work')), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
 }
 
 /* ---------- Videos: every video of the chapter, listed under the tiles (Niyaz, 15 Dec 2026); outside links are in Extras ---------- */
@@ -237,6 +236,7 @@ function videosTile(ctx, panel, node, src) {
   });
 }
 
+/** Cards button on the Must know page (only when the chapter has a deck). */
 function cardsButton({ cls, stream, sub, ch, unit }) {
   if (!ch.items?.cards) return '';
   return `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}" style="--unit:#${unit.colour}">${icon('cards')} Cards <span class="t-2 tnum">${ch.cards}</span></a>`;

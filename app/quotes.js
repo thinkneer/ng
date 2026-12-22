@@ -1,4 +1,4 @@
-// Short lines for the sign-in page. Our own wording, written for board-exam students.
+// Short lines for the sign-in page. Our own wording, for students of every class.
 export const QUOTES = [
   'One chapter properly beats three chapters skimmed.',
   'The paper rewards what you can recall, not what you once read.',
@@ -8,15 +8,15 @@ export const QUOTES = [
   'Units, signs, boxed answer. Examiners notice.',
   'If you can explain it to a friend, you know it.',
   'Start the hard chapter first; the easy ones will wait.',
-  'Sleep is part of revision. Your memory files the day while you rest.',
+  'Sleep is part of revision. The day settles while you rest.',
   'Read it, close it, say it back. That’s studying.',
-  'Ninety minutes of focus, ten of rest. Repeat.',
+  'Read it, see the cards, write it down. Then it is yours.',
   'Steady beats stressed. Do today’s list and stop.',
   'Diagrams earn marks words can’t.',
   'A timed paper a week makes the real one feel familiar.',
   'Your notes are a map; recall is the walk.',
   'Confidence comes from questions you’ve already solved.',
-  'The best time to revise a chapter is just before you forget it.',
+  'A few old lines a day keep a whole book in your head.',
   'Ask the silly question now, not in the exam hall.',
   'Neat steps are kind to tired examiners.',
   'You don’t need to feel ready to begin. Begin, and readiness follows.',
@@ -28,7 +28,7 @@ export const QUOTES = [
   'Check the question again before you box the answer.',
   'Study together, test yourself alone.',
   'Today’s effort is tomorrow’s easy question.',
-  'Don’t count the days left; make the days count.',
+  'When today’s work is done, close the phone. Rest is part of it.',
   'Good preparation is mostly repetition, done kindly.',
 ];
 export const randomQuote = (not) => { let q; do { q = QUOTES[Math.floor(Math.random() * QUOTES.length)]; } while (q === not && QUOTES.length > 1); return q; };

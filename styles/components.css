@@ -73,7 +73,6 @@ a.card--hero, button.card--hero { color: #fff; } /* keeps its white text: a.card
 .list__trailing svg.chev { width: 1.125rem; height: 1.125rem; color: var(--text-3); }
 .list__header { padding: var(--s-5) var(--s-4) var(--s-2); font-size: var(--fs-footnote); font-weight: 600; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: baseline; }
 .list__header .count { text-transform: none; letter-spacing: 0; font-weight: 500; }
-.list__footer { padding: var(--s-2) var(--s-4) 0; font-size: var(--fs-footnote); color: var(--text-3); }
 
 /* Unit header bar (like the PDFs) */
 .unit-bar {
@@ -139,7 +138,6 @@ a.card--hero, button.card--hero { color: #fff; } /* keeps its white text: a.card
 .stat { background: var(--surface); border-radius: var(--r-lg); box-shadow: var(--shadow-1); border: 1px solid var(--card-border); padding: var(--s-3) var(--s-4); }
 .stat__value { font-size: var(--fs-title); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .stat__label { font-size: var(--fs-footnote); color: var(--text-2); font-weight: 600; margin-top: 2px; }
-.stat--big .stat__value { font-size: 3rem; }
 
 /* Empty state */
 .empty { text-align: center; padding: var(--s-10) var(--s-4); color: var(--text-2); }
@@ -232,7 +230,7 @@ a.card--hero, button.card--hero { color: #fff; } /* keeps its white text: a.card
    only first guesses; `auto` keeps each real size once seen. Interactive blocks stay out (their pop-ups may overflow). */
 .prose--long > :not(.ngb) { content-visibility: auto; contain-intrinsic-size: auto 4.5em; }
 .prose--long > :is(h2, h3, h4) { contain-intrinsic-size: auto 2.5em; }
-.prose--long > :is(.box, figure, table, .table-wrap, ul, ol) { contain-intrinsic-size: auto 11em; }
+.prose--long > :is(.box, figure, table, ul, ol) { contain-intrinsic-size: auto 11em; }
 .rd[data-mode="pages"] .prose--long > *, .rd.is-boxes .prose--long > * { content-visibility: visible; }
 @media print { .prose--long > * { content-visibility: visible; } }
 .prose h2 { font-size: var(--fs-title3); font-weight: 700; margin-top: 1.8em; padding-top: 0.6em; border-top: 1px solid var(--separator); display: flex; align-items: center; gap: var(--s-2); scroll-margin-top: calc(var(--topbar-h) + var(--sat) + 3.5rem); }
@@ -348,8 +346,6 @@ a.card--hero, button.card--hero { color: #fff; } /* keeps its white text: a.card
 .auth__err { margin-top: var(--s-3); color: var(--danger); font-size: var(--fs-subhead); font-weight: 500; }
 .auth__foot { margin-top: var(--s-5); padding-top: var(--s-4); border-top: 1px solid var(--separator); font-size: var(--fs-subhead); color: var(--text-2); }
 .auth__small { text-align: center; font-size: var(--fs-footnote); color: var(--text-2); margin-top: var(--s-5); padding: 0 var(--s-4); }
-.auth__subjects { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s-3); }
-.auth__subjects .check { font-size: var(--fs-subhead); min-height: 2.5rem; }
 
 /* ---------- Highlights ---------- */
 :root { --hl-yellow: rgba(255, 204, 0, .42); --hl-green: rgba(52, 199, 89, .32); --hl-blue: rgba(10, 132, 255, .24); --hl-pink: rgba(255, 45, 85, .22); --hl-purple: rgba(175, 82, 222, .24);
@@ -517,9 +513,9 @@ a.unit-bar--link:hover { text-decoration: none; filter: brightness(1.06); }
 .stats--3 { grid-template-columns: repeat(3, 1fr); } .stats--3 .stat { padding: var(--s-3); } .stats--3 .stat__value { font-size: 1.6rem; }
 
 /* Mind tools (#/mind and the Today card): our own line sketches in the tool's colour */
-:where(.mind-tile__art, .mind-day__art) svg { width: 100%; height: auto; color: var(--text); display: block; }
-:where(.mind-tile__art, .mind-day__art) svg .u { stroke: var(--unit, var(--accent)); }
-:where(.mind-tile__art, .mind-day__art) svg .uf { fill: var(--unit, var(--accent)); }
+:where(.mind-tile__art) svg { width: 100%; height: auto; color: var(--text); display: block; }
+:where(.mind-tile__art) svg .u { stroke: var(--unit, var(--accent)); }
+:where(.mind-tile__art) svg .uf { fill: var(--unit, var(--accent)); }
 .mind-grid { margin-top: var(--s-5); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
 @media (min-width: 720px) { .mind-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .mind-tile { display: flex; flex-direction: column; gap: var(--s-1); padding: var(--s-3); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); color: inherit; text-decoration: none; border-top: 3px solid var(--unit, var(--accent)); }
@@ -527,16 +523,6 @@ a.unit-bar--link:hover { text-decoration: none; filter: brightness(1.06); }
 .mind-tile__title { font-weight: 700; font-size: var(--fs-subhead); line-height: 1.25; }
 .mind-tile__today { color: color-mix(in srgb, var(--unit, var(--accent)) 72%, var(--text)); background: color-mix(in srgb, var(--unit, var(--accent)) 12%, transparent); vertical-align: 1px; }
 .mind-tile__line { font-size: var(--fs-footnote); color: var(--text-2); line-height: 1.35; }
-a.card.mind-day { display: flex; gap: var(--s-3); align-items: center; padding: var(--s-3); color: inherit; text-decoration: none; background: color-mix(in srgb, var(--unit, var(--accent)) 7%, var(--surface)); border: 1px solid color-mix(in srgb, var(--unit, var(--accent)) 30%, transparent); min-height: 7.25rem; }
-.mind-day__art { flex: 0 0 7.5rem; aspect-ratio: 16 / 10; }
-.mind-day__main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.mind-day__head { display: flex; align-items: center; gap: var(--s-1); font-size: var(--fs-caption); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: color-mix(in srgb, var(--unit, var(--accent)) 72%, var(--text)); }
-.mind-day__head svg { width: 1rem; height: 1rem; }
-.mind-day__title { font-weight: 700; font-size: var(--fs-headline); line-height: 1.25; }
-.mind-day__line { font-size: var(--fs-subhead); color: var(--text-2); line-height: 1.35; }
-.mind-day__more { display: inline-flex; align-items: center; gap: 2px; margin-top: 2px; font-size: var(--fs-footnote); font-weight: 600; color: color-mix(in srgb, var(--unit, var(--accent)) 72%, var(--text)); }
-.mind-day__more svg { width: 0.9rem; height: 0.9rem; }
-@media (max-width: 380px) { .mind-day__art { flex-basis: 5.75rem; } }
 
 /* ---------- Dictionary (app/dictionary.js, app/views/dictionary.js) ---------- */
 .prose a.dw { color: inherit; text-decoration: underline dotted color-mix(in srgb, var(--unit, var(--accent)) 70%, transparent); text-decoration-thickness: 2px; text-underline-offset: 0.2em; cursor: help; border-radius: 3px; }
@@ -792,6 +778,11 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .step--now .step__t { font-size: var(--fs-title3); }
 .step__s { display: block; font-size: var(--fs-footnote); color: var(--text-2); }
 .step .chev { color: var(--text-3); }
+.how ol { list-style: none; margin: var(--s-4) 0; padding: 0; display: grid; gap: var(--s-4); }
+.how li { display: flex; gap: var(--s-3); align-items: center; }
+.how li b, .how li b + span { display: block; }
+.how li b + span { font-size: var(--fs-footnote); color: var(--text-2); }
+.how p + p { margin-top: var(--s-2); }
 .ngp__finish { margin: 0 0 var(--s-5); padding: var(--s-4) 0; border-top: 1px solid var(--separator); border-bottom: 1px solid var(--separator); }
 .ngp__finish .t-headline { display: flex; align-items: center; gap: var(--s-2); }
 .ngp__finish .t-headline svg { width: 1.25rem; height: 1.25rem; color: var(--success); }

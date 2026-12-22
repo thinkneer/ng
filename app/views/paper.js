@@ -14,6 +14,7 @@ import { schemeOf, typeLabel, typeMarks } from './quiz.js';
 
 const WORDS = {
   en: {
+    name: 'On paper', ch: 'Ch',
     title: (n) => `${n} task${n === 1 ? '' : 's'} for paper`,
     intro: 'Take a pen. Do each task on paper first, then use the screen only to check it.',
     count: (d, n) => (d === n ? 'All done on paper' : `${d} of ${n} done`), tick: 'Done on paper', print: 'Print these tasks (A4)', printAll: 'Print the full worksheet (A4)',
@@ -22,6 +23,7 @@ const WORDS = {
     done: 'This chapter is done.', next: (c) => `Next: Ch ${c.number} · ${c.title}`, end: 'It is the last one written so far.', extras: 'Extras for this chapter',
   },
   hi: {
+    name: 'काग़ज़ पर', ch: 'अध्याय',
     title: (n) => `काग़ज़ के लिए ${n} काम`,
     intro: 'क़लम उठाइए। हर काम पहले काग़ज़ पर कीजिए, फिर स्क्रीन से केवल मिलाइए।',
     count: (d, n) => (d === n ? 'सब काग़ज़ पर हो गए' : `${n} में से ${d} हुए`), tick: 'काग़ज़ पर हो गया', print: 'ये काम छापें (A4)', printAll: 'पूरी वर्कशीट छापें (A4)',
@@ -63,11 +65,11 @@ export async function paperChapter({ cls, stream, sub, unit, ch }) {
   const hasMore = tasks.length > core.length || qs.length > 0;
 
   return {
-    title: `On paper · Ch ${ch.number}`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
+    title: `${T.name} · ${T.ch} ${ch.number}`, tab: 'subjects', back: base, backLabel: `Ch ${ch.number}`, unitColour: unit.colour,
     actions: core.length ? `<button class="icon-btn" type="button" data-print aria-label="${T.print}" title="${T.print}">${icon('print')}</button>` : '',
     html: html`<div class="ngp" style="--unit:#${unit.colour}">
       <p class="t-footnote t-2" style="margin:var(--s-4) 0 0">${ch.number}. ${ch.title}</p>
-      <h1 class="t-title" style="margin:var(--s-1) 0 var(--s-1)">${core.length ? T.title(core.length) : 'On paper'}</h1>
+      <h1 class="t-title" style="margin:var(--s-1) 0 var(--s-1)">${core.length ? T.title(core.length) : T.name}</h1>
       ${core.length ? raw(`<p class="t-2 t-subhead">${T.intro}</p>
         <p class="t-footnote t-2 tnum mb-4" data-count role="status"></p>
         <div id="ngp-items">

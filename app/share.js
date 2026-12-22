@@ -7,7 +7,7 @@ import { openSheet, toast, haptic, icon, esc } from './ui.js';
 /** The site's own address (https://thinkneer.github.io/ng/ on the live site), without any route. */
 export function siteUrl() { return location.origin + location.pathname.replace(/[^/]*$/, ''); }
 
-const INVITE = 'ng is a free study app for CBSE Classes 9–12: clear notes, recall cards and practice on paper. No ads. Join free with a nickname:';
+const INVITE = 'ng is a free study app for CBSE Classes 9–12: clear notes, cards and practice on paper. No ads. Join free with a nickname:';
 
 /**
  * Open the share sheet.

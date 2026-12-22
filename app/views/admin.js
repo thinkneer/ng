@@ -43,7 +43,7 @@ async function adminDb() {
     title: 'Admin', tab: 'more', back: '#/more',
     html: html`<h1 class="t-title" style="margin:var(--s-4) 0">Admin</h1>
       ${error ? raw(`<div class="notice notice--warn mb-4">${icon('alert')}<div>${esc(errText(error))}</div></div>`) : ''}
-      <div class="card mb-4"><div class="t-headline">${pending ? `${pending} awaiting approval` : 'No one waiting'}</div><p class="t-2 t-subhead mt-1">Members join themselves with a nickname, email and password, or you create them here with a username and temporary password (no email). You approve each joiner as a student or a teacher, and set the class and subjects they can open (<em>Class &amp; subjects</em>). Teachers can run live quizzes and, later, exams. Changes apply the next time they open the app.</p>
+      <div class="card mb-4"><div class="t-headline">${pending ? `${pending} awaiting approval` : 'No one waiting'}</div><p class="t-2 t-subhead mt-1">Members join themselves with a nickname, email and password, or you create them here with a username and temporary password (no email). You approve each joiner as a student or a teacher, and set the class and subjects they can open (<em>Class &amp; subjects</em>). Teachers can make groups and see their students’ progress. Changes apply the next time they open the app.</p>
         <button class="btn btn--block mt-4" type="button" id="new-member">${raw(icon('plusSquare'))} New member</button>
         <a class="btn btn--block btn--secondary mt-2" href="#/students">${raw(icon('user'))} Teachers &amp; students</a></div>
       <div class="list__header" style="padding-left:0">Members <span class="count">${people.filter((p) => p.status === 'approved').length} approved · ${people.filter((p) => p.role === 'teacher').length} teachers</span></div>
@@ -104,7 +104,7 @@ export function newMember(c, idx, people = []) {
     <fieldset class="mt-4" style="border:0;padding:0;margin-inline:0">
       <legend class="t-subhead" style="font-weight:600">Role</legend>
       <label class="check"><input type="radio" name="nm-role" value="student" checked><span class="grow">Student</span></label>
-      <label class="check"><input type="radio" name="nm-role" value="teacher"><span class="grow">Teacher (can run live quizzes)</span></label>
+      <label class="check"><input type="radio" name="nm-role" value="teacher"><span class="grow">Teacher (can make groups and see progress)</span></label>
     </fieldset>
     <label for="nm-class" class="mt-2">Class</label>
     <select id="nm-class">

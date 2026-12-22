@@ -246,10 +246,10 @@ async function bookReader({ meta, where, cls, stream, sub, unit, ch, view = 'boo
     topLabel: view === 'mixed' && notesSrc ? 'Mixed · ' : 'Book · ',
     head: `<div class="rd__unit">NCERT book${linked ? ` · ${esc(sub.name)}` : ''} · on this phone</div><h1 class="rd__h1">${esc(linked ? ch.title : meta.title)}</h1><p class="rd__by">${esc(recipe ? `${ch.book.verse || ch.book.stanzas ? 'The poem' : 'The text'} from pages ${recipe.pages[0]}–${recipe.pages[1]} of your PDF` : [meta.label, `${meta.pages} pages`].filter(Boolean).join(' · '))}</p><p class="bk-head"><button class="bk-see" type="button" data-page="1">${icon('eye')} See the pages as printed</button></p>`,
     foot: linked ? `<footer class="bk-end hl-skip"><div class="bk-end__k">Done reading? Now on paper</div><p>Close the book, write what you remember on a blank page, then check it.</p><div class="bk-end__row">
-        <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Must know · recall</a>
+        <a class="btn btn--unit btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'recall')}">${icon('bolt')} Quick lines</a>
         ${ch.items?.cards ? `<a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'cards')}">${icon('cards')} Cards</a>` : ''}
         <a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'practice')}">${icon('practice')} Practice</a>
-        <a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'paper')}">${icon('paper')} Practice on paper</a>
+        <a class="btn btn--plain btn--sm" href="${routeFor(cls.id, stream.id, sub.id, ch.id, 'paper')}">${icon('paper')} Paper</a>
         ${notesSrc ? `<a class="btn btn--plain btn--sm" href="${notesHref(null)}">${icon('book')} Our notes</a>` : ''}</div></footer>`
       : `<footer class="bk-end hl-skip"><p class="t-2">Link this PDF to one of our chapters (My books → ⋯) to see In one breath, Must know and practice beside it.</p></footer>`,
     switch: notesSrc ? {

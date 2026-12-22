@@ -1,4 +1,4 @@
-// Progress: one simple row per subject — chapters read and recall cards learnt. Detail lives at the foot of each chapter's Must know.
+// Progress: one simple row per subject — chapters done (app/steps.js) and lines and cards learnt. The older ticks live at the foot of each chapter's Must know.
 import { html, raw, icon, largeTitle, esc, emptyState, toast } from '../ui.js';
 import { data, routeFor } from '../data.js';
 import { store } from '../store.js';
@@ -24,14 +24,14 @@ export async function progress() {
   return {
     title: 'Progress', largeTitle: true, tab: 'progress', back: '#/more',
     actions: `<button class="icon-btn" type="button" data-export aria-label="Export progress" title="Export progress JSON">${icon('download')}</button><button class="icon-btn" type="button" data-import aria-label="Import progress" title="Import progress JSON">${icon('upload')}</button>`,
-    html: html`${largeTitle('Progress', { eyebrow: `${totals.done} of ${totals.chapters} chapters done · ${totals.learnt} recall cards learnt` })}
+    html: html`${largeTitle('Progress', { eyebrow: `${totals.done} of ${totals.chapters} chapters done${totals.learnt ? ` · ${totals.learnt} lines and cards learnt` : ''}` })}
       <div class="list">
         ${rows.map(({ sub, chapters, read, done, learnt, seen, paper }) => raw(`<a class="list__item has-leading pressable" href="${routeFor(s.class, s.stream, sub.id)}" style="--unit:#${sub.colour}">
             <span class="list__leading">${esc((sub.short || sub.name).slice(0, 2))}</span>
-            <span class="list__body"><span class="list__title">${esc(sub.name)}</span><span class="list__sub">${done}/${chapters} chapters done${read > done ? ` · ${read} read` : ''} · ${learnt} recall card${learnt === 1 ? '' : 's'} learnt${seen > learnt ? ` of ${seen} seen` : ''}${paper ? ` · ${paper} on paper` : ''}</span></span>
+            <span class="list__body"><span class="list__title">${esc(sub.name)}</span><span class="list__sub">${done}/${chapters} chapters done${read > done ? ` · ${read} read` : ''}${seen ? ` · ${learnt} of ${seen} lines and cards learnt` : ''}${paper ? ` · ${paper} on paper` : ''}</span></span>
             <span class="list__trailing">${icon('chevronRight', { class: 'chev' })}</span></a>`))}
       </div>
-      <p class="t-footnote t-2 mt-4">A chapter is done when you have read it, gone through its cards and finished its tasks on paper. A card is learnt once you have got it right in Recall. "On paper" counts drawings, derivations, numericals and written answers ticked Done on a chapter's Paper page. Saved on this device; export from the top right to move it.</p>`,
+      <p class="t-footnote t-2 mt-4">A chapter is done when you have read it, gone through its cards and finished its tasks on paper. A line or card is learnt once you have got it right in Today’s pile, Quick lines or Recall. "On paper" counts drawings, derivations, numericals and written answers ticked Done on a chapter's Paper page. Saved on this device; export from the top right to move it.</p>`,
     mount() {
       document.querySelector('[data-export]')?.addEventListener('click', () => {
         const blob = new Blob([JSON.stringify({ ...store.progress(), nickname: store.nickname, version: 1, synced_on: new Date().toISOString() }, null, 2)], { type: 'application/json' });

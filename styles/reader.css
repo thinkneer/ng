@@ -463,26 +463,10 @@
   .ch-open__art svg { max-height: 80vh; }
   /* a full text prints as a whole book, not as the one screen the reader shows */
   .app.is-reading, .app.is-reading .main, .rd, .rd__stage, .rd__book { position: static !important; height: auto !important; overflow: visible !important; transform: none !important; columns: auto !important; }
-  .ls-bar, .ft-listen, .req-end, .ch-next { display: none !important; }
+  .ls-bar, .ft-listen, .req-end { display: none !important; }
   .ch-part[hidden], .rd__book > [hidden] { display: block !important; }
 }
 /* the end of a part: the next one waits on a card; one tap opens it at its top */
-.ch-next { display: flex; flex-direction: column; align-items: center; gap: var(--s-3); margin: 4em 0 2em; break-inside: avoid; }
-.ch-next__go { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 var(--s-3); width: 100%; max-width: 24rem; padding: var(--s-4) var(--s-5); border: 1px solid var(--sep); border-radius: 14px; background: var(--fill); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
-.ch-next__go:hover { border-color: var(--orn); }
-.ch-next__go svg { grid-row: 1 / 3; grid-column: 2; width: 1.2em; height: 1.2em; color: var(--orn); }
-.ch-next__k { font-family: var(--font-sans); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orn); }
-.ch-next__t { font-size: 1.08em; font-weight: 600; line-height: 1.3; }
-.ch-next__back { display: inline-flex; align-items: center; gap: 0.3em; border: 0; background: none; color: var(--ink-2); font-family: var(--font-sans); font-size: 0.8rem; padding: var(--s-2); cursor: pointer; }
-.ch-next__back svg { width: 1em; height: 1em; }
-.rd[data-mode="pages"] .ch-next { margin: 1.5em 0 0.5em; }
-.ch-prev { display: inline-flex; align-items: center; gap: 0.3em; border: 0; background: none; color: var(--ink-3); font-family: var(--font-sans); font-size: 0.78rem; padding: var(--s-2) 0; cursor: pointer; }
-.ch-prev svg { width: 1em; height: 1em; }
-.ch-open > .ch-prev { position: absolute; top: 0; left: 0; z-index: 1; }
-@media print { .ch-prev { display: none !important; } }
-.rd[data-mode="pages"] .ch-next.is-tight { margin: 0.6em 0 0; gap: var(--s-1); }
-.ch-next.is-tight .ch-next__go { padding: var(--s-2) var(--s-4); }
-.ch-next.is-tight .ch-next__back { padding: 0 var(--s-2); }
 .ch-part > .ch-open { margin-top: 0.5em; }
 .ch-part > .ch-open::before { display: none; }
 @media print { .ch-part > .ch-open::before { display: none; } }
@@ -505,7 +489,7 @@
 .rd[data-spacing="compact"] { --rd-lh: 1.5; }
 .rd[data-spacing="airy"] { --rd-lh: 1.85; }
 .rd[data-align="justify"] .prose p { text-align: justify; text-align-last: start; hyphens: auto; -webkit-hyphens: auto; }
-.rd[data-align="justify"] .prose :is(.verse, .ch-open, .ch-next, figure, .box, .ft-breath, blockquote, td, th) p,
+.rd[data-align="justify"] .prose :is(.verse, .ch-open, figure, .box, .ft-breath, blockquote, td, th) p,
 .rd[data-align="justify"] .prose p:is(.ch-open__line, .ch-open__title) { text-align: inherit; }
 .rd .prose { text-rendering: optimizeLegibility; font-kerning: normal; font-variant-ligatures: common-ligatures; }
 .rd.is-immersed.is-full #rd-right { opacity: 0.5; pointer-events: none; position: absolute; right: 0; left: 0; bottom: calc(var(--sab) + 0.35rem); text-align: center; font-weight: 500; font-size: 0.68rem; letter-spacing: 0.04em; color: var(--ink-3); }
