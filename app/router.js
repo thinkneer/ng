@@ -1,6 +1,7 @@
 // Hash router. Routes:
 //   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)
-//   #/<class>                        class 9–10, hvac, feynman, ielts, languages, ai and economics → subject list; 11–12 → stream picker
+//   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
+//   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
 //   #/<class>[/<stream>]/<subject>   chapter list
@@ -18,6 +19,9 @@ export function parseHash(hash = location.hash) {
     const classId = top;
     let i = 1;
     let streamId = 'general';
+    // AI is one road of milestones (app/road.js); its two earlier books keep their own routes below.
+    if (classId === 'ai' && !seg[1]) return { name: 'road', classId, seg };
+    if (classId === 'ai' && /^mile-\d+$/.test(seg[1])) return { name: 'mile', classId, mile: seg[1], step: seg[2] || null, seg };
     // #/12/english — one page per language (English, Hindi…) with every book of every course on it, by book name.
     if (!streamless(classId) && seg.length === 2 && LANG_FAMILY.test(seg[1])) return { name: 'language', classId, lang: seg[1], seg };
     if (!streamless(classId)) { streamId = seg[1] || null; i = 2; }

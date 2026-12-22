@@ -15,6 +15,7 @@ Rule: CLAUDE.md §6a.
 
 ## Request kinds
 - `chapter`: write that chapter (class, subject, chapter id). Done when it is written; the admin's phone also marks a chapter request done once the chapter is in the index.
+- `chapter` with class `ai`, subject `road`, chapter `mile-<n>`: build that one milestone of the AI road, and no other (`status/class-ai/road.md`). An `upgrade` with subject `road` changes `content/class-ai/road/<chapter>/`.
 - `upgrade`: change a written chapter (chapter id set) or a whole book (chapter empty; `ref` = `library/<id>` for a Library book) exactly as the note says.
 - `book`: `ref` empty = set up that subject (it exists in classes.json as coming soon) with roadmap/plan and chapter 1. `ref` = `<book key>#<suggestion id>` = a suggested book: add it the way its kind belongs (a Library work with intro + Kindle link per §4g, a piece in full per collector's pieces if free and short, or a new book after Class 12 with its own status file); if unsure where it belongs, build the smallest sensible start and say so in the done line.
 - `suggest`: add 3–6 real titles (checked: author, year) for `ref` (the book key) to `data/suggestions.json`.

@@ -42,6 +42,8 @@ async function nextTask(s, mine, last) {
   if (over) return { done: true, title: 'Done for today', sub: 'You kept today’s sessions and nothing is due. Close the phone.', href: '#/timetable' };
 
   // 4. the chapter being read: finish it, put it on paper, then the next one
+  const roadTask = s.class === 'ai' ? await import('../road.js').then(async (R) => R.roadTask(await R.loadRoad())).catch(() => null) : null;
+  if (roadTask && !(last && (last.f || 0) < 0.95)) return roadTask; // AI is walked milestone by milestone, not chapter by chapter
   if (last) {
     const { cls, subject: sub } = await data.resolve(last.cls, last.stream, last.sub).catch(() => ({}));
     const ch = cls && sub ? data.chapterOf(sub, last.ch).chapter : null;

@@ -1,7 +1,7 @@
 // Views load on demand: a chapter page fetches chapter.js and what it uses, not all twenty screens.
 import { emptyState } from '../ui.js';
 
-const ROUTE_MODULE = { streams: 'classes', 'subjects-of': 'classes', language: 'classes', locked: 'classes', subjects: 'classes', about: 'more', glossary: 'dictionary', request: 'signin', access: 'signin', login: 'signin', awaiting: 'signin', reset: 'signin' };
+const ROUTE_MODULE = { streams: 'classes', 'subjects-of': 'classes', language: 'classes', locked: 'classes', subjects: 'classes', about: 'more', glossary: 'dictionary', mile: 'road', request: 'signin', access: 'signin', login: 'signin', awaiting: 'signin', reset: 'signin' };
 /** Start fetching a route's code now (while the session is checked), without running it. */
 export function prefetchView(name) { const load = L[ROUTE_MODULE[name] || name]; if (load) load().catch(() => {}); }
 
@@ -10,6 +10,7 @@ const L = {
   home: () => import('./home.js'),
   school: () => import('./school.js'),
   career: () => import('./career.js'),
+  road: () => { import('../markdown.js').then((m) => m.preloadMarkdown()).catch(() => {}); return import('./road.js'); },
   classes: () => import('./classes.js'),
   subject: () => import('./subject.js'),
   // a chapter route also warms up the notes renderer (marked, DOMPurify, KaTeX) and the chapter list
@@ -35,6 +36,8 @@ export const views = {
   home: lazy(L.home, 'home'),
   school: lazy(L.school, 'school'),
   career: lazy(L.career, 'career'),
+  road: lazy(L.road, 'road'),
+  mile: lazy(L.road, 'mile'),
   classes: lazy(L.classes, 'classes'),
   streams: lazy(L.classes, 'streams'),
   'subjects-of': lazy(L.classes, 'subjectsOf'),

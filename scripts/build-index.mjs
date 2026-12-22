@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
 import { refId, resolveRef, svgProblems, extractBlocks, validate as validateBlock } from '../app/blocks/parse.js';
 import addFormats from 'ajv-formats';
+import { STEPS as ROAD_STEPS, mileParts } from '../app/road.js';
 import { rights as libraryRights, QUOTE_LIMITS, quoteWords } from '../app/library-rights.js';
 
 // hoisted: used during the top-level scan below
@@ -661,7 +662,7 @@ function checkBlocks(path, seen) {
   for (const b of blocks) {
     const where = `line ${b.line} ng-${b.type}${b.spec.id ? ` "${b.spec.id}"` : ''}`;
     for (const e of validateBlock(b, { src })) err(path, `${where}: ${e}`);
-    if (b.type === 'video' && !/notes\.md$/.test(path)) err(path, `${where}: videos go in notes.md (Read), where the idea is taught`);
+    if (b.type === 'video' && !/(notes|mile)\.md$/.test(path)) err(path, `${where}: videos go in notes.md (Read), where the idea is taught`);
     if (b.type === 'say') for (const w of [].concat(b.spec.word || [])) { const f = (w.split('|')[3] || '').trim(); if (f && !existsSync(join(ROOT, f))) err(path, `${where}: audio file ${f} not found`); }
     if (b.spec.id) { if (seen.has(b.spec.id)) err(path, `${where}: id also used at ${seen.get(b.spec.id)}`); else seen.set(b.spec.id, `${rel(path)} line ${b.line}`); }
   }
@@ -753,6 +754,29 @@ const wordIndex = (bk) => [...bk.entries.values()].sort((a, b) => a.word.localeC
   ...(bk.seen.get(e.id) ? { seen: bk.seen.get(e.id) } : {}),
 }));
 const dictIndex = wordIndex(books.get('dictionary'));
+
+// ---------- the AI road: content/class-ai/road/road.json + <mile>/mile.md (app/road.js; CLAUDE.md §1h) ----------
+{
+  const dir = join(ROOT, 'content', 'class-ai', 'road'), path = join(dir, 'road.json');
+  const r = readJSON(path);
+  if (validate('road', path, r)) {
+    r.miles.forEach((m, i) => {
+      if (m.number !== i + 1 || m.id !== `mile-${i + 1}`) err(path, `milestone ${i + 1} must have number ${i + 1} and id "mile-${i + 1}"`);
+      if (!existsSync(join(dir, 'art', `${m.scene}.svg`))) err(path, `${m.id}: no drawing art/${m.scene}.svg`);
+      const md = join(dir, m.id, 'mile.md');
+      if (!existsSync(md)) { err(path, `${m.id}: ${m.id}/mile.md is missing`); return; }
+      const src = readFileSync(md, 'utf8'), heads = [...src.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^## (.+)$/gm)].map((x) => x[1].trim());
+      if (heads.join() !== ROAD_STEPS.map((s) => s.head).join()) err(md, `the ## headings must be ${ROAD_STEPS.map((s) => s.head).join(', ')}, in that order (use ### inside a step)`);
+      checkBlocks(md, new Map());
+      for (const x of src.matchAll(/<svg[\s\S]*?<\/svg>/g)) for (const pr of svgProblems(x[0])) err(md, pr);
+      if (/\[\[[^\]\n]+\]\]/.test(proseOf(src))) err(md, 'dictionary links [[…]] go in notes.md only');
+      const parts = mileParts(src);
+      if (!/^```ng-video/m.test(parts.watch || '')) warn(md, 'Watch has no ng-video');
+      if ((parts.gate?.match(/^- \[ \] /gm) || []).length < 3) err(md, 'Gate needs at least 3 lines starting "- [ ] "');
+    });
+    for (const e of readdirSync(dir)) if (/^mile-/.test(e) && !r.miles.some((m) => m.id === e)) err(join(dir, e), 'milestone folder is not listed in road.json');
+  }
+}
 
 // ---------- admin-only classes: data/classes.json "visibility": "admin" must match ADMIN_ONLY_CLASSES in app/access.js ----------
 {

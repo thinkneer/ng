@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
   '/mind', '/mind/pareto', '/dictionary', '/library', '/library/shelf/en-beyond', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests',
-  '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/economics', '/no-such-page'];
+  '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],
   '12|science': ['/12/science/physics', '/12/science/physics/ch-09', '/12/science/physics/ch-09/read', '/12/science/physics/ch-09/mustknow',
@@ -48,6 +48,24 @@ async function homeAndDoors(page) {
   say(/IELTS/.test(asStudent) && !/HVAC|cooling/i.test(asStudent), 'a student sees HVAC on Career or in the class picker');
 }
 
+/** The AI road as a student: only milestone 1 shows; walking its five steps passes it; nothing names a milestone 2. */
+async function aiRoad(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`road: ${msg}`); };
+  const text = async (hash, sel) => { await page.goto(BASE + '#' + hash); await page.waitForSelector(sel); await page.waitForTimeout(400); return page.locator('#view').innerText(); };
+  const start = await text('/ai', '.road__stone');
+  say(await page.locator('.road__stone').count() === 1 && /You are here/i.test(start), 'a new reader does not see exactly one stone');
+  say(!/Pursuit|3\/53|Milestone 2|next milestone/i.test(start), `the road shows more than milestone 1: ${start}`);
+  say(!/Milestone 2/.test(await text('/ai/mile-2', '.empty')), '#/ai/mile-2 names a milestone not on the road');
+  say(await text('/ai/mile-1/gate', '.steps') && await page.locator('.step').count() === 1, 'the gate opens before the other steps');
+  await text('/ai/mile-1/watch', '[data-done]:not([disabled])');
+  for (const next of ['Read', 'On paper', 'Build', 'Gate']) { await page.click('[data-done]:not([disabled])'); await page.waitForFunction((t) => document.querySelector('#view h1')?.textContent === t && document.querySelector('[data-step] .prose'), next); }
+  say(await page.locator('[data-done]').isDisabled(), 'the gate can be passed without ticking its lines');
+  for (const b of await page.locator('.road-gate__line input').all()) await b.check();
+  await page.click('[data-done]:not([disabled])'); await page.waitForSelector('.road__tag--done');
+  const end = await page.locator('#view').innerText();
+  say(/What you can do now/.test(end) && /all the road there is for now/.test(end) && !/Milestone 2/.test(end), `after passing: ${end}`);
+}
+
 const browser = await chromium.launch();
 const problems = [];
 let count = 0;
@@ -56,7 +74,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const page = await ctx.newPage();
   let at = '';
-  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource.*(favicon|supabase)/i.test(m.text())) problems.push(`${who} ${at}: console: ${m.text()}`); });
+  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource.*(favicon|supabase)/i.test(m.text()) && !/^https:\/\/i\.ytimg\.com\//.test(m.location().url)) problems.push(`${who} ${at}: console: ${m.text()}`); });
   page.on('pageerror', (e) => problems.push(`${who} ${at}: page error: ${e.message}`));
   await page.goto(BASE + '?autologin#/home');
   await page.waitForFunction(() => !location.hash.includes('signin'), null, { timeout: 15000 }).catch(() => {});
@@ -70,7 +88,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') await homeAndDoors(page);
+  if (who === '12|science') { await homeAndDoors(page); await aiRoad(page); }
   await ctx.close();
 }
 await browser.close();

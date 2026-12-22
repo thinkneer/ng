@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "The AI road (admin decision, 22 Dec 2026)",
+  "description": "content/class-ai/road/road.json: only the milestones that are built, in order. Never list or name one that is still to come.",
+  "type": "object",
+  "required": ["title", "line", "miles"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string" },
+    "line": { "type": "string", "maxLength": 200 },
+    "miles": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "number", "title", "line", "can", "scene"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^mile-[1-9][0-9]*$" },
+          "number": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "maxLength": 40 },
+          "line": { "type": "string", "maxLength": 160, "description": "What happens in this milestone" },
+          "can": { "type": "string", "maxLength": 160, "description": "What the reader can say after passing it, starting with I" },
+          "scene": { "type": "string", "pattern": "^[a-z]+$", "description": "The drawn stretch it stands on: art/<scene>.svg" }
+        }
+      }
+    }
+  }
+}
