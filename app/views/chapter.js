@@ -3,6 +3,7 @@ import { data, routeFor, unitTag, className, depthFirst, LEVELS, hindiBook } fro
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
 import { locked, lockedPage, memberEnd } from '../locks.js';
+import { chapterSteps } from '../steps.js';
 
 // Three tabs only: Read (full notes), Must know (recall lines), Practice (questions). Highlights + My notes live in a sheet.
 const TABS = [{ id: 'notes', label: 'Read' }, { id: 'mustknow', label: 'Must know' }, { id: 'practice', label: 'Practice' }];
@@ -186,7 +187,7 @@ function chapterTiles(ctx) {
   const t = [
     chTile(r('read'), 'book', hi ? 'पढ़ें' : 'Read', ch.read_minutes ? (hi ? `लगभग ${ch.read_minutes} मिनट` : `About ${ch.read_minutes} min, full screen`) : (hi ? 'पूरे पन्ने पर' : 'Full screen'), unit),
     ch.items?.cards ? chTile(r('cards'), 'cards', hi ? 'कार्ड' : 'Cards', hi ? `${ch.cards} कार्ड` : `${ch.cards} to swipe`, unit) : '',
-    ['figure', 'draw', 'derive', 'numerical', 'explain'].some((k) => ch.blocks?.[k]) ? chTile(r('paper'), 'paper', hi ? 'काग़ज़ पर' : 'On paper', hi ? 'बनाइए, लिखिए, हल कीजिए' : 'Draw, derive, solve', unit) : '',
+    chapterSteps(sub, ch).includes('paper') ? chTile(r('paper'), 'paper', hi ? 'काग़ज़ पर' : 'On paper', hi ? 'बनाइए, लिखिए, हल कीजिए' : 'A few tasks with a pen', unit) : '',
     ch.items?.fulltext ? chTile(r('text'), 'note', 'Full text', esc(ft.author || 'The whole work'), unit) : '',
     ch.items?.sheets ? chTile(r('sheets'), 'paper', 'Sheets', 'Derivations to print', unit) : '',
     /^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : '',
