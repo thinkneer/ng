@@ -2829,6 +2829,33 @@
    ]
   },
   {
+   "id": "conditional-probability",
+   "word": "conditional probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-DISH-uh-nul prob-uh-BIL-ih-tee",
+   "short": "the chance of one event once another is known to have happened",
+   "senses": [
+    {
+     "meaning": "The probability of E when F is known to have occurred, written P(E | F) and equal to P(E ∩ F) ÷ P(F). Knowing F shrinks the sample space to F.",
+     "example": "Given that a die shows an even number, the conditional probability of a 2 is 1/3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "goes_with": [
+    "conditional probability of E given F"
+   ],
+   "origin": "Latin condicio, 'terms agreed on': a chance that holds on certain terms.",
+   "related": [
+    "probability",
+    "bayes-theorem",
+    "multiplication-theorem"
+   ]
+  },
+  {
    "id": "conduction-band",
    "word": "conduction band",
    "kind": "term",
@@ -5595,7 +5622,8 @@
      "example": "If E is 'a 6', its complementary event is {1, 2, 3, 4, 5}.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

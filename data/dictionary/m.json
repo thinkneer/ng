@@ -1901,6 +1901,28 @@
    ]
   },
   {
+   "id": "multiplication-theorem",
+   "word": "multiplication theorem",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mul-tih-plih-KAY-shun THEER-um",
+   "short": "rule for \"both happen\": P(E ∩ F) = P(E) × P(F | E)",
+   "senses": [
+    {
+     "meaning": "The rule that the probability of two events both happening is the probability of the first times the conditional probability of the second given the first.",
+     "example": "By the multiplication theorem, two aces in a row without replacement have probability 4/52 × 3/51.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "conditional-probability",
+    "independent-events"
+   ]
+  },
+  {
    "id": "musk-rose",
    "word": "musk-rose",
    "kind": "word",
@@ -1967,6 +1989,32 @@
    "related": [
     "self-inductance",
     "transformer"
+   ]
+  },
+  {
+   "id": "mutually-exclusive",
+   "word": "mutually exclusive",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "MYOO-choo-uh-lee ik-SKLOO-siv",
+   "short": "unable to happen together",
+   "senses": [
+    {
+     "meaning": "Describes events with no outcome in common, so that if one happens the other cannot; then P(A ∩ B) = 0.",
+     "example": "On one throw of a die, a 2 and a 5 are mutually exclusive.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "goes_with": [
+    "mutually exclusive events"
+   ],
+   "origin": "Latin mutuus, 'given and returned', and excludere, 'to shut out': each shuts the other out.",
+   "related": [
+    "independent-events",
+    "partition-of-a-sample-space"
    ]
   },
   {

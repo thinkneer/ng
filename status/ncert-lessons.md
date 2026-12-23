@@ -173,6 +173,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Maths ch-13 (latest rules):** conditional probability clicks as a picture of what is thrown away: 36 dots, ring the 5 with sum 6, fill the 2 that count. Give the "before" number too (11/36 → 2/5).
+- One unit square (strip width = chance of the cause, shaded height = chance on that route) teaches total probability and Bayes together: the answer is one block as a share of the shading.
+- A quick check that swaps E and F in two neighbouring rows shows that P(E | F) and P(F | E) differ better than a warning does.
+- Rare causes surprise students: a living graph of P(ill | positive) against how common the illness is, next to the 16 % and 68 % worked in the text.
+- A `[[ … ]]` inside an `ng-fill` cell must be the **whole** cell; part of a cell prints the brackets raw and neither build-index nor content-check notices, so look at the picture.
+- Tick queue lines by position: "- [ ] maths ch-13" also stands in the Class 12 lane, so a script must replace the Priority 2 one only.
 - **23 Dec 2026, Class 12 Maths ch-11 + ch-12 (latest rules):** give 3D ideas a room or a box: skew lines are one line on the floor and one on the ceiling, and the shortest distance is the height of the room; direction cosines are box edges divided by the diagonal.
 - Fresh-number shortest-distance sums stay clean when the two directions are fixed so that the cross product has a whole-number size (î+ĵ and ĵ+2k̂ give 2î−2ĵ+k̂, size 3) and only the point varies.
 - The corner-point theorem needs its reason: a living graph with Z = k as a slider shows the line leaving the region at a corner, which no table shows.
