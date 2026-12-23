@@ -149,9 +149,12 @@
 /* Contents of a collection on its book page (22 Dec 2026) */
 .lb-toc { margin-top: var(--s-5); max-width: var(--measure, 40rem); }
 .lb-toc .lb-intro__k { text-align: left; margin-bottom: var(--s-1); }
-.lb-toc ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid color-mix(in srgb, var(--c, var(--accent)) 45%, transparent); }
+.lb-toc :is(ol, ul) { list-style: none; margin: 0; padding: 0; border-top: 1px solid color-mix(in srgb, var(--c, var(--accent)) 45%, transparent); }
 .lb-toc li { margin: 0; border-bottom: 1px solid var(--separator); }
 .lb-toc a { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: var(--s-3); padding: var(--s-3) 0; color: inherit; text-decoration: none; }
+.topic { margin-top: var(--s-6); }
+.topic__t { font-size: 1.2rem; margin: 0 0 var(--s-1); }
+.topic ul { margin-top: var(--s-2); }
 .lb-toc__t { font: 600 1.08rem/1.35 var(--serif, Georgia, serif); }
 .lb-toc__by { grid-column: 1; }
 .lb-toc .chev { width: 1.125rem; height: 1.125rem; grid-column: 2; grid-row: 1 / span 2; color: var(--text-3); }

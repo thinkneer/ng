@@ -8,6 +8,7 @@ import { pile } from '../pile.js';
 import { locked } from '../locks.js';
 import { glance, state } from '../steps.js';
 import * as T from '../timetable.js';
+import { todaysRead } from '../daily.js';
 
 function greeting() {
   const h = new Date().getHours();
@@ -91,6 +92,16 @@ async function nextTask(s, mine, cur) {
   return { kicker: 'Next', title: 'Read something good', sub: 'A story, a poem or a big idea from the Library.', href: '#/library' };
 }
 
+/** The daily read, under the doors: one article a day (app/daily.js). */
+async function dailyCard() {
+  const d = await todaysRead().catch(() => null);
+  if (!d) return '';
+  const { piece: p, topic } = d;
+  return `<section class="card daily" aria-labelledby="daily-t"><h2 class="daily__h" id="daily-t">Daily read</h2>
+    <a class="daily__main pressable" href="${esc(p.href)}"><span class="daily__t">${esc(p.title)}</span><span class="daily__s">${[topic?.name, p.by, p.minutes ? `about ${p.minutes} min` : '', p.mine ? 'only you see this' : ''].filter(Boolean).map(esc).join(' · ')}</span></a>
+    <a class="daily__all" href="#/topics">All articles by topic</a></section>`;
+}
+
 export async function home() {
   const s = store.settings;
   const [subjects, exams] = s.class ? await Promise.all([data.liveSubjects(s.class, s.stream).catch(() => []), data.examsFor(s.class, s.stream).catch(() => null)]) : [[], null];
@@ -123,6 +134,7 @@ export async function home() {
         <a class="door door--library pressable" href="#/library"><span class="door__ic">${raw(icon('book', { size: 26 }))}</span><span class="door__t">Library</span><span class="door__s">Stories, poems and big ideas</span><span class="door__s">English and हिन्दी</span></a>
         <a class="door door--career pressable" href="#/career"><span class="door__ic">${raw(icon('route', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Career</span><span class="door__s">${career ? `Your class: ${mineName}` : 'Fields to work in, deep study, study abroad'}</span></span></a>
       </nav>
+      ${raw(await dailyCard())}
       ${pwa.installable && !store.flag('install-dismissed') ? raw(`<div class="card mt-6 install-banner" id="install-card"><div class="row"><span class="list__leading list__leading--soft">${icon('install')}</span><div class="grow"><div class="t-headline">Install ng on this device</div><div class="t-2 t-footnote">Opens full-screen and works offline.</div></div></div><div class="row mt-4"><button class="btn btn--sm" type="button" data-install>Install</button><button class="btn btn--sm btn--ghost" type="button" data-install-later>Not now</button></div></div>`) : ''}`,
     mount(el) {
       el.querySelector('[data-install]')?.addEventListener('click', () => pwa.promptInstall());

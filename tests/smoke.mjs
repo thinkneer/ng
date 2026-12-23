@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/topics',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/management', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],
@@ -67,7 +67,17 @@ async function homeAndDoors(page) {
   const list = async (route) => { await page.goto(BASE + '#' + route); await page.waitForSelector('.option, .career-row'); await page.waitForTimeout(300); return page.locator('#view').innerText(); };
   say(/HVAC/.test(await list('/career')), 'the admin does not see HVAC on Career');
   say(!/HVAC|AI\b|IELTS|Feynman/.test(await list('/school')), 'School still lists a class after Class 12');
+  // the daily read (23 Dec 2026): one English article under the doors, the same all day; #/topics has Hindi too; pasted links for the admin only
+  const daily = async () => { await page.goto(BASE + '#/more'); await page.goto(BASE + '#/home'); await page.waitForSelector('.daily__main'); return page.locator('.daily').evaluate((n) => ({ href: n.querySelector('a').getAttribute('href'), text: n.innerText })); };
+  const topics = async () => { await page.goto(BASE + '#/more'); await page.goto(BASE + '#/topics'); await page.waitForSelector('.topic'); return page.locator('#view').innerText(); };
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('articles.local', [
+    { id: 'a1', url: 'https://example.com/a', title: 'A pasted link', status: 'open', saved: true, topic: 'money', created_at: '2026-12-22T00:00:00Z' }, { id: 'a2', url: 'https://example.com/b', title: 'An unsorted link', status: 'open', saved: true, created_at: '2026-12-22T00:00:00Z' }]); });
+  const one = await daily(), two = await daily(), all = await topics();
+  say(one.href === two.href && /Daily read/.test(one.text) && !/[\u0900-\u097F]/.test(one.text), `the daily read: ${JSON.stringify([one, two])}`);
+  say(await page.locator('.topic [lang="hi"]').count() === 3 && /A pasted link/.test(all) && /Not sorted yet/.test(all), 'the admin’s topics page misses the Hindi articles or a pasted link');
   await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('ng.session')); localStorage.setItem('ng.session', JSON.stringify({ ...s, db: true, role: 'student', class: 'any' })); });
+  const theirs = await daily(), shared = await topics();
+  say(/#\/library\/read\//.test(theirs.href) && await page.locator('.topic').count() === 6 && !/pasted link|unsorted|only you|Paste/i.test(shared + theirs.text), 'a student sees one of the admin’s pasted links');
   const asStudent = await list('/career') + await list('/classes');
   say(/IELTS/.test(asStudent) && !/HVAC|cooling|Management/i.test(asStudent), 'a student sees HVAC or Management on Career or in the class picker');
 }

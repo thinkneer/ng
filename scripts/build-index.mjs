@@ -881,6 +881,28 @@ for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
   }
 }
 
+// the daily read (#/topics, status/daily-read.md): every article of its notebooks once, under a topic that exists, title and place as in the text
+{
+  const path = join(ROOT, 'data', 'daily-read.json'), d = readJSON(path);
+  if (d) {
+    const topics = new Set(d.topics.map((t) => t.id)), seen = new Set();
+    for (const p of d.pieces) {
+      const at = `${p.work}/${p.n}`, ft = join(ROOT, 'content', 'library', p.work, 'fulltext.md');
+      const heads = existsSync(ft) ? [...readFileSync(ft, 'utf8').matchAll(/^## (.+)$/gm)].map((m) => m[1].trim()) : [];
+      if (heads[p.n - 1] !== p.title) err(path, `${at}: "${p.title}" is not section ${p.n} of content/library/${p.work}/fulltext.md`);
+      if (!topics.has(p.topic)) err(path, `${at}: no topic "${p.topic}"`);
+      if (seen.has(at)) err(path, `${at}: listed twice`);
+      if (!d.works.includes(p.work)) err(path, `${at}: "works" does not name ${p.work}`);
+      if (!p.by || !(p.minutes > 0) || !['en', 'hi'].includes(p.lang) || (p.lang === 'hi' && !p.en)) err(path, `${at}: needs by, minutes, lang (en or hi) and, for Hindi, its name in English ("en")`);
+      seen.add(at);
+    }
+    for (const w of d.works) {
+      const n = [...readFileSync(join(ROOT, 'content', 'library', w, 'fulltext.md'), 'utf8').matchAll(/^## /gm)].length;
+      for (let i = 1; i <= n; i++) if (!seen.has(`${w}/${i}`)) err(path, `${w}/${i}: a new article without a topic (node scripts/topic-check.mjs)`);
+    }
+  }
+}
+
 // suggestions point to a real book: a subject of a class or a Library work
 for (const { path, key } of suggestionChecks) {
   const [a, b] = key.split('/');
