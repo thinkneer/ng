@@ -9,7 +9,12 @@ function linkedData(doc) {
   const out = [];
   const walk = (x) => { if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') { out.push(x); if (x['@graph']) walk(x['@graph']); } };
   for (const s of doc.querySelectorAll('script[type="application/ld+json"]')) { try { walk(JSON.parse(s.textContent)); } catch { /* broken data: ignore */ } }
-  return out.find((x) => /Article|BlogPosting|Report/.test([x['@type']].flat().join(' '))) || {};
+  return out.find((x) => /Article|BlogPosting|Report/.test([x['@type']].flat().join(' '))) || out.find((x) => x.author) || {};
+}
+/** "Headline | Site name" → "Headline": some sites add their own name to the shared title. */
+function headline(title, site) {
+  const m = site && title.match(/^(.+\S)\s+[|–—-]\s+([^|]+)$/);
+  return m && m[2].toLowerCase() === site.toLowerCase() ? m[1] : title;
 }
 
 /** HTML → { title, author, published, site, url, paid, blocks: [{ k: 'h2'|'h3'|'p'|'li'|'quote', t }], words } */
@@ -26,6 +31,7 @@ export function extract(html) {
     url: /^https?:\/\//i.test(url) ? url : '',
     paid: /^false$/i.test(String(ld.isAccessibleForFree ?? '')) || /^(locked|metered)$/i.test(meta('article:content_tier')),
   };
+  info.title = headline(info.title, info.site);
   doc.querySelectorAll(JUNK).forEach((x) => x.remove());
   // sites that write paragraphs as bare <div>s: a div holding only words and inline tags counts as a paragraph
   for (const d of doc.querySelectorAll('div')) {
@@ -50,6 +56,13 @@ export function extract(html) {
     if (links.length && linked > words(t) * 0.6 && k !== 'quote') return; // "Also read: …"
     if (blocks[blocks.length - 1]?.t !== t) blocks.push({ k, t });
   };
+  // the opening paragraphs sometimes sit in a box of their own just before the text (a "Show full article" button between)
+  for (let box = home?.parentElement?.firstElementChild; box && box !== home; box = box.nextElementSibling) {
+    for (const p of box.matches('p') ? [box] : box.querySelectorAll('p')) {
+      const t = clean(p.textContent);
+      if (words(t) >= 25 && /[.!?…][”’"')]*$/.test(t)) push('p', p); // whole sentences, not a "By … · Updated … · 3 min read" line
+    }
+  }
   for (const el of home ? home.querySelectorAll('h2, h3, h4, p, li, blockquote') : []) {
     if (el.parentElement.closest('blockquote, li') && home.contains(el.parentElement.closest('blockquote, li'))) continue;
     push({ H2: 'h2', H3: 'h3', H4: 'h3', LI: 'li', BLOCKQUOTE: 'quote' }[el.tagName] || 'p', el);
