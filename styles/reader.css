@@ -169,7 +169,20 @@
 .rd--text .prose figure.art figcaption { font-style: italic; color: var(--ink-2); opacity: 1; }
 @media (min-width: 760px) { .rd[data-mode="scroll"].rd--text .prose:not(.ce-orn) figure.art--side { float: right; width: 42%; margin: 0.3em 0 var(--s-4) var(--s-6); } }
 .rd--text .prose.ce-orn figure.art { max-width: 26rem; margin-inline: auto; }
+/* The textbook's part of a longer work: a small title, then the text; the door to the whole work at the end */
+.ce-ft--part .ce-ft__plate { padding: var(--s-6) var(--s-5) var(--s-5); }
+.ce-ft--part .ce-ft__title { font-size: 1.7em; }
+.rd__deeper { break-inside: avoid; margin: var(--s-8) 0 0; padding: var(--s-5); border: 1px solid var(--orn); border-radius: var(--r-sm); text-align: center; }
+.rd__deeper p { margin: 0 0 var(--s-3); font-size: 0.92em; line-height: 1.55; }
+.rd__deeper img { display: block; width: auto; max-width: 100%; height: auto; max-height: 34vh; margin: 0 auto var(--s-4); border: 1px solid var(--sep); }
+.rd__deeper .rd__deeper-t { font-size: 1.2em; font-weight: 600; line-height: 1.25; text-wrap: balance; }
+.rd__deeper .rd__deeper-go { display: flex; flex-wrap: wrap; gap: var(--s-2); justify-content: center; font-family: var(--font-sans); }
+.rd__deeper .ce-ft__credit { font-size: 0.7rem; margin: 0; }
+.rd__stop { display: flex; align-items: center; gap: var(--s-3); margin: var(--s-6) 0; font: 600 0.72rem/1.4 var(--font-sans); color: var(--orn); }
+.rd__stop::before { content: attr(data-label); order: 1; }
+.rd__stop::after { content: ""; order: 2; flex: 1; border-top: 1px solid var(--orn); opacity: 0.5; }
 @media print {
+  .rd__deeper-go { display: none !important; }
   .rd.rd--text { --paper: #fff !important; --ink: #000 !important; background: #fff; }
   .ce-ft__plate { break-after: avoid; } .ce-ft__art img { max-height: 11cm; box-shadow: none; }
   .rd--text .prose figure.art { break-inside: avoid; } .rd--text .prose figure.art img { max-height: 9cm; box-shadow: none; }

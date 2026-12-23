@@ -16,6 +16,7 @@ import { refId, resolveRef, svgProblems, extractBlocks, validate as validateBloc
 import addFormats from 'ajv-formats';
 import { STEPS as ROAD_STEPS, mileParts } from '../app/road.js';
 import { MAPS } from '../app/maps.js';
+import { extract } from '../app/extract.js';
 import { rights as libraryRights, QUOTE_LIMITS, quoteWords } from '../app/library-rights.js';
 
 // hoisted: used during the top-level scan below
@@ -412,7 +413,7 @@ if (classes) {
                     else {
                       const words = checkFullText(ftPath, chDir, fullMeta);
                       outCh.items.fulltext = true;
-                      outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, ...Object.fromEntries(['form', 'about', 'plate', 'ornaments', 'images'].filter((k) => fullMeta[k] != null).map((k) => [k, fullMeta[k]])), minutes: Math.max(1, Math.round(words / 230)) };
+                      outCh.full_text = { title: fullMeta.title, author: fullMeta.author, ...(fullMeta.translator ? { translator: fullMeta.translator } : {}), ...(fullMeta.published ? { published: fullMeta.published } : {}), ...(fullMeta.relation ? { relation: fullMeta.relation } : {}), source: fullMeta.source, source_url: fullMeta.source_url, reason: fullMeta.reason, ...Object.fromEntries(['form', 'about', 'plate', 'ornaments', 'images', 'textbook'].filter((k) => fullMeta[k] != null).map((k) => [k, fullMeta[k]])), minutes: Math.max(1, Math.round(words / 230)) };
                     }
                   } else if (fullMeta) err(chJsonPath, 'full_text is set but the chapter has no fulltext.md');
                   // Book recipe (CLAUDE.md §9 My books): where this chapter sits in the student's own NCERT PDF
@@ -596,6 +597,7 @@ function checkFullText(path, chDir, meta) {
   if (/\[\[[^\]\n]+\]\]/.test(src)) err(path, 'no dictionary links [[…]] in fulltext.md');
   if (/<script|<iframe|<object|<embed|\son\w+=/i.test(src)) err(path, 'scripts, frames and event attributes are not allowed');
   if (/\]\(https?:|href="https?:/i.test(src)) err(path, 'no links in fulltext.md (the source link comes from full_text.source_url)');
+  if (meta.textbook && !extract(src, meta.textbook)) err(path, 'full_text.textbook: "from" and "to" must be the start of a line in fulltext.md, in that order');
   const listed = new Map((meta.images || []).map((i) => [i.file, i]));
   for (const m of src.matchAll(/<img\b[^>]*>/gi)) {
     const tag = m[0], file = (tag.match(/\ssrc="([^"]+)"/) || [])[1];
