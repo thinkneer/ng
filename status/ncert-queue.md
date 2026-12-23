@@ -9,9 +9,11 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
 _Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
 1. **Priority 2** leftovers: 11 lines (Class 12 Maths ch-07 to ch-13, all of Biology). Written, but without the latest-rules pass.
-2. **Class 12 (lane A)** section, top to bottom.
-3. **Class 11** section, top to bottom.
-4. **Class 10** section, last.
+2. **Priority 3: Class 12 practicals and internal marks** (practical window opens 1 Jan 2027).
+3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar), then Hindi.
+4. **Class 11** section, top to bottom.
+5. **Class 10** section, last.
+- Niyaz, same day: "Also boards are only 2 months away." The remaining Class 12 History chapters are not in the queue: they wait for Niyaz's verdict on the pilot.
 - **Class 9 is finished** (checked 23 Dec 2026: 70 of 70 chapters with all layers). Its last book-name page (Ganga) is in the Class 10 section.
 - **New since the queue last ran (18 Dec), and binding:** a chapter opens in steps, so the **first** drawings, derivation, numericals and written questions in file order are what every student does on paper: put the best ones first in a new chapter, add later work at the end (CLAUDE.md §4). **The creative bar:** no true-story cards or extra showpiece art unless Niyaz asks, so step 4 below (*Innovate once*) is off; figures, living graphs, videos, sheets and timeline events that teach the chapter stay. Every story or literature plate gets a picture brief first (§4c). A new Dictionary entry gets `origin` (its word story, only when well established) and, where they help, `shades` and `goes_with`.
 
@@ -120,6 +122,20 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [ ] biology ch-09 + ch-10
 - [ ] biology ch-11 + ch-12
 - [ ] biology ch-13 + practicals ch-14 … ch-19 (practicals: one video each only where a demonstration of the experiment helps; quick checks)
+
+## Priority 3: Class 12 practicals and internal marks (23 Dec 2026)
+_Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). Physics and Chemistry have **nothing** on the site for their 30 practical marks. One item per run. First read the 2026–27 practical syllabus and marks split on cbseacademic.nic.in (WebFetch) and write the list into the subject's status file; cover only what is on it._
+- **Shape:** copy Biology's (ch-14 for an experiment, ch-19 for the exam day): a *Practicals* unit in `subject.json` with 0 theory marks, chapter ids continuing the `ch-NN` numbers, no `questions.json`. Each experiment: aim, apparatus with our own labelled figure, theory and formula, procedure in our own words, an observation table to rule on paper, a worked sample calculation with **made-up readings labelled "sample readings"**, result line, sources of error, safety (Chemistry: acids, gases, fume cupboard, under a teacher), 5 or more viva questions with short answers in `mustknow.md`, a deck. Videos only where the experiment is really shown. Tell students to follow their own school's record format.
+- [ ] physics practicals: unit setup + Section A electricity experiments
+- [ ] physics practicals: Section B optics and semiconductor experiments
+- [ ] physics practicals: activities, project, record, viva bank and exam day
+- [ ] chemistry practicals: unit setup + volumetric analysis (KMnO4 titrations)
+- [ ] chemistry practicals: salt analysis, anions
+- [ ] chemistry practicals: salt analysis, cations and a full worked salt
+- [ ] chemistry practicals: content-based experiments and functional-group tests
+- [ ] chemistry practicals: project, record, viva bank and exam day
+- [ ] maths internal assessment: the mathematics activities (10 marks), what to do, draw and say
+- [ ] english-core internal assessment: listening and speaking (10) and the project (10)
 
 ## How a run picks its item
 - **_Order now_ at the top wins over this section (23 Dec 2026).** First the Priority list above while it has unticked items. Then **lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
@@ -258,9 +274,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [ ] hindi-elective about-antral, then Antral chapters
 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
-Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
-- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
-- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
+Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 Mar), Biology (25 Mar) (English Core: its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
 - [x] physics ch-01
 - [ ] physics ch-02
 - [ ] physics ch-03
@@ -285,6 +299,9 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] chemistry ch-08
 - [ ] chemistry ch-09
 - [ ] chemistry ch-10
+- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
+- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
+- [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
 - [ ] maths ch-01
 - [ ] maths ch-02
 - [ ] maths ch-03
@@ -311,7 +328,6 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] biology ch-11
 - [ ] biology ch-12
 - [ ] biology ch-13
-- [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
 - [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
 - [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
 - [x] english-elective setup (Science stream) + story-01 I Sell My Dreams (17 Dec 2026, urgent thread request; status/class-12/english-elective.md)
