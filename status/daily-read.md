@@ -16,6 +16,7 @@ _Niyaz, 23 Dec 2026: "articles can live here as daily read, no need to segregate
 - **One article a day**, going round the topics, the same all day. Never a list, a feed, a count or a streak on Home.
 - The card is headed *Daily read* and offers **English articles** (not every student reads Hindi). Hindi articles are on `#/topics` beside the English ones, each with its name in English (`en`).
 - **Free articles are for every member. Pasted links are the admin's alone:** their titles, topics and text stay in Supabase and on the admin's own device; never in a file, a commit, a PR, a test, a screenshot or a run summary.
+- The paste box sits at the top of `#/topics`, for the admin only (Niyaz, 23 Dec 2026: "paste a link at top to create article"); a new link shows right under it, in *Not sorted yet*, until it has a topic.
 - One main topic for each article. A topic the admin chose is never changed: `"fixed": true` on a piece; for a pasted link, the topic box in My articles sets it.
 - A new topic opens only when three articles need it. Topic ids are never renamed.
 - No new articles are written for this: more come only when Niyaz asks.
