@@ -23,6 +23,8 @@ body::before {
 h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
 ul, ol { padding: 0; }
 img, svg { display: block; max-width: 100%; }
+/* KaTeX draws the arrow of \vec in a zero-width box, so a max-width in % would hide it */
+.katex .katex-html svg { max-width: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
 a { color: var(--accent-text); text-decoration: none; }

@@ -46,6 +46,7 @@ export async function formulaSheet({ cls, stream, sub }) {
       const { renderMarkdown } = await import('../markdown.js');
       for (const c of chapters) {
         const sec = el.querySelector(`#fs-${CSS.escape(c.id)}`);
+        if (!sec) return; // the reader left while the sheet was still loading
         const src = await data.formulas(sub, c.id);
         const node = await renderMarkdown(src || '', { unitColour: c.unitObj.colour });
         sec.querySelector('.skeleton')?.remove(); sec.appendChild(node);
