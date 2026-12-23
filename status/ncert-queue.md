@@ -7,12 +7,12 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Class by class (Niyaz, 10 Dec 2026, evening):** finish all of Class 9, then Class 10, then Class 11, then Class 12. No more alternating. The point is to learn on the way: every run reads `status/ncert-lessons.md` first and leaves notes for the next run, so the notes get better as the queue climbs from Class 9 to Class 12.
 
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
-_Niyaz, 23 Dec 2026: "Pause 4 hour run for now, and put ncert run every 2 hour. I think 9th and 12th is done." So this queue runs again, as the one exception to CLAUDE.md §6a, with the task "ng: NCERT notes, Class 10 then 11 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
-1. **Class 10** section, top to bottom.
-2. **Priority 2** leftovers: 11 lines (Class 12 Maths ch-07 to ch-13, all of Biology). Every one of these chapters is written; they only miss the latest-rules pass.
+_Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
+1. **Priority 2** leftovers: 11 lines (Class 12 Maths ch-07 to ch-13, all of Biology). Written, but without the latest-rules pass.
+2. **Class 12 (lane A)** section, top to bottom.
 3. **Class 11** section, top to bottom.
-4. **Class 12 (lane A)** section, last.
-- **Class 9 is finished** (checked 23 Dec 2026: 70 of 70 chapters with all layers). Its book-name pages (Kaveri, Ganga) are in the Class 10 section.
+4. **Class 10** section, last.
+- **Class 9 is finished** (checked 23 Dec 2026: 70 of 70 chapters with all layers). Its last book-name page (Ganga) is in the Class 10 section.
 - **New since the queue last ran (18 Dec), and binding:** a chapter opens in steps, so the **first** drawings, derivation, numericals and written questions in file order are what every student does on paper: put the best ones first in a new chapter, add later work at the end (CLAUDE.md §4). **The creative bar:** no true-story cards or extra showpiece art unless Niyaz asks, so step 4 below (*Innovate once*) is off; figures, living graphs, videos, sheets and timeline events that teach the chapter stay. Every story or literature plate gets a picture brief first (§4c). A new Dictionary entry gets `origin` (its word story, only when well established) and, where they help, `shades` and `goes_with`.
 
 ## Priority 0: Class 12 English Elective, Kaleidoscope (Niyaz, 17 Dec 2026)
@@ -131,7 +131,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - When every lane is empty, the task **switches itself off** (update_trigger enabled=false) and tells Niyaz the queue is done, so Niyaz can decide what comes next. It does not start anything new on its own.
 - (Until 10 Dec evening the lanes alternated A → B → A → C; Class 12 physics ch-01 and Class 9 science ch-10 were done that way.)
 
-**Next lane:** Class 10 (see *Order now* at the top of this file).
+**Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
 
@@ -233,8 +233,6 @@ _Niyaz: "for each english or hindi book write a short introduction on book name 
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
 - [x] about-kaveri (Class 9 English, book-name page, backfill) · 23 Dec 2026
 - [ ] about-ganga (Class 9 Hindi, book-name page, backfill)
-- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
-- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
 - [ ] science setup + ch-01 (then one chapter per run in book order, ch-01 … ch-13; split into items when reached)
 - [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
 - [ ] english setup + about-first-flight, then First Flight texts in book order, one per run
@@ -261,6 +259,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar), English Core (5 Mar; its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
+- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
+- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
 - [x] physics ch-01
 - [ ] physics ch-02
 - [ ] physics ch-03
@@ -315,7 +315,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), Maths (9 Mar), Biology (25 Mar)
 - [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
 - [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
 - [x] english-elective setup (Science stream) + story-01 I Sell My Dreams (17 Dec 2026, urgent thread request; status/class-12/english-elective.md)
-- [ ] english-elective about-kaleidoscope, then the other Kaleidoscope texts (lekl1), one per run
+- [x] english-elective about-kaleidoscope, then the other Kaleidoscope texts (lekl1), one per run
 - [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra 2 chapters (lhat1), one per run
 - [ ] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
