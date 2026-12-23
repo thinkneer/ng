@@ -1633,6 +1633,32 @@
    "origin": "Latin in + crimen 'charge, accusation' (crime)."
   },
   {
+   "id": "indefinite-integral",
+   "word": "indefinite integral",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-DEF-i-nit IN-ti-grul",
+   "short": "an integral without limits: a family of functions ending in + C",
+   "senses": [
+    {
+     "meaning": "The whole family of antiderivatives of a function, written ∫ f(x) dx = F(x) + C. It has no limits, and its answer is a function, not a number.",
+     "example": "The indefinite integral of cos x is sin x + C.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "definite integral"
+   ],
+   "tip": "Leaving out + C loses marks.",
+   "related": [
+    "definite-integral",
+    "constant-of-integration"
+   ]
+  },
+  {
    "id": "independent-candidate",
    "word": "independent candidate",
    "kind": "term",
@@ -2056,6 +2082,79 @@
    "related": [
     "phrasal-verb",
     "separable-phrasal-verb"
+   ]
+  },
+  {
+   "id": "integrand",
+   "word": "integrand",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-ti-grand",
+   "short": "the function being integrated, written between ∫ and dx",
+   "senses": [
+    {
+     "meaning": "The function that is to be integrated; it stands between the sign ∫ and dx.",
+     "example": "In ∫ x cos x dx the integrand is x cos x.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin integrandum, 'that which is to be made whole'.",
+   "tip": "Read the integrand before choosing a method.",
+   "related": [
+    "integral",
+    "integration"
+   ]
+  },
+  {
+   "id": "integration",
+   "word": "integration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ti-GRAY-shun",
+   "short": "finding an integral: undoing differentiation, or adding up thin strips",
+   "senses": [
+    {
+     "meaning": "The process of finding an integral. It reverses differentiation, and between limits it adds up infinitely many thin pieces, such as strips of area.",
+     "example": "Integration of 2x gives x² + C.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "differentiation"
+   ],
+   "origin": "Latin integrare, 'to make whole'.",
+   "related": [
+    "integral",
+    "antiderivative"
+   ]
+  },
+  {
+   "id": "integration-by-parts",
+   "word": "integration by parts",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ti-GRAY-shun by PARTS",
+   "short": "a method for integrating a product of two functions",
+   "senses": [
+    {
+     "meaning": "A method that reverses the product rule: the integral of a product is the first function times the integral of the second, minus the integral of (derivative of the first × integral of the second).",
+     "example": "Integration by parts turns ∫ x eˣ dx into x eˣ − ∫ eˣ dx.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Choose the first function by ILATE.",
+   "related": [
+    "product-rule",
+    "integrand"
    ]
   },
   {
@@ -3341,6 +3440,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "Written ∫ f(x) dx. Without limits it is the family of functions whose derivative is f(x); with limits it is a number, the sum of infinitely many thin strips of height f(x) and width dx.",
+     "example": "The integral of x² is x³/3 + C.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],

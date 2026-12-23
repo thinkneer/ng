@@ -295,6 +295,33 @@
    "origin": "Latin octo, eight, on the pattern of duet: a group of eight."
   },
   {
+   "id": "odd-function",
+   "word": "odd function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OD FUNK-shun",
+   "short": "f(−x) = −f(x): a half turn about the origin leaves its graph unchanged",
+   "senses": [
+    {
+     "meaning": "A function with f(−x) = −f(x) for every x in its domain. Its integral from −a to a is 0, because the two halves cancel.",
+     "example": "x³ and sin x are odd functions.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "even function"
+   ],
+   "origin": "Named after the odd powers x, x³, …, which all behave this way.",
+   "tip": "Many functions, such as x + 1, are neither odd nor even.",
+   "related": [
+    "even-function",
+    "symmetry"
+   ]
+  },
+  {
    "id": "ode",
    "word": "ode",
    "kind": "literary",
@@ -1048,7 +1075,8 @@
      "example": "The ordinate of (−4, 9) is 9.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -1094,7 +1122,8 @@
      "example": "The distance of (3, 4) from the origin is 5.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

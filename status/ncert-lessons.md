@@ -173,6 +173,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Maths ch-07 + ch-08 (latest rules):** a new `ng-numerical` placed early becomes the chapter's core paper task (first two in file order); use an `ng-fill` or `ng-explain` for a warm-up check in an early section and keep numericals for board-type sums.
+- Integration answers cannot be typed on a phone: a 2-column fill "integrand | choice and answer" checks indefinite integrals; numericals suit definite ones and "find C".
+- One table of totals (3, 6, 30 strips → 5, 6.875, 8.555, then 9) shows the limit better than a sentence.
+- Verify fills by differentiating each answer numerically in one short script; area numericals by integrating |f| at the ends of the variable ranges.
+- rosetta.to Khan pages say which function a clip uses: enough to tie the video's note to our own example. A long display formula in a `:::formula` box needs `aligned`.
 - **23 Dec 2026, about-kaveri (book-name page):** search the prelims PDF for the book's name first; here it never explains it, so the page teaches "the name suggests…" and makes that a trap tip.
 - A book-name page works best as one structural picture: units = tributaries, each beginning as two threads (prose, poem). The same picture is the ng-draw, a card and the 3-mark answer.
 - Sketch maps: plot true longitude and latitude in a small script, with a spline for the river and the coast; keep only 3–4 text labels and let the pins name the places.
