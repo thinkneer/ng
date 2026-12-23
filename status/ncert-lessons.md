@@ -173,6 +173,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-03 + ch-04 (latest rules):** a pedigree is read in two steps (dominant or recessive, then autosome or X), each settled by one clue; two small family trees side by side show it better than the symbol chart alone.
+- Ask of every operation or medicine what it does **not** change: vasectomy and tubectomy stop gametes, not hormones. That one line answers most of the 1-mark traps.
+- In a pedigree, pins hide the shading: put them beside the symbols, never on them. A pin on the left gap is fine when the same gap shows on the right.
+- A two-column `ng-fill` gives its first column only about 100 px on a phone: keep the clue under about 35 characters.
+- oEmbed answers from stored copies for well-known ids (Amoeba Sisters, TED-Ed, Khan Academy India), so three or four at a time worked today.
 - **23 Dec 2026, Class 12 Biology ch-01 + ch-02 (latest rules):** Biology had no dictionary entries of its own: 49 were written here (flower parts, gametogenesis, cycle, pregnancy), so ch-03 (contraception, IVF) and ch-04 should reuse them first.
 - Biology has countable ideas that make good quick checks: 8 nuclei × n in the embryo sac, N + N/4 meioses for N seeds, cycle length − 14 for ovulation. Put the counting trap in the working.
 - "What does it stop?" (autogamy? geitonogamy?) as a two-tick fill teaches the outbreeding devices better than a list.
