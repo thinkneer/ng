@@ -479,6 +479,31 @@
    "origin": "Latin participium, 'sharing': it shares the nature of both a verb and an adjective."
   },
   {
+   "id": "particular-solution",
+   "word": "particular solution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pur-TIK-yuh-lur suh-LOO-shun",
+   "short": "one solution with no arbitrary constant, picked by a given condition",
+   "senses": [
+    {
+     "meaning": "A solution of a differential equation with no arbitrary constants, obtained from the general solution by using a given condition.",
+     "example": "With y = 3 at x = 0, y = Ceˣ gives the particular solution y = 3eˣ.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "general solution"
+   ],
+   "related": [
+    "general-solution",
+    "initial-conditions"
+   ]
+  },
+  {
    "id": "particulars",
    "word": "particulars",
    "kind": "word",
@@ -1878,6 +1903,29 @@
    ]
   },
   {
+   "id": "position-vector",
+   "word": "position vector",
+   "kind": "term",
+   "pos": "noun",
+   "say": "puh-ZISH-un VEK-tur",
+   "short": "the vector from the origin to a point",
+   "senses": [
+    {
+     "meaning": "The vector drawn from the origin O to a point P. Its components are the coordinates of P.",
+     "example": "The position vector of (2, −1, 5) is 2î − ĵ + 5k̂.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "AB = position vector of B minus position vector of A.",
+   "related": [
+    "vector",
+    "origin"
+   ]
+  },
+  {
    "id": "possessive",
    "word": "possessive",
    "kind": "grammar",
@@ -2744,6 +2792,30 @@
    ]
   },
   {
+   "id": "projection",
+   "word": "projection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pruh-JEK-shun",
+   "short": "the length of the shadow one vector casts along another",
+   "senses": [
+    {
+     "meaning": "The projection of a vector a on a vector b is a·b divided by |b|: how far a reaches along the direction of b.",
+     "example": "The projection of 3î + 4ĵ on î is 3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin proicere, 'to throw forward'.",
+   "tip": "Divide by the magnitude of the vector you project onto.",
+   "related": [
+    "dot-product",
+    "component"
+   ]
+  },
+  {
    "id": "prolixity",
    "word": "prolixity",
    "kind": "word",
@@ -3595,7 +3667,8 @@
      "example": "Cut a triangle off one end of a parallelogram and slide it to the other end: you get a rectangle.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -4160,7 +4233,8 @@
      "example": "The x-axis and the y-axis are perpendicular.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

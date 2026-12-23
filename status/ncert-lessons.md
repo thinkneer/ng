@@ -173,6 +173,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Maths ch-09 + ch-10 (latest rules):** a differential equation's answer can be checked on a phone by asking for the value at a second point ("passes through (1, a); find y at x = b"); verify it with a short Runge–Kutta script.
+- "Name the type and the first step" as a two-column fill practises the choice, which a summary table does not; keep both.
+- Start `ng-numerical` ranges at 2 wherever a coefficient sits before î, ĵ, k̂ or x (else "1ĵ" shows), and pick ratio ranges that are always in lowest terms (m 3 or 5, n 1 or 2).
+- Vectors are where X does have credible posts: Freya Holmér's dot and cross product clips. Try her name for ch-11 as well.
+- YouTube oEmbed through WebFetch is rate-limited in bursts: send two or three at a time between searches.
 - **23 Dec 2026, Class 12 Maths ch-07 + ch-08 (latest rules):** a new `ng-numerical` placed early becomes the chapter's core paper task (first two in file order); use an `ng-fill` or `ng-explain` for a warm-up check in an early section and keep numericals for board-type sums.
 - Integration answers cannot be typed on a phone: a 2-column fill "integrand | choice and answer" checks indefinite integrals; numericals suit definite ones and "find C".
 - One table of totals (3, 6, 30 strips → 5, 6.875, 8.555, then 9) shows the limit better than a sentence.

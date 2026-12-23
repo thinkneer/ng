@@ -2109,6 +2109,29 @@
    ]
   },
   {
+   "id": "integrating-factor",
+   "word": "integrating factor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-ti-gray-ting FAK-tur",
+   "short": "the multiplier that turns the left side into one exact derivative",
+   "senses": [
+    {
+     "meaning": "The function e raised to ∫P dx. Multiplying dy/dx + Py = Q by it turns the left side into the derivative of y × (integrating factor), so both sides can be integrated.",
+     "example": "For dy/dx + y/x = x² the integrating factor is x.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Simplify it at once: e raised to log x is just x.",
+   "related": [
+    "linear-differential-equation",
+    "product-rule"
+   ]
+  },
+  {
    "id": "integration",
    "word": "integration",
    "kind": "term",
