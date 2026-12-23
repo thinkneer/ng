@@ -75,9 +75,11 @@ async function homeAndDoors(page) {
   const one = await daily(), two = await daily(), all = await topics();
   say(one.href === two.href && /Daily read/.test(one.text) && !/[\u0900-\u097F]/.test(one.text), `the daily read: ${JSON.stringify([one, two])}`);
   say(await page.locator('.topic [lang="hi"]').count() === 3 && /A pasted link/.test(all) && /Not sorted yet/.test(all), 'the admin’s topics page misses the Hindi articles or a pasted link');
+  await page.fill('#art-link', 'A fresh link https://example.com/fresh'); await page.click('#art-add button');
+  await page.waitForFunction(() => /A fresh link/.test(document.querySelector('#topic-list section')?.innerText || '') && !document.querySelector('#art-add button').disabled);
   await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('ng.session')); localStorage.setItem('ng.session', JSON.stringify({ ...s, db: true, role: 'student', class: 'any' })); });
   const theirs = await daily(), shared = await topics();
-  say(/#\/library\/read\//.test(theirs.href) && await page.locator('.topic').count() === 6 && !/pasted link|unsorted|only you|Paste/i.test(shared + theirs.text), 'a student sees one of the admin’s pasted links');
+  say(/#\/library\/read\//.test(theirs.href) && !await page.locator('#art-add').count() && await page.locator('.topic').count() === 6 && !/pasted link|unsorted|only you|Paste/i.test(shared + theirs.text), 'a student sees one of the admin’s pasted links');
   const asStudent = await list('/career') + await list('/classes');
   say(/IELTS/.test(asStudent) && !/HVAC|cooling|Management/i.test(asStudent), 'a student sees HVAC or Management on Career or in the class picker');
 }

@@ -19,17 +19,42 @@ export async function articles(route) {
   return route.seg[2] ? original(a) : notes(a);
 }
 
+/** The paste box, here and at the top of the Daily read (#/topics): there the link alone, here also what to do with it. */
+export const addForm = ({ note = false } = {}) => `<form class="card" id="art-add">
+        <label class="req__label t-footnote" for="art-link" style="margin-top:0">Paste a link to an article</label>
+        <textarea id="art-link" class="req__note" rows="${note ? 2 : 1}" maxlength="2400" placeholder="https://…" autocomplete="off" autocapitalize="none" spellcheck="false" style="min-height:${note ? '3.5rem' : '2.75rem'}"></textarea>
+        ${note ? `<label class="req__label t-footnote" for="art-note">What you want from it (optional)</label>
+        <input id="art-note" class="req__note" type="text" maxlength="300" placeholder="e.g. explain the background first" autocomplete="off">` : ''}
+        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Add article</button></div>
+      </form>`;
+
+/** Save the pasted link, then fetch and clean its article. `draw` shows the list again after each of the two. */
+export function wireAdd(form, draw) {
+  const btn = form.querySelector('button'), link = form.querySelector('#art-link'), note = form.querySelector('#art-note');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const got = readPaste(link.value);
+    if (!got) { toast('Paste a link that starts with https://'); link.focus(); return; }
+    btn.disabled = true;
+    try {
+      const id = await add({ ...got, note: note?.value || '' });
+      if (!id) toast('This link is already in your list.');
+      else {
+        link.value = ''; if (note) note.value = ''; btn.textContent = 'Saving the article…';
+        await draw(); btn.disabled = true;
+        try { await savePage(await get(id)); toast('Saved. It is in your daily read.'); haptic('success'); } catch (err) { toast(`Link added. ${errText(err)}`); }
+      }
+    } catch (err) { toast(errText(err)); }
+    btn.disabled = false; btn.textContent = 'Add article';
+    await draw();
+  });
+}
+
 function shelf() {
   return {
     title: 'My articles', largeTitle: true, tab: 'more', back: '#/more', backLabel: 'More',
     html: html`${largeTitle('My articles', { eyebrow: 'Only you see this' })}
-      <form class="card" id="art-add">
-        <label class="req__label t-footnote" for="art-link" style="margin-top:0">Paste a link to an article</label>
-        <textarea id="art-link" class="req__note" rows="2" maxlength="2400" placeholder="https://…" autocomplete="off" autocapitalize="none" spellcheck="false" style="min-height:3.5rem"></textarea>
-        <label class="req__label t-footnote" for="art-note">What you want from it (optional)</label>
-        <input id="art-note" class="req__note" type="text" maxlength="300" placeholder="e.g. explain the background first" autocomplete="off">
-        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Add article</button></div>
-      </form>
+      ${raw(addForm({ note: true }))}
       <p class="t-footnote t-2 mt-3">Each article is cleaned and saved here for you to read. It joins your daily read, for you only. Our notes come with a later run, usually within 4 hours by day.</p>
       <div id="art-list" class="mt-4">${raw('<div class="skeleton" style="height:4rem"></div>')}</div>`,
     async mount(el) {
@@ -42,23 +67,7 @@ function shelf() {
         if (st.missing) { box.innerHTML = `<div class="notice notice--warn">${icon('alert')}<div><strong>One database step first.</strong> Run the articles setup file in the Supabase SQL editor; then your links save here.</div></div>`; return; }
         box.innerHTML = st.rows.length ? `<div class="list">${st.rows.map((a) => item(a, st.sorted ? topicList : [])).join('')}</div>` : String(emptyState({ icon: 'note', title: 'No articles yet', text: 'Paste your first link above.' }));
       };
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const link = form.querySelector('#art-link'), note = form.querySelector('#art-note'), got = readPaste(link.value);
-        if (!got) { toast('Paste a link that starts with https://'); link.focus(); return; }
-        btn.disabled = true;
-        try {
-          const id = await add({ ...got, note: note.value });
-          if (!id) toast('This link is already in your list.');
-          else {
-            link.value = ''; note.value = ''; btn.textContent = 'Saving the article…';
-            await draw(); btn.disabled = true;
-            try { await savePage(await get(id)); toast('Saved. It is in your daily read.'); haptic('success'); } catch (err) { toast(`Link added. ${errText(err)}`); }
-          }
-        } catch (err) { toast(errText(err)); }
-        btn.disabled = false; btn.textContent = 'Add article';
-        await draw();
-      });
+      wireAdd(form, draw);
       box.addEventListener('click', async (e) => {
         const b = e.target.closest('[data-act]'); if (!b) return;
         b.disabled = true;
