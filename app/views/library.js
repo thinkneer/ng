@@ -35,7 +35,7 @@ const colourOf = (w, lib) => (w.by && lib.authorById.get(w.by)?.colour) || (w.la
 const hasText = (w) => !!w.text;
 // A summary in our own words (full_text.form "summary", e.g. Deep Work, 21 Dec 2026) is labelled as one, never as the full text.
 const textLabel = (w) => (w.full_text?.form === 'summary' ? (w.lang === 'hi' ? 'सार' : 'Summary') : w.lang === 'hi' ? 'पूरा पाठ' : 'Full text');
-const textHref = (w) => (w.chapter && !w.full_text ? `${w.chapter}/text` : `#/library/read/${w.id}`);
+const textHref = (w) => (w.chapter && !w.full_text ? `${w.chapter}/text/full` : `#/library/read/${w.id}`);
 const linked = (w) => hasText(w) || !!w.chapter || !!w.read_on || !!w.lines;
 const inline = (t) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
@@ -267,7 +267,7 @@ function writerPage(lib, id) {
 async function readPage(lib, id, nth = null) {
   const w = lib.workById.get(id);
   if (!w || !hasText(w)) return { title: 'Not found', back: '#/library', html: emptyState({ icon: 'alert', title: 'No full text for this book yet' }) };
-  if (w.chapter && !w.full_text) { location.replace(`${w.chapter}/text`); return { title: w.title, html: '' }; }
+  if (w.chapter && !w.full_text) { location.replace(`${w.chapter}/text/full`); return { title: w.title, html: '' }; }
   const base = `content/library/${w.id}`;
   const { reader, slugOf } = await import('./reader.js');
   const piece = w.contents?.[nth - 1]; // …/read/<id>/2 opens at the second piece of a collection

@@ -1,12 +1,15 @@
 // Reading mode: full-screen, distraction-free view of a chapter's notes (+ formula sheet).
 // Route: #/<class>/<stream>/<subject>/<chapter>/read
 // Full text (#/…/<chapter>/text): the same reader showing the whole original work (fulltext.md), opened full screen.
+// When NCERT prints only a part of the work (full_text.textbook), /text shows that part, and /text/full the whole work
+// (/text/on: the whole work, opened where the textbook stops).
 // Three controls only: Contents, Aa (size · font · paper · layout) and Full screen. Scroll or Pages layout.
 import { html, raw, icon, esc, emptyState, haptic, openSheet, paperBox, mostlyHindi } from '../ui.js';
 import { data, routeFor, unitTag, depthFirst } from '../data.js';
 import { store } from '../store.js';
 import { colourDialogue, isLanguage, applyDialoguePref } from '../dialogue.js';
 import { state } from '../steps.js';
+import { extract } from '../extract.js';
 import { adminFold, foldStories, readEnd } from './steps.js';
 
 const SIZES = [15, 16, 17, 18, 19, 21, 23, 26];
@@ -24,7 +27,7 @@ const VIEWS = {
   book: { label: 'Textbook', icon: 'book', sub: 'The NCERT text, with In one breath after each part' },
   mixed: { label: 'Mixed', icon: 'layers', sub: 'Each part of the textbook, then our notes on it' },
 };
-export async function reader({ cls, stream, sub, unit, ch, text = false, lib = null, book = null, jump = null }) {
+export async function reader({ cls, stream, sub, unit, ch, text = false, whole = null, lib = null, book = null, jump = null }) {
   if (lib) { text = true; unit = { colour: lib.colour, id: '', name: '' }; ch = { id: lib.key, title: lib.title, number: '' }; }
   if (book) jump = book.jump;
   const BOOK = book; // (inside mount, `book` is the page element)
@@ -46,18 +49,21 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
   if (next && cls) { const { locked } = await import('../locks.js'); if (locked(cls, sub, next)) next = null; }
   const base = lib ? lib.back : book ? book.back : routeFor(cls.id, stream.id, sub.id, ch.id);
   const K = lib ? `library/${lib.key}` : book ? book.key : `${sub.id}/${ch.id}`;
-  const posKey = `reader.pos.${K}${text ? '/text' : book ? '/book' : ''}`;
+  const posKey = `reader.pos.${K}${text ? (ch.full_text?.textbook && !whole && !lib ? '/textbook' : '/text') : book ? '/book' : ''}`;
   const ft = lib ? lib.ft : text ? (ch.full_text || {}) : null;
+  // tb: this chapter's textbook part, when it is shorter than the full text; part: showing only that
+  const tb = text && !lib ? ft.textbook || null : null, part = !!tb && !whole;
+  if (tb && whole === 'on') jump = 'after-textbook';
   const p = prefs();
   // English, Hindi and Library reading: the words inside quotation marks in gold (Aa → Colour dialogue)
   const lit = !!lib || isLanguage(sub);
 
   return {
-    title: book ? `${book.title} · book` : text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
+    title: book ? `${book.title} · book` : part ? `${tb.title} · textbook text` : text ? `${ft.title || ch.title} · full text` : `${ch.title} · reading`, tab: 'subjects', fullscreen: true, unitColour: unit.colour,
     html: html`<div class="rd${text ? ' rd--text' : ''}" id="rd" data-paper="${p.paper}" data-font="${p.font}" data-mode="${p.mode}" data-align="${p.align}" data-spacing="${p.spacing}" style="--unit:#${unit.colour};--rd-size:${p.size}px">
       <header class="rd__top" id="rd-top">
         <a class="icon-btn" href="${base}" aria-label="Close reading mode">${raw(icon('x'))}</a>
-        <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : text ? raw(`<span class="rd__title-sub">${ft.form === 'summary' ? 'Summary' : 'Full text'} · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
+        <div class="rd__title truncate">${book ? raw(`<span class="rd__title-sub">${esc(book.topLabel)}</span>${esc(book.title)}`) : part ? raw(`<span class="rd__title-sub">NCERT text · </span>${esc(tb.title)}`) : text ? raw(`<span class="rd__title-sub">${ft.form === 'summary' ? 'Summary' : 'Full text'} · </span>${esc(ft.title || ch.title)}`) : raw(`<span class="rd__title-sub">Ch ${ch.number} · </span>${esc(ch.title)}`)}</div>
         <div class="row" style="gap:0">
           ${sw ? raw(`<button class="rd__switch" type="button" data-switch title="Read as notes, textbook or both, at the same place">${icon(VIEWS[sw.current].icon)}<span>${VIEWS[sw.current].label}</span>${icon('chevronDown')}</button>`) : ''}
           <button class="icon-btn rd__blind-go" type="button" data-blind aria-label="Rolling page: read hands-free" title="Rolling page">${raw(icon('play'))}</button>
@@ -67,9 +73,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       </header>
       <div class="rd__stage" id="rd-stage">
         <article class="rd__book" id="rd-book">
-          ${book ? raw(book.head) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
+          ${book ? raw(book.head) : part ? raw(partHead(ft)) : text ? raw(fullTextHead(ft, ch, lib ? lib.artBase : `${sub.path}/${ch.id}`)) : raw(`<div class="rd__unit">${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}</div><h1 class="rd__h1">${esc(ch.title)}</h1>`)}
           <div id="rd-content"><div class="skeleton" style="height:1.2em;width:80%"></div><div class="skeleton mt-2" style="height:1.2em;width:95%"></div><div class="skeleton mt-2" style="height:1.2em;width:70%"></div></div>
-          ${book ? raw(book.foot) : ''}${text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
+          ${book ? raw(book.foot) : ''}${part ? raw(partFoot(ft, `${sub.path}/${ch.id}`, (x) => routeFor(cls.id, stream.id, sub.id, ch.id, x))) : text ? raw(fullTextFoot(ft, lib ? lib.back : routeFor(cls.id, stream.id, sub.id, ch.id, 'notes'), lib ? 'Back to the book' : 'Back to the notes')) : ''}
           ${!book && (lib || !text) ? raw('<div class="req-end" id="rd-req"></div>') : ''}
           <nav class="rd__nav" aria-label="Chapters"${text || book || !state(sub, ch).open.extras ? ' hidden' : ''}>
             ${prev ? raw(`<a class="btn btn--plain" href="${routeFor(cls.id, stream.id, sub.id, prev.id, 'read')}">${icon('chevronLeft')}<span class="truncate">Ch ${prev.number} · ${esc(prev.title)}</span></a>`) : raw('<span></span>')}
@@ -99,7 +105,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       applyPaper(rd, prefs().paper);
 
       // ----- content -----
-      const [notes, formulas] = BOOK ? [null, null] : text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
+      const [notes, formulas] = BOOK ? [null, null] : text ? [await (lib ? lib.load() : data.fulltext(sub, ch.id)).then((t) => (part ? extract(t, tb) : t)).catch(() => null), null] : await Promise.all([ch.items?.notes ? data.notes(sub, ch.id) : ch.items?.mustknow ? data.mustknow(sub, ch.id) : null, ch.items?.formulas ? data.formulas(sub, ch.id) : null]);
       if (BOOK) {
         const { attach } = await import('../highlights.js');
         const n = await BOOK.render();
@@ -126,8 +132,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
           if (lib) (await import('../locks.js')).libChapters(n, lib.key, lib.title);
           if (mostlyHindi(n.textContent)) n.lang = 'hi'; // no hyphenation for Devanagari (styles/reader.css)
           if (text) { if (HI(ft.title)) n.lang = 'hi'; if (ft.ornaments) n.classList.add('ce-orn'); dropCaps(n); n.querySelectorAll('h2').forEach((h) => { if (h !== n.firstElementChild) h.insertAdjacentHTML('beforebegin', fleuron('ce-orn-rule ce-orn-rule--h')); }); poetCard(el, { lib, chRoute: lib ? null : routeFor(cls.id, stream.id, sub.id, ch.id) }); await chapterOpeners(n, lib?.openers ? await lib.openers().catch(() => null) : null, lib ? lib.artBase : `${sub.path}/${ch.id}`); splitParts(n); }
+          if (tb) part ? deeperLink(el, routeFor(cls.id, stream.id, sub.id, ch.id)) : markTextbookEnd(n, tb);
           if (!text) { tools(n); foldStories(n, { sub, ch }, jump); }
-          content.appendChild(n); attach(n, `${K}/${text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
+          content.appendChild(n); attach(n, `${K}/${part ? 'textbook' : text ? 'text' : ch.items?.notes ? 'notes' : 'mustknow'}`);
         }
         if (formulas) {
           const h = document.createElement('h2'); h.className = 'rd__divider'; h.id = 'formula-sheet'; h.textContent = depthFirst(cls.id) ? (cls.id === 'languages' ? 'Key rules' : 'Key equations') : 'Formula sheet';
@@ -190,7 +197,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         book.style.transform = `translate3d(${-R.page * R.W}px,0,0)`;
         foot(); savePos();
       };
-      let typesetDone = false, blind = null;
+      let typesetDone = false, blind = null, held = null;
       const layout = (f = fraction()) => {
         rd.dataset.mode = prefs().mode;
         if (prefs().mode === 'pages' && blind?.active()) blind.stop();
@@ -211,7 +218,8 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
         const pr = book.getBoundingClientRect(), er = end.getBoundingClientRect();
         R.pages = Math.max(1, Math.floor((er.left - pr.left + 1) / W) + 1);
         R.starts = paged() ? parts.map((x) => pageOf(x.querySelector(':scope > .ch-open') || x)) : null;
-        goTo(Math.round(f * (R.pages - 1)), false);
+        const at = held && el.querySelector('#' + CSS.escape(held)); // fonts and pictures still settling: stay on the place asked for
+        goTo(at ? pageOf(at.closest('.ch-open') || at) : Math.round(f * (R.pages - 1)), false);
       };
       const pageOf = (node) => Math.max(0, Math.floor((node.getBoundingClientRect().left - book.getBoundingClientRect().left + 2) / (R.W || 1)));
       // A jump lands on the section itself (a chapter's opening page when it has one) and is pinned there for a
@@ -236,6 +244,9 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
       };
       // a notes heading named by its slug (from the book's "Notes" switch or an In one breath link)
       const jumpId = !jump ? null : el.querySelector('#' + CSS.escape(jump)) ? jump : [...content.querySelectorAll('h2')].find((h) => slugOf(h.textContent) === jump)?.id || null;
+      held = jumpId;
+      const letGo = () => { held = null; };
+      ['pointerdown', 'touchstart'].forEach((t) => rd.addEventListener(t, letGo, { passive: true }));
 
       // first layout at the remembered position; again when fonts / maths settle and on resize
       const fresh = flow() && store.get(pk(), null) == null && R.part > 0; // first open since the change: at the part last read
@@ -339,6 +350,7 @@ export async function reader({ cls, stream, sub, unit, ch, text = false, lib = n
 
       // ----- keys -----
       const onKey = (e) => {
+        held = null;
         if (/^(input|textarea|select)$/i.test(e.target.tagName) || document.querySelector('dialog[open]')) return;
         const pages = prefs().mode === 'pages';
         if (e.key === 'Escape') { if (rd.classList.contains('is-full')) leave(); else location.hash = base; }
@@ -403,6 +415,40 @@ function fullTextHead(ft, ch, artBase) {
     ${about}
     ${fleuron('ce-orn-rule ce-orn-rule--big')}
   </header>`;
+}
+// The textbook's part of a longer work: its title, where it comes from, then straight to the text.
+function partHead(ft) {
+  const tb = ft.textbook, hi = HI(ft.title);
+  return `<header class="ce-ft ce-ft--part"${hi ? ' lang="hi"' : ''}><div class="ce-ft__plate">${corner('tl')}${corner('tr')}${corner('bl')}${corner('br')}
+    <p class="ce-ft__kicker">${hi ? 'जितना आपकी किताब में है' : 'As in your textbook'}</p><h1 class="ce-ft__title">${esc(tb.title)}</h1>
+    <p class="ce-ft__by">${esc(ft.author || '')}</p><p class="ce-ft__pub">${esc(tb.where)}</p></div></header>`;
+}
+// Where the textbook stops: a door to the whole work and to its book in the Library, then the source.
+function partFoot(ft, artBase, to) {
+  const tb = ft.textbook, hi = HI(ft.title), pic = ft.plate && (ft.images || []).find((i) => i.file === ft.plate);
+  const src = `<a href="${esc(ft.source_url)}" target="_blank" rel="noopener">${esc(ft.source)}</a>`;
+  return `<div class="ce-tail" aria-hidden="true">❧</div>${tb.note ? `<p class="rd__rel">${esc(tb.note)}</p>` : ''}
+    <section class="rd__deeper" aria-label="${hi ? 'और गहराई में' : 'Go deeper'}"${hi ? ' lang="hi"' : ''}>
+      ${pic && /^art\/[\w.-]+$/.test(pic.file) ? `<img src="${esc(artBase)}/${esc(pic.file)}" alt="${esc(pic.title)}" width="${pic.width}" height="${pic.height}" loading="lazy" decoding="async">` : ''}
+      <p class="ce-ft__label">${hi ? 'और गहराई में' : 'Go deeper'}</p><p class="rd__deeper-t">${esc(ft.title)}</p><p>${esc(tb.deeper)}</p>
+      <p class="rd__deeper-go"><a class="btn btn--unit" href="${to(tb.after === false ? 'text/full' : 'text/on')}">${icon('book')} ${tb.after === false ? (hi ? 'पूरा संस्करण खोलें' : 'Open the full edition') : hi ? 'यहाँ से आगे पढ़ें' : 'Read on from here'}</a><a class="btn btn--secondary" data-libbook hidden>${icon('book')} ${hi ? 'पुस्तकालय में देखें' : 'See it in the Library'}</a></p>
+      ${pic ? `<p class="ce-ft__credit">${credit(pic)}</p>` : ''}
+    </section>
+    <footer class="rd__source"><p><strong>${hi ? 'स्रोत' : 'Source'}:</strong> ${src}.</p><p><a class="btn btn--plain btn--sm" href="${to('notes')}">${hi ? 'नोट्स पर वापस' : 'Back to the notes'}</a></p></footer>`;
+}
+async function deeperLink(el, chRoute) {
+  const a = el.querySelector('[data-libbook]'), L = a && await fetch('data/library.json').then((r) => r.json()).catch(() => null);
+  const w = L?.works.find((x) => x.chapter === chRoute);
+  if (w) { a.href = `#/library/book/${w.id}`; a.hidden = false; }
+}
+// In the whole work, a quiet line marks where the textbook stops (its words come from CSS, so highlights keep their place).
+function markTextbookEnd(root, tb) {
+  const key = (s) => s.replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase(), last = key(tb.to);
+  const p = [...root.querySelectorAll('p')].find((x) => key(x.textContent).includes(last));
+  if (!p?.nextElementSibling && !p?.parentElement.nextElementSibling) return;
+  const m = document.createElement('div'); m.id = 'after-textbook'; m.className = 'rd__stop'; m.setAttribute('role', 'separator');
+  m.setAttribute('aria-label', 'Your textbook stops here'); m.dataset.label = HI(tb.title) ? 'आपकी किताब यहाँ रुकती है' : 'Your textbook stops here';
+  p.after(m);
 }
 function fullTextFoot(ft, notesHref, backLabel = 'Back to the notes') {
   const hi = HI(ft.title), own = ft.licence === 'own';

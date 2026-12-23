@@ -13,6 +13,9 @@ Audit done 8 Dec 2026 for every literature chapter on the site (Class 12 English
 | Class 12 · vistas-06 Memories of Childhood (part 1) | Zitkála-Šá, "Impressions of an Indian Childhood", "The School Days of an Indian Girl" (the haircut episode) and "An Indian Teacher Among Indians" (*Atlantic Monthly*, 1900; *American Indian Stories*, 1921). [Gutenberg #10376](https://www.gutenberg.org/ebooks/10376) | Author died 1938; published 1900/1921 | Zitkála-Šá photographed by Gertrude Käsebier (1898); Carlisle Indian School photographs (1880s) | **done 8 Dec 2026** |
 | Class 9 · poem-07 Words | Charles Swain, "Words" (19th century; 24 lines, which the textbook prints as six quatrains) | Swain died 1874; published in his lifetime | — | chapter written 9 Dec 2026; **full text pending a source**: no pre-1931 edition could be reached from the scheduled run (network blocks Gutenberg, Wikisource, archive.org) |
 
+## NCERT's part first (23 Dec 2026)
+All ten full texts were compared word for word with the NCERT PDFs. Three hold more than the textbook prints and carry `full_text.textbook`: Class 12 poem-03 (*Endymion*, lines 1–24), vistas-06 (section II of *The School Days of an Indian Girl*) and Elective poem-04 (*Kubla Khan* without Coleridge's 1816 note). The other seven are the whole text as NCERT prints it. Correction: *The Last Lesson* in NCERT is the same 1910 translation as ours (only spellings differ).
+
 ## Possible: needs a decision or more sourcing
 
 | Chapter | What is free | What is missing |

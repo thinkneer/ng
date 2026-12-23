@@ -33,7 +33,7 @@ export async function chapter(route) {
   if (locked(cls, sub, ch)) return { title: `Ch ${ch.number} · ${ch.title}`, tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), backLabel: sub.name, html: lockedPage({ cls, stream, sub, ch }) };
   if (route.tab === 'read') { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, jump: route.extra }); }
   if (route.tab === 'book' || route.tab === 'mixed') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra, view: route.tab }); }
-  if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true }); }
+  if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true, whole: route.extra }); }
   if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
@@ -193,7 +193,7 @@ async function bookButton({ cls, stream, sub, ch, unit }, slot) {
 /** Other ways to read the chapter: the whole original work (public domain only) and the student's own NCERT book. */
 function readTiles({ cls, stream, sub, ch, unit }) {
   const hi = hindiBook(sub);
-  return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', hi ? 'पूरा पाठ' : 'Full text', esc(ch.full_text?.author || (hi ? 'पूरी रचना' : 'The whole work')), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
+  return `${ch.items?.fulltext ? chTile(routeFor(cls.id, stream.id, sub.id, ch.id, 'text'), 'note', hi ? 'पूरा पाठ' : 'Full text', esc(ch.full_text?.textbook?.label || ch.full_text?.author || (hi ? 'पूरी रचना' : 'The whole work')), unit) : ''}${/^(9|10|11|12)$/.test(cls.id) ? '<span data-bookbtn></span>' : ''}`;
 }
 
 /* ---------- Videos: every video of the chapter, listed under the tiles (Niyaz, 15 Dec 2026); outside links are in Extras ---------- */
