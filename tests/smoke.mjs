@@ -150,6 +150,19 @@ async function walkChapter(page) {
   say(/ch-07\/read$/.test(await page.locator('.home-task').getAttribute('href')), 'Home does not offer the next chapter');
 }
 
+/** Vectors keep their arrow: KaTeX draws it as an SVG that a site-wide svg rule once shrank to nothing (23 Dec 2026). */
+async function vectorArrows(page) {
+  await page.goto(BASE + '#/12/science/physics/formulas');
+  const ok = await page.waitForFunction(() => {
+    const all = [...document.querySelectorAll('.katex .overlay > svg')];
+    all[0]?.scrollIntoView({ block: 'center' });
+    // only the ones being drawn: off-screen parts (content-visibility) can report 0 for a moment
+    const drawn = all.filter((n) => n.parentElement.checkVisibility({ contentVisibilityAuto: true }));
+    return drawn.length && drawn.every((n) => n.getBoundingClientRect().width >= 1);
+  }, null, { timeout: 8000 }).catch(() => null);
+  if (!ok) problems.push('vectors: the arrows on the formula sheet do not show');
+}
+
 const browser = await chromium.launch();
 const problems = [];
 let count = 0;
@@ -172,7 +185,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); }
+  if (who === '12|science') { at = 'vectors'; await vectorArrows(page); at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); }
   await ctx.close();
 }
 await browser.close();
