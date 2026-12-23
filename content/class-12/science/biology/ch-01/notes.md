@@ -2,15 +2,22 @@
 
 Every grain of rice and every mango starts inside a flower. This chapter follows that story in order: making pollen and the embryo sac, getting pollen to the stigma, two fertilisations at once, and ovule → seed, ovary → fruit. Draw as you read.
 
+:::tip You need from earlier
+- **Mitosis and meiosis:** meiosis halves the chromosome number, 2n → n (Class 11, Cell Cycle and Cell Division).
+- **Parts of a flower** and types of ovule attachment (Class 11, Morphology of Flowering Plants).
+- **Gamete, fertilisation, zygote** (Class 9–10, Reproduction).
+- **Life cycles:** spores grow into gametophytes, which make gametes (Class 11, Plant Kingdom).
+:::
+
 *Read alongside NCERT Biology, Chapter 1 (in your textbook, or [ncert.nic.in/textbook/pdf/lebo101.pdf](https://ncert.nic.in/textbook/pdf/lebo101.pdf)). Each section below names the NCERT section, figures and questions it explains.*
 
 ## The flower: where it all happens
 
 *NCERT 1.1 · Figure 1.1 · Exercise Q1*
 
-People prize flowers for beauty, scent and ritual (growing them for sale is **floriculture**); to the plant, a flower is the organ of sexual reproduction.
+To us a flower is beauty and scent (growing them for sale is **floriculture**); to the plant it is the organ of sexual reproduction.
 
-Once the plant "decides" to flower, hormonal and structural changes turn a shoot apex into a **floral primordium**, which grows into an inflorescence of floral buds that open into flowers. Two whorls matter: the **androecium** (stamens, male) and the **gynoecium** (pistil, female). Making pollen and the embryo sac and getting pollen to the stigma are **pre-fertilisation events**; endosperm, embryo, seed and fruit are **post-fertilisation events**. For Exercise Q1: the male gametophyte (pollen) develops in the **anther**, the female gametophyte (embryo sac) in the **ovule** inside the ovary.
+Once the plant "decides" to flower, hormonal and structural changes turn a shoot apex into a **floral primordium**, which grows into an inflorescence of floral buds that open into flowers. Two whorls matter: the **[[androecium]]** (stamens, male) and the **[[gynoecium]]** (pistil, female). For Exercise Q1: the male gametophyte (pollen) develops in the **[[anther]]**, the female gametophyte ([[embryo sac|embryo-sac]]) in the **[[ovule]]** inside the ovary.
 
 ```ng-figure
 id: ch01-flower-ls
@@ -42,6 +49,17 @@ part: 150, 204 | Thalamus | Swollen tip of the stalk that bears all whorls.
 part: 150, 240 | Pedicel | Flower stalk.
 ```
 
+```ng-fill
+id: ch01-before-or-after
+title: Before or after fertilisation?
+cols: Event | Stage, and where it happens
+row: Pollen grains form | [[pre-fertilisation; anther]]
+row: Embryo sac forms | [[pre-fertilisation; ovule]]
+row: Pollen reaches the stigma | [[pre-fertilisation; pollination]]
+row: Endosperm and embryo grow | [[post-fertilisation; inside the ovule]]
+row: Seed and fruit form | [[post-fertilisation; ovule → seed, ovary → fruit]]
+```
+
 **In one breath:** Stamens (androecium) are male, the pistil (gynoecium) is female; the chapter runs pre-fertilisation → double fertilisation → post-fertilisation.
 
 ## Stamen, microsporangium and pollen grain
@@ -50,7 +68,7 @@ part: 150, 240 | Pedicel | Flower stalk.
 
 A stamen has a long stalk, the **filament**, and a top part, the **anther**. A typical angiosperm anther is **bilobed** (two lobes), each lobe has two thecae (**dithecous**), and in cross-section you see four pollen sacs, one at each corner. So the anther is **tetrasporangiate**: it has four **microsporangia**, which later become the pollen sacs.
 
-In section the anther is four-sided (**tetragonal**), with a longitudinal groove down each lobe separating its two thecae. The lower end of the filament is attached to the thalamus or to a petal.
+In section the anther is four-sided (**tetragonal**), with a groove down each lobe between its two thecae. The filament is attached below to the thalamus or a petal.
 
 ```ng-figure
 id: ch01-anther-ts
@@ -72,7 +90,7 @@ part: 150, 150 | Connective | Sterile tissue joining the two lobes.
 part: 150, 103 | Vascular bundle | Brings water and food into the anther.
 ```
 
-Each microsporangium has four wall layers, outside in: **epidermis**, **endothecium**, **middle layers**, **tapetum**. The outer three protect and help dehiscence; the innermost **tapetum nourishes the developing pollen** (dense cytoplasm, often more than one nucleus). For Exercise Q17: tapetal cells also secrete enzymes that free the microspores from the tetrad and supply precursors of sporopollenin, so the tapetum helps build the pollen wall.
+Each microsporangium has four wall layers, outside in: **epidermis**, **endothecium**, **middle layers**, **[[tapetum]]**. The outer three protect and help dehiscence; the innermost **tapetum nourishes the developing pollen** (dense cytoplasm, often more than one nucleus). For Exercise Q17: tapetal cells also secrete enzymes that free the microspores from the tetrad and supply precursors of [[sporopollenin]], so the tapetum helps build the pollen wall.
 
 ```ng-figure
 id: ch01-microsporangium
@@ -108,7 +126,7 @@ part: 100, 95 | Sporogenous tissue | Pollen mother cells (2n) that undergo meios
 
 ### Microsporogenesis
 
-A young microsporangium is filled with **sporogenous tissue**. Each cell can act as a diploid **pollen mother cell** (PMC), which undergoes **meiosis** to form a **microspore tetrad**; this is **microsporogenesis**. Because every sporogenous cell can do this, one microsporangium makes thousands of microspores. As the anther matures and dries, the microspores separate and become **pollen grains**, and the anther dehisces to release them.
+A young microsporangium is filled with **sporogenous tissue**. Each cell can act as a diploid **pollen mother cell** (PMC), which undergoes **[[meiosis]]** to form a **microspore tetrad**; this is **microsporogenesis**. Because every sporogenous cell can do this, one microsporangium makes thousands of microspores. As the anther matures and dries, the microspores separate and become **pollen grains**, and the anther dehisces to release them.
 
 ```ng-steps
 id: ch01-microsporogenesis
@@ -129,7 +147,7 @@ prompt: Name the four wall layers of a microsporangium from outside to inside.
 ```
 
 :::tip Microspore vs pollen grain
-The microspore is the haploid product of meiosis; it becomes a pollen grain (the male gametophyte) when it matures. Do not call the PMC a microspore: the PMC is 2n, the microspore is n.
+The microspore is the [[haploid]] product of meiosis; it becomes a pollen grain (the male gametophyte) when it matures. Do not call the PMC a microspore: the PMC is 2n, the microspore is n.
 :::
 
 ### The pollen grain
@@ -159,7 +177,15 @@ part: 132, 82 | Vegetative cell | Large cell with food reserve and a big irregul
 part: 92, 104 | Generative cell | Small spindle-shaped cell; divides to give two male gametes.
 ```
 
-When the pollen grain matures it holds two cells. The **vegetative cell** is large, stores food and has a large irregular nucleus. The **generative cell** is small and spindle-shaped, with dense cytoplasm, and floats inside the vegetative cell. In **over 60% of angiosperms** pollen is shed at this **2-celled stage**. In the rest, the generative cell divides by mitosis first and the pollen is shed **3-celled** (one vegetative cell and two male gametes).
+When the pollen grain matures it holds two cells. The **vegetative cell** is large, stores food and has a large irregular nucleus. The **generative cell** is small and spindle-shaped, with dense cytoplasm, and floats inside the vegetative cell. In **over 60% of angiosperms** pollen is shed at this **2-celled stage**. In the rest, the generative cell divides by [[mitosis]] first and the pollen is shed **3-celled** (one vegetative cell and two male gametes).
+
+```ng-video
+id: ch01-video-pollen
+title: Pollen formation | Sexual reproduction in flowering plants | Biology | Khan Academy
+youtube: https://www.youtube.com/watch?v=0u7Y8MfP5Mg
+channel: Khan Academy India - English
+note: Afterwards, write the chain from pollen mother cell to pollen grain from memory, with 2n or n beside each stage.
+```
 
 ```ng-explain
 id: ch01-why-exine-hard
@@ -171,6 +197,8 @@ answer: Pollen travels unprotected through air, water or on animals, so a tough 
 ### Pollen and people
 
 Pollen of many species causes allergies and chronic breathing disorders such as asthma and bronchitis. *Parthenium* (carrot grass), which reached India as a contaminant of imported wheat, is now common everywhere and a major cause of pollen allergy. Yet pollen is nutritious and sold as tablets and syrups, claimed to boost athletes and race horses.
+
+<aside class="side-note"><b>Side note:</b> In a person with a pollen allergy, proteins washed off the grain meet IgE antibodies sitting on mast cells in the nose and airways. The mast cells release histamine, which brings the sneezing, watering and tight chest. Wind-borne pollen is the usual cause: it is light, dry and made in huge amounts.</aside>
 
 **Pollen viability** is how long shed pollen can still fertilise. It depends on temperature and humidity: rice and wheat pollen die within about 30 minutes, while pollen of many Rosaceae, Leguminosae and Solanaceae stays viable for months. Pollen can be stored for years in liquid nitrogen at −196 °C; such **pollen banks** keep pollen for crop-breeding programmes, just as seed banks keep seeds.
 
@@ -194,9 +222,9 @@ time: 4
 
 *NCERT 1.2.2 · Figures 1.7–1.8 · Exercise Q2, Q4, Q5, Q6*
 
-The gynoecium may have one pistil (**monocarpellary**) or several (**multicarpellary**). Several pistils may be fused into one (**syncarpous**, as in *Papaver*, the poppy) or stay free (**apocarpous**, as in *Michelia*). Each pistil has a **stigma**, the landing platform for pollen; a slender **style**; and a swollen basal **ovary**. Inside the ovary is the **ovarian cavity** (locule), and on its **placenta** arise the megasporangia, the **ovules**: one in wheat, paddy and mango; many in papaya, watermelon and orchids.
+The gynoecium may have one pistil (**monocarpellary**) or several (**multicarpellary**). Several pistils may be fused into one (**syncarpous**, as in *Papaver*, the poppy) or stay free (**apocarpous**, as in *Michelia*). Each pistil has a **[[stigma]]**, the landing platform for pollen; a slender **style**; and a swollen basal **ovary**. Inside the ovary is the **ovarian cavity** (locule), and on its **placenta** arise the megasporangia, the **ovules**: one in wheat, paddy and mango; many in papaya, watermelon and orchids.
 
-The **ovule** is the megasporangium. It hangs from the placenta by a stalk, the **funicle**; the point where funicle meets the ovule body is the **hilum**. One or two protective **integuments** cover the ovule except for a small opening at the tip, the **micropyle**. Opposite the micropyle is the **chalaza**, the base of the ovule. Inside the integuments is a mass of cells called the **nucellus**, rich in food, and inside the nucellus sits the **embryo sac**, the female gametophyte. In the common anatropous ovule the body is turned upside down, so the micropyle lies next to the funicle.
+The **ovule** is the megasporangium. It hangs from the placenta by a stalk, the **funicle**; the point where funicle meets the ovule body is the **hilum**. One or two protective **integuments** cover the ovule except for a small opening at the tip, the **[[micropyle]]**. Opposite the micropyle is the **chalaza**, the base of the ovule. Inside the integuments is a mass of cells called the **[[nucellus]]**, rich in food, and inside the nucellus sits the **embryo sac**, the female gametophyte. In the common anatropous ovule the body is turned upside down, so the micropyle lies next to the funicle.
 
 ```ng-figure
 id: ch01-ovule
@@ -287,6 +315,14 @@ part: 106, 188 | Synergids | Two cells beside the egg; the pollen tube enters on
 part: 120, 211 | Filiform apparatus | Thickenings at the synergid tips that guide the pollen tube.
 ```
 
+```ng-video
+id: ch01-video-embryo-sac
+title: Formation of the embryo sac | Sexual reproduction in flowering plants | Biology | Khan Academy
+youtube: https://www.youtube.com/watch?v=b_RDKLQvViw
+channel: Khan Academy India - English
+note: Pause at each division and sketch the nuclei (1, 2, 4, 8) in your own oval before the next step appears.
+```
+
 :::skeleton Model answer: development of the female gametophyte (3 marks)
 MMC (2n) in the micropylar nucellus → meiosis → 4 megaspores (n); 3 degenerate, 1 functional. [1]<br>
 Functional megaspore nucleus → 3 free-nuclear mitoses → 8 nuclei, 4 at each pole. [1]<br>
@@ -319,13 +355,27 @@ svg: ref: notes#ch01-embryo-sac
 time: 4
 ```
 
+```ng-numerical
+id: ch01-embryo-sac-chromosomes
+title: Chromosomes in the whole embryo sac
+question: A leaf cell of a plant has {{2*n}} chromosomes. Add up the chromosomes in all the nuclei of its mature embryo sac, before any fusion.
+var: n | 7 | 24 | 1
+let: T = 8*n
+answer: T
+dp: 0
+tol: 0.1
+step: Leaf cell: $2n={{2*n}}$, so each nucleus of the embryo sac has $n={{n}}$.
+step: Count **nuclei**, not cells: 7 cells hold 8 nuclei, because the central cell has 2.
+step: Total $=8\times{{n}}=$ **{{T}}** chromosomes.
+```
+
 **In one breath:** The ovule (funicle, hilum, integuments, micropyle, chalaza, nucellus) holds the embryo sac. MMC → meiosis → 1 functional megaspore → 3 free-nuclear mitoses → 7 cells, 8 nuclei, with the egg apparatus at the micropylar end.
 
 ## Pollination: getting pollen to the stigma
 
 *NCERT 1.2.3 (kinds and agents of pollination) · Figures 1.9–1.11 · Exercise Q7*
 
-Male and female gametes are both non-motile here, so pollen must be carried to the stigma. That transfer is **pollination**. It comes in three kinds, depending on where the pollen comes from:
+Male and female gametes are both non-motile here, so pollen must be carried to the stigma. That transfer is **[[pollination]]**. It comes in three kinds, depending on where the pollen comes from:
 
 ```ng-fill
 id: ch01-kinds-of-pollination
@@ -336,9 +386,9 @@ row: Geitonogamy | [[another flower of the same plant; needs an agent but is gen
 row: Xenogamy | [[a flower of a different plant; brings new gene combinations]]
 ```
 
-Geitonogamy is the tricky one. It is *functionally* cross-pollination because an agent carries pollen between flowers, but *genetically* it is like autogamy because every flower on one plant has the same genotype.
+[[Geitonogamy]] is the tricky one. It is *functionally* cross-pollination because an agent carries pollen between flowers, but *genetically* it is like [[autogamy]] because every flower on one plant has the same genotype.
 
-Autogamy needs pollen release and stigma receptivity at the same time, with anther and stigma close together, so complete autogamy is rare in flowers that open. Some plants, such as *Viola* (common pansy), *Oxalis* and *Commelina*, make two kinds of flowers. **Chasmogamous** flowers open normally with exposed anthers and stigma. **Cleistogamous** flowers never open; anthers and stigma lie close together inside, so they are always self-pollinated and give **assured seed set** even when pollinators are absent. That also answers Exercise Q7: cross-pollination cannot occur in a cleistogamous flower, because it never opens and no outside pollen can reach the stigma.
+Autogamy needs pollen release and stigma receptivity at the same time, with anther and stigma close together, so complete autogamy is rare in flowers that open. Some plants, such as *Viola* (common pansy), *Oxalis* and *Commelina*, make two kinds of flowers. **Chasmogamous** flowers open normally with exposed anthers and stigma. **[[Cleistogamous]]** flowers never open; anthers and stigma lie close together inside, so they are always self-pollinated and give **assured seed set** even when pollinators are absent. That also answers Exercise Q7: cross-pollination cannot occur in a cleistogamous flower, because it never opens and no outside pollen can reach the stigma.
 
 ```ng-explain
 id: ch01-why-cleistogamy
@@ -349,7 +399,7 @@ answer: Both. It guarantees seed set even without pollinators and wastes little 
 
 ### Agents of pollination
 
-Plants use two abiotic agents (wind and water) and one biotic agent (animals). Most plants use animals; only a small share use wind or water. With wind and water, pollen landing on a stigma is pure chance, so such flowers make enormous amounts of pollen compared with the number of ovules.
+Plants use two abiotic agents (wind and water) and one biotic agent (animals). Most plants use animals; only a small share use wind or water. With wind and water, landing on a stigma is pure chance, so such flowers make far more pollen than ovules.
 
 **Wind** pollination is common in grasses: light non-sticky pollen, well-exposed stamens, large feathery stigmas, often one ovule per ovary and flowers packed in an inflorescence (corn-cob tassels are stigmas and styles).
 
@@ -378,16 +428,16 @@ prompt: Name three plants that bear cleistogamous flowers.
 
 *NCERT 1.2.3 (outbreeding devices, pollen–pistil interaction, artificial hybridisation) · Figure 1.12 · Exercise Q8, Q9, Q10, Q15*
 
-Continued self-pollination causes **inbreeding depression**, so bisexual flowers have **outbreeding devices**:
+Continued self-pollination causes **[[inbreeding depression|inbreeding-depression]]**, so bisexual flowers have **outbreeding devices**:
 
 1. Pollen release and stigma receptivity are **not synchronised** (one matures before the other; this is called dichogamy).
 2. Anther and stigma are placed at **different positions**, so pollen cannot reach the stigma of the same flower.
-3. **Self-incompatibility**: a genetic mechanism that stops self-pollen from fertilising ovules by blocking pollen germination or pollen-tube growth in the pistil.
+3. **[[Self-incompatibility]]**: a genetic mechanism that stops self-pollen from fertilising ovules by blocking pollen germination or pollen-tube growth in the pistil.
 4. **Unisexual flowers.** If male and female flowers are on the same plant (**monoecious**, as in castor and maize), autogamy is prevented but geitonogamy is not. If they are on different plants (**dioecious**, as in papaya), both are prevented.
 
 ### Pollen–pistil interaction
 
-Landing on a stigma does not make pollen the right pollen: grains of other species, or self-pollen in a self-incompatible plant, land too. The pistil recognises whether pollen is compatible; if not, it blocks germination on the stigma or tube growth in the style. This recognition is a chemical dialogue between pollen and pistil molecules. Exercise Q9 follows directly: in a self-incompatible species self-pollen is stopped this way, so it never reaches the ovules and no seed forms. Compatible pollen germinates and a **pollen tube** grows out through a germ pore, through the stigma and style, into the ovary. In 2-celled pollen the generative cell divides into two male gametes on the way. The tube enters the ovule through the **micropyle**, then **one synergid** through the **filiform apparatus**. These events, from landing to tube entry, are the **pollen–pistil interaction**. Breeders who understand it can manipulate it to get hybrids even from incompatible crosses.
+Not all pollen that lands is the right pollen: grains of other species, or self-pollen in a self-incompatible plant, land too. The pistil recognises whether pollen is compatible; if not, it blocks germination on the stigma or tube growth in the style. This recognition is a chemical dialogue between pollen and pistil molecules. So (Exercise Q9) in a self-incompatible species self-pollen never reaches the ovules and no seed forms. Compatible pollen germinates and a **pollen tube** grows out through a germ pore, through the stigma and style, into the ovary. In 2-celled pollen the generative cell divides into two male gametes on the way. The tube enters the ovule through the **micropyle**, then **one synergid** through the **filiform apparatus**. These events, from landing to tube entry, are the **pollen–pistil interaction**. Breeders who understand it can manipulate it to get hybrids even from incompatible crosses.
 
 ```ng-figure
 id: ch01-pistil-tube
@@ -444,7 +494,7 @@ The pollen tube enters a **synergid**, not the egg and not the central cell. Wri
 
 Breeders cross species, even genera, to combine desirable characters; this **artificial hybridisation** is a major crop-improvement method. They must make sure only the chosen pollen reaches the stigma:
 
-1. **Emasculation**: remove the anthers from the flower bud of the bisexual female parent, with forceps, **before the anthers dehisce**. This prevents self-pollination.
+1. **[[Emasculation]]**: remove the anthers from the flower bud of the bisexual female parent, with forceps, **before the anthers dehisce**. This prevents self-pollination.
 2. **Bagging**: cover the emasculated flower with a bag, usually of butter paper, to keep unwanted pollen out.
 3. When the stigma becomes receptive, dust it with pollen collected from the chosen male parent.
 4. **Rebag** and let the fruit develop.
@@ -468,6 +518,16 @@ meaning: **E**masculate → **B**ag → **D**ust pollen → **R**ebag.
 prompt: List the steps of artificial hybridisation in order.
 ```
 
+```ng-fill
+id: ch01-what-each-device-stops
+title: What does each device stop?
+cols: Outbreeding device | Autogamy? | Geitono­gamy?
+row: Anther and stigma at different positions | [[stopped]] | [[not stopped]]
+row: Self-incompat­ibility | [[stopped]] | [[stopped]]
+row: Monoecious plant (maize, castor) | [[stopped]] | [[not stopped]]
+row: Dioecious plant (papaya) | [[stopped]] | [[stopped]]
+```
+
 **In one breath:** Outbreeding devices are timing differences, position differences, self-incompatibility and unisexual flowers (monoecious stops only autogamy; dioecious stops both). Compatible pollen → tube through stigma and style → micropyle → synergid. Breeders emasculate before dehiscence, bag, pollinate and rebag.
 
 ## Double fertilisation
@@ -476,10 +536,10 @@ prompt: List the steps of artificial hybridisation in order.
 
 The pollen tube releases its **two male gametes** into the synergid's cytoplasm. Now two fusions happen in the same embryo sac:
 
-- **Syngamy**: one male gamete fuses with the **egg** to form a diploid **zygote** (2n).
-- **Triple fusion**: the other male gamete fuses with the **two polar nuclei** in the central cell, forming the triploid **primary endosperm nucleus** (PEN, 3n). Three haploid nuclei are involved, hence the name. The central cell becomes the primary endosperm cell.
+- **[[Syngamy]]**: one male gamete fuses with the **egg** to form a diploid **zygote** (2n).
+- **Triple fusion**: the other male gamete fuses with the **two polar nuclei** in the central cell, forming the [[triploid]] **primary endosperm nucleus** (PEN, 3n). Three haploid nuclei are involved, hence the name. The central cell becomes the primary endosperm cell.
 
-Two fusions in one embryo sac make **double fertilisation**, unique to flowering plants. The zygote grows into the embryo, the primary endosperm cell into the endosperm.
+Together they are **[[double fertilisation|double-fertilisation]]**, unique to flowering plants. The [[zygote]] grows into the embryo, the primary endosperm cell into the endosperm.
 
 ```ng-fill
 id: ch01-ploidy
@@ -493,7 +553,7 @@ row: Endosperm | [[PEN by repeated division]] | 3n
 ```
 
 :::tip Ploidy chain
-Nucellus, integuments, seed coat and pericarp are 2n; egg, synergids, antipodals and each polar nucleus are n; endosperm is 3n. If the nucellus has 24 chromosomes, the endosperm has 36 and an antipodal cell has 12.
+Nucellus, integuments, seed coat and [[pericarp]] are 2n; egg, synergids, antipodals and each polar nucleus are n; endosperm is 3n. If the nucellus has 24 chromosomes, the endosperm has 36 and an antipodal cell has 12.
 :::
 
 ```ng-steps
@@ -505,13 +565,28 @@ step: **Triple fusion**: the other male gamete fuses with the **two polar nuclei
 step: Two fusions in one embryo sac = **double fertilisation**; the zygote becomes the embryo, the PEN the endosperm.
 ```
 
+```ng-numerical
+id: ch01-meioses-for-seeds
+title: How many meioses for these seeds?
+question: A pod holds {{N}} seeds. What is the smallest number of meiotic divisions that had to happen to make them?
+var: N | 4 | 60 | 4
+let: P = N/4
+let: T = N + N/4
+answer: T
+dp: 0
+tol: 0.1
+step: **Female side:** one MMC gives only 1 working megaspore, so {{N}} embryo sacs need {{N}} meioses.
+step: **Male side:** one PMC gives 4 pollen grains and each seed uses one grain, so ${{N}}\div4={{P}}$ meioses.
+step: Total $={{N}}+{{P}}=$ **{{T}}**. (The two male gametes of a grain come from mitosis, so they add nothing.)
+```
+
 **In one breath:** Two male gametes, two fusions: syngamy (gamete + egg → 2n zygote) and triple fusion (gamete + 2 polar nuclei → 3n PEN). Together they are double fertilisation, unique to flowering plants.
 
 ## After fertilisation: endosperm, embryo, seed and fruit
 
 *NCERT 1.4.1–1.4.3 · Figures 1.13b, 1.14, 1.15 · Exercise Q12, Q13, Q14, Q16*
 
-Endosperm and embryo development, ovule → seed and ovary → fruit are together called **post-fertilisation events**.
+[[Endosperm]] and embryo development, ovule → seed and ovary → fruit are together called **post-fertilisation events**.
 
 ### Endosperm comes first
 
@@ -550,7 +625,7 @@ answer: The embryo needs a ready food supply to grow. So the PEN divides first a
 
 A **dicot embryo** has an axis and two cotyledons: above them the **epicotyl** ending in the **plumule**, below them the **hypocotyl** ending in the **radicle** with a **root cap**.
 
-A grass (**monocot**) embryo has one lateral cotyledon, the **scutellum**. The radicle and root cap sit in a sheath, the **coleorhiza**; the shoot apex and leaf primordia sit in a hollow foliar sheath, the **coleoptile**.
+A grass (**monocot**) embryo has one lateral cotyledon, the **scutellum**. The radicle and root cap sit in a sheath, the **coleorhiza**; the shoot apex and leaf primordia sit in a hollow foliar sheath, the **[[coleoptile]]**.
 
 ```ng-figure
 id: ch01-embryos
@@ -642,7 +717,7 @@ time: 5
 
 Each fertilised ovule becomes one seed, so a fruit holds at most as many seeds as its ovary had ovules. Orchid fruits (and the parasites *Orobanche*, *Striga*) hold thousands of tiny seeds; a tiny *Ficus* seed becomes a huge tree.
 
-Meanwhile the **ovary** develops into the **fruit**, and the ovary wall becomes the **pericarp**. Fruits may be fleshy (guava, orange, mango) or dry (groundnut, mustard). In some species other floral parts, especially the **thalamus**, also form part of the fruit: these are **false fruits**, as in apple, strawberry and cashew. Most fruits come only from the ovary and are true fruits. Some species, like banana, form fruits without fertilisation; these **parthenocarpic** fruits are seedless, and parthenocarpy can also be induced with growth hormones.
+Meanwhile the **ovary** develops into the **fruit**, and the ovary wall becomes the **pericarp**. Fruits may be fleshy (guava, orange, mango) or dry (groundnut, mustard). In some species other floral parts, especially the **thalamus**, also form part of the fruit: these are **false fruits**, as in apple, strawberry and cashew. Most fruits come only from the ovary and are true fruits. Some species, like banana, form fruits without fertilisation; these **[[parthenocarpic|parthenocarpy]]** fruits are seedless, and parthenocarpy can also be induced with growth hormones.
 
 ```ng-compare
 id: ch01-dicot-vs-monocot-embryo
@@ -682,9 +757,9 @@ time: 5
 
 *NCERT 1.5 · Exercise Q18*
 
-A few plants, including some species of Asteraceae and grasses, form seeds **without fertilisation**. This is **apomixis**: a form of asexual reproduction that mimics sexual reproduction. It can happen in two ways. A diploid egg cell may form without reduction division and grow into an embryo without fertilisation. Or, as in many citrus and mango varieties, some **nucellar cells** around the embryo sac start dividing, push into the embryo sac and develop into embryos. Then one ovule holds several embryos; having more than one embryo in a seed is **polyembryony** (squeeze an orange seed and you can see several embryos of different sizes). Nucellar embryos arise from the mother's diploid cells by mitosis, so they are genetically identical to the parent: **clones**.
+A few plants, including some species of Asteraceae and grasses, form seeds **without fertilisation**. This is **[[apomixis]]**: a form of asexual reproduction that mimics sexual reproduction. It can happen in two ways. A diploid egg cell may form without reduction division and grow into an embryo without fertilisation. Or, as in many citrus and mango varieties, some **nucellar cells** around the embryo sac start dividing, push into the embryo sac and develop into embryos. Then one ovule holds several embryos; having more than one embryo in a seed is **[[polyembryony]]** (squeeze an orange seed and you can see several embryos of different sizes). Nucellar embryos arise from the mother's diploid cells by mitosis, so they are genetically identical to the parent: **[[clones|clone]]**.
 
-Why it matters: seed saved from a hybrid crop loses hybrid vigour because the characters **segregate**, so farmers must buy hybrid seed every year. Producing hybrid seed every year is costly, so hybrid seed is expensive for farmers. An apomictic hybrid would not segregate, so the same seed could be reused year after year; laboratories around the world are working to understand the genetics of apomixis and to transfer apomictic genes into hybrid varieties.
+Why it matters: seed saved from a hybrid crop loses hybrid vigour because the characters **segregate**, so farmers must buy hybrid seed every year. Producing it each year is costly, so hybrid seed is expensive. An apomictic hybrid would not segregate, so the same seed could be reused year after year; laboratories worldwide are trying to move apomictic genes into hybrid varieties.
 
 :::tip Apomixis vs parthenocarpy
 Apomixis gives a **seed** without fertilisation; parthenocarpy gives a **fruit** without fertilisation, and that fruit has no seeds.

@@ -173,6 +173,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-01 + ch-02 (latest rules):** Biology had no dictionary entries of its own: 49 were written here (flower parts, gametogenesis, cycle, pregnancy), so ch-03 (contraception, IVF) and ch-04 should reuse them first.
+- Biology has countable ideas that make good quick checks: 8 nuclei × n in the embryo sac, N + N/4 meioses for N seeds, cycle length − 14 for ovulation. Put the counting trap in the working.
+- "What does it stop?" (autogamy? geitonogamy?) as a two-tick fill teaches the outbreeding devices better than a list.
+- Put a dictionary link where the section teaches the word, not in the opening paragraph: start the search after the first `##` and skip `<aside>` lines.
+- ch-01 sits just under the 3 600-word limit: any new prose there needs an equal cut.
+- YouTube oEmbed: one id at a time between other work; if an id fails twice, leave the video out and name it in the run line.
 - **23 Dec 2026, Class 12 Maths ch-13 (latest rules):** conditional probability clicks as a picture of what is thrown away: 36 dots, ring the 5 with sum 6, fill the 2 that count. Give the "before" number too (11/36 → 2/5).
 - One unit square (strip width = chance of the cause, shaded height = chance on that route) teaches total probability and Bayes together: the answer is one block as a share of the shading.
 - A quick check that swaps E and F in two neighbouring rows shows that P(E | F) and P(F | E) differ better than a warning does.
