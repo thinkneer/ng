@@ -76,6 +76,7 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 - Ch 1 pollen-grain germ-pore leader moved to an actual gap in the exine.
 - Ch 1–3 interactive commit landed on main with the message "biology: rebuild index" (a rebase hiccup); content is correct.
 - Practical chapters renamed from `prac-…` to `ch-14`–`ch-19` (15 Nov evening): a named chapter id makes build-index number chapters per unit, which turned Ch 7 into "Ch 1" on cards. Keep every Biology chapter id in the `ch-NN` form.
+- **Latest-rules pass, Ch 1 + Ch 2 (23 Dec 2026).** "You need from earlier" boxes, a quick check in every section, 6 checked Khan Academy videos (Ch 1: pollen formation, embryo sac; Ch 2: spermatogenesis, luteal phase, cleavage and implantation, labour), 5 side notes (pollen allergy, undescended testis, luteal phase length, hCG strip, borrowed antibodies) and 31 dictionary links each. Next in this pass: Ch 3 + Ch 4.
 
 ## What's next
 1. **Practicals**: done for the 2026–27 list (5 experiments, 11 spots, project/record/exam day). Teachers decide locally which experiment is major and the project topic list; add any school-specific experiment as a new `prac-` chapter.

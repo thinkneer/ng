@@ -2,13 +2,31 @@
 
 Humans reproduce sexually and are viviparous: the baby develops inside the mother. This chapter walks through the whole sequence in order: the organs, how sperms and eggs are made, the monthly cycle that prepares the uterus, fertilisation and implantation, pregnancy, birth and milk. The examiner's favourites are the two gametogenesis flowcharts, the menstrual cycle with its hormones, and four diagrams: seminiferous tubule, ovary, sperm and the hormone graph.
 
+:::tip You need from earlier
+- **Meiosis I and II:** meiosis I separates homologous chromosomes, meiosis II separates chromatids (Class 11, Cell Cycle and Cell Division).
+- **Hypothalamus → pituitary → target gland:** how one hormone switches on another (Class 11, Chemical Coordination and Integration).
+- **Feedback:** a product that slows or speeds its own release (same chapter).
+- **Organs of the human reproductive system** at first look (Class 9–10, Reproduction).
+:::
+
 *Read alongside NCERT Biology, Chapter 2 (in your textbook, or [ncert.nic.in/textbook/pdf/lebo102.pdf](https://ncert.nic.in/textbook/pdf/lebo102.pdf)). Each section below names the NCERT section, figures and questions it explains.*
 
 ## The sequence of events
 
 *NCERT chapter opening · Exercise Q1*
 
-Reproductive events begin after **puberty**. In order they are: **gametogenesis** (making sperms and ova), **insemination** (transfer of sperms into the female genital tract), **fertilisation** (fusion of sperm and ovum to form a zygote), **cleavage and blastocyst formation**, **implantation** (the blastocyst attaches to the uterine wall), **gestation** (development of the embryo) and **parturition** (delivery of the baby). Sperm production goes on throughout a man's reproductive life, even into old age; in women, ovum production stops at about 50 years. The quick facts of Exercise Q1 all sit in this chain: humans reproduce sexually, are viviparous, fertilisation is internal, gametes are haploid and the zygote is diploid.
+Reproductive events begin after **puberty**. In order they are: **[[gametogenesis]]** (making sperms and ova), **insemination** (transfer of sperms into the female genital tract), **fertilisation** (fusion of sperm and ovum to form a zygote), **[[cleavage]] and [[blastocyst]] formation**, **[[implantation]]** (the blastocyst attaches to the uterine wall), **[[gestation]]** (development of the embryo) and **[[parturition]]** (delivery of the baby). Sperm production goes on throughout a man's reproductive life, even into old age; in women, ovum production stops at about 50 years. The quick facts of Exercise Q1 all sit in this chain: humans reproduce sexually, are [[viviparous]], fertilisation is internal, gametes are [[haploid]] and the zygote is diploid.
+
+```ng-fill
+id: ch02-events-in-order
+title: Name the event
+cols: What happens | Event
+row: Sperms are placed in the female tract | [[insemi­nation]]
+row: The nuclei of sperm and ovum fuse | [[fertili­sation]]
+row: The zygote divides into 2, 4, 8 cells | [[cleavage]]
+row: The blastocyst settles in the uterine wall | [[implan­tation]]
+row: The baby is delivered | [[partu­rition]]
+```
 
 **In one breath:** Gametogenesis → insemination → fertilisation → implantation → gestation → parturition, all beginning after puberty.
 
@@ -18,9 +36,11 @@ Reproductive events begin after **puberty**. In order they are: **gametogenesis*
 
 The male system lies in the pelvis and has a pair of testes, accessory ducts, accessory glands and the external genitalia.
 
-The **testes** hang outside the abdomen in a pouch, the **scrotum**. This is not an accident: the scrotum keeps the testes **2–2.5 °C below** the internal body temperature, and sperm formation needs that lower temperature. Each testis has a dense covering. Each adult testis is oval, about 4–5 cm long and 2–3 cm wide, and is divided into about **250 testicular lobules**. Each lobule holds **one to three** highly coiled **seminiferous tubules**, where sperms are made.
+The **testes** hang outside the abdomen in a pouch, the **[[scrotum]]**. This is not an accident: the scrotum keeps the testes **2–2.5 °C below** the internal body temperature, and sperm formation needs that lower temperature. Each testis has a dense covering. Each adult testis is oval, about 4–5 cm long and 2–3 cm wide, and is divided into about **250 testicular lobules**. Each lobule holds **one to three** highly coiled **seminiferous tubules**, where sperms are made.
 
-Each seminiferous tubule is lined by two kinds of cells: **male germ cells (spermatogonia)**, which divide to form sperms, and **Sertoli cells**, which **nourish the germ cells**. The spaces between tubules, the **interstitial spaces**, hold small blood vessels and the **interstitial or Leydig cells**, which make the male hormones, the **androgens**. Some immune cells are also present. So the testis has two jobs (Exercise Q4): making sperms and secreting androgens.
+Each seminiferous tubule is lined by two kinds of cells: **male germ cells (spermatogonia)**, which divide to form sperms, and **Sertoli cells**, which **nourish the germ cells**. The spaces between tubules, the **interstitial spaces**, hold small blood vessels and the **interstitial or Leydig cells**, which make the male [[hormones|hormone]], the **[[androgens|androgen]]**. Some immune cells are also present. So the testis has two jobs (Exercise Q4): making sperms and secreting androgens.
+
+<aside class="side-note"><b>Side note:</b> The testes form inside the abdomen of the foetus and normally move down into the scrotum by about the time of birth. If one stays up, it is too warm to make sperms well, though its Leydig cells still make androgens; a small operation early in childhood brings it down.</aside>
 
 ```ng-explain
 id: ch02-why-scrotum
@@ -56,7 +76,7 @@ part: 200, 140 | Blood vessel | In the interstitial space between tubules.
 part: 204, 172 | Leydig cells | Interstitial cells that secrete androgens under LH.
 ```
 
-Sperms travel through a chain of **accessory ducts**: seminiferous tubules → **rete testis** → **vasa efferentia** → **epididymis** (along the back of each testis) → **vas deferens**, which rises into the abdomen and loops over the urinary bladder. It receives the duct of the seminal vesicle and opens into the **urethra** as the **ejaculatory duct**. These ducts **store and transport** sperms. The urethra starts at the urinary bladder and runs through the **penis**, the male external genitalia, to its opening, the urethral meatus. The penis is made of special tissue that helps erection, which makes insemination possible; its enlarged tip, the glans penis, is covered by a loose fold of skin, the foreskin.
+Sperms travel through a chain of **accessory ducts**: seminiferous tubules → **rete testis** → **vasa efferentia** → **[[epididymis]]** (along the back of each testis) → **vas deferens**, which rises into the abdomen and loops over the urinary bladder. It receives the duct of the seminal vesicle and opens into the **urethra** as the **ejaculatory duct**. These ducts **store and transport** sperms. The urethra starts at the urinary bladder and runs through the **penis**, the male external genitalia, to its opening, the urethral meatus. The penis is made of special tissue that helps erection, which makes insemination possible; its enlarged tip, the glans penis, is covered by a loose fold of skin, the foreskin.
 
 The **accessory glands** are the paired **seminal vesicles**, one **prostate** and the paired **bulbourethral glands**. Their secretions form the **seminal plasma**, rich in **fructose, calcium and certain enzymes**. The bulbourethral secretion also lubricates the penis.
 
@@ -122,13 +142,13 @@ time: 6
 
 *NCERT 2.2 · Figures 2.3, 2.4 · Exercise Q3, Q4, Q15, Q16*
 
-The female system has a pair of ovaries, a pair of oviducts, the uterus, cervix, vagina and external genitalia in the pelvis, plus a pair of mammary glands. Together they support ovulation, fertilisation, pregnancy, birth and child care.
+The female system has a pair of ovaries, a pair of oviducts, the uterus, cervix, vagina and external genitalia in the pelvis, plus a pair of mammary glands. Together they support [[ovulation]], fertilisation, pregnancy, birth and child care.
 
 The **ovaries** are the primary female sex organs: they make the ovum and several steroid hormones (the ovarian hormones); those are the ovary's two jobs for Exercise Q4. One lies on each side of the lower abdomen. Each is 2–4 cm long, held to the pelvic wall and uterus by ligaments, and covered by a thin epithelium around the ovarian stroma, which has an outer **cortex** and inner **medulla**.
 
 Each **oviduct (fallopian tube)** is 10–12 cm long. Nearest the ovary is the funnel-shaped **infundibulum**, whose finger-like **fimbriae** collect the ovum after ovulation. Next comes the wider **ampulla**, then the narrow **isthmus**, which joins the uterus.
 
-The oviducts, uterus and vagina are the female **accessory ducts**. The single **uterus** (womb) is shaped like an inverted pear and held by ligaments to the pelvic wall. It opens into the vagina through the narrow **cervix**; the cervical canal and vagina together form the **birth canal**. The uterine wall has three layers: an outer thin **perimetrium**, a thick middle layer of smooth muscle, the **myometrium**, which contracts strongly during delivery, and an inner glandular **endometrium**, which goes through cyclic changes each month.
+The oviducts, uterus and vagina are the female **accessory ducts**. The single **uterus** (womb) is shaped like an inverted pear and held by ligaments to the pelvic wall. It opens into the vagina through the narrow **cervix**; the cervical canal and vagina together form the **birth canal**. The uterine wall has three layers: an outer thin **perimetrium**, a thick middle layer of smooth muscle, the **myometrium**, which contracts strongly during delivery, and an inner glandular **[[endometrium]]**, which goes through cyclic changes each month.
 
 The external genitalia are the **mons pubis** (a cushion of fatty tissue covered by skin and hair), the **labia majora** (fleshy folds around the vaginal opening), the **labia minora** (paired folds beneath them), the **hymen** (a membrane that often partly covers the vaginal opening) and the **clitoris** (a tiny finger-like structure where the labia minora meet, above the urethral opening).
 
@@ -218,13 +238,25 @@ svg: ref: notes#ch02-mammary-gland
 time: 4
 ```
 
+```ng-fill
+id: ch02-where-does-it-happen
+title: Which part does it?
+cols: Job | Part
+row: Collects the ovum after ovulation | [[fimbriae]]
+row: Fertilisation happens here | [[ampulla]]
+row: Contracts strongly at birth | [[myometrium]]
+row: Breaks down in menstruation | [[endometrium]]
+row: Secretes milk | [[alveoli of the mammary lobes]]
+row: Birth canal | [[cervical canal + vagina]]
+```
+
 **In one breath:** Ovaries (cortex + medulla) make ova and hormones; oviduct = infundibulum with fimbriae → ampulla → isthmus; uterine wall = perimetrium, myometrium, endometrium; milk path = alveoli → tubules → duct → ampulla → lactiferous duct.
 
 ## Spermatogenesis
 
 *NCERT 2.3 (spermatogenesis, sperm) · Figures 2.5, 2.6, 2.8a · Exercise Q6, Q7, Q8, Q9, Q15*
 
-**Spermatogenesis** begins at puberty. Spermatogonia on the inner wall of the seminiferous tubules multiply by mitosis. Each spermatogonium is diploid (46 chromosomes). Some of them become **primary spermatocytes** (2n), which undergo the first meiotic division to give two **secondary spermatocytes** (n = 23). These complete the second meiotic division to form four haploid **spermatids**. Spermatids change shape into **spermatozoa** by **spermiogenesis**. The sperm heads stay embedded in Sertoli cells until they are released from the tubules: this release is **spermiation**.
+**[[Spermatogenesis]]** begins at puberty. Spermatogonia on the inner wall of the seminiferous tubules multiply by mitosis. Each spermatogonium is diploid (46 chromosomes). Some of them become **primary spermatocytes** (2n), which undergo the first meiotic division to give two **secondary spermatocytes** (n = 23). These complete the second meiotic division to form four haploid **spermatids**. Spermatids change shape into **spermatozoa** by **[[spermiogenesis]]**. The sperm heads stay embedded in Sertoli cells until they are released from the tubules: this release is **spermiation**.
 
 ```ng-fill
 id: ch02-spermatogenesis-ploidy
@@ -243,7 +275,7 @@ The trigger at puberty is a rise in **GnRH** from the hypothalamus. GnRH makes t
 Spermiogenesis turns spermatids into sperms; spermiation releases sperms from the tubule. Different words, different steps.
 :::
 
-A sperm has a **head**, **neck**, **middle piece** and **tail**, all wrapped in a plasma membrane. The head holds an elongated haploid nucleus, capped in front by the **acrosome**, which is full of enzymes that help the sperm enter the ovum. The middle piece is packed with **mitochondria**, which supply energy for the tail's movement.
+A sperm has a **head**, **neck**, **middle piece** and **tail**, all wrapped in a plasma membrane. The head holds an elongated haploid nucleus, capped in front by the **[[acrosome]]**, which is full of enzymes that help the sperm enter the ovum. The middle piece is packed with **mitochondria**, which supply energy for the tail's movement.
 
 ```ng-figure
 id: ch02-sperm
@@ -270,6 +302,14 @@ part: 230, 55 | Tail | Lashes to move the sperm.
 
 A man releases about **200–300 million** sperms in one ejaculation. For normal fertility, at least **60%** must have normal shape and size and at least **40%** must show vigorous motility. Secretions of the epididymis, vas deferens, seminal vesicle and prostate are needed for sperm maturation and motility; seminal plasma plus sperms make **semen**. The working of all these ducts and glands is maintained by androgens.
 
+```ng-video
+id: ch02-video-spermatogenesis
+title: Spermatogenesis | Human Reproduction | Class XII | Biology | Khan Academy
+youtube: https://www.youtube.com/watch?v=JaNmph3LmqQ
+channel: Khan Academy India - English
+note: Then draw the flowchart from spermatogonium to sperm and write 46 or 23 beside every cell.
+```
+
 ```ng-mnemonic
 id: ch02-leydig-sertoli
 title: Which hormone acts on which cell?
@@ -285,15 +325,32 @@ svg: ref: notes#ch02-sperm
 time: 3
 ```
 
+```ng-numerical
+id: ch02-motile-sperms
+title: Counting vigorous swimmers
+question: A semen sample of {{V}} mL has {{c}} million sperms in each mL, and {{m}}% of them swim vigorously. How many million vigorous swimmers does the sample hold?
+var: V | 2 | 5 | 0.5
+var: c | 40 | 100 | 10
+var: m | 30 | 60 | 5
+let: S = V*c
+let: M = V*c*m/100
+answer: M
+unit: million
+tol: 1
+step: All sperms $={{V}}\times{{c}}={{S}}$ million.
+step: Vigorous swimmers $={{S}}\times\dfrac{ {{m}} }{100}=$ **{{M}} million**
+step: Now judge it: for normal fertility at least 40% must swim vigorously, and this sample has {{m}}%.
+```
+
 **In one breath:** Spermatogonium (2n) → primary spermatocyte (2n) → meiosis I → 2 secondary spermatocytes (n) → meiosis II → 4 spermatids → spermiogenesis → 4 sperms → spermiation. GnRH → LH (Leydig, androgens) and FSH (Sertoli, spermiogenesis).
 
 ## Oogenesis and the ovarian follicles
 
 *NCERT 2.3 (oogenesis) · Figures 2.7, 2.8b · Exercise Q12, Q13, Q14, Q16*
 
-**Oogenesis** starts before birth. In the foetal ovary, a couple of million **oogonia** form in each ovary, and **no more are added after birth**. They enter meiosis I and are **arrested in prophase I**; these are **primary oocytes**. Each primary oocyte gets a layer of **granulosa cells**, forming a **primary follicle**. Many follicles degenerate between birth and puberty, so at puberty only **60,000–80,000** primary follicles remain in each ovary.
+**[[Oogenesis]]** starts before birth. In the foetal ovary, a couple of million **oogonia** form in each ovary, and **no more are added after birth**. They enter meiosis I and are **arrested in prophase I**; these are **[[primary oocytes|oocyte]]**. Each primary oocyte gets a layer of **granulosa cells**, forming a **primary follicle**. Many follicles degenerate between birth and puberty, so at puberty only **60,000–80,000** primary follicles remain in each ovary.
 
-From puberty, follicles develop in steps. A primary follicle gains more granulosa layers and a new **theca** and becomes a **secondary follicle**. A fluid-filled cavity, the **antrum**, then appears and the theca splits into theca interna and theca externa: this is a **tertiary follicle**. Inside the tertiary follicle the primary oocyte grows and **completes meiosis I**. The division is **unequal**: one large haploid **secondary oocyte** keeps most of the food-rich cytoplasm and a tiny **first polar body** is pinched off (whether that polar body divides again or just degenerates is not known for certain). The tertiary follicle matures into a **Graafian follicle**, and the secondary oocyte forms a new membrane around itself, the **zona pellucida**. The Graafian follicle ruptures and releases the secondary oocyte (the ovum): this is **ovulation**. Meiosis II is completed only if a sperm enters.
+From puberty, follicles develop in steps. A primary follicle gains more granulosa layers and a new **theca** and becomes a **secondary follicle**. A fluid-filled cavity, the **antrum**, then appears and the theca splits into theca interna and theca externa: this is a **tertiary follicle**. Inside the tertiary follicle the primary oocyte grows and **completes meiosis I**. The division is **unequal**: one large haploid **secondary oocyte** keeps most of the food-rich cytoplasm and a tiny **first polar body** is pinched off (whether that polar body divides again or just degenerates is not known for certain). The tertiary follicle matures into a **Graafian follicle**, and the secondary oocyte forms a new membrane around itself, the **[[zona pellucida|zona-pellucida]]**. The Graafian follicle ruptures and releases the secondary oocyte (the ovum): this is **ovulation**. Meiosis II is completed only if a sperm enters.
 
 ```ng-figure
 id: ch02-ovary
@@ -393,14 +450,14 @@ time: 5
 
 *NCERT 2.4 · Figure 2.9 · Exercise Q15, Q17, Q20, Q21*
 
-The reproductive cycle of female primates (monkeys, apes, humans) is the **menstrual cycle**. The first menstruation, at puberty, is **menarche**. Cycles repeat about every **28/29 days**, and one ovum is released in the middle of each cycle. It has four phases:
+The reproductive cycle of female primates (monkeys, apes, humans) is the **menstrual cycle**. The first [[menstruation]], at puberty, is **[[menarche]]**. Cycles repeat about every **28/29 days**, and one ovum is released in the middle of each cycle. It has four phases:
 
 1. **Menstrual phase** (days 1–5, lasting 3–5 days): the endometrium and its blood vessels break down and flow out. This happens only if the ovum was **not fertilised**. Missing a period may mean pregnancy, though stress or poor health can also cause it.
-2. **Follicular (proliferative) phase**: primary follicles grow into a mature Graafian follicle while the endometrium **regenerates** by proliferation. **LH and FSH rise gradually**, stimulating follicle growth and **estrogen** secretion by the growing follicles.
+2. **Follicular (proliferative) phase**: primary follicles grow into a mature Graafian follicle while the endometrium **regenerates** by proliferation. **LH and FSH rise gradually**, stimulating follicle growth and **[[estrogen]]** secretion by the growing follicles.
 3. **Ovulatory phase** (about day 14): LH and FSH reach their **peak**. The rapid mid-cycle rise of LH, the **LH surge**, makes the Graafian follicle rupture and release the ovum.
-4. **Luteal (secretory) phase**: what remains of the Graafian follicle becomes the **corpus luteum**, which secretes large amounts of **progesterone**. Progesterone **maintains the endometrium**, which is needed for implantation and pregnancy. If there is no fertilisation, the corpus luteum degenerates, the endometrium breaks down, and menstruation begins the next cycle.
+4. **Luteal (secretory) phase**: what remains of the Graafian follicle becomes the **[[corpus luteum|corpus-luteum]]**, which secretes large amounts of **[[progesterone]]**. Progesterone **maintains the endometrium**, which is needed for implantation and pregnancy. If there is no fertilisation, the corpus luteum degenerates, the endometrium breaks down, and menstruation begins the next cycle.
 
-During pregnancy all these events stop and there is no menstruation. Cycles stop at about 50 years: **menopause**. Cyclic menstruation, from menarche to menopause, is a sign of a normal reproductive phase.
+During pregnancy all these events stop and there is no menstruation. Cycles stop at about 50 years: **[[menopause]]**. Cyclic menstruation, from menarche to menopause, is a sign of a normal reproductive phase.
 
 Counting eggs (Exercise Q20, Q21): a human ovary releases **one ovum a month**. Identical twins come from that one egg (one zygote that splits), so still one; fraternal twins need **two** eggs, each fertilised by its own sperm. A dog that had 6 puppies released at least six eggs, one per puppy (assuming none were identical).
 
@@ -427,6 +484,16 @@ part: 270, 120 | Progesterone | From the corpus luteum; maintains the endometriu
 part: 105, 168 | Endometrium | Breaks down in days 1–5, regenerates, then thickens.
 part: 180, 188 | Ovulation | About day 14, between the follicular and luteal phases.
 ```
+
+```ng-video
+id: ch02-video-luteal
+title: Reproductive cycle graph - Luteal phase | NCLEX-RN | Khan Academy
+youtube: https://www.youtube.com/watch?v=uA7Xny276sk
+channel: khanacademymedicine
+note: Then sketch the progesterone curve for days 14–28 twice: once with no pregnancy, once with an embryo implanted.
+```
+
+<aside class="side-note"><b>Side note:</b> Not every cycle is 28 days. The luteal phase stays close to 14 days, the life of the corpus luteum; it is the follicular phase that is longer or shorter. So ovulation is best counted backwards, about 14 days before the next period. It is an estimate: stress or illness can shift it.</aside>
 
 **Menstrual hygiene** matters: bathe regularly, use sanitary napkins or clean home-made pads and change them about every 4–5 hours, wrap used ones in paper before disposal (never into drains or the open), and wash hands afterwards.
 
@@ -457,6 +524,20 @@ title: Order of the phases
 trick: **M**ummy **F**ries **O**nion **L**adoos
 meaning: **M**enstrual → **F**ollicular → **O**vulatory → **L**uteal.
 prompt: Name the four phases of the menstrual cycle in order.
+```
+
+```ng-numerical
+id: ch02-ovulation-day
+title: Which day is ovulation?
+question: A woman's cycles are regularly {{L}} days long. If the luteal phase lasts 14 days, on about which day of the cycle does ovulation happen?
+var: L | 24 | 35 | 1
+let: D = L - 14
+answer: D
+dp: 0
+tol: 0.1
+step: Ovulation starts the luteal phase, so count **back** 14 days from the end of the cycle.
+step: Day $={{L}}-14=$ **{{D}}**
+step: "Day 14" is right only when the cycle is 28 days long.
 ```
 
 **In one breath:** Menstrual (endometrium breaks down) → follicular (follicle grows, endometrium regenerates, estrogen) → ovulation on about day 14 (LH surge) → luteal (corpus luteum, progesterone). No fertilisation → corpus luteum degenerates → menstruation.
@@ -543,6 +624,14 @@ lines: 3
 answer: Fertilisation needs the ovum and sperms to reach the ampulla at the same time. An ovum is released only once in a cycle, so on most days no ovum is waiting when the sperms arrive.
 ```
 
+```ng-video
+id: ch02-video-implantation
+title: Cleavage and Implantation | Human Reproduction | Class 12 | Zoology | Telangana | Khan Academy
+youtube: https://www.youtube.com/watch?v=t0usUi-Td6c
+channel: Khan Academy India - English
+note: Then draw the 2-cell, 4-cell, morula and blastocyst stages in a row and label the trophoblast and inner cell mass.
+```
+
 ```ng-compare
 id: ch02-trophoblast-vs-icm
 title: Trophoblast vs inner cell mass
@@ -569,11 +658,13 @@ step: The morula becomes a **blastocyst** and its trophoblast embeds in the endo
 
 *NCERT 2.6 · Figure 2.12*
 
-After implantation, finger-like **chorionic villi** grow out of the trophoblast and are surrounded by uterine tissue and maternal blood. The villi and uterine tissue interlock to form the **placenta**, the structural and functional link between the foetus and the mother. It supplies oxygen and nutrients, removes carbon dioxide and waste, and is joined to the embryo by the **umbilical cord**.
+After implantation, finger-like **chorionic villi** grow out of the trophoblast and are surrounded by uterine tissue and maternal blood. The villi and uterine tissue interlock to form the **[[placenta]]**, the structural and functional link between the [[foetus]] and the mother. It supplies oxygen and nutrients, removes carbon dioxide and waste, and is joined to the embryo by the **umbilical cord**.
 
 The placenta is also an endocrine organ. It makes **hCG** (human chorionic gonadotropin), **hPL** (human placental lactogen), estrogens and progestogens. Late in pregnancy the **ovary** secretes **relaxin**. hCG, hPL and relaxin are made **only during pregnancy**. Levels of estrogens, progestogens, cortisol, prolactin and thyroxine also rise several fold, supporting foetal growth, the mother's metabolic changes and the pregnancy itself.
 
-Right after implantation the inner cell mass forms an outer **ectoderm** and inner **endoderm**, and soon a **mesoderm** between them; these three layers give rise to all tissues. The inner cell mass contains **stem cells** that can give rise to all tissues and organs.
+<aside class="side-note"><b>Side note:</b> hCG acts like LH: it keeps the corpus luteum alive, so progesterone stays high and no period comes. It passes into the urine, and a home pregnancy strip is simply a line of antibodies that catch hCG.</aside>
+
+Right after implantation the inner cell mass forms an outer **ectoderm** and inner **endoderm**, and soon a **mesoderm** between them; these three layers give rise to all tissues. The inner cell mass contains **[[stem cells|stem-cell]]** that can give rise to all tissues and organs.
 
 ```ng-figure
 id: ch02-foetus-uterus
@@ -626,9 +717,11 @@ prompt: Which three hormones are made only during pregnancy?
 
 *NCERT 2.7 · Exercise Q18*
 
-Human pregnancy lasts about **9 months** (the gestation period). At its end, strong uterine contractions push the baby out: this is **parturition**. It is set off by a neuroendocrine mechanism. Signals from the fully developed foetus and the placenta cause mild uterine contractions, the **foetal ejection reflex**. This triggers release of **oxytocin** from the mother's pituitary. Oxytocin makes the uterine muscle contract more strongly, which causes still more oxytocin release, and the cycle builds until the baby is pushed out through the birth canal. The placenta is expelled soon after. (This is why doctors may inject oxytocin to induce labour.) For Exercise Q18, name the hormones NCERT lists: **cortisol, estrogens and oxytocin**.
+Human pregnancy lasts about **9 months** (the gestation period). At its end, strong uterine contractions push the baby out: this is **parturition**. It is set off by a neuroendocrine mechanism. Signals from the fully developed foetus and the placenta cause mild uterine contractions, the **foetal ejection reflex**. This triggers release of **[[oxytocin]]** from the mother's pituitary. Oxytocin makes the uterine muscle contract more strongly, which causes still more oxytocin release, and the cycle builds until the baby is pushed out through the birth canal. The placenta is expelled soon after. (This is why doctors may inject oxytocin to induce labour.) For Exercise Q18, name the hormones NCERT lists: **cortisol, estrogens and oxytocin**.
 
-The mammary glands differentiate during pregnancy and start producing milk towards its end: this is **lactation**. The milk of the first few days, **colostrum**, contains several antibodies that help the newborn build resistance, so breastfeeding in the early months is strongly recommended.
+The mammary glands differentiate during pregnancy and start producing milk towards its end: this is **lactation**. The milk of the first few days, **[[colostrum]]**, contains several antibodies that help the newborn build resistance, so breastfeeding in the early months is strongly recommended.
+
+<aside class="side-note"><b>Side note:</b> A newborn has two sets of borrowed antibodies. IgG crossed the placenta before birth and guards the blood; IgA comes in colostrum and coats the lining of the gut. Both are passive immunity (Ch 7): ready at once, but gone within months.</aside>
 
 ```ng-steps
 id: ch02-parturition
@@ -637,6 +730,21 @@ step: The fully developed foetus and the placenta trigger mild uterine contracti
 step: This makes the mother's **pituitary release oxytocin**.
 step: Oxytocin causes **stronger uterine contractions**, which trigger **more oxytocin** (positive feedback).
 step: The baby is pushed out through the birth canal; the **placenta** follows soon after.
+```
+
+```ng-video
+id: ch02-video-labour
+title: Labor (parturition) | Reproductive system physiology | NCLEX-RN | Khan Academy
+youtube: https://www.youtube.com/watch?v=GxQAAqRzwNw
+channel: khanacademymedicine
+note: Then draw the oxytocin loop as a circle of arrows and mark the one event that stops it.
+```
+
+```ng-explain
+id: ch02-why-loop-stops
+prompt: In three lines, explain why oxytocin release keeps rising during birth, and what finally stops it.
+lines: 3
+answer: Contractions trigger oxytocin, and oxytocin makes the contractions stronger, so each round raises the next: positive feedback. When the baby has been delivered, the signals from the foetus and the stretched birth canal end, so the loop stops.
 ```
 
 **In one breath:** Foetal ejection reflex → oxytocin → stronger contractions → more oxytocin → birth; placenta follows. Colostrum, the first milk, carries antibodies for the newborn.
