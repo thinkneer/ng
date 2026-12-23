@@ -18,8 +18,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 ## Progress (board-date order)
 
 ### Physics (16 Feb)
-- [ ] physics ch-01 Electric Charges and Fields
-- [ ] physics ch-02 Electrostatic Potential and Capacitance
+- [x] physics ch-01 Electric Charges and Fields
+- [x] physics ch-02 Electrostatic Potential and Capacitance
 - [ ] physics ch-03 Current Electricity
 - [ ] physics ch-04 Moving Charges and Magnetism
 - [ ] physics ch-05 Magnetism and Matter
