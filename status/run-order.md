@@ -2,7 +2,7 @@
 
 _Admin decision, 18 Dec 2026 (Niyaz): "ensure no two runs overlap … delay next run until current run is completed and 20 mins are done, even if it means delaying the 10th deadline". Lean plan of 17 Dec: NCERT (student content) hourly; the admin-only books one chapter a day each._
 
-_23 Dec 2026 (Niyaz): only the NCERT run is on, **every 2 hours**; the 4-hourly requests run is paused, and the daily and weekly runs below stay off. The slots table is from 18 Dec, for when they return._
+_23 Dec 2026 (Niyaz): the NCERT run is on, **every 2 hours**, and beside it, until its list is finished, "ng: Likely board questions, Class 12" at 0:07, 6:07, 12:07 and 18:07 Dubai time (longest wait 45 min; `status/class-12/likely-2027/`); the 4-hourly requests run is paused, and the daily and weekly runs below stay off. The slots table is from 18 Dec, for when they return._
 
 ## The rule (step 0 of every scheduled task's prompt)
 Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writes and pushes to shared branches), so they take turns through the project's thread list:
