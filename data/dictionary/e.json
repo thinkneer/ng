@@ -2026,6 +2026,31 @@
    ]
   },
   {
+   "id": "exponential-decay",
+   "word": "exponential decay",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-spuh-NEN-shul di-KAY",
+   "short": "shrinking by the same factor in each equal time",
+   "senses": [
+    {
+     "meaning": "A fall in which the rate of decrease is proportional to the amount left, so the amount is multiplied by the same factor (less than 1) in each equal interval: N = N₀ e^(−kt).",
+     "example": "A drug that halves in the blood every 4 hours shows exponential decay.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "exponential growth"
+   ],
+   "related": [
+    "exponential-growth",
+    "half-life"
+   ]
+  },
+  {
    "id": "externality",
    "word": "externality",
    "kind": "term",
@@ -4318,7 +4343,8 @@
      "example": "Bacteria doubling every hour show exponential growth: 30, 60, 120, 240.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

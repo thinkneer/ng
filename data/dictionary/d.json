@@ -461,6 +461,29 @@
    ]
   },
   {
+   "id": "degree-of-a-differential-equation",
+   "word": "degree of a differential equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-GREE",
+   "short": "the power of the highest derivative, once the equation is a polynomial in derivatives",
+   "senses": [
+    {
+     "meaning": "The power of the highest-order derivative, after the equation has been written as a polynomial in its derivatives. If that cannot be done, the degree is not defined.",
+     "example": "(y″)³ + (y′)⁴ + y = 0 has degree 3, the power of y″.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "A derivative inside sin, log or an exponent means \"not defined\", not 1.",
+   "related": [
+    "order-of-a-differential-equation",
+    "degree"
+   ]
+  },
+  {
    "id": "dehumanisation",
    "word": "dehumanisation",
    "kind": "word",
@@ -1306,6 +1329,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "An equation that contains a derivative of an unknown function. Solving it means finding the function itself, not a number.",
+     "example": "dy/dx = 2x is a differential equation; its solution is y = x² + C.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "origin": "Latin differentia, 'difference': equations about tiny differences.",
@@ -1508,6 +1539,51 @@
    "origin": "Latin directus, 'straight': the words come straight from the speaker.",
    "related": [
     "reported-speech"
+   ]
+  },
+  {
+   "id": "direction-cosines",
+   "word": "direction cosines",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-REK-shun KOH-synz",
+   "short": "the cosines l, m, n of the angles made with the three axes",
+   "senses": [
+    {
+     "meaning": "The cosines l, m, n of the angles that a vector makes with the positive x-, y- and z-axes. They satisfy l² + m² + n² = 1.",
+     "example": "The direction cosines of 2î + 3ĵ + 6k̂ are 2/7, 3/7 and 6/7.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Divide direction ratios by the magnitude to get them.",
+   "related": [
+    "direction-ratios",
+    "unit-vector"
+   ]
+  },
+  {
+   "id": "direction-ratios",
+   "word": "direction ratios",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-REK-shun RAY-shee-ohz",
+   "short": "any three numbers in proportion to the direction cosines",
+   "senses": [
+    {
+     "meaning": "Three numbers proportional to the direction cosines of a vector or line. The components of a vector are one set of its direction ratios.",
+     "example": "2, 3, 6 and 4, 6, 12 are direction ratios of the same direction.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "direction-cosines",
+    "component"
    ]
   },
   {
@@ -2020,6 +2096,31 @@
     "lie dormant"
    ],
    "origin": "French dormir, 'to sleep' (dormitory)."
+  },
+  {
+   "id": "dot-product",
+   "word": "dot product",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DOT PROD-ukt",
+   "short": "a product of two vectors that gives a number: |a||b| cos θ",
+   "senses": [
+    {
+     "meaning": "The number |a||b| cos θ, also found by multiplying matching components and adding. It measures how far two vectors point the same way, and it is 0 when they are perpendicular.",
+     "example": "The dot product of î + 2ĵ and 3î + ĵ is 3 + 2 = 5.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "scalar product"
+   ],
+   "related": [
+    "cross-product",
+    "projection"
+   ]
   },
   {
    "id": "doublet",
@@ -3497,7 +3598,8 @@
      "example": "The two diagonals of a rectangle are equal and cut each other in half.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

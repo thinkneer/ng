@@ -515,6 +515,29 @@
    "origin": "Latin linea, 'line': a line of descent."
   },
   {
+   "id": "linear-differential-equation",
+   "word": "linear differential equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-ur",
+   "short": "an equation of the form dy/dx + Py = Q",
+   "senses": [
+    {
+     "meaning": "A first-order equation that can be written dy/dx + Py = Q, where P and Q are functions of x only or constants. It is solved with an integrating factor.",
+     "example": "dy/dx + y/x = x² is linear, with P = 1/x and Q = x².",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Make the coefficient of dy/dx equal to 1 before reading P.",
+   "related": [
+    "integrating-factor",
+    "homogeneous-differential-equation"
+   ]
+  },
+  {
    "id": "linguistic-chauvinism",
    "word": "linguistic chauvinism",
    "kind": "term",

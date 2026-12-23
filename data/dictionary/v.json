@@ -127,6 +127,28 @@
    ]
   },
   {
+   "id": "variables-separable",
+   "word": "variables separable",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "VAIR-ee-uh-bulz SEP-ruh-bul",
+   "short": "every y can go with dy and every x with dx",
+   "senses": [
+    {
+     "meaning": "A type of differential equation in which all the terms in y can be moved to one side with dy and all the terms in x to the other side with dx, so that each side can be integrated on its own.",
+     "example": "dy/dx = xy is of the variables separable type: dy/y = x dx.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "homogeneous-differential-equation",
+    "linear-differential-equation"
+   ]
+  },
+  {
    "id": "variety",
    "word": "variety",
    "kind": "term",
@@ -887,7 +909,8 @@
      "example": "In 30x + 20y + 10 the variables are x and y.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -982,6 +1005,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "A quantity with magnitude and direction, written in components as xî + yĵ + zk̂.",
+     "example": "3î − 2ĵ + 6k̂ is a vector of magnitude 7.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],

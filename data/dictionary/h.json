@@ -1355,6 +1355,30 @@
    "origin": "Latin homo (hominis), 'human being'."
   },
   {
+   "id": "homogeneous-differential-equation",
+   "word": "homogeneous differential equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "hoh-muh-JEE-nee-us",
+   "short": "dy/dx depends only on the ratio y/x",
+   "senses": [
+    {
+     "meaning": "An equation dy/dx = F(x, y) in which F does not change when x and y are both multiplied by the same number, so that F depends only on y/x. The substitution y = vx makes it separable.",
+     "example": "dy/dx = (x + y)/x is homogeneous, because the right side is 1 + y/x.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek homos 'same' + genos 'kind': every term is of the same degree.",
+   "tip": "Show F(λx, λy) = F(x, y); that line earns marks.",
+   "related": [
+    "variables-separable",
+    "linear-differential-equation"
+   ]
+  },
+  {
    "id": "homogeneous-mixture",
    "word": "homogeneous mixture",
    "kind": "term",
