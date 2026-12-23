@@ -39,6 +39,10 @@ const good = (x) => x.title === 'A river town learns to live with floods' && x.a
 const CASES = [
   ['paragraphs in <p>', shape((t) => `<p>${t}</p>`), good],
   ['paragraphs as bare <div>s', shape((t) => `<div>${t}</div>`), good],
+  ['the opening in a box before the text, writer only in the page data, site name in the title',
+    shape((t) => `<p>${t}</p>`).replace('"NewsArticle"', '"WebPage"').replace('live with floods">', 'live with floods | Example Daily">')
+      .replace('<div class="content">', `<div class="intro"><p><p>Opening. ${LINE} Nobody had asked for it, and nobody wanted to go back.</p><div>Published on 1 December 2026 at 10:00 am by A Writer, updated on 2 December 2026 at 11:30 am, checked by An Editor of the desk, reading time 3 minutes</div><p>Share this story</p><button>Show full article</button></div><div class="content">`),
+    (x) => good(x) && x.blocks[0].t.startsWith('Opening.') && !/Share this|Show full|reading time/.test(x.blocks.map((b) => b.t).join(' '))],
   ['a paid article is marked paid', shape((t) => `<p>${t}</p>`, { ld: ',"isAccessibleForFree":"False"' }), (x) => x.paid],
   ['a "checking your browser" page has no article', '<title>Just a moment...</title><p>Checking your browser before you go on</p>', (x) => x.words < 120],
 ];
