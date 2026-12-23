@@ -30,7 +30,7 @@ function shelf() {
         <input id="art-note" class="req__note" type="text" maxlength="300" placeholder="e.g. explain the background first" autocomplete="off">
         <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Add article</button></div>
       </form>
-      <p class="t-footnote t-2 mt-3">Each article is cleaned and saved here for you to read. It joins your daily read, for you only. The runs that write our notes are paused for now, so new links wait for theirs.</p>
+      <p class="t-footnote t-2 mt-3">Each article is cleaned and saved here for you to read. It joins your daily read, for you only. Our notes come with a later run, usually within 4 hours by day.</p>
       <div id="art-list" class="mt-4">${raw('<div class="skeleton" style="height:4rem"></div>')}</div>`,
     async mount(el) {
       const box = el.querySelector('#art-list'), form = el.querySelector('#art-add'), btn = form.querySelector('button');
@@ -87,7 +87,7 @@ function item(a, topics) {
       ${a.note ? `<span class="req-row__note">“${esc(a.note)}”</span>` : ''}
       ${a.status === 'failed' ? `<span class="req-row__note t-2">No notes: ${esc(a.result || 'the article could not be read')}</span>` : ''}
       <span class="art-row__acts"><a class="btn btn--secondary btn--sm" href="#/articles/${esc(a.id)}/read">${a.saved ? 'Read article' : 'Get article'}</a>
-        ${a.status === 'done' ? `<a class="btn btn--unit btn--sm" href="#/articles/${esc(a.id)}">Our notes</a>` : a.status === 'open' ? '<span class="t-footnote t-2">Notes: waiting</span>' : `<button class="btn btn--plain btn--sm" type="button" data-act="again" data-id="${esc(a.id)}">Try again</button>`}
+        ${a.status === 'done' ? `<a class="btn btn--unit btn--sm" href="#/articles/${esc(a.id)}">Our notes</a>` : a.status === 'open' ? '<span class="t-footnote t-2">Notes: on the way</span>' : `<button class="btn btn--plain btn--sm" type="button" data-act="again" data-id="${esc(a.id)}">Try again</button>`}
         ${topics.length ? `<select class="art-topic" data-topic="${esc(a.id)}" aria-label="Topic of ${esc(nameOf(a))}"><option value="">Topic: not sorted yet</option>${topics.map((t) => `<option value="${t.id}"${t.id === a.topic ? ' selected' : ''}>${esc(t.name)}</option>`).join('')}</select>` : ''}
         <button class="btn btn--plain btn--sm" type="button" data-act="remove" data-id="${esc(a.id)}">Remove</button></span>
     </span></div>`;
@@ -107,7 +107,7 @@ async function read(a, kind, { title, by, foot, node }) {
 }
 
 async function notes(a) {
-  if (a.status !== 'done') return { title: nameOf(a), tab: 'more', back: '#/articles', html: emptyState({ icon: 'note', title: a.status === 'open' ? 'No notes yet' : 'No notes on this one', text: a.status === 'open' ? 'The runs that write notes are paused for now. You can read the article meanwhile.' : a.result, action: `<a class="btn btn--secondary" href="#/articles/${a.id}/read">Read article</a>` }) };
+  if (a.status !== 'done') return { title: nameOf(a), tab: 'more', back: '#/articles', html: emptyState({ icon: 'note', title: a.status === 'open' ? 'No notes yet' : 'No notes on this one', text: a.status === 'open' ? 'They come with a later run, usually within 4 hours by day. You can read the article meanwhile.' : a.result, action: `<a class="btn btn--secondary" href="#/articles/${a.id}/read">Read article</a>` }) };
   const { renderMarkdown } = await import('../markdown.js');
   return read(a, 'notes', { title: nameOf(a), by: byline(a), node: await renderMarkdown(a.body, { unitColour: COLOUR, eager: true }),
     foot: `<a class="btn btn--unit btn--sm" href="#/articles/${a.id}/read">Read article</a>${outside(a.url, 'Open the website')}` });
