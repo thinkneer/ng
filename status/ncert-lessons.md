@@ -173,3 +173,8 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, about-kaveri (book-name page):** search the prelims PDF for the book's name first; here it never explains it, so the page teaches "the name suggests…" and makes that a trap tip.
+- A book-name page works best as one structural picture: units = tributaries, each beginning as two threads (prose, poem). The same picture is the ng-draw, a card and the 3-mark answer.
+- Sketch maps: plot true longitude and latitude in a small script, with a spline for the river and the coast; keep only 3–4 text labels and let the pins name the places.
+- Look for the link between two books: Bharati's song swaps Ganga wheat for Kaveri betel leaves, so the next page (about-ganga) can answer it from the other side.
+- Name origins of rivers are disputed: teach them as legends, never as fact.

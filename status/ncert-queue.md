@@ -134,7 +134,6 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 **Next lane:** Class 10 (see *Order now* at the top of this file).
 
 ## Claimed
-- Class 9 english about-kaveri · 2026-12-23 05:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -232,7 +231,7 @@ _Niyaz: "for each english or hindi book write a short introduction on book name 
 
 ## Class 10 (lane C): every subject
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
-- [ ] about-kaveri (Class 9 English, book-name page, backfill)
+- [x] about-kaveri (Class 9 English, book-name page, backfill) · 23 Dec 2026
 - [ ] about-ganga (Class 9 Hindi, book-name page, backfill)
 - [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
 - [ ] about-vistas (Class 12 English Core, book-name page, backfill)
@@ -441,3 +440,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-18 13:27 UTC · Class 12 · Priority 2: maths ch-01 + ch-02 latest rules · 2 You need from earlier boxes, 5 quick checks (ch-01: which-property-fails fill, one-one/onto fill; ch-02: why-restrict explain, cos⁻¹ of a negative, domain end point), R/S/T compare → 3-column fill (phone width), 38 dictionary links (24 new maths entries + Class 12 on 10 reused senses) · videos 5 for all (Khan Academy: relations, onto/one-one, arcsin, arcsin/arccos graphs, arccos) / 1 admin-only (MIT OCW equivalence relations) / 0 X cards (none credible) · timeline already 2 + 1 · next: maths ch-03 + ch-04
 - 2026-12-18 14:55 UTC · Class 12 · Priority 2: maths ch-03 + ch-04 latest rules · 2 You need from earlier boxes, 4 quick checks (ch-03: name-the-matrix fill, symmetric/skew split fill; ch-04: |adj A| numerical, 2×2 matrix-method numerical), ch-04 AB=I worked example restacked row by row (phone width), one-word recall front fixed, 34 dictionary links (20 new maths entries + scalar maths sense + Class 12 on 6 reused senses) · videos 7 for all (Khan Academy: intro to matrices, matrix product, transpose, 3×3 determinant, minors and cofactors, adjugate, matrix equation) / 0 admin-only / 0 X cards (none credible) · timeline already 2 + 1 · next: maths ch-05 + ch-06
 - 2026-12-18 15:27 UTC · Class 12 · Priority 2: maths ch-05 + ch-06 latest rules · 2 You need from earlier boxes, 9 quick checks (ch-05: continuous/differentiable fill, chain-rule, implicit, xˣ and parametric numericals, clear-the-fraction explain; ch-06: increasing fill, local-max and absolute-max numericals), 2 graph y labels and 1 card back fixed for phone, 39 dictionary links (19 new maths entries + 5 Class 12 senses + Class 12 on 7 reused senses) · videos 6 for all (Khan Academy: differentiability graphical, chain rule, implicit differentiation, falling ladder, second derivative test, box volume) / 0 admin-only / 0 X cards (none credible) · timeline already had events · next: maths ch-07 + ch-08
+- 2026-12-23 05:26 UTC · Class 10 lane · Class 9 english about-kaveri (book-name page; prelims iebe1ps read, no reason for the name given there) · 5 sections, sketch map of the real river from true coordinates with 6 pins, "eight units, one river" figure (each stream = a prose + a poem thread) + `ng-draw`, Bharati discovery note, 10 cards (one drawing per unit), 8 questions, 3 new dictionary entries (Kaveri, tributary, confluence), 2 timeline events; no recipe or videos needed · next: about-ganga (Class 9 Hindi)
