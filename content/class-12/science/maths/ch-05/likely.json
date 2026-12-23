@@ -1,0 +1,72 @@
+{
+  "note": "The last one came in both 2024 and 2025. Put x = sin A, y = sin B.",
+  "questions": [
+    {
+      "id": "lk-01",
+      "ask": "Find k so that f(x) = (1 − cos 4x)/x² for x ≠ 0, f(0) = k is continuous. Is |x − 5| differentiable at 5?",
+      "marks": "1 or 2",
+      "seen": [
+        "2017",
+        "2020",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "k = 8; no"
+    },
+    {
+      "id": "lk-02",
+      "ask": "If y = (sin⁻¹x)², show that (1 − x²)y₂ − x y₁ = 2.",
+      "marks": "3 or 5",
+      "seen": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2023",
+        "2026"
+      ],
+      "stars": 3
+    },
+    {
+      "id": "lk-03",
+      "ask": "Find dy/dx: y = xˣ + (sin x)^(cos x); or xʸ + yˣ = aᵇ.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2019",
+        "2020",
+        "2024",
+        "SQP"
+      ],
+      "stars": 3
+    },
+    {
+      "id": "lk-04",
+      "ask": "x = a(θ − sin θ), y = a(1 − cos θ). Find d²y/dx² at θ = π/2.",
+      "marks": "2 or 3",
+      "seen": [
+        "2018",
+        "2020",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "−1/a"
+    },
+    {
+      "id": "lk-05",
+      "ask": "If √(1 − x²) + √(1 − y²) = a(x − y), prove that dy/dx = √[(1 − y²)/(1 − x²)].",
+      "marks": "3 or 5",
+      "seen": [
+        "2024",
+        "2025"
+      ],
+      "stars": 1
+    }
+  ]
+}

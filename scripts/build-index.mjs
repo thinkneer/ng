@@ -35,6 +35,7 @@ const TODAY = process.env.NG_TODAY || new Date().toISOString().slice(0, 10);
 const missingCards = {}; // subject path → [chapter ids]
 const cardMnemonics = [];
 const memory = {}; // "<subject>/<chapter>" → memory tricks (ng-mnemonic blocks + mnemonic cards) → data/memory.json
+const likely = {}; // class → stream → subject → chapter → its likely.json → data/likely.json
 
 /** Prose only: interactive blocks and inline SVG drawings don't count towards length or reading time. */
 function proseOf(text) { return text.replace(/^```ng-[a-z]+[\s\S]*?^```\s*$/gm, ' ').replace(/<svg[\s\S]*?<\/svg>/g, ' '); }
@@ -406,6 +407,16 @@ if (classes) {
                   // Sheets (technical extras, 10 Dec 2026): derivation sheets + famous problems, printable, no blocks
                   const shPath = join(chDir, 'sheets.md');
                   if (existsSync(shPath)) { outCh.items.sheets = true; outCh.sheets = checkSheets(shPath); }
+                  // Likely board questions (CLAUDE.md §4i): kept with the chapter, gathered into data/likely.json
+                  const lkPath = join(chDir, 'likely.json');
+                  if (existsSync(lkPath)) {
+                    const lk = readJSON(lkPath);
+                    if (lk && validate('likely', lkPath, lk)) {
+                      checkLikely(lkPath, lk, chDir);
+                      outCh.items.likely = true; outCh.likely = lk.questions.length;
+                      ((((likely[cls.id] ||= {})[stream.id] ||= {})[subj.id] ||= {})[ch.id] = lk);
+                    }
+                  }
                   // Full text (CLAUDE.md §4f): the whole original work, public domain / open licence only
                   const ftPath = join(chDir, 'fulltext.md');
                   if (existsSync(ftPath)) {
@@ -647,6 +658,18 @@ function checkNotes(path, verbatim = false) {
   // discovery cards and side notes (CLAUDE.md §4h) sit beside the explanation, like blocks: not counted as reading words
   const words = (text.replace(/<aside class="(?:discovery|side-note)[^"]*"[^>]*>[\s\S]*?<\/aside>/g, ' ').match(/\S+/g) || []).length;
   if (words > 3600 && !verbatim) warn(path, `notes is ${words} words; consider splitting the h2 groups (guide: 1500–3000)`);
+}
+
+/** likely.json: ids once each, plain text, and a full answer that exists in the chapter's question bank. */
+function checkLikely(path, lk, chDir) {
+  const seen = new Set(), bank = join(chDir, 'questions.json');
+  const ids = existsSync(bank) ? new Set((readJSON(bank) || []).map((q) => q.id)) : new Set();
+  for (const q of lk.questions) {
+    if (seen.has(q.id)) err(path, `${q.id}: duplicate id`);
+    seen.add(q.id);
+    if (/\$|\*\*|\\ce|<[a-z]/i.test(`${q.ask} ${q.answer || ''} ${lk.note || ''}`)) err(path, `${q.id}: plain text only (no $…$, Markdown or HTML)`);
+    if (q.practice && !ids.has(q.practice)) err(path, `${q.id}: practice "${q.practice}" is not in questions.json`);
+  }
 }
 
 /** sheets.md: "## Derivation sheet: …" / "## Famous problem: …" sections, plain Markdown + own SVG, prints cleanly. */
@@ -934,6 +957,7 @@ if (errors.length) {
 }
 if (!CHECK_ONLY) {
   writeFileSync(join(ROOT, 'data', 'index.json'), JSON.stringify(index, null, 2) + '\n');
+  writeFileSync(join(ROOT, 'data', 'likely.json'), JSON.stringify(likely) + '\n');
   writeFileSync(join(ROOT, 'data', 'memory.json'), JSON.stringify(memory, null, 1) + '\n');
   writeFileSync(join(ROOT, 'data', 'dictionary-index.json'), JSON.stringify({ generated: index.generated, count: dictIndex.length, entries: dictIndex }) + '\n');
   for (const c of GLOSSARY_CLASSES) { const gi = wordIndex(books.get(c)); writeFileSync(join(ROOT, 'data', 'glossary', `${c}-index.json`), JSON.stringify({ generated: index.generated, count: gi.length, entries: gi }) + '\n'); }

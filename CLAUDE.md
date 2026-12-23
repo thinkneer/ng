@@ -107,6 +107,7 @@ content/<class>/<stream>/<subject>/<chapter-id>/
     formulas.md      the chapter's formula / facts sheet section (stitched into the subject formula page)
     questions.json   question bank (schemas/questions.schema.json)
     cards.json       swipe deck: 8–15 picture cards (schemas/cards.schema.json, see §4c)
+    likely.json      optional: the chapter's likely board questions (§4i)
     fulltext.md      optional: the whole original work, public domain only (see §4f), pictures in art/
 content/library/<work-id>/fulltext.md   full texts of free Library works that are not chapters (§4g)
 data/library.json              the Library: shelves, writers, works (§4g)
@@ -387,6 +388,10 @@ The ornate collector's look (plates, frames, drop caps, paintings) is **for lite
   - **Honest dates:** the usual textbook or reference date; `circa: true` when it is approximate or disputed; never invent a date, place or quote. `idea` and `then` in our own words (≤ 200 characters each), naming what was found and why it matters in this chapter.
   - **Pictures** (`image`, 2–6 a timeline; build-index warns on none): public-domain portraits, manuscripts, maps and paintings from Wikimedia Commons, checked like §4f (the file page's licence must be PD-old / PD-Art / PD-US / PD-1996 or similar; a country-only template such as PD-India alone, or any CC-BY licence, is not enough). Saved in the subject's `art/` folder, about 400 px wide, ≤ 120 KB (`convert -resize 400x -quality 78 -strip`), with `file`, `alt`, `credit` (one short line), `title`, `creator`, `date`, `licence`, `source_url`, `width`, `height`.
   - `paper` is shown at the end as a **Try this on paper** box (`paperBox()` in `app/ui.js`: a compact tinted box with a coloured edge, like a textbook's *Think and reflect*; never a big icon). Roadmap checkpoints and `paper` use the same box.
+
+### 4i. Likely board questions (admin request, 23 Dec 2026; Class 12 Science)
+- Each chapter keeps its own `likely.json` beside its notes (`schemas/likely.schema.json`): `note` (one line from the setter's side) and `questions[]` = `id` (`lk-01`, never renamed), `ask`, `marks`, `seen` (years the **topic** came in the papers read, `SQP` = the sample paper), `stars` (1–3, an estimate), `answer` (the key point or final value), `practice` (id of the bank question with the full-marks answer). Plain text only, our own wording, nothing out of the syllabus, never called a PYQ.
+- build-index gathers them into `data/likely.json`. Pages (`app/views/likely.js`): `…/<chapter>/likely` (tile under *More in this chapter*), `…/<subject>/likely`, and every subject at once on `#/12/science/likely` (card on School and on the stream page), with a ★★★ filter and print. Method, limits and the run that links full answers: `status/class-12/likely-2027/README.md`.
 
 ## 5. questions.json (see schemas/questions.schema.json)
 `type`: mcq | ar | case | vsa2 | sa3 | la5. A–R uses the standard four options; Maths option D is "A is false but R is true". Case questions have `parts[]`, each with its own marks. Written answers need `model_answer` + `scheme[]` whose marks add up to `marks`. Every written and case question has a `hint` (one nudge, not the answer).

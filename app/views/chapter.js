@@ -26,6 +26,7 @@ export async function chapter(route) {
   if (route.chapterId === 'exam') { const [{ examRoute }] = await Promise.all([import('./exam.js'), import('../exam-builder.js'), data.pattern(cls.id, sub.id).catch(() => null)]); return examRoute({ cls, stream, sub, paperId: route.tab, extra: route.extra }); }
   if (route.chapterId === 'timeline' && sub.timeline) { const { subjectTimeline } = await import('./extras.js'); return subjectTimeline({ cls, stream, sub, chId: route.tab }); }
   if (route.chapterId === 'stories' && sub.stories?.length) { const { subjectStories } = await import('./extras.js'); return subjectStories({ cls, stream, sub }); }
+  if (route.chapterId === 'likely') { const { likelySubject } = await import('./likely.js'); return likelySubject({ cls, stream, sub }); }
   if (route.chapterId === 'exam-eve') { const { examEve } = await import('./exameve.js'); return examEve({ cls, stream, sub }); }
   const { unit, chapter: ch } = data.chapterOf(sub, route.chapterId);
   if (!ch) return { title: 'Not found', tab: 'subjects', back: routeFor(cls.id, stream.id, sub.id), html: emptyState({ icon: 'alert', title: 'No such chapter', action: `<a class="btn btn--secondary" href="${routeFor(cls.id, stream.id, sub.id)}">Back to ${esc(sub.name)}</a>` }) };
@@ -35,6 +36,7 @@ export async function chapter(route) {
   if (route.tab === 'book' || route.tab === 'mixed') { const { chapterBook } = await import('./books.js'); return chapterBook({ cls, stream, sub, unit, ch, where: route.extra, view: route.tab }); }
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true, whole: route.extra }); }
   if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
+  if (route.tab === 'likely' && ch.items?.likely) { const { likelyChapter } = await import('./likely.js'); return likelyChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch, quick: route.extra === 'quick' }); }
@@ -84,6 +86,7 @@ export async function chapter(route) {
   };
 }
 
+const boardYear = (sub) => (sub.exam_date || '').slice(0, 4) || 'the boards';
 const tabLabel = ({ sub, deep }, tab) => (hindiBook(sub) ? { notes: 'पढ़ें', mustknow: 'ज़रूरी बातें', practice: 'प्रश्न' }[tab] : tab === 'practice' && deep ? 'Problems' : TABS.find((t) => t.id === tab).label);
 
 /** The foot of the chapter page and of Read: the rest of the chapter in one fold (only what its open steps allow), the Extras
@@ -93,6 +96,7 @@ function pageFoot(host, ctx, tab) {
   const r = (t) => routeFor(cls.id, stream.id, sub.id, ch.id, t);
   const rest = [
     tab === 'steps' ? readTiles(ctx) : '',
+    ch.items?.likely ? chTile(r('likely'), 'sparkle', 'Likely board questions', `${ch.likely} for ${esc(boardYear(sub))}`, unit) : '',
     tab !== 'mustknow' && ch.items?.mustknow && st.open.cards ? chTile(r('mustknow'), 'bolt', tabLabel(ctx, 'mustknow'), hi ? 'याद रखने की पंक्तियाँ' : 'Lines, formulas and traps', unit) : '',
     ch.items?.questions && (st.open.paper || st.open.extras) ? chTile(r('practice'), 'practice', tabLabel(ctx, 'practice'), hi ? `${ch.questions} प्रश्न` : `${ch.questions} ${ctx.deep ? 'problems' : 'questions'}`, unit) : '',
   ].join('');

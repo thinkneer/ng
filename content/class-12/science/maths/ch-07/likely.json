@@ -1,0 +1,62 @@
+{
+  "note": "A modulus integral and a partial-fraction integral are the two best bets.",
+  "questions": [
+    {
+      "id": "lk-01",
+      "ask": "Evaluate ∫₀^π x sin x/(1 + cos²x) dx. State the property you use.",
+      "marks": "3 or 5",
+      "seen": [
+        "2017",
+        "2019",
+        "2024",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "π²/4"
+    },
+    {
+      "id": "lk-02",
+      "ask": "Evaluate ∫₋₁² |x³ − x| dx.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2020",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "stars": 3,
+      "answer": "11/4"
+    },
+    {
+      "id": "lk-03",
+      "ask": "Find ∫ x²/[(x² + 1)(x² + 4)] dx.",
+      "marks": "3",
+      "seen": [
+        "2018",
+        "2019",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "stars": 3,
+      "answer": "−(1/3) tan⁻¹x + (2/3) tan⁻¹(x/2) + C"
+    },
+    {
+      "id": "lk-04",
+      "ask": "Find ∫ eˣ (1 + sin x)/(1 + cos x) dx, or ∫ x tan⁻¹x dx.",
+      "marks": "3",
+      "seen": [
+        "2019",
+        "2020",
+        "2023",
+        "2025",
+        "2026"
+      ],
+      "stars": 3,
+      "answer": "eˣ tan(x/2) + C; ½(x² + 1) tan⁻¹x − x/2 + C"
+    }
+  ]
+}

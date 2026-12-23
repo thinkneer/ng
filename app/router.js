@@ -6,6 +6,7 @@
 //   #/economics = #/economics/map[/<part>]  one economy on a page, place inside place   #/economics/books  its book
 //   #/hvac = #/hvac/building[/<part>]  the building cut open, part inside part (admin only)   #/hvac/books  its books on a shelf
 //   #/<class>/<stream>               subject list (11–12)
+//   #/<class>/<stream>/likely        likely board questions, every subject on one page (…/<subject>/likely = one subject, …/<chapter>/likely = one chapter)
 //   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
 //   #/<class>[/<stream>]/<subject>   chapter list
 //   #/<class>[/<stream>]/<subject>/<chapter>[/<tab>[/<extra>]]   (quiz/<type>, read/<notes heading>, book/<where>)
@@ -43,6 +44,7 @@ export function parseHash(hash = location.hash) {
     const extra = seg[i + 3] || null; // e.g. …/<chapter>/quiz/<type>
     if (!streamId) return { name: 'streams', classId, seg };
     if (!subjectId) return { name: 'subjects-of', classId, streamId, seg };
+    if (subjectId === 'likely') return { name: 'likely', classId, streamId, seg }; // every subject's likely board questions
     if (!chapterId) return { name: 'subject', classId, streamId, subjectId, seg };
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }

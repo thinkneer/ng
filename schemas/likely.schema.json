@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Likely board questions of one chapter (admin request, 23 Dec 2026)",
+  "description": "content/<class>/<stream>/<subject>/<chapter>/likely.json: the questions a CBSE setter is likeliest to ask from this chapter, in our own words. build-index gathers every chapter into data/likely.json for the page that shows them all.",
+  "type": "object",
+  "required": ["questions"],
+  "additionalProperties": false,
+  "properties": {
+    "note": { "type": "string", "maxLength": 300, "description": "One line of advice from the setter's side" },
+    "questions": {
+      "type": "array", "minItems": 1, "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["id", "ask", "marks", "seen", "stars"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^lk-[0-9]{2}$", "description": "Unique in the chapter, never renamed" },
+          "ask": { "type": "string", "maxLength": 420, "description": "The question, plain text (no $…$, no Markdown)" },
+          "marks": { "type": "string", "maxLength": 20, "description": "e.g. 3, or 3 or 5" },
+          "seen": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^(20[0-9]{2}|SQP)$" }, "description": "Years the topic came in the papers read (never a claim that this exact question was asked); SQP = this year's CBSE sample paper" },
+          "stars": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "answer": { "type": "string", "maxLength": 300, "description": "The final answer or key fact, plain text" },
+          "practice": { "type": "string", "description": "Id of the question in this chapter's questions.json that carries the full-marks answer" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "note": "Homogeneous first, linear second. The 3-marker nearly always offers one or both.",
+  "questions": [
+    {
+      "id": "lk-01",
+      "ask": "Solve 2xy dy = (x² + y²) dx, given y = 0 when x = 1.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2023",
+        "2024",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "x² − y² = x"
+    },
+    {
+      "id": "lk-02",
+      "ask": "Solve dy/dx + 2y tan x = sin x, given y = 0 when x = π/3.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2018",
+        "2019",
+        "2023",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "y = cos x − 2 cos²x"
+    },
+    {
+      "id": "lk-03",
+      "ask": "Order and degree of (d²y/dx²)² + sin(dy/dx) = 0.",
+      "marks": "1",
+      "seen": [
+        "2019",
+        "2020",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "order 2; degree not defined"
+    },
+    {
+      "id": "lk-04",
+      "ask": "Integrating factor of x dy/dx + 2y = x².",
+      "marks": "1",
+      "seen": [
+        "2020",
+        "2023",
+        "2024",
+        "2026"
+      ],
+      "stars": 2,
+      "answer": "x²"
+    }
+  ]
+}
