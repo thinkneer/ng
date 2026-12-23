@@ -1989,6 +1989,29 @@
    ]
   },
   {
+   "id": "exhaustive-events",
+   "word": "exhaustive events",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ig-ZAWS-tiv ih-VENTS",
+   "short": "events that together leave no outcome out",
+   "senses": [
+    {
+     "meaning": "Events whose union is the whole sample space, so that at least one of them is sure to happen.",
+     "example": "For a die, {1, 2, 3, 4} and {4, 5, 6} are exhaustive events, though they overlap.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin exhaurire, 'to draw out, empty completely'.",
+   "related": [
+    "sample-space",
+    "partition-of-a-sample-space"
+   ]
+  },
+  {
    "id": "exploitation",
    "word": "exploitation",
    "kind": "word",
@@ -3500,7 +3523,8 @@
      "example": "Heads and tails on a fair coin are equally likely.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -3934,7 +3958,8 @@
      "example": "'An even number' on a die is the event {2, 4, 6}.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -4247,6 +4272,14 @@
    "say": "ik-SPEK-tid VAL-yoo",
    "short": "the average result you expect over many trials, such as NP",
    "senses": [
+    {
+     "meaning": "The mean of a random variable X, written E(X): each value times its probability, all added up. It is the average of X over a great many trials.",
+     "example": "For the number of heads in three tosses, the expected value is 1.5.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    },
     {
      "meaning": "The average result you would get over a great many trials; for a count of events of probability P in N trials it is NP. Any single run usually differs from it a little.",
      "example": "In 600 throws of a die the expected number of sixes is 100.",

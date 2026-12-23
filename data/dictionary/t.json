@@ -690,6 +690,28 @@
    "tip": "Used as a colour word too: 'topaz eyes' = golden eyes."
   },
   {
+   "id": "total-probability",
+   "word": "theorem of total probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TOH-tul prob-uh-BIL-ih-tee",
+   "short": "add up the chance of an event over all its routes",
+   "senses": [
+    {
+     "meaning": "If an event A can happen through causes that form a partition, P(A) is the sum over the causes of P(cause) × P(A | cause).",
+     "example": "By the theorem of total probability, P(red) is found by adding the chance of red through each bag.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "partition-of-a-sample-space",
+    "bayes-theorem"
+   ]
+  },
+  {
    "id": "tragedy",
    "word": "tragedy",
    "kind": "literary",
@@ -3219,7 +3241,8 @@
      "example": "A tree diagram for two coin tosses has four paths: HH, HT, TH, TT.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

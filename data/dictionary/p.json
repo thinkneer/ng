@@ -537,6 +537,31 @@
    "origin": "Latin particula, 'small part'."
   },
   {
+   "id": "partition-of-a-sample-space",
+   "word": "partition of a sample space",
+   "kind": "term",
+   "pos": "noun",
+   "say": "par-TISH-un",
+   "short": "events that do not overlap and together cover every outcome",
+   "senses": [
+    {
+     "meaning": "A set of events, each with non-zero probability, of which exactly one must happen: they do not overlap and together they make up the whole sample space.",
+     "example": "Choosing Bag I, Bag II or Bag III is a partition of the ways to pick one of three bags.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin partire, 'to divide into parts'.",
+   "related": [
+    "sample-space",
+    "mutually-exclusive",
+    "exhaustive-events",
+    "total-probability"
+   ]
+  },
+  {
    "id": "path-difference",
    "word": "path difference",
    "kind": "term",
@@ -1952,6 +1977,32 @@
    ]
   },
   {
+   "id": "posterior-probability",
+   "word": "posterior probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "poss-TEER-ee-ur prob-uh-BIL-ih-tee",
+   "short": "the chance of a cause after the result is seen",
+   "senses": [
+    {
+     "meaning": "In Bayes' theorem, the probability P(Eᵢ | A) of a cause once the event A has been observed.",
+     "example": "After a red ball is seen, the posterior probability of the bag with more red balls goes up.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "prior probability"
+   ],
+   "origin": "Latin posterior, 'coming after'.",
+   "related": [
+    "bayes-theorem",
+    "prior-probability"
+   ]
+  },
+  {
    "id": "posterity",
    "word": "posterity",
    "kind": "word",
@@ -2488,6 +2539,32 @@
    ]
   },
   {
+   "id": "prior-probability",
+   "word": "prior probability",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PRY-ur prob-uh-BIL-ih-tee",
+   "short": "the chance given to a cause before the result is seen",
+   "senses": [
+    {
+     "meaning": "In Bayes' theorem, the probability P(Eᵢ) of a cause before the new evidence is known.",
+     "example": "With two bags to choose from, the prior probability of each bag is 1/2.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "posterior probability"
+   ],
+   "origin": "Latin prior, 'former, earlier'.",
+   "related": [
+    "bayes-theorem",
+    "posterior-probability"
+   ]
+  },
+  {
    "id": "prisoner-of-war",
    "word": "prisoner of war",
    "kind": "term",
@@ -2575,6 +2652,29 @@
     "in the privacy of"
    ],
    "origin": "Latin privatus, 'set apart, one's own' (deprive). In 2017 the Supreme Court of India held privacy to be a fundamental right."
+  },
+  {
+   "id": "probability-distribution",
+   "word": "probability distribution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "prob-uh-BIL-ih-tee dis-trih-BYOO-shun",
+   "short": "every value of a random variable with its probability",
+   "senses": [
+    {
+     "meaning": "A table or rule listing each value a random variable can take and the probability of that value; the probabilities add up to 1.",
+     "example": "The probability distribution of one toss (heads = 1, tails = 0) gives 1/2 to each value.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Distribution: Latin distribuere, 'to share out': the total chance of 1 is shared among the values.",
+   "related": [
+    "random-variable",
+    "expected-value"
+   ]
   },
   {
    "id": "proclamation",
@@ -5867,7 +5967,8 @@
      "example": "The probability of a 5 on a fair die is 1/6.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     },
     {

@@ -1,14 +1,21 @@
 # Ch 13 · Probability
 
-In Class 11 you found the probability of an event from scratch. This chapter asks a sharper question: how does a probability change once you are *told something*? That one idea, conditional probability, leads to the multiplication theorem, independent events, the theorem of total probability and Bayes' theorem. The chapter ends with random variables and their mean. It is Unit VI on its own, worth 8 marks, and a Bayes' theorem question (often as a case study) appears in almost every paper.
+In Class 11 you found the [[probability]] of an [[event]] from scratch. This chapter asks a sharper question: how does a probability change once you are *told something*? That one idea, conditional probability, leads to the multiplication theorem, independent events, the theorem of total probability and Bayes' theorem. The chapter ends with random variables and their mean. It is Unit VI on its own, worth 8 marks, and a Bayes' theorem question (often as a case study) appears in almost every paper.
+
+:::tip You need from earlier
+- **Sample space and events:** list every outcome, then count the ones you want (Class 11, Probability).
+- **"Or" and "not":** $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ and $P(A')=1-P(A)$ (Class 11).
+- **Choosing at random:** ${}^nC_r$ counts the ways to draw $r$ cards or balls together (Class 11, Permutations and Combinations).
+- **Multiplying and adding fractions** without a slip: most answers here are fractions in lowest terms.
+:::
 
 ## Conditional probability
 
-Suppose you already know that event $F$ has happened. The sample space shrinks to $F$, and the only way $E$ can now happen is through the outcomes common to both.
+Suppose you already know that event $F$ has happened. The [[sample space]] shrinks to $F$, and the only way $E$ can now happen is through the [[outcomes|outcome]] common to both. This is the [[conditional probability|conditional-probability]] of $E$.
 
 :::formula Conditional probability
 $$P(E|F)=\frac{P(E\cap F)}{P(F)},\qquad P(F)\ne0$$
-For equally likely outcomes: $P(E|F)=\dfrac{n(E\cap F)}{n(F)}$
+For [[equally likely|equally-likely]] outcomes: $P(E|F)=\dfrac{n(E\cap F)}{n(F)}$
 :::
 
 Read $P(E|F)$ as "the probability of $E$ given $F$". The event after the bar is the one that is known, and it goes in the denominator.
@@ -21,6 +28,68 @@ $F$: sum is 6 $=\{(1,5),(2,4),(3,3),(4,2),(5,1)\}$, $n(F)=5$. $E$: 4 appears at 
 $P(E|F)=\dfrac{n(E\cap F)}{n(F)}=\boxed{\dfrac25}$ [1]
 :::
 
+<figure class="fig" id="ch13-reduced-space">
+<svg viewBox="0 0 320 214" role="img" aria-label="Grid of the 36 outcomes of two throws of a die. The five outcomes with sum 6 are ringed; two of them, (2,4) and (4,2), are filled in gold." fill="none" stroke="currentColor">
+<text x="52" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1</text>
+<text x="32" y="174" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">1</text>
+<text x="79" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">2</text>
+<text x="32" y="147" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">2</text>
+<text x="106" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">3</text>
+<text x="32" y="120" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">3</text>
+<text x="133" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">4</text>
+<text x="32" y="93" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">4</text>
+<text x="160" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">5</text>
+<text x="32" y="66" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">5</text>
+<text x="187" y="192" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">6</text>
+<text x="32" y="39" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">6</text>
+<circle cx="52" cy="170" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="52" cy="143" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="52" cy="116" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="52" cy="89" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="52" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="79" cy="170" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="79" cy="143" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="79" cy="116" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="79" cy="62" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="79" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="106" cy="170" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="106" cy="143" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="106" cy="89" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="106" cy="62" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="106" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="133" cy="170" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="133" cy="116" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="133" cy="89" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="133" cy="62" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="133" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="160" cy="143" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="160" cy="116" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="160" cy="89" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="160" cy="62" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="160" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="170" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="143" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="116" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="89" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="62" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle cx="187" cy="35" r="2.6" fill="currentColor" stroke="none" opacity="0.4"/>
+<circle class="u" cx="52" cy="62" r="8" fill="none" stroke-width="1.8"/>
+<circle class="u" cx="79" cy="89" r="8" fill="#E0B400" stroke-width="1.8"/>
+<circle class="u" cx="106" cy="116" r="8" fill="none" stroke-width="1.8"/>
+<circle class="u" cx="133" cy="143" r="8" fill="#E0B400" stroke-width="1.8"/>
+<circle class="u" cx="160" cy="170" r="8" fill="none" stroke-width="1.8"/>
+<text x="119.5" y="208" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">first throw</text>
+<text x="14" y="102.5" font-size="11" text-anchor="middle" fill="currentColor" stroke="none" transform="rotate(-90 14 102.5)">second throw</text>
+<circle class="u" cx="218" cy="62" r="8" fill="none" stroke-width="1.8"/>
+<text x="233" y="66" font-size="11.5" fill="currentColor" stroke="none">F: sum is 6</text><text x="233" y="81" font-size="11" fill="currentColor" stroke="none">5 outcomes</text>
+<circle class="u" cx="218" cy="112" r="8" fill="#E0B400" stroke-width="1.8"/>
+<text x="233" y="116" font-size="11.5" fill="currentColor" stroke="none">E ∩ F: also a 4</text><text x="233" y="131" font-size="11" fill="currentColor" stroke="none">2 outcomes</text>
+</svg>
+<figcaption>All 36 outcomes of two throws. Being told "the sum is 6" throws away every dot outside the ringed diagonal. Of the 5 left, 2 (gold) show a 4.</figcaption>
+</figure>
+
+Before you were told anything, the chance of at least one 4 was $\dfrac{11}{36}\approx0.31$. After "the sum is 6" it is $\dfrac25=0.40$. The dice did not change; what you know did.
+
 The wording of the condition matters a great deal. A family has two children, so the sample space is $\{BB, BG, GB, GG\}$ (elder child first).
 
 - Given that **at least one is a boy**: $F=\{BB,BG,GB\}$, so $P(\text{both boys})=\dfrac13$.
@@ -30,7 +99,7 @@ The wording of the condition matters a great deal. A family has two children, so
 $P(E|F)$ and $P(F|E)$ are different numbers in general. Write down in words which event is known before you put anything in the denominator.
 :::
 
-Conditional probability behaves like ordinary probability: $P(E'|F)=1-P(E|F)$, and $P((A\cup B)|F)=P(A|F)+P(B|F)-P((A\cap B)|F)$.
+Conditional probability behaves like ordinary probability. For the [[complementary event|complementary-event]], $P(E'|F)=1-P(E|F)$, and $P((A\cup B)|F)=P(A|F)+P(B|F)-P((A\cap B)|F)$.
 
 ```ng-mnemonic
 id: given-goes-down
@@ -41,11 +110,23 @@ meaning: So $P(E\mid F)$ and $P(F\mid E)$ have different denominators and are di
 prompt: In P(E | F), which probability is in the denominator?
 ```
 
+```ng-fill
+id: fill-given-one-die
+title: One throw of a die: count inside F
+cols: Told that (F) | Chance of (E) | $P(E\mid F)$
+row: more than 2 | even | [[$\dfrac24=\dfrac12$]]
+row: even | more than 2 | [[$\dfrac23$]]
+row: prime | odd | [[$\dfrac23$]]
+row: odd | a six | [[$0$]]
+```
+
+The first two rows use the same two events the other way round, and the answers differ: the denominator is always the event you were told.
+
 **In one breath:** Given $F$, the sample space shrinks to $F$: $P(E|F)=P(E\cap F)/P(F)$. The known event goes in the denominator.
 
 ## Multiplication theorem and independent events
 
-Turn the definition around and you get a rule for "both happen".
+Turn the definition around and you get a rule for "both happen", the [[multiplication theorem|multiplication-theorem]].
 
 :::formula Multiplication theorem
 $P(E\cap F)=P(E)\,P(F|E)=P(F)\,P(E|F)$<br>
@@ -60,7 +141,17 @@ $P(\text{first black})=\dfrac{10}{15}$; given that, 9 black balls remain among 1
 $P(\text{both black})=\dfrac{10}{15}\times\dfrac{9}{14}=\boxed{\dfrac37}$ [1]
 :::
 
-Sometimes knowing that $F$ happened tells you nothing about $E$: $P(E|F)=P(E)$. Such events are **independent**, and the multiplication theorem becomes simply a product.
+Drawing [[without replacement|without-replacement]] is what makes the second fraction change. If the first ball were put back, it would be $\dfrac{10}{15}\times\dfrac{10}{15}=\dfrac49$ instead.
+
+```ng-video
+id: video-multiplication-both-ways
+title: One "both happen", written two ways
+youtube: https://www.youtube.com/watch?v=6xPkG2pA-TU
+channel: Khan Academy
+note: Pause when $P(A\mid B)$, $P(A)$ and $P(B)$ are on the screen. On paper write $P(A\cap B)$ in both ways, put them equal and find $P(B\mid A)$ before the video does.
+```
+
+Sometimes knowing that $F$ happened tells you nothing about $E$: $P(E|F)=P(E)$. Such events are **independent** ([[independent events|independent-events]]), and the multiplication theorem becomes simply a product.
 
 :::formula Independent events
 $E$ and $F$ are independent $\iff P(E\cap F)=P(E)\,P(F)$<br>
@@ -80,7 +171,7 @@ $P(A)=\dfrac12$, $P(B)=\dfrac13$, so $P(A')=\dfrac12$, $P(B')=\dfrac23$ [½]
 "At least one" is nearly always quickest as $1-P(\text{none})$.
 
 :::tip Independent is not mutually exclusive
-Mutually exclusive means the events cannot happen together: $P(A\cap B)=0$. Independent means $P(A\cap B)=P(A)P(B)$. Two events with non-zero probabilities cannot be both. To *test* independence, compute $P(A\cap B)$ and $P(A)P(B)$ separately and compare.
+[[Mutually exclusive|mutually-exclusive]] means the events cannot happen together: $P(A\cap B)=0$. Independent means $P(A\cap B)=P(A)P(B)$. Two events with non-zero probabilities cannot be both. To *test* independence, compute $P(A\cap B)$ and $P(A)P(B)$ separately and compare.
 :::
 
 ```ng-compare
@@ -111,7 +202,7 @@ step: $P(A\cup B)={{p}}+{{q}}-{{p*q:2}}=$ **{{p+q-p*q:2}}**
 
 ## Theorem of total probability
 
-Often an event $A$ can happen through several routes. A ball can be red because it came from the first bag or from the second. If the routes $E_1,E_2,\dots,E_n$ are mutually exclusive and together cover every possibility (a **partition** of the sample space), add the probabilities of the routes.
+Often an event $A$ can happen through several routes. A ball can be red because it came from the first bag or from the second. If the routes $E_1,E_2,\dots,E_n$ are mutually exclusive and together cover every possibility (a [[partition|partition-of-a-sample-space]] of the sample space: no overlap, nothing left out, so they are also [[exhaustive|exhaustive-events]]), add the probabilities of the routes. This is the [[theorem of total probability|total-probability]].
 
 :::formula Theorem of total probability
 $$\begin{aligned}P(A)&=P(E_1)P(A|E_1)\\&\quad+P(E_2)P(A|E_2)\\&\quad+\dots+P(E_n)P(A|E_n)\end{aligned}$$
@@ -125,19 +216,54 @@ $E_1$: Bag I chosen, $E_2$: Bag II chosen, $A$: ball is red. $P(E_1)=P(E_2)=\dfr
 $P(A)=\dfrac12\times\dfrac37+\dfrac12\times\dfrac{5}{11}=\dfrac{3}{14}+\dfrac{5}{22}=\boxed{\dfrac{34}{77}}$ [1]
 :::
 
+The same sum can be seen as an area. Draw a square of area 1, cut it into one strip for each bag (width = chance of the bag), and shade the height that gives red.
+
+```ng-figure
+id: total-probability-square
+title: Total probability as a shaded area
+svg:
+<svg viewBox="0 0 320 204" role="img" aria-label="A unit square cut into two equal strips, Bag I and Bag II. The lower three sevenths of the first strip and five elevenths of the second strip are shaded." fill="none" stroke="currentColor">
+<rect class="uf" x="80" y="104.3" width="80" height="55.7" stroke="none" opacity="0.3"/>
+<rect x="160" y="100.9" width="80" height="59.1" stroke="none" fill="#E0B400" opacity="0.6"/>
+<rect x="80" y="30" width="160" height="130" stroke-width="1.6"/>
+<path d="M160,30 V160" stroke-width="1.6"/>
+<path class="u" d="M80,104.3 H160 M160,100.9 H240" stroke-width="1.8"/>
+<g font-size="11.5" fill="currentColor" stroke="none">
+<text x="120" y="20" text-anchor="middle">Bag I</text><text x="200" y="20" text-anchor="middle">Bag II</text>
+<text x="120" y="178" text-anchor="middle">width 1/2</text><text x="200" y="178" text-anchor="middle">width 1/2</text>
+<text x="72" y="136.1" text-anchor="end">height 3/7</text><text x="248" y="134.5">height 5/11</text>
+<text x="160" y="198" text-anchor="middle">whole square = 1</text>
+</g>
+</svg>
+caption: Shaded area = P(red). Each shaded block is one route: width × height.
+part: 100, 132 | Red from Bag I | Area $\dfrac12\times\dfrac37=\dfrac{3}{14}$.
+part: 220, 132 | Red from Bag II | Area $\dfrac12\times\dfrac{5}{11}=\dfrac{5}{22}$.
+part: 120, 62 | Black from Bag I | Not part of the event: area $\dfrac12\times\dfrac47$.
+part: 200, 62 | Black from Bag II | Not part of the event: area $\dfrac12\times\dfrac{6}{11}$.
+```
+
+```ng-fill
+id: fill-late-bus
+title: Is the bus late? Two routes
+cols: Route | Working | Value
+row: Rain (0.3), then late (0.4) | $0.3\times0.4$ | [[0.12]]
+row: Dry (0.7), then late (0.1) | $0.7\times0.1$ | [[0.07]]
+row: Late, by either route | add the routes | [[0.19]]
+```
+
 **In one breath:** Split the event by its routes: for each route multiply (probability of the route) × (probability of the event on that route), then add.
 
 ## Bayes' theorem
 
-Total probability runs forward: from causes to the result. Bayes' theorem runs backward: the result has been seen, so which cause was it? In the two-bag example, the ball drawn *is* red; how likely is it that it came from Bag II?
+Total probability runs forward: from causes to the result. [[Bayes' theorem|bayes-theorem]] runs backward: the result has been seen, so which cause was it? In the two-bag example, the ball drawn *is* red; how likely is it that it came from Bag II?
 
 :::formula Bayes' theorem
 $$P(E_i|A)=\dfrac{P(E_i)\,P(A|E_i)}{\sum_{k=1}^{n}P(E_k)\,P(A|E_k)}$$
 :::
 
-The denominator is the total probability $P(A)$; the numerator is the one term of it that belongs to the cause you are asked about. For the bags, $P(E_2|A)=\dfrac{5/22}{34/77}=\dfrac{35}{68}$.
+The denominator is the total probability $P(A)$; the numerator is the one term of it that belongs to the cause you are asked about. For the bags, $P(E_2|A)=\dfrac{5/22}{34/77}=\dfrac{35}{68}$: in the square above, the gold block as a share of all the shading. Before the draw the chance of Bag II was $\dfrac12$ (the [[prior probability|prior-probability]]); seeing red raised it a little, to $\dfrac{35}{68}$ (the [[posterior probability|posterior-probability]]).
 
-A tree diagram keeps the numbers organised. Multiply along each path, and add the paths that end in the observed result.
+A [[tree diagram|tree-diagram]] keeps the numbers organised. Multiply along each path, and add the paths that end in the observed result.
 
 <figure class="fig" id="ch13-bayes-tree">
 <svg viewBox="0 0 320 190" role="img" aria-label="Probability tree: three machines A, B, C with shares 0.25, 0.35, 0.40, each branching into defective with probabilities 0.05, 0.04, 0.02 and not defective">
@@ -180,6 +306,35 @@ Notice where the marks are: two of the five are for defining the events and list
 :::tip Do not mix up $P(D|E)$ and $P(E|D)$
 "4% of B's bolts are defective" is $P(D|E_2)=0.04$. The question asks for $P(E_2|D)$, the chance that a defective bolt came from B. These are different, and the whole point of Bayes' theorem is to get one from the other.
 :::
+
+### When the cause is rare
+
+A screening test finds a disease in 95% of the people who have it, and wrongly shows positive (a [[false positive|false-positive]]) for 5% of the people who do not. If only 1 person in 100 has the disease, what does a positive result mean?
+
+$$\begin{aligned}P(D|+)&=\dfrac{0.01\times0.95}{0.01\times0.95+0.99\times0.05}\\&=\dfrac{0.0095}{0.0590}\approx0.16\end{aligned}$$
+
+Only about 16%. The healthy group is 99 times larger, so its 5% of false alarms outnumbers the true cases. That is why a positive screening result is followed by a second, different test. If 10% of the group had the disease, the same result would mean about 68%.
+
+```ng-graph
+id: graph-rare-cause
+title: What a positive test means
+x: people who have it (%) | 0 | 20
+y: chance if positive (%) | 0 | 100
+curve: P(D given +) | 100*s*x/(s*x+f*(100-x))
+slider: s | found if ill (%) | 80 | 99 | 1 | 95
+slider: f | false alarm (%) | 1 | 10 | 1 | 5
+preset: Our example | s=95, f=5
+preset: Fewer false alarms | s=95, f=1
+note: Read the curve at 1% and at 10%. Raising the first slider barely moves the left end; cutting false alarms lifts it at once.
+```
+
+```ng-video
+id: video-tree-drug-test
+title: A tree with 10,000 people in it
+youtube: https://www.youtube.com/watch?v=hxEdXUB_IdQ
+channel: Khan Academy
+note: The tree counts people instead of multiplying probabilities. Redraw it on paper with probabilities on the branches and check that you reach the same 72%.
+```
 
 ```ng-mnemonic
 id: my-path-over-all-paths
@@ -238,13 +393,21 @@ time: 3
 
 ## Random variable and its mean
 
-A **random variable** $X$ attaches a number to each outcome of an experiment: the number of heads, the number of aces, the sum on two dice. Its **probability distribution** lists every value $x_i$ it can take with the probability $p_i$ of that value. Every $p_i\ge0$, and the probabilities add up to 1.
+A [[random variable|random-variable]] $X$ attaches a number to each outcome of an experiment: the number of heads, the number of aces, the sum on two dice. Its [[probability distribution|probability-distribution]] lists every value $x_i$ it can take with the probability $p_i$ of that value. Every $p_i\ge0$, and the probabilities add up to 1.
 
 :::formula Mean of a random variable
 $$\begin{aligned}E(X)&=\mu=\sum x_ip_i\\&=x_1p_1+x_2p_2+\dots+x_np_n\\&\text{with }\textstyle\sum p_i=1\end{aligned}$$
 :::
 
-The mean (or expectation) is the long-run average value of $X$.
+The mean (or [[expectation|expected-value]]) is the long-run average value of $X$. It need not be a value $X$ can take: the mean number of heads in three tosses is $1.5$, though no one ever tosses $1.5$ heads.
+
+```ng-video
+id: video-mean-random-variable
+title: The mean of a random variable from its table
+youtube: https://www.youtube.com/watch?v=qafPcWNUiM8
+channel: Khan Academy
+note: Copy the table of workouts, check that the probabilities add to 1, and find $\sum x_ip_i$ on paper before the video does.
+```
 
 :::skeleton Worked example: distribution and mean (3 marks)
 *Two cards are drawn simultaneously from a well-shuffled pack of 52 cards. Find the probability distribution of the number of aces, and its mean.*
@@ -279,6 +442,20 @@ row: 1 | [[$\dfrac38$]]
 row: 2 | [[$\dfrac38$]]
 row: 3 | [[$\dfrac18$]]
 row: Mean $\sum x_ip_i$ | [[$\dfrac32$]]
+```
+
+```ng-numerical
+id: num-mean-distribution
+title: Missing probability, then the mean
+question: A random variable $X$ takes the values 0, 1 and 2 with $P(X=0)={{a}}$ and $P(X=1)={{b}}$. Find the mean of $X$.
+var: a | 0.1 | 0.4 | 0.1
+var: b | 0.2 | 0.5 | 0.1
+let: c = 1-a-b
+answer: b+2*(1-a-b)
+dp: 1
+tol: 0.5
+step: Total is 1: $P(X=2)=1-{{a}}-{{b}}={{c:1}}$
+step: $E(X)=0\times{{a}}+1\times{{b}}+2\times{{c:1}}=$ **{{b+2*c:1}}**
 ```
 
 **In one breath:** List the values of $X$ with their probabilities (total 1); the mean is $\sum x_ip_i$. Use "total = 1" to find an unknown $k$.
