@@ -185,6 +185,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-07 + ch-08 (latest rules):** memory in immunity became clear as one living graph with a memory slider: at 0 the second rise only repeats the first.
+- Even name-heavy chapters take numbers a student can check: helper T-cells falling to 200, 30 doublings from one cell to a lump, mg per litre × million litres = kg of BOD.
+- Where the textbook is out of date (HIV drugs), a side note gives today's position and then says which wording to write in the exam.
+- In a flow drawing the pins cover small symbols: keep the numbered text label beside each one, at least 30 units from the pin.
+- Videos: ed.ted.com lesson pages give the YouTube id; Khan Academy India's own Class 12 pages do not. HHMI BioInteractive fits life cycles, Melbourne Water fits sewage.
 - **23 Dec 2026, Class 12 Biology ch-05 + ch-06 (latest rules):** "break one part and predict" (no promoter, broken i gene, damaged operator) tests the lac operon better than naming its parts.
 - An experiment needs its result drawn, not only its steps: Meselson–Stahl became clear as four tubes whose band thickness is the amount of DNA; the hybrid band thins but never vanishes.
 - Evidence figures work when one false clue is built in: a man who shares one band by chance shows why every band must match.
