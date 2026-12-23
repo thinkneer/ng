@@ -10,10 +10,12 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 _Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
 1. **Priority 2** leftovers: 11 lines (Class 12 Maths ch-07 to ch-13, all of Biology). Written, but without the latest-rules pass.
 2. **Priority 3: Class 12 practicals and internal marks** (practical window opens 1 Jan 2027).
-3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar), then Hindi.
+3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar).
 4. **Class 11** section, top to bottom.
 5. **Class 10** section, last.
-- Niyaz, same day: "Also boards are only 2 months away." The remaining Class 12 History chapters are not in the queue: they wait for Niyaz's verdict on the pilot.
+- Niyaz, same day: "Also boards are only 2 months away." And: "Only science stream at the moment."
+- **Scope for Classes 11 and 12: Physics, Chemistry, Maths, Biology and English Core only.** History, English Elective and Hindi (Core and Elective) wait until Niyaz asks; their lines are marked `- [hold]`: never take one, and they do not stop the queue from counting as finished.
+- Where this block and the task's prompt differ (order, task name), this block wins.
 - **Class 9 is finished** (checked 23 Dec 2026: 70 of 70 chapters with all layers). Its last book-name page (Ganga) is in the Class 10 section.
 - **New since the queue last ran (18 Dec), and binding:** a chapter opens in steps, so the **first** drawings, derivation, numericals and written questions in file order are what every student does on paper: put the best ones first in a new chapter, add later work at the end (CLAUDE.md §4). **The creative bar:** no true-story cards or extra showpiece art unless Niyaz asks, so step 4 below (*Innovate once*) is off; figures, living graphs, videos, sheets and timeline events that teach the chapter stay. Every story or literature plate gets a picture brief first (§4c). A new Dictionary entry gets `origin` (its word story, only when well established) and, where they help, `shades` and `goes_with`.
 
@@ -267,11 +269,11 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
-- [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
-- [ ] hindi-core about-vitan, then Vitan chapters
-- [ ] english-elective setup (add it to the Science stream in data/classes.json) + about-woven-words, then Woven Words texts, one per run
-- [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra chapters, one per run
-- [ ] hindi-elective about-antral, then Antral chapters
+- [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
+- [hold] hindi-core about-vitan, then Vitan chapters
+- [hold] english-elective setup (add it to the Science stream in data/classes.json) + about-woven-words, then Woven Words texts, one per run
+- [hold] hindi-elective setup (add it to the Science stream) + about-antra, then Antra chapters, one per run
+- [hold] hindi-elective about-antral, then Antral chapters
 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 Mar), Biology (25 Mar) (English Core: its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
@@ -328,12 +330,12 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [ ] biology ch-11
 - [ ] biology ch-12
 - [ ] biology ch-13
-- [ ] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
-- [ ] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
+- [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh 2 chapters (lhar1), one per run (added 16 Dec 2026)
+- [hold] hindi-core about-vitan, then Vitan 2 chapters (lhvt1)
 - [x] english-elective setup (Science stream) + story-01 I Sell My Dreams (17 Dec 2026, urgent thread request; status/class-12/english-elective.md)
 - [x] english-elective about-kaleidoscope, then the other Kaleidoscope texts (lekl1), one per run
-- [ ] hindi-elective setup (add it to the Science stream) + about-antra, then Antra 2 chapters (lhat1), one per run
-- [ ] hindi-elective about-antral, then Antral 2 chapters (lhan1)
+- [hold] hindi-elective setup (add it to the Science stream) + about-antra, then Antra 2 chapters (lhat1), one per run
+- [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.
