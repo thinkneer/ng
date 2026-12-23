@@ -125,6 +125,29 @@
    ]
   },
   {
+   "id": "camouflage",
+   "word": "camouflage",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAM-uh-flahzh",
+   "short": "colour or shape that hides an animal in its surroundings",
+   "senses": [
+    {
+     "meaning": "Colour, pattern or shape that makes a living thing hard to see against its surroundings.",
+     "example": "A pale moth on a lichen-covered trunk has good camouflage.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "French camoufler, to disguise.",
+   "related": [
+    "lichen",
+    "natural-selection"
+   ]
+  },
+  {
    "id": "canister",
    "word": "canister",
    "kind": "word",
@@ -1162,6 +1185,28 @@
    ]
   },
   {
+   "id": "central-dogma",
+   "word": "central dogma",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-trul DOG-muh",
+   "short": "information flows DNA → RNA → protein",
+   "senses": [
+    {
+     "meaning": "Crick's statement that genetic information passes from DNA to RNA to protein. In some viruses the first step also runs backwards.",
+     "example": "Reverse transcription is an exception to the simplest form of the central dogma.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "transcription",
+    "translation"
+   ]
+  },
+  {
    "id": "central-maximum",
    "word": "central maximum",
    "kind": "term",
@@ -1561,6 +1606,28 @@
    "related": [
     "ligand",
     "denticity"
+   ]
+  },
+  {
+   "id": "chemical-evolution",
+   "word": "chemical evolution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEM-ih-kul ev-uh-LOO-shun",
+   "short": "simple molecules slowly giving complex ones before life",
+   "senses": [
+    {
+     "meaning": "The formation of diverse organic molecules from inorganic ones on early Earth, before the first living things.",
+     "example": "Miller's amino acids support the idea of chemical evolution.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "evolution",
+    "spontaneous-generation"
    ]
   },
   {
@@ -2113,6 +2180,28 @@
     "domain",
     "range",
     "onto-function"
+   ]
+  },
+  {
+   "id": "codon",
+   "word": "codon",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOH-don",
+   "short": "three bases on mRNA that name one amino acid",
+   "senses": [
+    {
+     "meaning": "A set of three neighbouring bases on mRNA that stands for one amino acid or for stop.",
+     "example": "AUG is the codon for methionine and also the start signal.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "anticodon",
+    "translation"
    ]
   },
   {
@@ -3733,6 +3822,29 @@
    "origin": "A mock-Latin word made up by Oxford students in the 1600s; no real root."
   },
   {
+   "id": "convergent-evolution",
+   "word": "convergent evolution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-VUR-junt",
+   "short": "unrelated forms growing alike in similar conditions",
+   "senses": [
+    {
+     "meaning": "Evolution in which different ancestors give rise to similar features because they face similar needs.",
+     "example": "The shapes of a dolphin and a shark show convergent evolution.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin con-, together, + vergere, to bend.",
+   "related": [
+    "divergent-evolution",
+    "analogous-organs"
+   ]
+  },
+  {
    "id": "conversion",
    "word": "conversion",
    "kind": "grammar",
@@ -4752,7 +4864,8 @@
      "example": "In a resting cell you see chromatin, not separate chromosomes.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

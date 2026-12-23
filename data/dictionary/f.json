@@ -1053,6 +1053,27 @@
    ]
   },
   {
+   "id": "fitness",
+   "word": "fitness",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FIT-ness",
+   "short": "in evolution, leaving more offspring than others",
+   "senses": [
+    {
+     "meaning": "In evolution, reproductive fitness: how many surviving offspring an organism leaves. It is not strength or health.",
+     "example": "A small, quick beetle with many young has more fitness than a strong one with none.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "natural-selection"
+   ]
+  },
+  {
    "id": "flail",
    "word": "flail",
    "kind": "word",
@@ -1495,6 +1516,27 @@
    ]
   },
   {
+   "id": "founder-effect",
+   "word": "founder effect",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOWN-der ih-FEKT",
+   "short": "a few settlers give a new population its own allele mix",
+   "senses": [
+    {
+     "meaning": "A form of genetic drift: a small group starts a new population whose allele frequencies differ from the original one.",
+     "example": "An allele that is rare on the mainland may be common on an island through the founder effect.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "genetic-drift"
+   ]
+  },
+  {
    "id": "frame-narrative",
    "word": "frame narrative",
    "kind": "literary",
@@ -1543,6 +1585,28 @@
    "origin": "Frame from Old English framian, to be helpful, then to shape; reference from Latin referre, to carry back.",
    "related": [
     "galilean-relativity"
+   ]
+  },
+  {
+   "id": "frameshift",
+   "word": "frameshift",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FRAYM-shift",
+   "short": "a change that moves the reading of every later codon",
+   "senses": [
+    {
+     "meaning": "A mutation in which one or two bases are gained or lost, so that every codon after that point is read differently.",
+     "example": "Losing three bases together does not cause a frameshift after them.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "mutation",
+    "codon"
    ]
   },
   {
@@ -2334,7 +2398,8 @@
      "example": "Dinosaur egg fossils have been found in Gujarat.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     },
     {

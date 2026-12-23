@@ -173,6 +173,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-05 + ch-06 (latest rules):** "break one part and predict" (no promoter, broken i gene, damaged operator) tests the lac operon better than naming its parts.
+- An experiment needs its result drawn, not only its steps: Meselson–Stahl became clear as four tubes whose band thickness is the amount of DNA; the hybrid band thins but never vanishes.
+- Evidence figures work when one false clue is built in: a man who shares one band by chance shows why every band must match.
+- Never put the question's data in an `ng-fill` column heading (it wraps to 100 px): write it as a sentence above the block.
+- To photograph a block, find `.ngb` by its title text: blocks carry no id in the page.
 - **23 Dec 2026, Class 12 Biology ch-03 + ch-04 (latest rules):** a pedigree is read in two steps (dominant or recessive, then autosome or X), each settled by one clue; two small family trees side by side show it better than the symbol chart alone.
 - Ask of every operation or medicine what it does **not** change: vasectomy and tubectomy stop gametes, not hormones. That one line answers most of the 1-mark traps.
 - In a pedigree, pins hide the shading: put them beside the symbols, never on them. A pin on the left gap is fine when the same gap shows on the right.

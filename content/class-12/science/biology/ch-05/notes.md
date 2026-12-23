@@ -2,18 +2,25 @@
 
 Chapter 4 talked about "genes" as abstract factors. This chapter opens the box: what a gene is made of, how it copies itself, how it is read into RNA and protein, how it is switched on and off, and how reading whole genomes lets us identify a person from a drop of blood. It is the longest chapter of the unit and the richest source of 3- and 5-mark questions.
 
+:::tip You need from earlier
+- **Nucleotides, amino acids and enzymes** at first look (Class 11, Biomolecules).
+- **S phase and mitosis:** DNA doubles once before a cell divides (Class 11, Cell Cycle and Cell Division).
+- **Genes sit on chromosomes;** alleles are forms of a gene (Class 12, Ch 4).
+- **Hydrogen bonds** are weak one by one but strong in large numbers (Class 11 Chemistry, Chemical Bonding).
+:::
+
 ## The structure of DNA
 
-DNA is a long polymer of **deoxyribonucleotides**. Each nucleotide has three parts: a **nitrogenous base**, a **pentose sugar** (deoxyribose in DNA, ribose in RNA) and a **phosphate group**. The bases are of two kinds: **purines** (adenine, guanine) and **pyrimidines** (cytosine and thymine in DNA; cytosine and uracil in RNA). Thymine is 5-methyl uracil.
+DNA is a long polymer of **deoxyribonucleotides**. Each [[nucleotide]] has three parts: a **nitrogenous base**, a **pentose sugar** (deoxyribose in DNA, ribose in RNA) and a **phosphate group**. The bases are of two kinds: **[[purines|purine]]** (adenine, guanine) and **[[pyrimidines|pyrimidine]]** (cytosine and thymine in DNA; cytosine and uracil in RNA). Thymine is 5-methyl uracil.
 
-A base joins the 1′ carbon of the sugar by an **N-glycosidic linkage** to form a **nucleoside**; adding a phosphate to the 5′ carbon by a phosphoester bond makes a **nucleotide**. Nucleotides join through **3′–5′ phosphodiester bonds** into a chain with a free phosphate at the **5′ end** and a free 3′-OH at the **3′ end**. In RNA, every ribose also carries a 2′-OH group.
+A base joins the 1′ carbon of the sugar by an **N-glycosidic linkage** to form a **[[nucleoside]]**; adding a phosphate to the 5′ carbon by a phosphoester bond makes a **nucleotide**. Nucleotides join through **3′–5′ phosphodiester bonds** into a chain with a free phosphate at the **5′ end** and a free 3′-OH at the **3′ end**. In RNA, every ribose also carries a 2′-OH group.
 
-DNA was first isolated as an acidic substance called "nuclein" by Friedrich Meischer in 1869. In 1953 James **Watson** and Francis **Crick**, using X-ray diffraction data from Maurice Wilkins and Rosalind Franklin, proposed the **double helix**. Erwin **Chargaff**'s rule gave a key clue: in double-stranded DNA, **A = T and G = C**.
+DNA was first isolated as an acidic substance called "nuclein" by Friedrich Meischer in 1869. In 1953 James **Watson** and Francis **Crick**, using X-ray diffraction data from Maurice Wilkins and Rosalind Franklin, proposed the **[[double helix|double-helix]]**. Erwin **Chargaff**'s rule gave a key clue: in double-stranded DNA, **A = T and G = C**.
 
 Main features of the double helix:
 
 - Two polynucleotide chains, with a sugar–phosphate backbone outside and bases projecting inside.
-- The chains are **antiparallel**: one runs 5′→3′, the other 3′→5′.
+- The chains are **[[antiparallel]]**: one runs 5′→3′, the other 3′→5′.
 - Bases pair by hydrogen bonds: **A with T by two bonds**, **G with C by three bonds**. A purine always faces a pyrimidine, so the distance between the strands stays uniform.
 - The chains coil in a **right-handed** helix. The **pitch is 3.4 nm** with about **10 base pairs per turn**, so adjacent base pairs are **0.34 nm** apart.
 - Base pairs stack on one another, which adds to the stability of the helix.
@@ -66,7 +73,7 @@ step: Chargaff: A = T and G = C, so A + T = $2\times{{A}}={{2*A:0}}$%.
 step: G + C $=100-{{2*A:0}}={{100-2*A:0}}$%, so G $=$ **{{50-A:0}}%**.
 ```
 
-Crick also proposed the **central dogma**: genetic information flows **DNA → RNA → protein**. In some viruses it runs in reverse, RNA → DNA (reverse transcription).
+Crick also proposed the **[[central dogma|central-dogma]]**: genetic information flows **DNA → RNA → protein**. In some viruses it runs in reverse, RNA → DNA (reverse transcription).
 
 **In one breath:** Nucleotide = base + deoxyribose + phosphate; chains join by 3′–5′ phosphodiester bonds. Double helix: antiparallel, A=T (2 H-bonds), G≡C (3 H-bonds), right-handed, pitch 3.4 nm, 10 bp per turn, 0.34 nm per base pair.
 
@@ -74,11 +81,11 @@ Crick also proposed the **central dogma**: genetic information flows **DNA → R
 
 The length of DNA is the number of base pairs × 0.34 nm. A human diploid cell has 6.6 × 10⁹ bp, so its DNA is about **2.2 m** long, yet the nucleus is only about 10⁻⁶ m across. *E. coli* has 4.6 × 10⁶ bp, about 1.36 mm of DNA. So DNA must be packed very tightly.
 
-In prokaryotes, which have no nucleus, the negatively charged DNA is held in large loops by positively charged proteins in a region called the **nucleoid**.
+In prokaryotes, which have no nucleus, the negatively charged DNA is held in large loops by positively charged proteins in a region called the **[[nucleoid]]**.
 
-In eukaryotes, DNA wraps around **histones**, proteins rich in the basic amino acids **lysine and arginine**, which makes them positively charged. Eight histone molecules form a **histone octamer**. The negatively charged DNA winds around it to form a **nucleosome**; a typical nucleosome holds about **200 bp** of DNA. Under the electron microscope, chromatin looks like **"beads on a string"**. Nucleosomes coil further into chromatin fibres, which fold into the chromosomes seen at metaphase; this higher packing needs **non-histone chromosomal (NHC) proteins**.
+In eukaryotes, DNA wraps around **[[histones|histone]]**, proteins rich in the basic amino acids **lysine and arginine**, which makes them positively charged. Eight histone molecules form a **histone octamer**. The negatively charged DNA winds around it to form a **[[nucleosome]]**; a typical nucleosome holds about **200 bp** of DNA. Under the electron microscope, [[chromatin]] looks like **"beads on a string"**. Nucleosomes coil further into chromatin fibres, which fold into the chromosomes seen at metaphase; this higher packing needs **non-histone chromosomal (NHC) proteins**.
 
-Chromatin that is loosely packed and stains light is **euchromatin**; it is transcriptionally active. Densely packed, dark-staining chromatin is **heterochromatin**, which is inactive.
+Chromatin that is loosely packed and stains light is **[[euchromatin]]**; it is transcriptionally active. Densely packed, dark-staining chromatin is **[[heterochromatin]]**, which is inactive.
 
 ```ng-numerical
 id: ch05-dna-length
@@ -133,13 +140,13 @@ time: 3
 
 ## The search for the genetic material
 
-**Transforming principle (Griffith, 1928).** *Streptococcus pneumoniae* has two strains: S (smooth, capsule, kills mice) and R (rough, no capsule, harmless). Live S kills mice; live R does not; heat-killed S does not. But a mixture of **heat-killed S and live R killed mice**, and live S bacteria were recovered from them. Something from the dead S cells had **transformed** the R cells. Griffith could not say what.
+**Transforming principle (Griffith, 1928).** *Streptococcus pneumoniae* has two strains: S (smooth, capsule, kills mice) and R (rough, no capsule, harmless). Live S kills mice; live R does not; heat-killed S does not. But a mixture of **heat-killed S and live R killed mice**, and live S bacteria were recovered from them. Something from the dead S cells had **[[transformed|transformation]]** the R cells. Griffith could not say what.
 
 **Biochemical proof (Avery, MacLeod and McCarty, 1933–44).** They purified DNA, RNA and protein from heat-killed S cells. Protein-digesting enzymes (proteases) and RNase did not stop transformation, but **DNase did**. So DNA was the transforming principle, though not everyone was convinced.
 
-**Unequivocal proof (Hershey and Chase, 1952).** They grew bacteriophages, viruses that infect bacteria, on media with radioactive **phosphorus (³²P)**, which labels DNA, or radioactive **sulfur (³⁵S)**, which labels protein. After infection, blending and centrifugation, the bacteria infected with ³²P-labelled phages were radioactive, while those infected with ³⁵S phages were not. Only DNA entered the bacteria, so **DNA is the genetic material**.
+**Unequivocal proof (Hershey and Chase, 1952).** They grew [[bacteriophages|bacteriophage]], viruses that infect bacteria, on media with radioactive **phosphorus (³²P)**, which labels DNA, or radioactive **sulfur (³⁵S)**, which labels protein. After infection, blending and centrifugation, the bacteria infected with ³²P-labelled phages were radioactive, while those infected with ³⁵S phages were not. Only DNA entered the bacteria, so **DNA is the genetic material**.
 
-What makes a good genetic material? It must be able to **replicate**, be **chemically and structurally stable**, allow **slow changes (mutation)** for evolution, and **express itself** as Mendelian characters. DNA is the better choice for most organisms. RNA's 2′-OH makes it reactive and less stable, and it mutates faster. DNA's thymine (instead of uracil) adds stability. RNA, however, can act as a catalyst and was probably the **first genetic material** (the RNA world); DNA evolved later as a more stable store. For expressing traits, RNA is better: it is directly used to make proteins.
+What makes a good genetic material? It must be able to **replicate**, be **chemically and structurally stable**, allow **slow changes ([[mutation]])** for evolution, and **express itself** as Mendelian characters. DNA is the better choice for most organisms. RNA's 2′-OH makes it reactive and less stable, and it mutates faster. DNA's thymine (instead of uracil) adds stability. RNA, however, can act as a catalyst and was probably the **first genetic material** (the RNA world); DNA evolved later as a more stable store. For expressing traits, RNA is better: it is directly used to make proteins.
 
 ```ng-steps
 id: ch05-griffith
@@ -161,17 +168,36 @@ step: **Centrifuge**: bacteria pellet, phage coats stay in the supernatant.
 step: ³²P is found **inside the bacteria**; ³⁵S stays outside. So **DNA**, not protein, enters: DNA is the genetic material.
 ```
 
+```ng-video
+id: ch05-video-hershey-chase
+title: Hershey and Chase: DNA is the genetic material | Grade 12 | Biology | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=_XyRaf7gq2Y
+channel: Khan Academy India - English
+note: Then draw the two flasks side by side (³²P and ³⁵S) and shade where the radioactivity ends up in each.
+```
+
+```ng-fill
+id: ch05-read-the-evidence
+title: Predict each result
+cols: What was done | Result
+row: R cells + S extract + protease | [[R cells still become S]]
+row: R cells + S extract + RNase | [[R cells still become S]]
+row: R cells + S extract + DNase | [[no transformation]]
+row: Phages with ³²P | [[radioactive bacteria (pellet)]]
+row: Phages with ³⁵S | [[radioactive supernatant]]
+```
+
 **In one breath:** Griffith found transformation; Avery, MacLeod and McCarty showed DNase stops it; Hershey and Chase showed only ³²P-labelled DNA enters bacteria. DNA is more stable than RNA (no 2′-OH, thymine), but RNA came first and is catalytic.
 
 ## DNA replication
 
-Watson and Crick suggested that each strand serves as a template for a new strand, so each daughter molecule has **one old and one new strand**: **semiconservative replication**.
+Watson and Crick suggested that each strand serves as a template for a new strand, so each daughter molecule has **one old and one new strand**: **[[semiconservative replication|semiconservative-replication]]**.
 
 **Meselson and Stahl (1958)** proved it. They grew *E. coli* for many generations in medium with ¹⁵NH₄Cl, so all DNA was "heavy" (¹⁵N). They moved the cells to ordinary ¹⁴N medium and separated DNA by density in a **caesium chloride (CsCl) density gradient**. After one generation (about 20 minutes), all DNA was of **hybrid** (intermediate) density. After two generations (40 minutes), DNA was half hybrid and half light. This is exactly what semiconservative replication predicts. Taylor and colleagues showed the same in *Vicia faba* (faba bean) using radioactive thymidine.
 
-**The machinery.** The main enzyme is **DNA-dependent DNA polymerase**. It is fast and accurate: *E. coli*, with 4.6 × 10⁶ bp, finishes replication in about **18 minutes**. Deoxyribonucleoside triphosphates act both as substrates and as the energy source. The two strands cannot separate along their whole length at once, so replication happens in a small opening called the **replication fork**.
+**The machinery.** The main enzyme is **[[DNA-dependent DNA polymerase|dna-polymerase]]**. It is fast and accurate: *E. coli*, with 4.6 × 10⁶ bp, finishes replication in about **18 minutes**. Deoxyribonucleoside triphosphates act both as substrates and as the energy source. The two strands cannot separate along their whole length at once, so replication happens in a small opening called the **[[replication fork|replication-fork]]**.
 
-DNA polymerase can add nucleotides **only in the 5′→3′ direction**. So on the template strand running 3′→5′, the new strand is made **continuously** (leading strand). On the other template (5′→3′), it is made **discontinuously** in short fragments (lagging strand), which are joined by **DNA ligase**. Replication starts at a definite region, the **origin of replication (ori)**. In eukaryotes it happens in the **S phase** of the cell cycle.
+DNA polymerase can add nucleotides **only in the 5′→3′ direction**. So on the template strand running 3′→5′, the new strand is made **continuously** (leading strand). On the other template (5′→3′), it is made **discontinuously** in short fragments (lagging strand), which are joined by **[[DNA ligase|dna-ligase]]**. Replication starts at a definite region, the **origin of replication (ori)**. In eukaryotes it happens in the **S phase** of the cell cycle.
 
 ```ng-figure
 id: ch05-replication-fork
@@ -198,6 +224,27 @@ part: 70, 60 | Fork movement | The fork opens towards the unreplicated DNA.
 :::tip Direction of synthesis
 DNA polymerase works only 5′→3′. The continuous strand is made on the template running 3′→5′; the discontinuous one on the template running 5′→3′.
 :::
+
+```ng-figure
+id: ch05-meselson-tubes
+title: What Meselson and Stahl saw
+svg:
+<svg viewBox="0 0 330 172" role="img" aria-label="Four density gradient tubes at 0, 20, 40 and 60 minutes: heavy band, hybrid band, half hybrid and half light, a quarter hybrid and three quarters light" fill="none" stroke="currentColor">
+<path stroke-opacity="0.35" stroke-dasharray="2 4" d="M46,64H316M46,90H316M46,116H316"/><path stroke-width="1.6" d="M84,34V130A16,14,0,0,0,116,130V34M144,34V130A16,14,0,0,0,176,130V34M204,34V130A16,14,0,0,0,236,130V34M264,34V130A16,14,0,0,0,296,130V34"/><path stroke-width="1" stroke-opacity="0.6" d="M84,44H116M144,44H176M204,44H236M264,44H296"/><g stroke="none"><rect x="85" y="108" width="30" height="16" fill="currentColor"/><rect x="145" y="82" width="30" height="16" class="uf"/><rect x="205" y="86" width="30" height="8" class="uf"/><rect x="205" y="60" width="30" height="8" fill="#E0B400"/><rect x="265" y="88" width="30" height="4" class="uf"/><rect x="265" y="58" width="30" height="12" fill="#E0B400"/></g><g fill="currentColor" stroke="none" font-size="11"><text x="4" y="68">Light</text><text x="4" y="94">Hybrid</text><text x="4" y="120">Heavy</text><g text-anchor="middle"><text x="100" y="24">0 min</text><text x="100" y="162">heavy</text><text x="160" y="24">20 min</text><text x="160" y="162">hybrid</text><text x="220" y="24">40 min</text><text x="220" y="162">½ + ½</text><text x="280" y="24">60 min</text><text x="280" y="162">¼ + ¾</text></g></g>
+</svg>
+caption: DNA bands in caesium chloride. The denser the DNA, the lower it settles; a thicker band means more DNA. Our simplified drawing.
+part: 130, 116 | ¹⁵N–¹⁵N (heavy) | Cells grown for many generations in ¹⁵N.
+part: 190, 90 | ¹⁵N–¹⁴N (hybrid) | One old heavy strand, one new light strand in every molecule.
+part: 250, 64 | ¹⁴N–¹⁴N (light) | Appears after the second division; both strands are light.
+part: 310, 90 | Hybrid never vanishes | The two old heavy strands survive, so the band only gets thinner.
+```
+
+```ng-draw
+id: ch05-draw-meselson
+title: Draw the bands at 0, 20 and 40 minutes
+svg: ref: notes#ch05-meselson-tubes
+time: 4
+```
 
 ```ng-steps
 id: ch05-meselson-stahl
@@ -226,13 +273,35 @@ svg: ref: notes#ch05-replication-fork
 time: 4
 ```
 
+```ng-video
+id: ch05-video-lagging
+title: Leading and lagging strands in DNA replication | Grade 12 | Biology | Khan Academy (IN accent)
+youtube: https://www.youtube.com/watch?v=nPGemIBecqo
+channel: Khan Academy India - English
+note: Then draw the fork from memory with 5′ and 3′ on all four strands and an arrowhead on every new piece.
+```
+
+```ng-numerical
+id: ch05-hybrid-left
+title: How much DNA is still hybrid?
+question: Bacteria with only ¹⁵N DNA are moved to ¹⁴N medium. They divide every 20 minutes. What percentage of the DNA molecules is hybrid after {{20*n}} minutes?
+var: n | 2 | 6 | 1
+answer: 200/2^n
+unit: %
+dp: 2
+tol: 2
+step: Generations = {{20*n}} ÷ 20 = {{n}}, so one molecule has become $2^{ {{n}} }={{2^n}}$ molecules.
+step: The two old ¹⁵N strands are now in 2 different molecules, so 2 are hybrid.
+step: Hybrid = 2 ÷ {{2^n}} × 100 = **{{200/2^n:2}} %**; all the rest is light.
+```
+
 **In one breath:** Replication is semiconservative (Meselson–Stahl, ¹⁵N/¹⁴N, CsCl gradient: hybrid after 20 min). DNA polymerase works 5′→3′ only, so one strand is continuous and the other discontinuous, joined by DNA ligase; replication starts at ori, in S phase.
 
 ## Transcription
 
-**Transcription** copies the information of one DNA strand into RNA. Only one strand is copied, for two reasons: if both were copied, the two RNAs would be complementary and pair up into double-stranded RNA, which would not be translated, and the same segment would code for two different proteins.
+**[[Transcription|transcription]]** copies the information of one DNA strand into RNA. Only one strand is copied, for two reasons: if both were copied, the two RNAs would be complementary and pair up into double-stranded RNA, which would not be translated, and the same segment would code for two different proteins.
 
-A **transcription unit** has three regions: a **promoter**, the **structural gene** and a **terminator**. The strand with polarity 3′→5′ acts as the **template strand**. The other strand, 5′→3′, has the same sequence as the RNA (with T instead of U) and is called the **coding strand**, although it codes for nothing itself. The promoter lies towards the 5′ end (upstream) of the structural gene, as defined on the coding strand, and is where RNA polymerase binds; the terminator lies at the 3′ end (downstream).
+A **transcription unit** has three regions: a **[[promoter]]**, the **structural gene** and a **terminator**. The strand with polarity 3′→5′ acts as the **template strand**. The other strand, 5′→3′, has the same sequence as the RNA (with T instead of U) and is called the **coding strand**, although it codes for nothing itself. The promoter lies towards the 5′ end (upstream) of the structural gene, as defined on the coding strand, and is where RNA polymerase binds; the terminator lies at the 3′ end (downstream).
 
 ```ng-figure
 id: ch05-transcription-unit
@@ -263,11 +332,11 @@ row: Role | read by RNA polymerase | not read; same sequence as RNA (T for U)
 row: Promoter position | — | towards its 5′ end (upstream)
 ```
 
-A gene can be defined as the functional unit of inheritance; a **cistron** is a DNA segment coding for one polypeptide. Eukaryotic structural genes are **monocistronic**; bacterial ones are mostly **polycistronic**. Eukaryotic genes are **split genes**: coding sequences, **exons**, are interrupted by non-coding **introns**, which do not appear in the mature RNA.
+A gene can be defined as the functional unit of inheritance; a **cistron** is a DNA segment coding for one polypeptide. Eukaryotic structural genes are **monocistronic**; bacterial ones are mostly **polycistronic**. Eukaryotic genes are **split genes**: coding sequences, **[[exons|exon]]**, are interrupted by non-coding **[[introns|intron]]**, which do not appear in the mature RNA.
 
 **In bacteria**, there are three major RNAs: **mRNA** (template), **tRNA** (brings amino acids, reads the code) and **rRNA** (structural and catalytic role in ribosomes). A single DNA-dependent RNA polymerase makes all of them. It binds the promoter with the help of the **σ (sigma) factor** to start, and the **ρ (rho) factor** helps it stop. In bacteria, mRNA needs no processing and translation can start even before transcription ends, since there is no nuclear membrane.
 
-**In eukaryotes**, there are three RNA polymerases in the nucleus: **RNA polymerase I** makes the 28S, 18S and 5.8S rRNAs; **RNA polymerase II** makes the precursor of mRNA, the **heterogeneous nuclear RNA (hnRNA)**; **RNA polymerase III** makes tRNA, 5S rRNA and snRNAs. The hnRNA is processed: **splicing** removes introns and joins exons; **capping** adds an unusual nucleotide, methyl guanosine triphosphate, at the 5′ end; **tailing** adds 200–300 adenylate residues (poly-A tail) at the 3′ end. The processed hnRNA, now mRNA, goes to the cytoplasm.
+**In eukaryotes**, there are three RNA polymerases in the nucleus: **RNA polymerase I** makes the 28S, 18S and 5.8S rRNAs; **RNA polymerase II** makes the precursor of mRNA, the **heterogeneous nuclear RNA (hnRNA)**; **RNA polymerase III** makes tRNA, 5S rRNA and snRNAs. The hnRNA is processed: **[[splicing]]** removes introns and joins exons; **capping** adds an unusual nucleotide, methyl guanosine triphosphate, at the 5′ end; **tailing** adds 200–300 adenylate residues (poly-A tail) at the 3′ end. The processed hnRNA, now mRNA, goes to the cytoplasm.
 
 ```ng-steps
 id: ch05-hnrna-processing
@@ -278,6 +347,10 @@ step: **Capping**: methyl guanosine triphosphate is added at the **5′ end**.
 step: **Tailing**: 200–300 adenylate residues (poly-A tail) are added at the **3′ end**.
 step: The mature **mRNA** leaves the nucleus for translation.
 ```
+
+<aside class="side-note"><b>Side note:</b> Rifampicin, one of the main medicines against tuberculosis, jams the RNA polymerase of bacteria. The bacteria can no longer make mRNA and die. Our own RNA polymerases have a different shape, so the medicine leaves them alone.</aside>
+
+<aside class="side-note"><b>Side note:</b> The mRNA vaccines against COVID-19 copy the cell's own format: a 5′ cap, a start codon, a coding region, a stop codon and a poly-A tail. Our ribosomes read the message for a few days; then the cell breaks the RNA down. It never enters the nucleus.</aside>
 
 ```ng-fill
 id: ch05-rna-polymerases
@@ -311,16 +384,16 @@ How do four bases code for twenty amino acids? George **Gamow** argued that the 
 
 Features of the code:
 
-- It is a **triplet**: 64 codons, of which **61 code for amino acids** and **3 are stop codons** (UAA, UAG, UGA) that code for none.
+- It is a **triplet**: 64 [[codons|codon]], of which **61 code for amino acids** and **3 are stop codons** (UAA, UAG, UGA) that code for none.
 - **Unambiguous and specific**: one codon codes for only one amino acid.
-- **Degenerate**: some amino acids are coded by more than one codon.
+- **[[Degenerate|degenerate-code]]**: some amino acids are coded by more than one codon.
 - Read in mRNA **continuously**, with no punctuation between codons.
 - **Nearly universal**: UUU codes for phenylalanine from bacteria to humans (a few exceptions in mitochondria and some protozoans).
 - **AUG** has a dual function: it codes for **methionine** and acts as the **start codon**.
 
-Mutations show the code's nature. Inserting or deleting one or two bases shifts the reading frame from that point (a **frameshift**), garbling everything after it; inserting or deleting three bases adds or removes one amino acid and keeps the rest intact. This supports the idea that the code is read as triplets without gaps.
+Mutations show the code's nature. Inserting or deleting one or two bases shifts the reading frame from that point (a **[[frameshift]]**), garbling everything after it; inserting or deleting three bases adds or removes one amino acid and keeps the rest intact. This supports the idea that the code is read as triplets without gaps.
 
-**tRNA, the adapter.** Crick predicted an adapter molecule to read the code and carry amino acids. tRNA has an **anticodon loop** with bases complementary to the codon, and an **amino-acid acceptor end** where its amino acid attaches. Each tRNA is specific for one amino acid; a special initiator tRNA carries the first amino acid; there are no tRNAs for stop codons. tRNA looks like a **clover leaf** in two dimensions and an **inverted L** in three.
+**tRNA, the adapter.** Crick predicted an adapter molecule to read the code and carry amino acids. tRNA has an **[[anticodon loop|anticodon]]** with bases complementary to the codon, and an **amino-acid acceptor end** where its amino acid attaches. Each tRNA is specific for one amino acid; a special initiator tRNA carries the first amino acid; there are no tRNAs for stop codons. tRNA looks like a **clover leaf** in two dimensions and an **inverted L** in three.
 
 ```ng-figure
 id: ch05-trna
@@ -364,15 +437,31 @@ meaning: **UAA**, **UAG**, **UGA** code for no amino acid. **AUG** = methionine 
 prompt: Name the three stop codons.
 ```
 
+<aside class="side-note"><b>Side note:</b> In sickle-cell anaemia one base is changed in the sixth codon of the β-globin gene: GAG becomes GUG in the mRNA, so valine replaces glutamic acid. One letter out of a few hundred bends the whole red blood cell. This is a point mutation; the reading frame stays the same.</aside>
+
+Try it on a short gene. Its coding strand reads **5′-ATG CAT GGC TAA-3′**.
+
+```ng-fill
+id: ch05-read-message
+title: From coding strand to message
+cols: Find | Your answer
+row: Template strand, 3′→5′ | [[TAC GTA CCG ATT]]
+row: mRNA, 5′→3′ | [[AUG CAU GGC UAA]]
+row: Amino acids in the chain | [[3 (UAA is a stop)]]
+row: Anticodon for AUG, 3′→5′ | [[UAC]]
+row: mRNA if the first C is lost | [[AUG AUG GCU AA…]]
+row: What kind of change is that? | [[frameshift: the stop is lost too]]
+```
+
 **In one breath:** Triplet code (Gamow), decoded by Khorana, Nirenberg and Ochoa's enzyme. 61 sense codons, 3 stops (UAA, UAG, UGA); unambiguous, degenerate, continuous, nearly universal; AUG = methionine + start. tRNA: anticodon loop + acceptor end; clover leaf / inverted L.
 
 ## Translation
 
-**Translation** joins amino acids into a polypeptide in the order set by mRNA codons; the bond formed is a peptide bond.
+**[[Translation|translation]]** joins [[amino acids|amino-acid]] into a polypeptide in the order set by mRNA codons; the bond formed is a peptide bond.
 
 1. **Charging (aminoacylation) of tRNA**: each amino acid is activated with **ATP** and attached to its tRNA.
 2. **Initiation**: the ribosome has two subunits. When the small subunit meets the mRNA, translation begins at the start codon **AUG**, recognised by the initiator tRNA carrying methionine.
-3. **Elongation**: charged tRNAs arrive one by one; the ribosome has two sites for neighbouring tRNAs so peptide bonds can form between their amino acids. The ribosome moves codon by codon along the mRNA. Peptide bond formation is catalysed by rRNA (in bacteria, **23S rRNA** acts as a **ribozyme**).
+3. **Elongation**: charged tRNAs arrive one by one; the ribosome has two sites for neighbouring tRNAs so peptide bonds can form between their amino acids. The ribosome moves codon by codon along the mRNA. Peptide bond formation is catalysed by rRNA (in bacteria, **23S rRNA** acts as a **[[ribozyme]]**).
 4. **Termination**: at a stop codon, a **release factor** binds and the finished polypeptide is released.
 
 mRNA also carries **untranslated regions (UTRs)** before the start codon (5′ UTR) and after the stop codon (3′ UTR); they are needed for efficient translation.
@@ -386,11 +475,38 @@ step: **Elongation**: charged tRNAs arrive codon by codon; **23S rRNA (ribozyme)
 step: **Termination**: at a **stop codon**, a **release factor** binds and the polypeptide is released.
 ```
 
+<aside class="side-note"><b>Side note:</b> Bacterial ribosomes are smaller than ours (70S against 80S). Streptomycin and tetracycline stick to the bacterial small subunit and spoil translation there. That is how they can harm a bacterium without stopping protein synthesis in our cells.</aside>
+
+```ng-video
+id: ch05-video-translation
+title: Transcription and Translation: From DNA to Protein
+youtube: https://www.youtube.com/watch?v=bKIpDtJdK8Q
+channel: Professor Dave Explains
+note: Then draw a ribosome on an mRNA with two tRNAs in place, and mark the codon, the anticodon and the new peptide bond.
+```
+
+```ng-numerical
+id: ch05-count-amino-acids
+title: Count the amino acids
+question: A mature mRNA has {{N}} nucleotides. Its 5′ UTR has {{u}} and its 3′ UTR has {{w}} (poly-A tail included). The rest runs from the start codon to the stop codon. How many amino acids does the ribosome join?
+var: c | 100 | 400 | 10
+var: u | 30 | 90 | 10
+var: w | 150 | 300 | 10
+let: N = 3*c+u+w
+answer: c-1
+unit: amino acids
+dp: 0
+tol: 0.1
+step: Coding region = {{N}} − {{u}} − {{w}} = {{3*c}} nucleotides.
+step: Codons = {{3*c}} ÷ 3 = {{c}}, counting the stop codon.
+step: The stop codon brings no amino acid: {{c}} − 1 = **{{c-1}}**.
+```
+
 **In one breath:** tRNA charging (ATP) → initiation at AUG with initiator tRNA → elongation with peptide bonds made by rRNA (23S ribozyme) → release factor at the stop codon. UTRs flank the coding region.
 
 ## Regulation of gene expression: the lac operon
 
-Cells do not make every protein all the time. In eukaryotes, expression can be regulated at transcription, at processing (splicing), at mRNA transport from nucleus to cytoplasm, and at translation. In bacteria, control is mostly at the start of transcription, often through an **operon**: a set of genes with related functions controlled together.
+Cells do not make every protein all the time. In eukaryotes, expression can be regulated at transcription, at processing (splicing), at mRNA transport from nucleus to cytoplasm, and at translation. In bacteria, control is mostly at the start of transcription, often through an **[[operon]]**: a set of genes with related functions controlled together.
 
 The **lac operon** of *E. coli*, explained by François **Jacob** and Jacques **Monod**, controls the use of lactose. It has a regulatory gene **i** and three structural genes:
 
@@ -398,7 +514,7 @@ The **lac operon** of *E. coli*, explained by François **Jacob** and Jacques **
 - **y** codes for **permease**, which increases the cell's permeability to lactose;
 - **a** codes for **transacetylase**.
 
-The **i gene** codes for a **repressor** protein. It is made all the time (constitutively). In the **absence of lactose**, the repressor binds the **operator** and blocks RNA polymerase, so z, y and a are not transcribed. When **lactose** (the **inducer**) is present, it enters the cell through the small amount of permease always present, binds the repressor and **inactivates** it. The repressor can no longer bind the operator, RNA polymerase transcribes the structural genes, and the enzymes for lactose use are made. Because the repressor switches the operon off, this is **negative regulation**.
+The **i gene** codes for a **[[repressor]]** protein. It is made all the time (constitutively). In the **absence of lactose**, the repressor binds the **[[operator]]** and blocks RNA polymerase, so z, y and a are not transcribed. When **lactose** (the **[[inducer]]**) is present, it enters the cell through the small amount of permease always present, binds the repressor and **inactivates** it. The repressor can no longer bind the operator, RNA polymerase transcribes the structural genes, and the enzymes for lactose use are made. Because the repressor switches the operon off, this is **negative regulation**.
 
 ```ng-figure
 id: ch05-lac-operon
@@ -455,6 +571,25 @@ svg: ref: notes#ch05-lac-operon
 time: 5
 ```
 
+```ng-video
+id: ch05-video-operon
+title: Gene Regulation and the Operon
+youtube: https://www.youtube.com/watch?v=h_1QLdtF8d0
+channel: Amoeba Sisters
+note: Then draw the lac operon twice, OFF above and ON below, and write one line under each saying where the repressor is.
+```
+
+```ng-fill
+id: ch05-lac-what-if
+title: Broken parts: is the operon on or off?
+cols: The cell | z, y, a | Why
+row: Normal, no lactose | [[off]] | [[repressor sits on the operator]]
+row: Normal, with lactose | [[on]] | [[lactose inactivates the repressor]]
+row: Broken i gene, no lactose | [[on]] | [[no working repressor]]
+row: Damaged operator, no lactose | [[on]] | [[repressor cannot bind]]
+row: No promoter, with lactose | [[off]] | [[RNA polymerase cannot bind]]
+```
+
 **In one breath:** Lac operon (Jacob and Monod): i makes a repressor that binds the operator; z (β-galactosidase), y (permease), a (transacetylase). Lactose, the inducer, inactivates the repressor, so the genes are transcribed: negative regulation.
 
 ## Human Genome Project and DNA fingerprinting
@@ -475,9 +610,11 @@ Salient findings:
 
 Whole genomes of other organisms, including the rice genome, have also been sequenced, helping crop improvement.
 
-**DNA fingerprinting**, developed by Alec **Jeffreys**, compares the repetitive DNA of individuals. A small part of the genome is made of short sequences repeated many times. Spun in a density gradient, bulk DNA forms a major peak and these repeats form small **satellite** peaks; this is **satellite DNA**. Satellites (micro- and mini-satellites) do not code for proteins and show high **polymorphism**: they differ from person to person and are inherited. Jeffreys used a **variable number tandem repeat (VNTR)** as a probe. Sizes of VNTRs vary from 0.1 to 20 kb.
+<aside class="side-note"><b>Side note:</b> The count of genes has come down since: about 20,000 human genes code for proteins, and the last gaps in the sequence were closed only in 2022. In the exam write the textbook's 30,000. The largest gene has a hard side too: faults in dystrophin cause Duchenne muscular dystrophy, a muscle-wasting disease seen mostly in boys because the gene is on the X chromosome.</aside>
 
-Steps: isolate DNA → digest it with **restriction endonucleases** → separate the fragments by **gel electrophoresis** → transfer (blot) them to a nitrocellulose or nylon membrane (**Southern blotting**) → **hybridise** with a labelled VNTR probe → detect the hybridised fragments by **autoradiography**. The band pattern is unique to each person except identical twins. Uses: forensic science, paternity disputes, and studies of population and genetic diversity.
+**[[DNA fingerprinting|dna-fingerprinting]]**, developed by Alec **Jeffreys**, compares the repetitive DNA of individuals. A small part of the genome is made of short sequences repeated many times. Spun in a density gradient, bulk DNA forms a major peak and these repeats form small **satellite** peaks; this is **[[satellite DNA|satellite-dna]]**. Satellites (micro- and mini-satellites) do not code for proteins and show high **[[polymorphism]]**: they differ from person to person and are inherited. Jeffreys used a **variable number tandem repeat (VNTR)** as a probe. Sizes of VNTRs vary from 0.1 to 20 kb.
+
+Steps: isolate DNA → digest it with **restriction endonucleases** → separate the fragments by **[[gel electrophoresis|electrophoresis]]** → transfer (blot) them to a nitrocellulose or nylon membrane (**Southern blotting**) → **hybridise** with a labelled VNTR probe → detect the hybridised fragments by **autoradiography**. The band pattern is unique to each person except identical twins. Uses: forensic science, paternity disputes, and studies of population and genetic diversity.
 
 ```ng-steps
 id: ch05-fingerprinting
@@ -490,12 +627,41 @@ step: **Hybridise** with a labelled **VNTR probe**.
 step: **Autoradiography** shows the bands: a pattern unique to each person except identical twins.
 ```
 
+A child gets half its DNA from each parent, so **every band of the child must be found in the mother or in the father**. Cross out the bands shared with the mother; the true father must have all that are left.
+
+```ng-figure
+id: ch05-paternity-gel
+title: Who is the father?
+svg:
+<svg viewBox="0 0 320 176" role="img" aria-label="DNA fingerprint of a mother, a child and two men, four bands in each lane" fill="none" stroke="currentColor">
+<path stroke-width="1.2" stroke-opacity="0.6" d="M54,34H298V166H54Z"/><g stroke="none"><rect x="72" y="38" width="28" height="4" fill="currentColor" fill-opacity="0.35"/><rect x="69" y="47.5" width="34" height="5" class="uf"/><rect x="69" y="79.5" width="34" height="5" class="uf"/><rect x="69" y="103.5" width="34" height="5" class="uf"/><rect x="69" y="139.5" width="34" height="5" class="uf"/><rect x="132" y="38" width="28" height="4" fill="currentColor" fill-opacity="0.35"/><rect x="129" y="47.5" width="34" height="5" class="uf"/><rect x="129" y="63.5" width="34" height="5" fill="#E0B400"/><rect x="129" y="103.5" width="34" height="5" class="uf"/><rect x="129" y="125.5" width="34" height="5" fill="#E0B400"/><rect x="192" y="38" width="28" height="4" fill="currentColor" fill-opacity="0.35"/><rect x="189" y="55.5" width="34" height="5" class="uf"/><rect x="189" y="91.5" width="34" height="5" class="uf"/><rect x="189" y="125.5" width="34" height="5" class="uf"/><rect x="189" y="147.5" width="34" height="5" class="uf"/><rect x="252" y="38" width="28" height="4" fill="currentColor" fill-opacity="0.35"/><rect x="249" y="63.5" width="34" height="5" class="uf"/><rect x="249" y="71.5" width="34" height="5" class="uf"/><rect x="249" y="115.5" width="34" height="5" class="uf"/><rect x="249" y="125.5" width="34" height="5" class="uf"/></g><path stroke-width="1.2" d="M26,72V128M22,122L26,129L30,122"/><g fill="currentColor" stroke="none" font-size="11"><text x="4" y="52">Long</text><text x="4" y="152">Short</text><g text-anchor="middle"><text x="86" y="24">Mother</text><text x="146" y="24">Child</text><text x="206" y="24">Man 1</text><text x="266" y="24">Man 2</text></g></g>
+</svg>
+caption: Four lanes of an autoradiogram. Gold: the child's two bands that do not come from the mother. Man 2 has both of them. Our own made-up pattern.
+part: 116, 50 | Band from the mother | The same height in both lanes means the same length of DNA.
+part: 176, 66 | Band from the father | The mother lacks it, so the father must have it. Only Man 2 does.
+part: 176, 128 | A shared band proves little | Man 1 has this one too, by chance. One match is not enough.
+part: 236, 150 | Short fragments | They move fastest, so they end farthest from the wells (grey) where the samples started.
+```
+
 ```ng-mnemonic
 id: ch05-fingerprint-order
 title: Order of DNA fingerprinting steps
 trick: **I D**on't **E**at **S**weets **H**ere **A**gain
 meaning: **I**solate → **D**igest → **E**lectrophoresis → **S**outhern blot → **H**ybridise (VNTR probe) → **A**utoradiograph.
 prompt: List the steps of DNA fingerprinting in order.
+```
+
+Now try one with numbers. The child's bands are **2, 5, 7 and 9 kb**; the mother's are **2, 4, 7 and 8 kb**.
+
+```ng-fill
+id: ch05-paternity-check
+title: Which man can be the father?
+cols: Find | Your answer
+row: Bands from the mother | [[2 and 7 kb]]
+row: Bands the father must have | [[5 and 9 kb]]
+row: Man A: 3, 5, 8, 11 kb | [[not the father: 9 kb is missing]]
+row: Man B: 1, 5, 9, 12 kb | [[can be the father: has both]]
+row: Enzyme that cut the DNA | [[restriction endonuclease]]
 ```
 
 **In one breath:** HGP (1990–2003): 3164.7 million bp, about 30,000 genes, 99.9% identical, under 2% coding, chromosome 1 most genes, Y fewest, 1.4 million SNPs. DNA fingerprinting uses polymorphic satellite DNA (VNTR probe): digest, electrophorese, Southern blot, hybridise, autoradiograph.

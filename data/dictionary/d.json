@@ -482,6 +482,27 @@
    ]
   },
   {
+   "id": "degenerate-code",
+   "word": "degenerate code",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dih-JEN-uh-rit KOHD",
+   "short": "a code where several codons can mean one amino acid",
+   "senses": [
+    {
+     "meaning": "A property of the genetic code: some amino acids are coded by more than one codon. It does not mean faulty.",
+     "example": "The code is degenerate, yet each codon has only one meaning.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "codon"
+   ]
+  },
+  {
    "id": "degree-of-a-differential-equation",
    "word": "degree of a differential equation",
    "kind": "term",
@@ -1608,6 +1629,28 @@
    ]
   },
   {
+   "id": "directional-selection",
+   "word": "directional selection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dih-REK-shuh-nul",
+   "short": "selection that favours one extreme",
+   "senses": [
+    {
+     "meaning": "Natural selection in which one extreme is favoured, so the peak of the curve shifts in that direction.",
+     "example": "Resistance to a pesticide spreads by directional selection.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "stabilising-selection",
+    "disruptive-selection"
+   ]
+  },
+  {
    "id": "disdain",
    "word": "disdain",
    "kind": "word",
@@ -1762,6 +1805,28 @@
    ]
   },
   {
+   "id": "disruptive-selection",
+   "word": "disruptive selection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dis-RUP-tiv",
+   "short": "selection that favours both extremes",
+   "senses": [
+    {
+     "meaning": "Natural selection in which both extremes are favoured over the mean, so the curve forms two peaks.",
+     "example": "Disruptive selection can split one population into two.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "stabilising-selection",
+    "directional-selection"
+   ]
+  },
+  {
    "id": "dissertation",
    "word": "dissertation",
    "kind": "word",
@@ -1905,6 +1970,95 @@
    "related": [
     "associative",
     "commutative"
+   ]
+  },
+  {
+   "id": "divergent-evolution",
+   "word": "divergent evolution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-VUR-junt",
+   "short": "one ancestral form changing in different directions",
+   "senses": [
+    {
+     "meaning": "Evolution in which one ancestral structure develops along different lines as it is adapted to different needs.",
+     "example": "The forelimbs of mammals show divergent evolution.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin dis-, apart, + vergere, to bend.",
+   "related": [
+    "convergent-evolution",
+    "homologous-organs"
+   ]
+  },
+  {
+   "id": "dna-fingerprinting",
+   "word": "DNA fingerprinting",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dee-en-AY FING-ger-print-ing",
+   "short": "identifying a person from a pattern of DNA bands",
+   "senses": [
+    {
+     "meaning": "A method that compares the lengths of repeated DNA sequences to tell individuals apart or to show that they are related.",
+     "example": "DNA fingerprinting can settle who a child's father is.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "satellite-dna",
+    "electrophoresis"
+   ]
+  },
+  {
+   "id": "dna-ligase",
+   "word": "DNA ligase",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dee-en-AY LY-gayz",
+   "short": "the enzyme that joins pieces of DNA",
+   "senses": [
+    {
+     "meaning": "The enzyme that seals breaks in the backbone of DNA, such as those between the short fragments of the discontinuous strand.",
+     "example": "DNA ligase turns many short fragments into one strand.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin ligare, to tie.",
+   "related": [
+    "dna-polymerase"
+   ]
+  },
+  {
+   "id": "dna-polymerase",
+   "word": "DNA polymerase",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dee-en-AY puh-LIM-uh-rayz",
+   "short": "the enzyme that builds a new DNA strand",
+   "senses": [
+    {
+     "meaning": "The enzyme that joins nucleotides into a new DNA strand along a template, only in the 5′ to 3′ direction.",
+     "example": "DNA polymerase needs a template to copy.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "dna-ligase",
+    "replication-fork"
    ]
   },
   {
@@ -2187,6 +2341,29 @@
     "syngamy",
     "endosperm",
     "embryo-sac"
+   ]
+  },
+  {
+   "id": "double-helix",
+   "word": "double helix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DUB-ul HEE-liks",
+   "short": "two strands coiled round one shared axis: the shape of DNA",
+   "senses": [
+    {
+     "meaning": "The shape of DNA: two antiparallel strands wound round a common axis, held together by pairs of bases.",
+     "example": "The double helix makes one full turn every 3.4 nm.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Helix is Greek for a spiral or coil.",
+   "related": [
+    "dna",
+    "antiparallel"
    ]
   },
   {

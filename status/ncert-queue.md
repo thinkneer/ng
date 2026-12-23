@@ -120,7 +120,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [x] maths ch-13 (quick checks now 5/5; videos 3; dictionary links 22). Maths is done in this pass.
 - [x] biology ch-01 + ch-02 (a quick check in every section; videos 2 and 4; dictionary links 31 and 31). The other Biology chapters still lack videos and the You need from earlier box.
 - [x] biology ch-03 + ch-04 (a quick check in every section; videos 3 and 4; dictionary links 30 and 31)
-- [ ] biology ch-05 + ch-06
+- [x] biology ch-05 + ch-06 (a quick check in every section; videos 4 and 3; dictionary links 40 and 29)
 - [ ] biology ch-07 + ch-08
 - [ ] biology ch-09 + ch-10
 - [ ] biology ch-11 + ch-12
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 biology ch-05 + ch-06 · 2026-12-23 19:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -467,3 +466,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-23 13:26 UTC · Class 12 · Priority 2: maths ch-13 latest rules · You need from earlier box, 3 quick checks (given-F fill, late-bus two-route fill, missing-probability-and-mean numerical), 2 new figures (36-outcome grid, total probability as an area with 4 pins), a rare-cause screening-test part with a living graph, 22 dictionary links (13 new entries + 2 maths senses) · videos 3 for all / 0 admin-only · X cards 0 (none credible) · timeline already had 3 · next: biology ch-01 + ch-02
 - 2026-12-23 15:27 UTC · Class 12 · Priority 2: biology ch-01 + ch-02 latest rules · 2 You need from earlier boxes, 9 quick checks (ch-01: before/after and what-each-device-stops fills, embryo-sac chromosomes and meioses-for-seeds numericals; ch-02: name-the-event and which-part fills, motile-sperm and ovulation-day numericals, why-the-loop-stops explain), 5 side notes, 62 dictionary links (49 new biology entries + 2 senses + Class 12 on 13 reused senses) · videos 2 + 4 for all / 0 admin-only (a double-fertilisation clip, yGw0qXl57qg, could not be checked: rate limit) · X cards 0 (none credible) · timeline already had 3 + 3 · next: biology ch-03 + ch-04
 - 2026-12-23 17:35 UTC · Class 12 · Priority 2: biology ch-03 + ch-04 latest rules · 2 You need from earlier boxes, 9 quick checks (ch-03: why-the-ban explain, doubling-time numerical, STI cause-and-cure and which-ART fills; ch-04: seven-pairs, dominant-allele-count and pedigree-clue fills, recombination-frequency numerical), 2 missing board diagrams with pins + `ng-draw` + card (vasectomy/tubectomy; dominant vs recessive pedigrees) and a two-step way to read a pedigree, a 1:6:15:20:15:6:1 skin-colour figure, 8 side notes, 61 dictionary links (50 new biology entries + 2 senses + Class 12 on gene and chromosome) · videos 3 + 4 for all / 0 admin-only (a sex-determination clip, fNTO6qiy4iE, could not be checked: rate limit) · X cards 0 (none credible) · timeline already had 2 + 3 · next: biology ch-05 + ch-06
+- 2026-12-23 19:29 UTC · Class 12 · Priority 2: biology ch-05 + ch-06 latest rules · 2 You need from earlier boxes, 13 quick checks (ch-05: predict-the-result, coding-strand-to-message, broken-lac-operon and which-father fills, hybrid-DNA and count-the-amino-acids numericals; ch-06: origin names, homologous or analogous, marsupial look-alikes and kind-of-selection fills, antibiotic-resistance explain), 3 missing board diagrams with pins (Meselson–Stahl tubes with `ng-draw`, a paternity gel, vertebrate forelimbs), a living graph of a hidden recessive allele, 9 side notes, 1 card redrawn + 1 new, 69 dictionary links (57 new biology entries + 4 senses + Class 12 on 4 reused senses) · videos 4 + 3 for all / 0 admin-only · X cards 0 (none credible) · timeline already had 5 + 4 · next: biology ch-07 + ch-08
