@@ -126,6 +126,7 @@ export const data = {
 // The Pursuit of Artificial Intelligence (admin decision, 14 Dec 2026): the admin's own 24-month AI book, admin only, depth-first.
 // Economics (admin request, 21 Dec 2026): Economics from First Principles, for every member, depth-first.
 export const AFTER_12 = ['hvac', 'feynman', 'ielts', 'languages', 'ai', 'economics'];
+// Management (drawn maps, admin only since 23 Dec 2026) is listed in Career but is not a class a member can be in.
 // The three doors (admin decision, 22 Dec 2026): School = Classes 9–12, Career = these groups, Library = books and languages.
 export const CAREER = [
   { id: 'fields', title: 'Fields', classes: ['ai', 'economics', 'management', 'hvac'] },

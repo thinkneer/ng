@@ -2,7 +2,7 @@
 
 _Niyaz, 22 Dec 2026: "Career to have management too, and the concept i want to master is value chain by michael porter. Only one topic but must make me master."_
 
-`#/management` (Career → Management), for every member. **One topic and nothing else:** no page names, lists or hints at another management topic. A new topic comes only when Niyaz asks for one.
+`#/management/chain` (Career → Management → The value chain). **Admin only since 23 Dec 2026** (Niyaz: "visible to only me"). One topic to mastery; the seventeen business books he asked for on 23 Dec stand beside it as a second map (`lessons.md`). A new topic comes only when Niyaz asks for one.
 
 It uses the drawn-map page of HVAC and Economics (`app/maps.js`, `app/views/building.js`), but has no book, no chapters and no entry in `data/classes.json`: Career lists it from `app/maps.js` + `app/views/career.js`.
 

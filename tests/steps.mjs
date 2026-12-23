@@ -19,6 +19,7 @@ const flags = (s) => [s.read, s.cards, s.paper, s.done, s.next];
 
 const { dayDone, nextChapter, taskPage } = await import('../app/timetable.js');
 const { CAREER, AFTER_12, doorOf, toolsOf } = await import('../app/data.js');
+const { classVisible } = await import('../app/access.js');
 test('done for today only when every session was kept, not when its time has passed', () => {
   const at = new Date(2026, 11, 22, 13, 8), plan = [{ id: 'a', start: '09:00', mins: 45 }, { id: 'b', start: '10:00', mins: 45 }];
   const day = (log) => dayDone(plan, at, { tt_log: { '2026-12-22': log } }, at);
@@ -31,6 +32,13 @@ test('every class sits behind one door', () => {
   assert.equal(AFTER_12.includes('management'), false);
   assert.deepEqual(['9', '12', 'ai', 'hvac', 'languages'].map(doorOf), ['school', 'school', 'career', 'career', 'library']);
   assert.deepEqual(['9', 'hvac', 'languages'].map(toolsOf), ['school', 'career', 'school']);
+});
+test('Management and HVAC are the admin’s alone', () => {
+  for (const [session, sees] of [[{ db: true, role: 'student' }, false], [{ db: true, role: 'teacher' }, false], [{ db: true, role: 'admin' }, true]]) {
+    store.set('session', session);
+    assert.deepEqual(['management', 'hvac', 'economics'].map(classVisible), [sees, sees, true]);
+  }
+  store.set('session', null);
 });
 test('a new chapter opens with Read only', () => {
   const s = state(sub, full);

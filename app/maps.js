@@ -1,10 +1,10 @@
 // The drawn maps: a subject opened as one picture whose places open into their own parts, with no fixed bottom.
 //   HVAC (#/hvac, admin only) = a building cut open · Economics (#/economics, every member) = one economy on a page ·
-//   Management (#/management, every member) = Porter's value chain, one topic to mastery. It has no books and is not a class
-//   in data/classes.json: Career lists it from here.
-// One page draws both (app/views/building.js); what differs is here. Data per map: <dir><part>.json + .svg, and an
+//   Management (#/management, admin only since 23 Dec 2026) = two maps: Porter's value chain, one topic to mastery, and one
+//   working day in seventeen business books. No books of its own and not a class in data/classes.json: Career lists it.
+// One page draws them all (app/views/building.js); what differs is here. Data per map: <dir><part>.json + .svg, and an
 // index written by build-index. Rules: status/class-hvac/building.md, status/class-economics/map.md,
-// status/class-management/value-chain.md.
+// status/class-management/value-chain.md, status/class-management/lessons.md.
 export const MAPS = {
   hvac: {
     cls: 'hvac', root: 'building', dir: 'content/class-hvac/building/', index: 'data/hvac-building.json', content: 'content/class-hvac/general/',
@@ -30,7 +30,7 @@ export const MAPS = {
   },
   management: {
     cls: 'management', root: 'value-chain', dir: 'content/class-management/map/', index: 'data/value-chain.json', content: 'content/class-management/general/',
-    base: '#/management/chain', home: '#/management', progress: 'valuechain', ref: 'value-chain/', colour: '7A3E57', wordBook: 'dictionary',
+    base: '#/management/chain', home: '#/management/chain', up: ['#/management', 'Management'], progress: 'valuechain', ref: 'value-chain/', colour: '7A3E57', wordBook: 'dictionary',
     title: 'The value chain', name: 'Value chain', eyebrow: 'Management · one idea, to mastery', it: 'the value chain', rest: 'The rest of the chain', later: 'Later',
     books: {}, also: [],
     foot: 'A place fills with colour once you have worked it out on paper. The gold frame shows where to go next. Barchan, Lowline and Subah are imagined firms and their numbers are examples; the four true cases name their sources.',
@@ -38,6 +38,17 @@ export const MAPS = {
     tick: 'I worked it out on paper',
     partNote: 'its own drawing, what sits inside it and problems for paper', partHint: 'e.g. an example from another trade',
     moreHint: 'e.g. another true case, a harder problem, explain this step more slowly',
+  },
+  lessons: {
+    cls: 'management', root: 'day', dir: 'content/class-management/lessons/', index: 'data/management-lessons.json', content: 'content/class-management/general/',
+    base: '#/management/lessons', home: '#/management/lessons', up: ['#/management', 'Management'], progress: 'lessons', ref: 'lessons/', colour: '2F6FB5', wordBook: 'dictionary',
+    title: 'One working day', name: 'Working day', eyebrow: 'Management · seventeen books at work', it: 'the day', rest: 'The rest of the day', later: 'Later',
+    books: {}, also: [], layersHead: 'The lessons', rootHead: 'Before you start',
+    foot: 'A moment fills with colour once you have used one of its lessons at work. The gold frame shows where to go next. Barchan and its people are imagined and the numbers are examples. Our own words and drawings.',
+    rippleHead: 'When this happens at work', ripplePick: 'Pick the trouble you are in, and see which lessons to use, in which order.', rippleGuess: 'First on paper: what would you do now? Two lines.', rippleNote: 'An order to try, not a law. Change it when your case is different.',
+    tick: 'I used one of these at work', ticked: 'Used at work · inked in',
+    partNote: 'its own drawing and lessons', partHint: 'e.g. an example from tenders, from a site handover',
+    moreHint: 'e.g. another example from my kind of work, a harder case, one more book',
   },
 };
 /** The map a request belongs to, from its ref (building/<part>, economy/<part>). */

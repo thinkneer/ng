@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "building.schema.json",
-  "title": "One part of a drawn map (the HVAC building, content/class-hvac/building/<id>.json; the economy, content/class-economics/map/<id>.json; the value chain, content/class-management/map/<id>.json): its drawing, the parts inside it, its own layers, what to read in the books, and links to other parts. Rules: status/class-hvac/building.md, status/class-economics/map.md.",
+  "title": "One part of a drawn map (the HVAC building, content/class-hvac/building/<id>.json; the economy, content/class-economics/map/<id>.json; the value chain, content/class-management/map/<id>.json; the working day, content/class-management/lessons/<id>.json): its drawing, the parts inside it, its own layers, what to read in the books, and links to other parts. Rules: status/class-hvac/building.md, status/class-economics/map.md.",
   "definitions": {
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 50 },
     "ref": { "type": "string", "pattern": "^[a-z0-9-]+/ch-[0-9]+(#.+)?$", "description": "<book>/<chapter> or <book>/<chapter>#<## heading, exactly>" },
