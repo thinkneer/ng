@@ -614,6 +614,29 @@
    ]
   },
   {
+   "id": "addiction",
+   "word": "addiction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-DIK-shun",
+   "short": "being unable to stop, though it harms you",
+   "senses": [
+    {
+     "meaning": "A psychological attachment to the feelings a drug or drink gives, so that the person keeps taking it even though it harms them.",
+     "example": "Addiction usually begins with one try \"just to see\".",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin addicere, to hand over: an addict was once a person handed over to another.",
+   "related": [
+    "withdrawal-syndrome",
+    "opioid"
+   ]
+  },
+  {
    "id": "adjective",
    "word": "adjective",
    "kind": "grammar",
@@ -804,6 +827,28 @@
    "forms": [
     "advocated",
     "advocating"
+   ]
+  },
+  {
+   "id": "aerobic",
+   "word": "aerobic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "air-OH-bik",
+   "short": "living or happening with oxygen",
+   "senses": [
+    {
+     "meaning": "Needing or using oxygen; aerobic bacteria grow well only where there is plenty of air.",
+     "example": "Air is pumped into the tank so that aerobic microbes multiply.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek aer, air + bios, life.",
+   "related": [
+    "anaerobic"
    ]
   },
   {
@@ -1125,6 +1170,29 @@
     "gene",
     "dominant-allele",
     "recessive-allele"
+   ]
+  },
+  {
+   "id": "allergy",
+   "word": "allergy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-ur-jee",
+   "short": "an exaggerated immune response to a harmless thing",
+   "senses": [
+    {
+     "meaning": "An exaggerated response of the immune system to certain antigens in the environment, such as pollen or dust mites; IgE antibodies and histamine are involved.",
+     "example": "Her allergy to pollen makes her sneeze every spring.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek allos, other + ergon, work: a changed way of reacting.",
+   "related": [
+    "histamine",
+    "antigen"
    ]
   },
   {
@@ -1618,6 +1686,29 @@
    ]
   },
   {
+   "id": "anaerobic",
+   "word": "anaerobic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "an-air-OH-bik",
+   "short": "living or happening without oxygen",
+   "senses": [
+    {
+     "meaning": "Working or living without oxygen; many methane-making bacteria are killed by air.",
+     "example": "A biogas tank is kept sealed because its bacteria are anaerobic.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek an-, without + aer, air + bios, life.",
+   "related": [
+    "aerobic",
+    "methanogen"
+   ]
+  },
+  {
    "id": "anaesthetic",
    "word": "anaesthetic",
    "kind": "term",
@@ -2016,6 +2107,51 @@
    ]
   },
   {
+   "id": "antibiotic",
+   "word": "antibiotic",
+   "kind": "term",
+   "pos": "noun",
+   "say": "an-tee-by-OT-ik",
+   "short": "a drug from microbes that kills or slows bacteria",
+   "senses": [
+    {
+     "meaning": "A chemical made by some microbes that kills or slows the growth of other, disease-causing microbes.",
+     "example": "An antibiotic can cure typhoid but not a cold, which a virus causes.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek anti, against + bios, life.",
+   "related": [
+    "pathogen",
+    "fermentor"
+   ]
+  },
+  {
+   "id": "antibody",
+   "word": "antibody",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AN-tee-bod-ee",
+   "short": "a Y-shaped blood protein that grips one antigen",
+   "senses": [
+    {
+     "meaning": "A protein of four chains (H₂L₂) made by B-lymphocytes that binds to one particular antigen.",
+     "example": "The antibody made against measles does not recognise mumps.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "antigen",
+    "lymphocyte"
+   ]
+  },
+  {
    "id": "anticodon",
    "word": "anticodon",
    "kind": "term",
@@ -2064,6 +2200,29 @@
    "related": [
     "derivative",
     "indefinite-integral"
+   ]
+  },
+  {
+   "id": "antigen",
+   "word": "antigen",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AN-tee-jun",
+   "short": "a foreign substance that sets off an immune response",
+   "senses": [
+    {
+     "meaning": "A molecule, usually on the surface of a microbe or a foreign cell, that the immune system recognises and responds to.",
+     "example": "A vaccine shows the body an antigen without causing the disease.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Short for \"antibody generator\".",
+   "related": [
+    "antibody",
+    "vaccine"
    ]
   },
   {
@@ -3074,6 +3233,28 @@
     "geitonogamy",
     "pollination",
     "cleistogamous"
+   ]
+  },
+  {
+   "id": "autoimmunity",
+   "word": "autoimmunity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "aw-toh-im-YOO-ni-tee",
+   "short": "the immune system attacking the body's own cells",
+   "senses": [
+    {
+     "meaning": "A condition in which the body fails to treat some of its own cells as \"self\" and attacks them, as in rheumatoid arthritis.",
+     "example": "In autoimmunity the defender becomes the attacker.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek autos, self + immunity.",
+   "related": [
+    "immunity"
    ]
   },
   {
