@@ -96,6 +96,7 @@ function toolTiles(cls, stream, sub, deep, examOk) {
     sub.handbook ? tile(routeFor(cls.id, stream.id, sub.id, 'handbook'), 'book', 'Your Handbook PDF', 'On this phone, beside the notes') : '',
     sub.stories?.length ? tile(routeFor(cls.id, stream.id, sub.id, 'stories'), 'book', 'True stories', `${sub.stories.length} behind the ideas`) : '',
     !deep && chs.some((c) => c.items?.mustknow) ? tile(routeFor(cls.id, stream.id, sub.id, 'exam-eve'), 'bolt', 'Exam eve', 'Night-before reread') : '',
+    chs.some((c) => c.items?.likely) ? tile(routeFor(cls.id, stream.id, sub.id, 'likely'), 'sparkle', 'Likely board questions', 'Every chapter, one page') : '',
     examOk ? examTile(cls, stream, sub, tile) : '',
     /^(9|10|11|12)$/.test(cls.id) && chs.some((c) => c.book) ? '<span data-ncertbook hidden></span>' : '',
   ].filter(Boolean);

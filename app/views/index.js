@@ -34,11 +34,13 @@ const L = {
   management: () => import('./management.js'),
   articles: () => import('./articles.js'),
   topics: () => import('./topics.js'),
+  likely: () => import('./likely.js'),
 };
 
 export const views = {
   home: lazy(L.home, 'home'),
   school: lazy(L.school, 'school'),
+  likely: lazy(L.likely, 'likely'),
   career: lazy(L.career, 'career'),
   road: lazy(L.road, 'road'),
   mile: lazy(L.road, 'mile'),

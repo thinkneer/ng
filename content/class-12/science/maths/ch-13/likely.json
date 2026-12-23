@@ -1,0 +1,64 @@
+{
+  "note": "Bayes' theorem fits a case study well. Name the events first: that line carries a mark.",
+  "questions": [
+    {
+      "id": "lk-01",
+      "ask": "Machine A makes 60% of the items with 2% defective; machine B makes 40% with 1% defective. An item is defective: find the chance it came from B.",
+      "marks": "4 or 5",
+      "seen": [
+        "2017",
+        "2018",
+        "2019",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "1/4"
+    },
+    {
+      "id": "lk-02",
+      "ask": "Two bulbs are drawn without replacement from 10, of which 3 are defective. Find the distribution of the number of defectives and its mean.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2018",
+        "2019",
+        "2023",
+        "2025"
+      ],
+      "stars": 3,
+      "answer": "7/15, 7/15, 1/15; mean 0.6"
+    },
+    {
+      "id": "lk-03",
+      "ask": "Three students solve a problem with chances 1/2, 1/3, 1/4, independently. Find the chance that (a) it is solved, (b) exactly one solves it.",
+      "marks": "1 to 3",
+      "seen": [
+        "2017",
+        "2019",
+        "2020",
+        "2024",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "3/4; 11/24"
+    },
+    {
+      "id": "lk-04",
+      "ask": "Two dice: find P(at least one 4 | sum is a multiple of 5), or find P(A ∪ B) from a conditional probability.",
+      "marks": "1 or 2",
+      "seen": [
+        "2018",
+        "2020",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "4/7"
+    }
+  ]
+}

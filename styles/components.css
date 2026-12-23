@@ -871,3 +871,17 @@ textarea.req__note { resize: vertical; min-height: 4.5rem; }
 .prose ul.road-gate { list-style: none; padding: 0; margin-inline: 0; }
 .road-gate__line { font-size: var(--fs-body); font-weight: 400; color: var(--text); display: flex; gap: var(--s-3); padding: var(--s-3) 0; min-height: var(--tap); cursor: pointer; border-bottom: 1px solid var(--separator); }
 .road-gate__line input { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--success); }
+
+/* ---------- Likely board questions (app/views/likely.js) ---------- */
+.lk-nav { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-4); }
+.lk-ch { margin-top: var(--s-6); break-inside: auto; }
+.lk-ch__t { font-size: var(--fs-headline); margin: 0 0 var(--s-2); break-after: avoid; }
+.lk-ch__t a { color: color-mix(in srgb, var(--unit) 68%, var(--text)); text-decoration: none; }
+.lk-list { list-style: none; counter-reset: lk; margin: 0; padding: 0; }
+.lk { counter-increment: lk; position: relative; padding: var(--s-3) 0 var(--s-3) 2rem; border-top: 1px solid var(--separator); break-inside: avoid; }
+.lk::before { content: counter(lk); position: absolute; left: 0; top: var(--s-3); font-weight: 700; color: color-mix(in srgb, var(--unit) 68%, var(--text)); }
+.lk > p, .lk__ans > p { margin: 0; }
+.lk__meta { display: flex; flex-wrap: wrap; gap: 0 var(--s-3); margin-top: var(--s-1) !important; font-size: var(--fs-footnote); color: var(--text-2); }
+.lk__ans summary { min-height: var(--tap); display: inline-flex; align-items: center; font-size: var(--fs-subhead); font-weight: 600; color: var(--accent-text); cursor: pointer; }
+.lk-note { margin: 0; padding: var(--s-2) var(--s-3); border-left: 3px solid var(--unit); background: color-mix(in srgb, var(--unit) 7%, transparent); font-size: var(--fs-subhead); }
+.is-top .lk:not([data-stars="3"]), .is-top .lk-note, .is-top .lk-ch--notop { display: none; }
