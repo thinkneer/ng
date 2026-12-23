@@ -153,9 +153,14 @@ async function walkChapter(page) {
 /** Vectors keep their arrow: KaTeX draws it as an SVG that a site-wide svg rule once shrank to nothing (23 Dec 2026). */
 async function vectorArrows(page) {
   await page.goto(BASE + '#/12/science/physics/formulas');
-  await page.waitForSelector('.katex .overlay > svg', { state: 'attached', timeout: 10000 }).catch(() => {});
-  const widths = await page.locator('.katex .overlay > svg').evaluateAll((all) => all.filter((n) => n.parentElement.checkVisibility()).map((n) => n.getBoundingClientRect().width));
-  if (!widths.length || widths.some((w) => w < 1)) problems.push(`vectors: ${widths.filter((w) => w < 1).length} of ${widths.length} arrows have no width`);
+  const ok = await page.waitForFunction(() => {
+    const all = [...document.querySelectorAll('.katex .overlay > svg')];
+    all[0]?.scrollIntoView({ block: 'center' });
+    // only the ones being drawn: off-screen parts (content-visibility) can report 0 for a moment
+    const drawn = all.filter((n) => n.parentElement.checkVisibility({ contentVisibilityAuto: true }));
+    return drawn.length && drawn.every((n) => n.getBoundingClientRect().width >= 1);
+  }, null, { timeout: 8000 }).catch(() => null);
+  if (!ok) problems.push('vectors: the arrows on the formula sheet do not show');
 }
 
 const browser = await chromium.launch();
