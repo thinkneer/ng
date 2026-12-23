@@ -203,6 +203,29 @@
    ]
   },
   {
+   "id": "saltation",
+   "word": "saltation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sal-TAY-shun",
+   "short": "a new form arising by one large mutation",
+   "senses": [
+    {
+     "meaning": "De Vries' name for a single-step large mutation which he believed causes new species.",
+     "example": "Saltation is the opposite of slow, step-by-step change.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin saltare, to leap.",
+   "related": [
+    "mutation",
+    "evolution"
+   ]
+  },
+  {
    "id": "sanctity",
    "word": "sanctity",
    "kind": "word",
@@ -345,6 +368,28 @@
    "related": [
     "hydrolysis",
     "esterification"
+   ]
+  },
+  {
+   "id": "satellite-dna",
+   "word": "satellite DNA",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAT-uh-lyt",
+   "short": "repeated DNA that forms small side peaks",
+   "senses": [
+    {
+     "meaning": "Repeated, non-coding DNA that separates from the bulk DNA as small peaks in a density gradient and differs from person to person.",
+     "example": "DNA fingerprinting compares satellite DNA.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "polymorphism",
+    "dna-fingerprinting"
    ]
   },
   {
@@ -915,6 +960,28 @@
    "related": [
     "colon",
     "comma-splice"
+   ]
+  },
+  {
+   "id": "semiconservative-replication",
+   "word": "semiconservative replication",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEM-ee-kun-SUR-vuh-tiv",
+   "short": "copying DNA so each new molecule keeps one old strand",
+   "senses": [
+    {
+     "meaning": "The way DNA copies itself: the strands separate, each acts as a template, and every daughter molecule has one old and one new strand.",
+     "example": "Meselson and Stahl's hybrid band was evidence for semiconservative replication.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "replication-fork",
+    "dna-polymerase"
    ]
   },
   {
@@ -2403,6 +2470,29 @@
    "origin": "Spit + -oon, a playful ending (as in balloon)."
   },
   {
+   "id": "splicing",
+   "word": "splicing",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPLY-sing",
+   "short": "cutting out introns and joining exons",
+   "senses": [
+    {
+     "meaning": "The step in making mature mRNA in which introns are removed and exons are joined in a definite order.",
+     "example": "Splicing takes place in the nucleus.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "To splice was a sailor's word for joining two ropes.",
+   "related": [
+    "intron",
+    "exon"
+   ]
+  },
+  {
    "id": "spontaneous",
    "word": "spontaneous",
    "kind": "word",
@@ -2447,6 +2537,28 @@
     "spontaneous combustion"
    ],
    "origin": "Latin sponte, 'of one's own accord'."
+  },
+  {
+   "id": "spontaneous-generation",
+   "word": "spontaneous generation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spon-TAY-nee-us",
+   "short": "the old belief that life arises from decaying matter",
+   "senses": [
+    {
+     "meaning": "The disproved idea that living things come from non-living, decaying matter such as straw or mud.",
+     "example": "Pasteur's sterilised flasks ended the case for spontaneous generation.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "panspermia",
+    "chemical-evolution"
+   ]
   },
   {
    "id": "sporopollenin",
@@ -2585,6 +2697,28 @@
     "squatter settlements"
    ],
    "origin": "Squat, Old French esquatir, 'to flatten'; a squatter crouches down on land not theirs."
+  },
+  {
+   "id": "stabilising-selection",
+   "word": "stabilising selection",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAY-buh-ly-zing",
+   "short": "selection that favours the average",
+   "senses": [
+    {
+     "meaning": "Natural selection in which more individuals acquire the mean value of a character, so the curve grows narrower.",
+     "example": "Birth mass in humans is under stabilising selection.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "directional-selection",
+    "disruptive-selection"
+   ]
   },
   {
    "id": "stage-prop",
@@ -6696,7 +6830,8 @@
      "example": "All humans belong to one species, Homo sapiens.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

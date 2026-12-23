@@ -32,11 +32,14 @@
   },
   {
     "id": "ch05-meselson-stahl",
-    "kind": "process",
-    "title": "Meselson–Stahl",
-    "tex": "\\begin{gathered}{}^{15}\\text{N}\\xrightarrow{20\\text{ min}} \\text{hybrid}\\\\\\xrightarrow{40\\text{ min}} \\tfrac12\\text{ hybrid}+\\tfrac12\\text{ light}\\end{gathered}",
-    "back": "E. coli in ¹⁵N then ¹⁴N; CsCl density gradient. Proves semiconservative replication.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Meselson–Stahl bands",
+    "svg": "ref: notes#ch05-meselson-tubes",
+    "back": "¹⁵N cells moved to ¹⁴N: all hybrid at 20 min, half hybrid + half light at 40 min. Replication is semiconservative.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch05-replication-fork",

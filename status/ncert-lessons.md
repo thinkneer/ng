@@ -171,42 +171,22 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Quick checks:** one fresh-number `ng-numerical` per technique (chain, implicit, xˣ, parametric) with ranges that never give 0; "name the matrix" and split fills; an end-point numerical for absolute extremes.
 - **Videos:** Khan Academy (US AP Calculus, Precalculus) covers Class 12 Maths section by section; rosetta.to / letsplayindex give the ids; MIT OCW goes `audience: admin`; CrashCourse Philosophy fits ethics essays.
 
+### Class 12 latest-rules pass: Maths ch-07 to ch-13, Biology ch-01 to ch-04, about-kaveri (condensed 23 Dec 2026)
+- **Pictures that carry an idea:** conditional probability as dots thrown away (36 → ring 5 → fill 2) with the "before" number beside it; total probability and Bayes as one unit square; skew lines on a floor and a ceiling; Z = k sliding to a corner; two small family trees side by side for a pedigree (dominant or recessive first, then autosome or X).
+- **Quick checks that teach:** "name the type and the first step"; swap E and F in neighbouring rows; "what does it stop, and what does it *not* change?" (outbreeding devices, vasectomy); a table of totals creeping to a limit. Biology has countable ideas: 8 nuclei × n, N + N/4 meioses for N seeds, cycle length − 14.
+- **Core paper set:** a new `ng-numerical` placed early becomes one of the chapter's first paper tasks: use a fill or an explain for warm-ups.
+- **Maths numbers:** a differential equation is checked by its value at a second point (verify with Runge–Kutta); integrals as "integrand | answer" fills (verify by differentiating); fix directions so cross products have whole-number size; start coefficient ranges at 2; ratios in lowest terms.
+- **Fills on a phone:** the first of two columns is about 100 px (≤ 35 characters); `[[ … ]]` must be the whole cell or the brackets print raw and no check notices; no 5-column tables; long display formulas in `aligned`.
+- **Figures:** in a pedigree, pins go beside the symbols, never on the shading. Sketch maps: plot true longitude and latitude in a script, 3–4 labels, pins for the rest.
+- **Dictionary:** Biology's words were first written on 23 Dec 2026: reuse them. Link a word in the section that teaches it, after the first `##`, never inside `<aside>`.
+- **Videos and X:** oEmbed through WebFetch three or four at a time; if an id fails twice, leave the video out and name it in the run line. Khan Academy India - English titles end "| Grade 12 | … | Khan Academy": search for that in extended mode. Freya Holmér is the credible X source for vectors.
+- **Book-name pages:** search the prelims for the name first; if it is not explained, say "the name suggests…"; one structural picture (units = tributaries) serves as figure, `ng-draw`, card and 3-mark answer; origins of river names are legends, not facts.
+- **Queue:** the same chapter can stand in two lanes; tick by position, not by text.
+
 ## Run notes (newest first)
-_Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
-- **23 Dec 2026, Class 12 Biology ch-03 + ch-04 (latest rules):** a pedigree is read in two steps (dominant or recessive, then autosome or X), each settled by one clue; two small family trees side by side show it better than the symbol chart alone.
-- Ask of every operation or medicine what it does **not** change: vasectomy and tubectomy stop gametes, not hormones. That one line answers most of the 1-mark traps.
-- In a pedigree, pins hide the shading: put them beside the symbols, never on them. A pin on the left gap is fine when the same gap shows on the right.
-- A two-column `ng-fill` gives its first column only about 100 px on a phone: keep the clue under about 35 characters.
-- oEmbed answers from stored copies for well-known ids (Amoeba Sisters, TED-Ed, Khan Academy India), so three or four at a time worked today.
-- **23 Dec 2026, Class 12 Biology ch-01 + ch-02 (latest rules):** Biology had no dictionary entries of its own: 49 were written here (flower parts, gametogenesis, cycle, pregnancy), so ch-03 (contraception, IVF) and ch-04 should reuse them first.
-- Biology has countable ideas that make good quick checks: 8 nuclei × n in the embryo sac, N + N/4 meioses for N seeds, cycle length − 14 for ovulation. Put the counting trap in the working.
-- "What does it stop?" (autogamy? geitonogamy?) as a two-tick fill teaches the outbreeding devices better than a list.
-- Put a dictionary link where the section teaches the word, not in the opening paragraph: start the search after the first `##` and skip `<aside>` lines.
-- ch-01 sits just under the 3 600-word limit: any new prose there needs an equal cut.
-- YouTube oEmbed: one id at a time between other work; if an id fails twice, leave the video out and name it in the run line.
-- **23 Dec 2026, Class 12 Maths ch-13 (latest rules):** conditional probability clicks as a picture of what is thrown away: 36 dots, ring the 5 with sum 6, fill the 2 that count. Give the "before" number too (11/36 → 2/5).
-- One unit square (strip width = chance of the cause, shaded height = chance on that route) teaches total probability and Bayes together: the answer is one block as a share of the shading.
-- A quick check that swaps E and F in two neighbouring rows shows that P(E | F) and P(F | E) differ better than a warning does.
-- Rare causes surprise students: a living graph of P(ill | positive) against how common the illness is, next to the 16 % and 68 % worked in the text.
-- A `[[ … ]]` inside an `ng-fill` cell must be the **whole** cell; part of a cell prints the brackets raw and neither build-index nor content-check notices, so look at the picture.
-- Tick queue lines by position: "- [ ] maths ch-13" also stands in the Class 12 lane, so a script must replace the Priority 2 one only.
-- **23 Dec 2026, Class 12 Maths ch-11 + ch-12 (latest rules):** give 3D ideas a room or a box: skew lines are one line on the floor and one on the ceiling, and the shortest distance is the height of the room; direction cosines are box edges divided by the diagonal.
-- Fresh-number shortest-distance sums stay clean when the two directions are fixed so that the cross product has a whole-number size (î+ĵ and ĵ+2k̂ give 2î−2ĵ+k̂, size 3) and only the point varies.
-- The corner-point theorem needs its reason: a living graph with Z = k as a slider shows the line leaving the region at a corner, which no table shows.
-- Khan Academy India - English titles end "| 3D Geometry | Grade 12 | Math | Khan Academy": search for that ending in extended mode to get real ids. Its Linear Programming clips are only in [Hinglish]; Mathispower4u covers bounded and unbounded in English.
-- A 5-column corner table is too wide for a phone: write it as Corner | Z, one row each.
-- **23 Dec 2026, Class 12 Maths ch-09 + ch-10 (latest rules):** a differential equation's answer can be checked on a phone by asking for the value at a second point ("passes through (1, a); find y at x = b"); verify it with a short Runge–Kutta script.
-- "Name the type and the first step" as a two-column fill practises the choice, which a summary table does not; keep both.
-- Start `ng-numerical` ranges at 2 wherever a coefficient sits before î, ĵ, k̂ or x (else "1ĵ" shows), and pick ratio ranges that are always in lowest terms (m 3 or 5, n 1 or 2).
-- Vectors are where X does have credible posts: Freya Holmér's dot and cross product clips. Try her name for ch-11 as well.
-- YouTube oEmbed through WebFetch is rate-limited in bursts: send two or three at a time between searches.
-- **23 Dec 2026, Class 12 Maths ch-07 + ch-08 (latest rules):** a new `ng-numerical` placed early becomes the chapter's core paper task (first two in file order); use an `ng-fill` or `ng-explain` for a warm-up check in an early section and keep numericals for board-type sums.
-- Integration answers cannot be typed on a phone: a 2-column fill "integrand | choice and answer" checks indefinite integrals; numericals suit definite ones and "find C".
-- One table of totals (3, 6, 30 strips → 5, 6.875, 8.555, then 9) shows the limit better than a sentence.
-- Verify fills by differentiating each answer numerically in one short script; area numericals by integrating |f| at the ends of the variable ranges.
-- rosetta.to Khan pages say which function a clip uses: enough to tie the video's note to our own example. A long display formula in a `:::formula` box needs `aligned`.
-- **23 Dec 2026, about-kaveri (book-name page):** search the prelims PDF for the book's name first; here it never explains it, so the page teaches "the name suggests…" and makes that a trap tip.
-- A book-name page works best as one structural picture: units = tributaries, each beginning as two threads (prose, poem). The same picture is the ng-draw, a card and the 3-mark answer.
-- Sketch maps: plot true longitude and latitude in a small script, with a spline for the river and the coast; keep only 3–4 text labels and let the pins name the places.
-- Look for the link between two books: Bharati's song swaps Ganga wheat for Kaveri betel leaves, so the next page (about-ganga) can answer it from the other side.
-- Name origins of rivers are disputed: teach them as legends, never as fact.
+_Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-05 + ch-06 (latest rules):** "break one part and predict" (no promoter, broken i gene, damaged operator) tests the lac operon better than naming its parts.
+- An experiment needs its result drawn, not only its steps: Meselson–Stahl became clear as four tubes whose band thickness is the amount of DNA; the hybrid band thins but never vanishes.
+- Evidence figures work when one false clue is built in: a man who shares one band by chance shows why every band must match.
+- Never put the question's data in an `ng-fill` column heading (it wraps to 100 px): write it as a sentence above the block.
+- To photograph a block, find `.ngb` by its title text: blocks carry no id in the page.

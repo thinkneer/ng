@@ -428,6 +428,28 @@
    ]
   },
   {
+   "id": "gene-flow",
+   "word": "gene flow",
+   "kind": "term",
+   "pos": "noun",
+   "say": "JEEN floh",
+   "short": "alleles moving between populations with migrants",
+   "senses": [
+    {
+     "meaning": "The movement of alleles from one population to another when individuals migrate and breed, repeated over time.",
+     "example": "A road through a forest can cut the gene flow between two herds.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "genetic-drift",
+    "allele"
+   ]
+  },
+  {
    "id": "genealogy",
    "word": "genealogy",
    "kind": "term",
@@ -570,6 +592,50 @@
     "bridge the generation gap"
    ],
    "origin": "Generation, Latin generare 'to beget' (genes, generate). The phrase became common in the 1960s, when the young rebelled against their parents' ways."
+  },
+  {
+   "id": "genetic-drift",
+   "word": "genetic drift",
+   "kind": "term",
+   "pos": "noun",
+   "say": "juh-NET-ik DRIFT",
+   "short": "change in allele frequency by chance alone",
+   "senses": [
+    {
+     "meaning": "A change in the frequency of alleles in a population that happens by chance; it is strongest in small populations.",
+     "example": "After a flood kills most of a herd, genetic drift can change it quickly.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "founder-effect",
+    "gene-flow"
+   ]
+  },
+  {
+   "id": "genetic-equilibrium",
+   "word": "genetic equilibrium",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EE-kwih-LIB-ree-um",
+   "short": "allele frequencies staying the same over generations",
+   "senses": [
+    {
+     "meaning": "The state in which the allele frequencies of a population stay constant from generation to generation.",
+     "example": "A population in genetic equilibrium is not evolving at that gene.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "allele",
+    "genetic-drift"
+   ]
   },
   {
    "id": "genotype",
