@@ -1738,6 +1738,35 @@
    ]
   },
   {
+   "id": "antiderivative",
+   "word": "antiderivative",
+   "kind": "term",
+   "pos": "noun",
+   "say": "an-tee-di-RIV-uh-tiv",
+   "short": "a function whose derivative is the given function",
+   "senses": [
+    {
+     "meaning": "A function F whose derivative is f. A function has many antiderivatives, and any two on the same interval differ by a constant.",
+     "example": "x³/3 and x³/3 + 5 are both antiderivatives of x².",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "primitive"
+   ],
+   "opposites": [
+    "derivative"
+   ],
+   "origin": "Greek anti 'against' + derivative: the derivative run backwards.",
+   "related": [
+    "derivative",
+    "indefinite-integral"
+   ]
+  },
+  {
    "id": "antiquary",
    "word": "antiquary",
    "kind": "word",
@@ -2052,6 +2081,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The region between y = f(x) and the x-axis from x = a to x = b. Where the curve is above the axis its area is the integral of f(x) from a to b; where it is below, take the size of the negative integral.",
+     "example": "The area under the curve y = x² from 0 to 3 is 9 square units.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],
@@ -4727,7 +4764,8 @@
      "example": "A floor 5 m by 4 m has an area of 20 m².",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -5572,7 +5610,8 @@
      "example": "Every point on the x-axis has y-coordinate 0.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

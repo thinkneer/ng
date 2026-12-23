@@ -1,6 +1,13 @@
 # Ch 8 · Application of Integrals
 
-A definite integral adds up infinitely many thin pieces. In this chapter the pieces are thin strips of area, and the integral gives the exact area of a region with a curved edge: part of a circle, the inside of an ellipse, the space between a parabola and a line. The integration itself is short. The marks are in drawing the region correctly and setting up the right integral, so every answer here starts with a sketch.
+A [[definite integral|definite-integral]] adds up infinitely many thin pieces. In this chapter the pieces are thin strips of [[area]], and the integral gives the exact area of a region with a curved edge: part of a [[circle]], the inside of an [[ellipse]], the space between a [[parabola]] and a line. The integration itself is short. The marks are in drawing the region correctly and setting up the right integral, so every answer here starts with a sketch.
+
+:::tip You need from earlier
+- **Definite integrals** and the result for $\sqrt{a^2-x^2}$ (Class 12 Ch 7).
+- **Standard equations** of the circle, parabola and ellipse, and how to sketch them (Class 11, Conic Sections).
+- **Values such as $\sin^{-1}\dfrac12=\dfrac\pi6$** (Class 12 Ch 2).
+- **The graph of $|x|$** (Class 11, Relations and Functions).
+:::
 
 ## Area as an integral
 
@@ -30,7 +37,7 @@ Region bounded by $y=f(x)$, the $x$-axis and the lines $x=a$, $x=b$.
 :::skeleton Worked example: area under a parabola (3 marks)
 *Find the area of the region bounded by $y^2=9x$, the lines $x=2$ and $x=4$, and the $x$-axis in the first quadrant.*
 
-In the first quadrant $y=3\sqrt x$ (sketch with the strip) [1]
+In the first [[quadrant]] $y=3\sqrt x$ (sketch with the strip) [1]
 
 $A=\displaystyle\int_2^43\sqrt x\,dx=3\left[\dfrac23x^{3/2}\right]_2^4=2\left[x^{3/2}\right]_2^4$ [1]
 
@@ -45,6 +52,14 @@ step: Draw one thin strip: vertical if the region sits on the $x$-axis, horizont
 step: Read the limits from the sketch (find any intersection points by solving).
 step: Write the integral: $\int y\,dx$ or $\int x\,dy$, and use symmetry if there is any.
 step: Integrate, apply the limits and end with "sq. units".
+```
+
+```ng-video
+id: video-area-x-axis
+title: Exact area under a parabola
+youtube: https://www.youtube.com/watch?v=xR4AnXDBnsw
+channel: Khan Academy
+note: Pause once the region is drawn and write the integral yourself. Then sketch the region on paper with one strip and check the area, 21 sq. units.
 ```
 
 ```ng-numerical
@@ -75,14 +90,14 @@ svg: ref: notes#ch08-strip
 time: 2
 ```
 
-**In one breath:** Sketch the region, draw one strip, write its area as $y\,dx$, integrate between the two ordinates, and finish with "sq. units".
+**In one breath:** Sketch the region, draw one strip, write its area as $y\,dx$, [[integrate|integration]] between the two [[ordinates|ordinate]], and finish with "sq. units".
 
 ## Using symmetry: the circle and the ellipse
 
-A circle or an ellipse centred at the origin is symmetric about both axes. So you find the area of the piece in the first quadrant, where $y$ is positive and has a single formula, and multiply by 4. The integral that appears every time is this one:
+A circle or an ellipse centred at the [[origin]] is [[symmetric|symmetry]] about both [[axes|axis]]. So you find the area of the piece in the first quadrant, where $y$ is positive and has a single formula, and multiply by 4. The integral that appears every time is this one:
 
 :::formula Integral of $\sqrt{a^2-x^2}$
-$$\int\sqrt{a^2-x^2}\,dx=\frac x2\sqrt{a^2-x^2}+\frac{a^2}{2}\sin^{-1}\frac xa+C$$
+$$\begin{aligned}\int\sqrt{a^2-x^2}\,dx&=\frac x2\sqrt{a^2-x^2}\\ &\quad+\frac{a^2}{2}\sin^{-1}\frac xa+C\end{aligned}$$
 :::
 
 <figure class="fig" id="ch08-ellipse">
@@ -158,13 +173,36 @@ $A=\displaystyle\int_2^42\sqrt y\,dy=2\left[\dfrac23y^{3/2}\right]_2^4$ [1]
 $=\dfrac43\left(8-2\sqrt2\right)=\boxed{\dfrac{32-8\sqrt2}{3}\text{ sq. units}}$ [1]
 :::
 
+```ng-video
+id: video-area-y-axis
+title: Area between a curve and the y-axis
+youtube: https://www.youtube.com/watch?v=6XqsLv0QDUE
+channel: Khan Academy
+note: Watch how $y=\dfrac{15}{x}$ is rewritten as $x=\dfrac{15}{y}$ before integrating in $dy$. Then draw a horizontal strip for the question below.
+```
+
+```ng-numerical
+id: num-horizontal-strips
+title: Integrate along the y-axis
+question: Find the area bounded by the curve $y^2={{k}}x$, the $y$-axis and the lines $y={{c}}$ and $y={{d}}$.
+var: k | 2 | 6 | 1
+var: c | 1 | 2 | 1
+var: d | 3 | 6 | 1
+answer: (d^3-c^3)/(3*k)
+unit: sq. units
+dp: 2
+step: Horizontal strip: length $x=\dfrac{y^2}{\,{{k}}\,}$, thickness $dy$.
+step: $A=\displaystyle\int_{\,{{c}}\,}^{\,{{d}}\,}\dfrac{y^2}{\,{{k}}\,}\,dy=\dfrac{\,{{d}}^3-{{c}}^3}{\,{{3*k:0}}\,}$
+step: $=$ **{{(d^3-c^3)/(3*k):2}} sq. units**
+```
+
 **In one breath:** If the boundaries are $y=c$, $y=d$ and the $y$-axis, slice horizontally and integrate $x\,dy$.
 
 ## When the curve goes below the axis, or has a corner
 
-An integral counts area below the $x$-axis as negative. Area itself is never negative. So if a curve crosses the axis inside your interval, split the integral at the crossing and take the modulus of the negative piece. For example, the area between $y=\cos x$ and the $x$-axis from $0$ to $\pi$ is $\displaystyle\int_0^{\pi/2}\cos x\,dx+\left|\int_{\pi/2}^{\pi}\cos x\,dx\right|=1+1=2$, even though $\displaystyle\int_0^\pi\cos x\,dx=0$.
+An integral counts area below the $x$-axis as negative. Area itself is never negative. So if a curve crosses the axis inside your [[interval]], split the integral at the crossing and take the [[modulus|absolute-value]] of the negative piece. For example, the area between $y=\cos x$ and the $x$-axis from $0$ to $\pi$ is $\displaystyle\int_0^{\pi/2}\cos x\,dx+\left|\int_{\pi/2}^{\pi}\cos x\,dx\right|=1+1=2$, even though $\displaystyle\int_0^\pi\cos x\,dx=0$.
 
-A modulus function needs the same care for a different reason: its formula changes at the corner.
+A modulus [[function]] needs the same care for a different reason: its formula changes at the corner.
 
 <figure class="fig" id="ch08-mod">
 <svg viewBox="0 0 320 180" role="img" aria-label="Graph of y equals mod of x plus 3, a V with corner at minus 3, shaded between x equals minus 6 and x equals 0">
@@ -195,11 +233,19 @@ $=\dfrac92+\dfrac92=\boxed{9\text{ sq. units}}$ [1]
 Integrating across a sign change makes the positive and negative parts cancel. Find where the curve meets the axis and split there.
 :::
 
+```ng-video
+id: video-negative-area
+title: When the integral comes out negative
+youtube: https://www.youtube.com/watch?v=MM0FTzvedH4
+channel: Khan Academy
+note: The video uses $y=\cos x$, the curve in the example above. Then find on paper the area between $y=\cos x$ and the axis from $0$ to $2\pi$ (it is 4, not 0).
+```
+
 ```ng-graph
 id: graph-sine-area
 title: Area is not always the integral
 x: x | 0 | 6.2832
-y: y | -3 | 3
+y: height y | -3 | 3
 curve: y = a sin x | a*sin(x)
 slider: a | $a$ | 1 | 3 | 0.5 | 1
 preset: y = sin x | a=1
@@ -215,11 +261,25 @@ meaning: Where there is a corner (a modulus), split the integral at the corner.
 prompt: The integral for part of a region comes out as −2. What do you add to the area?
 ```
 
+```ng-numerical
+id: num-split-at-the-axis
+title: Split where it crosses
+question: Find the area between the curve $y=x^2-{{a^2:0}}$ and the $x$-axis from $x=0$ to $x={{2*a:0}}$.
+var: a | 1 | 4 | 1
+answer: 2*a^3
+unit: sq. units
+dp: 2
+step: The curve crosses the axis at $x={{a}}$: below it before, above it after.
+step: From $0$ to ${{a}}$ the integral is ${{-2*a^3/3:2}}$, so this piece has area ${{2*a^3/3:2}}$.
+step: From ${{a}}$ to ${{2*a:0}}$ the integral is ${{4*a^3/3:2}}$.
+step: Area $={{2*a^3/3:2}}+{{4*a^3/3:2}}=$ **{{2*a^3:2}} sq. units** (integrating straight across gives only ${{2*a^3/3:2}}$)
+```
+
 **In one breath:** Area is positive. Split the integral wherever the curve crosses the axis or the formula changes, and add the sizes of the pieces.
 
 ## Regions bounded by a line and a curve
 
-When a line and a curve together enclose a region, find where they meet, then look at your strip as it moves across. If the top of the strip switches from the line to the curve, split the region at that point and add the two areas.
+When a line and a curve together enclose a region, find their [[points of intersection|point-of-intersection]], then look at your strip as it moves across. If the top of the strip switches from the line to the curve, split the region at that point and add the two areas.
 
 <figure class="fig" id="ch08-circle-line">
 <svg viewBox="0 0 320 180" role="img" aria-label="First quadrant region bounded by the x axis, the line x equals root 3 times y and the circle x squared plus y squared equals 4">
@@ -251,11 +311,24 @@ $=\dfrac{\sqrt3}{2}+\left(\pi-\dfrac{\sqrt3}{2}-\dfrac{2\pi}{3}\right)$ [1]
 $=\boxed{\dfrac\pi3\text{ sq. units}}$ [1]
 :::
 
-A parabola cut by a vertical line is simpler because of symmetry about the $x$-axis: the area between $y^2=4ax$ and its latus rectum $x=a$ is $2\displaystyle\int_0^a2\sqrt a\,\sqrt x\,dx=\dfrac83a^2$.
+A parabola cut by a vertical line is simpler because of symmetry about the $x$-axis: the area between $y^2=4ax$ and its [[latus rectum|latus-rectum]] $x=a$ is $2\displaystyle\int_0^a2\sqrt a\,\sqrt x\,dx=\dfrac83a^2$.
 
-A triangle with given vertices can also be asked "using integration". Write the equations of the three sides, then add the areas under the two upper sides and subtract the area under the lower side. For vertices $(1,0)$, $(2,2)$, $(3,1)$ this gives $\displaystyle\int_1^22(x-1)\,dx+\int_2^3(4-x)\,dx-\int_1^3\dfrac{x-1}{2}\,dx=1+\dfrac32-1=\dfrac32$ sq. units.
+A triangle with given [[vertices|vertex]] can also be asked "using integration". Write the equations of the three sides, then add the areas under the two upper sides and subtract the area under the lower side. For vertices $(1,0)$, $(2,2)$, $(3,1)$ this gives $\displaystyle\int_1^22(x-1)\,dx+\int_2^3(4-x)\,dx-\int_1^3\dfrac{x-1}{2}\,dx=1+\dfrac32-1=\dfrac32$ sq. units.
 
-In the 2026–27 syllabus this chapter covers the area under simple curves: lines, circles, parabolas and ellipses in standard form. "Area between two curves" is not a listed topic; a region with a line and one curve is handled by splitting, as above.
+In the 2026–27 syllabus this chapter covers the [[area under simple curves|area-under-the-curve]]: lines, circles, parabolas and ellipses in standard form. "Area between two curves" is not a listed topic; a region with a line and one curve is handled by splitting, as above.
+
+```ng-numerical
+id: num-latus-rectum-area
+title: A parabola cut by its latus rectum
+question: Find the area of the region bounded by the parabola $y^2={{4*a:0}}x$ and its latus rectum $x={{a}}$.
+var: a | 1 | 6 | 1
+answer: 8*a^2/3
+unit: sq. units
+dp: 2
+step: Upper half: $y=\sqrt{\,{{4*a:0}}x}$. The region is symmetric about the $x$-axis, so double it.
+step: $A=2\displaystyle\int_0^{\,{{a}}\,}\sqrt{\,{{4*a:0}}x}\,dx=\dfrac83\times{{a}}^2$
+step: $=$ **{{8*a^2/3:2}} sq. units**
+```
 
 ```ng-derive
 id: derive-circle-line-area

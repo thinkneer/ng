@@ -224,6 +224,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "The curve of an equation such as y² = 4ax or x² = 4ay. It is symmetric about its axis and has its vertex at the origin in this form.",
+     "example": "y² = 9x is a parabola that opens to the right.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "origin": "Greek parabolē, a placing side by side, a comparison: Apollonius named the curve for its exact match of areas.",
@@ -415,6 +423,29 @@
    "origin": "Greek parenthesis, 'a putting in beside': para + en 'in' + thesis 'placing'.",
    "related": [
     "apposition"
+   ]
+  },
+  {
+   "id": "partial-fractions",
+   "word": "partial fractions",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAR-shul FRAK-shunz",
+   "short": "the simple fractions that add up to a complicated one",
+   "senses": [
+    {
+     "meaning": "The simpler fractions into which a proper rational function is split, one or more for each factor of its denominator, so that each can be integrated easily.",
+     "example": "1/((x − 1)(x + 1)) splits into the partial fractions ½/(x − 1) and −½/(x + 1).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "If the top is not of lower degree than the bottom, divide first.",
+   "related": [
+    "rational-function",
+    "factorise"
    ]
   },
   {
@@ -2604,6 +2635,30 @@
     "a musical prodigy"
    ],
    "origin": "Latin prodigium, 'omen, wonder': something unnatural and amazing."
+  },
+  {
+   "id": "product-rule",
+   "word": "product rule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PROD-ukt rool",
+   "short": "the derivative of uv is u′v + uv′",
+   "senses": [
+    {
+     "meaning": "The rule for differentiating a product: differentiate one factor at a time, keep the other as it is, and add.",
+     "example": "The derivative of x sin x is sin x + x cos x.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "The derivative of a product is not the product of the derivatives.",
+   "related": [
+    "derivative",
+    "chain-rule",
+    "integration-by-parts"
+   ]
   },
   {
    "id": "productivity",
@@ -4899,7 +4954,7 @@
    "kind": "term",
    "pos": "noun",
    "say": "POYNT uv in-tur-SEK-shun",
-   "short": "the point where two lines cross",
+   "short": "the point where two lines or curves cross",
    "senses": [
     {
      "meaning": "The point where two lines cross. Its coordinates satisfy both equations, so it is the solution of the pair.",
@@ -4907,6 +4962,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A point that lies on both of two curves (or a line and a curve). Solve their equations together to find it; it gives the limits of integration in area questions.",
+     "example": "The line x = √3 y meets the circle x² + y² = 4 at (√3, 1) in the first quadrant.",
+     "subject": "maths",
+     "classes": [
+      "12"
      ]
     }
    ],

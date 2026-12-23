@@ -435,6 +435,32 @@
    ]
   },
   {
+   "id": "definite-integral",
+   "word": "definite integral",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DEF-i-nit IN-ti-grul",
+   "short": "an integral between two limits; its value is a number",
+   "senses": [
+    {
+     "meaning": "An integral with a lower limit a and an upper limit b. Its value is F(b) − F(a), where F is any antiderivative, and it carries no + C.",
+     "example": "The definite integral of 2x from 1 to 3 is 9 − 1 = 8.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "indefinite integral"
+   ],
+   "tip": "After a substitution, change the limits as well.",
+   "related": [
+    "indefinite-integral",
+    "antiderivative"
+   ]
+  },
+  {
    "id": "dehumanisation",
    "word": "dehumanisation",
    "kind": "word",
@@ -2736,7 +2762,8 @@
      "example": "5y³ + y² − 1 has degree 3, so it is a cubic polynomial.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     },
     {

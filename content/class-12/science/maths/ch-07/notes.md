@@ -1,6 +1,13 @@
 # Ch 7 · Integrals
 
-Differentiation takes a function and gives its slope. Integration runs the film backwards: given the slope, find the function. That one idea, plus a handful of techniques for undoing the chain rule and the product rule, is the whole chapter. It is also the largest single chapter in the paper, so the methods here are worth practising until choosing one is automatic.
+Differentiation takes a [[function]] and gives its slope. Integration runs the film backwards: given the slope, find the function. That one idea, plus a handful of techniques for undoing the [[chain rule|chain-rule]] and the [[product rule|product-rule]], is the whole chapter. It is also the largest single chapter in the paper, so the methods here are worth practising until choosing one is automatic.
+
+:::tip You need from earlier
+- **Derivatives of the standard functions**, including $\log x$, $e^x$ and the inverse trigonometric functions (Class 12 Ch 5).
+- **The chain rule and the product rule** (Class 12 Ch 5): this chapter runs both backwards.
+- **Double-angle and product-to-sum identities** (Class 11, Trigonometric Functions).
+- **Factorising and [[completing the square|completing-the-square]]** (Class 10, Quadratic Equations).
+:::
 
 ## Why integrals exist
 
@@ -17,23 +24,64 @@ That one idea runs a great deal of the modern world. The distance a car covers i
 
 So this chapter has only two jobs: learn the reverse of each derivative you know, and learn a few techniques for the integrals that are not on that list.
 
-**In one breath:** An integral is a sum of infinitely many thin strips. Newton and Leibniz found that this sum is the reverse of differentiation, which is why the whole chapter is "differentiation backwards".
+```ng-video
+id: video-fundamental-theorem
+title: Why area is slope run backwards
+youtube: https://www.youtube.com/watch?v=rfG8ce4nNh0
+channel: 3Blue1Brown
+note: Watch how the distance travelled appears as thin strips under a speed graph. Then draw the strips figure above from memory and label one strip $f(x)$ by $dx$.
+```
+
+```ng-fill
+id: fill-strips-close-in
+title: Thinner strips, closer answer
+cols: Area under $y=x^2$, 0 to 3 | Total of the strips
+row: 3 strips, width 1 (left-edge heights 0, 1, 4) | [[$0+1+4=5$]]
+row: 6 strips, width 0.5 | [[6.875]]
+row: 30 strips, width 0.1 | [[8.555]]
+row: the integral $\int_0^3x^2\,dx$ | [[$\dfrac{3^3}{3}=9$, exactly]]
+```
+
+**In one breath:** An [[integral]] is a sum of infinitely many thin strips. Newton and Leibniz found that this sum is the reverse of differentiation, which is why the whole chapter is "differentiation backwards".
 
 ## Integration as the reverse of differentiation
 
-If $\dfrac{d}{dx}F(x)=f(x)$, then $\displaystyle\int f(x)\,dx=F(x)+C$. The constant $C$ is there because many functions share the same derivative: $x^2$, $x^2+5$ and $x^2-3$ all differentiate to $2x$.
+If $\dfrac{d}{dx}F(x)=f(x)$, then $\displaystyle\int f(x)\,dx=F(x)+C$. The constant $C$ is there because many functions share the same [[derivative]]: $x^2$, $x^2+5$ and $x^2-3$ all differentiate to $2x$.
 
 So every derivative you know gives an integral for free: $\displaystyle\int x^n\,dx=\dfrac{x^{n+1}}{n+1}+C$ (for $n\ne-1$), $\displaystyle\int\dfrac{dx}{x}=\log|x|+C$, $\displaystyle\int e^x\,dx=e^x+C$, $\displaystyle\int\sec^2x\,dx=\tan x+C$, $\displaystyle\int\dfrac{dx}{1+x^2}=\tan^{-1}x+C$, and so on. When the inside is $ax+b$ instead of $x$, divide by $a$: $\displaystyle\int\cos3x\,dx=\dfrac13\sin3x+C$.
 
-:::tip The constant of integration
-Every indefinite integral ends with $+C$. Leaving it out costs ½ mark each time, and it is the easiest ½ mark in the paper to keep.
+:::tip The [[constant of integration|constant-of-integration]]
+Every [[indefinite integral|indefinite-integral]] ends with $+C$. Leaving it out costs ½ mark each time, and it is the easiest ½ mark in the paper to keep.
 :::
 
-**In one breath:** Integration undoes differentiation, up to a constant. Know the basic list, add $+C$, and divide by the coefficient of $x$ when the inside is linear.
+```ng-video
+id: video-antiderivatives
+title: Antiderivatives and the constant C
+youtube: https://www.youtube.com/watch?v=x3feH-6BFeE
+channel: Khan Academy India - English
+note: Pause when the $+C$ appears and say why it is needed. Then write ten derivatives you know and, beside each, the integral it gives.
+```
+
+```ng-numerical
+id: num-find-the-constant
+title: One known point fixes C
+question: A curve has $f'(x)={{a}}x^2+{{b}}$ and passes through $(0,\,{{c}})$. Find $f(2)$.
+var: a | 3 | 9 | 3
+var: b | 1 | 5 | 1
+var: c | 1 | 6 | 1
+answer: 8*a/3+2*b+c
+dp: 0
+tol: 1
+step: Integrate: $f(x)={{a/3:0}}x^3+{{b}}x+C$.
+step: At $x=0$, $f={{c}}$, so $C={{c}}$.
+step: $f(2)={{a/3:0}}\times8+{{b}}\times2+{{c}}=$ **{{8*a/3+2*b+c:0}}**
+```
+
+**In one breath:** Integration undoes differentiation, up to a constant. Know the basic list, add $+C$, and divide by the [[coefficient]] of $x$ when the inside is linear.
 
 ## Which method? Read the integrand first
 
-Most marks in this chapter are lost before any integrating starts, by picking the wrong method. So spend the first ten seconds only *looking*. Ask the questions below in this order and stop at the first "yes".
+Most marks in this chapter are lost before any [[integrating|integration]] starts, by picking the wrong method. So spend the first ten seconds only *looking*. Ask the questions below in this order and stop at the first "yes".
 
 ```ng-steps
 id: steps-which-method
@@ -46,7 +94,7 @@ step: **Is it a product of two different kinds of function, or a lone $\log x$ o
 step: **Are there limits?** Look at them before anything else: $-a$ to $a$ (odd or even?), $0$ to $\dfrac\pi2$ or $0$ to $\pi$ (use a property), a modulus (split the range).
 ```
 
-Whatever you get, you can always check an indefinite integral in ten seconds: differentiate your answer. If you do not get the integrand back, there is a slip.
+Whatever you get, you can always check an indefinite integral in ten seconds: differentiate your answer. If you do not get the [[integrand]] back, there is a slip.
 
 ```ng-fill
 id: fill-spot-the-method
@@ -82,7 +130,7 @@ The same idea gives four results you should simply know: $\displaystyle\int\tan 
 
 Powers of sine and cosine cannot be integrated as they stand. Use an identity to lower the power first.
 
-:::skeleton Worked example: a trigonometric identity (2 marks)
+:::skeleton Worked example: a trigonometric [[identity]] (2 marks)
 *Find $\displaystyle\int\cos^2x\,dx$.*
 
 $\cos^2x=\dfrac{1+\cos2x}{2}$ [1]
@@ -97,6 +145,25 @@ trick: **Spot a function sitting next to its own derivative**
 meaning: $\int\dfrac{f'(x)}{f(x)}\,dx=\log\lvert f(x)\rvert+C$ and $\int f'(x)\,[f(x)]^n\,dx=\dfrac{[f(x)]^{n+1}}{n+1}+C$.
 meaning: Put $t$ = the inside function; its derivative, already present, becomes $dt$.
 prompt: What do you look for before choosing a substitution?
+```
+
+```ng-video
+id: video-u-substitution
+title: Substitution: spotting the inside function
+youtube: https://www.youtube.com/watch?v=b76wePnIBdU
+channel: Khan Academy
+note: The video writes $u$ where we write $t$. Pause before the substitution and choose it yourself, then work the first two rows of the table below on paper.
+```
+
+```ng-fill
+id: fill-choose-t
+title: Choose t, then finish on paper
+cols: Integrand | Put t, and get (+ C)
+row: $2x\sin(x^2+1)$ | [[$t=x^2+1$ gives $-\cos(x^2+1)$]]
+row: $\dfrac{1}{x\log x}$ | [[$t=\log x$ gives $\log\lvert\log x\rvert$]]
+row: $\dfrac{e^{\tan^{-1}x}}{1+x^2}$ | [[$t=\tan^{-1}x$ gives $e^{\tan^{-1}x}$]]
+row: $\dfrac{\cos\sqrt x}{\sqrt x}$ | [[$t=\sqrt x$ gives $2\sin\sqrt x$]]
+row: $\dfrac{\sin x}{(1+\cos x)^2}$ | [[$t=1+\cos x$ gives $\dfrac{1}{1+\cos x}$]]
 ```
 
 **In one breath:** Spot "inside function, with its derivative beside it", call the inside $t$. For $\sin^2x$, $\cos^2x$ use the double-angle identities before integrating.
@@ -158,7 +225,7 @@ row: $\dfrac{\sin x}{\sin(x+a)}$ | [[write $x=(x+a)-a$]]
 
 ## Integrals with a quadratic in the denominator
 
-Six standard results cover every integral whose denominator is a quadratic or the square root of one.
+Six standard results cover every integral whose denominator is a [[quadratic|quadratic-expression]] or the square root of one.
 
 :::formula The six special integrals
 $\displaystyle\int\dfrac{dx}{x^2+a^2}=\dfrac1a\tan^{-1}\dfrac xa$   $\displaystyle\int\dfrac{dx}{x^2-a^2}=\dfrac{1}{2a}\log\left|\dfrac{x-a}{x+a}\right|$   $\displaystyle\int\dfrac{dx}{a^2-x^2}=\dfrac{1}{2a}\log\left|\dfrac{a+x}{a-x}\right|$<br>
@@ -236,7 +303,7 @@ step: Second part: complete the square and use a standard form.
 
 ## Partial fractions
 
-A rational function whose denominator factorises can be split into simpler fractions that integrate to logs. The form you assume depends on the factors.
+A [[rational function|rational-function]] whose denominator [[factorises|factorise]] can be split into simpler fractions, its [[partial fractions|partial-fractions]], that integrate to [[logs|logarithm]]. The form you assume depends on the factors.
 
 | Denominator contains | Assume |
 |---|---|
@@ -255,7 +322,7 @@ $\displaystyle\int\left(\dfrac{-1}{x-1}+\dfrac{2}{x-2}\right)dx=\boxed{-\log|x-1
 :::
 
 :::tip Improper fractions
-If the degree of the numerator is not less than the degree of the denominator, divide first. Partial fractions only work on a proper fraction.
+If the [[degree]] of the numerator is not less than the degree of the denominator, divide first. Partial fractions only work on a proper fraction.
 :::
 
 :::skeleton Worked example: divide first (3 marks)
@@ -274,6 +341,14 @@ For factors that are all different and linear, cover the factor $(x-a)$ in the o
 
 When only $x^2$ appears, as in $\dfrac{x^2}{(x^2+1)(x^2+4)}$, write $x^2=y$ to find the partial fractions, then put $x^2$ back before integrating.
 
+```ng-video
+id: video-partial-fractions
+title: Integrating with partial fractions
+youtube: https://www.youtube.com/watch?v=Mt92Ozs7aJg
+channel: Khan Academy
+note: Check the degrees first, as the video does. Then integrate $\dfrac{1}{x^2-1}$ on paper by partial fractions and compare with the special form $\dfrac{1}{x^2-a^2}$.
+```
+
 ```ng-fill
 id: fill-partial-fractions
 title: Which partial fractions?
@@ -288,7 +363,7 @@ row: degree of numerator ≥ degree of denominator | [[divide first]]
 
 ## Integration by parts
 
-Integration by parts undoes the product rule. It is the method for a product of two different kinds of function.
+[[Integration by parts|integration-by-parts]] undoes the product rule. It is the method for a product of two different kinds of function.
 
 :::formula Integration by parts
 $$\begin{aligned}\int u\,v\,dx&=u\int v\,dx\\ &\quad-\int\left[\frac{du}{dx}\int v\,dx\right]dx\end{aligned}$$
@@ -365,11 +440,30 @@ step: Simplify the new integral and integrate it; repeat by parts if needed.
 step: Add $+C$ at the very end.
 ```
 
+```ng-video
+id: video-by-parts
+title: Integration by parts comes from the product rule
+youtube: https://www.youtube.com/watch?v=dh__n9FVKA0
+channel: Khan Academy
+note: Write the product rule on paper, integrate both sides and rearrange. You should arrive at the formula in the box above.
+```
+
+```ng-fill
+id: fill-first-function
+title: Which is u, and where does it lead?
+cols: Integrand | First function and answer (+ C)
+row: $x\sin x$ | [[$u=x$: $-x\cos x+\sin x$]]
+row: $x\log x$ | [[$u=\log x$: $\dfrac{x^2}{2}\log x-\dfrac{x^2}{4}$]]
+row: $x\,e^x$ | [[$u=x$: $e^x(x-1)$]]
+row: $\tan^{-1}x$ | [[$u=\tan^{-1}x$, $v=1$: $x\tan^{-1}x-\dfrac12\log(1+x^2)$]]
+row: $e^x\left(\dfrac1x-\dfrac{1}{x^2}\right)$ | [[$f=\dfrac1x$: $\dfrac{e^x}{x}$]]
+```
+
 **In one breath:** For a product, pick $u$ by ILATE and apply the formula. For $e^x$ times a sum, look for $f+f'$.
 
 ## Definite integrals
 
-A definite integral has limits and gives a number: $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$. There is no $+C$.
+A [[definite integral|definite-integral]] has limits and gives a number: $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$. There is no $+C$.
 
 When you substitute in a definite integral, change the limits to the new variable at once. Then you never have to go back to $x$.
 
@@ -397,7 +491,7 @@ step: $\displaystyle\int x^{\,{{n}}\,}dx=\dfrac{x^{\,{{n+1:0}}\,}}{\,{{n+1:0}}\,
 step: Upper limit minus lower limit: $\dfrac{\,{{a}}^{\,{{n+1:0}}\,}}{\,{{n+1:0}}\,}-0=$ **{{a^(n+1)/(n+1):2}}**
 ```
 
-**In one breath:** Find an antiderivative, subtract its values at the limits. After a substitution, change the limits too.
+**In one breath:** Find an [[antiderivative]], subtract its values at the limits. After a substitution, change the limits too.
 
 ## Properties of definite integrals
 
@@ -405,7 +499,7 @@ Some definite integrals are impossible to do head-on but collapse when you use a
 
 :::formula Properties to use
 $\displaystyle\int_a^bf(x)\,dx=\int_a^bf(a+b-x)\,dx$   $\displaystyle\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$<br>
-$\displaystyle\int_{-a}^{a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is even, and $0$ if $f$ is odd<br>
+$\displaystyle\int_{-a}^{a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is [[even|even-function]], and $0$ if $f$ is [[odd|odd-function]]<br>
 $\displaystyle\int_0^{2a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f(2a-x)=f(x)$, and $0$ if $f(2a-x)=-f(x)$<br>
 $\displaystyle\int_a^bf(x)\,dx=\int_a^cf(x)\,dx+\int_c^bf(x)\,dx$
 :::
@@ -430,7 +524,7 @@ $2I=\pi\left(\dfrac\pi4+\dfrac\pi4\right)=\dfrac{\pi^2}{2}$, so $\boxed{I=\dfrac
 Three signals: the limits are $0$ to $\dfrac\pi2$ and the integrand swaps $\sin$ and $\cos$ nicely; an $x$ multiplies a trigonometric expression with limits $0$ to $\pi$; or the limits are $-a$ to $a$. If you see one of these, do not start integrating: name the integral $I$ and apply the property.
 :::
 
-A modulus needs the splitting property. Find where the expression inside changes sign and break the integral there.
+A [[modulus|absolute-value]] needs the splitting property. Find where the expression inside changes sign and break the integral there.
 
 :::skeleton Worked example: integral of a modulus (3 marks)
 *Evaluate $\displaystyle\int_{-1}^{2}|x^3-x|\,dx$.*
@@ -470,6 +564,17 @@ check: Let $I$ be the integral; replace $x$ by $\dfrac\pi4-x$ | 1
 check: $\tan\left(\dfrac\pi4-x\right)=\dfrac{1-\tan x}{1+\tan x}$, so $1+\tan\left(\dfrac\pi4-x\right)=\dfrac{2}{1+\tan x}$ | 1.5
 check: $I=\displaystyle\int_0^{\pi/4}\log2\,dx-I$, so $2I=\dfrac\pi4\log2$ | 1.5
 check: $I=\dfrac\pi8\log2$ | 1
+```
+
+```ng-fill
+id: fill-which-property
+title: No long integration needed
+cols: Integral | Property and value
+row: $\int_{-\pi/2}^{\pi/2}\sin^7x\,dx$ | [[odd function: 0]]
+row: $\int_{-1}^{1}\lvert x\rvert\,dx$ | [[even function: $2\int_0^1x\,dx=1$]]
+row: $\int_0^{\pi}\cos^5x\,dx$ | [[$f(\pi-x)=-f(x)$: 0]]
+row: $\int_0^{\pi/2}\log\tan x\,dx$ | [[$x\to\frac\pi2-x$ gives $I=-I$: 0]]
+row: $\int_2^8\dfrac{\sqrt{10-x}}{\sqrt x+\sqrt{10-x}}\,dx$ | [[$x\to10-x$, add: $2I=6$, so $I=3$]]
 ```
 
 ```ng-explain

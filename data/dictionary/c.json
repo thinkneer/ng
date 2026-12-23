@@ -2526,6 +2526,29 @@
    ]
   },
   {
+   "id": "completing-the-square",
+   "word": "completing the square",
+   "kind": "term",
+   "pos": "noun phrase",
+   "say": "kum-PLEE-ting thuh SKWAIR",
+   "short": "rewriting a quadratic as a squared bracket plus or minus a number",
+   "senses": [
+    {
+     "meaning": "Rewriting ax² + bx + c so that x appears only inside a squared bracket. For x² + bx, add and subtract (b/2)².",
+     "example": "x² + 4x + 8 = (x + 2)² + 4.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Drawn as areas, x² + bx is a square with one corner missing; adding (b/2)² fills the corner.",
+   "related": [
+    "quadratic-expression",
+    "perfect-square"
+   ]
+  },
+  {
    "id": "complex-sentence",
    "word": "complex sentence",
    "kind": "grammar",
@@ -3209,6 +3232,28 @@
    "related": [
     "consonant",
     "syllable"
+   ]
+  },
+  {
+   "id": "constant-of-integration",
+   "word": "constant of integration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-stunt uv in-ti-GRAY-shun",
+   "short": "the + C at the end of an indefinite integral",
+   "senses": [
+    {
+     "meaning": "The unknown constant C added to an indefinite integral, because functions that differ by a constant have the same derivative. One known point on the curve fixes it.",
+     "example": "If f′(x) = 2x and f(0) = 5, the constant of integration is 5.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "indefinite-integral",
+    "constant"
    ]
   },
   {
@@ -4455,7 +4500,8 @@
      "example": "With the compass point fixed and the pencil 4 cm away, you draw a circle of radius 4 cm.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
