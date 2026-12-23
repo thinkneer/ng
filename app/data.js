@@ -97,6 +97,7 @@ export const data = {
   roadmap: (subject) => getJSON(`${subject.path}/roadmap.json`),
   questions: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/questions.json`),
   cards: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/cards.json`),
+  dailyRead: () => getJSON('data/daily-read.json'),
   mindTools: () => getJSON('data/mind-tools.json'),
   memory: () => getJSON('data/memory.json').catch(() => ({})),
   chapterMeta: (subject, chapterId) => getJSON(`${subject.path}/${chapterId}/chapter.json`).catch(() => null),

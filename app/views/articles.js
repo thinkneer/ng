@@ -3,6 +3,7 @@
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
 import { canSee, readPaste, hostOf, list, get, add, update, remove, savePage, savePaste } from '../articles.js';
+import { data } from '../data.js';
 import { toNode } from '../article-live.js';
 
 const COLOUR = '3F5E5A';
@@ -29,16 +30,17 @@ function shelf() {
         <input id="art-note" class="req__note" type="text" maxlength="300" placeholder="e.g. explain the background first" autocomplete="off">
         <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Add article</button></div>
       </form>
-      <p class="t-footnote t-2 mt-3">Each article is cleaned and saved here for you to read. Our notes on it come with the next run (every 4 hours).</p>
+      <p class="t-footnote t-2 mt-3">Each article is cleaned and saved here for you to read. It joins your daily read, for you only. The runs that write our notes are paused for now, so new links wait for theirs.</p>
       <div id="art-list" class="mt-4">${raw('<div class="skeleton" style="height:4rem"></div>')}</div>`,
     async mount(el) {
       const box = el.querySelector('#art-list'), form = el.querySelector('#art-add'), btn = form.querySelector('button');
+      const topicList = (await data.dailyRead().catch(() => ({ topics: [] }))).topics;
       const draw = async () => {
         let st;
         try { st = await list(); } catch (e) { box.innerHTML = String(emptyState({ icon: 'alert', title: 'Could not load your articles', text: errText(e) })); return; }
         btn.disabled = !!st.missing;
         if (st.missing) { box.innerHTML = `<div class="notice notice--warn">${icon('alert')}<div><strong>One database step first.</strong> Run the articles setup file in the Supabase SQL editor; then your links save here.</div></div>`; return; }
-        box.innerHTML = st.rows.length ? `<div class="list">${st.rows.map(item).join('')}</div>` : String(emptyState({ icon: 'note', title: 'No articles yet', text: 'Paste your first link above.' }));
+        box.innerHTML = st.rows.length ? `<div class="list">${st.rows.map((a) => item(a, st.sorted ? topicList : [])).join('')}</div>` : String(emptyState({ icon: 'note', title: 'No articles yet', text: 'Paste your first link above.' }));
       };
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -51,7 +53,7 @@ function shelf() {
           else {
             link.value = ''; note.value = ''; btn.textContent = 'Saving the article…';
             await draw(); btn.disabled = true;
-            try { await savePage(await get(id)); toast('Saved. Notes come with the next run.'); haptic('success'); } catch (err) { toast(`Link added. ${errText(err)}`); }
+            try { await savePage(await get(id)); toast('Saved. It is in your daily read.'); haptic('success'); } catch (err) { toast(`Link added. ${errText(err)}`); }
           }
         } catch (err) { toast(errText(err)); }
         btn.disabled = false; btn.textContent = 'Add article';
@@ -67,12 +69,17 @@ function shelf() {
           await draw();
         } catch (err) { toast(errText(err)); b.disabled = false; }
       });
+      // a topic chosen by hand stays: the run's topic check never changes it (topic_fixed); "not sorted yet" gives it back to the run
+      box.addEventListener('change', async (e) => {
+        const s = e.target.closest('[data-topic]'); if (!s) return;
+        try { await update(s.dataset.topic, { topic: s.value, topic_fixed: !!s.value }); toast(s.value ? 'Topic set' : 'The next check will sort it'); } catch (err) { toast(errText(err)); }
+      });
       await draw();
     },
   };
 }
 
-function item(a) {
+function item(a, topics) {
   const sub = [a.author, a.site || hostOf(a.url), a.published ? day(a.published) : `added ${day(a.created_at)}`].filter(Boolean).map(esc).join(' · ');
   return `<div class="list__item art-row"><span class="list__body">
       <a class="list__title" href="#/articles/${esc(a.id)}/read">${esc(nameOf(a))}</a>
@@ -80,7 +87,8 @@ function item(a) {
       ${a.note ? `<span class="req-row__note">“${esc(a.note)}”</span>` : ''}
       ${a.status === 'failed' ? `<span class="req-row__note t-2">No notes: ${esc(a.result || 'the article could not be read')}</span>` : ''}
       <span class="art-row__acts"><a class="btn btn--secondary btn--sm" href="#/articles/${esc(a.id)}/read">${a.saved ? 'Read article' : 'Get article'}</a>
-        ${a.status === 'done' ? `<a class="btn btn--unit btn--sm" href="#/articles/${esc(a.id)}">Our notes</a>` : a.status === 'open' ? '<span class="t-footnote t-2">Notes: next run</span>' : `<button class="btn btn--plain btn--sm" type="button" data-act="again" data-id="${esc(a.id)}">Try again</button>`}
+        ${a.status === 'done' ? `<a class="btn btn--unit btn--sm" href="#/articles/${esc(a.id)}">Our notes</a>` : a.status === 'open' ? '<span class="t-footnote t-2">Notes: waiting</span>' : `<button class="btn btn--plain btn--sm" type="button" data-act="again" data-id="${esc(a.id)}">Try again</button>`}
+        ${topics.length ? `<select class="art-topic" data-topic="${esc(a.id)}" aria-label="Topic of ${esc(nameOf(a))}"><option value="">Topic: not sorted yet</option>${topics.map((t) => `<option value="${t.id}"${t.id === a.topic ? ' selected' : ''}>${esc(t.name)}</option>`).join('')}</select>` : ''}
         <button class="btn btn--plain btn--sm" type="button" data-act="remove" data-id="${esc(a.id)}">Remove</button></span>
     </span></div>`;
 }
@@ -99,7 +107,7 @@ async function read(a, kind, { title, by, foot, node }) {
 }
 
 async function notes(a) {
-  if (a.status !== 'done') return { title: nameOf(a), tab: 'more', back: '#/articles', html: emptyState({ icon: 'note', title: a.status === 'open' ? 'Notes come with the next run' : 'No notes on this one', text: a.status === 'open' ? 'Runs come every 4 hours. You can read the article meanwhile.' : a.result, action: `<a class="btn btn--secondary" href="#/articles/${a.id}/read">Read article</a>` }) };
+  if (a.status !== 'done') return { title: nameOf(a), tab: 'more', back: '#/articles', html: emptyState({ icon: 'note', title: a.status === 'open' ? 'No notes yet' : 'No notes on this one', text: a.status === 'open' ? 'The runs that write notes are paused for now. You can read the article meanwhile.' : a.result, action: `<a class="btn btn--secondary" href="#/articles/${a.id}/read">Read article</a>` }) };
   const { renderMarkdown } = await import('../markdown.js');
   return read(a, 'notes', { title: nameOf(a), by: byline(a), node: await renderMarkdown(a.body, { unitColour: COLOUR, eager: true }),
     foot: `<a class="btn btn--unit btn--sm" href="#/articles/${a.id}/read">Read article</a>${outside(a.url, 'Open the website')}` });

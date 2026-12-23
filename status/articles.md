@@ -11,6 +11,8 @@ _Admin request, 22 Dec 2026 (Niyaz): "a book for article collection where I can 
 | Picks the text out of a news page | `app/article-live.js` (rebuilt from plain text; no scripts, pictures or tracking) |
 | The run's door | `scripts/requests.mjs open` (rows with `"kind": "article"`), `article`, `article-fail` |
 
+_23 Dec 2026: the links also appear in the Daily read, sorted by topic, for the admin only (`status/daily-read.md`)._
+
 ## Rules
 - **Private, and the repo is public:** no link, title, topic, text or notes of an article goes into the repo, a commit, a PR, a branch name, a test or a screenshot. Drafts stay in `/tmp`; the notes live only in Supabase.
 - **The saved article is Niyaz's private reading copy** (his decision, 22 Dec 2026, replacing the "nothing saved" live view): text only, in his own row, never republished or shown to anyone else. Notes are in our own words; a quoted phrase at most 8 words, credited.

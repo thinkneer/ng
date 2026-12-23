@@ -22,13 +22,15 @@ export function readPaste(text) {
 }
 export const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
-/** Every article, newest first, without the notes: { rows, missing } (missing = 016 has not been run yet). */
+/** Every article, newest first, without the notes: { rows, missing, sorted } (missing = 016 has not been run yet; sorted = links have topics, 017). */
 export async function list() {
-  if (!(await enabled())) return { rows: store.get(LOCAL, []), local: true };
+  if (!(await enabled())) return { rows: store.get(LOCAL, []), local: true, sorted: true };
   const c = await db();
-  const { data, error } = await c.from('articles').select(COLS).order('created_at', { ascending: false }).limit(500);
+  const pick = (cols) => c.from('articles').select(cols).order('created_at', { ascending: false }).limit(500);
+  let { data, error } = await pick(`${COLS}, topic`), sorted = true;
+  if (error && isMissing(error)) { sorted = false; ({ data, error } = await pick(COLS)); } // 017 has not been run yet: no topics
   if (error) { if (isMissing(error)) return { rows: [], missing: true }; throw error; }
-  return { rows: data || [] };
+  return { rows: data || [], sorted };
 }
 
 /** One article with its notes, or null. */
