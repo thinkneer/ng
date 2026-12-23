@@ -29,6 +29,28 @@
    ]
   },
   {
+   "id": "objective-function",
+   "word": "objective function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ub-JEK-tiv FUNK-shun",
+   "short": "the quantity Z = ax + by to be made largest or smallest",
+   "senses": [
+    {
+     "meaning": "The linear function Z = ax + by that a linear programming problem asks you to maximise or minimise.",
+     "example": "If a table earns ₹300 and a chair ₹200, the objective function is Z = 300x + 200y.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "linear-programming",
+    "decision-variable"
+   ]
+  },
+  {
    "id": "obligation",
    "word": "obligation",
    "kind": "word",
@@ -833,6 +855,29 @@
    "related": [
     "enantiomer",
     "chirality"
+   ]
+  },
+  {
+   "id": "optimal-solution",
+   "word": "optimal solution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "OP-ti-mul suh-LOO-shun",
+   "short": "a feasible point that gives the best value",
+   "senses": [
+    {
+     "meaning": "A feasible solution at which the objective function has its largest or smallest value, whichever is asked for.",
+     "example": "If Z is greatest at the corner (4, 3), then x = 4, y = 3 is the optimal solution.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin optimus, 'best'.",
+   "related": [
+    "feasible-solution",
+    "optimisation"
    ]
   },
   {

@@ -1289,6 +1289,29 @@
    ]
   },
   {
+   "id": "shortest-distance",
+   "word": "shortest distance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHOR-tist DIS-tuns",
+   "short": "the length of the segment perpendicular to both lines",
+   "senses": [
+    {
+     "meaning": "Of two lines in space, the length of the segment that joins them and is perpendicular to both. It is 0 when the lines meet.",
+     "example": "The shortest distance between two skew lines runs along b₁ × b₂.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Keep the modulus: a distance is never negative.",
+   "related": [
+    "skew-lines",
+    "cross-product"
+   ]
+  },
+  {
    "id": "shunt",
    "word": "shunt",
    "kind": "term",
@@ -1656,6 +1679,29 @@
     "siren song"
    ],
    "origin": "The Sirens of Greek myth sang so sweetly that sailors wrecked their ships. A Frenchman, Cagniard de la Tour, named his sound machine after them (1819)."
+  },
+  {
+   "id": "skew-lines",
+   "word": "skew lines",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SKYOO lynz",
+   "short": "lines in space that are not parallel and never meet",
+   "senses": [
+    {
+     "meaning": "Two lines in space that are neither parallel nor intersecting; no single plane contains both.",
+     "example": "A line on the floor and a line on the ceiling in a different direction are skew lines.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "In one flat plane there are no skew lines: there, lines that never meet are parallel.",
+   "related": [
+    "shortest-distance",
+    "parallel"
+   ]
   },
   {
    "id": "skew-symmetric-matrix",

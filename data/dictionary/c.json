@@ -603,6 +603,32 @@
    ]
   },
   {
+   "id": "cartesian-form",
+   "word": "Cartesian form",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kar-TEE-zhun FORM",
+   "short": "the equation written with x, y and z instead of vectors",
+   "senses": [
+    {
+     "meaning": "The equation of a line written with coordinates: (x − x₁)/a = (y − y₁)/b = (z − z₁)/c, for the line through (x₁, y₁, z₁) with direction ratios a, b, c.",
+     "example": "(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8) is the Cartesian form of a line.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "vector form"
+   ],
+   "origin": "From Cartesius, the Latin name of René Descartes, who joined algebra to geometry.",
+   "related": [
+    "general-point",
+    "direction-ratios"
+   ]
+  },
+  {
    "id": "cartesian-plane",
    "word": "Cartesian plane",
    "kind": "term",
@@ -3265,6 +3291,29 @@
    ]
   },
   {
+   "id": "constraint",
+   "word": "constraint",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-STRAYNT",
+   "short": "a limit that the solution must obey",
+   "senses": [
+    {
+     "meaning": "A condition, written as a linear inequality or equation, that the variables of a problem must satisfy.",
+     "example": "x + 2y ≤ 10 is a constraint: it may say that only 10 hours are available.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin constringere, 'to bind tightly'.",
+   "related": [
+    "feasible-region",
+    "inequality"
+   ]
+  },
+  {
    "id": "constructive-interference",
    "word": "constructive interference",
    "kind": "term",
@@ -3522,6 +3571,28 @@
    ]
   },
   {
+   "id": "coordinate-planes",
+   "word": "coordinate planes",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-OR-di-nut PLAYNZ",
+   "short": "the xy-, yz- and zx-planes that hold two axes each",
+   "senses": [
+    {
+     "meaning": "The three planes in space that each contain two of the axes. On each of them one coordinate is 0.",
+     "example": "Every point of the xy-plane has z = 0.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "axis",
+    "origin"
+   ]
+  },
+  {
    "id": "coordinating-conjunction",
    "word": "coordinating conjunction",
    "kind": "grammar",
@@ -3598,6 +3669,29 @@
    "related": [
     "ligand",
     "denticity"
+   ]
+  },
+  {
+   "id": "corner-point",
+   "word": "corner point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOR-nur POYNT",
+   "short": "a vertex of the feasible region, where two boundary lines meet",
+   "senses": [
+    {
+     "meaning": "A point of the feasible region where two of its boundary lines cross. The best value of Z, if there is one, occurs at a corner point.",
+     "example": "Solving x + 2y = 10 and 3x + y = 15 gives the corner point (4, 3).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Calculate it; never read it off the graph.",
+   "related": [
+    "vertex",
+    "feasible-region"
    ]
   },
   {
@@ -6523,11 +6617,12 @@
    "short": "one of the numbers that fix a point's position",
    "senses": [
     {
-     "meaning": "Each of the two numbers in the pair (x, y) that locates a point: x is its signed distance from the y-axis, y from the x-axis.",
+     "meaning": "Each of the two numbers in the pair (x, y) that locates a point: x is its signed distance from the y-axis, y from the x-axis. In space there are three, (x, y, z).",
      "example": "In (5, −1) the x-coordinate is 5 and the y-coordinate is −1.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

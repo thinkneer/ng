@@ -485,6 +485,29 @@
    "origin": "Latin in 'not' + nomen 'name' (noun, nominate): losing your good name."
   },
   {
+   "id": "image-of-a-point",
+   "word": "image of a point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IM-ij",
+   "short": "the mirror position of a point on the other side of a line",
+   "senses": [
+    {
+     "meaning": "The point P′ as far behind a line as P is in front of it, on the same perpendicular, so that the foot of the perpendicular is the mid-point of PP′.",
+     "example": "The image of (2, 3, 4) in the x-axis is (2, −3, −4).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Image = 2 × foot − point.",
+   "related": [
+    "foot-of-the-perpendicular",
+    "midpoint"
+   ]
+  },
+  {
    "id": "imagery",
    "word": "imagery",
    "kind": "literary",
@@ -2031,6 +2054,30 @@
    ]
   },
   {
+   "id": "infeasible",
+   "word": "infeasible",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "in-FEE-zuh-bul",
+   "short": "not possible under the given conditions",
+   "senses": [
+    {
+     "meaning": "Not satisfying all the constraints. A problem is infeasible when no point satisfies them all.",
+     "example": "x ≥ 5 with x ≤ 3 is infeasible.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "feasible"
+   ],
+   "related": [
+    "feasible-solution"
+   ]
+  },
+  {
    "id": "initialism",
    "word": "initialism",
    "kind": "grammar",
@@ -2243,6 +2290,29 @@
    "origin": "Latin intensus, 'stretched tight'.",
    "related": [
     "adjunct"
+   ]
+  },
+  {
+   "id": "intercept",
+   "word": "intercept",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-tur-sept",
+   "short": "where a line cuts an axis",
+   "senses": [
+    {
+     "meaning": "The coordinate at which a line or curve meets an axis; for the x-intercept put y = 0, for the y-intercept put x = 0.",
+     "example": "x + 2y = 10 has x-intercept 10 and y-intercept 5.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin intercipere, 'to catch between': the axes catch a piece of the line.",
+   "related": [
+    "axis",
+    "linear-equation"
    ]
   },
   {

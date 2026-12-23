@@ -339,6 +339,51 @@
    ]
   },
   {
+   "id": "feasible-region",
+   "word": "feasible region",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FEE-zuh-bul REE-jun",
+   "short": "all the points that obey every constraint",
+   "senses": [
+    {
+     "meaning": "The common region of the graph in which all the constraints of a linear programming problem hold, including x ≥ 0 and y ≥ 0.",
+     "example": "For x + y ≤ 4, x ≥ 0, y ≥ 0 the feasible region is a triangle.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Feasible: Old French faisable, 'that can be done' (faire, to do).",
+   "related": [
+    "corner-point",
+    "feasible-solution"
+   ]
+  },
+  {
+   "id": "feasible-solution",
+   "word": "feasible solution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FEE-zuh-bul suh-LOO-shun",
+   "short": "any point that obeys all the constraints",
+   "senses": [
+    {
+     "meaning": "A pair (x, y) that satisfies every constraint; it need not give the best value.",
+     "example": "(1, 1) is a feasible solution of x + y ≤ 4, x ≥ 0, y ≥ 0.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "optimal-solution",
+    "infeasible"
+   ]
+  },
+  {
    "id": "feedback-loop",
    "word": "feedback loop",
    "kind": "term",
@@ -1191,6 +1236,28 @@
    "origin": "Cockroach from Spanish cucaracha, and 'sparrow-grass' for asparagus, are folk etymologies.",
    "related": [
     "etymology"
+   ]
+  },
+  {
+   "id": "foot-of-the-perpendicular",
+   "word": "foot of the perpendicular",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FUUT uv thuh pur-pun-DIK-yuh-lur",
+   "short": "the point where the perpendicular from a point meets a line",
+   "senses": [
+    {
+     "meaning": "The point Q of a line at which the perpendicular drawn from a given point P meets the line. Q is the point of the line nearest to P.",
+     "example": "The foot of the perpendicular from (2, 3, 4) to the x-axis is (2, 0, 0).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "perpendicular",
+    "image-of-a-point"
    ]
   },
   {

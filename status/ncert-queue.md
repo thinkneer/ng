@@ -8,7 +8,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
 _Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
-1. **Priority 2** leftovers: 9 lines (Class 12 Maths ch-11 to ch-13, all of Biology). Written, but without the latest-rules pass.
+1. **Priority 2** leftovers: 8 lines (Class 12 Maths ch-13, all of Biology). Written, but without the latest-rules pass.
 2. **Priority 3: Class 12 practicals and internal marks** (practical window opens 1 Jan 2027).
 3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar).
 4. **Class 11** section, top to bottom.
@@ -115,7 +115,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [x] maths ch-05 + ch-06 (quick checks now 7/7 and 5/5; videos 3 and 3; dictionary links 18 and 21)
 - [x] maths ch-07 + ch-08 (quick checks in every section; videos 5 and 3; dictionary links 24 and 18)
 - [x] maths ch-09 + ch-10 (quick checks now 5/5 and 4/4; videos 3 and 4; dictionary links 18 and 19)
-- [ ] maths ch-11 + ch-12
+- [x] maths ch-11 + ch-12 (quick checks now 5/5 and 5/5; videos 4 and 2; dictionary links 22 and 20)
 - [ ] maths ch-13
 - [ ] biology ch-01 + ch-02 (no videos yet; You need from earlier box missing in every Biology chapter)
 - [ ] biology ch-03 + ch-04
@@ -152,7 +152,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths ch-11 + ch-12 · 2026-12-23 11:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -462,3 +461,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-23 05:26 UTC · Class 10 lane · Class 9 english about-kaveri (book-name page; prelims iebe1ps read, no reason for the name given there) · 5 sections, sketch map of the real river from true coordinates with 6 pins, "eight units, one river" figure (each stream = a prose + a poem thread) + `ng-draw`, Bharati discovery note, 10 cards (one drawing per unit), 8 questions, 3 new dictionary entries (Kaveri, tributary, confluence), 2 timeline events; no recipe or videos needed · next: about-ganga (Class 9 Hindi)
 - 2026-12-23 07:45 UTC · Class 12 · Priority 2: maths ch-07 + ch-08 latest rules · 8 quick checks (ch-07: 4 fills + 1 numerical; ch-08: 3 numericals), 2 You need from earlier boxes, 42 dictionary links (14 new maths entries + 5 senses), 2 phone WARNs fixed · videos 5 + 3 for all / 0 admin-only · X cards 0 (none credible) · timeline already had 1 + 1 · next: maths ch-09 + ch-10
 - 2026-12-23 09:26 UTC · Class 12 · Priority 2: maths ch-09 + ch-10 latest rules · 2 You need from earlier boxes, 5 quick checks (ch-09: homogeneous and linear numericals, name-the-type fill; ch-10: section-formula and triangle-area numericals), 2 new figures + 1 ng-draw (section formula, projection), 2 phone WARNs fixed, 37 dictionary links (18 new maths entries + 4 senses) · videos 3 + 4 for all / 0 admin-only · X cards 2 (Freya Holmér, ch-10) · timeline already had 1 + 2 · next: maths ch-11 + ch-12
+- 2026-12-23 11:50 UTC · Class 12 · Priority 2: maths ch-11 + ch-12 latest rules · 2 You need from earlier boxes, 5 quick checks (ch-11: skew-distance and foot numericals; ch-12: name-the-parts and origin-test fills, unbounded-minimum numerical), 3 new figures in ch-11 (direction box, line and λ, floor-and-ceiling skew lines with 4 pins), a parallel-lines worked example, a sliding-line living graph in ch-12, 3 phone WARNs fixed, 42 dictionary links (21 new maths entries + 4 meanings widened) · videos 4 + 2 for all / 0 admin-only · X cards 0 (none credible) · timeline already had 1 + 2 · next: maths ch-13

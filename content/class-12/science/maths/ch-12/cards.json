@@ -16,7 +16,7 @@
     "kind": "figure",
     "title": "Unbounded feasible region",
     "svg": "ref: notes#ch12-unbounded-region",
-    "back": "$x+3y\\ge3$, $x+y\\ge2$: the region runs off to infinity. Smallest corner value of $Z=3x+5y$ is 7 at $B(\\frac32,\\frac12)$; the half-plane $3x+5y<7$ misses the region, so 7 is the minimum.",
+    "back": "Least corner value of $Z=3x+5y$: 7, at $B$. The half-plane $3x+5y<7$ misses the region, so 7 is the minimum.",
     "stars": 3,
     "tags": [
       "diagram",
@@ -85,7 +85,7 @@
     "kind": "formula",
     "title": "Same value at two corners",
     "tex": "px_1+qy_1=px_2+qy_2",
-    "back": "Then every point on the segment joining them is optimal: infinitely many solutions. Example: corners $(15,15)$ and $(0,20)$ give $q=3p$.",
+    "back": "Every point on the edge joining them is optimal: infinitely many solutions.",
     "stars": 2,
     "tags": [
       "1-mark"
