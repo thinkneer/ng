@@ -33,6 +33,7 @@ Rule: CLAUDE.md §6a.
 6. One short summary: what was built, links, what is still open.
 
 ## Scheduled task
+**Paused on 23 Dec 2026 (Niyaz: "Pause 4 hour run for now"), until Niyaz says to switch it back on.** Open requests wait.
 `ng: build requested chapters (every 4 h)` (trig_01SH4aP7oqByxcuHJXFEPStU), :39 every 4 hours UTC, a new thread per run named `ng: requests run`.
 
 ## Log
