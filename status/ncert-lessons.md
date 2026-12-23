@@ -185,6 +185,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **23 Dec 2026, Class 12 Biology ch-09 + ch-10 (latest rules):** tools are learnt by choosing them: "which plate will it grow on?", "which method for this host?", "which test for this question?" ask more than a list of features does.
+- One set of numbers in the drawing and the check (a 4 kb plasmid cut once, then twice) lets a student read a gel rather than recite how it runs.
+- An extra `ng-draw` placed early pushes a board favourite out of the core paper set (first two drawings): give a new figure pins only when the chapter already has its favourites.
+- Pins hide the thing they name in small drawings: put them beside a band or a cell, 15–25 units away.
+- Khan Academy India - English has a clip for almost every Biotechnology section; search the topic with "Biotechnology | Biology | Khan Academy" on youtube.com.
 - **23 Dec 2026, Class 12 Biology ch-07 + ch-08 (latest rules):** memory in immunity became clear as one living graph with a memory slider: at 0 the second rise only repeats the first.
 - Even name-heavy chapters take numbers a student can check: helper T-cells falling to 200, 30 doublings from one cell to a lump, mg per litre × million litres = kg of BOD.
 - Where the textbook is out of date (HIV drugs), a side note gives today's position and then says which wording to write in the exam.

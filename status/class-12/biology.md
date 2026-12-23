@@ -78,6 +78,8 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 
 - **Latest-rules pass, Ch 7–8 (23 Dec 2026).** "You need from earlier" boxes, a quick check in every section, 66 dictionary links, 7 checked videos, 8 side notes. New figures: replication of a retrovirus (Ch 7, with `ng-draw`; the old HIV formula card now shows it) and Fleming's plate (Ch 8, on the penicillin card); a living graph of the primary and secondary response (Ch 7); numericals on helper T-cells, tumour doublings, curd bacteria and BOD. How statins work (competitive inhibition) is now in the Ch 8 notes. The notes keep the textbook's line on anti-retroviral drugs; a side note gives today's position. Next in this pass: Ch 9–10, then 11–13 and the practicals.
 
+- **Latest-rules pass, Ch 9–10 (23 Dec 2026).** "You need from earlier" boxes, a quick check in every section, 71 dictionary links (56 new entries), 8 checked videos (Ch 9: 5, Ch 10: 3), 10 side notes. New figures: an agarose gel with three lanes (Ch 9, now on the gel card) and the loop of ADA gene therapy (Ch 10, with `ng-draw`, on its card). Numericals: expected EcoRI sites and litres of Rosie's milk. The notes keep the textbook's dates (1972, 1983) and vessel size (100–1000 L); side notes give the rest. Next in this pass: Ch 11–12, then 13 and the practicals.
+
 ## Corrections
 - Ch 1 pollen-grain germ-pore leader moved to an actual gap in the exine.
 - Ch 1–3 interactive commit landed on main with the message "biology: rebuild index" (a rebase hiccup); content is correct.

@@ -3,6 +3,29 @@
  "letter": "c",
  "entries": [
   {
+   "id": "c-peptide",
+   "word": "C peptide",
+   "kind": "term",
+   "pos": "noun",
+   "say": "see PEP-tyd",
+   "short": "the piece cut out when insulin matures",
+   "senses": [
+    {
+     "meaning": "The extra stretch of pro-insulin that is removed to give mature insulin.",
+     "example": "Injected insulin contains no C peptide.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "C is for connecting: it joins the A and B chains in pro-insulin.",
+   "related": [
+    "insulin",
+    "pro-hormone"
+   ]
+  },
+  {
    "id": "cacophony",
    "word": "cacophony",
    "kind": "word",
@@ -1023,6 +1046,29 @@
     "a cavalcade of cars"
    ],
    "origin": "Italian cavalcata, a ride on horseback, from cavallo 'horse' (cavalry, cavalier)."
+  },
+  {
+   "id": "cdna",
+   "word": "cDNA",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEE DEE-en-AY",
+   "short": "DNA copied from an mRNA",
+   "senses": [
+    {
+     "meaning": "Complementary DNA: a DNA copy of an mRNA, made by reverse transcriptase, so it has no introns.",
+     "example": "A working ADA cDNA was put into the lymphocytes.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "c is for complementary.",
+   "related": [
+    "reverse-transcriptase",
+    "gene-therapy"
+   ]
   },
   {
    "id": "celebratory",
@@ -2101,6 +2147,30 @@
    ]
   },
   {
+   "id": "cloning-vector",
+   "word": "cloning vector",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLOH-ning VEK-ter",
+   "short": "a DNA carrier that takes a gene into a cell",
+   "senses": [
+    {
+     "meaning": "A plasmid or phage DNA that carries a foreign gene into a host and is copied there together with it.",
+     "example": "pBR322 is a widely used cloning vector for E. coli.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin vector, one who carries.",
+   "related": [
+    "plasmid",
+    "origin-of-replication",
+    "selectable-marker"
+   ]
+  },
+  {
    "id": "closed-interval",
    "word": "closed interval",
    "kind": "term",
@@ -2765,6 +2835,27 @@
    "related": [
     "specialisation",
     "opportunity-cost"
+   ]
+  },
+  {
+   "id": "competent-cell",
+   "word": "competent cell",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOM-puh-tunt sel",
+   "short": "a cell made ready to take in DNA",
+   "senses": [
+    {
+     "meaning": "A host cell treated, for example with calcium ions, so that it can take up DNA from outside.",
+     "example": "Competent cells are kept on ice before the heat shock.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "transformation"
    ]
   },
   {
@@ -3725,6 +3816,27 @@
    ]
   },
   {
+   "id": "continuous-culture",
+   "word": "continuous culture",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kun-TIN-yoo-us KUL-cher",
+   "short": "growing cells with old medium out and fresh medium in",
+   "senses": [
+    {
+     "meaning": "A culture in which used medium is drained while fresh medium is added, so the cells stay in the log phase.",
+     "example": "A continuous culture gives more product than a closed flask.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "bioreactor"
+   ]
+  },
+  {
    "id": "contraction",
    "word": "contraction",
    "kind": "grammar",
@@ -4014,6 +4126,27 @@
    "related": [
     "ligand",
     "denticity"
+   ]
+  },
+  {
+   "id": "copy-number",
+   "word": "copy number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOP-ee NUM-ber",
+   "short": "how many copies of a plasmid one cell holds",
+   "senses": [
+    {
+     "meaning": "The number of copies of a vector, and so of the linked gene, present in one host cell.",
+     "example": "A vector with a high copy number gives more of the gene.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "origin-of-replication"
    ]
   },
   {
@@ -4450,6 +4583,29 @@
     "cross the Rubicon"
    ],
    "origin": "In 49 BCE Julius Caesar led his army across the Rubicon river into Italy against Roman law, starting a civil war that could not be undone."
+  },
+  {
+   "id": "cry-gene",
+   "word": "cry gene",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kry jeen",
+   "short": "a Bt gene that codes for an insect-killing protein",
+   "senses": [
+    {
+     "meaning": "A gene of Bacillus thuringiensis that codes for a crystal protein toxic to certain insects.",
+     "example": "The cry gene cryIAb protects maize from the corn borer.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Write the gene in small letters and italics (cryIAc) and the protein with a capital (CryIAc).",
+   "origin": "Short for crystal, the form in which the protein is stored.",
+   "related": [
+    "protoxin"
+   ]
   },
   {
    "id": "crystal-field-splitting",
