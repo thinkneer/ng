@@ -1,0 +1,73 @@
+{
+ "id": "goal",
+ "in": "day",
+ "title": "The Goal",
+ "line": "07:30 · The factory walk. A chain of steps moves only as fast as its slowest step, so find that one first.",
+ "layers": [
+  {
+   "id": "moment",
+   "title": "The moment",
+   "text": "Meera runs the factory and walks you down the line with a paper cup in her hand. Everyone is busy, forklifts everywhere, and still the hospital’s chillers are late. Goldratt told this as a novel about a plant with three months to live. The question that saves it: where does the work **wait**?\n\n*From the book:* Eliyahu M. Goldratt and Jeff Cox, *The Goal* (1984). The lessons are in our own words."
+  },
+  {
+   "id": "three-numbers-and-the-rest-is-decoration",
+   "title": "1. Three numbers, and the rest is decoration",
+   "text": "Ask of any decision: does it bring in more money from sales, does it free money stuck inside, does it lower the cost of running? If it does none of the three, it is not an improvement, however modern it looks.\n\n**On the job.** A salesman offers Meera a robot that bends pipes twice as fast. Bending already waits for nobody. More sales? No. Less stock? No, it makes more half-finished pipe. Lower cost? One man fewer, and a loan. She buys two more test hoses for AED 1,800 instead, because hoses are what the late chillers are waiting for.\n\n> **Do this.** Next time someone says “improvement”, ask which of the three numbers moves, and by how much. Wait politely."
+  },
+  {
+   "id": "a-line-with-no-spare-anywhere-is-a-slow-line",
+   "title": "2. A line with no spare anywhere is a slow line",
+   "text": "Giving every step exactly the same capacity looks neat. But a bad morning at one step is passed on to the next, while a good morning is lost, because there is nothing waiting to be worked on. The steps need some slack to catch up.\n\n**On the job.** Same thing on site. Ductwork, piping, insulation and ceiling are planned back to back with no gap. Piping slips two days, insulation arrives to nothing, goes to another job and comes back in a week. Two days have become seven, though nobody was lazy.\n\n> **Do this.** Look at your programme. Put three spare days **before** the step everything hangs on, and take them from places where nobody is waiting."
+  },
+  {
+   "id": "one-hour-here-is-worth-a-whole-factory-hour",
+   "title": "3. One hour here is worth a whole factory hour",
+   "text": "The narrow step sets the pace of everything. An hour lost there can never be won back. An hour saved elsewhere saves nothing.\n\n**On the job.** At Barchan it is the test bay: 48 hours a week, 12 hours a chiller, so four chillers a week and 200 a year. Each extra chiller brings AED 129,000 above what it costs to make. So one idle hour in the bay, when orders are waiting, costs 129,000 ÷ 12 = **AED 10,750**. The bay stands empty from 1 to 2 every day, because everybody eats together.\n\n> **Do this.** Find your narrow step. Then find out what it does at lunch, at shift change and while it waits for a signature."
+  },
+  {
+   "id": "busy-is-not-the-same-as-useful",
+   "title": "4. Busy is not the same as useful",
+   "text": "A machine kept running to look efficient only builds piles. Piles cost money, hide mistakes and get in the way.\n\n**On the job.** The frame shop can make seven frames a week and proudly does. The bay tests four. After ten weeks there are 30 frames in the yard under dust, one of them drawn wrong, and nobody knows which. Meera puts up a board: *frames may be started only when the bay finishes one.* The welders spend the free hours on maintenance and on learning brazing.\n\n> **Do this.** Find a pile near you: on a floor, in an inbox, in a drawing folder. Stop feeding it until it is half as high."
+  },
+  {
+   "id": "cut-the-batch-and-the-days-fall",
+   "title": "5. Cut the batch and the days fall",
+   "text": "In a big batch every piece waits for all its brothers, at every step. Most of the life of an order is waiting. Halve the batch and you roughly halve the wait.\n\n**On the job.** Layla sends the consultant 60 fan coil drawings together at the end of the month. He opens the pile, sighs, and closes it. Now she sends twelve every Sunday. The first comments arrive in four days, they apply to the 48 not yet drawn, and nobody redraws 60.\n\n> **Do this.** Take something you send in one heavy lump. Send the first fifth of it tomorrow."
+  },
+  {
+   "id": "fix-one-and-the-narrow-place-moves",
+   "title": "6. Fix one and the narrow place moves",
+   "text": "Widen the narrow step and some other step becomes the narrow one, sometimes outside the factory. The rules made for the old one now do harm. So look again, from the beginning.\n\n**On the job.** A second shift lifts the bay to six chillers a week. Joy, and then nothing changes, because only four orders a week are coming in. The narrow place has moved to the sales desk. The rule “never disturb testing with visitors” now hurts: a buyer who watches his own test is the best salesman Barchan has.\n\n> **Do this.** After every fix, ask the first question again: where does the work wait **now**? And cross out one old rule."
+  },
+  {
+   "id": "bends",
+   "title": "Where it bends",
+   "text": "The idea is sharp when work flows in a line. In an office the narrow place may be a person’s attention and it moves every day. Then do not chase it with a stopwatch; keep fewer things open at once."
+  }
+ ],
+ "solve": [
+  {
+   "id": "the-hungry-bay",
+   "title": "The hungry bay",
+   "q": "Meera staggers lunch so the test bay loses no hour. It was losing one hour a day, six days a week, 50 weeks a year. Orders are waiting. A helper to cover lunch costs AED 60,000 a year. Bay time is 12 hours a chiller, and an extra chiller brings AED 129,000. Is it worth it? What must be true?",
+   "check": "Hours won: 6 × 50 = 300 a year. Chillers: 300 ÷ 12 = **25**. Money: 25 × 129,000 = **AED 3.2 million** against 60,000.\n\nWhat must be true: the orders really are waiting, the parts for 25 more chillers can be had, and no other step is slower than the new pace. The bay now does 4.5 a week, and the next step in line must do at least that. If only one of these is false, the number is a dream."
+  },
+  {
+   "id": "small-lots",
+   "title": "Small lots",
+   "q": "Eight frames each need 3 hours of piping, then 3 hours of wiring. Compare: (a) all eight are piped before the lot moves to wiring, (b) they move two at a time. When is the last one finished?",
+   "check": "(a) Piping 8 × 3 = 24 h, then wiring 24 h: **48 hours**.\n\n(b) Wiring starts after the first two, at 6 h, and then never runs dry: 6 + 24 = **30 hours**. Same people, same work, 18 hours sooner. Only the waiting has gone."
+  }
+ ],
+ "links": [
+  {
+   "to": "output",
+   "why": "the same walk, for people instead of machines"
+  },
+  {
+   "to": "strategy",
+   "why": "the weakest link, when all links must hold"
+  }
+ ],
+ "paper": "Draw the steps of one real job of yours as pipes, wide or narrow. Mark where paper or people wait. Write what an hour lost at the narrowest one costs."
+}

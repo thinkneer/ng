@@ -791,7 +791,8 @@ const dictIndex = wordIndex(books.get('dictionary'));
 // ---------- admin-only classes: data/classes.json "visibility": "admin" must match ADMIN_ONLY_CLASSES in app/access.js ----------
 {
   const m = readFileSync(join(ROOT, 'app', 'access.js'), 'utf8').match(/ADMIN_ONLY_CLASSES\s*=\s*\[([^\]]*)\]/);
-  const inApp = (m ? m[1].match(/'([^']+)'/g) || [] : []).map((x) => x.slice(1, -1)).sort().join();
+  const noClass = Object.values(MAPS).map((x) => x.cls).filter((c) => !index.classes.some((x) => x.id === c)); // Management: drawn maps, not in classes.json
+  const inApp = (m ? m[1].match(/'([^']+)'/g) || [] : []).map((x) => x.slice(1, -1)).filter((c) => !noClass.includes(c)).sort().join();
   const inData = index.classes.filter((c) => c.visibility === 'admin').map((c) => c.id).sort().join();
   if (inApp !== inData) err(join(ROOT, 'data', 'classes.json'), `admin-only classes [${inData}] must match ADMIN_ONLY_CLASSES [${inApp}] in app/access.js`);
 }
@@ -809,7 +810,7 @@ const dictIndex = wordIndex(books.get('dictionary'));
 
 // ---------- the drawn maps (app/maps.js): <dir>/<id>.json + <id>.svg → an index in data/ ----------
 // HVAC: content/class-hvac/building → data/hvac-building.json · Economics: content/class-economics/map → data/economics-map.json
-// Management: content/class-management/map → data/value-chain.json (no books)
+// Management: content/class-management/map → data/value-chain.json · content/class-management/lessons → data/management-lessons.json (no books)
 const drawnMaps = [];
 for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
   const dir = join(ROOT, at0);

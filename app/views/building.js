@@ -1,6 +1,7 @@
 // The drawn maps (app/maps.js): #/hvac[/building/<part>] = the HVAC building cut open (admin decision, 22 Dec 2026), and
 // #/economics[/map/<part>] = one economy on a page (Niyaz, 22 Dec 2026: "like map, macro micro shares … a wholesome view").
-// #/management[/chain/<part>] = Porter's value chain (Niyaz, 22 Dec 2026: "only one topic but must make me master").
+// #/management/chain[/<part>] = Porter's value chain (Niyaz, 22 Dec 2026: "only one topic but must make me master"), and
+// #/management/lessons[/<book>] = one working day, seventeen business books (Niyaz, 23 Dec 2026: "not just theory").
 // A system, not a road: tap or pinch a place and it opens as its own drawing, then its parts, with no fixed bottom.
 //   - <map dir>/<id>.json (+ <id>.svg, or a drawing of a book page) = one drawn part; everything it lists in
 //     `parts` can be opened too. A part without a file of its own shows its place in the drawing above it and can be asked for;
@@ -34,7 +35,7 @@ async function drawing(M, node) {
 }
 
 export async function building(route) {
-  const M = MAPS[route.classId], id = route.part || M.root, U = M.colour;
+  const M = MAPS[route.map || route.classId], id = route.part || M.root, U = M.colour;
   const link = (k) => partHref(M, k), learnt = () => store.progress()[M.progress] || {};
   const [map] = await Promise.all([getJSON(M.index), ensureCss('styles/building.css')]);
   const me = map.parts[id];
@@ -89,7 +90,7 @@ export async function building(route) {
   const nextBox = next ? `<a class="hb__next pressable" href="${link(nextId)}" data-next${root || done[id] ? '' : ' hidden'}>${icon('route', { size: 22 })}<span class="grow"><b>${Object.keys(done).length ? 'Next' : 'Start here'}: ${esc(next.t)}</b><span class="t-footnote t-2">${esc(next.l)}</span></span>${icon('chevronRight', { class: 'chev', size: 18 })}</a>` : '';
 
   return {
-    title: me.t, largeTitle: true, tab: 'subjects', back: root ? '#/career' : link(parent), backLabel: root ? 'Career' : map.parts[parent].t, unitColour: U,
+    title: me.t, largeTitle: true, tab: 'subjects', back: root ? M.up?.[0] || '#/career' : link(parent), backLabel: root ? M.up?.[1] || 'Career' : map.parts[parent].t, unitColour: U,
     html: html`<div class="hb${inside ? ' from-inside' : ''}" style="--unit:#${U}">
       ${root ? '' : raw(`<nav class="hb__trail" aria-label="Where you are">${trail.slice(0, -1).map((k) => `<a href="${link(k)}">${esc(map.parts[k].t)}</a><span aria-hidden="true">›</span>`).join('')}</nav>`)}
       ${largeTitle(root ? M.title : me.t, root ? { eyebrow: M.eyebrow } : {})}
@@ -99,7 +100,7 @@ export async function building(route) {
       ${node?.ripples ? raw(rippleHtml(node.ripples, M)) : ''}
       ${me.w && !node ? raw('<div class="hb__layer mt-4" data-word hidden></div>') : ''}
       ${node ? '' : raw('<div class="hb__ask" data-ask></div>')}
-      ${node?.layers?.length ? raw(`<div class="section-head mt-6"><h2>Layer by layer</h2></div>${node.layers.map((l) => `<section class="hb__layer"><h3>${esc(l.title)}</h3><div data-md="${esc(l.text)}"></div>${canRequest() ? `<button class="btn btn--plain btn--sm hb__deeper" type="button" data-deeper="${esc(l.title)}">Go deeper on this</button>` : ''}</section>`).join('')}`) : ''}
+      ${node?.layers?.length ? raw(`<div class="section-head mt-6"><h2>${(root && M.rootHead) || M.layersHead || 'Layer by layer'}</h2></div>${node.layers.map((l) => `<section class="hb__layer"><h3>${esc(l.title)}</h3><div data-md="${esc(l.text)}"></div>${canRequest() ? `<button class="btn btn--plain btn--sm hb__deeper" type="button" data-deeper="${esc(l.title)}">Go deeper on this</button>` : ''}</section>`).join('')}`) : ''}
       ${node?.solve ? raw(`<div class="section-head mt-6"><h2>Solve on paper</h2></div>${node.solve.map((s) => `<section class="hb__layer hb__solve"><h3>${esc(s.title)}</h3><div data-md="${esc(s.q)}"></div><details><summary>Check your working</summary><div data-md="${esc(s.check)}"></div></details></section>`).join('')}`) : ''}
       ${raw(groups.map(([h, l]) => (l.length ? `<div class="section-head mt-6"><h2>${h}</h2></div><div class="list">${l.join('')}</div>` : '')).join(''))}
       ${raw(list('Read about it', own.map((r) => readRow(r))))}
@@ -170,7 +171,7 @@ export async function building(route) {
       // short lines from the books and our layers carry bold and formulas
       import('../blocks/kit.js').then(async (k) => { for (const m of el.querySelectorAll('[data-md]')) { const t = m.dataset.md; m.innerHTML = m.tagName === 'SPAN' ? await k.mdInline(t) : await k.md(t); } });
       const tick = el.querySelector('[data-tick]');
-      const label = () => { const on = !!learnt()[id]; tick.setAttribute('aria-pressed', String(on)); tick.innerHTML = on ? `${icon('check')} Done on paper · inked in` : M.tick || 'I drew and explained it on paper'; const nx = el.querySelector('[data-next]'); if (nx && !root) nx.hidden = !on; };
+      const label = () => { const on = !!learnt()[id]; tick.setAttribute('aria-pressed', String(on)); tick.innerHTML = on ? `${icon('check')} ${M.ticked || 'Done on paper · inked in'}` : M.tick || 'I drew and explained it on paper'; const nx = el.querySelector('[data-next]'); if (nx && !root) nx.hidden = !on; };
       label();
       tick.addEventListener('click', () => {
         store.saveProgress((p) => { const done = { ...(p[M.progress] || {}) }; p[M.progress] = done; if (done[id]) delete done[id]; else done[id] = new Date().toISOString().slice(0, 10); return p; });
@@ -194,8 +195,8 @@ export async function building(route) {
 
 /* ---------- "What happens if…": one change followed through the whole map ---------- */
 function rippleHtml(list, M) {
-  return `<section class="hb__ripple" data-ripple aria-label="What happens if">
-    <div data-rp-pick><h2 class="hb__rp-h">What happens if…</h2><p class="t-footnote t-2">${M.ripplePick || 'Pick one, and follow it from place to place on the map.'}</p>
+  return `<section class="hb__ripple" data-ripple aria-label="${M.rippleHead || 'What happens if'}">
+    <div data-rp-pick><h2 class="hb__rp-h">${M.rippleHead || 'What happens if'}…</h2><p class="t-footnote t-2">${M.ripplePick || 'Pick one, and follow it from place to place on the map.'}</p>
       <div class="hb__rp-list">${list.map((r, i) => `<button class="hb__rp-go pressable" type="button" data-rp="${i}">${esc(r.title)}${icon('chevronRight', { size: 16 })}</button>`).join('')}</div></div>
     <div class="hb__rp-run" data-rp-run aria-live="polite" hidden></div></section>`;
 }

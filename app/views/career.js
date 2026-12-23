@@ -1,9 +1,10 @@
 // Career (#/career): the books after Class 12, in three small groups, each with one honest line on where it leads (admin
 // decision, 22 Dec 2026: three doors, School · Library · Career). A member whose own class is one of these finds "Your class"
-// and its tools at the top. HVAC is the admin's only: data.index() drops it for everyone else, so no list here can hint at it.
+// and its tools at the top. HVAC and Management are the admin's only: HVAC is dropped by data.index(), Management below, so no list here can hint at them.
 import { html, raw, icon, largeTitle, esc } from '../ui.js';
 import { data, className, CAREER, isCareer } from '../data.js';
 import { store } from '../store.js';
+import { classVisible } from '../access.js';
 import { classTools } from './school.js';
 
 const LEADS = {
@@ -21,12 +22,12 @@ export async function career() {
   // AI has a road instead of subjects: its row below says "Your class"
   const mine = isCareer(s.class) && s.class !== 'ai' ? await classTools(s) : null;
   const byId = new Map(idx.classes.map((c) => [c.id, c]));
-  byId.set('management', { id: 'management', name: className('management'), streams: [] }); // one drawn topic, no subjects (app/maps.js)
+  if (classVisible('management')) byId.set('management', { id: 'management', name: className('management'), streams: [] }); // two drawn maps, no subjects (app/maps.js)
   const groups = CAREER.map((g) => ({ ...g, list: g.classes.map((id) => byId.get(id)).filter(Boolean) })).filter((g) => g.list.length);
   const row = (c) => {
     const books = c.streams.flatMap((st) => st.subjects).filter((x) => x.status === 'live');
     return `<a class="card career-row pressable" href="#/${esc(c.id)}" style="--unit:#${LOOK[c.id]?.[1] || '1F5FAD'}"><span class="list__leading">${icon(LOOK[c.id]?.[0] || 'book')}</span><span class="grow"><span class="t-headline">${esc(c.name)}</span>${c.id === s.class ? ' <span class="badge badge--new">Your class</span>' : ''}
-      <span class="career-row__s">${esc(LEADS[c.id] || '')}</span><span class="career-row__b">${c.id === 'ai' ? 'One long road, milestone after milestone' : c.id === 'economics' ? 'One map: homes, markets, shares, banks and the whole country' : c.id === 'management' ? 'One idea to mastery: Porter’s value chain' : books.length === 1 ? esc(books[0].name) : `${books.length} books`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+      <span class="career-row__s">${esc(LEADS[c.id] || '')}</span><span class="career-row__b">${c.id === 'ai' ? 'One long road, milestone after milestone' : c.id === 'economics' ? 'One map: homes, markets, shares, banks and the whole country' : c.id === 'management' ? 'The value chain, and seventeen books at work' : books.length === 1 ? esc(books[0].name) : `${books.length} books`}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
   };
   return {
     title: 'Career', largeTitle: true, tab: 'career', back: '#/home',

@@ -1,6 +1,6 @@
 // Hash router. Routes:
 //   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)  #/articles[/<id>[/read]] (admin: pasted links, our notes, the saved article)
-//   #/management[/chain/<part>]      Porter's value chain, one topic to mastery (a drawn map without books)
+//   #/management                     two drawn maps without books (admin only): #/management/chain[/<part>] = Porter's value chain · #/management/lessons[/<book>] = one working day, seventeen business books
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
 //   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
 //   #/economics = #/economics/map[/<part>]  one economy on a page, place inside place   #/economics/books  its book
@@ -18,7 +18,11 @@ export function parseHash(hash = location.hash) {
   const seg = raw.split('/').filter(Boolean).map(decodeURIComponent);
   if (seg.length === 0 || ['home', 'today', 'plan'].includes(seg[0])) return { name: 'home', seg };
   const top = seg[0];
-  if (top === 'management') return !seg[1] || seg[1] === 'chain' ? { name: 'building', classId: top, part: seg[2] || null, seg } : { name: 'not-found', seg };
+  if (top === 'management') {
+    if (!seg[1]) return { name: 'management', classId: top, seg };
+    const map = { chain: 'management', lessons: 'lessons' }[seg[1]];
+    return map ? { name: 'building', classId: top, map, part: seg[2] || null, seg } : { name: 'not-found', classId: top, seg };
+  }
   if (/^(9|10|11|12|hvac|feynman|ielts|languages|ai|economics)$/.test(top)) {
     const classId = top;
     // HVAC and Economics open as a drawn map (app/maps.js); their books stand on …/books and keep their own routes.

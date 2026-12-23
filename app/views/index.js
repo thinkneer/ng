@@ -31,6 +31,7 @@ const L = {
   write: () => import('./write.js'),
   requests: () => import('./requests.js'),
   building: () => import('./building.js'),
+  management: () => import('./management.js'),
   articles: () => import('./articles.js'),
 };
 
@@ -75,5 +76,6 @@ export const views = {
   }),
   requests: lazy(L.requests, 'requests'),
   building: lazy(L.building, 'building'),
+  management: lazy(L.management, 'management'),
   articles: lazy(L.articles, 'articles'),
 };

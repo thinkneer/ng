@@ -120,3 +120,10 @@
 .hb-svg .goldl { stroke: var(--gold); stroke-width: 2.4; }
 .hb-svg .you { fill: var(--c, var(--accent)); fill-opacity: .4; stroke: none; }
 @media print { .hb__solve details:not([open]) > div { display: none; } }
+
+/* the working day (#/management/lessons): the thing to do in each lesson, and the two doors of Management */
+.hb__layer blockquote { margin: var(--s-2) 0 0; padding: var(--s-2) var(--s-3); border-inline-start: 3px solid var(--gold); border-radius: 0 var(--r-sm) var(--r-sm) 0; background: color-mix(in srgb, var(--gold) 10%, transparent); }
+.hb__layer blockquote p { margin: 0; }
+.hb__layer :has(> blockquote) + .hb__deeper { margin-top: var(--s-2); }
+.mg__door { display: block; padding: var(--s-3); margin-bottom: var(--s-4); color: var(--text); text-decoration: none; }
+.mg__door .hb-svg { max-height: 15rem; margin-bottom: var(--s-2); }

@@ -1,0 +1,67 @@
+{
+ "id": "output",
+ "in": "day",
+ "title": "High Output Management",
+ "line": "08:30 · With the team. Your work is not what you do. It is what your people get done because you were there.",
+ "layers": [
+  {
+   "id": "moment",
+   "title": "The moment",
+   "text": "Six people, coffee, one table. Grove ran Intel and thought of a manager as an engineer thinks of a plant: what goes in, what comes out, where are the checks? By that measure, the hour you spend here can be worth more than all your emails together.\n\n*From the book:* Andrew S. Grove, *High Output Management* (1983). The lessons are in our own words."
+  },
+  {
+   "id": "count-what-the-team-made-not-how-tired-you-are",
+   "title": "1. Count what the team made, not how tired you are",
+   "text": "A manager’s output is the output of the team, and of the other teams they help. Your own report or drawing counts only as far as it lifts that total. So look for work with a long lever.\n\n**On the job.** You are good at heat-load checks, so you still do them, two evenings a week. Instead you spend **one hour** showing eight engineers your way of catching the three common mistakes. Each saves half an hour a week. Over 40 weeks that is 8 × 0.5 × 40 = 160 hours, from one of yours.\n\n> **Do this.** Ask of tomorrow’s first task: who else would get faster if I taught this instead of doing it?"
+  },
+  {
+   "id": "stop-the-mistake-where-it-is-still-cheap",
+   "title": "2. Stop the mistake where it is still cheap",
+   "text": "A fault grows dearer at every step, because more work is stacked on top of it. Put the check where little has been added yet.\n\n**On the job.** The coil connections are drawn left hand; the plant room needs right. Seen on the drawing: ten minutes. Seen in the factory: a coil remade, AED 4,000. Seen on the roof, with the crane gone and the client watching: AED 30,000 and a face you will remember. So the five-minute check, *stand in the plant room and point to the pipes*, happens before the drawing is signed.\n\n> **Do this.** Take your last costly mistake. Walk it backwards to the first moment someone could have seen it. Put a check there."
+  },
+  {
+   "id": "watch-the-task-not-the-title",
+   "title": "3. Watch the task, not the title",
+   "text": "How closely to guide someone depends on how often they have done **this** thing, not on how senior they are. New task: clear steps and close checks. Known task: say the goal and get out of the way.\n\n**On the job.** Farid has handed over 30 chilled-water jobs. You leave him alone, rightly. Then he gets his first data centre and you still leave him alone, out of respect. In week three he is drowning in test scripts. Respect would have been a daily ten minutes for that one new part, and freedom in all the rest.\n\n> **Do this.** For each person, list this month’s tasks and mark each *new* or *known*. Match your checking to the mark, and tell them why."
+  },
+  {
+   "id": "give-every-number-a-twin",
+   "title": "4. Give every number a twin",
+   "text": "Whatever you measure will improve, often by quietly spoiling something you do not measure. So set a second number beside it that would show the damage.\n\n**On the job.** Service is praised for closing calls fast. Calls close fast: reset the alarm, close the call, come back on Thursday. Add the twin: *calls that return within 30 days*. The first number gets a little worse, the second falls by half, and customers stop shouting.\n\n> **Do this.** Write your team’s main number. Beneath it, write how someone could cheat it. The twin is whatever would catch them."
+  },
+  {
+   "id": "the-one-to-one-belongs-to-them",
+   "title": "5. The one-to-one belongs to them",
+   "text": "A regular private talk is the other person’s meeting. They bring the list. Your work is to listen and to ask one more question than feels polite.\n\n**On the job.** Layla’s list says: software, leave dates, drawing numbers. At minute 25 you ask, “And what else?” She looks at the table. The contractor’s man shouts at her on every call, and she has begun to agree to things just to end them. That was the real item. It was never going to be on the list.\n\n> **Do this.** Fix 30 minutes with one person this week. Ask them to send three lines before. Keep the last ten minutes empty on purpose."
+  },
+  {
+   "id": "collect-small-questions-into-one-hour",
+   "title": "6. Collect small questions into one hour",
+   "text": "Most interruptions are the same few questions with different faces. Answer the common ones once, in writing. Keep a set hour for the others, so the rest of the day stays whole.\n\n**On the job.** “Which glycol percentage?” “Who signs the lifting plan?” “Is the old datasheet all right?” You count 23 interruptions in one day, and 15 of them are five questions. They go on one page beside the printer. Everything else has a home: 2 to 3 o’clock, door open, no appointment.\n\n> **Do this.** Keep a tally for one day. Turn the top three questions into one page. Then announce the hour."
+  },
+  {
+   "id": "bends",
+   "title": "Where it bends",
+   "text": "Grove built factories full of engineers. The lever idea can turn cold if you use it to weigh people. Some hours have no output and are still the best ones: a visit to a sick colleague is not leverage."
+  }
+ ],
+ "solve": [
+  {
+   "id": "long-lever-short-lever",
+   "title": "Long lever, short lever",
+   "q": "You have three free hours. Choose: (a) finish a quotation yourself, saving Omar 3 h; (b) write a one-page checklist that saves each of 6 engineers 20 minutes a week for a year (48 weeks); (c) sit in a meeting where you are not needed, because the director likes to see you there. Work out the hours. Then say what (c) might really be worth.",
+   "check": "(a) 3 hours for 3 hours: lever of 1.\n\n(b) 6 × ⅓ × 48 = **96 hours** for 3: a lever of 32.\n\n(c) Zero hours saved, but do not laugh too fast. If the director decides your test-bay budget, being known and trusted may matter. The honest move: ask for ten minutes alone with the director, which does the same job better, and give the rest to (b)."
+  }
+ ],
+ "links": [
+  {
+   "to": "hard",
+   "why": "when the one-to-one turns into the hard one"
+  },
+  {
+   "to": "emyth",
+   "why": "writing a job down so that others can do it"
+  }
+ ],
+ "paper": "Draw a lever. On the short arm write what you did yesterday, on the long arm who it helped and by how much. Do it for three tasks and compare the arms."
+}
