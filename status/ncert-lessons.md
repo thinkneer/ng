@@ -173,6 +173,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to run 110 were folded into Lessons on 18 Dec 2026 (run 110). Next condense at run 118 or 40 lines._
+- **23 Dec 2026, Class 12 Maths ch-11 + ch-12 (latest rules):** give 3D ideas a room or a box: skew lines are one line on the floor and one on the ceiling, and the shortest distance is the height of the room; direction cosines are box edges divided by the diagonal.
+- Fresh-number shortest-distance sums stay clean when the two directions are fixed so that the cross product has a whole-number size (î+ĵ and ĵ+2k̂ give 2î−2ĵ+k̂, size 3) and only the point varies.
+- The corner-point theorem needs its reason: a living graph with Z = k as a slider shows the line leaving the region at a corner, which no table shows.
+- Khan Academy India - English titles end "| 3D Geometry | Grade 12 | Math | Khan Academy": search for that ending in extended mode to get real ids. Its Linear Programming clips are only in [Hinglish]; Mathispower4u covers bounded and unbounded in English.
+- A 5-column corner table is too wide for a phone: write it as Corner | Z, one row each.
 - **23 Dec 2026, Class 12 Maths ch-09 + ch-10 (latest rules):** a differential equation's answer can be checked on a phone by asking for the value at a second point ("passes through (1, a); find y at x = b"); verify it with a short Runge–Kutta script.
 - "Name the type and the first step" as a two-column fill practises the choice, which a summary table does not; keep both.
 - Start `ng-numerical` ranges at 2 wherever a coefficient sits before î, ĵ, k̂ or x (else "1ĵ" shows), and pick ratio ranges that are always in lowest terms (m 3 or 5, n 1 or 2).
