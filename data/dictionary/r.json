@@ -721,6 +721,50 @@
    ]
   },
   {
+   "id": "recombinant-dna",
+   "word": "recombinant DNA",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-KOM-buh-nunt DEE-en-AY",
+   "short": "DNA made by joining pieces from different sources",
+   "senses": [
+    {
+     "meaning": "A DNA molecule made in the laboratory by joining DNA from two different sources, such as a human gene and a plasmid.",
+     "example": "The recombinant DNA was put into bacteria to be copied.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "restriction-endonuclease",
+    "dna-ligase",
+    "plasmid"
+   ]
+  },
+  {
+   "id": "recombinant-protein",
+   "word": "recombinant protein",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-KOM-buh-nunt PROH-teen",
+   "short": "a protein made by a host from a foreign gene",
+   "senses": [
+    {
+     "meaning": "A protein produced when a foreign gene is expressed in a host that does not normally have it.",
+     "example": "Human insulin made by bacteria is a recombinant protein.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "recombinant-dna"
+   ]
+  },
+  {
    "id": "recombination",
    "word": "recombination",
    "kind": "term",
@@ -1288,6 +1332,27 @@
    "origin": "Latin repercutere, 'to strike back': first an echo or a recoil."
   },
   {
+   "id": "replica-plating",
+   "word": "replica plating",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REP-li-kuh PLAY-ting",
+   "short": "stamping the same colonies onto a second plate",
+   "senses": [
+    {
+     "meaning": "Pressing a sterile velvet pad on one plate of colonies and then on another, so that each colony lands in the same position on both.",
+     "example": "Replica plating showed which colonies could not grow on tetracycline.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "insertional-inactivation"
+   ]
+  },
+  {
    "id": "replication-fork",
    "word": "replication fork",
    "kind": "term",
@@ -1687,6 +1752,30 @@
    ]
   },
   {
+   "id": "restriction-endonuclease",
+   "word": "restriction endonuclease",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ree-STRIK-shun en-doh-NEW-klee-ayz",
+   "short": "an enzyme that cuts DNA at one particular sequence",
+   "senses": [
+    {
+     "meaning": "An enzyme from bacteria that finds a specific short sequence in DNA and cuts both strands there.",
+     "example": "The restriction endonuclease EcoRI cuts at GAATTC.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Named because it restricts the growth of phages in bacteria; endo is Greek for within.",
+   "related": [
+    "palindrome",
+    "sticky-ends",
+    "exonuclease"
+   ]
+  },
+  {
    "id": "retribution",
    "word": "retribution",
    "kind": "word",
@@ -2035,6 +2124,28 @@
    "origin": "r.m.s. = root mean square: the square root of the mean of the squares.",
    "related": [
     "alternating-current"
+   ]
+  },
+  {
+   "id": "rna-interference",
+   "word": "RNA interference (RNAi)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AR-en-AY in-ter-FEER-uns",
+   "short": "a cell using double-stranded RNA to silence an mRNA",
+   "senses": [
+    {
+     "meaning": "A defence of eukaryotic cells in which double-stranded RNA leads to the silencing of a matching mRNA, so no protein is made from it.",
+     "example": "RNA interference kept the nematode from living in the tobacco plant.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "gene-silencing",
+    "antisense-rna"
    ]
   },
   {

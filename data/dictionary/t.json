@@ -3,6 +3,29 @@
  "letter": "t",
  "entries": [
   {
+   "id": "t-dna",
+   "word": "T-DNA",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TEE DEE-en-AY",
+   "short": "the piece of Agrobacterium DNA that enters plant cells",
+   "senses": [
+    {
+     "meaning": "The part of the Ti plasmid that Agrobacterium tumefaciens transfers into a plant cell.",
+     "example": "In a disarmed plasmid the tumour genes of the T-DNA are replaced by a useful gene.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "T is for transfer.",
+   "related": [
+    "plasmid",
+    "cloning-vector"
+   ]
+  },
+  {
    "id": "tactile",
    "word": "tactile",
    "kind": "term",
@@ -877,6 +900,29 @@
    ]
   },
   {
+   "id": "transformant",
+   "word": "transformant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "trans-FOR-munt",
+   "short": "a cell that has taken in the foreign DNA",
+   "senses": [
+    {
+     "meaning": "A host cell that has taken up the vector DNA, with or without the wanted gene in it.",
+     "example": "Only the transformants grew on the ampicillin plate.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Every recombinant cell is a transformant, but not every transformant is recombinant.",
+   "related": [
+    "transformation",
+    "selectable-marker"
+   ]
+  },
+  {
    "id": "transformation",
    "word": "transformation",
    "kind": "term",
@@ -920,6 +966,28 @@
    "related": [
     "mutual-inductance",
     "lamination"
+   ]
+  },
+  {
+   "id": "transgenic",
+   "word": "transgenic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "tranz-JEN-ik",
+   "short": "carrying a gene from another source",
+   "senses": [
+    {
+     "meaning": "Having DNA that has been changed to carry and express an extra, foreign gene.",
+     "example": "A transgenic mouse can carry a human disease gene.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin trans, across, + gene.",
+   "related": [
+    "genetically-modified-organism"
    ]
   },
   {
@@ -1078,6 +1146,25 @@
     "symmetric-matrix",
     "skew-symmetric-matrix"
    ]
+  },
+  {
+   "id": "transposon",
+   "word": "transposon",
+   "kind": "term",
+   "pos": "noun",
+   "say": "trans-POH-zon",
+   "short": "a piece of DNA that can move to a new place",
+   "senses": [
+    {
+     "meaning": "A mobile genetic element: DNA that can shift, or copy itself, from one place in the genome to another.",
+     "example": "Barbara McClintock found transposons by studying the colours of maize grains.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin transponere, to move across."
   },
   {
    "id": "trauma",
@@ -3747,7 +3834,8 @@
      "example": "Cancer cells ignore contact inhibition and form a tumour.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

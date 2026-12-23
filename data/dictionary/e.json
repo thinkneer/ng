@@ -1073,6 +1073,28 @@
    ]
   },
   {
+   "id": "elisa",
+   "word": "ELISA",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-LY-zuh",
+   "short": "a test that finds an antigen or antibody by a colour",
+   "senses": [
+    {
+     "meaning": "Enzyme-linked immuno-sorbent assay: a test in which an enzyme joined to an antibody gives a colour if the antigen or antibody is present.",
+     "example": "An ELISA can show whether a person has made antibodies against a virus.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "antigen",
+    "antibody"
+   ]
+  },
+  {
    "id": "elision",
    "word": "elision",
    "kind": "grammar",
@@ -1128,6 +1150,28 @@
     "eloped",
     "eloping",
     "elopement"
+   ]
+  },
+  {
+   "id": "elution",
+   "word": "elution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-LOO-shun",
+   "short": "drawing a substance out of the material holding it",
+   "senses": [
+    {
+     "meaning": "Cutting out a band of DNA from a gel and extracting the DNA from that piece.",
+     "example": "After elution the fragment was ready to be joined to the vector.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin eluere, to wash out.",
+   "related": [
+    "electrophoresis"
    ]
   },
   {
@@ -1333,6 +1377,28 @@
    ],
    "origin": "Greek emphasis, 'appearance, display': making a word stand out.",
    "tip": "Emphasis is the noun; emphasise is the verb; emphatic is the adjective."
+  },
+  {
+   "id": "emphysema",
+   "word": "emphysema",
+   "kind": "term",
+   "pos": "noun",
+   "say": "em-fuh-SEE-muh",
+   "short": "a lung disease in which air sacs are damaged",
+   "senses": [
+    {
+     "meaning": "A long-lasting lung disease in which the walls of the alveoli break down, leaving less surface for gas exchange.",
+     "example": "Smoking is the main cause of emphysema.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek emphysan, to blow into or inflate.",
+   "related": [
+    "alpha-1-antitrypsin"
+   ]
   },
   {
    "id": "enamour",
@@ -2020,6 +2086,28 @@
    ]
   },
   {
+   "id": "ethidium-bromide",
+   "word": "ethidium bromide",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eh-THID-ee-um BROH-myd",
+   "short": "a dye that makes DNA glow orange under UV light",
+   "senses": [
+    {
+     "meaning": "A stain that binds DNA and shows it as bright orange bands in ultraviolet light.",
+     "example": "After staining with ethidium bromide, three bands could be seen.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electrophoresis",
+    "agarose"
+   ]
+  },
+  {
    "id": "etymological-fallacy",
    "word": "etymological fallacy",
    "kind": "term",
@@ -2266,6 +2354,28 @@
    "related": [
     "intron",
     "splicing"
+   ]
+  },
+  {
+   "id": "exonuclease",
+   "word": "exonuclease",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-soh-NEW-klee-ayz",
+   "short": "an enzyme that removes nucleotides from the ends of DNA",
+   "senses": [
+    {
+     "meaning": "An enzyme that removes nucleotides one after another from the ends of a DNA molecule.",
+     "example": "An exonuclease cannot start on a closed circle, because a circle has no ends.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek exo, outside.",
+   "related": [
+    "restriction-endonuclease"
    ]
   },
   {
@@ -3740,7 +3850,8 @@
      "example": "The thin epithelium of the lung's air sacs lets oxygen cross quickly.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
