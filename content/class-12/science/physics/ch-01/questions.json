@@ -672,5 +672,165 @@
     ],
     "hint": "The charge is half a side above the centre. Imagine a cube around it: which face is the square?",
     "topic": "Gauss law"
+  },
+  {
+    "id": "phy-01-q26",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "An electric dipole has charges $-q$ and $+q$ a distance $2a$ apart. Derive the electric field at a distance $r$ from its centre (a) on its axis, [2]<br>(b) in its equatorial plane. [2]<br>Write the short-dipole form ($r\\gg a$) in each case.<br>(c) The dipole is now placed in a uniform field $\\vec E$. Find the torque on it, and state when it is in stable equilibrium. [1]",
+    "model_answer": "*How much to write: about 18 lines with one or two sketches · 10 minutes*\n\n**Take:** dipole moment $p=q\\times2a$, directed from $-q$ to $+q$, and $k=\\dfrac{1}{4\\pi\\varepsilon_0}$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 400 182\" role=\"img\" aria-label=\"Field of a dipole at an axial point P and an equatorial point Q\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,130L385,130\" stroke-dasharray=\"4 3\"/><circle cx=\"60\" cy=\"130\" r=\"9\"/><path d=\"M56,130L64,130\"/><circle cx=\"140\" cy=\"130\" r=\"9\"/><path d=\"M136,130L144,130\"/><path d=\"M140,126L140,134\"/><circle cx=\"100\" cy=\"130\" r=\"2.2\" fill=\"currentColor\"/><path class=\"u\" d=\"M80,114L122,114\"/><path class=\"uf\" d=\"M122,114L117.4,116L117.4,112Z\" stroke=\"none\"/><circle cx=\"300\" cy=\"130\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M300,130L375,130\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M375,130L369.5,132.4L369.5,127.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M300,130L272,130\" stroke-width=\"2\"/><path d=\"M272,130L277.5,127.6L277.5,132.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,164L300,164\"/><path d=\"M300,164L296.3,165.6L296.3,162.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,164L103.7,162.4L103.7,165.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M60,130L100,46\" stroke-dasharray=\"4 3\"/><path d=\"M140,130L100,46\" stroke-dasharray=\"4 3\"/><circle cx=\"100\" cy=\"46\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M100,46L85.4,15.3\"/><path d=\"M85.4,15.3L89.2,18.5L85.5,20.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,46L85.4,76.7\"/><path d=\"M85.4,76.7L85.5,71.7L89.2,73.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,46L70.8,46\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M70.8,46L76.2,43.6L76.2,48.4Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"60\" y=\"154\">A (−q)</text><text x=\"140\" y=\"154\">B (+q)</text><text x=\"100\" y=\"154\">O</text><text class=\"uf\" x=\"100\" y=\"108\" font-style=\"italic\">p</text><text x=\"300\" y=\"146\">P</text><text x=\"352\" y=\"123\" font-size=\"12.2\">E (+q)</text><text x=\"268\" y=\"123\" text-anchor=\"end\" font-size=\"12.2\">E (−q)</text><text x=\"200\" y=\"176\" font-style=\"italic\">r (from centre O)</text><text x=\"108\" y=\"50\" text-anchor=\"start\">Q</text><text x=\"60\" y=\"42\" text-anchor=\"end\" font-size=\"12.2\">net E</text><text x=\"170\" y=\"40\" text-anchor=\"start\" font-size=\"12.2\">equatorial point: net E opposite to p</text><text x=\"200\" y=\"100\" text-anchor=\"start\" font-size=\"12.2\">axial point: net E along p</text></g></svg>\n<figcaption>P is on the axis; Q is in the equatorial plane. Both are at distance r from the centre O.</figcaption>\n</figure>\n\n**(a) On the axis (point P)**\n\n$+q$ is at distance $r-a$ and its field is <u>along</u> $\\vec p$; $-q$ is at distance $r+a$ and its field is <u>opposite</u> to $\\vec p$.\n\n$$E=\\frac{kq}{(r-a)^2}-\\frac{kq}{(r+a)^2}$$\n\n$$E=\\frac{kq\\,(4ar)}{(r^2-a^2)^2}=\\frac{2kpr}{(r^2-a^2)^2}$$\n\nFor $r\\gg a$:\n\n$$\\boxed{E_\\text{axis}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2p}{r^3}}$$\n\nalong $\\vec p$.\n\n**(b) In the equatorial plane (point Q)**\n\nBoth charges are at distance $\\sqrt{r^2+a^2}$, so the two fields are <u>equal in size</u>:\n\n$$E_+=E_-=\\frac{kq}{r^2+a^2}$$\n\nTheir components <u>perpendicular to the axis cancel</u>; the components along the axis add. With $\\cos\\theta=\\dfrac{a}{\\sqrt{r^2+a^2}}$:\n\n$$E=2E_+\\cos\\theta=\\frac{kp}{(r^2+a^2)^{3/2}}$$\n\nFor $r\\gg a$:\n\n$$\\boxed{E_\\text{eq}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^3}}$$\n\nopposite to $\\vec p$. <mark>At the same distance, the axial field is twice the equatorial field.</mark>\n\n**(c) In a uniform field**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 172\" role=\"img\" aria-label=\"Electric dipole at angle theta in a uniform electric field\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15,25L300,25\" stroke-dasharray=\"4 3\"/><path d=\"M305,25L300.4,27L300.4,23Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M15,55L300,55\" stroke-dasharray=\"4 3\"/><path d=\"M305,55L300.4,57L300.4,53Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M15,85L300,85\" stroke-dasharray=\"4 3\"/><path d=\"M305,85L300.4,87L300.4,83Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M15,115L300,115\" stroke-dasharray=\"4 3\"/><path d=\"M305,115L300.4,117L300.4,113Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M15,145L300,145\" stroke-dasharray=\"4 3\"/><path d=\"M305,145L300.4,147L300.4,143Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M123.1,110.8L196.9,59.2\" stroke-width=\"2\"/><circle class=\"u\" cx=\"196.9\" cy=\"59.2\" r=\"9\"/><path class=\"u\" d=\"M192.9,59.2L200.9,59.2\"/><path class=\"u\" d=\"M196.9,55.2L196.9,63.2\"/><circle class=\"u\" cx=\"123.1\" cy=\"110.8\" r=\"9\"/><path class=\"u\" d=\"M119.1,110.8L127.1,110.8\"/><path d=\"M206.9,59.2L256.9,59.2\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.9,59.2L251.4,61.6L251.4,56.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M113.1,110.8L63.1,110.8\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M63.1,110.8L68.6,108.4L68.6,113.3Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M184,85 A24,24 0 0 0 179.7,71.2\"/><path d=\"M160,85L200,85\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"305\" y=\"16\" text-anchor=\"end\" font-style=\"italic\">E</text><text x=\"258.9\" y=\"53.2\" text-anchor=\"start\">+qE</text><text x=\"61.1\" y=\"104.8\" text-anchor=\"end\">−qE</text><text x=\"190\" y=\"81\" text-anchor=\"start\" font-style=\"italic\">θ</text><text x=\"160\" y=\"165\" font-size=\"11\">equal and opposite forces → no net force, but a couple</text></g></svg>\n<figcaption>The two forces form a couple that turns the dipole towards the field.</figcaption>\n</figure>\n\nThe forces $+q\\vec E$ and $-q\\vec E$ are equal and opposite, a <u>couple</u> with perpendicular distance $2a\\sin\\theta$ between them:\n\n$$\\tau=qE\\times2a\\sin\\theta$$\n\n$$\\boxed{\\tau=pE\\sin\\theta},\\quad\\vec\\tau=\\vec p\\times\\vec E$$\n\nStable equilibrium: <u>$\\vec p$ parallel to $\\vec E$</u> ($\\theta=0^\\circ$). At $180^\\circ$ the torque is also zero, but the equilibrium is unstable.\n\n:::tip Your answer must contain\n- a labelled sketch with $-q$, $+q$, $2a$, O and $r$\n- the exact result <u>before</u> each $r\\gg a$ step\n- the direction of $\\vec E$ in both cases\n- $\\tau=pE\\sin\\theta$ and $\\theta=0^\\circ$ for stable equilibrium\n:::\n\n**Marks are lost for:** no directions; measuring $r$ from one of the charges; saying only \"torque is zero\" without choosing between $0^\\circ$ and $180^\\circ$.",
+    "scheme": [
+      {
+        "step": "(a) Labelled diagram with $\\vec p$, O and P at distance $r$ from the centre.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=\\dfrac{kq}{(r-a)^2}-\\dfrac{kq}{(r+a)^2}$, the two fields being opposite.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=\\dfrac{2kpr}{(r^2-a^2)^2}$",
+        "marks": 0.5
+      },
+      {
+        "step": "For $r\\gg a$: $E=\\dfrac{2kp}{r^3}$, along $\\vec p$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) $E_+=E_-=\\dfrac{kq}{r^2+a^2}$, equal in size.",
+        "marks": 0.5
+      },
+      {
+        "step": "Perpendicular components cancel: $E=2E_+\\cos\\theta$ with $\\cos\\theta=\\dfrac{a}{\\sqrt{r^2+a^2}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=\\dfrac{kp}{(r^2+a^2)^{3/2}}$",
+        "marks": 0.5
+      },
+      {
+        "step": "For $r\\gg a$: $E=\\dfrac{kp}{r^3}$, opposite to $\\vec p$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Couple: $\\tau=qE\\times2a\\sin\\theta=pE\\sin\\theta$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Stable when $\\vec p$ is parallel to $\\vec E$ ($\\theta=0^\\circ$).",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Write the field of each charge first. On the axis the two fields are opposite; on the equator they are equal in size, so resolve them along the axis.",
+    "topic": "Dipole"
+  },
+  {
+    "id": "phy-01-q27",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A thin spherical shell of radius $R$ carries a charge $q$ spread uniformly over its surface. Use Gauss's law to find the electric field at a distance $r$ from its centre (i) outside the shell, (ii) inside the shell. Draw the graph of $E$ against $r$.",
+    "model_answer": "*How much to write: about 9 lines, one sketch and one graph · 6 minutes*\n\n**Gaussian surface:** a sphere of radius $r$, <u>concentric</u> with the shell. By <u>symmetry</u> $\\vec E$ is radial and has the same size at every point of it, so\n\n$$\\oint\\vec E\\cdot d\\vec S=E\\times4\\pi r^2$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 175\" role=\"img\" aria-label=\"Charged shell with two Gaussian spheres, and the graph of E against r\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle class=\"u\" cx=\"90\" cy=\"82\" r=\"42\" stroke-width=\"2.6\"/><circle cx=\"90\" cy=\"82\" r=\"64\" stroke-dasharray=\"4 3\"/><circle cx=\"90\" cy=\"82\" r=\"24\" stroke-dasharray=\"4 3\"/><circle cx=\"90\" cy=\"82\" r=\"2\" fill=\"currentColor\"/><path d=\"M154,82L184,82\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M184.0,82.0L178.5,79.6L178.5,84.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M90,82L113,47\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M113.0,47.0L107.9,50.2L112.0,52.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M215,130L370,130\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M370.0,130.0L364.5,127.6L364.5,132.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M215,130L215,16\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M215.0,16.0L212.6,21.5L217.4,21.5Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M215,130L260,130\" stroke-width=\"3\"/><path d=\"M260,130L260,42\" stroke-dasharray=\"4 3\"/><path class=\"u\" d=\"M260.0,42.0L264.0,55.8L268.0,66.6L272.0,75.2L276.0,82.1L280.0,87.8L284.0,92.6L288.0,96.6L292.0,99.9L296.0,102.8L300.0,105.3L304.0,107.5L308.0,109.4L312.0,111.1L316.0,112.5L320.0,113.8L324.0,115.0L328.0,116.0L332.0,117.0L336.0,117.8L340.0,118.6L344.0,119.3L348.0,119.9L352.0,120.5L356.0,121.0L360.0,121.5\" stroke-width=\"2.4\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"171\" y=\"74\">E</text><text x=\"119\" y=\"64\" font-style=\"italic\">R</text><text x=\"90\" y=\"168\" font-size=\"12\">dashed: Gaussian spheres</text><text x=\"226\" y=\"20\" text-anchor=\"start\">E</text><text x=\"368\" y=\"146\" font-style=\"italic\">r</text><text x=\"260\" y=\"146\" font-style=\"italic\">R</text><text x=\"237\" y=\"122\" font-size=\"11.5\">E = 0</text><text x=\"312\" y=\"72\" text-anchor=\"start\">E ∝ 1/r²</text><text x=\"290\" y=\"168\" font-size=\"12\">graph of E against r</text><text x=\"268\" y=\"38\" text-anchor=\"start\">kq/R²</text></g></svg>\n<figcaption>Left: one Gaussian sphere outside the shell, one inside. Right: E is zero up to R, then falls as 1/r².</figcaption>\n</figure>\n\n**(i) Outside ($r>R$):** the sphere encloses the whole charge $q$.\n\n$$E\\times4\\pi r^2=\\frac{q}{\\varepsilon_0}$$\n\n$$\\boxed{E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}}$$\n\nradially outward for $q>0$. The shell acts <u>as if all its charge were at the centre</u>.\n\n**(ii) Inside ($r<R$):** all the charge is on the shell, so the sphere encloses <u>no charge</u>.\n\n$$E\\times4\\pi r^2=0$$\n\n$$\\boxed{E=0}$$\n\n**Graph:** <mark>zero for $r<R$, greatest at the surface ($kq/R^2$), then falling as $1/r^2$.</mark>\n\n:::tip Your answer must contain\n- the concentric Gaussian sphere, drawn\n- the symmetry reason for $\\phi=E\\times4\\pi r^2$\n- the enclosed charge in <u>both</u> cases\n- a graph with $R$ marked and both parts shown\n:::\n\n**Marks are lost for:** using $4\\pi R^2$ in place of $4\\pi r^2$; writing $E=0$ inside with no reason; starting the $1/r^2$ curve from the origin.",
+    "scheme": [
+      {
+        "step": "Concentric Gaussian sphere (drawn); by symmetry $\\phi=E\\times4\\pi r^2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Outside: $q_\\text{enc}=q$, so $E\\times4\\pi r^2=q/\\varepsilon_0$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{r^2}$, radial.",
+        "marks": 0.5
+      },
+      {
+        "step": "Inside: $q_\\text{enc}=0$.",
+        "marks": 0.5
+      },
+      {
+        "step": "So $E=0$ inside.",
+        "marks": 0.5
+      },
+      {
+        "step": "Graph: zero up to $R$, maximum at $R$, then $\\propto1/r^2$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Draw a sphere through the point, concentric with the shell. How much charge does it enclose in each case?",
+    "topic": "Gauss law"
+  },
+  {
+    "id": "phy-01-q28",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The electric field in a region is $\\vec E=50x\\,\\hat i$ N C⁻¹, where $x$ is in metre. A cube of side 0.2 m has its edges along the axes, with two of its faces at $x=0.2$ m and $x=0.4$ m. Find (a) the net electric flux through the cube, (b) the charge inside it. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻²)",
+    "model_answer": "*How much to write: about 8 lines with a cube sketch · 5 minutes*\n\n**Given:** $\\vec E=50x\\,\\hat i$ N C⁻¹, side 0.2 m, faces at $x=0.2$ m and $x=0.4$ m<br>\n**To find:** net flux $\\phi$ and charge $q$\n\n**Formula:** $\\phi=\\vec E\\cdot\\vec S$ for each face, and $\\phi_\\text{net}=\\dfrac{q}{\\varepsilon_0}$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 170\" role=\"img\" aria-label=\"Cube of side 0.2 m with its left face at x = 0.2 m and right face at x = 0.4 m\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15,130L315,130\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M315.0,130.0L309.5,127.6L309.5,132.4Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M120,60L200,60L200,130L120,130ZM120,60L145,38L225,38L200,60M225,38L225,108L200,130\"/><path class=\"u\" d=\"M120,130L145,108L225,108M145,108L145,38\" stroke-dasharray=\"4 3\"/><path d=\"M85,90L130,90\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M130.0,90.0L124.5,87.6L124.5,92.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M214,82L296,82\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M296.0,82.0L290.5,79.6L290.5,84.4Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"120\" y=\"147\">0.2 m</text><text x=\"200\" y=\"147\">0.4 m</text><text x=\"30\" y=\"147\">O</text><text x=\"312\" y=\"122\" font-style=\"italic\">x</text><text x=\"70\" y=\"82\" font-size=\"12\">E = 10 N/C</text><text x=\"274\" y=\"72\" font-size=\"12\">E = 20 N/C</text><text x=\"172\" y=\"95\">q</text><text x=\"165\" y=\"165\" font-size=\"12\">field along +x, stronger at the right face</text></g></svg>\n<figcaption>Field enters the left face and leaves the right face.</figcaption>\n</figure>\n\n**Solution:** area of one face $S=(0.2)^2=0.04$ m². On the four faces parallel to the $x$-axis $\\vec E\\perp\\vec S$, so their <u>flux is zero</u>.\n\n**Left face** ($x=0.2$ m, $E=10$ N C⁻¹): the outward normal is along $-x$.\n\n$$\\phi_L=-10\\times0.04=-0.4\\ \\text{N m}^2\\,\\text{C}^{-1}$$\n\n**Right face** ($x=0.4$ m, $E=20$ N C⁻¹): the outward normal is along $+x$.\n\n$$\\phi_R=+20\\times0.04=+0.8\\ \\text{N m}^2\\,\\text{C}^{-1}$$\n\n**(a)** $\\phi_\\text{net}=0.8-0.4$\n\n$$\\boxed{\\phi_\\text{net}=0.4\\ \\text{N m}^2\\,\\text{C}^{-1}}$$\n\n**(b)** <mark>By Gauss's law $q=\\varepsilon_0\\phi_\\text{net}$:</mark>\n\n$$q=8.85\\times10^{-12}\\times0.4$$\n\n$$\\boxed{q=3.54\\times10^{-12}\\ \\text{C}}$$\n\nIt is positive, because more flux leaves the cube than enters it.\n\n:::tip Your answer must contain\n- \"flux is zero through the other four faces\", with the reason\n- $E$ worked out <u>separately</u> at each of the two faces\n- a <u>negative</u> sign for the flux entering\n- Gauss's law, then the charge with its unit\n:::\n\n**Marks are lost for:** using one value of $E$ for both faces; adding the two fluxes without signs; leaving out the units.",
+    "scheme": [
+      {
+        "step": "Four faces parallel to $x$ carry no flux, since $\\vec E\\perp\\vec S$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Left face: $\\phi_L=-10\\times0.04=-0.4$ N m² C⁻¹.",
+        "marks": 0.5
+      },
+      {
+        "step": "Right face: $\\phi_R=20\\times0.04=0.8$ N m² C⁻¹.",
+        "marks": 0.5
+      },
+      {
+        "step": "Net flux $=0.4$ N m² C⁻¹.",
+        "marks": 0.5
+      },
+      {
+        "step": "Gauss's law: $q=\\varepsilon_0\\phi_\\text{net}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$q=3.54\\times10^{-12}$ C.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Only two of the six faces are crossed by the field. Find E at each of them, and think about which flux is negative.",
+    "topic": "Flux"
+  },
+  {
+    "id": "phy-01-q29",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Two point charges $+9\\,\\mu$C and $+4\\,\\mu$C are fixed 50 cm apart in air. (a) Where on the line joining them must a third charge be placed so that it feels no net force? (b) Does the answer depend on the sign or size of the third charge?",
+    "model_answer": "*How much to write: about 6 lines with a line sketch · 3 minutes*\n\n**Given:** $q_1=+9\\,\\mu$C, $q_2=+4\\,\\mu$C, separation 0.50 m<br>\n**To find:** the position $x$ of the third charge $Q$, measured from $q_1$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 112\" role=\"img\" aria-label=\"Charges plus 9 and plus 4 microcoulomb with the third charge between them\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M39,50L291,50\"/><circle class=\"u\" cx=\"30\" cy=\"50\" r=\"9\"/><path class=\"u\" d=\"M26,50L34,50\"/><path class=\"u\" d=\"M30,46L30,54\"/><circle class=\"u\" cx=\"300\" cy=\"50\" r=\"9\"/><path class=\"u\" d=\"M296,50L304,50\"/><path class=\"u\" d=\"M300,46L300,54\"/><circle cx=\"192\" cy=\"50\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M30,78L192,78\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M192.0,78.0L186.5,75.6L186.5,80.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M192,78L30,78\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M30.0,78.0L35.5,80.4L35.5,75.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M192,78L300,78\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M300.0,78.0L294.5,75.6L294.5,80.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M300,78L192,78\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M192.0,78.0L197.5,80.4L197.5,75.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M192,56L192,84\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"30\" y=\"30\">+9 μC</text><text x=\"300\" y=\"30\">+4 μC</text><text x=\"192\" y=\"30\">third charge</text><text x=\"111\" y=\"96\">x = 30 cm</text><text x=\"246\" y=\"96\">20 cm</text></g></svg>\n<figcaption>The point lies between the charges, nearer the smaller one.</figcaption>\n</figure>\n\n**(a)** Both charges are positive, so their forces on $Q$ are opposite only at a point <u>between them</u>. For no net force:\n\n$$\\frac{k\\,q_1Q}{x^2}=\\frac{k\\,q_2Q}{(0.5-x)^2}$$\n\n$$\\frac{9}{x^2}=\\frac{4}{(0.5-x)^2}\\ \\Rightarrow\\ \\frac{3}{x}=\\frac{2}{0.5-x}$$\n\n$$\\boxed{x=0.30\\ \\text{m}}$$\n\n30 cm from the $+9\\,\\mu$C charge and 20 cm from the $+4\\,\\mu$C charge.\n\n**(b)** No. <mark>$Q$ cancels from both sides</mark>, and changing its sign reverses both forces together, so they still balance.\n\n:::tip Your answer must contain\n- why the point is <u>between</u> the two charges\n- the two forces equated, then the square root\n- the distance named from a <u>particular</u> charge\n- (b) \"$Q$ cancels\"\n:::\n\n**Marks are lost for:** placing the charge outside the pair; forgetting to square the distances; writing \"30 cm\" without saying from which charge.",
+    "scheme": [
+      {
+        "step": "Both charges are positive, so the point lies between them.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac{kq_1Q}{x^2}=\\dfrac{kq_2Q}{(0.5-x)^2}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac3x=\\dfrac{2}{0.5-x}\\Rightarrow x=0.30$ m from the $+9\\,\\mu$C charge.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) No: $Q$ cancels, so its sign and size do not matter.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "The two forces must be opposite as well as equal. Decide first whether the point is between the charges or outside them.",
+    "topic": "Coulomb law"
   }
 ]

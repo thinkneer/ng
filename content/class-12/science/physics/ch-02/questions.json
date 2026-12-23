@@ -392,5 +392,187 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "phy-02-q14",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A parallel-plate capacitor of capacitance $C$ is charged by a battery to a voltage $V$. A dielectric slab of constant $K$ is then put in so that it fills the gap (a) with the battery still connected, (b) after the battery has been disconnected. In each case say, with a reason, what happens to the capacitance, charge, voltage, electric field and stored energy.",
+    "model_answer": "*How much to write: two short lists or one table, with reasons · 6 minutes*\n\nIn both cases the slab fills the gap, so the <u>capacitance becomes $K$ times</u>: $C'=KC$.\n\n**(a) Battery connected:** <mark>$V$ stays fixed</mark>, because the battery holds it.\n\n- Charge: $Q'=C'V=KQ$, so it becomes <u>$K$ times</u> (the battery sends the extra charge).\n- Field: $E'=\\dfrac{V}{d}=E$, <u>unchanged</u>.\n- Energy: $U'=\\tfrac12C'V^2=KU$, <u>$K$ times</u> (the battery supplies it).\n\n**(b) Battery disconnected:** <mark>$Q$ stays fixed</mark>, because the charge has nowhere to go.\n\n- Voltage: $V'=\\dfrac{Q}{C'}=\\dfrac{V}{K}$, it falls to <u>$1/K$</u>.\n- Field: $E'=\\dfrac{V'}{d}=\\dfrac{E}{K}$, it falls to <u>$1/K$</u>.\n- Energy: $U'=\\dfrac{Q^2}{2C'}=\\dfrac{U}{K}$, it falls to <u>$1/K$</u> (the field spends energy pulling the slab in).\n\n**In one table** (battery on, battery off):\n\n| | (a) on | (b) off |\n|---|---|---|\n| $C$ | $\\times K$ | $\\times K$ |\n| $Q$ | $\\times K$ | same |\n| $V$ | same | $\\div K$ |\n| $E$ | same | $\\div K$ |\n| $U$ | $\\times K$ | $\\div K$ |\n\n:::tip Your answer must contain\n- which quantity is <u>fixed</u> in each case, and why\n- $C'=KC$ in both cases\n- a formula beside every change, not only \"increases\" or \"decreases\"\n:::\n\n**Marks are lost for:** using $U=\\tfrac12CV^2$ in (b) without changing $V$; saying \"increases\" without the factor $K$; giving a table with no reasons.",
+    "scheme": [
+      {
+        "step": "$C'=KC$ in both cases.",
+        "marks": 0.5
+      },
+      {
+        "step": "(a) $V$ fixed by the battery, so $Q'=C'V=KQ$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=V/d$ unchanged; $U'=\\tfrac12C'V^2=KU$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) $Q$ fixed, so $V'=Q/C'=V/K$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E'=V'/d=E/K$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U'=Q^2/2C'=U/K$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "In each case ask first: which one quantity cannot change? Then use Q = CV, E = V/d and the energy formula that contains the fixed quantity.",
+    "topic": "Dielectrics"
+  },
+  {
+    "id": "phy-02-q15",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A $4\\,\\mu$F capacitor is charged to 200 V and disconnected from the supply. It is then joined to an uncharged $6\\,\\mu$F capacitor. Find (a) the common voltage, (b) the electrostatic energy lost. (c) Where does this energy go?",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $C_1=4\\,\\mu$F, $V_1=200$ V; $C_2=6\\,\\mu$F, uncharged<br>\n**To find:** common voltage $V$, energy lost $\\Delta U$\n\n**Formula:** $V=\\dfrac{\\text{total charge}}{\\text{total capacitance}}$, $\\quad U=\\tfrac12CV^2$\n\n**Solution:**\n\n**(a)** Charge on $C_1$ before joining:\n\n$$Q=C_1V_1=4\\times10^{-6}\\times200$$\n\n$$Q=8\\times10^{-4}\\ \\text{C}$$\n\n<mark>Charge is conserved</mark>, and the two capacitors end up <u>in parallel</u> at one voltage:\n\n$$V=\\frac{Q}{C_1+C_2}=\\frac{8\\times10^{-4}}{10\\times10^{-6}}$$\n\n$$\\boxed{V=80\\ \\text{V}}$$\n\n**(b)** Before:\n\n$$U_i=\\tfrac12\\times4\\times10^{-6}\\times200^2=0.080\\ \\text{J}$$\n\nAfter:\n\n$$U_f=\\tfrac12\\times10\\times10^{-6}\\times80^2=0.032\\ \\text{J}$$\n\n$$\\boxed{\\Delta U=0.048\\ \\text{J}}$$\n\n**(c)** It is lost as <u>heat in the connecting wires</u> and as <u>electromagnetic radiation</u> while the charge flows from one capacitor to the other.\n\n:::tip Your answer must contain\n- \"charge is conserved\"\n- the common voltage, using $C_1+C_2$\n- energy before and energy after, each with its unit\n- where the energy goes\n:::\n\n**Marks are lost for:** assuming energy is conserved; using 200 V after joining; leaving out $10^{-6}$ for microfarad.",
+    "scheme": [
+      {
+        "step": "$Q=C_1V_1=8\\times10^{-4}$ C, and charge is conserved.",
+        "marks": 0.5
+      },
+      {
+        "step": "$V=\\dfrac{Q}{C_1+C_2}=80$ V.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U_i=\\tfrac12C_1V_1^2=0.080$ J.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U_f=\\tfrac12(C_1+C_2)V^2=0.032$ J.",
+        "marks": 0.5
+      },
+      {
+        "step": "Energy lost $=0.048$ J.",
+        "marks": 0.5
+      },
+      {
+        "step": "Lost as heat in the wires and as electromagnetic radiation.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Charge is conserved when they are joined, energy is not. Find the common voltage before you touch the energy.",
+    "topic": "Energy in a capacitor"
+  },
+  {
+    "id": "phy-02-q16",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Derive an expression for the electric potential at a point on the axis of an electric dipole, at distance $r$ from its centre. What does it become for $r\\gg a$? (b) What is the potential at any point in the equatorial plane? (c) Draw equipotential surfaces for (i) a dipole, (ii) a uniform electric field.",
+    "model_answer": "*How much to write: about 8 lines and two sketches · 6 minutes*\n\n**(a)** Charges $-q$ and $+q$ are $2a$ apart, $p=q\\times2a$. Take P on the axis, on the side of $+q$, at distance $r$ from the centre. Then $+q$ is at distance $r-a$ and $-q$ at $r+a$. Potential is a <u>scalar</u>, so add with signs:\n\n$$V=\\frac{1}{4\\pi\\varepsilon_0}\\left[\\frac{q}{r-a}-\\frac{q}{r+a}\\right]$$\n\n$$V=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q\\times2a}{r^2-a^2}$$\n\n$$\\boxed{V=\\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^2-a^2}}$$\n\nFor $r\\gg a$, $\\ V=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{p}{r^2}$. On the side of $-q$ it has the same size but is negative.\n\n**(b)** Every point of the equatorial plane is <u>equally far from both charges</u>, so the two potentials cancel:\n\n$$\\boxed{V=0}$$\n\n<mark>The whole equatorial plane is an equipotential surface at zero potential.</mark>\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 185\" role=\"img\" aria-label=\"Equipotential surfaces of a dipole and of a uniform field\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M148.9,85.0L148.8,87.1L148.3,89.1L147.7,91.1L146.7,92.9L145.5,94.6L144.2,96.2L142.6,97.5L140.8,98.6L139.0,99.4L137.0,100.0L135.0,100.4L133.0,100.4L131.0,100.2L129.1,99.7L127.2,99.0L125.5,98.1L123.9,96.9L122.5,95.5L121.2,94.0L120.2,92.4L119.4,90.6L118.8,88.8L118.5,86.9L118.4,85.0L118.5,83.1L118.8,81.2L119.4,79.4L120.2,77.6L121.2,76.0L122.5,74.5L123.9,73.1L125.5,71.9L127.2,71.0L129.1,70.3L131.0,69.8L133.0,69.6L135.0,69.6L137.0,70.0L139.0,70.6L140.8,71.4L142.6,72.5L144.2,73.8L145.5,75.4L146.7,77.1L147.7,78.9L148.3,80.9L148.8,82.9Z\"/><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M41.1,85.0L41.2,87.1L41.7,89.1L42.3,91.1L43.3,92.9L44.5,94.6L45.8,96.2L47.4,97.5L49.2,98.6L51.0,99.4L53.0,100.0L55.0,100.4L57.0,100.4L59.0,100.2L60.9,99.7L62.8,99.0L64.5,98.1L66.1,96.9L67.5,95.5L68.8,94.0L69.8,92.4L70.6,90.6L71.2,88.8L71.5,86.9L71.6,85.0L71.5,83.1L71.2,81.2L70.6,79.4L69.8,77.6L68.8,76.0L67.5,74.5L66.1,73.1L64.5,71.9L62.8,71.0L60.9,70.3L59.0,69.8L57.0,69.6L55.0,69.6L53.0,70.0L51.0,70.6L49.2,71.4L47.4,72.5L45.8,73.8L44.5,75.4L43.3,77.1L42.3,78.9L41.7,80.9L41.2,82.9Z\"/><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M159.5,85.0L159.2,88.5L158.5,91.8L157.4,95.1L155.8,98.1L153.8,100.9L151.4,103.4L148.8,105.5L145.8,107.3L142.8,108.5L139.5,109.4L136.3,109.8L133.0,109.7L129.8,109.2L126.8,108.2L123.9,106.9L121.3,105.2L119.0,103.2L117.0,101.0L115.3,98.6L113.9,96.0L112.8,93.4L112.0,90.6L111.6,87.8L111.4,85.0L111.6,82.2L112.0,79.4L112.8,76.6L113.9,74.0L115.3,71.4L117.0,69.0L119.0,66.8L121.3,64.8L123.9,63.1L126.8,61.8L129.8,60.8L133.0,60.3L136.3,60.2L139.5,60.6L142.8,61.5L145.8,62.7L148.8,64.5L151.4,66.6L153.8,69.1L155.8,71.9L157.4,74.9L158.5,78.2L159.2,81.5Z\"/><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M30.5,85.0L30.8,88.5L31.5,91.8L32.6,95.1L34.2,98.1L36.2,100.9L38.6,103.4L41.2,105.5L44.2,107.3L47.2,108.5L50.5,109.4L53.7,109.8L57.0,109.7L60.2,109.2L63.2,108.2L66.1,106.9L68.7,105.2L71.0,103.2L73.0,101.0L74.7,98.6L76.1,96.0L77.2,93.4L78.0,90.6L78.4,87.8L78.6,85.0L78.4,82.2L78.0,79.4L77.2,76.6L76.1,74.0L74.7,71.4L73.0,69.0L71.0,66.8L68.7,64.8L66.1,63.1L63.2,61.8L60.2,60.8L57.0,60.3L53.7,60.2L50.5,60.6L47.2,61.5L44.2,62.7L41.2,64.5L38.6,66.6L36.2,69.1L34.2,71.9L32.6,74.9L31.5,78.2L30.8,81.5Z\"/><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M176.8,85.0L176.4,90.7L175.1,96.3L173.1,101.6L170.4,106.6L167.0,111.1L163.0,115.0L158.5,118.2L153.7,120.8L148.6,122.5L143.3,123.5L138.1,123.7L133.0,123.1L128.2,121.7L123.7,119.7L119.7,117.2L116.1,114.2L113.2,110.9L110.7,107.3L108.7,103.6L107.2,99.9L106.1,96.1L105.4,92.4L104.9,88.7L104.8,85.0L104.9,81.3L105.4,77.6L106.1,73.9L107.2,70.1L108.7,66.4L110.7,62.7L113.2,59.1L116.1,55.8L119.7,52.8L123.7,50.3L128.2,48.3L133.0,46.9L138.1,46.3L143.3,46.5L148.6,47.5L153.7,49.2L158.5,51.8L163.0,55.0L167.0,58.9L170.4,63.4L173.1,68.4L175.1,73.7L176.4,79.3Z\"/><path class=\"u\" stroke-dasharray=\"4 3\" d=\"M13.2,85.0L13.6,90.7L14.9,96.3L16.9,101.6L19.6,106.6L23.0,111.1L27.0,115.0L31.5,118.2L36.3,120.8L41.4,122.5L46.7,123.5L51.9,123.7L57.0,123.1L61.8,121.7L66.3,119.7L70.3,117.2L73.9,114.2L76.8,110.9L79.3,107.3L81.3,103.6L82.8,99.9L83.9,96.1L84.6,92.4L85.1,88.7L85.2,85.0L85.1,81.3L84.6,77.6L83.9,73.9L82.8,70.1L81.3,66.4L79.3,62.7L76.8,59.1L73.9,55.8L70.3,52.8L66.3,50.3L61.8,48.3L57.0,46.9L51.9,46.3L46.7,46.5L41.4,47.5L36.3,49.2L31.5,51.8L27.0,55.0L23.0,58.9L19.6,63.4L16.9,68.4L14.9,73.7L13.6,79.3Z\"/><path d=\"M95,14L95,152\" stroke=\"#E0B400\" stroke-width=\"2\"/><circle cx=\"133\" cy=\"85\" r=\"7\"/><path d=\"M130,85L136,85\"/><path d=\"M133,82L133,88\"/><circle cx=\"57\" cy=\"85\" r=\"7\"/><path d=\"M54,85L60,85\"/><path d=\"M222,40L350,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M350.0,40.0L344.5,37.6L344.5,42.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M222,70L350,70\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M350.0,70.0L344.5,67.6L344.5,72.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M222,100L350,100\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M350.0,100.0L344.5,97.6L344.5,102.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M222,130L350,130\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M350.0,130.0L344.5,127.6L344.5,132.4Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M240,24L240,146\" stroke-dasharray=\"4 3\"/><path class=\"u\" d=\"M268,24L268,146\" stroke-dasharray=\"4 3\"/><path class=\"u\" d=\"M296,24L296,146\" stroke-dasharray=\"4 3\"/><path class=\"u\" d=\"M324,24L324,146\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"99\" y=\"10\" font-size=\"12\">V = 0</text><text x=\"95\" y=\"172\" font-size=\"12\">dipole</text><text x=\"286\" y=\"172\" font-size=\"12\">uniform field</text><text x=\"358\" y=\"34\">E</text></g></svg>\n<figcaption>Dashed: equipotentials. Dipole: closed surfaces round each charge, with the flat plane V = 0 midway (−q left, +q right). Uniform field: equally spaced planes at right angles to E.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- the two distances $r-a$ and $r+a$\n- the exact result, then the $r\\gg a$ form\n- \"equidistant from both charges\" for $V=0$\n- the plane $V=0$ midway in the dipole sketch\n- equally spaced planes <u>perpendicular</u> to $\\vec E$\n:::\n\n**Marks are lost for:** adding potentials as vectors; writing $1/r^3$ (that is the field); drawing field lines where equipotentials are asked.",
+    "scheme": [
+      {
+        "step": "$V=k\\left[\\dfrac{q}{r-a}-\\dfrac{q}{r+a}\\right]$",
+        "marks": 0.5
+      },
+      {
+        "step": "$V=\\dfrac{kp}{r^2-a^2}$",
+        "marks": 0.5
+      },
+      {
+        "step": "For $r\\gg a$: $V=\\dfrac{kp}{r^2}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Equatorial plane: equidistant from both charges, so $V=0$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Dipole sketch: closed surfaces round each charge, plane $V=0$ midway.",
+        "marks": 0.5
+      },
+      {
+        "step": "Uniform field sketch: equally spaced planes perpendicular to $\\vec E$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Potential is a scalar: add the two values with their signs. For the drawing, remember that equipotentials cross the field at right angles.",
+    "topic": "Potential of a dipole"
+  },
+  {
+    "id": "phy-02-q17",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Charges $+1\\,\\mu$C, $+2\\,\\mu$C and $-3\\,\\mu$C, at first very far apart, are brought to the corners of an equilateral triangle of side 10 cm in air. Find the work done. What does its sign tell you? [2]<br>(b) Two charges $q_1$ and $q_2$ are placed at points where an external field has potentials $V_1$ and $V_2$. They are a distance $r_{12}$ apart. Obtain the potential energy of the system. [1]",
+    "model_answer": "*How much to write: about 9 lines with a triangle sketch · 6 minutes*\n\n**(a) Given:** $q_1=+1\\,\\mu$C, $q_2=+2\\,\\mu$C, $q_3=-3\\,\\mu$C, side $r=0.10$ m<br>\n**To find:** work done $W$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 260 170\" role=\"img\" aria-label=\"Three charges at the corners of an equilateral triangle of side 10 cm\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M130,28L70,132L190,132Z\"/><circle cx=\"130\" cy=\"28\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"70\" cy=\"132\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"190\" cy=\"132\" r=\"6\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"130\" y=\"14\">−3 μC</text><text x=\"66\" y=\"156\">+1 μC</text><text x=\"194\" y=\"156\">+2 μC</text><text x=\"130\" y=\"150\">10 cm</text><text x=\"74\" y=\"80\">10 cm</text><text x=\"186\" y=\"80\">10 cm</text></g></svg>\n<figcaption>Three charges, three pairs, one common distance.</figcaption>\n</figure>\n\n**Formula:** <mark>work done = potential energy of the system, one term for every pair</mark>\n\n$$W=\\frac{k}{r}\\,(q_1q_2+q_2q_3+q_1q_3)$$\n\n**Solution:**\n\nThe three products, in units of $10^{-12}$ C²:\n\n$$1\\times2+2\\times(-3)+1\\times(-3)=-7$$\n\n$$W=\\frac{9\\times10^9\\times(-7\\times10^{-12})}{0.10}$$\n\n$$\\boxed{W=-0.63\\ \\text{J}}$$\n\nThe <u>negative sign</u> means that attraction wins overall: energy is released as the charges come together, and 0.63 J must be supplied to pull them apart again.\n\n**(b)** Bring the charges in from infinity, one at a time.\n\n- $q_1$ to its place against the <u>external field</u>: $W_1=q_1V_1$.\n- $q_2$ to its place against the <u>external field and the field of $q_1$</u>: $W_2=q_2V_2+\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1q_2}{r_{12}}$.\n\n$$\\boxed{U=q_1V_1+q_2V_2+\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r_{12}}}$$\n\n:::tip Your answer must contain\n- all <u>three pairs</u>, with the signs of the charges\n- the side in metre and the answer in joule\n- one line on what the negative sign means\n- (b) three terms, each with its reason\n:::\n\n**Marks are lost for:** missing a pair; dropping the minus sign; using $r^2$ (that is force); leaving out the mutual term in (b).",
+    "scheme": [
+      {
+        "step": "$W=\\dfrac kr(q_1q_2+q_2q_3+q_1q_3)$, three pairs.",
+        "marks": 0.5
+      },
+      {
+        "step": "Sum of products $=-7\\times10^{-12}$ C².",
+        "marks": 0.5
+      },
+      {
+        "step": "$W=-0.63$ J.",
+        "marks": 0.5
+      },
+      {
+        "step": "Negative: energy is released; 0.63 J is needed to separate the charges.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) Work against the external field: $q_1V_1$ and $q_2V_2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Add the mutual term: $U=q_1V_1+q_2V_2+\\dfrac{kq_1q_2}{r_{12}}$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Count the pairs: three charges make three pairs. In (b), bring the charges in one at a time and ask what each one works against.",
+    "topic": "Potential energy"
+  },
+  {
+    "id": "phy-02-q18",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Two charged metal spheres of radii $R$ and $2R$, kept far apart, are joined by a long thin conducting wire. Find the ratio of (a) the charges on them, (b) the electric fields at their surfaces.",
+    "model_answer": "*How much to write: about 6 lines with a small sketch · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Two charged metal spheres of radii R and 2R joined by a long thin wire\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle class=\"u\" cx=\"50\" cy=\"75\" r=\"26\" stroke-width=\"2\"/><circle class=\"u\" cx=\"258\" cy=\"75\" r=\"52\" stroke-width=\"2\"/><path d=\"M76,75L206,75\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M50,75L50,51\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50.0,51.0L47.6,56.5L52.4,56.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M258,75L258,25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M258.0,25.0L255.6,30.5L260.4,30.5Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"62\" y=\"68\" font-style=\"italic\">R</text><text x=\"274\" y=\"56\" font-style=\"italic\">2R</text><text x=\"50\" y=\"120\">q₁, V</text><text x=\"258\" y=\"145\">q₂, V</text><text x=\"141\" y=\"66\">wire: same V</text></g></svg>\n<figcaption>The wire makes the two spheres one conductor at one potential.</figcaption>\n</figure>\n\nCharge flows through the wire until both spheres are at the <mark>same potential $V$</mark>.\n\n**(a)** For a sphere $V=\\dfrac{kq}{\\text{radius}}$, so\n\n$$\\frac{kq_1}{R}=\\frac{kq_2}{2R}$$\n\n$$\\boxed{q_1:q_2=1:2}$$\n\n**(b)** At the surface of a sphere\n\n$$E=\\frac{kq}{(\\text{radius})^2}=\\frac{V}{\\text{radius}}$$\n\nWith $V$ the same, <u>$E$ is inversely proportional to the radius</u>:\n\n$$\\frac{E_1}{E_2}=\\frac{V/R}{V/2R}$$\n\n$$\\boxed{E_1:E_2=2:1}$$\n\nThe smaller sphere holds less charge but has the stronger field. That is why charge leaks from sharp points.\n\n:::tip Your answer must contain\n- \"same potential\", with the reason (joined by a conductor)\n- $V=kq/\\text{radius}$ used for each sphere\n- both ratios, in the order small : large\n:::\n\n**Marks are lost for:** taking the charges as equal; giving the field ratio upside down; not saying which sphere is first in the ratio.",
+    "scheme": [
+      {
+        "step": "Joined by a wire, so both are at the same potential.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac{kq_1}{R}=\\dfrac{kq_2}{2R}\\Rightarrow q_1:q_2=1:2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E=V/\\text{radius}$ at the surface.",
+        "marks": 0.5
+      },
+      {
+        "step": "$E_1:E_2=2:1$ (stronger at the smaller sphere).",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Charge flows until one quantity is the same on both spheres. Which one?",
+    "topic": "Conductors"
   }
 ]

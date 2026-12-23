@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "A capacitor is charged and (a) kept on the battery, (b) taken off the battery. A dielectric slab of constant K is put in. What happens to C, Q, V, E and the energy in each case? Give reasons.",
+      "ask": "A capacitor is charged and (a) kept on the battery, (b) taken off the battery. A dielectric slab of constant K is put in to fill the gap. What happens to C, Q, V, E and the energy in each case? Give reasons.",
       "marks": "3",
       "seen": [
         "2017",
@@ -11,7 +11,9 @@
         "2025",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "On the battery: V and E stay the same; C, Q and energy become K times. Off the battery: Q stays the same; C becomes K times; V, E and energy fall to 1/K.",
+      "practice": "phy-02-q14"
     },
     {
       "id": "lk-02",
@@ -23,7 +25,8 @@
         "2023"
       ],
       "stars": 2,
-      "answer": "80 V; 0.048 J, lost as heat in the wires and as radiation"
+      "answer": "80 V; 0.048 J, lost as heat in the wires and as radiation",
+      "practice": "phy-02-q15"
     },
     {
       "id": "lk-03",
@@ -37,11 +40,11 @@
         "2025"
       ],
       "stars": 3,
-      "practice": "phy-w20261117-02-01"
+      "practice": "phy-02-q16"
     },
     {
       "id": "lk-04",
-      "ask": "Find the work needed to place three charges at the corners of an equilateral triangle, and the potential energy of two charges in an external field.",
+      "ask": "Charges +1 µC, +2 µC and −3 µC are brought from far away to the corners of an equilateral triangle of side 10 cm. Find the work done. Then obtain the potential energy of two charges placed in an external field.",
       "marks": "3",
       "seen": [
         "2020",
@@ -49,7 +52,9 @@
         "2025",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "−0.63 J; U = q₁V₁ + q₂V₂ + kq₁q₂/r₁₂",
+      "practice": "phy-02-q17"
     },
     {
       "id": "lk-05",
@@ -62,7 +67,8 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "charges 1 : 2; fields 2 : 1"
+      "answer": "charges 1 : 2; fields 2 : 1",
+      "practice": "phy-02-q18"
     }
   ]
 }

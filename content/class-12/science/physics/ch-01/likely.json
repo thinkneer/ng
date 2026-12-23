@@ -11,11 +11,12 @@
         "2024",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "practice": "phy-01-q26"
     },
     {
       "id": "lk-02",
-      "ask": "Use Gauss's law to find the field of (a) an infinite charged plane sheet, or (b) a long charged wire, or (c) a charged thin shell inside and outside. Draw E against r.",
+      "ask": "Use Gauss's law to find the field of a uniformly charged thin spherical shell, outside and inside. Draw E against r. (The same 3 marks are also asked for a long charged wire or an infinite charged sheet: practise all three.)",
       "marks": "3",
       "seen": [
         "2017",
@@ -23,7 +24,9 @@
         "2023",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "Shell: kq/r² outside, zero inside. Long wire: λ/2πε₀r. Infinite sheet: σ/2ε₀, the same at every distance.",
+      "practice": "phy-01-q27"
     },
     {
       "id": "lk-03",
@@ -36,11 +39,12 @@
         "2025"
       ],
       "stars": 2,
-      "answer": "0.4 N m²/C; 3.5 × 10⁻¹² C"
+      "answer": "0.4 N m²/C; 3.5 × 10⁻¹² C",
+      "practice": "phy-01-q28"
     },
     {
       "id": "lk-04",
-      "ask": "Two charges +4 µC and +1 µC are 30 cm apart. Where must a third charge be placed so that it feels no net force?",
+      "ask": "Two charges +9 µC and +4 µC are fixed 50 cm apart. Where on the line joining them must a third charge be placed so that it feels no net force? Does its sign or size matter?",
       "marks": "2",
       "seen": [
         "2019",
@@ -48,7 +52,8 @@
         "2025"
       ],
       "stars": 2,
-      "answer": "20 cm from the 4 µC charge, between them"
+      "answer": "30 cm from the 9 µC charge, between them; no, the third charge cancels out",
+      "practice": "phy-01-q29"
     }
   ]
 }
