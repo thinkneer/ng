@@ -195,6 +195,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-13 were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Chemistry practicals, salt analysis (cations):** thirteen cations become learnable when the six reagents are sieves from fine to coarse; then teach the two taps (sulphide, hydroxide) once and every "why this order?" viva question has the same answer.
+- Choose the worked salt for its *logic*: strontium chloride gives a clue, five negatives and the Ba → Sr → Ca order, so the student sees what negatives are for. The second salt is a fill whose inferences are hidden.
+- "Same tube or fresh solution?" and "Could these two ions make this salt?" are where records go wrong; each earned its own fill.
+- Check a textbook reason with numbers before printing them: common Ksp values say ZnS *should* fall in group II. Then give the reason in words, without a false calculation.
+- Pins on a row of test tubes go inside the tube, on the clear liquid above the solid; between two tubes they belong to neither.
+- To photograph figures in the reader, load the home page with `?autologin`, change the hash, then scroll the reader's inner box: blocks draw only when near the screen.
 - **24 Dec 2026, Class 12 Chemistry practicals, salt analysis (anions):** twelve ions are a list until they are sorted by *why* they react: weak-acid anions leave with dilute acid, the rest need more. "Three doors" then carries three pages.
 - Teach the look-alikes as pairs (CO₂ or SO₂, bromide or nitrate, AgCl or AgBr, BaCO₃ or BaSO₄): the examiner asks the difference, not the test.
 - "Which acid before which reagent?" is one rule (ask with an acid that cannot answer) and deserves its own section with one fill.
