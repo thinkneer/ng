@@ -183,8 +183,24 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Book-name pages:** search the prelims for the name first; if it is not explained, say "the name suggests…"; one structural picture (units = tributaries) serves as figure, `ng-draw`, card and 3-mark answer; origins of river names are legends, not facts.
 - **Queue:** the same chapter can stand in two lanes; tick by position, not by text.
 
+### Class 12 Biology latest-rules runs, ch-05 to ch-19 (condensed 24 Dec 2026)
+- **Ask for a prediction, not a list:** break one part (no promoter, broken i gene), skip one step of a practical and predict the slide, choose the plate, host or test, name the idea from what is seen. "What do you start first?" beats a list of precautions.
+- **Read the exercises against the notes even in a light pass:** in ch-13 five of ten questions had no answer on our page. A section that holds five interactions is split into five; add new headings to `book.json` too.
+- **Draw the result, not only the steps** (Meselson–Stahl tubes, a gel with one false clue, one area cut into 1, 4 and 25 pieces). Use the same numbers in the drawing and the check.
+- **Numbers suit name-heavy chapters:** helper T-cells falling to 200, 30 doublings, mg per litre × million litres = kg of BOD, a small crop renewed 200 times a year. Read a formula backwards for a second lesson (species–area line). Memory in immunity is one slider at 0.
+- **Where the book is out of date,** a side note gives today's position and then says which wording to write in the exam.
+- **Pins:** beside the thing, 15–25 units away, at least 30 from a text label; list parts in the order of the numbered steps. A new pinned figure or early `ng-draw` can push a board favourite out of the core paper set: add it later in the file.
+- **Slips:** Markdown is not read inside a raw `<aside>` (use `<i>`); never put data in an `ng-fill` heading; find a block for a photo by its title text; oEmbed through WebFetch is rate-limited, so one or two ids a step.
+- **Videos:** Khan Academy India - English covers almost every Biotechnology section; ed.ted.com lesson pages give ids; HHMI BioInteractive for life cycles, Melbourne Water for sewage; skip re-uploads (e.g. "Arthur Cassell").
+
 ## Run notes (newest first)
-_Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+_Run notes up to Biology ch-13 were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Physics practicals, activities and exam day:** activities read well as a chain (join a circuit → repair it → measure with it), not in the list's order; give each its official number in the Aim line.
+- One correct circuit drawn by script gives its faulty twin for free: swap two meters, turn the battery, and "find three faults" is ready.
+- For projects, tell the student which graph answers the question. One project worked to the end teaches more than eight descriptions.
+- Table headings are shown in capitals: r becomes R and cm becomes CM. Write "Internal resistance (Ω)", not "r (Ω)".
+- Do not hide a plan or a timetable in an `ng-fill`: hide only what a student should recall.
+- YouTube ids: springest.net (Khan Academy India pages), Khan Academy sitemaps (id in the player file name), ocw.mit.edu demonstration pages; check each with oEmbed.
 - **24 Dec 2026, Class 12 Physics practicals, Section B:** nine experiments fit five pages when grouped by the idea they share (find a real image · borrow a converging lens · trace with pins · real over apparent · one-way current).
 - Parallax is learnt from what the eye sees, not from a definition: three rows of views (image farther, nearer, same place) with one rule, *Farther Follows*.
 - Compute ray diagrams from true focal lengths and Snell's law in one script; print pin-to-label distances there, then look at a contact sheet of all figures once.
@@ -197,29 +213,3 @@ _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. 
 - "Two pulls a cycle" needed a picture of the current over the pull; no sentence explains f = n/2 as well.
 - Pins on circuit diagrams go on the connecting wire beside the symbol, never on it: they hide the A, V and G.
 - OLabs (channel amritacreate, "… - MeitY OLabs") has a short clip for most Class 11–12 physics practicals.
-- **24 Dec 2026, Class 12 Biology ch-13 + practicals ch-14 to ch-19 (latest rules):** read the exercises against the notes even in a light pass: five of the ten questions had no answer on our page.
-- A practical is learnt by breaking it: "skip one step, predict the slide", "find the fault", "what do you start first?" beat a list of precautions.
-- Read a formula backwards for a second lesson: the species–area line, turned round, gives species lost against forest lost.
-- One area cut into 1, 4 and 25 pieces (64, 36, 0 km² of deep forest) explains fragmentation without a word.
-- Markdown is not read inside a raw `<aside>`: write `<i>…</i>` for species names there, never `*…*`.
-- YouTube oEmbed through WebFetch is rate-limited: fetch one or two ids per step, between other work.
-- **24 Dec 2026, Class 12 Biology ch-11 + ch-12 (latest rules):** a section that holds five interactions reads as a list; split into one section per interaction, each with its own check and nutshell. Add the new headings to `book.json` too.
-- In an `ng-figure` with numbered steps, list the parts in the same order: pin 3 must sit on step 3. Put the extra part (the raw material) last.
-- "What is seen → name the idea" separates release, exclusion, partitioning and interference better than four definitions.
-- A paradox is solved with one number: a small crop renewed 200 times a year out-produces the fish it feeds.
-- Several Khan Academy clips in search results are re-uploads (channel "Arthur Cassell"): use only the official channels.
-- **23 Dec 2026, Class 12 Biology ch-09 + ch-10 (latest rules):** tools are learnt by choosing them: "which plate will it grow on?", "which method for this host?", "which test for this question?" ask more than a list of features does.
-- One set of numbers in the drawing and the check (a 4 kb plasmid cut once, then twice) lets a student read a gel rather than recite how it runs.
-- An extra `ng-draw` placed early pushes a board favourite out of the core paper set (first two drawings): give a new figure pins only when the chapter already has its favourites.
-- Pins hide the thing they name in small drawings: put them beside a band or a cell, 15–25 units away.
-- Khan Academy India - English has a clip for almost every Biotechnology section; search the topic with "Biotechnology | Biology | Khan Academy" on youtube.com.
-- **23 Dec 2026, Class 12 Biology ch-07 + ch-08 (latest rules):** memory in immunity became clear as one living graph with a memory slider: at 0 the second rise only repeats the first.
-- Even name-heavy chapters take numbers a student can check: helper T-cells falling to 200, 30 doublings from one cell to a lump, mg per litre × million litres = kg of BOD.
-- Where the textbook is out of date (HIV drugs), a side note gives today's position and then says which wording to write in the exam.
-- In a flow drawing the pins cover small symbols: keep the numbered text label beside each one, at least 30 units from the pin.
-- Videos: ed.ted.com lesson pages give the YouTube id; Khan Academy India's own Class 12 pages do not. HHMI BioInteractive fits life cycles, Melbourne Water fits sewage.
-- **23 Dec 2026, Class 12 Biology ch-05 + ch-06 (latest rules):** "break one part and predict" (no promoter, broken i gene, damaged operator) tests the lac operon better than naming its parts.
-- An experiment needs its result drawn, not only its steps: Meselson–Stahl became clear as four tubes whose band thickness is the amount of DNA; the hybrid band thins but never vanishes.
-- Evidence figures work when one false clue is built in: a man who shares one band by chance shows why every band must match.
-- Never put the question's data in an `ng-fill` column heading (it wraps to 100 px): write it as a sentence above the block.
-- To photograph a block, find `.ngb` by its title text: blocks carry no id in the page.

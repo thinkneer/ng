@@ -261,6 +261,51 @@
    ]
   },
   {
+   "id": "laser",
+   "word": "laser",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LAY-zer",
+   "short": "a source of narrow, one-colour light whose waves keep in step",
+   "senses": [
+    {
+     "meaning": "A source that gives a narrow beam of light of one wavelength, with all its waves in step. It must never be pointed at the eyes.",
+     "example": "The laser made a clear diffraction pattern on the wall.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Made from the first letters of light amplification by stimulated emission of radiation (about 1959).",
+   "related": [
+    "monochromatic",
+    "diffraction"
+   ]
+  },
+  {
+   "id": "lateral-displacement",
+   "word": "lateral displacement",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LAT-er-ul dis-PLAYS-munt",
+   "short": "the sideways shift of a ray that passes through a glass slab",
+   "senses": [
+    {
+     "meaning": "The perpendicular distance between the incident ray, carried on, and the emergent ray of a parallel-sided slab. The two rays are parallel, so the direction does not change.",
+     "example": "A thicker slab gives a larger lateral displacement.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Lateral is from Latin latus, side.",
+   "synonyms": [
+    "lateral shift"
+   ]
+  },
+  {
    "id": "latus-rectum",
    "word": "latus rectum",
    "kind": "term",
@@ -534,6 +579,57 @@
     "denticity",
     "chelate",
     "coordination-compound"
+   ]
+  },
+  {
+   "id": "light-dependent-resistor",
+   "word": "light dependent resistor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LYT di-PEN-dunt ri-ZIS-ter",
+   "short": "a resistor whose resistance falls when light falls on it",
+   "senses": [
+    {
+     "meaning": "A strip of semiconductor, called an LDR, whose resistance is very high in the dark and low in bright light, because light frees more charge carriers.",
+     "example": "A street lamp can use a light dependent resistor to switch on at dusk.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "LDR",
+    "photoresistor"
+   ],
+   "related": [
+    "resistor",
+    "semiconductor"
+   ]
+  },
+  {
+   "id": "light-emitting-diode",
+   "word": "light emitting diode",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LYT i-MIT-ing DY-ohd",
+   "short": "a diode that glows when current flows forward through it",
+   "senses": [
+    {
+     "meaning": "A p–n junction diode, called an LED, that gives out light in forward bias, when electrons and holes recombine at the junction.",
+     "example": "The longer leg of the light emitting diode goes to the positive side.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "LED"
+   ],
+   "related": [
+    "diode",
+    "forward-bias"
    ]
   },
   {
@@ -919,6 +1015,28 @@
    "origin": "Greek litotes, 'plainness, simplicity', from litos 'plain'.",
    "related": [
     "understatement"
+   ]
+  },
+  {
+   "id": "live-wire",
+   "word": "live wire",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LYV WYR",
+   "short": "the supply wire whose voltage swings, 220 V in India",
+   "senses": [
+    {
+     "meaning": "In a house supply, the wire whose potential alternates and which is dangerous to touch. Switches and fuses are placed in it.",
+     "example": "The switch is in the live wire, so that off means dead.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "neutral-wire",
+    "fuse"
    ]
   },
   {

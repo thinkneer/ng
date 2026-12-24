@@ -348,6 +348,28 @@
    ]
   },
   {
+   "id": "random-error",
+   "word": "random error",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAN-dum ER-er",
+   "short": "an error that is sometimes too high and sometimes too low",
+   "senses": [
+    {
+     "meaning": "An unpredictable error that scatters readings on both sides of the true value. Taking the mean of many readings makes its effect smaller.",
+     "example": "Judging when an image is sharp brings in a random error.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "systematic-error",
+    "percentage-error"
+   ]
+  },
+  {
    "id": "random-variable",
    "word": "random variable",
    "kind": "term",
@@ -1790,6 +1812,29 @@
    "related": [
     "ohms-law",
     "relaxation-time"
+   ]
+  },
+  {
+   "id": "resistor",
+   "word": "resistor",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-ZIS-ter",
+   "short": "a part made to have a fixed, known resistance",
+   "senses": [
+    {
+     "meaning": "A circuit part made to have a known resistance. It limits the current or sets a voltage, and it works the same in both directions.",
+     "example": "A resistor in series kept the LED safe.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From resist, Latin resistere, to stand against.",
+   "related": [
+    "resistance",
+    "rheostat"
    ]
   },
   {

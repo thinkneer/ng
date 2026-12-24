@@ -1,0 +1,110 @@
+[
+  {
+    "id": "act-image",
+    "kind": "figure",
+    "title": "Candle beyond 2F",
+    "svg": "ref: notes#act-image",
+    "back": "Smaller, real, inverted, between F and 2F on the other side.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-pair",
+    "kind": "figure",
+    "title": "Two lenses in contact",
+    "svg": "ref: notes#act-pair",
+    "back": "Powers add: 2 D + 3 D = 5 D, so F = 20 cm.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-slab",
+    "kind": "figure",
+    "title": "Light through a slab",
+    "svg": "ref: notes#act-slab",
+    "back": "Emergent ray parallel to the incident ray, shifted by d.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-slit",
+    "kind": "figure",
+    "title": "Diffraction at a thin slit",
+    "svg": "ref: notes#act-slit",
+    "back": "Wide bright centre, weak side bands. Narrower slit, wider pattern.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-parts",
+    "kind": "figure",
+    "title": "Name the four parts",
+    "svg": "ref: notes#act-parts",
+    "back": "Ring: diode. Clear cap: LED. Bands: resistor. Stripe: capacitor.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-ldr",
+    "kind": "figure",
+    "title": "LDR and a lamp",
+    "svg": "ref: notes#act-ldr",
+    "back": "Lamp farther, light weaker, resistance higher.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-power-card",
+    "kind": "formula",
+    "title": "Lenses in contact",
+    "tex": "P=P_1+P_2",
+    "legend": [
+      "P = 1/f",
+      "f = focal length in metres"
+    ],
+    "back": "Add powers, never focal lengths. Two 50 cm lenses give 25 cm.",
+    "stars": 3
+  },
+  {
+    "id": "act-cases-card",
+    "kind": "process",
+    "title": "Candle comes nearer",
+    "tex": "\\begin{gathered}\\text{beyond 2F: smaller}\\\\\\downarrow\\\\\\text{at 2F: same size}\\\\\\downarrow\\\\\\text{F to 2F: larger}\\\\\\downarrow\\\\\\text{inside F: virtual}\\end{gathered}",
+    "back": "The screen moves away as the candle comes nearer.",
+    "stars": 3
+  },
+  {
+    "id": "act-diode-card",
+    "kind": "compare",
+    "title": "Is the diode working?",
+    "tex": "\\begin{gathered}\\text{one way: working}\\\\\\text{both ways: shorted}\\\\\\text{neither way: open}\\end{gathered}",
+    "back": "Test it both ways round with the multimeter.",
+    "stars": 2
+  },
+  {
+    "id": "act-ldr-card",
+    "kind": "mnemonic",
+    "title": "Light up, Down goes R",
+    "tex": "\\begin{gathered}\\text{light}\\uparrow\\\\R\\downarrow\\end{gathered}",
+    "back": "Light frees more carriers in the LDR.",
+    "stars": 2
+  }
+]

@@ -193,6 +193,14 @@ step: The image has moved away. Find it at $I_2$ by **removing parallax** again.
 step: Repeat for **five** positions. Work out $u=L_2I_1$ and $v=L_2I_2$ and correct them.
 ```
 
+```ng-video
+id: video-concave-lens
+title: Concave Lens Focal Length - MeitY OLabs
+youtube: https://www.youtube.com/watch?v=KFSLFvo8ytg
+channel: amritacreate
+note: Watch which upright moves in each stage. Then write the two distances you would measure from the concave lens.
+```
+
 ```ng-explain
 id: hl-virtual-object
 prompt: The examiner points at I₁ and asks: "There is no image there now. Why do you still measure u to that point?" Answer in three lines.
