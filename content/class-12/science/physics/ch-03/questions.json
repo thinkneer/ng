@@ -340,5 +340,187 @@
     ],
     "hint": "At balance no current flows through the galvanometer, so B and D are at the same potential.",
     "topic": "Wheatstone bridge"
+  },
+  {
+    "id": "phy-03-q14",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Two cells of emfs $\\varepsilon_1$, $\\varepsilon_2$ and internal resistances $r_1$, $r_2$ are joined in parallel, positive to positive. Derive the emf and internal resistance of the single cell that can replace them. [2]<br>(b) Cells of 3 V, 1 Ω and 6 V, 2 Ω are joined this way across a resistor of $\\frac43$ Ω. Find the current in the resistor. [1]",
+    "model_answer": "*How much to write: about 10 lines with the circuit · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Two cells in parallel between B and A, joined to a load resistor R\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50,40L50,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M290,40L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50,40L117,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,40) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,40L187,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,40) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,40L290,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,40L256,40\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,40.0L250.0,37.3L250.0,42.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,92L117,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,92) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,92L187,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,92) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,92L290,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,92L256,92\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,92.0L250.0,89.3L250.0,94.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,148L157,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(170,148) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M183,148L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M262,148L242,148\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M242.0,148.0L248.0,150.7L248.0,145.3Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"50\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"290\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"120\" y=\"22\" text-anchor=\"middle\">ε₁</text><text x=\"200\" y=\"26\" text-anchor=\"middle\">r₁</text><text x=\"246\" y=\"30\" text-anchor=\"middle\">I₁</text><text x=\"120\" y=\"74\" text-anchor=\"middle\">ε₂</text><text x=\"200\" y=\"78\" text-anchor=\"middle\">r₂</text><text x=\"246\" y=\"82\" text-anchor=\"middle\">I₂</text><text x=\"170\" y=\"134\" text-anchor=\"middle\">R</text><text x=\"252\" y=\"138\" text-anchor=\"middle\">I</text><text x=\"40\" y=\"96\" text-anchor=\"end\">B</text><text x=\"300\" y=\"96\" text-anchor=\"middle\">A</text></g></svg>\n<figcaption>Both + plates face A, so both cells drive current towards A.</figcaption>\n</figure>\n\n**(a)** Both cells lie between A and B, so they have the <u>same terminal voltage</u> $V$.\n\nFor each cell $V=\\varepsilon-Ir$, so\n\n$$I_1=\\frac{\\varepsilon_1-V}{r_1}$$\n\n$$I_2=\\frac{\\varepsilon_2-V}{r_2}$$\n\nAt junction A:\n\n$$I=I_1+I_2$$\n\n$$I=\\left(\\frac{\\varepsilon_1}{r_1}+\\frac{\\varepsilon_2}{r_2}\\right)-V\\left(\\frac1{r_1}+\\frac1{r_2}\\right)$$\n\nMaking $V$ the subject:\n\n$$V=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}-I\\,\\frac{r_1r_2}{r_1+r_2}$$\n\n<mark>Compare with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$:</mark>\n\n$$\\boxed{\\varepsilon_\\text{eq}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}}$$\n\n$$\\boxed{r_\\text{eq}=\\frac{r_1r_2}{r_1+r_2}}$$\n\n**(b) Given:** 3 V, 1 Ω; 6 V, 2 Ω; $R=\\frac43$ Ω<br>\n**To find:** current $I$ in $R$\n\n$$\\varepsilon_\\text{eq}=\\frac{3\\times2+6\\times1}{1+2}=4\\ \\text{V}$$\n\n$$r_\\text{eq}=\\frac{1\\times2}{1+2}=\\tfrac23\\ \\Omega$$\n\n$$I=\\frac{\\varepsilon_\\text{eq}}{R+r_\\text{eq}}=\\frac{4}{\\frac43+\\frac23}$$\n\n$$\\boxed{I=2\\ \\text{A}}$$\n\n:::tip Your answer must contain\n- the circuit with both + plates on the <u>same side</u>\n- \"same terminal voltage\" and $I=I_1+I_2$\n- the comparison with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$\n- (b) $r_\\text{eq}$ added to $R$ before finding $I$\n:::\n\n**Marks are lost for:** writing the two results without the derivation; adding the emfs to get 9 V; leaving $r_\\text{eq}$ out of the current.",
+    "scheme": [
+      {
+        "step": "Same $V$ across both cells: $I_1=\\dfrac{\\varepsilon_1-V}{r_1}$, $I_2=\\dfrac{\\varepsilon_2-V}{r_2}$ (circuit drawn).",
+        "marks": 0.5
+      },
+      {
+        "step": "$I=I_1+I_2$, rearranged to give $V$ in terms of $I$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Compared with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$: $\\varepsilon_\\text{eq}=\\dfrac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$r_\\text{eq}=\\dfrac{r_1r_2}{r_1+r_2}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) $\\varepsilon_\\text{eq}=4$ V, $r_\\text{eq}=\\frac23$ Ω.",
+        "marks": 0.5
+      },
+      {
+        "step": "$I=\\dfrac{4}{\\frac43+\\frac23}=2$ A.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Both cells have the same voltage V across them. Write each cell's current in terms of V, add the two, and compare with V = ε − Ir.",
+    "topic": "Combination of cells"
+  },
+  {
+    "id": "phy-03-q15",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Define drift velocity and relaxation time. [1]<br>(b) Use them to show that the resistivity of a conductor is $\\rho=\\dfrac{m}{ne^2\\tau}$. [1½]<br>(c) A wire is replaced by one of the same metal and thickness but twice as long, with the same voltage across it. How does the drift velocity change? [½]",
+    "model_answer": "*How much to write: two definitions and about 8 lines · 6 minutes*\n\n**(a) Drift velocity** $v_d$: the <u>average velocity</u> that the free electrons of a conductor gain, <u>opposite to the electric field</u>, when a voltage is applied.\n\n**Relaxation time** $\\tau$: the <u>average time between two successive collisions</u> of an electron with the ions of the conductor.\n\n**(b)** In a field $E$ an electron has acceleration $a=\\dfrac{eE}{m}$ (magnitude). It lasts for a time $\\tau$ on average, so\n\n$$v_d=\\frac{eE\\tau}{m}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"Electrons drifting through a conductor of cross-section A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><path d=\"M60,35L300,35\"/><path d=\"M60,95L300,95\"/><path d=\"M300,35 A12,30 0 0 1 300,95\"/><ellipse class=\"u\" cx=\"170\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><ellipse class=\"u\" cx=\"250\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"195\" cy=\"50\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"215\" cy=\"75\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"235\" cy=\"58\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"205\" cy=\"85\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"225\" cy=\"45\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"80\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M150,65L120,65\"/><path d=\"M120,65L124.6,63L124.6,67Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L250,112\"/><path d=\"M250,112L246.3,113.6L246.3,110.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L173.7,110.4L173.7,113.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,18L310,18\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M310,18L304.5,20.4L304.5,15.6Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"135\" y=\"58\" font-size=\"11\">e⁻ drift</text><text x=\"210\" y=\"126\" font-style=\"italic\">v<tspan font-size=\"8\" dy=\"3\">d</tspan><tspan dy=\"-3\"> Δt</tspan></text><text x=\"170\" y=\"27\">area A</text><text x=\"315\" y=\"22\" text-anchor=\"start\" font-style=\"italic\">E, I</text></g></svg>\n<figcaption>All the free electrons within a length v<sub>d</sub>Δt cross the section in time Δt.</figcaption>\n</figure>\n\nIn time $\\Delta t$ the electrons in a length $v_d\\Delta t$ cross area $A$, so\n\n$$I=neAv_d$$\n\n$$I=\\frac{ne^2\\tau A}{m}\\,E$$\n\nFor a wire of length $l$, $E=\\dfrac Vl$:\n\n$$V=\\left(\\frac{m}{ne^2\\tau}\\right)\\frac lA\\,I$$\n\nCompare with $V=IR$ and $R=\\rho\\,\\dfrac lA$:\n\n$$\\boxed{\\rho=\\frac{m}{ne^2\\tau}}$$\n\n**(c)**\n\n$$v_d=\\frac{eE\\tau}{m}=\\frac{eV\\tau}{ml}$$\n\n$V$ and $\\tau$ are unchanged, so $v_d\\propto\\dfrac1l$. <mark>Twice the length halves the field, so the drift velocity is halved.</mark>\n\n:::tip Your answer must contain\n- \"average\" in both definitions\n- $v_d=eE\\tau/m$ and $I=neAv_d$\n- $E=V/l$, then the comparison with $R=\\rho l/A$\n- (c) $v_d\\propto1/l$ at fixed $V$, not only \"it halves\"\n:::\n\n**Marks are lost for:** calling $\\tau$ the time for one collision; quoting $\\rho=m/ne^2\\tau$ without the steps; saying drift velocity does not depend on length.",
+    "scheme": [
+      {
+        "step": "Drift velocity: average velocity gained by free electrons opposite to the field.",
+        "marks": 0.5
+      },
+      {
+        "step": "Relaxation time: average time between successive collisions.",
+        "marks": 0.5
+      },
+      {
+        "step": "$v_d=\\dfrac{eE\\tau}{m}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$I=neAv_d=\\dfrac{ne^2\\tau A}{m}\\cdot\\dfrac Vl$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Compared with $V=I\\rho l/A$: $\\rho=\\dfrac{m}{ne^2\\tau}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$v_d=\\dfrac{eV\\tau}{ml}$, so it is halved.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Between collisions an electron accelerates at eE/m for an average time τ. For the last part, ask what doubling the length does to the field E = V/l.",
+    "topic": "Drift velocity"
+  },
+  {
+    "id": "phy-03-q16",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) State Kirchhoff's two rules and name the conservation law behind each. [1]<br>(b) Use them to obtain the balance condition of a Wheatstone bridge. [1½]<br>(c) The cell and the galvanometer of a balanced bridge change places. Is the bridge still balanced? [½]",
+    "model_answer": "*How much to write: two rules, the diagram and about 6 lines · 6 minutes*\n\n**(a) Junction rule:** the sum of the currents entering a junction equals the sum of the currents leaving it. It expresses <u>conservation of charge</u>.\n\n**Loop rule:** the algebraic sum of the changes in potential round any closed loop is zero. It expresses <u>conservation of energy</u>.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Wheatstone bridge with resistances P, Q, R, S and galvanometer G\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100,60) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,60) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(100,130) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,130) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(150,95) rotate(90)\"><path d=\"M-70,0L-10,0\"/><circle cx=\"0\" cy=\"0\" r=\"10\"/><path d=\"M10,0L70,0\"/></g><path d=\"M50,95L18,95\"/><path d=\"M18,95L18,192\"/><path d=\"M18,192L60,192\"/><g transform=\"translate(77.5,192) rotate(0)\"><path d=\"M-17.5,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L17.5,0\"/></g><path d=\"M95,192L282,192\"/><path d=\"M282,192L282,95\"/><path d=\"M282,95L250,95\"/><path d=\"M78.0,75.4L69.4,77.0L73.5,82.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,79.6L223.5,72.1L219.4,78.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M78.0,114.6L73.5,107.1L69.4,113.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,110.4L219.4,112.0L223.5,117.9Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"66\" y=\"70\" text-anchor=\"end\">I₁</text><text x=\"236\" y=\"70\" text-anchor=\"start\">I₁</text><text x=\"66\" y=\"130\" text-anchor=\"end\">I₂</text><text x=\"236\" y=\"130\" text-anchor=\"start\">I₂</text></g><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"99\" font-size=\"11\">G</text><text x=\"42\" y=\"88\" text-anchor=\"end\">A</text><text x=\"150\" y=\"16\">B</text><text x=\"258\" y=\"88\" text-anchor=\"start\">C</text><text x=\"160\" y=\"178\" text-anchor=\"start\">D</text><text x=\"88\" y=\"52\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"212\" y=\"52\" text-anchor=\"start\" font-style=\"italic\">Q</text><text x=\"88\" y=\"144\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"212\" y=\"144\" text-anchor=\"start\" font-style=\"italic\">S</text></g></svg>\n<figcaption>At balance no current flows through G: I₁ passes through P and Q, I₂ through R and S.</figcaption>\n</figure>\n\nThe bridge is balanced when <mark>$I_g=0$</mark>. By the junction rule at B and at D, the current $I_1$ in $P$ goes on through $Q$, and $I_2$ in $R$ goes on through $S$.\n\nLoop ABDA:\n\n$$-I_1P+I_2R=0$$\n\n$$I_1P=I_2R\\quad(1)$$\n\nLoop BCDB:\n\n$$-I_1Q+I_2S=0$$\n\n$$I_1Q=I_2S\\quad(2)$$\n\nDivide (1) by (2):\n\n$$\\boxed{\\frac PQ=\\frac RS}$$\n\n**(c)** After the exchange the condition is $\\dfrac PR=\\dfrac QS$. This is the <u>same equation</u>, $PS=QR$, so the bridge <u>stays balanced</u>.\n\n:::tip Your answer must contain\n- both rules, each with its <u>conservation law</u>\n- a labelled bridge with the currents marked\n- \"$I_g=0$\" before the loop equations\n- (c) yes, with $PS=QR$ as the reason\n:::\n\n**Marks are lost for:** a diagram without currents; using $P/Q=R/S$ without the two loop equations; \"yes\" in (c) with no reason.",
+    "scheme": [
+      {
+        "step": "Junction rule, from conservation of charge.",
+        "marks": 0.5
+      },
+      {
+        "step": "Loop rule, from conservation of energy.",
+        "marks": 0.5
+      },
+      {
+        "step": "Labelled bridge; at balance $I_g=0$, so $I_1$ is in $P$ and $Q$, $I_2$ in $R$ and $S$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Loop equations: $I_1P=I_2R$ and $I_1Q=I_2S$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Dividing: $\\dfrac PQ=\\dfrac RS$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Still balanced: the condition is again $PS=QR$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "At balance the galvanometer current is zero, so only two different currents are left. Write one loop equation for each side of the galvanometer.",
+    "topic": "Kirchhoff rules"
+  },
+  {
+    "id": "phy-03-q17",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "The terminal voltage of a cell is 5.6 V when it supplies 0.4 A and 5.0 V when it supplies 1.0 A. (a) Find its emf and internal resistance. [2]<br>(b) Sketch the graph of terminal voltage against current. What do its intercept on the voltage axis and its slope give? [1]",
+    "model_answer": "*How much to write: about 6 lines and a graph · 5 minutes*\n\n**Given:** $V_1=5.6$ V at $I_1=0.4$ A; $V_2=5.0$ V at $I_2=1.0$ A<br>\n**To find:** emf $\\varepsilon$, internal resistance $r$\n\n**Formula:** $V=\\varepsilon-Ir$\n\n**(a) Solution:**\n\n$$5.6=\\varepsilon-0.4\\,r\\quad(1)$$\n\n$$5.0=\\varepsilon-1.0\\,r\\quad(2)$$\n\n(1) − (2):\n\n$$0.6=0.6\\,r$$\n\n$$\\boxed{r=1.0\\ \\Omega}$$\n\nPut this in (1):\n\n$$\\varepsilon=5.6+0.4\\times1.0$$\n\n$$\\boxed{\\varepsilon=6.0\\ \\text{V}}$$\n\n**(b)** $V=\\varepsilon-rI$ is a <u>straight line with a negative slope</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 196\" role=\"img\" aria-label=\"Terminal voltage against current: a straight line from 6.0 V, falling to zero at 6.0 A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M55,160L310,160\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M310.0,160.0L304.0,157.3L304.0,162.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M55,160L55,10\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M55.0,10.0L52.3,16.0L57.7,16.0Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M55,28L115.8,63.2\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M115.8,63.2L283,160\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"70.2\" cy=\"36.8\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"93\" cy=\"50\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M51,28L59,28\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M283,156L283,164\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"44\" y=\"14\" text-anchor=\"end\">V (V)</text><text x=\"46\" y=\"32\" text-anchor=\"end\">6.0</text><text x=\"283\" y=\"178\" text-anchor=\"middle\">6.0</text><text x=\"290\" y=\"192\" text-anchor=\"middle\">I (A)</text><text x=\"80\" y=\"37.8\" text-anchor=\"start\">(0.4 A, 5.6 V)</text><text x=\"108\" y=\"52\" text-anchor=\"start\">(1.0 A, 5.0 V)</text><text x=\"196\" y=\"92\" text-anchor=\"start\">slope = −r</text><text x=\"46\" y=\"164\" text-anchor=\"end\">0</text></g></svg>\n<figcaption>Solid: measured part. Dashed: the line carried on to V = 0.</figcaption>\n</figure>\n\n- <mark>Intercept on the $V$-axis ($I=0$) = emf = 6.0 V.</mark>\n- Slope $=-r$, so its size is the <u>internal resistance</u>, 1.0 Ω.\n\n:::tip Your answer must contain\n- $V=\\varepsilon-Ir$ written for <u>both</u> readings\n- $r$ in Ω and $\\varepsilon$ in V\n- a falling straight line that starts at $\\varepsilon$, not at the origin\n- what the intercept and the slope mean\n:::\n\n**Marks are lost for:** a line through the origin; using $V=\\varepsilon+Ir$ (that is a cell being charged); axes without names or units.",
+    "scheme": [
+      {
+        "step": "$V=\\varepsilon-Ir$ applied to both readings.",
+        "marks": 0.5
+      },
+      {
+        "step": "Subtracting the two equations.",
+        "marks": 0.5
+      },
+      {
+        "step": "$r=1.0\\ \\Omega$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon=6.0$ V.",
+        "marks": 0.5
+      },
+      {
+        "step": "Straight line falling from $\\varepsilon$ on the $V$-axis, axes labelled.",
+        "marks": 0.5
+      },
+      {
+        "step": "Intercept $=\\varepsilon$; slope $=-r$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Write V = ε − Ir once for each reading and subtract. Then read the same equation as a straight line, y = c + mx.",
+    "topic": "EMF and internal resistance"
+  },
+  {
+    "id": "phy-03-q18",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Two bulbs rated 40 W, 220 V and 60 W, 220 V are joined to a 220 V supply, (a) in series, (b) in parallel. In each case find the total power and say which bulb glows brighter. Take their resistances as constant.",
+    "model_answer": "*How much to write: about 7 lines · 4 minutes*\n\n**Given:** $P_1=40$ W, $P_2=60$ W, each at $V=220$ V<br>\n**To find:** total power and the brighter bulb, in series and in parallel\n\n**Formula:** $R=\\dfrac{V^2}{P}$, so the <u>40 W bulb has the larger resistance</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Two bulbs in series and in parallel across 220 V\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,45L39,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"50\" cy=\"45\" r=\"11\"/><path d=\"M42.2,37.2L57.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M42.2,52.8L57.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M61,45L99,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"110\" cy=\"45\" r=\"11\"/><path d=\"M102.2,37.2L117.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M102.2,52.8L117.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M121,45L140,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,45L140,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,120L88,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M72,120L20,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M20,120L20,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"72\" cy=\"120\" r=\"2.4\"/><circle cx=\"88\" cy=\"120\" r=\"2.4\"/><path d=\"M200,40L249,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"40\" r=\"11\"/><path d=\"M252.2,32.2L267.8,47.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,47.8L267.8,32.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,40L320,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,82L249,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"82\" r=\"11\"/><path d=\"M252.2,74.2L267.8,89.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,89.8L267.8,74.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,82L320,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,40L200,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M320,40L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,120L252,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M268,120L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"200\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"320\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"252\" cy=\"120\" r=\"2.4\"/><circle cx=\"268\" cy=\"120\" r=\"2.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"50\" y=\"26\" text-anchor=\"middle\">40 W</text><text x=\"110\" y=\"26\" text-anchor=\"middle\">60 W</text><text x=\"80\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"80\" y=\"160\" text-anchor=\"middle\">(a) series</text><text x=\"260\" y=\"22\" text-anchor=\"middle\">40 W</text><text x=\"260\" y=\"64\" text-anchor=\"middle\">60 W</text><text x=\"260\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"260\" y=\"160\" text-anchor=\"middle\">(b) parallel</text></g></svg>\n<figcaption>Series: one current. Parallel: one voltage.</figcaption>\n</figure>\n\n**(a) Series:** the resistances add:\n\n$$R_s=\\frac{V^2}{P_1}+\\frac{V^2}{P_2}$$\n\n$$P_s=\\frac{V^2}{R_s}=\\frac{P_1P_2}{P_1+P_2}$$\n\n$$P_s=\\frac{40\\times60}{100}$$\n\n$$\\boxed{P_s=24\\ \\text{W}}$$\n\nThe current is the same, so $P=I^2R$ is larger for the larger $R$: <mark>the 40 W bulb glows brighter</mark>.\n\n**(b) Parallel:** each bulb gets its rated 220 V, so\n\n$$P_p=P_1+P_2$$\n\n$$\\boxed{P_p=100\\ \\text{W}}$$\n\nThe voltage is the same, so $P=\\dfrac{V^2}{R}$ is larger for the smaller $R$: the <u>60 W bulb glows brighter</u>.\n\n:::tip Your answer must contain\n- which bulb has the larger resistance, from $R=V^2/P$\n- 24 W and 100 W with their working\n- \"same current\" in series, \"same voltage\" in parallel\n:::\n\n**Marks are lost for:** adding the ratings in series; saying the 60 W bulb is always brighter; a choice of bulb with no reason.",
+    "scheme": [
+      {
+        "step": "Series: $P_s=\\dfrac{P_1P_2}{P_1+P_2}=24$ W.",
+        "marks": 0.5
+      },
+      {
+        "step": "Same current, $P=I^2R$: the 40 W bulb (larger $R$) is brighter.",
+        "marks": 0.5
+      },
+      {
+        "step": "Parallel: $P_p=P_1+P_2=100$ W.",
+        "marks": 0.5
+      },
+      {
+        "step": "Same voltage, $P=V^2/R$: the 60 W bulb is brighter.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "First compare the two resistances using R = V²/P. Then choose I²R where the current is the same and V²/R where the voltage is the same.",
+    "topic": "Electrical power"
   }
 ]

@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Derive the equivalent emf and internal resistance of two cells in parallel. Then: cells of 3 V, 1 Ω and 6 V, 2 Ω are in parallel across 4/3 Ω. Find the current in the resistor.",
+      "ask": "Derive the equivalent emf and internal resistance of two cells joined in parallel, positive to positive. Then: cells of 3 V, 1 Ω and 6 V, 2 Ω are joined this way across 4/3 Ω. Find the current in the resistor.",
       "marks": "3",
       "seen": [
         "2018",
@@ -12,11 +12,12 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "4 V, 2/3 Ω; 2 A"
+      "answer": "4 V, 2/3 Ω; 2 A",
+      "practice": "phy-03-q14"
     },
     {
       "id": "lk-02",
-      "ask": "Define drift velocity and relaxation time. Derive the resistivity formula ρ = m/ne²τ. How does drift velocity change if the wire is made twice as long at the same voltage?",
+      "ask": "Define drift velocity and relaxation time. Derive the resistivity formula ρ = m/ne²τ. How does the drift velocity change if the wire is twice as long at the same voltage?",
       "marks": "3",
       "seen": [
         "2019",
@@ -27,11 +28,12 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "it halves"
+      "answer": "it halves",
+      "practice": "phy-03-q15"
     },
     {
       "id": "lk-03",
-      "ask": "State Kirchhoff's rules. Use them to get the balance condition of a Wheatstone bridge, or to find the currents in a two-loop circuit.",
+      "ask": "State Kirchhoff's two rules. Use them to get the balance condition of a Wheatstone bridge. Does a balanced bridge stay balanced if the cell and the galvanometer change places? (The other usual form: find the currents in a two-loop circuit.)",
       "marks": "3",
       "seen": [
         "2018",
@@ -39,22 +41,25 @@
         "2024",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "P/Q = R/S; yes, it stays balanced",
+      "practice": "phy-03-q16"
     },
     {
       "id": "lk-04",
-      "ask": "A cell shows 5.6 V when giving 0.4 A and 5.0 V when giving 1.0 A. Find its emf and internal resistance. Sketch V against I.",
+      "ask": "A cell's terminal voltage is 5.6 V when it gives 0.4 A and 5.0 V when it gives 1.0 A. Find its emf and internal resistance. Sketch V against I. What do the intercept and the slope give?",
       "marks": "2 or 3",
       "seen": [
         "2023",
         "2025"
       ],
       "stars": 1,
-      "answer": "6.0 V; 1.0 Ω"
+      "answer": "6.0 V; 1.0 Ω",
+      "practice": "phy-03-q17"
     },
     {
       "id": "lk-05",
-      "ask": "Two bulbs or heaters of known ratings are joined first in series, then in parallel. Compare the total power, and say which one glows brighter.",
+      "ask": "Bulbs of 40 W, 220 V and 60 W, 220 V are joined to 220 V, first in series, then in parallel. Find the total power each time, and say which one glows brighter.",
       "marks": "1 or 2",
       "seen": [
         "2017",
@@ -63,7 +68,9 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "Series: 24 W, the 40 W bulb is brighter. Parallel: 100 W, the 60 W bulb is brighter.",
+      "practice": "phy-03-q18"
     }
   ]
 }
