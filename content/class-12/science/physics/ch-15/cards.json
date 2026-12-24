@@ -1,0 +1,84 @@
+[
+  {
+    "id": "vi-circuit",
+    "kind": "figure",
+    "title": "Circuit for the V–I graph",
+    "svg": "ref: notes#vi-circuit",
+    "back": "Ammeter in series, voltmeter across the test wire, rheostat to change the current.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "vi-graph",
+    "kind": "figure",
+    "title": "V–I graph of two wires",
+    "svg": "ref: notes#vi-graph",
+    "back": "Straight lines through the origin. With V on the y-axis, slope = R.",
+    "stars": 3,
+    "tags": [
+      "graph",
+      "practical"
+    ]
+  },
+  {
+    "id": "vi-resistivity",
+    "kind": "formula",
+    "title": "Resistivity from the slope",
+    "tex": "\\rho=\\dfrac{\\pi d^2R}{4L}",
+    "legend": [
+      "R = slope of the V–I line",
+      "d = corrected diameter",
+      "L = length between contacts"
+    ],
+    "back": "The slope gives R; the screw gauge gives d; the metre scale gives L.",
+    "stars": 3
+  },
+  {
+    "id": "vi-error",
+    "kind": "formula",
+    "title": "Which reading matters most?",
+    "tex": "\\dfrac{2\\Delta d}{d}\\ \\text{in }\\dfrac{\\Delta\\rho}{\\rho}",
+    "legend": [
+      "d = diameter of the wire"
+    ],
+    "back": "The diameter counts twice and it is the smallest length you measure.",
+    "stars": 2
+  },
+  {
+    "id": "vi-order",
+    "kind": "process",
+    "title": "V–I procedure",
+    "tex": "\\begin{gathered}\\text{least current}\\\\\\to\\text{read }V, I\\\\\\to\\text{open key}\\\\\\to\\text{move slider}\\\\\\to\\text{repeat}\\times5\\end{gathered}",
+    "back": "Open the key after each reading so the wire stays cool.",
+    "stars": 2
+  },
+  {
+    "id": "vi-meters",
+    "kind": "compare",
+    "title": "Ammeter vs voltmeter",
+    "tex": "\\begin{gathered}\\text{A: series, low}\\\\\\text{V: parallel, high}\\end{gathered}",
+    "back": "Series and low resistance; parallel and high resistance.",
+    "stars": 3
+  },
+  {
+    "id": "vi-screw",
+    "kind": "formula",
+    "title": "Screw gauge correction",
+    "tex": "\\begin{gathered}d=\\text{reading}\\\\-\\text{zero error}\\end{gathered}",
+    "legend": [
+      "LC = least count, 0.01 mm"
+    ],
+    "back": "Positive zero error is subtracted; negative zero error is added.",
+    "stars": 2
+  },
+  {
+    "id": "vi-diameter-double",
+    "kind": "mnemonic",
+    "title": "D for Diameter, D for Double",
+    "tex": "\\rho\\propto d^2",
+    "back": "ρ goes as d², so the percentage error in d counts twice."
+  }
+]

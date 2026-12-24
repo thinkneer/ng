@@ -8,7 +8,7 @@
   "syllabus_year": "2026-27",
   "theory_marks": 70,
   "internal_marks": 30,
-  "internal_note": "Practicals 30: two experiments 16, record 7, viva 7.",
+  "internal_note": "Practicals 30: two experiments 7 + 7, practical record 5, one activity 3, investigatory project 3, viva 5.",
   "duration_minutes": 180,
   "exam_date": "2027-02-16",
   "colour": "1F5FAD",
@@ -53,6 +53,13 @@
     { "id": "IX", "name": "Electronic Devices", "colour": "5A5A5A", "marks": 7,
       "chapters": [
         { "id": "ch-14", "number": 14, "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits" }
+      ] },
+    { "id": "P", "name": "Practicals", "colour": "7A5C1E", "marks": 0,
+      "chapters": [
+        {"id": "ch-15", "number": 15, "title": "Practical: Resistivity from a V–I Graph"},
+        {"id": "ch-16", "number": 16, "title": "Practical: Metre Bridge"},
+        {"id": "ch-17", "number": 17, "title": "Practical: Galvanometer and its Conversion"},
+        {"id": "ch-18", "number": 18, "title": "Practical: Frequency of the AC Mains"}
       ] }
   ],
   "not_in_syllabus": ["Van de Graaff generator", "Potentiometer", "Colour code of carbon resistors", "Cyclotron", "Toroid", "Earth's magnetism (magnetic elements)", "Hysteresis, permanent magnets and electromagnets", "Eddy currents", "LC oscillations", "Polarisation (Malus's law, Brewster's law)", "Davisson–Germer experiment", "Radioactivity and decay law", "Special-purpose diodes (Zener, LED, photodiode, solar cell)", "Transistors", "Logic gates"],

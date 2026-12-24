@@ -185,6 +185,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Physics practicals, Section A:** the current CBSE curriculum PDFs sit under `CurriculumMain27/SecPart2/<Subject>_SecP2_2026-27.pdf`; find the link from `cbseacademic.nic.in/curriculum_2027.html`. WebFetch reads them, curl does not.
+- NCERT's lab manuals are real sources for practicals: links are on `ncert.nic.in/science-laboratory-manual.php` (`…/classXII/physics/lelm301.pdf` …). The plain `textbook/pdf/` address returns a web page with status 200: check with `file`.
+- One set of sample readings through a whole page (and one wire through three pages) lets a student follow a number from the table to the boxed result. Generate the readings by script with a little scatter, then compute the answers from them.
+- "Two pulls a cycle" needed a picture of the current over the pull; no sentence explains f = n/2 as well.
+- Pins on circuit diagrams go on the connecting wire beside the symbol, never on it: they hide the A, V and G.
+- OLabs (channel amritacreate, "… - MeitY OLabs") has a short clip for most Class 11–12 physics practicals.
 - **24 Dec 2026, Class 12 Biology ch-13 + practicals ch-14 to ch-19 (latest rules):** read the exercises against the notes even in a light pass: five of the ten questions had no answer on our page.
 - A practical is learnt by breaking it: "skip one step, predict the slide", "find the fault", "what do you start first?" beat a list of precautions.
 - Read a formula backwards for a second lesson: the species–area line, turned round, gives species lost against forest lost.

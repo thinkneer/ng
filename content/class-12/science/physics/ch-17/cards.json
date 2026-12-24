@@ -1,0 +1,90 @@
+[
+  {
+    "id": "half-deflection",
+    "kind": "figure",
+    "title": "Half-deflection circuit",
+    "svg": "ref: notes#half-deflection",
+    "back": "K₁ closed: θ. K₂ also closed, S adjusted: θ/2.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "gm-g",
+    "kind": "formula",
+    "title": "Resistance by half deflection",
+    "tex": "G=\\dfrac{RS}{R-S}",
+    "legend": [
+      "R = high series box",
+      "S = shunt for θ/2"
+    ],
+    "back": "If R is very large, G is nearly equal to S.",
+    "stars": 3
+  },
+  {
+    "id": "gm-k",
+    "kind": "formula",
+    "title": "Figure of merit",
+    "tex": "k=\\dfrac{E}{(R+G)\\theta}",
+    "legend": [
+      "E = emf of the cell",
+      "θ = full deflection"
+    ],
+    "back": "Current for one division, taken with K₂ open.",
+    "stars": 3
+  },
+  {
+    "id": "gm-ammeter",
+    "kind": "figure",
+    "title": "New ammeter on test",
+    "svg": "ref: notes#gm-ammeter",
+    "back": "A small shunt in parallel; the standard meter is in series with it.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "gm-voltmeter",
+    "kind": "figure",
+    "title": "New voltmeter on test",
+    "svg": "ref: notes#gm-voltmeter",
+    "back": "A large resistance in series; the standard meter is in parallel with it.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "gm-convert",
+    "kind": "compare",
+    "title": "Ammeter or voltmeter?",
+    "tex": "\\begin{gathered}S=\\dfrac{I_gG}{I_0-I_g}\\\\[4pt]R=\\dfrac{V_0}{I_g}-G\\end{gathered}",
+    "back": "Ammeter: small, parallel. Voltmeter: large, series.",
+    "stars": 3
+  },
+  {
+    "id": "gm-sensitive",
+    "kind": "compare",
+    "title": "Figure of merit vs sensitivity",
+    "tex": "\\begin{gathered}k=\\text{A per div}\\\\1/k=\\text{div per A}\\end{gathered}",
+    "back": "A small figure of merit means a sensitive galvanometer.",
+    "stars": 2
+  },
+  {
+    "id": "gm-high-first",
+    "kind": "mnemonic",
+    "title": "High before key",
+    "tex": "\\text{high }R\\to K_1",
+    "back": "Take out the high resistance before closing K₁, or the coil may burn."
+  },
+  {
+    "id": "gm-half-equal",
+    "kind": "mnemonic",
+    "title": "Half the swing, equal the thing",
+    "tex": "\\theta/2\\Rightarrow S\\approx G",
+    "back": "Half deflection means equal currents, so S is nearly G."
+  }
+]

@@ -7,6 +7,9 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
+// Physics chapters listed on its subject page: counted from the content, so a new chapter does not break the check.
+const PHYSICS_CHAPTERS = require('../content/class-12/science/physics/subject.json').units.flatMap((u) => u.chapters).length;
+
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
   '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/topics',
@@ -116,7 +119,7 @@ async function listAndSteps(page) {
     return { fold: document.querySelector('.done-fold summary').innerText.trim(), hidden: !row('ch-01').checkVisibility(), doing: !!row('ch-02').querySelector('.ch-mark--doing'), fresh: !!row('ch-03').querySelector('.ch-mark--new'),
       sub: document.querySelectorAll('[data-ch] .list__sub').length, rows: document.querySelectorAll('[data-ch]').length, below: y('.tools') > y('[data-ch="ch-14"]') };
   });
-  say(got.fold === '1 chapter done' && got.hidden && got.doing && got.fresh && !got.sub && got.rows === 14 && got.below, JSON.stringify(got));
+  say(got.fold === '1 chapter done' && got.hidden && got.doing && got.fresh && !got.sub && got.rows === PHYSICS_CHAPTERS && got.below, JSON.stringify(got));
   await page.click('.done-fold summary'); say(await page.locator('[data-ch="ch-01"]').isVisible(), 'the done line does not open');
   const task = async () => { await page.goto(BASE + '#/home'); await page.waitForSelector('.home-task'); return page.evaluate(() => { const t = document.querySelector('.home-task'); return `${t.getAttribute('href')} ${document.querySelectorAll('.card.continue').length}`; }); };
   const old = { cls: '12', stream: 'science', sub: 'physics', ch: 'ch-01', title: 'x', number: 1, subject: 'Physics', colour: '1F5FAD', f: 0.4, t: 1 };

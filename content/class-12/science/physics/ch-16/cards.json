@@ -1,0 +1,87 @@
+[
+  {
+    "id": "metre-bridge",
+    "kind": "figure",
+    "title": "Metre bridge circuit",
+    "svg": "ref: notes#metre-bridge",
+    "back": "R left, S right, galvanometer from B to the jockey, cell across A and C.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "mb-formula",
+    "kind": "formula",
+    "title": "Metre bridge formula",
+    "tex": "S=\\dfrac{R(100-l)}{l}",
+    "legend": [
+      "R = left gap (box)",
+      "S = right gap",
+      "l = balancing length"
+    ],
+    "back": "Left gap ÷ right gap = left length ÷ right length.",
+    "stars": 3
+  },
+  {
+    "id": "mb-combinations",
+    "kind": "figure",
+    "title": "Series and parallel in a gap",
+    "svg": "ref: notes#mb-combinations",
+    "back": "Both go into one gap. Series adds; parallel is less than either.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mb-middle",
+    "kind": "formula",
+    "title": "Why near the middle?",
+    "tex": "\\dfrac{\\Delta l}{l}+\\dfrac{\\Delta l}{100-l}",
+    "legend": [
+      "Δl = slip in reading l"
+    ],
+    "back": "A slip of 1 mm costs 0.4 % at 50 cm but 2.1 % at 5 cm.",
+    "stars": 3
+  },
+  {
+    "id": "mb-exchange",
+    "kind": "process",
+    "title": "Why exchange R and S?",
+    "tex": "\\begin{gathered}R, S\\to S_1\\\\S, R\\to S_2\\\\\\to\\text{mean}\\end{gathered}",
+    "back": "The end resistances push the two answers opposite ways; the mean cancels them.",
+    "stars": 2
+  },
+  {
+    "id": "mb-test",
+    "kind": "process",
+    "title": "First test of the circuit",
+    "tex": "\\begin{gathered}\\text{touch A: one side}\\\\\\text{touch C: other side}\\\\\\Rightarrow\\text{circuit is right}\\end{gathered}",
+    "back": "Same side at both ends means a loose gap or an R far from S.",
+    "stars": 2
+  },
+  {
+    "id": "mb-null",
+    "kind": "compare",
+    "title": "Null method vs meters",
+    "tex": "\\begin{gathered}\\text{bridge: }I_g=0\\\\\\text{meters: draw current}\\end{gathered}",
+    "back": "At balance the galvanometer carries no current, so its resistance does not matter.",
+    "stars": 2
+  },
+  {
+    "id": "mb-tap",
+    "kind": "mnemonic",
+    "title": "Tap, don't drag",
+    "tex": "\\text{tap}\\;\\checkmark\\quad\\text{drag}\\;\\times",
+    "back": "Dragging scrapes the wire, and resistance is no longer proportional to length."
+  },
+  {
+    "id": "mb-left-right",
+    "kind": "mnemonic",
+    "title": "Left over right, twice",
+    "tex": "\\dfrac{\\text{left}}{\\text{right}}=\\dfrac{\\text{left}}{\\text{right}}",
+    "back": "Gaps on one side of the equation, lengths on the other, both left over right."
+  }
+]
