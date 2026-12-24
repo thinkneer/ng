@@ -9,7 +9,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
 _Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
 1. **Priority 2** leftovers: done 24 Dec 2026.
-2. **Priority 3: Class 12 practicals and internal marks** (practical window opens 1 Jan 2027).
+2. **Priority 3: Class 12 practicals and internal marks**: done 24 Dec 2026.
 3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar).
 4. **Class 11** section, top to bottom.
 5. **Class 10** section, last.
@@ -138,7 +138,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 - [x] chemistry practicals: content-based experiments and functional-group tests (ch-21 to ch-27, 24 Dec 2026)
 - [x] chemistry practicals: project, record, viva bank and exam day (ch-28, ch-29, 24 Dec 2026)
 - [x] maths internal assessment: the mathematics activities (10 marks), what to do, draw and say (ch-14 to ch-19, 24 Dec 2026)
-- [ ] english-core internal assessment: listening and speaking (10) and the project (10)
+- [x] english-core internal assessment: listening and speaking (10) and the project (10) (skills-listening, skills-speaking, project-plan, project-report, project-viva, 24 Dec 2026). **Priority 3 is done.**
 
 ## How a run picks its item
 - **_Order now_ at the top wins over this section (23 Dec 2026).** First the Priority list above while it has unticked items. Then **lanes go in class order, one at a time:** Class 9 → Class 10 → Class 11 → Class 12. The run takes the first unticked item of the lowest class that still has one. **Next lane** just names that class; a run leaves it unchanged until the class is empty, then sets it to the next class.
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 english-core internal assessment (listening and speaking, project) · 2026-12-24 23:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -340,6 +339,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
+- 24 Dec 2026: the English Core subject page in *Book order* sorts by the number inside each unit, so units mix (Unseen passage, Notice, The Last Lesson, My Mother at Sixty-six…, all "1"). Sorting by unit first would keep each book together.
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.
 _(ideas a run had that need new app code; the Site chat picks them up)_
 - 2026-12-10 · Sheets: allow a third heading kind, `## Diagram sheet:` (draw-from-memory list + "marks examiners look for"), for biology and earth-science chapters whose 5-markers are diagrams (carbon and nitrogen cycles, ch-13), not derivations. build-index now rejects it.
@@ -481,3 +481,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 17:39 UTC · Priority 3 · Class 12 chemistry practicals, content-based experiments and functional-group tests · new ch-21 sols, dialysis and emulsions, ch-22 timing a reaction, ch-23 heat changes and cell voltage, ch-24 paper chromatography, ch-25 crystals and compounds, ch-26 functional groups, ch-27 food tests: 19 own drawings, 16 `ng-draw`, 3 `ng-derive`, 20 `ng-numerical`, 1 living graph (time against volume), 57 cards, 43 new dictionary words, 5 timeline events, 4 OLabs videos for all (none from a reputable channel found for ch-21, 22, 23, 25); X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: project, record, viva bank and exam day
 - 2026-12-24 19:29 UTC · Priority 3 · Class 12 chemistry practicals: project, record, viva bank and exam day · new ch-28 the investigatory project, ch-29 record, viva and exam day: 6 own drawings (4 with pins), 5 `ng-draw`, 1 `ng-derive`, 6 `ng-numerical`, 1 living graph (casein as water is added), 19 cards, 8 new dictionary words (+ a chemistry sense on investigatory project), 2 videos for all (Memorial University on casein, OLabs on amylase), 3 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · Chemistry practicals are done · next: maths internal assessment, the mathematics activities
 - 2026-12-24 21:40 UTC · Priority 3 · Class 12 maths internal assessment, the mathematics activities · new ch-14 relations and functions, ch-15 mirror graphs and logs, ch-16 limits, slopes and turning points, ch-17 best size and area by strips, ch-18 vectors, space and chance, ch-19 choosing ten, the file and the viva (22 activities of NCERT's manual): 24 own drawings (23 with pins), 23 `ng-draw`, 5 `ng-derive`, 18 `ng-numerical`, 3 living graphs, 49 cards, 11 new dictionary words, 3 timeline events, 4 videos for all; X: not searched (activity pages); no recipe (the lab manual is not a textbook) · next: english-core internal assessment, listening and speaking and the project
+- 2026-12-24 23:45 UTC · Class 12 · Priority 3: english-core internal assessment · 5 new chapters in a new unit (skills-listening, skills-speaking, project-plan, project-report, project-viva; no questions.json, like the practicals): three listening scripts with answers, a marked discussion, words to hear (`ng-say`), one sample project followed from question to viva with an 824-word report, 20 viva questions, 11 own figures, 40 cards, 18 new dictionary entries, timeline +3 (1917, 1918, 1936) · videos 4 for all (TED ×3, ETJ English) / 0 admin-only / 0 X cards · **Priority 3 done** · next: Class 12 lane A, physics ch-02 (detailed pass + recipe)

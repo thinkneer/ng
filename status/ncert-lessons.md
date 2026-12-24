@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 English listening, speaking and project:** follow one invented project through every page (question, dots, paragraph, report, viva). Each rule then has a case the student already knows. Label it as made up and assert its counts and word total in the script.
+- A skill needs a number too: people speak at about 130 words a minute and write 25, so *one word in five*. That single line explains why notes must be key words.
+- Listening practice without audio files: put the script in a closed `<details class="side-note">` for someone to read aloud, answers in an `ng-fill`. One answer should be worked out, one implied.
+- Show a discussion as bars on two lines, with a bad one (two speeches) under it; the difference is seen at once.
+- Full-page pictures come out blank unless the window is made as tall as the page first (`setViewportSize` to 13 500, then wait): the app draws only what is near the screen.
 - **24 Dec 2026, Class 12 Maths activities:** NCERT's manual is `…/sciencelaboratorymanuals/classXII/mathematics/lelm501.pdf` to `503` (27 activities; five are on deleted topics). Give each activity a *Why* after the readings: the model verifies, the algebra proves, and that is the commonest viva question.
 - Choose whole-number models by working backwards (24 × 9 sheet → cut 2, volume 200; differences 6, 3, 2 → 7; a 3-4-5 slope for skew wires). Then the ruler and the formula agree and the student sees it.
 - Check the manual's method as well as its numbers: unequal units on the axes break the mirror in y = x. A side view along one line turns a skew-line problem into a flat one.
