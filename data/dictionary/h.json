@@ -3,6 +3,29 @@
  "letter": "h",
  "entries": [
   {
+   "id": "habitat",
+   "word": "habitat",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HAB-ih-tat",
+   "short": "the place where an organism naturally lives",
+   "senses": [
+    {
+     "meaning": "The natural surroundings in which a species lives and finds food, shelter and mates.",
+     "example": "A pond is the habitat of a lotus and of the snails on it.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin habitat, it lives.",
+   "related": [
+    "population",
+    "carrying-capacity"
+   ]
+  },
+  {
    "id": "haemophilia",
    "word": "haemophilia",
    "kind": "term",
@@ -1209,7 +1232,8 @@
      "example": "Animals and fungi are heterotrophs.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -1840,6 +1864,28 @@
    "origin": "Latin hospes, 'host, guest' (hospital, hotel, hostel)."
   },
   {
+   "id": "host-specific",
+   "word": "host-specific",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "HOHST spuh-SIF-ik",
+   "short": "able to live on only one kind of host",
+   "senses": [
+    {
+     "meaning": "Of a parasite: able to infect only one species of host.",
+     "example": "A host-specific louse dies out if its bird does.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "parasite",
+    "co-evolution"
+   ]
+  },
+  {
    "id": "hosts-of",
    "word": "hosts of",
    "kind": "phrase",
@@ -2119,6 +2165,29 @@
    "origin": "Latin humidus, 'moist'."
   },
   {
+   "id": "humification",
+   "word": "humification",
+   "kind": "term",
+   "pos": "noun",
+   "say": "hyoo-mih-fih-KAY-shun",
+   "short": "the forming of humus",
+   "senses": [
+    {
+     "meaning": "The stage of decomposition in which dark, slow-decaying humus builds up in the soil.",
+     "example": "Humification gives forest soil its dark top layer.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin humus, ground + facere, to make.",
+   "related": [
+    "humus",
+    "mineralisation"
+   ]
+  },
+  {
    "id": "humiliation",
    "word": "humiliation",
    "kind": "word",
@@ -2155,6 +2224,29 @@
    ],
    "related": [
     "embarrassed"
+   ]
+  },
+  {
+   "id": "humus",
+   "word": "humus",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HYOO-mus",
+   "short": "dark matter left in soil when remains decay",
+   "senses": [
+    {
+     "meaning": "A dark, amorphous, colloidal substance formed from decayed matter; it breaks down very slowly and stores nutrients.",
+     "example": "Humus helps soil hold water.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin humus, ground.",
+   "related": [
+    "humification",
+    "colloid"
    ]
   },
   {

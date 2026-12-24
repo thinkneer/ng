@@ -565,6 +565,28 @@
    ]
   },
   {
+   "id": "cardiac-glycoside",
+   "word": "cardiac glycoside",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAR-dee-ak GLY-kuh-syd",
+   "short": "a plant poison that acts on the heart",
+   "senses": [
+    {
+     "meaning": "One of a group of plant chemicals that act on the heart muscle; made by Calotropis and foxglove, poisonous except in tiny doses.",
+     "example": "Cattle avoid Calotropis because of its cardiac glycosides.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek kardia, heart + glykys, sweet.",
+   "related": [
+    "predation"
+   ]
+  },
+  {
    "id": "cardinal-sin",
    "word": "cardinal sin",
    "kind": "phrase",
@@ -691,6 +713,28 @@
    "origin": "Old French carier, 'to transport in a cart'.",
    "related": [
     "place-value"
+   ]
+  },
+  {
+   "id": "carrying-capacity",
+   "word": "carrying capacity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAR-ee-ing kuh-PAS-ih-tee",
+   "short": "the largest number a habitat can support",
+   "senses": [
+    {
+     "meaning": "The largest population of a species that a habitat can support with its resources, written K.",
+     "example": "The grassland has a carrying capacity of about 200 deer.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "logistic-growth",
+    "habitat"
    ]
   },
   {
@@ -833,6 +877,29 @@
     }
    ],
    "origin": "Cash, French caisse 'money box'."
+  },
+  {
+   "id": "catabolism",
+   "word": "catabolism",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-TAB-uh-liz-um",
+   "short": "the breaking down of large molecules in living things",
+   "senses": [
+    {
+     "meaning": "The breakdown of complex substances into simpler ones by enzymes; in decomposition, the work of bacteria and fungi on detritus.",
+     "example": "Catabolism of cellulose needs special enzymes.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek katabole, a throwing down.",
+   "related": [
+    "enzyme",
+    "detritus"
+   ]
   },
   {
    "id": "catalogue",
@@ -2219,6 +2286,28 @@
    ]
   },
   {
+   "id": "co-evolution",
+   "word": "co-evolution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-ev-uh-LOO-shun",
+   "short": "two species evolving in answer to each other",
+   "senses": [
+    {
+     "meaning": "The evolution of two species that affect each other, so a change in one leads to a change in the other.",
+     "example": "The fig and its wasp are a case of co-evolution.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "natural-selection",
+    "mutualism"
+   ]
+  },
+  {
    "id": "coat-of-mail",
    "word": "coat of mail",
    "kind": "phrase",
@@ -2657,6 +2746,30 @@
    ]
   },
   {
+   "id": "commensalism",
+   "word": "commensalism",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-MEN-suh-liz-um",
+   "short": "one species gains, the other is unaffected",
+   "senses": [
+    {
+     "meaning": "An interaction in which one species benefits and the other is neither harmed nor helped (+/0).",
+     "example": "An orchid on a mango branch is an example of commensalism.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin com, together + mensa, table: sharing a table.",
+   "related": [
+    "mutualism",
+    "amensalism",
+    "epiphyte"
+   ]
+  },
+  {
    "id": "common-metre",
    "word": "common metre",
    "kind": "literary",
@@ -2856,6 +2969,50 @@
    ],
    "related": [
     "transformation"
+   ]
+  },
+  {
+   "id": "competitive-exclusion",
+   "word": "competitive exclusion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kum-PET-ih-tiv iks-KLOO-zhun",
+   "short": "close competitors cannot share one limited resource for ever",
+   "senses": [
+    {
+     "meaning": "Gause’s principle that two closely related species competing for the same limiting resource cannot coexist indefinitely; the weaker is eliminated.",
+     "example": "Two kinds of Paramecium in one tube show competitive exclusion.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "competition",
+    "resource-partitioning"
+   ]
+  },
+  {
+   "id": "competitive-release",
+   "word": "competitive release",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kum-PET-ih-tiv rih-LEES",
+   "short": "a species spreading once its stronger rival is gone",
+   "senses": [
+    {
+     "meaning": "The spread of a species into a wider area when a competitively superior species is removed.",
+     "example": "The small barnacle spread down the rocks in a competitive release.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "competition",
+    "competitive-exclusion"
    ]
   },
   {
@@ -5009,7 +5166,8 @@
      "example": "Yeast counts as a fungus because its wall is made of chitin.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -5817,7 +5975,8 @@
      "example": "Milk and blood are colloids.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],
@@ -6099,6 +6258,14 @@
      "subject": "social-science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In ecology, an interaction in which the fitness of one species (its r) is lower in the presence of another that uses the same resource (−/−).",
+     "example": "Flamingoes and fishes are in competition for zooplankton.",
+     "subject": "biology",
+     "classes": [
+      "12"
      ]
     }
    ],
@@ -6879,6 +7046,14 @@
      "subject": "social-science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In ecology, an organism that feeds on other organisms; a primary consumer eats producers.",
+     "example": "A goat is a primary consumer.",
+     "subject": "biology",
+     "classes": [
+      "12"
      ]
     }
    ],
