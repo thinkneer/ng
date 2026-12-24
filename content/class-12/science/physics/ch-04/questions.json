@@ -174,15 +174,15 @@
     "marks": 3,
     "stars": 3,
     "label": "PYQ-style",
-    "stem": "Using the Biot–Savart law, derive an expression for the magnetic field at a point on the axis of a circular loop of radius $R$ carrying current $I$, at distance $x$ from its centre. Write the field at the centre.",
-    "model_answer": "*How much to write: about 9 lines with a labelled sketch · 7 minutes*\n\nLoop of radius $R$, current $I$; point P on the axis at distance $x$ from the centre. Every element $d\\vec l$ is perpendicular to the line joining it to P, of length $r=\\sqrt{R^2+x^2}$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Field on the axis of a circular current loop\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse class=\"u\" cx=\"80\" cy=\"110\" rx=\"16\" ry=\"62\" fill=\"none\"/><path class=\"uf\" d=\"M78,48L83.5,45.6L83.5,50.4Z\" stroke=\"none\"/><path d=\"M80,110L380,110\" stroke-dasharray=\"4 3\"/><circle cx=\"80\" cy=\"110\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M80,48L230,110\" stroke-dasharray=\"4 3\"/><path d=\"M80,110L80,48\" stroke-width=\"1\"/><circle cx=\"230\" cy=\"110\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M80,140L230,140\"/><path d=\"M230,140L226.3,141.6L226.3,138.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M80,140L83.7,138.4L83.7,141.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M230,110L256.7,45.3\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.7,45.3L256.9,51.3L252.4,49.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path class=\"u\" d=\"M230,110L256.7,110\" stroke-width=\"2.4\"/><path class=\"uf\" d=\"M256.7,110L251.3,112.4L251.3,107.6Z\" stroke=\"none\"/><path d=\"M256.7,45.3L256.7,110\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M230,110L230,45.3\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"72\" y=\"42\" text-anchor=\"end\" font-style=\"italic\">I</text><text x=\"74\" y=\"126\" text-anchor=\"end\">O</text><text x=\"150\" y=\"66\" font-style=\"italic\">r</text><text x=\"86\" y=\"80\" text-anchor=\"start\" font-style=\"italic\">R</text><text x=\"230\" y=\"128\">P</text><text x=\"155\" y=\"154\" font-style=\"italic\">x</text><text x=\"262.7\" y=\"45.3\" text-anchor=\"start\">dB</text><text x=\"222\" y=\"49.3\" text-anchor=\"end\" font-size=\"13\">cancels</text><text class=\"uf\" x=\"262.7\" y=\"102\" text-anchor=\"start\" font-size=\"13\">adds</text></g></svg>\n<figcaption>Field on the axis: perpendicular parts cancel in pairs, axial parts add.</figcaption>\n</figure>\n\n**Biot–Savart:**\n\n$$dB=\\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{R^2+x^2}$$\n\nElements on opposite sides give <u>perpendicular components that cancel</u>; the <u>axial components add</u>:\n\n$$dB_x=dB\\sin\\phi,\\quad\\sin\\phi=\\frac{R}{\\sqrt{R^2+x^2}}$$\n\n$$B=\\frac{\\mu_0IR}{4\\pi(R^2+x^2)^{3/2}}\\oint dl$$\n\nWith $\\oint dl=2\\pi R$:\n\n$$\\boxed{B=\\frac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$$\n\nalong the axis. **At the centre** ($x=0$): <mark>B = μ₀I/(2R)</mark>.\n\n:::tip Your answer must contain\n- a sketch with $d\\vec l$, $r$, $x$, $R$ and the angle\n- the cancellation argument for the perpendicular parts\n- the boxed result and the field at the centre\n:::\n\n**Marks are lost for:** integrating dB without resolving it; leaving out the centre result.",
+    "stem": "State the Biot–Savart law in vector form. Use it to derive an expression for the magnetic field at a point on the axis of a circular loop of radius $R$ carrying current $I$, at distance $x$ from its centre. Write the field at the centre.",
+    "model_answer": "*How much to write: about 11 lines with a labelled sketch · 7 minutes*\n\n**Biot–Savart law:** the field at a point due to a small current element $I\\,d\\vec l$, with the point at distance $r$ in the direction of the unit vector $\\hat r$, is\n\n$$\\boxed{d\\vec B=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec l\\times\\hat r}{r^2}}$$\n\n**Derivation.** Loop of radius $R$, current $I$; point P on the axis at distance $x$ from the centre. Every element $d\\vec l$ is perpendicular to the line joining it to P, of length $r=\\sqrt{R^2+x^2}$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 400 176\" role=\"img\" aria-label=\"Field on the axis of a circular current loop\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse class=\"u\" cx=\"80\" cy=\"110\" rx=\"16\" ry=\"62\" fill=\"none\"/><path class=\"uf\" d=\"M78,48L83.5,45.6L83.5,50.4Z\" stroke=\"none\"/><path d=\"M80,110L380,110\" stroke-dasharray=\"4 3\"/><circle cx=\"80\" cy=\"110\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M80,48L230,110\" stroke-dasharray=\"4 3\"/><path d=\"M80,110L80,48\" stroke-width=\"1\"/><circle cx=\"230\" cy=\"110\" r=\"2.2\" fill=\"currentColor\"/><path d=\"M80,140L230,140\"/><path d=\"M230,140L226.3,141.6L226.3,138.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M80,140L83.7,138.4L83.7,141.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M230,110L256.7,45.3\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.7,45.3L256.9,51.3L252.4,49.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path class=\"u\" d=\"M230,110L256.7,110\" stroke-width=\"2.4\"/><path class=\"uf\" d=\"M256.7,110L251.3,112.4L251.3,107.6Z\" stroke=\"none\"/><path d=\"M256.7,45.3L256.7,110\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M230,110L230,45.3\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"72\" y=\"42\" text-anchor=\"end\" font-style=\"italic\">I</text><text x=\"59\" y=\"114\" text-anchor=\"end\">O</text><text x=\"150\" y=\"66\" font-style=\"italic\">r</text><text x=\"60\" y=\"78\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"230\" y=\"128\">P</text><text x=\"155\" y=\"154\" font-style=\"italic\">x</text><text x=\"262.7\" y=\"45.3\" text-anchor=\"start\">dB</text><text x=\"222\" y=\"49.3\" text-anchor=\"end\" font-size=\"13\">cancels</text><text class=\"uf\" x=\"262.7\" y=\"102\" text-anchor=\"start\" font-size=\"13\">adds</text></g></svg>\n<figcaption>Field on the axis: perpendicular parts cancel in pairs, axial parts add.</figcaption>\n</figure>\n\nHere $d\\vec l\\perp\\hat r$, so $\\sin90^\\circ=1$ and\n\n$$dB=\\frac{\\mu_0}{4\\pi}\\frac{I\\,dl}{R^2+x^2}$$\n\nElements on opposite sides give <u>perpendicular components that cancel</u>; the <u>axial components add</u>:\n\n$$dB_x=dB\\sin\\phi,\\quad\\sin\\phi=\\frac{R}{\\sqrt{R^2+x^2}}$$\n\n$$B=\\frac{\\mu_0IR}{4\\pi(R^2+x^2)^{3/2}}\\oint dl$$\n\nWith $\\oint dl=2\\pi R$:\n\n$$\\boxed{B=\\frac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}}$$\n\nalong the axis. **At the centre** ($x=0$): <mark>B = μ₀I/(2R)</mark>.\n\n:::tip Your answer must contain\n- the law with the <u>cross product</u> $d\\vec l\\times\\hat r$\n- a sketch with $d\\vec l$, $r$, $x$, $R$ and the angle\n- the cancellation argument for the perpendicular parts\n- the boxed result and the field at the centre\n:::\n\n**Marks are lost for:** the law without its vector sign or $\\hat r$; integrating dB without resolving it; leaving out the centre result.",
     "scheme": [
       {
         "step": "Diagram: loop, element $d\\vec l$, point P on the axis, $r=\\sqrt{R^2+x^2}$; $d\\vec l\\perp\\hat r$.",
         "marks": 0.5
       },
       {
-        "step": "Biot–Savart: $dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl}{R^2+x^2}$",
+        "step": "Biot–Savart: $d\\vec B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,d\\vec l\\times\\hat r}{r^2}$; here $dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl}{R^2+x^2}$",
         "marks": 0.5
       },
       {
@@ -290,5 +290,161 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "phy-04-q10",
+    "chapter": "ch-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) A rectangular loop of sides $a$ and $b$ carries a current $I$ in a uniform magnetic field $\\vec B$. Derive an expression for the torque on it when its normal makes an angle $\\theta$ with the field. [3]<br>(b) Why is the magnetic field in a moving coil galvanometer made radial? How is this done? [1]<br>(c) Define current sensitivity of a galvanometer and write an expression for it. [1]",
+    "model_answer": "*How much to write: about 14 lines with a labelled sketch · 9 minutes*\n\n**(a)** Let the sides $b$ be perpendicular to $\\vec B$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Rectangular current loop in a uniform field, seen from the front and from above\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M50,45L130,45L130,135L50,135Z\" stroke-width=\"2\"/><path class=\"uf\" d=\"M50.0,72.0L46.4,80.0L53.6,80.0Z\" stroke=\"none\"/><path class=\"uf\" d=\"M130.0,108.0L133.6,100.0L126.4,100.0Z\" stroke=\"none\"/><path class=\"uf\" d=\"M98.0,45.0L90.0,41.4L90.0,48.6Z\" stroke=\"none\"/><path class=\"uf\" d=\"M82.0,135.0L90.0,138.6L90.0,131.4Z\" stroke=\"none\"/><circle fill=\"none\" cx=\"50\" cy=\"90\" r=\"6\"/><path d=\"M46,86L54,94\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M46,94L54,86\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"90\" r=\"6\"/><circle cx=\"130\" cy=\"90\" r=\"2\" fill=\"currentColor\"/><path d=\"M90,30L90,150\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M10,170L40,170\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M40.0,170.0L34.0,167.3L34.0,172.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M168,96L350,96\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M350.0,96.0L344.0,93.3L344.0,98.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path class=\"u\" d=\"M222.166,62.575L301.834,129.425\" stroke-width=\"2.4\"/><path d=\"M262,96L301.853,48.5052\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M301.9,48.5L295.9,51.4L300.1,54.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M286,96A24,24 0 0 0 277.4,77.6\" stroke-width=\"1\"/><circle cx=\"222.2\" cy=\"62.6\" r=\"6\"/><circle cx=\"222.2\" cy=\"62.6\" r=\"2\" fill=\"currentColor\"/><circle cx=\"301.8\" cy=\"129.4\" r=\"6\"/><path d=\"M297.8,125.4L305.8,133.4\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M297.8,133.4L305.8,125.4\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M222.166,54.575L222.166,18.575\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M222.2,18.6L219.5,24.6L224.9,24.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M301.834,137.425L301.834,173.425\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M301.8,173.4L304.5,167.4L299.1,167.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M222.166,70.575L222.166,178\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><path d=\"M262,176L222.166,176\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M222.2,176.0L228.2,178.7L228.2,173.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M262,176L300.834,176\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M300.8,176.0L294.8,173.3L294.8,178.7Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"34\" y=\"94\" text-anchor=\"middle\">F</text><text x=\"146\" y=\"94\" text-anchor=\"middle\">F</text><text x=\"112\" y=\"38\" text-anchor=\"middle\">a</text><text x=\"140\" y=\"64\" text-anchor=\"start\">b</text><text x=\"60\" y=\"125\" text-anchor=\"start\">I</text><text x=\"46\" y=\"174\" text-anchor=\"start\">B</text><text x=\"90\" y=\"204\" text-anchor=\"middle\">front view</text><text x=\"354\" y=\"88\" text-anchor=\"end\">B</text><text x=\"307.853\" y=\"50.5052\" text-anchor=\"start\">normal</text><text x=\"292\" y=\"87\" text-anchor=\"start\">θ</text><text x=\"214.166\" y=\"30.575\" text-anchor=\"end\">F</text><text x=\"309.834\" y=\"173.425\" text-anchor=\"start\">F</text><text x=\"258\" y=\"170\" text-anchor=\"middle\">a sin θ</text><text x=\"262\" y=\"204\" text-anchor=\"middle\">top view</text></g></svg>\n<figcaption>Front view: the two sides b feel equal and opposite forces. Top view: the forces are a sin θ apart, so they turn the loop.</figcaption>\n</figure>\n\n- **Sides $a$** (top and bottom): the forces on them are <u>equal, opposite and along the same line</u> (the axis), so they cancel and give no torque.\n- **Sides $b$**: each is perpendicular to $\\vec B$, so each feels\n\n$$F=IbB$$\n\nThese two forces are equal and opposite but act along <u>different lines</u>. They form a couple. From the top view:\n\n$$\\text{arm}=a\\sin\\theta$$\n\nTorque = force × arm:\n\n$$\\tau=IbB\\times a\\sin\\theta$$\n\nWith the area $A=ab$:\n\n$$\\boxed{\\tau=IAB\\sin\\theta}$$\n\nFor $N$ turns, $\\tau=NIAB\\sin\\theta$. With the magnetic moment $\\vec m=NI\\vec A$:\n\n$$\\vec\\tau=\\vec m\\times\\vec B$$\n\n<mark>The net force on the loop is zero, but the torque is not.</mark>\n\n**(b)** In a radial field the <u>plane of the coil is along $\\vec B$ in every position</u>, so $\\sin\\theta=1$ and the torque is always $NIAB$. The deflection is then proportional to the current and the <u>scale is linear</u>. It is done with <u>concave pole pieces</u> and a cylindrical <u>soft-iron core</u>.\n\n**(c) Current sensitivity:** the <u>deflection per unit current</u>. At balance the spring's torque $k\\phi$ equals $NIAB$:\n\n$$NIAB=k\\phi$$\n\n$$\\boxed{\\frac{\\phi}{I}=\\frac{NAB}{k}}$$\n\n:::tip Your answer must contain\n- a sketch with $\\vec B$, the normal, $\\theta$ and the two forces\n- why the forces on sides $a$ give no torque\n- the arm $a\\sin\\theta$ and the boxed torque\n- \"plane of the coil along $\\vec B$ in every position\"\n- the definition of current sensitivity in words, then the formula with $k$ named\n:::\n\n**Marks are lost for:** measuring $\\theta$ from the plane of the coil instead of the normal; no diagram; \"to make the field strong\" as the only reason for a radial field.",
+    "scheme": [
+      {
+        "step": "Labelled sketch: loop, $\\vec B$, normal, $\\theta$, forces.",
+        "marks": 0.5
+      },
+      {
+        "step": "Forces on sides $a$ are equal, opposite and collinear: no torque.",
+        "marks": 0.5
+      },
+      {
+        "step": "Force on each side $b$: $F=IbB$, equal and opposite, forming a couple.",
+        "marks": 0.5
+      },
+      {
+        "step": "Arm of the couple $=a\\sin\\theta$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\tau=IbB\\,a\\sin\\theta=IAB\\sin\\theta$ ($NIAB\\sin\\theta$ for $N$ turns).",
+        "marks": 1
+      },
+      {
+        "step": "Radial field: coil's plane along $\\vec B$ in every position, so torque $=NIAB$ and the scale is linear.",
+        "marks": 0.5
+      },
+      {
+        "step": "Made with concave pole pieces and a soft-iron core.",
+        "marks": 0.5
+      },
+      {
+        "step": "Current sensitivity: deflection per unit current.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac\\phi I=\\dfrac{NAB}{k}$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Find the force on each of the four sides. Two of them cancel along one line; the other two form a couple. The arm of that couple, seen from above, is a sin θ.",
+    "topic": "Torque on a loop"
+  },
+  {
+    "id": "phy-04-q11",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A galvanometer has a resistance of 50 Ω and gives full-scale deflection for 2 mA. How will you convert it into (a) an ammeter of range 0–1 A, (b) a voltmeter of range 0–10 V? Draw the arrangement in each case.",
+    "model_answer": "*How much to write: about 8 lines and two small circuits · 5 minutes*\n\n**Given:** $G=50\\ \\Omega$, $I_g=2\\ \\text{mA}=2\\times10^{-3}$ A<br>\n**To find:** (a) shunt $S$ for $I=1$ A; (b) series resistance $R$ for $V=10$ V\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 216\" role=\"img\" aria-label=\"Galvanometer with a shunt in parallel as an ammeter, and with a series resistance as a voltmeter\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,60L52,60\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M52.0,60.0L46.0,57.3L46.0,62.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M52,60L80,60\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M80,30L80,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M250,30L250,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M80,30L153,30\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle class=\"u\" cx=\"165\" cy=\"30\" r=\"12\"/><path d=\"M177,30L250,30\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M100,30L122,30\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M122.0,30.0L116.0,27.3L116.0,32.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M80,92L152,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(165,92) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M178,92L250,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M100,92L122,92\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M122.0,92.0L116.0,89.3L116.0,94.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M250,60L315,60\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"80\" cy=\"60\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"60\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M20,170L52,170\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M52.0,170.0L46.0,167.3L46.0,172.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M52,170L98,170\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle class=\"u\" cx=\"110\" cy=\"170\" r=\"12\"/><path d=\"M122,170L207,170\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(220,170) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M233,170L315,170\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"165\" y=\"34.5\" text-anchor=\"middle\">G</text><text x=\"36\" y=\"50\" text-anchor=\"middle\">1 A</text><text x=\"110\" y=\"20\" text-anchor=\"middle\">2 mA</text><text x=\"110\" y=\"82\" text-anchor=\"middle\">0.998 A</text><text x=\"165\" y=\"112\" text-anchor=\"middle\">S</text><text x=\"300\" y=\"82\" text-anchor=\"middle\">(a) ammeter</text><text x=\"110\" y=\"174.5\" text-anchor=\"middle\">G</text><text x=\"36\" y=\"160\" text-anchor=\"middle\">2 mA</text><text x=\"220\" y=\"156\" text-anchor=\"middle\">R</text><text x=\"110\" y=\"150\" text-anchor=\"middle\">50 Ω</text><text x=\"168\" y=\"206\" text-anchor=\"middle\">10 V across the whole meter</text><text x=\"285\" y=\"150\" text-anchor=\"middle\">(b) voltmeter</text></g></svg>\n<figcaption>(a) Ammeter: the small shunt S carries almost all the current. (b) Voltmeter: the large R keeps the current down to the full-scale value.</figcaption>\n</figure>\n\n**(a) Ammeter:** join a small resistance $S$ (a shunt) <u>in parallel</u> with the galvanometer. Both have the same voltage across them:\n\n$$(I-I_g)\\,S=I_gG$$\n\n$$S=\\frac{I_gG}{I-I_g}=\\frac{2\\times10^{-3}\\times50}{1-0.002}$$\n\n$$\\boxed{S\\approx0.10\\ \\Omega}$$\n\n**(b) Voltmeter:** join a large resistance $R$ <u>in series</u> with the galvanometer. At full scale the current is $I_g$:\n\n$$V=I_g(G+R)$$\n\n$$R=\\frac{V}{I_g}-G=\\frac{10}{2\\times10^{-3}}-50$$\n\n$$\\boxed{R=4950\\ \\Omega}$$\n\n<mark>In both cases the coil itself carries only 2 mA at full scale.</mark>\n\n:::tip Your answer must contain\n- \"shunt <u>in parallel</u>\" and \"high resistance <u>in series</u>\"\n- each formula with its reason, then the numbers in ampere\n- both values with the unit Ω\n- the two circuits\n:::\n\n**Marks are lost for:** leaving 2 mA as 2; forgetting to subtract $G$ (answer 5000 Ω); giving the value but not how it is connected.",
+    "scheme": [
+      {
+        "step": "(a) Low resistance (shunt) in parallel, with the circuit.",
+        "marks": 0.5
+      },
+      {
+        "step": "$S=\\dfrac{I_gG}{I-I_g}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$S\\approx0.10\\ \\Omega$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) High resistance in series, with the circuit.",
+        "marks": 0.5
+      },
+      {
+        "step": "$R=\\dfrac{V}{I_g}-G$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$R=4950\\ \\Omega$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "The coil must never carry more than 2 mA. In (a) the rest of the current needs a second path; in (b) the total resistance must limit the current to 2 mA at 10 V.",
+    "topic": "Galvanometer"
+  },
+  {
+    "id": "phy-04-q12",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) A proton and an alpha particle with the same kinetic energy enter a uniform magnetic field at right angles to it. Find the ratio of the radii of their paths. [1½]<br>(b) When is the path of a charged particle in a uniform magnetic field a helix? [½]",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** same $K$, same $B$; $m_\\alpha=4m_p$, $q_\\alpha=2q_p$<br>\n**To find:** $r_p:r_\\alpha$\n\n**(a)** The magnetic force supplies the centripetal force:\n\n$$qvB=\\frac{mv^2}{r}$$\n\n$$r=\\frac{mv}{qB}$$\n\nSince $K=\\frac12mv^2$, the momentum is $mv=\\sqrt{2mK}$:\n\n$$r=\\frac{\\sqrt{2mK}}{qB}$$\n\n<mark>With $K$ and $B$ the same, $r\\propto\\dfrac{\\sqrt m}{q}$.</mark>\n\n$$\\frac{r_p}{r_\\alpha}=\\sqrt{\\frac{m_p}{4m_p}}\\times\\frac{2q_p}{q_p}$$\n\n$$\\frac{r_p}{r_\\alpha}=\\frac12\\times2$$\n\n$$\\boxed{r_p:r_\\alpha=1:1}$$\n\n**(b)** When the velocity is <u>neither parallel nor perpendicular</u> to $\\vec B$. The part across $\\vec B$ turns the charge in a circle; the <u>part along $\\vec B$</u> feels no force and carries it forward.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Charge moving in a helix along the magnetic field\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,72L322,72\" stroke=\"#E0B400\" stroke-width=\"1.8\"/><path d=\"M322.0,72.0L316.0,69.3L316.0,74.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path class=\"u\" stroke-width=\"1.8\" d=\"M70.0,72.0L70.9,68.9L71.8,65.8L72.9,62.7L74.1,59.8L75.5,57.0L76.9,54.4L78.4,51.9L80.0,49.7L81.7,47.7L83.5,46.0L85.3,44.6L87.2,43.5L89.1,42.7L91.0,42.2L92.9,42.0L94.9,42.2L96.8,42.7L98.7,43.5L100.6,44.6L102.4,46.0L104.2,47.7L105.9,49.7L107.5,51.9L109.0,54.4L110.4,57.0L111.7,59.8L113.0,62.7L114.0,65.8L115.0,68.9L115.9,72.0L116.6,75.1L117.2,78.2L117.7,81.3L118.1,84.2L118.4,87.0L118.6,89.6L118.6,92.1L118.6,94.3L118.5,96.3L118.3,98.0L118.1,99.4L117.8,100.5L117.5,101.3L117.2,101.8L116.8,102.0L116.5,101.8L116.1,101.3L115.8,100.5L115.5,99.4L115.3,98.0L115.1,96.3L115.0,94.3L115.0,92.1L115.1,89.6L115.2,87.0L115.5,84.2L115.9,81.3L116.4,78.2L117.0,75.1L117.8,72.0L118.6,68.9L119.6,65.8L120.7,62.7L121.9,59.8L123.2,57.0L124.6,54.4L126.1,51.9L127.8,49.7L129.4,47.7L131.2,46.0L133.0,44.6L134.9,43.5L136.8,42.7L138.7,42.2L140.7,42.0L142.6,42.2L144.6,42.7L146.5,43.5L148.3,44.6L150.2,46.0L151.9,47.7L153.6,49.7L155.2,51.9L156.8,54.4L158.2,57.0L159.5,59.8L160.7,62.7L161.8,65.8L162.8,68.9L163.6,72.0L164.4,75.1L165.0,78.2L165.5,81.3L165.9,84.2L166.1,87.0L166.3,89.6L166.4,92.1L166.4,94.3L166.3,96.3L166.1,98.0L165.9,99.4L165.6,100.5L165.3,101.3L164.9,101.8L164.6,102.0L164.2,101.8L163.9,101.3L163.6,100.5L163.3,99.4L163.0,98.0L162.9,96.3L162.8,94.3L162.8,92.1L162.8,89.6L163.0,87.0L163.3,84.2L163.7,81.3L164.2,78.2L164.8,75.1L165.5,72.0L166.4,68.9L167.3,65.8L168.4,62.7L169.6,59.8L171.0,57.0L172.4,54.4L173.9,51.9L175.5,49.7L177.2,47.7L179.0,46.0L180.8,44.6L182.7,43.5L184.6,42.7L186.5,42.2L188.4,42.0L190.4,42.2L192.3,42.7L194.2,43.5L196.1,44.6L197.9,46.0L199.7,47.7L201.4,49.7L203.0,51.9L204.5,54.4L205.9,57.0L207.2,59.8L208.5,62.7L209.5,65.8L210.5,68.9L211.4,72.0L212.1,75.1L212.7,78.2L213.2,81.3L213.6,84.2L213.9,87.0L214.1,89.6L214.1,92.1L214.1,94.3L214.0,96.3L213.8,98.0L213.6,99.4L213.3,100.5L213.0,101.3L212.7,101.8L212.3,102.0L212.0,101.8L211.6,101.3L211.3,100.5L211.0,99.4L210.8,98.0L210.6,96.3L210.5,94.3L210.5,92.1L210.6,89.6L210.8,87.0L211.0,84.2L211.4,81.3L211.9,78.2L212.5,75.1L213.3,72.0L214.1,68.9L215.1,65.8L216.2,62.7L217.4,59.8L218.7,57.0L220.1,54.4L221.7,51.9L223.3,49.7L225.0,47.7L226.7,46.0L228.5,44.6L230.4,43.5L232.3,42.7L234.2,42.2L236.2,42.0L238.1,42.2L240.1,42.7L242.0,43.5L243.9,44.6L245.7,46.0L247.4,47.7L249.1,49.7L250.7,51.9L252.3,54.4L253.7,57.0L255.0,59.8L256.2,62.7L257.3,65.8L258.3,68.9L259.1,72.0L259.9,75.1L260.5,78.2L261.0,81.3L261.4,84.2L261.6,87.0L261.8,89.6L261.9,92.1L261.9,94.3L261.8,96.3L261.6,98.0L261.4,99.4L261.1,100.5L260.8,101.3L260.4,101.8L260.1,102.0L259.7,101.8L259.4,101.3L259.1,100.5L258.8,99.4L258.6,98.0L258.4,96.3L258.3,94.3L258.3,92.1L258.3,89.6L258.5,87.0L258.8,84.2L259.2,81.3L259.7,78.2L260.3,75.1L261.0,72.0\"/><circle cx=\"70\" cy=\"72\" r=\"4\" fill=\"currentColor\"/><path d=\"M70,72L70,26\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M70.0,26.0L67.3,32.0L72.7,32.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,72L112,72\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M112.0,72.0L106.0,69.3L106.0,74.7Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"328\" y=\"64\" text-anchor=\"end\">B</text><text x=\"62\" y=\"34\" text-anchor=\"end\">v sin θ</text><text x=\"66\" y=\"94\" text-anchor=\"end\">v cos θ</text><text x=\"170\" y=\"134\" text-anchor=\"middle\">helix</text></g></svg>\n<figcaption>The part of v along B carries the charge forward while the part across B turns it round: a helix.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- $r=mv/qB$, then $r=\\sqrt{2mK}/qB$\n- mass ratio 4 and charge ratio 2 for the alpha particle\n- (b) a velocity component <u>along</u> the field\n:::\n\n**Marks are lost for:** taking equal speeds (that gives 1 : 2); using charge ratio 4; writing only \"at an angle\" in (b) with no mention of the component along $\\vec B$.",
+    "scheme": [
+      {
+        "step": "$r=\\dfrac{mv}{qB}=\\dfrac{\\sqrt{2mK}}{qB}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$r\\propto\\sqrt m/q$ with $m_\\alpha=4m_p$, $q_\\alpha=2q_p$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$r_p:r_\\alpha=1:1$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Helix: when the velocity has a component along $\\vec B$ as well as one across it.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "The kinetic energies are equal, not the speeds. Write the momentum as √(2mK) before you put it into r = mv/qB.",
+    "topic": "Charge in a magnetic field"
+  },
+  {
+    "id": "phy-04-q13",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Derive the force per unit length between two long, straight, parallel wires carrying currents $I_1$ and $I_2$, a distance $d$ apart. When do they attract? [1½]<br>(b) A square loop of side 10 cm carries 5 A. It lies in the same plane as a long straight wire carrying 20 A, with its nearest side parallel to the wire and 10 cm from it. The current in this side is in the same direction as in the wire. Find the net force on the loop. [1½]",
+    "model_answer": "*How much to write: about 11 lines with a sketch · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Two parallel wires attracting, and a square loop beside a long straight wire\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M30,150L30,20\" stroke-width=\"2.4\"/><path class=\"uf\" d=\"M30.0,20.0L27.3,26.0L32.7,26.0Z\" stroke=\"none\"/><path class=\"u\" d=\"M105,150L105,20\" stroke-width=\"2.4\"/><path class=\"uf\" d=\"M105.0,20.0L102.3,26.0L107.7,26.0Z\" stroke=\"none\"/><path d=\"M105,85L72,85\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M72.0,85.0L78.0,87.7L78.0,82.3Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M30,85L60,85\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M60.0,85.0L54.0,82.3L54.0,87.7Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"120\" cy=\"45\" r=\"6\"/><path d=\"M116,41L124,49\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M116,49L124,41\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M30,160L30,168\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M105,160L105,168\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M60,164L31,164\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M31.0,164.0L37.0,166.7L37.0,161.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M74,164L104,164\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M104.0,164.0L98.0,161.3L98.0,166.7Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M190,150L190,20\" stroke-width=\"2.4\"/><path class=\"uf\" d=\"M190.0,20.0L187.3,26.0L192.7,26.0Z\" stroke=\"none\"/><path class=\"u\" d=\"M255,50L320,50L320,115L255,115Z\" stroke-width=\"2\"/><path class=\"uf\" d=\"M255.0,64.0L251.4,72.0L258.6,72.0Z\" stroke=\"none\"/><path class=\"uf\" d=\"M320.0,100.0L323.6,92.0L316.4,92.0Z\" stroke=\"none\"/><path d=\"M255,84L216,84\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><path d=\"M216.0,84.0L222.0,86.7L222.0,81.3Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M320,80L338,80\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M338.0,80.0L332.0,77.3L332.0,82.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M287,50L287,34\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M287.0,34.0L284.3,40.0L289.7,40.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M287,115L287,131\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M287.0,131.0L289.7,125.0L284.3,125.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M216,140L191,140\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M191.0,140.0L197.0,142.7L197.0,137.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M229,140L254,140\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M254.0,140.0L248.0,137.3L248.0,142.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M255,117L255,146\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M320,117L320,146\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M280,140L256,140\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M256.0,140.0L262.0,142.7L262.0,137.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M295,140L319,140\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M319.0,140.0L313.0,137.3L313.0,142.7Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"22\" y=\"30\" text-anchor=\"end\">I₁</text><text x=\"98\" y=\"30\" text-anchor=\"end\">I₂</text><text x=\"67\" y=\"168\" text-anchor=\"middle\">d</text><text x=\"67\" y=\"76\" text-anchor=\"middle\">F</text><text x=\"130\" y=\"50\" text-anchor=\"start\">B₁</text><text x=\"182\" y=\"30\" text-anchor=\"end\">20 A</text><text x=\"328\" y=\"48\" text-anchor=\"start\">5 A</text><text x=\"236\" y=\"76\" text-anchor=\"middle\">F₁</text><text x=\"334\" y=\"70\" text-anchor=\"start\">F₂</text><text x=\"222\" y=\"164\" text-anchor=\"middle\">10 cm</text><text x=\"288\" y=\"164\" text-anchor=\"middle\">10 cm</text><text x=\"67\" y=\"188\" text-anchor=\"middle\">(a)</text><text x=\"262\" y=\"188\" text-anchor=\"middle\">(b)</text></g></svg>\n<figcaption>Left: like currents attract. Right: the near side is pulled in harder than the far side is pushed out.</figcaption>\n</figure>\n\n**(a)** Field of wire 1 at wire 2:\n\n$$B_1=\\frac{\\mu_0I_1}{2\\pi d}$$\n\nIt is perpendicular to wire 2, so the force on a length $l$ of wire 2 is $F=B_1I_2l$:\n\n$$\\boxed{\\frac Fl=\\frac{\\mu_0I_1I_2}{2\\pi d}}$$\n\nWire 1 feels an equal and opposite force. <mark>The wires attract when the currents are in the same direction</mark> and repel when they are opposite.\n\n**(b) Given:** $I_1=20$ A, $I_2=5$ A, side $l=0.10$ m; near side at 0.10 m, far side at 0.20 m<br>\n**To find:** net force on the loop\n\nThe forces on the two sides <u>perpendicular to the wire</u> are equal and opposite, so they cancel.\n\n**Near side** (currents in the same direction, attracted):\n\n$$F_1=\\frac{2\\times10^{-7}\\times20\\times5\\times0.10}{0.10}$$\n\n$$F_1=2.0\\times10^{-5}\\ \\text{N}$$\n\n**Far side** (currents opposite, repelled):\n\n$$F_2=\\frac{2\\times10^{-7}\\times20\\times5\\times0.10}{0.20}$$\n\n$$F_2=1.0\\times10^{-5}\\ \\text{N}$$\n\n**Net force:**\n\n$$\\boxed{F_1-F_2=1.0\\times10^{-5}\\ \\text{N}}$$\n\n<u>towards the wire</u>, because the near side is in the stronger field.\n\n:::tip Your answer must contain\n- $B_1$ first, then $F=B_1I_2l$\n- \"same direction: attract\"\n- why the other two sides cancel\n- the far side at 20 cm, not 10 cm\n- the <u>direction</u> of the net force\n:::\n\n**Marks are lost for:** taking the far side at 10 cm; adding $F_1$ and $F_2$; leaving out the direction.",
+    "scheme": [
+      {
+        "step": "$B_1=\\dfrac{\\mu_0I_1}{2\\pi d}$ at wire 2.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac Fl=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Currents in the same direction attract.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) Near side: $2.0\\times10^{-5}$ N towards the wire; the two cross sides cancel.",
+        "marks": 0.5
+      },
+      {
+        "step": "Far side: $1.0\\times10^{-5}$ N away from the wire.",
+        "marks": 0.5
+      },
+      {
+        "step": "Net: $1.0\\times10^{-5}$ N towards the wire.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Find the field of one wire at the other, then use F = BIl. For the loop, the two sides across the wire's direction cancel; the near and far sides sit in different fields.",
+    "topic": "Force between parallel currents"
   }
 ]
