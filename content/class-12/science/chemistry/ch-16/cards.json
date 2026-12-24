@@ -1,0 +1,91 @@
+[
+  {
+    "id": "barium-filter",
+    "kind": "figure",
+    "title": "The acid filter",
+    "svg": "ref: notes#barium-filter",
+    "back": "Dilute HCl clears carbonate, sulphite and phosphate. Barium sulphate stays.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "baso4",
+    "kind": "formula",
+    "title": "Sulphate test",
+    "tex": "\\begin{gathered}\\ce{Ba^2+ + SO4^2-}\\\\[4pt]\\downarrow\\\\[4pt]\\ce{BaSO4}\\ \\text{(white)}\\end{gathered}",
+    "back": "Dilute HCl first, then BaCl₂. The solid stays in any strong acid.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "phosphomolybdate",
+    "kind": "formula",
+    "title": "Phosphate test",
+    "tex": "\\ce{(NH4)3PO4.12MoO3}",
+    "back": "Canary yellow, with ammonium molybdate and conc. HNO₃, warmed.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ba-s-mo-pho",
+    "kind": "mnemonic",
+    "title": "Which reagent?",
+    "tex": "\\begin{gathered}\\text{Ba–S}\\\\[4pt]\\text{Mo–Pho}\\end{gathered}",
+    "back": "Barium for sulphate (white, stays); molybdate for phosphate (yellow).",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "acid-choice",
+    "kind": "compare",
+    "title": "Acid before reagent",
+    "tex": "\\begin{gathered}\\ce{AgNO3}: \\ce{HNO3}\\\\[4pt]\\ce{BaCl2}: \\ce{HCl}\\\\[4pt]\\ce{CaCl2}: \\text{acetic}\\end{gathered}",
+    "back": "Ask with an acid that cannot answer the question itself.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ksp-condition",
+    "kind": "formula",
+    "title": "When does a solid form?",
+    "tex": "\\text{ionic product}>K_{sp}",
+    "back": "With 0.05 M Ba²⁺, about 2 × 10⁻⁹ M sulphate is enough.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "route-order",
+    "kind": "process",
+    "title": "The route",
+    "tex": "\\begin{gathered}\\text{dilute acid}\\\\[4pt]\\downarrow\\\\[4pt]\\text{conc. acid}\\\\[4pt]\\downarrow\\\\[4pt]\\text{Mo, then Ba}\\end{gathered}",
+    "back": "Fresh salt each time. Write the negative results too.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "silent-salt",
+    "kind": "compare",
+    "title": "No gas at all?",
+    "tex": "\\begin{gathered}\\ce{SO4^2-}\\\\[4pt]\\text{or}\\\\[4pt]\\ce{PO4^3-}\\end{gathered}",
+    "back": "Sulphate and phosphate give no gas with either acid.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]

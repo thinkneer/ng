@@ -195,6 +195,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-13 were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Chemistry practicals, salt analysis (anions):** twelve ions are a list until they are sorted by *why* they react: weak-acid anions leave with dilute acid, the rest need more. "Three doors" then carries three pages.
+- Teach the look-alikes as pairs (CO₂ or SO₂, bromide or nitrate, AgCl or AgBr, BaCO₃ or BaSO₄): the examiner asks the difference, not the test.
+- "Which acid before which reagent?" is one rule (ask with an acid that cannot answer) and deserves its own section with one fill.
+- White precipitates cannot be drawn white: shade them grey and say so in the caption. Before/after swatches in two columns show a reagent better than a sentence.
+- `[[…]]` inside an `ng-steps` caption prints raw and neither check catches it: search the blocks for it. Runs of spaces in SVG text collapse; use non-breaking spaces.
+- Allery Chemistry has clear clips of halide tests; edu.rsc.org and OLabs are blocked from here, and most brown ring hits are coaching or home channels.
 - **24 Dec 2026, Class 12 Chemistry practicals, volumetric analysis:** let two experiments measure the *same* imaginary bottle: the second page then checks the first (0.0204 M both times), and the student sees why two standards are worth having.
 - Count electrons as dots between boxes: "2M₁V₁ = 5M₂V₂" stops being a formula to memorise. The same picture with 1 and 5 does the second titration.
 - One formula answers every "what if" of a titration: the titre is in the denominator. Teach that line, then one fill of slips; do not list errors one by one.
