@@ -20,11 +20,12 @@ Route `#/ai` (Career → AI), for every member. App: `app/road.js` (state, teste
    - `## Build`: Windows first, small parts, each with **It works when**. Code lines at most 33 characters so a 360 px phone shows them whole. Run every program before commit. Fold-outs for *When it goes wrong* and *On a Mac instead?*. Recheck install steps on the official sites.
    - `## Gate`: at least 3 lines `- [ ] …`, each something the reader did without the page; the last one is explained by hand on paper. All ticked = passed.
 3. Every 5 or 6 milestones a bigger stop: something real is built.
-4. `scene` = the drawn stretch (`art/<scene>.svg`, 360×300, joins the next at the same road width and slope). The village covers the first stretch; a new scene comes with a new stretch.
+4. `scene` = the drawn stretch (`art/<scene>.svg`, 360×300, joins the next at the same road width and slope). **The look (Niyaz, 24 Dec 2026: "matrix inspired", "Neo's imaginary journey to the world of AI"):** a night world of falling code in both light and dark mode, our own drawing: no film picture, name, logo or lettering, and no film character named in the app. `room` is the first stretch only (the desk the journey starts from); a new milestone gets a new stretch from `scripts/art/ai-road.py`, everyday things written in glyphs, nothing that hints at what comes after. The traveller (`art/traveller.svg`) stands at the latest milestone and moves on with the reader. The rain is lit by CSS (`.rain`), settles after 40 seconds and stays still for readers who ask for reduced motion. Gold only on the stone's cap.
 5. `node scripts/build-index.mjs`, `node tests/road.mjs`, phone pictures of the five steps in light and dark, `CACHE_VERSION` only when app files change.
 
 ## Done
 - **22 Dec 2026 · Milestone 1 · Set up your workshop**: Python, VS Code, git; first line, first test (`count`), first commit. Drawn from Lecture 1 of `ng-llm`, with today's Python install manager (python.org made it the main Windows download; Lecture 1 still describes the older installer). The tokenizer of Lecture 1 is not in it.
+- **24 Dec 2026 · The road redrawn**: falling code, the room, the traveller, the far city and its door of light replace the village scenery; the AI pages turn green.
 
 ## Next
 **Order approved by the admin, 24 Dec 2026** (one milestone a week, nine before late February). Still built one at a time, only when the admin has passed the last one and asks (`mile-<n>`). This list stays here: never show, name or count it in the app.
