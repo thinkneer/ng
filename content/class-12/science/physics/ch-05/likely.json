@@ -12,26 +12,31 @@
         "SQP"
       ],
       "stars": 2,
-      "answer": "diamagnetic; ferromagnetic"
+      "answer": "0.96: diamagnetic; 500: ferromagnetic",
+      "practice": "phy-05-q10"
     },
     {
       "id": "lk-02",
-      "ask": "State Gauss's law for magnetism. What does it tell us that Gauss's law for charges does not?",
+      "ask": "State Gauss's law for magnetism. What does it tell us about magnetic poles that Gauss's law of electrostatics does not say about charges?",
       "marks": "2",
       "seen": [
         "2019",
         "SQP"
       ],
-      "stars": 1
+      "stars": 1,
+      "answer": "Net magnetic flux through any closed surface is zero: there are no single magnetic poles",
+      "practice": "phy-05-q11"
     },
     {
       "id": "lk-03",
-      "ask": "Assertion–reason or one-liner on the current loop as a magnetic dipole, or the field on the axis of a short bar magnet.",
+      "ask": "Start from the field on the axis of a circular current loop and show that, far away, the loop behaves as a magnetic dipole. Why does a short bar magnet give the same form of field? (The other usual form: a one-mark assertion–reason on the same idea.)",
       "marks": "1 or 2",
       "seen": [
         "2025"
       ],
-      "stars": 1
+      "stars": 1,
+      "answer": "B = (μ₀/4π)(2m/x³) with m = IA; a bar magnet is made of lined-up atomic current loops",
+      "practice": "phy-05-q12"
     }
   ]
 }

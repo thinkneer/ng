@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Define self-inductance. Derive it for a long solenoid, and show that the energy stored is ½LI². Or: define mutual inductance and derive it for two coaxial solenoids.",
+      "ask": "Define self-inductance. Derive it for a long solenoid, and show that the energy stored is ½LI². (The other usual form: define mutual inductance and derive it for two coaxial solenoids.)",
       "marks": "3",
       "seen": [
         "2017",
@@ -12,11 +12,13 @@
         "2025",
         "2026"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "L = μ₀N²A/l; the other form gives M = μ₀n₁n₂πr₁²l",
+      "practice": "phy-06-q10"
     },
     {
       "id": "lk-02",
-      "ask": "State Faraday's and Lenz's laws. Explain why a magnet dropped through a metal ring falls with acceleration less than g, or why a ring jumps when the switch is closed.",
+      "ask": "State Faraday's and Lenz's laws. Explain why a magnet dropped through a metal ring falls with acceleration less than g, both as it comes near and as it moves away. (The 4-mark form: a case study on a ring that jumps when a switch is closed.)",
       "marks": "2 or 4",
       "seen": [
         "2018",
@@ -25,18 +27,22 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "The induced current opposes the change in flux, so the force on the magnet is upward both times",
+      "practice": "phy-06-q11"
     },
     {
       "id": "lk-03",
-      "ask": "Draw a labelled ac generator, explain how it works and derive e = NBAω sin ωt.",
+      "ask": "Draw a labelled AC generator, explain how it works and derive e = NBAω sin ωt. In which position of the coil is the emf greatest?",
       "marks": "5",
       "seen": [
         "2017",
         "2023",
         "2025"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "Greatest, NBAω, when the plane of the coil is parallel to the field. The notes on the generator are in Chapter 7.",
+      "practice": "phy-06-q13"
     },
     {
       "id": "lk-04",
@@ -48,7 +54,8 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "½Bωl² = 3.1 V"
+      "answer": "½Bωl² = 3.1 V",
+      "practice": "phy-06-q14"
     }
   ]
 }
