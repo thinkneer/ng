@@ -195,6 +195,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-13 were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Chemistry practicals, volumetric analysis:** let two experiments measure the *same* imaginary bottle: the second page then checks the first (0.0204 M both times), and the student sees why two standards are worth having.
+- Count electrons as dots between boxes: "2M₁V₁ = 5M₂V₂" stops being a formula to memorise. The same picture with 1 and 5 does the second titration.
+- One formula answers every "what if" of a titration: the titre is in the denominator. Teach that line, then one fill of slips; do not list errors one by one.
+- Shared bench skills (weighing, rinsing, reading) deserve their own page before the experiments, or each experiment repeats them.
+- NCERT chemistry lab manual: `ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXII/chemistry/lelm101.pdf` to `111` (06 = titrations, 07 = salt analysis, 08 = functional groups, 11 = food tests); curl works with the Root YE bundle.
+- KaTeX: an en dash inside `\text{}` followed by more maths can fail; put the whole range in one `\text{50–60 °C}`.
 - **24 Dec 2026, Class 12 Physics practicals, activities and exam day:** activities read well as a chain (join a circuit → repair it → measure with it), not in the list's order; give each its official number in the Aim line.
 - One correct circuit drawn by script gives its faulty twin for free: swap two meters, turn the battery, and "find three faults" is ready.
 - For projects, tell the student which graph answers the question. One project worked to the end teaches more than eight descriptions.

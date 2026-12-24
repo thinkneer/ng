@@ -1,0 +1,107 @@
+[
+  {
+    "id": "titration-setup",
+    "kind": "figure",
+    "title": "Titration set-up",
+    "svg": "ref: notes#titration-setup",
+    "back": "Titrant in the burette, a measured volume in the flask, white tile below.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "meniscus",
+    "kind": "figure",
+    "title": "Top or bottom?",
+    "svg": "ref: notes#meniscus-reading",
+    "back": "Clear liquid: bottom of the curve. Permanganate: upper edge, both times.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "standard-steps",
+    "kind": "process",
+    "title": "A standard solution",
+    "svg": "ref: notes#standard-solution-steps",
+    "back": "Weigh, transfer, dissolve, fill to the mark, mix. Use the mass you really weighed.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mass-formula",
+    "kind": "formula",
+    "title": "What to weigh",
+    "tex": "m=\\dfrac{M\\times V\\times m_0}{1000}",
+    "legend": [
+      "V = volume in mL",
+      "m_0 = molar mass"
+    ],
+    "back": "For 250 mL of 0.05 M oxalic acid: 1.575 g.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "molar-masses",
+    "kind": "formula",
+    "title": "Three molar masses",
+    "tex": "\\begin{gathered}\\text{oxalic acid: }126\\\\[4pt]\\text{Mohr's salt: }392\\\\[4pt]\\ce{KMnO4}\\text{: }158\\end{gathered}",
+    "back": "All three include the water of crystallisation where there is any.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "primary-standard",
+    "kind": "compare",
+    "title": "Primary or secondary?",
+    "tex": "\\begin{gathered}\\text{weigh: oxalic acid}\\\\[4pt]\\text{titrate: }\\ce{KMnO4}\\end{gathered}",
+    "back": "Primary: pure and stable, so weigh it. Secondary: find its strength by titration.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "rinse",
+    "kind": "mnemonic",
+    "title": "What is rinsed with what?",
+    "tex": "\\begin{gathered}\\text{burette, pipette: own}\\\\[4pt]\\text{flask: water}\\end{gathered}",
+    "back": "What measures gets its own solution. The flask gets water only.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "concordant",
+    "kind": "process",
+    "title": "Which readings count?",
+    "tex": "\\begin{gathered}9.8,\\;9.8,\\;9.8\\;\\checkmark\\\\[4pt]9.3,\\;9.8,\\;10.2\\;\\times\\end{gathered}",
+    "back": "Three titres within 0.1 mL. The rough run is never averaged in.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "error-direction",
+    "kind": "mnemonic",
+    "title": "V₂ lives downstairs",
+    "tex": "V_2\\uparrow\\;\\Rightarrow\\;M_2\\downarrow",
+    "back": "Too much permanganate run in means its molarity comes out too low.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]

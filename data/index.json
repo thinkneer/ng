@@ -11922,6 +11922,110 @@
                       "mnemonics": 3
                     }
                   ]
+                },
+                {
+                  "id": "P",
+                  "name": "Practicals",
+                  "colour": "8A3A7A",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Practical: Standard Solutions and the Burette",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): volumetric 8, salt analysis 8, content-based experiment 6, project 4, record and viva 4",
+                      "summary": "Primary standards, weighing and making a standard solution, rinsing, titrating, reading the burette, and which way each error goes: the skills behind both titrations.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 1,
+                        "fill": 5,
+                        "numerical": 3,
+                        "steps": 2,
+                        "video": 2,
+                        "mnemonic": 2,
+                        "explain": 2
+                      },
+                      "words": 1688,
+                      "read_minutes": 5,
+                      "cards": 9,
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Practical: KMnO₄ against Oxalic Acid",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): volumetric 8, salt analysis 8, content-based experiment 6, project 4, record and viva 4",
+                      "summary": "Molarity and strength of permanganate against standard oxalic acid: the ionic equation, why warm and acidic, procedure, sample readings, calculation and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 1,
+                        "derive": 1,
+                        "mnemonic": 1,
+                        "fill": 3,
+                        "graph": 1,
+                        "explain": 1,
+                        "steps": 1,
+                        "numerical": 2
+                      },
+                      "words": 1511,
+                      "read_minutes": 5,
+                      "cards": 9,
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Practical: KMnO₄ against Mohr's Salt",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): volumetric 8, salt analysis 8, content-based experiment 6, project 4, record and viva 4",
+                      "summary": "Molarity and strength of permanganate against standard ferrous ammonium sulphate: solution, 1 : 5 ratio, no heating, sample readings, both titrations compared and the exam day order.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "numerical": 3,
+                        "explain": 2,
+                        "derive": 1,
+                        "mnemonic": 1,
+                        "fill": 3,
+                        "steps": 1,
+                        "video": 1,
+                        "compare": 1
+                      },
+                      "words": 1405,
+                      "read_minutes": 4,
+                      "cards": 9,
+                      "mnemonics": 2
+                    }
+                  ]
                 }
               ],
               "colour": "0E8A7E",
@@ -11966,11 +12070,11 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
+                "notes": 13,
+                "mustknow": 13,
+                "formulas": 13,
                 "questions": 10,
-                "chapters": 10
+                "chapters": 13
               },
               "exam_mode": "built"
             },

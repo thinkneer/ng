@@ -1,0 +1,107 @@
+[
+  {
+    "id": "oxalate-ledger",
+    "kind": "figure",
+    "title": "Ten electrons",
+    "svg": "ref: notes#oxalate-ledger",
+    "back": "5 oxalates give 10 electrons; 2 permanganates take 10.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "flask-colours",
+    "kind": "figure",
+    "title": "What the flask tells you",
+    "svg": "ref: notes#flask-colours",
+    "back": "Slow start, fades at once, pale pink for 30 s. Brown means MnO₂.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "oxalate-formula",
+    "kind": "formula",
+    "title": "Oxalic acid formula",
+    "tex": "2M_1V_1=5M_2V_2",
+    "legend": [
+      "1 = oxalic acid",
+      "2 = permanganate"
+    ],
+    "back": "Each substance keeps its own electrons in front.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "oxalate-equation",
+    "kind": "formula",
+    "title": "The ionic equation",
+    "tex": "\\begin{gathered}\\ce{2MnO4- + 5C2O4^2-}\\\\[4pt]\\ce{+ 16H+ ->}\\\\[4pt]\\ce{2Mn^2+ + 10CO2}\\\\[4pt]\\ce{+ 8H2O}\\end{gathered}",
+    "back": "Permanganate: +7 to +2. Carbon: +3 to +4.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "why-warm",
+    "kind": "process",
+    "title": "Why 50–60 °C?",
+    "tex": "\\begin{gathered}\\text{cold: slow}\\\\[4pt]\\text{50–60 °C: right}\\\\[4pt]\\text{boiling: decomposes}\\end{gathered}",
+    "back": "Cold: too slow. Boiling: oxalic acid breaks up into CO₂, CO and H₂O.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "autocatalysis",
+    "kind": "process",
+    "title": "Why does it speed up?",
+    "tex": "\\begin{gathered}\\ce{MnO4- ->}\\;\\ce{Mn^2+}\\\\[4pt]\\ce{Mn^2+}\\to\\text{faster}\\end{gathered}",
+    "back": "The reaction makes Mn²⁺, and Mn²⁺ catalyses the same reaction.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "which-acid",
+    "kind": "compare",
+    "title": "Which acid?",
+    "tex": "\\begin{gathered}\\ce{H2SO4}\\;\\checkmark\\\\[4pt]\\ce{HCl}\\;\\times\\quad\\ce{HNO3}\\;\\times\\end{gathered}",
+    "back": "HCl is oxidised by permanganate; HNO₃ is itself an oxidising agent.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "self-indicator",
+    "kind": "mnemonic",
+    "title": "No indicator needed",
+    "tex": "\\begin{gathered}\\text{purple}\\to\\text{colourless}\\\\[4pt]\\text{extra drop}\\to\\text{pink}\\end{gathered}",
+    "back": "One extra drop of permanganate has nothing left to oxidise: pale pink.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "strength",
+    "kind": "formula",
+    "title": "Molarity to strength",
+    "tex": "\\begin{gathered}\\text{strength}=\\\\[4pt]M\\times158\\ \\text{g L}^{-1}\\end{gathered}",
+    "back": "0.0204 M KMnO₄ is 3.22 g in a litre.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]
