@@ -4,9 +4,9 @@ Everything you learnt at the bench now has to show in a few hours. The marks: vo
 
 :::tip You need from earlier
 - **The two [[titrations|titration]]:** Ch 11 to Ch 13.
-- **Salt analysis, start to finish:** Ch 14 to Ch 20.
+- **[[Salt analysis|salt-analysis]], start to finish:** Ch 14 to Ch 20.
 - **Content-based experiments:** Ch 21 to Ch 27.
-- **Your project file:** Ch 28.
+- **Your [[investigatory project|investigatory-project]]:** Ch 28.
 :::
 
 ## The record
@@ -44,13 +44,15 @@ row: A reading changed with whitener | [[one neat line through it, the new one b
 row: "Result: 0.0204" | [[molarity of KMnO₄ = 0.0204 mol L⁻¹]]
 ```
 
+Keep what you **saw** apart from what you **concluded**: a white [[precipitate]] is an observation, "chloride" is an [[inference]].
+
 Finish each page in the week you do the experiment. In January you will not remember which salt gave the green flame.
 
 **In one breath:** Diagram and table on the plain side, words and working on the ruled side, a unit in every result, and a signature every week.
 
 ## Errors: say them well
 
-"Human error" says nothing. An examiner wants the **cause** and its **size**.
+"Human error" says nothing. An examiner wants the **cause** and its **size**: the [[end point|end-point]] was passed by one drop, or the [[meniscus]] was read from above ([[parallax]]).
 
 ```ng-fill
 id: rx-error-words
@@ -103,7 +105,7 @@ Three titres of 9.8 mL prove that you are careful. They do not prove that the ox
 
 ## Viva bank
 
-Cover the right side, answer aloud in **one sentence**, then tap. There is more in the Quick lines of Ch 11 to Ch 28.
+Cover the right side, answer aloud in **one sentence**, then tap. Five words come up almost every time, so be able to define them: [[primary standard|primary-standard]], [[standard solution|standard-solution]], [[self-indicator]], [[group reagent|group-reagent]] and [[original solution|original-solution]]. There is more in the Quick lines of Ch 11 to Ch 28.
 
 ```ng-fill
 id: rx-viva-titration
