@@ -1,0 +1,82 @@
+[
+  {
+    "id": "diode-forward",
+    "kind": "figure",
+    "title": "Forward bias circuit",
+    "svg": "ref: notes#diode-forward",
+    "back": "p to +, milliammeter in series, voltmeter across the diode alone.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "diode-reverse",
+    "kind": "figure",
+    "title": "Reverse bias circuit",
+    "svg": "ref: notes#diode-reverse",
+    "back": "p to −, microammeter, voltmeter outside the microammeter.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "diode-iv",
+    "kind": "figure",
+    "title": "I–V curve of a diode",
+    "svg": "ref: notes#diode-iv",
+    "back": "Steep after the knee; tiny, steady current in reverse.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "dv-rd",
+    "kind": "formula",
+    "title": "Dynamic resistance",
+    "tex": "r_d=\\dfrac{\\Delta V}{\\Delta I}",
+    "back": "0.02 V for 14 mA gives 1.4 Ω.",
+    "stars": 3,
+    "legend": [
+      "ΔV = change in V",
+      "ΔI = change in I"
+    ]
+  },
+  {
+    "id": "dv-knee",
+    "kind": "compare",
+    "title": "Knee voltage",
+    "tex": "\\begin{gathered}\\text{Si}\\approx0.7\\text{ V}\\\\\\text{Ge}\\approx0.2\\text{–}0.3\\text{ V}\\end{gathered}",
+    "back": "Run the steep part back to the V-axis and read it there.",
+    "stars": 3
+  },
+  {
+    "id": "dv-bias",
+    "kind": "compare",
+    "title": "Forward and reverse",
+    "tex": "\\begin{gathered}\\text{forward: mA, 0.1 V steps}\\\\\\text{reverse: }\\mu\\text{A, 1 V steps}\\end{gathered}",
+    "back": "Majority carriers cross in forward bias, minority carriers in reverse.",
+    "stars": 3
+  },
+  {
+    "id": "dv-pp",
+    "kind": "mnemonic",
+    "title": "P to Plus, N to Negative",
+    "tex": "\\begin{gathered}p\\to+\\\\n\\to-\\end{gathered}",
+    "back": "That is forward bias. Anything else is reverse.",
+    "stars": 2
+  },
+  {
+    "id": "dv-safe",
+    "kind": "process",
+    "title": "Keep the diode alive",
+    "tex": "\\begin{gathered}\\text{resistor in}\\\\\\downarrow\\\\\\text{small steps}\\\\\\downarrow\\\\\\text{stop below max}\\end{gathered}",
+    "back": "Past the knee, a tenth of a volt can multiply the current several times.",
+    "stars": 2
+  }
+]

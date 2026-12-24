@@ -185,6 +185,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Physics practicals, Section B:** nine experiments fit five pages when grouped by the idea they share (find a real image · borrow a converging lens · trace with pins · real over apparent · one-way current).
+- Parallax is learnt from what the eye sees, not from a definition: three rows of views (image farther, nearer, same place) with one rule, *Farther Follows*.
+- Compute ray diagrams from true focal lengths and Snell's law in one script; print pin-to-label distances there, then look at a contact sheet of all figures once.
+- An `ng-graph` curve is written in `x`, whatever the axis is called; tame a pole with `min(200, x*f/max(0.05, x-f))`.
+- Say when one diode or lens cannot give both halves of an experiment (silicon's reverse current is too small for a school microammeter) instead of inventing a tidy table.
+- OLabs clips for the optics practicals are hard to find by search; most hits are private coaching channels, so three pages went without a video.
 - **24 Dec 2026, Class 12 Physics practicals, Section A:** the current CBSE curriculum PDFs sit under `CurriculumMain27/SecPart2/<Subject>_SecP2_2026-27.pdf`; find the link from `cbseacademic.nic.in/curriculum_2027.html`. WebFetch reads them, curl does not.
 - NCERT's lab manuals are real sources for practicals: links are on `ncert.nic.in/science-laboratory-manual.php` (`…/classXII/physics/lelm301.pdf` …). The plain `textbook/pdf/` address returns a web page with status 200: check with `file`.
 - One set of sample readings through a whole page (and one wire through three pages) lets a student follow a number from the table to the boxed result. Generate the readings by script with a little scatter, then compute the answers from them.

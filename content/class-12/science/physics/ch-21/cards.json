@@ -1,0 +1,80 @@
+[
+  {
+    "id": "prism-pins",
+    "kind": "figure",
+    "title": "Pins around a prism",
+    "svg": "ref: notes#prism-pins",
+    "back": "P, Q give the ray in; R, S the ray out. δ lies between the two lines.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "i-delta-graph",
+    "kind": "figure",
+    "title": "The i–δ curve",
+    "svg": "ref: notes#i-delta-graph",
+    "back": "Smooth, flat at the bottom; the tangent there gives δₘ.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "pr-angles",
+    "kind": "formula",
+    "title": "Prism angles",
+    "tex": "i+e=A+\\delta",
+    "back": "The check for every drawing.",
+    "stars": 3,
+    "legend": [
+      "i = incidence",
+      "e = emergence",
+      "A = prism angle",
+      "δ = deviation"
+    ]
+  },
+  {
+    "id": "pr-n",
+    "kind": "formula",
+    "title": "Refractive index from δₘ",
+    "tex": "n=\\dfrac{\\sin\\frac{A+\\delta_m}{2}}{\\sin\\frac{A}{2}}",
+    "back": "A = 60°, δₘ = 39° gives n = 1.52.",
+    "stars": 3
+  },
+  {
+    "id": "pr-at-minimum",
+    "kind": "compare",
+    "title": "At minimum deviation",
+    "tex": "\\begin{gathered}i=e\\\\r_1=r_2\\\\\\text{ray }\\parallel\\text{ base}\\end{gathered}",
+    "back": "The path is symmetric, and a small slip in i hardly matters.",
+    "stars": 3
+  },
+  {
+    "id": "pr-start",
+    "kind": "process",
+    "title": "Why start at 35°?",
+    "tex": "\\begin{gathered}\\text{small }i\\\\\\downarrow\\\\\\text{large }r_2\\\\\\downarrow\\\\\\text{no ray comes out}\\end{gathered}",
+    "back": "Below about 30° the light is totally reflected at the second face.",
+    "stars": 2
+  },
+  {
+    "id": "pr-feet-card",
+    "kind": "mnemonic",
+    "title": "Feet, not heads",
+    "tex": "\\begin{gathered}\\text{feet in line}\\\\\\checkmark\\end{gathered}",
+    "back": "A leaning pin has its head in the wrong place; its foot marks the ray.",
+    "stars": 2
+  },
+  {
+    "id": "pr-iead",
+    "kind": "mnemonic",
+    "title": "I E = A D",
+    "tex": "i+e=A+\\delta",
+    "back": "Incidence + Emergence = Angle + Deviation.",
+    "stars": 2
+  }
+]

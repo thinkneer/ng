@@ -1591,6 +1591,31 @@
    "origin": "Latin minuere, 'to make smaller' (minus, minute, minimum)."
   },
   {
+   "id": "diode",
+   "word": "diode",
+   "kind": "term",
+   "pos": "noun",
+   "say": "DY-ohd",
+   "short": "a device that lets current pass easily in one direction only",
+   "senses": [
+    {
+     "meaning": "A two-terminal device that conducts well in one direction and hardly at all in the other. A p–n junction with two leads is a diode.",
+     "example": "The ring on the diode marks its negative side.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From Greek di-, two, and hodos, way.",
+   "related": [
+    "p-n-junction",
+    "rectifier",
+    "forward-bias",
+    "reverse-bias"
+   ]
+  },
+  {
    "id": "diphthong",
    "word": "diphthong",
    "kind": "grammar",
@@ -2703,6 +2728,31 @@
    "origin": "Latin dulce melos, 'sweet song'. The Indian santoor is a cousin.",
    "related": [
     "damsel"
+   ]
+  },
+  {
+   "id": "dynamic-resistance",
+   "word": "dynamic resistance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-NAM-ik ri-ZIS-tuns",
+   "short": "small change in voltage ÷ small change in current at one point",
+   "senses": [
+    {
+     "meaning": "For a device whose I–V graph is a curve, the ratio of a small change in voltage to the change in current it causes, at a chosen point.",
+     "example": "The dynamic resistance of the diode at 40 mA was about 1 Ω.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "a.c. resistance"
+   ],
+   "related": [
+    "diode",
+    "slope"
    ]
   },
   {
