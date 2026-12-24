@@ -209,6 +209,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Chemistry project and exam day:** put a sample with a **known answer** into a project (milk you watered yourself): it tests the method and teaches what a control is for.
+- Do the arithmetic on a popular project before printing it: guava's vitamin C takes over five times as much permanganate as its oxalate, so the usual method measures the wrong thing. The trap became the best section.
+- Where sources disagree on a result, say so and leave the conclusion to the student's own numbers.
+- NCERT manual projects: `lelm1pr.pdf` in the same folder as `lelm101.pdf`. An exam-day plan drawn as bars shows the waiting time better than a table.
 - **24 Dec 2026, Class 12 Chemistry practicals, experiments and functional groups:** give a short experiment one visible moment to wait for (the cross fades, the flask turns blue, the green splits); the theory then explains something the student has already seen.
 - A deleted theory chapter (surface chemistry) can still be examined in the viva: its page must teach the idea from zero, not point back.
 - Seven pages in one run worked because every page came from one script (notes text, figures, facts, cards) and could be rebuilt after a fix.

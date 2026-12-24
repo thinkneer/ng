@@ -128,6 +128,7 @@ No "(to be added as SVG)" placeholders remain in any file.
 **Conventions:** as Physics practicals; aim, theory, steps, sample readings, worked calculation, precautions with reasons, viva in Must know. Safety lines wherever acids, gases or poisons appear.
 
 **Next:** project, record, viva bank and exam day (the last practicals item).
+- **ch-28 the investigatory project; ch-29 record, viva and exam day** (24 Dec 2026, from the projects pages of NCERT's lab manual and the official list). ch-28 works one project to the end (casein: cow 2.70, buffalo 3.60, cow + 20 % water 2.16 g in 100 mL, *sample readings*; real ranges cow 2.5–2.8, buffalo 3.2–4.0) and shows why titrating guava juice directly measures vitamin C, not oxalate. The syllabus prints "potassium bisulphate" as the preservative; the manual uses the metabisulphite, and the page says so. Whether guava oxalate rises or falls on ripening is left open: sources disagree. **Chemistry practicals are done.**
 
 ## For the Site chat (not done here: subject chats do not edit scripts or app code)
 - `scripts/build-index.mjs` counts SVG markup as words in the notes length check, so a chapter with several figures can trip the 3 600-word warning. Suggest stripping `<figure>…</figure>` before counting.
@@ -138,7 +139,7 @@ No "(to be added as SVG)" placeholders remain in any file.
 2. Board answers in answer-script style: convert Ch 4–10 written answers (Ch 1–3 done), then new topper sets for Ch 4–10.
 3. The remaining optional SVG to-dos above (SHE).
 4. About 11 more `la5` (5-mark) questions so exam mode can build 3 papers without repeats; then more practice per chapter, especially numericals for Ch 1–3 and conversions for Ch 6–9 (most chapters have 10–14 questions; Ch 8 has 19).
-5. Practicals: content-based experiments onwards (see *Practicals* above).
+5. Practicals: done, ch-11 to ch-29 (24 Dec 2026).
 6. Past papers solved with verified `PYQ (year)` labels, and full-length timed papers under `papers/` for 17–26 Feb.
 7. The items under "To verify", and the picric acid value in Ch 7 `formulas.md`.
 
