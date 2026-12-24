@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ip-casein",
+    "kind": "figure",
+    "title": "Casein from milk",
+    "svg": "ref: notes#ip-casein",
+    "back": "Acid at 50 °C to pH 4.6, then filter, wash, dry, weigh.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-chai",
+    "kind": "mnemonic",
+    "title": "A fair test",
+    "tex": "\\begin{gathered}\\text{Change one}\\\\[6pt]\\text{Measure one}\\\\[6pt]\\text{Keep the rest}\\end{gathered}",
+    "back": "Chai Meri Kadak: one change, one measurement, the rest the same.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-char-point",
+    "kind": "mnemonic",
+    "title": "pH 4.6",
+    "tex": "\\begin{gathered}\\text{no net charge}\\\\[4pt]\\downarrow\\\\[4pt]\\text{curds sink}\\end{gathered}",
+    "back": "Chaar point chhe, casein neeche: no net charge, so it clumps.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-bars",
+    "kind": "figure",
+    "title": "Fat in disguise",
+    "svg": "ref: notes#ip-bars",
+    "back": "Unwashed curd weighs more than twice the casein. Wash out the fat.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-rival",
+    "kind": "figure",
+    "title": "Who took the permanganate?",
+    "svg": "ref: notes#ip-rival",
+    "back": "Vitamin C gives far more electrons than the oxalate. Separate first.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-oxalate-route",
+    "kind": "process",
+    "title": "Oxalate alone",
+    "tex": "\\begin{gathered}\\text{fruit extract}\\\\[4pt]\\downarrow\\\\[4pt]\\text{add }\\ce{CaCl2}\\\\[4pt]\\downarrow\\\\[4pt]\\text{wash the white solid}\\\\[4pt]\\downarrow\\\\[4pt]\\text{dissolve in acid}\\\\[4pt]\\downarrow\\\\[4pt]\\text{titrate}\\end{gathered}",
+    "back": "Washing removes vitamin C and sugars.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-oxalate-formula",
+    "kind": "formula",
+    "title": "Oxalate from the titre",
+    "tex": "n=\\dfrac52\\,M\\,V",
+    "legend": [
+      "M = molarity of permanganate",
+      "V = titre in mL",
+      "n = mmol of oxalate"
+    ],
+    "back": "Then multiply by the part of the extract you took.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-ferm",
+    "kind": "figure",
+    "title": "Counting bubbles",
+    "svg": "ref: notes#ip-ferm",
+    "back": "Same mass, same yeast, same temperature; read mL of gas.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-turmeric",
+    "kind": "compare",
+    "title": "Turmeric + acid + water",
+    "tex": "\\begin{gathered}\\text{pure: pink fades}\\\\[6pt]\\text{dyed: pink stays}\\end{gathered}",
+    "back": "Pure turmeric turns pink too, so dilute before you judge.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ip-preservative",
+    "kind": "formula",
+    "title": "The preservative",
+    "tex": "\\ce{K2S2O5}",
+    "back": "Potassium metabisulphite gives SO₂ in acidic food. Not KHSO₄.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]
