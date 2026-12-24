@@ -1,0 +1,107 @@
+[
+  {
+    "id": "sp-distrib",
+    "kind": "figure",
+    "title": "Heights that add",
+    "svg": "ref: notes#sp-distrib",
+    "back": "Base 8, heights 4 and 3: 32 + 24 = 56.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-semi",
+    "kind": "figure",
+    "title": "Angle in a semicircle",
+    "svg": "ref: notes#sp-semi",
+    "back": "(p + a) · (p − a) = r² − r² = 0.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-nails",
+    "kind": "figure",
+    "title": "Tip to tip",
+    "svg": "ref: notes#sp-nails",
+    "back": "Along the board, then up: Pythagoras twice.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-distance",
+    "kind": "formula",
+    "title": "Distance in space",
+    "tex": "\\sqrt{u^2+v^2+w^2}",
+    "back": "Differences 6, 3, 2 give exactly 7.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-skew",
+    "kind": "figure",
+    "title": "Two skew wires",
+    "svg": "ref: notes#sp-skew",
+    "back": "The gold join is at 90° to both.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-side",
+    "kind": "figure",
+    "title": "Look along one wire",
+    "svg": "ref: notes#sp-side",
+    "back": "2 cm is the shortest; straight up is 2.5 cm.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-dice",
+    "kind": "figure",
+    "title": "Shade, then count",
+    "svg": "ref: notes#sp-dice",
+    "back": "4 dots in 11 gold squares: 4/11.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-kaato",
+    "kind": "mnemonic",
+    "title": "What does given B do?",
+    "tex": "\\begin{gathered}\\text{Given B?}\\\\[5pt]\\downarrow\\\\[5pt]\\text{baaki sab band}\\end{gathered}",
+    "back": "B becomes the new sample space.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "sp-given",
+    "kind": "formula",
+    "title": "Chance, given B",
+    "tex": "\\dfrac{n(A\\cap B)}{n(B)}",
+    "back": "Divide by n(B), not by 36.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  }
+]

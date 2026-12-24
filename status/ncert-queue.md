@@ -137,7 +137,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 - [x] chemistry practicals: salt analysis, cations and a full worked salt (ch-17 to ch-20, 24 Dec 2026)
 - [x] chemistry practicals: content-based experiments and functional-group tests (ch-21 to ch-27, 24 Dec 2026)
 - [x] chemistry practicals: project, record, viva bank and exam day (ch-28, ch-29, 24 Dec 2026)
-- [ ] maths internal assessment: the mathematics activities (10 marks), what to do, draw and say
+- [x] maths internal assessment: the mathematics activities (10 marks), what to do, draw and say (ch-14 to ch-19, 24 Dec 2026)
 - [ ] english-core internal assessment: listening and speaking (10) and the project (10)
 
 ## How a run picks its item
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths internal assessment (activities) · 2026-12-24 21:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -480,3 +479,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 15:33 UTC · Priority 3 · Class 12 chemistry practicals, salt analysis (all 13 cations) and a full worked salt · new ch-17 first clues, ch-18 groups I to III, ch-19 groups IV to VI, ch-20 one salt from packet to result: 14 own drawings with pins, 7 `ng-draw`, 3 `ng-derive`, 10 `ng-numerical`, 1 living graph (why NH₄Cl keeps Mg²⁺ in solution), 33 cards, 16 new dictionary words, 2 videos for all (OLabs cobalt and calcium), 3 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: content-based experiments and functional-group tests
 - 2026-12-24 17:39 UTC · Priority 3 · Class 12 chemistry practicals, content-based experiments and functional-group tests · new ch-21 sols, dialysis and emulsions, ch-22 timing a reaction, ch-23 heat changes and cell voltage, ch-24 paper chromatography, ch-25 crystals and compounds, ch-26 functional groups, ch-27 food tests: 19 own drawings, 16 `ng-draw`, 3 `ng-derive`, 20 `ng-numerical`, 1 living graph (time against volume), 57 cards, 43 new dictionary words, 5 timeline events, 4 OLabs videos for all (none from a reputable channel found for ch-21, 22, 23, 25); X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: project, record, viva bank and exam day
 - 2026-12-24 19:29 UTC · Priority 3 · Class 12 chemistry practicals: project, record, viva bank and exam day · new ch-28 the investigatory project, ch-29 record, viva and exam day: 6 own drawings (4 with pins), 5 `ng-draw`, 1 `ng-derive`, 6 `ng-numerical`, 1 living graph (casein as water is added), 19 cards, 8 new dictionary words (+ a chemistry sense on investigatory project), 2 videos for all (Memorial University on casein, OLabs on amylase), 3 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · Chemistry practicals are done · next: maths internal assessment, the mathematics activities
+- 2026-12-24 21:40 UTC · Priority 3 · Class 12 maths internal assessment, the mathematics activities · new ch-14 relations and functions, ch-15 mirror graphs and logs, ch-16 limits, slopes and turning points, ch-17 best size and area by strips, ch-18 vectors, space and chance, ch-19 choosing ten, the file and the viva (22 activities of NCERT's manual): 24 own drawings (23 with pins), 23 `ng-draw`, 5 `ng-derive`, 18 `ng-numerical`, 3 living graphs, 49 cards, 11 new dictionary words, 3 timeline events, 4 videos for all; X: not searched (activity pages); no recipe (the lab manual is not a textbook) · next: english-core internal assessment, listening and speaking and the project

@@ -209,6 +209,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Maths activities:** NCERT's manual is `…/sciencelaboratorymanuals/classXII/mathematics/lelm501.pdf` to `503` (27 activities; five are on deleted topics). Give each activity a *Why* after the readings: the model verifies, the algebra proves, and that is the commonest viva question.
+- Choose whole-number models by working backwards (24 × 9 sheet → cut 2, volume 200; differences 6, 3, 2 → 7; a 3-4-5 slope for skew wires). Then the ruler and the formula agree and the student sees it.
+- Check the manual's method as well as its numbers: unequal units on the axes break the mirror in y = x. A side view along one line turns a skew-line problem into a flat one.
+- An `ng-fill` cell that starts with "+ " or "− " can print as a bullet: write "plus → minus". Neither check catches it; look at the tables too.
 - **24 Dec 2026, Class 12 Chemistry project and exam day:** put a sample with a **known answer** into a project (milk you watered yourself): it tests the method and teaches what a control is for.
 - Do the arithmetic on a popular project before printing it: guava's vitamin C takes over five times as much permanganate as its oxalate, so the usual method measures the wrong thing. The trap became the best section.
 - Where sources disagree on a result, say so and leave the conclusion to the student's own numbers.

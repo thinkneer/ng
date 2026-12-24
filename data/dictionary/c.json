@@ -1826,6 +1826,29 @@
    "tip": "Say it with /k/: the ch is Greek."
   },
   {
+   "id": "change-of-base",
+   "word": "change of base",
+   "kind": "term",
+   "pos": "phrase",
+   "say": "CHAYNJ uv BAYSS",
+   "short": "turning a logarithm in one base into another base",
+   "senses": [
+    {
+     "meaning": "The rule log_b x = log x ÷ log b, where both logs on the right have the same base, whichever you like.",
+     "example": "By change of base, log₂ 5 = ln 5 ÷ ln 2 = 2.32.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "logarithm",
+    "common-logarithm",
+    "natural-logarithm"
+   ]
+  },
+  {
    "id": "changeling",
    "word": "changeling",
    "kind": "word",
@@ -3075,6 +3098,32 @@
    "related": [
     "solubility-product",
     "ionic-product"
+   ]
+  },
+  {
+   "id": "common-logarithm",
+   "word": "common logarithm",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOM-un LOG-uh-rith-um",
+   "short": "a logarithm to the base 10",
+   "senses": [
+    {
+     "meaning": "The power to which 10 must be raised to give a number. It is written log₁₀x, and log x in many science books.",
+     "example": "The common logarithm of 1000 is 3.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Henry Briggs published the first tables to base 10 in 1617, after talking with John Napier.",
+   "synonyms": [
+    "log to base 10"
+   ],
+   "related": [
+    "natural-logarithm",
+    "logarithm"
    ]
   },
   {

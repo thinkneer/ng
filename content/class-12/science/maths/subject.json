@@ -8,7 +8,7 @@
   "syllabus_year": "2026-27",
   "theory_marks": 80,
   "internal_marks": 20,
-  "internal_note": "Internal assessment 20: periodic tests 10, mathematics activities 10.",
+  "internal_note": "Internal assessment 20: periodic tests 10, mathematics activities 10 (year's work and record 5, year-end test 3, viva 2).",
   "duration_minutes": 180,
   "exam_date": "2027-03-09",
   "colour": "1F5FAD",
@@ -39,7 +39,15 @@
     { "id": "V", "name": "Linear Programming", "colour": "2E8B3A", "marks": 5,
       "chapters": [ { "id": "ch-12", "number": 12, "title": "Linear Programming" } ] },
     { "id": "VI", "name": "Probability", "colour": "B0204F", "marks": 8,
-      "chapters": [ { "id": "ch-13", "number": 13, "title": "Probability" } ] }
+      "chapters": [ { "id": "ch-13", "number": 13, "title": "Probability" } ] },
+    { "id": "A", "name": "Mathematics Activities", "colour": "8A3A7A", "marks": 0,
+      "chapters": [
+        { "id": "ch-14", "number": 14, "title": "Activities: Relations and Functions" },
+        { "id": "ch-15", "number": 15, "title": "Activities: Mirror Graphs and Logs" },
+        { "id": "ch-16", "number": 16, "title": "Activities: Limits, Slopes and Turning Points" },
+        { "id": "ch-17", "number": 17, "title": "Activities: The Best Size and Area by Strips" },
+        { "id": "ch-18", "number": 18, "title": "Activities: Vectors, Space and Chance" },
+        { "id": "ch-19", "number": 19, "title": "Activities: Choosing Ten, the File and the Viva" } ] }
   ],
   "not_in_syllabus": [
     "Composite functions, invertible functions and binary operations (Ch 1)",

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "act-board",
+    "kind": "figure",
+    "title": "Eight wires",
+    "svg": "ref: notes#act-board",
+    "back": "l₁, l₂, l₃ parallel; l₄ at 90° to them; l₈ alone.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "act-two-relations",
+    "kind": "compare",
+    "title": "One board, two relations",
+    "tex": "\\begin{gathered}\\text{⊥ : symmetric only}\\\\[5pt]\\text{∥ : all three}\\end{gathered}",
+    "back": "Two steps of ⊥ bring you to ∥, so ⊥ is not transitive.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "act-heaps-card",
+    "kind": "process",
+    "title": "What sorts the wires?",
+    "tex": "\\begin{gathered}\\text{parallel}\\\\[5pt]\\downarrow\\\\[5pt]\\text{equivalence relation}\\\\[5pt]\\downarrow\\\\[5pt]\\text{heaps by direction}\\end{gathered}",
+    "back": "Each heap is one equivalence class.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "act-pairs-formula",
+    "kind": "formula",
+    "title": "Pairs inside classes",
+    "tex": "n_1^2+n_2^2+\\dots",
+    "back": "A class of 3 wires gives 9 ordered pairs.",
+    "stars": 2,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "act-onto",
+    "kind": "figure",
+    "title": "Onto, not one-one",
+    "svg": "ref: notes#act-onto",
+    "back": "Two strings share a; no nail on the right is bare.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "act-oneone",
+    "kind": "figure",
+    "title": "One-one, not onto",
+    "svg": "ref: notes#act-oneone",
+    "back": "No sharing; nail 2 is bare. Pull it out: both.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "act-sides",
+    "kind": "mnemonic",
+    "title": "Which side do I check?",
+    "tex": "\\begin{gathered}\\text{Left: Lonely?}\\\\[5pt]\\text{Right: Reached?}\\end{gathered}",
+    "back": "Left for one-one, right for onto.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "act-count",
+    "kind": "formula",
+    "title": "One-one ties, 3 to n",
+    "tex": "n(n-1)(n-2)",
+    "back": "From 3 nails to 4 nails: 4 × 3 × 2 = 24 ways.",
+    "stars": 2,
+    "tags": [
+      "activity"
+    ]
+  }
+]

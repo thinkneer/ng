@@ -1,0 +1,94 @@
+[
+  {
+    "id": "bs-perimeter",
+    "kind": "figure",
+    "title": "One corner in common",
+    "svg": "ref: notes#bs-perimeter",
+    "back": "Same border, 40 cm. The square wins with 100 cm².",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-loss",
+    "kind": "formula",
+    "title": "Price of not being a square",
+    "tex": "100-d^2",
+    "back": "Sides 10 + d and 10 − d: you lose d².",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-growing",
+    "kind": "figure",
+    "title": "Four frames",
+    "svg": "ref: notes#bs-growing",
+    "back": "Area is best at 5 s: 7 cm × 14 cm.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-box",
+    "kind": "figure",
+    "title": "Cut, fold, fill",
+    "svg": "ref: notes#bs-box",
+    "back": "24 × 9 sheet: cut 2 cm, volume 200 cm³.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-volume",
+    "kind": "formula",
+    "title": "Open box",
+    "tex": "\\begin{gathered}V=x(l-2x)\\\\[5pt](b-2x)\\end{gathered}",
+    "back": "Both sides of the base lose 2x.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-chhatha",
+    "kind": "mnemonic",
+    "title": "Square sheet, best cut",
+    "tex": "x=\\dfrac{s}{6}",
+    "back": "Chhatha hissa kaato: one sixth of the side.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-strips",
+    "kind": "figure",
+    "title": "Ten strips",
+    "svg": "ref: notes#bs-strips",
+    "back": "0.776 against π/4 = 0.785.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "bs-trapezium",
+    "kind": "formula",
+    "title": "Trapezium rule",
+    "tex": "\\begin{gathered}h\\,(\\tfrac12y_0+y_1\\\\[5pt]+\\dots+\\tfrac12y_n)\\end{gathered}",
+    "back": "Kone waale aadhe: the end ones count half.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  }
+]

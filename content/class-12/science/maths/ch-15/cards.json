@@ -1,0 +1,94 @@
+[
+  {
+    "id": "mir-sin",
+    "kind": "figure",
+    "title": "sin x in the mirror",
+    "svg": "ref: notes#mir-sin",
+    "back": "(π/2, 1) goes to (1, π/2). Domain and range swap.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-swap-card",
+    "kind": "formula",
+    "title": "Mirror in y = x",
+    "tex": "(a,b)\\to(b,a)",
+    "back": "The join has slope −1 and its mid-point is on y = x.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-needle",
+    "kind": "figure",
+    "title": "One height, two angles",
+    "svg": "ref: notes#mir-needle",
+    "back": "θ and 180° − θ share a sine; sin⁻¹ takes the thick arc.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-home",
+    "kind": "formula",
+    "title": "Angle off the arc",
+    "tex": "\\begin{gathered}\\sin^{-1}(\\sin150^\\circ)\\\\[5pt]=30^\\circ\\end{gathered}",
+    "back": "150° is not allowed; 180° − 150° is.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-exp",
+    "kind": "figure",
+    "title": "2ˣ and log₂x",
+    "svg": "ref: notes#mir-exp",
+    "back": "(2, 4) and (4, 2) are images of each other.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-logs",
+    "kind": "figure",
+    "title": "Two logs, one cut",
+    "svg": "ref: notes#mir-logs",
+    "back": "At every x the lower height is 0.434 of the upper.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-base",
+    "kind": "formula",
+    "title": "Change of base",
+    "tex": "\\log_{10}x=\\dfrac{\\ln x}{\\ln10}",
+    "back": "Multiply ln x by 0.434, or divide by 2.303.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "mir-ulta",
+    "kind": "mnemonic",
+    "title": "Graph of an inverse",
+    "tex": "\\begin{gathered}\\text{Ulta table}\\\\[5pt]\\downarrow\\\\[5pt]\\text{ulta graph}\\end{gathered}",
+    "back": "Swap the columns, and the graph turns over in y = x.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  }
+]
