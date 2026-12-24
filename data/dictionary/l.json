@@ -285,6 +285,27 @@
    ]
   },
   {
+   "id": "leaching",
+   "word": "leaching",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LEECH-ing",
+   "short": "water washing soluble substances down through soil",
+   "senses": [
+    {
+     "meaning": "The carrying of water-soluble nutrients down into the soil by water.",
+     "example": "Heavy rain causes leaching of nitrates.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "mineralisation"
+   ]
+  },
+  {
    "id": "leapfrog-method",
    "word": "leapfrog method",
    "kind": "term",
@@ -997,6 +1018,29 @@
    "related": [
     "logarithm",
     "implicit-function"
+   ]
+  },
+  {
+   "id": "logistic-growth",
+   "word": "logistic growth",
+   "kind": "term",
+   "pos": "noun",
+   "say": "luh-JIS-tik grohth",
+   "short": "growth that slows and levels off as resources run short",
+   "senses": [
+    {
+     "meaning": "Growth of a population with limited resources: slow, then fast, then slower until it levels off at the carrying capacity.",
+     "example": "Yeast in a closed flask shows logistic growth.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "carrying-capacity",
+    "sigmoid",
+    "exponential-growth"
    ]
   },
   {
@@ -1877,7 +1921,8 @@
      "example": "Lignin makes a walnut shell hard to crack.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

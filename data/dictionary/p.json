@@ -444,6 +444,30 @@
    ]
   },
   {
+   "id": "parasite",
+   "word": "parasite",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PAR-uh-syt",
+   "short": "an organism that lives on or in a host and harms it",
+   "senses": [
+    {
+     "meaning": "An organism that lives on or inside another, its host, takes food from it and usually harms it.",
+     "example": "A tapeworm is a parasite of the human gut.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek parasitos, one who eats at another’s table.",
+   "related": [
+    "ectoparasite",
+    "endoparasite",
+    "host-specific"
+   ]
+  },
+  {
    "id": "parenthetical",
    "word": "parenthetical",
    "kind": "grammar",
@@ -905,6 +929,28 @@
    ]
   },
   {
+   "id": "pelagic",
+   "word": "pelagic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "puh-LAJ-ik",
+   "short": "living in the open sea",
+   "senses": [
+    {
+     "meaning": "Living in the open water of the sea, away from the shore and the bottom.",
+     "example": "Sardines are pelagic fishes that lay huge numbers of eggs.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek pelagos, the open sea.",
+   "related": [
+    "zooplankton"
+   ]
+  },
+  {
    "id": "pelvic-inflammatory-disease",
    "word": "pelvic inflammatory disease (PID)",
    "kind": "term",
@@ -1013,6 +1059,28 @@
    "related": [
     "amino-acid",
     "protein"
+   ]
+  },
+  {
+   "id": "per-capita",
+   "word": "per capita",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "per KAP-ih-tuh",
+   "short": "for each individual",
+   "senses": [
+    {
+     "meaning": "Worked out for each member of a group: the total divided by the number of individuals.",
+     "example": "Eight births among 20 plants is a per capita rate of 0.4.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin, by heads.",
+   "related": [
+    "natality"
    ]
   },
   {
@@ -1647,6 +1715,27 @@
     "work-function",
     "stopping-potential",
     "photon"
+   ]
+  },
+  {
+   "id": "photosynthetically-active-radiation",
+   "word": "photosynthetically active radiation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-toh-sin-THET-ik-lee",
+   "short": "the part of sunlight plants can use; PAR",
+   "senses": [
+    {
+     "meaning": "The part of solar radiation that plants can use in photosynthesis, about 400 to 700 nm; less than half of the sunlight that arrives.",
+     "example": "Plants capture only 2–10% of photosynthetically active radiation.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "net-primary-productivity"
    ]
   },
   {
@@ -2360,6 +2449,28 @@
    ]
   },
   {
+   "id": "population-density",
+   "word": "population density",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pop-yuh-LAY-shun DEN-sih-tee",
+   "short": "the size of a population in its habitat",
+   "senses": [
+    {
+     "meaning": "The size of a population in a given place, measured as a number, per cent cover, biomass or a relative count; its symbol is N.",
+     "example": "Per cent cover gives a fairer population density for one huge banyan.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "population",
+    "biomass"
+   ]
+  },
+  {
    "id": "position-vector",
    "word": "position vector",
    "kind": "term",
@@ -2632,6 +2743,29 @@
     "take precedence"
    ],
    "origin": "Latin praecedere, 'to go before': prae + cedere 'to go'."
+  },
+  {
+   "id": "predation",
+   "word": "predation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "prih-DAY-shun",
+   "short": "one species killing and eating another",
+   "senses": [
+    {
+     "meaning": "An interaction in which one species, the predator, feeds on another, its prey (+/−).",
+     "example": "A sparrow eating a seed is predation too, in the wide sense.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin praeda, prey, booty.",
+   "related": [
+    "camouflage",
+    "keystone-species"
+   ]
   },
   {
    "id": "predicament",
@@ -3308,6 +3442,14 @@
      "subject": "econ-first-principles",
      "classes": [
       "economics"
+     ]
+    },
+    {
+     "meaning": "In ecology, the rate at which biomass is produced in an area, in g m⁻² yr⁻¹ or kcal m⁻² yr⁻¹.",
+     "example": "A desert has a low productivity.",
+     "subject": "biology",
+     "classes": [
+      "12"
      ]
     }
    ],
@@ -6035,6 +6177,14 @@
      "classes": [
       "9"
      ]
+    },
+    {
+     "meaning": "In biology, all the individuals of one species living in an area and able to interbreed.",
+     "example": "The lotus plants of one pond form a population.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "origin": "Latin populatio, from populus, people.",
@@ -6710,6 +6860,14 @@
      "subject": "social-science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "In ecology, an organism that makes its own food, the first trophic level: green plants, algae and some bacteria.",
+     "example": "Phytoplankton are the chief producers of the sea.",
+     "subject": "biology",
+     "classes": [
+      "12"
      ]
     }
    ],

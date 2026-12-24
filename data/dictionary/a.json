@@ -236,6 +236,32 @@
    "tip": "Noun: abhorrence. Stronger than dislike."
   },
   {
+   "id": "abiotic",
+   "word": "abiotic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ay-by-OT-ik",
+   "short": "not living",
+   "senses": [
+    {
+     "meaning": "Of the non-living parts of an environment, such as water, light, temperature and soil minerals.",
+     "example": "Temperature is an abiotic factor.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "biotic"
+   ],
+   "origin": "Greek a-, not + bios, life.",
+   "related": [
+    "biotic",
+    "abiotic-stress"
+   ]
+  },
+  {
    "id": "abiotic-stress",
    "word": "abiotic stress",
    "kind": "term",
@@ -971,6 +997,28 @@
    ]
   },
   {
+   "id": "age-pyramid",
+   "word": "age pyramid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AYJ PIR-uh-mid",
+   "short": "a diagram of how many of a population are in each age group",
+   "senses": [
+    {
+     "meaning": "A bar diagram of the share of a population in each age group, youngest at the bottom; its shape shows whether the population is growing.",
+     "example": "A broad-based age pyramid means a growing population.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "population",
+    "sex-ratio"
+   ]
+  },
+  {
    "id": "agent",
    "word": "agent (in grammar)",
    "kind": "grammar",
@@ -1564,6 +1612,28 @@
    ]
   },
   {
+   "id": "amensalism",
+   "word": "amensalism",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-MEN-suh-liz-um",
+   "short": "one species is harmed, the other is unaffected",
+   "senses": [
+    {
+     "meaning": "An interaction in which one species is harmed and the other is unaffected (−/0).",
+     "example": "A mould that kills nearby bacteria without gaining from it shows amensalism.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin a-, not + mensa, table.",
+   "related": [
+    "commensalism"
+   ]
+  },
+  {
    "id": "amine",
    "word": "amine",
    "kind": "term",
@@ -1770,6 +1840,28 @@
    "related": [
     "aerobic",
     "methanogen"
+   ]
+  },
+  {
+   "id": "anaerobiosis",
+   "word": "anaerobiosis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "an-uh-roh-by-OH-sis",
+   "short": "life or conditions without oxygen",
+   "senses": [
+    {
+     "meaning": "The state of living, or of a place being, without oxygen.",
+     "example": "Anaerobiosis in waterlogged soil slows decay.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek an-, without + aer, air + bios, life.",
+   "related": [
+    "anaerobic"
    ]
   },
   {
@@ -3206,6 +3298,29 @@
     "split asunder"
    ],
    "origin": "Old English on sundran, 'into separate parts' (the sun- of sundry)."
+  },
+  {
+   "id": "asymptote",
+   "word": "asymptote",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AS-im-toht",
+   "short": "a line that a curve gets ever closer to",
+   "senses": [
+    {
+     "meaning": "A line that a curve approaches more and more closely; in logistic growth, the flat level at the carrying capacity.",
+     "example": "The population curve flattens towards its asymptote at K.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek asymptotos, not falling together.",
+   "related": [
+    "logistic-growth",
+    "carrying-capacity"
+   ]
   },
   {
    "id": "athwart",
@@ -6308,7 +6423,8 @@
      "example": "Green plants and cyanobacteria are autotrophs.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

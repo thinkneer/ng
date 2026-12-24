@@ -80,6 +80,8 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 
 - **Latest-rules pass, Ch 9–10 (23 Dec 2026).** "You need from earlier" boxes, a quick check in every section, 71 dictionary links (56 new entries), 8 checked videos (Ch 9: 5, Ch 10: 3), 10 side notes. New figures: an agarose gel with three lanes (Ch 9, now on the gel card) and the loop of ADA gene therapy (Ch 10, with `ng-draw`, on its card). Numericals: expected EcoRI sites and litres of Rosie's milk. The notes keep the textbook's dates (1972, 1983) and vessel size (100–1000 L); side notes give the rest. Next in this pass: Ch 11–12, then 13 and the practicals.
 
+- **Latest-rules pass, Ch 11–12 (24 Dec 2026).** Checked against the 2026–27 reprint. "You need from earlier" boxes, a quick check in every section, 75 dictionary links (54 new entries), 7 checked videos (Ch 11: 3, Ch 12: 4), 5 side notes. *Population interactions* is now five sections (signs, predation, competition, parasitism, commensalism and mutualism). New figures: Connell's barnacles and MacArthur's warblers (Ch 11, each on a card), decomposition in soil (Ch 12, with `ng-draw`, on its card). A living graph of litter decay; numericals on doubling time and the sea-biomass paradox. The notes keep the textbook's 1981 value of r; a side note gives the 2023 one. Next in this pass: Ch 13 and the practicals.
+
 ## Corrections
 - Ch 1 pollen-grain germ-pore leader moved to an actual gap in the exine.
 - Ch 1–3 interactive commit landed on main with the message "biology: rebuild index" (a rebase hiccup); content is correct.

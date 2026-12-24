@@ -185,6 +185,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Biology ch-11 + ch-12 (latest rules):** a section that holds five interactions reads as a list; split into one section per interaction, each with its own check and nutshell. Add the new headings to `book.json` too.
+- In an `ng-figure` with numbered steps, list the parts in the same order: pin 3 must sit on step 3. Put the extra part (the raw material) last.
+- "What is seen → name the idea" separates release, exclusion, partitioning and interference better than four definitions.
+- A paradox is solved with one number: a small crop renewed 200 times a year out-produces the fish it feeds.
+- Several Khan Academy clips in search results are re-uploads (channel "Arthur Cassell"): use only the official channels.
 - **23 Dec 2026, Class 12 Biology ch-09 + ch-10 (latest rules):** tools are learnt by choosing them: "which plate will it grow on?", "which method for this host?", "which test for this question?" ask more than a list of features does.
 - One set of numbers in the drawing and the check (a 4 kb plasmid cut once, then twice) lets a student read a gel rather than recite how it runs.
 - An extra `ng-draw` placed early pushes a board favourite out of the core paper set (first two drawings): give a new figure pins only when the chapter already has its favourites.
