@@ -9,15 +9,14 @@
   },
   {
     "id": "ch13-species-numbers",
-    "kind": "formula",
-    "title": "How many species?",
-    "tex": "\\begin{gathered}1.5\\text{ M described}\\\\\\approx7\\text{ M estimated}\\end{gathered}",
-    "legend": [
-      "who = Robert May made the estimate",
-      "> 70% = animals among recorded species"
-    ],
-    "back": "India: 2.4% of land, 8.1% of species, ~45,000 plant species; one of 12 mega-diversity countries.",
-    "stars": 2
+    "kind": "figure",
+    "title": "100 recorded species",
+    "svg": "ref: notes#ch13-hundred-species",
+    "back": "1.5 million described, about 7 million estimated (Robert May). India: 2.4% of land, 8.1% of species.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-species-area-eq",
@@ -67,6 +66,17 @@
     "tex": "\\begin{gathered}\\text{habitat}\\\\\\text{over-exploit}\\\\\\text{alien}\\\\\\text{co-extinction}\\end{gathered}",
     "back": "Amazon cleared | Steller's sea cow | Nile perch in Lake Victoria | host and parasite. Habitat loss is the most important.",
     "stars": 3
+  },
+  {
+    "id": "ch13-fragmentation",
+    "kind": "figure",
+    "title": "A forest in pieces",
+    "svg": "ref: notes#ch13-fragmentation",
+    "back": "Same 100 km² of forest. Cut it into 25 pieces and no deep forest is left: only hot, dry edge.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-extinction-rate",

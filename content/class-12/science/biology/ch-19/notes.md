@@ -1,6 +1,12 @@
 # Practical · Project, record and exam day
 
-Nine of the 30 practical marks do not come from the experiment you perform on the day: **5 for the investigatory project** (file + viva) and **4 for the practical record + viva**. Both are finished before the exam, so they are the easiest marks to secure. The practical exams run in the window of **1 January to 13 February 2027**; your school sets the exact day.
+Nine of the 30 practical marks do not come from the experiment you perform on the day: **5 for the [[investigatory project|investigatory-project]]** (file + [[viva|viva-voce]]) and **4 for the practical record + viva**. Both are finished before the exam, so they are the easiest marks to secure. The practical exams run in the window of **1 January to 13 February 2027**; your school sets the exact day.
+
+:::tip You need from earlier
+- **A fair test:** change one thing, measure one thing, keep the rest the same (Class 9 Science).
+- **Density and frequency, percentage germination, mitotic index:** the three calculations most projects need (the quadrat, pollen and onion-root practicals).
+- **Mean and graphs:** repeat readings, average them, plot them (earlier Maths).
+:::
 
 ## Choosing a project
 
@@ -28,6 +34,16 @@ meaning: Small enough for 3–4 weeks; uses materials you can get; you can finis
 prompt: Give five checks for choosing a Biology project topic.
 ```
 
+```ng-fill
+id: project-sharpen
+title: Turn a topic into a question
+cols: Vague topic | One clear question
+row: Pollen | [[Which sucrose strength gives the most pollen tubes in 30 minutes?]]
+row: Curd | [[How does temperature change the time milk takes to set?]]
+row: Plants of my school | [[Which herb is most frequent on the playground?]]
+row: Mosquitoes | [[Which kinds of standing water near home hold larvae?]]
+```
+
 **In one breath:** Pick one clear question you can answer in 3–4 weeks with simple materials, linked to the syllabus. Stay safe: no pathogens at home, no harm to animals, no names in surveys.
 
 ## Running the project
@@ -51,6 +67,16 @@ cols: Example: pollen germination | Example: curd setting
 row: You change | sucrose concentration | temperature
 row: You measure | % germination after 30 minutes | time for milk to set
 row: You keep the same | flower species, time, slide, temperature | milk volume, amount of starter, vessel
+```
+
+```ng-fill
+id: project-find-flaw
+title: Find the flaw in the plan
+cols: The plan | What is wrong
+row: 5% sugar on pea pollen, 10% on *Hibiscus* pollen | [[two things change: strength and flower]]
+row: One slide for each strength | [[no repeats, so a chance result looks real]]
+row: Milk set at 40 °C today, at 20 °C next week with old starter | [[the starter changed too]]
+row: "Pollen grew well at 10%" | [[no number: count and give a percentage]]
 ```
 
 **In one breath:** Aim → background → plan with one changing factor → repeat and record → tables and graph → conclusion and errors → file and a two-minute explanation.
@@ -86,11 +112,18 @@ prompt: List the parts of a practical-record write-up in order.
 
 ## The viva
 
-The viva checks that **you did the work and understand it**. Typical questions: What was your aim? Why did you choose this method? What did you keep constant? What would you change if you did it again? How is this linked to the syllabus? For experiments: the role of each reagent (HCl, aceto-carmine, sucrose, boric acid, detergent, chilled ethanol) and the formula you used.
+The viva checks that **you did the work and understand it**. Typical questions: What was your aim? Why did you choose this method? What did you keep constant? What was your **[[control|experimental-control]]**? What would you change if you did it again? How is this linked to the syllabus? For experiments: the role of each reagent (HCl, aceto-carmine, sucrose, boric acid, detergent, chilled ethanol) and the formula you used.
 
 :::tip Don't bluff
 If you do not know an answer, say so and say what you would check. Examiners mark honesty and understanding; a confident wrong answer costs more.
 :::
+
+```ng-explain
+id: viva-two-lines
+prompt: The examiner asks: "What was the control in your project, and why did you need it?" Answer for a curd project in three lines.
+lines: 3
+answer: One bowl of the same milk, at the same temperature, with no starter. If it does not set while the others do, the starter bacteria made the difference, not the warmth or the milk itself. Without it I could not be sure of the cause.
+```
 
 **In one breath:** Know your aim, method, constants, result and one improvement; know each reagent's role and each formula. Answer briefly and honestly.
 
@@ -119,5 +152,14 @@ prompt: What must you carry to the practical exam?
 :::tip Lab safety
 Warm HCl and stains gently and never boil them; keep the spirit lamp away from ethanol; wash hands after handling chemicals.
 :::
+
+```ng-fill
+id: exam-day-first
+title: What do you start first?
+cols: Two tasks on the slip | Start with
+row: Pollen germination · spotting | [[pollen: the slide needs 15–30 minutes]]
+row: Onion root squash · density sums | [[the root tip: it must soften and stain]]
+row: DNA isolation · writing the aim | [[write the aim while the protease works]]
+```
 
 **In one breath:** Carry signed record and project, pencil and ruler; read the slip; start the waiting steps first; write the table before readings; show the slide; one minute per spot; end with result, precautions and diagrams.

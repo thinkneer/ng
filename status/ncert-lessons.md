@@ -185,6 +185,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Run notes up to Biology ch-03 + ch-04 were folded into Lessons on 23 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **24 Dec 2026, Class 12 Biology ch-13 + practicals ch-14 to ch-19 (latest rules):** read the exercises against the notes even in a light pass: five of the ten questions had no answer on our page.
+- A practical is learnt by breaking it: "skip one step, predict the slide", "find the fault", "what do you start first?" beat a list of precautions.
+- Read a formula backwards for a second lesson: the species–area line, turned round, gives species lost against forest lost.
+- One area cut into 1, 4 and 25 pieces (64, 36, 0 km² of deep forest) explains fragmentation without a word.
+- Markdown is not read inside a raw `<aside>`: write `<i>…</i>` for species names there, never `*…*`.
+- YouTube oEmbed through WebFetch is rate-limited: fetch one or two ids per step, between other work.
 - **24 Dec 2026, Class 12 Biology ch-11 + ch-12 (latest rules):** a section that holds five interactions reads as a list; split into one section per interaction, each with its own check and nutshell. Add the new headings to `book.json` too.
 - In an `ng-figure` with numbered steps, list the parts in the same order: pin 3 must sit on step 3. Put the extra part (the raw material) last.
 - "What is seen → name the idea" separates release, exclusion, partitioning and interference better than four definitions.

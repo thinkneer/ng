@@ -2,20 +2,37 @@
 
 This is the kitchen-lab version of the first step of recombinant DNA technology (Ch 9: "isolation of the genetic material"). With soap, salt, an enzyme and cold alcohol you can see DNA as white threads and lift it out on a glass rod.
 
+:::tip You need from earlier
+- **DNA carries negative charge** on its [[phosphate groups|phosphate-group]] and is wound round [[histones|histone]] (Ch 5).
+- **Cell wall, cell membrane and nuclear membrane:** the barriers round the DNA (Class 9 Science).
+- **Enzymes act on one kind of molecule:** a [[protease]] digests protein, not DNA (Class 11).
+- **Isolation of genetic material:** lysis, purification, precipitation (Ch 9).
+:::
+
 ## Aim and principle
 
 **Aim.** To isolate DNA from available plant material such as spinach, green pea seeds, papaya or banana.
 
 **Principle.** DNA lies inside the nucleus, wrapped in membranes and bound to proteins. We remove these barriers one by one:
 - **Grinding** breaks the cell walls.
-- A **detergent** dissolves the lipid membranes (cell and nuclear membranes), releasing DNA.
+- A **[[detergent]]** dissolves the [[lipid]] membranes (cell and nuclear membranes), releasing DNA.
 - **Salt (NaCl)** supplies Na⁺ ions that neutralise the negative charge of DNA's phosphate groups, so the strands clump together and later come out of solution.
 - A **protease** (meat tenderiser or fresh pineapple or papaya juice) breaks down the **histones** and other proteins bound to DNA.
-- DNA is **insoluble in chilled ethanol**, so when cold ethanol is layered on top, DNA **precipitates as fine white threads**, which can be **spooled** on a glass rod.
+- DNA is **insoluble in chilled ethanol**, so when cold ethanol is layered on top, DNA **[[precipitates|precipitate]] as fine white threads**, which can be **[[spooled|spool]]** on a glass rod.
 
 :::tip Why "chilled"?
 Cold ethanol lowers the solubility of DNA further and slows enzymes that could break it, so more threads come out.
 :::
+
+```ng-fill
+id: dna-skip-step
+title: Leave one thing out
+cols: Left out | What happens
+row: Detergent | [[membranes stay whole; hardly any DNA is freed]]
+row: Salt | [[charged strands repel each other; few threads clump]]
+row: Protease | [[DNA stays mixed with proteins]]
+row: Chilled ethanol | [[DNA stays dissolved; nothing is seen]]
+```
 
 **In one breath:** Grind to break walls; detergent dissolves membranes; salt neutralises DNA's charge; protease removes histones; chilled ethanol makes DNA come out as white threads that you spool.
 
@@ -26,6 +43,13 @@ Cold ethanol lowers the solubility of DNA further and slows enzymes that could b
 - Extraction mixture: water + a little liquid detergent (or shampoo) + a pinch of table salt
 - Protease source: meat tenderiser, or fresh pineapple or papaya juice
 - Filter paper or muslin cloth, funnel; **ice-cold 95% ethanol** (or isopropanol), ice bath
+
+```ng-explain
+id: dna-explain-soap
+prompt: Washing-up liquid lifts oil off a plate. In two lines, use the same idea to say why it frees DNA from a cell.
+lines: 2
+answer: Membranes are made mainly of lipids, with proteins. Detergent surrounds lipid molecules and carries them into water, just as it does with oil, so the cell and nuclear membranes fall apart and the DNA is set free.
+```
 
 **In one breath:** Plant material, mortar and pestle, detergent–salt water, a protease, a filter, and ice-cold ethanol.
 
@@ -41,6 +65,14 @@ step: **Add the protease** (a pinch of meat tenderiser or a few drops of pineapp
 step: Pour some filtrate into a test tube and slowly run **ice-cold ethanol down the side** to form a layer on top (about equal volume).
 step: **Wait** without shaking: white, thread-like DNA appears at the boundary of the two layers.
 step: **Spool** the threads by gently twisting a glass rod at the boundary.
+```
+
+```ng-video
+id: dna-video
+title: DIY Science: How to Extract DNA from a Strawberry - University of Leicester
+youtube: https://www.youtube.com/watch?v=JofXXyFZn38
+channel: University of Leicester
+note: Same idea with another fruit. List the steps shown, then write beside each what it does to the cell.
 ```
 
 ```ng-figure
@@ -107,6 +139,15 @@ title: Kitchen proteases
 trick: **P**apaya, **P**ineapple, **P**owder
 meaning: Papain (papaya), bromelain (pineapple juice) and meat-tenderiser powder all digest the proteins (histones) bound to DNA.
 prompt: Name two kitchen sources of protease used in DNA isolation.
+```
+
+<aside class="side-note"><b>Side note:</b> One DNA molecule is only 2 nm wide, far too thin to see even with a school microscope. The threads you spool are many thousands of molecules clumped together, with some RNA and protein still caught in them. Laboratories purify them further before testing a patient's DNA or matching a sample.</aside>
+
+```ng-explain
+id: dna-explain-pure
+prompt: The examiner asks: "Is this white mass pure DNA, and why can you see it without a microscope?" Answer in three lines.
+lines: 3
+answer: No, it is crude DNA: some RNA and protein come out with it, because we used no RNase and only a kitchen protease. A single molecule is too thin to see. We see it because salt and chilled ethanol make a huge number of long molecules clump into threads.
 ```
 
 **In one breath:** Result: white DNA threads at the boundary, spooled on a rod. Precautions: ice-cold ethanol, pour slowly down the side, never shake, stir gently, spool gently.
