@@ -27,4 +27,17 @@ Route `#/ai` (Career → AI), for every member. App: `app/road.js` (state, teste
 - **22 Dec 2026 · Milestone 1 · Set up your workshop**: Python, VS Code, git; first line, first test (`count`), first commit. Drawn from Lecture 1 of `ng-llm`, with today's Python install manager (python.org made it the main Windows download; Lecture 1 still describes the older installer). The tokenizer of Lecture 1 is not in it.
 
 ## Next
-Nothing until Niyaz has passed the last milestone and asks. When he does: the first idea after set-up in the backbone is text as a line of numbers (the tokenizer already written in `ng-llm` Lecture 1). Keep this note here; never show it in the app.
+**Order approved by the admin, 24 Dec 2026** (one milestone a week, nine before late February). Still built one at a time, only when the admin has passed the last one and asks (`mile-<n>`). This list stays here: never show, name or count it in the app.
+
+| Milestone | Idea | Gate |
+| --- | --- | --- |
+| 2 | Text as a line of numbers: the Python basics it needs, and a tokenizer (reuse `ng-llm` Lecture 1) | Any text goes to numbers and back unchanged |
+| 3 | Counting what comes next: probability, Bayes, a bigram model | The counting model writes its first gibberish |
+| 4 | Vectors and matrices: dot product, rank, SVD | Multiply, project and find rank by hand, then check in NumPy |
+| 5 | Learning by going downhill: slopes, gradient descent | The fitted line matches the exact answer |
+| 6 | Yes or no: logistic regression, softmax, precision and recall | Explain a confusion matrix on paper |
+| 7 | Finding groups: K-means, PCA, regularisation | Plot the groups and defend the number chosen |
+| 8 | A neural network by hand: backpropagation | Hand-worked gradients match the code |
+| 9 | The same network in PyTorch | Accuracy and loss curves saved, each bend explained |
+
+Milestones 2 and 3 are the lightest and assume no Python. Maths and code grow from the milestone before, never from an outside course. After 9, the order follows the admin's live study and is added here when it is known.
