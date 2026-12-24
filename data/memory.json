@@ -1021,6 +1021,35 @@
     "Instead of counting every case with one or more, count the single case with **none** and subtract from 1."
    ],
    "prompt": "How do you find the probability of \"at least one\" quickly?"
+  },
+  {
+   "id": "act-dost",
+   "title": "Which one is the equivalence relation?",
+   "trick": "**P**arallel **P**asses all three",
+   "meaning": [
+    "Parallel lines are like classmates: I am in my own class, you are in mine if I am in yours, and a classmate of a classmate is a classmate.",
+    "Perpendicular passes only the middle test, symmetry."
+   ],
+   "prompt": "Which relation on lines is an equivalence relation, ∥ or ⊥?"
+  },
+  {
+   "id": "act-left-right",
+   "title": "Which side do I check?",
+   "trick": "**L**eft: **L**onely partners? **R**ight: **R**eached?",
+   "meaning": [
+    "Left side: does each string have a partner all to itself? Then one-one.",
+    "Right side: is every nail reached? Then onto."
+   ],
+   "prompt": "Which side of the string board tells you whether a function is onto?"
+  },
+  {
+   "id": "act-sides",
+   "title": "Which side do I check?",
+   "trick": "Which side do I check?",
+   "meaning": [
+    "Left for one-one, right for onto."
+   ],
+   "card": true
   }
  ],
  "maths/ch-07": [
@@ -5108,6 +5137,116 @@
     "**A**pron or lab coat, **G**oggles, **R**ecord (signed), **P**roject file, with the admit card on top."
    ],
    "prompt": "What four things go in the bag for the Chemistry practical?"
+  }
+ ],
+ "maths/ch-15": [
+  {
+   "id": "mir-ulta",
+   "title": "Function to inverse",
+   "trick": "**Ulta table, ulta graph**",
+   "meaning": [
+    "Turn the table round (swap the columns) and the graph turns over in y = x."
+   ],
+   "prompt": "How do you get the graph of an inverse from the table of the function?"
+  },
+  {
+   "id": "mir-434",
+   "title": "Which way: multiply or divide?",
+   "trick": "**log₁₀ is the chhota one**",
+   "meaning": [
+    "For x above 1 the graph of log₁₀ is lower. So log₁₀x is the smaller number: multiply ln x by 0.434, or divide it by 2.303."
+   ],
+   "prompt": "Is log₁₀x equal to 2.303 ln x or ln x ÷ 2.303?"
+  }
+ ],
+ "maths/ch-16": [
+  {
+   "id": "tp-pahad",
+   "title": "Hill or valley?",
+   "trick": "**Chadho phir utro: pahad. Utro phir chadho: ghaati.**",
+   "meaning": [
+    "Climb then go down (+ to −) = hill = local maximum.",
+    "Go down then climb (− to +) = valley = local minimum."
+   ],
+   "prompt": "Slope changes from minus to plus. Maximum or minimum?"
+  },
+  {
+   "id": "tp-kinare",
+   "title": "Do not forget the edges",
+   "trick": "**Kinare bhi dekho**",
+   "meaning": [
+    "On a closed interval look at the two end points as well as the flat points."
+   ],
+   "prompt": "Which points do people forget when they look for an absolute maximum?"
+  }
+ ],
+ "maths/ch-17": [
+  {
+   "id": "bs-aadha",
+   "title": "Which ordinates are halved?",
+   "trick": "**Kone waale aadhe**",
+   "meaning": [
+    "The two end ordinates are used by one strip each, so they count half. All the middle ones are shared by two strips and count full."
+   ],
+   "prompt": "In the trapezium rule, which ordinates are multiplied by ½?"
+  },
+  {
+   "id": "bs-char-baar",
+   "title": "The box from a square sheet",
+   "trick": "**Chhatha hissa kaato**",
+   "meaning": [
+    "From a square sheet of side s cut s/6 from each corner."
+   ],
+   "prompt": "Best corner cut for an open box from a square sheet of side s?"
+  },
+  {
+   "id": "bs-chhatha",
+   "title": "Square sheet, best cut",
+   "trick": "Square sheet, best cut",
+   "meaning": [
+    "Chhatha hissa kaato: one sixth of the side."
+   ],
+   "card": true
+  }
+ ],
+ "maths/ch-18": [
+  {
+   "id": "sp-kaato",
+   "title": "What does \"given B\" do?",
+   "trick": "**Given B? Baaki sab band.**",
+   "meaning": [
+    "Close everything outside B. The squares of B are the new sample space."
+   ],
+   "prompt": "What is the new sample space in P(A | B)?"
+  },
+  {
+   "id": "sp-dono",
+   "title": "The shortest join of two skew lines",
+   "trick": "**Dono se nabbe**",
+   "meaning": [
+    "It makes 90° with both lines, not with the table."
+   ],
+   "prompt": "What angle does the shortest join make with each skew line?"
+  }
+ ],
+ "maths/ch-19": [
+  {
+   "id": "fl-seven",
+   "title": "The seven headings",
+   "trick": "**A**mma **M**akes **M**asala; **S**he **W**ants **R**ice **U**rgently",
+   "meaning": [
+    "**A**im · **M**aterial · **M**ade · **S**aw · **W**hy · **R**esult · **U**sed where."
+   ],
+   "prompt": "Name the seven headings of an activity page in order."
+  },
+  {
+   "id": "fl-dikhaya",
+   "title": "Verify or prove?",
+   "trick": "**Kainchi dikhati hai, kalam sabit karti hai**",
+   "meaning": [
+    "Scissors show it for a few cases; the pen proves it for all."
+   ],
+   "prompt": "What is the difference between verifying and proving?"
   }
  ],
  "biology/ch-01": [

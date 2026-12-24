@@ -1,0 +1,95 @@
+[
+  {
+    "id": "tp-hole",
+    "kind": "figure",
+    "title": "A line with a hole",
+    "svg": "ref: notes#tp-hole",
+    "back": "Limit 6, value 4: not continuous. Put f(3) = 6 to fix it.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-limit-value",
+    "kind": "compare",
+    "title": "Limit or value?",
+    "tex": "\\begin{gathered}\\text{limit: nearby}\\\\[5pt]\\text{value: at the point}\\end{gathered}",
+    "back": "Continuous when the two are equal.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-steps",
+    "kind": "figure",
+    "title": "Shrinking steps",
+    "svg": "ref: notes#tp-steps",
+    "back": "Δy goes to 0; Δy ÷ Δx goes to the slope.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-tangents",
+    "kind": "figure",
+    "title": "Read the angle",
+    "svg": "ref: notes#tp-tangents",
+    "back": "Obtuse: falling. Acute: rising.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-wire",
+    "kind": "figure",
+    "title": "Five flat places",
+    "svg": "ref: notes#tp-wire",
+    "back": "A and B valleys, C and D hills, P only pauses.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-pahad",
+    "kind": "mnemonic",
+    "title": "Hill or valley?",
+    "tex": "\\begin{gathered}+\\ \\text{to}\\ -:\\ \\text{pahad}\\\\[5pt]-\\ \\text{to}\\ +:\\ \\text{ghaati}\\end{gathered}",
+    "back": "Climb then go down: hill, a local maximum.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-interval",
+    "kind": "figure",
+    "title": "The edge can win",
+    "svg": "ref: notes#tp-interval",
+    "back": "f(−1) = 3 is a hill, but f(2.5) = 9.125 is higher.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "activity"
+    ]
+  },
+  {
+    "id": "tp-absolute",
+    "kind": "process",
+    "title": "Absolute maximum",
+    "tex": "\\begin{gathered}f'(x)=0\\\\[5pt]\\downarrow\\\\[5pt]\\text{add both ends}\\\\[5pt]\\downarrow\\\\[5pt]\\text{compare values}\\end{gathered}",
+    "back": "Largest value wins, wherever it stands.",
+    "stars": 3,
+    "tags": [
+      "activity"
+    ]
+  }
+]
