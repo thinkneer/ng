@@ -15,7 +15,7 @@ const LEADS = {
   feynman: 'For physics, engineering and teaching',
   ielts: 'For a place at a university that teaches in English',
 };
-const LOOK = { ai: ['sparkle', '4C5FA8'], economics: ['progress', '2E6B4F'], management: ['layers', '7A3E57'], hvac: ['settings', '0E7C86'], feynman: ['book', 'A24B2A'], ielts: ['note', '6B4A8C'] };
+const LOOK = { ai: ['sparkle', '1B7A43'], economics: ['progress', '2E6B4F'], management: ['layers', '7A3E57'], hvac: ['settings', '0E7C86'], feynman: ['book', 'A24B2A'], ielts: ['note', '6B4A8C'] };
 
 export async function career() {
   const s = store.settings, idx = await data.index();

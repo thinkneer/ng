@@ -1,12 +1,12 @@
 // The AI road (#/ai): a drawn road with a kilometre stone at each milestone, and the milestone the reader is on.
-// #/ai/<mile> = its five steps, #/ai/<mile>/<step> = one step. Rules and state: app/road.js. The drawing is two tiles
-// (scripts/art/ai-road.py): the horizon, then one stretch per milestone, the newest nearest the horizon.
+// #/ai/<mile> = its five steps, #/ai/<mile>/<step> = one step. Rules and state: app/road.js. The drawing (scripts/art/ai-road.py): the
+// horizon, then one stretch per milestone, the newest nearest the horizon, and the traveller on the latest one.
 import { html, raw, icon, largeTitle, esc, haptic, emptyState } from '../ui.js';
 import { store } from '../store.js';
 import { classLocked } from '../access.js';
 import { ROAD, STEPS, loadRoad, mileState, onRoad, ahead, finish, setTicks, ask, mileHref, mileParts } from '../road.js';
 
-const UNIT = '4C5FA8';
+const UNIT = '1B7A43';
 const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
 const text = (path) => fetch(path, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`${r.status} ${path}`); return r.text(); });
 const art = (name) => text(`${ROAD}/art/${name}.svg`).catch(() => ''); // without the drawing the page still works
@@ -27,8 +27,8 @@ export async function road() {
   const r = await loadRoad();
   const seen = onRoad(r), cur = seen[seen.length - 1], st = mileState(cur.id), next = ahead(r);
   const scenes = [...new Set(seen.map((m) => m.scene))];
-  const [horizon, ...tiles] = await Promise.all([art('horizon'), ...scenes.map(art)]);
-  const tile = (m) => `<div class="road__tile">${tiles[scenes.indexOf(m.scene)]}${stone(m, m === cur && !st.passed)}</div>`;
+  const [horizon, walker, ...tiles] = await Promise.all([art('horizon'), art('traveller'), ...scenes.map(art)]);
+  const tile = (m) => `<div class="road__tile">${tiles[scenes.indexOf(m.scene)]}${m === cur ? `<span class="road__walker" aria-hidden="true">${walker}</span>` : ''}${stone(m, m === cur && !st.passed)}</div>`;
   const step = STEPS.find((s) => s.id === st.next), begun = STEPS.some((s) => st.done[s.id]);
   const passed = seen.filter((m) => mileState(m.id).passed);
   const mine = store.settings.class === 'ai';
@@ -45,6 +45,7 @@ export async function road() {
       ${!mine && !classLocked() ? raw(`<p class="mt-6"><button class="btn btn--ghost btn--sm" type="button" data-choose>Make AI my class</button></p>`) : ''}
       <div data-admin></div>`,
     mount(el) {
+      setTimeout(() => el.querySelector('.road')?.classList.add('is-still'), 40000); // the rain settles: a picture, not a loop
       el.querySelector('[data-choose]')?.addEventListener('click', () => { store.setSettings({ class: 'ai', stream: 'general', subjects: [] }); haptic('success'); again(); });
       if (next) aheadBox(el.querySelector('[data-ahead]'), next);
       adminTools(el.querySelector('[data-admin]'), cur);
