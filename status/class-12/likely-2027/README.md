@@ -24,8 +24,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] physics ch-04 Moving Charges and Magnetism
 - [x] physics ch-05 Magnetism and Matter
 - [x] physics ch-06 Electromagnetic Induction
-- [ ] physics ch-07 Alternating Current
-- [ ] physics ch-08 Electromagnetic Waves
+- [x] physics ch-07 Alternating Current
+- [x] physics ch-08 Electromagnetic Waves
 - [ ] physics ch-09 Ray Optics and Optical Instruments
 - [ ] physics ch-10 Wave Optics
 - [ ] physics ch-11 Dual Nature of Radiation and Matter
