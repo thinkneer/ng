@@ -15,7 +15,9 @@
         "2025",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "Z = √(R² + (XL − XC)²); tan φ = (XL − XC)/R; resonance when XL = XC, at ω₀ = 1/√(LC)",
+      "practice": "phy-07-q10"
     },
     {
       "id": "lk-02",
@@ -31,11 +33,12 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "1000 rad/s; 5 A; 500 W"
+      "answer": "1000 rad/s; 5 A; 500 W",
+      "practice": "phy-07-q11"
     },
     {
       "id": "lk-03",
-      "ask": "Draw a step-up transformer, give its principle and voltage ratio, and list four energy losses. A 90% efficient transformer gives 2.2 kW at 220 V from a 2200 V line: find the primary current.",
+      "ask": "Draw a labelled step-up transformer, state its principle, obtain the voltage ratio and list four energy losses. A 90% efficient step-down transformer on a 2200 V line delivers 2.2 kW at 220 V: find the primary current.",
       "marks": "3 or 5",
       "seen": [
         "2018",
@@ -47,16 +50,19 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "1.1 A"
+      "answer": "Vs/Vp = Ns/Np; 1.1 A (input power 2.2 kW ÷ 0.9 = 2.44 kW)",
+      "practice": "phy-07-q12"
     },
     {
       "id": "lk-04",
-      "ask": "MCQ: what happens to the reactance, or to the voltage across L, when frequency or capacitance is changed or one part is shorted?",
+      "ask": "MCQ: a voltmeter reads 80 V across each of R, L and C in a series circuit on an a.c. source. The capacitor is then shorted. What does it read across L? (The other usual form: what happens to the reactance when the frequency or the capacitance is changed.)",
       "marks": "1",
       "seen": [
         "2026"
       ],
-      "stars": 1
+      "stars": 1,
+      "answer": "80/√2, about 57 V",
+      "practice": "phy-07-q13"
     }
   ]
 }

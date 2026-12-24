@@ -266,5 +266,122 @@
       }
     ],
     "topic": "Series LCR circuit: impedance and phase"
+  },
+  {
+    "id": "phy-07-q10",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A resistor $R$, an inductor $L$ and a capacitor $C$ are joined in series to a source $v=v_m\\sin\\omega t$.<br>(a) Draw a phasor diagram and use it to derive the impedance of the circuit and the phase angle between the voltage and the current. [3]<br>(b) Draw a graph of the current against $\\omega$. State the condition for resonance and find the resonant angular frequency. [2]",
+    "hint": "The current is the same in all three parts, so draw it first. Then place each voltage in phase with it, a quarter cycle ahead or a quarter cycle behind, and add them like vectors.",
+    "model_answer": "*How much to write: about 14 lines with a phasor diagram and a graph · 9 minutes*\n\n**(a)** In a series circuit the <u>same current $I$</u> flows through $R$, $L$ and $C$, so $I$ is the reference phasor.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 236\" role=\"img\" aria-label=\"Phasor diagram of a series LCR circuit: VR along the current I, VL up, VC down, and the resultant V at angle phi\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke=\"currentColor\" d=\"M70,160L291.0,160.0\" stroke-width=\"1.4\"/><path fill=\"currentColor\" stroke=\"none\" d=\"M300,160L291.0,164.6L291.0,155.4Z\"/><path class=\"u\" d=\"M70,160L209.0,160.0\" stroke-width=\"2.4\"/><path class=\"uf\" fill=\"currentColor\" stroke=\"none\" d=\"M220,160L209.0,164.6L209.0,155.4Z\"/><path class=\"u\" d=\"M70,160L70.0,35.0\" stroke-width=\"2.4\"/><path class=\"uf\" fill=\"currentColor\" stroke=\"none\" d=\"M70,24L74.6,35.0L65.4,35.0Z\"/><path class=\"u\" d=\"M70,160L70.0,205.0\" stroke-width=\"2.4\"/><path class=\"uf\" fill=\"currentColor\" stroke=\"none\" d=\"M70,216L65.4,205.0L74.6,205.0Z\"/><path d=\"M70,80H220V160\" stroke-dasharray=\"4 3\" stroke-width=\"1.1\"/><path stroke=\"#E0B400\" d=\"M70,160L208.5,86.1\" stroke-width=\"3\"/><path fill=\"#E0B400\" stroke=\"none\" d=\"M220,80L210.7,90.2L206.4,82.1Z\"/><path d=\"M112,160A42,42 0 0 0 107,140.2\"/><path d=\"M64,80H76\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"306\" y=\"165\" text-anchor=\"start\">I</text><text x=\"212\" y=\"180\" text-anchor=\"middle\">V<tspan font-size=\"10\" dy=\"3\">R</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"60\" y=\"32\" text-anchor=\"end\">V<tspan font-size=\"10\" dy=\"3\">L</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"60\" y=\"214\" text-anchor=\"end\">V<tspan font-size=\"10\" dy=\"3\">C</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"60\" y=\"85\" text-anchor=\"end\" font-size=\"13\">V<tspan font-size=\"10\" dy=\"3\">L</tspan><tspan dy=\"-3\"> − V</tspan><tspan font-size=\"10\" dy=\"3\">C</tspan></text><text x=\"228\" y=\"78\" text-anchor=\"start\" font-weight=\"bold\">V</text><text x=\"118\" y=\"152\" text-anchor=\"start\">φ</text></g></svg>\n<figcaption>Phasor diagram drawn for V<sub>L</sub> greater than V<sub>C</sub>. The source voltage V leads the current I by φ.</figcaption>\n</figure>\n\n- $V_R=IR$, <u>in phase</u> with $I$\n- $V_L=IX_L$, <u>leads</u> $I$ by $90^\\circ$ ($X_L=\\omega L$)\n- $V_C=IX_C$, <u>lags</u> $I$ by $90^\\circ$ ($X_C=1/\\omega C$)\n\n$V_L$ and $V_C$ point opposite ways, so together they give $V_L-V_C$. By Pythagoras:\n\n$$V^2=V_R^2+(V_L-V_C)^2$$\n\n$$V^2=I^2\\left[R^2+(X_L-X_C)^2\\right]$$\n\nImpedance is $Z=V/I$:\n\n$$\\boxed{Z=\\sqrt{R^2+(X_L-X_C)^2}}$$\n\nFrom the same triangle:\n\n$$\\tan\\phi=\\frac{V_L-V_C}{V_R}$$\n\n$$\\boxed{\\tan\\phi=\\frac{X_L-X_C}{R}}$$\n\nIf $X_L>X_C$ the voltage leads the current; if $X_C>X_L$ it lags.\n\n**(b)** Since $I=V/Z$, the current is largest where $Z$ is smallest.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Current against angular frequency for a series LCR circuit, with a sharp peak for small R and a lower, broader peak for large R\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,140H340M40,140V16\"/><path d=\"M344,140l-8,-3.6v7.2zM40,12l-3.6,8h7.2z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M83.8,129.2L86.8,128.2L89.8,127.2L92.9,126.1L95.9,124.9L99.0,123.6L102.0,122.3L105.1,120.8L108.1,119.2L111.2,117.5L114.2,115.6L117.3,113.5L120.3,111.2L123.4,108.6L126.4,105.7L129.5,102.4L132.5,98.7L135.5,94.4L138.6,89.5L141.6,83.9L144.7,77.4L147.7,69.9L150.8,61.6L153.8,52.7L156.9,43.9L159.9,36.5L163.0,31.8L166.0,31.1L169.1,34.3L172.1,40.2L175.2,47.5L178.2,55.0L181.2,62.1L184.3,68.5L187.3,74.2L190.4,79.1L193.4,83.5L196.5,87.3L199.5,90.6L202.6,93.6L205.6,96.2L208.7,98.5L211.7,100.6L214.8,102.5L217.8,104.2L220.9,105.7L223.9,107.1L227.0,108.4L230.0,109.6L233.0,110.7L236.1,111.7L239.1,112.7L242.2,113.5L245.2,114.3L248.3,115.1L251.3,115.8L254.4,116.5L257.4,117.1L260.5,117.7L263.5,118.3L266.6,118.8L269.6,119.3L272.7,119.8L275.7,120.2L278.8,120.6L281.8,121.1L284.8,121.4L287.9,121.8L290.9,122.2L294.0,122.5L297.0,122.8L300.1,123.2L303.1,123.5L306.2,123.8L309.2,124.0L312.3,124.3L315.3,124.6L318.4,124.8L321.4,125.1L324.5,125.3L327.5,125.5\" stroke-width=\"2.2\"/><path d=\"M83.8,129.5L86.8,128.6L89.8,127.6L92.9,126.6L95.9,125.6L99.0,124.6L102.0,123.4L105.1,122.3L108.1,121.0L111.2,119.7L114.2,118.4L117.3,117.0L120.3,115.5L123.4,114.0L126.4,112.4L129.5,110.8L132.5,109.1L135.5,107.4L138.6,105.8L141.6,104.1L144.7,102.6L147.7,101.2L150.8,99.9L153.8,98.9L156.9,98.1L159.9,97.5L163.0,97.2L166.0,97.2L169.1,97.4L172.1,97.8L175.2,98.4L178.2,99.1L181.2,100.0L184.3,101.0L187.3,102.0L190.4,103.0L193.4,104.0L196.5,105.1L199.5,106.1L202.6,107.1L205.6,108.1L208.7,109.0L211.7,109.9L214.8,110.8L217.8,111.6L220.9,112.4L223.9,113.1L227.0,113.9L230.0,114.5L233.0,115.2L236.1,115.8L239.1,116.4L242.2,117.0L245.2,117.5L248.3,118.0L251.3,118.5L254.4,119.0L257.4,119.4L260.5,119.9L263.5,120.3L266.6,120.7L269.6,121.1L272.7,121.4L275.7,121.8L278.8,122.1L281.8,122.4L284.8,122.8L287.9,123.1L290.9,123.4L294.0,123.6L297.0,123.9L300.1,124.2L303.1,124.4L306.2,124.7L309.2,124.9L312.3,125.1L315.3,125.3L318.4,125.6L321.4,125.8L324.5,126.0L327.5,126.2\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M165,140V30.9\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"24\" text-anchor=\"end\" font-style=\"italic\">I</text><text x=\"346\" y=\"158\" text-anchor=\"end\" font-style=\"italic\">ω</text><text x=\"165\" y=\"158\" text-anchor=\"middle\">ω₀ = 1/√(LC)</text><text x=\"186\" y=\"44\">small R: tall, sharp</text><text x=\"222\" y=\"96\">large R: low, broad</text><text x=\"96\" y=\"177\" text-anchor=\"middle\" font-size=\"12\">X<tspan font-size=\"10\" dy=\"3\">C</tspan><tspan dy=\"-3\"> &gt; X</tspan><tspan font-size=\"10\" dy=\"3\">L</tspan></text><text x=\"250\" y=\"177\" text-anchor=\"middle\" font-size=\"12\">X<tspan font-size=\"10\" dy=\"3\">L</tspan><tspan dy=\"-3\"> &gt; X</tspan><tspan font-size=\"10\" dy=\"3\">C</tspan></text></g></svg>\n<figcaption>The current peaks at ω₀. The peak is taller and sharper when R is small.</figcaption>\n</figure>\n\n**Condition for resonance:** the reactances are equal, <u>$X_L=X_C$</u>.\n\n$$\\omega_0L=\\frac{1}{\\omega_0C}$$\n\n$$\\boxed{\\omega_0=\\frac{1}{\\sqrt{LC}}}$$\n\n<mark>At resonance Z = R (its least value), the current is V/R (its greatest value), and φ = 0.</mark>\n\n:::tip Your answer must contain\n- a phasor diagram with $I$, $V_R$, $V_L$, $V_C$, $V$ and $\\phi$ <u>all labelled</u>\n- the line $V^2=V_R^2+(V_L-V_C)^2$ before $Z$\n- $\\tan\\phi$ with lead or lag stated\n- a graph with axes $I$ and $\\omega$, and $\\omega_0$ marked under the peak\n- the condition $X_L=X_C$\n:::\n\n**Marks are lost for:** adding $V_R$, $V_L$ and $V_C$ like plain numbers; a phasor diagram without arrows or labels; a curve with no $\\omega_0$ marked.",
+    "scheme": [
+      {
+        "step": "Phasor diagram: $V_R$ along $I$, $V_L$ ahead by $90^\\circ$, $V_C$ behind by $90^\\circ$, resultant $V$ at angle $\\phi$.",
+        "marks": 1
+      },
+      {
+        "step": "$V^2=V_R^2+(V_L-V_C)^2$, so $Z=\\sqrt{R^2+(X_L-X_C)^2}$.",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan\\phi=\\dfrac{X_L-X_C}{R}$; $V$ leads $I$ if $X_L>X_C$, lags if $X_C>X_L$.",
+        "marks": 1
+      },
+      {
+        "step": "Graph of $I$ against $\\omega$ with one peak at $\\omega_0$, axes labelled.",
+        "marks": 1
+      },
+      {
+        "step": "Resonance when $X_L=X_C$, so $\\omega_0=\\dfrac{1}{\\sqrt{LC}}$.",
+        "marks": 1
+      }
+    ],
+    "topic": "Series LCR"
+  },
+  {
+    "id": "phy-07-q11",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A 20 Ω resistor, a 0.1 H inductor and a 10 µF capacitor are connected in series to a 100 V (rms) source whose frequency can be varied. Find (i) the angular frequency at which the current is greatest, (ii) this greatest rms current, (iii) the average power used at this frequency.",
+    "hint": "The current is greatest when the two reactances cancel. Think about what is then left of the impedance.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**Given:** $R=20\\ \\Omega$, $L=0.1$ H, $C=10\\times10^{-6}$ F, $V=100$ V (rms)<br>\n**To find:** $\\omega_0$, $I$ and $P$ at resonance\n\n**(i)** The current is greatest at <u>resonance</u>, when $X_L=X_C$:\n\n$$\\omega_0=\\frac{1}{\\sqrt{LC}}$$\n\n$$\\omega_0=\\frac{1}{\\sqrt{0.1\\times10\\times10^{-6}}}=\\frac{1}{10^{-3}}$$\n\n$$\\boxed{\\omega_0=1000\\ \\text{rad s}^{-1}}$$\n\n**(ii)** <mark>At resonance the reactances cancel, so Z = R = 20 Ω.</mark>\n\n$$I=\\frac{V}{R}=\\frac{100}{20}$$\n\n$$\\boxed{I=5\\ \\text{A}}$$\n\n**(iii)** At resonance $\\phi=0$, so the <u>power factor</u> $\\cos\\phi=1$:\n\n$$P=VI\\cos\\phi=100\\times5\\times1$$\n\n$$\\boxed{P=500\\ \\text{W}}$$\n\nCheck: $I^2R=5^2\\times20=500$ W.\n\n:::tip Your answer must contain\n- the microfarad changed to $10^{-6}$ F\n- the reason $Z=R$, not only $I=V/R$\n- $\\cos\\phi=1$ stated before the power\n- units rad s⁻¹, A and W\n:::\n\n**Marks are lost for:** giving $\\nu_0$ (about 159 Hz) when the angular frequency is asked; leaving out $10^{-6}$; using $100\\sqrt2$ V, since 100 V is already the rms value.",
+    "scheme": [
+      {
+        "step": "(i) $\\omega_0=\\dfrac{1}{\\sqrt{LC}}=1000$ rad s⁻¹.",
+        "marks": 1
+      },
+      {
+        "step": "(ii) At resonance $Z=R$, so $I=V/R=100/20=5$ A.",
+        "marks": 1
+      },
+      {
+        "step": "(iii) $\\cos\\phi=1$; $P=VI=500$ W (or $I^2R$).",
+        "marks": 1
+      }
+    ],
+    "topic": "Resonance"
+  },
+  {
+    "id": "phy-07-q12",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Draw a labelled diagram of a step-up transformer. State its principle and obtain the ratio of the secondary voltage to the primary voltage in terms of the number of turns. [2½]<br>(b) List four causes of energy loss in a real transformer. [1]<br>(c) A step-down transformer that is 90% efficient is connected to a 2200 V line and delivers 2.2 kW at 220 V. Find the current in its primary. [1½]",
+    "hint": "For (a), the same changing flux passes through every turn of both coils. For (c), decide first whether 2.2 kW is the input power or the output power.",
+    "model_answer": "*How much to write: about 14 lines with a labelled diagram · 9 minutes*\n\n**(a) Diagram:**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Step-up transformer: few primary turns and many secondary turns on a laminated soft-iron core\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"2.2\" d=\"M90,36H270V172H90Z\"/><path stroke-width=\"2.2\" d=\"M126,72H234V136H126Z\"/><path stroke-width=\"0.7\" d=\"M99,45H261V163H99Z\"/><path stroke-width=\"0.7\" d=\"M108,54H252V154H108Z\"/><path stroke-width=\"0.7\" d=\"M117,63H243V145H117Z\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M89,75.2L127,84.8\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M89,91.2L127,100.8\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M89,107.2L127,116.8\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M89,123.2L127,132.8\"/><path class=\"u\" stroke-width=\"1.6\" d=\"M89,75.2H57M89,123.2H57\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,62.0L271,67.8\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,71.7L271,77.6\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,81.5L271,87.4\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,91.3L271,97.2\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,101.1L271,106.9\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,110.8L271,116.7\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,120.6L271,126.5\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,130.4L271,136.3\"/><path class=\"u\" stroke-width=\"2.2\" d=\"M233,140.2L271,146.0\"/><path class=\"u\" stroke-width=\"1.6\" d=\"M271,67.8H303M271,146.0H303\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"96.2\" text-anchor=\"middle\">a.c.</text><text x=\"30\" y=\"113.2\" text-anchor=\"middle\">in, V<tspan font-size=\"10\" dy=\"3\">p</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"332\" y=\"103.93333333333334\" text-anchor=\"middle\">a.c.</text><text x=\"332\" y=\"120.93333333333334\" text-anchor=\"middle\">out, V<tspan font-size=\"10\" dy=\"3\">s</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"108\" y=\"196\" text-anchor=\"middle\">primary, N<tspan font-size=\"10\" dy=\"3\">p</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"252\" y=\"196\" text-anchor=\"middle\">secondary, N<tspan font-size=\"10\" dy=\"3\">s</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"180\" y=\"22\" text-anchor=\"middle\">laminated soft-iron core</text></g></svg>\n<figcaption>Step-up transformer: the secondary has more turns than the primary, on the same laminated soft-iron core.</figcaption>\n</figure>\n\n**Principle:** <u>mutual induction</u>. An alternating current in the primary makes a changing flux in the core, and this flux induces an emf in the secondary.\n\n**Voltage ratio:** with no flux leakage, the <u>same flux $\\Phi$ links every turn</u> of both coils:\n\n$$\\varepsilon_p=-N_p\\frac{d\\Phi}{dt}$$\n\n$$\\varepsilon_s=-N_s\\frac{d\\Phi}{dt}$$\n\nThe windings have negligible resistance, so $V_p=\\varepsilon_p$ and $V_s=\\varepsilon_s$ in size. Dividing:\n\n$$\\boxed{\\frac{V_s}{V_p}=\\frac{N_s}{N_p}}$$\n\nStep-up: $N_s>N_p$, so $V_s>V_p$.\n\n**(b) Energy losses:**\n\n1. <u>Flux leakage</u>: some flux of the primary misses the secondary.\n2. <u>Copper loss</u>: $I^2R$ heating of the windings.\n3. <u>Eddy currents</u>: they heat the iron core.\n4. <u>Hysteresis</u>: the core is magnetised and demagnetised in every cycle.\n\n**(c) Given:** $\\eta=90\\%=0.9$, $P_\\text{out}=2200$ W, $V_p=2200$ V<br>\n**To find:** $I_p$\n\n$$\\eta=\\frac{P_\\text{out}}{P_\\text{in}}$$\n\n$$P_\\text{in}=\\frac{2200}{0.9}=2444\\ \\text{W}$$\n\n<mark>The primary must supply the output and the losses, so the input power is greater than 2.2 kW.</mark>\n\n$$I_p=\\frac{P_\\text{in}}{V_p}=\\frac{2444}{2200}$$\n\n$$\\boxed{I_p\\approx1.1\\ \\text{A}}$$\n\n:::tip Your answer must contain\n- a diagram with <u>core, primary, secondary, input and output</u>, and more turns on the secondary\n- the principle: <u>mutual induction</u>\n- \"same flux through every turn\" before the ratio\n- four losses by name\n- efficiency = output ÷ input\n:::\n\n**Marks are lost for:** equal turns drawn on both coils; multiplying 2200 W by 0.9 (that gives 0.9 A); using $V_sI_s=V_pI_p$, which holds only for an ideal transformer.",
+    "scheme": [
+      {
+        "step": "(a) Labelled diagram: primary, secondary with more turns, laminated soft-iron core.",
+        "marks": 1
+      },
+      {
+        "step": "Principle: mutual induction.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon_p=-N_p\\dfrac{d\\Phi}{dt}$, $\\varepsilon_s=-N_s\\dfrac{d\\Phi}{dt}$, so $\\dfrac{V_s}{V_p}=\\dfrac{N_s}{N_p}$.",
+        "marks": 1
+      },
+      {
+        "step": "(b) Flux leakage, copper loss, eddy currents, hysteresis (any two: half).",
+        "marks": 1
+      },
+      {
+        "step": "(c) $P_\\text{in}=\\dfrac{P_\\text{out}}{\\eta}=\\dfrac{2200}{0.9}=2444$ W.",
+        "marks": 1
+      },
+      {
+        "step": "$I_p=\\dfrac{2444}{2200}\\approx1.1$ A.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Transformer"
+  },
+  {
+    "id": "phy-07-q13",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "A resistor, an inductor and a capacitor are joined in series to an a.c. source of fixed voltage and frequency. A voltmeter reads 80 V across each of them in turn. The capacitor is now shorted with a thick wire. The voltmeter reading across the inductor becomes about",
+    "options": [
+      "40 V",
+      "57 V",
+      "80 V",
+      "113 V"
+    ],
+    "answer": "B",
+    "hint": "Equal readings tell you two things: how the reactance of the inductor compares with R, and what the source voltage is.",
+    "model_answer": "**(B) 57 V**\n\nEqual readings with the same current mean $X_L=X_C=R$. $V_L$ and $V_C$ cancel, so the <u>source voltage is 80 V</u>.\n\nWith $C$ shorted, only $R$ and $L$ share the 80 V, a quarter cycle apart:\n\n$$V_R^2+V_L^2=80^2,\\quad V_R=V_L$$\n\n$$V_L=\\frac{80}{\\sqrt2}\\approx57\\ \\text{V}$$\n\n<mark>Before: resonance, Z = R. After: Z = √2 R, so the current falls and V<sub>L</sub> falls with it.</mark>\n\n**Trap:** 40 V comes from halving 80 V, as if the two voltages were in phase.",
+    "topic": "Resonance"
   }
 ]

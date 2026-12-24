@@ -673,5 +673,83 @@
       }
     ],
     "topic": "Sources of EM waves"
+  },
+  {
+    "id": "phy-08-q26",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Name the electromagnetic wave used in each of the following: (a) radar, (b) LASIK eye surgery, (c) checking for a fractured bone, (d) the remote control of a TV. Give the wavelength range of each wave and one more use of it.",
+    "hint": "Put the four in order along the spectrum first. Two of them have wavelengths longer than visible light and two have shorter ones.",
+    "model_answer": "*How much to write: four short entries, each with wave, range and use · 5 minutes*\n\n**(a) Radar: <u>microwaves</u>**\n- Wavelength: 0.1 m to 1 mm\n- Another use: heating food in a microwave oven\n\n**(b) LASIK eye surgery: <u>ultraviolet rays</u>**\n- Wavelength: 400 nm to 1 nm\n- Another use: killing germs in water purifiers\n\n**(c) Fractured bone: <u>X-rays</u>**\n- Wavelength: 1 nm to $10^{-3}$ nm\n- Another use: destroying the cells of some cancers\n\n**(d) TV remote: <u>infrared rays</u>**\n- Wavelength: 1 mm to 700 nm\n- Another use: heat lamps in physiotherapy\n\n<mark>Longest to shortest wavelength: microwaves, infrared, ultraviolet, X-rays.</mark>\n\n:::tip Your answer must contain\n- the name of the <u>wave</u>, not only the device\n- a range with its <u>unit</u> (m, mm or nm) for each\n- a use different from the one in the question\n:::\n\n**Marks are lost for:** \"laser\" or \"light\" in place of ultraviolet for (b); repeating the use given in the question; ranges without units. The bands overlap a little, so nearby values are accepted.",
+    "scheme": [
+      {
+        "step": "(a) microwaves, (b) ultraviolet, (c) X-rays, (d) infrared (¼ each).",
+        "marks": 1
+      },
+      {
+        "step": "Ranges: 0.1 m–1 mm; 400 nm–1 nm; 1 nm–$10^{-3}$ nm; 1 mm–700 nm (¼ each).",
+        "marks": 1
+      },
+      {
+        "step": "One more correct use of each wave (¼ each).",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q27",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "What is displacement current? Show that, while a parallel-plate capacitor is being charged, the displacement current between its plates equals the conduction current in the connecting wires. Write the Ampere–Maxwell law.",
+    "hint": "Write the electric flux between the plates in terms of the charge on them, then ask how fast it changes.",
+    "model_answer": "*How much to write: about 9 lines with a small sketch · 5 minutes*\n\n**Displacement current** is the current due to a <u>changing electric field</u> (a changing electric flux). No charge flows across the gap:\n\n$$i_d=\\varepsilon_0\\frac{d\\Phi_E}{dt}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 168\" role=\"img\" aria-label=\"Displacement current in the gap of a charging capacitor\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,90L140,90\" stroke-width=\"1.8\"/><path d=\"M220,90L340,90\" stroke-width=\"1.8\"/><path d=\"M140,40L140,140\" stroke-width=\"3\"/><path d=\"M220,40L220,140\" stroke-width=\"3\"/><path d=\"M60,80L100,80\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M100,80L94.5,82.4L94.5,77.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M260,80L300,80\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M300,80L294.5,82.4L294.5,77.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path class=\"u\" d=\"M146,55L214,55\" stroke-dasharray=\"4 3\"/><path class=\"uf\" fill=\"currentColor\" d=\"M214,55L210.3,56.6L210.3,53.4Z\" stroke=\"none\"/><path class=\"u\" d=\"M146,75L214,75\" stroke-dasharray=\"4 3\"/><path class=\"uf\" fill=\"currentColor\" d=\"M214,75L210.3,76.6L210.3,73.4Z\" stroke=\"none\"/><path class=\"u\" d=\"M146,105L214,105\" stroke-dasharray=\"4 3\"/><path class=\"uf\" fill=\"currentColor\" d=\"M214,105L210.3,106.6L210.3,103.4Z\" stroke=\"none\"/><path class=\"u\" d=\"M146,125L214,125\" stroke-dasharray=\"4 3\"/><path class=\"uf\" fill=\"currentColor\" d=\"M214,125L210.3,126.6L210.3,123.4Z\" stroke=\"none\"/><ellipse cx=\"80\" cy=\"90\" rx=\"8\" ry=\"26\" fill=\"none\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"52\" y=\"72\" font-style=\"italic\">i<tspan font-size=\"10.5\" dy=\"3\">c</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"280\" y=\"72\" font-style=\"italic\">i<tspan font-size=\"10.5\" dy=\"3\">c</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"180\" y=\"158\" font-size=\"12.5\">i<tspan font-size=\"10.5\" dy=\"3\">d</tspan><tspan dy=\"-3\">&#8203;</tspan> = ε₀ dΦ<tspan font-size=\"10.5\" dy=\"3\">E</tspan><tspan dy=\"-3\">&#8203;</tspan>/dt in the gap</text><text x=\"80\" y=\"132\" font-size=\"12.5\">loop</text><text x=\"132\" y=\"36\" text-anchor=\"end\">+q</text><text x=\"228\" y=\"36\" text-anchor=\"start\">−q</text></g></svg>\n<figcaption>Conduction current in the wires, displacement current in the gap between the plates.</figcaption>\n</figure>\n\n**To show $i_d=i_c$:** let the plates have area $A$ and charge $q$ at an instant. The field between them is\n\n$$E=\\frac{q}{\\varepsilon_0A}$$\n\nThe <u>electric flux</u> through the gap is\n\n$$\\Phi_E=EA=\\frac{q}{\\varepsilon_0}$$\n\nAs the capacitor charges, $q$ grows:\n\n$$i_d=\\varepsilon_0\\frac{d\\Phi_E}{dt}=\\varepsilon_0\\times\\frac{1}{\\varepsilon_0}\\frac{dq}{dt}$$\n\nBut $dq/dt$ is the current that brings charge to the plate through the wire:\n\n$$\\boxed{i_d=\\frac{dq}{dt}=i_c}$$\n\n**Ampere–Maxwell law:**\n\n$$\\boxed{\\oint\\vec B\\cdot d\\vec l=\\mu_0\\Big(i_c+\\varepsilon_0\\frac{d\\Phi_E}{dt}\\Big)}$$\n\n<mark>The total current i<sub>c</sub> + i<sub>d</sub> is the same in the wires and in the gap, so the current is continuous.</mark>\n\n:::tip Your answer must contain\n- \"changing electric field\" or \"changing electric flux\" in the definition\n- $\\Phi_E=q/\\varepsilon_0$, then its rate of change\n- $dq/dt$ named as the conduction current\n- both terms in the Ampere–Maxwell law\n:::\n\n**Marks are lost for:** saying that charge jumps across the gap; leaving $\\varepsilon_0$ out of $i_d$; writing the law with $i_c$ alone.",
+    "scheme": [
+      {
+        "step": "Displacement current: due to a changing electric field (flux), $i_d=\\varepsilon_0\\dfrac{d\\Phi_E}{dt}$.",
+        "marks": 1
+      },
+      {
+        "step": "$E=\\dfrac{q}{\\varepsilon_0A}$, so $\\Phi_E=\\dfrac{q}{\\varepsilon_0}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$i_d=\\varepsilon_0\\dfrac{d\\Phi_E}{dt}=\\dfrac{dq}{dt}=i_c$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\oint\\vec B\\cdot d\\vec l=\\mu_0\\left(i_c+\\varepsilon_0\\dfrac{d\\Phi_E}{dt}\\right)$.",
+        "marks": 1
+      }
+    ],
+    "topic": "Displacement current"
+  },
+  {
+    "id": "phy-08-q28",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A plane electromagnetic wave travels in vacuum along the $+x$ direction. Its electric field is $\\vec E=60\\sin(kx-\\omega t)\\,\\hat j$ V m⁻¹. Find the amplitude of its magnetic field and the direction along which it oscillates. Write the expression for $\\vec B$.",
+    "hint": "The two amplitudes are linked by the speed of light. For the direction, try each axis and see which makes E × B point along the direction of travel.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $E_0=60$ V m⁻¹ along $\\hat j$; the wave travels along $+\\hat i$<br>\n**To find:** $B_0$ and the direction of $\\vec B$\n\n**Amplitude:**\n\n$$B_0=\\frac{E_0}{c}=\\frac{60}{3\\times10^8}$$\n\n$$\\boxed{B_0=2\\times10^{-7}\\ \\text{T}}$$\n\n**Direction:** <u>$\\vec E\\times\\vec B$ points along the direction of travel</u>. Since\n\n$$\\hat j\\times\\hat k=\\hat i$$\n\n$\\vec B$ oscillates along $\\hat k$, the $z$-axis.\n\n$\\vec B$ is <u>in phase</u> with $\\vec E$, so it has the same $(kx-\\omega t)$:\n\n$$\\boxed{\\vec B=2\\times10^{-7}\\sin(kx-\\omega t)\\,\\hat k\\ \\text{T}}$$\n\n<mark>E, B and the direction of travel are perpendicular to one another.</mark>\n\n:::tip Your answer must contain\n- $B_0=E_0/c$ with the unit T\n- the cross product that fixes the direction\n- the same phase $(kx-\\omega t)$ in $\\vec B$\n:::\n\n**Marks are lost for:** $B_0=cE_0$; writing $\\hat i$, which is the direction of travel; changing sine to cosine.",
+    "scheme": [
+      {
+        "step": "$B_0=\\dfrac{E_0}{c}=2\\times10^{-7}$ T.",
+        "marks": 1
+      },
+      {
+        "step": "$\\hat j\\times\\hat k=\\hat i$, so $\\vec B$ is along $\\hat k$; $\\vec B=2\\times10^{-7}\\sin(kx-\\omega t)\\,\\hat k$ T.",
+        "marks": 1
+      }
+    ],
+    "topic": "EM wave properties"
   }
 ]
