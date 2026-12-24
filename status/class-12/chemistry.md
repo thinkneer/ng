@@ -122,10 +122,11 @@ No "(to be added as SVG)" placeholders remain in any file.
 **On the site** (unit P, 0 theory marks, ids from ch-11, no `questions.json`; colour 8A3A7A):
 - **ch-11 Standard solutions and the burette, ch-12 KMnO₄ against oxalic acid, ch-13 KMnO₄ against Mohr's salt** (24 Dec 2026, from NCERT's lab manual, unit 6). One imaginary permanganate bottle runs through both titrations and gives 0.0204 M (3.22 g L⁻¹) each time. All readings are made up and labelled *sample readings*. Molar masses used: 126, 392, 158.
 - **ch-14 anions with dilute acid, ch-15 anions with concentrated acid, ch-16 sulphate, phosphate and the whole anion search** (24 Dec 2026, from NCERT's lab manual, unit 7). All 12 anions of the official list, sorted as "three doors"; the sodium carbonate extract is in ch-14, which acid goes before which reagent and one complete sample record (a chloride) in ch-16. The cation page should finish that record: keep the salt white, soluble and a chloride. Constants used: Ksp AgCl 1.8 × 10⁻¹⁰, AgBr 5.0 × 10⁻¹³, AgI 8.3 × 10⁻¹⁷, BaSO₄ 1.1 × 10⁻¹⁰; [Ag(NH₃)₂]⁺ 1.7 × 10⁷.
+- **ch-17 cations, the first clues; ch-18 cation groups I to III; ch-19 cation groups IV to VI; ch-20 one salt, start to finish** (24 Dec 2026, from NCERT's lab manual, unit 7). All 13 cations of the official list (arsenic is in the manual but not on the list, so it is left out). ch-20 finishes the chloride record of ch-16: the cation is Sr²⁺ (SrCl₂·6H₂O, 266.6), because it shows a clue, five negatives and the Ba → Sr → Ca order; a copper sulphate record and six mystery salts are for the student. Constants used: Ksp PbCl₂ 1.6 × 10⁻⁵, Mg(OH)₂ 1.8 × 10⁻¹¹, CuS about 6 × 10⁻³⁶, BaCrO₄ 1.2 × 10⁻¹⁰, SrCrO₄ 2.2 × 10⁻⁵; Kb NH₃ 1.8 × 10⁻⁵. No Ksp for ZnS in the notes: the usual textbook value does not predict its behaviour in 0.3 M acid, so the reason is given in words.
 
 **Conventions:** as Physics practicals; aim, theory, steps, sample readings, worked calculation, precautions with reasons, viva in Must know. Safety lines wherever acids, gases or poisons appear.
 
-**Next:** salt analysis, cations and a full worked salt → content-based experiments and functional-group tests → project, record, viva bank and exam day.
+**Next:** content-based experiments and functional-group tests → project, record, viva bank and exam day.
 
 ## For the Site chat (not done here: subject chats do not edit scripts or app code)
 - `scripts/build-index.mjs` counts SVG markup as words in the notes length check, so a chapter with several figures can trip the 3 600-word warning. Suggest stripping `<figure>…</figure>` before counting.
@@ -136,7 +137,7 @@ No "(to be added as SVG)" placeholders remain in any file.
 2. Board answers in answer-script style: convert Ch 4–10 written answers (Ch 1–3 done), then new topper sets for Ch 4–10.
 3. The remaining optional SVG to-dos above (SHE).
 4. About 11 more `la5` (5-mark) questions so exam mode can build 3 papers without repeats; then more practice per chapter, especially numericals for Ch 1–3 and conversions for Ch 6–9 (most chapters have 10–14 questions; Ch 8 has 19).
-5. Practicals: salt analysis onwards (see *Practicals* above).
+5. Practicals: content-based experiments onwards (see *Practicals* above).
 6. Past papers solved with verified `PYQ (year)` labels, and full-length timed papers under `papers/` for 17–26 Feb.
 7. The items under "To verify", and the picric acid value in Ch 7 `formulas.md`.
 
