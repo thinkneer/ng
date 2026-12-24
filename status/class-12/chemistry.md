@@ -115,7 +115,7 @@ No "(to be added as SVG)" placeholders remain in any file.
 ## Practicals (30 marks)
 **Official 2026–27 list** (read 24 Dec 2026, `cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf`). Marks: volumetric analysis 8 · salt analysis 8 · content-based experiment 6 · project 4 · class record and viva 4. The split inside each 8 is not published: do not invent one.
 - **Volumetric:** molarity of KMnO₄ against (i) oxalic acid, (ii) ferrous ammonium sulphate; students weigh and prepare the standard solutions themselves.
-- **Salt analysis:** one cation and one anion, no insoluble salts. Cations Pb²⁺ Cu²⁺ Al³⁺ Fe³⁺ Mn²⁺ Ni²⁺ Zn²⁺ Co²⁺ Ca²⁺ Sr²⁺ Ba²⁺ Mg²⁺ NH₄⁺ (as read; NCERT's scheme also has As³⁺: recheck the list before writing). Anions CO₃²⁻ S²⁻ SO₃²⁻ NO₃⁻ NO₂⁻ Cl⁻ Br⁻ I⁻ SO₄²⁻ PO₄³⁻ CH₃COO⁻ C₂O₄²⁻.
+- **Salt analysis:** one cation and one anion, no insoluble salts. Cations Pb²⁺ Cu²⁺ Al³⁺ Fe³⁺ Mn²⁺ Ni²⁺ Zn²⁺ Co²⁺ Ca²⁺ Sr²⁺ Ba²⁺ Mg²⁺ NH₄⁺ (no As³⁺ or Cd²⁺, checked twice). Anions CO₃²⁻ S²⁻ SO₃²⁻ NO₃⁻ NO₂⁻ Cl⁻ Br⁻ I⁻ SO₄²⁻ PO₄³⁻ CH₃COO⁻ C₂O₄²⁻.
 - **Content-based:** sols and emulsions; rate experiments (thiosulphate–HCl, iodide–H₂O₂ or iodate–sulphite clock); one thermochemistry experiment; Zn–Cu cell potential with concentration; paper chromatography (pigments, two cations); Mohr's salt or potash alum, potassium ferric oxalate; one organic preparation; functional-group tests; carbohydrates, fats, proteins in food.
 - **Project:** suggested topics include oxalate in guava, casein in milk, soybean milk, potassium bisulphate as preservative, salivary amylase, fermentation rates, essential oils, food adulterants.
 
