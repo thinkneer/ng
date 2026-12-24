@@ -10423,6 +10423,146 @@
                       "mnemonics": 3
                     }
                   ]
+                },
+                {
+                  "id": "P",
+                  "name": "Practicals",
+                  "colour": "7A5C1E",
+                  "marks": 0,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Practical: Resistivity from a V–I Graph",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "Section A, Experiment 1: resistivity of two or three wires from the slope of a V–I graph; circuit, screw gauge, graph, sample calculation, errors and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 2,
+                        "fill": 1,
+                        "numerical": 3,
+                        "steps": 1,
+                        "video": 1,
+                        "explain": 1,
+                        "graph": 1,
+                        "mnemonic": 2
+                      },
+                      "words": 1653,
+                      "read_minutes": 5,
+                      "cards": 8,
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Practical: Metre Bridge",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "Section A, Experiments 2 and 3: resistance (and resistivity) of a wire with a metre bridge, and the laws of series and parallel combination; null point, sample readings, errors and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 1,
+                        "derive": 1,
+                        "fill": 4,
+                        "steps": 1,
+                        "video": 2,
+                        "numerical": 3,
+                        "graph": 1,
+                        "explain": 1,
+                        "mnemonic": 2
+                      },
+                      "words": 1534,
+                      "read_minutes": 5,
+                      "cards": 9,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Practical: Galvanometer and its Conversion",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "Section A, Experiments 4 and 5: resistance of a galvanometer by half deflection, its figure of merit, and its conversion into an ammeter and a voltmeter with a check against standard meters.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 3,
+                        "draw": 1,
+                        "derive": 1,
+                        "graph": 1,
+                        "explain": 1,
+                        "numerical": 4,
+                        "steps": 1,
+                        "video": 1,
+                        "fill": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 1509,
+                      "read_minutes": 5,
+                      "cards": 9,
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Practical: Frequency of the AC Mains",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "Section A, Experiment 6: frequency of the AC mains with a sonometer and an electromagnet; why the wire vibrates at twice the mains frequency, sample readings, graph, errors and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "derive": 1,
+                        "fill": 3,
+                        "draw": 1,
+                        "steps": 1,
+                        "video": 1,
+                        "explain": 1,
+                        "graph": 1,
+                        "numerical": 2,
+                        "mnemonic": 2
+                      },
+                      "words": 1338,
+                      "read_minutes": 4,
+                      "cards": 8,
+                      "mnemonics": 3
+                    }
+                  ]
                 }
               ],
               "colour": "1F5FAD",
@@ -10487,11 +10627,11 @@
               ],
               "timeline": true,
               "counts": {
-                "notes": 14,
-                "mustknow": 14,
-                "formulas": 14,
+                "notes": 18,
+                "mustknow": 18,
+                "formulas": 18,
                 "questions": 14,
-                "chapters": 14
+                "chapters": 18
               },
               "exam_mode": "built"
             },

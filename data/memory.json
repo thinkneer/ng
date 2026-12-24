@@ -4039,6 +4039,104 @@
    "card": true
   }
  ],
+ "physics/ch-15": [
+  {
+   "id": "vi-diameter-double",
+   "title": "Which reading needs the most care?",
+   "trick": "**D for Diameter, D for Double**",
+   "meaning": [
+    "$\\rho\\propto d^2$, so the percentage error in the diameter counts **twice**."
+   ],
+   "prompt": "Which measurement affects the resistivity most in the V–I experiment, and why?"
+  },
+  {
+   "id": "vi-a-series",
+   "title": "Ammeter and voltmeter",
+   "trick": "**A**mmeter **A**long the wire, **V**oltmeter o**V**er the wire",
+   "meaning": [
+    "Ammeter in series (along the path); voltmeter in parallel (across the two ends)."
+   ],
+   "prompt": "How are the ammeter and the voltmeter connected in the V–I circuit?"
+  }
+ ],
+ "physics/ch-16": [
+  {
+   "id": "mb-tap",
+   "title": "How to use the jockey",
+   "trick": "**Tap, don't drag**",
+   "meaning": [
+    "Dragging scrapes the wire; its thickness changes and resistance is no longer proportional to length."
+   ],
+   "prompt": "Why should the jockey not be dragged along the metre bridge wire?"
+  },
+  {
+   "id": "mb-left-over-right",
+   "title": "Which way up is the ratio?",
+   "trick": "**Left over right, twice**",
+   "meaning": [
+    "Left gap ÷ right gap = left length ÷ right length: $\\dfrac RS=\\dfrac{l}{100-l}$."
+   ],
+   "prompt": "State the metre bridge ratio in words, using left and right."
+  },
+  {
+   "id": "mb-left-right",
+   "title": "Left over right, twice",
+   "trick": "Left over right, twice",
+   "meaning": [
+    "Gaps on one side of the equation, lengths on the other, both left over right."
+   ],
+   "card": true
+  }
+ ],
+ "physics/ch-17": [
+  {
+   "id": "gm-high-first",
+   "title": "Save the coil",
+   "trick": "**High before key**",
+   "meaning": [
+    "Take out the **high** resistance before you close the **key** $K_1$."
+   ],
+   "prompt": "What must you do before closing the main key in the half-deflection experiment?"
+  },
+  {
+   "id": "gm-half-equal",
+   "title": "Half means equal",
+   "trick": "**Half the swing, equal the thing**",
+   "meaning": [
+    "Half the deflection means equal currents in G and S, so $S\\approx G$ (when R is large)."
+   ],
+   "prompt": "In the half-deflection method, why is the shunt nearly equal to G?"
+  }
+ ],
+ "physics/ch-18": [
+  {
+   "id": "ac-encore",
+   "title": "Electromagnet or magnet?",
+   "trick": "**Electromagnet: Each cycle, Encore**",
+   "meaning": [
+    "The pull comes twice (an encore) in each cycle, so $n=2f$ and $f=n/2$."
+   ],
+   "prompt": "With an electromagnet and an iron wire, how are n and f related, and why?"
+  },
+  {
+   "id": "ac-tlm",
+   "title": "What the wire's frequency depends on",
+   "trick": "**Tight, light, short: high**",
+   "meaning": [
+    "More tension, less mass per metre and a shorter length each raise the frequency."
+   ],
+   "prompt": "Name three changes that raise the frequency of a sonometer wire."
+  },
+  {
+   "id": "ac-tight-light",
+   "title": "Tight, light, short: high",
+   "trick": "Tight, light, short: high",
+   "meaning": [
+    "More tension, less mass per metre, shorter length: higher frequency."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "momos-molality",

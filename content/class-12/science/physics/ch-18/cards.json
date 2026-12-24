@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ac-sonometer",
+    "kind": "figure",
+    "title": "Sonometer with an electromagnet",
+    "svg": "ref: notes#ac-sonometer",
+    "back": "One loop between the wedges; the pole sits over the middle.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ac-two-pulls-figure",
+    "kind": "figure",
+    "title": "One cycle, two pulls",
+    "svg": "ref: notes#ac-two-pulls",
+    "back": "The pull does not care about the direction of the current, so n = 2f.",
+    "stars": 3
+  },
+  {
+    "id": "ac-formula",
+    "kind": "formula",
+    "title": "Frequency of the mains",
+    "tex": "f=\\dfrac{1}{4l}\\sqrt{\\dfrac Tm}",
+    "legend": [
+      "l = length between wedges",
+      "T = Mg",
+      "m = mass per metre"
+    ],
+    "back": "Half the frequency of the wire.",
+    "stars": 3
+  },
+  {
+    "id": "ac-graph",
+    "kind": "formula",
+    "title": "Straight-line graph",
+    "tex": "l^2=\\dfrac{T}{16f^2m}",
+    "legend": [
+      "T = tension"
+    ],
+    "back": "Plot l² against T: a straight line through the origin.",
+    "stars": 2
+  },
+  {
+    "id": "ac-steps",
+    "kind": "process",
+    "title": "Finding resonance",
+    "tex": "\\begin{gathered}\\text{load}\\to\\text{switch on}\\\\\\to\\text{widen wedges}\\\\\\to\\text{rider jumps}\\\\\\to\\text{measure }l\\end{gathered}",
+    "back": "Move the wedges out from a short length and take the first strong vibration.",
+    "stars": 2
+  },
+  {
+    "id": "ac-method",
+    "kind": "compare",
+    "title": "Two ways to drive the wire",
+    "tex": "\\begin{gathered}\\text{electromagnet: }f=\\tfrac n2\\\\\\text{current in wire: }f=n\\end{gathered}",
+    "back": "Electromagnet and iron wire: f = n/2. Current in the wire near a magnet: f = n.",
+    "stars": 2
+  },
+  {
+    "id": "ac-friction-card",
+    "kind": "process",
+    "title": "Viva: friction at the pulley",
+    "tex": "\\begin{gathered}T<Mg\\\\\\Rightarrow f_\\text{calc}\\text{ too high}\\end{gathered}",
+    "back": "The real tension is less than Mg, so the calculated frequency is too high.",
+    "stars": 2
+  },
+  {
+    "id": "ac-tight-light",
+    "kind": "mnemonic",
+    "title": "Tight, light, short: high",
+    "tex": "n\\propto\\dfrac{\\sqrt T}{l\\sqrt m}",
+    "back": "More tension, less mass per metre, shorter length: higher frequency."
+  }
+]
