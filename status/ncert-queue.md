@@ -135,7 +135,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 - [x] chemistry practicals: unit setup + volumetric analysis (KMnO4 titrations) · 24 Dec 2026
 - [x] chemistry practicals: salt analysis, anions (ch-14 to ch-16, 24 Dec 2026)
 - [x] chemistry practicals: salt analysis, cations and a full worked salt (ch-17 to ch-20, 24 Dec 2026)
-- [ ] chemistry practicals: content-based experiments and functional-group tests
+- [x] chemistry practicals: content-based experiments and functional-group tests (ch-21 to ch-27, 24 Dec 2026)
 - [ ] chemistry practicals: project, record, viva bank and exam day
 - [ ] maths internal assessment: the mathematics activities (10 marks), what to do, draw and say
 - [ ] english-core internal assessment: listening and speaking (10) and the project (10)
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 chemistry practicals: content-based experiments and functional-group tests · 24 Dec 2026 17:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -478,3 +477,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 11:31 UTC · Priority 3 · Class 12 chemistry practicals, unit setup + volumetric analysis · new ch-11 standard solutions and the burette, ch-12 KMnO₄ against oxalic acid, ch-13 KMnO₄ against Mohr's salt: 8 own drawings (6 with pins), 2 `ng-draw`, 2 `ng-derive`, 8 `ng-numerical`, 1 living graph (autocatalysis), 27 cards, 18 new dictionary words, 3 videos for all (none found for the oxalic acid titration), 3 timeline events; official 2026–27 practical list written in the status file; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: salt analysis, anions
 - 2026-12-24 13:30 UTC · Priority 3 · Class 12 chemistry practicals, salt analysis (all 12 anions) · new ch-14 anions with dilute acid, ch-15 anions with concentrated acid, ch-16 sulphate, phosphate and the whole anion search: 8 own drawings (7 with pins), 7 `ng-draw`, 3 `ng-derive`, 6 `ng-numerical`, 1 living graph (silver halides in ammonia), 27 cards, 24 new dictionary words, 2 videos for all in ch-15 (none found for the brown ring from a reputable channel; RSC and OLabs pages are blocked here), 4 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: salt analysis, cations and a full worked salt
 - 2026-12-24 15:33 UTC · Priority 3 · Class 12 chemistry practicals, salt analysis (all 13 cations) and a full worked salt · new ch-17 first clues, ch-18 groups I to III, ch-19 groups IV to VI, ch-20 one salt from packet to result: 14 own drawings with pins, 7 `ng-draw`, 3 `ng-derive`, 10 `ng-numerical`, 1 living graph (why NH₄Cl keeps Mg²⁺ in solution), 33 cards, 16 new dictionary words, 2 videos for all (OLabs cobalt and calcium), 3 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: content-based experiments and functional-group tests
+- 2026-12-24 17:39 UTC · Priority 3 · Class 12 chemistry practicals, content-based experiments and functional-group tests · new ch-21 sols, dialysis and emulsions, ch-22 timing a reaction, ch-23 heat changes and cell voltage, ch-24 paper chromatography, ch-25 crystals and compounds, ch-26 functional groups, ch-27 food tests: 19 own drawings, 16 `ng-draw`, 3 `ng-derive`, 20 `ng-numerical`, 1 living graph (time against volume), 57 cards, 43 new dictionary words, 5 timeline events, 4 OLabs videos for all (none from a reputable channel found for ch-21, 22, 23, 25); X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: project, record, viva bank and exam day

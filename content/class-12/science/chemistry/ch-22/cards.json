@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fading-cross",
+    "kind": "figure",
+    "title": "The vanishing cross",
+    "svg": "ref: notes#fading-cross",
+    "back": "Same amount of sulphur every time, so rate goes as 1/t.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "rate-line",
+    "kind": "figure",
+    "title": "1/t against volume",
+    "svg": "ref: notes#rate-line",
+    "back": "Straight through the origin: first order in thiosulphate.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "one-over-t",
+    "kind": "mnemonic",
+    "title": "Time to rate",
+    "tex": "\\begin{gathered}\\text{fast = small t}\\\\[4pt]\\text{so flip it}\\end{gathered}",
+    "back": "A small time means a big rate: use 1/t.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "thio-equation",
+    "kind": "formula",
+    "title": "Why it turns cloudy",
+    "tex": "\\begin{gathered}\\ce{S2O3^2- + 2H+}\\\\[4pt]\\ce{-> S + SO2 + H2O}\\end{gathered}",
+    "back": "Colloidal sulphur hides the cross. The gas is harmful.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "ten-degrees",
+    "kind": "compare",
+    "title": "Ten degrees hotter",
+    "tex": "\\begin{gathered}\\text{30 °C: 48 s}\\\\[4pt]\\text{40 °C: 26 s}\\end{gathered}",
+    "back": "Sample readings: about half the time for each 10 °C.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "clock-inside",
+    "kind": "process",
+    "title": "Inside the clock",
+    "tex": "\\begin{gathered}\\text{iodine forms}\\\\[4pt]\\downarrow\\\\[4pt]\\text{thiosulphate eats it}\\\\[4pt]\\downarrow\\\\[4pt]\\text{guard runs out}\\\\[4pt]\\downarrow\\\\[4pt]\\text{sudden blue}\\end{gathered}",
+    "back": "The time to blue measures the rate of the slow step.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "thio-guard",
+    "kind": "mnemonic",
+    "title": "Who is the guard?",
+    "tex": "\\begin{gathered}\\text{Thio is the guard}\\\\[4pt]\\text{no guard: blue}\\end{gathered}",
+    "back": "Thiosulphate removes iodine until it is used up.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "iodide-order",
+    "kind": "compare",
+    "title": "Twice the iodide",
+    "tex": "\\begin{gathered}\\text{10 mL: 350 s}\\\\[4pt]\\text{20 mL: 174 s}\\end{gathered}",
+    "back": "Half the time, so the order in iodide is one.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]

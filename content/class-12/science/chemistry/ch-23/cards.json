@@ -1,0 +1,97 @@
+[
+  {
+    "id": "beaker-calorimeter",
+    "kind": "figure",
+    "title": "Home-made calorimeter",
+    "svg": "ref: notes#beaker-calorimeter",
+    "back": "Small beaker, block, cotton wool, lid. Slow leaks, honest heat.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "heat-formula",
+    "kind": "formula",
+    "title": "Heat measured",
+    "tex": "q=(4.184\\,m+W)\\Delta T",
+    "legend": [
+      "m = grams of solution",
+      "W = calorimeter constant"
+    ],
+    "back": "Divide by moles for the enthalpy change.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "heat-sign",
+    "kind": "mnemonic",
+    "title": "Plus or minus?",
+    "tex": "\\begin{gathered}\\text{hot: minus}\\\\[4pt]\\text{cold: plus}\\end{gathered}",
+    "back": "Temperature up: ΔH negative. Temperature down: ΔH positive.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "strong-pair",
+    "kind": "formula",
+    "title": "Always about −57",
+    "tex": "\\ce{H+ + OH- -> H2O}",
+    "back": "Every strong acid and strong base has this one reaction.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "which-sulphate",
+    "kind": "compare",
+    "title": "Copper sulphate in water",
+    "tex": "\\begin{gathered}\\text{white: warms}\\\\[4pt]\\text{blue: cools a little}\\end{gathered}",
+    "back": "The white solid still has to gather its water molecules.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "zn-cu-cell",
+    "kind": "figure",
+    "title": "The Zn–Cu cell",
+    "svg": "ref: notes#zn-cu-cell",
+    "back": "Keep zinc at 1 M; halve the copper each time.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "nernst-points",
+    "kind": "figure",
+    "title": "E against log [Cu²⁺]",
+    "svg": "ref: notes#nernst-points",
+    "back": "A straight line; slope about 0.03 V.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "dilute-copper",
+    "kind": "mnemonic",
+    "title": "Dilute which one?",
+    "tex": "\\begin{gathered}\\text{less Cu: less volts}\\\\[4pt]\\text{less Zn: more volts}\\end{gathered}",
+    "back": "Copper ion is a reactant, zinc ion a product.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  }
+]

@@ -1571,6 +1571,31 @@
    ]
   },
   {
+   "id": "emulsifying-agent",
+   "word": "emulsifying agent",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-MUL-sih-fy-ing AY-junt",
+   "short": "a substance that keeps the drops of an emulsion from joining",
+   "senses": [
+    {
+     "meaning": "A substance, such as soap, that coats the drops of one liquid in another and stops them from joining into a layer.",
+     "example": "Egg yolk is the emulsifying agent in mayonnaise.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "emulsifier"
+   ],
+   "related": [
+    "emulsion",
+    "detergent"
+   ]
+  },
+  {
    "id": "enamour",
    "word": "enamour",
    "kind": "word",
@@ -1772,6 +1797,32 @@
    ]
   },
   {
+   "id": "endothermic",
+   "word": "endothermic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "en-doh-THER-mik",
+   "short": "taking in heat; ΔH is positive",
+   "senses": [
+    {
+     "meaning": "Describes a process that takes in heat from its surroundings, so that ΔH is positive.",
+     "example": "Dissolving potassium nitrate is endothermic: the beaker feels cold.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek endon, \"within\", + therme, \"heat\".",
+   "opposites": [
+    "exothermic"
+   ],
+   "related": [
+    "exothermic",
+    "enthalpy"
+   ]
+  },
+  {
    "id": "energy-band",
    "word": "energy band",
    "kind": "term",
@@ -1884,6 +1935,29 @@
    ]
   },
   {
+   "id": "enthalpy",
+   "word": "enthalpy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee",
+   "short": "heat content of a system at constant pressure; symbol H",
+   "senses": [
+    {
+     "meaning": "A property whose change, ΔH, equals the heat taken in or given out at constant pressure.",
+     "example": "The enthalpy change of a reaction that gives out heat is negative.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek enthalpein, \"to warm in\".",
+   "related": [
+    "exothermic",
+    "endothermic"
+   ]
+  },
+  {
    "id": "enthalpy-of-atomisation",
    "word": "enthalpy of atomisation",
    "kind": "term",
@@ -1903,6 +1977,27 @@
    "origin": "Enthalpy, Greek en 'in' + thalpein 'to heat': heat inside. Coined by Heike Kamerlingh Onnes around 1909.",
    "related": [
     "metallic-bonding"
+   ]
+  },
+  {
+   "id": "enthalpy-of-neutralisation",
+   "word": "enthalpy of neutralisation",
+   "kind": "term",
+   "pos": "noun",
+   "short": "heat change when acid and base form one mole of water",
+   "senses": [
+    {
+     "meaning": "The enthalpy change when an acid and a base react in dilute solution to form one mole of water; about −57 kJ mol⁻¹ for strong acids and strong bases.",
+     "example": "The enthalpy of neutralisation is smaller in size for ethanoic acid.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "enthalpy",
+    "exothermic"
    ]
   },
   {
@@ -2724,6 +2819,32 @@
    "origin": "Greek exo, outside.",
    "related": [
     "restriction-endonuclease"
+   ]
+  },
+  {
+   "id": "exothermic",
+   "word": "exothermic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ek-soh-THER-mik",
+   "short": "giving out heat; ΔH is negative",
+   "senses": [
+    {
+     "meaning": "Describes a process that gives out heat to its surroundings, so that ΔH is negative.",
+     "example": "Burning gas is exothermic.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek exo, \"outside\", + therme, \"heat\".",
+   "opposites": [
+    "endothermic"
+   ],
+   "related": [
+    "endothermic",
+    "enthalpy"
    ]
   },
   {
