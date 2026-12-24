@@ -8,7 +8,7 @@
   "syllabus_year": "2026-27",
   "theory_marks": 70,
   "internal_marks": 30,
-  "internal_note": "Practicals 30: volumetric analysis 8, salt analysis 8, content-based experiment 6, project 4, viva 4.",
+  "internal_note": "Practicals 30: volumetric analysis 8, salt analysis 8, content-based experiment 6, project 4, class record and viva 4.",
   "duration_minutes": 180,
   "exam_date": "2027-02-27",
   "colour": "0E8A7E",
@@ -32,7 +32,13 @@
     { "id": "9", "name": "Amines", "colour": "9A4A1E", "marks": 6,
       "chapters": [ { "id": "ch-09", "number": 9, "title": "Amines" } ] },
     { "id": "10", "name": "Biomolecules", "colour": "5A5A5A", "marks": 7,
-      "chapters": [ { "id": "ch-10", "number": 10, "title": "Biomolecules" } ] }
+      "chapters": [ { "id": "ch-10", "number": 10, "title": "Biomolecules" } ] },
+    { "id": "P", "name": "Practicals", "colour": "8A3A7A", "marks": 0,
+      "chapters": [
+        {"id": "ch-11", "number": 11, "title": "Practical: Standard Solutions and the Burette"},
+        {"id": "ch-12", "number": 12, "title": "Practical: KMnO₄ against Oxalic Acid"},
+        {"id": "ch-13", "number": 13, "title": "Practical: KMnO₄ against Mohr's Salt"}
+      ] }
   ],
   "not_in_syllabus": ["Solid State", "Surface Chemistry", "General Principles and Processes of Isolation of Elements", "p-Block Elements", "Polymers", "Chemistry in Everyday Life"],
   "links": {

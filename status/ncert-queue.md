@@ -132,7 +132,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 - [x] physics practicals: unit setup + Section A electricity experiments (ch-15 to ch-18, 24 Dec 2026)
 - [x] physics practicals: Section B optics and semiconductor experiments (ch-19 to ch-23, 24 Dec 2026)
 - [x] physics practicals: activities, project, record, viva bank and exam day (ch-24 to ch-26, 24 Dec 2026)
-- [ ] chemistry practicals: unit setup + volumetric analysis (KMnO4 titrations)
+- [x] chemistry practicals: unit setup + volumetric analysis (KMnO4 titrations) · 24 Dec 2026
 - [ ] chemistry practicals: salt analysis, anions
 - [ ] chemistry practicals: salt analysis, cations and a full worked salt
 - [ ] chemistry practicals: content-based experiments and functional-group tests
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 chemistry practicals: unit setup + volumetric analysis (KMnO4 titrations) · 2026-12-24 11:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -475,3 +474,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 05:33 UTC · Priority 3 · Class 12 physics practicals, unit setup + Section A · four new chapters: ch-15 V–I graph, ch-16 metre bridge (two experiments), ch-17 galvanometer (two experiments), ch-18 AC mains; official 2026–27 list and marks split written in the status file, wrong marks split in `internal_note` corrected; 9 figures with pins, 4 living graphs, 12 numericals, 5 OLabs videos, 34 cards, 17 new dictionary words (+ physics senses on 2), 3 timeline events; X: not searched (a lab page) · next: Section B, optics and the diode (from ch-19)
 - 2026-12-24 08:10 UTC · Priority 3 · Class 12 physics practicals, Section B (all nine experiments) · new ch-19 mirror and lens, ch-20 convex mirror and concave lens, ch-21 prism, ch-22 refractive index, ch-23 diode: 15 own figures with pins, 10 `ng-draw`, 4 `ng-derive`, 15 `ng-numerical`, 4 living graphs, 2 videos (only two reputable clips found), 41 cards, 25 new dictionary words, 5 timeline events; no X card, no recipe (the lab manual is not a textbook) · next: physics practicals: activities, project, record, viva bank and exam day
 - 2026-12-24 09:34 UTC · Priority 3 · Class 12 physics practicals: activities, project and exam day · new ch-24 electrical activities (all 6 of Section A), ch-25 light and device activities (all 7 of Section B), ch-26 project, record, viva bank and exam day: 14 own figures with pins, 7 `ng-draw`, 3 `ng-derive`, 14 `ng-numerical`, 4 living graphs, 28 cards, 23 new dictionary words (+ a physics sense on investigatory project), 3 timeline events, 6 videos + 1 backfilled in ch-20; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · Physics practicals are done · next: chemistry practicals, unit setup + KMnO4 titrations
+- 2026-12-24 11:31 UTC · Priority 3 · Class 12 chemistry practicals, unit setup + volumetric analysis · new ch-11 standard solutions and the burette, ch-12 KMnO₄ against oxalic acid, ch-13 KMnO₄ against Mohr's salt: 8 own drawings (6 with pins), 2 `ng-draw`, 2 `ng-derive`, 8 `ng-numerical`, 1 living graph (autocatalysis), 27 cards, 18 new dictionary words, 3 videos for all (none found for the oxalic acid titration), 3 timeline events; official 2026–27 practical list written in the status file; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · next: chemistry practicals: salt analysis, anions

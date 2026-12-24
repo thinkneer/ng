@@ -112,13 +112,19 @@ No "(to be added as SVG)" placeholders remain in any file.
 - Ch 6: SN1 planar carbocation (optional).
 - Organic structures in general (benzene rings, mechanisms with curly arrows) are still condensed formulas and words.
 
-## Practicals (30 marks): nothing on the site yet
-Still to make, as content once the site has a place for practicals:
-1. **Volumetric analysis (8):** KMnO₄ against oxalic acid and against Mohr's salt: procedure, observation table, calculation template, sources of error.
-2. **Salt analysis (8):** scheme for one cation and one anion: preliminary tests, group separation table, confirmatory tests, how to write the record.
-3. **Content-based experiment (6):** chromatography, preparation of a double salt or organic compound, tests for functional groups, tests for carbohydrates/fats/proteins: aim, steps, result.
-4. **Project (4):** ten workable ideas with what to measure and how to present.
-5. **Record and viva (4):** viva question bank by experiment (about 100 short questions with answers).
+## Practicals (30 marks)
+**Official 2026–27 list** (read 24 Dec 2026, `cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf`). Marks: volumetric analysis 8 · salt analysis 8 · content-based experiment 6 · project 4 · class record and viva 4. The split inside each 8 is not published: do not invent one.
+- **Volumetric:** molarity of KMnO₄ against (i) oxalic acid, (ii) ferrous ammonium sulphate; students weigh and prepare the standard solutions themselves.
+- **Salt analysis:** one cation and one anion, no insoluble salts. Cations Pb²⁺ Cu²⁺ Al³⁺ Fe³⁺ Mn²⁺ Ni²⁺ Zn²⁺ Co²⁺ Ca²⁺ Sr²⁺ Ba²⁺ Mg²⁺ NH₄⁺ (no As³⁺ or Cd²⁺, checked twice). Anions CO₃²⁻ S²⁻ SO₃²⁻ NO₃⁻ NO₂⁻ Cl⁻ Br⁻ I⁻ SO₄²⁻ PO₄³⁻ CH₃COO⁻ C₂O₄²⁻.
+- **Content-based:** sols and emulsions; rate experiments (thiosulphate–HCl, iodide–H₂O₂ or iodate–sulphite clock); one thermochemistry experiment; Zn–Cu cell potential with concentration; paper chromatography (pigments, two cations); Mohr's salt or potash alum, potassium ferric oxalate; one organic preparation; functional-group tests; carbohydrates, fats, proteins in food.
+- **Project:** suggested topics include oxalate in guava, casein in milk, soybean milk, potassium bisulphate as preservative, salivary amylase, fermentation rates, essential oils, food adulterants.
+
+**On the site** (unit P, 0 theory marks, ids from ch-11, no `questions.json`; colour 8A3A7A):
+- **ch-11 Standard solutions and the burette, ch-12 KMnO₄ against oxalic acid, ch-13 KMnO₄ against Mohr's salt** (24 Dec 2026, from NCERT's lab manual, unit 6). One imaginary permanganate bottle runs through both titrations and gives 0.0204 M (3.22 g L⁻¹) each time. All readings are made up and labelled *sample readings*. Molar masses used: 126, 392, 158.
+
+**Conventions:** as Physics practicals; aim, theory, steps, sample readings, worked calculation, precautions with reasons, viva in Must know. Safety lines wherever acids, gases or poisons appear.
+
+**Next:** salt analysis, anions → cations and a full worked salt → content-based experiments and functional-group tests → project, record, viva bank and exam day.
 
 ## For the Site chat (not done here: subject chats do not edit scripts or app code)
 - `scripts/build-index.mjs` counts SVG markup as words in the notes length check, so a chapter with several figures can trip the 3 600-word warning. Suggest stripping `<figure>…</figure>` before counting.
@@ -129,7 +135,7 @@ Still to make, as content once the site has a place for practicals:
 2. Board answers in answer-script style: convert Ch 4–10 written answers (Ch 1–3 done), then new topper sets for Ch 4–10.
 3. The remaining optional SVG to-dos above (SHE).
 4. About 11 more `la5` (5-mark) questions so exam mode can build 3 papers without repeats; then more practice per chapter, especially numericals for Ch 1–3 and conversions for Ch 6–9 (most chapters have 10–14 questions; Ch 8 has 19).
-5. Practical help (list above).
+5. Practicals: salt analysis onwards (see *Practicals* above).
 6. Past papers solved with verified `PYQ (year)` labels, and full-length timed papers under `papers/` for 17–26 Feb.
 7. The items under "To verify", and the picric acid value in Ch 7 `formulas.md`.
 

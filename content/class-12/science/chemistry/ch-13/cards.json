@@ -1,0 +1,107 @@
+[
+  {
+    "id": "iron-ledger",
+    "kind": "figure",
+    "title": "One permanganate, five irons",
+    "svg": "ref: notes#iron-ledger",
+    "back": "Each Fe²⁺ gives one electron; MnO₄⁻ takes five.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-mass-bar",
+    "kind": "figure",
+    "title": "Inside Mohr's salt",
+    "svg": "ref: notes#mohr-mass-bar",
+    "back": "56 g of iron in 392 g: one mole of Fe²⁺ per mole of salt.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-name",
+    "kind": "formula",
+    "title": "Formula of Mohr's salt",
+    "tex": "\\begin{gathered}\\ce{FeSO4.(NH4)2SO4}\\\\[4pt]\\ce{.6H2O}\\end{gathered}",
+    "back": "A double salt: in water it gives simple Fe²⁺, NH₄⁺ and SO₄²⁻ ions.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-formula",
+    "kind": "formula",
+    "title": "Mohr's salt formula",
+    "tex": "M_1V_1=5M_2V_2",
+    "legend": [
+      "1 = Mohr's salt",
+      "2 = permanganate"
+    ],
+    "back": "Iron gives 1 electron, so nothing stands in front of its MV.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-equation",
+    "kind": "formula",
+    "title": "The ionic equation",
+    "tex": "\\begin{gathered}\\ce{MnO4- + 5Fe^2+}\\\\[4pt]\\ce{+ 8H+ ->}\\\\[4pt]\\ce{Mn^2+ + 5Fe^3+}\\\\[4pt]\\ce{+ 4H2O}\\end{gathered}",
+    "back": "Eight H⁺ for every permanganate.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-no-heat",
+    "kind": "process",
+    "title": "Why no heating?",
+    "tex": "\\begin{gathered}\\ce{Fe^2+}\\xrightarrow{\\text{air, heat}}\\ce{Fe^3+}\\\\[4pt]V_2\\text{ too small}\\end{gathered}",
+    "back": "It is fast in the cold, and warm Fe²⁺ is oxidised by air.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "mohr-acid",
+    "kind": "process",
+    "title": "Why acid in the flask?",
+    "tex": "\\begin{gathered}\\ce{Fe^2+ + 2H2O <=>}\\\\[4pt]\\ce{Fe(OH)2 + 2H+}\\end{gathered}",
+    "back": "H⁺ pushes the hydrolysis back and keeps the solution clear.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "two-titrations",
+    "kind": "compare",
+    "title": "Which one is warmed?",
+    "tex": "\\begin{gathered}\\text{oxalic acid: warm}\\\\[4pt]\\text{Mohr's salt: cold}\\end{gathered}",
+    "back": "Oxalic acid 50–60 °C; Mohr's salt at room temperature.",
+    "stars": 3,
+    "tags": [
+      "practical"
+    ]
+  },
+  {
+    "id": "one-five",
+    "kind": "mnemonic",
+    "title": "One hand, five fingers",
+    "tex": "1\\;\\ce{MnO4-}:5\\;\\ce{Fe^2+}",
+    "back": "1 mol of MnO₄⁻ oxidises 5 mol of Fe²⁺.",
+    "stars": 2,
+    "tags": [
+      "practical"
+    ]
+  }
+]

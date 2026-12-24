@@ -4703,6 +4703,84 @@
    "prompt": "Which bases are purines?"
   }
  ],
+ "chemistry/ch-11": [
+  {
+   "id": "tt-measure-or-hold",
+   "title": "Which glass is rinsed with its solution?",
+   "trick": "**B**urette and **P**ipette: rinse with their **O**wn. **F**lask: **W**ater only",
+   "meaning": [
+    "What measures a solution is rinsed with that solution; what only holds it is rinsed with water."
+   ],
+   "prompt": "Which vessels are rinsed with their own solution, and which only with water?"
+  },
+  {
+   "id": "tt-upside-down",
+   "title": "Error direction",
+   "trick": "**V₂ lives downstairs**: when it goes up, M₂ comes down",
+   "meaning": [
+    "The permanganate volume is in the denominator, so too much permanganate gives too small a molarity."
+   ],
+   "prompt": "If too much permanganate is run in, is its calculated molarity too high or too low?"
+  },
+  {
+   "id": "rinse",
+   "title": "What is rinsed with what?",
+   "trick": "What is rinsed with what?",
+   "meaning": [
+    "What measures gets its own solution. The flask gets water only."
+   ],
+   "card": true
+  },
+  {
+   "id": "error-direction",
+   "title": "V₂ lives downstairs",
+   "trick": "V₂ lives downstairs",
+   "meaning": [
+    "Too much permanganate run in means its molarity comes out too low."
+   ],
+   "card": true
+  }
+ ],
+ "chemistry/ch-12": [
+  {
+   "id": "ox-number-in-front",
+   "title": "Which number goes where?",
+   "trick": "**Oxalate two, permanganate five**: each keeps its **own** electrons in front",
+   "meaning": [
+    "$2\\times M_1V_1$ for oxalic acid $=5\\times M_2V_2$ for permanganate."
+   ],
+   "prompt": "In the oxalic acid titration, which number multiplies the oxalic acid's MV?"
+  },
+  {
+   "id": "self-indicator",
+   "title": "No indicator needed",
+   "trick": "No indicator needed",
+   "meaning": [
+    "One extra drop of permanganate has nothing left to oxidise: pale pink."
+   ],
+   "card": true
+  }
+ ],
+ "chemistry/ch-13": [
+  {
+   "id": "mohr-one-five",
+   "title": "The Mohr's salt ratio",
+   "trick": "**One hand, five fingers**: one permanganate, five irons",
+   "meaning": [
+    "1 mol $\\ce{MnO4-}$ oxidises 5 mol $\\ce{Fe^2+}$, so $M_1V_1=5M_2V_2$."
+   ],
+   "prompt": "How many moles of iron(II) does one mole of permanganate oxidise in acid?"
+  },
+  {
+   "id": "one-five",
+   "title": "One hand, five fingers",
+   "trick": "One hand, five fingers",
+   "meaning": [
+    "1 mol of MnO₄⁻ oxidises 5 mol of Fe²⁺."
+   ],
+   "card": true
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "ch01-anther-wall",
