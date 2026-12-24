@@ -1,0 +1,95 @@
+[
+  {
+    "id": "slab-microscope",
+    "kind": "figure",
+    "title": "Slab and microscope",
+    "svg": "ref: notes#slab-microscope",
+    "back": "Mark, mark through slab, powder: a₁, a₂, a₃.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "lens-on-mirror",
+    "kind": "figure",
+    "title": "Lens on a plane mirror",
+    "svg": "ref: notes#lens-on-mirror",
+    "back": "Pin at the focus sees its image on itself. Liquid: the pin goes up.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "liquid-mirror",
+    "kind": "figure",
+    "title": "Concave mirror with liquid",
+    "svg": "ref: notes#liquid-mirror",
+    "back": "The pin comes down from C to C′; n = R/R′.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ri-slab-f",
+    "kind": "formula",
+    "title": "Refractive index of a slab",
+    "tex": "n=\\dfrac{a_3-a_1}{a_3-a_2}",
+    "back": "Real thickness over apparent thickness.",
+    "stars": 3,
+    "legend": [
+      "a₁ = mark",
+      "a₂ = through slab",
+      "a₃ = powder"
+    ]
+  },
+  {
+    "id": "ri-f2",
+    "kind": "formula",
+    "title": "The liquid lens",
+    "tex": "f_2=\\dfrac{f_1F}{f_1-F}",
+    "back": "F is larger than f₁, so f₂ is negative: a diverging lens.",
+    "stars": 2,
+    "legend": [
+      "f₁ = lens alone",
+      "F = with liquid"
+    ]
+  },
+  {
+    "id": "ri-n",
+    "kind": "formula",
+    "title": "Index of the liquid",
+    "tex": "n=1+\\dfrac{R}{\\lvert f_2\\rvert}",
+    "back": "R is the lens face that touches the liquid.",
+    "stars": 3
+  },
+  {
+    "id": "ri-updown",
+    "kind": "compare",
+    "title": "Up or down?",
+    "tex": "\\begin{gathered}\\text{lens + liquid: pin up}\\\\\\text{mirror + liquid: down}\\end{gathered}",
+    "back": "The liquid weakens the lens but shortens the radius you see.",
+    "stars": 2
+  },
+  {
+    "id": "ri-real",
+    "kind": "mnemonic",
+    "title": "Real rides on top",
+    "tex": "n=\\dfrac{\\text{real}}{\\text{apparent}}",
+    "back": "The answer must be greater than 1.",
+    "stars": 2
+  },
+  {
+    "id": "ri-msp",
+    "kind": "mnemonic",
+    "title": "Mark, Slab, Powder",
+    "tex": "\\begin{gathered}a_1:\\text{ mark}\\\\a_2:\\text{ through slab}\\\\a_3:\\text{ powder}\\end{gathered}",
+    "back": "My Sharp Picture: the three focusings in order.",
+    "stars": 2
+  }
+]

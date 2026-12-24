@@ -1,0 +1,90 @@
+[
+  {
+    "id": "mirror-rays",
+    "kind": "figure",
+    "title": "Concave mirror, real image",
+    "svg": "ref: notes#mirror-rays",
+    "back": "Object between F and C, image beyond C: real, inverted, larger.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "parallax-test",
+    "kind": "figure",
+    "title": "Is the parallax removed?",
+    "svg": "ref: notes#parallax-test",
+    "back": "Farther tip follows the eye. Tips together everywhere: pin is at the image.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ml-f",
+    "kind": "formula",
+    "title": "f from u and v",
+    "tex": "f=\\dfrac{uv}{u+v}",
+    "back": "Use sizes for a real image. Then add the sign: mirror −, convex lens +.",
+    "stars": 3,
+    "legend": [
+      "u = object distance",
+      "v = image distance"
+    ]
+  },
+  {
+    "id": "optical-bench",
+    "kind": "figure",
+    "title": "Index correction",
+    "svg": "ref: notes#optical-bench",
+    "back": "e = l − l′: true needle length minus the scale reading.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "reciprocal-graph",
+    "kind": "figure",
+    "title": "1/v against 1/u",
+    "svg": "ref: notes#reciprocal-graph",
+    "back": "Slope −1; both intercepts are 1/f.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "convex-lens-rays",
+    "kind": "figure",
+    "title": "Convex lens on the bench",
+    "svg": "ref: notes#convex-lens-rays",
+    "back": "Object between F and 2F, image beyond 2F on the other side.",
+    "stars": 2,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "ml-two-graphs",
+    "kind": "compare",
+    "title": "Two graphs, one f",
+    "tex": "\\begin{gathered}u\\text{–}v:\\;u=v=2f\\\\\\tfrac1u\\text{–}\\tfrac1v:\\;\\text{cut}=\\tfrac1f\\end{gathered}",
+    "back": "The curve gives 2f at the 45° line; the straight line gives 1/f on both axes.",
+    "stars": 3
+  },
+  {
+    "id": "ml-follows",
+    "kind": "mnemonic",
+    "title": "Farther Follows",
+    "tex": "\\begin{gathered}\\text{farther tip}\\\\\\text{follows the eye}\\end{gathered}",
+    "back": "If the image moves with your eye, move the pin away from you.",
+    "stars": 2
+  }
+]

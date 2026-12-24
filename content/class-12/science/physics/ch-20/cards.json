@@ -1,0 +1,82 @@
+[
+  {
+    "id": "convex-mirror-bench",
+    "kind": "figure",
+    "title": "Convex mirror with a lens",
+    "svg": "ref: notes#convex-mirror-bench",
+    "back": "Image back on the pin: rays hit the mirror normally, aiming at C.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "concave-lens-bench",
+    "kind": "figure",
+    "title": "Concave lens with a lens",
+    "svg": "ref: notes#concave-lens-bench",
+    "back": "I₁ is a virtual object; the real image moves out to I₂.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "hl-mirror-formula",
+    "kind": "formula",
+    "title": "Convex mirror: f",
+    "tex": "f=\\dfrac{R}{2}=\\dfrac{PC}{2}",
+    "back": "PC = image pin reading − mirror reading.",
+    "stars": 3,
+    "legend": [
+      "P = pole of the mirror",
+      "C = centre of curvature"
+    ]
+  },
+  {
+    "id": "hl-lens-formula",
+    "kind": "formula",
+    "title": "Concave lens: f",
+    "tex": "f=\\dfrac{uv}{u-v}",
+    "back": "Both distances are positive and v is larger, so f is negative.",
+    "stars": 3,
+    "legend": [
+      "u = L₂ to I₁",
+      "v = L₂ to I₂"
+    ]
+  },
+  {
+    "id": "hl-two-stages",
+    "kind": "compare",
+    "title": "Two stages each time",
+    "tex": "\\begin{gathered}\\text{mirror: image home,}\\\\\\text{then find C}\\\\\\text{lens: find I₁,}\\\\\\text{then find I₂}\\end{gathered}",
+    "back": "Between the stages, never move the object pin or the convex lens.",
+    "stars": 2
+  },
+  {
+    "id": "hl-virtual",
+    "kind": "process",
+    "title": "Virtual object",
+    "tex": "\\begin{gathered}\\text{rays converge to I₁}\\\\\\downarrow\\\\\\text{lens meets them first}\\end{gathered}",
+    "back": "The point they were aiming at is the object, and u is positive.",
+    "stars": 2
+  },
+  {
+    "id": "hl-home",
+    "kind": "mnemonic",
+    "title": "Normal rays go home",
+    "tex": "\\begin{gathered}\\text{along the normal}\\\\\\Rightarrow\\\\\\text{back the same way}\\end{gathered}",
+    "back": "So object and image coincide, and every ray points at C.",
+    "stars": 2
+  },
+  {
+    "id": "hl-depend",
+    "kind": "mnemonic",
+    "title": "Divergers Depend",
+    "tex": "\\begin{gathered}\\text{convex mirror}\\\\\\text{concave lens}\\end{gathered}",
+    "back": "Both diverge light, so both depend on a convex lens for a real image.",
+    "stars": 2
+  }
+]

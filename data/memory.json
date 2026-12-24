@@ -4137,6 +4137,178 @@
    "card": true
   }
  ],
+ "physics/ch-19": [
+  {
+   "id": "ml-farther-follows",
+   "title": "Which one is farther?",
+   "trick": "**Farther Follows**",
+   "meaning": [
+    "The one that moves the **same way as your eye** is the farther one."
+   ],
+   "prompt": "You move your head and the image moves the same way. Is the image nearer or farther than the pin?"
+  },
+  {
+   "id": "ml-plus-for-real",
+   "title": "Plus or minus below the line?",
+   "trick": "**Real image, plus sign**",
+   "meaning": [
+    "For a real image, sizes only: $f=\\dfrac{uv}{u+v}$, for mirror and lens alike."
+   ],
+   "prompt": "Which formula gives f from the sizes of u and v when the image is real?"
+  },
+  {
+   "id": "ml-follows",
+   "title": "Farther Follows",
+   "trick": "Farther Follows",
+   "meaning": [
+    "If the image moves with your eye, move the pin away from you."
+   ],
+   "card": true
+  }
+ ],
+ "physics/ch-20": [
+  {
+   "id": "hl-normal-home",
+   "title": "What does \"image on the object\" mean?",
+   "trick": "**Normal rays go home**",
+   "meaning": [
+    "A ray that hits a mirror along the **normal** returns to where it started, and all normals meet at C."
+   ],
+   "prompt": "Object and image coincide in the convex mirror experiment. How do the rays strike the mirror?"
+  },
+  {
+   "id": "hl-divergers-need",
+   "title": "Which two need a helper?",
+   "trick": "**Divergers Depend**",
+   "meaning": [
+    "The two **diverging** devices, convex mirror and concave lens, **depend** on a convex lens."
+   ],
+   "prompt": "Which two optical devices need a convex lens to have their focal length measured, and why?"
+  },
+  {
+   "id": "hl-home",
+   "title": "Normal rays go home",
+   "trick": "Normal rays go home",
+   "meaning": [
+    "So object and image coincide, and every ray points at C."
+   ],
+   "card": true
+  },
+  {
+   "id": "hl-depend",
+   "title": "Divergers Depend",
+   "trick": "Divergers Depend",
+   "meaning": [
+    "Both diverge light, so both depend on a convex lens for a real image."
+   ],
+   "card": true
+  }
+ ],
+ "physics/ch-21": [
+  {
+   "id": "pr-feet",
+   "title": "What do you line up?",
+   "trick": "**Feet, not heads**",
+   "meaning": [
+    "A leaning pin has its head out of place, but its foot marks the ray."
+   ],
+   "prompt": "Which part of the pins do you bring into one line in the prism experiment, and why?"
+  },
+  {
+   "id": "pr-ie-ad",
+   "title": "The check for every drawing",
+   "trick": "**I E = A D** (**I**ncidence + **E**mergence = **A**ngle + **D**eviation)",
+   "meaning": [
+    "$i+e=A+\\delta$. If a row fails by more than 2°, draw it again."
+   ],
+   "prompt": "Which relation checks a drawing in the prism experiment?"
+  },
+  {
+   "id": "pr-feet-card",
+   "title": "Feet, not heads",
+   "trick": "Feet, not heads",
+   "meaning": [
+    "A leaning pin has its head in the wrong place; its foot marks the ray."
+   ],
+   "card": true
+  },
+  {
+   "id": "pr-iead",
+   "title": "I E = A D",
+   "trick": "I E = A D",
+   "meaning": [
+    "Incidence + Emergence = Angle + Deviation."
+   ],
+   "card": true
+  }
+ ],
+ "physics/ch-22": [
+  {
+   "id": "ri-real-over-apparent",
+   "title": "Which goes on top?",
+   "trick": "**Real rides on top**",
+   "meaning": [
+    "$n=\\dfrac{\\text{real}}{\\text{apparent}}$, for the slab and for $R/R'$. The answer must be more than 1."
+   ],
+   "prompt": "In the ratio for refractive index, which goes on top, the real or the apparent thickness?"
+  },
+  {
+   "id": "ri-mmp",
+   "title": "The three focusings",
+   "trick": "**M**y **S**harp **P**icture: **M**ark, through **S**lab, **P**owder",
+   "meaning": [
+    "$a_1$ on the mark, $a_2$ on the mark through the slab, $a_3$ on the powder on top."
+   ],
+   "prompt": "Name the three things you focus on, in order, with the travelling microscope."
+  },
+  {
+   "id": "ri-real",
+   "title": "Real rides on top",
+   "trick": "Real rides on top",
+   "meaning": [
+    "The answer must be greater than 1."
+   ],
+   "card": true
+  },
+  {
+   "id": "ri-msp",
+   "title": "Mark, Slab, Powder",
+   "trick": "Mark, Slab, Powder",
+   "meaning": [
+    "My Sharp Picture: the three focusings in order."
+   ],
+   "card": true
+  }
+ ],
+ "physics/ch-23": [
+  {
+   "id": "dv-ppnn",
+   "title": "Which way is forward?",
+   "trick": "**P to Plus, N to Negative**",
+   "meaning": [
+    "Forward bias: **p** side to **plus**, **n** side to **negative**. Anything else is reverse."
+   ],
+   "prompt": "How is a diode connected to the supply in forward bias?"
+  },
+  {
+   "id": "dv-milli-micro",
+   "title": "Which meter?",
+   "trick": "**Forward: Milli. Reverse: Micro.** (The bigger flow gets the bigger unit.)",
+   "meaning": [
+    "Forward current is in mA; reverse current is about a thousand times smaller, in µA."
+   ],
+   "prompt": "Which meter is used in forward bias and which in reverse bias of a diode?"
+  },
+  {
+   "id": "dv-pp",
+   "title": "P to Plus, N to Negative",
+   "trick": "P to Plus, N to Negative",
+   "meaning": [
+    "That is forward bias. Anything else is reverse."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "momos-molality",

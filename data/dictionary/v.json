@@ -385,6 +385,32 @@
    "origin": "Medieval Latin verbatim, from verbum 'word' (verb, verbal)."
   },
   {
+   "id": "vernier-scale",
+   "word": "vernier scale",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VUR-nee-er skayl",
+   "short": "a small sliding scale that reads fractions of a division",
+   "senses": [
+    {
+     "meaning": "A short sliding scale beside a main scale. The line that matches a main-scale line tells how many extra fractions of a division to add.",
+     "example": "The seventh vernier line matched, so he added seven least counts.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "vernier"
+   ],
+   "origin": "Named after Pierre Vernier, who described it in 1631.",
+   "related": [
+    "least-count",
+    "travelling-microscope"
+   ]
+  },
+  {
    "id": "vestige",
    "word": "vestige",
    "kind": "word",
@@ -518,6 +544,53 @@
    "origin": "Latin vindicare, 'to claim, avenge, set free'.",
    "forms": [
     "vindicate (verb)"
+   ]
+  },
+  {
+   "id": "virtual-image",
+   "word": "virtual image",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VUR-choo-ul IM-ij",
+   "short": "an image the light only seems to come from; no screen can catch it",
+   "senses": [
+    {
+     "meaning": "An image at the point from which spreading rays only appear to come. No light meets there, so a screen placed there stays blank.",
+     "example": "Your face in a bathroom mirror is a virtual image.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "real image"
+   ],
+   "related": [
+    "real-image",
+    "virtual-object"
+   ]
+  },
+  {
+   "id": "virtual-object",
+   "word": "virtual object",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VUR-choo-ul OB-jekt",
+   "short": "the point towards which rays converge before a lens or mirror meets them",
+   "senses": [
+    {
+     "meaning": "The point at which converging rays would have met if the next lens or mirror had not come in the way. That lens treats it as its object.",
+     "example": "The first image became a virtual object for the concave lens.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "virtual-image",
+    "concave-lens"
    ]
   },
   {

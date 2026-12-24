@@ -1387,6 +1387,28 @@
    ]
   },
   {
+   "id": "centre-of-curvature",
+   "word": "centre of curvature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-ter ov KUR-vuh-cher",
+   "short": "the centre of the sphere of which a mirror or lens face is a part",
+   "senses": [
+    {
+     "meaning": "The centre of the sphere from which a mirror or a lens surface could have been cut. Every normal to the surface passes through it.",
+     "example": "A pin at the centre of curvature of a concave mirror meets its own image.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "concave-mirror",
+    "convex-mirror"
+   ]
+  },
+  {
    "id": "centre-of-mass",
    "word": "centre of mass",
    "kind": "term",
@@ -3262,6 +3284,60 @@
    ]
   },
   {
+   "id": "concave-lens",
+   "word": "concave lens",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-kayv lenz",
+   "short": "a lens thinner in the middle, which spreads parallel rays",
+   "senses": [
+    {
+     "meaning": "A lens that is thinner in the middle than at the edge. In air it diverges parallel light, as if it came from a focus on the near side.",
+     "example": "Glasses for short sight use a concave lens.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "diverging lens"
+   ],
+   "opposites": [
+    "convex lens"
+   ],
+   "related": [
+    "convex-lens",
+    "virtual-image"
+   ]
+  },
+  {
+   "id": "concave-mirror",
+   "word": "concave mirror",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-kayv MIR-er",
+   "short": "a mirror curved inwards, which brings parallel rays to a focus",
+   "senses": [
+    {
+     "meaning": "A spherical mirror whose reflecting side is hollow. It converges parallel light to a point in front of it.",
+     "example": "A torch uses a concave mirror behind the bulb.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "convex mirror"
+   ],
+   "origin": "Concave comes from Latin concavus, hollow.",
+   "related": [
+    "convex-mirror",
+    "focal-length"
+   ]
+  },
+  {
    "id": "conceit",
    "word": "conceit",
    "kind": "word",
@@ -4295,6 +4371,60 @@
    "origin": "Latin convertere, 'to turn around': a noun turned into a verb, as in to google, to text.",
    "related": [
     "derivation"
+   ]
+  },
+  {
+   "id": "convex-lens",
+   "word": "convex lens",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-veks lenz",
+   "short": "a lens thicker in the middle, which brings parallel rays together",
+   "senses": [
+    {
+     "meaning": "A lens that is thicker in the middle than at the edge. In air it converges parallel light to a focus.",
+     "example": "A magnifying glass is a convex lens.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "converging lens"
+   ],
+   "opposites": [
+    "concave lens"
+   ],
+   "related": [
+    "concave-lens",
+    "focal-length"
+   ]
+  },
+  {
+   "id": "convex-mirror",
+   "word": "convex mirror",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-veks MIR-er",
+   "short": "a mirror that bulges outwards and spreads light",
+   "senses": [
+    {
+     "meaning": "A spherical mirror whose reflecting side bulges out. It diverges light and always shows a small, upright, virtual image of a real object.",
+     "example": "A convex mirror at a road bend shows a wide view.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "opposites": [
+    "concave mirror"
+   ],
+   "origin": "Convex comes from Latin convexus, arched or vaulted.",
+   "related": [
+    "concave-mirror",
+    "centre-of-curvature"
    ]
   },
   {
