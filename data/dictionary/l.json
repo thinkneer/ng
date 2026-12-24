@@ -749,6 +749,29 @@
    ]
   },
   {
+   "id": "limiting-reagent",
+   "word": "limiting reagent",
+   "kind": "term",
+   "pos": "noun",
+   "short": "the reactant that is used up first",
+   "senses": [
+    {
+     "meaning": "The reactant that runs out first and so decides how much product can form.",
+     "example": "Here oxalic acid is the limiting reagent.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "limiting reactant"
+   ],
+   "related": [
+    "yield"
+   ]
+  },
+  {
    "id": "line-spectrum",
    "word": "line spectrum",
    "kind": "term",
@@ -1235,6 +1258,29 @@
    ]
   },
   {
+   "id": "locating-agent",
+   "word": "locating agent",
+   "kind": "term",
+   "pos": "noun",
+   "short": "a reagent that makes colourless spots visible",
+   "senses": [
+    {
+     "meaning": "A substance sprayed on a chromatogram, or used as a vapour, to colour spots that cannot be seen.",
+     "example": "Ninhydrin is a locating agent for amino acids.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "developer"
+   ],
+   "related": [
+    "chromatography"
+   ]
+  },
+  {
    "id": "locomotive",
    "word": "locomotive",
    "kind": "word",
@@ -1610,6 +1656,59 @@
    "related": [
     "antibody",
     "thymus"
+   ]
+  },
+  {
+   "id": "lyophilic",
+   "word": "lyophilic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ly-oh-FIL-ik",
+   "short": "solvent-loving; describes a sol that forms easily and stays",
+   "senses": [
+    {
+     "meaning": "Describes a colloid whose particles attract the liquid and carry a coat of it, so the sol forms on mixing and is stable.",
+     "example": "Starch forms a lyophilic sol in water.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek lyein, \"to loosen or dissolve\", + philos, \"loving\".",
+   "opposites": [
+    "lyophobic"
+   ],
+   "related": [
+    "sol",
+    "lyophobic"
+   ]
+  },
+  {
+   "id": "lyophobic",
+   "word": "lyophobic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "ly-oh-FOH-bik",
+   "short": "solvent-hating; describes a sol held apart only by charge",
+   "senses": [
+    {
+     "meaning": "Describes a colloid whose particles have little attraction for the liquid; it must be made by a reaction and falls out when salt cancels its charge.",
+     "example": "Iron(III) hydroxide forms a lyophobic sol.",
+     "subject": "chemistry",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek lyein, \"to loosen or dissolve\", + phobos, \"fear\".",
+   "opposites": [
+    "lyophilic"
+   ],
+   "related": [
+    "sol",
+    "lyophilic",
+    "coagulation"
    ]
   },
   {
