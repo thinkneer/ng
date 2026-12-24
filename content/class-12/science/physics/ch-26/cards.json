@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pj-marks",
+    "kind": "formula",
+    "title": "Physics practical marks",
+    "tex": "\\begin{gathered}7+7+5\\\\+3+3+5=30\\end{gathered}",
+    "legend": [
+      "7 + 7 = two experiments",
+      "5 = record",
+      "3 + 3 = activity, project",
+      "5 = viva"
+    ],
+    "back": "Record and project are earned before the day.",
+    "stars": 3
+  },
+  {
+    "id": "pj-cell",
+    "kind": "figure",
+    "title": "E and r of a cell",
+    "svg": "ref: notes#pj-cell",
+    "back": "Vary the current; read V across the cell each time.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "pj-graph",
+    "kind": "figure",
+    "title": "V against I for a cell",
+    "svg": "ref: notes#pj-graph",
+    "back": "Intercept E = 1.50 V; slope −r, so r = 0.80 Ω.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "pj-line",
+    "kind": "formula",
+    "title": "Terminal voltage",
+    "tex": "V=E-Ir",
+    "legend": [
+      "E = EMF",
+      "r = internal resistance",
+      "I = current drawn"
+    ],
+    "back": "A straight line: intercept E, slope −r.",
+    "stars": 3
+  },
+  {
+    "id": "pj-three-ones",
+    "kind": "mnemonic",
+    "title": "The project test",
+    "tex": "\\begin{gathered}\\text{One Question}\\\\\\text{One Change}\\\\\\text{One Graph}\\end{gathered}",
+    "back": "Change one thing at a time and let one graph answer.",
+    "stars": 2
+  },
+  {
+    "id": "pj-errors-card",
+    "kind": "compare",
+    "title": "Random or systematic?",
+    "tex": "\\begin{gathered}\\text{random: repeat, mean}\\\\\\text{systematic: correct it}\\end{gathered}",
+    "back": "Random errors scatter both ways; systematic errors shift all readings one way.",
+    "stars": 3
+  },
+  {
+    "id": "pj-record-card",
+    "kind": "process",
+    "title": "Record write-up",
+    "tex": "\\begin{gathered}\\text{aim, apparatus}\\\\\\downarrow\\\\\\text{diagram, theory}\\\\\\downarrow\\\\\\text{table, one sum}\\\\\\downarrow\\\\\\text{graph, result}\\\\\\downarrow\\\\\\text{errors, signature}\\end{gathered}",
+    "back": "The same order for every experiment, done the same week.",
+    "stars": 2
+  },
+  {
+    "id": "pj-day-card",
+    "kind": "process",
+    "title": "At the table",
+    "tex": "\\begin{gathered}\\text{read the slip}\\\\\\downarrow\\\\\\text{tables first}\\\\\\downarrow\\\\\\text{circuit checked}\\\\\\downarrow\\\\\\text{trial reading}\\\\\\downarrow\\\\\\text{both results}\\end{gathered}",
+    "back": "Never change a reading to make it fit: cross it out and repeat it.",
+    "stars": 3
+  }
+]

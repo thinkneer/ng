@@ -10620,6 +10620,7 @@
                         "explain": 2,
                         "numerical": 2,
                         "graph": 1,
+                        "video": 1,
                         "mnemonic": 2
                       },
                       "words": 1603,
@@ -10721,6 +10722,106 @@
                       "read_minutes": 5,
                       "cards": 8,
                       "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-24",
+                      "number": 24,
+                      "title": "Practical: Electrical Activities",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "The six Section A activities: assemble a circuit, find its faults, potential drop along a wire, multimeter, inductor with and without an iron core, household circuit; diagrams, sample readings, results and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 6,
+                        "draw": 3,
+                        "steps": 2,
+                        "numerical": 6,
+                        "fill": 3,
+                        "explain": 2,
+                        "derive": 1,
+                        "graph": 1,
+                        "video": 1,
+                        "mnemonic": 2
+                      },
+                      "words": 1706,
+                      "read_minutes": 6,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-25",
+                      "number": 25,
+                      "title": "Practical: Light and Device Activities",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "The seven Section B activities: images by a lens or mirror, two lenses for a given focal length, glass slab, thin slit, naming parts, diode and LED, LDR; diagrams, sample readings, results and viva.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 6,
+                        "draw": 2,
+                        "steps": 1,
+                        "fill": 4,
+                        "graph": 2,
+                        "numerical": 6,
+                        "video": 4,
+                        "derive": 1,
+                        "explain": 1,
+                        "mnemonic": 2
+                      },
+                      "words": 1856,
+                      "read_minutes": 7,
+                      "cards": 10,
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-26",
+                      "number": 26,
+                      "title": "Practical: Project, Record and Exam Day",
+                      "unit": "P",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true
+                      },
+                      "marks_hint": "Practical exam (30 marks): two experiments 7 + 7, record 5, activity 3, project 3, viva 5",
+                      "summary": "The eight suggested projects and their graphs, one project worked from start to end, errors, the record and project file, a viva bank for all practicals, and a plan for the three hours.",
+                      "questions": 0,
+                      "question_types": {},
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "mnemonic": 2,
+                        "figure": 2,
+                        "draw": 2,
+                        "derive": 1,
+                        "numerical": 2,
+                        "graph": 1,
+                        "video": 1,
+                        "compare": 1,
+                        "steps": 2,
+                        "explain": 2
+                      },
+                      "words": 1384,
+                      "read_minutes": 5,
+                      "cards": 8,
+                      "mnemonics": 3
                     }
                   ]
                 }
@@ -10787,11 +10888,11 @@
               ],
               "timeline": true,
               "counts": {
-                "notes": 23,
-                "mustknow": 23,
-                "formulas": 23,
+                "notes": 26,
+                "mustknow": 26,
+                "formulas": 26,
                 "questions": 14,
-                "chapters": 23
+                "chapters": 26
               },
               "exam_mode": "built"
             },

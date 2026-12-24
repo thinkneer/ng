@@ -1602,6 +1602,28 @@
    ]
   },
   {
+   "id": "short-circuit",
+   "word": "short circuit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHORT SUR-kit",
+   "short": "an accidental path of almost no resistance, with a very large current",
+   "senses": [
+    {
+     "meaning": "A path of almost no resistance between two points that should not be joined. The current becomes very large and can heat the wires dangerously.",
+     "example": "Worn insulation let live and neutral touch, and the short circuit melted the fuse.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "open-circuit",
+    "fuse"
+   ]
+  },
+  {
    "id": "shortest-distance",
    "word": "shortest distance",
    "kind": "term",
@@ -4821,6 +4843,28 @@
    "related": [
     "inconsistent-system",
     "coefficient"
+   ]
+  },
+  {
+   "id": "systematic-error",
+   "word": "systematic error",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sis-tuh-MAT-ik ER-er",
+   "short": "an error that shifts every reading the same way",
+   "senses": [
+    {
+     "meaning": "An error with a fixed cause, such as a zero error, that makes all readings too high or all too low. Repeating does not remove it; it must be found and corrected.",
+     "example": "A meter that starts at 0.2 instead of 0 gives a systematic error.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "random-error",
+    "zero-error"
    ]
   },
   {

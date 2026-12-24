@@ -1,0 +1,115 @@
+[
+  {
+    "id": "act-assemble",
+    "kind": "figure",
+    "title": "Assemble a circuit",
+    "svg": "ref: notes#act-assemble",
+    "back": "Main loop first, voltmeter last. + faces +. Key open until all is checked.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-wrong",
+    "kind": "figure",
+    "title": "Find three faults",
+    "svg": "ref: notes#act-wrong",
+    "back": "Voltmeter in series, ammeter in parallel, battery reversed.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-drop",
+    "kind": "figure",
+    "title": "Potential drop along a wire",
+    "svg": "ref: notes#act-drop",
+    "back": "Steady current, uniform wire: V is proportional to l.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-multi",
+    "kind": "figure",
+    "title": "Three ways to join a multimeter",
+    "svg": "ref: notes#act-multi",
+    "back": "Voltage across, current in series, resistance alone with the power off.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-inductor",
+    "kind": "figure",
+    "title": "Coil and iron core on a.c.",
+    "svg": "ref: notes#act-inductor",
+    "back": "Core in: L rises, Z rises, current falls. D.c. resistance stays the same.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-house",
+    "kind": "figure",
+    "title": "Household circuit",
+    "svg": "ref: notes#act-house",
+    "back": "Parallel bulbs; each switch and the one fuse on the live side.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "practical"
+    ]
+  },
+  {
+    "id": "act-gradient-card",
+    "kind": "formula",
+    "title": "Potential gradient",
+    "tex": "\\dfrac Vl=\\dfrac{I\\rho}{A}",
+    "legend": [
+      "I = steady current",
+      "ρ = resistivity",
+      "A = area of cross-section"
+    ],
+    "back": "It is the slope of the V–l graph. More current or a thinner wire: steeper.",
+    "stars": 2
+  },
+  {
+    "id": "act-z-card",
+    "kind": "formula",
+    "title": "Impedance of a coil",
+    "tex": "Z=\\sqrt{R^2+X_L^2}",
+    "legend": [
+      "R = d.c. resistance",
+      "X = 2πfL"
+    ],
+    "back": "R from the d.c. readings, Z from the a.c. readings, then L.",
+    "stars": 3
+  },
+  {
+    "id": "act-fuse-card",
+    "kind": "process",
+    "title": "Choose a fuse",
+    "tex": "\\begin{gathered}\\text{add the powers}\\\\\\downarrow\\\\I=P/V\\\\\\downarrow\\\\\\text{next fuse above I}\\end{gathered}",
+    "back": "Three 40 W bulbs on 220 V take 0.55 A: use 1 A.",
+    "stars": 2
+  },
+  {
+    "id": "act-meters-card",
+    "kind": "mnemonic",
+    "title": "Along and Visits",
+    "tex": "\\begin{gathered}\\text{Ammeter: Along the path}\\\\\\text{Voltmeter: Visits}\\end{gathered}",
+    "back": "Ammeter in series; voltmeter added from outside, in parallel.",
+    "stars": 2
+  }
+]
