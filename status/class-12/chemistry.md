@@ -121,10 +121,11 @@ No "(to be added as SVG)" placeholders remain in any file.
 
 **On the site** (unit P, 0 theory marks, ids from ch-11, no `questions.json`; colour 8A3A7A):
 - **ch-11 Standard solutions and the burette, ch-12 KMnO₄ against oxalic acid, ch-13 KMnO₄ against Mohr's salt** (24 Dec 2026, from NCERT's lab manual, unit 6). One imaginary permanganate bottle runs through both titrations and gives 0.0204 M (3.22 g L⁻¹) each time. All readings are made up and labelled *sample readings*. Molar masses used: 126, 392, 158.
+- **ch-14 anions with dilute acid, ch-15 anions with concentrated acid, ch-16 sulphate, phosphate and the whole anion search** (24 Dec 2026, from NCERT's lab manual, unit 7). All 12 anions of the official list, sorted as "three doors"; the sodium carbonate extract is in ch-14, which acid goes before which reagent and one complete sample record (a chloride) in ch-16. The cation page should finish that record: keep the salt white, soluble and a chloride. Constants used: Ksp AgCl 1.8 × 10⁻¹⁰, AgBr 5.0 × 10⁻¹³, AgI 8.3 × 10⁻¹⁷, BaSO₄ 1.1 × 10⁻¹⁰; [Ag(NH₃)₂]⁺ 1.7 × 10⁷.
 
 **Conventions:** as Physics practicals; aim, theory, steps, sample readings, worked calculation, precautions with reasons, viva in Must know. Safety lines wherever acids, gases or poisons appear.
 
-**Next:** salt analysis, anions → cations and a full worked salt → content-based experiments and functional-group tests → project, record, viva bank and exam day.
+**Next:** salt analysis, cations and a full worked salt → content-based experiments and functional-group tests → project, record, viva bank and exam day.
 
 ## For the Site chat (not done here: subject chats do not edit scripts or app code)
 - `scripts/build-index.mjs` counts SVG markup as words in the notes length check, so a chapter with several figures can trip the 3 600-word warning. Suggest stripping `<figure>…</figure>` before counting.
