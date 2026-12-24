@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Draw the ray diagram of a refracting telescope in normal adjustment and derive its magnifying power. Objective 150 cm, eyepiece 5 cm: find it. Give two reasons to prefer a reflecting telescope.",
+      "ask": "Draw the ray diagram of a refracting telescope in normal adjustment and derive its magnifying power. Objective 140 cm, eyepiece 5 cm: find it. Give two reasons to prefer a reflecting telescope.",
       "marks": "3 or 5",
       "seen": [
         "2017",
@@ -14,22 +14,24 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "30"
+      "answer": "28",
+      "practice": "phy-09-q11"
     },
     {
       "id": "lk-02",
-      "ask": "Draw the ray diagram of a concave mirror forming a real image and derive the mirror formula.",
+      "ask": "Draw the ray diagram of a concave mirror forming a real image of an object beyond C and derive the mirror formula.",
       "marks": "3 or 5",
       "seen": [
         "2018",
         "2020",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "practice": "phy-09-q12"
     },
     {
       "id": "lk-03",
-      "ask": "Derive the lens maker's formula. A biconvex lens (n = 1.5, both radii 20 cm) is put in water (n = 1.33): find its focal length in air and in water.",
+      "ask": "Derive the lens maker's formula. A biconvex lens (n = 1.5, both radii 15 cm) is put in water (n = 4/3): find its focal length in air and in water.",
       "marks": "3 or 5",
       "seen": [
         "2017",
@@ -40,11 +42,12 @@
         "2026"
       ],
       "stars": 3,
-      "answer": "20 cm; about 78 cm"
+      "answer": "15 cm; 60 cm",
+      "practice": "phy-09-q13"
     },
     {
       "id": "lk-04",
-      "ask": "State the two conditions for total internal reflection and relate the critical angle to refractive index. Explain the sparkle of a diamond or an optical fibre.",
+      "ask": "State the two conditions for total internal reflection and relate the critical angle to refractive index. Use it to explain the sparkle of a diamond (n = 2.42).",
       "marks": "2 or 3",
       "seen": [
         "2019",
@@ -53,11 +56,13 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "phy-09-q14",
+      "answer": "sin c = 1/n; about 24.4° for diamond"
     },
     {
       "id": "lk-05",
-      "ask": "Draw deviation against angle of incidence for a prism. An equilateral prism has a minimum deviation of 30°: find n.",
+      "ask": "Draw deviation against angle of incidence for a prism. Why do two angles of incidence give the same deviation? An equilateral prism has a minimum deviation of 37°: find n (sin 48.5° = 0.75).",
       "marks": "2 or 3",
       "seen": [
         "2017",
@@ -67,17 +72,20 @@
         "2025"
       ],
       "stars": 3,
-      "answer": "√2 ≈ 1.41"
+      "answer": "1.5",
+      "practice": "phy-09-q15"
     },
     {
       "id": "lk-06",
-      "ask": "Draw the ray diagram of a compound microscope and derive its magnifying power. Why are both focal lengths short?",
+      "ask": "Draw the ray diagram of a compound microscope with the final image at the near point and derive its magnifying power. Why are both focal lengths short?",
       "marks": "5",
       "seen": [
         "2023",
         "SQP"
       ],
-      "stars": 1
+      "stars": 1,
+      "practice": "phy-09-q16",
+      "answer": "(L/fo)(1 + D/fe)"
     }
   ]
 }
