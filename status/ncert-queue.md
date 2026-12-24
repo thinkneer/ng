@@ -8,7 +8,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
 _Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
-1. **Priority 2** leftovers: 1 line (Biology ch-13 to ch-19). Written, but without the latest-rules pass.
+1. **Priority 2** leftovers: done 24 Dec 2026.
 2. **Priority 3: Class 12 practicals and internal marks** (practical window opens 1 Jan 2027).
 3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar).
 4. **Class 11** section, top to bottom.
@@ -124,7 +124,7 @@ _Niyaz, 15 Dec 2026: "Prioritize class 12th science, recheck notes, links as per
 - [x] biology ch-07 + ch-08 (a quick check in every section; videos 4 and 3; dictionary links 34 and 32)
 - [x] biology ch-09 + ch-10 (a quick check in every section; videos 5 and 3; dictionary links 38 and 33)
 - [x] biology ch-11 + ch-12 (a quick check in every section; videos 3 and 4; dictionary links 40 and 35)
-- [ ] biology ch-13 + practicals ch-14 … ch-19 (practicals: one video each only where a demonstration of the experiment helps; quick checks)
+- [x] biology ch-13 + practicals ch-14 … ch-19 (a quick check in every section; videos 5 in ch-13, one each in ch-14 to ch-17, none needed in ch-18 and ch-19; dictionary links 38 in ch-13 and 60 in the practicals). **Priority 2 is done.**
 
 ## Priority 3: Class 12 practicals and internal marks (23 Dec 2026)
 _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). Physics and Chemistry have **nothing** on the site for their 30 practical marks. One item per run. First read the 2026–27 practical syllabus and marks split on cbseacademic.nic.in (WebFetch) and write the list into the subject's status file; cover only what is on it._
@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 biology ch-13 + ch-14 … ch-19 · 2026-12-24 03:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -471,3 +470,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-23 21:28 UTC · Priority 2 · Class 12 biology ch-07 + ch-08 (latest rules) · earlier-ideas boxes, quick checks in every section, 7 checked videos, 8 side notes, new figures (replication of a retrovirus, Fleming's plate), living graph of primary and secondary response, 4 numericals, 51 new dictionary words (+ a biology sense on vector); timeline already had 8 events; X: nothing credible · next: biology ch-09 + ch-10
 - 2026-12-23 23:45 UTC · Priority 2 · Class 12 biology ch-09 + ch-10 (latest rules) · earlier-ideas boxes, quick checks in every section, 8 checked videos, 10 side notes, new figures (agarose gel, loop of ADA gene therapy), 2 numericals, 56 new dictionary words (+ a biology sense on primer and denaturation); timeline already had 5 events; X: nothing credible on these topics · next: biology ch-11 + ch-12
 - 2026-12-24 01:29 UTC · Priority 2 · Class 12 biology ch-11 + ch-12 (latest rules) · earlier-ideas boxes, quick checks in every section, the long interactions section split into five, 7 checked videos, 5 side notes, new figures (barnacles before and after, five warblers in one tree, decomposition in soil with `ng-draw`), living graph of litter decay, 2 numericals, 54 new dictionary words (+ biology senses on 8); timeline already had 5 events; X: nothing credible · next: biology ch-13 + practicals ch-14 to ch-19
+- 2026-12-24 03:31 UTC · Priority 2 · Class 12 biology ch-13 + practicals ch-14 to ch-19 (latest rules) · Ch 13 re-cut into ten sections with the exercises' missing answers, earlier-ideas boxes, quick checks in every section, 9 checked videos, new figures (100 recorded species, a forest in pieces, same density with different frequency), living graph of species lost, 4 numericals in ch-13 and the practicals' 2, 64 new dictionary words (+ biology senses on 3); recipe relinked (10/10 sections); timeline already had 5 events; X: nothing credible · Priority 2 is done · next: Priority 3, physics practicals (unit setup + Section A electricity experiments)

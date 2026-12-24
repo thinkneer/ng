@@ -1,25 +1,52 @@
 # Practical · Pollen germination
 
-This experiment shows, under a microscope, what happens on a stigma: a pollen grain takes up water and nutrients and sends out a pollen tube. It is in the 2026–27 list of experiments and ties straight to Ch 1 (pollen grain, germ pores, pollen–pistil interaction).
+This experiment shows, under a microscope, what happens on a [[stigma]]: a pollen grain takes up water and nutrients and sends out a [[pollen tube|pollen-tube]]. It is in the 2026–27 list of experiments and ties straight to Ch 1 (pollen grain, [[germ pores|germ-pore]], pollen–pistil interaction).
+
+:::tip You need from earlier
+- **Pollen grain:** [[exine]], intine, germ pores, vegetative and generative cells (Ch 1).
+- **Pollen–pistil interaction:** the stigma accepts the right pollen and feeds its tube (Ch 1).
+- **Osmosis:** water moves towards the stronger solution (Class 9 Science).
+- **Using a microscope:** low power first, then high power (Class 9 Science).
+:::
 
 ## Aim and principle
 
-**Aim.** To prepare a temporary mount to observe pollen germination.
+**Aim.** To prepare a [[temporary mount|temporary-mount]] to observe pollen germination.
 
-**Principle.** On a compatible stigma, a pollen grain germinates: a pollen tube grows out through one of the **germ pores** of the exine. The stigma surface supplies water, sugars and other substances. In the laboratory we copy this with a **nutrient medium of sucrose** in water; a small amount of **boric acid** is added because boron helps pollen-tube growth. Pollen of flowers such as *Catharanthus* (periwinkle, sadabahar), pea, *Hibiscus* or balsam germinates within about 15–30 minutes in such a medium.
+**Principle.** On a compatible stigma, a pollen grain germinates: a pollen tube grows out through one of the **germ pores** of the exine. The stigma surface supplies water, sugars and other substances. In the laboratory we copy this with a **nutrient medium of sucrose** in water; a small amount of **[[boric acid|boric-acid]]** is added because boron helps pollen-tube growth. Pollen of flowers such as *Catharanthus* ([[periwinkle]], sadabahar), pea, *Hibiscus* or balsam germinates within about 15–30 minutes in such a medium.
 
 :::tip Sugar strength
 A medium that is too strong draws water out of the pollen and stops germination; too weak and the grains may burst. About 10% sucrose works for most flowers.
 :::
 
+```ng-fill
+id: pollen-predict-medium
+title: Change the medium, predict the slide
+cols: Medium | What you would see
+row: 10% sucrose + boric acid | [[many grains with tubes]]
+row: Plain water | [[grains swell, some burst]]
+row: 40% sucrose | [[grains lose water and shrink; few or no tubes]]
+row: 10% sucrose, no boric acid | [[fewer, shorter tubes]]
+```
+
 **In one breath:** Pollen germinates when it gets water, sugar and boron, as on a stigma. In a 10% sucrose drop with a trace of boric acid, the tube comes out through a germ pore within half an hour.
 
 ## Materials
 
-- Freshly opened flowers with mature anthers (*Catharanthus*, pea, *Hibiscus*, balsam)
+- Freshly opened flowers with mature [[anthers|anther]] (*Catharanthus*, pea, *Hibiscus*, balsam)
 - Sucrose, boric acid, distilled water, beaker
 - Cavity slide (or a watch glass), coverslip, needle or fine brush, dropper
 - Compound microscope; a Petri dish with moist filter paper (moist chamber)
+
+```ng-fill
+id: pollen-why-tray
+title: Why is it on the tray?
+cols: Item | Its job here
+row: Cavity slide | [[holds a deep drop, so grains are not crushed]]
+row: Moist filter paper | [[keeps the air damp; the drop does not dry]]
+row: Fine brush | [[dusts a little pollen without tearing the anther]]
+row: Freshly opened flower | [[its pollen is still viable]]
+```
 
 **In one breath:** Fresh flowers, a sucrose–boric acid medium, a cavity slide, a brush and a microscope; a moist chamber stops the drop drying.
 
@@ -42,6 +69,21 @@ title: What goes into the medium
 trick: **S**weet **B**oy: **S**ucrose feeds, **B**oric acid boosts
 meaning: **Sucrose** gives energy and keeps the right concentration; **boric acid** (boron) helps the pollen tube grow.
 prompt: Name the two chemicals in a pollen germination medium and their roles.
+```
+
+```ng-video
+id: pollen-video
+title: Pollen Germination in vitro
+youtube: https://www.youtube.com/watch?v=-uv9zI03UGo
+channel: BioIrvine
+note: Watch where the tube comes out. Then draw one grain with its tube and mark the germ pore.
+```
+
+```ng-explain
+id: pollen-explain-chamber
+prompt: A student leaves the slide on the open table for 30 minutes and finds no pollen tubes. In three lines, explain what went wrong and what to do.
+lines: 3
+answer: The drop dried in the open air, so its sugar became too concentrated. Water then moved out of the pollen by osmosis, and the tubes could not grow. Repeat with fresh pollen and keep the slide in a moist chamber, a Petri dish with wet filter paper.
 ```
 
 **In one breath:** Medium → one drop → dust pollen → moist chamber 15–30 min → coverslip → low then high power → count.
@@ -77,7 +119,7 @@ svg: ref: notes#pollen-germinating
 time: 3
 ```
 
-Under the microscope many grains show a **pollen tube** coming out through a germ pore; some grains stay ungerminated. In an older tube, the **tube nucleus** lies near the tip with the **two male gametes** behind it.
+Under the microscope many grains show a **pollen tube** coming out through a germ pore; some grains stay ungerminated. In an older tube, the **[[tube nucleus|tube-nucleus]]** lies near the tip with the **two male [[gametes|gamete]]** behind it.
 
 **Observation table**
 
@@ -127,6 +169,17 @@ title: Where does the tube come out?
 trick: **Germ pore = Gate**
 meaning: The pollen tube always emerges through a germ pore, where the exine has no sporopollenin.
 prompt: Through which part of the pollen wall does the pollen tube emerge?
+```
+
+<aside class="side-note"><b>Side note:</b> A pollen tube is one of the fastest-growing cells known. In maize it travels the length of the silk, often more than 20 cm, in about a day. Boron strengthens the new wall at the growing tip.</aside>
+
+```ng-fill
+id: pollen-fault-finder
+title: Find the fault
+cols: What the slide shows | Likely fault
+row: Hardly any grain has a tube | [[old or unripe pollen]]
+row: Grains lie in heaps, hard to count | [[too much pollen dusted on]]
+row: Dark round rings that hide the grains | [[air bubbles under the coverslip]]
 ```
 
 **In one breath:** Result: tubes through germ pores in a stigma-like medium. Precautions: fresh pollen, clean slide, one drop, moist chamber, low power first.

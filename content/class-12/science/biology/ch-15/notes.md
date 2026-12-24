@@ -1,14 +1,31 @@
 # Practical · Quadrat study: density and frequency
 
-Two experiments in the 2026–27 list use the same field method: **population density** and **population frequency** of plants by the quadrat method. They link to Ch 11 (population attributes), and you can do both from one set of counts.
+Two experiments in the 2026–27 list use the same field method: **population [[density|population-density]]** and **population [[frequency]]** of plants by the [[quadrat]] method. They link to Ch 11 (population attributes), and you can do both from one set of counts.
+
+:::tip You need from earlier
+- **Population and its attributes:** density, birth and death rates (Ch 11).
+- **Species:** plants of one kind that can breed with each other (Class 11).
+- **Random:** every spot has the same chance of being chosen (Class 9 Maths, Probability).
+- **Average and percentage** (earlier Maths).
+:::
 
 ## Aim and principle
 
 **Aims.** (i) To study the population density of plants by the quadrat method. (ii) To study the population frequency of plants by the quadrat method.
 
-**Principle.** We cannot count every plant in a large area, so we count them in a few small, equal **sample plots** called **quadrats**, placed **at random**, and scale up. A quadrat for herbs is usually **1 m × 1 m**.
-- **Density** tells us **how many** individuals of a species there are per unit area (per quadrat).
+**Principle.** We cannot count every plant in a large area, so we count them in a few small, equal **[[sample plots|sample]]** called **quadrats**, placed **[[at random|random]]**, and scale up. A quadrat for herbs is usually **1 m × 1 m**.
+- **Density** tells us **how many** individuals of a [[species]] there are per unit area (per quadrat).
 - **Frequency** tells us **how widely spread** a species is: in what percentage of the quadrats it occurs.
+
+```ng-fill
+id: quadrat-which-measure
+title: Density or frequency?
+cols: Question about the field | Measure
+row: How many tulsi plants grow per square metre? | [[density]]
+row: Is grass found almost everywhere? | [[frequency]]
+row: How many weed plants must be pulled in all? | [[density (× the area)]]
+row: Do daisies grow only in one corner? | [[frequency (it will be low)]]
+```
 
 **In one breath:** Count plants in a few random 1 m × 1 m quadrats. Density = how many per quadrat; frequency = in what percentage of quadrats the species turns up.
 
@@ -17,6 +34,15 @@ Two experiments in the 2026–27 list use the same field method: **population de
 - Four nails or pegs and a string (or a ready 1 m × 1 m frame); a metre scale or measuring tape
 - Notebook and pencil; a hand lens to identify small plants
 - A field, lawn or open ground with several kinds of herbs
+
+```ng-fill
+id: quadrat-size
+title: Match the quadrat to the plant
+cols: Plants studied | Usual quadrat
+row: Herbs and grasses | [[1 m × 1 m]]
+row: Shrubs | [[about 5 m × 5 m]]
+row: Trees | [[about 10 m × 10 m]]
+```
 
 **In one breath:** A string-and-peg quadrat of 1 m², tape, notebook and a patch of ground with mixed herbs.
 
@@ -67,6 +93,21 @@ title: How to place quadrats
 trick: **Throw, don't choose**
 meaning: Quadrats are placed at random, so the sample is not biased towards thick or thin patches.
 prompt: Why are quadrats placed at random?
+```
+
+```ng-video
+id: quadrat-video
+title: Sampling with Quadrats - GCSE Biology Required Practical
+youtube: https://www.youtube.com/watch?v=RhMOCxXcDrQ
+channel: Malmesbury Education
+note: Then write, in your own words, the two steps that keep the sampling random.
+```
+
+```ng-explain
+id: quadrat-explain-random
+prompt: Your friend puts all ten quadrats where the grass looks thickest. In two or three lines, say what happens to the result and how to fix it.
+lines: 3
+answer: The sample is biased: the density comes out higher than the true value for the whole field. Mark the field like a graph with two tapes, draw random numbers for the two coordinates, and place each quadrat there, even where the ground is bare.
 ```
 
 **In one breath:** Mark 1 m² quadrats, place at least ten at random, identify and count each species (boundary plants only if more than half inside), record, then calculate.
@@ -127,6 +168,23 @@ step: Frequency $=\dfrac{ {{k}} }{ {{q}} }\times100$.
 step: $=$ **{{k/q*100:1}}%**.
 ```
 
+```ng-figure
+id: quadrat-same-density
+title: Same density, different frequency
+svg:
+<svg viewBox="0 0 330 128" role="img" aria-label="Ten quadrats with all twenty plants in one, beside ten quadrats with two plants in each">
+<path fill="none" stroke="currentColor" stroke-width="1" d="M14,24h23v23h-23ZM40,24h23v23h-23ZM66,24h23v23h-23ZM92,24h23v23h-23ZM118,24h23v23h-23ZM14,50h23v23h-23ZM40,50h23v23h-23ZM66,50h23v23h-23ZM92,50h23v23h-23ZM118,50h23v23h-23Z"/><g fill="#E0B400" stroke="currentColor" stroke-width="0.4"><circle cx="95.8" cy="29" r="1.5"/><circle cx="99.7" cy="29" r="1.5"/><circle cx="103.6" cy="29" r="1.5"/><circle cx="107.5" cy="29" r="1.5"/><circle cx="111.4" cy="29" r="1.5"/><circle cx="95.8" cy="33.4" r="1.5"/><circle cx="99.7" cy="33.4" r="1.5"/><circle cx="103.6" cy="33.4" r="1.5"/><circle cx="107.5" cy="33.4" r="1.5"/><circle cx="111.4" cy="33.4" r="1.5"/><circle cx="95.8" cy="37.8" r="1.5"/><circle cx="99.7" cy="37.8" r="1.5"/><circle cx="103.6" cy="37.8" r="1.5"/><circle cx="107.5" cy="37.8" r="1.5"/><circle cx="111.4" cy="37.8" r="1.5"/><circle cx="95.8" cy="42.2" r="1.5"/><circle cx="99.7" cy="42.2" r="1.5"/><circle cx="103.6" cy="42.2" r="1.5"/><circle cx="107.5" cy="42.2" r="1.5"/><circle cx="111.4" cy="42.2" r="1.5"/></g>
+<path fill="none" stroke="currentColor" stroke-width="1" d="M188,24h23v23h-23ZM214,24h23v23h-23ZM240,24h23v23h-23ZM266,24h23v23h-23ZM292,24h23v23h-23ZM188,50h23v23h-23ZM214,50h23v23h-23ZM240,50h23v23h-23ZM266,50h23v23h-23ZM292,50h23v23h-23Z"/><g class="uf" stroke="currentColor" stroke-width="0.4"><circle cx="195" cy="35.5" r="2.6"/><circle cx="204" cy="35.5" r="2.6"/><circle cx="221" cy="35.5" r="2.6"/><circle cx="230" cy="35.5" r="2.6"/><circle cx="247" cy="35.5" r="2.6"/><circle cx="256" cy="35.5" r="2.6"/><circle cx="273" cy="35.5" r="2.6"/><circle cx="282" cy="35.5" r="2.6"/><circle cx="299" cy="35.5" r="2.6"/><circle cx="308" cy="35.5" r="2.6"/><circle cx="195" cy="61.5" r="2.6"/><circle cx="204" cy="61.5" r="2.6"/><circle cx="221" cy="61.5" r="2.6"/><circle cx="230" cy="61.5" r="2.6"/><circle cx="247" cy="61.5" r="2.6"/><circle cx="256" cy="61.5" r="2.6"/><circle cx="273" cy="61.5" r="2.6"/><circle cx="282" cy="61.5" r="2.6"/><circle cx="299" cy="61.5" r="2.6"/><circle cx="308" cy="61.5" r="2.6"/></g>
+<text x="78" y="14" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Species A</text>
+<text x="252" y="14" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Species B</text>
+<text x="78" y="96" text-anchor="middle" font-size="11" fill="currentColor">20 plants ÷ 10 = 2 per m²</text><text x="78" y="112" text-anchor="middle" font-size="11" fill="currentColor">1 of 10 quadrats: 10%</text>
+<text x="252" y="96" text-anchor="middle" font-size="11" fill="currentColor">20 plants ÷ 10 = 2 per m²</text><text x="252" y="112" text-anchor="middle" font-size="11" fill="currentColor">10 of 10 quadrats: 100%</text>
+</svg>
+caption: Ten quadrats of 1 m² for each species. Counting plants cannot tell A from B; counting quadrats can.
+part: 78, 60 | Species A | Clumped: all 20 plants stand in one quadrat. Frequency 10%.
+part: 252, 60 | Species B | Spread out: 2 plants in every quadrat. Frequency 100%.
+```
+
 ```ng-compare
 id: quadrat-density-vs-frequency
 title: Density vs frequency
@@ -156,5 +214,12 @@ prompt: Which one uses the number of quadrats in which the species occurred?
 3. Identify species **carefully** and count each individual **only once**.
 4. Count a boundary plant only if **more than half** of it lies inside.
 5. Study **enough quadrats** (at least 10) for a reliable average.
+
+```ng-explain
+id: quadrat-explain-both
+prompt: In your field, *Parthenium* has a density of 6 per m² but a frequency of only 20%. What does this tell you about how it grows? Answer in two lines.
+lines: 2
+answer: It is crowded into a few patches: 80% of the quadrats have none, so the quadrats that do have it hold about 30 plants each (6 ÷ 0.2). It is numerous but not widespread.
+```
 
 **In one breath:** Result from the table. Precautions: random, equal-size quadrats; careful identification; each plant once; the boundary rule; at least ten quadrats.

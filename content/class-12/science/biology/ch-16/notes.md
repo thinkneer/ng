@@ -1,12 +1,29 @@
 # Practical · Mitosis in onion root tip
 
-The tip of a growing root is a **meristem**: its cells divide again and again, so a thin squash of it shows cells caught at every stage of mitosis. This is one of the commonest slide-preparation tasks in the practical exam. Mitosis itself is Class 11 theory; here you only need to prepare the slide, recognise the stages and explain each step.
+The tip of a growing root is a **[[meristem]]**: its cells divide again and again, so a thin squash of it shows cells caught at every stage of [[mitosis]]. This is one of the commonest slide-preparation tasks in the practical exam. Mitosis itself is Class 11 theory; here you only need to prepare the slide, recognise the stages and explain each step.
+
+:::tip You need from earlier
+- **Cell cycle:** interphase, then prophase, metaphase, anaphase, telophase (Class 11).
+- **Meristem:** plant tissue whose cells keep dividing (Class 9 Science).
+- **Chromosome and chromatid:** one chromosome has two sister chromatids before it splits (Ch 5, Class 11).
+- **Middle lamella:** the pectin layer that glues plant cells together (Class 11).
+:::
 
 ## Aim and principle
 
 **Aim.** To prepare a temporary mount of onion root tip to study mitosis.
 
-**Principle.** The **root apical meristem** (about the first 1–2 mm behind the root cap) has actively dividing cells. Root tips are first **fixed** so the cells are killed with their chromosomes in place. Warm **dilute HCl** then **hydrolyses** (softens) the tissue and dissolves the middle lamella, so cells separate when squashed. A stain such as **aceto-carmine** colours the chromosomes deep red, so the stages can be seen. Onion (*Allium cepa*) has **2n = 16** large chromosomes, which makes it a good material.
+**Principle.** The **root apical meristem** (about the first 1–2 mm behind the root cap) has actively dividing cells. Root tips are first **[[fixed|fixative]]** so the cells are killed with their [[chromosomes|chromosome]] in place. Warm **dilute HCl** then **[[hydrolyses|hydrolysis]]** (softens) the tissue and dissolves the [[middle lamella|middle-lamella]], so cells separate when squashed. A stain such as **aceto-carmine** colours the chromosomes deep red, so the stages can be seen. Onion (*Allium cepa*) has **2n = 16** large chromosomes, which makes it a good material.
+
+```ng-fill
+id: mitosis-skip-step
+title: Skip one step, predict the slide
+cols: Skipped or changed | What you would see
+row: No warm HCl | [[a thick clump; cells do not separate]]
+row: No stain | [[pale cells; chromosomes hardly visible]]
+row: A piece from 2 cm behind the tip | [[only interphase: long cells that no longer divide]]
+row: Not fixed at once | [[few dividing stages: cells went on and finished dividing]]
+```
 
 **In one breath:** Root tips are meristems. Fix them, soften with warm HCl so cells come apart, stain chromosomes with aceto-carmine, squash and look for the stages; onion has 2n = 16.
 
@@ -16,6 +33,16 @@ The tip of a growing root is a **meristem**: its cells divide again and again, s
 - Fixative: **aceto-alcohol** (1 part glacial acetic acid : 3 parts ethanol)
 - **1N HCl**; **2% aceto-carmine** stain; 45% acetic acid; a spirit lamp
 - Slide, coverslip, needle, blotting paper, compound microscope
+
+```ng-fill
+id: mitosis-reagents
+title: Which bottle does what?
+cols: Reagent | Job
+row: Aceto-alcohol (1 : 3) | [[fixes: kills cells with chromosomes in place]]
+row: 1N HCl, about 60 °C | [[softens the middle lamella]]
+row: Aceto-carmine | [[stains chromosomes deep red]]
+row: 45% acetic acid | [[mounts the tip and clears extra stain]]
+```
 
 **In one breath:** Onion roots grown in water; aceto-alcohol to fix, 1N HCl to soften, aceto-carmine to stain; slide, coverslip, lamp and microscope.
 
@@ -40,6 +67,21 @@ title: The four steps of the squash
 trick: **F**ix, **H**ydrolyse, **S**tain, **S**quash: "**F**ive **H**ungry **S**tudents **S**nack"
 meaning: **F**ix (aceto-alcohol) → **H**ydrolyse (1N HCl, 60 °C) → **S**tain (aceto-carmine) → **S**quash (gently, no sliding).
 prompt: List the four main steps in preparing an onion root-tip squash.
+```
+
+```ng-video
+id: mitosis-video
+title: Root tip squash - Required Practical 2
+youtube: https://www.youtube.com/watch?v=7grptnqCUWY
+channel: DrBiology
+note: School kits differ in stain and timing. Write your lab's stain, temperature and minutes beside each step in your record.
+```
+
+```ng-explain
+id: mitosis-explain-squash
+prompt: Why must you press the coverslip straight down and never slide it? Answer in two lines.
+lines: 2
+answer: Pressing spreads the softened cells into a single layer, so light passes through and each cell is seen whole. Sliding rolls and tears the cells and drags the chromosomes out of their places, so the stages cannot be recognised.
 ```
 
 **In one breath:** Grow roots → cut tips → fix 24 h → warm in HCl → stain with aceto-carmine → mount in acetic acid → squash gently → observe.
@@ -126,7 +168,7 @@ step: Mitotic index $=\dfrac{\text{dividing cells}}{\text{total cells}}\times100
 step: $=$ **{{d/t*100:1}}%**.
 ```
 
-**In one breath:** Most cells sit in interphase. Prophase: threads; metaphase: chromosomes at the equator; anaphase: chromatids moving to poles; telophase: two nuclei and a cell plate. Mitotic index = dividing cells ÷ total × 100.
+**In one breath:** Most cells sit in [[interphase]]. [[Prophase|prophase]]: threads; [[metaphase]]: chromosomes at the equator; [[anaphase]]: chromatids moving to poles; [[telophase]]: two nuclei and a [[cell plate|cell-plate]]. [[Mitotic index|mitotic-index]] = dividing cells ÷ total × 100.
 
 ## Result and precautions
 
@@ -138,5 +180,21 @@ step: $=$ **{{d/t*100:1}}%**.
 3. **Over-hydrolysis** makes the tissue mushy; under-hydrolysis stops cells separating.
 4. Squash **gently and evenly**; never slide the coverslip.
 5. Avoid **air bubbles**; remove extra stain with blotting paper.
+
+```ng-numerical
+id: mitosis-stage-time
+title: How long does a stage last?
+question: In a root tip, {{a}} of {{t}} cells were in metaphase. If the whole cell cycle takes 20 hours at this temperature, about how many minutes does metaphase last?
+var: a | 4 | 16 | 1
+var: t | 200 | 400 | 20
+answer: a/t*20*60
+unit: min
+dp: 0
+tol: 2
+step: The share of cells in a stage is about the share of the cycle spent in it.
+step: Time $=\dfrac{ {{a}} }{ {{t}} }\times20\times60=$ **{{a/t*1200:0}} minutes**. Most cells are in interphase because it lasts longest.
+```
+
+<aside class="side-note"><b>Side note:</b> The same count is made in hospital laboratories. A thin slice of a tumour is stained and its dividing cells are counted: a high count means a fast-growing tumour. Some cancer drugs, such as vincristine, stop cells at metaphase by breaking down the spindle.</aside>
 
 **In one breath:** Result: all mitotic stages seen. Precautions: right time and only the tip, warm but never boil, correct hydrolysis, gentle even squash, no bubbles.

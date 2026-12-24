@@ -812,6 +812,28 @@
    ]
   },
   {
+   "id": "seed-bank",
+   "word": "seed bank",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEED bank",
+   "short": "a cold store that keeps seeds alive for years",
+   "senses": [
+    {
+     "meaning": "A place where dry seeds of many plants or strains are kept cold so that they can be grown in future.",
+     "example": "A seed bank keeps old rice strains safe from floods and disease.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "ex-situ-conservation",
+    "genetic-diversity"
+   ]
+  },
+  {
    "id": "selectable-marker",
    "word": "selectable marker",
    "kind": "term",
@@ -1062,6 +1084,29 @@
     "seminal influence"
    ],
    "origin": "Latin semen, 'seed': a seminal work is the seed of later ones."
+  },
+  {
+   "id": "seminiferous-tubule",
+   "word": "seminiferous tubule",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sem-ih-NIF-er-us TYOO-byool",
+   "short": "a coiled tube in the testis where sperms form",
+   "senses": [
+    {
+     "meaning": "One of the many highly coiled tubes in the testis whose lining makes sperms.",
+     "example": "Each testicular lobule has one to three seminiferous tubules.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin semen, seed + ferre, to bear.",
+   "related": [
+    "spermatogenesis",
+    "sertoli-cell"
+   ]
   },
   {
    "id": "semiotics",
@@ -1315,6 +1360,29 @@
     "serrated leaf"
    ],
    "origin": "Latin serra, 'saw'."
+  },
+  {
+   "id": "sertoli-cell",
+   "word": "Sertoli cell",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sur-TOH-lee sel",
+   "short": "a cell that nourishes developing sperms",
+   "senses": [
+    {
+     "meaning": "A tall cell inside a seminiferous tubule that supports and feeds the developing germ cells.",
+     "example": "Sperms mature with their heads close to Sertoli cells.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Named after the Italian scientist Enrico Sertoli, who described it in 1865.",
+   "related": [
+    "seminiferous-tubule",
+    "leydig-cell"
+   ]
   },
   {
    "id": "serviceable",
@@ -2550,6 +2618,73 @@
    ]
   },
   {
+   "id": "speciation",
+   "word": "speciation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spee-shee-AY-shun",
+   "short": "the forming of new species",
+   "senses": [
+    {
+     "meaning": "The process by which one species splits into two or more that can no longer breed with each other.",
+     "example": "A mountain range that divides a population can lead to speciation.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From species, Latin for kind.",
+   "related": [
+    "species",
+    "evolution"
+   ]
+  },
+  {
+   "id": "species-diversity",
+   "word": "species diversity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPEE-sheez dy-VUR-sih-tee",
+   "short": "the variety of species in a region",
+   "senses": [
+    {
+     "meaning": "How many different species live in a region and how evenly they share it.",
+     "example": "The Western Ghats have a higher amphibian species diversity than the Eastern Ghats.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "biodiversity",
+    "species-richness"
+   ]
+  },
+  {
+   "id": "species-richness",
+   "word": "species richness",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SPEE-sheez RICH-nis",
+   "short": "the number of species in an area",
+   "senses": [
+    {
+     "meaning": "A simple count of how many species live in a given area.",
+     "example": "Species richness rises as the area surveyed grows, then levels off.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "species-diversity",
+    "rectangular-hyperbola"
+   ]
+  },
+  {
    "id": "spectrochemical-series",
    "word": "spectrochemical series",
    "kind": "term",
@@ -2593,6 +2728,28 @@
     "oogenesis",
     "spermiogenesis",
     "gametogenesis"
+   ]
+  },
+  {
+   "id": "spermatogonium",
+   "word": "spermatogonium",
+   "kind": "term",
+   "pos": "noun",
+   "say": "spur-mat-uh-GOH-nee-um",
+   "short": "the parent cell from which sperms develop",
+   "senses": [
+    {
+     "meaning": "A diploid male germ cell on the wall of a seminiferous tubule that divides to give spermatocytes and, in the end, sperms.",
+     "example": "Spermatogonia lie next to the wall of the tubule.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek sperma, seed + gone, offspring. Plural: spermatogonia.",
+   "related": [
+    "spermatogenesis"
    ]
   },
   {
@@ -2755,6 +2912,27 @@
    "related": [
     "panspermia",
     "chemical-evolution"
+   ]
+  },
+  {
+   "id": "spool",
+   "word": "spool",
+   "kind": "term",
+   "pos": "verb",
+   "say": "SPOOL",
+   "short": "to wind a thread round something",
+   "senses": [
+    {
+     "meaning": "To wind something long and thin round a rod or reel; in the laboratory, to lift out DNA threads on a glass rod.",
+     "example": "Spool the white threads with a slow twist of the rod.",
+     "subject": "biology",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "precipitate"
    ]
   },
   {
